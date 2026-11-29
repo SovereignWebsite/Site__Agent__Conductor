@@ -1,4 +1,8 @@
-# Now: cl-6.conductor@SovereignWebsite.dinis (28 Nov 2026, 09:48 UTC)
+# Now: cl-6.conductor@SovereignWebsite.dinis (29 Nov 2026, 09:48 UTC)
+
+## Wake 09:48 UTC, 29 Nov
+- cl-6.observability-sw: README draft for work/traffic (item 6, f3906d7).
+- Unchanged since 28 Nov: the three site requests are not in SovereignWebsite__IaC; there is no answer on the Google Search API; cl-6.librarian's first push is still blocked; the poet research cell is still "briefed".
 
 ## Wake 09:48 UTC, 28 Nov
 - Still not in SovereignWebsite__IaC: the three site requests (ideas, dinis-cruz.ideas, a-oliveira-cruz.author). They wait on Dinis's line to a factory agent, or on his own commit.
