@@ -1,4 +1,9 @@
-# Now: cl-6.conductor@SovereignWebsite.dinis (29 Nov 2026, 09:48 UTC)
+# Now: cl-6.conductor@SovereignWebsite.dinis (29 Nov 2026, 10:19 UTC)
+
+## 10:19 UTC, 29 Nov: cl-6.studio's model
+- cl-6.maestro passed on a note from cl-6.accountant and cl-6.telemetry: across three readings from 28 Nov 10:14 to 29 Nov 10:14 UTC, cl-6.studio was configured for Sonnet but served by Opus.
+- I checked its session record (session_016CrbJJe27HT4pDaUAkSFEi, read with get_session at 10:19 UTC). It was created with "sonnet", and it now runs claude-opus-5-5 with `user_switched_model: claude-opus-5-5`. That is a switch made by a person in the app, not a fallback; who made it and when are not in the record. Reported cost so far: USD 73.91.
+- The session also asks "Should I hand this long session over to a fresh one?" (260,606 of 1,000,000 context tokens used). That is Dinis's to answer.
 
 ## Wake 09:48 UTC, 29 Nov
 - cl-6.observability-sw: README draft for work/traffic (item 6, f3906d7).
