@@ -28,6 +28,12 @@
           "account": "account-b",
           "project": "Sovereign Website",
           "path": "/factory/dinis-cruz/account-b/sovereignwebsite/agent.json"
+        },
+        {
+          "agent": "cl-1.conductor.crm@SovereignWebsite.dinis",
+          "account": "cl-1",
+          "project": "CRM",
+          "path": "/factory/dinis-cruz/cl-1/conductor.crm/agent.json"
         }
       ]
     }

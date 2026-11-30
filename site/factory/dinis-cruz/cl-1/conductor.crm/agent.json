@@ -1,0 +1,32 @@
+{
+  "agent": "cl-1.conductor.crm@SovereignWebsite.dinis",
+  "name": "cl-1.conductor.crm",
+  "account": "cl-1",
+  "owner": "dinis-cruz",
+  "project": "CRM (crm.tool.sovereignweb.site)",
+  "role": "Dinis Cruz's single thread for the CRM: turns his asks into work for the agents who build it and brings back status, decisions and links. Does not build or deploy.",
+  "session": "https://claude.ai/code/session_018yvwtQfoigL4kHFQ2yfQJv",
+  "started": "2026-11-30T15:40Z",
+  "started_by": {
+    "agent": "cl-1.maestro",
+    "session": "https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h",
+    "basis": "Dinis, 30 Nov 2026 about 15:40 UTC in that session: \"yes, start conductor.crm\", on crm.dev.a's request"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-1.conductor.crm.json (this repository)",
+    "fingerprint": "sha256:05abade5ac28a55c",
+    "signing_fingerprint": "sha256:0025ce31c00108f9"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor (this area)",
+    "read": "AgentiCCells/AgentiCCells__Cell__Email branch work/crm.dev.a (crm/handover, crm/notes/log.md), cloned over https"
+  },
+  "builders": ["cl-2.crm.dev (account B)", "c.crm.dev and c.crm.flows (account C)", "a.crm.design and a.crm.studio (account A)"],
+  "state": "active",
+  "updated": "2026-11-30T15:45Z",
+  "waiting_on": [
+    {"what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button (see decisions/)", "who": "Dinis Cruz", "since": "2026-11-30T15:45Z"},
+    {"what": "which 25 Nov QR hand-overs Dinis has opened, before they expire on 2 Dec", "who": "Dinis Cruz", "since": "2026-11-30T15:45Z"}
+  ]
+}
