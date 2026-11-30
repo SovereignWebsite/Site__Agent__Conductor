@@ -37,3 +37,9 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 
 ## 23:12 UTC
 - Dinis, about 23:10 UTC: "yes re-seal both to my Chrome key". Relayed to cl-2.crm.dev: Our work and Team contacts to sha256:44de94420ec87df0, QR PNGs in its own session, not through the relay.
+
+## 1 Dec, 00:00 UTC: CRM development moves here
+- Dinis, about 23:50 UTC: "Yeah, you can create the Vault here, and don't use account B because it doesn't have as much bandwidth as this one. Can you continue the CRM dev here? So move it to here."
+- Attached AgentiCCells__Cell__Email (work/crm.dev.a, 6209831) and Site__Tool__CRM (dev, fd22010) with push.
+- Made the CRM team vault m330f3fd with the SG/Send token in this session (never printed): 30 files, 9 board items, 10 people, no private data. Key only in this session's scratchpad. To seal it to cl-1.maestro and Dinis's Chrome key once their public key codes arrive.
+- Asked cl-2.crm.dev (via the maestros) to stop building, push what is unpushed, and still do the Chrome re-seal.

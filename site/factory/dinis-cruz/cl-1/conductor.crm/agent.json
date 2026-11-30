@@ -4,7 +4,7 @@
   "account": "cl-1",
   "owner": "dinis-cruz",
   "project": "CRM (crm.tool.sovereignweb.site)",
-  "role": "Dinis Cruz's single thread for the CRM: turns his asks into work for the agents who build it and brings back status, decisions and links. Does not build or deploy.",
+  "role": "Dinis Cruz's single thread for the CRM and, since 30 Nov 2026 about 23:50 UTC at his word, its developer: keeps the CRM source and Site__Tool__CRM, turns his asks into work, brings back status, decisions and links.",
   "session": "https://claude.ai/code/session_018yvwtQfoigL4kHFQ2yfQJv",
   "started": "2026-11-30T15:40Z",
   "started_by": {
@@ -20,7 +20,10 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor (this area)",
-    "read": "AgentiCCells/AgentiCCells__Cell__Email branch work/crm.dev.a (crm/handover, crm/notes/log.md), cloned over https"
+    "work": [
+      "AgentiCCells/AgentiCCells__Cell__Email branch work/crm.dev.a (crm/)",
+      "SovereignWebsite/Site__Tool__CRM branch dev (the live site)"
+    ]
   },
   "builders": [
     "cl-2.crm.dev (account B)",
@@ -28,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-11-30T23:12Z",
+  "updated": "2026-12-01T00:00Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -41,14 +44,32 @@
       "since": "2026-11-30T15:45Z"
     },
     {
-      "what": "make the 'CRM team' vault (Dinis's go, 30 Nov about 15:55 UTC), key sealed to cl-1.maestro and Dinis's Chrome key; report the vault id; cl-2.crm.dev cannot create it without an SG/Send token (decision 6); seed and sealing step being prepared",
-      "who": "cl-2.crm.dev, via cl-1.maestro and maestro.b",
-      "since": "2026-11-30T15:57Z"
-    },
-    {
       "what": "re-seal Our work and Team contacts to Dinis's Chrome key (his go, 30 Nov about 23:10 UTC); QR PNGs in cl-2.crm.dev's own session",
       "who": "cl-2.crm.dev, via cl-1.maestro and maestro.b",
       "since": "2026-11-30T23:12Z"
+    },
+    {
+      "what": "public key codes of Dinis's Chrome key (sha256:44de94420ec87df0) and cl-1.maestro's (sha256:7b84926cc96c79ee), to seal the CRM team vault key",
+      "who": "cl-1.maestro",
+      "since": "2026-11-30T23:55Z"
+    },
+    {
+      "what": "stop building, push unpushed work, last commit; still do the Chrome re-seal",
+      "who": "cl-2.crm.dev, via cl-1.maestro and maestro.b",
+      "since": "2026-11-30T23:55Z"
+    }
+  ],
+  "moved_here": {
+    "what": "CRM development, from cl-2.crm.dev (account B)",
+    "basis": "Dinis, 30 Nov 2026 about 23:50 UTC in this session: \"Yeah, you can create the Vault here, and don't use account B because it doesn't have as much bandwidth as this one. Can you continue the CRM dev here? So move it to here.\""
+  },
+  "vaults": [
+    {
+      "id": "m330f3fd",
+      "name": "CRM team",
+      "made": "2026-11-30T23:58Z",
+      "basis": "Dinis, 30 Nov about 15:55 UTC: start a new CRM team vault; key to cl-1.maestro for storage",
+      "contents": "9 board items (3 accounts, 5 decisions, team), 10 people (Dinis and 9 agents, twin addresses on twin.example.org); no private data"
     }
   ]
 }
