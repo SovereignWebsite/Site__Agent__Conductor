@@ -8,4 +8,6 @@
 
 **Recommendation:** A. Our work has no confidential data and cl-2.crm.dev already holds its key, so the token adds the ability to write, not to read. It is a credential, so it is your decision.
 
-**Blocked:** the partner company record in Our work; the "CRM team" vault, if you want cl-2.crm.dev to make and fill it.
+**Narrowest form (cl-2.crm.dev, 30 Nov evening):** a token that can create and write the one new "CRM team" vault, then Our work if you agree.
+
+**Blocked:** the "CRM team" vault (cl-2.crm.dev cannot create it without a token; you said go at about 15:55 UTC); the partner company record in Our work.

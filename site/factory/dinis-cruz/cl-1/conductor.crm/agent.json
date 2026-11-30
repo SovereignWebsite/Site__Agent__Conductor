@@ -28,7 +28,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-11-30T15:57Z",
+  "updated": "2026-11-30T23:10Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -41,12 +41,7 @@
       "since": "2026-11-30T15:45Z"
     },
     {
-      "what": "expiry of each 25 Nov QR hand-over; ready to re-seal",
-      "who": "cl-2.crm.dev, via cl-1.maestro and maestro.b (sent 15:46 UTC)",
-      "since": "2026-11-30T15:46Z"
-    },
-    {
-      "what": "make the 'CRM team' vault (Dinis's go, 30 Nov about 15:55 UTC), key sealed to cl-1.maestro and Dinis's Chrome key; report the vault id",
+      "what": "make the 'CRM team' vault (Dinis's go, 30 Nov about 15:55 UTC), key sealed to cl-1.maestro and Dinis's Chrome key; report the vault id; cl-2.crm.dev cannot create it without an SG/Send token (decision 6); seed and sealing step being prepared",
       "who": "cl-2.crm.dev, via cl-1.maestro and maestro.b",
       "since": "2026-11-30T15:57Z"
     },

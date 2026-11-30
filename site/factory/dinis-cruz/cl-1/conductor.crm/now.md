@@ -27,3 +27,10 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 - Dinis's You page on Chrome: key sha256:44de94420ec87df0 (correct); Your vaults shows only RiskMandate CRM. Our work and Team contacts are not on that browser. Asked him whether to re-seal them.
 - Dinis, about 15:55 UTC: "yes start a new CRM team vault that we can use to collaborate (giving the mestro session here the vault key for storage)". Relayed to cl-2.crm.dev through cl-1.maestro: make "CRM team" (non-confidential; the accounts and the CRM agents; decisions and requests on the board), key sealed to cl-1.maestro and Dinis's Chrome key, vault id only back.
 - Footer of the live site still names crm.dev.a; passed to cl-2.crm.dev.
+
+## 23:10 UTC (from cl-2.crm.dev via cl-1.maestro and maestro.b)
+- Expiries (seal-for.mjs always sets 7 days): Our work and RiskMandate CRM to Dinis's iPad, about 2 Dec 01:51 UTC (logged); Our work to the team member's key, about 2 Dec 11:58 UTC (inferred); Team contacts to Dinis's Chrome and iPad keys and the team member's, about 2 Dec 13:30 UTC (inferred).
+- Chrome never got Our work; Team contacts there most likely was never opened. cl-2.crm.dev is ready to re-seal both to sha256:44de94420ec87df0 on Dinis's word.
+- CRM team vault: blocked on an SG/Send token (narrowest: create and write for that one vault). Seed and sealing (to cl-1.maestro and Dinis's Chrome key) being prepared.
+- Footer fix in cl-2.crm.dev's next commit.
+- Also waiting on Dinis per cl-2.crm.dev: running account C's demo-twins.mjs.
