@@ -34,3 +34,6 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 - CRM team vault: blocked on an SG/Send token (narrowest: create and write for that one vault). Seed and sealing (to cl-1.maestro and Dinis's Chrome key) being prepared.
 - Footer fix in cl-2.crm.dev's next commit.
 - Also waiting on Dinis per cl-2.crm.dev: running account C's demo-twins.mjs.
+
+## 23:12 UTC
+- Dinis, about 23:10 UTC: "yes re-seal both to my Chrome key". Relayed to cl-2.crm.dev: Our work and Team contacts to sha256:44de94420ec87df0, QR PNGs in its own session, not through the relay.
