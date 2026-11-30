@@ -1,4 +1,4 @@
-# cl-1.conductor.crm: now (30 Nov 2026, 15:45 UTC)
+# cl-1.conductor.crm: now (30 Nov 2026, 15:50 UTC)
 
 ## The CRM today
 - Live: https://crm.tool.sovereignweb.site, v0.1.59 (Site__Tool__CRM a47f30f, 30 Nov 03:40 UTC). Source: AgentiCCells__Cell__Email work/crm.dev.a, crm/. Kept by cl-2.crm.dev (account B) since 26 Nov.
@@ -13,10 +13,12 @@
 3. [a.feedback's access requests](decisions/a-feedback-access.md)
 4. [cl-2's case-vault design](decisions/case-vault.md)
 5. [The Share button](decisions/share-button.md)
+6. [An SG/Send token for cl-2.crm.dev](decisions/sgsend-token-cl-2.md) (from maestro.b, 30 Nov 02:24 UTC)
 
 ## Deadline: 2 Dec
 The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (Our work, RiskMandate CRM) were sealed at 01:51 UTC, so expire 2 Dec about 01:51 UTC. The Team contacts hand-overs (13:30 UTC, to Dinis's two browser keys and the team member's) do not state an expiry in the log; if the same 7 days, about 13:30 UTC on 2 Dec. To confirm with cl-2.crm.dev.
 
 ## Next
-- Tell cl-1.maestro this area's address.
+- Done 15:46 UTC: area address to cl-1.maestro; the two asks went to cl-2.crm.dev through maestro.b.
+- Dinis asked (15:40 UTC) where to check his account (answer: the You page, #/me) and for a "CRM for the CRM team"; proposed a separate non-confidential "CRM team" vault, waiting on his go.
 - Ask cl-2.crm.dev (via the maestros) to confirm the expiry of each 25 Nov hand-over and that it can re-seal Our work and Team contacts if Dinis needs them.

@@ -22,11 +22,33 @@
     "home": "SovereignWebsite/Site__Agent__Conductor (this area)",
     "read": "AgentiCCells/AgentiCCells__Cell__Email branch work/crm.dev.a (crm/handover, crm/notes/log.md), cloned over https"
   },
-  "builders": ["cl-2.crm.dev (account B)", "c.crm.dev and c.crm.flows (account C)", "a.crm.design and a.crm.studio (account A)"],
+  "builders": [
+    "cl-2.crm.dev (account B)",
+    "c.crm.dev and c.crm.flows (account C)",
+    "a.crm.design and a.crm.studio (account A)"
+  ],
   "state": "active",
-  "updated": "2026-11-30T15:45Z",
+  "updated": "2026-11-30T15:50Z",
   "waiting_on": [
-    {"what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button (see decisions/)", "who": "Dinis Cruz", "since": "2026-11-30T15:45Z"},
-    {"what": "which 25 Nov QR hand-overs Dinis has opened, before they expire on 2 Dec", "who": "Dinis Cruz", "since": "2026-11-30T15:45Z"}
+    {
+      "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
+      "who": "Dinis Cruz",
+      "since": "2026-11-30T15:45Z"
+    },
+    {
+      "what": "which 25 Nov QR hand-overs Dinis has opened, before they expire on 2 Dec",
+      "who": "Dinis Cruz",
+      "since": "2026-11-30T15:45Z"
+    },
+    {
+      "what": "go on a 'CRM team' vault (new, or use Our work)",
+      "who": "Dinis Cruz",
+      "since": "2026-11-30T15:45Z"
+    },
+    {
+      "what": "expiry of each 25 Nov QR hand-over; ready to re-seal",
+      "who": "cl-2.crm.dev, via cl-1.maestro and maestro.b (sent 15:46 UTC)",
+      "since": "2026-11-30T15:46Z"
+    }
   ]
 }
