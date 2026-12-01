@@ -66,3 +66,6 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 ## 1 Dec, 01:40 UTC
 - cl-1.maestro sealed the CRM team key to Dinis's Chrome key (fingerprint checked, signed as cl-1.maestro, 7 days); Dinis has the QR in its session. Logged in the CRM log.
 - Answered cl-1.productions.sovereign-creation (reusing the browser-key code for the film page): latest commit and seven gotchas.
+
+## 1 Dec, about 01:45 UTC
+- Dinis's screenshot (Chrome): "CRM team added ... signed by cl-1.maestro@dinis, signature checked"; Your vaults now lists RiskMandate CRM (sygecq6z) and CRM team (m330f3fd). The full path works: vault made here, key sealed by cl-1.maestro, site trusts its key, opened in his browser.

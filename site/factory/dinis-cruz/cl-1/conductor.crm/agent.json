@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T01:40Z",
+  "updated": "2026-12-01T01:46Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -69,7 +69,8 @@
       "sealed_to": [
         "cl-1.maestro (sgit, enc sha256:7b84926cc96c79ee), 1 Dec 00:22 UTC",
         "Dinis's Chrome key sha256:44de94420ec87df0, by cl-1.maestro with seal-for.mjs, 1 Dec about 01:36 UTC, 7-day expiry"
-      ]
+      ],
+      "opened_by_dinis": "Chrome, 1 Dec about 01:45 UTC (his screenshot)"
     }
   ],
   "rules_from_dinis": [
