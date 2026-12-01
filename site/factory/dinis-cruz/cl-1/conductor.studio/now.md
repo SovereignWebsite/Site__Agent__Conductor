@@ -34,7 +34,6 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 19. Make it the studio's standard approval route on every watch page? Your first real run worked: enrolled browser key sha256:7373bb04..., v0.12 approval signed and every check passed (Sovereign-Creation dc36714). If yes: cl-1.studio-manager owns the module (tools/enrol.js), the head of production rolls it out. Still untested on a real iPad.
 
 **Publishing**
-20. cl-1.buffer.studio (your idea, being shaped): yes to a publishing agent on account A; what triggers a post (your SG/Send hand-over as now, or your signed approval on the watch page); Buffer access on account A (a credential saved to its environment, never in chat); a.instagram hands over its catch-up and stands down, or its desk joins Distribution.
 
 **Learning from Not one frame (B15)**
 21. Your analytics: screenshots or exports from YouTube Studio (both cuts of Not one frame, plus two or three other films), LinkedIn and Instagram, each with the time read, to cl-1.data-analyst (session_018yvwtMN7WfDbBnDKF6zFhb) or to me. Public pages give addresses only; views, watch time and completion are owner-only.
@@ -47,6 +46,9 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
+- cl-1.buffer.studio: Dinis said yes (11:05): account A, his SG/Send hand-over counts as his yes to post; asked cl-1.maestro to start it. Buffer key by request_credential in its own session.
+- a.instagram archived at Dinis's word (11:05). Its last state: handover uncommitted (push to Site__Agent__Instagram refused). Unarchivable if needed.
+- Black Hat EU (Dinis speaking; wants "a mapping"): asked cl-1.maestro whether a cell exists, else to start a session at his word. "Mapping" to be clarified with him.
 - Learn from "Not one frame is an AI image" (Dinis, about 10:47 UK: 272 of 313 YouTube views in 48 h): brief briefs/2026-12-01__learn-from-not-one-frame.md, with the head of production (findings, then follow-up treatments for Dinis).
 - Sealed secrets (B13): cell SovereignWebsite/AgileCell__Video__Sealed-Secrets made; lead cl-1.productions.sealed-secrets running (session_018yvwtLsNP7sYSUDWyRnnFr). Its plan and the treatment's date to come. Release workflow reaches it once Dinis merges b51d472.
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
@@ -54,6 +56,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 11:05: Dinis: yes to cl-1.buffer.studio (SG/Send hand-over is his yes), archive a.instagram (done), a new session for Black Hat EU with a mapping. Relayed to cl-1.maestro and the head of production.
 - 1 Dec 11:03: B15 findings done; rule proposal (A, B, C) for Dinis, item 22.
 - 1 Dec 10:57: B15: the data analyst listed all 38 posts but has no figures (owner-only); item 21 asks Dinis for his analytics.
 - 1 Dec (about 10:47 UK): Dinis: learn from "Not one frame is an AI image" and continue the topic (brief to the head of production); proposes cl-1.buffer.studio as account A's publisher (item 20).
