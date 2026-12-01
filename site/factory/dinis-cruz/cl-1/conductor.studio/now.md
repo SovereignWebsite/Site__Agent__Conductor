@@ -46,7 +46,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 24. In its session: approve attaching SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (add_repo was refused without you), and answer what the mapping is (conference map, Wardley map or both), the talk details and the deadline.
 
 **Padel plays (B17)**
-25. Watch padel plays v0.5 and approve (digest a0bbc29f...): https://padel-plays.video.cells.sovereignweb.site/film/ ("Watch it here": full film 4:20 or any of six one-play cuts, 43 to 54 s, portrait or landscape). Then: posting A (one full reel, followers only), B (six one-play reels on different days), C (both; lead's choice); if B or C, captions say "n of 6" is a series, or the label comes off. Optional, not done since the brief keeps the plays as they are: slow motion or highlights to break each loop; a one-line glossary for volley and split-step.
+25. Watch padel plays v0.6 and approve (digest 17a96080...; v0.5 plus balanced cover headlines). Full-film cover: 3 of 6 panel taps; panel's untested alternative "Six plays that win padel points" (not a claim the library makes) vs the lead's checkable "each under a minute", your choice: https://padel-plays.video.cells.sovereignweb.site/film/ ("Watch it here": full film 4:20 or any of six one-play cuts, 43 to 54 s, portrait or landscape). Then: posting A (one full reel, followers only), B (six one-play reels on different days), C (both; lead's choice); if B or C, captions say "n of 6" is a series, or the label comes off. Optional, not done since the brief keeps the plays as they are: slow motion or highlights to break each loop; a one-line glossary for volley and split-step.
 26. Policy: may each cell's keeper change its five root files (now.md, board.json, backlog.json, chronicle.md, cell.json) as well as site/**? Its CLAUDE.md asks it to; its ABP does not allow it. Likely every new cell.
 
 27. "Voice made by AI": on the credits only for every film (replacing the first-3-seconds rule), or only where you've said so? Until you answer, each credits-only film is a recorded one-film exception (Estate debrief, Padel plays proceed).
@@ -68,6 +68,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 16:29: padel plays: v0.6 replaces v0.5 for Dinis (cover headlines); digest checked live.
 - 1 Dec 16:27: padel plays v0.5 ready (reviewed by panel, story editor, creative director); link now serves 200 here; manifest digest checked.
 - 1 Dec 15:50: padel-plays address fails TLS for everyone so far; the lead is checking Pages and the domain.
 - 1 Dec 15:49: padel plays v0.1 built (4:20, both cuts); Instagram choice and a cell policy gap for Dinis (items 25, 26).
