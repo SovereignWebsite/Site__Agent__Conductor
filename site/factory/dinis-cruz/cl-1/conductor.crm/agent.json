@@ -132,14 +132,6 @@
       "started": "2026-12-01, by cl-1.maestro at Dinis's word"
     },
     {
-      "agent": "a.crm.design@SovereignWebsite.dinis",
-      "session": "https://claude.ai/code/session_018yvwtPdmQ2A59vcaf11mNy",
-      "repo": "SovereignWebsite/Site__Agent__Design",
-      "role": "design and UX for the CRM",
-      "reports_to": "cl-1.conductor.crm",
-      "since": "2026-12-01, at Dinis's word in its session"
-    },
-    {
       "agent": "cl-1.crm.design@SovereignWebsite.dinis",
       "session": "https://claude.ai/code/session_018yvwtLvEGe871qW3wdm4Fh",
       "repo": "SovereignWebsite/Site__Agent__Design",
