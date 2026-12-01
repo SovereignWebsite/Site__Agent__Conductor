@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T02:06Z",
+  "updated": "2026-12-01T02:26Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -52,11 +52,6 @@
       "what": "paste the Our work and Team contacts QRs (in cl-1.maestro's session) on the You page; iPad hand-overs (expire 2 Dec about 01:51 UTC); the five decisions",
       "who": "Dinis Cruz",
       "since": "2026-12-01T01:50Z"
-    },
-    {
-      "what": "the readVault/personFile patch for person folders (layout agreed 1 Dec 02:05 UTC), and a screenshot of the vault app on m330f3fd",
-      "who": "cl-1.crm.vault-app (session_018yvwtQBXcarnLpCCZWDLrF)",
-      "since": "2026-12-01T02:00Z"
     }
   ],
   "moved_here": {
