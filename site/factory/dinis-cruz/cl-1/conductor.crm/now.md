@@ -14,6 +14,7 @@
 4. [cl-2's case-vault design](decisions/case-vault.md)
 5. [The Share button](decisions/share-button.md)
 6. [An SG/Send token for cl-2.crm.dev](decisions/sgsend-token-cl-2.md) (from maestro.b, 30 Nov 02:24 UTC)
+7. [Google in the CRM, and agent inboxes](decisions/google-in-the-crm.md) (plan and four decisions, 1 Dec)
 
 ## Deadline: 2 Dec
 The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (Our work, RiskMandate CRM) were sealed at 01:51 UTC, so expire 2 Dec about 01:51 UTC. The Team contacts hand-overs (13:30 UTC, to Dinis's two browser keys and the team member's) do not state an expiry in the log; if the same 7 days, about 13:30 UTC on 2 Dec. To confirm with cl-2.crm.dev.
