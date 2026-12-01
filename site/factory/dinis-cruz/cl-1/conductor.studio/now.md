@@ -14,7 +14,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 4. ABP film: notes on treatment v0.3, section 7.
 5. sgit film 1: 7 or 9 beats; horizontal or vertical first.
 6. locked-in-code: treatment v2, for your yes.
-7. QR handover film(s): the registry's brief has arrived (briefs/2026-12-01__qr-pki-handover.md; passed to the head of production). Your yes, which cuts (I propose four: the two-paste hook, the main film, "the agent said no", the recovery), which account, and whether the registry publishes its add-on and a redacted log so the refusals have sources.
+7. QR handover films 3 and 4 (not yet made): whether the registry publishes its add-on and a redacted log, so the refusals and the recovery have public sources. (Films 1 and 2: your yes, 01:18; with the head of production. The treatment will come back to you on the counter-example wording.)
 
 **Keys and permissions**
 8. The media vault keys: cl-1.distribution's decrypt was refused by its permission check (allow it, or have cl-1.maestro open the vault); the Sovereign creation lead asks yes or no on sealing its vault key to cl-1.distribution.
@@ -41,6 +41,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:20: Dinis: "yes, films 1 and 2 on account A" (QR handover). Go note briefs/2026-12-01__qr-pki-handover__go.md; handed to cl-1.head-of-production.
 - 1 Dec 01:30: the QR handover brief reviewed (sources checked: 12 public links load; claim 109 loose) and passed to the head of production; release workflow item added.
 - 1 Dec 01:25: head of production's list merged (500 KB rule, art director, distribution); slate fixed on its side; voice key no longer needed.
 - 1 Dec 01:20: list widened from account C's pipeline.json and each seat's session summary (15 items, was 6).

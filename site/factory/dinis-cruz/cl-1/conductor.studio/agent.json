@@ -30,12 +30,17 @@
     "session": "session_018yvwtQuw2h3qQBNApfxWEj"
   },
   "state": "active",
-  "updated": "2026-12-01T01:30Z",
+  "updated": "2026-12-01T01:20Z",
   "waiting_on": [
     {
-      "what": "answers to the 17 items in now.md",
+      "what": "answers to the items in now.md",
       "who": "Dinis Cruz",
       "since": "2026-12-01T01:25Z"
+    },
+    {
+      "what": "staffing and a first date for QR handover films 1 and 2",
+      "who": "cl-1.head-of-production",
+      "since": "2026-12-01T01:20Z"
     }
   ]
 }
