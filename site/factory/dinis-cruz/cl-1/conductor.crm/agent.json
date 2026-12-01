@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T12:16Z",
+  "updated": "2026-12-01T12:25Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -62,11 +62,6 @@
       "what": "answers on the CRM team vault's decision pages: mail vault, LLM relay, model and cap (plus the five older ones)",
       "who": "Dinis Cruz",
       "since": "2026-12-01T04:00Z"
-    },
-    {
-      "what": "start cl-1.crm.admin-dev and send its session id",
-      "who": "cl-1.maestro",
-      "since": "2026-12-01T12:15Z"
     }
   ],
   "moved_here": {
@@ -115,6 +110,14 @@
       "session": "https://claude.ai/code/session_018yvwtPExhocD91wShFpV5p",
       "branch": "AgentiCCells__Cell__Email work/crm.onboarding",
       "role": "onboards the Web Summit team and our members; the WhatsApp and email invite workflow",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    },
+    {
+      "agent": "cl-1.crm.admin-dev@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtPMBkyBSH4AbpovyV4",
+      "branch": "AgentiCCells__Cell__Email work/crm.admin-dev",
+      "role": "the CRM site's admin and build section: team map, wired repos, how it works, join-the-team guide",
       "reports_to": "cl-1.conductor.crm",
       "started": "2026-12-01, by cl-1.maestro at Dinis's word"
     }
