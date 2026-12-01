@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T00:25Z",
+  "updated": "2026-12-01T00:27Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -54,14 +54,14 @@
       "since": "2026-11-30T23:55Z"
     },
     {
-      "what": "confirm the CRM team key (sgit envelope, sent 00:22 UTC) is stored and opens",
-      "who": "cl-1.maestro",
-      "since": "2026-12-01T00:22Z"
-    },
-    {
       "what": "his Chrome public key code (You page, Copy as text), and a way past the permission check that refuses unlocking my signing key for the browser-format seal",
       "who": "Dinis Cruz",
       "since": "2026-12-01T00:25Z"
+    },
+    {
+      "what": "whether to replace the CRM team vault key (cl-1.maestro's decrypt echoed it into its own session output, 1 Dec about 00:21 UTC)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-01T00:27Z"
     }
   ],
   "moved_here": {
@@ -74,7 +74,8 @@
       "name": "CRM team",
       "made": "2026-11-30T23:58Z",
       "basis": "Dinis, 30 Nov about 15:55 UTC: start a new CRM team vault; key to cl-1.maestro for storage",
-      "contents": "9 board items (3 accounts, 5 decisions, team), 10 people (Dinis and 9 agents, twin addresses on twin.example.org); no private data"
+      "contents": "9 board items (3 accounts, 5 decisions, team), 10 people (Dinis and 9 agents, twin addresses on twin.example.org); no private data",
+      "note": "Key stored by cl-1.maestro (0600), confirmed 00:21 UTC; its decrypt step echoed the key into its own session output (nowhere else)."
     }
   ]
 }

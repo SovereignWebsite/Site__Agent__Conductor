@@ -47,3 +47,6 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 ## 1 Dec, 00:25 UTC
 - CRM team key sealed to cl-1.maestro with `sgit pki encrypt` (its key from promptugal.news/board/keys.json, fingerprint sha256:7b84926cc96c79ee computed by sgit), signed by my key; sent the envelope at 00:22 UTC (ciphertext only).
 - Dinis's Chrome copy needs the pki.sgit.ai browser format (crm/tools/seal-for.mjs), which needs my signing key unlocked as PKCS8: the session's permission check refused it twice ("Unauthorized Access"). Not worked around. Also waiting on his Chrome public key code.
+
+## 1 Dec, 00:27 UTC
+- cl-1.maestro opened and stored the CRM team key (m330f3fd), signer fingerprint checked. Its decrypt step printed the key into its own session output by mistake; nowhere else. Proposed to Dinis: a fresh vault before anyone uses it.
