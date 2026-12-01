@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T04:26Z",
+  "updated": "2026-12-01T04:41Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -62,6 +62,11 @@
       "what": "answers on the CRM team vault's decision pages: mail vault, LLM relay, model and cap (plus the five older ones)",
       "who": "Dinis Cruz",
       "since": "2026-12-01T04:00Z"
+    },
+    {
+      "what": "set an OpenRouter key for the CRM team vault in SG/Vault (Settings, AI models), with his spend cap, so the vault app's Ask panel answers",
+      "who": "Dinis Cruz",
+      "since": "2026-12-01T04:40Z"
     }
   ],
   "moved_here": {
