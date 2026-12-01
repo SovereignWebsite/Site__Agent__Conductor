@@ -79,3 +79,4 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 - Dinis asked for Google sign-in (Gmail, Calendar, Drive) reusing the Gmail tool code, agent inbox vaults (EmailFS), graphs, and the menu driven by the vault: research agent running.
 - Dinis asked for a vault-app agent: asked cl-1.maestro to start cl-1.crm.vault-app (proposed name), brief sent.
 - cl-1.crm.vault-app running (session_018yvwtQBXcarnLpCCZWDLrF, branch work/crm.vault-app); reports here; layout proposal first.
+- 02:05 UTC: agreed cl-1.crm.vault-app's layout: people/<id>/person.json with notes/, files/, inbox/; it writes the readVault/personFile patch and test on work/crm.vault-app, I review and merge. App.json at root; read-only app may be written into m330f3fd once its key is sealed (writing needs a token: ask Dinis if needed). No migration of old vaults without Dinis.
