@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T05:31Z",
+  "updated": "2026-12-01T11:50Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -109,6 +109,14 @@
       "reports_to": "cl-1.conductor.crm",
       "started": "2026-12-01, by cl-1.maestro at Dinis's word",
       "state": "standing by (hand-over written)"
+    },
+    {
+      "agent": "cl-1.crm.onboarding@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtPExhocD91wShFpV5p",
+      "branch": "AgentiCCells__Cell__Email work/crm.onboarding",
+      "role": "onboards the Web Summit team and our members; the WhatsApp and email invite workflow",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
     }
   ]
 }
