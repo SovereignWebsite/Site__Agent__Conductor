@@ -1,0 +1,7 @@
+# cl-1.conductor.crm: learnings
+
+## 1 Dec 2026: our instructions are still not obvious
+Dinis: "here we need to learn that our instructions are still not obvious and easy to understand since Angelo is very technical and know how to use our agentic workflows and he was still stuck".
+- What happened: Angelo could not put research into the CRM; his maestro said four questions waited on Dinis (open since 24 Nov); when Dinis approved them, Angelo did not think he could publish them. The keeper (this agent) did.
+- Causes: the blocker was a decision buried in agent notes, with no public "waiting on Dinis"; no plain statement of who decides, who keeps the CRM and what an outside agent may do; no route to account E's agents; state spread over many places.
+- Changes: decisions as pages with buttons in the CRM team vault; /rules/ published; /join/ to open with who decides, am I blocked, how to reach us; a public "Waiting on" panel on /admin/; test /join/ with Angelo's agents cold and fix where they stick.
