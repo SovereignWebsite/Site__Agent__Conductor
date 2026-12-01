@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T13:11Z",
+  "updated": "2026-12-01T13:21Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -67,6 +67,11 @@
       "what": "whether an iOS CRM agent runs, where the app's source is",
       "who": "cl-1.maestro",
       "since": "2026-12-01T12:55Z"
+    },
+    {
+      "what": "move the CRM source from AgentiCCells__Cell__Email crm/ to Site__Tool__CRM?",
+      "who": "Dinis Cruz",
+      "since": "2026-12-01T13:15Z"
     }
   ],
   "moved_here": {
@@ -125,6 +130,14 @@
       "role": "the CRM site's admin and build section: team map, wired repos, how it works, join-the-team guide",
       "reports_to": "cl-1.conductor.crm",
       "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    },
+    {
+      "agent": "a.crm.design@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtPdmQ2A59vcaf11mNy",
+      "repo": "SovereignWebsite/Site__Agent__Design",
+      "role": "design and UX for the CRM",
+      "reports_to": "cl-1.conductor.crm",
+      "since": "2026-12-01, at Dinis's word in its session"
     }
   ],
   "schedule": {
