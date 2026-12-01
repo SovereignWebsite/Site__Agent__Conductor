@@ -53,3 +53,6 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 
 ## 1 Dec, 00:32 UTC
 - Dinis: keep m330f3fd. "That's not a problem because this CRM team vault, most likely we're actually going to publish it publicly. For reference, you're never going to have access to a key that has confidential data because we will do that only from the website." So: everything in the CRM team vault must be fit to publish.
+
+## 1 Dec, 00:36 UTC
+- Dinis: "let cl-1.maestro seal it to my Chrome key". Asked cl-1.maestro: browser format, QR in its session, key text from Dinis there, fingerprint checked.

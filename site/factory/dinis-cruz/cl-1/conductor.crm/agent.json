@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T00:32Z",
+  "updated": "2026-12-01T00:36Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -54,9 +54,9 @@
       "since": "2026-11-30T23:55Z"
     },
     {
-      "what": "his Chrome public key code (You page, Copy as text), and a way past the permission check that refuses unlocking my signing key for the browser-format seal",
-      "who": "Dinis Cruz",
-      "since": "2026-12-01T00:25Z"
+      "what": "seal the CRM team key to Dinis's Chrome key (his word, 1 Dec about 00:35 UTC) and give him the QR in its session",
+      "who": "cl-1.maestro (asks Dinis for his Chrome key text)",
+      "since": "2026-12-01T00:36Z"
     }
   ],
   "moved_here": {
