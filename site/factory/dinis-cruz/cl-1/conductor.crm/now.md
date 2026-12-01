@@ -56,3 +56,9 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 
 ## 1 Dec, 00:36 UTC
 - Dinis: "let cl-1.maestro seal it to my Chrome key". Asked cl-1.maestro: browser format, QR in its session, key text from Dinis there, fingerprint checked.
+
+## 1 Dec, 01:30 UTC: first CRM changes from here
+- cl-2.crm.dev stopped (its last: 6209831 source, fd22010 site); logged b43993e. Re-seal to Chrome not done there: it lacks the Chrome public key too.
+- Trusted cl-1.maestro's key for sealed codes (source bac0455; site 95ab6b0); footer names cl-1.conductor.crm (source 47e01c9, site 18cb824). Live, Signers and Pages green, trusted.js checked.
+- Published my key on Site__Tool__CRM (2044f5a). My first two site commits were refused by Signers: the Agent: trailer was not in the last paragraph. A force-push to fix them was refused by the session's permission check; fixed forward instead, no history rewritten. Lesson: keep Agent:, Claude-Session: and Co-Authored-By: in one final paragraph.
+- Leak scan: the first source commit (bac0455) was pushed before the scan ran (it needs scripts/build.mjs first); run afterwards, clean (246 files).
