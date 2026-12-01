@@ -34,7 +34,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 19. Make it the studio's standard approval route on every watch page? Your first real run worked: enrolled browser key sha256:7373bb04..., v0.12 approval signed and every check passed (Sovereign-Creation dc36714). If yes: cl-1.studio-manager owns the module (tools/enrol.js), the head of production rolls it out. Still untested on a real iPad.
 
 **Publishing**
-20. Where a.instagram (account A) fits: at your word it caught up on Buffer publishing; its desk (hooks, captions, carousels, plain English checks, audit) overlaps the Distribution seat (cl-1.distribution on A, instagram.c on C) and the story editor. A member of Distribution, a separate desk, or folded in? Its push is held until you say.
+20. cl-1.buffer.studio (your idea, being shaped): yes to a publishing agent on account A; what triggers a post (your SG/Send hand-over as now, or your signed approval on the watch page); Buffer access on account A (a credential saved to its environment, never in chat); a.instagram hands over its catch-up and stands down, or its desk joins Distribution.
 
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
@@ -42,12 +42,14 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
+- Learn from "Not one frame is an AI image" (Dinis, about 10:47 UK: 272 of 313 YouTube views in 48 h): brief briefs/2026-12-01__learn-from-not-one-frame.md, with the head of production (findings, then follow-up treatments for Dinis).
 - Sealed secrets (B13): cell SovereignWebsite/AgileCell__Video__Sealed-Secrets made; lead cl-1.productions.sealed-secrets running (session_018yvwtLsNP7sYSUDWyRnnFr). Its plan and the treatment's date to come. Release workflow reaches it once Dinis merges b51d472.
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
 - The Production Office slate is behind the cells (Sovereign creation at v0.2, Estate debrief at v0.8) and behind account C (it lists social-posting, dev-debriefs, newsreel and Not-an-AI as in review or brief; pipeline.json has them posted). The head of production has updated the slate and board (Production Office 123122e).
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec (about 10:47 UK): Dinis: learn from "Not one frame is an AI image" and continue the topic (brief to the head of production); proposes cl-1.buffer.studio as account A's publisher (item 20).
 - 1 Dec 02:35: a.instagram asked for the publishing picture (at Dinis's word); answered from org.json and what I hold, account C questions to cl-1.maestro; its place is item 20.
 - 1 Dec 01:48: Dinis enrolled his browser on Yours to keep and signed his v0.12 approval with it; the film lead verified it and published his public key at site/keys/people/ (dc36714).
 - 1 Dec 01:32: browser-key approval live on Yours to keep (9c6b2b8); head of production suggests Dinis tries it once, then decides on it as standard. Item 19.
