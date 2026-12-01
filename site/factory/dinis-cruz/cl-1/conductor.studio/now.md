@@ -33,6 +33,9 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 **Approval by browser key**
 19. Make it the studio's standard approval route on every watch page? Your first real run worked: enrolled browser key sha256:7373bb04..., v0.12 approval signed and every check passed (Sovereign-Creation dc36714). If yes: cl-1.studio-manager owns the module (tools/enrol.js), the head of production rolls it out. Still untested on a real iPad.
 
+**Publishing**
+20. Where a.instagram (account A) fits: at your word it caught up on Buffer publishing; its desk (hooks, captions, carousels, plain English checks, audit) overlaps the Distribution seat (cl-1.distribution on A, instagram.c on C) and the story editor. A member of Distribution, a separate desk, or folded in? Its push is held until you say.
+
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
@@ -45,6 +48,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 02:35: a.instagram asked for the publishing picture (at Dinis's word); answered from org.json and what I hold, account C questions to cl-1.maestro; its place is item 20.
 - 1 Dec 01:48: Dinis enrolled his browser on Yours to keep and signed his v0.12 approval with it; the film lead verified it and published his public key at site/keys/people/ (dc36714).
 - 1 Dec 01:32: browser-key approval live on Yours to keep (9c6b2b8); head of production suggests Dinis tries it once, then decides on it as standard. Item 19.
 - 1 Dec 01:30: sealed-secrets treatment v0.3 (dca6811) follows Dinis's scope; with the content owner; final counter-example wording due about 06:00.
