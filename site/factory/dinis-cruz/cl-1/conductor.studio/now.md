@@ -36,6 +36,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
+- Watch-page approval by browser key (cl-1.maestro, 01:21, for awareness): cl-1.productions.sovereign-creation is building the CRM's browser-key enrolment on its watch page, so Dinis's approvals are signed by a per-domain browser key. Once it works there: propose it to Dinis as the studio's standard approval route (head of production to roll out). Same technique as the sealed-secrets films.
 - Sealed secrets (B13): Dinis approved the names (01:21); cl-1.maestro to have the Factory make AgileCell__Video__Sealed-Secrets and start cl-1.productions.sealed-secrets. Waiting for the cell and the lead's session id.
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
 - The Production Office slate is behind the cells (Sovereign creation at v0.2, Estate debrief at v0.8) and behind account C (it lists social-posting, dev-debriefs, newsreel and Not-an-AI as in review or brief; pipeline.json has them posted). The head of production has updated the slate and board (Production Office 123122e).
