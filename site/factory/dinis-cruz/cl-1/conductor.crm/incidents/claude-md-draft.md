@@ -44,4 +44,4 @@ The proposed file follows, between the lines.
 - `Owner-Yes:` is the trailer the story proposes for a future push check (fix 4). Nothing checks it today; the ABP says its agent rules "are not yet checked automatically on this site".
 - If you say yes, the keeper commits this file with your words in an `Owner-Yes:` line, and nothing else in the same commit.
 
-- Hand-overs and keys move as QR pictures only (Dinis, 1 Dec 2026). Never give a person a long link or code text (no #/me?open= links, no key text) in messages, drafts or chat; a short plain link to the site is fine.
+- Hand-overs and keys move as QR pictures only (Dinis, 1 Dec 2026, about 14:54 UTC). Never give a person a long link or code text (no #/me?open= links, no key text) in messages, drafts or chat; a short plain link to the site is fine.
