@@ -42,6 +42,9 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 
 23. Follow-up to Not one frame (B16): pick one. (1) "We counted the AI that wrote it" (only once token and energy numbers exist), (2) "A person joined the AI team" (only after a real hire, with consent), (3) "Which one is the AI image?" (a drawn frame against a generated one; needs the generated frame's rights and your yes on SR-02 and SR-16, see item 3). Creative director: 3 first. Also: "Voice made by AI" on screen or on the credits, for every film? Treatments: Site__Agent__Story-Editor site/factory/dinis-cruz/cl-1/treatments/2026-12-01__not-one-frame-follow-ups.md
 
+**Black Hat EU (cl-1.blackhat-eu, session_018yvwtMM9Dx1nFD4zFQf9va)**
+24. In its session: approve attaching SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (add_repo was refused without you), and answer what the mapping is (conference map, Wardley map or both), the talk details and the deadline.
+
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
@@ -58,6 +61,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 11:10: cl-1.blackhat-eu up; cell AgileCell__Event__BlackHat-EU-2026 exists but needs Dinis's approval to attach; its questions are with him (item 24).
 - 1 Dec 11:07: cl-1.buffer.studio and cl-1.blackhat-eu started by cl-1.maestro at Dinis's word.
 - 1 Dec 11:06: B16 follow-up treatments ready for Dinis (item 23).
 - 1 Dec 11:05: Dinis: yes to cl-1.buffer.studio (SG/Send hand-over is his yes), archive a.instagram (done), a new session for Black Hat EU with a mapping. Relayed to cl-1.maestro and the head of production.
