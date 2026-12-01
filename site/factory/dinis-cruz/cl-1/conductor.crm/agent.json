@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T01:32Z",
+  "updated": "2026-12-01T01:40Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -52,11 +52,6 @@
       "what": "cl-2.crm.dev stopped (b43993e); its Chrome re-seal of Our work and Team contacts waits on Dinis's Chrome key text",
       "who": "cl-2.crm.dev / Dinis Cruz",
       "since": "2026-11-30T23:55Z"
-    },
-    {
-      "what": "seal the CRM team key to Dinis's Chrome key (his word, 1 Dec about 00:35 UTC) and give him the QR in its session",
-      "who": "cl-1.maestro (asks Dinis for his Chrome key text)",
-      "since": "2026-12-01T00:36Z"
     }
   ],
   "moved_here": {
@@ -70,7 +65,11 @@
       "made": "2026-11-30T23:58Z",
       "basis": "Dinis, 30 Nov about 15:55 UTC: start a new CRM team vault; key to cl-1.maestro for storage",
       "contents": "9 board items (3 accounts, 5 decisions, team), 10 people (Dinis and 9 agents, twin addresses on twin.example.org); no private data",
-      "note": "Key stored by cl-1.maestro (0600). Its decrypt echoed the key into its own session output; Dinis, 1 Dec about 00:30 UTC: not a problem, the vault will most likely be published publicly. Keep its contents fit to publish."
+      "note": "Key stored by cl-1.maestro (0600). Its decrypt echoed the key into its own session output; Dinis, 1 Dec about 00:30 UTC: not a problem, the vault will most likely be published publicly. Keep its contents fit to publish.",
+      "sealed_to": [
+        "cl-1.maestro (sgit, enc sha256:7b84926cc96c79ee), 1 Dec 00:22 UTC",
+        "Dinis's Chrome key sha256:44de94420ec87df0, by cl-1.maestro with seal-for.mjs, 1 Dec about 01:36 UTC, 7-day expiry"
+      ]
     }
   ],
   "rules_from_dinis": [
