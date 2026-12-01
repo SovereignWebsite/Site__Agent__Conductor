@@ -30,19 +30,22 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 16. cl-1.distribution: who queues in Buffer, the platform list, read access to the Studio, the split with instagram.c.
 17. cl-1.studio-manager: the 500 KB rule's scope in Site__Agent__Studio: site/productions only, or all of site/ (16 files over it).
 
+**Approval by browser key**
+19. Try it once on Yours to keep: enrol your browser on https://sovereign-creation.video.cells.sovereignweb.site/video/ (its QR to the film lead, the lead's QR back), then sign your v0.12 approval with it. Live since Sovereign-Creation 9c6b2b8, tested end to end in headless Chromium, not yet on a real iPad. Then decide whether it is the studio's standard (cl-1.studio-manager would own it).
+
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
-- Watch-page approval by browser key (cl-1.maestro, 01:21, for awareness): cl-1.productions.sovereign-creation is building the CRM's browser-key enrolment on its watch page, so Dinis's approvals are signed by a per-domain browser key. Once it works there: propose it to Dinis as the studio's standard approval route (head of production to roll out). Same technique as the sealed-secrets films.
 - Sealed secrets (B13): cell SovereignWebsite/AgileCell__Video__Sealed-Secrets made; lead cl-1.productions.sealed-secrets running (session_018yvwtLsNP7sYSUDWyRnnFr). Its plan and the treatment's date to come. Release workflow reaches it once Dinis merges b51d472.
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
 - The Production Office slate is behind the cells (Sovereign creation at v0.2, Estate debrief at v0.8) and behind account C (it lists social-posting, dev-debriefs, newsreel and Not-an-AI as in review or brief; pipeline.json has them posted). The head of production has updated the slate and board (Production Office 123122e).
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:32: browser-key approval live on Yours to keep (9c6b2b8); head of production suggests Dinis tries it once, then decides on it as standard. Item 19.
 - 1 Dec 01:30: sealed-secrets treatment v0.3 (dca6811) follows Dinis's scope; with the content owner; final counter-example wording due about 06:00.
 - 1 Dec 01:30: sealed-secrets treatment v0.1/v0.2 drafted (film/treatment.md); content owner's read by 06:00, then the counter-example wording for Dinis. Pointed the lead at the parts outside Dinis's scope (Agile Cell foundation in scenes 1 and 4, the enrolment option).
 - 1 Dec 01:24: Dinis scoped sealed-secrets films 1 and 2 to one question: how our agents share secrets with PKI and QR codes; the rest later. Added to the go note; item 19 (enrolment footage) falls away for these films.
