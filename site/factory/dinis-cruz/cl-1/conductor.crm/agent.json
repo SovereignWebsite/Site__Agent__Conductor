@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T02:56Z",
+  "updated": "2026-12-01T03:06Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -52,6 +52,16 @@
       "what": "paste the Our work and Team contacts QRs (in cl-1.maestro's session) on the You page; iPad hand-overs (expire 2 Dec about 01:51 UTC); the five decisions",
       "who": "Dinis Cruz",
       "since": "2026-12-01T01:50Z"
+    },
+    {
+      "what": "who keeps the Gmail tool and their answer to the plan (centre of gravity, versioned gmail module, save to vault)",
+      "who": "cl-1.maestro, then the Gmail tool's keeper and the Email Cell mail agent",
+      "since": "2026-12-01T03:05Z"
+    },
+    {
+      "what": "EmailFS agent inbox proposal",
+      "who": "cl-1.crm.vault-app",
+      "since": "2026-12-01T03:05Z"
     }
   ],
   "moved_here": {

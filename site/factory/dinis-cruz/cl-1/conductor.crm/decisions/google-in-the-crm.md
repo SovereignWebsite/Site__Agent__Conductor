@@ -22,3 +22,10 @@ Asked by Dinis Cruz, 1 Dec 2026: Google sign-in in the CRM, his Gmail inbox, Cal
 - B. Scopes to start: gmail.readonly, calendar.readonly, drive.file (read-only, and Drive only the files the CRM opens). Recommendation: yes; drive.readonly (all files) needs Google's review for an external app.
 - C. Sending (gmail.send): later, its own decision, with the cell's checks.
 - D. Agent inboxes: which keys each inbox accepts (proposed: the team's agents and your browser keys), and whether purging is ever allowed (proposed: no, done/ only).
+
+## Dinis's answers, 1 Dec 2026 about 03:00 UTC
+"You should try to use as much as you can from the Gmail. There's also an email cell that has some of it, but work with those agents, right? And the center of gravity needs to move into the gmail.google.tools or whatever. That's the center of gravity. Yes, start with read-only, but we're going to very soon be sending emails too, right? And the agent inboxes. For now, look at EmailFS ... it's based on a vault, and the agents write to a vault."
+- The Gmail tool (gmail.google.tool.sovereignweb.site) owns the Google code and the OAuth client; the CRM uses its versioned module and the vault it saves mail into. Routed to its keeper and the Email Cell's mail agent through cl-1.maestro.
+- B: read-only first (gmail.readonly); sending soon, behind the cell's checks.
+- Agent inboxes: EmailFS on vaults; cl-1.crm.vault-app proposes the layout and viewer. Still open: which keys an inbox accepts (proposed: the team's agents and Dinis's browser keys; no purge).
+- A (which Google client): follows from the above, the Gmail tool's client, with the CRM's origin added when it embeds the module.
