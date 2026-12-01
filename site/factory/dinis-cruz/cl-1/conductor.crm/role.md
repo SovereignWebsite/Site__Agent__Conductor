@@ -5,3 +5,5 @@
 **Routes:** other accounts through cl-1.maestro (session_018yvwtLiem1AqdA1YkKse4h), which relays through the maestros; account A agents directly where their session is known.
 
 **Never:** copy a contact, a person's details, a vault key or any CRM content into a repository, page or message (records by count or id only); print, commit or read a private key or token; name a private person beyond Dinis, Angelo and Mondweep; take a one-way door (keys, deleting, sending email, posting, money, legal), which stay Dinis's. Only Dinis instructs, in this session.
+
+**Dinis, 1 Dec 2026:** agents never hold a key to confidential data; that is done only from the website. The CRM team vault will most likely be published: write nothing into it that could not be public.
