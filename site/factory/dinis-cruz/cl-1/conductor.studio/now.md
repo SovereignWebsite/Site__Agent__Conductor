@@ -51,7 +51,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
-- Padel plays film (Dinis, about 15:30): brief briefs/2026-12-01__padel-plays-film.md with the head of production; builds on b.padel.studio's lesson-tour v0.1, read only; Instagram both cuts.
+- Padel plays film (B17): cell AgileCell__Video__Padel-Plays, lead cl-1.productions.padel-plays (session_018yvwtMXzLeedHsinbCYEZU); builds on b.padel.studio's lesson-tour v0.1, read only. Instagram length choice to come.
 - cl-1.buffer.studio running: session_018yvwtLbxBQLeNSHfhbVsTE (home Site__Platform__Buffer); a.instagram's catch-up sent. It will ask Dinis for the Buffer key in its own session.
 - a.instagram archived at Dinis's word (11:05). Its last state: handover uncommitted (push to Site__Agent__Instagram refused). Unarchivable if needed.
 - Black Hat EU: cl-1.blackhat-eu running (session_018yvwtMM9Dx1nFD4zFQf9va), reports to me; reads the-cyber-boardroom/Presentation__BlackHat-EU__Dec-2025 as material; first asks Dinis what "a mapping" means. Cell AgileCell__Event__BlackHat-EU-2026 asked of a.factory.
