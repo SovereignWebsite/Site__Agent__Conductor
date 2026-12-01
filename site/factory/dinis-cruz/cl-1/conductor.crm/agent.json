@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T13:31Z",
+  "updated": "2026-12-01T13:40Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -138,6 +138,46 @@
       "role": "design and UX for the CRM",
       "reports_to": "cl-1.conductor.crm",
       "since": "2026-12-01, at Dinis's word in its session"
+    },
+    {
+      "agent": "cl-1.crm.design@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtLvEGe871qW3wdm4Fh",
+      "repo": "SovereignWebsite/Site__Agent__Design",
+      "role": "design and UX (takes over from a.crm.design)",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    },
+    {
+      "agent": "cl-1.crm.sherpa@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtQTgDLi3JRnZFymy7Y",
+      "repo": "SovereignWebsite/Site__Agent__Sherpa",
+      "role": "guides new users and agents",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    },
+    {
+      "agent": "cl-1.crm.librarian@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtM3QNQoDCHwziwCfj1",
+      "repo": "SovereignWebsite/Site__Agent__Librarian",
+      "role": "the CRM guidance index",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    },
+    {
+      "agent": "cl-1.crm.ontologist@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtMVjeCXSkAtAm9RULD",
+      "repo": "SovereignWebsite/Site__Agent__Ontologist",
+      "role": "one vocabulary for the CRM",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    },
+    {
+      "agent": "cl-1.crm.qa@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtP7unwcy3KRmZRA9ys",
+      "repo": "SovereignWebsite/Site__Agent__QA",
+      "role": "QA and triage of users' issues and bugs",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
     }
   ],
   "schedule": {
