@@ -170,6 +170,20 @@
       "role": "QA and triage of users' issues and bugs",
       "reports_to": "cl-1.conductor.crm",
       "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    },
+    {
+      "agent": "cl-1.crm.pm@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtM36Wsa4GTf4WGi5Jc",
+      "role": "project manager: tracks the board in m330f3fd, chases owners, makes every question for Dinis a decision in the CRM",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.conductor.crm at Dinis's word"
+    },
+    {
+      "agent": "cl-1.crm.historian@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtLPGvyYpmjoqnsgWz7",
+      "role": "keeps the living history every agent starts from, and the root-cause log of mistakes",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.conductor.crm at Dinis's word"
     }
   ],
   "schedule": {
