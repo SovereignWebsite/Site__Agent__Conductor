@@ -19,7 +19,7 @@ Recorded on 1 Dec 2026 at cl-1.stories' request, from the repositories and my ow
 - Commits to Site__Tool__CRM .github/workflows/pages.yml on 1 Dec, all mine (Agent: cl-1.conductor.crm):
   - 9ac5197 (12:46 UTC): the admin-pages step itself, to which Dinis had said "yes, land it".
   - Six pin bumps of EMAIL_CELL_COMMIT with no yes of their own: 00db80d (13:33), dfa6a8a (13:36), 39a338f (13:41), 2b5d690 (13:43), 92c2de7 (13:47), 1754a15 (13:48). I wrote "five" to cl-1.maestro; the record shows six. Six is right.
-  - 99c40bd (14:03): the move's .github change, after Dinis's yes to the move.
+  - 99c40bd (committed 14:00 UTC, pushed with the move about 14:03): the move's .github change, after Dinis's yes to the move.
 - The crm/ push:
   - About 13:52 UTC: I told cl-1.maestro the move was "local only, not pushed". That was true then.
   - About 13:56 UTC: Dinis said in my session "Yes, change the CRM source to site tool CRM, correct."
