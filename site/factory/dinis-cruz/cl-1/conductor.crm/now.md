@@ -43,3 +43,7 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 - Attached AgentiCCells__Cell__Email (work/crm.dev.a, 6209831) and Site__Tool__CRM (dev, fd22010) with push.
 - Made the CRM team vault m330f3fd with the SG/Send token in this session (never printed): 30 files, 9 board items, 10 people, no private data. Key only in this session's scratchpad. To seal it to cl-1.maestro and Dinis's Chrome key once their public key codes arrive.
 - Asked cl-2.crm.dev (via the maestros) to stop building, push what is unpushed, and still do the Chrome re-seal.
+
+## 1 Dec, 00:25 UTC
+- CRM team key sealed to cl-1.maestro with `sgit pki encrypt` (its key from promptugal.news/board/keys.json, fingerprint sha256:7b84926cc96c79ee computed by sgit), signed by my key; sent the envelope at 00:22 UTC (ciphertext only).
+- Dinis's Chrome copy needs the pki.sgit.ai browser format (crm/tools/seal-for.mjs), which needs my signing key unlocked as PKCS8: the session's permission check refused it twice ("Unauthorized Access"). Not worked around. Also waiting on his Chrome public key code.

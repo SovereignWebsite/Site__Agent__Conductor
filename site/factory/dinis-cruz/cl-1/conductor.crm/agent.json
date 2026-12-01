@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T00:00Z",
+  "updated": "2026-12-01T00:25Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -49,14 +49,19 @@
       "since": "2026-11-30T23:12Z"
     },
     {
-      "what": "public key codes of Dinis's Chrome key (sha256:44de94420ec87df0) and cl-1.maestro's (sha256:7b84926cc96c79ee), to seal the CRM team vault key",
-      "who": "cl-1.maestro",
-      "since": "2026-11-30T23:55Z"
-    },
-    {
       "what": "stop building, push unpushed work, last commit; still do the Chrome re-seal",
       "who": "cl-2.crm.dev, via cl-1.maestro and maestro.b",
       "since": "2026-11-30T23:55Z"
+    },
+    {
+      "what": "confirm the CRM team key (sgit envelope, sent 00:22 UTC) is stored and opens",
+      "who": "cl-1.maestro",
+      "since": "2026-12-01T00:22Z"
+    },
+    {
+      "what": "his Chrome public key code (You page, Copy as text), and a way past the permission check that refuses unlocking my signing key for the browser-format seal",
+      "who": "Dinis Cruz",
+      "since": "2026-12-01T00:25Z"
     }
   ],
   "moved_here": {
