@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T02:40Z",
+  "updated": "2026-12-01T02:45Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -54,9 +54,9 @@
       "since": "2026-12-01T01:50Z"
     },
     {
-      "what": "start the vault-app agent (Dinis, 1 Dec about 02:30 UTC) and send its session id",
-      "who": "cl-1.maestro",
-      "since": "2026-12-01T02:35Z"
+      "what": "its folder-per-person layout proposal, before it writes",
+      "who": "cl-1.crm.vault-app (session_018yvwtQBXcarnLpCCZWDLrF)",
+      "since": "2026-12-01T02:00Z"
     }
   ],
   "moved_here": {
@@ -80,5 +80,15 @@
   ],
   "rules_from_dinis": [
     "1 Dec 2026 about 00:30 UTC: \"you're never going to have access to a key that has confidential data because we will do that only from the website.\""
+  ],
+  "team": [
+    {
+      "agent": "cl-1.crm.vault-app@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtQBXcarnLpCCZWDLrF",
+      "branch": "AgentiCCells__Cell__Email work/crm.vault-app",
+      "role": "the CRM vault as a self-contained app: viewers per record type, a folder per person",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+    }
   ]
 }
