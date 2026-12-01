@@ -30,19 +30,23 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 16. cl-1.distribution: who queues in Buffer, the platform list, read access to the Studio, the split with instagram.c.
 17. cl-1.studio-manager: the 500 KB rule's scope in Site__Agent__Studio: site/productions only, or all of site/ (16 files over it).
 
+**Sealed secrets**
+19. May your first browser-key enrolment on the Yours to keep page be recorded as footage (QRs redrawn)? And is browser approval film 2's closing beat or its own short?
+
 **Releases**
-18. a.factory's release workflow (your go, board B12): merge its release.yml branch, then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
+18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
 - Watch-page approval by browser key (cl-1.maestro, 01:21, for awareness): cl-1.productions.sovereign-creation is building the CRM's browser-key enrolment on its watch page, so Dinis's approvals are signed by a per-domain browser key. Once it works there: propose it to Dinis as the studio's standard approval route (head of production to roll out). Same technique as the sealed-secrets films.
-- Sealed secrets (B13): Dinis approved the names (01:21); cl-1.maestro to have the Factory make AgileCell__Video__Sealed-Secrets and start cl-1.productions.sealed-secrets. Waiting for the cell and the lead's session id.
+- Sealed secrets (B13): cell SovereignWebsite/AgileCell__Video__Sealed-Secrets made; lead cl-1.productions.sealed-secrets running (session_018yvwtLsNP7sYSUDWyRnnFr). Its plan and the treatment's date to come. Release workflow reaches it once Dinis merges b51d472.
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
 - The Production Office slate is behind the cells (Sovereign creation at v0.2, Estate debrief at v0.8) and behind account C (it lists social-posting, dev-debriefs, newsreel and Not-an-AI as in review or brief; pipeline.json has them posted). The head of production has updated the slate and board (Production Office 123122e).
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:25: sealed-secrets cell and lead up (cl-1.maestro). Browser-key approval seen as the agent-to-browser variation; head of production, the sealed-secrets lead and the Yours to keep lead told (and pointed at cl-1.conductor.crm).
 - 1 Dec 01:21: Dinis: "yes, go with those names"; passed to cl-1.maestro and cl-1.head-of-production.
 - 1 Dec 01:20: head of production staffed sealed-secrets (B13): proposed cell and lead with cl-1.maestro; seats story editor, art director, audience panel, creative director, studio manager; first milestone the treatment of both films.
 - 1 Dec 01:20: Dinis: "yes, films 1 and 2 on account A" (QR handover). Go note briefs/2026-12-01__qr-pki-handover__go.md; handed to cl-1.head-of-production.

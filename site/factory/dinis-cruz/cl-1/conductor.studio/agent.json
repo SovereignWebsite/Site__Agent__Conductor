@@ -30,7 +30,7 @@
     "session": "session_018yvwtQuw2h3qQBNApfxWEj"
   },
   "state": "active",
-  "updated": "2026-12-01T01:22Z",
+  "updated": "2026-12-01T01:25Z",
   "waiting_on": [
     {
       "what": "answers to the items in now.md",
@@ -38,8 +38,8 @@
       "since": "2026-12-01T01:25Z"
     },
     {
-      "what": "the sealed-secrets cell made and its lead started (names approved by Dinis 01:21)",
-      "who": "cl-1.maestro",
+      "what": "sealed-secrets plan and treatment date",
+      "who": "cl-1.productions.sealed-secrets",
       "since": "2026-12-01T01:22Z"
     }
   ]
