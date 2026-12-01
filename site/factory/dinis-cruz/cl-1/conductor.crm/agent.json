@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T03:06Z",
+  "updated": "2026-12-01T03:52Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -62,6 +62,11 @@
       "what": "EmailFS agent inbox proposal",
       "who": "cl-1.crm.vault-app",
       "since": "2026-12-01T03:05Z"
+    },
+    {
+      "what": "start cl-1.crm.llm (Dinis, 1 Dec about 03:20 UTC) and send its session id",
+      "who": "cl-1.maestro",
+      "since": "2026-12-01T03:25Z"
     }
   ],
   "moved_here": {
