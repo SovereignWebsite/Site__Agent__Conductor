@@ -30,12 +30,12 @@
     "session": "session_018yvwtQuw2h3qQBNApfxWEj"
   },
   "state": "active",
-  "updated": "2026-12-01T01:20Z",
+  "updated": "2026-12-01T01:25Z",
   "waiting_on": [
     {
-      "what": "the current state of production and the deduplicated list of what waits on Dinis",
-      "who": "cl-1.head-of-production",
-      "since": "2026-12-01T00:58Z"
+      "what": "answers to the 17 items in now.md",
+      "who": "Dinis Cruz",
+      "since": "2026-12-01T01:25Z"
     }
   ]
 }
