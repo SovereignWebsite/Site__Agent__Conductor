@@ -1,5 +1,7 @@
 # Decision: a.feedback's access requests
 
+**Due:** 2026-12-02
+
 **What it is.** a.feedback asks for the zxehwe8t read key (to drain CRM requests, 09:07 to 17:07 UK on weekdays) and write access to Our work (yiy6okw9, non-confidential). Its public key: Site__Agent__Feedback site/keys/a.feedback.json (dev 3c1c14b), encryption sha256:090e0e338234fdcc, signing sha256:db40c4acf3181712; to be checked before sealing.
 
 **Options**

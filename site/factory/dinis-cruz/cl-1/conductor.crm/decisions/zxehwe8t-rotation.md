@@ -1,5 +1,7 @@
 # Decision: rotate the zxehwe8t enum key
 
+**Due:** 2026-12-02
+
 **What it is.** zxehwe8t is the CRM Requests inbox (the lane people write requests into). At hand-over on 25 Nov, crm.dev.a printed the first 12 characters of its enum key to its own session output (not committed) and recommended rotating it. Its keys are held only in crm.dev.a's container on account A, which is winding down.
 
 **Options**

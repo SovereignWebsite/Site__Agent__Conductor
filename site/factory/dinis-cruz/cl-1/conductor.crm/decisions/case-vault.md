@@ -1,5 +1,7 @@
 # Decision: cl-2.crm.dev's case-vault design
 
+**Due:** 2026-12-03
+
 **What it is.** How the onboarding hot list holds customers. A vault key opens a whole vault, so visibility is by vault, not by field:
 - a contacts vault: names and contacts by case id, Dinis's browser keys only;
 - a case vault: no names, random case ids, nine stages (invited, qr-sent, uploads-in, consent-recorded, designs-ready, design-picked, live, editing, paused); held by Dinis, b.onboarding and cl-2.crm.dev;
