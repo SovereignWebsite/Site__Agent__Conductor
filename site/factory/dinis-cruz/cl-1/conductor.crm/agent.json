@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T04:56Z",
+  "updated": "2026-12-01T05:06Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -98,7 +98,8 @@
       "branch": "AgentiCCells__Cell__Email work/crm.vault-app",
       "role": "the CRM vault as a self-contained app: viewers per record type, a folder per person",
       "reports_to": "cl-1.conductor.crm",
-      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word",
+      "state": "standing by (hand-over written)"
     },
     {
       "agent": "cl-1.crm.llm@SovereignWebsite.dinis",
@@ -106,7 +107,8 @@
       "branch": "AgentiCCells__Cell__Email work/crm.llm",
       "role": "LLM in the browser: a panel to ask the open vault, summaries, narration",
       "reports_to": "cl-1.conductor.crm",
-      "started": "2026-12-01, by cl-1.maestro at Dinis's word"
+      "started": "2026-12-01, by cl-1.maestro at Dinis's word",
+      "state": "standing by (hand-over written)"
     }
   ]
 }
