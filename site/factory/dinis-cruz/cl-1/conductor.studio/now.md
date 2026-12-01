@@ -14,7 +14,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 4. ABP film: notes on treatment v0.3, section 7.
 5. sgit film 1: 7 or 9 beats; horizontal or vertical first.
 6. locked-in-code: treatment v2, for your yes.
-7. QR handover films 3 and 4 (not yet made): whether the registry publishes its add-on and a redacted log, so the refusals and the recovery have public sources. (Films 1 and 2: your yes, 01:18; with the head of production. The treatment will come back to you on the counter-example wording.)
+7. Sealed secrets: whether the registry publishes its add-on and a redacted log (film 2's Phase 3, the real case, has no public source without it; else the lead builds a fallback from the public tool only; also unlocks films 3 and 4). The counter-example wording follows after the content owner's read, by 06:00.
 
 **Keys and permissions**
 8. The media vault keys: cl-1.distribution's decrypt was refused by its permission check (allow it, or have cl-1.maestro open the vault); the Sovereign creation lead asks yes or no on sealing its vault key to cl-1.distribution.
@@ -43,6 +43,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:30: sealed-secrets treatment v0.1/v0.2 drafted (film/treatment.md); content owner's read by 06:00, then the counter-example wording for Dinis. Pointed the lead at the parts outside Dinis's scope (Agile Cell foundation in scenes 1 and 4, the enrolment option).
 - 1 Dec 01:24: Dinis scoped sealed-secrets films 1 and 2 to one question: how our agents share secrets with PKI and QR codes; the rest later. Added to the go note; item 19 (enrolment footage) falls away for these films.
 - 1 Dec 01:25: sealed-secrets cell and lead up (cl-1.maestro). Browser-key approval seen as the agent-to-browser variation; head of production, the sealed-secrets lead and the Yours to keep lead told (and pointed at cl-1.conductor.crm).
 - 1 Dec 01:21: Dinis: "yes, go with those names"; passed to cl-1.maestro and cl-1.head-of-production.
