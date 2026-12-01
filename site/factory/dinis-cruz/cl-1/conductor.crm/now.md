@@ -1,9 +1,9 @@
-# cl-1.conductor.crm: now (1 Dec 2026, 18:48 UTC)
+# cl-1.conductor.crm: now (1 Dec 2026, 20:55 UTC)
 
 I am the CRM's conductor, keeper and developer (Dinis, 30 Nov). Tasks and to-dos live as board items in the CRM team vault (m330f3fd), not here; the board's summary is m330f3fd pm/status.md, kept by cl-1.crm.pm.
 
 ## The CRM today
-- Live: https://crm.tool.sovereignweb.site. Source: Site__Tool__CRM crm/, branch dev, head fe3a2fa. CI (Pages, Signers, CRM tests) green again since the Playwright and CSP fixes.
+- Live: https://crm.tool.sovereignweb.site. Source: Site__Tool__CRM crm/, branch dev, head 42bbe0a. CI (Pages, Signers, CRM tests) green again since the Playwright and CSP fixes.
 - Landed since 15:50, all signed by me with Patch-by naming the helper:
   - #/create in three screens (org-task0081, admin-dev), with sharing a vault browser to browser (vault-app), both held behind crm.flag.share-from until Dinis answers org-dec00058; receive is keeper-only by default;
   - the demo guard on the You page (#/me?demo=member);
@@ -15,7 +15,8 @@ I am the CRM's conductor, keeper and developer (Dinis, 30 Nov). Tasks and to-dos
 - Held: the QR-only You wording (org-dec00048) and the components branch (org-dec00052).
 
 ## In flight
-- admin-dev (4): small fixes (not-found page, scroll to top, h1 first on Today) landing now; then walk 08 fixes; then demo reads; then the pages generator.
+- Landed since 18:48: /admin/pages/ (every page record by UX level), /workshop/ (Dinis's component workshop) with walk 13, the member's path (Today and Welcome now at U3; 4 pages at U3), crm.ux/1 and its built-ins (AN), the Board accent contrast fix, the guide at 129 entries.
+- admin-dev (6): per-person UX slice 1 (org-task0044, read only), then two Decisions fixes in the workshop.
 - Vault refactor: flat by default is in; the board migration (board/tasks, board/decisions) is a dry run waiting on org-dec00051.
 - Dinis's 16:57 memo: create and share a vault, streamlined, is the top priority (crm/notes/2026-12-01-create-and-share-a-vault.md).
 
