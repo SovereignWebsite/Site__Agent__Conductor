@@ -40,7 +40,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 
 22. Rules from Not one frame (creative director's wording, Site__Agent__Creative-Director reading-not-one-frame.md section 2, 9a62f7f): yes to A (cover rule) and B (every film), together or item by item; C is offered only. Rests on two readings, no numbers. Office findings/2026-12-01__not-one-frame.md.
 
-23. Follow-up to Not one frame (B16): pick one. (1) "We counted the AI that wrote it" (only once token and energy numbers exist), (2) "A person joined the AI team" (only after a real hire, with consent), (3) "Which one is the AI image?" (a drawn frame against a generated one; needs the generated frame's rights and your yes on SR-02 and SR-16, see item 3). Creative director: 3 first. Also: "Voice made by AI" on screen or on the credits, for every film? Treatments: Site__Agent__Story-Editor site/factory/dinis-cruz/cl-1/treatments/2026-12-01__not-one-frame-follow-ups.md
+23. Follow-up to Not one frame (B16): pick one. (1) "We counted the AI that wrote it" (only once token and energy numbers exist), (2) "A person joined the AI team" (only after a real hire, with consent), (3) "Which one is the AI image?" (a drawn frame against a generated one; needs the generated frame's rights and your yes on SR-02 and SR-16, see item 3). Creative director: 3 first. Treatments: Site__Agent__Story-Editor site/factory/dinis-cruz/cl-1/treatments/2026-12-01__not-one-frame-follow-ups.md
 
 **Black Hat EU (cl-1.blackhat-eu, session_018yvwtMM9Dx1nFD4zFQf9va)**
 24. In its session: approve attaching SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (add_repo was refused without you), and answer what the mapping is (conference map, Wardley map or both), the talk details and the deadline.
@@ -48,6 +48,8 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 **Padel plays (B17)**
 25. Watch v0.1 (4:20, both cuts, all six talks whole): https://padel-plays.video.cells.sovereignweb.site/film/ . Instagram: A the full film as one reel (followers only: reels over 3 min are not recommended to new audiences, Instagram Help Centre, read 1 Dec), B six reels of about 45 s, C both (lead's choice).
 26. Policy: may each cell's keeper change its five root files (now.md, board.json, backlog.json, chronicle.md, cell.json) as well as site/**? Its CLAUDE.md asks it to; its ABP does not allow it. Likely every new cell.
+
+27. "Voice made by AI": on the credits only for every film (replacing the first-3-seconds rule), or only where you've said so? Until you answer, each credits-only film is a recorded one-film exception (Estate debrief, Padel plays proceed).
 
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
@@ -66,6 +68,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 15:50: padel-plays address fails TLS for everyone so far; the lead is checking Pages and the domain.
 - 1 Dec 15:49: padel plays v0.1 built (4:20, both cuts); Instagram choice and a cell policy gap for Dinis (items 25, 26).
 - 1 Dec 15:30: Dinis: a film of the padel hub's six plays as they are, both formats, for Instagram. Brief to the head of production.
 - 1 Dec 11:10: cl-1.blackhat-eu up; cell AgileCell__Event__BlackHat-EU-2026 exists but needs Dinis's approval to attach; its questions are with him (item 24).
