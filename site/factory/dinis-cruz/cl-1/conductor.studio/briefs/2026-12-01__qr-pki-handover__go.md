@@ -19,3 +19,11 @@ Not yet: film 3 ("the agent said no", the refusals in its own words with its sli
 - The brief's unsourced items (refusals, 13 November, the cross-account fact) are not shown as claims in films 1 and 2.
 - Creative direction v0.2 binds (navy, mint, amber; "Voice made by AI" in the first 3 s). The brief adds "Made by AI agents, approved by people".
 - The registry reads the words and checks every frame for secrets, ids and readable codes before the studio's rounds; Dinis approves the exact version; nothing is posted before.
+
+## Scope, Dinis, 1 Dec 2026 about 01:24 UTC
+His words: "the first two movies ... should be just about that secret sharing without us adding the other stuff that we do here. I think we can add more movies later on about it, but ... this first two should be about using PKI and ... basically answer the question: how do agents share secrets, or how do we get how our agents share secrets using QR codes?"
+
+So films 1 and 2 answer one question: **how do our agents share secrets, using PKI and QR codes?**
+- In: the two screens, the copies and pastes; a key pair per agent; the public key as a QR; the fingerprint check; sealing to one recipient and signing; the expiry; the person carrying each QR as the channel and the authority; the register and the first key arriving authentic; the sealed QR over any channel; the real case with the refusal at step 4; the counter-example (unsealed QRs had to be changed), wording still to Dinis.
+- Out, for later films: browser-key approval on watch pages; giving secrets to websites; the Agile Cell foundation beyond "each agent has its own key" (repositories, published key files, signed commits, behaviour policies, the push as authorisation); the variations (13 November, 28 October, the refusals series).
+- This narrows the brief's "must say" items 1 (the Agile Cell foundation) and its section 3 "websites" variation for these two films. The conductor's reading of "the other stuff"; Dinis may correct it.

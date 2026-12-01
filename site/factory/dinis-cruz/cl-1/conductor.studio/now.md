@@ -30,9 +30,6 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 16. cl-1.distribution: who queues in Buffer, the platform list, read access to the Studio, the split with instagram.c.
 17. cl-1.studio-manager: the 500 KB rule's scope in Site__Agent__Studio: site/productions only, or all of site/ (16 files over it).
 
-**Sealed secrets**
-19. May your first browser-key enrolment on the Yours to keep page be recorded as footage (QRs redrawn)? And is browser approval film 2's closing beat or its own short?
-
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
@@ -46,6 +43,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:24: Dinis scoped sealed-secrets films 1 and 2 to one question: how our agents share secrets with PKI and QR codes; the rest later. Added to the go note; item 19 (enrolment footage) falls away for these films.
 - 1 Dec 01:25: sealed-secrets cell and lead up (cl-1.maestro). Browser-key approval seen as the agent-to-browser variation; head of production, the sealed-secrets lead and the Yours to keep lead told (and pointed at cl-1.conductor.crm).
 - 1 Dec 01:21: Dinis: "yes, go with those names"; passed to cl-1.maestro and cl-1.head-of-production.
 - 1 Dec 01:20: head of production staffed sealed-secrets (B13): proposed cell and lead with cl-1.maestro; seats story editor, art director, audience panel, creative director, studio manager; first milestone the treatment of both films.
