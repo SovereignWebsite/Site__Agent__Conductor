@@ -48,9 +48,9 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
-- cl-1.buffer.studio: Dinis said yes (11:05): account A, his SG/Send hand-over counts as his yes to post; asked cl-1.maestro to start it. Buffer key by request_credential in its own session.
+- cl-1.buffer.studio running: session_018yvwtLbxBQLeNSHfhbVsTE (home Site__Platform__Buffer); a.instagram's catch-up sent. It will ask Dinis for the Buffer key in its own session.
 - a.instagram archived at Dinis's word (11:05). Its last state: handover uncommitted (push to Site__Agent__Instagram refused). Unarchivable if needed.
-- Black Hat EU (Dinis speaking; wants "a mapping"): asked cl-1.maestro whether a cell exists, else to start a session at his word. "Mapping" to be clarified with him.
+- Black Hat EU: cl-1.blackhat-eu running (session_018yvwtMM9Dx1nFD4zFQf9va), reports to me; reads the-cyber-boardroom/Presentation__BlackHat-EU__Dec-2025 as material; first asks Dinis what "a mapping" means. Cell AgileCell__Event__BlackHat-EU-2026 asked of a.factory.
 - Learn from "Not one frame is an AI image" (Dinis, about 10:47 UK: 272 of 313 YouTube views in 48 h): brief briefs/2026-12-01__learn-from-not-one-frame.md, with the head of production (findings, then follow-up treatments for Dinis).
 - Sealed secrets (B13): cell SovereignWebsite/AgileCell__Video__Sealed-Secrets made; lead cl-1.productions.sealed-secrets running (session_018yvwtLsNP7sYSUDWyRnnFr). Its plan and the treatment's date to come. Release workflow reaches it once Dinis merges b51d472.
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
@@ -58,6 +58,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 11:07: cl-1.buffer.studio and cl-1.blackhat-eu started by cl-1.maestro at Dinis's word.
 - 1 Dec 11:06: B16 follow-up treatments ready for Dinis (item 23).
 - 1 Dec 11:05: Dinis: yes to cl-1.buffer.studio (SG/Send hand-over is his yes), archive a.instagram (done), a new session for Black Hat EU with a mapping. Relayed to cl-1.maestro and the head of production.
 - 1 Dec 11:03: B15 findings done; rule proposal (A, B, C) for Dinis, item 22.
