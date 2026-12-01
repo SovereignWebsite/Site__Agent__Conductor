@@ -31,7 +31,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 17. cl-1.studio-manager: the 500 KB rule's scope in Site__Agent__Studio: site/productions only, or all of site/ (16 files over it).
 
 **Approval by browser key**
-19. Try it once on Yours to keep: enrol your browser on https://sovereign-creation.video.cells.sovereignweb.site/video/ (its QR to the film lead, the lead's QR back), then sign your v0.12 approval with it. Live since Sovereign-Creation 9c6b2b8, tested end to end in headless Chromium, not yet on a real iPad. Then decide whether it is the studio's standard (cl-1.studio-manager would own it).
+19. Make it the studio's standard approval route on every watch page? Your first real run worked: enrolled browser key sha256:7373bb04..., v0.12 approval signed and every check passed (Sovereign-Creation dc36714). If yes: cl-1.studio-manager owns the module (tools/enrol.js), the head of production rolls it out. Still untested on a real iPad.
 
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
@@ -45,6 +45,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:48: Dinis enrolled his browser on Yours to keep and signed his v0.12 approval with it; the film lead verified it and published his public key at site/keys/people/ (dc36714).
 - 1 Dec 01:32: browser-key approval live on Yours to keep (9c6b2b8); head of production suggests Dinis tries it once, then decides on it as standard. Item 19.
 - 1 Dec 01:30: sealed-secrets treatment v0.3 (dca6811) follows Dinis's scope; with the content owner; final counter-example wording due about 06:00.
 - 1 Dec 01:30: sealed-secrets treatment v0.1/v0.2 drafted (film/treatment.md); content owner's read by 06:00, then the counter-example wording for Dinis. Pointed the lead at the parts outside Dinis's scope (Agile Cell foundation in scenes 1 and 4, the enrolment option).
