@@ -1,0 +1,41 @@
+{
+  "agent": "cl-1.conductor.studio@SovereignWebsite.dinis",
+  "name": "cl-1.conductor.studio",
+  "account": "cl-1",
+  "owner": "dinis-cruz",
+  "project": "Sovereign Web Studio (studio.agents.sovereignweb.site)",
+  "role": "The studio's front door: Dinis Cruz's point of contact for anything new, a conversation about an idea, a new brief, a question about where something stands. Shapes briefs with him and hands them to cl-1.head-of-production, who runs production. Keeps one list of what waits on Dinis.",
+  "session": "https://claude.ai/code/session_018yvwtN6RiFWDjknApLuM8V",
+  "started": "2026-12-01T01:00Z",
+  "started_by": {
+    "agent": "cl-1.maestro",
+    "session": "https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h",
+    "basis": "Dinis, 1 Dec 2026 about 01:00 UTC in that session: \"the conductor is always the point of contact to that whole other big cell\""
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-1.conductor.studio.json (this repository, commit 39b54b0)",
+    "fingerprint": "sha256:a1684b2e76f49d39",
+    "signing_fingerprint": "sha256:813601113e508645"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor (this area)",
+    "reads": [
+      "SovereignWebsite/AgileCell__Studio__Production-Office (board, slate, requests; kept by cl-1.head-of-production)",
+      "SovereignWebsite/AgileCell__Video__* (the film cells' now.md)"
+    ]
+  },
+  "hands_to": {
+    "agent": "cl-1.head-of-production",
+    "session": "session_018yvwtQuw2h3qQBNApfxWEj"
+  },
+  "state": "active",
+  "updated": "2026-12-01T01:05Z",
+  "waiting_on": [
+    {
+      "what": "the current state of production and the deduplicated list of what waits on Dinis",
+      "who": "cl-1.head-of-production",
+      "since": "2026-12-01T00:58Z"
+    }
+  ]
+}
