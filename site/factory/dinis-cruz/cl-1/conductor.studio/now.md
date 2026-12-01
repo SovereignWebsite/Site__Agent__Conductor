@@ -14,7 +14,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 4. ABP film: notes on treatment v0.3, section 7.
 5. sgit film 1: 7 or 9 beats; horizontal or vertical first.
 6. locked-in-code: treatment v2, for your yes.
-7. QR handover film: waits on your vault-registry session's own brief, then your yes and which account.
+7. QR handover film(s): the registry's brief has arrived (briefs/2026-12-01__qr-pki-handover.md; passed to the head of production). Your yes, which cuts (I propose four: the two-paste hook, the main film, "the agent said no", the recovery), which account, and whether the registry publishes its add-on and a redacted log so the refusals have sources.
 
 **Keys and permissions**
 8. The media vault keys: cl-1.distribution's decrypt was refused by its permission check (allow it, or have cl-1.maestro open the vault); the Sovereign creation lead asks yes or no on sealing its vault key to cl-1.distribution.
@@ -30,7 +30,10 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 16. cl-1.distribution: who queues in Buffer, the platform list, read access to the Studio, the split with instagram.c.
 17. cl-1.studio-manager: the 500 KB rule's scope in Site__Agent__Studio: site/productions only, or all of site/ (16 files over it).
 
-Not on you: "Yours to keep" v0.12 is approved and signed; it and Estate debrief need a session that can make GitHub releases (head of production raises it with cl-1.maestro or the Factory). B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
+**Releases**
+18. a.factory's release workflow (your go, board B12): merge its release.yml branch, then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
+
+Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
@@ -38,6 +41,7 @@ Not on you: "Yours to keep" v0.12 is approved and signed; it and Estate debrief 
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:30: the QR handover brief reviewed (sources checked: 12 public links load; claim 109 loose) and passed to the head of production; release workflow item added.
 - 1 Dec 01:25: head of production's list merged (500 KB rule, art director, distribution); slate fixed on its side; voice key no longer needed.
 - 1 Dec 01:20: list widened from account C's pipeline.json and each seat's session summary (15 items, was 6).
 - 1 Dec 01:10: area made (agent.json, now.md, role.md, restart.md), listed in index.json; first "waiting on Dinis" list.
