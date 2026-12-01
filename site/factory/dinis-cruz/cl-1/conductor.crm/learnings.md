@@ -11,3 +11,5 @@ Dinis: "here we need to learn that our instructions are still not obvious and ea
 - 2026-12-01: read the ABP (site/policy/abp.json) of a repository before any change outside site/**; list `git log origin/dev..HEAD` before every push; never share a checkout with a helper. See incidents/2026-12-01-abp-unknown-facts.md.
 
 - 2026-12-01: a patch I apply with git am is signed by me, so its Agent: trailer must name me (credit the helper with Patch-by:). Run scratchpad keeper-trailers.sh on origin/dev..HEAD before every push. The Signers gate checks only new commits, so do not rely on it to catch this.
+
+- 2026-12-01 (Dinis, about 15:00 UTC): hand-overs and keys move as QR pictures only. Never give a person a long link or code text (no #/me?open= links, no k1/m1 text), in messages, drafts or chat: links stay in logs and are unusable. A short plain link to the site is fine. My seal-for --link caused the first one; it is removed (Site__Tool__CRM d46fbca).

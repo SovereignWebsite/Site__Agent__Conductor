@@ -43,3 +43,5 @@ The proposed file follows, between the lines.
 - The rule "an agent with no role in the ABP changes nothing here, its key included" is new. It follows from the ABP's own words ("Anything not listed here is not allowed") and covers the case of cl-1.crm.pm's key (37099cf); see the ratify note, 2026-12-01-ratify-note.md, item 4.
 - `Owner-Yes:` is the trailer the story proposes for a future push check (fix 4). Nothing checks it today; the ABP says its agent rules "are not yet checked automatically on this site".
 - If you say yes, the keeper commits this file with your words in an `Owner-Yes:` line, and nothing else in the same commit.
+
+- Hand-overs and keys move as QR pictures only (Dinis, 1 Dec 2026). Never give a person a long link or code text (no #/me?open= links, no key text) in messages, drafts or chat; a short plain link to the site is fine.
