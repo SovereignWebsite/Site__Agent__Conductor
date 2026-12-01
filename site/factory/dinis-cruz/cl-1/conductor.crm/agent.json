@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T01:50Z",
+  "updated": "2026-12-01T02:40Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -52,6 +52,11 @@
       "what": "paste the Our work and Team contacts QRs (in cl-1.maestro's session) on the You page; iPad hand-overs (expire 2 Dec about 01:51 UTC); the five decisions",
       "who": "Dinis Cruz",
       "since": "2026-12-01T01:50Z"
+    },
+    {
+      "what": "start the vault-app agent (Dinis, 1 Dec about 02:30 UTC) and send its session id",
+      "who": "cl-1.maestro",
+      "since": "2026-12-01T02:35Z"
     }
   ],
   "moved_here": {

@@ -72,3 +72,8 @@ The QR hand-overs sealed on 25 Nov carry a 7-day expiry. Those to Dinis's iPad (
 
 ## 1 Dec, 01:50 UTC
 - cl-1.maestro sealed Our work and Team contacts to Dinis's Chrome key; QRs in its session. cl-2.crm.dev told to drop its re-seal.
+
+## 1 Dec, 02:40 UTC
+- Live (Site__Tool__CRM 583ca95, source b36d40d): Today as a dashboard (needs you, eight tiles, by stage, by owner, what changed, gone quiet); every board value a filter link, search, removable filter chips; a trail of where you have been, and the back link goes to the page you came from; the vault name large on every page; five themes (Day, Board, Ledger, Map, Night) plus Auto. 28 Node tests; checked in Chromium (no console errors, no sideways scroll at 390 px); all site checks incl. axe.
+- Dinis asked for Google sign-in (Gmail, Calendar, Drive) reusing the Gmail tool code, agent inbox vaults (EmailFS), graphs, and the menu driven by the vault: research agent running.
+- Dinis asked for a vault-app agent: asked cl-1.maestro to start cl-1.crm.vault-app (proposed name), brief sent.
