@@ -31,7 +31,7 @@
     "a.crm.design and a.crm.studio (account A)"
   ],
   "state": "active",
-  "updated": "2026-12-01T13:40Z",
+  "updated": "2026-12-01T19:50Z",
   "waiting_on": [
     {
       "what": "five decisions: condition 4, zxehwe8t key rotation, a.feedback's access, the case-vault design, the Share button, an SG/Send token for cl-2.crm.dev (see decisions/)",
@@ -202,6 +202,24 @@
       "role": "the CRM site and admin pages (third session): You page, create and share a vault, join screens, devices, agent views, page workflows",
       "reports_to": "cl-1.conductor.crm",
       "started": "2026-12-01 16:35 UTC, by cl-1.conductor.crm",
+      "state": "stopped about 17:58 UTC; hand-over b0efbf8; succeeded by the session below"
+    },
+    {
+      "agent": "cl-1.crm.admin-dev@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtQ7zHbYrbskdP7NfQS",
+      "branch": "Site__Tool__CRM work/crm.admin-dev.<topic>",
+      "role": "the CRM site and admin pages (fourth session): create and share a vault (0081), demo guard, small fixes, walk 08, /admin/pages/",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01 about 17:58 UTC, by cl-1.conductor.crm",
+      "state": "stopped 19:22 UTC; hand-over 1be5645, landed as d3c1a29; succeeded by the session below"
+    },
+    {
+      "agent": "cl-1.crm.admin-dev@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_018yvwtLazsy8iCPpSdFS7RN",
+      "branch": "Site__Tool__CRM work/crm.admin-dev.<topic>",
+      "role": "the CRM site and admin pages (fifth session): /workshop/ (0061), the member's path (0080), /admin/pages/ index",
+      "reports_to": "cl-1.conductor.crm",
+      "started": "2026-12-01 19:23 UTC, by cl-1.conductor.crm",
       "state": "working"
     }
   ],
