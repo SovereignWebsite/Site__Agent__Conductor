@@ -16,9 +16,6 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 6. locked-in-code: treatment v2, for your yes.
 7. QR handover films 3 and 4 (not yet made): whether the registry publishes its add-on and a redacted log, so the refusals and the recovery have public sources. (Films 1 and 2: your yes, 01:18; with the head of production. The treatment will come back to you on the counter-example wording.)
 
-**New production: sealed secrets (QR handover films 1 and 2, account A; board B13)**
-19. Name and start: the cell AgileCell__Video__Sealed-Secrets (the Factory makes it) and its lead cl-1.productions.sealed-secrets (cl-1.maestro starts it at your word). Say yes, or rename.
-
 **Keys and permissions**
 8. The media vault keys: cl-1.distribution's decrypt was refused by its permission check (allow it, or have cl-1.maestro open the vault); the Sovereign creation lead asks yes or no on sealing its vault key to cl-1.distribution.
 9. cl-1.writer: add_repo for Site__Agent__Writer__Claude__1 refused; allow it in settings or approve in its session.
@@ -39,11 +36,13 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
 
 ## Open
+- Sealed secrets (B13): Dinis approved the names (01:21); cl-1.maestro to have the Factory make AgileCell__Video__Sealed-Secrets and start cl-1.productions.sealed-secrets. Waiting for the cell and the lead's session id.
 - `bash tools/check.sh` fails on `site/index.html` (no Open Graph or Twitter tags). Outside my area and older than me; my commits only touch this area and site/keys/cl-1.conductor.studio.json.
 - The Production Office slate is behind the cells (Sovereign creation at v0.2, Estate debrief at v0.8) and behind account C (it lists social-posting, dev-debriefs, newsreel and Not-an-AI as in review or brief; pipeline.json has them posted). The head of production has updated the slate and board (Production Office 123122e).
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 01:21: Dinis: "yes, go with those names"; passed to cl-1.maestro and cl-1.head-of-production.
 - 1 Dec 01:20: head of production staffed sealed-secrets (B13): proposed cell and lead with cl-1.maestro; seats story editor, art director, audience panel, creative director, studio manager; first milestone the treatment of both films.
 - 1 Dec 01:20: Dinis: "yes, films 1 and 2 on account A" (QR handover). Go note briefs/2026-12-01__qr-pki-handover__go.md; handed to cl-1.head-of-production.
 - 1 Dec 01:30: the QR handover brief reviewed (sources checked: 12 public links load; claim 109 loose) and passed to the head of production; release workflow item added.
