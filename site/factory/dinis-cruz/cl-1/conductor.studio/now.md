@@ -36,6 +36,9 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 **Publishing**
 20. cl-1.buffer.studio (your idea, being shaped): yes to a publishing agent on account A; what triggers a post (your SG/Send hand-over as now, or your signed approval on the watch page); Buffer access on account A (a credential saved to its environment, never in chat); a.instagram hands over its catch-up and stands down, or its desk joins Distribution.
 
+**Learning from Not one frame (B15)**
+21. Your analytics: screenshots or exports from YouTube Studio (both cuts of Not one frame, plus two or three other films), LinkedIn and Instagram, each with the time read, to cl-1.data-analyst (session_018yvwtMN7WfDbBnDKF6zFhb) or to me. Public pages give addresses only; views, watch time and completion are owner-only.
+
 **Releases**
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
@@ -49,6 +52,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 1 Dec 10:57: B15: the data analyst listed all 38 posts but has no figures (owner-only); item 21 asks Dinis for his analytics.
 - 1 Dec (about 10:47 UK): Dinis: learn from "Not one frame is an AI image" and continue the topic (brief to the head of production); proposes cl-1.buffer.studio as account A's publisher (item 20).
 - 1 Dec 02:35: a.instagram asked for the publishing picture (at Dinis's word); answered from org.json and what I hold, account C questions to cl-1.maestro; its place is item 20.
 - 1 Dec 01:48: Dinis enrolled his browser on Yours to keep and signed his v0.12 approval with it; the film lead verified it and published his public key at site/keys/people/ (dc36714).
