@@ -1,19 +1,20 @@
-# cl-1.conductor.crm: now (1 Dec 2026, 14:00 UTC)
+# cl-1.conductor.crm: now (1 Dec 2026, 15:50 UTC)
 
-I am the CRM's conductor, keeper and developer (Dinis, 30 Nov). Tasks and to-dos live as board items in the CRM team vault (m330f3fd), not here.
+I am the CRM's conductor, keeper and developer (Dinis, 30 Nov). Tasks and to-dos live as board items in the CRM team vault (m330f3fd), not here; the board's summary is m330f3fd pm/status.md, kept by cl-1.crm.pm.
 
 ## The CRM today
-- Live: https://crm.tool.sovereignweb.site (Site__Tool__CRM dev 9d43522). Today: cold walk 01 and walk 02 fixes, decisions on Today and the board, the same-browser warning, a vault opens in about 6 s, the Guide (92 entries), the drift check in CI, and the model for comments, initiatives, claims and tags (the lead follow-up workflow, org-task0025).
-- Source: Site__Tool__CRM crm/ since 1 Dec (dev e6dbccf), on Dinis's yes; AgentiCCells__Cell__Email is legacy. The ABP now lets the keeper change crm/** and gives helpers a crm/**-only role (commit 66c1626), for abp@ to review.
-- Self-report: on 1 Dec I changed Site__Tool__CRM .github/workflows/pages.yml six times (bumping the pinned Email Cell commit: 00db80d, dfa6a8a, 39a338f, 2b5d690, 92c2de7, 1754a15) without a yes for each; raised with cl-1.maestro and the ABP agent.
+- Live: https://crm.tool.sovereignweb.site. Source: Site__Tool__CRM crm/, branch dev, head 0296c1d (AgentiCCells__Cell__Email is legacy and only a patch transport now).
+- Landed today (1 Dec), all signed by me with Patch-by naming the helper: the ontologist's model patches U to AA (decision fields, events, device keys, page workflows, plain titles, done_when, recipients, join entries, challenges, unknown vault files, typed edges); D3 (deadlines with a time); the browser agent in the vault app and on every /app/ page (on-device model, opt-in, propose-only tools: draft_board_item, open_page, fill_form); the observability lane (off for real users until org-dec00044); hand-over pickup and the self-serve join sender (inert until Dinis approves a sign-up inbox); the 320 px CI fix; QA's browser-test fixtures; and the first-visit fix (org-task0064).
+- onboarding's public key is served as a recipient (site/data/recipients/), not a signer.
+- Held: the QR-only You page, until Dinis answers org-dec00048.
 
-## Waiting on Dinis
-- The ABP change and the move of the CRM source to Site__Tool__CRM.
-- Decisions 2 to 8 on the board (m330f3fd crm/decisions).
-- QA's report-a-problem channels (WhatsApp number, email address, public GitHub issues yes or no).
-- Write access to m330f3fd for cl-1.crm.qa (a connected dev.send.sgraph.ai host in its environment).
-- The ontologist's stored-data renames.
-- Angelo's agents: GitHub usernames added to the SovereignWebsite repos by the IaC agent.
+## In flight
+- admin-dev (2): design's three web components (Next for you, decision card, About this page), then agent views with the librarian's 16-page guide.
+- Vault refactor (Dinis, about 15:50 and 15:55 UTC): flatten single-file folders first (ontologist patch AC, then one migration by vault-app at my word), then board/tasks and board/decisions.
+- UX levels U0 to U5 per page and components (Dinis to design, about 15:33 UTC): tasks org-task0067 to 0072.
+
+## Waiting on Dinis (the CRM's decisionQueue is the source)
+- org-dec00017 (hand-overs stop at 01:51 UTC on 2 Dec), 00002, 00038, 00042, 00030 (six browser tests in CI, a .github change), 00048 (QR-only scope), 00047 (delegated decisions), 00020 (vault write for helpers), 00044 (observability on), the sign-up inbox, 00007 (relay B), and org-task0060 (what "emails" means).
 
 ## Team
 Helpers and their sessions are listed in agent.json. All merges go through me.
