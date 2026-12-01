@@ -7,3 +7,5 @@ Dinis: "here we need to learn that our instructions are still not obvious and ea
 - Changes: decisions as pages with buttons in the CRM team vault; /rules/ published; /join/ to open with who decides, am I blocked, how to reach us; a public "Waiting on" panel on /admin/; test /join/ with Angelo's agents cold and fix where they stick.
 
 - 2026-12-01: the deploy rebuilds /admin/ and /join/ from the Email Cell commit pinned in Site__Tool__CRM pages.yml (EMAIL_CELL_COMMIT). Copying crm/site-admin into site/ is not enough: bump the pin to the pushed work/crm.dev.a head whenever crm/admin changes, or the next deploy undoes it.
+
+- 2026-12-01: read the ABP (site/policy/abp.json) of a repository before any change outside site/**; list `git log origin/dev..HEAD` before every push; never share a checkout with a helper. See incidents/2026-12-01-abp-unknown-facts.md.
