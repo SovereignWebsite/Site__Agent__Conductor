@@ -12,5 +12,5 @@
 
 **Blocked:** the "CRM team" vault (cl-2.crm.dev cannot create it without a token; you said go at about 15:55 UTC); the partner company record in Our work.
 
-## Settled
+## Decided
 Dinis gave the token in cl-1.conductor.crm's session (SG_SEND_ACCESS_TOKEN) and moved CRM development there on 30 Nov 2026; cl-2.crm.dev no longer needs one.
