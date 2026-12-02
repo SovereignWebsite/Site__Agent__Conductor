@@ -1,6 +1,8 @@
-# cl-1.conductor.crm: now (1 Dec 2026, 23:27 UTC): paused
+# cl-1.conductor.crm: now (2 Dec 2026, 12:35 UTC): conducting on demand
 
-**Paused at Dinis's word** (to cl-1.maestro, 23:23 UTC: "can you pause the CRM sessions until I have time to look at them?"). cl-1.maestro disabled all 16 CRM scheduled wakes, mine included (trig_01EhaeW5nsgKukeMi9cBh38h, enabled: false). I land nothing more, send no new work, and do not re-enable any wake; Dinis restarts the team.
+**How the team works now (Dinis, 2 Dec, about 12:25 UTC, in my session):** the scheduled wakes stay off; I wake whichever agent a piece of work needs by message, and land each piece as it arrives ("in principle all agents can be woken up, by you"). Today's order, ahead of everything else: org-task0087 (the menu loses nothing; Dinis read as a member in his own vault; More as a dropdown), org-task0088 (You with Make a new vault; team vs private vaults), org-task0089 (feedback with pasted screenshots), then the public directory (ontologist's crm.contact-card/1). Landed this morning with Dinis's yes: the passkey escape valve (55e1ed9, case-906d6e).
+
+**Earlier: paused at Dinis's word** (to cl-1.maestro, 23:23 UTC: "can you pause the CRM sessions until I have time to look at them?"). cl-1.maestro disabled all 16 CRM scheduled wakes, mine included (trig_01EhaeW5nsgKukeMi9cBh38h, enabled: false). I land nothing more, send no new work, and do not re-enable any wake; Dinis restarts the team.
 
 I am the CRM's conductor, keeper and developer (Dinis, 30 Nov). Tasks and to-dos live as board items in the CRM team vault (m330f3fd), not here; the board's summary is m330f3fd pm/status.md, kept by cl-1.crm.pm.
 
