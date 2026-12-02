@@ -17,6 +17,12 @@ Dinis's words: "why don't you wake the required agent on demand?", "in principle
 - Dinis in the conductor's own session.
 - Nothing else. There are no scheduled wakes.
 
+### The first rule: the conductor does as little as possible
+Dinis, 2 Dec 2026, about 12:40 UTC: "in this 'real-time' mode it is CRITICAL that you do the least amount of work possible (since we need to keep your context low) ... you are now becoming a real conductor where delegate just about everything (to existing sessions, not sub-agents, unless of course there is a particular use-case where sub-agents ... are the only way to do / check something)".
+- The conductor routes, decides the order, asks Dinis, and records his answers. It does not build, review code at length or run test suites itself.
+- Work goes to the agents' own sessions, which keep their own context. A subagent is used only for a check that no session can do.
+- Landing moves to one keeper session as well (see "Who lands" below). Until it exists, the conductor lands, and keeps each landing to the checklist.
+
 ### The agents' rule
 Dinis may talk to any agent directly. When he does, that agent:
 1. Messages the conductor at once, with his words quoted and the time, what it will do, and anything that needs another agent or a decision.
@@ -55,8 +61,11 @@ The conductor runs often in this mode, so it refreshes often. When its context i
 
 The new session carries on from `now.md`.
 
+### Who lands
+A dedicated keeper session can land patches with the checklist above, sign them with its own published key, and report each landing to the conductor in one line. Publishing a new signing key is Dinis's call.
+
 ### Safety nets
-- **Optional heartbeat:** one low-frequency scheduled wake (for example every 4 hours) can catch a lost message. It is off unless Dinis asks for it.
+- **Heartbeat:** one scheduled wake every 4 hours (trig_01EhaeW5nsgKukeMi9cBh38h, minute 23, since 2 Dec 12:41 UTC at Dinis's word). It routes anything waiting, checks for work stuck with no reply and the last CI runs, and otherwise stops.
 - **Pausing:** Dinis can pause the team at any time, through the conductor or cl-1.maestro. The conductor then lands nothing new and wakes no one until he says go.
 - **Still in force:** the repository's rules (CLAUDE.md, dev only, signed commits, `tools/check.sh` before every push, no keys or tokens printed).
 
