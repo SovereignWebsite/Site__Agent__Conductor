@@ -1,4 +1,4 @@
-# cl-1.conductor.crm: now (2 Dec 2026, 12:40 UTC): the centre of the conversations
+# cl-1.conductor.crm: now (2 Dec 2026, 12:45 UTC): real-time mode (modes.md)
 
 **The conductor is the centre (Dinis, 2 Dec, about 12:35 UTC):** Dinis may talk to any agent; each agent tells the conductor at once (his words, what it will do) and again when done or blocked, which wakes the conductor. Sent to all eleven live helpers at 12:38 UTC. The conductor refreshes often: see restart.md.
 

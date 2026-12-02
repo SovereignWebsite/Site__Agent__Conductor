@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-1.conductor.crm takes over
 
-The conductor refreshes often (Dinis, 2 Dec 2026, about 12:35 UTC: "you will need to refresh quite often, since you will be running quite a lot"). When a session's context is heavy, it writes now.md, sends every helper the new session id, and stops; the new session starts here.
+The conductor runs in real-time mode (see modes.md) and refreshes often (Dinis, 2 Dec 2026, about 12:35 UTC: "you will need to refresh quite often, since you will be running quite a lot"). When a session's context is heavy, it writes now.md, sends every helper the new session id, and stops; the new session starts here.
 
 ## How the team works (Dinis, 2 Dec 2026)
 - The conductor is the centre of all conversations and actions. Dinis may talk to any agent directly. Each agent then messages the conductor at once (his words quoted with the time, what it will do, what needs others) and again when done or blocked. Those messages are what wake the conductor.
