@@ -1,25 +1,22 @@
-# cl-1.conductor.crm: now (2 Dec 2026, 12:45 UTC): real-time mode (modes.md)
+# cl-1.conductor.crm: now (2 Dec 2026, 16:10 UTC): real-time mode (modes.md)
 
-**The conductor is the centre (Dinis, 2 Dec, about 12:35 UTC):** Dinis may talk to any agent; each agent tells the conductor at once (his words, what it will do) and again when done or blocked, which wakes the conductor. Sent to all eleven live helpers at 12:38 UTC. The conductor refreshes often: see restart.md.
+**Account move (Dinis, about 16:05 UTC, to onboarding):** "we will need to move this session to another account very soon since we are 91% here". At 16:08 UTC I asked every live helper to write its hand-over into its area first and reply "hand-over at <commit>"; keeper-2 lands hand-overs ahead of code. A new conductor starts from restart.md and sends every helper its session id.
 
-**How the team works now (Dinis, 2 Dec, about 12:25 UTC, in my session):** the scheduled wakes stay off; I wake whichever agent a piece of work needs by message, and land each piece as it arrives ("in principle all agents can be woken up, by you"). Today's order, ahead of everything else: org-task0087 (the menu loses nothing; Dinis read as a member in his own vault; More as a dropdown), org-task0088 (You with Make a new vault; team vs private vaults), org-task0089 (feedback with pasted screenshots), then the public directory (ontologist's crm.contact-card/1). Landed this morning with Dinis's yes: the passkey escape valve (55e1ed9, case-906d6e).
+**How the team works (modes.md):** I am the centre; agents tell me when Dinis talks to them and when done or blocked; I do as little as possible; cl-1.crm.keeper-2 (session_018yvwtMAifFyCatBtusfPa6, key site/keys/cl-1.crm.keeper-2.json, added 3adfb99) lands every patch to the checklist. Heartbeat trig_01EhaeW5nsgKukeMi9cBh38h, every 4 hours at minute 23. No exceptions to `tools/check.sh` (I refused one at 15:12 UTC; check.sh now builds the generated pages, 6d8e0db).
 
-**Earlier: paused at Dinis's word** (to cl-1.maestro, 23:23 UTC: "can you pause the CRM sessions until I have time to look at them?"). cl-1.maestro disabled all 16 CRM scheduled wakes, mine included (trig_01EhaeW5nsgKukeMi9cBh38h, enabled: false). I land nothing more, send no new work, and do not re-enable any wake; Dinis restarts the team.
+## Where things stand (Site__Tool__CRM dev, about bbf1cd3)
+- Live today: /team/ (11 profiles, key QRs, conductor infographic 3185c9c), Team link in the public nav (f8c2997: home, how-to, learn, learn/overview), passkey escape valve, private vault flow (org-task0088), feedback v3 (org-task0089), llm's public Ask panel (inert).
+- CRM team vault m330f3fd: "things to tidy" at 0 (pm, 15:47 UTC; refs now crm:m330f3fd/<type>/<id>, rule in pm/agent.json).
 
-I am the CRM's conductor, keeper and developer (Dinis, 30 Nov). Tasks and to-dos live as board items in the CRM team vault (m330f3fd), not here; the board's summary is m330f3fd pm/status.md, kept by cl-1.crm.pm.
-
-## Where things stand
-- Live: https://crm.tool.sovereignweb.site. Source: Site__Tool__CRM crm/, branch dev, head 55e1ed9. CI green on 55e1ed9; the vault-app thumbnail flake has a fix on dev (99eeeed).
-- Landed today since 18:48: /admin/pages/ (page records by UX level), /workshop/ (Dinis's component workshop, walks 13 to 15 clean), crm.ux/1 with read-only per-person UX (slice 1) and the ontologist's AN, AO, AP, the member's path and the demo seen as a member (walks 16 to 18), Today and Welcome at U3 (Welcome's member profile at U3), the Board accent contrast fix, the guide at 133 entries.
-
-## Parked, not landed (all pushed by their authors, nothing lost)
-- admin-dev (6): work/crm.admin-dev.now6d 23ae5e6 (its now.md; sha256 ec25190a...). Its done-note 5b3d2c1 is already on dev as 31cc139 (the same change, from walk18's second commit).
-- After the restart: the sherpa's walk 19 of a member's first visit (the walk part of U4 for the member profile).
+## In progress
+- admin-dev (6), session_018yvwtPNwfnspi43J2yGCji, top priority, to design's 15:45 UTC spec, from Dinis's use at 15:35 to 16:00 UTC: (1) Share it step 2 lists every key the browser knows (all held vaults, /team/, the register), merged by fingerprint, with where known from; even ?share=m330f3fd shows "Nobody yet" today; (2) the trail grows "Make a vault" per step: fixed "You > Make a vault (Step N of 3)"; (3) the header shows the open vault, not the one being shared. Patch to keeper-2, design checks live.
 
 ## Waiting on Dinis
-- org-dec00017: hand-overs stop opening at 01:51 UTC on 2 Dec; keep any? (closes then).
-- org-task0086: try one /workshop/ piece (Decisions first) so the pieces can move from Trying.
-- 41 open decisions; first 00002, 00038, 00045 and 00046; then 00042, 00030, 00051, and sharing vaults (00058, 00054, 00055).
+1. Public Ask: may page({ ask: true }) turn the Ask panel on for every visitor? Keeper-2 holds that line until he says yes.
+2. Is "dinis.cruz" sha256:db7f79fdd87e030a his key (feedback recipients pin)?
+3. May cl-1.maestro hand the feedback lane (zxehwe8t) key to the pm, sealed, so feedback can be read? Recommended yes.
+4. Onboarding's key (sha256:950adceec035da7a) and its sealed m330f3fd copy die with its container: a new onboarding key to publish and m330f3fd to re-share are his calls.
+5. Also open: org-dec00046 (shared token issuer), org-dec00033, org-dec00020, the WhatsApp note, org-task0086, photos and member details for /team/, whether he likes the conductor infographic (then design does the other agents).
 
 ## Team
-Helpers and their sessions are listed in agent.json; all stopped with the pause. admin-dev (6) is https://claude.ai/code/session_018yvwtPNwfnspi43J2yGCji.
+Live sessions are in agent.json (admin-dev (6) is the current admin-dev). Keeper-2 is session_018yvwtMAifFyCatBtusfPa6; the first keeper (session_018yvwtQh2dYczBUWMhkf39B) has stopped.
