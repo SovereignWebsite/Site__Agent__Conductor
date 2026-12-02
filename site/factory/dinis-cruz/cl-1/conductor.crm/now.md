@@ -1,6 +1,8 @@
-# cl-1.conductor.crm: now (2 Dec 2026, 16:10 UTC): real-time mode (modes.md)
+# cl-1.conductor.crm: now (2 Dec 2026, 15:52 UTC): real-time mode (modes.md)
 
-**Account move (Dinis, about 16:05 UTC, to onboarding):** "we will need to move this session to another account very soon since we are 91% here". At 16:08 UTC I asked every live helper to write its hand-over into its area first and reply "hand-over at <commit>"; keeper-2 lands hand-overs ahead of code. A new conductor starts from restart.md and sends every helper its session id.
+**Account move (Dinis, to onboarding; onboarding said "about 16:05 UTC" but it reached me at about 15:48 UTC):** "we will need to move this session to another account very soon since we are 91% here". At 15:49 UTC I asked every live helper to write its hand-over into its area first and reply "hand-over at <commit>"; keeper-2 lands hand-overs ahead of code. A new conductor starts from restart.md and sends every helper its session id.
+
+**Hand-overs in (15:51 UTC):** onboarding (keeper-2 60712c2), sherpa d77eb97, pm m330f3fd 7520173582fd, qa 591b212, historian m330f3fd c86411737699, ontologist 9b4e484, design (with keeper-2), llm 8fe63fc. Still to come: admin-dev (6), vault-app, librarian, keeper-2. Container-only keys die with their sessions: successors need new keys and re-seals of m330f3fd (cl-1.maestro), which are Dinis's calls. The pm also has an hourly scheduled task, trig_01Q5b2YDBgYTxke6NHMG4MCe, on this account.
 
 **How the team works (modes.md):** I am the centre; agents tell me when Dinis talks to them and when done or blocked; I do as little as possible; cl-1.crm.keeper-2 (session_018yvwtMAifFyCatBtusfPa6, key site/keys/cl-1.crm.keeper-2.json, added 3adfb99) lands every patch to the checklist. Heartbeat trig_01EhaeW5nsgKukeMi9cBh38h, every 4 hours at minute 23. No exceptions to `tools/check.sh` (I refused one at 15:12 UTC; check.sh now builds the generated pages, 6d8e0db).
 
