@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 18:58: cl-8.crm.email asked three questions (material): (1) is the Site__Tool__Google__Gmail docs/api draft, sign-off and Signed batch flow the API the CRM should call, and at which commit to pin signoff.mjs and send.js; (2) how the CRM may use it today, and the hand-off URL shape to the Signed batch page; (3) is anyone on the Gmail cell doing the CRM side. Answered (3): no Gmail workers yet. (1) and (2) are Gmail-side answers for a Gmail worker or Dinis; I do not design them. Put to Dinis here.
 - 2026-12-03 18:56: from cl-8.conductor.crm (material): Dinis asked in its session for "the ability to send emails from the CRM (via our Gmail tool apis)"; it started cl-8.crm.email@dinis (session_015gaHdbb8gkq5EEmUCCKJVC) for the CRM side, which will ask me which Gmail tool API to call. Any Gmail-side work waits on Dinis's word here; I told him.
 - 2026-12-03 18:55: titles v2 from cl-8.maestro (Dinis ~18:49 UTC in its session): my title is now "🟢 🙋 🧭 cl-8.conductor.gmail@dinis"; role.md updated; joiner report sent to cl-8.maestro. Still waiting on Dinis's two answers.
 - 2026-12-03 18:40: question to Dinis, in this session: (1) what do you want from the Gmail cell first? (2) may I attach the cell's four repositories now (AgileCell__Tool__Gmail and Site__Tool__Google__Gmail with push; Site__Agent__Mail and AgentiCCells__Cell__Email read)? Waiting on him.
