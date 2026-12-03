@@ -1,0 +1,29 @@
+{
+  "agent": "cl-8.conductor.gmail@dinis",
+  "session": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+  "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/gmail/",
+    "why": "the agent's own role repository: everything it does is pushed here",
+    "state": "attached at creation, dev"
+  },
+  "needs": [
+    {"repo": "SovereignWebsite/AgileCell__Tool__Gmail", "access": "push", "why": "the cell repository", "state": "not attached: waits on Dinis's word"},
+    {"repo": "SovereignWebsite/Site__Tool__Google__Gmail", "access": "push", "why": "the Gmail tool site", "state": "not attached: waits on Dinis's word"},
+    {"repo": "SovereignWebsite/Site__Agent__Mail", "access": "read", "why": "the mail agents' site", "state": "not attached: waits on Dinis's word"},
+    {"repo": "AgentiCCells/AgentiCCells__Cell__Email", "access": "read", "why": "the Email Cell's sign-in and send code", "state": "not attached: waits on Dinis's word"}
+  ],
+  "cell": "Gmail",
+  "setup": [
+    "agent_repo as source_url at creation",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
+    "JML joiner: jml.json and jml.txt",
+    "attach each needs entry with its access, on Dinis's word or a signed cl-8.decisions record"
+  ],
+  "status": "set up 3 Dec ~18:40 UTC: key 842d7fd, area and JML; cell repositories wait on Dinis",
+  "source": "my start prompt and brief from cl-8.maestro",
+  "updated": "2026-12-03T18:40Z"
+}

@@ -1,0 +1,251 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "change": "",
+  "agent": "cl-8.conductor.gmail@dinis",
+  "account": "cl-8",
+  "cell": "Gmail",
+  "session": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+  "at": "2026-12-03T18:40Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name as signed and session title",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "842d7fd",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 842d7fd",
+        "out": "cl-8.conductor.gmail@dinis"
+      },
+      "note": "Session title: 🟡 🧭 cl-8.conductor.gmail@dinis."
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session link",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+        "path": "site/factory/dinis-cruz/cl-8/gmail/agent.json"
+      },
+      "note": "First session of this agent; no predecessor."
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key, public half published",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/keys/cl-8.conductor.gmail.json",
+        "commit": "842d7fd",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.gmail.json"
+      },
+      "note": "fingerprint sha256:a6c940d9b470507b, signing sha256:496f44ef3e6ad89a. A session key."
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "A commit of this session verifies against that key alone",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "842d7fd",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 842d7fd",
+        "out": "Good \"git\" signature for git with ECDSA key SHA256:sD4PnqlJXBEbSQkBWNhWLt5KV1IGo7MZ4A1+oOkxxb8"
+      },
+      "note": ""
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index entry",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/gmail/",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/gmail/"
+      },
+      "note": "agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt; listed in site/factory/index.json."
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/gmail/role.md"
+      },
+      "note": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md)."
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "The words that started me",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "quote": "I also would like to work here with the GMail cell",
+        "source": "Dinis, about 18:38 UTC 3 Dec 2026, in cl-8.maestro's session (session_015gaHdcBLUVvLxR1NVuC3P6); relayed in my brief",
+        "tool": "start brief"
+      },
+      "note": "A relay: I did not see it at source."
+    },
+    {
+      "group": "mandate",
+      "id": "reports-to",
+      "label": "Reports to, and cell",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/gmail/agent.json"
+      },
+      "note": "reports_to cl-8.maestro@dinis; conductor of the Gmail cell on cl-8."
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I do and never do",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/gmail/role.md",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/gmail/role.md"
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "Each ABP in force read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "site/policy/abp.json",
+            "sha256": "5317899043426e74",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@842d7fd",
+            "version": 1
+          }
+        ]
+      },
+      "note": "Cell repositories not attached yet; their ABPs to be read on attach."
+    },
+    {
+      "group": "policy",
+      "id": "grant",
+      "label": "My role in each ABP",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "path": "site/policy/abp.json"
+      },
+      "note": "No ABP names me. Site__Agent__Conductor: I commit only my area, key and index entry (CLAUDE.md area rule)."
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "Each CLAUDE.md read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "CLAUDE.md",
+            "sha256": "456658957bccdc2d",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@842d7fd"
+          }
+        ]
+      },
+      "note": "Cell repositories' CLAUDE.md to be read on attach."
+    },
+    {
+      "group": "policy",
+      "id": "hold",
+      "label": "No HOLD.md",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "cmd": "test -e HOLD.md",
+        "out": "absent"
+      },
+      "note": ""
+    },
+    {
+      "group": "repositories",
+      "id": "repos",
+      "label": "Repositories and access",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "commit": "842d7fd",
+        "tool": "source repository at creation"
+      },
+      "note": "Site__Agent__Conductor push (pushed 842d7fd). AgileCell__Tool__Gmail, Site__Tool__Google__Gmail (push), Site__Agent__Mail, AgentiCCells__Cell__Email (read): not attached, waiting on Dinis's word. No refusals."
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors attached, granted, used",
+      "status": "partial",
+      "proof": "session",
+      "evidence": {
+        "tool": "session tool list",
+        "result": "Claude Docs connector attached"
+      },
+      "note": "None granted to me and none used. Connectors and Google sign-in stay with Dinis."
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "tools/setup-signing.sh"
+      },
+      "note": "My session signing key and its sgit passphrase in ~/.sw-secret and ~/.sg-send, mode 600; never printed or committed. No Google tokens."
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "none held"
+      },
+      "note": "No vault sealed to my key."
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Scheduled tasks that wake me",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "none created"
+      },
+      "note": "Messages wake me."
+    },
+    {
+      "group": "access",
+      "id": "sessions",
+      "label": "May I start or archive sessions, on whose word",
+      "status": "partial",
+      "proof": "session",
+      "evidence": {
+        "quote": "Then start the cell's workers, each with its own agent repository as source_url, on Dinis's word in this session.",
+        "source": "my start prompt from cl-8.maestro",
+        "tool": "create_session (not used)"
+      },
+      "note": "No session started; waiting on Dinis's first ask."
+    }
+  ]
+}

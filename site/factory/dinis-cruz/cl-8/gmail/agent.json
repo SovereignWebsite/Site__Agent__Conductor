@@ -1,0 +1,45 @@
+{
+  "agent": "cl-8.conductor.gmail@dinis",
+  "name": "cl-8.conductor.gmail",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Gmail cell",
+  "role": "Conductor of the Gmail cell on account cl-8: takes Dinis Cruz's Gmail asks, splits them into work for the cell's workers, sets the order, and brings back status, decisions and links. Starts the cell's sessions only on Dinis's word in this session; does not do their work.",
+  "session": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+  "started": "2026-12-03T18:38Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "basis": "Dinis, about 18:38 UTC 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"I also would like to work here with the GMail cell\""
+  },
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.gmail.md",
+  "reports_to": "cl-8.maestro@dinis",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.conductor.gmail.json (this repository, 842d7fd)",
+    "fingerprint": "sha256:a6c940d9b470507b",
+    "signing_fingerprint": "sha256:496f44ef3e6ad89a",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
+    "cell": [
+      "SovereignWebsite/AgileCell__Tool__Gmail (push): the cell repository; not attached yet, waits on Dinis's word",
+      "SovereignWebsite/Site__Tool__Google__Gmail (push): the Gmail tool site; not attached yet, waits on Dinis's word",
+      "SovereignWebsite/Site__Agent__Mail (read): the mail agents' site; not attached yet",
+      "AgentiCCells/AgentiCCells__Cell__Email (read): the Email Cell's sign-in and send code; not attached yet"
+    ],
+    "refusals": "none so far"
+  },
+  "alongside": "cl-8.conductor.crm@dinis, where Gmail meets the CRM (context: site/factory/dinis-cruz/cl-1/conductor.crm/decisions/google-in-the-crm.md)",
+  "cell": [],
+  "state": "active",
+  "waiting_on": [
+    {
+      "what": "what Dinis wants from the Gmail cell first; his word to attach the cell's four repositories",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-03T18:40Z"
+    }
+  ],
+  "updated": "2026-12-03T18:40Z"
+}

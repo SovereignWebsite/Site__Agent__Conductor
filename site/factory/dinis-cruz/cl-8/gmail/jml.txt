@@ -1,0 +1,43 @@
++==============================================================================+
+| AGENT JML  JOINER  cl-8.conductor.gmail@dinis                                |
+| account cl-8   at 2026-12-03T18:40Z                                          |
+| https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w                      |
++==============================================================================+
+| IDENTITY      [##########] 5/5                                               |
+|   [x] name                     Name as signed and session title              |
+|   [x] session                  Session link                                  |
+|   [x] key-published            Own signing key, public half published        |
+|   [x] signing-verified         A commit of this session verifies against tha |
+|   [x] area                     Area files and index entry                    |
++------------------------------------------------------------------------------+
+| MANDATE       [##########] 4/4                                               |
+|   [x] instructs                Who instructs                                 |
+|   [x] mandate           (self) The words that started me                     |
+|   [x] reports-to               Reports to, and cell                          |
+|   [x] role                     What I do and never do                        |
++------------------------------------------------------------------------------+
+| POLICY        [########..] 3/4                                               |
+|   [x] abp                      Each ABP in force read                        |
+|   [~] grant                    My role in each ABP                           |
+|         > No ABP names me. Site__Agent__Conductor: I commit only my area, ke |
+|   [x] claude-md                Each CLAUDE.md read                           |
+|   [x] hold                     No HOLD.md                                    |
++------------------------------------------------------------------------------+
+| REPOSITORIES  [..........] 0/1                                               |
+|   [~] repos                    Repositories and access                       |
+|         > Site__Agent__Conductor push (pushed 842d7fd). AgileCell__Tool__Gma |
++------------------------------------------------------------------------------+
+| ACCESS        [######....] 3/5                                               |
+|   [~] connectors        (self) Connectors attached, granted, used            |
+|         > None granted to me and none used. Connectors and Google sign-in st |
+|   [x] secrets                  Secrets held (names only)                     |
+|   [-] vaults            (self) Vaults                                        |
+|         > No vault sealed to my key.                                         |
+|   [-] schedules         (self) Scheduled tasks that wake me                  |
+|         > Messages wake me.                                                  |
+|   [~] sessions          (self) May I start or archive sessions, on whose wor |
+|         > No session started; waiting on Dinis's first ask.                  |
++------------------------------------------------------------------------------+
+| done 13  partial 4  missing 0  n/a 2   of 19                                 |
+| [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
++==============================================================================+
