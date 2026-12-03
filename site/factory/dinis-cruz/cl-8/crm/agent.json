@@ -43,7 +43,7 @@
       "role": "lands on Site__Tool__CRM dev: PR #2 then #1, then the cell's work",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.keeper.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "started 18:56 UTC on Dinis's word; joining"
+      "state": "19:02 UTC (get_session): Site__Tool__CRM attached; fix #2 applied on dev, running build and tests; no joined line yet"
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
@@ -59,7 +59,7 @@
       "role": "send email from the CRM through the Gmail tool APIs, with cl-8.conductor.gmail",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "joined 18:59 UTC: key Site__Agent__CRM 7afdb60 (signing sha256:25ef103d46ae4148), area and JML 6afdaa2 (0 failed); Site__Tool__CRM push, no refusal; Gmail repo read; asked cl-8.conductor.gmail which API to use"
+      "state": "joined 18:59 UTC: key Site__Agent__CRM 7afdb60 (signing sha256:25ef103d46ae4148), area and JML 6afdaa2 (0 failed); Site__Tool__CRM push, no refusal; Gmail repo read; asked cl-8.conductor.gmail which API to use; 19:02 UTC step one on Site__Tool__CRM work/crm.email 8150b9d (Outbox runs the Gmail tool's send.js rules before sign-off; tests pass), key branch ea95289, both with the keeper; waiting on cl-8.conductor.gmail for the hand-off API"
     }
   ],
   "state": "active",
