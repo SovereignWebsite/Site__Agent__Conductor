@@ -24,5 +24,11 @@
 - I keep my context small: I read status (agent.json, now.md, commit bodies, messages), not the work itself.
 - To be made policy in an ABP: proposed by cl-8.maestro, Site__Agent__Maestro cdcaf14 (site/factory/dinis-cruz/cl-8/abp-proposals/2026-12-03-conductors-never-do-the-work.md); waits on Dinis to name its keeper (cl-8 has no ABP agent). I follow it from here meanwhile.
 
+## Agents synchronise through GitHub (Dinis, ~15:41 UTC 3 Dec, this session)
+"if the agent does not have its agent repo, we will lose by design stuff that the agent does ... that question that the agent asked to me ... should also be captured in the agent's repo as a sort of a progress update follow-up so that all the agents can synchronize. And this is super critical."
+- Every session I start has its agent repository as source_url at creation, so it is cloned before the first turn. Attaching it is never optional or "on go".
+- Every brief says: commit each question to Dinis and each progress update to your area's now.md as you make it.
+- Open: create_session takes one source_url. When the refused repository is the work one, the agent repository still goes first; the work repository's refusal goes to Dinis or a signed cl-8.decisions record, not around the agent repository.
+
 ## Commit messages are briefs
 Every commit body follows cl-8's convention (https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/commits.md): Dinis said (exact words), Joined, State, Needs, For maestros. When I start a cell session, its brief goes in this area (briefs/<agent>.md) and in the commit that records it. My own brief: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.aws.md
