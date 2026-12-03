@@ -238,14 +238,14 @@
       "group": "access",
       "id": "sessions",
       "label": "May I start or archive sessions, on whose word",
-      "status": "partial",
+      "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "First work, once Dinis gives his word in this session: start cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant and cl-8.counsel",
-        "source": "my start prompt from cl-8.maestro",
-        "tool": "create_session (not used)"
+        "quote": "yes, start all five, cl-8.abp first",
+        "source": "Dinis Cruz, in this session, 3 Dec 2026 ~15:46 UTC",
+        "tool": "create_session"
       },
-      "note": "No session started; waiting on Dinis's word here. I archive none."
+      "note": "Started the five governance sessions at his word. A signed cl-8.decisions record alone was refused by my session's permission check (15:40). I archive none."
     }
   ]
 }

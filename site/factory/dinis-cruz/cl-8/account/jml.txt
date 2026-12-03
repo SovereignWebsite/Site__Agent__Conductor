@@ -26,7 +26,7 @@
 | REPOSITORIES  [##########] 1/1                                               |
 |   [x] repos                    Repositories and access                       |
 +------------------------------------------------------------------------------+
-| ACCESS        [######....] 3/5                                               |
+| ACCESS        [########..] 4/5                                               |
 |   [~] connectors        (self) Connectors attached, granted, used            |
 |         > None granted to me and none used. Attached and unused.             |
 |   [x] secrets                  Secrets held (names only)                     |
@@ -34,9 +34,8 @@
 |         > No vault sealed to my key.                                         |
 |   [-] schedules         (self) Scheduled tasks that wake me                  |
 |         > Messages wake me.                                                  |
-|   [~] sessions          (self) May I start or archive sessions, on whose wor |
-|         > No session started; waiting on Dinis's word here. I archive none.  |
+|   [x] sessions          (self) May I start or archive sessions, on whose wor |
 +------------------------------------------------------------------------------+
-| done 14  partial 3  missing 0  n/a 2   of 19                                 |
+| done 15  partial 2  missing 0  n/a 2   of 19                                 |
 | [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
 +==============================================================================+

@@ -28,43 +28,43 @@
       "SovereignWebsite/Site__Agent__Maestro (public clone)",
       "SovereignWebsite/Site__Agent__ABP (public clone, for the JML standard)"
     ],
-    "refusals": "create_session cl-8.abp@dinis, 15:40 UTC: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].\""
+    "refusals": "create_session cl-8.abp@dinis, 15:40 UTC (acting on the signed record alone): \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].\" Cleared by Dinis's word in this session, 15:46."
   },
   "governance": [
     {
       "agent": "cl-8.abp@dinis",
       "repo": "SovereignWebsite/Site__Agent__ABP",
       "role": "answers ABP and JML questions for cl-8 agents",
-      "session": null,
-      "state": "to start, on Dinis's word in this session"
+      "session": "https://claude.ai/code/session_015gaHdcZxXDiojSYYZHfQcK",
+      "state": "started 15:46 UTC 3 Dec by me at Dinis's word here; joining"
     },
     {
       "agent": "cl-8.security@dinis",
       "repo": "SovereignWebsite/Site__Agent__Security",
       "role": "panel: keys, vaults, AWS roles and IAM scope, repository access",
-      "session": null,
-      "state": "to start, on Dinis's word in this session"
+      "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+      "state": "started 15:47 UTC 3 Dec by me at Dinis's word here; joining"
     },
     {
       "agent": "cl-8.strategy@dinis",
       "repo": "SovereignWebsite/Site__Agent__Strategy",
       "role": "panel: fit with cl-8's work and Dinis's aims",
-      "session": null,
-      "state": "to start, on Dinis's word in this session"
+      "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+      "state": "started 15:47 UTC 3 Dec by me at Dinis's word here; joining"
     },
     {
       "agent": "cl-8.accountant@dinis",
       "repo": "SovereignWebsite/Site__Agent__Accountant",
       "role": "panel: money and usage",
-      "session": null,
-      "state": "to start, on Dinis's word in this session"
+      "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+      "state": "started 15:47 UTC 3 Dec by me at Dinis's word here; joining"
     },
     {
       "agent": "cl-8.counsel@dinis",
       "repo": "SovereignWebsite/Site__Agent__Counsel",
       "role": "panel: personal data and platform terms",
-      "session": null,
-      "state": "to start, on Dinis's word in this session"
+      "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+      "state": "started 15:47 UTC 3 Dec by me at Dinis's word here; joining"
     }
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
@@ -72,10 +72,10 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "create_session refused by the auto mode classifier; Dinis's word in this session (or a permission rule) to start the five governance sessions",
-      "who": "Dinis Cruz, in this session",
-      "since": "2026-12-03T15:40Z"
+      "what": "each governance agent's joined status (key, area, JML)",
+      "who": "cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant, cl-8.counsel",
+      "since": "2026-12-03T15:47Z"
     }
   ],
-  "updated": "2026-12-03T15:44Z"
+  "updated": "2026-12-03T15:48Z"
 }
