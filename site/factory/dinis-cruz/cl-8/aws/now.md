@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:38: role.md takes in the CLAUDE.md rule (4539d38): signed cl-8.decisions records count as instructions, with both checks. Read at source.
 - 2026-12-03 15:36: at Dinis's word ("yes, start the fresh iam session now"): started cl-8.aws.iam (2), session_015gaHdaUWntkFBAo8h7sovE, Site__Platform__AWS as source; the first session asked to save its state. One refresh only.
 - 2026-12-03 15:34: one refresh at most (Dinis via cl-8.maestro: "unless it is stuck on a loop and then we need to look at it"): if a successor gets the same refusal, stop and send the refusal word for word.
 - 2026-12-03 15:34: cl-8.aws.iam's refused push: cl-8.maestro sent it to cl-8.decisions for a signed record (Dinis ~15:33 in its session). If still refused, a refreshed cl-8.aws.iam session (Site__Platform__AWS as source, home attached after) is mine to start: I will start it only on Dinis's word in this session.
