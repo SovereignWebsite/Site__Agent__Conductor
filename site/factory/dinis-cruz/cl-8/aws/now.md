@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:06: cl-8.aws.lambda up (checked on dev): key 98210ba, design f52fd4f docs/lambda/cl-8-wayback.md. For Dinis: build v1 (read only: Availability and CDX)?, region eu-west-2 or us-east-1?, first deploy by console quick-create stack?, whose archive.org account for v2 (Save Page Now)?
 - 2026-12-03 15:01: started cl-8.aws.lambda@dinis (session_015gaHddsKKyg5jsbpfZCg1s) at Dinis's word (~15:00): the Wayback Machine Lambda; brief briefs/cl-8.aws.lambda.md (5c79fcd).
 - 2026-12-03 15:00: at Dinis's word, published my key alone in Site__Platform__AWS (6de8069) and Site__Agent__AWS (818acb2). Not in Site__Platform__AWS__Roles: its signers-pin.json admits only aws.a. The local signer check could not reach the Factory's keys.json ("the GitHub API did not answer"); the deploy run will check.
 - 2026-12-03 14:59: Dinis in this session: no take-over, no hand-over; agents collaborate on the same repositories, kept in sync, and delegate work to each other. aws-picture.md rewritten so; relayed to cl-8.maestro for the maestros. His message ended mid-sentence ("And"); asked him to finish.

@@ -47,7 +47,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "started by me 15:01 UTC at Dinis's word (~15:00 UTC)"
+      "state": "up 15:05 UTC: key signing sha256:6e47b5778b427258 (Site__Agent__AWS edf844f, Site__Platform__AWS 98210ba); area and JML f24cb36 (19 checks, 0 failed); design Site__Platform__AWS f52fd4f docs/lambda/cl-8-wayback.md; waiting on Dinis's four answers"
     }
   ],
   "picture": "aws-picture.md",
@@ -70,5 +70,5 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-03T15:02Z"
+  "updated": "2026-12-03T15:06Z"
 }
