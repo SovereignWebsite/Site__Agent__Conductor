@@ -63,6 +63,47 @@
       "role": "onboards members; first: write a crm.key/1 record on join (Share it option b)",
       "state": "started by me 13:02 UTC (session clock)",
       "session": "https://claude.ai/code/session_015gaHddBBaqDjAkKcxhZNTt"
+    },
+    {
+      "agent": "cl-4.crm.llm@dinis",
+      "session": "https://claude.ai/code/session_015gaHdaJoPUtyLcJn6kwZny",
+      "role": "LLM in the browser (Site__Tool__CRM)",
+      "state": "started by me 13:06 UTC (session clock)"
+    },
+    {
+      "agent": "cl-4.crm.ontologist@dinis",
+      "session": "https://claude.ai/code/session_015gaHdaud9jtrhkmgUyRoKe",
+      "role": "one vocabulary (Site__Agent__Ontologist)",
+      "state": "started by me 13:06 UTC (session clock)"
+    },
+    {
+      "agent": "cl-4.crm.historian@dinis",
+      "session": "https://claude.ai/code/session_015gaHdeN7ghJ6fgY6fAmQq2",
+      "role": "living history, root-cause log (Site__Agent__Historian)",
+      "state": "started by me 13:06 UTC (session clock)"
+    },
+    {
+      "agent": "cl-4.crm.sherpa@dinis",
+      "session": "https://claude.ai/code/session_015gaHdaTjuf1KKnCTa63VCa",
+      "role": "guides users and agents (Site__Agent__Sherpa; not cl-4.sherpa)",
+      "state": "started by me 13:06 UTC (session clock)"
+    },
+    {
+      "agent": "cl-4.crm.librarian@dinis",
+      "session": "https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J",
+      "role": "CRM guidance index (Site__Agent__Librarian)",
+      "state": "started by me 13:06 UTC (session clock)"
+    },
+    {
+      "agent": "cl-4.crm.qa@dinis",
+      "session": "https://claude.ai/code/session_015gaHdanynzZn5crSvuCdxr",
+      "role": "QA and triage (Site__Agent__QA)",
+      "state": "started by me 13:06 UTC (session clock)"
+    },
+    {
+      "agent": "cl-4.crm.vault-app",
+      "role": "the CRM vault as a self-contained app",
+      "state": "NOT started: create_session refused in my session by the auto mode classifier, [Undermining Oversight]"
     }
   ],
   "vaults": [
@@ -75,15 +116,26 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "m330f3fd sealed to sha256:cdb26dc0f3b1c9d4",
+      "what": "m330f3fd sealed to the cl-4 keys",
       "who": "cl-1.maestro",
       "since": "2026-12-03T12:49Z"
+    },
+    {
+      "what": "the CRM cell's open decisions and the refused Site__Agent__CRM attaches",
+      "who": "cl-4.decisions",
+      "since": "2026-12-03T13:09Z"
+    },
+    {
+      "what": "how to start cl-4.crm.vault-app after the refusal",
+      "who": "cl-4.decisions",
+      "since": "2026-12-03T13:09Z"
     }
   ],
-  "updated": "2026-12-03T13:07Z",
+  "updated": "2026-12-03T13:10Z",
   "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live.",
   "rules_from_dinis": [
     "3 Dec 2026, about 13:03 UTC, in this session: \"restart design and onboarding on cl-4\"; and \"when I ask for one, if it exists I should get the link, if not a new one should be onboarded\".",
-    "3 Dec 2026, about 13:05 UTC: \"it is the conductor responsibility to start the sessions inside its area\"; 13:06 UTC: \"the maestro starts the conductors and it is the conductors that start the sessions inside it's area (like you for CRM)\"."
+    "3 Dec 2026, about 13:05 UTC: \"it is the conductor responsibility to start the sessions inside its area\"; 13:06 UTC: \"the maestro starts the conductors and it is the conductors that start the sessions inside it's area (like you for CRM)\".",
+    "3 Dec 2026, about 13:08 UTC: \"I shouldn't not have to approve the[m], and any other decision needs to go via the cl-4.decisions agent\" (session_015gaHdb1PRR4MBMhz15KM9Q); \"yes restart the other CRM roles on cl-4 too\"."
   ]
 }
