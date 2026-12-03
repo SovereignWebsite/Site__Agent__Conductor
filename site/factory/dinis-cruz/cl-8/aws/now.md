@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 18:55: titles v2: mine "🟢 🙋 🧭 cl-8.conductor.aws@dinis"; passed to lambda, iam (3), security; role.md updated. iam (3) one-go result sent to cl-8.maestro.
 - 2026-12-03 18:38: status emojis in titles (Dinis via cl-8.maestro, ~18:36): my title "🟡 🧭 cl-8.conductor.aws@dinis" (two decisions wait on Dinis: iam key fix and its second push repository); rule passed to lambda, iam (3), security; in role.md for every start prompt.
 - 2026-12-03 15:48: one-go test (cl-8.jml, Site__Agent__JML c644443): iam (3) set itself up alone; add_repo push to Site__Platform__AWS refused again at 15:46:32. My brief told it to name its key cl-8.aws.iam-3.json: Site__Agent__AWS signers.mjs finds keys only at site/keys/cl-8.aws.iam.json and skips retired ones, so its commits 6d17f8c, 40f30a3, 14d8873 will not deploy. Fix is Dinis's call (asked here).
 - 2026-12-03 15:47: evidence (Dinis): cl-8.aws.security set itself up with no input from him: Site__Agent__AWS as source, then add_repo push Site__Platform__AWS, both bootstrapped. iam (1) had the same shape and its Site__Platform__AWS attach was refused, so the refusal is per session, not per prompt shape. iam (3) is the second test.
