@@ -17,7 +17,9 @@ Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your s
 Share it is right: design checked 390 and 1440, light and dark, 0/1/7 people; qa passed share-known and known-nokey (29/29) on v0.1.258. Landed: share-known, known-nokey, share-rows, admin-dev key/area/jml, onboarding and design keys, member-key, newkey, C5 restart.md.
 With the keeper: design-fixes 1f955b5, team-keys 78351ac, pm-2 key, areas. Held by the keeper: C4 (wants Dinis's word in its own session; sent it both public records).
 With admin-dev: (5) explicit "replaces" for key links; design's calls (a) hide replaced agent keys in Share it, (b) no floating Feedback under 600 px.
-Next: after the keeper's queue, restart keeper, admin-dev, onboarding, design with add_repo pre-approved (C1).
+Keeper 13:27 UTC: on dev also pm-2 key 35adb5a, design-fixes 6cd5c68, team-keys b66ccf2, app rebuild b52534f; 294 unit, 16 browser tests pass. Sent back: onboarding's area (not signed by its published key), design's area (bare session ids, leak scan).
+C1 restart BLOCKED: starting cl-4.crm.keeper-2 was refused in my session (auto mode classifier, [Undermining Oversight]), as vault-app was. Not retried; folded into C7 at cl-4.decisions (a create_session permission rule for this session). The current keeper, admin-dev, onboarding, design keep working.
+C4: the keeper needs Dinis's word in its own session, or a restart with the routing rule in its brief (blocked). With cl-4.decisions for Dinis's list.
 
 ## Open, in order (from cl-1's team-handover.md)
 1. The new keeper lands admin-dev's three Share it fixes first: Site__Tool__CRM work/crm.admin-dev.share-known head 1cfdb9c on bbf1cd3 (dev is now 6bef54e), patch sha256 3c40ffeb...35f5a3e5af77727; site/app copies of app.js and create.mjs; test browser-share-known.cjs. Then Dinis re-opens the CRM team vault so the new keys show.
