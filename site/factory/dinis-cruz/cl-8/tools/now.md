@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 18:58: title now "🟡 🙋 🧭 cl-8.conductor.tools@dinis", per titles v3 relayed by cl-8.maestro (material; a convention for my own title). Still waiting on Dinis for questions (1) to (4) below.
 - 2026-12-03 18:55: questions to Dinis, in this session: (1) which repositories may I attach (AgentiCCells__Site__Video-Recorder and AgentiCCells__Site__Tools with push; the-cyber-boardroom/SGraph-AI__Tools read, which cl-8.maestro could not reach)? (2) where should the Video Recorder's proper website live: AgentiCCells__Site__Video-Recorder (video-recorder.agenticcells.site), or a new site? (3) the cell repository's name: I propose SovereignWebsite/AgileCell__Tool__SGraph-Tools. (4) may I start the first workers (site, bug fixing, QA) once (1) to (3) are settled? Waiting on him.
 - 2026-12-03 18:54: area written (agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt) and listed in site/factory/index.json.
 - 2026-12-03 18:52: key published, 5399d67 (signing sha256:b28443fbedd82227); verifies against that key alone.

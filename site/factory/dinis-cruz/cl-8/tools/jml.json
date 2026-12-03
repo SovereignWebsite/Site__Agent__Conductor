@@ -20,7 +20,7 @@
         "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 5399d67",
         "out": "cl-8.conductor.tools@dinis"
       },
-      "note": "Session title: 🟣 🙋 🧭 cl-8.conductor.tools@dinis."
+      "note": "Session title: 🟡 🙋 🧭 cl-8.conductor.tools@dinis."
     },
     {
       "group": "identity",
