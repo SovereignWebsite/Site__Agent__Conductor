@@ -7,13 +7,15 @@ Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your s
 - Key made and published: site/keys/cl-4.conductor.crm.json, 48ac53b (sha256:cdb26dc0f3b1c9d4, signing sha256:ec413abce15e0749).
 
 ## The cell
+- Joiner checklists (Dinis via cl-4.maestro, 12:55 UTC): mine 7cd2af5, pm 9fc9b2a, admin-dev a9e47a0; keeper's to come.
 - cl-4.crm.pm: up, session_015gaHdcgomdrixDZEQ3t8JT (12:51 UTC). Its Site__Tool__CRM key file 6bef54e is the old session's; told to publish site/keys/cl-4.crm.pm-2.json as an added file. Email Cell attach refused: sent to cl-4.maestro.
 - cl-4.crm.keeper: up, session_015gaHdb5eeTAw35BUD3cEJg (12:52 UTC), key 5e4593d. Landing share-known 1cfdb9c first. Site__Agent__CRM and Email Cell attaches refused: sent to cl-4.maestro.
-- cl-4.crm.admin-dev: session_015gaHda3eoqgV2rzjyQEcRa, blocked on an add_repo approval in its own session (Dinis).
+- cl-4.crm.admin-dev: up 12:58 UTC, session_015gaHda3eoqgV2rzjyQEcRa. Key work/crm.admin-dev.key 981979d and area a9e47a0 (jml.json) for the keeper to land. Site__Agent__CRM and Site__Agent__Dev attaches refused or unanswered.
 - The 12:21 UTC cl-4 set is archived by cl-4.maestro, each renamed to its successor; the 12:47 set is the only live one.
 
 ## Open, in order (from cl-1's team-handover.md)
 1. The new keeper lands admin-dev's three Share it fixes first: Site__Tool__CRM work/crm.admin-dev.share-known head 1cfdb9c on bbf1cd3 (dev is now 6bef54e), patch sha256 3c40ffeb...35f5a3e5af77727; site/app copies of app.js and create.mjs; test browser-share-known.cjs. Then Dinis re-opens the CRM team vault so the new keys show.
+1a. Share it step 2 shows "Nobody yet" for members who joined through onboarding: their person record holds only a fingerprint, no k1 code (admin-dev, 13:01 UTC; crm/model/crm.mjs memberFile, crm/site/create.mjs keysOfVault). My call, 13:02 UTC: (a) admin-dev lists them as "key not here yet" and merges by fingerprint from /team/keys.json and crm.key/1, on its own branch after 1cfdb9c. (b) onboarding writing a crm.key/1 record on join waits until Dinis says whether onboarding restarts.
 2. m330f3fd (CRM team vault) sealed to each cl-4 key: cl-1.maestro, as keys are published.
 3. Held for Dinis: the public Ask panel (admin-dev's ask-how2 81707ee).
 4. For Dinis: mark the cl-1 key records (conductor, keeper, keeper-2) as ended; whether sha256:db7f79fdd87e030a is his key; the feedback lane key for the pm; the hdhee55y UI vault key (held only by the old vault-app); org-dec00020, 00029, 00033, 00046.

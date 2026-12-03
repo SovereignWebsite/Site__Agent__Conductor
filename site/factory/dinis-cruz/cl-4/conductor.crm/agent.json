@@ -48,7 +48,7 @@
     {
       "agent": "cl-4.crm.admin-dev@dinis",
       "role": "the CRM site and admin pages; first: the three Share it fixes",
-      "state": "started 12:47 UTC; blocked on an add_repo approval in its own session",
+      "state": "up 12:58 UTC; key 981979d and area a9e47a0 to land; building the Share it \"key not here yet\" list (a)",
       "session": "https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa"
     }
   ],
@@ -65,13 +65,8 @@
       "what": "m330f3fd sealed to sha256:cdb26dc0f3b1c9d4",
       "who": "cl-1.maestro",
       "since": "2026-12-03T12:49Z"
-    },
-    {
-      "what": "approve the add_repo prompt in cl-4.crm.admin-dev's session",
-      "who": "Dinis Cruz",
-      "since": "2026-12-03T12:48Z"
     }
   ],
-  "updated": "2026-12-03T12:55Z",
+  "updated": "2026-12-03T13:02Z",
   "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live."
 }
