@@ -9,6 +9,7 @@ Dinis said (this session): "can you look at these bugs reported by angelo" (a sc
 - Proposed to Dinis (waiting on his go): cl-8.crm.keeper (lands #2 then #1 on Site__Tool__CRM dev), cl-8.crm.vault-share (users share and use vaults; WebSummit contacts first), cl-8.crm.email (send email from the CRM via the Gmail tool APIs); each with Site__Agent__CRM as source_url. Asked: our keeper or cl-4's keeper lands; which repository holds the Gmail tool APIs.
 - Dinis's session list shows cl-8.conductor.gmail@dinis: the email worker would agree the Gmail tool API with that cell, not build its own. Asked Dinis to confirm.
 - Dinis on the status emojis (this session): "these emojis are CRAZY powerful ... simple UX, but makes a massive difference in my ability to know where to focus". Passed to cl-8.maestro, keeper of the guidance.
+- Dinis (this session): "for example you can use a shade of red to mean that they are blocked and need me to go there and make a decision". My title is now 🔴 (blocked on his go for the three workers). Sent to cl-8.maestro to settle the scheme for every agent.
 
 ## 18:39 UTC 3 Dec 2026: joined, asking Dinis
 - Key published 557b9a8 (sha256:63c237ec982d0703, signing sha256:f2e40af0b3d58fc7); verifies against that key alone.
