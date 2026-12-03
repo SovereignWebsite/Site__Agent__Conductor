@@ -59,7 +59,7 @@
       "role": "send email from the CRM through the Gmail tool APIs, with cl-8.conductor.gmail",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "started 18:56 UTC on Dinis's word; joining"
+      "state": "joined 18:59 UTC: key Site__Agent__CRM 7afdb60 (signing sha256:25ef103d46ae4148), area and JML 6afdaa2 (0 failed); Site__Tool__CRM push, no refusal; Gmail repo read; asked cl-8.conductor.gmail which API to use"
     }
   ],
   "state": "active",

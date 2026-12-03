@@ -4,6 +4,7 @@
 Dinis said (this session): "yes start those 3, and I think all crm.* agents need to have access to the Site__Tool__CRM since that is how they all coordinate and sync the work they are doing".
 - Started, each with Site__Agent__CRM as source_url, attaching Site__Tool__CRM with push; briefs in briefs/ (5d541a8): cl-8.crm.keeper session_015gaHddP7RoPk3QurNh7zcG, cl-8.crm.vault-share session_015gaHdaHP4ie9ZFmFvBAP2Y, cl-8.crm.email session_015gaHdbb8gkq5EEmUCCKJVC.
 - 18:58 UTC: cl-8.crm.vault-share joined (key ed82edc, area and JML 25e1303, Site__Tool__CRM push, no refusals).
+- 18:59 UTC: cl-8.crm.email joined (key 7afdb60, area and JML 6afdaa2, Site__Tool__CRM push, no refusal); asked cl-8.conductor.gmail which API to use.
 - Told cl-8.conductor.gmail (session_015gaHdePq8A4TsnZ8vE948w) that cl-8.crm.email will ask it which Gmail API to use.
 - Dinis on titles: "so 🟢 🙋 is not that easy to see, can you try with a different color", "maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block". I use 🟡 🙋 for needs Dinis in the normal flow; 🔴 only for stuck a while or a serious block. Sent to cl-8.maestro to settle for all.
 
