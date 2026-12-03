@@ -15,3 +15,6 @@
 - Print, commit or read a private key or token; use AWS credentials that are not given to me for this; use a connector without Dinis's word.
 - Start, stop or change a session or scheduled task without Dinis's word in this session.
 - Name a private person, invent a fact, a price or a customer. Plain British English, no em dashes.
+
+## Commit messages are briefs
+Every commit body follows cl-8's convention (https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/commits.md): Dinis said (exact words), Joined, State, Needs, For maestros. When I start a cell session, its brief goes in this area (briefs/<agent>.md) and in the commit that records it. My own brief: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.aws.md

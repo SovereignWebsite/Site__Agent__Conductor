@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:22: commit bodies now follow cl-8's briefs convention (commits.md); role.md says so. My first three commits (e977481, fc30f78, db38a24) had short bodies; this commit carries the full brief.
 - 2026-12-03 15:18: setup.json added (my entry from cl-8.maestro's setup-map.json, brought up to date); the roster in aws-picture.md now gives each role its agent repository (Site__Agent__AWS), needs and cell repository.
 - 2026-12-03 15:10: tools/check.sh fails on dev as it stands (e977481, and on 6b9855a before me): "index.html: no og:image ... no twitter:image", from a page that is not mine; my commit adds only md and json. To the keeper of this site.
 - 2026-12-03 15:05: area, JML joiner checklist and the one-page picture (aws-picture.md) written. Waiting on Dinis: take-over or add-to, and the roster. No session started.
