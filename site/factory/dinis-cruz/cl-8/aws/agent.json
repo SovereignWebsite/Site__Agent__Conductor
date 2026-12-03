@@ -56,6 +56,14 @@
       "brief": "briefs/cl-8.aws.iam.md (9d96608)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
       "state": "started by me 15:26 UTC at Dinis's ask (~15:26)"
+    },
+    {
+      "agent": "cl-8.aws.security@dinis",
+      "session": "https://claude.ai/code/session_015gaHdcUdXmn14M2QAsbqe8",
+      "role": "security for the AWS site, first: user management on OAuth over AWS (rules, IAM, GitHub permissions), with cl-8.aws.iam; beside security.aws.a",
+      "brief": "briefs/cl-8.aws.security.md (d330662)",
+      "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
+      "state": "started by me 15:27 UTC at Dinis's ask (~15:27)"
     }
   ],
   "picture": "aws-picture.md",
@@ -78,5 +86,5 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-03T15:27Z"
+  "updated": "2026-12-03T15:28Z"
 }
