@@ -36,35 +36,35 @@
       "repo": "SovereignWebsite/Site__Agent__ABP",
       "role": "answers ABP and JML questions for cl-8 agents",
       "session": "https://claude.ai/code/session_015gaHdcZxXDiojSYYZHfQcK",
-      "state": "started 15:46 UTC; no joined status received by 18:38"
+      "state": "joined by 18:49 UTC: key 0a1f5d0 (signing sha256:4140f3463a1d8cc7), area and JML 804cea8 (Site__Agent__ABP). First question answered (answers/2026-12-03__decisions-jml-verify.md). Open: no cl-8-abp role in abp/policies.json. Title 🟢 📘."
     },
     {
       "agent": "cl-8.security@dinis",
       "repo": "SovereignWebsite/Site__Agent__Security",
       "role": "panel: keys, vaults, AWS roles and IAM scope, repository access",
       "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
-      "state": "joined 15:50 UTC: key f8fe6e3, area and JML 262790d (Site__Agent__Security). Refusal, word for word: verify.mjs on its jml.json, \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight].\" Asked Dinis in its session."
+      "state": "joined 15:50 UTC: key f8fe6e3, area and JML 262790d (Site__Agent__Security). Refusal, word for word: verify.mjs on its jml.json, \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight].\" Asked Dinis in its session. Title 🟢 (18:38)."
     },
     {
       "agent": "cl-8.strategy@dinis",
       "repo": "SovereignWebsite/Site__Agent__Strategy",
       "role": "panel: fit with cl-8's work and Dinis's aims",
       "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
-      "state": "joined 15:51 UTC, no refusals: key 8ee67b9, area and JML 036bb0c (Site__Agent__Strategy)"
+      "state": "joined 15:51 UTC, no refusals: key 8ee67b9, area and JML 036bb0c (Site__Agent__Strategy) Title 🟢 (18:38)."
     },
     {
       "agent": "cl-8.accountant@dinis",
       "repo": "SovereignWebsite/Site__Agent__Accountant",
       "role": "panel: money and usage",
       "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
-      "state": "joined 15:49 UTC, no refusals: key e995f1c, area and JML 182d68f (Site__Agent__Accountant)"
+      "state": "joined 15:49 UTC, no refusals: key e995f1c, area and JML 182d68f (Site__Agent__Accountant) Title 🟢 (18:38)."
     },
     {
       "agent": "cl-8.counsel@dinis",
       "repo": "SovereignWebsite/Site__Agent__Counsel",
       "role": "panel: personal data and platform terms",
       "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
-      "state": "started 15:47 UTC; no joined status received by 18:38"
+      "state": "started 15:47 UTC; not joined: waits on Dinis in its session to confirm the join and read-only attaches of Site__Agent__ABP, Site__Agent__Maestro, Site__Agent__Decisions (18:37). Title 🟡 📜."
     }
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
@@ -72,11 +72,11 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "joined status (key, area, JML)",
-      "who": "cl-8.abp@dinis, cl-8.counsel@dinis",
-      "since": "2026-12-03T15:47Z"
+      "what": "cl-8.counsel's join",
+      "who": "Dinis Cruz, in cl-8.counsel's session",
+      "since": "2026-12-03T18:37Z"
     }
   ],
-  "updated": "2026-12-03T18:39Z",
+  "updated": "2026-12-03T18:51Z",
   "title": "🟠 🧭 cl-8.conductor.account@dinis"
 }

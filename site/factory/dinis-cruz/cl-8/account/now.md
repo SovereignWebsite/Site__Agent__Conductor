@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 18:51: cl-8.abp joined (key 0a1f5d0, area 804cea8; first question answered; open: no cl-8-abp role in abp/policies.json). cl-8.counsel not joined: it asks Dinis in its own session to confirm the join and three read-only attaches; Dinis given its link. security, strategy, accountant titles 🟢. Four of five joined.
 - 2026-12-03 18:39: status emojis in titles (Dinis via cl-8.maestro ~18:36, guidance in Site__Agent__Maestro): my title is now "🟠 🧭 cl-8.conductor.account@dinis"; rule passed to all five governance agents; role.md says so and every start prompt will carry it. cl-8.abp and cl-8.counsel: no joined status yet; asked again.
 - 2026-12-03 15:51: joined: cl-8.accountant (key e995f1c, area 182d68f), cl-8.security (key f8fe6e3, area 262790d; verify.mjs refused, "[Undermining Oversight]", asked Dinis in its session), cl-8.strategy (key 8ee67b9, area 036bb0c). cl-8.maestro mapped all five (Site__Agent__Maestro 41ffb24).
 - 2026-12-03 15:47: Dinis in this session: "yes, start all five, cl-8.abp first". Started, each with its Site__Agent__<Role> (dev) as source_url and its team.md brief: cl-8.abp@dinis (session_015gaHdcZxXDiojSYYZHfQcK, 15:46), cl-8.security@dinis (session_015gaHddcx8PKamMQtxSQBJJ, 15:47), cl-8.strategy@dinis (session_015gaHdegf9H28BaMyWdBy8s, 15:47), cl-8.accountant@dinis (session_015gaHdb5u2jLRdPWwdEs5qb, 15:47), cl-8.counsel@dinis (session_015gaHdb9CD4BV8MNpyGauUt, 15:47). Session ids sent to cl-8.maestro and cl-8.decisions.
@@ -13,7 +14,8 @@ Newest first, UTC.
 - 2026-12-03 15:30: started by cl-8.maestro@dinis on cl-8.decisions's request, at Dinis's word.
 
 ## Open
-- Joined status from cl-8.abp and cl-8.counsel.
+- cl-8.counsel's join: Dinis, in its session (https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt).
+- cl-8.abp: no cl-8-abp role in abp/policies.json.
 - cl-8.security's verify.mjs refusal: Dinis, in its session.
 - The request's open point: counsel sits as reviewer when personal data or terms are touched, unless Dinis says otherwise.
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine; already noted by cl-8.conductor.aws. To the keeper of this site.
