@@ -30,5 +30,7 @@ Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cel
 ## Dinis, 13:04:56Z (event a5ef6e12, per cl-4.decisions)
 "I shouldn't not have to approve the[m], and any other decision needs to go via the cl-4.decisions agent" and "yes restart the other CRM roles on cl-4 too". Decisions now go to cl-4.decisions (session_015gaHdb1PRR4MBMhz15KM9Q); the open ones and the refused Site__Agent__CRM attaches were sent there at 13:09 UTC. New sessions get add_repo pre-approved.
 
+Historian key: Site__Agent__Historian a6f054b (enc sha256:f3f5c5d994d09d45), sent for the m330f3fd re-seal.
+
 Started at 13:06 UTC (session clock): llm session_015gaHdaJoPUtyLcJn6kwZny, ontologist session_015gaHdaud9jtrhkmgUyRoKe, historian session_015gaHdeN7ghJ6fgY6fAmQq2, sherpa session_015gaHdaTjuf1KKnCTa63VCa, librarian session_015gaHdd7PsomqeFD2WUS21J, qa session_015gaHdanynzZn5crSvuCdxr.
 NOT started: vault-app. create_session was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Not retried; with cl-4.decisions.
