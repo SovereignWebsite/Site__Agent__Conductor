@@ -12,25 +12,25 @@
       "repo": "SovereignWebsite/Site__Tool__CRM",
       "access": "push",
       "why": "the product",
-      "state": "not attached yet: waits on Dinis's word here or a signed cl-8.decisions record (start brief)"
+      "state": "attached with push 3 Dec 18:52 UTC; no refusal"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__CRM",
       "access": "push",
       "why": "the CRM team's agents' site",
-      "state": "not attached yet: waits on Dinis's word here or a signed cl-8.decisions record (start brief)"
+      "state": "attached with push 3 Dec 18:52 UTC; no refusal"
     },
     {
       "repo": "SovereignWebsite/AgileCell__Tool__CRM",
       "access": "push",
       "why": "the cell repository",
-      "state": "not attached yet: waits on Dinis's word here or a signed cl-8.decisions record (start brief)"
+      "state": "attached with push 3 Dec 18:52 UTC; no refusal"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Decisions-CRM",
       "access": "read",
       "why": "the CRM team's decisions",
-      "state": "not attached yet: waits on Dinis's word here or a signed cl-8.decisions record (start brief)"
+      "state": "public: read through the git proxy (read_available)"
     }
   ],
   "cell": "CRM",
@@ -41,6 +41,6 @@
     "area and index entry",
     "JML joiner: jml.json and jml.txt"
   ],
-  "status": "key 557b9a8; area and JML in the next commit; cell repositories pending",
-  "updated": "2026-12-03T18:39Z"
+  "status": "key 557b9a8; area and JML f16c653; cell repositories attached 18:52 UTC (Dinis's ask to look at the bugs)",
+  "updated": "2026-12-03T18:53Z"
 }

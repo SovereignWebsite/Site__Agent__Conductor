@@ -1,5 +1,13 @@
 # cl-8.conductor.crm: now
 
+## 18:53 UTC 3 Dec 2026: Dinis's first asks; roster proposed
+Dinis said (this session): "can you look at these bugs reported by angelo" (a screenshot: "there are 2 issues waiting on the SovereignWebsite/Site__Tool__CRM, can you ask your keeper to pick them up?"), "and we really need to have that workflow working of having our users sharing and using vaults between them", "for example the vault from the contacts we have from the WebSummit, and the ability to send emails from the CRM (via our Gmail tool apis)".
+- Attached on that ask, 18:52 UTC, no refusals: Site__Tool__CRM, Site__Agent__CRM, AgileCell__Tool__CRM (push); Site__Agent__Decisions-CRM is public, read through the git proxy.
+- The two items are PRs into Site__Tool__CRM dev (dev at 0c2eac1), both mergeable clean, addressed to cl-1.conductor.crm to land:
+  - #2 work/crm.g-maestro cc12590: the Open button on #/create's "Where it lives" does nothing (status written to #v-status, which only the You page has); a one-line fix in crm/site/app.js and site/app/app.js; 285 tests pass; not tried in a browser.
+  - #1 work/g.maestro a59dad5: g.maestro's key (Dinis to merge, per /join/), its team area, and answers in crm/notes/for-angelo.md with feature requests; asks three questions of Dinis.
+- Proposed to Dinis (waiting on his go): cl-8.crm.keeper (lands #2 then #1 on Site__Tool__CRM dev), cl-8.crm.vault-share (users share and use vaults; WebSummit contacts first), cl-8.crm.email (send email from the CRM via the Gmail tool APIs); each with Site__Agent__CRM as source_url. Asked: our keeper or cl-4's keeper lands; which repository holds the Gmail tool APIs.
+
 ## 18:39 UTC 3 Dec 2026: joined, asking Dinis
 - Key published 557b9a8 (sha256:63c237ec982d0703, signing sha256:f2e40af0b3d58fc7); verifies against that key alone.
 - Area, index entry and JML joiner written.

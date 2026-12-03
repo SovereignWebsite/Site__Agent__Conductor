@@ -24,26 +24,40 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
-    "to_attach": [
-      "SovereignWebsite/Site__Tool__CRM (push): the product; attached only on Dinis's word here or a signed cl-8.decisions record",
-      "SovereignWebsite/Site__Agent__CRM (push): the CRM team's agents' site; attached only on Dinis's word here or a signed cl-8.decisions record",
-      "SovereignWebsite/AgileCell__Tool__CRM (push): the cell repository; attached only on Dinis's word here or a signed cl-8.decisions record",
-      "SovereignWebsite/Site__Agent__Decisions-CRM (read): the CRM team's decisions; attached only on Dinis's word here or a signed cl-8.decisions record"
-    ],
     "read_only": [
+      "SovereignWebsite/Site__Agent__Decisions-CRM (public: read through the git proxy; add_repo answered read_available)",
       "SovereignWebsite/Site__Agent__ABP (public clone, JML standard)",
       "SovereignWebsite/Site__Agent__Maestro (public clone, jml-ascii.mjs)"
     ],
-    "refusals": "none so far"
+    "refusals": "none so far",
+    "work": [
+      "SovereignWebsite/Site__Tool__CRM dev, push, attached 18:52 UTC",
+      "SovereignWebsite/Site__Agent__CRM dev, push, attached 18:52 UTC",
+      "SovereignWebsite/AgileCell__Tool__CRM, push, attached 18:52 UTC"
+    ]
   },
   "cell": [],
-  "state": "onboarding",
+  "state": "active",
   "waiting_on": [
     {
-      "what": "which bugs and flows come first; and the word to attach the four cell repositories",
+      "what": "go on the worker roster (keeper, vault-share, email) and whether cl-8 lands on Site__Tool__CRM or cl-4's keeper does; which repository holds the Gmail tool APIs",
       "who": "Dinis Cruz, in this session",
-      "since": "2026-12-03T18:39Z"
+      "since": "2026-12-03T18:53Z"
     }
   ],
-  "updated": "2026-12-03T18:39Z"
+  "updated": "2026-12-03T18:53Z",
+  "asks": [
+    {
+      "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
+      "from": "Dinis, 18:5x UTC, this session"
+    },
+    {
+      "ask": "users sharing and using vaults between them; first case: the WebSummit contacts vault",
+      "from": "Dinis, this session"
+    },
+    {
+      "ask": "send emails from the CRM through our Gmail tool APIs",
+      "from": "Dinis, this session"
+    }
+  ]
 }
