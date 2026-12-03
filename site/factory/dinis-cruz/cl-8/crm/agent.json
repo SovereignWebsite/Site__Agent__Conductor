@@ -1,0 +1,49 @@
+{
+  "agent": "cl-8.conductor.crm@dinis",
+  "name": "cl-8.conductor.crm",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "CRM (Site__Tool__CRM)",
+  "role": "Conductor of the CRM cell on account cl-8, alongside cl-4.conductor.crm (no take-over): takes Dinis's CRM asks (first: a couple of bugs and better flows), sets the order, starts the cell's workers on Dinis's word in this session, and brings back status and links. Does not do the workers' work.",
+  "session": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
+  "started": "2026-12-03T18:38Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "basis": "Dinis, 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"next can you bootstrap the CRM cell here so that we can fix a couple bugs and improve the flows\""
+  },
+  "reports_to": "cl-8.maestro@dinis",
+  "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
+  "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.crm.md",
+  "key": {
+    "where": "site/keys/cl-8.conductor.crm.json (this repository, 557b9a8)",
+    "fingerprint": "sha256:63c237ec982d0703",
+    "signing_fingerprint": "sha256:f2e40af0b3d58fc7",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
+    "to_attach": [
+      "SovereignWebsite/Site__Tool__CRM (push): the product; attached only on Dinis's word here or a signed cl-8.decisions record",
+      "SovereignWebsite/Site__Agent__CRM (push): the CRM team's agents' site; attached only on Dinis's word here or a signed cl-8.decisions record",
+      "SovereignWebsite/AgileCell__Tool__CRM (push): the cell repository; attached only on Dinis's word here or a signed cl-8.decisions record",
+      "SovereignWebsite/Site__Agent__Decisions-CRM (read): the CRM team's decisions; attached only on Dinis's word here or a signed cl-8.decisions record"
+    ],
+    "read_only": [
+      "SovereignWebsite/Site__Agent__ABP (public clone, JML standard)",
+      "SovereignWebsite/Site__Agent__Maestro (public clone, jml-ascii.mjs)"
+    ],
+    "refusals": "none so far"
+  },
+  "cell": [],
+  "state": "onboarding",
+  "waiting_on": [
+    {
+      "what": "which bugs and flows come first; and the word to attach the four cell repositories",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-03T18:39Z"
+    }
+  ],
+  "updated": "2026-12-03T18:39Z"
+}

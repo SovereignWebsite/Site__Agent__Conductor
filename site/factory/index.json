@@ -58,6 +58,12 @@
           "account": "cl-8",
           "project": "Account governance",
           "path": "/factory/dinis-cruz/cl-8/account/agent.json"
+        },
+        {
+          "agent": "cl-8.conductor.crm@dinis",
+          "account": "cl-8",
+          "project": "CRM",
+          "path": "/factory/dinis-cruz/cl-8/crm/agent.json"
         }
       ]
     }
