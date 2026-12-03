@@ -27,7 +27,7 @@ Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cel
 ## Dinis, 13:03 UTC
 "restart design and onboarding on cl-4". Standing rule: when he asks for an agent, give him its link if it exists, otherwise have a new one onboarded. Checked list_sessions: neither existed on cl-4. Dinis then: "it is the conductor responsibility to start the sessions inside its area" and "the maestro starts the conductors and it is the conductors that start the sessions inside it's area". I cancelled my ask of cl-4.maestro and started both: cl-4.crm.design session_015gaHddMTxhtQCp7pbqaG4v, cl-4.crm.onboarding session_015gaHddBBaqDjAkKcxhZNTt.
 
-## Dinis, 13:08 UTC
+## Dinis, 13:04:56Z (event a5ef6e12, per cl-4.decisions)
 "I shouldn't not have to approve the[m], and any other decision needs to go via the cl-4.decisions agent" and "yes restart the other CRM roles on cl-4 too". Decisions now go to cl-4.decisions (session_015gaHdb1PRR4MBMhz15KM9Q); the open ones and the refused Site__Agent__CRM attaches were sent there at 13:09 UTC. New sessions get add_repo pre-approved.
 
 Started at 13:06 UTC (session clock): llm session_015gaHdaJoPUtyLcJn6kwZny, ontologist session_015gaHdaud9jtrhkmgUyRoKe, historian session_015gaHdeN7ghJ6fgY6fAmQq2, sherpa session_015gaHdaTjuf1KKnCTa63VCa, librarian session_015gaHdd7PsomqeFD2WUS21J, qa session_015gaHdanynzZn5crSvuCdxr.
