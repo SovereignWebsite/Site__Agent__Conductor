@@ -51,7 +51,7 @@
       "role": "users share and use vaults between them; WebSummit contacts vault first",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "joined 18:58 UTC: key Site__Agent__CRM ed82edc (signing sha256:aa533069f0dca6fb), area and JML 25e1303 (0 failed); Site__Tool__CRM push, no refusals; reading Share it, keys, members"
+      "state": "joined 18:58 UTC: key Site__Agent__CRM ed82edc (signing sha256:aa533069f0dca6fb), area and JML 25e1303 (0 failed); Site__Tool__CRM push, no refusals; reading Share it, keys, members; 19:01 UTC findings Site__Agent__CRM 2926e43; building a stand-in vault service and end-to-end test on work/crm.vault-share.e2e; two questions to Dinis in its session"
     },
     {
       "agent": "cl-8.crm.email@dinis",
