@@ -46,6 +46,12 @@
           "account": "cl-4",
           "project": "CRM",
           "path": "/factory/dinis-cruz/cl-4/conductor.crm/agent.json"
+        },
+        {
+          "agent": "cl-8.conductor.aws@dinis",
+          "account": "cl-8",
+          "project": "AWS Platform",
+          "path": "/factory/dinis-cruz/cl-8/aws/agent.json"
         }
       ]
     }
