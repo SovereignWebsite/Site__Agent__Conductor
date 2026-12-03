@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:33: cl-8.aws.security up (key 625e7f7 and 194516a, no refusals); threat model draft Site__Agent__AWS 5fb3af2; waiting on Dinis in its session.
 - 2026-12-03 15:33: cl-8.maestro relays a rule (Dinis ~15:32 in its session, guidance Site__Agent__Maestro 75a1b1d): conductors may take instructions from cl-8.decisions when signed (record in Site__Agent__Decisions verifying against keys/cl-8.decisions.json, with all five supporting agents agreeing or Dinis deciding in its session). It widens who instructs me, so I asked Dinis to confirm here before role.md takes it in.
 - 2026-12-03 15:30: cl-8.aws.iam up (key 6f509e0, area a570763). Refusal, word for word: add_repo push to Site__Platform__AWS: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." It reads from a public clone and asked Dinis.
 - 2026-12-03 15:27: started cl-8.aws.security@dinis (session_015gaHdcUdXmn14M2QAsbqe8) at Dinis's ask: user management on OAuth over AWS, with cl-8.aws.iam (told of the clarified scope). Brief briefs/cl-8.aws.security.md (d330662; its time corrected to 15:27).
