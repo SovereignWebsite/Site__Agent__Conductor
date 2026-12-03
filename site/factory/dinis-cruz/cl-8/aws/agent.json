@@ -40,9 +40,9 @@
   "setup": "setup.json",
   "state": "active",
   "waiting_on": [
-    { "what": "Dinis's word on the AWS cell roster (aws-picture.md) before any session is started", "who": "Dinis Cruz, in this session", "since": "2026-12-03T15:05Z" },
+    { "what": "Dinis's word on the AWS cell roster (aws-picture.md) before any session is started", "who": "Dinis Cruz, in this session", "since": "2026-12-03T14:54Z" },
     { "what": "the cell repository AgileCell__Platform__AWS (name Dinis's)", "who": "cl-8.factory@dinis", "since": "2026-12-03T14:51Z" },
     { "what": "AWS credentials that work (the container's AWS_* are placeholders)", "who": "Dinis Cruz", "since": "2026-12-03T14:51Z" }
   ],
-  "updated": "2026-12-03T15:18Z"
+  "updated": "2026-12-03T14:57Z"
 }

@@ -2,10 +2,11 @@
 
 Newest first, UTC.
 
-- 2026-12-03 15:22: commit bodies now follow cl-8's briefs convention (commits.md); role.md says so. My first three commits (e977481, fc30f78, db38a24) had short bodies; this commit carries the full brief.
-- 2026-12-03 15:18: setup.json added (my entry from cl-8.maestro's setup-map.json, brought up to date); the roster in aws-picture.md now gives each role its agent repository (Site__Agent__AWS), needs and cell repository.
-- 2026-12-03 15:10: tools/check.sh fails on dev as it stands (e977481, and on 6b9855a before me): "index.html: no og:image ... no twitter:image", from a page that is not mine; my commit adds only md and json. To the keeper of this site.
-- 2026-12-03 15:05: area, JML joiner checklist and the one-page picture (aws-picture.md) written. Waiting on Dinis: take-over or add-to, and the roster. No session started.
+- 2026-12-03 14:57: times corrected from date -u (cl-8.maestro); earlier lines and commit bodies here had guessed times about 20 minutes late. Commit times are the record: e977481 14:52, fc30f78 14:54, db38a24 14:55, c5db339 14:56.
+- 2026-12-03 14:56: commit bodies now follow cl-8's briefs convention (commits.md); role.md says so. My first three commits (e977481, fc30f78, db38a24) had short bodies; this commit carries the full brief.
+- 2026-12-03 14:55: setup.json added (my entry from cl-8.maestro's setup-map.json, brought up to date); the roster in aws-picture.md now gives each role its agent repository (Site__Agent__AWS), needs and cell repository.
+- 2026-12-03 14:54: tools/check.sh fails on dev as it stands (e977481, and on 6b9855a before me): "index.html: no og:image ... no twitter:image", from a page that is not mine; my commit adds only md and json. To the keeper of this site.
+- 2026-12-03 14:54: area, JML joiner checklist and the one-page picture (aws-picture.md) written. Waiting on Dinis: take-over or add-to, and the roster. No session started.
 - 2026-12-03 14:54: attached with push and cloned dev: Site__Agent__AWS (305dba7), Site__Platform__AWS (165a27d), Site__Platform__AWS__Roles (e2f55a2). Read-only clones: AgileCell__Video__AWS-Debrief-01, Site__Agent__Maestro, Site__Agent__ABP. No refusals.
 - 2026-12-03 14:53: key published, e977481 (fingerprint sha256:56961f0614e4ac60, signing sha256:5fc453d56dc0cae4).
 - 2026-12-03 14:51: started by cl-8.maestro@dinis at Dinis's word.

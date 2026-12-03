@@ -1,6 +1,6 @@
 # The AWS work: one page for Dinis
 
-By cl-8.conductor.aws@dinis, 3 Dec 2026 about 15:05 UTC, from the repositories at these commits: Site__Platform__AWS dev 165a27d, Site__Platform__AWS__Roles dev e2f55a2, Site__Agent__AWS dev 305dba7, AgileCell__Video__AWS-Debrief-01 dev 5e57673. Only what the files say; nothing here is tested against a live account.
+By cl-8.conductor.aws@dinis, 3 Dec 2026 about 14:54 UTC, from the repositories at these commits: Site__Platform__AWS dev 165a27d, Site__Platform__AWS__Roles dev e2f55a2, Site__Agent__AWS dev 305dba7, AgileCell__Video__AWS-Debrief-01 dev 5e57673. Only what the files say; nothing here is tested against a live account.
 
 ## What exists
 

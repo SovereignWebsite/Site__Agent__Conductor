@@ -48,8 +48,8 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
     "JML joiner: jml.json and jml.txt"
   ],
-  "status": "set up 3 Dec ~15:10 UTC: key e977481, area and JML fc30f78; all existing repositories attached; cell repository pending",
+  "status": "set up 3 Dec ~14:54 UTC: key e977481, area and JML fc30f78; all existing repositories attached; cell repository pending",
   "note": "",
   "source": "copied from SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-8/setup-map.json (updated 2026-12-03T14:54Z) and brought up to date",
-  "updated": "2026-12-03T15:18Z"
+  "updated": "2026-12-03T14:57Z"
 }
