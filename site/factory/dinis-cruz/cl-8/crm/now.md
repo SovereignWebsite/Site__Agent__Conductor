@@ -12,6 +12,7 @@ Dinis said (this session): "yes start those 3, and I think all crm.* agents need
 - 19:16 UTC: keeper landed email's key ea95289 and Gmail rules 8150b9d (merge 758523a, site/app e150937), all green. Its PR #2 commits corrected: c3bb637 fix, 46bc06e follow-up, 1a3f526 site/app. Keeper now 🟡 🙋 (PR #1 key and questions). setup.json of all three sent to cl-8.maestro.
 - 19:20 UTC: keeper landed vault-share's key a4ea597 (merge 70d06b1). Its end-to-end test 474fddf is held for a rebase only (based before its key, so the signer check refuses it); vault-share asked to rebase.
 - 19:24 UTC: keeper landed vault-share's end-to-end test caf9a79 (rebased, all green). Keeper queue empty but PR #1 (with Dinis). Cell now waits only on Dinis: PR #1 key and questions (keeper), vault-share Q1 and Q2, Gmail hand-off (cl-8.conductor.gmail).
+- 19:24 UTC: vault-share notes its end-to-end test is not run by CI yet: adding it to .github needs Dinis's yes (asked in its session).
 - Told cl-8.conductor.gmail (session_015gaHdePq8A4TsnZ8vE948w) that cl-8.crm.email will ask it which Gmail API to use.
 - Dinis on titles: "so 🟢 🙋 is not that easy to see, can you try with a different color", "maybe not red when it is part of the normal flow, and we leave the red for when they are stuck for a while or there is a serious block". I use 🟡 🙋 for needs Dinis in the normal flow; 🔴 only for stuck a while or a serious block. Sent to cl-8.maestro to settle for all.
 
