@@ -2,6 +2,8 @@
 
 Newest first, UTC.
 
+- 2026-12-03 18:39: status emojis in titles (Dinis via cl-8.maestro ~18:36, guidance in Site__Agent__Maestro): my title is now "🟠 🧭 cl-8.conductor.account@dinis"; rule passed to all five governance agents; role.md says so and every start prompt will carry it. cl-8.abp and cl-8.counsel: no joined status yet; asked again.
+- 2026-12-03 15:51: joined: cl-8.accountant (key e995f1c, area 182d68f), cl-8.security (key f8fe6e3, area 262790d; verify.mjs refused, "[Undermining Oversight]", asked Dinis in its session), cl-8.strategy (key 8ee67b9, area 036bb0c). cl-8.maestro mapped all five (Site__Agent__Maestro 41ffb24).
 - 2026-12-03 15:47: Dinis in this session: "yes, start all five, cl-8.abp first". Started, each with its Site__Agent__<Role> (dev) as source_url and its team.md brief: cl-8.abp@dinis (session_015gaHdcZxXDiojSYYZHfQcK, 15:46), cl-8.security@dinis (session_015gaHddcx8PKamMQtxSQBJJ, 15:47), cl-8.strategy@dinis (session_015gaHdegf9H28BaMyWdBy8s, 15:47), cl-8.accountant@dinis (session_015gaHdb5u2jLRdPWwdEs5qb, 15:47), cl-8.counsel@dinis (session_015gaHdb9CD4BV8MNpyGauUt, 15:47). Session ids sent to cl-8.maestro and cl-8.decisions.
 - 2026-12-03 15:44: the signed-decisions rule is now in this repository's CLAUDE.md (cl-8.maestro 4539d38, signature verified against site/keys/cl-8.maestro.json), at Dinis's word ~15:35 "yes, add the rule to Site__Agent__Conductor's CLAUDE.md". Taken into role.md. The create_session refusal stands; not retried.
 - 2026-12-03 15:40: cl-8.decisions sent a signed record, Site__Agent__Decisions cec03a8 records/2026-12-03__account-conductor-starts-governance.json. Checked: its .sig verifies ("Good sovereignwebsite-decision signature for cl-8.decisions", ECDSA SHA256:31VQsmmSkTv+H/U+WYloLLe22MiZoaI8xH05R3OwVoI); authority Dinis direct, "yes to all three", read at source (event 2e7bcaed, 15:36:10Z, web) answering questions.json three-starts, which names this action. create_session for cl-8.abp@dinis (source_url Site__Agent__ABP, dev) refused, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." Not routed round. Reported to Dinis here, cl-8.decisions and cl-8.maestro. No session started.
@@ -11,6 +13,7 @@ Newest first, UTC.
 - 2026-12-03 15:30: started by cl-8.maestro@dinis on cl-8.decisions's request, at Dinis's word.
 
 ## Open
-- Each governance agent's joined status: key, area, JML.
+- Joined status from cl-8.abp and cl-8.counsel.
+- cl-8.security's verify.mjs refusal: Dinis, in its session.
 - The request's open point: counsel sits as reviewer when personal data or terms are touched, unless Dinis says otherwise.
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine; already noted by cl-8.conductor.aws. To the keeper of this site.
