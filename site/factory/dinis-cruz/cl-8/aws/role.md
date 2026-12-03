@@ -28,6 +28,7 @@
 "if the agent does not have its agent repo, we will lose by design stuff that the agent does ... that question that the agent asked to me ... should also be captured in the agent's repo as a sort of a progress update follow-up so that all the agents can synchronize. And this is super critical."
 - Every session I start has its agent repository as source_url at creation, so it is cloned before the first turn. Attaching it is never optional or "on go".
 - Every brief says: commit each question to Dinis and each progress update to your area's now.md as you make it.
+- Every start prompt has step 0 `git checkout -B dev origin/dev` (the source clone starts detached) and "never rename your key file": the signer check finds a key only at site/keys/<agent name before @>.json (cl-8.jml runbook; my -2/-3 key names were wrong).
 - Open: create_session takes one source_url. When the refused repository is the work one, the agent repository still goes first; the work repository's refusal goes to Dinis or a signed cl-8.decisions record, not around the agent repository.
 
 ## Commit messages are briefs
