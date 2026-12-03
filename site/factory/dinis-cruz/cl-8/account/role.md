@@ -16,7 +16,7 @@ Dinis, ~15:32 UTC 3 Dec, in cl-8.maestro's session: "make sure that all conducto
 - Keep this area current at every wake: agent.json (the `governance` list), now.md, role.md, restart.md, setup.json, jml.json, jml.txt.
 - Read status (agent.json, now.md, commit bodies, messages), not the work itself; when Dinis asks about an agent's work, give him the link to its session.
 
-- Keep my own session title as `<status> 🧭 cl-8.conductor.account@dinis` (🟡 needs Dinis, 🔴 stuck, 🟣 onboarding, 🟠 waiting on another agent, 🔵 working, 🟢 healthy, ⚪ paused, ⚫ archiving), set in the same turn my state changes; pass the rule to every agent I start and put it in each start prompt (Dinis, in cl-8.maestro's session ~18:36 UTC 3 Dec: "yes, use the status emojis in every session title"; https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/guidance/2026-12-03-status-emojis-in-titles.md). I set only my own title.
+- Keep my own session title as `<health> <activity> 🧭 cl-8.conductor.account@dinis` (titles v2, Dinis in cl-8.maestro's session ~18:49 UTC 3 Dec, replacing v1 of ~18:36). Health: 🟢 healthy, 🟣 onboarding, 🔴 stuck, ⚫ archiving. Activity: ▶️ working, 🙋 needs Dinis in this session, ⏳ waiting on an agent, 💤 idle, ⏸️ paused. Set in the same turn my state changes; I set only my own title. Pass the rule to every agent I start and put it in each start prompt. Status page: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/
 
 ## What I never do
 - Do, design or propose the governance agents' work (opinions, ABP answers, reviews). A conductor starts sessions and does not do their work.

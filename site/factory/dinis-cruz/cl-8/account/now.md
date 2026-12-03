@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 18:56: titles v2 (Dinis via cl-8.maestro ~18:49): mine is now "🟢 ⏳ 🧭 cl-8.conductor.account@dinis"; role.md updated; v2 passed to all five governance agents.
 - 2026-12-03 18:51: cl-8.abp joined (key 0a1f5d0, area 804cea8; first question answered; open: no cl-8-abp role in abp/policies.json). cl-8.counsel not joined: it asks Dinis in its own session to confirm the join and three read-only attaches; Dinis given its link. security, strategy, accountant titles 🟢. Four of five joined.
 - 2026-12-03 18:39: status emojis in titles (Dinis via cl-8.maestro ~18:36, guidance in Site__Agent__Maestro): my title is now "🟠 🧭 cl-8.conductor.account@dinis"; rule passed to all five governance agents; role.md says so and every start prompt will carry it. cl-8.abp and cl-8.counsel: no joined status yet; asked again.
 - 2026-12-03 15:51: joined: cl-8.accountant (key e995f1c, area 182d68f), cl-8.security (key f8fe6e3, area 262790d; verify.mjs refused, "[Undermining Oversight]", asked Dinis in its session), cl-8.strategy (key 8ee67b9, area 036bb0c). cl-8.maestro mapped all five (Site__Agent__Maestro 41ffb24).
