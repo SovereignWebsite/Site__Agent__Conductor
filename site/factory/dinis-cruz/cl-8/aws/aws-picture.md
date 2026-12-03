@@ -39,6 +39,20 @@ The AWS work already has a keeper and a team on accounts A and C, and aws.c and 
 | cl-8.aws.models@dinis | Bedrock and AgentCore, twin first, from models.aws.c's work | Site__Platform__AWS (docs/models/**) |
 | cl-8.aws.send@dinis | SG/Send's API on AWS, from send.aws.a's map | Site__Platform__AWS (docs/send/**) |
 
+### The same roles in the setup-map shape (cl-8.maestro, from Dinis ~14:53 UTC)
+
+Agent repository for every role: **SovereignWebsite/Site__Agent__AWS** (push), area `site/factory/dinis-cruz/cl-8/<role>/` (its README: one area per role and account). Cell repository for every role: **SovereignWebsite/AgileCell__Platform__AWS** (push; not created yet). Setup as in setup.json: attach, sgit key, key-only first commit, area with setup.json, JML joiner.
+
+| Agent | Needs (access) |
+|---|---|
+| cl-8.aws.keeper@dinis | Site__Platform__AWS (push), Site__Platform__AWS__Roles (push) |
+| cl-8.aws.architect@dinis | Site__Platform__AWS (push, docs/architecture/** once named) |
+| cl-8.aws.security@dinis | Site__Platform__AWS (push, docs/security/** and docs/iam/** once named), Site__Platform__AWS__Roles (read) |
+| cl-8.aws.models@dinis | Site__Platform__AWS (push, docs/models/** once named) |
+| cl-8.aws.send@dinis | Site__Platform__AWS (push, docs/send/** once named) |
+
+Each role's paths in Site__Platform__AWS need your yes in its site/policy/abp.json; until then they push only to their own area and hand patches to the keeper.
+
 Second wave, when the first lands work: pm (the board), dev (builds for the lanes), billing, sherpa (first-time user walks). The remaining 2026-11 roles (s3, lambda, cloudformation, cloudtrail, ontology, data, viz, swarm, video, journalist, boto3, ux, vaults) wait for a need.
 
 I start nothing until you say which roster, take-over or add-to, in this session.

@@ -1,0 +1,55 @@
+{
+  "agent": "cl-8.conductor.aws@dinis",
+  "session": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+  "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/aws/",
+    "why": "the agent's own role repository: everything it does is pushed here"
+  },
+  "needs": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__AWS",
+      "access": "push",
+      "why": "the AWS team's agents' site",
+      "state": "attached with push 3 Dec ~14:53 UTC, dev cloned; no refusal"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__AWS",
+      "access": "push",
+      "why": "the product, aws.platform.sovereignweb.site",
+      "state": "attached with push 3 Dec ~14:53 UTC, dev cloned; no refusal"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__AWS__Roles",
+      "access": "push",
+      "why": "roles.aws.platform.sovereignweb.site",
+      "state": "attached with push 3 Dec ~14:53 UTC, dev cloned; no refusal"
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
+      "access": "read",
+      "why": "the first AWS debrief",
+      "state": "public: read through the git proxy, cloned; add_repo answered read_available, nothing attached"
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Platform__AWS",
+      "access": "push",
+      "why": "the cell repository: not created yet",
+      "state": "not created yet (cl-8.factory)"
+    }
+  ],
+  "cell": "AWS",
+  "environment": "Default (personal, cl-8): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only)",
+  "setup": [
+    "attach agent_repo and every needs entry with its access",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json (this entry), index entry",
+    "JML joiner: jml.json and jml.txt"
+  ],
+  "status": "set up 3 Dec ~15:10 UTC: key e977481, area and JML fc30f78; all existing repositories attached; cell repository pending",
+  "note": "",
+  "source": "copied from SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-8/setup-map.json (updated 2026-12-03T14:54Z) and brought up to date",
+  "updated": "2026-12-03T15:18Z"
+}
