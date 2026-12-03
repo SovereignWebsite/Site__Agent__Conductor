@@ -43,7 +43,7 @@
       "role": "lands on Site__Tool__CRM dev: PR #2 then #1, then the cell's work",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.keeper.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "19:02 UTC (get_session): Site__Tool__CRM attached; fix #2 applied on dev, running build and tests; no joined line yet"
+      "state": "joined 19:07 UTC: key Site__Agent__CRM 265b21d, Site__Tool__CRM a467185; area and JML f8bd81a (0 failed). Landed on Site__Tool__CRM dev: PR #2 as 1a3f526, 46bc06e, site/app c3bb637 (tests and browser check green); PR #1 notes only be2e680; PR #1's key and three questions with Dinis in its session"
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
@@ -65,9 +65,9 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "each worker's joined line",
-      "who": "cl-8.crm.keeper, vault-share, email",
-      "since": "2026-12-03T18:56Z"
+      "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
+      "who": "Dinis Cruz, in those sessions",
+      "since": "2026-12-03T19:08Z"
     }
   ],
   "updated": "2026-12-03T18:56Z",
