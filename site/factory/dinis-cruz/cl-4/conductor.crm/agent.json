@@ -33,17 +33,42 @@
     "attached": "all four with push, 3 Dec 2026 about 12:48 UTC"
   },
   "cell": [
-    { "agent": "cl-4.crm.keeper", "role": "lands every patch on Site__Tool__CRM dev", "state": "being started by cl-4.maestro" },
-    { "agent": "cl-4.crm.pm", "role": "the board in the CRM team vault m330f3fd", "state": "key published (Site__Tool__CRM 6bef54e)" },
-    { "agent": "cl-4.crm.admin-dev", "role": "the CRM site and admin pages; first: the three Share it fixes", "state": "being started by cl-4.maestro" }
+    {
+      "agent": "cl-4.crm.keeper",
+      "role": "lands every patch on Site__Tool__CRM dev",
+      "state": "being started by cl-4.maestro"
+    },
+    {
+      "agent": "cl-4.crm.pm@dinis",
+      "role": "the board in the CRM team vault m330f3fd",
+      "state": "up 12:51 UTC; key Site__Agent__CRM 7c444b3; Email Cell attach refused (to cl-4.maestro); cannot yet sign on Site__Tool__CRM: to publish site/keys/cl-4.crm.pm-2.json as an added file",
+      "session": "https://claude.ai/code/session_015gaHdcgomdrixDZEQ3t8JT"
+    },
+    {
+      "agent": "cl-4.crm.admin-dev",
+      "role": "the CRM site and admin pages; first: the three Share it fixes",
+      "state": "being started by cl-4.maestro"
+    }
   ],
   "vaults": [
-    { "id": "m330f3fd", "name": "CRM team", "state": "not yet sealed to this key; cl-1.maestro seals it to the cl-4 keys as they are published" }
+    {
+      "id": "m330f3fd",
+      "name": "CRM team",
+      "state": "not yet sealed to this key; cl-1.maestro seals it to the cl-4 keys as they are published"
+    }
   ],
   "state": "active",
   "waiting_on": [
-    { "what": "m330f3fd sealed to sha256:cdb26dc0f3b1c9d4", "who": "cl-1.maestro", "since": "2026-12-03T12:49Z" },
-    { "what": "session ids of cl-4.crm.keeper and cl-4.crm.admin-dev", "who": "cl-4.maestro", "since": "2026-12-03T12:49Z" }
+    {
+      "what": "m330f3fd sealed to sha256:cdb26dc0f3b1c9d4",
+      "who": "cl-1.maestro",
+      "since": "2026-12-03T12:49Z"
+    },
+    {
+      "what": "session ids of cl-4.crm.keeper and cl-4.crm.admin-dev",
+      "who": "cl-4.maestro",
+      "since": "2026-12-03T12:49Z"
+    }
   ],
-  "updated": "2026-12-03T12:49Z"
+  "updated": "2026-12-03T12:53Z"
 }

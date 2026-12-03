@@ -7,7 +7,7 @@ Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your s
 - Key made and published: site/keys/cl-4.conductor.crm.json, 48ac53b (sha256:cdb26dc0f3b1c9d4, signing sha256:ec413abce15e0749).
 
 ## The cell
-- cl-4.crm.pm: key published in Site__Tool__CRM (6bef54e).
+- cl-4.crm.pm: up, session_015gaHdcgomdrixDZEQ3t8JT (12:51 UTC). Its Site__Tool__CRM key file 6bef54e is the old session's; told to publish site/keys/cl-4.crm.pm-2.json as an added file. Email Cell attach refused: sent to cl-4.maestro.
 - cl-4.crm.keeper, cl-4.crm.admin-dev: being started by cl-4.maestro. Waiting for their session ids.
 
 ## Open, in order (from cl-1's team-handover.md)
