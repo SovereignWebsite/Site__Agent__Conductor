@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 18:58: titles v3: mine "🟡 🙋 🧭 cl-8.conductor.aws@dinis"; passed to lambda, iam (3), security.
 - 2026-12-03 18:58: Dinis chose option b for cl-8.aws.iam's key ("go with option b, ask the conductor", 18:56 in its session, checked at source). I removed the retired site/keys/cl-8.aws.iam.json from Site__Agent__AWS (eee27d4); iam (3) adds it fresh with its own key.
 - 2026-12-03 18:55: titles v2: mine "🟢 🙋 🧭 cl-8.conductor.aws@dinis"; passed to lambda, iam (3), security; role.md updated. iam (3) one-go result sent to cl-8.maestro.
 - 2026-12-03 18:38: status emojis in titles (Dinis via cl-8.maestro, ~18:36): my title "🟡 🧭 cl-8.conductor.aws@dinis" (two decisions wait on Dinis: iam key fix and its second push repository); rule passed to lambda, iam (3), security; in role.md for every start prompt.
