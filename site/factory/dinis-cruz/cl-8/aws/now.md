@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:30: cl-8.aws.iam up (key 6f509e0, area a570763). Refusal, word for word: add_repo push to Site__Platform__AWS: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." It reads from a public clone and asked Dinis.
 - 2026-12-03 15:27: started cl-8.aws.security@dinis (session_015gaHdcUdXmn14M2QAsbqe8) at Dinis's ask: user management on OAuth over AWS, with cl-8.aws.iam (told of the clarified scope). Brief briefs/cl-8.aws.security.md (d330662; its time corrected to 15:27).
 - 2026-12-03 15:28: cl-8.aws.lambda: Dinis widened its work in its session (~15:20) to Lambda cells; plan Site__Platform__AWS 1d9e888; four cell requests (Lambda Base, Web-Fetch, Wayback, Playwright) Site__Agent__AWS 2cb8248, with cl-8.factory. Account B note relayed via cl-8.maestro.
 - 2026-12-03 15:26: started cl-8.aws.iam@dinis (session_015gaHdcGPLcxEsmA31PCVLd) at Dinis's ask: a second OAuth identity into AWS, then managing users; brief briefs/cl-8.aws.iam.md (9d96608).
