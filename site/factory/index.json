@@ -52,6 +52,12 @@
           "account": "cl-8",
           "project": "AWS Platform",
           "path": "/factory/dinis-cruz/cl-8/aws/agent.json"
+        },
+        {
+          "agent": "cl-8.conductor.account@dinis",
+          "account": "cl-8",
+          "project": "Account governance",
+          "path": "/factory/dinis-cruz/cl-8/account/agent.json"
         }
       ]
     }

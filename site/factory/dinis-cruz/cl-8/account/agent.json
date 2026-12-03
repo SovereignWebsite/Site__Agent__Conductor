@@ -1,0 +1,81 @@
+{
+  "agent": "cl-8.conductor.account@dinis",
+  "name": "cl-8.conductor.account",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "account cl-8 governance (account level, not a project or area)",
+  "role": "Account-level (governance) conductor for cl-8: does the conductor actions that are account level, vs project or area level. Starts cl-8's governance sessions on Dinis's word in this session; does not do their work.",
+  "session": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
+  "started": "2026-12-03T15:30Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "basis": "Dinis, ~15:29 UTC 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"ok, when you receive the request for a account level conductor from the decisions agent, please created it\"; what I am, Dinis in cl-8.decisions's session 15:28:28 UTC: \"yes we need a governance conductor (what about account conductor) which is the one that does conductor actions that are account level , vs project / area level\""
+  },
+  "reports_to": "cl-8.maestro@dinis",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
+  "key": {
+    "where": "site/keys/cl-8.conductor.account.json (this repository, c59399a)",
+    "fingerprint": "sha256:670f4abadc4c1071",
+    "signing_fingerprint": "sha256:c4effeced94a5d37",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
+    "read_only": [
+      "SovereignWebsite/Site__Agent__Decisions (public clone)",
+      "SovereignWebsite/Site__Agent__Maestro (public clone)",
+      "SovereignWebsite/Site__Agent__ABP (public clone, for the JML standard)"
+    ],
+    "refusals": "none so far"
+  },
+  "governance": [
+    {
+      "agent": "cl-8.abp@dinis",
+      "repo": "SovereignWebsite/Site__Agent__ABP",
+      "role": "answers ABP and JML questions for cl-8 agents",
+      "session": null,
+      "state": "to start, on Dinis's word in this session"
+    },
+    {
+      "agent": "cl-8.security@dinis",
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "role": "panel: keys, vaults, AWS roles and IAM scope, repository access",
+      "session": null,
+      "state": "to start, on Dinis's word in this session"
+    },
+    {
+      "agent": "cl-8.strategy@dinis",
+      "repo": "SovereignWebsite/Site__Agent__Strategy",
+      "role": "panel: fit with cl-8's work and Dinis's aims",
+      "session": null,
+      "state": "to start, on Dinis's word in this session"
+    },
+    {
+      "agent": "cl-8.accountant@dinis",
+      "repo": "SovereignWebsite/Site__Agent__Accountant",
+      "role": "panel: money and usage",
+      "session": null,
+      "state": "to start, on Dinis's word in this session"
+    },
+    {
+      "agent": "cl-8.counsel@dinis",
+      "repo": "SovereignWebsite/Site__Agent__Counsel",
+      "role": "panel: personal data and platform terms",
+      "session": null,
+      "state": "to start, on Dinis's word in this session"
+    }
+  ],
+  "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
+  "setup": "setup.json",
+  "state": "active",
+  "waiting_on": [
+    {
+      "what": "Dinis's word in this session to start cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant, cl-8.counsel",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-03T15:30Z"
+    }
+  ],
+  "updated": "2026-12-03T15:35Z"
+}
