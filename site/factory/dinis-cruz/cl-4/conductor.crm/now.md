@@ -21,6 +21,10 @@ Keeper 13:27 UTC: on dev also pm-2 key 35adb5a, design-fixes 6cd5c68, team-keys 
 C1 restart BLOCKED: starting cl-4.crm.keeper-2 was refused in my session (auto mode classifier, [Undermining Oversight]), as vault-app was. Not retried; folded into C7 at cl-4.decisions (a create_session permission rule for this session). The current keeper, admin-dev, onboarding, design keep working.
 C4: the keeper needs Dinis's word in its own session, or a restart with the routing rule in its brief (blocked). With cl-4.decisions for Dinis's list.
 
+## 17:05 UTC
+Live (Site__Tool__CRM, v0.1.270+): /team/ profiles of historian, qa, librarian, ontologist, pm, design (qa verified its own live); pending-line 63906f7 (design checked live); next-step 99fa92b and its additions b4f8d60 (design approved). With the keeper: sherpa's profile (Site__Agent__Sherpa be24521 mbox), walk20 388ad38 and bad4f36, team-profiles2 f691b2a (admin-dev's profile and drafts for the keeper and me). Held: C4 (keeper wants Dinis's word in its session), Ask panel 81707ee.
+Still for Dinis via cl-4.decisions: permission rule for the cell (C1, C7), C4 in the keeper's session, C10 sign-up lane, C11 walk vault.
+
 ## Usage limit stop (14:09 to 16:40 UTC)
 Keeper, admin-dev, design, onboarding (and this session) stopped at about 14:09 UTC on the account's 5-hour usage limit ("You've hit your 5-hour limit · resets 4:40pm (UTC)"); not a platform failure, no unpushed work, no replacements. At 16:50 UTC I woke keeper (queue: pending-line 98d94c7, /team/ profiles of historian, pm, design, qa, librarian, ontologist, sherpa; its area files), admin-dev (design (c), walk 20 items, profiles) and design (live checks). With 11 sessions the cell can spend the limit fast: wake only what has work.
 

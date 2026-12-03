@@ -131,7 +131,7 @@
       "since": "2026-12-03T13:09Z"
     }
   ],
-  "updated": "2026-12-03T13:10Z",
+  "updated": "2026-12-03T17:06Z",
   "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live.",
   "rules_from_dinis": [
     "3 Dec 2026, about 13:03 UTC, in this session: \"restart design and onboarding on cl-4\"; and \"when I ask for one, if it exists I should get the link, if not a new one should be onboarded\".",
