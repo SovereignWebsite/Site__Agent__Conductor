@@ -109,7 +109,7 @@
       "label": "Repositories attached",
       "status": "partial",
       "evidence": "add_repo, access push, 3 Dec about 12:48 UTC: all four returned added or already_present",
-      "note": "SovereignWebsite/Site__Agent__Conductor (push, my __Agent__ repository), SovereignWebsite/Site__Tool__CRM (push, work), SovereignWebsite/Site__Agent__CRM (push, work): all attached. Cell repository: pending. AgentiCCells/AgentiCCells__Cell__Email was attached (push) at start but is not used: Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cell__Email is the wrong repository; no work on the AgentiCCells account now; do not push there. The CRM cell's repository will be a new SovereignWebsite AgileCell__ repository, name pending Dinis. Nothing pushed there."
+      "note": "SovereignWebsite/Site__Agent__Conductor (push, my __Agent__ repository), SovereignWebsite/Site__Tool__CRM (push, work), SovereignWebsite/Site__Agent__CRM (push, work): all attached. Cell repository: pending. AgentiCCells/AgentiCCells__Cell__Email was attached (push) at start but is not used: Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cell__Email is the wrong repository; no work on the AgentiCCells account now; do not push there. The CRM cell's repository will be a new SovereignWebsite AgileCell__ repository, name pending Dinis. Nothing pushed there. Follow-up from Dinis (via cl-4.maestro): it is open source; read-only clones for reference or code are fine; nobody pushes there; code changes go into SovereignWebsite repositories."
     },
     {
       "group": "access",
