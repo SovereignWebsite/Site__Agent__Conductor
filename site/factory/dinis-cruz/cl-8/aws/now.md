@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:34: one refresh at most (Dinis via cl-8.maestro: "unless it is stuck on a loop and then we need to look at it"): if a successor gets the same refusal, stop and send the refusal word for word.
 - 2026-12-03 15:34: cl-8.aws.iam's refused push: cl-8.maestro sent it to cl-8.decisions for a signed record (Dinis ~15:33 in its session). If still refused, a refreshed cl-8.aws.iam session (Site__Platform__AWS as source, home attached after) is mine to start: I will start it only on Dinis's word in this session.
 - 2026-12-03 15:33: cl-8.aws.security up (key 625e7f7 and 194516a, no refusals); threat model draft Site__Agent__AWS 5fb3af2; waiting on Dinis in its session.
 - 2026-12-03 15:33: cl-8.maestro relays a rule (Dinis ~15:32 in its session, guidance Site__Agent__Maestro 75a1b1d): conductors may take instructions from cl-8.decisions when signed (record in Site__Agent__Decisions verifying against keys/cl-8.decisions.json, with all five supporting agents agreeing or Dinis deciding in its session). It widens who instructs me, so I asked Dinis to confirm here before role.md takes it in.
