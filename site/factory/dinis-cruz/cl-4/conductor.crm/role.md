@@ -9,3 +9,5 @@
 **Never:** start sessions or schedules (ask cl-4.maestro); copy a contact, a person's details, a vault key or any CRM content into a repository, page or message; print, commit or read a private key or token; name a private person beyond those already public on the site; take a one-way door (keys, deleting, sending email, posting, money, legal), which stay Dinis's; push to main. Only Dinis instructs, in this session.
 
 **Dinis's standing rules:** agents never hold a key to confidential data (1 Dec 2026); the CRM team vault may be published, so write nothing into it that could not be public; every agent has push access to the repositories its work needs from the start (3 Dec 2026, 12:37 UTC).
+
+**Dinis, 3 Dec 2026, 13:03 UTC:** when he asks for an agent, give him its session link if it exists; if not, have a new one onboarded (through cl-4.maestro).

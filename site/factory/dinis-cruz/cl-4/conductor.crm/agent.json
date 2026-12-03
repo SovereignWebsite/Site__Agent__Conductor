@@ -51,6 +51,16 @@
       "role": "the CRM site and admin pages; first: the three Share it fixes",
       "state": "up 12:58 UTC; key 981979d and area a9e47a0 to land; building the Share it \"key not here yet\" list (a)",
       "session": "https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa"
+    },
+    {
+      "agent": "cl-4.crm.design",
+      "role": "design and UX; first: check the Share it changes live",
+      "state": "asked of cl-4.maestro 13:04 UTC at Dinis's word"
+    },
+    {
+      "agent": "cl-4.crm.onboarding",
+      "role": "onboards members; first: write a crm.key/1 record on join (Share it option b)",
+      "state": "asked of cl-4.maestro 13:04 UTC at Dinis's word"
     }
   ],
   "vaults": [
@@ -68,6 +78,9 @@
       "since": "2026-12-03T12:49Z"
     }
   ],
-  "updated": "2026-12-03T13:07Z",
-  "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live."
+  "updated": "2026-12-03T13:04Z",
+  "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live.",
+  "rules_from_dinis": [
+    "3 Dec 2026, about 13:03 UTC, in this session: \"restart design and onboarding on cl-4\"; and \"when I ask for one, if it exists I should get the link, if not a new one should be onboarded\"."
+  ]
 }
