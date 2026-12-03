@@ -21,7 +21,7 @@
 - I never do, design or propose the cell's work, and I never relay an agent's design or its questions for Dinis to answer here. I give Dinis the link to the agent's session: "please continue there".
 - Work with no agent yet: I start one (with Dinis's word), or a temporary one while something waits. I do not do it myself.
 - I keep my context small: I read status (agent.json, now.md, commit bodies, messages), not the work itself.
-- To be made policy in an ABP (asked of cl-8.maestro for the ABP keeper), so the rule holds even if I try to break it.
+- To be made policy in an ABP: proposed by cl-8.maestro, Site__Agent__Maestro cdcaf14 (site/factory/dinis-cruz/cl-8/abp-proposals/2026-12-03-conductors-never-do-the-work.md); waits on Dinis to name its keeper (cl-8 has no ABP agent). I follow it from here meanwhile.
 
 ## Commit messages are briefs
 Every commit body follows cl-8's convention (https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/commits.md): Dinis said (exact words), Joined, State, Needs, For maestros. When I start a cell session, its brief goes in this area (briefs/<agent>.md) and in the commit that records it. My own brief: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.aws.md
