@@ -34,9 +34,10 @@
   },
   "cell": [
     {
-      "agent": "cl-4.crm.keeper",
+      "agent": "cl-4.crm.keeper@dinis",
       "role": "lands every patch on Site__Tool__CRM dev",
-      "state": "being started by cl-4.maestro"
+      "state": "up 12:52 UTC; key on Site__Tool__CRM dev 5e4593d; first landing: share-known 1cfdb9c; Site__Agent__CRM and Email Cell attach refused (to cl-4.maestro)",
+      "session": "https://claude.ai/code/session_015gaHdb5eeTAw35BUD3cEJg"
     },
     {
       "agent": "cl-4.crm.pm@dinis",
@@ -45,9 +46,10 @@
       "session": "https://claude.ai/code/session_015gaHdcgomdrixDZEQ3t8JT"
     },
     {
-      "agent": "cl-4.crm.admin-dev",
+      "agent": "cl-4.crm.admin-dev@dinis",
       "role": "the CRM site and admin pages; first: the three Share it fixes",
-      "state": "being started by cl-4.maestro"
+      "state": "started 12:47 UTC; blocked on an add_repo approval in its own session",
+      "session": "https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa"
     }
   ],
   "vaults": [
@@ -65,10 +67,11 @@
       "since": "2026-12-03T12:49Z"
     },
     {
-      "what": "session ids of cl-4.crm.keeper and cl-4.crm.admin-dev",
-      "who": "cl-4.maestro",
-      "since": "2026-12-03T12:49Z"
+      "what": "approve the add_repo prompt in cl-4.crm.admin-dev's session",
+      "who": "Dinis Cruz",
+      "since": "2026-12-03T12:48Z"
     }
   ],
-  "updated": "2026-12-03T12:53Z"
+  "updated": "2026-12-03T12:55Z",
+  "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live."
 }

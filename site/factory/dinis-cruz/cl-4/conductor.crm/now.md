@@ -8,7 +8,9 @@ Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your s
 
 ## The cell
 - cl-4.crm.pm: up, session_015gaHdcgomdrixDZEQ3t8JT (12:51 UTC). Its Site__Tool__CRM key file 6bef54e is the old session's; told to publish site/keys/cl-4.crm.pm-2.json as an added file. Email Cell attach refused: sent to cl-4.maestro.
-- cl-4.crm.keeper, cl-4.crm.admin-dev: being started by cl-4.maestro. Waiting for their session ids.
+- cl-4.crm.keeper: up, session_015gaHdb5eeTAw35BUD3cEJg (12:52 UTC), key 5e4593d. Landing share-known 1cfdb9c first. Site__Agent__CRM and Email Cell attaches refused: sent to cl-4.maestro.
+- cl-4.crm.admin-dev: session_015gaHda3eoqgV2rzjyQEcRa, blocked on an add_repo approval in its own session (Dinis).
+- The 12:21 UTC cl-4 set is archived by cl-4.maestro, each renamed to its successor; the 12:47 set is the only live one.
 
 ## Open, in order (from cl-1's team-handover.md)
 1. The new keeper lands admin-dev's three Share it fixes first: Site__Tool__CRM work/crm.admin-dev.share-known head 1cfdb9c on bbf1cd3 (dev is now 6bef54e), patch sha256 3c40ffeb...35f5a3e5af77727; site/app copies of app.js and create.mjs; test browser-share-known.cjs. Then Dinis re-opens the CRM team vault so the new keys show.
