@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:26: started cl-8.aws.iam@dinis (session_015gaHdcGPLcxEsmA31PCVLd) at Dinis's ask: a second OAuth identity into AWS, then managing users; brief briefs/cl-8.aws.iam.md (9d96608).
 - 2026-12-03 15:25: Dinis: onboarding (new account, new repository) is a JML checklist kept with cl-8.jml, and the maestro keeps it at every active wake. Routed with his words to cl-8.jml (session_015gaHddTnU9KgfprcGnoNLs) and cl-8.maestro, with what I did by hand today as input.
 - 2026-12-03 15:18: the conductor rule is an ABP proposal, Site__Agent__Maestro cdcaf14; waits on Dinis to say who keeps it.
 - 2026-12-03 15:08: Dinis: a conductor never does or proposes the work; it starts an agent (or a temporary one) and gives Dinis the link. role.md now says so; ABP rule asked of cl-8.maestro. The Wayback design and its four questions are cl-8.aws.lambda's, answered in its session.

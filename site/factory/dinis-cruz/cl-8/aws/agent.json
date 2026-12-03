@@ -48,6 +48,14 @@
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
       "state": "up 15:05 UTC: key signing sha256:6e47b5778b427258 (Site__Agent__AWS edf844f, Site__Platform__AWS 98210ba); area and JML f24cb36 (19 checks, 0 failed); design Site__Platform__AWS f52fd4f docs/lambda/cl-8-wayback.md; waiting on Dinis's four answers"
+    },
+    {
+      "agent": "cl-8.aws.iam@dinis",
+      "session": "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd",
+      "role": "identity and access: a second Google identity into AWS, then managing users; beside iam.aws.a and security.aws.a",
+      "brief": "briefs/cl-8.aws.iam.md (9d96608)",
+      "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
+      "state": "started by me 15:26 UTC at Dinis's ask (~15:26)"
     }
   ],
   "picture": "aws-picture.md",
@@ -70,5 +78,5 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-03T15:06Z"
+  "updated": "2026-12-03T15:27Z"
 }
