@@ -18,7 +18,12 @@
     "where": "site/keys/cl-8.conductor.aws.json (this repository, e977481)",
     "fingerprint": "sha256:56961f0614e4ac60",
     "signing_fingerprint": "sha256:5fc453d56dc0cae4",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "also_published": [
+      "Site__Platform__AWS dev 6de8069 (site/keys/cl-8.conductor.aws.json)",
+      "Site__Agent__AWS dev 818acb2 (site/keys/cl-8.conductor.aws.json)",
+      "not Site__Platform__AWS__Roles: its signers-pin.json admits only aws.a@SovereignWebsite.dinis"
+    ]
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
@@ -35,14 +40,35 @@
     "cell": "pending: AgileCell__Platform__AWS (or the name Dinis picks), with cl-8.factory@dinis",
     "refusals": "none so far"
   },
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-8.aws.lambda@dinis",
+      "session": "https://claude.ai/code/session_015gaHddsKKyg5jsbpfZCg1s",
+      "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
+      "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
+      "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
+      "state": "started by me 15:01 UTC at Dinis's word (~15:00 UTC)"
+    }
+  ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
   "state": "active",
   "waiting_on": [
-    { "what": "Dinis's word on the first wave (aws-picture.md: five cl-8 roles joining the existing AWS team) before any session is started; the end of his 14:58 message", "who": "Dinis Cruz, in this session", "since": "2026-12-03T14:54Z" },
-    { "what": "the cell repository AgileCell__Platform__AWS (name Dinis's)", "who": "cl-8.factory@dinis", "since": "2026-12-03T14:51Z" },
-    { "what": "AWS credentials that work (the container's AWS_* are placeholders)", "who": "Dinis Cruz", "since": "2026-12-03T14:51Z" }
+    {
+      "what": "the rest of Dinis's 14:58 message (ended on \"And\"); his word on any further cl-8 AWS roles",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-03T14:59Z"
+    },
+    {
+      "what": "the cell repository AgileCell__Platform__AWS (name Dinis's)",
+      "who": "cl-8.factory@dinis",
+      "since": "2026-12-03T14:51Z"
+    },
+    {
+      "what": "AWS credentials that work (the container's AWS_* are placeholders)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-03T14:51Z"
+    }
   ],
-  "updated": "2026-12-03T14:59Z"
+  "updated": "2026-12-03T15:02Z"
 }

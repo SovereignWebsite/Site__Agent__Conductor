@@ -2,6 +2,8 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:01: started cl-8.aws.lambda@dinis (session_015gaHddsKKyg5jsbpfZCg1s) at Dinis's word (~15:00): the Wayback Machine Lambda; brief briefs/cl-8.aws.lambda.md (5c79fcd).
+- 2026-12-03 15:00: at Dinis's word, published my key alone in Site__Platform__AWS (6de8069) and Site__Agent__AWS (818acb2). Not in Site__Platform__AWS__Roles: its signers-pin.json admits only aws.a. The local signer check could not reach the Factory's keys.json ("the GitHub API did not answer"); the deploy run will check.
 - 2026-12-03 14:59: Dinis in this session: no take-over, no hand-over; agents collaborate on the same repositories, kept in sync, and delegate work to each other. aws-picture.md rewritten so; relayed to cl-8.maestro for the maestros. His message ended mid-sentence ("And"); asked him to finish.
 - 2026-12-03 14:57: times corrected from date -u (cl-8.maestro); earlier lines and commit bodies here had guessed times about 20 minutes late. Commit times are the record: e977481 14:52, fc30f78 14:54, db38a24 14:55, c5db339 14:56.
 - 2026-12-03 14:56: commit bodies now follow cl-8's briefs convention (commits.md); role.md says so. My first three commits (e977481, fc30f78, db38a24) had short bodies; this commit carries the full brief.
