@@ -21,5 +21,8 @@ Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your s
 4. For Dinis: mark the cl-1 key records (conductor, keeper, keeper-2) as ended; whether sha256:db7f79fdd87e030a is his key; the feedback lane key for the pm; the hdhee55y UI vault key (held only by the old vault-app); org-dec00020, 00029, 00033, 00046.
 5. The pm's old hourly scheduled task (trig_01Q5b2YDBgYTxke6NHMG4MCe) is on account 1: cl-1.maestro to disable.
 
+## Cell repository
+Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cell__Email is the wrong repository; no work on the AgentiCCells account now; do not push there. The CRM cell's repository will be a new SovereignWebsite AgileCell__ repository, name pending Dinis. Question for Dinis, not acted on: Site__Tool__CRM crm/handover/restart.md (lines 26, 56) still names the Email Cell work/crm.dev.a as the CRM's source; the ABP's source_crm (1 Dec) says the source moved to Site__Tool__CRM.
+
 ## Not restarted on cl-4 (yet)
 design, onboarding, vault-app, llm, ontologist, historian, sherpa, librarian, qa. Their hand-overs are listed in ../../cl-1/conductor.crm/team-handover.md. Whether to restart them is Dinis's call.

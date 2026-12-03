@@ -27,10 +27,11 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
       "SovereignWebsite/Site__Tool__CRM dev (the CRM site and its source, crm/)",
-      "SovereignWebsite/Site__Agent__CRM (the CRM agents' shared home)",
-      "AgentiCCells/AgentiCCells__Cell__Email work/crm.dev.a (the cell repository)"
+      "SovereignWebsite/Site__Agent__CRM (the CRM agents' shared home)"
     ],
-    "attached": "all four with push, 3 Dec 2026 about 12:48 UTC"
+    "attached": "all four with push, 3 Dec 2026 about 12:48 UTC",
+    "not_used": "AgentiCCells/AgentiCCells__Cell__Email: attached at start, nothing pushed. Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cell__Email is the wrong repository; no work on the AgentiCCells account now; do not push there. The CRM cell's repository will be a new SovereignWebsite AgileCell__ repository, name pending Dinis.",
+    "cell": "pending: a new SovereignWebsite AgileCell__ repository"
   },
   "cell": [
     {
@@ -67,6 +68,6 @@
       "since": "2026-12-03T12:49Z"
     }
   ],
-  "updated": "2026-12-03T13:02Z",
+  "updated": "2026-12-03T13:05Z",
   "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live."
 }

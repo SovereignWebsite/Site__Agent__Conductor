@@ -5,7 +5,7 @@
   "account": "cl-4",
   "cell": "CRM",
   "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB",
-  "at": "2026-12-03T12:53Z",
+  "at": "2026-12-03T13:05Z",
   "checks": [
     {
       "group": "identity",
@@ -83,9 +83,9 @@
       "group": "policy",
       "id": "abp",
       "label": "Each repository's ABP read",
-      "status": "partial",
+      "status": "done",
       "evidence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/policy/abp.json",
-      "note": "Site__Agent__Conductor abp.json sha256 531789904342; Site__Tool__CRM abp.json b30586c7df7d; Site__Agent__CRM abp.json 531d05e03a5a. AgentiCCells__Cell__Email keeps its policy in abp/ and policy/ folders: not yet read in full."
+      "note": "Site__Agent__Conductor abp.json sha256 531789904342; Site__Tool__CRM abp.json b30586c7df7d; Site__Agent__CRM abp.json 531d05e03a5a. AgentiCCells__Cell__Email: not used (see repos)."
     },
     {
       "group": "policy",
@@ -107,9 +107,9 @@
       "group": "access",
       "id": "repos",
       "label": "Repositories attached",
-      "status": "done",
+      "status": "partial",
       "evidence": "add_repo, access push, 3 Dec about 12:48 UTC: all four returned added or already_present",
-      "note": "SovereignWebsite/Site__Agent__Conductor (push, my __Agent__ repository), SovereignWebsite/Site__Tool__CRM (push, work), SovereignWebsite/Site__Agent__CRM (push, work), AgentiCCells/AgentiCCells__Cell__Email (push, cell repository, branch work/crm.dev.a). Pushed so far: Site__Agent__Conductor dev only."
+      "note": "SovereignWebsite/Site__Agent__Conductor (push, my __Agent__ repository), SovereignWebsite/Site__Tool__CRM (push, work), SovereignWebsite/Site__Agent__CRM (push, work): all attached. Cell repository: pending. AgentiCCells/AgentiCCells__Cell__Email was attached (push) at start but is not used: Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cell__Email is the wrong repository; no work on the AgentiCCells account now; do not push there. The CRM cell's repository will be a new SovereignWebsite AgileCell__ repository, name pending Dinis. Nothing pushed there."
     },
     {
       "group": "access",
