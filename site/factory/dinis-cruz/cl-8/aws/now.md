@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:25: Dinis: onboarding (new account, new repository) is a JML checklist kept with cl-8.jml, and the maestro keeps it at every active wake. Routed with his words to cl-8.jml (session_015gaHddTnU9KgfprcGnoNLs) and cl-8.maestro, with what I did by hand today as input.
 - 2026-12-03 15:18: the conductor rule is an ABP proposal, Site__Agent__Maestro cdcaf14; waits on Dinis to say who keeps it.
 - 2026-12-03 15:08: Dinis: a conductor never does or proposes the work; it starts an agent (or a temporary one) and gives Dinis the link. role.md now says so; ABP rule asked of cl-8.maestro. The Wayback design and its four questions are cl-8.aws.lambda's, answered in its session.
 - 2026-12-03 15:06: cl-8.aws.lambda up (checked on dev): key 98210ba, design f52fd4f docs/lambda/cl-8-wayback.md. For Dinis: build v1 (read only: Availability and CDX)?, region eu-west-2 or us-east-1?, first deploy by console quick-create stack?, whose archive.org account for v2 (Save Page Now)?
