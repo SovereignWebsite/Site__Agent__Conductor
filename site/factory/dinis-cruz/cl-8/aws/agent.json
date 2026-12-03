@@ -57,7 +57,7 @@
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
       "state": "fresh session started by me 15:36 UTC at Dinis's word (\"yes, start the fresh iam session now\"), Site__Platform__AWS as source; key to be cl-8.aws.iam-2; one refresh only",
       "previous_sessions": [
-        "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd (push attach to Site__Platform__AWS refused; saving state)"
+        "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd: state saved 121b21a; renamed \"[archived] ...\" and archived by cl-8.maestro at Dinis's word ~15:39 UTC; its key to be retired by the successor"
       ]
     },
     {
@@ -89,5 +89,5 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-03T15:37Z"
+  "updated": "2026-12-03T15:40Z"
 }

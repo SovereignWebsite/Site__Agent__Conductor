@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:40: first cl-8.aws.iam session archived by cl-8.maestro at Dinis's word; successor asked to retire site/keys/cl-8.aws.iam.json. role.md: rename and archive the old session on every refresh.
 - 2026-12-03 15:38: role.md takes in the CLAUDE.md rule (4539d38): signed cl-8.decisions records count as instructions, with both checks. Read at source.
 - 2026-12-03 15:36: at Dinis's word ("yes, start the fresh iam session now"): started cl-8.aws.iam (2), session_015gaHdaUWntkFBAo8h7sovE, Site__Platform__AWS as source; the first session asked to save its state. One refresh only.
 - 2026-12-03 15:34: one refresh at most (Dinis via cl-8.maestro: "unless it is stuck on a loop and then we need to look at it"): if a successor gets the same refusal, stop and send the refusal word for word.
