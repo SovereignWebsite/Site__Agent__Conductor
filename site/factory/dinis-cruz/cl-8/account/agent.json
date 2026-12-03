@@ -28,7 +28,7 @@
       "SovereignWebsite/Site__Agent__Maestro (public clone)",
       "SovereignWebsite/Site__Agent__ABP (public clone, for the JML standard)"
     ],
-    "refusals": "none so far"
+    "refusals": "create_session cl-8.abp@dinis, 15:40 UTC: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].\""
   },
   "governance": [
     {
@@ -72,10 +72,10 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "Dinis's word in this session to start cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant, cl-8.counsel",
+      "what": "create_session refused by the auto mode classifier; Dinis's word in this session (or a permission rule) to start the five governance sessions",
       "who": "Dinis Cruz, in this session",
-      "since": "2026-12-03T15:30Z"
+      "since": "2026-12-03T15:40Z"
     }
   ],
-  "updated": "2026-12-03T15:35Z"
+  "updated": "2026-12-03T15:41Z"
 }
