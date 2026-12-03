@@ -1,0 +1,21 @@
+# cl-4.conductor.crm: now (3 Dec 2026, 12:49 UTC): real-time mode
+
+Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your session"). Replaces cl-1.conductor.crm (account 1, near its limit) and a first cl-4 conductor session whose add_repo was refused.
+
+## Done
+- All four repositories attached with push (Site__Agent__Conductor, Site__Tool__CRM, Site__Agent__CRM, AgentiCCells__Cell__Email).
+- Key made and published: site/keys/cl-4.conductor.crm.json, 48ac53b (sha256:cdb26dc0f3b1c9d4, signing sha256:ec413abce15e0749).
+
+## The cell
+- cl-4.crm.pm: key published in Site__Tool__CRM (6bef54e).
+- cl-4.crm.keeper, cl-4.crm.admin-dev: being started by cl-4.maestro. Waiting for their session ids.
+
+## Open, in order (from cl-1's team-handover.md)
+1. The new keeper lands admin-dev's three Share it fixes first: Site__Tool__CRM work/crm.admin-dev.share-known head 1cfdb9c on bbf1cd3 (dev is now 6bef54e), patch sha256 3c40ffeb...35f5a3e5af77727; site/app copies of app.js and create.mjs; test browser-share-known.cjs. Then Dinis re-opens the CRM team vault so the new keys show.
+2. m330f3fd (CRM team vault) sealed to each cl-4 key: cl-1.maestro, as keys are published.
+3. Held for Dinis: the public Ask panel (admin-dev's ask-how2 81707ee).
+4. For Dinis: mark the cl-1 key records (conductor, keeper, keeper-2) as ended; whether sha256:db7f79fdd87e030a is his key; the feedback lane key for the pm; the hdhee55y UI vault key (held only by the old vault-app); org-dec00020, 00029, 00033, 00046.
+5. The pm's old hourly scheduled task (trig_01Q5b2YDBgYTxke6NHMG4MCe) is on account 1: cl-1.maestro to disable.
+
+## Not restarted on cl-4 (yet)
+design, onboarding, vault-app, llm, ontologist, historian, sherpa, librarian, qa. Their hand-overs are listed in ../../cl-1/conductor.crm/team-handover.md. Whether to restart them is Dinis's call.

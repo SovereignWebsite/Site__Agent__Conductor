@@ -1,0 +1,49 @@
+{
+  "agent": "cl-4.conductor.crm@dinis",
+  "name": "cl-4.conductor.crm",
+  "account": "cl-4",
+  "owner": "dinis-cruz",
+  "project": "CRM (crm.tool.sovereignweb.site)",
+  "role": "Conductor of the CRM cell on account 4: routes Dinis Cruz's CRM asks to the cell, decides the order, lands the cell's work through the keeper, brings back status, decisions and links.",
+  "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB",
+  "started": "2026-12-03T12:47Z",
+  "started_by": {
+    "agent": "cl-4.maestro",
+    "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
+    "basis": "Dinis, 3 Dec 2026, in cl-4.maestro's session: \"yes, restart the CRM roles from your session\""
+  },
+  "replaces": [
+    "cl-1.conductor.crm@SovereignWebsite.dinis (site/factory/dinis-cruz/cl-1/conductor.crm/)",
+    "an earlier cl-4 conductor session, session_015gaHdeo4N3FsAp3rgHuoYo, where add_repo was refused"
+  ],
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-4.conductor.crm.json (this repository, 48ac53b)",
+    "fingerprint": "sha256:cdb26dc0f3b1c9d4",
+    "signing_fingerprint": "sha256:ec413abce15e0749",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": [
+      "SovereignWebsite/Site__Tool__CRM dev (the CRM site and its source, crm/)",
+      "SovereignWebsite/Site__Agent__CRM (the CRM agents' shared home)",
+      "AgentiCCells/AgentiCCells__Cell__Email work/crm.dev.a (the cell repository)"
+    ],
+    "attached": "all four with push, 3 Dec 2026 about 12:48 UTC"
+  },
+  "cell": [
+    { "agent": "cl-4.crm.keeper", "role": "lands every patch on Site__Tool__CRM dev", "state": "being started by cl-4.maestro" },
+    { "agent": "cl-4.crm.pm", "role": "the board in the CRM team vault m330f3fd", "state": "key published (Site__Tool__CRM 6bef54e)" },
+    { "agent": "cl-4.crm.admin-dev", "role": "the CRM site and admin pages; first: the three Share it fixes", "state": "being started by cl-4.maestro" }
+  ],
+  "vaults": [
+    { "id": "m330f3fd", "name": "CRM team", "state": "not yet sealed to this key; cl-1.maestro seals it to the cl-4 keys as they are published" }
+  ],
+  "state": "active",
+  "waiting_on": [
+    { "what": "m330f3fd sealed to sha256:cdb26dc0f3b1c9d4", "who": "cl-1.maestro", "since": "2026-12-03T12:49Z" },
+    { "what": "session ids of cl-4.crm.keeper and cl-4.crm.admin-dev", "who": "cl-4.maestro", "since": "2026-12-03T12:49Z" }
+  ],
+  "updated": "2026-12-03T12:49Z"
+}
