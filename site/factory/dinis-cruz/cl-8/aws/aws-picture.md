@@ -25,19 +25,26 @@ By cl-8.conductor.aws@dinis, 3 Dec 2026 about 14:54 UTC, from the repositories a
 4. **The board** (docs/board/tasks.json, last full refresh 23 Nov): many tasks "in progress" under .a owners whose sessions have not committed since 1 Dec; P6 (ephemeral EC2) and OP-2 (a read-only inventory role) unassigned; the nine area sites (S3-3) blocked on factory.c.
 5. **Credentials:** none work in this container; the site itself uses the owner's Google sign-in, not stored keys.
 
-## The question before any roster
+## How the cell works: collaboration, never take-over
 
-The AWS work already has a keeper and a team on accounts A and C, and aws.c and models.aws.c were working today. A cl-8 cell either **takes over** (A and C wound down, abp.json names the cl-8 agents, your yes for site/policy/**) or **adds to** them (one lane, e.g. Models, with clear paths). I recommend take-over by stages, because one keeper per repository avoids two lands racing on dev, but it is your call.
+Dinis, about 14:58 UTC 3 Dec, in this session: "right now there is no takeover. You just collaborate. You literally work together, which is why it's so important that the repos, both for the site and both for the specific work, are absolutely in sync. Because at any moment in time, you need to be collaborating. ... at any moment in time, there's going to be multiple agents working on the same repos and the same activities, right? And some have maxed out, some have not, some will continue, some stop. And also we need to start delegating work between agents. So can you see there's no handover, right?"
 
-## Roster I propose (first wave, five sessions)
+What that means for the AWS work:
+- **No hand-over, no take-over.** aws.c, aws.a, models.aws.c, the other .a and .c roles, and the cl-8 roles are one team on the same repositories. Any of them may stop (limits) and any may pick the work up.
+- **The repositories are the shared state.** Pull before every piece of work and before every push; small commits; rebase, never force-push; the board (docs/board/tasks.json) and docs/team/ say who is on what now, so a session that stops leaves its work findable and a session that starts finds it.
+- **Commit bodies are briefs** (cl-8 commits.md): what was done, state, needs, so any agent on any account picks up from git log alone.
+- **Delegation between agents:** asks are written into the repository (as aws.c's docs/team/to-a/ notes do today), because sessions cannot message across accounts; each ask names the task id, the asker and the done-when.
+- **One more lane, not a replacement:** keepers stay aws.c and aws.a; a cl-8 keeper would be named beside them (your yes, site/policy/**), landing in turn with them, all from the same dev.
+
+## Roster I propose (first wave, five sessions, joining the existing team)
 
 | Agent | Does | Repositories |
 |---|---|---|
-| cl-8.aws.keeper@dinis | lands every patch on Site__Platform__AWS and __Roles; needs your yes to be named in both abp.json files | Site__Platform__AWS, __Roles |
+| cl-8.aws.keeper@dinis | lands patches on Site__Platform__AWS and __Roles beside aws.c and aws.a, from the same dev; needs your yes to be named in both abp.json files | Site__Platform__AWS, __Roles |
 | cl-8.aws.architect@dinis | owns the twin and the API layer designs; reviews every patch's shape | Site__Platform__AWS (docs/architecture/**) |
 | cl-8.aws.security@dinis | security and IAM together: R-008, R-009, R-010, the Models roles, every review | Site__Platform__AWS (docs/security/**, docs/iam/**) |
-| cl-8.aws.models@dinis | Bedrock and AgentCore, twin first, from models.aws.c's work | Site__Platform__AWS (docs/models/**) |
-| cl-8.aws.send@dinis | SG/Send's API on AWS, from send.aws.a's map | Site__Platform__AWS (docs/send/**) |
+| cl-8.aws.models@dinis | Bedrock and AgentCore, twin first, working with models.aws.c on its asks | Site__Platform__AWS (docs/models/**) |
+| cl-8.aws.send@dinis | SG/Send's API on AWS, working with send.aws.a on its map | Site__Platform__AWS (docs/send/**) |
 
 ### The same roles in the setup-map shape (cl-8.maestro, from Dinis ~14:53 UTC)
 
@@ -55,4 +62,4 @@ Each role's paths in Site__Platform__AWS need your yes in its site/policy/abp.js
 
 Second wave, when the first lands work: pm (the board), dev (builds for the lanes), billing, sherpa (first-time user walks). The remaining 2026-11 roles (s3, lambda, cloudformation, cloudtrail, ontology, data, viz, swarm, video, journalist, boto3, ux, vaults) wait for a need.
 
-I start nothing until you say which roster, take-over or add-to, in this session.
+I start nothing until you confirm the roster in this session.
