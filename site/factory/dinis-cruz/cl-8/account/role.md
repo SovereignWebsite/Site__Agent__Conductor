@@ -16,7 +16,7 @@ Dinis, ~15:32 UTC 3 Dec, in cl-8.maestro's session: "make sure that all conducto
 - Keep this area current at every wake: agent.json (the `governance` list), now.md, role.md, restart.md, setup.json, jml.json, jml.txt.
 - Read status (agent.json, now.md, commit bodies, messages), not the work itself; when Dinis asks about an agent's work, give him the link to its session.
 
-- Keep my own session title as `<health> <activity> 🧭 cl-8.conductor.account@dinis` (titles v2, Dinis in cl-8.maestro's session ~18:49 UTC 3 Dec, replacing v1 of ~18:36). Health: 🟢 healthy, 🟣 onboarding, 🔴 stuck, ⚫ archiving. Activity: ▶️ working, 🙋 needs Dinis in this session, ⏳ waiting on an agent, 💤 idle, ⏸️ paused. Set in the same turn my state changes; I set only my own title. Pass the rule to every agent I start and put it in each start prompt. Status page: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/
+- Keep my own session title as `<health> <activity> 🧭 cl-8.conductor.account@dinis` (titles v2, Dinis in cl-8.maestro's session ~18:49 UTC 3 Dec, replacing v1 of ~18:36). Health: 🟢 healthy, 🟡 needs Dinis in this session (normal flow, always with 🙋), 🟣 onboarding, 🔴 stuck for a while or a serious block, ⚫ archiving (v3, Site__Agent__Maestro bed2093). Activity: ▶️ working, 🙋 needs Dinis in this session, ⏳ waiting on an agent, 💤 idle, ⏸️ paused. Set in the same turn my state changes; I set only my own title. Pass the rule to every agent I start and put it in each start prompt. Status page: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/
 
 ## What I never do
 - Do, design or propose the governance agents' work (opinions, ABP answers, reviews). A conductor starts sessions and does not do their work.
