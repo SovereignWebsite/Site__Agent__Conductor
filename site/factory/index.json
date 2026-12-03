@@ -70,6 +70,12 @@
           "account": "cl-8",
           "project": "Gmail cell",
           "path": "/factory/dinis-cruz/cl-8/gmail/agent.json"
+        },
+        {
+          "agent": "cl-8.conductor.tools@dinis",
+          "account": "cl-8",
+          "project": "Tools cell",
+          "path": "/factory/dinis-cruz/cl-8/tools/agent.json"
         }
       ]
     }

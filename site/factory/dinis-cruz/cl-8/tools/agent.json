@@ -1,0 +1,45 @@
+{
+  "agent": "cl-8.conductor.tools@dinis",
+  "name": "cl-8.conductor.tools",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Tools cell",
+  "role": "Conductor of the Tools cell on account cl-8: the creation and maintenance of the tools published at dev.tools.sgraph.ai, starting with the Video Recorder (a proper website, focus and bug fixing). Takes Dinis Cruz's asks, splits them into work for the cell's workers, sets the order, and brings back status, decisions and links. Starts the cell's sessions only on Dinis's word in this session; does not do their work.",
+  "session": "https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa",
+  "started": "2026-12-03T18:52Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "basis": "Dinis, 3 Dec 2026, in cl-8.maestro's session (relayed in my start prompt): \"next can you create an cell (which I don't think exists) for the creation and maintence of the multiple tools we have been publishing at https://dev.tools.sgraph.ai/en-gb/\"; \"one of the first tools to work on is the [Video Recorder] which is a pretty spectacular tool which is lost is middle of all of those tools\"; \"this tool deserves a proper website, focus and some bug fixing\""
+  },
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.tools.md",
+  "brief_note": "Not yet on Site__Agent__Maestro dev at af38afa (checked 2026-12-03T18:53Z); my start prompt is the source until it lands.",
+  "reports_to": "cl-8.maestro@dinis",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.conductor.tools.json (this repository, 5399d67)",
+    "fingerprint": "sha256:a3ebd30569341b44",
+    "signing_fingerprint": "sha256:b28443fbedd82227",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
+    "cell": [
+      "AgentiCCells/AgentiCCells__Site__Video-Recorder (push): not attached: waits on Dinis's word",
+      "AgentiCCells/AgentiCCells__Site__Tools (push): not attached: waits on Dinis's word",
+      "the-cyber-boardroom/SGraph-AI__Tools (read): not reachable for cl-8.maestro (403); not in my list_repos either",
+      "(cell repository, name proposed to Dinis: SovereignWebsite/AgileCell__Tool__SGraph-Tools) (push): does not exist; name waits on Dinis, then an IaC request through a factory"
+    ],
+    "refusals": "none so far for me; cl-8.maestro got 403 on the-cyber-boardroom/SGraph-AI__Tools"
+  },
+  "cell": [],
+  "state": "active",
+  "waiting_on": [
+    {
+      "what": "which repositories to attach; where the Video Recorder's proper website lives (a new site, or AgentiCCells__Site__Video-Recorder); the cell repository's name",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-03T18:53Z"
+    }
+  ],
+  "updated": "2026-12-03T18:53Z"
+}

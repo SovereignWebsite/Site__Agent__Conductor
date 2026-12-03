@@ -1,0 +1,49 @@
+{
+  "agent": "cl-8.conductor.tools@dinis",
+  "session": "https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa",
+  "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/tools/",
+    "why": "the agent's own role repository: everything it does is pushed here",
+    "state": "attached at creation, dev"
+  },
+  "needs": [
+    {
+      "repo": "AgentiCCells/AgentiCCells__Site__Video-Recorder",
+      "access": "push",
+      "why": "the Video Recorder's own site (video-recorder.agenticcells.site), vendored from upstream a905a5c",
+      "state": "not attached: waits on Dinis's word"
+    },
+    {
+      "repo": "AgentiCCells/AgentiCCells__Site__Tools",
+      "access": "push",
+      "why": "the tools hub (tools.agenticcells.site) and inventory pinned at upstream a905a5c",
+      "state": "not attached: waits on Dinis's word"
+    },
+    {
+      "repo": "the-cyber-boardroom/SGraph-AI__Tools",
+      "access": "read",
+      "why": "upstream of dev.tools.sgraph.ai, where the tools are published",
+      "state": "not reachable for cl-8.maestro (403); not in my list_repos either"
+    },
+    {
+      "repo": "(cell repository, name proposed to Dinis: SovereignWebsite/AgileCell__Tool__SGraph-Tools)",
+      "access": "push",
+      "why": "the Tools cell's own repository",
+      "state": "does not exist; name waits on Dinis, then an IaC request through a factory"
+    }
+  ],
+  "cell": "Tools",
+  "setup": [
+    "agent_repo as source_url at creation",
+    "bash tools/setup-signing.sh <agent> <session> in agent_repo (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
+    "JML joiner: jml.json and jml.txt",
+    "attach each needs entry with its access, on Dinis's word or a signed cl-8.decisions record"
+  ],
+  "status": "set up 3 Dec: key 5399d67, area and JML; repositories and the cell repository wait on Dinis",
+  "source": "my start prompt from cl-8.maestro",
+  "updated": "2026-12-03T18:53Z"
+}
