@@ -36,16 +36,41 @@
       "SovereignWebsite/AgileCell__Tool__CRM, push, attached 18:52 UTC"
     ]
   },
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-8.crm.keeper@dinis",
+      "session": "https://claude.ai/code/session_015gaHddP7RoPk3QurNh7zcG",
+      "role": "lands on Site__Tool__CRM dev: PR #2 then #1, then the cell's work",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.keeper.md",
+      "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
+      "state": "started 18:56 UTC on Dinis's word; joining"
+    },
+    {
+      "agent": "cl-8.crm.vault-share@dinis",
+      "session": "https://claude.ai/code/session_015gaHdaHP4ie9ZFmFvBAP2Y",
+      "role": "users share and use vaults between them; WebSummit contacts vault first",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
+      "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
+      "state": "started 18:56 UTC on Dinis's word; joining"
+    },
+    {
+      "agent": "cl-8.crm.email@dinis",
+      "session": "https://claude.ai/code/session_015gaHdbb8gkq5EEmUCCKJVC",
+      "role": "send email from the CRM through the Gmail tool APIs, with cl-8.conductor.gmail",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
+      "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
+      "state": "started 18:56 UTC on Dinis's word; joining"
+    }
+  ],
   "state": "active",
   "waiting_on": [
     {
-      "what": "go on the worker roster (keeper, vault-share, email) and whether cl-8 lands on Site__Tool__CRM or cl-4's keeper does; which repository holds the Gmail tool APIs",
-      "who": "Dinis Cruz, in this session",
-      "since": "2026-12-03T18:53Z"
+      "what": "each worker's joined line",
+      "who": "cl-8.crm.keeper, vault-share, email",
+      "since": "2026-12-03T18:56Z"
     }
   ],
-  "updated": "2026-12-03T18:53Z",
+  "updated": "2026-12-03T18:56Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
