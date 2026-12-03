@@ -25,7 +25,7 @@ Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your s
 Dinis's correction (via cl-4.maestro, about 12:56 UTC, 3 Dec): AgentiCCells__Cell__Email is the wrong repository; no work on the AgentiCCells account now; do not push there. The CRM cell's repository will be a new SovereignWebsite AgileCell__ repository, name pending Dinis. Question for Dinis, not acted on: Site__Tool__CRM crm/handover/restart.md (lines 26, 56) still names the Email Cell work/crm.dev.a as the CRM's source; the ABP's source_crm (1 Dec) says the source moved to Site__Tool__CRM.
 
 ## Dinis, 13:03 UTC
-"restart design and onboarding on cl-4". Standing rule: when he asks for an agent, give him its link if it exists, otherwise have a new one onboarded. Checked list_sessions: neither existed on cl-4; asked cl-4.maestro to start both (13:04 UTC).
+"restart design and onboarding on cl-4". Standing rule: when he asks for an agent, give him its link if it exists, otherwise have a new one onboarded. Checked list_sessions: neither existed on cl-4. Dinis then: "it is the conductor responsibility to start the sessions inside its area" and "the maestro starts the conductors and it is the conductors that start the sessions inside it's area". I cancelled my ask of cl-4.maestro and started both: cl-4.crm.design session_015gaHddMTxhtQCp7pbqaG4v, cl-4.crm.onboarding session_015gaHddBBaqDjAkKcxhZNTt.
 
 ## Not restarted on cl-4 (yet)
 vault-app, llm, ontologist, historian, sherpa, librarian, qa. Their hand-overs are listed in ../../cl-1/conductor.crm/team-handover.md. Whether to restart them is Dinis's call.

@@ -53,14 +53,16 @@
       "session": "https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa"
     },
     {
-      "agent": "cl-4.crm.design",
+      "agent": "cl-4.crm.design@dinis",
       "role": "design and UX; first: check the Share it changes live",
-      "state": "asked of cl-4.maestro 13:04 UTC at Dinis's word"
+      "state": "started by me 13:02 UTC (session clock)",
+      "session": "https://claude.ai/code/session_015gaHddMTxhtQCp7pbqaG4v"
     },
     {
-      "agent": "cl-4.crm.onboarding",
+      "agent": "cl-4.crm.onboarding@dinis",
       "role": "onboards members; first: write a crm.key/1 record on join (Share it option b)",
-      "state": "asked of cl-4.maestro 13:04 UTC at Dinis's word"
+      "state": "started by me 13:02 UTC (session clock)",
+      "session": "https://claude.ai/code/session_015gaHddBBaqDjAkKcxhZNTt"
     }
   ],
   "vaults": [
@@ -78,9 +80,10 @@
       "since": "2026-12-03T12:49Z"
     }
   ],
-  "updated": "2026-12-03T13:04Z",
+  "updated": "2026-12-03T13:07Z",
   "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live.",
   "rules_from_dinis": [
-    "3 Dec 2026, about 13:03 UTC, in this session: \"restart design and onboarding on cl-4\"; and \"when I ask for one, if it exists I should get the link, if not a new one should be onboarded\"."
+    "3 Dec 2026, about 13:03 UTC, in this session: \"restart design and onboarding on cl-4\"; and \"when I ask for one, if it exists I should get the link, if not a new one should be onboarded\".",
+    "3 Dec 2026, about 13:05 UTC: \"it is the conductor responsibility to start the sessions inside its area\"; 13:06 UTC: \"the maestro starts the conductors and it is the conductors that start the sessions inside it's area (like you for CRM)\"."
   ]
 }
