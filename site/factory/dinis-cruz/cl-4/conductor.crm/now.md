@@ -13,6 +13,12 @@ Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your s
 - cl-4.crm.admin-dev: up 12:58 UTC, session_015gaHda3eoqgV2rzjyQEcRa. Key work/crm.admin-dev.key 981979d and area a9e47a0 (jml.json) for the keeper to land. Site__Agent__CRM and Site__Agent__Dev attaches refused or unanswered.
 - The 12:21 UTC cl-4 set is archived by cl-4.maestro, each renamed to its successor; the 12:47 set is the only live one.
 
+## Live (13:19 UTC, v0.1.261, 4bfb1aa)
+Share it is right: design checked 390 and 1440, light and dark, 0/1/7 people; qa passed share-known and known-nokey (29/29) on v0.1.258. Landed: share-known, known-nokey, share-rows, admin-dev key/area/jml, onboarding and design keys, member-key, newkey, C5 restart.md.
+With the keeper: design-fixes 1f955b5, team-keys 78351ac, pm-2 key, areas. Held by the keeper: C4 (wants Dinis's word in its own session; sent it both public records).
+With admin-dev: (5) explicit "replaces" for key links; design's calls (a) hide replaced agent keys in Share it, (b) no floating Feedback under 600 px.
+Next: after the keeper's queue, restart keeper, admin-dev, onboarding, design with add_repo pre-approved (C1).
+
 ## Open, in order (from cl-1's team-handover.md)
 1. The new keeper lands admin-dev's three Share it fixes first: Site__Tool__CRM work/crm.admin-dev.share-known head 1cfdb9c on bbf1cd3 (dev is now 6bef54e), patch sha256 3c40ffeb...35f5a3e5af77727; site/app copies of app.js and create.mjs; test browser-share-known.cjs. Then Dinis re-opens the CRM team vault so the new keys show.
 1a. Share it step 2 shows "Nobody yet" for members who joined through onboarding: their person record holds only a fingerprint, no k1 code (admin-dev, 13:01 UTC; crm/model/crm.mjs memberFile, crm/site/create.mjs keysOfVault). My call, 13:02 UTC: (a) admin-dev lists them as "key not here yet" and merges by fingerprint from /team/keys.json and crm.key/1, on its own branch after 1cfdb9c. (b) onboarding writing a crm.key/1 record on join waits until Dinis says whether onboarding restarts.
