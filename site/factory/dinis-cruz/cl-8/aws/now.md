@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-03 15:47: evidence (Dinis): cl-8.aws.security set itself up with no input from him: Site__Agent__AWS as source, then add_repo push Site__Platform__AWS, both bootstrapped. iam (1) had the same shape and its Site__Platform__AWS attach was refused, so the refusal is per session, not per prompt shape. iam (3) is the second test.
 - 2026-12-03 15:45: at Dinis's word ("The first repo should always be the agent repo ... start again ... figure out if you can do it from one go"): started cl-8.aws.iam (3), session_015gaHdbWfJ2e3YLUoTYnbHz, Site__Agent__AWS as source, prompt runs the whole setup without waiting. Renamed and archived (2) (nothing unpushed).
 - 2026-12-03 15:43: lambda (89ff898) and security (7b6aa33) now keep open questions and progress in their now.md. cl-8.aws.iam (2) waits for Dinis's "go" in its own session before attaching. cl-8.maestro agrees the agent repository always wins (its lesson 19); forwarded to cl-8.jml.
 - 2026-12-03 15:42: Dinis: agent repo cloned at the start of every session (cl-8.aws.iam (2) was started with Site__Platform__AWS as source and waited for "go" before attaching its home: wrong); every question and progress update committed to the agent's area. Told iam (2), lambda, security; role.md updated; to cl-8.maestro and cl-8.jml.
