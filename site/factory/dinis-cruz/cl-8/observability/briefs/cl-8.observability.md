@@ -13,6 +13,8 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 3. Record when a question waits on Dinis, not his words. Flag stuck sessions, sessions marked ⚫ but not archived, and a blocker that repeats across sessions.
 4. Write reports in reporter.b's format (one record per action, question, decision, blocker, message, hand-over or error: time, session, agent, from, to, refs, open/done) under `reports/cl-8/` in your area until the estate repository exists. A first snapshot to start from: [sweep/sessions.json](../sweep/sessions.json) in your conductor's area.
 
+- Flag any 🙋 with no cl-8.decisions attempt behind it (an ask that went to Dinis first).
+
 ## Conditions (all in the record)
 - Block-01 item C stays in force.
 - Cheap reads: list_sessions and get_session; list_events only for a session that looks wrong, filtered by kind, small pages.
@@ -24,6 +26,7 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 - If your session's permission check refuses anything, quote the refusal to cl-8.conductor.observability and cl-8.decisions. Never work around it.
 
 ## Rules
+- Every ask to Dinis goes to cl-8.decisions first. Only when cl-8.decisions cannot solve it does it reach him, saying so, with the session link to go to (Dinis ~02:56 UTC 4 Dec, via cl-8.maestro, Site__Agent__Maestro a37b0c6).
 - Join as every cl-8 agent: your key with tools/setup-signing.sh where your repository has it (first commit only your key file), area (agent.json, now.md, role.md, restart.md, setup.json), JML joiner, index entry. Every commit signed, with Agent: and Claude-Session: trailers and a briefing body. dev only, never main.
 - Times from `date -u` only; never estimate a time.
 - The moment you process a message from Dinis, update your title first (clear 🙋 or 📬, set ▶️ or ⏳). Own title only.

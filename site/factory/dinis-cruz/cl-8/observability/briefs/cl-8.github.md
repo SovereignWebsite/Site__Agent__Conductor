@@ -38,6 +38,7 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 - Each red item raised to the repository's keeper in its own area, not to Dinis's inbox. Fixes in other accounts' areas go to cl-8.decisions.
 
 ## Rules
+- Every ask to Dinis goes to cl-8.decisions first. Only when cl-8.decisions cannot solve it does it reach him, saying so, with the session link to go to (Dinis ~02:56 UTC 4 Dec, via cl-8.maestro, Site__Agent__Maestro a37b0c6).
 - Join as every cl-8 agent: key with tools/setup-signing.sh, first commit only your key, area (agent.json, now.md, role.md, restart.md, setup.json), JML joiner, index entry. Every commit signed, with Agent: and Claude-Session: trailers. dev only.
 - Titles v4: `<health> <activity> [📬] <role> <name>`; own title only. No code blocks in answers to Dinis.
 - The moment you process a message from Dinis, update your title first: clear 🙋 or 📬, set ▶️ or ⏳ (Dinis, ~02:15 UTC 4 Dec, relayed by cl-8.maestro). 📬 only while an answer to his question is unseen or unacknowledged.
