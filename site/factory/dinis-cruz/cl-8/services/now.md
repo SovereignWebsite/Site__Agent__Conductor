@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:45Z
+- Dinis in gen 2's session, event 6d2ec5ee-ba9e-426d-b2fe-87341cb287ba (19:21:52Z): "those videos are cool, but they're already approved ... we already approved and published those videos. What else stays to be done?" Agile films question closed; examples to record in F-0005.
+- Dinis, event c49eb437-0b93-4c60-9822-949224e832ef (19:22:23Z): "can you start the research? You're a conductor. You can start this". Already started: cl-8.services.research gen 2, session_015gaHddGc1aVRRb23PMKzNn (cl-8.maestro gen 8, me as parent).
+- Cell reports in: pipeline (board refresh asked), critic (F-0003, F-0005 ready; nothing pending), outreach (5 open B2B questions for Dinis; Site__Factory CLAUDE.md still names gen 1 as conductor).
+
 ## 2026-12-04 19:40Z
 - 🟢. Cell told gen 3 is their conductor (examples, site, pipeline, outreach, critic, infographic). Research gen 2 start asked of cl-8.maestro gen 8 (brief-research-2.md, now naming gen 3 as parent, dec30c1).
 - Open, all waiting on others: Pages and delivery repositories (Dinis: merge IaC 289f262 and App install; cl-8.factory gen 6 takes the change); F-0002, F-0003, F-0005 sign-off; Agile films approval; F-0004 source pieces (b.maestro). Examples told: F-0004 default pack uses a fictional partner and client, so no vault originals needed.

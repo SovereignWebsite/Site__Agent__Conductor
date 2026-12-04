@@ -52,13 +52,6 @@
       "work": "F-0002 delivered, awaiting sign-off"
     },
     {
-      "agent": "cl-8.services.research@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
-      "work": "archived 17:29Z clean at Site__Factory 5675315 (252k context; session cost US$7.43 as the session reports); next generation from team/research/restart.md when a research request comes",
-      "state": "archived"
-    },
-    {
       "agent": "cl-8.services.critic@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC",
@@ -81,6 +74,12 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv",
       "work": "map every Dinis ask not yet delivered (videos first) into a pipeline board and F-NNNN requests; sales/fulfilment flow"
+    },
+    {
+      "agent": "cl-8.services.research@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
+      "work": "F-0011 B2B engine-room briefing"
     }
   ],
   "works_with": {
@@ -119,7 +118,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T19:38Z",
+  "updated": "2026-12-04T19:45Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
