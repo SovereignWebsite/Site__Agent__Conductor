@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:28: cl-8.accountant recycle done: gen 2's first own commit 1f13f2f verifies against the new key; gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) titled ⚫ [archived] and archived by me. cl-8.strategy gen 2 reported set-up matching my checks (joiner ce361dc, 0 failed).
 - 2026-12-04 04:26: cl-8.strategy recycle done: gen 2's first own commit d443465 verifies against the new key; gen 1 (session_015gaHdegf9H28BaMyWdBy8s) titled ⚫ [archived] and archived by me. cl-8.accountant swap 886eed2 verifies against gen 1's key. Started cl-8.counsel@dinis (gen 2), session_015gaHdbcRKb5nw8s6wrQtbB, from Site__Agent__Counsel dev (7692c33). All of mine past 300k now have a successor started.
 - 2026-12-04 04:25: cl-8.factory recycle done: gen 2's first own commit a2cdce3 verifies against the new key; gen 1 (session_015gaHddopy7Uj8n2ps4xuff) titled ⚫ [archived] and archived by me. Gen 2's refusal, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." (add_repo push, SovereignWebsite__IaC); it took it to cl-8.decisions gen 3; IaC team/keys.json and policy updates for factory gen 2 wait on that. Started cl-8.security@dinis (gen 2), session_015gaHdaJQLBk1oWMS6ra58S, from Site__Agent__Security dev (dd214bf).
 - 2026-12-04 04:23: key swaps checked: cl-8.factory 56dce7b and cl-8.strategy 205dbd8, each signed by the outgoing key, each new file naming the gen 2 session; old sessions archived once gen 2's first own signed commit verifies. Started cl-8.accountant@dinis (gen 2), session_015gaHdaRJ4XWRXuEQRXoduz, from Site__Agent__Accountant dev (latest bb35d07); gen 1 session_015gaHdb5u2jLRdPWwdEs5qb (~449k) does the swap.
@@ -42,7 +43,7 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- In flight: cl-8.accountant gen 2 (session_015gaHdaRJ4XWRXuEQRXoduz; swap 886eed2 done, waiting for its first own commit), cl-8.security gen 2 (session_015gaHdaJQLBk1oWMS6ra58S), cl-8.counsel gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB): check each and archive the old session.
+- In flight: cl-8.security gen 2 (session_015gaHdaJQLBk1oWMS6ra58S), cl-8.counsel gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB): check each and archive the old session.
 - cl-8.factory gen 2: IaC add_repo refusal with cl-8.decisions gen 3; IaC keys.json and policy entry still name gen 1.
 - cl-8.abp at 185k (04:19): it tells me at 250k.
 - cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
