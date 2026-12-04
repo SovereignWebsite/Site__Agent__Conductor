@@ -9,6 +9,7 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
   1. person to agent: bigger files to Claude (past the 30 MB upload limit; Dinis gave a session 200 MB files);
   2. agent to agent: files and secrets between sessions, sealed to the receiving agent's key;
   3. agent out: an agent sends results to a person or another system "when you don't need the full-blown vault".
+- Consumers: cl-8.services.conductor (the Factory of services, session_015gaHda2gXZVF5MnamQUQdb) plans outside requests as send.sgit drops and deliveries sealed to the requester's key (its plan.md section 2, 7b9398b); the design must cover both and be sent to it.
 - Open: does send.sgit run on the SG/Send service (transfers API) with PKI on top, or on sgit vaults? First worker answers from the source; I propose, Dinis chooses.
 
 ## 2. Site
