@@ -131,14 +131,17 @@
           "key": "Site__Agent__AWS 702b028 (signing sha256:6381337a95af9d27; Owner override; verified locally)",
           "joiner": "25d7016 (verify.mjs 0 failed)",
           "to": "2026-12-04T22:32Z",
-          "left": "about 357k tokens; hand-over Site__Agent__AWS fea042d; to be archived after gen 7's checks"
+          "left": "about 391k tokens; hand-over Site__Agent__AWS fea042d; key superseded fe63328; archived by gen 5 conductor after gen 7's checks"
         },
         {
           "gen": 7,
           "session": "https://claude.ai/code/session_015gaHdcTfz8nXU1yyqX2Lo8",
           "from": "2026-12-04T22:32Z",
           "started_by": "cl-8.aws.conductor gen 5",
-          "prompt": "briefs/cl-8.aws.iam-gen-7.md (dadd161)"
+          "prompt": "briefs/cl-8.aws.iam-gen-7.md (dadd161)",
+          "key": "Site__Agent__AWS 371d0d5 (signing sha256:3178d5f30c66858f, Owner override; verified locally)",
+          "retired": "0213d59",
+          "joiner": "299b480 (verify.mjs 0 failed)"
         }
       ]
     },
@@ -196,7 +199,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T22:32Z",
+  "updated": "2026-12-04T22:39Z",
   "successor": null,
   "generation": 5,
   "generations": [
