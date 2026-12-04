@@ -9,7 +9,7 @@
  "kind": "choice",
  "title": "Start cl-8's session reporter now, first on a set of sessions, then all",
  "dinis_words": {
-  "at": "about 02:20 UTC, this session (read at source with list_events)",
+  "at": "02:19:03Z, this session, event f7f85d3d",
   "words": "What's cool about it is that we already have a lot of good information here that you can use to start by monitoring the existing system including your own cell. So let's use that to put it right. And then also, reporter that is now going to also monitor all the sessions, or start with a specific set of sessions."
  },
  "proposal": {
