@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:58Z: use case for the api.send.sgit.ai change
+- cl-8.aws.conductor gen 4 asked for a Send product use case for cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia). Written: use-case-api-host.md (users, pinned paths, the /api/ routes the Lambdas add, Way A and B, what the permission set must cover).
+- cl-8.aws.lambda gen 3 (Site__Agent__AWS c0d9b41) asked: does any client path start with /api/ or /mcp? Checked by reading tools/release.py and the tree (not running it): no. The client's /api/ strings are server routes called on the endpoint it is given (send.sgraph.ai today).
+
 ## 2026-12-04 13:52Z: Lambdas on api.send.sgit.ai; maestro and decisions are gen 7
 - Dinis in cl-8.aws.conductor gen 4's session, event 299e4c0f-7933-41f9-ada7-c1457df93d10, 13:48:50Z (read at source): "and yes we should split the web code from the api\nat the site; Lambdas on api.send.sgit.ai". Same message asks cl-8.aws.conductor to work with the factory agent on requirements, use case pages and permission sets.
 - Checked: api.send.sgit.ai today is a Pages site from SGit-AI/SGit-AI__Website__Send__API (CNAME, deploy-pages.yml): pinned JS API /v0.1.0/ and /v0.1.1/ (send/send-api.js, manifest.json), /releases.json, docs. send.sgit.ai pins /v0.1.1/send/send-api.js (www/assets/app/api.js and pages).
