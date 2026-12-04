@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 06:21: studio accepted the hub reviewer role; round 3 review at Site__Sport__Padel 38c0d92 (docs/studio/reviews/2026-12-04__hub-round-3.md), sent to the hub: design.b's round 2 fixes hold; hub findings: version badge scrolls sideways at 195 px; /news/ 13,235 px on a phone. Studio's own 195 px overflow fixed in the same commit. My context 227k.
 - 2026-12-04 06:15: SETTLED, hub designer: cl-8.decisions gen 4 says the hub names its designer with me, no record needed (Dinis's relayed words, 1689707 item 9: "when the agent picks it up, can make a reference to a kind of designer to be involved"). Named cl-8.padel.studio as the hub's design reviewer: advice only, the hub keeps the last word on hub files, path map unchanged. Told both. My context 211k.
 - 2026-12-04 06:14: cl-8.padel.dima reported: design.b round 4 all four items and the picker fix done (cc227ad, e3a12cb; 0 overlaps on 19 pages; no main text under 16 px); 29b4fad records me as parent; joiner area fails only for want of a factory index (as on other coach sites). No dima.b commit after a3fc650. Not blocked; open for Dinis via cl-8.decisions: HTTPS, far-court feeder, Dima's answers. Context not given.
 - 2026-12-04 06:13: cl-8.maestro: b.maestro asked (outbox) to confirm b.padel.studio and b.site.padel stopped; cl-8 has no design agent, designer question with cl-8.decisions gen 4 (a studio reviews, b new cl-8 designer under me, c Dinis names one; leaning a). Hub waits. My context 211k.
