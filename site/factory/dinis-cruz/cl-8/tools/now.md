@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:25: cl-8.maestro adds a second cell under me, the Send cell (send.tool), at Dinis's words in its session about 02:59 UTC (relayed; brief Site__Agent__Maestro 1485f45): SG/Send as a tool, first use case giving bigger files to Claude. cl-8.maestro leads it from its own session until its agent runs; cl-8.decisions asks cl-8.factory for SovereignWebsite/Site__Tool__Send and the agent's home. My part: once those exist, start cl-8.tools.send@dinis with its own repository as source_url and a prompt that opens with its repositories and authority. Added to agent.json `cells`. Nothing started; no question to Dinis on it.
 - 2026-12-04 03:20: cl-8.decisions answered with record 2026-12-04__tools-cell-start (Site__Agent__Decisions 60b98fe): 1a, 2a, 3a, 4a as I recommended. I checked it under CLAUDE.md and do NOT act yet:
   1. Signature: good (sovereignwebsite-decision, site/keys/cl-8.decisions.json, sha256:2bba4b9c19446bcb).
   2. Authority: fails. Its type is "delegation" (records delegation-v2, delegation-v2-repo-creation, conductor-manages-cell-repos), not all five panel agents agreeing nor Dinis deciding directly in cl-8.decisions's session. Delegation v2 and panel-underwrites (both dinis-direct, signatures good) themselves say a decision under the delegation stands only when the panel of five agrees, each with a signed opinion; a panel short of five goes to Dinis. This record carries no panel opinions.
@@ -29,5 +30,6 @@ Newest first, UTC.
 - None yet.
 
 ## Open
+- Send cell: waits on Site__Tool__Send and cl-8.tools.send's home (cl-8.decisions, cl-8.factory); then I start cl-8.tools.send@dinis. The access token stays out of files and chats (brief).
 - Dinis's answers to (1) to (4) above.
 - No workers started; no repositories attached beyond this one.

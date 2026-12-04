@@ -3,7 +3,7 @@
   "name": "cl-8.conductor.tools",
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "project": "Tools cell",
+  "project": "Tools capability: the Video Recorder cell and the Send cell",
   "role": "Conductor of the Tools cell on account cl-8: the creation and maintenance of the tools published at dev.tools.sgraph.ai, starting with the Video Recorder (a proper website, focus and bug fixing). Takes Dinis Cruz's asks, splits them into work for the cell's workers, sets the order, and brings back status, decisions and links. Starts the cell's sessions only on Dinis's word in this session; does not do their work.",
   "session": "https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa",
   "started": "2026-12-03T18:52Z",
@@ -41,7 +41,32 @@
       "what": "five signed panel opinions on record 2026-12-04__tools-cell-start (or Dinis's word in cl-8.decisions's session); the record's authority does not yet meet CLAUDE.md",
       "who": "cl-8.decisions@dinis (session_015gaHdcsm5cEHeD8hpajT8B)",
       "since": "2026-12-04T03:20Z"
+    },
+    {
+      "what": "Site__Tool__Send and cl-8.tools.send's home repository",
+      "who": "cl-8.decisions@dinis, cl-8.factory@dinis",
+      "since": "2026-12-04T03:25Z"
     }
   ],
-  "updated": "2026-12-04T03:20Z"
+  "updated": "2026-12-04T03:25Z",
+  "cells": [
+    {
+      "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",
+      "state": "waiting: record 2026-12-04__tools-cell-start lacks panel opinions",
+      "workers": []
+    },
+    {
+      "cell": "Send (send.tool, SG/Send: bigger files to Claude)",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.tools.send.md",
+      "lead_until_agent_runs": "cl-8.maestro@dinis",
+      "agent_to_start": "cl-8.tools.send@dinis",
+      "repositories": [
+        "SovereignWebsite/Site__Tool__Send (to be created, via cl-8.decisions and cl-8.factory)",
+        "the agent's home (to be created)",
+        "the-cyber-boardroom/SGraph-AI__App__Send (read by clone)"
+      ],
+      "state": "waiting on the repositories",
+      "basis": "Dinis about 02:59 UTC 4 Dec in cl-8.maestro's session, relayed: \"let's bring that into our tools capability\""
+    }
+  ]
 }
