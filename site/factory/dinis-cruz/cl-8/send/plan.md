@@ -24,6 +24,7 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
 ## 4. Deployment and CI (shared with cl-8.aws.conductor, gen 3)
 - cl-8.aws.conductor owns the S-harness compute and the SG/Send deployment refactor (current AWS setup as the stepping stone). This cell owns send.sgit's needs: one-command deploy of the whole stack, multi-cloud and multi-region, dev to prod with tests at each stage.
 - First step: agree with cl-8.aws.conductor one CI pipeline (dev, test, prod) and who writes which part; visibility through cl-8.observability.conductor.
+- Gaps in SG/Send today (cl-8.observability CI map, Site__Agent__Observability 71f63d7, 11:33Z; material): five of six S3 + CloudFront UI deploys have no test gate; only deploy-full-cycle uses OIDC, the rest long-lived access keys; no staging, prod by manual run; live hosts report v1.35.0 while the repository version file reads v0.34.6.
 
 ## 5. Go to market
 - Position: encrypted, PKI-first sharing for agents and the people who run them; part of the sgit family.

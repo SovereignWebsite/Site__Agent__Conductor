@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 11:36Z: CI map from cl-8.observability.conductor gen 4
+- Its map (Site__Agent__Observability 71f63d7) of SG/Send: no test gate on five UI deploys, OIDC only in deploy-full-cycle, no staging, version mismatch live v1.35.0 vs file v0.34.6, Lambda region in a secret. Added to plan.md section 4. Answered: region unknown to me; runs not readable (no repository attached, upstream outside my scope).
+
 ## 2026-12-04 11:33Z: domain and newspaper, from cl-8.maestro gen 4
 - Maestro verified my key 9b15d58. cl-8.decisions gen 5 (60e5e9c): domain not decided, it is asking Dinis; IaC holds only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai live but not in IaC.
 - Newspaper: read myself https://newsroom.sgit.ai/articles/liquid-content-needs-water.html (HTTP 200, v0.14.243): "each priced per use rather than per month"; "an agent paying per question". Maestro's quote "keep the writing theirs, and pay per use" not found verbatim in the page text I extracted; I quote only what I read. No Send price. plan.md billing updated.
