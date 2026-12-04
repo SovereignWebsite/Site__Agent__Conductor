@@ -1,7 +1,9 @@
-# Now: cl-8.padel.conductor@dinis (gen 2)
+# Now: cl-8.padel.conductor@dinis (gen 3)
 
 Newest first, UTC.
 
+- 2026-12-04 05:46: gen 3 set up. Key b7a0cfb (site/keys/cl-8.padel.conductor-3.json, signing sha256:08383971247b47d1), verifies against that key alone. jml.json rewritten as gen 3's joiner (predecessor gen 2 named); verify.mjs: 19 checks, 0 failed. Repositories cloned depth 1, no refusal. Heads: Site__Sport__Padel 6eb72d5, __Oscar d6c2f58 (cl-8.padel.oscar), __Richard 6d2bc7d (cl-8.padel.richard-keeper, 05:39Z), __Dima 234bbe8, Decisions 4528da8, Maestro 030214b. Asked gen 2 to vouch for my key. Open items as in restart.md gen 2 handover.
+- 2026-12-04 05:42: gen 3 started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx), record parent-starts (b18d8aa); session_015gaHdeQofMTaZn9xBixQFT. Title "🟣 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 3)". Context check at every turn start; ♻️ and handover at 250k.
 - 2026-12-04 05:42: context 272k (get_session), past 250k: ♻️, handover in restart.md (gen 2 section). Asked cl-8.maestro to start gen 3.
 - 2026-12-04 05:41: MOVE DONE (repositories part): cl-8.padel.dima took over, 234bbe8 verified against its key. All five successors in place: studio, hub, oscar, richard-keeper, dima (agent.json b_move). Open: reseals wait for Dinis in a cl-8 session (record b-padel-move-final condition 3); b.maestro archives the B sessions; b.site.padel stop confirmation from b.maestro; five studio questions for Dinis with cl-8.maestro; cl-8.richard.padel gen 3 at its ♻️ notice.
 - 2026-12-04 05:40: KEY LANDED: cl-8.padel.dima@dinis, Site__Sport__Padel__Dima 758618b (only site/keys/cl-8.padel.dima.json, on a3fc650; Agent: cl-8.padel.dima@dinis), signing sha256:0fdb9f97b3d67a1d, bundle sha256:01483cd7043d3a5d; verified by me against that key alone (ECDSA SHA256:l7meOv9tZ7yUfntYMsk3YZqJYs+jNtlFjgeiVyIlvBs). All five keys published. Told cl-8.maestro. Take-over to follow.

@@ -1,12 +1,12 @@
 {
   "agent": "cl-8.padel.conductor@dinis",
   "name": "cl-8.padel.conductor",
-  "generation": 2,
+  "generation": 3,
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "Padel cell",
   "role": "Conductor of the padel cell on cl-8: coordinates all padel work seen from cl-8 (the coaches and their sites, the published materials, the CRM padel work and the padel movie cell); the padel movie cell's source of truth on padel facts, tactics, coaches and who reshares what. Does not take over account B's agents.",
-  "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+  "session": "https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT",
   "started": "2026-12-04T05:11Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 2)",
@@ -17,10 +17,10 @@
   "reports_to": "cl-8.maestro@dinis (gen 2, session_015gaHddPegBXAZddY4eDGfx)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.padel.conductor-2.json (this repository, c6f7816)",
-    "signing_fingerprint": "sha256:26b9b30cec3d7382",
-    "note": "A session key; numbered name as gen 1's key is live.",
-    "vouched_by_gen1": "2026-12-04T05:13Z, commit 20d2628"
+    "where": "site/keys/cl-8.padel.conductor-3.json (this repository, b7a0cfb)",
+    "signing_fingerprint": "sha256:08383971247b47d1",
+    "note": "A session key; numbered name as earlier keys are published.",
+    "vouched_by_gen2": "requested 2026-12-04T05:45Z"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
@@ -76,7 +76,7 @@
       ]
     }
   ],
-  "state": "active (gen 2); gen 1 retired 2026-12-04T05:13Z",
+  "state": "active (gen 3); gen 2 handed over 2026-12-04T05:42Z",
   "waiting_on": [
     {
       "what": "who writes what on Site__Sport__Padel__Richard (record condition, within a day)",
@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:41Z",
+  "updated": "2026-12-04T05:45Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -106,9 +106,9 @@
     "fallback_starter": "cl-8.account.conductor, until I have shown I can start a successor session"
   },
   "predecessor": {
-    "gen": 1,
-    "session": "https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
-    "handover": "restart.md c32f379, 2e93f3f"
+    "gen": 2,
+    "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+    "handover": "restart.md f850415"
   },
   "b_move": {
     "note": "All five successors started, keys published and verified, take-overs confirmed (05:41Z). Open: reseals wait for Dinis in a cl-8 session; b.maestro archives the B sessions; b.maestro asked to confirm b.site.padel stopped.",

@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "successor: gen 2 takes over from gen 1 (session_015gaHdaMqSy6JLNaA8gS4iW)",
+  "change": "successor: gen 3 takes over from gen 2 (session_015gaHdeXpKwvfzkyhoDLj3q, handover restart.md f850415)",
   "agent": "cl-8.padel.conductor@dinis",
   "account": "cl-8",
   "cell": "Padel",
-  "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
-  "at": "2026-12-04T05:20Z",
+  "session": "https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT",
+  "at": "2026-12-04T05:47Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "c6f7816",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' c6f7816",
-        "out": "cl-8.padel.conductor-2@dinis"
+        "commit": "b7a0cfb",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' b7a0cfb",
+        "out": "cl-8.padel.conductor-3@dinis"
       },
-      "note": "Session title: 🟣 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 2). Key and Agent trailer use the numbered name cl-8.padel.conductor-2 because gen 1's key is live."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 3). Key and Agent trailer use the numbered name cl-8.padel.conductor-3 because earlier generations' keys are published."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+        "url": "https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT",
         "path": "site/factory/dinis-cruz/cl-8/padel/agent.json"
       },
-      "note": "Gen 2; predecessor gen 1 https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW (handover restart.md c32f379, addendum 2e93f3f)."
+      "note": "Gen 3; predecessor gen 2 https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q (handover restart.md f850415). Started by cl-8.maestro gen 2 under record parent-starts (Decisions b18d8aa)."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.padel.conductor-2.json",
-        "commit": "c6f7816",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor-2.json"
+        "path": "site/keys/cl-8.padel.conductor-3.json",
+        "commit": "b7a0cfb",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor-3.json"
       },
-      "note": "signing sha256:26b9b30cec3d7382. A session key."
+      "note": "signing sha256:08383971247b47d1. A session key."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "c6f7816",
-        "cmd": "git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit c6f7816",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:ljZOOuIuosB8AXIkPl3MqH6KlHbjSY0n0eEXoe/EbZo"
+        "commit": "b7a0cfb",
+        "cmd": "git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit b7a0cfb",
+        "out": "Good \"git\" signature for cl-8.padel.conductor-3@dinis with ECDSA key SHA256:AHZB0f0zsEcpeGCGnllDqSq0o839NYPKlxc/k6kbnGc"
       },
       "note": ""
     },
@@ -184,10 +184,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "171834e",
+        "commit": "b7a0cfb",
         "tool": "source repository at creation"
       },
-      "note": "Site__Agent__Conductor push (pushed 171834e). Read by git clone --depth 1, no attach, no refusal: Site__Agent__Maestro, __Decisions, __ABP, __CRM, Site__Sport__Padel, __Oscar, __Richard, __Dima, Site__Template__Sport__Padel-Coach."
+      "note": "Site__Agent__Conductor push (pushed b7a0cfb). Read by git clone --depth 1, no attach, no refusal: Site__Agent__Maestro, __Decisions, __ABP, __CRM, Site__Sport__Padel, __Oscar, __Richard, __Dima, Site__Template__Sport__Padel-Coach."
     },
     {
       "group": "access",
@@ -238,14 +238,14 @@
       "group": "access",
       "id": "sessions",
       "label": "May I start or archive sessions, on whose word",
-      "status": "partial",
+      "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "You are the parent of any agents you start (only with a record or Dinis's word)",
-        "source": "my start prompt from cl-8.maestro",
-        "tool": "create_session (not used)"
+        "path": "site/factory/dinis-cruz/cl-8/padel/agent.json",
+        "quote": "You are the parent of these agents: watch their context at every wake, start, check and archive successors",
+        "source": "my start prompt from cl-8.maestro gen 2"
       },
-      "note": "Gen 2 will start the cl-8 successors of account B's five padel agents, one at a time, once cl-8.decisions confirms the relayed words."
+      "note": "Parent of cl-8.padel.studio, .hub, .oscar, .richard-keeper, .dima, cl-8.crm.padel and cl-8.richard.padel (agent.json cell and b_move); I start, check and archive their successors."
     }
   ]
 }
