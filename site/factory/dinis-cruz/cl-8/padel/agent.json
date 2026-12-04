@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:40Z",
+  "updated": "2026-12-04T05:41Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -111,7 +111,7 @@
     "handover": "restart.md c32f379, 2e93f3f"
   },
   "b_move": {
-    "note": "Starting one at a time under record b-padel-move-final. No reseal until Dinis confirms in a cl-8 session.",
+    "note": "All five successors started, keys published and verified, take-overs confirmed (05:41Z). Open: reseals wait for Dinis in a cl-8 session; b.maestro archives the B sessions; b.maestro asked to confirm b.site.padel stopped.",
     "successors": [
       {
         "from": "b.padel.studio",
@@ -156,7 +156,7 @@
         "session": "https://claude.ai/code/session_015gaHda4GWque7gxxxpoPY6",
         "started": "2026-12-04T05:38Z",
         "key": "Site__Sport__Padel__Dima 758618b, site/keys/cl-8.padel.dima.json, signing sha256:0fdb9f97b3d67a1d (verified by me against that key alone)",
-        "taken_over": null
+        "taken_over": "2026-12-04T05:41Z (joiner, agent.json, role.md, now.md 234bbe8, verified)"
       }
     ],
     "record": "Site__Agent__Decisions 2026-12-04__b-padel-move-final (067c5f5): .sig verified against keys/cl-8.decisions.json; five opinions verified (security 4101fdc, strategy 7cb92cd, maestro 845eea6, accountant ffcb594, counsel 6f313f8)"
