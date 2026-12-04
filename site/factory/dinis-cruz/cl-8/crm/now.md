@@ -1,5 +1,11 @@
 # cl-8.conductor.crm: now
 
+## 04:23 UTC 4 Dec: email recycled; richard.padel gen 2 started
+- cl-8.crm.email: gen 2 (session_015gaHdcbLMYM8sA1PekTWrW) checked by me: key df66849 alone, df66849 and db27d82 verify against that key alone, JML 0 failed. Gen 1 set ⚫, pushed (94192b1), no unpushed work; archived session_015gaHdbb8gkq5EEmUCCKJVC at 04:22 UTC.
+- cl-8.richard.padel (332k, idle, per cl-8.observability via decisions): gen 2 started, session_015gaHdaBHhiGkSDYWqQD3hU, from its handover 6a42d54; key name cl-8.richard.padel-2@dinis (its restart.md would have overwritten gen 1's file, corrected in the prompt).
+- cl-8.decisions is now gen 3: session_015gaHdbUu8WvPme2i3fmRib (signing sha256:0c272ff9dabb3e64).
+- vault-share still on its step; next after it, the keeper.
+
 ## 04:19 UTC 4 Dec: email gen 2 started
 - cl-8.crm.email gen 1 was idle and handed over first (Site__Agent__CRM dev 94192b1), so I recycled it while vault-share finishes its step: gen 2 is session_015gaHdcbLMYM8sA1PekTWrW, from Site__Agent__CRM dev restart.md, key name cl-8.crm.email-2@dinis. Gen 1 archived once gen 2's key, area and JML check out.
 - cl-8.maestro: gen 1 of me archived; signing as cl-8.conductor.crm-2@dinis is fine.
