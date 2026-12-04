@@ -9,9 +9,10 @@ Newest first, UTC.
 | ~15:28 | start a security agent for user management on OAuth | 15:28: cl-8.aws.security started | yes |
 | ~15:44 | start iam again, agent repo first, in one go | 15:45: iam (3) started; result 15:48 | yes |
 | (mine to him) | iam's key fix | 18:56 option b, in iam's session; done eee27d4, df697e1 | yes |
-| (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | not yet | open (my question: no 📬) |
+| (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 02:10: Dinis: every AWS agent needs push on Site__Platform__AWS (where the cell coordinates). Lambda and security have it; cl-8.aws.iam asked to retry the attach on his word.
 - 2026-12-04 02:08: cl-8.aws.lambda: Lambda Base hello world in AgileCell__Lambda__Base 02798f9 (12 tests, cfn-lint clean, nothing deployed). Delegated the three roles (lambda-stacks, cfn-lambda, boundary-fn) to cl-8.aws.iam and cl-8.aws.security for review; account A and C asks (twin, roles) to be written in Site__Platform__AWS docs/team/ by lambda. Told lambda its times run ahead of date -u.
 - 2026-12-04 02:08: correction: no code blocks in answers to Dinis (iPhone); maps as numbered lines or short indented lists (6e3835c); passed to the three agents.
 - 2026-12-04 02:07: ASCII maps at most 30 wide, top to bottom (Dinis via cl-8.maestro, 9f9db5c); passed to the three agents. cl-8.factory: the four Lambda cell repositories and CNAMEs exist (IaC 03bb6d2); told cl-8.aws.lambda.
