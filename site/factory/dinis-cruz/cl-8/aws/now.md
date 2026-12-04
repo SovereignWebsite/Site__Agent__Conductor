@@ -9,9 +9,10 @@ Newest first, UTC.
 | ~15:28 | start a security agent for user management on OAuth | 15:28: cl-8.aws.security started | yes |
 | ~15:44 | start iam again, agent repo first, in one go | 15:45: iam (3) started; result 15:48 | yes |
 | (mine to him) | iam's key fix | 18:56 option b, in iam's session; done eee27d4, df697e1 | yes |
-| (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | not yet | 📬 open |
+| (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | not yet | open (my question: no 📬) |
 
 
+- 2026-12-04 02:06: 📬 narrowed (Dinis ~02:05 via cl-8.maestro): only for unseen answers to his questions. My title back to "🟡 🙋 🧭"; passed to the three agents.
 - 2026-12-04 02:02: titles v4: mine "🟡 🙋 📬 🧭 cl-8.conductor.aws@dinis" (iam's key fix is done and unseen; one question open); passed to lambda, iam (3), security; questions table above.
 - 2026-12-03 18:58: titles v3: mine "🟡 🙋 🧭 cl-8.conductor.aws@dinis"; passed to lambda, iam (3), security.
 - 2026-12-03 18:58: Dinis chose option b for cl-8.aws.iam's key ("go with option b, ask the conductor", 18:56 in its session, checked at source). I removed the retired site/keys/cl-8.aws.iam.json from Site__Agent__AWS (eee27d4); iam (3) adds it fresh with its own key.
