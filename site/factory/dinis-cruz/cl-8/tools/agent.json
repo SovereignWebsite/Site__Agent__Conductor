@@ -38,10 +38,10 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "which repositories to attach; where the Video Recorder's proper website lives (a new site, or AgentiCCells__Site__Video-Recorder); the cell repository's name",
-      "who": "Dinis Cruz, in this session",
-      "since": "2026-12-03T18:53Z"
+      "what": "decision request 2026-12-04__tools-cell-start (push access, website home, cell repository name, first three workers)",
+      "who": "cl-8.decisions@dinis (session_015gaHdcsm5cEHeD8hpajT8B); Dinis only if decisions cannot solve it",
+      "since": "2026-12-04T03:00Z"
     }
   ],
-  "updated": "2026-12-04T02:24Z"
+  "updated": "2026-12-04T03:00Z"
 }
