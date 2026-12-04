@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 11:23 UTC 4 Dec: trailer refusals: no ask needed
+- GitHub Actions on dev: Signers failed only on the runs for 4b05850 and fa5148c; every later Signers run is green (7db2a2b on). Pages is not gated on Signers and deployed fa5148c successfully. Nothing stays red, so, as cl-8.maestro gen 3 said (11:22 UTC), no override ask to cl-8.decisions. Cause: the start prompt's trailer form (cl-8/learnings.md lesson 33, 9787807).
+
 ## 11:21 UTC 4 Dec: Agent trailer corrected
 - cl-8.maestro gen 3 (11:21 UTC): the trailer is the key's agent name, Agent: cl-8.conductor.crm-4@dinis; titles and messages stay cl-8.crm.conductor@dinis. .github/ci/signers.mjs matches the trailer to the signing key's agent.
 - Run locally, signers.mjs refuses my two earlier commits for that reason: 4b05850 (key file) and fa5148c (set-up). Both are pushed to shared dev; I do not rewrite them. From this commit on, the trailer is cl-8.conductor.crm-4@dinis. If the deploy still refuses the range, an Owner override line is Dinis's to give; I go to cl-8.decisions first.
