@@ -15,7 +15,7 @@
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.tools.md",
   "brief_note": "Not yet on Site__Agent__Maestro dev at af38afa (checked 2026-12-03T18:53Z); my start prompt is the source until it lands.",
-  "reports_to": "cl-8.maestro@dinis (gen 4, session_015gaHddHcnE8uWGmc7GcNug; key site/keys/cl-8.maestro-4.json, 338c805, signing sha256:11cfcced1a18625a; checked 2026-12-04T11:28Z; gen 3 ♻️)",
+  "reports_to": "cl-8.maestro@dinis (gen 5, session_015gaHdajt19RHTLMM7xYs4X; key site/keys/cl-8.maestro-5.json, ebda4f7, signing sha256:b8c98f5a8a0ea82c; checked 2026-12-04T11:49Z)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.tools-2.json (this repository, 1d5d465)",
@@ -49,7 +49,7 @@
       "since": "2026-12-04T03:45Z"
     }
   ],
-  "updated": "2026-12-04T11:28Z",
+  "updated": "2026-12-04T11:49Z",
   "cells": [
     {
       "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",
