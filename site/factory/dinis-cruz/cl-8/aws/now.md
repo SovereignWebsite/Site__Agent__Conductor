@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 02:16: restart practice run (signed record 2026-12-04__aws-iam-restart.json, verified): cl-8.aws.iam session 4 started (session_015gaHdchzCrmpn4meJMJwgk); session 3 doing its leaver steps. Log: restart-practice-2026-12-04.md. Read-by-clone record passed to cl-8.aws.lambda.
 - 2026-12-04 02:13: paused: cl-8.aws.security (238dfbe) and cl-8.aws.iam (6e81998: blocker R1 on lambda's policy JSON 33f5673; six open questions for Dinis). Active: cl-8.aws.lambda and me.
 - 2026-12-04 02:12: cl-8.decisions signed the record: a cl-8 conductor manages its cell's repositories and instructs its agents to attach them (Site__Agent__Decisions 2026-12-04__conductor-manages-cell-repos.json). The add_repo allow rule stays with Dinis (decisions questions.json aws-add-repo-rule); its advice: attach repositories at creation instead. cl-8.aws.iam is paused, so its attach under the record waits. Times in my last four lines corrected from date -u (they ran 2 to 5 minutes ahead).
 - 2026-12-04 02:12: Dinis: pause most of the AWS work to clarify the strategy; keep one, in sync with his Lambda design on the other accounts. cl-8.aws.iam and cl-8.aws.security told to save state and pause (⚪ ⏸️). cl-8.aws.lambda kept active, no new builds; asked Dinis to confirm it is the one.
