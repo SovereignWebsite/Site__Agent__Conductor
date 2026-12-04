@@ -42,13 +42,46 @@
     "session": "https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA",
     "relation": "I am its source of truth on padel facts, tactics, coaches and who reshares what"
   },
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-8.crm.padel@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
+      "role": "padel expert: padel conversations and threads with Dinis",
+      "area": "Site__Agent__CRM site/factory/dinis-cruz/account-cl-8/cl-8.crm.padel/ (stays there for now)",
+      "key": "Site__Agent__CRM site/keys/cl-8.crm.padel.json (fd53c81)",
+      "context": "about 182k at 04:46Z (cl-8.crm.conductor)",
+      "state": "idle",
+      "open": [
+        "CRM build access (Site__Tool__CRM push, CRM vault) not carried forward to a next generation unless the panel agrees",
+        "rename is Dinis's call"
+      ]
+    },
+    {
+      "agent": "cl-8.richard.padel@dinis",
+      "gen": 2,
+      "session": "https://claude.ai/code/session_015gaHdaBHhiGkSDYWqQD3hU",
+      "signs_as": "cl-8.richard.padel-2@dinis",
+      "role": "works on Site__Sport__Padel__Richard with its account B keeper richard.b",
+      "area": "Site__Sport__Padel__Richard docs/agents/cl-8.richard.padel/",
+      "key": "Site__Sport__Padel__Richard site/keys/cl-8.richard.padel-2.json (60ed853)",
+      "previous": "gen 1 session_015gaHdaNsTJTu8i8SdLaA4H, archived 04:28Z",
+      "context": "about 148k at 04:46Z (cl-8.crm.conductor)",
+      "state": "idle",
+      "open": [
+        "research branch work/cl-8.richard.padel.research (da2b094) for richard.b",
+        "title 📬: gen 1's three answers to Dinis unseen",
+        "not named in the site's ABP; site has no factory index",
+        "who writes what on the site, agreed with richard.b, in padel-map.md within a day, before either publishes"
+      ]
+    }
+  ],
   "state": "active",
   "waiting_on": [
     {
-      "what": "handover of cl-8.crm.padel and cl-8.richard.padel (record 2026-12-04__padel-agents-parent-final, Site__Agent__Decisions ca9638e)",
-      "who": "cl-8.crm.conductor@dinis (gen 3, session_015gaHdemNfmXNfF7UugFWYF)",
-      "since": "2026-12-04T04:46Z"
+      "what": "who writes what on Site__Sport__Padel__Richard (record condition, within a day)",
+      "who": "richard.b via b.maestro, and cl-8.richard.padel",
+      "since": "2026-12-04T04:49Z"
     },
     {
       "what": "first scripts to fact-check",
@@ -56,13 +89,20 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T04:46Z",
+  "updated": "2026-12-04T04:49Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
       "commit": "ca9638e",
       "checked": "2026-12-04T04:46Z: .sig and five opinions verified",
-      "switch": "pending"
+      "switch": "this receipt commit (see now.md)"
     }
-  ]
+  ],
+  "parent_since": {
+    "record": "Site__Agent__Decisions ca9638e, 2026-12-04__padel-agents-parent-final",
+    "handover": "Site__Agent__Conductor 964cd79 (cl-8.crm.conductor gen 3, signature verified)",
+    "switch": "this receipt commit",
+    "at": "2026-12-04T04:49Z",
+    "fallback_starter": "cl-8.account.conductor, until I have shown I can start a successor session"
+  }
 }

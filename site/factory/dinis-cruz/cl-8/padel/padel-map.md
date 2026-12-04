@@ -21,10 +21,10 @@ Source: Site__Agent__Maestro site/factory/dinis-cruz/account-b/cells/padel.json 
 |---|---|---|---|
 | cl-8.padel.conductor (me, gen 1) | session_015gaHdaMqSy6JLNaA8gS4iW | cl-8.maestro | this area |
 | cl-8.padel-movie.conductor (gen 1) | not yet known | cl-8.maestro | padel videos (format, scripts, drafts) |
-| cl-8.crm.padel | session_015gaHddwycBDMoA4tbDqXAW | cl-8.crm.conductor | Site__Agent__CRM area; now "padel expert", waiting for Dinis's first padel thread since 01:56Z (Dinis in its session: the CRM padel brief was a mistake) |
-| cl-8.richard.padel (gen 2) | session_015gaHdaBHhiGkSDYWqQD3hU | cl-8.crm.conductor | works on Site__Sport__Padel__Richard with its keeper richard.b; gen 1 (session_015gaHdaNsTJTu8i8SdLaA4H, was cl-8.padel.site) archived 04:28Z |
+| cl-8.crm.padel (gen 1) | session_015gaHddwycBDMoA4tbDqXAW | cl-8.padel.conductor (from 04:49Z, record padel-agents-parent-final) | Site__Agent__CRM area; now "padel expert", waiting for Dinis's first padel thread since 01:56Z (Dinis in its session: the CRM padel brief was a mistake) |
+| cl-8.richard.padel (gen 2) | session_015gaHdaBHhiGkSDYWqQD3hU | cl-8.padel.conductor (from 04:49Z, record padel-agents-parent-final) | works on Site__Sport__Padel__Richard with its keeper richard.b; gen 1 (session_015gaHdaNsTJTu8i8SdLaA4H, was cl-8.padel.site) archived 04:28Z |
 
-Two agents touch Richard's site (richard.b on account B, cl-8.richard.padel on cl-8). Who writes what there is for richard.b and cl-8.crm.conductor to keep clear; I will ask, not decide.
+Two agents touch Richard's site (richard.b on account B, cl-8.richard.padel on cl-8). Who writes what there: to be agreed with richard.b (the site's keeper, who keeps the last word) and written here within a day of the switch, before either publishes (record condition).
 
 ## What is published (padel facts the movie cell may lean on)
 - Hub, padel.sport.sovereignweb.site: 49 pages. site/data/facts.json: every fact with source page and date (11 sources, 7 groups; LTA first; FIP pages refused automated readers on 1 Dec, so its rules PDF is linked, not quoted). shots.json: 4 shots (general guidance from the template, not any coach's words). videos.json: 19 links to public YouTube padel videos (links only). media.json: 4 AI-made pictures, no real person.
