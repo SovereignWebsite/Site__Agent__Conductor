@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:09Z
+- Examples 29f8b85: F-0004 round 1 fixed (real partner out of the folder; fictional partner now Brisa Lenta Studio; withheld.txt hashed). My check: the critic's own review still named the partner; critic asked to redact in its re-check.
+
 ## 2026-12-04 20:06Z: F-0004 review
 - Critic (Site__Factory c1b1e38): ready with small fixes after one privacy must-fix: request.json quotes Dinis naming the real partner, and outputs/search-for-originals.md names its repositories (both public, not on the page). Also: "Marigold Studio" is one letter from a real London studio; team/examples/withheld.txt lists withheld repositories by name; Proposition 1 is in Dinis's first person.
 - Asked examples: redact both in the current tree, rename the fictional partner after a search, withheld.txt to a count, the small fixes, Proposition 1 flagged for his approval; then critic again.
