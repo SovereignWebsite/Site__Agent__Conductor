@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | not yet | open (my question: no 📬) |
 
 
+- 2026-12-04 02:08: cl-8.aws.lambda: Lambda Base hello world in AgileCell__Lambda__Base 02798f9 (12 tests, cfn-lint clean, nothing deployed). Delegated the three roles (lambda-stacks, cfn-lambda, boundary-fn) to cl-8.aws.iam and cl-8.aws.security for review; account A and C asks (twin, roles) to be written in Site__Platform__AWS docs/team/ by lambda. Told lambda its times run ahead of date -u.
 - 2026-12-04 02:08: correction: no code blocks in answers to Dinis (iPhone); maps as numbered lines or short indented lists (6e3835c); passed to the three agents.
 - 2026-12-04 02:07: ASCII maps at most 30 wide, top to bottom (Dinis via cl-8.maestro, 9f9db5c); passed to the three agents. cl-8.factory: the four Lambda cell repositories and CNAMEs exist (IaC 03bb6d2); told cl-8.aws.lambda.
 - 2026-12-04 02:06: 📬 narrowed (Dinis ~02:05 via cl-8.maestro): only for unseen answers to his questions. My title back to "🟡 🙋 🧭"; passed to the three agents.
