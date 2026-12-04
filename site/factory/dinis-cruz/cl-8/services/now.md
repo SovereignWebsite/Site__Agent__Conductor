@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:26Z: F-0003 ready for Dinis
+- Critic re-check READY FOR DINIS (e0dfae8). Strategy gen 4 (session_015gaHdeYnsAiFaExCXD1mR4): fits, with conditions; filed as review/strategy.md (d4d4969). LinkedIn DRAFT (b57529d). cost.json: research US$5.71 + critic US$3.24; about 22 minutes. Sent to cl-8.account.conductor for the accountant and to cl-8.maestro gen 6.
+- Decisions for Dinis: sign-off of cde7ba4; post closing line; 'the Sovereign Web Factory' naming; repository public; SovereignWeb-AI link.
+- cl-8.services.research is at 248k context: hold it idle; recycle or archive after sign-off.
+
 ## 2026-12-04 13:18Z: F-0003 critic verdict
 - cl-8.services.critic (Site__Factory 4574351): ready with small fixes; 53 claims checked, 48 confirmed verbatim, 4 overstated, none unsupported. Decisions: no links to things readers cannot open; sign-off wording 'before it is shared'; vaults record the model (CLAUDE.md rule). Fixes sent to cl-8.services.research; critic re-checks after.
 
