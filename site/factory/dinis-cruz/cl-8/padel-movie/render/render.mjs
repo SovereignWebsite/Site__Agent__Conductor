@@ -17,7 +17,8 @@ const fps = Number(opt('--fps') || 30), stills = opt('--stills');
 const here = dirname(fileURLToPath(import.meta.url)), work = mkdtempSync(join(tmpdir(), 'reel-'));
 mkdirSync(join(work, 'studio'));
 for (const f of ['padel.js', 'figures.js']) copyFileSync(join(studio, f), join(work, 'studio', f));
-for (const f of ['reel.html', 'reel.js', 'script.js']) copyFileSync(join(here, f), join(work, f));
+copyFileSync(join(here, 'reel.template'), join(work, 'reel.html')); // a template, not a site page
+for (const f of ['reel.js', 'script.js']) copyFileSync(join(here, f), join(work, f));
 copyFileSync(font, join(work, 'Anton-Regular.ttf'));
 mkdirSync(out, { recursive: true });
 
