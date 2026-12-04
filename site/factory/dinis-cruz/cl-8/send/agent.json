@@ -40,7 +40,7 @@
   "cell": [],
   "takes_over": "the Send cell items from cl-8.tools.conductor (session_015gaHdcQvo9TB5PPeDBnKDE; its commit 22668b3 records the move); cl-8.tools.send was never started",
   "shares_with": "cl-8.aws.conductor (gen 4, session_015gaHdcJPtHHKNwrCtitCpD; gen 3 was session_015gaHdeQDC5PR1nZiS9cSMY): Lambdas, deploy, DNS, CI",
-  "state": "active (gen 1): set up; plan pushed",
+  "state": "handing over (gen 1, context 310k): restart.md hand-over written; cl-8.maestro gen 6 to start gen 2",
   "waiting_on": [
     {
       "what": "send-dns: where sgit.ai's DNS is held and who adds send.sgit.ai (the name itself is settled: send.sgit.ai)",
@@ -60,5 +60,5 @@
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis; records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T13:33Z"
+  "updated": "2026-12-04T13:35Z"
 }
