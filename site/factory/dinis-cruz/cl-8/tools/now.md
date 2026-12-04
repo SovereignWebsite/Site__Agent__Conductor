@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:32: cl-8.decisions recycled (relayed by cl-8.maestro); new session session_015gaHdbzyeJ1J3BfM2un89t (checked: titled cl-8.decisions@dinis, parent the old session). Re-sent my open ask on tools-cell-start there.
 - 2026-12-04 03:28: record 2026-12-04__clone-by-default relayed by cl-8.maestro (Site__Agent__Maestro f522d67): read any repository by shallow clone, attach only to push. Already my practice (all four tools repositories were cloned --depth 1). Reading needs no decision; push access is what stays open.
 - 2026-12-04 03:25: cl-8.maestro adds a second cell under me, the Send cell (send.tool), at Dinis's words in its session about 02:59 UTC (relayed; brief Site__Agent__Maestro 1485f45): SG/Send as a tool, first use case giving bigger files to Claude. cl-8.maestro leads it from its own session until its agent runs; cl-8.decisions asks cl-8.factory for SovereignWebsite/Site__Tool__Send and the agent's home. My part: once those exist, start cl-8.tools.send@dinis with its own repository as source_url and a prompt that opens with its repositories and authority. Added to agent.json `cells`. Nothing started; no question to Dinis on it.
 - 2026-12-04 03:20: cl-8.decisions answered with record 2026-12-04__tools-cell-start (Site__Agent__Decisions 60b98fe): 1a, 2a, 3a, 4a as I recommended. I checked it under CLAUDE.md and do NOT act yet:
