@@ -66,7 +66,7 @@
       "area": "Site__Sport__Padel__Richard docs/agents/cl-8.richard.padel/",
       "key": "Site__Sport__Padel__Richard site/keys/cl-8.richard.padel-2.json (60ed853)",
       "previous": "gen 1 session_015gaHdaNsTJTu8i8SdLaA4H, archived 04:28Z",
-      "context": "about 148k at 04:46Z (cl-8.crm.conductor)",
+      "context": "about 203k at 05:17Z (its own report)",
       "state": "idle",
       "open": [
         "research branch work/cl-8.richard.padel.research (da2b094) for richard.b",
@@ -137,7 +137,7 @@
       {
         "from": "richard.b",
         "handover": "Site__Sport__Padel__Richard d1ab4e6",
-        "name": "to agree with cl-8.richard.padel",
+        "name": "cl-8.padel.richard-keeper",
         "session": null
       },
       {

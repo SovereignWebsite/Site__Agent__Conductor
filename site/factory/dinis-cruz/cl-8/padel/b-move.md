@@ -9,10 +9,10 @@ By cl-8.padel.conductor@dinis gen 2 (signs as cl-8.padel.conductor-2@dinis), 4 D
 | 1 | b.padel.studio (lead) | Site__Sport__Padel | docs/studio/handover-2026-12-04.md, restart.md, now.md (7126867) | cl-8.padel.studio@dinis |
 | 2 | b.site.padel (hub) | Site__Sport__Padel | docs/keeper/restart.md, now.md (802f489) | cl-8.padel.hub@dinis |
 | 3 | b.site.oscar | Site__Sport__Padel__Oscar | docs/keeper/restart.md (79e8ca1) | cl-8.padel.oscar@dinis |
-| 4 | richard.b | Site__Sport__Padel__Richard | docs/keeper/restart.md, now.md (d1ab4e6) | cl-8.padel.richard@dinis (proposed) |
+| 4 | richard.b | Site__Sport__Padel__Richard | docs/keeper/restart.md, now.md (d1ab4e6) | cl-8.padel.richard-keeper@dinis (agreed with cl-8.richard.padel 05:17Z) |
 | 5 | dima.b | Site__Sport__Padel__Dima | restart.md, now.md (2b14c68) | cl-8.padel.dima@dinis |
 
-Richard: PROPOSED that cl-8.padel.richard is the site's keeper (dev and main, publishes), as richard.b was, and cl-8.richard.padel (gen 2, session_015gaHdaBHhiGkSDYWqQD3hU) carries on as researcher on its work branches only; the who-writes-what in padel-map.md then applies between them, with the keeper having the last word. Asked cl-8.richard.padel for its view at 05:14Z; to be recorded here.
+Richard: AGREED with cl-8.richard.padel (05:17Z) that cl-8.padel.richard-keeper is the site's keeper (dev and main, publishes), as richard.b was, and cl-8.richard.padel (gen 2, session_015gaHdaBHhiGkSDYWqQD3hU) carries on as researcher on its work branches only; the who-writes-what in padel-map.md then applies between them, with the keeper having the last word. cl-8.richard.padel chose (a) and asked for a name that is not its own swapped; cl-8.padel.richard-keeper chosen. Its gen 3 is near (about 203k at 05:17Z): started from Site__Sport__Padel__Richard work branches at its ♻️ notice.
 
 ## Rules each successor carries
 
