@@ -42,17 +42,11 @@
       "repos": "Site__Agent__Mail (source, push dev, own area); others by shallow clone",
       "authority": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json (0ac6bcf)",
       "lifetime": "until both answers are handed to cl-8.crm.email, or 2026-12-08T13:00Z",
-      "state": "answers handed over 2026-12-04 ~03:21Z (Site__Agent__Mail b7a2da1); leaver JML asked of it; archive by me next"
+      "state": "archived 2026-12-04T03:17Z by me: answers Site__Agent__Mail b7a2da1; leaver JML 2d19deb and fix 339b98f (verify.mjs 0 failed); key retired"
     }
   ],
   "state": "active",
-  "waiting_on": [
-    {
-      "what": "cl-8.mail.gmail's signed jml-leaver.json, then I archive it",
-      "who": "cl-8.mail.gmail@dinis",
-      "since": "2026-12-04T03:14Z"
-    }
-  ],
-  "updated": "2026-12-04T03:14Z",
+  "waiting_on": [],
+  "updated": "2026-12-04T03:17Z",
   "push_conditions": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2: Site__Tool__Google__Gmail cl-8 area and docs only; sign-in, scopes, tokens, sending, signoff, CSP to the panel with a security review; AgileCell__Tool__Gmail dev, own area and cell working paths, no .github or settings; no contact data or message content; no paid-service credentials in workflows"
 }

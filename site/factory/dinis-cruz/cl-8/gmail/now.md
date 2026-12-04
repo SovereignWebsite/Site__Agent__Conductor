@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:17: cl-8.mail.gmail leaver complete. Fix commit Site__Agent__Mail 339b98f verifies against its key; verify.mjs on jml-leaver.json: 25 checks, 17 done, 6 re-verified, 0 failed. Renamed "⚫ [archived] cl-8.mail.gmail@dinis, wound down" and archived (session_015gaHdcRUHrKxkorkTftf2W), as record gmail-worker-final allows with no further word. No workers live; nothing open. Title "🟢 💤 🧭".
 - 2026-12-04 03:16: cl-8.mail.gmail leaver commit Site__Agent__Mail 2d19deb: verifies against its key; key status "retired". verify.mjs (run by me; it would not run scripts under its limits): 25 checks, 17 done, 5 re-verified, 2 failed: mandate (public proof with no link) and area (evidence path points at index.json). Asked it for one fix commit before I archive. cl-8.decisions recycled: only session_015gaHdbzyeJ1J3BfM2un89t now (cl-8.maestro); role.md updated, worker told.
 - 2026-12-04 03:14: cl-8.mail.gmail handed both answers to cl-8.crm.email (~03:21 UTC by its clock): note Site__Agent__Mail b7a2da1 site/factory/dinis-cruz/cl-8/gmail/notes/2026-12-04__answers-for-cl-8-crm-email.md. Its summary: pin Site__Tool__Google__Gmail e31d4c2 (v0.1.2); nothing paid on the CRM side; demo only today; the hand-off URL shape is a proposal needing a panel block. Checked: its three commits (9ed99c3, 51db7bd, b7a2da1) verify against its own key; no addresses in the note; it reports nothing run, no connector, credential or Google project, no refusals. Asked it for its signed jml-leaver.json (key retired) before I archive it.
 - 2026-12-04 03:10: started cl-8.mail.gmail@dinis, session_015gaHdcRUHrKxkorkTftf2W, Site__Agent__Mail dev as source, brief briefs/cl-8.mail.gmail.md (2eedaa8), under signed record 2026-12-04__gmail-worker-final (Site__Agent__Decisions 0ac6bcf). Checked first: record .sig verifies against the swapped cl-8.decisions key (swap b162b43 signed by the old key); five block-05 opinions (security a2b29ee, strategy 38c8c81, maestro f522d67, accountant 50e933f, counsel 98b80b5) are signed commits verifying against each member's key, each "agree with conditions". Ends on hand-over or Tue 8 Dec 13:00 UTC; then leaver JML and archive by me. Action 2 push conditions from this record now apply to me.
@@ -27,13 +28,7 @@ Newest first, UTC.
 - 2026-12-03 18:38: started by cl-8.maestro at Dinis's word ("I also would like to work here with the GMail cell"). Read CLAUDE.md, START.md and my brief.
 
 ## Open
-- cl-8.crm.email will need a Gmail tool API to call for CRM sending: Gmail-side work waits on Dinis's word here.
-- Dinis's first ask for the cell; his word on attaching its repositories.
-- No workers started. Connectors, Google sign-in, tokens and sending mail stay with Dinis.
+- Nothing. The CRM side (cl-8.crm.email) has its answers; its hand-off URL shape is a proposal that needs a panel block, raised by cl-8.crm.email or its conductor.
 
 ## Dinis's questions to me (asked, answered, seen)
 - None asked in this session yet.
-
-## My open asks (with cl-8.decisions since 02:59 UTC 4 Dec; to Dinis only if it cannot settle them)
-- What does he want from the Gmail cell first; may I start one Gmail worker to answer cl-8.crm.email's API questions (no sending, no Google sign-in)?
-- Attach the two push repositories: done 03:08 UTC 4 Dec under the signed record.
