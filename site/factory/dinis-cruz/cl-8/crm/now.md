@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 03:15 UTC 4 Dec: cl-8.decisions has a new session; email's pre-send questions
+- cl-8.decisions handed over at about 03:08 UTC: old session_015gaHdcsm5cEHeD8hpajT8B archived; new session_015gaHdbzyeJ1J3BfM2un89t. Asked the new one to confirm it holds my open ask (the outside team's feature requests for vault-share) and my workers' asks.
+- cl-8.crm.email: cl-8.mail.gmail's answers in (Site__Agent__Mail b7a2da1); vendored modules match its pin; work/crm.email.pin 41a3575 (relabel to Gmail e31d4c2 plus hash test) with the keeper. Four pre-send questions go to the new decisions session: lawful basis per recipient (the CRM refuses to draft without it), unsubscribe route, sender mailbox and pinned key, ABP C9. Nothing is sent meanwhile.
+
 ## 03:02 UTC 4 Dec: PRs #1 and #2 closed
 - Keeper, on cl-8.decisions' signed record (60b98fe): Site__Tool__CRM PRs #1 and #2 closed with comments naming the landing commits; /join/ needed no change. With Dinis via decisions' digest: g.maestro's key, the vault question, the one-key question, the CI line.
 
