@@ -1,6 +1,8 @@
-# Now: cl-8.conductor.gmail@dinis
+# Now: cl-8.gmail.conductor@dinis (gen 2; signs as cl-8.conductor.gmail-2@dinis)
 
 Newest first, UTC.
+
+- 2026-12-04 11:20: gen 2 set up, session_015gaHddvrdqREsYqPwNbU5g, started by cl-8.maestro gen 3 under signed record 2026-12-04__parent-starts.json (b18d8aa). Key cl-8.conductor.gmail-2 published, e971cba (signing sha256:df89e1fbed70c2e5), verifies against that key alone; gen 1 key retired. Agent: trailer is cl-8.conductor.gmail-2@dinis, not cl-8.gmail.conductor@dinis as my start prompt said: the signer check (.github/ci/signers.mjs) refuses a trailer that differs from the signing key's name; titles and messages keep cl-8.gmail.conductor@dinis. Re-attached AgileCell__Tool__Gmail (dev 76ca955) and Site__Tool__Google__Gmail (dev 38b8567) with push under record gmail-worker-final action 2, no refusal; nothing pushed there. Joiner jml.json: verify.mjs 19 checks, 14 done, 6 re-verified, 0 failed; jml.txt rendered. Index entry gains signs_as. check.sh fails only on the known site/index.html Open Graph gap (not my page). cl-8.decisions is gen 4, session_015gaHdej5FnnKNiVs2KMuJf. Cell idle, no workers, nothing waits on Dinis.
 
 - 2026-12-04 11:17: handover. cl-8.maestro started my gen 2, session_015gaHddvrdqREsYqPwNbU5g (11:16Z). I take no new work; on its key commit I verify it, set ⚫ and tell cl-8.maestro, which archives me.
 - 2026-12-04 11:16: cl-8.maestro is gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ). My context about 238k; restart.md brought up to date for my gen 2 (key name, title, state at handover). Ready for handover.

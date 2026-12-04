@@ -5,32 +5,32 @@
   "owner": "dinis-cruz",
   "project": "Gmail cell",
   "role": "Conductor of the Gmail cell on account cl-8: takes Dinis Cruz's Gmail asks, splits them into work for the cell's workers, sets the order, and brings back status, decisions and links. Starts the cell's sessions only on Dinis's word in this session; does not do their work.",
-  "session": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+  "session": "https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g",
   "started": "2026-12-03T18:38Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis",
-    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-    "basis": "Dinis, about 18:38 UTC 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"I also would like to work here with the GMail cell\""
+    "agent": "cl-8.maestro@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_015gaHdc5WjbPFDfv3Y5PQNZ",
+    "basis": "Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa): \"The maestro is the only one that can start another maestro or another conductor\" (Dinis ~04:07 UTC 4 Dec)"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.gmail.md",
   "reports_to": "cl-8.maestro@dinis (gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.conductor.gmail.json (this repository, 842d7fd)",
-    "fingerprint": "sha256:a6c940d9b470507b",
-    "signing_fingerprint": "sha256:496f44ef3e6ad89a",
+    "where": "site/keys/cl-8.conductor.gmail-2.json (this repository, e971cba)",
+    "signing_fingerprint": "sha256:df89e1fbed70c2e5",
+    "agent_trailer": "cl-8.conductor.gmail-2@dinis (the signer check requires the key's name)",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
     "cell": [
-      "SovereignWebsite/AgileCell__Tool__Gmail (push, attached 2026-12-04 03:08Z, dev 76ca955): the cell repository",
-      "SovereignWebsite/Site__Tool__Google__Gmail (push, attached 2026-12-04 03:08Z, dev 38b8567): the Gmail tool site",
+      "SovereignWebsite/AgileCell__Tool__Gmail (push, re-attached by gen 2 2026-12-04 ~11:18Z, dev 76ca955): the cell repository",
+      "SovereignWebsite/Site__Tool__Google__Gmail (push, re-attached by gen 2 2026-12-04 ~11:18Z, dev 38b8567): the Gmail tool site",
       "SovereignWebsite/Site__Agent__Mail (read by clone, no attach): the mail agents' site",
       "AgentiCCells/AgentiCCells__Cell__Email (read by clone, no attach): the Email Cell's sign-in and send code"
     ],
     "refusals": "none so far",
-    "basis": "Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-and-cell-repos.json (374bdda) action 2"
+    "basis": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2 (earlier: 2026-12-04__gmail-worker-and-cell-repos.json, 374bdda)"
   },
   "alongside": "cl-8.conductor.crm@dinis, where Gmail meets the CRM (context: site/factory/dinis-cruz/cl-1/conductor.crm/decisions/google-in-the-crm.md)",
   "cell": [
@@ -47,7 +47,15 @@
   ],
   "state": "active",
   "waiting_on": [],
-  "updated": "2026-12-04T11:16Z",
+  "updated": "2026-12-04T11:20Z",
   "push_conditions": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2: Site__Tool__Google__Gmail cl-8 area and docs only; sign-in, scopes, tokens, sending, signoff, CSP to the panel with a security review; AgileCell__Tool__Gmail dev, own area and cell working paths, no .github or settings; no contact data or message content; no paid-service credentials in workflows",
-  "also_known_as": "cl-8.gmail.conductor@dinis (area first, from 2026-12-04T04:18Z)"
+  "also_known_as": "cl-8.gmail.conductor@dinis (area first, from 2026-12-04T04:18Z)",
+  "generation": 2,
+  "predecessor": {
+    "generation": 1,
+    "session": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+    "key": "site/keys/cl-8.conductor.gmail.json (retired)",
+    "handover": "c1a0ab0"
+  },
+  "decisions": "cl-8.decisions@dinis gen 4, session_015gaHdej5FnnKNiVs2KMuJf"
 }

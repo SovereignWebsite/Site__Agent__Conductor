@@ -74,6 +74,7 @@
         },
         {
           "agent": "cl-8.conductor.gmail@dinis",
+          "signs_as": "cl-8.conductor.gmail-2@dinis",
           "account": "cl-8",
           "project": "Gmail cell",
           "path": "/factory/dinis-cruz/cl-8/gmail/agent.json"

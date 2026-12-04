@@ -3,11 +3,11 @@
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
-  "agent": "cl-8.conductor.gmail@dinis",
+  "agent": "cl-8.conductor.gmail-2@dinis",
   "account": "cl-8",
   "cell": "Gmail",
-  "session": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
-  "at": "2026-12-03T18:40Z",
+  "session": "https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g",
+  "at": "2026-12-04T11:20Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "842d7fd",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 842d7fd",
-        "out": "cl-8.conductor.gmail@dinis"
+        "commit": "e971cba",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' e971cba",
+        "out": "cl-8.conductor.gmail-2@dinis"
       },
-      "note": "Session title: 🟡 🧭 cl-8.conductor.gmail@dinis."
+      "note": "Goes by cl-8.gmail.conductor@dinis (gen 2) in titles and messages; the Agent: trailer carries the key's name, as the signer check requires. Title: 🟢 ▶️ 🧭 cl-8.gmail.conductor@dinis (gen 2)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w",
+        "url": "https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g",
         "path": "site/factory/dinis-cruz/cl-8/gmail/agent.json"
       },
-      "note": "First session of this agent; no predecessor."
+      "note": "Takeover. Predecessor: gen 1, https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w (key cl-8.conductor.gmail, now retired); hand-over c1a0ab0."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.conductor.gmail.json",
-        "commit": "842d7fd",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.gmail.json"
+        "path": "site/keys/cl-8.conductor.gmail-2.json",
+        "commit": "e971cba",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.gmail-2.json"
       },
-      "note": "fingerprint sha256:a6c940d9b470507b, signing sha256:496f44ef3e6ad89a. A session key."
+      "note": "signing sha256:df89e1fbed70c2e5. A session key."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "842d7fd",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 842d7fd",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:sD4PnqlJXBEbSQkBWNhWLt5KV1IGo7MZ4A1+oOkxxb8"
+        "commit": "e971cba",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit e971cba",
+        "out": "Good \"git\" signature for cl-8.conductor.gmail-2@dinis with ECDSA key SHA256:nj3DFXOb1Mf0bft0IfR3ZfIEOvM9TpjWEX5OMGics+g"
       },
       "note": ""
     },
@@ -90,9 +90,9 @@
       "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "I also would like to work here with the GMail cell",
-        "source": "Dinis, about 18:38 UTC 3 Dec 2026, in cl-8.maestro's session (session_015gaHdcBLUVvLxR1NVuC3P6); relayed in my brief",
-        "tool": "start brief"
+        "quote": "The maestro is the only one that can start another maestro or another conductor",
+        "source": "Dinis, ~04:07 UTC 4 Dec 2026, in cl-8.maestro's session; signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa); started by cl-8.maestro gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ)",
+        "tool": "start prompt"
       },
       "note": "A relay: I did not see it at source."
     },
@@ -105,7 +105,7 @@
       "evidence": {
         "path": "site/factory/dinis-cruz/cl-8/gmail/agent.json"
       },
-      "note": "reports_to cl-8.maestro@dinis; conductor of the Gmail cell on cl-8."
+      "note": "reports_to cl-8.maestro@dinis (gen 3); conductor of the Gmail cell on cl-8."
     },
     {
       "group": "mandate",
@@ -130,12 +130,24 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@842d7fd",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@e971cba",
+            "version": 1
+          },
+          {
+            "path": "site/policy/abp.json",
+            "sha256": "2931141283cf17bf",
+            "repo": "SovereignWebsite/AgileCell__Tool__Gmail@76ca955",
+            "version": 1
+          },
+          {
+            "path": "site/policy/abp.json",
+            "sha256": "5214246c94efba8a",
+            "repo": "SovereignWebsite/Site__Tool__Google__Gmail@38b8567",
             "version": 1
           }
         ]
       },
-      "note": "Cell repositories not attached yet; their ABPs to be read on attach."
+      "note": ""
     },
     {
       "group": "policy",
@@ -146,7 +158,7 @@
       "evidence": {
         "path": "site/policy/abp.json"
       },
-      "note": "No ABP names me. Site__Agent__Conductor: I commit only my area, key and index entry (CLAUDE.md area rule)."
+      "note": "No ABP names me. Site__Agent__Conductor: my area, key and index entry only. Cell repositories: only under record 2026-12-04__gmail-worker-final action 2 conditions; I have pushed nothing there."
     },
     {
       "group": "policy",
@@ -159,11 +171,21 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@842d7fd"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@e971cba"
+          },
+          {
+            "path": "CLAUDE.md",
+            "sha256": "6814dedfa7e4e529",
+            "repo": "SovereignWebsite/AgileCell__Tool__Gmail@76ca955"
+          },
+          {
+            "path": "CLAUDE.md",
+            "sha256": "d3b055dcb4aa6902",
+            "repo": "SovereignWebsite/Site__Tool__Google__Gmail@38b8567"
           }
         ]
       },
-      "note": "Cell repositories' CLAUDE.md to be read on attach."
+      "note": ""
     },
     {
       "group": "policy",
@@ -175,19 +197,19 @@
         "cmd": "test -e HOLD.md",
         "out": "absent"
       },
-      "note": ""
+      "note": "Absent in all three repositories."
     },
     {
       "group": "repositories",
       "id": "repos",
       "label": "Repositories and access",
-      "status": "partial",
+      "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "842d7fd",
-        "tool": "source repository at creation"
+        "commit": "e971cba",
+        "tool": "source repository at creation; add_repo push x2"
       },
-      "note": "Site__Agent__Conductor push (pushed 842d7fd). AgileCell__Tool__Gmail, Site__Tool__Google__Gmail (push), Site__Agent__Mail, AgentiCCells__Cell__Email (read): not attached, waiting on Dinis's word. No refusals."
+      "note": "Site__Agent__Conductor push (pushed e971cba). AgileCell__Tool__Gmail (dev 76ca955) and Site__Tool__Google__Gmail (dev 38b8567) re-attached with push 2026-12-04 ~11:18Z under Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2; no refusal. Site__Agent__Mail, AgentiCCells__Cell__Email: read by clone, no attach."
     },
     {
       "group": "access",
@@ -197,7 +219,7 @@
       "proof": "session",
       "evidence": {
         "tool": "session tool list",
-        "result": "Claude Docs connector attached"
+        "result": "Claude Docs and Drive connectors attached"
       },
       "note": "None granted to me and none used. Connectors and Google sign-in stay with Dinis."
     },
@@ -241,11 +263,11 @@
       "status": "partial",
       "proof": "session",
       "evidence": {
-        "quote": "Then start the cell's workers, each with its own agent repository as source_url, on Dinis's word in this session.",
-        "source": "my start prompt from cl-8.maestro",
+        "quote": "The maestro is the only one that can start another maestro or another conductor",
+        "source": "signed record 2026-12-04__parent-starts.json",
         "tool": "create_session (not used)"
       },
-      "note": "No session started; waiting on Dinis's first ask."
+      "note": "I start, check and archive only my own workers, on Dinis's word or a signed record. None live; cell idle."
     }
   ]
 }
