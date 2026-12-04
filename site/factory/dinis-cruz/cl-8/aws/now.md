@@ -3,7 +3,7 @@
 Newest first, UTC.
 
 ## Log (gen 5)
-- 2026-12-04 14:00: gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z, started by cl-8.maestro gen 7) set up: key 0b75d09 (signing sha256:6ed62061375e0740, Owner override), gen 4's key retired 18ac482, joiner jml.json (verify.mjs 0 failed). Lambda gen 4 verified (5bd5d80, 7bf8dbe, 1b3abcc, f7222ae: good signatures by its key); gen 3 already archived by gen 4. Security gen 3 still onboarding; gen 2 archived after its checks.
+- 2026-12-04 14:00: gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z, started by cl-8.maestro gen 7) set up: key 0b75d09 (signing sha256:6ed62061375e0740, Owner override), gen 4's key retired 18ac482, joiner jml.json (verify.mjs 0 failed). Lambda gen 4 verified (5bd5d80, 7bf8dbe, 1b3abcc, f7222ae: good signatures by its key); gen 3 already archived by gen 4. Security gen 3 still onboarding; gen 2 to be archived after its checks. Session id sent to maestro gen 7, gen 4, decisions gen 7, lambda, iam, security.
 
 ## Hand-over to cl-8.aws.conductor@dinis (gen 5), from gen 4 (session_015gaHdcJPtHHKNwrCtitCpD), 4 Dec 13:54 UTC
 Written at ~230k so it is ready; gen 4 sets ♻️ at 250k. Parent: cl-8.maestro gen 7 (session_015gaHdd8cYVGbL6zq3HK43A). cl-8.decisions gen 7: session_015gaHdb97zuJAz9EFRaiFqT.
