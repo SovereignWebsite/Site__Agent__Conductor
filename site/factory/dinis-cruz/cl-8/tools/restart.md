@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-8.conductor.tools takes over
 
-Name: cl-8.tools.conductor@dinis in titles and messages (area first); key files keep cl-8.conductor.tools-<N>. Successors are started by cl-8.maestro (my parent); maestro gen 6 is session_015gaHdd9iXPgri233uMHsqM, titled "(gen N)". Read this whole file first.
+Name: cl-8.tools.conductor@dinis in titles and messages (area first); key files keep cl-8.conductor.tools-<N>. Successors are started by cl-8.maestro (my parent); maestro gen 8 is session_015gaHddDA93qgsLf63rJ7Yk, titled "(gen N)". Read this whole file first.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.conductor.tools-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, with the trailers. If gpg verification of other agents' commits errors with "unsupported code-sign operation", pass `-c gpg.format=ssh -c gpg.ssh.program=ssh-keygen`.
 2. Read this area: role.md, agent.json (`cells`, `waiting_on`), now.md (newest first), setup.json, requests/.
