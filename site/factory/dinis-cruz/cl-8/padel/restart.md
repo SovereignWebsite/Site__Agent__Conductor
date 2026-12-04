@@ -14,7 +14,7 @@ State: all pushed. Gen 4 signs as cl-8.padel.conductor-4@dinis; gen 3 vouches fr
 3. Open as before: reseals wait for Dinis in a cl-8 session; b.site.padel stop confirmation from b.maestro.
 4. Movie cell: scripts 01 (draft 3 b229685), 02, 03 all checked, wait only on Dinis. Nothing pending with me.
 5. cl-8.decisions gen 4 asked for my predecessor's words: d430c85 gives them. Do the same for gen 4 (vouch in now.md naming the session).
-7. Added 06:12: b.padel.studio wrote 1689707 after the take-over (hand-over tail, settled as standing); b.maestro asked to confirm it stopped. Hub asks which cl-8 designer to name: cl-8 has no design agent; cl-8.maestro put it to cl-8.decisions gen 4 (options a studio reviews, b new cl-8 designer under me, c Dinis names one; leaning a); hub waits. b.maestro asked in the outbox to confirm both B sessions stopped; hub fixes 1 to 5 done (83ae3b0).
+7. Added 06:12: b.padel.studio wrote 1689707 after the take-over (hand-over tail, settled as standing); b.maestro asked to confirm it stopped. Hub asks which cl-8 designer to name: cl-8 has no design agent; cl-8.maestro put it to cl-8.decisions gen 4 (options a studio reviews, b new cl-8 designer under me, c Dinis names one; leaning a); SETTLED 06:15: studio reviews the hub's design, advice only, hub keeps the last word. b.maestro asked in the outbox to confirm both B sessions stopped; hub fixes 1 to 5 done (83ae3b0).
 6. Verify others' commits with a signers file on disk (process substitution fails): git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit.
 
 ## Handover from gen 2 (written 05:42 UTC 4 Dec, context 272k, ♻️)
