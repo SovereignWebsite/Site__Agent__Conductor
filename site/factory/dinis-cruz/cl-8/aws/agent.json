@@ -42,14 +42,14 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "gen 2 setting up; paused for builds; carries Dinis's D3 (Nitro enclave design) from now.md",
+      "state": "gen 2 holds the role; paused for builds; working at Dinis's own word in its session (D5: design pages)",
       "generations": [
         {
           "gen": 1,
           "session": "https://claude.ai/code/session_015gaHddsKKyg5jsbpfZCg1s",
           "from": "2026-12-03T15:01Z",
           "to": "2026-12-04T04:18Z",
-          "left": "about 590k tokens; hand-over Site__Agent__AWS bc90a52; title ⚫; unpushed_work false; to be archived by me once gen 2 is set up"
+          "left": "about 597k tokens; hand-over Site__Agent__AWS bc90a52 (refused by that push's signer check: signed by gen 1's key after 13fe300 replaced it; content deploys with later pushes); ⚫; unpushed_work false; archived by me 04:2x after gen 2's checks"
         },
         {
           "gen": 2,
@@ -57,30 +57,78 @@
           "from": "2026-12-04T04:17Z",
           "started_by": "cl-8.conductor.aws gen 2",
           "prompt": "briefs/cl-8.aws.lambda-gen-2.md (b636799)",
-          "key": "Site__Agent__AWS 13fe300 (signing sha256:2679974a1dee8157, Owner override under 2026-12-04__key-replacement-by-design; verified locally)"
+          "key": "Site__Agent__AWS 13fe300 (signing sha256:2679974a1dee8157, Owner override under 2026-12-04__key-replacement-by-design; verified locally)",
+          "joiner": "973b01d (verify.mjs 0 failed; signed by gen 2's key)"
         }
       ]
     },
     {
       "agent": "cl-8.aws.iam@dinis",
-      "session": "https://claude.ai/code/session_015gaHdbWfJ2e3YLUoTYnbHz (session 3, paused, kept)",
+      "session": "https://claude.ai/code/session_015gaHdaqMRPfJnq6f1ExsdB (gen 5)",
       "role": "identity and access: a second Google identity into AWS, then managing users; beside iam.aws.a and security.aws.a",
       "brief": "briefs/cl-8.aws.iam.md (9d96608); start prompt briefs/cl-8.aws.iam-restart-4.md (53662af)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "session 3 paused and kept (leaver steps done 39967e6, not archived); session 4 (session_015gaHdchzCrmpn4meJMJwgk) failed at start: attach and read-only clone refused; see restart-practice-2026-12-04.md",
-      "previous_sessions": [
-        "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd: state saved 121b21a; renamed \"[archived] ...\" and archived by cl-8.maestro at Dinis's word ~15:39 UTC; its key to be retired by the successor",
-        "https://claude.ai/code/session_015gaHdaUWntkFBAo8h7sovE: started with Site__Platform__AWS as source (my mistake), waited for Dinis's go, nothing pushed (unpushed_work false); renamed \"[archived] cl-8.aws.iam@dinis (2), now cl-8.aws.iam@dinis (3)\" and archived by me 15:45 UTC",
-        "https://claude.ai/code/session_015gaHdbWfJ2e3YLUoTYnbHz: session 3; paused 02:13 UTC 4 Dec (6e81998); leaver steps asked 02:16; to be archived once session 4 confirms"
+      "state": "gen 5 holds the role; paused 🟢 ⏸️; Site__Platform__AWS key publish waits until it must push there",
+      "generations": [
+        {
+          "gen": 1,
+          "session": "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd",
+          "left": "archived by cl-8.maestro at Dinis's word ~15:39 UTC 3 Dec"
+        },
+        {
+          "gen": 2,
+          "session": "https://claude.ai/code/session_015gaHdaUWntkFBAo8h7sovE",
+          "left": "nothing pushed; archived by gen 1 of this conductor 15:45 UTC 3 Dec"
+        },
+        {
+          "gen": 3,
+          "session": "https://claude.ai/code/session_015gaHdbWfJ2e3YLUoTYnbHz",
+          "from": "2026-12-03T15:44Z",
+          "to": "2026-12-04T04:32Z",
+          "left": "about 530k tokens; hand-over Site__Agent__AWS 1478fec pushed before gen 5 started; ⚫; unpushed_work false; archived by me"
+        },
+        {
+          "gen": 4,
+          "session": "https://claude.ai/code/session_015gaHdchzCrmpn4meJMJwgk",
+          "from": "2026-12-04T02:15Z",
+          "left": "never set up (attach and clone refused; restart-practice-2026-12-04.md); idle under cl-8.decisions's 02:17 hold; archive asked of cl-8.decisions gen 3"
+        },
+        {
+          "gen": 5,
+          "session": "https://claude.ai/code/session_015gaHdaqMRPfJnq6f1ExsdB",
+          "from": "2026-12-04T04:32Z",
+          "started_by": "cl-8.conductor.aws gen 2",
+          "prompt": "briefs/cl-8.aws.iam-gen-5.md (ae02540)",
+          "key": "Site__Agent__AWS 57419d1 (signing sha256:3d98e3948194286a, Owner override; verified locally)",
+          "joiner": "548b5c4 (verify.mjs 0 failed)"
+        }
       ]
     },
     {
       "agent": "cl-8.aws.security@dinis",
-      "session": "https://claude.ai/code/session_015gaHdcUdXmn14M2QAsbqe8",
+      "session": "https://claude.ai/code/session_015gaHdeZ8xfepASeTCKrrg9 (gen 2)",
       "role": "security for the AWS site, first: user management on OAuth over AWS (rules, IAM, GitHub permissions), with cl-8.aws.iam; beside security.aws.a",
       "brief": "briefs/cl-8.aws.security.md (d330662)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "paused 02:12 UTC 4 Dec: state Site__Agent__AWS 238dfbe"
+      "state": "gen 2 holds the role; paused 🟢 ⏸️",
+      "generations": [
+        {
+          "gen": 1,
+          "session": "https://claude.ai/code/session_015gaHdcUdXmn14M2QAsbqe8",
+          "from": "2026-12-03T15:27Z",
+          "to": "2026-12-04T04:21Z",
+          "left": "about 574k tokens; hand-over Site__Agent__AWS 58fc534 pushed before gen 2 started; ⚫; unpushed_work false; archived by me"
+        },
+        {
+          "gen": 2,
+          "session": "https://claude.ai/code/session_015gaHdeZ8xfepASeTCKrrg9",
+          "from": "2026-12-04T04:21Z",
+          "started_by": "cl-8.conductor.aws gen 2",
+          "prompt": "briefs/cl-8.aws.security-gen-2.md (ae02540)",
+          "key": "Site__Agent__AWS dc10618 (signing sha256:21a67e6e72977086, Owner override; verified locally)",
+          "joiner": "f610952 (verify.mjs 0 failed)"
+        }
+      ]
     }
   ],
   "picture": "aws-picture.md",
@@ -103,7 +151,7 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T04:22Z",
+  "updated": "2026-12-04T04:37Z",
   "successor": {
     "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
     "signing_fingerprint": "sha256:84ea569e87806cf8"
