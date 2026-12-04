@@ -17,4 +17,4 @@ Updated 2026-12-04 02:22 UTC. State: onboarding 🟣.
 - `bash tools/check.sh` fails locally on index.html (no Open Graph tags) even on clean dev, while CI Pages is green (236aa00, f1ef3de): a local-only difference, noted for the repository's keeper.
 
 ## Dinis's questions (in this session)
-- None yet.
+- ~02:24 UTC: "Okay, so you should have a cell here, right? That you're going to be focusing on observability, correct? And" (message cut off). Answered: yes, the cells-monitoring cell on cl-8, the cl-8 side of observability, as a cells/ part of the estate cell; first worker cl-8.github waits on its repository. Asked him to finish the sentence.
