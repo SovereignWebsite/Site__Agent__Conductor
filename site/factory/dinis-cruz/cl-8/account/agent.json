@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X",
     "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts (only the maestro starts conductors)"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 5, https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X; gen 6, session_015gaHdd9iXPgri233uMHsqM, once it says it is set up)",
+  "reports_to": "cl-8.maestro@dinis (gen 6, https://claude.ai/code/session_015gaHdd9iXPgri233uMHsqM, from 2026-12-04 13:06 UTC; key Site__Agent__Maestro site/keys/cl-8.maestro-6.json)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
   "key": {
@@ -69,15 +69,20 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "gen 5 set up; strategy recycle closed; cl-8.jml gen 3 started 13:06, checks pending",
+  "state": "jml recycle closed; asked cl-8.security gen 3 (~249k) for its ♻️ handover before starting gen 4",
   "waiting_on": [
+    {
+      "who": "cl-8.security gen 3",
+      "what": "♻️ handover commit, then I start gen 4",
+      "since": "2026-12-04T13:12Z"
+    },
     {
       "who": "cl-8.decisions gen 6, then Dinis Cruz",
       "what": "cl-8.factory gen 3's IaC add_repo push refused ([Unauthorized Access]) in session_015gaHdbfLw6EnR8ZdHSyTsY; Dinis gave it in gen 2's session (now archived)",
       "since": "2026-12-04T12:06Z"
     }
   ],
-  "updated": "2026-12-04T13:10Z",
+  "updated": "2026-12-04T13:12Z",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 5)",
   "generation": 5,
   "generations": [
@@ -311,7 +316,8 @@
         "repo": "SovereignWebsite/Site__Agent__JML dev",
         "replaces": "gen 2, https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL (~299k, handover fe1cce2)",
         "basis": "signed record 2026-12-04__parent-starts",
-        "checks": "pending: swap by gen 2's key, gen 3's first own commit"
+        "checks": "passed 13:10: swap 0ce873b by gen 2's key (file replaced in place, as its key-replacement-by-design record says; old key in git history); gen 3's d4c3162 verifies against the new key (session matches); joiner a29dbc8",
+        "old_archived": "2026-12-04T13:11Z, by me (gen 2 at ~313k, nothing unpushed)"
       }
     ]
   },
