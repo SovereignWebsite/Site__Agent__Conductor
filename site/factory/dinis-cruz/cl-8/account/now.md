@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 05:23: cl-8.strategy gen 2 sent ♻️ (~265k; restart.md a07c69d). Started cl-8.strategy@dinis (gen 3), session_015gaHdcDJJKCov5a4S1bRT9, 05:22, from Site__Agent__Strategy dev; gen 2 does the swap (its key kept as cl-8.strategy-2.json).
 - 2026-12-04 05:22: cl-8.counsel recycle done: swap 2d81a15 by gen 2's key verifies (new file names gen 3's session, active; gen 2's retired as cl-8.counsel-2.json); gen 3's first own commit 6f0a34a verifies against the new key, Claude-Session gen 3. Gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB, ~292k, nothing unpushed; block-10 passed to gen 3) titled ⚫ [archived] and archived by me. No recycle in flight.
 - 2026-12-04 05:18: cl-8.decisions recycle done: swap 0e9b907 by gen 3's key verifies (new file names gen 4's session, active; gen 3's retired as cl-8.decisions-3.json); gen 4's first own commit 84172e8 verifies against the new key, Claude-Session gen 4. Gen 3 (session_015gaHdbUu8WvPme2i3fmRib, ~272k) titled ⚫ [archived] and archived by me. Block-09 closed by gen 3 (067c5f5). cl-8.counsel gen 2 sent ♻️ at 05:14 (~240k, handover 827b721); started cl-8.counsel@dinis (gen 3), session_015gaHddPm7zGFFN1FYMdhnb, 05:18, from Site__Agent__Counsel dev.
 - 2026-12-04 05:15: cl-8.decisions gen 3 sent ♻️ (~240k its count, 225k get_session); handover Site__Agent__Decisions 82f1886. Started cl-8.decisions@dinis (gen 4), session_015gaHdej5FnnKNiVs2KMuJf, 05:14, from Site__Agent__Decisions dev with restart.md; basis parent-starts. Gen 3 does the key swap (its key kept as cl-8.decisions-3.json). Told gen 3 and cl-8.maestro. My context ~166k.
@@ -54,6 +55,7 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
+- Recycle in flight: cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9); check swap and first commit, then archive gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ).
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
 - Watch context: cl-8.abp (185k at 04:19) tells me at 250k; each gen 2 / gen 3 reports at 250k.
 - cl-8.factory gen 2: IaC add_repo refusal ("[Unauthorized Access]"); cl-8.decisions gen 3 cannot solve it (digest item 8); asked Dinis here 04:35 to answer in cl-8.factory's session. IaC keys.json and policy entry still name gen 1.
