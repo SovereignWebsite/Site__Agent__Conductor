@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:20Z
+- Critic on F-0011 (Site__Factory 114608d): READY WITH SMALL FIXES; all 92 quotes re-fetched and found; no saving, no prices, no private names; agrees with research's four calls. Fixes sent to research, plus: Agile film is approved and published (6d2ec5ee), and withhold "the Fit guys" in request.json as a client name.
+
 ## 2026-12-04 20:15Z: F-0011 draft to the critic
 - Research gen 2 (Site__Factory 89a4881, key 0c3be3b): briefing PDF (9 pages), site/deliveries/F-0011/; 30-firm landscape on Dinis's five points; business case from sourced figures, no saving claimed, our view marked; features; unpriced offering; per-prospect pack; ChatGPT pass (openai/gpt-6.2-sol via OpenRouter, US$0.5249, 36 of 53 quotes found on the cited page, unfound ones not used); 55 quotes rechecked. Sent to critic; then infographics and deck.
 - For Dinis: notes.md proposes a standing ChatGPT research partner on a schedule (cost ceiling, verify every claim); needs his yes.
