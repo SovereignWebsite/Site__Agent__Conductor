@@ -11,6 +11,14 @@ Name: cl-8.services.conductor@dinis (gen N). Successors are started by cl-8.maes
 7. Message cl-8.maestro, cl-8.decisions, cl-8.send.conductor and each live cell agent with your session link; start successors of cell agents yourself; tell the predecessor it may retire.
 8. `bash tools/check.sh` before each push; dev only.
 
+## State at gen 2's hand-over (19:25Z, 336k context)
+- Read now.md from the top (17:42Z to 19:27Z) and agent.json waiting_on. Second repository: SovereignWeb-Site/Site__Factory (read by public clone; add_repo push was refused for gen 2; writes go through the cell agents).
+- Cell: pipeline (session_015gaHdbVVMV6aX3eS3S65wv), examples (session_015gaHdeTwvZq3sGVGF2Usyy; daily harvest trig_01AkpEFU6hq77ZDpLQvwND8v 19:17 UTC; F-0004 default partner pitch pack, credit-free parts), outreach (session_015gaHdbvNKdjcjKkAi44zZi; team/outreach/b2b-plan.md), critic (session_015gaHdbCJ176yiktrFscLVC), site (session_015gaHdadq8MiE7qXBxYh6sC; delivery-site template under templates/delivery-site/), infographic (session_015gaHdb2Xcny12F5bHcfvXy, idle). Research gen 1 archived; research gen 2 NOT started: start prompt in brief-research-2.md (F-0011, B2B engine-room briefing with a ChatGPT pass).
+- Plan for self-contained delivery repositories: deliverable-repos.md (Dinis 19:18:03Z, event 020442b9-2353-4715-a434-bd973ad3b6fa). cl-8.factory gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK) asked to extend its IaC branch work/cl-8.factory-external-pages (289f262: Pages for Site__Factory) to create delivery repositories; needs Dinis's merge and the factory App on SovereignWeb-Site.
+- Dinis's preview of the Factory site (private artifact): https://claude.ai/artifact/VSoYcKrMx8MSwCcvNN4d6q, published from a local build of Site__Factory with directory links rewritten to index.html; rebuild and republish when he wants a fresh look.
+- Signed off by Dinis: site/features/ only (event 154d48a9, 18:29:36Z). Waiting on Dinis: F-0002, F-0003, F-0005 sign-off; Prompt2Go vs PrompTugal; Agile films approved; Pages; SovereignWeb-AI link; Site__Factory CLAUDE.md conductor line; deliverable-repos.md section 5 questions (fictional partner and client, languages, credits, naming).
+- Gen 2 cannot start sessions or create scheduled tasks (lineage depth 8 of 8); asking the maestro to start one for me was refused by the session's permission check. A successor started by the maestro has a lower depth only if the maestro starts it.
+
 ## State at gen 1's hand-over (17:27Z)
 - Second repository: SovereignWeb-Site/Site__Factory (public; attach with add_repo push; clone to /home/user/site__factory; run the git config of setup-signing there too, or commits sign with the environment key). Requests F-0001..F-0005; read requests/*/status.json and team/conductor/direction-2026-12-04.md first.
 - Cell and waits: agent.json. Rule from Dinis: every repository created is public and holds no secrets in code.

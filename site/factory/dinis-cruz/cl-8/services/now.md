@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:26Z: ♻️ handing over
+- Context 336k (past 300k). restart.md has the state at gen 2's hand-over. Sent F-0004 re-scope to examples, template to site, delivery repositories to cl-8.factory (events and plan in deliverable-repos.md). Asked cl-8.maestro gen 8 for gen 3.
+
 ## 2026-12-04 19:27Z: deliverables as mini repos; F-0004 source found
 - Dinis in my session (~19:2xZ) gave https://studio.agents.sovereignweb.site/productions/partner-pitch/ (the partner pitch playbook, anonymised, Site__Agent__Studio 7163d02) and asked for default packs as a deliverable, and "mini websites, mini repos for every one of these deliverables ... self-contained", with a reusable website. Plan: deliverable-repos.md (this area).
 
