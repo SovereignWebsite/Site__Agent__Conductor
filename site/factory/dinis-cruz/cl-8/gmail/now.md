@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:07: ASCII maps for Dinis at most 30 characters wide, top to bottom (cl-8.maestro, Dinis ~02:07 UTC, read on iPhone). role.md updated.
 - 2026-12-04 02:06: 📬 narrowed (cl-8.maestro, Dinis ~02:05 UTC): only for an unseen or unacknowledged answer to his question, never for status. No change to my title. role.md updated.
 - 2026-12-04 02:02: titles v4 from cl-8.maestro (Dinis ~02:00 UTC): 📬 when I have answered a question of his he has not seen. He has asked none here yet, so no 📬; title stays "🟡 🙋 🧭 cl-8.conductor.gmail@dinis". role.md updated.
 - 2026-12-03 18:58: titles v3 from cl-8.maestro: 🟡 means needs Dinis here, always with 🙋. My title is now "🟡 🙋 🧭 cl-8.conductor.gmail@dinis"; role.md updated.
