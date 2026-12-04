@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T14:29:54Z (times from date -u). State: active 🟢, gen 5 (session_015gaHdcCVfyg5FyA6KZPGQ7).
+Updated 2026-12-04T14:37:19Z (times from date -u). State: active 🟢, gen 5 (session_015gaHdcCVfyg5FyA6KZPGQ7).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T14:29:54Z (times from date -u). State: active 🟢, gen 5 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T14:37:19Z: cl-8.reporter gen 2 run 2 pushed, Site__Agent__Observability b66d712 (signed by its key, area only; verified), after cl-8.security's opinion ab5edae (signature verified). New condition: from a security reviewer's session, report only what is in its public files.
 - 2026-12-04T14:29:54Z: cl-8.reporter gen 2 set up: key swap Site__Agent__Observability d6a3223 (signed by gen 1, verified), gen 1 retired a4e3e7f (signed by gen 2, signing sha256:d441bb8f7b7f1678, verified). Gen 1 asked to set ⚫; archived by me.
 - 2026-12-04T14:27:33Z: cl-8.reporter gen 1 at ~236k (♻️, all pushed a7dea3d). Started gen 2, session_015gaHdbqj1wc2TQpTRMjUJG, from Site__Agent__Observability dev; gen 1 signs the key swap; then I archive gen 1. Told cl-8.maestro gen 7.
 - 2026-12-04T14:26:47Z: cl-8.reporter run 1 pushed, Site__Agent__Observability a7dea3d (17d242c rebased); signed by its key (verified), touches only its area plus one index.json entry; its CI passed (as it reports). Next runs: cl-8.security's review, then push.
