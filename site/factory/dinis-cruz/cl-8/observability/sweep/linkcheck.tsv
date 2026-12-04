@@ -1,0 +1,383 @@
+AgentiCCells/AgentiCCells__Agent__Agile-Cells		
+AgentiCCells/AgentiCCells__Agent__Factory		
+AgentiCCells/AgentiCCells__Agent__Maestro		
+AgentiCCells/AgentiCCells__Cell__Email		
+AgentiCCells/AgentiCCells__Site__AgentiCCells-Org		
+AgentiCCells/AgentiCCells__Site__Algarve-Evolution		
+AgentiCCells/AgentiCCells__Site__Algarve-Holiday-Homes		
+AgentiCCells/AgentiCCells__Site__Algarve-Orange-Grower		
+AgentiCCells/AgentiCCells__Site__Black-Friday-Rights		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__Cyber-Demo		
+AgentiCCells/AgentiCCells__Site__Dinis-Cruz		
+AgentiCCells/AgentiCCells__Site__Evals		
+AgentiCCells/AgentiCCells__Site__Events-Demo		
+AgentiCCells/AgentiCCells__Site__Factory		.github/workflows/plan.yml 
+AgentiCCells/AgentiCCells__Site__Factory__Pipeline__QA-1		
+AgentiCCells/AgentiCCells__Site__Factory__Pipeline__QA-2		
+AgentiCCells/AgentiCCells__Site__File-Encryptor		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__GTA6-Launch		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__Gabriel-DaCruz		
+AgentiCCells/AgentiCCells__Site__HEIC-Converter		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__Hub		
+AgentiCCells/AgentiCCells__Site__IPMA-Data		
+AgentiCCells/AgentiCCells__Site__Image-Tools		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__Indi-Gupte		
+AgentiCCells/AgentiCCells__Site__Jose-Bota		
+AgentiCCells/AgentiCCells__Site__London-Billboard		
+AgentiCCells/AgentiCCells__Site__Mondweep-Chakravorty		
+AgentiCCells/AgentiCCells__Site__OpenRouter-Evals		
+AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit		
+AgentiCCells/AgentiCCells__Site__SSH-Keygen		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__Silvio-Switha		
+AgentiCCells/AgentiCCells__Site__Sustain-Nobility		
+AgentiCCells/AgentiCCells__Site__Template		
+AgentiCCells/AgentiCCells__Site__Tools		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__Video-Recorder		.github/workflows/pages.yml 
+AgentiCCells/AgentiCCells__Site__Website		
+AgentiCCells/AgentiCCells__Site__What-Am-I-Leaking		
+AgentiCCells/AgentiCCells__Site__Whats-My-IP		
+AgentiCCells/AgentiCCells__Site__Yiheng-Wang		
+AgentiCCells/AgentiCCells__Specialist__Agent-Behaviour-Policies		
+AgentiCCells/AgentiCCells__Specialist__Code		
+AgentiCCells/AgentiCCells__Specialist__Design		
+AgentiCCells/AgentiCCells__Specialist__Security		
+AgentiCCells/AgentiCCells__Specialist__UX		
+AgentiCCells/AgentiCCells__Specialist__Writing		
+AgentiCCells/AgentiCCells__Website		.github/workflows/pages.yml 
+PrompTugal/AgileCell__Data__London	.github/ci	
+PrompTugal/AgileCell__Data__PrompTugal-Collection	.github/ci	
+PrompTugal/AgileCell__Places__Alentejo		
+PrompTugal/AgileCell__Places__Algarve	.github/ci	
+PrompTugal/AgileCell__Places__Centro		
+PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo	.github/ci	
+PrompTugal/AgileCell__Places__Norte		
+PrompTugal/AgileCell__Places__PrompTugal		
+PrompTugal/AgileCell__Sites__PrompTugal-Homepage	.github/ci	
+PrompTugal/AgileCell__Sites__PrompTugal-Knowledge		
+PrompTugal/AgileCell__Sites__PrompTugal-Sources	.github/ci	
+PrompTugal/AgileCell__Video__PrompTugal-News	.github/ci	
+PrompTugal/PrompTugal__Admin__Site		
+PrompTugal/PrompTugal__Agent__ABP		
+PrompTugal/PrompTugal__Agent__Accountant		
+PrompTugal/PrompTugal__Agent__Analyst		
+PrompTugal/PrompTugal__Agent__Backup		
+PrompTugal/PrompTugal__Agent__Bulletins		
+PrompTugal/PrompTugal__Agent__Checker		
+PrompTugal/PrompTugal__Agent__Civic		
+PrompTugal/PrompTugal__Agent__Conductor		
+PrompTugal/PrompTugal__Agent__Correspondent		
+PrompTugal/PrompTugal__Agent__Curator		
+PrompTugal/PrompTugal__Agent__Customers		
+PrompTugal/PrompTugal__Agent__Cyber		
+PrompTugal/PrompTugal__Agent__Data		
+PrompTugal/PrompTugal__Agent__Designer		
+PrompTugal/PrompTugal__Agent__Dev		
+PrompTugal/PrompTugal__Agent__DevOps		
+PrompTugal/PrompTugal__Agent__Editor		
+PrompTugal/PrompTugal__Agent__Events		
+PrompTugal/PrompTugal__Agent__Fringe		
+PrompTugal/PrompTugal__Agent__Historian		
+PrompTugal/PrompTugal__Agent__Infrastructure		
+PrompTugal/PrompTugal__Agent__Investors		
+PrompTugal/PrompTugal__Agent__Journalist		
+PrompTugal/PrompTugal__Agent__Library		
+PrompTugal/PrompTugal__Agent__Live		
+PrompTugal/PrompTugal__Agent__Observability		
+PrompTugal/PrompTugal__Agent__Ontologist		
+PrompTugal/PrompTugal__Agent__Outreach		
+PrompTugal/PrompTugal__Agent__Place__Albufeira		
+PrompTugal/PrompTugal__Agent__Place__Alcoutim		
+PrompTugal/PrompTugal__Agent__Place__Algarve		
+PrompTugal/PrompTugal__Agent__Place__Aljezur		
+PrompTugal/PrompTugal__Agent__Place__Aveiro		
+PrompTugal/PrompTugal__Agent__Place__Beja		
+PrompTugal/PrompTugal__Agent__Place__Braga		
+PrompTugal/PrompTugal__Agent__Place__Braganca		
+PrompTugal/PrompTugal__Agent__Place__Castelo-Branco		
+PrompTugal/PrompTugal__Agent__Place__Castro-Marim		
+PrompTugal/PrompTugal__Agent__Place__Coimbra		
+PrompTugal/PrompTugal__Agent__Place__Evora		
+PrompTugal/PrompTugal__Agent__Place__Faro		
+PrompTugal/PrompTugal__Agent__Place__Guarda		
+PrompTugal/PrompTugal__Agent__Place__Lagoa		
+PrompTugal/PrompTugal__Agent__Place__Lagos		
+PrompTugal/PrompTugal__Agent__Place__Leiria		
+PrompTugal/PrompTugal__Agent__Place__Lisboa		
+PrompTugal/PrompTugal__Agent__Place__London		
+PrompTugal/PrompTugal__Agent__Place__London__Strikes		
+PrompTugal/PrompTugal__Agent__Place__Loule		
+PrompTugal/PrompTugal__Agent__Place__Monchique		
+PrompTugal/PrompTugal__Agent__Place__Olhao		
+PrompTugal/PrompTugal__Agent__Place__Portalegre		
+PrompTugal/PrompTugal__Agent__Place__Portimao		
+PrompTugal/PrompTugal__Agent__Place__Porto		
+PrompTugal/PrompTugal__Agent__Place__Portugal		
+PrompTugal/PrompTugal__Agent__Place__Quarteira		
+PrompTugal/PrompTugal__Agent__Place__Santarem		
+PrompTugal/PrompTugal__Agent__Place__Sao-Bras-de-Alportel		
+PrompTugal/PrompTugal__Agent__Place__Setubal		
+PrompTugal/PrompTugal__Agent__Place__Silves		
+PrompTugal/PrompTugal__Agent__Place__Tavira		
+PrompTugal/PrompTugal__Agent__Place__Viana-do-Castelo		
+PrompTugal/PrompTugal__Agent__Place__Vila-Real-de-Santo-Antonio		
+PrompTugal/PrompTugal__Agent__Place__Vila-Real		
+PrompTugal/PrompTugal__Agent__Place__Vila-do-Bispo		
+PrompTugal/PrompTugal__Agent__Place__Viseu		
+PrompTugal/PrompTugal__Agent__Programme		
+PrompTugal/PrompTugal__Agent__Reader		
+PrompTugal/PrompTugal__Agent__Researcher		
+PrompTugal/PrompTugal__Agent__Reviewer		
+PrompTugal/PrompTugal__Agent__Rights		
+PrompTugal/PrompTugal__Agent__Search		
+PrompTugal/PrompTugal__Agent__Security		
+PrompTugal/PrompTugal__Agent__Sherpa		
+PrompTugal/PrompTugal__Agent__Signals		
+PrompTugal/PrompTugal__Agent__Site		
+PrompTugal/PrompTugal__Agent__Social		
+PrompTugal/PrompTugal__Agent__Startups		
+PrompTugal/PrompTugal__Agent__Swarm		
+PrompTugal/PrompTugal__Agent__Synthetic		
+PrompTugal/PrompTugal__Agent__Telemetry		
+PrompTugal/PrompTugal__Agent__Translator		
+PrompTugal/PrompTugal__Agent__Travel		
+PrompTugal/PrompTugal__Agent__Videos		
+PrompTugal/PrompTugal__Agent__Weather		
+PrompTugal/PrompTugal__App__Android		
+PrompTugal/PrompTugal__App__Mobile		
+PrompTugal/PrompTugal__App__iOS		
+PrompTugal/PrompTugal__IaC		
+PrompTugal/PrompTugal__Media__Videos		
+PrompTugal/PrompTugal__News__Bulletins		.github/workflows/pages.yml 
+PrompTugal/PrompTugal__News__Civic		
+PrompTugal/PrompTugal__News__Cyber		
+PrompTugal/PrompTugal__News__Data		
+PrompTugal/PrompTugal__News__Data__London	.github/ci	
+PrompTugal/PrompTugal__News__Events		
+PrompTugal/PrompTugal__News__Fringe		
+PrompTugal/PrompTugal__News__Library		
+PrompTugal/PrompTugal__News__Library__WebSumit-Edition		.github/workflows/pages.yml 
+PrompTugal/PrompTugal__News__Live		
+PrompTugal/PrompTugal__News__London		
+PrompTugal/PrompTugal__News__Newsroom	.github/ci	
+PrompTugal/PrompTugal__News__Signals		
+PrompTugal/PrompTugal__News__Startups		
+PrompTugal/PrompTugal__News__Storm-Charles		
+PrompTugal/PrompTugal__News__Swarm		
+PrompTugal/PrompTugal__News__Swarm__Runs		
+PrompTugal/PrompTugal__News__Travel		
+PrompTugal/PrompTugal__News__Videos		.github/workflows/pages.yml 
+PrompTugal/PrompTugal__News__Weather		
+PrompTugal/PrompTugal__News__Website	.github/ci	
+PrompTugal/PrompTugal__News__Website__WebSumit-Edition		
+SGit-AI/SGit-AI__Website__Gen-ZX-Founders		
+SGit-AI/SGit-AI__Website__Newsroom		
+SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__data		
+SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__press		
+SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__refs		
+SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__site		
+SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__team		
+SGit-AI/SGit-AI__Website__Newsroom__2026__Oct__PHP__updates		
+SovereignWebsite/AgileCell__App__SGit-iOS	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Commerce__One-Catalogue	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Event__BlackHat-EU-2026	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Lambda__Base	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Lambda__Playwright	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Lambda__Wayback	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Lambda__Web-Fetch	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Marketing__Book	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Security__Cyber-Essentials	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Service__Web-Archive	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Sites__Showcase	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Studio__Production-Office	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Tool__Browser-Bridge	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Tool__CRM	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Tool__Gmail	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__ABP-Explainer	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__AWS-Debrief-01	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Agile-Cells	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Agile-History	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Build-Not-Run	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__CRM	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Data-Centres	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Estate-Debrief	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Higgsfield-Showreel	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__How-We-Publish	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Newsreel	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Padel-Plays	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__PrompTugal-Showreel	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__SGit	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Sealed-Secrets	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Session-Refresh	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Sovereign-Creation	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/AgileCell__Video__Web-Summit-Galaxy	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Redirect__Artist__Emily-Cruz	.github/ci	
+SovereignWebsite/Redirect__Demo__Pipeline-Demo-2	.github/ci	
+SovereignWebsite/Redirect__Demo__Pipeline-Demo	.github/ci	
+SovereignWebsite/Redirect__Hub	.github/ci	
+SovereignWebsite/Redirect__Invest__33n-Ventures	.github/ci	
+SovereignWebsite/Redirect__Template__Business__Moving-Van	.github/ci	
+SovereignWebsite/Site__Agent__ABP	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__AWS	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Accountant	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Art-Director	.github/ci	
+SovereignWebsite/Site__Agent__Audience-Panel	.github/ci	
+SovereignWebsite/Site__Agent__Bulletins	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__CRM	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Cartographer	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Conductor	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Counsel	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Creative-Director	.github/ci	
+SovereignWebsite/Site__Agent__Critic__Claude__1	.github/ci	
+SovereignWebsite/Site__Agent__Data-Analyst	.github/ci	
+SovereignWebsite/Site__Agent__Data	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Decisions-CRM	.github/ci	
+SovereignWebsite/Site__Agent__Decisions	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Design	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Design__Claude__1	.github/ci	
+SovereignWebsite/Site__Agent__Dev-iOS	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Dev	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__DevOps	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Distribution	.github/ci	
+SovereignWebsite/Site__Agent__Factory	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Feedback	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Finance	.github/ci	
+SovereignWebsite/Site__Agent__Head-of-Production	.github/ci	
+SovereignWebsite/Site__Agent__Helm	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Historian	.github/ci	
+SovereignWebsite/Site__Agent__Holacracy	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Hub	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__IaC	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Instagram	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__JML	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Landscape	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Librarian	.github/ci	
+SovereignWebsite/Site__Agent__Library	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Maestro	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Maestro__ChatGPT__1	.github/ci	
+SovereignWebsite/Site__Agent__Maestro__Claude__1	.github/ci	
+SovereignWebsite/Site__Agent__Maestro__Claude__2	.github/ci	
+SovereignWebsite/Site__Agent__Maestro__Claude__3	.github/ci	
+SovereignWebsite/Site__Agent__Maestro__Claude__4	.github/ci	
+SovereignWebsite/Site__Agent__Maestro__Claude__5	.github/ci	
+SovereignWebsite/Site__Agent__Maestro__Claude__6	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Maestro__Claude__8	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Mail	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Migration	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Observability	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Onboarding	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Ontologist	.github/ci	
+SovereignWebsite/Site__Agent__Outreach	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Productions	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__QA	.github/ci	
+SovereignWebsite/Site__Agent__Router	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Router__ChatGPT__1	.github/ci	
+SovereignWebsite/Site__Agent__Router__Claude__1	.github/ci	
+SovereignWebsite/Site__Agent__Router__Claude__2	.github/ci	
+SovereignWebsite/Site__Agent__Router__Claude__3	.github/ci	
+SovereignWebsite/Site__Agent__Router__Claude__4	.github/ci	
+SovereignWebsite/Site__Agent__Router__Claude__5	.github/ci	
+SovereignWebsite/Site__Agent__Router__Claude__6	.github/ci	
+SovereignWebsite/Site__Agent__Router__Claude__8	.github/ci	
+SovereignWebsite/Site__Agent__Router__Mistral__1	.github/ci	
+SovereignWebsite/Site__Agent__Security	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Sherpa	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Sites	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Slides	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Social	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Startups	.github/ci tools/check.sh	.github/ci/quality.mjs tools/kit/how-to-add-a-startup.md tools/kit/build.py 
+SovereignWebsite/Site__Agent__Stories	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Story-Editor	.github/ci	
+SovereignWebsite/Site__Agent__Strategy	.github/ci tools/check.sh	.github/ci/quality.mjs tools/pages/twins.py 
+SovereignWebsite/Site__Agent__Studio-Manager	.github/ci	
+SovereignWebsite/Site__Agent__Studio	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Suno	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Synthetic-Users	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Vault-Keeper	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Agent__Writer__Claude__1	.github/ci	
+SovereignWebsite/Site__Agents	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Artist__Emily-Cruz	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Artist__Grace-Farrell	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Artist__Lee-Elle-Horowitz	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Author__Dinis__One-Human-Nine-Agents	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Author__Donna-Freed	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Company__Elevate-Content-Marketing	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Company__Feet-Fables	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Company__Perspace	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Company__TauGuard	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Demo__Pipeline-Demo	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Demo__Weather-Demo		
+SovereignWebsite/Site__Demo__WordPress-Section	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Designer__Sarah-Cruz	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Founder__Kate-Curtis-Evans	.github/ci tools/check.sh	.github/ci/quality.mjs tools/dashboard.py 
+SovereignWebsite/Site__Frameworks__Wardley-Maps	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Google-Maps	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__History__Agile	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__History__Open-Source	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Invest__33n-Ventures	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Invest__Sotavento	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Manager__Ben-Fung	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Organisation__Agentics-Foundation__London	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Organisation__Algarve-Evolution	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Organisation__Chiswick-Cheese-Market	.github/ci tools/check.sh	.github/ci/quality.mjs tools/check-links.py 
+SovereignWebsite/Site__Platform__AWS	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__AWS__Roles	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Apple	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Buffer	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__ElevenLabs	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__GitHub	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Higgsfield	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Instagram	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__LinkedIn	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__NVIDIA	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Odoo	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Openrouter	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Owasp	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Puter	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__SGit	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__SoundCloud	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Spotify	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Suno	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__Wikipedia	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Platform__YouTube	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Presentations	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Presentations__Dinis-Cruz	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Provider__Mistral	.github/ci tools/check.sh	.github/ci/quality.mjs tools/gen.mjs 
+SovereignWebsite/Site__Review	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Services__Agencies	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Services__Domain-Registrars	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Services__Self-Publishing	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Sport__Padel	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Sport__Padel__Dima	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Sport__Padel__Oscar	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Sport__Padel__Richard	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Standards__Cyber-Essentials	.github/ci tools/check.sh	.github/ci/quality.mjs tools/check.py 
+SovereignWebsite/Site__Startups__Agentic-Cells	.github/ci tools/check.sh	.github/ci/quality.mjs tools/build.py 
+SovereignWebsite/Site__Startups__Risk-Mandate	.github/ci tools/check.sh	.github/ci/quality.mjs tools/build.py 
+SovereignWebsite/Site__Startups__Sgit	.github/ci tools/check.sh	.github/ci/quality.mjs tools/build.py 
+SovereignWebsite/Site__Startups__Sovereign-Website	.github/ci tools/check.sh	.github/ci/quality.mjs tools/build.py 
+SovereignWebsite/Site__Startups__The-Cyber-Boardroom	.github/ci tools/check.sh	.github/ci/quality.mjs tools/build.py 
+SovereignWebsite/Site__Talent__South-Beacon	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Template__Business__Moving-Van	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Template__Sport__Padel-Coach	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__CDN	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__CRM	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Car-Buyer	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__DNS	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__GitHub	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Google__Calendar	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Google__Chat	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Google__Drive	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Google__Gmail	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Huggingface__Pybot	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Startup-Grants	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Streaming	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__UK-Driving-Test	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Whois	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/Site__Tool__Wordpress	.github/ci tools/check.sh	.github/ci/quality.mjs 
+SovereignWebsite/SovereignWebsite__Hub	.github/ci	.github/ci/quality.mjs 
+SovereignWebsite/SovereignWebsite__IaC		
+SovereignWebsite/SovereignWebsite__Org	.github/ci	
+SovereignWebsite/SovereignWebsite__Site	.github/ci	
+SovereignWebsite/SovereignWebsite__Vault	.github/ci	.github/ci/quality.mjs 
+SovereignWebsite/SovereignWebsite__Website	.github/ci tools/check.sh	
