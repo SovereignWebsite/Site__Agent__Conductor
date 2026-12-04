@@ -5,22 +5,21 @@
   "owner": "dinis-cruz",
   "project": "account cl-8 governance (account level, not a project or area)",
   "role": "Account-level (governance) conductor for cl-8: does the conductor actions that are account level, vs project or area level. Starts cl-8's governance sessions on Dinis's word in this session; does not do their work.",
-  "session": "https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP",
-  "started": "2026-12-04T05:28Z",
+  "session": "https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap",
+  "started": "2026-12-04T13:04Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
-    "basis": "Dinis Cruz, in cl-8.maestro's session ~04:07 UTC 4 Dec 2026: \"only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session. And I like when you actually keep a number of how many generations we had of those ... sessions.\" (relayed in my start prompt; in Site__Agent__Maestro CLAUDE.md)",
-    "record": "Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
+    "agent": "cl-8.maestro@dinis (gen 5)",
+    "session": "https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X",
+    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts (only the maestro starts conductors)"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 5, https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X, from 2026-12-04 11:50 UTC)",
+  "reports_to": "cl-8.maestro@dinis (gen 5, https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X; gen 6, session_015gaHdd9iXPgri233uMHsqM, once it says it is set up)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
   "key": {
     "where": "site/keys/cl-8.conductor.account@dinis.json (this repository)",
-    "fingerprint": "sha256:caed6335d6fbcf12",
-    "signing_fingerprint": "sha256:e3bbaa5edbcc8940",
-    "note": "Generation 4's session key, swapped in by generation 3 in 64d1586 (signed by gen 3's key, verified by me); gen 3's retired at site/keys/retired/cl-8.conductor.account-gen3.json."
+    "fingerprint": "sha256:bbc7881edee6f71e",
+    "signing_fingerprint": "sha256:4930fb2a07b2b600",
+    "note": "Generation 5's session key, swapped in by generation 4 in ff5a892 (signed by gen 4's key, verified by me; file identical to what I sent); gen 4's retired as site/keys/retired/cl-8.conductor.account-gen4.json."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -50,7 +49,7 @@
       "agent": "cl-8.strategy@dinis",
       "repo": "SovereignWebsite/Site__Agent__Strategy",
       "role": "panel: fit with cl-8's work and Dinis's aims",
-      "session": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+      "session": "https://claude.ai/code/session_015gaHdeYnsAiFaExCXD1mR4",
       "state": "joined 15:51 UTC, no refusals: key 8ee67b9, area and JML 036bb0c (Site__Agent__Strategy) Title 🟢 (18:38)."
     },
     {
@@ -70,7 +69,7 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "♻️ handover written at ~308k; waiting for gen 5 from cl-8.maestro gen 5",
+  "state": "gen 5 set up; strategy recycle closed; cl-8.jml gen 3 started 13:06, checks pending",
   "waiting_on": [
     {
       "who": "cl-8.decisions gen 6, then Dinis Cruz",
@@ -78,9 +77,9 @@
       "since": "2026-12-04T12:06Z"
     }
   ],
-  "updated": "2026-12-04T13:04Z",
-  "title": "🟡 ♻️ 🧭 cl-8.account.conductor@dinis (gen 4)",
-  "generation": 4,
+  "updated": "2026-12-04T13:10Z",
+  "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 5)",
+  "generation": 5,
   "generations": [
     {
       "gen": 1,
@@ -111,7 +110,17 @@
       "gen": 4,
       "session": "https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP",
       "started": "2026-12-04T05:28Z",
-      "started_by": "cl-8.maestro@dinis (gen 2)"
+      "started_by": "cl-8.maestro@dinis (gen 2)",
+      "key_swap": "64d1586 (verified against gen 3's key)",
+      "ended": "recycled at ~308k (♻️, past 300k), handover 17f227b; key swap ff5a892",
+      "archive": "by cl-8.maestro (its parent), once its state is pushed"
+    },
+    {
+      "gen": 5,
+      "session": "https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap",
+      "started": "2026-12-04T13:04Z",
+      "started_by": "cl-8.maestro@dinis (gen 5)",
+      "key_swap": "ff5a892 (verified against gen 4's key)"
     }
   ],
   "agent_generations": {
@@ -281,6 +290,28 @@
         "basis": "signed record 2026-12-04__parent-starts",
         "checks": "passed 12:06: swap 10ba645 by gen 2's key; gen 3's 1a8c0c5 verifies against the new key (session matches)",
         "old_archived": "2026-12-04T12:06Z, by me"
+      },
+      {
+        "agent": "cl-8.strategy@dinis",
+        "gen": 4,
+        "session": "https://claude.ai/code/session_015gaHdeYnsAiFaExCXD1mR4",
+        "started": "2026-12-04T13:03Z",
+        "repo": "SovereignWebsite/Site__Agent__Strategy dev",
+        "replaces": "gen 3, https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9 (~240k at ♻️, handover 623fada; 264k at archive)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "started_by": "cl-8.account.conductor gen 4",
+        "checks": "passed 13:06 (gen 5): swap 2ca892f by gen 3's key; gen 4's efd1086 verifies against the new key (session matches)",
+        "old_archived": "2026-12-04T13:06Z, by gen 5"
+      },
+      {
+        "agent": "cl-8.jml@dinis",
+        "gen": 3,
+        "session": "https://claude.ai/code/session_015gaHddqpXd9CNMXEwaYn6v",
+        "started": "2026-12-04T13:06Z",
+        "repo": "SovereignWebsite/Site__Agent__JML dev",
+        "replaces": "gen 2, https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL (~299k, handover fe1cce2)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "checks": "pending: swap by gen 2's key, gen 3's first own commit"
       }
     ]
   },
