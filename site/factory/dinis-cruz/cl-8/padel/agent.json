@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:30Z",
+  "updated": "2026-12-04T05:34Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -126,7 +126,10 @@
         "from": "b.site.padel",
         "handover": "Site__Sport__Padel 802f489",
         "name": "cl-8.padel.hub",
-        "session": null
+        "session": "https://claude.ai/code/session_015gaHdeStBKpELvanVn9Z9u",
+        "started": "2026-12-04T05:34Z",
+        "key": null,
+        "taken_over": null
       },
       {
         "from": "b.site.oscar",
@@ -144,7 +147,7 @@
         "session": "https://claude.ai/code/session_015gaHdcghaKqpKJLf8mTVN5",
         "started": "2026-12-04T05:27Z",
         "key": "Site__Sport__Padel__Richard 576d192, site/keys/cl-8.padel.richard-keeper.json, signing sha256:0560a993dd08331e (verified by me against that key alone)",
-        "taken_over": null
+        "taken_over": "2026-12-04T05:33Z (joiner, now.md, restart.md who-writes-what acd70ba, verified)"
       },
       {
         "from": "dima.b",
