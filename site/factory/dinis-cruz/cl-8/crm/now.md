@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 03:16 UTC 4 Dec: feature requests answered, pending the panel
+- cl-8.decisions (successor, key b162b43), signed record 2026-12-04__crm-feature-requests (c7ad480): yes, in the requesters' order: notifications, then page create/edit/delete, then https refs. Attachments and encrypted import/export start as design notes only, to the panel with a security review before any code. Item 6 (agents and real contacts) goes to Dinis's digest. Conditions: dev only; made-up test data; no change to vault encryption or what leaves the browser without a security review; workers one at a time, each with its lifetime named.
+- Not acted on yet: the record goes to the panel as block-07; act once five opinions agree or on Dinis's direct word.
+- Decisions confirms it holds the keeper's, vault-share's and richard.padel's asks (in Dinis's digest) and will take cl-8.crm.email's four.
+
 ## 03:15 UTC 4 Dec: cl-8.decisions has a new session; email's pre-send questions
 - cl-8.decisions handed over at about 03:08 UTC: old session_015gaHdcsm5cEHeD8hpajT8B archived; new session_015gaHdbzyeJ1J3BfM2un89t. Asked the new one to confirm it holds my open ask (the outside team's feature requests for vault-share) and my workers' asks.
 - cl-8.crm.email: cl-8.mail.gmail's answers in (Site__Agent__Mail b7a2da1); vendored modules match its pin; work/crm.email.pin 41a3575 (relabel to Gmail e31d4c2 plus hash test) with the keeper. Four pre-send questions go to the new decisions session: lawful basis per recipient (the CRM refuses to draft without it), unsubscribe route, sender mailbox and pinned key, ABP C9. Nothing is sent meanwhile.
