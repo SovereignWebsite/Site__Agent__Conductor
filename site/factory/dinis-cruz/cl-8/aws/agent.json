@@ -38,7 +38,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "gen 4 onboarding: send-sgit-lambdas.md (cut-over, Admin options; choices with Dinis), then S-harness map",
+      "state": "gen 4 holds the role: send-sgit-lambdas.md choices with Dinis, then S-harness map",
       "generations": [
         {
           "gen": 1,
@@ -67,14 +67,16 @@
           "key": "Site__Agent__AWS 3cf8a73 (signing sha256:8902adb7c2b2b163; good signature locally)",
           "joiner": "6b3fb71 (verify.mjs 0 failed, its report)",
           "to": "2026-12-04T13:54Z",
-          "left": "about 251k tokens; hand-over Site__Agent__AWS 4d09837; to be archived by me after gen 4's checks"
+          "left": "about 341k tokens at archive; hand-over Site__Agent__AWS 4d09837, key superseded 42468df; archived by me 13:58Z after gen 4's checks"
         },
         {
           "gen": 4,
           "session": "https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8",
           "from": "2026-12-04T13:54Z",
           "started_by": "cl-8.conductor.aws gen 4",
-          "prompt": "briefs/cl-8.aws.lambda-gen-4.md"
+          "prompt": "briefs/cl-8.aws.lambda-gen-4.md",
+          "key": "Site__Agent__AWS 5bd5d80 (signing sha256:9daba76795828e88; Owner override; verified locally)",
+          "joiner": "1b3abcc (verify.mjs 0 failed)"
         }
       ]
     },
