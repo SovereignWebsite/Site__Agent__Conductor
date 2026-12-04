@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:27Z: pipeline mapping
+- Dinis (next message after 17:23Z): build the sales/fulfilment pipeline; videos and other asks fall through the cracks because he does not know which session to go to; "let's just map that out". Started cl-8.services.pipeline gen 1 (session_015gaHdbVVMV6aX3eS3S65wv): board of every undelivered ask with owner and next step (Site__Factory site/pipeline/, team/pipeline/), flow.md, F-NNNN requests for stuck items.
+
 ## 2026-12-04 17:27Z: Dinis's direction; ♻️ handing over
 - Dinis in this session, event f299f4a3-3222-4904-bb62-5fed37c187e9 (17:23:07Z). Recorded in Site__Factory team/conductor/direction-2026-12-04.md (86483de): objective "how many people ... actually experience this"; examples after examples; factory builder for creators, journalists, companies; start using ChatGPT models; LinkedIn and prices parked; "the factory should be able to set up GitHub Actions".
 - Done on it: Pages asked of cl-8.factory gen 5 with his words (my proxy refuses POST /pages, 17:25Z). F-0003 slide deck made: https://claude.ai/artifact/Eb4j2WphpodsaMxB9WKNjB ("Service factories: a briefing"). Started cl-8.services.examples gen 1 (session_015gaHdeTwvZq3sGVGF2Usyy): F-0004 anonymised partner pack (source not yet located: Site__Organisation__Algarve-Evolution dev is from 1 Dec; the agent searches all branches and sessions), F-0005 examples catalogue. Outreach told: first signal = people who experienced a delivery.
