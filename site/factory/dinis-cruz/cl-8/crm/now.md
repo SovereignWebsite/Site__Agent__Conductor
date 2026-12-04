@@ -1,5 +1,11 @@
 # cl-8.conductor.crm: now
 
+## 01:46 UTC 4 Dec 2026: Dinis on PRs, the vault and Drive
+Dinis said (this session): "can you merge those PRs? And we should be creating a vault, either me or [a named team member], for this. And a member with no token cannot write to shared vault. Now, quick question. You have access to the drive here, the Git G drive?"
+- PRs #1 and #2: sent to cl-8.crm.keeper (their content is already on dev; close as merged and land #1's key if its policy accepts the relay; else it asks Dinis in its session).
+- To cl-8.crm.vault-share: the WebSummit vault is new, made by Dinis or the team member, not an agent; a member without a token is read-only, and the site should say so plainly.
+- Drive: this session has no Google Drive connector or tool (ToolSearch found none). Answered Dinis.
+
 ## 18:56 UTC: three workers started
 Dinis said (this session): "yes start those 3, and I think all crm.* agents need to have access to the Site__Tool__CRM since that is how they all coordinate and sync the work they are doing".
 - Started, each with Site__Agent__CRM as source_url, attaching Site__Tool__CRM with push; briefs in briefs/ (5d541a8): cl-8.crm.keeper session_015gaHddP7RoPk3QurNh7zcG, cl-8.crm.vault-share session_015gaHdaHP4ie9ZFmFvBAP2Y, cl-8.crm.email session_015gaHdbb8gkq5EEmUCCKJVC.
