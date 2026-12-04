@@ -2,6 +2,8 @@
 
 Newest first, UTC.
 
+- 2026-12-04 14:58: cl-8.maestro is gen 8, session_015gaHddDA93qgsLf63rJ7Yk (key cl-8.maestro-gen8, Site__Agent__Maestro 1beb824, checked: names that session). Reported in one short message, as it asks.
+
 - 2026-12-04 13:50: cl-8.maestro is gen 7, session_015gaHdd8cYVGbL6zq3HK43A (key cl-8.maestro-7, Site__Agent__Maestro fb0f873, checked: names that session). Reported to it.
 
 - 2026-12-04 13:06: cl-8.maestro is gen 6, session_015gaHdd9iXPgri233uMHsqM (key cl-8.maestro-6, Site__Agent__Maestro 00d7573, checked: names that session); gen 5 archiving. Reported to it.
