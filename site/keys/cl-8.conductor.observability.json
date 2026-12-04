@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.conductor.observability@dinis",
   "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:22a7f964678b1044",
   "signing_fingerprint": "sha256:25ec1a5cff4026f9",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBFRfgIpPX1lNUb/FjogkmtwW0imTS1xFeA2Vu8e3WzktuSuKnz2KN3E7YT09wpNeQrBbFamdMt6ioex59zUcVOw=",
@@ -13,5 +13,7 @@
     "fingerprint": "sha256:22a7f964678b1044",
     "signing_fingerprint": "sha256:25ec1a5cff4026f9"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_by": "cl-8.conductor.observability@dinis session 2 (site/keys/cl-8.conductor.observability@dinis.json, session_015gaHde22wh7LCeAtrDpwwy)",
+  "superseded": "2026-12-04: recycled at 329k tokens under record no-auto-compaction"
 }
