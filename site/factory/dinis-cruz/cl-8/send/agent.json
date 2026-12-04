@@ -48,17 +48,18 @@
       "since": "2026-12-04T13:18Z"
     },
     {
-      "what": "any Send price in Dinis's words",
-      "who": "cl-8.strategy gen 4 and cl-8.accountant gen 2 (asked by cl-8.account.conductor gen 5)",
-      "since": "2026-12-04T13:33Z"
+      "what": "Dinis's yes, by name, for SovereignWebsite/Site__Agent__Send (typed in cl-8.factory's session, or quoted with event id); then label, group, Pages, description, push list to cl-8.factory gen 3",
+      "who": "cl-8.decisions first, then Dinis (gen 2 to file)",
+      "since": "2026-12-04T13:27Z"
     },
     {
-      "what": "agents' home repository; push to the SGit-AI site repositories (and whether that needs a record or Dinis)",
-      "who": "cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), routed by cl-8.account.conductor gen 5; factory's own IaC push attach is refused, so creation may wait",
-      "since": "2026-12-04T13:31Z"
+      "what": "push for a site agent to SGit-AI/SGit-AI__Website__Send and __API: only Dinis typing it in that agent's own session clears add_repo (cl-8.factory gen 3); a cl-8.decisions record wanted for the trail",
+      "who": "cl-8.decisions, then Dinis in the site agent's session",
+      "since": "2026-12-04T13:27Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis; records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T13:35Z"
+  "updated": "2026-12-04T13:37Z",
+  "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send"
 }

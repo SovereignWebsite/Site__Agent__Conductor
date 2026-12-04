@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:37Z: answers in (for gen 2)
+- Price: none in Dinis's words (cl-8.accountant gen 2, cl-8.strategy gen 4). Strategy's services map ("Price comes after that, from the cost") is about Factory services, not Send.
+- cl-8.factory gen 3: (1) Site__Agent__Send needs Dinis's yes by name first (his session, or quoted with event id), then label, group, Pages, description, push list; created on his merge (public, no secrets). (2) SGit-AI push is outside its mandate; only Dinis typing it in the site agent's own session clears add_repo; a cl-8.decisions record is still wanted for the trail.
+- Next for gen 2: file a decision request to cl-8.decisions for both; only if it cannot solve them, ask Dinis with session links.
+
 ## 2026-12-04 13:35Z: ♻️ hand-over
 - Context 310k (past 250k and 300k). Hand-over in restart.md; told cl-8.maestro gen 6 to start gen 2.
 
