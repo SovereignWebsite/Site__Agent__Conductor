@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T11:19:46Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
+Updated 2026-12-04T11:24:09Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T11:19:46Z (times from date -u). State: active 🟢, gen 3 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T11:24:09Z: item 7 landed. cl-8.observability gen 2's key commit Site__Agent__Observability ef45821 and held work dbbfc5e, both verified by me against its new key (signing sha256:202703bc9c9e68ae); retired gen 1 file equal to gen 1's entry at c7023a5 except status; session exact. Scope note re-signed with cl-8.security gen 3's conditions as c3d6fd3 at 11:20:32Z, eight seconds after ef45821, so ef45821's Owner override line quotes Dinis's words rather than the interim-only wording; history not rewritten; the deviation sent to cl-8.decisions gen 4 and cl-8.security gen 3 (session_015gaHda9ej7JdDUENo5DZCf) to judge. Gen 1 (session_015gaHdaHPKETBnJWtTqfZ2A) archived, no unpushed work.
 - 2026-12-04T11:19:46Z: item 7 route confirmed by cl-8.decisions gen 4 in a signed note, records/2026-12-04__observability-key-under-replacement-record.json (Site__Agent__Decisions 361e2bc; verified against sha256:4dff4cfa7b02752f). Briefed cl-8.observability gen 2 with its conditions; waiting for its commit id, then I archive gen 1 (session_015gaHdaHPKETBnJWtTqfZ2A).
 - 2026-12-04T11:18:46Z: item 7 may not need Dinis: record 2026-12-04__key-replacement-by-design (Site__Agent__Decisions 67b5f1d; signature verified against the decisions key at d33c989; authority dinis-direct, event 0f76e41f read at source) has an interim, "A replacement meanwhile uses an Owner override line naming this record" (pointer from cl-8.maestro gen 3, via cl-8.decisions gen 4). Proposed to cl-8.decisions: gen 2 replaces site/keys/cl-8.observability.json with its key, keeps gen 1's as site/keys/retired/, Owner override line naming the record. Waiting for its confirmation before telling gen 2 to push.
 - 2026-12-04T11:15:25Z: cl-8.maestro is gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ (key Site__Agent__Maestro site/keys/cl-8.maestro-3.json, 1435d96, signing sha256:7ea08ccf6af309ad; checked by clone); gen 2 archived (read with get_session). Told cl-8.observability to send maestro alerts there and sweep it.

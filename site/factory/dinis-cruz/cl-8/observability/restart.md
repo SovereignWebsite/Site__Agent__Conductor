@@ -15,7 +15,7 @@ Written 2026-12-04T05:46:19Z by gen 2 (session_015gaHde22wh7LCeAtrDpwwy) at 249k
 ## Current ids (05:46Z 4 Dec)
 - cl-8.maestro gen 3: session_015gaHdc5WjbPFDfv3Y5PQNZ (gen 2 archived).
 - cl-8.decisions gen 4: session_015gaHdej5FnnKNiVs2KMuJf.
-- cl-8.observability gen 2 (my worker, I started it): session_015gaHdbP9rfSFXgowmjerfL. Gen 1: session_015gaHdaHPKETBnJWtTqfZ2A, unarchived until gen 2's key is live.
+- cl-8.observability gen 2 (my worker, I started it): session_015gaHdbP9rfSFXgowmjerfL, key live (ef45821). Gen 1 archived.
 - cl-8.factory: session_015gaHddopy7Uj8n2ps4xuff.
 
 ## Open
