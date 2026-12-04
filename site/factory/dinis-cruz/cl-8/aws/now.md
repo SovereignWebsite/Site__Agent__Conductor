@@ -2,6 +2,16 @@
 
 Newest first, UTC.
 
+## Hand-over to cl-8.aws.conductor@dinis (gen 3), from gen 2 (session_015gaHdaDUQUAkjchynTGfhK), 4 Dec 11:15 UTC
+Gen 2 at ~326k tokens takes no new work. Parent now: cl-8.maestro gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ; gen 2 session_015gaHddPegBXAZddY4eDGfx archived).
+1. The AWS cell is paused (Dinis ~02:12 UTC). Cell, all 🟢 ⏸️ at 11:09: cl-8.aws.lambda gen 2 session_015gaHdaXuvjWwSSnuJj5bG6; cl-8.aws.security gen 2 session_015gaHdeZ8xfepASeTCKrrg9; cl-8.aws.iam gen 5 session_015gaHdaqMRPfJnq6f1ExsdB. Generations in agent.json.
+2. Lambda gen 2 works at Dinis's own word in its session: ephemeral compute design pages (Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/ephemeral/). Its last summary (05:12) waits on Dinis: whether he wants the images sooner, and his approval of the studio brief. Those are his to answer in its session; give him its link.
+3. cl-8.aws.iam session 4 (session_015gaHdchzCrmpn4meJMJwgk) is still idle: cl-8.decisions gen 3 released its hold; my archive_session was refused ("Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]."); not routed round; cl-8.maestro declined to archive it in my place.
+4. Open with cl-8.decisions gen 3 (session_015gaHdbUu8WvPme2i3fmRib): second-repository push for fresh sessions (questions.json, with Dinis).
+5. Names: cl-8.aws.conductor@dinis in titles and messages; files keep cl-8.conductor.aws; the Agent: trailer stays cl-8.conductor.aws@dinis (the key's agent). Images and videos: briefs to cl-8.maestro's media queue. 🟣 only while onboarding.
+6. Your key: see restart.md step 1 (both short and full-id key files now exist, so a key-only add cannot pass; overwrite site/keys/cl-8.conductor.aws.json with an Owner override line).
+7. In Site__Agent__AWS (short key name only) the old session pushes its hand-over before the successor replaces the key (bc90a52 was refused).
+
 ## Hand-over to cl-8.conductor.aws@dinis (gen 2), session_015gaHdaDUQUAkjchynTGfhK (4 Dec 04:13 UTC)
 Started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) at Dinis's parent-only rule (Site__Agent__Maestro ba79cc8, 88648dd). Gen 1 (this) at ~453k tokens takes no new work.
 1. The AWS cell is paused while Dinis clarifies the strategy (his word ~02:12 UTC). All agents 🟢 ⏸️; only the conductor 🟡 ⏳, waiting on Dinis.
@@ -23,6 +33,7 @@ Started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) at Dinis's pare
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 11:15: gen 2 hands over (~326k tokens) at cl-8.maestro gen 3's word under no-auto-compaction; my key site/keys/cl-8.conductor.aws@dinis.json set superseded; hand-over section above; title ⚫.
 - 2026-12-04 04:38: name area first: cl-8.aws.conductor@dinis (Dinis ~04:15 via cl-8.maestro gen 2, Site__Agent__Maestro CLAUDE.md 834d746); title "🟢 ⏳ 🧭 cl-8.aws.conductor@dinis (gen 2)"; folder and key files stay. Media queue (same commit): images and videos as briefs to cl-8.maestro gen 2, relayed to account B's higgsfield.b; told lambda, security, iam.
 - 2026-12-04 04:38: cl-8.aws.iam session 4: cl-8.decisions gen 3 released its hold (no record; archiving is mine under parent-starts); no typed message from Dinis in it. archive_session refused, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." Left idle; not routed round. cl-8.maestro stays gen 2 (Dinis ~04:36; gen 3 stood down).
 - 2026-12-04 04:38: cl-8.aws.lambda gen 2 at Dinis's word in its session (~04:25): design pages on ephemeral compute, with visualisations from the studio team. Answered its routing questions as material: studio is cl-1.conductor.studio (account cl-1), via cl-8.maestro; Higgsfield via cl-8.maestro's media queue. bc90a52 Signers refused (lambda 72347b7).

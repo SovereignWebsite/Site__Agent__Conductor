@@ -133,7 +133,7 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 2 set up; the AWS cell stays paused (Dinis ~02:12 UTC 4 Dec); recycling cell agents past 300k tokens, one at a time",
+  "state": "gen 2 handing over to gen 3",
   "waiting_on": [
     {
       "what": "the rest of Dinis's 14:58 message (ended on \"And\"); his word on any further cl-8 AWS roles",
@@ -151,7 +151,7 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T04:38Z",
+  "updated": "2026-12-04T11:15Z",
   "successor": {
     "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
     "signing_fingerprint": "sha256:84ea569e87806cf8"
@@ -169,7 +169,9 @@
       "gen": 2,
       "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
       "from": "2026-12-04T04:11Z",
-      "started_by": "cl-8.maestro gen 2"
+      "started_by": "cl-8.maestro gen 2",
+      "to": "2026-12-04T11:15Z",
+      "left": "about 326k tokens; hand-over in now.md; key superseded; to be archived by cl-8.maestro gen 3"
     }
   ],
   "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"

@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.conductor.aws@dinis",
   "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:d8f8039cb088d171",
   "signing_fingerprint": "sha256:84ea569e87806cf8",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBC6RGi1nKz6NyLH5HEUB0Un0xMPOsu1KZNSsZIDcK5DpP6T5tVCCVwxoLM1M1oJVLCydgyqBp74hYu6EMcVYPtE=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:d8f8039cb088d171",
     "signing_fingerprint": "sha256:84ea569e87806cf8"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_note": "Gen 2 recycled at ~326k tokens (record no-auto-compaction), 4 Dec 11:15 UTC; gen 3 is started by cl-8.maestro gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ). Old signatures stay valid."
 }
