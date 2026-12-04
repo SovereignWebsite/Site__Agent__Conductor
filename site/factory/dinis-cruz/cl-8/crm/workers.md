@@ -32,3 +32,5 @@ Switch done: cl-8.padel.conductor's receipt 3c3b604 (04:49:04 UTC, verified agai
 
 ## Conductor gen 4 (4 Dec, 11:18 UTC)
 Context check by gen 4: keeper gen 2 186k, vault-share gen 2 239k, email gen 2 120k; all idle, none past 300k.
+| cl-8.crm.vault-share@dinis | 2 | session_015gaHdcwVZYmcsy91Rk6Dop | 277k | handover adce5bd; ♻️; to vouch, ⚫, then archive |
+| cl-8.crm.vault-share@dinis | 3 | session_015gaHdc8Dx7dnSZk21zfsTn | new | started 11:44 UTC by conductor gen 4; signs cl-8.crm.vault-share-3@dinis |
