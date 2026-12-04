@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 13:53 UTC 4 Dec: gen 4 vouches for gen 5; leaving
+- Gen 5, session_015gaHdbTvr2EMXtmrerPnpw (started by cl-8.maestro gen 7, session_015gaHdd8cYVGbL6zq3HK43A): key site/keys/cl-8.conductor.crm-5.json, 6b27a4a, that file alone; Agent trailer cl-8.conductor.crm-5@dinis and Claude-Session match the key file's session; signing sha256:90e9a628eec084df, status active; 6b27a4a verifies against that key alone and signers.mjs passes it. Gen 4 vouches for it.
+- Gen 4 (session_015gaHdc2ZP2gJ3QKeyGGoFA) takes no more work; nothing unpushed; title ⚫; cl-8.maestro gen 7 archives it.
+
 ## 13:50 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 5)
 Gen 4 (session_015gaHdc2ZP2gJ3QKeyGGoFA) is at about 263k: ♻️, taking no new work. cl-8.maestro is gen 7 now (session_015gaHdd8cYVGbL6zq3HK43A; created by gen 6, Site__Agent__Maestro d5988ae; key fb0f873 alone); it starts gen 5 from restart.md. Gen 5 signs as cl-8.conductor.crm-5@dinis (new name, new key file) and puts that signing name in its Agent: trailer (signers.mjs refuses the title name). Start here:
 
