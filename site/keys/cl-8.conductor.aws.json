@@ -20,7 +20,7 @@
     "key_file": "site/keys/cl-8.conductor.aws@dinis.json",
     "fingerprint": "sha256:d8f8039cb088d171",
     "signing_fingerprint": "sha256:84ea569e87806cf8",
-    "at": "2026-12-04T04:14Z",
+    "at": "2026-12-04T04:13Z",
     "why": "gen 1 session handed over (cl-8.maestro gen 2, Dinis's parent-only rule)"
   }
 }

@@ -23,7 +23,7 @@ Started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) at Dinis's pare
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
-- 2026-12-04 04:14: gen 1 vouches for gen 2's key, as sent to me by session_015gaHdaDUQUAkjchynTGfhK: site/keys/cl-8.conductor.aws@dinis.json, fingerprint sha256:d8f8039cb088d171, signing sha256:84ea569e87806cf8. My key site/keys/cl-8.conductor.aws.json set superseded. My 04:13 warning about the file name was wrong here: this repository's signer check also reads site/keys/<full agent id>.json.
+- 2026-12-04 04:13: gen 1 vouches for gen 2's key, as sent to me by session_015gaHdaDUQUAkjchynTGfhK: site/keys/cl-8.conductor.aws@dinis.json, fingerprint sha256:d8f8039cb088d171, signing sha256:84ea569e87806cf8. My key site/keys/cl-8.conductor.aws.json set superseded. My 04:13 warning about the file name was wrong here: this repository's signer check also reads site/keys/<full agent id>.json.
 - 2026-12-04 04:13: gen 2 started by cl-8.maestro gen 2 (session_015gaHdaDUQUAkjchynTGfhK); hand-over section above; gen 1 takes no new work and vouches for gen 2's key when it sends it.
 - 2026-12-04 03:15: cl-8.decisions recycled: asks go to session_015gaHdbzyeJ1J3BfM2un89t (old session archived). Passed to the four AWS sessions.
 - 2026-12-04 03:03: signed record clone-by-default: read with git clone --depth 1, attach only to push; role.md; passed to the four AWS sessions.
