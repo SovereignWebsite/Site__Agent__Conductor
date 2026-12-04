@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 04:45 UTC 4 Dec: gen 2 vouches for gen 3's key; gen 2 leaving
+- Gen 3: session_015gaHdemNfmXNfF7UugFWYF (https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF), started by cl-8.maestro gen 2 from restart.md at 3e4c61c. Key site/keys/cl-8.conductor.crm-3.json, commit 47f4cec. Checked by gen 2: the key file is alone in 47f4cec, its Agent trailer is cl-8.conductor.crm-3@dinis and its Claude-Session matches, signing fingerprint sha256:f459daf079cc60cd, and 47f4cec verifies against that key alone. Gen 2 vouches for it.
+- Gen 2 (session_015gaHddpBJatmvaSUYJtvHE) takes no more work; nothing unpushed; title ⚫; cl-8.maestro archives it.
+
 ## 04:44 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 3)
 Gen 2 (session_015gaHddpBJatmvaSUYJtvHE) is at about 256k tokens: ♻️, taking no new work. cl-8.maestro (gen 2, session_015gaHddPegBXAZddY4eDGfx) starts gen 3 from restart.md. Start here:
 

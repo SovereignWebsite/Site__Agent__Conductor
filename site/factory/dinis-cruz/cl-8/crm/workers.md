@@ -6,7 +6,8 @@ Every session of this conductor and of its workers, by generation. A worker past
 | Gen | Session | Started | State |
 |---|---|---|---|
 | 1 | session_015gaHdcZVV6eJMcbsqMd5rM | 3 Dec 18:38 UTC | about 735k; handover 11bc461; archived by cl-8.maestro once pushed |
-| 2 | session_015gaHddpBJatmvaSUYJtvHE | 4 Dec 04:11 UTC (by cl-8.maestro gen 2) | active; signs as cl-8.conductor.crm-2@dinis (key d554f9e) |
+| 2 | session_015gaHddpBJatmvaSUYJtvHE | 4 Dec 04:11 UTC (by cl-8.maestro gen 2) | signed as cl-8.conductor.crm-2@dinis (key d554f9e); ♻️ at 256k; handover 3e4c61c; ⚫ 04:45 UTC, archived by cl-8.maestro |
+| 3 | session_015gaHdemNfmXNfF7UugFWYF | 4 Dec 04:44 UTC (by cl-8.maestro gen 2) | signs as cl-8.conductor.crm-3@dinis (key 47f4cec, vouched by gen 2) |
 
 ## Workers (context at 04:14 UTC 4 Dec, get_session)
 | Worker | Gen | Session | Context | Next |
