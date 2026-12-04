@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | not yet | open (my question: no 📬) |
 
 
+- 2026-12-04 02:08: correction: no code blocks in answers to Dinis (iPhone); maps as numbered lines or short indented lists (6e3835c); passed to the three agents.
 - 2026-12-04 02:07: ASCII maps at most 30 wide, top to bottom (Dinis via cl-8.maestro, 9f9db5c); passed to the three agents. cl-8.factory: the four Lambda cell repositories and CNAMEs exist (IaC 03bb6d2); told cl-8.aws.lambda.
 - 2026-12-04 02:06: 📬 narrowed (Dinis ~02:05 via cl-8.maestro): only for unseen answers to his questions. My title back to "🟡 🙋 🧭"; passed to the three agents.
 - 2026-12-04 02:02: titles v4: mine "🟡 🙋 📬 🧭 cl-8.conductor.aws@dinis" (iam's key fix is done and unseen; one question open); passed to lambda, iam (3), security; questions table above.
