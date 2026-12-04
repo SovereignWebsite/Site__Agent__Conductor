@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 05:12: cl-8.maestro started my gen 2 early (session_015gaHdeXpKwvfzkyhoDLj3q) for the move of account B's padel cell to cl-8. No new work here; restart.md items 6 and 7 added; I vouch for gen 2's key only from its own session, then ⚫ and cl-8.maestro archives me.
 - 2026-12-04 05:10: context 229k (get_session). Handover written in restart.md ahead of the 250k line; ♻️ at 250k. Movie cell applied all four script 02 rewordings (423dad4, checked); bandeja draft 2 rendered silent with the studio credited.
 - 2026-12-04 05:03: fact check of movie script 03 "The lob" (1d03771): checks/2026-12-04__script-03-lob.md. 11 as is; 2 reworded (2 'IT RARELY WORKS'; 8 'IF THE LOB IS GOOD'). Movie cell takes the source-only version of script 01 for draft 2, still third.
 - 2026-12-04 04:59: fact check of movie script 02 "The bandeja": checks/2026-12-04__script-02-bandeja.md. 10 lines as is; 4 reworded (3 'often'; 9 'STAY CALM'; 12 'SHORT, EASY LOB'; 13 'FROM DEEP'). Movie cell took my format fixes (format.md draft 2, 7e3e70e) and moved script 01 to third.
