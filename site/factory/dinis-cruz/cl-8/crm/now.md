@@ -1,5 +1,11 @@
 # cl-8.conductor.crm: now
 
+## 04:27 UTC 4 Dec: vault-share recycled; slice 3 to the keeper
+- by_id follow-up landed by the keeper: Site__Tool__CRM c51634f (site/app 5c036dd), all checks green; cl-8.security read it. Outbox line asked of cl-8.maestro.
+- vault-share gen 1 handed over (Site__Agent__CRM dev 26a1ebb). Slice 3 (https refs) ready: work/crm.vault-share.refs beb28ad; cl-8.security read it, fine to land. Asked the keeper to land it.
+- Gen 2 started: session_015gaHdcwVZYmcsy91Rk6Dop, key name cl-8.crm.vault-share-2@dinis. Lifetime: report slice 3's landing; then, on my word (it only narrows), cl-8.security's optional follow-ups on work/crm.vault-share.followups (refs refuse IP literals, localhost, .local; hostname first in bold; agents' line that a linked page is untrusted and never fetched; history lines carry by_id and the owner's fingerprint on a claim; CHANGES comment on who may edit); then stop. "Authorship attested, not proven" goes to the item 4 and 5 design notes only.
+- Keeper's restart.md is ready (8ceb78e); its gen 2 after slice 3 lands.
+
 ## 04:23 UTC 4 Dec: email recycled; richard.padel gen 2 started
 - cl-8.crm.email: gen 2 (session_015gaHdcbLMYM8sA1PekTWrW) checked by me: key df66849 alone, df66849 and db27d82 verify against that key alone, JML 0 failed. Gen 1 set ⚫, pushed (94192b1), no unpushed work; archived session_015gaHdbb8gkq5EEmUCCKJVC at 04:22 UTC.
 - cl-8.richard.padel (332k, idle, per cl-8.observability via decisions): gen 2 started, session_015gaHdaBHhiGkSDYWqQD3hU, from its handover 6a42d54; key name cl-8.richard.padel-2@dinis (its restart.md would have overwritten gen 1's file, corrected in the prompt).
