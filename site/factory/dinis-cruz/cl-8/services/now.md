@@ -2,6 +2,13 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 12:08Z: first service delivered (awaiting Dinis's sign-off)
+- Dinis's instruction read at source by cl-8.maestro: events 6852e199 (11:55:41Z) and c7e194d8 (11:56:43Z) in this session; recorded Site__Agent__Maestro eee9772.
+- F-0002 infographics: cl-8.services.infographic, Site__Factory 14207a2. 3 infographics (SVG, Gemini 3 Pro Image final, GPT-5.4 Image alternative); I viewed the workflow one: text and facts match the site. OpenRouter cost US$1.10 (usage.json). No key in history (git log -p, 0 hits). Cost sent to cl-8.account.conductor for cl-8.accountant.
+- F-0001 site: cl-8.services.site, 507453a f47e692: 11 pages, checks pass, local screenshots. Asked to relink F-0002 on /requests/.
+- Correction: my Site__Factory seed 761ecd7 was signed with the environment's default key (that clone was not wired to mine); fixed and recorded in team/conductor/now.md (f7b540c). Lesson: run the git config of setup-signing in every clone.
+- Still not live: repository private; Dinis's step.
+
 ## 2026-12-04 12:02Z: settings are Dinis's step
 - cl-8.decisions gen 5 (12:01Z) and cl-8.factory gen 2 (12:00Z) both declined the Site__Factory settings change: through another agent's App it would route round my session's refusal. I agree and withdrew the cl-8.factory request. For Dinis on return: "make SovereignWeb-Site/Site__Factory public, Pages from GitHub Actions, default branch dev" (or he changes it himself).
 - Agents told to check the site locally until then.
