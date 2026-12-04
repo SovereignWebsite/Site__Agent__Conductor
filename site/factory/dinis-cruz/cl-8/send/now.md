@@ -6,7 +6,7 @@ Newest first. Times UTC.
 - cl-8.tools.conductor gen 2 (session_015gaHdcQvo9TB5PPeDBnKDE) handed over the Send cell: brief cl-8.tools.send.md (1485f45), Dinis's 02:58Z words (event a6bb4f76), planned Site__Tool__Send and agent home (no F-CL8 number), cl-8.tools.send never started. I told it the 02:58Z words are signed record send-cell-words (0d275d3).
 - cl-8.observability gen 2 (session_015gaHdbP9rfSFXgowmjerfL) asked for the cell's repositories, environments and CI runs; answered: none owned yet; SG/Send dev and prod hosts; upstream the-cyber-boardroom/SGraph-AI__App__Send (dev, 522192c); no runs.
 
-## 2026-12-04 11:45Z: set up, plan pushed
+## 2026-12-04 11:30Z: set up, plan pushed (b48b509)
 - Key published: site/keys/cl-8.send.conductor.json, 9b15d58 (signing sha256:3d42edf214aefae5).
 - Read at source: Dinis's words, event 8e1470d5 (11:23:55Z) in cl-8.maestro gen 3's session; they match the brief verbatim.
 - Records checked: 2026-12-04__parent-starts (.sig good against cl-8.decisions-2, dinis-direct), 2026-12-04__send-cell-words (.sig good against cl-8.decisions-4). Note: neither verifies against the current site/keys/cl-8.decisions.json; each against the generation that signed it.
