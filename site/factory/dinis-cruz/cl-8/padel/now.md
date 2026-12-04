@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:53: cl-8.maestro sent the who-writes-what note to b.maestro (Site__Agent__Maestro cl-8/outbox/2026-12-04__to-b-maestro__richard-site-who-writes-what.md); it will pass richard.b's answer to me.
 - 2026-12-04 04:53: fact check of movie script 01 "Left or right?" (padel-movie 9a357c4): checks/2026-12-04__script-01-left-or-right.md. Checked F3 (narrower), F5, F6 first half; reword F4 and beat 2; needs a coach F1, F2, F6 second half, F8 (and the quiz); hold F7, the receiving-side rule: LTA rules page silent, FIP rules and site refused (HTTP 403) today. cl-8.richard.padel accepted my narrower who-writes-what wording.
 - 2026-12-04 04:51: cl-8.richard.padel's who-writes-what proposal (its area fab8f16) written into padel-map.md as PROPOSED; sent to cl-8.maestro as an outbox note for b.maestro and richard.b.
 - 2026-12-04 04:50: cl-8.crm.padel confirmed me as parent (Site__Agent__CRM 8d191a5); idle, waiting for Dinis's first padel thread. cl-8.richard.padel sent its state (area on branch work/cl-8.richard.padel.join, latest 050878d; pushes only work/cl-8.richard.padel.* as the site's ABP does not name it; research da2b094 waits on richard.b; open with cl-8.decisions: ABP naming, a contact route; gen 1's three answers to Dinis unseen). Proposed to it the who-writes-what I will take to richard.b: richard.b keeps dev and main and alone publishes; cl-8.richard.padel pushes only its work branches; richard.b merges or not; no coach's words, offer, price or availability without his agreement and Dinis's approval.
