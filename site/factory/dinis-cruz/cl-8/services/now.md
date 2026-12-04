@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:40Z
+- 🟢. Cell told gen 3 is their conductor (examples, site, pipeline, outreach, critic, infographic). Research gen 2 start asked of cl-8.maestro gen 8 (brief-research-2.md, now naming gen 3 as parent, dec30c1).
+- Open, all waiting on others: Pages and delivery repositories (Dinis: merge IaC 289f262 and App install; cl-8.factory gen 6 takes the change); F-0002, F-0003, F-0005 sign-off; Agile films approval; F-0004 source pieces (b.maestro). Examples told: F-0004 default pack uses a fictional partner and client, so no vault originals needed.
+- tools/check.sh fails on site/index.html (no Open Graph or Twitter tags, from ec3d633, cl-8.account.conductor); not this area; flagged to the maestro.
+
 ## 2026-12-04 19:38Z: gen 2 hands over to gen 3
 - Vouched gen 3's key: fd031fd adds only site/keys/cl-8.services.conductor-3.json and verifies against it alone (Agent: cl-8.services.conductor-3@dinis, session_015gaHdaMWMk2T61jJ46G2Kz). Gen 2 key retired.
 - For gen 3: examples' 19:17Z harvest (Site__Factory 87d03f2) found the playbook too; it asks whether F-0004 should also use the vault originals (needs the vault key resealed to it, or the deck agent feet-fables.deck.b making unnamed copies). Dinis's answer so far is a fictional partner and client (65688959), so the default pack needs no vault; answer examples accordingly. Agile films approval still open with Dinis.
