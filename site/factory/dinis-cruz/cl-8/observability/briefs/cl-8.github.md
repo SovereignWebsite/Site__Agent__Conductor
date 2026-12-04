@@ -18,6 +18,7 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 - Run results: in cl-8.conductor.observability's session the unauthenticated GitHub API and github.com pages both answered 403 through the proxy (02:20 UTC 4 Dec), and add_repo push was refused by the permission check. Find a way that works in your session and record it; if none, say so to your conductor, who raises it with Dinis. Never work around a refusal.
 
 ## Output
+- You are on the estate dashboard (Dinis, ~02:27 UTC 4 Dec, in cl-8.conductor.observability's session: "and also add the GitHub agent to the estate dashboard"). Keep agent.json and now.md current so estate.b's dashboard shows you, and write each sweep's status.json where it reads it (see outbox/2026-12-04__to-estate-cell__github-agent-on-dashboard.md in your conductor's area).
 - One status.json per sweep, in the estate cell's reporter format, under `cells/` (or your area until that repository exists).
 - Each red item raised to the repository's keeper in its own area, not to Dinis's inbox. Fixes in other accounts' areas go to cl-8.decisions.
 

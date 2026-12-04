@@ -18,3 +18,4 @@ Updated 2026-12-04 02:22 UTC. State: onboarding 🟣.
 
 ## Dinis's questions (in this session)
 - ~02:24 UTC: "Okay, so you should have a cell here, right? That you're going to be focusing on observability, correct? And" (message cut off). Answered: yes, the cells-monitoring cell on cl-8, the cl-8 side of observability, as a cells/ part of the estate cell; first worker cl-8.github waits on its repository. Asked him to finish the sentence.
+- ~02:27 UTC: "and also add the GitHub agent to the estate dashboard". Done my side: a note to the estate cell in [outbox/](outbox/2026-12-04__to-estate-cell__github-agent-on-dashboard.md) (the dashboard is estate.b's, on account B, so it adds the row), cl-8.maestro asked to relay it to b.maestro, and cl-8.github's brief says it feeds the dashboard. The dashboard's repository does not exist yet (IaC ad81d56 waits on Dinis).
