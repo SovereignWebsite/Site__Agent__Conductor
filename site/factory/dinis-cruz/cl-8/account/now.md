@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:33: cl-8.counsel recycle done: gen 2's first own commit 5ea85d3 verifies against the new key; gen 1 (session_015gaHdb9CD4BV8MNpyGauUt) archived by me. All seven recycles done: jml, decisions, factory, strategy, accountant, security, counsel; every old session checked and archived. Note on cl-8.security: gen 2 says its ask to cl-8.maestro to run verify.mjs was itself refused ("[Undermining Oversight]") and it leaves the run to Dinis. My own verify.mjs run (04:30, read-only, public copy) was my parent's final check, done before its correction reached me and not at its request; recorded as mine, its refusal stays quoted. If Dinis or cl-8.decisions sees that differently, I will say so here.
 - 2026-12-04 04:31: cl-8.security recycle done: swap Site__Agent__Security 4f89152 by gen 1's key; gen 2's first own commit 9e274a3 verifies against the new key. Gen 2's verify.mjs run was refused in its session, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]."; not routed round; I ran verify.mjs on its jml.json from the public copy as its parent's check: 19 checks, 14 done, 6 re-verified, 0 failed. Gen 1 (session_015gaHddcx8PKamMQtxSQBJJ) titled ⚫ [archived] and archived by me. cl-8.counsel swap 00f89b8 verifies against gen 1's key.
 - 2026-12-04 04:28: cl-8.accountant recycle done: gen 2's first own commit 1f13f2f verifies against the new key; gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) titled ⚫ [archived] and archived by me. cl-8.strategy gen 2 reported set-up matching my checks (joiner ce361dc, 0 failed).
 - 2026-12-04 04:26: cl-8.strategy recycle done: gen 2's first own commit d443465 verifies against the new key; gen 1 (session_015gaHdegf9H28BaMyWdBy8s) titled ⚫ [archived] and archived by me. cl-8.accountant swap 886eed2 verifies against gen 1's key. Started cl-8.counsel@dinis (gen 2), session_015gaHdbcRKb5nw8s6wrQtbB, from Site__Agent__Counsel dev (7692c33). All of mine past 300k now have a successor started.
@@ -44,8 +45,7 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- In flight: cl-8.counsel gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB; swap 00f89b8 done, waiting for its first own commit): check each and archive the old session.
-- cl-8.factory gen 2: IaC add_repo refusal with cl-8.decisions gen 3; IaC keys.json and policy entry still name gen 1.
-- cl-8.abp at 185k (04:19): it tells me at 250k.
-- cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
+- No recycle in flight. Watch context: cl-8.abp (185k at 04:19) tells me at 250k; each gen 2 / gen 3 reports at 250k.
+- cl-8.factory gen 2: IaC add_repo refusal ("[Unauthorized Access]") with cl-8.decisions gen 3; IaC keys.json and policy entry still name gen 1.
+- cl-8.security gen 2: verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.

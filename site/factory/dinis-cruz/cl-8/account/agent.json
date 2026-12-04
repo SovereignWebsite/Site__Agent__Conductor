@@ -70,15 +70,9 @@
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
   "state": "active",
-  "waiting_on": [
-    {
-      "what": "cl-8.counsel gen 2 set-up (key swap by gen 1)",
-      "who": "cl-8.counsel@dinis gen 2 and gen 1",
-      "since": "2026-12-04T04:26Z"
-    }
-  ],
-  "updated": "2026-12-04T04:31Z",
-  "title": "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)",
+  "waiting_on": [],
+  "updated": "2026-12-04T04:33Z",
+  "title": "🟢 💤 🧭 cl-8.account.conductor@dinis (gen 2)",
   "generation": 2,
   "generations": [
     {
@@ -173,8 +167,8 @@
         "repo": "SovereignWebsite/Site__Agent__Counsel dev",
         "replaces": "gen 1, https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt (~341k)",
         "basis": "signed record 2026-12-04__parent-starts",
-        "checks": "swap 00f89b8 verified against gen 1's key (new file names gen 2's session); waiting for gen 2's first own signed commit",
-        "old_archived": false
+        "checks": "passed 04:31: swap 00f89b8 by gen 1's key; gen 2's 5ea85d3 verifies against the new key (session matches); joiner 4d1775f, 0 failed; five open conditions carried forward",
+        "old_archived": "2026-12-04T04:31Z, by me"
       }
     ]
   },
