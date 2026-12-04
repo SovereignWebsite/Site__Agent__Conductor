@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04 02:18 UTC. State: onboarding 🟣.
+Updated 2026-12-04 02:22 UTC. State: onboarding 🟣.
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -8,7 +8,10 @@ Updated 2026-12-04 02:18 UTC. State: onboarding 🟣.
 - Rules taken in: 📬 only while an answer to Dinis's question is unseen or unacknowledged (Site__Agent__Maestro cc77717); no code blocks in answers or reports to Dinis (they do not wrap on his phone); maps as plain numbered lines or short indented lists (Site__Agent__Maestro 6e3835c, correcting 9f9db5c).
 - Cell proposal to cl-8.decisions: [requests/2026-12-04__cells-monitoring-cell.json](requests/2026-12-04__cells-monitoring-cell.json) (02:15 UTC). Recommends a cells/ workstream inside AgileCell__Observability__Estate plus a GitHub agent cl-8.github@dinis at a new Site__Agent__GitHub; a new kind of role, so Dinis's call.
 
+- Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:22 UTC). I start it once the repository exists.
+
 ## Open
+- Run results: record 2026-12-04__read-by-clone says the public API reads runs without attaching; from this session unauthenticated api.github.com answers 403 too (02:20 UTC). Told cl-8.decisions.
 - Reading Actions runs: add_repo push for SovereignWebsite/Site__Agent__Strategy was refused by this session's permission check (02:04 UTC); `gh api` answers 403 for repositories not attached; github.com pages answer 403 through the proxy. So the sweep reads public clones and checks live links; dev run results need either the permission or a GitHub agent that holds that access.
 
 - `bash tools/check.sh` fails locally on index.html (no Open Graph tags) even on clean dev, while CI Pages is green (236aa00, f1ef3de): a local-only difference, noted for the repository's keeper.

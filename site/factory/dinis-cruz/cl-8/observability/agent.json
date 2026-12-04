@@ -29,20 +29,40 @@
     ],
     "refusals": "add_repo push for SovereignWebsite/Site__Agent__Strategy refused by the session's permission check (auto mode classifier), 02:04 UTC: so this session cannot read Actions runs of other repositories (gh api answers 403 for any repository not attached)"
   },
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-8.github@dinis",
+      "home": "SovereignWebsite/Site__Agent__GitHub (to be created)",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.github.md",
+      "state": "approved (record 2026-12-04__github-agent); waits on the repository"
+    }
+  ],
   "state": "onboarding",
   "waiting_on": [
     {
-      "what": "a way to read Actions runs across the estate (add_repo push is refused here; github.com pages answer 403 through the proxy)",
-      "who": "Dinis Cruz (permission rule for add_repo, or a GitHub agent that holds that access)",
-      "since": "2026-12-04T02:04Z"
+      "what": "SovereignWebsite/Site__Agent__GitHub requested from IaC",
+      "who": "cl-8.factory@dinis (session_015gaHddopy7Uj8n2ps4xuff)",
+      "since": "2026-12-04T02:22Z"
+    },
+    {
+      "what": "a way to read Actions run results: unauthenticated api.github.com answers 403 through this proxy too (02:20 UTC), contrary to record 2026-12-04__read-by-clone's note",
+      "who": "cl-8.decisions, then Dinis",
+      "since": "2026-12-04T02:20Z"
     }
   ],
-  "updated": "2026-12-04T02:06Z",
+  "updated": "2026-12-04T02:22Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
       "from": "Dinis, ~02:01 UTC 4 Dec, in cl-8.maestro's session (relayed in my start prompt)"
+    }
+  ],
+  "decisions": [
+    {
+      "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__github-agent.json",
+      "commit": "67b5f1d",
+      "checked": "signature verified against site/keys/cl-8.decisions.json; authority dinis-direct, event 0f76e41f read at source with get_event (02:13:01Z, ios), 02:20 UTC",
+      "says": "cl-8.github@dinis at Site__Agent__GitHub (via cl-8.factory and IaC); cells/ inside AgileCell__Observability__Estate (option b, correctable); read other repositories by cloning"
     }
   ]
 }
