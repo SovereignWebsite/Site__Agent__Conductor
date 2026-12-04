@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:43: context 228k (get_session): handover written in restart.md (gen 4 section) ahead of ♻️ at 250k. Observability sweep 11:41Z (via cl-8.maestro gen 4): my title showed ▶️ while idle, now 🟢 ⏳; asked studio, hub and richard-keeper gen 2 to drop the text after the name in their titles. "Unpushed work" on my session is a stale local branch of someone else's cl-4 commits from the clone (renamed old-local-dev-cl4, not pushed, not mine); my work is all on dev.
 - 2026-12-04 11:29: richard-keeper gen 1's key marked retired by gen 2: Site__Sport__Padel__Richard 81848b1, only "status" active to retired, verified against gen 2's key alone. Oscar round 35 (Site__Sport__Padel__Oscar 60090de) takes the studio's four notes; offer texts wait for Oscar; ~192k; no reseal.
 - 2026-12-04 11:28: cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug) says gen 3 is ♻️ and I report to gen 4. Checked: Site__Agent__Maestro 338c805 adds only site/keys/cl-8.maestro-4.json, naming that session, and verifies against that key alone (ECDSA SHA256:p9blYaoGvLcEKNZhn9vYGowneqMzdvIIekMTrltvp/A). Reporting line now gen 4.
 - 2026-12-04 11:26: studio gen 2 reviewed Oscar's round 34 (Site__Sport__Padel 8eac590, docs/studio/reviews/2026-12-04__oscar-round-34.md; its report): all six fixes hold; five suggestions, advice only (offer 3's picture vs "in the gym"; twin stills on offers 1 and 2; Poster wide-screen text; drill-card kicker wrap and contrast; offer texts need Oscar's own facts via Dinis). Sent to cl-8.padel.oscar; nothing about Oscar published.
