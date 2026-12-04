@@ -1,0 +1,19 @@
+{
+  "agent": "cl-8.conductor.observability@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcCVfyg5FyA6KZPGQ7",
+  "status": "retired",
+  "fingerprint": "sha256:90ebd6329640604f",
+  "signing_fingerprint": "sha256:d4b3fba1e2d8bafa",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOz/ySti5ym6fGp6cHI0e51w+b7bbRRHgPa0Qx1g3LbEInWRPMcQYYugYhyh7ioBII2PzZjzSX/atr1gqD8Auik=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAr0OvzAXFuUMBkM27xL2L\nGUVVLiYvmISj65RB8nRN3OuvR9LYs3jkUC9KsEO52hMcB59Y5T8MHDAkavIHITOt\nAexoJndsDZmaGqDJQFm1xdHX02r9bkvE8QOyVkKFz2xwMtVe+T4ExLfIMnnCAoQC\ntAtlEG6DmTiIZWiUWUdLGNKmBDpdkIjW3H3RoZWPW1Vz1RxV6WfaW0ycNyw4rDhG\nv20jc6tms+7IpW4htQiVk+BGOC8HXnIfwMSt4XNCUM9R/YXioefM58gE9+SLkxej\nhyn/A+CS8gu+rHe03w2U/Sz3nqsPaAyv2tTbUP7no1TjQQdLlLanx8gSPxa8066o\nlLNw6JvFuUQrjfp+UeX71LbyYNNWrmrEprCM2Mk9LzY6Gpr2URPvZPkNj0Bmaa9k\nFgAnUDQRwOJLuuC/whp7tTTIFsQSU3My0QpozZZymkp0w3HmRJlrM9RwSSHCuZvI\n5YTOBaDxIJOx1rs1hd62HA6/WCXjk2nSVIaOKKCCB0uCvtHkkmKkKY/TIwPif5M+\n4Yw3Ih3xrhI6hTO6lxmG2N9eR1azF1FkWWOcrHURo+lMLU/Mrdt1tENvd0YA1Pu3\nWIukkaOtgrHucv5P4Z4TqvnktT6OqlALzTEDDaCul+72VFipNJWjogp+hc30R4Pl\nQ+AS/81hC3iBPlLQW5bLx+sCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE7P/JK2LnKbp8anpwcjR7nXD5vttt\nFEeA9rRDHWDctsQidZE8xxBhi6BiHKHuKgEgjY/NmPNJf9q2vWCoPwC6KQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-conductor-observability-sovereignwebsite",
+    "fingerprint": "sha256:90ebd6329640604f",
+    "signing_fingerprint": "sha256:d4b3fba1e2d8bafa"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-04T18:56:00Z",
+  "retired_note": "Gen 5 key, replaced by gen 6 in be85b93; kept so gen 5 commits verify without history."
+}
