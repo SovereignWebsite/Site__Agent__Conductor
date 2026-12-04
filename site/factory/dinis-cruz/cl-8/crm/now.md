@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 03:49 UTC 4 Dec: slice 2a on dev
+- Landed by the keeper: tasks and initiatives create/edit/delete with history and tombstones (917f7f9, site/app 84c55de), reviewed against the record's item 2, all checks green. Requesters' note crm/notes/2026-12-04-pages-slice-2-tasks-initiatives.md; relay to account b asked of cl-8.maestro. Next: slice 2b (edit and delete for comments, blockers, call requests) after it is shown.
+
 ## 03:41 UTC 4 Dec: slice 2a with the keeper
 - cl-8.crm.vault-share: slice 2 split as allowed; this part covers tasks and initiatives (create a task from an initiative page, edit both, delete as a recoverable tombstone with Restore, history of who, when and which fields) on Site__Tool__CRM work/crm.vault-share.crud 917f7f9; tests pass; requesters' note in the same commit. With the keeper. Comments, blockers and call requests (edit and delete) are a later slice.
 
