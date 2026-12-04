@@ -1,0 +1,40 @@
+{
+  "agent": "cl-8.conductor.observability@dinis",
+  "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+  "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/observability/",
+    "why": "the agent's own role repository"
+  },
+  "needs": [
+    {
+      "repo": "every repository swept",
+      "access": "push (for gh api Actions runs)",
+      "why": "read dev Actions results",
+      "state": "refused for Site__Agent__Strategy, 02:04 UTC (permission check); read via git proxy works for public repositories"
+    },
+    {
+      "repo": "the cell repository (to propose)",
+      "access": "push",
+      "why": "the cell's work",
+      "state": "not yet named"
+    },
+    {
+      "repo": "a GitHub agent's own repository (to propose)",
+      "access": "push",
+      "why": "the GitHub agent",
+      "state": "none exists"
+    }
+  ],
+  "cell": "Cells monitoring",
+  "setup": [
+    "agent_repo attached at creation",
+    "bash tools/setup-signing.sh (sgit)",
+    "first commit: site/keys/cl-8.conductor.observability.json only (236aa00)",
+    "area and index entry",
+    "JML joiner: jml.json and jml.txt"
+  ],
+  "status": "key 236aa00; area and JML this commit",
+  "updated": "2026-12-04T02:06Z"
+}

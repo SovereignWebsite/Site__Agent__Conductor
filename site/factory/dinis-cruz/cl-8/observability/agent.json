@@ -1,0 +1,48 @@
+{
+  "agent": "cl-8.conductor.observability@dinis",
+  "name": "cl-8.conductor.observability",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Cells monitoring (cl-8 side of estate observability)",
+  "role": "Conductor of the cells-monitoring cell on account cl-8: sweeps the estate's dev runs and broken links, raises each to its owner, proposes the cell and a GitHub agent, and starts the cell's workers on a signed cl-8.decisions record or Dinis's word in this session. Does not do the workers' work.",
+  "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+  "started": "2026-12-04T02:02Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "basis": "Dinis, 4 Dec 2026 ~02:01 UTC, in cl-8.maestro's session: \"do we have a GitHub agent, which I think we should add to that observability and that sort of status agent, because I think we need that cell now ... In fact, we need a cell for cells monitoring, right?\""
+  },
+  "reports_to": "cl-8.maestro@dinis",
+  "works_alongside": "b.maestro's estate observability cell AgileCell__Observability__Estate (estate.b, reporter.b), and cl-8.observability@dinis (Site__Agent__Observability), per cl-8.decisions record 2026-12-04__estate-liaison",
+  "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
+  "key": {
+    "where": "site/keys/cl-8.conductor.observability.json (this repository, 236aa00)",
+    "fingerprint": "sha256:22a7f964678b1044",
+    "signing_fingerprint": "sha256:25ec1a5cff4026f9",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
+    "read_only": [
+      "every public SovereignWebsite, PrompTugal, AgentiCCells and SGit-AI repository, cloned through the git proxy for the sweep"
+    ],
+    "refusals": "add_repo push for SovereignWebsite/Site__Agent__Strategy refused by the session's permission check (auto mode classifier), 02:04 UTC: so this session cannot read Actions runs of other repositories (gh api answers 403 for any repository not attached)"
+  },
+  "cell": [],
+  "state": "onboarding",
+  "waiting_on": [
+    {
+      "what": "a way to read Actions runs across the estate (add_repo push is refused here; github.com pages answer 403 through the proxy)",
+      "who": "Dinis Cruz (permission rule for add_repo, or a GitHub agent that holds that access)",
+      "since": "2026-12-04T02:04Z"
+    }
+  ],
+  "updated": "2026-12-04T02:06Z",
+  "asks": [
+    {
+      "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
+      "from": "Dinis, ~02:01 UTC 4 Dec, in cl-8.maestro's session (relayed in my start prompt)"
+    }
+  ]
+}
