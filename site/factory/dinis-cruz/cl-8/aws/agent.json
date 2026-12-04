@@ -47,7 +47,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "active (the one kept, pending Dinis's confirmation): no new builds or deploys; keeps its Lambda design in sync with the other accounts' Lambda design"
+      "state": "paused 02:23 UTC 4 Dec (green, \u23f8\ufe0f); b.aws.broker comparison in its now.md (Site__Agent__AWS fceb428)"
     },
     {
       "agent": "cl-8.aws.iam@dinis",
@@ -73,7 +73,7 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "active; cell paused except cl-8.aws.lambda (Dinis, ~02:16 UTC 4 Dec)",
+  "state": "waiting on Dinis (\u23f3); whole AWS cell paused and green",
   "waiting_on": [
     {
       "what": "the rest of Dinis's 14:58 message (ended on \"And\"); his word on any further cl-8 AWS roles",
@@ -91,5 +91,5 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T02:17Z"
+  "updated": "2026-12-04T02:23Z"
 }
