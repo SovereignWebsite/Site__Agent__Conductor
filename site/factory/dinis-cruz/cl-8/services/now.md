@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:27Z: deliverables as mini repos; F-0004 source found
+- Dinis in my session (~19:2xZ) gave https://studio.agents.sovereignweb.site/productions/partner-pitch/ (the partner pitch playbook, anonymised, Site__Agent__Studio 7163d02) and asked for default packs as a deliverable, and "mini websites, mini repos for every one of these deliverables ... self-contained", with a reusable website. Plan: deliverable-repos.md (this area).
+
 ## 2026-12-04 19:05Z
 - Daily harvest set by examples on Dinis's own word in its session (~18:50Z, "Yes, please do the daily harvest"): scheduled task trig_01AkpEFU6hq77ZDpLQvwND8v, 19:17 UTC daily; three levels (Everything, Made today, Released) in team/examples/levels.md; day pages site/examples/days/ (draft); private repos counted, not named (withheld.txt). Site__Factory 1390f4a, 63cde21.
 - Pages: cl-8.factory has IaC push (Dinis 18:55Z); change on IaC work/cl-8.factory-external-pages 289f262; needs Dinis's merge and the factory App on SovereignWeb-Site.
