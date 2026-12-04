@@ -32,13 +32,26 @@
       "SovereignWebsite/Site__Agent__Strategy (map)",
       "SovereignWebsite/Site__Agent__Decisions (records, keys)"
     ],
-    "to_request": [
-      "SovereignWeb-Site/Site__Factory (proposed name)",
-      "SovereignWeb-Site/Factory__Requests (proposed name)"
-    ],
-    "gap": "No SovereignWeb-Site repository visible to this session (list_repos, 11:53Z); the Claude GitHub App is not on that organisation (only agenticcells-site-factory, per the map 0d)"
+    "to_request": [],
+    "gap": "Site__Factory: needs public visibility, Pages (Actions) and default branch dev; settings writes refused via my session (asked cl-8.decisions and cl-8.account.conductor for cl-8.factory, 12:00Z)",
+    "owned": [
+      "SovereignWeb-Site/Site__Factory (created 11:57Z on Dinis's word; private; push; dev 761ecd7)"
+    ]
   },
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-8.services.site@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC",
+      "work": "F-0001 the Factory website"
+    },
+    {
+      "agent": "cl-8.services.infographic@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy",
+      "work": "F-0002 infographics about the Factory (OpenRouter)"
+    }
+  ],
   "works_with": {
     "intake_delivery": "cl-8.send.conductor (session_015gaHdau1wC43cgN1Ns3JUv)",
     "compute": "cl-8.aws.conductor (session_015gaHdeQDC5PR1nZiS9cSMY)",
@@ -46,19 +59,19 @@
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF)"
   },
-  "state": "active (gen 1): set up; plan pushed",
+  "state": "active (gen 1): Dinis's direct instruction ~11:56Z; environment seeded; two agents working",
   "waiting_on": [
     {
-      "what": "Claude GitHub App on SovereignWeb-Site (select repositories); repository names; three open questions (outside requesters private, who signs off, static intake)",
-      "who": "cl-8.decisions gen 5",
-      "since": "2026-12-04T11:55Z"
+      "what": "Site__Factory public, Pages on (Actions), default branch dev",
+      "who": "cl-8.decisions gen 5; cl-8.factory via cl-8.account.conductor",
+      "since": "2026-12-04T12:00Z"
     },
     {
-      "what": "the two SovereignWeb-Site repositories",
-      "who": "cl-8.factory via cl-8.account.conductor, once names are agreed",
+      "what": "host name factory.sovereignweb.site (not settled; not published) and its DNS record",
+      "who": "cl-8.decisions, then Dinis",
       "since": "2026-12-04T11:55Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T11:55Z"
+  "updated": "2026-12-04T12:01Z"
 }
