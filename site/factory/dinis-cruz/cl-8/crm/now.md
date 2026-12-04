@@ -1,5 +1,11 @@
 # cl-8.conductor.crm: now
 
+## 11:28 UTC 4 Dec: what blocks CRM email today (asked by cl-8.maestro gen 4)
+- cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug, key Site__Agent__Maestro 338c805, created by gen 3; checked) relays Dinis (gen 3's session, event 8e1470d5, 11:23:55Z): "And of course, together with this, we now also get the CRM to have and get the team to start to send that and send the email." Material, relayed. Asked: what blocks sending today, with commits.
+- Built and on Site__Tool__CRM dev (cl-8.crm.email gen 1, landed by keeper): Outbox runs the Gmail tool's own send.js rules before sign-off (8150b9d, merge 758523a); signoff.mjs pinned at Site__Tool__Google__Gmail e31d4c2 with hash test (41a3575); no recorded basis, no draft (54bfb14, site 423f0df).
+- Blocks, all unchanged since 03:26 UTC (email's now.md, Site__Agent__CRM 761972a): four with Dinis (in cl-8.decisions' digest, 51a99d2): which bases for email count (with counsel); an unsubscribe route; the sending mailbox and whose key is pinned; ABP line C9 (signed batches sent for real). One on the Gmail side: the Outbox to Signed batch hand-off (#vault=&batch=) is a proposal needing a panel block with security review (Site__Agent__Mail b7a2da1); Site__Tool__Google__Gmail dev 38b8567 does not read it, and the tool is demo on synthetic mail. No signed record on any of these in Site__Agent__Decisions.
+- Answered cl-8.maestro gen 4. Email worker stays 💤 (120k); I start nothing on a relay.
+
 ## 11:22 UTC 4 Dec: trailer refusals: no ask needed
 - GitHub Actions on dev: Signers failed only on the runs for 4b05850 and fa5148c; every later Signers run is green (7db2a2b on). Pages is not gated on Signers and deployed fa5148c successfully. Nothing stays red, so, as cl-8.maestro gen 3 said (11:22 UTC), no override ask to cl-8.decisions. Cause: the start prompt's trailer form (cl-8/learnings.md lesson 33, 9787807).
 
