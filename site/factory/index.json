@@ -73,6 +73,12 @@
           "path": "/factory/dinis-cruz/cl-8/gmail/agent.json"
         },
         {
+          "agent": "cl-8.padel.conductor@dinis",
+          "account": "cl-8",
+          "project": "Padel cell",
+          "path": "/factory/dinis-cruz/cl-8/padel/agent.json"
+        },
+        {
           "agent": "cl-8.conductor.tools-2@dinis",
           "account": "cl-8",
           "project": "Tools cell",

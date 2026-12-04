@@ -1,0 +1,26 @@
+{
+  "agent": "cl-8.padel.conductor@dinis",
+  "session": "https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
+  "agent_repo": {"repo": "SovereignWebsite/Site__Agent__Conductor", "access": "push", "area": "site/factory/dinis-cruz/cl-8/padel/", "state": "attached at creation, dev"},
+  "needs": [
+    {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read", "why": "rules, my brief, status, media queue, outbox to b.maestro", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Agent__Decisions", "access": "read", "why": "signed cl-8 records", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Agent__ABP", "access": "read", "why": "JML standard and verify.mjs", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Agent__CRM", "access": "read", "why": "cl-8.crm.padel's area", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Sport__Padel", "access": "read", "why": "padel hub, studio, tactics, sourced facts", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Sport__Padel__Oscar", "access": "read", "why": "coach site", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Sport__Padel__Richard", "access": "read", "why": "coach site", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Sport__Padel__Dima", "access": "read", "why": "coach site", "state": "cloned depth 1, no attach"},
+    {"repo": "SovereignWebsite/Site__Template__Sport__Padel-Coach", "access": "read", "why": "coach site template", "state": "cloned depth 1, no attach"}
+  ],
+  "cell": "Padel",
+  "setup": [
+    "agent_repo as source_url at creation",
+    "bash tools/setup-signing.sh <agent> <session> (sgit)",
+    "first commit: site/keys/<name>.json only",
+    "area: agent.json, now.md, role.md, restart.md, setup.json, jml.json, padel-map.md, index entry",
+    "read the rest by git clone --depth 1"
+  ],
+  "status": "set up 4 Dec 2026",
+  "updated": "2026-12-04T04:41Z"
+}
