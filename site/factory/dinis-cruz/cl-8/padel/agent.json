@@ -20,7 +20,7 @@
     "where": "site/keys/cl-8.padel.conductor-3.json (this repository, b7a0cfb)",
     "signing_fingerprint": "sha256:08383971247b47d1",
     "note": "A session key; numbered name as earlier keys are published.",
-    "vouched_by_gen2": "requested 2026-12-04T05:45Z"
+    "vouched_by_gen2": "2026-12-04T05:44Z, commit d430c85 (verified against gen 2 key alone)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
