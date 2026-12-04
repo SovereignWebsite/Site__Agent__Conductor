@@ -5,7 +5,7 @@
   "account": "cl-8",
   "cell": "CRM",
   "session": "https://claude.ai/code/session_015gaHdbTvr2EMXtmrerPnpw",
-  "at": "2026-12-04T14:05Z",
+  "at": "2026-12-04T13:54Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "Generation 5 of cl-8.conductor.crm@dinis (title name cl-8.crm.conductor@dinis), taking over from gen 4 (https://claude.ai/code/session_015gaHdc2ZP2gJ3QKeyGGoFA, handover at the top of now.md, 3e1cd47), started by cl-8.maestro@dinis gen 7 (session_015gaHdd8cYVGbL6zq3HK43A). Signs as cl-8.conductor.crm-5@dinis (restart.md step 1: a new name, so a new key file).",
   "checks": [
