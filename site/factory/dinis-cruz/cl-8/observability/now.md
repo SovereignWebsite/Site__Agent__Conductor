@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T13:58:34Z (times from date -u). State: active 🟢, gen 5 (session_015gaHdcCVfyg5FyA6KZPGQ7).
+Updated 2026-12-04T14:05:46Z (times from date -u). State: active 🟢, gen 5 (session_015gaHdcCVfyg5FyA6KZPGQ7).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T13:58:34Z (times from date -u). State: active 🟢, gen 5 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T14:05:46Z: cl-8.reporter gen 1 set up: key Site__Agent__Observability 4ddc36c (only site/keys/cl-8.reporter.json; verified by clone with ssh-keygen, signing sha256:537c6baba5b779b1). Run 1 is local commit 409aeb4, not pushed, with cl-8.security gen 4 (session_015gaHddtDeh6DyGY2xuXJ6p) for review. Told it: record condition (3) also needs Dinis's review before anything public, and its dev is public, so it holds after security's yes; I then route to cl-8.decisions for Dinis.
 - 2026-12-04T13:58:34Z: gen 5 took over (session_015gaHdcCVfyg5FyA6KZPGQ7), started by cl-8.maestro gen 7 on record parent-starts (b18d8aa). Key: gen 4 replaced site/keys/cl-8.conductor.observability@dinis.json with mine in 17690c7 (signed by gen 4's key sha256:5383d2ccb652c5fe; verified with ssh-keygen against the file before it); gen 4 retired as -gen4.json. Waiting: cl-8.reporter gen 1's key commit and first report; item 11 with Dinis.
 - 2026-12-04T13:56:42Z: record cl-8-reporter re-signed in 40ca9bc (times now commit times, at 13:54:36Z); re-verified, only the two times changed. Gen 4 at about 232k: ♻️, restart.md for gen 5; asked cl-8.maestro gen 7 to start it.
 - 2026-12-04T13:55:45Z: cl-8.reporter gen 1 started, session_015gaHdaTyo6r68iNpZYKicw, from Site__Agent__Observability dev. Told cl-8.maestro gen 7 (session id and source), cl-8.decisions and cl-8.observability gen 3. Waiting for its key commit and first report.
