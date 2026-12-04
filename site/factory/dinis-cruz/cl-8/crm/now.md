@@ -16,7 +16,7 @@
   |-- cl-8.maestro ...... cl-8 liaison to the observability cell
   '-- here .............. more of cl-4's CRM queue on this cell?
  Landed on Site__Tool__CRM dev: PR #2 fix, Gmail rules, share e2e test, read-only line (all green)
- With the keeper: vault-share's leak-scan fix 0ee5d2d (misses 6 per million, was ~16,000; test 4 0/15000)
+ Landed 02:04 UTC: leak-scan fix 0ee5d2d (all green, 0 misses in 5000). Keeper queue empty.
 ```
 
 ## 01:58 UTC 4 Dec 2026: read-only line landed; leak-scan gap to vault-share
