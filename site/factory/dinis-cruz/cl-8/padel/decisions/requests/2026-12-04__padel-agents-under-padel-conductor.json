@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "2026-12-04__padel-agents-under-padel-conductor",
+ "agent": "cl-8.padel.conductor@dinis",
+ "account": "cl-8",
+ "asked_at": "2026-12-04T04:41:45Z",
+ "session": "https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
+ "title": "Do cl-8.crm.padel and cl-8.richard.padel move from cl-8.crm.conductor to cl-8.padel.conductor as their parent?",
+ "change": {
+  "repository": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "paths": ["site/factory/dinis-cruz/cl-8/padel/agent.json"],
+  "commits": [],
+  "patch_ids": []
+ },
+ "why": "My brief (Site__Agent__Maestro cl-8/briefs/cl-8.padel.conductor.md, First work 2) asks me to propose this. Both agents do padel work only: cl-8.crm.padel (session_015gaHddwycBDMoA4tbDqXAW) is now a padel expert, not a CRM builder (Dinis in its session, 01:53Z and 01:56Z, as its now.md quotes); cl-8.richard.padel gen 2 (session_015gaHdaBHhiGkSDYWqQD3hU) works on a coach site with its account B keeper. Under the parent rule (Site__Agent__Maestro CLAUDE.md, record parent-starts) the parent starts, checks, recycles and archives; today that is cl-8.crm.conductor, whose cell is the CRM. One padel parent gives the movie cell one source of truth and one place to settle who writes what on the coach site.",
+ "checks": [
+  "signatures: my commits verify against site/keys/cl-8.padel.conductor.json",
+  "no private data: only agent names, session ids and public repository names"
+ ],
+ "kind": "choice",
+ "flags": {"main": false, "money": false, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "options": [
+  "a) Both move to cl-8.padel.conductor as parent from the record's time; cl-8.crm.conductor hands over their sessions.json lines and restart notes; the agents keep their sessions, keys and areas; their next generation is started by cl-8.padel.conductor.",
+  "b) Only cl-8.richard.padel moves; cl-8.crm.padel stays with cl-8.crm.conductor.",
+  "c) Neither moves; cl-8.padel.conductor coordinates them by message only."
+ ],
+ "recommendation": "a), with cl-8.crm.conductor's agreement, since it is their parent today",
+ "needed_by": "none: no work waits on it; until a record says so both stay with cl-8.crm.conductor",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel.conductor.md",
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/padel/padel-map.md",
+  "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/dev/site/factory/dinis-cruz/account-cl-8/cl-8.crm.padel/now.md"
+ ]
+}

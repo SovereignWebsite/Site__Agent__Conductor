@@ -24,18 +24,37 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
-    "read_by_clone": ["Site__Agent__Maestro", "Site__Agent__Decisions", "Site__Agent__ABP", "Site__Agent__CRM", "Site__Sport__Padel", "Site__Sport__Padel__Oscar", "Site__Sport__Padel__Richard", "Site__Sport__Padel__Dima", "Site__Template__Sport__Padel-Coach"],
+    "read_by_clone": [
+      "Site__Agent__Maestro",
+      "Site__Agent__Decisions",
+      "Site__Agent__ABP",
+      "Site__Agent__CRM",
+      "Site__Sport__Padel",
+      "Site__Sport__Padel__Oscar",
+      "Site__Sport__Padel__Richard",
+      "Site__Sport__Padel__Dima",
+      "Site__Template__Sport__Padel-Coach"
+    ],
     "refusals": "none so far"
   },
   "sibling": {
     "agent": "cl-8.padel-movie.conductor@dinis",
-    "session": "not yet known (cl-8.maestro will send it)",
+    "session": "https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA",
     "relation": "I am its source of truth on padel facts, tactics, coaches and who reshares what"
   },
   "cell": [],
   "state": "active",
   "waiting_on": [
-    {"what": "padel-movie cell's session id", "who": "cl-8.maestro@dinis", "since": "2026-12-04T04:37Z"}
+    {
+      "what": "decision on whether cl-8.crm.padel and cl-8.richard.padel move under me (decisions/requests/2026-12-04__padel-agents-under-padel-conductor.json)",
+      "who": "cl-8.decisions@dinis",
+      "since": "2026-12-04T04:42Z"
+    },
+    {
+      "what": "first scripts to fact-check",
+      "who": "cl-8.padel-movie.conductor@dinis",
+      "since": "2026-12-04T04:42Z"
+    }
   ],
-  "updated": "2026-12-04T04:40Z"
+  "updated": "2026-12-04T04:42Z"
 }
