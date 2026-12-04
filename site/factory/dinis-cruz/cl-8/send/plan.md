@@ -18,7 +18,7 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
 
 ## 3. Billing: pay per use
 - Exists: Stripe checkout, then an encrypted access token with N uses held in the browser; one upload records one use (Service__Access_Token, Routes__Tokens).
-- Dinis: "the one we introduced in the newspaper, which is the whole pay per use". The newspaper source is not yet found: asked of cl-8.account.conductor (cl-8.strategy, cl-8.accountant). Prices only from his words.
+- Dinis: "the one we introduced in the newspaper, which is the whole pay per use". Most likely source (found by cl-8.decisions gen 5, read by me 11:33Z): the SGit Newsroom article "Liquid content needs water" (7 Oct 2026), https://newsroom.sgit.ai/articles/liquid-content-needs-water.html: "each priced per use rather than per month"; "a reader paying pennies per use of a skill or an alert rather than a subscription to everything, an agent paying per question". Its reading meter (sgit.meter.v1) is for the newsroom, not Send. No Send price exists in Dinis's words; none is set here. To confirm with Dinis (through cl-8.decisions) that this is the source.
 - Work: tokens for agents (held by the environment's credential form, never in a file or chat); a use per send; a balance an agent can check.
 
 ## 4. Deployment and CI (shared with cl-8.aws.conductor, gen 3)
@@ -38,6 +38,6 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
 5. **cl-8.send.gtm@dinis**: positioning, marketing, sales drafts.
 
 ## 7. Next asks (none to Dinis yet)
-1. cl-8.decisions: the domain for send.sgit.
-2. cl-8.account.conductor: the two repositories (site; agents' home) to cl-8.factory; the newspaper source.
+1. Domain: cl-8.decisions gen 5 (Site__Agent__Decisions 60e5e9c) could not decide and is asking Dinis. Facts it found: IaC manages only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) but its DNS is not in IaC.
+2. cl-8.account.conductor: the two repositories (site; agents' home) to cl-8.factory.
 3. cl-8.aws.conductor: the shared CI split.

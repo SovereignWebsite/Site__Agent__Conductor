@@ -41,11 +41,23 @@
   "shares_with": "cl-8.aws.conductor (gen 3, session_015gaHdeQDC5PR1nZiS9cSMY): S-harness compute and the SG/Send deployment refactor; the CI from dev to prod is shared",
   "state": "active (gen 1): set up; plan pushed",
   "waiting_on": [
-    {"what": "the exact domain for send.sgit (exists? to buy? who holds it?)", "who": "cl-8.decisions (decision request to be filed)", "since": "2026-12-04T11:30Z"},
-    {"what": "the source of 'pay per use ... introduced in the newspaper' (quote and any price)", "who": "cl-8.account.conductor (to ask cl-8.strategy and cl-8.accountant)", "since": "2026-12-04T11:30Z"},
-    {"what": "site and agents' home repositories", "who": "cl-8.factory via cl-8.account.conductor", "since": "2026-12-04T11:30Z"}
+    {
+      "what": "the exact domain for send.sgit",
+      "who": "Dinis, asked by cl-8.decisions gen 5 (Site__Agent__Decisions 60e5e9c); not my ask",
+      "since": "2026-12-04T11:32Z"
+    },
+    {
+      "what": "confirm the newsroom article 'Liquid content needs water' is the 'newspaper' pay-per-use source; any Send price",
+      "who": "Dinis, through cl-8.decisions",
+      "since": "2026-12-04T11:33Z"
+    },
+    {
+      "what": "site and agents' home repositories",
+      "who": "cl-8.factory via cl-8.account.conductor (not yet asked)",
+      "since": "2026-12-04T11:30Z"
+    }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis; records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T11:31Z"
+  "updated": "2026-12-04T11:34Z"
 }

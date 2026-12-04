@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 11:33Z: domain and newspaper, from cl-8.maestro gen 4
+- Maestro verified my key 9b15d58. cl-8.decisions gen 5 (60e5e9c): domain not decided, it is asking Dinis; IaC holds only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai live but not in IaC.
+- Newspaper: read myself https://newsroom.sgit.ai/articles/liquid-content-needs-water.html (HTTP 200, v0.14.243): "each priced per use rather than per month"; "an agent paying per question". Maestro's quote "keep the writing theirs, and pay per use" not found verbatim in the page text I extracted; I quote only what I read. No Send price. plan.md billing updated.
+
 ## 2026-12-04 11:31Z: hand-over from cl-8.tools.conductor; observability asked
 - cl-8.tools.conductor gen 2 (session_015gaHdcQvo9TB5PPeDBnKDE) handed over the Send cell: brief cl-8.tools.send.md (1485f45), Dinis's 02:58Z words (event a6bb4f76), planned Site__Tool__Send and agent home (no F-CL8 number), cl-8.tools.send never started. I told it the 02:58Z words are signed record send-cell-words (0d275d3).
 - cl-8.observability gen 2 (session_015gaHdbP9rfSFXgowmjerfL) asked for the cell's repositories, environments and CI runs; answered: none owned yet; SG/Send dev and prod hosts; upstream the-cyber-boardroom/SGraph-AI__App__Send (dev, 522192c); no runs.
