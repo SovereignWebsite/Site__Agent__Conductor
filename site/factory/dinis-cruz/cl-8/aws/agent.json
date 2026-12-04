@@ -38,11 +38,28 @@
   "cell": [
     {
       "agent": "cl-8.aws.lambda@dinis",
-      "session": "https://claude.ai/code/session_015gaHddsKKyg5jsbpfZCg1s",
+      "session": "https://claude.ai/code/session_015gaHdaXuvjWwSSnuJj5bG6 (gen 2)",
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "paused 02:22 UTC 4 Dec (green, ⏸️); b.aws.broker comparison in its now.md (Site__Agent__AWS fceb428)"
+      "state": "gen 2 setting up; paused for builds; carries Dinis's D3 (Nitro enclave design) from now.md",
+      "generations": [
+        {
+          "gen": 1,
+          "session": "https://claude.ai/code/session_015gaHddsKKyg5jsbpfZCg1s",
+          "from": "2026-12-03T15:01Z",
+          "to": "2026-12-04T04:18Z",
+          "left": "about 590k tokens; hand-over Site__Agent__AWS bc90a52; title ⚫; unpushed_work false; to be archived by me once gen 2 is set up"
+        },
+        {
+          "gen": 2,
+          "session": "https://claude.ai/code/session_015gaHdaXuvjWwSSnuJj5bG6",
+          "from": "2026-12-04T04:17Z",
+          "started_by": "cl-8.conductor.aws gen 2",
+          "prompt": "briefs/cl-8.aws.lambda-gen-2.md (b636799)",
+          "key": "Site__Agent__AWS 13fe300 (signing sha256:2679974a1dee8157, Owner override under 2026-12-04__key-replacement-by-design; verified locally)"
+        }
+      ]
     },
     {
       "agent": "cl-8.aws.iam@dinis",
@@ -86,7 +103,7 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T04:15Z",
+  "updated": "2026-12-04T04:22Z",
   "successor": {
     "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
     "signing_fingerprint": "sha256:84ea569e87806cf8"
