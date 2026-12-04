@@ -76,7 +76,7 @@
       ]
     }
   ],
-  "state": "active",
+  "state": "gen 1 retired 2026-12-04T05:13Z; successor cl-8.padel.conductor@dinis gen 2 (session_015gaHdeXpKwvfzkyhoDLj3q, key c6f7816)",
   "waiting_on": [
     {
       "what": "who writes what on Site__Sport__Padel__Richard (record condition, within a day)",
@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T04:49Z",
+  "updated": "2026-12-04T05:13Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -104,5 +104,12 @@
     "switch": "this receipt commit",
     "at": "2026-12-04T04:49Z",
     "fallback_starter": "cl-8.account.conductor, until I have shown I can start a successor session"
+  },
+  "successor": {
+    "agent": "cl-8.padel.conductor@dinis (gen 2)",
+    "signs_as": "cl-8.padel.conductor-2@dinis",
+    "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+    "key": "site/keys/cl-8.padel.conductor-2.json (c6f7816), signing sha256:26b9b30cec3d7382",
+    "vouched_by_gen1": "2026-12-04T05:13Z"
   }
 }
