@@ -14,7 +14,7 @@
     "basis": "Dinis Cruz, ~04:34 UTC 4 Dec 2026, in cl-8.maestro's session (relayed in my start prompt): \"can you start a paddle cell here and also a movie cell for the paddle? ...\"; signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa) Gen 2 started by cl-8.maestro gen 2 at 05:11Z for the move of account B's padel cell to cl-8. Gen 4 started by cl-8.maestro gen 2 at 11:11Z (gen 3 at ~245k). Gen 5 started by cl-8.maestro gen 4 at 11:44Z (gen 4 at ~228k), records parent-starts (b18d8aa) and no-auto-compaction."
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel.conductor.md",
-  "reports_to": "cl-8.maestro@dinis (gen 7, session_015gaHdd8cYVGbL6zq3HK43A, key Site__Agent__Maestro fb0f873)",
+  "reports_to": "cl-8.maestro@dinis (gen 8, session_015gaHddDA93qgsLf63rJ7Yk, key Site__Agent__Maestro 1beb824, signs as cl-8.maestro-gen8@dinis)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.padel.conductor-5.json (this repository, 28035d8)",
