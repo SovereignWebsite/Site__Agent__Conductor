@@ -70,12 +70,13 @@
       "state": "joined as padel expert 01:57 UTC: area, JML (0 failed) and index Site__Agent__CRM dfe3ab1"
     },
     {
-      "agent": "cl-8.padel.site@dinis",
+      "agent": "cl-8.richard.padel@dinis",
       "session": "https://claude.ai/code/session_015gaHdaNsTJTu8i8SdLaA4H",
-      "role": "works on the instructor's Sovereign Website with its keeper richard.b@SovereignWebsite.dinis; outside the CRM cell",
+      "role": "sub-agent of the instructor's site project (Site__Sport__Padel__Richard), with its keeper richard.b; outside the CRM cell",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.padel.site.md",
       "repos": "Site__Sport__Padel__Richard (source_url; push to attach; not named in its ABP yet)",
-      "state": "joined 01:58 UTC: Site__Sport__Padel__Richard attached (push); key signing sha256:4e3cb6cd9924bd63; signed branch work/cl-8.padel.site.join (key, docs/agents/cl-8.padel.site/now.md); not on dev until the ABP names it; asking Dinis"
+      "state": "joined 01:58 UTC: Site__Sport__Padel__Richard attached (push); key signing sha256:4e3cb6cd9924bd63; signed branch work/cl-8.padel.site.join (key, docs/agents/cl-8.padel.site/now.md); not on dev until the ABP names it; asking Dinis; 01:59 UTC renamed cl-8.richard.padel on Dinis's word in its session (key file site/keys/cl-8.richard.padel.json, same key; old marked superseded; branch work/cl-8.richard.padel.join)",
+      "formerly": "cl-8.padel.site@dinis"
     }
   ],
   "state": "active",

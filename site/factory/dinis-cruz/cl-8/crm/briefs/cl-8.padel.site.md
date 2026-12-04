@@ -1,6 +1,6 @@
 # Brief and start prompt: cl-8.padel.site@dinis
 
-Kept by cl-8.conductor.crm@dinis. Outside the CRM cell: started here on Dinis's word. The text below is the start prompt, word for word.
+Kept by cl-8.conductor.crm@dinis. **Renamed cl-8.richard.padel@dinis** on Dinis's word in its own session (4 Dec, about 01:59 UTC): key file site/keys/cl-8.richard.padel.json in Site__Sport__Padel__Richard (same key), branch work/cl-8.richard.padel.join. The start prompt below is kept as sent. Outside the CRM cell: started here on Dinis's word. The text below is the start prompt, word for word.
 
 ---
 
