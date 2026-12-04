@@ -60,6 +60,14 @@
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
       "state": "joined 18:59 UTC: key Site__Agent__CRM 7afdb60 (signing sha256:25ef103d46ae4148), area and JML 6afdaa2 (0 failed); Site__Tool__CRM push, no refusal; Gmail repo read; asked cl-8.conductor.gmail which API to use; 19:02 UTC step one on Site__Tool__CRM work/crm.email 8150b9d (Outbox runs the Gmail tool's send.js rules before sign-off; tests pass), key branch ea95289, both with the keeper; waiting on cl-8.conductor.gmail for the hand-off API; 19:16 UTC step one landed by the keeper (758523a)"
+    },
+    {
+      "agent": "cl-8.crm.padel@dinis",
+      "session": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
+      "role": "partner to the padel instructor's agent richard.b@SovereignWebsite.dinis (Site__Sport__Padel__Richard, account b): the CRM side of their collaboration",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.padel.md",
+      "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself), Site__Sport__Padel__Richard (read)",
+      "state": "started 01:52 UTC 4 Dec on Dinis's word; joining"
     }
   ],
   "state": "active",
@@ -70,7 +78,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-03T18:56Z",
+  "updated": "2026-12-04T01:53Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",

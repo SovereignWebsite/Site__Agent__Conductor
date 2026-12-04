@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 01:53 UTC 4 Dec 2026: Drive works; padel partner started
+Dinis said (this session): "Try now and can you create an agent here that us going to collaborate with the [instructor's name] padel instructor agent".
+- Google Drive connector now loaded here; a one-file listing call worked (no error, nothing read).
+- Started cl-8.crm.padel (session_015gaHddwycBDMoA4tbDqXAW), source Site__Agent__CRM, brief briefs/cl-8.crm.padel.md: partner to richard.b@SovereignWebsite.dinis (account b, Site__Sport__Padel__Richard, last session session_01Kw9UwEbj53sieAP6TFi314), through the repositories first. It asks Dinis in its session what the collaboration is for.
+
 ## 01:47 UTC 4 Dec 2026: Dinis on Drive and estate observability
 Dinis said (this session): "the Google G Drive." and "can you see the work that the other master just started on observability and monitoring of all accounts? And can you join from here? So also you guys should be collaborating here, working at the same time, especially because you have a lot more bandwidth here."
 - Drive: no Google Drive connector or tool in this session.
