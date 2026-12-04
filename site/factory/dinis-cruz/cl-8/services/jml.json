@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "",
+  "change": "new generation",
   "agent": "cl-8.services.conductor@dinis",
   "account": "cl-8",
   "cell": "Services (the Factory)",
-  "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
-  "at": "2026-12-04T11:51Z",
+  "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
+  "at": "2026-12-04T17:26Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "343285f",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 343285f",
-        "out": "cl-8.services.conductor@dinis"
+        "commit": "b802a90",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' b802a90",
+        "out": "cl-8.services.conductor-2@dinis"
       },
-      "note": "Session title: 🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 1)."
+      "note": "Session title: 🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 2)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
+        "url": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
         "path": "site/factory/dinis-cruz/cl-8/services/agent.json"
       },
-      "note": "Generation 1. No predecessor."
+      "note": "Generation 2. Predecessor gen 1, session_015gaHda2gXZVF5MnamQUQdb (hand-over fc58721, vouched d13d61b)."
     },
     {
       "group": "identity",
@@ -42,7 +42,7 @@
       "proof": "public",
       "evidence": {
         "path": "site/keys/cl-8.services.conductor.json",
-        "commit": "343285f",
+        "commit": "b802a90",
         "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.services.conductor.json"
       },
       "note": "fingerprint sha256:442eacae2552bef6, signing sha256:3d0ca9804fdcc617. A session key."
@@ -247,5 +247,11 @@
       },
       "note": "No cell agent live."
     }
-  ]
+  ],
+  "predecessor": {
+    "generation": 1,
+    "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
+    "handover": "fc58721",
+    "vouched": "d13d61b"
+  }
 }

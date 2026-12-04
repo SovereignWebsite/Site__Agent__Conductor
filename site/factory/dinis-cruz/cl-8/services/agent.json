@@ -1,18 +1,18 @@
 {
   "agent": "cl-8.services.conductor@dinis",
   "name": "cl-8.services.conductor",
-  "display_name": "cl-8.services.conductor@dinis (gen 1)",
+  "display_name": "cl-8.services.conductor@dinis (gen 2)",
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "The Factory (factory.sovereignweb.site): the factory of services, all beta, no price; each request tracked in a vault that is also the delivery",
   "role": "Conductor of the factory of services on cl-8: plans the Factory's self-contained environment in SovereignWeb-Site, the common workflow and the seven services; starts, checks and archives its own cl-8.services.<role> agents. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
-  "generation": 1,
-  "started": "2026-12-04T11:51Z",
+  "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
+  "generation": 2,
+  "started": "2026-12-04T17:26Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 5)",
-    "session": "https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X",
-    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (.sig verifies against site/keys/cl-8.decisions-2.json, checked 11:53Z, dinis-direct); Dinis in cl-8.strategy gen 3's session, event c38346d1-2da6-44fe-862d-3bbcaef6a26d, 11:50:01Z, read at source by me (get_event)"
+    "agent": "cl-8.maestro@dinis (gen 8)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (.sig verifies against site/keys/cl-8.decisions-2.json, checked 17:40Z by me)"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.services.conductor.md (5b0cf9f)",
   "map": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
@@ -20,9 +20,8 @@
   "reports_to": "cl-8.maestro@dinis (gen 8, session_015gaHddDA93qgsLf63rJ7Yk; key 1beb824)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.services.conductor.json (this repository, 343285f)",
-    "fingerprint": "sha256:442eacae2552bef6",
-    "signing_fingerprint": "sha256:3d0ca9804fdcc617",
+    "where": "site/keys/cl-8.services.conductor-2.json (this repository, b802a90; vouched by gen 1 in d13d61b)",
+    "signing_fingerprint": "sha256:8dd2480414295e6a",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -36,7 +35,8 @@
     "gap": "Site__Factory: needs public visibility, Pages (Actions) and default branch dev; settings writes refused via my session (asked cl-8.decisions and cl-8.account.conductor for cl-8.factory, 12:00Z)",
     "owned": [
       "SovereignWeb-Site/Site__Factory (created 11:57Z on Dinis's word; private; push; dev 761ecd7)"
-    ]
+    ],
+    "gap_gen2": "add_repo push for SovereignWeb-Site/Site__Factory refused by my session's permission check (17:38Z); reading it by public clone"
   },
   "cell": [
     {
@@ -93,7 +93,7 @@
   "waiting_on": [
     {
       "what": "Pages on for SovereignWeb-Site/Site__Factory (source GitHub Actions); my proxy refuses POST /pages",
-      "who": "cl-8.factory gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK), asked 17:25Z on Dinis's word f299f4a3; else Dinis",
+      "who": "Dinis: set Pages source GitHub Actions on SovereignWeb-Site/Site__Factory (cl-8.factory gen 5, 17:27Z: its IaC token covers SovereignWebsite only; recommends Dinis does it)",
       "since": "2026-12-04T17:25Z"
     },
     {
@@ -108,5 +108,11 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T17:29Z"
+  "updated": "2026-12-04T17:29Z",
+  "predecessor": {
+    "generation": 1,
+    "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
+    "handover": "fc58721",
+    "vouched": "d13d61b"
+  }
 }
