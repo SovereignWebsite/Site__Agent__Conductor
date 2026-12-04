@@ -5,7 +5,7 @@
   "owner": "dinis-cruz",
   "project": "account cl-8 governance (account level, not a project or area)",
   "role": "Account-level (governance) conductor for cl-8: does the conductor actions that are account level, vs project or area level. Starts cl-8's governance sessions on Dinis's word in this session; does not do their work.",
-  "session": "https://claude.ai/code/session_015gaHddhXxR8Z7J76bVmoaZ",
+  "session": "https://claude.ai/code/session_015gaHdc6fCYFdkSiRnqhAXN",
   "started": "2026-12-04T13:48Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 6)",
@@ -71,9 +71,9 @@
   "setup": "setup.json",
   "state": "♻️ hand-over written at ~290k; waiting for gen 7 from cl-8.maestro gen 8",
   "waiting_on": [],
-  "updated": "2026-12-04T19:35Z",
-  "title": "🟣 ▶️ 🧭 cl-8.account.conductor@dinis (gen 7)",
-  "generation": 7,
+  "updated": "2026-12-04T22:35Z",
+  "title": "🟢 🧭 cl-8.account.conductor@dinis (gen 8)",
+  "generation": 8,
   "generations": [
     {
       "gen": 1,
@@ -129,6 +129,13 @@
       "started": "2026-12-04T19:22Z",
       "started_by": "cl-8.maestro@dinis (gen 8)",
       "key_swap": "cc69de0 (verified against gen 6's key)"
+    },
+    {
+      "gen": 8,
+      "session": "https://claude.ai/code/session_015gaHdc6fCYFdkSiRnqhAXN",
+      "started": "2026-12-04T21:50Z",
+      "started_by": "cl-8.maestro@dinis (gen 8)",
+      "key_swap": "6d296ef (verified against gen 7's key)"
     }
   ],
   "agent_generations": {
