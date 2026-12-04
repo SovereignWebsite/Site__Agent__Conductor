@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:15: read-by-clone (signed record 67b5f1d): passed to the five; cl-8.counsel told its three read attaches are not needed, its join still needs Dinis in its session. No code blocks in answers to Dinis (6e3835c) also passed on.
 - 2026-12-04 02:02: titles v4 (Dinis via cl-8.maestro ~02:00): 📬 marks an answer to Dinis's question he has not seen yet. role.md updated; v4 passed to all five governance agents. No question from Dinis open here, so no 📬.
 - 2026-12-03 18:56: titles v2 (Dinis via cl-8.maestro ~18:49): mine is now "🟢 ⏳ 🧭 cl-8.conductor.account@dinis"; role.md updated; v2 passed to all five governance agents.
 - 2026-12-03 18:51: cl-8.abp joined (key 0a1f5d0, area 804cea8; first question answered; open: no cl-8-abp role in abp/policies.json). cl-8.counsel not joined: it asks Dinis in its own session to confirm the join and three read-only attaches; Dinis given its link. security, strategy, accountant titles 🟢. Four of five joined.
