@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:15: cl-8.maestro is now gen 2, session_015gaHddPegBXAZddY4eDGfx (checked: titled "(gen 2)", parent the old maestro session); gen 1 retiring. Rule from Dinis (~04:07 UTC, relayed; in CLAUDE.md): only the parent starts a session; I start, check and archive my own agents' successors, with "(gen N)" in titles. I am gen 1; at 250k context I set ♻️, hand over (restart.md) and tell cl-8.maestro, which starts my successor. The Video-Recorder push attach is routed through cl-8.decisions first (sent), for Dinis's digest.
 - 2026-12-04 03:48: cl-8.factory (in handover, answering only) queued the cell repository as F-CL8-6 in Site__Agent__Factory site/factory/dinis-cruz/cl-8/requests.json for its successor, whose start is with Dinis. It warns that merging requests into IaC dev was refused by its session check ("[Destructive or Unwanted Actions]"), so that step may need cl-8.decisions or Dinis.
 - 2026-12-04 03:45: record 2026-12-04__tools-cell-final (Site__Agent__Decisions b07155c) replaces tools-cell-start. Checked under CLAUDE.md, and it passes:
   1. Signature: good, against site/keys/cl-8.decisions.json (signing sha256:59f22ec1bbc6a102, the successor's key).
