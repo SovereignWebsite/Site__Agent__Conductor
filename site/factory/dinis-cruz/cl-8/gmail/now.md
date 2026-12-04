@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:16: cl-8.maestro is gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ). My context about 238k; restart.md brought up to date for my gen 2 (key name, title, state at handover). Ready for handover.
 - 2026-12-04 04:18: area-first names (Dinis ~04:15 UTC via cl-8.maestro gen 2; cited as CLAUDE.md 834d746, not in this repository): title now "🟢 💤 🧭 cl-8.gmail.conductor@dinis"; paths and key stay. Media queue via cl-8.maestro noted for future workers (none live).
 - 2026-12-04 04:13: cl-8.maestro is now gen 2, session_015gaHddPegBXAZddY4eDGfx (gen 1 retiring). Rule (Dinis ~04:07 UTC): only the parent starts a session; generations counted in titles; ♻️ and handover at 250k context, maestro starts my successor. role.md and agent.json updated. My context is about 226k.
 - 2026-12-04 03:17: cl-8.mail.gmail leaver complete. Fix commit Site__Agent__Mail 339b98f verifies against its key; verify.mjs on jml-leaver.json: 25 checks, 17 done, 6 re-verified, 0 failed. Renamed "⚫ [archived] cl-8.mail.gmail@dinis, wound down" and archived (session_015gaHdcRUHrKxkorkTftf2W), as record gmail-worker-final allows with no further word. No workers live; nothing open. Title "🟢 💤 🧭".
