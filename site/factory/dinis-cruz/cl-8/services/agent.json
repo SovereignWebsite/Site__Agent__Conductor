@@ -62,8 +62,8 @@
   "state": "active (gen 1): Dinis's direct instruction ~11:56Z; environment seeded; two agents working",
   "waiting_on": [
     {
-      "what": "Site__Factory public, Pages on (Actions), default branch dev",
-      "who": "cl-8.decisions gen 5; cl-8.factory via cl-8.account.conductor",
+      "what": "Site__Factory public, Pages from GitHub Actions, default branch dev",
+      "who": "Dinis (decisions and cl-8.factory: his step, 12:01Z)",
       "since": "2026-12-04T12:00Z"
     },
     {
@@ -73,5 +73,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T12:01Z"
+  "updated": "2026-12-04T12:02Z"
 }

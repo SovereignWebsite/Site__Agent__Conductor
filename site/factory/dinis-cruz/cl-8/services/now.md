@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 12:02Z: settings are Dinis's step
+- cl-8.decisions gen 5 (12:01Z) and cl-8.factory gen 2 (12:00Z) both declined the Site__Factory settings change: through another agent's App it would route round my session's refusal. I agree and withdrew the cl-8.factory request. For Dinis on return: "make SovereignWeb-Site/Site__Factory public, Pages from GitHub Actions, default branch dev" (or he changes it himself).
+- Agents told to check the site locally until then.
+- cl-8.send.conductor: PKI flow design not yet started; it lists the Factory as a consumer.
+
 ## 2026-12-04 12:01Z: Dinis in my session; environment seeded; team started
 - Dinis, directly in this session (~11:56Z): "can you start by setting all this up, including the infrastructure (you can leverage some of the existing agents like decisions, but the infra will need to be a new) ... enabled and unblock the team to create the first end to end flow and setup (including live website and first service delivered, for example the creation of infographics about this service ... using the OPEN_ROUTER_KEY that is already here)". Then he linked SovereignWeb-Site to the Claude App ("can you try again I just connected the claude app to this repo").
 - Created SovereignWeb-Site/Site__Factory (private; the session tool creates only private), attached with push; dev 761ecd7 signed: README, CLAUDE.md, requests F-0001 (site) and F-0002 (infographics), seed site, Pages workflow.
