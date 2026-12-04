@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:27Z",
+  "updated": "2026-12-04T05:30Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -143,7 +143,7 @@
         "name": "cl-8.padel.richard-keeper",
         "session": "https://claude.ai/code/session_015gaHdcghaKqpKJLf8mTVN5",
         "started": "2026-12-04T05:27Z",
-        "key": null,
+        "key": "Site__Sport__Padel__Richard 576d192, site/keys/cl-8.padel.richard-keeper.json, signing sha256:0560a993dd08331e (verified by me against that key alone)",
         "taken_over": null
       },
       {
