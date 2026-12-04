@@ -1,6 +1,6 @@
-**JML joiner: cl-8.conductor.crm-2@dinis**
+**JML joiner: cl-8.conductor.crm-3@dinis**
 
-cl-8, 2026-12-04T04:25Z
+cl-8, 2026-12-04T04:46Z
 
 12 of 19 done, 5 partial, 0 missing, 2 n/a.
 
@@ -32,7 +32,7 @@ cl-8, 2026-12-04T04:25Z
 **Repositories** 0/1
 
 - 🟠 repos
-  - Site__Agent__Conductor push (pushed d554f9e). Other repositories read by git clone --depth 1, no attach (record clone-by-default); none attached by me yet.
+  - Site__Agent__Conductor push (pushed 47f4cec). Other repositories read by git clone --depth 1, no attach (record clone-by-default); none attached by me.
 
 **Access** 4/5
 

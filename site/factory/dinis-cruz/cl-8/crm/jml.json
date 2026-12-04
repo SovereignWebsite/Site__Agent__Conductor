@@ -1,13 +1,13 @@
 {
   "schema": "agent.jml/1",
   "event": "joiner",
-  "agent": "cl-8.conductor.crm-2@dinis",
+  "agent": "cl-8.conductor.crm-3@dinis",
   "account": "cl-8",
   "cell": "CRM",
-  "session": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
-  "at": "2026-12-04T04:25Z",
+  "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
+  "at": "2026-12-04T04:46Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "Generation 2 of cl-8.conductor.crm@dinis, taking over from gen 1 (https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM), started by cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx). Signs as cl-8.conductor.crm-2@dinis (restart.md step 1: a new name, so a new key file).",
+  "change": "Generation 3 of cl-8.conductor.crm@dinis (title name cl-8.crm.conductor@dinis), taking over from gen 2 (https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE, handover 3e4c61c), started by cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx). Signs as cl-8.conductor.crm-3@dinis (restart.md step 1: a new name, so a new key file).",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "d554f9e",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' d554f9e",
-        "out": "cl-8.conductor.crm-2@dinis"
+        "commit": "47f4cec",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 47f4cec",
+        "out": "cl-8.conductor.crm-3@dinis"
       },
-      "note": "Session title: 🟣 ▶️ 🧭 cl-8.conductor.crm@dinis (gen 2) (get_session)."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.crm.conductor@dinis (gen 3) (get_session)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
+        "url": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
         "path": "site/factory/dinis-cruz/cl-8/crm/agent.json"
       },
-      "note": "Predecessor: gen 1, https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM (handover 11bc461)."
+      "note": "Predecessor: gen 2, https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE (handover 3e4c61c)."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.conductor.crm-2.json",
-        "commit": "d554f9e",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.crm-2.json"
+        "path": "site/keys/cl-8.conductor.crm-3.json",
+        "commit": "47f4cec",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.crm-3.json"
       },
-      "note": "fingerprint sha256:083db5c2afa33f54, signing sha256:f1028dcf0404f846. A session key."
+      "note": "fingerprint sha256:996cbc02b29a1d51, signing sha256:f459daf079cc60cd. A session key."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "d554f9e",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit d554f9e",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:KGKozQWqs2MtQTZfcq5zA3OvCBD832Hvd2Z7Pd6yDTA"
+        "commit": "47f4cec",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 47f4cec",
+        "out": "Good \"git\" signature for x with ECDSA key SHA256:1dhHzJmPX8Dl51tELMVnGrFB4kt4AqN8HauP227uWrQ"
       },
       "note": ""
     },
@@ -91,7 +91,7 @@
       "proof": "session",
       "evidence": {
         "quote": "only the parent can start a session ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session.",
-        "source": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session, relayed in my start prompt from cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx)",
+        "source": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session, relayed in my start prompt from cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx); signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa)",
         "tool": "start prompt"
       },
       "note": "A relay. Original mandate (gen 1): \"next can you bootstrap the CRM cell here so that we can fix a couple bugs and improve the flows\" (Dinis, 3 Dec, cl-8.maestro's session)."
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@d554f9e",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@47f4cec",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@d554f9e"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@47f4cec"
           }
         ]
       },
@@ -184,10 +184,10 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "commit": "d554f9e",
+        "commit": "47f4cec",
         "tool": "attached at creation"
       },
-      "note": "Site__Agent__Conductor push (pushed d554f9e). Other repositories read by git clone --depth 1, no attach (record clone-by-default); none attached by me yet."
+      "note": "Site__Agent__Conductor push (pushed 47f4cec). Other repositories read by git clone --depth 1, no attach (record clone-by-default); none attached by me."
     },
     {
       "group": "access",

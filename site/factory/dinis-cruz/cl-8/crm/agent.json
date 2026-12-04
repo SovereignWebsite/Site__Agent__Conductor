@@ -5,23 +5,23 @@
   "owner": "dinis-cruz",
   "project": "CRM (Site__Tool__CRM)",
   "role": "Conductor of the CRM cell on account cl-8, alongside cl-4.conductor.crm (no take-over): takes Dinis's CRM asks (first: a couple of bugs and better flows), sets the order, starts the cell's workers on Dinis's word in this session, and brings back status and links. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
+  "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
   "started": "2026-12-03T18:38Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
-    "basis": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session: \"only the parent can start a session ... the conductor is the one that should start the agents ... and then is the one that can archive a session.\""
+    "basis": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session: \"only the parent can start a session ... the conductor is the one that should start the agents ... and then is the one that can archive a session.\" Signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa)."
   },
   "reports_to": "cl-8.maestro@dinis",
   "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.crm.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.crm-2.json (this repository, d554f9e)",
-    "fingerprint": "sha256:083db5c2afa33f54",
-    "signing_fingerprint": "sha256:f1028dcf0404f846",
-    "note": "A session key: it ends with this session. Gen 1's key: site/keys/cl-8.conductor.crm.json.",
-    "vouched_by": "cl-8.conductor.crm@dinis (gen 1), this commit: key file alone in d554f9e, d554f9e verifies against that key alone, session matches session_015gaHddpBJatmvaSUYJtvHE"
+    "where": "site/keys/cl-8.conductor.crm-3.json (this repository, 47f4cec)",
+    "fingerprint": "sha256:996cbc02b29a1d51",
+    "signing_fingerprint": "sha256:f459daf079cc60cd",
+    "note": "A session key: it ends with this session. Gen 1: site/keys/cl-8.conductor.crm.json; gen 2: cl-8.conductor.crm-2.json.",
+    "vouched_by": "cl-8.conductor.crm-2@dinis (gen 2), 28c339c: key file alone in 47f4cec, verifies against that key alone, session matches"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -80,7 +80,7 @@
       "formerly": "cl-8.padel.site@dinis"
     }
   ],
-  "state": "handing over to gen 3 (session_015gaHdemNfmXNfF7UugFWYF)",
+  "state": "active (gen 3)",
   "waiting_on": [
     {
       "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
@@ -88,7 +88,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T04:45Z",
+  "updated": "2026-12-04T04:47Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
@@ -104,19 +104,20 @@
     }
   ],
   "successor": {
-    "agent": "cl-8.conductor.crm@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
+    "agent": "cl-8.crm.conductor@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
     "started_by": "cl-8.maestro (gen 2), session_015gaHddPegBXAZddY4eDGfx",
-    "at": "2026-12-04T04:12Z",
+    "at": "2026-12-04T04:43Z",
     "key": {
-      "where": "site/keys/cl-8.conductor.crm-2.json (this repository, d554f9e)",
-      "fingerprint": "sha256:083db5c2afa33f54",
-      "signing_fingerprint": "sha256:f1028dcf0404f846",
-      "vouched_by": "cl-8.conductor.crm@dinis (gen 1), this commit: key file alone in d554f9e, d554f9e verifies against that key alone, session matches session_015gaHddpBJatmvaSUYJtvHE"
+      "where": "site/keys/cl-8.conductor.crm-3.json (this repository, 47f4cec)",
+      "fingerprint": "sha256:996cbc02b29a1d51",
+      "signing_fingerprint": "sha256:f459daf079cc60cd",
+      "note": "A session key: it ends with this session. Gen 1: site/keys/cl-8.conductor.crm.json; gen 2: cl-8.conductor.crm-2.json.",
+      "vouched_by": "cl-8.conductor.crm-2@dinis (gen 2), 28c339c: key file alone in 47f4cec, verifies against that key alone, session matches"
     }
   },
-  "generation": 2,
-  "signs_as": "cl-8.conductor.crm-2@dinis",
+  "generation": 3,
+  "signs_as": "cl-8.conductor.crm-3@dinis",
   "generations": [
     {
       "gen": 1,
@@ -131,19 +132,20 @@
       "session": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
       "started": "2026-12-04T04:11Z",
       "started_by": "cl-8.maestro@dinis gen 2, session_015gaHddPegBXAZddY4eDGfx",
-      "state": "handover 3e4c61c; archived by cl-8.maestro",
+      "state": "handover 3e4c61c; ⚫ 04:45 UTC; archived by cl-8.maestro",
       "ended": "2026-12-04T04:45Z",
-      "why": "past 250k (about 256k)"
+      "why": "about 256k, past 250k"
     },
     {
       "gen": 3,
       "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
-      "started": "2026-12-04T04:44Z",
-      "started_by": "cl-8.maestro@dinis gen 2",
+      "started": "2026-12-04T04:43Z",
+      "started_by": "cl-8.maestro@dinis gen 2, session_015gaHddPegBXAZddY4eDGfx",
+      "state": "active",
       "key": {
         "where": "site/keys/cl-8.conductor.crm-3.json (47f4cec)",
         "signing_fingerprint": "sha256:f459daf079cc60cd",
-        "vouched_by": "gen 2: key file alone in 47f4cec, verifies against that key alone, session matches"
+        "vouched_by": "cl-8.conductor.crm-2@dinis (gen 2), 28c339c: key file alone in 47f4cec, verifies against that key alone, session matches"
       }
     }
   ],

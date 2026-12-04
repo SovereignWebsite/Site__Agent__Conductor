@@ -7,9 +7,9 @@ Every session of this conductor and of its workers, by generation. A worker past
 |---|---|---|---|
 | 1 | session_015gaHdcZVV6eJMcbsqMd5rM | 3 Dec 18:38 UTC | about 735k; handover 11bc461; archived by cl-8.maestro once pushed |
 | 2 | session_015gaHddpBJatmvaSUYJtvHE | 4 Dec 04:11 UTC (by cl-8.maestro gen 2) | signed as cl-8.conductor.crm-2@dinis (key d554f9e); ♻️ at 256k; handover 3e4c61c; ⚫ 04:45 UTC, archived by cl-8.maestro |
-| 3 | session_015gaHdemNfmXNfF7UugFWYF | 4 Dec 04:44 UTC (by cl-8.maestro gen 2) | signs as cl-8.conductor.crm-3@dinis (key 47f4cec, vouched by gen 2) |
+| 3 | session_015gaHdemNfmXNfF7UugFWYF | 4 Dec 04:43 UTC (by cl-8.maestro gen 2) | active; signs as cl-8.conductor.crm-3@dinis (key 47f4cec, vouched by gen 2 in 28c339c) |
 
-## Workers (context at 04:14 UTC 4 Dec, get_session)
+## Workers (context at 04:14 UTC 4 Dec, get_session; at 04:46 UTC: keeper gen 2 not yet reported, vault-share 221k, email 114k, padel 182k, richard.padel 148k)
 | Worker | Gen | Session | Context | Next |
 |---|---|---|---|---|
 | cl-8.crm.vault-share@dinis | 1 | session_015gaHdaHP4ie9ZFmFvBAP2Y | 761k | handover 26a1ebb (04:25 UTC); ⚫ and pushed; archived 04:30 UTC |
