@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:48: cl-8.factory (in handover, answering only) queued the cell repository as F-CL8-6 in Site__Agent__Factory site/factory/dinis-cruz/cl-8/requests.json for its successor, whose start is with Dinis. It warns that merging requests into IaC dev was refused by its session check ("[Destructive or Unwanted Actions]"), so that step may need cl-8.decisions or Dinis.
 - 2026-12-04 03:45: record 2026-12-04__tools-cell-final (Site__Agent__Decisions b07155c) replaces tools-cell-start. Checked under CLAUDE.md, and it passes:
   1. Signature: good, against site/keys/cl-8.decisions.json (signing sha256:59f22ec1bbc6a102, the successor's key).
   2. Authority: panel, five of five agree with conditions. I verified each opinion commit myself against the member's own site/keys file: cl-8.security aef8e58, cl-8.strategy 7235735, cl-8.maestro 60a4f16, cl-8.accountant 9bff011, cl-8.counsel 639ce28 (all "Good" signatures; item B agree or agree with conditions).
