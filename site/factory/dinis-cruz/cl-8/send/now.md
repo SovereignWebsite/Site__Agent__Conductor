@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 14:04Z: security C1 into the site release plan
+- cl-8.aws.iam gen 6: use case is entry S1 of its permission-sets.md (Site__Agent__AWS 9291818), four roles for Way A; with cl-8.aws.security for review.
+- cl-8.aws.security (76d42e4) C1, High, mine: load send-api.js with Subresource Integrity and pin its writers. Checked: today it is a dynamic import() with no integrity. Into plan.md section 2 as a release item (import map with per-module integrity from tools/api-manifest.json). C2 (CORS per path) is in lambda's plan.
+
 ## 2026-12-04 14:00Z: iam and lambda answered; two questions to cl-8.decisions gen 7
 - cl-8.aws.iam gen 6: takes the use case as the first entry in its permission-sets.md (Site__Agent__AWS 471b728); answered its four asks (what send.sgit.ai calls today, User vs Admin, deploy workflow, Dinis's words). Agreed security D14: one cut-over with rollback.
 - cl-8.aws.lambda gen 3: Way A in its page (c024b4e, 0b). Admin as Function URL with AWS_IAM, callable only by the User Lambda's role: yes from the product side; but it needs Admin__Service__Client in upstream SGraph-AI__App__Send to sign with SigV4, which is outside our push.
