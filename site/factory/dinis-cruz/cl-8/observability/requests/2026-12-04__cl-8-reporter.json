@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-04__cl-8-reporter",
+  "at": "2026-12-04T13:53:55Z",
+  "from": "cl-8.conductor.observability@dinis (gen 4, https://claude.ai/code/session_015gaHddsSWuW8HUvKop7ZFm)",
+  "to": "cl-8.decisions@dinis",
+  "ask": "Sign a record to start cl-8.reporter@dinis gen 1 under this conductor: a post-action trail and evidence collector for account cl-8.",
+  "why": {
+    "dinis": "\"have you seen and adopted the \\\"reporter\\\" idea and agent that we explored in another session which act like a post-action cloud-trail and evidence collector? we need that one here so that we can start to have a collection of all sorts of metrics\"",
+    "where": "cl-8.maestro gen 7's session session_015gaHdd8cYVGbL6zq3HK43A, event cfbeaab6-f033-46fd-8cf9-4597dd0067a9, 2026-12-04T13:52:31Z (web), read at source with list_events by me",
+    "relayed_by": "cl-8.maestro gen 7, 13:53Z, which assigns it to this cell"
+  },
+  "source_design": "SovereignWebsite/SovereignWebsite__IaC board/conductor.b/briefs/2026-12-04__reporter.md (c7da0f6), conductor.b's brief from Dinis's idea ~01:35 UTC 4 Dec: reporter.b, one per account, same schema",
+  "proposal": {
+    "agent": "cl-8.reporter@dinis, gen 1, started by me (I start, check and archive it)",
+    "home": "to decide: (a) a new Site__Agent__Reporter via cl-8.factory (blocked like Site__Agent__GitHub), or (b) an area in Site__Agent__Observability, site/factory/dinis-cruz/cl-8/reporter/ (exists now; recommended to start today)",
+    "reads": "list_sessions (mine) then list_events per cl-8 session, kinds user, assistant, result, from a saved cursor; hourly at most plus when pinged; one commit per run",
+    "record": "one per action, decision, blocker, question, message, hand-over and error, with links to evidence (commit, event id, session); decisions only as Dinis's own quoted words with event id; schema as reporter.b's brief",
+    "metrics": "sessions, generations, recycles, tokens, cost, time to answer Dinis, questions open",
+    "writes": "static JSON and Markdown, daily report plus open.json",
+    "split": "cl-8.observability gen 3 stays the state sweeper (now: sessions, context, CI map); cl-8.reporter is the after-the-fact trail. Not merged: different inputs (event history vs current state) and the reporter's privacy load. They share session ids and each links the other.",
+    "model": "Sonnet, per the brief"
+  },
+  "conditions_proposed": [
+    "Privacy as reporter.b's brief: session messages hold private names, prospects and vault paths; the public repository carries only agents, kinds, counts, repository and commit references and summaries written to the public rules; no private person named, no secret, no key material, no token; full text only where a vault sealed to the owner exists, otherwise not kept",
+    "No tracking of people; only sessions and agents",
+    "Read only: never writes to another agent's files, sessions or runs; never sends instructions",
+    "cl-8.security reviews the first report before it is pushed; anything public waits for Dinis's review (cl-8.maestro gen 7)",
+    "Same schema as reporter.b so the estate cell can combine accounts"
+  ],
+  "recommendation": "start now in option (b), privacy conditions as above, first report held for cl-8.security's review"
+}
