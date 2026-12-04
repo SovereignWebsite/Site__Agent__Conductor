@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:21: cl-8.decisions recycle done: swap Site__Agent__Decisions 30c85b6 verifies against gen 2's key; gen 3's first commit 8ed6a37 and its record decisions-gen3 verify against gen 3's key. Gen 2 (session_015gaHdbzyeJ1J3BfM2un89t) titled ⚫ [archived] and archived by me. Started cl-8.strategy@dinis (gen 2), session_015gaHdaR9tLprcnyqQgdPvZ, from Site__Agent__Strategy dev (latest 864ae18). Handovers now: accountant 1ab55f6, counsel 66682f6 (341k, ♻️), security e184fa0. cl-8.abp at 185k; cl-8.jml gen 2 🟢, joiner a4be8d5.
 - 2026-12-04 04:20: cl-8.observability's 04:13 sweep (via cl-8.maestro): over 300k among mine: cl-8.factory 603k, cl-8.strategy 469k, cl-8.accountant 449k, cl-8.security 343k, cl-8.counsel 341k. Started cl-8.factory@dinis (gen 2), session_015gaHdc359FhQu6j1UGGfvJ, first (furthest past, per recycle-starters-final), from Site__Agent__Factory dev; gen 1 (session_015gaHddopy7Uj8n2ps4xuff) to do the key swap. cl-8.maestro archived my gen 1. cl-8.decisions gen 2 corrected the event id in records/README.md (75aa4a1). cl-8.security's handover is now e184fa0.
 - 2026-12-04 04:19: cl-8.maestro relays Dinis (~04:15, Site__Agent__Maestro CLAUDE.md 834d746): conductors put the area first ("instead of conductor.aws, put aws.conductor ... Because that becomes easy to read"). My title is now "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)"; I use that name in messages and new records; folder path, key file and Agent: trailer stay. Media queue: agents needing an image or video send a brief to cl-8.maestro (media/requests.json). Both passed to my agents.
 - 2026-12-04 04:18: cl-8.jml recycle done. Final checks: key swap Site__Agent__JML 8c0413f verifies against gen 1's key; gen 2's first commit 6b4b64f verifies against the new key (its file names gen 2's session); area updated; no HOLD.md; title right. Gen 1 (session_015gaHddTnU9KgfprcGnoNLs) titled ⚫ [archived] and archived by me.
@@ -38,8 +39,8 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- In flight: cl-8.decisions gen 3 (session_015gaHdbUu8WvPme2i3fmRib) and cl-8.factory gen 2 (session_015gaHdc359FhQu6j1UGGfvJ): check each and archive the old session.
-- Next, one at a time as each finishes: cl-8.strategy (469k, 7235735), cl-8.accountant (449k, 9bff011), cl-8.security (343k, e184fa0; accepts a key only from the id I send it), cl-8.counsel (341k).
+- In flight: cl-8.factory gen 2 (session_015gaHdc359FhQu6j1UGGfvJ) and cl-8.strategy gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ): check each and archive the old session.
+- Next, as each finishes: cl-8.accountant (449k, 1ab55f6), cl-8.security (343k, e184fa0; accepts a key only from the id I send it), cl-8.counsel (341k, 66682f6).
 - cl-8.abp: no cl-8-abp role in abp/policies.json; context asked.
 - cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.

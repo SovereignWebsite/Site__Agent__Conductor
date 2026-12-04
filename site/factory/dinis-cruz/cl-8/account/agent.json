@@ -72,9 +72,9 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "cl-8.decisions gen 3 set-up (key swap by gen 2, sign and verify)",
-      "who": "cl-8.decisions@dinis gen 3 and gen 2",
-      "since": "2026-12-04T04:16Z"
+      "what": "cl-8.strategy gen 2 set-up (key swap by gen 1)",
+      "who": "cl-8.strategy@dinis gen 2 and gen 1",
+      "since": "2026-12-04T04:21Z"
     },
     {
       "what": "cl-8.factory gen 2 set-up (key swap by gen 1)",
@@ -82,7 +82,7 @@
       "since": "2026-12-04T04:19Z"
     }
   ],
-  "updated": "2026-12-04T04:21Z",
+  "updated": "2026-12-04T04:22Z",
   "title": "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)",
   "generation": 2,
   "generations": [
@@ -123,8 +123,8 @@
         "repo": "SovereignWebsite/Site__Agent__Decisions dev",
         "replaces": "gen 2, https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t (~318k)",
         "basis": "signed record 2026-12-04__parent-starts (verified; Dinis 04:09:20Z read at source, event 8b0e53c4-928f-4702-8e3a-fad0b6272379)",
-        "checks": "pending",
-        "old_archived": false
+        "checks": "passed 04:21: swap 30c85b6 verifies against gen 2's key; gen 3's 8ed6a37 and records/2026-12-04__decisions-gen3.json verify against gen 3's key (file names gen 3's session)",
+        "old_archived": "2026-12-04T04:21Z, by me"
       },
       {
         "agent": "cl-8.factory@dinis",
@@ -133,6 +133,17 @@
         "started": "2026-12-04T04:19Z",
         "repo": "SovereignWebsite/Site__Agent__Factory dev",
         "replaces": "gen 1, https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (~603k)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "checks": "pending",
+        "old_archived": false
+      },
+      {
+        "agent": "cl-8.strategy@dinis",
+        "gen": 2,
+        "session": "https://claude.ai/code/session_015gaHdaR9tLprcnyqQgdPvZ",
+        "started": "2026-12-04T04:21Z",
+        "repo": "SovereignWebsite/Site__Agent__Strategy dev",
+        "replaces": "gen 1, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s (~469k)",
         "basis": "signed record 2026-12-04__parent-starts",
         "checks": "pending",
         "old_archived": false
