@@ -8,6 +8,7 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
 - Its reality file: shipped: one-file transfer with link, QR or friendly token; expiry and download caps; vaults; open by link or read key. Proposed: transfers over 4 MB (presigned multipart), folder, text and secret transfers.
 - Its /use/pricing/ ("The commercial model"): shipped: opening is free always; sending needs a hand-issued, use-limited access token. Proposed, "nothing here is a promise": self-service tokens (an allowance of uploads or bytes), usage meter, vault hosting cost, organisations, a reading meter. No prices.
 - Its /use/agents/ already documents agent hand-over (token in a header from the environment, key only in the link, vaults with sgit).
+- Dinis's own brief for it: four voice memos of 20 Oct 2026 in that repository's briefs/ (otter.ai transcripts, so "send.skit.ai" is send.sgit.ai). Memo 01: "I want to do send.skit.ai because it's still the send stuff ... we also have agentic workflows that need that, and we're about to have PKI all wired in"; "we should embrace QR codes". Memo 02: api.send.sgit.ai as the released, versioned code; the send site as its usage, examples "and also the commercialization angle of it ... the whole point of this is for this to have the full-blown usage commercial model". No price in either.
 - So this cell builds on that site and its repository, not from scratch. Putting Lambdas at send.sgit.ai would replace it; that is Dinis's choice. My recommendation: keep the site at send.sgit.ai and serve the Lambdas on a separate API host (name for Dinis), the role send.sgraph.ai plays today.
 
 ## 1. Product
@@ -22,7 +23,7 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
 
 ## 2. Site
 - A product site for send.sgit: what it is, the three flows, how to use from a terminal and from a Claude session, pricing (only once Dinis gives it), and the app itself.
-- Repository: proposed SovereignWebsite/Site__Tool__Send (the name in briefs/cl-8.tools.send.md), through cl-8.factory. Domain: decision request to cl-8.decisions (does a domain for "send.sgit" exist or need buying; or a sub-domain of an existing one).
+- Repositories: the site exists (SGit-AI/SGit-AI__Website__Send; API SGit-AI/SGit-AI__Website__Send__API). Push for a site agent asked of cl-8.account.conductor (13:31Z); owner SGit-AI, so a record or Dinis's word. Agents' home proposed SovereignWebsite/Site__Agent__Send, through cl-8.factory. Domain: decision request to cl-8.decisions (does a domain for "send.sgit" exist or need buying; or a sub-domain of an existing one).
 - Nothing goes public before Dinis reviews that exact version. Media through cl-8.maestro's queue.
 
 ## 3. Billing: pay per use

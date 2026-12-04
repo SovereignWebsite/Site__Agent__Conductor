@@ -30,11 +30,11 @@
       "SovereignWebsite/Site__Agent__Maestro (brief)",
       "SovereignWebsite/Site__Agent__Decisions (records)",
       "the-cyber-boardroom/SGraph-AI__App__Send (SG/Send source; not yet cloned by me)",
-      "SGit-AI/SGit-AI__Website__Send (the live send.sgit.ai site; not yet cloned)"
+      "SGit-AI/SGit-AI__Website__Send (the live send.sgit.ai site; cloned 063bef9)"
     ],
     "to_request": [
-      "the send.sgit site repository (name proposed in plan.md; via cl-8.account.conductor to cl-8.factory)",
-      "the cell's agents' home repository (same route)"
+      "SovereignWebsite/Site__Agent__Send (proposed; agents' home) via cl-8.account.conductor (session_015gaHdc2LVRxQFYUF97v8ap) to cl-8.factory, asked 13:31Z",
+      "push to SGit-AI/SGit-AI__Website__Send and SGit-AI/SGit-AI__Website__Send__API for a site agent: owner outside SovereignWebsite, needs a record or Dinis's word; asked 13:31Z"
     ]
   },
   "cell": [],
@@ -53,12 +53,12 @@
       "since": "2026-12-04T11:33Z"
     },
     {
-      "what": "site and agents' home repositories",
-      "who": "cl-8.factory via cl-8.account.conductor (not yet asked)",
-      "since": "2026-12-04T11:30Z"
+      "what": "agents' home repository; push to the SGit-AI site repositories",
+      "who": "cl-8.account.conductor, then cl-8.factory (and a record or Dinis for SGit-AI)",
+      "since": "2026-12-04T13:31Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis; records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T13:28Z"
+  "updated": "2026-12-04T13:31Z"
 }

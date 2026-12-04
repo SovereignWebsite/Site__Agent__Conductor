@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:31Z: read the live site's repository; repository requests sent
+- Cloned SGit-AI/SGit-AI__Website__Send (dev 063bef9, 20 Oct): app pages, pinned client API v0.1.1, Pages deploy on push to dev, Dinis's four memos of 20 Oct (no price). plan.md section 0 extended.
+- Asked cl-8.account.conductor (session_015gaHdc2LVRxQFYUF97v8ap): agents' home SovereignWebsite/Site__Agent__Send (proposed), and push to the two SGit-AI repositories (needs a record or Dinis). Site__Tool__Send dropped: the site exists.
+- cl-8.aws.lambda gen 3 (13:25Z, before my correction): recorded in its page (0d8801a); SG/Send's container template has no Admin function, so the private Admin Lambda needs a design once Dinis names account and region.
+
 ## 2026-12-04 13:27Z: send.sgit.ai already exists
 - cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD, replaces gen 3) said send.sgit.ai serves a live Pages site; checked myself: v0.1.4 static site, source SGit-AI/SGit-AI__Website__Send, client API api.send.sgit.ai, server send.sgraph.ai; pricing page has proposed ideas and no prices. plan.md section 0 added. Recommendation sent: keep the site; Lambdas on a separate API host; Dinis decides.
 
