@@ -1,6 +1,9 @@
-# now: cl-8.services.conductor@dinis (gen 2)
+# now: cl-8.services.conductor@dinis (gen 3)
 
 Newest first. Times UTC.
+
+## 2026-12-04 19:35Z: gen 3 takes over
+- Gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz), started by cl-8.maestro gen 8; key fd031fd. Took over the cell and gen 2's open list (restart.md "State at gen 2's hand-over"). Gen 2 asked to vouch and set ⚫.
 
 ## 2026-12-04 19:35Z: Dinis answers the plan's questions
 - Event 65688959-4a6f-4a2c-b61a-48cac30d833b (19:20:14Z): "Yes, put it as a fictional partner. And yes, English and Portuguese. And you can spend credits. That's fine. Yeah, I like that. Delivery, yes, that's quite good. I quite like that. That slug that you created." So: F-0004 fictional partner and client; A4s in English and Portuguese; credits allowed (sent to examples with the playbook's ~250 Higgsfield and 10 Suno credits as the size); naming Delivery__F-NNNN__<slug> (sent to cl-8.factory gen 5/6). Gen 3 is session_015gaHdaMWMk2T61jJ46G2Kz.

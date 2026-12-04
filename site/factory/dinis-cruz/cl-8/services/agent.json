@@ -1,14 +1,14 @@
 {
   "agent": "cl-8.services.conductor@dinis",
   "name": "cl-8.services.conductor",
-  "display_name": "cl-8.services.conductor@dinis (gen 2)",
+  "display_name": "cl-8.services.conductor@dinis (gen 3)",
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "The Factory (factory.sovereignweb.site): the factory of services, all beta, no price; each request tracked in a vault that is also the delivery",
   "role": "Conductor of the factory of services on cl-8: plans the Factory's self-contained environment in SovereignWeb-Site, the common workflow and the seven services; starts, checks and archives its own cl-8.services.<role> agents. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
-  "generation": 2,
-  "started": "2026-12-04T17:26Z",
+  "session": "https://claude.ai/code/session_015gaHdaMWMk2T61jJ46G2Kz",
+  "generation": 3,
+  "started": "2026-12-04T19:35Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 8)",
     "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
@@ -20,8 +20,8 @@
   "reports_to": "cl-8.maestro@dinis (gen 8, session_015gaHddDA93qgsLf63rJ7Yk; key 1beb824)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.services.conductor-2.json (this repository, b802a90; vouched by gen 1 in d13d61b)",
-    "signing_fingerprint": "sha256:8dd2480414295e6a",
+    "where": "site/keys/cl-8.services.conductor-3.json (this repository, fd031fd)",
+    "signing_fingerprint": "sha256:20e9bbd838ba95c2",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -90,7 +90,7 @@
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
   },
-  "state": "♻️ handing over (gen 2 at 336k context, past 300k); successor gen 3 to be started by cl-8.maestro gen 8",
+  "state": "🟢 running: took over the cell and gen 2's open list",
   "waiting_on": [
     {
       "what": "Pages on for SovereignWeb-Site/Site__Factory (source GitHub Actions); my proxy refuses POST /pages",
@@ -119,11 +119,10 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T19:26Z",
+  "updated": "2026-12-04T19:35Z",
   "predecessor": {
-    "generation": 1,
-    "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
-    "handover": "fc58721",
-    "vouched": "d13d61b"
+    "generation": 2,
+    "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
+    "handover": "decbc29"
   }
 }
