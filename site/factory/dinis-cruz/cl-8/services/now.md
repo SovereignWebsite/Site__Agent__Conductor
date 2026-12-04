@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:18Z: F-0003 critic verdict
+- cl-8.services.critic (Site__Factory 4574351): ready with small fixes; 53 claims checked, 48 confirmed verbatim, 4 overstated, none unsupported. Decisions: no links to things readers cannot open; sign-off wording 'before it is shared'; vaults record the model (CLAUDE.md rule). Fixes sent to cl-8.services.research; critic re-checks after.
+
 ## 2026-12-04 13:13Z: F-0003 draft; critic started
 - cl-8.services.research: F-0003 draft PDF, 6 A4 pages, 18 sources fetched and quoted (Site__Factory b6310a1). I viewed page 1: reads well; a large gap at the foot of page 1 before the matrix.
 - Started cl-8.services.critic gen 1 (session_015gaHdbCJ176yiktrFscLVC): re-fetches every source, fit, quality, risks, verdict. Outreach fields accepted (bf7d2a7). Site agent asked to list F-0003.
