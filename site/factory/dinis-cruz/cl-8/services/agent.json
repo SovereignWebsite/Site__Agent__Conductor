@@ -50,6 +50,12 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy",
       "work": "F-0002 infographics about the Factory (OpenRouter)"
+    },
+    {
+      "agent": "cl-8.services.research@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
+      "work": "F-0003 research briefing PDF on service factories"
     }
   ],
   "works_with": {
@@ -73,5 +79,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T12:02Z"
+  "updated": "2026-12-04T13:05Z"
 }
