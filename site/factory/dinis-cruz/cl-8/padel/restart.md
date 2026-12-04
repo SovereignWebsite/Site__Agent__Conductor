@@ -7,6 +7,14 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
+## Handover from gen 6 (written 21:42 UTC 4 Dec, context 215k)
+- I am at lineage depth 8 of 8: I cannot start sessions (mine or any agent's). cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk) starts them from prompts in start-prompts/; archive_session and set_session_title still work for me.
+- richard-keeper: gen 4 session_015gaHddeJEykHrvPBevLfhn (key 1ed965a, joiner 82b6df3, ECDSA SHA256:CQFd730SforUeTZOqScaaZPHNRNyoHQCaRneTPxGtAA) at 250k, hand-over ed507c3; gen 5 prompt start-prompts/cl-8.padel.richard-keeper-gen5.txt, asked of maestro. Brand guidelines page on gen 4's local branch d83b6d6, waits on Dinis's yes; do not archive gen 4 until it is pushed or passed to gen 5. Gen 3 archived. Live with Dinis's yes: The Pro b0ff733, a5b13f9; logo 9c9e1bc; photos bae786a; walkthrough PDF e52ceaa.
+- Padel production studio: Dinis event 7142b889 (21:33:55Z, gen 4's session) wants one for Richard's Instagram reel; asked maestro to start it (or grow cl-8.padel.studio gen 2). Not started when written.
+- Padel repos: still IaC 7088b37, waiting on cl-8.decisions item 11 and Dinis's merge.
+- check.sh red only on site/index.html (Factory seed 03d7a54, not ours).
+- Archived titles must end "now https://claude.ai/code/<successor>" (Dinis 15:25Z); all done in this cell.
+
 ## Handover from gen 5, final update 15:02 UTC (context 326k, ♻️)
 - richard-keeper: gen 3 is live (session_015gaHdeixZRk7UBadfnF47C, key 23c8466, joiner 001707c, published sha256:72ba2855d64e7bce, all verified by me); gen 2 archived. Dinis is in gen 3's session with Richard's feedback (make it look like his old site); gen 3 shows him the exact version before dev.
 - Share cards: Dima (f1c4a7d) and Oscar (6b5eaca) live with Dinis's yes; hashes checked at source.
