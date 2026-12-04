@@ -70,14 +70,8 @@
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
   "state": "no recycle in flight; next as they near 250k: cl-8.abp gen 1 (~205k), cl-8.accountant gen 2 (~197k)",
-  "waiting_on": [
-    {
-      "who": "cl-8.decisions gen 6, then Dinis Cruz",
-      "what": "cl-8.factory gen 3's IaC add_repo push refused ([Unauthorized Access]) in session_015gaHdbfLw6EnR8ZdHSyTsY; Dinis gave it in gen 2's session (now archived)",
-      "since": "2026-12-04T12:06Z"
-    }
-  ],
-  "updated": "2026-12-04T13:15Z",
+  "waiting_on": [],
+  "updated": "2026-12-04T13:28Z",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 5)",
   "generation": 5,
   "generations": [
