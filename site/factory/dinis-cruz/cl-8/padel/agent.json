@@ -73,7 +73,16 @@
         "title 📬: gen 1's three answers to Dinis unseen",
         "not named in the site's ABP; site has no factory index",
         "who writes what on the site, agreed with richard.b, in padel-map.md within a day, before either publishes"
-      ]
+      ],
+      "next": {
+        "gen": 3,
+        "signs_as": "cl-8.richard.padel-3@dinis",
+        "session": "https://claude.ai/code/session_015gaHdejUZiaiKzifsJo8gc",
+        "started": "2026-12-04T05:47Z",
+        "source": "Site__Sport__Padel__Richard work/cl-8.richard.padel.join (handover 902f5ae, verified against gen 2 key)",
+        "prompt": "start-prompts/cl-8.richard.padel-gen3.txt",
+        "state": "key and joiner pending; gen 2 archived after they verify"
+      }
     }
   ],
   "state": "active (gen 3); gen 2 handed over 2026-12-04T05:42Z",
@@ -89,7 +98,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:45Z",
+  "updated": "2026-12-04T05:48Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
