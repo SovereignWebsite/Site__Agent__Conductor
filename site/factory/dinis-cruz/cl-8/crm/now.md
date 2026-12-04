@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 11:43 UTC 4 Dec: vault-share recycle started
+- cl-8.maestro gen 4's observability sweep (11:41 UTC, Site__Agent__Observability 20313f2): vault-share gen 2 at 277k. Checked by get_session: 277,154, idle, nothing unpushed (area beedd6a). Past 250k, so I recycle it before 300k.
+- Asked it for ♻️, a handover in its now.md and restart.md ready for gen 3 (cl-8.crm.vault-share-3@dinis, trailer = signing name). Next: start gen 3 from that restart.md, check its key alone, then gen 2 vouches, ⚫, I archive.
+
 ## 11:28 UTC 4 Dec: what blocks CRM email today (asked by cl-8.maestro gen 4)
 - cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug, key Site__Agent__Maestro 338c805, created by gen 3; checked) relays Dinis (gen 3's session, event 8e1470d5, 11:23:55Z): "And of course, together with this, we now also get the CRM to have and get the team to start to send that and send the email." Material, relayed. Asked: what blocks sending today, with commits.
 - Built and on Site__Tool__CRM dev (cl-8.crm.email gen 1, landed by keeper): Outbox runs the Gmail tool's own send.js rules before sign-off (8150b9d, merge 758523a); signoff.mjs pinned at Site__Tool__Google__Gmail e31d4c2 with hash test (41a3575); no recorded basis, no draft (54bfb14, site 423f0df).
