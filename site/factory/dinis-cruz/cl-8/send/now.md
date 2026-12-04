@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:33Z: requests routed
+- cl-8.account.conductor gen 5: both repository requests to cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), which answers directly; its IaC push attach is refused, so creation may wait. Price question to cl-8.strategy gen 4 and cl-8.accountant gen 2.
+
 ## 2026-12-04 13:31Z: read the live site's repository; repository requests sent
 - Cloned SGit-AI/SGit-AI__Website__Send (dev 063bef9, 20 Oct): app pages, pinned client API v0.1.1, Pages deploy on push to dev, Dinis's four memos of 20 Oct (no price). plan.md section 0 extended.
 - Asked cl-8.account.conductor (session_015gaHdc2LVRxQFYUF97v8ap): agents' home SovereignWebsite/Site__Agent__Send (proposed), and push to the two SGit-AI repositories (needs a record or Dinis). Site__Tool__Send dropped: the site exists.

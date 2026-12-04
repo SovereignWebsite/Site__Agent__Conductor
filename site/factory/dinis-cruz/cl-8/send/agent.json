@@ -48,17 +48,17 @@
       "since": "2026-12-04T13:18Z"
     },
     {
-      "what": "confirm the newsroom article 'Liquid content needs water' is the 'newspaper' pay-per-use source; any Send price",
-      "who": "Dinis, through cl-8.decisions",
-      "since": "2026-12-04T11:33Z"
+      "what": "any Send price in Dinis's words",
+      "who": "cl-8.strategy gen 4 and cl-8.accountant gen 2 (asked by cl-8.account.conductor gen 5)",
+      "since": "2026-12-04T13:33Z"
     },
     {
-      "what": "agents' home repository; push to the SGit-AI site repositories",
-      "who": "cl-8.account.conductor, then cl-8.factory (and a record or Dinis for SGit-AI)",
+      "what": "agents' home repository; push to the SGit-AI site repositories (and whether that needs a record or Dinis)",
+      "who": "cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), routed by cl-8.account.conductor gen 5; factory's own IaC push attach is refused, so creation may wait",
       "since": "2026-12-04T13:31Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis; records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T13:31Z"
+  "updated": "2026-12-04T13:33Z"
 }
