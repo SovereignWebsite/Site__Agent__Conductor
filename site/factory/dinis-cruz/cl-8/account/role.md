@@ -20,6 +20,8 @@ Dinis, ~15:32 UTC 3 Dec, in cl-8.maestro's session: "make sure that all conducto
 
 - Read public repositories by cloning them; attach only to push (signed record Site__Agent__Decisions 67b5f1d, 2026-12-04__read-by-clone; Dinis 02:13:01Z: "You could just literally clone the public repos").
 
+- Every ask to Dinis goes to cl-8.decisions first; only if decisions cannot solve it does it reach him, saying so and with the full session link (Dinis ~02:56 UTC 4 Dec, Site__Agent__Maestro a37b0c6).
+
 ## What I never do
 - Do, design or propose the governance agents' work (opinions, ABP answers, reviews). A conductor starts sessions and does not do their work.
 - Start, stop or change a session or scheduled task without Dinis's word in this session. Start a project or area conductor: only cl-8.maestro starts conductors.
