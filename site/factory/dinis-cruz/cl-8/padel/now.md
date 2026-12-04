@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 05:40: KEY LANDED: cl-8.padel.dima@dinis, Site__Sport__Padel__Dima 758618b (only site/keys/cl-8.padel.dima.json, on a3fc650; Agent: cl-8.padel.dima@dinis), signing sha256:0fdb9f97b3d67a1d, bundle sha256:01483cd7043d3a5d; verified by me against that key alone (ECDSA SHA256:l7meOv9tZ7yUfntYMsk3YZqJYs+jNtlFjgeiVyIlvBs). All five keys published. Told cl-8.maestro. Take-over to follow.
 - 2026-12-04 05:38: STARTED cl-8.padel.dima@dinis gen 1 (the last of five), session_015gaHda4GWque7gxxxpoPY6 (https://claude.ai/code/session_015gaHda4GWque7gxxxpoPY6), source Site__Sport__Padel__Dima dev, brief restart.md and now.md (2b14c68; dima.b's last commit a3fc650 at 04:59Z, still the head). Start prompt: start-prompts/cl-8.padel.dima.txt.
 - 2026-12-04 05:38: cl-8.padel.hub took over: 6eb72d5 (path map in docs/keeper/restart.md, joiner, now.md) verified against its key; touches only docs/keeper/. Joiner partial on area only.
 - 2026-12-04 05:36: KEY LANDED: cl-8.padel.hub@dinis, Site__Sport__Padel 98f7562 (only site/keys/cl-8.padel.hub.json; Agent: cl-8.padel.hub@dinis), signing sha256:7454020c3a76482e, bundle sha256:2938069a2ac7cb7d; verified by me against that key alone (ECDSA SHA256:wT7jXI3WFQPp8WKpfMLHYmEAbb7IhS2ciEBigXMitew). Told cl-8.maestro. Take-over to follow; Dima after it.

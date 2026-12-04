@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:38Z",
+  "updated": "2026-12-04T05:40Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -155,7 +155,7 @@
         "name": "cl-8.padel.dima",
         "session": "https://claude.ai/code/session_015gaHda4GWque7gxxxpoPY6",
         "started": "2026-12-04T05:38Z",
-        "key": null,
+        "key": "Site__Sport__Padel__Dima 758618b, site/keys/cl-8.padel.dima.json, signing sha256:0fdb9f97b3d67a1d (verified by me against that key alone)",
         "taken_over": null
       }
     ],
