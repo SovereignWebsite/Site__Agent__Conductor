@@ -38,12 +38,13 @@
     },
     {
       "agent": "cl-8.observability@dinis",
-      "session": "https://claude.ai/code/session_015gaHdbP9rfSFXgowmjerfL",
+      "session": "https://claude.ai/code/session_015gaHde7kUx8dp29Y2KBW6z",
       "home": "SovereignWebsite/Site__Agent__Observability (source_url, dev)",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.observability.md",
-      "state": "gen 2 active; key live in Site__Agent__Observability ef45821 (signing sha256:202703bc9c9e68ae), gen 1 archived 2026-12-04T11:24:09Z",
-      "generation": 2,
+      "state": "gen 3 started 2026-12-04T11:38:11Z, onboarding; key hand-over from gen 2 pending",
+      "generation": 3,
       "previous_sessions": [
+        "https://claude.ai/code/session_015gaHdbP9rfSFXgowmjerfL (gen 2, handover 6c2df37 at 262k, to be archived once gen 3's key lands)",
         "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A (gen 1, handover 13b3d13 at 250k, archived 2026-12-04T11:24:09Z)"
       ]
     }
@@ -56,7 +57,7 @@
       "since": "2026-12-04T11:28:57Z"
     }
   ],
-  "updated": "2026-12-04T11:32:06Z",
+  "updated": "2026-12-04T11:38:11Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
