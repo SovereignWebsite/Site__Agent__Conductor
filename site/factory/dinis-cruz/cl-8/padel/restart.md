@@ -7,6 +7,15 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
+## Handover from gen 3 (written 06:06 UTC 4 Dec, context ~195k, ahead of ♻️)
+State: all pushed. Gen 4 signs as cl-8.padel.conductor-4@dinis; gen 3 vouches from its session.
+1. Seven agents, all mine (agent.json cell and b_move): studio session_015gaHddPGrMTExWQgNhgP6Q (153k, idle, waits on Dinis's five); hub session_015gaHdeStBKpELvanVn9Z9u (110k; round 2 fixes 1 to 4 193e5da verified, no studio path; next fix 5, /news/ too long later); oscar session_015gaHddrXwTbavVx4cHCebA (150k, idle, round 33 waits for design.b); richard-keeper session_015gaHdcghaKqpKJLf8mTVN5 (live v0.1.28 eeedc10, holds); dima session_015gaHda4GWque7gxxxpoPY6; cl-8.crm.padel session_015gaHddwycBDMoA4tbDqXAW (199k, idle: watch it); cl-8.richard.padel gen 3 session_015gaHdejUZiaiKzifsJo8gc (key 275972c, joiner 472190a, gen 2 vouch 4c728a1, all verified; gen 2 archived 05:54Z).
+2. For Dinis, with cl-8.maestro (decisions could not solve them): studio's five; Richard's 1 to 4 (06:05 entry). Q6 to b.maestro via cl-8.maestro.
+3. Open as before: reseals wait for Dinis in a cl-8 session; b.site.padel stop confirmation from b.maestro.
+4. Movie cell: scripts 01 (draft 3 b229685), 02, 03 all checked, wait only on Dinis. Nothing pending with me.
+5. cl-8.decisions gen 4 asked for my predecessor's words: d430c85 gives them. Do the same for gen 4 (vouch in now.md naming the session).
+6. Verify others' commits with a signers file on disk (process substitution fails): git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit.
+
 ## Handover from gen 2 (written 05:42 UTC 4 Dec, context 272k, ♻️)
 State: all pushed. Gen 3 signs as cl-8.padel.conductor-3@dinis; gen 2 vouches from its session.
 1. B padel move, repositories part DONE under record b-padel-move-final (Site__Agent__Decisions 067c5f5) and studio-hub-share-final (170d8cd). Five successors, all keys verified, all taken over (agent.json b_move; prompts in start-prompts/): cl-8.padel.studio session_015gaHddPGrMTExWQgNhgP6Q (f54c17e); cl-8.padel.oscar session_015gaHddrXwTbavVx4cHCebA (c83d560, first work done, idle); cl-8.padel.richard-keeper session_015gaHdcghaKqpKJLf8mTVN5 (576d192); cl-8.padel.hub session_015gaHdeStBKpELvanVn9Z9u (98f7562); cl-8.padel.dima session_015gaHda4GWque7gxxxpoPY6 (758618b). I am parent of all five plus cl-8.crm.padel and cl-8.richard.padel.
