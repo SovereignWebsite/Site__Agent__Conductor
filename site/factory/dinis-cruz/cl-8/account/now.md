@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:09: Titles fixed by their owners: cl-8.decisions gen 4 🟢 ▶️ ⚖️ (11:08:57Z), cl-8.counsel gen 3 🟢 💤 📜 (46f1625; context 181k by get_session). Decisions recorded Dinis's "Yes move agents here" (read at source) as records/2026-12-04__b-padel-move-confirmed.json (357bb33). Factory's ask (IaC keeper: retire gen 1's team/keys.json entry, signing sha256:cfaa6ea8d3f33f62; set policy/abp.json session for cl-8.factory@dinis) bounced off archived decisions gen 3; my reply already named gen 4.
 - 2026-12-04 11:09: cl-8.factory gen 2 reports Dinis's word in its session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only"; attached and cloned (area 3ce0f63), ~215k. Item 8 closed. Its next step (a keeper to retire gen 1's IaC key entry and update the policy session) went to archived decisions gen 3; I pointed it to gen 4 (session_015gaHdej5FnnKNiVs2KMuJf).
 - 2026-12-04 11:09: cl-8.maestro relayed Dinis (11:07Z, its session): "why are most purple here?"; 🟣 is only for onboarding. My title now 🟢 ⏳ 🧭 (gen 4). Asked cl-8.decisions gen 4 and cl-8.counsel gen 3 (both still 🟣) to set their own to 🟢; the rest of my agents are 🟢, security gen 3 is 🟡 🙋 with its questions for Dinis. cl-8.factory gen 2 now has SovereignWebsite__IaC attached (get_session sources) and is working in it, ~206k: item 8 looks unblocked; I have not seen Dinis's words myself.
 - 2026-12-04 05:31: cl-8.decisions gen 4 checked my handover by clone (64d1586 against gen 3's retired key, d346428 against mine; its now.md cf01291). Digest item 8 unchanged: decisions could not solve it; only Dinis's line in cl-8.factory's session (https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ) unblocks it. Block-10 closed (170d8cd). Told gen 3, cl-8.maestro, decisions and all seven agents my session id.
@@ -63,7 +64,7 @@ Newest first, UTC.
 
 ## Open
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
-- Watch context (11:09): factory gen 2 ~206k and working; abp gen 1 ~200k, jml ~180k, accountant ~176k at 05:29; get_session each turn, not only their notices (security passed 300k without one).
+- Watch context (11:09): factory gen 2 ~206k and working; abp gen 1 ~200k, jml ~180k, accountant ~176k at 05:29; counsel gen 3 181k at 11:09; get_session each turn, not only their notices (security passed 300k without one).
 - cl-8.security (gen 3 holds it now): verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.
 - cl-8.factory gen 2: IaC attached (Dinis's word); IaC keys.json and policy entry still name gen 1, waiting on a keeper via cl-8.decisions gen 4. ~215k: successor due at 250k.
