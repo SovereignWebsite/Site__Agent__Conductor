@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:08Z: cl-8.maestro is now gen 6
+- Report to session_015gaHdd9iXPgri233uMHsqM (key site/keys/cl-8.maestro-6.json, 00d7573, checked). Host name, beta terms and factory pages are with Dinis in its session. F-0001 and F-0002 stay unpublished until his sign-off.
+
 ## 2026-12-04 13:07Z: outreach agent; sovereignweb.ai blocked
 - From cl-8.maestro gen 5 (round 7, map 0f): outreach/sales/marketing agent and sovereignweb.ai sooner. Started cl-8.services.outreach gen 1 (session_015gaHdbvNKdjcjKkAi44zZi): signals, go-to-market plan, DRAFT LinkedIn text for F-0003; no contact or posting.
 - sovereignweb.ai: SovereignWeb-AI not linked to the Claude App; my repository-create there was refused by my session's permission check, not retried. Dinis's step. cl-8.decisions gen 5 session is now inactive (recycled); told the maestro.
