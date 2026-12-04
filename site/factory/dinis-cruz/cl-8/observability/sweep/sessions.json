@@ -1,0 +1,175 @@
+{
+ "schema": "cl-8.sessions-snapshot/1",
+ "at": "2026-12-04T02:20:19Z",
+ "source": "list_sessions (mine) from cl-8.conductor.observability's session; titles and summaries are each session's own words (material)",
+ "count": 24,
+ "archived_not_listed": 2,
+ "sessions": [
+  {
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "title": "🟡 🙋 🎼 cl-8.maestro@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: \"1\" keep giving his line per session, or \"2\" an allow rule per agent repository"
+  },
+  {
+   "session": "session_015gaHdcsm5cEHeD8hpajT8B",
+   "title": "🟡 🙋 ⚖️ cl-8.decisions@dinis",
+   "bucket": "working",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHddopy7Uj8n2ps4xuff",
+   "title": "🟡 🙋 🏭 cl-8.factory@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: merge the Site__Agent__GitHub request into IaC dev"
+  },
+  {
+   "session": "session_015gaHdbahPggyFfBF7gmLWZ",
+   "title": "🟢 ⏳ 🧭 cl-8.conductor.account@dinis",
+   "bucket": "completed",
+   "note": "counsel's join waits on Dinis in its own session"
+  },
+  {
+   "session": "session_015gaHddXbuY55ww7xDEEZis",
+   "title": "🟡 🙋 🧭 cl-8.conductor.aws@dinis",
+   "bucket": "review_ready",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHdcZVV6eJMcbsqMd5rM",
+   "title": "🟡 🙋 📬 🧭 cl-8.conductor.crm@dinis",
+   "bucket": "completed",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHdePq8A4TsnZ8vE948w",
+   "title": "🟡 🙋 🧭 cl-8.conductor.gmail@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: start a Gmail worker; attach AgileCell__Tool__Gmail and Site__Tool__Google__Gmail"
+  },
+  {
+   "session": "session_015gaHddQeT7QWt6cZ5W8Lpa",
+   "title": "🟡 🙋 🧭 cl-8.conductor.tools@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: start site, bug fixing and QA workers"
+  },
+  {
+   "session": "session_015gaHdaTBfP1hCsVzgMLbdX",
+   "title": "🟣 ▶️ conductor.observability 🧭 cl-8.conductor.observability",
+   "bucket": "working",
+   "note": "this session"
+  },
+  {
+   "session": "session_015gaHdcZxXDiojSYYZHfQcK",
+   "title": "🟢 💤 📘 cl-8.abp@dinis",
+   "bucket": "completed",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHddcx8PKamMQtxSQBJJ",
+   "title": "🟡 🙋 🛡️ cl-8.security@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: which permission rule, plus three other items"
+  },
+  {
+   "session": "session_015gaHdegf9H28BaMyWdBy8s",
+   "title": "🟢 ⏳ ♟️ cl-8.strategy@dinis",
+   "bucket": "review_ready",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHdb5u2jLRdPWwdEs5qb",
+   "title": "🟢 💤 🧮 cl-8.accountant@dinis",
+   "bucket": "completed",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHdb9CD4BV8MNpyGauUt",
+   "title": "🟡 🙋 📜 cl-8.counsel@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: yes or no to join"
+  },
+  {
+   "session": "session_015gaHddTnU9KgfprcGnoNLs",
+   "title": "🟢 💤 🪪 cl-8.jml@dinis",
+   "bucket": "completed",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHddsKKyg5jsbpfZCg1s",
+   "title": "🟡 🙋 🛠️ cl-8.aws.lambda@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: questions in its now.md"
+  },
+  {
+   "session": "session_015gaHdcUdXmn14M2QAsbqe8",
+   "title": "⚪ ⏸️ 🛡️ cl-8.aws.security@dinis",
+   "bucket": "blocked",
+   "note": "\"resume\" to re-check cl-8.aws.lambda policy 0a3109d"
+  },
+  {
+   "session": "session_015gaHdbWfJ2e3YLUoTYnbHz",
+   "title": "⚫ ⏸️ 🛠️ cl-8.aws.iam@dinis (3)",
+   "bucket": "review_ready",
+   "note": "archiving, not archived"
+  },
+  {
+   "session": "session_015gaHdchzCrmpn4meJMJwgk",
+   "title": "🟣 ▶️ 🛠️ cl-8.aws.iam@dinis (4)",
+   "bucket": "blocked",
+   "note": "needs a permission rule for add_repo and git clones, or Site__Agent__AWS attached"
+  },
+  {
+   "session": "session_015gaHddP7RoPk3QurNh7zcG",
+   "title": "🟡 🙋 🛠️ cl-8.crm.keeper@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: close #1 and #2, merge g.maestro key, PR #1 questions"
+  },
+  {
+   "session": "session_015gaHdaHP4ie9ZFmFvBAP2Y",
+   "title": "🟢 💤 🛠️ cl-8.crm.vault-share@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: the WebSummit vault; yes or no to the e2e test in crm-tests.yml"
+  },
+  {
+   "session": "session_015gaHdbb8gkq5EEmUCCKJVC",
+   "title": "🟢 ⏳ 🛠️ cl-8.crm.email@dinis",
+   "bucket": "completed",
+   "note": "waits on cl-8.conductor.gmail"
+  },
+  {
+   "session": "session_015gaHddwycBDMoA4tbDqXAW",
+   "title": "🟢 💤 🛠️ cl-8.crm.padel@dinis",
+   "bucket": "completed",
+   "note": ""
+  },
+  {
+   "session": "session_015gaHdaNsTJTu8i8SdLaA4H",
+   "title": "🟡 🙋 📬 🛠️ cl-8.richard.padel@dinis",
+   "bucket": "blocked",
+   "note": "needs Dinis: what first"
+  }
+ ],
+ "waiting_on_dinis": [
+  "cl-8.maestro@dinis",
+  "cl-8.decisions@dinis",
+  "cl-8.factory@dinis",
+  "cl-8.conductor.aws@dinis",
+  "cl-8.conductor.crm@dinis",
+  "cl-8.conductor.gmail@dinis",
+  "cl-8.conductor.tools@dinis",
+  "cl-8.security@dinis",
+  "cl-8.counsel@dinis",
+  "cl-8.aws.lambda@dinis",
+  "cl-8.crm.keeper@dinis",
+  "cl-8.crm.vault-share@dinis",
+  "cl-8.richard.padel@dinis"
+ ],
+ "findings": [
+  "Title disagrees with state: cl-8.crm.vault-share shows 🟢 💤 but asks Dinis two things (should be 🟡 🙋); cl-8.aws.iam (4) shows ▶️ but is blocked on a permission (🔴 or 🟡 🙋); cl-8.conductor.aws shows 🙋 with no question in its summary.",
+  "⚪ on cl-8.aws.security is not in the health legend (🟢 🟣 🟡 🔴 ⚫).",
+  "cl-8.aws.iam (3) is ⚫ archiving but not archived; (2) and (1) are archived. Its conductor (cl-8.conductor.aws) can archive it once (4) has taken over.",
+  "One blocker repeats across sessions: add_repo and clone permissions (cl-8.aws.iam (4), cl-8.security's question, cl-8.maestro's \"1 or 2\", my own sweep). A single decision by Dinis clears all of them.",
+  "My own title lacked the v4 role emoji pattern the others use (role word instead); fixed to 🧭 like the other conductors."
+ ]
+}
