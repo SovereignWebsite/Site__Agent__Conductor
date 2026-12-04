@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 14:59Z: cl-8.maestro is now gen 8
+- Report to session_015gaHddDA93qgsLf63rJ7Yk, one short message per batch. Checked: key site/keys/cl-8.maestro-gen8.json at 1beb824 (Site__Agent__Maestro) names that session; commit trailer Agent cl-8.maestro-gen8@dinis.
+
 ## 2026-12-04 14:06Z: security C7 and C8 into the site release plan
 - cl-8.aws.security round 2 agrees with the import map or one bundle; C7 (High, no api-base override in the release, or exact allow list, loader fails closed) and C8 (hashes copied at release, never fetched) added to plan.md section 2 beside C1.
 

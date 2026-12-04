@@ -16,7 +16,7 @@
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.send.conductor.md",
   "plan": "plan.md",
-  "reports_to": "cl-8.maestro@dinis (gen 7, session_015gaHdd8cYVGbL6zq3HK43A; key Site__Agent__Maestro site/keys/cl-8.maestro-7.json, fb0f873; checked 13:52Z)",
+  "reports_to": "cl-8.maestro@dinis (gen 8, session_015gaHddDA93qgsLf63rJ7Yk; key Site__Agent__Maestro site/keys/cl-8.maestro-gen8.json, 1beb824, Agent cl-8.maestro-gen8@dinis; checked 14:59Z)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.conductor-2.json (this repository, a7d831c)",
@@ -70,7 +70,7 @@
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis gen 7 (session_015gaHdb97zuJAz9EFRaiFqT); records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T14:00Z",
+  "updated": "2026-12-04T14:59Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
     "generation": 1,
