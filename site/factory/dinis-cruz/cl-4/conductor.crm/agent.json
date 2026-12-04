@@ -115,6 +115,7 @@
   ],
   "state": "active",
   "waiting_on": [
+    "C12 (cl-4.decisions): which keeper lands on Site__Tool__CRM dev, now that a cl-8 cell has landed 36 commits since 3 Dec 18:56 UTC; cl-4.crm.keeper holds meanwhile.",
     {
       "what": "m330f3fd sealed to the cl-4 keys",
       "who": "cl-1.maestro",
@@ -131,7 +132,7 @@
       "since": "2026-12-03T13:09Z"
     }
   ],
-  "updated": "2026-12-04T08:55Z",
+  "updated": "2026-12-04T08:58Z",
   "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live.",
   "rules_from_dinis": [
     "3 Dec 2026, about 13:03 UTC, in this session: \"restart design and onboarding on cl-4\"; and \"when I ask for one, if it exists I should get the link, if not a new one should be onboarded\".",

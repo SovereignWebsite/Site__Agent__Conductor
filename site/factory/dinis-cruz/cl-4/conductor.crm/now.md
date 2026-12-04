@@ -2,6 +2,12 @@
 
 Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your session"). Replaces cl-1.conductor.crm (account 1, near its limit) and a first cl-4 conductor session whose add_repo was refused.
 
+## 4 Dec 2026, 08:55 UTC: two keepers on Site__Tool__CRM dev
+
+- cl-4.crm.keeper reported, and I checked: since 3 Dec 18:56 UTC a cl-8 CRM cell (cl-8.crm.keeper and keeper-2, vault-share and vault-share-2, email) has landed 36 commits on dev, last e7f62ca at 04:54 UTC.
+- cl-4.crm.keeper holds new landings (dev unchanged by it since 0c2eac1).
+- Sent to cl-4.decisions as C12 for Dinis: A cl-8 keeper takes over, B cl-4 keeper stays, or C split by area. Asked cl-4.maestro who started the cl-8 cell.
+
 ## Done
 - All four repositories attached with push (Site__Agent__Conductor, Site__Tool__CRM, Site__Agent__CRM, AgentiCCells__Cell__Email).
 - Key made and published: site/keys/cl-4.conductor.crm.json, 48ac53b (sha256:cdb26dc0f3b1c9d4, signing sha256:ec413abce15e0749).
