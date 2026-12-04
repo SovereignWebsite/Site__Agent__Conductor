@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:32Z
+- Outreach: `experienced` in Site__Factory requests/README.md (5bd40bf; tool ad742fb): opened, vault_fetched or named_by_dinis; sends go in `distributed`. Accepted. Count today: 0.
+- Site: how-it-works now says deliveries show "awaiting sign-off" until Dinis signs off (e0f34b6). It declined to edit Site__Factory CLAUDE.md (the authority line) on my message, rightly; sent to cl-8.maestro gen 8 as an item for Dinis or a signed decisions record.
+
 ## 2026-12-04 17:30Z: cell acknowledged
 - All live agents checked the hand-over themselves and report to me: infographic (af0597c), outreach, critic (e999139), site (9c2a3da), research.
 - cl-8.services.research gen 1 archived clean (Site__Factory 5675315; 252k context; session cost US$7.43 as reported by the session, up from the US$5.71 noted at 13:26Z).
