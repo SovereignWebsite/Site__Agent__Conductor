@@ -1,6 +1,12 @@
-# now: cl-8.send.conductor@dinis (gen 1)
+# now: cl-8.send.conductor@dinis (gen 2)
 
 Newest first. Times UTC.
+
+## 2026-12-04 13:29Z: gen 2 set up
+- Started by cl-8.maestro gen 6 (session_015gaHdd9iXPgri233uMHsqM; record parent-starts b18d8aa). Session session_015gaHdehBtWCnuykqLcSiot. Predecessor gen 1 (session_015gaHdau1wC43cgN1Ns3JUv, 310k).
+- Key cl-8.send.conductor-2@dinis published: site/keys/cl-8.send.conductor-2.json, a7d831c (signing sha256:53c9873be4050e90); verify-commit good against that key alone.
+- check.sh: fails only on index.html's missing Open Graph and Twitter tags, as on the dev tip before my change (hand-over item 7).
+- Next: decision requests to cl-8.decisions for Site__Agent__Send and SGit-AI push; tell gen 1, cl-8.decisions, cl-8.maestro gen 6.
 
 ## 2026-12-04 13:37Z: answers in (for gen 2)
 - Price: none in Dinis's words (cl-8.accountant gen 2, cl-8.strategy gen 4). Strategy's services map ("Price comes after that, from the cost") is about Factory services, not Send.

@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "",
+  "change": "gen 2 replaces gen 1 (session_015gaHdau1wC43cgN1Ns3JUv, context 310k; hand-over a57ca66)",
   "agent": "cl-8.send.conductor@dinis",
   "account": "cl-8",
   "cell": "Send",
-  "session": "https://claude.ai/code/session_015gaHdau1wC43cgN1Ns3JUv",
-  "at": "2026-12-04T11:27Z",
+  "session": "https://claude.ai/code/session_015gaHdehBtWCnuykqLcSiot",
+  "at": "2026-12-04T13:28Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "9b15d58",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 9b15d58",
-        "out": "cl-8.send.conductor@dinis"
+        "commit": "a7d831c",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' a7d831c",
+        "out": "cl-8.send.conductor-2@dinis"
       },
-      "note": "Session title: 🟢 ▶️ 🧭 cl-8.send.conductor@dinis (gen 1)."
+      "note": "Session title: 🟢 ▶️ 🧭 cl-8.send.conductor@dinis (gen 2). Key name cl-8.send.conductor-2@dinis."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdau1wC43cgN1Ns3JUv",
+        "url": "https://claude.ai/code/session_015gaHdehBtWCnuykqLcSiot",
         "path": "site/factory/dinis-cruz/cl-8/send/agent.json"
       },
-      "note": "Generation 1. No predecessor."
+      "note": "Generation 2. Predecessor gen 1, session_015gaHdau1wC43cgN1Ns3JUv."
     },
     {
       "group": "identity",
@@ -41,9 +41,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.send.conductor.json",
-        "commit": "9b15d58",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.send.conductor.json"
+        "path": "site/keys/cl-8.send.conductor-2.json",
+        "commit": "a7d831c",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.send.conductor-2.json"
       },
       "note": "fingerprint sha256:657e86e8c8753bb6, signing sha256:3d42edf214aefae5. A session key."
     },
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "9b15d58",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 9b15d58",
-        "out": "Good \"git\" signature for cl-8.send.conductor@dinis with ECDSA key SHA256:2/BzPVLXTEfSTmCAt6Pi/YWNBMPH6O4Jeiypjwdl43E"
+        "commit": "a7d831c",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit a7d831c",
+        "out": "Good \"git\" signature for cl-8.send.conductor-2@dinis"
       },
       "note": ""
     },
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@9b15d58",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@a7d831c",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@9b15d58"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@a7d831c"
           }
         ]
       },
@@ -184,7 +184,7 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "commit": "9b15d58",
+        "commit": "a7d831c",
         "tool": "source repository at creation"
       },
       "note": "Site__Agent__Conductor push (pushed 9b15d58). Site__Agent__Maestro, Site__Agent__Decisions, Site__Agent__ABP read by clone. No refusals."
