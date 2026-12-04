@@ -5,8 +5,8 @@
   "owner": "dinis-cruz",
   "project": "account cl-8 governance (account level, not a project or area)",
   "role": "Account-level (governance) conductor for cl-8: does the conductor actions that are account level, vs project or area level. Starts cl-8's governance sessions on Dinis's word in this session; does not do their work.",
-  "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
-  "started": "2026-12-04T04:11Z",
+  "session": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
+  "started": "2026-12-04T04:32Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
@@ -17,9 +17,9 @@
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
   "key": {
     "where": "site/keys/cl-8.conductor.account@dinis.json (this repository)",
-    "fingerprint": "sha256:ecca4d24b8c44ca3",
-    "signing_fingerprint": "sha256:f1ea64a5bff9d3f1",
-    "note": "Generation 2's session key; generation 1's (site/keys/cl-8.conductor.account.json, signing sha256:c4effeced94a5d37) is marked superseded by generation 1."
+    "fingerprint": "sha256:6bee3894ebabc9a4",
+    "signing_fingerprint": "sha256:6759c0149999d12d",
+    "note": "Generation 3's session key, swapped in by generation 2 in 74f8901 (signed by gen 2's key, verified by me); gen 2's retired at site/keys/retired/cl-8.conductor.account-gen2.json."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -69,11 +69,17 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "handed over to gen 3; to be archived by cl-8.maestro",
-  "waiting_on": [],
-  "updated": "2026-12-04T04:35Z",
-  "title": "⚫ [archived] cl-8.account.conductor@dinis (gen 2), now cl-8.account.conductor@dinis (gen 3)",
-  "generation": 2,
+  "state": "generation 3 set up; parent of jml, decisions, factory, strategy, accountant, security, counsel, abp; no recycle in flight",
+  "waiting_on": [
+    {
+      "who": "Dinis Cruz",
+      "what": "in cl-8.factory's session (session_015gaHdc359FhQu6j1UGGfvJ): 'yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only' and approval of the Site__Agent__GitHub merge (IaC 541389a); cl-8.decisions gen 3 could not solve it (digest item 8)",
+      "since": "2026-12-04T04:35Z"
+    }
+  ],
+  "updated": "2026-12-04T04:36Z",
+  "title": "🟡 🙋 🧭 cl-8.account.conductor@dinis (gen 3)",
+  "generation": 3,
   "generations": [
     {
       "gen": 1,
@@ -88,13 +94,15 @@
       "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
       "started": "2026-12-04T04:11Z",
       "started_by": "cl-8.maestro@dinis (gen 2)",
-      "ended": "recycled at ~279k; key swap to gen 3 committed by me"
+      "ended": "recycled at ~279k; key swap to gen 3 committed by me",
+      "archive": "cl-8.maestro (my parent) archives it"
     },
     {
       "gen": 3,
       "session": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
       "started": "2026-12-04T04:32Z",
-      "started_by": "cl-8.maestro@dinis (gen 2)"
+      "started_by": "cl-8.maestro@dinis (gen 2)",
+      "key_swap": "74f8901 (verified against gen 2's key)"
     }
   ],
   "agent_generations": {

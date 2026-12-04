@@ -1,12 +1,12 @@
 {
   "agent": "cl-8.conductor.account@dinis",
-  "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
+  "session": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
   "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "access": "push",
     "area": "site/factory/dinis-cruz/cl-8/account/",
     "why": "the agent's own role repository",
-    "state": "attached at creation (dev); generation 2 key in site/keys/cl-8.conductor.account@dinis.json"
+    "state": "attached at creation (dev); generation 3 key in site/keys/cl-8.conductor.account@dinis.json (swap 74f8901)"
   },
   "needs": [
     {
@@ -43,7 +43,7 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
     "JML joiner: jml.json and jml.txt"
   ],
-  "status": "generation 2 set up 4 Dec ~04:20 UTC",
-  "updated": "2026-12-04T04:20Z",
-  "generation": 2
+  "status": "generation 3 set up 4 Dec ~04:36 UTC",
+  "updated": "2026-12-04T04:36Z",
+  "generation": 3
 }
