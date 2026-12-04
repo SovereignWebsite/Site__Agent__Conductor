@@ -20,6 +20,10 @@
   {
    "at": "2026-12-04T02:21:02Z (about), this session",
    "words": "There should be one for accounts. Because the accounts are kind of isolated, right? So we can start with the main one here for the servant websites, and then we move to the other ones."
+  },
+  {
+   "at": "2026-12-04T02:21:54Z (about), this session",
+   "words": "My comment was that about those decisions of creating the repos should be provided by the decision agents."
   }
  ],
  "read_at_source": "please read both in this session with list_events (kinds user); I did not copy event ids",
@@ -29,7 +33,7 @@
   "why_it_works": "public repositories' runs are readable by any token; sessions here cannot read them (403 through the proxy, 02:14 UTC), a workflow can. Not yet tested: the first run confirms it",
   "cost": "about 300 API calls a run against a 1,000 an hour token limit (estimate)",
   "writes": "one JSON per account (repositories mapped to the account that keeps them, from agents' areas) plus an estate roll-up, committed to the repository: cloning gives all the data; estate.b's dashboard reads it",
-  "both": "I read Dinis's 'both of them' as both the per-account files and the estate roll-up (one workflow, both outputs), and both decisions: the collector itself and this split. Correct me if he meant otherwise"
+  "both": "Corrected by Dinis: 'both of them' meant the decisions to create the repositories; cl-8.decisions provides those decisions, not Dinis in each session"
  },
  "flags": {
   "main": false,

@@ -17,6 +17,7 @@ Updated 2026-12-04 02:18 UTC (times from date -u and commit times; stamps before
 - `bash tools/check.sh` fails locally on index.html (no Open Graph tags) even on clean dev, while CI Pages is green (236aa00, f1ef3de): a local-only difference, noted for the repository's keeper.
 
 ## Dinis's questions (in this session)
+- 2026-12-04T02:21:54Z: "those decisions of creating the repos should be provided by the decision agents". So Site__Agent__GitHub (IaC 541389a) is cl-8.decisions' to decide; asked it to sign, and told cl-8.factory. My earlier reading of "both" corrected.
 - 2026-12-04T02:21:02Z: one collector per account (accounts are isolated), SovereignWebsite first, then the others. Recorded in the collector request (amended) and cl-8.github's brief; cl-8.decisions told.
 - about 02:20 UTC: start monitoring the existing system, my cell included, from what we already have, and put it right; a reporter to monitor all sessions, or a set first. Done: first snapshot [sweep/sessions.md](sweep/sessions.md) (2026-12-04T02:20:42Z); the reporter (cl-8.observability, already named by record estate-liaison) asked of cl-8.decisions to start now: [requests/2026-12-04__session-reporter.json](requests/2026-12-04__session-reporter.json).
 - about 02:19 UTC: "Yes, you need to create that state, but again, the decision agent should underwrite that. And both of them". Sent to cl-8.decisions to underwrite: [requests/2026-12-04__actions-collector.json](requests/2026-12-04__actions-collector.json) (one workflow, per-account files and an estate roll-up).
