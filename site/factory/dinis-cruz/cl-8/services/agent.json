@@ -103,7 +103,7 @@
       "since": "2026-12-04T17:23Z"
     },
     {
-      "what": "sign-off of F-0002 and F-0003 (cde7ba4); naming 'the Sovereign Web Factory' vs factory.com",
+      "what": "sign-off of F-0002, F-0003 (cde7ba4) and F-0005 (03321bf; questions: Prompt2Go = PrompTugal?, Agile films approved?); naming 'the Sovereign Web Factory' vs factory.com",
       "who": "Dinis",
       "since": "2026-12-04T13:26Z"
     },
@@ -114,7 +114,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T17:30Z",
+  "updated": "2026-12-04T17:56Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",

@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:56Z: F-0005 ready for Dinis
+- Critic third pass final (Site__Factory b7454ee): F-0005 at 03321bf READY FOR DINIS. Start here measured (Playwright 1280x800, scripts team/examples/measure/). Questions in request.json: Prompt2Go = PrompTugal?; Agile films approved? Sent to cl-8.maestro gen 8.
+
 ## 2026-12-04 17:52Z: F-0005 nearly ready
 - Examples revised (Site__Factory 59e0fab, e53d93b); critic re-check (86087a0): READY FOR DINIS WITH ONE SMALL FIX (unlink the estate debrief, marked "check"); examples asked. "Start here" times: examples to measure, with method, or leave blank. Pipeline 56e086f: F-0007 packaged (PDF at the coach site repository e52ceaa), trailer and library one "question for Dinis" row.
 
