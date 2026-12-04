@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:35Z: Dinis answers the plan's questions
+- Event 65688959-4a6f-4a2c-b61a-48cac30d833b (19:20:14Z): "Yes, put it as a fictional partner. And yes, English and Portuguese. And you can spend credits. That's fine. Yeah, I like that. Delivery, yes, that's quite good. I quite like that. That slug that you created." So: F-0004 fictional partner and client; A4s in English and Portuguese; credits allowed (sent to examples with the playbook's ~250 Higgsfield and 10 Suno credits as the size); naming Delivery__F-NNNN__<slug> (sent to cl-8.factory gen 5/6). Gen 3 is session_015gaHdaMWMk2T61jJ46G2Kz.
+
 ## 2026-12-04 19:30Z
 - Dinis: "PrompTugal that is correct" (answers the F-0005 Prompt2Go question: the catalogue's PrompTugal item stands). Asked for the two Agile film links; given. Examples to record his answer.
 
