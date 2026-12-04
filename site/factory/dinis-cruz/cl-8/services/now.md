@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:51Z
+- cl-8.maestro is gen 7 (session_015gaHdd8cYVGbL6zq3HK43A, key fb0f873). Actions logs (33 jobs) and rulesets checked for going public: no secrets in clear, no rulesets, no branch protection; answered via cl-8.factory gen 3.
+
 ## 2026-12-04 13:28Z: making Site__Factory public, checked
 - Dinis asked via cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY, ~13:24Z) whether making Site__Factory public has any issue; he also said "every repo that you create here should be public and they can never hold any secrets (in the code)". Checked all 33 commits: no secrets (pattern scan and literal env values, 0 hits), only public keys, no private person or client material. Answered: no issue. Pages still needs his setting. Rule added to role.md.
 
