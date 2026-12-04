@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 03:02 UTC 4 Dec: PRs #1 and #2 closed
+- Keeper, on cl-8.decisions' signed record (60b98fe): Site__Tool__CRM PRs #1 and #2 closed with comments naming the landing commits; /join/ needed no change. With Dinis via decisions' digest: g.maestro's key, the vault question, the one-key question, the CI line.
+
 ## 03:05 UTC 4 Dec: cl-8.decisions says yes to cl-4's queue
 - Signed record Site__Agent__Decisions 2026-12-04__crm-collaborate-cl-4 (60b98fe): signature verified against site/keys/cl-8.decisions.json; authority delegation v2 (Dinis direct, 02:13:01Z, event 0f76e41f), also backed by Dinis's words here (~01:46 UTC). Take items from cl-4's queue that wait on no one; claim by commit; leave C1/C7, C4, C10, C11, C3 with cl-4.decisions.
 - cl-4's queue at 4c918c9 (17:47 UTC 3 Dec) was "clear"; the only items not waiting on Dinis are admin-dev's (5) "replaces" for key links, design's (a) hide replaced agent keys in Share it and (b) no floating Feedback under 600 px. Claimed in claims.md for cl-8.crm.vault-share, which first checks whether they are already on dev.
@@ -18,7 +21,7 @@ Dinis (cl-8.maestro's session, ~02:56 UTC, Site__Agent__Maestro a37b0c6): "if yo
 
 ## Where the cell waits (02:08 UTC 4 Dec)
 Waiting on Dinis:
-1. keeper: close PRs #1 and #2, merge the g.maestro key, the CI line for the share test
+1. keeper: PRs #1 and #2 closed (03:02); g.maestro key, #1 questions and CI line with Dinis via decisions' digest
 2. vault-share: CI yes or no; a person makes the WebSummit vault
 3. conductor.gmail: the Gmail hand-off API (then email sends)
 4. richard.padel: name it in the site's ABP
