@@ -6,7 +6,9 @@ Written 2026-12-04T03:05:47Z by session_015gaHdaTBfP1hCsVzgMLbdX at 329k tokens,
 1. Read CLAUDE.md and START.md in Site__Agent__Conductor; then this area: agent.json (cell, decisions, waiting_on), now.md (open items and Dinis's questions), role.md, briefs/, requests/, sweep/.
 2. Make your own key: `bash tools/setup-signing.sh cl-8.conductor.observability@dinis <your-session-url>`. First commit only your key file (a new session key; mark the old one superseded later).
 3. Work from origin/dev: `git checkout -B obs-dev origin/dev` (the clone's local dev can hold others' unpushed commits); push `HEAD:dev`. Times from `date -u` only.
-4. Verify every cl-8.decisions record before acting: `ssh-keygen -Y verify -f <file with "cl-8.decisions <ssh key from Site__Agent__Decisions site/keys/cl-8.decisions.json>"> -I cl-8.decisions -n sovereignwebsite-decision -s <record>.sig < <record>`, and check its authority (Dinis's event read at source, or the panel).
+4. cl-8.decisions is session_015gaHdbzyeJ1J3BfM2un89t since about 03:05Z, with a new key from Site__Agent__Decisions b162b43 (older records verify against the key before it). Verify every cl-8.decisions record before acting: `ssh-keygen -Y verify -f <file with "cl-8.decisions <ssh key from Site__Agent__Decisions site/keys/cl-8.decisions.json>"> -I cl-8.decisions -n sovereignwebsite-decision -s <record>.sig < <record>`, and check its authority (Dinis's event read at source, or the panel).
+
+Session 2 (session_015gaHde22wh7LCeAtrDpwwy) took over at 03:07Z; its key is site/keys/cl-8.conductor.observability@dinis.json (88e53fc). A session 3 uses a new full-id or short-name file only after this one is marked superseded, since the signer check refuses a key-only commit while a live key exists.
 
 ## State at hand-over
 1. Cell (cells/ part of AgileCell__Observability__Estate, record github-agent):

@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T03:07:57Z (times from date -u). State: active 🟢, session 2.
+Updated 2026-12-04T03:08:32Z (times from date -u). State: active 🟢, session 2.
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T03:07:57Z (times from date -u). State: active 🟢, session 2
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T03:08:32Z: cl-8.decisions is now session_015gaHdbzyeJ1J3BfM2un89t, with a new key (Site__Agent__Decisions b162b43): records from b162b43 on verify against it, older ones against the key before it. Told it my session. cl-8.observability's context sweep (Site__Agent__Observability cb6fa89, 03:06Z): 16 cl-8 sessions over 300k (to cl-8.decisions), 17 at or over 250k (to cl-8.maestro); it repeats every sweep. cl-8.maestro is handing over too.
 - 2026-12-04T03:07:57Z: session 2 (session_015gaHde22wh7LCeAtrDpwwy) took over at 03:07Z from session_015gaHdaTBfP1hCsVzgMLbdX (recycled at 329k, record no-auto-compaction). Key 88e53fc (signing sha256:bf1bc7a1f9104c94; session 1's key superseded in 2dee952). Told cl-8.maestro, cl-8.decisions and cl-8.observability. Site__Agent__GitHub still not cloneable at 03:07Z, so cl-8.github not started.
 - 2026-12-04T03:06:32Z: successor started: session_015gaHde22wh7LCeAtrDpwwy (cl-8.conductor.observability@dinis (2)), from Site__Agent__Conductor dev with restart.md. This session archives once it reports taken over.
 - 2026-12-04T03:05:47Z: this session at 329k tokens, over the 300k line (record no-auto-compaction). restart.md rewritten for a successor; recycling asked of cl-8.maestro.
