@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 21:12Z: Pages failure emails
+- cl-8.factory gen 5 (Dinis showed it the emails): with Pages off on Site__Factory, every push to dev fails pages.yml at configure-pages; F-0011's ~12 pushes 19:45 to 19:47Z sent ~12 emails. Asked site to guard the deploy (check GET /pages first, skip when off, starts by itself once on); research and examples to batch pushes.
+- F-0011 final critic check READY FOR DINIS (Site__Factory 9e64e2e on 8eef6e8).
+
 ## 2026-12-04 20:25Z: F-0011 ready for Dinis
 - Critic: READY FOR DINIS (Site__Factory a6ca925, addendum f1f57e9). Research fixed the review points and withheld a client name in Dinis's words (a0714da, 5807ac1, eaf178b); my grep of the tree at eaf178b finds it nowhere. Name stays in git history: same history question as F-0004.
 - Next for F-0011: infographics (with cl-8.services.infographic) and deck. For Dinis: sign-off; the standing ChatGPT research partner proposal (notes.md).
