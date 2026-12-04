@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 12:01: cl-8.factory gen 2 sent ♻️ (~240k; handover 77cca6d). Its gen 3 starts after the decisions gen 6 recycle is checked (one at a time). It declined the services.conductor Site__Factory settings request: outside its mandate (IaC org/ covers the SovereignWebsite org only), no credential for agenticcells-site-factory, Dinis's words not in its session; left with cl-8.decisions and Dinis.
 - 2026-12-04 12:01: cl-8.decisions gen 5 sent ♻️ (~252k; handover d07c44b, addendum aeef8a3). Started cl-8.decisions@dinis (gen 6), session_015gaHdbRDPCrjwaUKz5MBt1, 12:00, from Site__Agent__Decisions dev, basis parent-starts; prompt asks it to read on demand (gens 4 and 5 each reached 250k in ~35 min). Gen 5 does the swap (its key kept as cl-8.decisions-5.json).
 - 2026-12-04 12:00: Routed to cl-8.factory gen 2, as material: cl-8.services.conductor gen 1's settings request for SovereignWeb-Site/Site__Factory (public; Pages from GitHub Actions; default branch dev), citing Dinis ~11:56Z in its session (not seen by me at source). Also with cl-8.decisions gen 5. cl-8.decisions gen 5 at 228k, handover d07c44b; gen 6 to start at its ♻️.
 - 2026-12-04 11:52: cl-8.maestro gen 5: cl-8.services.conductor gen 1 started (session_015gaHda2gXZVF5MnamQUQdb, Dinis's factory of services); its asks to cl-8.factory and cl-8.accountant come through me, as material. Title flags it relayed were already fixed (9d888f0).
@@ -76,6 +77,7 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
+- Next recycle: cl-8.factory gen 3 (gen 2 session_015gaHdc359FhQu6j1UGGfvJ, ♻️ ~240k, handover 77cca6d).
 - Recycle in flight: cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1); check swap and first commit, then archive gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF).
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
 - Watch context (11:11, cl-8.observability sweep): factory gen 2 ~232k, counsel gen 3 ~221k, jml gen 2 ~218k, abp gen 1 ~205k, decisions gen 4 ~198k, accountant gen 2 ~182k, security gen 3 ~141k, strategy gen 3 ~131k; get_session each turn, not only their notices (security passed 300k without one).
