@@ -70,7 +70,7 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "running: gen 4 set up; no recycle in flight",
+  "state": "♻️ handover written at ~308k; waiting for gen 5 from cl-8.maestro gen 5",
   "waiting_on": [
     {
       "who": "cl-8.decisions gen 6, then Dinis Cruz",
@@ -78,8 +78,8 @@
       "since": "2026-12-04T12:06Z"
     }
   ],
-  "updated": "2026-12-04T12:06Z",
-  "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 4)",
+  "updated": "2026-12-04T13:04Z",
+  "title": "🟡 ♻️ 🧭 cl-8.account.conductor@dinis (gen 4)",
   "generation": 4,
   "generations": [
     {

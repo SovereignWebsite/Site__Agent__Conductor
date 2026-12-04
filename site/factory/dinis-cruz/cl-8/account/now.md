@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 13:04: ♻️ my context ~308k (get_session), past 300k: I missed the 250k line by not checking myself each turn. Handover in restart.md; asking cl-8.maestro gen 5 to start my generation 5. Sweep 13:03: jml gen 2 ~260k (past 250k, no notice), security gen 3 ~249k, abp ~205k. Strategy recycle in flight (gen 4 session_015gaHdeYnsAiFaExCXD1mR4).
 - 2026-12-04 13:03: cl-8.accountant gen 2 at 193k (12:07); delivery-cost material from cl-8.services.conductor routed to it (it kept no figure: Site__Factory is private). cl-8.strategy gen 3 sent ♻️ (~240k; handover 623fada). Started cl-8.strategy@dinis (gen 4), session_015gaHdeYnsAiFaExCXD1mR4, 13:03, from Site__Agent__Strategy dev, basis parent-starts; gen 3 does the swap (its key kept as cl-8.strategy-3.json; its restart.md step 2 names an old outgoing session, corrected in the prompt).
 - 2026-12-04 12:06: cl-8.factory recycle done: swap 10ba645 by gen 2's key verifies (two key files; new file names gen 3's session, signing sha256:ac842e8520d731c5); gen 3's first own commit 1a8c0c5 verifies against the new key, Claude-Session gen 3. Gen 2 (session_015gaHdc359FhQu6j1UGGfvJ, ~295k, nothing unpushed) titled ⚫ [archived] and archived by me. Gen 3's IaC add_repo push was refused in its session: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]."; it took this to cl-8.decisions gen 6 (not routed round). Gen 2 held the only IaC attach; archived at the 300k limit, its IaC key-entry work was waiting on a keeper anyway. No recycle in flight.
 - 2026-12-04 12:03: cl-8.decisions recycle done: swap e5bb9b7 by gen 5's key verifies (two key files only; new file names gen 6's session, signing sha256:e5422b92eb363b7b); gen 6's first own commit 5a0c77e verifies against the new key, Claude-Session gen 6. Gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF, ~271k, nothing unpushed) titled ⚫ [archived] and archived by me.
@@ -81,6 +82,7 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
+- Next recycle after strategy: cl-8.jml gen 2 (~260k, no ♻️ notice), then security gen 3 (~249k).
 - Recycle in flight: cl-8.strategy gen 4 (session_015gaHdeYnsAiFaExCXD1mR4); check swap and first commit, then archive gen 3 (session_015gaHdcDJJKCov5a4S1bRT9).
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
 - Watch context (11:11, cl-8.observability sweep): factory gen 2 ~232k, counsel gen 3 ~221k, jml gen 2 ~218k, abp gen 1 ~205k, decisions gen 4 ~198k, accountant gen 2 ~182k, security gen 3 ~141k, strategy gen 3 ~131k; get_session each turn, not only their notices (security passed 300k without one).
