@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:02Z: check-in
+- Site__Factory unchanged: private, Pages off, last run 6235f17 failed, github.io 404. Waiting on Dinis. Both agents idle.
+
 ## 2026-12-04 12:27Z: check-in
 - Site__Factory: still private; default branch reads dev; Pages runs fail (latest 6235f17); github.io URL 404. Waiting on Dinis (not chased with decisions or cl-8.factory: that route is withdrawn).
 - cl-8.services.site gen 1: idle, review-ready (last 6235f17: F-0002 linked). cl-8.services.infographic gen 1: idle, F-0002 delivered awaiting sign-off.
