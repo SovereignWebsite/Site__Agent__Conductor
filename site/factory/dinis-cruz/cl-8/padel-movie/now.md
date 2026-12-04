@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:03 script 01 checked line by line; lob draft 1 rendered
+- Padel cell's check of script 01 (3ba1d54) recorded in scripts/01-left-or-right.md: F5 checked, F3 narrowed, F6 first half checked; F4 and beat 2 to reword; F1, F2, F6 second half, F8 need a coach; F7 held (no source; FIP refused with HTTP 403). Draft 2 of 01 will stand on sources alone.
+- Script 03, the lob: 13 beats, 39 s, from the padel cell's list 2c and the studio play's own explanation (beats 2 and 7 flagged as not in the 2c list), on lob-to-take-net and short-lob, four players. Draft 1 silent: 39 s, 6.6 MB, sha256 679cfd67b53758d3, scratchpad only, shown to Dinis. Contact sheet render/03-draft1-contact.jpg (128 KB). Sent to the padel cell.
+
 ## 2026-12-04 04:58 answers in; bandeja draft 1 rendered (sourced lines only)
 - cl-8.padel.conductor's check (6023342): format.md has no rule errors; four fixes (sides named from the players' end; forehands-in-the-middle only for some pairs; the side rule card unsourced; four players in rally beats). Script 01 mostly unsourced; bandeja and lob well sourced, sides third. No coach attached to anything; none has agreed to narrate or reshare.
 - cl-8.decisions gen 3 (04:43): which account posts, music and a vault are Dinis's (digest item 10); meanwhile silent renders, no third-party music, large renders out of git. cl-8.maestro (04:42): how to make an sgit vault when allowed; not made, since decisions says the vault is Dinis's call.
@@ -27,9 +31,8 @@ Newest first. Times UTC.
 - Session id sent to cl-8.padel.conductor, cl-8.decisions and cl-8.maestro.
 
 ## Open
-1. Padel cell: wording check of script 02 (bandeja); then draft 2.
-2. Script 03 (the lob) on the padel cell's sourced list (2c), on the studio's lob-to-take-net play.
-3. Script 01 (sides) rewritten on sourced lines only, third.
+1. Padel cell: wording checks of scripts 02 (bandeja) and 03 (lob); then draft 2 of each.
+2. Script 01 (sides) draft 2 on sourced lines only (the padel cell's 3ba1d54), third.
 4. Waiting on Dinis via cl-8.decisions (digest item 10): which account posts; music; a vault for renders. Until a vault exists, drafts live only in this session's scratchpad and are lost when it ends (the render code in git can remake them in about 3 minutes).
 5. Draft improvements: open-lock icon; a visible left-handed racket; ball arcs in the top view; softer crop edge.
 
