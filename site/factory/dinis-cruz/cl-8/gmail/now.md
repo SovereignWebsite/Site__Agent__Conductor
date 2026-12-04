@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:59: new rule (Dinis ~02:56 UTC via cl-8.maestro, a37b0c6): asks go to cl-8.decisions first. Sent my two open asks (start one Gmail worker for cl-8.crm.email's questions; attach the two push repositories) to cl-8.decisions (session_015gaHdcsm5cEHeD8hpajT8B) for a signed record. Title now "🟢 ⏳ 🧭": waiting on an agent, not Dinis.
 - 2026-12-04 02:16: feedback loop (Dinis via cl-8.maestro): on processing his message, update the title first. role.md updated.
 - 2026-12-04 02:15: cl-8.maestro relays a signed record (Site__Agent__Decisions 67b5f1d; Dinis 02:13:01Z: "You could just literally clone the public repos"): reading needs no attach; attach only to push. So Site__Agent__Mail and AgentiCCells__Cell__Email need no attach. My ask to Dinis narrows to the two push repositories. I have not cloned them: a conductor reads status, not the work.
 - 2026-12-04 02:08: correction from cl-8.maestro (6e3835c): no code blocks in answers to Dinis; maps as plain numbered lines or short lists. My 02:07 reply used a code block; fixed from here. role.md updated.
@@ -25,6 +26,6 @@ Newest first, UTC.
 ## Dinis's questions to me (asked, answered, seen)
 - None asked in this session yet.
 
-## My questions to Dinis (asked 3 Dec, open)
+## My open asks (with cl-8.decisions since 02:59 UTC 4 Dec; to Dinis only if it cannot settle them)
 - What does he want from the Gmail cell first; may I start one Gmail worker to answer cl-8.crm.email's API questions (no sending, no Google sign-in)?
 - May I attach the cell's two push repositories (AgileCell__Tool__Gmail, Site__Tool__Google__Gmail)? The two read ones need no attach (read-by-clone, Site__Agent__Decisions 67b5f1d).
