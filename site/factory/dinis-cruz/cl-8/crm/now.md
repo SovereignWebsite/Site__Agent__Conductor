@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 04:39 UTC 4 Dec: vault-share done; padel cells
+- vault-share gen 2 finished its lifetime: follow-ups on Site__Tool__CRM work/crm.vault-share.followups ad6dc1a (with its key file aceed0d under it), sent to cl-8.security and to keeper gen 2 to land; 336 unit tests pass (the 3 failures it first reported were its own unbuilt crm/_build/site, not dev). JML now 0 failed (5389d83). Idle. "Authorship attested, not proven" waits for the item 4 and 5 design notes.
+- cl-8.maestro, on Dinis's word (~04:34 UTC): a padel cell, cl-8.padel.conductor@dinis (session_015gaHdaMqSy6JLNaA8gS4iW), and a padel movie cell, cl-8.padel-movie.conductor@dinis (session_015gaHdcDbQSK4x5X3hzeCyA). cl-8.crm.padel and cl-8.richard.padel stay with me; the padel cell proposes any move via cl-8.decisions. Told both to answer its questions.
+
 ## 04:35 UTC 4 Dec: slice 3 on dev; keeper gen 2 started
 - Slice 3 (https refs) landed by the keeper: Site__Tool__CRM beb28ad, site/app d8b0124, reviewed against item 3, all checks green; cl-8.security read it. Items 1 to 3 of the record are on dev. Outbox line asked of cl-8.maestro.
 - Keeper gen 1 handed over (Site__Agent__CRM dev 869a938), lands nothing more. Gen 2 started: session_015gaHdaZyD3rVj3oZUxB9Yw, key name cl-8.crm.keeper-2@dinis; told to stop and quote any Signers or ABP refusal of the new name on Site__Tool__CRM. First landing: vault-share gen 2's work/crm.vault-share.followups.
