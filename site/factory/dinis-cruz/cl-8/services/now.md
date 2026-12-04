@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 12:27Z: check-in
+- Site__Factory: still private; default branch reads dev; Pages runs fail (latest 6235f17); github.io URL 404. Waiting on Dinis (not chased with decisions or cl-8.factory: that route is withdrawn).
+- cl-8.services.site gen 1: idle, review-ready (last 6235f17: F-0002 linked). cl-8.services.infographic gen 1: idle, F-0002 delivered awaiting sign-off.
+
 ## 2026-12-04 12:08Z: first service delivered (awaiting Dinis's sign-off)
 - Dinis's instruction read at source by cl-8.maestro: events 6852e199 (11:55:41Z) and c7e194d8 (11:56:43Z) in this session; recorded Site__Agent__Maestro eee9772.
 - F-0002 infographics: cl-8.services.infographic, Site__Factory 14207a2. 3 infographics (SVG, Gemini 3 Pro Image final, GPT-5.4 Image alternative); I viewed the workflow one: text and facts match the site. OpenRouter cost US$1.10 (usage.json). No key in history (git log -p, 0 hits). Cost sent to cl-8.account.conductor for cl-8.accountant.
