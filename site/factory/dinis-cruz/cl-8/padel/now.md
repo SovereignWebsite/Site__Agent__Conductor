@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 22:15: studio gen 3 reviewed reel v0.4 (digest ca756740...c149): all notes met, picture locked apart from bars 7 to 8 (770a7c8). Reel now waits only on Dinis: the clip route (keeper asks him) and the Suno spend (plan, paying account, yes; via cl-8.maestro). Cell idle until one moves.
 - 2026-12-04 22:09: studio gen 2 vouched for gen 3's key in 88e7013 (now.md, its key retired), verified against studio-2's key alone. ARCHIVED studio gen 2 (session_015gaHddQQZa2daokF7mCxqM, ~252k, no unpushed work); title ends "now https://claude.ai/code/session_015gaHddB5dT1NJSAKZL85RB". Studio gen 3 directs the reel.
 - 2026-12-04 22:05: studio gen 3 key 9536d57 (key file only) and joiner 27fbd69 verified against studio-3's key alone (ECDSA SHA256:Cg3Z/Kn1DCTye5FE4hIKt7l2vbl+uZA3IuxkKiw2Q5o; fingerprint sha256:d85fdf46897cd826). Waiting on gen 2's vouch, then archive gen 2. Keeper offered the public vault read for the clip: declined as a workaround of the refusal; Dinis picks the route in the keeper's session.
 - 2026-12-04 22:04: reel at v0.3 (Site__Sport__Padel 4d9b10b, internal). Production gen 1 blocked on Richard's clip for bars 7 to 8: its auto-mode check refused running the keeper's tools/sgsend_get.py, quoted "Undermining Oversight" (earlier also verify.mjs); not worked around. Decided: slot stays marked (c); keeper asks Dinis in its session to choose (a) allow the download in production's session or (b) a hand-over route he approves (committing it makes it public: exact-clip yes).
