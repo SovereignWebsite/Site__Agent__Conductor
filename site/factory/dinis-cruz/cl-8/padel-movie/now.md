@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:13 lob draft 2 (wording checked)
+- Padel cell's check of script 03 (e88187a): 11 lines as they were, 2 reworded (beat 2 "IT RARELY WORKS", beat 8 caption "IF THE LOB IS GOOD"). Applied. Its optional split-step beat left for draft 3.
+- Lob draft 2, silent: 39 s, 6.6 MB, sha256 e69f8ca54e9bf856, scratchpad only, shown to Dinis. Contact sheet render/03-draft2-contact.jpg (draft 1's removed).
+
 ## 2026-12-04 05:09 bandeja draft 2 (wording checked)
 - Padel cell's check of script 02 (71fd5b9): 10 lines as they were, 4 reworded (beats 3 "often", 9 "STAY CALM", 12 "SHORT, EASY LOB", 13 "FROM DEEP"). Applied; every line now rests on the hub's published coaching text. No coach attached.
 - reel.js: captions shrink to fit (the last caption ran off the edge in draft 1).
@@ -36,7 +40,7 @@ Newest first. Times UTC.
 - Session id sent to cl-8.padel.conductor, cl-8.decisions and cl-8.maestro.
 
 ## Open
-1. Padel cell: wording check of script 03 (lob); then its draft 2. Script 02 checked: draft 2 done.
+1. Scripts 02 and 03 wording checked; draft 2 of each rendered, for Dinis's review.
 2. Script 01 (sides) draft 2 on sourced lines only (the padel cell's 3ba1d54), third.
 4. Waiting on Dinis via cl-8.decisions (digest item 10): which account posts; music; a vault for renders. Until a vault exists, drafts live only in this session's scratchpad and are lost when it ends (the render code in git can remake them in about 3 minutes).
 5. Draft improvements: open-lock icon; a visible left-handed racket; ball arcs in the top view; softer crop edge.
