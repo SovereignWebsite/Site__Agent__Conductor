@@ -1,43 +1,47 @@
-+==============================================================================+
-| AGENT JML  JOINER  cl-8.conductor.tools@dinis                                |
-| account cl-8   at 2026-12-03T18:55Z                                          |
-| https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa                      |
-+==============================================================================+
-| IDENTITY      [##########] 5/5                                               |
-|   [x] name                     Name as signed and session title              |
-|   [x] session                  Session link                                  |
-|   [x] key-published            Own signing key, public half published        |
-|   [x] signing-verified         A commit of this session verifies against tha |
-|   [x] area                     Area files and index entry                    |
-+------------------------------------------------------------------------------+
-| MANDATE       [##########] 4/4                                               |
-|   [x] instructs                Who instructs                                 |
-|   [x] mandate           (self) The words that started me                     |
-|   [x] reports-to               Reports to, and cell                          |
-|   [x] role                     What I do and never do                        |
-+------------------------------------------------------------------------------+
-| POLICY        [########..] 3/4                                               |
-|   [x] abp                      Each ABP in force read                        |
-|   [~] grant                    My role in each ABP                           |
-|         > No ABP names me. Site__Agent__Conductor: I commit only my area, ke |
-|   [x] claude-md                Each CLAUDE.md read                           |
-|   [x] hold                     No HOLD.md                                    |
-+------------------------------------------------------------------------------+
-| REPOSITORIES  [..........] 0/1                                               |
-|   [~] repos                    Repositories and access                       |
-|         > Site__Agent__Conductor push (pushed 5399d67). AgentiCCells__Site__ |
-+------------------------------------------------------------------------------+
-| ACCESS        [######....] 3/5                                               |
-|   [~] connectors        (self) Connectors attached, granted, used            |
-|         > None granted to me and none used.                                  |
-|   [x] secrets                  Secrets held (names only)                     |
-|   [-] vaults            (self) Vaults                                        |
-|         > No vault sealed to my key.                                         |
-|   [-] schedules         (self) Scheduled tasks that wake me                  |
-|         > Messages wake me.                                                  |
-|   [~] sessions          (self) May I start or archive sessions, on whose wor |
-|         > No session started; waiting on Dinis.                              |
-+------------------------------------------------------------------------------+
-| done 13  partial 4  missing 0  n/a 2   of 19                                 |
-| [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
-+==============================================================================+
+**JML joiner: cl-8.conductor.tools-2@dinis**
+
+cl-8, 2026-12-04T04:20Z
+
+13 of 19 done, 4 partial, 0 missing, 2 n/a.
+
+**Identity** 5/5
+
+- ✅ name
+- ✅ session
+- ✅ key-published
+- ✅ signing-verified
+- ✅ area
+
+**Mandate** 4/4
+
+- ✅ instructs
+- ✅ mandate (self-attested)
+- ✅ reports-to
+- ✅ role
+
+**Policy** 3/4
+
+- ✅ abp
+- 🟠 grant
+  - No ABP names me. Site__Agent__Conductor: I commit only my area, key and index entry (CLAUDE.md area rule).
+- ✅ claude-md
+- ✅ hold
+
+**Repositories** 0/1
+
+- 🟠 repos
+  - Site__Agent__Conductor push (pushed 1d5d465). Other repositories read by clone; push attaches wait (agent.json waiting_on). No refusals to me.
+
+**Access** 3/5
+
+- 🟠 connectors (self-attested)
+  - None granted to me and none used.
+- ✅ secrets
+- ➖ vaults (self-attested)
+  - No vault sealed to my key.
+- ➖ schedules (self-attested)
+  - Messages wake me.
+- 🟠 sessions (self-attested)
+  - No worker live.
+
+✅ done, 🟠 partial, ❌ missing, ➖ n/a.

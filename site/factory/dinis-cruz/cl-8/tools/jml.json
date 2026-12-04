@@ -3,11 +3,11 @@
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
-  "agent": "cl-8.conductor.tools@dinis",
+  "agent": "cl-8.conductor.tools-2@dinis",
   "account": "cl-8",
   "cell": "Tools",
-  "session": "https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa",
-  "at": "2026-12-03T18:55Z",
+  "session": "https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE",
+  "at": "2026-12-04T04:20Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "5399d67",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 5399d67",
-        "out": "cl-8.conductor.tools@dinis"
+        "commit": "1d5d465",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 1d5d465",
+        "out": "cl-8.conductor.tools-2@dinis"
       },
-      "note": "Session title: 🟡 🙋 🧭 cl-8.conductor.tools@dinis."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.tools.conductor@dinis (gen 2) (area-first display name; key and trailer keep cl-8.conductor.tools-2)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa",
+        "url": "https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE",
         "path": "site/factory/dinis-cruz/cl-8/tools/agent.json"
       },
-      "note": "First session of this agent; no predecessor."
+      "note": "Generation 2. Predecessor: generation 1, https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa (handover 923e6c5)."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.conductor.tools.json",
-        "commit": "5399d67",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.tools.json"
+        "path": "site/keys/cl-8.conductor.tools-2.json",
+        "commit": "1d5d465",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.tools-2.json"
       },
-      "note": "fingerprint sha256:a3ebd30569341b44, signing sha256:b28443fbedd82227. A session key."
+      "note": "fingerprint sha256:85f2f9001ec61e1c, signing sha256:e806fce7974a4ff6. A session key."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "5399d67",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 5399d67",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:iCvrFYWWIcVz1jpbpQGda5/+fqgwZkBNZid/6mgqCpU"
+        "commit": "1d5d465",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 1d5d465",
+        "out": "Good \"git\" signature for cl-8.conductor.tools-2@dinis with ECDSA key SHA256:Nq866os/k31n7NbiC7xEd09xzBntVcvYQfVpsx27Yu8"
       },
       "note": ""
     },
@@ -90,11 +90,11 @@
       "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "next can you create an cell (which I don't think exists) for the creation and maintence of the multiple tools we have been publishing at https://dev.tools.sgraph.ai/en-gb/",
-        "source": "Dinis, 3 Dec 2026, in cl-8.maestro's session (session_015gaHdcBLUVvLxR1NVuC3P6); relayed in my start prompt",
+        "quote": "the conductor is the one that should start the agents ... and then is the one that can archive a session",
+        "source": "Dinis, ~04:07 UTC 4 Dec 2026, in cl-8.maestro session; signed record 2026-12-04__parent-starts (Site__Agent__Decisions b18d8aa); relayed in my start prompt",
         "tool": "start prompt"
       },
-      "note": "A relay: I did not see it at source. Also relayed: the Video Recorder first, \"a proper website, focus and some bug fixing\"."
+      "note": "A relay; the cell mandate itself is gen 1's (Dinis 3 Dec, in cl-8.maestro gen 1 session_015gaHdcBLUVvLxR1NVuC3P6)."
     },
     {
       "group": "mandate",
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@5399d67",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@1d5d465",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@5399d67"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@1d5d465"
           }
         ]
       },
@@ -187,7 +187,7 @@
         "commit": "5399d67",
         "tool": "source repository at creation"
       },
-      "note": "Site__Agent__Conductor push (pushed 5399d67). AgentiCCells__Site__Video-Recorder, AgentiCCells__Site__Tools (push), the-cyber-boardroom/SGraph-AI__Tools (read; cl-8.maestro got 403): not attached, waiting on Dinis's word. Cell repository does not exist yet. No refusals to me."
+      "note": "Site__Agent__Conductor push (pushed 1d5d465). Other repositories read by clone; push attaches wait (agent.json waiting_on). No refusals to me."
     },
     {
       "group": "access",
@@ -241,11 +241,11 @@
       "status": "partial",
       "proof": "session",
       "evidence": {
-        "quote": "Start the cell's workers (site, bug fixing, QA), each with its own agent repository as source_url, on Dinis's word in this session.",
-        "source": "my start prompt from cl-8.maestro",
+        "quote": "You are the parent of your agents: you start, check and archive their successors",
+        "source": "start prompt from cl-8.maestro gen 2, under record 2026-12-04__parent-starts",
         "tool": "create_session (not used)"
       },
-      "note": "No session started; waiting on Dinis."
+      "note": "No worker live."
     }
   ]
 }

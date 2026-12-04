@@ -4,7 +4,7 @@ Name: cl-8.tools.conductor@dinis in titles and messages (area first); key files 
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.conductor.tools-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, with the trailers. If gpg verification of other agents' commits errors with "unsupported code-sign operation", pass `-c gpg.format=ssh -c gpg.ssh.program=ssh-keygen`.
 2. Read this area: role.md, agent.json (`cells`, `waiting_on`), now.md (newest first), setup.json, requests/.
-3. Where things stand (4 Dec, 04:15 UTC):
+3. Where things stand (4 Dec, gen 2 took over; see now.md top):
    1. Video Recorder cell: signed record 2026-12-04__tools-cell-final (Site__Agent__Decisions b07155c) in force, checked (signature, five panel opinions). Its conditions are in now.md (03:45 entry); copy the product conditions into every worker brief.
    2. Push attach of AgentiCCells__Site__Video-Recorder: AgentiCCells owner, so Dinis decides; routed via cl-8.decisions (session_015gaHdbzyeJ1J3BfM2un89t) to his digest.
    3. Cell repository AgileCell__Tool__SGraph-Tools: queued as F-CL8-6 at cl-8.factory (its successor not yet started).
