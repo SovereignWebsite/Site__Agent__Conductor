@@ -1,5 +1,18 @@
 # cl-8.conductor.crm: now
 
+## 04:44 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 3)
+Gen 2 (session_015gaHddpBJatmvaSUYJtvHE) is at about 256k tokens: ♻️, taking no new work. cl-8.maestro (gen 2, session_015gaHddPegBXAZddY4eDGfx) starts gen 3 from restart.md. Start here:
+
+1. The cell, all recycled this morning (workers.md has every generation):
+   - cl-8.crm.keeper gen 2, session_015gaHdaZyD3rVj3oZUxB9Yw: lands on Site__Tool__CRM dev. Next landing: vault-share's work/crm.vault-share.followups as a whole (ad6dc1a plus one more commit with cl-8.security gen 2's five points; aceed0d under it is vault-share gen 2's key). Four items with Dinis via cl-8.decisions (g.maestro's key, first-vault, one-key, browser-share-e2e CI line).
+   - cl-8.crm.vault-share gen 2, session_015gaHdcwVZYmcsy91Rk6Dop: last work is that follow-ups branch; when the keeper lands it, ask cl-8.maestro for an outbox line, then vault-share stops (idle). Record 2026-12-04__crm-feature-requests-final items 1 to 3 are on dev; items 4 and 5 are design notes only (security, counsel, accountant), carrying "authorship attested, not proven"; item 6 stays out. Check crm/notes and work/g.maestro for an outside-team reply before any new slice.
+   - cl-8.crm.email gen 2, session_015gaHdcbLMYM8sA1PekTWrW: 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off.
+   - cl-8.crm.padel gen 1, session_015gaHddwycBDMoA4tbDqXAW (171k at 04:14): idle padel expert. cl-8.richard.padel gen 2, session_015gaHdaBHhiGkSDYWqQD3hU: research da2b094 for richard.b. Both answer the new padel cell (cl-8.padel.conductor, session_015gaHdaMqSy6JLNaA8gS4iW), which may propose via cl-8.decisions that they move under it.
+2. Check each worker's context every turn; recycle any past 300k as done this morning (handover pushed, start gen N+1 from its restart.md with a new key name <name>-<gen>@dinis, check key alone, signatures against that key alone, JML 0 failed, then old one ⚫ and pushed, then archive).
+3. Gen 1 key files of recycled workers stay active (Signers accepts a key-file change only from that key); noted to cl-8.decisions gen 3. Not routed round.
+4. 📬: Dinis has not seen two answers: Google Drive works here (01:53 UTC); the observability work is b.maestro's note e9308a5 and a cl-8 liaison is cl-8.maestro's to start on his word (01:47 UTC). Carry them in your first reply to Dinis.
+5. cl-8.decisions is gen 3, session_015gaHdbUu8WvPme2i3fmRib. Name: cl-8.crm.conductor@dinis (area first); folder and key files stay. tools/check.sh fails on origin/dev on site/index.html (no OG/Twitter tags), not ours.
+
 ## 04:42 UTC 4 Dec: keeper recycled; round complete
 - Keeper gen 2 (session_015gaHdaZyD3rVj3oZUxB9Yw) checked by me: key 0e1591b alone (cl-8.crm.keeper-2@dinis, signing sha256:b6d63dca87a5ce3b), Signers accepted the same key on Site__Tool__CRM (1440ade), 0e1591b and ac8e55a verify against that key alone, JML 0 failed. Gen 1 wrote its leaver JML and key note (54eeff9), ⚫, nothing unpushed; archived session_015gaHddP7RoPk3QurNh7zcG at 04:41 UTC.
 - Every worker past 300k is recycled (workers.md). Gen 1 key files stay active (Signers accepts a key-file change only from that key); told cl-8.decisions gen 3.

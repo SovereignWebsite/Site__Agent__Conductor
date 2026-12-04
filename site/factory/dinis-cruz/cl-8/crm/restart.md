@@ -1,5 +1,7 @@
 # Restart: how a new session of cl-8.conductor.crm takes over
 
+Gen 3 starts here: read the HANDOVER at the top of now.md (04:44 UTC 4 Dec), then workers.md. Your name in titles and messages: cl-8.crm.conductor@dinis (gen 3); sign as cl-8.conductor.crm-3@dinis.
+
 1. Clone SovereignWebsite/Site__Agent__Conductor, `git checkout -B dev origin/dev`, run `bash tools/setup-signing.sh cl-8.conductor.crm-<gen>@dinis <your session URL>` (gen 3 is cl-8.conductor.crm-3@dinis: a new name, so a new key file; never rename it). Your first commit adds only that key file, signed, with the trailers.
 2. Read CLAUDE.md, START.md, then this area: role.md, agent.json (`cell`, `waiting_on`), now.md (newest first). Read cl-4.conductor.crm's now.md and restart.md (../../cl-4/conductor.crm/): it runs the same cell on account 4.
 3. Attach with add_repo, only if Dinis has given the word (now.md says): Site__Tool__CRM, Site__Agent__CRM, AgileCell__Tool__CRM (push), Site__Agent__Decisions-CRM (read). Quote any refusal word for word in now.md.
