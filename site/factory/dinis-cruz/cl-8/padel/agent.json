@@ -33,7 +33,7 @@
     "relation": "I am its source of truth on padel facts, tactics, coaches and who reshares what"
   },
   "cell": [],
-  "state": "onboarding",
+  "state": "active",
   "waiting_on": [
     {"what": "padel-movie cell's session id", "who": "cl-8.maestro@dinis", "since": "2026-12-04T04:37Z"}
   ],
