@@ -2,6 +2,8 @@
 
 Newest first, UTC.
 
+- 2026-12-04 15:29: retitled gen 1's archived session (session_015gaHdePq8A4TsnZ8vE948w) to "⚫ [archived] cl-8.gmail.conductor@dinis (gen 1), now https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g", at cl-8.maestro gen 8's ask (Dinis 15:25Z, relayed: archived titles must link their successor) and as role.md and restart.md step 5 say. Title only; nothing else touched.
+
 - 2026-12-04 14:58: cl-8.maestro is gen 8, session_015gaHddDA93qgsLf63rJ7Yk (key cl-8.maestro-gen8, Site__Agent__Maestro 1beb824, checked: names that session). Reported in one short message, as it asks.
 
 - 2026-12-04 13:50: cl-8.maestro is gen 7, session_015gaHdd8cYVGbL6zq3HK43A (key cl-8.maestro-7, Site__Agent__Maestro fb0f873, checked: names that session). Reported to it.
