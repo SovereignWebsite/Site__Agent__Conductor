@@ -5,21 +5,22 @@
   "owner": "dinis-cruz",
   "project": "account cl-8 governance (account level, not a project or area)",
   "role": "Account-level (governance) conductor for cl-8: does the conductor actions that are account level, vs project or area level. Starts cl-8's governance sessions on Dinis's word in this session; does not do their work.",
-  "session": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
-  "started": "2026-12-04T04:32Z",
+  "session": "https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP",
+  "started": "2026-12-04T05:28Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
-    "basis": "Dinis Cruz, in cl-8.maestro's session ~04:07 UTC 4 Dec 2026: \"only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session. And I like when you actually keep a number of how many generations we had of those ... sessions.\" (relayed in my start prompt; in Site__Agent__Maestro CLAUDE.md)"
+    "basis": "Dinis Cruz, in cl-8.maestro's session ~04:07 UTC 4 Dec 2026: \"only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session. And I like when you actually keep a number of how many generations we had of those ... sessions.\" (relayed in my start prompt; in Site__Agent__Maestro CLAUDE.md)",
+    "record": "Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
   },
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
   "key": {
     "where": "site/keys/cl-8.conductor.account@dinis.json (this repository)",
-    "fingerprint": "sha256:6bee3894ebabc9a4",
-    "signing_fingerprint": "sha256:6759c0149999d12d",
-    "note": "Generation 3's session key, swapped in by generation 2 in 74f8901 (signed by gen 2's key, verified by me); gen 2's retired at site/keys/retired/cl-8.conductor.account-gen2.json."
+    "fingerprint": "sha256:caed6335d6fbcf12",
+    "signing_fingerprint": "sha256:e3bbaa5edbcc8940",
+    "note": "Generation 4's session key, swapped in by generation 3 in 64d1586 (signed by gen 3's key, verified by me); gen 3's retired at site/keys/retired/cl-8.conductor.account-gen3.json."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -69,7 +70,7 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "♻️ handover written at ~238k; waiting for gen 4 from cl-8.maestro",
+  "state": "running: gen 4 set up; no recycle in flight",
   "waiting_on": [
     {
       "who": "Dinis Cruz",
@@ -78,8 +79,8 @@
     }
   ],
   "updated": "2026-12-04T05:30Z",
-  "title": "🟡 🙋 ♻️ 🧭 cl-8.account.conductor@dinis (gen 3)",
-  "generation": 3,
+  "title": "🟣 ▶️ 🧭 cl-8.account.conductor@dinis (gen 4)",
+  "generation": 4,
   "generations": [
     {
       "gen": 1,
@@ -102,7 +103,15 @@
       "session": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
       "started": "2026-12-04T04:32Z",
       "started_by": "cl-8.maestro@dinis (gen 2)",
-      "key_swap": "74f8901 (verified against gen 2's key)"
+      "key_swap": "74f8901 (verified against gen 2's key)",
+      "ended": "recycled at ~240k (♻️), handover cbba9f2; key swap 64d1586",
+      "archive": "by cl-8.maestro gen 2 (its parent), once its state is pushed"
+    },
+    {
+      "gen": 4,
+      "session": "https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP",
+      "started": "2026-12-04T05:28Z",
+      "started_by": "cl-8.maestro@dinis (gen 2)"
     }
   ],
   "agent_generations": {
@@ -231,13 +240,5 @@
       }
     ]
   },
-  "display_name": "cl-8.account.conductor@dinis",
-  "successor": {
-    "agent": "cl-8.account.conductor@dinis (gen 3)",
-    "session": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
-    "key": {
-      "fingerprint": "sha256:6bee3894ebabc9a4",
-      "signing_fingerprint": "sha256:6759c0149999d12d"
-    }
-  }
+  "display_name": "cl-8.account.conductor@dinis"
 }
