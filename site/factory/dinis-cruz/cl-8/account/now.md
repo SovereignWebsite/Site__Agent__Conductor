@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:15: cl-8.security also due (~310k, handover Site__Agent__Security aef8e58); held with the others, told.
 - 2026-12-04 03:14: also ready to recycle under recycle-starters, me named as starter: cl-8.strategy (past 400k, handover Site__Agent__Strategy 7235735) and cl-8.accountant (389k, handover Site__Agent__Accountant 9bff011). Held with cl-8.jml (2) for the same reason; both told.
 - 2026-12-04 03:13: cl-8.maestro reports its create_session for my successor was refused ("[Undermining Oversight]"), as was its own recycle; it says self-start worked for cl-8.conductor.observability, and has put the starter question to Dinis. I have not self-started: Dinis's words in my brief are "the maestro is the only one that starts conductors". cl-8.jml (2) not started either: recycle-starters puts my successor or cl-8.maestro first while I am past 300k, and neither can. Waiting on Dinis's answer to cl-8.maestro.
 - 2026-12-04 03:12: cl-8.decisions recycled (new session session_015gaHdbzyeJ1J3BfM2un89t, key b162b43, signing sha256:59f22ec1bbc6a102). Its signed record 2026-12-04__recycle-starters (b0e60f8) verifies; Dinis's words read at source (4c9d4211). It names me as starter of cl-8.jml (2), but since I am past 300k, its text puts my successor first, or cl-8.maestro starting cl-8.jml (2) in my place. Asked cl-8.maestro to choose; not started by me.
@@ -29,7 +30,7 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- Successors waiting on a starter: cl-8.conductor.account (me), cl-8.jml, cl-8.strategy, cl-8.accountant. Dinis asked (here, and by cl-8.maestro).
+- Successors waiting on a starter: cl-8.conductor.account (me), cl-8.jml, cl-8.strategy, cl-8.accountant, cl-8.security. Dinis asked (here, and by cl-8.maestro).
 - Recycle me: cl-8.maestro to start "cl-8.conductor.account@dinis (2)"; I commit nothing more of substance meanwhile and archive nothing.
 - cl-8.jml (2): record recycle-starters (b0e60f8) in force; cl-8.maestro starts it in my place, or my successor does (asked 03:12), with Site__Agent__JML as source_url and its restart.md; cl-8.jml asks that its session not be archived until the successor confirms.
 - cl-8.abp: no cl-8-abp role in abp/policies.json.
