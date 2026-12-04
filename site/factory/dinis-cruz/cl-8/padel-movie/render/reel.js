@@ -43,7 +43,7 @@
   const BOX = { y: 500, h: 820 };
   function shotBehind(play, pt) {
     // drawn 1.3 times larger than the box and cropped, so the figures read on a phone
-    const Z = 1.3, ow = Math.round(W * Z), oh = Math.round(BOX.h * Z), dx = (W - ow) / 2, dy = -0.24 * oh;
+    const Z = 1.3, ow = Math.round(W * Z), oh = Math.round(BOX.h * Z), dx = (W - ow) / 2, dy = -0.18 * oh;
     off.width = ow; off.height = oh; R.view = 'behind'; if (R.play !== play) R.setPlay(play); R.draw(pt);
     ctx.save(); ctx.beginPath(); ctx.rect(0, BOX.y - 40, W, BOX.h + 80); ctx.clip(); ctx.drawImage(off, dx, BOX.y + dy); ctx.restore(); const v = R.v;
     return (x, y, z = 0) => { const q = v.p(x, y, z); return [q[0] + dx, q[1] + BOX.y + dy]; };
@@ -114,6 +114,14 @@
       outlined('LEFT', 330, 880, 70, COL.yellow); outlined('RIGHT', 750, 880, 70, COL.cyan);
       dot(330, 980, COL.yellow); dot(750, 980, COL.cyan);
       if (c.locks != null) { lock(330, 1120, c.locks); lock(750, 1120, c.locks); }
+    } else if (c.kind === 'rule') {
+      c.rows.forEach((r, i) => {
+        const on = lt > 0.3 + i * (c.gap || 0.6), yy = y + 150 + i * 220; if (!on) return;
+        const col = r.color === 'cyan' ? COL.cyan : COL.yellow, kk = back((lt - 0.3 - i * (c.gap || 0.6)) / 0.3);
+        ctx.save(); ctx.translate(W / 2, yy); ctx.scale(kk, kk); ctx.translate(-W / 2, -yy);
+        outlined(r.l, x + 220, yy + 30, 70, COL.white); outlined('→', W / 2 + 20, yy + 30, 70, COL.white); outlined(r.r, x + w - 200, yy + 30, 76, col);
+        ctx.restore();
+      });
     } else if (c.kind === 'quiz') {
       list(x + 30, y + 40, 370, 'LEFT', COL.yellow, c.left, lt, c.tickLeft);
       list(x + 440, y + 40, 370, 'RIGHT', COL.cyan, c.right, lt, c.tickRight);
@@ -143,17 +151,25 @@
     for (const x of beats) { if (t < t0 + x.d) { b = x; break; } t0 += x.d; } lt = t - t0;
     const accent = b.accent === 'cyan' ? COL.cyan : COL.yellow;
     background(b.bg, t);
-    let map = null;
+    let map = null, ballDraw = null;
     if (b.shot === 'behind' || b.shot === 'top') {
       const pt = (b.from || 0) + lt * (b.speed || 1), play = window.REEL.plays[b.play];
       map = b.shot === 'behind' ? shotBehind(play, pt) : shotTop(play, pt, b.zoom, b.focusY);
       const st = P.sample(play, pt);
+      if (b.shot === 'behind' && st.ball) ballDraw = () => { // drawn after the type: a lob rises behind the headline; a bigger, glowing ball with a short trail, readable on a phone
+        const sp = b.speed == null ? 1 : b.speed;
+        ctx.save(); ctx.shadowColor = '#e4f53a'; ctx.shadowBlur = 20;
+        for (let i = 6; i >= 0; i--) { const s2 = P.sample(play, pt - i * 0.05 * Math.max(sp, 0.2)).ball; if (!s2) continue; const q = map(s2.x, s2.y, s2.z);
+          ctx.globalAlpha = i ? 0.12 * (7 - i) / 7 : 1; ctx.fillStyle = '#e4f53a'; ctx.beginPath(); ctx.arc(q[0], q[1], i ? 9 : 13, 0, Math.PI * 2); ctx.fill(); }
+        ctx.restore();
+      };
       (b.chips || []).forEach((c, i) => { const p = st.players[c.on]; if (!p) return; const q = map(p.x, p.y, 2.3); chip(c.text, q[0] + (c.dx || 0), q[1] - 20 - (c.dy || 0) - i * 0, c.color === 'cyan' ? COL.cyan : COL.yellow, lt, 0.3 + i * 0.35); });
       (b.cones || []).forEach((c) => { const p = st.players[c.on]; if (!p) return; cone(map(p.x, p.y), c.angle, c.color === 'cyan' ? COL.cyan : COL.yellow, c.label, lt); });
       if (b.middle) { const a = map(4.2, 0.5), z = map(5.8, 19.5); ctx.save(); ctx.globalAlpha = 0.25 + 0.15 * Math.sin(lt * 6); ctx.fillStyle = '#fff'; ctx.fillRect(Math.min(a[0], z[0]), Math.min(a[1], z[1]), Math.abs(z[0] - a[0]), Math.abs(z[1] - a[1])); ctx.restore(); }
     } else if (b.shot === 'card') card(b.card, lt);
     headline(b.head, lt, accent);
     caption(b.cap, b.key, lt, accent);
+    if (ballDraw) ballDraw();
     stamp(window.REEL.stamp || '');
     if (lt > b.d - 0.12) { ctx.fillStyle = `rgba(255,255,255,${(lt - (b.d - 0.12)) / 0.12 * 0.5})`; ctx.fillRect(0, 0, W, H); } // flash cut
   };

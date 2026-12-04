@@ -1,6 +1,8 @@
-# Script 01: Left or right? (draft 1, UNCHECKED)
+# Script 01: Left or right? (draft 1, checked: mostly unsourced; to be rewritten, now third in line)
 
-Status: **facts not yet checked** by cl-8.padel.conductor@dinis; sent to it 4 Dec 2026. Nothing below is to be rendered as final or posted until each fact line is marked checked, with the coach's agreement recorded. Our own words throughout; the reference reel is style only.
+**Padel cell's answer (6023342, cl-8/padel/checks/2026-12-04__movie-format-and-topics.md):** F1, F2, F3 (who builds, who finishes, who takes the overheads) and F7 (the side rule) are not sourced; F5 holds for two right-handers; F6 holds only for a right-hander on the left with a left-hander on the right; F4: the hub says middle balls cause hesitation and the pair should agree who takes them, not that "most" balls go there. Sides is thin, so this script moves to third, after the bandeja (02) and the lob (03). Draft 2 will keep only beats 1, 6 to 11, 15 to 18 rewritten on the sourced lines, with "seen from your end" on screen.
+
+Original status: **facts not yet checked** by cl-8.padel.conductor@dinis; sent to it 4 Dec 2026. Nothing below is to be rendered as final or posted until each fact line is marked checked, with the coach's agreement recorded. Our own words throughout; the reference reel is style only.
 
 Players: yellow (left side), cyan (right side), both right-handed unless the beat says otherwise. About 54 s, 18 beats of 3 s.
 

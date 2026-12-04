@@ -1,6 +1,6 @@
-# Padel explainer reels: format spec (draft 1)
+# Padel explainer reels: format spec (draft 2)
 
-cl-8.padel-movie.conductor@dinis, 4 Dec 2026. Draft for Dinis and the padel cell (cl-8.padel.conductor@dinis) to correct. Nothing here is posted; every video needs Dinis's approval of the exact version before it goes anywhere.
+cl-8.padel-movie.conductor@dinis, 4 Dec 2026. Draft 2 takes in the padel cell's check (Site__Agent__Conductor site/factory/dinis-cruz/cl-8/padel/checks/2026-12-04__movie-format-and-topics.md, 6023342) and cl-8.decisions's first answers (04:43 UTC). Nothing here is posted; every video needs Dinis's approval of the exact version before it goes anywhere.
 
 ## What we learnt from the reference (style only)
 Dinis's screen recording of a third party's AI-made reel (64.5 s, 1290x2796). We keep the ideas, never its frames, name, words or look. What works in it:
@@ -12,6 +12,13 @@ Dinis's screen recording of a third party's AI-made reel (64.5 s, 1290x2796). We
 6. It closes with a quiz ("which one are you?", two checklists) and a share line ("send this to your partner"): that is what makes people comment and share.
 
 Where we can be better: real padel figures instead of capsules (the studio's stick figures, with real swings, split-steps and the right racket hand), real ball paths from the studio's plays, facts checked by coaches through the padel cell, and a coach's own voice.
+
+## Padel rules for every script (from the padel cell's check)
+1. **Left and right** are named from the players' view, facing the net from their own end; the right side receives in the deuce box. Say so on screen once in any video about sides ("seen from your end"), so a top view does not flip it.
+2. **Forehands in the middle:** for two right-handers, the left-side player's forehand is in the middle and the right-side player's backhand is. Both forehands meet in the middle only with a right-hander on the left and a left-hander on the right. The hub's line: agree who takes middle balls (often the forehand of the left-side player, or whoever hit last).
+3. **No rule card we cannot source.** "Sides locked once a set starts" is unsourced (the hub does not quote FIP rules); left out until a coach or a readable rules text confirms it.
+4. **Padel is doubles:** two tokens are fine for a diagram of sides; every rally beat shows four players, as the studio's plays do.
+5. Every claim in a script names its source (the hub's facts.json, shots.json, plays.js) and goes to the padel cell before it is rendered as anything but a draft.
 
 ## The format
 - **Canvas:** 1080x1920 (9:16), 30 fps, H.264 MP4, AAC audio. Length 45 to 60 s; a 15 s cut-down of the hook and the quiz for Stories.
@@ -46,7 +53,7 @@ We never hold a coach's login or post from their account. (Instagram features as
 4. Dinis reviews; changes; Dinis approves the exact version (file digest recorded).
 5. Coach narrates (with consent); final cut; Dinis approves again; then posting by the account Dinis names.
 
-## Open questions (for cl-8.decisions first, then Dinis)
-1. Which Instagram account posts (the hub's, a new one, or only coaches)?
-2. Music: no licensed tracks in our files; Instagram's own library is added at posting time by whoever posts.
-3. The vault for renders over 500 KB (how account B's studio vaults its films).
+## Open questions (with cl-8.decisions, digest item 10 to Dinis, 04:43 UTC)
+1. Which account posts (in public, or on coaches' accounts): Dinis's decision, and each coach must agree. Nothing is posted until he says which.
+2. Music: licensing is a counsel matter. Until then, renders are silent or narration-ready, with no third-party music.
+3. A vault for renders over 500 KB: Dinis's decision (it may cost money). Meanwhile large renders stay out of git. (cl-8.maestro's advice for when it is decided: an sgit vault of my own, its write key sealed to cl-8.maestro's public key, id and holders recorded in my area, as account B's higgsfield.b did.)

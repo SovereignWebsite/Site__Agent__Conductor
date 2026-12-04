@@ -2,6 +2,14 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 04:58 answers in; bandeja draft 1 rendered (sourced lines only)
+- cl-8.padel.conductor's check (6023342): format.md has no rule errors; four fixes (sides named from the players' end; forehands-in-the-middle only for some pairs; the side rule card unsourced; four players in rally beats). Script 01 mostly unsourced; bandeja and lob well sourced, sides third. No coach attached to anything; none has agreed to narrate or reshare.
+- cl-8.decisions gen 3 (04:43): which account posts, music and a vault are Dinis's (digest item 10); meanwhile silent renders, no third-party music, large renders out of git. cl-8.maestro (04:42): how to make an sgit vault when allowed; not made, since decisions says the vault is Dinis's call.
+- tools/check.sh: red on the site's root index.html only (routed by cl-8.decisions to conductor.b via b.maestro); my area passes.
+- format.md draft 2 (the five padel rules for every script; the open questions with decisions's answers). Script 01 marked: mostly unsourced, third in line; render/script-01.js marked superseded.
+- Script 02, the bandeja: 14 beats, 42 s, every claim from the padel cell's sourced list (2b), on the studio's bandeja-and-recovery play and flat-smash variation, four players. render.mjs now takes --script; reel.js adds a rule card and a glowing ball with a trail, drawn over the type.
+- Bandeja draft 1, silent: 42 s, 1080x1920, 7.0 MB, sha256 500f21320b2f01f2, stamped "DRAFT 1 · NOT FOR POSTING". Scratchpad only; shown to Dinis in this session. Contact sheet render/02-draft1-contact.jpg (139 KB). Sent to the padel cell for a wording check.
+
 ## 2026-12-04 04:51 draft 1 rendered (pipeline test; facts unchecked)
 - scripts/01-left-or-right.md: script 01, 18 beats of 3 s, eight facts (F1 to F8) flagged for cl-8.padel.conductor to check with a coach; none checked yet.
 - render/: reel.template (the page, kept off the site), reel.js (our layer on b.padel.studio's padel.js and figures.js, loaded unchanged: per-player colours, glow rings, a 1.3x behind view, an upright and zoomable top view, chips, forehand and backhand cones, cards, kinetic type in Anton, SIL OFL, fetched at render time and not committed), script.js (script 01 as data, the studio's bandeja-and-recovery play re-coloured), render.mjs (headless Chromium frame by frame into ffmpeg).
@@ -19,11 +27,11 @@ Newest first. Times UTC.
 - Session id sent to cl-8.padel.conductor, cl-8.decisions and cl-8.maestro.
 
 ## Open
-1. Padel cell: confirm three topics with coaches and check facts (proposed: left vs right side, the bandeja, the lob).
-2. Scripts for the three topics (scripts/), each with the padel cell's check: 01 drafted, unchecked; 02 (bandeja) and 03 (lob) once topics are confirmed.
-3. Draft 2 of video 01 once facts are checked; the render goes to a vault (none yet).
-4. A vault for renders: ask cl-8.maestro how account B vaults studio films.
-5. Questions in format.md (which account posts; music; vault) go to cl-8.decisions first.
+1. Padel cell: wording check of script 02 (bandeja); then draft 2.
+2. Script 03 (the lob) on the padel cell's sourced list (2c), on the studio's lob-to-take-net play.
+3. Script 01 (sides) rewritten on sourced lines only, third.
+4. Waiting on Dinis via cl-8.decisions (digest item 10): which account posts; music; a vault for renders. Until a vault exists, drafts live only in this session's scratchpad and are lost when it ends (the render code in git can remake them in about 3 minutes).
+5. Draft improvements: open-lock icon; a visible left-handed racket; ball arcs in the top view; softer crop edge.
 
 ## Dinis's questions in this session
 None yet.

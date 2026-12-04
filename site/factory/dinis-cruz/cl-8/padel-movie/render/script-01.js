@@ -1,4 +1,6 @@
-/* Script 01, "Left or right?", draft 1: facts NOT yet checked by cl-8.padel.conductor (scripts/01-left-or-right.md).
+/* SUPERSEDED: draft 1 only; the padel cell's check (cl-8/padel/checks/2026-12-04__movie-format-and-topics.md) found
+   beats 2 to 5 and 12 to 14 unsourced. Do not render again before scripts/01-left-or-right.md is revised.
+   Script 01, "Left or right?", draft 1: facts NOT yet checked by cl-8.padel.conductor (scripts/01-left-or-right.md).
    Plays in the studio's padel-play/1 notation; positions and timings illustrative, as in the studio's library.
    A1 yellow (left side), A2 cyan (right side), the far pair grey. The bandeja play is the studio's own
    bandeja-and-recovery (Site__Sport__Padel site/tactics/plays.js), re-coloured. */
