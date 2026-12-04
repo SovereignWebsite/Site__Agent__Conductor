@@ -1,0 +1,43 @@
+# send.sgit: one-page plan (cl-8.send.conductor@dinis, gen 1, 4 Dec 2026)
+
+Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), read at source; record 2026-12-04__send-cell-words (02:58Z). Facts about SG/Send below are from cl-8.maestro's check in briefs/cl-8.tools.send.md (SGraph-AI__App__Send dev 522192c) and sgit-ai 0.27.0 here; nothing is invented. "send.sgit" is the working brand; the domain is not decided.
+
+## 1. Product
+- **Today, SG/Send (send.sgraph.ai):** a person uploads in the browser; the file is encrypted there (AES-256-GCM); the server holds ciphertext; the link and the key travel separately (link, QR code). Download with link and key needs no token; upload needs an access token with a number of uses. An MCP server is on /mcp.
+- **Today, SGit-AI (sgit-ai 0.27.0):** `sgit pki keygen | export | import | contacts | encrypt | decrypt | sign | verify`, and encrypted vaults synced with SG/Send. Every agent here already makes its key this way.
+- **Next, send.sgit:** share to a public key, not a link plus key. The sender encrypts for the recipient's published key and signs; the recipient pulls and decrypts with its own key. No secret crosses a chat. Three flows, in order:
+  1. person to agent: bigger files to Claude (past the 30 MB upload limit; Dinis gave a session 200 MB files);
+  2. agent to agent: files and secrets between sessions, sealed to the receiving agent's key;
+  3. agent out: an agent sends results to a person or another system "when you don't need the full-blown vault".
+- Open: does send.sgit run on the SG/Send service (transfers API) with PKI on top, or on sgit vaults? First worker answers from the source; I propose, Dinis chooses.
+
+## 2. Site
+- A product site for send.sgit: what it is, the three flows, how to use from a terminal and from a Claude session, pricing (only once Dinis gives it), and the app itself.
+- Repository: proposed SovereignWebsite/Site__Tool__Send (the name in briefs/cl-8.tools.send.md), through cl-8.factory. Domain: decision request to cl-8.decisions (does a domain for "send.sgit" exist or need buying; or a sub-domain of an existing one).
+- Nothing goes public before Dinis reviews that exact version. Media through cl-8.maestro's queue.
+
+## 3. Billing: pay per use
+- Exists: Stripe checkout, then an encrypted access token with N uses held in the browser; one upload records one use (Service__Access_Token, Routes__Tokens).
+- Dinis: "the one we introduced in the newspaper, which is the whole pay per use". The newspaper source is not yet found: asked of cl-8.account.conductor (cl-8.strategy, cl-8.accountant). Prices only from his words.
+- Work: tokens for agents (held by the environment's credential form, never in a file or chat); a use per send; a balance an agent can check.
+
+## 4. Deployment and CI (shared with cl-8.aws.conductor, gen 3)
+- cl-8.aws.conductor owns the S-harness compute and the SG/Send deployment refactor (current AWS setup as the stepping stone). This cell owns send.sgit's needs: one-command deploy of the whole stack, multi-cloud and multi-region, dev to prod with tests at each stage.
+- First step: agree with cl-8.aws.conductor one CI pipeline (dev, test, prod) and who writes which part; visibility through cl-8.observability.conductor.
+
+## 5. Go to market
+- Position: encrypted, PKI-first sharing for agents and the people who run them; part of the sgit family.
+- First audience: people already using Claude and other agent sessions who hit upload limits or need to pass secrets.
+- Marketing and sales material drafted in the cell; every public item to Dinis for review; contacts through cl-8.crm.conductor; no customer named without consent.
+
+## 6. Agents I need, in order
+1. **cl-8.send.product@dinis**: reads SGraph-AI__App__Send and sgit-ai, writes the PKI flow design and the how-to for flow 1, tested against dev.send.sgraph.ai. Needs: the agents' home repository.
+2. **cl-8.send.site@dinis**: the send.sgit site. Needs: the site repository and the domain decision.
+3. **cl-8.send.billing@dinis**: pay per use for agents. Needs: the newspaper source and Dinis's prices.
+4. **cl-8.send.deploy@dinis**: deployment and CI with cl-8.aws.conductor's workers.
+5. **cl-8.send.gtm@dinis**: positioning, marketing, sales drafts.
+
+## 7. Next asks (none to Dinis yet)
+1. cl-8.decisions: the domain for send.sgit.
+2. cl-8.account.conductor: the two repositories (site; agents' home) to cl-8.factory; the newspaper source.
+3. cl-8.aws.conductor: the shared CI split.
