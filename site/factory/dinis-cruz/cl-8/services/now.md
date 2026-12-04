@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:02Z
+- Delivery-site template READY (critic re-check, Site__Factory 49a37e5, on eb7c0c1). Waits on the delivery repositories (cl-8.factory gen 6, Dinis's IaC merge and App install) to be used.
+
 ## 2026-12-04 20:00Z: F-0004 made, with the critic
 - Examples (Site__Factory 855eb10, 709d44d, cd0cc07, 1a7acc5): default partner pitch pack for fictional partner Marigold Studio and client Forno da Ponte; propositions, decks, infographics (code and AI), A4 in English and Portuguese, 72 s story video in code; page site/deliveries/F-0004/ with banner. Cost US$0.41 (OpenRouter); 0 Higgsfield, 0 Suno. Not made: soundtrack and animations (no Suno or Higgsfield access in that session): for Dinis, who should make them or give access.
 - Site fixed the template (eb7c0c1); critic re-checking.
