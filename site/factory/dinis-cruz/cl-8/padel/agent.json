@@ -88,7 +88,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T11:22Z",
+  "updated": "2026-12-04T11:23Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -169,6 +169,6 @@
   "generations_2026_12_04": {
     "studio": "gen 2 session_015gaHddQQZa2daokF7mCxqM (key Site__Sport__Padel 29b0f2a, fingerprint sha256:ca7f4242b378f9ec); gen 1 archived",
     "hub": "gen 2 session_015gaHdc7K91XkRiAPebnUUA (key 7dc50a8); gen 1 archived",
-    "richard-keeper": "gen 2 session_015gaHdd9h2iufrhN1YdnAhJ (key Site__Sport__Padel__Richard 2d93803, fingerprint sha256:595b3a7edc3eb3c3); gen 1 to archive after gen 2's joiner"
+    "richard-keeper": "gen 2 session_015gaHdd9h2iufrhN1YdnAhJ (key Site__Sport__Padel__Richard 2d93803, fingerprint sha256:595b3a7edc3eb3c3, joiner c11c1e3); gen 1 archived"
   }
 }
