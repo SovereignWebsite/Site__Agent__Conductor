@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:45Z
+- F-0007 PDF no longer at risk: Site__Sport__Padel__Richard dev e52ceaa, docs/keeper/walkthrough/ (PDF, source, rebuild, replicate.md), verified by padel.conductor gen 6. Not recorded as sent; Q3/Q4 with Dinis. Pipeline asked to link it.
+- Hub trailer v0.2 and library shoot: questions from b.padel.studio for Dinis (Site__Sport__Padel 7126867), not asks; pipeline asked to reclassify.
+- Examples nav aligned and checked for names and session links (Site__Factory 47c8297).
+
 ## 2026-12-04 17:41Z
 - Site (Site__Factory 89362f9): /requests/ lists F-0001 to F-0010; nav links /pipeline/ and /examples/; F-0007 title withholds the person's name (no consent record). Asked pipeline to withhold private names on site/pipeline/, board.json and F-0006 to F-0010, and to drop claude.ai session links from the public page; asked examples to align nav.
 - padel.conductor gen 6: richard-keeper asked to commit the PDF with replicate.md (docs/keeper/ in Site__Sport__Padel__Richard, or a vault); commit to follow.
