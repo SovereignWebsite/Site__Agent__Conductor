@@ -71,13 +71,7 @@
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
   "state": "running: gen 4 set up; no recycle in flight",
-  "waiting_on": [
-    {
-      "who": "Dinis Cruz",
-      "what": "in cl-8.factory's session (session_015gaHdc359FhQu6j1UGGfvJ): 'yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only' and approval of the Site__Agent__GitHub merge (IaC 541389a); cl-8.decisions gen 3 could not solve it (digest item 8)",
-      "since": "2026-12-04T04:35Z"
-    }
-  ],
+  "waiting_on": [],
   "updated": "2026-12-04T11:09Z",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 4)",
   "generation": 4,

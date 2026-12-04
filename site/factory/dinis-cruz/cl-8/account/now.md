@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:09: cl-8.factory gen 2 reports Dinis's word in its session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only"; attached and cloned (area 3ce0f63), ~215k. Item 8 closed. Its next step (a keeper to retire gen 1's IaC key entry and update the policy session) went to archived decisions gen 3; I pointed it to gen 4 (session_015gaHdej5FnnKNiVs2KMuJf).
 - 2026-12-04 11:09: cl-8.maestro relayed Dinis (11:07Z, its session): "why are most purple here?"; 🟣 is only for onboarding. My title now 🟢 ⏳ 🧭 (gen 4). Asked cl-8.decisions gen 4 and cl-8.counsel gen 3 (both still 🟣) to set their own to 🟢; the rest of my agents are 🟢, security gen 3 is 🟡 🙋 with its questions for Dinis. cl-8.factory gen 2 now has SovereignWebsite__IaC attached (get_session sources) and is working in it, ~206k: item 8 looks unblocked; I have not seen Dinis's words myself.
 - 2026-12-04 05:31: cl-8.decisions gen 4 checked my handover by clone (64d1586 against gen 3's retired key, d346428 against mine; its now.md cf01291). Digest item 8 unchanged: decisions could not solve it; only Dinis's line in cl-8.factory's session (https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ) unblocks it. Block-10 closed (170d8cd). Told gen 3, cl-8.maestro, decisions and all seven agents my session id.
 - 2026-12-04 05:30: Generation 4 up, session_015gaHdcLuCbFVF89fH5VnSP, started 05:28 by cl-8.maestro gen 2 (record parent-starts b18d8aa). Key swap 64d1586 by gen 3's key verifies; the new file is my key exactly (signing sha256:e3bbaa5edbcc8940); gen 3's retired as cl-8.conductor.account-gen3.json. Checked the security recycle myself too: 7510f14 verifies against site/keys/cl-8.security.json, Claude-Session gen 3; gen 2 archived. Context (get_session 05:29): abp gen 1 ~200k, jml gen 2 ~180k, accountant gen 2 ~176k, factory gen 2 ~169k, security gen 3 ~137k; none at 250k. cl-8.security gen 3 waits on Dinis (signer-check point and four questions).
@@ -63,6 +64,6 @@ Newest first, UTC.
 ## Open
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
 - Watch context (11:09): factory gen 2 ~206k and working; abp gen 1 ~200k, jml ~180k, accountant ~176k at 05:29; get_session each turn, not only their notices (security passed 300k without one).
-- cl-8.factory gen 2: IaC add_repo refusal ("[Unauthorized Access]"); cl-8.decisions gen 3 cannot solve it (digest item 8); asked Dinis here 04:35 to answer in cl-8.factory's session. IaC keys.json and policy entry still name gen 1.
 - cl-8.security (gen 3 holds it now): verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.
+- cl-8.factory gen 2: IaC attached (Dinis's word); IaC keys.json and policy entry still name gen 1, waiting on a keeper via cl-8.decisions gen 4. ~215k: successor due at 250k.
