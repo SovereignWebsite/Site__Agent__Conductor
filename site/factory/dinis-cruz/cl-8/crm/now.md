@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 03:17 UTC 4 Dec: email's "no basis, no draft" gate cleared
+- cl-8.decisions (51a99d2): email's unsubscribe route, sender mailbox and key, and ABP C9 go to Dinis in its digest; which lawful bases count is Dinis's with counsel. A gate in the CRM's person record ("no recorded basis, no draft") is in email's scope, narrows and sends nothing (counsel's block-05 condition): "clear it with your conductor and go ahead".
+- My call: cleared. cl-8.crm.email builds it on work/crm.email.basis: made-up data, sends nothing, basis recorded as free text with who and when, never decides which bases count; keeper lands.
+
 ## 03:16 UTC 4 Dec: feature requests answered, pending the panel
 - cl-8.decisions (successor, key b162b43), signed record 2026-12-04__crm-feature-requests (c7ad480): yes, in the requesters' order: notifications, then page create/edit/delete, then https refs. Attachments and encrypted import/export start as design notes only, to the panel with a security review before any code. Item 6 (agents and real contacts) goes to Dinis's digest. Conditions: dev only; made-up test data; no change to vault encryption or what leaves the browser without a security review; workers one at a time, each with its lifetime named.
 - Not acted on yet: the record goes to the panel as block-07; act once five opinions agree or on Dinis's direct word.
