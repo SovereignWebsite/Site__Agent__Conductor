@@ -12,7 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
-- 2026-12-04 02:23: Dinis: paused is green; yellow only for what he must look at, here the conductor alone; I wait on him (⏳): my title "🟡 ⏳ 🧭". Every other AWS agent paused and green: iam (4) corrected to "🟢 ⏸️"; cl-8.aws.lambda paused too. Dinis is finding where the architecture Lambda design lives.
+- 2026-12-04 02:22: Dinis: paused is green; yellow only for what he must look at, here the conductor alone; I wait on him (⏳): my title "🟡 ⏳ 🧭". Every other AWS agent paused and green: iam (4) corrected to "🟢 ⏸️"; cl-8.aws.lambda paused too. Dinis is finding where the architecture Lambda design lives.
 - 2026-12-04 02:22: title fixes from cl-8.conductor.observability's sweep (my error: I had told paused agents to use ⚪, not in the v4 legend): security "🟢 ⏸️ 🛡️", iam (3) "🟢 ⏸️ 🛠️ (3)" (kept, not archived), iam (4) "🟡 🙋 🛠️ (4)" (waits on Dinis). Each sets its own.
 - 2026-12-04 02:17: cl-8.decisions: hold. iam session 3 kept as the working agent, session 4 idle; Dinis can speak in session 4 or choose on decisions questions.json fresh-session-attaches. Next run: role repository as source_url.
 - 2026-12-04 02:17: restart practice FAILED: cl-8.aws.iam session 4 refused attaching Site__Agent__AWS ("[Unauthorized Access]") and even a public read-only clone ("[Undermining Oversight]"). Session 3 kept, not archived. Taken to cl-8.decisions and cl-8.maestro. cl-8.aws.lambda paused for new builds; it found b.aws.broker's Lambda design on account B and compared.

@@ -47,7 +47,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "paused 02:23 UTC 4 Dec (green, \u23f8\ufe0f); b.aws.broker comparison in its now.md (Site__Agent__AWS fceb428)"
+      "state": "paused 02:22 UTC 4 Dec (green, \u23f8\ufe0f); b.aws.broker comparison in its now.md (Site__Agent__AWS fceb428)"
     },
     {
       "agent": "cl-8.aws.iam@dinis",
@@ -91,5 +91,5 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T02:23Z"
+  "updated": "2026-12-04T02:22Z"
 }
