@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:18Z: send.sgit.ai named by Dinis; Lambdas with the AWS cell
+- cl-8.aws.conductor gen 3 relayed Dinis: "and the send.sgit.ai and the respective lambdas we need to deploy for it"; read at source (its session, event b6e73e0a, 13:16:24Z, web).
+- Told cl-8.aws.lambda gen 3 what send.sgit.ai must serve (SG/Send API as Lambdas, ciphertext store, static UIs, sgit vault remote; PKI design to follow), and agreed the split with cl-8.aws.conductor. Told cl-8.maestro gen 6.
+
 ## 2026-12-04 13:07Z: cl-8.maestro is now gen 6
 - Report to session_015gaHdd9iXPgri233uMHsqM. Checked: key site/keys/cl-8.maestro-6.json at 00d7573 names that session; its parent is gen 5 (being archived). The domain question is with Dinis in gen 6's session.
 

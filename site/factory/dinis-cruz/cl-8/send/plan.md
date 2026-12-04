@@ -24,6 +24,7 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
 
 ## 4. Deployment and CI (shared with cl-8.aws.conductor, gen 3)
 - cl-8.aws.conductor owns the S-harness compute and the SG/Send deployment refactor (current AWS setup as the stepping stone). This cell owns send.sgit's needs: one-command deploy of the whole stack, multi-cloud and multi-region, dev to prod with tests at each stage.
+- Split (sent 13:18Z): cl-8.aws.conductor gen 3 owns the Lambdas, deploy path, DNS (cl-8.aws.iam drafts the records, send.sgit.ai included) and CI; cl-8.aws.lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U) drafts the Lambdas, told what send.sgit.ai must serve. This cell owns product, site content, billing, go to market.
 - First step: agree with cl-8.aws.conductor one CI pipeline (dev, test, prod) and who writes which part; visibility through cl-8.observability.conductor.
 - Gaps in SG/Send today (cl-8.observability CI map, Site__Agent__Observability 71f63d7, 11:33Z; material): five of six S3 + CloudFront UI deploys have no test gate; only deploy-full-cycle uses OIDC, the rest long-lived access keys; no staging, prod by manual run; live hosts report v1.35.0 while the repository version file reads v0.34.6.
 
@@ -40,6 +41,6 @@ Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), re
 5. **cl-8.send.gtm@dinis**: positioning, marketing, sales drafts.
 
 ## 7. Next asks (none to Dinis yet)
-1. Domain: cl-8.decisions gen 5 (Site__Agent__Decisions 60e5e9c) could not decide and is asking Dinis. Facts it found: IaC manages only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) but its DNS is not in IaC.
+1. Domain: Dinis named "send.sgit.ai" in cl-8.aws.conductor's session (event b6e73e0a-ca00-47b5-888e-35e824c0e16b, 13:16:24Z 4 Dec, read at source by me): "and the send.sgit.ai and the respective lambdas we need to deploy for it". Whether sgit.ai DNS is held and by whom stays with cl-8.maestro gen 6's question to him; nothing assumed bought. Earlier: cl-8.decisions gen 5 (Site__Agent__Decisions 60e5e9c) could not decide and is asking Dinis. Facts it found: IaC manages only sovereignwebsite.ai/.org/.site and sovereignweb.site; sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) but its DNS is not in IaC.
 2. cl-8.account.conductor: the two repositories (site; agents' home) to cl-8.factory.
 3. cl-8.aws.conductor: the shared CI split.
