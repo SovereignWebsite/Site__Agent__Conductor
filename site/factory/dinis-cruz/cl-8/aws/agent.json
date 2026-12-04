@@ -34,11 +34,11 @@
   "cell": [
     {
       "agent": "cl-8.aws.lambda@dinis",
-      "session": "https://claude.ai/code/session_015gaHdbQM39s4g7i2CPbd2U (gen 3)",
+      "session": "https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8 (gen 4)",
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "gen 3 holds the role: send.sgit.ai Lambdas first, then S-harness map",
+      "state": "gen 4 onboarding: send-sgit-lambdas.md (cut-over, Admin options; choices with Dinis), then S-harness map",
       "generations": [
         {
           "gen": 1,
@@ -65,7 +65,16 @@
           "started_by": "cl-8.aws.conductor gen 3",
           "prompt": "briefs/cl-8.aws.lambda-gen-3.md",
           "key": "Site__Agent__AWS 3cf8a73 (signing sha256:8902adb7c2b2b163; good signature locally)",
-          "joiner": "6b3fb71 (verify.mjs 0 failed, its report)"
+          "joiner": "6b3fb71 (verify.mjs 0 failed, its report)",
+          "to": "2026-12-04T13:54Z",
+          "left": "about 251k tokens; hand-over Site__Agent__AWS 4d09837; to be archived by me after gen 4's checks"
+        },
+        {
+          "gen": 4,
+          "session": "https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8",
+          "from": "2026-12-04T13:54Z",
+          "started_by": "cl-8.conductor.aws gen 4",
+          "prompt": "briefs/cl-8.aws.lambda-gen-4.md"
         }
       ]
     },
@@ -164,7 +173,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T13:29Z",
+  "updated": "2026-12-04T13:54Z",
   "successor": null,
   "generation": 4,
   "generations": [
