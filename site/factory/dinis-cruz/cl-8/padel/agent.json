@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:36Z",
+  "updated": "2026-12-04T05:38Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -129,7 +129,7 @@
         "session": "https://claude.ai/code/session_015gaHdeStBKpELvanVn9Z9u",
         "started": "2026-12-04T05:34Z",
         "key": "Site__Sport__Padel 98f7562, site/keys/cl-8.padel.hub.json, signing sha256:7454020c3a76482e (verified by me against that key alone)",
-        "taken_over": null
+        "taken_over": "2026-12-04T05:38Z (path map, joiner, now.md 6eb72d5, verified)"
       },
       {
         "from": "b.site.oscar",
@@ -153,7 +153,10 @@
         "from": "dima.b",
         "handover": "Site__Sport__Padel__Dima 2b14c68",
         "name": "cl-8.padel.dima",
-        "session": null
+        "session": "https://claude.ai/code/session_015gaHda4GWque7gxxxpoPY6",
+        "started": "2026-12-04T05:38Z",
+        "key": null,
+        "taken_over": null
       }
     ],
     "record": "Site__Agent__Decisions 2026-12-04__b-padel-move-final (067c5f5): .sig verified against keys/cl-8.decisions.json; five opinions verified (security 4101fdc, strategy 7cb92cd, maestro 845eea6, accountant ffcb594, counsel 6f313f8)"
