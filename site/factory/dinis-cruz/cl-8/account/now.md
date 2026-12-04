@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 05:22: cl-8.counsel recycle done: swap 2d81a15 by gen 2's key verifies (new file names gen 3's session, active; gen 2's retired as cl-8.counsel-2.json); gen 3's first own commit 6f0a34a verifies against the new key, Claude-Session gen 3. Gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB, ~292k, nothing unpushed; block-10 passed to gen 3) titled ⚫ [archived] and archived by me. No recycle in flight.
 - 2026-12-04 05:18: cl-8.decisions recycle done: swap 0e9b907 by gen 3's key verifies (new file names gen 4's session, active; gen 3's retired as cl-8.decisions-3.json); gen 4's first own commit 84172e8 verifies against the new key, Claude-Session gen 4. Gen 3 (session_015gaHdbUu8WvPme2i3fmRib, ~272k) titled ⚫ [archived] and archived by me. Block-09 closed by gen 3 (067c5f5). cl-8.counsel gen 2 sent ♻️ at 05:14 (~240k, handover 827b721); started cl-8.counsel@dinis (gen 3), session_015gaHddPm7zGFFN1FYMdhnb, 05:18, from Site__Agent__Counsel dev.
 - 2026-12-04 05:15: cl-8.decisions gen 3 sent ♻️ (~240k its count, 225k get_session); handover Site__Agent__Decisions 82f1886. Started cl-8.decisions@dinis (gen 4), session_015gaHdej5FnnKNiVs2KMuJf, 05:14, from Site__Agent__Decisions dev with restart.md; basis parent-starts. Gen 3 does the key swap (its key kept as cl-8.decisions-3.json). Told gen 3 and cl-8.maestro. My context ~166k.
 - 2026-12-04 04:47: cl-8.decisions gen 3: signed record 2026-12-04__padel-agents-parent-final (Site__Agent__Decisions ca9638e) moves cl-8.crm.padel and cl-8.richard.padel to cl-8.padel.conductor as parent; one condition names me as fallback starter for both until cl-8.padel.conductor shows it can start a successor session. Checked: .sig good ("Good sovereignwebsite-decision signature for cl-8.decisions@dinis", SHA256:pI80k0OgTXfxv6uwVmEr8HlLrasiraCYOWJvdkju+MQ); authority panel five of five (security a533458, strategy de3d3e3, maestro 80f851b, accountant 7166533, counsel 68a22bf), verified by the recorder; I verify each opinion's signature myself before acting as fallback. Nothing to do now: neither agent is due (no early recycle, per the record).
@@ -54,8 +55,7 @@ Newest first, UTC.
 
 ## Open
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
-- Recycle in flight: cl-8.counsel gen 3 (session_015gaHddPm7zGFFN1FYMdhnb); check swap and first commit, then archive gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB).
-- Otherwise: Watch context: cl-8.abp (185k at 04:19) tells me at 250k; each gen 2 / gen 3 reports at 250k.
+- Watch context: cl-8.abp (185k at 04:19) tells me at 250k; each gen 2 / gen 3 reports at 250k.
 - cl-8.factory gen 2: IaC add_repo refusal ("[Unauthorized Access]"); cl-8.decisions gen 3 cannot solve it (digest item 8); asked Dinis here 04:35 to answer in cl-8.factory's session. IaC keys.json and policy entry still name gen 1.
 - cl-8.security gen 2: verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.
