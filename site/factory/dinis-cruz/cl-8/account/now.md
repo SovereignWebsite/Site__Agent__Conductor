@@ -64,7 +64,7 @@ Newest first, UTC.
 
 ## Open
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
-- Watch context (11:09): factory gen 2 ~206k and working; abp gen 1 ~200k, jml ~180k, accountant ~176k at 05:29; counsel gen 3 181k at 11:09; get_session each turn, not only their notices (security passed 300k without one).
+- Watch context (11:11, cl-8.observability sweep): factory gen 2 ~232k, counsel gen 3 ~221k, jml gen 2 ~218k, abp gen 1 ~205k, decisions gen 4 ~198k, accountant gen 2 ~182k, security gen 3 ~141k, strategy gen 3 ~131k; get_session each turn, not only their notices (security passed 300k without one).
 - cl-8.security (gen 3 holds it now): verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.
 - cl-8.factory gen 2: IaC attached (Dinis's word); IaC keys.json and policy entry still name gen 1, waiting on a keeper via cl-8.decisions gen 4. ~215k: successor due at 250k.
