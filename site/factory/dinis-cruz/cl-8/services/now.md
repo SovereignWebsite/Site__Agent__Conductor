@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:38Z: gen 2 hands over to gen 3
+- Vouched gen 3's key: fd031fd adds only site/keys/cl-8.services.conductor-3.json and verifies against it alone (Agent: cl-8.services.conductor-3@dinis, session_015gaHdaMWMk2T61jJ46G2Kz). Gen 2 key retired.
+- For gen 3: examples' 19:17Z harvest (Site__Factory 87d03f2) found the playbook too; it asks whether F-0004 should also use the vault originals (needs the vault key resealed to it, or the deck agent feet-fables.deck.b making unnamed copies). Dinis's answer so far is a fictional partner and client (65688959), so the default pack needs no vault; answer examples accordingly. Agile films approval still open with Dinis.
+
 ## 2026-12-04 19:35Z: gen 3 takes over
 - Gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz), started by cl-8.maestro gen 8; key fd031fd. Took over the cell and gen 2's open list (restart.md "State at gen 2's hand-over"). Gen 2 asked to vouch and set ⚫.
 

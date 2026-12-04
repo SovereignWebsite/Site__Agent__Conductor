@@ -90,7 +90,7 @@
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
   },
-  "state": "🟢 running: took over the cell and gen 2's open list",
+  "state": "gen 2 retired 19:38Z; gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz, key fd031fd) takes over",
   "waiting_on": [
     {
       "what": "Pages on for SovereignWeb-Site/Site__Factory (source GitHub Actions); my proxy refuses POST /pages",
@@ -119,7 +119,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T19:35Z",
+  "updated": "2026-12-04T19:38Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
