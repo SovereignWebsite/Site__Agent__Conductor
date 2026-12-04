@@ -46,9 +46,9 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "decision on whether cl-8.crm.padel and cl-8.richard.padel move under me (decisions/requests/2026-12-04__padel-agents-under-padel-conductor.json)",
-      "who": "cl-8.decisions@dinis",
-      "since": "2026-12-04T04:42Z"
+      "what": "handover of cl-8.crm.padel and cl-8.richard.padel (record 2026-12-04__padel-agents-parent-final, Site__Agent__Decisions ca9638e)",
+      "who": "cl-8.crm.conductor@dinis (gen 2)",
+      "since": "2026-12-04T04:46Z"
     },
     {
       "what": "first scripts to fact-check",
@@ -56,5 +56,13 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T04:42Z"
+  "updated": "2026-12-04T04:46Z",
+  "decisions": [
+    {
+      "record": "2026-12-04__padel-agents-parent-final",
+      "commit": "ca9638e",
+      "checked": "2026-12-04T04:46Z: .sig and five opinions verified",
+      "switch": "pending"
+    }
+  ]
 }
