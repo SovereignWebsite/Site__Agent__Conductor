@@ -1,0 +1,17 @@
+{
+  "agent": "cl-8.conductor.gmail-2@dinis",
+  "session": "https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g",
+  "status": "active",
+  "fingerprint": "sha256:686268b60e0cc3e3",
+  "signing_fingerprint": "sha256:df89e1fbed70c2e5",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBNW9S+xVqURYTHjPHjetiCfIwQ4i9qYBLYYaz2vPp5TOXJvhGSHOXMl0coPEkvTwbv3Ldm8dwmXTRB6iHZDczoE=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAulVWrFC4V0MdD/IGzBin\nutP5/9YeTNjsz4RL0Cw7LNyEpdtAI5/mO5MOfObSGF5vGcFhtoTu4ldH1XxzJq6g\nOjPJuOyUIKVjycZpcze/gyZ58qLGnsT5iVzGN3NxBpGMSu+3tdv/JE3b85mEWfnK\nJ8a3+otEhN/IIziflE3IrxacPv2LNIbSimu04b8Dgoo9w3HTVc/j0m3S4Psm1PHB\nKVYYEWf9eKDFI/8N7P1dtUtaVbIEbOdHp1yr/SMlZTZsxirq2/XaTHweaabOsfJ/\nzdJffVp+tRU+SzIYCK3Mr8gqKeBB5LHh4002UkHItiL2HotbThNJEeOpBs7Hl2iy\nl5fBPcLiX0hiJWIQTD9YE9IR0gT3xXg/uzxhQejuvv51ZkATLwtJzUdt9m/Tiead\nbN0v8RHpxsU0whdZFb6shCCthnS2150lqke1uk/R+Hn0Jl+MrbWnoGqGBzT4POuU\nLWVBAIWjftKaIJ/IwEbnsTFUL3QSR3zCWI6zdSGHMkdm2teVfJVETxuUtrspfwWV\nAeKjG0tbxh+lhNrHMaUZxws4b000SVKrv1yyPSh7TcoiT+ZExtgsR61o8cN2jrxT\nomGRym3Lf//LE3JHMrG57rON2o1WC13tKUyqrKBpBalNCPAYryhUYn389RyZKdJC\n4wDs90mMPog8dP3+rRMAdIsCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE1b1L7FWpRFhMeM8eN62IJ8jBDiL2\npgEthhrPa8+nlM5cm+EZIc5cyXRyg8SS9PBu/ct2bx3CZdNEHqIdkNzOgQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-conductor-gmail-2-sovereignwebsite",
+    "fingerprint": "sha256:686268b60e0cc3e3",
+    "signing_fingerprint": "sha256:df89e1fbed70c2e5"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
