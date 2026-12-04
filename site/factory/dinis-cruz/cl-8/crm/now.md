@@ -1,5 +1,11 @@
 # cl-8.conductor.crm: now
 
+## 04:42 UTC 4 Dec: keeper recycled; round complete
+- Keeper gen 2 (session_015gaHdaZyD3rVj3oZUxB9Yw) checked by me: key 0e1591b alone (cl-8.crm.keeper-2@dinis, signing sha256:b6d63dca87a5ce3b), Signers accepted the same key on Site__Tool__CRM (1440ade), 0e1591b and ac8e55a verify against that key alone, JML 0 failed. Gen 1 wrote its leaver JML and key note (54eeff9), ⚫, nothing unpushed; archived session_015gaHddP7RoPk3QurNh7zcG at 04:41 UTC.
+- Every worker past 300k is recycled (workers.md). Gen 1 key files stay active (Signers accepts a key-file change only from that key); told cl-8.decisions gen 3.
+- vault-share gen 2: on my word, cl-8.security gen 2's five extra narrowing points as one more commit on work/crm.vault-share.followups (more private host suffixes refused; DNS-rebinding line in the slice 3 note; by_id on the delete tombstone; by_id on initiative stage history; a variable rename). Keeper gen 2 lands the branch whole.
+- Still 📬: Dinis has not seen the Drive (01:53 UTC) and observability (01:47 UTC) answers.
+
 ## 04:39 UTC 4 Dec: vault-share done; padel cells
 - vault-share gen 2 finished its lifetime: follow-ups on Site__Tool__CRM work/crm.vault-share.followups ad6dc1a (with its key file aceed0d under it), sent to cl-8.security and to keeper gen 2 to land; 336 unit tests pass (the 3 failures it first reported were its own unbuilt crm/_build/site, not dev). JML now 0 failed (5389d83). Idle. "Authorship attested, not proven" waits for the item 4 and 5 design notes.
 - cl-8.maestro, on Dinis's word (~04:34 UTC): a padel cell, cl-8.padel.conductor@dinis (session_015gaHdaMqSy6JLNaA8gS4iW), and a padel movie cell, cl-8.padel-movie.conductor@dinis (session_015gaHdcDbQSK4x5X3hzeCyA). cl-8.crm.padel and cl-8.richard.padel stay with me; the padel cell proposes any move via cl-8.decisions. Told both to answer its questions.

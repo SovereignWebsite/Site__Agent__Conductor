@@ -13,10 +13,13 @@ Every session of this conductor and of its workers, by generation. A worker past
 |---|---|---|---|---|
 | cl-8.crm.vault-share@dinis | 1 | session_015gaHdaHP4ie9ZFmFvBAP2Y | 761k | handover 26a1ebb (04:25 UTC); ⚫ and pushed; archived 04:30 UTC |
 | cl-8.crm.vault-share@dinis | 2 | session_015gaHdcwVZYmcsy91Rk6Dop | new | started 04:26 UTC; checked: key 11227b5 alone, 11227b5 and 112e208 verify against it alone; JML 0 failed after 5389d83; follow-ups ad6dc1a with the keeper; done and idle; lifetime: report slice 3's landing, then cl-8.security's follow-ups, then stop |
-| cl-8.crm.keeper@dinis | 1 | session_015gaHddP7RoPk3QurNh7zcG | 530k | handover 869a938 (04:33 UTC); ♻️; archive after gen 2 checks |
-| cl-8.crm.keeper@dinis | 2 | session_015gaHdaZyD3rVj3oZUxB9Yw | new | started 04:34 UTC; key name cl-8.crm.keeper-2@dinis; first landing: vault-share's follow-ups |
+| cl-8.crm.keeper@dinis | 1 | session_015gaHddP7RoPk3QurNh7zcG | 623k | handover 869a938; leaver JML and key note 54eeff9; ⚫, nothing unpushed; archived 04:41 UTC |
+| cl-8.crm.keeper@dinis | 2 | session_015gaHdaZyD3rVj3oZUxB9Yw | new | started 04:34 UTC; checked: key 0e1591b alone (also 1440ade on Site__Tool__CRM, Signers accepted), 0e1591b and ac8e55a verify against it alone, JML 0 failed; first landing: vault-share's follow-ups |
 | cl-8.crm.email@dinis | 1 | session_015gaHdbb8gkq5EEmUCCKJVC | 453k | handover 94192b1; ⚫ and pushed; archived 04:22 UTC |
 | cl-8.crm.email@dinis | 2 | session_015gaHdcbLMYM8sA1PekTWrW | new | started 04:18 UTC; checked: key df66849 alone, df66849 and db27d82 verify against it alone, JML 0 failed; 💤 |
 | cl-8.richard.padel@dinis | 1 | session_015gaHdaNsTJTu8i8SdLaA4H | 345k | handover 6a42d54; ⚫ and pushed; archived 04:28 UTC |
 | cl-8.richard.padel@dinis | 2 | session_015gaHdaBHhiGkSDYWqQD3hU | 60k | started 04:22 UTC; checked: key 60ed853 alone, 60ed853 and 7e7edd3 verify against it alone; research da2b094 for richard.b; JML area check partial (site has no factory index) |
 | cl-8.crm.padel@dinis | 1 | session_015gaHddwycBDMoA4tbDqXAW | 171k | fine |
+
+## Recycle round of 4 Dec (04:15 to 04:41 UTC)
+All workers past 300k recycled, one at a time: email, richard.padel, vault-share, keeper. cl-8.crm.padel (171k) not needed. Gen 1 key files stay active: the Signers check accepts a key-file change only from that key; noted to cl-8.decisions.

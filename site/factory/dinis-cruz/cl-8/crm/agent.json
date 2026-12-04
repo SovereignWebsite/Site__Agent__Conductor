@@ -40,27 +40,27 @@
   "cell": [
     {
       "agent": "cl-8.crm.keeper@dinis",
-      "session": "https://claude.ai/code/session_015gaHddP7RoPk3QurNh7zcG",
+      "session": "https://claude.ai/code/session_015gaHdaZyD3rVj3oZUxB9Yw",
       "role": "lands on Site__Tool__CRM dev: PR #2 then #1, then the cell's work",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.keeper.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "joined 19:07 UTC: keys 265b21d, a467185; area and JML f8bd81a. Landed on Site__Tool__CRM dev: PR #2 c3bb637 (fix), 46bc06e (follow-up), 1a3f526 (site/app); PR #1 notes only be2e680; email's key ea95289 and Gmail rules 8150b9d (merge 758523a, site/app e150937), all checks green. 🟡 🙋: PR #1's key and three questions with Dinis"
+      "state": "gen 2 since 04:34 UTC 4 Dec (signs cl-8.crm.keeper-2@dinis); gen 1 session_015gaHddP7RoPk3QurNh7zcG archived. Lands vault-share follow-ups next; four items with Dinis via cl-8.decisions"
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
-      "session": "https://claude.ai/code/session_015gaHdaHP4ie9ZFmFvBAP2Y",
+      "session": "https://claude.ai/code/session_015gaHdcwVZYmcsy91Rk6Dop",
       "role": "users share and use vaults between them; WebSummit contacts vault first",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "03:35 UTC 4 Dec: slice 1 (notifications) landed 0b6f12f and shown; on slice 2 (page create/edit/delete, history kept, tombstones), lifetime slice 2 only"
+      "state": "gen 2 since 04:26 UTC (signs cl-8.crm.vault-share-2@dinis); gen 1 session_015gaHdaHP4ie9ZFmFvBAP2Y archived. Slices 1, 2a, 2b, by_id, 3 on dev; last: security follow-ups on work/crm.vault-share.followups, then stops"
     },
     {
       "agent": "cl-8.crm.email@dinis",
-      "session": "https://claude.ai/code/session_015gaHdbb8gkq5EEmUCCKJVC",
+      "session": "https://claude.ai/code/session_015gaHdcbLMYM8sA1PekTWrW",
       "role": "send email from the CRM through the Gmail tool APIs, with cl-8.conductor.gmail",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "03:27 UTC 4 Dec: all work on dev (Gmail rules pinned e31d4c2, basis gate 54bfb14/423f0df); idle until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off is built"
+      "state": "gen 2 since 04:18 UTC (signs cl-8.crm.email-2@dinis); gen 1 session_015gaHdbb8gkq5EEmUCCKJVC archived. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off"
     },
     {
       "agent": "cl-8.crm.padel@dinis",
@@ -68,15 +68,15 @@
       "role": "the padel expert: padel conversations and threads with Dinis; may start sub-agents (Dinis, its session, 01:55:29 UTC 4 Dec, event 841ddcac). Rename is Dinis's call",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.padel.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself), Site__Sport__Padel__Richard (read)",
-      "state": "joined as padel expert 01:57 UTC: area, JML (0 failed) and index Site__Agent__CRM dfe3ab1"
+      "state": "gen 1, 171k, idle; answers the new padel cell (cl-8.padel.conductor, session_015gaHdaMqSy6JLNaA8gS4iW)"
     },
     {
       "agent": "cl-8.richard.padel@dinis",
-      "session": "https://claude.ai/code/session_015gaHdaNsTJTu8i8SdLaA4H",
+      "session": "https://claude.ai/code/session_015gaHdaBHhiGkSDYWqQD3hU",
       "role": "sub-agent of the instructor's site project (Site__Sport__Padel__Richard), with its keeper richard.b; outside the CRM cell",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.padel.site.md",
       "repos": "Site__Sport__Padel__Richard (source_url; push to attach; not named in its ABP yet)",
-      "state": "joined 01:58 UTC: Site__Sport__Padel__Richard attached (push); key signing sha256:4e3cb6cd9924bd63; signed branch work/cl-8.padel.site.join (key, docs/agents/cl-8.padel.site/now.md); not on dev until the ABP names it; asking Dinis; 01:59 UTC renamed cl-8.richard.padel on Dinis's word in its session (key file site/keys/cl-8.richard.padel.json, same key; old marked superseded; branch work/cl-8.richard.padel.join); 03:09 UTC on cl-8.decisions' record: work/cl-8.richard.padel.research 8e76fe3 (on dev f52a5e1), /admin/research/ widened from 7 to 12 padel coaching sites, check.sh passes, for richard.b to merge; ABP naming with Dinis via decisions' digest",
+      "state": "gen 2 since 04:22 UTC (signs cl-8.richard.padel-2@dinis); gen 1 session_015gaHdaNsTJTu8i8SdLaA4H archived. Research da2b094 for richard.b; answers the new padel cell",
       "formerly": "cl-8.padel.site@dinis"
     }
   ],
@@ -88,7 +88,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T04:30Z",
+  "updated": "2026-12-04T04:42Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
@@ -134,5 +134,6 @@
       "state": "active"
     }
   ],
-  "parent_of": "the workers in cell: I check each one's context usage, start the successor of any past 300k one at a time from its agent repository's restart.md, check it, have the old one set ⚫ and push, then archive it (record each generation in workers.md)"
+  "parent_of": "the workers in cell: I check each one's context usage, start the successor of any past 300k one at a time from its agent repository's restart.md, check it, have the old one set ⚫ and push, then archive it (record each generation in workers.md)",
+  "name_now": "cl-8.crm.conductor@dinis (Dinis, ~04:15 UTC 4 Dec, via cl-8.maestro: area first)"
 }
