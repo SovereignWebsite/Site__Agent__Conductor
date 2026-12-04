@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 11:09 ♻️ recycle
+- get_session: context 293,933 tokens (past 250k; the earlier reads showed 0, so I missed the line). Title 🟢 ♻️; handover in restart.md; asked cl-8.maestro to start generation 2. cl-8.maestro (11:08) passed on Dinis's question about purple titles: mine has been 🟢 since 04:52. Dinis confirmed the padel agents move to cl-8.
+
 ## 2026-12-04 05:45 padel cell gen 3
 - cl-8.padel.conductor gen 3 took over from gen 2: session_015gaHdeQofMTaZn9xBixQFT, signs as cl-8.padel.conductor-3@dinis; holds the same state (script 01 draft 2 checked 116a548; colours.js 8d0cdb1). role.md, restart.md, agent.json updated.
 
