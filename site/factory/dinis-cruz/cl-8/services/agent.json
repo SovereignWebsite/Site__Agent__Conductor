@@ -1,0 +1,64 @@
+{
+  "agent": "cl-8.services.conductor@dinis",
+  "name": "cl-8.services.conductor",
+  "display_name": "cl-8.services.conductor@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "The Factory (factory.sovereignweb.site): the factory of services, all beta, no price; each request tracked in a vault that is also the delivery",
+  "role": "Conductor of the factory of services on cl-8: plans the Factory's self-contained environment in SovereignWeb-Site, the common workflow and the seven services; starts, checks and archives its own cl-8.services.<role> agents. Does not do the workers' work.",
+  "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
+  "generation": 1,
+  "started": "2026-12-04T11:51Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 5)",
+    "session": "https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X",
+    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (.sig verifies against site/keys/cl-8.decisions-2.json, checked 11:53Z, dinis-direct); Dinis in cl-8.strategy gen 3's session, event c38346d1-2da6-44fe-862d-3bbcaef6a26d, 11:50:01Z, read at source by me (get_event)"
+  },
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.services.conductor.md (5b0cf9f)",
+  "map": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
+  "plan": "plan.md",
+  "reports_to": "cl-8.maestro@dinis (gen 5, session_015gaHdajt19RHTLMM7xYs4X)",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.services.conductor.json (this repository, 343285f)",
+    "fingerprint": "sha256:442eacae2552bef6",
+    "signing_fingerprint": "sha256:3d0ca9804fdcc617",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
+    "read_by_clone": [
+      "SovereignWebsite/Site__Agent__Maestro (brief)",
+      "SovereignWebsite/Site__Agent__Strategy (map)",
+      "SovereignWebsite/Site__Agent__Decisions (records, keys)"
+    ],
+    "to_request": [
+      "SovereignWeb-Site/Site__Factory (proposed name)",
+      "SovereignWeb-Site/Factory__Requests (proposed name)"
+    ],
+    "gap": "No SovereignWeb-Site repository visible to this session (list_repos, 11:53Z); the Claude GitHub App is not on that organisation (only agenticcells-site-factory, per the map 0d)"
+  },
+  "cell": [],
+  "works_with": {
+    "intake_delivery": "cl-8.send.conductor (session_015gaHdau1wC43cgN1Ns3JUv)",
+    "compute": "cl-8.aws.conductor (session_015gaHdeQDC5PR1nZiS9cSMY)",
+    "repositories_and_cost": "cl-8.account.conductor (session_015gaHdcLuCbFVF89fH5VnSP), for cl-8.factory and cl-8.accountant",
+    "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
+    "decisions": "cl-8.decisions gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF)"
+  },
+  "state": "active (gen 1): set up; plan pushed",
+  "waiting_on": [
+    {
+      "what": "Claude GitHub App on SovereignWeb-Site (select repositories); repository names; three open questions (outside requesters private, who signs off, static intake)",
+      "who": "cl-8.decisions gen 5",
+      "since": "2026-12-04T11:55Z"
+    },
+    {
+      "what": "the two SovereignWeb-Site repositories",
+      "who": "cl-8.factory via cl-8.account.conductor, once names are agreed",
+      "since": "2026-12-04T11:55Z"
+    }
+  ],
+  "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
+  "updated": "2026-12-04T11:55Z"
+}

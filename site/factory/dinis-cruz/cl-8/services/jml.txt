@@ -1,0 +1,47 @@
+**JML joiner: cl-8.services.conductor@dinis**
+
+cl-8, 2026-12-04T11:51Z
+
+13 of 19 done, 4 partial, 0 missing, 2 n/a.
+
+**Identity** 5/5
+
+- ✅ name
+- ✅ session
+- ✅ key-published
+- ✅ signing-verified
+- ✅ area
+
+**Mandate** 4/4
+
+- ✅ instructs
+- ✅ mandate (self-attested)
+- ✅ reports-to
+- ✅ role
+
+**Policy** 3/4
+
+- ✅ abp
+- 🟠 grant
+  - No ABP names me. Site__Agent__Conductor: I commit only my area, key and index entry (CLAUDE.md area rule).
+- ✅ claude-md
+- ✅ hold
+
+**Repositories** 0/1
+
+- 🟠 repos
+  - Site__Agent__Conductor push (pushed 343285f). Maestro, Strategy, Decisions read by clone. No SovereignWeb-Site repository visible (11:53Z).
+
+**Access** 3/5
+
+- 🟠 connectors (self-attested)
+  - None granted to me for this work, none used.
+- ✅ secrets
+- ➖ vaults (self-attested)
+  - No vault sealed to my key.
+- ➖ schedules (self-attested)
+  - Messages wake me.
+- 🟠 sessions (self-attested)
+  - No cell agent live.
+
+✅ done, 🟠 partial, ❌ missing, ➖ n/a.
