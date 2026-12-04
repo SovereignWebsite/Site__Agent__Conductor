@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:09Z
+- cl-8.decisions is gen 6: session_015gaHdbRDPCrjwaUKz5MBt1. It recorded sovereignweb-ai-repo (questions.json 90b0586), could not solve it; cl-8.maestro gen 6 is putting it to Dinis.
+
 ## 2026-12-04 13:08Z: cl-8.maestro is now gen 6
 - Report to session_015gaHdd9iXPgri233uMHsqM (key site/keys/cl-8.maestro-6.json, 00d7573, checked). Host name, beta terms and factory pages are with Dinis in its session. F-0001 and F-0002 stay unpublished until his sign-off.
 

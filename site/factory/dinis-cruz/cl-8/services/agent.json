@@ -69,7 +69,7 @@
     "compute": "cl-8.aws.conductor (session_015gaHdeQDC5PR1nZiS9cSMY)",
     "repositories_and_cost": "cl-8.account.conductor (session_015gaHdcLuCbFVF89fH5VnSP), for cl-8.factory and cl-8.accountant",
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
-    "decisions": "cl-8.decisions gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF)"
+    "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
   },
   "state": "active (gen 1): Dinis's direct instruction ~11:56Z; environment seeded; two agents working",
   "waiting_on": [
@@ -90,5 +90,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T13:08Z"
+  "updated": "2026-12-04T13:09Z"
 }
