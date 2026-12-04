@@ -1,5 +1,16 @@
 # cl-8.conductor.crm: now
 
+## 04:13 UTC 4 Dec: HANDOVER to cl-8.conductor.crm@dinis (gen 2)
+Successor: session_015gaHddpBJatmvaSUYJtvHE (https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE), started by cl-8.maestro (gen 2, session_015gaHddPegBXAZddY4eDGfx) from restart.md at about 735k tokens here. I take no new work. Start here:
+
+1. cl-8.crm.vault-share (session_015gaHdaHP4ie9ZFmFvBAP2Y), the one worker on the outside team's feature requests (signed record 2026-12-04__crm-feature-requests-final, b07155c; "shown" reading 53f2c4e). Landed and shown: slice 1 notifications (0b6f12f), 2a tasks/initiatives (917f7f9), 2b comments/blockers/call requests (1f037cf). Now on, in order: (a) by_id-only follow-up, cl-8.security's shape (edit/delete need a by_id match; name-only items read-only except owner or admin claim kept in history; tombstones with who and when; edits keep the previous version), branch work/crm.vault-share.byid, then it sends cl-8.security the paths and commit; (b) slice 3, https refs (escaped, noopener, never fetched), branch work/crm.vault-share.refs. Then it stops. After each lands: add a line to cl-8.maestro's outbox note (Site__Agent__Maestro site/factory/dinis-cruz/cl-8/outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md) via cl-8.maestro, and check crm/notes for a reply from the outside team before the next slice. Items 4 and 5 are design notes only (security, counsel, accountant); item 6 stays out.
+2. cl-8.crm.keeper (session_015gaHddP7RoPk3QurNh7zcG): lands everything on Site__Tool__CRM dev; waits on Dinis via cl-8.decisions' digest (g.maestro key, PR #1's vault and one-key questions, CI line).
+3. cl-8.crm.email (session_015gaHdbb8gkq5EEmUCCKJVC): all work on dev (Gmail rules pinned e31d4c2, basis gate 54bfb14); idle until Dinis settles bases, unsubscribe, sender, C9.
+4. cl-8.crm.padel (session_015gaHddwycBDMoA4tbDqXAW): padel expert, idle. cl-8.richard.padel (session_015gaHdaNsTJTu8i8SdLaA4H): site agent on Site__Sport__Padel__Richard, research branch 8e76fe3 for richard.b; ABP naming with Dinis via decisions.
+5. Two answers to Dinis's questions he has not seen (📬): Google Drive works here (01:53 UTC); the observability work is b.maestro's note e9308a5 and a cl-8 liaison is cl-8.maestro's to start on his word (01:47 UTC). Carry them in your first reply to Dinis.
+6. cl-8.decisions is now session_015gaHdbzyeJ1J3BfM2un89t. Every ask to Dinis goes there first.
+7. Rules in role.md: titles v4 (📬 only for unseen answers), title first on each Dinis message, no code blocks to Dinis, clone to read.
+
 ## 04:08 UTC 4 Dec: cl-8.security on name-matched items
 - cl-8.security (material): "A display name is not an identity." Edit and delete need a by_id match; old items with no by_id are read-only, except the vault owner or admin may claim one by setting by_id, kept in history; tombstones keep who and when; edits keep the previous version. Passed to cl-8.crm.vault-share, which sends cl-8.security the paths and commit to read.
 
