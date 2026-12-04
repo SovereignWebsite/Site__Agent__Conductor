@@ -24,3 +24,6 @@ Every session of this conductor and of its workers, by generation. A worker past
 
 ## Recycle round of 4 Dec (04:15 to 04:41 UTC)
 All workers past 300k recycled, one at a time: email, richard.padel, vault-share, keeper. cl-8.crm.padel (171k) not needed. Gen 1 key files stay active: the Signers check accepts a key-file change only from that key; noted to cl-8.decisions.
+
+## Padel agents move to cl-8.padel.conductor (4 Dec)
+Signed record Site__Agent__Decisions 2026-12-04__padel-agents-parent-final (ca9638e; signature and panel of five checked by me). cl-8.crm.padel (gen 1, session_015gaHddwycBDMoA4tbDqXAW) and cl-8.richard.padel (gen 2, session_015gaHdaBHhiGkSDYWqQD3hU) go to cl-8.padel.conductor (session_015gaHdaMqSy6JLNaA8gS4iW). Handover: handover/2026-12-04__padel-agents-to-padel-conductor.json. I stay their parent until its receipt commit; after it I start no further generation of either.

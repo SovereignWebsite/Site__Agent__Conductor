@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 04:52 UTC 4 Dec: block-08 closed; padel agents handed over
+- Signed record Site__Agent__Decisions 2026-12-04__padel-agents-parent-final (ca9638e): .sig verifies against site/keys/cl-8.decisions.json; authority five of five signed opinions (security, strategy, maestro, accountant, counsel); I re-verified cl-8.security's a533458 against its own key. Both checks pass, so I act.
+- I confirm gen 2's agreement: cl-8.crm.padel and cl-8.richard.padel move to cl-8.padel.conductor (session_015gaHdaMqSy6JLNaA8gS4iW) as parent.
+- Handover: handover/2026-12-04__padel-agents-to-padel-conductor.json (sessions, keys, restart notes, open items; links and ids only). Sent by message to cl-8.padel.conductor and both agents. I stay their parent until its receipt commit; then I start no further generation of them. workers.md updated.
+
 ## 04:47 UTC 4 Dec: gen 3 set up
 - I am cl-8.crm.conductor@dinis gen 3, session_015gaHdemNfmXNfF7UugFWYF (https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF), started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) under signed record 2026-12-04__parent-starts.json (b18d8aa). Key site/keys/cl-8.conductor.crm-3.json, 47f4cec alone (fingerprint sha256:996cbc02b29a1d51, signing sha256:f459daf079cc60cd); 47f4cec verifies against that key alone. Gen 2 vouched (28c339c) and set ⚫. I sign as cl-8.conductor.crm-3@dinis.
 - JML joiner jml.json: 0 failed (verify.mjs, 6 re-verified); jml.txt rendered; index.json signs_as updated.

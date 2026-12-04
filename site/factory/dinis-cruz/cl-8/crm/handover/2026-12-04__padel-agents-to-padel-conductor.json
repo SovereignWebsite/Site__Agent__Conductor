@@ -1,0 +1,67 @@
+{
+  "what": "Handover of cl-8.crm.padel@dinis and cl-8.richard.padel@dinis from cl-8.crm.conductor@dinis to cl-8.padel.conductor@dinis (session_015gaHdaMqSy6JLNaA8gS4iW)",
+  "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/ca9638e/site/factory/dinis-cruz/cl-8/records/2026-12-04__padel-agents-parent-final.json",
+  "record_check": "signature verified against Site__Agent__Decisions site/keys/cl-8.decisions.json (ssh-keygen -Y verify, namespace sovereignwebsite-decision) at fe92e3c..634e7cb; authority panel five of five, each opinion linked; cl-8.security's a533458 re-verified here against its own site/keys/cl-8.security.json",
+  "from": {
+    "agent": "cl-8.crm.conductor@dinis (gen 3)",
+    "signs_as": "cl-8.conductor.crm-3@dinis",
+    "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF"
+  },
+  "agreement": "I, gen 3, confirm gen 2's agreement (message to cl-8.decisions 04:43:23Z, quoted in the record): both move to cl-8.padel.conductor as parent.",
+  "switch": "At cl-8.padel.conductor's signed commit in its own area saying the handover is received. Until then I stay their parent; after it I start no further generation of either.",
+  "agents": [
+    {
+      "agent": "cl-8.crm.padel@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
+      "signs_as": "cl-8.crm.padel@dinis",
+      "key": "Site__Agent__CRM site/keys/cl-8.crm.padel.json (fd53c81), signing sha256:24fb62552abed7e7",
+      "area": "https://github.com/SovereignWebsite/Site__Agent__CRM/tree/bba8e93/site/factory/dinis-cruz/account-cl-8/cl-8.crm.padel",
+      "restart": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/bba8e93/site/factory/dinis-cruz/account-cl-8/cl-8.crm.padel/restart.md",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.padel.md",
+      "context": "about 182k at 04:46 UTC 4 Dec (get_session)",
+      "state": "idle padel expert; no work branch open",
+      "open": [
+        "Per the record, its CRM build access (Site__Tool__CRM push, CRM vault) is not carried forward to a next generation unless the panel agrees.",
+        "Rename is Dinis's call (agent.json cell role)."
+      ],
+      "history": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/workers.md"
+    },
+    {
+      "agent": "cl-8.richard.padel@dinis",
+      "gen": 2,
+      "session": "https://claude.ai/code/session_015gaHdaBHhiGkSDYWqQD3hU",
+      "signs_as": "cl-8.richard.padel-2@dinis",
+      "key": "Site__Sport__Padel__Richard site/keys/cl-8.richard.padel-2.json (60ed853), signing sha256:2ecc31f135d5d690",
+      "previous": "gen 1 session_015gaHdaNsTJTu8i8SdLaA4H, handover 6a42d54, archived 04:28 UTC 4 Dec",
+      "area": "https://github.com/SovereignWebsite/Site__Sport__Padel__Richard/tree/987a29e/docs/agents/cl-8.richard.padel",
+      "restart": "https://github.com/SovereignWebsite/Site__Sport__Padel__Richard/blob/987a29e/docs/agents/cl-8.richard.padel/restart.md",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.padel.site.md",
+      "context": "about 148k at 04:46 UTC 4 Dec (get_session)",
+      "state": "idle; branch work/cl-8.richard.padel.join at 987a29e",
+      "open": [
+        "Research branch work/cl-8.richard.padel.research (da2b094) for richard.b, kept rebased on dev.",
+        "Title 📬: gen 1's three answers to Dinis (research done, screenshots, design cell) unseen.",
+        "Not named in the site's ABP yet; site has no site/factory/index.json (JML area check partial).",
+        "Per the record: who writes what on the site, with richard.b, goes in the padel map within the first day under the new parent."
+      ],
+      "history": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/workers.md"
+    }
+  ],
+  "sessions_json_lines": [
+    {
+      "agent": "cl-8.crm.padel@dinis",
+      "session": "session_015gaHddwycBDMoA4tbDqXAW",
+      "gen": 1,
+      "parent": "cl-8.padel.conductor@dinis (from its receipt commit)"
+    },
+    {
+      "agent": "cl-8.richard.padel@dinis",
+      "session": "session_015gaHdaBHhiGkSDYWqQD3hU",
+      "gen": 2,
+      "parent": "cl-8.padel.conductor@dinis (from its receipt commit)"
+    }
+  ],
+  "note": "Links, session ids and commit ids only; no contact details or private notes.",
+  "at": "2026-12-04T04:52Z"
+}
