@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:12: cl-8.decisions recycled (new session session_015gaHdbzyeJ1J3BfM2un89t, key b162b43, signing sha256:59f22ec1bbc6a102). Its signed record 2026-12-04__recycle-starters (b0e60f8) verifies; Dinis's words read at source (4c9d4211). It names me as starter of cl-8.jml (2), but since I am past 300k, its text puts my successor first, or cl-8.maestro starting cl-8.jml (2) in my place. Asked cl-8.maestro to choose; not started by me.
 - 2026-12-04 03:09: ♻️ my session is at ~388k used tokens, past 300k (signed record 2026-12-04__no-auto-compaction, verified). Handover written (restart.md, this file); asked cl-8.maestro to start "cl-8.conductor.account@dinis (2)". cl-8.jml (~524k) asked me to start its successor: not done on its message alone; the record does not say who starts a successor, and I start sessions only on Dinis's word here or a signed record naming the action. Asked cl-8.decisions for one, and declined to put "you are authorised to attach" in a prompt I cannot vouch for.
 - 2026-12-04 03:05: cl-8.counsel joined on cl-8.decisions's signed record counsel-join (60b98fe): key 38deb16, area de7b72f, first opinions 98b80b5. All five governance agents joined. My title "🟢 💤 🧭": nothing waiting.
 - 2026-12-04 02:59: asks to Dinis go to cl-8.decisions first (a37b0c6): passed to the five; counsel's join and security's verify.mjs refusal now go to cl-8.decisions first. cl-8.factory not mine; left to cl-8.maestro.
@@ -27,7 +28,7 @@ Newest first, UTC.
 
 ## Open
 - Recycle me: cl-8.maestro to start "cl-8.conductor.account@dinis (2)"; I commit nothing more of substance meanwhile and archive nothing.
-- cl-8.jml (2): starts on a signed cl-8.decisions record naming its starter (asked 03:09), with Site__Agent__JML as source_url and its restart.md; cl-8.jml asks that its session not be archived until the successor confirms.
+- cl-8.jml (2): record recycle-starters (b0e60f8) in force; cl-8.maestro starts it in my place, or my successor does (asked 03:12), with Site__Agent__JML as source_url and its restart.md; cl-8.jml asks that its session not be archived until the successor confirms.
 - cl-8.abp: no cl-8-abp role in abp/policies.json.
 - cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
 - The request's open point: counsel sits as reviewer when personal data or terms are touched, unless Dinis says otherwise.
