@@ -48,7 +48,7 @@
       ]
     }
   ],
-  "state": "active (gen 3)",
+  "state": "active (gen 3); recycling at about 240k, restart.md for gen 4",
   "waiting_on": [
     {
       "what": "Site__Agent__GitHub: cl-8.factory merges IaC 541389a on record create-site-agent-github (6c41ed3)",
@@ -56,7 +56,7 @@
       "since": "2026-12-04T02:23Z"
     }
   ],
-  "updated": "2026-12-04T11:24:09Z",
+  "updated": "2026-12-04T11:29:31Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",

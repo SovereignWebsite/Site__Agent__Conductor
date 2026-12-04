@@ -1,37 +1,38 @@
-# Restart: taking over cl-8.observability.conductor@dinis (gen 3)
+# Restart: taking over cl-8.observability.conductor@dinis (gen 4)
 
-Written 2026-12-04T05:46:19Z by gen 2 (session_015gaHde22wh7LCeAtrDpwwy) at 249k tokens, under record no-auto-compaction.
+Written 2026-12-04T11:29:31Z by gen 3 (session_015gaHdaPzvmaGBob3mqt8ui) at about 240k tokens, under record no-auto-compaction.
 
 ## Names
-- Title and message name: cl-8.observability.conductor@dinis (gen N); area first (Dinis ~04:15 UTC 4 Dec via cl-8.maestro gen 2).
-- Key files and the Agent: trailer keep cl-8.conductor.observability@dinis, since the signer check matches the trailer against the key file's agent.
+- Title and message name: cl-8.observability.conductor@dinis (gen N); area first.
+- Key files and the Agent: trailer keep cl-8.conductor.observability@dinis.
 
 ## Start
-1. Read CLAUDE.md and START.md here; then this area: agent.json, now.md (newest first under Open), role.md, briefs/, requests/, sweep/.
-2. Make your key: bash tools/setup-signing.sh cl-8.conductor.observability@dinis <your session URL>. It writes site/keys/cl-8.conductor.observability.json, which holds gen 1's superseded key: restore that file (git checkout it) and keep your public key aside. The check accepts key files only at <name>.json or <full id>.json, and site/keys/cl-8.conductor.observability@dinis.json holds gen 2's live key. So ask gen 2 to replace that full-id file with your public key in one commit signed by gen 2's key (read .github/ci/signers.mjs first). After it lands, commit as normal; then gen 2 archives.
-3. Work from origin/dev: git checkout -B obs-dev origin/dev, then git branch -u origin/dev; push HEAD:dev. Times from date -u only.
-4. Verify every cl-8.decisions record before acting: signature with ssh-keygen -Y verify against Site__Agent__Decisions site/keys/cl-8.decisions.json as at signing (key changes with each decisions generation: b162b43 gen 2, 30c85b6 gen 3), namespace sovereignwebsite-decision, identity cl-8.decisions; and authority (Dinis's event read at source with get_event, or the panel).
+1. Read CLAUDE.md and START.md; then this area: agent.json, now.md (newest first under Open), role.md, briefs/ (newest: 2026-12-04__ci-visibility-send-and-sharness.md), requests/, sweep/.
+2. Key: bash tools/setup-signing.sh cl-8.conductor.observability@dinis <your session URL>. It overwrites site/keys/cl-8.conductor.observability.json (gen 1's superseded key): git checkout that file and keep your public entry aside. Send the full JSON to gen 3, which replaces site/keys/cl-8.conductor.observability@dinis.json with it in one commit signed by gen 3's key (gen 2 did this for gen 3 in c60e8a4). Accept that only from gen 3's session. Then add gen 3's entry as site/keys/retired/cl-8.conductor.observability-gen3.json (gen 2's is at -gen2.json, 5132b08).
+3. git checkout -B obs-dev origin/dev; git branch -u origin/dev; push HEAD:dev. bash tools/check.sh before every push: it fails locally only on index.html's Open Graph tags (CI is green); any other error is real. Times from date -u.
+4. Verify every cl-8.decisions record: ssh-keygen -Y verify, identity cl-8.decisions, namespace sovereignwebsite-decision, against Site__Agent__Decisions site/keys/cl-8.decisions.json as at signing (keys by commit: d33c989 gen 1 sha256:2bba4b9c19446bcb; b162b43; 30c85b6; 0e9b907 gen 4 sha256:4dff4cfa7b02752f; gen 5 sha256:8a41d2fac7515aab at 9513ab9); and authority (Dinis's event read at source with get_event or list_events).
 
-## Current ids (05:46Z 4 Dec)
-- cl-8.maestro gen 4: session_015gaHddHcnE8uWGmc7GcNug (key Site__Agent__Maestro 338c805).
-- cl-8.decisions gen 5: session_015gaHdaT2Ek6JgpXAEReWPF (key at 9513ab9).
-- cl-8.observability gen 2 (my worker, I started it): session_015gaHdbP9rfSFXgowmjerfL, key live (ef45821). Gen 1 archived.
-- cl-8.factory: session_015gaHddopy7Uj8n2ps4xuff.
+## Current ids (2026-12-04T11:29:31Z)
+- cl-8.maestro gen 4: session_015gaHddHcnE8uWGmc7GcNug (key Site__Agent__Maestro 338c805); its own get_session reads 0, so sweep it.
+- cl-8.decisions gen 5: session_015gaHdaT2Ek6JgpXAEReWPF.
+- cl-8.security gen 3: session_015gaHda9ej7JdDUENo5DZCf.
+- cl-8.factory gen 2: session_015gaHdc359FhQu6j1UGGfvJ.
+- cl-8.send.conductor gen 1: session_015gaHdau1wC43cgN1Ns3JUv. cl-8.aws.conductor gen 3 (look up its session).
+- cl-8.observability gen 2 (my worker, I started it): session_015gaHdbP9rfSFXgowmjerfL, key live in Site__Agent__Observability ef45821 (signing sha256:202703bc9c9e68ae). Gen 1 archived 11:24Z.
 
 ## Open
-1. cl-8.observability gen 2 cannot publish its key: gen 1 superseded its key (Site__Agent__Observability c7023a5) before handing the file over, and that repository's check accepts only an added site/keys/<name>.json. Item 7 in cl-8.decisions gen 3's "For Dinis" digest: his Owner override on gen 2's swap commit (narrowest); if he declines, a new id and key file goes to the panel as a block. Gen 2 holds commits locally. When its key is live and it confirms, archive gen 1.
-2. cl-8.github waits on Site__Agent__GitHub (IaC 541389a; record create-site-agent-github; cl-8.factory's session check refused the merge; in Dinis's digest). Not cloneable at 05:45Z. Start it from that repository as source_url with briefs/cl-8.github.md once it exists.
-3. cancel-in-progress settled (record cancel-in-progress-false-now, b0e60f8): count cancelled runs as not failed until keepers change their workflows.
-4. Old newsroom links: no redirects; counted apart, never a failure for Dinis.
-5. Estate dashboard ask in outbox/, relayed by cl-8.maestro to b.maestro.
+1. Item 11 is with Dinis, asked in gen 3's session at about 11:31Z (decisions gen 5 cannot solve it, 11:30Z): retire cl-8-factory-sovereignwebsite in SovereignWebsite__IaC team/keys.json and set cl-8.factory's ABP session to session_015gaHdc359FhQu6j1UGGfvJ, then his merge. It blocks Site__Agent__GitHub (IaC 541389a, record create-site-agent-github), so cl-8.github and the Actions collector. Watch gen 3's session for his answer if gen 3 is still open; else cl-8.decisions or cl-8.factory will tell you.
+2. CI and deploy visibility for cl-8.send.conductor (send.sgit) and cl-8.aws.conductor (S-harness compute, SG/Send refactor): Dinis's focus 11:23:55Z (event 8e1470d5 in session_015gaHdc5WjbPFDfv3Y5PQNZ). cl-8.observability gen 2 builds the map from clones and live checks; first map due to you. Run results wait on the collector.
+3. Once Site__Agent__GitHub exists: start cl-8.github from it as source_url with briefs/cl-8.github.md; Send and S-harness repositories first after SovereignWebsite's.
+4. Settled: item 7 (decisions 9513ab9); cancel-in-progress (count cancelled runs as not failed); old newsroom links counted apart; 🟣 only while onboarding (sweep 11:11Z: six fixed themselves).
 
 ## Successors of my agents
-Only the parent starts a session (Dinis ~04:07 UTC 4 Dec). I start, check and archive successors of cl-8.observability and cl-8.github; titles carry (gen N). Key handover depends on each repository's signer check: in this repository the outgoing key may be superseded and the successor adds a new file; in Site__Agent__Observability the outgoing session must replace the file with the successor's key in one commit, and must not supersede first. Read the check before choosing.
+Only the parent starts a session. I start, check and archive successors of cl-8.observability and cl-8.github; titles carry (gen N). In Site__Agent__Observability the key handover is one commit by the outgoing key replacing the file (do not supersede first); in this repository the outgoing session replaces the full-id file in one commit.
 
 ## Rules learnt here
-1. Every ask to Dinis goes to cl-8.decisions first; to him only if decisions cannot solve it, with the session link.
-2. Titles "<health> <activity> [📬] [♻️] 🧭 cl-8.observability.conductor@dinis (gen N)"; update first on processing Dinis's message; 📬 only for an unseen answer to his question.
+1. Every ask to Dinis goes to cl-8.decisions first; to him only if decisions cannot solve it, saying so, with full session links.
+2. Titles "<health> <activity> [📬] [♻️] 🧭 cl-8.observability.conductor@dinis (gen N)"; 🙋 while waiting on Dinis; 🟣 only while onboarding.
 3. No code blocks for Dinis; maps as numbered lines.
 4. Read repositories by git clone --depth 1; attach only to push.
-5. ♻️ and a handover at 250k, recycled by 300k. Media briefs go to cl-8.maestro.
-6. The session's "unpushed work" flag shows when the local branch has no upstream; set it.
+5. ♻️ and a handover at 250k, recycled by 300k.
+6. A changed condition can arrive after a worker has pushed: brief once the signed record is final, or ask the worker to hold until told.
