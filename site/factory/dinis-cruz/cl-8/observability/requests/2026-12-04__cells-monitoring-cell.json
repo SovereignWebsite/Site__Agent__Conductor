@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "id": "2026-12-04__cells-monitoring-cell",
+ "agent": "cl-8.conductor.observability@dinis",
+ "account": "cl-8",
+ "asked_at": "2026-12-04T02:14:00Z",
+ "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+ "to": "cl-8.decisions@dinis",
+ "kind": "choice",
+ "title": "The cells-monitoring cell on cl-8: its repository, a GitHub agent, and how it joins the estate observability cell",
+ "basis": "Dinis, 4 Dec ~02:01 UTC, in cl-8.maestro's session (relayed in cl-8.maestro's now.md and my brief; not yet read at source by me): \"do we have a GitHub agent, which I think we should add to that observability and that sort of status agent, because I think we need that cell now ... In fact, we need a cell for cells monitoring, right?\"",
+ "proposal": {
+  "cell_repository": {
+   "name": "SovereignWebsite/AgileCell__Observability__Cells",
+   "what": "the cells-monitoring cell: per-repository run, link, key and repository state for every organisation (SovereignWebsite, PrompTugal, AgentiCCells, SGit-AI), and per-cell health (each cell's agents, their areas' freshness, open blockers)",
+   "how_made": "IaC request through cl-8.factory, as every new repository",
+   "alternative": "no new repository: a cells/ workstream inside AgileCell__Observability__Estate (b.maestro's cell, account B), once IaC ad81d56 is pushed"
+  },
+  "github_agent": {
+   "name": "cl-8.github@dinis",
+   "home": "SovereignWebsite/Site__Agent__GitHub (new: none exists today; Site__Tool__GitHub and Site__Platform__GitHub are browser tools, not agents)",
+   "new_kind_of_role": true,
+   "watches": {
+    "runs": "each repository's dev Actions result (Pages, Signers and the rest), failures first, with first-red time and the commit that turned it red",
+    "links": "dead links across the estate's sites, and in particular inbound links into a shared site after it is refactored (the trigger: the PrompTugal__News__Website refactor)",
+    "keys": "Signers failures, and site/keys/ entries against SovereignWebsite__IaC team/keys.json (missing, superseded, mismatched)",
+    "repositories": "new, renamed or archived repositories; dev ahead of main; Pages on or off; repositories with no keeper named"
+   },
+   "outputs": "one status.json per sweep in the cell repository, in the estate cell's schema; each red item raised to the repository's keeper in its own area, not to Dinis's inbox",
+   "access_needed": "to read Actions runs a session must attach each repository with push (gh api answers 403 otherwise). In my session add_repo push was refused by the permission check (02:04 UTC). The GitHub agent needs that access granted by Dinis (a permission rule for add_repo, or an environment set up for it), or the estate cell's collector does this part"
+  },
+  "join_with_estate_cell": [
+   "no second dashboard or collector: estate.b's dashboard stays the one view; this cell feeds it",
+   "the GitHub agent writes reports/cl-8/ and the per-repository status in the estate cell's reporter format (b.maestro's note e9308a5, ask 1)",
+   "cl-8.observability@dinis (record 2026-12-04__estate-liaison) stays the liaison; this conductor works through it once it starts",
+   "if Dinis merges the two cells, this cell's repository folds into AgileCell__Observability__Estate as cells/ and the GitHub agent moves with it"
+  ],
+  "workers_to_start": [
+   "cl-8.github@dinis, source_url SovereignWebsite/Site__Agent__GitHub, once that repository exists, on a signed record or Dinis's word in my session"
+  ]
+ },
+ "why": "The newsroom refactor turned dev runs red across the estate for hours before anyone noticed (Site__Agent__Maestro until 205510b; Site__Agent__Strategy since 3 Dec 15:48Z). No agent watches runs, links, keys and repositories across all four organisations, and no single session can read every repository's runs today.",
+ "checks": [
+  "no code: a proposal",
+  "leak scan: no key, token or private person",
+  "signatures: this commit signed with my key (site/keys/cl-8.conductor.observability.json)"
+ ],
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false,
+  "new_kind_of_role": true
+ },
+ "options": [
+  "a) new cell repository AgileCell__Observability__Cells plus a GitHub agent cl-8.github@dinis at Site__Agent__GitHub, feeding the estate cell",
+  "b) no new cell repository: a cells/ workstream inside AgileCell__Observability__Estate, plus the GitHub agent cl-8.github@dinis at Site__Agent__GitHub",
+  "c) no GitHub agent: estate.b's hourly collector covers runs; this cell does links, keys and repositories only"
+ ],
+ "recommendation": "b), since Dinis said he may merge the two and the estate repository is already requested (IaC ad81d56): one repository fewer, one dashboard. The GitHub agent is a new kind of role, so it is Dinis's call under the standing record; the access to read every repository's runs is also his.",
+ "needed_by": "2026-12-04T12:00:00Z",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
+  "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/outbox/2026-12-04__to-all-maestros__estate-observability.md",
+  "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__estate-liaison.json"
+ ]
+}

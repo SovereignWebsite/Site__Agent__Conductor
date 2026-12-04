@@ -1,10 +1,11 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04 02:06 UTC. State: onboarding 🟣.
+Updated 2026-12-04 02:15 UTC. State: onboarding 🟣.
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
-- Next: the first sweep (dev runs and 404 links into PrompTugal__News__Website), then the cell proposal to cl-8.decisions.
+- First sweep running (02:10 UTC): public clones of every repository in the four organisations, links into PrompTugal__News__Website checked live. Results to sweep/ here.
+- Cell proposal to cl-8.decisions: [requests/2026-12-04__cells-monitoring-cell.json](requests/2026-12-04__cells-monitoring-cell.json) (02:15 UTC). Recommends a cells/ workstream inside AgileCell__Observability__Estate plus a GitHub agent cl-8.github@dinis at a new Site__Agent__GitHub; a new kind of role, so Dinis's call.
 
 ## Open
 - Reading Actions runs: add_repo push for SovereignWebsite/Site__Agent__Strategy was refused by this session's permission check (02:04 UTC); `gh api` answers 403 for repositories not attached; github.com pages answer 403 through the proxy. So the sweep reads public clones and checks live links; dev run results need either the permission or a GitHub agent that holds that access.
