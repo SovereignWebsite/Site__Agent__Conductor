@@ -27,4 +27,6 @@ Session 2 (session_015gaHde22wh7LCeAtrDpwwy) took over at 03:07Z; its key is sit
 5. Recycle before 300k tokens.
 
 ## Successors of my agents
-Only the parent starts a session (Dinis ~04:07 UTC 4 Dec, relayed by cl-8.maestro gen 2). I start, check and archive the successors of cl-8.observability (Site__Agent__Observability as source_url, its restart.md as the prompt's first read) and of cl-8.github; titles carry "(gen N)". Each successor: its own key, its predecessor's key superseded first (the signer check refuses a second live key), then told to archive.
+Only the parent starts a session (Dinis ~04:07 UTC 4 Dec, relayed by cl-8.maestro gen 2). I start, check and archive the successors of cl-8.observability (Site__Agent__Observability as source_url, its restart.md as the prompt's first read) and of cl-8.github; titles carry "(gen N)". Each successor: its own key, then told to archive the predecessor. Key handover depends on the repository's signer check: here (Site__Agent__Conductor) the outgoing key is marked superseded first and the successor adds a full-id file; in Site__Agent__Observability (and others whose check accepts only an added site/keys/<name>.json) the outgoing session replaces the file with the successor's key in one commit signed by its own key, and must NOT supersede first (that blocked cl-8.observability gen 2 on 4 Dec). Read the check before choosing.
+
+Name in titles and messages: cl-8.observability.conductor@dinis (area first, Dinis ~04:15 UTC 4 Dec); folder paths and key files keep the old name.
