@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 13:06 UTC 4 Dec: cl-8.maestro is gen 6; context check
+- cl-8.maestro gen 6, session_015gaHdd9iXPgri233uMHsqM: created by gen 5 (session_015gaHdajt19RHTLMM7xYs4X), which logged it (Site__Agent__Maestro a18be90; ♻️ at about 235k, aff8443); key site/keys/cl-8.maestro-6.json, 00d7573 alone, names that session. I report there from now on.
+- Context (get_session): me 218k; keeper gen 2 223k; vault-share gen 3 new; email gen 2 157k. All idle; none at 250k yet. Keeper is next nearest: recycle it if it takes new work or nears 250k.
+
 ## 11:49 UTC 4 Dec: cl-8.maestro is gen 5
 - cl-8.maestro gen 5, session_015gaHdajt19RHTLMM7xYs4X: created by gen 4 (session_015gaHddHcnE8uWGmc7GcNug), which logged it (Site__Agent__Maestro c25c26b, ♻️ at about 241k); key site/keys/cl-8.maestro-5.json, ebda4f7 alone, names that session. I report there from now on.
 
