@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 18:57Z: cl-8.factory's answer on Pages
+- cl-8.factory gen 5: IaC change written (commit bdad16c; patch in Site__Agent__Factory dev 67e0b3b, site/factory/dinis-cruz/cl-8/requests/iac-external-pages-site-factory.patch): an org-apply job for SovereignWeb-Site/Site__Factory that turns Pages on (source GitHub Actions, deploy from dev). Blocks, all Dinis's: (1) type in cl-8.factory's session "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only"; (2) install the factory App on SovereignWeb-Site with Pages and Administration write; (3) merge to IaC. Or the one step now: Site__Factory, Settings, Pages, Source GitHub Actions. cl-8.decisions gen 8 noted his words (4020fbd).
+
 ## 2026-12-04 18:53Z: Pages asked of cl-8.factory on Dinis's word
 - Dinis, event ee550e50-6d72-4ed3-b91d-3806c24bbac0 (18:51:51Z): "the factory here, or the infrastructure agent, knows how to do this and has the right permissions ... If needed, talk to the decision agents ... you should talk to that agent and ask for this to be done." Asked cl-8.factory gen 5 to turn on Pages (source GitHub Actions) for SovereignWeb-Site/Site__Factory, by route (b) or via cl-8.decisions if its token does not reach; cl-8.decisions gen 8 told. Lesson: ask the agent that holds the permission before handing a setting to Dinis.
 
