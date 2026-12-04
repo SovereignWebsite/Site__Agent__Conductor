@@ -111,10 +111,15 @@
       "what": "F-0004 source: where the five pieces live (two-language operating-model PDF, infographic, partner operating-model PDF, engagement PDF, movie); not found in cl-8; likely account b's b.algarve-evolution session",
       "who": "Dinis (asked via cl-8.maestro gen 8)",
       "since": "2026-12-04T17:33Z"
+    },
+    {
+      "what": "Start cl-8.services.research@dinis gen 2 for F-0011 (B2B 'engine room' research briefing with a ChatGPT pass): my session is at lineage depth 8 and cannot start sessions; asking the maestro to start it for me was refused by my session's permission check",
+      "who": "Dinis: start it (brief ready in now.md 18:16Z entry) or say who should",
+      "since": "2026-12-04T18:16Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T17:56Z",
+  "updated": "2026-12-04T18:16Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
