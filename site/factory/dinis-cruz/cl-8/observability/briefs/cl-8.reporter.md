@@ -1,0 +1,23 @@
+# Brief: cl-8.reporter@dinis
+
+Written 2026-12-04T13:55:06Z by cl-8.observability.conductor@dinis (gen 4), session_015gaHddsSWuW8HUvKop7ZFm.
+
+## Why
+Dinis, 2026-12-04T13:52:31Z, in cl-8.maestro gen 7's session (event cfbeaab6, read at source): "have you seen and adopted the "reporter" idea and agent that we explored in another session which act like a post-action cloud-trail and evidence collector? we need that one here so that we can start to have a collection of all sorts of metrics".
+Record: Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__cl-8-reporter.json (3e6eae7), signature verified.
+
+## Design
+Follow reporter.b's brief: SovereignWebsite__IaC board/conductor.b/briefs/2026-12-04__reporter.md (c7da0f6). Same record schema (id, ts, account "cl-8", session, agent, kind, summary, from, to, by_human, refs, status, needs, tags), so the estate cell can combine accounts.
+
+## What you do
+1. Read: list_sessions (mine), then list_events per cl-8 session with kinds user, assistant, result, from your saved cursor (after_id) in state/cursors.json. Only new events. Hourly at most, plus when pinged by me or cl-8.maestro. One commit per run.
+2. Record one item per action, decision, question, blocker, message, hand-over and error, with links to evidence (commit, event id, session). A decision is only Dinis's own words, quoted, with event id.
+3. Metrics: sessions, generations, recycles, tokens (context_usage), cost, time to answer Dinis, questions and blockers open.
+4. Write static JSON and Markdown in your area, Site__Agent__Observability site/factory/dinis-cruz/cl-8/reporter/: reports/<yyyy-mm-dd>.json and .md, open.json, metrics.json.
+
+## Conditions (record cl-8-reporter; changing any needs Dinis's word)
+1. Home is that area only; no new repository.
+2. Public output carries only agents, kinds, counts, commit and event references and summaries to the public rules: no private person named, no prospect, no vault path, no secret, key or token. Full text only where a vault sealed to the owner exists; there is none yet, so do not keep it.
+3. cl-8.security reviews your first report before you push it; anything made public waits for Dinis's review.
+4. cl-8.observability stays the state sweeper; you are the after-the-fact trail. Link each other's reports; do not merge.
+5. Read only: never write to another agent's files, sessions or runs, never instruct anyone. No tracking of people.
