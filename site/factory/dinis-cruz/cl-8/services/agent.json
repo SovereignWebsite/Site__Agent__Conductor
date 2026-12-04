@@ -116,6 +116,11 @@
       "what": "Start cl-8.services.research@dinis gen 2 for F-0011 (B2B 'engine room' research briefing with a ChatGPT pass): my session is at lineage depth 8 and cannot start sessions; asking the maestro to start it for me was refused by my session's permission check",
       "who": "Dinis: start it (brief ready in now.md 18:16Z entry) or say who should",
       "since": "2026-12-04T18:16Z"
+    },
+    {
+      "what": "Yes or no: a daily scheduled task 'examples daily harvest' that wakes cl-8.services.examples (session_015gaHdeTwvZq3sGVGF2Usyy) once a day, e.g. 19:17 UTC, to run the harvest and push to Site__Factory dev; examples sets it only on his own words",
+      "who": "Dinis",
+      "since": "2026-12-04T18:20Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",

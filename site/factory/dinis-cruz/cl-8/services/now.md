@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 18:20Z
+- Examples 258e6e5: first harvest (team/examples/made/2026-12-04.md: 44 repos, 2,149 commits today) and feature map (features.json, site/features/, 14 features). Daily schedule needs Dinis's own yes (examples rightly declined on my message). Site asked to add /features/ to nav.
+- Outreach dd43ac8: team/outreach/b2b-plan.md (3 segments, 7-step per-prospect pack, no in-house comparison without a sourced figure). Pipeline 02aad7a: request fields fixed (packaging_asked; asked as UTC time).
+
 ## 2026-12-04 18:16Z: Dinis's B2B "engine room" direction (event d56af95d-9158-4f12-8689-0532a8015099, 18:10:29Z)
 - His words (spoken): "position ourselves as being the R&D and technical department for a number of these creative and sort of other companies that don't have the technical skills"; open and sovereign "will diffuse some initial resistance"; publishers may "buy the sort of the customized service or the theme"; "the Lucasfilm for the movie industry"; "make the business case that we are cheaper than the initial setup in-house, and we are, again, more empowering"; "this might be our existing cell, or there might be a new cell"; "let's not put prices now"; per-prospect "customized business card ... a presentation, a video, or a PDF"; "can you get the team to do a research and the briefing to me ... as a research document"; "leverage ChatGPT ... a conductor there ... or a PM ... which can then run on a schedule"; competitive landscape of "an LLM engine room with sovereignty, without lock-in"; "a website that maps all the key features"; "a presentation"; site, page, PDF, infographics workflow; "some archaeologists or some agents who are literally just, mapping and collecting ... and then packaging it up".
 - Done: examples agent made the "archaeologist" (daily harvest) and asked for a feature map (team/examples/features.json, site/features/). Outreach asked for team/outreach/b2b-plan.md.
