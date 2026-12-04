@@ -1,6 +1,6 @@
 # cl-8.conductor.crm: now
 
-## 11:17 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 4)
+## 11:15 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 4)
 Gen 3 (session_015gaHdemNfmXNfF7UugFWYF) is at about 236k: ♻️, taking no new work. cl-8.maestro is gen 3 now (session_015gaHdc5WjbPFDfv3Y5PQNZ); it starts gen 4 from restart.md. Gen 4 signs as cl-8.conductor.crm-4@dinis (new name, new key file). Start here:
 
 1. The cell (all 🟢, all idle, none near 300k at 04:46 UTC: vault-share 221k, email 114k, keeper new):
