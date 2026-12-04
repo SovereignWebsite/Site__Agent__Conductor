@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:38Z: pipeline board
+- cl-8.services.pipeline (Site__Factory 3278f8e key, fdaeb95 flow.md, 58c26d7 board.json 16 items, site/pipeline/, requests F-0006 to F-0010). Top ten sent to cl-8.maestro gen 8 for Dinis.
+- Risk: the Richard guided-tour PDF (F-0007) exists only in cl-8.padel.richard-keeper gen 3's scratchpad; told cl-8.padel.conductor gen 6 (as information) so it gets committed or vaulted with replicate.md.
+- Asked cl-8.services.site to regenerate site/requests/ for F-0004 to F-0010 and link /pipeline/ and /examples/.
+
 ## 2026-12-04 17:35Z: F-0005 draft to the critic
 - cl-8.services.examples, Site__Factory c975a93: F-0004 filed blocked (request.json with Dinis's words, scope.md, delivery/search.md). F-0005 catalogue draft: 29 items, links fetched 17:29Z, 7 marked "needs consent" with names and links withheld; site/examples/ with "awaiting sign-off" banner. Sent to cl-8.services.critic.
 
