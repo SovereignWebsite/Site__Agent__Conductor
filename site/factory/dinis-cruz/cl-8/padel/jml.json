@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "successor: gen 5 takes over from gen 4 (session_015gaHdeYmtKmGjaKrq7DXeC, handover restart.md 88ce356)",
+  "change": "successor: gen 8 takes over from gen 7 (session_015gaHdbiGo9AW4hvog7AfFN, handover restart.md 4515963)",
   "agent": "cl-8.padel.conductor@dinis",
   "account": "cl-8",
   "cell": "Padel",
-  "session": "https://claude.ai/code/session_015gaHddX1h3d1SezUCzvd98",
-  "at": "2026-12-04T11:45Z",
+  "session": "https://claude.ai/code/session_015gaHdcyoy1M3UswcUBDz3C",
+  "at": "2026-12-04T23:15Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "28035d8",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 28035d8",
-        "out": "cl-8.padel.conductor-5@dinis"
+        "commit": "092a28d",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 092a28d",
+        "out": "cl-8.padel.conductor-8@dinis"
       },
-      "note": "Session title: 🟣 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 5). Key and Agent trailer use the numbered name cl-8.padel.conductor-5 because earlier generations' keys are published."
+      "note": "Session title: 🟢 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 8). Key and Agent trailer use the numbered name cl-8.padel.conductor-8."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHddX1h3d1SezUCzvd98",
+        "url": "https://claude.ai/code/session_015gaHdcyoy1M3UswcUBDz3C",
         "path": "site/factory/dinis-cruz/cl-8/padel/agent.json"
       },
-      "note": "Gen 5; predecessor gen 4 https://claude.ai/code/session_015gaHdeYmtKmGjaKrq7DXeC (handover restart.md 88ce356). Started by cl-8.maestro gen 4 under record parent-starts (Decisions b18d8aa)."
+      "note": "Gen 8; predecessor gen 7 https://claude.ai/code/session_015gaHdbiGo9AW4hvog7AfFN (handover restart.md 4515963). Started by cl-8.maestro gen 8."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.padel.conductor-5.json",
-        "commit": "28035d8",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor-5.json"
+        "path": "site/keys/cl-8.padel.conductor-8.json",
+        "commit": "092a28d",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor-8.json"
       },
-      "note": "signing sha256:d9d925a9fed68735. A session key."
+      "note": "signing sha256:f95bc2ab7d93bb9a. A session key."
     },
     {
       "group": "identity",
