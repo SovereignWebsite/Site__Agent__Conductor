@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 02:58 UTC 4 Dec: asks go to cl-8.decisions first
+Dinis (cl-8.maestro's session, ~02:56 UTC, Site__Agent__Maestro a37b0c6): "if you need to ask me to go to a session, please give me the link. Although you should never ask me to go to a session before you have gone through the decisions ... the decisions have not been able to solve it. And that's when it comes to me."
+- My own question (more of cl-4's queue here?) sent to cl-8.decisions (session_015gaHdcsm5cEHeD8hpajT8B). Title now 🟢 ⏳ 📬.
+- Rule passed to all five workers; keeper, vault-share and richard.padel asked to route their open questions through decisions now and tell me.
+
 ## Dinis's questions in this session (titles v4: asked, answered, seen)
 | Asked (UTC) | Question | Answered | Seen |
 |---|---|---|---|
@@ -13,7 +18,7 @@ Waiting on Dinis:
 3. conductor.gmail: the Gmail hand-off API (then email sends)
 4. richard.padel: name it in the site's ABP
 5. cl-8.maestro: an observability liaison
-6. here: take more of cl-4's CRM queue?
+6. here: take more of cl-4's CRM queue? Sent to cl-8.decisions first (02:58 UTC), under Dinis's rule of ~02:56 UTC
 
 Landed, all green: PR #2 Open button; Gmail send rules; share end-to-end test; read-only line; leak-scan fix.
 
