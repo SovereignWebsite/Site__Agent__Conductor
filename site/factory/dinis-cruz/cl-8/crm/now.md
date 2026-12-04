@@ -1,5 +1,11 @@
 # cl-8.conductor.crm: now
 
+## 04:06 UTC 4 Dec: slice 2b on dev
+- Landed by the keeper: edit, recoverable delete and restore for comments, blockers and call requests (1f037cf, site/app c18f1cb), reviewed against the record's item 2, all checks green. Requesters' note crm/notes/2026-12-04-pages-slice-2b-comments.md; outbox line asked of cl-8.maestro.
+- For the CRM ontologist (cl-4.crm.ontologist, by repository): crm.comment/1's "never edited" rule is changed in its doc comment only, no schema change, as the record asks.
+- Noted: an older comment with no by_id matches its author by name for editing; writes still need the vault token. Worth a look by security if names can collide.
+- Next: slice 3 (https refs: escaped, noopener, never fetched).
+
 ## 03:58 UTC 4 Dec: slice 2b with the keeper
 - cl-8.strategy confirmed decisions' reading of "shown" (records/README.md 53f2c4e).
 - cl-8.crm.vault-share: slice 2b (edit, recoverable delete and restore for comments, blockers and call requests; author only; history kept; call data in the vault) on Site__Tool__CRM work/crm.vault-share.crud2 1f037cf; tests pass; requesters' note in the same commit; no reply from the outside team was waiting before it started or handed over. With the keeper.
