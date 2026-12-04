@@ -157,21 +157,24 @@
           "key": "Site__Agent__AWS dc10618 (signing sha256:21a67e6e72977086, Owner override; verified locally)",
           "joiner": "f610952 (verify.mjs 0 failed)",
           "to": "2026-12-04T13:57Z",
-          "left": "about 245k tokens; hand-over Site__Agent__AWS f303a0b; to be archived after gen 3's checks"
+          "left": "about 274k tokens; hand-over Site__Agent__AWS f303a0b; key superseded e558a6b; archived by gen 5 conductor after gen 3's checks"
         },
         {
           "gen": 3,
           "session": "https://claude.ai/code/session_015gaHdeEMrhqBsvxexHLMme",
           "from": "2026-12-04T13:57Z",
           "started_by": "cl-8.conductor.aws gen 4",
-          "prompt": "briefs/cl-8.aws.security-gen-3.md"
+          "prompt": "briefs/cl-8.aws.security-gen-3.md",
+          "key": "Site__Agent__AWS 068454d (signing sha256:a9ccf47f5efcab6a, Owner override; verified locally)",
+          "retired": "bea793c",
+          "joiner": "d1ac44c (verify.mjs 0 failed)"
         }
       ]
     }
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 5 set up 14:00; checking security gen 3; open items wait on Dinis via cl-8.decisions gen 7",
+  "state": "gen 5 set up; cell all checked (iam gen 6, security gen 3, lambda gen 4); open items wait on Dinis via cl-8.decisions gen 7",
   "waiting_on": [
     {
       "what": "send-dns, dns-org-ai, aws-oauth-focus, aws-platform-push (Site__Platform__AWS under Repositories in the environment settings)",
@@ -184,7 +187,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T14:00Z",
+  "updated": "2026-12-04T14:01Z",
   "successor": null,
   "generation": 5,
   "generations": [
