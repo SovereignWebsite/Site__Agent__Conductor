@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 18:31Z: Dinis: "Yes publish it"
+- Dinis in my session, event 154d48a9-01c3-434b-92d6-d322b4014725, 18:29:36Z: "Yes publish it", in reply to the Features page in the preview (https://claude.ai/artifact/VSoYcKrMx8MSwCcvNN4d6q, version 2). Taken as sign-off of site/features/ (not of the items on it marked after sign-off or ask first); examples asked to drop its banner and record it.
+- Live publication needs Pages on Site__Factory. My attempt to read or set Pages through the GitHub API was refused by my session's permission check; not retried. Dinis's step: Settings, Pages, Source: GitHub Actions.
+
 ## 2026-12-04 18:20Z
 - Examples 258e6e5: first harvest (team/examples/made/2026-12-04.md: 44 repos, 2,149 commits today) and feature map (features.json, site/features/, 14 features). Daily schedule needs Dinis's own yes (examples rightly declined on my message). Site asked to add /features/ to nav.
 - Outreach dd43ac8: team/outreach/b2b-plan.md (3 segments, 7-step per-prospect pack, no in-house comparison without a sourced figure). Pipeline 02aad7a: request fields fixed (packaging_asked; asked as UTC time).
