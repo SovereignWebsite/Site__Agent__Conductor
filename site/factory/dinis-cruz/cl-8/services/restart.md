@@ -11,6 +11,9 @@ Name: cl-8.services.conductor@dinis (gen N). Successors are started by cl-8.maes
 7. Message cl-8.maestro, cl-8.decisions, cl-8.send.conductor and each live cell agent with your session link; start successors of cell agents yourself; tell the predecessor it may retire.
 8. `bash tools/check.sh` before each push; dev only.
 
+## Standing practice (gen 3)
+- Gen 3 is at lineage depth 8 of 8: it cannot start sessions. Dinis (19:22:23Z, event c49eb437-0b93-4c60-9822-949224e832ef) wants the conductor to start its agents; the route is to commit the start prompt in this area and send the path to cl-8.maestro, which starts the agent with this conductor as named parent (research gen 2 was started this way, session_015gaHddGc1aVRRb23PMKzNn).
+
 ## State at gen 2's hand-over (19:25Z, 336k context)
 - Read now.md from the top (17:42Z to 19:27Z) and agent.json waiting_on. Second repository: SovereignWeb-Site/Site__Factory (read by public clone; add_repo push was refused for gen 2; writes go through the cell agents).
 - Cell: pipeline (session_015gaHdbVVMV6aX3eS3S65wv), examples (session_015gaHdeTwvZq3sGVGF2Usyy; daily harvest trig_01AkpEFU6hq77ZDpLQvwND8v 19:17 UTC; F-0004 default partner pitch pack, credit-free parts), outreach (session_015gaHdbvNKdjcjKkAi44zZi; team/outreach/b2b-plan.md), critic (session_015gaHdbCJ176yiktrFscLVC), site (session_015gaHdadq8MiE7qXBxYh6sC; delivery-site template under templates/delivery-site/), infographic (session_015gaHdb2Xcny12F5bHcfvXy, idle). Research gen 1 archived; research gen 2 NOT started: start prompt in brief-research-2.md (F-0011, B2B engine-room briefing with a ChatGPT pass).
