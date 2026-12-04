@@ -16,7 +16,7 @@
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.send.conductor.md",
   "plan": "plan.md",
-  "reports_to": "cl-8.maestro@dinis (gen 6, session_015gaHdd9iXPgri233uMHsqM; key Site__Agent__Maestro site/keys/cl-8.maestro-6.json, 00d7573, signing sha256:ce218f4156aada79; parent gen 5 session_015gaHdajt19RHTLMM7xYs4X; checked 13:07Z)",
+  "reports_to": "cl-8.maestro@dinis (gen 7, session_015gaHdd8cYVGbL6zq3HK43A; key Site__Agent__Maestro site/keys/cl-8.maestro-7.json, fb0f873; checked 13:52Z)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.conductor-2.json (this repository, a7d831c)",
@@ -40,13 +40,8 @@
   "cell": [],
   "takes_over": "the Send cell items from cl-8.tools.conductor (session_015gaHdcQvo9TB5PPeDBnKDE; its commit 22668b3 records the move); cl-8.tools.send was never started",
   "shares_with": "cl-8.aws.conductor (gen 4, session_015gaHdcJPtHHKNwrCtitCpD; gen 3 was session_015gaHdeQDC5PR1nZiS9cSMY): Lambdas, deploy, DNS, CI",
-  "state": "set up (gen 2): waiting on Dinis for send-home, send-site-push, send-dns, send-lambdas",
+  "state": "set up (gen 2): Lambdas host named (api.send.sgit.ai); waiting on Site__Agent__Send creation, send-site-push, host layout",
   "waiting_on": [
-    {
-      "what": "send-dns: where sgit.ai's DNS is held and who adds send.sgit.ai (the name itself is settled: send.sgit.ai)",
-      "who": "Dinis, in cl-8.maestro gen 6's session; not my ask",
-      "since": "2026-12-04T13:18Z"
-    },
     {
       "what": "SovereignWebsite/Site__Agent__Send created: Dinis said yes (cl-8.factory session, event 64820d4e, 13:41:54Z); request IaC work/cl-8.factory-send 93f4de3",
       "who": "cl-8.factory gen 3 (IaC key entry, item 11), then Dinis's merge",
@@ -56,11 +51,21 @@
       "what": "push for a site agent to SGit-AI/SGit-AI__Website__Send and __API: only Dinis typing it in that agent's own session clears add_repo (cl-8.factory gen 3); a cl-8.decisions record wanted for the trail",
       "who": "Dinis, via cl-8.maestro gen 6 (cl-8.decisions question send-site-push, f2434f7)",
       "since": "2026-12-04T13:27Z"
+    },
+    {
+      "what": "api.send.sgit.ai layout: how Lambdas share the host with the pinned static JS API (recommended: one CloudFront, Lambdas on /api/ or /v1/, static as second origin)",
+      "who": "Dinis, via cl-8.aws.conductor gen 4",
+      "since": "2026-12-04T13:52Z"
+    },
+    {
+      "what": "send-dns: who adds records for send.sgit.ai / api.send.sgit.ai",
+      "who": "Dinis, via cl-8.aws.conductor gen 4",
+      "since": "2026-12-04T13:18Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "decisions": "cl-8.decisions@dinis; records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T13:44Z",
+  "decisions": "cl-8.decisions@dinis gen 7 (session_015gaHdb97zuJAz9EFRaiFqT); records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
+  "updated": "2026-12-04T13:52Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
     "generation": 1,

@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:52Z: Lambdas on api.send.sgit.ai; maestro and decisions are gen 7
+- Dinis in cl-8.aws.conductor gen 4's session, event 299e4c0f-7933-41f9-ada7-c1457df93d10, 13:48:50Z (read at source): "and yes we should split the web code from the api\nat the site; Lambdas on api.send.sgit.ai". Same message asks cl-8.aws.conductor to work with the factory agent on requirements, use case pages and permission sets.
+- Checked: api.send.sgit.ai today is a Pages site from SGit-AI/SGit-AI__Website__Send__API (CNAME, deploy-pages.yml): pinned JS API /v0.1.0/ and /v0.1.1/ (send/send-api.js, manifest.json), /releases.json, docs. send.sgit.ai pins /v0.1.1/send/send-api.js (www/assets/app/api.js and pages).
+- Told cl-8.aws.lambda gen 3 and cl-8.aws.conductor gen 4: pinned paths must keep answering. Recommended for Dinis: one CloudFront on the host, Lambdas on a non-clashing prefix (/api/ or /v1/), static files as a second origin. No DNS change before he picks.
+- cl-8.maestro is gen 7: session_015gaHdd8cYVGbL6zq3HK43A; checked key site/keys/cl-8.maestro-7.json at fb0f873 (Site__Agent__Maestro) names that session. cl-8.decisions is gen 7 (session_015gaHdb97zuJAz9EFRaiFqT, key swap 1c0c923, as seen in cl-8.aws.conductor's session; gen 6 inactive).
+
 ## 2026-12-04 13:45Z: send-home signed
 - cl-8.decisions gen 6: record 2026-12-04__send-home (Site__Agent__Decisions 39a2c0f). Checked: .sig good against current site/keys/cl-8.decisions.json; authority dinis-direct, words in cl-8.factory's session (event 64820d4e, 13:41:54Z), which I read at source myself. Site__Agent__Send: public, no secrets, dev, Pages. Creation waits on factory's IaC entry and Dinis's merge.
 
