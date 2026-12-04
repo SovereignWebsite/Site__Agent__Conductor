@@ -21,7 +21,10 @@ Keeper 13:27 UTC: on dev also pm-2 key 35adb5a, design-fixes 6cd5c68, team-keys 
 C1 restart BLOCKED: starting cl-4.crm.keeper-2 was refused in my session (auto mode classifier, [Undermining Oversight]), as vault-app was. Not retried; folded into C7 at cl-4.decisions (a create_session permission rule for this session). The current keeper, admin-dev, onboarding, design keep working.
 C4: the keeper needs Dinis's word in its own session, or a restart with the routing rule in its brief (blocked). With cl-4.decisions for Dinis's list.
 
-## 17:47 UTC: cell queue clear
+## 4 Dec, 08:55 UTC: cell repository
+SovereignWebsite/AgileCell__Tool__CRM exists (org apply 08:10 UTC, dev 31c4bfe). Attached with push, key published there (d7965c7, check.sh green). Every cell session told to attach it and publish its key; refusals to cl-4.maestro. cell.json seed lists lead cl-4.crm.keeper, maintainer conductor.c, members []: members filled as keys arrive; lead and maintainer left as seeded.
+
+## 3 Dec, 17:47 UTC: cell queue clear
 Live on Site__Tool__CRM v0.1.278 (e146b80), all checked live by design: Share it, pending line, Set the next step (focus in Next step), You ("in this browser", Make a new vault), /team/ profiles of every cl-4 role but llm and vault-app, /team/ template fixes, librarian guide (139 entries). Sherpa rechecks 06 and 07 clean. Keeper queue empty except C4 (record rev 3: every cl-1.crm.* key and the old cl-4.crm.pm key) and the Ask panel.
 Waiting on Dinis via cl-4.decisions: C4 word in the keeper's session; permission rule (C1/C7: attaches, node scripts, create_session here; vault-app unstarted, llm holding); C10 sign-up lane; C11 walk vault; C3 Ask panel (counsel).
 
