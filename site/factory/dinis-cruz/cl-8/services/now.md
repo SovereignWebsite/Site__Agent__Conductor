@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:30Z
+- Dinis: "PrompTugal that is correct" (answers the F-0005 Prompt2Go question: the catalogue's PrompTugal item stands). Asked for the two Agile film links; given. Examples to record his answer.
+
 ## 2026-12-04 19:26Z: ♻️ handing over
 - Context 336k (past 300k). restart.md has the state at gen 2's hand-over. Sent F-0004 re-scope to examples, template to site, delivery repositories to cl-8.factory (events and plan in deliverable-repos.md). Asked cl-8.maestro gen 8 for gen 3.
 
