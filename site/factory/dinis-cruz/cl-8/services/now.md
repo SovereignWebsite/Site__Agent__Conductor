@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:47Z
+- Pipeline consent fix Site__Factory 4229eee: the person's name and identifying details withheld across site/pipeline/, board.json, F-0006 to F-0010; no claude.ai links on the public page. The name stays in git history at 58c26d7; not rewritten (his public site and its repository already carry it); for Dinis to overrule.
+
 ## 2026-12-04 17:45Z
 - F-0007 PDF no longer at risk: Site__Sport__Padel__Richard dev e52ceaa, docs/keeper/walkthrough/ (PDF, source, rebuild, replicate.md), verified by padel.conductor gen 6. Not recorded as sent; Q3/Q4 with Dinis. Pipeline asked to link it.
 - Hub trailer v0.2 and library shoot: questions from b.padel.studio for Dinis (Site__Sport__Padel 7126867), not asks; pipeline asked to reclassify.
