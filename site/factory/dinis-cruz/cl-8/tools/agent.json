@@ -39,8 +39,8 @@
   "waiting_on": [
     {
       "what": "may I attach AgentiCCells__Site__Video-Recorder with push (owner outside SovereignWebsite and PrompTugal, so his under tools-cell-final)",
-      "who": "cl-8.decisions@dinis first (sent 04:15), then Dinis's digest",
-      "since": "2026-12-04T03:45Z"
+      "who": "Dinis Cruz, in this session (cl-8.decisions could not decide; digest item 6)",
+      "since": "2026-12-04T04:20Z"
     },
     {
       "what": "SovereignWebsite/AgileCell__Tool__SGraph-Tools through IaC",
@@ -53,7 +53,7 @@
       "since": "2026-12-04T03:25Z"
     }
   ],
-  "updated": "2026-12-04T04:15Z",
+  "updated": "2026-12-04T04:20Z",
   "cells": [
     {
       "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",

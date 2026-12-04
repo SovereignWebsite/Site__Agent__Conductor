@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:20: cl-8.decisions could not decide the Video-Recorder push attach: no record of Dinis covers pushing to AgentiCCells. It is item 6 of his digest (Site__Agent__Decisions now.md, 8f6917f), options (a) his line here, "yes, attach AgentiCCells__Site__Video-Recorder with push, dev only"; (b) copy it into a SovereignWebsite repository first, through an IaC request via cl-8.factory. cl-8.decisions recommends (b) (Dinis's earlier word that AgentiCCells is legacy; I have not read that at source). Asked Dinis here. Workers wait.
 - 2026-12-04 04:15: cl-8.maestro is now gen 2, session_015gaHddPegBXAZddY4eDGfx (checked: titled "(gen 2)", parent the old maestro session); gen 1 retiring. Rule from Dinis (~04:07 UTC, relayed; in CLAUDE.md): only the parent starts a session; I start, check and archive my own agents' successors, with "(gen N)" in titles. I am gen 1; at 250k context I set ♻️, hand over (restart.md) and tell cl-8.maestro, which starts my successor. The Video-Recorder push attach is routed through cl-8.decisions first (sent), for Dinis's digest.
 - 2026-12-04 03:48: cl-8.factory (in handover, answering only) queued the cell repository as F-CL8-6 in Site__Agent__Factory site/factory/dinis-cruz/cl-8/requests.json for its successor, whose start is with Dinis. It warns that merging requests into IaC dev was refused by its session check ("[Destructive or Unwanted Actions]"), so that step may need cl-8.decisions or Dinis.
 - 2026-12-04 03:45: record 2026-12-04__tools-cell-final (Site__Agent__Decisions b07155c) replaces tools-cell-start. Checked under CLAUDE.md, and it passes:
@@ -42,7 +43,7 @@ Newest first, UTC.
 - the-cyber-boardroom/SGraph-AI__Tools is not in my list; cl-8.maestro got 403 on it.
 
 ## My open question to Dinis
-- 2026-12-04 03:45: may I attach AgentiCCells/AgentiCCells__Site__Video-Recorder with push (dev only, no .github, settings or main)? Record tools-cell-final leaves repositories outside SovereignWebsite and PrompTugal to him.
+- 2026-12-04 04:20 (asked again, after cl-8.decisions could not decide): (a) attach AgentiCCells__Site__Video-Recorder with push, dev only; or (b) copy it into a SovereignWebsite repository first via IaC (cl-8.decisions recommends b).
 
 ## Dinis's questions to me (asked, answered, seen)
 - None yet.
