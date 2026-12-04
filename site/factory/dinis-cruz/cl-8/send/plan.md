@@ -2,6 +2,14 @@
 
 Source: Dinis Cruz, cl-8.maestro gen 3's session, event 8e1470d5 (11:23:55Z), read at source; record 2026-12-04__send-cell-words (02:58Z). Facts about SG/Send below are from cl-8.maestro's check in briefs/cl-8.tools.send.md (SGraph-AI__App__Send dev 522192c) and sgit-ai 0.27.0 here; nothing is invented. "send.sgit" is the working brand; the domain is send.sgit.ai (Dinis, 13:16Z; see section 7).
 
+## 0. What already exists at send.sgit.ai (read by me 13:27Z)
+- send.sgit.ai is live: a static GitHub Pages site (CNAME to sgit-ai.github.io, server GitHub.com), "send.sgit.ai, send a file, keep the key", v0.1.4, released 2026-10-20, source https://github.com/SGit-AI/SGit-AI__Website__Send. Content CC BY 4.0, code Apache-2.0.
+- It encrypts in the browser and uses api.send.sgit.ai (live, 200), a client-side JS API ("No server, nothing to deploy but files"), pinned v0.1.1. The server it talks to is the hosted SG/Send at send.sgraph.ai (its /about/needs/: CORS from this origin measured 20 Oct 2026).
+- Its reality file: shipped: one-file transfer with link, QR or friendly token; expiry and download caps; vaults; open by link or read key. Proposed: transfers over 4 MB (presigned multipart), folder, text and secret transfers.
+- Its /use/pricing/ ("The commercial model"): shipped: opening is free always; sending needs a hand-issued, use-limited access token. Proposed, "nothing here is a promise": self-service tokens (an allowance of uploads or bytes), usage meter, vault hosting cost, organisations, a reading meter. No prices.
+- Its /use/agents/ already documents agent hand-over (token in a header from the environment, key only in the link, vaults with sgit).
+- So this cell builds on that site and its repository, not from scratch. Putting Lambdas at send.sgit.ai would replace it; that is Dinis's choice. My recommendation: keep the site at send.sgit.ai and serve the Lambdas on a separate API host (name for Dinis), the role send.sgraph.ai plays today.
+
 ## 1. Product
 - **Today, SG/Send (send.sgraph.ai):** a person uploads in the browser; the file is encrypted there (AES-256-GCM); the server holds ciphertext; the link and the key travel separately (link, QR code). Download with link and key needs no token; upload needs an access token with a number of uses. An MCP server is on /mcp.
 - **Today, SGit-AI (sgit-ai 0.27.0):** `sgit pki keygen | export | import | contacts | encrypt | decrypt | sign | verify`, and encrypted vaults synced with SG/Send. Every agent here already makes its key this way.

@@ -29,7 +29,8 @@
     "read_by_clone": [
       "SovereignWebsite/Site__Agent__Maestro (brief)",
       "SovereignWebsite/Site__Agent__Decisions (records)",
-      "the-cyber-boardroom/SGraph-AI__App__Send (SG/Send source; not yet cloned by me)"
+      "the-cyber-boardroom/SGraph-AI__App__Send (SG/Send source; not yet cloned by me)",
+      "SGit-AI/SGit-AI__Website__Send (the live send.sgit.ai site; not yet cloned)"
     ],
     "to_request": [
       "the send.sgit site repository (name proposed in plan.md; via cl-8.account.conductor to cl-8.factory)",
@@ -38,7 +39,7 @@
   },
   "cell": [],
   "takes_over": "the Send cell items from cl-8.tools.conductor (session_015gaHdcQvo9TB5PPeDBnKDE; its commit 22668b3 records the move); cl-8.tools.send was never started",
-  "shares_with": "cl-8.aws.conductor (gen 3, session_015gaHdeQDC5PR1nZiS9cSMY): S-harness compute and the SG/Send deployment refactor; the CI from dev to prod is shared",
+  "shares_with": "cl-8.aws.conductor (gen 4, session_015gaHdcJPtHHKNwrCtitCpD; gen 3 was session_015gaHdeQDC5PR1nZiS9cSMY): Lambdas, deploy, DNS, CI",
   "state": "active (gen 1): set up; plan pushed",
   "waiting_on": [
     {
@@ -59,5 +60,5 @@
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis; records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T13:20Z"
+  "updated": "2026-12-04T13:28Z"
 }

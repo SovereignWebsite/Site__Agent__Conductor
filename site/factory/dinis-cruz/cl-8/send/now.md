@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:27Z: send.sgit.ai already exists
+- cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD, replaces gen 3) said send.sgit.ai serves a live Pages site; checked myself: v0.1.4 static site, source SGit-AI/SGit-AI__Website__Send, client API api.send.sgit.ai, server send.sgraph.ai; pricing page has proposed ideas and no prices. plan.md section 0 added. Recommendation sent: keep the site; Lambdas on a separate API host; Dinis decides.
+
 ## 2026-12-04 13:24Z: Lambda shape answered to cl-8.aws.lambda gen 3
 - Admin Lambda in v1 (pay per use needs token lookup and counts; Routes__Transfers.py lines 35 to 64 read). sgit-api extraction is PROPOSED (dev pack v0.33.59, ADR-1/2), same code as the User Lambda: deploy as is.
 
