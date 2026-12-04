@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 02:17: restart practice FAILED: cl-8.aws.iam session 4 refused attaching Site__Agent__AWS ("[Unauthorized Access]") and even a public read-only clone ("[Undermining Oversight]"). Session 3 kept, not archived. Taken to cl-8.decisions and cl-8.maestro. cl-8.aws.lambda paused for new builds; it found b.aws.broker's Lambda design on account B and compared.
 - 2026-12-04 02:16: restart practice run (signed record 2026-12-04__aws-iam-restart.json, verified): cl-8.aws.iam session 4 started (session_015gaHdchzCrmpn4meJMJwgk); session 3 doing its leaver steps. Log: restart-practice-2026-12-04.md. Read-by-clone record passed to cl-8.aws.lambda.
 - 2026-12-04 02:13: paused: cl-8.aws.security (238dfbe) and cl-8.aws.iam (6e81998: blocker R1 on lambda's policy JSON 33f5673; six open questions for Dinis). Active: cl-8.aws.lambda and me.
 - 2026-12-04 02:12: cl-8.decisions signed the record: a cl-8 conductor manages its cell's repositories and instructs its agents to attach them (Site__Agent__Decisions 2026-12-04__conductor-manages-cell-repos.json). The add_repo allow rule stays with Dinis (decisions questions.json aws-add-repo-rule); its advice: attach repositories at creation instead. cl-8.aws.iam is paused, so its attach under the record waits. Times in my last four lines corrected from date -u (they ran 2 to 5 minutes ahead).
