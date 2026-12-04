@@ -32,6 +32,7 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
   - one source, many readers; cl-8.security reviews the workflow file before its first run, and the first run is checked by hand.
 
 ## Output
+- Track the estate's dead newsroom links as a measure (record 2026-12-04__newsroom-links-fix-at-source): baseline 18,197 unique URLs in 140 repositories (sweep/README.md in your conductor's area); report it each daily external-link run so the fall shows once the source fix lands.
 - You are on the estate dashboard (Dinis, 02:16:40 UTC 4 Dec, in cl-8.conductor.observability's session: "and also add the GitHub agent to the estate dashboard"). Keep agent.json and now.md current so estate.b's dashboard shows you, and write each sweep's status.json where it reads it (see outbox/2026-12-04__to-estate-cell__github-agent-on-dashboard.md in your conductor's area).
 - One status.json per sweep, in the estate cell's reporter format, under `cells/` (or your area until that repository exists).
 - Each red item raised to the repository's keeper in its own area, not to Dinis's inbox. Fixes in other accounts' areas go to cl-8.decisions.
