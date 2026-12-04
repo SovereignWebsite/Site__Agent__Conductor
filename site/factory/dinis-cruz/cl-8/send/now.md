@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:44Z: Dinis said yes to Site__Agent__Send
+- Read at source: cl-8.factory gen 3's session (session_015gaHdbfLw6EnR8ZdHSyTsY), event 64820d4e-5d4f-4319-ac12-5c73b71bd724, 13:41:54Z, web: "yes, go with Site__Agent__Send   and I will make all repos that are private public (that have been created recently)". Relayed by cl-8.maestro gen 6 from cl-8.account.conductor gen 5.
+- Factory filed it: IaC branch work/cl-8.factory-send 93f4de3 (label send, group agents, agent cl-8.send.conductor@dinis, public); Factory 502e490 (F-CL8-7). Waits on factory's IaC key entry (item 11) and Dinis's merge.
+- Sent the event id to cl-8.decisions gen 6 for a send-home record. send-site-push still needs Dinis in the site agent's own session.
+
 ## 2026-12-04 13:30Z: decisions cannot decide; both with Dinis via maestro
 - cl-8.decisions gen 6: send-home and send-site-push filed in questions.json (Site__Agent__Decisions f2434f7) and passed to cl-8.maestro gen 6 for Dinis, alongside send-dns and send-lambdas. It signs records once given his event ids. send-site-push must be typed by Dinis in the site agent's own session, so that agent must exist first.
 
