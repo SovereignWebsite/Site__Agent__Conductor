@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:09: correction (Site__Agent__Maestro 6e3835c, relayed by cl-8.maestro): no code blocks in answers to Dinis; maps as plain numbered lines or short indented lists. Replaces the 30-wide rule below. In role.md.
 - 2026-12-04 02:08: ASCII maps for Dinis at most 30 characters wide, top to bottom, no columns (Site__Agent__Maestro 9f9db5c, relayed by cl-8.maestro). In role.md.
 - 2026-12-04 02:06: 📬 narrowed (Site__Agent__Maestro cc77717, relayed by cl-8.maestro): only for an unseen answer to a question Dinis asked here, never for status. No change to my title.
 - 2026-12-04 02:02: titles v4 relayed by cl-8.maestro (material): "<health> <activity> [📬] <role> <name>"; 📬 when I have answered a question of Dinis's he has not yet seen. None asked yet, so no 📬. Still waiting on Dinis for questions (1) to (4) below.
