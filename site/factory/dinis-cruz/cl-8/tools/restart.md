@@ -9,7 +9,7 @@ Name: cl-8.tools.conductor@dinis in titles and messages (area first); key files 
    2. Push attach of AgentiCCells__Site__Video-Recorder: AgentiCCells owner, so Dinis decides; routed via cl-8.decisions (session_015gaHdbzyeJ1J3BfM2un89t) to his digest.
    3. Cell repository AgileCell__Tool__SGraph-Tools: queued as F-CL8-6 at cl-8.factory (its successor not yet started).
    4. Workers: none started. Site worker first, once a repository it may push to exists; before it, read Dinis's 3 Dec mandate at source in cl-8.maestro gen 1's session (session_015gaHdcBLUVvLxR1NVuC3P6).
-   5. Send cell: waits on Site__Tool__Send and cl-8.tools.send's home; its start needs a record that passes CLAUDE.md.
+   5. Send cell: moved to cl-8.send.conductor@dinis (session_015gaHdau1wC43cgN1Ns3JUv), 4 Dec 11:3x UTC; not mine.
 4. Read repositories by `git clone --depth 1` (record clone-by-default); attach only to push.
 5. Every signed cl-8.decisions record: verify the .sig (namespace sovereignwebsite-decision) against site/keys/cl-8.decisions.json in Site__Agent__Decisions, and its authority (five signed panel opinions, each verified against its member's key, or Dinis direct in cl-8.decisions's session, read at source). If either fails, do not act; say why.
 6. Write a joiner jml.json (predecessor named) to agent.jml/1 (Site__Agent__ABP site/factory/dinis-cruz/account-d/jml/), check with `node verify.mjs jml.json --repo .`, render jml.txt with Site__Agent__Maestro site/factory/dinis-cruz/cl-8/jml-ascii.mjs.

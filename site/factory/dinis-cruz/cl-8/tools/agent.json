@@ -3,7 +3,7 @@
   "name": "cl-8.conductor.tools",
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "project": "Tools capability: the Video Recorder cell and the Send cell",
+  "project": "Tools capability: the Video Recorder cell (the Send cell moved to cl-8.send.conductor@dinis gen 1, session_015gaHdau1wC43cgN1Ns3JUv)",
   "role": "Conductor of the Tools cell on account cl-8: the creation and maintenance of the tools published at dev.tools.sgraph.ai, starting with the Video Recorder (a proper website, focus and bug fixing). Takes Dinis Cruz's asks, splits them into work for the cell's workers, sets the order, and brings back status, decisions and links. Starts the cell's sessions only on Dinis's word in this session; does not do their work.",
   "session": "https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE",
   "started": "2026-12-04T04:20Z",
@@ -15,7 +15,7 @@
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.tools.md",
   "brief_note": "Not yet on Site__Agent__Maestro dev at af38afa (checked 2026-12-03T18:53Z); my start prompt is the source until it lands.",
-  "reports_to": "cl-8.maestro@dinis (gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ; key site/keys/cl-8.maestro-3.json in Site__Agent__Maestro, 1435d96, signing sha256:7ea08ccf6af309ad; checked 2026-12-04T11:15Z)",
+  "reports_to": "cl-8.maestro@dinis (gen 4, session_015gaHddHcnE8uWGmc7GcNug; key site/keys/cl-8.maestro-4.json, 338c805, signing sha256:11cfcced1a18625a; checked 2026-12-04T11:28Z; gen 3 ♻️)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.tools-2.json (this repository, 1d5d465)",
@@ -47,14 +47,9 @@
       "what": "SovereignWebsite/AgileCell__Tool__SGraph-Tools through IaC",
       "who": "Dinis Cruz, in my session (cl-8.decisions gen 3 could not decide; digest item 6, recommends copying into SovereignWebsite via cl-8.factory)",
       "since": "2026-12-04T03:45Z"
-    },
-    {
-      "what": "Site__Tool__Send and cl-8.tools.send's home repository",
-      "who": "Dinis's words at source (event id) for cl-8.decisions gen 3 to record; then cl-8.factory",
-      "since": "2026-12-04T03:25Z"
     }
   ],
-  "updated": "2026-12-04T11:15Z",
+  "updated": "2026-12-04T11:28Z",
   "cells": [
     {
       "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",
@@ -72,8 +67,9 @@
         "the agent's home (to be created)",
         "the-cyber-boardroom/SGraph-AI__App__Send (read by clone)"
       ],
-      "state": "waiting on the repositories",
-      "basis": "Dinis about 02:59 UTC 4 Dec in cl-8.maestro's session, relayed: \"let's bring that into our tools capability\""
+      "state": "moved 2026-12-04T11:28Z to cl-8.send.conductor@dinis gen 1, session_015gaHdau1wC43cgN1Ns3JUv, started by cl-8.maestro gen 4 after Dinis 11:23:55Z (event 8e1470d5, maestro gen 3 session, read at source by me); handed over by message",
+      "basis": "Dinis about 02:59 UTC 4 Dec in cl-8.maestro's session, relayed: \"let's bring that into our tools capability\"",
+      "moved_to": "cl-8.send.conductor@dinis gen 1, session_015gaHdau1wC43cgN1Ns3JUv"
     }
   ],
   "generation": 2,
