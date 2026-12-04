@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:25Z: F-0011 ready for Dinis
+- Critic: READY FOR DINIS (Site__Factory a6ca925, addendum f1f57e9). Research fixed the review points and withheld a client name in Dinis's words (a0714da, 5807ac1, eaf178b); my grep of the tree at eaf178b finds it nowhere. Name stays in git history: same history question as F-0004.
+- Next for F-0011: infographics (with cl-8.services.infographic) and deck. For Dinis: sign-off; the standing ChatGPT research partner proposal (notes.md).
+
 ## 2026-12-04 20:20Z
 - Critic on F-0011 (Site__Factory 114608d): READY WITH SMALL FIXES; all 92 quotes re-fetched and found; no saving, no prices, no private names; agrees with research's four calls. Fixes sent to research, plus: Agile film is approved and published (6d2ec5ee), and withhold "the Fit guys" in request.json as a client name.
 
