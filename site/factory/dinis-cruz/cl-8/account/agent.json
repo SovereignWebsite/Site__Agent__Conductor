@@ -72,7 +72,7 @@
   "setup": "setup.json",
   "state": "running: gen 4 set up; no recycle in flight",
   "waiting_on": [],
-  "updated": "2026-12-04T11:49Z",
+  "updated": "2026-12-04T12:03Z",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 4)",
   "generation": 4,
   "generations": [
@@ -253,6 +253,28 @@
         "basis": "signed record 2026-12-04__parent-starts",
         "checks": "passed 11:30: swap 310692a by gen 3's key; gen 4's 37c92a1 verifies against the new key (session matches)",
         "old_archived": "2026-12-04T11:29Z, by me"
+      },
+      {
+        "agent": "cl-8.decisions@dinis",
+        "gen": 6,
+        "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+        "started": "2026-12-04T12:00Z",
+        "repo": "SovereignWebsite/Site__Agent__Decisions dev",
+        "replaces": "gen 5, https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF (~252k at ♻️, handover d07c44b, aeef8a3)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "checks": "passed 12:04: swap e5bb9b7 by gen 5's key; gen 6's 5a0c77e verifies against the new key (session matches)",
+        "old_archived": "2026-12-04T12:04Z, by me"
+      },
+      {
+        "agent": "cl-8.factory@dinis",
+        "gen": 3,
+        "session": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
+        "started": "2026-12-04T12:03Z",
+        "repo": "SovereignWebsite/Site__Agent__Factory dev",
+        "replaces": "gen 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (~240k at ♻️, handover 77cca6d)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "checks": "pending",
+        "old_archived": "pending"
       }
     ]
   },
