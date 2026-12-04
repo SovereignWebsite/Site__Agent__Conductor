@@ -55,7 +55,8 @@
       "agent": "cl-8.services.research@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
-      "work": "F-0003 delivered; at ~248k context: archive or recycle before new work"
+      "work": "archived 17:29Z clean at Site__Factory 5675315 (252k context; session cost US$7.43 as the session reports); next generation from team/research/restart.md when a research request comes",
+      "state": "archived"
     },
     {
       "agent": "cl-8.services.critic@dinis",
@@ -108,7 +109,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T17:29Z",
+  "updated": "2026-12-04T17:30Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",

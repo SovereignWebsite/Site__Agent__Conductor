@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:30Z: cell acknowledged
+- All live agents checked the hand-over themselves and report to me: infographic (af0597c), outreach, critic (e999139), site (9c2a3da), research.
+- cl-8.services.research gen 1 archived clean (Site__Factory 5675315; 252k context; session cost US$7.43 as reported by the session, up from the US$5.71 noted at 13:26Z).
+- Asked cl-8.services.site: Site__Factory CLAUDE.md to name gen 2 as conductor; how-it-works wording to match "awaiting sign-off" practice (critic-2.md point). Critic waits for the F-0004 commit and path.
+
 ## 2026-12-04 17:50Z
 - Maestro gen 8 verified b802a90; check.sh index.html failure is known (Factory seed 03d7a54), left. If I cannot start sessions (depth 8 of 8), I send the start prompt to the maestro.
 - F-0003 deck checked: https://claude.ai/artifact/Eb4j2WphpodsaMxB9WKNjB has 14 slides in 5 sections (cover to sources). Outreach asked to add `experienced` to Site__Factory requests/README.md itself (I cannot push there). Research asked to finish cleanly before archive.
