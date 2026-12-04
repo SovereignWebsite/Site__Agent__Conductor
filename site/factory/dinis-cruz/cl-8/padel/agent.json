@@ -21,7 +21,7 @@
     "fingerprint": "sha256:bbc42edd87f92b73",
     "signing_fingerprint": "sha256:d9d925a9fed68735",
     "note": "A session key; numbered name as earlier keys are published.",
-    "vouched_by_gen4": "asked 11:45Z; pending"
+    "vouched_by_gen4": "2026-12-04T11:46Z, commit ee6d8ca (verified against gen 4 key alone, from gen 4's session)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T11:45Z",
+  "updated": "2026-12-04T11:46Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
