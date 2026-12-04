@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "",
+  "change": "successor: gen 2 takes over from gen 1 (session_015gaHdaMqSy6JLNaA8gS4iW)",
   "agent": "cl-8.padel.conductor@dinis",
   "account": "cl-8",
   "cell": "Padel",
-  "session": "https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
-  "at": "2026-12-04T04:40Z",
+  "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+  "at": "2026-12-04T05:20Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "171834e",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 171834e",
-        "out": "cl-8.padel.conductor@dinis"
+        "commit": "c6f7816",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' c6f7816",
+        "out": "cl-8.padel.conductor-2@dinis"
       },
-      "note": "Session title: 🟣 ▶️ 🧭 cl-8.padel.conductor@dinis."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 2). Key and Agent trailer use the numbered name cl-8.padel.conductor-2 because gen 1's key is live."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
+        "url": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
         "path": "site/factory/dinis-cruz/cl-8/padel/agent.json"
       },
-      "note": "First session (gen 1); no predecessor."
+      "note": "Gen 2; predecessor gen 1 https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW (handover restart.md c32f379, addendum 2e93f3f)."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.padel.conductor.json",
-        "commit": "171834e",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor.json"
+        "path": "site/keys/cl-8.padel.conductor-2.json",
+        "commit": "c6f7816",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor-2.json"
       },
-      "note": "fingerprint sha256:bbd5f41e66182385, signing sha256:469a1588a32cf71c. A session key."
+      "note": "signing sha256:26b9b30cec3d7382. A session key."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "171834e",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 171834e",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:3MHyXMQ0/2V732oEW1x3YFZRIsJhNoFTR5UExMMGa4Q"
+        "commit": "c6f7816",
+        "cmd": "git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit c6f7816",
+        "out": "Good \"git\" signature for git with ECDSA key SHA256:ljZOOuIuosB8AXIkPl3MqH6KlHbjSY0n0eEXoe/EbZo"
       },
       "note": ""
     },
@@ -91,7 +91,7 @@
       "proof": "session",
       "evidence": {
         "quote": "can you start a paddle cell here and also a movie cell for the paddle?",
-        "source": "Dinis Cruz, ~04:34 UTC 4 Dec 2026, in cl-8.maestro's session (session_015gaHddPegBXAZddY4eDGfx); relayed in my start prompt; record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa)",
+        "source": "Dinis Cruz, ~04:34 UTC 4 Dec 2026, in cl-8.maestro's session; record parent-starts (b18d8aa). Gen 2 started by cl-8.maestro gen 2 at 05:11Z for the move of account B's padel cell (relayed: 'the account for the paddle is CL8', b.maestro's session ~04:35; asked cl-8.decisions to confirm, request 9fc70f5).",
         "tool": "start prompt"
       },
       "note": "A relay: I did not see it at source."
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@171834e",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@9fc70f5",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@171834e"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@9fc70f5"
           }
         ]
       },
@@ -210,7 +210,7 @@
       "evidence": {
         "path": "tools/setup-signing.sh"
       },
-      "note": "My session signing key and its sgit passphrase in ~/.sw-secret and ~/.sg-send, mode 600; never printed or committed. No Google tokens."
+      "note": "My session signing key and its sgit passphrase in ~/.sw-secret and ~/.sg-send, mode 600; never printed or committed."
     },
     {
       "group": "access",
@@ -245,7 +245,7 @@
         "source": "my start prompt from cl-8.maestro",
         "tool": "create_session (not used)"
       },
-      "note": "No session started."
+      "note": "Gen 2 will start the cl-8 successors of account B's five padel agents, one at a time, once cl-8.decisions confirms the relayed words."
     }
   ]
 }
