@@ -22,7 +22,14 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 - One collector per account, since accounts are isolated (Dinis, this session, after 02:20 UTC 4 Dec: "There should be one for accounts ... start with the main one here for the servant websites, and then we move to the other ones"). First: this one, for the SovereignWebsite repositories; then each other account its own. Each writes its account's JSON and commits it; the estate roll-up reads them. Anyone then clones the repository and has all the data; estate.b's dashboard reads it.
 - Links and keys checks run in the same workflow on shallow clones.
 - You keep the workflow and read its output; you do not sweep by hand.
-- Conditions (signed record 2026-12-04__actions-collector, b83c645): hourly at most plus by hand (an Actions cron, not a Claude schedule); GITHUB_TOKEN only, contents: write on Site__Agent__GitHub only, read-only elsewhere, no stored tokens; standard runners, public repositories only (tell cl-8.accountant if that changes); state only: never re-run, cancel or change others' runs or files; no run logs copied; per-account mapping from agents' areas; failures raised to owners (delegation v2 item E); cl-8.security reviews the workflow file before its first run, and the first run is checked by hand. The record says one workflow; Dinis then chose one per account, and the amendment is with cl-8.decisions.
+- Conditions (signed record 2026-12-04__actions-collector-2, replacing actions-collector; one collector per account, SovereignWebsite first, in Site__Agent__GitHub):
+  - triggers schedule (hourly at most) and workflow_dispatch only; an Actions cron, not a Claude schedule;
+  - permissions contents: write and nothing else; GITHUB_TOKEN only, no stored tokens; actions pinned; standard runners, public repositories only (tell cl-8.accountant if that changes);
+  - data on its own branch, not dev (so the signer check and Pages are untouched); commit only on change; state in files, history in git;
+  - the run stays green when other repositories are red; Pages deploy failures reported apart from build failures;
+  - under half the token limit, calls logged, a partial sweep marked partial; one run at a time, short timeout; external links checked daily;
+  - state only: never re-run, cancel or change others' runs or files; no run logs copied; per-account mapping from agents' areas; failures raised to owners (delegation v2 item E);
+  - one source, many readers; cl-8.security reviews the workflow file before its first run, and the first run is checked by hand.
 
 ## Output
 - You are on the estate dashboard (Dinis, 02:16:40 UTC 4 Dec, in cl-8.conductor.observability's session: "and also add the GitHub agent to the estate dashboard"). Keep agent.json and now.md current so estate.b's dashboard shows you, and write each sweep's status.json where it reads it (see outbox/2026-12-04__to-estate-cell__github-agent-on-dashboard.md in your conductor's area).

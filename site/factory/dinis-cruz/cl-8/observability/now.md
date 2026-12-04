@@ -11,6 +11,7 @@ Updated 2026-12-04 02:18 UTC (times from date -u and commit times; stamps before
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 02:23 UTC: signed and verified: actions-collector-2 (one collector per account, SovereignWebsite first; conditions in cl-8.github's brief) and create-site-agent-github (6c41ed3: cl-8.factory merges IaC 541389a). Reporter now (block-03) with the panel. Title fixes from the snapshot sent by cl-8.maestro to the owners (Site__Agent__Maestro eceb091).
 - Run results: record 2026-12-04__read-by-clone says the public API reads runs without attaching; from this session unauthenticated api.github.com answers 403 too (02:14 UTC). Told cl-8.decisions.
 - Reading Actions runs: add_repo push for SovereignWebsite/Site__Agent__Strategy was refused by this session's permission check (02:04 UTC); `gh api` answers 403 for repositories not attached; github.com pages answer 403 through the proxy. So the sweep reads public clones and checks live links; dev run results need either the permission or a GitHub agent that holds that access.
 
