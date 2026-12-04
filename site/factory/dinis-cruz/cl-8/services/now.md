@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 21:15Z
+- Pages guard live (Site__Factory 443993d, 8a68ed0): check every push; deploy only when GET /pages answers 200; run on 8a68ed0 succeeded with deploy skipped. cl-8.factory told. Examples batches pushes (one per harvest run).
+
 ## 2026-12-04 21:12Z: Pages failure emails
 - cl-8.factory gen 5 (Dinis showed it the emails): with Pages off on Site__Factory, every push to dev fails pages.yml at configure-pages; F-0011's ~12 pushes 19:45 to 19:47Z sent ~12 emails. Asked site to guard the deploy (check GET /pages first, skip when off, starts by itself once on); research and examples to batch pushes.
 - F-0011 final critic check READY FOR DINIS (Site__Factory 9e64e2e on 8eef6e8).
