@@ -40,9 +40,9 @@
   "state": "onboarding",
   "waiting_on": [
     {
-      "what": "SovereignWebsite/Site__Agent__GitHub requested from IaC",
-      "who": "cl-8.factory@dinis (session_015gaHddopy7Uj8n2ps4xuff)",
-      "since": "2026-12-04T02:22Z"
+      "what": "SovereignWebsite/Site__Agent__GitHub: IaC request filed on SovereignWebsite__IaC branch work/cl-8.factory-github-agent, 541389a (all IaC checks pass); its push to dev was refused by cl-8.factory's session check",
+      "who": "Dinis, a yes in cl-8.factory's session (session_015gaHddopy7Uj8n2ps4xuff)",
+      "since": "2026-12-04T02:16Z"
     },
     {
       "what": "a way to read Actions run results: unauthenticated api.github.com answers 403 through this proxy too (02:20 UTC), contrary to record 2026-12-04__read-by-clone's note",
@@ -50,7 +50,7 @@
       "since": "2026-12-04T02:20Z"
     }
   ],
-  "updated": "2026-12-04T02:22Z",
+  "updated": "2026-12-04T02:26Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
