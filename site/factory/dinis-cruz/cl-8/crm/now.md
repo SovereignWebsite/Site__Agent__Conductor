@@ -7,41 +7,15 @@
 | 4 Dec ~01:46 | Can you see the observability work, and join from here? | 01:47: b.maestro's note e9308a5; a cl-8 liaison is cl-8.maestro's to start on his word | not yet |
 
 ## Where the cell waits (02:08 UTC 4 Dec)
-```
-Waiting on Dinis
-|
-+- keeper
-|  close PR #1, #2
-|  merge g.maestro key
-|  CI line for share test
-|
-+- vault-share
-|  CI yes or no
-|  a person makes the
-|  WebSummit vault
-|
-+- conductor.gmail
-|  Gmail hand-off API
-|  (then email sends)
-|
-+- richard.padel
-|  name it in the ABP
-|
-+- cl-8.maestro
-|  observability liaison
-|
-+- here
-   take more of cl-4's
-   CRM queue?
+Waiting on Dinis:
+1. keeper: close PRs #1 and #2, merge the g.maestro key, the CI line for the share test
+2. vault-share: CI yes or no; a person makes the WebSummit vault
+3. conductor.gmail: the Gmail hand-off API (then email sends)
+4. richard.padel: name it in the site's ABP
+5. cl-8.maestro: an observability liaison
+6. here: take more of cl-4's CRM queue?
 
-Landed, all green
-|
-+- PR #2 Open button
-+- Gmail send rules
-+- share e2e test
-+- read-only line
-+- leak-scan fix
-```
+Landed, all green: PR #2 Open button; Gmail send rules; share end-to-end test; read-only line; leak-scan fix.
 
 ## 01:58 UTC 4 Dec 2026: read-only line landed; leak-scan gap to vault-share
 - Keeper landed vault-share's read-only line 6e82850 (site/app 84a3d68), all green.
