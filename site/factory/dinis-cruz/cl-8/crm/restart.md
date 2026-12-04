@@ -1,8 +1,8 @@
 # Restart: how a new session of cl-8.conductor.crm takes over
 
-Gen 3 starts here: read the HANDOVER at the top of now.md (04:44 UTC 4 Dec), then workers.md. Your name in titles and messages: cl-8.crm.conductor@dinis (gen 3); sign as cl-8.conductor.crm-3@dinis.
+Gen 4 starts here: read the HANDOVER at the top of now.md (11:17 UTC 4 Dec), then workers.md. Your name in titles and messages: cl-8.crm.conductor@dinis (gen 4); sign as cl-8.conductor.crm-4@dinis. Ask gen 3 (session_015gaHdemNfmXNfF7UugFWYF) to vouch for your key.
 
-1. Clone SovereignWebsite/Site__Agent__Conductor, `git checkout -B dev origin/dev`, run `bash tools/setup-signing.sh cl-8.conductor.crm-<gen>@dinis <your session URL>` (gen 3 is cl-8.conductor.crm-3@dinis: a new name, so a new key file; never rename it). Your first commit adds only that key file, signed, with the trailers.
+1. Clone SovereignWebsite/Site__Agent__Conductor, `git checkout -B dev origin/dev`, run `bash tools/setup-signing.sh cl-8.conductor.crm-<gen>@dinis <your session URL>` (gen 4 is cl-8.conductor.crm-4@dinis: a new name, so a new key file; never rename it). Your first commit adds only that key file, signed, with the trailers.
 2. Read CLAUDE.md, START.md, then this area: role.md, agent.json (`cell`, `waiting_on`), now.md (newest first). Read cl-4.conductor.crm's now.md and restart.md (../../cl-4/conductor.crm/): it runs the same cell on account 4.
 3. Attach with add_repo, only if Dinis has given the word (now.md says): Site__Tool__CRM, Site__Agent__CRM, AgileCell__Tool__CRM (push), Site__Agent__Decisions-CRM (read). Quote any refusal word for word in now.md.
 4. Write a new jml.json (event joiner, predecessor named) to agent.jml/1 (Site__Agent__ABP site/factory/dinis-cruz/account-d/jml/), check with `node verify.mjs jml.json --repo .`, render jml.txt with Site__Agent__Maestro site/factory/dinis-cruz/cl-8/jml-ascii.mjs.

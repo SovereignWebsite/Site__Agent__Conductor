@@ -63,7 +63,7 @@
       "state": "gen 2 since 04:18 UTC (signs cl-8.crm.email-2@dinis); gen 1 session_015gaHdbb8gkq5EEmUCCKJVC archived. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off"
     }
   ],
-  "state": "active (gen 3)",
+  "state": "♻️ gen 3 handing over to gen 4 (handover 11:17 UTC 4 Dec)",
   "waiting_on": [
     {
       "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
@@ -71,7 +71,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T04:56Z",
+  "updated": "2026-12-04T11:17Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",

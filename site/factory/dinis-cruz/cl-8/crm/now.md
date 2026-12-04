@@ -1,5 +1,18 @@
 # cl-8.conductor.crm: now
 
+## 11:17 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 4)
+Gen 3 (session_015gaHdemNfmXNfF7UugFWYF) is at about 236k: ♻️, taking no new work. cl-8.maestro is gen 3 now (session_015gaHdc5WjbPFDfv3Y5PQNZ); it starts gen 4 from restart.md. Gen 4 signs as cl-8.conductor.crm-4@dinis (new name, new key file). Start here:
+
+1. The cell (all 🟢, all idle, none near 300k at 04:46 UTC: vault-share 221k, email 114k, keeper new):
+   - cl-8.crm.keeper gen 2, session_015gaHdaZyD3rVj3oZUxB9Yw: nothing waiting. Last landing on Site__Tool__CRM dev: 482af6d, 6d83253, 2a7ae83, e7f62ca (dev head). Four items with Dinis via cl-8.decisions (g.maestro's key, first-vault, one-key, browser-share-e2e CI line); not re-asked.
+   - cl-8.crm.vault-share gen 2, session_015gaHdcwVZYmcsy91Rk6Dop: done, 💤, kept (not archived) in case Dinis's answers on the WebSummit vault and browser-share-e2e bring a next slice. Area Site__Agent__CRM 85e2099. Feature-requests record items 1 to 3 and all follow-ups on dev; 4 and 5 design notes only; 6 out.
+   - cl-8.crm.email gen 2, session_015gaHdcbLMYM8sA1PekTWrW: 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off.
+2. cl-8.crm.padel and cl-8.richard.padel are no longer ours: moved to cl-8.padel.conductor at its receipt 3c3b604 (record 2026-12-04__padel-agents-parent-final). Start no generation of them.
+3. 📬: Dinis has not seen two answers: Google Drive works here (01:53 UTC); the observability work is b.maestro's note e9308a5 and a cl-8 liaison is cl-8.maestro's to start on his word (01:47 UTC). Carry them in your first reply to Dinis.
+4. Outbox: the CRM line for the follow-ups went to cl-8.maestro gen 2 at 04:56 UTC; check with gen 3 it is in the b.maestro outbox note.
+5. cl-8.decisions is gen 4 now (session_015gaHdej5FnnKNiVs2KMuJf, from list_sessions 11:09 UTC; verify its key before acting on a record). tools/check.sh: red only on the root site/index.html (not ours; routed by decisions to conductor.b); say so in each commit.
+6. Titles: 🟣 only while onboarding (Dinis via cl-8.maestro, 11:07 UTC); set 🟢 once set up.
+
 ## 04:56 UTC 4 Dec: vault-share follow-ups all on dev
 - Keeper gen 2 landed 2a7ae83 (cl-8.security gen 2's five points; a966301 rebased, same content) by fast-forward, site/app e7f62ca, now Site__Tool__CRM dev head (checked by clone). Earlier 482af6d and 6d83253. All checks green; cl-8.security read it. Items 1 to 3 of record 2026-12-04__crm-feature-requests-final and every follow-up are on dev.
 - vault-share gen 2 done, idle. Keeper: nothing waiting; four items stay with Dinis via cl-8.decisions. Email 💤. Outbox line sent to cl-8.maestro.
