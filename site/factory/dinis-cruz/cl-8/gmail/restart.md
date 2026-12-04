@@ -7,6 +7,6 @@
 5. Message every live session in agent.json `cell` and cl-8.maestro@dinis with your session link. Rename the old session as role.md says.
 6. Run `bash tools/check.sh` before each push; push to dev only.
 
-7. State at handover (gen 1, 4 Dec ~11:16 UTC): cell idle, no workers live (cl-8.mail.gmail archived after its answers, Site__Agent__Mail b7a2da1). AgileCell__Tool__Gmail and Site__Tool__Google__Gmail attached with push under Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2 conditions: re-attach them. Maestro: gen 6, session_015gaHdd9iXPgri233uMHsqM. Decisions: now gen 4, session_015gaHdej5FnnKNiVs2KMuJf. Nothing waits on Dinis.
+7. State at handover (gen 1, 4 Dec ~11:16 UTC): cell idle, no workers live (cl-8.mail.gmail archived after its answers, Site__Agent__Mail b7a2da1). AgileCell__Tool__Gmail and Site__Tool__Google__Gmail attached with push under Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2 conditions: re-attach them. Maestro: gen 7, session_015gaHdd8cYVGbL6zq3HK43A. Decisions: now gen 4, session_015gaHdej5FnnKNiVs2KMuJf. Nothing waits on Dinis.
 
 8. Gen 2 note (4 Dec ~11:20 UTC): the signer check needs the Agent: trailer to equal the key's agent name, so gen N signs with `Agent: cl-8.conductor.gmail-N@dinis` and adds `signs_as` to the index entry (verify.mjs area check). Gen 3 key would be cl-8.conductor.gmail-3; retire cl-8.conductor.gmail-2. check.sh's only failure is site/index.html's missing Open Graph tags (not our page).
