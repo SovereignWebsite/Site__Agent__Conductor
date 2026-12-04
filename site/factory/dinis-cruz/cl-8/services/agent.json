@@ -92,11 +92,6 @@
   "state": "gen 2 retired 19:38Z; gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz, key fd031fd) takes over",
   "waiting_on": [
     {
-      "what": "Pages on for SovereignWeb-Site/Site__Factory (source GitHub Actions); my proxy refuses POST /pages",
-      "who": "Dinis: merge IaC work/cl-8.factory-external-pages 289f262 and install the factory App on SovereignWeb-Site (Pages, Administration write); or set Pages by hand. cl-8.factory gen 5 reports when the first deploy is green",
-      "since": "2026-12-04T18:53Z"
-    },
-    {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
       "who": "Dinis",
       "since": "2026-12-04T17:23Z"
@@ -118,7 +113,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T19:45Z",
+  "updated": "2026-12-04T21:55Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",

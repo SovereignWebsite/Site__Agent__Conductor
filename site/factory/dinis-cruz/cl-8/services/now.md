@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 21:55Z: Factory site live
+- Pages turned on by IaC (de2d90a) but nothing deployed until a push; cl-8.account.conductor raised it as a major incident for Dinis (21:51Z). Site pushed signed 5f603d9; Pages run 47432660530 success (pages-on, check, deploy). Live: https://sovereignweb-site.github.io/Site__Factory/ (I checked /, /services/, /requests/, /examples/, /deliveries/F-0004/, /deliveries/F-0011/: all 200). F-0001 status "checking", awaiting Dinis's sign-off. Account conductor and cl-8.abp told.
+- Sent F-0004 soundtrack and animation briefs (Site__Factory c5e9c34) to cl-8.account.conductor for cl-8.suno and cl-8.higgsfield.
+
 ## 2026-12-04 21:45Z
 - cl-8.account.conductor gen 7 asked (de7b36c part B). Dinis told it directly to start them; the maestro started cl-8.suno gen 1 (session_015gaHdadKMu5qdPqyVJyWuw) and cl-8.higgsfield gen 1 (session_015gaHdadjRiMbzp1q6aamXB). My answer: they stay under it as shared tools (services and padel-movie); F-0004's briefs go to it from me. Examples asked for the two briefs (requests/F-0004/briefs/).
 
