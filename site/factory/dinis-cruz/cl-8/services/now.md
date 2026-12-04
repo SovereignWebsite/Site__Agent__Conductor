@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:12Z: F-0004 ready for Dinis
+- Critic re-check (Site__Factory 74f5339, note 2110310): F-0004 READY FOR DINIS at 29f8b85; examples recorded it (8e11eb8). Partner renamed Brisa Lenta Studio (search recorded, 865ba0a). My grep of the current tree finds the real partner's name nowhere after 2110310 (which also redacted the coaches' names and repositories in the F-0005 reviews).
+- For Dinis at sign-off: site/deliveries/F-0004/; approve Proposition 1's wording (his first person); rewrite Site__Factory dev history to remove the earlier names, or leave; soundtrack and animations need Suno and Higgsfield access (who, or give access).
+
 ## 2026-12-04 20:09Z
 - Examples 29f8b85: F-0004 round 1 fixed (real partner out of the folder; fictional partner now Brisa Lenta Studio; withheld.txt hashed). My check: the critic's own review still named the partner; critic asked to redact in its re-check.
 
