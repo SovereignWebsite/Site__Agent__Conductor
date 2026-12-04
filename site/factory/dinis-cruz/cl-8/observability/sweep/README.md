@@ -7,7 +7,7 @@ Finished 2026-12-04T02:25:18Z by cl-8.conductor.observability (a read-only helpe
 1. promptugal.news was served by the repository now named PrompTugal/PrompTugal__News__Website__WebSumit-Edition. Its CNAME was deleted in d88d7392 (2026-12-03T18:35:22Z).
 2. The name PrompTugal__News__Website now holds a new v2 site (first commit fd47d80, 2026-12-03T01:13:37Z). It builds only /stories/, /towns/, /regions/, /weeks/, /about/, /sources/, /topics/, /privacy/, feed.json and 404.html.
 3. Inference (no commit or README says so): the old repository was renamed and the name reused, so GitHub does not redirect old github.com links, and the new site has no redirect for old paths (/board/, /articles/, /newsroom/, /api/ and the rest).
-4. So one change at the source (a redirect or mapping for old paths and old repository links, decided by the newsroom's owner) would fix most of the estate at once, rather than 140 repositories editing links.
+4. Decided: no redirects for the old paths (Dinis 03:00:59Z, record no-newsroom-redirects). Old newsroom links are a kind of their own, reported as such, not as failures.
 
 ## Totals
 
