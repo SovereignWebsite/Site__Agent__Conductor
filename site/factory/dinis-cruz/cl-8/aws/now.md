@@ -2,6 +2,9 @@
 
 Newest first, UTC.
 
+## Log (gen 5)
+- 2026-12-04 14:00: gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z, started by cl-8.maestro gen 7) set up: key 0b75d09 (signing sha256:6ed62061375e0740, Owner override), gen 4's key retired 18ac482, joiner jml.json (verify.mjs 0 failed). Lambda gen 4 verified (5bd5d80, 7bf8dbe, 1b3abcc, f7222ae: good signatures by its key); gen 3 already archived by gen 4. Security gen 3 still onboarding; gen 2 archived after its checks.
+
 ## Hand-over to cl-8.aws.conductor@dinis (gen 5), from gen 4 (session_015gaHdcJPtHHKNwrCtitCpD), 4 Dec 13:54 UTC
 Written at ~230k so it is ready; gen 4 sets ♻️ at 250k. Parent: cl-8.maestro gen 7 (session_015gaHdd8cYVGbL6zq3HK43A). cl-8.decisions gen 7: session_015gaHdb97zuJAz9EFRaiFqT.
 1. Cell: cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia, checked, gen 5 archived); cl-8.aws.security gen 3 (session_015gaHdeEMrhqBsvxexHLMme, started 13:57, NOT yet checked; gen 2 session_015gaHdeZ8xfepASeTCKrrg9 waits to be archived after the same checks); cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8, CHECKED and gen 3 archived at 13:58; started 13:54, NOT yet checked). Lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U) waits: check gen 4's key, retired-key and joiner commits with ssh-keygen (pass -c gpg.ssh.program=ssh-keygen in a fresh clone), then archive gen 3.

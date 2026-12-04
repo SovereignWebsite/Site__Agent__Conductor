@@ -5,15 +5,15 @@
   "owner": "dinis-cruz",
   "project": "AWS Platform (aws.platform.sovereignweb.site)",
   "role": "Conductor of the AWS cell on account cl-8: routes Dinis Cruz's AWS asks to the cell, decides the order, lands the cell's work through the keeper, brings back status, decisions and links. Starts the sessions inside the cell, only on Dinis's word in this session.",
-  "session": "https://claude.ai/code/session_015gaHdcJPtHHKNwrCtitCpD",
-  "started": "2026-12-04T13:20Z",
-  "started_by": "cl-8.maestro@dinis gen 6 (session_015gaHdd9iXPgri233uMHsqM), signed record 2026-12-04__parent-starts (b18d8aa)",
+  "session": "https://claude.ai/code/session_015gaHddaUYgr8jqKsQ7Qm1z",
+  "started": "2026-12-04T13:58Z",
+  "started_by": "cl-8.maestro gen 7 (session_015gaHdd8cYVGbL6zq3HK43A)",
   "reports_to": "cl-8.maestro@dinis gen 7 (session_015gaHdd8cYVGbL6zq3HK43A)",
   "instructs": "Dinis Cruz, in this session; and signed cl-8.decisions records (CLAUDE.md rule). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.conductor.aws.json (this repository, 6b48203, Owner override under 2026-12-04__key-replacement-by-design)",
-    "fingerprint": "sha256:7d597393add19c6d",
-    "signing_fingerprint": "sha256:0f0a61df58624ab3",
+    "where": "site/keys/cl-8.conductor.aws.json (this repository, 0b75d09, Owner override under 2026-12-04__key-replacement-by-design)",
+    "fingerprint": "sha256:db77dc55739af5b5",
+    "signing_fingerprint": "sha256:6ed62061375e0740",
     "note": "A session key: it ends with this session. Gen 3's entry kept at site/keys/retired/cl-8.conductor.aws-gen3.json."
   },
   "repositories": {
@@ -171,7 +171,7 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 4 ♻️ at ~245k; hand-over at the top of now.md; waiting for cl-8.maestro gen 7 to start gen 5",
+  "state": "gen 5 set up 14:00; checking security gen 3; open items wait on Dinis via cl-8.decisions gen 7",
   "waiting_on": [
     {
       "what": "send-dns, dns-org-ai, aws-oauth-focus, aws-platform-push (Site__Platform__AWS under Repositories in the environment settings)",
@@ -184,9 +184,9 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T13:57Z",
+  "updated": "2026-12-04T14:00Z",
   "successor": null,
-  "generation": 4,
+  "generation": 5,
   "generations": [
     {
       "gen": 1,
@@ -217,7 +217,16 @@
       "session": "https://claude.ai/code/session_015gaHdcJPtHHKNwrCtitCpD",
       "from": "2026-12-04T13:20Z",
       "started_by": "cl-8.maestro gen 6",
-      "key": "6b48203 (signing sha256:0f0a61df58624ab3)"
+      "key": "6b48203 (signing sha256:0f0a61df58624ab3)",
+      "to": "2026-12-04T13:59Z",
+      "left": "about 245k tokens; hand-over in now.md; key superseded abb0c79; ⚫ and archived by cl-8.maestro gen 7 after gen 5's own commits verify"
+    },
+    {
+      "gen": 5,
+      "session": "https://claude.ai/code/session_015gaHddaUYgr8jqKsQ7Qm1z",
+      "from": "2026-12-04T13:58Z",
+      "started_by": "cl-8.maestro gen 7",
+      "key": "0b75d09 (signing sha256:6ed62061375e0740)"
     }
   ],
   "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"
