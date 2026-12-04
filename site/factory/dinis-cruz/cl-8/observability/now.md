@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04 02:18 UTC (times from date -u and commit times; stamps before this were estimated and ran ahead, corrected here). State: onboarding 🟣.
+Updated 2026-12-04 02:18 UTC (times from date -u and commit times; stamps before this were estimated and ran ahead, corrected here). State: active 🟢.
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04 02:18 UTC (times from date -u and commit times; stamps before
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T02:29:53Z: cl-8.observability joined (key ed340ab, area b6129ad, JML 6220be9); first report 623b69e: 25 active cl-8 sessions, 14 waiting on Dinis; repeated blocker in four places: add_repo and second-repository clones (one decision by Dinis).
 - Measure (cl-8.decisions record newsroom-links-fix-at-source): the sweep's dead-link count, baseline 18,197 unique URLs, 77,517 references, 140 repositories (sweep/README.md, 4 Dec). Fix at the source (redirects in the newsroom, by its owner, via cl-8.maestro); no one-by-one unlinking. cancel-in-progress is with Dinis (cl-8.decisions questions.json). Site__Agent__Maestro's 5 dead URLs are in account-a and account-f areas; its Pages is green (7d4531f).
 - 2026-12-04T02:26:36Z: started cl-8.observability@dinis (session_015gaHdaHPKETBnJWtTqfZ2A) from Site__Agent__Observability on record session-reporter; joining.
 - First sweep done: [sweep/README.md](sweep/README.md). 140 of 383 repositories link to dead newsroom URLs (43 outside PrompTugal); 16 Pages workflows cancel in progress. Root cause: the newsroom repository's name was reused for a new site with no redirects. Raised to cl-8.decisions (one fix at the source) and to cl-8.maestro for owners.
