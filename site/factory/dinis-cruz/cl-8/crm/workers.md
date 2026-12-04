@@ -22,6 +22,8 @@ Every session of this conductor and of its workers, by generation. A worker past
 | cl-8.richard.padel@dinis | 1 | session_015gaHdaNsTJTu8i8SdLaA4H | 345k | handover 6a42d54; ⚫ and pushed; archived 04:28 UTC |
 | cl-8.richard.padel@dinis | 2 | session_015gaHdaBHhiGkSDYWqQD3hU | 60k | started 04:22 UTC; checked: key 60ed853 alone, 60ed853 and 7e7edd3 verify against it alone; research da2b094 for richard.b; JML area check partial (site has no factory index) |
 | cl-8.crm.padel@dinis | 1 | session_015gaHddwycBDMoA4tbDqXAW | 171k | fine |
+| cl-8.crm.vault-share@dinis | 2 | session_015gaHdcwVZYmcsy91Rk6Dop | 322k | recycled by conductor gen 4: handover adce5bd; vouched for gen 3 0775c53; ⚫, nothing unpushed; archived 11:48 UTC |
+| cl-8.crm.vault-share@dinis | 3 | session_015gaHdc8Dx7dnSZk21zfsTn | new | started 11:44 UTC by conductor gen 4; checked: key 741f618 alone, 741f618 and 33c618f verify against it alone, signers.mjs passes, JML 0 failed; idle |
 
 ## Recycle round of 4 Dec (04:15 to 04:41 UTC)
 All workers past 300k recycled, one at a time: email, richard.padel, vault-share, keeper. cl-8.crm.padel (171k) not needed. Gen 1 key files stay active: the Signers check accepts a key-file change only from that key; noted to cl-8.decisions.
@@ -32,5 +34,3 @@ Switch done: cl-8.padel.conductor's receipt 3c3b604 (04:49:04 UTC, verified agai
 
 ## Conductor gen 4 (4 Dec, 11:18 UTC)
 Context check by gen 4: keeper gen 2 186k, vault-share gen 2 239k, email gen 2 120k; all idle, none past 300k.
-| cl-8.crm.vault-share@dinis | 2 | session_015gaHdcwVZYmcsy91Rk6Dop | 277k | handover adce5bd; ♻️; to vouch, ⚫, then archive |
-| cl-8.crm.vault-share@dinis | 3 | session_015gaHdc8Dx7dnSZk21zfsTn | new | started 11:44 UTC by conductor gen 4; signs cl-8.crm.vault-share-3@dinis |

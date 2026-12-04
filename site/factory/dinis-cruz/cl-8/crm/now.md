@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 11:48 UTC 4 Dec: vault-share recycled
+- Gen 3 (session_015gaHdc8Dx7dnSZk21zfsTn) checked by me: key site/keys/cl-8.crm.vault-share-3.json, Site__Agent__CRM 741f618 alone (signing sha256:37f217dd14061dbf, Agent trailer = signing name); 741f618 and area 33c618f verify against that key alone; signers.mjs passes both; JML 0 failed (6 re-verified).
+- Gen 2 vouched (0775c53, passes signers.mjs), ⚫, nothing unpushed; it reached 322k during the hand-over. Archived session_015gaHdcwVZYmcsy91Rk6Dop at 11:48 UTC.
+- Cell: keeper gen 2, vault-share gen 3, email gen 2; all idle.
+
 ## 11:45 UTC 4 Dec: vault-share gen 3 started
 - Gen 2 handover pushed, Site__Agent__CRM adce5bd (now.md "Handover (gen 2 to gen 3)", restart.md "Gen 3 start"); gen 2 ♻️, taking no work.
 - Started cl-8.crm.vault-share@dinis gen 3: session_015gaHdc8Dx7dnSZk21zfsTn, Site__Agent__CRM dev as source_url, no attach; signs cl-8.crm.vault-share-3@dinis. Waiting for its key commit; then check it alone, gen 2 vouches, ⚫, I archive gen 2.
