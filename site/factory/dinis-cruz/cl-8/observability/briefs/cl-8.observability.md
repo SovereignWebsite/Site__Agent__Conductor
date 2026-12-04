@@ -15,6 +15,8 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 
 - Flag any 🙋 with no cl-8.decisions attempt behind it (an ask that went to Dinis first).
 
+- Context alerts (record 2026-12-04__no-auto-compaction, 062a395; Dinis about 03:04Z: "We should be recycling the sessions before that kicks in"): on each run read get_session external_metadata.context_usage.used_tokens for every cl-8 session; alert cl-8.maestro at 250k and cl-8.decisions at 300k; log any synthetic "continued from a previous conversation" turn as a compaction incident for Dinis's digest. First incident: cl-8.decisions, about 03:02Z, at 725k.
+
 ## Conditions (all in the record)
 - Block-01 item C stays in force.
 - Cheap reads: list_sessions and get_session; list_events only for a session that looks wrong, filtered by kind, small pages.
