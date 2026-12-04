@@ -50,15 +50,18 @@
     },
     {
       "agent": "cl-8.reporter@dinis",
-      "session": "https://claude.ai/code/session_015gaHdaTyo6r68iNpZYKicw",
+      "session": "https://claude.ai/code/session_015gaHdbqj1wc2TQpTRMjUJG",
       "home": "SovereignWebsite/Site__Agent__Observability site/factory/dinis-cruz/cl-8/reporter/",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.reporter.md",
       "record": "Site__Agent__Decisions records/2026-12-04__cl-8-reporter.json (3e6eae7)",
-      "state": "gen 1 started 2026-12-04T13:55:45Z, onboarding",
-      "generation": 1
+      "state": "gen 2 active; key Site__Agent__Observability d6a3223 (signing sha256:d441bb8f7b7f1678, verified), gen 1 retired a4e3e7f, gen 1 archived; run 1 pushed a7dea3d; pushes to its own area after cl-8.security review (record 30252df)",
+      "generation": 2,
+      "earlier": [
+        "https://claude.ai/code/session_015gaHdaTyo6r68iNpZYKicw (gen 1, hand-over at ~236k)"
+      ]
     }
   ],
-  "state": "active (gen 4); ♻️ at about 232k, restart.md for gen 5",
+  "state": "active (gen 5)",
   "waiting_on": [
     {
       "what": "item 11: retire cl-8-factory-sovereignwebsite in SovereignWebsite__IaC team/keys.json and set cl-8.factory's ABP session to session_015gaHdc359FhQu6j1UGGfvJ, then his merge; blocks Site__Agent__GitHub, cl-8.github and the Actions collector",
