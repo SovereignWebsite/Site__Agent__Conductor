@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 14:06Z: security C7 and C8 into the site release plan
+- cl-8.aws.security round 2 agrees with the import map or one bundle; C7 (High, no api-base override in the release, or exact allow list, loader fails closed) and C8 (hashes copied at release, never fetched) added to plan.md section 2 beside C1.
+
 ## 2026-12-04 14:04Z: security C1 into the site release plan
 - cl-8.aws.iam gen 6: use case is entry S1 of its permission-sets.md (Site__Agent__AWS 9291818), four roles for Way A; with cl-8.aws.security for review.
 - cl-8.aws.security (76d42e4) C1, High, mine: load send-api.js with Subresource Integrity and pin its writers. Checked: today it is a dynamic import() with no integrity. Into plan.md section 2 as a release item (import map with per-module integrity from tools/api-manifest.json). C2 (CORS per path) is in lambda's plan.
