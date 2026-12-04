@@ -43,31 +43,37 @@
       "agent": "cl-8.services.site@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC",
-      "work": "F-0001 the Factory website"
+      "work": "F-0001 site; idle until Pages is on"
     },
     {
       "agent": "cl-8.services.infographic@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy",
-      "work": "F-0002 infographics about the Factory (OpenRouter)"
+      "work": "F-0002 delivered, awaiting sign-off"
     },
     {
       "agent": "cl-8.services.research@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
-      "work": "F-0003 research briefing PDF on service factories"
-    },
-    {
-      "agent": "cl-8.services.outreach@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi",
-      "work": "signals, go-to-market plan, drafts only"
+      "work": "F-0003 delivered; at ~248k context: archive or recycle before new work"
     },
     {
       "agent": "cl-8.services.critic@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC",
-      "work": "check step: independent critique of each delivery"
+      "work": "check step for each delivery"
+    },
+    {
+      "agent": "cl-8.services.outreach@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi",
+      "work": "signals (first: people who experienced a delivery), go-to-market plan; LinkedIn parked"
+    },
+    {
+      "agent": "cl-8.services.examples@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdeTwvZq3sGVGF2Usyy",
+      "work": "F-0004 anonymised partner/operating-model pack; F-0005 examples catalogue"
     }
   ],
   "works_with": {
@@ -77,24 +83,24 @@
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
   },
-  "state": "active (gen 1): Dinis's direct instruction ~11:56Z; environment seeded; two agents working",
+  "state": "♻️ handing over (gen 1 at 483k context, past the 250k mark); successor gen 2 to be started by cl-8.maestro gen 8",
   "waiting_on": [
     {
-      "what": "Site__Factory public, Pages from GitHub Actions, default branch dev",
-      "who": "Dinis (decisions and cl-8.factory: his step, 12:01Z)",
-      "since": "2026-12-04T12:00Z"
+      "what": "Pages on for SovereignWeb-Site/Site__Factory (source GitHub Actions); my proxy refuses POST /pages",
+      "who": "cl-8.factory gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK), asked 17:25Z on Dinis's word f299f4a3; else Dinis",
+      "since": "2026-12-04T17:25Z"
     },
     {
-      "what": "host name factory.sovereignweb.site (not settled; not published) and its DNS record",
-      "who": "cl-8.decisions, then Dinis",
-      "since": "2026-12-04T11:55Z"
-    },
-    {
-      "what": "SovereignWeb-AI linked to the Claude App and a repository for sovereignweb.ai",
+      "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
       "who": "Dinis",
-      "since": "2026-12-04T13:06Z"
+      "since": "2026-12-04T17:23Z"
+    },
+    {
+      "what": "sign-off of F-0002 and F-0003 (cde7ba4); naming 'the Sovereign Web Factory' vs factory.com",
+      "who": "Dinis",
+      "since": "2026-12-04T13:26Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T14:59Z"
+  "updated": "2026-12-04T17:27Z"
 }

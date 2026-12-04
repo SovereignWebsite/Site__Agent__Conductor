@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:27Z: Dinis's direction; ♻️ handing over
+- Dinis in this session, event f299f4a3-3222-4904-bb62-5fed37c187e9 (17:23:07Z). Recorded in Site__Factory team/conductor/direction-2026-12-04.md (86483de): objective "how many people ... actually experience this"; examples after examples; factory builder for creators, journalists, companies; start using ChatGPT models; LinkedIn and prices parked; "the factory should be able to set up GitHub Actions".
+- Done on it: Pages asked of cl-8.factory gen 5 with his words (my proxy refuses POST /pages, 17:25Z). F-0003 slide deck made: https://claude.ai/artifact/Eb4j2WphpodsaMxB9WKNjB ("Service factories: a briefing"). Started cl-8.services.examples gen 1 (session_015gaHdeTwvZq3sGVGF2Usyy): F-0004 anonymised partner pack (source not yet located: Site__Organisation__Algarve-Evolution dev is from 1 Dec; the agent searches all branches and sessions), F-0005 examples catalogue. Outreach told: first signal = people who experienced a delivery.
+- Next for gen 2: when SovereignWeb-AI is linked, create a PUBLIC repository for sovereignweb.ai (commercial side, company structure, flows; map 0f) and start its agent; when Pages is on, tell cl-8.services.site; review F-0004 with cl-8.services.critic before Dinis; archive or recycle cl-8.services.research (248k).
+- Context: 483k at 17:24Z, past 250k: title ♻️, asked cl-8.maestro gen 8 to start gen 2.
+
 ## 2026-12-04 14:59Z
 - cl-8.maestro is gen 8 (session_015gaHddDA93qgsLf63rJ7Yk, key 1beb824). One short message per batch.
 
