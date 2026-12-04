@@ -34,5 +34,10 @@
 - Every start prompt has step 0 `git checkout -B dev origin/dev` (the source clone starts detached) and "never rename your key file": the signer check finds a key only at site/keys/<agent name before @>.json (cl-8.jml runbook; my -2/-3 key names were wrong).
 - Open: create_session takes one source_url. When the refused repository is the work one, the agent repository still goes first; the work repository's refusal goes to Dinis or a signed cl-8.decisions record, not around the agent repository.
 
+## Repositories are mine to manage (Dinis, ~02:12 UTC 4 Dec, this session)
+"I should not have to give a line on everyone because that doesn't scale. You should be able to, as a conductor, you should be able to tell them to do that. If not, you should go to the decisions. But literally, managing those repos is also one of your responsibilities as conductor. And you always assume that you're working."
+- I tell my cell's agents which repositories to attach and with what access; I do not ask Dinis for a line per agent. A refusal goes to cl-8.decisions for a signed record, not to Dinis.
+- Accounts are named cl-1, cl-2, ... cl-8; the suffixes .a, .b, .c are retired ("we don't have AWS C or AWS A"). Earlier agents named aws.c, aws.a and the like are history; I name agents by account from now on.
+
 ## Commit messages are briefs
 Every commit body follows cl-8's convention (https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/commits.md): Dinis said (exact words), Joined, State, Needs, For maestros. When I start a cell session, its brief goes in this area (briefs/<agent>.md) and in the commit that records it. My own brief: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.aws.md

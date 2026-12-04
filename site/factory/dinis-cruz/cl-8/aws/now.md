@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 02:13: Dinis: managing the cell's repositories is mine; I instruct agents to attach, refusals go to cl-8.decisions. Instructed cl-8.aws.iam to attach Site__Platform__AWS; asked cl-8.decisions for a signed record giving conductors that authority. Account suffixes .a/.b/.c retired: accounts are cl-N.
 - 2026-12-04 02:11: Dinis's answers via cl-8.jml (dinis-answers-2026-12-04.md): start prompts open with repositories, access and "he's authorized to do that"; a new session overwrites its key file. cl-8.aws.iam's key is already fixed (eee27d4, df697e1), so no override needed. Customer onboarding for AWS is the AWS cell's to shape: an agent for it waits on Dinis's word.
 - 2026-12-04 02:10: Dinis: every AWS agent needs push on Site__Platform__AWS (where the cell coordinates). Lambda and security have it; cl-8.aws.iam asked to retry the attach on his word.
 - 2026-12-04 02:08: cl-8.aws.lambda: Lambda Base hello world in AgileCell__Lambda__Base 02798f9 (12 tests, cfn-lint clean, nothing deployed). Delegated the three roles (lambda-stacks, cfn-lambda, boundary-fn) to cl-8.aws.iam and cl-8.aws.security for review; account A and C asks (twin, roles) to be written in Site__Platform__AWS docs/team/ by lambda. Told lambda its times run ahead of date -u.
