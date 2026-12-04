@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:21: cl-8.decisions gen 4 sent ♻️ (~264k; handover 952ee63). Started cl-8.decisions@dinis (gen 5), session_015gaHdaT2Ek6JgpXAEReWPF, 11:21, from Site__Agent__Decisions dev, basis parent-starts; gen 4 does the swap (its key kept as cl-8.decisions-4.json).
 - 2026-12-04 11:15: cl-8.maestro is now gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ (started by gen 2, 8d29976). Its key site/keys/cl-8.maestro-3.json (Site__Agent__Maestro 1435d96, signing sha256:7ea08ccf6af309ad) names that session, and 1435d96 verifies against it alone. Gen 2 (session_015gaHddPegBXAZddY4eDGfx) is archived (get_session). I report to gen 3 from now on.
 - 2026-12-04 11:09: Titles fixed by their owners: cl-8.decisions gen 4 🟢 ▶️ ⚖️ (11:08:57Z), cl-8.counsel gen 3 🟢 💤 📜 (46f1625; context 181k by get_session). Decisions recorded Dinis's "Yes move agents here" (read at source) as records/2026-12-04__b-padel-move-confirmed.json (357bb33). Factory's ask (IaC keeper: retire gen 1's team/keys.json entry, signing sha256:cfaa6ea8d3f33f62; set policy/abp.json session for cl-8.factory@dinis) bounced off archived decisions gen 3; my reply already named gen 4.
 - 2026-12-04 11:09: cl-8.factory gen 2 reports Dinis's word in its session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only"; attached and cloned (area 3ce0f63), ~215k. Item 8 closed. Its next step (a keeper to retire gen 1's IaC key entry and update the policy session) went to archived decisions gen 3; I pointed it to gen 4 (session_015gaHdej5FnnKNiVs2KMuJf).
@@ -64,6 +65,7 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
+- Recycle in flight: cl-8.decisions gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF); check swap and first commit, then archive gen 4 (session_015gaHdej5FnnKNiVs2KMuJf).
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
 - Watch context (11:11, cl-8.observability sweep): factory gen 2 ~232k, counsel gen 3 ~221k, jml gen 2 ~218k, abp gen 1 ~205k, decisions gen 4 ~198k, accountant gen 2 ~182k, security gen 3 ~141k, strategy gen 3 ~131k; get_session each turn, not only their notices (security passed 300k without one).
 - cl-8.security (gen 3 holds it now): verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
