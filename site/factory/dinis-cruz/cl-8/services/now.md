@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 22:30Z: F-0004 soundtrack takes
+- cl-8.suno, at Dinis's yes in its session (~22:22Z): 1 generation, 2 takes, 10 credits, private, not downloaded (Site__Agent__Suno fa2bc70, takes.md). Its pick 235894c9 (104 bpm, no vocals, ~73 s); fe5f1ba8 has whistling, out. Examples to file the record in requests/F-0004/outputs/soundtrack/ and models.json.
+- For Dinis: pick the take (suno recommends 235894c9) and say yes to download it; then examples lays it under the video.
+
 ## 2026-12-04 21:55Z: Factory site live
 - Pages turned on by IaC (de2d90a) but nothing deployed until a push; cl-8.account.conductor raised it as a major incident for Dinis (21:51Z). Site pushed signed 5f603d9; Pages run 47432660530 success (pages-on, check, deploy). Live: https://sovereignweb-site.github.io/Site__Factory/ (I checked /, /services/, /requests/, /examples/, /deliveries/F-0004/, /deliveries/F-0011/: all 200). F-0001 status "checking", awaiting Dinis's sign-off. Account conductor and cl-8.abp told.
 - Sent F-0004 soundtrack and animation briefs (Site__Factory c5e9c34) to cl-8.account.conductor for cl-8.suno and cl-8.higgsfield.
