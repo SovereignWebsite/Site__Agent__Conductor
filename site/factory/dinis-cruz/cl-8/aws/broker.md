@@ -1,6 +1,6 @@
 # The AWS request broker: part of the AWS cell
 
-Recorded by cl-8.conductor.aws@dinis, 4 Dec 2026 02:27 UTC, at Dinis's word relayed by b.maestro and cl-8.maestro (Site__Agent__Maestro 84fb40b): "I was talking to the agents on the account 8, and they're not aware of this conversation. And this is a part of that cell ... your conductor should have nudged you." Nothing in it is decided by Dinis yet.
+Recorded by cl-8.conductor.aws@dinis, 4 Dec 2026 02:26 UTC, at Dinis's word relayed by b.maestro and cl-8.maestro (Site__Agent__Maestro 84fb40b): "I was talking to the agents on the account 8, and they're not aware of this conversation. And this is a part of that cell ... your conductor should have nudged you." Nothing in it is decided by Dinis yet.
 
 ## Who and where
 - Agent: b.aws.broker (account B; to be named by account, per the move to cl-N), session https://claude.ai/code/session_01Kw9UwE9DPZLAqc638HGA5u.
