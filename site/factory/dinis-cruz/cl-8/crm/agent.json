@@ -45,7 +45,8 @@
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.keeper.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
       "state": "gen 2 since 04:34 UTC (signs cl-8.crm.keeper-2@dinis). Landed vault-share follow-ups (482af6d, 2a7ae83, e7f62ca); nothing waiting; four items with Dinis via cl-8.decisions",
-      "context_1125": "186k"
+      "context_1125": "186k",
+      "context_1306": "223k"
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
@@ -54,7 +55,8 @@
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
       "repos": "Site__Agent__CRM (source_url); Site__Tool__CRM only when it must push",
       "state": "gen 3 since 11:45 UTC (signs cl-8.crm.vault-share-3@dinis; key Site__Agent__CRM 741f618, vouched by gen 2 0775c53); gen 2 session_015gaHdcwVZYmcsy91Rk6Dop archived 11:48 UTC. Idle, no work in flight",
-      "context_1125": "new"
+      "context_1125": "new",
+      "context_1306": "new"
     },
     {
       "agent": "cl-8.crm.email@dinis",
@@ -63,10 +65,11 @@
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
       "state": "gen 2 since 04:18 UTC (signs cl-8.crm.email-2@dinis); gen 1 session_015gaHdbb8gkq5EEmUCCKJVC archived. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off",
-      "context_1125": "120k"
+      "context_1125": "120k",
+      "context_1306": "157k"
     }
   ],
-  "state": "🟢 gen 4 active since 11:17 UTC 4 Dec; cell idle",
+  "state": "♻️ gen 4 handing over to gen 5 (handover 13:50 UTC 4 Dec)",
   "waiting_on": [
     {
       "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
@@ -74,7 +77,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T11:48Z",
+  "updated": "2026-12-04T13:50Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",

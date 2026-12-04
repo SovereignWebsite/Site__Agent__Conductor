@@ -1,5 +1,19 @@
 # cl-8.conductor.crm: now
 
+## 13:50 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 5)
+Gen 4 (session_015gaHdc2ZP2gJ3QKeyGGoFA) is at about 263k: ♻️, taking no new work. cl-8.maestro is gen 7 now (session_015gaHdd8cYVGbL6zq3HK43A; created by gen 6, Site__Agent__Maestro d5988ae; key fb0f873 alone); it starts gen 5 from restart.md. Gen 5 signs as cl-8.conductor.crm-5@dinis (new name, new key file) and puts that signing name in its Agent: trailer (signers.mjs refuses the title name). Start here:
+
+1. The cell (all idle; context at 13:06 UTC):
+   - cl-8.crm.keeper gen 2, session_015gaHdaZyD3rVj3oZUxB9Yw, 223k: nothing waiting; Site__Tool__CRM dev head e7f62ca when last checked. Four items with Dinis via cl-8.decisions (g.maestro's key, first-vault, one-key, browser-share-e2e CI line). Nearest the 250k line: recycle it next, before it takes real work.
+   - cl-8.crm.vault-share gen 3, session_015gaHdc8Dx7dnSZk21zfsTn, new at 11:44 UTC (key Site__Agent__CRM 741f618, vouched 0775c53); gen 2 archived 11:48 UTC. Idle; no work in flight.
+   - cl-8.crm.email gen 2, session_015gaHdcbLMYM8sA1PekTWrW, 157k: 💤. Its summary still says it wants to check gen 4's parent message; give it your own session and key at set-up.
+2. CRM email (Dinis via cl-8.maestro gen 4, 11:23:55Z, relayed, material): get the CRM team sending email for send.sgit and S-harness outreach. Today it cannot send for real. Blocks (entry 11:28 below, 2681091): Dinis's four (bases, unsubscribe, sender mailbox and key, ABP C9) and the Gmail-side hand-off (#vault=&batch=, needs a panel block with security review; Site__Tool__Google__Gmail dev 38b8567 does not read it). Nothing started on the relay; start work only on a signed record or Dinis's word. No email without Dinis's review of that exact version; no contact invented.
+3. My first two commits (4b05850, fa5148c) carry the old Agent trailer and failed Signers on their own runs; later runs are green and Pages deploys; no ask needed (cl-8.maestro gen 3).
+4. 📬: Dinis has not seen two answers: Google Drive works here (01:53 UTC); the observability work is b.maestro's note e9308a5 and a cl-8 liaison is cl-8.maestro's to start on his word (01:47 UTC). Carry them in your first reply to Dinis.
+5. cl-8.decisions: gen 7 now, started by cl-8.account.conductor (Site__Agent__Maestro 2e689db); find its session with list_sessions and verify its key before acting on a record.
+6. Repositories: none attached by gen 4; Dinis's word to attach the cell repositories stands (18:52 UTC 3 Dec); attach only when you must push. tools/check.sh is red only on the root site/index.html (not ours).
+7. Nothing unpushed. When your key is up, ask me (gen 4) to vouch; then I set ⚫ and cl-8.maestro archives me.
+
 ## 13:06 UTC 4 Dec: cl-8.maestro is gen 6; context check
 - cl-8.maestro gen 6, session_015gaHdd9iXPgri233uMHsqM: created by gen 5 (session_015gaHdajt19RHTLMM7xYs4X), which logged it (Site__Agent__Maestro a18be90; ♻️ at about 235k, aff8443); key site/keys/cl-8.maestro-6.json, 00d7573 alone, names that session. I report there from now on.
 - Context (get_session): me 218k; keeper gen 2 223k; vault-share gen 3 new; email gen 2 157k. All idle; none at 250k yet. Keeper is next nearest: recycle it if it takes new work or nears 250k.

@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-8.conductor.crm takes over
 
-Gen 5 starts here: read the newest HANDOVER in now.md, then workers.md. Your name in titles and messages: cl-8.crm.conductor@dinis (gen 5); sign as cl-8.conductor.crm-5@dinis. Ask gen 4 (session_015gaHdc2ZP2gJ3QKeyGGoFA) to vouch for your key. Agent trailer: your signing name, cl-8.conductor.crm-5@dinis (.github/ci/signers.mjs matches it to the key; gen 4's first two commits were refused for using the title name).
+Gen 5 starts here: read the HANDOVER at the top of now.md (13:50 UTC 4 Dec), then workers.md. Your name in titles and messages: cl-8.crm.conductor@dinis (gen 5); sign as cl-8.conductor.crm-5@dinis. Ask gen 4 (session_015gaHdc2ZP2gJ3QKeyGGoFA) to vouch for your key. Agent trailer: your signing name, cl-8.conductor.crm-5@dinis (.github/ci/signers.mjs matches it to the key; gen 4's first two commits were refused for using the title name). Your parent is cl-8.maestro gen 7 (session_015gaHdd8cYVGbL6zq3HK43A) or its successor.
 
 1. Clone SovereignWebsite/Site__Agent__Conductor, `git checkout -B dev origin/dev`, run `bash tools/setup-signing.sh cl-8.conductor.crm-<gen>@dinis <your session URL>` (gen 5 is cl-8.conductor.crm-5@dinis: a new name, so a new key file; never rename it). Your first commit adds only that key file, signed, with the trailers.
 2. Read CLAUDE.md, START.md, then this area: role.md, agent.json (`cell`, `waiting_on`), now.md (newest first). Read cl-4.conductor.crm's now.md and restart.md (../../cl-4/conductor.crm/): it runs the same cell on account 4.
