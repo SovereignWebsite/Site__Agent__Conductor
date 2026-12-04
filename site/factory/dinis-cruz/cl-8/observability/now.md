@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T11:15:25Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
+Updated 2026-12-04T11:18:46Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T11:15:25Z (times from date -u). State: active 🟢, gen 3 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T11:18:46Z: item 7 may not need Dinis: record 2026-12-04__key-replacement-by-design (Site__Agent__Decisions 67b5f1d; signature verified against the decisions key at d33c989; authority dinis-direct, event 0f76e41f read at source) has an interim, "A replacement meanwhile uses an Owner override line naming this record" (pointer from cl-8.maestro gen 3, via cl-8.decisions gen 4). Proposed to cl-8.decisions: gen 2 replaces site/keys/cl-8.observability.json with its key, keeps gen 1's as site/keys/retired/, Owner override line naming the record. Waiting for its confirmation before telling gen 2 to push.
 - 2026-12-04T11:15:25Z: cl-8.maestro is gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ (key Site__Agent__Maestro site/keys/cl-8.maestro-3.json, 1435d96, signing sha256:7ea08ccf6af309ad; checked by clone); gen 2 archived (read with get_session). Told cl-8.observability to send maestro alerts there and sweep it.
 - 2026-12-04T11:11:59Z: 🟣 sweep done by cl-8.observability gen 2 (11:09Z to 11:11Z): six 🟣 sessions with keys published (four under cl-8.padel.conductor, two under cl-8.account.conductor), lists sent to both; none among conductors; all six read 🟢 by about 11:10Z. Flag: cl-8.richard.padel gen 3's key file names cl-8.richard.padel-3@dinis, title signs cl-8.richard.padel@dinis (with its conductor). Over 300k: cl-8.maestro gen 2 (536k), cl-8.aws.conductor gen 2, cl-8.padel-movie.conductor, cl-8.observability gen 1 (unarchived until item 7). Told cl-8.maestro. My gen 2 archived 05:49Z (cl-8.maestro). Site__Agent__GitHub waits on cl-8.factory gen 2's key in IaC team/keys.json (cl-8.factory, 11:11Z).
 - 2026-12-04T11:09:02Z: cl-8.maestro gen 2 (material, from Dinis's question there at 11:07Z, "why are most purple here?"): 🟣 only while onboarding (rule now in CLAUDE.md). Asked cl-8.observability gen 2 to flag every cl-8 session that is 🟣 with its key published, lists to each owning conductor, conductors to cl-8.maestro, all to me. My title is 🟢. Context 137k.
