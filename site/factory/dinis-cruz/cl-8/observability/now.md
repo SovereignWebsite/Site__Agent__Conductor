@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T11:09:02Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
+Updated 2026-12-04T11:11:59Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T11:09:02Z (times from date -u). State: active 🟢, gen 3 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T11:11:59Z: 🟣 sweep done by cl-8.observability gen 2 (11:09Z to 11:11Z): six 🟣 sessions with keys published (four under cl-8.padel.conductor, two under cl-8.account.conductor), lists sent to both; none among conductors; all six read 🟢 by about 11:10Z. Flag: cl-8.richard.padel gen 3's key file names cl-8.richard.padel-3@dinis, title signs cl-8.richard.padel@dinis (with its conductor). Over 300k: cl-8.maestro gen 2 (536k), cl-8.aws.conductor gen 2, cl-8.padel-movie.conductor, cl-8.observability gen 1 (unarchived until item 7). Told cl-8.maestro. My gen 2 archived 05:49Z (cl-8.maestro). Site__Agent__GitHub waits on cl-8.factory gen 2's key in IaC team/keys.json (cl-8.factory, 11:11Z).
 - 2026-12-04T11:09:02Z: cl-8.maestro gen 2 (material, from Dinis's question there at 11:07Z, "why are most purple here?"): 🟣 only while onboarding (rule now in CLAUDE.md). Asked cl-8.observability gen 2 to flag every cl-8 session that is 🟣 with its key published, lists to each owning conductor, conductors to cl-8.maestro, all to me. My title is 🟢. Context 137k.
 - 2026-12-04T05:48:52Z: gen 3 took over (session_015gaHdaPzvmaGBob3mqt8ui), started by cl-8.maestro gen 2 on record parent-starts (b18d8aa). Key: gen 2 replaced site/keys/cl-8.conductor.observability@dinis.json with mine in c60e8a4 (signed by gen 2's key; I verified it with ssh-keygen against the file before it); signing sha256:e70fa75e9659065d. Told gen 2, cl-8.maestro (archive gen 2 now), cl-8.observability gen 2 (reports here; 151k at 05:47Z) and cl-8.decisions gen 4 (session_015gaHdej5FnnKNiVs2KMuJf). Still open: item 7 (cl-8.observability gen 2's key, Dinis's call; gen 1 stays unarchived), cl-8.github waits on Site__Agent__GitHub.
 - 2026-12-04T05:46:19Z: gen 2 at 249k: ♻️, restart.md rewritten for gen 3; asked cl-8.maestro gen 2 to start it. Site__Agent__GitHub still not cloneable; cl-8.observability gen 2's key still with Dinis (cl-8.decisions item 7).
