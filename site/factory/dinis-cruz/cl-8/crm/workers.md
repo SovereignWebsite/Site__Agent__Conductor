@@ -13,6 +13,7 @@ Every session of this conductor and of its workers, by generation. A worker past
 |---|---|---|---|---|
 | cl-8.crm.vault-share@dinis | 1 | session_015gaHdaHP4ie9ZFmFvBAP2Y | 761k | first to recycle: asked to hand over (04:15 UTC) |
 | cl-8.crm.keeper@dinis | 1 | session_015gaHddP7RoPk3QurNh7zcG | 530k | second |
-| cl-8.crm.email@dinis | 1 | session_015gaHdbb8gkq5EEmUCCKJVC | 406k | third (idle) |
-| cl-8.richard.padel@dinis | 1 | session_015gaHdaNsTJTu8i8SdLaA4H | 296k | watch; near 300k |
+| cl-8.crm.email@dinis | 1 | session_015gaHdbb8gkq5EEmUCCKJVC | 406k | handover 94192b1 (04:17 UTC); to archive after gen 2 checks |
+| cl-8.crm.email@dinis | 2 | session_015gaHdcbLMYM8sA1PekTWrW | new | started 04:18 UTC from Site__Agent__CRM dev restart.md; key name cl-8.crm.email-2@dinis |
+| cl-8.richard.padel@dinis | 1 | session_015gaHdaNsTJTu8i8SdLaA4H | 296k | handover ready: Site__Sport__Padel__Richard work/cl-8.richard.padel.join 6a42d54 |
 | cl-8.crm.padel@dinis | 1 | session_015gaHddwycBDMoA4tbDqXAW | 171k | fine |
