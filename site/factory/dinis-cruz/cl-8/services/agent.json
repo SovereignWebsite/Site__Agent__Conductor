@@ -89,7 +89,7 @@
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
   },
-  "state": "♻️ handing over (gen 1 at 483k context, past the 250k mark); successor gen 2 to be started by cl-8.maestro gen 8",
+  "state": "gen 1 retired 17:29Z; gen 2 (session_015gaHdcyStdgvXLTuigHj5p) takes over",
   "waiting_on": [
     {
       "what": "Pages on for SovereignWeb-Site/Site__Factory (source GitHub Actions); my proxy refuses POST /pages",
@@ -108,5 +108,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T17:27Z"
+  "updated": "2026-12-04T17:29Z"
 }

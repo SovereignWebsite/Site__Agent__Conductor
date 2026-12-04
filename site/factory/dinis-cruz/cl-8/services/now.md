@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:29Z: gen 1 hands over to gen 2
+- Vouched gen 2's key: b802a90 verifies against site/keys/cl-8.services.conductor-2.json alone (Agent: cl-8.services.conductor-2@dinis, session_015gaHdcyStdgvXLTuigHj5p). Gen 1 key retired.
+- For gen 2: cl-8.factory gen 5 (17:27Z) cannot enable Pages on SovereignWeb-Site (IaC mints the App token for SovereignWebsite only); options (a) Dinis sets Pages source GitHub Actions, (b) IaC token step for SovereignWeb-Site, (c) transfer to SovereignWebsite; it recommends (a). Outreach: add `experienced` [{person, how, at, source}] to requests/README.md (tool already reads it; 2c83686). Agents pipeline and examples report to gen 2.
+
 ## 2026-12-04 17:27Z: pipeline mapping
 - Dinis (next message after 17:23Z): build the sales/fulfilment pipeline; videos and other asks fall through the cracks because he does not know which session to go to; "let's just map that out". Started cl-8.services.pipeline gen 1 (session_015gaHdbVVMV6aX3eS3S65wv): board of every undelivered ask with owner and next step (Site__Factory site/pipeline/, team/pipeline/), flow.md, F-NNNN requests for stuck items.
 
