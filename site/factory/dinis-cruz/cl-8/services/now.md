@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:13Z: F-0003 draft; critic started
+- cl-8.services.research: F-0003 draft PDF, 6 A4 pages, 18 sources fetched and quoted (Site__Factory b6310a1). I viewed page 1: reads well; a large gap at the foot of page 1 before the matrix.
+- Started cl-8.services.critic gen 1 (session_015gaHdbCJ176yiktrFscLVC): re-fetches every source, fit, quality, risks, verdict. Outreach fields accepted (bf7d2a7). Site agent asked to list F-0003.
+
 ## 2026-12-04 13:09Z
 - cl-8.decisions is gen 6: session_015gaHdbRDPCrjwaUKz5MBt1. It recorded sovereignweb-ai-repo (questions.json 90b0586), could not solve it; cl-8.maestro gen 6 is putting it to Dinis.
 

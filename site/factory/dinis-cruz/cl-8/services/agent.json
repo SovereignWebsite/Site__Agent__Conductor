@@ -62,6 +62,12 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi",
       "work": "signals, go-to-market plan, drafts only"
+    },
+    {
+      "agent": "cl-8.services.critic@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC",
+      "work": "check step: independent critique of each delivery"
     }
   ],
   "works_with": {
@@ -90,5 +96,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T13:09Z"
+  "updated": "2026-12-04T13:13Z"
 }
