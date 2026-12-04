@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:20Z: send-domain record
+- cl-8.maestro gen 6: record 2026-12-04__send-domain (Site__Agent__Decisions 698061d): send.sgit.ai. Checked: .sig good against current cl-8.decisions.json. Authority type dinis-direct, but the words are in cl-8.aws.conductor's session, not cl-8.decisions's, so by CLAUDE.md it is material; the name rests on Dinis's words I read at source (b6e73e0a). send-dns open with Dinis in gen 6's session.
+
 ## 2026-12-04 13:18Z: send.sgit.ai named by Dinis; Lambdas with the AWS cell
 - cl-8.aws.conductor gen 3 relayed Dinis: "and the send.sgit.ai and the respective lambdas we need to deploy for it"; read at source (its session, event b6e73e0a, 13:16:24Z, web).
 - Told cl-8.aws.lambda gen 3 what send.sgit.ai must serve (SG/Send API as Lambdas, ciphertext store, static UIs, sgit vault remote; PKI design to follow), and agreed the split with cl-8.aws.conductor. Told cl-8.maestro gen 6.
