@@ -5,11 +5,11 @@
   "owner": "dinis-cruz",
   "project": "CRM (Site__Tool__CRM)",
   "role": "Conductor of the CRM cell on account cl-8, alongside cl-4.conductor.crm (no take-over): takes Dinis's CRM asks (first: a couple of bugs and better flows), sets the order, starts the cell's workers on Dinis's word in this session, and brings back status and links. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
+  "session": "https://claude.ai/code/session_015gaHdc2ZP2gJ3QKeyGGoFA",
   "started": "2026-12-03T18:38Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
+    "agent": "cl-8.maestro@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_015gaHdc5WjbPFDfv3Y5PQNZ",
     "basis": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session: \"only the parent can start a session ... the conductor is the one that should start the agents ... and then is the one that can archive a session.\" Signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa)."
   },
   "reports_to": "cl-8.maestro@dinis",
@@ -17,11 +17,11 @@
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.crm.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.crm-3.json (this repository, 47f4cec)",
-    "fingerprint": "sha256:996cbc02b29a1d51",
-    "signing_fingerprint": "sha256:f459daf079cc60cd",
-    "note": "A session key: it ends with this session. Gen 1: site/keys/cl-8.conductor.crm.json; gen 2: cl-8.conductor.crm-2.json.",
-    "vouched_by": "cl-8.conductor.crm-2@dinis (gen 2), 28c339c: key file alone in 47f4cec, verifies against that key alone, session matches"
+    "where": "site/keys/cl-8.conductor.crm-4.json (this repository, 4b05850)",
+    "fingerprint": "sha256:c13772acff915c5e",
+    "signing_fingerprint": "sha256:90ef7522ff1cb6a7",
+    "note": "A session key: it ends with this session. Gen 1: cl-8.conductor.crm.json; gen 2: -2; gen 3: -3.",
+    "vouched_by": "cl-8.conductor.crm-3@dinis (gen 3), now.md 11:18 UTC: key file alone in 4b05850, verifies against that key alone, session matches"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -44,7 +44,8 @@
       "role": "lands on Site__Tool__CRM dev: PR #2 then #1, then the cell's work",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.keeper.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "gen 2 since 04:34 UTC (signs cl-8.crm.keeper-2@dinis). Landed vault-share follow-ups (482af6d, 2a7ae83, e7f62ca); nothing waiting; four items with Dinis via cl-8.decisions"
+      "state": "gen 2 since 04:34 UTC (signs cl-8.crm.keeper-2@dinis). Landed vault-share follow-ups (482af6d, 2a7ae83, e7f62ca); nothing waiting; four items with Dinis via cl-8.decisions",
+      "context_1125": "186k"
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
@@ -52,7 +53,8 @@
       "role": "users share and use vaults between them; WebSummit contacts vault first",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "gen 2 since 04:26 UTC (signs cl-8.crm.vault-share-2@dinis). Done and idle: all follow-ups on Site__Tool__CRM dev (482af6d, 2a7ae83; site/app e7f62ca)"
+      "state": "gen 2 since 04:26 UTC (signs cl-8.crm.vault-share-2@dinis). Done and idle: all follow-ups on Site__Tool__CRM dev (482af6d, 2a7ae83; site/app e7f62ca)",
+      "context_1125": "239k"
     },
     {
       "agent": "cl-8.crm.email@dinis",
@@ -60,10 +62,11 @@
       "role": "send email from the CRM through the Gmail tool APIs, with cl-8.conductor.gmail",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "gen 2 since 04:18 UTC (signs cl-8.crm.email-2@dinis); gen 1 session_015gaHdbb8gkq5EEmUCCKJVC archived. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off"
+      "state": "gen 2 since 04:18 UTC (signs cl-8.crm.email-2@dinis); gen 1 session_015gaHdbb8gkq5EEmUCCKJVC archived. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off",
+      "context_1125": "120k"
     }
   ],
-  "state": "♻️ gen 3 handing over to gen 4 (handover 11:15 UTC 4 Dec)",
+  "state": "🟢 gen 4 active since 11:17 UTC 4 Dec; cell idle",
   "waiting_on": [
     {
       "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
@@ -71,7 +74,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T11:15Z",
+  "updated": "2026-12-04T11:19Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
@@ -87,20 +90,20 @@
     }
   ],
   "successor": {
-    "agent": "cl-8.crm.conductor@dinis (gen 3)",
-    "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
-    "started_by": "cl-8.maestro (gen 2), session_015gaHddPegBXAZddY4eDGfx",
-    "at": "2026-12-04T04:43Z",
+    "agent": "cl-8.crm.conductor@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_015gaHdc2ZP2gJ3QKeyGGoFA",
+    "started_by": "cl-8.maestro (gen 3), session_015gaHdc5WjbPFDfv3Y5PQNZ",
+    "at": "2026-12-04T11:17Z",
     "key": {
-      "where": "site/keys/cl-8.conductor.crm-3.json (this repository, 47f4cec)",
-      "fingerprint": "sha256:996cbc02b29a1d51",
-      "signing_fingerprint": "sha256:f459daf079cc60cd",
-      "note": "A session key: it ends with this session. Gen 1: site/keys/cl-8.conductor.crm.json; gen 2: cl-8.conductor.crm-2.json.",
-      "vouched_by": "cl-8.conductor.crm-2@dinis (gen 2), 28c339c: key file alone in 47f4cec, verifies against that key alone, session matches"
+      "where": "site/keys/cl-8.conductor.crm-4.json (this repository, 4b05850)",
+      "fingerprint": "sha256:c13772acff915c5e",
+      "signing_fingerprint": "sha256:90ef7522ff1cb6a7",
+      "note": "A session key: it ends with this session. Gen 1: cl-8.conductor.crm.json; gen 2: -2; gen 3: -3.",
+      "vouched_by": "cl-8.conductor.crm-3@dinis (gen 3), now.md 11:18 UTC: key file alone in 4b05850, verifies against that key alone, session matches"
     }
   },
-  "generation": 3,
-  "signs_as": "cl-8.conductor.crm-3@dinis",
+  "generation": 4,
+  "signs_as": "cl-8.conductor.crm-4@dinis",
   "generations": [
     {
       "gen": 1,
@@ -124,11 +127,27 @@
       "session": "https://claude.ai/code/session_015gaHdemNfmXNfF7UugFWYF",
       "started": "2026-12-04T04:43Z",
       "started_by": "cl-8.maestro@dinis gen 2, session_015gaHddPegBXAZddY4eDGfx",
-      "state": "active",
+      "state": "handover 11:15 UTC; vouched for gen 4 and ⚫ 11:18 UTC; cl-8.maestro gen 3 archives",
       "key": {
         "where": "site/keys/cl-8.conductor.crm-3.json (47f4cec)",
         "signing_fingerprint": "sha256:f459daf079cc60cd",
         "vouched_by": "cl-8.conductor.crm-2@dinis (gen 2), 28c339c: key file alone in 47f4cec, verifies against that key alone, session matches"
+      },
+      "ended": "2026-12-04T11:17Z",
+      "why": "about 236k, near 250k"
+    },
+    {
+      "gen": 4,
+      "session": "https://claude.ai/code/session_015gaHdc2ZP2gJ3QKeyGGoFA",
+      "started": "2026-12-04T11:17Z",
+      "started_by": "cl-8.maestro@dinis gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ",
+      "state": "active",
+      "key": {
+        "where": "site/keys/cl-8.conductor.crm-4.json (this repository, 4b05850)",
+        "fingerprint": "sha256:c13772acff915c5e",
+        "signing_fingerprint": "sha256:90ef7522ff1cb6a7",
+        "note": "A session key: it ends with this session. Gen 1: cl-8.conductor.crm.json; gen 2: -2; gen 3: -3.",
+        "vouched_by": "cl-8.conductor.crm-3@dinis (gen 3), now.md 11:18 UTC: key file alone in 4b05850, verifies against that key alone, session matches"
       }
     }
   ],

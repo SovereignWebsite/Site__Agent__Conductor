@@ -1,6 +1,6 @@
-**JML joiner: cl-8.conductor.crm-3@dinis**
+**JML joiner: cl-8.conductor.crm-4@dinis**
 
-cl-8, 2026-12-04T04:46Z
+cl-8, 2026-12-04T11:19Z
 
 12 of 19 done, 5 partial, 0 missing, 2 n/a.
 
@@ -22,17 +22,17 @@ cl-8, 2026-12-04T04:46Z
 **Policy** 1/4
 
 - 🟠 abp
-  - Only this repository's ABP read; the cell repositories are not attached yet.
+  - Only this repository's; cell repositories not cloned this generation yet (none needed so far).
 - 🟠 grant
   - No ABP names me. Site__Agent__Conductor: I commit only my area, key and index entry (CLAUDE.md area rule). Cell repositories not read yet.
 - 🟠 claude-md
-  - Only this repository's; the cell repositories are not attached yet.
+  - Only this repository's; cell repositories not cloned this generation yet (none needed so far).
 - ✅ hold
 
 **Repositories** 0/1
 
 - 🟠 repos
-  - Site__Agent__Conductor push (pushed 47f4cec). Other repositories read by git clone --depth 1, no attach (record clone-by-default); none attached by me.
+  - Site__Agent__Conductor push (pushed 4b05850). Others read by git clone --depth 1 (record clone-by-default). Dinis's word to attach the cell repositories stands (now.md 18:52 UTC 3 Dec); I attach only when I must push there.
 
 **Access** 4/5
 

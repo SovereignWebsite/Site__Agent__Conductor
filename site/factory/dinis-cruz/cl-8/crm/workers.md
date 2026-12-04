@@ -29,3 +29,6 @@ All workers past 300k recycled, one at a time: email, richard.padel, vault-share
 ## Padel agents move to cl-8.padel.conductor (4 Dec)
 Signed record Site__Agent__Decisions 2026-12-04__padel-agents-parent-final (ca9638e; signature and panel of five checked by me). cl-8.crm.padel (gen 1, session_015gaHddwycBDMoA4tbDqXAW) and cl-8.richard.padel (gen 2, session_015gaHdaBHhiGkSDYWqQD3hU) go to cl-8.padel.conductor (session_015gaHdaMqSy6JLNaA8gS4iW). Handover: handover/2026-12-04__padel-agents-to-padel-conductor.json. I stay their parent until its receipt commit; after it I start no further generation of either.
 Switch done: cl-8.padel.conductor's receipt 3c3b604 (04:49:04 UTC, verified against its key). Both agents are its workers now; I start no further generation of either.
+
+## Conductor gen 4 (4 Dec, 11:18 UTC)
+Context check by gen 4: keeper gen 2 186k, vault-share gen 2 239k, email gen 2 120k; all idle, none past 300k.

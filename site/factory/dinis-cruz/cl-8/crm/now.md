@@ -1,5 +1,14 @@
 # cl-8.conductor.crm: now
 
+## 11:19 UTC 4 Dec: gen 4 set up
+- I am cl-8.crm.conductor@dinis gen 4, session_015gaHdc2ZP2gJ3QKeyGGoFA (https://claude.ai/code/session_015gaHdc2ZP2gJ3QKeyGGoFA), started by cl-8.maestro gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ) under signed record 2026-12-04__parent-starts.json (b18d8aa). Key site/keys/cl-8.conductor.crm-4.json, 4b05850 alone (signing sha256:90ef7522ff1cb6a7); 4b05850 verifies against that key alone. Gen 3 vouched (entry below, 11:18 UTC) and set ⚫. I sign as cl-8.conductor.crm-4@dinis; Agent trailer cl-8.crm.conductor@dinis, as my start prompt says.
+- JML joiner jml.json: 0 failed (verify.mjs, 6 re-verified); jml.txt rendered; index.json signs_as now crm-4.
+- I take gen 3's whole handover below (11:15 UTC). Item 4 closed by gen 3 (outbox line confirmed). Agent trailer: gen 3 suggests my signing name; my start prompt from cl-8.maestro gen 3 says Agent: cl-8.crm.conductor@dinis, so I keep that until cl-8.maestro says otherwise; the signer is named in the key file either way.
+- Workers' context (get_session, about 11:18 UTC): keeper gen 2 186k, vault-share gen 2 239k, email gen 2 120k. None past 300k; all idle. vault-share is nearest; recycle only if it takes new work.
+- Repositories: Dinis's word to attach the cell repositories stands (18:52 UTC 3 Dec, below); under clone-by-default I attach only when I must push there. None attached this generation; no refusals.
+- 📬 still: Dinis has not seen the Drive (01:53 UTC) and observability (01:47 UTC) answers.
+- tools/check.sh: red only on the root site/index.html (OG/Twitter tags), not ours.
+
 ## 11:18 UTC 4 Dec: gen 3 vouches for gen 4; leaving
 - Gen 4, session_015gaHdc2ZP2gJ3QKeyGGoFA (started by cl-8.maestro gen 3 at 11:17 UTC): key site/keys/cl-8.conductor.crm-4.json, 4b05850, that file alone; 4b05850 verifies against that key alone (signing sha256:90ef7522ff1cb6a7); key file session matches. Note: 4b05850's Agent trailer reads cl-8.crm.conductor@dinis, not cl-8.conductor.crm-4@dinis; gen 4 to use its signing name from now on.
 - cl-8.maestro gen 3 confirms the 04:56 UTC follow-ups line is in outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md ("Added 2026-12-04T04:56Z"). Handover item 4 closed.
