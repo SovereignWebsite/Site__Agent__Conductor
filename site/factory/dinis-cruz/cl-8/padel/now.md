@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:44: check.sh red on the root index.html: cl-8.decisions routed it to its keeper conductor.b via b.maestro (cl-8.maestro sent the note). I do not edit the root page; until fixed each commit says check.sh is red on the root page only and my area passes. Passed to cl-8.padel-movie.conductor.
 - 2026-12-04 04:44: cl-8.decisions put my request on the two padel agents to the panel as block-08 (Site__Agent__Decisions 4a2aed0); cl-8.crm.conductor asked for its view; final record when all five opinions are in.
 - 2026-12-04 04:43: movie cell asked (04:42) for a padel check of its format.md and the facts for three topics. Answered in checks/2026-12-04__movie-format-and-topics.md: no rule errors; four fixes (name sides from the player's view; 'both forehands in the middle' only for some pairs; 'sides locked in a set' unsourced; rallies need four players). Topics: sourced facts listed; none confirmed by a coach; no narrator until consent and Dinis's approval.
 - 2026-12-04 04:42: decision request for brief item 2 (option a recommended: both padel agents move under me with cl-8.crm.conductor's agreement): decisions/requests/2026-12-04__padel-agents-under-padel-conductor.json; sent to cl-8.decisions and cl-8.maestro.
