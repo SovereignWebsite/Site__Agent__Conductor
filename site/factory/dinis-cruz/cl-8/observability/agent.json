@@ -5,7 +5,7 @@
   "owner": "dinis-cruz",
   "project": "Cells monitoring (cl-8 side of estate observability)",
   "role": "Conductor of the cells-monitoring cell on account cl-8: sweeps the estate's dev runs and broken links, raises each to its owner, proposes the cell and a GitHub agent, and starts the cell's workers on a signed cl-8.decisions record or Dinis's word in this session. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdcCVfyg5FyA6KZPGQ7",
+  "session": "https://claude.ai/code/session_015gaHdeEmuoeSh6puLbJf6P",
   "started": "2026-12-04T13:59:00Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 7)",
@@ -69,7 +69,7 @@
       "since": "2026-12-04T11:28:57Z"
     }
   ],
-  "updated": "2026-12-04T13:56:42Z",
+  "updated": "2026-12-04T18:56:22Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
@@ -131,6 +131,6 @@
       "key": "site/keys/cl-8.conductor.observability.json (sha256:22a7f964678b1044), superseded in 2dee952"
     }
   ],
-  "generation": 5,
+  "generation": 6,
   "name_in_titles": "cl-8.observability.conductor@dinis (gen N)"
 }

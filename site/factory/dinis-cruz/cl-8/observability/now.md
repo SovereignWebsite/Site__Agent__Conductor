@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T18:55:02Z (times from date -u). State: active 🟢, gen 5 (session_015gaHdcCVfyg5FyA6KZPGQ7).
+Updated 2026-12-04T18:56:22Z (times from date -u). State: active 🟢, gen 6 (session_015gaHdeEmuoeSh6puLbJf6P).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T18:55:02Z (times from date -u). State: active 🟢, gen 5 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T18:56:22Z: gen 6 took over (session_015gaHdeEmuoeSh6puLbJf6P, started by cl-8.maestro gen 8). Key: gen 5 replaced the file in be85b93 (signature verified, signing sha256:0ce33287ce515000); gen 5 retired in b76b090; gen 5 ⚫ and archived. Cell: cl-8.observability gen 3 (session_015gaHde7kUx8dp29Y2KBW6z, recycles at 375k), cl-8.reporter gen 2 (session_015gaHdbqj1wc2TQpTRMjUJG; cd7560f local, held for cl-8.security review). cl-8.decisions is gen 8, session_015gaHdcFvZGPS1i6WRbZmhx.
 - 2026-12-04T18:55:02Z: Dinis (event 377c4389, gen 3's session, 18:53:40Z, read at source): recycle at 375k, not 250k. Gen 3 continues; gen 4 stood down and archived. cl-8.decisions gen 7 inactive; asked cl-8.maestro gen 8 to pass it on.
 - 2026-12-04T18:54:10Z: gen 5 at about 365k: ♻️, restart.md hand-over for gen 6; asked cl-8.maestro gen 8 to start it. Started cl-8.observability gen 4, session_015gaHddjkA2gJGbr43kJ4c4 (gen 3 at 276k).
 - 2026-12-04T14:58:59Z: cl-8.maestro is gen 8, session_015gaHddDA93qgsLf63rJ7Yk (key Site__Agent__Maestro site/keys/cl-8.maestro-gen8.json, 1beb824, signing sha256:e10bac92d92ae84a, checked by clone; parent gen 7 per get_session). I report there, one short message per batch.
