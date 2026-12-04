@@ -3,7 +3,7 @@
 Newest first, UTC.
 
 - 2026-12-04 04:40: set up. Told cl-8.maestro and cl-8.decisions (gen 3) my session id. Title "🟢 ⏳ 🧭 cl-8.padel.conductor@dinis (gen 1)": waiting on the movie cell's session id from cl-8.maestro.
-- 2026-12-04 04:41: padel-map.md written (first pass). Area, setup.json and jml.json written; listed in site/factory/index.json.
+- 2026-12-04 04:40: padel-map.md written (first pass). Area, setup.json and jml.json written; listed in site/factory/index.json.
 - 2026-12-04 04:39: read by shallow clone, no attach, no refusal: Site__Agent__Maestro (CLAUDE.md, my brief, the movie cell's brief, account-b padel cell and rules), Site__Agent__Decisions, Site__Agent__ABP, Site__Agent__CRM, Site__Sport__Padel, the three coach sites and the coach template.
 - 2026-12-04 04:38: key published, 171834e (signing sha256:469a1588a32cf71c); verifies against that key alone.
 - 2026-12-04 04:37: started by cl-8.maestro (gen 2) at Dinis's word (~04:34 UTC in its session); record parent-starts (Site__Agent__Decisions b18d8aa). Title "🟣 ▶️ 🧭 cl-8.padel.conductor@dinis".
