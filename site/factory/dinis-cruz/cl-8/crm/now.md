@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 04:07 UTC 4 Dec: 2b shown; by_id follow-up, then slice 3
+- cl-8.maestro's outbox note now covers slice 2b.
+- My call (it only narrows): cl-8.crm.vault-share first makes edit and delete need a matching by_id; items with no by_id become read-only (branch work/crm.vault-share.byid). Then slice 3, https refs (escaped, noopener, never fetched). Told cl-8.security the name-match point is being closed by narrowing.
+
 ## 04:06 UTC 4 Dec: slice 2b on dev
 - Landed by the keeper: edit, recoverable delete and restore for comments, blockers and call requests (1f037cf, site/app c18f1cb), reviewed against the record's item 2, all checks green. Requesters' note crm/notes/2026-12-04-pages-slice-2b-comments.md; outbox line asked of cl-8.maestro.
 - For the CRM ontologist (cl-4.crm.ontologist, by repository): crm.comment/1's "never edited" rule is changed in its doc comment only, no schema change, as the record asks.
