@@ -47,7 +47,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "up 15:05 UTC: key signing sha256:6e47b5778b427258 (Site__Agent__AWS edf844f, Site__Platform__AWS 98210ba); area and JML f24cb36 (19 checks, 0 failed); design Site__Platform__AWS f52fd4f docs/lambda/cl-8-wayback.md; waiting on Dinis's four answers"
+      "state": "active (the one kept, pending Dinis's confirmation): no new builds or deploys; keeps its Lambda design in sync with the other accounts' Lambda design"
     },
     {
       "agent": "cl-8.aws.iam@dinis",
@@ -55,7 +55,7 @@
       "role": "identity and access: a second Google identity into AWS, then managing users; beside iam.aws.a and security.aws.a",
       "brief": "briefs/cl-8.aws.iam.md (9d96608)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "session 3 started by me 15:44 UTC at Dinis's word, Site__Agent__AWS as source, setup in one go without waiting; key to be cl-8.aws.iam-3",
+      "state": "pausing 02:17 UTC 4 Dec at Dinis's word (strategy to be clarified); saves state, title \u26aa \u23f8\ufe0f",
       "previous_sessions": [
         "https://claude.ai/code/session_015gaHdcGPLcxEsmA31PCVLd: state saved 121b21a; renamed \"[archived] ...\" and archived by cl-8.maestro at Dinis's word ~15:39 UTC; its key to be retired by the successor",
         "https://claude.ai/code/session_015gaHdaUWntkFBAo8h7sovE: started with Site__Platform__AWS as source (my mistake), waited for Dinis's go, nothing pushed (unpushed_work false); renamed \"[archived] cl-8.aws.iam@dinis (2), now cl-8.aws.iam@dinis (3)\" and archived by me 15:45 UTC"
@@ -67,12 +67,12 @@
       "role": "security for the AWS site, first: user management on OAuth over AWS (rules, IAM, GitHub permissions), with cl-8.aws.iam; beside security.aws.a",
       "brief": "briefs/cl-8.aws.security.md (d330662)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "up 15:32 UTC: key Site__Agent__AWS 625e7f7 and Site__Platform__AWS 194516a; area and JML; threat model draft Site__Agent__AWS 5fb3af2; no refusals; waiting on Dinis"
+      "state": "pausing 02:17 UTC 4 Dec at Dinis's word (strategy to be clarified); saves state, title \u26aa \u23f8\ufe0f"
     }
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "active",
+  "state": "active; cell paused except cl-8.aws.lambda (Dinis, ~02:16 UTC 4 Dec)",
   "waiting_on": [
     {
       "what": "the rest of Dinis's 14:58 message (ended on \"And\"); his word on any further cl-8 AWS roles",
@@ -90,5 +90,5 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-03T15:45Z"
+  "updated": "2026-12-04T02:17Z"
 }
