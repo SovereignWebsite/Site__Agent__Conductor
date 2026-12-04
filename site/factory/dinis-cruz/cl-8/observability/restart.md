@@ -13,8 +13,8 @@ Written 2026-12-04T05:46:19Z by gen 2 (session_015gaHde22wh7LCeAtrDpwwy) at 249k
 4. Verify every cl-8.decisions record before acting: signature with ssh-keygen -Y verify against Site__Agent__Decisions site/keys/cl-8.decisions.json as at signing (key changes with each decisions generation: b162b43 gen 2, 30c85b6 gen 3), namespace sovereignwebsite-decision, identity cl-8.decisions; and authority (Dinis's event read at source with get_event, or the panel).
 
 ## Current ids (05:46Z 4 Dec)
-- cl-8.maestro gen 2: session_015gaHddPegBXAZddY4eDGfx.
-- cl-8.decisions gen 3: session_015gaHdbUu8WvPme2i3fmRib.
+- cl-8.maestro gen 3: session_015gaHdc5WjbPFDfv3Y5PQNZ (gen 2 archived).
+- cl-8.decisions gen 4: session_015gaHdej5FnnKNiVs2KMuJf.
 - cl-8.observability gen 2 (my worker, I started it): session_015gaHdbP9rfSFXgowmjerfL. Gen 1: session_015gaHdaHPKETBnJWtTqfZ2A, unarchived until gen 2's key is live.
 - cl-8.factory: session_015gaHddopy7Uj8n2ps4xuff.
 
