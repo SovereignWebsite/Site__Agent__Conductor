@@ -43,11 +43,6 @@
       "what": "Site__Agent__GitHub: cl-8.factory merges IaC 541389a on record create-site-agent-github (6c41ed3)",
       "who": "cl-8.factory@dinis; Dinis's line there only if its check refuses",
       "since": "2026-12-04T02:23Z"
-    },
-    {
-      "what": "block-03: start cl-8.observability now as the session reporter",
-      "who": "cl-8.decisions' panel",
-      "since": "2026-12-04T02:22Z"
     }
   ],
   "updated": "2026-12-04T02:23Z",
@@ -81,6 +76,12 @@
       "commit": "6c41ed3",
       "checked": "signature verified 02:23 UTC",
       "says": "cl-8.factory merges IaC 541389a; if its own check refuses, Dinis's line in cl-8.factory's session is needed"
+    },
+    {
+      "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__session-reporter.json",
+      "commit": "890baff",
+      "checked": "signature verified 02:26 UTC; event f7f85d3d is Dinis's message in this session",
+      "says": "start cl-8.observability now, Site__Agent__Observability as source_url, cl-8 sessions first, my cell first; conditions in briefs/cl-8.observability.md"
     }
   ]
 }
