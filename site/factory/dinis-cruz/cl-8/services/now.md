@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:50Z: signed delegation checked
+- cl-8.decisions gen 9 record 2026-12-04__services-conductor-starts-agents (Site__Agent__Decisions eb9b4b4): the services conductor may start the research agent and its cell's agents, asking for each agent's repository. Checked: .sig verifies against site/keys/cl-8.decisions.json (Good "sovereignwebsite-decision"); authority dinis-direct, event c49eb437 at 19:22:23Z, the same words I read at source. In force for me. In practice I am at depth 8 of 8, so starts still go through cl-8.maestro (restart.md standing practice).
+- Pipeline refresh cf5dd88 (18 items). Examples asked to move F-0004 status.json to making. Padel hand-over crack (50b4b28 unpushed) passed to the maestro.
+
 ## 2026-12-04 19:45Z
 - Dinis in gen 2's session, event 6d2ec5ee-ba9e-426d-b2fe-87341cb287ba (19:21:52Z): "those videos are cool, but they're already approved ... we already approved and published those videos. What else stays to be done?" Agile films question closed; examples to record in F-0005.
 - Dinis, event c49eb437-0b93-4c60-9822-949224e832ef (19:22:23Z): "can you start the research? You're a conductor. You can start this". Already started: cl-8.services.research gen 2, session_015gaHddGc1aVRRb23PMKzNn (cl-8.maestro gen 8, me as parent).
