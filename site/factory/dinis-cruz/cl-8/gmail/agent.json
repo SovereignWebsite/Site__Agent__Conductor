@@ -33,14 +33,26 @@
     "basis": "Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-and-cell-repos.json (374bdda) action 2"
   },
   "alongside": "cl-8.conductor.crm@dinis, where Gmail meets the CRM (context: site/factory/dinis-cruz/cl-1/conductor.crm/decisions/google-in-the-crm.md)",
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-8.mail.gmail@dinis",
+      "session": "https://claude.ai/code/session_015gaHdcRUHrKxkorkTftf2W",
+      "role": "answers cl-8.crm.email's two Gmail-side questions; code and docs only",
+      "brief": "briefs/cl-8.mail.gmail.md (2eedaa8)",
+      "repos": "Site__Agent__Mail (source, push dev, own area); others by shallow clone",
+      "authority": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json (0ac6bcf)",
+      "lifetime": "until both answers are handed to cl-8.crm.email, or 2026-12-08T13:00Z",
+      "state": "started 2026-12-04T03:09Z"
+    }
+  ],
   "state": "active",
   "waiting_on": [
     {
-      "what": "start cl-8.gmail.worker@dinis (record action 1): held until block-05 is underwritten by all five panel agents, or Dinis's word here",
-      "who": "cl-8.decisions@dinis and its panel; or Dinis Cruz in this session",
-      "since": "2026-12-04T03:08Z"
+      "what": "cl-8.mail.gmail's answers handed to cl-8.crm.email",
+      "who": "cl-8.mail.gmail@dinis",
+      "since": "2026-12-04T03:09Z"
     }
   ],
-  "updated": "2026-12-04T03:08Z"
+  "updated": "2026-12-04T03:10Z",
+  "push_conditions": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2: Site__Tool__Google__Gmail cl-8 area and docs only; sign-in, scopes, tokens, sending, signoff, CSP to the panel with a security review; AgileCell__Tool__Gmail dev, own area and cell working paths, no .github or settings; no contact data or message content; no paid-service credentials in workflows"
 }
