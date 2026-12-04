@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "AWS Platform (aws.platform.sovereignweb.site)",
   "role": "Conductor of the AWS cell on account cl-8: routes Dinis Cruz's AWS asks to the cell, decides the order, lands the cell's work through the keeper, brings back status, decisions and links. Starts the sessions inside the cell, only on Dinis's word in this session.",
-  "session": "https://claude.ai/code/session_015gaHdeQDC5PR1nZiS9cSMY",
-  "started": "2026-12-04T11:16Z",
-  "started_by": "cl-8.maestro@dinis gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ), signed record 2026-12-04__parent-starts",
+  "session": "https://claude.ai/code/session_015gaHdcJPtHHKNwrCtitCpD",
+  "started": "2026-12-04T13:20Z",
+  "started_by": "cl-8.maestro@dinis gen 6 (session_015gaHdd9iXPgri233uMHsqM), signed record 2026-12-04__parent-starts (b18d8aa)",
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session; and signed cl-8.decisions records (CLAUDE.md rule). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.conductor.aws.json (this repository, 27e4b46, Owner override under 2026-12-04__key-replacement-by-design)",
-    "fingerprint": "sha256:eb1b302ed0264c9f",
-    "signing_fingerprint": "sha256:0179c198f7805549",
-    "note": "A session key: it ends with this session. Gen 2's key site/keys/cl-8.conductor.aws@dinis.json superseded in 39401fa."
+    "where": "site/keys/cl-8.conductor.aws.json (this repository, 6b48203, Owner override under 2026-12-04__key-replacement-by-design)",
+    "fingerprint": "sha256:7d597393add19c6d",
+    "signing_fingerprint": "sha256:0f0a61df58624ab3",
+    "note": "A session key: it ends with this session. Gen 3's entry kept at site/keys/retired/cl-8.conductor.aws-gen3.json."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
@@ -140,30 +140,22 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 2 handing over to gen 3",
+  "state": "gen 4 set up; cell resumed (record aws-pause-lift): 1 OAuth access (iam gen 5, security gen 2), 2 DNS for sovereignweb.org/.ai (iam drafts, security reviews), 3 send.sgit.ai Lambdas (lambda gen 3 with cl-8.send.conductor)",
   "waiting_on": [
     {
-      "what": "the rest of Dinis's 14:58 message (ended on \"And\"); his word on any further cl-8 AWS roles",
-      "who": "Dinis Cruz, in this session",
-      "since": "2026-12-03T14:59Z"
+      "what": "send-dns, dns-org-ai, aws-oauth-focus, aws-platform-push (Site__Platform__AWS under Repositories in the environment settings)",
+      "who": "Dinis Cruz, in cl-8.maestro gen 6's session",
+      "since": "2026-12-04T13:20Z"
     },
     {
-      "what": "the cell repository AgileCell__Platform__AWS (name Dinis's)",
-      "who": "cl-8.factory@dinis",
-      "since": "2026-12-03T14:51Z"
-    },
-    {
-      "what": "AWS credentials that work (the container's AWS_* are placeholders)",
+      "what": "no DNS change, deploy or spend until Dinis gives his word on the exact list",
       "who": "Dinis Cruz",
-      "since": "2026-12-03T14:51Z"
+      "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T13:20Z",
-  "successor": {
-    "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
-    "signing_fingerprint": "sha256:84ea569e87806cf8"
-  },
-  "generation": 3,
+  "updated": "2026-12-04T13:22Z",
+  "successor": null,
+  "generation": 4,
   "generations": [
     {
       "gen": 1,
@@ -187,7 +179,14 @@
       "started_by": "cl-8.maestro gen 3",
       "key": "27e4b46 (signing sha256:0179c198f7805549)",
       "to": "2026-12-04T13:20Z",
-      "left": "about 272k tokens; hand-over in now.md; key superseded; to be archived by cl-8.maestro gen 6"
+      "left": "about 272k tokens; hand-over in now.md; key superseded 29d91e5; to be archived by cl-8.maestro gen 6 after gen 4's first own commit verifies"
+    },
+    {
+      "gen": 4,
+      "session": "https://claude.ai/code/session_015gaHdcJPtHHKNwrCtitCpD",
+      "from": "2026-12-04T13:20Z",
+      "started_by": "cl-8.maestro gen 6",
+      "key": "6b48203 (signing sha256:0f0a61df58624ab3)"
     }
   ],
   "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"

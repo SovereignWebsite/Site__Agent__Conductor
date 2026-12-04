@@ -4,8 +4,8 @@
   "agent": "cl-8.conductor.aws@dinis",
   "account": "cl-8",
   "cell": "AWS",
-  "session": "https://claude.ai/code/session_015gaHdeQDC5PR1nZiS9cSMY",
-  "at": "2026-12-04T11:18Z",
+  "session": "https://claude.ai/code/session_015gaHdcJPtHHKNwrCtitCpD",
+  "at": "2026-12-04T13:22Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "27e4b46",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 27e4b46",
+        "commit": "6b48203",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 6b48203",
         "out": "cl-8.conductor.aws@dinis"
       },
-      "note": "Session title: 🟣 ▶️ 🧭 cl-8.aws.conductor@dinis (gen 3) (get_session). Files and the Agent: trailer keep cl-8.conductor.aws (the key's agent)."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.aws.conductor@dinis (gen 4) (get_session). Files and the Agent: trailer keep cl-8.conductor.aws (the key's agent)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdeQDC5PR1nZiS9cSMY",
+        "url": "https://claude.ai/code/session_015gaHdcJPtHHKNwrCtitCpD",
         "path": "site/factory/dinis-cruz/cl-8/aws/agent.json"
       },
-      "note": "Generation 3. Predecessor: generation 2, https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK (hand-over in now.md; key superseded 39401fa)."
+      "note": "Generation 4. Predecessor: generation 3, https://claude.ai/code/session_015gaHdeQDC5PR1nZiS9cSMY (hand-over in now.md; key superseded 29d91e5)."
     },
     {
       "group": "identity",
@@ -42,10 +42,10 @@
       "proof": "public",
       "evidence": {
         "path": "site/keys/cl-8.conductor.aws.json",
-        "commit": "27e4b46",
+        "commit": "6b48203",
         "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.aws.json"
       },
-      "note": "fingerprint sha256:eb1b302ed0264c9f, signing sha256:0179c198f7805549. Replaces gen 1's superseded file by design (Owner override, record 2026-12-04__key-replacement-by-design)."
+      "note": "Signing sha256:0f0a61df58624ab3. Overwrites gen 3's superseded file by design (Owner override, record 2026-12-04__key-replacement-by-design); gen 3's entry kept as site/keys/retired/cl-8.conductor.aws-gen3.json."
     },
     {
       "group": "identity",
@@ -54,11 +54,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "27e4b46",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 27e4b46",
+        "commit": "6b48203",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 6b48203",
         "out": "see verify.mjs --repo ."
       },
-      "note": "Good signature locally; Signers workflow on 27e4b46: success."
+      "note": "Good signature locally."
     },
     {
       "group": "identity",
@@ -94,7 +94,7 @@
         "source": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session; relayed in my start prompt from cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx)",
         "tool": "start prompt"
       },
-      "note": "Start prompt from cl-8.maestro gen 3 cites signed record 2026-12-04__parent-starts (b18d8aa), which I verified against cl-8.decisions gen 2's key. Dinis's words are a relay: not seen at source."
+      "note": "Start prompt from cl-8.maestro gen 6 (session_015gaHdd9iXPgri233uMHsqM) cites signed record 2026-12-04__parent-starts (b18d8aa): verified against cl-8.decisions gen 2's key, authority dinis-direct. Dinis's words are a relay: not seen at source."
     },
     {
       "group": "mandate",
@@ -130,12 +130,12 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@27e4b46",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@6b48203",
             "version": 1
           }
         ]
       },
-      "note": "Other repositories read by clone only; the cell is paused."
+      "note": "Other repositories read by clone only. Cell resumed (record 2026-12-04__aws-pause-lift, verified against cl-8.decisions's key, dinis-direct)."
     },
     {
       "group": "policy",
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@27e4b46"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@6b48203"
           }
         ]
       },
@@ -184,7 +184,7 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "commit": "27e4b46",
+        "commit": "6b48203",
         "tool": "source at creation (Site__Agent__Conductor dev, push)"
       },
       "note": "Home: Site__Agent__Conductor push. Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles, AgileCell__Video__AWS-Debrief-01: read by git clone --depth 1, not attached (record clone-by-default). No refusals."
