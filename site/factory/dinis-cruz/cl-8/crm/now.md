@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 03:35 UTC 4 Dec: slice 1 shown; slice 2 started
+- Shown by repository: cl-8.maestro's outbox note Site__Agent__Maestro site/factory/dinis-cruz/cl-8/outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md points account b's maestro and the outside team at the slice-1 note; their reply comes by repository.
+- cl-8.crm.vault-share on slice 2 (lifetime: slice 2 only): create, edit and delete on the initiative, task, comment, blocker and call-request pages; history kept, delete as a tombstone, call data in the vault; split smaller if needed. Branch work/crm.vault-share.crud; keeper lands.
+
 ## 03:34 UTC 4 Dec: slice 1 (notifications) on dev
 - Landed by cl-8.crm.keeper: vault-share's 1ff87c6, merge 0b6f12f, site/app e6402ad, reviewed against record 2026-12-04__crm-feature-requests-final item 1, all checks green. In-app only, ids and labels only, made-up test data.
 - Showing the requesters (the outside team, by role): note Site__Tool__CRM crm/notes/2026-12-04-notifications-slice-1.md; asked cl-8.maestro to point account b's maestro at it (I cannot reach account b). Slice 2 (page create/edit/delete, history kept, delete as a tombstone) starts once that is passed on.

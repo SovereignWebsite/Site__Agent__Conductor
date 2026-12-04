@@ -51,7 +51,7 @@
       "role": "users share and use vaults between them; WebSummit contacts vault first",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "03:19 UTC 4 Dec: on slice 1 of the outside team's feature requests (in-app notifications), under signed record 2026-12-04__crm-feature-requests-final (b07155c); lifetime: slice 1 until landed and shown"
+      "state": "03:35 UTC 4 Dec: slice 1 (notifications) landed 0b6f12f and shown; on slice 2 (page create/edit/delete, history kept, tombstones), lifetime slice 2 only"
     },
     {
       "agent": "cl-8.crm.email@dinis",
@@ -87,7 +87,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T03:27Z",
+  "updated": "2026-12-04T03:35Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
