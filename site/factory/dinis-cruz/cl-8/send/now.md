@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 15:36Z: new-region deploy questions from cl-8.aws.lambda gen 4
+- cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8): Dinis (~15:29Z, cl-8.aws.iam's session, relayed, not yet read by me) asked to map SG/Send's deployment for a new region plus the API for send.sgit.ai; draft resources in send-sgit-lambdas.md section 5 (Site__Agent__AWS 4cb0613).
+- Answered from SG/Send dev 522192c: (1) container image if Admin can be one, else zip as today plus the deps bucket; (2) public-vault bucket not in v1 (optional in code, sgit public vaults, not file transfer); (3) CACHE__SERVICE__BUCKET_NAME is the Admin cache store: namespaces tokens and analytics; needed for pay per use, so in v1, Admin role only.
+
 ## 2026-12-04 14:59Z: cl-8.maestro is now gen 8
 - Report to session_015gaHddDA93qgsLf63rJ7Yk, one short message per batch. Checked: key site/keys/cl-8.maestro-gen8.json at 1beb824 (Site__Agent__Maestro) names that session; commit trailer Agent cl-8.maestro-gen8@dinis.
 
