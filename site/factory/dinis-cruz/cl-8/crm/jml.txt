@@ -1,6 +1,6 @@
-**JML joiner: cl-8.conductor.crm-4@dinis**
+**JML joiner: cl-8.conductor.crm-5@dinis**
 
-cl-8, 2026-12-04T11:19Z
+cl-8, 2026-12-04T14:05Z
 
 12 of 19 done, 5 partial, 0 missing, 2 n/a.
 
@@ -32,7 +32,7 @@ cl-8, 2026-12-04T11:19Z
 **Repositories** 0/1
 
 - 🟠 repos
-  - Site__Agent__Conductor push (pushed 4b05850). Others read by git clone --depth 1 (record clone-by-default). Dinis's word to attach the cell repositories stands (now.md 18:52 UTC 3 Dec); I attach only when I must push there.
+  - Site__Agent__Conductor push (pushed 6b27a4a). Others read by git clone --depth 1 (record clone-by-default). Dinis's word to attach the cell repositories stands (now.md 18:52 UTC 3 Dec); I attach only when I must push there.
 
 **Access** 4/5
 
