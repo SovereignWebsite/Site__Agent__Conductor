@@ -4,10 +4,10 @@
   "agent": "cl-8.conductor.observability@dinis",
   "account": "cl-8",
   "cell": "Cells monitoring",
-  "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
-  "at": "2026-12-04T02:04Z",
+  "session": "https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui",
+  "at": "2026-12-04T05:48:52Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "",
+  "change": "Generation 3 joiner. Predecessor: gen 2, https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy (handover c2bde75, de09088, at 249k). Started by cl-8.maestro gen 2 on record 2026-12-04__parent-starts (Site__Agent__Decisions b18d8aa). Key handed over by gen 2 in c60e8a4.",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "236aa00",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 236aa00",
+        "commit": "this commit",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)'",
         "out": "cl-8.conductor.observability@dinis"
       },
-      "note": "Session title: 🟣 ▶️ conductor.observability 🧭 cl-8.conductor.observability (set_session_title)."
+      "note": "Session title: 🟣 ⏳ 🧭 cl-8.observability.conductor@dinis (gen 3); Agent: trailer stays cl-8.conductor.observability@dinis (key file name)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+        "url": "https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui",
         "path": "site/factory/dinis-cruz/cl-8/observability/agent.json"
       },
-      "note": "First session of this agent; no predecessor."
+      "note": "Gen 3; predecessor gen 2 session_015gaHde22wh7LCeAtrDpwwy; gen 1 session_015gaHdaTBfP1hCsVzgMLbdX."
     },
     {
       "group": "identity",
@@ -41,10 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.conductor.observability.json",
-        "commit": "236aa00"
+        "commit": "c60e8a4",
+        "path": "site/keys/cl-8.conductor.observability@dinis.json",
+        "signing_fingerprint": "sha256:e70fa75e9659065d"
       },
-      "note": "fingerprint sha256:22a7f964678b1044, signing sha256:25ec1a5cff4026f9. A session key."
+      "note": "Replaced by gen 2 in one commit signed by gen 2's key (verified by me with ssh-keygen against the file at c60e8a4^)."
     },
     {
       "group": "identity",
@@ -53,9 +54,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "236aa00",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 236aa00",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:GmjX7hK+qDjIoxdFc6A0jWoMCKOXEKoXVd9nK0WjYz8"
+        "commit": "this commit",
+        "cmd": "git verify-commit with site/keys/cl-8.conductor.observability@dinis.json as allowed signers"
       },
       "note": ""
     },
@@ -212,5 +212,6 @@
       "evidence": {},
       "note": "None yet: workers start on a signed record or Dinis's word."
     }
-  ]
+  ],
+  "generation": 3
 }

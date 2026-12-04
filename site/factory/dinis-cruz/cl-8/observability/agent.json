@@ -5,22 +5,22 @@
   "owner": "dinis-cruz",
   "project": "Cells monitoring (cl-8 side of estate observability)",
   "role": "Conductor of the cells-monitoring cell on account cl-8: sweeps the estate's dev runs and broken links, raises each to its owner, proposes the cell and a GitHub agent, and starts the cell's workers on a signed cl-8.decisions record or Dinis's word in this session. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy",
-  "started": "2026-12-04T02:02Z",
+  "session": "https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui",
+  "started": "2026-12-04T05:48:52Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis",
-    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-    "basis": "Dinis, 4 Dec 2026 ~02:01 UTC, in cl-8.maestro's session: \"do we have a GitHub agent, which I think we should add to that observability and that sort of status agent, because I think we need that cell now ... In fact, we need a cell for cells monitoring, right?\""
+    "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
+    "basis": "signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
   },
   "reports_to": "cl-8.maestro@dinis",
   "works_alongside": "b.maestro's estate observability cell AgileCell__Observability__Estate (estate.b, reporter.b), and cl-8.observability@dinis (Site__Agent__Observability), per cl-8.decisions record 2026-12-04__estate-liaison",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.observability@dinis.json (this repository, 88e53fc)",
-    "fingerprint": "sha256:acbb51a68c7146cf",
-    "signing_fingerprint": "sha256:bf1bc7a1f9104c94",
-    "note": "A session key: it ends with this session. Full agent id file name, since the short name holds session 1's superseded key."
+    "where": "site/keys/cl-8.conductor.observability@dinis.json (this repository, c60e8a4)",
+    "fingerprint": "sha256:ccee662dbd97309c",
+    "signing_fingerprint": "sha256:e70fa75e9659065d",
+    "note": "A session key: it ends with this session. Handed over by gen 2 in one commit signed by its key."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -48,7 +48,7 @@
       ]
     }
   ],
-  "state": "active (gen 2); recycling at 249k, restart.md for gen 3",
+  "state": "active (gen 3)",
   "waiting_on": [
     {
       "what": "Site__Agent__GitHub: cl-8.factory merges IaC 541389a on record create-site-agent-github (6c41ed3)",
@@ -56,7 +56,7 @@
       "since": "2026-12-04T02:23Z"
     }
   ],
-  "updated": "2026-12-04T05:46:19Z",
+  "updated": "2026-12-04T05:48:52Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
@@ -95,12 +95,14 @@
       "says": "start cl-8.observability now, Site__Agent__Observability as source_url, cl-8 sessions first, my cell first; conditions in briefs/cl-8.observability.md"
     }
   ],
-  "successor": {
-    "session": "https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy",
-    "started": "2026-12-04T03:06:32Z",
-    "why": "recycle at 329k tokens (record no-auto-compaction)"
-  },
   "previous_sessions": [
+    {
+      "session": "https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy",
+      "from": "2026-12-04T03:07Z",
+      "to": "2026-12-04T05:48:52Z",
+      "why": "recycled at 249k tokens (record no-auto-compaction)",
+      "key": "replaced by gen 3's key in c60e8a4"
+    },
     {
       "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
       "from": "2026-12-04T02:02Z",
@@ -108,5 +110,7 @@
       "why": "recycled at 329k tokens (record 2026-12-04__no-auto-compaction, Site__Agent__Decisions 062a395)",
       "key": "site/keys/cl-8.conductor.observability.json (sha256:22a7f964678b1044), superseded in 2dee952"
     }
-  ]
+  ],
+  "generation": 3,
+  "name_in_titles": "cl-8.observability.conductor@dinis (gen N)"
 }

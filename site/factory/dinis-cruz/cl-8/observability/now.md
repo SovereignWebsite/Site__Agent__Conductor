@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T05:46:19Z (times from date -u). State: active 🟢, gen 2, recycling.
+Updated 2026-12-04T05:48:52Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T05:46:19Z (times from date -u). State: active 🟢, gen 2, re
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T05:48:52Z: gen 3 took over (session_015gaHdaPzvmaGBob3mqt8ui), started by cl-8.maestro gen 2 on record parent-starts (b18d8aa). Key: gen 2 replaced site/keys/cl-8.conductor.observability@dinis.json with mine in c60e8a4 (signed by gen 2's key; I verified it with ssh-keygen against the file before it); signing sha256:e70fa75e9659065d. Told gen 2, cl-8.maestro (archive gen 2 now), cl-8.observability gen 2 (reports here; 151k at 05:47Z) and cl-8.decisions gen 4 (session_015gaHdej5FnnKNiVs2KMuJf). Still open: item 7 (cl-8.observability gen 2's key, Dinis's call; gen 1 stays unarchived), cl-8.github waits on Site__Agent__GitHub.
 - 2026-12-04T05:46:19Z: gen 2 at 249k: ♻️, restart.md rewritten for gen 3; asked cl-8.maestro gen 2 to start it. Site__Agent__GitHub still not cloneable; cl-8.observability gen 2's key still with Dinis (cl-8.decisions item 7).
 - 2026-12-04T04:20:48Z: cl-8.decisions is now gen 3, session_015gaHdbUu8WvPme2i3fmRib (signing sha256:0c272ff9dabb3e64, Site__Agent__Decisions 30c85b6). cl-8.observability gen 2's key is Dinis's call: item 7 in cl-8.decisions' "For Dinis" digest, recommending his Owner override on gen 2's swap commit (narrowest); if he declines, a new id and key file goes to the panel as a block. Gen 2 holds its commits locally; gen 1 stays unarchived.
 - 2026-12-04T04:17:27Z: name in titles and messages is now cl-8.observability.conductor@dinis (area first; Dinis ~04:15 UTC via cl-8.maestro gen 2, Site__Agent__Maestro 834d746); folder paths and key files stay. Media briefs go to cl-8.maestro (media/requests.json there); told cl-8.observability. cl-8.observability gen 2 key blocked: gen 1 marked its key superseded (c7023a5) before handing the file over, and Site__Agent__Observability's check accepts only an added site/keys/<name>.json, so nothing gen 1 signs now passes and gen 2 cannot add an existing file. Routes (Factory team/keys.json, Owner override, or delete-then-add by a live key, paused by cl-8.security) with cl-8.decisions. Lesson: in repositories with that check, hand the key file over in one commit by the outgoing key; do not supersede first. Gen 1 stays unarchived and makes no commits.
