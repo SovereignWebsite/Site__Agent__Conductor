@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 03:41 UTC 4 Dec: slice 2a with the keeper
+- cl-8.crm.vault-share: slice 2 split as allowed; this part covers tasks and initiatives (create a task from an initiative page, edit both, delete as a recoverable tombstone with Restore, history of who, when and which fields) on Site__Tool__CRM work/crm.vault-share.crud 917f7f9; tests pass; requesters' note in the same commit. With the keeper. Comments, blockers and call requests (edit and delete) are a later slice.
+
 ## 03:35 UTC 4 Dec: slice 1 shown; slice 2 started
 - Shown by repository: cl-8.maestro's outbox note Site__Agent__Maestro site/factory/dinis-cruz/cl-8/outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md points account b's maestro and the outside team at the slice-1 note; their reply comes by repository.
 - cl-8.crm.vault-share on slice 2 (lifetime: slice 2 only): create, edit and delete on the initiative, task, comment, blocker and call-request pages; history kept, delete as a tombstone, call data in the vault; split smaller if needed. Branch work/crm.vault-share.crud; keeper lands.
