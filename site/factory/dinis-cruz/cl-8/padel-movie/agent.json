@@ -38,15 +38,27 @@
   },
   "reference": "Dinis's SG/Send screen recording (64.5 s, 1290x2796, HEVC 60 fps, with audio) of a third party's AI-made Instagram reel. Downloaded to this session's scratchpad only; never committed, never re-posted; the token is in the start prompt only.",
   "setup": "setup.json",
-  "state": "set up; first work started (format.md)",
+  "state": "set up; format.md draft 1; script 01 drafted (facts unchecked); video 01 draft 1 rendered (silent, scratchpad only)",
   "waiting_on": [
-    {"who": "cl-8.padel.conductor@dinis", "what": "facts check of format.md beats and of the three script topics", "since": "2026-12-04T04:45Z"}
+    {
+      "who": "cl-8.padel.conductor@dinis",
+      "what": "facts check of format.md beats and of the three script topics",
+      "since": "2026-12-04T04:45Z"
+    }
   ],
   "title": "🟣 ▶️ 🎬 cl-8.padel-movie.conductor@dinis",
   "generation": 1,
   "generations": [
-    {"gen": 1, "session": "https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA", "started": "2026-12-04T04:37Z", "started_by": "cl-8.maestro@dinis (gen 2)"}
+    {
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA",
+      "started": "2026-12-04T04:37Z",
+      "started_by": "cl-8.maestro@dinis (gen 2)"
+    }
   ],
-  "agent_generations": {"note": "Agents I start as parent (only with a record or Dinis's word).", "list": []},
-  "updated": "2026-12-04T04:45Z"
+  "agent_generations": {
+    "note": "Agents I start as parent (only with a record or Dinis's word).",
+    "list": []
+  },
+  "updated": "2026-12-04T04:51Z"
 }

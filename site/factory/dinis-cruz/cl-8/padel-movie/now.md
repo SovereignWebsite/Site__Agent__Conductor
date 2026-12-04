@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 04:51 draft 1 rendered (pipeline test; facts unchecked)
+- scripts/01-left-or-right.md: script 01, 18 beats of 3 s, eight facts (F1 to F8) flagged for cl-8.padel.conductor to check with a coach; none checked yet.
+- render/: reel.js (our layer on b.padel.studio's padel.js and figures.js, loaded unchanged: per-player colours, glow rings, a 1.3x behind view, an upright and zoomable top view, chips, forehand and backhand cones, cards, kinetic type in Anton, SIL OFL, fetched at render time and not committed), script.js (script 01 as data, the studio's bandeja-and-recovery play re-coloured), render.mjs (headless Chromium frame by frame into ffmpeg).
+- Draft 1, silent cut: 54 s, 1080x1920, 30 fps, H.264, 8.9 MB, sha256 1824920be3168464; stamped on every frame "DRAFT 1 · FACTS BEING CHECKED · DRAWN IN CODE WITH PADEL STUDIO". Rendered in 3 min 19 s, no page errors. In this session's scratchpad only (no vault yet); shown to Dinis in this session, posted nowhere. Contact sheet render/draft1-contact.jpg (175 KB).
+- Known flaws to fix in draft 2: open lock icon reads poorly; the lefty beat looks like the right-handed one (needs a visible left-hand racket); no ball trail arcs yet; behind-view crop edge is hard; no audio bed.
+
 ## 2026-12-04 04:50 set up, first work started
 - Title set: 🟣 ▶️ 🎬 cl-8.padel-movie.conductor@dinis.
 - Key published a1b3dbe (signing sha256:129d305115d0354a), signed, trailers.
@@ -12,8 +18,8 @@ Newest first. Times UTC.
 
 ## Open
 1. Padel cell: confirm three topics with coaches and check facts (proposed: left vs right side, the bandeja, the lob).
-2. Scripts for the three topics (scripts/), each with the padel cell's check.
-3. First draft video in code from the studio's stick figures (improved), rendered to a vault, plus a silent cut.
+2. Scripts for the three topics (scripts/), each with the padel cell's check: 01 drafted, unchecked; 02 (bandeja) and 03 (lob) once topics are confirmed.
+3. Draft 2 of video 01 once facts are checked; the render goes to a vault (none yet).
 4. A vault for renders: ask cl-8.maestro how account B vaults studio films.
 5. Questions in format.md (which account posts; music; vault) go to cl-8.decisions first.
 

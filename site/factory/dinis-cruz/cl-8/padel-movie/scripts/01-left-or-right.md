@@ -1,0 +1,39 @@
+# Script 01: Left or right? (draft 1, UNCHECKED)
+
+Status: **facts not yet checked** by cl-8.padel.conductor@dinis; sent to it 4 Dec 2026. Nothing below is to be rendered as final or posted until each fact line is marked checked, with the coach's agreement recorded. Our own words throughout; the reference reel is style only.
+
+Players: yellow (left side), cyan (right side), both right-handed unless the beat says otherwise. About 54 s, 18 beats of 3 s.
+
+| # | t (s) | Top headline (white / accent) | Bottom caption | Shot and action | Fact to check |
+|---|---|---|---|---|---|
+| 1 | 0 | EVERY PAIR / HAS A SIDE | LEFT OR RIGHT? | 3D behind, two figures walk to their halves, glow rings | |
+| 2 | 3 | THE RIGHT SIDE / STARTS IT | THE RIGHT SIDE | 3D, cyan figure at the back, chip "STEADY" | F1 |
+| 3 | 6 | THE RIGHT SIDE / KEEPS IT GOING | RETURNS, LOBS, FEW ERRORS | 3D, cyan plays a cross-court return, chips "RETURNS", "LOBS" | F1 |
+| 4 | 9 | THE LEFT SIDE / FINISHES IT | THE LEFT SIDE | 3D, warm background, yellow at the net, chip "SMASH" | F2 |
+| 5 | 12 | THE LEFT SIDE / TAKES THE HIGH BALLS | OVERHEADS IN THE MIDDLE | 3D, yellow plays a bandeja (studio play bandeja-and-recovery) | F2, F3 |
+| 6 | 15 | SO WHY / DOES IT MATTER? | IT IS ABOUT THE MIDDLE | top view, empty court, the middle strip lights up | |
+| 7 | 18 | MOST BALLS / GO DOWN THE MIDDLE | THROUGH THE MIDDLE | top view, three ball paths into the middle (studio play through-the-middle) | F4 |
+| 8 | 21 | ON THE LEFT / YOUR FOREHAND IS IN THE MIDDLE | RIGHT-HANDED ON THE LEFT | top view, yellow's forehand cone faces the middle | F5 |
+| 9 | 24 | ON THE RIGHT / YOUR BACKHAND IS | RIGHT-HANDED ON THE RIGHT | top view, cyan's backhand cone faces the middle | F5 |
+| 10 | 27 | A LEFT-HANDER / ON THE RIGHT? | BOTH FOREHANDS IN THE MIDDLE | top view, cyan flips to left-handed, two forehand cones meet | F6 |
+| 11 | 30 | THE MIDDLE / IS COVERED | A HARD PAIR TO BEAT | top view, ball into the middle, blocked | F6 |
+| 12 | 33 | ONE RULE / TO KNOW | SIDES ARE SET | card, scoreboard SET 1 | F7 |
+| 13 | 36 | YOU RECEIVE / ON YOUR SIDE ALL SET | NO SWAPPING MID-SET | card, two lock icons | F7 |
+| 14 | 39 | SWAP? / BETWEEN SETS | NEXT SET, NEW CHOICE | card, SET 2, locks open | F7 |
+| 15 | 42 | WHICH ONE / ARE YOU? | LEFT OR RIGHT | quiz card, two checklists slide in | |
+| 16 | 45 | LEFT / OR RIGHT? | LOVES THE SMASH? LEFT | checklist ticks: LEFT "loves the overhead", "goes for winners"; RIGHT "patient", "steady", "long rallies" | F1, F2 |
+| 17 | 48 | NOT SURE? / PLAY BOTH | LEARN BOTH SIDES | 3D, figures swap, playful | F8 |
+| 18 | 51 | SEND THIS / TO YOUR PARTNER | WHO PLAYS LEFT? | 3D, both figures point at the left half; credits frame at 53 | |
+
+## Facts for the padel cell to check (with a coach)
+- F1: the right (forehand, "drive") side is usually the steadier, more consistent player, who starts points and keeps the ball in play.
+- F2: the left (backhand, "revés") side is usually the more attacking player, who takes more of the overheads and finishes points.
+- F3: a right-hander on the left takes overheads in the middle on the forehand side.
+- F4: in padel many balls are played down the middle between the two players (we say "most" only if a coach stands behind it; otherwise "many").
+- F5: a right-hander on the left has the forehand towards the middle; a right-hander on the right has the backhand towards the middle.
+- F6: a pair with a left-hander on the right and a right-hander on the left has both forehands in the middle, and coaches see that as strong down the middle.
+- F7: under the rules, each player receives on the same side for the whole set, and the pair may change who receives where only at the start of a new set. (Check the exact rule wording and source.)
+- F8: coaches advise learning to play both sides.
+
+## Narration (for a coach, with consent; 1 line per beat)
+To write once the facts are checked, in the coach's own words.
