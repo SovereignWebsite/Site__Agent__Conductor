@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:06Z: F-0004 review
+- Critic (Site__Factory c1b1e38): ready with small fixes after one privacy must-fix: request.json quotes Dinis naming the real partner, and outputs/search-for-originals.md names its repositories (both public, not on the page). Also: "Marigold Studio" is one letter from a real London studio; team/examples/withheld.txt lists withheld repositories by name; Proposition 1 is in Dinis's first person.
+- Asked examples: redact both in the current tree, rename the fictional partner after a search, withheld.txt to a count, the small fixes, Proposition 1 flagged for his approval; then critic again.
+- For Dinis: rewrite Site__Factory dev history to remove the partner name (in git history since cd0cc07 and earlier), or leave it.
+
 ## 2026-12-04 20:03Z
 - Examples d00e96b: F-0005 answers recorded at source (PrompTugal 31026252; films 6d2ec5ee); no questions left; waits only on Dinis's sign-off of site/examples/. F-0004 status at checking (cd0cc07).
 
