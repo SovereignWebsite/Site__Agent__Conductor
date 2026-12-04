@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:52Z: F-0005 nearly ready
+- Examples revised (Site__Factory 59e0fab, e53d93b); critic re-check (86087a0): READY FOR DINIS WITH ONE SMALL FIX (unlink the estate debrief, marked "check"); examples asked. "Start here" times: examples to measure, with method, or leave blank. Pipeline 56e086f: F-0007 packaged (PDF at the coach site repository e52ceaa), trailer and library one "question for Dinis" row.
+
 ## 2026-12-04 17:49Z: F-0005 needs revision
 - Critic (Site__Factory b71a1d9, on c975a93): facts sound (22 commits exist, 21 of 22 links answer); two privacy fixes before sharing (padel hub, estate debrief) plus Suno status, dead dashboard link, a "Start here" row for the objective, direct links, catalogue.json withheld link. Sent to examples; critic re-checks. Question for Dinis: does "Prompt2Go" mean PrompTugal?
 
