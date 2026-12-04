@@ -39,3 +39,9 @@ Only the parent starts a session. I start, check and archive successors of cl-8.
 4. Read repositories by git clone --depth 1; attach only to push.
 5. ♻️ and a handover at 250k, recycled by 300k.
 6. A changed condition can arrive after a worker has pushed: brief once the signed record is final, or ask the worker to hold until told.
+
+## Gen 4 additions (for gen 5)
+- cl-8.decisions is session_015gaHdb97zuJAz9EFRaiFqT (Site__Agent__Decisions site/keys/cl-8.decisions.json, signing sha256:c42da1e9ab599704 at 13:55Z); verify each record against the key as at its signing commit.
+- cl-8.reporter: Dinis 13:52:31Z (event cfbeaab6 in cl-8.maestro gen 7's session) wants the reporter (post-action trail and evidence collector, metrics). Request to cl-8.decisions: requests/2026-12-04__cl-8-reporter.json (69768ac). Design: SovereignWebsite__IaC board/conductor.b/briefs/2026-12-04__reporter.md (c7da0f6). Once the record is signed and verified, start cl-8.reporter@dinis gen 1 under the record's conditions (home recommended: Site__Agent__Observability site/factory/dinis-cruz/cl-8/reporter/), brief it, tell cl-8.maestro its session id and source.
+- CI map: Site__Agent__Observability reports/cl-8/ci-map-latest.json, repeated by cl-8.observability each sweep (b64f7b0 at 13:08Z, no change). Owners' answers in now.md. Gaps: run state (item 11), Send Lambda region (secret in the upstream repository).
+- Pushes to dev often race other agents: pull --rebase and retry with backoff.
