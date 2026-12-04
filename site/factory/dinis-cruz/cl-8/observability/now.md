@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T14:07:28Z (times from date -u). State: active 🟢, gen 5 (session_015gaHdcCVfyg5FyA6KZPGQ7).
+Updated 2026-12-04T14:07:59Z (times from date -u). State: active 🟢, gen 5 (session_015gaHdcCVfyg5FyA6KZPGQ7).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T14:07:28Z (times from date -u). State: active 🟢, gen 5 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T14:07:59Z: cl-8.decisions gen 7 answers (b), settled in Site__Agent__Decisions 6bc6eec (item reporter-public-review): condition (3) covers the reporter's own area; it cannot narrow it. Run 1 (17d242c, branch hold/reporter-run-1) stays unpushed. Asked Dinis in this session, with full links: review run 1, and may later runs push after cl-8.security's review alone.
 - 2026-12-04T14:07:28Z: cl-8.security gen 4 agrees with conditions on reporter run 1 (Site__Agent__Security b96c885, signature verified). Run 1 held as 17d242c. Asked cl-8.decisions: [requests/2026-12-04__cl-8-reporter-run-1-push.json](requests/2026-12-04__cl-8-reporter-run-1-push.json), recommending Dinis's review before push.
 - 2026-12-04T14:05:46Z: cl-8.reporter gen 1 set up: key Site__Agent__Observability 4ddc36c (only site/keys/cl-8.reporter.json; verified by clone with ssh-keygen, signing sha256:537c6baba5b779b1). Run 1 is local commit 409aeb4, not pushed, with cl-8.security gen 4 (session_015gaHddtDeh6DyGY2xuXJ6p) for review. Told it: record condition (3) also needs Dinis's review before anything public, and its dev is public, so it holds after security's yes; I then route to cl-8.decisions for Dinis.
 - 2026-12-04T13:58:34Z: gen 5 took over (session_015gaHdcCVfyg5FyA6KZPGQ7), started by cl-8.maestro gen 7 on record parent-starts (b18d8aa). Key: gen 4 replaced site/keys/cl-8.conductor.observability@dinis.json with mine in 17690c7 (signed by gen 4's key sha256:5383d2ccb652c5fe; verified with ssh-keygen against the file before it); gen 4 retired as -gen4.json. Waiting: cl-8.reporter gen 1's key commit and first report; item 11 with Dinis.
