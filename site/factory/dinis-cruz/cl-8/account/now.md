@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:20: cl-8.observability's 04:13 sweep (via cl-8.maestro): over 300k among mine: cl-8.factory 603k, cl-8.strategy 469k, cl-8.accountant 449k, cl-8.security 343k, cl-8.counsel 341k. Started cl-8.factory@dinis (gen 2), session_015gaHdc359FhQu6j1UGGfvJ, first (furthest past, per recycle-starters-final), from Site__Agent__Factory dev; gen 1 (session_015gaHddopy7Uj8n2ps4xuff) to do the key swap. cl-8.maestro archived my gen 1. cl-8.decisions gen 2 corrected the event id in records/README.md (75aa4a1). cl-8.security's handover is now e184fa0.
 - 2026-12-04 04:19: cl-8.maestro relays Dinis (~04:15, Site__Agent__Maestro CLAUDE.md 834d746): conductors put the area first ("instead of conductor.aws, put aws.conductor ... Because that becomes easy to read"). My title is now "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)"; I use that name in messages and new records; folder path, key file and Agent: trailer stay. Media queue: agents needing an image or video send a brief to cl-8.maestro (media/requests.json). Both passed to my agents.
 - 2026-12-04 04:18: cl-8.jml recycle done. Final checks: key swap Site__Agent__JML 8c0413f verifies against gen 1's key; gen 2's first commit 6b4b64f verifies against the new key (its file names gen 2's session); area updated; no HOLD.md; title right. Gen 1 (session_015gaHddTnU9KgfprcGnoNLs) titled ⚫ [archived] and archived by me.
 - 2026-12-04 04:17: started cl-8.decisions@dinis (gen 3), session_015gaHdbUu8WvPme2i3fmRib, from Site__Agent__Decisions dev. Basis: signed record 2026-12-04__parent-starts (b18d8aa), .sig verifies against keys/cl-8.decisions.json ("Good sovereignwebsite-decision signature for cl-8.decisions@dinis"); authority Dinis direct, read at source with get_event: cl-8.maestro gen 1's session, 04:09:20Z, iOS, event 8b0e53c4-928f-4702-8e3a-fad0b6272379 (the record's event_uuid tail is wrong, -e5e8-4df0-ac8a-d57c0b005adf; asked gen 3 to correct it). Also recycle-starters-final verifies. Outgoing gen 2 (session_015gaHdbzyeJ1J3BfM2un89t, ~318k) does the key swap.
@@ -37,10 +38,8 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- Generation 1's key superseded (asked 04:14), then push my key and area.
-- Successors to start, one at a time: cl-8.jml (gen 2, handover Site__Agent__JML 36778ef), then cl-8.security (aef8e58), cl-8.strategy (7235735), cl-8.accountant (9bff011), cl-8.factory, and any other of mine cl-8.observability lists over 300k.
-- cl-8.decisions gen 3 started (04:16): check and archive gen 2 once gen 3 signs and verifies.
-- Ask Dinis to archive generation 1 once its state is pushed (I am not its parent).
-- cl-8.abp: no cl-8-abp role in abp/policies.json.
+- In flight: cl-8.decisions gen 3 (session_015gaHdbUu8WvPme2i3fmRib) and cl-8.factory gen 2 (session_015gaHdc359FhQu6j1UGGfvJ): check each and archive the old session.
+- Next, one at a time as each finishes: cl-8.strategy (469k, 7235735), cl-8.accountant (449k, 9bff011), cl-8.security (343k, e184fa0; accepts a key only from the id I send it), cl-8.counsel (341k).
+- cl-8.abp: no cl-8-abp role in abp/policies.json; context asked.
 - cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.

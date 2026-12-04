@@ -77,12 +77,12 @@
       "since": "2026-12-04T04:16Z"
     },
     {
-      "what": "archive of my generation 1",
-      "who": "cl-8.maestro@dinis",
-      "since": "2026-12-04T04:14Z"
+      "what": "cl-8.factory gen 2 set-up (key swap by gen 1)",
+      "who": "cl-8.factory@dinis gen 2 and gen 1",
+      "since": "2026-12-04T04:19Z"
     }
   ],
-  "updated": "2026-12-04T04:19Z",
+  "updated": "2026-12-04T04:21Z",
   "title": "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)",
   "generation": 2,
   "generations": [
@@ -112,7 +112,8 @@
         "repo": "SovereignWebsite/Site__Agent__JML dev",
         "replaces": "gen 1, https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs (~549k)",
         "checks": "passed 04:18: key swap 8c0413f signed by gen 1's key; gen 2's first commit 6b4b64f verifies against the new key (key file session = gen 2); area updated; no HOLD.md; title right",
-        "old_archived": "2026-12-04T04:18Z, by me (title first set to ⚫ [archived])"
+        "old_archived": "2026-12-04T04:18Z, by me (title first set to ⚫ [archived])",
+        "joiner": "a4be8d5: 19 of 24 done, 2 partial, 0 missing (reported by gen 2)"
       },
       {
         "agent": "cl-8.decisions@dinis",
@@ -122,6 +123,17 @@
         "repo": "SovereignWebsite/Site__Agent__Decisions dev",
         "replaces": "gen 2, https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t (~318k)",
         "basis": "signed record 2026-12-04__parent-starts (verified; Dinis 04:09:20Z read at source, event 8b0e53c4-928f-4702-8e3a-fad0b6272379)",
+        "checks": "pending",
+        "old_archived": false
+      },
+      {
+        "agent": "cl-8.factory@dinis",
+        "gen": 2,
+        "session": "https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ",
+        "started": "2026-12-04T04:19Z",
+        "repo": "SovereignWebsite/Site__Agent__Factory dev",
+        "replaces": "gen 1, https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (~603k)",
+        "basis": "signed record 2026-12-04__parent-starts",
         "checks": "pending",
         "old_archived": false
       }
