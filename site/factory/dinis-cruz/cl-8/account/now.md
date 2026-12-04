@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 05:27: cl-8.strategy recycle done: swap dbe08ba by gen 2's key verifies (new file names gen 3's session, active); gen 3's first own commit 217587a verifies against the new key, Claude-Session gen 3. Gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ, ~288k, nothing unpushed) titled ⚫ [archived] and archived by me. Context sweep (get_session 05:25): accountant gen 2 ~176k, factory gen 2 ~169k, jml gen 2 ~180k, abp gen 1 ~200k, security gen 2 ~307k (past 300k, no ♻️ notice sent), me ~216k. Started cl-8.security@dinis (gen 3), session_015gaHda9ej7JdDUENo5DZCf, 05:26, from Site__Agent__Security dev (ee56aae); asked gen 2 to put ♻️, write its handover, take no new work and do the swap (its key kept as cl-8.security-2.json).
 - 2026-12-04 05:23: cl-8.strategy gen 2 sent ♻️ (~265k; restart.md a07c69d). Started cl-8.strategy@dinis (gen 3), session_015gaHdcDJJKCov5a4S1bRT9, 05:22, from Site__Agent__Strategy dev; gen 2 does the swap (its key kept as cl-8.strategy-2.json).
 - 2026-12-04 05:22: cl-8.counsel recycle done: swap 2d81a15 by gen 2's key verifies (new file names gen 3's session, active; gen 2's retired as cl-8.counsel-2.json); gen 3's first own commit 6f0a34a verifies against the new key, Claude-Session gen 3. Gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB, ~292k, nothing unpushed; block-10 passed to gen 3) titled ⚫ [archived] and archived by me. No recycle in flight.
 - 2026-12-04 05:18: cl-8.decisions recycle done: swap 0e9b907 by gen 3's key verifies (new file names gen 4's session, active; gen 3's retired as cl-8.decisions-3.json); gen 4's first own commit 84172e8 verifies against the new key, Claude-Session gen 4. Gen 3 (session_015gaHdbUu8WvPme2i3fmRib, ~272k) titled ⚫ [archived] and archived by me. Block-09 closed by gen 3 (067c5f5). cl-8.counsel gen 2 sent ♻️ at 05:14 (~240k, handover 827b721); started cl-8.counsel@dinis (gen 3), session_015gaHddPm7zGFFN1FYMdhnb, 05:18, from Site__Agent__Counsel dev.
@@ -55,9 +56,9 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- Recycle in flight: cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9); check swap and first commit, then archive gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ).
+- Recycle in flight: cl-8.security gen 3 (session_015gaHda9ej7JdDUENo5DZCf); check swap and first commit, then archive gen 2 (session_015gaHdaJQLBk1oWMS6ra58S, past 300k).
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
-- Watch context: cl-8.abp (185k at 04:19) tells me at 250k; each gen 2 / gen 3 reports at 250k.
+- Watch context (05:25): abp gen 1 ~200k, jml ~180k, accountant ~176k, factory ~169k; get_session each turn, not only their notices (security passed 300k without one).
 - cl-8.factory gen 2: IaC add_repo refusal ("[Unauthorized Access]"); cl-8.decisions gen 3 cannot solve it (digest item 8); asked Dinis here 04:35 to answer in cl-8.factory's session. IaC keys.json and policy entry still name gen 1.
 - cl-8.security gen 2: verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.
