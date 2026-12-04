@@ -35,7 +35,7 @@
     "read_by_clone": "signed record 2026-12-04__read-by-clone (Site__Agent__Decisions 67b5f1d), checked 02:22Z"
   },
   "cell": [],
-  "state": "active",
+  "state": "handing over to gen 2",
   "waiting_on": [
     {
       "what": "may I attach AgentiCCells__Site__Video-Recorder with push (owner outside SovereignWebsite and PrompTugal, so his under tools-cell-final)",
@@ -53,7 +53,7 @@
       "since": "2026-12-04T03:25Z"
     }
   ],
-  "updated": "2026-12-04T04:20Z",
+  "updated": "2026-12-04T04:25Z",
   "cells": [
     {
       "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",
@@ -76,5 +76,11 @@
     }
   ],
   "generation": 1,
-  "handover_at": "250k context: ♻️ in title, restart.md current, tell cl-8.maestro, which starts my successor (gen 2)"
+  "handover_at": "250k context: ♻️ in title, restart.md current, tell cl-8.maestro, which starts my successor (gen 2)",
+  "successor": {
+    "agent": "cl-8.tools.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE",
+    "started_by": "cl-8.maestro@dinis (gen 2)",
+    "from": "restart.md at 8f0d708"
+  }
 }
