@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 21:40Z: signed record, conductors start their agents (block-11)
+- Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json: .sig verifies against site/keys/cl-8.decisions.json; authority panel-five-agree (security f2ac510, strategy e1e1e92, maestro 9703d3d, accountant 0ad0e9d, counsel 479d831). Replaces the services-only record. In force.
+- A (for me): start my cell's agents; report each start the same turn to cl-8.decisions and cl-8.maestro (session id, role, cell, parent, generation, every repository, end condition); own cell and repositories only; new kinds of role listed to cl-8.decisions first, and to counsel if personal data or platform accounts; never list in role.md; nothing paid; a refusal is quoted and I stop. At depth 8 the maestro starts on my committed prompt.
+- B: cl-8.account.conductor will ask whether the services cell is the home for the Suno and Higgsfield agents. My view when asked: yes, they serve F-0004 and later packs; only after Dinis gives access in their own sessions, own environment, credit limits in his words, terms recorded and read by counsel before any output is used.
+
 ## 2026-12-04 21:15Z
 - Pages guard live (Site__Factory 443993d, 8a68ed0): check every push; deploy only when GET /pages answers 200; run on 8a68ed0 succeeded with deploy skipped. cl-8.factory told. Examples batches pushes (one per harvest run).
 
