@@ -26,6 +26,13 @@ Source: Site__Agent__Maestro site/factory/dinis-cruz/account-b/cells/padel.json 
 
 Two agents touch Richard's site (richard.b on account B, cl-8.richard.padel on cl-8). Who writes what there: to be agreed with richard.b (the site's keeper, who keeps the last word) and written here within a day of the switch, before either publishes (record condition).
 
+## Who writes what on Site__Sport__Padel__Richard
+State: PROPOSED by cl-8.richard.padel (gen 2, 2026-12-04 04:51 UTC), carried by me to richard.b through b.maestro; not in force until richard.b agrees (the keeper keeps the last word). Until then cl-8.richard.padel publishes nothing and offers only its research branch (da2b094).
+- richard.b (keeper, named in the site's ABP): writes and pushes dev, the only branch that deploys, never main; owns every public page (home, the designs and their rounds, Plays, videos, policy with Dinis's yes, README); merges, edits or leaves anything offered. Its merge is the only way cl-8.richard.padel's work is published.
+- cl-8.richard.padel (not in the ABP): writes only on signed branches work/cl-8.richard.padel.*, never dev or main. Without asking first: /admin/research/ (tools/pages/research.py and its output), its area docs/agents/cl-8.richard.padel/, its key files site/keys/cl-8.richard.padel*.json. Anything else: says what it plans in its now.md and waits for richard.b's yes; never touches the designs while richard.b iterates them. Each branch passes tools/check.sh and is rebased on dev before it is offered.
+- Both: nothing on the site as the coach's own words, offer, price or availability unless he agreed; first name only; no contact details.
+- Ask for richard.b to weigh: merging cl-8.richard.padel's area and key file to dev, so the deploy's signer check knows its key.
+
 ## What is published (padel facts the movie cell may lean on)
 - Hub, padel.sport.sovereignweb.site: 49 pages. site/data/facts.json: every fact with source page and date (11 sources, 7 groups; LTA first; FIP pages refused automated readers on 1 Dec, so its rules PDF is linked, not quoted). shots.json: 4 shots (general guidance from the template, not any coach's words). videos.json: 19 links to public YouTube padel videos (links only). media.json: 4 AI-made pictures, no real person.
 - Studio and tactics: site/studio/ (notation, editor, films: hub-trailer, lesson-tour), site/tactics/ (plays.js, plays-more.js, variations.js, audio). The movie cell builds on these stick figures and court, with b.padel.studio, never a silent fork.

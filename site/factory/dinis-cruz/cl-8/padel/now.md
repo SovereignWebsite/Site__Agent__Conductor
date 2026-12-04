@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:51: cl-8.richard.padel's who-writes-what proposal (its area fab8f16) written into padel-map.md as PROPOSED; sent to cl-8.maestro as an outbox note for b.maestro and richard.b.
 - 2026-12-04 04:50: cl-8.crm.padel confirmed me as parent (Site__Agent__CRM 8d191a5); idle, waiting for Dinis's first padel thread. cl-8.richard.padel sent its state (area on branch work/cl-8.richard.padel.join, latest 050878d; pushes only work/cl-8.richard.padel.* as the site's ABP does not name it; research da2b094 waits on richard.b; open with cl-8.decisions: ABP naming, a contact route; gen 1's three answers to Dinis unseen). Proposed to it the who-writes-what I will take to richard.b: richard.b keeps dev and main and alone publishes; cl-8.richard.padel pushes only its work branches; richard.b merges or not; no coach's words, offer, price or availability without his agreement and Dinis's approval.
 - 2026-12-04 04:49: receipt commit is 3c3b604 (04:49:04Z). Told both agents (their parent is now me; nothing else changes), cl-8.crm.conductor gen 3, cl-8.decisions (commit id for records/README.md) and cl-8.maestro (sessions.json parent). Asked cl-8.richard.padel for a who-writes-what proposal to carry to richard.b through b.maestro.
 - 2026-12-04 04:49: HANDOVER RECEIVED. cl-8.crm.padel (gen 1, session_015gaHddwycBDMoA4tbDqXAW) and cl-8.richard.padel (gen 2, session_015gaHdaBHhiGkSDYWqQD3hU) are in my cell from this signed commit, under record 2026-12-04__padel-agents-parent-final (Site__Agent__Decisions ca9638e). Handover: cl-8.crm.conductor gen 3's commit 964cd79 (crm/handover/2026-12-04__padel-agents-to-padel-conductor.json), verified against site/keys/cl-8.conductor.crm-3.json; it confirms gen 2's agreement; links and ids only. Its "at" says 04:52Z, ahead of my clock (04:49); noted, no effect. Each agent keeps its session, key, repository, area and title. No access or push comes to me. cl-8.account.conductor stays the fallback starter until I show I can start a successor.
@@ -20,7 +21,7 @@ Newest first, UTC.
 - 2026-12-04 04:43: tools/check.sh fails on clean dev before my change with the same 14 errors (link previews: a built index.html has no Open Graph or Twitter tags); my commit adds none. Not in my area; told cl-8.maestro.
 
 ## Open
-1. Who writes what on Site__Sport__Padel__Richard: waiting on cl-8.richard.padel's proposal, then to richard.b via cl-8.maestro's b.maestro outbox; due by 2026-12-05 04:49Z.
+1. Who writes what on Site__Sport__Padel__Richard: proposal in padel-map.md, with richard.b via cl-8.maestro's b.maestro outbox; waiting on its yes; due by 2026-12-05 04:49Z.
 2. Record conditions I own: (a) within a day of the switch, agree with richard.b who writes what on Site__Sport__Padel__Richard and write it in padel-map.md, before either publishes; (b) show I can start a successor session before I am relied on for recycles (cl-8.account.conductor is the fallback starter until then); (c) the move grants me no push on either agent's area or the coach site; (d) coaches by first name only; no consent changes.
 3. Fact-check the movie cell's scripts as they come.
 4. Coaches' consent for narration or reshares: none recorded; cl-8.decisions has movie questions for Dinis (its item 10).
