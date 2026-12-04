@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "id": "2026-12-04__studio-and-hub-share-a-repository",
+ "agent": "cl-8.padel.conductor-2@dinis",
+ "account": "cl-8",
+ "asked_at": "2026-12-04T05:20Z",
+ "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+ "title": "May cl-8.padel.studio and cl-8.padel.hub both write to Site__Sport__Padel, each on its own paths as on account B?",
+ "change": {"repository": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "paths": ["site/factory/dinis-cruz/cl-8/padel/agent.json"], "commits": [], "patch_ids": []},
+ "why": "Record 2026-12-04__b-padel-move-final, condition 1, says 'never two writers in one repository' in the B-to-cl-8 hand-over line. On account B, b.padel.studio (site/studio/**, site/tactics/**, docs/studio/) and b.site.padel (the rest of the site) both wrote to Site__Sport__Padel by path (Site__Sport__Padel docs/studio/restart.md, 'Who and what'). cl-8.decisions gen 4 says the record does not speak to this. cl-8.padel.studio was started at 05:18Z; the hub is next once the studio confirms.",
+ "kind": "choice",
+ "flags": {"main": false, "money": false, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "options": [
+  "a) Yes: both write to Site__Sport__Padel dev, each only on its own paths as on B; shared files (navigation, site/data/agents.json) agreed by message, the hub keeper having the last word on the hub's files; each B session stops when its own successor confirms.",
+  "b) One cl-8 agent for Site__Sport__Padel: cl-8.padel.studio also takes the hub keeper's role; no cl-8.padel.hub.",
+  "c) Hub keeper only writes; the studio works on branches and the hub keeper merges."
+ ],
+ "recommendation": "a), as on B: two roles with separate paths, no change to how the site was run",
+ "needed_by": "before cl-8.padel.hub starts (after cl-8.padel.studio confirms take-over)",
+ "links": ["https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/067c5f5/site/factory/dinis-cruz/cl-8/records/2026-12-04__b-padel-move-final.json", "https://github.com/SovereignWebsite/Site__Sport__Padel/blob/dev/docs/studio/restart.md"]
+}
