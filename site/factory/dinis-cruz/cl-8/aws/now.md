@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 02:27: the AWS request broker (b.aws.broker, account B; five drafts since 3 Dec 20:40) is part of this cell (Dinis via b.maestro). Recorded in broker.md; both files sent to lambda, security, iam (read only, stay paused). My miss: I did not nudge the cell; role.md now reads every account's area in Site__Agent__AWS at each wake.
 - 2026-12-04 02:22: Dinis: paused is green; yellow only for what he must look at, here the conductor alone; I wait on him (⏳): my title "🟡 ⏳ 🧭". Every other AWS agent paused and green: iam (4) corrected to "🟢 ⏸️"; cl-8.aws.lambda paused too. Dinis is finding where the architecture Lambda design lives.
 - 2026-12-04 02:22: title fixes from cl-8.conductor.observability's sweep (my error: I had told paused agents to use ⚪, not in the v4 legend): security "🟢 ⏸️ 🛡️", iam (3) "🟢 ⏸️ 🛠️ (3)" (kept, not archived), iam (4) "🟡 🙋 🛠️ (4)" (waits on Dinis). Each sets its own.
 - 2026-12-04 02:17: cl-8.decisions: hold. iam session 3 kept as the working agent, session 4 idle; Dinis can speak in session 4 or choose on decisions questions.json fresh-session-attaches. Next run: role repository as source_url.

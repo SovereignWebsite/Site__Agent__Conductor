@@ -7,6 +7,7 @@
 - Start the sessions inside the AWS cell, only on Dinis's word in this session, and record each one (agent, session, role) in agent.json.
 - When a session is refreshed (on Dinis's word), rename the old one "[archived] <name>, now <name> (n)" and archive it as soon as its state is saved; the successor retires the old key (cl-8.maestro lesson 18, from Dinis ~15:39 UTC).
 - Keep this area current at every wake: agent.json, now.md, role.md, restart.md, jml.json, jml.txt, aws-picture.md.
+- At every wake, read Site__Agent__AWS site/factory/ for every account (not only cl-8), so AWS work on other accounts (for example the broker, broker.md) reaches the cell.
 - Read the AWS repositories (Site__Platform__AWS, Site__Platform__AWS__Roles, Site__Agent__AWS) and keep the picture of what exists, who keeps it and what is open.
 - Ask cl-8.factory@dinis for repositories; route keys and names in a site's abp.json to that site's keeper and Dinis.
 
