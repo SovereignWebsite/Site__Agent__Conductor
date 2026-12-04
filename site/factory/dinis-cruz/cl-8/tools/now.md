@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:02: titles v4 relayed by cl-8.maestro (material): "<health> <activity> [📬] <role> <name>"; 📬 when I have answered a question of Dinis's he has not yet seen. None asked yet, so no 📬. Still waiting on Dinis for questions (1) to (4) below.
 - 2026-12-03 18:58: title now "🟡 🙋 🧭 cl-8.conductor.tools@dinis", per titles v3 relayed by cl-8.maestro (material; a convention for my own title). Still waiting on Dinis for questions (1) to (4) below.
 - 2026-12-03 18:55: questions to Dinis, in this session: (1) which repositories may I attach (AgentiCCells__Site__Video-Recorder and AgentiCCells__Site__Tools with push; the-cyber-boardroom/SGraph-AI__Tools read, which cl-8.maestro could not reach)? (2) where should the Video Recorder's proper website live: AgentiCCells__Site__Video-Recorder (video-recorder.agenticcells.site), or a new site? (3) the cell repository's name: I propose SovereignWebsite/AgileCell__Tool__SGraph-Tools. (4) may I start the first workers (site, bug fixing, QA) once (1) to (3) are settled? Waiting on him.
 - 2026-12-03 18:54: area written (agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt) and listed in site/factory/index.json.
@@ -12,6 +13,9 @@ Newest first, UTC.
 - No AgileCell repository for tools exists in my list_repos (checked "AgileCell", "Tools", "Video").
 - AgentiCCells/AgentiCCells__Site__Tools and AgentiCCells/AgentiCCells__Site__Video-Recorder are listed with push.
 - the-cyber-boardroom/SGraph-AI__Tools is not in my list; cl-8.maestro got 403 on it.
+
+## Dinis's questions to me (asked, answered, seen)
+- None yet.
 
 ## Open
 - Dinis's answers to (1) to (4) above.

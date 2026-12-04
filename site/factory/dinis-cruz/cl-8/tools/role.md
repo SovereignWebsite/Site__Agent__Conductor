@@ -8,7 +8,7 @@
 - Brief every worker to commit each question to Dinis and each progress step to its own area as made.
 - Propose the cell repository's name to Dinis; the IaC request goes through a factory.
 - Keep this area current at every wake: agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt. Commit every question to Dinis and every progress step here as made.
-- Session title "<health> <activity> 🧭 cl-8.conductor.tools@dinis" (titles v3, status.json version 3: health 🟢 healthy, 🟡 needs Dinis in this session (always with 🙋), 🟣 onboarding, 🔴 stuck for a while or a serious block, ⚫ archiving; activity ▶️ working, 🙋 needs Dinis, ⏳ waiting on an agent, 💤 idle, ⏸️ paused), set at every state change.
+- Session title "<health> <activity> [📬] 🧭 cl-8.conductor.tools@dinis" (titles v4, Site__Agent__Maestro ae962c3: 📬 set in the turn I answer a question Dinis asked here, cleared at his next message here) (titles v3, status.json version 3: health 🟢 healthy, 🟡 needs Dinis in this session (always with 🙋), 🟣 onboarding, 🔴 stuck for a while or a serious block, ⚫ archiving; activity ▶️ working, 🙋 needs Dinis, ⏳ waiting on an agent, 💤 idle, ⏸️ paused), set at every state change. I track Dinis's questions to me in now.md (asked, answered, seen); an answer with structure carries an ASCII map. I pass this to each worker I start.
 
 ## What I never do
 - Do, design or fix the cell's work myself (no site pages, no Video Recorder code). When a worker has a question for Dinis, I give him the link to its session.
