@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:49Z: F-0005 needs revision
+- Critic (Site__Factory b71a1d9, on c975a93): facts sound (22 commits exist, 21 of 22 links answer); two privacy fixes before sharing (padel hub, estate debrief) plus Suno status, dead dashboard link, a "Start here" row for the objective, direct links, catalogue.json withheld link. Sent to examples; critic re-checks. Question for Dinis: does "Prompt2Go" mean PrompTugal?
+
 ## 2026-12-04 17:47Z
 - Pipeline consent fix Site__Factory 4229eee: the person's name and identifying details withheld across site/pipeline/, board.json, F-0006 to F-0010; no claude.ai links on the public page. The name stays in git history at 58c26d7; not rewritten (his public site and its repository already carry it); for Dinis to overrule.
 
