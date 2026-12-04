@@ -59,30 +59,20 @@
     },
     {
       "agent": "cl-8.richard.padel@dinis",
-      "gen": 2,
-      "session": "https://claude.ai/code/session_015gaHdaBHhiGkSDYWqQD3hU",
-      "signs_as": "cl-8.richard.padel-2@dinis",
+      "gen": 3,
+      "session": "https://claude.ai/code/session_015gaHdejUZiaiKzifsJo8gc",
+      "signs_as": "cl-8.richard.padel-3@dinis",
       "role": "works on Site__Sport__Padel__Richard with its account B keeper richard.b",
       "area": "Site__Sport__Padel__Richard docs/agents/cl-8.richard.padel/",
-      "key": "Site__Sport__Padel__Richard site/keys/cl-8.richard.padel-2.json (60ed853)",
-      "previous": "gen 1 session_015gaHdaNsTJTu8i8SdLaA4H, archived 04:28Z",
-      "context": "about 254k at 05:45Z (get_session): past 250k; asked to refresh its handover and ♻️; gen 3 to start from Site__Sport__Padel__Richard work/cl-8.richard.padel.join",
-      "state": "idle",
+      "key": "Site__Sport__Padel__Richard site/keys/cl-8.richard.padel-3.json (275972c, signing sha256:9861d4feab344fc4; vouched by gen 2 4c728a1)",
+      "previous": "gen 2 session_015gaHdaBHhiGkSDYWqQD3hU, archived 2026-12-04T05:54Z (about 297k); gen 1 session_015gaHdaNsTJTu8i8SdLaA4H, archived 04:28Z",
+      "context": "low at 05:51Z (its own report)",
+      "state": "active",
       "open": [
-        "research branch work/cl-8.richard.padel.research (da2b094) for richard.b",
+        "branches for the keeper: research de5609a, join, offer 5444785 (gen 2 key, at the keeper's request)",
         "title 📬: gen 1's three answers to Dinis unseen",
-        "not named in the site's ABP; site has no factory index",
-        "who writes what on the site, agreed with richard.b, in padel-map.md within a day, before either publishes"
-      ],
-      "next": {
-        "gen": 3,
-        "signs_as": "cl-8.richard.padel-3@dinis",
-        "session": "https://claude.ai/code/session_015gaHdejUZiaiKzifsJo8gc",
-        "started": "2026-12-04T05:47Z",
-        "source": "Site__Sport__Padel__Richard work/cl-8.richard.padel.join (handover 902f5ae, verified against gen 2 key)",
-        "prompt": "start-prompts/cl-8.richard.padel-gen3.txt",
-        "state": "key 275972c (signing sha256:9861d4feab344fc4) and joiner 472190a verified by me against that key alone; research rebased de5609a on dev 35fcc03; gen 2 archived after its vouch"
-      }
+        "ABP naming and a contact route for Richard, with Dinis via cl-8.decisions"
+      ]
     }
   ],
   "state": "active (gen 3); gen 2 handed over 2026-12-04T05:42Z",
@@ -98,7 +88,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:52Z",
+  "updated": "2026-12-04T05:54Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
