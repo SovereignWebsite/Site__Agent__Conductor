@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
     "basis": "Dinis Cruz, in cl-8.maestro's session ~04:34 UTC 4 Dec 2026: \"can you start a paddle cell here and also a movie cell for the paddle? And I would like that movie cell in collaboration with the paddle cell\" (relayed in my start prompt); signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 6, session https://claude.ai/code/session_015gaHdd9iXPgri233uMHsqM; key Site__Agent__Maestro site/keys/cl-8.maestro-6.json)",
+  "reports_to": "cl-8.maestro@dinis (gen 8, session https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk; key Site__Agent__Maestro site/keys/cl-8.maestro-gen8.json)",
   "works_with": {
     "agent": "cl-8.padel.conductor@dinis (gen 5, signs as cl-8.padel.conductor-5@dinis)",
     "session": "https://claude.ai/code/session_015gaHddX1h3d1SezUCzvd98",
@@ -72,7 +72,7 @@
     "note": "Agents I start as parent (only with a record or Dinis's word).",
     "list": []
   },
-  "updated": "2026-12-04T13:07Z",
+  "updated": "2026-12-04T15:31Z",
   "decisions": {
     "agent": "cl-8.decisions@dinis (gen 4)",
     "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf"

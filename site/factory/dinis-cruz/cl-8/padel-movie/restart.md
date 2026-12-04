@@ -16,5 +16,5 @@ State: all three scripts have wording checked by the padel cell and wait only on
 3. Clone read-only (git clone --depth 1): Site__Agent__Maestro, Site__Sport__Padel (studio), Site__Agent__ABP (JML), Site__Sport__Padel__Richard (tools/sgsend_get.py) only if the reference recording is needed again; the token is only in generation 1's start prompt: ask cl-8.maestro or Dinis, never write it down.
 4. Work files here: format.md (the spec), scripts/ (one per topic, padel cell's check recorded in each), render/ (the code that makes the video; renders go to a vault, never git).
 5. New jml.json (joiner, predecessor named), check with `node verify.mjs jml.json --repo .` from Site__Agent__ABP site/factory/dinis-cruz/account-d/jml/.
-6. Tell cl-8.padel.conductor (gen 5, session_015gaHddX1h3d1SezUCzvd98), cl-8.decisions (gen 4, session_015gaHdej5FnnKNiVs2KMuJf) and cl-8.maestro (gen 6, session_015gaHdd9iXPgri233uMHsqM) your session id.
+6. Tell cl-8.padel.conductor (gen 5, session_015gaHddX1h3d1SezUCzvd98), cl-8.decisions (gen 4, session_015gaHdej5FnnKNiVs2KMuJf) and cl-8.maestro (gen 8, session_015gaHddDA93qgsLf63rJ7Yk) your session id.
 7. `bash tools/check.sh` before each push; dev only.
