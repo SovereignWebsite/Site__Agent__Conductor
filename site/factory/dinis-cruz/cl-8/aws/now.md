@@ -2,6 +2,15 @@
 
 Newest first, UTC.
 
+## Hand-over to cl-8.aws.conductor@dinis (gen 5), from gen 4 (session_015gaHdcJPtHHKNwrCtitCpD), 4 Dec 13:54 UTC
+Written at ~230k so it is ready; gen 4 sets ♻️ at 250k. Parent: cl-8.maestro gen 7 (session_015gaHdd8cYVGbL6zq3HK43A). cl-8.decisions gen 7: session_015gaHdb97zuJAz9EFRaiFqT.
+1. Cell: cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia, checked, gen 5 archived); cl-8.aws.security gen 2 (session_015gaHdeZ8xfepASeTCKrrg9, ~162k at 13:23); cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8, started 13:54, NOT yet checked). Lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U) waits: check gen 4's key, retired-key and joiner commits with ssh-keygen (pass -c gpg.ssh.program=ssh-keygen in a fresh clone), then archive gen 3.
+2. Dinis in this session, 13:48:50Z (event 299e4c0f): Lambdas on api.send.sgit.ai, web code stays at send.sgit.ai (signed record send-api-split, effe473); work with cl-8.factory on requirements, use-case pages and custom permission sets for AWS changes, done from web workflows. His "sending" question answered here.
+3. Open with Dinis (via cl-8.decisions, answered in lambda's session): api.send.sgit.ai A (path-routed CloudFront, recommended) or B; S3 or Pages origin; Admin option 1/2/3; the <service>.api.sgit.ai naming rule; send-lambdas (account, region, shape); send-dns (zone account); sharness-map; dns-org-ai; aws-oauth-focus; aws-platform-push.
+4. Work in flight: iam permission-sets.md (first entry: IaC DNS apply, four zones, from cl-8.factory gen 4, session_015gaHdcsLHCH4yFsxKTpVfd); iam DNS draft 6; security reviewing lambda's cut-over (c024b4e). cl-8.send.conductor gen 2 (session_015gaHdehBtWCnuykqLcSiot) supplies a Send use case to iam.
+5. Gates: no DNS change, deploy or spend without Dinis's word on the exact list.
+6. Your key: restart.md step 1 (gen 4 did it in 6b48203); keep gen 4's entry as site/keys/retired/cl-8.conductor.aws-gen4.json. Agent: trailer stays cl-8.conductor.aws@dinis. check.sh red only on root site/index.html (not ours).
+
 ## Hand-over to cl-8.aws.conductor@dinis (gen 4), from gen 3 (session_015gaHdeQDC5PR1nZiS9cSMY), 4 Dec 13:20 UTC
 Gen 3 at ~272k tokens (past 250k) takes no new work. Parent: cl-8.maestro gen 6 (session_015gaHdd9iXPgri233uMHsqM). cl-8.decisions gen 6: session_015gaHdbRDPCrjwaUKz5MBt1.
 1. The cell is RESUMED: Dinis, 13:14:01Z, maestro gen 6's session: "yes, resume the AWS cell" (signed record 2026-12-04__aws-pause-lift, Site__Agent__Decisions 1d4026d).
