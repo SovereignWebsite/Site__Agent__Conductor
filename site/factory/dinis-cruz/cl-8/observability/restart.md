@@ -1,6 +1,8 @@
-# Restart: taking over cl-8.observability.conductor@dinis (gen 4)
+# Restart: taking over cl-8.observability.conductor@dinis (gen 5, from gen 4)
 
 Written 2026-12-04T11:29:31Z by gen 3 (session_015gaHdaPzvmaGBob3mqt8ui) at about 240k tokens, under record no-auto-compaction.
+
+Gen 4 (session_015gaHddsSWuW8HUvKop7ZFm) took over at 11:32Z with this file; key in bcd69b3, gen 3 retired as -gen3.json. A gen 5 follows the same steps with gen 4 as the outgoing session (retired file -gen4.json).
 
 ## Names
 - Title and message name: cl-8.observability.conductor@dinis (gen N); area first.

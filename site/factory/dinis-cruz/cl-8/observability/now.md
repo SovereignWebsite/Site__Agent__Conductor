@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T11:29:31Z (times from date -u). State: active 🟢, gen 3 (session_015gaHdaPzvmaGBob3mqt8ui).
+Updated 2026-12-04T11:32:06Z (times from date -u). State: active 🟢, gen 4 (session_015gaHddsSWuW8HUvKop7ZFm).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T11:29:31Z (times from date -u). State: active 🟢, gen 3 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T11:32:06Z: gen 4 took over (session_015gaHddsSWuW8HUvKop7ZFm), started by cl-8.maestro gen 4 on record parent-starts (b18d8aa). Key: gen 3 replaced site/keys/cl-8.conductor.observability@dinis.json with mine in bcd69b3 (signed by gen 3's key; verified with ssh-keygen against the file before it); signing sha256:5383d2ccb652c5fe. Gen 3's entry retired as site/keys/retired/cl-8.conductor.observability-gen3.json. Item 11 still with Dinis (no answer in gen 3's session at 11:31Z). Next: CI map from cl-8.observability gen 2; sweep cl-8.maestro.
 - 2026-12-04T11:29:31Z: gen 3 at about 240k: ♻️, restart.md rewritten for gen 4; asked cl-8.maestro gen 4 to start it.
 - 2026-12-04T11:28:57Z: asked Dinis (in this session) for item 11, which cl-8.decisions gen 5 says it cannot solve (11:30Z: the interim reaches only a replacing agent's own commit; this is SovereignWebsite__IaC team/keys.json, written by another account's keeper, refused by build/abp.mjs keysChange, and waits on his merge). Checked: team/keys.json's only cl-8 entry is cl-8.factory@dinis, active, gen 1's session session_015gaHddopy7Uj8n2ps4xuff. It blocks Site__Agent__GitHub and so the Actions collector for his CI focus.
 - 2026-12-04T11:28:06Z: new focus (Dinis 11:23:55Z, event 8e1470d5 in cl-8.maestro gen 3's session, read at source; relayed by cl-8.maestro gen 4, session_015gaHddHcnE8uWGmc7GcNug, key 338c805 checked): CI and deploy visibility for cl-8.send.conductor (send.sgit) and cl-8.aws.conductor (S-harness compute, SG/Send refactor). Brief: [briefs/2026-12-04__ci-visibility-send-and-sharness.md](briefs/2026-12-04__ci-visibility-send-and-sharness.md). Map from clones and live checks by cl-8.observability; run results wait on the collector (cl-8.github, Site__Agent__GitHub).
