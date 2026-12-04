@@ -1,5 +1,24 @@
 # cl-8.conductor.crm: now
 
+## Dinis's questions in this session (titles v4: asked, answered, seen)
+| Asked (UTC) | Question | Answered | Seen |
+|---|---|---|---|
+| 4 Dec ~01:44 | Do you have the Google Drive here? | 01:53: yes, connector loaded, one listing call worked | not yet |
+| 4 Dec ~01:46 | Can you see the observability work, and join from here? | 01:47: b.maestro's note e9308a5; a cl-8 liaison is cl-8.maestro's to start on his word | not yet |
+
+## Where the cell waits (02:02 UTC 4 Dec)
+```
+ Dinis
+  |-- keeper (session_015gaHddP7RoPk3QurNh7zcG) .... "yes, close #1 and #2 and merge the g.maestro key"
+  |-- vault-share (session_015gaHdaHP4ie9ZFmFvBAP2Y) CI yes/no; then a person makes the WebSummit vault
+  |-- conductor.gmail (session_015gaHdePq8A4TsnZ8vE948w) Gmail hand-off API --> email can send
+  |-- richard.padel (session_015gaHdaNsTJTu8i8SdLaA4H) name it in the site's ABP
+  |-- cl-8.maestro ...... cl-8 liaison to the observability cell
+  '-- here .............. more of cl-4's CRM queue on this cell?
+ Landed on Site__Tool__CRM dev: PR #2 fix, Gmail rules, share e2e test, read-only line (all green)
+ Working: vault-share on the leak-scan gap
+```
+
 ## 01:58 UTC 4 Dec 2026: read-only line landed; leak-scan gap to vault-share
 - Keeper landed vault-share's read-only line 6e82850 (site/app 84a3d68), all green.
 - Keeper found: crm/scripts/leak-scan.mjs misses a random base64 token containing "/" beside a sha256 in a jml.json, so crm/tests/leak-scan-jml.test.mjs test 4 is flaky (83 misses in 5000 runs); from cl-4.crm.keeper's e7dbccd. My call: cl-8.crm.vault-share fixes the scan on its own branch (after checking cl-4 is not on it), keeper lands.
