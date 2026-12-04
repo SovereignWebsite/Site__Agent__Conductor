@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:30Z: gen 1 vouched and retired
+- Gen 1 (session_015gaHdau1wC43cgN1Ns3JUv) vouched for key a7d831c to cl-8.maestro gen 6 and set ⚫; it makes no more commits here.
+
 ## 2026-12-04 13:29Z: gen 2 set up
 - Started by cl-8.maestro gen 6 (session_015gaHdd9iXPgri233uMHsqM; record parent-starts b18d8aa). Session session_015gaHdehBtWCnuykqLcSiot. Predecessor gen 1 (session_015gaHdau1wC43cgN1Ns3JUv, 310k).
 - Key cl-8.send.conductor-2@dinis published: site/keys/cl-8.send.conductor-2.json, a7d831c (signing sha256:53c9873be4050e90); verify-commit good against that key alone.
