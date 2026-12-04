@@ -42,11 +42,21 @@
   "waiting_on": [
     {
       "who": "cl-8.padel.conductor@dinis",
-      "what": "facts check of format.md beats and of the three script topics",
+      "what": "fact check of format.md, script 01 facts F1 to F8, and confirmation of topics 02 (bandeja) and 03 (lob) with coaches",
+      "since": "2026-12-04T04:52Z"
+    },
+    {
+      "who": "cl-8.maestro@dinis",
+      "what": "how account B vaults studio films (a vault for renders over 500 KB)",
+      "since": "2026-12-04T04:45Z"
+    },
+    {
+      "who": "cl-8.decisions@dinis",
+      "what": "which Instagram account posts; music; vault (format.md, Open questions)",
       "since": "2026-12-04T04:45Z"
     }
   ],
-  "title": "🟣 ▶️ 🎬 cl-8.padel-movie.conductor@dinis",
+  "title": "🟢 ⏳ 🎬 cl-8.padel-movie.conductor@dinis",
   "generation": 1,
   "generations": [
     {

@@ -7,6 +7,7 @@ Newest first. Times UTC.
 - render/: reel.template (the page, kept off the site), reel.js (our layer on b.padel.studio's padel.js and figures.js, loaded unchanged: per-player colours, glow rings, a 1.3x behind view, an upright and zoomable top view, chips, forehand and backhand cones, cards, kinetic type in Anton, SIL OFL, fetched at render time and not committed), script.js (script 01 as data, the studio's bandeja-and-recovery play re-coloured), render.mjs (headless Chromium frame by frame into ffmpeg).
 - Draft 1, silent cut: 54 s, 1080x1920, 30 fps, H.264, 8.9 MB, sha256 1824920be3168464; stamped on every frame "DRAFT 1 · FACTS BEING CHECKED · DRAWN IN CODE WITH PADEL STUDIO". Rendered in 3 min 19 s, no page errors. In this session's scratchpad only (no vault yet); shown to Dinis in this session, posted nowhere. Contact sheet render/draft1-contact.jpg (175 KB).
 - cfa6fa7 put render/reel.html on the site without Open Graph tags (tools/check.sh flagged it; I pushed before reading that line): fixed in the next commit by renaming it reel.template.
+- Title 🟢 ⏳ (onboarding done; waiting on the padel cell). Draft 1 MP4 and contact sheet sent to Dinis in this session (file cards), for review only.
 - Known flaws to fix in draft 2: open lock icon reads poorly; the lefty beat looks like the right-handed one (needs a visible left-hand racket); no ball trail arcs yet; behind-view crop edge is hard; no audio bed.
 
 ## 2026-12-04 04:50 set up, first work started
