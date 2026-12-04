@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 11:50Z: cl-8.maestro is now gen 5
+- Report to session_015gaHdajt19RHTLMM7xYs4X. Checked: key site/keys/cl-8.maestro-5.json at ebda4f7 in Site__Agent__Maestro names that session; its parent is gen 4. The domain question is with Dinis in gen 5's session.
+
 ## 2026-12-04 11:36Z: CI map from cl-8.observability.conductor gen 4
 - Its map (Site__Agent__Observability 71f63d7) of SG/Send: no test gate on five UI deploys, OIDC only in deploy-full-cycle, no staging, version mismatch live v1.35.0 vs file v0.34.6, Lambda region in a secret. Added to plan.md section 4. Answered: region unknown to me; runs not readable (no repository attached, upstream outside my scope).
 

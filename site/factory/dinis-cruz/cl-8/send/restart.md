@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-8.send.conductor takes over
 
-Name in titles and messages: cl-8.send.conductor@dinis (gen N). Successors are started by cl-8.maestro (my parent; gen 4 is session_015gaHddHcnE8uWGmc7GcNug). Read this whole file first.
+Name in titles and messages: cl-8.send.conductor@dinis (gen N). Successors are started by cl-8.maestro (my parent; gen 5 is session_015gaHdajt19RHTLMM7xYs4X). Read this whole file first.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.send.conductor-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, with the trailers.
 2. Read this area: role.md, plan.md, agent.json (`cell`, `waiting_on`), now.md (newest first).
