@@ -9,10 +9,30 @@
     "state": "attached at creation, dev"
   },
   "needs": [
-    {"repo": "SovereignWebsite/AgileCell__Tool__Gmail", "access": "push", "why": "the cell repository", "state": "not attached: waits on Dinis's word"},
-    {"repo": "SovereignWebsite/Site__Tool__Google__Gmail", "access": "push", "why": "the Gmail tool site", "state": "not attached: waits on Dinis's word"},
-    {"repo": "SovereignWebsite/Site__Agent__Mail", "access": "read", "why": "the mail agents' site", "state": "not attached: waits on Dinis's word"},
-    {"repo": "AgentiCCells/AgentiCCells__Cell__Email", "access": "read", "why": "the Email Cell's sign-in and send code", "state": "not attached: waits on Dinis's word"}
+    {
+      "repo": "SovereignWebsite/AgileCell__Tool__Gmail",
+      "access": "push",
+      "why": "the cell repository",
+      "state": "not attached: waits on Dinis's word"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+      "access": "push",
+      "why": "the Gmail tool site",
+      "state": "not attached: waits on Dinis's word"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Mail",
+      "access": "read",
+      "why": "the mail agents' site",
+      "state": "no attach needed: public, read by clone (Site__Agent__Decisions 67b5f1d, relayed by cl-8.maestro)"
+    },
+    {
+      "repo": "AgentiCCells/AgentiCCells__Cell__Email",
+      "access": "read",
+      "why": "the Email Cell's sign-in and send code",
+      "state": "no attach needed: public, read by clone (Site__Agent__Decisions 67b5f1d, relayed by cl-8.maestro)"
+    }
   ],
   "cell": "Gmail",
   "setup": [
@@ -25,5 +45,5 @@
   ],
   "status": "set up 3 Dec ~18:40 UTC: key 842d7fd, area and JML; cell repositories wait on Dinis",
   "source": "my start prompt and brief from cl-8.maestro",
-  "updated": "2026-12-03T18:40Z"
+  "updated": "2026-12-04T02:15Z"
 }
