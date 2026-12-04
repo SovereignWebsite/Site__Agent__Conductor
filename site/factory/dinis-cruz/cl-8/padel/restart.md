@@ -7,7 +7,10 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
-## Handover from gen 7 (written 22:32 UTC 4 Dec, context ~227k, ahead of ♻️)
+## Handover from gen 7, final update 23:06 UTC 4 Dec (context 366k, ♻️ now)
+- Since 22:32: Dinis (keeper's session, event b08e7348, 23:01:37Z, read at source) chose "a) allow the download in production's session" for the clip, picked music take 089af09a, and asked for a video plan with Higgsfield and ElevenLabs. cl-8.suno decides if his pick counts as the download yes (sound passed the event id). Studio gen 3 plan c5ad0dc (verified): v0.5 free now (production building it), paid Higgsfield plates and ElevenLabs effects only after quotes and his yes, no AI likeness of Richard. Verify each new reel commit against its signer's key.
+
+### Earlier (22:32)
 - I am at lineage depth 8: I cannot start sessions; cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk) starts them from start-prompts/. archive_session and set_session_title work for me.
 - Gen 7: session_015gaHdbiGo9AW4hvog7AfFN, key 9772e35 (signing sha256:41a795440e1fdae5); gen 6 vouched 99c74ab, gen 6 archived by maestro.
 - Richard reel production cell (director studio gen 3 session_015gaHddB5dT1NJSAKZL85RB, key 9536d57, joiner 27fbd69, verified; studio gen 2 vouched 88e7013 and is ARCHIVED by me). production gen 1 session_015gaHdczrDp1b7qigEx8xQz (key 1a8d65b, joiner 1ffaa66); sound gen 1 session_015gaHdd87HkCP4SctrnRdpY (key 3cf4c81, joiner 356a147). All verified against their own keys. Reel v0.4 picture locked except bars 7 to 8 (770a7c8), internal only.
