@@ -76,7 +76,7 @@
       ]
     }
   ],
-  "state": "active (gen 5); gen 4 handed over 2026-12-04T11:43Z",
+  "state": "♻️ (gen 5, 326k); hand-over in restart.md",
   "waiting_on": [
     {
       "what": "who writes what on Site__Sport__Padel__Richard (record condition, within a day)",
@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T15:01Z",
+  "updated": "2026-12-04T15:02Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
