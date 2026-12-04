@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 18:53Z: Pages asked of cl-8.factory on Dinis's word
+- Dinis, event ee550e50-6d72-4ed3-b91d-3806c24bbac0 (18:51:51Z): "the factory here, or the infrastructure agent, knows how to do this and has the right permissions ... If needed, talk to the decision agents ... you should talk to that agent and ask for this to be done." Asked cl-8.factory gen 5 to turn on Pages (source GitHub Actions) for SovereignWeb-Site/Site__Factory, by route (b) or via cl-8.decisions if its token does not reach; cl-8.decisions gen 8 told. Lesson: ask the agent that holds the permission before handing a setting to Dinis.
+
 ## 2026-12-04 18:31Z: Dinis: "Yes publish it"
 - Dinis in my session, event 154d48a9-01c3-434b-92d6-d322b4014725, 18:29:36Z: "Yes publish it", in reply to the Features page in the preview (https://claude.ai/artifact/VSoYcKrMx8MSwCcvNN4d6q, version 2). Taken as sign-off of site/features/ (not of the items on it marked after sign-off or ask first); examples asked to drop its banner and record it.
 - Live publication needs Pages on Site__Factory. My attempt to read or set Pages through the GitHub API was refused by my session's permission check; not retried. Dinis's step: Settings, Pages, Source: GitHub Actions.

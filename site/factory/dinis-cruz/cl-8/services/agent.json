@@ -94,8 +94,8 @@
   "waiting_on": [
     {
       "what": "Pages on for SovereignWeb-Site/Site__Factory (source GitHub Actions); my proxy refuses POST /pages",
-      "who": "Dinis: set Pages source GitHub Actions on SovereignWeb-Site/Site__Factory (cl-8.factory gen 5, 17:27Z: its IaC token covers SovereignWebsite only; recommends Dinis does it)",
-      "since": "2026-12-04T17:25Z"
+      "who": "cl-8.factory gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK), asked 18:53Z on Dinis's word ee550e50 (18:51:51Z); cl-8.decisions gen 8 informed",
+      "since": "2026-12-04T18:53Z"
     },
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
