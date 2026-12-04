@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:17: started cl-8.decisions@dinis (gen 3), session_015gaHdbUu8WvPme2i3fmRib, from Site__Agent__Decisions dev. Basis: signed record 2026-12-04__parent-starts (b18d8aa), .sig verifies against keys/cl-8.decisions.json ("Good sovereignwebsite-decision signature for cl-8.decisions@dinis"); authority Dinis direct, read at source with get_event: cl-8.maestro gen 1's session, 04:09:20Z, iOS, event 8b0e53c4-928f-4702-8e3a-fad0b6272379 (the record's event_uuid tail is wrong, -e5e8-4df0-ac8a-d57c0b005adf; asked gen 3 to correct it). Also recycle-starters-final verifies. Outgoing gen 2 (session_015gaHdbzyeJ1J3BfM2un89t, ~318k) does the key swap.
 - 2026-12-04 04:16: started cl-8.jml@dinis (gen 2), session_015gaHdefQEeaKzryW71D7VL, from Site__Agent__JML dev with its restart.md, title "🟣 ▶️ 🪪 cl-8.jml@dinis (gen 2)". Generation 1 (session_015gaHddTnU9KgfprcGnoNLs, ~549k) told to commit gen 2's key and go ⚫. Pushed my key ccd63c5 and area 8ff52f2; told cl-8.maestro (asked it to archive my gen 1), cl-8.decisions (asked whether cl-8.decisions gen 3 is mine to start) and gen 1.
 - 2026-12-04 04:20: generation 2 set up (session_015gaHdaH8gcxwjxGyHyP14L), started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx). Key: site/keys/cl-8.conductor.account@dinis.json (fingerprint sha256:ecca4d24b8c44ca3, signing sha256:f1ea64a5bff9d3f1). restart.md said to use a -2 file name; the signer check (.github/ci/signers.mjs keyFiles, selfPublished) reads only <name>.json or <full id>.json and refuses a self-published key while a live one exists, so generation 1 is asked to mark its key superseded first (as cl-8.conductor.observability, 2dee952 then 88e53fc). Read-only clones: Decisions, Maestro, ABP, JML. Job: successors of my agents past 300k, cl-8.jml first.
 - 2026-12-04 04:14: gen 1 hands over. Successor cl-8.conductor.account@dinis (gen 2), session_015gaHdaH8gcxwjxGyHyP14L, started 04:11 UTC by cl-8.maestro gen 2 (parent session_015gaHddPegBXAZddY4eDGfx, checked with get_session). I vouch for its key as reported to me: fingerprint sha256:ecca4d24b8c44ca3, signing sha256:f1ea64a5bff9d3f1, file site/keys/cl-8.conductor.account@dinis.json. My key marked superseded in this commit. Gen 2 takes over everything under Open, starting with the successors listed in restart.md. This session (gen 1) is to be archived; title ⚫.
@@ -36,7 +37,7 @@ Newest first, UTC.
 ## Open
 - Generation 1's key superseded (asked 04:14), then push my key and area.
 - Successors to start, one at a time: cl-8.jml (gen 2, handover Site__Agent__JML 36778ef), then cl-8.security (aef8e58), cl-8.strategy (7235735), cl-8.accountant (9bff011), cl-8.factory, and any other of mine cl-8.observability lists over 300k.
-- cl-8.decisions gen 3 (at 263k per generation 1's restart.md, records recycle-starters and parent-starts): check whether I am its starter before acting.
+- cl-8.decisions gen 3 started (04:16): check and archive gen 2 once gen 3 signs and verifies.
 - Ask Dinis to archive generation 1 once its state is pushed (I am not its parent).
 - cl-8.abp: no cl-8-abp role in abp/policies.json.
 - cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).

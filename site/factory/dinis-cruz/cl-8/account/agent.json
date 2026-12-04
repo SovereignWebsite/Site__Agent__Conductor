@@ -77,12 +77,17 @@
       "since": "2026-12-04T04:15Z"
     },
     {
+      "what": "cl-8.decisions gen 3 set-up (key swap by gen 2, sign and verify)",
+      "who": "cl-8.decisions@dinis gen 3 and gen 2",
+      "since": "2026-12-04T04:16Z"
+    },
+    {
       "what": "archive of my generation 1",
       "who": "cl-8.maestro@dinis",
       "since": "2026-12-04T04:14Z"
     }
   ],
-  "updated": "2026-12-04T04:16Z",
+  "updated": "2026-12-04T04:18Z",
   "title": "🟢 ⏳ 🧭 cl-8.conductor.account@dinis (gen 2)",
   "generation": 2,
   "generations": [
@@ -111,6 +116,17 @@
         "started": "2026-12-04T04:15Z",
         "repo": "SovereignWebsite/Site__Agent__JML dev",
         "replaces": "gen 1, https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs (~549k)",
+        "checks": "pending",
+        "old_archived": false
+      },
+      {
+        "agent": "cl-8.decisions@dinis",
+        "gen": 3,
+        "session": "https://claude.ai/code/session_015gaHdbUu8WvPme2i3fmRib",
+        "started": "2026-12-04T04:16Z",
+        "repo": "SovereignWebsite/Site__Agent__Decisions dev",
+        "replaces": "gen 2, https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t (~318k)",
+        "basis": "signed record 2026-12-04__parent-starts (verified; Dinis 04:09:20Z read at source, event 8b0e53c4-928f-4702-8e3a-fad0b6272379)",
         "checks": "pending",
         "old_archived": false
       }
