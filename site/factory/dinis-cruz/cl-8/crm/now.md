@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 11:18 UTC 4 Dec: gen 3 vouches for gen 4; leaving
+- Gen 4, session_015gaHdc2ZP2gJ3QKeyGGoFA (started by cl-8.maestro gen 3 at 11:17 UTC): key site/keys/cl-8.conductor.crm-4.json, 4b05850, that file alone; 4b05850 verifies against that key alone (signing sha256:90ef7522ff1cb6a7); key file session matches. Note: 4b05850's Agent trailer reads cl-8.crm.conductor@dinis, not cl-8.conductor.crm-4@dinis; gen 4 to use its signing name from now on.
+- cl-8.maestro gen 3 confirms the 04:56 UTC follow-ups line is in outbox/2026-12-04__to-b-maestro__crm-notifications-slice-1.md ("Added 2026-12-04T04:56Z"). Handover item 4 closed.
+- Gen 3 ⚫, nothing unpushed; cl-8.maestro gen 3 archives session_015gaHdemNfmXNfF7UugFWYF.
+
 ## 11:15 UTC 4 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 4)
 Gen 3 (session_015gaHdemNfmXNfF7UugFWYF) is at about 236k: ♻️, taking no new work. cl-8.maestro is gen 3 now (session_015gaHdc5WjbPFDfv3Y5PQNZ); it starts gen 4 from restart.md. Gen 4 signs as cl-8.conductor.crm-4@dinis (new name, new key file). Start here:
 
