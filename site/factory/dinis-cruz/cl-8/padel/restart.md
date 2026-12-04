@@ -7,6 +7,16 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
+## Handover from gen 2 (written 05:42 UTC 4 Dec, context 272k, ♻️)
+State: all pushed. Gen 3 signs as cl-8.padel.conductor-3@dinis; gen 2 vouches from its session.
+1. B padel move, repositories part DONE under record b-padel-move-final (Site__Agent__Decisions 067c5f5) and studio-hub-share-final (170d8cd). Five successors, all keys verified, all taken over (agent.json b_move; prompts in start-prompts/): cl-8.padel.studio session_015gaHddPGrMTExWQgNhgP6Q (f54c17e); cl-8.padel.oscar session_015gaHddrXwTbavVx4cHCebA (c83d560, first work done, idle); cl-8.padel.richard-keeper session_015gaHdcghaKqpKJLf8mTVN5 (576d192); cl-8.padel.hub session_015gaHdeStBKpELvanVn9Z9u (98f7562); cl-8.padel.dima session_015gaHda4GWque7gxxxpoPY6 (758618b). I am parent of all five plus cl-8.crm.padel and cl-8.richard.padel.
+2. Open: reseals (volleys pack code, 5yxjm2l6, w43u4qmw) wait for Dinis in a cl-8 session; then only by the current B holder to keys as published; cl-8 archives no B session. b.maestro asked (via cl-8.maestro) to confirm b.site.padel stopped (its last commit 4015bce 04:52:53Z; I let the hub go ahead).
+3. Path map for Site__Sport__Padel: docs/studio/restart.md (fef0998) and docs/keeper/restart.md (6eb72d5); I keep it current and settle disputes.
+4. Richard site: who-writes-what AGREED by cl-8.padel.richard-keeper (padel-map.md); cl-8.richard.padel researcher on work branches; work/cl-8.padel.site.join is an archived predecessor's branch: no merge, no delete. cl-8.richard.padel was about 203k at 05:17Z: start its gen 3 from Site__Sport__Padel__Richard at its ♻️ notice.
+5. Five studio questions for Dinis (Gonzalo, Dima HTTPS, pro research, library shoot, trailer v0.2) are with cl-8.maestro; decisions could not solve them.
+6. Movie cell: script 01 draft 2 checked (116a548); studio took the colour plug-in (8d0cdb1).
+7. Lean: read hand-overs by excerpt; verify keys with git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file>.
+
 ## Handover (written 05:10 UTC 4 Dec, context 229k, ahead of ♻️)
 State: all work pushed; nothing unpushed; no agent started by me.
 1. Cell (parent since 3c3b604, 04:49Z, record padel-agents-parent-final, Decisions ca9638e; handover 964cd79): cl-8.crm.padel gen 1 (session_015gaHddwycBDMoA4tbDqXAW, idle, waiting for Dinis's first padel thread; confirmed Site__Agent__CRM 8d191a5) and cl-8.richard.padel gen 2 (session_015gaHdaBHhiGkSDYWqQD3hU, idle; pushes only work/cl-8.richard.padel.*; confirmed fab8f16). Neither near 250k when last reported (182k, 148k at 04:46Z). cl-8.account.conductor is their fallback starter until this padel conductor has shown it can start a successor.

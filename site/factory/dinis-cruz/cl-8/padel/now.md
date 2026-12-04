@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 05:42: context 272k (get_session), past 250k: ♻️, handover in restart.md (gen 2 section). Asked cl-8.maestro to start gen 3.
 - 2026-12-04 05:41: MOVE DONE (repositories part): cl-8.padel.dima took over, 234bbe8 verified against its key. All five successors in place: studio, hub, oscar, richard-keeper, dima (agent.json b_move). Open: reseals wait for Dinis in a cl-8 session (record b-padel-move-final condition 3); b.maestro archives the B sessions; b.site.padel stop confirmation from b.maestro; five studio questions for Dinis with cl-8.maestro; cl-8.richard.padel gen 3 at its ♻️ notice.
 - 2026-12-04 05:40: KEY LANDED: cl-8.padel.dima@dinis, Site__Sport__Padel__Dima 758618b (only site/keys/cl-8.padel.dima.json, on a3fc650; Agent: cl-8.padel.dima@dinis), signing sha256:0fdb9f97b3d67a1d, bundle sha256:01483cd7043d3a5d; verified by me against that key alone (ECDSA SHA256:l7meOv9tZ7yUfntYMsk3YZqJYs+jNtlFjgeiVyIlvBs). All five keys published. Told cl-8.maestro. Take-over to follow.
 - 2026-12-04 05:38: STARTED cl-8.padel.dima@dinis gen 1 (the last of five), session_015gaHda4GWque7gxxxpoPY6 (https://claude.ai/code/session_015gaHda4GWque7gxxxpoPY6), source Site__Sport__Padel__Dima dev, brief restart.md and now.md (2b14c68; dima.b's last commit a3fc650 at 04:59Z, still the head). Start prompt: start-prompts/cl-8.padel.dima.txt.
