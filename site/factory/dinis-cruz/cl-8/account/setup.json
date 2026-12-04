@@ -1,35 +1,41 @@
 {
   "agent": "cl-8.conductor.account@dinis",
-  "session": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
+  "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
   "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "access": "push",
     "area": "site/factory/dinis-cruz/cl-8/account/",
     "why": "the agent's own role repository",
-    "state": "attached at creation (dev); pushed c59399a"
+    "state": "attached at creation (dev); generation 2 key in site/keys/cl-8.conductor.account@dinis.json"
   },
   "needs": [
     {
       "repo": "SovereignWebsite/Site__Agent__Decisions",
       "access": "read",
       "why": "the governance request, team.md, records",
-      "state": "public: cloned read-only"
+      "state": "public: cloned read-only (git clone --depth 1, no attach)"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Maestro",
       "access": "read",
       "why": "cl-8 setup map, briefs, jml-ascii.mjs",
-      "state": "public: cloned read-only"
+      "state": "public: cloned read-only (git clone --depth 1, no attach)"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__ABP",
       "access": "read",
       "why": "agent.jml/1 standard and verify.mjs",
+      "state": "public: cloned read-only (git clone --depth 1, no attach)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__JML",
+      "access": "read",
+      "why": "cl-8.jml's restart.md and handover, to start its successor",
       "state": "public: cloned read-only"
     }
   ],
   "cell": "account (governance)",
-  "environment": "env_01SXbi2s3vpJYxREyCxBU5em (inherited from cl-8.maestro)",
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
   "setup": [
     "attach agent_repo; clone the read repositories",
     "bash tools/setup-signing.sh <agent> <session> (sgit)",
@@ -37,6 +43,7 @@
     "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
     "JML joiner: jml.json and jml.txt"
   ],
-  "status": "set up 3 Dec ~15:35 UTC: key c59399a; area and JML in the next commit",
-  "updated": "2026-12-03T15:35Z"
+  "status": "generation 2 set up 4 Dec ~04:20 UTC",
+  "updated": "2026-12-04T04:20Z",
+  "generation": 2
 }

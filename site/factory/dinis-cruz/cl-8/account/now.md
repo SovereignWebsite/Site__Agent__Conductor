@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:20: generation 2 set up (session_015gaHdaH8gcxwjxGyHyP14L), started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx). Key: site/keys/cl-8.conductor.account@dinis.json (fingerprint sha256:ecca4d24b8c44ca3, signing sha256:f1ea64a5bff9d3f1). restart.md said to use a -2 file name; the signer check (.github/ci/signers.mjs keyFiles, selfPublished) reads only <name>.json or <full id>.json and refuses a self-published key while a live one exists, so generation 1 is asked to mark its key superseded first (as cl-8.conductor.observability, 2dee952 then 88e53fc). Read-only clones: Decisions, Maestro, ABP, JML. Job: successors of my agents past 300k, cl-8.jml first.
 - 2026-12-04 04:14: gen 1 hands over. Successor cl-8.conductor.account@dinis (gen 2), session_015gaHdaH8gcxwjxGyHyP14L, started 04:11 UTC by cl-8.maestro gen 2 (parent session_015gaHddPegBXAZddY4eDGfx, checked with get_session). I vouch for its key as reported to me: fingerprint sha256:ecca4d24b8c44ca3, signing sha256:f1ea64a5bff9d3f1, file site/keys/cl-8.conductor.account@dinis.json. My key marked superseded in this commit. Gen 2 takes over everything under Open, starting with the successors listed in restart.md. This session (gen 1) is to be archived; title ⚫.
 - 2026-12-04 04:12: signed record 2026-12-04__parent-starts (Site__Agent__Decisions b18d8aa) verifies against cl-8.decisions gen 2's key (b162b43). It says only the parent starts a session; I start, check and archive the account-wide agents and their successors (cl-8.factory, cl-8.decisions, the panel, cl-8.abp, cl-8.jml, cl-8.observability); generations numbered; self-starts withdrawn; cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) starts my successor first. Dinis's words (event 8b0e53c4-e5e8-4df0-ac8a-d57c0b005adf) not found by get_event in either maestro session; noted, not read at source. After my successor: cl-8.jml (2), cl-8.decisions gen 3 (at 263k), cl-8.security, cl-8.strategy, cl-8.accountant.
 - 2026-12-04 03:15: cl-8.security also due (~310k, handover Site__Agent__Security aef8e58); held with the others, told.
@@ -32,10 +33,10 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- Successors waiting on a starter: cl-8.conductor.account (me), cl-8.jml, cl-8.strategy, cl-8.accountant, cl-8.security. Dinis asked (here, and by cl-8.maestro).
-- Recycle me: cl-8.maestro to start "cl-8.conductor.account@dinis (2)"; I commit nothing more of substance meanwhile and archive nothing.
-- cl-8.jml (2): record recycle-starters (b0e60f8) in force; cl-8.maestro starts it in my place, or my successor does (asked 03:12), with Site__Agent__JML as source_url and its restart.md; cl-8.jml asks that its session not be archived until the successor confirms.
+- Generation 1's key superseded (asked 04:14), then push my key and area.
+- Successors to start, one at a time: cl-8.jml (gen 2, handover Site__Agent__JML 36778ef), then cl-8.security (aef8e58), cl-8.strategy (7235735), cl-8.accountant (9bff011), cl-8.factory, and any other of mine cl-8.observability lists over 300k.
+- cl-8.decisions gen 3 (at 263k per generation 1's restart.md, records recycle-starters and parent-starts): check whether I am its starter before acting.
+- Ask Dinis to archive generation 1 once its state is pushed (I am not its parent).
 - cl-8.abp: no cl-8-abp role in abp/policies.json.
 - cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
-- The request's open point: counsel sits as reviewer when personal data or terms are touched, unless Dinis says otherwise.
-- `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine; already noted by cl-8.conductor.aws. To the keeper of this site.
+- `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.

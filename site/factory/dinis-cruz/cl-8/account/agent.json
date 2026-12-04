@@ -5,21 +5,21 @@
   "owner": "dinis-cruz",
   "project": "account cl-8 governance (account level, not a project or area)",
   "role": "Account-level (governance) conductor for cl-8: does the conductor actions that are account level, vs project or area level. Starts cl-8's governance sessions on Dinis's word in this session; does not do their work.",
-  "session": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
-  "started": "2026-12-03T15:30Z",
+  "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
+  "started": "2026-12-04T04:11Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis",
-    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-    "basis": "Dinis, ~15:29 UTC 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"ok, when you receive the request for a account level conductor from the decisions agent, please created it\"; what I am, Dinis in cl-8.decisions's session 15:28:28 UTC: \"yes we need a governance conductor (what about account conductor) which is the one that does conductor actions that are account level , vs project / area level\""
+    "agent": "cl-8.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
+    "basis": "Dinis Cruz, in cl-8.maestro's session ~04:07 UTC 4 Dec 2026: \"only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session. And I like when you actually keep a number of how many generations we had of those ... sessions.\" (relayed in my start prompt; in Site__Agent__Maestro CLAUDE.md)"
   },
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.account.json (this repository, c59399a)",
-    "fingerprint": "sha256:670f4abadc4c1071",
-    "signing_fingerprint": "sha256:c4effeced94a5d37",
-    "note": "Superseded 2026-12-04 by gen 2's key."
+    "where": "site/keys/cl-8.conductor.account@dinis.json (this repository)",
+    "fingerprint": "sha256:ecca4d24b8c44ca3",
+    "signing_fingerprint": "sha256:f1ea64a5bff9d3f1",
+    "note": "Generation 2's session key; generation 1's (site/keys/cl-8.conductor.account.json, signing sha256:c4effeced94a5d37) is marked superseded by generation 1."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -69,18 +69,35 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "handed over to gen 2 (session_015gaHdaH8gcxwjxGyHyP14L); to be archived",
-  "waiting_on": [],
-  "updated": "2026-12-04T04:14Z",
-  "title": "⚫ 🧭 cl-8.conductor.account@dinis (gen 1)",
-  "successor": {
-    "agent": "cl-8.conductor.account@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
-    "started_by": "cl-8.maestro gen 2",
-    "at": "2026-12-04T04:11Z",
-    "key": {
-      "fingerprint": "sha256:ecca4d24b8c44ca3",
-      "signing_fingerprint": "sha256:f1ea64a5bff9d3f1"
+  "state": "onboarding",
+  "waiting_on": [
+    {
+      "what": "generation 1 marks its key superseded so mine can be pushed",
+      "who": "cl-8.conductor.account@dinis gen 1",
+      "since": "2026-12-04T04:14Z"
     }
+  ],
+  "updated": "2026-12-04T04:20Z",
+  "title": "🟣 ▶️ 🧭 cl-8.conductor.account@dinis (gen 2)",
+  "generation": 2,
+  "generations": [
+    {
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
+      "started": "2026-12-03T15:30Z",
+      "started_by": "cl-8.maestro@dinis (gen 1)",
+      "ended": "recycled past 300k (~394k), handover 36a71be",
+      "archive": "asked of Dinis (I am not its parent)"
+    },
+    {
+      "gen": 2,
+      "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
+      "started": "2026-12-04T04:11Z",
+      "started_by": "cl-8.maestro@dinis (gen 2)"
+    }
+  ],
+  "agent_generations": {
+    "note": "Successors I start as parent, one at a time; each line: agent, generation, session, started, checks, old session archived.",
+    "list": []
   }
 }
