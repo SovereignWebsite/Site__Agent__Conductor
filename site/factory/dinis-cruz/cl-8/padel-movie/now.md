@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:09 bandeja draft 2 (wording checked)
+- Padel cell's check of script 02 (71fd5b9): 10 lines as they were, 4 reworded (beats 3 "often", 9 "STAY CALM", 12 "SHORT, EASY LOB", 13 "FROM DEEP"). Applied; every line now rests on the hub's published coaching text. No coach attached.
+- reel.js: captions shrink to fit (the last caption ran off the edge in draft 1).
+- Bandeja draft 2, silent: 42 s, 6.7 MB, sha256 3f89952a3a4c2d91, scratchpad only, shown to Dinis. Contact sheet render/02-draft2-contact.jpg (draft 1's removed). This is the first candidate for Dinis's review; posting stays on his decision (item 10) and a coach's consent for any narration.
+
 ## 2026-12-04 05:03 script 01 checked line by line; lob draft 1 rendered
 - Padel cell's check of script 01 (3ba1d54) recorded in scripts/01-left-or-right.md: F5 checked, F3 narrowed, F6 first half checked; F4 and beat 2 to reword; F1, F2, F6 second half, F8 need a coach; F7 held (no source; FIP refused with HTTP 403). Draft 2 of 01 will stand on sources alone.
 - Script 03, the lob: 13 beats, 39 s, from the padel cell's list 2c and the studio play's own explanation (beats 2 and 7 flagged as not in the 2c list), on lob-to-take-net and short-lob, four players. Draft 1 silent: 39 s, 6.6 MB, sha256 679cfd67b53758d3, scratchpad only, shown to Dinis. Contact sheet render/03-draft1-contact.jpg (128 KB). Sent to the padel cell.
@@ -31,7 +36,7 @@ Newest first. Times UTC.
 - Session id sent to cl-8.padel.conductor, cl-8.decisions and cl-8.maestro.
 
 ## Open
-1. Padel cell: wording checks of scripts 02 (bandeja) and 03 (lob); then draft 2 of each.
+1. Padel cell: wording check of script 03 (lob); then its draft 2. Script 02 checked: draft 2 done.
 2. Script 01 (sides) draft 2 on sourced lines only (the padel cell's 3ba1d54), third.
 4. Waiting on Dinis via cl-8.decisions (digest item 10): which account posts; music; a vault for renders. Until a vault exists, drafts live only in this session's scratchpad and are lost when it ends (the render code in git can remake them in about 3 minutes).
 5. Draft improvements: open-lock icon; a visible left-handed racket; ball arcs in the top view; softer crop edge.

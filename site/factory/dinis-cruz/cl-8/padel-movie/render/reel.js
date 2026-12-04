@@ -74,11 +74,11 @@
   }
   function caption(text, key, lt, accent) {
     const a = Math.min(1, Math.max(0, (lt - 0.25) / 0.2)); if (!a) return;
-    ctx.save(); ctx.globalAlpha = a; ctx.font = `76px ${FONT}`;
-    const words = text.split(' '), y = 1420, sp = ctx.measureText(' ').width;
-    const widths = words.map((w) => ctx.measureText(w).width), total = widths.reduce((s, w) => s + w, 0) + sp * (words.length - 1);
-    let x = W / 2 - Math.min(total, 900) / 2;
-    words.forEach((w, i) => { outlined(w, x, y, 76, key && key.split(' ').includes(w) ? accent : COL.white, 'left'); x += widths[i] + sp; });
+    ctx.save(); ctx.globalAlpha = a;
+    const words = text.split(' '), y = 1420; let size = 76, sp, widths, total;
+    do { ctx.font = `${size}px ${FONT}`; sp = ctx.measureText(' ').width; widths = words.map((w) => ctx.measureText(w).width); total = widths.reduce((s, w) => s + w, 0) + sp * (words.length - 1); } while (total > 880 && (size -= 2) > 40);
+    let x = W / 2 - total / 2;
+    words.forEach((w, i) => { outlined(w, x, y, size, key && key.split(' ').includes(w) ? accent : COL.white, 'left'); x += widths[i] + sp; });
     ctx.restore();
   }
   function chip(text, x, y, col, lt, delay) {
