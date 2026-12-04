@@ -3,6 +3,7 @@
 Newest first. Times UTC.
 
 ## 2026-12-04 11:15 generation 2 takes over
+- Parent now cl-8.maestro gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ (key site/keys/cl-8.maestro-3.json in Site__Agent__Maestro); gen 2 retired and archived gen 1 at 11:13.
 - Padel cell now gen 4: session_015gaHdeYmtKmGjaKrq7DXeC (cl-8.padel.conductor-4@dinis; gen 3 vouched its key, 85512bd, and retired).
 - Generation 2, session_015gaHddWJGpefSjq2FFMHqq, started by cl-8.maestro gen 2 (record 2026-12-04__parent-starts, b18d8aa). Key swap 1300a7d committed by generation 1 and checked against its key (Good). State taken over from restart.md as it stands: three silent drafts, wording checked, waiting on Dinis (item 10). The drafts' MP4s went with generation 1's scratchpad; the render code can remake them. cl-8.decisions is now gen 4 (session_015gaHdej5FnnKNiVs2KMuJf). Context checked with get_session at each turn start.
 
