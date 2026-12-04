@@ -13,7 +13,7 @@
     "basis": "Dinis, about 18:38 UTC 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"I also would like to work here with the GMail cell\""
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.gmail.md",
-  "reports_to": "cl-8.maestro@dinis",
+  "reports_to": "cl-8.maestro@dinis (gen 2, session_015gaHddPegBXAZddY4eDGfx)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.gmail.json (this repository, 842d7fd)",
@@ -47,6 +47,6 @@
   ],
   "state": "active",
   "waiting_on": [],
-  "updated": "2026-12-04T03:17Z",
+  "updated": "2026-12-04T04:13Z",
   "push_conditions": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2: Site__Tool__Google__Gmail cl-8 area and docs only; sign-in, scopes, tokens, sending, signoff, CSP to the panel with a security review; AgileCell__Tool__Gmail dev, own area and cell working paths, no .github or settings; no contact data or message content; no paid-service credentials in workflows"
 }
