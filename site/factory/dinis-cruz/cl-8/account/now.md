@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 15:07: cl-8.factory gen 4 ♻️, hand-over 4a5dbcb (verifies against its key). Started cl-8.factory@dinis (gen 5), https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK, 15:05, from Site__Agent__Factory dev, basis parent-starts (pulled first; no other gen 5). Gen 4 commits the swap.
 - 2026-12-04 15:06: cl-8.factory gen 4 at ~280k (get_session; reported by padel via maestro gen 8), no hand-over yet. Asked it to set ♻️, write its hand-over in restart.md and push; then I start gen 5 (pulled first).
 - 2026-12-04 14:59: cl-8.maestro is gen 8, session_015gaHddDA93qgsLf63rJ7Yk; its key commit 1beb824 (site/keys/cl-8.maestro-gen8.json) verifies, Claude-Session matches. Reports go there, one short message per batch.
 - 2026-12-04 14:28: Dinis, typed in cl-8.factory gen 4's session at 14:25:18 (event d97268bd, read by me at source; relayed by factory gen 4): "also when refreshing a session please always include at the end of the session archived the link to the new one". Rule added to role.md. Retitled with the new session's full link: factory gen 3, decisions gen 6, my gen 5, and the unused duplicate factory gen 4. Gen 5's record shows unpushed_work true on a local branch gen5; its commits through a1bed83 are on dev.
