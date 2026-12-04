@@ -75,7 +75,7 @@
       "role": "sub-agent of the instructor's site project (Site__Sport__Padel__Richard), with its keeper richard.b; outside the CRM cell",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.padel.site.md",
       "repos": "Site__Sport__Padel__Richard (source_url; push to attach; not named in its ABP yet)",
-      "state": "joined 01:58 UTC: Site__Sport__Padel__Richard attached (push); key signing sha256:4e3cb6cd9924bd63; signed branch work/cl-8.padel.site.join (key, docs/agents/cl-8.padel.site/now.md); not on dev until the ABP names it; asking Dinis; 01:59 UTC renamed cl-8.richard.padel on Dinis's word in its session (key file site/keys/cl-8.richard.padel.json, same key; old marked superseded; branch work/cl-8.richard.padel.join)",
+      "state": "joined 01:58 UTC: Site__Sport__Padel__Richard attached (push); key signing sha256:4e3cb6cd9924bd63; signed branch work/cl-8.padel.site.join (key, docs/agents/cl-8.padel.site/now.md); not on dev until the ABP names it; asking Dinis; 01:59 UTC renamed cl-8.richard.padel on Dinis's word in its session (key file site/keys/cl-8.richard.padel.json, same key; old marked superseded; branch work/cl-8.richard.padel.join); 03:09 UTC on cl-8.decisions' record: work/cl-8.richard.padel.research 8e76fe3 (on dev f52a5e1), /admin/research/ widened from 7 to 12 padel coaching sites, check.sh passes, for richard.b to merge; ABP naming with Dinis via decisions' digest",
       "formerly": "cl-8.padel.site@dinis"
     }
   ],
@@ -87,7 +87,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T01:57Z",
+  "updated": "2026-12-04T03:10Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
