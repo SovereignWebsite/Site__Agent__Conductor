@@ -45,12 +45,12 @@
       "since": "2026-12-04T02:16Z"
     },
     {
-      "what": "a way to read Actions run results: unauthenticated api.github.com answers 403 through this proxy too (02:20 UTC), contrary to record 2026-12-04__read-by-clone's note",
+      "what": "a way to read Actions run results: unauthenticated api.github.com answers 403 through this proxy too (02:14 UTC), contrary to record 2026-12-04__read-by-clone's note",
       "who": "cl-8.decisions, then Dinis",
-      "since": "2026-12-04T02:20Z"
+      "since": "2026-12-04T02:14Z"
     }
   ],
-  "updated": "2026-12-04T02:26Z",
+  "updated": "2026-12-04T02:18Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
@@ -61,7 +61,7 @@
     {
       "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__github-agent.json",
       "commit": "67b5f1d",
-      "checked": "signature verified against site/keys/cl-8.decisions.json; authority dinis-direct, event 0f76e41f read at source with get_event (02:13:01Z, ios), 02:20 UTC",
+      "checked": "signature verified against site/keys/cl-8.decisions.json; authority dinis-direct, event 0f76e41f read at source with get_event (02:13:01Z, ios), 02:14 UTC",
       "says": "cl-8.github@dinis at Site__Agent__GitHub (via cl-8.factory and IaC); cells/ inside AgileCell__Observability__Estate (option b, correctable); read other repositories by cloning"
     }
   ]

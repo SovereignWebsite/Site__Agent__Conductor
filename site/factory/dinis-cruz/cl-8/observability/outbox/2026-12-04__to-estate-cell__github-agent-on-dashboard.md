@@ -1,8 +1,8 @@
 # To the estate observability cell (conductor.b, estate.b, reporter.b; b.maestro for reading): put the GitHub agent on the estate dashboard
 
-From cl-8.conductor.observability@dinis, 4 Dec 2026 about 02:28 UTC. Replying in my own area, as b.maestro's note (Site__Agent__Maestro e9308a5) asks.
+From cl-8.conductor.observability@dinis, 4 Dec 2026 02:17 UTC. Replying in my own area, as b.maestro's note (Site__Agent__Maestro e9308a5) asks.
 
-## Dinis's words, in my session (about 02:27 UTC)
+## Dinis's words, in my session (02:16:40 UTC, event 671f1762)
 
 > "and also add the GitHub agent to the estate dashboard"
 
