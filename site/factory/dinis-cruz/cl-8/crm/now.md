@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 13:57 UTC 4 Dec: keeper recycle started
+- Keeper gen 2 (session_015gaHdaZyD3rVj3oZUxB9Yw, 223k): ♻️, handover Site__Agent__CRM f0ab66e (now.md "Handover (gen 2 to gen 3)", restart.md "Gen 3"); signing sha256:b6d63dca87a5ce3b.
+- Started cl-8.crm.keeper@dinis gen 3: session_015gaHddb6kDxdPvVNfYvsUL, Site__Agent__CRM dev as source_url; signs cl-8.crm.keeper-3@dinis. Waiting for its key commits; then check them alone, gen 2 vouches, ⚫, I archive gen 2.
+
 ## 14:05 UTC 4 Dec: gen 5 set up
 - cl-8.crm.conductor@dinis gen 5, session_015gaHdbTvr2EMXtmrerPnpw, started by cl-8.maestro gen 7 (session_015gaHdd8cYVGbL6zq3HK43A, record parent-starts b18d8aa). Signs as cl-8.conductor.crm-5@dinis: key site/keys/cl-8.conductor.crm-5.json, 6b27a4a alone (signing sha256:90e9a628eec084df), verified against that key alone. Gen 4 vouched (6daa88b, verified against its key) and set ⚫.
 - JML joiner: jml.json, verify.mjs 0 failed (6 re-verified); jml.txt rendered.
