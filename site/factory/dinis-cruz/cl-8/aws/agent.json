@@ -75,7 +75,7 @@
       "role": "identity and access: a second Google identity into AWS, then managing users; beside iam.aws.a and security.aws.a",
       "brief": "briefs/cl-8.aws.iam.md (9d96608); start prompt briefs/cl-8.aws.iam-restart-4.md (53662af)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "gen 6 onboarding: DNS .org/.ai/send.sgit.ai first, then OAuth access, then Lambda roles R1",
+      "state": "gen 6 holds the role: DNS draft 3 (security round 3, D10 to D13), then OAuth access, then Lambda roles R1",
       "generations": [
         {
           "gen": 1,
@@ -109,14 +109,16 @@
           "key": "Site__Agent__AWS 57419d1 (signing sha256:3d98e3948194286a, Owner override; verified locally)",
           "joiner": "548b5c4 (verify.mjs 0 failed)",
           "to": "2026-12-04T13:25Z",
-          "left": "about 241k tokens; hand-over Site__Agent__AWS 1795f83; to be archived by me after gen 6's checks"
+          "left": "about 263k tokens; hand-over Site__Agent__AWS 1795f83, key superseded 0ed49b0; archived by me 13:29Z after gen 6's checks"
         },
         {
           "gen": 6,
           "session": "https://claude.ai/code/session_015gaHdbDbNq5RRXHXWdxpia",
           "from": "2026-12-04T13:26Z",
           "started_by": "cl-8.conductor.aws gen 4",
-          "prompt": "briefs/cl-8.aws.iam-gen-6.md"
+          "prompt": "briefs/cl-8.aws.iam-gen-6.md",
+          "key": "Site__Agent__AWS 702b028 (signing sha256:6381337a95af9d27; Owner override; verified locally)",
+          "joiner": "25d7016 (verify.mjs 0 failed)"
         }
       ]
     },
@@ -162,7 +164,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T13:27Z",
+  "updated": "2026-12-04T13:29Z",
   "successor": null,
   "generation": 4,
   "generations": [
