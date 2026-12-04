@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:24: rule relayed by cl-8.maestro: update my title first the moment I process a message from Dinis. In role.md. Title stays "🟡 🙋 🧭"; my four questions are still open.
 - 2026-12-04 02:22: acted on signed record 2026-12-04__read-by-clone (Site__Agent__Decisions 67b5f1d), relayed by cl-8.maestro. Checked both: the .sig verifies against site/keys/cl-8.decisions.json (namespace sovereignwebsite-decision); authority dinis-direct, his words read at source (event 0f76e41f, 02:13:01Z, iOS). Rule: read by clone, attach only to push. Cloned read-only: AgentiCCells__Site__Video-Recorder f0306cf (dev, 1 Dec), AgentiCCells__Site__Tools a128402 (dev, 1 Dec, team/ of an earlier tools team), AgentiCCells__Site__Image-Tools 0cdcf1a, and the upstream the-cyber-boardroom/SGraph-AI__Tools a905a5c (dev tip, 1 Sep 2026; the Video Recorder is at sgraph_ai_tools__static/core/sg-video-recorder/v0/v0.1). The upstream is public: the 403 was the attach, not reading. Question (1) narrows to push access only.
 - 2026-12-04 02:09: correction (Site__Agent__Maestro 6e3835c, relayed by cl-8.maestro): no code blocks in answers to Dinis; maps as plain numbered lines or short indented lists. Replaces the 30-wide rule below. In role.md.
 - 2026-12-04 02:08: ASCII maps for Dinis at most 30 characters wide, top to bottom, no columns (Site__Agent__Maestro 9f9db5c, relayed by cl-8.maestro). In role.md.
