@@ -9,6 +9,7 @@
 <canvas id="reel" width="1080" height="1920"></canvas>
 <script src="studio/padel.js"></script>
 <script src="studio/figures.js"></script>
+<script src="studio/colours.js"></script>
 <script src="reel.js"></script>
 <script src="script.js"></script>
 </body>

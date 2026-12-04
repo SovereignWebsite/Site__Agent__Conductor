@@ -1,6 +1,6 @@
 /* Padel reel renderer: vertical 1080x1920 explainer reels drawn in code, frame by frame.
    Builds on account B's b.padel.studio (Site__Sport__Padel site/studio/assets/padel.js and figures.js), loaded
-   unchanged beside this file; this file only adds a theme, per-player colours, glow rings, chips, cones and cards.
+   and colours.js (8d0cdb1, per-player colour, taken from our proposal) unchanged beside this file; this file adds a theme, glow rings, chips, cones and cards.
    Made by cl-8.padel-movie.conductor@dinis, 4 Dec 2026. A script file sets window.REEL = { beats: [...] } and
    render.mjs calls window.reelFrame(t) for each frame. Safe zones per format.md. */
 (function () {
@@ -17,14 +17,13 @@
     racket: '#f4f4f4', racketFill: 'rgba(15,15,25,.75)', ballPath: 'rgba(230,255,80,.35)', ballDone: 'rgba(230,255,80,.9)'
   });
 
-  // per-player colour: the studio colours by team; we swap the team colour for the player being drawn
+  // per-player colour: the studio's own colours.js (Site__Sport__Padel 8d0cdb1), loaded before this file; here only the
+  // glow ring under each figure in the behind view, in the player's colour
   const proto = P.Renderer.prototype, drawPlayer = proto.drawPlayer;
   proto.drawPlayer = function (v, p) {
-    const pl = this.play && this.play.players.find((x) => x.id === p.id), T = this.th;
-    if (!pl || !pl.color) return drawPlayer.call(this, v, p);
-    const keep = T.team[pl.team]; T.team[pl.team] = { fill: pl.color, ink: '#000', trail: keep.trail };
-    if (v.name === 'behind') ring(this.ctx, v, p, pl.color);
-    try { return drawPlayer.call(this, v, p); } finally { T.team[pl.team] = keep; }
+    const pl = this.play && this.play.players.find((x) => x.id === p.id);
+    if (pl && pl.color && v.name === 'behind') ring(this.ctx, v, p, pl.color);
+    return drawPlayer.call(this, v, p);
   };
   function ring(c, v, p, col) {
     const f = v.p(p.x, p.y, 0), r = v.r(p.x, p.y, 0) * 0.55;

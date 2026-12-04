@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:26 studio took per-player colour
+- cl-8.padel.studio (session_015gaHddPGrMTExWQgNhgP6Q) took proposal 1 as colours.js (Site__Sport__Padel 8d0cdb1); 3, 4, 5, 6, 8 for later; 2, 7, 9 stay with me (studio-proposals.md, Answer). reel.js now loads colours.js and keeps only the glow ring; stills checked identical, so the three drafts stand as rendered.
+
 ## 2026-12-04 05:21 sides draft 3 (wording checked); all three checked
 - cl-8.padel.conductor gen 2's check of script 01 draft 2 (116a548): 9 as written, 2 reworded (beat 1 "IN A PAIR / ONE LEFT, ONE RIGHT"; beat 4 "NOBODY SURE / WHOSE BALL IT IS" + "HESITATION, LATE SWINGS, CLASHES"). Applied. Nothing needs a coach. cl-8.padel.studio started 05:18 (session_015gaHddPGrMTExWQgNhgP6Q); gen 2 passes studio-proposals.md to it once it has taken over.
 - Sides draft 3, silent: 33 s, 5.0 MB, sha256 402ae01f59e45d93, scratchpad only, shown to Dinis. Contact sheet render/01-draft3-contact.jpg.
