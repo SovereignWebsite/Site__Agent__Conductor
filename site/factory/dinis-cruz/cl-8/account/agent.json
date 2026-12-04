@@ -70,7 +70,18 @@
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
   "state": "active",
-  "waiting_on": [],
-  "updated": "2026-12-04T03:05Z",
-  "title": "🟢 💤 🧭 cl-8.conductor.account@dinis"
+  "waiting_on": [
+    {
+      "what": "my successor session (context ~388k, past 300k)",
+      "who": "cl-8.maestro@dinis",
+      "since": "2026-12-04T03:09Z"
+    },
+    {
+      "what": "a signed record naming who starts cl-8.jml (2)",
+      "who": "cl-8.decisions@dinis",
+      "since": "2026-12-04T03:09Z"
+    }
+  ],
+  "updated": "2026-12-04T03:09Z",
+  "title": "🟢 ⏳ ♻️ 🧭 cl-8.conductor.account@dinis"
 }
