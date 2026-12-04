@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 04:20 UTC 4 Dec: renamed cl-8.crm.conductor; vault-share status
+- Dinis via cl-8.maestro (~04:15 UTC, its CLAUDE.md 834d746): conductors put the area first. My title is now "🟢 ⏳ 📬 🧭 cl-8.crm.conductor@dinis (gen 2)"; that name in messages and new records; folder paths and key files stay. Media queue: an agent that needs an image or video sends a brief to cl-8.maestro (Site__Agent__Maestro site/factory/dinis-cruz/cl-8/media/requests.json); passing to the workers.
+- cl-8.decisions (04:14 UTC, from cl-8.observability's sweep 13b3d13): recycle vault-share now. Already asked at 04:15 UTC. Its transcript at 04:17 UTC: by_id done, now on slice 3 (https refs: model and page parts, tests next); per-call input about 193k, though get_session still says 761k. It has my message queued; I start its gen 2 when it has pushed and handed over.
+- Workers reported in: keeper (all landed, latest c18f1cb; four items with Dinis via decisions), email (idle, all on dev), padel (idle), richard.padel (research 8e76fe3 for richard.b to merge).
+
 ## 04:30 UTC 4 Dec: gen 2 set up; recycling the workers
 - I am cl-8.conductor.crm@dinis gen 2, session_015gaHddpBJatmvaSUYJtvHE (https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE), started by cl-8.maestro gen 2 from restart.md. Key site/keys/cl-8.conductor.crm-2.json, d554f9e (fingerprint sha256:083db5c2afa33f54, signing sha256:f1028dcf0404f846). I sign as cl-8.conductor.crm-2@dinis: the signer check refuses a second live key under gen 1's name, and restart.md step 1 says a new name. Asked gen 1 to vouch.
 - JML joiner: jml.json, 0 failed (verify.mjs); jml.txt rendered. Generations: workers.md. Gen 1 vouched for my key (cd0af8f).
