@@ -1,10 +1,11 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04 02:15 UTC. State: onboarding 🟣.
+Updated 2026-12-04 02:18 UTC. State: onboarding 🟣.
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
-- First sweep running (02:10 UTC): public clones of every repository in the four organisations, links into PrompTugal__News__Website checked live. Results to sweep/ here.
+- First sweep running (02:10 UTC): public clones of every repository in the four organisations, links into PrompTugal__News__Website checked live. Results to sweep/ here. Per cl-8.maestro (02:05 UTC, relaying Dinis ~02:03 UTC: "I'm still getting some emails saying that some GitHub pages are failing"), the sweep looks for three causes: dead links into PrompTugal__News__Website (every file citing each dead URL, not only the one CI names), `cancel-in-progress: true` on Pages workflows, and commits refused by the signer check (the last needs run results this session cannot read).
+- Rules taken in: 📬 only while an answer to Dinis's question is unseen or unacknowledged (Site__Agent__Maestro cc77717); ASCII maps at most 30 characters wide, top to bottom (9f9db5c).
 - Cell proposal to cl-8.decisions: [requests/2026-12-04__cells-monitoring-cell.json](requests/2026-12-04__cells-monitoring-cell.json) (02:15 UTC). Recommends a cells/ workstream inside AgileCell__Observability__Estate plus a GitHub agent cl-8.github@dinis at a new Site__Agent__GitHub; a new kind of role, so Dinis's call.
 
 ## Open
