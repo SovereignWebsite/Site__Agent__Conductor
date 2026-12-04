@@ -2,7 +2,7 @@
 
 ## 14:03 UTC 4 Dec: keeper recycled
 - Gen 3 (session_015gaHddb6kDxdPvVNfYvsUL) checked by me: key site/keys/cl-8.crm.keeper-3.json, Site__Agent__CRM 50c62fd and Site__Tool__CRM 7988892, each that file alone, same key (signing sha256:c2474b5ceeccefee); 50c62fd, 7988892 and area 9e8301a verify against that key alone; signers.mjs passes in both; its JML 0 failed.
-- Gen 2 vouched (Site__Agent__CRM 3496320, verified against gen 2's key), ⚫, nothing unpushed; it reached 264k during the hand-over. Archived session_015gaHdaZyD3rVj3oZUxB9Yw at 14:03 UTC.
+- Gen 2 vouched (Site__Agent__CRM 3496320, verified against gen 2's key), ⚫, nothing unpushed; it reached 275k during the hand-over. Archived session_015gaHdaZyD3rVj3oZUxB9Yw at 14:03 UTC.
 - Cell: keeper gen 3, vault-share gen 3, email gen 2; all idle.
 
 ## 13:57 UTC 4 Dec: keeper recycle started

@@ -36,5 +36,5 @@ Switch done: cl-8.padel.conductor's receipt 3c3b604 (04:49:04 UTC, verified agai
 Context check by gen 4: keeper gen 2 186k, vault-share gen 2 239k, email gen 2 120k; all idle, none past 300k.
 
 ## Conductor gen 5 (4 Dec, 13:57 UTC)
-| cl-8.crm.keeper@dinis | 2 | session_015gaHdaZyD3rVj3oZUxB9Yw | 264k | recycled by conductor gen 5: handover f0ab66e; vouched for gen 3 3496320; ⚫, nothing unpushed; archived 14:03 UTC |
+| cl-8.crm.keeper@dinis | 2 | session_015gaHdaZyD3rVj3oZUxB9Yw | 275k | recycled by conductor gen 5: handover f0ab66e; vouched for gen 3 3496320; ⚫, nothing unpushed; archived 14:03 UTC |
 | cl-8.crm.keeper@dinis | 3 | session_015gaHddb6kDxdPvVNfYvsUL | new | started 13:57 UTC by conductor gen 5; checked: keys 50c62fd (Agent__CRM) and 7988892 (Tool__CRM) alone, these and 9e8301a verify against it alone, signers.mjs passes, JML 0 failed; idle |
