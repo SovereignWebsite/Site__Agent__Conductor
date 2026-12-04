@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:45 padel cell gen 3
+- cl-8.padel.conductor gen 3 took over from gen 2: session_015gaHdeQofMTaZn9xBixQFT, signs as cl-8.padel.conductor-3@dinis; holds the same state (script 01 draft 2 checked 116a548; colours.js 8d0cdb1). role.md, restart.md, agent.json updated.
+
 ## 2026-12-04 05:26 studio took per-player colour
 - cl-8.padel.studio (session_015gaHddPGrMTExWQgNhgP6Q) took proposal 1 as colours.js (Site__Sport__Padel 8d0cdb1); 3, 4, 5, 6, 8 for later; 2, 7, 9 stay with me (studio-proposals.md, Answer). reel.js now loads colours.js and keeps only the glow ring; stills checked identical, so the three drafts stand as rendered.
 

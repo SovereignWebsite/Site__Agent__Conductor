@@ -14,10 +14,13 @@
   },
   "reports_to": "cl-8.maestro@dinis",
   "works_with": {
-    "agent": "cl-8.padel.conductor@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
-    "replaces": "gen 1, https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
-    "for": "every padel fact, tactic and coach; now also keeps account B's padel work (b.padel.studio, hub, coach sites) on cl-8"
+    "agent": "cl-8.padel.conductor@dinis (gen 3, signs as cl-8.padel.conductor-3@dinis)",
+    "session": "https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT",
+    "earlier": [
+      "gen 1 https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
+      "gen 2 https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q"
+    ],
+    "for": "every padel fact, tactic and coach; keeps account B's padel work on cl-8"
   },
   "instructs": "Dinis Cruz, in this session; signed cl-8.decisions records (CLAUDE.md). Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md",
@@ -61,5 +64,5 @@
     "note": "Agents I start as parent (only with a record or Dinis's word).",
     "list": []
   },
-  "updated": "2026-12-04T05:21Z"
+  "updated": "2026-12-04T05:45Z"
 }
