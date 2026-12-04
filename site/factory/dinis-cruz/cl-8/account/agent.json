@@ -19,7 +19,7 @@
     "where": "site/keys/cl-8.conductor.account.json (this repository, c59399a)",
     "fingerprint": "sha256:670f4abadc4c1071",
     "signing_fingerprint": "sha256:c4effeced94a5d37",
-    "note": "A session key: it ends with this session."
+    "note": "Superseded 2026-12-04 by gen 2's key."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -69,19 +69,18 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "active",
-  "waiting_on": [
-    {
-      "what": "my successor session (context ~388k, past 300k)",
-      "who": "cl-8.maestro@dinis",
-      "since": "2026-12-04T03:09Z"
-    },
-    {
-      "what": "a signed record naming who starts cl-8.jml (2)",
-      "who": "cl-8.decisions@dinis",
-      "since": "2026-12-04T03:09Z"
+  "state": "handed over to gen 2 (session_015gaHdaH8gcxwjxGyHyP14L); to be archived",
+  "waiting_on": [],
+  "updated": "2026-12-04T04:14Z",
+  "title": "⚫ 🧭 cl-8.conductor.account@dinis (gen 1)",
+  "successor": {
+    "agent": "cl-8.conductor.account@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
+    "started_by": "cl-8.maestro gen 2",
+    "at": "2026-12-04T04:11Z",
+    "key": {
+      "fingerprint": "sha256:ecca4d24b8c44ca3",
+      "signing_fingerprint": "sha256:f1ea64a5bff9d3f1"
     }
-  ],
-  "updated": "2026-12-04T03:09Z",
-  "title": "🟢 ⏳ ♻️ 🧭 cl-8.conductor.account@dinis"
+  }
 }

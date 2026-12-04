@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.conductor.account@dinis",
   "session": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:670f4abadc4c1071",
   "signing_fingerprint": "sha256:c4effeced94a5d37",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBITNexzF+VAZMKaXDaMczNd9ZziQ4iWGaRCTZr7gIj+zHj8MZ05bNIYhqSbYNpEKyieet1Gp8XBKgau1gzFT4QM=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:670f4abadc4c1071",
     "signing_fingerprint": "sha256:c4effeced94a5d37"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_by": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L"
 }
