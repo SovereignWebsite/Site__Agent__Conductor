@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 15:31 UTC 4 Dec: archived titles link their successor
+- cl-8.maestro gen 8 relayed Dinis (15:25Z): archived titles must link their successor. Retitled 9 sessions to "⚫ <name> (gen n), now https://claude.ai/code/<successor>": conductor gen 1 to 4, vault-share gen 1 and 2, keeper gen 1 and 2, email gen 1. Every future archive gets the same title.
+
 ## 14:59 UTC 4 Dec: cl-8.maestro is gen 8
 - cl-8.maestro gen 8, session_015gaHddDA93qgsLf63rJ7Yk: started by gen 7 (Site__Agent__Maestro a15b438); key site/keys/cl-8.maestro-gen8.json, 1beb824 alone (signing sha256:e10bac92d92ae84a), names that session, verifies against that key alone. I report there from now on, one short message per batch.
 - My context: 150k.
