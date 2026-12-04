@@ -34,7 +34,7 @@
   "cell": [
     {
       "agent": "cl-8.aws.lambda@dinis",
-      "session": "https://claude.ai/code/session_015gaHdaXuvjWwSSnuJj5bG6 (gen 2)",
+      "session": "https://claude.ai/code/session_015gaHdbQM39s4g7i2CPbd2U (gen 3)",
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
@@ -54,7 +54,16 @@
           "started_by": "cl-8.conductor.aws gen 2",
           "prompt": "briefs/cl-8.aws.lambda-gen-2.md (b636799)",
           "key": "Site__Agent__AWS 13fe300 (signing sha256:2679974a1dee8157, Owner override under 2026-12-04__key-replacement-by-design; verified locally)",
-          "joiner": "973b01d (verify.mjs 0 failed; signed by gen 2's key)"
+          "joiner": "973b01d (verify.mjs 0 failed; signed by gen 2's key)",
+          "to": "2026-12-04T13:16Z",
+          "left": "about 258k tokens; hand-over Site__Agent__AWS 87c4309 (key superseded); to be archived by me after gen 3's checks"
+        },
+        {
+          "gen": 3,
+          "session": "https://claude.ai/code/session_015gaHdbQM39s4g7i2CPbd2U",
+          "from": "2026-12-04T13:16Z",
+          "started_by": "cl-8.aws.conductor gen 3",
+          "prompt": "briefs/cl-8.aws.lambda-gen-3.md"
         }
       ]
     },
