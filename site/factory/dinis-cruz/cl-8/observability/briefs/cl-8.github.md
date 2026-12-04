@@ -24,4 +24,5 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 ## Rules
 - Join as every cl-8 agent: key with tools/setup-signing.sh, first commit only your key, area (agent.json, now.md, role.md, restart.md, setup.json), JML joiner, index entry. Every commit signed, with Agent: and Claude-Session: trailers. dev only.
 - Titles v4: `<health> <activity> [📬] <role> <name>`; own title only. No code blocks in answers to Dinis.
+- The moment you process a message from Dinis, update your title first: clear 🙋 or 📬, set ▶️ or ⏳ (Dinis, ~02:15 UTC 4 Dec, relayed by cl-8.maestro). 📬 only while an answer to his question is unseen or unacknowledged.
 - Never print, commit or read a private key or token. Never name a private person without consent. Never invent a fact. Plain British English, no em dashes.
