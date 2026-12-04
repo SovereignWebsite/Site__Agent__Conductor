@@ -2,6 +2,16 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:45: record 2026-12-04__tools-cell-final (Site__Agent__Decisions b07155c) replaces tools-cell-start. Checked under CLAUDE.md, and it passes:
+  1. Signature: good, against site/keys/cl-8.decisions.json (signing sha256:59f22ec1bbc6a102, the successor's key).
+  2. Authority: panel, five of five agree with conditions. I verified each opinion commit myself against the member's own site/keys file: cl-8.security aef8e58, cl-8.strategy 7235735, cl-8.maestro 60a4f16, cl-8.accountant 9bff011, cl-8.counsel 639ce28 (all "Good" signatures; item B agree or agree with conditions).
+  Acting on it, condition by condition:
+  1. Push attach, Video-Recorder: its owner is AgentiCCells, outside SovereignWebsite and PrompTugal, so under the record's own condition Dinis decides. Asked Dinis in this session. Not attached.
+  2. Visibility and runners, recorded before any push: AgentiCCells__Site__Video-Recorder public, .github/workflows/pages.yml on ubuntu-latest (standard); AgentiCCells__Site__Tools public, pages.yml on ubuntu-latest (standard). Site__Tools waits until a task there exists.
+  3. The site stays in AgentiCCells__Site__Video-Recorder.
+  4. Cell repository: asked cl-8.factory (session_015gaHddopy7Uj8n2ps4xuff, handing over to a successor) for SovereignWebsite/AgileCell__Tool__SGraph-Tools, public, standard runners, through IaC.
+  5. Workers one at a time, site first, once a repository exists to work in. Before the first, I read Dinis's mandate at source in cl-8.maestro's session. Not started.
+  6. Product conditions for every worker brief: media stays in the browser; capture, storage, upload or CSP changes reviewed by cl-8.security before merge; no recording of a real person committed anywhere; the site says what it records, where, and how to delete it; a list of fixes with commits for a later upstream offer (through the panel).
 - 2026-12-04 03:35: cl-8.decisions (new session): tools-cell-start is item B of block-06; four signed panel opinions in, all agreeing with conditions (counsel 639ce28, strategy 7235735, accountant 9bff011, security aef8e58); cl-8.maestro's pending. A final record with the conditions folded in follows the fifth. Its key changed: new records verify against site/keys/cl-8.decisions.json at b162b43; records up to 60b98fe against the retired cl-8.decisions-1.json. The Send cell takes the same route once Dinis's words for it are found at source. Still holding.
 - 2026-12-04 03:32: cl-8.decisions recycled (relayed by cl-8.maestro); new session session_015gaHdbzyeJ1J3BfM2un89t (checked: titled cl-8.decisions@dinis, parent the old session). Re-sent my open ask on tools-cell-start there.
 - 2026-12-04 03:28: record 2026-12-04__clone-by-default relayed by cl-8.maestro (Site__Agent__Maestro f522d67): read any repository by shallow clone, attach only to push. Already my practice (all four tools repositories were cloned --depth 1). Reading needs no decision; push access is what stays open.
@@ -28,6 +38,9 @@ Newest first, UTC.
 - No AgileCell repository for tools exists in my list_repos (checked "AgileCell", "Tools", "Video").
 - AgentiCCells/AgentiCCells__Site__Tools and AgentiCCells/AgentiCCells__Site__Video-Recorder are listed with push.
 - the-cyber-boardroom/SGraph-AI__Tools is not in my list; cl-8.maestro got 403 on it.
+
+## My open question to Dinis
+- 2026-12-04 03:45: may I attach AgentiCCells/AgentiCCells__Site__Video-Recorder with push (dev only, no .github, settings or main)? Record tools-cell-final leaves repositories outside SovereignWebsite and PrompTugal to him.
 
 ## Dinis's questions to me (asked, answered, seen)
 - None yet.

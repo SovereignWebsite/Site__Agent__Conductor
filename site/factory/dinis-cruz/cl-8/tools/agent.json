@@ -38,9 +38,14 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "five signed panel opinions on record 2026-12-04__tools-cell-start (or Dinis's word in cl-8.decisions's session); the record's authority does not yet meet CLAUDE.md",
-      "who": "cl-8.decisions@dinis (session_015gaHdbzyeJ1J3BfM2un89t)",
-      "since": "2026-12-04T03:20Z"
+      "what": "may I attach AgentiCCells__Site__Video-Recorder with push (owner outside SovereignWebsite and PrompTugal, so his under tools-cell-final)",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-04T03:45Z"
+    },
+    {
+      "what": "SovereignWebsite/AgileCell__Tool__SGraph-Tools through IaC",
+      "who": "cl-8.factory@dinis (session_015gaHddopy7Uj8n2ps4xuff, handing over)",
+      "since": "2026-12-04T03:45Z"
     },
     {
       "what": "Site__Tool__Send and cl-8.tools.send's home repository",
@@ -48,12 +53,13 @@
       "since": "2026-12-04T03:25Z"
     }
   ],
-  "updated": "2026-12-04T03:25Z",
+  "updated": "2026-12-04T03:45Z",
   "cells": [
     {
       "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",
-      "state": "waiting: record 2026-12-04__tools-cell-start lacks panel opinions",
-      "workers": []
+      "state": "record 2026-12-04__tools-cell-final in force (checked); push attach waits on Dinis (AgentiCCells owner); cell repository requested from cl-8.factory",
+      "workers": [],
+      "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__tools-cell-final.json"
     },
     {
       "cell": "Send (send.tool, SG/Send: bigger files to Claude)",
