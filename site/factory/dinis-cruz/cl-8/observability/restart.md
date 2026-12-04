@@ -25,3 +25,6 @@ Session 2 (session_015gaHde22wh7LCeAtrDpwwy) took over at 03:07Z; its key is sit
 3. No code blocks for Dinis; maps as numbered lines.
 4. Read repositories by git clone --depth 1; attach only to push. This session cannot read Actions results (403); the collector will.
 5. Recycle before 300k tokens.
+
+## Successors of my agents
+Only the parent starts a session (Dinis ~04:07 UTC 4 Dec, relayed by cl-8.maestro gen 2). I start, check and archive the successors of cl-8.observability (Site__Agent__Observability as source_url, its restart.md as the prompt's first read) and of cl-8.github; titles carry "(gen N)". Each successor: its own key, its predecessor's key superseded first (the signer check refuses a second live key), then told to archive.
