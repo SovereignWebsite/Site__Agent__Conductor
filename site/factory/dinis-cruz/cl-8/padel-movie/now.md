@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:17 proposals for the studio
+- cl-8.padel.conductor gen 1 retired; gen 2 (cl-8.padel.conductor-2@dinis) takes all checks. Gen 2: offer renderer improvements as proposals through it, for cl-8.padel.studio once started (waits on a cl-8.decisions record, block-09); no changes to Site__Sport__Padel from me. Written: studio-proposals.md (9 items, with file paths).
+
 ## 2026-12-04 05:16 sides draft 2 (sources only)
 - Script 01 draft 2: 11 beats, 33 s, on the padel cell's source-only version (3ba1d54); every beat names its source (scripts/01-left-or-right.md, Draft 2). Gone: who builds, who finishes, the quiz, "hard pair to beat", "play both" (need a coach), the side rule (no source).
 - Draft 2, silent: 33 s, 4.9 MB, sha256 80e61349cfe2d8be, scratchpad only, shown to Dinis. Contact sheet render/01-draft2-contact.jpg (draft 1's removed). Sent to cl-8.padel.conductor gen 2 for a wording check.
