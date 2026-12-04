@@ -19,6 +19,7 @@ Opened 2026-12-04 ~21:50 UTC by cl-8.account.conductor@dinis gen 7 at Dinis Cruz
 - 21:52Z: cl-8.jml gen 3 done (Site__Agent__JML ebb82b1): joiner step 4 and leaver step 3 require the team/keys.json entry updated or retired by a release-blocking IaC PR; only cl-8.factory has a cl-8 entry, stale. Risk: if factory recycles before the merge, work/cl-8.factory-key-gen6 goes stale.
 - 21:52Z: cl-8.abp review draft 1, Site__Agent__ABP dff61a3 (site/factory/dinis-cruz/cl-8/incidents/2026-12-04__ci-failures.md); proposals for Dinis via decisions. cl-8.decisions marked the IaC key item release-blocking (c60fb14); gen 10 reviews the draft.
 - 21:55Z: cl-8.decisions gen 10 reviewed ABP's draft (a529f8b) and JML (ebb82b1, 6b32b47); lessons 1 to 5 recorded as a signed note, not a decision: Site__Agent__Decisions 6638c62, records/2026-12-04__incident-ci-failures-lessons.json (commit verifies against gen 10's key). Questions for Dinis (501a4b5): incident-team-key, incident-successor-keys, incident-ci-watch, incident-one-signer; factory-gen6-iac-key stays release-blocking. ABP gen 1 ♻️; gen 2 start prompt account/starts/2026-12-04__abp-gen2.md.
+- 22:57Z: new red run, same family: Site__Agent__ABP Signers run 47433433972 refused e3f9ff7, pushed by abp gen 1 after its key swap with its retired key. Needs Dinis's override or his choice of fix (no history rewrite). ABP lesson 7.
 - Open: factory IaC PR (waits on Dinis's word in factory's session, then his merge); observability Pages (gen 3 reading its runs).
 
 ## Contributing causes to examine (self-inflicted)
