@@ -13,13 +13,13 @@
       "repo": "SovereignWebsite/AgileCell__Tool__Gmail",
       "access": "push",
       "why": "the cell repository",
-      "state": "not attached: waits on Dinis's word"
+      "state": "attached with push 2026-12-04 03:08Z under Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-and-cell-repos.json (374bdda); dev cloned; no refusal"
     },
     {
       "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
       "access": "push",
       "why": "the Gmail tool site",
-      "state": "not attached: waits on Dinis's word"
+      "state": "attached with push 2026-12-04 03:08Z under Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-and-cell-repos.json (374bdda); dev cloned; no refusal"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Mail",
@@ -43,7 +43,7 @@
     "JML joiner: jml.json and jml.txt",
     "attach each needs entry with its access, on Dinis's word or a signed cl-8.decisions record"
   ],
-  "status": "set up 3 Dec ~18:40 UTC: key 842d7fd, area and JML; cell repositories wait on Dinis",
+  "status": "set up 3 Dec; cell push repositories attached 4 Dec 03:08Z",
   "source": "my start prompt and brief from cl-8.maestro",
-  "updated": "2026-12-04T02:15Z"
+  "updated": "2026-12-04T03:08Z"
 }
