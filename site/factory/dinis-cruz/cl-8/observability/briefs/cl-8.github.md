@@ -19,7 +19,7 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 
 ## The collector: a GitHub Actions workflow (Dinis's idea, 02:18 UTC 4 Dec, in cl-8.conductor.observability's session; proposed, not yet decided)
 - A scheduled workflow (hourly, plus by hand) in Site__Agent__GitHub reads, with the workflow's own token, every repository's latest dev runs, Pages state and recent commits through the GitHub API (public repositories are readable by any token; about 300 calls a run, inside the token's hourly limit).
-- It writes one JSON file per account (which repositories each account keeps, from the areas and keepers), plus an estate roll-up, and commits them. Anyone then clones the repository and has all the data; estate.b's dashboard reads it.
+- One collector per account, since accounts are isolated (Dinis, this session, after 02:20 UTC 4 Dec: "There should be one for accounts ... start with the main one here for the servant websites, and then we move to the other ones"). First: this one, for the SovereignWebsite repositories; then each other account its own. Each writes its account's JSON and commits it; the estate roll-up reads them. Anyone then clones the repository and has all the data; estate.b's dashboard reads it.
 - Links and keys checks run in the same workflow on shallow clones.
 - You keep the workflow and read its output; you do not sweep by hand.
 

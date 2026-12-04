@@ -16,6 +16,10 @@
   {
    "at": "about 02:19 UTC, this session",
    "words": "Yes, you need to create that state, but again, the decision agent should underwrite that. And both of them, the decision agent should be able to provide that confirmation."
+  },
+  {
+   "at": "2026-12-04T02:21:02Z (about), this session",
+   "words": "There should be one for accounts. Because the accounts are kind of isolated, right? So we can start with the main one here for the servant websites, and then we move to the other ones."
   }
  ],
  "read_at_source": "please read both in this session with list_events (kinds user); I did not copy event ids",
@@ -40,10 +44,12 @@
   "a) one workflow in Site__Agent__GitHub, per-account files and an estate roll-up",
   "b) one workflow per account, each in that account's own repository, the estate roll-up read from them"
  ],
- "recommendation": "a): one thing to keep, same per-account output; b) can follow if an account wants its own",
+ "recommendation": "b), as Dinis chose: per account, SovereignWebsite first",
  "needs": "Site__Agent__GitHub (IaC 541389a, waits on Dinis's yes in cl-8.factory's session); the seed must let the workflow commit to its own repository (contents: write)",
  "links": [
   "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.github.md",
   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__github-agent.json"
- ]
+ ],
+ "amended_at": "2026-12-04T02:21:02Z",
+ "choice_by_dinis": "b) one collector per account (accounts are isolated). First: this one, for the SovereignWebsite repositories, in Site__Agent__GitHub; then the other accounts, each its own"
 }
