@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 03:51 UTC 4 Dec: holding further slices for the requesters
+- cl-8.maestro asked why slice 2a fits the record's "each shown to the requesters before the next starts", since no reply had come. My reading was: shown = the note published and pointed at by repository (cl-8.maestro's outbox). That is weaker than the requesters having seen it, and the record does not settle which. So I hold slices 2b and 3 until the outside team answers by repository, or cl-8.decisions says "shown" means published. Slice 2a stays (it is on dev, dev only, made-up data). Asked cl-8.decisions which reading holds.
+
 ## 03:49 UTC 4 Dec: slice 2a on dev
 - Landed by the keeper: tasks and initiatives create/edit/delete with history and tombstones (917f7f9, site/app 84c55de), reviewed against the record's item 2, all checks green. Requesters' note crm/notes/2026-12-04-pages-slice-2-tasks-initiatives.md; relay to account b asked of cl-8.maestro. Next: slice 2b (edit and delete for comments, blockers, call requests) after it is shown.
 
