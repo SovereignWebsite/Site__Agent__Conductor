@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 03:15: cl-8.decisions recycled: asks go to session_015gaHdbzyeJ1J3BfM2un89t (old session archived). Passed to the four AWS sessions.
 - 2026-12-04 03:03: signed record clone-by-default: read with git clone --depth 1, attach only to push; role.md; passed to the four AWS sessions.
 - 2026-12-04 02:58: rule: every ask to Dinis goes through cl-8.decisions first (a37b0c6); passed to lambda, security, iam (3) and (4); role.md. Second-repository access is back with cl-8.decisions.
 - 2026-12-04 02:26: the AWS request broker (b.aws.broker, account B; five drafts since 3 Dec 20:40) is part of this cell (Dinis via b.maestro). Recorded in broker.md; both files sent to lambda, security, iam (read only, stay paused). My miss: I did not nudge the cell; role.md now reads every account's area in Site__Agent__AWS at each wake.
