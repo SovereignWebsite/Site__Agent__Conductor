@@ -71,8 +71,14 @@
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
   "state": "running: gen 4 set up; no recycle in flight",
-  "waiting_on": [],
-  "updated": "2026-12-04T12:03Z",
+  "waiting_on": [
+    {
+      "who": "cl-8.decisions gen 6, then Dinis Cruz",
+      "what": "cl-8.factory gen 3's IaC add_repo push refused ([Unauthorized Access]) in session_015gaHdbfLw6EnR8ZdHSyTsY; Dinis gave it in gen 2's session (now archived)",
+      "since": "2026-12-04T12:06Z"
+    }
+  ],
+  "updated": "2026-12-04T12:06Z",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 4)",
   "generation": 4,
   "generations": [
@@ -273,8 +279,8 @@
         "repo": "SovereignWebsite/Site__Agent__Factory dev",
         "replaces": "gen 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (~240k at ♻️, handover 77cca6d)",
         "basis": "signed record 2026-12-04__parent-starts",
-        "checks": "pending",
-        "old_archived": "pending"
+        "checks": "passed 12:06: swap 10ba645 by gen 2's key; gen 3's 1a8c0c5 verifies against the new key (session matches)",
+        "old_archived": "2026-12-04T12:06Z, by me"
       }
     ]
   },
