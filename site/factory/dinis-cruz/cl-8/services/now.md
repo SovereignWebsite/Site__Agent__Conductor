@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:00Z: F-0004 made, with the critic
+- Examples (Site__Factory 855eb10, 709d44d, cd0cc07, 1a7acc5): default partner pitch pack for fictional partner Marigold Studio and client Forno da Ponte; propositions, decks, infographics (code and AI), A4 in English and Portuguese, 72 s story video in code; page site/deliveries/F-0004/ with banner. Cost US$0.41 (OpenRouter); 0 Higgsfield, 0 Suno. Not made: soundtrack and animations (no Suno or Higgsfield access in that session): for Dinis, who should make them or give access.
+- Site fixed the template (eb7c0c1); critic re-checking.
+- Examples sent the PrompTugal and films event ids to record.
+
 ## 2026-12-04 19:58Z
 - Critic on the delivery-site template (Site__Factory f795b9e): READY WITH SMALL FIXES (PNG share card, real og:image size, copy outputs/ in full, sub-cent costs, numeric em dash entities, banner wording; README vault/ note; sign-off.json source required). Sent to site; critic re-checks.
 
