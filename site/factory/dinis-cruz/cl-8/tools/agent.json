@@ -10,11 +10,12 @@
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
-    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa); Dinis in cl-8.maestro session ~04:07 UTC 4 Dec: \"the conductor is the one that should start the agents ... and then is the one that can archive a session\""
+    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa); Dinis in cl-8.maestro session ~04:07 UTC 4 Dec: \"the conductor is the one that should start the agents ... and then is the one that can archive a session\"",
+    "note": "gen 2 of cl-8.maestro, which started me, is archived; gen 3 is now my parent-of-record"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.tools.md",
   "brief_note": "Not yet on Site__Agent__Maestro dev at af38afa (checked 2026-12-03T18:53Z); my start prompt is the source until it lands.",
-  "reports_to": "cl-8.maestro@dinis (gen 2, session_015gaHddPegBXAZddY4eDGfx)",
+  "reports_to": "cl-8.maestro@dinis (gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ; key site/keys/cl-8.maestro-3.json in Site__Agent__Maestro, 1435d96, signing sha256:7ea08ccf6af309ad; checked 2026-12-04T11:15Z)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.tools-2.json (this repository, 1d5d465)",
@@ -53,7 +54,7 @@
       "since": "2026-12-04T03:25Z"
     }
   ],
-  "updated": "2026-12-04T04:21Z",
+  "updated": "2026-12-04T11:15Z",
   "cells": [
     {
       "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",
