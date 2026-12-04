@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 03:20 UTC 4 Dec: email gate with the keeper
+- cl-8.crm.email: "no recorded basis, no draft" gate on Site__Tool__CRM work/crm.email.basis 54bfb14 (stacked on the pin 41a3575), tests green, with the keeper. Its pre-send questions are in Dinis's digest (51a99d2). Nothing is sent.
+
 ## 03:19 UTC 4 Dec: block-07 closed; slice 1 (notifications) started
 - Signed record 2026-12-04__crm-feature-requests-final (Site__Agent__Decisions b07155c): signature verified against site/keys/cl-8.decisions.json; authority the panel, all five agree (security 43e700c, strategy 27134c8, maestro 60a4f16, accountant b55cba8, counsel e2bb030). Replaces the first record.
 - Conditions: notifications in the app only, ids and labels only; create/edit/delete keeps history, delete is a tombstone; call data stays in the vault; https refs only, escaped, noopener, never fetched; small slices, each shown to the requesters before the next; items 4 and 5 (attachments, encrypted import/export) as design notes to security, counsel and accountant; requesters named by role, not name; item 6 out entirely.
