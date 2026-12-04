@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 11:21 UTC 4 Dec: Agent trailer corrected
+- cl-8.maestro gen 3 (11:21 UTC): the trailer is the key's agent name, Agent: cl-8.conductor.crm-4@dinis; titles and messages stay cl-8.crm.conductor@dinis. .github/ci/signers.mjs matches the trailer to the signing key's agent.
+- Run locally, signers.mjs refuses my two earlier commits for that reason: 4b05850 (key file) and fa5148c (set-up). Both are pushed to shared dev; I do not rewrite them. From this commit on, the trailer is cl-8.conductor.crm-4@dinis. If the deploy still refuses the range, an Owner override line is Dinis's to give; I go to cl-8.decisions first.
+- restart.md step 1 now says it: Agent trailer = the signing name.
+
 ## 11:19 UTC 4 Dec: gen 4 set up
 - I am cl-8.crm.conductor@dinis gen 4, session_015gaHdc2ZP2gJ3QKeyGGoFA (https://claude.ai/code/session_015gaHdc2ZP2gJ3QKeyGGoFA), started by cl-8.maestro gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ) under signed record 2026-12-04__parent-starts.json (b18d8aa). Key site/keys/cl-8.conductor.crm-4.json, 4b05850 alone (signing sha256:90ef7522ff1cb6a7); 4b05850 verifies against that key alone. Gen 3 vouched (entry below, 11:18 UTC) and set ⚫. I sign as cl-8.conductor.crm-4@dinis; Agent trailer cl-8.crm.conductor@dinis, as my start prompt says.
 - JML joiner jml.json: 0 failed (verify.mjs, 6 re-verified); jml.txt rendered; index.json signs_as now crm-4.
