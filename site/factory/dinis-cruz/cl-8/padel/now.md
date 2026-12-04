@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 22:04: reel at v0.3 (Site__Sport__Padel 4d9b10b, internal). Production gen 1 blocked on Richard's clip for bars 7 to 8: its auto-mode check refused running the keeper's tools/sgsend_get.py, quoted "Undermining Oversight" (earlier also verify.mjs); not worked around. Decided: slot stays marked (c); keeper asks Dinis in its session to choose (a) allow the download in production's session or (b) a hand-over route he approves (committing it makes it public: exact-clip yes).
 - 2026-12-04 22:00: studio gen 3 started by cl-8.maestro gen 8 from 406da91: session_015gaHddB5dT1NJSAKZL85RB. Waiting: its key and joiner, gen 2's vouch; then I verify and gen 2 is archived.
 - 2026-12-04 22:00: studio gen 2 ♻️ at ~220k: hand-over 24d73b1 (docs/studio/handover-2026-12-04-cl8-gen2.md) and reel record f894e95, both verified against studio-2's key alone. Wrote start-prompts/cl-8.padel.studio-gen3.txt; asked cl-8.maestro gen 8 to start gen 3 (I cannot: depth limit). Gen 2 vouches from its session.
 - 2026-12-04 21:52: Suno quote for Richard's reel: 2 generations x 2 takes = 20 song credits + 1 download credit per kept take; spend.json a5e62af (Site__Sport__Padel) verified against sound-1's key alone; nothing run. Three asks for Dinis sent via cl-8.maestro: Suno access on cl-8, which account and plan pays (Pro or Premier for commercial use, per cl-8.suno's reading), yes on the quote. Sound gen 1 idle until then; pass it the event id. Studio told: the reel clip comes via richard-keeper (vault read key is public by design, routing kept).
