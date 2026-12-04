@@ -1,13 +1,13 @@
 {
   "schema": "agent.jml/1",
   "event": "joiner",
-  "agent": "cl-8.conductor.crm@dinis",
+  "agent": "cl-8.conductor.crm-2@dinis",
   "account": "cl-8",
   "cell": "CRM",
-  "session": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
-  "at": "2026-12-03T18:40Z",
+  "session": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
+  "at": "2026-12-04T04:25Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "",
+  "change": "Generation 2 of cl-8.conductor.crm@dinis, taking over from gen 1 (https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM), started by cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx). Signs as cl-8.conductor.crm-2@dinis (restart.md step 1: a new name, so a new key file).",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "557b9a8",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 557b9a8",
-        "out": "cl-8.conductor.crm@dinis"
+        "commit": "d554f9e",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' d554f9e",
+        "out": "cl-8.conductor.crm-2@dinis"
       },
-      "note": "Session title: 🟣 🧭 cl-8.conductor.crm@dinis (set_session_title)."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.conductor.crm@dinis (gen 2) (get_session)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
+        "url": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
         "path": "site/factory/dinis-cruz/cl-8/crm/agent.json"
       },
-      "note": "First session of this agent; no predecessor."
+      "note": "Predecessor: gen 1, https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM (handover 11bc461)."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.conductor.crm.json",
-        "commit": "557b9a8",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.crm.json"
+        "path": "site/keys/cl-8.conductor.crm-2.json",
+        "commit": "d554f9e",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.crm-2.json"
       },
-      "note": "fingerprint sha256:63c237ec982d0703, signing sha256:f2e40af0b3d58fc7. A session key."
+      "note": "fingerprint sha256:083db5c2afa33f54, signing sha256:f1028dcf0404f846. A session key."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "557b9a8",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 557b9a8",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:BRkBv9ynLB/VmQTa6ZIqg9q1Ee44+QTcnoIY86Xjc0o"
+        "commit": "d554f9e",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit d554f9e",
+        "out": "Good \"git\" signature for git with ECDSA key SHA256:KGKozQWqs2MtQTZfcq5zA3OvCBD832Hvd2Z7Pd6yDTA"
       },
       "note": ""
     },
@@ -90,11 +90,11 @@
       "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "next can you bootstrap the CRM cell here so that we can fix a couple bugs and improve the flows",
-        "source": "Dinis, 3 Dec 2026, in cl-8.maestro's session (session_015gaHdcBLUVvLxR1NVuC3P6); relayed in my start brief",
-        "tool": "start brief"
+        "quote": "only the parent can start a session ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session.",
+        "source": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session, relayed in my start prompt from cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx)",
+        "tool": "start prompt"
       },
-      "note": "A relay: I did not see it at source."
+      "note": "A relay. Original mandate (gen 1): \"next can you bootstrap the CRM cell here so that we can fix a couple bugs and improve the flows\" (Dinis, 3 Dec, cl-8.maestro's session)."
     },
     {
       "group": "mandate",
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@557b9a8",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@d554f9e",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@557b9a8"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@d554f9e"
           }
         ]
       },
@@ -184,10 +184,10 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "commit": "557b9a8",
+        "commit": "d554f9e",
         "tool": "attached at creation"
       },
-      "note": "Site__Agent__Conductor push (pushed 557b9a8). Site__Tool__CRM, Site__Agent__CRM, AgileCell__Tool__CRM (push) and Site__Agent__Decisions-CRM (read): not attached; waiting on Dinis's word here or a signed record. No refusals."
+      "note": "Site__Agent__Conductor push (pushed d554f9e). Other repositories read by git clone --depth 1, no attach (record clone-by-default); none attached by me yet."
     },
     {
       "group": "access",
@@ -199,7 +199,7 @@
         "tool": "session tool list",
         "result": "Claude Docs connector attached"
       },
-      "note": "Claude Docs connector attached; none granted to me and none used."
+      "note": "Claude Docs and Drive connectors visible in the tool list; none granted to me and none used."
     },
     {
       "group": "access",
@@ -238,14 +238,14 @@
       "group": "access",
       "id": "sessions",
       "label": "May I start or archive sessions, on whose word",
-      "status": "partial",
+      "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "Then start the cell's workers, each with its own agent repository as source_url, on Dinis's word in this session.",
-        "source": "my start prompt from cl-8.maestro",
-        "tool": "create_session (not used)"
+        "quote": "as the parent of your agents ... start the successor of any past 300k, one at a time ... then archive the old one.",
+        "source": "my start prompt from cl-8.maestro gen 2, on Dinis's words of about 04:07 UTC 4 Dec",
+        "tool": "create_session, archive_session"
       },
-      "note": "No session started; waiting on Dinis's word. I archive none."
+      "note": "Parent of the cell's workers: may start their successors and archive the old sessions after final checks."
     }
   ]
 }

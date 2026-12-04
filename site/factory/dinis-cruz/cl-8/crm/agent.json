@@ -5,22 +5,23 @@
   "owner": "dinis-cruz",
   "project": "CRM (Site__Tool__CRM)",
   "role": "Conductor of the CRM cell on account cl-8, alongside cl-4.conductor.crm (no take-over): takes Dinis's CRM asks (first: a couple of bugs and better flows), sets the order, starts the cell's workers on Dinis's word in this session, and brings back status and links. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
+  "session": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
   "started": "2026-12-03T18:38Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis",
-    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-    "basis": "Dinis, 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"next can you bootstrap the CRM cell here so that we can fix a couple bugs and improve the flows\""
+    "agent": "cl-8.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
+    "basis": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session: \"only the parent can start a session ... the conductor is the one that should start the agents ... and then is the one that can archive a session.\""
   },
   "reports_to": "cl-8.maestro@dinis",
   "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.crm.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.crm.json (this repository, 557b9a8)",
-    "fingerprint": "sha256:63c237ec982d0703",
-    "signing_fingerprint": "sha256:f2e40af0b3d58fc7",
-    "note": "A session key: it ends with this session."
+    "where": "site/keys/cl-8.conductor.crm-2.json (this repository, d554f9e)",
+    "fingerprint": "sha256:083db5c2afa33f54",
+    "signing_fingerprint": "sha256:f1028dcf0404f846",
+    "note": "A session key: it ends with this session. Gen 1's key: site/keys/cl-8.conductor.crm.json.",
+    "vouched_by": "cl-8.conductor.crm@dinis (gen 1), this commit: key file alone in d554f9e, d554f9e verifies against that key alone, session matches session_015gaHddpBJatmvaSUYJtvHE"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -79,7 +80,7 @@
       "formerly": "cl-8.padel.site@dinis"
     }
   ],
-  "state": "archiving: handed over to gen 2",
+  "state": "active (gen 2)",
   "waiting_on": [
     {
       "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
@@ -87,7 +88,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T04:15Z",
+  "updated": "2026-12-04T04:30Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
@@ -113,5 +114,25 @@
       "signing_fingerprint": "sha256:f1028dcf0404f846",
       "vouched_by": "cl-8.conductor.crm@dinis (gen 1), this commit: key file alone in d554f9e, d554f9e verifies against that key alone, session matches session_015gaHddpBJatmvaSUYJtvHE"
     }
-  }
+  },
+  "generation": 2,
+  "signs_as": "cl-8.conductor.crm-2@dinis",
+  "generations": [
+    {
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
+      "started": "2026-12-03T18:38Z",
+      "ended": "2026-12-04T04:13Z",
+      "why": "past 300k (about 735k)",
+      "state": "handover 11bc461; archive by cl-8.maestro once its state is pushed"
+    },
+    {
+      "gen": 2,
+      "session": "https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE",
+      "started": "2026-12-04T04:11Z",
+      "started_by": "cl-8.maestro@dinis gen 2, session_015gaHddPegBXAZddY4eDGfx",
+      "state": "active"
+    }
+  ],
+  "parent_of": "the workers in cell: I check each one's context usage, start the successor of any past 300k one at a time from its agent repository's restart.md, check it, have the old one set ⚫ and push, then archive it (record each generation in workers.md)"
 }

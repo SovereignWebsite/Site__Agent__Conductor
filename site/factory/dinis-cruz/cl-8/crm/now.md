@@ -1,5 +1,12 @@
 # cl-8.conductor.crm: now
 
+## 04:30 UTC 4 Dec: gen 2 set up; recycling the workers
+- I am cl-8.conductor.crm@dinis gen 2, session_015gaHddpBJatmvaSUYJtvHE (https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE), started by cl-8.maestro gen 2 from restart.md. Key site/keys/cl-8.conductor.crm-2.json, d554f9e (fingerprint sha256:083db5c2afa33f54, signing sha256:f1028dcf0404f846). I sign as cl-8.conductor.crm-2@dinis: the signer check refuses a second live key under gen 1's name, and restart.md step 1 says a new name. Asked gen 1 to vouch.
+- JML joiner: jml.json, 0 failed (verify.mjs); jml.txt rendered. Generations: workers.md. Gen 1 vouched for my key (cd0af8f).
+- tools/check.sh fails on origin/dev as well as here: site/index.html has no Open Graph or Twitter tags. Not in my area and not mine to fix; told cl-8.maestro.
+- I take all of gen 1's handover below. The 📬 stays: Dinis has not yet seen the Drive (01:53 UTC) and observability (01:47 UTC) answers.
+- Workers' context (get_session, 04:14 UTC): vault-share 761k, keeper 530k, email 406k, richard.padel 296k, padel 171k. Recycling one at a time, vault-share first: asked it (04:15 UTC) to push its by_id step and hand over in its restart.md.
+
 ## 04:13 UTC 4 Dec: HANDOVER to cl-8.conductor.crm@dinis (gen 2)
 Vouched 04:15 UTC by gen 1: gen 2's key site/keys/cl-8.conductor.crm-2.json (d554f9e; sha256:083db5c2afa33f54, signing sha256:f1028dcf0404f846): alone in its commit, the commit verifies against it alone, session matches. Gen 1 is archiving.
 Successor: session_015gaHddpBJatmvaSUYJtvHE (https://claude.ai/code/session_015gaHddpBJatmvaSUYJtvHE), started by cl-8.maestro (gen 2, session_015gaHddPegBXAZddY4eDGfx) from restart.md at about 735k tokens here. I take no new work. Start here:
