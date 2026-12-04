@@ -4,8 +4,8 @@
   "agent": "cl-8.conductor.aws@dinis",
   "account": "cl-8",
   "cell": "AWS",
-  "session": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
-  "at": "2026-12-03T14:54Z",
+  "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
+  "at": "2026-12-04T04:15Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e977481",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' e977481",
+        "commit": "5d02380",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 5d02380",
         "out": "cl-8.conductor.aws@dinis"
       },
-      "note": "Session title: cl-8.conductor.aws@dinis (get_session)."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.conductor.aws@dinis (gen 2) (get_session)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+        "url": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
         "path": "site/factory/dinis-cruz/cl-8/aws/agent.json"
       },
-      "note": "First session of this agent; no predecessor."
+      "note": "Generation 2. Predecessor: generation 1, https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis (hand-over in now.md; key superseded ad4b5f6)."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.conductor.aws.json",
-        "commit": "e977481",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.aws.json"
+        "path": "site/keys/cl-8.conductor.aws@dinis.json",
+        "commit": "5d02380",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.aws@dinis.json"
       },
-      "note": "fingerprint sha256:56961f0614e4ac60, signing sha256:5fc453d56dc0cae4. A session key."
+      "note": "fingerprint sha256:d8f8039cb088d171, signing sha256:84ea569e87806cf8. A session key; gen 1 vouched (ad4b5f6)."
     },
     {
       "group": "identity",
@@ -54,11 +54,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e977481",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit e977481",
-        "out": "Good \"git\" signature for git with ECDSA key SHA256:NeFIxl4HyyncevzCceVS0m3qwT9d+d28uKuPciV8pfA"
+        "commit": "5d02380",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 5d02380",
+        "out": "see verify.mjs --repo ."
       },
-      "note": ""
+      "note": "Signers workflow on 5d02380: success."
     },
     {
       "group": "identity",
@@ -81,7 +81,7 @@
       "evidence": {
         "path": "site/factory/dinis-cruz/cl-8/aws/role.md"
       },
-      "note": "Dinis Cruz, in this session only."
+      "note": "Dinis Cruz, in this session; signed cl-8.decisions records (CLAUDE.md)."
     },
     {
       "group": "mandate",
@@ -90,9 +90,9 @@
       "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "while we wait for the JML and setup of the AgileCell for AWS can you create the conductor.aws agent (or is it called aws.conductor?? with the respective repos, so that I can start to have a thread with that agent",
-        "source": "Dinis, about 14:51 UTC 3 Dec 2026, in cl-8.maestro's session (session_015gaHdcBLUVvLxR1NVuC3P6); relayed in my start brief",
-        "tool": "start brief"
+        "quote": "only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents",
+        "source": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session; relayed in my start prompt from cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx)",
+        "tool": "start prompt"
       },
       "note": "A relay: I did not see it at source."
     },
@@ -130,30 +130,12 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@e977481",
-            "version": 1
-          },
-          {
-            "path": "site/policy/abp.json",
-            "sha256": "be5242f7739ff2bc",
-            "repo": "SovereignWebsite/Site__Agent__AWS@305dba7",
-            "version": 1
-          },
-          {
-            "path": "site/policy/abp.json",
-            "sha256": "53038a370c0280ef",
-            "repo": "SovereignWebsite/Site__Platform__AWS@165a27d",
-            "version": 1
-          },
-          {
-            "path": "site/policy/abp.json",
-            "sha256": "2b50a5868dec5966",
-            "repo": "SovereignWebsite/Site__Platform__AWS__Roles@e2f55a2",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@5d02380",
             "version": 1
           }
         ]
       },
-      "note": ""
+      "note": "Other repositories read by clone only; the cell is paused."
     },
     {
       "group": "policy",
@@ -176,23 +158,8 @@
         "items": [
           {
             "path": "CLAUDE.md",
-            "sha256": "a5f8c8c12d975886",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@e977481"
-          },
-          {
-            "path": "CLAUDE.md",
-            "sha256": "bb169c03023c4645",
-            "repo": "SovereignWebsite/Site__Agent__AWS@305dba7"
-          },
-          {
-            "path": "CLAUDE.md",
-            "sha256": "d3b055dcb4aa6902",
-            "repo": "SovereignWebsite/Site__Platform__AWS@165a27d"
-          },
-          {
-            "path": "CLAUDE.md",
-            "sha256": "1bad233ddeedec48",
-            "repo": "SovereignWebsite/Site__Platform__AWS__Roles@e2f55a2"
+            "sha256": "456658957bccdc2d",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@5d02380"
           }
         ]
       },
@@ -205,8 +172,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "cmd": "test -e HOLD.md (in each of the four clones)",
-        "out": "absent in all four"
+        "cmd": "test -e HOLD.md",
+        "out": "absent"
       },
       "note": ""
     },
@@ -217,10 +184,10 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "commit": "e977481",
-        "tool": "add_repo, access push, 3 Dec about 14:53 UTC"
+        "commit": "5d02380",
+        "tool": "source at creation (Site__Agent__Conductor dev, push)"
       },
-      "note": "Site__Agent__Conductor push (pushed e977481). Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles: push attached and dev cloned, nothing pushed (no work of mine there yet). Read: AgileCell__Video__AWS-Debrief-01 (public, cloned). Cell repository AgileCell__Platform__AWS: not yet created (cl-8.factory). No refusals."
+      "note": "Home: Site__Agent__Conductor push. Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles, AgileCell__Video__AWS-Debrief-01: read by git clone --depth 1, not attached (record clone-by-default). No refusals."
     },
     {
       "group": "access",
@@ -230,9 +197,9 @@
       "proof": "session",
       "evidence": {
         "tool": "session tool list",
-        "result": "Claude Docs connector attached"
+        "result": "Claude Docs and Drive connectors attached"
       },
-      "note": "None granted to me and none used. Attached and unused."
+      "note": "None granted to me and none used."
     },
     {
       "group": "access",
@@ -271,14 +238,14 @@
       "group": "access",
       "id": "sessions",
       "label": "May I start or archive sessions, on whose word",
-      "status": "partial",
+      "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "A conductor starts the sessions inside its cell, but only with Dinis's word in this session.",
-        "source": "my start brief from cl-8.maestro",
-        "tool": "create_session (not used)"
+        "quote": "the conductor is the one that should start the agents ... can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session",
+        "source": "Dinis ~04:07 UTC 4 Dec, in cl-8.maestro's session (Site__Agent__Maestro CLAUDE.md)",
+        "tool": "create_session, archive_session"
       },
-      "note": "No session started; waiting on Dinis's word on the roster in aws-picture.md. I archive none."
+      "note": "I start and archive my cell's sessions (lambda, security, iam), one at a time, recorded in agent.json."
     }
   ]
 }

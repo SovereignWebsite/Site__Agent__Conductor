@@ -5,32 +5,27 @@
   "owner": "dinis-cruz",
   "project": "AWS Platform (aws.platform.sovereignweb.site)",
   "role": "Conductor of the AWS cell on account cl-8: routes Dinis Cruz's AWS asks to the cell, decides the order, lands the cell's work through the keeper, brings back status, decisions and links. Starts the sessions inside the cell, only on Dinis's word in this session.",
-  "session": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
-  "started": "2026-12-03T14:51Z",
+  "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
+  "started": "2026-12-04T04:11Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis",
-    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-    "basis": "Dinis, about 14:51 UTC 3 Dec 2026, in cl-8.maestro's session (relayed in my brief): \"while we wait for the JML and setup of the AgileCell for AWS can you create the conductor.aws agent (or is it called aws.conductor?? with the respective repos, so that I can start to have a thread with that agent\""
+    "agent": "cl-8.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
+    "basis": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session: \"only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents\" (Site__Agent__Maestro CLAUDE.md)"
   },
   "reports_to": "cl-8.maestro@dinis",
-  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "instructs": "Dinis Cruz, in this session; and signed cl-8.decisions records (CLAUDE.md rule). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.conductor.aws.json (this repository, e977481)",
-    "fingerprint": "sha256:56961f0614e4ac60",
-    "signing_fingerprint": "sha256:5fc453d56dc0cae4",
-    "note": "A session key: it ends with this session.",
-    "also_published": [
-      "Site__Platform__AWS dev 6de8069 (site/keys/cl-8.conductor.aws.json)",
-      "Site__Agent__AWS dev 818acb2 (site/keys/cl-8.conductor.aws.json)",
-      "not Site__Platform__AWS__Roles: its signers-pin.json admits only aws.a@SovereignWebsite.dinis"
-    ]
+    "where": "site/keys/cl-8.conductor.aws@dinis.json (this repository, 5d02380)",
+    "fingerprint": "sha256:d8f8039cb088d171",
+    "signing_fingerprint": "sha256:84ea569e87806cf8",
+    "note": "A session key: it ends with this session. Gen 1's key site/keys/cl-8.conductor.aws.json superseded in ad4b5f6. Not yet published in Site__Platform__AWS or Site__Agent__AWS (no push there; the cell is paused)."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Agent__AWS dev (aws.agents.sovereignweb.site), push, attached 3 Dec about 14:53 UTC",
-      "SovereignWebsite/Site__Platform__AWS dev (aws.platform.sovereignweb.site, the product), push, attached",
-      "SovereignWebsite/Site__Platform__AWS__Roles dev (roles.aws.platform.sovereignweb.site), push, attached"
+      "SovereignWebsite/Site__Agent__AWS dev: read by git clone --depth 1 (attach only to push)",
+      "SovereignWebsite/Site__Platform__AWS dev: read by clone",
+      "SovereignWebsite/Site__Platform__AWS__Roles dev: read by clone"
     ],
     "read_only": [
       "SovereignWebsite/AgileCell__Video__AWS-Debrief-01 (public, cloned read-only)",
@@ -38,7 +33,7 @@
       "SovereignWebsite/Site__Agent__ABP (public, read for the JML standard and verify.mjs)"
     ],
     "cell": "pending: AgileCell__Platform__AWS (or the name Dinis picks), with cl-8.factory@dinis",
-    "refusals": "none so far"
+    "refusals": "none so far (gen 2)"
   },
   "cell": [
     {
@@ -47,7 +42,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "paused 02:22 UTC 4 Dec (green, \u23f8\ufe0f); b.aws.broker comparison in its now.md (Site__Agent__AWS fceb428)"
+      "state": "paused 02:22 UTC 4 Dec (green, ⏸️); b.aws.broker comparison in its now.md (Site__Agent__AWS fceb428)"
     },
     {
       "agent": "cl-8.aws.iam@dinis",
@@ -73,7 +68,7 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "handed over to gen 2 (session_015gaHdaDUQUAkjchynTGfhK); key superseded; to be archived by cl-8.maestro gen 2",
+  "state": "gen 2 set up; the AWS cell stays paused (Dinis ~02:12 UTC 4 Dec); recycling cell agents past 300k tokens, one at a time",
   "waiting_on": [
     {
       "what": "the rest of Dinis's 14:58 message (ended on \"And\"); his word on any further cl-8 AWS roles",
@@ -91,9 +86,25 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T04:13Z",
+  "updated": "2026-12-04T04:15Z",
   "successor": {
     "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
     "signing_fingerprint": "sha256:84ea569e87806cf8"
-  }
+  },
+  "generation": 2,
+  "generations": [
+    {
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+      "from": "2026-12-03T14:51Z",
+      "to": "2026-12-04T04:13Z",
+      "left": "about 453k tokens (record no-auto-compaction); hand-over in now.md, key superseded ad4b5f6; archived by cl-8.maestro gen 2"
+    },
+    {
+      "gen": 2,
+      "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
+      "from": "2026-12-04T04:11Z",
+      "started_by": "cl-8.maestro gen 2"
+    }
+  ]
 }
