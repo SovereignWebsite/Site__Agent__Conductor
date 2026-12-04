@@ -12,6 +12,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 03:03: signed record clone-by-default: read with git clone --depth 1, attach only to push; role.md; passed to the four AWS sessions.
 - 2026-12-04 02:58: rule: every ask to Dinis goes through cl-8.decisions first (a37b0c6); passed to lambda, security, iam (3) and (4); role.md. Second-repository access is back with cl-8.decisions.
 - 2026-12-04 02:26: the AWS request broker (b.aws.broker, account B; five drafts since 3 Dec 20:40) is part of this cell (Dinis via b.maestro). Recorded in broker.md; both files sent to lambda, security, iam (read only, stay paused). My miss: I did not nudge the cell; role.md now reads every account's area in Site__Agent__AWS at each wake.
 - 2026-12-04 02:22: Dinis: paused is green; yellow only for what he must look at, here the conductor alone; I wait on him (⏳): my title "🟡 ⏳ 🧭". Every other AWS agent paused and green: iam (4) corrected to "🟢 ⏸️"; cl-8.aws.lambda paused too. Dinis is finding where the architecture Lambda design lives.
