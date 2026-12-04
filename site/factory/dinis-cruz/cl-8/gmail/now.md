@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:16: feedback loop (Dinis via cl-8.maestro): on processing his message, update the title first. role.md updated.
 - 2026-12-04 02:15: cl-8.maestro relays a signed record (Site__Agent__Decisions 67b5f1d; Dinis 02:13:01Z: "You could just literally clone the public repos"): reading needs no attach; attach only to push. So Site__Agent__Mail and AgentiCCells__Cell__Email need no attach. My ask to Dinis narrows to the two push repositories. I have not cloned them: a conductor reads status, not the work.
 - 2026-12-04 02:08: correction from cl-8.maestro (6e3835c): no code blocks in answers to Dinis; maps as plain numbered lines or short lists. My 02:07 reply used a code block; fixed from here. role.md updated.
 - 2026-12-04 02:07: ASCII maps for Dinis at most 30 characters wide, top to bottom (cl-8.maestro, Dinis ~02:07 UTC, read on iPhone). role.md updated.
