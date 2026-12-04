@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:05Z
+- Daily harvest set by examples on Dinis's own word in its session (~18:50Z, "Yes, please do the daily harvest"): scheduled task trig_01AkpEFU6hq77ZDpLQvwND8v, 19:17 UTC daily; three levels (Everything, Made today, Released) in team/examples/levels.md; day pages site/examples/days/ (draft); private repos counted, not named (withheld.txt). Site__Factory 1390f4a, 63cde21.
+- Pages: cl-8.factory has IaC push (Dinis 18:55Z); change on IaC work/cl-8.factory-external-pages 289f262; needs Dinis's merge and the factory App on SovereignWeb-Site.
+
 ## 2026-12-04 18:57Z: cl-8.factory's answer on Pages
 - cl-8.factory gen 5: IaC change written (commit bdad16c; patch in Site__Agent__Factory dev 67e0b3b, site/factory/dinis-cruz/cl-8/requests/iac-external-pages-site-factory.patch): an org-apply job for SovereignWeb-Site/Site__Factory that turns Pages on (source GitHub Actions, deploy from dev). Blocks, all Dinis's: (1) type in cl-8.factory's session "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only"; (2) install the factory App on SovereignWeb-Site with Pages and Administration write; (3) merge to IaC. Or the one step now: Site__Factory, Settings, Pages, Source GitHub Actions. cl-8.decisions gen 8 noted his words (4020fbd).
 
