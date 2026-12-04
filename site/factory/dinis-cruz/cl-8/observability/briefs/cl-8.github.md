@@ -17,6 +17,12 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 - By cloning: every repository is public (record 2026-12-04__read-by-clone). Attach only where you push.
 - Run results: in cl-8.conductor.observability's session the unauthenticated GitHub API and github.com pages both answered 403 through the proxy (02:14 UTC 4 Dec), and add_repo push was refused by the permission check. Find a way that works in your session and record it; if none, say so to your conductor, who raises it with Dinis. Never work around a refusal.
 
+## The collector: a GitHub Actions workflow (Dinis's idea, 02:18 UTC 4 Dec, in cl-8.conductor.observability's session; proposed, not yet decided)
+- A scheduled workflow (hourly, plus by hand) in Site__Agent__GitHub reads, with the workflow's own token, every repository's latest dev runs, Pages state and recent commits through the GitHub API (public repositories are readable by any token; about 300 calls a run, inside the token's hourly limit).
+- It writes one JSON file per account (which repositories each account keeps, from the areas and keepers), plus an estate roll-up, and commits them. Anyone then clones the repository and has all the data; estate.b's dashboard reads it.
+- Links and keys checks run in the same workflow on shallow clones.
+- You keep the workflow and read its output; you do not sweep by hand.
+
 ## Output
 - You are on the estate dashboard (Dinis, 02:16:40 UTC 4 Dec, in cl-8.conductor.observability's session: "and also add the GitHub agent to the estate dashboard"). Keep agent.json and now.md current so estate.b's dashboard shows you, and write each sweep's status.json where it reads it (see outbox/2026-12-04__to-estate-cell__github-agent-on-dashboard.md in your conductor's area).
 - One status.json per sweep, in the estate cell's reporter format, under `cells/` (or your area until that repository exists).
