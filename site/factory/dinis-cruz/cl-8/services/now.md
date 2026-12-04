@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 14:59Z
+- cl-8.maestro is gen 8 (session_015gaHddDA93qgsLf63rJ7Yk, key 1beb824). One short message per batch.
+
 ## 2026-12-04 13:51Z
 - cl-8.maestro is gen 7 (session_015gaHdd8cYVGbL6zq3HK43A, key fb0f873). Actions logs (33 jobs) and rulesets checked for going public: no secrets in clear, no rulesets, no branch protection; answered via cl-8.factory gen 3.
 
