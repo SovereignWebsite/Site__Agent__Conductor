@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 03:27 UTC 4 Dec: email's work all on dev; email idle
+- Keeper landed the basis gate 54bfb14 (site copy 423f0df). On Site__Tool__CRM dev now: Outbox runs the Gmail tool's rules, pinned to Gmail e31d4c2; no recorded basis, no draft. Nothing is sent.
+- cl-8.crm.email is idle (💤) until Dinis settles bases, unsubscribe, sender and C9 (decisions' digest), or the Gmail hand-off is built after its panel review.
+- Slice 1 (notifications) 1ff87c6 with the keeper; note crm/notes/2026-12-04-notifications-slice-1.md is the showing once landed.
+
 ## 03:20 UTC 4 Dec: email gate with the keeper
 - cl-8.crm.email: "no recorded basis, no draft" gate on Site__Tool__CRM work/crm.email.basis 54bfb14 (stacked on the pin 41a3575), tests green, with the keeper. Its pre-send questions are in Dinis's digest (51a99d2). Nothing is sent.
 
