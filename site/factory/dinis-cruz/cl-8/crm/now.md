@@ -3,6 +3,7 @@
 ## 01:53 UTC 4 Dec 2026: Drive works; padel partner started
 Dinis said (this session): "Try now and can you create an agent here that us going to collaborate with the [instructor's name] padel instructor agent".
 - Google Drive connector now loaded here; a one-file listing call worked (no error, nothing read).
+- 01:53 UTC: my mistake, corrected by Dinis in cl-8.crm.padel's session: "there's no CRM panel agent ... this was to add an agent that works with the sovereign website being created for [the instructor]". It stopped the CRM work (nothing made on Site__Tool__CRM) and asked him what it becomes. If it is re-briefed as a site agent, its agent repository should be the site's own (Site__Sport__Padel__Richard) or an agent repository Dinis names, not Site__Agent__CRM; that agent may sit outside this CRM cell.
 - Started cl-8.crm.padel (session_015gaHddwycBDMoA4tbDqXAW), source Site__Agent__CRM, brief briefs/cl-8.crm.padel.md: partner to richard.b@SovereignWebsite.dinis (account b, Site__Sport__Padel__Richard, last session session_01Kw9UwEbj53sieAP6TFi314), through the repositories first. It asks Dinis in its session what the collaboration is for.
 
 ## 01:47 UTC 4 Dec 2026: Dinis on Drive and estate observability

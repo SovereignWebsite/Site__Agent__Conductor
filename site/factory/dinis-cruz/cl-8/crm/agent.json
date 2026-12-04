@@ -67,7 +67,7 @@
       "role": "partner to the padel instructor's agent richard.b@SovereignWebsite.dinis (Site__Sport__Padel__Richard, account b): the CRM side of their collaboration",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.padel.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself), Site__Sport__Padel__Richard (read)",
-      "state": "started 01:52 UTC 4 Dec on Dinis's word; joining"
+      "state": "joined 01:53 UTC (key fd53c81). Dinis in its session: the brief was a mistake, \"this was to add an agent that works with the sovereign website being created for [the instructor]\". CRM work stopped (nothing made on Site__Tool__CRM); it asked Dinis what it becomes (note 42f1667)"
     }
   ],
   "state": "active",
