@@ -54,18 +54,23 @@
     },
     {
       "what": "api.send.sgit.ai layout: how Lambdas share the host with the pinned static JS API (recommended: one CloudFront, Lambdas on /api/ or /v1/, static as second origin)",
-      "who": "Dinis, via cl-8.aws.conductor gen 4",
+      "who": "Dinis, via cl-8.decisions gen 7 (send-api-layout)",
       "since": "2026-12-04T13:52Z"
     },
     {
       "what": "send-dns: who adds records for send.sgit.ai / api.send.sgit.ai",
       "who": "Dinis, via cl-8.aws.conductor gen 4",
       "since": "2026-12-04T13:18Z"
+    },
+    {
+      "what": "send-admin-auth: Admin Lambda behind AWS_IAM needs SigV4 in upstream Admin__Service__Client: patch upstream or wrap",
+      "who": "Dinis, via cl-8.decisions gen 7",
+      "since": "2026-12-04T14:00Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis gen 7 (session_015gaHdb97zuJAz9EFRaiFqT); records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
-  "updated": "2026-12-04T13:52Z",
+  "updated": "2026-12-04T14:00Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
     "generation": 1,
