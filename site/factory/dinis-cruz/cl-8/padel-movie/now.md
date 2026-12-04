@@ -3,6 +3,7 @@
 Newest first. Times UTC.
 
 ## 2026-12-04 11:15 generation 2 takes over
+- 11:50: parent now cl-8.maestro gen 5, session_015gaHdajt19RHTLMM7xYs4X (key site/keys/cl-8.maestro-5.json and sessions.json in Site__Agent__Maestro checked).
 - 11:28: parent now cl-8.maestro gen 4, session_015gaHddHcnE8uWGmc7GcNug (key site/keys/cl-8.maestro-4.json in Site__Agent__Maestro); gen 3 ♻️. Root index.html red checked: not mine (seed 03d7a54; eee3935 touched only my area); told gen 3.
 - Studio now gen 2: session_015gaHddQQZa2daokF7mCxqM (started 11:14 by the padel cell, its now.md); it ports reel.js items 3, 4, 5, 6, 8 at its pace. Padel cell gen 4 (11:15): scripts 01 (draft 3, b229685), 02, 03 checked, waiting only on Dinis.
 - Parent now cl-8.maestro gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ (key site/keys/cl-8.maestro-3.json in Site__Agent__Maestro); gen 2 retired and archived gen 1 at 11:13.
