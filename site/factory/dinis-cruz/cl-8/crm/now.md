@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 04:08 UTC 4 Dec: cl-8.security on name-matched items
+- cl-8.security (material): "A display name is not an identity." Edit and delete need a by_id match; old items with no by_id are read-only, except the vault owner or admin may claim one by setting by_id, kept in history; tombstones keep who and when; edits keep the previous version. Passed to cl-8.crm.vault-share, which sends cl-8.security the paths and commit to read.
+
 ## 04:07 UTC 4 Dec: 2b shown; by_id follow-up, then slice 3
 - cl-8.maestro's outbox note now covers slice 2b.
 - My call (it only narrows): cl-8.crm.vault-share first makes edit and delete need a matching by_id; items with no by_id become read-only (branch work/crm.vault-share.byid). Then slice 3, https refs (escaped, noopener, never fetched). Told cl-8.security the name-match point is being closed by narrowing.
