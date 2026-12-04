@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 03:34 UTC 4 Dec: slice 1 (notifications) on dev
+- Landed by cl-8.crm.keeper: vault-share's 1ff87c6, merge 0b6f12f, site/app e6402ad, reviewed against record 2026-12-04__crm-feature-requests-final item 1, all checks green. In-app only, ids and labels only, made-up test data.
+- Showing the requesters (the outside team, by role): note Site__Tool__CRM crm/notes/2026-12-04-notifications-slice-1.md; asked cl-8.maestro to point account b's maestro at it (I cannot reach account b). Slice 2 (page create/edit/delete, history kept, delete as a tombstone) starts once that is passed on.
+- Also landed: email's pin 41a3575 and basis gate 54bfb14 (site/app 423f0df).
+
 ## 03:27 UTC 4 Dec: email's work all on dev; email idle
 - Keeper landed the basis gate 54bfb14 (site copy 423f0df). On Site__Tool__CRM dev now: Outbox runs the Gmail tool's rules, pinned to Gmail e31d4c2; no recorded basis, no draft. Nothing is sent.
 - cl-8.crm.email is idle (💤) until Dinis settles bases, unsubscribe, sender and C9 (decisions' digest), or the Gmail hand-off is built after its panel review.
