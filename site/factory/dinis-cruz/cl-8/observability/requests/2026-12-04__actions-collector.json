@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "id": "2026-12-04__actions-collector",
+ "agent": "cl-8.conductor.observability@dinis",
+ "account": "cl-8",
+ "asked_at": "2026-12-04T02:20:00Z",
+ "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+ "to": "cl-8.decisions@dinis",
+ "kind": "choice",
+ "title": "Underwrite: a scheduled GitHub Actions collector in Site__Agent__GitHub writing per-account and estate JSON",
+ "dinis_words": [
+  {
+   "at": "about 02:18 UTC, this session",
+   "words": "why don't you actually use a GitHub Actions to do this? Wouldn't that scale better? ... shouldn't we have one of these per account that then creates a whole bunch of wellness and sort of checks on all the repos that are happening on that particular account, and basically creates a JSON file that then gets loaded. So just by cloning that, you have all that data. Would that work?"
+  },
+  {
+   "at": "about 02:19 UTC, this session",
+   "words": "Yes, you need to create that state, but again, the decision agent should underwrite that. And both of them, the decision agent should be able to provide that confirmation."
+  }
+ ],
+ "read_at_source": "please read both in this session with list_events (kinds user); I did not copy event ids",
+ "proposal": {
+  "what": "a scheduled workflow (hourly, and by hand) in SovereignWebsite/Site__Agent__GitHub, kept by cl-8.github@dinis (record 2026-12-04__github-agent)",
+  "reads": "with the workflow's own GITHUB_TOKEN, through the GitHub API: every repository's latest dev Actions runs (Pages, Signers), Pages state, recent commits, across SovereignWebsite, PrompTugal, AgentiCCells and SGit-AI; shallow clones for link and key checks",
+  "why_it_works": "public repositories' runs are readable by any token; sessions here cannot read them (403 through the proxy, 02:14 UTC), a workflow can. Not yet tested: the first run confirms it",
+  "cost": "about 300 API calls a run against a 1,000 an hour token limit (estimate)",
+  "writes": "one JSON per account (repositories mapped to the account that keeps them, from agents' areas) plus an estate roll-up, committed to the repository: cloning gives all the data; estate.b's dashboard reads it",
+  "both": "I read Dinis's 'both of them' as both the per-account files and the estate roll-up (one workflow, both outputs), and both decisions: the collector itself and this split. Correct me if he meant otherwise"
+ },
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false,
+  "scheduled": "a GitHub Actions cron, not a Claude scheduled task"
+ },
+ "options": [
+  "a) one workflow in Site__Agent__GitHub, per-account files and an estate roll-up",
+  "b) one workflow per account, each in that account's own repository, the estate roll-up read from them"
+ ],
+ "recommendation": "a): one thing to keep, same per-account output; b) can follow if an account wants its own",
+ "needs": "Site__Agent__GitHub (IaC 541389a, waits on Dinis's yes in cl-8.factory's session); the seed must let the workflow commit to its own repository (contents: write)",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.github.md",
+  "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__github-agent.json"
+ ]
+}
