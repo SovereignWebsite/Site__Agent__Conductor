@@ -1,0 +1,17 @@
+{
+  "agent": "cl-8.conductor.tools-2@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcQvo9TB5PPeDBnKDE",
+  "status": "active",
+  "fingerprint": "sha256:85f2f9001ec61e1c",
+  "signing_fingerprint": "sha256:e806fce7974a4ff6",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKuHXzIl6SmbI1oE/fjYMyHnX3317he+VRyolwDEXw7bfB3ZIPbDGNmMT5OvD0DLuXEq1RuECwzCkPT1g/cLPpY=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAjm4dN4nkczKQC8rcZM5o\ndjVMa1aT1I0X/qOgB4RklZKnGxd4qk8uXQIrspg+NEPqc/Ott4RUX7N05qfXl+ad\nPSw4RffTE49sCjY9hmvtxiXmaM+PEwGqW/KJntuPZFbInL3eO8yKo6x+kq01wFBE\n2A3EzpXxSzaiQwp0yLDysnfyJ9Q9ypb9FQriEbnhCRsgYlqr3HAFu4f0HhOvO0aG\nVGiyvtr7LiIKoBhBNnN9RznZRG9nMhrvgpW0bq6PACh3ZRiMOjktqlpWO8YoTGK9\nEnOc6IjzKlK82zfBpykB168NgADbCSueGPmd5uQBvQEh2beHx0URpBTj/ETkPzA5\nxZ+0zOTZXXcpKQKz0jj5olb9YcVDPvA8aUSiISXV6+HfEoJgcWSlUEJMtIMFB+Ht\npK2zD0wpILcw+t/kS1m2TLz0uZ9lq4AE89zU7WA5D0QC5IMSNOAwRO7YjbgYmWck\nWC/Nbu7/uEmkoKx8+D3jh+adab0rN2A6yHJX2npOOiba/OLMdZRklNxhwxrIYvWb\n8EoNRvK6+/JSqc/0+HvP+DwAbxPDyu2h8wulRRZISiTlWobGfXZoDLxn/hhcVrcb\nMk4QKgqpoBGdICwkszFY1z8IQkUNHHKsFgBB63WQUwvzX2HDRM/mPZjwYvaoCzq/\nIqY8MTmWL+ZLce9x08TMmeMCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEq4dfMiXpKZsjWgT9+NgzIedfffXu\nF75VHKiXAMRfDtt8Hdkg9sMY2YxPk68PQMu5cSrVG4QLDMKQ9PWD9ws+lg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-conductor-tools-2-sovereignwebsite",
+    "fingerprint": "sha256:85f2f9001ec61e1c",
+    "signing_fingerprint": "sha256:e806fce7974a4ff6"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
