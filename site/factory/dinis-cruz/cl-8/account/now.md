@@ -26,6 +26,6 @@ Newest first, UTC.
 
 ## Open
 - cl-8.abp: no cl-8-abp role in abp/policies.json.
-- cl-8.security's verify.mjs refusal: Dinis, in its session.
+- cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
 - The request's open point: counsel sits as reviewer when personal data or terms are touched, unless Dinis says otherwise.
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine; already noted by cl-8.conductor.aws. To the keeper of this site.
