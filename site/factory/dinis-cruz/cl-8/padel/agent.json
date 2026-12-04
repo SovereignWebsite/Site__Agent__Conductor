@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:34Z",
+  "updated": "2026-12-04T05:36Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -128,7 +128,7 @@
         "name": "cl-8.padel.hub",
         "session": "https://claude.ai/code/session_015gaHdeStBKpELvanVn9Z9u",
         "started": "2026-12-04T05:34Z",
-        "key": null,
+        "key": "Site__Sport__Padel 98f7562, site/keys/cl-8.padel.hub.json, signing sha256:7454020c3a76482e (verified by me against that key alone)",
         "taken_over": null
       },
       {
