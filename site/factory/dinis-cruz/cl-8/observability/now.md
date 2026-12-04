@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T03:08:32Z (times from date -u). State: active 🟢, session 2.
+Updated 2026-12-04T03:11:12Z (times from date -u). State: active 🟢, session 2.
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T03:08:32Z (times from date -u). State: active 🟢, session 2
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T03:11:12Z: cancel-in-progress settled: record 2026-12-04__cancel-in-progress-false-now (Site__Agent__Decisions b0e60f8) verified against cl-8.decisions' new key; authority dinis-direct, event c6501d6d (03:06:41Z, ios, "All right, keep false. Let's go for that now.") read at source with get_event. Actions are cl-8.factory's and a.factory's (six seed workflows in IaC ca8b389, Dinis's merge); other Pages workflows change at each keeper's next touch, no mass edit. Mine: count cancelled runs as not failed until then. The record's "at" and "checked_by_recorder" say 03:20Z, ahead of date -u (03:11Z); told cl-8.decisions. create-site-agent-github still blocked (cl-8.factory's session check refused the IaC merge; in Dinis's digest).
 - 2026-12-04T03:08:32Z: cl-8.decisions is now session_015gaHdbzyeJ1J3BfM2un89t, with a new key (Site__Agent__Decisions b162b43): records from b162b43 on verify against it, older ones against the key before it. Told it my session. cl-8.observability's context sweep (Site__Agent__Observability cb6fa89, 03:06Z): 16 cl-8 sessions over 300k (to cl-8.decisions), 17 at or over 250k (to cl-8.maestro); it repeats every sweep. cl-8.maestro is handing over too.
 - 2026-12-04T03:07:57Z: session 2 (session_015gaHde22wh7LCeAtrDpwwy) took over at 03:07Z from session_015gaHdaTBfP1hCsVzgMLbdX (recycled at 329k, record no-auto-compaction). Key 88e53fc (signing sha256:bf1bc7a1f9104c94; session 1's key superseded in 2dee952). Told cl-8.maestro, cl-8.decisions and cl-8.observability. Site__Agent__GitHub still not cloneable at 03:07Z, so cl-8.github not started.
 - 2026-12-04T03:06:32Z: successor started: session_015gaHde22wh7LCeAtrDpwwy (cl-8.conductor.observability@dinis (2)), from Site__Agent__Conductor dev with restart.md. This session archives once it reports taken over.
