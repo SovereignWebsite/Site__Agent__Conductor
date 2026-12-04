@@ -16,7 +16,7 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "40b0d06",
+        "commit": "bae31f5",
         "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)'",
         "out": "cl-8.padel-movie.conductor@dinis"
       },
@@ -54,8 +54,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "40b0d06",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 40b0d06",
+        "commit": "bae31f5",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit bae31f5",
         "out": "Good \"git\" signature for * with ECDSA key SHA256:77CpMZvLHZrhoqC0AxbXLk9Iet/EfMCZdsDA9oqfr58"
       },
       "note": ""
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@33d2ea6",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@bae31f5",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@33d2ea6"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@bae31f5"
           },
           {
             "path": "CLAUDE.md",

@@ -14,11 +14,12 @@
   },
   "reports_to": "cl-8.maestro@dinis",
   "works_with": {
-    "agent": "cl-8.padel.conductor@dinis (gen 3, signs as cl-8.padel.conductor-3@dinis)",
-    "session": "https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT",
+    "agent": "cl-8.padel.conductor@dinis (gen 4, signs as cl-8.padel.conductor-4@dinis)",
+    "session": "https://claude.ai/code/session_015gaHdeYmtKmGjaKrq7DXeC",
     "earlier": [
       "gen 1 https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
-      "gen 2 https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q"
+      "gen 2 https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+      "gen 3 https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT"
     ],
     "for": "every padel fact, tactic and coach; keeps account B's padel work on cl-8"
   },
