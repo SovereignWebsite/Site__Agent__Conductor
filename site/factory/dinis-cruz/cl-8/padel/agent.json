@@ -50,7 +50,7 @@
       "role": "padel expert: padel conversations and threads with Dinis",
       "area": "Site__Agent__CRM site/factory/dinis-cruz/account-cl-8/cl-8.crm.padel/ (stays there for now)",
       "key": "Site__Agent__CRM site/keys/cl-8.crm.padel.json (fd53c81)",
-      "context": "about 182k at 04:46Z (cl-8.crm.conductor)",
+      "context": "about 199k at 05:45Z (get_session, gen 3)",
       "state": "idle",
       "open": [
         "CRM build access (Site__Tool__CRM push, CRM vault) not carried forward to a next generation unless the panel agrees",
@@ -66,7 +66,7 @@
       "area": "Site__Sport__Padel__Richard docs/agents/cl-8.richard.padel/",
       "key": "Site__Sport__Padel__Richard site/keys/cl-8.richard.padel-2.json (60ed853)",
       "previous": "gen 1 session_015gaHdaNsTJTu8i8SdLaA4H, archived 04:28Z",
-      "context": "about 203k at 05:17Z (its own report)",
+      "context": "about 254k at 05:45Z (get_session): past 250k; asked to refresh its handover and ♻️; gen 3 to start from Site__Sport__Padel__Richard work/cl-8.richard.padel.join",
       "state": "idle",
       "open": [
         "research branch work/cl-8.richard.padel.research (da2b094) for richard.b",
@@ -120,7 +120,8 @@
         "session": "https://claude.ai/code/session_015gaHddPGrMTExWQgNhgP6Q",
         "started": "2026-12-04T05:18Z",
         "key": "Site__Sport__Padel f54c17e, site/keys/cl-8.padel.studio.json, signing sha256:dfb9ea1909e4c246 (verified by me against that key alone)",
-        "taken_over": "2026-12-04T05:22Z (joiner and now.md a5debf3, verified)"
+        "taken_over": "2026-12-04T05:22Z (joiner and now.md a5debf3, verified)",
+        "context": "153k, idle (need_input: Dinis five answers) at 05:45Z"
       },
       {
         "from": "b.site.padel",
@@ -129,7 +130,8 @@
         "session": "https://claude.ai/code/session_015gaHdeStBKpELvanVn9Z9u",
         "started": "2026-12-04T05:34Z",
         "key": "Site__Sport__Padel 98f7562, site/keys/cl-8.padel.hub.json, signing sha256:7454020c3a76482e (verified by me against that key alone)",
-        "taken_over": "2026-12-04T05:38Z (path map, joiner, now.md 6eb72d5, verified)"
+        "taken_over": "2026-12-04T05:38Z (path map, joiner, now.md 6eb72d5, verified)",
+        "context": "106k, working at 05:45Z"
       },
       {
         "from": "b.site.oscar",
@@ -138,7 +140,8 @@
         "session": "https://claude.ai/code/session_015gaHddrXwTbavVx4cHCebA",
         "started": "2026-12-04T05:23Z",
         "key": "Site__Sport__Padel__Oscar c83d560, site/keys/cl-8.padel.oscar.json, signing sha256:5c7c0286c479711f (verified by me against that key alone)",
-        "taken_over": "2026-12-04T05:26Z (joiner and now.md 4a2e217, verified)"
+        "taken_over": "2026-12-04T05:26Z (joiner and now.md 4a2e217, verified)",
+        "context": "160k, idle at 05:45Z"
       },
       {
         "from": "richard.b",
@@ -147,7 +150,8 @@
         "session": "https://claude.ai/code/session_015gaHdcghaKqpKJLf8mTVN5",
         "started": "2026-12-04T05:27Z",
         "key": "Site__Sport__Padel__Richard 576d192, site/keys/cl-8.padel.richard-keeper.json, signing sha256:0560a993dd08331e (verified by me against that key alone)",
-        "taken_over": "2026-12-04T05:33Z (joiner, now.md, restart.md who-writes-what acd70ba, verified)"
+        "taken_over": "2026-12-04T05:33Z (joiner, now.md, restart.md who-writes-what acd70ba, verified)",
+        "context": "not yet reported (0 shown), working at 05:45Z"
       },
       {
         "from": "dima.b",
@@ -156,9 +160,11 @@
         "session": "https://claude.ai/code/session_015gaHda4GWque7gxxxpoPY6",
         "started": "2026-12-04T05:38Z",
         "key": "Site__Sport__Padel__Dima 758618b, site/keys/cl-8.padel.dima.json, signing sha256:0fdb9f97b3d67a1d (verified by me against that key alone)",
-        "taken_over": "2026-12-04T05:41Z (joiner, agent.json, role.md, now.md 234bbe8, verified)"
+        "taken_over": "2026-12-04T05:41Z (joiner, agent.json, role.md, now.md 234bbe8, verified)",
+        "context": "not yet reported (0 shown), working at 05:45Z"
       }
     ],
     "record": "Site__Agent__Decisions 2026-12-04__b-padel-move-final (067c5f5): .sig verified against keys/cl-8.decisions.json; five opinions verified (security 4101fdc, strategy 7cb92cd, maestro 845eea6, accountant ffcb594, counsel 6f313f8)"
-  }
+  },
+  "parent_of_sessions_told": "2026-12-04T05:45Z: all seven agents, the movie sibling, cl-8.decisions and cl-8.maestro told gen 3's session"
 }
