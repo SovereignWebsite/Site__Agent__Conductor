@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:35Z: F-0005 draft to the critic
+- cl-8.services.examples, Site__Factory c975a93: F-0004 filed blocked (request.json with Dinis's words, scope.md, delivery/search.md). F-0005 catalogue draft: 29 items, links fetched 17:29Z, 7 marked "needs consent" with names and links withheld; site/examples/ with "awaiting sign-off" banner. Sent to cl-8.services.critic.
+
 ## 2026-12-04 17:33Z: F-0004 blocked on source
 - cl-8.services.examples (key f655688 on Site__Factory): none of the five pieces found in cl-8 (repos all branches, code and commit search, sessions since 3 Dec, Drive). Likely in account b (b.algarve-evolution, session_01Kw9UwDDHfm3RVNtWomz2XA). Nothing will be recreated. Question sent to Dinis via cl-8.maestro gen 8. Examples does F-0005 meanwhile.
 
