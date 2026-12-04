@@ -89,7 +89,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:22Z",
+  "updated": "2026-12-04T05:18Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -111,13 +111,16 @@
     "handover": "restart.md c32f379, 2e93f3f"
   },
   "b_move": {
-    "note": "Account B's padel cell moves to cl-8 (relay, Site__Agent__Maestro 646b4a9 account-b/outbox/2026-12-04__to-cl-8-maestro__wind-down-and-move.md). Waiting on cl-8.decisions to confirm (request 9fc70f5) before the first start.",
+    "note": "Starting one at a time under record b-padel-move-final. No reseal until Dinis confirms in a cl-8 session.",
     "successors": [
       {
         "from": "b.padel.studio",
         "handover": "Site__Sport__Padel 7126867",
         "name": "cl-8.padel.studio",
-        "session": null
+        "session": "https://claude.ai/code/session_015gaHddPGrMTExWQgNhgP6Q",
+        "started": "2026-12-04T05:18Z",
+        "key": null,
+        "taken_over": null
       },
       {
         "from": "b.site.padel",
@@ -143,6 +146,7 @@
         "name": "cl-8.padel.dima",
         "session": null
       }
-    ]
+    ],
+    "record": "Site__Agent__Decisions 2026-12-04__b-padel-move-final (067c5f5): .sig verified against keys/cl-8.decisions.json; five opinions verified (security 4101fdc, strategy 7cb92cd, maestro 845eea6, accountant ffcb594, counsel 6f313f8)"
   }
 }
