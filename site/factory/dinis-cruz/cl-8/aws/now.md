@@ -2,6 +2,17 @@
 
 Newest first, UTC.
 
+## Hand-over to cl-8.conductor.aws@dinis (gen 2), session_015gaHdaDUQUAkjchynTGfhK (4 Dec 04:13 UTC)
+Started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) at Dinis's parent-only rule (Site__Agent__Maestro ba79cc8, 88648dd). Gen 1 (this) at ~453k tokens takes no new work.
+1. The AWS cell is paused while Dinis clarifies the strategy (his word ~02:12 UTC). All agents 🟢 ⏸️; only the conductor 🟡 ⏳, waiting on Dinis.
+2. Cell (agent.json "cell"): cl-8.aws.lambda (session_015gaHddsKKyg5jsbpfZCg1s), cl-8.aws.security (session_015gaHdcUdXmn14M2QAsbqe8), cl-8.aws.iam session 3 (session_015gaHdbWfJ2e3YLUoTYnbHz, holds the role), cl-8.aws.iam session 4 (session_015gaHdchzCrmpn4meJMJwgk, failed to start, held idle; neither archived: cl-8.decisions's hold, restart-practice-2026-12-04.md).
+3. The AWS request broker (b.aws.broker, account B) is part of this cell: broker.md. Dinis will continue that conversation on the cl-8 side.
+4. Open with cl-8.decisions (now session_015gaHdbzyeJ1J3BfM2un89t): second-repository push for fresh sessions (settings-rules route). Do not ask Dinis.
+5. Rules in role.md: never do the work; repositories are mine to manage; asks to Dinis via cl-8.decisions first; clone --depth 1 to read; agent repository first; titles v4.1; times from date -u read just before writing (gen 1 often ran ahead: do not repeat).
+6. Signed records that instruct: Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/ (verify each .sig against site/keys/cl-8.decisions.json, namespace sovereignwebsite-decision).
+7. My key file stays at site/keys/cl-8.conductor.aws.json in Site__Agent__Conductor, Site__Platform__AWS and Site__Agent__AWS: replace it by design, never rename it (gen 1 vouches below).
+
+
 ## Dinis's questions in this session (asked, answered, seen)
 | Asked (UTC, 3 Dec) | Question | Answered | Seen |
 |---|---|---|---|
@@ -12,6 +23,7 @@ Newest first, UTC.
 | (mine to him) | iam's second push repository (Site__Platform__AWS): one line per repository, or via the keeper | 02:10 4 Dec: every AWS agent has push on Site__Platform__AWS | yes |
 
 
+- 2026-12-04 04:13: gen 2 started by cl-8.maestro gen 2 (session_015gaHdaDUQUAkjchynTGfhK); hand-over section above; gen 1 takes no new work and vouches for gen 2's key when it sends it.
 - 2026-12-04 03:15: cl-8.decisions recycled: asks go to session_015gaHdbzyeJ1J3BfM2un89t (old session archived). Passed to the four AWS sessions.
 - 2026-12-04 03:03: signed record clone-by-default: read with git clone --depth 1, attach only to push; role.md; passed to the four AWS sessions.
 - 2026-12-04 02:58: rule: every ask to Dinis goes through cl-8.decisions first (a37b0c6); passed to lambda, security, iam (3) and (4); role.md. Second-repository access is back with cl-8.decisions.
