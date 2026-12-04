@@ -56,6 +56,12 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
       "work": "F-0003 research briefing PDF on service factories"
+    },
+    {
+      "agent": "cl-8.services.outreach@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi",
+      "work": "signals, go-to-market plan, drafts only"
     }
   ],
   "works_with": {
@@ -76,8 +82,13 @@
       "what": "host name factory.sovereignweb.site (not settled; not published) and its DNS record",
       "who": "cl-8.decisions, then Dinis",
       "since": "2026-12-04T11:55Z"
+    },
+    {
+      "what": "SovereignWeb-AI linked to the Claude App and a repository for sovereignweb.ai",
+      "who": "Dinis",
+      "since": "2026-12-04T13:06Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T13:05Z"
+  "updated": "2026-12-04T13:07Z"
 }

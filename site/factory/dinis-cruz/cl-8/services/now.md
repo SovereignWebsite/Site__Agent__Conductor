@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:07Z: outreach agent; sovereignweb.ai blocked
+- From cl-8.maestro gen 5 (round 7, map 0f): outreach/sales/marketing agent and sovereignweb.ai sooner. Started cl-8.services.outreach gen 1 (session_015gaHdbvNKdjcjKkAi44zZi): signals, go-to-market plan, DRAFT LinkedIn text for F-0003; no contact or posting.
+- sovereignweb.ai: SovereignWeb-AI not linked to the Claude App; my repository-create there was refused by my session's permission check, not retried. Dinis's step. cl-8.decisions gen 5 session is now inactive (recycled); told the maestro.
+
 ## 2026-12-04 13:05Z: F-0003, Dinis's first real request
 - Dinis in cl-8.strategy gen 3's session, event fec4ff56 (13:02:05Z), read at source: "I would like a research done on the use of service factories ... So I get a PDF in the end with a briefing, which I can then post on my LinkedIn." Flow proposed by strategy: map section 0g (Site__Agent__Strategy 3189935).
 - Queued as F-0003 (Site__Factory b6aba3a). Started cl-8.services.research gen 1 (session_015gaHdbTqdgV6sq1RxKXA89). Next: critic pass, strategy read, then Dinis. Posting on LinkedIn is his.
