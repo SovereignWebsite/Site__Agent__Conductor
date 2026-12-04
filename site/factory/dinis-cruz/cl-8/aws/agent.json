@@ -91,7 +91,7 @@
           "gen": 4,
           "session": "https://claude.ai/code/session_015gaHdchzCrmpn4meJMJwgk",
           "from": "2026-12-04T02:15Z",
-          "left": "never set up (attach and clone refused; restart-practice-2026-12-04.md); idle under cl-8.decisions's 02:17 hold; archive asked of cl-8.decisions gen 3"
+          "left": "never set up; cl-8.decisions gen 3 released its hold at 04:35 (no record; archiving is mine under parent-starts); no typed message from Dinis in it (list_events). My archive_session call was refused, word for word: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].\" Left idle, not routed round."
         },
         {
           "gen": 5,
@@ -151,7 +151,7 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T04:37Z",
+  "updated": "2026-12-04T04:38Z",
   "successor": {
     "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
     "signing_fingerprint": "sha256:84ea569e87806cf8"
@@ -171,5 +171,6 @@
       "from": "2026-12-04T04:11Z",
       "started_by": "cl-8.maestro gen 2"
     }
-  ]
+  ],
+  "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"
 }
