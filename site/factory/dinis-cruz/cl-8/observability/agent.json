@@ -5,7 +5,7 @@
   "owner": "dinis-cruz",
   "project": "Cells monitoring (cl-8 side of estate observability)",
   "role": "Conductor of the cells-monitoring cell on account cl-8: sweeps the estate's dev runs and broken links, raises each to its owner, proposes the cell and a GitHub agent, and starts the cell's workers on a signed cl-8.decisions record or Dinis's word in this session. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+  "session": "https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy",
   "started": "2026-12-04T02:02Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis",
@@ -17,10 +17,10 @@
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.observability.json (this repository, 236aa00)",
-    "fingerprint": "sha256:22a7f964678b1044",
-    "signing_fingerprint": "sha256:25ec1a5cff4026f9",
-    "note": "A session key: it ends with this session."
+    "where": "site/keys/cl-8.conductor.observability@dinis.json (this repository, 88e53fc)",
+    "fingerprint": "sha256:acbb51a68c7146cf",
+    "signing_fingerprint": "sha256:bf1bc7a1f9104c94",
+    "note": "A session key: it ends with this session. Full agent id file name, since the short name holds session 1's superseded key."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -44,7 +44,7 @@
       "state": "joined: key Site__Agent__Observability ed340ab (signing sha256:cf7e2914ff6bebae), area b6129ad, JML 6220be9, index d4eb1bb; first sweep 623b69e (02:27Z: 25 active, 14 waiting on Dinis; flags sent to cl-8.conductor.aws and cl-8.maestro). Report: https://github.com/SovereignWebsite/Site__Agent__Observability/blob/dev/site/factory/dinis-cruz/cl-8/reports/cl-8/2026-12-04T0227Z.json"
     }
   ],
-  "state": "active; recycling (329k tokens)",
+  "state": "active (session 2, from 2026-12-04T03:07Z)",
   "waiting_on": [
     {
       "what": "Site__Agent__GitHub: cl-8.factory merges IaC 541389a on record create-site-agent-github (6c41ed3)",
@@ -52,7 +52,7 @@
       "since": "2026-12-04T02:23Z"
     }
   ],
-  "updated": "2026-12-04T03:06:32Z",
+  "updated": "2026-12-04T03:07:57Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
@@ -95,5 +95,14 @@
     "session": "https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy",
     "started": "2026-12-04T03:06:32Z",
     "why": "recycle at 329k tokens (record no-auto-compaction)"
-  }
+  },
+  "previous_sessions": [
+    {
+      "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+      "from": "2026-12-04T02:02Z",
+      "to": "2026-12-04T03:07Z",
+      "why": "recycled at 329k tokens (record 2026-12-04__no-auto-compaction, Site__Agent__Decisions 062a395)",
+      "key": "site/keys/cl-8.conductor.observability.json (sha256:22a7f964678b1044), superseded in 2dee952"
+    }
+  ]
 }

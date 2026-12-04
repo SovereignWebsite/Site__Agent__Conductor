@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04 02:18 UTC (times from date -u and commit times; stamps before this were estimated and ran ahead, corrected here). State: active 🟢.
+Updated 2026-12-04T03:07:57Z (times from date -u). State: active 🟢, session 2.
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04 02:18 UTC (times from date -u and commit times; stamps before
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-04T03:07:57Z: session 2 (session_015gaHde22wh7LCeAtrDpwwy) took over at 03:07Z from session_015gaHdaTBfP1hCsVzgMLbdX (recycled at 329k, record no-auto-compaction). Key 88e53fc (signing sha256:bf1bc7a1f9104c94; session 1's key superseded in 2dee952). Told cl-8.maestro, cl-8.decisions and cl-8.observability. Site__Agent__GitHub still not cloneable at 03:07Z, so cl-8.github not started.
 - 2026-12-04T03:06:32Z: successor started: session_015gaHde22wh7LCeAtrDpwwy (cl-8.conductor.observability@dinis (2)), from Site__Agent__Conductor dev with restart.md. This session archives once it reports taken over.
 - 2026-12-04T03:05:47Z: this session at 329k tokens, over the 300k line (record no-auto-compaction). restart.md rewritten for a successor; recycling asked of cl-8.maestro.
 - 2026-12-04T02:29:53Z: cl-8.observability joined (key ed340ab, area b6129ad, JML 6220be9); first report 623b69e: 25 active cl-8 sessions, 14 waiting on Dinis; repeated blocker in four places: add_repo and second-repository clones (one decision by Dinis).
