@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 05:03: fact check of movie script 03 "The lob" (1d03771): checks/2026-12-04__script-03-lob.md. 11 as is; 2 reworded (2 'IT RARELY WORKS'; 8 'IF THE LOB IS GOOD'). Movie cell takes the source-only version of script 01 for draft 2, still third.
 - 2026-12-04 04:59: fact check of movie script 02 "The bandeja": checks/2026-12-04__script-02-bandeja.md. 10 lines as is; 4 reworded (3 'often'; 9 'STAY CALM'; 12 'SHORT, EASY LOB'; 13 'FROM DEEP'). Movie cell took my format fixes (format.md draft 2, 7e3e70e) and moved script 01 to third.
 - 2026-12-04 04:53: cl-8.maestro sent the who-writes-what note to b.maestro (Site__Agent__Maestro cl-8/outbox/2026-12-04__to-b-maestro__richard-site-who-writes-what.md); it will pass richard.b's answer to me.
 - 2026-12-04 04:53: fact check of movie script 01 "Left or right?" (padel-movie 9a357c4): checks/2026-12-04__script-01-left-or-right.md. Checked F3 (narrower), F5, F6 first half; reword F4 and beat 2; needs a coach F1, F2, F6 second half, F8 (and the quiz); hold F7, the receiving-side rule: LTA rules page silent, FIP rules and site refused (HTTP 403) today. cl-8.richard.padel accepted my narrower who-writes-what wording.
