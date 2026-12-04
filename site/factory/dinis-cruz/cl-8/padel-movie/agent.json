@@ -14,12 +14,13 @@
   },
   "reports_to": "cl-8.maestro@dinis (gen 5, session https://claude.ai/code/session_015gaHdajt19RHTLMM7xYs4X; key Site__Agent__Maestro site/keys/cl-8.maestro-5.json)",
   "works_with": {
-    "agent": "cl-8.padel.conductor@dinis (gen 4, signs as cl-8.padel.conductor-4@dinis)",
-    "session": "https://claude.ai/code/session_015gaHdeYmtKmGjaKrq7DXeC",
+    "agent": "cl-8.padel.conductor@dinis (gen 5, signs as cl-8.padel.conductor-5@dinis)",
+    "session": "https://claude.ai/code/session_015gaHddX1h3d1SezUCzvd98",
     "earlier": [
       "gen 1 https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
       "gen 2 https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
-      "gen 3 https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT"
+      "gen 3 https://claude.ai/code/session_015gaHdeQofMTaZn9xBixQFT",
+      "gen 4 https://claude.ai/code/session_015gaHdeYmtKmGjaKrq7DXeC"
     ],
     "for": "every padel fact, tactic and coach; keeps account B's padel work on cl-8"
   },
@@ -71,7 +72,7 @@
     "note": "Agents I start as parent (only with a record or Dinis's word).",
     "list": []
   },
-  "updated": "2026-12-04T11:50Z",
+  "updated": "2026-12-04T11:55Z",
   "decisions": {
     "agent": "cl-8.decisions@dinis (gen 4)",
     "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf"
