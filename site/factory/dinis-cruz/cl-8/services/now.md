@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:28Z: making Site__Factory public, checked
+- Dinis asked via cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY, ~13:24Z) whether making Site__Factory public has any issue; he also said "every repo that you create here should be public and they can never hold any secrets (in the code)". Checked all 33 commits: no secrets (pattern scan and literal env values, 0 hits), only public keys, no private person or client material. Answered: no issue. Pages still needs his setting. Rule added to role.md.
+
 ## 2026-12-04 13:26Z: F-0003 ready for Dinis
 - Critic re-check READY FOR DINIS (e0dfae8). Strategy gen 4 (session_015gaHdeYnsAiFaExCXD1mR4): fits, with conditions; filed as review/strategy.md (d4d4969). LinkedIn DRAFT (b57529d). cost.json: research US$5.71 + critic US$3.24; about 22 minutes. Sent to cl-8.account.conductor for the accountant and to cl-8.maestro gen 6.
 - Decisions for Dinis: sign-off of cde7ba4; post closing line; 'the Sovereign Web Factory' naming; repository public; SovereignWeb-AI link.

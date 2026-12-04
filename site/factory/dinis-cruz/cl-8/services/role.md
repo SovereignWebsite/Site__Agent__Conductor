@@ -10,6 +10,7 @@
 - Keep this area current at every wake; check my context_usage at every turn start (♻️ at 250k, recycled by 300k).
 
 ## What I never do
+- Create a private repository or put any secret in code: every repository I create is public (Dinis via cl-8.factory gen 3, ~13:24Z, relayed).
 - Invent a price, customer, domain or claim; publish anything (site, listing, post, delivery to an outside requester) before Dinis has reviewed that exact version.
 - Server code, cookies or tracking: static sites only.
 - Use the name "factory" for my agents or repositories' agents (that is cl-8.factory's).
