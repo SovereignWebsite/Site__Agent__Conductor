@@ -38,7 +38,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "gen 2 holds the role; paused for builds; working at Dinis's own word in its session (D5: design pages)",
+      "state": "gen 3 holds the role: send.sgit.ai Lambdas first, then S-harness map",
       "generations": [
         {
           "gen": 1,
@@ -56,14 +56,16 @@
           "key": "Site__Agent__AWS 13fe300 (signing sha256:2679974a1dee8157, Owner override under 2026-12-04__key-replacement-by-design; verified locally)",
           "joiner": "973b01d (verify.mjs 0 failed; signed by gen 2's key)",
           "to": "2026-12-04T13:16Z",
-          "left": "about 258k tokens; hand-over Site__Agent__AWS 87c4309 (key superseded); to be archived by me after gen 3's checks"
+          "left": "about 297k tokens; hand-over Site__Agent__AWS 87c4309; archived by conductor gen 3 13:20Z after gen 3's checks"
         },
         {
           "gen": 3,
           "session": "https://claude.ai/code/session_015gaHdbQM39s4g7i2CPbd2U",
           "from": "2026-12-04T13:16Z",
           "started_by": "cl-8.aws.conductor gen 3",
-          "prompt": "briefs/cl-8.aws.lambda-gen-3.md"
+          "prompt": "briefs/cl-8.aws.lambda-gen-3.md",
+          "key": "Site__Agent__AWS 3cf8a73 (signing sha256:8902adb7c2b2b163; good signature locally)",
+          "joiner": "6b3fb71 (verify.mjs 0 failed, its report)"
         }
       ]
     },
@@ -156,7 +158,7 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T11:18Z",
+  "updated": "2026-12-04T13:20Z",
   "successor": {
     "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
     "signing_fingerprint": "sha256:84ea569e87806cf8"
@@ -183,7 +185,9 @@
       "session": "https://claude.ai/code/session_015gaHdeQDC5PR1nZiS9cSMY",
       "from": "2026-12-04T11:16Z",
       "started_by": "cl-8.maestro gen 3",
-      "key": "27e4b46 (signing sha256:0179c198f7805549)"
+      "key": "27e4b46 (signing sha256:0179c198f7805549)",
+      "to": "2026-12-04T13:20Z",
+      "left": "about 272k tokens; hand-over in now.md; key superseded; to be archived by cl-8.maestro gen 6"
     }
   ],
   "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"
