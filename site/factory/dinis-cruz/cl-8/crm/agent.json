@@ -64,10 +64,18 @@
     {
       "agent": "cl-8.crm.padel@dinis",
       "session": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
-      "role": "partner to the padel instructor's agent richard.b@SovereignWebsite.dinis (Site__Sport__Padel__Richard, account b): the CRM side of their collaboration",
+      "role": "the padel expert: padel conversations and threads with Dinis; may start sub-agents (Dinis, its session, 01:55:29 UTC 4 Dec, event 841ddcac). Rename is Dinis's call",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.padel.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself), Site__Sport__Padel__Richard (read)",
       "state": "joined 01:53 UTC (key fd53c81). Dinis in its session: the brief was a mistake, \"this was to add an agent that works with the sovereign website being created for [the instructor]\". CRM work stopped (nothing made on Site__Tool__CRM); it asked Dinis what it becomes (note 42f1667)"
+    },
+    {
+      "agent": "cl-8.padel.site@dinis",
+      "session": "https://claude.ai/code/session_015gaHdaNsTJTu8i8SdLaA4H",
+      "role": "works on the instructor's Sovereign Website with its keeper richard.b@SovereignWebsite.dinis; outside the CRM cell",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.padel.site.md",
+      "repos": "Site__Sport__Padel__Richard (source_url; push to attach; not named in its ABP yet)",
+      "state": "started 01:56 UTC 4 Dec; joining"
     }
   ],
   "state": "active",
@@ -78,7 +86,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T01:53Z",
+  "updated": "2026-12-04T01:57Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",

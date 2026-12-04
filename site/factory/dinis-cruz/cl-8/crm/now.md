@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 01:57 UTC 4 Dec 2026: padel expert and site agent
+Dinis said, typed in cl-8.crm.padel's session (01:55:29 UTC, event 841ddcac, read at source by me): "Yes, can you ask the conductor to start a new agent that is connected to that that role, to that repo, and I think you can take the role of paddle, because I want this to be a paddle expert and a paddle specific conversations and threads that we can have there. Then we can start other sub-agents if needed."
+- cl-8.crm.padel becomes the padel expert (name kept; rename is Dinis's call).
+- Started cl-8.padel.site (session_015gaHdaNsTJTu8i8SdLaA4H), source Site__Sport__Padel__Richard, with its keeper richard.b; brief briefs/cl-8.padel.site.md (b0eb99b). Not named in that site's ABP yet: it asks Dinis. Outside the CRM cell; tracked here because I started it.
+
 ## 01:53 UTC 4 Dec 2026: Drive works; padel partner started
 Dinis said (this session): "Try now and can you create an agent here that us going to collaborate with the [instructor's name] padel instructor agent".
 - Google Drive connector now loaded here; a one-file listing call worked (no error, nothing read).
