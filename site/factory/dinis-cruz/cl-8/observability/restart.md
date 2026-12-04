@@ -15,7 +15,7 @@ Gen 4 (session_015gaHddsSWuW8HUvKop7ZFm) took over at 11:32Z with this file; key
 4. Verify every cl-8.decisions record: ssh-keygen -Y verify, identity cl-8.decisions, namespace sovereignwebsite-decision, against Site__Agent__Decisions site/keys/cl-8.decisions.json as at signing (keys by commit: d33c989 gen 1 sha256:2bba4b9c19446bcb; b162b43; 30c85b6; 0e9b907 gen 4 sha256:4dff4cfa7b02752f; gen 5 sha256:8a41d2fac7515aab at 9513ab9); and authority (Dinis's event read at source with get_event or list_events).
 
 ## Current ids (2026-12-04T11:29:31Z)
-- cl-8.maestro gen 6 (from 13:04Z): session_015gaHdd9iXPgri233uMHsqM (key Site__Agent__Maestro 00d7573); its own get_session reads 0, so sweep it. Gen 5 was session_015gaHdajt19RHTLMM7xYs4X.
+- cl-8.maestro gen 7 (from 13:49Z): session_015gaHdd8cYVGbL6zq3HK43A (key Site__Agent__Maestro fb0f873); its own get_session reads 0, so sweep it. Gen 6 was session_015gaHdd9iXPgri233uMHsqM.
 - cl-8.observability gen 3 (my worker): session_015gaHde7kUx8dp29Y2KBW6z, key Site__Agent__Observability f4081eb (signing sha256:c19687c31d97f3a1). Gen 2 archived 11:41Z.
 - cl-8.decisions gen 5: session_015gaHdaT2Ek6JgpXAEReWPF.
 - cl-8.security gen 3: session_015gaHda9ej7JdDUENo5DZCf.
