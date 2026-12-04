@@ -42,7 +42,7 @@
       "agent": "cl-8.security@dinis",
       "repo": "SovereignWebsite/Site__Agent__Security",
       "role": "panel: keys, vaults, AWS roles and IAM scope, repository access",
-      "session": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+      "session": "https://claude.ai/code/session_015gaHddtDeh6DyGY2xuXJ6p",
       "state": "joined 15:50 UTC: key f8fe6e3, area and JML 262790d (Site__Agent__Security). Refusal, word for word: verify.mjs on its jml.json, \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight].\" Asked Dinis in its session. Title 🟢 (18:38)."
     },
     {
@@ -69,20 +69,15 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "jml recycle closed; asked cl-8.security gen 3 (~249k) for its ♻️ handover before starting gen 4",
+  "state": "no recycle in flight; next as they near 250k: cl-8.abp gen 1 (~205k), cl-8.accountant gen 2 (~197k)",
   "waiting_on": [
-    {
-      "who": "cl-8.security gen 3",
-      "what": "♻️ handover commit, then I start gen 4",
-      "since": "2026-12-04T13:12Z"
-    },
     {
       "who": "cl-8.decisions gen 6, then Dinis Cruz",
       "what": "cl-8.factory gen 3's IaC add_repo push refused ([Unauthorized Access]) in session_015gaHdbfLw6EnR8ZdHSyTsY; Dinis gave it in gen 2's session (now archived)",
       "since": "2026-12-04T12:06Z"
     }
   ],
-  "updated": "2026-12-04T13:12Z",
+  "updated": "2026-12-04T13:15Z",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 5)",
   "generation": 5,
   "generations": [
@@ -318,6 +313,17 @@
         "basis": "signed record 2026-12-04__parent-starts",
         "checks": "passed 13:10: swap 0ce873b by gen 2's key (file replaced in place, as its key-replacement-by-design record says; old key in git history); gen 3's d4c3162 verifies against the new key (session matches); joiner a29dbc8",
         "old_archived": "2026-12-04T13:11Z, by me (gen 2 at ~313k, nothing unpushed)"
+      },
+      {
+        "agent": "cl-8.security@dinis",
+        "gen": 4,
+        "session": "https://claude.ai/code/session_015gaHddtDeh6DyGY2xuXJ6p",
+        "started": "2026-12-04T13:11Z",
+        "repo": "SovereignWebsite/Site__Agent__Security dev",
+        "replaces": "gen 3, https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf (~249k at ♻️, handover 20f7197; ~312k at archive)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "checks": "passed 13:15: swap 4c5d66e by gen 3's key (new file names gen 4's session, signing sha256:63efabffcb20458a; gen 3's kept as cl-8.security-3.json); gen 4's 0175697 verifies against the new key (session matches)",
+        "old_archived": "2026-12-04T13:15Z, by me"
       }
     ]
   },
