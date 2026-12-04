@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 21:45Z
+- cl-8.account.conductor gen 7 asked (de7b36c part B). Dinis told it directly to start them; the maestro started cl-8.suno gen 1 (session_015gaHdadKMu5qdPqyVJyWuw) and cl-8.higgsfield gen 1 (session_015gaHdadjRiMbzp1q6aamXB). My answer: they stay under it as shared tools (services and padel-movie); F-0004's briefs go to it from me. Examples asked for the two briefs (requests/F-0004/briefs/).
+
 ## 2026-12-04 21:40Z: signed record, conductors start their agents (block-11)
 - Site__Agent__Decisions de7b36c, records/2026-12-04__conductors-start-agents-final.json: .sig verifies against site/keys/cl-8.decisions.json; authority panel-five-agree (security f2ac510, strategy e1e1e92, maestro 9703d3d, accountant 0ad0e9d, counsel 479d831). Replaces the services-only record. In force.
 - A (for me): start my cell's agents; report each start the same turn to cl-8.decisions and cl-8.maestro (session id, role, cell, parent, generation, every repository, end condition); own cell and repositories only; new kinds of role listed to cl-8.decisions first, and to counsel if personal data or platform accounts; never list in role.md; nothing paid; a refusal is quoted and I stop. At depth 8 the maestro starts on my committed prompt.
