@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:03Z
+- Examples d00e96b: F-0005 answers recorded at source (PrompTugal 31026252; films 6d2ec5ee); no questions left; waits only on Dinis's sign-off of site/examples/. F-0004 status at checking (cd0cc07).
+
 ## 2026-12-04 20:02Z
 - Delivery-site template READY (critic re-check, Site__Factory 49a37e5, on eb7c0c1). Waits on the delivery repositories (cl-8.factory gen 6, Dinis's IaC merge and App install) to be used.
 
