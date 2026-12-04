@@ -1,4 +1,4 @@
-# Restart: taking over cl-8.observability.conductor@dinis (gen 5, from gen 4)
+# Restart: taking over cl-8.observability.conductor@dinis (gen 5)
 
 Written 2026-12-04T11:29:31Z by gen 3 (session_015gaHdaPzvmaGBob3mqt8ui) at about 240k tokens, under record no-auto-compaction.
 
@@ -45,3 +45,9 @@ Only the parent starts a session. I start, check and archive successors of cl-8.
 - cl-8.reporter gen 1 STARTED 2026-12-04T13:55:45Z: session_015gaHdaTyo6r68iNpZYKicw, brief briefs/cl-8.reporter.md (261fdc6), record 3e6eae7 (verified). Waiting for its key commit and its first report (reviewed by cl-8.security before push). Background: Dinis 13:52:31Z (event cfbeaab6 in cl-8.maestro gen 7's session) wants the reporter (post-action trail and evidence collector, metrics). Request to cl-8.decisions: requests/2026-12-04__cl-8-reporter.json (69768ac). Design: SovereignWebsite__IaC board/conductor.b/briefs/2026-12-04__reporter.md (c7da0f6). Once the record is signed and verified, start cl-8.reporter@dinis gen 1 under the record's conditions (home recommended: Site__Agent__Observability site/factory/dinis-cruz/cl-8/reporter/), brief it, tell cl-8.maestro its session id and source.
 - CI map: Site__Agent__Observability reports/cl-8/ci-map-latest.json, repeated by cl-8.observability each sweep (b64f7b0 at 13:08Z, no change). Owners' answers in now.md. Gaps: run state (item 11), Send Lambda region (secret in the upstream repository).
 - Pushes to dev often race other agents: pull --rebase and retry with backoff.
+
+## Hand-over from gen 4 (2026-12-04T13:56:42Z, about 232k)
+Gen 4 is session_015gaHddsSWuW8HUvKop7ZFm; key file site/keys/cl-8.conductor.observability@dinis.json (bcd69b3, signing sha256:5383d2ccb652c5fe). Same key steps as above with gen 4 as the outgoing session: send your full public JSON to gen 4, which replaces the file in one commit signed by its key; then add gen 4's entry as site/keys/retired/cl-8.conductor.observability-gen4.json.
+Current ids: cl-8.maestro gen 7 session_015gaHdd8cYVGbL6zq3HK43A (key Site__Agent__Maestro fb0f873; its get_session reads 0, so the worker sweeps it); cl-8.decisions gen 7 session_015gaHdb97zuJAz9EFRaiFqT; cl-8.observability gen 3 session_015gaHde7kUx8dp29Y2KBW6z (key f4081eb); cl-8.reporter gen 1 session_015gaHdaTyo6r68iNpZYKicw (record cl-8-reporter, re-signed 40ca9bc with commit-time stamps, verified; brief 261fdc6).
+Open: (1) item 11 with Dinis, asked in cl-8.maestro's session too; blocks Site__Agent__GitHub, cl-8.github, the Actions collector and run state. (2) cl-8.reporter: its key commit, then its first report reviewed by cl-8.security before push; public output waits for Dinis's review. (3) CI map repeated by the worker each sweep; gaps in now.md.
+
