@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:24Z: Lambda shape answered to cl-8.aws.lambda gen 3
+- Admin Lambda in v1 (pay per use needs token lookup and counts; Routes__Transfers.py lines 35 to 64 read). sgit-api extraction is PROPOSED (dev pack v0.33.59, ADR-1/2), same code as the User Lambda: deploy as is.
+
 ## 2026-12-04 13:20Z: send-domain record
 - cl-8.maestro gen 6: record 2026-12-04__send-domain (Site__Agent__Decisions 698061d): send.sgit.ai. Checked: .sig good against current cl-8.decisions.json. Authority type dinis-direct, but the words are in cl-8.aws.conductor's session, not cl-8.decisions's, so by CLAUDE.md it is material; the name rests on Dinis's words I read at source (b6e73e0a). send-dns open with Dinis in gen 6's session.
 
