@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:07Z: cl-8.maestro is now gen 6
+- Report to session_015gaHdd9iXPgri233uMHsqM. Checked: key site/keys/cl-8.maestro-6.json at 00d7573 names that session; its parent is gen 5 (being archived). The domain question is with Dinis in gen 6's session.
+
 ## 2026-12-04 11:55Z: cl-8.services.conductor will use send.sgit
 - It plans outside requests as send.sgit drops and per-request sealed deliveries; asks to be told where the PKI flow design lands. Answered; listed as a consumer in plan.md.
 
