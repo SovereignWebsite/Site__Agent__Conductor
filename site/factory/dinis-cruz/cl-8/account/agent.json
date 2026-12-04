@@ -69,9 +69,9 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "🟢 no recycle in flight; next by context: abp gen 1, accountant gen 2",
+  "state": "🟢 in flight: cl-8.decisions gen 8 swap and first commit",
   "waiting_on": [],
-  "updated": "2026-12-04T15:09Z",
+  "updated": "2026-12-04T15:52Z",
   "title": "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 6)",
   "generation": 6,
   "generations": [
@@ -360,6 +360,17 @@
         "started_by": "cl-8.account.conductor gen 6",
         "checks": "passed 15:09: swap f17320d by gen 4's key (new file names gen 5's session, active, signing sha256:bd7061c3f012a3ff; gen 4's kept as retired/cl-8.factory.gen4.json); gen 5's 76064d9 verifies against the new key (session matches)",
         "old_archived": "2026-12-04T15:09Z, by me (gen 4 ~330k, nothing unpushed), titled with gen 5's full link"
+      },
+      {
+        "agent": "cl-8.decisions@dinis",
+        "gen": 8,
+        "session": "https://claude.ai/code/session_015gaHdcFvZGPS1i6WRbZmhx",
+        "started": "2026-12-04T15:51Z",
+        "repo": "SovereignWebsite/Site__Agent__Decisions dev",
+        "replaces": "gen 7, https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT (367k at ♻️, missed 250k; handover aefef3b)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "started_by": "cl-8.account.conductor gen 6",
+        "checks": "pending"
       }
     ]
   },
