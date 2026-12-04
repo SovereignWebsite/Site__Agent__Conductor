@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:55Z
+- Site: delivery-site template done (Site__Factory 05e395c, 8686fa5, README 61d585c): templates/delivery-site/ build.mjs and check.mjs; F-0002 and F-0003 built in delivery-repo shape and checked; naming Delivery__F-NNNN__<slug>. /requests/ has F-0011 (237e998). Sent to critic for review.
+- Pipeline 14f7944: F-0005 waits only on sign-off (PrompTugal event 31026252, 19:18:33Z).
+- Site__Factory CLAUDE.md still names gen 1 as conductor: for Dinis or a signed decision.
+
 ## 2026-12-04 19:50Z: signed delegation checked
 - cl-8.decisions gen 9 record 2026-12-04__services-conductor-starts-agents (Site__Agent__Decisions eb9b4b4): the services conductor may start the research agent and its cell's agents, asking for each agent's repository. Checked: .sig verifies against site/keys/cl-8.decisions.json (Good "sovereignwebsite-decision"); authority dinis-direct, event c49eb437 at 19:22:23Z, the same words I read at source. In force for me. In practice I am at depth 8 of 8, so starts still go through cl-8.maestro (restart.md standing practice).
 - Pipeline refresh cf5dd88 (18 items). Examples asked to move F-0004 status.json to making. Padel hand-over crack (50b4b28 unpushed) passed to the maestro.
