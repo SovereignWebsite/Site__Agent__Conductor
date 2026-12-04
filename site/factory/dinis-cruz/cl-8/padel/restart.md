@@ -7,11 +7,11 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
-## Handover from gen 3 (written 06:06 UTC 4 Dec, context ~195k, ahead of ♻️)
+## Handover from gen 3 (written 06:06 UTC 4 Dec, updated 11:13 UTC at ~245k, ♻️)
 State: all pushed. Titles: 🟢 once set up, 🟣 only while onboarding. Gen 4 signs as cl-8.padel.conductor-4@dinis; gen 3 vouches from its session.
 1. Seven agents, all mine (agent.json cell and b_move): studio session_015gaHddPGrMTExWQgNhgP6Q (153k, idle, waits on Dinis's five); hub session_015gaHdeStBKpELvanVn9Z9u (110k; round 2 fixes 1 to 4 193e5da verified, no studio path; next fix 5, /news/ too long later); oscar session_015gaHddrXwTbavVx4cHCebA (150k, idle, round 33 waits for design.b); richard-keeper session_015gaHdcghaKqpKJLf8mTVN5 (live v0.1.28 eeedc10, holds); dima session_015gaHda4GWque7gxxxpoPY6; cl-8.crm.padel session_015gaHddwycBDMoA4tbDqXAW (199k, idle: watch it); cl-8.richard.padel gen 3 session_015gaHdejUZiaiKzifsJo8gc (key 275972c, joiner 472190a, gen 2 vouch 4c728a1, all verified; gen 2 archived 05:54Z).
 2. For Dinis, with cl-8.maestro (decisions could not solve them): studio's five; Richard's 1 to 4 (06:05 entry). Q6 to b.maestro via cl-8.maestro.
-3. Reseals: Dinis confirmed the move in cl-8.maestro's session 11:07:38Z (bd9075f2); B holders may reseal; agents told to expect them. Still open: b.site.padel stop confirmation from b.maestro.
+3. Reseals RELEASED by signed record b-padel-move-confirmed (Decisions 357bb33, verified; Dinis direct 11:07:38Z). Terms sent to the five and to cl-8.maestro for the B relay; each successor tells me when a reseal arrives; then rotate or Dinis accepts not rotating. Still open: b.site.padel stop confirmation from b.maestro.
 4. Movie cell: scripts 01 (draft 3 b229685), 02, 03 all checked, wait only on Dinis. Nothing pending with me.
 5. cl-8.decisions gen 4 asked for my predecessor's words: d430c85 gives them. Do the same for gen 4 (vouch in now.md naming the session).
 7. Added 06:12: b.padel.studio wrote 1689707 after the take-over (hand-over tail, settled as standing); b.maestro asked to confirm it stopped. Hub asks which cl-8 designer to name: cl-8 has no design agent; cl-8.maestro put it to cl-8.decisions gen 4 (options a studio reviews, b new cl-8 designer under me, c Dinis names one; leaning a); SETTLED 06:15: studio reviews the hub's design, advice only, hub keeps the last word. b.maestro asked in the outbox to confirm both B sessions stopped; hub fixes 1 to 5 done (83ae3b0).
