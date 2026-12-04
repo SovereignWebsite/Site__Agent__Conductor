@@ -13,7 +13,7 @@
     "basis": "Dinis Cruz, in cl-8.maestro's session ~04:07 UTC 4 Dec 2026: \"only the parent can start a session ... The maestro is the only one that can start another maestro or another conductor. And then you go down ... the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session. And I like when you actually keep a number of how many generations we had of those ... sessions.\" (relayed in my start prompt; in Site__Agent__Maestro CLAUDE.md)",
     "record": "Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
   },
-  "reports_to": "cl-8.maestro@dinis",
+  "reports_to": "cl-8.maestro@dinis (gen 3, https://claude.ai/code/session_015gaHdc5WjbPFDfv3Y5PQNZ, from 2026-12-04 11:15 UTC)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
   "key": {
@@ -72,7 +72,7 @@
   "setup": "setup.json",
   "state": "running: gen 4 set up; no recycle in flight",
   "waiting_on": [],
-  "updated": "2026-12-04T11:09Z",
+  "updated": "2026-12-04T11:15Z",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 4)",
   "generation": 4,
   "generations": [
