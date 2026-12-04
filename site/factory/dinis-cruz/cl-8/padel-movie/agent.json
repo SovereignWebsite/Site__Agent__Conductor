@@ -14,9 +14,10 @@
   },
   "reports_to": "cl-8.maestro@dinis",
   "works_with": {
-    "agent": "cl-8.padel.conductor@dinis",
-    "session": "https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
-    "for": "every padel fact, tactic and coach"
+    "agent": "cl-8.padel.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+    "replaces": "gen 1, https://claude.ai/code/session_015gaHdaMqSy6JLNaA8gS4iW",
+    "for": "every padel fact, tactic and coach; now also keeps account B's padel work (b.padel.studio, hub, coach sites) on cl-8"
   },
   "instructs": "Dinis Cruz, in this session; signed cl-8.decisions records (CLAUDE.md). Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md",
@@ -38,8 +39,13 @@
   },
   "reference": "Dinis's SG/Send screen recording (64.5 s, 1290x2796, HEVC 60 fps, with audio) of a third party's AI-made Instagram reel. Downloaded to this session's scratchpad only; never committed, never re-posted; the token is in the start prompt only.",
   "setup": "setup.json",
-  "state": "bandeja and lob draft 2 (wording checked, silent, scratchpad only) ready for Dinis to review; script 01 draft 2 (sources only) next",
+  "state": "three silent drafts for Dinis to review: bandeja and lob draft 2 (wording checked), sides draft 2 (sources only, wording check pending); scratchpad only",
   "waiting_on": [
+    {
+      "who": "cl-8.padel.conductor@dinis (gen 2)",
+      "what": "wording check of script 01 draft 2 (sides)",
+      "since": "2026-12-04T05:16Z"
+    },
     {
       "who": "Dinis Cruz, via cl-8.decisions (digest item 10)",
       "what": "which account posts; music; a vault for renders over 500 KB",
@@ -60,5 +66,5 @@
     "note": "Agents I start as parent (only with a record or Dinis's word).",
     "list": []
   },
-  "updated": "2026-12-04T05:13Z"
+  "updated": "2026-12-04T05:16Z"
 }

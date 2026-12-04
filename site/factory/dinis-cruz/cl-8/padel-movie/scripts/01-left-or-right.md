@@ -1,4 +1,4 @@
-# Script 01: Left or right? (draft 1, checked: mostly unsourced; to be rewritten, now third in line)
+# Script 01: Left or right? (draft 2 below, sources only; draft 1 kept for the record; third in line)
 
 **Padel cell's answer (6023342, cl-8/padel/checks/2026-12-04__movie-format-and-topics.md):** F1, F2, F3 (who builds, who finishes, who takes the overheads) and F7 (the side rule) are not sourced; F5 holds for two right-handers; F6 holds only for a right-hander on the left with a left-hander on the right; F4: the hub says middle balls cause hesitation and the pair should agree who takes them, not that "most" balls go there. Sides is thin, so this script moves to third, after the bandeja (02) and the lob (03). Draft 2 will keep only beats 1, 6 to 11, 15 to 18 rewritten on the sourced lines, with "seen from your end" on screen.
 
@@ -42,3 +42,22 @@ Players: yellow (left side), cyan (right side), both right-handed unless the bea
 
 ## Narration (for a coach, with consent; 1 line per beat)
 To write once the facts are checked, in the coach's own words.
+
+## Draft 2 (sources only, 11 beats, 33 s): render/script-01.js
+Rebuilt on the padel cell's source-only version (3ba1d54). Players: yellow left, cyan right, four on court in rally beats.
+
+| # | Top headline | Bottom caption | Source |
+|---|---|---|---|
+| 1 | EVERY PAIR / HAS A SIDE | LEFT OR RIGHT? | padel is doubles (facts.json, LTA) |
+| 2 | LEFT AND RIGHT / SEEN FROM YOUR END | FACING THE NET | padel cell's format check, 1 (sides named from the players' end) |
+| 3 | THE MIDDLE IS / A GREAT TARGET | WHO GOES FOR IT? | 3ba1d54, F4 reworded ("the middle is a great target") |
+| 4 | HESITATE / AND RACKETS CLASH | OR A LATE SWING | plays.js "Through the middle" (hesitation, a late swing or a clash of rackets) |
+| 5 | TWO RIGHT-HANDERS? / ON THE LEFT | FOREHAND IN THE MIDDLE | F5, checked |
+| 6 | ON THE RIGHT / BACKHAND IN THE MIDDLE | RIGHT-HANDED ON THE RIGHT | F5, checked |
+| 7 | SO THE LEFT PLAYER / OFTEN TAKES IT | ON THE FOREHAND | F3 narrowed ("often takes the middle balls on the forehand") |
+| 8 | OR WHOEVER / HIT LAST | JUST AGREE IT FIRST | plays.js (agree who takes middle balls: often the left player's forehand, or whoever hit last) |
+| 9 | A LEFT-HANDER / ON THE RIGHT? | BOTH FOREHANDS IN THE MIDDLE | F6 first half, checked |
+| 10 | CLOSE THE MIDDLE / TOGETHER | AS A PAIR | plays.js "Through the middle" (the net pair should close the middle together) |
+| 11 | SEND THIS / TO YOUR PARTNER | WHO TAKES THE MIDDLE? | share line, no claim |
+
+Gone from draft 1: "right builds, left finishes" (F1, F2), the quiz, "hard pair to beat" (F6 second half), "play both" (F8): all need a coach; the side rule (F7): no source.

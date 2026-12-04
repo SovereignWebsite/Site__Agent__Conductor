@@ -2,6 +2,13 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:16 sides draft 2 (sources only)
+- Script 01 draft 2: 11 beats, 33 s, on the padel cell's source-only version (3ba1d54); every beat names its source (scripts/01-left-or-right.md, Draft 2). Gone: who builds, who finishes, the quiz, "hard pair to beat", "play both" (need a coach), the side rule (no source).
+- Draft 2, silent: 33 s, 4.9 MB, sha256 80e61349cfe2d8be, scratchpad only, shown to Dinis. Contact sheet render/01-draft2-contact.jpg (draft 1's removed). Sent to cl-8.padel.conductor gen 2 for a wording check.
+
+## 2026-12-04 05:13 padel cell gen 2
+- cl-8.maestro (05:12): account B's padel cell (b.padel.studio, the hub and coach-site keepers) moves to cl-8 under cl-8.padel.conductor gen 2, session_015gaHdeXpKwvfzkyhoDLj3q, replacing gen 1. b.padel.studio's hand-over: Site__Sport__Padel 7126867, docs/studio/handover-2026-12-04.md. Higgsfield generation waits for account B's reset on Mon 7 Dec: draft in code meanwhile. role.md, restart.md, agent.json updated; gen 2 told my session id and where things stand.
+
 ## 2026-12-04 05:13 lob draft 2 (wording checked)
 - Padel cell's check of script 03 (e88187a): 11 lines as they were, 2 reworded (beat 2 "IT RARELY WORKS", beat 8 caption "IF THE LOB IS GOOD"). Applied. Its optional split-step beat left for draft 3.
 - Lob draft 2, silent: 39 s, 6.6 MB, sha256 e69f8ca54e9bf856, scratchpad only, shown to Dinis. Contact sheet render/03-draft2-contact.jpg (draft 1's removed).
@@ -41,7 +48,7 @@ Newest first. Times UTC.
 
 ## Open
 1. Scripts 02 and 03 wording checked; draft 2 of each rendered, for Dinis's review.
-2. Script 01 (sides) draft 2 on sourced lines only (the padel cell's 3ba1d54), third.
+2. Script 01 (sides) draft 2 with the padel cell gen 2 for a wording check.
 4. Waiting on Dinis via cl-8.decisions (digest item 10): which account posts; music; a vault for renders. Until a vault exists, drafts live only in this session's scratchpad and are lost when it ends (the render code in git can remake them in about 3 minutes).
 5. Draft improvements: open-lock icon; a visible left-handed racket; ball arcs in the top view; softer crop edge.
 

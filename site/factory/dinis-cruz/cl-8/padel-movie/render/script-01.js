@@ -1,6 +1,5 @@
-/* SUPERSEDED: draft 1 only; the padel cell's check (cl-8/padel/checks/2026-12-04__movie-format-and-topics.md) found
-   beats 2 to 5 and 12 to 14 unsourced. Do not render again before scripts/01-left-or-right.md is revised.
-   Script 01, "Left or right?", draft 1: facts NOT yet checked by cl-8.padel.conductor (scripts/01-left-or-right.md).
+/* Script 01, "Left or right?", draft 2 (scripts/01-left-or-right.md): sourced lines only, after the padel cell's
+   line-by-line check of draft 1 (3ba1d54). The unsourced spine (who builds, who finishes), the quiz and the side rule are gone.
    Plays in the studio's padel-play/1 notation; positions and timings illustrative, as in the studio's library.
    A1 yellow (left side), A2 cyan (right side), the far pair grey. The bandeja play is the studio's own
    bandeja-and-recovery (Site__Sport__Padel site/tactics/plays.js), re-coloured. */
@@ -43,29 +42,23 @@
     middleLefty: null
   };
   plays.middleLefty = Object.assign({}, plays.middle, { players: players(true) });
-  const FH = -Math.PI / 2 + 0.55, BH = -Math.PI / 2 - 0.55; // screen angles in the top view: right of the player, left of the player
+  const FH = -Math.PI / 2 + 0.55, BH = -Math.PI / 2 - 0.55; // screen angles in the top view: forward-right, forward-left
+  const Z = { zoom: 1.6, focusY: 13 };
   window.REEL = {
-    stamp: 'DRAFT 1 · FACTS BEING CHECKED · DRAWN IN CODE WITH PADEL STUDIO',
+    stamp: 'DRAFT 2 · NOT FOR POSTING · DRAWN IN CODE WITH PADEL STUDIO',
     plays,
     beats: [
       { d: 3, bg: 'night', head: ['EVERY PAIR', 'HAS A SIDE'], cap: 'LEFT OR RIGHT?', key: 'LEFT RIGHT?', shot: 'behind', play: 'walk' },
-      { d: 3, bg: 'night', accent: 'cyan', head: ['THE RIGHT SIDE', 'STARTS IT'], cap: 'THE RIGHT SIDE', key: 'RIGHT', shot: 'behind', play: 'walk', from: 2.5, chips: [{ on: 'A2', text: 'STEADY', color: 'cyan' }] },
-      { d: 3, bg: 'night', accent: 'cyan', head: ['THE RIGHT SIDE', 'KEEPS IT GOING'], cap: 'RETURNS, LOBS, FEW ERRORS', key: 'RETURNS, LOBS,', shot: 'behind', play: 'rightReturn', speed: 1.4, chips: [{ on: 'A2', text: 'RETURNS', color: 'cyan' }, { on: 'A2', text: 'LOBS', color: 'cyan', dy: 70 }] },
-      { d: 3, bg: 'warm', head: ['THE LEFT SIDE', 'FINISHES IT'], cap: 'THE LEFT SIDE', key: 'LEFT', shot: 'behind', play: 'bandeja', chips: [{ on: 'A1', text: 'SMASH' }] },
-      { d: 3, bg: 'warm', head: ['THE LEFT SIDE', 'TAKES THE HIGH BALLS'], cap: 'OVERHEADS IN THE MIDDLE', key: 'OVERHEADS', shot: 'behind', play: 'bandeja', from: 0.6, chips: [{ on: 'A1', text: 'BANDEJA' }] },
-      { d: 3, bg: 'dark', head: ['SO WHY', 'DOES IT MATTER?'], cap: 'IT IS ABOUT THE MIDDLE', key: 'MIDDLE', shot: 'top', play: 'middle', from: 0, speed: 0, middle: true },
-      { d: 3, bg: 'dark', accent: 'cyan', head: ['MANY BALLS GO', 'DOWN THE MIDDLE'], cap: 'THROUGH THE MIDDLE', key: 'MIDDLE', shot: 'top', play: 'middle', speed: 1.6 },
-      { d: 3, bg: 'dark', head: ['ON THE LEFT', 'FOREHAND IN THE MIDDLE'], cap: 'RIGHT-HANDED ON THE LEFT', key: 'LEFT', shot: 'top', play: 'middle', speed: 0, zoom: 1.6, focusY: 13, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }] },
-      { d: 3, bg: 'dark', accent: 'cyan', head: ['ON THE RIGHT', 'BACKHAND IN THE MIDDLE'], cap: 'RIGHT-HANDED ON THE RIGHT', key: 'RIGHT', shot: 'top', play: 'middle', speed: 0, zoom: 1.6, focusY: 13, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }, { on: 'A2', angle: BH, color: 'cyan', label: 'BACKHAND' }] },
-      { d: 3, bg: 'dark', accent: 'cyan', head: ['A LEFT-HANDER', 'ON THE RIGHT?'], cap: 'BOTH FOREHANDS IN THE MIDDLE', key: 'BOTH FOREHANDS', shot: 'top', play: 'middleLefty', speed: 0, zoom: 1.6, focusY: 13, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }, { on: 'A2', angle: BH, color: 'cyan', label: 'FOREHAND' }] },
-      { d: 3, bg: 'dark', head: ['THE MIDDLE', 'IS COVERED'], cap: 'A HARD PAIR TO BEAT', key: 'HARD', shot: 'top', play: 'middleLefty', speed: 1.6, zoom: 1.6, focusY: 13, cones: [{ on: 'A1', angle: FH }, { on: 'A2', angle: BH, color: 'cyan' }] },
-      { d: 3, bg: 'violet', head: ['ONE RULE', 'TO KNOW'], cap: 'SIDES ARE SET', key: 'SET', shot: 'card', card: { kind: 'score', set: 1, game: 1 } },
-      { d: 3, bg: 'violet', head: ['YOU RECEIVE ON', 'YOUR SIDE ALL SET'], cap: 'NO SWAPPING MID-SET', key: 'NO', shot: 'card', card: { kind: 'score', set: 1, game: 6, locks: true } },
-      { d: 3, bg: 'violet', accent: 'cyan', head: ['WANT TO SWAP?', 'BETWEEN SETS'], cap: 'NEXT SET, NEW CHOICE', key: 'NEW', shot: 'card', card: { kind: 'score', set: 2, game: 1, locks: false } },
-      { d: 3, bg: 'dark', head: ['WHICH ONE', 'ARE YOU?'], cap: 'LEFT OR RIGHT', key: 'LEFT RIGHT', shot: 'card', card: { kind: 'quiz', left: ['LOVES THE SMASH', 'GOES FOR WINNERS'], right: ['PATIENT', 'STEADY', 'LONG RALLIES'] } },
-      { d: 3, bg: 'dark', accent: 'cyan', head: ['LEFT', 'OR RIGHT?'], cap: 'LOVES THE SMASH? LEFT', key: 'LEFT', shot: 'card', card: { kind: 'quiz', left: ['LOVES THE SMASH', 'GOES FOR WINNERS'], right: ['PATIENT', 'STEADY', 'LONG RALLIES'], tickLeft: true, tickRight: true } },
-      { d: 3, bg: 'night', accent: 'cyan', head: ['NOT SURE?', 'PLAY BOTH'], cap: 'LEARN BOTH SIDES', key: 'BOTH', shot: 'behind', play: 'rightReturn', from: 2, speed: 1.2 },
-      { d: 3, bg: 'night', head: ['SEND THIS', 'TO YOUR PARTNER'], cap: 'WHO PLAYS LEFT?', key: 'LEFT?', shot: 'behind', play: 'walk', from: 3 }
+      { d: 3, bg: 'night', accent: 'cyan', head: ['LEFT AND RIGHT', 'SEEN FROM YOUR END'], cap: 'FACING THE NET', key: 'NET', shot: 'behind', play: 'walk', from: 2.5, chips: [{ on: 'A1', text: 'LEFT' }, { on: 'A2', text: 'RIGHT', color: 'cyan' }] },
+      { d: 3, bg: 'dark', head: ['THE MIDDLE IS', 'A GREAT TARGET'], cap: 'WHO GOES FOR IT?', key: 'WHO', shot: 'top', play: 'middle', speed: 1.6, middle: true },
+      { d: 3, bg: 'dark', accent: 'cyan', head: ['HESITATE', 'AND RACKETS CLASH'], cap: 'OR A LATE SWING', key: 'LATE', shot: 'top', play: 'middle', from: 0.6, speed: 0.5, middle: true },
+      { d: 3, bg: 'dark', head: ['TWO RIGHT-HANDERS?', 'ON THE LEFT'], cap: 'FOREHAND IN THE MIDDLE', key: 'FOREHAND', shot: 'top', play: 'middle', speed: 0, ...Z, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }] },
+      { d: 3, bg: 'dark', accent: 'cyan', head: ['ON THE RIGHT', 'BACKHAND IN THE MIDDLE'], cap: 'RIGHT-HANDED ON THE RIGHT', key: 'RIGHT', shot: 'top', play: 'middle', speed: 0, ...Z, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }, { on: 'A2', angle: BH, color: 'cyan', label: 'BACKHAND' }] },
+      { d: 3, bg: 'dark', head: ['SO THE LEFT PLAYER', 'OFTEN TAKES IT'], cap: 'ON THE FOREHAND', key: 'FOREHAND', shot: 'top', play: 'middle', from: 0.3, speed: 0.6, ...Z, cones: [{ on: 'A1', angle: FH }] },
+      { d: 3, bg: 'dark', accent: 'cyan', head: ['OR WHOEVER', 'HIT LAST'], cap: 'JUST AGREE IT FIRST', key: 'AGREE', shot: 'top', play: 'middle', from: 1.8, speed: 0.6, ...Z },
+      { d: 3, bg: 'dark', accent: 'cyan', head: ['A LEFT-HANDER', 'ON THE RIGHT?'], cap: 'BOTH FOREHANDS IN THE MIDDLE', key: 'BOTH FOREHANDS', shot: 'top', play: 'middleLefty', speed: 0, ...Z, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }, { on: 'A2', angle: BH, color: 'cyan', label: 'FOREHAND' }] },
+      { d: 3, bg: 'night', head: ['CLOSE THE MIDDLE', 'TOGETHER'], cap: 'AS A PAIR', key: 'PAIR', shot: 'behind', play: 'middle', from: 0.3, speed: 0.6, chips: [{ on: 'A1', text: 'CLOSE' }, { on: 'A2', text: 'CLOSE', color: 'cyan' }] },
+      { d: 3, bg: 'night', accent: 'cyan', head: ['SEND THIS', 'TO YOUR PARTNER'], cap: 'WHO TAKES THE MIDDLE?', key: 'MIDDLE?', shot: 'behind', play: 'walk', from: 3 }
     ]
   };
 })();
