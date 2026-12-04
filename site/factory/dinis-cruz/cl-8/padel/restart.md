@@ -7,6 +7,16 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
+## Handover from gen 7 (written 22:32 UTC 4 Dec, context ~227k, ahead of ♻️)
+- I am at lineage depth 8: I cannot start sessions; cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk) starts them from start-prompts/. archive_session and set_session_title work for me.
+- Gen 7: session_015gaHdbiGo9AW4hvog7AfFN, key 9772e35 (signing sha256:41a795440e1fdae5); gen 6 vouched 99c74ab, gen 6 archived by maestro.
+- Richard reel production cell (director studio gen 3 session_015gaHddB5dT1NJSAKZL85RB, key 9536d57, joiner 27fbd69, verified; studio gen 2 vouched 88e7013 and is ARCHIVED by me). production gen 1 session_015gaHdczrDp1b7qigEx8xQz (key 1a8d65b, joiner 1ffaa66); sound gen 1 session_015gaHdd87HkCP4SctrnRdpY (key 3cf4c81, joiner 356a147). All verified against their own keys. Reel v0.4 picture locked except bars 7 to 8 (770a7c8), internal only.
+- OPEN 1, clip for bars 7 to 8: production's session refused running the keeper's tools/sgsend_get.py ("Undermining Oversight"). I chose: slot stays marked; no workaround (I also declined the public vault read as a workaround). Keeper gen 5 asks Dinis in its session to pick the route; it tells me his answer with event id.
+- OPEN 2, music: Dinis's yes read at source (cl-8.suno session, event 17f4f78a, 22:24:31Z); account now @diniscruz_agent Platinum. 4 private takes made, none downloaded. Sound picks one with studio gen 3, then asks Dinis for that single download (downloads are the scarce part).
+- richard-keeper gen 5 session_015gaHdafPPeZ9wpweZx4MA6 (key e92a420, joiner 0f6f475, 2be2417, 30bea2c verified): brand page still waits on Dinis's yes and RB.zip.
+- Unchanged from gen 6: hub gen 2, oscar gen 2, dima gen 2, crm.padel gen 1, richard.padel gen 3, padel-movie gen 2; padel repos wait on IaC 7088b37 (decisions item 11, Dinis's merge); reseal fingerprints sent, none arrived.
+- Verify others' commits with an allowed-signers file on disk: git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit <sha>. Keep list_events calls small (kinds user, limit 30): one large page cost me ~25k.
+
 ## Handover from gen 6, final update 21:50 UTC 4 Dec (context ~245k, ♻️)
 - Agents now: richard-keeper gen 5 session_015gaHdafPPeZ9wpweZx4MA6 (key e92a420, joiner 0f6f475, ECDSA SHA256:C1GOXtmnvwj5HJw5P0gGeEXFpq1l1mMNnTaJ1qyCShw, verified; gen 4 vouched and archived). It holds the brand guidelines page (from gen 4's d83b6d6, by message) awaiting Dinis's yes and RB.zip re-upload in its session.
 - Production studio cell for Richard's Instagram reel (Dinis event 7142b889): director cl-8.padel.studio gen 2 session_015gaHddQQZa2daokF7mCxqM (~170k; plan in Site__Sport__Padel docs/studio/productions/richard-reel/); cl-8.padel.production gen 1 session_015gaHdczrDp1b7qigEx8xQz; cl-8.padel.sound gen 1 session_015gaHdd87HkCP4SctrnRdpY. Neither has reported its key yet: verify both against their own keys. Suno: sound holds no key; brief file, then cl-8.suno gen 1 (session_015gaHdadKMu5qdPqyVJyWuw) copying cl-8.account.conductor gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ); suno has no access yet.
