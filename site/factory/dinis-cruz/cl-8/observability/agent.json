@@ -35,9 +35,16 @@
       "home": "SovereignWebsite/Site__Agent__GitHub (to be created)",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.github.md",
       "state": "approved (record 2026-12-04__github-agent); waits on the repository"
+    },
+    {
+      "agent": "cl-8.observability@dinis",
+      "session": "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A",
+      "home": "SovereignWebsite/Site__Agent__Observability (source_url, dev)",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.observability.md",
+      "state": "started 2026-12-04T02:26:36Z on record session-reporter (890baff); joining"
     }
   ],
-  "state": "onboarding",
+  "state": "active",
   "waiting_on": [
     {
       "what": "Site__Agent__GitHub: cl-8.factory merges IaC 541389a on record create-site-agent-github (6c41ed3)",
@@ -45,7 +52,7 @@
       "since": "2026-12-04T02:23Z"
     }
   ],
-  "updated": "2026-12-04T02:23Z",
+  "updated": "2026-12-04T02:26:36Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
