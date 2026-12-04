@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 15:09: cl-8.factory recycle done: swap f17320d by gen 4's key verifies (two key files; new file names gen 5's session, signing sha256:bd7061c3f012a3ff); gen 5's first own commit 76064d9 verifies against the new key, Claude-Session gen 5. Gen 4 (~330k, nothing unpushed) titled ⚫ [archived] ... now https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK and archived by me. Gen 5 reports its IaC add_repo refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." It needs Dinis's line in its own session; item 11 unchanged.
 - 2026-12-04 15:07: cl-8.factory gen 4 ♻️, hand-over 4a5dbcb (verifies against its key). Started cl-8.factory@dinis (gen 5), https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK, 15:05, from Site__Agent__Factory dev, basis parent-starts (pulled first; no other gen 5). Gen 4 commits the swap.
 - 2026-12-04 15:06: cl-8.factory gen 4 at ~280k (get_session; reported by padel via maestro gen 8), no hand-over yet. Asked it to set ♻️, write its hand-over in restart.md and push; then I start gen 5 (pulled first).
 - 2026-12-04 14:59: cl-8.maestro is gen 8, session_015gaHddDA93qgsLf63rJ7Yk; its key commit 1beb824 (site/keys/cl-8.maestro-gen8.json) verifies, Claude-Session matches. Reports go there, one short message per batch.
@@ -99,4 +100,4 @@ Newest first, UTC.
 - Watch context (11:11, cl-8.observability sweep): factory gen 2 ~232k, counsel gen 3 ~221k, jml gen 2 ~218k, abp gen 1 ~205k, decisions gen 4 ~198k, accountant gen 2 ~182k, security gen 3 ~141k, strategy gen 3 ~131k; get_session each turn, not only their notices (security passed 300k without one).
 - cl-8.security (gen 3 holds it now): verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.
-- cl-8.factory gen 4 (session_015gaHdcsLHCH4yFsxKTpVfd): IaC push needs Dinis's line typed in its session; IaC keys.json still has gen 1's key live, waiting on a keeper (decisions item 11).
+- cl-8.factory gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK): IaC push needs Dinis's line typed in its session (add_repo refused, [Unauthorized Access]); IaC keys.json still has gen 1's key live, waiting on a keeper (decisions item 11).
