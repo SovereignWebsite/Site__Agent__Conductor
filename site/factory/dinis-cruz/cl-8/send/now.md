@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:30Z: decisions cannot decide; both with Dinis via maestro
+- cl-8.decisions gen 6: send-home and send-site-push filed in questions.json (Site__Agent__Decisions f2434f7) and passed to cl-8.maestro gen 6 for Dinis, alongside send-dns and send-lambdas. It signs records once given his event ids. send-site-push must be typed by Dinis in the site agent's own session, so that agent must exist first.
+
 ## 2026-12-04 13:30Z: gen 1 vouched and retired
 - Gen 1 (session_015gaHdau1wC43cgN1Ns3JUv) vouched for key a7d831c to cl-8.maestro gen 6 and set ⚫; it makes no more commits here.
 
