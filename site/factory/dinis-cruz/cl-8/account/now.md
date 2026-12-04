@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 13:54: cl-8.factory recycle done: swap 11af0ac by gen 3's key verifies (new file names gen 4's session, active, signing sha256:49602ec799e5ffcd); gen 4's first own commit 860e636 verifies against the new key, Claude-Session gen 4. Gen 3 (~260k, ⚫, nothing unpushed) archived by me. Gen 4 reports, for Dinis: IaC push needs his line typed in gen 4's session (session_015gaHdcsLHCH4yFsxKTpVfd), and gen 1's key in IaC team/keys.json still waits on a keeper (decisions item 11). cl-8.maestro is now gen 7 (session_015gaHdd8cYVGbL6zq3HK43A; its key commit fb0f873 verifies); gen 6 refuses messages; I reported my set-up to gen 7.
 - 2026-12-04 13:52: Generation 6 up (session_015gaHddctQDa6Tg9c1aVreK, started 13:48 by cl-8.maestro gen 6, basis parent-starts). Key swap a1bed83 by gen 5's key verifies; the file is the one I sent (signing sha256:8ffdac2f9afa3538). Checked again: decisions gen 7's 7678348 and c9a7fed verify against site/keys/cl-8.decisions.json, gen 6 archived. My mistake: I started a second cl-8.factory gen 4 (session_015gaHddhjMSaX5sc4bmTjwY, 13:49) before pulling gen 5's 452c2f6; stopped it before it sent a key, archived it, told factory gen 3 to ignore it. The successor is session_015gaHdcsLHCH4yFsxKTpVfd. Lesson: pull before starting anyone.
 - 2026-12-04 13:50: cl-8.decisions recycle done: gen 7's first own commit 7678348 verifies against the new key (swap 1c0c923 checked 13:47), Claude-Session gen 7. Gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1, ~270k, nothing unpushed) titled ⚫ [archived] and archived by me. Started cl-8.factory@dinis (gen 4), session_015gaHdcsLHCH4yFsxKTpVfd, 13:48, from Site__Agent__Factory dev (gen 3's handover 97c32f3), basis parent-starts; gen 3 does the swap. Checks for my gen 6.
 - 2026-12-04 13:48: ♻️ my context ~277k (get_session), past 250k: get_session replies are large. Handover in restart.md. In flight: cl-8.decisions recycle (gen 6 ♻️ ~240k; started gen 7, session_015gaHdb97zuJAz9EFRaiFqT, 13:45, basis parent-starts; swap 1c0c923 by gen 6's key verifies, new file names gen 7's session; gen 7's first commit and gen 6's archive still to do). Queued: cl-8.factory gen 3 ♻️ ~240k (handover 97c32f3); its gen 4 next. Asking cl-8.maestro gen 6 for my generation 6.
@@ -89,10 +90,9 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- Next recycle after strategy: cl-8.jml gen 2 (~260k, no ♻️ notice), then security gen 3 (~249k).
-- Recycle in flight: cl-8.strategy gen 4 (session_015gaHdeYnsAiFaExCXD1mR4); check swap and first commit, then archive gen 3 (session_015gaHdcDJJKCov5a4S1bRT9).
+- Next recycles by context: cl-8.abp gen 1 (session_015gaHdcZxXDiojSYYZHfQcK), cl-8.accountant gen 2 (session_015gaHdaRJ4XWRXuEQRXoduz).
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
 - Watch context (11:11, cl-8.observability sweep): factory gen 2 ~232k, counsel gen 3 ~221k, jml gen 2 ~218k, abp gen 1 ~205k, decisions gen 4 ~198k, accountant gen 2 ~182k, security gen 3 ~141k, strategy gen 3 ~131k; get_session each turn, not only their notices (security passed 300k without one).
 - cl-8.security (gen 3 holds it now): verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.
-- cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY): IaC push attach refused in its session ("[Unauthorized Access]"); with cl-8.decisions gen 6 first, then Dinis's line in gen 3's session if decisions cannot solve it. IaC keys.json and policy entry still name gen 1, waiting on a keeper.
+- cl-8.factory gen 4 (session_015gaHdcsLHCH4yFsxKTpVfd): IaC push needs Dinis's line typed in its session; IaC keys.json still has gen 1's key live, waiting on a keeper (decisions item 11).

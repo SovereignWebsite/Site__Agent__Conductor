@@ -69,9 +69,9 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "🟢 set up; watching cl-8.factory gen 4 (session_015gaHdcsLHCH4yFsxKTpVfd) swap and first commit",
+  "state": "🟢 no recycle in flight; next by context: abp gen 1, accountant gen 2",
   "waiting_on": [],
-  "updated": "2026-12-04T13:50Z",
+  "updated": "2026-12-04T13:52Z",
   "title": "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 6)",
   "generation": 6,
   "generations": [
@@ -345,10 +345,12 @@
         "repo": "SovereignWebsite/Site__Agent__Factory dev",
         "replaces": "gen 3, https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (~240k at ♻️, handover 97c32f3)",
         "basis": "signed record 2026-12-04__parent-starts",
-        "checks": "pending",
-        "note": "A duplicate gen 4 (session_015gaHddhjMSaX5sc4bmTjwY, 13:49) was started by my gen 6 before it saw this entry; stopped before it sent a key, and archived 13:51."
+        "checks": "passed 13:54 (gen 6): swap 11af0ac by gen 3's key (new file names gen 4's session, active, signing sha256:49602ec799e5ffcd; gen 3's kept as retired/cl-8.factory.gen3.json); gen 4's 860e636 verifies against the new key (session matches)",
+        "note": "A duplicate gen 4 (session_015gaHddhjMSaX5sc4bmTjwY, 13:49) was started by my gen 6 before it saw this entry; stopped before it sent a key, and archived 13:51.",
+        "old_archived": "2026-12-04T13:54Z, by gen 6 (gen 3 ~260k, ⚫, nothing unpushed)"
       }
     ]
   },
-  "display_name": "cl-8.account.conductor@dinis"
+  "display_name": "cl-8.account.conductor@dinis",
+  "reports_to_note": "cl-8.maestro is gen 7, session_015gaHdd8cYVGbL6zq3HK43A (key Site__Agent__Maestro fb0f873, verified by me 13:53); gen 6 refuses messages as inactive"
 }
