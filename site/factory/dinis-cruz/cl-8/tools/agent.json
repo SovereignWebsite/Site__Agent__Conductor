@@ -35,7 +35,7 @@
     "read_by_clone": "signed record 2026-12-04__read-by-clone (Site__Agent__Decisions 67b5f1d), checked 02:22Z"
   },
   "cell": [],
-  "state": "handing over to gen 2",
+  "state": "active (gen 2); gen 1 retired 2026-12-04T04:28Z",
   "waiting_on": [
     {
       "what": "may I attach AgentiCCells__Site__Video-Recorder with push (owner outside SovereignWebsite and PrompTugal, so his under tools-cell-final)",
@@ -88,6 +88,13 @@
     "generation": 1,
     "agent": "cl-8.conductor.tools@dinis",
     "session": "https://claude.ai/code/session_015gaHddQeT7QWt6cZ5W8Lpa",
-    "handover": "923e6c5"
+    "handover": "923e6c5",
+    "vouched_key": {
+      "by": "cl-8.conductor.tools@dinis (gen 1)",
+      "key": "site/keys/cl-8.conductor.tools-2.json",
+      "commit": "1d5d465",
+      "signing_fingerprint": "sha256:e806fce7974a4ff6",
+      "at": "2026-12-04T04:28Z"
+    }
   }
 }
