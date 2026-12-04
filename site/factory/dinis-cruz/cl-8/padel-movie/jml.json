@@ -16,7 +16,7 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "<this commit>",
+        "commit": "40b0d06",
         "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)'",
         "out": "cl-8.padel-movie.conductor@dinis"
       },
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "<this commit>",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit HEAD",
-        "out": "Good \"git\" signature (checked before push)"
+        "commit": "40b0d06",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 40b0d06",
+        "out": "Good \"git\" signature for * with ECDSA key SHA256:77CpMZvLHZrhoqC0AxbXLk9Iet/EfMCZdsDA9oqfr58"
       },
       "note": ""
     },
