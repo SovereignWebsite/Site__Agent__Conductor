@@ -13,25 +13,31 @@
       "repo": "AgentiCCells/AgentiCCells__Site__Video-Recorder",
       "access": "push",
       "why": "the Video Recorder's own site (video-recorder.agenticcells.site), vendored from upstream a905a5c",
-      "state": "not attached: waits on Dinis's word"
+      "state": "read by clone; attach for push waits on Dinis's word"
     },
     {
       "repo": "AgentiCCells/AgentiCCells__Site__Tools",
       "access": "push",
       "why": "the tools hub (tools.agenticcells.site) and inventory pinned at upstream a905a5c",
-      "state": "not attached: waits on Dinis's word"
+      "state": "read by clone; attach for push waits on Dinis's word"
     },
     {
       "repo": "the-cyber-boardroom/SGraph-AI__Tools",
       "access": "read",
       "why": "upstream of dev.tools.sgraph.ai, where the tools are published",
-      "state": "not reachable for cl-8.maestro (403); not in my list_repos either"
+      "state": "public; read by clone (a905a5c, record read-by-clone); attach for push not asked"
     },
     {
       "repo": "(cell repository, name proposed to Dinis: SovereignWebsite/AgileCell__Tool__SGraph-Tools)",
       "access": "push",
       "why": "the Tools cell's own repository",
       "state": "does not exist; name waits on Dinis, then an IaC request through a factory"
+    },
+    {
+      "repo": "AgentiCCells/AgentiCCells__Site__Image-Tools",
+      "access": "read",
+      "why": "a sibling tools site",
+      "state": "read by clone (0cdcf1a)"
     }
   ],
   "cell": "Tools",
@@ -45,5 +51,5 @@
   ],
   "status": "set up 3 Dec: key 5399d67, area and JML; repositories and the cell repository wait on Dinis",
   "source": "my start prompt from cl-8.maestro",
-  "updated": "2026-12-03T18:53Z"
+  "updated": "2026-12-04T02:22Z"
 }
