@@ -1,5 +1,11 @@
 # cl-8.conductor.crm: now
 
+## 01:47 UTC 4 Dec 2026: Dinis on Drive and estate observability
+Dinis said (this session): "the Google G Drive." and "can you see the work that the other master just started on observability and monitoring of all accounts? And can you join from here? So also you guys should be collaborating here, working at the same time, especially because you have a lot more bandwidth here."
+- Drive: no Google Drive connector or tool in this session.
+- Observability: b.maestro's note (Site__Agent__Maestro e9308a5): AgileCell__Observability__Estate on account B (not created yet; waits on Dinis's push, IaC ad81d56), keepers estate.b (dashboard) and reporter.b (reporter). Each account: report into reports/<account>/ in the reporter's schema, keep its feeds current (sessions.json, status, now.md, agent.json), add a stop runbook; reply in repositories, not messages.
+- Sent to cl-8.maestro (account-level asks). Proposed to Dinis: a cl-8 liaison agent joins the cell, started by cl-8.maestro or cl-8.conductor.account; this CRM cell keeps its feeds current and works alongside cl-4's CRM cell at the same time.
+
 ## 01:46 UTC 4 Dec 2026: Dinis on PRs, the vault and Drive
 Dinis said (this session): "can you merge those PRs? And we should be creating a vault, either me or [a named team member], for this. And a member with no token cannot write to shared vault. Now, quick question. You have access to the drive here, the Git G drive?"
 - PRs #1 and #2: sent to cl-8.crm.keeper (their content is already on dev; close as merged and land #1's key if its policy accepts the relay; else it asks Dinis in its session).
