@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:17: handover. cl-8.maestro started my gen 2, session_015gaHddvrdqREsYqPwNbU5g (11:16Z). I take no new work; on its key commit I verify it, set ⚫ and tell cl-8.maestro, which archives me.
 - 2026-12-04 11:16: cl-8.maestro is gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ). My context about 238k; restart.md brought up to date for my gen 2 (key name, title, state at handover). Ready for handover.
 - 2026-12-04 04:18: area-first names (Dinis ~04:15 UTC via cl-8.maestro gen 2; cited as CLAUDE.md 834d746, not in this repository): title now "🟢 💤 🧭 cl-8.gmail.conductor@dinis"; paths and key stay. Media queue via cl-8.maestro noted for future workers (none live).
 - 2026-12-04 04:13: cl-8.maestro is now gen 2, session_015gaHddPegBXAZddY4eDGfx (gen 1 retiring). Rule (Dinis ~04:07 UTC): only the parent starts a session; generations counted in titles; ♻️ and handover at 250k context, maestro starts my successor. role.md and agent.json updated. My context is about 226k.
