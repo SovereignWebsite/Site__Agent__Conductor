@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:06: 📬 narrowed (cl-8.maestro, Dinis ~02:05 UTC): only for an unseen or unacknowledged answer to his question, never for status. No change to my title. role.md updated.
 - 2026-12-04 02:02: titles v4 from cl-8.maestro (Dinis ~02:00 UTC): 📬 when I have answered a question of his he has not seen. He has asked none here yet, so no 📬; title stays "🟡 🙋 🧭 cl-8.conductor.gmail@dinis". role.md updated.
 - 2026-12-03 18:58: titles v3 from cl-8.maestro: 🟡 means needs Dinis here, always with 🙋. My title is now "🟡 🙋 🧭 cl-8.conductor.gmail@dinis"; role.md updated.
 - 2026-12-03 18:58: cl-8.crm.email asked three questions (material): (1) is the Site__Tool__Google__Gmail docs/api draft, sign-off and Signed batch flow the API the CRM should call, and at which commit to pin signoff.mjs and send.js; (2) how the CRM may use it today, and the hand-off URL shape to the Signed batch page; (3) is anyone on the Gmail cell doing the CRM side. Answered (3): no Gmail workers yet. (1) and (2) are Gmail-side answers for a Gmail worker or Dinis; I do not design them. Put to Dinis here.
