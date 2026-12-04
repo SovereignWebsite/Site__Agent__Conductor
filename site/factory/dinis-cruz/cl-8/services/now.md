@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 20:15Z: F-0011 draft to the critic
+- Research gen 2 (Site__Factory 89a4881, key 0c3be3b): briefing PDF (9 pages), site/deliveries/F-0011/; 30-firm landscape on Dinis's five points; business case from sourced figures, no saving claimed, our view marked; features; unpriced offering; per-prospect pack; ChatGPT pass (openai/gpt-6.2-sol via OpenRouter, US$0.5249, 36 of 53 quotes found on the cited page, unfound ones not used); 55 quotes rechecked. Sent to critic; then infographics and deck.
+- For Dinis: notes.md proposes a standing ChatGPT research partner on a schedule (cost ceiling, verify every claim); needs his yes.
+
 ## 2026-12-04 20:12Z: F-0004 ready for Dinis
 - Critic re-check (Site__Factory 74f5339, note 2110310): F-0004 READY FOR DINIS at 29f8b85; examples recorded it (8e11eb8). Partner renamed Brisa Lenta Studio (search recorded, 865ba0a). My grep of the current tree finds the real partner's name nowhere after 2110310 (which also redacted the coaches' names and repositories in the F-0005 reviews).
 - For Dinis at sign-off: site/deliveries/F-0004/; approve Proposition 1's wording (his first person); rewrite Site__Factory dev history to remove the earlier names, or leave; soundtrack and animations need Suno and Higgsfield access (who, or give access).
