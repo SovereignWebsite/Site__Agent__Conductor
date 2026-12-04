@@ -4,6 +4,7 @@
 Dinis said (this session): "the Google G Drive." and "can you see the work that the other master just started on observability and monitoring of all accounts? And can you join from here? So also you guys should be collaborating here, working at the same time, especially because you have a lot more bandwidth here."
 - Drive: no Google Drive connector or tool in this session.
 - Observability: b.maestro's note (Site__Agent__Maestro e9308a5): AgileCell__Observability__Estate on account B (not created yet; waits on Dinis's push, IaC ad81d56), keepers estate.b (dashboard) and reporter.b (reporter). Each account: report into reports/<account>/ in the reporter's schema, keep its feeds current (sessions.json, status, now.md, agent.json), add a stop runbook; reply in repositories, not messages.
+- 01:47 UTC: the keeper will not act on a relayed word (its brief: Dinis in its own session or a signed record). It needs, in session_015gaHddP7RoPk3QurNh7zcG: "yes, close #1 and #2 and merge the g.maestro key". Pointed Dinis there.
 - Sent to cl-8.maestro (account-level asks). Proposed to Dinis: a cl-8 liaison agent joins the cell, started by cl-8.maestro or cl-8.conductor.account; this CRM cell keeps its feeds current and works alongside cl-4's CRM cell at the same time.
 
 ## 01:46 UTC 4 Dec 2026: Dinis on PRs, the vault and Drive
