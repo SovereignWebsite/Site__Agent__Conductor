@@ -1,6 +1,6 @@
 # Restart: how the next generation of cl-8.padel-movie.conductor takes over
 
-Generation 1: https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA. cl-8.maestro starts the successor (only the maestro starts conductors) with this repository (dev) as source_url.
+Generation 1: https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA. Generation 2: https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq (from 11:10 UTC). cl-8.maestro starts the successor (only the maestro starts conductors) with this repository (dev) as source_url.
 
 ## Handover from generation 1 (2026-12-04 11:09 UTC, ~294k tokens, ♻️)
 State: all three scripts have wording checked by the padel cell and wait only on Dinis (item 10 in cl-8.decisions's digest: review, which account posts, music, a vault). Nothing in flight with any agent.
@@ -16,5 +16,5 @@ State: all three scripts have wording checked by the padel cell and wait only on
 3. Clone read-only (git clone --depth 1): Site__Agent__Maestro, Site__Sport__Padel (studio), Site__Agent__ABP (JML), Site__Sport__Padel__Richard (tools/sgsend_get.py) only if the reference recording is needed again; the token is only in generation 1's start prompt: ask cl-8.maestro or Dinis, never write it down.
 4. Work files here: format.md (the spec), scripts/ (one per topic, padel cell's check recorded in each), render/ (the code that makes the video; renders go to a vault, never git).
 5. New jml.json (joiner, predecessor named), check with `node verify.mjs jml.json --repo .` from Site__Agent__ABP site/factory/dinis-cruz/account-d/jml/.
-6. Tell cl-8.padel.conductor (session_015gaHdeQofMTaZn9xBixQFT), cl-8.decisions (session_015gaHdbUu8WvPme2i3fmRib) and cl-8.maestro (session_015gaHddPegBXAZddY4eDGfx) your session id.
+6. Tell cl-8.padel.conductor (session_015gaHdeQofMTaZn9xBixQFT), cl-8.decisions (gen 4, session_015gaHdej5FnnKNiVs2KMuJf) and cl-8.maestro (session_015gaHddPegBXAZddY4eDGfx) your session id.
 7. `bash tools/check.sh` before each push; dev only.

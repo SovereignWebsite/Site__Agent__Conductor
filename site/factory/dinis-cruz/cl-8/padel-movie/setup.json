@@ -1,23 +1,52 @@
 {
   "agent": "cl-8.padel-movie.conductor@dinis",
-  "session": "https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA",
+  "session": "https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq",
   "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "access": "push",
     "area": "site/factory/dinis-cruz/cl-8/padel-movie/",
     "why": "the agent's own role repository",
-    "state": "attached at creation (dev); key a1b3dbe"
+    "state": "attached at creation (dev); key 1300a7d (gen 2)"
   },
   "needs": [
-    {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read", "why": "brief, CLAUDE.md, status v4.1, media queue", "state": "public: cloned read-only"},
-    {"repo": "SovereignWebsite/Site__Sport__Padel", "access": "read", "why": "b.padel.studio stick figures and court to build on", "state": "public: cloned read-only"},
-    {"repo": "SovereignWebsite/Site__Sport__Padel__Richard", "access": "read", "why": "tools/sgsend_get.py to fetch the reference recording", "state": "public: cloned read-only"},
-    {"repo": "SovereignWebsite/Site__Agent__ABP", "access": "read", "why": "agent.jml/1 standard and verify.mjs", "state": "public: cloned read-only"}
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "access": "read",
+      "why": "brief, CLAUDE.md, status v4.1, media queue",
+      "state": "public: cloned read-only"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Sport__Padel",
+      "access": "read",
+      "why": "b.padel.studio stick figures and court to build on",
+      "state": "public: cloned read-only"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Sport__Padel__Richard",
+      "access": "read",
+      "why": "tools/sgsend_get.py to fetch the reference recording",
+      "state": "public: cloned read-only"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__ABP",
+      "access": "read",
+      "why": "agent.jml/1 standard and verify.mjs",
+      "state": "public: cloned read-only"
+    }
   ],
   "later": [
-    {"what": "a vault for renders (over 500 KB)", "who": "to ask: cl-8.maestro / account B (how studio films are vaulted)", "state": "not yet asked"}
+    {
+      "what": "a vault for renders (over 500 KB)",
+      "who": "to ask: cl-8.maestro / account B (how studio films are vaulted)",
+      "state": "not yet asked"
+    }
   ],
   "cell": "padel-movie",
   "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
-  "tools": ["ffmpeg (present)", "python3 with Pillow (present)", "node (for verify.mjs)", "Chromium + Playwright (pre-installed; for rendering the studio canvas frame by frame)"]
+  "tools": [
+    "ffmpeg (present)",
+    "python3 with Pillow (present)",
+    "node (for verify.mjs)",
+    "Chromium + Playwright (pre-installed; for rendering the studio canvas frame by frame)"
+  ]
 }

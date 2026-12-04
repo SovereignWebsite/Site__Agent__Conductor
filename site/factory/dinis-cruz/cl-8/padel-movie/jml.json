@@ -4,10 +4,10 @@
   "agent": "cl-8.padel-movie.conductor@dinis",
   "account": "cl-8",
   "cell": "padel-movie",
-  "session": "https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA",
-  "at": "2026-12-04T04:52Z",
+  "session": "https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq",
+  "at": "2026-12-04T11:15Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "Generation 1 joins: new padel movie cell.",
+  "change": "Generation 2 joins, taking over from generation 1 (https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA), recycled at ~294k tokens.",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "a1b3dbe",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' a1b3dbe",
+        "commit": "<this commit>",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)'",
         "out": "cl-8.padel-movie.conductor@dinis"
       },
-      "note": "Session title: 🟣 ▶️ 🎬 cl-8.padel-movie.conductor@dinis (set_session_title result)."
+      "note": "Session title: 🟣 ▶️ 🎬 cl-8.padel-movie.conductor@dinis (gen 2) at start (get_session), 🟢 once set up."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA",
+        "url": "https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq",
         "path": "site/factory/dinis-cruz/cl-8/padel-movie/agent.json"
       },
-      "note": "Generation 1; no predecessor."
+      "note": "Generation 2. Predecessor: generation 1, https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA (handover restart.md f61960c)."
     },
     {
       "group": "identity",
@@ -42,10 +42,10 @@
       "proof": "public",
       "evidence": {
         "path": "site/keys/cl-8.padel-movie.conductor.json",
-        "commit": "a1b3dbe",
+        "commit": "1300a7d",
         "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel-movie.conductor.json"
       },
-      "note": "Fingerprint sha256:b7aa1a0c8c863f3f, signing sha256:129d305115d0354a."
+      "note": "Fingerprint sha256:84ea4617f5e0cee4, signing sha256:5c8c41288232bc69. Swap committed by generation 1, signed with its key; checked: verify-commit 1300a7d against gen 1's key alone is Good. Gen 1's key kept in site/keys/retired/cl-8.padel-movie.conductor-gen1.json."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "a1b3dbe",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit a1b3dbe",
-        "out": "Good \"git\" signature for cl-8.padel-movie.conductor@dinis with ECDSA key SHA256:v6dK4t26V9jeT8WrB29jDq+DrUVRD/KRYMMTubsZ7Ek"
+        "commit": "<this commit>",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit HEAD",
+        "out": "Good \"git\" signature (checked before push)"
       },
       "note": ""
     },
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@a1b3dbe",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@33d2ea6",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@a1b3dbe"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@33d2ea6"
           },
           {
             "path": "CLAUDE.md",
@@ -188,10 +188,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "a1b3dbe",
+        "commit": "33d2ea6",
         "tool": "session source (attached at creation)"
       },
-      "note": "Site__Agent__Conductor push. Read-only clones (git clone --depth 1, no attach): Site__Agent__Maestro, Site__Sport__Padel, Site__Sport__Padel__Richard, Site__Agent__ABP. No refusals."
+      "note": "Site__Agent__Conductor push. Read-only clone so far: Site__Agent__ABP (git clone --depth 1). Others cloned when needed. No refusals."
     },
     {
       "group": "access",
@@ -214,7 +214,7 @@
       "evidence": {
         "path": "tools/setup-signing.sh"
       },
-      "note": "My session signing key and its sgit passphrase, mode 600, never printed or committed. The reference transfer's token is in my start prompt only, never written down."
+      "note": "My session signing key, mode 600, never printed, read or committed. The reference transfer's token is in my start prompt only, never written down; not downloaded by gen 2."
     },
     {
       "group": "access",
@@ -249,7 +249,7 @@
         "source": "Dinis Cruz, ~04:07 UTC 4 Dec 2026, in cl-8.maestro's session (Site__Agent__Maestro CLAUDE.md)",
         "tool": "create_session, archive_session"
       },
-      "note": "None started. I start agents only with a signed record or Dinis's word."
+      "note": "None started by gen 2. I start agents only with a signed record or Dinis's word."
     }
   ]
 }
