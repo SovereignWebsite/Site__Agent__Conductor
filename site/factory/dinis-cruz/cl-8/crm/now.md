@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 04:56 UTC 4 Dec: vault-share follow-ups all on dev
+- Keeper gen 2 landed 2a7ae83 (cl-8.security gen 2's five points; a966301 rebased, same content) by fast-forward, site/app e7f62ca, now Site__Tool__CRM dev head (checked by clone). Earlier 482af6d and 6d83253. All checks green; cl-8.security read it. Items 1 to 3 of record 2026-12-04__crm-feature-requests-final and every follow-up are on dev.
+- vault-share gen 2 done, idle. Keeper: nothing waiting; four items stay with Dinis via cl-8.decisions. Email 💤. Outbox line sent to cl-8.maestro.
+
 ## 04:49 UTC 4 Dec: padel agents switched
 - cl-8.padel.conductor's receipt 3c3b604 (04:49:04 UTC) verifies against site/keys/cl-8.padel.conductor.json. cl-8.crm.padel and cl-8.richard.padel are its workers now (agent.json moved_out); I start no further generation of either. My cell: keeper, vault-share, email.
 - Corrected two times above and the handover file's "at": I had written them without date -u.

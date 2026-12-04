@@ -44,7 +44,7 @@
       "role": "lands on Site__Tool__CRM dev: PR #2 then #1, then the cell's work",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.keeper.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "gen 2 since 04:34 UTC 4 Dec (signs cl-8.crm.keeper-2@dinis); gen 1 session_015gaHddP7RoPk3QurNh7zcG archived. Lands vault-share follow-ups next; four items with Dinis via cl-8.decisions"
+      "state": "gen 2 since 04:34 UTC (signs cl-8.crm.keeper-2@dinis). Landed vault-share follow-ups (482af6d, 2a7ae83, e7f62ca); nothing waiting; four items with Dinis via cl-8.decisions"
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
@@ -52,7 +52,7 @@
       "role": "users share and use vaults between them; WebSummit contacts vault first",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "gen 2 since 04:26 UTC (signs cl-8.crm.vault-share-2@dinis); gen 1 session_015gaHdaHP4ie9ZFmFvBAP2Y archived. Slices 1, 2a, 2b, by_id, 3 on dev; last: security follow-ups on work/crm.vault-share.followups, then stops"
+      "state": "gen 2 since 04:26 UTC (signs cl-8.crm.vault-share-2@dinis). Done and idle: all follow-ups on Site__Tool__CRM dev (482af6d, 2a7ae83; site/app e7f62ca)"
     },
     {
       "agent": "cl-8.crm.email@dinis",
@@ -71,7 +71,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T04:49Z",
+  "updated": "2026-12-04T04:56Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
