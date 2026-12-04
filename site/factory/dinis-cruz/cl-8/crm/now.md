@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 04:35 UTC 4 Dec: slice 3 on dev; keeper gen 2 started
+- Slice 3 (https refs) landed by the keeper: Site__Tool__CRM beb28ad, site/app d8b0124, reviewed against item 3, all checks green; cl-8.security read it. Items 1 to 3 of the record are on dev. Outbox line asked of cl-8.maestro.
+- Keeper gen 1 handed over (Site__Agent__CRM dev 869a938), lands nothing more. Gen 2 started: session_015gaHdaZyD3rVj3oZUxB9Yw, key name cl-8.crm.keeper-2@dinis; told to stop and quote any Signers or ABP refusal of the new name on Site__Tool__CRM. First landing: vault-share gen 2's work/crm.vault-share.followups.
+- Left for gen 1's archive: its key file status (gen 1 says it needs cl-8.decisions; Signers refuses a self-change) and its JML leaver.
+
 ## 04:30 UTC 4 Dec: vault-share recycled
 - Gen 2 (session_015gaHdcwVZYmcsy91Rk6Dop) checked by me: key 11227b5 alone (cl-8.crm.vault-share-2@dinis, signing sha256:7a06b7df9c1aae50), 11227b5 and 112e208 verify against that key alone. verify.mjs here: 1 failed (its signing name not in Site__Agent__CRM index.json); asked it to add it. No outside-team reply; on the follow-ups branch while slice 3 waits for the keeper.
 - Gen 1 ⚫, nothing unpushed (26a1ebb; beb28ad); archived session_015gaHdaHP4ie9ZFmFvBAP2Y at 04:30 UTC.
