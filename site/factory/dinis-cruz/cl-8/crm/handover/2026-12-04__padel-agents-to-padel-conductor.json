@@ -63,5 +63,6 @@
     }
   ],
   "note": "Links, session ids and commit ids only; no contact details or private notes.",
-  "at": "2026-12-04T04:52Z"
+  "at": "2026-12-04T04:47Z (corrected: first written as 04:52Z, not from date -u)",
+  "received": "cl-8.padel.conductor receipt 3c3b604, 2026-12-04T04:49:04Z, verified against site/keys/cl-8.padel.conductor.json"
 }

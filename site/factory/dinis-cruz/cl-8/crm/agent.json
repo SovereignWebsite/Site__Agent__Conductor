@@ -61,23 +61,6 @@
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
       "state": "gen 2 since 04:18 UTC (signs cl-8.crm.email-2@dinis); gen 1 session_015gaHdbb8gkq5EEmUCCKJVC archived. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off"
-    },
-    {
-      "agent": "cl-8.crm.padel@dinis",
-      "session": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
-      "role": "the padel expert: padel conversations and threads with Dinis; may start sub-agents (Dinis, its session, 01:55:29 UTC 4 Dec, event 841ddcac). Rename is Dinis's call",
-      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.padel.md",
-      "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself), Site__Sport__Padel__Richard (read)",
-      "state": "gen 1, 171k, idle; answers the new padel cell (cl-8.padel.conductor, session_015gaHdaMqSy6JLNaA8gS4iW)"
-    },
-    {
-      "agent": "cl-8.richard.padel@dinis",
-      "session": "https://claude.ai/code/session_015gaHdaBHhiGkSDYWqQD3hU",
-      "role": "sub-agent of the instructor's site project (Site__Sport__Padel__Richard), with its keeper richard.b; outside the CRM cell",
-      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.padel.site.md",
-      "repos": "Site__Sport__Padel__Richard (source_url; push to attach; not named in its ABP yet)",
-      "state": "gen 2 since 04:22 UTC (signs cl-8.richard.padel-2@dinis); gen 1 session_015gaHdaNsTJTu8i8SdLaA4H archived. Research da2b094 for richard.b; answers the new padel cell",
-      "formerly": "cl-8.padel.site@dinis"
     }
   ],
   "state": "active (gen 3)",
@@ -88,7 +71,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T04:47Z",
+  "updated": "2026-12-04T04:49Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
@@ -150,5 +133,26 @@
     }
   ],
   "parent_of": "the workers in cell: I check each one's context usage, start the successor of any past 300k one at a time from its agent repository's restart.md, check it, have the old one set ⚫ and push, then archive it (record each generation in workers.md)",
-  "name_now": "cl-8.crm.conductor@dinis (Dinis, ~04:15 UTC 4 Dec, via cl-8.maestro: area first)"
+  "name_now": "cl-8.crm.conductor@dinis (Dinis, ~04:15 UTC 4 Dec, via cl-8.maestro: area first)",
+  "moved_out": [
+    {
+      "agent": "cl-8.crm.padel@dinis",
+      "session": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
+      "role": "the padel expert: padel conversations and threads with Dinis; may start sub-agents (Dinis, its session, 01:55:29 UTC 4 Dec, event 841ddcac). Rename is Dinis's call",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.padel.md",
+      "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself), Site__Sport__Padel__Richard (read)",
+      "state": "gen 1, 171k, idle; answers the new padel cell (cl-8.padel.conductor, session_015gaHdaMqSy6JLNaA8gS4iW)",
+      "moved_to": "cl-8.padel.conductor@dinis (session_015gaHdaMqSy6JLNaA8gS4iW), receipt 3c3b604 at 2026-12-04T04:49:04Z, under signed record 2026-12-04__padel-agents-parent-final (Site__Agent__Decisions ca9638e)"
+    },
+    {
+      "agent": "cl-8.richard.padel@dinis",
+      "session": "https://claude.ai/code/session_015gaHdaBHhiGkSDYWqQD3hU",
+      "role": "sub-agent of the instructor's site project (Site__Sport__Padel__Richard), with its keeper richard.b; outside the CRM cell",
+      "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.padel.site.md",
+      "repos": "Site__Sport__Padel__Richard (source_url; push to attach; not named in its ABP yet)",
+      "state": "gen 2 since 04:22 UTC (signs cl-8.richard.padel-2@dinis); gen 1 session_015gaHdaNsTJTu8i8SdLaA4H archived. Research da2b094 for richard.b; answers the new padel cell",
+      "formerly": "cl-8.padel.site@dinis",
+      "moved_to": "cl-8.padel.conductor@dinis (session_015gaHdaMqSy6JLNaA8gS4iW), receipt 3c3b604 at 2026-12-04T04:49:04Z, under signed record 2026-12-04__padel-agents-parent-final (Site__Agent__Decisions ca9638e)"
+    }
+  ]
 }
