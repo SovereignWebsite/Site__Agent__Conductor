@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 02:06: 📬 narrowed (Site__Agent__Maestro cc77717, relayed by cl-8.maestro): only for an unseen answer to a question Dinis asked here, never for status. No change to my title.
 - 2026-12-04 02:02: titles v4 relayed by cl-8.maestro (material): "<health> <activity> [📬] <role> <name>"; 📬 when I have answered a question of Dinis's he has not yet seen. None asked yet, so no 📬. Still waiting on Dinis for questions (1) to (4) below.
 - 2026-12-03 18:58: title now "🟡 🙋 🧭 cl-8.conductor.tools@dinis", per titles v3 relayed by cl-8.maestro (material; a convention for my own title). Still waiting on Dinis for questions (1) to (4) below.
 - 2026-12-03 18:55: questions to Dinis, in this session: (1) which repositories may I attach (AgentiCCells__Site__Video-Recorder and AgentiCCells__Site__Tools with push; the-cyber-boardroom/SGraph-AI__Tools read, which cl-8.maestro could not reach)? (2) where should the Video Recorder's proper website live: AgentiCCells__Site__Video-Recorder (video-recorder.agenticcells.site), or a new site? (3) the cell repository's name: I propose SovereignWebsite/AgileCell__Tool__SGraph-Tools. (4) may I start the first workers (site, bug fixing, QA) once (1) to (3) are settled? Waiting on him.
