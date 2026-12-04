@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 03:19 UTC 4 Dec: block-07 closed; slice 1 (notifications) started
+- Signed record 2026-12-04__crm-feature-requests-final (Site__Agent__Decisions b07155c): signature verified against site/keys/cl-8.decisions.json; authority the panel, all five agree (security 43e700c, strategy 27134c8, maestro 60a4f16, accountant b55cba8, counsel e2bb030). Replaces the first record.
+- Conditions: notifications in the app only, ids and labels only; create/edit/delete keeps history, delete is a tombstone; call data stays in the vault; https refs only, escaped, noopener, never fetched; small slices, each shown to the requesters before the next; items 4 and 5 (attachments, encrypted import/export) as design notes to security, counsel and accountant; requesters named by role, not name; item 6 out entirely.
+- Started cl-8.crm.vault-share on slice 1 (in-app notifications), the one worker, lifetime: slice 1 until landed and shown. Slices 2 and 3 wait.
+
 ## 03:17 UTC 4 Dec: email's "no basis, no draft" gate cleared
 - cl-8.decisions (51a99d2): email's unsubscribe route, sender mailbox and key, and ABP C9 go to Dinis in its digest; which lawful bases count is Dinis's with counsel. A gate in the CRM's person record ("no recorded basis, no draft") is in email's scope, narrows and sends nothing (counsel's block-05 condition): "clear it with your conductor and go ahead".
 - My call: cleared. cl-8.crm.email builds it on work/crm.email.basis: made-up data, sends nothing, basis recorded as free text with who and when, never decides which bases count; keeper lands.
