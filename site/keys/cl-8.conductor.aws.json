@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.conductor.aws@dinis",
   "session": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:56961f0614e4ac60",
   "signing_fingerprint": "sha256:5fc453d56dc0cae4",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBIetCL7VtsmjiWLhRyOAbSrV7SnbPzOkw/tycxIvCRb6uhz2c4MWmRiiYd9uouR4/cxzC9fwZMSjGqBhGFIK984=",
@@ -13,5 +13,14 @@
     "fingerprint": "sha256:56961f0614e4ac60",
     "signing_fingerprint": "sha256:5fc453d56dc0cae4"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_by": {
+    "agent": "cl-8.conductor.aws@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
+    "key_file": "site/keys/cl-8.conductor.aws@dinis.json",
+    "fingerprint": "sha256:d8f8039cb088d171",
+    "signing_fingerprint": "sha256:84ea569e87806cf8",
+    "at": "2026-12-04T04:14Z",
+    "why": "gen 1 session handed over (cl-8.maestro gen 2, Dinis's parent-only rule)"
+  }
 }

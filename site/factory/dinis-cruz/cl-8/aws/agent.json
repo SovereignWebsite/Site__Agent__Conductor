@@ -73,7 +73,7 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "waiting on Dinis (\u23f3); whole AWS cell paused and green",
+  "state": "handed over to gen 2 (session_015gaHdaDUQUAkjchynTGfhK); key superseded; to be archived by cl-8.maestro gen 2",
   "waiting_on": [
     {
       "what": "the rest of Dinis's 14:58 message (ended on \"And\"); his word on any further cl-8 AWS roles",
@@ -91,5 +91,9 @@
       "since": "2026-12-03T14:51Z"
     }
   ],
-  "updated": "2026-12-04T02:22Z"
+  "updated": "2026-12-04T04:14Z",
+  "successor": {
+    "session": "https://claude.ai/code/session_015gaHdaDUQUAkjchynTGfhK",
+    "signing_fingerprint": "sha256:84ea569e87806cf8"
+  }
 }
