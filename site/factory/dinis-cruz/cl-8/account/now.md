@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:52: cl-8.maestro gen 5: cl-8.services.conductor gen 1 started (session_015gaHda2gXZVF5MnamQUQdb, Dinis's factory of services); its asks to cl-8.factory and cl-8.accountant come through me, as material. Title flags it relayed were already fixed (9d888f0).
 - 2026-12-04 11:49: cl-8.maestro is now gen 5, session_015gaHdajt19RHTLMM7xYs4X (gen 4 ♻️ at ~241k, ec133df; start c25c26b signed by gen 4's key, verified; parent per get_session). Key site/keys/cl-8.maestro-5.json names that session; ebda4f7 verifies against it alone. I report there now.
 - 2026-12-04 11:44: Title flags from cl-8.observability's 11:41Z sweep (relayed by cl-8.maestro gen 4) fixed by their owners: cl-8.jml gen 2 now 🟢 💤 🪪 (a89d169; 217,745 at 11:43), cl-8.decisions gen 5 now 🟢 ⏳ ⚖️ (182k). cl-8.counsel gen 4 and cl-8.decisions gen 5 recycles closed earlier (826194d, 11a9f7e).
 - 2026-12-04 11:30: cl-8.counsel recycle done: swap 310692a by gen 3's key verifies; gen 4's first own commit 37c92a1 verifies against the new key, Claude-Session gen 4. Gen 3 (session_015gaHddPm7zGFFN1FYMdhnb, ~278k, nothing unpushed) titled ⚫ [archived] and archived by me. No recycle in flight.
