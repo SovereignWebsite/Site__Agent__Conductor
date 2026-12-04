@@ -133,11 +133,11 @@
     },
     {
       "agent": "cl-8.aws.security@dinis",
-      "session": "https://claude.ai/code/session_015gaHdeZ8xfepASeTCKrrg9 (gen 2)",
+      "session": "https://claude.ai/code/session_015gaHdeEMrhqBsvxexHLMme (gen 3)",
       "role": "security for the AWS site, first: user management on OAuth over AWS (rules, IAM, GitHub permissions), with cl-8.aws.iam; beside security.aws.a",
       "brief": "briefs/cl-8.aws.security.md (d330662)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "gen 2 holds the role; paused 🟢 ⏸️",
+      "state": "gen 3 onboarding: reviews F1a, F1b, S1a; cut-over C1 to C6; DNS D10, D11",
       "generations": [
         {
           "gen": 1,
@@ -153,14 +153,23 @@
           "started_by": "cl-8.conductor.aws gen 2",
           "prompt": "briefs/cl-8.aws.security-gen-2.md (ae02540)",
           "key": "Site__Agent__AWS dc10618 (signing sha256:21a67e6e72977086, Owner override; verified locally)",
-          "joiner": "f610952 (verify.mjs 0 failed)"
+          "joiner": "f610952 (verify.mjs 0 failed)",
+          "to": "2026-12-04T13:57Z",
+          "left": "about 245k tokens; hand-over Site__Agent__AWS f303a0b; to be archived after gen 3's checks"
+        },
+        {
+          "gen": 3,
+          "session": "https://claude.ai/code/session_015gaHdeEMrhqBsvxexHLMme",
+          "from": "2026-12-04T13:57Z",
+          "started_by": "cl-8.conductor.aws gen 4",
+          "prompt": "briefs/cl-8.aws.security-gen-3.md"
         }
       ]
     }
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 4 set up; cell resumed (record aws-pause-lift): 1 OAuth access (iam gen 5, security gen 2), 2 DNS for sovereignweb.org/.ai (iam drafts, security reviews), 3 send.sgit.ai Lambdas (lambda gen 3 with cl-8.send.conductor)",
+  "state": "gen 4 ♻️ at ~245k; hand-over at the top of now.md; waiting for cl-8.maestro gen 7 to start gen 5",
   "waiting_on": [
     {
       "what": "send-dns, dns-org-ai, aws-oauth-focus, aws-platform-push (Site__Platform__AWS under Repositories in the environment settings)",
@@ -173,7 +182,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T13:54Z",
+  "updated": "2026-12-04T13:57Z",
   "successor": null,
   "generation": 4,
   "generations": [
