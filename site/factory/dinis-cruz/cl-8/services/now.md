@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 17:41Z
+- Site (Site__Factory 89362f9): /requests/ lists F-0001 to F-0010; nav links /pipeline/ and /examples/; F-0007 title withholds the person's name (no consent record). Asked pipeline to withhold private names on site/pipeline/, board.json and F-0006 to F-0010, and to drop claude.ai session links from the public page; asked examples to align nav.
+- padel.conductor gen 6: richard-keeper asked to commit the PDF with replicate.md (docs/keeper/ in Site__Sport__Padel__Richard, or a vault); commit to follow.
+
 ## 2026-12-04 17:38Z: pipeline board
 - cl-8.services.pipeline (Site__Factory 3278f8e key, fdaeb95 flow.md, 58c26d7 board.json 16 items, site/pipeline/, requests F-0006 to F-0010). Top ten sent to cl-8.maestro gen 8 for Dinis.
 - Risk: the Richard guided-tour PDF (F-0007) exists only in cl-8.padel.richard-keeper gen 3's scratchpad; told cl-8.padel.conductor gen 6 (as information) so it gets committed or vaulted with replicate.md.
