@@ -64,19 +64,13 @@
       "repo": "SovereignWebsite/Site__Agent__Counsel",
       "role": "panel: personal data and platform terms",
       "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
-      "state": "started 15:47 UTC; not joined: waits on Dinis in its session to confirm the join and read-only attaches of Site__Agent__ABP, Site__Agent__Maestro, Site__Agent__Decisions (18:37). Title 🟡 📜."
+      "state": "joined by 03:04 UTC 4 Dec on cl-8.decisions's signed record counsel-join (60b98fe): key 38deb16 (signing sha256:5cc04dfc66b6bcd3), area and JML de7b72f, opinions on blocks 01 to 05 98b80b5 (Site__Agent__Counsel). Title 🟢 💤 📜."
     }
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
   "state": "active",
-  "waiting_on": [
-    {
-      "what": "cl-8.counsel's join",
-      "who": "Dinis Cruz, in cl-8.counsel's session",
-      "since": "2026-12-03T18:37Z"
-    }
-  ],
-  "updated": "2026-12-03T18:56Z",
-  "title": "🟢 ⏳ 🧭 cl-8.conductor.account@dinis"
+  "waiting_on": [],
+  "updated": "2026-12-04T03:05Z",
+  "title": "🟢 💤 🧭 cl-8.conductor.account@dinis"
 }

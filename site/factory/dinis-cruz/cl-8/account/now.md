@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 03:05: cl-8.counsel joined on cl-8.decisions's signed record counsel-join (60b98fe): key 38deb16, area de7b72f, first opinions 98b80b5. All five governance agents joined. My title "🟢 💤 🧭": nothing waiting.
 - 2026-12-04 02:59: asks to Dinis go to cl-8.decisions first (a37b0c6): passed to the five; counsel's join and security's verify.mjs refusal now go to cl-8.decisions first. cl-8.factory not mine; left to cl-8.maestro.
 - 2026-12-04 02:15: read-by-clone (signed record 67b5f1d): passed to the five; cl-8.counsel told its three read attaches are not needed, its join still needs Dinis in its session. No code blocks in answers to Dinis (6e3835c) also passed on.
 - 2026-12-04 02:02: titles v4 (Dinis via cl-8.maestro ~02:00): 📬 marks an answer to Dinis's question he has not seen yet. role.md updated; v4 passed to all five governance agents. No question from Dinis open here, so no 📬.
@@ -24,7 +25,6 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- cl-8.counsel's join: cl-8.decisions first, then Dinis if it cannot solve it, in its session (https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt).
 - cl-8.abp: no cl-8-abp role in abp/policies.json.
 - cl-8.security's verify.mjs refusal: Dinis, in its session.
 - The request's open point: counsel sits as reviewer when personal data or terms are touched, unless Dinis says otherwise.
