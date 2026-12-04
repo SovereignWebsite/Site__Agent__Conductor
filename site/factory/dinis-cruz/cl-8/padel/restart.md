@@ -7,6 +7,12 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
+## Handover from gen 6, final update 21:50 UTC 4 Dec (context ~245k, ♻️)
+- Agents now: richard-keeper gen 5 session_015gaHdafPPeZ9wpweZx4MA6 (key e92a420, joiner 0f6f475, ECDSA SHA256:C1GOXtmnvwj5HJw5P0gGeEXFpq1l1mMNnTaJ1qyCShw, verified; gen 4 vouched and archived). It holds the brand guidelines page (from gen 4's d83b6d6, by message) awaiting Dinis's yes and RB.zip re-upload in its session.
+- Production studio cell for Richard's Instagram reel (Dinis event 7142b889): director cl-8.padel.studio gen 2 session_015gaHddQQZa2daokF7mCxqM (~170k; plan in Site__Sport__Padel docs/studio/productions/richard-reel/); cl-8.padel.production gen 1 session_015gaHdczrDp1b7qigEx8xQz; cl-8.padel.sound gen 1 session_015gaHdd87HkCP4SctrnRdpY. Neither has reported its key yet: verify both against their own keys. Suno: sound holds no key; brief file, then cl-8.suno gen 1 (session_015gaHdadKMu5qdPqyVJyWuw) copying cl-8.account.conductor gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ); suno has no access yet.
+- Reseal fingerprints sent to maestro for richard-keeper gen 4 and gen 5; none arrived.
+- Other agents unchanged since gen 5's notes: hub gen 2, oscar gen 2, dima gen 2, crm.padel gen 1, richard.padel gen 3, padel-movie gen 2.
+
 ## Handover from gen 6 (written 21:42 UTC 4 Dec, context 215k)
 - I am at lineage depth 8 of 8: I cannot start sessions (mine or any agent's). cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk) starts them from prompts in start-prompts/; archive_session and set_session_title still work for me.
 - richard-keeper: gen 4 session_015gaHddeJEykHrvPBevLfhn (key 1ed965a, joiner 82b6df3, ECDSA SHA256:CQFd730SforUeTZOqScaaZPHNRNyoHQCaRneTPxGtAA) at 250k, hand-over ed507c3; gen 5 prompt start-prompts/cl-8.padel.richard-keeper-gen5.txt, asked of maestro. Brand guidelines page on gen 4's local branch d83b6d6, waits on Dinis's yes; do not archive gen 4 until it is pushed or passed to gen 5. Gen 3 archived. Live with Dinis's yes: The Pro b0ff733, a5b13f9; logo 9c9e1bc; photos bae786a; walkthrough PDF e52ceaa.
