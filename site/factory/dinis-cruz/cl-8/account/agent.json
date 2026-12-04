@@ -71,7 +71,7 @@
   "setup": "setup.json",
   "state": "♻️ handover written at ~277k; waiting for gen 6 from cl-8.maestro gen 6",
   "waiting_on": [],
-  "updated": "2026-12-04T13:48Z",
+  "updated": "2026-12-04T13:50Z",
   "title": "🟡 ♻️ 🧭 cl-8.account.conductor@dinis (gen 5)",
   "generation": 5,
   "generations": [
@@ -327,7 +327,18 @@
         "repo": "SovereignWebsite/Site__Agent__Decisions dev",
         "replaces": "gen 6, https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1 (~240k at ♻️, handover 9f8b876, dd0c453)",
         "basis": "signed record 2026-12-04__parent-starts",
-        "checks": "swap 1c0c923 by gen 6's key verified 13:47; gen 7's first own commit pending"
+        "checks": "passed 13:49: swap 1c0c923 by gen 6's key; gen 7's 7678348 verifies against the new key (session matches)",
+        "old_archived": "2026-12-04T13:49Z, by me (gen 6 ~270k, nothing unpushed)"
+      },
+      {
+        "agent": "cl-8.factory@dinis",
+        "gen": 4,
+        "session": "https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd",
+        "started": "2026-12-04T13:48Z",
+        "repo": "SovereignWebsite/Site__Agent__Factory dev",
+        "replaces": "gen 3, https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (~240k at ♻️, handover 97c32f3)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "checks": "pending"
       }
     ]
   },
