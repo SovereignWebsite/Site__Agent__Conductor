@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 01:58 UTC 4 Dec 2026: read-only line landed; leak-scan gap to vault-share
+- Keeper landed vault-share's read-only line 6e82850 (site/app 84a3d68), all green.
+- Keeper found: crm/scripts/leak-scan.mjs misses a random base64 token containing "/" beside a sha256 in a jml.json, so crm/tests/leak-scan-jml.test.mjs test 4 is flaky (83 misses in 5000 runs); from cl-4.crm.keeper's e7dbccd. My call: cl-8.crm.vault-share fixes the scan on its own branch (after checking cl-4 is not on it), keeper lands.
+- Keeper still waits on Dinis in its session for PRs #1, #2 and the g.maestro key.
+
 ## 01:57 UTC 4 Dec 2026: padel expert and site agent
 Dinis said, typed in cl-8.crm.padel's session (01:55:29 UTC, event 841ddcac, read at source by me): "Yes, can you ask the conductor to start a new agent that is connected to that that role, to that repo, and I think you can take the role of paddle, because I want this to be a paddle expert and a paddle specific conversations and threads that we can have there. Then we can start other sub-agents if needed."
 - cl-8.crm.padel becomes the padel expert (name kept; rename is Dinis's call).
