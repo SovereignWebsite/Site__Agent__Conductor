@@ -16,6 +16,6 @@ Every session of this conductor and of its workers, by generation. A worker past
 | cl-8.crm.keeper@dinis | 1 | session_015gaHddP7RoPk3QurNh7zcG | 530k | second |
 | cl-8.crm.email@dinis | 1 | session_015gaHdbb8gkq5EEmUCCKJVC | 453k | handover 94192b1; ⚫ and pushed; archived 04:22 UTC |
 | cl-8.crm.email@dinis | 2 | session_015gaHdcbLMYM8sA1PekTWrW | new | started 04:18 UTC; checked: key df66849 alone, df66849 and db27d82 verify against it alone, JML 0 failed; 💤 |
-| cl-8.richard.padel@dinis | 1 | session_015gaHdaNsTJTu8i8SdLaA4H | 332k | handover 6a42d54 (work/cl-8.richard.padel.join); archive after gen 2 checks |
-| cl-8.richard.padel@dinis | 2 | session_015gaHdaBHhiGkSDYWqQD3hU | new | started 04:22 UTC from Site__Sport__Padel__Richard; key name cl-8.richard.padel-2@dinis |
+| cl-8.richard.padel@dinis | 1 | session_015gaHdaNsTJTu8i8SdLaA4H | 345k | handover 6a42d54; ⚫ and pushed; archived 04:28 UTC |
+| cl-8.richard.padel@dinis | 2 | session_015gaHdaBHhiGkSDYWqQD3hU | 60k | started 04:22 UTC; checked: key 60ed853 alone, 60ed853 and 7e7edd3 verify against it alone; research da2b094 for richard.b; JML area check partial (site has no factory index) |
 | cl-8.crm.padel@dinis | 1 | session_015gaHddwycBDMoA4tbDqXAW | 171k | fine |

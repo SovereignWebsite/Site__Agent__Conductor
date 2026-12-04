@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 04:28 UTC 4 Dec: richard.padel recycled
+- Gen 2 (session_015gaHdaBHhiGkSDYWqQD3hU) checked by me: key 60ed853 alone (cl-8.richard.padel-2@dinis, signing sha256:2ecc31f135d5d690), 60ed853 and 7e7edd3 verify against that key alone; research rebased da2b094 for richard.b. JML area check partial: Richard's site has no site/factory/index.json, so none added. Gen 1 ⚫, nothing unpushed (last 6a42d54); archived session_015gaHdaNsTJTu8i8SdLaA4H at 04:28 UTC.
+
 ## 04:27 UTC 4 Dec: vault-share recycled; slice 3 to the keeper
 - by_id follow-up landed by the keeper: Site__Tool__CRM c51634f (site/app 5c036dd), all checks green; cl-8.security read it. Outbox line asked of cl-8.maestro.
 - vault-share gen 1 handed over (Site__Agent__CRM dev 26a1ebb). Slice 3 (https refs) ready: work/crm.vault-share.refs beb28ad; cl-8.security read it, fine to land. Asked the keeper to land it.
