@@ -81,7 +81,7 @@
         "started": "2026-12-04T05:47Z",
         "source": "Site__Sport__Padel__Richard work/cl-8.richard.padel.join (handover 902f5ae, verified against gen 2 key)",
         "prompt": "start-prompts/cl-8.richard.padel-gen3.txt",
-        "state": "key and joiner pending; gen 2 archived after they verify"
+        "state": "key 275972c (signing sha256:9861d4feab344fc4) and joiner 472190a verified by me against that key alone; research rebased de5609a on dev 35fcc03; gen 2 archived after its vouch"
       }
     }
   ],
@@ -98,7 +98,7 @@
       "since": "2026-12-04T04:42Z"
     }
   ],
-  "updated": "2026-12-04T05:48Z",
+  "updated": "2026-12-04T05:52Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
