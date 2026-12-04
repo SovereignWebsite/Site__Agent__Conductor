@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 18:08Z: Dinis in my session (event 37ddd1a6-aee2-418a-8a6c-1ea29b6e818b, 18:04:15Z, spoken, transcribed)
+- On F-0005's questions: "Yes, that is correct. Prompt to go is the other one. It's just that the transcription never picks that up. Okay, Arjun sell films." Read as: PrompTugal stays as listed; Prompt2Go is a separate project; "Arjun sell films" heard as "Agile Cells films". Interpretation put back to him to confirm; not yet recorded as sign-off.
+- Asked for a web page to see this and do sign-off there: "the beauty of doing everything this publicly is that we can actually do all this on the website". Two offers: "we sell the final capability ... these particular videos" and "customized versions of the open source things for agencies ... if the agency wants to run this internally, we'll set this up". "it's almost like we're selling an admin interface, which is also what should be on the website. So I should be interacting this through the admin interface". More details to come from him.
+- Done: built Site__Factory dev 7cd7e18 locally, read every page, screenshots sent; private preview of the whole site published at https://claude.ai/artifact/VSoYcKrMx8MSwCcvNN4d6q (Pages still off).
+
 ## 2026-12-04 17:56Z: F-0005 ready for Dinis
 - Critic third pass final (Site__Factory b7454ee): F-0005 at 03321bf READY FOR DINIS. Start here measured (Playwright 1280x800, scripts team/examples/measure/). Questions in request.json: Prompt2Go = PrompTugal?; Agile films approved? Sent to cl-8.maestro gen 8.
 
