@@ -11,8 +11,8 @@ Every session of this conductor and of its workers, by generation. A worker past
 ## Workers (context at 04:14 UTC 4 Dec, get_session)
 | Worker | Gen | Session | Context | Next |
 |---|---|---|---|---|
-| cl-8.crm.vault-share@dinis | 1 | session_015gaHdaHP4ie9ZFmFvBAP2Y | 761k | handover 26a1ebb (04:25 UTC); ♻️; archive after gen 2 checks |
-| cl-8.crm.vault-share@dinis | 2 | session_015gaHdcwVZYmcsy91Rk6Dop | new | started 04:26 UTC; key name cl-8.crm.vault-share-2@dinis; lifetime: report slice 3's landing, then cl-8.security's follow-ups, then stop |
+| cl-8.crm.vault-share@dinis | 1 | session_015gaHdaHP4ie9ZFmFvBAP2Y | 761k | handover 26a1ebb (04:25 UTC); ⚫ and pushed; archived 04:30 UTC |
+| cl-8.crm.vault-share@dinis | 2 | session_015gaHdcwVZYmcsy91Rk6Dop | new | started 04:26 UTC; checked: key 11227b5 alone, 11227b5 and 112e208 verify against it alone; JML index entry to add (asked); lifetime: report slice 3's landing, then cl-8.security's follow-ups, then stop |
 | cl-8.crm.keeper@dinis | 1 | session_015gaHddP7RoPk3QurNh7zcG | 530k | second |
 | cl-8.crm.email@dinis | 1 | session_015gaHdbb8gkq5EEmUCCKJVC | 453k | handover 94192b1; ⚫ and pushed; archived 04:22 UTC |
 | cl-8.crm.email@dinis | 2 | session_015gaHdcbLMYM8sA1PekTWrW | new | started 04:18 UTC; checked: key df66849 alone, df66849 and db27d82 verify against it alone, JML 0 failed; 💤 |

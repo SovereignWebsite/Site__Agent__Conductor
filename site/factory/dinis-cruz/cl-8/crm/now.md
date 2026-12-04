@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 04:30 UTC 4 Dec: vault-share recycled
+- Gen 2 (session_015gaHdcwVZYmcsy91Rk6Dop) checked by me: key 11227b5 alone (cl-8.crm.vault-share-2@dinis, signing sha256:7a06b7df9c1aae50), 11227b5 and 112e208 verify against that key alone. verify.mjs here: 1 failed (its signing name not in Site__Agent__CRM index.json); asked it to add it. No outside-team reply; on the follow-ups branch while slice 3 waits for the keeper.
+- Gen 1 ⚫, nothing unpushed (26a1ebb; beb28ad); archived session_015gaHdaHP4ie9ZFmFvBAP2Y at 04:30 UTC.
+
 ## 04:28 UTC 4 Dec: richard.padel recycled
 - Gen 2 (session_015gaHdaBHhiGkSDYWqQD3hU) checked by me: key 60ed853 alone (cl-8.richard.padel-2@dinis, signing sha256:2ecc31f135d5d690), 60ed853 and 7e7edd3 verify against that key alone; research rebased da2b094 for richard.b. JML area check partial: Richard's site has no site/factory/index.json, so none added. Gen 1 ⚫, nothing unpushed (last 6a42d54); archived session_015gaHdaNsTJTu8i8SdLaA4H at 04:28 UTC.
 
