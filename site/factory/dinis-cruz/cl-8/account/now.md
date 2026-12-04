@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 04:23: key swaps checked: cl-8.factory 56dce7b and cl-8.strategy 205dbd8, each signed by the outgoing key, each new file naming the gen 2 session; old sessions archived once gen 2's first own signed commit verifies. Started cl-8.accountant@dinis (gen 2), session_015gaHdaRJ4XWRXuEQRXoduz, from Site__Agent__Accountant dev (latest bb35d07); gen 1 session_015gaHdb5u2jLRdPWwdEs5qb (~449k) does the swap.
 - 2026-12-04 04:21: cl-8.decisions recycle done: swap Site__Agent__Decisions 30c85b6 verifies against gen 2's key; gen 3's first commit 8ed6a37 and its record decisions-gen3 verify against gen 3's key. Gen 2 (session_015gaHdbzyeJ1J3BfM2un89t) titled ⚫ [archived] and archived by me. Started cl-8.strategy@dinis (gen 2), session_015gaHdaR9tLprcnyqQgdPvZ, from Site__Agent__Strategy dev (latest 864ae18). Handovers now: accountant 1ab55f6, counsel 66682f6 (341k, ♻️), security e184fa0. cl-8.abp at 185k; cl-8.jml gen 2 🟢, joiner a4be8d5.
 - 2026-12-04 04:20: cl-8.observability's 04:13 sweep (via cl-8.maestro): over 300k among mine: cl-8.factory 603k, cl-8.strategy 469k, cl-8.accountant 449k, cl-8.security 343k, cl-8.counsel 341k. Started cl-8.factory@dinis (gen 2), session_015gaHdc359FhQu6j1UGGfvJ, first (furthest past, per recycle-starters-final), from Site__Agent__Factory dev; gen 1 (session_015gaHddopy7Uj8n2ps4xuff) to do the key swap. cl-8.maestro archived my gen 1. cl-8.decisions gen 2 corrected the event id in records/README.md (75aa4a1). cl-8.security's handover is now e184fa0.
 - 2026-12-04 04:19: cl-8.maestro relays Dinis (~04:15, Site__Agent__Maestro CLAUDE.md 834d746): conductors put the area first ("instead of conductor.aws, put aws.conductor ... Because that becomes easy to read"). My title is now "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)"; I use that name in messages and new records; folder path, key file and Agent: trailer stay. Media queue: agents needing an image or video send a brief to cl-8.maestro (media/requests.json). Both passed to my agents.
@@ -40,7 +41,8 @@ Newest first, UTC.
 
 ## Open
 - In flight: cl-8.factory gen 2 (session_015gaHdc359FhQu6j1UGGfvJ) and cl-8.strategy gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ): check each and archive the old session.
-- Next, as each finishes: cl-8.accountant (449k, 1ab55f6), cl-8.security (343k, e184fa0; accepts a key only from the id I send it), cl-8.counsel (341k, 66682f6).
+- In flight also: cl-8.accountant gen 2 (session_015gaHdaRJ4XWRXuEQRXoduz).
+- Next, as each finishes: cl-8.security (343k, e184fa0; accepts a key only from the id I send it), cl-8.counsel (341k, 66682f6).
 - cl-8.abp: no cl-8-abp role in abp/policies.json; context asked.
 - cl-8.security's verify.mjs refusal: cl-8.decisions first (a37b0c6).
 - `bash tools/check.sh` fails on dev for index.html (no og:image, twitter tags), a page that is not mine.

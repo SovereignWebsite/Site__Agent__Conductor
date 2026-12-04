@@ -72,6 +72,11 @@
   "state": "active",
   "waiting_on": [
     {
+      "what": "cl-8.accountant gen 2 set-up (key swap by gen 1)",
+      "who": "cl-8.accountant@dinis gen 2 and gen 1",
+      "since": "2026-12-04T04:23Z"
+    },
+    {
       "what": "cl-8.strategy gen 2 set-up (key swap by gen 1)",
       "who": "cl-8.strategy@dinis gen 2 and gen 1",
       "since": "2026-12-04T04:21Z"
@@ -82,7 +87,7 @@
       "since": "2026-12-04T04:19Z"
     }
   ],
-  "updated": "2026-12-04T04:22Z",
+  "updated": "2026-12-04T04:24Z",
   "title": "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)",
   "generation": 2,
   "generations": [
@@ -134,7 +139,7 @@
         "repo": "SovereignWebsite/Site__Agent__Factory dev",
         "replaces": "gen 1, https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (~603k)",
         "basis": "signed record 2026-12-04__parent-starts",
-        "checks": "pending",
+        "checks": "swap 56dce7b verified against gen 1's key (new file names gen 2's session); waiting for gen 2's first own signed commit",
         "old_archived": false
       },
       {
@@ -144,6 +149,17 @@
         "started": "2026-12-04T04:21Z",
         "repo": "SovereignWebsite/Site__Agent__Strategy dev",
         "replaces": "gen 1, https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s (~469k)",
+        "basis": "signed record 2026-12-04__parent-starts",
+        "checks": "swap 205dbd8 verified against gen 1's key (new file names gen 2's session); waiting for gen 2's first own signed commit",
+        "old_archived": false
+      },
+      {
+        "agent": "cl-8.accountant@dinis",
+        "gen": 2,
+        "session": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
+        "started": "2026-12-04T04:23Z",
+        "repo": "SovereignWebsite/Site__Agent__Accountant dev",
+        "replaces": "gen 1, https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb (~449k)",
         "basis": "signed record 2026-12-04__parent-starts",
         "checks": "pending",
         "old_archived": false
