@@ -82,7 +82,7 @@
     },
     {
       "agent": "cl-8.aws.iam@dinis",
-      "session": "https://claude.ai/code/session_015gaHdbDbNq5RRXHXWdxpia (gen 6)",
+      "session": "https://claude.ai/code/session_015gaHdcTfz8nXU1yyqX2Lo8 (gen 7)",
       "role": "identity and access: a second Google identity into AWS, then managing users; beside iam.aws.a and security.aws.a",
       "brief": "briefs/cl-8.aws.iam.md (9d96608); start prompt briefs/cl-8.aws.iam-restart-4.md (53662af)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
@@ -129,7 +129,16 @@
           "started_by": "cl-8.conductor.aws gen 4",
           "prompt": "briefs/cl-8.aws.iam-gen-6.md",
           "key": "Site__Agent__AWS 702b028 (signing sha256:6381337a95af9d27; Owner override; verified locally)",
-          "joiner": "25d7016 (verify.mjs 0 failed)"
+          "joiner": "25d7016 (verify.mjs 0 failed)",
+          "to": "2026-12-04T22:32Z",
+          "left": "about 357k tokens; hand-over Site__Agent__AWS fea042d; to be archived after gen 7's checks"
+        },
+        {
+          "gen": 7,
+          "session": "https://claude.ai/code/session_015gaHdcTfz8nXU1yyqX2Lo8",
+          "from": "2026-12-04T22:32Z",
+          "started_by": "cl-8.aws.conductor gen 5",
+          "prompt": "briefs/cl-8.aws.iam-gen-7.md (dadd161)"
         }
       ]
     },
@@ -187,7 +196,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-04T14:01Z",
+  "updated": "2026-12-04T22:32Z",
   "successor": null,
   "generation": 5,
   "generations": [
