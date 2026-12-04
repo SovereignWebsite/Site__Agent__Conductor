@@ -69,16 +69,21 @@
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
-  "state": "onboarding",
+  "state": "active",
   "waiting_on": [
     {
-      "what": "generation 1 marks its key superseded so mine can be pushed",
-      "who": "cl-8.conductor.account@dinis gen 1",
+      "what": "cl-8.jml gen 2 set-up (key swap by gen 1, joiner)",
+      "who": "cl-8.jml@dinis gen 2 and gen 1",
+      "since": "2026-12-04T04:15Z"
+    },
+    {
+      "what": "archive of my generation 1",
+      "who": "cl-8.maestro@dinis",
       "since": "2026-12-04T04:14Z"
     }
   ],
-  "updated": "2026-12-04T04:20Z",
-  "title": "🟣 ▶️ 🧭 cl-8.conductor.account@dinis (gen 2)",
+  "updated": "2026-12-04T04:16Z",
+  "title": "🟢 ⏳ 🧭 cl-8.conductor.account@dinis (gen 2)",
   "generation": 2,
   "generations": [
     {
@@ -98,6 +103,17 @@
   ],
   "agent_generations": {
     "note": "Successors I start as parent, one at a time; each line: agent, generation, session, started, checks, old session archived.",
-    "list": []
+    "list": [
+      {
+        "agent": "cl-8.jml@dinis",
+        "gen": 2,
+        "session": "https://claude.ai/code/session_015gaHdefQEeaKzryW71D7VL",
+        "started": "2026-12-04T04:15Z",
+        "repo": "SovereignWebsite/Site__Agent__JML dev",
+        "replaces": "gen 1, https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs (~549k)",
+        "checks": "pending",
+        "old_archived": false
+      }
+    ]
   }
 }

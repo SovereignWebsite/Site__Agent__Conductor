@@ -16,8 +16,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "b15babd",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' b15babd",
+        "commit": "ccd63c5",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' ccd63c5",
         "out": "cl-8.conductor.account@dinis"
       },
       "note": "Session title: 🟣 ▶️ 🧭 cl-8.conductor.account@dinis (gen 2) (get_session)."
@@ -42,7 +42,7 @@
       "proof": "public",
       "evidence": {
         "path": "site/keys/cl-8.conductor.account@dinis.json",
-        "commit": "b15babd",
+        "commit": "ccd63c5",
         "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.account@dinis.json"
       },
       "note": "fingerprint sha256:ecca4d24b8c44ca3, signing sha256:f1ea64a5bff9d3f1. A session key; full agent id file name since generation 1's short-name file is superseded."
@@ -54,8 +54,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "b15babd",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit b15babd",
+        "commit": "ccd63c5",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit ccd63c5",
         "out": "Good \"git\" signature for cl-8.conductor.account@dinis with ECDSA key SHA256:Sw/Tnuty8o36SWxWNE3/NSKjhy3Bm1PkGKd1MnEhkGE"
       },
       "note": ""
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@b15babd",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@ccd63c5",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@b15babd"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@ccd63c5"
           }
         ]
       },
@@ -184,7 +184,7 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "b15babd",
+        "commit": "ccd63c5",
         "tool": "session source (attached at creation)"
       },
       "note": "Site__Agent__Conductor push. Read-only clones (git clone --depth 1, no attach): Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP, Site__Agent__JML. No refusals."
