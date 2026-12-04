@@ -47,6 +47,7 @@
   ],
   "state": "active",
   "waiting_on": [],
-  "updated": "2026-12-04T04:13Z",
-  "push_conditions": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2: Site__Tool__Google__Gmail cl-8 area and docs only; sign-in, scopes, tokens, sending, signoff, CSP to the panel with a security review; AgileCell__Tool__Gmail dev, own area and cell working paths, no .github or settings; no contact data or message content; no paid-service credentials in workflows"
+  "updated": "2026-12-04T04:18Z",
+  "push_conditions": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2: Site__Tool__Google__Gmail cl-8 area and docs only; sign-in, scopes, tokens, sending, signoff, CSP to the panel with a security review; AgileCell__Tool__Gmail dev, own area and cell working paths, no .github or settings; no contact data or message content; no paid-service credentials in workflows",
+  "also_known_as": "cl-8.gmail.conductor@dinis (area first, from 2026-12-04T04:18Z)"
 }
