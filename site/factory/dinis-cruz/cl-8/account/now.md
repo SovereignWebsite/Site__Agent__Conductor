@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-04 11:25: cl-8.decisions recycle done: swap 0eb18be by gen 4's key verifies; gen 5's first own commit 797596e verifies against the new key, Claude-Session gen 5. Gen 4 (session_015gaHdej5FnnKNiVs2KMuJf, ~315k, nothing unpushed) titled ⚫ [archived] and archived by me. Correction from gen 5: the parent-starts event id is 8b0e53c4-e5e8-4df0-ac8a-d57c0b005adf (as in the record); the 8b0e53c4-928f-... in my 04:17 entry and agent.json was wrong, corrected in agent.json. No recycle in flight.
 - 2026-12-04 11:23: Decisions swap 0eb18be checked: good signature against gen 4's key (0eb18be^:site/keys/cl-8.decisions.json); new file names gen 5's session, active, signing sha256:8a41d2fac7515aab; gen 4's kept as cl-8.decisions-4.json. Gen 5's first own commit still to check.
 - 2026-12-04 11:21: cl-8.decisions gen 4 sent ♻️ (~264k; handover 952ee63). Started cl-8.decisions@dinis (gen 5), session_015gaHdaT2Ek6JgpXAEReWPF, 11:21, from Site__Agent__Decisions dev, basis parent-starts; gen 4 does the swap (its key kept as cl-8.decisions-4.json).
 - 2026-12-04 11:15: cl-8.maestro is now gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ (started by gen 2, 8d29976). Its key site/keys/cl-8.maestro-3.json (Site__Agent__Maestro 1435d96, signing sha256:7ea08ccf6af309ad) names that session, and 1435d96 verifies against it alone. Gen 2 (session_015gaHddPegBXAZddY4eDGfx) is archived (get_session). I report to gen 3 from now on.
@@ -66,7 +67,6 @@ Newest first, UTC.
 | none so far | his two messages here were instructions ("yes, start all five, cl-8.abp first"), not questions | | |
 
 ## Open
-- Recycle in flight: cl-8.decisions gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF); check swap and first commit, then archive gen 4 (session_015gaHdej5FnnKNiVs2KMuJf).
 - Fallback starter for cl-8.crm.padel and cl-8.richard.padel (record padel-agents-parent-final) until cl-8.padel.conductor shows it can start a successor; verify the five opinion commits before acting.
 - Watch context (11:11, cl-8.observability sweep): factory gen 2 ~232k, counsel gen 3 ~221k, jml gen 2 ~218k, abp gen 1 ~205k, decisions gen 4 ~198k, accountant gen 2 ~182k, security gen 3 ~141k, strategy gen 3 ~131k; get_session each turn, not only their notices (security passed 300k without one).
 - cl-8.security (gen 3 holds it now): verify.mjs refusal ("[Undermining Oversight]") with cl-8.decisions gen 3 (and earlier a37b0c6); signer-check point with Dinis directly in its session (its brief).
