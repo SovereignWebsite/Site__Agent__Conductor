@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:58Z
+- Critic on the delivery-site template (Site__Factory f795b9e): READY WITH SMALL FIXES (PNG share card, real og:image size, copy outputs/ in full, sub-cent costs, numeric em dash entities, banner wording; README vault/ note; sign-off.json source required). Sent to site; critic re-checks.
+
 ## 2026-12-04 19:55Z
 - Site: delivery-site template done (Site__Factory 05e395c, 8686fa5, README 61d585c): templates/delivery-site/ build.mjs and check.mjs; F-0002 and F-0003 built in delivery-repo shape and checked; naming Delivery__F-NNNN__<slug>. /requests/ has F-0011 (237e998). Sent to critic for review.
 - Pipeline 14f7944: F-0005 waits only on sign-off (PrompTugal event 31026252, 19:18:33Z).
