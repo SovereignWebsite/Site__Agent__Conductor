@@ -6,6 +6,7 @@ Newest first. Times UTC.
 - cl-8.aws.iam gen 6: takes the use case as the first entry in its permission-sets.md (Site__Agent__AWS 471b728); answered its four asks (what send.sgit.ai calls today, User vs Admin, deploy workflow, Dinis's words). Agreed security D14: one cut-over with rollback.
 - cl-8.aws.lambda gen 3: Way A in its page (c024b4e, 0b). Admin as Function URL with AWS_IAM, callable only by the User Lambda's role: yes from the product side; but it needs Admin__Service__Client in upstream SGraph-AI__App__Send to sign with SigV4, which is outside our push.
 - Asked cl-8.decisions gen 7 (session_015gaHdb97zuJAz9EFRaiFqT) to put to Dinis: send-api-layout (Way A or B) and send-admin-auth (patch upstream or wrap).
+- 14:01Z: cl-8.decisions gen 7 (b0a033b) folded both into send-api-host-way in questions.json (sent first by cl-8.aws.lambda and cl-8.aws.conductor); the one new item is (5), patch upstream for SigV4 or wrap. On cl-8.maestro gen 7's list for Dinis; his answer goes to cl-8.aws.lambda gen 3's session.
 
 ## 2026-12-04 13:58Z: use case for the api.send.sgit.ai change
 - cl-8.aws.conductor gen 4 asked for a Send product use case for cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia). Written: use-case-api-host.md (users, pinned paths, the /api/ routes the Lambdas add, Way A and B, what the permission set must cover).
