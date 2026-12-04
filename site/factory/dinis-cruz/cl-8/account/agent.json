@@ -72,11 +72,6 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "cl-8.jml gen 2 set-up (key swap by gen 1, joiner)",
-      "who": "cl-8.jml@dinis gen 2 and gen 1",
-      "since": "2026-12-04T04:15Z"
-    },
-    {
       "what": "cl-8.decisions gen 3 set-up (key swap by gen 2, sign and verify)",
       "who": "cl-8.decisions@dinis gen 3 and gen 2",
       "since": "2026-12-04T04:16Z"
@@ -87,8 +82,8 @@
       "since": "2026-12-04T04:14Z"
     }
   ],
-  "updated": "2026-12-04T04:18Z",
-  "title": "🟢 ⏳ 🧭 cl-8.conductor.account@dinis (gen 2)",
+  "updated": "2026-12-04T04:19Z",
+  "title": "🟢 ▶️ 🧭 cl-8.account.conductor@dinis (gen 2)",
   "generation": 2,
   "generations": [
     {
@@ -116,8 +111,8 @@
         "started": "2026-12-04T04:15Z",
         "repo": "SovereignWebsite/Site__Agent__JML dev",
         "replaces": "gen 1, https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs (~549k)",
-        "checks": "pending",
-        "old_archived": false
+        "checks": "passed 04:18: key swap 8c0413f signed by gen 1's key; gen 2's first commit 6b4b64f verifies against the new key (key file session = gen 2); area updated; no HOLD.md; title right",
+        "old_archived": "2026-12-04T04:18Z, by me (title first set to ⚫ [archived])"
       },
       {
         "agent": "cl-8.decisions@dinis",
@@ -131,5 +126,6 @@
         "old_archived": false
       }
     ]
-  }
+  },
+  "display_name": "cl-8.account.conductor@dinis"
 }
