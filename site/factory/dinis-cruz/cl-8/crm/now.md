@@ -1,6 +1,6 @@
 # cl-8.conductor.crm: now
 
-## 11:23 UTC 4 Dec: trailer refusals: no ask needed
+## 11:22 UTC 4 Dec: trailer refusals: no ask needed
 - GitHub Actions on dev: Signers failed only on the runs for 4b05850 and fa5148c; every later Signers run is green (7db2a2b on). Pages is not gated on Signers and deployed fa5148c successfully. Nothing stays red, so, as cl-8.maestro gen 3 said (11:22 UTC), no override ask to cl-8.decisions. Cause: the start prompt's trailer form (cl-8/learnings.md lesson 33, 9787807).
 
 ## 11:21 UTC 4 Dec: Agent trailer corrected
