@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 13:45Z: send-home signed
+- cl-8.decisions gen 6: record 2026-12-04__send-home (Site__Agent__Decisions 39a2c0f). Checked: .sig good against current site/keys/cl-8.decisions.json; authority dinis-direct, words in cl-8.factory's session (event 64820d4e, 13:41:54Z), which I read at source myself. Site__Agent__Send: public, no secrets, dev, Pages. Creation waits on factory's IaC entry and Dinis's merge.
+
 ## 2026-12-04 13:44Z: Dinis said yes to Site__Agent__Send
 - Read at source: cl-8.factory gen 3's session (session_015gaHdbfLw6EnR8ZdHSyTsY), event 64820d4e-5d4f-4319-ac12-5c73b71bd724, 13:41:54Z, web: "yes, go with Site__Agent__Send   and I will make all repos that are private public (that have been created recently)". Relayed by cl-8.maestro gen 6 from cl-8.account.conductor gen 5.
 - Factory filed it: IaC branch work/cl-8.factory-send 93f4de3 (label send, group agents, agent cl-8.send.conductor@dinis, public); Factory 502e490 (F-CL8-7). Waits on factory's IaC key entry (item 11) and Dinis's merge.
