@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "id": "2026-12-04__b-padel-cell-moves-to-cl-8",
+ "agent": "cl-8.padel.conductor-2@dinis",
+ "account": "cl-8",
+ "asked_at": "2026-12-04T05:12Z",
+ "session": "https://claude.ai/code/session_015gaHdeXpKwvfzkyhoDLj3q",
+ "title": "May cl-8.padel.conductor rely on Dinis's words in b.maestro's session ('the account for the paddle is CL8') to start cl-8 successors of account B's five padel agents?",
+ "change": {
+  "repository": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "paths": ["site/factory/dinis-cruz/cl-8/padel/agent.json", "site/factory/dinis-cruz/cl-8/padel/now.md"],
+  "commits": [],
+  "patch_ids": []
+ },
+ "why": "b.maestro's note (Site__Agent__Maestro dev, site/factory/dinis-cruz/account-b/outbox/2026-12-04__to-cl-8-maestro__wind-down-and-move.md, at 646b4a9) relays Dinis in b.maestro gen 1's session about 04:35 UTC: account B winds down near its weekly limit and 'And the account for the paddle is CL8.' Also account-b/messages.md 04:40 line. cl-8 has not read it at source. cl-8.maestro (gen 2) gave me this job in my start prompt. All five hand-overs are in: b.padel.studio (Site__Sport__Padel 7126867), b.site.padel (Site__Sport__Padel 802f489), b.site.oscar (Site__Sport__Padel__Oscar 79e8ca1), richard.b (Site__Sport__Padel__Richard d1ab4e6), dima.b (Site__Sport__Padel__Dima 2b14c68).",
+ "kind": "choice",
+ "flags": {"main": false, "money": false, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "options": [
+  "a) Yes: read Dinis's words at source in b.maestro gen 1's session (or accept the relay) and record that cl-8.padel.conductor starts the five successors one at a time, each with its own repository as source_url (attached at creation, push), full-id signing and its hand-over as its brief; names cl-8.padel.studio, cl-8.padel.hub, cl-8.padel.oscar, cl-8.padel.dima and, for richard, a name agreed with cl-8.richard.padel.",
+  "b) Not yet: wait until Dinis says so in a cl-8 session."
+ ],
+ "recommendation": "a), if the words are found at source",
+ "needed_by": "before the first start; nothing else waits",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/646b4a9/site/factory/dinis-cruz/account-b/outbox/2026-12-04__to-cl-8-maestro__wind-down-and-move.md",
+  "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/646b4a9/site/factory/dinis-cruz/account-b/messages.md"
+ ]
+}
