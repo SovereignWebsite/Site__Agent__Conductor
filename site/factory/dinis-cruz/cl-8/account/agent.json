@@ -70,9 +70,15 @@
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
   "setup": "setup.json",
   "state": "active",
-  "waiting_on": [],
-  "updated": "2026-12-04T04:33Z",
-  "title": "🟢 💤 🧭 cl-8.account.conductor@dinis (gen 2)",
+  "waiting_on": [
+    {
+      "what": "my successor, gen 3 (context ~279k, past 250k)",
+      "who": "cl-8.maestro@dinis gen 2",
+      "since": "2026-12-04T04:34Z"
+    }
+  ],
+  "updated": "2026-12-04T04:34Z",
+  "title": "🟢 ⏳ ♻️ 🧭 cl-8.account.conductor@dinis (gen 2)",
   "generation": 2,
   "generations": [
     {
