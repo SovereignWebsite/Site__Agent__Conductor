@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 05:21 sides draft 3 (wording checked); all three checked
+- cl-8.padel.conductor gen 2's check of script 01 draft 2 (116a548): 9 as written, 2 reworded (beat 1 "IN A PAIR / ONE LEFT, ONE RIGHT"; beat 4 "NOBODY SURE / WHOSE BALL IT IS" + "HESITATION, LATE SWINGS, CLASHES"). Applied. Nothing needs a coach. cl-8.padel.studio started 05:18 (session_015gaHddPGrMTExWQgNhgP6Q); gen 2 passes studio-proposals.md to it once it has taken over.
+- Sides draft 3, silent: 33 s, 5.0 MB, sha256 402ae01f59e45d93, scratchpad only, shown to Dinis. Contact sheet render/01-draft3-contact.jpg.
+- All three videos now have wording checked by the padel cell: bandeja draft 2 (3f89952a3a4c2d91), lob draft 2 (e69f8ca54e9bf856), sides draft 3 (402ae01f59e45d93). Each awaits Dinis's review; posting, music and a vault are his (item 10); narration needs a coach's consent.
+
 ## 2026-12-04 05:17 proposals for the studio
 - cl-8.padel.conductor gen 1 retired; gen 2 (cl-8.padel.conductor-2@dinis) takes all checks. Gen 2: offer renderer improvements as proposals through it, for cl-8.padel.studio once started (waits on a cl-8.decisions record, block-09); no changes to Site__Sport__Padel from me. Written: studio-proposals.md (9 items, with file paths).
 
@@ -51,7 +56,7 @@ Newest first. Times UTC.
 
 ## Open
 1. Scripts 02 and 03 wording checked; draft 2 of each rendered, for Dinis's review.
-2. Script 01 (sides) draft 2 with the padel cell gen 2 for a wording check.
+2. Script 01 (sides) wording checked; draft 3 rendered.
 4. Waiting on Dinis via cl-8.decisions (digest item 10): which account posts; music; a vault for renders. Until a vault exists, drafts live only in this session's scratchpad and are lost when it ends (the render code in git can remake them in about 3 minutes).
 5. Draft improvements: open-lock icon; a visible left-handed racket; ball arcs in the top view; softer crop edge.
 

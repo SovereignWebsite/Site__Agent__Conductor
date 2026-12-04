@@ -48,10 +48,10 @@ Rebuilt on the padel cell's source-only version (3ba1d54). Players: yellow left,
 
 | # | Top headline | Bottom caption | Source |
 |---|---|---|---|
-| 1 | EVERY PAIR / HAS A SIDE | LEFT OR RIGHT? | padel is doubles (facts.json, LTA) |
+| 1 | IN A PAIR / ONE LEFT, ONE RIGHT | LEFT OR RIGHT? | padel is doubles (facts.json, LTA) |
 | 2 | LEFT AND RIGHT / SEEN FROM YOUR END | FACING THE NET | padel cell's format check, 1 (sides named from the players' end) |
 | 3 | THE MIDDLE IS / A GREAT TARGET | WHO GOES FOR IT? | 3ba1d54, F4 reworded ("the middle is a great target") |
-| 4 | HESITATE / AND RACKETS CLASH | OR A LATE SWING | plays.js "Through the middle" (hesitation, a late swing or a clash of rackets) |
+| 4 | NOBODY SURE / WHOSE BALL IT IS | HESITATION, LATE SWINGS, CLASHES | plays.js "Through the middle" (hesitation, a late swing or a clash of rackets) |
 | 5 | TWO RIGHT-HANDERS? / ON THE LEFT | FOREHAND IN THE MIDDLE | F5, checked |
 | 6 | ON THE RIGHT / BACKHAND IN THE MIDDLE | RIGHT-HANDED ON THE RIGHT | F5, checked |
 | 7 | SO THE LEFT PLAYER / OFTEN TAKES IT | ON THE FOREHAND | F3 narrowed ("often takes the middle balls on the forehand") |
@@ -61,3 +61,5 @@ Rebuilt on the padel cell's source-only version (3ba1d54). Players: yellow left,
 | 11 | SEND THIS / TO YOUR PARTNER | WHO TAKES THE MIDDLE? | share line, no claim |
 
 Gone from draft 1: "right builds, left finishes" (F1, F2), the quiz, "hard pair to beat" (F6 second half), "play both" (F8): all need a coach; the side rule (F7): no source.
+
+**Wording checked** by cl-8.padel.conductor gen 2 (116a548, cl-8/padel/checks/2026-12-04__script-01-draft-2.md): 9 as written, beats 1 and 4 reworded as above (draft 3 of the render). Nothing needs a coach.

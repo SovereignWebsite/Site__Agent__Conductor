@@ -45,13 +45,13 @@
   const FH = -Math.PI / 2 + 0.55, BH = -Math.PI / 2 - 0.55; // screen angles in the top view: forward-right, forward-left
   const Z = { zoom: 1.6, focusY: 13 };
   window.REEL = {
-    stamp: 'DRAFT 2 · NOT FOR POSTING · DRAWN IN CODE WITH PADEL STUDIO',
+    stamp: 'DRAFT 3 · NOT FOR POSTING · DRAWN IN CODE WITH PADEL STUDIO',
     plays,
     beats: [
-      { d: 3, bg: 'night', head: ['EVERY PAIR', 'HAS A SIDE'], cap: 'LEFT OR RIGHT?', key: 'LEFT RIGHT?', shot: 'behind', play: 'walk' },
+      { d: 3, bg: 'night', head: ['IN A PAIR', 'ONE LEFT, ONE RIGHT'], cap: 'LEFT OR RIGHT?', key: 'LEFT RIGHT?', shot: 'behind', play: 'walk' },
       { d: 3, bg: 'night', accent: 'cyan', head: ['LEFT AND RIGHT', 'SEEN FROM YOUR END'], cap: 'FACING THE NET', key: 'NET', shot: 'behind', play: 'walk', from: 2.5, chips: [{ on: 'A1', text: 'LEFT' }, { on: 'A2', text: 'RIGHT', color: 'cyan' }] },
       { d: 3, bg: 'dark', head: ['THE MIDDLE IS', 'A GREAT TARGET'], cap: 'WHO GOES FOR IT?', key: 'WHO', shot: 'top', play: 'middle', speed: 1.6, middle: true },
-      { d: 3, bg: 'dark', accent: 'cyan', head: ['HESITATE', 'AND RACKETS CLASH'], cap: 'OR A LATE SWING', key: 'LATE', shot: 'top', play: 'middle', from: 0.6, speed: 0.5, middle: true },
+      { d: 3, bg: 'dark', accent: 'cyan', head: ['NOBODY SURE', 'WHOSE BALL IT IS'], cap: 'HESITATION, LATE SWINGS, CLASHES', key: 'CLASHES', shot: 'top', play: 'middle', from: 0.6, speed: 0.5, middle: true },
       { d: 3, bg: 'dark', head: ['TWO RIGHT-HANDERS?', 'ON THE LEFT'], cap: 'FOREHAND IN THE MIDDLE', key: 'FOREHAND', shot: 'top', play: 'middle', speed: 0, ...Z, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }] },
       { d: 3, bg: 'dark', accent: 'cyan', head: ['ON THE RIGHT', 'BACKHAND IN THE MIDDLE'], cap: 'RIGHT-HANDED ON THE RIGHT', key: 'RIGHT', shot: 'top', play: 'middle', speed: 0, ...Z, cones: [{ on: 'A1', angle: FH, label: 'FOREHAND' }, { on: 'A2', angle: BH, color: 'cyan', label: 'BACKHAND' }] },
       { d: 3, bg: 'dark', head: ['SO THE LEFT PLAYER', 'OFTEN TAKES IT'], cap: 'ON THE FOREHAND', key: 'FOREHAND', shot: 'top', play: 'middle', from: 0.3, speed: 0.6, ...Z, cones: [{ on: 'A1', angle: FH }] },
