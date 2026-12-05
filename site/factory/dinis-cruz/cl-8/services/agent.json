@@ -53,9 +53,9 @@
     },
     {
       "agent": "cl-8.services.critic@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu",
-      "work": "check step for each delivery (gen 2 started 11:19Z 5 Dec; predecessor vouches)"
+      "generation": 3,
+      "session": "https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1",
+      "work": "check step for each delivery (gen 3 on 1feb1e1; gen 2 vouches)"
     },
     {
       "agent": "cl-8.services.outreach@dinis",
