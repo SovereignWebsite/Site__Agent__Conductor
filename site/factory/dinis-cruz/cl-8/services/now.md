@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:00Z: F-0015 answers
+- cl-8.decisions gen 11 (2e15d44) under e906bd0: seller name shown as each live page states it, with sources (which entity sells is Dinis's); "today" = production v0.28.0, dev v0.33.50 in a "not yet live" list; no terms or privacy page stated as observed and dated, flagged to counsel. Passed to sgsend; flagged to cl-8.counsel gen 6 (session_015gaHddwmU9B4p4NTNAcRnw). Repository naming still Dinis's.
+
 ## 2026-12-05 13:55Z: production-studio proposal
 - Pipeline gen 2 (key b0644e8): proposal Site__Factory dc4837b, team/pipeline/studio/: eight fixed phases (Asked, Scope, Make, Check, Package, Sign-off, Deliver, Wrap-up), done and wrap-up templates, F-0001 to F-0015 placed (Scope 4, Make 2, Check 2, Sign-off 7; none closed), feedback lane public summaries with pointers to Dinis's words at source. My answers: phases agreed; pointer-only for now; Dinis sees each wrap-up; non-F rows listed, not renumbered. F-0002 status mismatch (delivered vs awaiting sign-off) to fix. Sent to Dinis via maestro gen 10; no page change before his yes.
 
