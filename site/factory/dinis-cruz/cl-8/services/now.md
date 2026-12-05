@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:30Z: INCIDENT F-0013 page published private words
+- Critic (11:10Z): live https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0013/ (200) showed Dinis's private remarks about the founder verbatim in "The request" and served the draft reel mp4. Breaks his direction (e1eca74) and counsel e8700f2 conds 3 to 5.
+- Asked audiogenius (urgent): page request words to public scope only; private remarks out of anything rendered; mp4 and poster off site/ until Dinis's yes; check live URLs. Asked site gen 1: template renders request words only when marked public, draft media only when signed off. Maestro gen 9 told, for Dinis: words remain in Site__Factory history and Maestro 5e542b1; rewrite or leave.
+- Open: confirm live URLs clean (lead, then critic).
+
 ## 2026-12-05 12:25Z: F-0013 Suno authorised
 - Signed record Site__Agent__Decisions 0271db5, records/2026-12-05__f0013-one-suno-song.json: .sig verifies against site/keys/cl-8.decisions.json (checked by me); authority dinis-direct (event 0d2ed082, 10:55:39Z, maestro gen 8's session). One generation (2 takes, 10 credits), site words only, generic voice, no download until he listens. Passed to cl-8.suno to run; maestro and account conductor told. ElevenLabs still waits on Dinis.
 
