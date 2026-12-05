@@ -40,7 +40,7 @@
       "session": "https://claude.ai/code/session_015gaHddUQuwPexsb6nPw6hS",
       "role": "padel expert: padel conversations and threads with Dinis",
       "area": "Site__Agent__CRM site/factory/dinis-cruz/account-cl-8/cl-8.crm.padel/ (stays there for now)",
-      "key": "site/keys/cl-8.crm.padel-2.json in Site__Agent__CRM (pending); gen 1 key fd53c81, hand-over 1e69937",
+      "key": "Site__Agent__CRM site/keys/cl-8.crm.padel-2.json (49fa16f, joiner e17e444, gen 1 vouch f6ef615, all verified); gen 1 archived",
       "context": "about 199k at 05:45Z (get_session, gen 3)",
       "state": "idle",
       "open": [
