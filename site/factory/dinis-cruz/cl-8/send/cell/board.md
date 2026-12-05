@@ -1,0 +1,14 @@
+# Send cell board
+
+One line per item: id | what | owner | state (todo, doing, review, done, blocked) | link. Newest items at the bottom. Times UTC.
+
+| id | what | owner | state | link |
+|---|---|---|---|---|
+| S-1 | Secret-sharing spec v0.1 | conductor | review | specs/2026-12-05__secret-sharing.md |
+| S-2 | Architecture review of S-1: client v0.1.1, API fields, PKI path for H4/A3, where the UI is built | architect | todo | reviews/ |
+| S-3 | Screens S1 to S11 for S-1, mobile first, from the May pack wireframes | designer | todo | |
+| S-4 | Prove the secret flow end to end with client v0.1.1 against its in-memory API (send 1 view, info, receive, second receive refused, remove); no live calls | dev | todo | |
+| S-5 | Test plan and acceptance tests for S-1 (section 10 and more) | qa | todo | |
+| S-6 | Threat model for S-1 (previewers, fragment leaks, friendly tokens, SRI and CSP, abuse) | security | todo | |
+| S-7 | Personas and scripted journeys H1 to A3; walk them when S-4 runs | synthetic | todo | |
+| S-8 | Questions for Dinis from S-1 section 9, plus Send API repository, D1 to D10, PKI exceptions, access-key five questions | conductor | todo | via cl-8.decisions gen 10 |
