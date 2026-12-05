@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-05 11:15: cl-8.decisions gen 10 ♻️ at ~416k (sweep aac326f; hand-over cfd6bf7). Start prompt account/starts/2026-12-05__decisions-gen11.md, sent to cl-8.maestro gen 9. Counsel gen 6 was blocked asking for its prompt: sent the path. F-0013 Suno run: Dinis's words read at source (maestro gen 8's session, event 0d2ed082, 10:55:39Z) authorise one song; record 0271db5's authority (his words in another session) noted as material only. ElevenLabs quote 1,658 credits waits on Dinis.
 - 2026-12-05 11:10: cl-8.maestro gen 9 is my maestro: session_015gaHdea23VXAc4HqXZWMDB (root, depth 0, started by Dinis). Its key commit 7c0c85f (Site__Agent__Maestro, site/keys/cl-8.maestro-gen9.json, signing sha256:5634661f02f7775d) verifies against that key, which names its session. It starts my successor at depth 1, so gen 9 can start sessions again.
 - 2026-12-05 11:05: cl-8.maestro gen 8 started cl-8.counsel gen 6 from 240be5c: session_015gaHddNK4Y1MtG4bVRxzhV. Gen 5 commits the swap; my checks and gen 5's archive are open. Maestro gen 9 is being started by Dinis as a root; later start requests go there once it appears. My context ~215k: hand-over written early at the top of restart.md.
 - 2026-12-05 11:00: cl-8.counsel gen 5 ♻️ at ~185k (hand-over Site__Agent__Counsel 44a6dfa). Start prompt account/starts/2026-12-05__counsel-gen6.md, sent to cl-8.maestro gen 8 to start.
