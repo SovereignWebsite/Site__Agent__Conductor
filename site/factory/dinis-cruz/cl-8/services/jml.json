@@ -6,8 +6,8 @@
   "agent": "cl-8.services.conductor@dinis",
   "account": "cl-8",
   "cell": "Services (the Factory)",
-  "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
-  "at": "2026-12-04T17:26Z",
+  "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
+  "at": "2026-12-05T10:51Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "b802a90",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' b802a90",
-        "out": "cl-8.services.conductor-2@dinis"
+        "commit": "9692e93",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 9692e93",
+        "out": "cl-8.services.conductor-4@dinis"
       },
-      "note": "Session title: 🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 2)."
+      "note": "Session title: 🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 4)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
+        "url": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
         "path": "site/factory/dinis-cruz/cl-8/services/agent.json"
       },
-      "note": "Generation 2. Predecessor gen 1, session_015gaHda2gXZVF5MnamQUQdb (hand-over fc58721, vouched d13d61b)."
+      "note": "Generation 4. Predecessor gen 3, session_015gaHdaMWMk2T61jJ46G2Kz (hand-over 0d205f9)."
     },
     {
       "group": "identity",

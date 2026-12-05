@@ -1,18 +1,18 @@
 {
   "agent": "cl-8.services.conductor@dinis",
   "name": "cl-8.services.conductor",
-  "display_name": "cl-8.services.conductor@dinis (gen 3)",
+  "display_name": "cl-8.services.conductor@dinis (gen 4)",
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "The Factory (factory.sovereignweb.site): the factory of services, all beta, no price; each request tracked in a vault that is also the delivery",
   "role": "Conductor of the factory of services on cl-8: plans the Factory's self-contained environment in SovereignWeb-Site, the common workflow and the seven services; starts, checks and archives its own cl-8.services.<role> agents. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdaMWMk2T61jJ46G2Kz",
-  "generation": 3,
-  "started": "2026-12-04T19:35Z",
+  "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
+  "generation": 4,
+  "started": "2026-12-05T10:51Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 8)",
     "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
-    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (.sig verifies against site/keys/cl-8.decisions-2.json, checked 17:40Z by me)"
+    "basis": "gen 3's hand-over 0d205f9; maestro log Site__Agent__Maestro 6e80a36"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.services.conductor.md (5b0cf9f)",
   "map": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
@@ -20,8 +20,8 @@
   "reports_to": "cl-8.maestro@dinis (gen 8, session_015gaHddDA93qgsLf63rJ7Yk; key 1beb824)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.services.conductor-3.json (this repository, fd031fd)",
-    "signing_fingerprint": "sha256:20e9bbd838ba95c2",
+    "where": "site/keys/cl-8.services.conductor-4.json (this repository, 9692e93)",
+    "signing_fingerprint": "sha256:655f772877c4e56d",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -80,6 +80,12 @@
       "generation": 2,
       "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
       "work": "F-0011 B2B engine-room briefing"
+    },
+    {
+      "agent": "cl-8.services.bookvault@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
+      "work": "F-0012 delivery lead: bookvault.app video, post and making-of (brief-bookvault.md); started by cl-8.maestro gen 8 at 10:51Z 5 Dec"
     }
   ],
   "works_with": {
@@ -89,7 +95,7 @@
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
   },
-  "state": "♻️ handing over (gen 3 at ~283k context); successor gen 4 to be started by cl-8.maestro gen 8",
+  "state": "🟢 working (gen 4); gen 3 vouched b7c45a1, retired",
   "waiting_on": [
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
@@ -105,18 +111,13 @@
       "what": "F-0004 source: where the five pieces live (two-language operating-model PDF, infographic, partner operating-model PDF, engagement PDF, movie); not found in cl-8; likely account b's b.algarve-evolution session",
       "who": "Dinis (asked via cl-8.maestro gen 8)",
       "since": "2026-12-04T17:33Z"
-    },
-    {
-      "what": "Start cl-8.services.research@dinis gen 2 for F-0011 (B2B 'engine room' research briefing with a ChatGPT pass): my session is at lineage depth 8 and cannot start sessions; asking the maestro to start it for me was refused by my session's permission check",
-      "who": "Dinis: start it (brief ready in now.md 18:16Z entry) or say who should",
-      "since": "2026-12-04T18:16Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-05T10:55Z",
+  "updated": "2026-12-05T11:05Z",
   "predecessor": {
-    "generation": 2,
-    "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
-    "handover": "decbc29"
+    "generation": 3,
+    "session": "https://claude.ai/code/session_015gaHdaMWMk2T61jJ46G2Kz",
+    "handover": "0d205f9"
   }
 }

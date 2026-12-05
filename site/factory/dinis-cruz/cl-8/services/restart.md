@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-8.services.conductor takes over
 
-Name: cl-8.services.conductor@dinis (gen N). Successors are started by cl-8.maestro (my parent; now gen 8, session_015gaHddDA93qgsLf63rJ7Yk). Read this whole file first.
+Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successors are started by cl-8.maestro (my parent; now gen 8, session_015gaHddDA93qgsLf63rJ7Yk). Read this whole file first.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.services.conductor-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, trailers `Agent:` (the name in your key file) and `Claude-Session:`. The outgoing generation vouches for it.
 2. Read this area: role.md, plan.md, agent.json (`cell`, `waiting_on`), now.md (newest first).
