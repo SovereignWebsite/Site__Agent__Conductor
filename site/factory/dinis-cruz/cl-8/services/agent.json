@@ -53,9 +53,9 @@
     },
     {
       "agent": "cl-8.services.critic@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC",
-      "work": "check step for each delivery"
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu",
+      "work": "check step for each delivery (gen 2 started 11:19Z 5 Dec; predecessor vouches)"
     },
     {
       "agent": "cl-8.services.outreach@dinis",
@@ -65,9 +65,9 @@
     },
     {
       "agent": "cl-8.services.examples@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_015gaHdeTwvZq3sGVGF2Usyy",
-      "work": "F-0004 anonymised partner/operating-model pack; F-0005 examples catalogue"
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHda9Rpmc85jrSVQqsNx",
+      "work": "F-0004 anonymised partner/operating-model pack; F-0005 examples catalogue (gen 2 started 11:19Z 5 Dec; predecessor vouches)"
     },
     {
       "agent": "cl-8.services.pipeline@dinis",
@@ -77,9 +77,9 @@
     },
     {
       "agent": "cl-8.services.research@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
-      "work": "F-0011 B2B engine-room briefing"
+      "generation": 3,
+      "session": "https://claude.ai/code/session_015gaHddk3WXDqi7BESApoqw",
+      "work": "F-0011 B2B engine-room briefing (gen 3 started 11:19Z 5 Dec; predecessor vouches)"
     },
     {
       "agent": "cl-8.services.bookvault@dinis",
@@ -92,6 +92,12 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
       "work": "F-0013 delivery lead: Audio Genius reel with the founder's story (brief-audiogenius.md); started by cl-8.maestro gen 8 at ~10:57Z 5 Dec"
+    },
+    {
+      "agent": "cl-8.services.visualisation@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
+      "work": "F-0014 delivery lead: agentic-team visualisation videos and technical descriptions (brief-visualisation.md)"
     }
   ],
   "works_with": {

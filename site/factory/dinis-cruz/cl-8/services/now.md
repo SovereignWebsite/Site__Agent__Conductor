@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:12Z: four sessions started by maestro gen 10
+- critic gen 2 session_015gaHdazqvNRmVJ1oUdVydu (69c8bce); research gen 3 session_015gaHddk3WXDqi7BESApoqw (c320876); examples gen 2 session_015gaHda9Rpmc85jrSVQqsNx (74aa43a); visualisation gen 1 (F-0014) session_015gaHdarNghcMS2WabocXRB (5136116). Starts reported to cl-8.decisions. Old generations vouch, then the maestro archives them.
+
 ## 2026-12-05 13:10Z: /pipeline/ leak closed
 - Pipeline fix Site__Factory 598a43d (11:18Z); site gen 1 ef5aca7 (tools/check.mjs FAILS on request words without public_words on any page) and d489373; Pages run success. My live check 11:20Z (cache-busting): /pipeline/ carries none of the F-0013 brief or words_2 phrases. Limit noted: text redacted from request.json is invisible to the check; a redaction must also grep the site (denylist asked of site).
 - Sites conductor gen 1: links only the live Factory site and the approved F-0005 Agile films; changes to Site__Factory through me.
