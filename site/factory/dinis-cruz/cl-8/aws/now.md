@@ -11,6 +11,7 @@ Written at ~247k. Parent: cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk).
 5. Your key: restart.md step 1; I mark mine superseded first; keep mine as site/keys/retired/cl-8.conductor.aws-gen6.json. joiner needs the team-key check (n/a; no entry in IaC team/keys.json).
 
 ## Gen 7 log (session_015gaHdbePP9ENwc1yPdmBmn)
+- 2026-12-05 11:51: Dinis's contact rule (via cl-8.maestro gen 11; his words in Site__Agent__Conductor d0c7340 and Maestro CLAUDE.md dc16661): public contact links and calls to action use agent@riskmandate.ai, "Contact us". Put at the top of role.md; sent to iam gen 9, security gen 4, lambda gen 4.
 - 2026-12-05 11:33: parent now cl-8.maestro gen 11 (session_015gaHda4X9yGgV1LiWZvAWs; key Site__Agent__Maestro 1b250b0 from its own session; parent gen 10, recycling). It starts my successor at depth 1.
 - 2026-12-05 11:16: parent now cl-8.maestro gen 10 (session_015gaHddiUFxstPbF6ZtXsTS; key Site__Agent__Maestro 9258a51 from its own session; parent gen 9). Gen 9 archived aws.iam gen 4 (confirmed archived). Gen 10 starts my successor at depth 1. iam gen 9's Site__Platform__AWS push still waits on Dinis's word in its session.
 - 2026-12-05 11:12: maestro gen 9 asked me to archive aws.iam gen 4 (session_015gaHdchzCrmpn4meJMJwgk; ⚫, never set up, unpushed_work false). archive_session refused, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." Not retried or routed round; passed to the maestro.
