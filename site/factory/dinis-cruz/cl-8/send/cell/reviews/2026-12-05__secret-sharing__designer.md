@@ -42,3 +42,8 @@ S10 reads `info` before offering to delete, so it already shows "not read yet", 
 - Point 1: who may create a secret in Phase 1.
 - Point 5: may a kill link be kept on the sender's device.
 - The words on the screens are proposals; brand (9.4) is still open.
+
+## v0.2 (added 5 Dec, after spec v0.2 at 6c9a566; board S-13)
+Spec v0.2 reads my points correctly: 1 is DECIDE 10.1, 2 is the H2 key check (with my fallback), 4 is the state table, 5 is "never stored by default", 6 is Phase 1, 7 is in section 2's limits, 8 is the padding requirement. Point 9's question on the delete route is answered (no access token, spec 2). The screens are updated to v0.2.
+
+One thing to look at again: the state order in section 5 puts "expired" before "already viewed". A secret that was viewed and whose time has since passed then shows "expired", and the recipient never learns that someone viewed it, which is the warning S-F2 wants them to have. The server records the view as `status` exhausted (secrets always have `auto_delete`), and its own download check refuses `exhausted` before it checks expiry (Transfer__Service.py lines 148 to 154, SGraph-AI__App__Send 522192c). Suggest: not found, not ready, deleted, already viewed, expired. The screens follow the spec's order as written until the owner decides; changing it moves one line in the table.
