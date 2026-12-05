@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05T01:21Z
+- Real walk done against the in-memory API: synthetic/walk/ (walk.mjs, timing.mjs, results). Review v2 folds it in, with dev's S-4 corrections (U2 corrected; U6, U7 resolved on the real API). New: U12d (phone capitals and spaces in tokens). U12b (phone timing) needs a real device.
+- Next: walk the designer's screens (S-3) and the UI when they exist.
+
 ## 2026-12-05T01:19Z
 - S-7 paper walk done: personas.md, journeys.md; review cell/reviews/2026-12-05__secret-sharing__synthetic.md (22 points: 1 blocks, 3 break, 17 unsure, 1 risk). Board S-7 to review. Messaged the conductor.
 - Read by clone (not run): SGit-AI__Website__Send__API 1c9056b, SGit-AI__Website__Send 063bef9.

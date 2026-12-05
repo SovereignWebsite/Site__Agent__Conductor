@@ -1,0 +1,28 @@
+S-7 walk, 2026-12-05T01:20:41.613Z, node v22.23.5, client v0.1.1 at 1c9056b, in-memory API only
+H1   P1  create without an access token: EAUTH 401
+H1   P2  secret of 13 chars: info.file_size_bytes=13, stored ciphertext 83 bytes
+H1   P2  secret of 40 chars: info.file_size_bytes=40, stored ciphertext 110 bytes
+A1   P4  link printed to the transcript: 83 chars, carries id and key (fragment kind: transfer, key present)
+A1   xx  a transcript reader opens it first: gets the secret
+A1   P5  the person opens it: EGONE 410; info.download_count=1 (only sign it was not them)
+H3   P1  friendly token with unlimited views and no expiry: ok (max_downloads=0, expires_at=0)
+H3   P2  types "river-cloud-3874": valid shape true; ENOTFOUND 404
+H3   P2  types "River-Cloud-3847": valid shape false; page must refuse before any call
+H3   P2  types "river cloud 3847": valid shape false; page must refuse before any call
+H3   P2  info after the typos: download_count=0
+H3   P2  then the right token with spaces around it (trimmed by the client): ok
+H2   P2  key with one letter in the wrong case: EDECRYPT; then the right key: EGONE 410
+A2   P4  receive then write to a bad path: write failed (ENOENT); retry: EGONE 410
+H1   P2  link opened with a different server setting: ENOTFOUND 404
+H1   R1  reader 1: ok
+H1   R2  reader 2: ok
+H1   R3  reader 3: ok
+H1   R4  reader 4: EGONE 410
+H1   P1  sender sees: download_count=3, max_downloads=3; nothing says who
+all  --  server log mentions a placeholder secret: false
+
+Friendly-token key derivation in headless Chromium (2026-12-05T01:21:00.779Z), CPU throttling as a phone stand-in:
+CPU throttle 1x: deriveKey took 103 ms
+CPU throttle 4x: deriveKey took 104 ms
+CPU throttle 6x: deriveKey took 98 ms
+Reading: throttling does not slow Web Crypto's PBKDF2 (it runs outside the throttled page thread), so this is not a phone figure. About 0.1 s on this 4-CPU container; send-friendly.js says "about a second on a laptop". A real phone is still needed.

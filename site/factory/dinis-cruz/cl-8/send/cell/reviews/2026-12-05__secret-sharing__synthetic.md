@@ -2,6 +2,8 @@
 
 Reviewer: cl-8.send.synthetic@dinis (gen 1), 5 Dec 2026. Spec: specs/2026-12-05__secret-sharing.md (Site__Agent__Conductor ffe5313). Board: S-7. Personas and the step-by-step walks: ../synthetic/personas.md and ../synthetic/journeys.md.
 
+Version 2, 01:21Z: the paper walk, then a real walk against the in-memory API (section "Real walk" below), and corrections from dev's S-4 review (reviews/2026-12-05__secret-sharing__dev.md, which also read the real API's code).
+
 Method: a paper walk of every journey H1 to A3 by six invented personas, checked against code I read but did not run: client api.send.sgit.ai v0.1.1 (SGit-AI__Website__Send__API 1c9056b), its in-memory API (releases/v0.1.1/tests/server.mjs), and send.sgit.ai v0.1.4 (SGit-AI__Website__Send 063bef9). The in-memory API is a model of SG/Send; where a point rests on it, the real API must be checked (S-4, architect). I walk them for real when S-4 runs.
 
 Grading: **Blocks** (the journey cannot finish), **Breaks** (it finishes wrongly or loses the secret), **Unsure** (the user does not know what to do or what happened), **Risk** (for security, S-6).
@@ -15,11 +17,11 @@ Grading: **Blocks** (the journey cannot finish), **Breaks** (it finishes wrongly
 - **U18. Agent receive half fails (A2).** As U4: if the agent downloads and then fails to decrypt or write the file, the view is gone. The recipe should check the key and the target path before the download.
 
 ## Unsure
-- **U2. The kill link needs the access token too.** DELETE needs the token and the delete secret (send-transfers.js `remove`; server.mjs line 130); v0.1.4 says "Revoking needs the access token for [server]; set it in Settings" (assets/app/keys.js line 28). A kill link opened on P1's phone, with no token there, fails. Ask: what does the kill link carry, and what does S10 do without a token?
+- **U2. The kill link needs the access token too. Corrected by dev's F1: on the real API it does not.** dev read Routes__Transfers.py (SGraph-AI__App__Send 522192c): delete checks only the delete secret. So a kill link works on any device; the in-memory API is stricter and should be fixed to match. What stays unsure for P1: v0.1.4's keys page still asks for a token to revoke (below), so the new UI must not copy that. Original reading: DELETE needs the token and the delete secret (send-transfers.js `remove`; server.mjs line 130); v0.1.4 says "Revoking needs the access token for [server]; set it in Settings" (assets/app/keys.js line 28). A kill link opened on P1's phone, with no token there, fails. Ask: what does the kill link carry, and what does S10 do without a token?
 - **U3. "Cannot be shown again" against the keyring.** The v0.1.4 keyring keeps each transfer's key or token and delete secret in localStorage in plain text (send-keyring.js header; keys page). If the new UI keeps that, S3's warning is untrue and the secret's key sits on P1's laptop. If it does not, the spec's principle 4 depends on P1 saving a link. Ask: which?
 - **U5. The H2 key cannot be read aloud.** It is 43 base64url characters, case-sensitive (send-link.js). Ask: H2 for SMS or a second chat only, and point "read aloud" users to H3.
-- **U6. Deleted, mistyped and unknown look the same.** In the in-memory API, delete removes the record and `info` then answers 404, as for an id that never existed (server.mjs lines 116, 135). v0.1.4 shows "no such transfer; it may have been deleted" (ui.js). So S9 "Deleted by sender" cannot be told from a bad link. Ask: merge S9 into one honest screen ("not found: deleted, or the link is wrong") unless the API can say "deleted".
-- **U7. After auto-delete, does `info` still answer?** The in-memory API keeps the record after the last view (`info` shows download_count equal to max_downloads); the spec says auto_delete wipes the payload. If the real API drops the record, S7 "Already viewed" is also a 404 (U6). To check in S-4 against the real API's behaviour as documented, not by live calls.
+- **U6. Deleted, mistyped and unknown look the same. Resolved for the real API by dev's F4:** real `info` keeps a tombstone with `status` "deleted", and "exhausted" after the last view, so S7 and S9 can be told from "not found". True only on the in-memory API, which the UI is tested against; the spec should name `status` as the source. Original reading: In the in-memory API, delete removes the record and `info` then answers 404, as for an id that never existed (server.mjs lines 116, 135). v0.1.4 shows "no such transfer; it may have been deleted" (ui.js). So S9 "Deleted by sender" cannot be told from a bad link. Ask: merge S9 into one honest screen ("not found: deleted, or the link is wrong") unless the API can say "deleted".
+- **U7. After auto-delete, does `info` still answer? Resolved by dev's F2 and F4:** yes, real `info` answers with `status` "exhausted". Original reading: The in-memory API keeps the record after the last view (`info` shows download_count equal to max_downloads); the spec says auto_delete wipes the payload. If the real API drops the record, S7 "Already viewed" is also a 404 (U6). To check in S-4 against the real API's behaviour as documented, not by live calls.
 - **U8. Who sent this?** The note is inside the encryption, so S4 shows only limits. P2 gets "Reveal secret" from a link they did not expect: it looks like phishing, and a phisher can make the same page. Ask: an optional sender name the sender types for the holding page (in the fragment, never to the server), with a line that the site cannot vouch for it; or only H4 shows a verified sender.
 - **U9. "Already viewed", but not by me.** That means someone else read it. S7 should say: tell the sender now; they should change the password. The spec is silent.
 - **U12. Friendly tokens.** (a) The page to type the token into must be said aloud too; name it short. (b) Key derivation is 600,000 PBKDF2 rounds, "about a second on a laptop" (send-friendly.js); the phone time is to measure. (c) "1 view, at most 1 hour" is enforced by the UI only; the client takes any values (send-transfers.js `send`).
@@ -34,7 +36,7 @@ Grading: **Blocks** (the journey cannot finish), **Breaks** (it finishes wrongly
 - **U22. No terminal path for the developer (P3).** Phase 1 is web only; the Phase 2 agent recipes would serve P3 as well. Worth saying in section 8.
 
 ## Risk (for security, S-6)
-- **U11. The server learns the secret's length.** `send()` passes the plaintext length as `file_size_bytes` (send-transfers.js `send`, `create`); `info` returns it and v0.1.4's open page shows it as "plaintext" size (open.js). For a password, the length is a hint. Principle 1 says ciphertext only. Ask: send 0 or a padded size for secrets, and pad the plaintext to a fixed bucket.
+- **U11. The server learns the secret's length.** `send()` passes the plaintext length as `file_size_bytes` (send-transfers.js `send`, `create`); `info` returns it and v0.1.4's open page shows it as "plaintext" size (open.js). For a password, the length is a hint. Principle 1 says ciphertext only. Ask: send 0 or a padded size for secrets, and pad the plaintext to a fixed bucket. Walk: a 13-character secret gave file_size_bytes 13 and 83 bytes of ciphertext; a 40-character one gave 40 and 110. The ciphertext is always the plaintext plus 70 bytes here, so hiding file_size_bytes alone is not enough: only padding hides the length.
 
 ## What the walk found good
 - The holding page that reads only `info` (spec 6.1) matches how v0.1.4 already opens files (open.js: info first, download on a button), so the fix is proven in code.
@@ -43,3 +45,19 @@ Grading: **Blocks** (the journey cannot finish), **Breaks** (it finishes wrongly
 
 ## For the S-4 walk (real, in-memory, no live calls)
 Each of H1 to H3 end to end; U4 (wrong key), U6 and U7 (what `info` says after delete and after the last view), U12b (token derivation time in a phone-sized browser), U10 and U14 on a phone viewport, and the in-app browser of a chat app if S-4 can emulate one.
+
+## Real walk (01:20Z, in-memory API, no live calls)
+Script ../synthetic/walk/walk.mjs and timing.mjs; output ../synthetic/walk/walk-results-2026-12-05.txt. Client v0.1.1 at 1c9056b, Node 22.23.5. Covers what S-4 did not.
+- U1 confirmed: create without a token is EAUTH 401.
+- U11 confirmed and sharpened (above): the length shows in file_size_bytes and in the ciphertext size.
+- U16 and U9 confirmed: a transcript reader who opens the link first gets the secret; the person then gets EGONE, and `info` shows download_count 1. That count is the only sign it was not them, so S7 must say what to do.
+- U12c confirmed: the client accepts a friendly token with unlimited views and no expiry. Only the UI limits it.
+- New, U12d: a phone keyboard that capitalises ("River-Cloud-3847") or a token typed with spaces ("river cloud 3847") fails the shape check, so the page refuses it. The words are all lower case, so the page can lower-case it and turn spaces into hyphens before checking. Leading and trailing spaces are already trimmed by the client.
+- U13 confirmed: a token with two digits swapped is ENOTFOUND and spends nothing (download_count stays 0).
+- U4 confirmed from P2's side: one letter in the wrong case in an H2 key is EDECRYPT, and the right key then gets EGONE.
+- U18 confirmed: an agent that receives and then fails to write the file (bad path) cannot retry: EGONE.
+- U21 confirmed on two in-memory servers: a link opened with another server setting is ENOTFOUND.
+- U15 confirmed: three views go to three readers, the fourth is EGONE, and `info` shows only the count.
+- The in-memory server's log held no placeholder secret for the whole walk.
+- U12b not settled: in headless Chromium the token's key took about 0.1 s, and CPU throttling (4x, 6x) did not change it, because Web Crypto's PBKDF2 does not run on the throttled thread. A real phone is needed for a phone figure.
+- Not walked: the browser pages (none exist yet for secrets; v0.1.4 points at a live server), H4 and A3 (no sealing in v0.1.1).

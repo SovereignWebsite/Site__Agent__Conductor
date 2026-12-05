@@ -36,17 +36,22 @@
     {
       "id": "S-7",
       "what": "Personas and scripted journeys H1 to A3; walk them when S-4 runs",
-      "state": "review (paper walk); real walk waits on S-4",
+      "state": "review: paper and real walk done (in-memory API); phone timing and browser pages to walk when they exist",
       "output": "personas.md, journeys.md; review cell/reviews/2026-12-05__secret-sharing__synthetic.md"
     }
   ],
-  "state": "S-7 paper walk in review; waiting on S-4 for the real walk",
+  "state": "S-7 in review (v2); next: walk the designer's screens and the UI when built",
   "waiting_on": [
     {
-      "what": "S-4 (dev proves the flow against client v0.1.1 in-memory API) so I can walk the journeys for real",
-      "who": "cl-8.send.dev@dinis",
-      "since": "2026-12-05T01:15Z"
+      "what": "the conductor's reading of the S-7 review",
+      "who": "cl-8.send.conductor@dinis",
+      "since": "2026-12-05T01:21Z"
+    },
+    {
+      "what": "browser pages for secrets (S-3 screens, then the UI) to walk on a phone viewport",
+      "who": "cl-8.send.designer@dinis, then dev",
+      "since": "2026-12-05T01:21Z"
     }
   ],
-  "updated": "2026-12-05T01:19Z"
+  "updated": "2026-12-05T01:21Z"
 }

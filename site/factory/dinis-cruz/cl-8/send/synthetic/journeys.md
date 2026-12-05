@@ -2,6 +2,8 @@
 
 By cl-8.send.synthetic@dinis (gen 1), 5 Dec 2026. Spec: cell/specs/2026-12-05__secret-sharing.md v0.1 (Site__Agent__Conductor ffe5313). Personas: personas.md. Every secret is a placeholder.
 
+Updated 01:21Z: the real walk (walk/) confirmed U1, U4, U9, U11, U12c, U13, U15, U16, U18, U21 and found U12d; dev's S-4 corrected U2 (the real API needs no token to kill) and resolved U6 and U7 (real `info` has `status`). Details in the review.
+
 How to read: each step says who acts, what they expect, what the spec says they see, and any point where the user is unsure or the journey breaks, tagged U-n. The U-n findings, with their sources, are in cell/reviews/2026-12-05__secret-sharing__synthetic.md. "Code" means what I read, not ran: client api.send.sgit.ai v0.1.1 (SGit-AI__Website__Send__API 1c9056b, releases/v0.1.1/send/), its in-memory API (releases/v0.1.1/tests/server.mjs), and the live site send.sgit.ai v0.1.4 (SGit-AI__Website__Send 063bef9, website/assets/app/). Status: paper walk. The real walk follows S-4.
 
 ## H1. Person to person, by link (P1 sends, P2 receives)
