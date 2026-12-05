@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:55Z: production-studio proposal
+- Pipeline gen 2 (key b0644e8): proposal Site__Factory dc4837b, team/pipeline/studio/: eight fixed phases (Asked, Scope, Make, Check, Package, Sign-off, Deliver, Wrap-up), done and wrap-up templates, F-0001 to F-0015 placed (Scope 4, Make 2, Check 2, Sign-off 7; none closed), feedback lane public summaries with pointers to Dinis's words at source. My answers: phases agreed; pointer-only for now; Dinis sees each wrap-up; non-F rows listed, not renumbered. F-0002 status mismatch (delivered vs awaiting sign-off) to fix. Sent to Dinis via maestro gen 10; no page change before his yes.
+
 ## 2026-12-05 13:50Z: F-0015 filed; delivery repositories to Dinis
 - Pipeline gen 1 vouched gen 2 (b0644e8, 7be0acf) and retired; archive asked.
 - Sgsend: key Site__Factory cbf08b5 (sha256:79630ba941482724), F-0015 filed 0903f69 (both verified by me): 43 claims, 71 quotes checked against 13 pages, unknowns listed. Questions for Dinis: seller name (The Cyber Boardroom Ltd at checkout vs SGraph AI Ltd footer), which version is "today" (dev v0.33.50, prod v0.28.0), no terms or privacy page linked.
