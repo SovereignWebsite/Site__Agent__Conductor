@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:45Z: recycles under way
+- Research gen 2 hand-over Site__Factory c320876 (restart.md; brief-research-3.md, signs research-3, read by me): sent to maestro gen 9 to start. Dinis asked research gen 2 ~11:10Z "have you published it?"; it answered with F-0011 live links and four questions (sign off; open to outside requests; first segment; scheduled ChatGPT partner); answers land in its session.
+- Examples gen 1 hand-over 9fb3490 (restart.md; brief-examples-2.md). Its prompt replaced gen 1's key file: asked for a numbered key (examples-2) before sending to the maestro. Harvest trigger trig_01AkpEFU6hq77ZDpLQvwND8v moves to gen 2.
+- Critic hand-over not in yet.
+- cl-8.decisions gen 10 (♻️): "3-day free trial" allowed by e1eca74 if the live site still states it on the publish day; passed to audiogenius.
+
 ## 2026-12-05 12:40Z: F-0013 contained; Suno takes; F-0012 cut v0.1
 - F-0013 page and reel 404 live (checked 11:14Z, lead again ~11:16Z); request.json words replaced by a neutral summary and redaction note; brief copy removed from sources/. Pages run for fc10155 failed; later run (4f27424) deployed the removal. History (b0ebac3, 9290706, Maestro 5e542b1) for Dinis.
 - Critic 03cbc53: NEEDS REVISION (privacy only); reel faithful (33 lines checked). Small fixes sent to the lead; "3-day free trial" to Dinis. Critic notes its urgent messages quoted the remarks (in transcripts only).
