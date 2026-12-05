@@ -149,7 +149,7 @@
         "name": "cl-8.padel.dima",
         "session": "https://claude.ai/code/session_015gaHdcjJLteJcbn47dqMNV",
         "started": "2026-12-05T12:07Z",
-        "key": "pending (cl-8.padel.dima-3.json); gen 2 key 6a3eca5, hand-over 3a3cc57 verified",
+        "key": "Site__Sport__Padel__Dima site/keys/cl-8.padel.dima-3.json (0aebfa8, joiner ec4412e, verified); gen 2 hand-over 3a3cc57",
         "context": "not yet reported (0 shown), working at 05:45Z",
         "gen": 3
       }
