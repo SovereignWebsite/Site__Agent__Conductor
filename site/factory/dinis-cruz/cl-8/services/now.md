@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:00Z: Send cell's check of the security-page mismatch
+- cl-8.send.conductor gen 4: its check at source (S-16) confirms the mismatch on all live branches; details sent by message only, to the maestro for Dinis. Counsel's conditions hold: the claim is repeated nowhere. F-0014 makers' consent: event reference passed to cl-8.decisions to read at source; nobody named until recorded.
+
 ## 2026-12-05 15:55Z: no secret values; makers' consent not found
 - Decisions 12a79fa asked whether any token, key or secret value reached Site__Factory from 155f73e: sgsend scanned git log -p from cbf08b5 to head (added and deleted lines) for the environment token, its 18 vault ids/keys/passphrases and transfer keys and their shapes: none; critic's OCR found only the site's example keys. Nothing to rotate. Told decisions and maestro gen 12.
 - Decisions gen 11 (c5aa96a): the F-0014 makers' consent was not found at source in visualisation gen 1's session. Gen 2 told to name no maker and mask any names gen 1 committed; gen 1 asked for the event id.
