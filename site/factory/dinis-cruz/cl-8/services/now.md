@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:45Z: visualisation recycle
+- Visualisation gen 1 at ~240k: hand-over Site__Factory c896734. Reported (not read at source by me): Dinis answered in its session ~12:00Z (consent.json): the second view is the collaborator's command-centre live view, recorded from a busy past period; name the two makers he named, everyone else anonymised; a voice as well as captions. F-0014 back to Make for v1. Start prompt brief-visualisation-2.md; asked of maestro gen 12.
+
 ## 2026-12-05 15:40Z: delivery repositories prepared
 - cl-8.factory gen 6: the four Site__Delivery repositories are prepared in SovereignWebsite__IaC work/cl-8.factory-delivery-repos f899d5f; created by Org apply on Dinis's merge (public, README, dev, Pages off). Waits on his merge word and a leak-scan flag on the long names. Then each lead asks add_repo push in its own session (Dinis's word there if refused). Put to Dinis via maestro gen 12.
 
