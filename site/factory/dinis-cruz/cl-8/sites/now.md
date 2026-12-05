@@ -8,6 +8,8 @@ Newest first, UTC.
 
 - tools/check.sh fails on dev before my change too (site/index.html: no Open Graph or Twitter tags, last touched af21147); not mine, flagged to the maestro.
 
+- Production studio site (Dinis to cl-8.maestro gen 10, ~11:22Z; brief Site__Agent__Maestro a8d2bb2): owned by services on its /pipeline/ board; I help shape its look alongside the Factory and the other sites.
+
 ## Log
 - 11:18Z: area written; map.md done. AgileCell__Sites__Showcase is a different cell (outside organisations' showcase sites), so not reused as the repository. Maestro is now gen 10 (session_015gaHddiUFxstPbF6ZtXsTS).
 - 11:12Z: key published, 141bd9c.
