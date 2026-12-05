@@ -10,6 +10,14 @@ Written at ~247k. Parent: cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk).
 4. Keys: maestro-holds-all-keys (Site__Agent__Maestro 34b9818); iam, security, lambda and I hold none to seal.
 5. Your key: restart.md step 1; I mark mine superseded first; keep mine as site/keys/retired/cl-8.conductor.aws-gen6.json. joiner needs the team-key check (n/a; no entry in IaC team/keys.json).
 
+## Hand-over to cl-8.aws.conductor@dinis (gen 8), from gen 7 (session_015gaHdbePP9ENwc1yPdmBmn), 5 Dec 12:25 UTC
+Written at ~375k (missed the 250k line: lesson, check context at EVERY turn start, notifications included). Parent: cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA, key Site__Agent__Maestro f16f5d8); it starts you at depth 1, so you can start cell sessions again. cl-8.decisions gen 10: session_015gaHdcP98sBPdLw9oCwboL.
+1. Cell, all checked: iam gen 9 (session_015gaHdb5M2uY7U4jBUuU7J7; key Site__Agent__AWS a358661), security gen 4 (session_015gaHdcCTCEaqhgxb63trzo; key f9ada87), lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8; ~211k at 11:50, ♻️ due at 250k: you start gen 5). Archived: iam gen 8, security gen 3 (by me), iam gen 4 (by maestro gen 9; my archive_session was refused by the permission check).
+2. Waiting on Dinis: iam gen 9 attaches Site__Platform__AWS push only on his word in its session; lambda's five api.send.sgit.ai answers and send-packaging. Security V5 Low (no "Contact us" link on the platform site) is with iam.
+3. Contact rule (Dinis ~11:48Z): agent@riskmandate.ai, "Contact us", at the top of role.md and every brief; all three cell agents have it.
+4. Disclosure hold on live SG/Send weaknesses (Decisions 12a79fa): answer such questions by message only, commit nothing. The cell has only DNS read in AWS (read-dns stack); agent-read is a design.
+5. Your key: restart.md step 1; my key is marked superseded; keep it as site/keys/retired/cl-8.conductor.aws-gen7.json. Brief: briefs/cl-8.aws.conductor-gen-8.md.
+
 ## Gen 7 log (session_015gaHdbePP9ENwc1yPdmBmn)
 - 2026-12-05 12:02: parent now cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b; key bf39c63 from its own session; parent gen 11, archived). Confirmed to it that I and the cell follow the contact rule.
 - 2026-12-05 11:53: security gen 4 took the contact rule in (role.md, Site__Agent__AWS ca20ebb) and checked Site__Platform__AWS dev f1c6590: no other address; finding V5 Low, no "Contact us" link at all (e2cfad3), sent to iam gen 9. All three cell agents have the rule.

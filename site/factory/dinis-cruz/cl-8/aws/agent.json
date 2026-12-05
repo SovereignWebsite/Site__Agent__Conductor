@@ -221,10 +221,10 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 6 ♻️ at ~247k; hand-over at the top of now.md; iam gen 9 not started (depth limit), with Dinis",
+  "state": "gen 7 ♻️ at ~375k; hand-over at the top of now.md",
   "waiting_on": "parent is cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, started by gen 11); it starts my successor at depth 1",
   "updated": "2026-12-05T12:02Z",
-  "successor": null,
+  "successor": "gen 8, to be started by cl-8.maestro gen 13 on briefs/cl-8.aws.conductor-gen-8.md",
   "generation": 7,
   "generations": [
     {
