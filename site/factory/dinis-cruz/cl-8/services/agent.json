@@ -17,7 +17,7 @@
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.services.conductor.md (5b0cf9f)",
   "map": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
   "plan": "plan.md",
-  "reports_to": "cl-8.maestro@dinis (gen 9, session_015gaHdea23VXAc4HqXZWMDB, root, depth 0; key Site__Agent__Maestro 7c0c85f)",
+  "reports_to": "cl-8.maestro@dinis (gen 10, session_015gaHddiUFxstPbF6ZtXsTS, depth 1)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.services.conductor-4.json (this repository, 9692e93)",
@@ -121,7 +121,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-05T11:50Z",
+  "updated": "2026-12-05T11:20Z",
   "predecessor": {
     "generation": 3,
     "session": "https://claude.ai/code/session_015gaHdaMWMk2T61jJ46G2Kz",

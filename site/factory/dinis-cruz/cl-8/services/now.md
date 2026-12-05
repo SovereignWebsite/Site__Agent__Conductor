@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:50Z: maestro gen 10; critic hand-over; template fix
+- Maestro is gen 10 (session_015gaHddiUFxstPbF6ZtXsTS, depth 1); start requests go there. Sent: research gen 3 (c320876) and critic gen 2 (team/critic/brief-critic-2.md at 69c8bce, signs critic-2). Examples gen 2 after its key-name fix.
+- Critic confirmed F-0013 must-fixes live (6ae7756). Audiogenius v2 with small fixes 20d56e8, sent to the critic.
+- Site gen 1 ceb1164: template shows request words only with "public_words": true, draft media only with sign-off.json or a publish_draft record; check.mjs fails otherwise. tools/check.mjs warns that F-0002, F-0003, F-0004, F-0011 publish media before sign-off: put to Dinis.
+
 ## 2026-12-05 12:45Z: recycles under way
 - Research gen 2 hand-over Site__Factory c320876 (restart.md; brief-research-3.md, signs research-3, read by me): sent to maestro gen 9 to start. Dinis asked research gen 2 ~11:10Z "have you published it?"; it answered with F-0011 live links and four questions (sign off; open to outside requests; first segment; scheduled ChatGPT partner); answers land in its session.
 - Examples gen 1 hand-over 9fb3490 (restart.md; brief-examples-2.md). Its prompt replaced gen 1's key file: asked for a numbered key (examples-2) before sending to the maestro. Harvest trigger trig_01AkpEFU6hq77ZDpLQvwND8v moves to gen 2.
