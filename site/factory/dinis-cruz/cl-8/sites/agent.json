@@ -14,7 +14,7 @@
     "session": "https://claude.ai/code/session_015gaHdeqbABeyUAz3Ef5d6b"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/2026-12-05__sites-showcase-cell.md (eda28a7)",
-  "reports_to": "cl-8.maestro@dinis (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b)",
+  "reports_to": "cl-8.maestro@dinis (gen 13, session_015gaHdeRjibrU8Y2JS4TZkA; key Site__Agent__Maestro f16f5d8)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.sites.conductor-2.json (57f9ce6)",
@@ -22,14 +22,14 @@
     "note": "A session key: it ends with this session."
   },
   "map": "map.md",
-  "state": "🟢 gen 2 working: round 4 (critic pass over the four previews, then ports at Dinis's yes per site)",
+  "state": "🟢 round 4 done (0997bc3); waiting on Dinis's yes to port sovereignwebsite.ai",
   "waiting_on": [
     {
-      "what": "price wording on the sites (beta, no price yet / Free for now / the £0, £50, £500 cards)",
+      "what": "yes per site to port, .ai first, and the eight .ai questions (port, Dima, hub people, PrompTugal, Agile Cells still, Factory link, price wording, look)",
       "who": "Dinis",
-      "since": "2026-12-05T11:40Z"
+      "since": "2026-12-05T12:25Z"
     }
   ],
-  "updated": "2026-12-05T12:05Z",
+  "updated": "2026-12-05T12:25Z",
   "sessions": "sessions.json"
 }
