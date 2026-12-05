@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:40Z: F-0013 contained; Suno takes; F-0012 cut v0.1
+- F-0013 page and reel 404 live (checked 11:14Z, lead again ~11:16Z); request.json words replaced by a neutral summary and redaction note; brief copy removed from sources/. Pages run for fc10155 failed; later run (4f27424) deployed the removal. History (b0ebac3, 9290706, Maestro 5e542b1) for Dinis.
+- Critic 03cbc53: NEEDS REVISION (privacy only); reel faithful (33 lines checked). Small fixes sent to the lead; "3-day free trial" to Dinis. Critic notes its urgent messages quoted the remarks (in transcripts only).
+- Suno (0271db5): 1 generation, 2 takes, 10 credits, no download: 45dc0cd2 (its pick), 4ea916bc (Site__Agent__Suno 531408f takes.md). To Dinis via maestro.
+- F-0012: Dinis's recording reached bookvault 11:03Z (39 s portrait). Agent that used the API found: conductor@book.the-ultimate-insider (SGit-AI__Website__Book__The-Ultimate-Insider d773345). Cut v0.1 and LinkedIn post v0.1 shown to Dinis in its session; held out of git (Site__Factory 4f27424 has build, models, flow, replicate only). Critic after his look.
+
 ## 2026-12-05 12:35Z: incident fix, ElevenLabs authorised, recycles
 - Audiogenius took the F-0013 page down and redacted the brief's words from request.json and sources/ (Site__Factory fc10155); reel kept in requests/F-0013/result. Critic review 03cbc53: needs revision (privacy on the live page); reel faithful. At 11:12Z the live URL still served the old page (deploy of fc10155 pending); lead asked to watch the Pages run and confirm 404.
 - Signed record cfd6bf7, records/2026-12-05__f0013-one-elevenlabs-take.json: .sig verifies against site/keys/cl-8.decisions.json (checked by me); dinis-direct (event 0d2ed082, 10:55:39Z). Passed to cl-8.higgsfield: one 60 s instrumental take.
