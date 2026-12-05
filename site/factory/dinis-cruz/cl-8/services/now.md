@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:50Z: F-0015 filed; delivery repositories to Dinis
+- Pipeline gen 1 vouched gen 2 (b0644e8, 7be0acf) and retired; archive asked.
+- Sgsend: key Site__Factory cbf08b5 (sha256:79630ba941482724), F-0015 filed 0903f69 (both verified by me): 43 claims, 71 quotes checked against 13 pages, unknowns listed. Questions for Dinis: seller name (The Cyber Boardroom Ltd at checkout vs SGraph AI Ltd footer), which version is "today" (dev v0.33.50, prod v0.28.0), no terms or privacy page linked.
+- Delivery repositories: Dinis's yes to creation in SovereignWeb-Site and the naming pattern (deliverable-repos.md section 5) still open; put to him via maestro gen 10 with the proposed Delivery__F-NNNN__<slug>.
+
 ## 2026-12-05 13:45Z: sgsend started
 - Pipeline gen 2 started by maestro gen 10: session_015gaHddWgqxy6hm3S6iQMDs (fe63f0a); start reported to cl-8.decisions gen 11.
 - Maestro gen 10 started cl-8.services.sgsend gen 1 (session_015gaHdeJi3tqqGV7rbTKotz) on d5e3c27; Send facts addendum sent to it; start reported to cl-8.decisions gen 11. Archived critic g1 and examples g1; research g2 held until Dinis answers its four F-0011 questions there.
