@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:39Z
+- dev fixed V1 to V3 (1e95643). Applied 0002 and 0003 locally; release 58 of 58; my suites 46 of 47 pass (1 not applicable). E-04 and E-12 rewritten to assert the fixes, E-15 added for V3. No open QA findings on v0.1.2. Next: L2 page tests when dev has pages; v0.1.2's in-memory server is now the real-like double the plan asked for.
+
 ## 2026-12-05 01:36Z
 - S-15: applied dev's v0.1.2 patch in a local clone; release tests 57 of 57; my suites (46 tests) 45 pass, 1 skip on v0.1.2; 32 pass, 14 skip on v0.1.1. Tests made server-aware (real-like vs v0.1.1 in-memory); new tests/secret-v012.test.mjs (E-01 to E-14). Review: ../cell/reviews/2026-12-05__client-v0-1-2__qa.md. F11 and F12 fixed in v0.1.2; new V1 (link key not checked, damaged link spends the view), V2 (past or over-long expiry accepted), V3 (400 not mapped); V4 withdrawn (spec already says raw key bytes; my C tests now use them).
 

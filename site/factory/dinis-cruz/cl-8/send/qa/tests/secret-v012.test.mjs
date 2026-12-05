@@ -65,12 +65,18 @@ T('E-03 H2 key check (security S-10): right key with spaces and line breaks pass
     } finally { await s.close() }
 })
 
-T('E-04 FINDING V1: a key that came in the link (keyTyped false) is not checked against the id, so a damaged H1 link spends the view before decryption fails', async () => {
+T('E-04 V1 fixed (dev 1e95643): a key from the link is checked against the id too; a damaged link (one key or id character changed) is EKEYMISMATCH with no request made and download_count 0', async () => {
     const { s, api } = await srv()
     try {
         const a = await send(api)
-        await assert.rejects(S.openSecret({ transfers: api, transferId: a.transferId, keyString: flip(a.keyString) }))
-        assert.equal((await api.info(a.transferId)).download_count, 1, 'records today\'s behaviour; QA asks for the check on every key (review V1)')
+        const id2 = (a.transferId[0] === 'a' ? 'b' : 'a') + a.transferId.slice(1)
+        const before = s.log.length
+        await assert.rejects(S.openSecret({ transfers: api, transferId: a.transferId, keyString: flip(a.keyString) }), e => e.code === 'EKEYMISMATCH' && /nothing was spent/.test(e.message))
+        await assert.rejects(S.openSecret({ transfers: api, transferId: id2, keyString: a.keyString }), e => e.code === 'EKEYMISMATCH')
+        assert.equal(s.log.length, before, 'no request')
+        assert.equal(await S.isSecretLink(a.transferId, a.keyString), true)
+        assert.equal(await S.isSecretLink(a.transferId, flip(a.keyString)), false)
+        assert.equal((await api.info(a.transferId)).download_count, 0)
     } finally { await s.close() }
 })
 
@@ -150,13 +156,26 @@ T('E-11 sendSecret refuses unlimited views, no expiry, and an empty secret; a se
     } finally { await s.close() }
 })
 
-T('E-12 FINDING V2: sendSecret accepts an expiry already in the past and one beyond 7 days (the page must bound it, or the module should)', async () => {
+T('E-12 V2 fixed (dev 1e95643): a past expiry, one beyond MAX_LIFETIME_MS (7 days) and more than MAX_VIEWS (10) views are refused; the limits themselves are accepted', async () => {
     const { s, api } = await srv()
     try {
-        const past = await send(api, { expiresAt: Date.now() - 1000 })
-        assert.equal((await S.readState(api, past.transferId)).state, 'expired', 'made already expired')
-        const far = await send(api, { expiresAt: Date.now() + 365 * DAY })
-        assert.equal((await S.readState(api, far.transferId)).state, 'ready')
+        assert.equal(S.MAX_VIEWS, 10); assert.equal(S.MAX_LIFETIME_MS, 7 * DAY)
+        await assert.rejects(send(api, { expiresAt: Date.now() - 1000 }), e => e.code === 'EEXPIRY')
+        await assert.rejects(send(api, { expiresAt: Date.now() + 8 * DAY }), e => e.code === 'EEXPIRY')
+        await assert.rejects(send(api, { maxDownloads: 11 }), e => e.code === 'EVIEWS')
+        const r = await send(api, { maxDownloads: 10, expiresAt: Date.now() + 7 * DAY - 60000 })
+        assert.equal((await S.readState(api, r.transferId)).viewsLeft, 10)
+        assert.equal(s.transfers.size, 1, 'refused ones made nothing on the server')
+    } finally { await s.close() }
+})
+
+T('E-15 V3 fixed (dev 1e95643): a kill with an empty secret reaches the server\'s 400 and maps to wrong-kill-secret; the secret is untouched', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        assert.equal((await S.killSecret({ transfers: api, transferId: r.transferId, deleteSecret: '' })).outcome, 'wrong-kill-secret')
+        assert.ok(s.log.some(l => /DELETE .* -> 400/.test(l)), 'the 400 came from the server')
+        assert.equal((await S.readState(api, r.transferId)).state, 'ready')
     } finally { await s.close() }
 })
 
