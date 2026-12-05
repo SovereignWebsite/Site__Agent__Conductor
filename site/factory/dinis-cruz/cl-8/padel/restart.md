@@ -7,6 +7,16 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
+## Handover from gen 9, written 12:05 UTC 5 Dec (context 359k, ♻️ now)
+- Gen 9: session_015gaHdanrMFsC7ojW4bCPYN, key b944809 (signing sha256:b70f753308afdd60). Gen 10 prompt: start-prompts/cl-8.padel.conductor-gen10.txt, asked of cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, verified). Gen 10 starts at depth 1, so it can start sessions itself again. Gen 9 vouches from its session.
+- FIRST RULE (role.md top): every public contact link or call to action uses agent@riskmandate.ai, "Contact us" (Dinis, sites' session, event 5f61d70d, 11:47:38Z, read at source). Relayed to all nine agents 11:58Z; collect their one-line answers; live-site changes need Dinis's yes on the exact version.
+- Cell now (all verified, key file only, against their own keys): richard-keeper g6 session_015gaHdcge6mPjm18HUdPNrj (key 2bb3f7a, joiner 6bdc64e; holds vault 5yxjm2l6 write key sealed by g5 9b54667; waits on Dinis); richard.padel g4 session_015gaHdbiNk8NjBJmntbmiVr (key f4dcac0, area 00db10d, merged by keeper); production g2 session_015gaHdapcGAXXGhEpFgwQUA (key 5a3611f; joiner not yet reported; holds); sound g2 session_015gaHdaUtrwouuMcSobpt3n (key 781b89f, joiner b3aa377; holds; SoundCloud keys wait on Dinis); studio g4 session_015gaHdcDRjmiJow8VpnfFiN; hub g2 session_015gaHdc7K91XkRiAPebnUUA (~136k); oscar g2 session_015gaHdcz2NV2ikbGRtZYxtM (~148k, title fixed); dima g2 session_015gaHdebAFpuvbp8m1V6Jkh (~177k); crm.padel g1 session_015gaHddwycBDMoA4tbDqXAW (~222k at 01:15Z: next to recycle; write start-prompts/cl-8.crm.padel-gen2.txt from cl-8.padel.dima-gen2.txt and its hand-over).
+- Archived by gen 9 after verified vouches: richard.padel g3, keeper g5, production g1, sound g1 (titles link successors). Maestro gens 8 to 11 retired; key vault az8kh7ke (maestro) holds 5yxjm2l6 write key and production g1's three SG/Send tokens.
+- Key rule answers: hub, oscar, dima, crm.padel, richard.padel g3 all "none".
+- Open with Dinis: reel to Instagram (his or Richard's call); test B (AI-animated Richard) stays out; keeper g6's open asks (top bar balance, brand page needs RB.zip, Q3 contact route, Q4 clips, reel file git or vault); SoundCloud keys; reel-edit dip.
+- Lesson: check context_usage at each turn start with get_session; gen 9 went from 187k to 359k unnoticed while relaying. Do it every turn.
+- check.sh red only on root site/index.html (not ours; routed to conductor.b by decisions).
+
 ## Handover from gen 8, final update 01:05 UTC 5 Dec (context 319k, ♻️ now)
 - Gen 8: session_015gaHdcyoy1M3UswcUBDz3C, key 092a28d (signing sha256:f95bc2ab7d93bb9a). Gen 9 prompt: start-prompts/cl-8.padel.conductor-gen9.txt, asked of cl-8.maestro. Gen 8 vouches from its session.
 - REEL DONE: v0.11 published on Richard's site (Site__Sport__Padel__Richard 500773b, keeper-5, verified; mp4 sha256 336e2d80...4eb6) on Dinis's yes read at source (keeper session event b6774a20, 00:49:56Z, which also said "commit the file"). Master 88 MB with Dinis and keeper outside git. Instagram posting waits on Dinis's yes (studio gen 4). Test B (AI-animated Richard) stays out unless the keeper records his explicit yes.
