@@ -15,7 +15,7 @@
     "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
     "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: cell/starts/cl-8.send.synthetic.md"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh; gen 3 retired, a24f4a7)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.synthetic.json (this repository, 48bfb87)",
@@ -59,5 +59,5 @@
       "since": "2026-12-05T01:21Z"
     }
   ],
-  "updated": "2026-12-05T01:25Z"
+  "updated": "2026-12-05T12:06Z"
 }

@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05T12:06Z
+- Conductor is now gen 4 (session_015gaHddgtGLrYuDsywAiHYh); reporting there.
+- Contact rule and disclosure hold put at the top of role.md. From now on, weakness findings about the live SG/Send go to the conductor by message only; existing files left as they are.
+- S-7 and S-12 still in review. Next: the designer's v0.2 screens (S-13), then the UI.
+
 ## 2026-12-05T01:25Z
 - S-12 (conductor, 01:25Z): walked H1 and H2 as spec v0.2 describes, on v0.1.1 and the in-memory API (walk/walk-v0-2.mjs). Review v3: H2 key check and envelope padding work; new V1 (pad the whole envelope: send() leaks the note's length), V2 (Reveal can fail after S4: re-read info), V3 (trim pasted keys), V4 (H2 derivation bytes ambiguous). Board S-12 to review.
 - Next: the designer's v0.2 screens (S-13), then the UI.

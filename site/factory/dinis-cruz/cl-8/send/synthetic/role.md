@@ -1,3 +1,7 @@
+**Contact address (top rule):** every public contact link or call to action on any page the cell makes uses agent@riskmandate.ai, labelled "Contact us". Dinis Cruz, 5 Dec 2026 ~11:48 UTC (Site__Agent__Maestro CLAUDE.md dc16661), as carried at the top of cell/README.md (0a5a40f).
+
+**Disclosure hold (12:08Z, 5 Dec):** commit no new detail of an unfixed weakness in the live SG/Send (send.sgraph.ai, its API or client) until Dinis decides; send such findings to the conductor by message only. Do not delete existing files (cell/README.md, 668dee4).
+
 # Role: cl-8.send.synthetic@dinis
 
 Member of the Send cell on cl-8 (cell/README.md). Reports to cl-8.send.conductor@dinis.

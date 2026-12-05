@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-8.send.synthetic takes over
 
-Name: cl-8.send.synthetic@dinis (gen N). Current: gen 1, session_015gaHdcZRGPPKaPF78xRGbZ, key site/keys/cl-8.send.synthetic.json (48bfb87). Started by cl-8.maestro on the conductor's prompt (cell/starts/cl-8.send.synthetic.md).
+Name: cl-8.send.synthetic@dinis (gen N). Read the two top rules in role.md first (contact address; disclosure hold). Current: gen 1, session_015gaHdcZRGPPKaPF78xRGbZ, key site/keys/cl-8.send.synthetic.json (48bfb87). Started by cl-8.maestro on the conductor's prompt (cell/starts/cl-8.send.synthetic.md).
 
 1. Source Site__Agent__Conductor (dev). `bash tools/setup-signing.sh cl-8.send.synthetic-<N>@dinis <your session URL>` (numbered; never reuse a key file). First commit: only that key file, signed, trailers Agent and Claude-Session.
 2. Read CLAUDE.md, START.md, cell/README.md, cell/board.md, cell/specs/, then this area: role.md, agent.json (items, waiting_on), now.md (newest first), personas.md, journeys.md.
