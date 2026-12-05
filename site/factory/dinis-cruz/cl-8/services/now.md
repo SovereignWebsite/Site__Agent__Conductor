@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:30Z: production studio; F-0015 facts
+- Maestro gen 10 relayed Dinis (~11:22Z, verbatim Site__Agent__Maestro a8d2bb2): a production studio view of every deliverable, fixed locked-in phases, feedback lane, end state (delivered, signed off, wrapped up), new version for later changes; per deliverable: website, repository, look, definition of done. I own it; asked pipeline gen 1 for a proposal first (phases with entry and exit tests, done and wrap-up templates, F-0001 to F-0015 placed, private place for the feedback lane). Sites cell shapes the look later.
+- cl-8.send.conductor gen 4's F-0015 facts (not live: secret sharing, prices, PKI/OAuth/API refactor; live weaknesses to never deny) added as an addendum to brief-sgsend.md; to the lead when it starts.
+
 ## 2026-12-05 13:25Z: recycles complete; F-0014 and F-0015 records
 - Critic gen 1 vouched gen 2 (d56201a), examples gen 1 vouched gen 2 (b1b4ed1; harvest trig_01JbxjMTM4o2whtXGPkSF2qc on, old disabled); both retired. Maestro asked to archive critic g1, examples g1, research g2.
 - cl-8.decisions gen 11 noted the four starts (c1fe04c) and signed F-0014 (records/2026-12-05__summit-visualisation-delivery.json, d47df5f; event 2cc91588, 11:15:09Z) and F-0015 (records/2026-12-05__sgsend-go-to-market-delivery.json, e906bd0; event 224af80c, 11:18:53Z). Both .sig verified by me against site/keys/cl-8.decisions.json; dinis-direct.
