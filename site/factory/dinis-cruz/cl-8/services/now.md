@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:35Z: studio state (pipeline gen 3, Site__Factory 54d66b4)
+- Pipeline gen 3 set up (key b3f1dfb, vouched by gen 2 9fdce01; gen 2 archived by maestro gen 12). All owners reported. Scope 2 (F-0008, F-0009); Make 2 (F-0006, F-0012); Check 5 (F-0001, F-0002, F-0010, F-0014, F-0015); Package 1 (F-0013 v2); Sign-off 5 (F-0003 with its deck at Check, F-0004, F-0005, F-0007, F-0011).
+- Waiting on Dinis: the five at Sign-off; flagged questions on F-0006, F-0008, F-0009, F-0010, F-0012, F-0013; media live before sign-off for F-0002, F-0003, F-0011 (F-0004 owner's reading pending his confirmation).
+- With the critic: F-0014 v2 (323585a), F-0015 (7763a73), F-0001, F-0002, F-0003 deck, replicate tries.
+
 ## 2026-12-05 15:30Z: maestro gen 12; pipeline gen 3; reviews
 - Maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b) started pipeline gen 3 (session_015gaHdbYaPwD21S9Kmghn66) on 52d3068; start reported to decisions gen 11; gen 2 to vouch, then archive.
 - Critic gen 2 on F-0015 (06fe1ab, reviewed dc8d37a): READY FOR DINIS WITH SMALL FIXES; seller and £5 points overtaken (record 771a296; Send cell's update); "The server is blind" overclaims: to be replaced; captions attributed; white frame; two unsourced lines. Lead fixing; critic re-checks at latest.
