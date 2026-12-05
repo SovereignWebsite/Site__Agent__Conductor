@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "gen 2 replaces gen 1 (session_015gaHdau1wC43cgN1Ns3JUv, context 310k; hand-over a57ca66)",
+  "change": "gen 3 replaces gen 2 (session_015gaHdehBtWCnuykqLcSiot, context ~250k; hand-over e6f5ffa)",
   "agent": "cl-8.send.conductor@dinis",
   "account": "cl-8",
   "cell": "Send",
-  "session": "https://claude.ai/code/session_015gaHdehBtWCnuykqLcSiot",
-  "at": "2026-12-04T13:28Z",
+  "session": "https://claude.ai/code/session_015gaHdcoWbDKw6qbj3Mqn3g",
+  "at": "2026-12-05T00:45Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "a7d831c",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' a7d831c",
-        "out": "cl-8.send.conductor-2@dinis"
+        "commit": "dd8d9cb",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' dd8d9cb",
+        "out": "cl-8.send.conductor-3@dinis"
       },
-      "note": "Session title: 🟢 ▶️ 🧭 cl-8.send.conductor@dinis (gen 2). Key name cl-8.send.conductor-2@dinis."
+      "note": "Session title: 🟢 ▶️ 🧭 cl-8.send.conductor@dinis (gen 3). Key name cl-8.send.conductor-3@dinis."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdehBtWCnuykqLcSiot",
+        "url": "https://claude.ai/code/session_015gaHdcoWbDKw6qbj3Mqn3g",
         "path": "site/factory/dinis-cruz/cl-8/send/agent.json"
       },
-      "note": "Generation 2. Predecessor gen 1, session_015gaHdau1wC43cgN1Ns3JUv."
+      "note": "Generation 3. Predecessor gen 2, session_015gaHdehBtWCnuykqLcSiot."
     },
     {
       "group": "identity",
@@ -41,11 +41,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.send.conductor-2.json",
-        "commit": "a7d831c",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.send.conductor-2.json"
+        "path": "site/keys/cl-8.send.conductor-3.json",
+        "commit": "dd8d9cb",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.send.conductor-3.json"
       },
-      "note": "fingerprint sha256:657e86e8c8753bb6, signing sha256:3d42edf214aefae5. A session key."
+      "note": "fingerprint sha256:c62997af174c4b90, signing sha256:677d2e2d6ca90119. A session key."
     },
     {
       "group": "identity",
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "a7d831c",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit a7d831c",
-        "out": "Good \"git\" signature for cl-8.send.conductor-2@dinis"
+        "commit": "dd8d9cb",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit dd8d9cb",
+        "out": "Good \"git\" signature ... ECDSA key SHA256:FR96yqgPTb+Kh2sOtrsCykeIH3C4X8gwml5iiyeWr4c"
       },
       "note": ""
     },
@@ -105,7 +105,7 @@
       "evidence": {
         "path": "site/factory/dinis-cruz/cl-8/send/agent.json"
       },
-      "note": "reports_to cl-8.maestro@dinis (gen 4); conductor of the Send cell on cl-8."
+      "note": "reports_to cl-8.maestro@dinis (gen 8); conductor of the Send cell on cl-8."
     },
     {
       "group": "mandate",
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@a7d831c",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@dd8d9cb",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@a7d831c"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@dd8d9cb"
           }
         ]
       },
@@ -184,10 +184,10 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "commit": "a7d831c",
+        "commit": "dd8d9cb",
         "tool": "source repository at creation"
       },
-      "note": "Site__Agent__Conductor push (pushed 9b15d58). Site__Agent__Maestro, Site__Agent__Decisions, Site__Agent__ABP read by clone. No refusals."
+      "note": "Site__Agent__Conductor push (pushed dd8d9cb). Site__Agent__Maestro, Site__Agent__Decisions read by clone. No refusals."
     },
     {
       "group": "access",
@@ -199,7 +199,7 @@
         "tool": "session tool list",
         "result": "Claude Docs and Google Drive connectors attached"
       },
-      "note": "Claude Docs and Google Drive connectors attached; none granted to me for this work, none used."
+      "note": "Claude Docs, Google Drive and other connectors attached; none granted to me for this work, none used."
     },
     {
       "group": "access",

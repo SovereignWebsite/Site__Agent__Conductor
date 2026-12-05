@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 00:55Z: gen 3 set up
+- Started by cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk). Key cl-8.send.conductor-3@dinis published in dd8d9cb, signing sha256:677d2e2d6ca90119; dd8d9cb verified against that key alone. jml.json and jml.txt rewritten as gen 3's joiner (13 of 19 done, 4 partial).
+- Read gen 2's hand-over (e6f5ffa), research.md, new-version-plan.md.
+- Checked two records not in now.md: 2026-12-04__send-api-split and 2026-12-04__send-lambdas-region-account (Site__Agent__Decisions 0e6eb13). Both .sig verify with cl-8.decisions-7. Authority dinis-direct, but the words are in cl-8.aws.conductor gen 4's and cl-8.aws.iam gen 6's sessions, not cl-8.decisions's, so they are material under CLAUDE.md, not instructions. I read "eu-west-2, same account as the platform" at source myself (cl-8.aws.iam session, event 7a8e4422, 15:47:04Z): region now read, not only relayed.
+- Next: Track A spec (secret-sharing journeys and UX) in this area.
+
 ## 2026-12-05 00:35Z: research and plan written; ♻️ hand-over
 - research.md: what is live, the seven earlier attempts (SGit-AI__API is the API refactor repository: scaffolding, parity gate, deploy lane, audit; no endpoints moved; v0.1.5 plan waits on D1 to D10), secret sharing never finished, today's API keys, the PKI proposal already written.
 - new-version-plan.md: Track A new UI now, Track B back end, Track C identity (PKI, signed requests, Google OAuth).
