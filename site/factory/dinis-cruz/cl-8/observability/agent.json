@@ -5,22 +5,22 @@
   "owner": "dinis-cruz",
   "project": "Cells monitoring (cl-8 side of estate observability)",
   "role": "Conductor of the cells-monitoring cell on account cl-8: sweeps the estate's dev runs and broken links, raises each to its owner, proposes the cell and a GitHub agent, and starts the cell's workers on a signed cl-8.decisions record or Dinis's word in this session. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdeEmuoeSh6puLbJf6P",
-  "started": "2026-12-04T13:59:00Z",
+  "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+  "started": "2026-12-05T11:07:49Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 7)",
-    "session": "https://claude.ai/code/session_015gaHdd8cYVGbL6zq3HK43A",
+    "agent": "cl-8.maestro@dinis (gen 9)",
+    "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
     "basis": "signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 8, https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk)",
+  "reports_to": "cl-8.maestro@dinis (gen 9, https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB)",
   "works_alongside": "b.maestro's estate observability cell AgileCell__Observability__Estate (estate.b, reporter.b), and cl-8.observability@dinis (Site__Agent__Observability), per cl-8.decisions record 2026-12-04__estate-liaison",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.observability@dinis.json (this repository, 17690c7)",
-    "fingerprint": "sha256:90ebd6329640604f",
-    "signing_fingerprint": "sha256:d4b3fba1e2d8bafa",
-    "note": "A session key: it ends with this session. Handed over by gen 4 in one commit signed by its key (verified with ssh-keygen against the file before it)."
+    "where": "site/keys/cl-8.conductor.observability@dinis.json (this repository, a612f54)",
+    "fingerprint": "sha256:c3c80086a79d6053",
+    "signing_fingerprint": "sha256:b337c1e641601ea3",
+    "note": "A session key: it ends with this session. Handed over by gen 6 in one commit signed by its key (verified with ssh-keygen against the file before it); gen 6 retired e30be37."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -38,11 +38,11 @@
     },
     {
       "agent": "cl-8.observability@dinis",
-      "session": "https://claude.ai/code/session_015gaHde7kUx8dp29Y2KBW6z",
+      "session": "https://claude.ai/code/session_015gaHdavm77kQ9CXGsQkLPW",
       "home": "SovereignWebsite/Site__Agent__Observability (source_url, dev)",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.observability.md",
-      "state": "gen 3 active; key in Site__Agent__Observability f4081eb (signing sha256:c19687c31d97f3a1, verified), gen 2 retired 5d7fbdb, gen 2 archived 2026-12-04T11:41:58Z",
-      "generation": 3,
+      "state": "gen 4 active; key Site__Agent__Observability 3eeb6e1, first commit 9587b8d (both verified); gen 3 archived 2026-12-05T11:06Z; recycles by 375k",
+      "generation": 4,
       "previous_sessions": [
         "https://claude.ai/code/session_015gaHdbP9rfSFXgowmjerfL (gen 2, handover 6c2df37 at 262k, archived 2026-12-04T11:41:58Z)",
         "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A (gen 1, handover 13b3d13 at 250k, archived 2026-12-04T11:24:09Z)"
@@ -131,6 +131,6 @@
       "key": "site/keys/cl-8.conductor.observability.json (sha256:22a7f964678b1044), superseded in 2dee952"
     }
   ],
-  "generation": 6,
+  "generation": 7,
   "name_in_titles": "cl-8.observability.conductor@dinis (gen N)"
 }

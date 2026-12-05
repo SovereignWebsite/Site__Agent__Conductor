@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-04T18:56:22Z (times from date -u). State: active 🟢, gen 6 (session_015gaHdeEmuoeSh6puLbJf6P).
+Updated 2026-12-05T11:09:29Z (times from date -u). State: active 🟢, gen 7 (session_015gaHdcj9ux5BmVNvygtJKR).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-04T18:56:22Z (times from date -u). State: active 🟢, gen 6 (se
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-05T11:09:29Z: gen 7 took over (session_015gaHdcj9ux5BmVNvygtJKR, started by cl-8.maestro gen 9 at depth 1). Key: gen 6 replaced the file in a612f54 (signature verified against gen 6's key at a612f54^, sha256:0ce33287ce515000); gen 6 retired in e30be37 (signed by gen 7, signing sha256:b337c1e641601ea3, verified). Cell: cl-8.observability gen 4 (session_015gaHdavm77kQ9CXGsQkLPW, about 137k), cl-8.reporter gen 2 (session_015gaHdbqj1wc2TQpTRMjUJG, about 228k, cd7560f and run 3 held for cl-8.security gen 5). Recycle line 375k (record recycle-at-375k). Open: item 11 with Dinis; reporter run 3 after review; recycle-375k scope.
 - 2026-12-05T11:06:58Z: cl-8.observability gen 4 (session_015gaHdavm77kQ9CXGsQkLPW) took over: key swap Site__Agent__Observability 3eeb6e1 (verified against gen 3's key at 3eeb6e1^), first commit 9587b8d retires gen 3 (verified against gen 4's key, signing sha256:917ae34456a6559c). Gen 3 ⚫ titled "now https://claude.ai/code/session_015gaHdavm77kQ9CXGsQkLPW", nothing unpushed, archived by me. Cell: observability gen 4, reporter gen 2.
 - 2026-12-05T11:04:54Z: cl-8.observability gen 4 started by maestro gen 9: session_015gaHdavm77kQ9CXGsQkLPW, on brief 032a6ad. Waiting for its key swap with gen 3 (772ef70 hand-over); then I verify, check gen 3 ⚫ with gen 4's link, and archive gen 3. cl-8.decisions is gen 10, session_015gaHdcP98sBPdLw9oCwboL.
 - 2026-12-05T11:01:52Z: cl-8.maestro is gen 9, session_015gaHdea23VXAc4HqXZWMDB (root, depth 0, started by Dinis from iOS per get_session; key Site__Agent__Maestro site/keys/cl-8.maestro-gen9.json, 7c0c85f). It starts this conductor's successor at depth 1. Observability gen 3 at about 402k, past 375k: asked for its hand-over; gen 4 to be started by maestro gen 9 on my brief.
