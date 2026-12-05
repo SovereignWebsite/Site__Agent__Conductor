@@ -154,14 +154,17 @@
           "retired": "fee71da",
           "joiner": "5e8dc7c (verify.mjs 0 failed)",
           "to": "2026-12-05T01:2xZ",
-          "left": "about 284k tokens; hand-over Site__Agent__AWS 80fb579, key superseded 9fb58bf; to archive after gen 9's checks"
+          "left": "about 284k tokens; hand-over Site__Agent__AWS 80fb579, key superseded 9fb58bf; to archive once its Site__Platform__AWS pushes and key mark there are done"
         },
         {
           "gen": 9,
           "session": "https://claude.ai/code/session_015gaHdb5M2uY7U4jBUuU7J7",
           "from": "2026-12-05T01:20Z",
           "started_by": "cl-8.maestro gen 8 (for conductor gen 6, at depth 8)",
-          "prompt": "briefs/cl-8.aws.iam-gen-9.md (c5a954f)"
+          "prompt": "briefs/cl-8.aws.iam-gen-9.md (c5a954f)",
+          "key": "Site__Agent__AWS a358661 (signing sha256:48ab6ad947ce2206; Owner override; verified locally)",
+          "retired": "0465a5f (gen 8 superseded 9fb58bf)",
+          "joiner": "cbd0f81 (verify.mjs 0 failed)"
         }
       ]
     },
