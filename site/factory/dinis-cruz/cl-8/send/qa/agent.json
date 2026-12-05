@@ -56,7 +56,7 @@
       "review": "../cell/reviews/2026-12-05__client-v0-1-2__qa.md"
     }
   ],
-  "state": "S-15 QA half done: v0.1.2 candidate with dev fixes, 46 of 47 pass (1 not applicable), V1 to V3 fixed, no open QA findings; S-5, S-11 in review",
+  "state": "S-15 re-checked with the secret link mark (0004): 53 of 54 pass on v0.1.2 (1 not applicable); minor M1 only; S-5, S-11 in review",
   "waiting_on": [
     {
       "what": "dev pages and a real-like API double (v0.1.2 server now is one) for L2; designer S-13; conductor folding reviews",
@@ -64,5 +64,5 @@
       "since": "2026-12-05T01:20Z"
     }
   ],
-  "updated": "2026-12-05T01:39Z"
+  "updated": "2026-12-05T01:42Z"
 }

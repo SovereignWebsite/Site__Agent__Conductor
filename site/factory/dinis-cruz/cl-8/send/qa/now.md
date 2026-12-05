@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:42Z
+- dev's secret link mark (0004, 61fbbbe): release 59 of 59; my suites 53 of 54 pass (1 not applicable). Added G-01 to G-07. Read send.sgraph.ai's v0.4.0 open page code: a marked link becomes transfer id "s1", info 404, "not found", no download (plan 2.5a check). Minor M1: an encoded or upper-case mark falls to the file path's "unknown" message (nothing spent).
+
 ## 2026-12-05 01:39Z
 - dev fixed V1 to V3 (1e95643). Applied 0002 and 0003 locally; release 58 of 58; my suites 46 of 47 pass (1 not applicable). E-04 and E-12 rewritten to assert the fixes, E-15 added for V3. No open QA findings on v0.1.2. Next: L2 page tests when dev has pages; v0.1.2's in-memory server is now the real-like double the plan asked for.
 

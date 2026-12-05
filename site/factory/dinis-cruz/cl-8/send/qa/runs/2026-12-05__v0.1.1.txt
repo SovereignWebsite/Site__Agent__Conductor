@@ -1,57 +1,64 @@
-# cl-8.send.qa: tests/*.test.mjs on v0.1.1, 2026-12-05T01:39Z, node v22.23.5
+# cl-8.send.qa: tests/*.test.mjs on v0.1.1, 2026-12-05T01:42Z, node v22.23.5
 # release: SGit-AI__Website__Send__API 1c9056b
-✔ A-01 info never counts as a view: ten info calls leave download_count 0 (previewer safety, spec 6.1) (56.589585ms)
-✔ A-02 defaults: 1 view, about 24 hours, auto_delete on (spec 3.3); real-like servers show it as status exhausted after the view (16.333387ms)
-✔ A-03 reveal returns the secret and the note from inside the envelope; the note never reached the server (13.973979ms)
-✔ A-04 one view: the second reveal is refused (EGONE, 410) and info says download_count 1 of 1 (17.042613ms)
-✔ A-05 three views: the fourth is refused; info gives the count the page shows as "N views left" (16.317724ms)
-✔ A-06 expiry: after expires_at, info still answers (so the page can say "Expired") and reveal is EGONE (460.446562ms)
-✔ A-07 kill: with the delete secret the transfer goes; reveal is ENOTFOUND (404); info is a tombstone "deleted" on real-like servers, 404 on the v0.1.1 in-memory one (8.79437ms)
-✔ A-08 IN-MEMORY ONLY: after a kill, info gives the same 404 as an id that never existed (the real API 522192c keeps a tombstone, status "deleted") (8.769684ms)
-✔ A-09 kill with a wrong secret is refused (403) and the secret still opens (7.344753ms)
-✔ A-10 kill without the access token: refused (EAUTH) on the v0.1.1 in-memory server; works on real-like servers, as 522192c checks only the delete secret (8.339527ms)
-✔ A-11 two channels (H2): the link without its key parses as link-only, and receive without the key asks for it (EKEY) before any download (5.379069ms)
-✔ A-12 wrong key: the view is spent and decryption fails (EDECRYPT); the page must warn before Reveal in H2 (8.539935ms)
-✔ A-13 friendly token (H3): the token alone opens it; reuse of the same token is refused at create (359.152408ms)
-✔ A-14 FINDING: a friendly token's transfer id is public arithmetic, so anyone can poll info for a guessed token without the ciphertext (online enumeration; for security S-6) (111.839894ms)
-✔ A-15 nothing secret in any request: the server log has methods, paths and statuses only; no key, token, delete secret or plaintext (7.635165ms)
-✔ A-16 the payload on the server is ciphertext: it does not contain the secret or the note (4.933596ms)
-✔ A-17 a link with a malformed fragment parses as unknown and never throws (S4 error state) (0.257798ms)
-﹣ E-01 sizes: the server sees a bucket size and application/octet-stream; different secrets and notes in one bucket store the same size (QA F11 fixed) (0.84189ms) # SKIP
-﹣ E-02 round trip: text with new lines, Unicode and emoji, and the note, come back exactly (0.142381ms) # SKIP
-﹣ E-03 H2 key check (security S-10): right key with spaces and line breaks passes; one character changed, another secret's key, short and empty keys refused; no request made; download_count 0 (0.07152ms) # SKIP
-﹣ E-04 V1 fixed (dev 1e95643): a key from the link is checked against the id too; a damaged link (one key or id character changed) is EKEYMISMATCH with no request made and download_count 0 (0.066729ms) # SKIP
-﹣ E-05 readState never downloads: ten reads leave download_count 0 (previewer safety) (0.064851ms) # SKIP
-﹣ E-06 state table on the matched server: ready, viewed, deleted, expired, not found, offline (0.063612ms) # SKIP
-﹣ E-07 viewed then expired reads as viewed, not expired (QA F12 fixed) (0.093935ms) # SKIP
-﹣ E-08 kill outcomes: killed, then already-gone; wrong kill secret; not found; and the kill works with no access token (0.05818ms) # SKIP
-﹣ E-09 kill of a transfer made without a delete secret maps to not-revocable (409 on the real API) (0.189676ms) # SKIP
-﹣ E-10 links (security test 4): the share link has no delete secret, the kill link has no key; neither parses as the other (0.28645ms) # SKIP
-﹣ E-11 sendSecret refuses unlimited views, no expiry, and an empty secret; a secret too long for 64 KiB is ETOOLARGE (0.104844ms) # SKIP
-﹣ E-12 V2 fixed (dev 1e95643): a past expiry, one beyond MAX_LIFETIME_MS (7 days) and more than MAX_VIEWS (10) views are refused; the limits themselves are accepted (0.058575ms) # SKIP
-﹣ E-15 V3 fixed (dev 1e95643): a kill with an empty secret reaches the server's 400 and maps to wrong-kill-secret; the secret is untouched (0.036382ms) # SKIP
-﹣ E-13 nothing secret in the server log: no key, delete secret, access token, secret text or note (0.034251ms) # SKIP
-﹣ E-14 the module's id equals an independent derivation (Node crypto, label then the 32 raw key bytes), for 20 secrets (0.034473ms) # SKIP
-✔ B-01 v0.1.1 send() reports file_size_bytes as the exact length of the bytes passed: the page must pad before send(), or the server learns the length (52.040429ms)
-✔ B-02 FINDING: padding only the secret leaves the note (and any meta) outside the padding; the stored ciphertext size then reveals the note length (17.312163ms)
-✔ B-03 the fix: pad the whole envelope (meta and secret) to the bucket; two secrets with different notes and lengths in one bucket store the same size (21.40044ms)
-✔ B-04 content type: send() sends application/octet-stream unless told otherwise, so info does not say "secret" (17.500246ms)
-✔ C-01 H2: the right key matches the link id and opens the secret (11.237895ms)
-✔ C-02 H2: a wrong well-formed key, a key with one character changed, and a malformed key are all refused before any download (download_count 0) (6.231686ms)
-✔ C-03 H2: a link whose id was altered refuses even the right key ("this key does not match this link"), with no download (4.878502ms)
-✔ C-04 H2: the derived id fits the real API's client-chosen id rule (^[a-f0-9]{12}$, Routes__Transfers.py create) (6.476348ms)
-✔ D-01 each real status maps to its screen (0.382889ms)
-✔ D-02 viewed without auto_delete: status stays "completed" but downloads_remaining 0 means S7 (0.304284ms)
-✔ D-03 unlimited views: the real API returns downloads_remaining 0 when max_downloads is 0, which must not read as viewed (0.070475ms)
-✔ D-04 deleted wins over expired and viewed (a kill is the sender's act and says so) (0.04755ms)
-✔ D-05 FINDING (spec order): a secret viewed and then past its expiry shows S8 "expired", not S7 "already viewed", so the person is not told it was read (0.057438ms)
-✔ D-06 a spent secret: the v0.1.1 in-memory info falls through to S4 (no status exhausted, no downloads_remaining), why L2 needs a real-like double; on a real-like server it is S7 (10.872396ms)
-✔ C-05 security S-10 conditions: (1) one character changed is refused with no request at all; (2) a key from another H2 secret is refused; (3) the id the server holds equals the derivation and is 12 lowercase hex (8.445106ms)
-ℹ tests 47
+✔ A-01 info never counts as a view: ten info calls leave download_count 0 (previewer safety, spec 6.1) (57.296919ms)
+✔ A-02 defaults: 1 view, about 24 hours, auto_delete on (spec 3.3); real-like servers show it as status exhausted after the view (13.109458ms)
+✔ A-03 reveal returns the secret and the note from inside the envelope; the note never reached the server (14.299075ms)
+✔ A-04 one view: the second reveal is refused (EGONE, 410) and info says download_count 1 of 1 (17.205374ms)
+✔ A-05 three views: the fourth is refused; info gives the count the page shows as "N views left" (15.690041ms)
+✔ A-06 expiry: after expires_at, info still answers (so the page can say "Expired") and reveal is EGONE (462.862223ms)
+✔ A-07 kill: with the delete secret the transfer goes; reveal is ENOTFOUND (404); info is a tombstone "deleted" on real-like servers, 404 on the v0.1.1 in-memory one (13.268358ms)
+✔ A-08 IN-MEMORY ONLY: after a kill, info gives the same 404 as an id that never existed (the real API 522192c keeps a tombstone, status "deleted") (12.854008ms)
+✔ A-09 kill with a wrong secret is refused (403) and the secret still opens (10.797886ms)
+✔ A-10 kill without the access token: refused (EAUTH) on the v0.1.1 in-memory server; works on real-like servers, as 522192c checks only the delete secret (11.980773ms)
+✔ A-11 two channels (H2): the link without its key parses as link-only, and receive without the key asks for it (EKEY) before any download (8.168012ms)
+✔ A-12 wrong key: the view is spent and decryption fails (EDECRYPT); the page must warn before Reveal in H2 (13.053288ms)
+✔ A-13 friendly token (H3): the token alone opens it; reuse of the same token is refused at create (345.047319ms)
+✔ A-14 FINDING: a friendly token's transfer id is public arithmetic, so anyone can poll info for a guessed token without the ciphertext (online enumeration; for security S-6) (121.469708ms)
+✔ A-15 nothing secret in any request: the server log has methods, paths and statuses only; no key, token, delete secret or plaintext (9.676737ms)
+✔ A-16 the payload on the server is ciphertext: it does not contain the secret or the note (6.234762ms)
+✔ A-17 a link with a malformed fragment parses as unknown and never throws (S4 error state) (0.375435ms)
+﹣ E-01 sizes: the server sees a bucket size and application/octet-stream; different secrets and notes in one bucket store the same size (QA F11 fixed) (0.89977ms) # SKIP
+﹣ E-02 round trip: text with new lines, Unicode and emoji, and the note, come back exactly (0.16874ms) # SKIP
+﹣ E-03 H2 key check (security S-10): right key with spaces and line breaks passes; one character changed, another secret's key, short and empty keys refused; no request made; download_count 0 (0.072497ms) # SKIP
+﹣ E-04 V1 fixed (dev 1e95643): a key from the link is checked against the id too; a damaged link (one key or id character changed) is EKEYMISMATCH with no request made and download_count 0 (0.066845ms) # SKIP
+﹣ E-05 readState never downloads: ten reads leave download_count 0 (previewer safety) (0.07262ms) # SKIP
+﹣ E-06 state table on the matched server: ready, viewed, deleted, expired, not found, offline (0.074681ms) # SKIP
+﹣ E-07 viewed then expired reads as viewed, not expired (QA F12 fixed) (0.063403ms) # SKIP
+﹣ E-08 kill outcomes: killed, then already-gone; wrong kill secret; not found; and the kill works with no access token (0.055439ms) # SKIP
+﹣ E-09 kill of a transfer made without a delete secret maps to not-revocable (409 on the real API) (0.212494ms) # SKIP
+﹣ E-10 links (security test 4): the share link has no delete secret, the kill link has no key; neither parses as the other (0.25691ms) # SKIP
+﹣ E-11 sendSecret refuses unlimited views, no expiry, and an empty secret; a secret too long for 64 KiB is ETOOLARGE (0.12575ms) # SKIP
+﹣ E-12 V2 fixed (dev 1e95643): a past expiry, one beyond MAX_LIFETIME_MS (7 days) and more than MAX_VIEWS (10) views are refused; the limits themselves are accepted (0.049842ms) # SKIP
+﹣ E-15 V3 fixed (dev 1e95643): a kill with an empty secret reaches the server's 400 and maps to wrong-kill-secret; the secret is untouched (0.037661ms) # SKIP
+﹣ E-13 nothing secret in the server log: no key, delete secret, access token, secret text or note (0.038185ms) # SKIP
+﹣ E-14 the module's id equals an independent derivation (Node crypto, label then the 32 raw key bytes), for 20 secrets (0.034403ms) # SKIP
+﹣ G-01 round trip: secretLinks makes #s1/<id>/<key> (H1) and #s1/<id> (H2); parseSecretLink gives back the id and the key or null; works after a query string (0.03384ms) # SKIP
+﹣ G-02 damaged: every near miss that starts with s1/ is { damaged: true }, never the file path (my own list, beside dev's) (1.105428ms) # SKIP
+﹣ G-03 unmarked and foreign shapes are null (file path): a file link, a friendly token, a vault key, empty (0.05791ms) # SKIP
+﹣ G-04 FINDING M1 (minor): a mark whose "/" was percent-encoded by a chat app or mail gateway (#s1%2F...) is not seen as marked; it falls to the file path, where v0.1.1's parseFragment reads it as unknown, so nothing is spent but the page says "not a link this page knows", not "damaged link" (0.035162ms) # SKIP
+﹣ G-05 kill and secret links never parse as each other (security condition 3) (0.029648ms) # SKIP
+﹣ G-06 the mark is never trusted: a marked link carrying another secret's key, or a forged id, is refused with no request (security condition 2) (0.038913ms) # SKIP
+﹣ G-07 old pages: v0.1.1's parseFragment reads both marked forms as unknown; send.sgraph.ai's open page logic (v0.4.0 send-download.js _parseUrl, split on the first "/") takes "s1" as the id, and the matched server answers info("s1") with 404, so it shows "not found" and never downloads (0.045359ms) # SKIP
+✔ B-01 v0.1.1 send() reports file_size_bytes as the exact length of the bytes passed: the page must pad before send(), or the server learns the length (76.327143ms)
+✔ B-02 FINDING: padding only the secret leaves the note (and any meta) outside the padding; the stored ciphertext size then reveals the note length (31.579005ms)
+✔ B-03 the fix: pad the whole envelope (meta and secret) to the bucket; two secrets with different notes and lengths in one bucket store the same size (19.542772ms)
+✔ B-04 content type: send() sends application/octet-stream unless told otherwise, so info does not say "secret" (8.400151ms)
+✔ C-01 H2: the right key matches the link id and opens the secret (16.817781ms)
+✔ C-02 H2: a wrong well-formed key, a key with one character changed, and a malformed key are all refused before any download (download_count 0) (11.113932ms)
+✔ C-03 H2: a link whose id was altered refuses even the right key ("this key does not match this link"), with no download (7.059346ms)
+✔ C-04 H2: the derived id fits the real API's client-chosen id rule (^[a-f0-9]{12}$, Routes__Transfers.py create) (14.750287ms)
+✔ D-01 each real status maps to its screen (0.636857ms)
+✔ D-02 viewed without auto_delete: status stays "completed" but downloads_remaining 0 means S7 (0.403589ms)
+✔ D-03 unlimited views: the real API returns downloads_remaining 0 when max_downloads is 0, which must not read as viewed (0.147882ms)
+✔ D-04 deleted wins over expired and viewed (a kill is the sender's act and says so) (0.126542ms)
+✔ D-05 FINDING (spec order): a secret viewed and then past its expiry shows S8 "expired", not S7 "already viewed", so the person is not told it was read (0.100655ms)
+✔ D-06 a spent secret: the v0.1.1 in-memory info falls through to S4 (no status exhausted, no downloads_remaining), why L2 needs a real-like double; on a real-like server it is S7 (9.999378ms)
+✔ C-05 security S-10 conditions: (1) one character changed is refused with no request at all; (2) a key from another H2 secret is refused; (3) the id the server holds equals the derivation and is 12 lowercase hex (7.670945ms)
+ℹ tests 54
 ℹ suites 0
 ℹ pass 32
 ℹ fail 0
 ℹ cancelled 0
-ℹ skipped 15
+ℹ skipped 22
 ℹ todo 0
-ℹ duration_ms 1201.504295
+ℹ duration_ms 1215.981948

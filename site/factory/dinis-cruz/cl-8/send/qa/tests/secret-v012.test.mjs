@@ -202,3 +202,83 @@ T('E-14 the module\'s id equals an independent derivation (Node crypto, label th
         }
     } finally { await s.close() }
 })
+
+// --- G: the secret link mark (#s1/<id>/<key>, #s1/<id>), plan 2.5a, dev 0004 -----------------------------------------
+
+const hasMark = has && typeof link.parseSecretLink === 'function'
+const G = hasMark ? test : test.skip
+
+G('G-01 round trip: secretLinks makes #s1/<id>/<key> (H1) and #s1/<id> (H2); parseSecretLink gives back the id and the key or null; works after a query string', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        const base = { openUrl: 'https://send.example/open/', killUrl: 'https://send.example/kill/', transferId: r.transferId, keyString: r.keyString, deleteSecret: r.deleteSecret }
+        const h1 = S.secretLinks(base).share, h2 = S.secretLinks({ ...base, keySeparate: true }).share
+        assert.equal(h1, `https://send.example/open/#s1/${r.transferId}/${r.keyString}`)
+        assert.equal(h2, `https://send.example/open/#s1/${r.transferId}`)
+        assert.deepEqual(link.parseSecretLink(h1), { transferId: r.transferId, keyString: r.keyString })
+        assert.deepEqual(link.parseSecretLink(h2), { transferId: r.transferId, keyString: null })
+        assert.deepEqual(link.parseSecretLink('https://send.example/open/?utm=x' + h1.slice(h1.indexOf('#'))), { transferId: r.transferId, keyString: r.keyString })
+        const o = await S.openSecret({ transfers: api, ...link.parseSecretLink(h1) })
+        assert.equal(o.text, 'pa55 wörd\n🔑')
+    } finally { await s.close() }
+})
+
+G('G-02 damaged: every near miss that starts with s1/ is { damaged: true }, never the file path (my own list, beside dev\'s)', () => {
+    const id = 'a1b2c3d4e5f6', key = 'A'.repeat(43)
+    const near = [`s1/${id}/${key.slice(1)}`, `s1/${id}/${key}A`, `s1/${id.slice(1)}/${key}`, `s1/${id}0/${key}`, `s1/${id.toUpperCase()}/${key}`,
+                  `s1/${id}/`, `s1/${id}/${key}/`, `s1/${id}/${key}|note`, `s1//${id}/${key}`, 's1/', `s1/${id}/${key.slice(1)}=`,
+                  `s1/${id}/${key.slice(1)}+`, `s1/${id}/${key.slice(2)}/A`, `s1/${id}/${key} `, `s1/${id}/${key}\n`, `s1/${id}/${key}#`, `s1/${id}%2F${key}`]
+    for (const f of near) assert.deepEqual(link.parseSecretLink('#' + f), { damaged: true }, JSON.stringify(f))
+})
+
+G('G-03 unmarked and foreign shapes are null (file path): a file link, a friendly token, a vault key, empty', () => {
+    for (const f of ['#a1b2c3d4e5f6/' + 'A'.repeat(43), '#river-cloud-3847', '#sgit_public_read_' + 'a'.repeat(64) + ':vault1', '', '#', 'https://send.example/open/'])
+        assert.equal(link.parseSecretLink(f), null, f)
+})
+
+G('G-04 FINDING M1 (minor): a mark whose "/" was percent-encoded by a chat app or mail gateway (#s1%2F...) is not seen as marked; it falls to the file path, where v0.1.1\'s parseFragment reads it as unknown, so nothing is spent but the page says "not a link this page knows", not "damaged link"', async () => {
+    const id = 'a1b2c3d4e5f6', key = 'A'.repeat(43)
+    for (const f of [`#s1%2F${id}%2F${key}`, `#s1%2f${id}/${key}`, `#S1/${id}/${key}`]) {
+        assert.equal(link.parseSecretLink(f), null, f)
+        assert.equal(link.parseFragment(f).kind, 'unknown', f)
+    }
+})
+
+G('G-05 kill and secret links never parse as each other (security condition 3)', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        const L = S.secretLinks({ openUrl: 'https://send.example/open/', killUrl: 'https://send.example/kill/', transferId: r.transferId, keyString: r.keyString, deleteSecret: r.deleteSecret })
+        const L2 = S.secretLinks({ openUrl: 'https://send.example/open/', killUrl: 'https://send.example/kill/', transferId: r.transferId, keyString: r.keyString, deleteSecret: r.deleteSecret, keySeparate: true })
+        assert.equal(link.parseSecretLink(L.kill), null)
+        assert.equal(link.parseKillFragment(L.share), null); assert.equal(link.parseKillFragment(L2.share), null)
+        assert.notEqual(link.parseFragment(L.kill).kind, 'transfer')
+    } finally { await s.close() }
+})
+
+G('G-06 the mark is never trusted: a marked link carrying another secret\'s key, or a forged id, is refused with no request (security condition 2)', async () => {
+    const { s, api } = await srv()
+    try {
+        const a = await send(api), b = await send(api)
+        const forged = link.parseSecretLink(`#s1/${a.transferId}/${b.keyString}`)
+        const before = s.log.length
+        await assert.rejects(S.openSecret({ transfers: api, ...forged }), e => e.code === 'EKEYMISMATCH')
+        assert.equal(s.log.length, before)
+    } finally { await s.close() }
+})
+
+G('G-07 old pages: v0.1.1\'s parseFragment reads both marked forms as unknown; send.sgraph.ai\'s open page logic (v0.4.0 send-download.js _parseUrl, split on the first "/") takes "s1" as the id, and the matched server answers info("s1") with 404, so it shows "not found" and never downloads', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        for (const f of [`#s1/${r.transferId}/${r.keyString}`, `#s1/${r.transferId}`]) {
+            assert.equal(link.parseFragment(f).kind, 'unknown')
+            const h = f.slice(1), i = h.indexOf('/')                                     // send-download.js lines 128 to 133 (522192c)
+            const transferId = i >= 0 ? h.substring(0, i) : h
+            assert.equal(transferId, 's1')
+            await assert.rejects(api.info(transferId), e => e.code === 'ENOTFOUND')
+        }
+        assert.equal((await api.info(r.transferId)).download_count, 0)
+    } finally { await s.close() }
+})
