@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:43Z: sgit_ pattern flag checked, not a secret
+- cl-8.maestro gen 11 relayed a scan flag (sites.conductor): an sgit_ token pattern in dev/s9/v0.1.2/0001 patch. Checked without printing values: all matches are link-prefix names and test fixtures from the published client (sgit_private_vault_, sgit_public_read_, sgit_private_read_, sgit_vk1_, sgit_rk1_; one fixture is the prefix plus the letters a to x). Nothing to revoke; told the maestro to close.
+- Dev and qa gen 1 archived by the maestro.
+
 ## 2026-12-05 11:37Z: dev and qa gen 2 keys checked
 - dev gen 2 key 0f1bd6d (cl-8.send.dev-2@dinis, signing sha256:b494fc5dab4b58b7) and qa gen 2 key 4512775 (cl-8.send.qa-2@dinis, sha256:edd4e737c33ae978): each commit holds only its key file, trailers match the session, signature good against that key alone.
 - dev gen 2 rebuilt v0.1.2 from patches: 59 of 59, gate passes (232c0d4). qa gen 2: 59 of 59, suites 53 of 54, matches gen 1 (857a1be). Both idle; cell waits on Dinis.
