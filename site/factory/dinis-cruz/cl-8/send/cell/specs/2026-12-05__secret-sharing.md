@@ -69,8 +69,8 @@ States from the real `info` (A2):
 | not found | 404 |
 | not ready | `status` pending |
 | S9 deleted by sender | `status` deleted |
+| S7 already viewed | `status` exhausted, or `max_downloads` > 0 and `downloads_remaining` 0. Tells the person what to do if it was not them (S-F2). Before S8, so a secret read and then expired still says it was read (Q-F12). |
 | S8 expired | `is_expired` |
-| S7 already viewed | `status` exhausted, or `max_downloads` > 0 and `downloads_remaining` 0. Tells the person what to do if it was not them (S-F2). |
 | S4 holding | otherwise |
 
 The kill page can show the sender "was it read?" from `info` now, so that moves to Phase 1 (De). The kill screen handles 403, 404, 409 and `already_deleted` (D-F6).
@@ -84,7 +84,7 @@ The kill page can show the sender "was it read?" from `info` now, so that moves 
 ## 7. Security requirements
 - Links with a random 256-bit key only (H3).
 - Fragment stripped first; downloads only on a trusted Reveal click; no prefetch (S-F2, F3).
-- Pad the whole envelope (secret and note) to fixed buckets; client v0.1.1's `send()` cannot pad the note, so the Phase 1 page calls `create`, `upload`, `complete` itself (Sy-V1). Buckets (1 KiB, then powers of two) with the real length inside the encryption (the ciphertext is always the plaintext plus 70 bytes, so only padding hides a short password's length: Sy-U11); generic content type, the "secret" mark only inside the envelope (A3, S-F5, Sy-U11).
+- Pad the whole envelope (secret and note) to fixed buckets; client v0.1.1's `send()` cannot pad the note, so the Phase 1 page calls `create`, `upload`, `complete` itself (Sy-V1, Q-F11). Client v0.1.2 plan: ../specs/2026-12-05__client-v0-1-2.md (architect, S-9). Buckets (1 KiB, then powers of two) with the real length inside the encryption (the ciphertext is always the plaintext plus 70 bytes, so only padding hides a short password's length: Sy-U11); generic content type, the "secret" mark only inside the envelope (A3, S-F5, Sy-U11).
 - The client copied into the site and checked against tools/api-manifest.json's hashes, since SRI cannot cover a dynamic `import()` (A6; cl-8.aws.security C1, C7, C8). The api-base and endpoint overrides in localStorage absent from secret pages (A6, S-F4).
 - CSP and Referrer-Policy no-referrer by meta tags (GitHub Pages sets no headers; site 063bef9 has neither), a frame check because a meta tag cannot set frame-ancestors, no third-party resources; real headers once behind the AWS cell's CloudFront (A6, S-F4, F9).
 - No secret, key, delete secret or token in localStorage, logs or the query string; text area cleared after creation; a page cannot reliably clear the clipboard, so warn that it may be kept or synced (S-F12, S section 7, Q-F5). No spell check on the secret field (enhanced spell check sends text: S section 7).
