@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:43Z: v0.1.2 candidate passes review
+- Client v0.1.2 candidate (secret send, open, kill; padding of the whole envelope; H2 id derivation; #s1 secret link mark; in-memory API matched to SG/Send 522192c): dev's local branch feature/v0.1.2-secrets on SGit-AI__Website__Send__API, last commit 61fbbbe, nothing pushed there; 59 of 59 tests, release gate passes. Patches and review diffs in dev/s9/v0.1.2/.
+- Security (a364382) and qa (8ed37b4): no open findings; qa's minor M1 to dev. S-9 and S-15 done.
+- Waiting on Dinis: spec v0.2; the ten S-8 questions (Decisions 8ca947e); S-14 approval in dev's session; send-site-push before anything is published.
+
 ## 2026-12-05 01:30Z: S-9 prototype; one item for Dinis
 - dev's S-9 prototype (c0673f0, dev/s9/): send-secret.js on v0.1.1's exports; server-real.mjs matched to SG/Send 522192c; 13 of 13 tests on both servers.
 - Blocked (S-14): checking against the real routes needs SG/Send's User Lambda run locally (in-memory, 127.0.0.1, no AWS); dev's session permission check refused it and dev did not work around it. Needs Dinis's approval in dev's session (session_015gaHdehAAWJBQp1kzDn4d2). Told Dinis in my session.
