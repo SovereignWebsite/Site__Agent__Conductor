@@ -31,7 +31,7 @@
       "the-cyber-boardroom/SGraph-AI__App__Send at 522192c, sparse: sgraph_ai_app_send/ (to match the in-memory API to the real one)"
     ],
     "local_branches": [
-      "SGit-AI/SGit-AI__Website__Send__API feature/v0.1.2-secrets at 735d564 (local only; saved as s9/v0.1.2/*.patch)"
+      "SGit-AI/SGit-AI__Website__Send__API feature/v0.1.2-secrets at 9bc36d4 (local only; saved as s9/v0.1.2/0001, 0002 patches)"
     ]
   },
   "work": [
@@ -45,7 +45,7 @@
     },
     {
       "id": "S-9",
-      "what": "client v0.1.2 secret module: prototype and tests for the architect's plan; v0.1.2 built in a local clone on a feature branch (735d564, not pushed)",
+      "what": "client v0.1.2 secret module: prototype and tests for the architect's plan; v0.1.2 built in a local clone on a feature branch (735d564, then 9bc36d4 for security V1 to V4, not pushed)",
       "state": "review",
       "code": "s9/",
       "findings": "../cell/reviews/2026-12-05__client-v0-1-2__dev.md",
@@ -66,5 +66,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
-  "updated": "2026-12-05T01:33Z"
+  "updated": "2026-12-05T01:36Z"
 }

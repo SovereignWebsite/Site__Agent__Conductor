@@ -150,8 +150,8 @@ diff -ruN -x manifest.json v0.1.1/send/send-qr.js v0.1.2/send/send-qr.js
   * MIT). Nothing is fetched and nothing leaves the page: the SVG is a string the caller puts in the DOM or saves.
 diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 --- v0.1.1/send/send-secret.js	1970-01-01 00:00:00.000000000 +0000
-+++ v0.1.2/send/send-secret.js	2026-12-05 01:31:37.680251487 +0000
-@@ -0,0 +1,156 @@
++++ v0.1.2/send/send-secret.js	2026-12-05 01:36:09.317714861 +0000
+@@ -0,0 +1,173 @@
 +/* send-secret.js, api.send.sgit.ai v0.1.2
 + *
 + * Secrets: a password, an API key or a note, shared so it never sits readable in a chat, an email or a log, and is
@@ -165,7 +165,11 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 + *   readState(transfers, id) / stateOf(info)    the recipient's page before Reveal: info only, never a download
 + *   checkKey(id, key)                            a key typed by the recipient (sent separately) is checked against
 + *                                                the id before anything is downloaded: a wrong key spends nothing
-+ *   openSecret({ transfers, transferId, keyString, keyTyped })   Reveal
++ *   isSecretLink(id, key)                        no network: does this key derive this id? The open page routes on
++ *                                                it: true, the secret path; false, an ordinary file link (receive())
++ *                                                or a damaged one
++ *   openSecret({ transfers, transferId, keyString })   Reveal: the key, from the link or typed, is checked against
++ *                                                the id before any request, so a damaged link spends nothing
 + *   killSecret({ transfers, transferId, deleteSecret })           the sender's kill link, every answer mapped
 + *   secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate })
 + *
@@ -173,6 +177,11 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 + * because the key is 256 random bits made in the same call; never used for a passphrase, a friendly token or an
 + * imported key. A JavaScript string cannot be cleared: the text passed in and the text returned stay in memory
 + * until they are collected, and a page cannot reliably clear the clipboard.
++ *
++ * Limits: at least 1 view and at most MAX_VIEWS; an expiry no later than MAX_LIFETIME_MS from now (the spec's choices,
++ * pending Dinis's defaults: change the constants, not the callers). If create succeeds and upload or complete fails,
++ * the server keeps a pending record with no payload under that id; it can never be downloaded and reveals nothing.
++ * Call sendSecret again: it makes a new key and a new id. Never reuse a result object from a failed call.
 + *
 + * Plan: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/cell/specs/2026-12-05__client-v0-1-2.md.
 + */
@@ -185,6 +194,9 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 +export const SECRET_V     = 1
 +export const BUCKETS      = [1, 2, 4, 8, 16, 32, 64].map(k => k * 1024)
 +export const CONTENT_TYPE = 'application/octet-stream'
++export const MAX_VIEWS       = 10                                  // spec v0.2: 1, 3 or 10 (DECIDE)
++export const MAX_LIFETIME_MS = 7 * 24 * 3600 * 1000                // spec v0.2: up to 7 days (DECIDE)
++const CLOCK_SLACK_MS         = 60 * 1000
 +const ID_LABEL            = new TextEncoder().encode('send.sgit.ai/h2-id/v1')          // 21 bytes, used for nothing else
 +
 +export class SecretError extends Error {
@@ -219,8 +231,9 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 +// sendSecret. Always revocable; never sends allow_recreate; a 409 means a new key and a new id, at most 3 times.
 +export async function sendSecret({ transfers, text, bytes, note = '', maxDownloads = 1, expiresAt, onProgress = () => {} } = {}) {
 +    if (!transfers) throw new TypeError('sendSecret: transfers (a SendTransfers) is required')
-+    if (!Number.isInteger(maxDownloads) || maxDownloads < 1) throw new SecretError('EVIEWS', 'a secret has at least one view and never unlimited')
++    if (!Number.isInteger(maxDownloads) || maxDownloads < 1 || maxDownloads > MAX_VIEWS) throw new SecretError('EVIEWS', `a secret has 1 to ${MAX_VIEWS} views`)
 +    if (!Number.isFinite(expiresAt) || expiresAt <= 0) throw new SecretError('EEXPIRY', 'a secret must expire')
++    if (expiresAt > Date.now() + MAX_LIFETIME_MS + CLOCK_SLACK_MS) throw new SecretError('EEXPIRY', 'a secret lives at most 7 days')
 +    const secretBytes = text !== undefined ? new TextEncoder().encode(String(text)) : toBytes(bytes)
 +    if (!secretBytes.length) throw new SecretError('EEMPTY', 'nothing to send')
 +    onProgress('pad')
@@ -273,22 +286,26 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 +    }
 +}
 +
-+// openSecret: a typed key (H2) is checked before anything is downloaded; a key from the link is not.
-+export async function openSecret({ transfers, transferId, keyString, keyTyped = false, onProgress = () => {} } = {}) {
-+    const k = keyTyped ? await checkKey(transferId, keyString) : String(keyString || '')
-+    if (!isKeyString(k)) throw new SecretError('EKEYSHAPE', 'a key is 43 letters, digits, - and _')
++// isSecretLink: no network. True when the key derives the id, which every sendSecret link does.
++export async function isSecretLink(transferId, keyString) {
++    try { await checkKey(transferId, keyString); return true } catch (e) { if (e instanceof SecretError) return false; throw e }
++}
++
++// openSecret: the key is always checked against the id before any request (security V1). Files go through receive().
++export async function openSecret({ transfers, transferId, keyString, onProgress = () => {} } = {}) {
++    const k = await checkKey(transferId, keyString)
 +    const key = await importKey(k, ['decrypt'])
 +    onProgress('download')
 +    const payload = await transfers.download(transferId)
 +    onProgress('decrypt')
 +    const plain = await decryptBytes(key, payload)
-+    const { meta, bytes } = unwrap(plain)
-+    if (meta.kind !== SECRET_KIND) return { kind: 'file', filename: meta.filename || '', bytes }
-+    if (!Number.isInteger(meta.len) || meta.len < 0 || meta.len > bytes.length) throw new SecretError('EENVELOPE', 'the secret is damaged')
-+    const secret = bytes.slice(0, meta.len); plain.fill(0)
-+    return { kind: 'secret', text: new TextDecoder().decode(secret), bytes: secret, note: meta.note || '' }
++    try {
++        const { meta, bytes } = unwrap(plain)
++        if (meta.kind !== SECRET_KIND || !Number.isInteger(meta.len) || meta.len < 0 || meta.len > bytes.length) throw new SecretError('EENVELOPE', 'the secret is damaged')
++        const secret = bytes.slice(0, meta.len)
++        return { kind: 'secret', text: new TextDecoder().decode(secret), bytes: secret, note: meta.note || '' }
++    } finally { plain.fill(0) }
 +}
-+
 +
 +// secretLinks
 +export function secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate = false }) {
@@ -372,8 +389,8 @@ diff -ruN -x manifest.json v0.1.1/tests/browser.html v0.1.2/tests/browser.html
          check(new TextDecoder().decode(await send.crypto.decryptBytes(key, ct)) === 'hello from a page', 'encrypt and decrypt on the page')
 diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test.mjs
 --- v0.1.1/tests/secret.test.mjs	1970-01-01 00:00:00.000000000 +0000
-+++ v0.1.2/tests/secret.test.mjs	2026-12-05 01:32:12.792146915 +0000
-@@ -0,0 +1,146 @@
++++ v0.1.2/tests/secret.test.mjs	2026-12-05 01:36:22.222049935 +0000
+@@ -0,0 +1,165 @@
 +/* secret.test.mjs: send-secret.js against the in-memory API (tests/server.mjs, matched to the real User Lambda).
 + * The plan's tests: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/cell/specs/2026-12-05__client-v0-1-2.md section 4. */
 +import { test, before, after } from 'node:test'
@@ -435,11 +452,11 @@ diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test
 +test('4.4 checkKey refuses a mistyped key and another secret key before download; count stays 0', async () => {
 +    const r = await send(), other = await send()
 +    const typo = (r.keyString[0] === 'A' ? 'B' : 'A') + r.keyString.slice(1)
-+    for (const k of [typo, other.keyString]) await assert.rejects(open(r, { keyString: k, keyTyped: true }), e => e.code === 'EKEYMISMATCH')
-+    await assert.rejects(open(r, { keyString: r.keyString.slice(0, 40), keyTyped: true }), e => e.code === 'EKEYSHAPE')
++    for (const k of [typo, other.keyString]) await assert.rejects(open(r, { keyString: k }), e => e.code === 'EKEYMISMATCH')
++    await assert.rejects(open(r, { keyString: r.keyString.slice(0, 40) }), e => e.code === 'EKEYSHAPE')
 +    assert.equal(await count(r.transferId), 0, 'D-F5 fixed')
 +    const spaced = r.keyString.slice(0, 20) + ' \n' + r.keyString.slice(20)
-+    assert.equal((await open(r, { keyString: spaced, keyTyped: true })).text, SECRET, 'spaces and line breaks removed')
++    assert.equal((await open(r, { keyString: spaced })).text, SECRET, 'spaces and line breaks removed')
 +})
 +
 +test('4.5 one view: second open EGONE, state viewed, payload gone', async () => {
@@ -489,18 +506,25 @@ diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test
 +    await assert.rejects(S.sendSecret({ transfers: always, text: SECRET, expiresAt: Date.now() + DAY }), e => e.code === 'EIDTAKEN')
 +})
 +
-+test('a secret needs at least one view and an expiry; allow_recreate is never sent', async () => {
++test('views 1 to MAX_VIEWS, an expiry within MAX_LIFETIME_MS; allow_recreate is never sent', async () => {
 +    await assert.rejects(send({ maxDownloads: 0 }), e => e.code === 'EVIEWS')
 +    await assert.rejects(send({ expiresAt: 0 }), e => e.code === 'EEXPIRY')
++    await assert.rejects(send({ maxDownloads: S.MAX_VIEWS + 1 }), e => e.code === 'EVIEWS', 'security V2: at most MAX_VIEWS')
++    await assert.rejects(send({ expiresAt: Date.now() + S.MAX_LIFETIME_MS + 3600e3 }), e => e.code === 'EEXPIRY', 'security V2: at most MAX_LIFETIME_MS')
++    const edge = await send({ maxDownloads: S.MAX_VIEWS, expiresAt: Date.now() + S.MAX_LIFETIME_MS })
++    assert.equal((await anon.info(edge.transferId)).max_downloads, 10)
 +    const seen = []; const spy = { create: async o => { seen.push(o); return sender.create(o) }, upload: (...a) => sender.upload(...a), complete: (...a) => sender.complete(...a) }
 +    await S.sendSecret({ transfers: spy, text: SECRET, expiresAt: Date.now() + DAY })
 +    assert.ok(!('allowRecreate' in seen[0]) && seen[0].autoDelete === true && /^[a-f0-9]{64}$/.test(seen[0].deleteAuthHash))
 +})
 +
-+test('a file link opened by openSecret comes back as a file; links and kill links', async () => {
++test('a file link is not a secret link: openSecret refuses it with no request, receive() opens it; links and kill links', async () => {
 +    const f = await sender.send({ bytes: 'a file', filename: 'a.txt' })
-+    const got = await S.openSecret({ transfers: anon, transferId: f.transferId, keyString: f.keyString })
-+    assert.deepEqual([got.kind, got.filename], ['file', 'a.txt'])
++    assert.equal(await S.isSecretLink(f.transferId, f.keyString), false, 'a file link routes to receive()')
++    const before = s.log.length
++    await assert.rejects(S.openSecret({ transfers: anon, transferId: f.transferId, keyString: f.keyString }), e => e.code === 'EKEYMISMATCH')
++    assert.equal(s.log.length, before, 'refused with no request')
++    assert.equal((await anon.receive({ transferId: f.transferId, keyString: f.keyString })).filename, 'a.txt')
 +    const r = await send()
 +    const L = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r, keySeparate: true })
 +    assert.equal(L.share, `https://send.sgit.ai/open/#${r.transferId}`); assert.equal(L.key, r.keyString)
@@ -519,6 +543,18 @@ diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test
 +    const log = s.log.join('\n')
 +    for (const v of [SECRET, NOTE, r.keyString, r.deleteSecret]) assert.ok(!log.includes(v))
 +    for (const [, t] of s.transfers) if (t.payload) { const p = Buffer.from(t.payload); assert.ok(!p.includes(Buffer.from(SECRET)) && !p.includes(Buffer.from(NOTE))) }
++})
++
++test('security V1: an H1 link with one id character changed, or a truncated key, is refused before any request', async () => {
++    const r = await send()
++    const altered = (r.transferId[0] === 'a' ? 'b' : 'a') + r.transferId.slice(1)
++    const before = s.log.length
++    await assert.rejects(S.openSecret({ transfers: anon, transferId: altered, keyString: r.keyString }), e => e.code === 'EKEYMISMATCH')
++    await assert.rejects(S.openSecret({ transfers: anon, transferId: r.transferId, keyString: r.keyString.slice(0, 42) }), e => e.code === 'EKEYSHAPE')
++    assert.equal(s.log.length, before, 'no request was made')
++    assert.equal(await count(r.transferId), 0)
++    assert.equal(await S.isSecretLink(r.transferId, r.keyString), true)
++    assert.equal(await S.isSecretLink(altered, r.keyString), false)
 +})
 diff -ruN -x manifest.json v0.1.1/tests/server.mjs v0.1.2/tests/server.mjs
 --- v0.1.1/tests/server.mjs	2026-12-05 01:15:21.446396693 +0000

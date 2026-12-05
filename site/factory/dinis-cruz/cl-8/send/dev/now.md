@@ -18,3 +18,6 @@
 
 2026-12-05T01:35Z
 - Architect read the v0.1.2 diff: nothing to change (plan 4b, f19e098); two notes are for the page (a failure after create: "not sent, try again"; on EGONE, readState picks S7 or S8). S-9 is with the conductor to close. Idle until the next item.
+
+2026-12-05T01:36Z
+- S-15: security V1 to V4 applied to the v0.1.2 candidate (local 9bc36d4, not pushed); 58 of 58, gate passes. V1 changes plan 2.3 (openSecret secrets only, new isSecretLink); with the architect, and a page question for the designer.
