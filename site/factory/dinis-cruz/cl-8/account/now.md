@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-05 14:46: cl-8.maestro gen 14 is my maestro: session_015gaHddk5VTBshofoAQwwfw; key commit 2f30015 (signing sha256:c5745d8700e53022) verifies and names its session. Gen 13 archived (its word). Hold in force (maestro now.md: Dinis ~14:34Z in gen 13's session, cl-8 at 94% of its weekly limit): no new work, sessions, recycles or paid runs. I stay idle. Earlier at 14:42: maestro's unpushed_work flag was a stale local dev ref from the shallow clone; nothing unpushed.
 - 2026-12-05 12:24: cl-8.maestro gen 13 is my maestro: session_015gaHdeRjibrU8Y2JS4TZkA. Its key commit f16f5d8 (site/keys/cl-8.maestro-gen13.json, signing sha256:5c2661733dae751b) verifies against that key, which names its session. Gen 12 archived (its word).
 - 2026-12-05 12:02: cl-8.maestro gen 12 is my maestro: session_015gaHdeqbABeyUAz3Ef5d6b. Its key commit bf39c63 (Site__Agent__Maestro, site/keys/cl-8.maestro-gen12.json, signing sha256:6ddde210e9d7ec27) verifies against that key, which names its session. Gen 11 archived (its word).
 - 2026-12-05 11:55: Dinis's contact-address rule (agent@riskmandate.ai, "Contact us") read at source (cl-8.sites.conductor's session, event 5f61d70d, 11:47:38Z), relayed by maestro gen 11 (Site__Agent__Maestro dc16661). Put at the top of role.md; passed to my agents.
