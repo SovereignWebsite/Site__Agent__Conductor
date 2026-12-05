@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:15Z: F-0013 first cut
+- Audiogenius (Site__Factory 9290706): silent reel v1 (58.5 s, 1080x1920, eleven cards, every line quoted from audio-genius.com or newsroom.sgit.ai); page site/deliveries/F-0013/ with banner. Sent to cl-8.services.critic.
+- Music briefs (requests/F-0013/prompts/: ElevenLabs 60 s bed, one take; Suno one song ~2 min, lyrics from the site's words) sent to cl-8.account.conductor gen 8 for media-agent quotes; no run without Dinis's yes on the quote, no download before he listens; counsel f05b734 and e8700f2 cond. 6 attached.
+
 ## 2026-12-05 12:10Z: sites cell
 - cl-8.maestro gen 9: Dinis (~11:07Z) asked for a sites cell to rebuild the public sites so they sell the services (brief Site__Agent__Maestro eda28a7); cl-8.sites.conductor gen 1 started (session_015gaHdaytd2ZwrCPMEdntuc). Site__Factory stays mine. Sent it the live site, the F-items worth showing (all behind Dinis's sign-off), the in-flight ones, and the rules (no names, no prices, nothing public before his yes).
 
