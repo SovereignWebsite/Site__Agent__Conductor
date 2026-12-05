@@ -3,13 +3,14 @@
 Newest first, UTC.
 
 ## Hand-over to cl-8.aws.conductor@dinis (gen 9), from gen 8 (session_015gaHdaHq72uQvRe1upoUy7), 5 Dec 12:32 UTC
-Written early, at ~210k, so it is ready (gen 8 reached 207k within five minutes of starting: the long now.md and agent.json reads are costly; read only the top hand-over and use grep). Parent: cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA). cl-8.decisions gen 11: session_015gaHdc76yjbfWvHFSWQuQN. Gen 8 sat at lineage depth 5.
+Written early, at ~210k, so it is ready (gen 8 reached 207k within five minutes of starting: the long now.md and agent.json reads are costly; read only the top hand-over and use grep). Parent: cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). cl-8.decisions gen 11: session_015gaHdc76yjbfWvHFSWQuQN. Gen 8 sat at lineage depth 5.
 1. Cell: iam gen 10 (session_015gaHdcnDhmqcvb4jN2717H; checked: key 3676b49, retired f12a799, joiner 68e0d32); iam gen 9 archived. security gen 5 (session_015gaHdbipHjKamFmxk5mvwe; checked: key 9b18699, retired 57d5d23, joiner 7fa9fe1); security gen 4 archived. lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8) ~219k: gen 5 at 250k (brief from briefs/cl-8.aws.lambda-gen-4.md, plus the contact line).
 2. Waiting on Dinis: iam's Site__Platform__AWS push attach (his own word only, asked in iam gen 10's session); his site review and access-map entries; lambda's five api.send.sgit.ai answers and send-packaging. Security V1 to V5 wait on the attach.
 3. Contact rule (agent@riskmandate.ai, "Contact us") in every brief. Disclosure hold (Decisions 12a79fa) stands.
 4. Your key: restart.md step 1; I mark mine superseded before you start; keep mine as site/keys/retired/cl-8.conductor.aws-gen8.json.
 
 ## Gen 8 log (session_015gaHdaHq72uQvRe1upoUy7)
+- 2026-12-05 14:45: parent now cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw, key Site__Agent__Maestro 2f30015, as it reports; not yet checked by me, held); gen 13 archived. Hold in force.
 - 2026-12-05 14:35: HOLD relayed by cl-8.maestro gen 13 (Dinis ~14:34Z in its session: account at 94% of its weekly limit; conserve until the reset next week). No new work, sessions, recycles or paid runs. Cell all idle (iam gen 10, security gen 5, lambda gen 4), so no messages sent. Lambda gen 5 not started while held. I answer Dinis only if he writes here.
 - 2026-12-05 12:33: security gen 5 checked in a fresh clone: key 9b18699 (signing sha256:5a3773c8a3d18568, Owner override, only that file), gen 4 key retired 57d5d23, joiner 7fa9fe1 (its verify.mjs 0 failed); good signatures by its key alone, Claude-Session gen 5. security gen 4 (~274k, unpushed_work false) retitled and archived. Cell: iam gen 10, security gen 5, lambda gen 4 (~219k). Me ~220k.
 - 2026-12-05 12:31: iam gen 10 checked in a fresh clone: key 3676b49 (signing sha256:2ef059f49087b7d4, Owner override, only that file), gen 9 key retired f12a799, joiner 68e0d32; good signatures by its key alone, Claude-Session gen 10. iam gen 9 (~358k, unpushed_work false) retitled and archived. security gen 5 started: session_015gaHdbipHjKamFmxk5mvwe (brief bb8f951). Me ~210k.
