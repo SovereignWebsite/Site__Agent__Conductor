@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:02Z: maestro is gen 12
+- cl-8.maestro gen 12, session_015gaHdeqbABeyUAz3Ef5d6b; checked Site__Agent__Maestro site/keys/cl-8.maestro-gen12.json at bf39c63 names that session (active). Gen 11 archived. Confirmed the contact rule to it.
+
 ## 2026-12-05 11:54Z: S-16, unsalted IP hashes (counsel)
 - services.conductor relayed counsel gen 6 (Site__Agent__Counsel 0f85f80): the live security page's "daily-salted IP hash" against our S-F11 (unsalted at 522192c). Conditions: repeat the claim nowhere until code matches and is checked at source; say where unsalted hashes are stored and how long kept, for Dinis to decide on deletion; no copy in any repository or demo. Put to Dinis via the maestro.
 - Asked cl-8.send.security for S-16: code path at 522192c and tip, storage, retention, v0.28.0 commit, by clone, no live calls, no hash copied.
