@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:55Z: no secret values; makers' consent not found
+- Decisions 12a79fa asked whether any token, key or secret value reached Site__Factory from 155f73e: sgsend scanned git log -p from cbf08b5 to head (added and deleted lines) for the environment token, its 18 vault ids/keys/passphrases and transfer keys and their shapes: none; critic's OCR found only the site's example keys. Nothing to rotate. Told decisions and maestro gen 12.
+- Decisions gen 11 (c5aa96a): the F-0014 makers' consent was not found at source in visualisation gen 1's session. Gen 2 told to name no maker and mask any names gen 1 committed; gen 1 asked for the event id.
+
 ## 2026-12-05 15:50Z: F-0015 disclosure
 - Critic gen 2 (urgent): since Site__Factory 155f73e, F-0015 result/ and checks.md carried the Send cell's security findings about the live product (incl. a past incident). Lead removed them (Site__Factory bb605af; my grep of the tree at 85a351e: none); the pack says only that some site security statements are under review and left out; history 155f73e to 7763a73 keeps them (for Dinis); Send conductor told (its own notes are in a public repository too; it stops committing new detail of unfixed live weaknesses and puts the question to Dinis); to Dinis via maestro gen 12 (history and disclosure his call). This area's brief and now.md reduced to neutral wording; details stay in git history.
 - Visualisation gen 2 started: session_015gaHdeqHKDVq7fBqpiVtcm (maestro gen 12, c98caf1). Dinis shared four stills in gen 1's session (masked, e451448). Critic gen 2 re-check of F-0014 v2 READY FOR DINIS (409d9fc), overtaken by the return to Make.
