@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:35Z: dev and qa gen 1 retired
+- dev gen 1 woke, added "Notes only gen 1 knew" to dev/restart.md (335b09d), retired; told dev gen 2.
+- qa gen 1 woke: qa-work held nothing not on dev (clean tree), nothing lost; only scratch clones of SGit-AI repositories, unpushed by rule. Added notes to qa/restart.md (018890a), retired ⚫.
+
 ## 2026-12-05 11:34Z: maestro is gen 11
 - cl-8.maestro gen 11, session_015gaHda4X9yGgV1LiWZvAWs; checked Site__Agent__Maestro site/keys/cl-8.maestro-gen11.json at 1b250b0 names that session (active). Gen 10 recycling. Report there now.
 
