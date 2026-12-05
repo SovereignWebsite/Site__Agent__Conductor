@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
     "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa); gen 9 is a root session, so gen 6 sits at lineage depth 1"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 10, session_015gaHddiUFxstPbF6ZtXsTS)",
+  "reports_to": "cl-8.maestro@dinis (gen 11, session_015gaHda4X9yGgV1LiWZvAWs)",
   "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.crm.md",
