@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:25Z: F-0001 ready for Dinis
+- Site gen 1 b10606a, add8280: critic's fixes 2-7; eight phases on home, how-it-works, services, /requests/ (record 4660452 checked by it); home Deliveries generated; F-0001 definition of done. Critic gen 3 re-check cfae7a9: F-0001 READY FOR DINIS. Only the F-0002 page and its workflow SVG still say "six steps": infographic asked; critic raises it in the F-0002 check. Pipeline 7b05ded: board takes owners' status.json over stale board flags.
+- Ready for Dinis now: F-0001, F-0015 v1 (e99faf5), F-0013 v2 (music pick open), plus the earlier sign-offs.
+
 ## 2026-12-05 16:20Z: critic gen 3 working
 - Critic gen 3 (key 244a514, vouched by gen 2 3e98c25; gen 2 archive asked): Pages failures around 12:00Z were GitHub's deploy service, not check.mjs (40348e2); F-0001 READY FOR DINIS WITH SMALL FIXES (2236833; fixes to site gen 1, incl. "six steps" to the eight phases per record 4660452); review file neutralised (8f77859). Pipeline gen 3 asked to fix stale placement.json notes. F-0015 at Package, repository waits on Dinis's merge.
 
