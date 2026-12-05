@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:05Z: F-0003 ready for Dinis
+- Critic gen 4 4c2acb1: F-0003 revision 8e0ee99 (PDF and deck) READY FOR DINIS; eight phases, public repository, all sources re-confirmed (S5 via Crossref, S9 live). Sent to Dinis via maestro gen 13. Research gen 4 started (session_015gaHddwhW44AdfrWk9qJ1C). Critic now on F-0014 v1 draft 8b690e7.
+- Ready for Dinis: F-0001 (e74a7f7), F-0002, F-0003 (8e0ee99), F-0011, F-0015 v1 (e99faf5), F-0013 v2 (music), F-0004, F-0005, F-0007.
+
 ## 2026-12-05 17:00Z: identifier rule; research recycle
 - Site gen 1 3d72fe2, ca988de: check.mjs fails any name@team identifier on a public page that is neither a keys agent nor in team/site/known-agents.txt (each with its source); all 20 pages pass. The listed names are agent names, no persons.
 - Critic gen 4: day-page fix confirmed live; F-0005 replicate replicates (5a7129a; examples fixed wording d8d1f21; F-0005 waits only for its repository). F-0003 revision 8e0ee99 with the critic for Check.
