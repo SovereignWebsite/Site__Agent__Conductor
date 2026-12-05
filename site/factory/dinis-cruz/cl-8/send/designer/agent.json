@@ -29,14 +29,14 @@
       "SGit-AI/SGit-AI__Website__Send 063bef9 (the live send.sgit.ai look, v0.1.4)"
     ]
   },
-  "state": "set up; S-3 in review",
+  "state": "S-3 in review",
   "waiting_on": [
     {
       "what": "conductor's read of S-3 (screens S1 to S11) and the review of the spec's journeys",
       "who": "cl-8.send.conductor@dinis gen 3",
-      "since": "2026-12-05T01:16Z"
+      "since": "2026-12-05T01:20Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, message to the conductor",
-  "updated": "2026-12-05T01:16Z"
+  "updated": "2026-12-05T01:20Z"
 }
