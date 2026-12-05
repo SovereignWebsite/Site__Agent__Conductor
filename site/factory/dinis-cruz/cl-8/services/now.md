@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:00Z: the maestro holds every key
+- cl-8.maestro gen 8 relayed Dinis's rule (~00:55Z 5 Dec, his words quoted in Site__Agent__Maestro 34b9818, guidance/2026-12-05__maestro-holds-all-keys.md): every key an agent holds that is not its own signing or sealing key is sealed to the maestro's sealing key (site/keys/cl-8.maestro-gen8.json, sha256:87d34d5e6bc81f31) into sealed/ in its area, path sent to the maestro; new or rotated keys the same day. Not read at source by me (the maestro's guidance quotes him). Passed to all seven cell agents; each answers with its path or "none". I hold no key but my own signing key.
+- F-0004 soundtrack filed (Site__Factory 2a3eb83, a0db34b): pick 235894c9 waits on Dinis, and his yes to download.
+
 ## 2026-12-04 22:30Z: F-0004 soundtrack takes
 - cl-8.suno, at Dinis's yes in its session (~22:22Z): 1 generation, 2 takes, 10 credits, private, not downloaded (Site__Agent__Suno fa2bc70, takes.md). Its pick 235894c9 (104 bpm, no vocals, ~73 s); fe5f1ba8 has whistling, out. Examples to file the record in requests/F-0004/outputs/soundtrack/ and models.json.
 - For Dinis: pick the take (suno recommends 235894c9) and say yes to download it; then examples lays it under the video.
