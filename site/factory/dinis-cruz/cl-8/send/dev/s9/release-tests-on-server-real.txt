@@ -1,0 +1,303 @@
+TAP version 13
+# Subtest: a key is 32 bytes and 43 base64url characters, and round-trips
+ok 1 - a key is 32 bytes and 43 base64url characters, and round-trips
+  ---
+  duration_ms: 8.64266
+  type: 'test'
+  ...
+# Subtest: encrypt then decrypt is the identity, and the payload is exactly 28 bytes larger
+ok 2 - encrypt then decrypt is the identity, and the payload is exactly 28 bytes larger
+  ---
+  duration_ms: 2.782303
+  type: 'test'
+  ...
+# Subtest: two encryptions of the same bytes differ (a fresh IV every time)
+ok 3 - two encryptions of the same bytes differ (a fresh IV every time)
+  ---
+  duration_ms: 1.017489
+  type: 'test'
+  ...
+# Subtest: the wrong key fails with EDECRYPT, not with garbage
+ok 4 - the wrong key fails with EDECRYPT, not with garbage
+  ---
+  duration_ms: 6.720635
+  type: 'test'
+  ...
+# Subtest: a key string of the wrong length is refused with EKEY
+ok 5 - a key string of the wrong length is refused with EKEY
+  ---
+  duration_ms: 0.288997
+  type: 'test'
+  ...
+# Subtest: base64url and hex helpers are exact
+ok 6 - base64url and hex helpers are exact
+  ---
+  duration_ms: 0.159156
+  type: 'test'
+  ...
+# Subtest: sha256Hex matches a published vector
+ok 7 - sha256Hex matches a published vector
+  ---
+  duration_ms: 0.881302
+  type: 'test'
+  ...
+# Subtest: the SGMETA envelope keeps the file name inside the plaintext and unwraps byte for byte
+ok 8 - the SGMETA envelope keeps the file name inside the plaintext and unwraps byte for byte
+  ---
+  duration_ms: 0.350415
+  type: 'test'
+  ...
+# Subtest: bytes without an envelope come back whole, with an empty meta
+ok 9 - bytes without an envelope come back whole, with an empty meta
+  ---
+  duration_ms: 0.528698
+  type: 'test'
+  ...
+# Subtest: a corrupt envelope length is EENVELOPE
+ok 10 - a corrupt envelope length is EENVELOPE
+  ---
+  duration_ms: 0.534092
+  type: 'test'
+  ...
+# Subtest: entries are added with a kind, listed newest first, filtered, updated and removed
+ok 11 - entries are added with a kind, listed newest first, filtered, updated and removed
+  ---
+  duration_ms: 1.415252
+  type: 'test'
+  ...
+# Subtest: an unknown kind or an empty value is refused
+ok 12 - an unknown kind or an empty value is refused
+  ---
+  duration_ms: 0.32121
+  type: 'test'
+  ...
+# Subtest: export then import into another keyring carries every entry once
+ok 13 - export then import into another keyring carries every entry once
+  ---
+  duration_ms: 0.41101
+  type: 'test'
+  ...
+# Subtest: a corrupt store reads as empty rather than throwing, and the storage key is stable
+ok 14 - a corrupt store reads as empty rather than throwing, and the storage key is stable
+  ---
+  duration_ms: 1.024739
+  type: 'test'
+  ...
+# Subtest: a friendly token is two words and four digits, from the list, and parses as friendly
+ok 15 - a friendly token is two words and four digits, from the list, and parses as friendly
+  ---
+  duration_ms: 3.873025
+  type: 'test'
+  ...
+# Subtest: the friendly derivations match send.sgraph.ai (sha256 prefix for the id; PBKDF2 key is 32 bytes)
+ok 16 - the friendly derivations match send.sgraph.ai (sha256 prefix for the id; PBKDF2 key is 32 bytes)
+  ---
+  duration_ms: 107.018039
+  type: 'test'
+  ...
+# Subtest: the id prefix is the first 12 hex of sha256, computed independently
+ok 17 - the id prefix is the first 12 hex of sha256, computed independently
+  ---
+  duration_ms: 1.38799
+  type: 'test'
+  ...
+# Subtest: fragments parse: transfer with key, link only, friendly, vault key, read key, and the | truncation
+ok 18 - fragments parse: transfer with key, link only, friendly, vault key, read key, and the | truncation
+  ---
+  duration_ms: 1.043283
+  type: 'test'
+  ...
+# Subtest: classification is by declaration first: a 64-hex secret under the vault prefix is a vault key
+ok 19 - classification is by declaration first: a 64-hex secret under the vault prefix is a vault key
+  ---
+  duration_ms: 0.131535
+  type: 'test'
+  ...
+# Subtest: links are built on the open page with the fragment, and refuse bad input
+ok 20 - links are built on the open page with the fragment, and refuse bad input
+  ---
+  duration_ms: 0.33872
+  type: 'test'
+  ...
+# Subtest: a share link renders as an SVG with one path and the link as its title
+ok 21 - a share link renders as an SVG with one path and the link as its title
+  ---
+  duration_ms: 32.415653
+  type: 'test'
+  ...
+# Subtest: the module grid is square, odd-sized and has the three finder patterns
+ok 22 - the module grid is square, odd-sized and has the three finder patterns
+  ---
+  duration_ms: 9.116707
+  type: 'test'
+  ...
+# Subtest: fits() says what a code can carry, and a data URL is built with black on white
+ok 23 - fits() says what a code can carry, and a data URL is built with black on white
+  ---
+  duration_ms: 2.529135
+  type: 'test'
+  ...
+# Subtest: a title is escaped so vault text cannot break out of the SVG
+ok 24 - a title is escaped so vault text cannot break out of the SVG
+  ---
+  duration_ms: 2.598828
+  type: 'test'
+  ...
+# Subtest: send then receive: the file comes back byte for byte with its name, which never reached the server
+ok 25 - send then receive: the file comes back byte for byte with its name, which never reached the server
+  ---
+  duration_ms: 37.13631
+  type: 'test'
+  ...
+# Subtest: a friendly token derives the id and the key on both sides; the link is just the token
+ok 26 - a friendly token derives the id and the key on both sides; the link is just the token
+  ---
+  duration_ms: 201.224753
+  type: 'test'
+  ...
+# Subtest: the same friendly token cannot be used twice (the id is taken)
+ok 27 - the same friendly token cannot be used twice (the id is taken)
+  ---
+  duration_ms: 189.468969
+  type: 'test'
+  ...
+# Subtest: no access token is EAUTH on create; download and info are public
+ok 28 - no access token is EAUTH on create; download and info are public
+  ---
+  duration_ms: 11.681922
+  type: 'test'
+  ...
+# Subtest: max_downloads is enforced: the third download of a two-download transfer is EGONE
+ok 29 - max_downloads is enforced: the third download of a two-download transfer is EGONE
+  ---
+  duration_ms: 18.467401
+  type: 'test'
+  ...
+# Subtest: an expired transfer is EGONE
+ok 30 - an expired transfer is EGONE
+  ---
+  duration_ms: 18.108422
+  type: 'test'
+  ...
+# Subtest: a revocable transfer deletes with its secret and refuses without; then it is ENOTFOUND
+not ok 31 - a revocable transfer deletes with its secret and refuses without; then it is ENOTFOUND
+  ---
+  duration_ms: 6.15474
+  type: 'test'
+  location: '<stage>/tests/transfers.test.mjs:63:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + undefined
+    - true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file://<stage>/tests/transfers.test.mjs:66:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: a wrong key fails with EDECRYPT and a missing key with EKEY
+ok 32 - a wrong key fails with EDECRYPT and a missing key with EKEY
+  ---
+  duration_ms: 6.573508
+  type: 'test'
+  ...
+# Subtest: download-base64 carries the same bytes for a JSON-only client
+not ok 33 - download-base64 carries the same bytes for a JSON-only client
+  ---
+  duration_ms: 6.347693
+  type: 'test'
+  location: '<stage>/tests/transfers.test.mjs:78:1'
+  failureType: 'testCodeFailure'
+  error: 'The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received undefined'
+  code: 'ERR_INVALID_ARG_TYPE'
+  name: 'TypeError'
+  stack: |-
+    Function.from (node:buffer:328:9)
+    TestContext.<anonymous> (file://<stage>/tests/transfers.test.mjs:81:44)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: the access token never appears in a URL and the key never appears in any request
+ok 34 - the access token never appears in a URL and the key never appears in any request
+  ---
+  duration_ms: 8.122387
+  type: 'test'
+  ...
+# Subtest: a payload over the direct limit is refused before any request
+ok 35 - a payload over the direct limit is refused before any request
+  ---
+  duration_ms: 0.199352
+  type: 'test'
+  ...
+# Subtest: an unreachable host is ENETWORK
+ok 36 - an unreachable host is ENETWORK
+  ---
+  duration_ms: 0.317754
+  type: 'test'
+  ...
+# Subtest: health and version are read from /api/info/, the routes the hosted service serves; /api/health is a 404
+ok 37 - health and version are read from /api/info/, the routes the hosted service serves; /api/health is a 404
+  ---
+  duration_ms: 2.536604
+  type: 'test'
+  ...
+# Subtest: ready() finds the library already in the realm
+ok 38 - ready() finds the library already in the realm
+  ---
+  duration_ms: 7.878649
+  type: 'test'
+  ...
+# Subtest: a passphrase is 24 chars of [a-z0-9]; a clone branch is made once per device
+ok 39 - a passphrase is 24 chars of [a-z0-9]; a clone branch is made once per device
+  ---
+  duration_ms: 0.833924
+  type: 'test'
+  ...
+# Subtest: create a vault, write files, publish, open again from the vault key and from the read key
+ok 40 - create a vault, write files, publish, open again from the vault key and from the read key
+  ---
+  duration_ms: 278.657134
+  type: 'test'
+  ...
+# Subtest: a write into a nested folder after a fresh open is there afterwards (the lazy-folder trap)
+ok 41 - a write into a nested folder after a fresh open is there afterwards (the lazy-folder trap)
+  ---
+  duration_ms: 406.180801
+  type: 'test'
+  ...
+# Subtest: two clients racing a publish: the second merges and both changes survive
+ok 42 - two clients racing a publish: the second merges and both changes survive
+  ---
+  duration_ms: 448.916619
+  type: 'test'
+  ...
+# Subtest: updating a file is a new commit in the history, and a wrong write key is refused by the server
+ok 43 - updating a file is a new commit in the history, and a wrong write key is refused by the server
+  ---
+  duration_ms: 314.837342
+  type: 'test'
+  ...
+# Subtest: creating a vault without an access token fails and nothing is stored
+ok 44 - creating a vault without an access token fails and nothing is stored
+  ---
+  duration_ms: 112.247131
+  type: 'test'
+  ...
+1..44
+# tests 44
+# suites 0
+# pass 42
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1795.184716

@@ -1,0 +1,21 @@
+✔ 4.1 round trip: with and without a note, 0 and 1 byte, each bucket edge; over 64 KiB refused (78.447888ms)
+✔ 4.2 the server sees only octet-stream and a bucket: 3 and 900 bytes look the same (9.959497ms)
+✔ 4.3 id vectors: 12 hex from SHA-256(label || 32 raw key bytes); matches an independent computation (5.642235ms)
+✔ 4.4 checkKey refuses a mistyped key and another secret key before download; count stays 0 (11.722032ms)
+✔ 4.5 one view: second open EGONE, state viewed, payload gone (real) (7.231769ms)
+✔ 4.6 expiry: state expired without a download (real); v0.1.1 has no is_expired (6.453451ms)
+✔ 4.7 kill without the access token; state deleted; second kill already-gone; wrong secret refused (14.837075ms)
+✔ 4.8 each row of the state table from a hand-made info (0.363507ms)
+✔ 4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN (6.279952ms)
+✔ a secret needs at least one view and an expiry; allow_recreate is never sent (4.093753ms)
+✔ a file link opened by openSecret comes back as a file; links and kill links (7.808683ms)
+✔ not found and offline (1.409206ms)
+✔ nothing secret in the server log or storage (6.315607ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 239.702184

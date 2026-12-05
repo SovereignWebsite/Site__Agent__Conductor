@@ -5,3 +5,8 @@
 - S-4 done to review: 9 of 9 checks pass (s4/results-2026-12-05.txt); the release's own 44 tests also pass at 1c9056b. Findings in ../cell/reviews/2026-12-05__secret-sharing__dev.md: the core flow works as S-1 says; seven gaps between the in-memory API, the real API (522192c) and the spec, two of which change the UI (a mistyped key burns a one-view secret; the in-memory "deleted" and "already viewed" states do not match production).
 - Open: none blocking. Waiting for the conductor's next item.
 - Note: `bash tools/check.sh` fails on origin/dev before my changes (site/index.html lacks the Open Graph and Twitter tags), as cl-8.send.synthetic reported at 01:15Z.
+
+2026-12-05T01:30Z
+- S-9 (with the architect): prototype of the v0.1.2 secret module in s9/, built to the architect's plan (cell/specs/2026-12-05__client-v0-1-2.md at 2d0f3a3). 13 of 13 tests against an in-memory API matched to SG/Send 522192c, 13 of 13 against v0.1.1's own; v0.1.1's suite on the matched server 42 of 44, the two failures the plan names. Review: cell/reviews/2026-12-05__client-v0-1-2__dev.md.
+- Blocked, one item: running SG/Send's real User Lambda locally (in memory) to check the matched server by running, not reading, was refused by this session's permission check. Not worked around; asked via the conductor.
+- Next: the same code as releases/v0.1.2/ in a local clone of SGit-AI__Website__Send__API on a feature branch, nothing pushed there, once the architect folds the review in.

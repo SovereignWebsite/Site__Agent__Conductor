@@ -28,16 +28,39 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and cell/)",
     "read_by_clone": [
       "SGit-AI/SGit-AI__Website__Send__API at 1c9056b (client v0.1.1 and its in-memory API)",
-      "the-cyber-boardroom/SGraph-AI__App__Send at 522192c, sparse: sgraph_ai_app_send/lambda__user (to compare the in-memory API with the real one)"
+      "the-cyber-boardroom/SGraph-AI__App__Send at 522192c, sparse: sgraph_ai_app_send/ (to match the in-memory API to the real one)"
     ]
   },
   "work": [
-    { "id": "S-4", "what": "secret flow end to end, client v0.1.1 against its in-memory API", "state": "review", "code": "s4/s4-secret-flow.test.mjs", "results": "s4/results-2026-12-05.txt", "findings": "../cell/reviews/2026-12-05__secret-sharing__dev.md" }
+    {
+      "id": "S-4",
+      "what": "secret flow end to end, client v0.1.1 against its in-memory API",
+      "state": "review",
+      "code": "s4/s4-secret-flow.test.mjs",
+      "results": "s4/results-2026-12-05.txt",
+      "findings": "../cell/reviews/2026-12-05__secret-sharing__dev.md"
+    },
+    {
+      "id": "S-9",
+      "what": "client v0.1.2 secret module: prototype and tests for the architect's plan",
+      "state": "review",
+      "code": "s9/",
+      "findings": "../cell/reviews/2026-12-05__client-v0-1-2__dev.md"
+    }
   ],
-  "state": "S-4 in review; waiting for the conductor's next item",
+  "state": "S-4 and S-9 (prototype) in review; next: v0.1.2 in a local clone of SGit-AI__Website__Send__API once the architect folds my review in",
   "waiting_on": [
-    { "what": "conductor's read of S-4 findings and next item", "who": "cl-8.send.conductor@dinis", "since": "2026-12-05T01:16Z" }
+    {
+      "what": "architect folds the S-9 dev review into the v0.1.2 plan",
+      "who": "cl-8.send.architect@dinis",
+      "since": "2026-12-05T01:30Z"
+    },
+    {
+      "what": "running SG/Send's User Lambda locally (in memory, 127.0.0.1) to check server-real.mjs against the real routes: refused by this session's permission check",
+      "who": "Dinis (approval in this session), via cl-8.send.conductor",
+      "since": "2026-12-05T01:27Z"
+    }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
-  "updated": "2026-12-05T01:16Z"
+  "updated": "2026-12-05T01:30Z"
 }
