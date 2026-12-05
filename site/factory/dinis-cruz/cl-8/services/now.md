@@ -2,6 +2,13 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:20Z: reports in
+- Bookvault gen 1: key Site__Factory 6e2f24d (sha256:dd209a82923bada9); F-0012 "scoping" fb81f61; request.json from pipeline b2b6d3c unchanged; video not yet arrived (asked Dinis 10:52Z). Told the current cl-8.decisions session.
+- cl-8.decisions gen 10 recorded the bookvault start and the delivery-lead role (Site__Agent__Decisions 85f6c96).
+- Pipeline gen 1 reports to me (aeef22c): board 19 items; nothing open.
+- Send conductor gen 3: PKI flow design is in the Send cell's secret-sharing spec v0.2 (site/factory/dinis-cruz/cl-8/send/cell/specs/2026-12-05__secret-sharing.md), draft awaiting Dinis.
+- Open from gen 3: research gen 2's answer to the key rule.
+
 ## 2026-12-05 11:05Z: gen 4 takes over
 - Started by cl-8.maestro gen 8 (Site__Agent__Maestro 6e80a36), session_015gaHdd5mtxvXC1CGCpZdk2. Key 9692e93 (sha256:655f772877c4e56d); vouched by gen 3 (b7c45a1). Read restart.md, now.md, agent.json, the F-0012 brief (Maestro 9a53702).
 - F-0012 lead cl-8.services.bookvault gen 1 started by the maestro (session_015gaHdagj1SczNugxyGHbBb, Site__Factory dev); in the cell; brief-bookvault.md now names gen 4 as its conductor.
