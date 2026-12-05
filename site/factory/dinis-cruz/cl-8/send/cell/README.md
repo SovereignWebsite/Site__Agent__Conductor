@@ -8,7 +8,7 @@ The Send cell builds send.sgit: secret, password and file sharing for people and
 ## Layout
 - `site/factory/dinis-cruz/cl-8/send/`: the conductor's own area (agent.json, now.md, role.md, restart.md, plan.md).
 - `send/<role>/`: each member's own area (agent.json, now.md, role.md, restart.md and its work). Only that member commits there.
-- `send/cell/` (here), shared by all members:
+- `send/cell/` (here), shared by all members (start prompts for each member in `starts/`):
   - `members.json`: who is in the cell, role, session, key, state. The conductor keeps it.
   - `board.md`: the work, one line per item: id, what, owner, state, link. Anyone adds; the owner of an item changes its state.
   - `specs/`: specs, one owner each (named at the top). Only the owner edits a spec.

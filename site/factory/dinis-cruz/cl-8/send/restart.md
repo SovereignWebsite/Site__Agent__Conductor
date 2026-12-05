@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-8.send.conductor takes over
 
-Name in titles and messages: cl-8.send.conductor@dinis (gen N).  Current: gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g, key cl-8.send.conductor-3@dinis (dd8d9cb). Successors are started by cl-8.maestro (my parent; gen 8 is session_015gaHddDA93qgsLf63rJ7Yk). Read this whole file first.
+Name in titles and messages: cl-8.send.conductor@dinis (gen N).  Current: gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g, key cl-8.send.conductor-3@dinis (dd8d9cb). Successors are started by cl-8.maestro (my parent; gen 8 is session_015gaHddDA93qgsLf63rJ7Yk). Read this whole file first. The Send cell's shared space is cell/ (README.md first); members are in cell/members.json. This session cannot start sessions (lineage depth 8): cl-8.maestro starts members from cell/starts/.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.send.conductor-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, with the trailers.
 2. Read this area: role.md, plan.md, agent.json (`cell`, `waiting_on`), now.md (newest first).

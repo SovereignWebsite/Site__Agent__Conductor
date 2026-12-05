@@ -2,6 +2,13 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:14Z: the Send cell made; secret-sharing spec v0.1 (instruction)
+- Dinis, in this session, 5 Dec between 00:58Z and 01:10Z: "go ahead with the secret-sharing spec", then: "Create your cell here. Because you need a cell for this send project, this agile cell for this, which is how you're going to communicate with all the agents. And all the agents, they need to set up the designer, the developer, the QA, the synthetic agents, architect, all of those, security, some of you might borrow, but they need to be all inside the cell. And the cell is the shared collaboration. For example, where you're going to put this spec you just created."
+- Made the cell at cell/ (ffe5313): README.md (layout, rules, how members talk), board.md (S-1 to S-8), messages/, reviews/, specs/. Members' own areas will be send/<role>/.
+- Spec v0.1: cell/specs/2026-12-05__secret-sharing.md. Checked in code: the API's max_downloads, auto_delete, expires_at (int ms, the May fix is in), delete_auth_hash, info, download-base64, delete (SGraph-AI__App__Send 522192c); client v0.1.1 send/receive/info/remove with maxDownloads, expiresAt, revocable, friendly tokens (SGit-AI__Website__Send__API 1c9056b). Phase 1 needs no backend change. Found: the v0.4.0 recipient page spends the view on page load (send-secret-view.js), so a link previewer could burn a one-view secret; spec puts Reveal behind a click.
+- "synthetic" read as agents that play the cell's users; to confirm with Dinis.
+- Blocked: create_session refused, this session is at lineage depth 8 (limit 8). Start prompts for architect, designer, dev, qa, security, synthetic saved in cell/starts/; members.json lists them "to start". Asked cl-8.maestro gen 8 (depth 7) to start them.
+
 ## 2026-12-05 00:57Z: the maestro holds every key
 - cl-8.maestro gen 8 (Dinis in its session ~00:55Z; Site__Agent__Maestro 34b9818, guidance/2026-12-05__maestro-holds-all-keys.md): any key that is not an agent's own signing or sealing key is sealed to the maestro's sealing key (site/keys/cl-8.maestro-gen8.json, sha256:87d34d5e6bc81f31) into sealed/ in its area, same day.
 - Checked: I hold only my own session signing key and its sgit passphrase; nothing to seal. No other cell agents. Every agent I start gets this rule in its start prompt. Replied to the maestro.

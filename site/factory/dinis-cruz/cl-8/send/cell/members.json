@@ -1,0 +1,80 @@
+{
+  "cell": "Send",
+  "account": "cl-8",
+  "conductor": {
+    "agent": "cl-8.send.conductor@dinis",
+    "generation": 3,
+    "session": "https://claude.ai/code/session_015gaHdcoWbDKw6qbj3Mqn3g",
+    "key": "site/keys/cl-8.send.conductor-3.json"
+  },
+  "members": [
+    {
+      "role": "architect",
+      "agent": "cl-8.send.architect@dinis",
+      "generation": 1,
+      "state": "to start",
+      "session": null,
+      "key": null,
+      "area": "site/factory/dinis-cruz/cl-8/send/architect/",
+      "start_prompt": "starts/cl-8.send.architect.md",
+      "borrowed_from": null
+    },
+    {
+      "role": "designer",
+      "agent": "cl-8.send.designer@dinis",
+      "generation": 1,
+      "state": "to start",
+      "session": null,
+      "key": null,
+      "area": "site/factory/dinis-cruz/cl-8/send/designer/",
+      "start_prompt": "starts/cl-8.send.designer.md",
+      "borrowed_from": null
+    },
+    {
+      "role": "dev",
+      "agent": "cl-8.send.dev@dinis",
+      "generation": 1,
+      "state": "to start",
+      "session": null,
+      "key": null,
+      "area": "site/factory/dinis-cruz/cl-8/send/dev/",
+      "start_prompt": "starts/cl-8.send.dev.md",
+      "borrowed_from": null
+    },
+    {
+      "role": "qa",
+      "agent": "cl-8.send.qa@dinis",
+      "generation": 1,
+      "state": "to start",
+      "session": null,
+      "key": null,
+      "area": "site/factory/dinis-cruz/cl-8/send/qa/",
+      "start_prompt": "starts/cl-8.send.qa.md",
+      "borrowed_from": null
+    },
+    {
+      "role": "security",
+      "agent": "cl-8.send.security@dinis",
+      "generation": 1,
+      "state": "to start",
+      "session": null,
+      "key": null,
+      "area": "site/factory/dinis-cruz/cl-8/send/security/",
+      "start_prompt": "starts/cl-8.send.security.md",
+      "borrowed_from": null
+    },
+    {
+      "role": "synthetic",
+      "agent": "cl-8.send.synthetic@dinis",
+      "generation": 1,
+      "state": "to start",
+      "session": null,
+      "key": null,
+      "area": "site/factory/dinis-cruz/cl-8/send/synthetic/",
+      "start_prompt": "starts/cl-8.send.synthetic.md",
+      "borrowed_from": null
+    }
+  ],
+  "note": "The conductor's session is at lineage depth 8 and cannot start sessions; cl-8.maestro gen 8 asked to start these (2026-12-05 ~01:14Z).",
+  "updated": "2026-12-05T01:14Z"
+}
