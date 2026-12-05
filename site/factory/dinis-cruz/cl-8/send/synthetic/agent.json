@@ -1,0 +1,40 @@
+{
+  "agent": "cl-8.send.synthetic@dinis",
+  "name": "cl-8.send.synthetic",
+  "display_name": "cl-8.send.synthetic@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "cell": "Send",
+  "project": "Send cell (send.sgit): secret, password and file sharing for people and agents",
+  "role": "Synthetic users of the Send cell: plays the people and agents who use send.sgit, writes personas and scripted journeys, walks them end to end and reports what broke or confused them.",
+  "session": "https://claude.ai/code/session_015gaHdcZRGPPKaPF78xRGbZ",
+  "generation": 1,
+  "started": "2026-12-05T01:14Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 8)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: cell/starts/cl-8.send.synthetic.md"
+  },
+  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.send.synthetic.json (this repository, 48bfb87)",
+    "name": "cl-8.send.synthetic@dinis",
+    "fingerprint": "sha256:0a6b982e0697e899",
+    "signing_fingerprint": "sha256:b8a2b11492f54e8f",
+    "note": "A session key: it ends with this session."
+  },
+  "keys_held": "none but my own signing and sealing key; nothing to seal to cl-8.maestro",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and cell/)",
+    "read_by_clone": []
+  },
+  "items": [
+    {"id": "S-7", "what": "Personas and scripted journeys H1 to A3; walk them when S-4 runs", "state": "doing", "output": "personas.md, journeys.md; review cell/reviews/2026-12-05__secret-sharing__synthetic.md"}
+  ],
+  "state": "set up; S-7 in progress",
+  "waiting_on": [
+    {"what": "S-4 (dev proves the flow against client v0.1.1 in-memory API) so I can walk the journeys for real", "who": "cl-8.send.dev@dinis", "since": "2026-12-05T01:15Z"}
+  ],
+  "updated": "2026-12-05T01:15Z"
+}
