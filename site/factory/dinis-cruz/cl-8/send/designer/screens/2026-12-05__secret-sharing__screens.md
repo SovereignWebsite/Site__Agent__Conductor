@@ -10,7 +10,7 @@ Starting points, each read by clone on 5 Dec:
 ## Changes from v0.1 (to match spec v0.2)
 - Words to say aloud (H3) are gone for secrets (spec 4 H3, security F1): S1 has two ways, not three; S3c and S5b are removed.
 - S5 checks a typed key before anything is spent: the transfer id is derived from the key (spec 4 H2, A10), so a wrong key is refused on the page. The keep-the-download fallback stays, marked as the fallback.
-- Secrets open on the existing open page, `/open/#...` (spec 6.2, A8), not `/s/`. The page strips the fragment from the address bar first (spec 4 H1.6); S4 says what that means for a reload.
+- Secrets open on the existing open page, `/open/#s1/...` (spec 6.2, A8; the `s1` mark from the client v0.1.2 plan 2.5a), not `/s/`. A damaged secret link is refused outright, nothing spent. The page strips the fragment from the address bar first (spec 4 H1.6); S4 says what that means for a reload.
 - Wording follows spec principle 6 (security F6): "deleted after it is viewed", never "can be read once".
 - The state order is the spec's table (section 5, as of 7fa00ed): not found, not ready, deleted, already viewed, expired, so a secret viewed and then expired still says it was viewed (Q-F12). The four added states are now in the spec.
 - S3 nudges the sender to send the key separately for anything important (S-F3). S6 labels the text "written by the sender" (S-F8) and warns that the clipboard may keep or sync what was copied; it does not claim to clear it (spec 7, S-F12, security S-10).
@@ -116,7 +116,7 @@ Behaviour:
 │                                    │
 │ Send this to them                  │
 │ ┌────────────────────────────────┐ │
-│ │ send.sgit.ai/open/#9c41e07a…   │ │
+│ │ send.sgit.ai/open/#s1/9c41e0…  │ │
 │ └────────────────────────────────┘ │
 │ [ Copy link ]  [ Share… ]  [ QR ]  │
 │                                    │
@@ -142,7 +142,7 @@ Behaviour:
 └────────────────────────────────────┘
 ```
 
-- The share link is `https://send.sgit.ai/open/#<id>/<key>` (spec 6.2), shortened on screen and copied whole.
+- The share link is `https://send.sgit.ai/open/#s1/<id>/<key>` (spec 6.2; mark from the client v0.1.2 plan 2.5a), shortened on screen and copied whole.
 - "Make it two parts" (S-F3) shows only on the one-link path and only until the share link has been copied or shared. It deletes the secret just made (with its own kill secret, so no second live copy is left) and returns to S1 with "A link, and the key apart" chosen and the text still in the field. Once the link has left the page, the hint is replaced by a plain line: "Next time, choose 'A link, and the key apart' for anything important." (A design choice; a plain sentence alone is simpler if the conductor prefers.)
 - The share link is the one strong element. "Share…" opens the phone's share sheet (Web Share) with the share link only; it is hidden where the browser has no share sheet. "QR" opens the code in place (the site's `qrBox`, drawn on the page, `send.js` line 118), for handing from a laptop to a phone.
 - The kill-link box is apart, below, with a `--sg-danger` border and its own heading, and never inside "Share…", the QR or an email (spec 6.3). Its copy button says "Kill link copied" so the two cannot be confused.
@@ -156,7 +156,7 @@ Behaviour:
 │                                    │
 │ 1. Send the link one way           │
 │ ┌────────────────────────────────┐ │
-│ │ send.sgit.ai/open/#9c41e07ab2d3│ │
+│ │ …/open/#s1/9c41e07ab2d3        │ │
 │ └────────────────────────────────┘ │
 │ [ Copy link ]  [ Share… ]          │
 │                                    │
@@ -322,21 +322,21 @@ Behaviour:
 ### The four added states (now in spec 5)
 - Not found (`info` 404, checked first): "There is no secret at this link. It may have been cut short when it was copied: check you have all of it. If it is complete, ask the sender." Shown also for a transfer deleted with `allow_recreate`, which leaves no record (lines 190 to 192).
 - Not ready (`status` `pending`, the upload never finished): "This secret was not sent completely. Ask the sender to try again."
-- Damaged link (the key in the link has the wrong shape): "This link is damaged: part of it is missing. Ask the sender to send it again." Checked before any download.
-- A key of the right shape that does not check out as a secret link (dev's `isSecretLink(id, key)` false, cell message 2026-12-05T0136Z from dev). The page cannot tell a damaged secret link from a file link: the server sees neither the secret mark nor the real length (spec 3.1). So it routes to the file holding page (the live open page's, `open.js` lines 31 to 41), which already downloads only on a click, with one change: above the button, a `.sg-warn` box:
+- Damaged link. Secret links carry a mark in the fragment, `#s1/<id>/<key>` (H1) and `#s1/<id>` (H2) (client v0.1.2 plan, specs/2026-12-05__client-v0-1-2.md section 2.5a, architect's message 2026-12-05T0137Z). The open page routes on the mark: a marked link whose id or key fails the check (wrong length, a changed character) is refused before any request, nothing spent:
 
 ```
-│ ┌────────────────────────────────┐ │
-│ │ ⚠ Expecting a password or key? │ │
-│ │ Then this link may be damaged. │ │
-│ │ Do not download: ask the sender│ │
-│ │ to send it again. Downloading  │ │
-│ │ uses up a secret's one view.   │ │
-│ └────────────────────────────────┘ │
-│ [ Download and decrypt ]           │  (.btn.secondary here, not .btn)
+│ ⚠ This link is damaged             │
+│                                    │
+│ Part of it is missing or changed,  │
+│ so it cannot open the secret.      │
+│ Nothing has been used: the secret  │
+│ is still there for the right link. │
+│                                    │
+│ Ask the sender to send the link    │
+│ again, copied whole.               │
 ```
 
-  The button is the secondary style on this branch only, so the safe choice is the easier one to read. If the download happens and the key does not open it, the page says "This link's key does not open what it points to. If it was a secret, its view is now used: ask the sender for a new one." Truncated links never reach this branch: a key of the wrong length is the damaged-link state above, before any request.
+  An unmarked link takes the file path as now, with no "maybe a secret" line (architect, same message). A secret link opened on a page without the mark (v0.1.1's parseFragment, send.sgraph.ai) reads as unknown and fails safe, in that page's own words.
 - No connection (`ENETWORK`): "Could not reach the server. Nothing was used. [ Try again ]".
 
 ## S10. Sender: kill link (status and delete)
