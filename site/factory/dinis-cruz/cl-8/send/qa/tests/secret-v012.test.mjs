@@ -1,0 +1,185 @@
+/* secret-v012.test.mjs: QA's tests of the client v0.1.2 candidate's secret module (send/send-secret.js), board S-15,
+ * by cl-8.send.qa@dinis. Candidate: cl-8.send.dev's patch dev/s9/v0.1.2/ on SGit-AI__Website__Send__API 1c9056b,
+ * applied in a local clone only. Runs against that release's own in-memory server (matched to the real API 522192c).
+ * Skips everything when SEND_API points at a release without send-secret.js.
+ *
+ *   SEND_API=<clone with the patch>/releases/v0.1.2 node --test tests/secret-v012.test.mjs
+ */
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import path from 'node:path'
+import { pathToFileURL } from 'node:url'
+
+const REL = process.env.SEND_API
+if (!REL) throw new Error('set SEND_API to a release folder')
+const has = fs.existsSync(path.join(REL, 'send/send-secret.js'))
+const imp = p => import(pathToFileURL(path.join(REL, p)).href)
+const HOUR = 3600 * 1000, DAY = 24 * HOUR
+const T = has ? test : test.skip
+
+let S, startServer, SendTransfers, link
+if (has) {
+    S = await imp('send/send-secret.js');
+    ({ startServer } = await imp('tests/server.mjs'));
+    ({ SendTransfers } = await imp('send/send-transfers.js'))
+    link = await imp('send/send-link.js')
+}
+async function srv() { const token = 'qa-' + Date.now(); const s = await startServer({ token }); return { s, api: new SendTransfers({ endpoint: s.base, accessToken: token }), token } }
+const send = (api, o = {}) => S.sendSecret({ transfers: api, text: 'pa55 wörd\n🔑', note: 'for QA', maxDownloads: 1, expiresAt: Date.now() + DAY, ...o })
+const flip = k => k.slice(0, 20) + (k[20] === 'A' ? 'B' : 'A') + k.slice(21)
+
+T('E-01 sizes: the server sees a bucket size and application/octet-stream; different secrets and notes in one bucket store the same size (QA F11 fixed)', async () => {
+    const { s, api } = await srv()
+    try {
+        const a = await send(api, { text: 'a', note: '' })
+        const b = await send(api, { text: 'a much longer password 123!', note: 'x'.repeat(300) })
+        const ia = await api.info(a.transferId), ib = await api.info(b.transferId)
+        assert.equal(ia.file_size_bytes, 1024); assert.equal(ib.file_size_bytes, 1024)
+        assert.equal(ia.content_type_hint, 'application/octet-stream')
+        assert.equal(s.transfers.get(a.transferId).payload.length, s.transfers.get(b.transferId).payload.length)
+    } finally { await s.close() }
+})
+
+T('E-02 round trip: text with new lines, Unicode and emoji, and the note, come back exactly', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        const o = await S.openSecret({ transfers: api, transferId: r.transferId, keyString: r.keyString })
+        assert.equal(o.kind, 'secret'); assert.equal(o.text, 'pa55 wörd\n🔑'); assert.equal(o.note, 'for QA')
+    } finally { await s.close() }
+})
+
+T('E-03 H2 key check (security S-10): right key with spaces and line breaks passes; one character changed, another secret\'s key, short and empty keys refused; no request made; download_count 0', async () => {
+    const { s, api } = await srv()
+    try {
+        const a = await send(api), b = await send(api)
+        assert.match(a.transferId, /^[a-f0-9]{12}$/)
+        assert.equal(await S.checkKey(a.transferId, ' ' + a.keyString.slice(0, 20) + '\n' + a.keyString.slice(20) + ' '), a.keyString)
+        const before = s.log.length
+        for (const [k, code] of [[flip(a.keyString), 'EKEYMISMATCH'], [b.keyString, 'EKEYMISMATCH'], [a.keyString.slice(0, 42), 'EKEYSHAPE'], ['', 'EKEYSHAPE']])
+            await assert.rejects(S.checkKey(a.transferId, k), e => e.code === code, k)
+        assert.equal(s.log.length, before)
+        await assert.rejects(S.openSecret({ transfers: api, transferId: a.transferId, keyString: flip(a.keyString), keyTyped: true }), e => e.code === 'EKEYMISMATCH')
+        assert.equal((await api.info(a.transferId)).download_count, 0)
+    } finally { await s.close() }
+})
+
+T('E-04 FINDING V1: a key that came in the link (keyTyped false) is not checked against the id, so a damaged H1 link spends the view before decryption fails', async () => {
+    const { s, api } = await srv()
+    try {
+        const a = await send(api)
+        await assert.rejects(S.openSecret({ transfers: api, transferId: a.transferId, keyString: flip(a.keyString) }))
+        assert.equal((await api.info(a.transferId)).download_count, 1, 'records today\'s behaviour; QA asks for the check on every key (review V1)')
+    } finally { await s.close() }
+})
+
+T('E-05 readState never downloads: ten reads leave download_count 0 (previewer safety)', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        for (let i = 0; i < 10; i++) assert.equal((await S.readState(api, r.transferId)).state, 'ready')
+        assert.equal((await api.info(r.transferId)).download_count, 0)
+    } finally { await s.close() }
+})
+
+T('E-06 state table on the matched server: ready, viewed, deleted, expired, not found, offline', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        await S.openSecret({ transfers: api, transferId: r.transferId, keyString: r.keyString })
+        assert.equal((await S.readState(api, r.transferId)).state, 'viewed')
+        const k = await send(api)
+        await S.killSecret({ transfers: api, transferId: k.transferId, deleteSecret: k.deleteSecret })
+        assert.equal((await S.readState(api, k.transferId)).state, 'deleted')
+        const e = await send(api, { expiresAt: Date.now() + 200 })
+        await new Promise(ok => setTimeout(ok, 350))
+        assert.equal((await S.readState(api, e.transferId)).state, 'expired')
+        assert.equal((await S.readState(api, 'abcdefabcdef')).state, 'not-found')
+        assert.equal((await S.readState(new SendTransfers({ endpoint: 'http://127.0.0.1:9' }), r.transferId)).state, 'offline')
+    } finally { await s.close() }
+})
+
+T('E-07 viewed then expired reads as viewed, not expired (QA F12 fixed)', () => {
+    const info = { status: 'exhausted', download_count: 1, max_downloads: 1, downloads_remaining: 0, is_expired: true, expires_at: Date.now() - 1 }
+    assert.equal(S.stateOf(info).state, 'viewed')
+    assert.equal(S.stateOf({ ...info, status: 'deleted' }).state, 'deleted')
+    assert.equal(S.stateOf({ status: 'completed', max_downloads: 3, download_count: 1, downloads_remaining: 2, is_expired: false }).viewsLeft, 2)
+})
+
+T('E-08 kill outcomes: killed, then already-gone; wrong kill secret; not found; and the kill works with no access token', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        const noToken = new SendTransfers({ endpoint: s.base })
+        assert.equal((await S.killSecret({ transfers: noToken, transferId: r.transferId, deleteSecret: 'x'.repeat(32) })).outcome, 'wrong-kill-secret')
+        assert.equal((await S.killSecret({ transfers: noToken, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'killed')
+        assert.equal((await S.killSecret({ transfers: noToken, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'already-gone')
+        assert.equal((await S.killSecret({ transfers: noToken, transferId: 'abcdefabcdef', deleteSecret: r.deleteSecret })).outcome, 'not-found')
+    } finally { await s.close() }
+})
+
+T('E-09 kill of a transfer made without a delete secret maps to not-revocable (409 on the real API)', async () => {
+    const { s, api } = await srv()
+    try {
+        const f = await api.send({ bytes: new Uint8Array(10), maxDownloads: 1 })
+        assert.equal((await S.killSecret({ transfers: api, transferId: f.transferId, deleteSecret: 'x'.repeat(32) })).outcome, 'not-revocable')
+    } finally { await s.close() }
+})
+
+T('E-10 links (security test 4): the share link has no delete secret, the kill link has no key; neither parses as the other', async () => {
+    const { s, api } = await srv()
+    try {
+        const r = await send(api)
+        const L = S.secretLinks({ openUrl: 'https://send.example/open/', killUrl: 'https://send.example/kill/', transferId: r.transferId, keyString: r.keyString, deleteSecret: r.deleteSecret })
+        assert.ok(!L.share.includes(r.deleteSecret)); assert.ok(!L.kill.includes(r.keyString))
+        assert.equal(S.parseKillFragment(L.share), null)
+        assert.notEqual(link.parseFragment(L.kill).kind, 'transfer')
+        const H2 = S.secretLinks({ openUrl: 'https://send.example/open/', killUrl: 'https://send.example/kill/', transferId: r.transferId, keyString: r.keyString, deleteSecret: r.deleteSecret, keySeparate: true })
+        assert.ok(!H2.share.includes(r.keyString)); assert.equal(H2.key, r.keyString)
+    } finally { await s.close() }
+})
+
+T('E-11 sendSecret refuses unlimited views, no expiry, and an empty secret; a secret too long for 64 KiB is ETOOLARGE', async () => {
+    const { s, api } = await srv()
+    try {
+        await assert.rejects(send(api, { maxDownloads: 0 }), e => e.code === 'EVIEWS')
+        await assert.rejects(send(api, { expiresAt: 0 }), e => e.code === 'EEXPIRY')
+        await assert.rejects(send(api, { text: '' }), e => e.code === 'EEMPTY')
+        await assert.rejects(send(api, { text: 'x'.repeat(64 * 1024) }), e => e.code === 'ETOOLARGE')
+    } finally { await s.close() }
+})
+
+T('E-12 FINDING V2: sendSecret accepts an expiry already in the past and one beyond 7 days (the page must bound it, or the module should)', async () => {
+    const { s, api } = await srv()
+    try {
+        const past = await send(api, { expiresAt: Date.now() - 1000 })
+        assert.equal((await S.readState(api, past.transferId)).state, 'expired', 'made already expired')
+        const far = await send(api, { expiresAt: Date.now() + 365 * DAY })
+        assert.equal((await S.readState(api, far.transferId)).state, 'ready')
+    } finally { await s.close() }
+})
+
+T('E-13 nothing secret in the server log: no key, delete secret, access token, secret text or note', async () => {
+    const { s, api, token } = await srv()
+    try {
+        const r = await send(api)
+        await S.readState(api, r.transferId)
+        await S.openSecret({ transfers: api, transferId: r.transferId, keyString: r.keyString })
+        await S.killSecret({ transfers: api, transferId: r.transferId, deleteSecret: r.deleteSecret })
+        const log = s.log.join('\n')
+        for (const bad of [r.keyString, r.deleteSecret, token, 'pa55', 'for QA']) assert.ok(!log.includes(bad))
+    } finally { await s.close() }
+})
+
+T('E-14 the module\'s id equals an independent derivation (Node crypto, label then the 32 raw key bytes), for 20 secrets', async () => {
+    const crypto = await import('node:crypto')
+    const { s, api } = await srv()
+    try {
+        for (let i = 0; i < 20; i++) {
+            const r = await send(api, { text: 'k' + i })
+            const want = crypto.createHash('sha256').update(Buffer.concat([Buffer.from('send.sgit.ai/h2-id/v1', 'utf8'), Buffer.from(r.keyString, 'base64url')])).digest('hex').slice(0, 12)
+            assert.equal(r.transferId, want)
+        }
+    } finally { await s.close() }
+})

@@ -83,7 +83,8 @@ test('B-04 content type: send() sends application/octet-stream unless told other
 
 // --- C: H2 key check ---------------------------------------------------------------------------------------------
 
-const h2Id = key => crypto.createHash('sha256').update('send.sgit.ai/h2-id/v1' + key).digest('hex').slice(0, 12)   // spec 4 H2 as written; S-10 may change it
+// spec v0.2 H2 and client-v0-1-2 plan: the label as UTF-8 (21 bytes), then the 32 raw key bytes (not the base64url string)
+const h2Id = key => crypto.createHash('sha256').update(Buffer.concat([Buffer.from('send.sgit.ai/h2-id/v1', 'utf8'), Buffer.from(key, 'base64url')])).digest('hex').slice(0, 12)
 async function sendH2(api, secret) {
     const key = await sc.generateKey(), keyString = await sc.exportKey(key)
     const id = h2Id(keyString)
@@ -171,13 +172,13 @@ test('D-05 FINDING (spec order): a secret viewed and then past its expiry shows 
     assert.equal(stateFor(viewedThenExpired), 'S8 expired')     // records the spec as written; QA recommends exhausted before is_expired (review F12)
 })
 
-test('D-06 the in-memory API\'s info would fall through to S4 for a spent secret, because it has no status "exhausted" or downloads_remaining: why L2 needs a real-API double', async () => {
+test('D-06 a spent secret: the v0.1.1 in-memory info falls through to S4 (no status exhausted, no downloads_remaining), why L2 needs a real-like double; on a real-like server it is S7', async () => {
     const { s, api } = await srv()
     try {
         const r = await api.send({ bytes: padTo(enc('x')), maxDownloads: 1, expiresAt: Date.now() + HOUR })
         await api.receive({ transferId: r.transferId, keyString: r.keyString })
         const i = await api.info(r.transferId)
-        assert.equal(i.downloads_remaining, undefined)
+        if ('downloads_remaining' in i) { assert.equal(stateFor(i), 'S7 viewed'); return }       // a real-like server (v0.1.2's): the table works
         assert.equal(stateFor(i), 'S4 holding')
     } finally { await s.close() }
 })

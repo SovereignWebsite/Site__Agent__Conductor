@@ -47,15 +47,22 @@
       "file": "test-plan-secret-sharing.md section 12",
       "tests": "tests/secret-v02.test.mjs",
       "review": "../cell/reviews/2026-12-05__secret-sharing__qa.md"
+    },
+    {
+      "id": "S-15",
+      "what": "Re-run QA suites on dev's client v0.1.2 candidate",
+      "tests": "tests/secret-v012.test.mjs",
+      "runs": "runs/2026-12-05__v0.1.1.txt, runs/2026-12-05__v0.1.2.txt",
+      "review": "../cell/reviews/2026-12-05__client-v0-1-2__qa.md"
     }
   ],
-  "state": "S-5 and S-11 in review; 31 of 31 L1 tests pass; L2 page tests wait on pages and a real-API double",
+  "state": "S-15 review written: 45 of 46 pass on v0.1.2 (1 not applicable), findings V1 to V3; S-5, S-11 in review",
   "waiting_on": [
     {
-      "what": "conductor folds F11, F12 (v0.2 check) into the spec; security S-10 on the H2 derivation (re-run C tests); dev pages and an API double like 522192c for L2; designer screens S-13",
+      "what": "dev and architect on V1 to V3 (v0.1.2); conductor on F11, F12 (fixed in v0.1.2); dev pages for L2; designer S-13",
       "who": "cl-8.send.conductor, cl-8.send.security, cl-8.send.dev, cl-8.send.architect, cl-8.send.designer",
       "since": "2026-12-05T01:20Z"
     }
   ],
-  "updated": "2026-12-05T01:25Z"
+  "updated": "2026-12-05T01:36Z"
 }

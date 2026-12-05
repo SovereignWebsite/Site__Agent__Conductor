@@ -17,6 +17,10 @@ const { SendTransfers }    = await imp('send/send-transfers.js')
 const link                 = await imp('send/send-link.js')
 const friendly             = await imp('send/send-friendly.js')
 
+// The in-memory server of v0.1.1 differs from the real API (522192c); v0.1.2's is matched to it. Tests that depend on
+// the difference ask the server which it is: the real info carries downloads_remaining.
+async function realLike(api, id) { return 'downloads_remaining' in (await api.info(id)) }
+
 const SECRET = 'correct horse battery staple ' + Math.random().toString(36).slice(2)
 const enc = s => new TextEncoder().encode(s)
 const dec = b => new TextDecoder().decode(b)
@@ -40,15 +44,18 @@ test('A-01 info never counts as a view: ten info calls leave download_count 0 (p
     } finally { await s.close() }
 })
 
-test('A-02 defaults: 1 view, about 24 hours, auto_delete on, revocable (spec 3.3; in-memory only for auto_delete and revocable, which real info does not return)', async () => {
+test('A-02 defaults: 1 view, about 24 hours, auto_delete on (spec 3.3); real-like servers show it as status exhausted after the view', async () => {
     const { s, api } = await setupWithToken()
     try {
         const r = await api.send(secretDefaults())
         const i = await api.info(r.transferId)
         assert.equal(i.max_downloads, 1)
-        assert.equal(i.auto_delete, true)
-        assert.equal(i.revocable, true)
         assert.ok(Math.abs(i.expires_at - (Date.now() + 24 * HOUR)) < 60 * 1000)
+        if (await realLike(api, r.transferId)) {                      // real info has neither field; auto_delete shows as status exhausted after the view
+            assert.equal(i.auto_delete, undefined); assert.equal(i.revocable, undefined)
+            await api.receive({ transferId: r.transferId, keyString: r.keyString })
+            assert.equal((await api.info(r.transferId)).status, 'exhausted')
+        } else { assert.equal(i.auto_delete, true); assert.equal(i.revocable, true) }
     } finally { await s.close() }
 })
 
@@ -100,21 +107,24 @@ test('A-06 expiry: after expires_at, info still answers (so the page can say "Ex
     } finally { await s.close() }
 })
 
-test('A-07 kill: with the delete secret the transfer goes; then info and reveal are ENOTFOUND (404)', async () => {
+test('A-07 kill: with the delete secret the transfer goes; reveal is ENOTFOUND (404); info is a tombstone "deleted" on real-like servers, 404 on the v0.1.1 in-memory one', async () => {
     const { s, api } = await setupWithToken()
     try {
         const r = await api.send(secretDefaults())
         assert.ok(r.deleteSecret && r.deleteSecret.length >= 32)
+        const real = await realLike(api, r.transferId)
         await api.remove(r.transferId, r.deleteSecret)
-        await assert.rejects(api.info(r.transferId), e => e.code === 'ENOTFOUND')
+        if (real) assert.equal((await api.info(r.transferId)).status, 'deleted')        // tombstone (522192c)
+        else await assert.rejects(api.info(r.transferId), e => e.code === 'ENOTFOUND')
         await assert.rejects(api.receive({ transferId: r.transferId, keyString: r.keyString }), e => e.code === 'ENOTFOUND')
     } finally { await s.close() }
 })
 
-test('A-08 IN-MEMORY ONLY: after a kill, info gives the same 404 as an id that never existed (the real API 522192c keeps a tombstone, status "deleted")', async () => {
+test('A-08 IN-MEMORY ONLY: after a kill, info gives the same 404 as an id that never existed (the real API 522192c keeps a tombstone, status "deleted")', async (t) => {
     const { s, api } = await setupWithToken()
     try {
         const r = await api.send(secretDefaults())
+        if (await realLike(api, r.transferId)) return t.skip('real-like server: a kill leaves a tombstone, covered by A-07')
         await api.remove(r.transferId, r.deleteSecret)
         const killed = await api.info(r.transferId).catch(e => [e.code, e.status])
         const never  = await api.info('neverexisted1').catch(e => [e.code, e.status])
@@ -132,12 +142,15 @@ test('A-09 kill with a wrong secret is refused (403) and the secret still opens'
     } finally { await s.close() }
 })
 
-test('A-10 IN-MEMORY ONLY: kill needs the access token as well as the delete secret (the real API 522192c checks only the delete secret)', async () => {
+test('A-10 kill without the access token: refused (EAUTH) on the v0.1.1 in-memory server; works on real-like servers, as 522192c checks only the delete secret', async () => {
     const { s, api } = await setupWithToken()
     try {
         const r = await api.send(secretDefaults())
         const noToken = new SendTransfers({ endpoint: s.base })
-        await assert.rejects(noToken.remove(r.transferId, r.deleteSecret), e => e.code === 'EAUTH')
+        if (await realLike(api, r.transferId)) {                      // real: the delete secret alone is enough
+            const out = await noToken.remove(r.transferId, r.deleteSecret)
+            assert.equal(out.status, 'deleted')
+        } else await assert.rejects(noToken.remove(r.transferId, r.deleteSecret), e => e.code === 'EAUTH')
     } finally { await s.close() }
 })
 

@@ -13,7 +13,7 @@ Real API code read too: the-cyber-boardroom/SGraph-AI__App__Send 522192c, Routes
 
 | Level | What | Where | State |
 |---|---|---|---|
-| L1 API | The client against the API: views, expiry, kill, keys, logs; v0.2 padding, H2 key check, state table on real-API `info` shapes | `qa/tests/secret-api.test.mjs` (17) and `qa/tests/secret-v02.test.mjs` (15), in-memory API, no network | written, 32 of 32 pass |
+| L1 API | The client against the API: views, expiry, kill, keys, logs; v0.2 padding, H2 key check, state table on real-API `info` shapes | `qa/tests/secret-api.test.mjs` (17) and `qa/tests/secret-v02.test.mjs` (15), in-memory API, no network | written, 32 of 32 pass on v0.1.1; with `secret-v012.test.mjs` (14) 45 of 46 pass on the v0.1.2 candidate, 1 not applicable (S-15) |
 | L2 page | The pages S1 to S11 in a real browser (Playwright, Chromium here): network log, storage, DOM, keyboard, axe | a static copy of the new UI plus the in-memory API on localhost | to write when dev (S-4) and designer (S-3) have pages |
 | L3 deployed | The same L2 suite plus previewers, headers and the 404 path, on the host the UI is released to | only when Dinis (or the conductor with his word) allows calls that create data there | blocked: no host, no permission |
 | L4 manual | Real phones, screen readers, real chat apps as previewers | a person or the synthetic agent (S-7) with devices | planned |
@@ -23,6 +23,7 @@ Run L1:
 ```
 git clone https://github.com/SGit-AI/SGit-AI__Website__Send__API.git /tmp/api
 SEND_API=/tmp/api/releases/v0.1.1 node --test site/factory/dinis-cruz/cl-8/send/qa/tests/*.test.mjs
+# the tests ask the server whether it behaves like the real API (info has downloads_remaining) and assert accordingly
 ```
 
 Pass rule for a release: every L1 and L2 case passes; every L3 case marked "release gate" passes on the deployed host; L4 has no open "blocker".

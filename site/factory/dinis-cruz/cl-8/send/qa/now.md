@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:36Z
+- S-15: applied dev's v0.1.2 patch in a local clone; release tests 57 of 57; my suites (46 tests) 45 pass, 1 skip on v0.1.2; 32 pass, 14 skip on v0.1.1. Tests made server-aware (real-like vs v0.1.1 in-memory); new tests/secret-v012.test.mjs (E-01 to E-14). Review: ../cell/reviews/2026-12-05__client-v0-1-2__qa.md. F11 and F12 fixed in v0.1.2; new V1 (link key not checked, damaged link spends the view), V2 (past or over-long expiry accepted), V3 (400 not mapped); V4 withdrawn (spec already says raw key bytes; my C tests now use them).
+
 ## 2026-12-05 01:35Z
 - Security's S-10 (01:32Z) keeps the v0.2 H2 derivation: my C tests stand. Added C-05 for its three conditions; 32 of 32 pass. Plan maps security's acceptance list; clipboard line follows its correction.
 
