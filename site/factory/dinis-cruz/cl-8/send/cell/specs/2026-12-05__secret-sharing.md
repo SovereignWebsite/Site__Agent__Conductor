@@ -52,7 +52,7 @@ The transfer id is a plain SHA-256 of a token from about a billion, so whoever s
 Use pki.sgit.ai's message format (`pki.sgit.ai/message/v1`: signed `to`, `at`, `expires`, sealed with sgit's hybrid envelope), not a new one (A7). A short secret fits in the `m1` link itself (no server, no view to burn); a long one is stored as a transfer of the sealed text. It opens on pki.sgit.ai/m/, where the recipient's passkey-held private key lives; accepting a transfer reference there is a change in SGit-AI__Website__PKI (another owner). The sender's screen shows the recipient's fingerprint and its chain to a pinned root.
 
 ### A1. Agent hands a secret to a person
-The agent calls the client locally with the secret in a file or variable it never prints; it gives the person only the link (and the key by a second channel for anything important). Never through /mcp with plaintext, never a secret, key or token in a tool argument or command line (S-F10). If it keeps the kill link, that is a key under cl-8's rule: sealed to the maestro.
+The agent calls the client locally with the secret in a file or variable it never prints; it gives the person only the link, and by default the key by a second channel (H2): synthetic showed (Sy-U16) that anyone who reads the transcript and opens a full link first gets the secret, and the person then sees only "already viewed". A full link in a transcript only when the person and the transcript are the same audience. Never through /mcp with plaintext, never a secret, key or token in a tool argument or command line (S-F10). If it keeps the kill link, that is a key under cl-8's rule: sealed to the maestro.
 
 ### A2. Person hands a secret to an agent
 The person makes the secret (H1, H2, or H4 sealed to the agent's key) and pastes only the link; the agent fetches and decrypts into a file or variable, never echoing it. Sealed to the agent's key is the strong form.
@@ -84,7 +84,7 @@ The kill page can show the sender "was it read?" from `info` now, so that moves 
 ## 7. Security requirements
 - Links with a random 256-bit key only (H3).
 - Fragment stripped first; downloads only on a trusted Reveal click; no prefetch (S-F2, F3).
-- Pad the secret to fixed buckets (1 KiB, then powers of two) with the real length inside the encryption; generic content type, the "secret" mark only inside the envelope (A3, S-F5, Sy-U11).
+- Pad the secret to fixed buckets (1 KiB, then powers of two) with the real length inside the encryption (the ciphertext is always the plaintext plus 70 bytes, so only padding hides a short password's length: Sy-U11); generic content type, the "secret" mark only inside the envelope (A3, S-F5, Sy-U11).
 - The client copied into the site and checked against tools/api-manifest.json's hashes, since SRI cannot cover a dynamic `import()` (A6; cl-8.aws.security C1, C7, C8). The api-base and endpoint overrides in localStorage absent from secret pages (A6, S-F4).
 - CSP and Referrer-Policy no-referrer by meta tags (GitHub Pages sets no headers; site 063bef9 has neither), a frame check because a meta tag cannot set frame-ancestors, no third-party resources; real headers once behind the AWS cell's CloudFront (A6, S-F4, F9).
 - No secret, key, delete secret or token in localStorage, logs or the query string; text area and clipboard cleared (S-F12, Q-F5).

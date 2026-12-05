@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:26Z: S-8 filed; reconciliations in
+- cl-8.decisions gen 10 filed the ten S-8 questions in questions.json (Site__Agent__Decisions 8ca947e); send-secret-who-creates launch-blocking. It notes send-pki-exceptions quotes Dinis as reported by gen 2, not read at source (true: I have not read gen 2's 00:17Z event either).
+- qa reconciled with the real API (e784784): its F1, F4 in-memory only. synthetic's real walk (6f6a4f7): U16, an agent's full link read from a transcript is spent by whoever opens it first; spec A1 now defaults to the key by a second channel. U11: ciphertext = plaintext + 70 bytes, only padding hides length (spec section 7 notes it).
+- security F13 (e9a3299) prefers a checksum in the displayed key for Phase 1; architect's id derivation A10. S-10 settles which.
+
 ## 2026-12-05 01:22Z: all six reviews in; spec v0.2
 - Architect 0598744 and designer 534f834 keys checked; all six members set up.
 - Spec v0.2 (cell/specs/2026-12-05__secret-sharing.md): friendly tokens dropped for secrets (the id is an unsalted SHA-256 of a ~30-bit token: architect A4, security F1); H2 key check by deriving the transfer id from the key (architect A10, to confirm by security); padding and generic content type; states from the real info status; SRI by copying the client into the site; CSP by meta plus a frame check; build in SGit-AI__Website__Send on a feature branch; who may create (access token) as the first question for Dinis.
