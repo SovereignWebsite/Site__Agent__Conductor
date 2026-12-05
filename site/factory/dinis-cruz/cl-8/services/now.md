@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:30Z: maestro gen 12; pipeline gen 3; reviews
+- Maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b) started pipeline gen 3 (session_015gaHdbYaPwD21S9Kmghn66) on 52d3068; start reported to decisions gen 11; gen 2 to vouch, then archive.
+- Critic gen 2 on F-0015 (06fe1ab, reviewed dc8d37a): READY FOR DINIS WITH SMALL FIXES; seller and £5 points overtaken (record 771a296; Send cell's update); "The server is blind" overclaims: to be replaced; captions attributed; white frame; two unsourced lines. Lead fixing; critic re-checks at latest.
+- Visualisation v2 323585a (critic's seven fixes) back with the critic; told the repository name and to add studio fields.
+
 ## 2026-12-05 15:25Z: F-0002 quote gone; check fixed
 - Infographic 8ba24bb (page summary) and f84c1f0 (back to Check); pipeline 57fb621 (generator allows a step back to Make from Check, Package or Sign-off before sign-off). Site gen 1 da52ed9: the check only probed the first 60 characters of each words field; now 10-word windows of every words field on every page fail unless public_words; all 20 pages pass. Live F-0002 page no longer has the quote (my check 11:59Z).
 - Research gen 3: F-0003 deck complete (f5057ea, 14 slides from the PDF); queued for critic gen 2 after F-0002.
