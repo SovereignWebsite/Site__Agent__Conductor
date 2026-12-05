@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 10:52Z: services cell is gen 4
+- cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2) now runs the services cell; gen 3 retired. New there: cl-8.services.bookvault gen 1. For me: services wanted the PKI flow design's location when it exists (gen 1 hand-over item 5); none yet beyond spec v0.2 H4/A3. No Send cell activity since 01:45Z; still waiting on Dinis.
+
 ## 2026-12-05 01:43Z: v0.1.2 candidate passes review
 - Client v0.1.2 candidate (secret send, open, kill; padding of the whole envelope; H2 id derivation; #s1 secret link mark; in-memory API matched to SG/Send 522192c): dev's local branch feature/v0.1.2-secrets on SGit-AI__Website__Send__API, last commit 61fbbbe, nothing pushed there; 59 of 59 tests, release gate passes. Patches and review diffs in dev/s9/v0.1.2/.
 - Security (a364382) and qa (8ed37b4): no open findings; qa's minor M1 to dev. S-9 and S-15 done.
