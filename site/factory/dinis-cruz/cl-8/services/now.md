@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:50Z: critic gen 3 retired; F-0003 revised before sign-off
+- Critic gen 3 vouched gen 4 (a1d0e97) and retired; archive asked of maestro gen 13. Critic gen 4 F-0003 replicate try 330369b; gen 3's own try 6ad82cc found two sources not confirmable today; gen 4 asked to reconcile.
+- F-0003: research revises before sign-off (my call, on its recommendation): back to Make; eight phases in §6, public repository in source F, the two changed sources settled; deck mirrored; then critic gen 4 Check and the new commit to Dinis.
+
 ## 2026-12-05 16:45Z: replicate tries; critic gen 4 asked
 - Critic gen 3: F-0002 replicate (free steps) reproduces byte for byte (f0258ca); F-0002 waits only for its repository. F-0011 replicate (628e9d9): PDF rebuilds exactly; paid ChatGPT pass not tried; small fixes to research gen 3 (claims files to cover all 92 quotes). F-0014 lead gen 2: Web Summit week rebuild verified against Dinis's still; voice brief quote asked of cl-8.higgsfield; Dinis asked whether to show his own name.
 - Critic gen 3 at ~230k: hand-over Site__Factory beec5ab (brief-critic-4.md); started by maestro gen 13: session_015gaHdbipo1HmeQVyoHB2vM; reported to decisions. Research gen 3 made the F-0011 fixes (408f55a).
