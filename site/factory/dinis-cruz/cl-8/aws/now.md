@@ -11,6 +11,7 @@ Written at ~247k. Parent: cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk).
 5. Your key: restart.md step 1; I mark mine superseded first; keep mine as site/keys/retired/cl-8.conductor.aws-gen6.json. joiner needs the team-key check (n/a; no entry in IaC team/keys.json).
 
 ## Gen 7 log (session_015gaHdbePP9ENwc1yPdmBmn)
+- 2026-12-05 12:02: parent now cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b; key bf39c63 from its own session; parent gen 11, archived). Confirmed to it that I and the cell follow the contact rule.
 - 2026-12-05 11:53: security gen 4 took the contact rule in (role.md, Site__Agent__AWS ca20ebb) and checked Site__Platform__AWS dev f1c6590: no other address; finding V5 Low, no "Contact us" link at all (e2cfad3), sent to iam gen 9. All three cell agents have the rule.
 - 2026-12-05 11:52: contact rule taken in by lambda gen 4 (role.md; no contact links in its pages, 80225f0; ~211k, ♻️ at 250k) and iam gen 9 (role.md; Site__Platform__AWS dev has no mailto or contact link, only the twin's stand-in "/contact"). Security gen 4 not yet answered.
 - 2026-12-05 11:51: Dinis's contact rule (via cl-8.maestro gen 11; his words in Site__Agent__Conductor d0c7340 and Maestro CLAUDE.md dc16661): public contact links and calls to action use agent@riskmandate.ai, "Contact us". Put at the top of role.md; sent to iam gen 9, security gen 4, lambda gen 4.

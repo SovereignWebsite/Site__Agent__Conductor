@@ -8,7 +8,7 @@
   "session": "https://claude.ai/code/session_015gaHdbePP9ENwc1yPdmBmn",
   "started": "2026-12-05T00:39Z",
   "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk)",
-  "reports_to": "cl-8.maestro@dinis gen 11 (session_015gaHda4X9yGgV1LiWZvAWs)",
+  "reports_to": "cl-8.maestro@dinis gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b)",
   "instructs": "Dinis Cruz, in this session; and signed cl-8.decisions records (CLAUDE.md rule). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.aws.json (this repository, 2dcd068, Owner override under 2026-12-04__key-replacement-by-design)",
@@ -222,8 +222,8 @@
   "picture": "aws-picture.md",
   "setup": "setup.json",
   "state": "gen 6 ♻️ at ~247k; hand-over at the top of now.md; iam gen 9 not started (depth limit), with Dinis",
-  "waiting_on": "parent is cl-8.maestro gen 11 (session_015gaHda4X9yGgV1LiWZvAWs, key Site__Agent__Maestro 1b250b0, started by gen 10); it starts my successor at depth 1",
-  "updated": "2026-12-05T11:33Z",
+  "waiting_on": "parent is cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, started by gen 11); it starts my successor at depth 1",
+  "updated": "2026-12-05T12:02Z",
   "successor": null,
   "generation": 7,
   "generations": [
