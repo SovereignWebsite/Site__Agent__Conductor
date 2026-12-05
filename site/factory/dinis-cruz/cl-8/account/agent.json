@@ -71,8 +71,8 @@
   "setup": "setup.json",
   "state": "♻️ hand-over written at ~290k; waiting for gen 7 from cl-8.maestro gen 8",
   "waiting_on": [],
-  "updated": "2026-12-05T11:10Z",
-  "title": "🟢 🧭 cl-8.account.conductor@dinis (gen 8)",
+  "updated": "2026-12-05T11:35Z",
+  "title": "🟢 ♻️ 🧭 cl-8.account.conductor@dinis (gen 8)",
   "generation": 8,
   "generations": [
     {
@@ -400,5 +400,5 @@
     ]
   },
   "display_name": "cl-8.account.conductor@dinis",
-  "reports_to_note": "cl-8.maestro gen 9, session_015gaHdea23VXAc4HqXZWMDB (root), from 2026-12-05 11:00Z"
+  "reports_to_note": "cl-8.maestro gen 11, session_015gaHda4X9yGgV1LiWZvAWs, from 2026-12-05 11:32Z"
 }
