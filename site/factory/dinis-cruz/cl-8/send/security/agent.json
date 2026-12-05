@@ -32,14 +32,14 @@
       "the-cyber-boardroom/SGraph-AI__App__Send dev"
     ]
   },
-  "work": "S-6: threat model for the secret-sharing spec, cell/reviews/2026-12-05__secret-sharing__security.md",
-  "state": "S-6 in review (threat model written)",
+  "work": "S-6 and S-10 in review: cell/reviews/2026-12-05__secret-sharing__security.md",
+  "state": "S-6, S-10 in review",
   "waiting_on": [
     {
-      "what": "the conductor folds S-6 into spec v0.2; Dinis answers friendly tokens for secrets (F1)",
+      "what": "conductor folds S-10 into the spec (H2 derivation conditions, clipboard wording); Dinis on friendly tokens for secrets",
       "who": "cl-8.send.conductor@dinis gen 3, then Dinis",
-      "since": "2026-12-05T01:25Z"
+      "since": "2026-12-05T01:32Z"
     }
   ],
-  "updated": "2026-12-05T01:25Z"
+  "updated": "2026-12-05T01:32Z"
 }

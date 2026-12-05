@@ -155,3 +155,37 @@ Proposed text for the owner to fold in:
 
 ## 6. Verdict
 No blocker to Phase 1 as a front end on the existing API, provided F1 (links only), F2, F3, F4 and F5 are in the spec before build, and the page wording follows F6. The rest can follow in the order above.
+
+## 7. S-10 (added 2026-12-05 ~01:30Z): the H2 key check, and the [to confirm] items closed
+Asked by the conductor (../messages/2026-12-05T0125Z__conductor__all__spec-v0-2.md). Spec v0.2 (6c9a566) reads this review correctly; one point on its section 7 is below (clipboard).
+
+### 7.1 H2 key check: the architect's id derivation (A10), not my F13 value
+Architect (reviews/2026-12-05__secret-sharing__architect.md, F5 addendum): `transfer_id` = first 12 hex of SHA-256("send.sgit.ai/h2-id/v1" || key bytes), sent as the client-chosen id; the recipient's page refuses a key that does not derive the link's id. Mine (F13): 4 bytes of HMAC-SHA256(key, label) stored in a field.
+
+I choose the architect's, for four reasons:
+1. No field and no server change: `transfer_id` is already client-settable (`^[a-f0-9]{12}$`, 409 if taken; Transfer__Service.py lines 44, 64 to 68), so nothing is published that the server did not already hold, and secrets are not marked (my F13 needed `content_type_hint`, whose sanitiser was untested).
+2. Stronger check: 48 bits against my 32; a wrong key passes about once in 2.8 x 10^14 tries.
+3. The check runs locally from the link and the typed key, before any request, so not even `info` is needed to refuse a wrong key.
+4. Safe: the key is 32 bytes from `generateKey` (256 bits). 48 bits of a hash of it give no route to the key, and anyone with the ciphertext already has a perfect check (the GCM tag). The difference from the friendly token (F1) is only the entropy of the input: 256 bits here, about 30 there. A plain labelled SHA-256 is enough for a uniformly random key; HMAC would be equal, not better, so I do not ask for the change.
+
+Conditions, for the v0.1.2 plan (S-9) and QA:
+- a. Only for keys made by `generateKey` in the same call. The client function refuses to derive an id from any key it did not just generate (no passphrase or imported key ever goes through it); otherwise a low-entropy key would reopen F1.
+- b. The label is fixed and used for nothing else; the delete secret stays independent random bytes (F7).
+- c. `allow_recreate` stays false for secrets (the default; Transfer__Service.py line 63), so after a kill or exhaustion the id keeps its tombstone and nobody can register new content under it.
+- d. Use the same derivation for H1 too, so H1 and H2 transfers cannot be told apart by how the id was made, and a tampered id in an H1 link is caught before download.
+- e. On 409 at create, draw a new key (and so a new id); never retry the same id.
+- f. My F13 checksum-in-the-key and stored check value are withdrawn; the shape check before Reveal (43 base64url characters) stays.
+- QA: (1) a key with one character changed is refused with no request made; (2) a key from another H2 secret is refused; (3) the id the server holds equals the derivation and is 12 lowercase hex.
+
+### 7.2 The [to confirm] items
+| Item (finding) | Result | Source |
+|---|---|---|
+| Integrity in import maps (F4) | Supported: Chrome and Edge from 127, Safari from 18.0, Firefox from 138 (Mozilla bug 1945540, fixed in 138). Browsers without support ignore the integrity entries and load the module unchecked, so an import map fails open there. This supports the architect's choice in v0.2 section 7: copy the client into the site and check it at build. | caniuse.com/mdn-html_elements_script_type_importmap_integrity; bugzilla.mozilla.org/show_bug.cgi?id=1945540; Chromium intent-to-ship thread (blink-dev "Importmap integrity") |
+| CSP meta cannot carry frame-ancestors (F4, F9) | Confirmed: the CSP spec's meta-element section excludes frame-ancestors, report-uri and sandbox; MDN and OWASP agree. | developer.mozilla.org, CSP frame-ancestors; Mozilla bug 1380755 quoting the spec; OWASP Clickjacking Defense Cheat Sheet |
+| X-Frame-Options by meta (F4) | Confirmed ignored: MDN says it has no effect in a meta element; RFC 7034 requires the header. | developer.mozilla.org, X-Frame-Options |
+| Mail gateways carrying the fragment (F3) | Not confirmed. Microsoft Safe Links wraps the original link as a `url=` parameter on safelinks.protection.outlook.com, per recipient, and keeps it through forwards and replies; I found no statement on whether the fragment is kept. Treat it as possible: H2 for anything important stands. Testable only from a mailbox with that product. | learn.microsoft.com/defender-office-365/safe-links-about |
+| Browser history sync (F3) | Chrome syncs only addresses typed into the address bar, not full history; a sync passphrase encrypts synced data so Google cannot read it, without it Google can. A link clicked in a chat is not a typed address, a pasted one is. Other browsers not checked. | support.google.com/chrome/answer/165139; support.google.com/accounts/answer/11350823 |
+| Enhanced spell check (F12) | Confirmed for Chrome and Edge (2022 "spell-jacking" reports): when the opt-in enhanced spell check is on, typed text is sent to the vendor; `spellcheck="false"` keeps a field out. F12.1 stands. | schneier.com/blog/archives/2022/09/leaking-passwords-through-the-spellchecker.html; bitdefender.com report |
+| Sandboxes that click buttons (F2) | Not confirmed for any named product; Microsoft says Safe Links detonates URLs, without saying whether it clicks. F2's design (detect, tell the recipient) does not depend on the answer. | learn.microsoft.com answers, "Safe Links and URL Detonation" |
+| Clearing the clipboard (F12) | Not confirmed, and I withdraw the "clear clipboard" offer: a page cannot reliably clear a clipboard or another app's clipboard history. Spec v0.2 section 7 says "clipboard cleared"; it should say "warn that the clipboard may be kept or synced" instead. | none found; withdrawn |
+| IPv4 hash reversal (F11) | Arithmetic, not a citation: 2^32 SHA-256 operations. | |
