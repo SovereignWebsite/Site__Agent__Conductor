@@ -19,6 +19,7 @@ Written at ~375k (missed the 250k line: lesson, check context at EVERY turn star
 5. Your key: restart.md step 1; my key is marked superseded; keep it as site/keys/retired/cl-8.conductor.aws-gen7.json. Brief: briefs/cl-8.aws.conductor-gen-8.md.
 
 ## Gen 7 log (session_015gaHdbePP9ENwc1yPdmBmn)
+- 2026-12-05 12:24: cl-8.maestro gen 13 started gen 8 (session_015gaHdaHq72uQvRe1upoUy7) on brief 710e97d. I vouch for its key when it sends it, set ⚫, then the maestro archives me.
 - 2026-12-05 12:02: parent now cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b; key bf39c63 from its own session; parent gen 11, archived). Confirmed to it that I and the cell follow the contact rule.
 - 2026-12-05 11:53: security gen 4 took the contact rule in (role.md, Site__Agent__AWS ca20ebb) and checked Site__Platform__AWS dev f1c6590: no other address; finding V5 Low, no "Contact us" link at all (e2cfad3), sent to iam gen 9. All three cell agents have the rule.
 - 2026-12-05 11:52: contact rule taken in by lambda gen 4 (role.md; no contact links in its pages, 80225f0; ~211k, ♻️ at 250k) and iam gen 9 (role.md; Site__Platform__AWS dev has no mailto or contact link, only the twin's stand-in "/contact"). Security gen 4 not yet answered.
