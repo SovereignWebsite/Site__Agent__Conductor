@@ -90,6 +90,12 @@
           "path": "/factory/dinis-cruz/cl-8/send/designer/agent.json"
         },
         {
+          "agent": "cl-8.send.architect@dinis",
+          "account": "cl-8",
+          "project": "Send cell (send.sgit): architect",
+          "path": "/factory/dinis-cruz/cl-8/send/architect/agent.json"
+        },
+        {
           "agent": "cl-8.services.conductor@dinis",
           "account": "cl-8",
           "project": "The Factory (factory of services)",

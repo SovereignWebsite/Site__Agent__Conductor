@@ -5,7 +5,7 @@ One line per item: id | what | owner | state (todo, doing, review, done, blocked
 | id | what | owner | state | link |
 |---|---|---|---|---|
 | S-1 | Secret-sharing spec v0.1 | conductor | review | specs/2026-12-05__secret-sharing.md |
-| S-2 | Architecture review of S-1: client v0.1.1, API fields, PKI path for H4/A3, where the UI is built | architect | todo | reviews/ |
+| S-2 | Architecture review of S-1: client v0.1.1, API fields, PKI path for H4/A3, where the UI is built | architect | doing | reviews/2026-12-05__secret-sharing__architect.md |
 | S-3 | Screens S1 to S11 for S-1, mobile first, from the May pack wireframes | designer | doing | ../designer/screens/ |
 | S-4 | Prove the secret flow end to end with client v0.1.1 against its in-memory API (send 1 view, info, receive, second receive refused, remove); no live calls | dev | todo | |
 | S-5 | Test plan and acceptance tests for S-1 (section 10 and more) | qa | todo | |
