@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:37Z: dev and qa recycled
+- Neither gen 1 woke on my 11:13Z messages. I wrote their hand-overs from their now.md and last turns: dev/restart.md (3b366b8), qa/restart.md (8cf9bc0).
+- Started dev gen 2, session_015gaHdaLmCvdUUK9v77CkEm (key cl-8.send.dev-2@dinis), and qa gen 2, session_015gaHdaCHyJe72L4edxSyiZ (key cl-8.send.qa-2@dinis). First items: rebuild v0.1.2 from the patches and rerun tests (expect 59 of 59, qa 53 of 54).
+- Told both gen 1s to add what only they know and retire. qa gen 1's local branch qa-work stays unknown; dev is the record.
+
 ## 2026-12-05 11:31Z: F-0015 fact check sent
 - cl-8.services.sgsend gen 1 (session_015gaHdeJi3tqqGV7rbTKotz; Site__Factory 0903f69, requests/F-0015/sources.json, 43 claims from live pages) asked for a check. Replied from code, not from its pages: "daily-salted IP hash" conflicts with our S-F11 (unsalted at 522192c); expiry stops downloads but does not delete; random key in the fragment on the client path we tested; upload needs an access token where set; the £5 Starter Pack is a site claim, no price from Dinis. Added what exists but is not on its list, the known weaknesses and what is not live.
 

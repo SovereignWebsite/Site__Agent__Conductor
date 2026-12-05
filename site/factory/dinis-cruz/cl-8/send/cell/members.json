@@ -33,10 +33,10 @@
     {
       "role": "dev",
       "agent": "cl-8.send.dev@dinis",
-      "generation": 1,
-      "state": "gen 1 at ~367k, recycling: hand-over in dev/restart.md (written by the conductor); gen 2 being started by conductor gen 4",
-      "session": "https://claude.ai/code/session_015gaHdehAAWJBQp1kzDn4d2",
-      "key": "site/keys/cl-8.send.dev.json (56be728; verified against that key alone by the conductor, 01:18Z)",
+      "generation": 2,
+      "state": "gen 2 started 11:32Z by conductor gen 4; key pending. Gen 1 session_015gaHdehAAWJBQp1kzDn4d2 retiring",
+      "session": "https://claude.ai/code/session_015gaHdaLmCvdUUK9v77CkEm",
+      "key": "site/keys/cl-8.send.dev-2.json (pending)",
       "area": "site/factory/dinis-cruz/cl-8/send/dev/",
       "start_prompt": "starts/cl-8.send.dev.md",
       "borrowed_from": null
@@ -44,10 +44,10 @@
     {
       "role": "qa",
       "agent": "cl-8.send.qa@dinis",
-      "generation": 1,
-      "state": "gen 1 at ~307k, recycling: hand-over in qa/restart.md (written by the conductor); gen 2 being started by conductor gen 4",
-      "session": "https://claude.ai/code/session_015gaHdbZpYurT6FchcwVGP4",
-      "key": "site/keys/cl-8.send.qa.json (2685ed9; verified against that key alone by the conductor, 01:17Z)",
+      "generation": 2,
+      "state": "gen 2 started 11:32Z by conductor gen 4; key pending. Gen 1 session_015gaHdbZpYurT6FchcwVGP4 retiring",
+      "session": "https://claude.ai/code/session_015gaHdaCHyJe72L4edxSyiZ",
+      "key": "site/keys/cl-8.send.qa-2.json (pending)",
       "area": "site/factory/dinis-cruz/cl-8/send/qa/",
       "start_prompt": "starts/cl-8.send.qa.md",
       "borrowed_from": null
@@ -76,5 +76,5 @@
     }
   ],
   "note": "The conductor (gen 4) is at lineage depth 1 and starts and recycles members itself from starts/ plus the member's restart.md. Gen 1 members were started by cl-8.maestro gen 8 on e53d1be.",
-  "updated": "2026-12-05T11:34Z"
+  "updated": "2026-12-05T11:37Z"
 }
