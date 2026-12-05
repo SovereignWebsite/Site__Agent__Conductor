@@ -3,11 +3,11 @@
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
-  "agent": "cl-8.conductor.gmail-2@dinis",
+  "agent": "cl-8.conductor.gmail-3@dinis",
   "account": "cl-8",
   "cell": "Gmail",
-  "session": "https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g",
-  "at": "2026-12-04T11:20Z",
+  "session": "https://claude.ai/code/session_015gaHdbGdwiXy4d87etVY13",
+  "at": "2026-12-05T11:30Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e971cba",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' e971cba",
-        "out": "cl-8.conductor.gmail-2@dinis"
+        "commit": "d076d35",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' d076d35",
+        "out": "cl-8.conductor.gmail-3@dinis"
       },
-      "note": "Goes by cl-8.gmail.conductor@dinis (gen 2) in titles and messages; the Agent: trailer carries the key's name, as the signer check requires. Title: 🟢 ▶️ 🧭 cl-8.gmail.conductor@dinis (gen 2)."
+      "note": "Goes by cl-8.gmail.conductor@dinis (gen 3) in titles and messages; the Agent: trailer carries the key's name, as the signer check requires. Title: 🟢 💤 🧭 cl-8.gmail.conductor@dinis (gen 3)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g",
+        "url": "https://claude.ai/code/session_015gaHdbGdwiXy4d87etVY13",
         "path": "site/factory/dinis-cruz/cl-8/gmail/agent.json"
       },
-      "note": "Takeover. Predecessor: gen 1, https://claude.ai/code/session_015gaHdePq8A4TsnZ8vE948w (key cl-8.conductor.gmail, now retired); hand-over c1a0ab0."
+      "note": "Takeover. Predecessor: gen 2, https://claude.ai/code/session_015gaHddvrdqREsYqPwNbU5g (key cl-8.conductor.gmail-2, now retired); hand-over c5c3ccd."
     },
     {
       "group": "identity",
@@ -41,11 +41,25 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.conductor.gmail-2.json",
-        "commit": "e971cba",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.gmail-2.json"
+        "path": "site/keys/cl-8.conductor.gmail-3.json",
+        "commit": "d076d35",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.gmail-3.json"
       },
-      "note": "signing sha256:df89e1fbed70c2e5. A session key."
+      "note": "signing sha256:e529675c119a2806. A session key."
+    },
+    {
+      "group": "identity",
+      "id": "team-key",
+      "label": "Live team/keys.json entry for this key",
+      "status": "n/a",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/SovereignWebsite__IaC/blob/a03fc69/team/keys.json",
+        "cmd": "grep -c 'cl-8.conductor.gmail' team/keys.json",
+        "out": "0",
+        "commit": "a03fc69"
+      },
+      "note": "No entry names cl-8.conductor.gmail or cl-8.conductor.gmail-3 in SovereignWebsite__IaC dev a03fc69, so the site key here is the one Signers uses."
     },
     {
       "group": "identity",
@@ -54,9 +68,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e971cba",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit e971cba",
-        "out": "Good \"git\" signature for cl-8.conductor.gmail-2@dinis with ECDSA key SHA256:nj3DFXOb1Mf0bft0IfR3ZfIEOvM9TpjWEX5OMGics+g"
+        "commit": "d076d35",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit d076d35",
+        "out": "Good \"git\" signature for cl-8.conductor.gmail-3@dinis with ECDSA key SHA256:3OwBUH2tlq65aFkzf9Lh0LE/r22Qb+VX05GhnkHGgzo"
       },
       "note": ""
     },
@@ -105,7 +119,7 @@
       "evidence": {
         "path": "site/factory/dinis-cruz/cl-8/gmail/agent.json"
       },
-      "note": "reports_to cl-8.maestro@dinis (gen 3); conductor of the Gmail cell on cl-8."
+      "note": "reports_to cl-8.maestro@dinis (gen 10); conductor of the Gmail cell on cl-8."
     },
     {
       "group": "mandate",
@@ -130,7 +144,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@e971cba",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@d076d35",
             "version": 1
           },
           {
@@ -171,7 +185,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@e971cba"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@d076d35"
           },
           {
             "path": "CLAUDE.md",
@@ -206,10 +220,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e971cba",
+        "commit": "d076d35",
         "tool": "source repository at creation; add_repo push x2"
       },
-      "note": "Site__Agent__Conductor push (pushed e971cba). AgileCell__Tool__Gmail (dev 76ca955) and Site__Tool__Google__Gmail (dev 38b8567) re-attached with push 2026-12-04 ~11:18Z under Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2; no refusal. Site__Agent__Mail, AgentiCCells__Cell__Email: read by clone, no attach."
+      "note": "Site__Agent__Conductor push (pushed d076d35). AgileCell__Tool__Gmail (dev 76ca955) and Site__Tool__Google__Gmail (dev 38b8567) re-attached with push 2026-12-05 ~11:25Z under Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2; no refusal. Site__Agent__Mail, AgentiCCells__Cell__Email: read by clone, no attach."
     },
     {
       "group": "access",

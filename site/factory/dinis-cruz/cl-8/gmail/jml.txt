@@ -1,14 +1,16 @@
-**JML joiner: cl-8.conductor.gmail-2@dinis**
+**JML joiner: cl-8.conductor.gmail-3@dinis**
 
-cl-8, 2026-12-04T11:20Z
+cl-8, 2026-12-05T11:30Z
 
-14 of 19 done, 3 partial, 0 missing, 2 n/a.
+14 of 20 done, 3 partial, 0 missing, 3 n/a.
 
-**Identity** 5/5
+**Identity** 6/6
 
 - ✅ name
 - ✅ session
 - ✅ key-published
+- ➖ team-key
+  - No entry names cl-8.conductor.gmail or cl-8.conductor.gmail-3 in SovereignWebsite__IaC dev {"messa, so the site key here is the one Signers uses.
 - ✅ signing-verified
 - ✅ area
 
