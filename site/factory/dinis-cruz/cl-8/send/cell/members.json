@@ -3,9 +3,9 @@
   "account": "cl-8",
   "conductor": {
     "agent": "cl-8.send.conductor@dinis",
-    "generation": 3,
-    "session": "https://claude.ai/code/session_015gaHdcoWbDKw6qbj3Mqn3g",
-    "key": "site/keys/cl-8.send.conductor-3.json"
+    "generation": 4,
+    "session": "https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
+    "key": "site/keys/cl-8.send.conductor-4.json"
   },
   "members": [
     {
@@ -75,6 +75,6 @@
       "borrowed_from": null
     }
   ],
-  "note": "The conductor's session is at lineage depth 8 and cannot start sessions; cl-8.maestro gen 8 starts and archives members on the conductor's request (started all six on e53d1be, 01:14Z).",
-  "updated": "2026-12-05T01:21Z"
+  "note": "The conductor (gen 4) is at lineage depth 1 and starts and recycles members itself from starts/ plus the member's restart.md. Gen 1 members were started by cl-8.maestro gen 8 on e53d1be.",
+  "updated": "2026-12-05T11:16Z"
 }
