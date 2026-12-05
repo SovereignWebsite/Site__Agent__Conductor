@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:45Z: replicate tries; critic gen 4 asked
+- Critic gen 3: F-0002 replicate (free steps) reproduces byte for byte (f0258ca); F-0002 waits only for its repository. F-0011 replicate (628e9d9): PDF rebuilds exactly; paid ChatGPT pass not tried; small fixes to research gen 3 (claims files to cover all 92 quotes). F-0014 lead gen 2: Web Summit week rebuild verified against Dinis's still; voice brief quote asked of cl-8.higgsfield; Dinis asked whether to show his own name.
+- Critic gen 3 at ~230k: hand-over Site__Factory beec5ab (brief-critic-4.md); start asked of maestro gen 13.
+
 ## 2026-12-05 16:35Z: F-0002 ready for Dinis; maestro gen 13
 - Critic gen 3: F-0002 light check df7ebfa, fixes by the owner (61b25a9, no model call), re-check df3f292: READY FOR DINIS (media-before-sign-off and replicate try remain). Nine AI images live before sign-off: with Dinis.
 - Maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA, key f16f5d8) took over; sent it the facts of F-0002's unquoted paid runs. Pipeline gen 3 swept the board to owners' files (bc68a87, c8d874c).
