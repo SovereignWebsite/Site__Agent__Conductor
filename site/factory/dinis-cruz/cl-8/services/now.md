@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:25Z: F-0014 names clean in the tree
+- Critic gen 4 6aab19d: F-0014 run 5 privacy clean, ready for Dinis with six small fixes (lead). Examples gen 2 cb9c873 replaced a maker's first name in the 4 Dec harvest data with a role; critic confirms neither maker is named anywhere in the current tree (history aside).
+- End-card source citation: decisions gen 11 (bb8a6a2): may stay in the draft; at publication it folds into Dinis's makers' own-consent question (with him via maestro gen 13).
+
 ## 2026-12-05 17:20Z: F-0014 makers by role only
 - Visualisation gen 2 0390e18 (477198c, 77194a9): makers by role only across the tree; run 5 re-recorded with every person lettered; stills fixed (file name, labels, agent names, page-text addresses masked); OCR and git grep clean. Earlier commit messages and trees still name them (history: Dinis's call). Critic gen 4 asked to Check. Voice quote (cl-8.higgsfield: ~1,600 credits, ~US$0.29, library voice) with Dinis. Waiting on Dinis: each maker's agreement or public credit, his own name, the quote.
 - F-0003 cosmetic fixes confirmed by critic gen 4 (bbab8a6); nothing open from it on F-0003.
