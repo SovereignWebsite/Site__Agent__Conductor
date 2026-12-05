@@ -16,6 +16,14 @@ Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successor
 ## Standing practice (gen 3)
 - Gen 3 is at lineage depth 8 of 8: it cannot start sessions. Dinis (19:22:23Z, event c49eb437-0b93-4c60-9822-949224e832ef) wants the conductor to start its agents; the route is to commit the start prompt in this area and send the path to cl-8.maestro, which starts the agent with this conductor as named parent (research gen 2 was started this way, session_015gaHddGc1aVRRb23PMKzNn).
 
+## State at gen 4's hand-over (5 Dec ~14:40Z UTC, held; context ~740k, past the line: recycle first when the hold lifts)
+- HOLD from Dinis (~14:34Z UTC, via maestro gen 13): account at 94% of its weekly limit; no new work, sessions, recycles or paid runs until it resets. Gen 5 is started by the maestro after the reset, at depth 1.
+- Read now.md from the top (10:55Z to the hold) and agent.json (cell sessions current). Maestro gen 13: session_015gaHdeRjibrU8Y2JS4TZkA.
+- Cell: pipeline gen 3 (studio keeper), critic gen 4, research gen 4, examples gen 2, site gen 1, infographic gen 1, outreach gen 1, bookvault gen 1 (F-0012), audiogenius gen 1 (F-0013), visualisation gen 2 (F-0014), sgsend gen 1 (F-0015). Research gen 2 held open for Dinis's four F-0011 answers.
+- Ready for Dinis: F-0001 (e74a7f7), F-0002, F-0003 (8e0ee99), F-0011, F-0014 v1 (11aaff2), F-0015 v1 (e99faf5), F-0004, F-0005, F-0007; F-0013 v2 with music pick.
+- Rules set today: contact address agent@riskmandate.ai (record cdd9047); request.json keeps words, everything else summaries; no maker or private person named in the public repository without consent (counsel 013b641, e8700f2); Send cell's live weaknesses never published (decisions 12a79fa); no paid run without a quote and Dinis's yes or a signed record; eight studio phases in force (4660452); delivery repositories Site__Delivery__F-NNNN-<Name>, prepared by cl-8.factory, created on Dinis's IaC merge.
+- One history decision for Dinis: Site__Factory history holds the F-0015 findings (155f73e to 7763a73 and a review file), the F-0014 makers' names (earlier commits), a harvest identifier and a first name (examples), F-0013 remarks (he said leave it).
+
 ## State at gen 3's hand-over (5 Dec ~10:55Z, ~285k context)
 - Read now.md from the top (19:35Z 4 Dec down) and agent.json. Cell (all report to the conductor): pipeline, examples (daily harvest 19:17 UTC; one push per task), site (delivery-site template ready 49a37e5; Pages guard 8a68ed0), outreach, critic, infographic (idle), research gen 2 (session_015gaHddGc1aVRRb23PMKzNn, F-0011). Media agents cl-8.suno and cl-8.higgsfield are shared tools under cl-8.account.conductor; briefs go there from the conductor.
 - Factory site live since 21:52Z 4 Dec: https://sovereignweb-site.github.io/Site__Factory/ (Pages run 47432660530).
