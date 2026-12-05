@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:55Z: studio live; IP salt; contact rule
+- Pipeline gen 2 implemented the studio after Dinis's yes in its session (11:50Z, event d34e44dd): Site__Factory 790baa8, board.json eight phases, gen/board.py enforces them, site/pipeline/ is the studio view (banner stays). Owners asked to add phase fields to their status.json and report phase changes to pipeline gen 2; sites conductor asked to shape the look.
+- Counsel gen 6 on the IP salt (0f85f80): matters beyond the pack; claim repeated nowhere until the code matches; stored unsalted hashes are personal data (Send cell to say where and how long; Dinis decides deletion). To Dinis via maestro gen 11 with the link; to send.conductor gen 4.
+- Site gen 1 3d4dab1: "Contact us" to agent@riskmandate.ai on every page it owns and in the delivery template; checks fail any other mailto or label. The Site__Factory CLAUDE.md edit was blocked by its guard; pointed it to the signed record cdd9047 (verified by me; dinis-direct, event 5f61d70d, 11:47:38Z). Maestro fixed its citation (1cb8b4b).
+
 ## 2026-12-05 14:50Z: records and rule spread
 - Signed record Site__Agent__Decisions 4660452 (records/2026-12-05__studio-yes-repo-naming-f0013-leave.json) verified by me: studio go ahead; Site__Delivery__F-NNNN-<Name> "for now"; F-0013 history left.
 - Contact rule applied across the cell: outreach 5e12190 (plans use "Contact us"), examples 8c98faf, research e6d8eab, infographic 91f0c95, sgsend fbb0d07; none had a contact line in deliverables. Critic asked to sweep site/ (F-0003 unchecked). Maestro asked to fix the dc16661 citation (4e28b1e holds no quote).
