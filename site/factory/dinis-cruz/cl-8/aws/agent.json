@@ -170,7 +170,7 @@
     },
     {
       "agent": "cl-8.aws.security@dinis",
-      "session": "https://claude.ai/code/session_015gaHdeEMrhqBsvxexHLMme (gen 3)",
+      "session": "https://claude.ai/code/session_015gaHdcCTCEaqhgxb63trzo (gen 4)",
       "role": "security for the AWS site, first: user management on OAuth over AWS (rules, IAM, GitHub permissions), with cl-8.aws.iam; beside security.aws.a",
       "brief": "briefs/cl-8.aws.security.md (d330662)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
@@ -202,7 +202,16 @@
           "prompt": "briefs/cl-8.aws.security-gen-3.md",
           "key": "Site__Agent__AWS 068454d (signing sha256:a9ccf47f5efcab6a, Owner override; verified locally)",
           "retired": "bea793c",
-          "joiner": "d1ac44c (verify.mjs 0 failed)"
+          "joiner": "d1ac44c (verify.mjs 0 failed)",
+          "to": "2026-12-05T02:09Z",
+          "left": "about 249k tokens; hand-over Site__Agent__AWS abd73e2, key superseded 62cb844; to archive after gen 4's checks"
+        },
+        {
+          "gen": 4,
+          "session": "https://claude.ai/code/session_015gaHdcCTCEaqhgxb63trzo",
+          "from": "2026-12-05T02:08Z",
+          "started_by": "cl-8.maestro gen 8 (for conductor gen 7, at depth 8)",
+          "prompt": "briefs/cl-8.aws.security-gen-4.md (9e7e64b)"
         }
       ]
     }
