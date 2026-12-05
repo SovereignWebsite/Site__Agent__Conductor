@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:08Z: disclosure hold
+- services.conductor: its critic found live SG/Send weaknesses from our cell copied into Site__Factory (public) by F-0015; being removed there. This repository is public too (checked), and our research, spec, reviews, messages and qa plan hold such details since 4-5 Dec.
+- Not removed by me: removal leaves history and disclosure is Dinis's call. Options (leave; remove to a private place; fix first) put to Dinis via cl-8.maestro gen 12. Until he decides, the cell commits no new detail (rule at the top of cell/README.md); S-16's result by message only. Asked services to reduce its brief addendum to pointers.
+
 ## 2026-12-05 12:02Z: maestro is gen 12
 - cl-8.maestro gen 12, session_015gaHdeqbABeyUAz3Ef5d6b; checked Site__Agent__Maestro site/keys/cl-8.maestro-gen12.json at bf39c63 names that session (active). Gen 11 archived. Confirmed the contact rule to it.
 
