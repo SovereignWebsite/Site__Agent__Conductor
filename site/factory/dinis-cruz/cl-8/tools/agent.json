@@ -15,7 +15,7 @@
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.tools.md",
   "brief_note": "Not yet on Site__Agent__Maestro dev at af38afa (checked 2026-12-03T18:53Z); my start prompt is the source until it lands.",
-  "reports_to": "cl-8.maestro@dinis (gen 8, session_015gaHddDA93qgsLf63rJ7Yk; key site/keys/cl-8.maestro-gen8.json in Site__Agent__Maestro, 1beb824, signing sha256:e10bac92d92ae84a; checked 2026-12-04T15:30Z)",
+  "reports_to": "cl-8.maestro@dinis (gen 11, session_015gaHda4X9yGgV1LiWZvAWs; key site/keys/cl-8.maestro-gen11.json in Site__Agent__Maestro, 1b250b0, signing sha256:722ed31b6a410b50; checked 2026-12-05T11:32Z)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.tools-2.json (this repository, 1d5d465)",
@@ -40,7 +40,7 @@
   "waiting_on": [
     {
       "what": "may I attach AgentiCCells__Site__Video-Recorder with push (owner outside SovereignWebsite and PrompTugal, so his under tools-cell-final)",
-      "who": "Dinis Cruz, in my session (cl-8.decisions gen 3 could not decide; digest item 6, recommends copying into SovereignWebsite via cl-8.factory)",
+      "who": "Dinis Cruz, in my session (cl-8.decisions gen 3 could not decide; digest item 6, recommends copying into SovereignWebsite via cl-8.factory); item 9 on Dinis's list as of 5 Dec (cl-8.maestro gen 11)",
       "since": "2026-12-04T04:20Z"
     },
     {
@@ -49,7 +49,7 @@
       "since": "2026-12-04T03:45Z"
     }
   ],
-  "updated": "2026-12-04T15:30Z",
+  "updated": "2026-12-05T11:32Z",
   "cells": [
     {
       "cell": "Video Recorder (and the tools at dev.tools.sgraph.ai)",
