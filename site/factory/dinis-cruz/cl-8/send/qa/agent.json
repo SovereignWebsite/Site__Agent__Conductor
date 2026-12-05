@@ -1,28 +1,28 @@
 {
   "agent": "cl-8.send.qa@dinis",
   "name": "cl-8.send.qa",
-  "display_name": "cl-8.send.qa@dinis (gen 1)",
+  "display_name": "cl-8.send.qa@dinis (gen 2)",
   "account": "cl-8",
   "owner": "dinis-cruz",
   "cell": "Send",
   "project": "Send cell: send.sgit, secret, password and file sharing for people and agents",
   "role": "QA of the Send cell: test plans and acceptance tests for the cell's specs, then running them against the in-memory API and, when Dinis allows, the deployed host. Does not build the product or decide scope.",
-  "session": "https://claude.ai/code/session_015gaHdbZpYurT6FchcwVGP4",
-  "generation": 1,
-  "started": "2026-12-05T01:14Z",
+  "session": "https://claude.ai/code/session_015gaHdaCHyJe72L4edxSyiZ",
+  "generation": 2,
+  "started": "2026-12-05T11:32Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 8)",
-    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
-    "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: cell/starts/cl-8.send.qa.md"
+    "agent": "cl-8.send.conductor@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
+    "basis": "start message from the conductor gen 4; gen 1's start prompt cell/starts/cl-8.send.qa.md"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.send.qa.json (this repository, 2685ed9)",
-    "name": "cl-8.send.qa@dinis",
-    "signing_fingerprint": "sha256:b7e38ae8bd690b6d",
-    "fingerprint": "sha256:65aef90af074717d",
-    "note": "A session key: it ends with this session."
+    "where": "site/keys/cl-8.send.qa-2.json (this repository, 4512775)",
+    "name": "cl-8.send.qa-2@dinis",
+    "signing_fingerprint": "sha256:edd4e737c33ae978",
+    "note": "A session key: it ends with this session.",
+    "fingerprint": "sha256:1dae1b31ea7e8be5"
   },
   "keys_held": "none but my own signing and sealing key",
   "repositories": {
@@ -52,11 +52,11 @@
       "id": "S-15",
       "what": "Re-run QA suites on dev's client v0.1.2 candidate",
       "tests": "tests/secret-v012.test.mjs",
-      "runs": "runs/2026-12-05__v0.1.1.txt, runs/2026-12-05__v0.1.2.txt",
+      "runs": "runs/2026-12-05__v0.1.1.txt, runs/2026-12-05__v0.1.2.txt, runs/2026-12-05__v0.1.2__gen2.txt",
       "review": "../cell/reviews/2026-12-05__client-v0-1-2__qa.md"
     }
   ],
-  "state": "S-15 re-checked with the secret link mark (0004): 53 of 54 pass on v0.1.2 (1 not applicable); minor M1 only; S-5, S-11 in review",
+  "state": "Gen 2 rerun of the QA suites on v0.1.2 (1c9056b + 0001 to 0004): 53 of 54 pass, 1 not applicable (A-08), matching gen 1; release 59 of 59. Minor M1 only. Waiting for the conductor's next item.",
   "waiting_on": [
     {
       "what": "dev pages and a real-like API double (v0.1.2 server now is one) for L2; designer S-13; conductor folding reviews",
@@ -64,5 +64,11 @@
       "since": "2026-12-05T01:20Z"
     }
   ],
-  "updated": "2026-12-05T01:42Z"
+  "updated": "2026-12-05T11:34Z",
+  "predecessor": {
+    "generation": 1,
+    "session": "https://claude.ai/code/session_015gaHdbZpYurT6FchcwVGP4",
+    "key": "site/keys/cl-8.send.qa.json (2685ed9)",
+    "ended": "~307k context; last commit on dev 01:43Z; hand-over in restart.md written by the conductor gen 4"
+  }
 }

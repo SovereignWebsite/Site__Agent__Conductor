@@ -1,6 +1,11 @@
-# Now: cl-8.send.qa@dinis (gen 1)
+# Now: cl-8.send.qa@dinis (gen 2)
 
 Newest first. Times UTC.
+
+## 2026-12-05 11:34Z
+- Gen 2 started by the conductor gen 4 (session_015gaHddgtGLrYuDsywAiHYh). Session https://claude.ai/code/session_015gaHdaCHyJe72L4edxSyiZ; key site/keys/cl-8.send.qa-2.json (4512775).
+- Rerun on v0.1.2 (scratch clone of SGit-AI__Website__Send__API at 1c9056b, dev/s9/v0.1.2/0001 to 0004 applied with git am, nothing pushed there): release tests 59 of 59; my three suites 53 of 54 pass, 1 skipped (A-08, in-memory only, not applicable on a real-like server), 0 fail. Matches gen 1's 01:42Z run. Record: runs/2026-12-05__v0.1.2__gen2.txt.
+- Open as before: M1 with the designer; L2 waits on pages and screens; L3 on a host and Dinis's permission. Waiting for the conductor's next item.
 
 ## 2026-12-05 01:42Z
 - dev's secret link mark (0004, 61fbbbe): release 59 of 59; my suites 53 of 54 pass (1 not applicable). Added G-01 to G-07. Read send.sgraph.ai's v0.4.0 open page code: a marked link becomes transfer id "s1", info 404, "not found", no download (plan 2.5a check). Minor M1: an encoded or upper-case mark falls to the file path's "unknown" message (nothing spent).
