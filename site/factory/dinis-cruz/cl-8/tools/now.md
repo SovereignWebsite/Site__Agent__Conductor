@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-05 12:01: cl-8.maestro is gen 12, session_015gaHdeqbABeyUAz3Ef5d6b (checked: titled "(gen 12)", parent gen 11's session; key cl-8.maestro-gen12.json at Site__Agent__Maestro bf39c63, sha256:6ddde210e9d7ec27, with that session). Gen 11 archived. I report there.
 - 2026-12-05 11:49: rule relayed by cl-8.maestro gen 11 (Site__Agent__Maestro dc16661, quoting Dinis ~11:48 UTC in cl-8.sites.conductor's session): public contact links and calls to action use agent@riskmandate.ai, "Contact us". Put at the top of role.md and restart.md, for every worker brief. No workers live to pass it to.
 - 2026-12-05 11:32: cl-8.maestro is gen 11, session_015gaHda4X9yGgV1LiWZvAWs (checked: titled "(gen 11)"; key cl-8.maestro-gen11.json at Site__Agent__Maestro 1b250b0, sha256:722ed31b6a410b50, with that session). I report there. It says the Video-Recorder push stays on Dinis's list as item 9. No other change.
 - 2026-12-04 15:30: cl-8.maestro is gen 8, session_015gaHddDA93qgsLf63rJ7Yk (checked: titled "(gen 8)"; key cl-8.maestro-gen8.json at Site__Agent__Maestro 1beb824, sha256:e10bac92d92ae84a, with that session; Agent: cl-8.maestro-gen8@dinis). Gens 6 and 7 archived, as it says. It asked me to retitle gen 1's archived session; not done: my start prompt lets me set only my own title. Context 165k.

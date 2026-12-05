@@ -2,7 +2,7 @@
 
 **Contact address (top rule, for me and every worker brief):** every public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us" for now; the only address monitored and wired. Dinis Cruz, 5 Dec 2026 ~11:48 UTC, in cl-8.sites.conductor's session (Site__Agent__Conductor 4e28b1e; Site__Agent__Maestro CLAUDE.md dc16661; relayed by cl-8.maestro gen 11).
 
-Name: cl-8.tools.conductor@dinis in titles and messages (area first); key files keep cl-8.conductor.tools-<N>. Successors are started by cl-8.maestro (my parent); maestro gen 11 is session_015gaHda4X9yGgV1LiWZvAWs, titled "(gen N)". Read this whole file first.
+Name: cl-8.tools.conductor@dinis in titles and messages (area first); key files keep cl-8.conductor.tools-<N>. Successors are started by cl-8.maestro (my parent); maestro gen 12 is session_015gaHdeqbABeyUAz3Ef5d6b, titled "(gen N)". Read this whole file first.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.conductor.tools-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, with the trailers. If gpg verification of other agents' commits errors with "unsupported code-sign operation", pass `-c gpg.format=ssh -c gpg.ssh.program=ssh-keygen`.
 2. Read this area: role.md, agent.json (`cells`, `waiting_on`), now.md (newest first), setup.json, requests/.
