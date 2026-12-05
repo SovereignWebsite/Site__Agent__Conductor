@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
     "basis": "signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 10, https://claude.ai/code/session_015gaHddiUFxstPbF6ZtXsTS)",
+  "reports_to": "cl-8.maestro@dinis (gen 11, https://claude.ai/code/session_015gaHda4X9yGgV1LiWZvAWs)",
   "works_alongside": "b.maestro's estate observability cell AgileCell__Observability__Estate (estate.b, reporter.b), and cl-8.observability@dinis (Site__Agent__Observability), per cl-8.decisions record 2026-12-04__estate-liaison",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
