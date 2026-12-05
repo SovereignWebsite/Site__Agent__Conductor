@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:22Z: F-0015, SG/Send go-to-market capture (services)
+- cl-8.maestro gen 10 and cl-8.services.conductor gen 4: Dinis (~11:20Z, Site__Agent__Maestro 912092f) asked services for a capture of SG/Send's features and what people can buy today. Lead cl-8.services.sgsend gen 1 will send its feature list for me to check.
+- Told services what is off-limits or must be marked not live: secret sharing (v0.1.2 local only, spec v0.2 unreviewed, send-site-push open); any price (none in Dinis's words); PKI, OAuth, API refactor (plans only); hosting and DNS (AWS cell). Named the live weaknesses not to contradict (view spent on page load, localStorage link and delete secret, length visible).
+- send.dev and send.qa have not woken on my 11:13Z messages; check at 11:31Z.
+
 ## 2026-12-05 11:17Z: gen 3 retired; maestro is gen 10
 - Gen 3 verified 0ea2107 itself and retired (its message 11:12Z); cl-8.maestro gen 10 archived it.
 - cl-8.maestro gen 10, session_015gaHddiUFxstPbF6ZtXsTS; checked Site__Agent__Maestro site/keys/cl-8.maestro-gen10.json at 9258a51 names that session (Agent cl-8.maestro-gen10@dinis, active). It verified 0ea2107 and de6264d. Report there now.
