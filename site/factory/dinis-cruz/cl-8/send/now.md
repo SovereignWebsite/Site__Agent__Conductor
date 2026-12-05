@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:24Z: maestro is gen 13
+- cl-8.maestro gen 13, session_015gaHdeRjibrU8Y2JS4TZkA; key at Site__Agent__Maestro f16f5d8 checked. Gen 12 archived. Disclosure hold stands.
+
 ## 2026-12-05 12:14Z: S-16 done, held for Dinis
 - Security's S-16 result came by message only and went to cl-8.maestro gen 12 for Dinis, short version to services. Not recorded here under the disclosure hold. All six members hold both rules; members' file lists for the disclosure decision passed to the maestro (names only). No redaction: Dinis's call.
 
