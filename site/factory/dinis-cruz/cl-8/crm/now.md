@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 11:12 UTC 5 Dec: email recycled; vault-share next
+- Email gen 3 (session_015gaHdbqV8AZt1aL4eFHUZU) checked by me: key site/keys/cl-8.crm.email-3.json, Site__Agent__CRM da68350 alone (signing sha256:4568e28bf3d0217d, trailers match its session); da68350 and area 759a31c verify against that key alone; signers.mjs passes; its JML 20 checks, 0 failed. 💤.
+- Gen 2 vouched (d283255, verified against gen 2's key), ⚫ with gen 3's link, nothing unpushed; it reached 285k during the hand-over. Archived session_015gaHdcbLMYM8sA1PekTWrW at 11:11 UTC.
+- Vault-share gen 3 (192k): asked for its hand-over (gen 4 signs cl-8.crm.vault-share-4@dinis).
+
 ## 11:09 UTC 5 Dec: email recycle started
 - Email gen 2 (session_015gaHdcbLMYM8sA1PekTWrW, 234k): ♻️, hand-over Site__Agent__CRM 205d513 (now.md "Handover (gen 2 to gen 3)", restart.md "Gen 3 starts here"), verified against its key alone. It reads its own lineage depth as 3, not 8; noted, recycle goes ahead for context.
 - Started cl-8.crm.email@dinis gen 3: session_015gaHdbqV8AZt1aL4eFHUZU, Site__Agent__CRM dev as source_url; signs cl-8.crm.email-3@dinis. Waiting for its key commit; then check it alone, gen 2 vouches, ⚫, I archive gen 2.

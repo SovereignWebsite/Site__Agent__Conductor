@@ -61,13 +61,13 @@
     },
     {
       "agent": "cl-8.crm.email@dinis",
-      "session": "https://claude.ai/code/session_015gaHdcbLMYM8sA1PekTWrW",
+      "session": "https://claude.ai/code/session_015gaHdbqV8AZt1aL4eFHUZU",
       "role": "send email from the CRM through the Gmail tool APIs, with cl-8.conductor.gmail",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.email.md",
       "repos": "Site__Agent__CRM (source_url), Site__Tool__CRM (push, attaches itself)",
-      "state": "gen 2 since 04:18 UTC (signs cl-8.crm.email-2@dinis); gen 1 session_015gaHdbb8gkq5EEmUCCKJVC archived. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off",
-      "context_1110_5dec": "234k",
-      "lineage_depth": "8 (cannot start sessions); recycle under gen 6 to sit at depth 2"
+      "state": "gen 3 since 11:08 UTC 5 Dec (signs cl-8.crm.email-3@dinis; key Site__Agent__CRM da68350, vouched by gen 2 d283255); gen 2 archived 11:11 UTC. 💤 until Dinis settles bases, unsubscribe, sender, C9, or the Gmail hand-off",
+      "lineage_depth": "2 (child of conductor gen 6)",
+      "generation": 3
     }
   ],
   "state": "gen 6 active since 11:04 UTC 5 Dec; recycling the cell's workers under me, one at a time (email first, then vault-share, then keeper)",
