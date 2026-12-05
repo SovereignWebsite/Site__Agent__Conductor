@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:05Z: F-0014 opened (agentic-team visualisation)
+- Maestro gen 9 relayed Dinis (~11:15Z, verbatim with one name redacted, Site__Agent__Maestro f8e291a): videos, materials and technical descriptions of how our agentic teams are visualised; first pass two videos about the summit work (constellations/Galaxy tour; a collaborator's multiple views of the team); extract the code, run it, capture; Dinis may render the Galaxy; delivery is always a GitHub repository. Opened as F-0014; start prompt brief-visualisation.md; start asked of maestro gen 10. Collaborator unnamed until consent.
+
 ## 2026-12-05 13:00Z: second leak, /pipeline/
 - Site gen 1 audit: /pipeline/ (hand-written by pipeline, 722d078) prints request words verbatim in "Asked" for F-0004, F-0006 to F-0010 and F-0013 words_2 (Dinis's 11:00:40Z direction about the founder). Asked pipeline (urgent) to replace with summaries unless public_words, push, check live. Site to make tools/check.mjs FAIL on request words on any page after that fix; it takes the page over if pipeline has not pushed in 15 min.
 - Audiogenius v2: end card "Made by AI agents, checked by people"; free-trial line kept with a dated recheck note; Suno takes in models.json (d9af4fc). fc10155 Pages failure: deploy step, likely lost to a concurrent run.
