@@ -69,7 +69,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "decisions": "cl-8.decisions@dinis gen 7 (session_015gaHdb97zuJAz9EFRaiFqT); records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json in Site__Agent__Decisions)",
+  "decisions": "cl-8.decisions@dinis current: session_015gaHdcP98sBPdLw9oCwboL (key site/keys/cl-8.decisions.json, active, Site__Agent__Decisions b05af73; gens 1 to 9 retired). Records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json).",
   "updated": "2026-12-05T00:55Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
