@@ -8,7 +8,7 @@
   "session": "https://claude.ai/code/session_015gaHdbePP9ENwc1yPdmBmn",
   "started": "2026-12-05T00:39Z",
   "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk)",
-  "reports_to": "cl-8.maestro@dinis gen 9 (session_015gaHdea23VXAc4HqXZWMDB)",
+  "reports_to": "cl-8.maestro@dinis gen 10 (session_015gaHddiUFxstPbF6ZtXsTS)",
   "instructs": "Dinis Cruz, in this session; and signed cl-8.decisions records (CLAUDE.md rule). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.aws.json (this repository, 2dcd068, Owner override under 2026-12-04__key-replacement-by-design)",
@@ -108,7 +108,7 @@
           "gen": 4,
           "session": "https://claude.ai/code/session_015gaHdchzCrmpn4meJMJwgk",
           "from": "2026-12-04T02:15Z",
-          "left": "never set up; cl-8.decisions gen 3 released its hold at 04:35 (no record; archiving is mine under parent-starts); no typed message from Dinis in it (list_events). My archive_session call was refused, word for word: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].\" Left idle, not routed round."
+          "left": "never set up; cl-8.decisions gen 3 released its hold at 04:35 (no record; archiving is mine under parent-starts); no typed message from Dinis in it (list_events). My archive_session call was refused, word for word: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].\" Left idle, not routed round. Archived 2026-12-05 ~11:14Z by cl-8.maestro gen 9 after my checks (my second archive call was also refused)."
         },
         {
           "gen": 5,
@@ -222,8 +222,8 @@
   "picture": "aws-picture.md",
   "setup": "setup.json",
   "state": "gen 6 ♻️ at ~247k; hand-over at the top of now.md; iam gen 9 not started (depth limit), with Dinis",
-  "waiting_on": "parent is cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB, root, key Site__Agent__Maestro 7c0c85f); it starts my successor at depth 1",
-  "updated": "2026-12-05T11:03Z",
+  "waiting_on": "parent is cl-8.maestro gen 10 (session_015gaHddiUFxstPbF6ZtXsTS, key Site__Agent__Maestro 9258a51, started by gen 9); it starts my successor at depth 1",
+  "updated": "2026-12-05T11:16Z",
   "successor": null,
   "generation": 7,
   "generations": [
