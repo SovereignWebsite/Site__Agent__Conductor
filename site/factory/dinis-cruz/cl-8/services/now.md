@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:35Z: incident fix, ElevenLabs authorised, recycles
+- Audiogenius took the F-0013 page down and redacted the brief's words from request.json and sources/ (Site__Factory fc10155); reel kept in requests/F-0013/result. Critic review 03cbc53: needs revision (privacy on the live page); reel faithful. At 11:12Z the live URL still served the old page (deploy of fc10155 pending); lead asked to watch the Pages run and confirm 404.
+- Signed record cfd6bf7, records/2026-12-05__f0013-one-elevenlabs-take.json: .sig verifies against site/keys/cl-8.decisions.json (checked by me); dinis-direct (event 0d2ed082, 10:55:39Z). Passed to cl-8.higgsfield: one 60 s instrumental take.
+- Observability sweep 11:08Z (Site__Agent__Observability aac326f): critic ~580k, examples ~511k, research-2 ~395k. Asked each for hand-over and a committed start prompt; order critic, examples, research. Paths go to maestro gen 9.
+
 ## 2026-12-05 12:30Z: INCIDENT F-0013 page published private words
 - Critic (11:10Z): live https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0013/ (200) showed Dinis's private remarks about the founder verbatim in "The request" and served the draft reel mp4. Breaks his direction (e1eca74) and counsel e8700f2 conds 3 to 5.
 - Asked audiogenius (urgent): page request words to public scope only; private remarks out of anything rendered; mp4 and poster off site/ until Dinis's yes; check live URLs. Asked site gen 1: template renders request words only when marked public, draft media only when signed off. Maestro gen 9 told, for Dinis: words remain in Site__Factory history and Maestro 5e542b1; rewrite or leave.
