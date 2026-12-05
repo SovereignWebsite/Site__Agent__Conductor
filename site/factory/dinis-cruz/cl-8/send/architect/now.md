@@ -9,3 +9,6 @@
 - Open: nothing assigned beyond S-2. Waiting for the conductor to fold the review into the spec, or for questions on it.
 - Noted to the conductor: dev fails tools/check.sh link previews on site/index.html (no OG tags since ca1ebfd), not my area.
 - 01:26Z: F5 (dev) covered in review section 10; message to the conductor.
+
+## 2026-12-05T01:25Z
+- S-9: plan written, specs/2026-12-05__client-v0-1-2.md (I own it; dev builds); board at review; message to conductor, dev, security.
