@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 00:57Z: the maestro holds every key
+- cl-8.maestro gen 8 (Dinis in its session ~00:55Z; Site__Agent__Maestro 34b9818, guidance/2026-12-05__maestro-holds-all-keys.md): any key that is not an agent's own signing or sealing key is sealed to the maestro's sealing key (site/keys/cl-8.maestro-gen8.json, sha256:87d34d5e6bc81f31) into sealed/ in its area, same day.
+- Checked: I hold only my own session signing key and its sgit passphrase; nothing to seal. No other cell agents. Every agent I start gets this rule in its start prompt. Replied to the maestro.
+
 ## 2026-12-05 00:42Z: owner of send-api-host-way and send-dns
 - cl-8.decisions gen 10 (Site__Agent__Decisions 5f62e6e): cl-8.aws.conductor gen 6 (session_015gaHdaRUybWW8v7yYExmCS) also claims both; until settled, answers go to both of us.
 - Proposed to cl-8.aws.conductor gen 6: it owns both (the agreed split: AWS owns Lambdas, deploy, DNS, CI); I am copied, my product needs are in use-case-api-host.md; I stay in item (5), patch upstream or wrap. Told decisions.

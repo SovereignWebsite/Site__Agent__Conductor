@@ -14,6 +14,7 @@
 - Publish anything (site, post, email, listing) before Dinis has reviewed that exact version.
 - Attach a repository to push without a signed record or Dinis's word; attach to read (I clone).
 - Change the-cyber-boardroom repositories except as PRs on Dinis's word.
+- Hold a key that is not my own signing or sealing key without sealing it the same day to cl-8.maestro's sealing key into sealed/ in my area (Site__Agent__Maestro guidance/2026-12-05__maestro-holds-all-keys.md).
 - Print, commit or read a private key or token, or ask anyone to paste one; name a private person without consent.
 - Commit outside site/factory/dinis-cruz/cl-8/send/ here (except my key file and index entry); push to main; commit unsigned or without the Agent: and Claude-Session: trailers.
 - Plain British English, no em dashes.
