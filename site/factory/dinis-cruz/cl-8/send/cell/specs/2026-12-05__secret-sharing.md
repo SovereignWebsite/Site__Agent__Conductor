@@ -43,7 +43,7 @@ The client's in-memory API is not the real one: statuses, `info` fields, auto-de
 8. Later opens read `info` and show S7, S8, S9 or not found (section 5 table).
 
 ### H2. Two channels: key sent separately
-As H1, the link carries only the id; the key is shown on its own for a phone call, SMS or a second app. Recipient types or pastes the key on S5. Wrong-key protection (D-F5, A10): the transfer id is derived from the key (first 12 hex of SHA-256("send.sgit.ai/h2-id/v1" || key)), sent as the client-chosen `transfer_id`; before Reveal the page checks the typed key's shape and that it derives the link's id, and refuses a wrong key before anything is spent. Safe because the key has 256 bits (A10; security to confirm). Fallback if not adopted: keep the downloaded ciphertext in the page and let the person retry the key (De).
+As H1, the link carries only the id; the key is shown on its own for a phone call, SMS or a second app. Recipient types or pastes the key on S5. Wrong-key protection (D-F5, A10): the transfer id is derived from the key (first 12 hex of SHA-256("send.sgit.ai/h2-id/v1" || key)), sent as the client-chosen `transfer_id`; before Reveal the page checks the typed key's shape and that it derives the link's id, and refuses a wrong key before anything is spent. Safe because the key has 256 bits; confirmed by security (S-10, S section 7) with conditions: only for keys made by generateKey in the same call (never a passphrase or imported key), the label used for nothing else, `allow_recreate` false, the same derivation for H1 too, and on 409 a new key, never the same id.
 
 ### H3. Friendly tokens: not for secrets in Phase 1
 The transfer id is a plain SHA-256 of a token from about a billion, so whoever sees the id (the server operator, logs, storage) can recover the token and the key with a one-off table (A4, S-F1). Friendly tokens stay for files, where the site says what they are. A speakable form for secrets later needs a new derivation (A4), not byte-compatible with send.sgraph.ai: DECIDE.
@@ -87,7 +87,7 @@ The kill page can show the sender "was it read?" from `info` now, so that moves 
 - Pad the secret to fixed buckets (1 KiB, then powers of two) with the real length inside the encryption (the ciphertext is always the plaintext plus 70 bytes, so only padding hides a short password's length: Sy-U11); generic content type, the "secret" mark only inside the envelope (A3, S-F5, Sy-U11).
 - The client copied into the site and checked against tools/api-manifest.json's hashes, since SRI cannot cover a dynamic `import()` (A6; cl-8.aws.security C1, C7, C8). The api-base and endpoint overrides in localStorage absent from secret pages (A6, S-F4).
 - CSP and Referrer-Policy no-referrer by meta tags (GitHub Pages sets no headers; site 063bef9 has neither), a frame check because a meta tag cannot set frame-ancestors, no third-party resources; real headers once behind the AWS cell's CloudFront (A6, S-F4, F9).
-- No secret, key, delete secret or token in localStorage, logs or the query string; text area and clipboard cleared (S-F12, Q-F5).
+- No secret, key, delete secret or token in localStorage, logs or the query string; text area cleared after creation; a page cannot reliably clear the clipboard, so warn that it may be kept or synced (S-F12, S section 7, Q-F5). No spell check on the secret field (enhanced spell check sends text: S section 7).
 - Revealed text as plain text, labelled as the sender's words (S-F8).
 - Agent recipes as A1 (S-F10).
 
