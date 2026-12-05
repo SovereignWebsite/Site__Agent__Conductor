@@ -51,13 +51,13 @@
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
-      "session": "https://claude.ai/code/session_015gaHdc8Dx7dnSZk21zfsTn",
+      "session": "https://claude.ai/code/session_015gaHdd3vGf4LfPafmcgrhr",
       "role": "users share and use vaults between them; WebSummit contacts vault first",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/crm/briefs/cl-8.crm.vault-share.md",
       "repos": "Site__Agent__CRM (source_url); Site__Tool__CRM only when it must push",
-      "state": "gen 3 since 11:45 UTC (signs cl-8.crm.vault-share-3@dinis; key Site__Agent__CRM 741f618, vouched by gen 2 0775c53); gen 2 session_015gaHdcwVZYmcsy91Rk6Dop archived 11:48 UTC. Idle, no work in flight",
-      "context_1110_5dec": "192k",
-      "lineage_depth": "8 (cannot start sessions); recycle under gen 6 to sit at depth 2"
+      "state": "gen 4 since 11:12 UTC 5 Dec (signs cl-8.crm.vault-share-4@dinis; key Site__Agent__CRM 1bf7111, vouched by gen 3 0a9e418); gen 3 archived 11:16 UTC. Idle, no work in flight",
+      "lineage_depth": "2 (child of conductor gen 6)",
+      "generation": 4
     },
     {
       "agent": "cl-8.crm.email@dinis",
