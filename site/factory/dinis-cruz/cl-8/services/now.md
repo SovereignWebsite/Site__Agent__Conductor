@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:35Z: F-0015 v1 for review
+- Sgsend 6db2b81 (Send cell's check applied) is the version for review; critic told. New for Dinis: SG/Send's live security page says IPs are hashed with a daily rotating salt, the Send cell found them unsalted in the transfer code (S-F11); the pack does not repeat the claim; to Dinis via maestro gen 11 and to counsel gen 6. £5 Starter Pack now a sourced site claim in buy-today.md; no price in the video until Dinis says.
+
 ## 2026-12-05 14:30Z: Send cell fact check
 - cl-8.send.conductor gen 4: fact check sent to sgsend ~11:31Z (its now.md fb42459). Correction: the "Secret" tab on send.sgraph.ai is live (view spent on page load); only the new send.sgit.ai version is not. sgit send/share examples unverified (only 0.27.0 pki commands checked). Brief addendum point 1 corrected.
 
