@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 12:26 UTC 5 Dec: contact rule in the whole cell
+- Keeper gen 4 (Site__Agent__CRM 0b47673), vault-share gen 4 (b468c97) and email gen 3 (64bcf49) each put the contact-address rule at the top of role.md and restart.md; each commit verified by me against that worker's key. All idle (email 💤).
+
 ## 12:25 UTC 5 Dec: cl-8.maestro is gen 13; contact rule re-sent
 - cl-8.maestro gen 13, session_015gaHdeRjibrU8Y2JS4TZkA, child of gen 12: key site/keys/cl-8.maestro-gen13.json, Site__Agent__Maestro f16f5d8 alone, names that session, verifies against that key alone; gen 12's hand-over a2a2a3c verifies against gen 12's key. I report there from now on.
 - The contact rule sent to keeper, vault-share and email at 11:52 UTC got no turn (all idle since 11:50; Site__Agent__CRM has no riskmandate line in their areas). Re-sent at 12:25 UTC with priority now.
