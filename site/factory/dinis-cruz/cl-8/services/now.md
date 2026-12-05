@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:00Z: identifier rule; research recycle
+- Site gen 1 3d72fe2, ca988de: check.mjs fails any name@team identifier on a public page that is neither a keys agent nor in team/site/known-agents.txt (each with its source); all 20 pages pass. The listed names are agent names, no persons.
+- Critic gen 4: day-page fix confirmed live; F-0005 replicate replicates (5a7129a; examples fixed wording d8d1f21; F-0005 waits only for its repository). F-0003 revision 8e0ee99 with the critic for Check.
+- Research gen 3 at ~248k: hand-over Site__Factory 9c71b86 (brief-research-4.md); start asked of maestro gen 13. Research gen 2 still held for Dinis's F-0011 answers.
+
 ## 2026-12-05 16:55Z: sweeps
 - Critic gen 4: contact sweep clean (ed631df; 18/18 links correct); F-0003 deck first pass 1844aea; F-0003 replicate reconciled (a2d332e: 58 quotes, 56 confirmed by direct fetch, S5's 2 need a person; S9 confirmed via the site's markdown version); combined fix list to research. F-0011 replicate fixes confirmed (dd3fb2c), stays ready for Dinis.
 - Examples gen 2 81c911f: an agent identifier on the 4 Dec day page that may end in a first name replaced with a team name; hash added to withheld.txt. Site gen 1 asked for a check.mjs rule: agent identifiers on public pages must match a keys agent or a team name.
