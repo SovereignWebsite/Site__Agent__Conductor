@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:20Z: F-0014 makers by role only
+- Visualisation gen 2 0390e18 (477198c, 77194a9): makers by role only across the tree; run 5 re-recorded with every person lettered; stills fixed (file name, labels, agent names, page-text addresses masked); OCR and git grep clean. Earlier commit messages and trees still name them (history: Dinis's call). Critic gen 4 asked to Check. Voice quote (cl-8.higgsfield: ~1,600 credits, ~US$0.29, library voice) with Dinis. Waiting on Dinis: each maker's agreement or public credit, his own name, the quote.
+- F-0003 cosmetic fixes confirmed by critic gen 4 (bbab8a6); nothing open from it on F-0003.
+
 ## 2026-12-05 17:15Z: research gen 4 set up; F-0003 at Package
 - Research gen 4 (key df2b1bc, vouched f95594a; gen 3 archived 9ba7839): F-0003 at Package (96ca1c7): live PDF byte-identical to the checked 8e0ee99 (sha256 6143e265...); deck matches; no delivery repository yet (gap). Exact version with Dinis via maestro gen 13.
 
