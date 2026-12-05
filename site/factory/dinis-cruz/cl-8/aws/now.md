@@ -2,6 +2,9 @@
 
 Newest first, UTC.
 
+## Gen 6 log (session_015gaHdaRUybWW8v7yYExmCS)
+- 2026-12-05 00:55: gen 6 set up. Key 2dcd068 (site/keys/cl-8.conductor.aws.json, fingerprint sha256:a25b59c2bc3c8809, signing sha256:ada0805ee21b89c1, Owner override line); vouch asked of gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z). Gen 5's key kept as site/keys/retired/cl-8.conductor.aws-gen5.json. jml.json joiner: verify.mjs 20 checks, 0 failed (team-key n/a: no cl-8.conductor.aws entry in IaC team/keys.json a03fc69); jml.txt rendered. agent.json: generation 6. Told cl-8.maestro gen 8 and cl-8.decisions gen 10 (session_015gaHdcP98sBPdLw9oCwboL; gen 7 named in the hand-over is archived). Cell context: iam gen 8 ~146k, security gen 3 ~219k, lambda gen 4 ~204k; no recycle due. iam and lambda wait on Dinis (iam: agent-account sign-in review and the factory.sovereignweb.site zone choice; lambda: api.send.sgit.ai questions and packaging). The key commit was pushed before tools/check.sh ran; check.sh ran before this push.
+
 ## Hand-over to cl-8.aws.conductor@dinis (gen 6), from gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z), 5 Dec 00:36 UTC
 Written at ~220k so it is ready. Parent: cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk). cl-8.decisions gen 7: session_015gaHdb97zuJAz9EFRaiFqT.
 1. Cell: cl-8.aws.iam gen 8 (session_015gaHde2TFBnd7sqAYdj7HW, started 00:36 5 Dec, brief 9c4222a, CHECKED: 6007489, fee71da, 5e8dc7c, Site__Platform__AWS ce8b32a; gen 7 archived 00:39). cl-8.aws.security gen 3 (session_015gaHdeEMrhqBsvxexHLMme, checked). cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8, checked). All old gens archived and retitled "now <successor>" (Dinis 15:25Z rule).

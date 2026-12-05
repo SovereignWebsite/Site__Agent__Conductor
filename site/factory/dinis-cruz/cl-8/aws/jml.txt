@@ -1,14 +1,16 @@
 **JML joiner: cl-8.conductor.aws@dinis**
 
-cl-8, 2026-12-04T13:59Z
+cl-8, 2026-12-05T00:50Z
 
-14 of 19 done, 3 partial, 0 missing, 2 n/a.
+14 of 20 done, 3 partial, 0 missing, 3 n/a.
 
-**Identity** 5/5
+**Identity** 6/6
 
 - ✅ name
 - ✅ session
 - ✅ key-published
+- ➖ team-key
+  - No live entry for cl-8.conductor.aws@dinis in team/keys.json (dev, a03fc69), so this repository's key file is the one the signer check reads.
 - ✅ signing-verified
 - ✅ area
 
