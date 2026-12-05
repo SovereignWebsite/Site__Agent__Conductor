@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:22Z
+- Conductor asked (send_message 01:20Z) to reconcile F1 and F4 with dev's review. Read SGraph-AI__App__Send 522192c myself: real delete checks only the delete secret; a kill leaves a tombstone (info status "deleted"); "exhausted" after the last auto-deleting view. So F1 and F4 hold only on the in-memory API; F2, F3, F5, F6, F7 hold; F8 now checkable via info.status. Review, plan and test names updated; page tests for S4, S7 to S11 assert the real behaviour and need an API double like 522192c.
+
 ## 2026-12-05 01:20Z
 - S-5 to review: test-plan-secret-sharing.md (levels L1 to L5; spec section 10 made checkable; journeys H1 to A2; screens S1 to S11 with error states; previewers, expiry, kill, storage, mobile, accessibility) and ../cell/reviews/2026-12-05__secret-sharing__qa.md (findings F1 to F10).
 - tests/secret-api.test.mjs: 17 of 17 pass against the in-memory API of client v0.1.1 (1c9056b). Findings proved there: F1 killed and never-existed give the same 404; F2 a wrong key in H2 spends the view; F3 friendly-token ids can be polled; F4 kill needs the access token too.

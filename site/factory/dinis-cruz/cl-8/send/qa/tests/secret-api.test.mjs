@@ -40,7 +40,7 @@ test('A-01 info never counts as a view: ten info calls leave download_count 0 (p
     } finally { await s.close() }
 })
 
-test('A-02 defaults: 1 view, about 24 hours, auto_delete on, revocable (spec 3.3)', async () => {
+test('A-02 defaults: 1 view, about 24 hours, auto_delete on, revocable (spec 3.3; in-memory only for auto_delete and revocable, which real info does not return)', async () => {
     const { s, api } = await setupWithToken()
     try {
         const r = await api.send(secretDefaults())
@@ -111,7 +111,7 @@ test('A-07 kill: with the delete secret the transfer goes; then info and reveal 
     } finally { await s.close() }
 })
 
-test('A-08 FINDING: after a kill, info gives the same 404 as an id that never existed, so "Deleted by sender" (S9) cannot be told from a mistyped link by info alone', async () => {
+test('A-08 IN-MEMORY ONLY: after a kill, info gives the same 404 as an id that never existed (the real API 522192c keeps a tombstone, status "deleted")', async () => {
     const { s, api } = await setupWithToken()
     try {
         const r = await api.send(secretDefaults())
@@ -132,7 +132,7 @@ test('A-09 kill with a wrong secret is refused (403) and the secret still opens'
     } finally { await s.close() }
 })
 
-test('A-10 FINDING: kill needs the access token as well as the delete secret; a kill link alone, on a device without the token, is EAUTH', async () => {
+test('A-10 IN-MEMORY ONLY: kill needs the access token as well as the delete secret (the real API 522192c checks only the delete secret)', async () => {
     const { s, api } = await setupWithToken()
     try {
         const r = await api.send(secretDefaults())

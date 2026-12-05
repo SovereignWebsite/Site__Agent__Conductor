@@ -7,7 +7,7 @@ Sources read (all by clone, nothing run against a live host):
 - Site: SGit-AI/SGit-AI__Website__Send 063bef9 (v0.1.4), website/assets/app/open.js, send.js, keys.js, api.js.
 - This repository's tools/check.sh (axe-core 4.10.1 with Playwright, html-validate 8.24.0).
 
-Nothing here is a fact about the live API (send.sgraph.ai) unless it says so; where the live API may differ from the in-memory one, the test says "to confirm on the live API".
+Real API code read too: the-cyber-boardroom/SGraph-AI__App__Send 522192c, Routes__Transfers.py and Transfer__Service.py (5 Dec, after the conductor's request). It differs from the in-memory API on kill, tombstones and `info` fields (review table "Real API or in-memory only"). Rule: page tests for S4 and S7 to S11 assert the real behaviour; the L2 harness needs an API double that behaves like 522192c (a patched in-memory server, or the real FastAPI app run locally with in-memory storage), not server.mjs as it is. L1 tests marked "in-memory only" record where server.mjs differs and are not product requirements.
 
 ## 1. Levels and where each runs
 
@@ -32,9 +32,9 @@ Pass rule for a release: every L1 and L2 case passes; every L3 case marked "rele
 | id | Spec line | How checked | Level |
 |---|---|---|---|
 | T10-1 | A link opened by a previewer or script without pressing Reveal leaves `download_count` 0 | L1 A-01 (info never counts). L2: open the link in headless Chromium with JS on, wait 10 s, assert no request to `/download` or `/download-base64` in the network log and `info.download_count` 0. L2: fetch with no JS (curl). L3: paste the link into each previewer in section 5 and read `info` after 60 s. | L1, L2, L3 gate |
-| T10-2 | One view: second Reveal shows "Already viewed"; the payload is gone from storage | L1 A-04 (410 on second download). Page: S7 shown from `info` alone, no download request. "Gone from storage": the in-memory API does not model `auto_delete`, so this is checked only on the live API, by reading the store (S3) or asking the API owner. | L1, L2, L3 gate |
+| T10-2 | One view: second Reveal shows "Already viewed"; the payload is gone from storage | L1 A-04 (410 on second download). Page: S7 shown from `info` alone (real API: `status` "exhausted", `downloads_remaining` 0), no download request. "Gone from storage": real code sets "exhausted" only after deleting the payload, so `info.status` is the page-level check; a store read by the API owner is the L3 check. | L1, L2, L3 gate |
 | T10-3 | After `expires_at` the page shows "Expired" without a download | L1 A-06. L2: S8 from `info` alone; also the page left open across the expiry, then Reveal: shows S8, not a raw error. | L1, L2 |
-| T10-4 | After the kill link, the share link shows "Deleted by sender" | L1 A-07, but see finding F1 (A-08): `info` gives the same 404 for a killed id and an id that never existed. | L1, L2 |
+| T10-4 | After the kill link, the share link shows "Deleted by sender" | Real API: `info` 200 with `status` "deleted" (tombstone); the page shows S9 from that, and S-not-found only for a 404. L1 A-07 checks the kill on the in-memory API, where the record goes (A-08, in-memory only). | L1, L2 |
 | T10-5 | The server's logs for a whole flow contain no key, token or plaintext | L1 A-15 on the in-memory log. L3: the live API's request logs (CloudWatch or equivalent) for a scripted flow, searched for the key, the delete secret, the access token and the plaintext; needs the API owner (cl-8.aws). | L1, L3 gate |
 | T10-6 | Works on a phone, keyboard only, and with a screen reader | sections 8 and 9 | L2, L4 |
 
@@ -91,9 +91,9 @@ Each case: steps, expected, level. "Page" cases are L2 unless marked.
 | S6 revealed | secret, copy, "destroyed" or "N left" | very long or multi-line secret wraps and copies exactly; the secret is not in the page title, the URL or any `aria-live` text read out without asking |
 | S7 already viewed | plain message | reached by reload, back button, second device |
 | S8 expired | plain message | page open across expiry |
-| S9 deleted by sender | plain message | cannot be told from a wrong link today (F1) |
+| S9 deleted by sender | plain message | from `info.status` "deleted" (real API); a 404 is a separate "not found" message |
 | S10 kill confirm | what will happen, confirm button | opening the kill link must not delete on load: a previewer that opens the kill link must not kill it (same test as T10-1, against `delete` requests) |
-| S11 killed | plain message | kill twice; kill after viewed; kill with a wrong secret (L1 A-09); kill on a device without the access token (L1 A-10, F4) |
+| S11 killed | plain message | kill twice; kill after viewed; kill with a wrong secret (L1 A-09); kill on a device without the access token (real API: works; in-memory refuses, A-10); kill a non-revocable transfer (real 409); kill after the last view (real 200 "already_deleted", shown as done) |
 
 ## 5. Previewer and scanner safety (release gate)
 Automated (L2): headless Chromium opens the share link and the kill link with JS on and off, follows `<link rel=prefetch|prerender>` and speculation rules; assert zero `download`, `download-base64` and `delete` requests. Check the holding page has no auto-submitting form, no meta refresh into a download, no `<img>` or `<link>` that hits the API with side effects.
@@ -108,7 +108,7 @@ Residual risk to record, not a pass condition: a scanner that runs JS and clicks
 
 ## 7. Kill
 - K-1 Kill before view, after one of three views, after the last view, twice (L1 A-07, A-09 and L2).
-- K-2 Kill from the done screen on the same device; from another device using only the kill link. Finding F4 (L1 A-10): the API needs the access token as well as the delete secret, and send.sgit.ai v0.1.4 takes the token from this device's keyring (keys.js), so "only the kill link" does not work today.
+- K-2 Kill from the done screen on the same device; from another device using only the kill link. Real API: works with the delete secret alone (Routes__Transfers.py). The page must not require a stored access token for it, as send.sgit.ai v0.1.4 keys.js does. (The in-memory API refuses without the token, L1 A-10; the L2 double must follow the real API.)
 - K-3 The kill link is never in the share link, the QR, the page title or any request other than `DELETE` with the header.
 
 ## 8. Storage, leaks and page hardening (release gate where marked)
@@ -140,4 +140,4 @@ Residual risk to record, not a pass condition: a scanner that runs JS and clicks
 - dev (S-4): pages or a static build I can serve beside the in-memory API, with stable `data-test` ids per screen state.
 - designer (S-3): the error and edge states in the tables above drawn, so tests can assert the words.
 - security (S-6): rulings on F2, F3, F4 and the residual scanner risk.
-- conductor: whether the in-memory API should model `auto_delete` and the live `info` fields (F7), so L1 matches the live API.
+- conductor and dev: an API double for L2 that behaves like 522192c on delete, tombstones, `auto_delete` and `info` fields (F1, F4, F7, F8): either server.mjs brought level in a new client release, or the real FastAPI app run locally with in-memory storage.
