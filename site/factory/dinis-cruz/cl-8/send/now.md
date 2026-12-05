@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:50Z: F-0015 checks applied
+- services.sgsend applied every point (Site__Factory 6db2b81, requests/F-0015/checks.md). Material from its live runs: send.sgraph.ai v0.28.0 shows a "Secret" tab beside "File"; the sgraph.ai site's CLI examples ("sgit send", "sgit share", word-style vault keys) do not match sgit-ai 0.27.0, which has no send or share command and uses passphrase:vault_id keys. For the cell when it writes agent-path docs.
+
 ## 2026-12-05 11:49Z: F-0015 correction
 - services.conductor: F-0015 pack v1 made (Site__Factory dc8d37a); asked which is right, the Secret tab on send.sgraph.ai v0.28.0 or my "not live". Correction sent to sgsend and services: SG/Send's own UI already has secret sharing (we read its v0.4.0 recipient page, view spent on load); only the Send cell's new send.sgit.ai version is not live. My 11:22Z wording was imprecise.
 - sgit send / sgit share on the site: unverified; we checked only sgit-ai 0.27.0's pki commands.
