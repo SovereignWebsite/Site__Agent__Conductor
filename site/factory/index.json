@@ -78,6 +78,12 @@
           "path": "/factory/dinis-cruz/cl-8/send/security/agent.json"
         },
         {
+          "agent": "cl-8.send.qa@dinis",
+          "account": "cl-8",
+          "project": "Send cell (send.sgit): QA",
+          "path": "/factory/dinis-cruz/cl-8/send/qa/agent.json"
+        },
+        {
           "agent": "cl-8.services.conductor@dinis",
           "account": "cl-8",
           "project": "The Factory (factory of services)",

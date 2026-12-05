@@ -1,0 +1,41 @@
+{
+  "agent": "cl-8.send.qa@dinis",
+  "name": "cl-8.send.qa",
+  "display_name": "cl-8.send.qa@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "cell": "Send",
+  "project": "Send cell: send.sgit, secret, password and file sharing for people and agents",
+  "role": "QA of the Send cell: test plans and acceptance tests for the cell's specs, then running them against the in-memory API and, when Dinis allows, the deployed host. Does not build the product or decide scope.",
+  "session": "https://claude.ai/code/session_015gaHdbZpYurT6FchcwVGP4",
+  "generation": 1,
+  "started": "2026-12-05T01:14Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 8)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: cell/starts/cl-8.send.qa.md"
+  },
+  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.send.qa.json (this repository, 2685ed9)",
+    "name": "cl-8.send.qa@dinis",
+    "signing_fingerprint": "sha256:b7e38ae8bd690b6d",
+    "fingerprint": "sha256:65aef90af074717d",
+    "note": "A session key: it ends with this session."
+  },
+  "keys_held": "none but my own signing and sealing key",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push",
+    "read_by_clone": [
+      "SGit-AI/SGit-AI__Website__Send__API (1c9056b, client v0.1.1 and its in-memory server)",
+      "SGit-AI/SGit-AI__Website__Send (063bef9, site v0.1.4)"
+    ]
+  },
+  "work": [
+    { "id": "S-5", "what": "Test plan and acceptance tests for the secret-sharing spec", "file": "test-plan-secret-sharing.md", "review": "../cell/reviews/2026-12-05__secret-sharing__qa.md" }
+  ],
+  "state": "set up; S-5 in progress",
+  "waiting_on": [],
+  "updated": "2026-12-05T01:16Z"
+}
