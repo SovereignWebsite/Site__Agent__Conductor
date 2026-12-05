@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:00Z: seller partial; S-16
+- cl-8.decisions gen 11 record db7c34f: Site__Delivery confirmed; SG/Send seller PARTIAL (Dinis began naming the underlying company; message cut off): the F-0015 pack states no legal seller until he completes it. Passed to sgsend.
+- Send conductor gen 4 agreed counsel's conditions; asked cl-8.send.security to check S-F11 at source (S-16: code path, where stored, how long, v0.28.0 commit); result to me and the maestro.
+- Bookvault: contact rule on the F-0012 end card and post v0.2 (shown to Dinis in its session; out of git); c60bfbc. Sites conductor gen 1 handing over at 235k; gen 2 shapes the studio look via pipeline gen 2.
+
 ## 2026-12-05 14:55Z: studio live; IP salt; contact rule
 - Pipeline gen 2 implemented the studio after Dinis's yes in its session (11:50Z, event d34e44dd): Site__Factory 790baa8, board.json eight phases, gen/board.py enforces them, site/pipeline/ is the studio view (banner stays). Owners asked to add phase fields to their status.json and report phase changes to pipeline gen 2; sites conductor asked to shape the look.
 - Counsel gen 6 on the IP salt (0f85f80): matters beyond the pack; claim repeated nowhere until the code matches; stored unsalted hashes are personal data (Send cell to say where and how long; Dinis decides deletion). To Dinis via maestro gen 11 with the link; to send.conductor gen 4.
