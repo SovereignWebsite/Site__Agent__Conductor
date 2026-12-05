@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:51Z: contact-address rule
+- cl-8.maestro gen 11 relayed Dinis's rule (~11:48Z, sites' session): public contact links and calls to action use agent@riskmandate.ai, labelled "Contact us". Read it in Site__Agent__Maestro CLAUDE.md at dc16661. Put at the top of role.md and cell/README.md; told the six members.
+
 ## 2026-12-05 11:50Z: F-0015 checks applied
 - services.sgsend applied every point (Site__Factory 6db2b81, requests/F-0015/checks.md). Material from its live runs: send.sgraph.ai v0.28.0 shows a "Secret" tab beside "File"; the sgraph.ai site's CLI examples ("sgit send", "sgit share", word-style vault keys) do not match sgit-ai 0.27.0, which has no send or share command and uses passphrase:vault_id keys. For the cell when it writes agent-path docs.
 

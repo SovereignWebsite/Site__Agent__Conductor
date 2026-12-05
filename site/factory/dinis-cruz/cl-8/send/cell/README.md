@@ -1,5 +1,7 @@
 # The Send cell (cl-8): shared space
 
+**Contact address (top rule):** every public contact link or call to action on any page the cell makes uses agent@riskmandate.ai, labelled "Contact us" for now: the only address monitored and wired. Dinis Cruz, 5 Dec 2026 ~11:48 UTC, in cl-8.sites.conductor's session; carried in Site__Agent__Maestro CLAUDE.md dc16661 (read there by gen 4, 11:51Z).
+
 Dinis Cruz, in cl-8.send.conductor gen 3's session (session_015gaHdcoWbDKw6qbj3Mqn3g), 5 Dec 2026, between 00:58Z and 01:10Z (typed while I worked; exact time in the session): "Create your cell here. Because you need a cell for this send project, this agile cell for this, which is how you're going to communicate with all the agents. And all the agents, they need to set up the designer, the developer, the QA, the synthetic agents, architect, all of those, security, some of you might borrow, but they need to be all inside the cell. And the cell is the shared collaboration. For example, where you're going to put this spec you just created."
 
 ## What the cell is
