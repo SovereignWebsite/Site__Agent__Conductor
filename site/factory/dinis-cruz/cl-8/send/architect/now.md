@@ -17,3 +17,4 @@
 - S-9: dev prototype folded in (section 4a); re-ran it, 13 of 13 on both servers. Open: local run of the real User Lambda needs a person (dev session permission).
 - 01:34Z: read dev's v0.1.2 build (6770a48), recorded in plan section 4b; S-9 ready for the conductor.
 - 01:37Z: folded security V1 to V4 (dev 9bc36d4) into the plan; added the secret link mark (2.5a) for damaged links.
+- 01:39Z: secret link mark agreed with designer and security; dev applies (plan 2.5a).
