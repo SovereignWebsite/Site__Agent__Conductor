@@ -50,5 +50,5 @@ It becomes a new service on the Factory: "Partner pitch pack".
 
 - A fictional partner and client for the default pack: yes? Which two languages for the A4 documents?
 - Credits for the AI parts of the default pack (the playbook puts a whole pack at about 250 Higgsfield and 10 Suno credits): yes, and how many?
-- Repository naming: `Delivery__F-NNNN__<slug>` in SovereignWeb-Site, or another pattern?
+- Repository naming: `Delivery__F-NNNN__<slug>` in SovereignWeb-Site, or another pattern? ANSWERED 5 Dec ~11:50Z (Site__Agent__Maestro b8f70ed): "use site", Site__Delivery__F-NNNN-<Name>.
 - Pages for the delivery repositories: the same route as Site__Factory (merge cl-8.factory's IaC change; the factory App installed on SovereignWeb-Site).

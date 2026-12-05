@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:45Z: Dinis's answers (via maestro gen 11, Site__Agent__Maestro b8f70ed, ~11:50Z, verbatim there)
+- Production-studio proposal: "So go ahead" (pipeline gen 2 told by the maestro).
+- Delivery repositories: "use site": Site__Delivery__F-NNNN-<Name>. Asked cl-8.factory gen 6 to create Site__Delivery__F-0012-Bookvault, F-0013-Audio-Genius, F-0014-Team-Visualisation, F-0015-SG-Send in SovereignWeb-Site (public, dev, empty, Pages off). Leads told.
+- F-0013 history: "leave it": no rewrite (covers b0ebac3, 9290706, f368433).
+- F-0015: he answered the three questions in sgsend's session (asked the lead for his words). F-0014: he will look at the four questions.
+
 ## 2026-12-05 14:40Z: contact address rule
 - Dinis (~11:48Z, sites' session; Maestro CLAUDE.md dc16661): every public contact link or call to action uses agent@riskmandate.ai, "Contact us". Put at the top of restart.md and role.md; site gen 1 asked to put it at the top of Site__Factory CLAUDE.md and apply it to the Factory site; every cell agent told.
 
