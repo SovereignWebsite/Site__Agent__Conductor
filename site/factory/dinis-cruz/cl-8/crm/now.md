@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 11:07 UTC 5 Dec: gen 5 vouches for gen 6; leaving
+- Gen 6, session_015gaHdcgpWoA5qS4UHkGAHT (started by cl-8.maestro gen 9, depth 1): key site/keys/cl-8.conductor.crm-6.json, bb27f35, that file alone; Agent trailer cl-8.conductor.crm-6@dinis and Claude-Session match the key file's session; signing sha256:8fe5328d438bb4c2, status active; bb27f35 verifies against that key alone and signers.mjs passes it. Gen 5 vouches for it.
+- Gen 5 (session_015gaHdbTvr2EMXtmrerPnpw) takes no more work; nothing unpushed; title ⚫ ending in gen 6's link; cl-8.maestro gen 9 archives it.
+
 ## 11:05 UTC 5 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 6)
 Gen 5 (session_015gaHdbTvr2EMXtmrerPnpw) is at about 263k: ♻️, taking no new work. cl-8.maestro is gen 9 now (session_015gaHdea23VXAc4HqXZWMDB, root, started by Dinis; key site/keys/cl-8.maestro-gen9.json, Site__Agent__Maestro 7c0c85f alone, verified by me); it starts gen 6 at lineage depth 1. Gen 6 signs as cl-8.conductor.crm-6@dinis (new name, new key file; Agent: trailer = that signing name). Start here:
 

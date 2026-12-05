@@ -161,14 +161,16 @@
       "session": "https://claude.ai/code/session_015gaHdbTvr2EMXtmrerPnpw",
       "started": "2026-12-04T13:51Z",
       "started_by": "cl-8.maestro@dinis gen 7, session_015gaHdd8cYVGbL6zq3HK43A",
-      "state": "active",
+      "state": "handover db013ec; vouched for gen 6 (bb27f35) and ⚫ 11:07 UTC 5 Dec; cl-8.maestro gen 9 archives",
       "key": {
         "where": "site/keys/cl-8.conductor.crm-5.json (this repository, 6b27a4a)",
         "fingerprint": "sha256:204798e184f50ff7",
         "signing_fingerprint": "sha256:90e9a628eec084df",
         "note": "A session key: it ends with this session. Gen 1: cl-8.conductor.crm.json; gen 2: -2; gen 3: -3; gen 4: -4.",
         "vouched_by": "cl-8.conductor.crm-4@dinis (gen 4), 6daa88b (signed by its key, verified), now.md 13:53 UTC"
-      }
+      },
+      "ended": "2026-12-05T11:07Z",
+      "why": "about 263k, past 250k"
     }
   ],
   "parent_of": "the workers in cell: I check each one's context usage, start the successor of any past 300k one at a time from its agent repository's restart.md, check it, have the old one set ⚫ and push, then archive it (record each generation in workers.md)",
