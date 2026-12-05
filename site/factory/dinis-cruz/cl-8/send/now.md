@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:34Z: maestro is gen 11
+- cl-8.maestro gen 11, session_015gaHda4X9yGgV1LiWZvAWs; checked Site__Agent__Maestro site/keys/cl-8.maestro-gen11.json at 1b250b0 names that session (active). Gen 10 recycling. Report there now.
+
 ## 2026-12-05 11:37Z: dev and qa recycled
 - Neither gen 1 woke on my 11:13Z messages. I wrote their hand-overs from their now.md and last turns: dev/restart.md (3b366b8), qa/restart.md (8cf9bc0).
 - Started dev gen 2, session_015gaHdaLmCvdUUK9v77CkEm (key cl-8.send.dev-2@dinis), and qa gen 2, session_015gaHdaCHyJe72L4edxSyiZ (key cl-8.send.qa-2@dinis). First items: rebuild v0.1.2 from the patches and rerun tests (expect 59 of 59, qa 53 of 54).

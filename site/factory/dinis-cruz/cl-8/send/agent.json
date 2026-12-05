@@ -16,7 +16,7 @@
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.send.conductor.md",
   "plan": "plan.md; new-version-plan.md (5 Dec)",
-  "reports_to": "cl-8.maestro@dinis (gen 10, session_015gaHddiUFxstPbF6ZtXsTS; key Site__Agent__Maestro site/keys/cl-8.maestro-gen10.json, 9258a51, Agent cl-8.maestro-gen10@dinis; checked 11:16Z)",
+  "reports_to": "cl-8.maestro@dinis (gen 11, session_015gaHda4X9yGgV1LiWZvAWs; key Site__Agent__Maestro site/keys/cl-8.maestro-gen11.json, 1b250b0, Agent cl-8.maestro-gen11@dinis; checked 11:34Z)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.conductor-4.json (this repository, 0ea2107)",
@@ -77,7 +77,7 @@
   ],
   "takes_over": "the Send cell items from cl-8.tools.conductor (session_015gaHdcQvo9TB5PPeDBnKDE; its commit 22668b3 records the move); cl-8.tools.send was never started",
   "shares_with": "cl-8.aws.conductor (gen 6, session_015gaHdaRUybWW8v7yYExmCS; earlier gen 4 session_015gaHdcJPtHHKNwrCtitCpD): Lambdas, deploy, DNS, CI",
-  "state": "gen 4 set up 11:15Z; recycling send.dev (~367k) and checking send.qa's local branch",
+  "state": "dev and qa gen 2 starting (11:32Z); F-0015 fact check sent to services",
   "waiting_on": [
     {
       "what": "spec v0.2 review; ten S-8 questions (Decisions 8ca947e; send-secret-who-creates launch-blocking); S-14 approval in dev's session; send-site-push before anything is published",
@@ -112,7 +112,7 @@
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis gen 10, session_015gaHdcP98sBPdLw9oCwboL (acknowledged gen 3, Decisions 59e9249; key site/keys/cl-8.decisions.json, active, Site__Agent__Decisions b05af73; gens 1 to 9 retired). Records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json).",
-  "updated": "2026-12-05T11:17Z",
+  "updated": "2026-12-05T11:34Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
     "generation": 3,
