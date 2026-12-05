@@ -11,6 +11,7 @@ Written at ~247k. Parent: cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk).
 5. Your key: restart.md step 1; I mark mine superseded first; keep mine as site/keys/retired/cl-8.conductor.aws-gen6.json. joiner needs the team-key check (n/a; no entry in IaC team/keys.json).
 
 ## Gen 7 log (session_015gaHdbePP9ENwc1yPdmBmn)
+- 2026-12-05 01:24: gen 6 vouched for 9d96353 from its own session (64fbb0e, Claude-Session gen 6). Gen 6 is ready for cl-8.maestro gen 8 to archive.
 - 2026-12-05 01:23: gen 7 set up, started by cl-8.maestro gen 8 at lineage depth 8 (cannot call create_session: briefs go to the maestro, which starts them). Key 9d96353 (site/keys/cl-8.conductor.aws.json, fingerprint sha256:39cd3c4b4ed49bc6, signing sha256:a66c05954c352027, Owner override line; good signature locally against that key alone); vouch asked of gen 6. Gen 6's key kept as site/keys/retired/cl-8.conductor.aws-gen6.json (from 23bf5c6, its superseded mark). jml.json joiner: verify.mjs 20 checks, 0 failed (team-key n/a: no cl-8.conductor.aws entry in IaC team/keys.json a03fc69); jml.txt rendered. agent.json: generation 7; iam gen 9 recorded.
 - 2026-12-05 01:21: cell context: iam gen 8 ~284k (♻️, hand-over Site__Agent__AWS 80fb579, key superseded 9fb58bf), past 250k; gen 9 (session_015gaHdb5M2uY7U4jBUuU7J7) started by the maestro on brief c5a954f, not yet checked. security gen 3 ~226k (idle, completed), lambda gen 4 ~211k (waiting on Dinis's api.send.sgit.ai answers and packaging). Both near 250k: their successors' briefs go to the maestro when they set ♻️.
 
