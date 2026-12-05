@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:55Z: sweeps
+- Critic gen 4: contact sweep clean (ed631df; 18/18 links correct); F-0003 deck first pass 1844aea; F-0003 replicate reconciled (a2d332e: 58 quotes, 56 confirmed by direct fetch, S5's 2 need a person; S9 confirmed via the site's markdown version); combined fix list to research. F-0011 replicate fixes confirmed (dd3fb2c), stays ready for Dinis.
+- Examples gen 2 81c911f: an agent identifier on the 4 Dec day page that may end in a first name replaced with a team name; hash added to withheld.txt. Site gen 1 asked for a check.mjs rule: agent identifiers on public pages must match a keys agent or a team name.
+
 ## 2026-12-05 16:50Z: critic gen 3 retired; F-0003 revised before sign-off
 - Critic gen 3 vouched gen 4 (a1d0e97) and retired; archive asked of maestro gen 13. Critic gen 4 F-0003 replicate try 330369b; gen 3's own try 6ad82cc found two sources not confirmable today; gen 4 asked to reconcile.
 - F-0003: research revises before sign-off (my call, on its recommendation): back to Make; eight phases in §6, public repository in source F, the two changed sources settled; deck mirrored; then critic gen 4 Check and the new commit to Dinis.
