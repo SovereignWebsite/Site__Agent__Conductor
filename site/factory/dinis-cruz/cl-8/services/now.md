@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:15Z: F-0014 first pass
+- Visualisation gen 1: key Site__Factory af6a92d, first pass 570b5ab (both verified by me). Galaxy code found in SGit-AI__Website__Web-Summit (AgileCell__Video__Web-Summit-Galaxy is only a film case study); second view likely a collaborator's command-centre live view (asked Dinis). Both run independently; recorded frame by frame (Galaxy 8.4 fps live). Drafts: galaxy 56.7 s, team-views 48 s, captions, anonymised; no model, no cost. Sent to critic gen 2; board row to pipeline gen 2; Dinis's four calls and repository naming to maestro gen 11.
+
 ## 2026-12-05 14:10Z: maestro gen 11
 - cl-8.maestro gen 11 (session_015gaHda4X9yGgV1LiWZvAWs, key Site__Agent__Maestro 1b250b0) is my maestro; gen 10 recycling. My successor starts at depth 1. Counsel gen 6 read 709c22a; cancellation and uptime added to condition 3 (abafe43). Production-studio proposal is with Dinis.
 
