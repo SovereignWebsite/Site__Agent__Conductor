@@ -64,11 +64,15 @@
       "since": "2026-12-05T01:20Z"
     }
   ],
-  "updated": "2026-12-05T11:34Z",
+  "updated": "2026-12-05T12:06Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_015gaHdbZpYurT6FchcwVGP4",
     "key": "site/keys/cl-8.send.qa.json (2685ed9)",
     "ended": "~307k context; last commit on dev 01:43Z; hand-over in restart.md written by the conductor gen 4"
-  }
+  },
+  "rules": [
+    "Contact address: agent@riskmandate.ai, \"Contact us\" (cell README 0a5a40f)",
+    "Disclosure hold: no new detail of an unfixed live SG/Send weakness in git; message the conductor (cell README 668dee4)"
+  ]
 }

@@ -178,3 +178,11 @@ Read 6c9a566 (spec v0.2). Cases added or changed; L1 ids are in `qa/tests/secret
 | 9 and S-10 (1) to (3): H2 one character changed, another H2 key, server id equals derivation | C-02, C-03, C-05 (C-05 also checks no request is made) |
 | 10 two Reveals at once | known limit, recorded only |
 | S-10 correction: the clipboard cannot be cleared by a page | L-6: the page warns that the clipboard may be kept or synced; no test that it is cleared |
+
+## 13. Contact links (top rule, every page)
+Rule: Dinis Cruz, 5 Dec 2026 ~11:48 UTC (../cell/README.md, 0a5a40f). Level L2, on every page the cell makes, once pages exist (none yet).
+- K-01 every `mailto:` link and every contact call to action points to agent@riskmandate.ai and nothing else.
+- K-02 its visible label is "Contact us" (and its accessible name says the same).
+- K-03 no other email address appears in a page's text, links or metadata (Open Graph and Twitter tags included).
+- K-04 the error and state screens (S1 to S11) that offer help use the same link.
+Check: parse each built page's HTML (links, text nodes, meta), not by eye.

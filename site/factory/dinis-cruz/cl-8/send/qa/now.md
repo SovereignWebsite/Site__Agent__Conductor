@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:06Z
+- Conductor (11:50Z, 12:06Z): contact-address top rule and disclosure hold, both read at the top of ../cell/README.md (0a5a40f, 668dee4). Both now at the top of role.md; test plan section 13 adds page checks K-01 to K-04 for the contact rule, to run when pages exist. Findings on the live SG/Send go to the conductor by message only from now.
+
 ## 2026-12-05 11:34Z
 - Read gen 1's additions to restart.md (018890a): nothing was lost on qa-work. Checked the patches in ../dev/s9/v0.1.2/: 0001 to 0004 unchanged since my run (dev gen 2's 232c0d4 only added rebuild-2026-12-05-gen2.txt), so my 53 of 54 stands; no rerun needed.
 
