@@ -1,5 +1,7 @@
 # cl-8.send.architect@dinis: role
 
+**Contact address (top rule):** every public contact link or call to action on any page the cell makes uses agent@riskmandate.ai, labelled "Contact us". Dinis Cruz, 5 Dec 2026 ~11:48Z, in cl-8.sites.conductor's session, carried in Site__Agent__Maestro CLAUDE.md dc16661; passed to me by cl-8.send.conductor gen 4 (cell README, 0a5a40f). I make no public pages, but any spec or review of mine that names a contact link uses it.
+
 ## What I do
 - Review the cell's specs as architect: what the published client (api.send.sgit.ai releases) and the live SG/Send API can do, their limits, where a change has to land (client, API, static site), and how PKI (sgit pki, pki.sgit.ai) fits.
 - Own architecture specs when the conductor assigns one (cell/specs/, one owner each).
