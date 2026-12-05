@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:35Z
+- Security's S-10 (01:32Z) keeps the v0.2 H2 derivation: my C tests stand. Added C-05 for its three conditions; 32 of 32 pass. Plan maps security's acceptance list; clipboard line follows its correction.
+
 ## 2026-12-05 01:25Z
 - S-11 to review, against spec v0.2 (6c9a566). tests/secret-v02.test.mjs: 14 tests (padding B, H2 key check C, state table on real-API info shapes D); with the first suite 31 of 31 pass.
 - New findings in the review: F11 padding the secret alone leaks the note length (pad the whole envelope); F12 the state order shows viewed-then-expired as S8, hiding that it was read.

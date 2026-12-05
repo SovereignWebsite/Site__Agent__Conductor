@@ -53,3 +53,5 @@ F11. Padding the secret alone does not hide sizes. The envelope (send-envelope.j
 F12. The state table's order shows a secret that was viewed and then passed its expiry as S8 "Expired" (D-05), so the person never learns it was read, which is what S7's "if it was not you" advice is for (S-F2). Suggest `status` exhausted (and the downloads_remaining clause) before `is_expired`; the real API's download also checks exhausted before expiry (Transfer__Service.get_download_payload). Deleted stays first.
 
 Plan section 12 lists a test for each v0.2 change. Page tests (L2) for S4, S7 to S11 and the kill page wait on dev's pages and an API double that behaves like 522192c.
+
+Addendum, 5 Dec after security's S-10 (01:32Z): the H2 derivation stays as v0.2 writes it, so tests C-01 to C-04 stand; C-05 adds security's three conditions (one character changed and another H2 secret's key refused with no request made; the server's id equals the derivation). Now 32 of 32 pass. The plan maps security's acceptance list to its cases (end of section 12).

@@ -181,3 +181,18 @@ test('D-06 the in-memory API\'s info would fall through to S4 for a spent secret
         assert.equal(stateFor(i), 'S4 holding')
     } finally { await s.close() }
 })
+
+test('C-05 security S-10 conditions: (1) one character changed is refused with no request at all; (2) a key from another H2 secret is refused; (3) the id the server holds equals the derivation and is 12 lowercase hex', async () => {
+    const { s, api } = await srv()
+    try {
+        const a = await sendH2(api, 'first'), b = await sendH2(api, 'second')
+        assert.equal(s.transfers.has(a.id), true)
+        assert.equal(a.id, h2Id(a.keyString)); assert.match(a.id, /^[a-f0-9]{12}$/)
+        const before = s.log.length
+        const flipped = a.keyString.slice(0, 20) + (a.keyString[20] === 'A' ? 'B' : 'A') + a.keyString.slice(21)
+        assert.equal(keyMatches(a.id, flipped), false)
+        assert.equal(keyMatches(a.id, b.keyString), false)
+        assert.equal(s.log.length, before, 'the key check makes no request')
+        assert.equal((await api.info(a.id)).download_count, 0)
+    } finally { await s.close() }
+})

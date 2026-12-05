@@ -13,7 +13,7 @@ Real API code read too: the-cyber-boardroom/SGraph-AI__App__Send 522192c, Routes
 
 | Level | What | Where | State |
 |---|---|---|---|
-| L1 API | The client against the API: views, expiry, kill, keys, logs; v0.2 padding, H2 key check, state table on real-API `info` shapes | `qa/tests/secret-api.test.mjs` (17) and `qa/tests/secret-v02.test.mjs` (14), in-memory API, no network | written, 31 of 31 pass |
+| L1 API | The client against the API: views, expiry, kill, keys, logs; v0.2 padding, H2 key check, state table on real-API `info` shapes | `qa/tests/secret-api.test.mjs` (17) and `qa/tests/secret-v02.test.mjs` (15), in-memory API, no network | written, 32 of 32 pass |
 | L2 page | The pages S1 to S11 in a real browser (Playwright, Chromium here): network log, storage, DOM, keyboard, axe | a static copy of the new UI plus the in-memory API on localhost | to write when dev (S-4) and designer (S-3) have pages |
 | L3 deployed | The same L2 suite plus previewers, headers and the 404 path, on the host the UI is released to | only when Dinis (or the conductor with his word) allows calls that create data there | blocked: no host, no permission |
 | L4 manual | Real phones, screen readers, real chat apps as previewers | a person or the synthetic agent (S-7) with devices | planned |
@@ -31,7 +31,7 @@ Pass rule for a release: every L1 and L2 case passes; every L3 case marked "rele
 
 | id | Spec line | How checked | Level |
 |---|---|---|---|
-| T10-1 | A link opened by a previewer or script without pressing Reveal leaves `download_count` 0 | L1 A-01 (info never counts). L2: open the link in headless Chromium with JS on, wait 10 s, assert no request to `/download` or `/download-base64` in the network log and `info.download_count` 0. L2: fetch with no JS (curl). L3: paste the link into each previewer in section 5 and read `info` after 60 s. | L1, L2, L3 gate |
+| T10-1 | A link opened by a previewer or script without pressing Reveal leaves `download_count` 0 | L1 A-01 (info never counts). L2: open the link in headless Chromium with JS on, wait 10 s, assert no request to `/download` or `/download-base64` in the network log and `info.download_count` 0 (30 s, security's test 1). L2: fetch with no JS (curl). L3: paste the link into each previewer in section 5 and read `info` after 60 s. | L1, L2, L3 gate |
 | T10-2 | One view: second Reveal shows "Already viewed"; the payload is gone from storage | L1 A-04 (410 on second download). Page: S7 shown from `info` alone (real API: `status` "exhausted", `downloads_remaining` 0), no download request. "Gone from storage": real code sets "exhausted" only after deleting the payload, so `info.status` is the page-level check; a store read by the API owner is the L3 check. | L1, L2, L3 gate |
 | T10-3 | After `expires_at` the page shows "Expired" without a download | L1 A-06. L2: S8 from `info` alone; also the page left open across the expiry, then Reveal: shows S8, not a raw error. | L1, L2 |
 | T10-4 | After the kill link, the share link shows "Deleted by sender" | Real API: `info` 200 with `status` "deleted" (tombstone); the page shows S9 from that, and S-not-found only for a 404. L1 A-07 checks the kill on the in-memory API, where the record goes (A-08, in-memory only). | L1, L2 |
@@ -118,7 +118,7 @@ Residual risk to record, not a pass condition: a scanner that runs JS and clicks
 - L-3 Every request goes to the page's own origin or the API host only; no third-party script, font, analytics or image (Playwright network log). Gate.
 - L-4 Headers or meta on secret pages: `Referrer-Policy: no-referrer`, a Content Security Policy without `unsafe-inline` for scripts, the client loaded with Subresource Integrity at pinned versions. Gate.
 - L-5 No API base override in the release. Finding F6: v0.1.4 api.js reads `localStorage['send.sgit.ai.api-base']` to point a page at another API; in the secret release this must be absent (spec 7, security C7). Gate.
-- L-6 After create, the text area and note are empty and the done screen's URL has no key; the browser back button does not restore the text.
+- L-6 After create, the text area and note are empty and the done screen's URL has no key; the browser back button does not restore the text. After copy, the page warns that the clipboard may be kept or synced (a page cannot clear it reliably; security S-10).
 - L-7 Error reports and console messages hold no secret values (Playwright console capture).
 
 ## 9. Mobile
@@ -162,3 +162,18 @@ Read 6c9a566 (spec v0.2). Cases added or changed; L1 ids are in `qa/tests/secret
 | Client copied in and checked against tools/api-manifest.json; overrides absent | L2: hash each loaded client file and compare with the manifest; `localStorage` keys `send.sgit.ai.api-base` and `send.sgit.ai.endpoint` set to an attacker URL change nothing on secret pages (no request goes there) | L2 gate |
 | CSP and Referrer-Policy by meta; frame check | L2: meta tags present; the page loaded in an iframe from another origin refuses to show S4 or S6 | L2 gate |
 | Known limit: two Reveals at the same instant | not a failure until Track B; recorded only | none |
+
+### Security's acceptance list (security review section 4 and S-10, 01:32Z) mapped to this plan
+| Security | Here |
+|---|---|
+| 1 headless open, 30 s, nothing pressed | T10-1 (wait raised to 30 s), section 5 |
+| 2 no key in `location.href` or history | section 12, fragment stripped |
+| 3 secrets of 3 and 40 characters, same `file_size_bytes` | B-03 (and F11: pad the whole envelope) |
+| 4 kill link has no decryption key; share link has no delete secret | K-3 |
+| 5 `<img onerror>` and a URL shown as literal text | section 12, plain-text reveal |
+| 6 iframe on another origin shows no Reveal or Kill | section 12, frame check |
+| 7 CSP meta first in `<head>`; requests only to own origin and the API | L-3, L-4, section 12 (add: CSP meta is the first element of `<head>`) |
+| 8 api-base and endpoint overrides change nothing | L-5, section 12 |
+| 9 and S-10 (1) to (3): H2 one character changed, another H2 key, server id equals derivation | C-02, C-03, C-05 (C-05 also checks no request is made) |
+| 10 two Reveals at once | known limit, recorded only |
+| S-10 correction: the clipboard cannot be cleared by a page | L-6: the page warns that the clipboard may be kept or synced; no test that it is cleared |
