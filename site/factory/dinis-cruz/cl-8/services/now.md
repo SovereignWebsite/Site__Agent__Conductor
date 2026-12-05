@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:10Z: /pipeline/ leak closed
+- Pipeline fix Site__Factory 598a43d (11:18Z); site gen 1 ef5aca7 (tools/check.mjs FAILS on request words without public_words on any page) and d489373; Pages run success. My live check 11:20Z (cache-busting): /pipeline/ carries none of the F-0013 brief or words_2 phrases. Limit noted: text redacted from request.json is invisible to the check; a redaction must also grep the site (denylist asked of site).
+- Sites conductor gen 1: links only the live Factory site and the approved F-0005 Agile films; changes to Site__Factory through me.
+
 ## 2026-12-05 13:05Z: F-0014 opened (agentic-team visualisation)
 - Maestro gen 9 relayed Dinis (~11:15Z, verbatim with one name redacted, Site__Agent__Maestro f8e291a): videos, materials and technical descriptions of how our agentic teams are visualised; first pass two videos about the summit work (constellations/Galaxy tour; a collaborator's multiple views of the team); extract the code, run it, capture; Dinis may render the Galaxy; delivery is always a GitHub repository. Opened as F-0014; start prompt brief-visualisation.md; start asked of maestro gen 10. Collaborator unnamed until consent.
 
