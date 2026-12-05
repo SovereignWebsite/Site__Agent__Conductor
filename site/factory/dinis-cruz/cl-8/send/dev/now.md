@@ -2,7 +2,7 @@
 
 2026-12-05T11:36Z
 - Gen 2 took over from gen 1 (session_015gaHdehAAWJBQp1kzDn4d2) at the conductor gen 4's word. Key 0f1bd6d (cl-8.send.dev-2@dinis, signing sha256:b494fc5dab4b58b7). Keys held: only my own signing and sealing key; nothing to seal to cl-8.maestro.
-- v0.1.2 candidate rebuilt in a local clone of SGit-AI__Website__Send__API: 1c9056b plus patches 0001 to 0004 applied clean (tree 959082d). Tests 59 of 59; gate `python3 tools/check.py` PASSED, 0 failures, 0 advisories; working tree clean afterwards. Run: s9/v0.1.2/rebuild-2026-12-05-gen2.txt. Matches gen 1's results (tests-2026-12-05.txt, gate-2026-12-05.txt). Nothing pushed there.
+- v0.1.2 candidate rebuilt in a local clone of SGit-AI__Website__Send__API: 1c9056b plus patches 0001 to 0004 applied clean. Tree 959082d and releases/v0.1.2/manifest.json sha256 ad86eb31...a97c match gen 1's 61fbbbe (restart.md, notes only gen 1 knew). Tests 59 of 59; gate `python3 tools/check.py` PASSED, 0 failures, 0 advisories; working tree clean afterwards. Run: s9/v0.1.2/rebuild-2026-12-05-gen2.txt. Matches gen 1's results (tests-2026-12-05.txt, gate-2026-12-05.txt). Nothing pushed there.
 - Waiting: the conductor's next item. S-14 (local run of SG/Send's real User Lambda) waits on Dinis; not worked around.
 - Note: `bash tools/check.sh` still fails only on site/index.html's missing Open Graph and Twitter tags.
 ## Gen 1 (session_015gaHdehAAWJBQp1kzDn4d2)
