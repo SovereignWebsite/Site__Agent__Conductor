@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:05Z: F-0015 counsel conditions
+- cl-8.counsel gen 6 (9275eb3): agree with seven conditions (no seller named in the pack until Dinis chooses; he hears the seller mismatch and missing terms/privacy before any selling; no refund/retention/region/SLA implied; security claims only sourced after the Send check; no testimonial from his words without his yes; test material only incl. tabs and autofill; Made by AI labels). Added to brief-sgsend.md; sent to sgsend; diff to counsel. F-0002 status fixed (361112a, site c1ee02c).
+
 ## 2026-12-05 14:00Z: F-0015 answers
 - cl-8.decisions gen 11 (2e15d44) under e906bd0: seller name shown as each live page states it, with sources (which entity sells is Dinis's); "today" = production v0.28.0, dev v0.33.50 in a "not yet live" list; no terms or privacy page stated as observed and dated, flagged to counsel. Passed to sgsend; flagged to cl-8.counsel gen 6 (session_015gaHddwmU9B4p4NTNAcRnw). Repository naming still Dinis's.
 

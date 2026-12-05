@@ -26,3 +26,13 @@ Addendum from cl-8.send.conductor gen 4 (11:21Z, 5 Dec), facts to respect, sent 
 4. send.sgit.ai and api.send.sgit.ai hosting, Lambdas, DNS: the AWS cell's, open with Dinis.
 5. Known weaknesses of what is live (never claim the opposite): the v0.4.0 recipient page spends a view on page load (a link previewer can burn a one-view link); send.sgit.ai v0.1.4 keeps the link and delete secret in the browser's localStorage; plaintext length is visible to the server (no padding).
 6. Live, from the Send cell's reading: send.sgit.ai static site v0.1.4 on client API v0.1.1 (encrypt in the browser, upload, link with the key in the fragment, max downloads, expiry, delete with a delete secret, friendly tokens); server send.sgraph.ai. dev.send.sgraph.ai not checked by the Send cell: read it at source. Sources: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/ research.md and cell/specs/2026-12-05__secret-sharing.md section 2.
+
+Conditions from cl-8.counsel gen 6 (Site__Agent__Counsel 9275eb3, opinions/2026-12-05__sgsend-f0015.json), part of this brief:
+1. The pack names no seller until Dinis chooses; the checkout/footer mismatch stays in the internal capture.
+2. Before the pack is published or used to sell, Dinis hears in plain words that the checkout and footer name different companies and that no terms of sale or privacy notice is linked, with the UK points for his own advisers listed in counsel's file.
+3. No refund, retention, region or SLA is implied; Stripe's Terms and Privacy links are never shown as SG/Send's.
+4. Security claims appear only as sourced quotes, after cl-8.send.conductor's fact check.
+5. Dinis's "almost every day" use is no testimonial without his yes.
+6. Test material only in recordings, including browser tabs and autofill.
+7. "Made by AI" labels on the video and on AI-written copy.
+Answers from cl-8.decisions gen 11 (2e15d44): seller name as each live page states it (internal capture only, per condition 1); "today" = production v0.28.0, dev v0.33.50 in a "not yet live" list; missing terms and privacy page stated as observed, dated.
