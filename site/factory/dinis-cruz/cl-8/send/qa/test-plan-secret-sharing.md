@@ -1,6 +1,6 @@
-# Test plan: secret and password sharing (spec v0.1)
+# Test plan: secret and password sharing (spec v0.2)
 
-By cl-8.send.qa@dinis (gen 1), 5 Dec 2026, for board item S-5. Tests the spec at cell/specs/2026-12-05__secret-sharing.md (owner cl-8.send.conductor gen 3) and extends its section 10. My review of the spec, with the findings below, is cell/reviews/2026-12-05__secret-sharing__qa.md.
+By cl-8.send.qa@dinis (gen 1), 5 Dec 2026, for board item S-5. Tests the spec at cell/specs/2026-12-05__secret-sharing.md (owner cl-8.send.conductor gen 3), written against v0.1 and brought to v0.2 (6c9a566) for board S-11; section 12 lists what v0.2 changed. It extends the spec's acceptance section (10 in v0.1, 11 in v0.2). My review of the spec, with the findings below, is cell/reviews/2026-12-05__secret-sharing__qa.md.
 
 Sources read (all by clone, nothing run against a live host):
 - Client: SGit-AI/SGit-AI__Website__Send__API 1c9056b, releases/v0.1.1/send/ (send-transfers.js, send-link.js, send-friendly.js, send-crypto.js) and its in-memory API, releases/v0.1.1/tests/server.mjs. Its own suite: 44 of 44 pass here (`node --test 'tests/*.test.mjs'`, 5 Dec, before 01:20Z).
@@ -13,7 +13,7 @@ Real API code read too: the-cyber-boardroom/SGraph-AI__App__Send 522192c, Routes
 
 | Level | What | Where | State |
 |---|---|---|---|
-| L1 API | The client against the API: views, expiry, kill, keys, logs | `qa/tests/secret-api.test.mjs` against the in-memory API, no network | written, 17 of 17 pass |
+| L1 API | The client against the API: views, expiry, kill, keys, logs; v0.2 padding, H2 key check, state table on real-API `info` shapes | `qa/tests/secret-api.test.mjs` (17) and `qa/tests/secret-v02.test.mjs` (14), in-memory API, no network | written, 31 of 31 pass |
 | L2 page | The pages S1 to S11 in a real browser (Playwright, Chromium here): network log, storage, DOM, keyboard, axe | a static copy of the new UI plus the in-memory API on localhost | to write when dev (S-4) and designer (S-3) have pages |
 | L3 deployed | The same L2 suite plus previewers, headers and the 404 path, on the host the UI is released to | only when Dinis (or the conductor with his word) allows calls that create data there | blocked: no host, no permission |
 | L4 manual | Real phones, screen readers, real chat apps as previewers | a person or the synthetic agent (S-7) with devices | planned |
@@ -22,7 +22,7 @@ Real API code read too: the-cyber-boardroom/SGraph-AI__App__Send 522192c, Routes
 Run L1:
 ```
 git clone https://github.com/SGit-AI/SGit-AI__Website__Send__API.git /tmp/api
-SEND_API=/tmp/api/releases/v0.1.1 node --test site/factory/dinis-cruz/cl-8/send/qa/tests/secret-api.test.mjs
+SEND_API=/tmp/api/releases/v0.1.1 node --test site/factory/dinis-cruz/cl-8/send/qa/tests/*.test.mjs
 ```
 
 Pass rule for a release: every L1 and L2 case passes; every L3 case marked "release gate" passes on the deployed host; L4 has no open "blocker".
@@ -60,7 +60,8 @@ Each case: steps, expected, level. "Page" cases are L2 unless marked.
 - H2-3 A wrong but well-formed key spends the view and fails to decrypt (L1 A-12). Finding F2: the spec should prevent this.
 - H2-4 Key pasted with spaces, new lines or the whole link: the page trims and accepts, or says what is wrong, without a download.
 
-### H3 friendly token
+### H3 friendly token (v0.2: not for secrets; these cases now apply only if Dinis brings a new derivation, spec 10.2)
+- H3-0 v0.2 rule: the Secret tab offers no friendly token option, in the UI or by editing the DOM before create.
 - H3-1 Token offered only with 1 view and at most 1 hour; the UI cannot make another combination (DOM edit attempt refused before create).
 - H3-2 The token alone opens it (L1 A-13); typed with capitals or spaces: normalised or refused with a message, no download.
 - H3-3 Reusing a token is refused (409) and the page makes a new token rather than showing a raw error (L1 A-13).
@@ -141,3 +142,23 @@ Residual risk to record, not a pass condition: a scanner that runs JS and clicks
 - designer (S-3): the error and edge states in the tables above drawn, so tests can assert the words.
 - security (S-6): rulings on F2, F3, F4 and the residual scanner risk.
 - conductor and dev: an API double for L2 that behaves like 522192c on delete, tombstones, `auto_delete` and `info` fields (F1, F4, F7, F8): either server.mjs brought level in a new client release, or the real FastAPI app run locally with in-memory storage.
+
+## 12. Spec v0.2: what changed and its tests
+Read 6c9a566 (spec v0.2). Cases added or changed; L1 ids are in `qa/tests/secret-v02.test.mjs`.
+
+| v0.2 item | Test | Level |
+|---|---|---|
+| States from the real `info`, in the spec's order (section 5) | D-01 to D-06 run the table on `info` shaped as 522192c returns it: each status to its screen; viewed without auto_delete (D-02); unlimited views not read as viewed (D-03); deleted wins (D-04); viewed then expired (D-05, finding F12); the in-memory `info` falls through to S4 for a spent secret (D-06), so page tests need a real-API double | L1 now; L2 on the page's own function |
+| Four new screens: not found, not ready, damaged link, no connection | not found: `info` 404. not ready: `status` pending (create without complete). damaged link: fragment fails `parseFragment` or an H2 id that is not 12 hex (L1 A-17 shapes). no connection: Playwright offline mode before and after Reveal; after Reveal fails mid-download the page says the view may be spent | L2 |
+| H2 key check (section 4) | C-01 right key with white space; C-02 wrong, one character changed, short, malformed and empty keys refused with `download_count` 0; C-03 an altered link id refuses the right key; C-04 the derived id fits the real API's `^[a-f0-9]{12}$`. Page: Reveal disabled until the key matches; the message says the key does not match this link. Re-run when S-10 settles the derivation | L1 now, L2 |
+| Padding and generic content type (section 7) | B-01 `send()` reports the exact length of what it is given: pad before. B-02 finding F11: padding only the secret leaks the note length through the stored size. B-03 padding the whole envelope gives equal sizes. B-04 `content_type_hint` is `application/octet-stream` and `info` never says secret. On the real API also check the stored object size (L3, API owner) | L1 now, L3 |
+| Fragment stripped first (H1 step 6) | L2: after load, `location.hash` is empty and `history.state` holds no key; the back button does not restore it; `info` is requested only after the strip (request order in the network log) | L2 gate |
+| Reveal on a trusted click only; no prefetch | L2: `button.click()` from script (untrusted event) does not download; a real Playwright click does; no `<link rel=prefetch|prerender>` or speculation rules on the open page | L2 gate |
+| Revealed text as plain text, labelled as the sender's words | L2: a secret of `<img src=x onerror=alert(1)>` and one with a `javascript:` URL render as text, nothing executes, no link is made clickable | L2 gate |
+| "Was it read?" on the kill page (Phase 1) | L2 on a real-API double: before any view shows not read; after one view shows read (with `download_count`); after kill shows deleted; the page reads `info` only and never downloads | L2 |
+| Kill screen handles 400, 403, 404, 409 and `already_deleted` | L2 with each answer stubbed from 522192c's shapes; `already_deleted` shown as done | L2 |
+| Friendly tokens dropped for secrets | H3-0 above | L2 |
+| Opens on `/open/#...`, a real directory | L3 gate: on the deployed host, `/open/` returns 200 and the page opens a link made on that host (the v0.1 404 cause) | L3 gate |
+| Client copied in and checked against tools/api-manifest.json; overrides absent | L2: hash each loaded client file and compare with the manifest; `localStorage` keys `send.sgit.ai.api-base` and `send.sgit.ai.endpoint` set to an attacker URL change nothing on secret pages (no request goes there) | L2 gate |
+| CSP and Referrer-Policy by meta; frame check | L2: meta tags present; the page loaded in an iframe from another origin refuses to show S4 or S6 | L2 gate |
+| Known limit: two Reveals at the same instant | not a failure until Track B; recorded only | none |

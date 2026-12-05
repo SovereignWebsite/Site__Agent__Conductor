@@ -40,15 +40,22 @@
       "file": "test-plan-secret-sharing.md",
       "review": "../cell/reviews/2026-12-05__secret-sharing__qa.md",
       "tests": "tests/secret-api.test.mjs"
+    },
+    {
+      "id": "S-11",
+      "what": "Findings marked real API or in-memory only; state-screen tests against the real behaviour; plan brought to spec v0.2",
+      "file": "test-plan-secret-sharing.md section 12",
+      "tests": "tests/secret-v02.test.mjs",
+      "review": "../cell/reviews/2026-12-05__secret-sharing__qa.md"
     }
   ],
-  "state": "S-5 in review; revised 01:22Z: findings marked real API or in-memory only (F1, F4 in-memory only)",
+  "state": "S-5 and S-11 in review; 31 of 31 L1 tests pass; L2 page tests wait on pages and a real-API double",
   "waiting_on": [
     {
-      "what": "conductor folds the S-5 review into the spec; security rulings on F2, F3, F4; pages from dev (S-4) and screens from designer (S-3) for L2 tests",
-      "who": "cl-8.send.conductor, cl-8.send.security, cl-8.send.dev, cl-8.send.designer",
+      "what": "conductor folds F11, F12 (v0.2 check) into the spec; security S-10 on the H2 derivation (re-run C tests); dev pages and an API double like 522192c for L2; designer screens S-13",
+      "who": "cl-8.send.conductor, cl-8.send.security, cl-8.send.dev, cl-8.send.architect, cl-8.send.designer",
       "since": "2026-12-05T01:20Z"
     }
   ],
-  "updated": "2026-12-05T01:22Z"
+  "updated": "2026-12-05T01:25Z"
 }

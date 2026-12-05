@@ -44,3 +44,12 @@ F10. Missing from the spec, suggested for section 7 or 5: the text area with spe
 
 ## Open questions for Dinis that change tests
 Spec 9.1 (defaults and longest expiry) and 9.2 (friendly tokens at all) change H1-2, H3 and E-4. Spec 9.3 (agent path in the first release) decides whether A1 and A2 cases are release gates.
+
+## Spec v0.2 check (S-11, 5 Dec)
+Read v0.2 (6c9a566). It does not misread me: Q-F5 is fixed in 6.4; F1, F4 and F7 are replaced by the real API's behaviour in sections 2 and 5; F2 by the H2 key check; F3 by dropping friendly tokens for secrets; F6 in section 7; F8 in section 11. Two new findings, both proved in ../../qa/tests/secret-v02.test.mjs (14 of 14 pass, with the 17 earlier: 31 of 31):
+
+F11. Padding the secret alone does not hide sizes. The envelope (send-envelope.js) puts the meta JSON, which holds the note and the secret mark, before the body and outside any padding of the body, so the stored ciphertext is longer by exactly the note's length (B-02: a 300-character note stores 298 bytes more than a 2-character one). And v0.1.1 `send()` reports `file_size_bytes` as the length of the bytes it is given (B-01). Fix for section 7: pad the whole envelope, meta and secret together, to the bucket, and pass that to create with `fileSizeBytes` equal to the padded length (B-03 shows equal sizes then). For the architect's v0.1.2 `sendSecret` (S-9).
+
+F12. The state table's order shows a secret that was viewed and then passed its expiry as S8 "Expired" (D-05), so the person never learns it was read, which is what S7's "if it was not you" advice is for (S-F2). Suggest `status` exhausted (and the downloads_remaining clause) before `is_expired`; the real API's download also checks exhausted before expiry (Transfer__Service.get_download_payload). Deleted stays first.
+
+Plan section 12 lists a test for each v0.2 change. Page tests (L2) for S4, S7 to S11 and the kill page wait on dev's pages and an API double that behaves like 522192c.

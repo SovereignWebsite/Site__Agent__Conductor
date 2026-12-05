@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:25Z
+- S-11 to review, against spec v0.2 (6c9a566). tests/secret-v02.test.mjs: 14 tests (padding B, H2 key check C, state table on real-API info shapes D); with the first suite 31 of 31 pass.
+- New findings in the review: F11 padding the secret alone leaks the note length (pad the whole envelope); F12 the state order shows viewed-then-expired as S8, hiding that it was read.
+- Plan section 12: a test for each v0.2 change. v0.2 does not misread my review.
+
 ## 2026-12-05 01:22Z
 - Conductor asked (send_message 01:20Z) to reconcile F1 and F4 with dev's review. Read SGraph-AI__App__Send 522192c myself: real delete checks only the delete secret; a kill leaves a tombstone (info status "deleted"); "exhausted" after the last auto-deleting view. So F1 and F4 hold only on the in-memory API; F2, F3, F5, F6, F7 hold; F8 now checkable via info.status. Review, plan and test names updated; page tests for S4, S7 to S11 assert the real behaviour and need an API double like 522192c.
 
