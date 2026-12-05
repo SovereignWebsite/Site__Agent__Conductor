@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 12:02 UTC 5 Dec: cl-8.maestro is gen 12
+- cl-8.maestro gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, child of gen 11: key site/keys/cl-8.maestro-gen12.json, Site__Agent__Maestro bf39c63 alone, names that session, verifies against that key alone; gen 11's hand-over bf018bf verifies against gen 11's key. I report there from now on.
+
 ## 11:52 UTC 5 Dec: contact address rule
 - cl-8.maestro gen 11 relayed Dinis's rule (~11:48Z, sites' session): every public contact link or call to action uses agent@riskmandate.ai, "Contact us" for now. Checked: Site__Agent__Maestro dc16661 (CLAUDE.md, verified against gen 11's key) and Site__Agent__Conductor d0c7340 (sites conductor's role.md) carry the same quote. Put at the top of my role.md and restart.md; passed to keeper, vault-share and email to put at the top of their own. It does not settle the CRM sender mailbox (still one of Dinis's four).
 
