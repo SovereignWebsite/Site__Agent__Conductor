@@ -2,7 +2,12 @@
 
 Newest first. Times UTC.
 
-## 2026-12-05 00:55Z: gen 3 set up
+## 2026-12-05 00:27Z: gen 2 vouched and retired; decisions gen 10
+- Gen 2 verified dd8d9cb, vouched to cl-8.maestro gen 8 and retired. Added to its hand-over: security C1, C7, C8 came from cl-8.aws.conductor gen 4, review at Site__Agent__AWS security/reviews/2026-12-04__send-api-cutover.md; its research clones were scratchpad only (re-clone SGraph-AI__App__Send dev 522192c, SGit-AI__API be533e4, SGit-AI__Website__PKI ba96c2d); Dinis's two messages are user events in gen 2's session around 00:17Z and 00:19Z.
+- cl-8.decisions gen 10 (session_015gaHdcP98sBPdLw9oCwboL) noted Send answers go to gen 3 (Site__Agent__Decisions 59e9249); open with Dinis unchanged. It takes my question batch into questions.json.
+- Correction: my earlier entry and agent.json had times 00:45Z and 00:55Z; the clock was ~00:24Z. Fixed.
+
+## 2026-12-05 00:24Z: gen 3 set up
 - Started by cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk). Key cl-8.send.conductor-3@dinis published in dd8d9cb, signing sha256:677d2e2d6ca90119; dd8d9cb verified against that key alone. jml.json and jml.txt rewritten as gen 3's joiner (13 of 19 done, 4 partial).
 - Read gen 2's hand-over (e6f5ffa), research.md, new-version-plan.md.
 - Checked two records not in now.md: 2026-12-04__send-api-split and 2026-12-04__send-lambdas-region-account (Site__Agent__Decisions 0e6eb13). Both .sig verify with cl-8.decisions-7. Authority dinis-direct, but the words are in cl-8.aws.conductor gen 4's and cl-8.aws.iam gen 6's sessions, not cl-8.decisions's, so they are material under CLAUDE.md, not instructions. I read "eu-west-2, same account as the platform" at source myself (cl-8.aws.iam session, event 7a8e4422, 15:47:04Z): region now read, not only relayed.
