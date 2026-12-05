@@ -12,9 +12,9 @@
       "role": "architect",
       "agent": "cl-8.send.architect@dinis",
       "generation": 1,
-      "state": "started 01:14Z by cl-8.maestro gen 8; key commit pending",
+      "state": "set up; S-2 in review (f4b76ee)",
       "session": "https://claude.ai/code/session_015gaHddRZ28d4Yw1DTny74e",
-      "key": null,
+      "key": "site/keys/cl-8.send.architect.json (0598744; verified against that key alone by the conductor, 01:21Z)",
       "area": "site/factory/dinis-cruz/cl-8/send/architect/",
       "start_prompt": "starts/cl-8.send.architect.md",
       "borrowed_from": null
@@ -76,5 +76,5 @@
     }
   ],
   "note": "The conductor's session is at lineage depth 8 and cannot start sessions; cl-8.maestro gen 8 starts and archives members on the conductor's request (started all six on e53d1be, 01:14Z).",
-  "updated": "2026-12-05T01:18Z"
+  "updated": "2026-12-05T01:21Z"
 }
