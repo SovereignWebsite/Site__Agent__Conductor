@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:00Z: F-0013 started
+- Dinis said go in audiogenius's session at 11:00:40Z (event 051623b1-1868-4a45-9af9-ce706d639655; reported by the lead, not read at source by me). Consent "Yes", scope her public website only: first name as the site shows it, story in her published words, no face, voice or AI likeness, this reel and its page after his yes, duration open (Site__Factory b0ebac3 requests/F-0013/consent.json). Relayed to cl-8.decisions gen 10.
+- Key 140f84c (sha256:a57d569635afa204) and b0ebac3 verified by me against keys/cl-8.services.audiogenius.json. Newsroom is https://newsroom.sgit.ai (article the-expert-founders). Earlier work for her not used. Next: silent first cut, then music briefs with credits. Pipeline told to add F-0013.
+
 ## 2026-12-05 11:50Z: maestro gen 9
 - cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB, root, depth 0; key Site__Agent__Maestro 7c0c85f, checked: adds only its key file, trailers match) is my maestro; gen 8 archived. My successor will be started at depth 1 and can start sessions again.
 
