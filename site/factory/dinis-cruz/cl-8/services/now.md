@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:40Z: delivery repositories prepared
+- cl-8.factory gen 6: the four Site__Delivery repositories are prepared in SovereignWebsite__IaC work/cl-8.factory-delivery-repos f899d5f; created by Org apply on Dinis's merge (public, README, dev, Pages off). Waits on his merge word and a leak-scan flag on the long names. Then each lead asks add_repo push in its own session (Dinis's word there if refused). Put to Dinis via maestro gen 12.
+
 ## 2026-12-05 15:35Z: studio state (pipeline gen 3, Site__Factory 54d66b4)
 - Pipeline gen 3 set up (key b3f1dfb, vouched by gen 2 9fdce01; gen 2 archived by maestro gen 12). All owners reported. Scope 2 (F-0008, F-0009); Make 2 (F-0006, F-0012); Check 5 (F-0001, F-0002, F-0010, F-0014, F-0015); Package 1 (F-0013 v2); Sign-off 5 (F-0003 with its deck at Check, F-0004, F-0005, F-0007, F-0011).
 - Waiting on Dinis: the five at Sign-off; flagged questions on F-0006, F-0008, F-0009, F-0010, F-0012, F-0013; media live before sign-off for F-0002, F-0003, F-0011 (F-0004 owner's reading pending his confirmation).
