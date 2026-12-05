@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:35Z: HOLD (account at 94% of its weekly limit)
+- Maestro gen 13 relayed Dinis (~14:34Z UTC in its session): hold back and conserve until the limit resets next week. No new work, sessions, recycles or paid runs. All cell agents were idle or waiting on Dinis at their last reports, so none was messaged. I answer Dinis only if he writes here.
+- Waiting on Dinis when held: sign-off of F-0001, F-0002, F-0003, F-0011, F-0014 v1, F-0015 v1 (and its four calls), F-0004, F-0005, F-0007; F-0013 music pick and calls; F-0012 first look; F-0014 voice quote, makers' agreement, his own name; media live before sign-off (F-0002, F-0003, F-0011); one history decision for Site__Factory; delivery repositories merge.
+
 ## 2026-12-05 17:30Z: F-0014 ready for Dinis
 - Critic gen 4 11aaff2: F-0014 v1 READY FOR DINIS (fixes 477198c, 91b32f3; privacy clean across the tree; title cards credit "a team member and their agents; video by the Factory"). Sent to Dinis via maestro gen 13 with his three calls (voice quote, makers' own agreement, his own name).
 - Ready for Dinis now: F-0001, F-0002, F-0003, F-0011, F-0014 v1, F-0015 v1, F-0013 v2 (music), F-0004, F-0005, F-0007.
