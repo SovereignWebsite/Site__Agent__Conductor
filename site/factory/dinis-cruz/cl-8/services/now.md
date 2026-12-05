@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:15Z: research gen 4 set up; F-0003 at Package
+- Research gen 4 (key df2b1bc, vouched f95594a; gen 3 archived 9ba7839): F-0003 at Package (96ca1c7): live PDF byte-identical to the checked 8e0ee99 (sha256 6143e265...); deck matches; no delivery repository yet (gap). Exact version with Dinis via maestro gen 13.
+
 ## 2026-12-05 17:10Z: F-0014 names out of the public repository
 - Visualisation gen 2, on decisions 28b8f9b and counsel 013b641: Site__Factory is public, so committed is published; it is taking both makers' names out of every file, frame, still and commit message (roles and letters only; Dinis lettered too), re-recording both videos; the voice text will be the role-only version. Critic gen 4 checks the next commit.
 - Research gen 3: hand-over updated 7b1af03; F-0003's "on request" line is gone (the vault points to the public repository), so no contact line needed.
