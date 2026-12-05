@@ -36,3 +36,15 @@ These sit in the site build, not in v0.1.2: strip the fragment with `history.rep
 
 ## Asked of dev
 V1 before the release; V2 once Dinis answers the defaults (constants can go in now); V3 and V4 when convenient.
+
+## Re-check of V1 to V4 (added ~01:40Z)
+dev's change: `../../dev/s9/v0.1.2/review-security-v1-v4.diff` (local 9bc36d4, message 51dec3e). Read line by line.
+- V1 fixed: `openSecret` always runs `checkKey` first; `keyTyped` is gone; a file's random id fails the check, so files go through `receive()`. The new test changes one id character and truncates the key, and counts the server log to show no request is made.
+- V2 fixed: `MAX_VIEWS = 10`, `MAX_LIFETIME_MS = 7 days`, enforced with 60 s clock slack, tested at the edge and one above.
+- V3 fixed: the plaintext is zeroed in a `finally`. The file branch is gone, so a non-secret envelope is now `EENVELOPE`.
+- V4 done: the header says what a failed upload leaves and to call again.
+- `isSecretLink(id, key)` leaks nothing (no network; a file's random id passes it by chance once in 2^48).
+
+On dev's routing question (a damaged secret link fails `isSecretLink` and looks like a file link): dev's suggestion is safe as long as the file path downloads only on a click, as now. A deterministic alternative: mark secret links in the fragment itself (for example `#s/<id>/<key>`). The fragment never reaches the server, so the server still cannot tell secrets from files (spec principle 1), but the page then knows a link is meant as a secret and refuses a damaged one ("this link is damaged; ask the sender") instead of offering the file path. I prefer the marker; either is acceptable. The architect and designer decide (plan 2.3).
+
+S-15 security part: no open findings.
