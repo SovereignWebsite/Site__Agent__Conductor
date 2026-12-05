@@ -29,6 +29,9 @@
     "read_by_clone": [
       "SGit-AI/SGit-AI__Website__Send__API at 1c9056b (client v0.1.1 and its in-memory API)",
       "the-cyber-boardroom/SGraph-AI__App__Send at 522192c, sparse: sgraph_ai_app_send/ (to match the in-memory API to the real one)"
+    ],
+    "local_branches": [
+      "SGit-AI/SGit-AI__Website__Send__API feature/v0.1.2-secrets at 735d564 (local only; saved as s9/v0.1.2/*.patch)"
     ]
   },
   "work": [
@@ -42,18 +45,19 @@
     },
     {
       "id": "S-9",
-      "what": "client v0.1.2 secret module: prototype and tests for the architect's plan",
+      "what": "client v0.1.2 secret module: prototype and tests for the architect's plan; v0.1.2 built in a local clone on a feature branch (735d564, not pushed)",
       "state": "review",
       "code": "s9/",
-      "findings": "../cell/reviews/2026-12-05__client-v0-1-2__dev.md"
+      "findings": "../cell/reviews/2026-12-05__client-v0-1-2__dev.md",
+      "release_candidate": "s9/v0.1.2/"
     }
   ],
-  "state": "S-4 and S-9 (prototype) in review; next: v0.1.2 in a local clone of SGit-AI__Website__Send__API once the architect folds my review in",
+  "state": "S-4 and S-9 in review; v0.1.2 candidate built locally, waiting for review, the site push and Dinis",
   "waiting_on": [
     {
-      "what": "architect folds the S-9 dev review into the v0.1.2 plan",
-      "who": "cl-8.send.architect@dinis",
-      "since": "2026-12-05T01:30Z"
+      "what": "review of the v0.1.2 candidate (s9/v0.1.2/), then send-site-push and Dinis seeing that exact version before anything is pushed",
+      "who": "cl-8.send.architect@dinis, cl-8.send.conductor@dinis, Dinis",
+      "since": "2026-12-05T01:33Z"
     },
     {
       "what": "running SG/Send's User Lambda locally (in memory, 127.0.0.1) to check server-real.mjs against the real routes: refused by this session's permission check",
@@ -62,5 +66,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
-  "updated": "2026-12-05T01:30Z"
+  "updated": "2026-12-05T01:33Z"
 }

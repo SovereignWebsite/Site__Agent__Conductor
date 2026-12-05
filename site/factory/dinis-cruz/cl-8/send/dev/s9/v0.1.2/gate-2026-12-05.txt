@@ -1,0 +1,13 @@
+== python3 tools/build.py --check
+www/ is what the build writes
+== python3 tools/release.py check
+v0.1.2: 38 files ok
+v0.1.1: 36 files ok
+v0.1.0: 36 files ok
+release: PASSED
+== syntax: node --check, py_compile
+== links, twins, llms.txt, origins
+== the leak tripwire
+== prose: no em-dash; absolutes as an advisory
+== the version, in one place
+gate: PASSED (0 failure(s), 0 advisory)

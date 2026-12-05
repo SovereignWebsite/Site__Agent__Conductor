@@ -1,0 +1,705 @@
+diff -ruN -x manifest.json v0.1.1/README.md v0.1.2/README.md
+--- v0.1.1/README.md	2026-12-05 01:15:21.445322968 +0000
++++ v0.1.2/README.md	2026-12-05 01:32:38.092298972 +0000
+@@ -1,11 +1,12 @@
+-# api.send.sgit.ai, release v0.1.1
++# api.send.sgit.ai, release v0.1.2
+ 
+-The first release: the client-side code that send.sgit.ai runs, published as one directory that is never edited
++A whole copy of v0.1.1 with secrets added (`send/send-secret.js`) and the in-memory server matched to the real
++User Lambda. The client-side code that send.sgit.ai runs, published as one directory that is never edited
+ after it is on the default branch. A page pins it by its address and imports one module:
+ 
+ ```html
+ <script type="module">
+-  import * as send from 'https://api.send.sgit.ai/v0.1.1/send/send-api.js'
++  import * as send from 'https://api.send.sgit.ai/v0.1.2/send/send-api.js'
+ </script>
+ ```
+ 
+@@ -16,16 +17,21 @@
+ | `send/send-envelope.js` | The SGMETA envelope: the file name inside the plaintext, never on the server |
+ | `send/send-friendly.js` | Friendly tokens, `river-cloud-3847`: the id and the key both derived from one string |
+ | `send/send-words.js` | The 320 words a friendly token is made of, as send.sgraph.ai ships them |
+-| `send/send-link.js` | The link grammar: transfer, link-only, friendly, vault key, read key; parse and build |
++| `send/send-link.js` | The link grammar: transfer, link-only, friendly, vault key, read key, and a secret's kill link; parse and build |
++| `send/send-secret.js` | Secrets: padded to 1 to 64 KiB, marked only inside the encryption, the id derived from the key so a mistyped key is refused before the one view is spent; state from `info`, kill link |
+ | `send/send-transfers.js` | The transfer client: create, upload, complete, info, download, delete; `send()` and `receive()` |
+ | `send/send-qr.js` | A link as a QR code, as SVG, drawn in the browser |
+ | `send/send-vault.js` | Files in a vault: create, open, write, publish with compare-and-swap, read key to share |
+ | `send/send-keyring.js` | The per-device keyring in localStorage, with a kind on every entry |
+ | `vendor/sg-vault/v0.2.3/` | The vault library that runs dev.vault.sgraph.ai, twelve files copied unchanged and hashed |
+ | `vendor/qrcode-generator/2.0.4/` | The QR encoder (Kazuhiko Arase, MIT), unchanged and hashed |
+-| `tests/` | The tests, co-located: `node --test 'tests/*.test.mjs'`; `tests/server.mjs` is the API in memory |
++| `tests/` | The tests, co-located: `node --test 'tests/*.test.mjs'`; `tests/server.mjs` is the API in memory, its transfer routes as the real User Lambda serves them |
+ 
+ `manifest.json` lists every file with its size and SHA-256; `python3 tools/release.py check` recomputes them and fails
+ when the tree is not the release it names. Nothing here loads from any other release directory or from any other host.
+ 
++What a page cannot do, said plainly: a JavaScript string cannot be cleared, so the text of a secret passed to
++`sendSecret` or returned by `openSecret` stays in memory until it is collected; and a page cannot reliably clear the
++clipboard, which may be kept or synced by the system. `send-secret.js` clears its own byte buffers.
++
+ Code Apache-2.0; the vendored files keep their own licences, in their own folders.
+diff -ruN -x manifest.json v0.1.1/send/send-api.js v0.1.2/send/send-api.js
+--- v0.1.1/send/send-api.js	2026-12-05 01:15:21.445927850 +0000
++++ v0.1.2/send/send-api.js	2026-12-05 01:31:27.697127752 +0000
+@@ -1,4 +1,4 @@
+-/* send-api.js, api.send.sgit.ai v0.1.1
++/* send-api.js, api.send.sgit.ai v0.1.2
+  *
+  * The one import for a page: every module of this release, re-exported, and the release's own version. A page
+  * pins the release by its address and imports from here:
+@@ -8,8 +8,8 @@
+  * Each release directory is a complete, independent copy: nothing in v0.1.0 loads from any other version, and a
+  * release is never edited after it is published. A fix is the next release.
+  */
+-export const VERSION = 'v0.1.1'
+-export const RELEASE = { version: VERSION, date: '2026-10-20', host: 'https://api.send.sgit.ai', path: '/v0.1.1/' }
++export const VERSION = 'v0.1.2'
++export const RELEASE = { version: VERSION, date: '2026-12-05', host: 'https://api.send.sgit.ai', path: '/v0.1.2/' }
+ 
+ export * as crypto   from './send-crypto.js'
+ export * as envelope from './send-envelope.js'
+@@ -18,5 +18,6 @@
+ export * as qr       from './send-qr.js'
+ export * as vault    from './send-vault.js'
+ export * as words    from './send-words.js'
++export * as secret   from './send-secret.js'
+ export { SendTransfers, TransferError, DIRECT_UPLOAD_LIMIT } from './send-transfers.js'
+ export { Keyring, KINDS as KEYRING_KINDS }                    from './send-keyring.js'
+diff -ruN -x manifest.json v0.1.1/send/send-crypto.js v0.1.2/send/send-crypto.js
+--- v0.1.1/send/send-crypto.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-crypto.js	2026-12-05 01:31:08.540985291 +0000
+@@ -1,4 +1,4 @@
+-/* send-crypto.js, api.send.sgit.ai v0.1.1
++/* send-crypto.js, api.send.sgit.ai v0.1.2
+  *
+  * The one cryptographic primitive every other module uses: AES-256-GCM through the Web Crypto API, with a fresh
+  * 12-byte IV in front of the ciphertext and GCM's 16-byte tag after it, exactly as send.sgraph.ai has stored
+diff -ruN -x manifest.json v0.1.1/send/send-envelope.js v0.1.2/send/send-envelope.js
+--- v0.1.1/send/send-envelope.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-envelope.js	2026-12-05 01:31:08.541071953 +0000
+@@ -1,4 +1,4 @@
+-/* send-envelope.js, api.send.sgit.ai v0.1.1
++/* send-envelope.js, api.send.sgit.ai v0.1.2
+  *
+  * The SGMETA envelope: the file name (and any other metadata) travels inside the plaintext, so it is encrypted
+  * with the file and never reaches the server. The server sees only a content_type_hint the sender chooses.
+diff -ruN -x manifest.json v0.1.1/send/send-friendly.js v0.1.2/send/send-friendly.js
+--- v0.1.1/send/send-friendly.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-friendly.js	2026-12-05 01:31:08.541135172 +0000
+@@ -1,4 +1,4 @@
+-/* send-friendly.js, api.send.sgit.ai v0.1.1
++/* send-friendly.js, api.send.sgit.ai v0.1.2
+  *
+  * Friendly tokens: "river-cloud-3847". One short string that is the whole credential for one transfer, easy to
+  * read out, to type, or to carry in a QR code. From the token both sides derive the same two things, so the server
+diff -ruN -x manifest.json v0.1.1/send/send-keyring.js v0.1.2/send/send-keyring.js
+--- v0.1.1/send/send-keyring.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-keyring.js	2026-12-05 01:31:08.541198512 +0000
+@@ -1,4 +1,4 @@
+-/* send-keyring.js, api.send.sgit.ai v0.1.1
++/* send-keyring.js, api.send.sgit.ai v0.1.2
+  *
+  * The keyring: where a browser keeps the keys this site makes, so a vault created on Tuesday can be opened on
+  * Thursday and a transfer sent this morning can be revoked this afternoon. It is one JSON document in the page's
+diff -ruN -x manifest.json v0.1.1/send/send-link.js v0.1.2/send/send-link.js
+--- v0.1.1/send/send-link.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-link.js	2026-12-05 01:31:27.697127752 +0000
+@@ -1,4 +1,4 @@
+-/* send-link.js, api.send.sgit.ai v0.1.1
++/* send-link.js, api.send.sgit.ai v0.1.2
+  *
+  * The share link grammar. Everything that identifies or unlocks a thing travels in the URL fragment, after "#",
+  * which a browser never sends to the server that serves the page. Four shapes are recognised:
+@@ -103,3 +103,25 @@
+     if (!passphrase || !RE_VAULT_ID.test(vaultId)) throw new TypeError('privateVaultKey')
+     return `${PREFIX_VAULT}${passphrase}:${vaultId}`
+ }
++
++// --- v0.1.2: the kill link of a secret (send-secret.js) ---------------------------------------------------------
++// #<12 hex id>/<32-character delete secret>. A share link's key is 43 characters, so parseFragment() reads a kill
++// link as 'unknown': pasted into the open page it is refused there, never misread as something to open.
++
++export const RE_SECRET_ID     = /^[a-f0-9]{12}$/
++export const RE_DELETE_SECRET = /^[A-Za-z0-9_-]{32}$/
++
++/** The sender's kill link. Never part of the share link. */
++export function killLink({ killUrl, transferId, deleteSecret }) {
++    if (!RE_SECRET_ID.test(transferId || '') || !RE_DELETE_SECRET.test(deleteSecret || '')) throw new TypeError('killLink: transferId or deleteSecret')
++    return `${base(killUrl)}#${transferId}/${deleteSecret}`
++}
++
++/** { transferId, deleteSecret } from a kill link or its fragment, or null. */
++export function parseKillFragment(input) {
++    let h = String(input || '')
++    const at = h.indexOf('#')
++    if (at >= 0) h = h.slice(at + 1)
++    const m = /^([a-f0-9]{12})\/([A-Za-z0-9_-]{32})$/.exec(h.trim())
++    return m ? { transferId: m[1], deleteSecret: m[2] } : null
++}
+diff -ruN -x manifest.json v0.1.1/send/send-qr.js v0.1.2/send/send-qr.js
+--- v0.1.1/send/send-qr.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-qr.js	2026-12-05 01:31:08.541400225 +0000
+@@ -1,4 +1,4 @@
+-/* send-qr.js, api.send.sgit.ai v0.1.1
++/* send-qr.js, api.send.sgit.ai v0.1.2
+  *
+  * A share link as a QR code, drawn as SVG in the browser from the vendored qrcode-generator 2.0.4 (Kazuhiko Arase,
+  * MIT). Nothing is fetched and nothing leaves the page: the SVG is a string the caller puts in the DOM or saves.
+diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
+--- v0.1.1/send/send-secret.js	1970-01-01 00:00:00.000000000 +0000
++++ v0.1.2/send/send-secret.js	2026-12-05 01:31:37.680251487 +0000
+@@ -0,0 +1,156 @@
++/* send-secret.js, api.send.sgit.ai v0.1.2
++ *
++ * Secrets: a password, an API key or a note, shared so it never sits readable in a chat, an email or a log, and is
++ * gone once it has been viewed. Built on the transfer client of this release (create, upload, complete, info,
++ * download, remove) with no change to the server. What the server sees: one of seven sizes (1 to 64 KiB), the
++ * content type application/octet-stream, a 12-hex id, the view count and the expiry. Not the secret, its note, its
++ * length, or that it is a secret.
++ *
++ *   sendSecret({ transfers, text | bytes, note, maxDownloads, expiresAt })   always one view or more, always expires,
++ *                                                                           always revocable
++ *   readState(transfers, id) / stateOf(info)    the recipient's page before Reveal: info only, never a download
++ *   checkKey(id, key)                            a key typed by the recipient (sent separately) is checked against
++ *                                                the id before anything is downloaded: a wrong key spends nothing
++ *   openSecret({ transfers, transferId, keyString, keyTyped })   Reveal
++ *   killSecret({ transfers, transferId, deleteSecret })           the sender's kill link, every answer mapped
++ *   secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate })
++ *
++ * The id is derived from the key: first 12 hex of SHA-256("send.sgit.ai/h2-id/v1" || the 32 raw key bytes). Safe
++ * because the key is 256 random bits made in the same call; never used for a passphrase, a friendly token or an
++ * imported key. A JavaScript string cannot be cleared: the text passed in and the text returned stay in memory
++ * until they are collected, and a page cannot reliably clear the clipboard.
++ *
++ * Plan: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/cell/specs/2026-12-05__client-v0-1-2.md.
++ */
++import { TransferError } from './send-transfers.js'
++import { generateKey, exportKey, importKey, encryptBytes, decryptBytes, sha256Hex, bytesToBase64url, base64urlToBytes, bytesToHex, isKeyString, toBytes } from './send-crypto.js'
++import { wrap, unwrap } from './send-envelope.js'
++import { transferLink, killLink, parseKillFragment } from './send-link.js'
++
++export const SECRET_KIND  = 'secret'
++export const SECRET_V     = 1
++export const BUCKETS      = [1, 2, 4, 8, 16, 32, 64].map(k => k * 1024)
++export const CONTENT_TYPE = 'application/octet-stream'
++const ID_LABEL            = new TextEncoder().encode('send.sgit.ai/h2-id/v1')          // 21 bytes, used for nothing else
++
++export class SecretError extends Error {
++    constructor(code, message) { super(message); this.code = code }
++}
++
++// Not exported: only sendSecret and checkKey call it, on 32 raw bytes.
++async function idForKey(keyBytes) {
++    if (!(keyBytes instanceof Uint8Array) || keyBytes.length !== 32) throw new SecretError('EKEYSHAPE', 'a key is 32 bytes')
++    const buf = new Uint8Array(ID_LABEL.length + 32); buf.set(ID_LABEL, 0); buf.set(keyBytes, ID_LABEL.length)
++    const id = bytesToHex(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', buf))).slice(0, 12)
++    buf.fill(0)
++    return id
++}
++
++export function bucketFor(n) {
++    const b = BUCKETS.find(b => b >= n)
++    if (!b) throw new SecretError('ETOOLARGE', 'too long for a secret; use File')
++    return b
++}
++
++// The plaintext: SGMETA envelope { kind, v, len, note? }, the secret, zero bytes to the bucket.
++export function padSecret(secretBytes, note = '') {
++    const meta = { kind: SECRET_KIND, v: SECRET_V, len: secretBytes.length }
++    if (note) meta.note = String(note)
++    const unpadded = wrap(meta, secretBytes)
++    const out = new Uint8Array(bucketFor(unpadded.length)); out.set(unpadded, 0)
++    unpadded.fill(0)
++    return out
++}
++
++// sendSecret. Always revocable; never sends allow_recreate; a 409 means a new key and a new id, at most 3 times.
++export async function sendSecret({ transfers, text, bytes, note = '', maxDownloads = 1, expiresAt, onProgress = () => {} } = {}) {
++    if (!transfers) throw new TypeError('sendSecret: transfers (a SendTransfers) is required')
++    if (!Number.isInteger(maxDownloads) || maxDownloads < 1) throw new SecretError('EVIEWS', 'a secret has at least one view and never unlimited')
++    if (!Number.isFinite(expiresAt) || expiresAt <= 0) throw new SecretError('EEXPIRY', 'a secret must expire')
++    const secretBytes = text !== undefined ? new TextEncoder().encode(String(text)) : toBytes(bytes)
++    if (!secretBytes.length) throw new SecretError('EEMPTY', 'nothing to send')
++    onProgress('pad')
++    const plain = padSecret(secretBytes, note)
++    const deleteSecret = bytesToBase64url(globalThis.crypto.getRandomValues(new Uint8Array(24)))
++    const deleteAuthHash = await sha256Hex(deleteSecret)
++    try {
++        for (let attempt = 0; attempt < 3; attempt++) {
++            const key = await generateKey(), keyString = await exportKey(key)
++            const transferId = await idForKey(base64urlToBytes(keyString))
++            onProgress('encrypt')
++            const encrypted = await encryptBytes(key, plain)
++            onProgress('create')
++            try { await transfers.create({ fileSizeBytes: plain.length, contentTypeHint: CONTENT_TYPE, transferId, maxDownloads, autoDelete: true, expiresAt, deleteAuthHash }) }
++            catch (e) { if (e instanceof TransferError && e.status === 409) continue; throw e }
++            onProgress('upload');   await transfers.upload(transferId, encrypted)
++            onProgress('complete'); await transfers.complete(transferId)
++            return { transferId, keyString, deleteSecret, bucket: plain.length }
++        }
++        throw new SecretError('EIDTAKEN', 'no free id after 3 keys')
++    } finally { plain.fill(0); if (text !== undefined) secretBytes.fill(0) }
++}
++
++// checkKey: no network. Spaces and line breaks removed (Sy-V3).
++export async function checkKey(transferId, keyString) {
++    const k = String(keyString || '').replace(/\s+/g, '')
++    if (!isKeyString(k)) throw new SecretError('EKEYSHAPE', 'a key is 43 letters, digits, - and _')
++    if (await idForKey(base64urlToBytes(k)) !== String(transferId)) throw new SecretError('EKEYMISMATCH', 'this key does not match this secret; nothing was spent')
++    return k
++}
++
++// The state table, on the real info fields only.
++export function stateOf(info) {
++    const max = info.max_downloads || 0
++    const out = { downloadCount: info.download_count || 0, viewsLeft: max ? (info.downloads_remaining ?? 0) : null, expiresAt: info.expires_at || 0 }
++    if (info.status === 'pending')                                           return { state: 'not-ready', ...out }
++    if (info.status === 'deleted')                                           return { state: 'deleted',   ...out }
++    if (info.status === 'exhausted' || (max > 0 && info.downloads_remaining === 0)) return { state: 'viewed', ...out }   // before expired (plan 2.4, qa F12)
++    if (info.is_expired === true)                                            return { state: 'expired',   ...out }
++    return { state: 'ready', ...out }
++}
++
++// readState: info only; never downloads; always returns a state.
++export async function readState(transfers, transferId) {
++    try { return stateOf(await transfers.info(transferId)) }
++    catch (e) {
++        if (e instanceof TransferError && e.code === 'ENOTFOUND') return { state: 'not-found' }
++        if (e instanceof TransferError && (e.code === 'ENETWORK' || e.code === 'EEDGE')) return { state: 'offline' }
++        throw e
++    }
++}
++
++// openSecret: a typed key (H2) is checked before anything is downloaded; a key from the link is not.
++export async function openSecret({ transfers, transferId, keyString, keyTyped = false, onProgress = () => {} } = {}) {
++    const k = keyTyped ? await checkKey(transferId, keyString) : String(keyString || '')
++    if (!isKeyString(k)) throw new SecretError('EKEYSHAPE', 'a key is 43 letters, digits, - and _')
++    const key = await importKey(k, ['decrypt'])
++    onProgress('download')
++    const payload = await transfers.download(transferId)
++    onProgress('decrypt')
++    const plain = await decryptBytes(key, payload)
++    const { meta, bytes } = unwrap(plain)
++    if (meta.kind !== SECRET_KIND) return { kind: 'file', filename: meta.filename || '', bytes }
++    if (!Number.isInteger(meta.len) || meta.len < 0 || meta.len > bytes.length) throw new SecretError('EENVELOPE', 'the secret is damaged')
++    const secret = bytes.slice(0, meta.len); plain.fill(0)
++    return { kind: 'secret', text: new TextDecoder().decode(secret), bytes: secret, note: meta.note || '' }
++}
++
++
++// secretLinks
++export function secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate = false }) {
++    return { share: transferLink({ openUrl, transferId, key: keySeparate ? null : keyString }), key: keySeparate ? keyString : null,
++             kill: killLink({ killUrl, transferId, deleteSecret }) }
++}
++
++// killSecret: the kill page's one call; every answer of the API's delete route as one outcome.
++export async function killSecret({ transfers, transferId, deleteSecret } = {}) {
++    try { const r = await transfers.remove(transferId, deleteSecret); return { outcome: r.status === 'already_deleted' ? 'already-gone' : 'killed' } }
++    catch (e) {
++        if (!(e instanceof TransferError)) throw e
++        const o = { 403: 'wrong-kill-secret', 404: 'not-found', 409: 'not-revocable' }[e.status]
++        if (o) return { outcome: o }
++        throw e
++    }
++}
++
++export { killLink, parseKillFragment }
+diff -ruN -x manifest.json v0.1.1/send/send-transfers.js v0.1.2/send/send-transfers.js
+--- v0.1.1/send/send-transfers.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-transfers.js	2026-12-05 01:31:08.541461331 +0000
+@@ -1,4 +1,4 @@
+-/* send-transfers.js, api.send.sgit.ai v0.1.1
++/* send-transfers.js, api.send.sgit.ai v0.1.2
+  *
+  * The transfer client: one encrypted payload, uploaded once, handed over as one link. It speaks to the SG/Send
+  * transfer API (https://send.sgraph.ai, or any host that serves the same routes, including the in-memory server in
+diff -ruN -x manifest.json v0.1.1/send/send-vault-expose.js v0.1.2/send/send-vault-expose.js
+--- v0.1.1/send/send-vault-expose.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-vault-expose.js	2026-12-05 01:31:08.541537007 +0000
+@@ -1,4 +1,4 @@
+-/* send-vault-expose.js, api.send.sgit.ai v0.1.1
++/* send-vault-expose.js, api.send.sgit.ai v0.1.2
+  *
+  * A classic script, loaded after the twelve vendored vault library files. Those files declare their classes with
+  * top-level `class` statements, which in a classic script are global lexical bindings and not properties of
+diff -ruN -x manifest.json v0.1.1/send/send-vault.js v0.1.2/send/send-vault.js
+--- v0.1.1/send/send-vault.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-vault.js	2026-12-05 01:31:08.541599659 +0000
+@@ -1,4 +1,4 @@
+-/* send-vault.js, api.send.sgit.ai v0.1.1
++/* send-vault.js, api.send.sgit.ai v0.1.2
+  *
+  * Files in a vault instead of a one-shot transfer: versioned, browsable, updatable, clonable with sgit. This is a
+  * thin layer over the vendored vault library (vendor/sg-vault/v0.2.3, the twelve files that run dev.vault.sgraph.ai,
+diff -ruN -x manifest.json v0.1.1/send/send-words.js v0.1.2/send/send-words.js
+--- v0.1.1/send/send-words.js	2026-12-05 01:15:21.446016717 +0000
++++ v0.1.2/send/send-words.js	2026-12-05 01:31:08.541675140 +0000
+@@ -1,4 +1,4 @@
+-/* send-words.js, api.send.sgit.ai v0.1.1
++/* send-words.js, api.send.sgit.ai v0.1.2
+  *
+  * The 320 words a friendly token is made of: two words and four digits, "river-cloud-3847". The list is the one
+  * send.sgraph.ai has used since its v0.2.6 (V026_WORDS), copied so that a token made here opens there and a token
+diff -ruN -x manifest.json v0.1.1/tests/browser.html v0.1.2/tests/browser.html
+--- v0.1.1/tests/browser.html	2026-12-05 01:15:21.446396693 +0000
++++ v0.1.2/tests/browser.html	2026-12-05 01:31:08.546127298 +0000
+@@ -3,11 +3,11 @@
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+-<title>api.send.sgit.ai v0.1.1, browser smoke test</title>
++<title>api.send.sgit.ai v0.1.2, browser smoke test</title>
+ <style>body{font-family:system-ui,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem}li.ok{color:#0a7}li.fail{color:#c22}#qr svg{width:160px;height:160px}</style>
+ </head>
+ <body>
+-<h1>api.send.sgit.ai v0.1.1: the modules on a page</h1>
++<h1>api.send.sgit.ai v0.1.2: the modules on a page</h1>
+ <p>Give the page the API endpoint and the access token in the query string: <code>?endpoint=http://localhost:8787&amp;token=local-dev-token</code>. Nothing here is stored or sent anywhere but that endpoint.</p>
+ <ul id="results"></ul>
+ <div id="qr"></div>
+@@ -20,7 +20,7 @@
+     const results = []
+     const check = (ok, what) => { results.push({ ok, what }); const li = document.createElement('li'); li.className = ok ? 'ok' : 'fail'; li.textContent = `${ok ? 'ok' : 'FAIL'} ${what}`; ul.appendChild(li) }
+     try {
+-        check(send.VERSION === 'v0.1.1', `VERSION is ${send.VERSION}`)
++        check(send.VERSION === 'v0.1.2', `VERSION is ${send.VERSION}`)
+         const key = await send.crypto.generateKey()
+         const ct = await send.crypto.encryptBytes(key, 'hello from a page')
+         check(new TextDecoder().decode(await send.crypto.decryptBytes(key, ct)) === 'hello from a page', 'encrypt and decrypt on the page')
+diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test.mjs
+--- v0.1.1/tests/secret.test.mjs	1970-01-01 00:00:00.000000000 +0000
++++ v0.1.2/tests/secret.test.mjs	2026-12-05 01:32:12.792146915 +0000
+@@ -0,0 +1,146 @@
++/* secret.test.mjs: send-secret.js against the in-memory API (tests/server.mjs, matched to the real User Lambda).
++ * The plan's tests: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/cell/specs/2026-12-05__client-v0-1-2.md section 4. */
++import { test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import nodeCrypto from 'node:crypto'
++
++
++const imp = p => import('../' + p)
++const { startServer } = await imp('tests/server.mjs')
++const { SendTransfers, TransferError } = await imp('send/send-transfers.js')
++const { parseFragment } = await imp('send/send-link.js')
++const S = await imp('send/send-secret.js')
++
++const SECRET = 'sk-test-0123456789abcdef-not-a-real-key', NOTE = 'for staging'
++const DAY = 86400e3
++let s, sender, anon
++before(async () => { s = await startServer(); sender = new SendTransfers({ endpoint: s.base, accessToken: s.token }); anon = new SendTransfers({ endpoint: s.base }) })
++after(async () => { await s.close() })
++const send = (o = {}) => S.sendSecret({ transfers: sender, text: SECRET, expiresAt: Date.now() + DAY, ...o })
++const open = (r, o = {}) => S.openSecret({ transfers: anon, transferId: r.transferId, keyString: r.keyString, ...o })
++const count = async id => (await anon.info(id)).download_count
++
++test('4.1 round trip: with and without a note, 1 byte, each bucket edge; empty and over 64 KiB refused', async () => {
++    const overhead = n => 7 + 4 + JSON.stringify({ kind: 'secret', v: 1, len: n }).length
++    for (const n of [1, 1024 - overhead(1013), 1024 - overhead(1013) + 1, 65536 - overhead(65000)]) {
++        const bytes = new Uint8Array(n).map((_, i) => (i * 7) % 256)
++        const r = await S.sendSecret({ transfers: sender, bytes, expiresAt: Date.now() + DAY })
++        const got = await open(r)
++        assert.equal(got.kind, 'secret'); assert.deepEqual(got.bytes, bytes); assert.equal(got.note, '')
++    }
++    const r = await send({ note: NOTE })
++    assert.deepEqual([(await open(r)).text, (await S.readState(anon, r.transferId)).state], [SECRET, 'viewed'])
++    await assert.rejects(S.sendSecret({ transfers: sender, bytes: new Uint8Array(0), expiresAt: Date.now() + DAY }), e => e.code === 'EEMPTY')
++    await assert.rejects(send({ text: '' }), e => e.code === 'EEMPTY')
++    await assert.rejects(S.sendSecret({ transfers: sender, bytes: new Uint8Array(65536 - overhead(65536) + 1), expiresAt: Date.now() + DAY }), e => e.code === 'ETOOLARGE')
++})
++
++test('4.2 the server sees only octet-stream and a bucket: 3 and 900 bytes look the same', async () => {
++    const a = await send({ text: 'abc' }), b = await send({ text: 'y'.repeat(900), note: NOTE })
++    const [ia, ib] = [await anon.info(a.transferId), await anon.info(b.transferId)]
++    assert.deepEqual([ia.file_size_bytes, ib.file_size_bytes, a.bucket, b.bucket], [1024, 1024, 1024, 1024])
++    assert.equal(ia.content_type_hint, 'application/octet-stream')
++    assert.equal(s.transfers.get(a.transferId).payload.length, s.transfers.get(b.transferId).payload.length)
++})
++
++test('4.3 id vectors: 12 hex from SHA-256(label || 32 raw key bytes); matches an independent computation', async () => {
++    const vec = keyBytes => nodeCrypto.createHash('sha256').update(Buffer.concat([Buffer.from('send.sgit.ai/h2-id/v1', 'utf8'), Buffer.from(keyBytes)])).digest('hex').slice(0, 12)
++    for (const fill of [0x00, 0xff]) {
++        const keyString = Buffer.alloc(32, fill).toString('base64url')
++        // checkKey passes only for the vector id: the derivation is the one written in the plan
++        assert.equal(await S.checkKey(vec(Buffer.alloc(32, fill)), keyString), keyString)
++    }
++    const r = await send()
++    assert.match(r.transferId, /^[a-f0-9]{12}$/)
++    assert.equal(r.transferId, vec(Buffer.from(r.keyString, 'base64url')))
++    assert.equal(S.idForKey, undefined, 'idForKey is not exported')
++})
++
++test('4.4 checkKey refuses a mistyped key and another secret key before download; count stays 0', async () => {
++    const r = await send(), other = await send()
++    const typo = (r.keyString[0] === 'A' ? 'B' : 'A') + r.keyString.slice(1)
++    for (const k of [typo, other.keyString]) await assert.rejects(open(r, { keyString: k, keyTyped: true }), e => e.code === 'EKEYMISMATCH')
++    await assert.rejects(open(r, { keyString: r.keyString.slice(0, 40), keyTyped: true }), e => e.code === 'EKEYSHAPE')
++    assert.equal(await count(r.transferId), 0, 'D-F5 fixed')
++    const spaced = r.keyString.slice(0, 20) + ' \n' + r.keyString.slice(20)
++    assert.equal((await open(r, { keyString: spaced, keyTyped: true })).text, SECRET, 'spaces and line breaks removed')
++})
++
++test('4.5 one view: second open EGONE, state viewed, payload gone', async () => {
++    const r = await send()
++    assert.equal((await S.readState(anon, r.transferId)).state, 'ready')
++    await open(r)
++    await assert.rejects(open(r), e => e.code === 'EGONE')
++    const st = await S.readState(anon, r.transferId)
++    assert.equal(st.state, 'viewed'); assert.equal(s.transfers.get(r.transferId).payload, null, 'the payload is wiped')
++})
++
++test('4.6 expiry: state expired without a download', async () => {
++    const r = await send({ expiresAt: Date.now() - 1000 })
++    assert.equal((await S.readState(anon, r.transferId)).state, 'expired')
++    assert.equal(await count(r.transferId), 0)
++    await assert.rejects(open(r), e => e.code === 'EGONE')
++})
++
++test('4.7 kill without the access token; state deleted; second kill already-gone; wrong secret refused; kill after the view is already-gone', async () => {
++    const r = await send()
++    assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: 'x'.repeat(32) })).outcome, 'wrong-kill-secret')
++    assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'killed')
++    assert.equal((await S.readState(anon, r.transferId)).state, 'deleted')
++    assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'already-gone')
++    await assert.rejects(open(r), e => e.code === 'ENOTFOUND')
++    { const viewed = await send(); await open(viewed); assert.equal((await S.killSecret({ transfers: anon, transferId: viewed.transferId, deleteSecret: viewed.deleteSecret })).outcome, 'already-gone') }
++})
++
++test('4.8 each row of the state table from a hand-made info', () => {
++    const base = { status: 'completed', download_count: 0, max_downloads: 1, downloads_remaining: 1, is_expired: false, expires_at: 5 }
++    const rows = [[{ status: 'pending' }, 'not-ready'], [{ status: 'deleted', is_expired: true }, 'deleted'], [{ is_expired: true }, 'expired'], [{ is_expired: true, status: 'exhausted', downloads_remaining: 0 }, 'viewed'],
++                  [{ status: 'exhausted', downloads_remaining: 0 }, 'viewed'], [{ downloads_remaining: 0, download_count: 1 }, 'viewed'],
++                  [{}, 'ready'], [{ max_downloads: 0, downloads_remaining: 0 }, 'ready']]
++    for (const [o, want] of rows) assert.equal(S.stateOf({ ...base, ...o }).state, want, JSON.stringify(o))
++    assert.deepEqual(S.stateOf({ ...base, max_downloads: 3, downloads_remaining: 2, download_count: 1 }), { state: 'ready', downloadCount: 1, viewsLeft: 2, expiresAt: 5 })
++    assert.equal(S.stateOf({ ...base, max_downloads: 0 }).viewsLeft, null)
++})
++
++test('4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN', async () => {
++    const ids = []; let refuse = 1
++    const flaky = { create: async o => { ids.push(o.transferId); if (refuse-- > 0) throw new TransferError('EHTTP', '409', 409); return sender.create(o) },
++                    upload: (...a) => sender.upload(...a), complete: (...a) => sender.complete(...a) }
++    const r = await S.sendSecret({ transfers: flaky, text: SECRET, expiresAt: Date.now() + DAY })
++    assert.equal(ids.length, 2); assert.notEqual(ids[0], ids[1]); assert.equal(r.transferId, ids[1])
++    assert.equal((await open(r)).text, SECRET)
++    const always = { create: async () => { throw new TransferError('EHTTP', '409', 409) } }
++    await assert.rejects(S.sendSecret({ transfers: always, text: SECRET, expiresAt: Date.now() + DAY }), e => e.code === 'EIDTAKEN')
++})
++
++test('a secret needs at least one view and an expiry; allow_recreate is never sent', async () => {
++    await assert.rejects(send({ maxDownloads: 0 }), e => e.code === 'EVIEWS')
++    await assert.rejects(send({ expiresAt: 0 }), e => e.code === 'EEXPIRY')
++    const seen = []; const spy = { create: async o => { seen.push(o); return sender.create(o) }, upload: (...a) => sender.upload(...a), complete: (...a) => sender.complete(...a) }
++    await S.sendSecret({ transfers: spy, text: SECRET, expiresAt: Date.now() + DAY })
++    assert.ok(!('allowRecreate' in seen[0]) && seen[0].autoDelete === true && /^[a-f0-9]{64}$/.test(seen[0].deleteAuthHash))
++})
++
++test('a file link opened by openSecret comes back as a file; links and kill links', async () => {
++    const f = await sender.send({ bytes: 'a file', filename: 'a.txt' })
++    const got = await S.openSecret({ transfers: anon, transferId: f.transferId, keyString: f.keyString })
++    assert.deepEqual([got.kind, got.filename], ['file', 'a.txt'])
++    const r = await send()
++    const L = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r, keySeparate: true })
++    assert.equal(L.share, `https://send.sgit.ai/open/#${r.transferId}`); assert.equal(L.key, r.keyString)
++    assert.deepEqual(S.parseKillFragment(L.kill), { transferId: r.transferId, deleteSecret: r.deleteSecret })
++    assert.equal(parseFragment(L.kill).kind, 'unknown', 'a kill link pasted into the open page is not a share link')
++    assert.equal(S.parseKillFragment(S.secretLinks({ openUrl: 'https://x/', killUrl: 'https://x/k', ...r }).share), null)
++})
++
++test('not found and offline', async () => {
++    assert.equal((await S.readState(anon, 'abcdefabcdef')).state, 'not-found')
++    assert.equal((await S.readState(new SendTransfers({ endpoint: 'http://127.0.0.1:9' }), 'abcdefabcdef')).state, 'offline')
++})
++
++test('nothing secret in the server log or storage', async () => {
++    const r = await send({ note: NOTE }); await open(r)
++    const log = s.log.join('\n')
++    for (const v of [SECRET, NOTE, r.keyString, r.deleteSecret]) assert.ok(!log.includes(v))
++    for (const [, t] of s.transfers) if (t.payload) { const p = Buffer.from(t.payload); assert.ok(!p.includes(Buffer.from(SECRET)) && !p.includes(Buffer.from(NOTE))) }
++})
+diff -ruN -x manifest.json v0.1.1/tests/server.mjs v0.1.2/tests/server.mjs
+--- v0.1.1/tests/server.mjs	2026-12-05 01:15:21.446396693 +0000
++++ v0.1.2/tests/server.mjs	2026-12-05 01:31:37.692560410 +0000
+@@ -4,9 +4,13 @@
+  * the client code runs unchanged against it. It behaves as send.sgraph.ai does on these paths, as sgit.ai's
+  * api/transfers.html and api/vault-objects.html describe them and as the vault library and the sgit CLI use them:
+  *
+- *   transfers   create (token; a client-chosen transfer_id is accepted and refused if taken), upload (raw bytes),
+- *               complete, info, download (410 once max_downloads is spent or expires_at has passed), download-base64,
+- *               delete (token + the delete secret whose SHA-256 was set at create; 403 when wrong, 404 after)
++ *   transfers   as the real User Lambda at 522192c (since v0.1.2): create (token; ids are 12 lowercase hex, a
++ *               client-chosen one is refused if malformed (400) or taken (409)), upload and complete (token), status
++ *               pending, completed, exhausted, deleted; info with the real fields (downloads_remaining, is_expired);
++ *               download and download-base64 ({ transfer_id, data, file_size_bytes }): 404 unless completed, 410 when
++ *               exhausted, expired or spent, and auto_delete wipes the payload after the last allowed view; delete by
++ *               the delete secret alone, no token (400 no header, 404, 409 not enabled, 403 wrong, already_deleted),
++ *               leaving a tombstone
+  *   vault       read, write, delete, batch with compare-and-swap (a miss is {"status":"conflict"} inside a 200 and
+  *               nothing after it is applied), list, public-info; presigned answers 400 as a server without S3 does
+  *   info        /api/info/health and /api/info/version, as the hosted service serves them; /api/health is a 404 there too
+@@ -28,6 +32,7 @@
+ const ALLOWED_HEADERS = ['content-type', 'x-sgraph-access-token', 'x-sgraph-vault-write-key', 'x-sgraph-vault-enum-key', 'x-sgraph-transfer-delete-auth']
+ const RE_TRANSFER_ID = /^[a-z0-9]{8,32}$/i
+ const RE_VAULT_ID    = /^[a-z0-9]{4,24}$/
++const RE_TRANSFER_ID_REAL = /^[a-f0-9]{12}$/                                    // Transfer__Service.TRANSFER_ID_PATTERN
+ 
+ export async function startServer(opts = {}) {
+     const token     = opts.token || ('local-' + crypto.randomBytes(12).toString('hex'))
+@@ -68,7 +73,7 @@
+             if (parts[0] !== 'api') return done(404, { detail: 'not found' })
+             if (parts[1] === 'info' && m === 'GET') {                                   // the routes the hosted service serves: /api/info/health, /api/info/version
+                 if (parts[2] === 'health')  return done(200, { status: 'ok', time: new Date().toISOString() })
+-                if (parts[2] === 'version') return done(200, { version: 'in-memory', release: 'v0.1.1' })
++                if (parts[2] === 'version') return done(200, { version: 'in-memory', release: 'v0.1.2' })
+                 return done(404, { detail: 'not found' })
+             }
+             if (parts[1] === 'health' && m === 'GET') return done(404, { detail: 'Not Found' })                 // as production answers: the health route is under /api/info/
+@@ -80,60 +85,72 @@
+             return done(500, { detail: String(e && e.message || e) })
+         }
+ 
++        // transfers, as SG/Send's User Lambda serves them at the-cyber-boardroom/SGraph-AI__App__Send 522192c
++        // (lambda__user/service/Transfer__Service.py, fast_api/routes/Routes__Transfers.py), since v0.1.2
+         async function transfer(verb, id) {
+             if (verb === 'create' && m === 'POST') {
+-                if (!tokenOk(req)) return done(401, { detail: 'access token required' })
++                if (!tokenOk(req)) return done(401, { detail: 'Access token required' })
+                 let b; try { b = JSON.parse((await body(req)).toString('utf8') || '{}') } catch (e) { return done(400, { detail: 'bad json' }) }
+                 let tid = b.transfer_id
+                 if (tid !== undefined && tid !== null && tid !== '') {
+-                    if (!RE_TRANSFER_ID.test(String(tid))) return done(400, { detail: 'invalid_transfer_id_format' })
+-                    if (transfers.has(tid)) return done(409, { detail: 'transfer_id_exists' })
+-                } else tid = crypto.randomBytes(9).toString('base64url').replace(/[^a-z0-9]/gi, 'x').slice(0, 12).toLowerCase()
+-                const meta = { transfer_id: tid, status: 'created', file_size_bytes: Number(b.file_size_bytes) || 0, content_type_hint: String(b.content_type_hint || 'application/octet-stream'),
+-                               max_downloads: Number(b.max_downloads) || 0, auto_delete: b.auto_delete !== false, expires_at: Number(b.expires_at) || 0,
+-                               delete_auth_hash: typeof b.delete_auth_hash === 'string' && /^[0-9a-f]{64}$/.test(b.delete_auth_hash) ? b.delete_auth_hash : null,
+-                               created_at: Date.now(), download_count: 0, encrypted_size: 0 }
++                    if (!RE_TRANSFER_ID_REAL.test(String(tid))) return done(400, { detail: 'Invalid transfer ID format (must be 12 lowercase hex chars)' })
++                    if (transfers.has(tid)) return done(409, { detail: 'Transfer ID already exists' })
++                } else { do { tid = crypto.randomBytes(6).toString('hex') } while (transfers.has(tid)) }
++                const meta = { transfer_id: tid, status: 'pending', file_size_bytes: Number(b.file_size_bytes) || 0, content_type_hint: String(b.content_type_hint || ''),
++                               created_at: new Date().toISOString(), download_count: 0, max_downloads: Number(b.max_downloads) || 0,
++                               auto_delete: b.auto_delete === true, expires_at: Number(b.expires_at) || 0,
++                               delete_auth_hash: typeof b.delete_auth_hash === 'string' ? b.delete_auth_hash : '', allow_recreate: b.allow_recreate === true }
+                 transfers.set(tid, { meta, payload: null })
+-                return done(200, { transfer_id: tid, upload_url: `/api/transfers/upload/${tid}`, expires_at: meta.expires_at })
++                return done(200, { transfer_id: tid, upload_url: `/api/transfers/upload/${tid}` })
+             }
+             const t = id && transfers.get(id)
++            const isExpired = mt => !!mt.expires_at && Date.now() > mt.expires_at
+             if (verb === 'upload' && m === 'POST') {
+-                if (!tokenOk(req)) return done(401, { detail: 'access token required' })
+-                if (!t) return done(404, { detail: 'transfer not found' })
++                if (!tokenOk(req)) return done(401, { detail: 'Access token required' })
++                if (!t || t.meta.status !== 'pending') return done(404, { detail: 'Transfer not found or not in pending state' })
+                 const p = await body(req)
+-                if (p.length > 6 * 1024 * 1024) return done(413, { detail: 'payload too large' })
+-                t.payload = p; t.meta.encrypted_size = p.length; t.meta.status = 'uploaded'; stats.writes++
+-                return done(200, { transfer_id: id, status: 'uploaded', size: p.length })
++                if (p.length > 6 * 1024 * 1024) return done(413, { detail: 'payload too large' })                      // the Lambda request limit, not in the route
++                t.payload = p; stats.writes++
++                return done(200, { status: 'uploaded', transfer_id: id, size: p.length })
+             }
+             if (verb === 'complete' && m === 'POST') {
+-                if (!tokenOk(req)) return done(401, { detail: 'access token required' })
+-                if (!t) return done(404, { detail: 'transfer not found' })
+-                if (!t.payload) return done(400, { detail: 'nothing uploaded' })
+-                t.meta.status = 'ready'
+-                return done(200, { transfer_id: id, status: 'ready', download_url: `/d/${id}` })
++                if (!tokenOk(req)) return done(401, { detail: 'Access token required' })
++                if (!t || !t.payload) return done(404, { detail: 'Transfer not found or payload not uploaded' })
++                t.meta.status = 'completed'
++                return done(200, { transfer_id: id, download_url: `/d/${id}` })
+             }
+             if (verb === 'info' && m === 'GET') {
+-                if (!t) return done(404, { detail: 'transfer not found' })
+-                const { delete_auth_hash, ...pub } = t.meta
+-                return done(200, { ...pub, revocable: !!delete_auth_hash })
++                if (!t) return done(404, { detail: 'Transfer not found' })
++                const mt = t.meta, max = mt.max_downloads
++                return done(200, { transfer_id: mt.transfer_id, status: mt.status, file_size_bytes: mt.file_size_bytes, content_type_hint: mt.content_type_hint,
++                                   created_at: mt.created_at, download_count: mt.download_count, max_downloads: max, expires_at: mt.expires_at,
++                                   downloads_remaining: max ? Math.max(0, max - mt.download_count) : 0, is_expired: isExpired(mt) })
+             }
+             if ((verb === 'download' || verb === 'download-base64') && m === 'GET') {
+-                if (!t) return done(404, { detail: 'transfer not found' })
+-                if (t.meta.status !== 'ready') return done(404, { detail: 'transfer not ready' })
+-                if (t.meta.expires_at && Date.now() > t.meta.expires_at) return done(410, { detail: 'expired' })
+-                if (t.meta.max_downloads && t.meta.download_count >= t.meta.max_downloads) return done(410, { detail: 'download limit reached' })
+-                t.meta.download_count++; stats.downloads++
+-                if (verb === 'download') return done(200, t.payload)
+-                return done(200, { transfer_id: id, size: t.payload.length, content_base64: t.payload.toString('base64') })
+-            }
+-            if (verb === 'delete' && m === 'DELETE') {
+-                if (!tokenOk(req)) return done(401, { detail: 'access token required' })
+-                if (!t) return done(404, { detail: 'transfer not found' })
+-                if (!t.meta.delete_auth_hash) return done(403, { detail: 'deletion was not enabled for this transfer' })
++                if (!t) return done(404, { detail: 'Transfer not found' })
++                const mt = t.meta
++                if (mt.status !== 'completed' && mt.status !== 'exhausted') return done(404, { detail: 'Transfer not found or not available for download' })
++                if (mt.status === 'exhausted') return done(410, { detail: 'exhausted' })
++                if (!t.payload) return done(404, { detail: 'Transfer not found or not available for download' })
++                if (isExpired(mt)) return done(410, { detail: 'expired' })                                          // the payload is kept: no sweep on the real API either
++                if (mt.max_downloads > 0 && mt.download_count >= mt.max_downloads) return done(410, { detail: 'exhausted' })
++                mt.download_count++; stats.downloads++
++                const payload = t.payload
++                if (mt.auto_delete && mt.max_downloads > 0 && mt.download_count >= mt.max_downloads) { t.payload = null; mt.status = 'exhausted' }
++                if (verb === 'download') return done(200, payload)
++                return done(200, { transfer_id: id, data: payload.toString('base64'), file_size_bytes: mt.file_size_bytes })
++            }
++            if (verb === 'delete' && m === 'DELETE') {                                                             // no access token: the delete secret is the authority
+                 const secret = String(req.headers['x-sgraph-transfer-delete-auth'] || '')
+-                if (sha256(secret) !== t.meta.delete_auth_hash) return done(403, { detail: 'delete auth does not match' })
+-                transfers.delete(id)
+-                return done(200, { transfer_id: id, deleted: true })
++                if (!secret) return done(400, { detail: 'Missing x-sgraph-transfer-delete-auth header' })
++                if (!t) return done(404, { detail: 'not_found' })
++                if (!t.meta.delete_auth_hash) return done(409, { detail: 'delete_not_enabled' })
++                if (sha256(secret) !== t.meta.delete_auth_hash) return done(403, { detail: 'auth_mismatch' })
++                if (t.meta.status === 'deleted' || t.meta.status === 'exhausted') return done(200, { status: 'already_deleted', transfer_id: id })
++                t.payload = null
++                if (t.meta.allow_recreate) { transfers.delete(id); return done(200, { status: 'deleted', transfer_id: id, recreatable: true }) }
++                t.meta.status = 'deleted'                                                                          // a tombstone: info answers "deleted", the id cannot be reused
++                return done(200, { status: 'deleted', transfer_id: id })
+             }
+             return done(404, { detail: 'not found' })
+         }
+diff -ruN -x manifest.json v0.1.1/tests/transfers.test.mjs v0.1.2/tests/transfers.test.mjs
+--- v0.1.1/tests/transfers.test.mjs	2026-12-05 01:15:21.446396693 +0000
++++ v0.1.2/tests/transfers.test.mjs	2026-12-05 01:31:56.024150218 +0000
+@@ -60,13 +60,16 @@
+     await assert.rejects(anon.download(r.transferId), e => e.code === 'EGONE')
+ })
+ 
+-test('a revocable transfer deletes with its secret and refuses without; then it is ENOTFOUND', async () => {
++test('a revocable transfer deletes with its secret alone, no token; then info says deleted and the bytes are gone', async () => {
+     const r = await api.send({ bytes: 'gone soon', filename: 'g', revocable: true })
+     assert.ok(r.deleteSecret)
+-    assert.equal((await anon.info(r.transferId)).revocable, true)
+-    await assert.rejects(api.remove(r.transferId, 'wrong'), e => e.code === 'EFORBIDDEN')
+-    assert.equal((await api.remove(r.transferId, r.deleteSecret)).deleted, true)
+-    await assert.rejects(anon.info(r.transferId), e => e.code === 'ENOTFOUND')
++    await assert.rejects(anon.remove(r.transferId, 'wrong'), e => e.code === 'EFORBIDDEN')
++    assert.deepEqual(await anon.remove(r.transferId, r.deleteSecret), { status: 'deleted', transfer_id: r.transferId })
++    assert.equal((await anon.info(r.transferId)).status, 'deleted', 'a tombstone, as the real API keeps')
++    await assert.rejects(anon.download(r.transferId), e => e.code === 'ENOTFOUND')
++    assert.equal((await anon.remove(r.transferId, r.deleteSecret)).status, 'already_deleted')
++    const plain = await api.send({ bytes: 'x', filename: 'x' })
++    await assert.rejects(api.remove(plain.transferId, 'anything'), e => e.status === 409, 'not revocable is 409, as the real API answers')
+ })
+ 
+ test('a wrong key fails with EDECRYPT and a missing key with EKEY', async () => {
+@@ -78,7 +81,9 @@
+ test('download-base64 carries the same bytes for a JSON-only client', async () => {
+     const r = await api.send({ bytes: 'json path', filename: 'j' })
+     const d = await anon.downloadBase64(r.transferId)
+-    assert.deepEqual(new Uint8Array(Buffer.from(d.content_base64, 'base64')), await anon.download(r.transferId))
++    assert.equal(d.transfer_id, r.transferId)
++    assert.equal(d.file_size_bytes, 'json path'.length, 'send() reports the plaintext length (a file; secrets report a bucket)')
++    assert.deepEqual(new Uint8Array(Buffer.from(d.data, 'base64')), await anon.download(r.transferId), 'the real field names: data, file_size_bytes')
+ })
+ 
+ test('the access token never appears in a URL and the key never appears in any request', async () => {

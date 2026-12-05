@@ -10,3 +10,8 @@
 - S-9 (with the architect): prototype of the v0.1.2 secret module in s9/, built to the architect's plan (cell/specs/2026-12-05__client-v0-1-2.md at 2d0f3a3). 13 of 13 tests against an in-memory API matched to SG/Send 522192c, 13 of 13 against v0.1.1's own; v0.1.1's suite on the matched server 42 of 44, the two failures the plan names. Review: cell/reviews/2026-12-05__client-v0-1-2__dev.md.
 - Blocked, one item: running SG/Send's real User Lambda locally (in memory) to check the matched server by running, not reading, was refused by this session's permission check. Not worked around; asked via the conductor.
 - Next: the same code as releases/v0.1.2/ in a local clone of SGit-AI__Website__Send__API on a feature branch, nothing pushed there, once the architect folds the review in.
+
+2026-12-05T01:33Z
+- S-9 second half done: v0.1.2 built in a local clone of SGit-AI__Website__Send__API by its own release mechanics, branch feature/v0.1.2-secrets, commit 735d564 (signed), not pushed. 57 of 57 tests; its gate passes with no advisories. Saved as a patch, with a review diff of v0.1.1 to v0.1.2: s9/v0.1.2/.
+- Still open: the run of SG/Send's real User Lambda locally (refused by this session's permission check), for Dinis.
+- Note: the clone and the venv are in this container only; the patch here is what survives it.
