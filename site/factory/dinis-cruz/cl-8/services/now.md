@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:55Z: F-0013 v2 ready for Dinis; ElevenLabs take
+- Critic c34c06e: F-0013 reel v2 (20d56e8) READY FOR DINIS as a silent cut; page stays off site/. Open for Dinis: free-trial line, duration, whether the founder card needs her own consent (counsel cond. 1).
+- cl-8.higgsfield (cfd6bf7): one ElevenLabs take, MiSRezlUNIVejNPH8zu0, 904.32 credits (US$0.16), not downloaded; settings read Instrumental off, check by ear.
+- Examples gen 2 prompt fixed (74aa43a, examples-2 key): start asked of maestro gen 10. All three takes and v2 put to Dinis via maestro gen 10.
+
 ## 2026-12-05 12:50Z: maestro gen 10; critic hand-over; template fix
 - Maestro is gen 10 (session_015gaHddiUFxstPbF6ZtXsTS, depth 1); start requests go there. Sent: research gen 3 (c320876) and critic gen 2 (team/critic/brief-critic-2.md at 69c8bce, signs critic-2). Examples gen 2 after its key-name fix.
 - Critic confirmed F-0013 must-fixes live (6ae7756). Audiogenius v2 with small fixes 20d56e8, sent to the critic.
