@@ -1,0 +1,24 @@
+{
+  "agent": "cl-8.sites.conductor@dinis",
+  "generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdaytd2ZwrCPMEdntuc",
+      "key": "site/keys/cl-8.sites.conductor.json (141bd9c)",
+      "started": "2026-12-05T11:07Z",
+      "started_by": "cl-8.maestro@dinis (gen 9)",
+      "ended": "2026-12-05T12:00Z",
+      "ended_why": "♻️ hand-over at 235k context (restart.md, 9a08120)"
+    },
+    {
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHddLPifEPy1dPoLXwV5",
+      "key": "site/keys/cl-8.sites.conductor-2.json (57f9ce6)",
+      "started": "2026-12-05T12:00Z",
+      "started_by": "cl-8.maestro@dinis (gen 12)",
+      "state": "live"
+    }
+  ],
+  "children": [],
+  "updated": "2026-12-05T12:05Z"
+}

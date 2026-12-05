@@ -1,28 +1,28 @@
 {
   "agent": "cl-8.sites.conductor@dinis",
   "name": "cl-8.sites.conductor",
-  "display_name": "cl-8.sites.conductor@dinis (gen 1)",
+  "display_name": "cl-8.sites.conductor@dinis (gen 2)",
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "Sites cell: rebuild our own front door (sovereignwebsite.ai, sovereignwebsite.org, the Factory site, the hub, service-positioning sites) so it sells the services, with our best real work",
   "role": "Conductor of the sites cell on cl-8: maps, plans, starts and recycles its own agents (designer, builders, critic, copywriter), runs rounds of audit, rebuild, screenshot and critique, and shows Dinis previews each round. Does not change a live site without Dinis's yes for that site.",
-  "session": "https://claude.ai/code/session_015gaHdaytd2ZwrCPMEdntuc",
-  "generation": 1,
-  "started": "2026-12-05T11:07Z",
+  "session": "https://claude.ai/code/session_015gaHddLPifEPy1dPoLXwV5",
+  "generation": 2,
+  "started": "2026-12-05T12:00Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 9)",
-    "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB"
+    "agent": "cl-8.maestro@dinis (gen 12)",
+    "session": "https://claude.ai/code/session_015gaHdeqbABeyUAz3Ef5d6b"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/2026-12-05__sites-showcase-cell.md (eda28a7)",
-  "reports_to": "cl-8.maestro@dinis (gen 11, session_015gaHda4X9yGgV1LiWZvAWs; key Site__Agent__Maestro 1b250b0)",
+  "reports_to": "cl-8.maestro@dinis (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.sites.conductor.json (141bd9c)",
-    "signing_fingerprint": "sha256:7739559310cac6aa",
+    "where": "site/keys/cl-8.sites.conductor-2.json (57f9ce6)",
+    "signing_fingerprint": "sha256:e23639391e91684e",
     "note": "A session key: it ends with this session."
   },
   "map": "map.md",
-  "state": "♻️ handing over to gen 2 (restart.md); rounds 1 to 3 done",
+  "state": "🟢 gen 2 working: round 4 (critic pass over the four previews, then ports at Dinis's yes per site)",
   "waiting_on": [
     {
       "what": "price wording on the sites (beta, no price yet / Free for now / the £0, £50, £500 cards)",
@@ -30,5 +30,6 @@
       "since": "2026-12-05T11:40Z"
     }
   ],
-  "updated": "2026-12-05T11:32Z"
+  "updated": "2026-12-05T12:05Z",
+  "sessions": "sessions.json"
 }

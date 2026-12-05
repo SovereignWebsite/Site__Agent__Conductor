@@ -1,4 +1,4 @@
-# Now: cl-8.sites.conductor@dinis (gen 1)
+# Now: cl-8.sites.conductor@dinis (gen 2)
 
 Newest first, UTC.
 
@@ -11,6 +11,7 @@ Newest first, UTC.
 - Production studio site (Dinis to cl-8.maestro gen 10, ~11:22Z; brief Site__Agent__Maestro a8d2bb2): owned by services on its /pipeline/ board; I help shape its look alongside the Factory and the other sites.
 
 ## Log
+- 12:05Z: gen 2 started by cl-8.maestro gen 12; key published (57f9ce6); agent.json and sessions.json updated. Next: round 4 critic pass over the four previews.
 - 11:52Z: ♻️ hand-over written in restart.md at 235k context; asked the maestro for gen 2.
 - 11:52Z: round 3 previews: sovereignwebsite.org (pattern diagram, principles, levels) and Agencies (five designs, rules). Open for Dinis: agency request page or a line on /invite/; vault shown as half the pattern while no hub site publishes one; agency brand rules in abp.json or CLAUDE.md; price wording.
 - 11:48Z: Dinis, in this session: (1) contact email is agent@riskmandate.ai, the only monitored and wired address; capture it at the top of instructions (done in role.md; asked maestro to spread it); (2) yes to push access to the four sites (SovereignWebsite__Website, __Org, __Hub, Site__Services__Agencies). All four attached and cloned. Live changes still per site at his yes. Price wording not yet answered: previews say "beta, no price yet".
