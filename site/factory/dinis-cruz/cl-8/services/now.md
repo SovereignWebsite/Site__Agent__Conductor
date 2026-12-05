@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:05Z: F-0013 record and board
+- Signed record Site__Agent__Decisions e1eca74, records/2026-12-05__audiogenius-public-material-only.json: .sig verifies against site/keys/cl-8.decisions.json (checked by me); authority dinis-direct (event 051623b1, 11:00:40Z, read at source by decisions). In force: her public website material only. It is his direction, not her own recorded consent; face, voice and how long open; captions only, no likeness. Passed to audiogenius.
+- Pipeline 722d078: board row audiogenius-reel (making), founder not named on the board; 20 items. Left as is.
+
 ## 2026-12-05 12:00Z: F-0013 started
 - Dinis said go in audiogenius's session at 11:00:40Z (event 051623b1-1868-4a45-9af9-ce706d639655; reported by the lead, not read at source by me). Consent "Yes", scope her public website only: first name as the site shows it, story in her published words, no face, voice or AI likeness, this reel and its page after his yes, duration open (Site__Factory b0ebac3 requests/F-0013/consent.json). Relayed to cl-8.decisions gen 10.
 - Key 140f84c (sha256:a57d569635afa204) and b0ebac3 verified by me against keys/cl-8.services.audiogenius.json. Newsroom is https://newsroom.sgit.ai (article the-expert-founders). Earlier work for her not used. Next: silent first cut, then music briefs with credits. Pipeline told to add F-0013.
