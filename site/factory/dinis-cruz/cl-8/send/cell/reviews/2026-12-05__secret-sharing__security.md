@@ -106,6 +106,20 @@ Without `frame-ancestors` (F4), another site can frame the holding page with a k
 3. Copy button: say that the clipboard may be synced or kept in clipboard history by the device; offer "clear clipboard" after copy where the browser allows [to confirm support].
 4. Revealed page: `Cache-Control: no-store` where headers exist (F4.4); a "Hide" button; nothing re-renders the secret after navigating away.
 
+### F13, Medium: a wrong key spends the view (dev's S-4 F5), and whether a key check value is safe
+Asked by the conductor (../messages/2026-12-05T0120Z__conductor__architect-security__dev-f5.md, 01:20Z), from dev's S-4 review F5: `receive()` downloads before it decrypts (send-transfers.js lines 161 to 174), so in H2 a mistyped key spends a 1-view secret. A wrong friendly token derives another id and spends nothing (dev, same finding).
+
+Is a key check value (KCV) stored with the transfer safe? Yes for random keys, with conditions; no for anything guessable:
+1. For a random 256-bit key (generateKey), publishing a short check of it gives an attacker nothing usable: the search space stays 2^256, and anyone who has the ciphertext already has a perfect check (the GCM tag). So a KCV in the public `info` answer is safe for H1 and H2 keys.
+2. Derive it with its own label, not as a plain hash of the key: for example the first 4 bytes of HMAC-SHA256(key, "send.sgit kcv v1"), or HKDF with that label. Never the same value as, or derived the same way as, the delete auth hash (F7), so no server-side value is ever a hash of the key in two roles.
+3. Truncate to 4 bytes (32 bits): one wrong key in about four billion passes, enough to stop typos and pasting another secret's key, and little to learn even in theory.
+4. Never for a low-entropy key (a friendly token, a passphrase, any future password mode): there a KCV in the public `info` answer would be an offline guessing oracle that needs no download, which removes the one-view protection against guessing. Friendly tokens do not need it (wrong token, wrong id).
+5. Where it can ride without a server change is the architect's question. The only free text field I see is `content_type_hint`, typed `Safe_Str__Http__Content_Type` (Schema__Transfer.py line 18, 522192c), whose sanitiser may strip a parameter such as `application/octet-stream; kcv=...` [to test against the in-memory server and the real schema]. If it fits, it stays compatible with F5's generic content type.
+
+Front-end only, needing nothing from the server, and which I recommend for Phase 1 whatever the KCV answer: put a checksum in the key the person reads or types. Shown in groups with two or three check characters appended (computed from the key by the page, stripped before use), a mistyped key is refused locally before Reveal, and nothing extra is published. It catches typos but not a wrong but well-formed key from another secret; the KCV catches both. Also, as dev says: check the key's shape before Reveal and warn that a wrong key destroys the secret.
+
+Synthetic's U11 (send() gives the server the plaintext length) is F5 above: pad in the page.
+
 ## 3. Additions for spec section 7 (security requirements)
 Proposed text for the owner to fold in:
 - Secrets by link with a random 256-bit key only in Phase 1; friendly tokens for secrets only after a new derivation (F1).
@@ -115,6 +129,7 @@ Proposed text for the owner to fold in:
 - Kill link: id and delete secret only, its own path, never stored by default (F7).
 - Revealed text rendered as plain text with a "written by the sender" label (F8).
 - Agent recipes: no secret, key or token in any tool argument or command; local client only (F10).
+- H2 keys shown with a checksum and checked before Reveal; a key check value only for random keys, with its own label, 4 bytes (F13).
 - Words on pages: "deleted after it is viewed", not "can only be read once" (F6); "Already viewed" tells the recipient what to do if it was not them (F2).
 
 ## 4. Acceptance tests for QA (S-5), adding to spec section 10
@@ -126,7 +141,8 @@ Proposed text for the owner to fold in:
 6. The page in an iframe on another origin does not show Reveal or Kill.
 7. The CSP meta is the first element of `<head>` on every secret page; no request leaves for any origin but the page's own and the one API endpoint.
 8. Setting `localStorage['send.sgit.ai.api-base']` and `['send.sgit.ai.endpoint']` changes nothing on the secret pages.
-9. Known limit, documented not tested as a pass: two downloads at the same moment can both succeed (F6).
+9. H2: a key with one character changed is refused before any download; `download_count` stays 0 (F13).
+10. Known limit, documented not tested as a pass: two downloads at the same moment can both succeed (F6).
 
 ## 5. Open, and who answers
 | Item | For |
