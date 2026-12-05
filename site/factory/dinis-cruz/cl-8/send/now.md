@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:16Z: six members started
+- cl-8.maestro gen 8 started them on e53d1be (its message 01:14Z): architect session_015gaHddRZ28d4Yw1DTny74e, designer session_015gaHdaaRVhScuJ3e4cqZ7w, dev session_015gaHdehAAWJBQp1kzDn4d2, qa session_015gaHdbZpYurT6FchcwVGP4, security session_015gaHdd4rKeL7u7q6oECoMi, synthetic session_015gaHdcZRGPPKaPF78xRGbZ. Successors and archives: I send the maestro the prompt path; it acts (my depth limit). Next: check each key commit.
+
 ## 2026-12-05 01:14Z: the Send cell made; secret-sharing spec v0.1 (instruction)
 - Dinis, in this session, 5 Dec between 00:58Z and 01:10Z: "go ahead with the secret-sharing spec", then: "Create your cell here. Because you need a cell for this send project, this agile cell for this, which is how you're going to communicate with all the agents. And all the agents, they need to set up the designer, the developer, the QA, the synthetic agents, architect, all of those, security, some of you might borrow, but they need to be all inside the cell. And the cell is the shared collaboration. For example, where you're going to put this spec you just created."
 - Made the cell at cell/ (ffe5313): README.md (layout, rules, how members talk), board.md (S-1 to S-8), messages/, reviews/, specs/. Members' own areas will be send/<role>/.
