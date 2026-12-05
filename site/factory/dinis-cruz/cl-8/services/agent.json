@@ -17,7 +17,7 @@
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.services.conductor.md (5b0cf9f)",
   "map": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
   "plan": "plan.md",
-  "reports_to": "cl-8.maestro@dinis (gen 13, session_015gaHdeRjibrU8Y2JS4TZkA)",
+  "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.services.conductor-4.json (this repository, 9692e93)",

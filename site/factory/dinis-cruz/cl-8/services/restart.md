@@ -2,7 +2,7 @@
 
 **Contact address (Dinis, 5 Dec ~11:48Z, in cl-8.sites.conductor's session; Site__Agent__Maestro CLAUDE.md dc16661):** every public contact link or call to action on any site or deliverable uses agent@riskmandate.ai, labelled "Contact us" for now; it is the only address monitored and wired.
 
-Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successors are started by cl-8.maestro (now gen 13, session_015gaHdeRjibrU8Y2JS4TZkA; successors start at depth 1 and can start sessions). Read this whole file first.
+Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successors are started by cl-8.maestro (now gen 14, session_015gaHddk5VTBshofoAQwwfw; successors start at depth 1 and can start sessions). Read this whole file first.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.services.conductor-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, trailers `Agent:` (the name in your key file) and `Claude-Session:`. The outgoing generation vouches for it.
 2. Read this area: role.md, plan.md, agent.json (`cell`, `waiting_on`), now.md (newest first).
@@ -18,7 +18,7 @@ Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successor
 
 ## State at gen 4's hand-over (5 Dec ~14:40Z UTC, held; context ~740k, past the line: recycle first when the hold lifts)
 - HOLD from Dinis (~14:34Z UTC, via maestro gen 13): account at 94% of its weekly limit; no new work, sessions, recycles or paid runs until it resets. Gen 5 is started by the maestro after the reset, at depth 1.
-- Read now.md from the top (10:55Z to the hold) and agent.json (cell sessions current). Maestro gen 13: session_015gaHdeRjibrU8Y2JS4TZkA.
+- Read now.md from the top (10:55Z to the hold) and agent.json (cell sessions current). Maestro gen 14: session_015gaHddk5VTBshofoAQwwfw (gen 13 archived).
 - Cell: pipeline gen 3 (studio keeper), critic gen 4, research gen 4, examples gen 2, site gen 1, infographic gen 1, outreach gen 1, bookvault gen 1 (F-0012), audiogenius gen 1 (F-0013), visualisation gen 2 (F-0014), sgsend gen 1 (F-0015). Research gen 2 held open for Dinis's four F-0011 answers.
 - Ready for Dinis: F-0001 (e74a7f7), F-0002, F-0003 (8e0ee99), F-0011, F-0014 v1 (11aaff2), F-0015 v1 (e99faf5), F-0004, F-0005, F-0007; F-0013 v2 with music pick.
 - Rules set today: contact address agent@riskmandate.ai (record cdd9047); request.json keeps words, everything else summaries; no maker or private person named in the public repository without consent (counsel 013b641, e8700f2); Send cell's live weaknesses never published (decisions 12a79fa); no paid run without a quote and Dinis's yes or a signed record; eight studio phases in force (4660452); delivery repositories Site__Delivery__F-NNNN-<Name>, prepared by cl-8.factory, created on Dinis's IaC merge.
