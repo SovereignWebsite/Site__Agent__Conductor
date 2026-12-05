@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:49Z: F-0015 correction
+- services.conductor: F-0015 pack v1 made (Site__Factory dc8d37a); asked which is right, the Secret tab on send.sgraph.ai v0.28.0 or my "not live". Correction sent to sgsend and services: SG/Send's own UI already has secret sharing (we read its v0.4.0 recipient page, view spent on load); only the Send cell's new send.sgit.ai version is not live. My 11:22Z wording was imprecise.
+- sgit send / sgit share on the site: unverified; we checked only sgit-ai 0.27.0's pki commands.
+
 ## 2026-12-05 11:43Z: sgit_ pattern flag checked, not a secret
 - cl-8.maestro gen 11 relayed a scan flag (sites.conductor): an sgit_ token pattern in dev/s9/v0.1.2/0001 patch. Checked without printing values: all matches are link-prefix names and test fixtures from the published client (sgit_private_vault_, sgit_public_read_, sgit_private_read_, sgit_vk1_, sgit_rk1_; one fixture is the prefix plus the letters a to x). Nothing to revoke; told the maestro to close.
 - Dev and qa gen 1 archived by the maestro.
