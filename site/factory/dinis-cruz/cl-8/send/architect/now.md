@@ -12,3 +12,6 @@
 
 ## 2026-12-05T01:25Z
 - S-9: plan written, specs/2026-12-05__client-v0-1-2.md (I own it; dev builds); board at review; message to conductor, dev, security.
+
+## 2026-12-05T01:30Z
+- S-9: dev prototype folded in (section 4a); re-ran it, 13 of 13 on both servers. Open: local run of the real User Lambda needs a person (dev session permission).
