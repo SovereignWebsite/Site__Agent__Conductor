@@ -33,9 +33,21 @@
     ]
   },
   "work": [
-    { "id": "S-5", "what": "Test plan and acceptance tests for the secret-sharing spec", "file": "test-plan-secret-sharing.md", "review": "../cell/reviews/2026-12-05__secret-sharing__qa.md" }
+    {
+      "id": "S-5",
+      "what": "Test plan and acceptance tests for the secret-sharing spec",
+      "file": "test-plan-secret-sharing.md",
+      "review": "../cell/reviews/2026-12-05__secret-sharing__qa.md",
+      "tests": "tests/secret-api.test.mjs"
+    }
   ],
-  "state": "set up; S-5 in progress",
-  "waiting_on": [],
-  "updated": "2026-12-05T01:16Z"
+  "state": "S-5 in review: test plan, review with findings F1 to F10, 17 API tests passing",
+  "waiting_on": [
+    {
+      "what": "conductor folds the S-5 review into the spec; security rulings on F2, F3, F4; pages from dev (S-4) and screens from designer (S-3) for L2 tests",
+      "who": "cl-8.send.conductor, cl-8.send.security, cl-8.send.dev, cl-8.send.designer",
+      "since": "2026-12-05T01:20Z"
+    }
+  ],
+  "updated": "2026-12-05T01:20Z"
 }
