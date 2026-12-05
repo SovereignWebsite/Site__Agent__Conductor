@@ -153,8 +153,8 @@
           "key": "Site__Agent__AWS 6007489, Site__Platform__AWS ce8b32a (signing sha256:59eb894d4beb4f74, Owner override; verified locally)",
           "retired": "fee71da",
           "joiner": "5e8dc7c (verify.mjs 0 failed)",
-          "to": "2026-12-05T01:2xZ",
-          "left": "about 284k tokens; hand-over Site__Agent__AWS 80fb579, key superseded 9fb58bf; to archive once its Site__Platform__AWS pushes and key mark there are done"
+          "to": "2026-12-05T02:08Z",
+          "left": "about 325k tokens; hand-over Site__Agent__AWS 80fb579, key superseded 9fb58bf and Site__Platform__AWS f1c6590 (site changes e188f9b..05242ec); one later commit 1bc5d4a signed with the superseded key (gen 9 recorded it); unpushed_work false; retitled and archived by conductor gen 7 02:08Z"
         },
         {
           "gen": 9,
