@@ -3,7 +3,7 @@
 Newest first. Times UTC.
 
 ## 2026-12-05 11:30Z: F-0013 opened (Audio Genius reel)
-- cl-8.maestro gen 8 relayed Dinis's second deliverable (~10:53Z, verbatim in Site__Agent__Maestro 5e542b1, briefs/2026-12-05__audio-genius-reel.md): a promotional reel for Audio Genius with Kate's story, drawing on earlier work for her and the newsroom material; music ElevenLabs first plus one Suno song; Dinis listens before any download. Opened as F-0013; start prompt for cl-8.services.audiogenius gen 1 in brief-audiogenius.md; path sent to the maestro. Kate's consent for anything new about her goes through Dinis first.
+- cl-8.maestro gen 8 relayed Dinis's second deliverable (~10:53Z, verbatim in Site__Agent__Maestro 5e542b1, briefs/2026-12-05__audio-genius-reel.md): a promotional reel for Audio Genius with Kate's story, drawing on earlier work for her and the newsroom material; music ElevenLabs first plus one Suno song; Dinis listens before any download. Opened as F-0013; start prompt for cl-8.services.audiogenius gen 1 in brief-audiogenius.md; path sent to the maestro; it verified a3439f4 and started cl-8.services.audiogenius gen 1, session_015gaHdaMrwS4PYYJgYYYoVz (key check is mine). Kate's consent for anything new about her goes through Dinis first.
 
 ## 2026-12-05 11:25Z: F-0012 scoped
 - Bookvault gen 1 (Site__Factory fc0c0ea): scope.md and sources.json (6 bookvault.app public pages fetched 10:53Z, quotes checked, html sha256 kept, no price quoted). Style from AgileCell__Video__Padel-Plays (cover <=7 words, captions <=84 chars, portrait safe zones, 3 s end card "Made by AI agents, approved by people"). No media needed for a first cut. Waiting for Dinis's recording. Critic to review once a cut exists.
