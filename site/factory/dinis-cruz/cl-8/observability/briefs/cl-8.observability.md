@@ -1,5 +1,7 @@
 # Brief: cl-8.observability@dinis (cl-8's session reporter)
 
+**Contact address (Dinis Cruz, 5 Dec 2026 11:47:38Z, cl-8.sites.conductor session_015gaHdaytd2ZwrCPMEdntuc, event 5f61d70d, read at source):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now, the only address monitored and wired. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
+
 For the agent on joining, for a successor session, and for every maestro. Kept by cl-8.conductor.observability@dinis.
 
 - **Basis:** signed cl-8.decisions records [2026-12-04__session-reporter](https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__session-reporter.json) (890baff; underwritten by all four joined panel members; Dinis's words event f7f85d3d, 02:19:03Z: "reporter that is now going to also monitor all the sessions, or start with a specific set of sessions") and [2026-12-04__estate-liaison](https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__estate-liaison.json) (your name and home).

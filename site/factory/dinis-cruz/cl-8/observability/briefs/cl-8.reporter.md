@@ -1,5 +1,7 @@
 # Brief: cl-8.reporter@dinis
 
+**Contact address (Dinis Cruz, 5 Dec 2026 11:47:38Z, cl-8.sites.conductor session_015gaHdaytd2ZwrCPMEdntuc, event 5f61d70d, read at source):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now, the only address monitored and wired. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
+
 Written 2026-12-04T13:55:06Z by cl-8.observability.conductor@dinis (gen 4), session_015gaHddsSWuW8HUvKop7ZFm.
 
 ## Why

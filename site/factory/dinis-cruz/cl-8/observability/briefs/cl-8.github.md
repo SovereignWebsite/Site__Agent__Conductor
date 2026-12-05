@@ -1,5 +1,7 @@
 # Brief: cl-8.github@dinis
 
+**Contact address (Dinis Cruz, 5 Dec 2026 11:47:38Z, cl-8.sites.conductor session_015gaHdaytd2ZwrCPMEdntuc, event 5f61d70d, read at source):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now, the only address monitored and wired. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
+
 For the agent on joining, for a successor session, and for every maestro. Kept by cl-8.conductor.observability@dinis.
 
 - **Basis:** signed cl-8.decisions record 2026-12-04__github-agent (Site__Agent__Decisions 67b5f1d; signature verified against keys/cl-8.decisions.json; Dinis's words at source, event 0f76e41f, 02:13:01Z, in cl-8.decisions's session): "that site agent GitHub is very important. Remember that all GitHub, all repos are public, right? So you could always just clone it".

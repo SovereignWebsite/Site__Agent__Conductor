@@ -1,5 +1,7 @@
 # Restart: taking over cl-8.observability.conductor@dinis (gen 5)
 
+**Contact address (Dinis Cruz, 5 Dec 2026 11:47:38Z, cl-8.sites.conductor session_015gaHdaytd2ZwrCPMEdntuc, event 5f61d70d, read at source):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now, the only address monitored and wired. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
+
 Written 2026-12-04T11:29:31Z by gen 3 (session_015gaHdaPzvmaGBob3mqt8ui) at about 240k tokens, under record no-auto-compaction.
 
 Gen 4 (session_015gaHddsSWuW8HUvKop7ZFm) took over at 11:32Z with this file; key in bcd69b3, gen 3 retired as -gen3.json. A gen 5 follows the same steps with gen 4 as the outgoing session (retired file -gen4.json).
