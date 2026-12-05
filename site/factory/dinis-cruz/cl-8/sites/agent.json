@@ -9,15 +9,26 @@
   "session": "https://claude.ai/code/session_015gaHdaytd2ZwrCPMEdntuc",
   "generation": 1,
   "started": "2026-12-05T11:07Z",
-  "started_by": {"agent": "cl-8.maestro@dinis (gen 9)", "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB"},
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 9)",
+    "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB"
+  },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/2026-12-05__sites-showcase-cell.md (eda28a7)",
   "reports_to": "cl-8.maestro@dinis (gen 11, session_015gaHda4X9yGgV1LiWZvAWs; key Site__Agent__Maestro 1b250b0)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
-  "key": {"where": "site/keys/cl-8.sites.conductor.json (141bd9c)", "signing_fingerprint": "sha256:7739559310cac6aa", "note": "A session key: it ends with this session."},
+  "key": {
+    "where": "site/keys/cl-8.sites.conductor.json (141bd9c)",
+    "signing_fingerprint": "sha256:7739559310cac6aa",
+    "note": "A session key: it ends with this session."
+  },
   "map": "map.md",
   "state": "round 3 building; push to the four site repositories allowed by Dinis (11:48Z), attached",
   "waiting_on": [
-    {"what": "push to SovereignWebsite__Website, SovereignWebsite__Org, SovereignWebsite__Hub (add_repo push refused by the session's permission check, 11:15Z)", "who": "cl-8.decisions gen 10 and cl-8.factory via cl-8.account.conductor; then Dinis", "since": "2026-12-05T11:18Z"}
+    {
+      "what": "price wording on the sites (beta, no price yet / Free for now / the £0, £50, £500 cards)",
+      "who": "Dinis",
+      "since": "2026-12-05T11:40Z"
+    }
   ],
   "updated": "2026-12-05T11:32Z"
 }
