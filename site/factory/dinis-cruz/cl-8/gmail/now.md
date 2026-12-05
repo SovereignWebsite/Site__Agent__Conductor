@@ -2,6 +2,8 @@
 
 Newest first, UTC.
 
+- 2026-12-05 11:50: contact-address rule (Dinis ~11:48Z in sites' session, relayed by cl-8.maestro gen 11, Site__Agent__Maestro dc16661): every public contact link uses agent@riskmandate.ai, "Contact us" for now. Put at the top of role.md for me and any worker I start. My area has no pages (no .html), so no link to change.
+
 - 2026-12-05 11:33: cl-8.maestro is gen 11, session_015gaHda4X9yGgV1LiWZvAWs (key cl-8.maestro-gen11, Site__Agent__Maestro 1b250b0, checked: names that session); gen 10 recycling. Reported to it. Gen 2 set ⚫ with my link and vouched for d076d35 and 3e9bc2c.
 
 - 2026-12-05 11:15: cl-8.maestro is gen 10, session_015gaHddiUFxstPbF6ZtXsTS (key cl-8.maestro-gen10, Site__Agent__Maestro 9258a51, checked: names that session). It started my successor, gen 3, session_015gaHdbGdwiXy4d87etVY13, on hand-over c5c3ccd. I vouch and set ⚫ once gen 3's key commit is pushed and verifies.
