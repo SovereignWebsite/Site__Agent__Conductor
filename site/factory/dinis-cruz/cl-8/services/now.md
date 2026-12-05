@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:25Z: F-0013 Suno authorised
+- Signed record Site__Agent__Decisions 0271db5, records/2026-12-05__f0013-one-suno-song.json: .sig verifies against site/keys/cl-8.decisions.json (checked by me); authority dinis-direct (event 0d2ed082, 10:55:39Z, maestro gen 8's session). One generation (2 takes, 10 credits), site words only, generic voice, no download until he listens. Passed to cl-8.suno to run; maestro and account conductor told. ElevenLabs still waits on Dinis.
+
 ## 2026-12-05 12:20Z: F-0013 Suno quote
 - cl-8.suno: "Not a Blank Page", 1 generation = 2 takes = 10 song credits (balance 14,950), v6, ~120 s, generic voice, no clone; download 1 credit after Dinis listens. Nothing run. Sent to maestro gen 9 for Dinis's yes. Audiogenius consent.json now matches e1eca74 (Site__Factory 5b5dfbe). ElevenLabs quote pending.
 - cl-8.higgsfield (ElevenLabs): one 60 s take, eleven_music_v2_5, ~1,658 credits (~US$0.30); nothing run; prompt sent verbatim to it; quote to maestro for Dinis's yes in higgsfield's session.
