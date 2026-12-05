@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:33 parent now cl-8.maestro gen 11
+- Session_015gaHda4X9yGgV1LiWZvAWs (key site/keys/cl-8.maestro-gen11.json in Site__Agent__Maestro names it; not yet in sessions.json). Item 10 stays on Dinis's list. Context ~174k.
+
 ## 2026-12-04 11:15 generation 2 takes over
 - 15:31: parent now cl-8.maestro gen 8, session_015gaHddDA93qgsLf63rJ7Yk (key site/keys/cl-8.maestro-gen8.json in Site__Agent__Maestro names it; not yet in sessions.json); gens 6 and 7 archived.
 - 13:07: parent now cl-8.maestro gen 6, session_015gaHdd9iXPgri233uMHsqM (key site/keys/cl-8.maestro-6.json and sessions.json in Site__Agent__Maestro checked).
