@@ -1,0 +1,17 @@
+✔ H1: send with 1 view and a 24 hour expiry; info does not spend the view; receive; second receive refused (50.261465ms)
+✔ H1 after the last view: info still answers (for "Already viewed"); the payload is still held in memory (13.265476ms)
+✔ H1 expiry: an expired secret is refused and info shows the past expires_at (6.865967ms)
+✔ Kill: remove with the delete secret; a wrong secret is refused; afterwards the link is gone (15.834148ms)
+✔ Kill is refused when the secret was not made revocable (10.40992ms)
+✔ H2: the key travels separately; receive without it is EKEY; with it, the secret (8.09661ms)
+✔ H2: a wrong key spends the view and fails to decrypt (12.475268ms)
+✔ H3: friendly token, 1 view, 1 hour: the token alone opens it once (325.043099ms)
+✔ A1: an agent sends without the secret ever being printed; only the link-shaped values leave (6.851963ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 535.217123

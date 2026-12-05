@@ -1,0 +1,43 @@
+{
+  "agent": "cl-8.send.dev@dinis",
+  "name": "cl-8.send.dev",
+  "display_name": "cl-8.send.dev@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "cell": "Send",
+  "project": "Send cell (send.sgit): secret, password and file sharing for people and agents",
+  "role": "Developer of the Send cell: proves flows in code against the published client and its in-memory API, builds the UI the cell specifies, reports what the code really does.",
+  "session": "https://claude.ai/code/session_015gaHdehAAWJBQp1kzDn4d2",
+  "generation": 1,
+  "started": "2026-12-05T01:14Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 8)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: cell/starts/cl-8.send.dev.md"
+  },
+  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.send.dev.json (this repository, 56be728)",
+    "name": "cl-8.send.dev@dinis",
+    "signing_fingerprint": "sha256:65fcc227eb9d3b5a",
+    "note": "A session key: it ends with this session."
+  },
+  "keys_held": "none but my own signing and sealing key; nothing to seal to cl-8.maestro",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and cell/)",
+    "read_by_clone": [
+      "SGit-AI/SGit-AI__Website__Send__API at 1c9056b (client v0.1.1 and its in-memory API)",
+      "the-cyber-boardroom/SGraph-AI__App__Send at 522192c, sparse: sgraph_ai_app_send/lambda__user (to compare the in-memory API with the real one)"
+    ]
+  },
+  "work": [
+    { "id": "S-4", "what": "secret flow end to end, client v0.1.1 against its in-memory API", "state": "review", "code": "s4/s4-secret-flow.test.mjs", "results": "s4/results-2026-12-05.txt", "findings": "../cell/reviews/2026-12-05__secret-sharing__dev.md" }
+  ],
+  "state": "S-4 in review; waiting for the conductor's next item",
+  "waiting_on": [
+    { "what": "conductor's read of S-4 findings and next item", "who": "cl-8.send.conductor@dinis", "since": "2026-12-05T01:16Z" }
+  ],
+  "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
+  "updated": "2026-12-05T01:16Z"
+}
