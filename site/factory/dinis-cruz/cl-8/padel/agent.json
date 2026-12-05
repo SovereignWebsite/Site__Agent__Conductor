@@ -36,11 +36,11 @@
   "cell": [
     {
       "agent": "cl-8.crm.padel@dinis",
-      "gen": 1,
-      "session": "https://claude.ai/code/session_015gaHddwycBDMoA4tbDqXAW",
+      "gen": 2,
+      "session": "https://claude.ai/code/session_015gaHddUQuwPexsb6nPw6hS",
       "role": "padel expert: padel conversations and threads with Dinis",
       "area": "Site__Agent__CRM site/factory/dinis-cruz/account-cl-8/cl-8.crm.padel/ (stays there for now)",
-      "key": "Site__Agent__CRM site/keys/cl-8.crm.padel.json (fd53c81)",
+      "key": "site/keys/cl-8.crm.padel-2.json in Site__Agent__CRM (pending); gen 1 key fd53c81, hand-over 1e69937",
       "context": "about 199k at 05:45Z (get_session, gen 3)",
       "state": "idle",
       "open": [
