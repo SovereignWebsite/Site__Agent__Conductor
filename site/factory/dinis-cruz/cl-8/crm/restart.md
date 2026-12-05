@@ -1,5 +1,7 @@
 # Restart: how a new session of cl-8.conductor.crm takes over
 
+> **Contact address (Dinis Cruz, 5 Dec 2026 ~11:48Z, in cl-8.sites.conductor's session; relayed by cl-8.maestro gen 11, Site__Agent__Maestro CLAUDE.md dc16661, and in Site__Agent__Conductor d0c7340, both verified):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now: "the only address that we currently have monitored and wired". This is the public contact route only; it does not settle the CRM email sender mailbox, which stays with Dinis.
+
 Gen 6 starts here: read the HANDOVER at the top of now.md (11:05 UTC 5 Dec), then workers.md. Your name in titles and messages: cl-8.crm.conductor@dinis (gen 6); sign as cl-8.conductor.crm-6@dinis. Ask gen 5 (session_015gaHdbTvr2EMXtmrerPnpw) to vouch for your key. Agent trailer: your signing name, cl-8.conductor.crm-6@dinis. Your parent is cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB) or its successor. In a fresh clone, verify commits with `git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit <c>` (the global gpg.ssh.program does not verify).
 
 1. Clone SovereignWebsite/Site__Agent__Conductor, `git checkout -B dev origin/dev`, run `bash tools/setup-signing.sh cl-8.conductor.crm-<gen>@dinis <your session URL>` (gen 6 is cl-8.conductor.crm-6@dinis: a new name, so a new key file; never rename it). Your first commit adds only that key file, signed, with the trailers.
