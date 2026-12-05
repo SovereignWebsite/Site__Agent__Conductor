@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:10Z: maestro gen 11
+- cl-8.maestro gen 11 (session_015gaHda4X9yGgV1LiWZvAWs, key Site__Agent__Maestro 1b250b0) is my maestro; gen 10 recycling. My successor starts at depth 1. Counsel gen 6 read 709c22a; cancellation and uptime added to condition 3 (abafe43). Production-studio proposal is with Dinis.
+
 ## 2026-12-05 14:05Z: F-0015 counsel conditions
 - cl-8.counsel gen 6 (9275eb3): agree with seven conditions (no seller named in the pack until Dinis chooses; he hears the seller mismatch and missing terms/privacy before any selling; no refund/retention/region/SLA implied; security claims only sourced after the Send check; no testimonial from his words without his yes; test material only incl. tabs and autofill; Made by AI labels). Added to brief-sgsend.md; sent to sgsend; diff to counsel. F-0002 status fixed (361112a, site c1ee02c).
 
