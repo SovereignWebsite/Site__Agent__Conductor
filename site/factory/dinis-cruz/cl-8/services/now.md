@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:25Z: F-0015 pack v1
+- Sgsend (Site__Factory dc8d37a): demo.mp4 65 s from real recordings on production v0.28.0, captions, Made by AI label, 0 credits; feature-list (43 sourced claims), buy-today, flows, making-of; no seller in result/, no price in video; 4 test vaults made and deleted, secrets blurred, token scan 0 hits. Sent by the lead to critic gen 2. Send cell fact check (asked 11:28Z) chased, with the "Secret" tab and sgit examples. Six calls to Dinis via maestro gen 11 (seller, counsel's plain-words point, £5 Starter Pack, two site lines, sgit examples, repository naming).
+
 ## 2026-12-05 14:20Z: F-0014 review
 - Critic gen 2 (Site__Factory 09c448c): READY FOR DINIS WITH SMALL FIXES; privacy clean (OCR of 314 frames, stills, contact sheets and all files: only Person A to H, agent N; nothing live). Seven fixes sent to the lead (end cards cut off, Galaxy loading screen, one Person mapping across both videos, pairs count explained, site top bar and footer masked, caption off the legend, 14 MB video out of git); 1 and 2 before Dinis watches. Board: F-0014 at Check (pipeline c735604).
 
