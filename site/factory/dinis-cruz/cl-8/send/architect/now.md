@@ -3,3 +3,8 @@
 ## 2026-12-05 01:20Z
 - Set up: key published (0598744), this area, listed in site/factory/index.json.
 - Doing: S-2, the architecture review of the secret-sharing spec v0.1 (cell/specs/2026-12-05__secret-sharing.md). Board line set to doing.
+
+## 2026-12-05 01:20Z
+- S-2 written: ../cell/reviews/2026-12-05__secret-sharing__architect.md; board line set to review; message to the conductor in ../cell/messages/.
+- Open: nothing assigned beyond S-2. Waiting for the conductor to fold the review into the spec, or for questions on it.
+- Noted to the conductor: dev fails tools/check.sh link previews on site/index.html (no OG tags since ca1ebfd), not my area.
