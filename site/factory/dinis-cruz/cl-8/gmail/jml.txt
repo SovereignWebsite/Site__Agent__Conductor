@@ -1,6 +1,6 @@
 **JML joiner: cl-8.conductor.gmail-3@dinis**
 
-cl-8, 2026-12-05T11:30Z
+cl-8, 2026-12-05T11:17Z
 
 14 of 20 done, 3 partial, 0 missing, 3 n/a.
 
