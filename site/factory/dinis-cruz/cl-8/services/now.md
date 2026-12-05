@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:20Z: words and drafts
+- Pipeline gen 2 74c52b6: definition-of-done.md states the words rule exactly; F-0001, F-0003, F-0013 copied; only F-0014 not reported.
+- Infographic: F-0002 definition-of-done.md (d468924, c0f3c3f); found the F-0002 page quotes Dinis's request verbatim without public_words, not caught by check.mjs. Told to replace with a summary (back to Make, then Check); site gen 1 asked to fix the check and re-scan.
+- Examples gen 2: F-0005 definition of done and replicate.md (d409b15, a33018e, 7189dfe); Contact us footers on its pages; publish_draft recorded for F-0004's 19 media files citing Dinis's 4 Dec ask (event f299f4a3): accepted pending his confirmation, put to him via maestro gen 11 with F-0002, F-0003, F-0011's open question.
+
 ## 2026-12-05 15:15Z: pipeline recycle again; F-0003
 - Pipeline gen 2 at 249k: hand-over Site__Factory d7355ed. Start prompt brief-pipeline-3.md (signs pipeline-3); start asked of maestro gen 11.
 - Research gen 3, F-0003 (f6e9760): PDF at Sign-off (cde7ba4); deck at Check, unchecked, only 7 slides covering sections 1-2 and summary, no sources slide. Asked to complete it (sections 3-6, sources slide) for the critic; critic to try F-0003 and F-0011 replicate.md.
