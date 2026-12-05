@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:01Z: maestro is gen 9
+- cl-8.maestro gen 9, session_015gaHdea23VXAc4HqXZWMDB, root (depth 0, started by Dinis); gen 8 archived. Checked: Site__Agent__Maestro site/keys/cl-8.maestro-gen9.json at 7c0c85f names that session (Agent cl-8.maestro-gen9@dinis). Report there; it starts my successor at depth 1.
+
 ## 2026-12-05 10:52Z: services cell is gen 4
 - cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2) now runs the services cell; gen 3 retired. New there: cl-8.services.bookvault gen 1. For me: services wanted the PKI flow design's location when it exists (gen 1 hand-over item 5); none yet beyond spec v0.2 H4/A3. No Send cell activity since 01:45Z; still waiting on Dinis.
 
