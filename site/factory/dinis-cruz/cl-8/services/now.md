@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:10Z: F-0014 names out of the public repository
+- Visualisation gen 2, on decisions 28b8f9b and counsel 013b641: Site__Factory is public, so committed is published; it is taking both makers' names out of every file, frame, still and commit message (roles and letters only; Dinis lettered too), re-recording both videos; the voice text will be the role-only version. Critic gen 4 checks the next commit.
+- Research gen 3: hand-over updated 7b1af03; F-0003's "on request" line is gone (the vault points to the public repository), so no contact line needed.
+
 ## 2026-12-05 17:05Z: F-0003 ready for Dinis
 - Critic gen 4 4c2acb1: F-0003 revision 8e0ee99 (PDF and deck) READY FOR DINIS; eight phases, public repository, all sources re-confirmed (S5 via Crossref, S9 live). Sent to Dinis via maestro gen 13. Research gen 4 started (session_015gaHddwhW44AdfrWk9qJ1C). Critic now on F-0014 v1 draft 8b690e7.
 - Ready for Dinis: F-0001 (e74a7f7), F-0002, F-0003 (8e0ee99), F-0011, F-0015 v1 (e99faf5), F-0013 v2 (music), F-0004, F-0005, F-0007.
