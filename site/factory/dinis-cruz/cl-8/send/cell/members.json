@@ -34,9 +34,9 @@
       "role": "dev",
       "agent": "cl-8.send.dev@dinis",
       "generation": 1,
-      "state": "started 01:14Z by cl-8.maestro gen 8; key commit pending",
+      "state": "set up; S-4 in review (5d75153), 9 of 9 pass on the in-memory API",
       "session": "https://claude.ai/code/session_015gaHdehAAWJBQp1kzDn4d2",
-      "key": null,
+      "key": "site/keys/cl-8.send.dev.json (56be728; verified against that key alone by the conductor, 01:18Z)",
       "area": "site/factory/dinis-cruz/cl-8/send/dev/",
       "start_prompt": "starts/cl-8.send.dev.md",
       "borrowed_from": null
@@ -76,5 +76,5 @@
     }
   ],
   "note": "The conductor's session is at lineage depth 8 and cannot start sessions; cl-8.maestro gen 8 starts and archives members on the conductor's request (started all six on e53d1be, 01:14Z).",
-  "updated": "2026-12-05T01:17Z"
+  "updated": "2026-12-05T01:18Z"
 }
