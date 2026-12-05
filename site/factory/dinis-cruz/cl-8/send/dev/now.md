@@ -15,3 +15,6 @@
 - S-9 second half done: v0.1.2 built in a local clone of SGit-AI__Website__Send__API by its own release mechanics, branch feature/v0.1.2-secrets, commit 735d564 (signed), not pushed. 57 of 57 tests; its gate passes with no advisories. Saved as a patch, with a review diff of v0.1.1 to v0.1.2: s9/v0.1.2/.
 - Still open: the run of SG/Send's real User Lambda locally (refused by this session's permission check), for Dinis.
 - Note: the clone and the venv are in this container only; the patch here is what survives it.
+
+2026-12-05T01:35Z
+- Architect read the v0.1.2 diff: nothing to change (plan 4b, f19e098); two notes are for the page (a failure after create: "not sent, try again"; on EGONE, readState picks S7 or S8). S-9 is with the conductor to close. Idle until the next item.
