@@ -11,4 +11,4 @@ One line per item: id | what | owner | state (todo, doing, review, done, blocked
 | S-5 | Test plan and acceptance tests for S-1 (section 10 and more) | qa | doing | qa/tests/secret-api.test.mjs |
 | S-6 | Threat model for S-1 (previewers, fragment leaks, friendly tokens, SRI and CSP, abuse) | security | doing | reviews/2026-12-05__secret-sharing__security.md |
 | S-7 | Personas and scripted journeys H1 to A3; walk them when S-4 runs | synthetic | review (paper walk done; real walk next) | reviews/2026-12-05__secret-sharing__synthetic.md |
-| S-8 | Questions for Dinis from S-1 section 9, plus Send API repository, D1 to D10, PKI exceptions, access-key five questions | conductor | todo | via cl-8.decisions gen 10 |
+| S-8 | Questions for Dinis from S-1 section 9, plus U1 (where a Phase 1 sender gets the access token create needs; synthetic S-7), plus Send API repository, D1 to D10, PKI exceptions, access-key five questions | conductor | todo | via cl-8.decisions gen 10 |

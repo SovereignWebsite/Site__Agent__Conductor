@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:21Z: members set up; first reviews in
+- Keys checked against each member's own key alone: synthetic 48bfb87, security e6d05f8, qa 2685ed9, dev 56be728 (members.json). Architect and designer not yet reported.
+- dev S-4 in review: 9 of 9 checks pass on the in-memory API with client v0.1.1. F5 (a wrong H2 key spends the view) sent to architect and security; F1 to F4 (in-memory API differs from the real one) matter for QA.
+- synthetic S-7 paper walk in review. U1: create, upload and complete need an access token; the spec does not say where a Phase 1 sender gets one. Added to S-8 for Dinis. U11 (plaintext length visible to the server) for security.
+
 ## 2026-12-05 01:16Z: six members started
 - cl-8.maestro gen 8 started them on e53d1be (its message 01:14Z): architect session_015gaHddRZ28d4Yw1DTny74e, designer session_015gaHdaaRVhScuJ3e4cqZ7w, dev session_015gaHdehAAWJBQp1kzDn4d2, qa session_015gaHdbZpYurT6FchcwVGP4, security session_015gaHdd4rKeL7u7q6oECoMi, synthetic session_015gaHdcZRGPPKaPF78xRGbZ. Successors and archives: I send the maestro the prompt path; it acts (my depth limit). Next: check each key commit.
 
