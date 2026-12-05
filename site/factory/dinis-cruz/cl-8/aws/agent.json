@@ -81,11 +81,11 @@
     },
     {
       "agent": "cl-8.aws.iam@dinis",
-      "session": "https://claude.ai/code/session_015gaHdb5M2uY7U4jBUuU7J7 (gen 9)",
+      "session": "https://claude.ai/code/session_015gaHdcnDhmqcvb4jN2717H (gen 10)",
       "role": "identity and access: a second Google identity into AWS, then managing users; beside iam.aws.a and security.aws.a",
       "brief": "briefs/cl-8.aws.iam.md (9d96608); start prompt briefs/cl-8.aws.iam-restart-4.md (53662af)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "gen 9 at ~311k (past 300k): asked 12:4x to ♻️ and hand over; gen 10 to be started by gen 8. Waiting on Dinis: site review, access-map roles, Site__Platform__AWS push attach (his word in its session).",
+      "state": "gen 10 started 12:27Z by conductor gen 8 on briefs/cl-8.aws.iam-gen-10.md (6ea2a68); set-up not yet checked. Gen 9 (hand-over 33fd6e5, key superseded 46ee1e1) to be archived after the checks. Waiting on Dinis: site review, access-map entries, Site__Platform__AWS push attach (his word only).",
       "generations": [
         {
           "gen": 1,
@@ -164,7 +164,16 @@
           "prompt": "briefs/cl-8.aws.iam-gen-9.md (c5a954f)",
           "key": "Site__Agent__AWS a358661 (signing sha256:48ab6ad947ce2206; Owner override; verified locally)",
           "retired": "0465a5f (gen 8 superseded 9fb58bf)",
-          "joiner": "cbd0f81 (verify.mjs 0 failed)"
+          "joiner": "cbd0f81 (verify.mjs 0 failed)",
+          "to": "2026-12-05T12:26Z",
+          "left": "about 311k tokens; hand-over Site__Agent__AWS 33fd6e5; key superseded 46ee1e1; unpushed_work false"
+        },
+        {
+          "gen": 10,
+          "session": "https://claude.ai/code/session_015gaHdcnDhmqcvb4jN2717H",
+          "from": "2026-12-05T12:27Z",
+          "started_by": "cl-8.conductor.aws gen 8",
+          "prompt": "briefs/cl-8.aws.iam-gen-10.md (6ea2a68)"
         }
       ]
     },
@@ -223,7 +232,7 @@
   "setup": "setup.json",
   "state": "gen 7 ♻️ at ~375k; hand-over at the top of now.md",
   "waiting_on": "parent is cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, started by gen 11); it starts my successor at depth 1",
-  "updated": "2026-12-05T12:45Z",
+  "updated": "2026-12-05T12:50Z",
   "successor": "gen 9, to be started by cl-8.maestro on a brief written by gen 8 at 250k",
   "generation": 8,
   "generations": [

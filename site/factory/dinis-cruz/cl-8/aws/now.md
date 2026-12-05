@@ -3,6 +3,7 @@
 Newest first, UTC.
 
 ## Gen 8 log (session_015gaHdaHq72uQvRe1upoUy7)
+- 2026-12-05 12:50: iam gen 9 handed over (Site__Agent__AWS 33fd6e5, key superseded 46ee1e1, ~311k). Brief written (briefs/cl-8.aws.iam-gen-10.md, 6ea2a68; attach Site__Platform__AWS only on Dinis's own word). iam gen 10 started: session_015gaHdcnDhmqcvb4jN2717H; I check its key, retired-key and joiner commits, then archive gen 9. Gen 7 vouched for caf3d92 (e5fb32e) and is archived. cl-8.decisions is gen 11 (session_015gaHdc76yjbfWvHFSWQuQN; gen 10 inactive), told.
 - 2026-12-05 12:45: gen 8 set up, started by cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA) at lineage depth 5 (limit 8, not 1 as the hand-over expected; create_session still open). Key caf3d92 (site/keys/cl-8.conductor.aws.json, fingerprint sha256:98dd0f26549eaa32, signing sha256:546eca3295560ee3, Owner override line; good signature locally against that key alone); vouch asked of gen 7. Gen 7's key kept as site/keys/retired/cl-8.conductor.aws-gen7.json. jml.json joiner: verify.mjs 20 checks, 0 failed (team-key n/a: no cl-8.conductor.aws entry in IaC team/keys.json a03fc69); jml.txt rendered. agent.json: generation 8. Maestro told.
 - 2026-12-05 12:40: cell context: iam gen 9 ~311k (past 300k, idle, unpushed_work false): asked to ♻️, write its hand-over and supersede its key; I start gen 10. security gen 4 ~227k, lambda gen 4 ~219k (waiting on Dinis); both near 250k.
 
