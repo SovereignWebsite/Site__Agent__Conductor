@@ -2,6 +2,8 @@
 
 Newest first, UTC.
 
+- 2026-12-05 12:24: cl-8.maestro is gen 13, session_015gaHdeRjibrU8Y2JS4TZkA (key cl-8.maestro-gen13, Site__Agent__Maestro f16f5d8, checked: names that session); gen 12 archived. Reported to it.
+
 - 2026-12-05 12:02: cl-8.maestro is gen 12, session_015gaHdeqbABeyUAz3Ef5d6b (key cl-8.maestro-gen12, Site__Agent__Maestro bf39c63, checked: names that session); gen 11 archived. Reported to it.
 
 - 2026-12-05 11:50: contact-address rule (Dinis ~11:48Z in sites' session, relayed by cl-8.maestro gen 11, Site__Agent__Maestro dc16661): every public contact link uses agent@riskmandate.ai, "Contact us" for now. Put at the top of role.md for me and any worker I start. My area has no pages (no .html), so no link to change.
