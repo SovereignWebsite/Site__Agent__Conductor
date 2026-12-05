@@ -143,14 +143,17 @@
           "retired": "0213d59",
           "joiner": "299b480 (verify.mjs 0 failed)",
           "to": "2026-12-05T00:36Z",
-          "left": "about 235k tokens; hand-over Site__Agent__AWS 0c1bbbb; to be archived after gen 8's checks"
+          "left": "about 254k tokens; hand-over Site__Agent__AWS 0c1bbbb; key superseded 1946559 and Platform 33a5633; archived by gen 5 conductor after gen 8's checks"
         },
         {
           "gen": 8,
           "session": "https://claude.ai/code/session_015gaHde2TFBnd7sqAYdj7HW",
           "from": "2026-12-05T00:36Z",
           "started_by": "cl-8.aws.conductor gen 5",
-          "prompt": "briefs/cl-8.aws.iam-gen-8.md (9c4222a)"
+          "prompt": "briefs/cl-8.aws.iam-gen-8.md (9c4222a)",
+          "key": "Site__Agent__AWS 6007489, Site__Platform__AWS ce8b32a (signing sha256:59eb894d4beb4f74, Owner override; verified locally)",
+          "retired": "fee71da",
+          "joiner": "5e8dc7c (verify.mjs 0 failed)"
         }
       ]
     },
@@ -195,7 +198,7 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 5 set up; cell all checked (iam gen 6, security gen 3, lambda gen 4); open items wait on Dinis via cl-8.decisions gen 7",
+  "state": "gen 5 ♻️; hand-over at the top of now.md; waiting for cl-8.maestro gen 8 to start gen 6",
   "waiting_on": [
     {
       "what": "send-dns, dns-org-ai, aws-oauth-focus, aws-platform-push (Site__Platform__AWS under Repositories in the environment settings)",
@@ -208,7 +211,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-05T00:36Z",
+  "updated": "2026-12-05T00:39Z",
   "successor": null,
   "generation": 5,
   "generations": [
@@ -250,7 +253,9 @@
       "session": "https://claude.ai/code/session_015gaHddaUYgr8jqKsQ7Qm1z",
       "from": "2026-12-04T13:58Z",
       "started_by": "cl-8.maestro gen 7",
-      "key": "0b75d09 (signing sha256:6ed62061375e0740)"
+      "key": "0b75d09 (signing sha256:6ed62061375e0740)",
+      "to": "2026-12-05T00:39Z",
+      "left": "about 228k tokens; hand-over at the top of now.md; key superseded"
     }
   ],
   "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"
