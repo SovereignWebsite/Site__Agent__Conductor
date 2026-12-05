@@ -1,0 +1,24 @@
+H1  --  spec v0.2 walk, 2026-12-05T01:24:48.177Z, node v22.23.5, client v0.1.1 at 1c9056b, in-memory API
+H1  P1  send() with the bytes padded to 1024, note of   0 chars: ciphertext 1113 bytes
+H1  P1  send() with the bytes padded to 1024, note of 200 chars: ciphertext 1313 bytes
+H1  P1  low-level, whole envelope padded: secret 13 chars, note 0: ciphertext 1052, info.file_size_bytes 1024, content_type_hint application/octet-stream
+H1  P1  low-level, whole envelope padded: secret 40 chars, note 200: ciphertext 1052, info.file_size_bytes 1024, content_type_hint application/octet-stream
+H1  P2  opens link, before Reveal: S4 holding, download_count 0
+H1  P2  Reveal: secret back, padding removed, note "for the printer"
+H1  P2  opens again: state table says S4 holding; Reveal pressed: EGONE 410
+H1  P1  kill page "was it read?": info.download_count 1 of 1
+H1  P1  kill without an access token (as the real API allows): EAUTH 401
+H1  P1  kill with the token: ok; then P2 sees: not found
+H1  P2  holding page open: S4 holding
+H1  P2  2 s later, past expires_at: state table says S4 holding; Reveal pressed: EGONE 410
+H1  P2  holding page open: S4 holding
+H1  P2  someone else revealed meanwhile; P2 presses Reveal: EGONE 410
+H2  P1  link carries only the id: https://send.sgit.ai/open/#<id>; id derived from the key: true
+H2  P2  types the key, one letter in the wrong case: refused: wrong key
+H2  P2  types the key, last character missing: refused: not a key
+H2  P2  types the key, pasted from SMS with a trailing newline: refused: not a key
+H2  P2  types the key, pasted with spaces around it: refused: not a key
+H2  P2  types the key, "Key: " before it: refused: not a key
+H2  P2  after those tries: download_count 0
+H2  P2  the right key: accepted; Reveal: secret back
+H2  --  "|| key" read as the key string gives 3ddf879e067e; read as the 32 raw key bytes gives 19faea7964c5: two builders could disagree

@@ -61,3 +61,19 @@ Script ../synthetic/walk/walk.mjs and timing.mjs; output ../synthetic/walk/walk-
 - The in-memory server's log held no placeholder secret for the whole walk.
 - U12b not settled: in headless Chromium the token's key took about 0.1 s, and CPU throttling (4x, 6x) did not change it, because Web Crypto's PBKDF2 does not run on the throttled thread. A real phone is needed for a phone figure.
 - Not walked: the browser pages (none exist yet for secrets; v0.1.4 points at a live server), H4 and A3 (no sealing in v0.1.1).
+
+## Version 3, 01:25Z: S-12, H1 and H2 walked against spec v0.2 (6c9a566)
+No secret pages exist yet and client v0.1.2 is a plan (S-9), so I walked H1 and H2 as v0.2 says a Phase 1 page does them (client v0.1.1 plus page conventions), on v0.1.1's own calls and its in-memory API, as dev's S-4 harness does. Script ../synthetic/walk/walk-v0-2.mjs; output ../synthetic/walk/walk-v0-2-results-2026-12-05.txt. The page conventions in the script are my reading of v0.2. v0.2 reads my v0.1 review correctly (U1 in section 10, U11 in section 7).
+
+What holds:
+- H2 key check (section 4) works as written: a key with one letter in the wrong case, or one character short, is refused before Reveal, and download_count stays 0. The right key then opens it.
+- Padding the whole envelope to 1 KiB hides both the secret's and the note's length: a 13-character secret with no note and a 40-character one with a 200-character note both stored 1052 bytes; `info` showed file_size_bytes 1024 and content_type_hint application/octet-stream.
+- The kill page's "was it read?" works from `info.download_count` now.
+
+New points:
+- **V1 (breaks principle 1). "Pad the secret" is not enough: pad the whole envelope, note included.** With v0.1.1's `send()` the page can pad only the bytes; the note sits beside them in the envelope, so a 200-character note made the ciphertext 200 bytes longer (1113 against 1313). So in Phase 1 the page must use `create`, `upload` and `complete` itself (as the H2 id needs anyway: `send()` takes no transfer id), and section 7 should say "pad the whole envelope (meta and secret) to the bucket". For v0.1.2's `sendSecret` (S-9).
+- **V2 (unsure). Reveal can fail after the holding page said all was well.** Twice in the walk: the secret expired while S4 was open, and someone else revealed it while S4 was open (a forwarded link). Both times Reveal got EGONE 410. Section 5 reads state only at page load. Ask: on a Reveal error, read `info` again and show S7, S8, S9 or not found from the table; and if `expires_at` passes while S4 is open, switch to S8 without a click.
+- **V3 (unsure). Pasted keys with whitespace are refused as "not a key".** A key pasted from SMS with a trailing newline, or with spaces around it, fails the shape check, though it is the right key. Ask: S5 trims whitespace (and a leading "Key:" label is worth handling) before the check; the error says "that is not a key" only for a real shape failure.
+- **V4 (for S-9 and S-10). The H2 derivation can be read two ways.** SHA-256("send.sgit.ai/h2-id/v1" || key): with the key as its 43-character string the walk's key gave id 3ddf879e067e; with the 32 raw key bytes, 19faea7964c5. Two builders would make links that do not open on each other's page. Ask: the spec names the bytes (for example UTF-8 of the label followed by the 32 raw key bytes).
+
+On the in-memory API, as dev's F1 to F4 said: S7, S8 and S9 are not reachable (after a view and after expiry the table shows S4; after a kill, not found), and a kill needs the access token. Matching the in-memory API to the real one (v0.1.2) is what lets these be walked before the real API.

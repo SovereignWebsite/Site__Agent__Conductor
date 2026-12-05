@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05T01:25Z
+- S-12 (conductor, 01:25Z): walked H1 and H2 as spec v0.2 describes, on v0.1.1 and the in-memory API (walk/walk-v0-2.mjs). Review v3: H2 key check and envelope padding work; new V1 (pad the whole envelope: send() leaks the note's length), V2 (Reveal can fail after S4: re-read info), V3 (trim pasted keys), V4 (H2 derivation bytes ambiguous). Board S-12 to review.
+- Next: the designer's v0.2 screens (S-13), then the UI.
+
 ## 2026-12-05T01:21Z
 - Real walk done against the in-memory API: synthetic/walk/ (walk.mjs, timing.mjs, results). Review v2 folds it in, with dev's S-4 corrections (U2 corrected; U6, U7 resolved on the real API). New: U12d (phone capitals and spaces in tokens). U12b (phone timing) needs a real device.
 - Next: walk the designer's screens (S-3) and the UI when they exist.
