@@ -3,6 +3,7 @@
 Newest first. Times UTC.
 
 ## 2026-12-05 13:45Z: sgsend started
+- Pipeline gen 2 started by maestro gen 10: session_015gaHddWgqxy6hm3S6iQMDs (fe63f0a); start reported to cl-8.decisions gen 11.
 - Maestro gen 10 started cl-8.services.sgsend gen 1 (session_015gaHdeJi3tqqGV7rbTKotz) on d5e3c27; Send facts addendum sent to it; start reported to cl-8.decisions gen 11. Archived critic g1 and examples g1; research g2 held until Dinis answers its four F-0011 questions there.
 
 ## 2026-12-05 13:40Z: pipeline recycle

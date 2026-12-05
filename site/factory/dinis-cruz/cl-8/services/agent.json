@@ -71,9 +71,9 @@
     },
     {
       "agent": "cl-8.services.pipeline@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv",
-      "work": "map every Dinis ask not yet delivered (videos first) into a pipeline board and F-NNNN requests; sales/fulfilment flow"
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHddWgqxy6hm3S6iQMDs",
+      "work": "pipeline board and the production-studio proposal (gen 2 started 11:24Z 5 Dec on fe63f0a; gen 1 vouches)"
     },
     {
       "agent": "cl-8.services.research@dinis",
