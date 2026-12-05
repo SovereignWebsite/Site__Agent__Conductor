@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:22Z: all six reviews in; spec v0.2
+- Architect 0598744 and designer 534f834 keys checked; all six members set up.
+- Spec v0.2 (cell/specs/2026-12-05__secret-sharing.md): friendly tokens dropped for secrets (the id is an unsalted SHA-256 of a ~30-bit token: architect A4, security F1); H2 key check by deriving the transfer id from the key (architect A10, to confirm by security); padding and generic content type; states from the real info status; SRI by copying the client into the site; CSP by meta plus a frame check; build in SGit-AI__Website__Send on a feature branch; who may create (access token) as the first question for Dinis.
+- Board: S-9 to S-12 added. S-8 (questions for Dinis) doing.
+
 ## 2026-12-05 01:21Z: members set up; first reviews in
 - Keys checked against each member's own key alone: synthetic 48bfb87, security e6d05f8, qa 2685ed9, dev 56be728 (members.json). Architect and designer not yet reported.
 - dev S-4 in review: 9 of 9 checks pass on the in-memory API with client v0.1.1. F5 (a wrong H2 key spends the view) sent to architect and security; F1 to F4 (in-memory API differs from the real one) matter for QA.
