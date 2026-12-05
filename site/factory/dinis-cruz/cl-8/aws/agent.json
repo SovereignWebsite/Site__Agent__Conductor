@@ -5,15 +5,15 @@
   "owner": "dinis-cruz",
   "project": "AWS Platform (aws.platform.sovereignweb.site)",
   "role": "Conductor of the AWS cell on account cl-8: routes Dinis Cruz's AWS asks to the cell, decides the order, lands the cell's work through the keeper, brings back status, decisions and links. Starts the sessions inside the cell, only on Dinis's word in this session.",
-  "session": "https://claude.ai/code/session_015gaHdbePP9ENwc1yPdmBmn",
-  "started": "2026-12-05T00:39Z",
-  "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk)",
-  "reports_to": "cl-8.maestro@dinis gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b)",
+  "session": "https://claude.ai/code/session_015gaHdaHq72uQvRe1upoUy7",
+  "started": "2026-12-05T12:24Z",
+  "started_by": "cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA)",
+  "reports_to": "cl-8.maestro@dinis gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA)",
   "instructs": "Dinis Cruz, in this session; and signed cl-8.decisions records (CLAUDE.md rule). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.conductor.aws.json (this repository, 2dcd068, Owner override under 2026-12-04__key-replacement-by-design)",
-    "fingerprint": "sha256:a25b59c2bc3c8809",
-    "signing_fingerprint": "sha256:ada0805ee21b89c1"
+    "where": "site/keys/cl-8.conductor.aws.json (this repository, caf3d92, Owner override under 2026-12-04__key-replacement-by-design)",
+    "fingerprint": "sha256:98dd0f26549eaa32",
+    "signing_fingerprint": "sha256:546eca3295560ee3"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
@@ -37,7 +37,7 @@
       "role": "the Wayback Machine Lambda, twin first, on Site__Platform__AWS beside lambda.aws.a",
       "brief": "briefs/cl-8.aws.lambda.md (5c79fcd)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach)",
-      "state": "gen 4 holds the role: send-sgit-lambdas.md choices with Dinis, then S-harness map",
+      "state": "gen 4 (~219k): waiting on Dinis for the five api.send.sgit.ai answers and send-packaging; gen 5 at 250k.",
       "generations": [
         {
           "gen": 1,
@@ -85,7 +85,7 @@
       "role": "identity and access: a second Google identity into AWS, then managing users; beside iam.aws.a and security.aws.a",
       "brief": "briefs/cl-8.aws.iam.md (9d96608); start prompt briefs/cl-8.aws.iam-restart-4.md (53662af)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "gen 6 holds the role: DNS draft 3 (security round 3, D10 to D13), then OAuth access, then Lambda roles R1",
+      "state": "gen 9 at ~311k (past 300k): asked 12:4x to ♻️ and hand over; gen 10 to be started by gen 8. Waiting on Dinis: site review, access-map roles, Site__Platform__AWS push attach (his word in its session).",
       "generations": [
         {
           "gen": 1,
@@ -174,7 +174,7 @@
       "role": "security for the AWS site, first: user management on OAuth over AWS (rules, IAM, GitHub permissions), with cl-8.aws.iam; beside security.aws.a",
       "brief": "briefs/cl-8.aws.security.md (d330662)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "gen 3 onboarding: reviews F1a, F1b, S1a; cut-over C1 to C6; DNS D10, D11",
+      "state": "gen 4 (~227k): contact-rule check done, V5 Low with iam; watch near 250k.",
       "generations": [
         {
           "gen": 1,
@@ -223,9 +223,9 @@
   "setup": "setup.json",
   "state": "gen 7 ♻️ at ~375k; hand-over at the top of now.md",
   "waiting_on": "parent is cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, started by gen 11); it starts my successor at depth 1",
-  "updated": "2026-12-05T12:02Z",
-  "successor": "gen 8, to be started by cl-8.maestro gen 13 on briefs/cl-8.aws.conductor-gen-8.md",
-  "generation": 7,
+  "updated": "2026-12-05T12:45Z",
+  "successor": "gen 9, to be started by cl-8.maestro on a brief written by gen 8 at 250k",
+  "generation": 8,
   "generations": [
     {
       "gen": 1,
@@ -283,7 +283,18 @@
       "session": "https://claude.ai/code/session_015gaHdbePP9ENwc1yPdmBmn",
       "from": "2026-12-05T01:20Z",
       "started_by": "cl-8.maestro gen 8",
-      "key": "9d96353 (signing sha256:a66c05954c352027)"
+      "key": "9d96353 (signing sha256:a66c05954c352027)",
+      "to": "2026-12-05T12:25Z",
+      "left": "about 375k tokens; hand-over at the top of now.md (710e97d); key superseded 710e97d, kept as site/keys/retired/cl-8.conductor.aws-gen7.json; to be archived by cl-8.maestro gen 13 after its vouch"
+    },
+    {
+      "gen": 8,
+      "session": "https://claude.ai/code/session_015gaHdaHq72uQvRe1upoUy7",
+      "from": "2026-12-05T12:24Z",
+      "started_by": "cl-8.maestro gen 13",
+      "prompt": "briefs/cl-8.aws.conductor-gen-8.md (710e97d)",
+      "key": "caf3d92 (signing sha256:546eca3295560ee3)",
+      "lineage_depth": 5
     }
   ],
   "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"

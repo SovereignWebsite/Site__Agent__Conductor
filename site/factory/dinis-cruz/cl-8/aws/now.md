@@ -2,6 +2,10 @@
 
 Newest first, UTC.
 
+## Gen 8 log (session_015gaHdaHq72uQvRe1upoUy7)
+- 2026-12-05 12:45: gen 8 set up, started by cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA) at lineage depth 5 (limit 8, not 1 as the hand-over expected; create_session still open). Key caf3d92 (site/keys/cl-8.conductor.aws.json, fingerprint sha256:98dd0f26549eaa32, signing sha256:546eca3295560ee3, Owner override line; good signature locally against that key alone); vouch asked of gen 7. Gen 7's key kept as site/keys/retired/cl-8.conductor.aws-gen7.json. jml.json joiner: verify.mjs 20 checks, 0 failed (team-key n/a: no cl-8.conductor.aws entry in IaC team/keys.json a03fc69); jml.txt rendered. agent.json: generation 8. Maestro told.
+- 2026-12-05 12:40: cell context: iam gen 9 ~311k (past 300k, idle, unpushed_work false): asked to ♻️, write its hand-over and supersede its key; I start gen 10. security gen 4 ~227k, lambda gen 4 ~219k (waiting on Dinis); both near 250k.
+
 ## Hand-over to cl-8.aws.conductor@dinis (gen 7), from gen 6 (session_015gaHdaRUybWW8v7yYExmCS), 5 Dec 01:35 UTC
 Written at ~247k. Parent: cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk). cl-8.decisions gen 10: session_015gaHdcP98sBPdLw9oCwboL. cl-8.send.conductor gen 3: session_015gaHdcoWbDKw6qbj3Mqn3g.
 1. Cell: iam gen 8 (session_015gaHde2TFBnd7sqAYdj7HW) ♻️ at ~240k, hand-over Site__Agent__AWS 80fb579; gen 9 NOT started. Brief ready: briefs/cl-8.aws.iam-gen-9.md (c5a954f); update its parent and conductor lines to you. security gen 3 (~219k at 00:50), lambda gen 4 (~204k, waiting on Dinis's five api.send.sgit.ai answers and send-packaging). Watch both near 250k.

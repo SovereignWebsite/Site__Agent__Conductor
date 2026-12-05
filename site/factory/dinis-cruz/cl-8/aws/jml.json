@@ -4,8 +4,8 @@
   "agent": "cl-8.conductor.aws@dinis",
   "account": "cl-8",
   "cell": "AWS",
-  "session": "https://claude.ai/code/session_015gaHdbePP9ENwc1yPdmBmn",
-  "at": "2026-12-05T01:22Z",
+  "session": "https://claude.ai/code/session_015gaHdaHq72uQvRe1upoUy7",
+  "at": "2026-12-05T12:40Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "9d96353",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 9d96353",
+        "commit": "caf3d92",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' caf3d92",
         "out": "cl-8.conductor.aws@dinis"
       },
-      "note": "Session title: 🟣 setting up, then 🟢 ▶️ 🧭 cl-8.aws.conductor@dinis (gen 7) (set_session_title). Files and the Agent: trailer keep cl-8.conductor.aws (the key's agent)."
+      "note": "Session title: 🟣 setting up, then 🟢 ▶️ 🧭 cl-8.aws.conductor@dinis (gen 8) (set_session_title). Files and the Agent: trailer keep cl-8.conductor.aws (the key's agent)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdbePP9ENwc1yPdmBmn",
+        "url": "https://claude.ai/code/session_015gaHdaHq72uQvRe1upoUy7",
         "path": "site/factory/dinis-cruz/cl-8/aws/agent.json"
       },
-      "note": "Generation 7. Predecessor: generation 6, https://claude.ai/code/session_015gaHdaRUybWW8v7yYExmCS (hand-over in now.md, c049789; key superseded 23bf5c6)."
+      "note": "Generation 8. Predecessor: generation 7, https://claude.ai/code/session_015gaHdbePP9ENwc1yPdmBmn (hand-over in now.md, 710e97d; key superseded 710e97d, kept as site/keys/retired/cl-8.conductor.aws-gen7.json)."
     },
     {
       "group": "identity",
@@ -42,10 +42,10 @@
       "proof": "public",
       "evidence": {
         "path": "site/keys/cl-8.conductor.aws.json",
-        "commit": "9d96353",
+        "commit": "caf3d92",
         "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.conductor.aws.json"
       },
-      "note": "Signing sha256:a66c05954c352027, fingerprint sha256:39cd3c4b4ed49bc6. Overwrites gen 6's superseded file by design (Owner override, record 2026-12-04__key-replacement-by-design); gen 6's entry kept as site/keys/retired/cl-8.conductor.aws-gen6.json."
+      "note": "Signing sha256:546eca3295560ee3, fingerprint sha256:98dd0f26549eaa32. Overwrites gen 7's superseded file by design (Owner override, record 2026-12-04__key-replacement-by-design)."
     },
     {
       "group": "identity",
@@ -68,8 +68,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "9d96353",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 9d96353",
+        "commit": "caf3d92",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit caf3d92",
         "out": "see verify.mjs --repo ."
       },
       "note": "Good signature locally."
@@ -108,7 +108,7 @@
         "source": "Dinis, about 04:07 UTC 4 Dec 2026, in cl-8.maestro's session; relayed in my start prompt from cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx)",
         "tool": "start prompt"
       },
-      "note": "Start prompt from cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk): parent starts the successor, record 2026-12-04__parent-starts (Site__Agent__Decisions b18d8aa), authority dinis-direct."
+      "note": "Start prompt from cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA): parent starts the successor, record 2026-12-04__parent-starts (Site__Agent__Decisions b18d8aa), authority dinis-direct."
     },
     {
       "group": "mandate",
@@ -144,7 +144,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@9d96353",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@caf3d92",
             "version": 1
           }
         ]
@@ -173,7 +173,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@9d96353"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@caf3d92"
           }
         ]
       },
@@ -198,7 +198,7 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "commit": "9d96353",
+        "commit": "caf3d92",
         "tool": "source at creation (Site__Agent__Conductor dev, push)"
       },
       "note": "Home: Site__Agent__Conductor push. Site__Agent__AWS, Site__Platform__AWS, Site__Platform__AWS__Roles, AgileCell__Video__AWS-Debrief-01: read by git clone --depth 1, not attached (record clone-by-default). No refusals."
@@ -259,7 +259,7 @@
         "source": "Dinis ~04:07 UTC 4 Dec, in cl-8.maestro's session (Site__Agent__Maestro CLAUDE.md)",
         "tool": "create_session, archive_session"
       },
-      "note": "I start and archive my cell's sessions (lambda, security, iam), one at a time, recorded in agent.json. Gen 7 sits at lineage depth 8 and cannot call create_session: I commit briefs and cl-8.maestro starts them (my start prompt)."
+      "note": "I start and archive my cell's sessions (lambda, security, iam), one at a time, recorded in agent.json. Gen 8 sits at lineage depth 5 (limit 8), so it can call create_session."
     }
   ]
 }
