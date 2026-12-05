@@ -17,3 +17,5 @@ git clone https://github.com/SGit-AI/SGit-AI__Website__Send__API <clone> && git 
 bash stage.sh <clone> <stage>
 STAGE=<stage> SERVER=real node --test s9-secret.test.mjs     # or SERVER=v011
 ```
+
+Superseded for the release by v0.1.2/ (the build in the client repository's own layout, with the S-15 fixes and the secret link mark). The files above are the prototype as reviewed at c0673f0.

@@ -24,3 +24,6 @@
 
 2026-12-05T01:39Z
 - S-15: qa V1 to V3 applied too (local 1e95643, not pushed); 58 of 58, gate passes. Patches 0001 to 0003 saved.
+
+2026-12-05T01:42Z
+- Plan 2.5a secret link mark applied (local 61fbbbe, not pushed); 59 of 59, gate passes. Sent to qa and security for the final re-check.

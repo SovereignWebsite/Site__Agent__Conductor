@@ -1,8 +1,55 @@
+diff --git a/releases/v0.1.2/README.md b/releases/v0.1.2/README.md
+index 2236e31..01fb96e 100644
+--- a/releases/v0.1.2/README.md
++++ b/releases/v0.1.2/README.md
+@@ -17,7 +17,7 @@ after it is on the default branch. A page pins it by its address and imports one
+ | `send/send-envelope.js` | The SGMETA envelope: the file name inside the plaintext, never on the server |
+ | `send/send-friendly.js` | Friendly tokens, `river-cloud-3847`: the id and the key both derived from one string |
+ | `send/send-words.js` | The 320 words a friendly token is made of, as send.sgraph.ai ships them |
+-| `send/send-link.js` | The link grammar: transfer, link-only, friendly, vault key, read key, and a secret's kill link; parse and build |
++| `send/send-link.js` | The link grammar: transfer, link-only, friendly, vault key, read key, a secret's marked link (`#s1/<id>/<key>`, `#s1/<id>`) and its kill link; parse and build |
+ | `send/send-secret.js` | Secrets: padded to 1 to 64 KiB, marked only inside the encryption, the id derived from the key so a mistyped key is refused before the one view is spent; state from `info`, kill link |
+ | `send/send-transfers.js` | The transfer client: create, upload, complete, info, download, delete; `send()` and `receive()` |
+ | `send/send-qr.js` | A link as a QR code, as SVG, drawn in the browser |
+diff --git a/releases/v0.1.2/send/send-link.js b/releases/v0.1.2/send/send-link.js
+index 4fa6933..1845287 100644
+--- a/releases/v0.1.2/send/send-link.js
++++ b/releases/v0.1.2/send/send-link.js
+@@ -125,3 +125,29 @@ export function parseKillFragment(input) {
+     const m = /^([a-f0-9]{12})\/([A-Za-z0-9_-]{32})$/.exec(h.trim())
+     return m ? { transferId: m[1], deleteSecret: m[2] } : null
+ }
++
++// --- v0.1.2: the secret link mark ---------------------------------------------------------------------------------
++// #s1/<12 hex id>/<43-character key> (key in the link) and #s1/<12 hex id> (key sent separately). The mark lives in
++// the fragment, so the server never sees it. It routes the open page; it is never trusted: openSecret still checks
++// the key against the id. Parsed strictly, the whole fragment, nothing trimmed or cut: a fragment that starts with
++// the mark and does not match exactly is { damaged: true }, never an ordinary link. v0.1.1 and older parse a marked
++// link as 'unknown' ('s1' is not a transfer id), so nothing is downloaded there.
++
++export const SECRET_MARK = 's1'
++const RE_SECRET_LINK     = /^s1\/([a-f0-9]{12})(?:\/([A-Za-z0-9_-]{43}))?$/
++
++/** The share link of a secret: marked, with the key, or without it when the key travels separately. */
++export function secretLink({ openUrl, transferId, keyString = null }) {
++    if (!RE_SECRET_ID.test(transferId || '') || (keyString !== null && !isKeyString(keyString))) throw new TypeError('secretLink: transferId or keyString')
++    return `${base(openUrl)}#${SECRET_MARK}/${transferId}${keyString ? '/' + keyString : ''}`
++}
++
++/** { transferId, keyString | null } for a marked link, { damaged: true } for a marked one that does not match exactly, null when unmarked. */
++export function parseSecretLink(input) {
++    const s = String(input || '')
++    const at = s.indexOf('#')
++    const h = at >= 0 ? s.slice(at + 1) : s
++    if (!h.startsWith(SECRET_MARK + '/')) return null
++    const m = RE_SECRET_LINK.exec(h)
++    return m ? { transferId: m[1], keyString: m[2] || null } : { damaged: true }
++}
 diff --git a/releases/v0.1.2/send/send-secret.js b/releases/v0.1.2/send/send-secret.js
-index 41e9846..81bcbf5 100644
+index 41e9846..00c5c90 100644
 --- a/releases/v0.1.2/send/send-secret.js
 +++ b/releases/v0.1.2/send/send-secret.js
-@@ -11,7 +11,11 @@
+@@ -11,26 +11,41 @@
   *   readState(transfers, id) / stateOf(info)    the recipient's page before Reveal: info only, never a download
   *   checkKey(id, key)                            a key typed by the recipient (sent separately) is checked against
   *                                                the id before anything is downloaded: a wrong key spends nothing
@@ -13,21 +60,31 @@ index 41e9846..81bcbf5 100644
 + *   openSecret({ transfers, transferId, keyString })   Reveal: the key, from the link or typed, is checked against
 + *                                                the id before any request, so a damaged link spends nothing
   *   killSecret({ transfers, transferId, deleteSecret })           the sender's kill link, every answer mapped
-  *   secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate })
+- *   secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate })
++ *   secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate })   the marked share link
++ *                                                #s1/<id>/<key> or #s1/<id>, and the kill link #<id>/<delete secret>
++ *   parseSecretLink(link)                        the open page routes on the mark: { transferId, keyString } to the
++ *                                                secret path, { damaged: true } to "this link is damaged", null to files
   *
-@@ -20,6 +24,11 @@
+  * The id is derived from the key: first 12 hex of SHA-256("send.sgit.ai/h2-id/v1" || the 32 raw key bytes). Safe
+  * because the key is 256 random bits made in the same call; never used for a passphrase, a friendly token or an
   * imported key. A JavaScript string cannot be cleared: the text passed in and the text returned stay in memory
   * until they are collected, and a page cannot reliably clear the clipboard.
   *
-+ * Limits: at least 1 view and at most MAX_VIEWS; an expiry in the future, no later than MAX_LIFETIME_MS from now (the spec's choices,
-+ * pending Dinis's defaults: change the constants, not the callers). If create succeeds and upload or complete fails,
++ * Limits: at least 1 view and at most MAX_VIEWS; an expiry in the future, no later than MAX_LIFETIME_MS from now
++ * (the spec's choices, pending Dinis's defaults: change the constants, not the callers). If create succeeds and upload or complete fails,
 + * the server keeps a pending record with no payload under that id; it can never be downloaded and reveals nothing.
 + * Call sendSecret again: it makes a new key and a new id. Never reuse a result object from a failed call.
 + *
   * Plan: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/cell/specs/2026-12-05__client-v0-1-2.md.
   */
  import { TransferError } from './send-transfers.js'
-@@ -31,6 +40,9 @@ export const SECRET_KIND  = 'secret'
+ import { generateKey, exportKey, importKey, encryptBytes, decryptBytes, sha256Hex, bytesToBase64url, base64urlToBytes, bytesToHex, isKeyString, toBytes } from './send-crypto.js'
+ import { wrap, unwrap } from './send-envelope.js'
+-import { transferLink, killLink, parseKillFragment } from './send-link.js'
++import { secretLink, parseSecretLink, killLink, parseKillFragment } from './send-link.js'
+ 
+ export const SECRET_KIND  = 'secret'
  export const SECRET_V     = 1
  export const BUCKETS      = [1, 2, 4, 8, 16, 32, 64].map(k => k * 1024)
  export const CONTENT_TYPE = 'application/octet-stream'
@@ -37,7 +94,7 @@ index 41e9846..81bcbf5 100644
  const ID_LABEL            = new TextEncoder().encode('send.sgit.ai/h2-id/v1')          // 21 bytes, used for nothing else
  
  export class SecretError extends Error {
-@@ -65,8 +77,9 @@ export function padSecret(secretBytes, note = '') {
+@@ -65,8 +80,9 @@ export function padSecret(secretBytes, note = '') {
  // sendSecret. Always revocable; never sends allow_recreate; a 409 means a new key and a new id, at most 3 times.
  export async function sendSecret({ transfers, text, bytes, note = '', maxDownloads = 1, expiresAt, onProgress = () => {} } = {}) {
      if (!transfers) throw new TypeError('sendSecret: transfers (a SendTransfers) is required')
@@ -49,7 +106,7 @@ index 41e9846..81bcbf5 100644
      const secretBytes = text !== undefined ? new TextEncoder().encode(String(text)) : toBytes(bytes)
      if (!secretBytes.length) throw new SecretError('EEMPTY', 'nothing to send')
      onProgress('pad')
-@@ -94,7 +107,7 @@ export async function sendSecret({ transfers, text, bytes, note = '', maxDownloa
+@@ -94,7 +110,7 @@ export async function sendSecret({ transfers, text, bytes, note = '', maxDownloa
  export async function checkKey(transferId, keyString) {
      const k = String(keyString || '').replace(/\s+/g, '')
      if (!isKeyString(k)) throw new SecretError('EKEYSHAPE', 'a key is 43 letters, digits, - and _')
@@ -58,7 +115,7 @@ index 41e9846..81bcbf5 100644
      return k
  }
  
-@@ -119,23 +132,27 @@ export async function readState(transfers, transferId) {
+@@ -119,26 +135,30 @@ export async function readState(transfers, transferId) {
      }
  }
  
@@ -95,8 +152,12 @@ index 41e9846..81bcbf5 100644
 -
  // secretLinks
  export function secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate = false }) {
-     return { share: transferLink({ openUrl, transferId, key: keySeparate ? null : keyString }), key: keySeparate ? keyString : null,
-@@ -147,7 +164,7 @@ export async function killSecret({ transfers, transferId, deleteSecret } = {}) {
+-    return { share: transferLink({ openUrl, transferId, key: keySeparate ? null : keyString }), key: keySeparate ? keyString : null,
++    return { share: secretLink({ openUrl, transferId, keyString: keySeparate ? null : keyString }), key: keySeparate ? keyString : null,
+              kill: killLink({ killUrl, transferId, deleteSecret }) }
+ }
+ 
+@@ -147,10 +167,10 @@ export async function killSecret({ transfers, transferId, deleteSecret } = {}) {
      try { const r = await transfers.remove(transferId, deleteSecret); return { outcome: r.status === 'already_deleted' ? 'already-gone' : 'killed' } }
      catch (e) {
          if (!(e instanceof TransferError)) throw e
@@ -105,8 +166,12 @@ index 41e9846..81bcbf5 100644
          if (o) return { outcome: o }
          throw e
      }
+ }
+ 
+-export { killLink, parseKillFragment }
++export { secretLink, parseSecretLink, killLink, parseKillFragment }
 diff --git a/releases/v0.1.2/tests/secret.test.mjs b/releases/v0.1.2/tests/secret.test.mjs
-index 9ae50d9..9414120 100644
+index 9ae50d9..4edfb2c 100644
 --- a/releases/v0.1.2/tests/secret.test.mjs
 +++ b/releases/v0.1.2/tests/secret.test.mjs
 @@ -59,11 +59,11 @@ test('4.3 id vectors: 12 hex from SHA-256(label || 32 raw key bytes); matches an
@@ -142,7 +207,7 @@ index 9ae50d9..9414120 100644
      assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'killed')
      assert.equal((await S.readState(anon, r.transferId)).state, 'deleted')
      assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'already-gone')
-@@ -113,18 +115,26 @@ test('4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN',
+@@ -113,21 +115,29 @@ test('4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN',
      await assert.rejects(S.sendSecret({ transfers: always, text: SECRET, expiresAt: Date.now() + DAY }), e => e.code === 'EIDTAKEN')
  })
  
@@ -172,8 +237,12 @@ index 9ae50d9..9414120 100644
 +    assert.equal((await anon.receive({ transferId: f.transferId, keyString: f.keyString })).filename, 'a.txt')
      const r = await send()
      const L = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r, keySeparate: true })
-     assert.equal(L.share, `https://send.sgit.ai/open/#${r.transferId}`); assert.equal(L.key, r.keyString)
-@@ -144,3 +154,15 @@ test('nothing secret in the server log or storage', async () => {
+-    assert.equal(L.share, `https://send.sgit.ai/open/#${r.transferId}`); assert.equal(L.key, r.keyString)
++    assert.equal(L.share, `https://send.sgit.ai/open/#s1/${r.transferId}`); assert.equal(L.key, r.keyString)
+     assert.deepEqual(S.parseKillFragment(L.kill), { transferId: r.transferId, deleteSecret: r.deleteSecret })
+     assert.equal(parseFragment(L.kill).kind, 'unknown', 'a kill link pasted into the open page is not a share link')
+     assert.equal(S.parseKillFragment(S.secretLinks({ openUrl: 'https://x/', killUrl: 'https://x/k', ...r }).share), null)
+@@ -144,3 +154,44 @@ test('nothing secret in the server log or storage', async () => {
      for (const v of [SECRET, NOTE, r.keyString, r.deleteSecret]) assert.ok(!log.includes(v))
      for (const [, t] of s.transfers) if (t.payload) { const p = Buffer.from(t.payload); assert.ok(!p.includes(Buffer.from(SECRET)) && !p.includes(Buffer.from(NOTE))) }
  })
@@ -188,4 +257,33 @@ index 9ae50d9..9414120 100644
 +    assert.equal(await count(r.transferId), 0)
 +    assert.equal(await S.isSecretLink(r.transferId, r.keyString), true)
 +    assert.equal(await S.isSecretLink(altered, r.keyString), false)
++})
++
++test('4a marked links: both forms round trip; unmarked is null; a malformed s1/ fragment is damaged; kill and secret never parse as each other; v0.1.1 parseFragment reads a marked link as unknown', async () => {
++    const r = await send()
++    const both = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r })
++    const h2   = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r, keySeparate: true })
++    assert.equal(both.share, `https://send.sgit.ai/open/#s1/${r.transferId}/${r.keyString}`)
++    assert.deepEqual(S.parseSecretLink(both.share), { transferId: r.transferId, keyString: r.keyString })
++    assert.deepEqual(S.parseSecretLink(h2.share), { transferId: r.transferId, keyString: null })
++    assert.deepEqual(S.parseSecretLink(`s1/${r.transferId}/${r.keyString}`), { transferId: r.transferId, keyString: r.keyString }, 'a bare fragment too')
++    // unmarked: ordinary transfer links and empty input
++    assert.equal(S.parseSecretLink(`https://send.sgit.ai/open/#${r.transferId}/${r.keyString}`), null)
++    assert.equal(S.parseSecretLink(''), null)
++    // strict: anything that starts with the mark and does not match exactly is damaged
++    for (const bad of [`s1/${r.transferId}/${r.keyString.slice(0, 42)}`, `s1/${r.transferId}/${r.keyString}x`, `s1/${r.transferId.slice(1)}/${r.keyString}`,
++                       `s1/${r.transferId.toUpperCase()}`, `s1/${r.transferId}/`, `s1/${r.transferId}/${r.keyString}|note`, `s1/${r.transferId}/${r.keyString} `, `s1/`])
++        assert.deepEqual(S.parseSecretLink('https://send.sgit.ai/open/#' + bad), { damaged: true }, bad)
++    // kill and secret fragments never parse as each other
++    assert.equal(S.parseSecretLink(both.kill), null)
++    assert.equal(S.parseKillFragment(both.share), null)
++    assert.equal(S.parseKillFragment(h2.share), null)
++    // older parsers: a marked link is unknown, so nothing is downloaded there
++    assert.equal(parseFragment(both.share).kind, 'unknown'); assert.equal(parseFragment(h2.share).kind, 'unknown')
++    // the mark routes, it never trusts: a marked link with another secret's key is refused before any request
++    const other = await send(), before = s.log.length
++    const forged = S.parseSecretLink(`https://send.sgit.ai/open/#s1/${r.transferId}/${other.keyString}`)
++    await assert.rejects(S.openSecret({ transfers: anon, ...forged }), e => e.code === 'EKEYMISMATCH')
++    assert.equal(s.log.length, before, 'no request')
++    assert.equal((await S.openSecret({ transfers: anon, ...S.parseSecretLink(both.share) })).text, SECRET)
 +})

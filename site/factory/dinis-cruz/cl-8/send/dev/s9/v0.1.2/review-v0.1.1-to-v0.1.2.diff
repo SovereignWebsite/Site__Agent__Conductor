@@ -1,6 +1,6 @@
 diff -ruN -x manifest.json v0.1.1/README.md v0.1.2/README.md
 --- v0.1.1/README.md	2026-12-05 01:15:21.445322968 +0000
-+++ v0.1.2/README.md	2026-12-05 01:32:38.092298972 +0000
++++ v0.1.2/README.md	2026-12-05 01:39:54.628601680 +0000
 @@ -1,11 +1,12 @@
 -# api.send.sgit.ai, release v0.1.1
 +# api.send.sgit.ai, release v0.1.2
@@ -22,7 +22,7 @@ diff -ruN -x manifest.json v0.1.1/README.md v0.1.2/README.md
  | `send/send-friendly.js` | Friendly tokens, `river-cloud-3847`: the id and the key both derived from one string |
  | `send/send-words.js` | The 320 words a friendly token is made of, as send.sgraph.ai ships them |
 -| `send/send-link.js` | The link grammar: transfer, link-only, friendly, vault key, read key; parse and build |
-+| `send/send-link.js` | The link grammar: transfer, link-only, friendly, vault key, read key, and a secret's kill link; parse and build |
++| `send/send-link.js` | The link grammar: transfer, link-only, friendly, vault key, read key, a secret's marked link (`#s1/<id>/<key>`, `#s1/<id>`) and its kill link; parse and build |
 +| `send/send-secret.js` | Secrets: padded to 1 to 64 KiB, marked only inside the encryption, the id derived from the key so a mistyped key is refused before the one view is spent; state from `info`, kill link |
  | `send/send-transfers.js` | The transfer client: create, upload, complete, info, download, delete; `send()` and `receive()` |
  | `send/send-qr.js` | A link as a QR code, as SVG, drawn in the browser |
@@ -106,14 +106,14 @@ diff -ruN -x manifest.json v0.1.1/send/send-keyring.js v0.1.2/send/send-keyring.
   * Thursday and a transfer sent this morning can be revoked this afternoon. It is one JSON document in the page's
 diff -ruN -x manifest.json v0.1.1/send/send-link.js v0.1.2/send/send-link.js
 --- v0.1.1/send/send-link.js	2026-12-05 01:15:21.446016717 +0000
-+++ v0.1.2/send/send-link.js	2026-12-05 01:31:27.697127752 +0000
++++ v0.1.2/send/send-link.js	2026-12-05 01:39:14.342019131 +0000
 @@ -1,4 +1,4 @@
 -/* send-link.js, api.send.sgit.ai v0.1.1
 +/* send-link.js, api.send.sgit.ai v0.1.2
   *
   * The share link grammar. Everything that identifies or unlocks a thing travels in the URL fragment, after "#",
   * which a browser never sends to the server that serves the page. Four shapes are recognised:
-@@ -103,3 +103,25 @@
+@@ -103,3 +103,51 @@
      if (!passphrase || !RE_VAULT_ID.test(vaultId)) throw new TypeError('privateVaultKey')
      return `${PREFIX_VAULT}${passphrase}:${vaultId}`
  }
@@ -139,6 +139,32 @@ diff -ruN -x manifest.json v0.1.1/send/send-link.js v0.1.2/send/send-link.js
 +    const m = /^([a-f0-9]{12})\/([A-Za-z0-9_-]{32})$/.exec(h.trim())
 +    return m ? { transferId: m[1], deleteSecret: m[2] } : null
 +}
++
++// --- v0.1.2: the secret link mark ---------------------------------------------------------------------------------
++// #s1/<12 hex id>/<43-character key> (key in the link) and #s1/<12 hex id> (key sent separately). The mark lives in
++// the fragment, so the server never sees it. It routes the open page; it is never trusted: openSecret still checks
++// the key against the id. Parsed strictly, the whole fragment, nothing trimmed or cut: a fragment that starts with
++// the mark and does not match exactly is { damaged: true }, never an ordinary link. v0.1.1 and older parse a marked
++// link as 'unknown' ('s1' is not a transfer id), so nothing is downloaded there.
++
++export const SECRET_MARK = 's1'
++const RE_SECRET_LINK     = /^s1\/([a-f0-9]{12})(?:\/([A-Za-z0-9_-]{43}))?$/
++
++/** The share link of a secret: marked, with the key, or without it when the key travels separately. */
++export function secretLink({ openUrl, transferId, keyString = null }) {
++    if (!RE_SECRET_ID.test(transferId || '') || (keyString !== null && !isKeyString(keyString))) throw new TypeError('secretLink: transferId or keyString')
++    return `${base(openUrl)}#${SECRET_MARK}/${transferId}${keyString ? '/' + keyString : ''}`
++}
++
++/** { transferId, keyString | null } for a marked link, { damaged: true } for a marked one that does not match exactly, null when unmarked. */
++export function parseSecretLink(input) {
++    const s = String(input || '')
++    const at = s.indexOf('#')
++    const h = at >= 0 ? s.slice(at + 1) : s
++    if (!h.startsWith(SECRET_MARK + '/')) return null
++    const m = RE_SECRET_LINK.exec(h)
++    return m ? { transferId: m[1], keyString: m[2] || null } : { damaged: true }
++}
 diff -ruN -x manifest.json v0.1.1/send/send-qr.js v0.1.2/send/send-qr.js
 --- v0.1.1/send/send-qr.js	2026-12-05 01:15:21.446016717 +0000
 +++ v0.1.2/send/send-qr.js	2026-12-05 01:31:08.541400225 +0000
@@ -150,8 +176,8 @@ diff -ruN -x manifest.json v0.1.1/send/send-qr.js v0.1.2/send/send-qr.js
   * MIT). Nothing is fetched and nothing leaves the page: the SVG is a string the caller puts in the DOM or saves.
 diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 --- v0.1.1/send/send-secret.js	1970-01-01 00:00:00.000000000 +0000
-+++ v0.1.2/send/send-secret.js	2026-12-05 01:37:42.521692802 +0000
-@@ -0,0 +1,173 @@
++++ v0.1.2/send/send-secret.js	2026-12-05 01:39:39.508017497 +0000
+@@ -0,0 +1,176 @@
 +/* send-secret.js, api.send.sgit.ai v0.1.2
 + *
 + * Secrets: a password, an API key or a note, shared so it never sits readable in a chat, an email or a log, and is
@@ -171,15 +197,18 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 + *   openSecret({ transfers, transferId, keyString })   Reveal: the key, from the link or typed, is checked against
 + *                                                the id before any request, so a damaged link spends nothing
 + *   killSecret({ transfers, transferId, deleteSecret })           the sender's kill link, every answer mapped
-+ *   secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate })
++ *   secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate })   the marked share link
++ *                                                #s1/<id>/<key> or #s1/<id>, and the kill link #<id>/<delete secret>
++ *   parseSecretLink(link)                        the open page routes on the mark: { transferId, keyString } to the
++ *                                                secret path, { damaged: true } to "this link is damaged", null to files
 + *
 + * The id is derived from the key: first 12 hex of SHA-256("send.sgit.ai/h2-id/v1" || the 32 raw key bytes). Safe
 + * because the key is 256 random bits made in the same call; never used for a passphrase, a friendly token or an
 + * imported key. A JavaScript string cannot be cleared: the text passed in and the text returned stay in memory
 + * until they are collected, and a page cannot reliably clear the clipboard.
 + *
-+ * Limits: at least 1 view and at most MAX_VIEWS; an expiry in the future, no later than MAX_LIFETIME_MS from now (the spec's choices,
-+ * pending Dinis's defaults: change the constants, not the callers). If create succeeds and upload or complete fails,
++ * Limits: at least 1 view and at most MAX_VIEWS; an expiry in the future, no later than MAX_LIFETIME_MS from now
++ * (the spec's choices, pending Dinis's defaults: change the constants, not the callers). If create succeeds and upload or complete fails,
 + * the server keeps a pending record with no payload under that id; it can never be downloaded and reveals nothing.
 + * Call sendSecret again: it makes a new key and a new id. Never reuse a result object from a failed call.
 + *
@@ -188,7 +217,7 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 +import { TransferError } from './send-transfers.js'
 +import { generateKey, exportKey, importKey, encryptBytes, decryptBytes, sha256Hex, bytesToBase64url, base64urlToBytes, bytesToHex, isKeyString, toBytes } from './send-crypto.js'
 +import { wrap, unwrap } from './send-envelope.js'
-+import { transferLink, killLink, parseKillFragment } from './send-link.js'
++import { secretLink, parseSecretLink, killLink, parseKillFragment } from './send-link.js'
 +
 +export const SECRET_KIND  = 'secret'
 +export const SECRET_V     = 1
@@ -309,7 +338,7 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 +
 +// secretLinks
 +export function secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate = false }) {
-+    return { share: transferLink({ openUrl, transferId, key: keySeparate ? null : keyString }), key: keySeparate ? keyString : null,
++    return { share: secretLink({ openUrl, transferId, keyString: keySeparate ? null : keyString }), key: keySeparate ? keyString : null,
 +             kill: killLink({ killUrl, transferId, deleteSecret }) }
 +}
 +
@@ -324,7 +353,7 @@ diff -ruN -x manifest.json v0.1.1/send/send-secret.js v0.1.2/send/send-secret.js
 +    }
 +}
 +
-+export { killLink, parseKillFragment }
++export { secretLink, parseSecretLink, killLink, parseKillFragment }
 diff -ruN -x manifest.json v0.1.1/send/send-transfers.js v0.1.2/send/send-transfers.js
 --- v0.1.1/send/send-transfers.js	2026-12-05 01:15:21.446016717 +0000
 +++ v0.1.2/send/send-transfers.js	2026-12-05 01:31:08.541461331 +0000
@@ -389,8 +418,8 @@ diff -ruN -x manifest.json v0.1.1/tests/browser.html v0.1.2/tests/browser.html
          check(new TextDecoder().decode(await send.crypto.decryptBytes(key, ct)) === 'hello from a page', 'encrypt and decrypt on the page')
 diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test.mjs
 --- v0.1.1/tests/secret.test.mjs	1970-01-01 00:00:00.000000000 +0000
-+++ v0.1.2/tests/secret.test.mjs	2026-12-05 01:37:42.522202836 +0000
-@@ -0,0 +1,168 @@
++++ v0.1.2/tests/secret.test.mjs	2026-12-05 01:39:26.895265603 +0000
+@@ -0,0 +1,197 @@
 +/* secret.test.mjs: send-secret.js against the in-memory API (tests/server.mjs, matched to the real User Lambda).
 + * The plan's tests: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/cell/specs/2026-12-05__client-v0-1-2.md section 4. */
 +import { test, before, after } from 'node:test'
@@ -530,7 +559,7 @@ diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test
 +    assert.equal((await anon.receive({ transferId: f.transferId, keyString: f.keyString })).filename, 'a.txt')
 +    const r = await send()
 +    const L = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r, keySeparate: true })
-+    assert.equal(L.share, `https://send.sgit.ai/open/#${r.transferId}`); assert.equal(L.key, r.keyString)
++    assert.equal(L.share, `https://send.sgit.ai/open/#s1/${r.transferId}`); assert.equal(L.key, r.keyString)
 +    assert.deepEqual(S.parseKillFragment(L.kill), { transferId: r.transferId, deleteSecret: r.deleteSecret })
 +    assert.equal(parseFragment(L.kill).kind, 'unknown', 'a kill link pasted into the open page is not a share link')
 +    assert.equal(S.parseKillFragment(S.secretLinks({ openUrl: 'https://x/', killUrl: 'https://x/k', ...r }).share), null)
@@ -558,6 +587,35 @@ diff -ruN -x manifest.json v0.1.1/tests/secret.test.mjs v0.1.2/tests/secret.test
 +    assert.equal(await count(r.transferId), 0)
 +    assert.equal(await S.isSecretLink(r.transferId, r.keyString), true)
 +    assert.equal(await S.isSecretLink(altered, r.keyString), false)
++})
++
++test('4a marked links: both forms round trip; unmarked is null; a malformed s1/ fragment is damaged; kill and secret never parse as each other; v0.1.1 parseFragment reads a marked link as unknown', async () => {
++    const r = await send()
++    const both = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r })
++    const h2   = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r, keySeparate: true })
++    assert.equal(both.share, `https://send.sgit.ai/open/#s1/${r.transferId}/${r.keyString}`)
++    assert.deepEqual(S.parseSecretLink(both.share), { transferId: r.transferId, keyString: r.keyString })
++    assert.deepEqual(S.parseSecretLink(h2.share), { transferId: r.transferId, keyString: null })
++    assert.deepEqual(S.parseSecretLink(`s1/${r.transferId}/${r.keyString}`), { transferId: r.transferId, keyString: r.keyString }, 'a bare fragment too')
++    // unmarked: ordinary transfer links and empty input
++    assert.equal(S.parseSecretLink(`https://send.sgit.ai/open/#${r.transferId}/${r.keyString}`), null)
++    assert.equal(S.parseSecretLink(''), null)
++    // strict: anything that starts with the mark and does not match exactly is damaged
++    for (const bad of [`s1/${r.transferId}/${r.keyString.slice(0, 42)}`, `s1/${r.transferId}/${r.keyString}x`, `s1/${r.transferId.slice(1)}/${r.keyString}`,
++                       `s1/${r.transferId.toUpperCase()}`, `s1/${r.transferId}/`, `s1/${r.transferId}/${r.keyString}|note`, `s1/${r.transferId}/${r.keyString} `, `s1/`])
++        assert.deepEqual(S.parseSecretLink('https://send.sgit.ai/open/#' + bad), { damaged: true }, bad)
++    // kill and secret fragments never parse as each other
++    assert.equal(S.parseSecretLink(both.kill), null)
++    assert.equal(S.parseKillFragment(both.share), null)
++    assert.equal(S.parseKillFragment(h2.share), null)
++    // older parsers: a marked link is unknown, so nothing is downloaded there
++    assert.equal(parseFragment(both.share).kind, 'unknown'); assert.equal(parseFragment(h2.share).kind, 'unknown')
++    // the mark routes, it never trusts: a marked link with another secret's key is refused before any request
++    const other = await send(), before = s.log.length
++    const forged = S.parseSecretLink(`https://send.sgit.ai/open/#s1/${r.transferId}/${other.keyString}`)
++    await assert.rejects(S.openSecret({ transfers: anon, ...forged }), e => e.code === 'EKEYMISMATCH')
++    assert.equal(s.log.length, before, 'no request')
++    assert.equal((await S.openSecret({ transfers: anon, ...S.parseSecretLink(both.share) })).text, SECRET)
 +})
 diff -ruN -x manifest.json v0.1.1/tests/server.mjs v0.1.2/tests/server.mjs
 --- v0.1.1/tests/server.mjs	2026-12-05 01:15:21.446396693 +0000

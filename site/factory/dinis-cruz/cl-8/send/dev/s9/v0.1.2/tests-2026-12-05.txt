@@ -1,358 +1,67 @@
-TAP version 13
-# Subtest: a key is 32 bytes and 43 base64url characters, and round-trips
-ok 1 - a key is 32 bytes and 43 base64url characters, and round-trips
-  ---
-  duration_ms: 9.560116
-  type: 'test'
-  ...
-# Subtest: encrypt then decrypt is the identity, and the payload is exactly 28 bytes larger
-ok 2 - encrypt then decrypt is the identity, and the payload is exactly 28 bytes larger
-  ---
-  duration_ms: 4.859025
-  type: 'test'
-  ...
-# Subtest: two encryptions of the same bytes differ (a fresh IV every time)
-ok 3 - two encryptions of the same bytes differ (a fresh IV every time)
-  ---
-  duration_ms: 1.024169
-  type: 'test'
-  ...
-# Subtest: the wrong key fails with EDECRYPT, not with garbage
-ok 4 - the wrong key fails with EDECRYPT, not with garbage
-  ---
-  duration_ms: 1.072963
-  type: 'test'
-  ...
-# Subtest: a key string of the wrong length is refused with EKEY
-ok 5 - a key string of the wrong length is refused with EKEY
-  ---
-  duration_ms: 0.264616
-  type: 'test'
-  ...
-# Subtest: base64url and hex helpers are exact
-ok 6 - base64url and hex helpers are exact
-  ---
-  duration_ms: 0.14093
-  type: 'test'
-  ...
-# Subtest: sha256Hex matches a published vector
-ok 7 - sha256Hex matches a published vector
-  ---
-  duration_ms: 1.012986
-  type: 'test'
-  ...
-# Subtest: the SGMETA envelope keeps the file name inside the plaintext and unwraps byte for byte
-ok 8 - the SGMETA envelope keeps the file name inside the plaintext and unwraps byte for byte
-  ---
-  duration_ms: 0.399166
-  type: 'test'
-  ...
-# Subtest: bytes without an envelope come back whole, with an empty meta
-ok 9 - bytes without an envelope come back whole, with an empty meta
-  ---
-  duration_ms: 0.499511
-  type: 'test'
-  ...
-# Subtest: a corrupt envelope length is EENVELOPE
-ok 10 - a corrupt envelope length is EENVELOPE
-  ---
-  duration_ms: 0.500575
-  type: 'test'
-  ...
-# Subtest: entries are added with a kind, listed newest first, filtered, updated and removed
-ok 11 - entries are added with a kind, listed newest first, filtered, updated and removed
-  ---
-  duration_ms: 1.641291
-  type: 'test'
-  ...
-# Subtest: an unknown kind or an empty value is refused
-ok 12 - an unknown kind or an empty value is refused
-  ---
-  duration_ms: 0.289841
-  type: 'test'
-  ...
-# Subtest: export then import into another keyring carries every entry once
-ok 13 - export then import into another keyring carries every entry once
-  ---
-  duration_ms: 0.324638
-  type: 'test'
-  ...
-# Subtest: a corrupt store reads as empty rather than throwing, and the storage key is stable
-ok 14 - a corrupt store reads as empty rather than throwing, and the storage key is stable
-  ---
-  duration_ms: 1.075679
-  type: 'test'
-  ...
-# Subtest: a friendly token is two words and four digits, from the list, and parses as friendly
-ok 15 - a friendly token is two words and four digits, from the list, and parses as friendly
-  ---
-  duration_ms: 2.673534
-  type: 'test'
-  ...
-# Subtest: the friendly derivations match send.sgraph.ai (sha256 prefix for the id; PBKDF2 key is 32 bytes)
-ok 16 - the friendly derivations match send.sgraph.ai (sha256 prefix for the id; PBKDF2 key is 32 bytes)
-  ---
-  duration_ms: 97.029759
-  type: 'test'
-  ...
-# Subtest: the id prefix is the first 12 hex of sha256, computed independently
-ok 17 - the id prefix is the first 12 hex of sha256, computed independently
-  ---
-  duration_ms: 1.364955
-  type: 'test'
-  ...
-# Subtest: fragments parse: transfer with key, link only, friendly, vault key, read key, and the | truncation
-ok 18 - fragments parse: transfer with key, link only, friendly, vault key, read key, and the | truncation
-  ---
-  duration_ms: 2.058748
-  type: 'test'
-  ...
-# Subtest: classification is by declaration first: a 64-hex secret under the vault prefix is a vault key
-ok 19 - classification is by declaration first: a 64-hex secret under the vault prefix is a vault key
-  ---
-  duration_ms: 0.208203
-  type: 'test'
-  ...
-# Subtest: links are built on the open page with the fragment, and refuse bad input
-ok 20 - links are built on the open page with the fragment, and refuse bad input
-  ---
-  duration_ms: 0.703812
-  type: 'test'
-  ...
-# Subtest: a share link renders as an SVG with one path and the link as its title
-ok 21 - a share link renders as an SVG with one path and the link as its title
-  ---
-  duration_ms: 18.612383
-  type: 'test'
-  ...
-# Subtest: the module grid is square, odd-sized and has the three finder patterns
-ok 22 - the module grid is square, odd-sized and has the three finder patterns
-  ---
-  duration_ms: 9.671994
-  type: 'test'
-  ...
-# Subtest: fits() says what a code can carry, and a data URL is built with black on white
-ok 23 - fits() says what a code can carry, and a data URL is built with black on white
-  ---
-  duration_ms: 2.505729
-  type: 'test'
-  ...
-# Subtest: a title is escaped so vault text cannot break out of the SVG
-ok 24 - a title is escaped so vault text cannot break out of the SVG
-  ---
-  duration_ms: 8.996051
-  type: 'test'
-  ...
-# Subtest: 4.1 round trip: with and without a note, 1 byte, each bucket edge; empty and over 64 KiB refused
-ok 25 - 4.1 round trip: with and without a note, 1 byte, each bucket edge; empty and over 64 KiB refused
-  ---
-  duration_ms: 102.563069
-  type: 'test'
-  ...
-# Subtest: 4.2 the server sees only octet-stream and a bucket: 3 and 900 bytes look the same
-ok 26 - 4.2 the server sees only octet-stream and a bucket: 3 and 900 bytes look the same
-  ---
-  duration_ms: 14.525216
-  type: 'test'
-  ...
-# Subtest: 4.3 id vectors: 12 hex from SHA-256(label || 32 raw key bytes); matches an independent computation
-ok 27 - 4.3 id vectors: 12 hex from SHA-256(label || 32 raw key bytes); matches an independent computation
-  ---
-  duration_ms: 6.026901
-  type: 'test'
-  ...
-# Subtest: 4.4 checkKey refuses a mistyped key and another secret key before download; count stays 0
-ok 28 - 4.4 checkKey refuses a mistyped key and another secret key before download; count stays 0
-  ---
-  duration_ms: 12.787547
-  type: 'test'
-  ...
-# Subtest: 4.5 one view: second open EGONE, state viewed, payload gone
-ok 29 - 4.5 one view: second open EGONE, state viewed, payload gone
-  ---
-  duration_ms: 7.565431
-  type: 'test'
-  ...
-# Subtest: 4.6 expiry: state expired without a download
-ok 30 - 4.6 expiry: state expired without a download
-  ---
-  duration_ms: 11.868377
-  type: 'test'
-  ...
-# Subtest: 4.7 kill without the access token; state deleted; second kill already-gone; wrong secret refused; kill after the view is already-gone
-ok 31 - 4.7 kill without the access token; state deleted; second kill already-gone; wrong secret refused; kill after the view is already-gone
-  ---
-  duration_ms: 20.528207
-  type: 'test'
-  ...
-# Subtest: 4.8 each row of the state table from a hand-made info
-ok 32 - 4.8 each row of the state table from a hand-made info
-  ---
-  duration_ms: 0.40399
-  type: 'test'
-  ...
-# Subtest: 4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN
-ok 33 - 4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN
-  ---
-  duration_ms: 6.293994
-  type: 'test'
-  ...
-# Subtest: views 1 to MAX_VIEWS, an expiry within MAX_LIFETIME_MS; allow_recreate is never sent
-ok 34 - views 1 to MAX_VIEWS, an expiry within MAX_LIFETIME_MS; allow_recreate is never sent
-  ---
-  duration_ms: 9.049862
-  type: 'test'
-  ...
-# Subtest: a file link is not a secret link: openSecret refuses it with no request, receive() opens it; links and kill links
-ok 35 - a file link is not a secret link: openSecret refuses it with no request, receive() opens it; links and kill links
-  ---
-  duration_ms: 9.876115
-  type: 'test'
-  ...
-# Subtest: not found and offline
-ok 36 - not found and offline
-  ---
-  duration_ms: 1.430182
-  type: 'test'
-  ...
-# Subtest: nothing secret in the server log or storage
-ok 37 - nothing secret in the server log or storage
-  ---
-  duration_ms: 7.694582
-  type: 'test'
-  ...
-# Subtest: security V1: an H1 link with one id character changed, or a truncated key, is refused before any request
-ok 38 - security V1: an H1 link with one id character changed, or a truncated key, is refused before any request
-  ---
-  duration_ms: 5.444583
-  type: 'test'
-  ...
-# Subtest: send then receive: the file comes back byte for byte with its name, which never reached the server
-ok 39 - send then receive: the file comes back byte for byte with its name, which never reached the server
-  ---
-  duration_ms: 69.69244
-  type: 'test'
-  ...
-# Subtest: a friendly token derives the id and the key on both sides; the link is just the token
-ok 40 - a friendly token derives the id and the key on both sides; the link is just the token
-  ---
-  duration_ms: 224.212411
-  type: 'test'
-  ...
-# Subtest: the same friendly token cannot be used twice (the id is taken)
-ok 41 - the same friendly token cannot be used twice (the id is taken)
-  ---
-  duration_ms: 201.384377
-  type: 'test'
-  ...
-# Subtest: no access token is EAUTH on create; download and info are public
-ok 42 - no access token is EAUTH on create; download and info are public
-  ---
-  duration_ms: 9.916325
-  type: 'test'
-  ...
-# Subtest: max_downloads is enforced: the third download of a two-download transfer is EGONE
-ok 43 - max_downloads is enforced: the third download of a two-download transfer is EGONE
-  ---
-  duration_ms: 9.405109
-  type: 'test'
-  ...
-# Subtest: an expired transfer is EGONE
-ok 44 - an expired transfer is EGONE
-  ---
-  duration_ms: 12.640218
-  type: 'test'
-  ...
-# Subtest: a revocable transfer deletes with its secret alone, no token; then info says deleted and the bytes are gone
-ok 45 - a revocable transfer deletes with its secret alone, no token; then info says deleted and the bytes are gone
-  ---
-  duration_ms: 15.455886
-  type: 'test'
-  ...
-# Subtest: a wrong key fails with EDECRYPT and a missing key with EKEY
-ok 46 - a wrong key fails with EDECRYPT and a missing key with EKEY
-  ---
-  duration_ms: 6.832125
-  type: 'test'
-  ...
-# Subtest: download-base64 carries the same bytes for a JSON-only client
-ok 47 - download-base64 carries the same bytes for a JSON-only client
-  ---
-  duration_ms: 4.767685
-  type: 'test'
-  ...
-# Subtest: the access token never appears in a URL and the key never appears in any request
-ok 48 - the access token never appears in a URL and the key never appears in any request
-  ---
-  duration_ms: 4.685218
-  type: 'test'
-  ...
-# Subtest: a payload over the direct limit is refused before any request
-ok 49 - a payload over the direct limit is refused before any request
-  ---
-  duration_ms: 0.246247
-  type: 'test'
-  ...
-# Subtest: an unreachable host is ENETWORK
-ok 50 - an unreachable host is ENETWORK
-  ---
-  duration_ms: 0.283975
-  type: 'test'
-  ...
-# Subtest: health and version are read from /api/info/, the routes the hosted service serves; /api/health is a 404
-ok 51 - health and version are read from /api/info/, the routes the hosted service serves; /api/health is a 404
-  ---
-  duration_ms: 2.730019
-  type: 'test'
-  ...
-# Subtest: ready() finds the library already in the realm
-ok 52 - ready() finds the library already in the realm
-  ---
-  duration_ms: 8.309032
-  type: 'test'
-  ...
-# Subtest: a passphrase is 24 chars of [a-z0-9]; a clone branch is made once per device
-ok 53 - a passphrase is 24 chars of [a-z0-9]; a clone branch is made once per device
-  ---
-  duration_ms: 0.881842
-  type: 'test'
-  ...
-# Subtest: create a vault, write files, publish, open again from the vault key and from the read key
-ok 54 - create a vault, write files, publish, open again from the vault key and from the read key
-  ---
-  duration_ms: 298.840556
-  type: 'test'
-  ...
-# Subtest: a write into a nested folder after a fresh open is there afterwards (the lazy-folder trap)
-ok 55 - a write into a nested folder after a fresh open is there afterwards (the lazy-folder trap)
-  ---
-  duration_ms: 396.785096
-  type: 'test'
-  ...
-# Subtest: two clients racing a publish: the second merges and both changes survive
-ok 56 - two clients racing a publish: the second merges and both changes survive
-  ---
-  duration_ms: 436.002858
-  type: 'test'
-  ...
-# Subtest: updating a file is a new commit in the history, and a wrong write key is refused by the server
-ok 57 - updating a file is a new commit in the history, and a wrong write key is refused by the server
-  ---
-  duration_ms: 326.682854
-  type: 'test'
-  ...
-# Subtest: creating a vault without an access token fails and nothing is stored
-ok 58 - creating a vault without an access token fails and nothing is stored
-  ---
-  duration_ms: 113.992238
-  type: 'test'
-  ...
-1..58
-# tests 58
-# suites 0
-# pass 58
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 1847.135653
+✔ a key is 32 bytes and 43 base64url characters, and round-trips (7.880954ms)
+✔ encrypt then decrypt is the identity, and the payload is exactly 28 bytes larger (3.66615ms)
+✔ two encryptions of the same bytes differ (a fresh IV every time) (0.891155ms)
+✔ the wrong key fails with EDECRYPT, not with garbage (1.172141ms)
+✔ a key string of the wrong length is refused with EKEY (0.283692ms)
+✔ base64url and hex helpers are exact (0.211506ms)
+✔ sha256Hex matches a published vector (0.858595ms)
+✔ the SGMETA envelope keeps the file name inside the plaintext and unwraps byte for byte (0.32914ms)
+✔ bytes without an envelope come back whole, with an empty meta (1.641704ms)
+✔ a corrupt envelope length is EENVELOPE (0.662803ms)
+✔ entries are added with a kind, listed newest first, filtered, updated and removed (1.704278ms)
+✔ an unknown kind or an empty value is refused (0.311375ms)
+✔ export then import into another keyring carries every entry once (0.454028ms)
+✔ a corrupt store reads as empty rather than throwing, and the storage key is stable (1.200991ms)
+✔ a friendly token is two words and four digits, from the list, and parses as friendly (2.603197ms)
+✔ the friendly derivations match send.sgraph.ai (sha256 prefix for the id; PBKDF2 key is 32 bytes) (93.35087ms)
+✔ the id prefix is the first 12 hex of sha256, computed independently (0.931192ms)
+✔ fragments parse: transfer with key, link only, friendly, vault key, read key, and the | truncation (1.227691ms)
+✔ classification is by declaration first: a 64-hex secret under the vault prefix is a vault key (0.152604ms)
+✔ links are built on the open page with the fragment, and refuse bad input (0.373442ms)
+✔ a share link renders as an SVG with one path and the link as its title (19.307902ms)
+✔ the module grid is square, odd-sized and has the three finder patterns (10.45968ms)
+✔ fits() says what a code can carry, and a data URL is built with black on white (0.889237ms)
+✔ a title is escaped so vault text cannot break out of the SVG (0.806238ms)
+✔ 4.1 round trip: with and without a note, 1 byte, each bucket edge; empty and over 64 KiB refused (90.670787ms)
+✔ 4.2 the server sees only octet-stream and a bucket: 3 and 900 bytes look the same (12.799463ms)
+✔ 4.3 id vectors: 12 hex from SHA-256(label || 32 raw key bytes); matches an independent computation (15.691265ms)
+✔ 4.4 checkKey refuses a mistyped key and another secret key before download; count stays 0 (11.096012ms)
+✔ 4.5 one view: second open EGONE, state viewed, payload gone (6.144725ms)
+✔ 4.6 expiry: state expired without a download (13.184134ms)
+✔ 4.7 kill without the access token; state deleted; second kill already-gone; wrong secret refused; kill after the view is already-gone (19.138829ms)
+✔ 4.8 each row of the state table from a hand-made info (0.401134ms)
+✔ 4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN (5.735281ms)
+✔ views 1 to MAX_VIEWS, an expiry within MAX_LIFETIME_MS; allow_recreate is never sent (8.585499ms)
+✔ a file link is not a secret link: openSecret refuses it with no request, receive() opens it; links and kill links (9.841002ms)
+✔ not found and offline (1.346565ms)
+✔ nothing secret in the server log or storage (7.029869ms)
+✔ security V1: an H1 link with one id character changed, or a truncated key, is refused before any request (5.014425ms)
+✔ 4a marked links: both forms round trip; unmarked is null; a malformed s1/ fragment is damaged; kill and secret never parse as each other; v0.1.1 parseFragment reads a marked link as unknown (7.751525ms)
+✔ send then receive: the file comes back byte for byte with its name, which never reached the server (76.078244ms)
+✔ a friendly token derives the id and the key on both sides; the link is just the token (191.18598ms)
+✔ the same friendly token cannot be used twice (the id is taken) (230.886032ms)
+✔ no access token is EAUTH on create; download and info are public (10.904861ms)
+✔ max_downloads is enforced: the third download of a two-download transfer is EGONE (6.84038ms)
+✔ an expired transfer is EGONE (4.738606ms)
+✔ a revocable transfer deletes with its secret alone, no token; then info says deleted and the bytes are gone (13.948429ms)
+✔ a wrong key fails with EDECRYPT and a missing key with EKEY (7.627194ms)
+✔ download-base64 carries the same bytes for a JSON-only client (8.211855ms)
+✔ the access token never appears in a URL and the key never appears in any request (6.274986ms)
+✔ a payload over the direct limit is refused before any request (0.198568ms)
+✔ an unreachable host is ENETWORK (0.376106ms)
+✔ health and version are read from /api/info/, the routes the hosted service serves; /api/health is a 404 (2.76235ms)
+✔ ready() finds the library already in the realm (7.79041ms)
+✔ a passphrase is 24 chars of [a-z0-9]; a clone branch is made once per device (0.833402ms)
+✔ create a vault, write files, publish, open again from the vault key and from the read key (321.107956ms)
+✔ a write into a nested folder after a fresh open is there afterwards (the lazy-folder trap) (345.53363ms)
+✔ two clients racing a publish: the second merges and both changes survive (435.713439ms)
+✔ updating a file is a new commit in the history, and a wrong write key is refused by the server (301.072683ms)
+✔ creating a vault without an access token fails and nothing is stored (101.220605ms)
+ℹ tests 59
+ℹ suites 0
+ℹ pass 59
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1735.23311
