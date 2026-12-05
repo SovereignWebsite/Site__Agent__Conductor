@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 00:20Z: Dinis's direction in this session (instruction)
+- Dinis, in this session, ~00:17Z 5 Dec (summary, his words in the session): the API already works, so start a new version of the UI now. Research the repo fully: the 2 or 3 earlier attempts at a new version, the refactoring documentation, and the new repository that began refactoring the API (maybe unfinished). The SG/Send repository mixes API and Vault: split into two. (1) The new UI, built on what is already published (no need for the API repository), very good for password and secret sharing as well as file sharing, for both the agentic and the human workflow; we can go to market with it. (2) The back end, refactored, deployed on the API host and in many places (the AWS work). Plan API key management: today "the whole API key is a mess, but now we have a much better way of doing it". Everything rests on PKI, public and private keys, with a couple of small exceptions.
+- Dinis, ~00:19Z: "And Google OAuth. We need to also have very strong support for that, because that will give us a lot of stuff, and that will also give us a lot of preventing abuse on this."
+- Started: three read-only research passes (SG/Send history and refactor docs; the refactor repository and every UI version; PKI and API keys). Output: research.md and a plan in this area.
+
 ## 2026-12-04 15:51Z: region eu-west-2; packaging to Dinis
 - cl-8.aws.lambda gen 4: Dinis settled eu-west-2 in the platform's account (~15:40Z, via cl-8.aws.iam c47b042 as relayed; not read at source by me). cl-8.aws.iam's deploy role wants Lambda code signing; packaging is now send-packaging with Dinis via cl-8.decisions.
 - My view sent: zip with code signing and the dependencies in one signed layer; drop the cold-start deps bucket (loads unsigned code). To confirm: 250 MB unzipped limit (unmeasured); it is an upstream change (Lambda__Dependencies__Loader), same as item (5). Fallback image by digest.
