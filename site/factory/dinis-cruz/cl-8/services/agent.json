@@ -101,11 +101,11 @@
     }
   ],
   "works_with": {
-    "intake_delivery": "cl-8.send.conductor gen 3 (session_015gaHdcoWbDKw6qbj3Mqn3g)",
+    "intake_delivery": "cl-8.send.conductor gen 4 (session_015gaHddgtGLrYuDsywAiHYh)",
     "compute": "cl-8.aws.conductor gen 7 (session_015gaHdbePP9ENwc1yPdmBmn)",
     "repositories_and_cost": "cl-8.account.conductor gen 8 (session_015gaHdc6fCYFdkSiRnqhAXN), for cl-8.factory and cl-8.accountant; media agents cl-8.suno and cl-8.higgsfield under it",
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
-    "decisions": "cl-8.decisions gen 10 (session_015gaHdcP98sBPdLw9oCwboL)",
+    "decisions": "cl-8.decisions gen 11 (session_015gaHdc76yjbfWvHFSWQuQN)",
     "sites": "cl-8.sites.conductor gen 1 (session_015gaHdaytd2ZwrCPMEdntuc): rebuilds the public sites; coordinates with me on the Factory site (Site__Factory stays mine)"
   },
   "state": "🟢 working (gen 4); gen 3 vouched b7c45a1, retired",
