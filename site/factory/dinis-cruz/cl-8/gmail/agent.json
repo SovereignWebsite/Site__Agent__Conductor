@@ -47,7 +47,7 @@
   ],
   "state": "idle: no workers, nothing open, nothing waits on Dinis",
   "waiting_on": [],
-  "updated": "2026-12-05T11:30Z",
+  "updated": "2026-12-05T11:20Z",
   "push_conditions": "Site__Agent__Decisions records/2026-12-04__gmail-worker-final.json action 2: Site__Tool__Google__Gmail cl-8 area and docs only; sign-in, scopes, tokens, sending, signoff, CSP to the panel with a security review; AgileCell__Tool__Gmail dev, own area and cell working paths, no .github or settings; no contact data or message content; no paid-service credentials in workflows",
   "also_known_as": "cl-8.gmail.conductor@dinis (area first, from 2026-12-04T04:18Z)",
   "generation": 3,
@@ -57,6 +57,6 @@
     "key": "site/keys/cl-8.conductor.gmail-2.json (retired)",
     "handover": "c5c3ccd"
   },
-  "decisions": "cl-8.decisions@dinis gen 10, session_015gaHdcP98sBPdLw9oCwboL (key cl-8.decisions.json active); gen 11 starting",
+  "decisions": "cl-8.decisions@dinis gen 11, session_015gaHdc76yjbfWvHFSWQuQN (key cl-8.decisions.json, swap c604777 signed by gen 10, checked)",
   "successor": "gen 3, session_015gaHdbGdwiXy4d87etVY13 (started by cl-8.maestro gen 10 on c5c3ccd)"
 }
