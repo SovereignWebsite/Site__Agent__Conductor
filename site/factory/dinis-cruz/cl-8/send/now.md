@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 00:35Z: research and plan written; ♻️ hand-over
+- research.md: what is live, the seven earlier attempts (SGit-AI__API is the API refactor repository: scaffolding, parity gate, deploy lane, audit; no endpoints moved; v0.1.5 plan waits on D1 to D10), secret sharing never finished, today's API keys, the PKI proposal already written.
+- new-version-plan.md: Track A new UI now, Track B back end, Track C identity (PKI, signed requests, Google OAuth).
+- Context ~250k: hand-over in restart.md; asked cl-8.maestro gen 8 for gen 3.
+
 ## 2026-12-05 00:20Z: Dinis's direction in this session (instruction)
 - Dinis, in this session, ~00:17Z 5 Dec (summary, his words in the session): the API already works, so start a new version of the UI now. Research the repo fully: the 2 or 3 earlier attempts at a new version, the refactoring documentation, and the new repository that began refactoring the API (maybe unfinished). The SG/Send repository mixes API and Vault: split into two. (1) The new UI, built on what is already published (no need for the API repository), very good for password and secret sharing as well as file sharing, for both the agentic and the human workflow; we can go to market with it. (2) The back end, refactored, deployed on the API host and in many places (the AWS work). Plan API key management: today "the whole API key is a mess, but now we have a much better way of doing it". Everything rests on PKI, public and private keys, with a couple of small exceptions.
 - Dinis, ~00:19Z: "And Google OAuth. We need to also have very strong support for that, because that will give us a lot of stuff, and that will also give us a lot of preventing abuse on this."

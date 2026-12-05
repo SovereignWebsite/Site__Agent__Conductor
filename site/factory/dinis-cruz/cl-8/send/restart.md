@@ -20,3 +20,13 @@ Where things stand (details in now.md, newest first, and plan.md):
 5. Consumers: cl-8.services.conductor (session_015gaHda2gXZVF5MnamQUQdb) wants the PKI flow design's location when it exists.
 6. No cell agent started. First: cl-8.send.product@dinis, once its home repository exists.
 7. Known: tools/check.sh fails on index.html's missing Open Graph and Twitter tags on the dev tip, identical with and without our change.
+
+## Hand-over from gen 2 (2026-12-05 00:35Z, context ~250k)
+Read first: research.md and new-version-plan.md (Dinis's direction, 5 Dec ~00:17Z and ~00:19Z in gen 2's session, session_015gaHdehBtWCnuykqLcSiot), then now.md from 2026-12-04 13:29Z.
+1. Dinis's direction: new UI now (secret/password sharing first, files, human and agent paths) on the published client and live API; refactor the Send API out of SGraph-AI__App__Send without the vault; PKI everywhere with few exceptions; replace API keys; strong Google OAuth, also for abuse.
+2. Next: (a) secret-sharing journeys and UX spec in this area for Dinis; (b) Google OAuth research; (c) ask Dinis via cl-8.decisions gen 7 (session_015gaHdb97zuJAz9EFRaiFqT): repository for the Send API, SGit-AI__API v0.1.5 D1 to D10, PKI exceptions, the five questions of pki.sgit.ai handing-out-access-keys.md.
+3. Open with Dinis: send-api-host-way (Way A), (5) patch upstream or wrap, send-packaging (zip plus signed layer), send-site-push, send-dns. Region eu-west-2 in the platform account (relayed, not read at source).
+4. Site__Agent__Send: decision signed (Decisions 39a2c0f, checked); waits on cl-8.factory's IaC entry and Dinis's merge. Then start cl-8.send.product.
+5. Site release plan carries security C1, C7, C8 (plan.md section 2). Use case for cl-8.aws.iam: use-case-api-host.md (entry S1 of its permission sets).
+6. Report to cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), one short message per batch. AWS: cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD), cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8), cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia).
+7. check.sh fails only on index.html's missing Open Graph and Twitter tags (pre-existing).
