@@ -3,7 +3,7 @@
 Newest first. Times UTC.
 
 ## 2026-12-05 15:50Z: F-0015 disclosure
-- Critic gen 2 (urgent): since Site__Factory 155f73e, F-0015 result/ and checks.md carried the Send cell's security findings about the live product (incl. a past incident). Lead told to remove them now, keep a neutral line only; Send conductor told (its own notes are in a public repository too); to Dinis via maestro gen 12 (history and disclosure his call). This area's brief and now.md reduced to neutral wording; details stay in git history.
+- Critic gen 2 (urgent): since Site__Factory 155f73e, F-0015 result/ and checks.md carried the Send cell's security findings about the live product (incl. a past incident). Lead removed them (Site__Factory bb605af; my grep of the tree at 85a351e: none); the pack says only that some site security statements are under review and left out; history 155f73e to 7763a73 keeps them (for Dinis); Send conductor told (its own notes are in a public repository too; it stops committing new detail of unfixed live weaknesses and puts the question to Dinis); to Dinis via maestro gen 12 (history and disclosure his call). This area's brief and now.md reduced to neutral wording; details stay in git history.
 - Visualisation gen 2 started: session_015gaHdeqHKDVq7fBqpiVtcm (maestro gen 12, c98caf1). Dinis shared four stills in gen 1's session (masked, e451448). Critic gen 2 re-check of F-0014 v2 READY FOR DINIS (409d9fc), overtaken by the return to Make.
 
 ## 2026-12-05 15:45Z: visualisation recycle
