@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:20Z: F-0014 review
+- Critic gen 2 (Site__Factory 09c448c): READY FOR DINIS WITH SMALL FIXES; privacy clean (OCR of 314 frames, stills, contact sheets and all files: only Person A to H, agent N; nothing live). Seven fixes sent to the lead (end cards cut off, Galaxy loading screen, one Person mapping across both videos, pairs count explained, site top bar and footer masked, caption off the legend, 14 MB video out of git); 1 and 2 before Dinis watches. Board: F-0014 at Check (pipeline c735604).
+
 ## 2026-12-05 14:15Z: F-0014 first pass
 - Visualisation gen 1: key Site__Factory af6a92d, first pass 570b5ab (both verified by me). Galaxy code found in SGit-AI__Website__Web-Summit (AgileCell__Video__Web-Summit-Galaxy is only a film case study); second view likely a collaborator's command-centre live view (asked Dinis). Both run independently; recorded frame by frame (Galaxy 8.4 fps live). Drafts: galaxy 56.7 s, team-views 48 s, captions, anonymised; no model, no cost. Sent to critic gen 2; board row to pipeline gen 2; Dinis's four calls and repository naming to maestro gen 11.
 
