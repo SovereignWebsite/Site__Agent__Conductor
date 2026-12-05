@@ -186,7 +186,7 @@
       "role": "security for the AWS site, first: user management on OAuth over AWS (rules, IAM, GitHub permissions), with cl-8.aws.iam; beside security.aws.a",
       "brief": "briefs/cl-8.aws.security.md (d330662)",
       "repos": "Site__Agent__AWS (agent repo, attached at creation), Site__Platform__AWS (push, to attach), Site__Platform__AWS__Roles (read)",
-      "state": "gen 5 started 12:29Z on briefs/cl-8.aws.security-gen-5.md (bb8f951); not yet checked. Gen 4 (hand-over c00bc5d) to be archived after the checks.",
+      "state": "gen 5 checked 12:33Z (key 9b18699 signing sha256:5a3773c8a3d18568, retired gen 4 57d5d23, joiner 7fa9fe1; good signatures by its key alone). Gen 4 archived 12:33Z. Next: iam gen 10 V1 to V5 build (after the attach), DNS draft 7, OAuth note draft 2, L10, L11, threat model.",
       "generations": [
         {
           "gen": 1,
@@ -228,14 +228,17 @@
           "retired": "dd0699e (gen 3 key, status retired)",
           "joiner": "61da7f5 (verify.mjs 0 failed)",
           "to": "2026-12-05T12:27Z",
-          "left": "about 227k tokens; hand-over and key superseded Site__Agent__AWS c00bc5d"
+          "left": "about 227k tokens; hand-over and key superseded Site__Agent__AWS c00bc5d; archived by conductor gen 8 12:33Z"
         },
         {
           "gen": 5,
           "session": "https://claude.ai/code/session_015gaHdbipHjKamFmxk5mvwe",
           "from": "2026-12-05T12:29Z",
           "started_by": "cl-8.conductor.aws gen 8",
-          "prompt": "briefs/cl-8.aws.security-gen-5.md (bb8f951)"
+          "prompt": "briefs/cl-8.aws.security-gen-5.md (bb8f951)",
+          "key": "9b18699 (signing sha256:5a3773c8a3d18568)",
+          "retired": "57d5d23",
+          "joiner": "7fa9fe1"
         }
       ]
     }
@@ -244,7 +247,7 @@
   "setup": "setup.json",
   "state": "gen 7 ♻️ at ~375k; hand-over at the top of now.md",
   "waiting_on": "parent is cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, started by gen 11); it starts my successor at depth 1",
-  "updated": "2026-12-05T12:32Z",
+  "updated": "2026-12-05T12:33Z",
   "successor": "gen 9, to be started by cl-8.maestro on a brief written by gen 8 at 250k",
   "generation": 8,
   "generations": [
