@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:24 parent now cl-8.maestro gen 13
+- Session_015gaHdeRjibrU8Y2JS4TZkA (key site/keys/cl-8.maestro-gen13.json in Site__Agent__Maestro names it); gen 12 archived. Context ~194k.
+
 ## 2026-12-05 12:02 parent now cl-8.maestro gen 12
 - Session_015gaHdeqbABeyUAz3Ef5d6b (key site/keys/cl-8.maestro-gen12.json in Site__Agent__Maestro names it); gen 11 archived. Context ~188k.
 
