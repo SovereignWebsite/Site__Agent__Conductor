@@ -77,7 +77,7 @@
   ],
   "takes_over": "the Send cell items from cl-8.tools.conductor (session_015gaHdcQvo9TB5PPeDBnKDE; its commit 22668b3 records the move); cl-8.tools.send was never started",
   "shares_with": "cl-8.aws.conductor (gen 6, session_015gaHdaRUybWW8v7yYExmCS; earlier gen 4 session_015gaHdcJPtHHKNwrCtitCpD): Lambdas, deploy, DNS, CI",
-  "state": "spec v0.2 and client v0.1.2 candidate ready for Dinis; cell of six working",
+  "state": "handing over (gen 3, ~373k): hand-over at the end of restart.md; gen 4 to be started by cl-8.maestro gen 9",
   "waiting_on": [
     {
       "what": "SovereignWebsite/Site__Agent__Send created: Dinis said yes (cl-8.factory session, event 64820d4e, 13:41:54Z); request IaC work/cl-8.factory-send 93f4de3",
@@ -112,7 +112,7 @@
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis gen 10, session_015gaHdcP98sBPdLw9oCwboL (acknowledged gen 3, Decisions 59e9249; key site/keys/cl-8.decisions.json, active, Site__Agent__Decisions b05af73; gens 1 to 9 retired). Records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json).",
-  "updated": "2026-12-05T11:01Z",
+  "updated": "2026-12-05T11:11Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
     "generation": 2,

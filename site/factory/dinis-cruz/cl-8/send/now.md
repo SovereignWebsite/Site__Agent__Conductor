@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:11Z: ♻️ hand-over
+- Maestro gen 9 asked (observability sweep 11:08Z: me ~373k, dev ~367k, qa unpushed work). Hand-over at the end of restart.md.
+
 ## 2026-12-05 11:01Z: maestro is gen 9
 - cl-8.maestro gen 9, session_015gaHdea23VXAc4HqXZWMDB, root (depth 0, started by Dinis); gen 8 archived. Checked: Site__Agent__Maestro site/keys/cl-8.maestro-gen9.json at 7c0c85f names that session (Agent cl-8.maestro-gen9@dinis). Report there; it starts my successor at depth 1.
 
