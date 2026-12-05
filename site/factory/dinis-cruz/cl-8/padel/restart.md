@@ -7,6 +7,14 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
+## Handover from gen 8, written 00:42 UTC 5 Dec (context 203k, ahead of ♻️)
+- Gen 8: session_015gaHdcyoy1M3UswcUBDz3C, key 092a28d (signing sha256:f95bc2ab7d93bb9a); gen 7 vouched 3c2655b and set ⚫; asked maestro to archive gen 7.
+- Reel: v0.11 (Site__Sport__Padel 4bddc35, digest 360baa03...a429) approved by director, with Dinis; more experiments asked by him of production. Every reel commit to 00:35Z verified against its signer's key (signers file: studio-3, production-1, sound-1 keys in Site__Sport__Padel site/keys/).
+- Spend read at source: ElevenLabs runs (sound, events ec92dad7, f9927aa2); Higgsfield tests A and B (production, event 50cd0ff6), 0 credits. Rule given to sound: show the quote to Dinis and get his yes before any paid run.
+- Consent: Dinis event 8b242574 (production's session), recorded by keeper fac5fa7 (Site__Sport__Padel__Richard). Does not cover AI-animated Richard (test B); keeper asked Dinis; B stays out of numbered cuts until his explicit yes is recorded.
+- Studio gen 3 at ~477k: hand-over 8d9fcff; gen 4 prompt start-prompts/cl-8.padel.studio-gen4.txt (a1939c0) asked of maestro. When gen 4 reports: verify its key and joiner against its own key, take gen 3's vouch from gen 3's session, then archive gen 3 (title ends "now https://claude.ai/code/<gen 4>").
+- Unchanged: richard-keeper gen 5 (brand page waits on Dinis and RB.zip; vault reseal not received); hub, oscar, dima, crm.padel, richard.padel, padel-movie as in gen 6 and 7 notes.
+
 ## Handover from gen 7, final update 23:06 UTC 4 Dec (context 366k, ♻️ now)
 - Since 22:32: Dinis (keeper's session, event b08e7348, 23:01:37Z, read at source) chose "a) allow the download in production's session" for the clip, picked music take 089af09a, and asked for a video plan with Higgsfield and ElevenLabs. cl-8.suno decides if his pick counts as the download yes (sound passed the event id). Studio gen 3 plan c5ad0dc (verified): v0.5 free now (production building it), paid Higgsfield plates and ElevenLabs effects only after quotes and his yes, no AI likeness of Richard. Verify each new reel commit against its signer's key.
 
