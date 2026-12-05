@@ -10,5 +10,5 @@ One line per item: id | what | owner | state (todo, doing, review, done, blocked
 | S-4 | Prove the secret flow end to end with client v0.1.1 against its in-memory API (send 1 view, info, receive, second receive refused, remove); no live calls | dev | review | reviews/2026-12-05__secret-sharing__dev.md, ../dev/s4/ |
 | S-5 | Test plan and acceptance tests for S-1 (section 10 and more) | qa | doing | qa/tests/secret-api.test.mjs |
 | S-6 | Threat model for S-1 (previewers, fragment leaks, friendly tokens, SRI and CSP, abuse) | security | doing | reviews/2026-12-05__secret-sharing__security.md |
-| S-7 | Personas and scripted journeys H1 to A3; walk them when S-4 runs | synthetic | doing | ../synthetic/ |
+| S-7 | Personas and scripted journeys H1 to A3; walk them when S-4 runs | synthetic | review (paper walk done; real walk next) | reviews/2026-12-05__secret-sharing__synthetic.md |
 | S-8 | Questions for Dinis from S-1 section 9, plus Send API repository, D1 to D10, PKI exceptions, access-key five questions | conductor | todo | via cl-8.decisions gen 10 |

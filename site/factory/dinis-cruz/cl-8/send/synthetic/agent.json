@@ -27,14 +27,26 @@
   "keys_held": "none but my own signing and sealing key; nothing to seal to cl-8.maestro",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and cell/)",
-    "read_by_clone": []
+    "read_by_clone": [
+      "SGit-AI/SGit-AI__Website__Send__API 1c9056b (client v0.1.1, in-memory API)",
+      "SGit-AI/SGit-AI__Website__Send 063bef9 (send.sgit.ai v0.1.4)"
+    ]
   },
   "items": [
-    {"id": "S-7", "what": "Personas and scripted journeys H1 to A3; walk them when S-4 runs", "state": "doing", "output": "personas.md, journeys.md; review cell/reviews/2026-12-05__secret-sharing__synthetic.md"}
+    {
+      "id": "S-7",
+      "what": "Personas and scripted journeys H1 to A3; walk them when S-4 runs",
+      "state": "review (paper walk); real walk waits on S-4",
+      "output": "personas.md, journeys.md; review cell/reviews/2026-12-05__secret-sharing__synthetic.md"
+    }
   ],
-  "state": "set up; S-7 in progress",
+  "state": "S-7 paper walk in review; waiting on S-4 for the real walk",
   "waiting_on": [
-    {"what": "S-4 (dev proves the flow against client v0.1.1 in-memory API) so I can walk the journeys for real", "who": "cl-8.send.dev@dinis", "since": "2026-12-05T01:15Z"}
+    {
+      "what": "S-4 (dev proves the flow against client v0.1.1 in-memory API) so I can walk the journeys for real",
+      "who": "cl-8.send.dev@dinis",
+      "since": "2026-12-05T01:15Z"
+    }
   ],
-  "updated": "2026-12-05T01:15Z"
+  "updated": "2026-12-05T01:19Z"
 }

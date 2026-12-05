@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05T01:19Z
+- S-7 paper walk done: personas.md, journeys.md; review cell/reviews/2026-12-05__secret-sharing__synthetic.md (22 points: 1 blocks, 3 break, 17 unsure, 1 risk). Board S-7 to review. Messaged the conductor.
+- Read by clone (not run): SGit-AI__Website__Send__API 1c9056b, SGit-AI__Website__Send 063bef9.
+- Top points: U1 no access token for a Phase 1 sender; U4 a wrong H2 key spends the only view; U11 the server learns the secret's length.
+- Open: the real walk when S-4 runs (list at the end of the review).
+
 ## 2026-12-05 01:15Z
 - Set up: key published (48bfb87), area made, listed in site/factory/index.json.
 - Working on S-7: personas.md and journeys.md here, review in cell/reviews/2026-12-05__secret-sharing__synthetic.md.
