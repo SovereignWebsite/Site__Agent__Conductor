@@ -52,12 +52,12 @@
       "release_candidate": "s9/v0.1.2/"
     }
   ],
-  "state": "S-4 and S-9 in review; v0.1.2 candidate built locally, waiting for review, the site push and Dinis",
+  "state": "v0.1.2 candidate (local 61fbbbe) cleared by architect, security and qa; waiting for send-site-push and Dinis",
   "waiting_on": [
     {
-      "what": "review of the v0.1.2 candidate (s9/v0.1.2/), then send-site-push and Dinis seeing that exact version before anything is pushed",
-      "who": "cl-8.send.architect@dinis, cl-8.send.conductor@dinis, Dinis",
-      "since": "2026-12-05T01:33Z"
+      "what": "publish the v0.1.2 candidate (s9/v0.1.2/, local 61fbbbe): push to SGit-AI__Website__Send__API (send-site-push) and Dinis seeing this exact version",
+      "who": "Dinis, via cl-8.send.conductor@dinis",
+      "since": "2026-12-05T01:43Z"
     },
     {
       "what": "running SG/Send's User Lambda locally (in memory, 127.0.0.1) to check server-real.mjs against the real routes: refused by this session's permission check",
@@ -66,5 +66,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
-  "updated": "2026-12-05T01:42Z"
+  "updated": "2026-12-05T01:44Z"
 }

@@ -27,3 +27,7 @@
 
 2026-12-05T01:42Z
 - Plan 2.5a secret link mark applied (local 61fbbbe, not pushed); 59 of 59, gate passes. Sent to qa and security for the final re-check.
+
+2026-12-05T01:44Z
+- v0.1.2 candidate cleared by all three reviewers: architect (2f6172f), security (a364382, no open findings), qa (8ed37b4: 59 of 59, its suites 53 of 54 with 1 n/a; send.sgraph.ai v0.4.0 reads #s1/ as id "s1", 404, no download). qa M1 (#s1%2F or #S1/ get the file path's unknown message, nothing spent) is wording for the designer; no client change, as the architect asked (plan 4b).
+- Waiting: send-site-push and Dinis to publish; S-14 (local run of the real User Lambda) for Dinis.
