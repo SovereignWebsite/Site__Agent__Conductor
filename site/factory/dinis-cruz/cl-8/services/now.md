@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:35Z: F-0002 ready for Dinis; maestro gen 13
+- Critic gen 3: F-0002 light check df7ebfa, fixes by the owner (61b25a9, no model call), re-check df3f292: READY FOR DINIS (media-before-sign-off and replicate try remain). Nine AI images live before sign-off: with Dinis.
+- Maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA, key f16f5d8) took over; sent it the facts of F-0002's unquoted paid runs. Pipeline gen 3 swept the board to owners' files (bc68a87, c8d874c).
+- Ready for Dinis: F-0001 (e74a7f7), F-0002, F-0015 v1 (e99faf5), F-0013 v2 (music), and the earlier Sign-off items.
+
 ## 2026-12-05 16:30Z: F-0002 on eight phases; an unquoted paid run
 - Critic gen 3 tried F-0001's replicate.md in a fresh clone: replicates (22f581c); two wording points for the owner. F-0001 exact version for Dinis: Site__Factory e74a7f7.
 - Infographic 167651c, 3e92bd8: F-0002 page, SVG and meta on the eight phases; back to Check. It also re-ran two AI image models via OpenRouter without a quote: US$0.5078 (F-0002 total US$1.6056). Reminded: no paid run without a quote and Dinis's yes or a signed record; told Dinis via maestro gen 12.
