@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:15Z: successors set up
+- critic gen 2: key Site__Factory 200818d (sha256:bbe929b1ce3fb329); research gen 3: 407df7c (Dinis has not answered gen 2's four questions; F-0011 "checking"); examples gen 2: 904bd58, harvest now trig_01JbxjMTM4o2whtXGPkSF2qc (19:17 UTC), gen 1 to disable trig_01AkpEFU6hq77ZDpLQvwND8v. Each sent to its predecessor to vouch.
+- Pipeline 598a43d and 00b66b3: every Asked cell a neutral summary, quoted spans "(words withheld)", flow.md and now.md quotes paraphrased; live check 0 hits on 20+ phrases and names. request.json "words" of F-0006 to F-0010, F-0012 stay in the public repository (not rendered): for Dinis whether to redact the files too.
+
 ## 2026-12-05 13:12Z: four sessions started by maestro gen 10
 - critic gen 2 session_015gaHdazqvNRmVJ1oUdVydu (69c8bce); research gen 3 session_015gaHddk3WXDqi7BESApoqw (c320876); examples gen 2 session_015gaHda9Rpmc85jrSVQqsNx (74aa43a); visualisation gen 1 (F-0014) session_015gaHdarNghcMS2WabocXRB (5136116). Starts reported to cl-8.decisions. Old generations vouch, then the maestro archives them.
 
