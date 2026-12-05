@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:10Z: sites cell
+- cl-8.maestro gen 9: Dinis (~11:07Z) asked for a sites cell to rebuild the public sites so they sell the services (brief Site__Agent__Maestro eda28a7); cl-8.sites.conductor gen 1 started (session_015gaHdaytd2ZwrCPMEdntuc). Site__Factory stays mine. Sent it the live site, the F-items worth showing (all behind Dinis's sign-off), the in-flight ones, and the rules (no names, no prices, nothing public before his yes).
+
 ## 2026-12-05 12:05Z: F-0013 record and board
 - Signed record Site__Agent__Decisions e1eca74, records/2026-12-05__audiogenius-public-material-only.json: .sig verifies against site/keys/cl-8.decisions.json (checked by me); authority dinis-direct (event 051623b1, 11:00:40Z, read at source by decisions). In force: her public website material only. It is his direction, not her own recorded consent; face, voice and how long open; captions only, no likeness. Passed to audiogenius.
 - Pipeline 722d078: board row audiogenius-reel (making), founder not named on the board; 20 items. Left as is.
