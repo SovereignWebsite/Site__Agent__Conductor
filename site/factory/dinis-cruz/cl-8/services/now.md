@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:10Z: F-0015 v1 ready pending critic confirm
+- Sgsend e99faf5: closing quote backed by a production screenshot (v0.28.0). Ready for Dinis once critic gen 3 confirms. His four calls (footer company and missing terms/privacy; security statements under review; history 155f73e to 7763a73; £5 in the video) sent via maestro gen 12.
+
 ## 2026-12-05 16:05Z: critic recycle
 - Critic gen 2 07fc241: F-0015 ready for Dinis once the closing quote is a production one (it is only in the rejected dev take); F-0014 still's file name carries a third person's first name: to rename (both passed on). At ~245k: hand-over Site__Factory 1feb1e1, brief-critic-3.md; start asked of maestro gen 12. Queue: F-0015 quote confirm, F-0014 next version, F-0001, F-0002, replicate tries F-0011 and F-0003, F-0003 deck, contact sweep, F-0013 music.
 
