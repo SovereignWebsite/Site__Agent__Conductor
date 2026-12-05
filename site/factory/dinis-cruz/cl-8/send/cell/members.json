@@ -67,14 +67,14 @@
       "role": "synthetic",
       "agent": "cl-8.send.synthetic@dinis",
       "generation": 1,
-      "state": "started 01:14Z by cl-8.maestro gen 8; key commit pending",
+      "state": "set up; S-7 doing",
       "session": "https://claude.ai/code/session_015gaHdcZRGPPKaPF78xRGbZ",
-      "key": null,
+      "key": "site/keys/cl-8.send.synthetic.json (48bfb87; it and 570e5e3 verified against that key alone by the conductor, 01:17Z)",
       "area": "site/factory/dinis-cruz/cl-8/send/synthetic/",
       "start_prompt": "starts/cl-8.send.synthetic.md",
       "borrowed_from": null
     }
   ],
   "note": "The conductor's session is at lineage depth 8 and cannot start sessions; cl-8.maestro gen 8 starts and archives members on the conductor's request (started all six on e53d1be, 01:14Z).",
-  "updated": "2026-12-05T01:16Z"
+  "updated": "2026-12-05T01:17Z"
 }
