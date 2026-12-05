@@ -15,3 +15,4 @@
 
 ## 2026-12-05T01:30Z
 - S-9: dev prototype folded in (section 4a); re-ran it, 13 of 13 on both servers. Open: local run of the real User Lambda needs a person (dev session permission).
+- 01:34Z: read dev's v0.1.2 build (6770a48), recorded in plan section 4b; S-9 ready for the conductor.
