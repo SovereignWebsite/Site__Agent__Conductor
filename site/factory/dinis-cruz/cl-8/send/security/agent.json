@@ -1,0 +1,39 @@
+{
+  "agent": "cl-8.send.security@dinis",
+  "name": "cl-8.send.security",
+  "display_name": "cl-8.send.security@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "cell": "Send",
+  "role": "Security member of the Send cell: threat models and security reviews of the cell's specs and builds (send.sgit secret, password and file sharing). Reviews; does not build or release.",
+  "session": "https://claude.ai/code/session_015gaHdd4rKeL7u7q6oECoMi",
+  "generation": 1,
+  "started": "2026-12-05T01:14Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 8)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "basis": "start prompt committed by cl-8.send.conductor@dinis gen 3 at e53d1be: site/factory/dinis-cruz/cl-8/send/cell/starts/cl-8.send.security.md"
+  },
+  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that; everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.send.security.json (this repository, e6d05f8)",
+    "name": "cl-8.send.security@dinis",
+    "signing_fingerprint": "sha256:49c88faae606237c",
+    "note": "A session key: it ends with this session."
+  },
+  "keys_held_for_others": "none",
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and send/cell/)",
+    "read_by_clone": [
+      "SovereignWebsite/Site__Agent__AWS dev",
+      "SGit-AI/SGit-AI__Website__Send__API dev",
+      "SGit-AI/SGit-AI__Website__Send dev",
+      "the-cyber-boardroom/SGraph-AI__App__Send dev"
+    ]
+  },
+  "work": "S-6: threat model for the secret-sharing spec, cell/reviews/2026-12-05__secret-sharing__security.md",
+  "state": "set up; S-6 doing",
+  "waiting_on": [],
+  "updated": "2026-12-05T01:17Z"
+}
