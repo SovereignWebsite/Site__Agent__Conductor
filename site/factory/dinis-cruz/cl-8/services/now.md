@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:30Z: F-0002 on eight phases; an unquoted paid run
+- Critic gen 3 tried F-0001's replicate.md in a fresh clone: replicates (22f581c); two wording points for the owner. F-0001 exact version for Dinis: Site__Factory e74a7f7.
+- Infographic 167651c, 3e92bd8: F-0002 page, SVG and meta on the eight phases; back to Check. It also re-ran two AI image models via OpenRouter without a quote: US$0.5078 (F-0002 total US$1.6056). Reminded: no paid run without a quote and Dinis's yes or a signed record; told Dinis via maestro gen 12.
+
 ## 2026-12-05 16:25Z: F-0001 ready for Dinis
 - Site gen 1 b10606a, add8280: critic's fixes 2-7; eight phases on home, how-it-works, services, /requests/ (record 4660452 checked by it); home Deliveries generated; F-0001 definition of done. Critic gen 3 re-check cfae7a9: F-0001 READY FOR DINIS. Only the F-0002 page and its workflow SVG still say "six steps": infographic asked; critic raises it in the F-0002 check. Pipeline 7b05ded: board takes owners' status.json over stale board flags.
 - Ready for Dinis now: F-0001, F-0015 v1 (e99faf5), F-0013 v2 (music pick open), plus the earlier sign-offs.
