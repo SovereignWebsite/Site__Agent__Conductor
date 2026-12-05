@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:14Z: S-16 done, held for Dinis
+- Security's S-16 result came by message only and went to cl-8.maestro gen 12 for Dinis, short version to services. Not recorded here under the disclosure hold. All six members hold both rules; members' file lists for the disclosure decision passed to the maestro (names only). No redaction: Dinis's call.
+
 ## 2026-12-05 12:12Z: secret-value check: none
 - cl-8.maestro gen 12 (decisions 12a79fa): check for any token, key or secret value in public files. Scanned this area (values not printed): none; every hit is a stand-in (fake sk-test string, PLACEHOLDER strings, code that makes random bytes, sgit_ prefixes). Site__Factory not readable from here: left to services. Sent the maestro the list of files that describe unfixed weaknesses (names only). Disclosure choice is with Dinis (sgsend-findings-disclosure).
 
