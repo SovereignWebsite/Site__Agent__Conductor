@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:35Z: redaction denylist; production studio record
+- Site gen 1 6bfe865: tools/redact.mjs hashes 10-word windows of removed text into team/site/redacted-phrases.txt (hashes only); tools/check.mjs fails any page containing one. Loaded with the F-0013 brief, original words and words_2 (581 hashes); live and repo scan clean. Next redaction: run tools/redact.mjs with the text in a file outside the repo, then delete it.
+- cl-8.decisions gen 11 signed records/2026-12-05__production-studio-site.json (fc0b9a9; Dinis 11:20:47Z, maestro gen 10's session).
+
 ## 2026-12-05 13:30Z: production studio; F-0015 facts
 - Maestro gen 10 relayed Dinis (~11:22Z, verbatim Site__Agent__Maestro a8d2bb2): a production studio view of every deliverable, fixed locked-in phases, feedback lane, end state (delivered, signed off, wrapped up), new version for later changes; per deliverable: website, repository, look, definition of done. I own it; asked pipeline gen 1 for a proposal first (phases with entry and exit tests, done and wrap-up templates, F-0001 to F-0015 placed, private place for the feedback lane). Sites cell shapes the look later.
 - cl-8.send.conductor gen 4's F-0015 facts (not live: secret sharing, prices, PKI/OAuth/API refactor; live weaknesses to never deny) added as an addendum to brief-sgsend.md; to the lead when it starts.
