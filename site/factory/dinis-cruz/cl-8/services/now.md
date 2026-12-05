@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:30Z: Send cell fact check
+- cl-8.send.conductor gen 4: fact check sent to sgsend ~11:31Z (its now.md fb42459). Correction: the "Secret" tab on send.sgraph.ai is live (view spent on page load); only the new send.sgit.ai version is not. sgit send/share examples unverified (only 0.27.0 pki commands checked). Brief addendum point 1 corrected.
+
 ## 2026-12-05 14:25Z: F-0015 pack v1
 - Sgsend (Site__Factory dc8d37a): demo.mp4 65 s from real recordings on production v0.28.0, captions, Made by AI label, 0 credits; feature-list (43 sourced claims), buy-today, flows, making-of; no seller in result/, no price in video; 4 test vaults made and deleted, secrets blurred, token scan 0 hits. Sent by the lead to critic gen 2. Send cell fact check (asked 11:28Z) chased, with the "Secret" tab and sgit examples. Six calls to Dinis via maestro gen 11 (seller, counsel's plain-words point, £5 Starter Pack, two site lines, sgit examples, repository naming).
 
