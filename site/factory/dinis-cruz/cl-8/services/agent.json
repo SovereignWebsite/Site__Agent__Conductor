@@ -77,9 +77,9 @@
     },
     {
       "agent": "cl-8.services.research@dinis",
-      "generation": 3,
-      "session": "https://claude.ai/code/session_015gaHddk3WXDqi7BESApoqw",
-      "work": "F-0011 B2B engine-room briefing (gen 3 started 11:19Z 5 Dec; predecessor vouches)"
+      "generation": 4,
+      "session": "https://claude.ai/code/session_015gaHddwhW44AdfrWk9qJ1C",
+      "work": "F-0003 (at Check), F-0011 (Sign-off; Dinis's four questions in gen 2's session); gen 4 on 9c71b86"
     },
     {
       "agent": "cl-8.services.bookvault@dinis",
