@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:20Z: F-0015 opened (SG/Send go-to-market)
+- Maestro gen 10 relayed Dinis (~11:20Z, verbatim Site__Agent__Maestro 912092f): capture SG/Send's features and what people can buy today (https://dev.send.sgraph.ai/en-gb/), using it in action with the environment's SG_SEND_ACCESS_TOKEN, for going to market; new website later. Opened as F-0015; start prompt brief-sgsend.md; facts checked with cl-8.send.conductor gen 4.
+- Research gen 2 vouched gen 3 (cc66b95) and retired.
+
 ## 2026-12-05 13:15Z: successors set up
 - critic gen 2: key Site__Factory 200818d (sha256:bbe929b1ce3fb329); research gen 3: 407df7c (Dinis has not answered gen 2's four questions; F-0011 "checking"); examples gen 2: 904bd58, harvest now trig_01JbxjMTM4o2whtXGPkSF2qc (19:17 UTC), gen 1 to disable trig_01AkpEFU6hq77ZDpLQvwND8v. Each sent to its predecessor to vouch.
 - Pipeline 598a43d and 00b66b3: every Asked cell a neutral summary, quoted spans "(words withheld)", flow.md and now.md quotes paraphrased; live check 0 hits on 20+ phrases and names. request.json "words" of F-0006 to F-0010, F-0012 stay in the public repository (not rendered): for Dinis whether to redact the files too.
