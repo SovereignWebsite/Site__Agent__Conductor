@@ -1,5 +1,7 @@
 # Restart: how a new session of cl-8.services.conductor takes over
 
+**Contact address (Dinis, 5 Dec ~11:48Z, in cl-8.sites.conductor's session; Site__Agent__Maestro CLAUDE.md dc16661):** every public contact link or call to action on any site or deliverable uses agent@riskmandate.ai, labelled "Contact us" for now; it is the only address monitored and wired.
+
 Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successors are started by cl-8.maestro (now gen 11, session_015gaHda4X9yGgV1LiWZvAWs; successors start at depth 1 and can start sessions). Read this whole file first.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.services.conductor-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, trailers `Agent:` (the name in your key file) and `Claude-Session:`. The outgoing generation vouches for it.

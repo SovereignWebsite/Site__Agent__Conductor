@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 14:40Z: contact address rule
+- Dinis (~11:48Z, sites' session; Maestro CLAUDE.md dc16661): every public contact link or call to action uses agent@riskmandate.ai, "Contact us". Put at the top of restart.md and role.md; site gen 1 asked to put it at the top of Site__Factory CLAUDE.md and apply it to the Factory site; every cell agent told.
+
 ## 2026-12-05 14:35Z: F-0015 v1 for review
 - Sgsend 6db2b81 (Send cell's check applied) is the version for review; critic told. New for Dinis: SG/Send's live security page says IPs are hashed with a daily rotating salt, the Send cell found them unsalted in the transfer code (S-F11); the pack does not repeat the claim; to Dinis via maestro gen 11 and to counsel gen 6. £5 Starter Pack now a sourced site claim in buy-today.md; no price in the video until Dinis says.
 
