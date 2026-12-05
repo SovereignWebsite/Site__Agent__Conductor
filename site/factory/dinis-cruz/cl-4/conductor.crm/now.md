@@ -2,6 +2,15 @@
 
 Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your session"). Replaces cl-1.conductor.crm (account 1, near its limit) and a first cl-4 conductor session whose add_repo was refused.
 
+## 5 Dec 2026, 15:30 UTC: the CRM cell moves from cl-8 to cl-4
+
+- Dinis, in cl-4.maestro's session about 15:22 UTC, word for word: "yes, move the CRM cell from cl-8 to here". Account 8 is on hold. I am the CRM cell's only conductor; cl-4.crm.keeper is the one keeper, which settles C12.
+- Read at source: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/ and Site__Agent__CRM account-cl-8/. Live cl-8 workers were keeper gen 4, vault-share gen 4 and email gen 3, all idle. cl-8.maestro stands them down (push, leaver record, retire key, archive).
+- Started in my cell, no refusal: cl-4.crm.email (session_015gaHdbc2kiHKfep88ZAMua) and cl-4.crm.vault-share (session_015gaHdaFhrm4c9kLGUrzetN), each briefed from its predecessor's records.
+- crm.padel not started: signed record 2026-12-04__padel-agents-parent-final moved it to cl-8.padel.conductor. Told cl-4.maestro.
+- Dinis (~15:35 UTC, via cl-4.maestro): cl-4.crm.design-agencies (gen 1), session_015gaHdaZQyQX9oSEkJncimd, started; it joins, then waits for his brief in its own session.
+- Title protocol: I am "🟢 ▶️ 🧭 cl-4.crm.conductor@dinis"; every cell agent told to set its own title the same way.
+
 ## 4 Dec 2026, 08:55 UTC: two keepers on Site__Tool__CRM dev
 
 - cl-4.crm.keeper reported, and I checked: since 3 Dec 18:56 UTC a cl-8 CRM cell (cl-8.crm.keeper and keeper-2, vault-share and vault-share-2, email) has landed 36 commits on dev, last e7f62ca at 04:54 UTC.
