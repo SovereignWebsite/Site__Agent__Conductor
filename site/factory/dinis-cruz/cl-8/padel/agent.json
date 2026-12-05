@@ -10,7 +10,7 @@
   "started": "2026-12-04T23:05Z",
   "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), predecessor gen 8 session_015gaHdcyoy1M3UswcUBDz3C at 319k",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel.conductor.md",
-  "reports_to": "cl-8.maestro@dinis (gen 10, session_015gaHddiUFxstPbF6ZtXsTS, key Site__Agent__Maestro 9258a51, signs as cl-8.maestro-gen10@dinis; depth 1)",
+  "reports_to": "cl-8.maestro@dinis (gen 11, session_015gaHda4X9yGgV1LiWZvAWs, key Site__Agent__Maestro 1b250b0, signs as cl-8.maestro-gen11@dinis)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": "site/keys/cl-8.padel.conductor-9.json (commit b944809, signing sha256:b70f753308afdd60), signs as cl-8.padel.conductor-9@dinis",
   "repositories": {
