@@ -112,3 +112,19 @@ So:
 7. Section 8: Phase 1 can use v0.1.1 with the three conventions; v0.1.2 owns them, adds the sealed link shape, and brings the in-memory server in line with the API.
 8. Section 9: add "who may create secrets in the first release" (section 5).
 9. Section 10: add "a secret's `info.file_size_bytes` and `content_type_hint` do not reveal its length or that it is a secret"; and "two Reveals at once" as a known limit until Track B.
+
+## 10. F5 (from dev's S-4 review): a wrong key spends the view
+Added ~01:25Z at the conductor's request (cell/messages/2026-12-05T0120Z__conductor__architect-security__dev-f5.md). Dev's F1 to F4 agree with my section 2 and section 3 (state table, in-memory differences); I add nothing to them.
+
+The problem is real (dev proved it; it follows from `receive()`, `send-transfers.js` 161 to 174: download, then decrypt). Only H2 has it: in H1 the key comes with the link, and a wrong friendly token derives another id (404, nothing spent).
+
+**A check value fits Phase 1 with no new field and no server change: make the transfer id the check value.** The API already accepts a client-chosen `transfer_id` (`^[a-f0-9]{12}$`, unique, 409 if taken; Transfer__Service.py 44, 64 to 68), and the client already sends one for friendly tokens. For H2:
+- sender: draw the random key as now; set `transfer_id = first 12 hex of SHA-256("send.sgit.ai/h2-id/v1" || key bytes)`; on 409 (practically never), draw a new key;
+- recipient: before Reveal, compute the same from the typed key; if it does not equal the id in the link, refuse ("this key does not match this secret") and download nothing.
+`send()` in v0.1.1 sets `transferId` only for friendly tokens, so the page calls the low-level `create`, `upload`, `complete` itself (all exported), or v0.1.2 adds an option. No API change either way.
+
+Why it is safe where the friendly-token id is not (section 4): the key here is 32 random bytes, so 48 bits of its hash give an attacker no route to the key; the friendly token has only about 30 bits, which is what made its id invertible. The domain-separation prefix keeps this hash from equalling any other use of the key. What it does give anyone holding the id: a way to test a guessed key offline, which is worthless against 256 bits. For security (S-6) to confirm.
+
+Alternatives, weaker: a check value in `content_type_hint` (stored and returned by `info`, but it marks the transfer as a secret, against convention 1); a server-side check (a Track B change, needs the key's hash at the server, no gain over the above). Whatever is chosen, the page should also check the key's shape first (43 base64url characters, `isKeyString`), as dev says, and the H2 screen should say that a wrong key is refused before anything is spent.
+
+Ids made this way and random ids look the same to the server (12 hex either way), so H2 transfers are not marked by it.

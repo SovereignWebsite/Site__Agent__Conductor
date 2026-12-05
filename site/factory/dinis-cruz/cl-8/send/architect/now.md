@@ -8,3 +8,4 @@
 - S-2 written: ../cell/reviews/2026-12-05__secret-sharing__architect.md; board line set to review; message to the conductor in ../cell/messages/.
 - Open: nothing assigned beyond S-2. Waiting for the conductor to fold the review into the spec, or for questions on it.
 - Noted to the conductor: dev fails tools/check.sh link previews on site/index.html (no OG tags since ca1ebfd), not my area.
+- 01:26Z: F5 (dev) covered in review section 10; message to the conductor.
