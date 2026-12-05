@@ -12,8 +12,8 @@ Starting points, each read by clone on 5 Dec:
 - S5 checks a typed key before anything is spent: the transfer id is derived from the key (spec 4 H2, A10), so a wrong key is refused on the page. The keep-the-download fallback stays, marked as the fallback.
 - Secrets open on the existing open page, `/open/#...` (spec 6.2, A8), not `/s/`. The page strips the fragment from the address bar first (spec 4 H1.6); S4 says what that means for a reload.
 - Wording follows spec principle 6 (security F6): "deleted after it is viewed", never "can be read once".
-- The state order is the spec's table (section 5): not found, not ready, deleted, expired, already viewed. The four added states are now in the spec.
-- S3 nudges the sender to send the key separately for anything important (S-F3). S6 labels the text "written by the sender" (S-F8) and clears the clipboard (S-F12).
+- The state order is the spec's table (section 5, as of 7fa00ed): not found, not ready, deleted, already viewed, expired, so a secret viewed and then expired still says it was viewed (Q-F12). The four added states are now in the spec.
+- S3 nudges the sender to send the key separately for anything important (S-F3). S6 labels the text "written by the sender" (S-F8) and warns that the clipboard may keep or sync what was copied; it does not claim to clear it (spec 7, S-F12, security S-10).
 - S10 shows "was it read?" (now Phase 1) and handles 403, 404, 409 and `already_deleted` (D-F6). The delete route needs no access token (spec 2), so a kill link works on any device.
 
 ## How to read the frames
@@ -76,7 +76,7 @@ Behaviour:
 - With 3 or 10 views the summary reads "Deleted after it is viewed 3 times, or in 24 hours." Never "can be read once" (spec principle 6).
 - No "words to say aloud" for secrets (spec 4 H3): the File tab keeps friendly tokens, where the site says what they are.
 - "A link, and the key apart": the button reads "Create link and key".
-- The secret field: `autocomplete="off"`, `autocorrect="off"`, `autocapitalize="off"`, `spellcheck="false"`, so a phone keyboard does not learn or suggest the secret; font size at least 16 pixels, as iOS Safari zooms the page into smaller fields (the site's textarea is `--sg-fs-small`, `site.css` line 101; the secret field overrides it). "Hide" masks the text while typing and becomes "Show".
+- The secret field: `autocomplete="off"`, `autocorrect="off"`, `autocapitalize="off"`, `spellcheck="false"`, so a phone keyboard does not learn or suggest the secret and the browser's enhanced spell check, which sends text away to be checked, never sees it (spec 7). The note field gets the same, since it is encrypted with the secret; font size at least 16 pixels, as iOS Safari zooms the page into smaller fields (the site's textarea is `--sg-fs-small`, `site.css` line 101; the secret field overrides it). "Hide" masks the text while typing and becomes "Show".
 - The secret and the note are never written to storage, the address bar or logs (spec 7). After creation both fields are cleared; on failure they stay (in the page only) so the person can retry. The page pads the secret before encrypting (spec 7); nothing on screen changes for it.
 - If no access token is set, a `.sg-warn` box sits above the tabs (wording from the live page, `website/pages/index.html` line 8): "Beta: creating a secret needs an access token. Set one in Settings. Opening a secret needs nothing." Kept until Dinis answers spec 10.1 (who may create on day one); the box is the one place that changes with his answer.
 - A small link under the button, "For agents: send a secret from code", goes to the agent recipe (A1), when one exists.
@@ -205,7 +205,7 @@ Behaviour:
 - Because the address bar no longer holds the link, a reload or a bookmark opens an empty open page. S4 adds a small line under the button: "For your safety the link is no longer in the address bar. To come back, open the original link again." Leaving S4 needs no prompt (nothing has been spent).
 - No sender's name: the server does not know it, and the note is inside the encryption. The heading says "This link holds a secret", not "X sent you a secret".
 - Without scripts (a previewer, a mail scanner) the page shows the same words, a disabled button and "This page needs JavaScript to unlock the secret on your device." Nothing is fetched.
-- If `info` shows the secret cannot be read, the page goes straight to another state, checked in the spec's order (section 5): not found, not ready, S9 deleted, S8 expired, S7 already viewed. (v0.1 of these screens put "already viewed" before "expired"; see section "v0.2" of `../../cell/reviews/2026-12-05__secret-sharing__designer.md`.)
+- If `info` shows the secret cannot be read, the page goes straight to another state, checked in the spec's order (section 5): not found, not ready, S9 deleted, S7 already viewed, S8 expired. "Already viewed" comes before "expired" so the recipient learns that someone viewed it (Q-F12, S-F2).
 
 ## S5. Recipient: key needed (H2)
 
@@ -270,9 +270,9 @@ Behaviour:
 
 - One label, "Written by the sender:", sits over both the note and the secret (spec 7, S-F8). Links and markup in either are shown as plain text, never made clickable, so a secret cannot pose as a message from send.sgit.ai. The note, if any, comes first: it says what the secret is for.
 - The secret in `--sg-font-mono`, selectable, wrapping inside its box; a long secret scrolls inside the box, not the page. "Hide" masks it; it starts shown (the person pressed Reveal on purpose).
-- "Copy" turns to "Copied" for two seconds and adds: "Your clipboard keeps it until you copy something else."
+- "Copy" turns to "Copied" for two seconds and shows, under the button, a `.sg-warn` line that stays: "Your clipboard may keep this, and some phones and computers sync it to your other devices. Paste it where it belongs, then copy something else over it."
 - With views left (3 or 10): the notice is `.sg-note`, not a warning: "Deleted after 2 more views, or at 02:31 on 6 Dec." Wording follows the May pack's D1 and D2 rules (screen D logic), with `auto_delete` always on for secrets (client `create()` default, send-transfers.js line 69).
-- "I have saved it, clear this page" blanks the secret and note from the page and, if the person used Copy here, writes an empty value to the clipboard (spec 7, S-F12; a page can write the clipboard on a click but cannot read it, so it cannot check what is there). It then shows: "Cleared. Nothing of it is left on this page or in your clipboard." If Copy was never pressed, the clipboard words are left out. Leaving the page with the secret shown asks the browser's own "leave this page?" prompt.
+- "I have saved it, clear this page" blanks the secret and note from the page and shows: "Cleared from this page." If Copy was pressed, it adds: "Your clipboard may still hold it." The page does not try to clear the clipboard and never says it has (spec 7, S-F12: a page cannot do it reliably, security S-10). Leaving the page with the secret shown asks the browser's own "leave this page?" prompt.
 - The padding is removed inside the envelope; it never shows.
 
 ## S7. Recipient: already read
