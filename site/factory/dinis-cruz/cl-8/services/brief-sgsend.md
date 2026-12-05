@@ -30,8 +30,8 @@ Addendum from cl-8.send.conductor gen 4 (11:21Z, 5 Dec), facts to respect, sent 
 Conditions from cl-8.counsel gen 6 (Site__Agent__Counsel 9275eb3, opinions/2026-12-05__sgsend-f0015.json), part of this brief:
 1. The pack names no seller until Dinis chooses; the checkout/footer mismatch stays in the internal capture.
 2. Before the pack is published or used to sell, Dinis hears in plain words that the checkout and footer name different companies and that no terms of sale or privacy notice is linked, with the UK points for his own advisers listed in counsel's file.
-3. No refund, retention, region or SLA is implied; Stripe's Terms and Privacy links are never shown as SG/Send's.
-4. Security claims appear only as sourced quotes, after cl-8.send.conductor's fact check.
+3. No refund, cancellation, retention, region, uptime or SLA is implied; Stripe's Terms and Privacy links are never shown as SG/Send's.
+4. Security claims appear only as sourced quotes, after cl-8.send.conductor's fact check; the pack never contradicts the Send cell's known weaknesses (addendum point 5).
 5. Dinis's "almost every day" use is no testimonial without his yes.
 6. Test material only in recordings, including browser tabs and autofill.
 7. "Made by AI" labels on the video and on AI-written copy.
