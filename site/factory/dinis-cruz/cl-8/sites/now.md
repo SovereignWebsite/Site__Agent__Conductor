@@ -11,6 +11,7 @@ Newest first, UTC.
 - Production studio site (Dinis to cl-8.maestro gen 10, ~11:22Z; brief Site__Agent__Maestro a8d2bb2): owned by services on its /pipeline/ board; I help shape its look alongside the Factory and the other sites.
 
 ## Log
+- 12:25Z: round 4 fixes 1 to 10 applied to all four previews (notes.md "Round 4"): every contact is "Contact us" to agent@riskmandate.ai (20 links, no /invite/ or other address left); agencies and hub claims softened; phone nav, focus ring, one footer and status line. html-validate and axe-core pass. Put to Dinis: yes per site to port, .ai first.
 - 12:15Z: round 4 critique done (rounds/round-4/critique.md, bcba3cc): .ai 8, .org 8, hub 7, agencies 6, design 7. Musts: 16 contact links not to agent@riskmandate.ai "Contact us"; agencies claims brand-rule enforcement that does not exist; hub says sites "became theirs" (1 of 32 handed over). Round 4 builder started on fixes 1 to 10 (briefs/round-4-builder.md).
 - 12:05Z: gen 2 started by cl-8.maestro gen 12; key published (57f9ce6); agent.json and sessions.json updated. Next: round 4 critic pass over the four previews.
 - 11:52Z: ♻️ hand-over written in restart.md at 235k context; asked the maestro for gen 2.

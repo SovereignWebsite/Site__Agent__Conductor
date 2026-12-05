@@ -94,3 +94,42 @@ On these files: html-validate passed for every preview page; axe-core passed on 
 1. The agencies call to action goes to `/invite/` as briefed, but that page is written for one person asking for their own site ("Yes, make mine"). Should agencies have their own request page, or a line on `/invite/`?
 2. May the .org lead with the vault as half of the pattern while no hub site publishes a vault yet? I kept the diagram as the pattern and put the facts in the examples.
 3. Brand rules: should they live in `policy/abp.json` (enforced) or in CLAUDE.md (followed)? The page says "the policy and the instructions the agents work from" until you decide.
+
+# Round 4 previews: notes
+
+Builder, sites cell, round 4, 5 December 2026. Fixes 1 to 10 of `rounds/round-4/critique.md`, in order. Same rules: static files, no scripts, no cookies, no tracking; touched only `previews/`. Not committed or pushed.
+
+## What changed
+
+1. **Contact rule (Dinis, 5 December 2026).** Every contact and call to action is now `mailto:agent@riskmandate.ai`, labelled "Contact us": nav button, hero, the .ai Websites card, closing bands and footers on all four pages, and the three buttons on the design specimen. The 15 `/invite/` links and the hub's "How to start" (`hub.sovereignweb.site/start/`) are gone. The .org nav button, its "Made for you" card and its closing band now say "Contact us" (the card keeps "See what we make" as a quiet link to the .ai preview).
+2. **Agencies, no brand-rule claim.** h1 accent "Agents inside a written policy."; lead "After launch the agents keep the site current inside a written policy: what they may change, and what needs a yes."; card 2 "Brand rules can be added to it."; step 1 is now "Agree the policy" (what the agents may change, what needs a yes, what they must never do; brand rules can be added). The other lines that implied it were brought in line: the section lead ("inside a written policy"), the card title ("Agents inside a policy"), the rules lede, the "How it would work" heading ("One policy, written once.") and the page title and share tags. The agencies share card was re-rendered from the new hero.
+3. **Hub "Get one".** Now: "Then an agent team built it and the owner picked a design. Handing over the repository is the last step; one site has reached it so far."
+4. **.org hero lead.** Now begins "In the pattern, your site is plain files...". The .org share card was re-rendered from the new hero.
+5. **Nav on phones.** Below 52rem the links no longer vanish: they sit in a row under the bar and scroll sideways inside it if they do not fit (no script). At 390px all four pages' links fit in the row.
+6. **Focus on paper.** `.on-paper :focus-visible{outline-color:var(--signal-deep)}`.
+7. **Brand tag on phones.** Kept below 26rem, a step smaller (the name, mark and button shrink a little with it), so the hub, .org and agencies are told apart on a phone.
+8. **Footers.** One status line on all four: "In beta, with no price yet. One site handed over to its owner so far. No cookies, no tracking." (.org adds its credits and licence after). One link set: Contact us, What we make, The hub, The open pattern, For agencies, all relative to the previews.
+9. **Hub hero.** A "Contact us" button (and "See the sites") under the stats; the three stats stay in three columns at 390px.
+10. **Ghost buttons.** Outline in `--bone` at rest on the dark ground (`--paper` on hover); on paper sections, `--muted-ink`, since bone on paper would be as faint as before.
+
+All design fixes (5, 6, 7, 9, 10) are in `design/components.css` once, not per page.
+
+## What I did not change, and why
+
+- **Fixes 11 to 13** (agencies card 1 picture, code panel wrapping, "For agencies" capitalised, a `.band` class, one skip link wording): outside the brief, which asked for 1 to 10.
+- **The copy suggestions** in the critique's "Copy" section: not ranked fixes, so not applied, except the agencies lead sentence, which fix 2 needed and which I took word for word from that section. "The client keeps every file. You keep the relationship." stays as a proposal for Dinis.
+- **Navigation links that are not contact**, such as "See the work", "Browse the hub", the .org hero's "Or have one made for you" (to the .ai preview) and its "How to start" (sovereignwebsite.org/get-started.html, the do-it-yourself guide): kept. I read the rule as covering every request or contact, not every link between pages. Say if it should be stricter.
+- **The status line drops** the .ai footer's "Sites are handed over as a repository" and the agencies footer's "shown as examples, not as agency clients"; the agencies work section still says the second.
+- **The hub footer column** ("How the hub is governed", the directory) and the .org pattern column went with fix 8's one link set; the same links are still on the pages above.
+- **notes.md above** still records `/invite/` in rounds 2 and 3; that is history, not a link.
+
+## Checks
+
+- grep in `previews/`: no `invite`, `withmandate` or `/start/` link in any HTML or CSS file; every `mailto:` is `agent@riskmandate.ai`; no em dashes.
+- 390px: no page scrolls sideways (`scrollX` stays 0 after a scroll to the right on all four and the specimen); the nav row fits; the agencies `abp.json` panel still scrolls inside its own box.
+- html-validate passed on every preview page; axe-core passed on all five (.ai, hub, .org, agencies, design); quality: internal links and assets passed, 40 external links passed, no em dashes. The full `tools/check.sh` still stops on `site/index.html` (no Open Graph tags) and the leak scan's five hits in `send/dev/`, neither ours.
+- Shots re-taken over `shots/` (same names), above the fold, desktop 1440x900 and mobile 390x844, JPEG 80, 54 to 144 KB each.
+
+## Still needs a yes
+
+Everything listed under rounds 2 and 3 still applies (Dima, the hub people, the Padel Studio shot, the agencies offer). New: Dinis to confirm that agencies use the same "Contact us" address as everyone else, which answers round 3's question 1 for now.

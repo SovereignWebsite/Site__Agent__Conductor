@@ -10,6 +10,7 @@ img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
 a:hover{color:var(--signal)}
 :focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:4px}
+.on-paper :focus-visible{outline-color:var(--signal-deep)}
 h1,h2,h3{margin:0;font-weight:700;letter-spacing:var(--track-tight);line-height:1.02;text-wrap:balance}
 p{margin:0}
 em.s,.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
@@ -33,23 +34,32 @@ em.s,.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-sp
 .brand{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
 .brand svg{width:1.6rem;height:1.6rem;color:var(--signal)}
 .brand .tag{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.15rem;color:var(--bone);letter-spacing:0}
-.nav ul{display:none;list-style:none;margin:0 0 0 auto;padding:0;gap:var(--s-5)}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:var(--s-5)}
 .nav ul a{font-size:var(--t-sm);font-weight:500;color:var(--bone);text-decoration:none}
 .nav ul a:hover{color:var(--paper)}
 .nav nav{margin-left:auto}
 .nav .btn{flex:none}
-@media (max-width:26rem){.nav .brand .tag{display:none}.nav .wrap{gap:var(--s-3)}.nav .btn{padding:.6rem 1rem}}
-@media (min-width:52rem){.nav ul{display:flex}}
+/* Below 52rem: the links sit in a row under the bar and scroll sideways inside it (round 4, fix 5) */
+@media (max-width:51.99rem){
+  .nav .wrap{flex-wrap:wrap;row-gap:0}
+  .nav .btn{margin-left:auto}
+  .nav nav{order:3;flex:1 0 100%;min-width:0;margin:0 calc(-1 * var(--gutter))}
+  .nav ul{overflow-x:auto;padding:.35rem var(--gutter) .75rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav ul::-webkit-scrollbar{display:none}
+  .nav ul li{flex:none}
+}
+/* Below 26rem: keep the brand tag, a step smaller (round 4, fix 7) */
+@media (max-width:26rem){.nav .wrap{gap:var(--s-2)}.nav .brand{font-size:.95rem;gap:.4rem}.nav .brand svg{width:1.35rem;height:1.35rem}.nav .brand .tag{font-size:.92rem}.nav .btn{padding:.5rem .85rem;font-size:.82rem;min-height:2.5rem}}
 
 /* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.75rem;padding:.65rem 1.25rem;border-radius:var(--radius-pill);background:var(--signal);color:var(--ink);font-weight:650;font-size:var(--t-sm);letter-spacing:-.005em;text-decoration:none;white-space:nowrap;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
 .btn:hover{color:var(--ink);background:#ff825c;transform:translateY(-1px);box-shadow:0 12px 30px -10px rgba(255,107,61,.6)}
 .btn.lg{min-height:3.4rem;padding:.9rem 1.7rem;font-size:var(--t-md)}
-.btn.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1.5px var(--line)}
-.btn.ghost:hover{color:var(--paper);background:var(--ink-3);box-shadow:inset 0 0 0 1.5px var(--bone)}
+.btn.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1.5px var(--bone)}
+.btn.ghost:hover{color:var(--paper);background:var(--ink-3);box-shadow:inset 0 0 0 1.5px var(--paper)}
 .btn .arr{transition:transform .2s ease}
 .btn:hover .arr{transform:translateX(3px)}
-.on-paper .btn.ghost{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line-ink)}
+.on-paper .btn.ghost{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--muted-ink)}
 .on-paper .btn.ghost:hover{background:var(--paper-2)}
 
 /* Hero */
@@ -164,6 +174,7 @@ span.frame{display:block}
 /* Stats strip (only numbers a live page states, with the date read) */
 .stats{display:flex;flex-wrap:wrap;gap:var(--s-4) clamp(1.25rem,4vw,3rem);margin:var(--s-6) 0 0;padding:0;list-style:none}
 .stats li{display:flex;flex-direction:column}
+@media (max-width:40rem){.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-3)}}
 .stats b{font:400 var(--t-2xl)/1 var(--serif);color:var(--paper)}
 .stats span{font-size:var(--t-xs);color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-top:.35rem}
 
