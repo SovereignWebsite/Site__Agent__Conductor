@@ -1,5 +1,10 @@
 # cl-8.conductor.crm: now
 
+## 11:23 UTC 5 Dec: keeper recycled; cell recycle round done
+- Keeper gen 3 hand-over Site__Agent__CRM c27f9d3 (verified against its key). Started gen 4, session_015gaHdbu7APNtd5gNLgg298, signs cl-8.crm.keeper-4@dinis: key Site__Agent__CRM f0cd600 and Site__Tool__CRM f74e75e, each that file alone, identical, naming its session; both and area c8b844d verify against that key alone; its JML 0 failed. Site__Tool__CRM attached with push, no refusal.
+- Gen 3 vouched (09843b0, verified against gen 3's key), ⚫ with gen 4's link, nothing unpushed; 199k. Archived session_015gaHddb6kDxdPvVNfYvsUL at 11:23 UTC.
+- Cell now, all at lineage depth 2 under me: keeper gen 4, vault-share gen 4, email gen 3 (💤). All idle; nothing waiting.
+
 ## 11:17 UTC 5 Dec: vault-share recycled; keeper next
 - Vault-share gen 3 vouched for gen 4 (Site__Agent__CRM 0a9e418, verified against gen 3's key), ⚫ with gen 4's link, nothing unpushed; it reached 242k. Archived session_015gaHdc8Dx7dnSZk21zfsTn at 11:16 UTC.
 - Keeper gen 3 (156k): asked for its hand-over (gen 4 signs cl-8.crm.keeper-4@dinis, key in Site__Agent__CRM and Site__Tool__CRM).
