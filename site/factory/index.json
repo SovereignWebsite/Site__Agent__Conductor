@@ -115,7 +115,7 @@
         },
         {
           "agent": "cl-8.conductor.crm@dinis",
-          "signs_as": "cl-8.conductor.crm-5@dinis",
+          "signs_as": "cl-8.conductor.crm-6@dinis",
           "account": "cl-8",
           "project": "CRM",
           "path": "/factory/dinis-cruz/cl-8/crm/agent.json"
