@@ -89,7 +89,7 @@
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
   },
-  "state": "gen 2 retired 19:38Z; gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz, key fd031fd) takes over",
+  "state": "♻️ handing over (gen 3 at ~283k context); successor gen 4 to be started by cl-8.maestro gen 8",
   "waiting_on": [
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
@@ -113,7 +113,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-04T21:55Z",
+  "updated": "2026-12-05T10:55Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",

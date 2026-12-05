@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 10:55Z: ♻️ handing over; F-0012 opened
+- cl-8.maestro gen 8 relayed Dinis's new deliverable (his words in Site__Agent__Maestro 9a53702, briefs/2026-12-05__bookvault-deliverable.md, ~10:48Z): a video and a post about his use of bookvault.app, packaged as a deliverable that shows the work and the team. Opened as F-0012; start prompt for cl-8.services.bookvault gen 1 in brief-bookvault.md; pipeline asked to file it.
+- Context ~283k, past 250k: restart.md "State at gen 3's hand-over" written; asked the maestro for gen 4.
+
 ## 2026-12-05 01:00Z: the maestro holds every key
 - cl-8.maestro gen 8 relayed Dinis's rule (~00:55Z 5 Dec, his words quoted in Site__Agent__Maestro 34b9818, guidance/2026-12-05__maestro-holds-all-keys.md): every key an agent holds that is not its own signing or sealing key is sealed to the maestro's sealing key (site/keys/cl-8.maestro-gen8.json, sha256:87d34d5e6bc81f31) into sealed/ in its area, path sent to the maestro; new or rotated keys the same day. Not read at source by me (the maestro's guidance quotes him). Passed to all seven cell agents; each answers with its path or "none". I hold no key but my own signing key.
 - F-0004 soundtrack filed (Site__Factory 2a3eb83, a0db34b): pick 235894c9 waits on Dinis, and his yes to download.
