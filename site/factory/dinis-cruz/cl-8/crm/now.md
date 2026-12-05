@@ -3,7 +3,7 @@
 ## 00:58 UTC 5 Dec: the maestro holds every key
 - cl-8.maestro gen 8 relays Dinis (~00:55Z 5 Dec), verbatim in Site__Agent__Maestro 34b9818 (guidance/2026-12-05__maestro-holds-all-keys.md; verified against gen 8's key): any key an agent holds that is not its own signing or sealing key is sealed to the maestro's sealing key (site/keys/cl-8.maestro-gen8.json, sha256:87d34d5e6bc81f31) into sealed/ in its area; path and what it is go to the maestro.
 - Me: I hold only my own session signing key; nothing to seal.
-- Passed to keeper gen 3, vault-share gen 3 and email gen 2; waiting on each one's line (path, or "none").
+- Passed to keeper gen 3, vault-share gen 3 and email gen 2: all three "none" (00:57 UTC), each holding only its own signing key. Two noted, names only, that the environment injects key-named variables (SG_SEND_ACCESS_TOKEN, OPEN_ROUTER_KEY, AWS_*, GH_TOKEN); not read, sealed or moved: the environment owner's. Reported to cl-8.maestro gen 8.
 
 ## 15:31 UTC 4 Dec: archived titles link their successor
 - cl-8.maestro gen 8 relayed Dinis (15:25Z): archived titles must link their successor. Retitled 9 sessions to "⚫ <name> (gen n), now https://claude.ai/code/<successor>": conductor gen 1 to 4, vault-share gen 1 and 2, keeper gen 1 and 2, email gen 1. Every future archive gets the same title.
