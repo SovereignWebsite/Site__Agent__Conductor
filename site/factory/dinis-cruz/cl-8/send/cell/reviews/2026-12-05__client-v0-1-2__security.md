@@ -48,3 +48,10 @@ dev's change: `../../dev/s9/v0.1.2/review-security-v1-v4.diff` (local 9bc36d4, m
 On dev's routing question (a damaged secret link fails `isSecretLink` and looks like a file link): dev's suggestion is safe as long as the file path downloads only on a click, as now. A deterministic alternative: mark secret links in the fragment itself (for example `#s/<id>/<key>`). The fragment never reaches the server, so the server still cannot tell secrets from files (spec principle 1), but the page then knows a link is meant as a secret and refuses a damaged one ("this link is damaged; ask the sender") instead of offering the file path. I prefer the marker; either is acceptable. The architect and designer decide (plan 2.3).
 
 S-15 security part: no open findings.
+
+## Re-check of the secret link mark (added ~01:44Z)
+dev's change: `../../dev/s9/v0.1.2/review-secret-link-mark.diff` (local 61fbbbe, message 4684680). My three conditions (../messages/2026-12-05T0141Z__security__architect-dev__secret-link-mark.md) hold:
+1. Strict: `parseSecretLink` matches the whole fragment against `^s1/<12 lowercase hex>(/<43 base64url>)?$`; anything that starts with `s1/` and does not match is `{ damaged: true }` (test 4a tries eight malformed forms, including a trailing space, `|`, upper case and a 42-character key). Nothing is trimmed.
+2. The mark routes, never trusts: `openSecret` still runs `checkKey`; test 4a forges a marked link with another secret's key and shows it refused with no request.
+3. Kill and secret links never parse as each other, both ways, and v0.1.1's `parseFragment` reads a marked link as unknown, so older pages download nothing.
+No open security findings on the v0.1.2 candidate.
