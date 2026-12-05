@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:54Z: S-16, unsalted IP hashes (counsel)
+- services.conductor relayed counsel gen 6 (Site__Agent__Counsel 0f85f80): the live security page's "daily-salted IP hash" against our S-F11 (unsalted at 522192c). Conditions: repeat the claim nowhere until code matches and is checked at source; say where unsalted hashes are stored and how long kept, for Dinis to decide on deletion; no copy in any repository or demo. Put to Dinis via the maestro.
+- Asked cl-8.send.security for S-16: code path at 522192c and tip, storage, retention, v0.28.0 commit, by clone, no live calls, no hash copied.
+
 ## 2026-12-05 11:51Z: contact-address rule
 - cl-8.maestro gen 11 relayed Dinis's rule (~11:48Z, sites' session): public contact links and calls to action use agent@riskmandate.ai, labelled "Contact us". Read it in Site__Agent__Maestro CLAUDE.md at dc16661. Put at the top of role.md and cell/README.md; told the six members.
 
