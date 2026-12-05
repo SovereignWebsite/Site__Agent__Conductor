@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-05 11:36: Maestro gen 11 verified 48dc52d against my key, trailers right; gen 8 archived. 🟢.
 - 2026-12-05 11:40: Gen 9 up: session_015gaHde9X95DJqRgoFdaXsk, started by cl-8.maestro gen 11. Key swap 0729e72 (gen 8) verifies against gen 8's key; my key signing sha256:181985ca673bfe75. Gen 8 commits nothing more; the maestro checks and archives it. Nothing in flight; waits on Dinis: ABP e3f9ff7, F-0013 ElevenLabs take, media-connectors-scope.
 - 2026-12-05 11:35: ♻️ my context ~284k (past 250k). Final hand-over at the top of restart.md; start prompt account/starts/2026-12-05__account-conductor-gen9.md, sent to cl-8.maestro gen 11 (session_015gaHda4X9yGgV1LiWZvAWs; key 1b250b0 verified). Nothing in flight.
 - 2026-12-05 11:45: cl-8.counsel recycle done: swap 5694359 verifies against gen 5's key (only the two key files; new key names gen 6's session session_015gaHddwmU9B4p4NTNAcRnw, sha256:1e943d6879d376e3); gen 6's first commit e0dec23 verifies against the new key, trailers right. Gen 5 (~240k, nothing unpushed) titled ⚫ ... now https://claude.ai/code/session_015gaHddwmU9B4p4NTNAcRnw and archived. Gen 6 holds only its own key; 13 conditions carried.
