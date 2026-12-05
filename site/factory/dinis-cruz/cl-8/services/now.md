@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 16:20Z: critic gen 3 working
+- Critic gen 3 (key 244a514, vouched by gen 2 3e98c25; gen 2 archive asked): Pages failures around 12:00Z were GitHub's deploy service, not check.mjs (40348e2); F-0001 READY FOR DINIS WITH SMALL FIXES (2236833; fixes to site gen 1, incl. "six steps" to the eight phases per record 4660452); review file neutralised (8f77859). Pipeline gen 3 asked to fix stale placement.json notes. F-0015 at Package, repository waits on Dinis's merge.
+
 ## 2026-12-05 16:10Z: F-0015 v1 ready pending critic confirm
 - 16:12Z: critic gen 2 confirmed the closing quote on production (Site__Factory fb40bd2): F-0015 v1 at e99faf5 READY FOR DINIS. Visualisation gen 1 archived by maestro gen 12.
 - Sgsend e99faf5: closing quote backed by a production screenshot (v0.28.0). Ready for Dinis once critic gen 3 confirms. His four calls (footer company and missing terms/privacy; security statements under review; history 155f73e to 7763a73; £5 in the video) sent via maestro gen 12.
