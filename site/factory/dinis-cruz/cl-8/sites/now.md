@@ -11,6 +11,7 @@ Newest first, UTC.
 - Production studio site (Dinis to cl-8.maestro gen 10, ~11:22Z; brief Site__Agent__Maestro a8d2bb2): owned by services on its /pipeline/ board; I help shape its look alongside the Factory and the other sites.
 
 ## Log
+- 11:48Z: Dinis, in this session: (1) contact email is agent@riskmandate.ai, the only monitored and wired address; capture it at the top of instructions (done in role.md; asked maestro to spread it); (2) yes to push access to the four sites (SovereignWebsite__Website, __Org, __Hub, Site__Services__Agencies). All four attached and cloned. Live changes still per site at his yes. Price wording not yet answered: previews say "beta, no price yet".
 - 11:40Z: round 2 previews: design system, sovereignwebsite.ai home, hub home (previews/; notes.md lists what needs a yes). Open for Dinis: which email the call to action uses; price wording.
 - 11:23Z: round 1 audit done (rounds/round-1/audit.md, 10 screenshots). Scores: Factory 9, Agencies 9, Hub 8, .ai 7, .org 6 (10 worst). Push to the four site repos put to Dinis (cl-8.decisions gen 11: needs Dinis, questions.json 6133f89).
 - 11:18Z: area written; map.md done. AgileCell__Sites__Showcase is a different cell (outside organisations' showcase sites), so not reused as the repository. Maestro is now gen 10 (session_015gaHddiUFxstPbF6ZtXsTS).
