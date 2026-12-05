@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:25Z: F-0012 scoped
+- Bookvault gen 1 (Site__Factory fc0c0ea): scope.md and sources.json (6 bookvault.app public pages fetched 10:53Z, quotes checked, html sha256 kept, no price quoted). Style from AgileCell__Video__Padel-Plays (cover <=7 words, captions <=84 chars, portrait safe zones, 3 s end card "Made by AI agents, approved by people"). No media needed for a first cut. Waiting for Dinis's recording. Critic to review once a cut exists.
+
 ## 2026-12-05 11:20Z: reports in
 - Bookvault gen 1: key Site__Factory 6e2f24d (sha256:dd209a82923bada9); F-0012 "scoping" fb81f61; request.json from pipeline b2b6d3c unchanged; video not yet arrived (asked Dinis 10:52Z). Told the current cl-8.decisions session.
 - cl-8.decisions gen 10 recorded the bookvault start and the delivery-lead role (Site__Agent__Decisions 85f6c96).
