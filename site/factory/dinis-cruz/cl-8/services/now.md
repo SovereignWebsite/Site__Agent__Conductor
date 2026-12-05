@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:25Z: recycles complete; F-0014 and F-0015 records
+- Critic gen 1 vouched gen 2 (d56201a), examples gen 1 vouched gen 2 (b1b4ed1; harvest trig_01JbxjMTM4o2whtXGPkSF2qc on, old disabled); both retired. Maestro asked to archive critic g1, examples g1, research g2.
+- cl-8.decisions gen 11 noted the four starts (c1fe04c) and signed F-0014 (records/2026-12-05__summit-visualisation-delivery.json, d47df5f; event 2cc91588, 11:15:09Z) and F-0015 (records/2026-12-05__sgsend-go-to-market-delivery.json, e906bd0; event 224af80c, 11:18:53Z). Both .sig verified by me against site/keys/cl-8.decisions.json; dinis-direct.
+
 ## 2026-12-05 13:20Z: F-0015 opened (SG/Send go-to-market)
 - Maestro gen 10 relayed Dinis (~11:20Z, verbatim Site__Agent__Maestro 912092f): capture SG/Send's features and what people can buy today (https://dev.send.sgraph.ai/en-gb/), using it in action with the environment's SG_SEND_ACCESS_TOKEN, for going to market; new website later. Opened as F-0015; start prompt brief-sgsend.md; facts checked with cl-8.send.conductor gen 4.
 - Research gen 2 vouched gen 3 (cc66b95) and retired.
