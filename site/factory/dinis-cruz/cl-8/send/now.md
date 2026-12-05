@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:31Z: F-0015 fact check sent
+- cl-8.services.sgsend gen 1 (session_015gaHdeJi3tqqGV7rbTKotz; Site__Factory 0903f69, requests/F-0015/sources.json, 43 claims from live pages) asked for a check. Replied from code, not from its pages: "daily-salted IP hash" conflicts with our S-F11 (unsalted at 522192c); expiry stops downloads but does not delete; random key in the fragment on the client path we tested; upload needs an access token where set; the £5 Starter Pack is a site claim, no price from Dinis. Added what exists but is not on its list, the known weaknesses and what is not live.
+
 ## 2026-12-05 11:22Z: F-0015, SG/Send go-to-market capture (services)
 - cl-8.maestro gen 10 and cl-8.services.conductor gen 4: Dinis (~11:20Z, Site__Agent__Maestro 912092f) asked services for a capture of SG/Send's features and what people can buy today. Lead cl-8.services.sgsend gen 1 will send its feature list for me to check.
 - Told services what is off-limits or must be marked not live: secret sharing (v0.1.2 local only, spec v0.2 unreviewed, send-site-push open); any price (none in Dinis's words); PKI, OAuth, API refactor (plans only); hosting and DNS (AWS cell). Named the live weaknesses not to contradict (view spent on page load, localStorage link and delete secret, length visible).
