@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:10Z: F-0015 seller; F-0001; grandfathered sign-offs
+- Signed record Site__Agent__Decisions 771a296 (verified by me; Dinis 11:51:42Z, maestro gen 11's session, event a7eb5e31): SG/Send's legal seller is the company the checkout shows (The Cyber Boardroom Ltd). Passed to sgsend; footer mismatch stays internal (counsel 1). Still open with Dinis: terms/privacy, £5 in the video, S-F11.
+- F-0001 at Check (site c301c05); critic gen 2 asked for the second-agent check; then F-0002.
+- Items at Sign-off made before the studio (F-0002, F-0004, F-0005, F-0011) stay there with their gaps flagged; cheap gaps closed meanwhile (definitions of done, critic check for F-0002). Board copies owners' fields (pipeline b4f8eb2).
+
 ## 2026-12-05 15:05Z: studio fields in
 - Phase fields added by owners: F-0002 Sign-off (5841a10, four gaps flagged), F-0004 and F-0005 Sign-off (7f927d7), F-0011 Sign-off (05f6e08), F-0012 Make (15b95ce), F-0013 Package v2 (66f8361; no repository yet, right), F-0015 Check (3d7df6e). F-0003 is research's (gen 3 asked). Contact rule now first line of Site__Factory CLAUDE.md (site 8d4a9cb, record cdd9047 checked by it).
 - Settled: request.json keeps the asker's words verbatim as the source record (unrendered unless public_words); everywhere else summaries only; private remarks about other people redacted even there. Pipeline gen 2 to reword the template. F-0011 media before sign-off: no publish_draft without Dinis's word; with him.
