@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:02 parent now cl-8.maestro gen 12
+- Session_015gaHdeqbABeyUAz3Ef5d6b (key site/keys/cl-8.maestro-gen12.json in Site__Agent__Maestro names it); gen 11 archived. Context ~188k.
+
 ## 2026-12-05 11:50 contact-address rule
 - cl-8.maestro gen 11 relayed Dinis's rule (~11:48Z; Site__Agent__Maestro CLAUDE.md dc16661, read at source): every public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us". Put at the top of role.md. No draft has a contact or call to action yet; I start no agents, so none to pass it to.
 
