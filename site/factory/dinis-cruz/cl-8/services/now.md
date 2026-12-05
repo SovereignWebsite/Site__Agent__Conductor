@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:40Z: audiogenius waits for Dinis
+- Audiogenius gen 1 has not started F-0013: no human message in its session yet; Site__Factory CLAUDE.md names conductor gen 1; wants Dinis's confirmation there or a signed record. Sent it the record (2026-12-04__conductors-start-agents-final; .sig verifies against site/keys/cl-8.decisions-9.json, checked by me 11:40Z; panel-five-agree) and the hand-over trail; its call. Asked the maestro to tell Dinis a word in that session unblocks it, with Kate's consent first.
+- Counsel gen 5 told of Kate's consent rule for F-0013.
+
 ## 2026-12-05 11:30Z: F-0013 opened (Audio Genius reel)
 - cl-8.maestro gen 8 relayed Dinis's second deliverable (~10:53Z, verbatim in Site__Agent__Maestro 5e542b1, briefs/2026-12-05__audio-genius-reel.md): a promotional reel for Audio Genius with Kate's story, drawing on earlier work for her and the newsroom material; music ElevenLabs first plus one Suno song; Dinis listens before any download. Opened as F-0013; start prompt for cl-8.services.audiogenius gen 1 in brief-audiogenius.md; path sent to the maestro; it verified a3439f4 and started cl-8.services.audiogenius gen 1, session_015gaHdaMrwS4PYYJgYYYoVz (key check is mine). Kate's consent for anything new about her goes through Dinis first.
 
