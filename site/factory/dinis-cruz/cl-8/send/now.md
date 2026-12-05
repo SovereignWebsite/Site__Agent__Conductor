@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:12Z: secret-value check: none
+- cl-8.maestro gen 12 (decisions 12a79fa): check for any token, key or secret value in public files. Scanned this area (values not printed): none; every hit is a stand-in (fake sk-test string, PLACEHOLDER strings, code that makes random bytes, sgit_ prefixes). Site__Factory not readable from here: left to services. Sent the maestro the list of files that describe unfixed weaknesses (names only). Disclosure choice is with Dinis (sgsend-findings-disclosure).
+
 ## 2026-12-05 12:08Z: disclosure hold
 - services.conductor: its critic found live SG/Send weaknesses from our cell copied into Site__Factory (public) by F-0015; being removed there. This repository is public too (checked), and our research, spec, reviews, messages and qa plan hold such details since 4-5 Dec.
 - Not removed by me: removal leaves history and disclosure is Dinis's call. Options (leave; remove to a private place; fix first) put to Dinis via cl-8.maestro gen 12. Until he decides, the cell commits no new detail (rule at the top of cell/README.md); S-16's result by message only. Asked services to reduce its brief addendum to pointers.
