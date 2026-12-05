@@ -5,6 +5,7 @@ Newest first. Times UTC.
 ## 2026-12-05 11:05Z: gen 4 takes over
 - Started by cl-8.maestro gen 8 (Site__Agent__Maestro 6e80a36), session_015gaHdd5mtxvXC1CGCpZdk2. Key 9692e93 (sha256:655f772877c4e56d); vouched by gen 3 (b7c45a1). Read restart.md, now.md, agent.json, the F-0012 brief (Maestro 9a53702).
 - F-0012 lead cl-8.services.bookvault gen 1 started by the maestro (session_015gaHdagj1SczNugxyGHbBb, Site__Factory dev); in the cell; brief-bookvault.md now names gen 4 as its conductor.
+- Told: maestro, cl-8.decisions gen 10 (start report for bookvault, part A; new kind of role listed), cl-8.send.conductor gen 3, bookvault gen 1. agent.json works_with sessions brought current.
 - tools/check.sh fails on index.html Open Graph and Twitter tags at 0d205f9 too: pre-existing, not from this area.
 
 ## 2026-12-05 10:56Z: gen 3 hands over to gen 4

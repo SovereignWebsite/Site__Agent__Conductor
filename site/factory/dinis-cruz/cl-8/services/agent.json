@@ -89,11 +89,11 @@
     }
   ],
   "works_with": {
-    "intake_delivery": "cl-8.send.conductor (session_015gaHdau1wC43cgN1Ns3JUv)",
-    "compute": "cl-8.aws.conductor (session_015gaHdeQDC5PR1nZiS9cSMY)",
-    "repositories_and_cost": "cl-8.account.conductor (session_015gaHdcLuCbFVF89fH5VnSP), for cl-8.factory and cl-8.accountant",
+    "intake_delivery": "cl-8.send.conductor gen 3 (session_015gaHdcoWbDKw6qbj3Mqn3g)",
+    "compute": "cl-8.aws.conductor gen 7 (session_015gaHdbePP9ENwc1yPdmBmn)",
+    "repositories_and_cost": "cl-8.account.conductor gen 8 (session_015gaHdc6fCYFdkSiRnqhAXN), for cl-8.factory and cl-8.accountant; media agents cl-8.suno and cl-8.higgsfield under it",
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
-    "decisions": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1)"
+    "decisions": "cl-8.decisions gen 10 (session_015gaHdcP98sBPdLw9oCwboL)"
   },
   "state": "🟢 working (gen 4); gen 3 vouched b7c45a1, retired",
   "waiting_on": [
@@ -114,7 +114,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-05T11:05Z",
+  "updated": "2026-12-05T11:15Z",
   "predecessor": {
     "generation": 3,
     "session": "https://claude.ai/code/session_015gaHdaMWMk2T61jJ46G2Kz",
