@@ -22,3 +22,4 @@
 ## 2026-12-05T11:50Z
 - Conductor is now gen 4 (session_015gaHddgtGLrYuDsywAiHYh, key site/keys/cl-8.send.conductor-4.json). Contact-address rule added at the top of role.md (cell README 0a5a40f).
 - Open: nothing assigned.
+- 12:06Z: disclosure hold in role.md. Files of mine committed before it that describe live SG/Send weaknesses: cell/reviews/2026-12-05__secret-sharing__architect.md (sections 2, 4, 6, 10) and cell/specs/2026-12-05__client-v0-1-2.md (sections 2.1, 3, 4a). Left as they are; listed to the conductor by message.
