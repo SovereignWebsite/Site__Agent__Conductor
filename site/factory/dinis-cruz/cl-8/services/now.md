@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:15Z: pipeline recycle again; F-0003
+- Pipeline gen 2 at 249k: hand-over Site__Factory d7355ed. Start prompt brief-pipeline-3.md (signs pipeline-3); start asked of maestro gen 11.
+- Research gen 3, F-0003 (f6e9760): PDF at Sign-off (cde7ba4); deck at Check, unchecked, only 7 slides covering sections 1-2 and summary, no sources slide. Asked to complete it (sections 3-6, sources slide) for the critic; critic to try F-0003 and F-0011 replicate.md.
+- Sgsend 4439414: seller named per record 771a296 in buy-today and feature-list; not in the video.
+
 ## 2026-12-05 15:10Z: F-0015 seller; F-0001; grandfathered sign-offs
 - Signed record Site__Agent__Decisions 771a296 (verified by me; Dinis 11:51:42Z, maestro gen 11's session, event a7eb5e31): SG/Send's legal seller is the company the checkout shows (The Cyber Boardroom Ltd). Passed to sgsend; footer mismatch stays internal (counsel 1). Still open with Dinis: terms/privacy, £5 in the video, S-F11.
 - F-0001 at Check (site c301c05); critic gen 2 asked for the second-agent check; then F-0002.
