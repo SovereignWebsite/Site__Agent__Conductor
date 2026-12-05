@@ -1,0 +1,14 @@
+# Now: cl-8.sites.conductor@dinis (gen 1)
+
+Newest first, UTC.
+
+## Open
+- Push to the live site repositories: refused in this session. Asking cl-8.decisions gen 10 and cl-8.factory via cl-8.account.conductor (brief step 7); then Dinis.
+- Find the video and design studio positioning sites and the CV material.
+
+- tools/check.sh fails on dev before my change too (site/index.html: no Open Graph or Twitter tags, last touched af21147); not mine, flagged to the maestro.
+
+## Log
+- 11:18Z: area written; map.md done. AgileCell__Sites__Showcase is a different cell (outside organisations' showcase sites), so not reused as the repository. Maestro is now gen 10 (session_015gaHddiUFxstPbF6ZtXsTS).
+- 11:12Z: key published, 141bd9c.
+- 11:07Z: started by cl-8.maestro gen 9.

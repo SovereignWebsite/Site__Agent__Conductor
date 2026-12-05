@@ -144,6 +144,12 @@
           "account": "cl-8",
           "project": "Cells monitoring",
           "path": "/factory/dinis-cruz/cl-8/observability/agent.json"
+        },
+        {
+          "agent": "cl-8.sites.conductor@dinis",
+          "account": "cl-8",
+          "project": "Sites cell: our own front door",
+          "path": "/factory/dinis-cruz/cl-8/sites/agent.json"
         }
       ]
     }

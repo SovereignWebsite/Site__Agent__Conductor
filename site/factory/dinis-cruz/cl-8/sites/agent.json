@@ -1,0 +1,23 @@
+{
+  "agent": "cl-8.sites.conductor@dinis",
+  "name": "cl-8.sites.conductor",
+  "display_name": "cl-8.sites.conductor@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Sites cell: rebuild our own front door (sovereignwebsite.ai, sovereignwebsite.org, the Factory site, the hub, service-positioning sites) so it sells the services, with our best real work",
+  "role": "Conductor of the sites cell on cl-8: maps, plans, starts and recycles its own agents (designer, builders, critic, copywriter), runs rounds of audit, rebuild, screenshot and critique, and shows Dinis previews each round. Does not change a live site without Dinis's yes for that site.",
+  "session": "https://claude.ai/code/session_015gaHdaytd2ZwrCPMEdntuc",
+  "generation": 1,
+  "started": "2026-12-05T11:07Z",
+  "started_by": {"agent": "cl-8.maestro@dinis (gen 9)", "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB"},
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/2026-12-05__sites-showcase-cell.md (eda28a7)",
+  "reports_to": "cl-8.maestro@dinis (gen 10, session_015gaHddiUFxstPbF6ZtXsTS)",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
+  "key": {"where": "site/keys/cl-8.sites.conductor.json (141bd9c)", "signing_fingerprint": "sha256:7739559310cac6aa", "note": "A session key: it ends with this session."},
+  "map": "map.md",
+  "state": "mapping done; push to the target site repositories refused in this session; previews built in this area meanwhile",
+  "waiting_on": [
+    {"what": "push to SovereignWebsite__Website, SovereignWebsite__Org, SovereignWebsite__Hub (add_repo push refused by the session's permission check, 11:15Z)", "who": "cl-8.decisions gen 10 and cl-8.factory via cl-8.account.conductor; then Dinis", "since": "2026-12-05T11:18Z"}
+  ],
+  "updated": "2026-12-05T11:18Z"
+}
