@@ -197,7 +197,7 @@
   ],
   "picture": "aws-picture.md",
   "setup": "setup.json",
-  "state": "gen 6 holds the role; cell checked 00:50Z (iam gen 8 ~146k, security gen 3 ~219k, lambda gen 4 ~204k); all wait on Dinis or cl-8.decisions",
+  "state": "gen 6 ♻️ at ~247k; hand-over at the top of now.md; iam gen 9 not started (depth limit), with Dinis",
   "waiting_on": [
     {
       "what": "send-dns, dns-org-ai, aws-oauth-focus, aws-platform-push (Site__Platform__AWS under Repositories in the environment settings)",
@@ -210,7 +210,7 @@
       "since": "2026-12-04T13:17Z"
     }
   ],
-  "updated": "2026-12-05T00:55Z",
+  "updated": "2026-12-05T01:35Z",
   "successor": null,
   "generation": 6,
   "generations": [
