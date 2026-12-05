@@ -34,9 +34,9 @@
       "role": "dev",
       "agent": "cl-8.send.dev@dinis",
       "generation": 2,
-      "state": "gen 2 started 11:32Z by conductor gen 4; key pending. Gen 1 session_015gaHdehAAWJBQp1kzDn4d2 retiring",
+      "state": "gen 2 set up; v0.1.2 rebuilt from patches, 59 of 59, gate passes (232c0d4); idle, waiting on Dinis",
       "session": "https://claude.ai/code/session_015gaHdaLmCvdUUK9v77CkEm",
-      "key": "site/keys/cl-8.send.dev-2.json (pending)",
+      "key": "site/keys/cl-8.send.dev-2.json (0f1bd6d; verified against that key alone by conductor gen 4, 11:37Z)",
       "area": "site/factory/dinis-cruz/cl-8/send/dev/",
       "start_prompt": "starts/cl-8.send.dev.md",
       "borrowed_from": null
@@ -45,9 +45,9 @@
       "role": "qa",
       "agent": "cl-8.send.qa@dinis",
       "generation": 2,
-      "state": "gen 2 started 11:32Z by conductor gen 4; key pending. Gen 1 session_015gaHdbZpYurT6FchcwVGP4 retiring",
+      "state": "gen 2 set up; v0.1.2 rerun 59 of 59, suites 53 of 54 (857a1be); idle",
       "session": "https://claude.ai/code/session_015gaHdaCHyJe72L4edxSyiZ",
-      "key": "site/keys/cl-8.send.qa-2.json (pending)",
+      "key": "site/keys/cl-8.send.qa-2.json (4512775; verified against that key alone by conductor gen 4, 11:37Z)",
       "area": "site/factory/dinis-cruz/cl-8/send/qa/",
       "start_prompt": "starts/cl-8.send.qa.md",
       "borrowed_from": null

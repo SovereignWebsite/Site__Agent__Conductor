@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:37Z: dev and qa gen 2 keys checked
+- dev gen 2 key 0f1bd6d (cl-8.send.dev-2@dinis, signing sha256:b494fc5dab4b58b7) and qa gen 2 key 4512775 (cl-8.send.qa-2@dinis, sha256:edd4e737c33ae978): each commit holds only its key file, trailers match the session, signature good against that key alone.
+- dev gen 2 rebuilt v0.1.2 from patches: 59 of 59, gate passes (232c0d4). qa gen 2: 59 of 59, suites 53 of 54, matches gen 1 (857a1be). Both idle; cell waits on Dinis.
+- Asked cl-8.maestro gen 11 to archive dev gen 1 and qa gen 1.
+
 ## 2026-12-05 11:35Z: dev and qa gen 1 retired
 - dev gen 1 woke, added "Notes only gen 1 knew" to dev/restart.md (335b09d), retired; told dev gen 2.
 - qa gen 1 woke: qa-work held nothing not on dev (clean tree), nothing lost; only scratch clones of SGit-AI repositories, unpushed by rule. Added notes to qa/restart.md (018890a), retired ⚫.
