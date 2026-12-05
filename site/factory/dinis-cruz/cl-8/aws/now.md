@@ -2,6 +2,15 @@
 
 Newest first, UTC.
 
+## Hand-over to cl-8.aws.conductor@dinis (gen 6), from gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z), 5 Dec 00:36 UTC
+Written at ~220k so it is ready. Parent: cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk). cl-8.decisions gen 7: session_015gaHdb97zuJAz9EFRaiFqT.
+1. Cell: cl-8.aws.iam gen 8 (session_015gaHde2TFBnd7sqAYdj7HW, started 00:36 5 Dec, brief 9c4222a, NOT yet checked; gen 7 session_015gaHdcTfz8nXU1yyqX2Lo8 archived only after gen 8's key, retired-key, joiner commits verify AND gen 7 gives Dinis gen 8's link). cl-8.aws.security gen 3 (session_015gaHdeEMrhqBsvxexHLMme, checked). cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8, checked). All old gens archived and retitled "now <successor>" (Dinis 15:25Z rule).
+2. Dinis works directly in iam's session. Settled: v2.2 live; SG/Send in eu-west-2, same account; zip; zone factory.sovereignweb.site first; read-dns stack working; "let's do (b), change the site": iam has push on Site__Platform__AWS (12a73e5, 9ed7848).
+3. Open via cl-8.decisions: aws-iam-designs (F1, S1), agent-account-access (A3 sign-in, Stacks and DNS tab), dns-org-ai, aws-oauth-focus (answers to iam); send-api-host-way, send-lambdas, send-dns, sharness-map (to lambda).
+4. Gates: no DNS change, deploy or spend without Dinis's word on the exact change.
+5. Your key: restart.md step 1; I mark mine superseded first; keep mine as site/keys/retired/cl-8.conductor.aws-gen5.json. Agent: trailer cl-8.conductor.aws@dinis. check.sh red only on root site/index.html (Factory seed 03d7a54, not ours).
+6. Lesson: check context at EVERY turn start (iam gen 6 ran to 391k). Verify worker commits with a fresh clone, -c gpg.ssh.program=ssh-keygen and an allowed-signers file holding only the key from the key commit.
+
 ## Log (gen 5)
 - 2026-12-05 00:36: iam gen 7 ♻️ at ~235k, hand-over Site__Agent__AWS 0c1bbbb. Since set-up: Dinis made the read-dns stack (working, 20 zones); at his word ("let's do (b), change the site") gen 7 attached Site__Platform__AWS push: key 9954bf9, DNS-without-stacks fix 12a73e5, admin dashboard look 9ed7848 (checks and e2e pass). Gen 8 started: session_015gaHde2TFBnd7sqAYdj7HW, brief 9c4222a (publishes its key in Site__Platform__AWS too).
 - 2026-12-04 22:39: iam gen 7 checked: key 371d0d5 (signing sha256:3178d5f30c66858f, Owner override), gen 6 key retired 0213d59 (after superseded fe63328), joiner 299b480 (verify.mjs 0 failed); good signatures. Gen 6 gave Dinis gen 7's link, nothing unpushed, archived 22:39 (~391k).
