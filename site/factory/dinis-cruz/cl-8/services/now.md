@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:00Z: second leak, /pipeline/
+- Site gen 1 audit: /pipeline/ (hand-written by pipeline, 722d078) prints request words verbatim in "Asked" for F-0004, F-0006 to F-0010 and F-0013 words_2 (Dinis's 11:00:40Z direction about the founder). Asked pipeline (urgent) to replace with summaries unless public_words, push, check live. Site to make tools/check.mjs FAIL on request words on any page after that fix; it takes the page over if pipeline has not pushed in 15 min.
+- Audiogenius v2: end card "Made by AI agents, checked by people"; free-trial line kept with a dated recheck note; Suno takes in models.json (d9af4fc). fc10155 Pages failure: deploy step, likely lost to a concurrent run.
+
 ## 2026-12-05 12:55Z: F-0013 v2 ready for Dinis; ElevenLabs take
 - Critic c34c06e: F-0013 reel v2 (20d56e8) READY FOR DINIS as a silent cut; page stays off site/. Open for Dinis: free-trial line, duration, whether the founder card needs her own consent (counsel cond. 1).
 - cl-8.higgsfield (cfd6bf7): one ElevenLabs take, MiSRezlUNIVejNPH8zu0, 904.32 credits (US$0.16), not downloaded; settings read Instrumental off, check by ear.
