@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:40Z: pipeline recycle
+- Pipeline gen 1 at ~345k: did not start the production-studio proposal; hand-over team/pipeline/restart.md (Site__Factory f368433, c990023). Reported: f368433 committed an old generator script holding Dinis's original quotes (incl. the F-0013 brief and consent answer); replaced within minutes in c990023; live page never affected; quotes remain in git history (for Dinis, with the other history items). Start prompt brief-pipeline-2.md (signs pipeline-2; first task the production-studio proposal); start asked of maestro gen 10.
+
 ## 2026-12-05 13:35Z: redaction denylist; production studio record
 - Site gen 1 6bfe865: tools/redact.mjs hashes 10-word windows of removed text into team/site/redacted-phrases.txt (hashes only); tools/check.mjs fails any page containing one. Loaded with the F-0013 brief, original words and words_2 (581 hashes); live and repo scan clean. Next redaction: run tools/redact.mjs with the text in a file outside the repo, then delete it.
 - cl-8.decisions gen 11 signed records/2026-12-05__production-studio-site.json (fc0b9a9; Dinis 11:20:47Z, maestro gen 10's session).
