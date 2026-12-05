@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 10:56Z: gen 3 hands over to gen 4
+- Vouched gen 4's key: 9692e93 adds only site/keys/cl-8.services.conductor-4.json and verifies against it alone (Agent: cl-8.services.conductor-4@dinis, session_015gaHdd5mtxvXC1CGCpZdk2). Gen 3 key retired. F-0012 filed (Site__Factory b2b6d3c); bookvault gen 1 is session_015gaHdagj1SczNugxyGHbBb.
+
 ## 2026-12-05 10:55Z: ♻️ handing over; F-0012 opened
 - cl-8.maestro gen 8 relayed Dinis's new deliverable (his words in Site__Agent__Maestro 9a53702, briefs/2026-12-05__bookvault-deliverable.md, ~10:48Z): a video and a post about his use of bookvault.app, packaged as a deliverable that shows the work and the team. Opened as F-0012; start prompt for cl-8.services.bookvault gen 1 in brief-bookvault.md; pipeline asked to file it.
 - Context ~283k, past 250k: restart.md "State at gen 3's hand-over" written; asked the maestro for gen 4.
