@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 11:50Z: maestro gen 9
+- cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB, root, depth 0; key Site__Agent__Maestro 7c0c85f, checked: adds only its key file, trailers match) is my maestro; gen 8 archived. My successor will be started at depth 1 and can start sessions again.
+
 ## 2026-12-05 11:45Z: F-0013 conditions
 - cl-8.decisions gen 10 listed audiogenius gen 1 (Site__Agent__Decisions b467a31); consent question to Dinis as audiogenius-subject-consent; asks that the founder's name stay out of commits until consent is recorded. Removed from this area's current files (earlier commits a3439f4 to b07af8f still carry it in history; for Dinis whether to rewrite).
 - cl-8.counsel gen 5 agrees with conditions (Site__Agent__Counsel e8700f2); carried into brief-audiogenius.md and sent to audiogenius.
