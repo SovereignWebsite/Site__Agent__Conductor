@@ -17,3 +17,4 @@ One line per item: id | what | owner | state (todo, doing, review, done, blocked
 | S-11 | qa: mark which findings hold on the real API; state-screen tests against real behaviour | qa | review | reviews/2026-12-05__secret-sharing__qa.md; qa/tests/secret-v02.test.mjs |
 | S-12 | synthetic: real walk of H1, H2 on dev's S-4 code | synthetic | review | reviews/2026-12-05__secret-sharing__synthetic.md (v3) |
 | S-13 | Screens updated to spec v0.2 | designer | review | ../designer/screens/2026-12-05__secret-sharing__screens.md (v0.2) |
+| S-14 | Run SG/Send's User Lambda locally (in-memory, 127.0.0.1, no AWS) to check the client against the real routes (S-9 plan section 4); refused by dev's session permission check | dev | blocked: needs Dinis's approval in dev's session (session_015gaHdehAAWJBQp1kzDn4d2) | messages/2026-12-05T0130Z__dev__conductor-architect__s-9-prototype.md |

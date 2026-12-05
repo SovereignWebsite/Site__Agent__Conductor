@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 01:30Z: S-9 prototype; one item for Dinis
+- dev's S-9 prototype (c0673f0, dev/s9/): send-secret.js on v0.1.1's exports; server-real.mjs matched to SG/Send 522192c; 13 of 13 tests on both servers.
+- Blocked (S-14): checking against the real routes needs SG/Send's User Lambda run locally (in-memory, 127.0.0.1, no AWS); dev's session permission check refused it and dev did not work around it. Needs Dinis's approval in dev's session (session_015gaHdehAAWJBQp1kzDn4d2). Told Dinis in my session.
+
 ## 2026-12-05 01:26Z: S-8 filed; reconciliations in
 - cl-8.decisions gen 10 filed the ten S-8 questions in questions.json (Site__Agent__Decisions 8ca947e); send-secret-who-creates launch-blocking. It notes send-pki-exceptions quotes Dinis as reported by gen 2, not read at source (true: I have not read gen 2's 00:17Z event either).
 - qa reconciled with the real API (e784784): its F1, F4 in-memory only. synthetic's real walk (6f6a4f7): U16, an agent's full link read from a transcript is spent by whoever opens it first; spec A1 now defaults to the key by a second channel. U11: ciphertext = plaintext + 70 bytes, only padding hides length (spec section 7 notes it).
