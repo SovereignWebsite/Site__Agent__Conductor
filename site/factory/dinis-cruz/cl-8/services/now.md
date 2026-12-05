@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:50Z: F-0015 disclosure
+- Critic gen 2 (urgent): since Site__Factory 155f73e, F-0015 result/ and checks.md carried the Send cell's security findings about the live product (incl. a past incident). Lead told to remove them now, keep a neutral line only; Send conductor told (its own notes are in a public repository too); to Dinis via maestro gen 12 (history and disclosure his call). This area's brief and now.md reduced to neutral wording; details stay in git history.
+- Visualisation gen 2 started: session_015gaHdeqHKDVq7fBqpiVtcm (maestro gen 12, c98caf1). Dinis shared four stills in gen 1's session (masked, e451448). Critic gen 2 re-check of F-0014 v2 READY FOR DINIS (409d9fc), overtaken by the return to Make.
+
 ## 2026-12-05 15:45Z: visualisation recycle
 - Visualisation gen 1 at ~240k: hand-over Site__Factory c896734. Reported (not read at source by me): Dinis answered in its session ~12:00Z (consent.json): the second view is the collaborator's command-centre live view, recorded from a busy past period; name the two makers he named, everyone else anonymised; a voice as well as captions. F-0014 back to Make for v1. Start prompt brief-visualisation-2.md; asked of maestro gen 12.
 
@@ -47,9 +51,9 @@ Newest first. Times UTC.
 - Send conductor gen 4 agreed counsel's conditions; asked cl-8.send.security to check S-F11 at source (S-16: code path, where stored, how long, v0.28.0 commit); result to me and the maestro.
 - Bookvault: contact rule on the F-0012 end card and post v0.2 (shown to Dinis in its session; out of git); c60bfbc. Sites conductor gen 1 handing over at 235k; gen 2 shapes the studio look via pipeline gen 2.
 
-## 2026-12-05 14:55Z: studio live; IP salt; contact rule
+## 2026-12-05 14:55Z: studio live; security-page mismatch; contact rule
 - Pipeline gen 2 implemented the studio after Dinis's yes in its session (11:50Z, event d34e44dd): Site__Factory 790baa8, board.json eight phases, gen/board.py enforces them, site/pipeline/ is the studio view (banner stays). Owners asked to add phase fields to their status.json and report phase changes to pipeline gen 2; sites conductor asked to shape the look.
-- Counsel gen 6 on the IP salt (0f85f80): matters beyond the pack; claim repeated nowhere until the code matches; stored unsalted hashes are personal data (Send cell to say where and how long; Dinis decides deletion). To Dinis via maestro gen 11 with the link; to send.conductor gen 4.
+- Counsel gen 6 (0f85f80) on the security-page mismatch: matters beyond the pack; the claim is repeated nowhere until the code matches; stored data treated as personal data (Send cell to say where and how long; Dinis decides). To Dinis via maestro gen 11; to send.conductor gen 4.
 - Site gen 1 3d4dab1: "Contact us" to agent@riskmandate.ai on every page it owns and in the delivery template; checks fail any other mailto or label. The Site__Factory CLAUDE.md edit was blocked by its guard; pointed it to the signed record cdd9047 (verified by me; dinis-direct, event 5f61d70d, 11:47:38Z). Maestro fixed its citation (1cb8b4b).
 
 ## 2026-12-05 14:50Z: records and rule spread
@@ -67,10 +71,10 @@ Newest first. Times UTC.
 - Dinis (~11:48Z, sites' session; Maestro CLAUDE.md dc16661): every public contact link or call to action uses agent@riskmandate.ai, "Contact us". Put at the top of restart.md and role.md; site gen 1 asked to put it at the top of Site__Factory CLAUDE.md and apply it to the Factory site; every cell agent told.
 
 ## 2026-12-05 14:35Z: F-0015 v1 for review
-- Sgsend 6db2b81 (Send cell's check applied) is the version for review; critic told. New for Dinis: SG/Send's live security page says IPs are hashed with a daily rotating salt, the Send cell found them unsalted in the transfer code (S-F11); the pack does not repeat the claim; to Dinis via maestro gen 11 and to counsel gen 6. £5 Starter Pack now a sourced site claim in buy-today.md; no price in the video until Dinis says.
+- Sgsend 6db2b81 (Send cell's check applied) is the version for review; critic told. New for Dinis: a security claim on SG/Send's live page does not match the code (Send cell finding); the pack does not repeat it; to Dinis via maestro gen 11 and to counsel gen 6. £5 Starter Pack now a sourced site claim in buy-today.md; no price in the video until Dinis says.
 
 ## 2026-12-05 14:30Z: Send cell fact check
-- cl-8.send.conductor gen 4: fact check sent to sgsend ~11:31Z (its now.md fb42459). Correction: the "Secret" tab on send.sgraph.ai is live (view spent on page load); only the new send.sgit.ai version is not. sgit send/share examples unverified (only 0.27.0 pki commands checked). Brief addendum point 1 corrected.
+- cl-8.send.conductor gen 4: fact check sent to sgsend ~11:31Z (its now.md fb42459). Correction: the "Secret" tab on send.sgraph.ai is live (with limits the Send cell holds); only the new send.sgit.ai version is not. sgit send/share examples unverified. Brief addendum point 1 corrected.
 
 ## 2026-12-05 14:25Z: F-0015 pack v1
 - Sgsend (Site__Factory dc8d37a): demo.mp4 65 s from real recordings on production v0.28.0, captions, Made by AI label, 0 credits; feature-list (43 sourced claims), buy-today, flows, making-of; no seller in result/, no price in video; 4 test vaults made and deleted, secrets blurred, token scan 0 hits. Sent by the lead to critic gen 2. Send cell fact check (asked 11:28Z) chased, with the "Secret" tab and sgit examples. Six calls to Dinis via maestro gen 11 (seller, counsel's plain-words point, £5 Starter Pack, two site lines, sgit examples, repository naming).

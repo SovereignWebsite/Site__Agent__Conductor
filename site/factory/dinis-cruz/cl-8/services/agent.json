@@ -95,9 +95,9 @@
     },
     {
       "agent": "cl-8.services.visualisation@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
-      "work": "F-0014 delivery lead: agentic-team visualisation videos and technical descriptions (brief-visualisation.md)"
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
+      "work": "F-0014 delivery lead (gen 2 on c98caf1; past-data recording, two makers named, voice)"
     },
     {
       "agent": "cl-8.services.sgsend@dinis",
