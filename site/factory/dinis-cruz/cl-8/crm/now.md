@@ -1,5 +1,9 @@
 # cl-8.conductor.crm: now
 
+## 11:09 UTC 5 Dec: email recycle started
+- Email gen 2 (session_015gaHdcbLMYM8sA1PekTWrW, 234k): ♻️, hand-over Site__Agent__CRM 205d513 (now.md "Handover (gen 2 to gen 3)", restart.md "Gen 3 starts here"), verified against its key alone. It reads its own lineage depth as 3, not 8; noted, recycle goes ahead for context.
+- Started cl-8.crm.email@dinis gen 3: session_015gaHdbqV8AZt1aL4eFHUZU, Site__Agent__CRM dev as source_url; signs cl-8.crm.email-3@dinis. Waiting for its key commit; then check it alone, gen 2 vouches, ⚫, I archive gen 2.
+
 ## 11:16 UTC 5 Dec: gen 6 set up
 - cl-8.crm.conductor@dinis gen 6, session_015gaHdcgpWoA5qS4UHkGAHT, started by cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB, root), so I sit at lineage depth 1. Signs as cl-8.conductor.crm-6@dinis: key site/keys/cl-8.conductor.crm-6.json, bb27f35 alone (signing sha256:8fe5328d438bb4c2), verified against that key alone. Gen 5 vouched (0e1589b, verified against its key alone) and set ⚫ with my link; cl-8.maestro gen 9 archives it.
 - JML joiner: jml.json, verify.mjs 0 failed (7 re-verified), now with team-key (no entry in SovereignWebsite__IaC dev a03fc69); jml.txt rendered; index.json signs_as is crm-6.
