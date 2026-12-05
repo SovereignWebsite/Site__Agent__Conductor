@@ -1,0 +1,42 @@
+{
+  "agent": "cl-8.send.designer@dinis",
+  "name": "cl-8.send.designer",
+  "display_name": "cl-8.send.designer@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "cell": "Send",
+  "role": "Designer of the Send cell: screens, words and journeys for send.sgit (secret, password and file sharing for people and agents). Mock-ups and reviews in this area and the cell folder; no code in source repositories, nothing public.",
+  "session": "https://claude.ai/code/session_015gaHdaaRVhScuJ3e4cqZ7w",
+  "generation": 1,
+  "started": "2026-12-05T01:14Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 8)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: site/factory/dinis-cruz/cl-8/send/cell/starts/cl-8.send.designer.md"
+  },
+  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that; everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.send.designer.json (this repository, 534f834)",
+    "name": "cl-8.send.designer@dinis",
+    "signing_fingerprint": "sha256:851e93b267126ec9",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and send/cell/)",
+    "read_by_clone": [
+      "the-cyber-boardroom/SGraph-AI__App__Send dev 522192c (May pack team/roles/dev/reviews/05/07/share-a-secret/)",
+      "SGit-AI/SGit-AI__Website__Send 063bef9 (the live send.sgit.ai look, v0.1.4)"
+    ]
+  },
+  "state": "set up; S-3 in review",
+  "waiting_on": [
+    {
+      "what": "conductor's read of S-3 (screens S1 to S11) and the review of the spec's journeys",
+      "who": "cl-8.send.conductor@dinis gen 3",
+      "since": "2026-12-05T01:16Z"
+    }
+  ],
+  "handover_at": "250k context: ♻️ in title, restart.md current, message to the conductor",
+  "updated": "2026-12-05T01:16Z"
+}
