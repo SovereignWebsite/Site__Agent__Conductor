@@ -323,6 +323,20 @@ Behaviour:
 - Not found (`info` 404, checked first): "There is no secret at this link. It may have been cut short when it was copied: check you have all of it. If it is complete, ask the sender." Shown also for a transfer deleted with `allow_recreate`, which leaves no record (lines 190 to 192).
 - Not ready (`status` `pending`, the upload never finished): "This secret was not sent completely. Ask the sender to try again."
 - Damaged link (the key in the link has the wrong shape): "This link is damaged: part of it is missing. Ask the sender to send it again." Checked before any download.
+- A key of the right shape that does not check out as a secret link (dev's `isSecretLink(id, key)` false, cell message 2026-12-05T0136Z from dev). The page cannot tell a damaged secret link from a file link: the server sees neither the secret mark nor the real length (spec 3.1). So it routes to the file holding page (the live open page's, `open.js` lines 31 to 41), which already downloads only on a click, with one change: above the button, a `.sg-warn` box:
+
+```
+│ ┌────────────────────────────────┐ │
+│ │ ⚠ Expecting a password or key? │ │
+│ │ Then this link may be damaged. │ │
+│ │ Do not download: ask the sender│ │
+│ │ to send it again. Downloading  │ │
+│ │ uses up a secret's one view.   │ │
+│ └────────────────────────────────┘ │
+│ [ Download and decrypt ]           │  (.btn.secondary here, not .btn)
+```
+
+  The button is the secondary style on this branch only, so the safe choice is the easier one to read. If the download happens and the key does not open it, the page says "This link's key does not open what it points to. If it was a secret, its view is now used: ask the sender for a new one." Truncated links never reach this branch: a key of the wrong length is the damaged-link state above, before any request.
 - No connection (`ENETWORK`): "Could not reach the server. Nothing was used. [ Try again ]".
 
 ## S10. Sender: kill link (status and delete)
