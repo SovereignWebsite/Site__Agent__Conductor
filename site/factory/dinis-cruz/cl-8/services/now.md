@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:25Z: F-0002 quote gone; check fixed
+- Infographic 8ba24bb (page summary) and f84c1f0 (back to Check); pipeline 57fb621 (generator allows a step back to Make from Check, Package or Sign-off before sign-off). Site gen 1 da52ed9: the check only probed the first 60 characters of each words field; now 10-word windows of every words field on every page fail unless public_words; all 20 pages pass. Live F-0002 page no longer has the quote (my check 11:59Z).
+- Research gen 3: F-0003 deck complete (f5057ea, 14 slides from the PDF); queued for critic gen 2 after F-0002.
+- Pipeline gen 2 at ~275k; gen 3 waits for maestro gen 12.
+
 ## 2026-12-05 15:20Z: words and drafts
 - Pipeline gen 2 74c52b6: definition-of-done.md states the words rule exactly; F-0001, F-0003, F-0013 copied; only F-0014 not reported.
 - Infographic: F-0002 definition-of-done.md (d468924, c0f3c3f); found the F-0002 page quotes Dinis's request verbatim without public_words, not caught by check.mjs. Told to replace with a summary (back to Make, then Check); site gen 1 asked to fix the check and re-scan.
