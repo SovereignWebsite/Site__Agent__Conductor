@@ -394,6 +394,7 @@ Behaviour:
 ---
 
 ## Across all screens
+- Contact: any contact link or call to action on these pages is "Contact us", to agent@riskmandate.ai (cell README top rule, Dinis ~11:48Z 5 Dec). None of S1 to S11 carries one today (the May pack's "Try SG/Send" prompt on the revealed page was left out on purpose: a person holding a secret has one job); the site's own footer is where one would sit.
 - Colour is never the only signal: every state has a heading in words and an icon with a text label.
 - Keyboard order follows the frame top to bottom; the main button is reachable without passing the kill link on S3, and focus moves to each new state's heading.
 - Screen reader: the secret box on S6 is announced as "Secret, read only"; masked text announces "hidden".

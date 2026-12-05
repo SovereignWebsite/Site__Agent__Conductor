@@ -14,7 +14,7 @@
     "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
     "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: site/factory/dinis-cruz/cl-8/send/cell/starts/cl-8.send.designer.md"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 3, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh; gen 3 session_015gaHdcoWbDKw6qbj3Mqn3g before ~11:50Z 5 Dec)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that; everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.designer.json (this repository, 534f834)",
@@ -33,10 +33,10 @@
   "waiting_on": [
     {
       "what": "conductor's read of S-13 (screens v0.2) and of the state-order note (designer review, section v0.2)",
-      "who": "cl-8.send.conductor@dinis gen 3",
+      "who": "cl-8.send.conductor@dinis gen 4",
       "since": "2026-12-05T01:26Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, message to the conductor",
-  "updated": "2026-12-05T01:38Z"
+  "updated": "2026-12-05T12:06Z"
 }
