@@ -7,13 +7,15 @@
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
 
-## Handover from gen 8, written 00:42 UTC 5 Dec (context 203k, ahead of ♻️)
-- Gen 8: session_015gaHdcyoy1M3UswcUBDz3C, key 092a28d (signing sha256:f95bc2ab7d93bb9a); gen 7 vouched 3c2655b and set ⚫; asked maestro to archive gen 7.
-- Reel: v0.11 (Site__Sport__Padel 4bddc35, digest 360baa03...a429) approved by director, with Dinis; more experiments asked by him of production. Every reel commit to 00:35Z verified against its signer's key (signers file: studio-3, production-1, sound-1 keys in Site__Sport__Padel site/keys/).
-- Spend read at source: ElevenLabs runs (sound, events ec92dad7, f9927aa2); Higgsfield tests A and B (production, event 50cd0ff6), 0 credits. Rule given to sound: show the quote to Dinis and get his yes before any paid run.
-- Consent: Dinis event 8b242574 (production's session), recorded by keeper fac5fa7 (Site__Sport__Padel__Richard). Does not cover AI-animated Richard (test B); keeper asked Dinis; B stays out of numbered cuts until his explicit yes is recorded.
-- Studio: gen 4 session_015gaHdcDRjmiJow8VpnfFiN (key 5b9ef4d, joiner f4e445a, verified); gen 3 vouched 4873d80 and is ARCHIVED. v0.11 final cut (a0034bf); renders sent to Dinis by production (master sha256 6a476437...8430, web 336e2d80...4eb6); keeper publishes only after Dinis's yes on that exact file.
-- Unchanged: richard-keeper gen 5 (brand page waits on Dinis and RB.zip; vault reseal not received); hub, oscar, dima, crm.padel, richard.padel, padel-movie as in gen 6 and 7 notes.
+## Handover from gen 8, final update 01:05 UTC 5 Dec (context 319k, ♻️ now)
+- Gen 8: session_015gaHdcyoy1M3UswcUBDz3C, key 092a28d (signing sha256:f95bc2ab7d93bb9a). Gen 9 prompt: start-prompts/cl-8.padel.conductor-gen9.txt, asked of cl-8.maestro. Gen 8 vouches from its session.
+- REEL DONE: v0.11 published on Richard's site (Site__Sport__Padel__Richard 500773b, keeper-5, verified; mp4 sha256 336e2d80...4eb6) on Dinis's yes read at source (keeper session event b6774a20, 00:49:56Z, which also said "commit the file"). Master 88 MB with Dinis and keeper outside git. Instagram posting waits on Dinis's yes (studio gen 4). Test B (AI-animated Richard) stays out unless the keeper records his explicit yes.
+- Studio: gen 4 session_015gaHdcDRjmiJow8VpnfFiN (key 5b9ef4d, joiner f4e445a, verified); gen 3 vouched 4873d80 and is ARCHIVED by me. Production gen 1 and sound gen 1 unchanged (sound waits on SoundCloud keys from Dinis).
+- Vault 5yxjm2l6 write key: resealed by b.maestro gen 4 to keeper gen 5 (Site__Agent__Maestro 07c960b, per maestro; keeper verified and opened it). Rotation asked by B: Dinis's call via decisions.
+- KEY RULE (Dinis, cl-8.maestro's session, events 571634a5 00:55:23Z and 50606b30 00:55:44Z, read at source by my subagent: the maestro must hold everyone's keys; sealing method is the maestro's, Site__Agent__Maestro 34b9818): relayed to production, sound, studio 4; keeper already sealing. NOT yet relayed to hub gen 2, oscar gen 2, dima gen 2, crm.padel gen 1, richard.padel gen 3: check each is live (get_session) before messaging; do not message archived sessions.
+- Spend read at source: ElevenLabs (sound, ec92dad7, f9927aa2); Higgsfield A and B (production, 50cd0ff6), 0 credits. Rule: quote shown to Dinis and his yes before any paid run.
+- Signers file: Site__Sport__Padel site/keys/cl-8.padel.{studio-3,studio-4,production-1,sound-1}.json; keeper keys in Site__Sport__Padel__Richard site/keys/.
+- Lesson: list_sessions without a filter cost ~30k; use get_session per id.
 
 ## Handover from gen 7, final update 23:06 UTC 4 Dec (context 366k, ♻️ now)
 - Since 22:32: Dinis (keeper's session, event b08e7348, 23:01:37Z, read at source) chose "a) allow the download in production's session" for the clip, picked music take 089af09a, and asked for a video plan with Higgsfield and ElevenLabs. cl-8.suno decides if his pick counts as the download yes (sound passed the event id). Studio gen 3 plan c5ad0dc (verified): v0.5 free now (production building it), paid Higgsfield plates and ElevenLabs effects only after quotes and his yes, no AI likeness of Richard. Verify each new reel commit against its signer's key.
