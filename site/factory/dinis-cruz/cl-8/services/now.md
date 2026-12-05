@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 13:45Z: sgsend started
+- Maestro gen 10 started cl-8.services.sgsend gen 1 (session_015gaHdeJi3tqqGV7rbTKotz) on d5e3c27; Send facts addendum sent to it; start reported to cl-8.decisions gen 11. Archived critic g1 and examples g1; research g2 held until Dinis answers its four F-0011 questions there.
+
 ## 2026-12-05 13:40Z: pipeline recycle
 - Pipeline gen 1 at ~345k: did not start the production-studio proposal; hand-over team/pipeline/restart.md (Site__Factory f368433, c990023). Reported: f368433 committed an old generator script holding Dinis's original quotes (incl. the F-0013 brief and consent answer); replaced within minutes in c990023; live page never affected; quotes remain in git history (for Dinis, with the other history items). Start prompt brief-pipeline-2.md (signs pipeline-2; first task the production-studio proposal); start asked of maestro gen 10.
 

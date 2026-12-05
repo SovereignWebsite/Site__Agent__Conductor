@@ -98,6 +98,12 @@
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
       "work": "F-0014 delivery lead: agentic-team visualisation videos and technical descriptions (brief-visualisation.md)"
+    },
+    {
+      "agent": "cl-8.services.sgsend@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz",
+      "work": "F-0015 delivery lead: SG/Send go-to-market capture (brief-sgsend.md; record Site__Agent__Decisions e906bd0)"
     }
   ],
   "works_with": {
@@ -127,7 +133,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-05T11:20Z",
+  "updated": "2026-12-05T11:25Z",
   "predecessor": {
     "generation": 3,
     "session": "https://claude.ai/code/session_015gaHdaMWMk2T61jJ46G2Kz",
