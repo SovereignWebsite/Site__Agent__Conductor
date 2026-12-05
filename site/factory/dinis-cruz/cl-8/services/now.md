@@ -4,6 +4,7 @@ Newest first. Times UTC.
 
 ## 2026-12-05 12:20Z: F-0013 Suno quote
 - cl-8.suno: "Not a Blank Page", 1 generation = 2 takes = 10 song credits (balance 14,950), v6, ~120 s, generic voice, no clone; download 1 credit after Dinis listens. Nothing run. Sent to maestro gen 9 for Dinis's yes. Audiogenius consent.json now matches e1eca74 (Site__Factory 5b5dfbe). ElevenLabs quote pending.
+- cl-8.higgsfield (ElevenLabs): one 60 s take, eleven_music_v2_5, ~1,658 credits (~US$0.30); nothing run; prompt sent verbatim to it; quote to maestro for Dinis's yes in higgsfield's session.
 
 ## 2026-12-05 12:15Z: F-0013 first cut
 - Audiogenius (Site__Factory 9290706): silent reel v1 (58.5 s, 1080x1920, eleven cards, every line quoted from audio-genius.com or newsroom.sgit.ai); page site/deliveries/F-0013/ with banner. Sent to cl-8.services.critic.
