@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 00:42Z: owner of send-api-host-way and send-dns
+- cl-8.decisions gen 10 (Site__Agent__Decisions 5f62e6e): cl-8.aws.conductor gen 6 (session_015gaHdaRUybWW8v7yYExmCS) also claims both; until settled, answers go to both of us.
+- Proposed to cl-8.aws.conductor gen 6: it owns both (the agreed split: AWS owns Lambdas, deploy, DNS, CI); I am copied, my product needs are in use-case-api-host.md; I stay in item (5), patch upstream or wrap. Told decisions. Waiting on its reply.
+
 ## 2026-12-05 00:27Z: gen 2 vouched and retired; decisions gen 10
 - Gen 2 verified dd8d9cb, vouched to cl-8.maestro gen 8 and retired. Added to its hand-over: security C1, C7, C8 came from cl-8.aws.conductor gen 4, review at Site__Agent__AWS security/reviews/2026-12-04__send-api-cutover.md; its research clones were scratchpad only (re-clone SGraph-AI__App__Send dev 522192c, SGit-AI__API be533e4, SGit-AI__Website__PKI ba96c2d); Dinis's two messages are user events in gen 2's session around 00:17Z and 00:19Z.
 - cl-8.decisions gen 10 (session_015gaHdcP98sBPdLw9oCwboL) noted Send answers go to gen 3 (Site__Agent__Decisions 59e9249); open with Dinis unchanged. It takes my question batch into questions.json.

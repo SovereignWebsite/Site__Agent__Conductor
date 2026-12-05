@@ -39,7 +39,7 @@
   },
   "cell": [],
   "takes_over": "the Send cell items from cl-8.tools.conductor (session_015gaHdcQvo9TB5PPeDBnKDE; its commit 22668b3 records the move); cl-8.tools.send was never started",
-  "shares_with": "cl-8.aws.conductor (gen 4, session_015gaHdcJPtHHKNwrCtitCpD; gen 3 was session_015gaHdeQDC5PR1nZiS9cSMY): Lambdas, deploy, DNS, CI",
+  "shares_with": "cl-8.aws.conductor (gen 6, session_015gaHdaRUybWW8v7yYExmCS; earlier gen 4 session_015gaHdcJPtHHKNwrCtitCpD): Lambdas, deploy, DNS, CI",
   "state": "set up (gen 3): continuing Track A spec (secret-sharing journeys and UX) per new-version-plan.md",
   "waiting_on": [
     {
@@ -66,11 +66,16 @@
       "what": "send-admin-auth: Admin Lambda behind AWS_IAM needs SigV4 in upstream Admin__Service__Client: patch upstream or wrap",
       "who": "Dinis, via cl-8.decisions gen 7",
       "since": "2026-12-04T14:00Z"
+    },
+    {
+      "what": "one owner for send-api-host-way and send-dns: proposed cl-8.aws.conductor owns both, I am copied",
+      "who": "cl-8.aws.conductor gen 6",
+      "since": "2026-12-05T00:42Z"
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
   "decisions": "cl-8.decisions@dinis gen 10, session_015gaHdcP98sBPdLw9oCwboL (acknowledged gen 3, Decisions 59e9249; key site/keys/cl-8.decisions.json, active, Site__Agent__Decisions b05af73; gens 1 to 9 retired). Records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json).",
-  "updated": "2026-12-05T00:27Z",
+  "updated": "2026-12-05T00:42Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
     "generation": 2,
