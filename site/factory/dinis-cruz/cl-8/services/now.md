@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 15:05Z: studio fields in
+- Phase fields added by owners: F-0002 Sign-off (5841a10, four gaps flagged), F-0004 and F-0005 Sign-off (7f927d7), F-0011 Sign-off (05f6e08), F-0012 Make (15b95ce), F-0013 Package v2 (66f8361; no repository yet, right), F-0015 Check (3d7df6e). F-0003 is research's (gen 3 asked). Contact rule now first line of Site__Factory CLAUDE.md (site 8d4a9cb, record cdd9047 checked by it).
+- Settled: request.json keeps the asker's words verbatim as the source record (unrendered unless public_words); everywhere else summaries only; private remarks about other people redacted even there. Pipeline gen 2 to reword the template. F-0011 media before sign-off: no publish_draft without Dinis's word; with him.
+
 ## 2026-12-05 15:00Z: seller partial; S-16
 - cl-8.decisions gen 11 record db7c34f: Site__Delivery confirmed; SG/Send seller PARTIAL (Dinis began naming the underlying company; message cut off): the F-0015 pack states no legal seller until he completes it. Passed to sgsend.
 - Send conductor gen 4 agreed counsel's conditions; asked cl-8.send.security to check S-F11 at source (S-16: code path, where stored, how long, v0.28.0 commit); result to me and the maestro.
