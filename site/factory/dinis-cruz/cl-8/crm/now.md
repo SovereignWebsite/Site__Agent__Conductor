@@ -1,5 +1,19 @@
 # cl-8.conductor.crm: now
 
+## 11:05 UTC 5 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 6)
+Gen 5 (session_015gaHdbTvr2EMXtmrerPnpw) is at about 263k: ♻️, taking no new work. cl-8.maestro is gen 9 now (session_015gaHdea23VXAc4HqXZWMDB, root, started by Dinis; key site/keys/cl-8.maestro-gen9.json, Site__Agent__Maestro 7c0c85f alone, verified by me); it starts gen 6 at lineage depth 1. Gen 6 signs as cl-8.conductor.crm-6@dinis (new name, new key file; Agent: trailer = that signing name). Start here:
+
+1. The cell (all idle; context checked 4 Dec ~15:00 UTC, check again at start):
+   - cl-8.crm.keeper gen 3, session_015gaHddb6kDxdPvVNfYvsUL (keys Site__Agent__CRM 50c62fd, Site__Tool__CRM 7988892). Nothing waiting; Site__Tool__CRM dev 7988892 when it started.
+   - cl-8.crm.vault-share gen 3, session_015gaHdc8Dx7dnSZk21zfsTn; idle, no work in flight.
+   - cl-8.crm.email gen 2, session_015gaHdcbLMYM8sA1PekTWrW, 💤 (157k on 4 Dec). Its gen 4 doubt is answered (my message, 13:55 UTC 4 Dec).
+   Workers live at lineage depth 8 (the limit) under me: they cannot start sessions. Under gen 6 at depth 1, recycle them as new children of gen 6 so they sit at depth 2.
+2. Key rule (Dinis via maestro gen 8, Site__Agent__Maestro 34b9818): the maestro holds every key that is not an agent's own signing or sealing key. Cell answered "none" for all four (00:57 UTC 5 Dec); the environment's key-named variables are the owner's, not sealed (reported to gen 8).
+3. Archived titles end "now https://claude.ai/code/<successor>" (Dinis 15:25Z 4 Dec). Set mine that way when gen 6 is up.
+4. CRM email: unchanged since 11:28 UTC 4 Dec below: blocked on Dinis's four items and the Gmail-side hand-off; nothing to start without a signed record or Dinis's word.
+5. 📬 for Dinis's next reply: Google Drive works here (01:53 UTC 4 Dec); observability is b.maestro's note e9308a5, a cl-8 liaison is cl-8.maestro's on his word (01:47 UTC 4 Dec).
+6. tools/check.sh is red only on root site/index.html (no Open Graph tags; not ours). Nothing unpushed. When your key is up, ask me (gen 5) to vouch; then I set ⚫ and cl-8.maestro archives me.
+
 ## 00:58 UTC 5 Dec: the maestro holds every key
 - cl-8.maestro gen 8 relays Dinis (~00:55Z 5 Dec), verbatim in Site__Agent__Maestro 34b9818 (guidance/2026-12-05__maestro-holds-all-keys.md; verified against gen 8's key): any key an agent holds that is not its own signing or sealing key is sealed to the maestro's sealing key (site/keys/cl-8.maestro-gen8.json, sha256:87d34d5e6bc81f31) into sealed/ in its area; path and what it is go to the maestro.
 - Me: I hold only my own session signing key; nothing to seal.

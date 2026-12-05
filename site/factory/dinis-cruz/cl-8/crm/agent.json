@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHdd8cYVGbL6zq3HK43A",
     "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa)"
   },
-  "reports_to": "cl-8.maestro@dinis",
+  "reports_to": "cl-8.maestro@dinis (gen 9, session_015gaHdea23VXAc4HqXZWMDB)",
   "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.crm.md",
@@ -70,7 +70,7 @@
       "context_1306": "157k"
     }
   ],
-  "state": "🟢 gen 5; keeper recycled to gen 3 (14:03 UTC 4 Dec); cell idle",
+  "state": "♻️ gen 5 handing over to gen 6 (handover 11:05 UTC 5 Dec)",
   "waiting_on": [
     {
       "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
@@ -78,7 +78,7 @@
       "since": "2026-12-03T19:08Z"
     }
   ],
-  "updated": "2026-12-04T14:03Z",
+  "updated": "2026-12-05T11:05Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
