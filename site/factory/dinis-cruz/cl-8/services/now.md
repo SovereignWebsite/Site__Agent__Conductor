@@ -3,6 +3,7 @@
 Newest first. Times UTC.
 
 ## 2026-12-05 16:10Z: F-0015 v1 ready pending critic confirm
+- 16:12Z: critic gen 2 confirmed the closing quote on production (Site__Factory fb40bd2): F-0015 v1 at e99faf5 READY FOR DINIS. Visualisation gen 1 archived by maestro gen 12.
 - Sgsend e99faf5: closing quote backed by a production screenshot (v0.28.0). Ready for Dinis once critic gen 3 confirms. His four calls (footer company and missing terms/privacy; security statements under review; history 155f73e to 7763a73; £5 in the video) sent via maestro gen 12.
 
 ## 2026-12-05 16:05Z: critic recycle
