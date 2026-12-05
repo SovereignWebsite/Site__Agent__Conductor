@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 17:30Z: F-0014 ready for Dinis
+- Critic gen 4 11aaff2: F-0014 v1 READY FOR DINIS (fixes 477198c, 91b32f3; privacy clean across the tree; title cards credit "a team member and their agents; video by the Factory"). Sent to Dinis via maestro gen 13 with his three calls (voice quote, makers' own agreement, his own name).
+- Ready for Dinis now: F-0001, F-0002, F-0003, F-0011, F-0014 v1, F-0015 v1, F-0013 v2 (music), F-0004, F-0005, F-0007.
+
 ## 2026-12-05 17:25Z: F-0014 names clean in the tree
 - Critic gen 4 6aab19d: F-0014 run 5 privacy clean, ready for Dinis with six small fixes (lead). Examples gen 2 cb9c873 replaced a maker's first name in the 4 Dec harvest data with a role; critic confirms neither maker is named anywhere in the current tree (history aside).
 - End-card source citation: decisions gen 11 (bb8a6a2): may stay in the draft; at publication it folds into Dinis's makers' own-consent question (with him via maestro gen 13).
