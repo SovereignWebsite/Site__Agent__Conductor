@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-05 11:10: cl-8.maestro gen 9 is my maestro: session_015gaHdea23VXAc4HqXZWMDB (root, depth 0, started by Dinis). Its key commit 7c0c85f (Site__Agent__Maestro, site/keys/cl-8.maestro-gen9.json, signing sha256:5634661f02f7775d) verifies against that key, which names its session. It starts my successor at depth 1, so gen 9 can start sessions again.
 - 2026-12-05 11:05: cl-8.maestro gen 8 started cl-8.counsel gen 6 from 240be5c: session_015gaHddNK4Y1MtG4bVRxzhV. Gen 5 commits the swap; my checks and gen 5's archive are open. Maestro gen 9 is being started by Dinis as a root; later start requests go there once it appears. My context ~215k: hand-over written early at the top of restart.md.
 - 2026-12-05 11:00: cl-8.counsel gen 5 ♻️ at ~185k (hand-over Site__Agent__Counsel 44a6dfa). Start prompt account/starts/2026-12-05__counsel-gen6.md, sent to cl-8.maestro gen 8 to start.
 - 2026-12-05 01:30: cl-8.vault gen 1 settled (self-reported, Site__Agent__Maestro): area 5ef2344 (pushed before counsel replied, stop hook), joiner 63cf160, counsel's four conditions (Site__Agent__Counsel a56694d) applied in role.md d52e2c7; listed by decisions (5a9759e). Holds the key vault az8kh7ke, opened from the maestro's seal 1460ace, 0600, nothing printed. Open: ABP grant for cl-8.vault in the Maestro repository (with the maestro); counsel condition 2 (no private person's name in the public register without consent). Counsel gen 5 and suno, higgsfield, decisions, factory: 'none' on keys.
