@@ -39,7 +39,7 @@ Recipient states from the real `info` (statuses `pending`, `completed`, `exhaust
 |---|---|
 | S4 holding | status `completed`, not `is_expired`, and (`max_downloads` 0 or `downloads_remaining` > 0) |
 | S7 already viewed | status `exhausted`, or `max_downloads` > 0 and `downloads_remaining` 0 |
-| S8 expired | `is_expired` true (check before S7: the API checks expiry first) |
+| S8 expired | `is_expired` true. Corrected after qa's F12: check S7 first. The download checks `status` exhausted before expiry (Transfer__Service.py 148 to 154), and a secret read and then expired should still say it was read. |
 | S9 deleted by sender | status `deleted` |
 | not found | 404 (a wrong link, or a deleted transfer made with `allow_recreate`) |
 | not ready | status `pending` (upload not completed) |
