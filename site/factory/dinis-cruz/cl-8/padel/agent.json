@@ -1,18 +1,18 @@
 {
   "agent": "cl-8.padel.conductor@dinis",
   "name": "cl-8.padel.conductor",
-  "generation": 9,
+  "generation": 10,
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "Padel cell",
   "role": "Conductor of the padel cell on cl-8: coordinates all padel work seen from cl-8 (the coaches and their sites, the published materials, the CRM padel work and the padel movie cell); the padel movie cell's source of truth on padel facts, tactics, coaches and who reshares what. Does not take over account B's agents.",
-  "session": "https://claude.ai/code/session_015gaHdanrMFsC7ojW4bCPYN",
+  "session": "https://claude.ai/code/session_015gaHdaJajqW52PB8Mpscit",
   "started": "2026-12-04T23:05Z",
-  "started_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), predecessor gen 8 session_015gaHdcyoy1M3UswcUBDz3C at 319k",
+  "started_by": "cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b), predecessor gen 9 session_015gaHdanrMFsC7ojW4bCPYN at 359k; lineage depth 4 of 8",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel.conductor.md",
   "reports_to": "cl-8.maestro@dinis (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, signs as cl-8.maestro-gen12@dinis)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
-  "key": "site/keys/cl-8.padel.conductor-9.json (commit b944809, signing sha256:b70f753308afdd60), signs as cl-8.padel.conductor-9@dinis",
+  "key": "site/keys/cl-8.padel.conductor-10.json (commit 8416ff9, signing sha256:a0b8c3b304ba0b14), signs as cl-8.padel.conductor-10@dinis",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
     "read_by_clone": [
