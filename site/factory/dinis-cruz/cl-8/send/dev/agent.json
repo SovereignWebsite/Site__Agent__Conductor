@@ -31,7 +31,7 @@
       "the-cyber-boardroom/SGraph-AI__App__Send at 522192c, sparse: sgraph_ai_app_send/ (to match the in-memory API to the real one)"
     ],
     "local_branches": [
-      "SGit-AI/SGit-AI__Website__Send__API feature/v0.1.2-secrets at 9bc36d4 (local only; saved as s9/v0.1.2/0001, 0002 patches)"
+      "SGit-AI/SGit-AI__Website__Send__API feature/v0.1.2-secrets at 1e95643 (local only; saved as s9/v0.1.2/0001 to 0003 patches)"
     ]
   },
   "work": [
@@ -66,5 +66,5 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
-  "updated": "2026-12-05T01:36Z"
+  "updated": "2026-12-05T01:39Z"
 }

@@ -21,3 +21,6 @@
 
 2026-12-05T01:36Z
 - S-15: security V1 to V4 applied to the v0.1.2 candidate (local 9bc36d4, not pushed); 58 of 58, gate passes. V1 changes plan 2.3 (openSecret secrets only, new isSecretLink); with the architect, and a page question for the designer.
+
+2026-12-05T01:39Z
+- S-15: qa V1 to V3 applied too (local 1e95643, not pushed); 58 of 58, gate passes. Patches 0001 to 0003 saved.

@@ -1,5 +1,5 @@
 diff --git a/releases/v0.1.2/send/send-secret.js b/releases/v0.1.2/send/send-secret.js
-index 41e9846..b3bec48 100644
+index 41e9846..81bcbf5 100644
 --- a/releases/v0.1.2/send/send-secret.js
 +++ b/releases/v0.1.2/send/send-secret.js
 @@ -11,7 +11,11 @@
@@ -19,7 +19,7 @@ index 41e9846..b3bec48 100644
   * imported key. A JavaScript string cannot be cleared: the text passed in and the text returned stay in memory
   * until they are collected, and a page cannot reliably clear the clipboard.
   *
-+ * Limits: at least 1 view and at most MAX_VIEWS; an expiry no later than MAX_LIFETIME_MS from now (the spec's choices,
++ * Limits: at least 1 view and at most MAX_VIEWS; an expiry in the future, no later than MAX_LIFETIME_MS from now (the spec's choices,
 + * pending Dinis's defaults: change the constants, not the callers). If create succeeds and upload or complete fails,
 + * the server keeps a pending record with no payload under that id; it can never be downloaded and reveals nothing.
 + * Call sendSecret again: it makes a new key and a new id. Never reuse a result object from a failed call.
@@ -42,12 +42,22 @@ index 41e9846..b3bec48 100644
  export async function sendSecret({ transfers, text, bytes, note = '', maxDownloads = 1, expiresAt, onProgress = () => {} } = {}) {
      if (!transfers) throw new TypeError('sendSecret: transfers (a SendTransfers) is required')
 -    if (!Number.isInteger(maxDownloads) || maxDownloads < 1) throw new SecretError('EVIEWS', 'a secret has at least one view and never unlimited')
+-    if (!Number.isFinite(expiresAt) || expiresAt <= 0) throw new SecretError('EEXPIRY', 'a secret must expire')
 +    if (!Number.isInteger(maxDownloads) || maxDownloads < 1 || maxDownloads > MAX_VIEWS) throw new SecretError('EVIEWS', `a secret has 1 to ${MAX_VIEWS} views`)
-     if (!Number.isFinite(expiresAt) || expiresAt <= 0) throw new SecretError('EEXPIRY', 'a secret must expire')
++    if (!Number.isFinite(expiresAt) || expiresAt <= Date.now()) throw new SecretError('EEXPIRY', 'a secret must expire, and not in the past')
 +    if (expiresAt > Date.now() + MAX_LIFETIME_MS + CLOCK_SLACK_MS) throw new SecretError('EEXPIRY', 'a secret lives at most 7 days')
      const secretBytes = text !== undefined ? new TextEncoder().encode(String(text)) : toBytes(bytes)
      if (!secretBytes.length) throw new SecretError('EEMPTY', 'nothing to send')
      onProgress('pad')
+@@ -94,7 +107,7 @@ export async function sendSecret({ transfers, text, bytes, note = '', maxDownloa
+ export async function checkKey(transferId, keyString) {
+     const k = String(keyString || '').replace(/\s+/g, '')
+     if (!isKeyString(k)) throw new SecretError('EKEYSHAPE', 'a key is 43 letters, digits, - and _')
+-    if (await idForKey(base64urlToBytes(k)) !== String(transferId)) throw new SecretError('EKEYMISMATCH', 'this key does not match this secret; nothing was spent')
++    if (await idForKey(base64urlToBytes(k)) !== String(transferId)) throw new SecretError('EKEYMISMATCH', 'this key does not match this link: the link may be damaged, or the key mistyped; nothing was spent')
+     return k
+ }
+ 
 @@ -119,23 +132,27 @@ export async function readState(transfers, transferId) {
      }
  }
@@ -86,8 +96,17 @@ index 41e9846..b3bec48 100644
  // secretLinks
  export function secretLinks({ openUrl, killUrl, transferId, keyString, deleteSecret, keySeparate = false }) {
      return { share: transferLink({ openUrl, transferId, key: keySeparate ? null : keyString }), key: keySeparate ? keyString : null,
+@@ -147,7 +164,7 @@ export async function killSecret({ transfers, transferId, deleteSecret } = {}) {
+     try { const r = await transfers.remove(transferId, deleteSecret); return { outcome: r.status === 'already_deleted' ? 'already-gone' : 'killed' } }
+     catch (e) {
+         if (!(e instanceof TransferError)) throw e
+-        const o = { 403: 'wrong-kill-secret', 404: 'not-found', 409: 'not-revocable' }[e.status]
++        const o = { 400: 'wrong-kill-secret', 403: 'wrong-kill-secret', 404: 'not-found', 409: 'not-revocable' }[e.status]   // 400: no delete header
+         if (o) return { outcome: o }
+         throw e
+     }
 diff --git a/releases/v0.1.2/tests/secret.test.mjs b/releases/v0.1.2/tests/secret.test.mjs
-index 9ae50d9..4789963 100644
+index 9ae50d9..9414120 100644
 --- a/releases/v0.1.2/tests/secret.test.mjs
 +++ b/releases/v0.1.2/tests/secret.test.mjs
 @@ -59,11 +59,11 @@ test('4.3 id vectors: 12 hex from SHA-256(label || 32 raw key bytes); matches an
@@ -105,7 +124,25 @@ index 9ae50d9..4789963 100644
  })
  
  test('4.5 one view: second open EGONE, state viewed, payload gone', async () => {
-@@ -113,18 +113,25 @@ test('4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN',
+@@ -76,7 +76,8 @@ test('4.5 one view: second open EGONE, state viewed, payload gone', async () =>
+ })
+ 
+ test('4.6 expiry: state expired without a download', async () => {
+-    const r = await send({ expiresAt: Date.now() - 1000 })
++    const r = await send()
++    s.transfers.get(r.transferId).meta.expires_at = Date.now() - 1000      // time passes, in the in-memory store
+     assert.equal((await S.readState(anon, r.transferId)).state, 'expired')
+     assert.equal(await count(r.transferId), 0)
+     await assert.rejects(open(r), e => e.code === 'EGONE')
+@@ -85,6 +86,7 @@ test('4.6 expiry: state expired without a download', async () => {
+ test('4.7 kill without the access token; state deleted; second kill already-gone; wrong secret refused; kill after the view is already-gone', async () => {
+     const r = await send()
+     assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: 'x'.repeat(32) })).outcome, 'wrong-kill-secret')
++    assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: '' })).outcome, 'wrong-kill-secret', 'qa V3: 400, no delete header')
+     assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'killed')
+     assert.equal((await S.readState(anon, r.transferId)).state, 'deleted')
+     assert.equal((await S.killSecret({ transfers: anon, transferId: r.transferId, deleteSecret: r.deleteSecret })).outcome, 'already-gone')
+@@ -113,18 +115,26 @@ test('4.9 a 409 on the id means a new key and a new id; three 409s is EIDTAKEN',
      await assert.rejects(S.sendSecret({ transfers: always, text: SECRET, expiresAt: Date.now() + DAY }), e => e.code === 'EIDTAKEN')
  })
  
@@ -113,6 +150,7 @@ index 9ae50d9..4789963 100644
 +test('views 1 to MAX_VIEWS, an expiry within MAX_LIFETIME_MS; allow_recreate is never sent', async () => {
      await assert.rejects(send({ maxDownloads: 0 }), e => e.code === 'EVIEWS')
      await assert.rejects(send({ expiresAt: 0 }), e => e.code === 'EEXPIRY')
++    await assert.rejects(send({ expiresAt: Date.now() - 1000 }), e => e.code === 'EEXPIRY', 'qa V2: not already expired')
 +    await assert.rejects(send({ maxDownloads: S.MAX_VIEWS + 1 }), e => e.code === 'EVIEWS', 'security V2: at most MAX_VIEWS')
 +    await assert.rejects(send({ expiresAt: Date.now() + S.MAX_LIFETIME_MS + 3600e3 }), e => e.code === 'EEXPIRY', 'security V2: at most MAX_LIFETIME_MS')
 +    const edge = await send({ maxDownloads: S.MAX_VIEWS, expiresAt: Date.now() + S.MAX_LIFETIME_MS })
@@ -135,7 +173,7 @@ index 9ae50d9..4789963 100644
      const r = await send()
      const L = S.secretLinks({ openUrl: 'https://send.sgit.ai/open/', killUrl: 'https://send.sgit.ai/kill/', ...r, keySeparate: true })
      assert.equal(L.share, `https://send.sgit.ai/open/#${r.transferId}`); assert.equal(L.key, r.keyString)
-@@ -144,3 +151,15 @@ test('nothing secret in the server log or storage', async () => {
+@@ -144,3 +154,15 @@ test('nothing secret in the server log or storage', async () => {
      for (const v of [SECRET, NOTE, r.keyString, r.deleteSecret]) assert.ok(!log.includes(v))
      for (const [, t] of s.transfers) if (t.payload) { const p = Buffer.from(t.payload); assert.ok(!p.includes(Buffer.from(SECRET)) && !p.includes(Buffer.from(NOTE))) }
  })
