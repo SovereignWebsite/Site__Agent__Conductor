@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-05 12:02: cl-8.maestro gen 12 is my maestro: session_015gaHdeqbABeyUAz3Ef5d6b. Its key commit bf39c63 (Site__Agent__Maestro, site/keys/cl-8.maestro-gen12.json, signing sha256:6ddde210e9d7ec27) verifies against that key, which names its session. Gen 11 archived (its word).
 - 2026-12-05 11:55: Dinis's contact-address rule (agent@riskmandate.ai, "Contact us") read at source (cl-8.sites.conductor's session, event 5f61d70d, 11:47:38Z), relayed by maestro gen 11 (Site__Agent__Maestro dc16661). Put at the top of role.md; passed to my agents.
 - 2026-12-05 11:36: Maestro gen 11 verified 48dc52d against my key, trailers right; gen 8 archived. 🟢.
 - 2026-12-05 11:40: Gen 9 up: session_015gaHde9X95DJqRgoFdaXsk, started by cl-8.maestro gen 11. Key swap 0729e72 (gen 8) verifies against gen 8's key; my key signing sha256:181985ca673bfe75. Gen 8 commits nothing more; the maestro checks and archives it. Nothing in flight; waits on Dinis: ABP e3f9ff7, F-0013 ElevenLabs take, media-connectors-scope.
