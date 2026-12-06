@@ -20,7 +20,7 @@ Finding ids: C1's items are cited as C1-Q1 to C1-Q14. R1 and R2 had no ids when 
 | First picture, desktop (px) | 1406 | 322 | 342 | 155 |
 | Page height, phone (screens) | 13.8 | 6.6 | 6.5 | 6.2 |
 | Page height, desktop (screens) | 7.9 | 3.8 | 3.5 | 3.4 |
-| HTML (KB) | 54 (plus 45 KB of images) | 75.2 | 73.1 | 77 |
+| HTML (KB) | 54 (plus 45 KB of images) | 76.6 | 74.5 | 78.4 |
 | Scripts, outside requests | 1 tap handler, 4 requests | 0, 0 | 0, 0 | 0, 0 |
 | C1 score (of 14) | 4.5 (C1 worked example) | 14 (own reading) | 14 (own reading) | 13.5 (own reading) |
 
@@ -138,5 +138,5 @@ Full pages: [390 light](c-town-by-town/390-light.png), [390 dark](c-town-by-town
 
 - No sideways scroll at 390 (scrollWidth equals clientWidth), no script, no request beyond the page itself, light and dark both rendered.
 - Contrast by calculation on the live tokens: body ink on background 16.5:1 (light) and 15.5:1 (dark); secondary text 6.5:1 and 7.9:1. Region colours are used as text only for large figures (30 px and up, bold), at 3.4:1 to 5.0:1, which meets AA for large text.
-- Under the build's 100 KB home limit (72 to 77 KB each, the two inline wordmarks being 31 KB of that).
+- Under the build's 100 KB home limit (75 to 79 KB each, the two inline wordmarks being 31 KB of that).
 - Content as published on 6 Dec 2026: stories from Editor c0efb78 (sha256 92259def..., matching content.lock.json at PrompTugal__News__Website 205886b); data figures, strap and 'How we made this' copied from the live home. The video poster is the site's own (build/assets/showreel-poster.webp), inline. Nothing invented; labels such as 'Find your town' and 'Follow (feed)' are wording proposals.

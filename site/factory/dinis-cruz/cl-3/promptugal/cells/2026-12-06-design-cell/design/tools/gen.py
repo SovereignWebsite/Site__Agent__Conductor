@@ -91,9 +91,17 @@ main>div>*,main>section>*,.hero>div>*{min-width:0}
 .chips a b{font-weight:400;color:var(--ink2);margin-left:4px}
 """
 
+URL="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/design/D1/"
+DESC="A design mock for the promptugal.news home, made by the PrompTugal design cell (task D1). Not the live site."
+OPTDIR=""
 def head(title, css):
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="robots" content="noindex">
+<meta name="description" content="{E(DESC)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="conductor.b"><meta property="og:locale" content="en_GB">
+<meta property="og:url" content="{URL}{OPTDIR}/mock.html"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(DESC)}">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(DESC)}"><meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
 <style>{BASE_CSS}{css}</style></head><body>"""
 def ptsb():
     return """<nav class="ptsb" aria-label="PrompTugal.news sites"><div class="w"><span class="wm">PrompT<b>u</b>gal<i>.news</i> sites</span><a href="./" aria-current="page">News</a><a href="https://data.promptugal.news/">Data</a><a href="https://weather.promptugal.news/">Weather</a><a href="https://videos.promptugal.news/">Videos</a><a href="https://civic.promptugal.news/">Civic</a></div></nav>"""
@@ -372,6 +380,7 @@ def option_c():
     return head("D1 option C: Town by town · PrompTugal.news (mock)", css) + body
 
 for name, fn in [("a-front-page", option_a), ("b-the-week", option_b), ("c-town-by-town", option_c)]:
+    OPTDIR = name
     os.makedirs(f"{OUT}/{name}", exist_ok=True)
     open(f"{OUT}/{name}/mock.html", "w").write(fn())
     print(name, os.path.getsize(f"{OUT}/{name}/mock.html"))

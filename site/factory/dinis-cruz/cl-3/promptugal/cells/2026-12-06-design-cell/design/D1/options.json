@@ -2,7 +2,7 @@
  "task": "D1",
  "lane": "design",
  "agent": "cl-3.promptugal.design@dinis",
- "updated": "2026-12-06T13:10Z",
+ "updated": "2026-12-06T13:30Z",
  "based_on": {
   "R1": "b477378",
   "R2": "db4b012",
@@ -149,7 +149,7 @@
      "first_picture_top_px": 322,
      "page_height_screens": 3.8
     },
-    "html_kb": 75.2,
+    "html_kb": 76.6,
     "scripts": 0,
     "external_requests": 0,
     "side_scroll_390": false
@@ -312,7 +312,7 @@
      "first_picture_top_px": 342,
      "page_height_screens": 3.5
     },
-    "html_kb": 73.1,
+    "html_kb": 74.5,
     "scripts": 0,
     "external_requests": 0,
     "side_scroll_390": false
@@ -475,7 +475,7 @@
      "first_picture_top_px": 155,
      "page_height_screens": 3.4
     },
-    "html_kb": 77,
+    "html_kb": 78.4,
     "scripts": 0,
     "external_requests": 0,
     "side_scroll_390": false
