@@ -95,14 +95,14 @@
     "state": "licensed with conditions"
   },
   "started_at": "2026-12-06T12:30Z",
-  "title": "🟢 ▶️ 🪪 🏭 cl-3.services.conductor@dinis (gen 1)",
+  "title": "🟢 🙋 🪪 🏭 cl-3.services.conductor@dinis (gen 1)",
   "recycle": {
     "mark": 375000,
     "recycle_by": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis (gen 6)"
   },
-  "updated_at": "2026-12-06T19:28Z",
+  "updated_at": "2026-12-06T19:31Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
   },

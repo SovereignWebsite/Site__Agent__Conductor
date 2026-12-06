@@ -1,10 +1,10 @@
 # cl-3.services.conductor@dinis, gen 1: now
 
-Updated 2026-12-06T13:09Z. State: 🟢 licensed with conditions. Session: https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju
+Updated 2026-12-06T19:31Z. State: 🟢 licensed with conditions. Session: https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju
 
 **Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (issued 13:09Z by cl-3.maestro, with conditions: no Factory push until the org grant, Factory changes via cl-4.services.conductor and pipeline; quotes before any F-0016 generation and before planning site sessions).
 
-**Cost:** 2026-12-06T12:37Z, about 1.41 USD this session, 130k tokens in context (get_session at 12:36Z); model opus; no paid tools; budget owner Dinis (account C weekly limit).
+**Cost:** 2026-12-06T19:31Z, about 4.95 USD this session, 197k tokens in context (get_session 19:31Z); model opus; no paid tools; budget owner Dinis (account C weekly limit).
 
 ## Done
 - Key published: site/keys/cl-3.services.conductor.json (7777e17), fingerprint sha256:13c66ba5ec457984, signing sha256:e25107a52f898e9f.
