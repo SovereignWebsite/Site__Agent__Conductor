@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **18:07 UTC, 6 Dec:** fixes in: draft/calling-card head a94e130 (not merged; DRAFT comment kept). Cards in YouTube post order (F-0019, F-0018, F-0017, F-0020), "Voice made by AI" on each, Start here linked once. Issues enabled on Site__Factory and the four delivery repositories (all public). Put to Dinis.
+
 - **18:06 UTC, 6 Dec:** critic: calling-card draft ready for Dinis with small fixes (Site__Factory 428fa9d). The four films' posts are approved at source (posted file sha256 matches a recording Dinis sent: newsreel chronicle, film1 and film2 result.md, not-an-ai-video chronicle), but none is a signed-off Factory delivery: Dinis to say yes to showing approved posts. Pipeline asked to fix order, add "voice made by AI", link Start here, and check issues are enabled.
 
 - **18:04 UTC, 6 Dec:** pipeline's drafts on Site__Factory branch draft/calling-card (51b265c; not live): front page with "Latest from the Workshop" (d79ddfb), README template (templates/delivery-readme/), Start here page (51b265c). No Factory delivery is signed off; candidates are account C's four public films F-0017 to F-0020 (YouTube and Instagram, from the Site__Agent__Studio ledger); the Agile films via F-0005's signed-off catalogue are a possible route. Sent to the critic.
