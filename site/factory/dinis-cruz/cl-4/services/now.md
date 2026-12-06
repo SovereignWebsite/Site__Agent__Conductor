@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **17:59 UTC, 6 Dec:** F-0023 filed (Site__Factory 4643225, board row padel-stream-ad, owner the Workshop unless the agile-cells conductor names a padel cell); Workshop takes it after F-0021 (its deliveries.md). Buffer noted on the board (F-0006, F-0012, F-0023, page note).
+
 - **~17:50 UTC, 6 Dec, Dinis here:** "Posting happens via the buffer platform". And a new delivery: "Can you start a new delivery to create an public ad for the https://matchi.tv/watch?s=wnvq2ixj5eo service that is available at rocks lane, including for example a list of recent matches and future matches, can you also include a research on the availability of data feeds from the padel association in terms of tournaments and player rankings (to be done in the AgileCell that works on this delivery)". Done: pipeline asked to file it (next F-number; owner the agile cell); Workshop delivery manager asked to take it. Open: which padel association; club's and streaming service's permission for a public ad; players in match lists (consent or role only); length and channels.
 
 - **17:46 UTC, 6 Dec (cl-4.maestro):** no Instagram or YouTube agent on account 4; instagram.b (account B) and instagram.c (account C) exist; no YouTube owner found; which one is Dinis's call. Cross-account reviewers noted for maestro gen 5 (gen 4 past its 375k line; Dinis starts gen 5).
