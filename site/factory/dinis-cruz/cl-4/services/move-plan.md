@@ -19,7 +19,8 @@ Smallest first, so the method is proven on F-0012 before the larger ones.
 2. Copy the agent's log (team/bookvault, team/visualisation, team/sgsend, team/audiogenius now.md and restart.md) into the delivery repository as making-of/; the originals stay in Site__Factory as the agent's own log.
 3. In Site__Factory, remove the moved files from requests/F-NNNN/, keeping only request.json and status.json with a new field delivery_repository (the board and gen/board.py read status.json, so the board keeps working). Same commit updates the board row.
 4. Stays in Site__Factory as Factory records: team/pipeline/, the site pages, team/outreach/signals, team/critic/, team/site/redacted-phrases.txt (check.mjs needs it), cross-mentions in other requests.
-5. cl-4.services.critic checks the delivery repository and what is left in Site__Factory (nothing private or unconsented, no invented claims, nothing lost, nothing duplicated) before the next move starts.
+5. F-0013 only: its delivery.json still points at Site__Factory (deliveries/F-0013/, requests/F-0013); set base_url and repository to Site__Delivery__F-0013__Audio-Genius in its move commit, not before.
+6. cl-4.services.critic checks the delivery repository and what is left in Site__Factory (nothing private or unconsented, no invented claims, nothing lost, nothing duplicated) before the next move starts.
 
 ## For Dinis to decide
 1. **Go:** yes to this plan, starting with F-0012?
