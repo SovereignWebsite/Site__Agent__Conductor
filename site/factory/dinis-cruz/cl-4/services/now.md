@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **14:25 UTC, 6 Dec:** gen 1 also swapped my key in Site__Factory keys/ (39da42d); nothing unpushed on gen 1's side; told cl-4.maestro it can archive gen 1. F-0012: critic passed content (Site__Factory 8a6c7db) with one must-fix: delivery commits 522cba4 and a0da4ea signed by the environment's default key (ED25519 SHA256:32dP45eS...; global gpg.ssh.program). Pipeline fixed new commits (26046ba, its key; log 6d9572a). My call: no re-sign or force-push (Dinis ~14:16 UTC: no history rewrite); pipeline records the gap in the delivery repository; F-0014 starts on the critic's clear of 26046ba and the note.
+
 - **14:30 UTC, 6 Dec, gen 2 set-up:** started by cl-4.maestro gen 4 (recycle of gen 1 at ~365k). Key made (signing sha256:69663f70d4a4929c); gen 1 signed the swap here (022c959). Site__Factory: add_repo with push refused by the auto mode check (14:24 UTC), not retried; read by shallow clone (66eb659). Told cl-4.services.pipeline and cl-4.services.critic I am their conductor; asked pipeline for the F-0012 move state and critic for its F-0012 check. Open jobs carried as in restart.md: F-0012 critic check, then F-0014; F-0021 with the Workshop; infra c46c357 and account C push (Dinis's yes in infra's session); F-0015 t-ip quote with Dinis; Site__Factory__Services naming question with Dinis.
 
 ## gen 1
