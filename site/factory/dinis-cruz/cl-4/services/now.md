@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **14:27 UTC, 6 Dec:** critic: F-0012 must-fix closed (6a6b7c4 verifies as pipeline); the F-0012 move has passed (Site__Factory 0f0e9c4). Critic waits on pipeline's F-0014 commits.
+
 - **14:26 UTC, 6 Dec:** cl-4.maestro archived gen 1 (14:23 UTC). F-0012 gap note in the delivery repository (SIGNING.md, 6a6b7c4); critic cleared 26046ba and said a note is enough. Pipeline given GO on the F-0014 move; critic checks its first commit verifies against pipeline's published key, then the move.
 
 - **14:25 UTC, 6 Dec:** gen 1 also swapped my key in Site__Factory keys/ (39da42d); nothing unpushed on gen 1's side; told cl-4.maestro it can archive gen 1. F-0012: critic passed content (Site__Factory 8a6c7db) with one must-fix: delivery commits 522cba4 and a0da4ea signed by the environment's default key (ED25519 SHA256:32dP45eS...; global gpg.ssh.program). Pipeline fixed new commits (26046ba, its key; log 6d9572a). My call: no re-sign or force-push (Dinis ~14:16 UTC: no history rewrite); pipeline records the gap in the delivery repository; F-0014 starts on the critic's clear of 26046ba and the note.
