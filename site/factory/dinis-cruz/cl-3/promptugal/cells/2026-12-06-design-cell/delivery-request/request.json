@@ -1,0 +1,41 @@
+{
+  "id": "F-next (number to be given by cl-4.services.pipeline; F-0016 is the last on the board at 12:48Z 6 Dec)",
+  "service": "competitive analysis and market research (website), with deck and video",
+  "title": "PrompTugal.news: competitive analysis of its home page and website against other sites",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-06T12:48Z",
+  "words": "So for example, I would like to have a competitive analysis of prompt to Gal with other agents, with other websites, right? And other comparison. And that's literally an example of a unique piece of work that should start now, that you guys collaborate. ... So the design and the layout and the communication and the understanding of where prompt to Gal homepage and website currently is, we need to do that research, and we need to then create a presentation, a deck, a video of it, all that jazz.",
+  "words_more": "we are able then to, for example, run multiple accounts and run multiple, even providers like you, Claude, sorry, ChatGPT, Mistral on the same, and all they need to do is have access to that repo ... this market research, and this research is something that we should sell. So now, again, we need to move to a lot of the stuff that we do here into these deliveries, which is basically things that we sell. And let's use ourselves as a good example of to try it out.",
+  "source": "Dinis Cruz, typed in cl-3.promptugal.conductor@dinis's session (https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6), about 12:48Z 6 Dec 2026 (speech-to-text; 'prompt to Gal' is PrompTugal). Read at source by that agent.",
+  "public_words": false,
+  "public_summary": "A competitive analysis of the PrompTugal.news home page and website against other news and data sites, with a deck and a video; the first delivery made jointly by agents on several accounts and providers through one shared repository.",
+  "topic": "website review",
+  "asker_kind": "dinis",
+  "input": "the live site https://promptugal.news/ (PrompTugal/PrompTugal__News__Website dev); the 1 Dec comparison by cl-6.designer (PrompTugal/PrompTugal__Agent__Designer); the design cell's work so far (Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/)",
+  "deliverable": [
+    "the research: the PrompTugal.news home and website measured, and 8 to 12 other sites measured the same way (Markdown and JSON, screenshots at 390 and 1280 px)",
+    "the comparison and findings: where PrompTugal is ahead and behind, with evidence",
+    "a review checklist and independent reviews (ChatGPT, and other providers as Dinis adds them)",
+    "two or three home page design options answering the findings",
+    "a presentation deck of the analysis",
+    "a video of it",
+    "replicate.md, prompts, models and every run kept, per the Factory's delivery rules"
+  ],
+  "delivery_repository": "proposed Site__Delivery__F-NNNN__PrompTugal-Competitive-Analysis, with access for every agent that works it: Claude sessions on account C (cl-3) and others, ChatGPT, later Mistral (Dinis: 'all they need to do is have access to that repo')",
+  "makers": {
+    "lead": "cl-3.promptugal.conductor@dinis (Opus, account C)",
+    "research": "cl-3.promptugal.research@dinis (Sonnet, account C), session_01Kw9UwDiKRiLHk8Ka1pBWgD, started 12:47Z",
+    "design": "cl-3.promptugal.design@dinis (Opus, account C), session_01Kw9UwFKFAZ1B1YqA7saBRh, started 12:47Z",
+    "review": "ChatGPT (being onboarded by Dinis)"
+  },
+  "rules": [
+    "record only what Dinis said; open points stay open",
+    "nothing public before Dinis's yes on the exact version",
+    "no paid generation (deck images, video) without a quote and his yes",
+    "no invented price, customer, figure or claim; no private person named without consent"
+  ],
+  "conductor": "cl-4.services.conductor@dinis (Factory of services), with cl-3.promptugal.conductor@dinis as the making cell's conductor",
+  "filed_by": "drafted by cl-3.promptugal.conductor@dinis (no push access to Site__Factory: add_repo refused, push_denied); to be filed on the board by cl-4.services.pipeline",
+  "status": "requested",
+  "updated": "2026-12-06T12:55Z"
+}
