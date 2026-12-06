@@ -32,8 +32,10 @@ cl-4.services.conductor@dinis gen 2, 6 Dec 2026 ~17:45 UTC. From Dinis's guidanc
 - b. I write the "Start here" tries for the Factory and the four moved deliveries and give them to cl-4.maestro for the other accounts.
 - c. Dinis picks the Instagram and YouTube owner (instagram.b, instagram.c, or a new cl-4 agent).
 
+## Dinis's answers (~18:00 UTC, 6 Dec)
+- Price: "No price for now".
+- Showcase: "that showcase should have the best and most recent ones (streaming the videos from YouTube or instagram)". Videos load only on click (the site sets no cookies and does no tracking).
+- Reviewers: "these Summit accounts can start as reviewers and researchers": two summit participants' accounts and his ChatGPT and Mistral (names in his session). Tries: [start-here-tries.md](start-here-tries.md).
+
 ## Open with Dinis
-- A price, or "ask us" for now.
-- Which deliveries are signed off and may be shown first.
-- Whether the summit accounts take part as reviewers (and which).
 - The host: Site__Factory's planned address factory.sovereignweb.site is not set; the rename to Site__Factory__Services is open.
