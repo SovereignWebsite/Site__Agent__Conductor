@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **14:31 UTC, 6 Dec:** F-0015 moved by pipeline: Site__Delivery__F-0015__SG-Send dev d767bfc (key), 774a9df (content, identical to Site__Factory a252b29, t-ip quote untouched); Site__Factory c8fa1cd. With the critic. F-0013 last (23M; its move commit also updates delivery.json base_url and repository), after the critic's clear.
+
 - **14:29 UTC, 6 Dec:** critic passed the F-0014 move (Site__Factory a252b29: signatures G, content identical, privacy clean; closes its F-0014 frames note). Small, for Dinis: three videos over 500 KB in git (2.55, 0.89, 0.60 MB). Pipeline given GO on F-0015 (content unchanged; t-ip quote stays with Dinis).
 
 - **14:28 UTC, 6 Dec:** F-0014 moved by pipeline: Site__Delivery__F-0014__Team-Visualisation dev 5566808 (key), 9f7f30c (content, identical to Site__Factory 0f0e9c4); Site__Factory 1171b1c. Sent to the critic; F-0015 held until its clear.
