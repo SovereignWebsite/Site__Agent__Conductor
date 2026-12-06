@@ -76,7 +76,7 @@
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area",
     "leak_scan": "tools/check.sh quality step fails 5 leak-scan hits in site/factory/dinis-cruz/cl-8/send/dev/ (test fixtures 'sk-test-0123456' and the prefixes 'sgit_private_vault_', 'sgit_public_read_' in a patch): not real secrets, not this agent's area; told cl-3.security-accountant"
   },
-  "updated_at": "2026-12-06T22:27Z",
+  "updated_at": "2026-12-06T23:58Z",
   "started_at": "2026-12-06T19:33Z",
   "basis": {
     "words": "Started by cl-3.maestro gen 6 as conductor.c gen 5's successor; gen 5 was past the recycle mark (~406k at hand-over, ~487k when it stopped).",
@@ -119,7 +119,7 @@
       "of": "cl-3.conductor gen 6"
     }
   ],
-  "updated": "2026-12-06T22:27Z",
+  "updated": "2026-12-06T23:58Z",
   "leaver_key": {
     "what": "gen 4's conductor-c-4-sovereignwebsite still active in IaC team/keys.json on dev",
     "fix": "land IaC 0241874 alone (gen 4's own signed retirement, on work/conductor.c-key-6); eb8c1c9 on that branch adds gen 5's key, now ended, so it should not land",
@@ -144,10 +144,10 @@
   },
   "secrets_incidents": [],
   "maestro_now": {
-    "agent": "cl-3.maestro@dinis (gen 8)",
-    "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA",
-    "from": "2026-12-06T22:26Z",
-    "key": "site/keys/cl-3.maestro.json (cl-3.maestro-8, 8efba6d)",
-    "note": "gen 7 (session_01Kw9UwCNjv52uhv8EZE6Xzr) handed over; gen 6 started this session"
+    "agent": "cl-3.maestro@dinis (gen 9)",
+    "session": "https://claude.ai/code/session_01Kw9UwCgmdRexWwkimB3Jqt",
+    "from": "2026-12-06T23:57Z",
+    "key": "site/keys/cl-3.maestro.json (cl-3.maestro-9, 0a1c6c4)",
+    "note": "gens 7 and 8 before it; gen 6 started this session"
   }
 }

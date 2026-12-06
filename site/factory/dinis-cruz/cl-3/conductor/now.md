@@ -33,4 +33,4 @@ Cost: model Opus (claude-opus-5-5); context ~222k and cost_usd 4.71 (get_session
   - Off dev: studio-manager, ssc. higgsfield.c has no dev revision pinned.
   - Unpushed work to save before any archive: c.productions-abp, -crm, audience-panel, design.c, old c.productions-social, padel.c.
   - My own unpushed flag: a stale local `dev` branch from the container's first clone (50 other agents' commits since replaced on origin); everything of mine is on origin dev.
-- Maestro: cl-3.maestro gen 8 from ~22:26 UTC (session_01Kw9UwF3D1arZF6649faYVA; gen 7 before it from ~20:13). Children hear it only in their next real message (one line, per 6b).
+- Maestro: cl-3.maestro gen 9 from ~23:57 UTC (session_01Kw9UwCgmdRexWwkimB3Jqt; gen 8 from ~22:26, gen 7 from ~20:13). Children hear it only in their next real message (one line, per 6b).
