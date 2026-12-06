@@ -1,0 +1,17 @@
+{
+  "agent": "cl-3.promptugal.conductor.twin@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "status": "active",
+  "fingerprint": "sha256:c8038a67656a386a",
+  "signing_fingerprint": "sha256:3ad8f7a6dbfc068a",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKznl8igr5eQhBmzIkaxZhaKcso54WJ4i21AyzZwC8melVgPS10J8SdKqmPou+k4wnsdo2gq4f7WZ6cr+1svzpY=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAstBy5Vp9xsJTGRGHQYFW\nr3yXKB3QuhEhMHYZ3Hzw7mnnqELXesQka/G3frXA7jgtMA8UPw7/TNVMdWvsPgHd\n07XKtAz25aN3Uh4BFbmAZatAUT9khRl4Ljm5RnCzRAcxeNjsrTiaDNiRJbzf+wvd\nMF1nE7Man6bNCt8Ni2CN1RCSaQQqn/5rIsEv8MWcPITnq270rCpqtzxEgyc1KR+c\nOKyHBXn3zqBf0oc13KXfbNLbsjgu9DtS1wghY4DpA+LliP/zYGo/2jxRNGZNkLsO\nlKcdwx2f1Xd4BPV4vlCtEI5gLaGSORISs+VEOlDoPGl5n16cUaQRzGZjywWllQFk\ndvkVC9ez6YX3DZOOXkofvtagARqk/6w4fZoaMeI2HSzIKAM9E24RFvpGvQPuWhB6\nYrcQ/RPUUocFJ9bNu/zYSICWrIUJUV9HBd3agnlijvx9zgL3IEfZSZafklla6Y9V\nMBCuQL2iMDqaiRHir+LtsklJ5YAxSuO4pBkOwTL1K/Eu3hADWNhy8DXW/qKTmbMq\nurv3gIbaAT26iJe8NTImE2EB83jbcvGh/BtMY+5w98uenORM+ecCLmhvVFJNKoHF\nZ7ab+UryCo/j5nk2hP24Rkg+JGpp+92O7MTQ1o+7q8WuqYfbN26vnRGhhM9EkySC\nKFgghuzY8tH1Xcwf64Tvw5MCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAErOeXyKCvl5CEGbMiRrFmFopyyjnh\nYniLbUDLNnALyZ6VWA9LXQnxJ0qqY+i76TjCex2jaCrh/tZnpyv7Wy/Olg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-promptugal-conductor-twin-sovereignwebsite",
+    "fingerprint": "sha256:c8038a67656a386a",
+    "signing_fingerprint": "sha256:3ad8f7a6dbfc068a"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
