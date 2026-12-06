@@ -85,7 +85,7 @@
   "blockers": [
     {
       "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",
-      "who": "cl-3.maestro, through account C's decisions agent first, then Dinis (JML C1). No key file routed through another account's agent without Dinis's yes.",
+      "who": "SovereignWeb-Site org owner's GitHub grant (Dinis has said yes, per cl-3.maestro 13:07Z); meanwhile Factory changes via cl-4.services.conductor and cl-4.services.pipeline (61abcd4)",
       "since": "2026-12-06T12:32Z"
     }
   ],
@@ -102,7 +102,7 @@
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis"
   },
-  "updated_at": "2026-12-06T12:38Z",
+  "updated_at": "2026-12-06T13:08Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
   },
