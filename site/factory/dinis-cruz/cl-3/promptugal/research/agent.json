@@ -20,10 +20,12 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and the cell folder, lane research/)",
-    "work": ["PrompTugal/PrompTugal__News__Website dev (read, shallow clone)"]
+    "work": [
+      "PrompTugal/PrompTugal__News__Website dev (read, shallow clone)"
+    ]
   },
   "cell_folder": "site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/",
-  "state": "active",
+  "state": "idle, tasks R1 R2 C1 in review",
   "waiting_on": [],
-  "updated": "2026-12-06T12:52Z"
+  "updated": "2026-12-06T13:45Z"
 }

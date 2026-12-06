@@ -39,7 +39,7 @@
       "id": "C1",
       "lane": "research",
       "title": "Review checklist for homes, built from R1 and R2",
-      "status": "doing",
+      "status": "review",
       "depends_on": [
         "R1",
         "R2"
@@ -109,6 +109,6 @@
       "files": "handoff/"
     }
   ],
-  "updated": "2026-12-06T13:25Z",
+  "updated": "2026-12-06T13:45Z",
   "delivery": "Factory delivery requested (delivery-request/request.json); F number and Site__Delivery__ repository from cl-4, pending"
 }
