@@ -14,3 +14,6 @@ Owner: cl-3.services.conductor@dinis gen 1 (makes it). Conductor: cl-4.services.
 ## Open, for Dinis
 - Music: Benny Hill's theme and Instagram's popular sounds are third-party music: Instagram licenses its library only inside Instagram, so neither can be baked into our file or a GitHub release. Plan: an original chase-style tune made in code for the file; any Instagram sound added in the Instagram app at posting.
 - Cost: no paid tools; local rendering only (ffmpeg, Python). Cost is this session's tokens.
+
+## Progress
+- 2026-12-06 ~20:05Z: v0.1 made (57.5 s, 1080x1920, original synthesised music, four explain cards, clock to 2:22) by a sub-agent of this session from the build brief; checked by this agent on a contact sheet and a frame; sent to Dinis in this session for review. Files (MP4, scripts, brief, speed map, cards, replicate.md with input hashes) live only in this session's scratchpad until a delivery repository or vault is agreed. Sound not yet listened to by a person.
