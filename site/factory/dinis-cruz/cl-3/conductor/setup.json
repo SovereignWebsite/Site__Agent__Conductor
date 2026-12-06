@@ -74,7 +74,7 @@
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area"
   },
-  "updated_at": "2026-12-06T19:50Z",
+  "updated_at": "2026-12-06T19:58Z",
   "started_at": "2026-12-06T19:33Z",
   "basis": {
     "words": "Started by cl-3.maestro gen 6 as conductor.c gen 5's successor (refresh: gen 5 at ~406k, past the 375k mark).",
@@ -82,7 +82,7 @@
     "when": "2026-12-06 ~19:33 UTC"
   },
   "lane": "Account C's conductor: starts, recycles and checks account C's agents (c.productions and its leads and seats, instagram.c, cl-3.social, cl-3.crm.design-agencies, factory.c, c.abp, c.sgit, data-centres lead); keeps their claims and asks; reports to Dinis and cl-3.maestro.",
-  "title": "🟢 ⏳ 🧭 cl-3.conductor@dinis (gen 6)",
+  "title": "🟣 ⏳ 🧭 cl-3.conductor@dinis (gen 6)",
   "licence": {
     "state": "not yet licensed: ask cl-3.maestro for the License to Operate round once set-up passes",
     "file": null
@@ -99,7 +99,7 @@
       "of": "cl-3.conductor gen 6"
     }
   ],
-  "updated": "2026-12-06T19:50Z",
+  "updated": "2026-12-06T19:58Z",
   "leaver_key": {
     "what": "gen 4's conductor-c-4-sovereignwebsite still active in IaC team/keys.json on dev",
     "fix": "land IaC 0241874 alone (gen 4's own signed retirement, on work/conductor.c-key-6); eb8c1c9 on that branch adds gen 5's key, now ended, so it should not land",
