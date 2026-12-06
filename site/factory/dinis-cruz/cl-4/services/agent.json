@@ -66,14 +66,9 @@
       "what": "push for account C on SovereignWeb-Site (cl-3.services.conductor)",
       "who": "Dinis",
       "since": "2026-12-06T12:49Z"
-    },
-    {
-      "what": "F-0017 to F-0020 filed",
-      "who": "cl-4.services.pipeline",
-      "since": "2026-12-06T12:50Z"
     }
   ],
-  "updated": "2026-12-06T12:51Z",
+  "updated": "2026-12-06T12:53Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
