@@ -1,5 +1,7 @@
 # cl-3.promptugal.conductor: now (6 Dec 2026, 12:15 UTC)
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json (issued 12:22 UTC by cl-3.maestro, with conditions: quote the design cell before Dinis decides (done: proposal.md, Quote); leave site/index.html to its owner (account B); keep setup.json and the cost line current).
+
 Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key signing sha256:3ad8f7a6dbfc068a (site/keys/cl-3.promptugal.conductor.json, 78ab1cf).
 
 Cost: ~200k tokens of context, session cost about 3.3 USD as get_session reports (12:20 UTC); no paid tools.

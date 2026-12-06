@@ -38,5 +38,6 @@
     "cost_reporting": "a cost line in now.md at each update (tokens used and session cost as get_session reports)"
   },
   "checks": {"tools/check.sh": "fails on site/index.html (no Open Graph tags) before and after this agent's commits; not in its area; reported"},
-  "updated": "2026-12-06T12:25Z"
+  "licence": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json",
+  "updated": "2026-12-06T12:30Z"
 }

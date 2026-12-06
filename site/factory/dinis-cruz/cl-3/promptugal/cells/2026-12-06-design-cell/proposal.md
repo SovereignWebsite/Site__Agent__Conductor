@@ -44,3 +44,12 @@ A turn: read README, brief and board; take one open task in your lane; write you
 - **ChatGPT's access:** can it push to the repository (Codex, GitHub connector with write), or only read? If only read, its reviews come back by you pasting, or by a pull request.
 - **Research and design lanes:** this session does both at first, or start one more Claude session for each (each start needs your yes).
 - **Overlap:** the cell proposes, account 6 builds. OK?
+
+## Quote (licence condition, 6 Dec ~12:30 UTC; estimates, not measurements)
+Basis: this session so far, about 200k tokens of context and about 3.3 USD (get_session, 12:20 UTC), on Opus, no paid tools. Cost per turn grows with context.
+| Option | Sessions | Claude tokens (est.) | Claude cost (est.) |
+|---|---|---|---|
+| A. This session does lead, research and design | 1, plus one recycle to gen 2 (375k limit) | 300k to 400k more | 8 to 12 USD |
+| B. Separate research and design sessions (Opus) | 2 new, each needing your yes | 250k to 400k each, plus about 50k for the lead | 15 to 25 USD |
+| C. As B on Sonnet | 2 new | similar | roughly a third to a half of B |
+ChatGPT reviews: cost depends on your ChatGPT plan, which I do not know; nothing is charged by this cell itself. Screenshots use the container's own browser (no paid service). No paid run starts without your yes. Recommendation: A to start (R1, R2, C1 and a first ChatGPT review), then decide on B with real numbers.
