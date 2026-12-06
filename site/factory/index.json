@@ -180,6 +180,12 @@
           "account": "cl-3",
           "project": "PrompTugal design cell, research lane",
           "path": "/factory/dinis-cruz/cl-3/promptugal/research/agent.json"
+        },
+        {
+          "agent": "cl-3.conductor@dinis",
+          "account": "cl-3",
+          "project": "Account C's conductor (successor of conductor.c)",
+          "path": "/factory/dinis-cruz/cl-3/conductor/agent.json"
         }
       ]
     }

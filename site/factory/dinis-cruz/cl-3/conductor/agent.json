@@ -1,0 +1,48 @@
+{
+  "agent": "cl-3.conductor@dinis",
+  "name": "cl-3.conductor",
+  "generation": 6,
+  "predecessor": {
+    "agent": "conductor.c@SovereignWebsite.dinis (gen 5)",
+    "session": "https://claude.ai/code/session_01Kw9UwD3L8zyf39bRYUrKqc"
+  },
+  "name_note": "Name proposed by conductor.c gen 5 because gen 4's conductor.c key is still live in IaC team/keys.json; Dinis may confirm or change it.",
+  "account": "cl-3",
+  "owner": "dinis-cruz",
+  "project": "Account C's sessions (SovereignWebsite, Studio productions, Instagram, social)",
+  "role": "Account C's conductor: starts, recycles and checks account C's agents (c.productions, instagram.c, cl-3.social, factory.c, c.abp, c.sgit and the rest); keeps their claims and asks; reports to Dinis and cl-3.maestro.",
+  "session": "https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg",
+  "started": "2026-12-06T19:33Z",
+  "started_by": {
+    "agent": "cl-3.maestro@dinis (gen 6)",
+    "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "Dinis Cruz; cl-3.maestro@dinis gen 6 (send_message)",
+  "key": {
+    "file": "site/keys/cl-3.conductor.json",
+    "commit": "441c12b",
+    "fingerprint": "sha256:e9a328fb1abf4073",
+    "signing_fingerprint": "sha256:e492d58040d87f3c"
+  },
+  "state": "🟢 set up; next: second health score from cl-3.jml",
+  "waiting_on": [
+    {
+      "what": "second health score of this conductor",
+      "who": "cl-3.jml",
+      "since": "2026-12-06T19:40Z"
+    },
+    {
+      "what": "confirmation of the name cl-3.conductor",
+      "who": "Dinis",
+      "since": "2026-12-06T19:33Z"
+    }
+  ],
+  "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
+  "title": "🟢 🧭 cl-3.conductor@dinis (gen 6)",
+  "recycle": {
+    "mark": 375000,
+    "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
+  },
+  "updated": "2026-12-06T19:40Z"
+}

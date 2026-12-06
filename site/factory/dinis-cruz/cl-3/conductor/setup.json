@@ -1,0 +1,66 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-3.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg",
+  "generation": 6,
+  "account": "cl-3 (account C)",
+  "model": "opus",
+  "parent": {
+    "agent": "cl-3.maestro@dinis (gen 6)",
+    "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR"
+  },
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-3/conductor/",
+    "access": "push (session source)",
+    "key_commit": "441c12b"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/SovereignWebsite__IaC",
+      "branch": "work/conductor.c",
+      "role": "conductor.c's board (status.json, claims.md, restart.md hand-over 1a13e66)",
+      "access": "read (shallow clone); attach with push only to write the board",
+      "push_needed": true
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Studio",
+      "branch": "dev",
+      "role": "c.productions' pipeline (site/productions/**)",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "account C logistics (site/factory/dinis-cruz/account-c/): licence round, asks, outboxes",
+      "access": "read",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__JML",
+      "branch": "dev",
+      "role": "health scores and the start-prompt template (.agent-setup.md 2.7)",
+      "access": "read",
+      "push_needed": false
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-3.conductor.json",
+    "commit": "441c12b",
+    "fingerprint": "sha256:e9a328fb1abf4073",
+    "signing_fingerprint": "sha256:e492d58040d87f3c"
+  },
+  "wake": "none of its own; woken by Dinis or messages",
+  "recycle": {
+    "mark": 375000,
+    "how": "get_session context_usage each turn; at 375k: ♻️ title and hand-over in restart.md"
+  },
+  "budget": "No new sessions (other than refreshes under the 28 Nov standing rule), paid runs or connectors without Dinis's yes in this session.",
+  "checks": {
+    "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area"
+  },
+  "updated_at": "2026-12-06T19:40Z"
+}
