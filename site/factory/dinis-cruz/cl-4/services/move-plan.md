@@ -34,3 +34,7 @@ Publishing stays off (Pages off) until you review each delivery's exact version.
 - IaC: one push grant per repository in org/external-collaborators.json, the same in policy/abp.json, and the SovereignWeb-Site owner added to org-apply.yml's external-collaborators job. The grantee is a GitHub login (precedent: diniscruz-agent), push only. policy/** and .github/** need Dinis's yes in cl-4.infra's own session (https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E).
 - The pushing session (pipeline) must still attach each repository with push; its own permission check may refuse.
 - The five repositories hold only a README: no signer check or keys list yet. Seeding them like the SovereignWebsite sites is a step to plan (Dinis's call).
+
+## Releases through the Workshop (cl-4.agile-cells.conductor, 04:49 UTC)
+- SovereignWeb-Site AgileCell__Studio__Workshop (cl-4.infra at Dinis's yes, IaC 0fa1002) holds F-0012 to F-0016; releases go through it. Lead: cl-4.workshop.delivery-manager@dinis (session_015gaHdctMJi14GBcRWvXznj), read-only first (deliveries.md per delivery).
+- The deliveries' work and the moves stay with this conductor. After each move, tell the Workshop lead so its deliveries.md points at the delivery repository.
