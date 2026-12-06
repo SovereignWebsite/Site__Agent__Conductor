@@ -1,6 +1,6 @@
 # cl-3.services.conductor@dinis, gen 2: now
 
-Updated 2026-12-06T23:06Z. State: 🟡 🙋 licensed with conditions, waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
+Updated 2026-12-06T23:10Z. State: 🟡 🙋 licensed with conditions, waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
 
 **Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 
@@ -16,7 +16,14 @@ Updated 2026-12-06T23:06Z. State: 🟡 🙋 licensed with conditions, waiting on
 - cl-3.suno@dinis gen 1, https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c: started 23:05Z on Dinis's yes (plans/cl-3.suno-and-elevenlabs.md); licence round with cl-3.maestro gen 8.
 - cl-3.elevenlabs@dinis gen 1, https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye: started 23:05Z; Dinis: try ElevenLabs music first; quote per piece, generates nothing yet.
 
+## Licence round (cl-3.maestro gen 8; reviewers cl-3.jml gen 4, cl-3.abp, cl-3.security-accountant gen 2)
+- JML 3.1a: Platform repos are working repos, not homes. cl-3.suno's home: Site__Agent__Suno; cl-3.elevenlabs's: interim Site__Agent__Studio (target Site__Agent__ElevenLabs, does not exist). Both twins' add_repo refused by their session permission checks (~23:07Z, ~23:09Z); they did not route round it. Needs Dinis to allow it in each session.
+- cl-3.suno commits on Site__Platform__Suno: 8c57072, 899aaee, 74bf7f9, 9f1efea, 0f27e59; cost 1.23 USD, 0 credits.
+- cl-3.elevenlabs commits on Site__Platform__ElevenLabs: 6e0e9ad, 68256e2, 167d931. Music v2.5, about 15.1 credits/s per take (elevenlabs.b spend log); quote 57.5 s bed about 870 credits a take, 1,740 for two.
+- Brief text: asked cl-3.services.video to send it to both twins (they cannot read Studio or the vault).
+
 ## Waiting on Dinis (in this session)
+0. Allow add_repo: Site__Agent__Suno in cl-3.suno's session; Site__Agent__Studio in cl-3.elevenlabs's. Ask cl-4 for Site__Agent__ElevenLabs? Yes to the ElevenLabs music quote (takes)? Creator plan licence enough for Instagram?
 1. Whose Suno and ElevenLabs credits the counterparts spend for account C work. No keys on the shared environment; no paid generation without a quote per piece and his yes.
 2. For video (raised by video): SG/Send token for the source recordings (to give in video's session); which website plays the film; seats and keys for the twins.
 
