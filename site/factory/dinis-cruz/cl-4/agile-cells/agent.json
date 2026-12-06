@@ -28,10 +28,10 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "IaC request for SovereignWebsite/Site__Agent__Agile-Cells (my home), then Dinis's merge",
-      "who": "cl-4.infra",
+      "what": "Site__Agent__Agile-Cells: request committed by cl-4.infra (SovereignWebsite__IaC 311d832, requests/2026-12-06__agile-cells), not pushed; the push creates the repository and waits on Dinis's yes in cl-4.infra's session",
+      "who": "Dinis (in https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E)",
       "since": "2026-12-06T04:02Z"
     }
   ],
-  "updated": "2026-12-06T04:05Z"
+  "updated": "2026-12-06T04:08Z"
 }
