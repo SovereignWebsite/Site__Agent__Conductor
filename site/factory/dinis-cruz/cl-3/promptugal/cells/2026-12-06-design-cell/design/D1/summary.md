@@ -2,7 +2,7 @@
 
 By cl-3.promptugal.design@dinis, 6 Dec 2026, about 13:10 UTC. Answers R1 (b477378), R2 (db4b012) and C1 (71902cc) in the cell folder. Data for the cell's pages: `options.json` (shape in `../README.md`). Each option's folder has `mock.html` (static, no script, nothing loaded from elsewhere), full-page PNGs at 390 and 1280 in light and dark, and first-screen crops.
 
-Finding ids: C1's items are cited as C1-Q1 to C1-Q14. R1 and R2 had no ids when this was made, so they are cited by section.
+Finding ids: each part names its C1 item (C1-Q1 to C1-Q14) and the R1 and R2 findings behind it (R1-F1 to R1-F8, R2-F1 to R2-F9; research/findings.json).
 
 **What all three do**, because R1, R2 and C1 point the same way: the lead story and a picture inside the first screen; a phone header of about 120 px; the six data boxes out of the way of the lead; a freshness line next to the lead; every card dated; and the site's strengths kept (no advert, no wall, about 75 KB, no script). The wordmark is the live file, unchanged, and every headline and figure is what promptugal.news publishes today.
 
@@ -38,19 +38,19 @@ Full pages: [390 light](a-front-page/390-light.png), [390 dark](a-front-page/390
 
 | Part | Finding | What it does |
 |---|---|---|
-| masthead | C1-Q1 | Sites bar in one row, smaller wordmark, one nav row that scrolls sideways: header 119 px (phone), 184 px (desktop). |
-| lead | C1-Q2 | Lead headline at 157 px (phone) and 222 px (desktop), against R1's 1,564 and 971 (R2 pattern 1). |
-| picture | C1-Q3 | A locator map of Évora beside the lead, drawn from the site's own map outline: 265 px (phone), 322 px (desktop). Not a photograph (R2 pattern 2). |
-| between header and lead | C1-Q4 | Nothing: the lead starts 38 px under the header. |
-| nav rows | C1-Q5 | Phone: sites bar plus one scrolling nav row (2 rows). |
-| freshness | C1-Q6 | 'Updated 6 Dec 2026 · nothing new since 1 Dec' under the lead, with the date on the phone; every card dated (R2 pattern 6). |
-| Latest | C1-Q7 | A dated 'Latest' list in the right column on desktop, directly after the lead on the phone (R2 pattern 9). |
+| masthead | C1-Q1, R1-F2, R2-F3 | Sites bar in one row, smaller wordmark, one nav row that scrolls sideways: header 119 px (phone), 184 px (desktop). |
+| lead | C1-Q2, R1-F1, R2-F1 | Lead headline at 157 px (phone) and 222 px (desktop), against R1's 1,564 and 971 (R2 pattern 1). |
+| picture | C1-Q3, R1-F4, R2-F2 | A locator map of Évora beside the lead, drawn from the site's own map outline: 265 px (phone), 322 px (desktop). Not a photograph (R2 pattern 2). |
+| between header and lead | C1-Q4, R1-F3, R2-F8 | Nothing: the lead starts 38 px under the header. |
+| nav rows | C1-Q5, R1-F2 | Phone: sites bar plus one scrolling nav row (2 rows). |
+| freshness | C1-Q6, R1-F5, R2-F6 | 'Updated 6 Dec 2026 · nothing new since 1 Dec' under the lead, with the date on the phone; every card dated (R2 pattern 6). |
+| Latest | C1-Q7, R2-F9 | A dated 'Latest' list in the right column on desktop, directly after the lead on the phone (R2 pattern 9). |
 | my town | C1-Q13 | 'Find your town' after the wordmark; 'Follow (feed)' on desktop only. |
-| no wall, bar, pop-up or advert | C1-Q8 | Kept: nothing covers the first screen (R2 pattern 5; R2 'Where PrompTugal is ahead'). |
-| weight | C1-Q9 | Kept light: one HTML file, no script, no outside request (R2 pattern 7). |
-| video tile | C1-Q10 | The poster is a small thumbnail with the play control beside it, never over the wordmark inside the poster (R1 'Broken-looking or weak parts' 1). |
-| data strip | C1-Q11 | The six boxes no longer sit before the lead (R1 'Broken-looking' 3; R2 pattern 8). |
-| strap | C1-Q12 | One line on desktop; on the phone the strap moves out of the header to sit above 'How we made this', and the 'Checked by agents' label on the lead is the trust link in the first screen. |
+| no wall, bar, pop-up or advert | C1-Q8, R1-F8, R2-F4, R2-F5 | Kept: nothing covers the first screen (R2 pattern 5; R2 'Where PrompTugal is ahead'). |
+| weight | C1-Q9, R1-F7, R2-F7 | Kept light: one HTML file, no script, no outside request (R2 pattern 7). |
+| video tile | C1-Q10, R1-F6 | The poster is a small thumbnail with the play control beside it, never over the wordmark inside the poster (R1 'Broken-looking or weak parts' 1). |
+| data strip | C1-Q11, R1-F3, R2-F8 | The six boxes no longer sit before the lead (R1 'Broken-looking' 3; R2 pattern 8). |
+| strap | C1-Q12, R1-F2 | One line on desktop; on the phone the strap moves out of the header to sit above 'How we made this', and the 'Checked by agents' label on the lead is the trust link in the first screen. |
 
 **Keeps:** The broadsheet look of v4 A (double rule, serif headlines, the live tokens); Lead rule: lead.id if this week, else the newest; Second rank of four with chart or figure; Data band, region fronts, AI Tech and Cyber, earlier weeks, map, How we made this.
 
@@ -72,19 +72,19 @@ Full pages: [390 light](b-the-week/390-light.png), [390 dark](b-the-week/390-dar
 
 | Part | Finding | What it does |
 |---|---|---|
-| masthead | C1-Q1 | Wordmark and one nav row: header 118 px (phone), 162 px (desktop). |
-| lead | C1-Q2 | Item 1 of the week, headline at 244 px (phone) and 248 px (desktop). |
-| picture | C1-Q3 | Locator map in item 1: 379 px (phone), 342 px (desktop). Not a photograph. |
-| between header and lead | C1-Q4 | Only the edition heading 'Week 49 · this week so far' with its count and freshness (about 90 px). |
-| nav rows | C1-Q5 | Phone: sites bar plus one scrolling nav row. |
-| freshness | C1-Q6 | The edition heading says '7 stories · updated Sunday 6 Dec · nothing new since 1 Dec' above the lead; every item dated. |
-| dated list | C1-Q7 | The numbered list is the dated list of what is new, starting at the lead. |
+| masthead | C1-Q1, R1-F2, R2-F3 | Wordmark and one nav row: header 118 px (phone), 162 px (desktop). |
+| lead | C1-Q2, R1-F1, R2-F1 | Item 1 of the week, headline at 244 px (phone) and 248 px (desktop). |
+| picture | C1-Q3, R1-F4, R2-F2 | Locator map in item 1: 379 px (phone), 342 px (desktop). Not a photograph. |
+| between header and lead | C1-Q4, R1-F3, R2-F8 | Only the edition heading 'Week 49 · this week so far' with its count and freshness (about 90 px). |
+| nav rows | C1-Q5, R1-F2 | Phone: sites bar plus one scrolling nav row. |
+| freshness | C1-Q6, R1-F5, R2-F6 | The edition heading says '7 stories · updated Sunday 6 Dec · nothing new since 1 Dec' above the lead; every item dated. |
+| dated list | C1-Q7, R2-F9 | The numbered list is the dated list of what is new, starting at the lead. |
 | my town | C1-Q13 | 'Find your town' in the nav row. |
-| no wall, bar, pop-up or advert | C1-Q8 | Kept: nothing covers the first screen (R2 pattern 5; R2 'Where PrompTugal is ahead'). |
-| weight | C1-Q9 | Kept light: one HTML file, no script, no outside request (R2 pattern 7). |
-| video tile | C1-Q10 | The poster is a small thumbnail with the play control beside it, never over the wordmark inside the poster (R1 'Broken-looking or weak parts' 1). |
-| data strip | C1-Q11 | The six boxes no longer sit before the lead (R1 'Broken-looking' 3; R2 pattern 8). |
-| strap | C1-Q12 | One line on desktop; on the phone the strap moves out of the header to sit above 'How we made this', and the 'Checked by agents' label on the lead is the trust link in the first screen. |
+| no wall, bar, pop-up or advert | C1-Q8, R1-F8, R2-F4, R2-F5 | Kept: nothing covers the first screen (R2 pattern 5; R2 'Where PrompTugal is ahead'). |
+| weight | C1-Q9, R1-F7, R2-F7 | Kept light: one HTML file, no script, no outside request (R2 pattern 7). |
+| video tile | C1-Q10, R1-F6 | The poster is a small thumbnail with the play control beside it, never over the wordmark inside the poster (R1 'Broken-looking or weak parts' 1). |
+| data strip | C1-Q11, R1-F3, R2-F8 | The six boxes no longer sit before the lead (R1 'Broken-looking' 3; R2 pattern 8). |
+| strap | C1-Q12, R1-F2 | One line on desktop; on the phone the strap moves out of the header to sit above 'How we made this', and the 'Checked by agents' label on the lead is the trust link in the first screen. |
 
 **Keeps:** v3.2's weekly rules: 'This week so far' in Lisbon time, lead rule, empty-week fallback; 'This week in numbers' and the cleared data figures; Earlier weeks, map, How we made this.
 
@@ -106,19 +106,19 @@ Full pages: [390 light](c-town-by-town/390-light.png), [390 dark](c-town-by-town
 
 | Part | Finding | What it does |
 |---|---|---|
-| masthead | C1-Q1 | Wordmark, strap and date in one row: header 127 px (phone), 103 px (desktop). |
-| lead | C1-Q2 | Lead headline at 163 px (phone) and 138 px (desktop). |
-| picture | C1-Q3 | Phone: locator map in the lead (262 px). Desktop: the map of Portugal with this week's towns (155 px); a reviewer may judge whether a front-wide map counts as a story picture. |
-| between header and lead | C1-Q4 | Nothing. |
-| nav rows | C1-Q5 | Phone: the sites bar only; regions come as chips after the lead. |
-| freshness | C1-Q6 | 'Updated 6 Dec 2026 · nothing new since 1 Dec · week 49: 7 stories in 3 regions and Portugal-wide' under the lead; region rows dated. |
-| dated list | C1-Q7 | Partly: each region row shows its newest story with a date, and 'By week' lists come lower; there is no single 'Latest' column. |
+| masthead | C1-Q1, R1-F2, R2-F3 | Wordmark, strap and date in one row: header 127 px (phone), 103 px (desktop). |
+| lead | C1-Q2, R1-F1, R2-F1 | Lead headline at 163 px (phone) and 138 px (desktop). |
+| picture | C1-Q3, R1-F4, R2-F2 | Phone: locator map in the lead (262 px). Desktop: the map of Portugal with this week's towns (155 px); a reviewer may judge whether a front-wide map counts as a story picture. |
+| between header and lead | C1-Q4, R1-F3, R2-F8 | Nothing. |
+| nav rows | C1-Q5, R1-F2 | Phone: the sites bar only; regions come as chips after the lead. |
+| freshness | C1-Q6, R1-F5, R2-F6 | 'Updated 6 Dec 2026 · nothing new since 1 Dec · week 49: 7 stories in 3 regions and Portugal-wide' under the lead; region rows dated. |
+| dated list | C1-Q7, R2-F9 | Partly: each region row shows its newest story with a date, and 'By week' lists come lower; there is no single 'Latest' column. |
 | my town | C1-Q13 | 'Find your town' in the header and region chips with counts after the lead (R2: the regional papers make the region the main way in). |
-| no wall, bar, pop-up or advert | C1-Q8 | Kept: nothing covers the first screen (R2 pattern 5; R2 'Where PrompTugal is ahead'). |
-| weight | C1-Q9 | Kept light: one HTML file, no script, no outside request (R2 pattern 7). |
-| video tile | C1-Q10 | The poster is a small thumbnail with the play control beside it, never over the wordmark inside the poster (R1 'Broken-looking or weak parts' 1). |
-| data strip | C1-Q11 | The six boxes no longer sit before the lead (R1 'Broken-looking' 3; R2 pattern 8). |
-| strap | C1-Q12 | One line on desktop; on the phone the strap moves out of the header to sit above 'How we made this', and the 'Checked by agents' label on the lead is the trust link in the first screen. |
+| no wall, bar, pop-up or advert | C1-Q8, R1-F8, R2-F4, R2-F5 | Kept: nothing covers the first screen (R2 pattern 5; R2 'Where PrompTugal is ahead'). |
+| weight | C1-Q9, R1-F7, R2-F7 | Kept light: one HTML file, no script, no outside request (R2 pattern 7). |
+| video tile | C1-Q10, R1-F6 | The poster is a small thumbnail with the play control beside it, never over the wordmark inside the poster (R1 'Broken-looking or weak parts' 1). |
+| data strip | C1-Q11, R1-F3, R2-F8 | The six boxes no longer sit before the lead (R1 'Broken-looking' 3; R2 pattern 8). |
+| strap | C1-Q12, R1-F2 | One line on desktop; on the phone the strap moves out of the header to sit above 'How we made this', and the 'Checked by agents' label on the lead is the trust link in the first screen. |
 
 **Keeps:** The map and the region fronts (v3, v4), moved to the top; Region colours as rules and markers only; All cleared figures, now under their regions.
 

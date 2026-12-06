@@ -80,11 +80,14 @@ O=[
   risks=["Reads as a directory more than a news front; Q7 only partly","Regions with nothing new (Madeira, Norte this week) sit in the first screens","Contracts figure covers two regions and shows twice","The map is a schematic outline: reviewers may not count it as a picture"],
   for_build=["A data-to-region mapping (contracts: Lisboa e Vale do Tejo and Algarve; tourism and Lagos: Algarve) in build/data.mjs","Region rows: newest story and counts, already computed for the region fronts and /sources/","Map: build/map.mjs, larger and sticky on desktop","Gate: strap under the wordmark (phone) as for A; sites bar label as for A"]),
 ]
+MAP={"C1-Q1":["R1-F2","R2-F3"],"C1-Q2":["R1-F1","R2-F1"],"C1-Q3":["R1-F4","R2-F2"],"C1-Q4":["R1-F3","R2-F8"],"C1-Q5":["R1-F2"],"C1-Q6":["R1-F5","R2-F6"],"C1-Q7":["R2-F9"],"C1-Q8":["R1-F8","R2-F4","R2-F5"],"C1-Q9":["R1-F7","R2-F7"],"C1-Q10":["R1-F6"],"C1-Q11":["R1-F3","R2-F8"],"C1-Q12":["R1-F2"],"C1-Q13":[]}
+for o in O:
+    o["answers"]=[dict(a, findings=[a["finding"]]+MAP.get(a["finding"],[])) for a in o["answers"]]
 for o in O:
     o["measures"]=meas(o["id"]); o["c1_self_score"]={"by":"design lane (own reading, not a review)","items":SC[o["id"]],"total":score(o["id"]),"out_of":14,"must_items_passed":all(SC[o["id"]][q]=="pass" for q in ["Q2","Q3","Q8","Q10"])}; o["files"]=files(o["id"])
 doc={"task":"D1","lane":"design","agent":"cl-3.promptugal.design@dinis","updated":"2026-12-06T13:30Z",
  "based_on":{"R1":"b477378","R2":"db4b012","C1":"71902cc","site":"PrompTugal/PrompTugal__News__Website dev 205886b (content.lock.json: stories Editor c0efb78, data News__Data 3c2e479)",
-   "finding_ids":"C1 items are cited by id (C1-Q1 to C1-Q14). R1 and R2 had no finding ids when D1 was made, so they are cited by section (e.g. 'R2 pattern 1', 'R1 Broken-looking or weak parts 1')."},
+   "finding_ids":"answers[].finding is the C1 item; answers[].findings lists it with the R1 and R2 ids behind it (research/findings.json, fe8acbc). Section names in the how text are the R1 notes and R2 summary as they were at b477378 and db4b012."},
  "brand":{"wordmark":"build/assets/brand/promptugal-wordmark-light.svg and -dark.svg, inline, unchanged","sha256_light":"5cab10c4bb6655389f398c9d581a7ca13a13d0681e808c19529059cabb232117","sha256_dark":"160337aea8516c8cded87dbf7fc5ad65c4f78890e11888bcf042109082a47787","note":"The conductor is asking account 6 whether a newer 'brand identity v2.0' file exists."},
  "viewports":{"390":"390 x 844","1280":"1280 x 800"},
  "options":O,

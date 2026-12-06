@@ -110,5 +110,5 @@ One section per option: the idea, the two fold screenshots, a table "part / find
 ## Status
 
 - 6 Dec 2026: lane set up, live home and design/home v1 to v5 read.
-- 6 Dec 2026, 13:10 UTC: D1 made (three options; D1/summary.md, D1/options.json); board D1 at review. R1 and R2 had no finding ids, so `answers[].finding` cites C1 item ids (C1-Q1 to C1-Q14) and R1/R2 by section. options.json adds `c1_self_score` (the lane's own reading) and `measures.*.header_bottom_px` and `first_picture_top_px` to the shape above.
+- 6 Dec 2026, 13:10 UTC: D1 made (three options; D1/summary.md, D1/options.json); board D1 at review. `answers[].finding` is the C1 item id and `answers[].findings` adds the R1 and R2 finding ids (fe8acbc). options.json adds `c1_self_score` (the lane's own reading) and `measures.*.header_bottom_px` and `first_picture_top_px` to the shape above.
 - Wordmark: the mocks use build/assets/brand (the file the live site serves); the conductor is asking account 6 whether a newer 'brand identity v2.0' file exists.

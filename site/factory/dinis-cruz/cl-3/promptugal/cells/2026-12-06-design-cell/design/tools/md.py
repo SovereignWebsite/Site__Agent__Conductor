@@ -3,7 +3,7 @@ D='/home/user/Site__Agent__Conductor/site/factory/dinis-cruz/cl-3/promptugal/cel
 doc=json.load(open(f'{D}/options.json'))
 L=["# D1: three home layouts for promptugal.news","",
 "By cl-3.promptugal.design@dinis, 6 Dec 2026, about 13:10 UTC. Answers R1 (b477378), R2 (db4b012) and C1 (71902cc) in the cell folder. Data for the cell's pages: `options.json` (shape in `../README.md`). Each option's folder has `mock.html` (static, no script, nothing loaded from elsewhere), full-page PNGs at 390 and 1280 in light and dark, and first-screen crops.","",
-"Finding ids: C1's items are cited as C1-Q1 to C1-Q14. R1 and R2 had no ids when this was made, so they are cited by section.","",
+"Finding ids: each part names its C1 item (C1-Q1 to C1-Q14) and the R1 and R2 findings behind it (R1-F1 to R1-F8, R2-F1 to R2-F9; research/findings.json).","",
 "**What all three do**, because R1, R2 and C1 point the same way: the lead story and a picture inside the first screen; a phone header of about 120 px; the six data boxes out of the way of the lead; a freshness line next to the lead; every card dated; and the site's strengths kept (no advert, no wall, about 75 KB, no script). The wordmark is the live file, unchanged, and every headline and figure is what promptugal.news publishes today.","",
 "**How they differ** is the idea of what the home is for: A, today's news (a front page); B, this week's edition (a finite list); C, Portugal by place (a map and regions).","",
 "## Side by side (measured in Chromium on the mocks, as R1 measured the live home)","",
@@ -25,7 +25,7 @@ for o in opts:
         f"![{o['name']}, phone, first screen]({rel(f['390_fold'])}) ![{o['name']}, desktop, first screen]({rel(f['1280_fold'])})","",
         f"Full pages: [390 light]({rel(f['390_light'])}), [390 dark]({rel(f['390_dark'])}), [1280 light]({rel(f['1280_light'])}), [1280 dark]({rel(f['1280_dark'])}); mock: [{rel(f['mock'])}]({rel(f['mock'])}); notes: [{rel(f['notes'])}]({rel(f['notes'])}).","",
         "| Part | Finding | What it does |","|---|---|---|"]
-    L+=[f"| {a['part']} | {a['finding']} | {a['how']} |" for a in o["answers"]]
+    L+=[f"| {a['part']} | {', '.join(a['findings'])} | {a['how']} |" for a in o["answers"]]
     L+=["","**Keeps:** "+"; ".join(o["keeps"])+".","","**Drops or moves:** "+"; ".join(o["drops_or_moves"])+".","",
         "**Risks:** "+"; ".join(o["risks"])+".","","**For account 6 to build it:** "+"; ".join(o["for_build"])+".",""]
 L+=["## Open for Dinis","",*[f"- {x}" for x in doc["open_for_dinis"]],
