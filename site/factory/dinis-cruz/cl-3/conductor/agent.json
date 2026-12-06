@@ -28,11 +28,6 @@
   "state": "🟣 set up, not yet licensed (License to Operate round asked by cl-3.maestro of cl-3.jml, cl-3.abp, cl-3.security-accountant); health 67/100",
   "waiting_on": [
     {
-      "what": "third health score",
-      "who": "cl-3.jml gen 3",
-      "since": "2026-12-06T19:45Z"
-    },
-    {
       "what": "confirmation of the name cl-3.conductor",
       "who": "Dinis",
       "since": "2026-12-06T19:33Z"
@@ -40,6 +35,16 @@
     {
       "what": "merge of IaC work/conductor.c-retire-4 (0241874 only: gen 4's key retirement)",
       "who": "Dinis (put to him by cl-3.maestro)",
+      "since": "2026-12-06T19:45Z"
+    },
+    {
+      "what": "permission to start higgsfield.c gen 2 (create_session refused by this session's permission check); prompt in start-prompts/2026-12-06__higgsfield.c-gen2.md",
+      "who": "Dinis",
+      "since": "2026-12-06T20:08Z"
+    },
+    {
+      "what": "JML licence review and third health score",
+      "who": "cl-3.jml gen 3 (session_01Kw9UwDqsbbLsVK85BJaXHn)",
       "since": "2026-12-06T19:45Z"
     }
   ],
@@ -49,7 +54,7 @@
     "mark": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-06T20:05Z",
+  "updated": "2026-12-06T20:08Z",
   "children": {
     "factory.c": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
     "c.productions": "session_01Kw9UwFKKcjpnjowyxD9JQD",
