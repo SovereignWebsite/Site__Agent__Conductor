@@ -26,3 +26,6 @@ cl-3.jml (set-up, repositories), cl-3.abp (lane, wrong session), cl-3.security-a
 ## Needs Dinis
 1. Yes to start the session (model opus, account C).
 2. Yes for it to use SG_SEND_ACCESS_TOKEN to hand drafts to him (as granted to cl-6.studio on 27 Nov), and for its area in Site__Agent__Studio.
+
+## Started
+2026-12-06 21:51Z on Dinis's words in cl-3.services.conductor's session (~21:52 UTC): "And start it, since you should never do any work here, since we need to protect your context". Session: https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp. Rule taken from it: this conductor does no making work itself; all making goes to its agents.
