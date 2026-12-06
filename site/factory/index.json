@@ -156,6 +156,12 @@
           "account": "cl-4",
           "project": "The Factory of services (Site__Factory) and its delivery repositories",
           "path": "/factory/dinis-cruz/cl-4/services/agent.json"
+        },
+        {
+          "agent": "cl-4.agile-cells.conductor@dinis",
+          "account": "cl-4",
+          "project": "Agile Cells (account 4)",
+          "path": "/factory/dinis-cruz/cl-4/agile-cells/agent.json"
         }
       ]
     }
