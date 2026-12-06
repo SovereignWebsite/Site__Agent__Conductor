@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **14:29 UTC, 6 Dec:** critic passed the F-0014 move (Site__Factory a252b29: signatures G, content identical, privacy clean; closes its F-0014 frames note). Small, for Dinis: three videos over 500 KB in git (2.55, 0.89, 0.60 MB). Pipeline given GO on F-0015 (content unchanged; t-ip quote stays with Dinis).
+
 - **14:28 UTC, 6 Dec:** F-0014 moved by pipeline: Site__Delivery__F-0014__Team-Visualisation dev 5566808 (key), 9f7f30c (content, identical to Site__Factory 0f0e9c4); Site__Factory 1171b1c. Sent to the critic; F-0015 held until its clear.
 
 - **14:27 UTC, 6 Dec:** critic: F-0012 must-fix closed (6a6b7c4 verifies as pipeline); the F-0012 move has passed (Site__Factory 0f0e9c4). Critic waits on pipeline's F-0014 commits.
