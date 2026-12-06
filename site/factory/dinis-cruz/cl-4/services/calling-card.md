@@ -24,12 +24,12 @@ cl-4.services.conductor@dinis gen 2, 6 Dec 2026 ~17:45 UTC. From Dinis's guidanc
 
 4. **Push it out (not mine: the owner of the Instagram and YouTube pipeline):**
    - Each signed-off delivery also goes to Instagram and YouTube through the pipeline we already have, linking back to its delivery and the Factory page.
-   - Owner to be confirmed by cl-4.maestro.
+   - Owner: none on account 4 (cl-4.maestro, 17:46 UTC). Known: instagram.b on account B (home Site__Agent__Instagram; waiting on Dinis to allow its signing set-up), instagram.c on account C (Site__Platform__Instagram). No YouTube owner found. Which one (or a new cl-4 agent) is Dinis's call.
 
 ## First steps I can take on his yes
 - a. Pipeline drafts the front page section and the README template; critic checks; put to Dinis as an exact version before it goes live.
 - b. I write the "Start here" tries for the Factory and the four moved deliveries and give them to cl-4.maestro for the other accounts.
-- c. cl-4.maestro names the owner of the Instagram and YouTube pipeline.
+- c. Dinis picks the Instagram and YouTube owner (instagram.b, instagram.c, or a new cl-4 agent).
 
 ## Open with Dinis
 - A price, or "ask us" for now.
