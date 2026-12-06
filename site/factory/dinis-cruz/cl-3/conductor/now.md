@@ -11,3 +11,5 @@ Updated 2026-12-06 ~19:38 UTC.
 - Carried asks for Dinis (unchanged): build "Lock the workflow in code" v2 (Studio 56eec2f, c.productions-locked); build "A CRM to run Agile Cells" v0.3 (Studio a20d005, c.productions-crm); the rest in IaC work/conductor.c board/conductor.c/status.json "asks".
 - Open with Dinis: the name cl-3.conductor.
 - Known: tools/check.sh fails on site/index.html (no Open Graph tags), outside my area; the deploy does not run it.
+- Pages deploys on dev: failed at actions/deploy-pages ("Deployment failed, try again later") on 441c12b, 7e66372, 9651435, while eb78bdb and 689f6c6 passed: collisions between near-simultaneous pushes, not content. Fix (a concurrency group in pages.yml) needs the owner's word; reported to cl-3.maestro ~19:39 UTC. site/index.html's missing Open Graph tags (check.sh only) belong to conductor.b (account B, area account-b/sovereignwebsite, last updated 26 Nov); cross-account, so via cl-3.maestro.
+- c.abp told my link (session_01Kw9UwBbdHhsqenPXQsZ2x5). factory.c's id asked of c.productions.
