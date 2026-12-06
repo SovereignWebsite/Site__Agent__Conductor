@@ -49,7 +49,7 @@
       "SG_SEND_ACCESS_TOKEN",
       "GH_TOKEN / GITHUB_TOKEN directly (no gh CLI calls)"
     ],
-    "how_checked": "environment variable names only, never values (6 Dec 2026 ~13:50 UTC); AWS, OpenRouter, Mistral, gcloud, SG_SEND and GH_TOKEN names are present in the shared environment and none was read or used",
+    "how_checked": "environment variable names only, never values (6 Dec 2026 ~13:01 UTC); AWS, OpenRouter, Mistral, gcloud, SG_SEND and GH_TOKEN names are present in the shared environment and none was read or used",
     "note": "The shared account C environment holds more than this lane needs; least access is for cl-3.maestro, cl-3.decisions, then Dinis (security review condition 1)."
   },
   "budget": {
@@ -63,6 +63,6 @@
   },
   "screenshots": "the container's own Playwright Chromium only; no paid or outside service",
   "recycle_at_tokens": 250000,
-  "updated": "2026-12-06T13:50Z",
+  "updated": "2026-12-06T13:01Z",
   "area": "research/ in the cell folder (plus board.json status for R1, R2, C1, checklists/, site/keys/cl-3.promptugal.research.json and its agent area site/factory/dinis-cruz/cl-3/promptugal/research/)"
 }
