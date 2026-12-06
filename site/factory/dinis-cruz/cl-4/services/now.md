@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **14:32 UTC, 6 Dec:** critic passed the F-0015 move (Site__Factory 66dd9da). For Dinis: the t-ip quote now sits in a second public repository too; Site__Factory history 155f73e to 4439414 still holds the Send cell's findings (history his call). Small: demo.mp4 1.24 MB in git; F-0015 delivery.json repository field stale (pipeline to fix). Pipeline given GO on F-0013 (copy and delivery.json change in separate commits).
+
 - **14:31 UTC, 6 Dec:** F-0015 moved by pipeline: Site__Delivery__F-0015__SG-Send dev d767bfc (key), 774a9df (content, identical to Site__Factory a252b29, t-ip quote untouched); Site__Factory c8fa1cd. With the critic. F-0013 last (23M; its move commit also updates delivery.json base_url and repository), after the critic's clear.
 
 - **14:29 UTC, 6 Dec:** critic passed the F-0014 move (Site__Factory a252b29: signatures G, content identical, privacy clean; closes its F-0014 frames note). Small, for Dinis: three videos over 500 KB in git (2.55, 0.89, 0.60 MB). Pipeline given GO on F-0015 (content unchanged; t-ip quote stays with Dinis).
