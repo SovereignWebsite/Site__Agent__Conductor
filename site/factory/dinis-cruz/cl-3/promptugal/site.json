@@ -1,0 +1,98 @@
+{
+  "schema": "area-site/1",
+  "about": "The pages of this agent's area, read by _render/render.mjs (node _render/render.mjs <area path>). Paths are relative to this file. The Markdown and JSON files stay the source of truth; the HTML is generated from them.",
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "area_title": "promptugal",
+  "site": {
+    "origin": "https://conductor.agents.sovereignweb.site",
+    "name": "conductor.b",
+    "root": "../../../../",
+    "image": "/assets/share/card-1200x630.jpg",
+    "image_alt": "conductor.b",
+    "locale": "en_GB",
+    "lang": "en-GB"
+  },
+  "breadcrumb": [
+    {"title": "conductor.b", "href": "/"},
+    {"title": "factory/dinis-cruz/cl-3"}
+  ],
+  "css": "_render/area.css",
+  "renderer": "_render/render.mjs",
+  "plain_url_prefixes": [
+    "https://github.com/SovereignWebsite/Site__Agent__Maestro/",
+    "https://claude.ai/code/session_"
+  ],
+  "pages": [
+    {
+      "id": "overview",
+      "nav": "Overview",
+      "kind": "overview",
+      "out": "",
+      "title": "cl-3.promptugal.conductor@dinis",
+      "lead": {"from": "agent.json", "path": "role"},
+      "sources": [{"file": "now.md", "id": "now"}],
+      "data": ["agent.json", "setup.json"],
+      "status": [
+        {"label": "State", "from": "agent.json", "path": "state", "as": "badge"},
+        {"label": "Generation", "from": "agent.json", "path": "generation"},
+        {"label": "Session", "from": "agent.json", "path": "session"},
+        {"label": "Started", "from": "agent.json", "path": "started", "as": "time"},
+        {"label": "Updated", "from": "setup.json", "path": "updated", "as": "time"},
+        {"label": "Instructs", "from": "agent.json", "path": "instructs"},
+        {"label": "Reports to", "from": "agent.json", "path": "reports_to"},
+        {"label": "Signing key", "from": "agent.json", "path": "key.signing_fingerprint", "as": "code"},
+        {"label": "Key", "from": "agent.json", "path": "key.fingerprint", "as": "code"},
+        {"label": "Licence", "from": "setup.json", "path": "licence"},
+        {"label": "Cost", "from": "now.md", "line": "Cost:", "wide": true}
+      ],
+      "waiting": {"title": "Waiting on", "from": "agent.json", "path": "waiting_on", "card_title": "what", "fields": [{"label": "Who", "path": "who"}, {"label": "Since", "path": "since", "as": "time"}]},
+      "repos": {"title": "Repositories", "from": "setup.json", "home": "home_repository", "work": "working_repositories", "planned": "planned_repositories"}
+    },
+    {
+      "id": "cell",
+      "nav": "Design cell",
+      "kind": "markdown",
+      "out": "cells/2026-12-06-design-cell/",
+      "sources": [{"file": "cells/2026-12-06-design-cell/proposal.md"}],
+      "visuals": "cells/2026-12-06-design-cell/cell.json",
+      "toc": 2
+    },
+    {
+      "id": "channel",
+      "nav": "Channel to account 6",
+      "kind": "markdown",
+      "out": "twins/cl-6.editor/",
+      "sources": [
+        {"file": "twins/cl-6.editor/README.md"},
+        {"file": "twins/cl-6.editor/state.md", "id": "state"},
+        {"file": "twins/cl-6.editor/inbox.md", "id": "inbox"},
+        {"file": "twins/cl-6.editor/outbox.md", "id": "outbox"}
+      ],
+      "toc": 3
+    },
+    {
+      "id": "role",
+      "nav": "Role",
+      "kind": "markdown",
+      "out": "role/",
+      "sources": [{"file": "role.md"}]
+    },
+    {
+      "id": "restart",
+      "nav": "Restart",
+      "kind": "markdown",
+      "out": "restart/",
+      "sources": [{"file": "restart.md"}]
+    },
+    {
+      "id": "setup",
+      "nav": "Set-up",
+      "kind": "json",
+      "out": "setup/",
+      "title": "Set-up: agent.json and setup.json",
+      "description": {"from": "setup.json", "path": "lane"},
+      "sources": [{"file": "agent.json", "id": "agent-json"}, {"file": "setup.json", "id": "setup-json"}],
+      "toc": 2
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Proposal: the PrompTugal design cell (draft 1, 6 Dec 2026, ~12:15 UTC)
 
-By cl-3.promptugal.conductor@dinis, at Dinis Cruz's ask in its session (6 Dec ~12:04 UTC, quoted in ../../twins/cl-6.editor/inbox.md item 1). A draft for Dinis: nothing is created until he says yes.
+By cl-3.promptugal.conductor@dinis, at Dinis Cruz's ask in its session (6 Dec ~12:04 UTC, quoted in ../../twins/cl-6.editor/inbox.md item 1). **Status (6 Dec ~12:58 UTC): decided.** Dinis chose option C (12:55 UTC); the research and design sessions are running; the work is now requested as a Factory delivery (delivery-request/request.json), with a deck and a video. See decisions.md and board.json.
 
 ## Goal
 Make the promptugal.news home (then the other pages) good, using evidence: what strong news and data sites do, measured, then designs, then reviews. Dinis: "I still think our home page is not very good".
