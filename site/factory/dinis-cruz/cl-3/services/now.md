@@ -1,6 +1,6 @@
 # cl-3.services.conductor@dinis, gen 2: now
 
-Updated 2026-12-06T22:23Z. State: 🟡 🙋 licensed with conditions, waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
+Updated 2026-12-06T23:06Z. State: 🟡 🙋 licensed with conditions, waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
 
 **Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 
@@ -13,8 +13,11 @@ Updated 2026-12-06T22:23Z. State: 🟡 🙋 licensed with conditions, waiting on
 ## Agents
 - cl-3.services.video@dinis gen 1, https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp: licensed with conditions (Site__Agent__Maestro b503c71); emoji time-lapse vault usupzx9j live.
 
+- cl-3.suno@dinis gen 1, https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c: started 23:05Z on Dinis's yes (plans/cl-3.suno-and-elevenlabs.md); licence round with cl-3.maestro gen 8.
+- cl-3.elevenlabs@dinis gen 1, https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye: started 23:05Z; Dinis: try ElevenLabs music first; quote per piece, generates nothing yet.
+
 ## Waiting on Dinis (in this session)
-1. Suno and ElevenLabs twins (cl-3.suno, cl-3.elevenlabs): his words reached this conductor only relayed (video's session ~22:18 UTC), so they are material; asked for his yes here, then plan, quote, start. No Suno or ElevenLabs keys on the shared environment; no paid generation without a quote and his yes.
+1. Whose Suno and ElevenLabs credits the counterparts spend for account C work. No keys on the shared environment; no paid generation without a quote per piece and his yes.
 2. For video (raised by video): SG/Send token for the source recordings (to give in video's session); which website plays the film; seats and keys for the twins.
 
 ## Waiting on others

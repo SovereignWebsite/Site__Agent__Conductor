@@ -33,5 +33,17 @@
   ],
   "setup": "site/factory/dinis-cruz/cl-3/services/setup.json",
   "updated": "2026-12-06T20:14Z",
-  "licence": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json"
+  "licence": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json",
+  "children": [
+    {
+      "agent": "cl-3.suno@dinis gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
+      "state": "started 23:05Z, licence round pending"
+    },
+    {
+      "agent": "cl-3.elevenlabs@dinis gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+      "state": "started 23:05Z, licence round pending"
+    }
+  ]
 }

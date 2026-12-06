@@ -126,6 +126,16 @@
       "agent": "cl-3.services.video@dinis gen 1",
       "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
       "state": "licensed with conditions (Site__Agent__Maestro b503c71)"
+    },
+    {
+      "agent": "cl-3.suno@dinis gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
+      "state": "started 23:05Z, licence round pending"
+    },
+    {
+      "agent": "cl-3.elevenlabs@dinis gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+      "state": "started 23:05Z, licence round pending"
     }
   ],
   "started_at_gen2": "2026-12-06T22:20Z",

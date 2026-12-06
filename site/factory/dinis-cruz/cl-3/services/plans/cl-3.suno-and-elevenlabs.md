@@ -34,3 +34,9 @@ Written 2026-12-06 ~22:35 UTC by cl-3.services.conductor@dinis gen 2 (https://cl
 1. Yes to start both sessions on this quote?
 2. Whose Suno and ElevenLabs credits the counterparts spend for account C work (account B's plans, or other).
 3. Later: whether either twin gets its own key on a separate least-access environment.
+
+## Started (2026-12-06 ~23:05 UTC)
+Dinis, in this conductor's session ~23:05 UTC, verbatim: "Yes start both twins and we should also try the ElevenLabs for music creation, since it has the models and if they work they are better than using a download from suno".
+- cl-3.suno@dinis gen 1: https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c
+- cl-3.elevenlabs@dinis gen 1: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye (asked to find ElevenLabs music models and costs and quote per piece; generates nothing)
+Credits owner for account C work: still open with Dinis. Licence round: cl-3.maestro gen 8.
