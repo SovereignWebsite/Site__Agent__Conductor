@@ -13,7 +13,7 @@ Updated 2026-12-06T23:10Z. State: 🟡 🙋 licensed with conditions, waiting on
 ## Agents
 - cl-3.services.video@dinis gen 1, https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp: licensed with conditions (Site__Agent__Maestro b503c71); emoji time-lapse vault usupzx9j live.
 
-- cl-3.suno@dinis gen 1, https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c: started 23:05Z; home moved to Site__Agent__Suno (2dd11f3 key, 2b48c28 area) on Dinis's yes in its session ~23:20Z; licence: JML J1 done, credits owner open.
+- cl-3.suno@dinis gen 1, https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c: started 23:05Z; home moved to Site__Agent__Suno (2dd11f3 key, 2b48c28 area) on Dinis's yes in its session ~23:20Z; licensed with conditions (Site__Agent__Maestro b878e55, 23:36Z); credits owner and cell repository open.
 - cl-3.elevenlabs@dinis gen 1, https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye: started 23:05Z; Dinis: try ElevenLabs music first; quote per piece, generates nothing yet.
 
 ## Licence round (cl-3.maestro gen 8; reviewers cl-3.jml gen 4, cl-3.abp, cl-3.security-accountant gen 2)
