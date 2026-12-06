@@ -1,0 +1,11 @@
+# cl-4.services.conductor@dinis: restart
+
+A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule) and takes over like this:
+
+1. Read Site__Agent__Maestro (dev) CLAUDE.md, then this area: agent.json, now.md (top entries), role.md.
+2. Make a key: `bash tools/setup-signing.sh cl-4.services.conductor@dinis <session-url>` here; first commit only site/keys/cl-4.services.conductor.json (if the old key file exists, the old session signs the swap).
+3. Shallow-clone SovereignWeb-Site/Site__Factory (dev) and read README.md, team/pipeline/board.json, team/pipeline/restart.md, team/conductor/now.md.
+4. Tell cl-4.services.pipeline (session_015gaHda263mN2dj6rQeeZEn) and cl-4.services.critic (session_015gaHdc3TU7zLvrHmj5R1Dw) you are their conductor (check agent.json team for current sessions).
+5. Continue the open jobs in now.md. Set the title "<health> <activity> 🏭 cl-4.services.conductor@dinis (gen N)".
+
+Background: b.maestro's debrief, Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md.
