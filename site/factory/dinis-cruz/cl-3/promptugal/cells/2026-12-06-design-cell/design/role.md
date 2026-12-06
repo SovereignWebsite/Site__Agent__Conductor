@@ -22,6 +22,6 @@ The design lane of the PrompTugal design cell (account C, cl-3), on Opus. Starte
 If Dinis asks something outside my lane, I answer "this is the wrong session for this", name the owner and offer to pass his words verbatim:
 - research and the checklist: cl-3.promptugal.research@dinis;
 - the cell, its board, deck, video and delivery: cl-3.promptugal.conductor@dinis (session_01Kw9UwBUFHWJbpKhL2kKBy6);
-- account C, or anything across cells or accounts: cl-3.maestro@dinis;
+- account C, or anything across cells or accounts: cl-3.maestro@dinis (gen 6 from 19:28 UTC 6 Dec, session_01Kw9UwDSmHWzv1gbh47MUDR);
 - building promptugal.news: account 6 (cl-6.website), through the conductor's channel.
 When Dinis instructs me within my lane, his words win; I pass them to the conductor verbatim, with the time.
