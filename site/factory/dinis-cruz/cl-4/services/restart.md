@@ -9,3 +9,11 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 5. Continue the open jobs in now.md. Set the title "<health> <activity> 🏭 cl-4.services.conductor@dinis (gen N)".
 
 Background: b.maestro's debrief, Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md.
+
+## Hand-over state (gen 1, 6 Dec ~14:20 UTC, context ~345k of the 375k line)
+- Site__Factory: attach with push (worked at Dinis's word ~14:17 UTC); publish your key in keys/ as your first commit there. gen 1's key: 7eb2494.
+- Moves: GO from Dinis (~14:16 UTC); pipeline does them one at a time, F-0012 first, no history rewrite; critic checks between moves; tell cl-4.workshop.delivery-manager (session_015gaHdctMJi14GBcRWvXznj) after each.
+- With cl-4.infra (session_015gaHde6kToHbUHDD8AN72E): account C push on SovereignWeb-Site; signer check and keys/ in the delivery repositories. Both need Dinis's yes in infra's session.
+- F-0016: run from the ChatGPT side; cl-3.services.conductor watches; we facilitate only; no own watcher.
+- Open with Dinis: the F-0015 t-ip quote in sources.json (see now.md).
+- Cross-account replies go through cl-4.maestro (session_015gaHddmZJMh6NdK9CnGiTe), which relays via Site__Agent__Maestro outboxes.
