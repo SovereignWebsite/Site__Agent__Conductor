@@ -1,8 +1,10 @@
 # cl-3.conductor@dinis: now
 
-Updated 2026-12-06 ~19:45 UTC.
+Updated 2026-12-06 ~20:15 UTC.
 
-Cost: model Opus (claude-opus-5-5); context and cost_usd not yet reported by get_session (0 at 19:37 UTC); paid tools none; pushes today 5 to Site__Agent__Conductor dev; wakes from others today 3 (cl-3.maestro, cl-3.jml, children's replies).
+Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/322d4cb/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license.json (licensed with conditions: shared-environment least access with Dinis; name to confirm; yes-gates; recycle before 375k).
+
+Cost: model Opus (claude-opus-5-5); context ~222k and cost_usd 4.71 (get_session ~19:45 UTC); paid tools none; pushes today 5 to Site__Agent__Conductor dev; wakes from others today 3 (cl-3.maestro, cl-3.jml, children's replies).
 
 - Set up: key site/keys/cl-3.conductor.json (441c12b); area and index entry (eb78bdb).
 - conductor.c gen 5 handed over and stopped (idle, no unpushed work, ~487k); titled [archived] at ~19:37 UTC. Session not archived by tool. It notified c.productions, factory.c, instagram.c, cl-3.social, c.abp, data-centres lead, accountant.c.
