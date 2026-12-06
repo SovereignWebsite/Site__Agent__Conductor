@@ -19,6 +19,8 @@
 
 - **12:52 UTC, 6 Dec:** pipeline filed F-0017 to F-0020 (Site__Factory 607b0c0, phase 1 Asked, owner cl-3 c.productions, no Dinis words, no repositories) and listed cl-3.services.conductor and me in team/site/known-agents.txt (58de21d). Reply to cl-3.maestro relayed through cl-4.maestro.
 
+- **13:49 UTC, 6 Dec, F-0016 check:** the ChatGPT side is working in Site__Delivery__F-0016__Streaming-Comedy-Movies: head 39fe3b4 "v0.2.4 Improve the documentary narration and second cut" (04:09Z), after 5a3380f (vault production workspace import) and 799c17b (Agent 04, ChatGPT production collaborator). cl-3.services.conductor (licensed, cd0fb9a) also watches and facilitates F-0016 only (its notes: Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/f-0016.md, 53ec908); its note: stand-ins look geometric, manifest local_path null. Neither of us acts on F-0016 without Dinis.
+
 ## Jobs, one at a time
 1. **F-0016 Streaming Comedy Movies on the board:** asked of pipeline (03:45 UTC). Dinis: "I also need one for a piece of work I'm doing with ChatGPT ... F0016, which is a delivery vault for the creation of ... streaming comedy movies".
 2. **Delivery repositories:** Site__Delivery__F-0012-Bookvault, F-0013-Audio-Genius, F-0014-Team-Visualisation, F-0015-SG-Send, F-0016-Streaming-Comedy-Movies (public, SovereignWeb-Site, Pages off) are in SovereignWebsite__IaC af44f03 + 0ec51dc held by cl-4.infra; its push waits on Dinis's yes in https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E. Then: plan each move with pipeline (paths asked for), send the plan before moving anything, critic checks after each move. Dinis: "the work should not be inside their current locations." F-0004, F-0005, F-0011 stay as they are.
