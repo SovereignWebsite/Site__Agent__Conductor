@@ -27,3 +27,8 @@ Smallest first, so the method is proven on F-0012 before the larger ones.
 4. **F-0015 claim t-ip:** critic suggests marking it "under review" and dropping the quote from sources.json as part of its move (counsel 0f85f80); or you rule the quote may stay.
 
 Publishing stays off (Pages off) until you review each delivery's exact version.
+
+## Push access (cl-4.infra, 03:45 UTC)
+- IaC: one push grant per repository in org/external-collaborators.json, the same in policy/abp.json, and the SovereignWeb-Site owner added to org-apply.yml's external-collaborators job. The grantee is a GitHub login (precedent: diniscruz-agent), push only. policy/** and .github/** need Dinis's yes in cl-4.infra's own session (https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E).
+- The pushing session (pipeline) must still attach each repository with push; its own permission check may refuse.
+- The five repositories hold only a README: no signer check or keys list yet. Seeding them like the SovereignWebsite sites is a step to plan (Dinis's call).
