@@ -13,5 +13,17 @@
     "fingerprint": "sha256:9930e6307b7e7e69",
     "signing_fingerprint": "sha256:6cd977284f7dc095"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "generation": 2,
+  "supersedes": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+      "fingerprint": "sha256:c8038a67656a386a",
+      "signing_fingerprint": "sha256:3ad8f7a6dbfc068a",
+      "superseded_at": "2026-12-06T19:37Z",
+      "superseded_by": "gen 2 (this key)",
+      "retired_copy": "site/keys/retired/cl-3.promptugal.conductor-gen1.json"
+    }
+  ]
 }

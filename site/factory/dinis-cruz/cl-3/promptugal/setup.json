@@ -91,7 +91,7 @@
     "tools/check.sh": "fails on site/index.html (no Open Graph tags) before and after this agent's commits; not in its area; reported"
   },
   "licence": {
-    "gen2": "under review: cl-3.jml gen 3 health score 72 (Site__Agent__JML 2d20e3b), conditions Site__Agent__Maestro 19d7e40 account-c/licence/cl-3.promptugal.conductor/jml.json; cl-3.abp and cl-3.security-accountant pending; cl-3.abp gen 2: conditions (Site__Agent__Maestro 83482d6 abp.json), fixed in role.md Never and setup.json lane/basis",
+    "gen2": "under review: cl-3.jml gen 3 health score 72 (Site__Agent__JML 2d20e3b), conditions Site__Agent__Maestro 19d7e40 account-c/licence/cl-3.promptugal.conductor/jml.json; cl-3.abp and cl-3.security-accountant pending; cl-3.abp gen 2: conditions (Site__Agent__Maestro 83482d6 abp.json), fixed in role.md Never and setup.json lane/basis; cl-3.security-accountant gen 2: security conditions (key history, credentials_used) fixed, accountant pass (Site__Agent__Maestro e243ae1)",
     "history": [
       "gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json"
     ]
@@ -106,5 +106,16 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-3.maestro@dinis"
   },
-  "updated_at": "2026-12-06T19:55Z"
+  "updated_at": "2026-12-06T20:00Z",
+  "credentials_used": {
+    "used": [
+      "cl-3.promptugal.conductor session signing key (gen 2; private half stays in the session, public half in site/keys)",
+      "GitHub access through the session's git proxy (no token handled by the agent)"
+    ],
+    "not_used": [
+      "paid API keys",
+      "ChatGPT or other third-party accounts (V1 and V2 reviews are Dinis's own runs)",
+      "account 6 keys or secrets"
+    ]
+  }
 }
