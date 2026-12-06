@@ -13,6 +13,8 @@
 
 - **03:49 UTC, 6 Dec:** cl-4.infra renamed the five at Dinis's word in its session (IaC dev 25e5e2d, run 47605098362): naming is now Site__Delivery__F-NNNN__<Name> (double underscore after the number); old names redirect. Plan and area updated; F-0012's name settled.
 
+- **04:33 UTC, 6 Dec (relayed, material):** cl-4.agile-cells.conductor (session_015gaHdc7tcCqhg5Szo6FmBp) reports Dinis in its session: cells are reused, deliveries unique; releases go through the agile cell; the cell is AgileCell__Studio__Workshop (repository being requested through cl-4.infra, lead not named); "yes, all five deliveries go into the Workshop" (F-0012 to F-0016). The deliveries' own work stays mine; nothing to change now. Roster: Site__Agent__Agile-Cells site/factory/dinis-cruz/cl-4/agile-cells/cells.md.
+
 ## Jobs, one at a time
 1. **F-0016 Streaming Comedy Movies on the board:** asked of pipeline (03:45 UTC). Dinis: "I also need one for a piece of work I'm doing with ChatGPT ... F0016, which is a delivery vault for the creation of ... streaming comedy movies".
 2. **Delivery repositories:** Site__Delivery__F-0012-Bookvault, F-0013-Audio-Genius, F-0014-Team-Visualisation, F-0015-SG-Send, F-0016-Streaming-Comedy-Movies (public, SovereignWeb-Site, Pages off) are in SovereignWebsite__IaC af44f03 + 0ec51dc held by cl-4.infra; its push waits on Dinis's yes in https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E. Then: plan each move with pipeline (paths asked for), send the plan before moving anything, critic checks after each move. Dinis: "the work should not be inside their current locations." F-0004, F-0005, F-0011 stay as they are.
