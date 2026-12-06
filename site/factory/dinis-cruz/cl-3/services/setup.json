@@ -23,7 +23,7 @@
   "reports_to": [
     "cl-4.services.conductor@dinis (https://claude.ai/code/session_015gaHdb3HmLGC89s6FhSJmR), through Site__Agent__Maestro outboxes and the vault lanes",
     "cl-4.maestro",
-    "cl-3.maestro@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr, from 20:13Z 6 Dec) (send_message, same account)"
+    "cl-3.maestro@dinis gen 8 (https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA, from ~22:25Z 6 Dec; key cl-3.maestro-8, Site__Agent__Maestro 8efba6d) (send_message, same account)"
   ],
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -128,5 +128,10 @@
       "state": "licensed with conditions (Site__Agent__Maestro b503c71)"
     }
   ],
-  "started_at_gen2": "2026-12-06T22:20Z"
+  "started_at_gen2": "2026-12-06T22:20Z",
+  "parent_now": {
+    "agent": "cl-3.maestro@dinis (gen 8)",
+    "session": "https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA",
+    "checked": "key cl-3.maestro-8 at Site__Agent__Maestro 8efba6d"
+  }
 }
