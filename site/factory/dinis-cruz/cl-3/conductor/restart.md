@@ -8,3 +8,6 @@ How a new session of me takes over.
 4. Tell every child and regular correspondent the new link at once; set the old title to [archived] when it stops.
 
 No scheduled tasks. Nothing held only in session.
+
+## Open at hand-over (keep current)
+- now.md holds the live list. Pending on Dinis: higgsfield.c gen 2's start (prompt in start-prompts/), the gen 4 IaC key retirement (requests/), the name, the refreshes in cl-3.jml's sweep (Site__Agent__JML b2f83f4). Apply sweep fixes to an agent only when it is next used.

@@ -28,3 +28,8 @@ Cost: model Opus (claude-opus-5-5); context ~222k and cost_usd 4.71 (get_session
 - Licence round: ABP pass (84b2c52), security conditions met (34b39f3), accountant pass; JML review from cl-3.jml gen 3 outstanding.
 - Lesson (cl-3.jml standard 6b, Dinis ~19:40 UTC 6 Dec): no broadcast nudges. My 19:36 notices to children only to give my link were such nudges; from now on a change of link goes in this area and the running list, and a session hears it only when next needed for real work.
 - Third score 89/100 (Site__Agent__JML 2d20e3b); JML licence review pass (Maestro 19d7e40). All four reviews in; licence for cl-3.maestro to issue. Leaver key request written: requests/2026-12-06__iac-retire-conductor-c-4-key.json.
+- cl-3.jml gen 3 sweep (Site__Agent__JML b2f83f4, leavers/2026-12-06-evening-gen3.json), to apply when each is next used, not by broadcast (6b):
+  - Past 300k with no ♻️ and no successor: c.productions, c.productions-datacentres, -locked, -sgit, -notai, creative-director, -ssc, c.newsreel, -debriefs, c.crm.dev, c.productions-higgsfield, higgsfield.c, c.abp. Successors need create_session, which my permission check refuses; Dinis to decide (allow it here, or start them himself).
+  - Off dev: studio-manager, ssc. higgsfield.c has no dev revision pinned.
+  - Unpushed work to save before any archive: c.productions-abp, -crm, audience-panel, design.c, old c.productions-social, padel.c.
+  - My own unpushed flag: a stale local `dev` branch from the container's first clone (50 other agents' commits since replaced on origin); everything of mine is on origin dev.
