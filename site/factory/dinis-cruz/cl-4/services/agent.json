@@ -42,10 +42,31 @@
   ],
   "state": "active",
   "waiting_on": [
-    {"what": "F-0016 filed on the board", "who": "cl-4.services.pipeline", "since": "2026-12-06T03:45Z"},
-    {"what": "the five Site__Delivery repositories (IaC af44f03 + 0ec51dc) pushed", "who": "Dinis's yes in cl-4.infra's session (https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E)", "since": "2026-12-06T03:40Z"},
-    {"what": "push access to SovereignWeb-Site/Site__Factory for this session (to publish my key there)", "who": "Dinis (add_repo refused by the auto mode check)", "since": "2026-12-06T03:43Z"},
-    {"what": "cl-3.services.conductor (T-003)", "who": "cl-3.maestro", "since": "2026-12-06T03:47Z"}
+    {
+      "what": "F-0016 filed on the board",
+      "who": "cl-4.services.pipeline",
+      "since": "2026-12-06T03:45Z"
+    },
+    {
+      "what": "push access to SovereignWeb-Site/Site__Factory for this session (to publish my key there)",
+      "who": "Dinis (add_repo refused by the auto mode check)",
+      "since": "2026-12-06T03:43Z"
+    },
+    {
+      "what": "cl-3.services.conductor (T-003)",
+      "who": "cl-3.maestro",
+      "since": "2026-12-06T03:47Z"
+    },
+    {
+      "what": "agent push access to the five Site__Delivery repositories",
+      "who": "cl-4.infra (asked)",
+      "since": "2026-12-06T03:47Z"
+    },
+    {
+      "what": "the sixth delivery repository's name",
+      "who": "Dinis",
+      "since": "2026-12-06T03:46Z"
+    }
   ],
-  "updated": "2026-12-06T03:50Z"
+  "updated": "2026-12-06T03:52Z"
 }
