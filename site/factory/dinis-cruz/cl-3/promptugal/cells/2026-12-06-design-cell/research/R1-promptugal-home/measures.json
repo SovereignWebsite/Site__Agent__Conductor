@@ -1,0 +1,586 @@
+{
+  "url": "https://promptugal.news/",
+  "label": "https://promptugal.news/",
+  "captured_utc": "2026-12-06T12:50:00.919Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 464,
+      "load_event_ms": 859,
+      "requests": 4,
+      "bytes_transferred_approx": 101043,
+      "kb": 99,
+      "kb_by_type": {
+        "document": 54,
+        "image": 45
+      },
+      "measures": {
+        "title": "PrompTugal.news",
+        "lang": "en-GB",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 11616,
+        "page_height_screens": 13.8,
+        "chrome_bottom_px": 429,
+        "chrome_bars": [
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "ptsb",
+            "pos": "static",
+            "top": 0,
+            "bottom": 60,
+            "h": 60,
+            "w": 390
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "bmast",
+            "pos": "static",
+            "top": 60,
+            "bottom": 429,
+            "h": 369,
+            "w": 358
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 51,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Évora's 2027 budget is rejected as the city marks 40 years of World Heritage",
+          "chrome": false,
+          "fs": 30,
+          "top": 1564,
+          "bottom": 1659,
+          "h": 95,
+          "w": 358
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "WHAT THE DATA SAYS",
+          "chrome": false,
+          "fs": 12,
+          "top": 455,
+          "bottom": 470,
+          "h": 15,
+          "w": 160
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "WHAT THE DATA SAYS",
+            "chrome": false,
+            "fs": 12,
+            "top": 455,
+            "bottom": 470,
+            "h": 15,
+            "w": 160
+          },
+          {
+            "tag": "H2",
+            "text": "THIS WEEK SO FAR · WEEK 49 · 30 NOV TO 6 DEC 2026",
+            "chrome": false,
+            "fs": 12,
+            "top": 1465,
+            "bottom": 1511,
+            "h": 46,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "Évora's 2027 budget is rejected as the city marks 40 years of World Heritage",
+            "chrome": false,
+            "fs": 30,
+            "top": 1564,
+            "bottom": 1659,
+            "h": 95,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "MOST RECENT",
+            "chrome": true,
+            "fs": 12,
+            "top": 2348,
+            "bottom": 2363,
+            "h": 15,
+            "w": 324
+          },
+          {
+            "tag": "H3",
+            "text": "The Algarve’s tourist nights level off, just below 2024",
+            "chrome": false,
+            "fs": 19,
+            "top": 3125,
+            "bottom": 3170,
+            "h": 46,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "Lisbon and Tagus Valley: climate in Tomar, a regional plan in Sintra, music funding open",
+            "chrome": false,
+            "fs": 19,
+            "top": 3423,
+            "bottom": 3514,
+            "h": 91,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "Every municipality's housing need, in one open table",
+            "chrome": false,
+            "fs": 19,
+            "top": 3721,
+            "bottom": 3790,
+            "h": 68,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "Lisbon publishes what students built from its open data",
+            "chrome": false,
+            "fs": 19,
+            "top": 3994,
+            "bottom": 4063,
+            "h": 68,
+            "w": 234
+          },
+          {
+            "tag": "H2",
+            "text": "ALSO THIS WEEK",
+            "chrome": false,
+            "fs": 12,
+            "top": 4239,
+            "bottom": 4254,
+            "h": 15,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "THIS WEEK IN NUMBERS",
+            "chrome": false,
+            "fs": 12,
+            "top": 4552,
+            "bottom": 4567,
+            "h": 15,
+            "w": 324
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "strip data top",
+            "heading": "WHAT THE DATA SAYS",
+            "top": 443,
+            "bottom": 1401,
+            "h": 958,
+            "w": 358
+          },
+          {
+            "tag": "h2",
+            "id": "",
+            "cls": "sec wk",
+            "heading": "",
+            "top": 1465,
+            "bottom": 1511,
+            "h": 46,
+            "w": 358
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "front",
+            "heading": "Évora's 2027 budget is rejected as the city marks 40 years of World He",
+            "top": 1523,
+            "bottom": 4239,
+            "h": 2717,
+            "w": 358
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "f-three",
+            "heading": "ALSO THIS WEEK",
+            "top": 4239,
+            "bottom": 4998,
+            "h": 759,
+            "w": 358
+          },
+          {
+            "tag": "aside",
+            "id": "",
+            "cls": "atc",
+            "heading": "AI, TECH AND CYBER",
+            "top": 5020,
+            "bottom": 5201,
+            "h": 181,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "fronts",
+            "heading": "THE COUNTRY, REGION BY REGION",
+            "top": 5237,
+            "bottom": 6831,
+            "h": 1594,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "how",
+            "heading": "How we made this",
+            "top": 6867,
+            "bottom": 7704,
+            "h": 837,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "earlier",
+            "heading": "EARLIER WEEKS",
+            "top": 7740,
+            "bottom": 10087,
+            "h": 2347,
+            "w": 358
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "mapwrap",
+            "heading": "THE COUNTRY BY REGION",
+            "top": 10163,
+            "bottom": 11452,
+            "h": 1289,
+            "w": 358
+          }
+        ],
+        "images_total": 3,
+        "images_visible": 2,
+        "images_first_screen": 1,
+        "images_lazy": 0,
+        "time_elements": 46,
+        "time_newest_samples": [
+          "2026-12-06",
+          "2026-12-04T18:04:07Z",
+          "2026-12-04T18:04:32Z",
+          "2026-12-04T18:06:01Z",
+          "2026-12-06"
+        ],
+        "freshness_phrases": [
+          " CONTRACTS 1,493 in 90 days Published by 17 councils in Lisbon and the Algarve",
+          " UTC The data WHAT’S ON IN LAGOS 53 listings Dated events from Lagos council",
+          " listings Dated events from Lagos council’s own agenda; facts and links only. ",
+          "s only. Câmara Municipal de Lagos · last read 4 Dec 18:06 UTC The data STORIE",
+          "al.news Weather The weather Updated 6 Dec 2026 · nothing new since 1 Dec · lea",
+          "weather Updated 6 Dec 2026 · nothing new since 1 Dec · lead from Câmara Municip",
+          "t Câmara Municipal de Évora · published 26 Nov 2026 ▶ Play PrompTugal.news: Por",
+          "but stay above 2019. dataset updated 30 Nov 2026 · from Eurostat · 4 references",
+          "open table · Âncora · dataset updated 30 Nov 2026 PORTUGAL Every municipality's ",
+          " A housing data platform has published indicators for all 308 municipalities un",
+          "der an open licence. dataset updated 30 Nov 2026 · from Âncora (via dados.gov.p",
+          " data portal to use. dataset updated 30 Nov 2026 · from Município de Lisboa (vi"
+        ],
+        "nav_links": 19,
+        "links_total": 141,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 11759
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 70,
+      "load_event_ms": 138,
+      "requests": 4,
+      "bytes_transferred_approx": 101043,
+      "kb": 99,
+      "kb_by_type": {
+        "document": 54,
+        "image": 45
+      },
+      "measures": {
+        "title": "PrompTugal.news",
+        "lang": "en-GB",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 6281,
+        "page_height_screens": 7.9,
+        "chrome_bottom_px": 328,
+        "chrome_bars": [
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "ptsb",
+            "pos": "static",
+            "top": 0,
+            "bottom": 36,
+            "h": 36,
+            "w": 1280
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "bmast",
+            "pos": "static",
+            "top": 36,
+            "bottom": 328,
+            "h": 292,
+            "w": 1128
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 41,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Évora's 2027 budget is rejected as the city marks 40 years of World Heritage",
+          "chrome": false,
+          "fs": 56,
+          "top": 971,
+          "bottom": 1206,
+          "h": 235,
+          "w": 486
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "WHAT THE DATA SAYS",
+          "chrome": false,
+          "fs": 12,
+          "top": 356,
+          "bottom": 371,
+          "h": 15,
+          "w": 160
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "WHAT THE DATA SAYS",
+            "chrome": false,
+            "fs": 12,
+            "top": 356,
+            "bottom": 371,
+            "h": 15,
+            "w": 160
+          },
+          {
+            "tag": "H2",
+            "text": "THIS WEEK SO FAR · WEEK 49 · 30 NOV TO 6 DEC 2026",
+            "chrome": false,
+            "fs": 12,
+            "top": 890,
+            "bottom": 918,
+            "h": 28,
+            "w": 1128
+          },
+          {
+            "tag": "H2",
+            "text": "Évora's 2027 budget is rejected as the city marks 40 years of World Heritage",
+            "chrome": false,
+            "fs": 56,
+            "top": 971,
+            "bottom": 1206,
+            "h": 235,
+            "w": 486
+          },
+          {
+            "tag": "H2",
+            "text": "MOST RECENT",
+            "chrome": true,
+            "fs": 12,
+            "top": 1280,
+            "bottom": 1295,
+            "h": 15,
+            "w": 306
+          },
+          {
+            "tag": "H3",
+            "text": "The Algarve’s tourist nights level off, just below 2024",
+            "chrome": false,
+            "fs": 19,
+            "top": 1436,
+            "bottom": 1504,
+            "h": 68,
+            "w": 226
+          },
+          {
+            "tag": "H3",
+            "text": "Lisbon and Tagus Valley: climate in Tomar, a regional plan in Sintra, music funding open",
+            "chrome": false,
+            "fs": 19,
+            "top": 1436,
+            "bottom": 1527,
+            "h": 91,
+            "w": 226
+          },
+          {
+            "tag": "H3",
+            "text": "Every municipality's housing need, in one open table",
+            "chrome": false,
+            "fs": 19,
+            "top": 1759,
+            "bottom": 1827,
+            "h": 68,
+            "w": 226
+          },
+          {
+            "tag": "H3",
+            "text": "Lisbon publishes what students built from its open data",
+            "chrome": false,
+            "fs": 19,
+            "top": 1759,
+            "bottom": 1827,
+            "h": 68,
+            "w": 226
+          },
+          {
+            "tag": "H2",
+            "text": "ALSO THIS WEEK",
+            "chrome": false,
+            "fs": 12,
+            "top": 2022,
+            "bottom": 2037,
+            "h": 15,
+            "w": 764
+          },
+          {
+            "tag": "H2",
+            "text": "THIS WEEK IN NUMBERS",
+            "chrome": false,
+            "fs": 12,
+            "top": 2037,
+            "bottom": 2052,
+            "h": 15,
+            "w": 306
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "strip data top",
+            "heading": "WHAT THE DATA SAYS",
+            "top": 342,
+            "bottom": 842,
+            "h": 500,
+            "w": 1128
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "front",
+            "heading": "Évora's 2027 budget is rejected as the city marks 40 years of World He",
+            "top": 930,
+            "bottom": 2006,
+            "h": 1076,
+            "w": 1128
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "f-three",
+            "heading": "ALSO THIS WEEK",
+            "top": 2022,
+            "bottom": 2483,
+            "h": 461,
+            "w": 1128
+          },
+          {
+            "tag": "aside",
+            "id": "",
+            "cls": "atc",
+            "heading": "AI, TECH AND CYBER",
+            "top": 2505,
+            "bottom": 2647,
+            "h": 142,
+            "w": 1128
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "fronts",
+            "heading": "THE COUNTRY, REGION BY REGION",
+            "top": 2683,
+            "bottom": 3241,
+            "h": 558,
+            "w": 1128
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "how",
+            "heading": "How we made this",
+            "top": 3277,
+            "bottom": 3676,
+            "h": 399,
+            "w": 1128
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "earlier",
+            "heading": "EARLIER WEEKS",
+            "top": 3712,
+            "bottom": 5296,
+            "h": 1584,
+            "w": 1128
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "mapwrap",
+            "heading": "THE COUNTRY BY REGION",
+            "top": 5372,
+            "bottom": 6137,
+            "h": 766,
+            "w": 1128
+          }
+        ],
+        "images_total": 3,
+        "images_visible": 2,
+        "images_first_screen": 1,
+        "images_lazy": 0,
+        "time_elements": 46,
+        "time_newest_samples": [
+          "2026-12-06",
+          "2026-12-04T18:04:07Z",
+          "2026-12-04T18:04:32Z",
+          "2026-12-04T18:06:01Z",
+          "2026-12-06"
+        ],
+        "freshness_phrases": [
+          " CONTRACTS 1,493 in 90 days Published by 17 councils in Lisbon and the Algarve",
+          " UTC The data WHAT’S ON IN LAGOS 53 listings Dated events from Lagos council",
+          " listings Dated events from Lagos council’s own agenda; facts and links only. ",
+          "s only. Câmara Municipal de Lagos · last read 4 Dec 18:06 UTC The data STORIE",
+          "al.news Weather The weather Updated 6 Dec 2026 · nothing new since 1 Dec · lea",
+          "weather Updated 6 Dec 2026 · nothing new since 1 Dec · lead from Câmara Municip",
+          "t Câmara Municipal de Évora · published 26 Nov 2026 ▶ Play PrompTugal.news: Por",
+          "but stay above 2019. dataset updated 30 Nov 2026 · from Eurostat · 4 references",
+          "open table · Âncora · dataset updated 30 Nov 2026 PORTUGAL Every municipality's ",
+          " A housing data platform has published indicators for all 308 municipalities un",
+          "der an open licence. dataset updated 30 Nov 2026 · from Âncora (via dados.gov.p",
+          " data portal to use. dataset updated 30 Nov 2026 · from Município de Lisboa (vi"
+        ],
+        "nav_links": 19,
+        "links_total": 141,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 11759
+      }
+    }
+  },
+  "notes": []
+}

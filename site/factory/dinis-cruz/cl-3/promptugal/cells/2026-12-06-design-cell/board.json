@@ -25,14 +25,14 @@
       "id": "R1",
       "lane": "research",
       "title": "Measure the current promptugal.news home at 390 and 1280 px: what fills the first screen, where the lead story starts, what each block is, freshness signals, weight and load",
-      "status": "open",
+      "status": "review",
       "files": "research/R1-promptugal-home/"
     },
     {
       "id": "R2",
       "lane": "research",
       "title": "8 to 12 reference sites, same measures, extending the 1 Dec comparison: news fronts, data-led and local (candidates in the proposal; Dinis may add or strike)",
-      "status": "open",
+      "status": "doing",
       "files": "research/R2-<site>/ plus research/R2-summary.md and research/R2.json"
     },
     {
@@ -109,6 +109,6 @@
       "files": "handoff/"
     }
   ],
-  "updated": "2026-12-06T12:58Z",
+  "updated": "2026-12-06T13:05Z",
   "delivery": "Factory delivery requested (delivery-request/request.json); F number and Site__Delivery__ repository from cl-4, pending"
 }

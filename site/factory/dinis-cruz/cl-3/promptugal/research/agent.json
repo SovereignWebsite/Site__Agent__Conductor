@@ -1,0 +1,29 @@
+{
+  "agent": "cl-3.promptugal.research@dinis",
+  "name": "cl-3.promptugal.research",
+  "generation": 1,
+  "account": "cl-3",
+  "owner": "dinis-cruz",
+  "project": "PrompTugal design cell (promptugal.news home)",
+  "role": "Research lane of the design cell: measures the current promptugal.news home and 8 to 12 reference sites at 390 and 1280 px, writes the home-review checklist.",
+  "model": "sonnet",
+  "session": "https://claude.ai/code/session_01Kw9UwDiKRiLHk8Ka1pBWgD",
+  "started": "2026-12-06T12:47Z",
+  "started_by": "cl-3.promptugal.conductor@dinis (session_01Kw9UwBUFHWJbpKhL2kKBy6), at Dinis Cruz's word: \"go with option C, different sessions using Sonnet where possible (but not for the key roles)\", 6 Dec ~12:55 UTC, recorded in the cell's decisions.md",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-3.promptugal.conductor@dinis (send_message)",
+  "key": {
+    "where": "site/keys/cl-3.promptugal.research.json (73a527f)",
+    "fingerprint": "sha256:9f9d8826a5986df6",
+    "signing_fingerprint": "sha256:705c39f95081ace2",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and the cell folder, lane research/)",
+    "work": ["PrompTugal/PrompTugal__News__Website dev (read, shallow clone)"]
+  },
+  "cell_folder": "site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/",
+  "state": "active",
+  "waiting_on": [],
+  "updated": "2026-12-06T12:52Z"
+}
