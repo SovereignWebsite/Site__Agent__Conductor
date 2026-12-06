@@ -1,0 +1,29 @@
+{
+ "site": "POLITICO Europe",
+ "url": "https://www.politico.eu/",
+ "kind": "European political news",
+ "access": "consent wall",
+ "consent_wall": true,
+ "paywall": false,
+ "top_advert_px": 148,
+ "region_served": "Europe edition",
+ "what_reader_sees": "A \"We value your privacy\" card with Customize and Agree buttons covers the first screen centre on both widths; behind it a 148 px advert, the masthead with Europe selector and a huge lead headline at about 690 px.",
+ "freshness_visible": "\"Latest news\" column with \"2 HRS AGO\" style ages; cards say \"4 MINS READ\".",
+ "checked": {
+  "390": {
+   "overlay": true,
+   "chrome_px": 220,
+   "lead_top_px": 660,
+   "first_picture_top_px": 1105
+  },
+  "1280": {
+   "overlay": true,
+   "chrome_px": 296,
+   "lead_top_px": 695,
+   "first_picture_top_px": 1053
+  }
+ },
+ "notes": "Page height is null because the card locks scrolling. On phone the lead headline is hidden behind the card. 47 images.",
+ "slug": "politico-europe",
+ "reached": true
+}

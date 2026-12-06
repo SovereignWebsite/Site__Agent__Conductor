@@ -6,7 +6,7 @@ Owner: cl-3.promptugal.research@dinis. Everything is a file: Markdown for readin
 ```
 research/
   README.md              this file (JSON shapes)
-  tools/                 measure.js (Playwright), shrink.py (PNG under 400 KB), run.sh, summarise.py
+  tools/                 measure.js (Playwright), shrink.py (PNG under 400 KB), run.sh, summarise.py (R2.json), notes.py (R2-*/notes.md)
   R1-promptugal-home/    notes.md, measures.json, observed.json, 390.png, 1280.png
   R2-<site>/             the same five files for each reference site (a site that blocked us has observed.json and notes.md only)
   R2-summary.md          patterns across sites, with counts; where PrompTugal is ahead and behind
@@ -49,15 +49,23 @@ All positions are px from the top of the page. Heuristics are automatic; the Mar
   "what_reader_sees": "one sentence",
   "freshness_visible": "what the front shows about dates and updates",
   "first_screen_blocks": { "390": [ {block, top, bottom} ], "1280": [ ... ] },   // optional, for R1
+  "top_advert_px": 291 | 0 | null,       // height of an advert band above the masthead or lead
+  "minor_overlays": "text",              // bars and tooltips that do not cover the centre of the first screen
+  "checked": { "390": {chrome_px, lead_top_px, first_picture_top_px, overlay}, "1280": { ... } },
+                                         // values read by eye from the PNG; they override the automatic ones in R2.json
   "notes": "" }
+```
+`first_picture_top_px` is the top of the first photograph, illustration or chart thumbnail (adverts and logos excluded). `overlay` is true when a consent card, pop-up or interstitial covers the centre of the first screen (more than about a quarter of it).
+```
 ```
 
 ## R2.json (one array, one row per site; made by tools/summarise.py from the folders)
 ```
 [ { "site", "slug", "url", "kind", "reached", "access", "consent_wall", "paywall", "captured_utc",
-    "w390":  { "chrome_px", "chrome_pct", "lead_top_px", "page_height_px", "images_total", "images_first_screen",
-               "kb", "requests", "load_event_ms", "overlay_on_first_screen" },
+    "w390":  { "chrome_px", "chrome_pct", "lead_top_px", "lead_checked_by_eye", "first_picture_top_px",
+               "page_height_px" (null when a consent card locks scrolling), "images_total",
+               "kb", "requests", "load_event_ms", "overlay_on_first_screen", "http_status" },
     "w1280": { same fields },
-    "time_elements", "freshness_visible", "notes" } ]
+    "top_advert_px", "minor_overlays", "time_elements", "region_served", "what_reader_sees", "freshness_visible", "notes" } ]
 ```
 A field is `null` when it could not be measured; "reached": false rows carry the reason in "notes". Field names are the same in R1's measures.json, so the cell's pages can draw R1 and R2 with one reader.

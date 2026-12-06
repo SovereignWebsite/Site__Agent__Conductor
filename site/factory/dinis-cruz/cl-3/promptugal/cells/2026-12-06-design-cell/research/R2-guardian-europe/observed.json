@@ -1,0 +1,29 @@
+{
+ "site": "The Guardian (Europe front)",
+ "url": "https://www.theguardian.com/europe",
+ "kind": "UK national newspaper, regional front",
+ "access": "consent wall",
+ "consent_wall": true,
+ "paywall": false,
+ "top_advert_px": 295,
+ "region_served": "US terms and a banner \"You are viewing the Europe homepage. View the US homepage\"",
+ "what_reader_sees": "A \"Legal Terms and Privacy\" card with a single Continue button covers the middle of the first screen on both widths; behind it a large advert (desktop, 295 px), a carousel strip, the masthead and nav; the lead (headline over a large photograph) starts under the card.",
+ "freshness_visible": "Every card has \"2h ago\" style ages; no page-level updated line.",
+ "checked": {
+  "390": {
+   "overlay": true,
+   "chrome_px": 475,
+   "lead_top_px": 586,
+   "first_picture_top_px": 845
+  },
+  "1280": {
+   "overlay": true,
+   "chrome_px": 677,
+   "lead_top_px": 762,
+   "first_picture_top_px": 743
+  }
+ },
+ "notes": "Page height reads as the viewport because the card locks scrolling, so page height is null here. Lead headline on phone is hidden behind the card (about 586 to 845 px); the photograph starts at 845 px. 112 images in the page.",
+ "slug": "guardian-europe",
+ "reached": true
+}

@@ -1,0 +1,438 @@
+{
+  "url": "https://www.barlavento.pt/",
+  "label": "barlavento",
+  "captured_utc": "2026-12-06T12:54:53.910Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1118,
+      "load_event_ms": 2325,
+      "requests": 164,
+      "bytes_transferred_approx": 8636287,
+      "kb": 8434,
+      "kb_by_type": {
+        "document": 361,
+        "stylesheet": 753,
+        "image": 1492,
+        "script": 5192,
+        "font": 111,
+        "fetch": 434,
+        "other": 63,
+        "xhr": 27
+      },
+      "measures": {
+        "title": "Barlavento – Notícias diárias do Algarve e de Portugal",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 15128,
+        "page_height_screens": 17.9,
+        "chrome_bottom_px": 89,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "site-header",
+            "cls": "header-wrap rb-section header-4 header-w",
+            "pos": "relative",
+            "top": 47,
+            "bottom": 89,
+            "h": 42,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 11,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Mozka Coast Tours leva residentes e turistas a descobrir o Algarve de bicicleta elétrica",
+          "chrome": false,
+          "fs": 20,
+          "top": 831,
+          "bottom": 935,
+          "h": 104,
+          "w": 320
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Mozka Coast Tours leva residentes e turistas a descobrir o Algarve de bicicleta elétrica",
+          "chrome": false,
+          "fs": 20,
+          "top": 831,
+          "bottom": 935,
+          "h": 104,
+          "w": 320
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Mozka Coast Tours leva residentes e turistas a descobrir o Algarve de bicicleta elétrica",
+            "chrome": false,
+            "fs": 20,
+            "top": 831,
+            "bottom": 935,
+            "h": 104,
+            "w": 320
+          },
+          {
+            "tag": "H2",
+            "text": "Fundação Irene Rolo encerrou no parlamento roteiro de inclusão «Vive a tua Diferença»",
+            "chrome": false,
+            "fs": 20,
+            "top": 1377,
+            "bottom": 1481,
+            "h": 104,
+            "w": 320
+          },
+          {
+            "tag": "H3",
+            "text": "Últimas notícias",
+            "chrome": false,
+            "fs": 15,
+            "top": 1578,
+            "bottom": 1601,
+            "h": 23,
+            "w": 151
+          },
+          {
+            "tag": "H2",
+            "text": "ISMAT oferece formação em impressão 3D, fabrico digital e biofabricação em Portimão",
+            "chrome": false,
+            "fs": 20,
+            "top": 1816,
+            "bottom": 1894,
+            "h": 78,
+            "w": 310
+          },
+          {
+            "tag": "H3",
+            "text": "AP Hotels & Resorts testa planos de emergência em Faro, Albufeira e Cabanas de Tavira",
+            "chrome": false,
+            "fs": 15,
+            "top": 2586,
+            "bottom": 2649,
+            "h": 63,
+            "w": 350
+          },
+          {
+            "tag": "H3",
+            "text": "Estátuas Vivas no Natal inclui prova do doce conventual Florado de Lagoa",
+            "chrome": false,
+            "fs": 15,
+            "top": 2931,
+            "bottom": 2973,
+            "h": 42,
+            "w": 350
+          },
+          {
+            "tag": "H3",
+            "text": "Fórmula 1 em Portimão reabre bilheteira após esgotar primeiro lote em menos de 48 horas",
+            "chrome": false,
+            "fs": 15,
+            "top": 3255,
+            "bottom": 3318,
+            "h": 63,
+            "w": 350
+          },
+          {
+            "tag": "H3",
+            "text": "Faro assinala 50 anos de Poder Local Democrático com homenagem a José Vitorino",
+            "chrome": false,
+            "fs": 15,
+            "top": 3600,
+            "bottom": 3663,
+            "h": 63,
+            "w": 350
+          },
+          {
+            "tag": "H3",
+            "text": "Raimundo diz em Silves que Orçamento de 2027 vai «apertar ainda mais» a vida aos trabalhadores",
+            "chrome": false,
+            "fs": 15,
+            "top": 3970,
+            "bottom": 4033,
+            "h": 63,
+            "w": 350
+          },
+          {
+            "tag": "H3",
+            "text": "Avi Avital, Inês Sousa e Miguel Moreira na agenda de dezembro do Cineteatro Louletano",
+            "chrome": false,
+            "fs": 15,
+            "top": 4315,
+            "bottom": 4378,
+            "h": 63,
+            "w": 350
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "barra-topo",
+            "heading": "",
+            "top": 0,
+            "bottom": 47,
+            "h": 47,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "site-outer",
+            "heading": "Barlavento",
+            "top": 47,
+            "bottom": 15128,
+            "h": 15081,
+            "w": 390
+          }
+        ],
+        "images_total": 110,
+        "images_visible": 77,
+        "images_first_screen": 3,
+        "images_lazy": 0,
+        "time_elements": 73,
+        "time_newest_samples": [
+          "2026-12-05T16:46:47+00:00",
+          "2026-12-04T17:04:47+00:00",
+          "2026-12-04T10:40:11+00:00",
+          "2026-12-03T15:25:53+00:00",
+          "2026-12-03T11:53:16+00:00"
+        ],
+        "freshness_phrases": [
+          "tar primeiro lote em menos de 48 horas Fundação Irene Rolo encerrou no parlament",
+          "o doce conventual Florado de Lagoa Fórmula 1 em Portimão reabre bilheteira após ",
+          "tar primeiro lote em menos de 48 horas Fundação Irene Rolo encerrou no parlament",
+          "o doce conventual Florado de Lagoa BARLAVENTO 6 DE DEZEMBRO DE 2026 Fórmula 1 em",
+          "tar primeiro lote em menos de 48 horas BARLAVENTO 6 DE DEZEMBRO DE 2026 Faro ass",
+          "» LUSA 4 DE DEZEMBRO DE 2026 Lagos obtém autorização para instalar 105 câmaras d",
+          "ves apoia Reserva Natural da Lagoa dos Salgados e não vai recorrer da sentença s",
+          "6 Wilhelm Krag, naufrágio em Lagos, é projeto-piloto num estudo sobre alterações",
+          "arte “dá férias” ao IVA 14 DE AGOSTO DE 2026 Casinos físicos e jogo online em Po",
+          "pretar os dados de 2026 10 DE AGOSTO DE 2026 Crescer Contra a Maré 1 DE AGOSTO D",
+          "26 Crescer Contra a Maré 1 DE AGOSTO DE 2026 C-ACADEMY: capacitar hoje para prot",
+          " DE 2026 C-ACADEMY: capacitar hoje para proteger o futuro 15 DE JULHO DE 2026 Al"
+        ],
+        "nav_links": 2,
+        "links_total": 332,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 5353
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 517,
+      "load_event_ms": 2188,
+      "requests": 173,
+      "bytes_transferred_approx": 8163003,
+      "kb": 7972,
+      "kb_by_type": {
+        "document": 436,
+        "stylesheet": 774,
+        "image": 848,
+        "script": 5195,
+        "font": 194,
+        "xhr": 27,
+        "fetch": 434,
+        "other": 63
+      },
+      "measures": {
+        "title": "Barlavento – Notícias diárias do Algarve e de Portugal",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 7061,
+        "page_height_screens": 8.8,
+        "chrome_bottom_px": 149,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "site-header",
+            "cls": "header-wrap rb-section header-4 header-w",
+            "pos": "relative",
+            "top": 35,
+            "bottom": 149,
+            "h": 114,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 19,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Mozka Coast Tours leva residentes e turistas a descobrir o Algarve de bicicleta elétrica",
+          "chrome": false,
+          "fs": 28,
+          "top": 761,
+          "bottom": 866,
+          "h": 105,
+          "w": 555
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Mozka Coast Tours leva residentes e turistas a descobrir o Algarve de bicicleta elétrica",
+          "chrome": false,
+          "fs": 28,
+          "top": 761,
+          "bottom": 866,
+          "h": 105,
+          "w": 555
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Mozka Coast Tours leva residentes e turistas a descobrir o Algarve de bicicleta elétrica",
+            "chrome": false,
+            "fs": 28,
+            "top": 761,
+            "bottom": 866,
+            "h": 105,
+            "w": 555
+          },
+          {
+            "tag": "H2",
+            "text": "Fundação Irene Rolo encerrou no parlamento roteiro de inclusão «Vive a tua Diferença»",
+            "chrome": false,
+            "fs": 28,
+            "top": 761,
+            "bottom": 866,
+            "h": 105,
+            "w": 555
+          },
+          {
+            "tag": "H3",
+            "text": "Últimas notícias",
+            "chrome": false,
+            "fs": 18,
+            "top": 987,
+            "bottom": 1010,
+            "h": 23,
+            "w": 151
+          },
+          {
+            "tag": "H2",
+            "text": "ISMAT oferece formação em impressão 3D, fabrico digital e biofabricação em Portimão",
+            "chrome": false,
+            "fs": 38,
+            "top": 1255,
+            "bottom": 1397,
+            "h": 143,
+            "w": 802
+          },
+          {
+            "tag": "H3",
+            "text": "AP Hotels & Resorts testa planos de emergência em Faro, Albufeira e Cabanas de Tavira",
+            "chrome": false,
+            "fs": 18,
+            "top": 1541,
+            "bottom": 1611,
+            "h": 70,
+            "w": 330
+          },
+          {
+            "tag": "H3",
+            "text": "Estátuas Vivas no Natal inclui prova do doce conventual Florado de Lagoa",
+            "chrome": false,
+            "fs": 18,
+            "top": 1798,
+            "bottom": 1869,
+            "h": 70,
+            "w": 330
+          },
+          {
+            "tag": "H3",
+            "text": "Fórmula 1 em Portimão reabre bilheteira após esgotar primeiro lote em menos de 48 horas",
+            "chrome": false,
+            "fs": 18,
+            "top": 2008,
+            "bottom": 2078,
+            "h": 70,
+            "w": 330
+          },
+          {
+            "tag": "H3",
+            "text": "Faro assinala 50 anos de Poder Local Democrático com homenagem a José Vitorino",
+            "chrome": false,
+            "fs": 18,
+            "top": 2242,
+            "bottom": 2312,
+            "h": 70,
+            "w": 330
+          },
+          {
+            "tag": "H3",
+            "text": "Raimundo diz em Silves que Orçamento de 2027 vai «apertar ainda mais» a vida aos trabalhadores",
+            "chrome": false,
+            "fs": 18,
+            "top": 1541,
+            "bottom": 1635,
+            "h": 94,
+            "w": 330
+          },
+          {
+            "tag": "H3",
+            "text": "Avi Avital, Inês Sousa e Miguel Moreira na agenda de dezembro do Cineteatro Louletano",
+            "chrome": false,
+            "fs": 18,
+            "top": 1798,
+            "bottom": 1868,
+            "h": 70,
+            "w": 330
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "site-outer",
+            "heading": "Barlavento",
+            "top": 35,
+            "bottom": 7061,
+            "h": 7026,
+            "w": 1280
+          }
+        ],
+        "images_total": 110,
+        "images_visible": 107,
+        "images_first_screen": 34,
+        "images_lazy": 0,
+        "time_elements": 73,
+        "time_newest_samples": [
+          "2026-12-05T16:46:47+00:00",
+          "2026-12-04T17:04:47+00:00",
+          "2026-12-04T10:40:11+00:00",
+          "2026-12-03T15:25:53+00:00",
+          "2026-12-03T11:53:16+00:00"
+        ],
+        "freshness_phrases": [
+          "ves apoia Reserva Natural da Lagoa dos Salgados e não vai recorrer da sentença s",
+          "E 2026 Movimento «Salvar as Alagoas Brancas» pede esclarecimentos sobre Parque N",
+          "ntos sobre Parque Natural de Lagoa 3 DE DEZEMBRO DE 2026 Sistema Volta canalizou",
+          "o doce conventual Florado de Lagoa 6 DE DEZEMBRO DE 2026 Avi Avital, Inês Sousa ",
+          "6 Wilhelm Krag, naufrágio em Lagos, é projeto-piloto num estudo sobre alterações",
+          "tar primeiro lote em menos de 48 horas 6 DE DEZEMBRO DE 2026 Federação espera em",
+          "tar primeiro lote em menos de 48 horas Fundação Irene Rolo encerrou no parlament",
+          "o doce conventual Florado de Lagoa Fórmula 1 em Portimão reabre bilheteira após ",
+          "tar primeiro lote em menos de 48 horas Fundação Irene Rolo encerrou no parlament",
+          "o doce conventual Florado de Lagoa O evento decorre das 14h30 às 17h30 no dia 1",
+          "0 no dia 11 de dezembro e das 10h às 13h no dia 12.… BARLAVENTO 6 DE DEZEMBRO D",
+          "a 11 de dezembro e das 10h às 13h no dia 12.… BARLAVENTO 6 DE DEZEMBRO DE 2026 "
+        ],
+        "nav_links": 77,
+        "links_total": 332,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 11017
+      }
+    }
+  },
+  "notes": []
+}

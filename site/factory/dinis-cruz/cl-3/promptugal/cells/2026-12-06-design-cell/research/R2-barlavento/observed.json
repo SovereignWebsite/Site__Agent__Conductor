@@ -1,0 +1,29 @@
+{
+ "site": "Barlavento",
+ "url": "https://www.barlavento.pt/",
+ "kind": "Portuguese regional daily (Algarve)",
+ "access": "open",
+ "consent_wall": false,
+ "paywall": false,
+ "top_advert_px": 100,
+ "region_served": "Portuguese",
+ "what_reader_sees": "A red masthead with the date line (\"Domingo, Dezembro 6, 2026\"), phone numbers, search and a site nav with an \"Últimas\" ticker; then a banner advert (a 300 px square advert on phone), then two big photo cards as the lead pair, then \"Últimas notícias\" with a big card.",
+ "freshness_visible": "The masthead carries today's date; every card has its date (\"6 DE DEZEMBRO DE 2026\") and the author; an \"Últimas\" ticker sits under the nav.",
+ "checked": {
+  "390": {
+   "chrome_px": 129,
+   "lead_top_px": 845,
+   "first_picture_top_px": 469,
+   "overlay": false
+  },
+  "1280": {
+   "chrome_px": 190,
+   "lead_top_px": 765,
+   "first_picture_top_px": 350,
+   "overlay": false
+  }
+ },
+ "notes": "On phone a square advert (Tavira, 300 px) comes before the lead photograph, and the lead headline starts after the photograph and a funding-logo strip (about 845 px). Lead photo cards start at 350 px on desktop. 110 images in the page.",
+ "slug": "barlavento",
+ "reached": true
+}

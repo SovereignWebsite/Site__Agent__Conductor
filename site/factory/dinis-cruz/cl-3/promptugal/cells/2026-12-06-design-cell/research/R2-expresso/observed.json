@@ -1,0 +1,14 @@
+{
+ "site": "Expresso",
+ "url": "https://expresso.pt/",
+ "kind": "Portuguese weekly and daily, national news",
+ "reached": false,
+ "access": "blocked",
+ "consent_wall": false,
+ "paywall": null,
+ "region_served": null,
+ "what_reader_sees": "An \"Access is temporarily restricted\" page from the publisher group (automated-traffic block), HTTP 403. No front page. Not bypassed.",
+ "freshness_visible": null,
+ "notes": "Blocked at both widths. Recorded, not retried and not worked around. The block page shows the visitor's network address, so its screenshot is not kept.",
+ "slug": "expresso"
+}

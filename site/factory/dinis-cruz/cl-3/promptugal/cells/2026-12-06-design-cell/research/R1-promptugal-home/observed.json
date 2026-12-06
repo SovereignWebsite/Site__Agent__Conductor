@@ -1,31 +1,89 @@
 {
-  "site": "PrompTugal.news",
-  "slug": "promptugal-home",
-  "url": "https://promptugal.news/",
-  "kind": "own site (local and data-led, Portugal)",
-  "reached": true,
-  "access": "open",
-  "consent_wall": false,
-  "paywall": false,
-  "what_reader_sees": "Dark sites bar, date and two buttons, large wordmark, strap line, region nav, then a block of six data boxes; the lead story headline starts after all of that.",
-  "freshness_visible": "Yes, in two places: 'Updated 6 Dec 2026 · nothing new since 1 Dec · lead from Câmara Municipal de Évora' under the data boxes, and 'last read 4 Dec 18:04 UTC' inside the data boxes. The lead story is dated 30 Nov.",
-  "first_screen_blocks": {
-    "390": [
-      {"block": "sites bar (News, Data, Weather, Videos, Civic)", "top": 0, "bottom": 60},
-      {"block": "date, Your town and Follow buttons, tagline", "top": 70, "bottom": 165},
-      {"block": "wordmark", "top": 183, "bottom": 241},
-      {"block": "strap (Sourced by AI agents ...)", "top": 247, "bottom": 312},
-      {"block": "region nav (3 wrapped rows)", "top": 326, "bottom": 429},
-      {"block": "data strip, six boxes in 3 rows of 2", "top": 443, "bottom": 1401}
-    ],
-    "1280": [
-      {"block": "sites bar", "top": 0, "bottom": 36},
-      {"block": "date, Your town and Follow buttons, tagline", "top": 46, "bottom": 93},
-      {"block": "wordmark", "top": 111, "bottom": 235},
-      {"block": "strap", "top": 241, "bottom": 267},
-      {"block": "region nav (1 row)", "top": 281, "bottom": 328},
-      {"block": "data strip, six boxes in 2 rows of 3", "top": 342, "bottom": 842}
-    ]
+ "site": "PrompTugal.news",
+ "slug": "promptugal-home",
+ "url": "https://promptugal.news/",
+ "kind": "own site (local and data-led, Portugal)",
+ "reached": true,
+ "access": "open",
+ "consent_wall": false,
+ "paywall": false,
+ "what_reader_sees": "Dark sites bar, date and two buttons, large wordmark, strap line, region nav, then a block of six data boxes; the lead story headline starts after all of that.",
+ "freshness_visible": "Yes, in two places: 'Updated 6 Dec 2026 · nothing new since 1 Dec · lead from Câmara Municipal de Évora' under the data boxes, and 'last read 4 Dec 18:04 UTC' inside the data boxes. The lead story is dated 30 Nov.",
+ "first_screen_blocks": {
+  "390": [
+   {
+    "block": "sites bar (News, Data, Weather, Videos, Civic)",
+    "top": 0,
+    "bottom": 60
+   },
+   {
+    "block": "date, Your town and Follow buttons, tagline",
+    "top": 70,
+    "bottom": 165
+   },
+   {
+    "block": "wordmark",
+    "top": 183,
+    "bottom": 241
+   },
+   {
+    "block": "strap (Sourced by AI agents ...)",
+    "top": 247,
+    "bottom": 312
+   },
+   {
+    "block": "region nav (3 wrapped rows)",
+    "top": 326,
+    "bottom": 429
+   },
+   {
+    "block": "data strip, six boxes in 3 rows of 2",
+    "top": 443,
+    "bottom": 1401
+   }
+  ],
+  "1280": [
+   {
+    "block": "sites bar",
+    "top": 0,
+    "bottom": 36
+   },
+   {
+    "block": "date, Your town and Follow buttons, tagline",
+    "top": 46,
+    "bottom": 93
+   },
+   {
+    "block": "wordmark",
+    "top": 111,
+    "bottom": 235
+   },
+   {
+    "block": "strap",
+    "top": 241,
+    "bottom": 267
+   },
+   {
+    "block": "region nav (1 row)",
+    "top": 281,
+    "bottom": 328
+   },
+   {
+    "block": "data strip, six boxes in 2 rows of 3",
+    "top": 342,
+    "bottom": 842
+   }
+  ]
+ },
+ "notes": "Heights read from the live page on 6 Dec 2026 with Playwright Chromium, deviceScaleFactor 1, 844 px (390) and 800 px (1280) tall viewports.",
+ "checked": {
+  "390": {
+   "first_picture_top_px": 2019,
+   "overlay": false
   },
-  "notes": "Heights read from the live page on 6 Dec 2026 with Playwright Chromium, deviceScaleFactor 1, 844 px (390) and 800 px (1280) tall viewports."
+  "1280": {
+   "first_picture_top_px": 1406,
+   "overlay": false
+  }
+ }
 }

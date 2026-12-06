@@ -32,14 +32,14 @@
       "id": "R2",
       "lane": "research",
       "title": "8 to 12 reference sites, same measures, extending the 1 Dec comparison: news fronts, data-led and local (candidates in the proposal; Dinis may add or strike)",
-      "status": "doing",
+      "status": "review",
       "files": "research/R2-<site>/ plus research/R2-summary.md and research/R2.json"
     },
     {
       "id": "C1",
       "lane": "research",
       "title": "Review checklist for homes, built from R1 and R2",
-      "status": "open",
+      "status": "doing",
       "depends_on": [
         "R1",
         "R2"
@@ -109,6 +109,6 @@
       "files": "handoff/"
     }
   ],
-  "updated": "2026-12-06T13:05Z",
+  "updated": "2026-12-06T13:25Z",
   "delivery": "Factory delivery requested (delivery-request/request.json); F number and Site__Delivery__ repository from cl-4, pending"
 }

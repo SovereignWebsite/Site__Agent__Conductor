@@ -1,0 +1,417 @@
+{
+  "url": "https://www.lemonde.fr/",
+  "label": "le-monde",
+  "captured_utc": "2026-12-06T12:53:13.197Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 822,
+      "load_event_ms": 1535,
+      "requests": 50,
+      "bytes_transferred_approx": 4473397,
+      "kb": 4369,
+      "kb_by_type": {
+        "document": 2036,
+        "stylesheet": 555,
+        "image": 284,
+        "font": 214,
+        "script": 1269,
+        "fetch": 10,
+        "ping": 0
+      },
+      "measures": {
+        "title": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+        "lang": "fr",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 54502,
+        "page_height_screens": 64.6,
+        "chrome_bottom_px": 113,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "ds-header",
+            "pos": "relative",
+            "top": 0,
+            "bottom": 113,
+            "h": 113,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 13,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel si elle est élue présidente",
+          "chrome": false,
+          "fs": 20,
+          "top": 159,
+          "bottom": 257,
+          "h": 98,
+          "w": 312
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel si elle est élue présidente",
+          "chrome": false,
+          "fs": 20,
+          "top": 159,
+          "bottom": 257,
+          "h": 98,
+          "w": 312
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel si elle est élue présidente",
+            "chrome": false,
+            "fs": 20,
+            "top": 159,
+            "bottom": 257,
+            "h": 98,
+            "w": 312
+          },
+          {
+            "tag": "H3",
+            "text": "Pierre Moscovici appelle à « laisser sa chance » à Raphaël Glucksmann, en meeting aujourd’hui à Paris",
+            "chrome": false,
+            "fs": 15,
+            "top": 668,
+            "bottom": 728,
+            "h": 60,
+            "w": 315
+          },
+          {
+            "tag": "H3",
+            "text": "« La question climatique a disparu du débat politique, beaucoup de candidats à la présidentielle préfèrent reg",
+            "chrome": false,
+            "fs": 15,
+            "top": 763,
+            "bottom": 823,
+            "h": 60,
+            "w": 324
+          },
+          {
+            "tag": "H2",
+            "text": "« Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine cr",
+            "chrome": false,
+            "fs": 16,
+            "top": 894,
+            "bottom": 995,
+            "h": 101,
+            "w": 228
+          },
+          {
+            "tag": "H3",
+            "text": "Qu’est-il arrivé à Malik Oussekine, cet étudiant tué par la police en 1986 ? Comprendre en trois minutes",
+            "chrome": false,
+            "fs": 15,
+            "top": 1019,
+            "bottom": 1079,
+            "h": 60,
+            "w": 327
+          },
+          {
+            "tag": "H3",
+            "text": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik Oussekine",
+            "chrome": false,
+            "fs": 15,
+            "top": 1095,
+            "bottom": 1135,
+            "h": 40,
+            "w": 339
+          },
+          {
+            "tag": "H2",
+            "text": "En direct : « Les succès russes n’existent que dans les rapports qui se trouvent sur le bureau de Poutine », d",
+            "chrome": false,
+            "fs": 16,
+            "top": 1183,
+            "bottom": 1284,
+            "h": 101,
+            "w": 226
+          },
+          {
+            "tag": "H2",
+            "text": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+            "chrome": false,
+            "fs": 16,
+            "top": 1504,
+            "bottom": 1585,
+            "h": 81,
+            "w": 235
+          },
+          {
+            "tag": "H2",
+            "text": "La justice, l’atout majeur de Philippe Diallo pour détrôner Gianni Infantino à la tête de la FIFA",
+            "chrome": false,
+            "fs": 16,
+            "top": 1658,
+            "bottom": 1739,
+            "h": 81,
+            "w": 227
+          },
+          {
+            "tag": "H2",
+            "text": "De Cannes à Hollywood, le phénomène « Los Javis », réalisateurs de « La bola negra »",
+            "chrome": false,
+            "fs": 16,
+            "top": 1835,
+            "bottom": 1896,
+            "h": 61,
+            "w": 234
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "ds-area ds-area--top",
+            "heading": "Marine Le Pen réfléchit à un passage en force contre le Conseil consti",
+            "top": 113,
+            "bottom": 4572,
+            "h": 4459,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "ds-area ds-area--more",
+            "heading": "LE MONDE JEUX",
+            "top": 4596,
+            "bottom": 53197,
+            "h": 48601,
+            "w": 390
+          }
+        ],
+        "images_total": 411,
+        "images_visible": 236,
+        "images_first_screen": 1,
+        "images_lazy": 406,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          "sécheresse et de canicule : « Il y a eu énormément de casse » Voir plus d’articl",
+          "hique « Manuscrit trouvé à Saragosse » Article réservé à nos abonnés Rencontre",
+          "La COP31 a été un échec. Mais il y a aussi de bonnes nouvelles », dit le scienti"
+        ],
+        "nav_links": 20,
+        "links_total": 899,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "accepter",
+          "cookies"
+        ],
+        "paywall_hints": [
+          "abonne"
+        ],
+        "text_chars": 34786
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 739,
+      "load_event_ms": 1171,
+      "requests": 63,
+      "bytes_transferred_approx": 4671749,
+      "kb": 4562,
+      "kb_by_type": {
+        "document": 2034,
+        "stylesheet": 555,
+        "font": 214,
+        "script": 1269,
+        "image": 480,
+        "fetch": 10,
+        "ping": 0
+      },
+      "measures": {
+        "title": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+        "lang": "fr",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 28349,
+        "page_height_screens": 35.4,
+        "chrome_bottom_px": 141,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "ds-header",
+            "pos": "relative",
+            "top": 0,
+            "bottom": 141,
+            "h": 141,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 18,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel si elle est élue présidente",
+          "chrome": false,
+          "fs": 24,
+          "top": 315,
+          "bottom": 375,
+          "h": 60,
+          "w": 617
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel si elle est élue présidente",
+          "chrome": false,
+          "fs": 24,
+          "top": 315,
+          "bottom": 375,
+          "h": 60,
+          "w": 617
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel si elle est élue présidente",
+            "chrome": false,
+            "fs": 24,
+            "top": 315,
+            "bottom": 375,
+            "h": 60,
+            "w": 617
+          },
+          {
+            "tag": "H3",
+            "text": "Pierre Moscovici appelle à « laisser sa chance » à Raphaël Glucksmann, en meeting aujourd’hui à Paris",
+            "chrome": false,
+            "fs": 15,
+            "top": 708,
+            "bottom": 788,
+            "h": 80,
+            "w": 273
+          },
+          {
+            "tag": "H3",
+            "text": "« La question climatique a disparu du débat politique, beaucoup de candidats à la présidentielle préfèrent reg",
+            "chrome": false,
+            "fs": 15,
+            "top": 727,
+            "bottom": 807,
+            "h": 80,
+            "w": 281
+          },
+          {
+            "tag": "H2",
+            "text": "« Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine cr",
+            "chrome": false,
+            "fs": 18,
+            "top": 877,
+            "bottom": 964,
+            "h": 87,
+            "w": 297
+          },
+          {
+            "tag": "H3",
+            "text": "Qu’est-il arrivé à Malik Oussekine, cet étudiant tué par la police en 1986 ? Comprendre en trois minutes",
+            "chrome": false,
+            "fs": 15,
+            "top": 1150,
+            "bottom": 1210,
+            "h": 60,
+            "w": 264
+          },
+          {
+            "tag": "H3",
+            "text": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik Oussekine",
+            "chrome": false,
+            "fs": 15,
+            "top": 1150,
+            "bottom": 1210,
+            "h": 60,
+            "w": 280
+          },
+          {
+            "tag": "H2",
+            "text": "En direct : « Les succès russes n’existent que dans les rapports qui se trouvent sur le bureau de Poutine », d",
+            "chrome": false,
+            "fs": 18,
+            "top": 1257,
+            "bottom": 1365,
+            "h": 108,
+            "w": 299
+          },
+          {
+            "tag": "H2",
+            "text": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+            "chrome": false,
+            "fs": 18,
+            "top": 1583,
+            "bottom": 1649,
+            "h": 66,
+            "w": 301
+          },
+          {
+            "tag": "H2",
+            "text": "La justice, l’atout majeur de Philippe Diallo pour détrôner Gianni Infantino à la tête de la FIFA",
+            "chrome": false,
+            "fs": 18,
+            "top": 1879,
+            "bottom": 1945,
+            "h": 66,
+            "w": 295
+          },
+          {
+            "tag": "H2",
+            "text": "De Cannes à Hollywood, le phénomène « Los Javis », réalisateurs de « La bola negra »",
+            "chrome": false,
+            "fs": 18,
+            "top": 2177,
+            "bottom": 2243,
+            "h": 66,
+            "w": 263
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "ds-popin__container slide-in-top",
+            "heading": "",
+            "top": 141,
+            "bottom": 270,
+            "h": 129,
+            "w": 1280
+          }
+        ],
+        "images_total": 411,
+        "images_visible": 246,
+        "images_first_screen": 2,
+        "images_lazy": 406,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          "udace Avec la Black Bay 54 « Lagoon Blue », TUDOR ose le turquoise sur l’un de s",
+          "sécheresse et de canicule : « Il y a eu énormément de casse » POLITIQUE SEBASTIE",
+          "hique « Manuscrit trouvé à Saragosse » Article réservé à nos abonnés Rencontre",
+          "La COP31 a été un échec. Mais il y a aussi de bonnes nouvelles », dit le scienti"
+        ],
+        "nav_links": 24,
+        "links_total": 900,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "accepter",
+          "cookies"
+        ],
+        "paywall_hints": [
+          "abonne"
+        ],
+        "text_chars": 38384
+      }
+    }
+  },
+  "notes": []
+}

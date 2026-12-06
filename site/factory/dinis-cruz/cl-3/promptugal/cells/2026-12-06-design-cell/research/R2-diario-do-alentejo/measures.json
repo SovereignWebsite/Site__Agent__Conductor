@@ -1,0 +1,437 @@
+{
+  "url": "https://www.diariodoalentejo.pt/",
+  "label": "diario-do-alentejo",
+  "captured_utc": "2026-12-06T12:54:23.569Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 11410,
+      "load_event_ms": 12536,
+      "requests": 77,
+      "bytes_transferred_approx": 5315137,
+      "kb": 5191,
+      "kb_by_type": {
+        "document": 82,
+        "stylesheet": 716,
+        "script": 3218,
+        "image": 519,
+        "font": 656,
+        "fetch": 0
+      },
+      "measures": {
+        "title": "Diário do Alentejo",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 7647,
+        "page_height_screens": 9.1,
+        "chrome_bottom_px": 100,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "mainheader",
+            "cls": "cd-auto-hide-header",
+            "pos": "fixed",
+            "top": 0,
+            "bottom": 100,
+            "h": 100,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 12,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Governo prepara soluções para tratar lamas de ETAR e financia ...",
+          "chrome": false,
+          "fs": 20,
+          "top": 954,
+          "bottom": 1038,
+          "h": 84,
+          "w": 328
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "NOTÍCIAS",
+          "chrome": false,
+          "fs": 32,
+          "top": 673,
+          "bottom": 716,
+          "h": 43,
+          "w": 160
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "NOTÍCIAS",
+            "chrome": false,
+            "fs": 32,
+            "top": 673,
+            "bottom": 716,
+            "h": 43,
+            "w": 160
+          },
+          {
+            "tag": "H3",
+            "text": "Governo prepara soluções para tratar lamas de ETAR e financia ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 954,
+            "bottom": 1038,
+            "h": 84,
+            "w": 328
+          },
+          {
+            "tag": "H3",
+            "text": "Três perguntas a António Matias",
+            "chrome": false,
+            "fs": 20,
+            "top": 1340,
+            "bottom": 1396,
+            "h": 56,
+            "w": 328
+          },
+          {
+            "tag": "H3",
+            "text": "“O cante não é uma coisa abstrata: é feito de pessoas, de ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 1726,
+            "bottom": 1810,
+            "h": 84,
+            "w": 328
+          },
+          {
+            "tag": "H3",
+            "text": "As “meias-verdades” sobre a gestão do centro Musibéria em Serpa",
+            "chrome": false,
+            "fs": 20,
+            "top": 2112,
+            "bottom": 2196,
+            "h": 84,
+            "w": 328
+          },
+          {
+            "tag": "H3",
+            "text": "Obras na ferrovia entre Casa Branca e Beja derrapam para o início ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 2498,
+            "bottom": 2582,
+            "h": 84,
+            "w": 328
+          },
+          {
+            "tag": "H3",
+            "text": "“Oportunidade única de crescimento profissional”",
+            "chrome": false,
+            "fs": 20,
+            "top": 2884,
+            "bottom": 2940,
+            "h": 56,
+            "w": 328
+          },
+          {
+            "tag": "H2",
+            "text": "ETC",
+            "chrome": false,
+            "fs": 32,
+            "top": 3194,
+            "bottom": 3237,
+            "h": 43,
+            "w": 63
+          },
+          {
+            "tag": "H3",
+            "text": "(Des)Bloqueios",
+            "chrome": false,
+            "fs": 20,
+            "top": 3475,
+            "bottom": 3503,
+            "h": 28,
+            "w": 328
+          },
+          {
+            "tag": "H3",
+            "text": "Crónicas do cante: Os homens do Baixo Alentejo que foram cantar a ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 3861,
+            "bottom": 3945,
+            "h": 84,
+            "w": 328
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "row",
+            "heading": "",
+            "top": 138,
+            "bottom": 528,
+            "h": 390,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "row",
+            "heading": "NOTÍCIAS",
+            "top": 528,
+            "bottom": 7248,
+            "h": 6720,
+            "w": 390
+          }
+        ],
+        "images_total": 30,
+        "images_visible": 29,
+        "images_first_screen": 10,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 19,
+        "links_total": 108,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "section",
+            "id": "mobileMenu",
+            "cls": "panel d-lg-none",
+            "text": "SUBMENU Atual Política Reportagem Economia Cultura Arqueologia Desporto ETC Opinião Turismo História Publirreportagem Publicidade SOBRE Fich",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 256
+          }
+        ],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 3369
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 8750,
+      "load_event_ms": 9500,
+      "requests": 77,
+      "bytes_transferred_approx": 5160640,
+      "kb": 5040,
+      "kb_by_type": {
+        "document": 82,
+        "stylesheet": 716,
+        "script": 3218,
+        "font": 514,
+        "image": 510,
+        "fetch": 0
+      },
+      "measures": {
+        "title": "Diário do Alentejo",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 4008,
+        "page_height_screens": 5,
+        "chrome_bottom_px": 210,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "mainheader",
+            "cls": "cd-auto-hide-header",
+            "pos": "fixed",
+            "top": 0,
+            "bottom": 138,
+            "h": 138,
+            "w": 1280
+          },
+          {
+            "tag": "nav",
+            "id": "mainMenu",
+            "cls": "cd-primary-nav cd-header__nav js-cd-head",
+            "pos": "static",
+            "top": 79,
+            "bottom": 139,
+            "h": 60,
+            "w": 1280
+          },
+          {
+            "tag": "nav",
+            "id": "mainSubMenu",
+            "cls": "cd-primary-nav cd-header__nav js-cd-head",
+            "pos": "static",
+            "top": 138,
+            "bottom": 210,
+            "h": 72,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 26,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Governo prepara soluções para tratar lamas de ETAR e financia ...",
+          "chrome": false,
+          "fs": 20,
+          "top": 1202,
+          "bottom": 1310,
+          "h": 108,
+          "w": 234
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "NOTÍCIAS",
+          "chrome": false,
+          "fs": 32,
+          "top": 921,
+          "bottom": 964,
+          "h": 43,
+          "w": 160
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "NOTÍCIAS",
+            "chrome": false,
+            "fs": 32,
+            "top": 921,
+            "bottom": 964,
+            "h": 43,
+            "w": 160
+          },
+          {
+            "tag": "H3",
+            "text": "Governo prepara soluções para tratar lamas de ETAR e financia ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 1202,
+            "bottom": 1310,
+            "h": 108,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "Três perguntas a António Matias",
+            "chrome": false,
+            "fs": 20,
+            "top": 1202,
+            "bottom": 1258,
+            "h": 56,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "“O cante não é uma coisa abstrata: é feito de pessoas, de ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 1202,
+            "bottom": 1286,
+            "h": 84,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "As “meias-verdades” sobre a gestão do centro Musibéria em Serpa",
+            "chrome": false,
+            "fs": 20,
+            "top": 1588,
+            "bottom": 1696,
+            "h": 108,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "Obras na ferrovia entre Casa Branca e Beja derrapam para o início ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 1588,
+            "bottom": 1696,
+            "h": 108,
+            "w": 234
+          },
+          {
+            "tag": "H3",
+            "text": "“Oportunidade única de crescimento profissional”",
+            "chrome": false,
+            "fs": 20,
+            "top": 1588,
+            "bottom": 1672,
+            "h": 84,
+            "w": 234
+          },
+          {
+            "tag": "H2",
+            "text": "ETC",
+            "chrome": false,
+            "fs": 32,
+            "top": 1897,
+            "bottom": 1940,
+            "h": 43,
+            "w": 63
+          },
+          {
+            "tag": "H3",
+            "text": "(Des)Bloqueios",
+            "chrome": false,
+            "fs": 20,
+            "top": 2271,
+            "bottom": 2299,
+            "h": 28,
+            "w": 374
+          },
+          {
+            "tag": "H3",
+            "text": "Crónicas do cante: Os homens do Baixo Alentejo que foram cantar a ...",
+            "chrome": false,
+            "fs": 20,
+            "top": 2271,
+            "bottom": 2327,
+            "h": 56,
+            "w": 374
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "row",
+            "heading": "",
+            "top": 188,
+            "bottom": 688,
+            "h": 500,
+            "w": 1140
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "row",
+            "heading": "NOTÍCIAS",
+            "top": 688,
+            "bottom": 3748,
+            "h": 3060,
+            "w": 1140
+          }
+        ],
+        "images_total": 30,
+        "images_visible": 29,
+        "images_first_screen": 10,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 22,
+        "links_total": 108,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 3360
+      }
+    }
+  },
+  "notes": []
+}

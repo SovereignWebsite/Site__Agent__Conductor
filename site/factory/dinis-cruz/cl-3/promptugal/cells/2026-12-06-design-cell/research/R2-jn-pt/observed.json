@@ -1,0 +1,29 @@
+{
+ "site": "Jornal de Notícias",
+ "url": "https://www.jn.pt/",
+ "kind": "Portuguese national daily (Porto)",
+ "access": "partial",
+ "consent_wall": false,
+ "paywall": false,
+ "top_advert_px": 290,
+ "region_served": "Portuguese",
+ "what_reader_sees": "Desktop: three advert slots across the top, then a subscription pop-up (\"Assine já 49,90 €/ano ... garrafa de vinho do Porto\") covering the centre and a second advert bar, over the masthead; the lead (a dark photo with a headline) starts at about 860 px. Phone: a full-screen advert for a trip to India fills the first screen (about 500 px) and a white gap follows; stories start after about 840 px.",
+ "freshness_visible": "None on the front.",
+ "checked": {
+  "390": {
+   "overlay": false,
+   "chrome_px": 40,
+   "lead_top_px": null,
+   "first_picture_top_px": 840
+  },
+  "1280": {
+   "overlay": true,
+   "chrome_px": 406,
+   "lead_top_px": 860,
+   "first_picture_top_px": 495
+  }
+ },
+ "notes": "No cookie wall seen; the blocking items are advertising and a subscription pop-up (access recorded as \"partial\": the front loads but a pop-up covers its centre; no consent wall, and no paywall tested because only the front was captured). Page 493 requests on phone and 711 on desktop in the first seconds. On phone no headline is visible in the first screen.",
+ "slug": "jn-pt",
+ "reached": true
+}

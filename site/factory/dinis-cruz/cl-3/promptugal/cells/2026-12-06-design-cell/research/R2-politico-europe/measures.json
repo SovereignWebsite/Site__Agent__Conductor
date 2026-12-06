@@ -1,0 +1,436 @@
+{
+  "url": "https://www.politico.eu/",
+  "label": "politico-europe",
+  "captured_utc": "2026-12-06T12:52:19.728Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1017,
+      "load_event_ms": 2753,
+      "requests": 151,
+      "bytes_transferred_approx": 6573960,
+      "kb": 6420,
+      "kb_by_type": {
+        "document": 576,
+        "stylesheet": 447,
+        "script": 4639,
+        "image": 143,
+        "xhr": 101,
+        "font": 186,
+        "fetch": 264,
+        "other": 63,
+        "ping": 0
+      },
+      "measures": {
+        "title": "POLITICO – European Politics, Policy, Government News",
+        "lang": "en-GB",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 844,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 220,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "header",
+            "pos": "sticky",
+            "top": 108,
+            "bottom": 220,
+            "h": 112,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 26,
+        "lead_story": {
+          "tag": "H2",
+          "text": "The NATO theft, the Russian agent and the fake spy ring",
+          "chrome": false,
+          "fs": 32,
+          "top": 491,
+          "bottom": 608,
+          "h": 117,
+          "w": 358
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "The NATO theft, the Russian agent and the fake spy ring",
+          "chrome": false,
+          "fs": 32,
+          "top": 491,
+          "bottom": 608,
+          "h": 117,
+          "w": 358
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "The NATO theft, the Russian agent and the fake spy ring",
+            "chrome": false,
+            "fs": 32,
+            "top": 491,
+            "bottom": 608,
+            "h": 117,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "Le Pen says she and Meloni ‘share the same vision’ for Europe ahead of rare meeting",
+            "chrome": false,
+            "fs": 16,
+            "top": 752,
+            "bottom": 824,
+            "h": 72,
+            "w": 223
+          },
+          {
+            "tag": "H2",
+            "text": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+            "chrome": false,
+            "fs": 16,
+            "top": 865,
+            "bottom": 913,
+            "h": 48,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet",
+            "chrome": false,
+            "fs": 16,
+            "top": 946,
+            "bottom": 994,
+            "h": 48,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "Putin’s hybrid war has already turned deadly in this corner of Europe",
+            "chrome": false,
+            "fs": 16,
+            "top": 1027,
+            "bottom": 1075,
+            "h": 48,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "France’s Mélenchon targets right-wing Lisnard as presidential race heats up",
+            "chrome": false,
+            "fs": 16,
+            "top": 1362,
+            "bottom": 1410,
+            "h": 48,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "‘Ridiculous’: French tech titans lash out at Silicon Valley founder",
+            "chrome": false,
+            "fs": 16,
+            "top": 1720,
+            "bottom": 1768,
+            "h": 48,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels",
+            "chrome": false,
+            "fs": 16,
+            "top": 2104,
+            "bottom": 2152,
+            "h": 48,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "Editors’ picks",
+            "chrome": false,
+            "fs": 20,
+            "top": 2469,
+            "bottom": 2501,
+            "h": 32,
+            "w": 155
+          },
+          {
+            "tag": "H2",
+            "text": "Inside Britain’s pitch for a new ‘Coalition of the Willing’ — on AI",
+            "chrome": false,
+            "fs": 16,
+            "top": 2779,
+            "bottom": 2827,
+            "h": 48,
+            "w": 358
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "article",
+            "id": "post-1484880",
+            "cls": "post-1484880 page type-page status-publish hentry",
+            "heading": "The NATO theft, the Russian agent and the fake spy ring",
+            "top": 236,
+            "bottom": 22186,
+            "h": 21950,
+            "w": 358
+          }
+        ],
+        "images_total": 47,
+        "images_visible": 47,
+        "images_first_screen": 2,
+        "images_lazy": 44,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          "coles 2 de diciembre, a las 9:00 h CET, únete a Ángel Villarino, Rafael Méndez y",
+          " MIÉRCOLES 2 DE DICIEMBRE | 9:00 H CET | BRIEFING VIRTUAL RESERVA TU PLAZA Most",
+          "possible US troop cuts as Pentagon nears decision 4 MINS READ Germany presses to"
+        ],
+        "nav_links": 101,
+        "links_total": 292,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "sp_message_container_921497",
+            "cls": "",
+            "text": "",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 390
+          }
+        ],
+        "consent_hints": [
+          "privacy settings"
+        ],
+        "paywall_hints": [
+          "subscribe",
+          "subscri"
+        ],
+        "text_chars": 9190
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 457,
+      "load_event_ms": 1791,
+      "requests": 259,
+      "bytes_transferred_approx": 7249637,
+      "kb": 7080,
+      "kb_by_type": {
+        "document": 576,
+        "stylesheet": 447,
+        "script": 5227,
+        "image": 209,
+        "xhr": 101,
+        "font": 186,
+        "fetch": 270,
+        "other": 63,
+        "ping": 0
+      },
+      "measures": {
+        "title": "POLITICO – European Politics, Policy, Government News",
+        "lang": "en-GB",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 800,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 296,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "header",
+            "pos": "sticky",
+            "top": 148,
+            "bottom": 296,
+            "h": 148,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 37,
+        "lead_story": {
+          "tag": "H2",
+          "text": "The NATO theft, the Russian agent and the fake spy ring",
+          "chrome": false,
+          "fs": 48,
+          "top": 685,
+          "bottom": 859,
+          "h": 174,
+          "w": 500
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "The NATO theft, the Russian agent and the fake spy ring",
+          "chrome": false,
+          "fs": 48,
+          "top": 685,
+          "bottom": 859,
+          "h": 174,
+          "w": 500
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "The NATO theft, the Russian agent and the fake spy ring",
+            "chrome": false,
+            "fs": 48,
+            "top": 685,
+            "bottom": 859,
+            "h": 174,
+            "w": 500
+          },
+          {
+            "tag": "H2",
+            "text": "Le Pen says she and Meloni ‘share the same vision’ for Europe ahead of rare meeting",
+            "chrome": false,
+            "fs": 20,
+            "top": 559,
+            "bottom": 649,
+            "h": 90,
+            "w": 310
+          },
+          {
+            "tag": "H2",
+            "text": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+            "chrome": false,
+            "fs": 20,
+            "top": 682,
+            "bottom": 772,
+            "h": 90,
+            "w": 310
+          },
+          {
+            "tag": "H2",
+            "text": "Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet",
+            "chrome": false,
+            "fs": 20,
+            "top": 805,
+            "bottom": 865,
+            "h": 60,
+            "w": 310
+          },
+          {
+            "tag": "H2",
+            "text": "Putin’s hybrid war has already turned deadly in this corner of Europe",
+            "chrome": false,
+            "fs": 20,
+            "top": 898,
+            "bottom": 988,
+            "h": 90,
+            "w": 310
+          },
+          {
+            "tag": "H2",
+            "text": "Latest news",
+            "chrome": false,
+            "fs": 20,
+            "top": 346,
+            "bottom": 378,
+            "h": 32,
+            "w": 142
+          },
+          {
+            "tag": "H2",
+            "text": "Mercedes rules out closing German factories after deal with unions",
+            "chrome": false,
+            "fs": 16,
+            "top": 402,
+            "bottom": 474,
+            "h": 72,
+            "w": 223
+          },
+          {
+            "tag": "H2",
+            "text": "Israel says it killed Hamas military chief in Gaza strike",
+            "chrome": false,
+            "fs": 16,
+            "top": 507,
+            "bottom": 555,
+            "h": 48,
+            "w": 223
+          },
+          {
+            "tag": "H2",
+            "text": "AI poses a threat to encryption. Don’t panic just yet.",
+            "chrome": false,
+            "fs": 16,
+            "top": 588,
+            "bottom": 660,
+            "h": 72,
+            "w": 218
+          },
+          {
+            "tag": "H2",
+            "text": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
+            "chrome": false,
+            "fs": 16,
+            "top": 693,
+            "bottom": 765,
+            "h": 72,
+            "w": 218
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "article",
+            "id": "post-1484880",
+            "cls": "post-1484880 page type-page status-publish hentry",
+            "heading": "The NATO theft, the Russian agent and the fake spy ring",
+            "top": 336,
+            "bottom": 11224,
+            "h": 10888,
+            "w": 1200
+          }
+        ],
+        "images_total": 47,
+        "images_visible": 47,
+        "images_first_screen": 2,
+        "images_lazy": 44,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          " after deal with unions 2 HRS AGO Israel says it killed Hamas military chief in ",
+          "ry chief in Gaza strike 3 HRS AGO AI poses a threat to encryption. Don’t panic j",
+          " Don’t panic just yet. 17 HRS AGO Moscow will ‘never’ accept Ukrainian NATO memb",
+          ", says Russia’s Lavrov 21 HRS AGO ALL LATEST NEWS France’s Mélenchon targets rig",
+          "coles 2 de diciembre, a las 9:00 h CET, únete a Ángel Villarino, Rafael Méndez y",
+          " MIÉRCOLES 2 DE DICIEMBRE | 9:00 H CET | BRIEFING VIRTUAL RESERVA TU PLAZA Most",
+          "possible US troop cuts as Pentagon nears decision 4 MINS READ Germany presses to"
+        ],
+        "nav_links": 102,
+        "links_total": 292,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "sp_message_container_921497",
+            "cls": "",
+            "text": "",
+            "top": 0,
+            "bottom": 800,
+            "h": 800,
+            "w": 1280
+          }
+        ],
+        "consent_hints": [
+          "privacy settings"
+        ],
+        "paywall_hints": [
+          "subscribe",
+          "subscri"
+        ],
+        "text_chars": 9540
+      }
+    }
+  },
+  "notes": []
+}

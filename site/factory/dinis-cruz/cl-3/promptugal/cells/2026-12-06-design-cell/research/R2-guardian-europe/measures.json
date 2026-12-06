@@ -1,0 +1,1324 @@
+{
+  "url": "https://www.theguardian.com/europe",
+  "label": "guardian-europe",
+  "captured_utc": "2026-12-06T12:51:33.610Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 2268,
+      "load_event_ms": 2638,
+      "requests": 115,
+      "bytes_transferred_approx": 5039292,
+      "kb": 4921,
+      "kb_by_type": {
+        "document": 1391,
+        "font": 97,
+        "image": 192,
+        "script": 2611,
+        "other": 276,
+        "stylesheet": 35,
+        "media": 243,
+        "xhr": 38,
+        "fetch": 39
+      },
+      "measures": {
+        "title": "Latest news, sport and opinion from the Guardian",
+        "lang": "en",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 844,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 475,
+        "chrome_bars": [
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "dcr-lypmm",
+            "pos": "static",
+            "top": 307,
+            "bottom": 475,
+            "h": 168,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 56,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Russia-Ukraine war Putin unlikely to consider peace deal until at least end of winter, says CIA chief",
+          "chrome": false,
+          "fs": 28,
+          "top": 586,
+          "bottom": 701,
+          "h": 115,
+          "w": 370
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "News",
+          "chrome": false,
+          "fs": 24,
+          "top": 532,
+          "bottom": 569,
+          "h": 38,
+          "w": 274
+        },
+        "headings_first10": [
+          {
+            "tag": "H3",
+            "text": "Death I’m exactly the age at which my mother, father and brother all died",
+            "chrome": true,
+            "fs": 17,
+            "top": 68,
+            "bottom": 164,
+            "h": 96,
+            "w": 148
+          },
+          {
+            "tag": "H3",
+            "text": "The Sunday read The Russian exile making missiles for Ukraine",
+            "chrome": true,
+            "fs": 17,
+            "top": 68,
+            "bottom": 145,
+            "h": 77,
+            "w": 148
+          },
+          {
+            "tag": "H3",
+            "text": "Imogen West-Knights This could be the cruellest reality TV show ever",
+            "chrome": true,
+            "fs": 17,
+            "top": 68,
+            "bottom": 145,
+            "h": 77,
+            "w": 148
+          },
+          {
+            "tag": "H3",
+            "text": "‘Violent, absolutely. But a madman?’ The man who spent six months interrogating Saddam Hussein",
+            "chrome": true,
+            "fs": 17,
+            "top": 68,
+            "bottom": 179,
+            "h": 111,
+            "w": 148
+          },
+          {
+            "tag": "H3",
+            "text": "Europe Why are carmakers scrambling to scale back operations?",
+            "chrome": true,
+            "fs": 17,
+            "top": 68,
+            "bottom": 145,
+            "h": 77,
+            "w": 148
+          },
+          {
+            "tag": "H3",
+            "text": "Romania Voters still question why 2024 election was annulled",
+            "chrome": true,
+            "fs": 17,
+            "top": 68,
+            "bottom": 145,
+            "h": 77,
+            "w": 148
+          },
+          {
+            "tag": "H2",
+            "text": "News",
+            "chrome": false,
+            "fs": 24,
+            "top": 532,
+            "bottom": 569,
+            "h": 38,
+            "w": 274
+          },
+          {
+            "tag": "H3",
+            "text": "Russia-Ukraine war Putin unlikely to consider peace deal until at least end of winter, says CIA chief",
+            "chrome": false,
+            "fs": 28,
+            "top": 586,
+            "bottom": 701,
+            "h": 115,
+            "w": 370
+          },
+          {
+            "tag": "H3",
+            "text": "UkraineRussian drones target people gathering round Christmas tree in Zaporizhzhia",
+            "chrome": false,
+            "fs": 14,
+            "top": 1044,
+            "bottom": 1081,
+            "h": 36,
+            "w": 354
+          },
+          {
+            "tag": "H3",
+            "text": "Ukraine war briefingMore than 600,000 Russian troops killed in war, says British spy chief",
+            "chrome": false,
+            "fs": 14,
+            "top": 1101,
+            "bottom": 1137,
+            "h": 36,
+            "w": 354
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "gu-island",
+            "id": "",
+            "cls": "",
+            "heading": "",
+            "top": 475,
+            "bottom": 532,
+            "h": 56,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "news",
+            "cls": "dcr-cavc6m",
+            "heading": "News",
+            "top": 532,
+            "bottom": 2297,
+            "h": 1766,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 2309,
+            "bottom": 2595,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "the-sunday-read",
+            "cls": "dcr-cavc6m",
+            "heading": "The Sunday read",
+            "top": 2607,
+            "bottom": 3151,
+            "h": 544,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "in-focus",
+            "cls": "dcr-cavc6m",
+            "heading": "In focus",
+            "top": 3151,
+            "bottom": 3914,
+            "h": 762,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "dcr-1l9myy6",
+            "heading": "Award-winning film will stream on the Guardian from Monday 7 December",
+            "top": 3914,
+            "bottom": 4518,
+            "h": 604,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 4530,
+            "bottom": 4816,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "features",
+            "cls": "dcr-cavc6m",
+            "heading": "Features",
+            "top": 4828,
+            "bottom": 5834,
+            "h": 1007,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "more-features",
+            "cls": "dcr-cavc6m",
+            "heading": "More features",
+            "top": 5834,
+            "bottom": 7271,
+            "h": 1437,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 7283,
+            "bottom": 7569,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "opinion",
+            "cls": "dcr-cavc6m",
+            "heading": "Opinion",
+            "top": 7581,
+            "bottom": 8442,
+            "h": 861,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "more-opinion",
+            "cls": "dcr-22655",
+            "heading": "More opinion",
+            "top": 8442,
+            "bottom": 8776,
+            "h": 334,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "editorials",
+            "cls": "dcr-cavc6m",
+            "heading": "Editorials",
+            "top": 8776,
+            "bottom": 9009,
+            "h": 233,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "cartoon",
+            "cls": "dcr-cavc6m",
+            "heading": "Cartoon",
+            "top": 9009,
+            "bottom": 9462,
+            "h": 452,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 9474,
+            "bottom": 9760,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "sport",
+            "cls": "dcr-cavc6m",
+            "heading": "Sport",
+            "top": 9772,
+            "bottom": 12323,
+            "h": 2551,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "more-sport",
+            "cls": "dcr-22655",
+            "heading": "More sport",
+            "top": 12323,
+            "bottom": 12622,
+            "h": 299,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 12634,
+            "bottom": 12920,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "more-top-stories",
+            "cls": "dcr-cavc6m",
+            "heading": "More top stories",
+            "top": 12932,
+            "bottom": 14142,
+            "h": 1209,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "climate-crisis-&-environment",
+            "cls": "dcr-22655",
+            "heading": "Climate crisis & environment",
+            "top": 14142,
+            "bottom": 14467,
+            "h": 325,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "uk-news",
+            "cls": "dcr-22655",
+            "heading": "UK news",
+            "top": 14467,
+            "bottom": 14717,
+            "h": 250,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "world-news",
+            "cls": "dcr-22655",
+            "heading": "World news",
+            "top": 14717,
+            "bottom": 14949,
+            "h": 232,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "dcr-1exz5ua",
+            "heading": "",
+            "top": 14949,
+            "bottom": 15036,
+            "h": 87,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 15048,
+            "bottom": 15334,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "culture",
+            "cls": "dcr-cavc6m",
+            "heading": "Culture",
+            "top": 15346,
+            "bottom": 16353,
+            "h": 1007,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "what-to-watch",
+            "cls": "dcr-22655",
+            "heading": "What to watch",
+            "top": 16353,
+            "bottom": 16700,
+            "h": 347,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "what-to-listen-to",
+            "cls": "dcr-22655",
+            "heading": "What to listen to",
+            "top": 16700,
+            "bottom": 17111,
+            "h": 411,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "what-to-read",
+            "cls": "dcr-22655",
+            "heading": "What to read",
+            "top": 17111,
+            "bottom": 17358,
+            "h": 247,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "what-to-play",
+            "cls": "dcr-22655",
+            "heading": "What to play",
+            "top": 17358,
+            "bottom": 17692,
+            "h": 334,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "more-culture",
+            "cls": "dcr-22655",
+            "heading": "More culture",
+            "top": 17692,
+            "bottom": 18111,
+            "h": 419,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 18123,
+            "bottom": 18409,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "lifestyle",
+            "cls": "dcr-cavc6m",
+            "heading": "Lifestyle",
+            "top": 18421,
+            "bottom": 19428,
+            "h": 1007,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "food",
+            "cls": "dcr-22655",
+            "heading": "Food",
+            "top": 19428,
+            "bottom": 19772,
+            "h": 345,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "fashion-&-beauty",
+            "cls": "dcr-22655",
+            "heading": "Fashion & beauty",
+            "top": 19772,
+            "bottom": 20097,
+            "h": 325,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "relationships",
+            "cls": "dcr-22655",
+            "heading": "Relationships",
+            "top": 20097,
+            "bottom": 20359,
+            "h": 262,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "health-&-fitness",
+            "cls": "dcr-22655",
+            "heading": "Health & fitness",
+            "top": 20359,
+            "bottom": 20637,
+            "h": 278,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "more-lifestyle-",
+            "cls": "dcr-22655",
+            "heading": "More lifestyle",
+            "top": 20637,
+            "bottom": 21068,
+            "h": 431,
+            "w": 390
+          },
+          {
+            "tag": "span",
+            "id": "",
+            "cls": "dcr-9ppn0m",
+            "heading": "",
+            "top": 21080,
+            "bottom": 21366,
+            "h": 286,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "you-may-have-missed",
+            "cls": "dcr-cavc6m",
+            "heading": "You may have missed",
+            "top": 21378,
+            "bottom": 21857,
+            "h": 480,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "take-part",
+            "cls": "dcr-22655",
+            "heading": "Take part",
+            "top": 21857,
+            "bottom": 22119,
+            "h": 262,
+            "w": 390
+          }
+        ],
+        "images_total": 112,
+        "images_visible": 109,
+        "images_first_screen": 7,
+        "images_lazy": 89,
+        "time_elements": 43,
+        "time_newest_samples": [
+          "2026-12-06T05:15:15.000Z",
+          "2026-12-06T10:53:08.000Z",
+          "2026-12-06T09:00:50.000Z",
+          "2026-12-06T10:50:32.000Z",
+          "2026-12-06T12:37:51.000Z"
+        ],
+        "freshness_phrases": [
+          "end of winter, says CIA chief 8h ago UkraineRussian drones target people gatheri",
+          " of winter, says CIA chief 8h ago UkraineRussian drones target people gathering ",
+          "t coalition as deadline looms 2h ago British foreign policyUK’s Israel sanctions",
+          "oalition as deadline looms 2h ago British foreign policyUK’s Israel sanctions wi",
+          "t time after rescue from ruin 4h ago Reform UK Banning Meghan from UK is not Ref",
+          "ime after rescue from ruin 4h ago Reform UK Banning Meghan from UK is not Reform",
+          "m policy, says Robert Jenrick 2h ago US politics Chuck Schumer to step aside in ",
+          "olicy, says Robert Jenrick 2h ago US politics Chuck Schumer to step aside in 202",
+          " Senate Democratic leader 10m ago Gaza ‘No one feels safe’: doctors at one of Ga",
+          "speak out after deadly attack 7h ago Romania Romania’s 2024 election was annulle",
+          "ak out after deadly attack 7h ago Romania Romania’s 2024 election was annulled. ",
+          "on, voters still question why 6h ago Television Marlyne Barrett, Chicago Med act"
+        ],
+        "nav_links": 45,
+        "links_total": 349,
+        "videos": [
+          {
+            "tag": "video",
+            "src": "https://interactive.guim.co.uk/atoms/2026/11/2026-naza-doc/assets/v/1796407982/p",
+            "top": 3914,
+            "bottom": 4304,
+            "h": 390,
+            "w": 390
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 6799,
+            "bottom": 7082,
+            "h": 283,
+            "w": 354
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 15392,
+            "bottom": 15855,
+            "h": 463,
+            "w": 370
+          }
+        ],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "header-expanded-menu",
+            "cls": "dcr-1m4zz9b",
+            "text": "News Opinion Sport Culture Lifestyle Search input google-search Search Support us Print subscriptions Newsletters Download the app Digital A",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "sp_message_container_1534629",
+            "cls": "",
+            "text": "",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 390
+          }
+        ],
+        "consent_hints": [
+          "cookies",
+          "agree"
+        ],
+        "paywall_hints": [
+          "subscribe",
+          "subscri"
+        ],
+        "text_chars": 16533
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 504,
+      "load_event_ms": 976,
+      "requests": 114,
+      "bytes_transferred_approx": 5393507,
+      "kb": 5267,
+      "kb_by_type": {
+        "document": 1391,
+        "font": 97,
+        "image": 287,
+        "script": 2605,
+        "other": 276,
+        "fetch": 39,
+        "media": 499,
+        "stylesheet": 35,
+        "xhr": 38
+      },
+      "measures": {
+        "title": "Latest news, sport and opinion from the Guardian",
+        "lang": "en",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 800,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 677,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "",
+            "pos": "static",
+            "top": 295,
+            "bottom": 677,
+            "h": 382,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 85,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Russia-Ukraine war Putin unlikely to consider peace deal until at least end of winter, says CIA chief",
+          "chrome": false,
+          "fs": 28,
+          "top": 743,
+          "bottom": 890,
+          "h": 147,
+          "w": 300
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "News",
+          "chrome": false,
+          "fs": 28,
+          "top": 727,
+          "bottom": 769,
+          "h": 42,
+          "w": 140
+        },
+        "headings_first10": [
+          {
+            "tag": "H3",
+            "text": "Death I’m exactly the age at which my mother, father and brother all died",
+            "chrome": true,
+            "fs": 17,
+            "top": 377,
+            "bottom": 473,
+            "h": 96,
+            "w": 174
+          },
+          {
+            "tag": "H3",
+            "text": "The Sunday read The Russian exile making missiles for Ukraine",
+            "chrome": true,
+            "fs": 17,
+            "top": 377,
+            "bottom": 454,
+            "h": 77,
+            "w": 174
+          },
+          {
+            "tag": "H3",
+            "text": "Imogen West-Knights This could be the cruellest reality TV show ever",
+            "chrome": true,
+            "fs": 17,
+            "top": 377,
+            "bottom": 454,
+            "h": 77,
+            "w": 174
+          },
+          {
+            "tag": "H3",
+            "text": "‘Violent, absolutely. But a madman?’ The man who spent six months interrogating Saddam Hussein",
+            "chrome": true,
+            "fs": 17,
+            "top": 377,
+            "bottom": 488,
+            "h": 111,
+            "w": 174
+          },
+          {
+            "tag": "H3",
+            "text": "Europe Why are carmakers scrambling to scale back operations?",
+            "chrome": true,
+            "fs": 17,
+            "top": 377,
+            "bottom": 454,
+            "h": 77,
+            "w": 174
+          },
+          {
+            "tag": "H3",
+            "text": "Romania Voters still question why 2024 election was annulled",
+            "chrome": true,
+            "fs": 17,
+            "top": 377,
+            "bottom": 454,
+            "h": 77,
+            "w": 174
+          },
+          {
+            "tag": "H2",
+            "text": "News",
+            "chrome": false,
+            "fs": 28,
+            "top": 727,
+            "bottom": 769,
+            "h": 42,
+            "w": 140
+          },
+          {
+            "tag": "H3",
+            "text": "Russia-Ukraine war Putin unlikely to consider peace deal until at least end of winter, says CIA chief",
+            "chrome": false,
+            "fs": 28,
+            "top": 743,
+            "bottom": 890,
+            "h": 147,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "UkraineRussian drones target people gathering round Christmas tree in Zaporizhzhia",
+            "chrome": false,
+            "fs": 14,
+            "top": 1128,
+            "bottom": 1165,
+            "h": 36,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "Ukraine war briefingMore than 600,000 Russian troops killed in war, says British spy chief",
+            "chrome": false,
+            "fs": 14,
+            "top": 1185,
+            "bottom": 1239,
+            "h": 55,
+            "w": 300
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "gu-island",
+            "id": "",
+            "cls": "",
+            "heading": "",
+            "top": 677,
+            "bottom": 727,
+            "h": 50,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "news",
+            "cls": "dcr-cavc6m",
+            "heading": "News",
+            "top": 727,
+            "bottom": 2168,
+            "h": 1440,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 2168,
+            "bottom": 2466,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "the-sunday-read",
+            "cls": "dcr-cavc6m",
+            "heading": "The Sunday read",
+            "top": 2466,
+            "bottom": 3082,
+            "h": 616,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "in-focus",
+            "cls": "dcr-cavc6m",
+            "heading": "In focus",
+            "top": 3082,
+            "bottom": 3714,
+            "h": 632,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 3714,
+            "bottom": 4012,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "dcr-1l9myy6",
+            "heading": "Award-winning film will stream on the Guardian from Monday 7 December",
+            "top": 4012,
+            "bottom": 4462,
+            "h": 450,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "features",
+            "cls": "dcr-cavc6m",
+            "heading": "Features",
+            "top": 4462,
+            "bottom": 5077,
+            "h": 615,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "more-features",
+            "cls": "dcr-cavc6m",
+            "heading": "More features",
+            "top": 5077,
+            "bottom": 6138,
+            "h": 1061,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 6138,
+            "bottom": 6436,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "opinion",
+            "cls": "dcr-cavc6m",
+            "heading": "Opinion",
+            "top": 6436,
+            "bottom": 7041,
+            "h": 606,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "more-opinion",
+            "cls": "dcr-22655",
+            "heading": "More opinion",
+            "top": 7041,
+            "bottom": 7366,
+            "h": 325,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "editorials",
+            "cls": "dcr-cavc6m",
+            "heading": "Editorials",
+            "top": 7366,
+            "bottom": 7492,
+            "h": 126,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "cartoon",
+            "cls": "dcr-cavc6m",
+            "heading": "Cartoon",
+            "top": 7492,
+            "bottom": 8108,
+            "h": 616,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 8108,
+            "bottom": 8406,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "sport",
+            "cls": "dcr-cavc6m",
+            "heading": "Sport",
+            "top": 8406,
+            "bottom": 10250,
+            "h": 1844,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "more-sport",
+            "cls": "dcr-22655",
+            "heading": "More sport",
+            "top": 10250,
+            "bottom": 10536,
+            "h": 286,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 10536,
+            "bottom": 10834,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "more-top-stories",
+            "cls": "dcr-cavc6m",
+            "heading": "More top stories",
+            "top": 10834,
+            "bottom": 11869,
+            "h": 1035,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "climate-crisis-&-environment",
+            "cls": "dcr-22655",
+            "heading": "Climate crisis & environment",
+            "top": 11869,
+            "bottom": 12217,
+            "h": 348,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "uk-news",
+            "cls": "dcr-22655",
+            "heading": "UK news",
+            "top": 12217,
+            "bottom": 12453,
+            "h": 235,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "world-news",
+            "cls": "dcr-22655",
+            "heading": "World news",
+            "top": 12453,
+            "bottom": 12686,
+            "h": 233,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 12686,
+            "bottom": 12984,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "dcr-1exz5ua",
+            "heading": "",
+            "top": 12984,
+            "bottom": 13060,
+            "h": 76,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "culture",
+            "cls": "dcr-cavc6m",
+            "heading": "Culture",
+            "top": 13060,
+            "bottom": 13675,
+            "h": 615,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "what-to-watch",
+            "cls": "dcr-22655",
+            "heading": "What to watch",
+            "top": 13675,
+            "bottom": 14045,
+            "h": 370,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "what-to-listen-to",
+            "cls": "dcr-22655",
+            "heading": "What to listen to",
+            "top": 14045,
+            "bottom": 14463,
+            "h": 418,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "what-to-read",
+            "cls": "dcr-22655",
+            "heading": "What to read",
+            "top": 14463,
+            "bottom": 14733,
+            "h": 270,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "what-to-play",
+            "cls": "dcr-22655",
+            "heading": "What to play",
+            "top": 14733,
+            "bottom": 15056,
+            "h": 323,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "more-culture",
+            "cls": "dcr-22655",
+            "heading": "More culture",
+            "top": 15056,
+            "bottom": 15489,
+            "h": 433,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 15489,
+            "bottom": 15787,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "lifestyle",
+            "cls": "dcr-cavc6m",
+            "heading": "Lifestyle",
+            "top": 15787,
+            "bottom": 16402,
+            "h": 615,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "food",
+            "cls": "dcr-22655",
+            "heading": "Food",
+            "top": 16402,
+            "bottom": 16773,
+            "h": 371,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "fashion-&-beauty",
+            "cls": "dcr-22655",
+            "heading": "Fashion & beauty",
+            "top": 16773,
+            "bottom": 17121,
+            "h": 348,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "relationships",
+            "cls": "dcr-22655",
+            "heading": "Relationships",
+            "top": 17121,
+            "bottom": 17391,
+            "h": 270,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "health-&-fitness",
+            "cls": "dcr-22655",
+            "heading": "Health & fitness",
+            "top": 17391,
+            "bottom": 17661,
+            "h": 270,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "more-lifestyle-",
+            "cls": "dcr-22655",
+            "heading": "More lifestyle",
+            "top": 17661,
+            "bottom": 18106,
+            "h": 445,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-fronts-banner-ad-container dcr-t1qfuu",
+            "heading": "",
+            "top": 18106,
+            "bottom": 18404,
+            "h": 298,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "you-may-have-missed",
+            "cls": "dcr-cavc6m",
+            "heading": "You may have missed",
+            "top": 18404,
+            "bottom": 18819,
+            "h": 415,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "take-part",
+            "cls": "dcr-22655",
+            "heading": "Take part",
+            "top": 18819,
+            "bottom": 19089,
+            "h": 270,
+            "w": 1280
+          }
+        ],
+        "images_total": 112,
+        "images_visible": 109,
+        "images_first_screen": 7,
+        "images_lazy": 89,
+        "time_elements": 43,
+        "time_newest_samples": [
+          "2026-12-06T05:15:15.000Z",
+          "2026-12-06T10:53:08.000Z",
+          "2026-12-06T09:00:50.000Z",
+          "2026-12-06T10:50:32.000Z",
+          "2026-12-06T12:37:51.000Z"
+        ],
+        "freshness_phrases": [
+          " than that of US intelligence 8h ago UkraineRussian drones target people gatheri",
+          "an that of US intelligence 8h ago UkraineRussian drones target people gathering ",
+          "t coalition as deadline looms 2h ago British foreign policyUK’s Israel sanctions",
+          "oalition as deadline looms 2h ago British foreign policyUK’s Israel sanctions wi",
+          "t time after rescue from ruin 4h ago Reform UK Banning Meghan from UK is not Ref",
+          "ime after rescue from ruin 4h ago Reform UK Banning Meghan from UK is not Reform",
+          "m policy, says Robert Jenrick 2h ago US politics Chuck Schumer to step aside in ",
+          "olicy, says Robert Jenrick 2h ago US politics Chuck Schumer to step aside in 202",
+          " Senate Democratic leader 12m ago Gaza ‘No one feels safe’: doctors at one of Ga",
+          "speak out after deadly attack 7h ago Romania Romania’s 2024 election was annulle",
+          "ak out after deadly attack 7h ago Romania Romania’s 2024 election was annulled. ",
+          "on, voters still question why 6h ago Television Marlyne Barrett, Chicago Med act"
+        ],
+        "nav_links": 28,
+        "links_total": 349,
+        "videos": [
+          {
+            "tag": "video",
+            "src": "https://interactive.guim.co.uk/atoms/2026/11/2026-naza-doc/assets/v/1796407982/p",
+            "top": 4012,
+            "bottom": 4462,
+            "h": 450,
+            "w": 800
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 5728,
+            "bottom": 6090,
+            "h": 362,
+            "w": 452
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 13076,
+            "bottom": 13651,
+            "h": 575,
+            "w": 460
+          }
+        ],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "dcr-1acu569",
+            "text": "",
+            "top": 0,
+            "bottom": 295,
+            "h": 295,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "top-banner-ad-container dcr-1ob3oxu",
+            "text": "",
+            "top": 0,
+            "bottom": 295,
+            "h": 295,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "sp_message_container_1534629",
+            "cls": "",
+            "text": "",
+            "top": 0,
+            "bottom": 800,
+            "h": 800,
+            "w": 1280
+          }
+        ],
+        "consent_hints": [
+          "cookies",
+          "agree"
+        ],
+        "paywall_hints": [
+          "subscribe",
+          "subscri"
+        ],
+        "text_chars": 17884
+      }
+    }
+  },
+  "notes": []
+}

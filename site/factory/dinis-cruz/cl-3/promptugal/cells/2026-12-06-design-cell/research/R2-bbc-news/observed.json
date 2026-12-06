@@ -1,0 +1,29 @@
+{
+ "site": "BBC News",
+ "url": "https://www.bbc.com/news",
+ "kind": "UK public broadcaster, national and world news",
+ "access": "open",
+ "consent_wall": false,
+ "paywall": false,
+ "top_advert_px": 291,
+ "region_served": "US edition of bbc.com (the capture machine is outside the UK): advert, Subscribe and Sign in buttons, $ prices",
+ "what_reader_sees": "Slim masthead and two nav rows, then a 290 px full-width advert, then the NEWS heading and a lead with a large photograph. A dark bar over the first screen says BBC subscribers get unlimited access for less than $1/week (dismissible). No consent wall.",
+ "freshness_visible": "Every story card says how old it is (\"2 hrs ago\", \"34 mins ago\") with a topic label; no page-level \"updated\" line.",
+ "checked": {
+  "390": {
+   "lead_top_px": 436,
+   "first_picture_top_px": 193,
+   "overlay": false
+  },
+  "1280": {
+   "lead_top_px": 597,
+   "chrome_px": 155,
+   "first_picture_top_px": 543,
+   "overlay": false
+  }
+ },
+ "notes": "Lead headline at 436 px on phone because the masthead is only 49 px and there is no advert on the phone first screen. On desktop an advert (about 155 to 446 px) sits between the nav and the lead. 29 images on the page, 3 on the phone first screen.",
+ "slug": "bbc-news",
+ "reached": true,
+ "minor_overlays": "Dark bar \"BBC subscribers get unlimited access for less than $1/week\" over the middle of the first screen, dismissible."
+}

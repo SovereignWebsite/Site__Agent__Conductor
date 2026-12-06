@@ -1,0 +1,29 @@
+{
+ "site": "Açoriano Oriental",
+ "slug": "acoriano-oriental",
+ "url": "https://acorianooriental.pt/",
+ "kind": "Portuguese regional daily (Azores)",
+ "reached": true,
+ "access": "open",
+ "consent_wall": false,
+ "paywall": false,
+ "top_advert_px": 250,
+ "region_served": "Portuguese",
+ "what_reader_sees": "Desktop: logo, Entrar and Subscrever, two nav rows, a 250 px government banner advert, then a lead card (photograph, headline in a white box, standfirst) with story cards either side. Phone: a slim header, a blank band of about 230 px where an advert slot is empty, then the lead card. Some stories carry a green \"Premium\" marker.",
+ "freshness_visible": "None on the front: cards show a section label (for example \"Regional\") but no date or time.",
+ "checked": {
+  "390": {
+   "chrome_px": 47,
+   "lead_top_px": 577,
+   "first_picture_top_px": 287,
+   "overlay": false
+  },
+  "1280": {
+   "chrome_px": 187,
+   "lead_top_px": 790,
+   "first_picture_top_px": 470,
+   "overlay": false
+  }
+ },
+ "notes": "Premium markers show which stories are for subscribers; the front itself is open. On phone, the first 287 px are the header plus an empty slot, so the lead card begins just under a third of the way down."
+}

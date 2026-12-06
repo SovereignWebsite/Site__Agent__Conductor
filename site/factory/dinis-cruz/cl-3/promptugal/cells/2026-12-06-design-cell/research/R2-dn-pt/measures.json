@@ -1,0 +1,440 @@
+{
+  "url": "https://www.dn.pt/",
+  "label": "dn-pt",
+  "captured_utc": "2026-12-06T12:53:43.998Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 801,
+      "load_event_ms": 3229,
+      "requests": 157,
+      "bytes_transferred_approx": 12055522,
+      "kb": 11773,
+      "kb_by_type": {
+        "document": 1633,
+        "font": 518,
+        "script": 8852,
+        "image": 235,
+        "xhr": 39,
+        "fetch": 224,
+        "other": 271,
+        "ping": 0,
+        "stylesheet": 1
+      },
+      "measures": {
+        "title": "Diário de Notícias",
+        "lang": "pt",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 6223,
+        "page_height_screens": 7.4,
+        "chrome_bottom_px": 0,
+        "chrome_bars": [],
+        "chrome_share_of_first_screen_pct": 0,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Desmilitarização do Campo de Tiro de Alcochete arranca em janeiro com máquinas no terreno",
+          "chrome": false,
+          "fs": 16,
+          "top": 972,
+          "bottom": 1055,
+          "h": 83,
+          "w": 220
+        },
+        "first_section_heading": {
+          "tag": "H3",
+          "text": "Desmilitarização do Campo de Tiro de Alcochete arranca em janeiro com máquinas no terreno",
+          "chrome": false,
+          "fs": 16,
+          "top": 972,
+          "bottom": 1055,
+          "h": 83,
+          "w": 220
+        },
+        "headings_first10": [
+          {
+            "tag": "H3",
+            "text": "Desmilitarização do Campo de Tiro de Alcochete arranca em janeiro com máquinas no terreno",
+            "chrome": false,
+            "fs": 16,
+            "top": 972,
+            "bottom": 1055,
+            "h": 83,
+            "w": 220
+          },
+          {
+            "tag": "H3",
+            "text": "Israel mata Nafez Sabih, comandante do braço armado do Hamas em Gaza",
+            "chrome": false,
+            "fs": 16,
+            "top": 1146,
+            "bottom": 1188,
+            "h": 42,
+            "w": 366
+          },
+          {
+            "tag": "H3",
+            "text": "Adolescente de 15 anos morto a tiro em Corroios, no concelho do Seixal",
+            "chrome": false,
+            "fs": 16,
+            "top": 1279,
+            "bottom": 1320,
+            "h": 42,
+            "w": 366
+          },
+          {
+            "tag": "H3",
+            "text": "Missão Escola Pública desafia Governo a criar caderneta de pontos para combater violência",
+            "chrome": false,
+            "fs": 16,
+            "top": 1408,
+            "bottom": 1450,
+            "h": 42,
+            "w": 366
+          },
+          {
+            "tag": "H3",
+            "text": "Cabaz alimentar: PS acusa Governo de insensibilidade perante subida dos alimentos",
+            "chrome": false,
+            "fs": 20,
+            "top": 513,
+            "bottom": 591,
+            "h": 78,
+            "w": 366
+          },
+          {
+            "tag": "H3",
+            "text": "Hugo Espírito Santo: \"De acordo com muitas propostas da CTP, mas rejeito violentamente opção Montijo\"",
+            "chrome": false,
+            "fs": 16,
+            "top": 802,
+            "bottom": 885,
+            "h": 83,
+            "w": 220
+          },
+          {
+            "tag": "H2",
+            "text": "Em foco",
+            "chrome": false,
+            "fs": 24,
+            "top": 2464,
+            "bottom": 2515,
+            "h": 51,
+            "w": 85
+          },
+          {
+            "tag": "H3",
+            "text": "Morreu a atriz Marlyne Barrett, rosto da enfermeira Maggie Lockwood em \"Chicago Med\"",
+            "chrome": false,
+            "fs": 14,
+            "top": 2721,
+            "bottom": 2812,
+            "h": 91,
+            "w": 153
+          },
+          {
+            "tag": "H3",
+            "text": "Com banqueiro nas Finanças e vice na Segurança, Lula monta governo",
+            "chrome": false,
+            "fs": 14,
+            "top": 2739,
+            "bottom": 2812,
+            "h": 73,
+            "w": 153
+          },
+          {
+            "tag": "H3",
+            "text": "Contagem decrescente para o fim dos códigos de barras no mundo",
+            "chrome": false,
+            "fs": 14,
+            "top": 3084,
+            "bottom": 3139,
+            "h": 55,
+            "w": 153
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "navbar",
+            "cls": "",
+            "heading": "",
+            "top": 8,
+            "bottom": 197,
+            "h": 189,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "breaking-news-container",
+            "cls": "breaking-news-wrapper within-container",
+            "heading": "",
+            "top": 197,
+            "bottom": 245,
+            "h": 48,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "container",
+            "cls": "",
+            "heading": "Diário de Notícias",
+            "top": 245,
+            "bottom": 5504,
+            "h": 5259,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "footer",
+            "cls": "",
+            "heading": "",
+            "top": 5504,
+            "bottom": 6199,
+            "h": 695,
+            "w": 390
+          }
+        ],
+        "images_total": 23,
+        "images_visible": 18,
+        "images_first_screen": 4,
+        "images_lazy": 1,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          "meira Maggie Lockwood em \"Chicago Med\" Ricardo Simões Ferreira Com banqueiro nas"
+        ],
+        "nav_links": 0,
+        "links_total": 103,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [
+          "assine"
+        ],
+        "text_chars": 2075
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 860,
+      "load_event_ms": 2749,
+      "requests": 169,
+      "bytes_transferred_approx": 13432110,
+      "kb": 13117,
+      "kb_by_type": {
+        "document": 1657,
+        "script": 9930,
+        "image": 415,
+        "xhr": 56,
+        "font": 518,
+        "other": 335,
+        "fetch": 205,
+        "ping": 0,
+        "stylesheet": 1
+      },
+      "measures": {
+        "title": "Diário de Notícias",
+        "lang": "pt",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 5030,
+        "page_height_screens": 6.3,
+        "chrome_bottom_px": 0,
+        "chrome_bars": [],
+        "chrome_share_of_first_screen_pct": 0,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Cabaz alimentar: PS acusa Governo de insensibilidade perante subida dos alimentos",
+          "chrome": false,
+          "fs": 24,
+          "top": 784,
+          "bottom": 846,
+          "h": 62,
+          "w": 474
+        },
+        "first_section_heading": {
+          "tag": "H3",
+          "text": "Desmilitarização do Campo de Tiro de Alcochete arranca em janeiro com máquinas no terreno",
+          "chrome": false,
+          "fs": 18,
+          "top": 686,
+          "bottom": 756,
+          "h": 70,
+          "w": 300
+        },
+        "headings_first10": [
+          {
+            "tag": "H3",
+            "text": "Desmilitarização do Campo de Tiro de Alcochete arranca em janeiro com máquinas no terreno",
+            "chrome": false,
+            "fs": 18,
+            "top": 686,
+            "bottom": 756,
+            "h": 70,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "Israel mata Nafez Sabih, comandante do braço armado do Hamas em Gaza",
+            "chrome": false,
+            "fs": 16,
+            "top": 999,
+            "bottom": 1041,
+            "h": 42,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "Adolescente de 15 anos morto a tiro em Corroios, no concelho do Seixal",
+            "chrome": false,
+            "fs": 16,
+            "top": 1132,
+            "bottom": 1173,
+            "h": 42,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "Missão Escola Pública desafia Governo a criar caderneta de pontos para combater violência",
+            "chrome": false,
+            "fs": 16,
+            "top": 1261,
+            "bottom": 1324,
+            "h": 62,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "Cabaz alimentar: PS acusa Governo de insensibilidade perante subida dos alimentos",
+            "chrome": false,
+            "fs": 24,
+            "top": 784,
+            "bottom": 846,
+            "h": 62,
+            "w": 474
+          },
+          {
+            "tag": "H3",
+            "text": "Hugo Espírito Santo: \"De acordo com muitas propostas da CTP, mas rejeito violentamente opção Montijo\"",
+            "chrome": false,
+            "fs": 18,
+            "top": 1041,
+            "bottom": 1135,
+            "h": 94,
+            "w": 284
+          },
+          {
+            "tag": "H2",
+            "text": "Em foco",
+            "chrome": false,
+            "fs": 32,
+            "top": 1813,
+            "bottom": 1874,
+            "h": 62,
+            "w": 113
+          },
+          {
+            "tag": "H3",
+            "text": "Morreu a atriz Marlyne Barrett, rosto da enfermeira Maggie Lockwood em \"Chicago Med\"",
+            "chrome": false,
+            "fs": 16,
+            "top": 2284,
+            "bottom": 2346,
+            "h": 62,
+            "w": 251
+          },
+          {
+            "tag": "H3",
+            "text": "Com banqueiro nas Finanças e vice na Segurança, Lula monta governo",
+            "chrome": false,
+            "fs": 16,
+            "top": 2284,
+            "bottom": 2346,
+            "h": 62,
+            "w": 251
+          },
+          {
+            "tag": "H3",
+            "text": "Contagem decrescente para o fim dos códigos de barras no mundo",
+            "chrome": false,
+            "fs": 16,
+            "top": 2304,
+            "bottom": 2346,
+            "h": 42,
+            "w": 251
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "navbar",
+            "cls": "",
+            "heading": "",
+            "top": 44,
+            "bottom": 375,
+            "h": 331,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "breaking-news-container",
+            "cls": "breaking-news-wrapper within-container",
+            "heading": "",
+            "top": 375,
+            "bottom": 447,
+            "h": 72,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "container",
+            "cls": "",
+            "heading": "Diário de Notícias",
+            "top": 447,
+            "bottom": 4424,
+            "h": 3977,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "footer",
+            "cls": "",
+            "heading": "",
+            "top": 4424,
+            "bottom": 5006,
+            "h": 582,
+            "w": 1280
+          }
+        ],
+        "images_total": 23,
+        "images_visible": 18,
+        "images_first_screen": 4,
+        "images_lazy": 1,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          "meira Maggie Lockwood em \"Chicago Med\" Ricardo Simões Ferreira Com banqueiro nas"
+        ],
+        "nav_links": 0,
+        "links_total": 103,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "assine"
+        ],
+        "text_chars": 2689
+      }
+    }
+  },
+  "notes": []
+}

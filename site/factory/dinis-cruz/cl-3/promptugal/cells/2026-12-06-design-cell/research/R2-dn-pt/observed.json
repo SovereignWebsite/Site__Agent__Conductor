@@ -1,0 +1,29 @@
+{
+ "site": "Diário de Notícias",
+ "url": "https://www.dn.pt/",
+ "kind": "Portuguese national daily",
+ "access": "open",
+ "consent_wall": false,
+ "paywall": false,
+ "top_advert_px": 200,
+ "region_served": "Portuguese",
+ "what_reader_sees": "A banner advert (200 px on desktop, 100 px on phone), the black-letter masthead, a teal nav bar, a blank gap, then a lead with a large photograph and a serif headline. No consent wall in this capture.",
+ "freshness_visible": "None on the front: cards show a section and a byline, no time or date.",
+ "checked": {
+  "390": {
+   "chrome_px": 197,
+   "lead_top_px": 526,
+   "first_picture_top_px": 269,
+   "overlay": false
+  },
+  "1280": {
+   "chrome_px": 375,
+   "lead_top_px": 790,
+   "first_picture_top_px": 479,
+   "overlay": false
+  }
+ },
+ "notes": "The heuristic found no header bar, so chrome was read by eye (advert plus masthead plus nav). There is a blank band of about 100 px (desktop) between the nav and the first story. One card shows a grey placeholder where an image should be.",
+ "slug": "dn-pt",
+ "reached": true
+}

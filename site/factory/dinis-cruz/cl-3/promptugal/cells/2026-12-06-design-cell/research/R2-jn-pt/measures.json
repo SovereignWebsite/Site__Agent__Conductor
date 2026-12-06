@@ -1,0 +1,800 @@
+{
+  "url": "https://www.jn.pt/",
+  "label": "jn-pt",
+  "captured_utc": "2026-12-06T12:53:58.549Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1056,
+      "load_event_ms": 7169,
+      "requests": 493,
+      "bytes_transferred_approx": 12976192,
+      "kb": 12672,
+      "kb_by_type": {
+        "script": 8501,
+        "document": 1612,
+        "stylesheet": 450,
+        "font": 168,
+        "image": 1629,
+        "fetch": 227,
+        "xhr": 20,
+        "ping": 0,
+        "other": 63,
+        "media": 1
+      },
+      "measures": {
+        "title": "Jornal de Notícias",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 11038,
+        "page_height_screens": 13.1,
+        "chrome_bottom_px": 280,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "main-header",
+            "cls": "HeaderPrimary dN3_xG_Wrap",
+            "pos": "sticky",
+            "top": 140,
+            "bottom": 280,
+            "h": 140,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 33,
+        "lead_story": null,
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "Página inicial",
+          "chrome": false,
+          "fs": 32,
+          "top": 301,
+          "bottom": 302,
+          "h": 1,
+          "w": 1
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "Página inicial",
+            "chrome": false,
+            "fs": 32,
+            "top": 301,
+            "bottom": 302,
+            "h": 1,
+            "w": 1
+          },
+          {
+            "tag": "H2",
+            "text": "Destaques",
+            "chrome": true,
+            "fs": 32,
+            "top": 393,
+            "bottom": 431,
+            "h": 38,
+            "w": 156
+          },
+          {
+            "tag": "H2",
+            "text": "Pensões de dezembro com subsídio de Natal e bónus extra são pagas na segunda-feira",
+            "chrome": true,
+            "fs": 20,
+            "top": 639,
+            "bottom": 711,
+            "h": 72,
+            "w": 342
+          },
+          {
+            "tag": "H2",
+            "text": "Adolescente de 16 anos morto a tiro no Seixal",
+            "chrome": true,
+            "fs": 20,
+            "top": 777,
+            "bottom": 858,
+            "h": 81,
+            "w": 186
+          },
+          {
+            "tag": "H2",
+            "text": "Apreendidas mais de 400 munições e 13 armas por dia",
+            "chrome": true,
+            "fs": 20,
+            "top": 943,
+            "bottom": 1024,
+            "h": 81,
+            "w": 192
+          },
+          {
+            "tag": "H2",
+            "text": "Cintura Externa pode ajudar mas só os transportes públicos vão desatar o trânsito",
+            "chrome": true,
+            "fs": 20,
+            "top": 1100,
+            "bottom": 1208,
+            "h": 108,
+            "w": 198
+          },
+          {
+            "tag": "H2",
+            "text": "Homem encontrado morto num tronco em campo agrícola de Macedo de Cavaleiros",
+            "chrome": true,
+            "fs": 20,
+            "top": 1506,
+            "bottom": 1602,
+            "h": 96,
+            "w": 225
+          },
+          {
+            "tag": "H2",
+            "text": "Luís Nobre: \"O Norte poderia ser uma região experimental da regionalização\"",
+            "chrome": true,
+            "fs": 20,
+            "top": 1506,
+            "bottom": 1602,
+            "h": 96,
+            "w": 225
+          },
+          {
+            "tag": "H2",
+            "text": "+JN",
+            "chrome": true,
+            "fs": 32,
+            "top": 2119,
+            "bottom": 2157,
+            "h": 38,
+            "w": 366
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "PubSlot_DarkModeSponsor yUVSEW_DarkModeSponsor",
+            "heading": "",
+            "top": 280,
+            "bottom": 339,
+            "h": 59,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_e891c76b-19f8-479d-b830-84ed4cca790c",
+            "cls": "BlockSlice_Highlights M5jyrG_SliceWrap",
+            "heading": "Destaques",
+            "top": 339,
+            "bottom": 2095,
+            "h": 1756,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_381685fb-814e-4611-9328-29aa426e52e4",
+            "cls": "BlockSlice_Generic GQKLQW_SliceWrap",
+            "heading": "+JN",
+            "top": 2095,
+            "bottom": 2899,
+            "h": 804,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_81ce24bb-29f4-41c3-b654-18e9ef5f8674",
+            "cls": "BlockSlice_HighlightStyleBrand PzxNGa_SliceWrap",
+            "heading": "",
+            "top": 2929,
+            "bottom": 3379,
+            "h": 450,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "",
+            "heading": "",
+            "top": 3409,
+            "bottom": 3639,
+            "h": 230,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_2f3c3adc-dc6d-4f97-9aa5-1395ecec39d7",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 3639,
+            "bottom": 3944,
+            "h": 305,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_d1ad88d5-3f25-47ed-ad9b-4bf5b58195de",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 3944,
+            "bottom": 4249,
+            "h": 305,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_6df40617-e058-4a53-80dd-280ecf20f75d",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 4249,
+            "bottom": 4554,
+            "h": 305,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_ed17ee5f-e8cb-48b8-9af3-67eb57bfebee",
+            "cls": "BlockSlice_Opinion KQ1Nda_SliceWrap",
+            "heading": "",
+            "top": 4554,
+            "bottom": 4857,
+            "h": 303,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_afde64a5-0969-44ae-b0fe-7080a2d5916b",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 4857,
+            "bottom": 5349,
+            "h": 492,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_80c90bbf-c144-4a96-a4aa-56f079d2eafc",
+            "cls": "BlockSlice_RankingHorizontalSlider _4VqC4W_SliceWr",
+            "heading": "",
+            "top": 5349,
+            "bottom": 5492,
+            "h": 143,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_1b8f4cd9-7361-406d-9cd8-f4b0a478961d",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 5492,
+            "bottom": 5798,
+            "h": 306,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_0fa58bb6-2c71-4a43-bad4-0777ee179a3b",
+            "cls": "BlockSlice_BasicHorizontalSlider U03waq_SliceWrap",
+            "heading": "",
+            "top": 5798,
+            "bottom": 6103,
+            "h": 305,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "",
+            "heading": "",
+            "top": 6103,
+            "bottom": 6241,
+            "h": 138,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_aad58a88-536f-4373-8ccf-2d40300b448a",
+            "cls": "BlockSlice_RegularList olunbW_SliceWrap",
+            "heading": "",
+            "top": 6241,
+            "bottom": 9302,
+            "h": 3061,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_3160e98d-e426-48a9-af97-e363aef366c3",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 9302,
+            "bottom": 9607,
+            "h": 305,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_13304c6e-1545-4e5b-aad6-6b8acfa3cef6",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 9607,
+            "bottom": 9913,
+            "h": 306,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_d6a78145-14bb-4e86-b1b6-fc6aa195b7f7",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 9913,
+            "bottom": 10218,
+            "h": 305,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_16e6e354-7075-4032-ad37-c376b14dafb5",
+            "cls": "BlockSlice_BasicHorizontalSlider U03waq_SliceWrap",
+            "heading": "",
+            "top": 10298,
+            "bottom": 10368,
+            "h": 70,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "section_4d8f033c-eccb-4c31-ba70-2911e29a605b",
+            "cls": "BlockSlice_Newsletter AXqSlW_SliceWrap",
+            "heading": "",
+            "top": 10568,
+            "bottom": 10658,
+            "h": 90,
+            "w": 390
+          }
+        ],
+        "images_total": 31,
+        "images_visible": 20,
+        "images_first_screen": 5,
+        "images_lazy": 7,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          " SOCIAIS E APPS ASSINAR JN DE HOJE Página inicial Campanha Oferta de um Porto "
+        ],
+        "nav_links": 108,
+        "links_total": 130,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "iframe",
+            "id": "google_ads_iframe_/5268/jn.pt/homepage_1",
+            "cls": "",
+            "text": "",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "",
+            "text": "",
+            "top": 20,
+            "bottom": 623,
+            "h": 603,
+            "w": 300
+          }
+        ],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "assine"
+        ],
+        "text_chars": 1963
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 647,
+      "load_event_ms": 4511,
+      "requests": 711,
+      "bytes_transferred_approx": 19950584,
+      "kb": 19483,
+      "kb_by_type": {
+        "stylesheet": 450,
+        "document": 2747,
+        "font": 168,
+        "image": 2305,
+        "script": 13138,
+        "fetch": 449,
+        "xhr": 99,
+        "ping": 0,
+        "other": 127,
+        "media": 1
+      },
+      "measures": {
+        "title": "Jornal de Notícias",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 8675,
+        "page_height_screens": 10.8,
+        "chrome_bottom_px": 406,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "main-header",
+            "cls": "HeaderPrimary dN3_xG_Wrap",
+            "pos": "sticky",
+            "top": 290,
+            "bottom": 406,
+            "h": 116,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 51,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Comece a pensar nas férias. Estes são os feriados e pontes em 2027",
+          "chrome": false,
+          "fs": 56,
+          "top": 1967,
+          "bottom": 2240,
+          "h": 273,
+          "w": 879
+        },
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "Página inicial",
+          "chrome": false,
+          "fs": 32,
+          "top": 427,
+          "bottom": 428,
+          "h": 1,
+          "w": 1
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "Página inicial",
+            "chrome": false,
+            "fs": 32,
+            "top": 427,
+            "bottom": 428,
+            "h": 1,
+            "w": 1
+          },
+          {
+            "tag": "H2",
+            "text": "Pensões de dezembro com subsídio de Natal e bónus extra são pagas na segunda-feira",
+            "chrome": true,
+            "fs": 40,
+            "top": 853,
+            "bottom": 997,
+            "h": 144,
+            "w": 753
+          },
+          {
+            "tag": "H2",
+            "text": "Adolescente de 16 anos morto a tiro no Seixal",
+            "chrome": true,
+            "fs": 20,
+            "top": 536,
+            "bottom": 590,
+            "h": 54,
+            "w": 209
+          },
+          {
+            "tag": "H2",
+            "text": "Apreendidas mais de 400 munições e 13 armas por dia",
+            "chrome": true,
+            "fs": 20,
+            "top": 709,
+            "bottom": 790,
+            "h": 81,
+            "w": 232
+          },
+          {
+            "tag": "H2",
+            "text": "Cintura Externa pode ajudar mas só os transportes públicos vão desatar o trânsito",
+            "chrome": true,
+            "fs": 20,
+            "top": 886,
+            "bottom": 994,
+            "h": 108,
+            "w": 226
+          },
+          {
+            "tag": "H2",
+            "text": "+JN",
+            "chrome": true,
+            "fs": 48,
+            "top": 1537,
+            "bottom": 1595,
+            "h": 58,
+            "w": 932
+          },
+          {
+            "tag": "H2",
+            "text": "Grande destaque",
+            "chrome": true,
+            "fs": 24,
+            "top": 1987,
+            "bottom": 2059,
+            "h": 72,
+            "w": 1
+          },
+          {
+            "tag": "H2",
+            "text": "Comece a pensar nas férias. Estes são os feriados e pontes em 2027",
+            "chrome": false,
+            "fs": 56,
+            "top": 1967,
+            "bottom": 2240,
+            "h": 273,
+            "w": 879
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "PubSlot_DarkModeSponsor yUVSEW_DarkModeSponsor",
+            "heading": "",
+            "top": 406,
+            "bottom": 465,
+            "h": 59,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_e891c76b-19f8-479d-b830-84ed4cca790c",
+            "cls": "BlockSlice_Highlights M5jyrG_SliceWrap",
+            "heading": "Destaques",
+            "top": 465,
+            "bottom": 1503,
+            "h": 1038,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_381685fb-814e-4611-9328-29aa426e52e4",
+            "cls": "BlockSlice_Generic GQKLQW_SliceWrap",
+            "heading": "+JN",
+            "top": 1503,
+            "bottom": 1937,
+            "h": 434,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_81ce24bb-29f4-41c3-b654-18e9ef5f8674",
+            "cls": "BlockSlice_HighlightStyleBrand PzxNGa_SliceWrap",
+            "heading": "Grande destaque",
+            "top": 1967,
+            "bottom": 2467,
+            "h": 500,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "",
+            "heading": "",
+            "top": 2497,
+            "bottom": 2810,
+            "h": 313,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_2f3c3adc-dc6d-4f97-9aa5-1395ecec39d7",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 2810,
+            "bottom": 3256,
+            "h": 446,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_d1ad88d5-3f25-47ed-ad9b-4bf5b58195de",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 3256,
+            "bottom": 3702,
+            "h": 446,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_6df40617-e058-4a53-80dd-280ecf20f75d",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 3702,
+            "bottom": 4148,
+            "h": 446,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_ed17ee5f-e8cb-48b8-9af3-67eb57bfebee",
+            "cls": "BlockSlice_Opinion KQ1Nda_SliceWrap",
+            "heading": "",
+            "top": 4148,
+            "bottom": 4377,
+            "h": 230,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_afde64a5-0969-44ae-b0fe-7080a2d5916b",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 4377,
+            "bottom": 4885,
+            "h": 507,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_80c90bbf-c144-4a96-a4aa-56f079d2eafc",
+            "cls": "BlockSlice_RankingHorizontalSlider _4VqC4W_SliceWr",
+            "heading": "",
+            "top": 4885,
+            "bottom": 5066,
+            "h": 182,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_1b8f4cd9-7361-406d-9cd8-f4b0a478961d",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 5066,
+            "bottom": 5515,
+            "h": 448,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_0fa58bb6-2c71-4a43-bad4-0777ee179a3b",
+            "cls": "BlockSlice_BasicHorizontalSlider U03waq_SliceWrap",
+            "heading": "",
+            "top": 5515,
+            "bottom": 5873,
+            "h": 358,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "",
+            "heading": "",
+            "top": 5873,
+            "bottom": 6011,
+            "h": 138,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_aad58a88-536f-4373-8ccf-2d40300b448a",
+            "cls": "BlockSlice_RegularList olunbW_SliceWrap",
+            "heading": "",
+            "top": 6011,
+            "bottom": 6821,
+            "h": 810,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_3160e98d-e426-48a9-af97-e363aef366c3",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 6821,
+            "bottom": 7267,
+            "h": 446,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_13304c6e-1545-4e5b-aad6-6b8acfa3cef6",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 7267,
+            "bottom": 7715,
+            "h": 448,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_d6a78145-14bb-4e86-b1b6-fc6aa195b7f7",
+            "cls": "BlockSlice_FullWidthHorizontalSlider gDd32q_SliceW",
+            "heading": "",
+            "top": 7715,
+            "bottom": 8161,
+            "h": 446,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_16e6e354-7075-4032-ad37-c376b14dafb5",
+            "cls": "BlockSlice_BasicHorizontalSlider U03waq_SliceWrap",
+            "heading": "",
+            "top": 8241,
+            "bottom": 8311,
+            "h": 70,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "section_4d8f033c-eccb-4c31-ba70-2911e29a605b",
+            "cls": "BlockSlice_Newsletter AXqSlW_SliceWrap",
+            "heading": "",
+            "top": 8511,
+            "bottom": 8601,
+            "h": 90,
+            "w": 1280
+          }
+        ],
+        "images_total": 29,
+        "images_visible": 18,
+        "images_first_screen": 7,
+        "images_lazy": 5,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          " SOCIAIS E APPS ASSINAR JN DE HOJE Página inicial Campanha Oferta de um Porto ",
+          "feriados e pontes em 2027 LER AGORA Termos e Privacidade Estatuto Editorial Fich"
+        ],
+        "nav_links": 105,
+        "links_total": 126,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "PreShellPub oWUpAW_Wrap oWUpAW_WrapTypeS",
+            "text": "",
+            "top": 0,
+            "bottom": 290,
+            "h": 290,
+            "w": 1280
+          },
+          {
+            "tag": "iframe",
+            "id": "google_ads_iframe_/5268/jn.pt/homepage_1",
+            "cls": "",
+            "text": "",
+            "top": 0,
+            "bottom": 800,
+            "h": 800,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "",
+            "text": "",
+            "top": 57,
+            "bottom": 310,
+            "h": 253,
+            "w": 970
+          }
+        ],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "assine"
+        ],
+        "text_chars": 1707
+      }
+    }
+  },
+  "notes": []
+}

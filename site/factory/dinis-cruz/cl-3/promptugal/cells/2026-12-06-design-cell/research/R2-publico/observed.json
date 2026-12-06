@@ -1,0 +1,30 @@
+{
+ "site": "Público",
+ "url": "https://www.publico.pt/",
+ "kind": "Portuguese quality daily, national news",
+ "access": "open",
+ "consent_wall": false,
+ "paywall": false,
+ "top_advert_px": 291,
+ "region_served": "Portuguese",
+ "what_reader_sees": "A 290 px \"Publicidade\" band first, then the red P masthead with Assine já and Entrar, a nav row, a sponsor strip, then a lead photograph with a large serif headline. A small \"1.ª Hora\" tooltip is open. No consent wall in this capture. Other articles are paywalled but the front is open.",
+ "freshness_visible": "Date line \"Domingo, 06 Dez 2026\" and \"Edição impressa\"; stories show authors, not ages (1 <time> element).",
+ "checked": {
+  "390": {
+   "overlay": false,
+   "chrome_px": 475,
+   "lead_top_px": 710,
+   "first_picture_top_px": 433
+  },
+  "1280": {
+   "overlay": false,
+   "chrome_px": 475,
+   "lead_top_px": 502,
+   "first_picture_top_px": 501
+  }
+ },
+ "notes": "The 1 Dec comparison did not reach Público; this capture did (HTTP 202 reported by the server, page rendered). Weight is unusually high (about 40 MB of responses in the first seconds, measured by response body; probably autoplay media, not checked). A second tooltip box was counted as an overlay by the script, hand-checked as not blocking. \"paywall\" means the front page is behind one; article paywalls were not tested.",
+ "slug": "publico",
+ "reached": true,
+ "minor_overlays": "A small \"1.ª Hora\" tooltip near the masthead."
+}

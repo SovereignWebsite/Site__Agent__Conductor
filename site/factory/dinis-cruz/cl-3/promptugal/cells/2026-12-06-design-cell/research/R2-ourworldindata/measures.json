@@ -1,0 +1,483 @@
+{
+  "url": "https://ourworldindata.org/",
+  "label": "ourworldindata",
+  "captured_utc": "2026-12-06T12:52:44.071Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 851,
+      "load_event_ms": 1022,
+      "requests": 36,
+      "bytes_transferred_approx": 7041011,
+      "kb": 6876,
+      "kb_by_type": {
+        "document": 251,
+        "stylesheet": 643,
+        "font": 264,
+        "script": 4471,
+        "image": 906,
+        "fetch": 341,
+        "xhr": 0
+      },
+      "measures": {
+        "title": "Our World in Data",
+        "lang": "en",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 6143,
+        "page_height_screens": 7.3,
+        "chrome_bottom_px": 68,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "site-header",
+            "pos": "relative",
+            "top": 0,
+            "bottom": 68,
+            "h": 68,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 8,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Research and data to make progress against the world’s largest problems.",
+          "chrome": false,
+          "fs": 24,
+          "top": 140,
+          "bottom": 230,
+          "h": 90,
+          "w": 358
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Research and data to make progress against the world’s largest problems.",
+          "chrome": false,
+          "fs": 24,
+          "top": 140,
+          "bottom": 230,
+          "h": 90,
+          "w": 358
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Research and data to make progress against the world’s largest problems.",
+            "chrome": false,
+            "fs": 24,
+            "top": 140,
+            "bottom": 230,
+            "h": 90,
+            "w": 358
+          },
+          {
+            "tag": "H3",
+            "text": "Egg production kills more animals than beef, pork, and lamb combined",
+            "chrome": false,
+            "fs": 18,
+            "top": 604,
+            "bottom": 676,
+            "h": 72,
+            "w": 268
+          },
+          {
+            "tag": "H3",
+            "text": "Global inequality is huge — but so is the opportunity for people in high-income countries to support poor peop",
+            "chrome": false,
+            "fs": 18,
+            "top": 604,
+            "bottom": 700,
+            "h": 96,
+            "w": 268
+          },
+          {
+            "tag": "H3",
+            "text": "We’re hiring a Communications and Editorial Officer",
+            "chrome": false,
+            "fs": 18,
+            "top": 604,
+            "bottom": 652,
+            "h": 48,
+            "w": 268
+          },
+          {
+            "tag": "H3",
+            "text": "We have updated our topic page on mental health",
+            "chrome": false,
+            "fs": 18,
+            "top": 604,
+            "bottom": 652,
+            "h": 48,
+            "w": 268
+          },
+          {
+            "tag": "H3",
+            "text": "Our new timeline charts let you explore categorical data over time",
+            "chrome": false,
+            "fs": 16,
+            "top": 969,
+            "bottom": 1011,
+            "h": 42,
+            "w": 358
+          },
+          {
+            "tag": "H3",
+            "text": "How much computation, data, and parameters go into today’s AI models?",
+            "chrome": false,
+            "fs": 16,
+            "top": 1128,
+            "bottom": 1170,
+            "h": 42,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "Data Insights",
+            "chrome": true,
+            "fs": 24,
+            "top": 1584,
+            "bottom": 1616,
+            "h": 32,
+            "w": 358
+          },
+          {
+            "tag": "H3",
+            "text": "Five centuries of migration to and from the United Kingdom",
+            "chrome": false,
+            "fs": 18,
+            "top": 2023,
+            "bottom": 2066,
+            "h": 43,
+            "w": 294
+          },
+          {
+            "tag": "H3",
+            "text": "The ozone hole over Antarctica grew rapidly in the 1980s, but stopped growing in the late 1990s",
+            "chrome": false,
+            "fs": 18,
+            "top": 2023,
+            "bottom": 2087,
+            "h": 65,
+            "w": 294
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "site-header",
+            "heading": "",
+            "top": 0,
+            "bottom": 68,
+            "h": 68,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "owid-document-root",
+            "cls": "",
+            "heading": "Research and data to make progress against the world’s largest problem",
+            "top": 68,
+            "bottom": 4851,
+            "h": 4783,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "donate-footer grid grid-cols-12-full-width",
+            "heading": "",
+            "top": 4851,
+            "bottom": 5026,
+            "h": 175,
+            "w": 390
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "cls": "site-footer grid grid-cols-12-full-width",
+            "heading": "",
+            "top": 5026,
+            "bottom": 6143,
+            "h": 1117,
+            "w": 390
+          }
+        ],
+        "images_total": 33,
+        "images_visible": 19,
+        "images_first_screen": 4,
+        "images_lazy": 33,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          "penly licensed NEW ARTICLE · 13 MIN READ Egg production kills more animals than",
+          "Mathieu TOPIC UPDATE We have updated our topic page on mental health Mental he",
+          "ents WEBSITE UPGRADE · 3 DAYS AGO Our new timeline charts let you explore catego",
+          "ad more DATA UPDATE · 5 DAYS AGO How much computation, data, and parameters go ",
+          " data, and parameters go into today’s AI models? Explore updated data on notabl",
+          "o today’s AI models? Explore updated data on notable AI models from Epoch AI. ",
+          "on how the world is changing, published every few days. YESTERDAY Five centuri",
+          " 1950, it was just 32%, while today it’s 56%. Explore birth data across other c",
+          " news when I was a child. But today, I rarely hear about it. This chart explains",
+          "extremely common in our world today. The historical data makes clear that it do"
+        ],
+        "nav_links": 1,
+        "links_total": 319,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "subscribe",
+          "subscri"
+        ],
+        "text_chars": 12154
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 692,
+      "load_event_ms": 1194,
+      "requests": 41,
+      "bytes_transferred_approx": 7100468,
+      "kb": 6934,
+      "kb_by_type": {
+        "document": 251,
+        "font": 264,
+        "stylesheet": 643,
+        "script": 4471,
+        "image": 716,
+        "fetch": 341,
+        "xhr": 0,
+        "other": 248
+      },
+      "measures": {
+        "title": "Our World in Data",
+        "lang": "en",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 4926,
+        "page_height_screens": 6.2,
+        "chrome_bottom_px": 76,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "site-header",
+            "pos": "relative",
+            "top": 0,
+            "bottom": 76,
+            "h": 76,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 10,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Research and data to make progress against the world’s largest problems.",
+          "chrome": false,
+          "fs": 32,
+          "top": 148,
+          "bottom": 228,
+          "h": 80,
+          "w": 604
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Research and data to make progress against the world’s largest problems.",
+          "chrome": false,
+          "fs": 32,
+          "top": 148,
+          "bottom": 228,
+          "h": 80,
+          "w": 604
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Research and data to make progress against the world’s largest problems.",
+            "chrome": false,
+            "fs": 32,
+            "top": 148,
+            "bottom": 228,
+            "h": 80,
+            "w": 604
+          },
+          {
+            "tag": "H3",
+            "text": "Egg production kills more animals than beef, pork, and lamb combined",
+            "chrome": false,
+            "fs": 18,
+            "top": 641,
+            "bottom": 713,
+            "h": 72,
+            "w": 256
+          },
+          {
+            "tag": "H3",
+            "text": "We’re hiring a Communications and Editorial Officer",
+            "chrome": false,
+            "fs": 18,
+            "top": 1023,
+            "bottom": 1095,
+            "h": 72,
+            "w": 256
+          },
+          {
+            "tag": "H3",
+            "text": "Global inequality is huge — but so is the opportunity for people in high-income countries to support poor peop",
+            "chrome": false,
+            "fs": 18,
+            "top": 641,
+            "bottom": 761,
+            "h": 120,
+            "w": 256
+          },
+          {
+            "tag": "H3",
+            "text": "We have updated our topic page on mental health",
+            "chrome": false,
+            "fs": 18,
+            "top": 1092,
+            "bottom": 1140,
+            "h": 48,
+            "w": 256
+          },
+          {
+            "tag": "H3",
+            "text": "Our new timeline charts let you explore categorical data over time",
+            "chrome": false,
+            "fs": 16,
+            "top": 569,
+            "bottom": 611,
+            "h": 42,
+            "w": 258
+          },
+          {
+            "tag": "H3",
+            "text": "How much computation, data, and parameters go into today’s AI models?",
+            "chrome": false,
+            "fs": 16,
+            "top": 727,
+            "bottom": 790,
+            "h": 63,
+            "w": 258
+          },
+          {
+            "tag": "H3",
+            "text": "Our World in Data wins the 2026 award of the United Kingdom’s librarians for online information resources",
+            "chrome": false,
+            "fs": 16,
+            "top": 907,
+            "bottom": 991,
+            "h": 84,
+            "w": 258
+          },
+          {
+            "tag": "H2",
+            "text": "Data Insights",
+            "chrome": true,
+            "fs": 24,
+            "top": 1259,
+            "bottom": 1291,
+            "h": 32,
+            "w": 813
+          },
+          {
+            "tag": "H3",
+            "text": "Five centuries of migration to and from the United Kingdom",
+            "chrome": false,
+            "fs": 20,
+            "top": 1363,
+            "bottom": 1411,
+            "h": 48,
+            "w": 499
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "site-header",
+            "heading": "",
+            "top": 0,
+            "bottom": 76,
+            "h": 76,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "owid-document-root",
+            "cls": "",
+            "heading": "Research and data to make progress against the world’s largest problem",
+            "top": 76,
+            "bottom": 4421,
+            "h": 4345,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "donate-footer grid grid-cols-12-full-width",
+            "heading": "",
+            "top": 4421,
+            "bottom": 4529,
+            "h": 108,
+            "w": 1280
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "cls": "site-footer grid grid-cols-12-full-width",
+            "heading": "",
+            "top": 4529,
+            "bottom": 4926,
+            "h": 397,
+            "w": 1280
+          }
+        ],
+        "images_total": 33,
+        "images_visible": 16,
+        "images_first_screen": 2,
+        "images_lazy": 33,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          "penly licensed NEW ARTICLE · 13 MIN READ Egg production kills more animals than",
+          " Hasell TOPIC UPDATE We have updated our topic page on mental health Hannah Ri",
+          "ents WEBSITE UPGRADE · 3 DAYS AGO Our new timeline charts let you explore catego",
+          "ad more DATA UPDATE · 5 DAYS AGO How much computation, data, and parameters go ",
+          " data, and parameters go into today’s AI models? Explore updated data on notabl",
+          "o today’s AI models? Explore updated data on notable AI models from Epoch AI. ",
+          " more ANNOUNCEMENT · 10 DAYS AGO Our World in Data wins the 2026 award of the U",
+          "on how the world is changing, published every few days. See all Data Insights ",
+          " 1950, it was just 32%, while today it’s 56%. Explore birth data across other c",
+          " news when I was a child. But today, I rarely hear about it. This chart explains",
+          "extremely common in our world today. The historical data makes clear that it do"
+        ],
+        "nav_links": 4,
+        "links_total": 320,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "cookies",
+          "agree"
+        ],
+        "paywall_hints": [
+          "subscribe",
+          "subscri"
+        ],
+        "text_chars": 15910
+      }
+    }
+  },
+  "notes": []
+}

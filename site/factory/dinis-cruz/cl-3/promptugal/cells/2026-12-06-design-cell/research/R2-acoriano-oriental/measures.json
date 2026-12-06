@@ -1,0 +1,463 @@
+{
+  "url": "https://acorianooriental.pt/",
+  "label": "acoriano-oriental",
+  "captured_utc": "2026-12-06T12:55:07.225Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 2605,
+      "load_event_ms": 5209,
+      "requests": 122,
+      "bytes_transferred_approx": 11500992,
+      "kb": 11231,
+      "kb_by_type": {
+        "stylesheet": 896,
+        "document": 296,
+        "image": 3544,
+        "script": 6035,
+        "font": 106,
+        "xhr": 54,
+        "fetch": 110,
+        "other": 190,
+        "ping": 0
+      },
+      "measures": {
+        "title": "Açoriano Oriental – O jornal dos Açores com as notícias que marcam a atualidade",
+        "lang": "pt",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 13127,
+        "page_height_screens": 15.6,
+        "chrome_bottom_px": 47,
+        "chrome_bars": [
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "navbar is-hidden-desktop is-radiusless i",
+            "pos": "relative",
+            "top": 0,
+            "bottom": 47,
+            "h": 47,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 6,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Atualidade nacional e internacional",
+          "chrome": false,
+          "fs": 14,
+          "top": 1827,
+          "bottom": 1828,
+          "h": 0,
+          "w": 0
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Atualidade",
+          "chrome": false,
+          "fs": 14,
+          "top": 286,
+          "bottom": 286,
+          "h": 0,
+          "w": 0
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Atualidade",
+            "chrome": false,
+            "fs": 14,
+            "top": 286,
+            "bottom": 286,
+            "h": 0,
+            "w": 0
+          },
+          {
+            "tag": "H3",
+            "text": "Atualidade nacional e internacional",
+            "chrome": false,
+            "fs": 14,
+            "top": 1827,
+            "bottom": 1828,
+            "h": 0,
+            "w": 0
+          },
+          {
+            "tag": "H3",
+            "text": "“Sempre considerei que a Medicina também tem muito de arte”",
+            "chrome": false,
+            "fs": 18,
+            "top": 2049,
+            "bottom": 2100,
+            "h": 50,
+            "w": 320
+          },
+          {
+            "tag": "H3",
+            "text": "Biblioteca de Ponta Delgada inaugura a primeira bedeteca dos Açores",
+            "chrome": false,
+            "fs": 18,
+            "top": 2405,
+            "bottom": 2455,
+            "h": 50,
+            "w": 320
+          },
+          {
+            "tag": "H3",
+            "text": "Açores lançam campanha \"A deficiência não me define” de combate ao capacitismo",
+            "chrome": false,
+            "fs": 18,
+            "top": 2760,
+            "bottom": 2811,
+            "h": 50,
+            "w": 320
+          },
+          {
+            "tag": "H3",
+            "text": "Atualidade dos Açores",
+            "chrome": false,
+            "fs": 14,
+            "top": 286,
+            "bottom": 286,
+            "h": 0,
+            "w": 0
+          },
+          {
+            "tag": "H3",
+            "text": "“Nada do chão até à nossa altura se conseguiu salvar”",
+            "chrome": false,
+            "fs": 21,
+            "top": 565,
+            "bottom": 615,
+            "h": 50,
+            "w": 268
+          },
+          {
+            "tag": "H3",
+            "text": "Mau tempo deixa 98 pessoas desalojadas e prejuízos de milhões",
+            "chrome": false,
+            "fs": 18,
+            "top": 1055,
+            "bottom": 1105,
+            "h": 50,
+            "w": 327
+          },
+          {
+            "tag": "H3",
+            "text": "Bombeiros alertam para riscos com serviço privado de socorro nos aeroportos",
+            "chrome": false,
+            "fs": 18,
+            "top": 1350,
+            "bottom": 1425,
+            "h": 76,
+            "w": 327
+          },
+          {
+            "tag": "H3",
+            "text": "Campanhas solidárias mobilizam população para apoiar famílias afetadas pelo mau tempo na Lagoa",
+            "chrome": false,
+            "fs": 18,
+            "top": 1670,
+            "bottom": 1745,
+            "h": 76,
+            "w": 327
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "aside",
+            "id": "",
+            "cls": "billboard-ad",
+            "heading": "",
+            "top": 51,
+            "bottom": 251,
+            "h": 200,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "page-main-content mt-5 content-block",
+            "heading": "Atualidade",
+            "top": 272,
+            "bottom": 12746,
+            "h": 12474,
+            "w": 390
+          }
+        ],
+        "images_total": 34,
+        "images_visible": 32,
+        "images_first_screen": 1,
+        "images_lazy": 21,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          " Miguel Escola Secundária da Lagoa Colégio do Castanheiro Escola de Formação Tur",
+          " tentar limpar o que restava. Agora esperam por respostas... Premium Mau tempo d",
+          "s afetadas pelo mau tempo na Lagoa PUB Publicidade e outras notícias PUB Projeto",
+          "e dezembro de 2026 Mais lidas Hoje Semana Mês Cultura e Social “Sempre considere",
+          "mília espalhada pelo mundo. E agora? Verónica Casimiro - Advogada Perimenopaus",
+          " Joana Albuquerque no Arquipélago UTOPIA entra no último capítulo com um program",
+          "der FC Porto O Benfica venceu hoje por 4-0 no terreno do Nacional, na 13.ª jorna"
+        ],
+        "nav_links": 47,
+        "links_total": 172,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "aside",
+            "id": "mobileDrawer",
+            "cls": "mobile-drawer",
+            "text": "Açoriano Oriental ✕ Início Regional Nacional Internacional Economia Desporto Ciência Cultura & Social Opinião Dossiês Edição impressa Escola",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 310
+          }
+        ],
+        "consent_hints": [],
+        "paywall_hints": [
+          "premium"
+        ],
+        "text_chars": 6705
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1704,
+      "load_event_ms": 4606,
+      "requests": 123,
+      "bytes_transferred_approx": 10748597,
+      "kb": 10497,
+      "kb_by_type": {
+        "document": 281,
+        "stylesheet": 896,
+        "font": 106,
+        "script": 5075,
+        "image": 3864,
+        "fetch": 112,
+        "xhr": 36,
+        "other": 127,
+        "ping": 0
+      },
+      "measures": {
+        "title": "Açoriano Oriental – O jornal dos Açores com as notícias que marcam a atualidade",
+        "lang": "pt",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 4981,
+        "page_height_screens": 6.2,
+        "chrome_bottom_px": 187,
+        "chrome_bars": [
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "",
+            "pos": "absolute",
+            "top": 8,
+            "bottom": 44,
+            "h": 36,
+            "w": 1280
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "navbar is-primary is-radiusless",
+            "pos": "relative",
+            "top": 95,
+            "bottom": 141,
+            "h": 46,
+            "w": 1280
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "navbar is-radiusless",
+            "pos": "relative",
+            "top": 141,
+            "bottom": 187,
+            "h": 46,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 23,
+        "lead_story": {
+          "tag": "H3",
+          "text": "Atualidade nacional e internacional",
+          "chrome": false,
+          "fs": 14,
+          "top": 470,
+          "bottom": 470,
+          "h": 0,
+          "w": 0
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Atualidade",
+          "chrome": false,
+          "fs": 14,
+          "top": 470,
+          "bottom": 470,
+          "h": 0,
+          "w": 0
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Atualidade",
+            "chrome": false,
+            "fs": 14,
+            "top": 470,
+            "bottom": 470,
+            "h": 0,
+            "w": 0
+          },
+          {
+            "tag": "H3",
+            "text": "Atualidade nacional e internacional",
+            "chrome": false,
+            "fs": 14,
+            "top": 470,
+            "bottom": 470,
+            "h": 0,
+            "w": 0
+          },
+          {
+            "tag": "H3",
+            "text": "“Sempre considerei que a Medicina também tem muito de arte”",
+            "chrome": false,
+            "fs": 18,
+            "top": 692,
+            "bottom": 742,
+            "h": 50,
+            "w": 270
+          },
+          {
+            "tag": "H3",
+            "text": "Biblioteca de Ponta Delgada inaugura a primeira bedeteca dos Açores",
+            "chrome": false,
+            "fs": 18,
+            "top": 1047,
+            "bottom": 1098,
+            "h": 50,
+            "w": 270
+          },
+          {
+            "tag": "H3",
+            "text": "Açores lançam campanha \"A deficiência não me define” de combate ao capacitismo",
+            "chrome": false,
+            "fs": 18,
+            "top": 1427,
+            "bottom": 1477,
+            "h": 50,
+            "w": 270
+          },
+          {
+            "tag": "H3",
+            "text": "Atualidade dos Açores",
+            "chrome": false,
+            "fs": 14,
+            "top": 470,
+            "bottom": 470,
+            "h": 0,
+            "w": 0
+          },
+          {
+            "tag": "H3",
+            "text": "“Nada do chão até à nossa altura se conseguiu salvar”",
+            "chrome": false,
+            "fs": 21,
+            "top": 779,
+            "bottom": 804,
+            "h": 25,
+            "w": 528
+          },
+          {
+            "tag": "H3",
+            "text": "Mau tempo deixa 98 pessoas desalojadas e prejuízos de milhões",
+            "chrome": false,
+            "fs": 18,
+            "top": 992,
+            "bottom": 1042,
+            "h": 50,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "Bombeiros alertam para riscos com serviço privado de socorro nos aeroportos",
+            "chrome": false,
+            "fs": 18,
+            "top": 1201,
+            "bottom": 1277,
+            "h": 76,
+            "w": 300
+          },
+          {
+            "tag": "H3",
+            "text": "Campanhas solidárias mobilizam população para apoiar famílias afetadas pelo mau tempo na Lagoa",
+            "chrome": false,
+            "fs": 18,
+            "top": 1419,
+            "bottom": 1495,
+            "h": 76,
+            "w": 300
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "aside",
+            "id": "",
+            "cls": "billboard-ad",
+            "heading": "",
+            "top": 199,
+            "bottom": 449,
+            "h": 250,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "page-main-content mt-5 content-block",
+            "heading": "Atualidade",
+            "top": 470,
+            "bottom": 4750,
+            "h": 4280,
+            "w": 1280
+          }
+        ],
+        "images_total": 34,
+        "images_visible": 34,
+        "images_first_screen": 3,
+        "images_lazy": 21,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          " tentar limpar o que restava. Agora esperam por respostas... Premium Mau tempo d",
+          "jadas e prejuízos de milhões Lagoa e Ribeira Grande foram dos concelhos mais afe",
+          "s afetadas pelo mau tempo na Lagoa Duas iniciativas de solidariedade estão a mob",
+          "e dezembro de 2026 Mais lidas Hoje Semana Mês Cultura e Social “Sempre considere",
+          "mília espalhada pelo mundo. E agora? Verónica Casimiro - Advogada Perimenopaus",
+          " Joana Albuquerque no Arquipélago UTOPIA entra no último capítulo com um program",
+          "der FC Porto O Benfica venceu hoje por 4-0 no terreno do Nacional, na 13.ª jorna"
+        ],
+        "nav_links": 24,
+        "links_total": 172,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [
+          "premium"
+        ],
+        "text_chars": 6477
+      }
+    }
+  },
+  "notes": []
+}

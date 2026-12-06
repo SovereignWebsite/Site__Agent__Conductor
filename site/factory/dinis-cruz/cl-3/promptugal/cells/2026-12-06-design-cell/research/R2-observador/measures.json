@@ -1,0 +1,487 @@
+{
+  "url": "https://observador.pt/",
+  "label": "observador",
+  "captured_utc": "2026-12-06T12:52:02.275Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1994,
+      "load_event_ms": 5083,
+      "requests": 101,
+      "bytes_transferred_approx": 8926259,
+      "kb": 8717,
+      "kb_by_type": {
+        "document": 932,
+        "script": 6043,
+        "stylesheet": 235,
+        "image": 79,
+        "font": 47,
+        "other": 506,
+        "xhr": 743,
+        "fetch": 133,
+        "ping": 0
+      },
+      "measures": {
+        "title": "Observador – Notícias, Opinião, Especiais, Explicadores e Newsletters",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 40923,
+        "page_height_screens": 48.5,
+        "chrome_bottom_px": 378,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "main-header",
+            "cls": "",
+            "pos": "static",
+            "top": 0,
+            "bottom": 378,
+            "h": 378,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 45,
+        "lead_story": {
+          "tag": "H1",
+          "text": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+          "chrome": false,
+          "fs": 22,
+          "top": 661,
+          "bottom": 713,
+          "h": 52,
+          "w": 350
+        },
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+          "chrome": false,
+          "fs": 22,
+          "top": 661,
+          "bottom": 713,
+          "h": 52,
+          "w": 350
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+            "chrome": false,
+            "fs": 22,
+            "top": 661,
+            "bottom": 713,
+            "h": 52,
+            "w": 350
+          },
+          {
+            "tag": "H1",
+            "text": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
+            "chrome": false,
+            "fs": 22,
+            "top": 1099,
+            "bottom": 1151,
+            "h": 52,
+            "w": 350
+          },
+          {
+            "tag": "H1",
+            "text": "Dono de prédio ocupado na Baixa já apresentou queixa à PSP",
+            "chrome": false,
+            "fs": 15,
+            "top": 1192,
+            "bottom": 1230,
+            "h": 38,
+            "w": 270
+          },
+          {
+            "tag": "H1",
+            "text": "Nidal Hasan, o major do exército que foi fuzilado",
+            "chrome": false,
+            "fs": 15,
+            "top": 1278,
+            "bottom": 1316,
+            "h": 38,
+            "w": 270
+          },
+          {
+            "tag": "H1",
+            "text": "Nidal Hasan. 2 jornalistas relatam os 9 minutos da execução",
+            "chrome": false,
+            "fs": 15,
+            "top": 1364,
+            "bottom": 1402,
+            "h": 38,
+            "w": 270
+          },
+          {
+            "tag": "H1",
+            "text": "Eva Cárdenas. Da gestão de topo na Zara para a Moncloa",
+            "chrome": false,
+            "fs": 18,
+            "top": 1477,
+            "bottom": 1521,
+            "h": 44,
+            "w": 350
+          },
+          {
+            "tag": "H1",
+            "text": "Pessoa e o esoterismo: um poeta atraído pelo oculto?",
+            "chrome": false,
+            "fs": 18,
+            "top": 1654,
+            "bottom": 1698,
+            "h": 44,
+            "w": 350
+          },
+          {
+            "tag": "H1",
+            "text": "Adeptos bloqueiam saída do autocarro do United",
+            "chrome": false,
+            "fs": 18,
+            "top": 1831,
+            "bottom": 1875,
+            "h": 44,
+            "w": 350
+          },
+          {
+            "tag": "H1",
+            "text": "Açores. Dezoito feridos e quase 100 desalojados nas cheias",
+            "chrome": false,
+            "fs": 22,
+            "top": 2257,
+            "bottom": 2309,
+            "h": 52,
+            "w": 350
+          },
+          {
+            "tag": "H1",
+            "text": "São Miguel. De onde veio a chuva que não estava prevista?",
+            "chrome": false,
+            "fs": 15,
+            "top": 2350,
+            "bottom": 2388,
+            "h": 38,
+            "w": 270
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "fbg-container",
+            "heading": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+            "top": 428,
+            "bottom": 40054,
+            "h": 39626,
+            "w": 350
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "fbg-container",
+            "heading": "",
+            "top": 40054,
+            "bottom": 40135,
+            "h": 81,
+            "w": 350
+          }
+        ],
+        "images_total": 189,
+        "images_visible": 148,
+        "images_first_screen": 2,
+        "images_lazy": 189,
+        "time_elements": 156,
+        "time_newest_samples": [
+          "2026-12-05T21:01:20+00:00}",
+          "2026-12-03T07:06:59+00:00}",
+          "2026-12-05T17:04:40+00:00}",
+          "2026-12-05T19:12:12+00:00}",
+          "2026-12-05T22:42:40+00:00}"
+        ],
+        "freshness_phrases": [
+          "Cárdenas esteve na sombra até agora, mas a vitória do líder do PP pode mudar o j",
+          "e equipa só conseguiu sair às 15h. INUNDAÇÕES Açores. Dezoito feridos e quase 1",
+          "tados dois britânicos detidos há 18 anos AS HISTÓRIAS DA BÍBLIA Especial Natal.",
+          "stá feliz\" 12:14 Noticiário: 12h. Susana Godinho Santos bate recorde nacional d",
+          "s pouco... 11:13 Noticiário: 11h. Observador entrou no prédio ocupado na baixa ",
+          "tados dois britânicos detidos há 18 anos 10:56 Eva Cárdenas. Da gestão de topo n",
+          ". SOCIEDADE O homem amuado Tiago de Oliveira Cavaco LITERATURA O ónus de escr",
+          "arlyne Barrett. Atriz de \"Chicago Med\" tinha 48 anos Sem especificar detalhes, u",
+          "e liga os Açores à Croácia de há 12 milhões de anos. EXPLICADOR Centralização d",
+          " perda de receitas Noticiário 12h. Susana Godinho Santos bate recorde nacional d",
+          " Últimas da Rádio Noticiário 12h. Susana Godinho Santos bate recorde nacional d",
+          "aquele amigo do meu filho.\" E agora? SAÚDE MENTAL “Quando procurei ajuda psicoló"
+        ],
+        "nav_links": 6,
+        "links_total": 689,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "qc-cmp-cleanslate css-9faufy",
+            "text": "Observador - Do Not Process My Personal Information If you wish to opt-out of the sale, sharing to third parties, or processing of your pers",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "obs-ad-placeholder fbg-container obs-ad-",
+            "text": "",
+            "top": 0,
+            "bottom": 290,
+            "h": 290,
+            "w": 350
+          }
+        ],
+        "consent_hints": [
+          "cookies",
+          "consent"
+        ],
+        "paywall_hints": [],
+        "text_chars": 26742
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1507,
+      "load_event_ms": 4140,
+      "requests": 121,
+      "bytes_transferred_approx": 9076294,
+      "kb": 8864,
+      "kb_by_type": {
+        "document": 932,
+        "stylesheet": 254,
+        "script": 6071,
+        "image": 178,
+        "font": 47,
+        "other": 506,
+        "xhr": 743,
+        "ping": 0,
+        "fetch": 133
+      },
+      "measures": {
+        "title": "Observador – Notícias, Opinião, Especiais, Explicadores e Newsletters",
+        "lang": "pt-PT",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 17833,
+        "page_height_screens": 22.3,
+        "chrome_bottom_px": 0,
+        "chrome_bars": [],
+        "chrome_share_of_first_screen_pct": 0,
+        "lead_story": {
+          "tag": "H1",
+          "text": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+          "chrome": false,
+          "fs": 30,
+          "top": 881,
+          "bottom": 949,
+          "h": 68,
+          "w": 560
+        },
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+          "chrome": false,
+          "fs": 30,
+          "top": 881,
+          "bottom": 949,
+          "h": 68,
+          "w": 560
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+            "chrome": false,
+            "fs": 30,
+            "top": 881,
+            "bottom": 949,
+            "h": 68,
+            "w": 560
+          },
+          {
+            "tag": "H1",
+            "text": "Zoom Out 2026. Descubra que tipo de leitor foi este ano",
+            "chrome": false,
+            "fs": 22,
+            "top": 712,
+            "bottom": 790,
+            "h": 78,
+            "w": 260
+          },
+          {
+            "tag": "H1",
+            "text": "Dono de prédio ocupado na Baixa já apresentou queixa à PSP",
+            "chrome": false,
+            "fs": 15,
+            "top": 831,
+            "bottom": 888,
+            "h": 57,
+            "w": 180
+          },
+          {
+            "tag": "H1",
+            "text": "Nidal Hasan, o major do exército que foi fuzilado",
+            "chrome": false,
+            "fs": 15,
+            "top": 919,
+            "bottom": 957,
+            "h": 38,
+            "w": 180
+          },
+          {
+            "tag": "H1",
+            "text": "Nidal Hasan. 2 jornalistas relatam os 9 minutos da execução",
+            "chrome": false,
+            "fs": 15,
+            "top": 1005,
+            "bottom": 1062,
+            "h": 57,
+            "w": 180
+          },
+          {
+            "tag": "H1",
+            "text": "Eva Cárdenas. Da gestão de topo na Zara para a Moncloa",
+            "chrome": false,
+            "fs": 18,
+            "top": 554,
+            "bottom": 598,
+            "h": 44,
+            "w": 260
+          },
+          {
+            "tag": "H1",
+            "text": "Pessoa e o esoterismo: um poeta atraído pelo oculto?",
+            "chrome": false,
+            "fs": 18,
+            "top": 773,
+            "bottom": 817,
+            "h": 44,
+            "w": 260
+          },
+          {
+            "tag": "H1",
+            "text": "Adeptos bloqueiam saída do autocarro do United",
+            "chrome": false,
+            "fs": 18,
+            "top": 992,
+            "bottom": 1036,
+            "h": 44,
+            "w": 260
+          },
+          {
+            "tag": "H1",
+            "text": "Açores. Dezoito feridos e quase 100 desalojados nas cheias",
+            "chrome": false,
+            "fs": 22,
+            "top": 1409,
+            "bottom": 1487,
+            "h": 78,
+            "w": 260
+          },
+          {
+            "tag": "H1",
+            "text": "São Miguel. De onde veio a chuva que não estava prevista?",
+            "chrome": false,
+            "fs": 15,
+            "top": 1528,
+            "bottom": 1585,
+            "h": 57,
+            "w": 180
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "fbg-container",
+            "heading": "Uma noite no prédio ocupado na Rua dos Fanqueiros",
+            "top": 530,
+            "bottom": 17381,
+            "h": 16851,
+            "w": 1160
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "fbg-container",
+            "heading": "",
+            "top": 17421,
+            "bottom": 17462,
+            "h": 41,
+            "w": 1160
+          }
+        ],
+        "images_total": 192,
+        "images_visible": 187,
+        "images_first_screen": 4,
+        "images_lazy": 189,
+        "time_elements": 156,
+        "time_newest_samples": [
+          "2026-12-05T21:01:20+00:00}",
+          "2026-12-03T07:06:59+00:00}",
+          "2026-12-05T17:04:40+00:00}",
+          "2026-12-05T19:12:12+00:00}",
+          "2026-12-05T22:42:40+00:00}"
+        ],
+        "freshness_phrases": [
+          "Cárdenas esteve na sombra até agora, mas a vitória do líder do PP pode mudar o j",
+          "e equipa só conseguiu sair às 15h. INUNDAÇÕES Açores. Dezoito feridos e quase 1",
+          "tados dois britânicos detidos há 18 anos AS HISTÓRIAS DA BÍBLIA Especial Natal.",
+          "stá feliz\" 12:14 Noticiário: 12h. Susana Godinho Santos bate recorde nacional d",
+          "s pouco... 11:13 Noticiário: 11h. Observador entrou no prédio ocupado na baixa ",
+          "tados dois britânicos detidos há 18 anos 10:56 Eva Cárdenas. Da gestão de topo n",
+          ". SOCIEDADE O homem amuado Tiago de Oliveira Cavaco LITERATURA O ónus de escr",
+          "arlyne Barrett. Atriz de \"Chicago Med\" tinha 48 anos Sem especificar detalhes, u",
+          "e liga os Açores à Croácia de há 12 milhões de anos. EXPLICADOR Centralização d",
+          " perda de receitas Noticiário 12h. Susana Godinho Santos bate recorde nacional d",
+          " Últimas da Rádio Noticiário 12h. Susana Godinho Santos bate recorde nacional d",
+          "aquele amigo do meu filho.\" E agora? SAÚDE MENTAL “Quando procurei ajuda psicoló"
+        ],
+        "nav_links": 15,
+        "links_total": 691,
+        "videos": [],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "qc-cmp-cleanslate css-1qn0aj5",
+            "text": "Observador - Do Not Process My Personal Information If you wish to opt-out of the sale, sharing to third parties, or processing of your pers",
+            "top": 0,
+            "bottom": 800,
+            "h": 800,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "obs-ad-placeholder fbg-container obs-ad-",
+            "text": "",
+            "top": 0,
+            "bottom": 290,
+            "h": 290,
+            "w": 1280
+          }
+        ],
+        "consent_hints": [
+          "cookies",
+          "consent"
+        ],
+        "paywall_hints": [],
+        "text_chars": 26806
+      }
+    }
+  },
+  "notes": []
+}

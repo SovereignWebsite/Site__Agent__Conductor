@@ -1,0 +1,14 @@
+{
+ "site": "Financial Times",
+ "url": "https://www.ft.com/",
+ "kind": "Paywalled business news",
+ "reached": false,
+ "access": "blocked",
+ "consent_wall": false,
+ "paywall": null,
+ "region_served": null,
+ "what_reader_sees": "A Cloudflare \"Security verification\" page with a \"Verify you are human\" box and error code 403; no front page. Not bypassed.",
+ "freshness_visible": null,
+ "notes": "Blocked at both widths. Recorded and not retried or worked around. Only the block page is saved as a screenshot.",
+ "slug": "ft"
+}

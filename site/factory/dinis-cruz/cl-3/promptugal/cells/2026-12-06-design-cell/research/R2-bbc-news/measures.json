@@ -1,0 +1,577 @@
+{
+  "url": "https://www.bbc.com/news",
+  "label": "bbc-news",
+  "captured_utc": "2026-12-06T12:51:18.808Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1437,
+      "load_event_ms": 3330,
+      "requests": 177,
+      "bytes_transferred_approx": 11647595,
+      "kb": 11375,
+      "kb_by_type": {
+        "document": 793,
+        "script": 9204,
+        "image": 89,
+        "font": 590,
+        "fetch": 183,
+        "xhr": 53,
+        "other": 63,
+        "stylesheet": 400,
+        "ping": 0
+      },
+      "measures": {
+        "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",
+        "lang": "en-GB",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 9450,
+        "page_height_screens": 11.2,
+        "chrome_bottom_px": 49,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "bbc-header",
+            "cls": "Header-styles__HeaderStyled-sc-36071384-",
+            "pos": "sticky",
+            "top": 0,
+            "bottom": 49,
+            "h": 49,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 6,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "chrome": false,
+          "fs": 24,
+          "top": 436,
+          "bottom": 520,
+          "h": 84,
+          "w": 350
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "chrome": false,
+          "fs": 24,
+          "top": 436,
+          "bottom": 520,
+          "h": 84,
+          "w": 350
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+            "chrome": false,
+            "fs": 24,
+            "top": 436,
+            "bottom": 520,
+            "h": 84,
+            "w": 350
+          },
+          {
+            "tag": "H2",
+            "text": "Hamas military chief killed in overnight Gaza strike",
+            "chrome": false,
+            "fs": 18,
+            "top": 671,
+            "bottom": 737,
+            "h": 66,
+            "w": 210
+          },
+          {
+            "tag": "H2",
+            "text": "Trump renames California forest after film star John Wayne",
+            "chrome": false,
+            "fs": 18,
+            "top": 1390,
+            "bottom": 1434,
+            "h": 44,
+            "w": 350
+          },
+          {
+            "tag": "H2",
+            "text": "Why 'housefishing' is making it harder for renters in New York to find a home",
+            "chrome": false,
+            "fs": 18,
+            "top": 1561,
+            "bottom": 1605,
+            "h": 44,
+            "w": 350
+          },
+          {
+            "tag": "H2",
+            "text": "US military executes Fort Hood attacker by firing squad",
+            "chrome": false,
+            "fs": 18,
+            "top": 806,
+            "bottom": 872,
+            "h": 66,
+            "w": 210
+          },
+          {
+            "tag": "H2",
+            "text": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+            "chrome": false,
+            "fs": 18,
+            "top": 941,
+            "bottom": 1029,
+            "h": 88,
+            "w": 210
+          },
+          {
+            "tag": "H2",
+            "text": "Surfer dies in shark attack in eastern Australia",
+            "chrome": false,
+            "fs": 18,
+            "top": 1098,
+            "bottom": 1164,
+            "h": 66,
+            "w": 210
+          },
+          {
+            "tag": "H2",
+            "text": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+            "chrome": false,
+            "fs": 18,
+            "top": 1233,
+            "bottom": 1321,
+            "h": 88,
+            "w": 210
+          },
+          {
+            "tag": "H2",
+            "text": "Two British men freed after 18 years in Dubai prison",
+            "chrome": false,
+            "fs": 18,
+            "top": 1758,
+            "bottom": 1802,
+            "h": 44,
+            "w": 350
+          },
+          {
+            "tag": "H2",
+            "text": "Chicago Med star Marlyne Barrett dies aged 48",
+            "chrome": false,
+            "fs": 18,
+            "top": 1835,
+            "bottom": 1879,
+            "h": 44,
+            "w": 350
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 49,
+            "bottom": 127,
+            "h": 78,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "NestedNavigation-styles__NestedNavigationContainer",
+            "heading": "",
+            "top": 127,
+            "bottom": 177,
+            "h": 50,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "Section-styles__SectionOuterStyled-sc-934b69c3-1 e",
+            "heading": "Two British men freed after 18 years in Dubai prison",
+            "top": 1758,
+            "bottom": 2148,
+            "h": 390,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 3273,
+            "bottom": 3566,
+            "h": 293,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "Section-styles__SectionOuterStyled-sc-934b69c3-1 N",
+            "heading": "MOST WATCHED",
+            "top": 3598,
+            "bottom": 4022,
+            "h": 424,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 5124,
+            "bottom": 5417,
+            "h": 293,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "Section-styles__SectionOuterStyled-sc-934b69c3-1 N",
+            "heading": "MOST READ",
+            "top": 5449,
+            "bottom": 6253,
+            "h": 804,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 7724,
+            "bottom": 8017,
+            "h": 293,
+            "w": 390
+          }
+        ],
+        "images_total": 29,
+        "images_visible": 29,
+        "images_first_screen": 3,
+        "images_lazy": 14,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          " Hanukkah celebration. 2 hrs ago Australia Hamas military chief killed in overn",
+          "overnight Gaza strike 34 mins ago Middle East Trump renames California forest af",
+          "rom a nearby airport. 20 hrs ago US & Canada Why 'housefishing' is making it ha",
+          "editing or generation. 7 hrs ago BBC Verify US military executes Fort Hood atta",
+          "tacker by firing squad 15 hrs ago US & Canada BBC speaks to journalist who witne",
+          "firing squad execution 10 hrs ago US & Canada Surfer dies in shark attack in eas",
+          "k in eastern Australia 10 hrs ago Australia Jensen Huang's Senate grilling may b",
+          "at big tech has coming 12 hrs ago BBC InDepth Two British men freed after 18 yea",
+          " 18 years in Dubai prison Chicago Med star Marlyne Barrett dies aged 48 UK busin",
+          "ee what would happen. 12 hrs ago Technology 'Cutting contact with my family was",
+          "ing, but I found peace' 4 hrs ago Africa The Disney star who turned Eurovision s",
+          "tback into pop success 13 hrs ago Culture Hits, misses and hidden gems - the gam"
+        ],
+        "nav_links": 30,
+        "links_total": 150,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "subscri"
+        ],
+        "text_chars": 4896
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1070,
+      "load_event_ms": 3081,
+      "requests": 219,
+      "bytes_transferred_approx": 13382888,
+      "kb": 13069,
+      "kb_by_type": {
+        "document": 808,
+        "image": 167,
+        "script": 10706,
+        "font": 635,
+        "fetch": 214,
+        "xhr": 53,
+        "other": 63,
+        "ping": 0,
+        "stylesheet": 424
+      },
+      "measures": {
+        "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",
+        "lang": "en-GB",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 6235,
+        "page_height_screens": 7.8,
+        "chrome_bottom_px": 155,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "bbc-header",
+            "cls": "Header-styles__HeaderStyled-sc-36071384-",
+            "pos": "sticky",
+            "top": 0,
+            "bottom": 81,
+            "h": 81,
+            "w": 1280
+          },
+          {
+            "tag": "nav",
+            "id": "main-navigation-container",
+            "cls": "Navigation-styles__NavigationContainerSt",
+            "pos": "sticky",
+            "top": 81,
+            "bottom": 155,
+            "h": 74,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 19,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "chrome": false,
+          "fs": 28,
+          "top": 597,
+          "bottom": 725,
+          "h": 128,
+          "w": 300
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "chrome": false,
+          "fs": 28,
+          "top": 597,
+          "bottom": 725,
+          "h": 128,
+          "w": 300
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+            "chrome": false,
+            "fs": 28,
+            "top": 597,
+            "bottom": 725,
+            "h": 128,
+            "w": 300
+          },
+          {
+            "tag": "H2",
+            "text": "Hamas military chief killed in overnight Gaza strike",
+            "chrome": false,
+            "fs": 18,
+            "top": 724,
+            "bottom": 768,
+            "h": 44,
+            "w": 300
+          },
+          {
+            "tag": "H2",
+            "text": "Trump renames California forest after film star John Wayne",
+            "chrome": false,
+            "fs": 18,
+            "top": 899,
+            "bottom": 943,
+            "h": 44,
+            "w": 300
+          },
+          {
+            "tag": "H2",
+            "text": "Why 'housefishing' is making it harder for renters in New York to find a home",
+            "chrome": false,
+            "fs": 18,
+            "top": 1062,
+            "bottom": 1128,
+            "h": 66,
+            "w": 300
+          },
+          {
+            "tag": "H2",
+            "text": "US military executes Fort Hood attacker by firing squad",
+            "chrome": false,
+            "fs": 18,
+            "top": 1082,
+            "bottom": 1148,
+            "h": 66,
+            "w": 221
+          },
+          {
+            "tag": "H2",
+            "text": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+            "chrome": false,
+            "fs": 18,
+            "top": 1082,
+            "bottom": 1148,
+            "h": 66,
+            "w": 221
+          },
+          {
+            "tag": "H2",
+            "text": "Surfer dies in shark attack in eastern Australia",
+            "chrome": false,
+            "fs": 18,
+            "top": 1082,
+            "bottom": 1148,
+            "h": 66,
+            "w": 221
+          },
+          {
+            "tag": "H2",
+            "text": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+            "chrome": false,
+            "fs": 18,
+            "top": 1082,
+            "bottom": 1170,
+            "h": 88,
+            "w": 221
+          },
+          {
+            "tag": "H2",
+            "text": "Two British men freed after 18 years in Dubai prison",
+            "chrome": false,
+            "fs": 18,
+            "top": 1351,
+            "bottom": 1395,
+            "h": 44,
+            "w": 237
+          },
+          {
+            "tag": "H2",
+            "text": "Chicago Med star Marlyne Barrett dies aged 48",
+            "chrome": false,
+            "fs": 18,
+            "top": 1351,
+            "bottom": 1395,
+            "h": 44,
+            "w": 237
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 155,
+            "bottom": 447,
+            "h": 292,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "NestedNavigation-styles__NestedNavigationContainer",
+            "heading": "",
+            "top": 447,
+            "bottom": 519,
+            "h": 72,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "Section-styles__SectionOuterStyled-sc-934b69c3-1 e",
+            "heading": "Two British men freed after 18 years in Dubai prison",
+            "top": 1351,
+            "bottom": 1433,
+            "h": 82,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 2396,
+            "bottom": 2689,
+            "h": 293,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "Section-styles__SectionOuterStyled-sc-934b69c3-1 N",
+            "heading": "MOST WATCHED",
+            "top": 2737,
+            "bottom": 2887,
+            "h": 150,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 3850,
+            "bottom": 4143,
+            "h": 293,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "Section-styles__SectionOuterStyled-sc-934b69c3-1 N",
+            "heading": "MOST READ",
+            "top": 4191,
+            "bottom": 4437,
+            "h": 246,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "AdSlot-styles__AdSlotContainerStyled-sc-4b576bed-0",
+            "heading": "",
+            "top": 5369,
+            "bottom": 5662,
+            "h": 293,
+            "w": 1280
+          }
+        ],
+        "images_total": 26,
+        "images_visible": 26,
+        "images_first_screen": 2,
+        "images_lazy": 14,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [
+          " Hanukkah celebration. 2 hrs ago Australia Hamas military chief killed in overn",
+          "he threat he posed\". 34 mins ago Middle East Trump renames California forest af",
+          "rom a nearby airport. 20 hrs ago US & Canada Why 'housefishing' is making it ha",
+          "editing or generation. 7 hrs ago BBC Verify US military executes Fort Hood atta",
+          "rs-long legal battle. 15 hrs ago US & Canada BBC speaks to journalist who witne",
+          "d army base in Texas. 10 hrs ago US & Canada Surfer dies in shark attack in eas",
+          "h in New South Wales. 10 hrs ago Australia Jensen Huang's Senate grilling may b",
+          "utives are rethinking 12 hrs ago BBC InDepth Two British men freed after 18 yea",
+          " 18 years in Dubai prison Chicago Med star Marlyne Barrett dies aged 48 UK busin",
+          "ee what would happen. 12 hrs ago Technology 'Cutting contact with my family was",
+          " more individualistic. 4 hrs ago Africa The Disney star who turned Eurovision s",
+          "with illness in 2022. 13 hrs ago Culture Hits, misses and hidden gems - the gam"
+        ],
+        "nav_links": 57,
+        "links_total": 161,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "subscribe",
+          "subscri"
+        ],
+        "text_chars": 7223
+      }
+    }
+  },
+  "notes": []
+}

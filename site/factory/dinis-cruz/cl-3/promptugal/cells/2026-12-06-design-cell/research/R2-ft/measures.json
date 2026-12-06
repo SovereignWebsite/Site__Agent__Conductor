@@ -1,0 +1,220 @@
+{
+  "url": "https://www.ft.com/",
+  "label": "ft",
+  "captured_utc": "2026-12-06T12:53:04.504Z",
+  "views": {
+    "390": {
+      "http_status": 403,
+      "error": null,
+      "dom_content_loaded_ms": 255,
+      "load_event_ms": 471,
+      "requests": 15,
+      "bytes_transferred_approx": 4278704,
+      "kb": 4178,
+      "kb_by_type": {
+        "document": 903,
+        "script": 690,
+        "xhr": 2582,
+        "fetch": 0,
+        "image": 3
+      },
+      "measures": {
+        "title": "Just a moment...",
+        "lang": "en-us",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 858,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 57,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "header",
+            "pos": "static",
+            "top": 16,
+            "bottom": 57,
+            "h": 41,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 7,
+        "lead_story": null,
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "Security verification",
+          "chrome": false,
+          "fs": 28,
+          "top": 92,
+          "bottom": 124,
+          "h": 32,
+          "w": 358
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "Security verification",
+            "chrome": false,
+            "fs": 28,
+            "top": 92,
+            "bottom": 124,
+            "h": 32,
+            "w": 358
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "p",
+            "id": "",
+            "cls": "",
+            "heading": "",
+            "top": 183,
+            "bottom": 231,
+            "h": 48,
+            "w": 358
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "cf-challenge-wrapper",
+            "heading": "",
+            "top": 247,
+            "bottom": 362,
+            "h": 115,
+            "w": 358
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "debug-panel",
+            "heading": "",
+            "top": 382,
+            "bottom": 582,
+            "h": 200,
+            "w": 358
+          }
+        ],
+        "images_total": 1,
+        "images_visible": 1,
+        "images_first_screen": 0,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 1,
+        "links_total": 9,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [],
+        "text_chars": 597
+      }
+    },
+    "1280": {
+      "http_status": 403,
+      "error": null,
+      "dom_content_loaded_ms": 266,
+      "load_event_ms": 490,
+      "requests": 15,
+      "bytes_transferred_approx": 4291328,
+      "kb": 4191,
+      "kb_by_type": {
+        "document": 902,
+        "script": 701,
+        "xhr": 2582,
+        "fetch": 0,
+        "image": 5
+      },
+      "measures": {
+        "title": "Just a moment...",
+        "lang": "en-us",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 800,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 57,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "header",
+            "pos": "static",
+            "top": 16,
+            "bottom": 57,
+            "h": 41,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 7,
+        "lead_story": null,
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "Security verification",
+          "chrome": false,
+          "fs": 28,
+          "top": 92,
+          "bottom": 124,
+          "h": 32,
+          "w": 813
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "Security verification",
+            "chrome": false,
+            "fs": 28,
+            "top": 92,
+            "bottom": 124,
+            "h": 32,
+            "w": 813
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "cf-challenge-wrapper",
+            "heading": "",
+            "top": 223,
+            "bottom": 338,
+            "h": 115,
+            "w": 813
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "debug-panel",
+            "heading": "",
+            "top": 358,
+            "bottom": 486,
+            "h": 128,
+            "w": 813
+          }
+        ],
+        "images_total": 1,
+        "images_visible": 1,
+        "images_first_screen": 1,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 1,
+        "links_total": 9,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [],
+        "text_chars": 597
+      }
+    }
+  },
+  "notes": []
+}

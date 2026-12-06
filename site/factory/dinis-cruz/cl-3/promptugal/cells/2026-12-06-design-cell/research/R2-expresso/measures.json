@@ -1,0 +1,102 @@
+{
+  "url": "https://expresso.pt/",
+  "label": "expresso",
+  "captured_utc": "2026-12-06T12:53:25.343Z",
+  "views": {
+    "390": {
+      "http_status": 403,
+      "error": null,
+      "dom_content_loaded_ms": 382,
+      "load_event_ms": 703,
+      "requests": 7,
+      "bytes_transferred_approx": 70853,
+      "kb": 69,
+      "kb_by_type": {
+        "document": 22,
+        "script": 17,
+        "stylesheet": 6,
+        "font": 15,
+        "image": 9
+      },
+      "measures": {
+        "title": "expresso.pt",
+        "lang": "en",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 844,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 0,
+        "chrome_bars": [],
+        "chrome_share_of_first_screen_pct": 0,
+        "lead_story": null,
+        "first_section_heading": null,
+        "headings_first10": [],
+        "blocks": [],
+        "images_total": 0,
+        "images_visible": 0,
+        "images_first_screen": 0,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 0,
+        "links_total": 0,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 0
+      }
+    },
+    "1280": {
+      "http_status": 403,
+      "error": null,
+      "dom_content_loaded_ms": 353,
+      "load_event_ms": 739,
+      "requests": 7,
+      "bytes_transferred_approx": 70849,
+      "kb": 69,
+      "kb_by_type": {
+        "document": 21,
+        "script": 17,
+        "stylesheet": 6,
+        "font": 15,
+        "image": 9
+      },
+      "measures": {
+        "title": "expresso.pt",
+        "lang": "en",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 800,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 0,
+        "chrome_bars": [],
+        "chrome_share_of_first_screen_pct": 0,
+        "lead_story": null,
+        "first_section_heading": null,
+        "headings_first10": [],
+        "blocks": [],
+        "images_total": 0,
+        "images_visible": 0,
+        "images_first_screen": 0,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 0,
+        "links_total": 0,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 0
+      }
+    }
+  },
+  "notes": []
+}

@@ -1,0 +1,914 @@
+{
+  "url": "https://www.euronews.com/",
+  "label": "euronews",
+  "captured_utc": "2026-12-06T12:51:46.159Z",
+  "views": {
+    "390": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 1223,
+      "load_event_ms": 3901,
+      "requests": 269,
+      "bytes_transferred_approx": 11860864,
+      "kb": 11583,
+      "kb_by_type": {
+        "document": 440,
+        "stylesheet": 291,
+        "script": 9054,
+        "image": 1206,
+        "other": 143,
+        "fetch": 77,
+        "font": 140,
+        "xhr": 232,
+        "ping": 0
+      },
+      "measures": {
+        "title": "Latest breaking news available as free video on demand | Euronews",
+        "lang": "en",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 9455,
+        "page_height_screens": 11.2,
+        "chrome_bottom_px": 48,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "o-site-hr",
+            "pos": "sticky",
+            "top": 0,
+            "bottom": 48,
+            "h": 48,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 6,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Israel says its forces killed head of Hamas' military wing in Gaza",
+          "chrome": false,
+          "fs": 24,
+          "top": 342,
+          "bottom": 423,
+          "h": 81,
+          "w": 358
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Israel says its forces killed head of Hamas' military wing in Gaza",
+          "chrome": false,
+          "fs": 24,
+          "top": 342,
+          "bottom": 423,
+          "h": 81,
+          "w": 358
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Israel says its forces killed head of Hamas' military wing in Gaza",
+            "chrome": false,
+            "fs": 24,
+            "top": 342,
+            "bottom": 423,
+            "h": 81,
+            "w": 358
+          },
+          {
+            "tag": "H2",
+            "text": "Le Pen meets Italian PM Meloni as she eyes European alliances",
+            "chrome": false,
+            "fs": 14,
+            "top": 564,
+            "bottom": 615,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "Turkish Cypriots vote in pivotal parliamentary and local elections",
+            "chrome": false,
+            "fs": 14,
+            "top": 669,
+            "bottom": 719,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "US military executes Fort Hood attacker by firing squad",
+            "chrome": false,
+            "fs": 14,
+            "top": 773,
+            "bottom": 824,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+            "chrome": false,
+            "fs": 14,
+            "top": 1234,
+            "bottom": 1284,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "UK spy chief warns of a new era of 'unpeace' in rare speech",
+            "chrome": false,
+            "fs": 14,
+            "top": 1338,
+            "bottom": 1389,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "EU says recent Russian attacks on Ukraine could amount to war crimes",
+            "chrome": false,
+            "fs": 14,
+            "top": 1443,
+            "bottom": 1493,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "Fake orders fuel South Korea's 'dopamine shopping' trend",
+            "chrome": false,
+            "fs": 14,
+            "top": 1548,
+            "bottom": 1598,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "Hezbollah vows to continue protests against government 'indefinitely'",
+            "chrome": false,
+            "fs": 14,
+            "top": 1652,
+            "bottom": 1702,
+            "h": 50,
+            "w": 199
+          },
+          {
+            "tag": "H2",
+            "text": "Where in Europe do teenagers spend the most time playing video games?",
+            "chrome": false,
+            "fs": 14,
+            "top": 1757,
+            "bottom": 1807,
+            "h": 50,
+            "w": 199
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "section",
+            "id": "abe-tags-trending-1",
+            "cls": "c-bar-now ",
+            "heading": "",
+            "top": 48,
+            "bottom": 98,
+            "h": 50,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Israel says its forces killed head of Hamas' military wing in Gaza",
+            "top": 130,
+            "bottom": 3304,
+            "h": 3174,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 3336,
+            "bottom": 3668,
+            "h": 332,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto helper-site-row b-adaptative  h-paddi",
+            "heading": "",
+            "top": 3700,
+            "bottom": 3764,
+            "h": 64,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "ins-preview-wrapper ins-preview-wrapper-17404",
+            "heading": "",
+            "top": 3796,
+            "bottom": 4104,
+            "h": 308,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Most read",
+            "top": 4136,
+            "bottom": 4189,
+            "h": 53,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Watch our video explainers",
+            "top": 4221,
+            "bottom": 4758,
+            "h": 537,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Euronews shows",
+            "top": 4790,
+            "bottom": 5494,
+            "h": 705,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 5526,
+            "bottom": 5858,
+            "h": 332,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto helper-site-row b-video h-padding-blo",
+            "heading": "",
+            "top": 5890,
+            "bottom": 5954,
+            "h": 64,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto h-padding-block helper-site-row b-spo",
+            "heading": "",
+            "top": 5986,
+            "bottom": 6050,
+            "h": 64,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Editor's choice",
+            "top": 6114,
+            "bottom": 7915,
+            "h": 1800,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto helper-site-row b-adaptative  h-paddi",
+            "heading": "",
+            "top": 7947,
+            "bottom": 8011,
+            "h": 64,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 8107,
+            "bottom": 8439,
+            "h": 332,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 8535,
+            "bottom": 8867,
+            "h": 332,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 8963,
+            "bottom": 9295,
+            "h": 332,
+            "w": 390
+          }
+        ],
+        "images_total": 165,
+        "images_visible": 114,
+        "images_first_screen": 6,
+        "images_lazy": 128,
+        "time_elements": 20,
+        "time_newest_samples": [
+          "2026-12-06T13:35:36+01:00",
+          "2026-12-06T12:00:15+01:00",
+          "2026-12-06T11:33:39+01:00",
+          "2026-12-06T10:38:24+01:00",
+          "2026-12-06T09:06:32+01:00"
+        ],
+        "freshness_phrases": [
+          "ehind 03:00 Can you survive 72 hours? The EU wants you to prepare an emergency",
+          " 02:36 Euronews shows Europe Today The World Conversation Europe Tonight Eurone"
+        ],
+        "nav_links": 152,
+        "links_total": 473,
+        "videos": [
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 4286,
+            "bottom": 4746,
+            "h": 460,
+            "w": 259
+          }
+        ],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "didomi-popup",
+            "cls": "didomi-popup-backdrop didomi-notice-popu",
+            "text": "Continue without agreeing → We value your privacy With your agreement, we and our 457 partners use cookies or similar technologies to store,",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "o-site-hr__sidebar",
+            "cls": "o-site-hr__sidebar",
+            "text": "",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 350
+          }
+        ],
+        "consent_hints": [
+          "we value your privacy",
+          "cookies",
+          "consent",
+          "agree"
+        ],
+        "paywall_hints": [],
+        "text_chars": 6095
+      }
+    },
+    "1280": {
+      "http_status": 200,
+      "error": null,
+      "dom_content_loaded_ms": 800,
+      "load_event_ms": 3526,
+      "requests": 289,
+      "bytes_transferred_approx": 12027534,
+      "kb": 11746,
+      "kb_by_type": {
+        "document": 440,
+        "stylesheet": 291,
+        "image": 1356,
+        "script": 9054,
+        "font": 140,
+        "other": 154,
+        "fetch": 77,
+        "xhr": 234,
+        "ping": 0
+      },
+      "measures": {
+        "title": "Latest breaking news available as free video on demand | Euronews",
+        "lang": "en",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 7885,
+        "page_height_screens": 9.9,
+        "chrome_bottom_px": 112,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "",
+            "cls": "o-site-hr",
+            "pos": "sticky",
+            "top": 0,
+            "bottom": 112,
+            "h": 112,
+            "w": 1280
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 14,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Israel says its forces killed head of Hamas' military wing in Gaza",
+          "chrome": false,
+          "fs": 36,
+          "top": 542,
+          "bottom": 662,
+          "h": 120,
+          "w": 398
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Israel says its forces killed head of Hamas' military wing in Gaza",
+          "chrome": false,
+          "fs": 36,
+          "top": 542,
+          "bottom": 662,
+          "h": 120,
+          "w": 398
+        },
+        "headings_first10": [
+          {
+            "tag": "H2",
+            "text": "Israel says its forces killed head of Hamas' military wing in Gaza",
+            "chrome": false,
+            "fs": 36,
+            "top": 542,
+            "bottom": 662,
+            "h": 120,
+            "w": 398
+          },
+          {
+            "tag": "H2",
+            "text": "Le Pen meets Italian PM Meloni as she eyes European alliances",
+            "chrome": false,
+            "fs": 18,
+            "top": 1065,
+            "bottom": 1108,
+            "h": 43,
+            "w": 290
+          },
+          {
+            "tag": "H2",
+            "text": "Turkish Cypriots vote in pivotal parliamentary and local elections",
+            "chrome": false,
+            "fs": 18,
+            "top": 1065,
+            "bottom": 1130,
+            "h": 65,
+            "w": 290
+          },
+          {
+            "tag": "H2",
+            "text": "US military executes Fort Hood attacker by firing squad",
+            "chrome": false,
+            "fs": 18,
+            "top": 1065,
+            "bottom": 1108,
+            "h": 43,
+            "w": 290
+          },
+          {
+            "tag": "H2",
+            "text": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+            "chrome": false,
+            "fs": 16,
+            "top": 1203,
+            "bottom": 1260,
+            "h": 58,
+            "w": 250
+          },
+          {
+            "tag": "H2",
+            "text": "UK spy chief warns of a new era of 'unpeace' in rare speech",
+            "chrome": false,
+            "fs": 16,
+            "top": 1203,
+            "bottom": 1241,
+            "h": 38,
+            "w": 250
+          },
+          {
+            "tag": "H2",
+            "text": "EU says recent Russian attacks on Ukraine could amount to war crimes",
+            "chrome": false,
+            "fs": 16,
+            "top": 1334,
+            "bottom": 1392,
+            "h": 58,
+            "w": 250
+          },
+          {
+            "tag": "H2",
+            "text": "Fake orders fuel South Korea's 'dopamine shopping' trend",
+            "chrome": false,
+            "fs": 16,
+            "top": 1334,
+            "bottom": 1373,
+            "h": 38,
+            "w": 250
+          },
+          {
+            "tag": "H2",
+            "text": "Hezbollah vows to continue protests against government 'indefinitely'",
+            "chrome": false,
+            "fs": 16,
+            "top": 1466,
+            "bottom": 1523,
+            "h": 58,
+            "w": 250
+          },
+          {
+            "tag": "H2",
+            "text": "Where in Europe do teenagers spend the most time playing video games?",
+            "chrome": false,
+            "fs": 16,
+            "top": 1466,
+            "bottom": 1523,
+            "h": 58,
+            "w": 250
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "section",
+            "id": "abe-tags-trending-1",
+            "cls": "c-bar-now ",
+            "heading": "",
+            "top": 444,
+            "bottom": 494,
+            "h": 50,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Israel says its forces killed head of Hamas' military wing in Gaza",
+            "top": 542,
+            "bottom": 1797,
+            "h": 1255,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 1845,
+            "bottom": 2177,
+            "h": 332,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto helper-site-row b-adaptative  h-paddi",
+            "heading": "",
+            "top": 2225,
+            "bottom": 2321,
+            "h": 96,
+            "w": 1280
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "ins-preview-wrapper ins-preview-wrapper-17404",
+            "heading": "",
+            "top": 2369,
+            "bottom": 2677,
+            "h": 308,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Most read",
+            "top": 2725,
+            "bottom": 2792,
+            "h": 67,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Watch our video explainers",
+            "top": 2840,
+            "bottom": 3391,
+            "h": 551,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Euronews shows",
+            "top": 3439,
+            "bottom": 4260,
+            "h": 821,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 4308,
+            "bottom": 4640,
+            "h": 332,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto helper-site-row b-video h-padding-blo",
+            "heading": "",
+            "top": 4688,
+            "bottom": 4784,
+            "h": 96,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "Editor's choice",
+            "top": 4880,
+            "bottom": 5929,
+            "h": 1049,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto helper-site-row b-adaptative  h-paddi",
+            "heading": "",
+            "top": 5977,
+            "bottom": 6073,
+            "h": 96,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 6217,
+            "bottom": 6549,
+            "h": 332,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 6693,
+            "bottom": 7025,
+            "h": 332,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "helper-site-row tc-frame",
+            "heading": "",
+            "top": 7169,
+            "bottom": 7501,
+            "h": 332,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "perf-cv-auto h-padding-block helper-site-row b-spo",
+            "heading": "",
+            "top": 7693,
+            "bottom": 7789,
+            "h": 96,
+            "w": 1280
+          }
+        ],
+        "images_total": 165,
+        "images_visible": 133,
+        "images_first_screen": 20,
+        "images_lazy": 128,
+        "time_elements": 20,
+        "time_newest_samples": [
+          "2026-12-06T13:35:36+01:00",
+          "2026-12-06T12:00:15+01:00",
+          "2026-12-06T11:33:39+01:00",
+          "2026-12-06T10:38:24+01:00",
+          "2026-12-06T09:06:32+01:00"
+        ],
+        "freshness_phrases": [
+          "ehind 03:00 Can you survive 72 hours? The EU wants you to prepare an emergency",
+          " 02:36 Euronews shows Europe Today EU security advisor: shooting down Russian m"
+        ],
+        "nav_links": 152,
+        "links_total": 474,
+        "videos": [
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          },
+          {
+            "tag": "video",
+            "src": "",
+            "top": 2919,
+            "bottom": 3379,
+            "h": 460,
+            "w": 259
+          }
+        ],
+        "overlays": [
+          {
+            "tag": "div",
+            "id": "didomi-popup",
+            "cls": "didomi-popup-backdrop didomi-notice-popu",
+            "text": "Continue without agreeing → We value your privacy With your agreement, we and our 457 partners use cookies or similar technologies to store,",
+            "top": 0,
+            "bottom": 800,
+            "h": 800,
+            "w": 1280
+          }
+        ],
+        "consent_hints": [
+          "we value your privacy",
+          "cookies",
+          "consent",
+          "agree"
+        ],
+        "paywall_hints": [],
+        "text_chars": 6791
+      }
+    }
+  },
+  "notes": []
+}

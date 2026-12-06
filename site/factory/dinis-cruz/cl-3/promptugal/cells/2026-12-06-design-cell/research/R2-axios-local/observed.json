@@ -1,0 +1,14 @@
+{
+ "site": "Axios Local",
+ "url": "https://www.axios.com/local",
+ "kind": "US local news newsletters on the web",
+ "reached": false,
+ "access": "blocked",
+ "consent_wall": false,
+ "paywall": null,
+ "region_served": null,
+ "what_reader_sees": "A Cloudflare \"Performing security verification\" page, HTTP 403. No front page. Not bypassed.",
+ "freshness_visible": null,
+ "notes": "Blocked at both widths. Recorded and not retried or worked around.",
+ "slug": "axios-local"
+}

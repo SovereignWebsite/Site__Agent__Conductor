@@ -1,0 +1,29 @@
+{
+ "site": "Observador",
+ "url": "https://observador.pt/",
+ "kind": "Portuguese digital-only daily, national news",
+ "access": "consent wall",
+ "consent_wall": true,
+ "paywall": false,
+ "top_advert_px": 290,
+ "region_served": "Portuguese",
+ "what_reader_sees": "A \"Do Not Process My Personal Information\" card with a CONFIRM button covers the centre of the first screen on both widths; behind it a 290 px \"Publicidade\" band, the masthead and a lead photograph with the headline under it.",
+ "freshness_visible": "\"Últimas\" column with clock times (12:30, 12:14 ...) from y 1,240 on desktop; 156 <time> elements.",
+ "checked": {
+  "390": {
+   "overlay": true,
+   "chrome_px": 378,
+   "lead_top_px": 690,
+   "first_picture_top_px": null
+  },
+  "1280": {
+   "overlay": true,
+   "chrome_px": 378,
+   "lead_top_px": 885,
+   "first_picture_top_px": 530
+  }
+ },
+ "notes": "On desktop the lead photograph starts at about 530 px and its headline at about 885 px. 189 images in the page.",
+ "slug": "observador",
+ "reached": true
+}

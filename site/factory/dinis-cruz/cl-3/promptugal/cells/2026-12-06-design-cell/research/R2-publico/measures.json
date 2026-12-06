@@ -1,0 +1,963 @@
+{
+  "url": "https://www.publico.pt/",
+  "label": "publico",
+  "captured_utc": "2026-12-06T12:52:33.198Z",
+  "views": {
+    "390": {
+      "http_status": 202,
+      "error": null,
+      "dom_content_loaded_ms": 641,
+      "load_event_ms": 643,
+      "requests": 201,
+      "bytes_transferred_approx": 42554874,
+      "kb": 41557,
+      "kb_by_type": {
+        "document": 958,
+        "script": 4269,
+        "fetch": 12,
+        "stylesheet": 273,
+        "font": 169,
+        "image": 31336,
+        "xhr": 5,
+        "media": 4468,
+        "other": 66
+      },
+      "measures": {
+        "title": "PÚBLICO – Abrir portas onde se erguem muros",
+        "lang": "pt",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 27470,
+        "page_height_screens": 32.5,
+        "chrome_bottom_px": 397,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "masthead",
+            "cls": "masthead masthead--extended",
+            "pos": "static",
+            "top": 291,
+            "bottom": 397,
+            "h": 106,
+            "w": 390
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "mini-nav",
+            "pos": "absolute",
+            "top": -44,
+            "bottom": -3,
+            "h": 41,
+            "w": 390
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 47,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Influenciadores que promovem casinos ilegais ou músicas misóginas voltam às escolas",
+          "chrome": false,
+          "fs": 27,
+          "top": 708,
+          "bottom": 832,
+          "h": 124,
+          "w": 358
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Influenciadores que promovem casinos ilegais ou músicas misóginas voltam às escolas",
+          "chrome": false,
+          "fs": 27,
+          "top": 708,
+          "bottom": 832,
+          "h": 124,
+          "w": 358
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "PÚBLICO",
+            "chrome": true,
+            "fs": 32,
+            "top": -95,
+            "bottom": -55,
+            "h": 40,
+            "w": 39
+          },
+          {
+            "tag": "H1",
+            "text": "PÚBLICO",
+            "chrome": true,
+            "fs": 32,
+            "top": 300,
+            "bottom": 341,
+            "h": 41,
+            "w": 38
+          },
+          {
+            "tag": "H1",
+            "text": "Boa tarde.",
+            "chrome": true,
+            "fs": 24,
+            "top": 72,
+            "bottom": 102,
+            "h": 30,
+            "w": 317
+          },
+          {
+            "tag": "H3",
+            "text": "Personalize a sua área",
+            "chrome": true,
+            "fs": 16,
+            "top": 226,
+            "bottom": 247,
+            "h": 21,
+            "w": 198
+          },
+          {
+            "tag": "H2",
+            "text": "ÁREA DE LEITOR",
+            "chrome": true,
+            "fs": 13,
+            "top": 338,
+            "bottom": 365,
+            "h": 27,
+            "w": 347
+          },
+          {
+            "tag": "H2",
+            "text": "FALE CONNOSCO",
+            "chrome": true,
+            "fs": 13,
+            "top": 618,
+            "bottom": 645,
+            "h": 27,
+            "w": 347
+          },
+          {
+            "tag": "H1",
+            "text": "DESTAQUES",
+            "chrome": true,
+            "fs": 16,
+            "top": 433,
+            "bottom": 434,
+            "h": 1,
+            "w": 1
+          },
+          {
+            "tag": "H2",
+            "text": "Influenciadores que promovem casinos ilegais ou músicas misóginas voltam às escolas",
+            "chrome": false,
+            "fs": 27,
+            "top": 708,
+            "bottom": 832,
+            "h": 124,
+            "w": 358
+          },
+          {
+            "tag": "H3",
+            "text": "Ministério da Educação não divulga estado dos inquéritos ao caso dos influenciadores",
+            "chrome": false,
+            "fs": 14,
+            "top": 989,
+            "bottom": 1024,
+            "h": 35,
+            "w": 342
+          },
+          {
+            "tag": "H2",
+            "text": "50 anos de eleições autárquicas: filhos do poder local",
+            "chrome": false,
+            "fs": 25,
+            "top": 1318,
+            "bottom": 1404,
+            "h": 86,
+            "w": 358
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--bf-widget block--bf-widget-9   editor",
+            "heading": "DESTAQUES",
+            "top": 433,
+            "bottom": 2959,
+            "h": 2526,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ae-widget-ads block--ae-widget-ads-4 ",
+            "heading": "DESTAQUES",
+            "top": 3009,
+            "bottom": 3797,
+            "h": 787,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "video-caroussel-1046825",
+            "cls": "block-std new-container-std",
+            "heading": "VÍDEOS",
+            "top": 3844,
+            "bottom": 4374,
+            "h": 530,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ae block--ae-5 new-container with-tit",
+            "heading": "MAGAZINE",
+            "top": 4424,
+            "bottom": 5605,
+            "h": 1181,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ae-cta block--ae-cta-8 new-container ",
+            "heading": "DESTAQUES",
+            "top": 5653,
+            "bottom": 7320,
+            "h": 1667,
+            "w": 358
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "slider-2 slider-styles tiny-slideshow",
+            "heading": "",
+            "top": 7384,
+            "bottom": 7634,
+            "h": 250,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--be block--be-6 new-container with-tit",
+            "heading": "FIM-DE-SEMANA",
+            "top": 7732,
+            "bottom": 9255,
+            "h": 1523,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-4 new-container ",
+            "heading": "ENTER",
+            "top": 9303,
+            "bottom": 10037,
+            "h": 734,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--brands block--brands-5 new-container ",
+            "heading": "AZUL",
+            "top": 10087,
+            "bottom": 11613,
+            "h": 1526,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce block--ce-6 new-container with-tit",
+            "heading": "CRÍTICAS ÍPSILON",
+            "top": 11663,
+            "bottom": 12678,
+            "h": 1015,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--horizontal-list block--horizontal-lis",
+            "heading": "JOGOS",
+            "top": 12726,
+            "bottom": 12997,
+            "h": 271,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-5 new-container ",
+            "heading": "FUTEBOL",
+            "top": 13045,
+            "bottom": 13780,
+            "h": 735,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--be block--be-6 new-container with-tit",
+            "heading": "PODCASTS",
+            "top": 13828,
+            "bottom": 15255,
+            "h": 1426,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--af block--af-3 new-container with-tit",
+            "heading": "ACAMPADAS",
+            "top": 15303,
+            "bottom": 16067,
+            "h": 764,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-5 new-container ",
+            "heading": "QUEM MATOU ROSALINA?",
+            "top": 16115,
+            "bottom": 16878,
+            "h": 764,
+            "w": 358
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "slider-1 slider-styles tiny-slideshow",
+            "heading": "",
+            "top": 16942,
+            "bottom": 17192,
+            "h": 250,
+            "w": 390
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-5 new-container ",
+            "heading": "MAIS NOTÍCIAS",
+            "top": 17290,
+            "bottom": 18050,
+            "h": 760,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--af block--af-4 new-container with-tit",
+            "heading": "INTERACTIVOS",
+            "top": 18098,
+            "bottom": 18946,
+            "h": 847,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ad-unit block--ad-unit-8 new-containe",
+            "heading": "ESCOLHA DOS EDITORES",
+            "top": 18994,
+            "bottom": 20880,
+            "h": 1886,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--categories-cta block--categories-cta-",
+            "heading": "POLÍTICA",
+            "top": 20930,
+            "bottom": 23793,
+            "h": 2863,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce block--ce-10 new-container with-ti",
+            "heading": "CONHEÇA O PÚBLICO",
+            "top": 23843,
+            "bottom": 25237,
+            "h": 1394,
+            "w": 358
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce block--ce-6 new-container with-tit",
+            "heading": "ESTÚDIO P",
+            "top": 25285,
+            "bottom": 26237,
+            "h": 952,
+            "w": 358
+          }
+        ],
+        "images_total": 162,
+        "images_visible": 135,
+        "images_first_screen": 3,
+        "images_lazy": 38,
+        "time_elements": 1,
+        "time_newest_samples": [
+          "06 de dezembro de 2026"
+        ],
+        "freshness_phrases": [
+          "não elegem um novo Parlamento há 20 anos. O que explica este impasse? Porque é q",
+          "o que muda com a primeira protagonista Oppo Find X10 Pro Max: o telemóvel com tr",
+          "ich está de volta Dino D’Santiago leva Portugal ao palco dos Grammy Latinos, num",
+          "de fiabilidade científica. Tiago Ramalho Notre Salut, Paper Tiger, La Gradiva: ",
+          "a” na Europa Sérgio Magno e Tiago Orato (edição) DESTAQUES “Não soltou nenhum su",
+          "ão desenhadas para o clima de hoje Marta Loureiro Como a CP se desmentiu a si pr",
+          "ão desenhadas para o clima de hoje Combustíveis rodoviários vão ter de ser 28% r",
+          "Sporting ateou o incêndio e apagou as chamas Marco Vaza PODCASTS Hoje Soundbit",
+          "as chamas Marco Vaza PODCASTS Hoje Soundbite Diplomatas Na Terra dos Cacos",
+          "rado Coelho, Vasco Câmara e Tiago Orato (edição de som) Governo não descansa enq",
+          "na Pereira, Ruben Martins e Tiago Orato (edição de som) Bacalhau a preço de luxo",
+          "Natal? Sara de Melo Rocha e Tiago Orato (edição de som) Cultas e Vinho Verde com"
+        ],
+        "nav_links": 61,
+        "links_total": 757,
+        "videos": [
+          {
+            "tag": "video",
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1252929216/rendition/360p",
+            "top": 3894,
+            "bottom": 4242,
+            "h": 348,
+            "w": 232
+          },
+          {
+            "tag": "video",
+            "src": "https://static.publico.pt/s3/videos/2026/12/1849281-loopcorodevozes_comprimidomp",
+            "top": 15353,
+            "bottom": 15592,
+            "h": 239,
+            "w": 358
+          },
+          {
+            "tag": "video",
+            "src": "https://static.publico.pt/s3/videos/2026/12/27244-videocabaz_natalmp4.mp4",
+            "top": 18148,
+            "bottom": 18387,
+            "h": 239,
+            "w": 358
+          }
+        ],
+        "overlays": [
+          {
+            "tag": "ad-placement",
+            "id": "pubHorz0",
+            "cls": "pubHorz",
+            "text": "",
+            "top": 0,
+            "bottom": 291,
+            "h": 291,
+            "w": 390
+          },
+          {
+            "tag": "div",
+            "id": "user-menu",
+            "cls": "menu masthead__dropdown-menu user-tools_",
+            "text": "[USER_NAME] Boa tarde. Os leitores são a força e a vida dos jornais. Contamos com o seu apoio, assine. Novo Personalize a sua área Escolha t",
+            "top": 0,
+            "bottom": 844,
+            "h": 844,
+            "w": 375
+          }
+        ],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "assine"
+        ],
+        "text_chars": 21673
+      }
+    },
+    "1280": {
+      "http_status": 202,
+      "error": null,
+      "dom_content_loaded_ms": 406,
+      "load_event_ms": 407,
+      "requests": 221,
+      "bytes_transferred_approx": 40412476,
+      "kb": 39465,
+      "kb_by_type": {
+        "document": 958,
+        "script": 5641,
+        "fetch": 89,
+        "stylesheet": 274,
+        "font": 169,
+        "image": 27731,
+        "xhr": 5,
+        "other": 129,
+        "media": 4468,
+        "ping": 0
+      },
+      "measures": {
+        "title": "PÚBLICO – Abrir portas onde se erguem muros",
+        "lang": "pt",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 15426,
+        "page_height_screens": 19.3,
+        "chrome_bottom_px": 440,
+        "chrome_bars": [
+          {
+            "tag": "header",
+            "id": "masthead",
+            "cls": "masthead masthead--extended",
+            "pos": "static",
+            "top": 291,
+            "bottom": 440,
+            "h": 149,
+            "w": 1280
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "cls": "mini-nav",
+            "pos": "relative",
+            "top": -95,
+            "bottom": -55,
+            "h": 40,
+            "w": 1030
+          }
+        ],
+        "chrome_share_of_first_screen_pct": 55,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Influenciadores que promovem casinos ilegais ou músicas misóginas voltam às escolas",
+          "chrome": false,
+          "fs": 30,
+          "top": 501,
+          "bottom": 699,
+          "h": 198,
+          "w": 243
+        },
+        "first_section_heading": {
+          "tag": "H2",
+          "text": "Influenciadores que promovem casinos ilegais ou músicas misóginas voltam às escolas",
+          "chrome": false,
+          "fs": 30,
+          "top": 501,
+          "bottom": 699,
+          "h": 198,
+          "w": 243
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "PÚBLICO",
+            "chrome": true,
+            "fs": 32,
+            "top": -95,
+            "bottom": -55,
+            "h": 40,
+            "w": 61
+          },
+          {
+            "tag": "H1",
+            "text": "PÚBLICO",
+            "chrome": true,
+            "fs": 32,
+            "top": 291,
+            "bottom": 401,
+            "h": 110,
+            "w": 70
+          },
+          {
+            "tag": "H1",
+            "text": "Boa tarde.",
+            "chrome": true,
+            "fs": 24,
+            "top": 72,
+            "bottom": 102,
+            "h": 30,
+            "w": 317
+          },
+          {
+            "tag": "H3",
+            "text": "Personalize a sua área",
+            "chrome": true,
+            "fs": 16,
+            "top": 226,
+            "bottom": 247,
+            "h": 21,
+            "w": 198
+          },
+          {
+            "tag": "H2",
+            "text": "ÁREA DE LEITOR",
+            "chrome": true,
+            "fs": 13,
+            "top": 338,
+            "bottom": 365,
+            "h": 27,
+            "w": 347
+          },
+          {
+            "tag": "H2",
+            "text": "FALE CONNOSCO",
+            "chrome": true,
+            "fs": 13,
+            "top": 611,
+            "bottom": 638,
+            "h": 27,
+            "w": 347
+          },
+          {
+            "tag": "H1",
+            "text": "DESTAQUES",
+            "chrome": true,
+            "fs": 16,
+            "top": 511,
+            "bottom": 512,
+            "h": 1,
+            "w": 1
+          },
+          {
+            "tag": "H2",
+            "text": "Influenciadores que promovem casinos ilegais ou músicas misóginas voltam às escolas",
+            "chrome": false,
+            "fs": 30,
+            "top": 501,
+            "bottom": 699,
+            "h": 198,
+            "w": 243
+          },
+          {
+            "tag": "H3",
+            "text": "Ministério da Educação não divulga estado dos inquéritos ao caso dos influenciadores",
+            "chrome": false,
+            "fs": 14,
+            "top": 886,
+            "bottom": 938,
+            "h": 53,
+            "w": 217
+          },
+          {
+            "tag": "H2",
+            "text": "50 anos de eleições autárquicas: filhos do poder local",
+            "chrome": false,
+            "fs": 27,
+            "top": 978,
+            "bottom": 1040,
+            "h": 62,
+            "w": 496
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--bf-widget block--bf-widget-9   editor",
+            "heading": "DESTAQUES",
+            "top": 501,
+            "bottom": 1563,
+            "h": 1062,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ae-widget-ads block--ae-widget-ads-4 ",
+            "heading": "DESTAQUES",
+            "top": 1628,
+            "bottom": 2350,
+            "h": 722,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "video-caroussel-1046825",
+            "cls": "block-std new-container-std",
+            "heading": "VÍDEOS",
+            "top": 2397,
+            "bottom": 2898,
+            "h": 502,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ae block--ae-5 new-container with-tit",
+            "heading": "MAGAZINE",
+            "top": 3006,
+            "bottom": 3609,
+            "h": 602,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ae-cta block--ae-cta-8 new-container ",
+            "heading": "DESTAQUES",
+            "top": 3667,
+            "bottom": 4418,
+            "h": 752,
+            "w": 1024
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "slider-2 slider-styles tiny-slideshow",
+            "heading": "",
+            "top": 4482,
+            "bottom": 4682,
+            "h": 200,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--be block--be-6 new-container with-tit",
+            "heading": "FIM-DE-SEMANA",
+            "top": 4773,
+            "bottom": 5422,
+            "h": 649,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-4 new-container ",
+            "heading": "ENTER",
+            "top": 5480,
+            "bottom": 5832,
+            "h": 352,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--brands block--brands-5 new-container ",
+            "heading": "AZUL",
+            "top": 5872,
+            "bottom": 6602,
+            "h": 729,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce block--ce-6 new-container with-tit",
+            "heading": "CRÍTICAS ÍPSILON",
+            "top": 6660,
+            "bottom": 7148,
+            "h": 488,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--horizontal-list block--horizontal-lis",
+            "heading": "JOGOS",
+            "top": 7206,
+            "bottom": 7440,
+            "h": 234,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-5 new-container ",
+            "heading": "FUTEBOL",
+            "top": 7498,
+            "bottom": 7855,
+            "h": 357,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--be block--be-6 new-container with-tit",
+            "heading": "PODCASTS",
+            "top": 7913,
+            "bottom": 8643,
+            "h": 730,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--af block--af-3 new-container with-tit",
+            "heading": "ACAMPADAS",
+            "top": 8701,
+            "bottom": 9138,
+            "h": 436,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-5 new-container ",
+            "heading": "QUEM MATOU ROSALINA?",
+            "top": 9196,
+            "bottom": 9512,
+            "h": 317,
+            "w": 1024
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "slider-1 slider-styles tiny-slideshow",
+            "heading": "",
+            "top": 9576,
+            "bottom": 9776,
+            "h": 200,
+            "w": 1280
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce-cta block--ce-cta-5 new-container ",
+            "heading": "MAIS NOTÍCIAS",
+            "top": 9867,
+            "bottom": 10206,
+            "h": 339,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--af block--af-4 new-container with-tit",
+            "heading": "INTERACTIVOS",
+            "top": 10264,
+            "bottom": 10700,
+            "h": 436,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ad-unit block--ad-unit-8 new-containe",
+            "heading": "ESCOLHA DOS EDITORES",
+            "top": 10758,
+            "bottom": 11575,
+            "h": 817,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--categories-cta block--categories-cta-",
+            "heading": "POLÍTICA",
+            "top": 11615,
+            "bottom": 13001,
+            "h": 1386,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce block--ce-10 new-container with-ti",
+            "heading": "CONHEÇA O PÚBLICO",
+            "top": 13059,
+            "bottom": 13745,
+            "h": 686,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--ce block--ce-6 new-container with-tit",
+            "heading": "ESTÚDIO P",
+            "top": 13803,
+            "bottom": 14229,
+            "h": 426,
+            "w": 1024
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "cls": "block block--category block--category-6 new-contai",
+            "heading": "PÚBLICO IMOBILIÁRIO",
+            "top": 14287,
+            "bottom": 14797,
+            "h": 509,
+            "w": 1024
+          }
+        ],
+        "images_total": 174,
+        "images_visible": 91,
+        "images_first_screen": 4,
+        "images_lazy": 48,
+        "time_elements": 1,
+        "time_newest_samples": [
+          "06 de dezembro de 2026"
+        ],
+        "freshness_phrases": [
+          "de fiabilidade científica. Tiago Ramalho Notre Salut, Paper Tiger, La Gradiva: ",
+          "a” na Europa Sérgio Magno e Tiago Orato (edição) DESTAQUES “Não soltou nenhum su",
+          "ão desenhadas para o clima de hoje Marta Loureiro Como a CP se desmentiu a si pr",
+          "ão desenhadas para o clima de hoje Combustíveis rodoviários vão ter de ser 28% r",
+          "Sporting ateou o incêndio e apagou as chamas Marco Vaza PODCASTS Hoje Soundbit",
+          "as chamas Marco Vaza PODCASTS Hoje Soundbite Diplomatas Na Terra dos Cacos",
+          "rado Coelho, Vasco Câmara e Tiago Orato (edição de som) Governo não descansa enq",
+          "na Pereira, Ruben Martins e Tiago Orato (edição de som) Bacalhau a preço de luxo",
+          "Natal? Sara de Melo Rocha e Tiago Orato (edição de som) Cultas e Vinho Verde com",
+          "uilo de bacalhau graúdo custa hoje 22,42 euros, mais 34,1% do que no Natal de 20",
+          "ão desenhadas para o clima de hoje Ricardo Marques, o presidente da junta que se",
+          "alaysia Airlines desaparecido há 12 anos vão ser retomadas Riad Seif (1946-2026)"
+        ],
+        "nav_links": 62,
+        "links_total": 773,
+        "videos": [
+          {
+            "tag": "video",
+            "src": "https://player.vimeo.com/progressive_redirect/playback/1252929216/rendition/360p",
+            "top": 2447,
+            "bottom": 2795,
+            "h": 348,
+            "w": 232
+          },
+          {
+            "tag": "video",
+            "src": "https://static.publico.pt/s3/videos/2026/12/1849281-loopcorodevozes_comprimidomp",
+            "top": 8748,
+            "bottom": 9027,
+            "h": 279,
+            "w": 496
+          },
+          {
+            "tag": "video",
+            "src": "https://static.publico.pt/s3/videos/2026/12/27244-videocabaz_natalmp4.mp4",
+            "top": 10310,
+            "bottom": 10589,
+            "h": 279,
+            "w": 496
+          }
+        ],
+        "overlays": [
+          {
+            "tag": "ad-placement",
+            "id": "pubHorz0",
+            "cls": "pubHorz",
+            "text": "",
+            "top": 0,
+            "bottom": 291,
+            "h": 291,
+            "w": 1280
+          }
+        ],
+        "consent_hints": [
+          "cookies"
+        ],
+        "paywall_hints": [
+          "assine"
+        ],
+        "text_chars": 18643
+      }
+    }
+  },
+  "notes": []
+}

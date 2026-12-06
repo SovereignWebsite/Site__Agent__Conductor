@@ -1,0 +1,30 @@
+{
+ "site": "Diário do Alentejo",
+ "url": "https://www.diariodoalentejo.pt/",
+ "kind": "Portuguese regional weekly (Alentejo)",
+ "access": "open",
+ "consent_wall": false,
+ "paywall": false,
+ "top_advert_px": 0,
+ "region_served": "Portuguese",
+ "what_reader_sees": "A red masthead with Assinatura and sign-in, a black nav row, a grey section nav (two rows on desktop), then an \"Em destaque\" slider with a photograph and the headline over it, then a banner advert and a grid of dated news cards. A round red bell (push-notification prompt) floats over the left of the page.",
+ "freshness_visible": "Every card shows its date and time (\"06 dezembro 2026 08:00\"), and the lead slide too (\"04 dezembro 2026 08:00\"). \"Notícias mais lidas\" lists dates as well.",
+ "checked": {
+  "390": {
+   "chrome_px": 100,
+   "lead_top_px": 433,
+   "first_picture_top_px": 138,
+   "overlay": false
+  },
+  "1280": {
+   "chrome_px": 210,
+   "lead_top_px": 576,
+   "first_picture_top_px": 238,
+   "overlay": false
+  }
+ },
+ "notes": "At capture five of the first six news cards showed a grey picture placeholder (images load as the reader scrolls, so this is what a reader who has not scrolled sees). The site is a weekly, and dates the cards by publishing day, which is how a weekly can look current. The 1 Dec comparison had no regional weekly; this is the Alentejo paper, the region of the current PrompTugal lead.",
+ "slug": "diario-do-alentejo",
+ "reached": true,
+ "minor_overlays": "A round red notification bell floats at the left edge."
+}

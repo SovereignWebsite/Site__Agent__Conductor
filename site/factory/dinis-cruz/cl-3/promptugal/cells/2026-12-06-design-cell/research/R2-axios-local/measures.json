@@ -1,0 +1,202 @@
+{
+  "url": "https://www.axios.com/local",
+  "label": "axios-local",
+  "captured_utc": "2026-12-06T12:53:34.631Z",
+  "views": {
+    "390": {
+      "http_status": 403,
+      "error": null,
+      "dom_content_loaded_ms": 371,
+      "load_event_ms": 1158,
+      "requests": 15,
+      "bytes_transferred_approx": 3977314,
+      "kb": 3884,
+      "kb_by_type": {
+        "document": 649,
+        "script": 703,
+        "xhr": 2531,
+        "fetch": 0,
+        "image": 1
+      },
+      "measures": {
+        "title": "Just a moment...",
+        "lang": "en-us",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page_height_px": 844,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 0,
+        "chrome_bars": [],
+        "chrome_share_of_first_screen_pct": 0,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Performing security verification",
+          "chrome": false,
+          "fs": 24,
+          "top": 236,
+          "bottom": 296,
+          "h": 60,
+          "w": 358
+        },
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "www.axios.com",
+          "chrome": false,
+          "fs": 40,
+          "top": 128,
+          "bottom": 228,
+          "h": 100,
+          "w": 302
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "www.axios.com",
+            "chrome": false,
+            "fs": 40,
+            "top": 128,
+            "bottom": 228,
+            "h": 100,
+            "w": 302
+          },
+          {
+            "tag": "H2",
+            "text": "Performing security verification",
+            "chrome": false,
+            "fs": 24,
+            "top": 236,
+            "bottom": 296,
+            "h": 60,
+            "w": 358
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "main-content",
+            "heading": "www.axios.com",
+            "top": 128,
+            "bottom": 476,
+            "h": 348,
+            "w": 390
+          }
+        ],
+        "images_total": 1,
+        "images_visible": 1,
+        "images_first_screen": 1,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 0,
+        "links_total": 2,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 261
+      }
+    },
+    "1280": {
+      "http_status": 403,
+      "error": null,
+      "dom_content_loaded_ms": 146,
+      "load_event_ms": 460,
+      "requests": 15,
+      "bytes_transferred_approx": 3999376,
+      "kb": 3906,
+      "kb_by_type": {
+        "document": 620,
+        "script": 705,
+        "xhr": 2580,
+        "fetch": 0,
+        "image": 1
+      },
+      "measures": {
+        "title": "Just a moment...",
+        "lang": "en-us",
+        "viewport": {
+          "w": 1280,
+          "h": 800
+        },
+        "page_height_px": 800,
+        "page_height_screens": 1,
+        "chrome_bottom_px": 0,
+        "chrome_bars": [],
+        "chrome_share_of_first_screen_pct": 0,
+        "lead_story": {
+          "tag": "H2",
+          "text": "Performing security verification",
+          "chrome": false,
+          "fs": 24,
+          "top": 186,
+          "bottom": 216,
+          "h": 30,
+          "w": 896
+        },
+        "first_section_heading": {
+          "tag": "H1",
+          "text": "www.axios.com",
+          "chrome": false,
+          "fs": 40,
+          "top": 128,
+          "bottom": 178,
+          "h": 50,
+          "w": 309
+        },
+        "headings_first10": [
+          {
+            "tag": "H1",
+            "text": "www.axios.com",
+            "chrome": false,
+            "fs": 40,
+            "top": 128,
+            "bottom": 178,
+            "h": 50,
+            "w": 309
+          },
+          {
+            "tag": "H2",
+            "text": "Performing security verification",
+            "chrome": false,
+            "fs": 24,
+            "top": 186,
+            "bottom": 216,
+            "h": 30,
+            "w": 896
+          }
+        ],
+        "blocks": [
+          {
+            "tag": "div",
+            "id": "",
+            "cls": "main-content",
+            "heading": "www.axios.com",
+            "top": 128,
+            "bottom": 372,
+            "h": 244,
+            "w": 960
+          }
+        ],
+        "images_total": 1,
+        "images_visible": 1,
+        "images_first_screen": 1,
+        "images_lazy": 0,
+        "time_elements": 0,
+        "time_newest_samples": [],
+        "freshness_phrases": [],
+        "nav_links": 0,
+        "links_total": 2,
+        "videos": [],
+        "overlays": [],
+        "consent_hints": [],
+        "paywall_hints": [],
+        "text_chars": 261
+      }
+    }
+  },
+  "notes": []
+}
