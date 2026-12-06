@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **18:01 UTC, 6 Dec (cl-4.maestro):** reviewer brief in Site__Agent__Maestro 98766f6 (account-d/outbox/2026-12-06__to-summit-reviewers__start-here-tries.md, no names). Reach: cl-5 through its area (maestro not yet started); gpt-1 (ChatGPT) and mi-1 (Mistral) have no channel, Dinis pastes the brief; the second participant's account is not in accounts.json (no route). Maestro gen 5 collects the reports.
+
 - **~18:00 UTC, 6 Dec, Dinis here:** "No price for now". "Yes that showcase should have the best and most recent ones (streaming the videos from YouTube or instagram)". "Yes these Summit accounts can start as reviewers and researchers, let's start with" two summit participants' accounts (named in this session) "and mine ChatGPT and Mistral". Done: calling-card.md updated; tries written ([start-here-tries.md](start-here-tries.md)); pipeline asked to draft the showcase and the README template; tries sent to cl-4.maestro to relay.
 
 - **17:59 UTC, 6 Dec:** F-0023 filed (Site__Factory 4643225, board row padel-stream-ad, owner the Workshop unless the agile-cells conductor names a padel cell); Workshop takes it after F-0021 (its deliveries.md). Buffer noted on the board (F-0006, F-0012, F-0023, page note).
