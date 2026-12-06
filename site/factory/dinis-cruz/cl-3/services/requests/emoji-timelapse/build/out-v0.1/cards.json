@@ -1,0 +1,94 @@
+[
+ {
+  "card": 1,
+  "source_time": 6.5,
+  "source_time_clock": "0:06",
+  "row_title_read": "cl-3.maestro@dinis (gen 6)",
+  "row_y_source_px": 1388,
+  "emojis": [
+   {
+    "emoji": "🟡",
+    "meaning": "Health: needs Dinis in this session"
+   },
+   {
+    "emoji": "🙋",
+    "meaning": "Activity: needs Dinis in this session"
+   },
+   {
+    "emoji": "📬",
+    "meaning": "An answer Dinis has not seen yet"
+   },
+   {
+    "emoji": "🎼",
+    "meaning": "Role: maestro"
+   }
+  ]
+ },
+ {
+  "card": 2,
+  "source_time": 27.5,
+  "source_time_clock": "0:27",
+  "row_title_read": "cl-3.abp@dinis (gen 2)",
+  "row_y_source_px": 2240,
+  "emojis": [
+   {
+    "emoji": "🟣",
+    "meaning": "Health: onboarding"
+   },
+   {
+    "emoji": "⏳",
+    "meaning": "Activity: waiting on an agent or on Dinis"
+   },
+   {
+    "emoji": "🪪",
+    "meaning": "Licensed: passed the licence round"
+   }
+  ]
+ },
+ {
+  "card": 3,
+  "source_time": 66.5,
+  "source_time_clock": "1:06",
+  "row_title_read": "cl-3.jml@dinis (gen 2)",
+  "row_y_source_px": 1601,
+  "emojis": [
+   {
+    "emoji": "🟢",
+    "meaning": "Health: healthy"
+   },
+   {
+    "emoji": "⏳",
+    "meaning": "Activity: waiting on an agent or on Dinis"
+   },
+   {
+    "emoji": "♻️",
+    "meaning": "Recycling soon: context getting full"
+   },
+   {
+    "emoji": "🪪",
+    "meaning": "Licensed: passed the licence round"
+   }
+  ]
+ },
+ {
+  "card": 4,
+  "source_time": 105.5,
+  "source_time_clock": "1:45",
+  "row_title_read": "cl-3.conductor@dinis (gen 6)",
+  "row_y_source_px": 1388,
+  "emojis": [
+   {
+    "emoji": "🟢",
+    "meaning": "Health: healthy"
+   },
+   {
+    "emoji": "⏳",
+    "meaning": "Activity: waiting on an agent or on Dinis"
+   },
+   {
+    "emoji": "🧭",
+    "meaning": "Role: conductor"
+   }
+  ]
+ }
+]
