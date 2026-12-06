@@ -1,0 +1,82 @@
+{
+  "schema": "agent-setup/1 (draft, per Site__Agent__Maestro account-c/license-to-operate.md)",
+  "agent": "cl-3.services.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
+  "generation": 1,
+  "account": "cl-3 (account C)",
+  "model": "opus",
+  "parent": {
+    "agent": "cl-3.maestro@dinis (gen 5)",
+    "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"
+  },
+  "started": "2026-12-06T12:30Z",
+  "basis": "Task T-003 (Site__Agent__Maestro site/factory/dinis-cruz/account-c/asks/2026-12-06__T-003__cl-3-services-conductor.md), approved by Dinis Cruz in cl-3.maestro gen 5's session ~12:25 UTC 6 Dec 2026 (\"yes, approve T-003 and start the services conductor\")",
+  "lane": "Account C counterpart of cl-4.services.conductor for the Factory (SovereignWeb-Site/Site__Factory). Once licensed: delivery lead for F-0016 (streaming comedy movies video); plans, but does not start without Dinis's yes, the agents that will build https://sovereignweb.site/ and improve https://agents.sovereignweb.site/.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-4.services.conductor@dinis (https://claude.ai/code/session_015gaHdb3HmLGC89s6FhSJmR), through Site__Agent__Maestro outboxes and the vault lanes",
+    "cl-4.maestro",
+    "cl-3.maestro@dinis (send_message, same account)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-3/services/",
+    "access": "push (attached 6 Dec ~12:33 UTC; key commit 7777e17 pushed)",
+    "why_not_site_agent": "Shared home for every conductor; the set-up file lives in this agent's area."
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "branch": "dev",
+      "role": "the Factory: requests, board, deliveries",
+      "access": "read (session source); push REFUSED (push_denied for account C)",
+      "push_needed": true,
+      "why": "key file under keys/, own team area, F-0016 request folder"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "account C control centre, asks, licence, outboxes",
+      "access": "read (shallow clone)",
+      "push_needed": false
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__CRM__Design-Agencies",
+      "branch": "dev",
+      "role": "vault lanes (docs/lane-mvp.md) for reports to cl-4",
+      "access": "not yet read",
+      "push_needed": "to be confirmed"
+    }
+  ],
+  "planned_repositories": [
+    {
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0016-Streaming-Comedy-Movies (name as in the brief; board naming is Site__Delivery__F-NNNN__<Name>)",
+      "role": "F-0016 delivery repository",
+      "status": "needs Dinis's yes"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-3.services.conductor.json",
+    "commit": "7777e17",
+    "fingerprint": "sha256:13c66ba5ec457984",
+    "signing_fingerprint": "sha256:e25107a52f898e9f",
+    "factory_copy": "keys/cl-3.services.conductor.json committed locally in Site__Factory (44ae8f8), push refused (see blockers)"
+  },
+  "wake": "none of its own; woken by Dinis or messages from cl-3.maestro",
+  "recycle_at_tokens": 375000,
+  "budget": {
+    "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
+    "paid_tools": "none; no paid runs (quote first), new sessions, sign-offs, delivery repositories or outreach without Dinis's yes in this session",
+    "cost_reporting": "a cost line in now.md at each update (tokens used as get_session reports)"
+  },
+  "blockers": [
+    {
+      "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 waits locally",
+      "who": "Dinis (GitHub access for account C on the SovereignWeb-Site organisation) or cl-4.services.conductor to carry the key file",
+      "since": "2026-12-06T12:32Z"
+    }
+  ],
+  "licence": "not yet issued (round: cl-3.jml, cl-3.abp, cl-3.security-accountant)",
+  "updated": "2026-12-06T12:32Z"
+}

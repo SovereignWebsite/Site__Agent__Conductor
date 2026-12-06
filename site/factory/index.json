@@ -168,6 +168,12 @@
           "account": "cl-3",
           "project": "PrompTugal (account C counterpart of cl-6.editor; design cell)",
           "path": "/factory/dinis-cruz/cl-3/promptugal/agent.json"
+        },
+        {
+          "agent": "cl-3.services.conductor@dinis",
+          "account": "cl-3",
+          "project": "The Factory of services (account C counterpart of cl-4.services.conductor)",
+          "path": "/factory/dinis-cruz/cl-3/services/agent.json"
         }
       ]
     }
