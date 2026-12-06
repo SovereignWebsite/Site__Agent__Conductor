@@ -20,13 +20,13 @@
     "commit": "7777e17",
     "fingerprint": "sha256:13c66ba5ec457984",
     "signing_fingerprint": "sha256:e25107a52f898e9f",
-    "factory_copy": "keys/cl-3.services.conductor.json committed locally in Site__Factory (44ae8f8), push refused (see blockers)"
+    "factory_copy": "44ae8f8, local branch hold/cl-3.services.conductor-key, unpushed"
   },
   "state": "🟣 setting up; awaiting the licence round",
   "waiting_on": [
     {
-      "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 waits locally",
-      "who": "Dinis (GitHub access for account C on the SovereignWeb-Site organisation) or cl-4.services.conductor to carry the key file",
+      "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",
+      "who": "cl-3.maestro, through account C's decisions agent first, then Dinis (JML C1). No key file routed through another account's agent without Dinis's yes.",
       "since": "2026-12-06T12:32Z"
     },
     {
@@ -36,5 +36,5 @@
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/services/setup.json",
-  "updated": "2026-12-06T12:32Z"
+  "updated": "2026-12-06T12:37Z"
 }

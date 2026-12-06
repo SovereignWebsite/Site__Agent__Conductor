@@ -12,7 +12,11 @@
   "basis": {
     "words": "yes, approve T-003 and start the services conductor",
     "where": "cl-3.maestro gen 5's session (session_01Kw9UwBagytrbQ7memd2piK); task T-003 at Site__Agent__Maestro site/factory/dinis-cruz/account-c/asks/2026-12-06__T-003__cl-3-services-conductor.md",
-    "when": "2026-12-06 ~12:25 UTC"
+    "when": "2026-12-06 ~12:25 UTC",
+    "sites_part": {
+      "words": "let's also try this on the agents that the conductor will start to setup https://sovereignweb.site/ and http://agents.sovereignweb.site/",
+      "where_when": "typed by Dinis Cruz in cl-3.maestro gen 5's session (session_01Kw9UwBagytrbQ7memd2piK), ~12:25 UTC 6 Dec 2026, relayed verbatim by cl-3.maestro"
+    }
   },
   "lane": "Account C counterpart of cl-4.services.conductor for the Factory (SovereignWeb-Site/Site__Factory). Once licensed: delivery lead for F-0016 (streaming comedy movies video); plans, but does not start without Dinis's yes, the agents that will build https://sovereignweb.site/ and improve https://agents.sovereignweb.site/.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -37,7 +41,7 @@
       "access": "read (session source); push REFUSED (push_denied for account C)",
       "push_needed": true,
       "why": "key file under keys/, own team area, F-0016 request folder",
-      "checked": "2026-12-06T12:34Z (push refused, gate push_denied; local commit 44ae8f8 unpushed)"
+      "checked": "2026-12-06T12:37Z (push refused, push_denied; key commit 44ae8f8 parked locally; nothing else committed there until the key is in the Factory's keys)"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Maestro",
@@ -51,9 +55,10 @@
       "repo": "SovereignWebsite/AgileCell__CRM__Design-Agencies",
       "branch": "dev",
       "role": "vault lanes (docs/lane-mvp.md) for reports to cl-4",
-      "access": "not yet read",
-      "push_needed": "to be confirmed",
-      "checked": "2026-12-06T12:34Z"
+      "access": "read (shallow clone)",
+      "push_needed": false,
+      "checked": "2026-12-06T12:37Z (not yet cloned)",
+      "why": "vault lanes are read by clone and written through the vault (docs/lane-mvp.md); no push needed"
     }
   ],
   "planned_repositories": [
@@ -68,18 +73,19 @@
     "commit": "7777e17",
     "fingerprint": "sha256:13c66ba5ec457984",
     "signing_fingerprint": "sha256:e25107a52f898e9f",
-    "factory_copy": "keys/cl-3.services.conductor.json committed locally in Site__Factory (44ae8f8), push refused (see blockers)"
+    "factory_copy": "44ae8f8, local branch hold/cl-3.services.conductor-key, unpushed"
   },
   "wake": "none of its own; woken by Dinis or messages from cl-3.maestro",
   "budget": {
     "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
     "paid_tools": "none; no paid runs (quote first), new sessions, sign-offs, delivery repositories or outreach without Dinis's yes in this session",
-    "cost_line": "a cost line in now.md at each update (tokens used as get_session reports)"
+    "cost_line": "now.md",
+    "quotes": "F-0016: a quote (service, generations, price basis, who pays) to Dinis before any run. New sessions for the sites: a quote from this account's get_session figures before planning them."
   },
   "blockers": [
     {
-      "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 waits locally",
-      "who": "Dinis (GitHub access for account C on the SovereignWeb-Site organisation) or cl-4.services.conductor to carry the key file",
+      "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",
+      "who": "cl-3.maestro, through account C's decisions agent first, then Dinis (JML C1). No key file routed through another account's agent without Dinis's yes.",
       "since": "2026-12-06T12:32Z"
     }
   ],
@@ -91,13 +97,26 @@
   "started_at": "2026-12-06T12:30Z",
   "title": "🟣 ▶️ 🏭 cl-3.services.conductor@dinis (gen 1)",
   "recycle": {
-    "mark": 375000,
+    "mark": 250000,
     "recycle_by": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis"
   },
-  "updated_at": "2026-12-06T12:34Z",
+  "updated_at": "2026-12-06T12:37Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to Site__Agent__Conductor dev)"
+    ],
+    "not_used": [
+      "AWS",
+      "OpenRouter",
+      "Mistral",
+      "gcloud",
+      "SG/Send"
+    ],
+    "note": "the shared account C environment holds these; least access is for cl-3.maestro, cl-3.decisions, then Dinis"
   }
 }
