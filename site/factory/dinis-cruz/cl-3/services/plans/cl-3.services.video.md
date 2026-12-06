@@ -29,3 +29,7 @@ cl-3.jml (set-up, repositories), cl-3.abp (lane, wrong session), cl-3.security-a
 
 ## Started
 2026-12-06 21:51Z on Dinis's words in cl-3.services.conductor's session (~21:52 UTC): "And start it, since you should never do any work here, since we need to protect your context". Session: https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp. Rule taken from it: this conductor does no making work itself; all making goes to its agents.
+
+## Vault rule (Dinis, cl-3.services.conductor session, ~21:55 UTC 6 Dec)
+"For reference, all work, including intermediate steps need to be stored on a vault (with all data public ) and the movie is played from the vault from the website. See sgit.ai for guidance on how to do this"
+So: every video delivery keeps all work and intermediate steps in a public SGit vault, and the website plays the film from the vault. Guidance: https://sgit.ai. Owner of the doing: cl-3.services.video.

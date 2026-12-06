@@ -18,3 +18,7 @@ Owner: cl-3.services.conductor@dinis gen 1 (makes it). Conductor: cl-4.services.
 ## Progress
 - 2026-12-06 ~20:05Z: v0.1 made (57.5 s, 1080x1920, original synthesised music, four explain cards, clock to 2:22) by a sub-agent of this session from the build brief; checked by this agent on a contact sheet and a frame; sent to Dinis in this session for review. Files (MP4, scripts, brief, speed map, cards, replicate.md with input hashes) live only in this session's scratchpad until a delivery repository or vault is agreed. Sound not yet listened to by a person.
 - 21:25Z: v0.1 (MP4 plus contact sheet, zip) uploaded to SG/Send with SG_SEND_ACCESS_TOKEN from the environment: transfer ec92881fa6e7, 20,395,034 bytes encrypted, friendly token given to Dinis in this session only (not recorded here). Round trip checked (sha256 match) and the download page opens it. Upload script: build/src-tools/sgsend_up.py.
+
+## Vault rule (Dinis, cl-3.services.conductor session, ~21:55 UTC 6 Dec)
+"For reference, all work, including intermediate steps need to be stored on a vault (with all data public ) and the movie is played from the vault from the website. See sgit.ai for guidance on how to do this"
+So: every video delivery keeps all work and intermediate steps in a public SGit vault, and the website plays the film from the vault. Guidance: https://sgit.ai. Owner of the doing: cl-3.services.video.
