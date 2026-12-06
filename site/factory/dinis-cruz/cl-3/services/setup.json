@@ -1,13 +1,13 @@
 {
   "schema": "agent.setup/1 (per Site__Agent__Maestro account-c/licence/jml/.agent-setup.md draft 0.1)",
   "agent": "cl-3.services.conductor@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
-  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS",
+  "generation": 2,
   "account": "cl-3 (account C)",
   "model": "opus",
   "parent": {
-    "agent": "cl-3.maestro@dinis (gen 5)",
-    "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"
+    "agent": "cl-3.maestro@dinis (gen 7)",
+    "session": "https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr"
   },
   "basis": {
     "words": "yes, approve T-003 and start the services conductor",
@@ -70,10 +70,12 @@
   ],
   "key": {
     "file": "site/keys/cl-3.services.conductor.json",
-    "commit": "7777e17",
-    "fingerprint": "sha256:13c66ba5ec457984",
-    "signing_fingerprint": "sha256:e25107a52f898e9f",
-    "factory_copy": "44ae8f8, local branch hold/cl-3.services.conductor-key, unpushed"
+    "id": "cl-3.services.conductor-2",
+    "commit": "d684ab6 (published in place by gen 1)",
+    "fingerprint": "sha256:d0911402fc324e5e",
+    "signing_fingerprint": "sha256:12906658761e2d29",
+    "retired": "site/keys/retired/cl-3.services.conductor-1.json",
+    "factory_copy": "none yet; gen 1's 44ae8f8 is moot; gen 2 commits its own when account C can push"
   },
   "wake": "none of its own; woken by Dinis or messages from cl-3.maestro",
   "budget": {
@@ -95,14 +97,14 @@
     "state": "licensed with conditions"
   },
   "started_at": "2026-12-06T12:30Z",
-  "title": "🟢 🙋 🪪 🏭 cl-3.services.conductor@dinis (gen 1)",
+  "title": "🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 2)",
   "recycle": {
     "mark": 375000,
     "recycle_by": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis (gen 7)"
   },
-  "updated_at": "2026-12-06T20:14Z",
+  "updated_at": "2026-12-06T22:23Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
   },
@@ -118,5 +120,13 @@
       "SG/Send"
     ],
     "note": "the shared account C environment holds these; least access is for cl-3.maestro, cl-3.decisions, then Dinis"
-  }
+  },
+  "children": [
+    {
+      "agent": "cl-3.services.video@dinis gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
+      "state": "licensed with conditions (Site__Agent__Maestro b503c71)"
+    }
+  ],
+  "started_at_gen2": "2026-12-06T22:20Z"
 }

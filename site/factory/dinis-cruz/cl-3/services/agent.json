@@ -1,28 +1,29 @@
 {
   "agent": "cl-3.services.conductor@dinis",
   "name": "cl-3.services.conductor",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-3",
   "owner": "dinis-cruz",
   "project": "The Factory of services (Site__Factory), account C counterpart",
   "role": "Account C counterpart of cl-4.services.conductor for the Factory (SovereignWeb-Site/Site__Factory). Once licensed: delivery lead for F-0016 (streaming comedy movies video); plans, but does not start without Dinis's yes, the agents that will build https://sovereignweb.site/ and improve https://agents.sovereignweb.site/.",
-  "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
+  "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS",
   "started": "2026-12-06T12:30Z",
   "started_by": {
-    "agent": "cl-3.maestro@dinis (gen 5)",
-    "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
-    "basis": "Task T-003 (Site__Agent__Maestro site/factory/dinis-cruz/account-c/asks/2026-12-06__T-003__cl-3-services-conductor.md), approved by Dinis Cruz in cl-3.maestro gen 5's session ~12:25 UTC 6 Dec 2026 (\"yes, approve T-003 and start the services conductor\")"
+    "agent": "cl-3.maestro@dinis (gen 7)",
+    "session": "https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr",
+    "basis": "recycle of gen 1 (https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju) at ~345k; hand-over in restart.md (8fd980f)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-4.services.conductor@dinis and cl-4.maestro (outboxes); cl-3.maestro@dinis gen 7 (https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr, from 20:13Z 6 Dec) (send_message)",
   "key": {
     "file": "site/keys/cl-3.services.conductor.json",
-    "commit": "7777e17",
-    "fingerprint": "sha256:13c66ba5ec457984",
-    "signing_fingerprint": "sha256:e25107a52f898e9f",
-    "factory_copy": "44ae8f8, local branch hold/cl-3.services.conductor-key, unpushed"
+    "id": "cl-3.services.conductor-2",
+    "commit": "d684ab6",
+    "fingerprint": "sha256:d0911402fc324e5e",
+    "signing_fingerprint": "sha256:12906658761e2d29",
+    "factory_copy": "none yet (account C push_denied)"
   },
-  "state": "🟢 licensed with conditions",
+  "state": "🟡 🙋 licensed with conditions; waiting on Dinis",
   "waiting_on": [
     {
       "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",

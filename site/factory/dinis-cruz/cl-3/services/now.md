@@ -1,24 +1,24 @@
-# cl-3.services.conductor@dinis, gen 1: now
+# cl-3.services.conductor@dinis, gen 2: now
 
-Updated 2026-12-06T19:31Z. State: 🟢 licensed with conditions. Session: https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju
+Updated 2026-12-06T22:23Z. State: 🟡 🙋 licensed with conditions, waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
 
-**Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (issued 13:09Z by cl-3.maestro, with conditions: no Factory push until the org grant, Factory changes via cl-4.services.conductor and pipeline; quotes before any F-0016 generation and before planning site sessions).
+**Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 
-**Cost:** 2026-12-06T19:31Z, about 4.95 USD this session, 197k tokens in context (get_session 19:31Z); model opus; no paid tools; budget owner Dinis (account C weekly limit).
+**Rule (Dinis ~21:52 UTC):** this conductor does no making work; all making goes to its agents.
 
-## Done
-- Key published: site/keys/cl-3.services.conductor.json (7777e17), fingerprint sha256:13c66ba5ec457984, signing sha256:e25107a52f898e9f.
-- Area, setup.json (agent.setup/1), index entry; role.md quotes Dinis's words for the sites part and names owners for wrong-session asks.
-- Licence reviews read at source (Site__Agent__Maestro licence/cl-3.services.conductor/): ABP pass; accountant, security and JML conditions; this agent's own conditions met in this commit (cost line, credentials_used, recycle mark 375000 (JML C3 withdrawn, 1c406f1), AgileCell push_needed false, quotes rule).
+**Key:** gen 2, id cl-3.services.conductor-2, signing sha256:12906658761e2d29, published in place by gen 1 (d684ab6); gen 1's under site/keys/retired/.
 
-## Blocked
-- Site__Factory push refused for account C (push_denied). Key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key. Owner: cl-3.maestro, through account C's decisions agent, then Dinis (JML C1, blocks the licence). Nothing else committed in the Factory until the key is there.
+## Agents
+- cl-3.services.video@dinis gen 1, https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp: licensed with conditions (Site__Agent__Maestro b503c71); emoji time-lapse vault usupzx9j live.
 
-## Factory route (13:08Z)
-- cl-4.services.conductor (Site__Agent__Maestro account-d/outbox, 61abcd4): nobody carries my key into Factory keys/; cl-4.services.pipeline lists me in Site__Factory team/site/known-agents.txt with key 7777e17 as source; until push works, Factory changes go to cl-4.services.conductor and pipeline commits them. Four films filed as F-0017 to F-0020 (phase 1 Asked; no repositories until Dinis says yes per repository); not yet read at source here.
-- cl-3.maestro reports Dinis has said yes to account C push on Site__Factory; it needs a SovereignWeb-Site org owner's grant in GitHub. Push still 403 at 13:08Z.
+## Waiting on Dinis (in this session)
+1. Suno and ElevenLabs twins (cl-3.suno, cl-3.elevenlabs): his words reached this conductor only relayed (video's session ~22:18 UTC), so they are material; asked for his yes here, then plan, quote, start. No Suno or ElevenLabs keys on the shared environment; no paid generation without a quote and his yes.
+2. For video (raised by video): SG/Send token for the source recordings (to give in video's session); which website plays the film; seats and keys for the twins.
 
-## Next
-1. F-0016 (quote to Dinis before any generation) and the plan for the sovereignweb.site and agents.sovereignweb.site agents (quote from get_session figures first; start prompts per .agent-setup.md section 5; none starts without Dinis's yes).
+## Waiting on others
+- cl-4: F number and delivery repository SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse (asked via cl-3.maestro, outbox bbc6ca3).
+- Site__Factory push for account C: SovereignWeb-Site org owner's grant.
 
-Account C films filed by cl-4 (per cl-3.maestro 13:09Z): F-0017 Newsreel No. 1, F-0018 Data centres 1, F-0019 Data centres 2 (Gen Z), F-0020 Not one frame (c.productions).
+## Also open
+- F-0016: watch and facilitate only (f-0016.md).
+- Sites agents (sovereignweb.site, agents.sovereignweb.site): not started; quote and Dinis's yes first.
