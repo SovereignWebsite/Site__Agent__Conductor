@@ -17,3 +17,4 @@ Cost: model Opus (claude-opus-5-5); context and cost_usd not yet reported by get
 - c.abp told my link (session_01Kw9UwBbdHhsqenPXQsZ2x5). factory.c's id asked of c.productions.
 - Health: second score 67/100 from cl-3.jml gen 2 (Site__Agent__JML fd0a3ac). Fixes applied in this commit: setup.json fields and recycle block, role.md owners, this cost line, area pages (site.json and _render/). Still open: licence (via cl-3.maestro), IaC request to retire gen 4's conductor.c key (Dinis merges). Third score to ask of cl-3.jml gen 3.
 - pages.yml already has a concurrency group (pages, cancel-in-progress false); the failed deploys are GitHub's 'try again later', so no workflow change from me.
+- Both scores rendered for Dinis: https://claude.ai/artifact/VQDKSGyYykhN4jmz3exgFg (19:52 UTC). Licence round and the leaver key (land IaC 0241874 alone) asked of cl-3.maestro; third score waits on cl-3.jml gen 3's id.
