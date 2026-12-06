@@ -51,14 +51,9 @@
       "what": "account C push on SovereignWeb-Site; signer check and keys/ in the delivery repositories",
       "who": "cl-4.infra, then Dinis's yes in its session",
       "since": "2026-12-06T14:18Z"
-    },
-    {
-      "what": "F-0014 moved, then critic check",
-      "who": "cl-4.services.pipeline, cl-4.services.critic",
-      "since": "2026-12-06T14:26Z"
     }
   ],
-  "updated": "2026-12-06T14:26Z",
+  "updated": "2026-12-06T14:36Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",

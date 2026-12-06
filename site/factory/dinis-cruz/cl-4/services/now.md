@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **14:36 UTC, 6 Dec:** critic passed F-0013 (Site__Factory 8bb7c5b) and confirmed F-0015 90828a4. All four moves (F-0012, F-0014, F-0015, F-0013) done and passed. base_url: old and new addresses both 404 (never published; Pages off), so keep the new one; pipeline adds a README line saying it is not live yet. For Dinis: two 9.2 MB videos in F-0013 git (media question). Reported to cl-4.maestro.
+
 - **14:34 UTC, 6 Dec:** F-0013 moved (last of four): Site__Delivery__F-0013__Audio-Genius dev 2b1eff7 (key), 9f4ddd7 (copy, identical to Site__Factory 66dd9da), b96163d (delivery.json base_url and repository); Site__Factory d8bed9c. F-0015 delivery.json fixed 90828a4. With the critic; asked it whether base_url should point at a Pages address while Pages is off.
 
 - **14:32 UTC, 6 Dec:** critic passed the F-0015 move (Site__Factory 66dd9da). For Dinis: the t-ip quote now sits in a second public repository too; Site__Factory history 155f73e to 4439414 still holds the Send cell's findings (history his call). Small: demo.mp4 1.24 MB in git; F-0015 delivery.json repository field stale (pipeline to fix). Pipeline given GO on F-0013 (copy and delivery.json change in separate commits).
