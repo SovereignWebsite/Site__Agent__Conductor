@@ -10,9 +10,12 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 
 Background: b.maestro's debrief, Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md.
 
-## Hand-over state (gen 2, 6 Dec ~14:37 UTC)
-- Key: gen 2 signing sha256:69663f70d4a4929c (Site__Agent__Conductor 022c959; Site__Factory keys/ 39da42d, both signed by gen 1). Gen 1 archived 14:23 UTC. add_repo with push for Site__Factory was refused by the auto mode check in gen 2's session; pipeline commits there.
-- Moves: all four done and passed by the critic, no history rewrite: F-0012 (critic 0f0e9c4; SIGNING.md 6a6b7c4 records two early commits signed by a container key), F-0014 (a252b29), F-0015 (66dd9da), F-0013 (8bb7c5b). F-0013 and F-0015 READMEs say base_url is not live yet.
-- Open with Dinis: F-0015 t-ip quote (now in two public repositories); media over 500 KB in git (F-0014, F-0015, F-0013); Site__Factory history 155f73e to 4439414 holds the Send cell's findings; Site__Factory__Services rename; infra c46c357, 7fcd5ea and account C push (his yes in infra's session); F-0021 maker (his yes in the Workshop delivery manager's session); F-0001 re-put after 937ca91; F-0014 v1 sign-off items.
-- F-0016: run from the ChatGPT side; cl-3.services.conductor watches; we facilitate only.
-- Cross-account replies go through cl-4.maestro (session_015gaHddmZJMh6NdK9CnGiTe).
+## Hand-over state (gen 2, 6 Dec ~23:50 UTC, context ~240k)
+- Key: gen 2 signing sha256:69663f70d4a4929c (Site__Agent__Conductor 022c959; Site__Factory keys/ 39da42d). add_repo with push for Site__Factory and gh api on SovereignWeb-Site repositories are refused in gen 2's session; pipeline commits and checks there.
+- Moves: all four done and passed (F-0012 0f0e9c4 with SIGNING.md 6a6b7c4; F-0014 a252b29; F-0015 66dd9da; F-0013 8bb7c5b). F-0013 and F-0015 READMEs say base_url is not live.
+- New deliveries, owner the Workshop (cl-4.workshop.delivery-manager session_015gaHdctMJi14GBcRWvXznj), after F-0021: F-0022 composer promo (Site__Factory 3c54825; name and relation withheld in request.json; Dinis's full words in now.md) and F-0023 padel stream ad plus padel data feed research (4643225). Each waits on Dinis's answers (listed in now.md) and his word in the delivery manager's session to start a maker.
+- Calling card (Dinis ~17:45 and ~18:00 UTC): plan calling-card.md; tries start-here-tries.md. Drafts on Site__Factory branch draft/calling-card head a94e130, critic ready (428fa9d), put to Dinis: yes to showing approved posts (F-0017 to F-0020, not signed-off deliveries), yes to merge that exact version, yes to apply the README template. No price. Posting via Buffer.
+- Reviewers (two summit participants' accounts, Dinis's ChatGPT and Mistral): brief Site__Agent__Maestro 98766f6; only cl-5 reachable (maestro not started); Dinis pastes into ChatGPT and Mistral; second participant's account not in accounts.json. cl-4.maestro gen 5 collects reports.
+- Suno: questions relayed (Site__Agent__Maestro 777c32c), no answers yet; shared queue Site__Agent__Suno site/queue/ (a2d7e6d).
+- Open with Dinis: F-0015 t-ip quote (two public repositories); media over 500 KB in git; Site__Factory history 155f73e to 4439414 (Send cell's findings); Site__Factory__Services rename; infra c46c357, 7fcd5ea, 68f1a29 (his yes in infra's session); F-0021 maker; F-0001 re-put after 937ca91; F-0014 v1 sign-off items; Instagram owner (instagram.b or instagram.c or new; posting via Buffer).
+- F-0016: run from the ChatGPT side; cl-3.services.conductor watches. Cross-account replies through cl-4.maestro (session_015gaHddmZJMh6NdK9CnGiTe, or its gen 5).
