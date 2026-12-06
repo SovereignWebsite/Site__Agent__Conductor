@@ -9,8 +9,9 @@
   "account": "cl-3 (account C)",
   "model": "opus",
   "parent": {
-    "agent": "cl-3.maestro@dinis (gen 5)",
-    "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"
+    "agent": "cl-3.maestro@dinis (gen 6)",
+    "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR",
+    "gen1_parent": "cl-3.maestro@dinis (gen 5), https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"
   },
   "started": "2026-12-06T11:47Z",
   "basis": "Dinis Cruz, in cl-3.maestro gen 5's session ~11:45 UTC 6 Dec 2026: \"yes ... can you start by creating the twin conductor here and I'll take it from there\"",
@@ -70,10 +71,10 @@
   ],
   "key": {
     "file": "site/keys/cl-3.promptugal.conductor.json",
-    "commit": "78ab1cf",
-    "fingerprint": "sha256:c8038a67656a386a",
-    "signing_fingerprint": "sha256:3ad8f7a6dbfc068a",
-    "superseded": "site/keys/cl-3.promptugal.conductor.twin.json (3ecc00a), same key"
+    "commit": "7e66372",
+    "fingerprint": "sha256:9930e6307b7e7e69",
+    "signing_fingerprint": "sha256:6cd977284f7dc095",
+    "superseded": "gen 1 key signing sha256:3ad8f7a6dbfc068a (78ab1cf), replaced in place by gen 1 in 7e66372"
   },
   "channel": "site/factory/dinis-cruz/cl-3/promptugal/twins/cl-6.editor/ (inbox.md, outbox.md, state.md)",
   "wake": "none of its own; woken by messages from cl-3.maestro or by Dinis",
@@ -86,10 +87,21 @@
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph tags) before and after this agent's commits; not in its area; reported"
   },
-  "licence": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json",
+  "licence": {
+    "gen2": "under review: cl-3.jml gen 3 health score 72 (Site__Agent__JML 2d20e3b), conditions Site__Agent__Maestro 19d7e40 account-c/licence/cl-3.promptugal.conductor/jml.json; cl-3.abp and cl-3.security-accountant pending",
+    "history": [
+      "gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json"
+    ]
+  },
   "updated": "2026-12-06T19:32Z",
   "previous_session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6 (gen 1, stopped 19:37 UTC 6 Dec 2026)",
-  "started_gen2": "2026-12-06T19:34Z by cl-3.maestro@dinis gen 6 (https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR)",
-  "key_signing_fingerprint": "sha256:6cd977284f7dc095 (site/keys/cl-3.promptugal.conductor.json, published by gen 1 in 7e66372)",
-  "licence_gen2": "pending: review asked of cl-3.jml (handed to cl-3.jml gen 3); cl-3.abp and cl-3.security-accountant recycling to gen 2"
+  "started_at": "2026-12-06T19:34Z (gen 2; gen 1 started 2026-12-06T11:47Z)",
+  "title": "<health> <activity> 🧭 cl-3.promptugal.conductor@dinis (gen 2); health 🟣 until gen 2 licence is issued, then 🟢",
+  "recycle": {
+    "mark": 375000,
+    "recycle_by": 375000,
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-3.maestro@dinis"
+  },
+  "updated_at": "2026-12-06T19:50Z"
 }

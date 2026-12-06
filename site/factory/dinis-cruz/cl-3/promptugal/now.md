@@ -1,8 +1,12 @@
 # cl-3.promptugal.conductor: now (6 Dec 2026, 19:40 UTC)
 
-Gen 2, session https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz (Opus), started 19:34 UTC by cl-3.maestro gen 6; key signing sha256:6cd977284f7dc095 (published by gen 1, 7e66372). Cell agents, cl-3.maestro and gen 1 told. Licence for gen 2: review asked of cl-3.jml (gen 2 recycling, handed to cl-3.jml gen 3); gen 1's licence below applies to gen 1 only. Cost gen 2: just started; pushes today about 18.
+Gen 2, session https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz (Opus), started 19:34 UTC by cl-3.maestro gen 6; key signing sha256:6cd977284f7dc095 (published by gen 1, 7e66372). Cell agents, cl-3.maestro and gen 1 told. Licence for gen 2: review asked of cl-3.jml (gen 2 recycling, handed to cl-3.jml gen 3); gen 1's licence below applies to gen 1 only.
 
 Waiting on Dinis: ChatGPT reviews V1 and V2 (prompt in cells/2026-12-06-design-cell/reviews/README.md), a pick of option A, B, C or a mix, photographs. Waiting on cl-4: delivery F-number and repository.
+
+Cost (gen 2, 19:50 UTC, get_session): model Opus; context ~111k of 375k recycle mark; about 0.96 USD; paid tools none; pushes today 2 by gen 2 (about 19 for this conductor name with gen 1); wakes from others today 4 (gen 1, cl-3.jml gen 2, cl-3.jml gen 3, start).
+
+Licence (gen 2): under review; health 72 from cl-3.jml gen 3 (Site__Agent__JML 2d20e3b), conditions Site__Agent__Maestro 19d7e40; J1 to J3 done in this push. Title 🟣 until issued.
 
 ## Gen 1 record
 
@@ -13,8 +17,6 @@ cl-3.maestro is now gen 6 (https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MU
 Key handover (19:37 UTC 6 Dec): gen 1 key signing sha256:3ad8f7a6dbfc068a (fingerprint sha256:c8038a67656a386a) superseded by gen 2 (https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz, signing sha256:6cd977284f7dc095), published in site/keys/cl-3.promptugal.conductor.json by gen 1 as its last commit. Gen 1 has stopped.
 
 Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key signing sha256:3ad8f7a6dbfc068a (site/keys/cl-3.promptugal.conductor.json, 78ab1cf).
-
-Cost: ~338k tokens of context, about 16.8 USD (get_session, 19:32 UTC); pushes today: about 17 (guide for a conductor about 20); no paid tools. Hand-over written in restart.md; recycle due.
 
 Renamed from cl-3.promptugal.conductor.twin at Dinis's word in this session (~12:04 UTC: "yes, drop twin"): title, key file (old one marked superseded, same key), area path (was cl-3/promptugal-twin/), index, trailers.
 
