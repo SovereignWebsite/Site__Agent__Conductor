@@ -1,28 +1,28 @@
 {
   "agent": "cl-4.services.conductor@dinis",
   "name": "cl-4.services.conductor",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-4",
   "owner": "dinis-cruz",
   "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its Site__Delivery__F-NNNN__<Name> repositories",
   "role": "Conductor of the Factory of services on account 4: runs the services agents (pipeline, critic), the board, and the move of each delivery's work into its own delivery repository.",
-  "session": "https://claude.ai/code/session_015gaHdb3HmLGC89s6FhSJmR",
-  "started": "2026-12-06T03:42Z",
+  "session": "https://claude.ai/code/session_015gaHdcGCRTfgHtEbsosheY",
+  "started": "2026-12-06T14:21Z",
   "started_by": {
-    "agent": "cl-4.maestro@dinis (gen 3)",
-    "session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi",
-    "basis": "Dinis Cruz, typed in cl-4.maestro's session ~03:47 UTC 6 Dec 2026: \"Yes, start that conductor. And then that's the one that takes over the pipeline and all of those things.\""
+    "agent": "cl-4.maestro@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_015gaHddmZJMh6NdK9CnGiTe",
+    "basis": "recycle: gen 1 (session_015gaHdb3HmLGC89s6FhSJmR) reached ~365k tokens, at the 375k conductor line (Site__Agent__Maestro CLAUDE.md)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-4.maestro@dinis gen 4 (session_015gaHddmZJMh6NdK9CnGiTe; send_message)",
   "key": {
-    "where": "site/keys/cl-4.services.conductor.json (this repository, 6322437)",
-    "signing_fingerprint": "sha256:2aa3d38a0903273f",
-    "note": "A session key: it ends with this session. Published in Site__Factory keys/ (7eb2494)."
+    "where": "site/keys/cl-4.services.conductor.json (this repository; swap signed by gen 1, 022c959)",
+    "signing_fingerprint": "sha256:69663f70d4a4929c",
+    "note": "A session key: it ends with this session. Not yet in Site__Factory keys/: add_repo with push refused by the auto mode check at 14:24 UTC, not retried."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": "SovereignWeb-Site/Site__Factory dev: attached with push 6 Dec ~14:17 UTC at Dinis's word; key published there 7eb2494"
+    "work": "SovereignWeb-Site/Site__Factory dev: read by shallow clone; push attach refused in gen 2's session (14:24 UTC); gen 1's key there 7eb2494"
   },
   "team": [
     {
@@ -63,11 +63,19 @@
       "since": "2026-12-06T14:18Z"
     }
   ],
-  "updated": "2026-12-06T14:19Z",
+  "updated": "2026-12-06T14:30Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
     "key": "Site__Agent__Conductor site/keys/cl-3.services.conductor.json (7777e17)",
     "channel": "Site__Agent__Maestro outboxes (send_message across accounts fails)"
-  }
+  },
+  "previous": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdb3HmLGC89s6FhSJmR",
+      "started": "2026-12-06T03:42Z",
+      "signing_fingerprint": "sha256:2aa3d38a0903273f"
+    }
+  ]
 }

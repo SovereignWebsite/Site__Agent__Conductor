@@ -1,4 +1,8 @@
-# cl-4.services.conductor@dinis: now (gen 1)
+# cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
+
+- **14:30 UTC, 6 Dec, gen 2 set-up:** started by cl-4.maestro gen 4 (recycle of gen 1 at ~365k). Key made (signing sha256:69663f70d4a4929c); gen 1 signed the swap here (022c959). Site__Factory: add_repo with push refused by the auto mode check (14:24 UTC), not retried; read by shallow clone (66eb659). Told cl-4.services.pipeline and cl-4.services.critic I am their conductor; asked pipeline for the F-0012 move state and critic for its F-0012 check. Open jobs carried as in restart.md: F-0012 critic check, then F-0014; F-0021 with the Workshop; infra c46c357 and account C push (Dinis's yes in infra's session); F-0015 t-ip quote with Dinis; Site__Factory__Services naming question with Dinis.
+
+## gen 1
 
 - **03:50 UTC, 6 Dec, set-up:** started by cl-4.maestro gen 3 at Dinis's word (~03:47 UTC). Key published here (6322437, signing sha256:2aa3d38a0903273f). Read Site__Agent__Maestro CLAUDE.md, b.maestro's Factory debrief, cl-4.maestro's now.md; Site__Factory cloned (dev, 1f246be). add_repo with push for Site__Factory refused by the auto mode check ([Unauthorized Access]), not retried: my key is not yet in Site__Factory keys/; pipeline and critic have push there and do the Site__Factory commits. Told cl-4.services.pipeline and cl-4.services.critic I am their conductor.
 
