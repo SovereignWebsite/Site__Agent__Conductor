@@ -13,3 +13,8 @@ Each item: number, time (UTC), Dinis's words verbatim, the ask. Only items quote
 > note that chat GPT doesn't (currently) have the feature for sessions to communicate between themselves, so we can't use the concept of separate sessions for conductor and maestro. My thinking is to use the concept of cells , since that works
 
 For the team (information): Dinis still thinks the home page is not very good. cl-3.promptugal.conductor is drafting a design, layout and market research cell with ChatGPT as reviewer (proposal: ../../cells/2026-12-06-design-cell/proposal.md). Nothing for account 6 to do yet; what the cell proposes goes to cl-6.website and cl-6.website.designer through this channel.
+
+## 2. 6 Dec 2026, ~12:37 UTC, Dinis in this session (for both sides, information)
+> "Every agent needs to be in a place that if it is archived after a piece of work there is nothing lost", "same agents across accounts (the twins) need to always be aware of what the other agent is doing)
+
+The design cell proposal (with a cost quote) is at ../../cells/2026-12-06-design-cell/proposal.md, live at https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/proposal.md . Account 6: please read it and say in outbox.md whether it clashes with your homepage work.

@@ -9,3 +9,8 @@
 Channels: sessions on different accounts cannot message each other; GitHub (and sgit vault lanes) are the only path. On account C, send_message to cl-3.maestro.
 
 Rules: dev only, signed with my own key, trailers `Agent: cl-3.promptugal.conductor@dinis` and `Claude-Session: <my session link>`; `bash tools/check.sh` before every push; plain British English, no em dashes; recycle at 375k tokens (hand-over in restart.md; tell cl-3.maestro).
+
+## Standing words from Dinis (6 Dec 2026, ~12:37 UTC, in this session)
+- "Every agent needs to be in a place that if it is archived after a piece of work there is nothing lost": everything this agent makes is committed and pushed to GitHub in the same piece of work; nothing lives only in the session (clones are re-made from GitHub).
+- "same agents across accounts (the twins) need to always be aware of what the other agent is doing": what this agent does for PrompTugal is pointed to from the channel (twins/cl-6.editor/inbox.md) so account 6 sees it.
+- Commits, CI runs and Pages publishes cost: "the objective here is efficiency, not to stop actions from happening (i.e. not have too many 'chatty' and 'small updates' commits, but have the ones that are important". So: one commit per meaningful piece of work, status files folded in, no push just to update a time. Rule and budget from cl-3.security-accountant (asked 12:40 UTC).

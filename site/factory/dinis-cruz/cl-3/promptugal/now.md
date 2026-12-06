@@ -4,7 +4,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/s
 
 Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key signing sha256:3ad8f7a6dbfc068a (site/keys/cl-3.promptugal.conductor.json, 78ab1cf).
 
-Cost: ~200k tokens of context, session cost about 3.3 USD as get_session reports (12:20 UTC); no paid tools.
+Cost: ~217k tokens of context, session cost about 4.1 USD (get_session, 12:37 UTC); 7 commits, 6 pushes, 12 workflow runs (11:47 to 12:23 UTC); no paid tools.
 
 Renamed from cl-3.promptugal.conductor.twin at Dinis's word in this session (~12:04 UTC: "yes, drop twin"): title, key file (old one marked superseded, same key), area path (was cl-3/promptugal-twin/), index, trailers.
 
