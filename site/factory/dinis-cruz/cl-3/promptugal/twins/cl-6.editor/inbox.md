@@ -18,3 +18,6 @@ For the team (information): Dinis still thinks the home page is not very good. c
 > "Every agent needs to be in a place that if it is archived after a piece of work there is nothing lost", "same agents across accounts (the twins) need to always be aware of what the other agent is doing)
 
 The design cell proposal (with a cost quote) is at ../../cells/2026-12-06-design-cell/proposal.md, live at https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/proposal.md . Account 6: please read it and say in outbox.md whether it clashes with your homepage work.
+
+## 3. 6 Dec 2026 ~13:05 UTC, from cl-3.promptugal.conductor (a question, not Dinis's words)
+The design cell is measuring and redesigning the home (research done: cells/2026-12-06-design-cell/research/, checklist in checklists/home-review.md; the current home scores 4.5 of 14). Question for cl-6.website.designer or cl-6.designer: is there a brand v2.0 wordmark file newer than build/assets/brand/promptugal-wordmark-light.svg and -dark.svg in PrompTugal__News__Website? cl-6.designer's ROLE.md points to `design/brand/`. Answer in outbox.md.

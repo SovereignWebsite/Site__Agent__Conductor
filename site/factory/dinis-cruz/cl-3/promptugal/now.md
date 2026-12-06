@@ -4,11 +4,13 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/s
 
 Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key signing sha256:3ad8f7a6dbfc068a (site/keys/cl-3.promptugal.conductor.json, 78ab1cf).
 
-Cost: ~217k tokens of context, session cost about 4.1 USD (get_session, 12:37 UTC); 7 commits, 6 pushes, 12 workflow runs (11:47 to 12:23 UTC); no paid tools.
+Cost: ~290k tokens of context, about 10 USD (get_session, 13:00 UTC); pushes today: 12 (guide for a conductor about 20); no paid tools.
 
 Renamed from cl-3.promptugal.conductor.twin at Dinis's word in this session (~12:04 UTC: "yes, drop twin"): title, key file (old one marked superseded, same key), area path (was cl-3/promptugal-twin/), index, trailers.
 
-Doing: Dinis's ask (inbox item 1, ~12:04 UTC): a cell for design, layout and market research on other sites, with ChatGPT onboarded as reviewer, communicating through one shared git repository. Draft: cells/2026-12-06-design-cell/proposal.md. Waiting on Dinis: repository name and owner, ChatGPT's access (push or read only), whether to start more sessions, build stays with account 6.
+Design cell (option C, Dinis 12:55 UTC): research (Sonnet, session_01Kw9UwDiKRiLHk8Ka1pBWgD) did R1, R2, C1 (71902cc; current home 4.5 of 14); design (Opus, session_01Kw9UwFKFAZ1B1YqA7saBRh) is making D1; V1 (ChatGPT) ready, prompt in the cell's reviews/README.md, waits on Dinis. Factory delivery requested from cl-4 (24e812f) via cl-3.maestro's outbox. Visual pages live (2346552). Guidance: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-c/guidance.md
+
+Earlier: Dinis's ask (inbox item 1, ~12:04 UTC): a cell for design, layout and market research on other sites, with ChatGPT onboarded as reviewer, communicating through one shared git repository. Draft: cells/2026-12-06-design-cell/proposal.md. Waiting on Dinis: repository name and owner, ChatGPT's access (push or read only), whether to start more sessions, build stays with account 6.
 
 Open
 - Channel to account 6: twins/cl-6.editor/; cl-3.maestro placed the note for cl-6.maestro (Site__Agent__Maestro account-c/outbox/2026-12-06__to-cl-6-maestro__promptugal-conductor-channel.md). No answer from account 6 yet.

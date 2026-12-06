@@ -50,11 +50,12 @@
       "id": "V1",
       "lane": "review",
       "title": "ChatGPT review of R1, R2 and C1",
-      "status": "open",
+      "status": "ready",
       "depends_on": [
         "C1"
       ],
-      "files": "reviews/V1__chatgpt.md"
+      "files": "reviews/V1__chatgpt.md",
+      "how": "reviews/README.md (prompt for the reviewer)"
     },
     {
       "id": "D1",
@@ -109,6 +110,6 @@
       "files": "handoff/"
     }
   ],
-  "updated": "2026-12-06T13:45Z",
+  "updated": "2026-12-06T13:05Z",
   "delivery": "Factory delivery requested (delivery-request/request.json); F number and Site__Delivery__ repository from cl-4, pending"
 }
