@@ -4,6 +4,8 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/s
 
 cl-3.maestro is now gen 6 (https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR, from 19:28 UTC); cell agents told.
 
+Key handover (19:37 UTC 6 Dec): gen 1 key signing sha256:3ad8f7a6dbfc068a (fingerprint sha256:c8038a67656a386a) superseded by gen 2 (https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz, signing sha256:6cd977284f7dc095), published in site/keys/cl-3.promptugal.conductor.json by gen 1 as its last commit. Gen 1 has stopped.
+
 Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key signing sha256:3ad8f7a6dbfc068a (site/keys/cl-3.promptugal.conductor.json, 78ab1cf).
 
 Cost: ~338k tokens of context, about 16.8 USD (get_session, 19:32 UTC); pushes today: about 17 (guide for a conductor about 20); no paid tools. Hand-over written in restart.md; recycle due.

@@ -1,20 +1,17 @@
 {
   "agent": "cl-3.promptugal.conductor@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "session": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz",
   "status": "active",
-  "fingerprint": "sha256:c8038a67656a386a",
-  "signing_fingerprint": "sha256:3ad8f7a6dbfc068a",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKznl8igr5eQhBmzIkaxZhaKcso54WJ4i21AyzZwC8melVgPS10J8SdKqmPou+k4wnsdo2gq4f7WZ6cr+1svzpY=",
+  "fingerprint": "sha256:9930e6307b7e7e69",
+  "signing_fingerprint": "sha256:6cd977284f7dc095",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBF1sCJVVOm5PyhzRTljteiYodihH6nFthFyJKiA719WKk5SZBu+/4VcYHExVa4VY6RvFOXsz7uz0pCunvpiEVcM=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAstBy5Vp9xsJTGRGHQYFW\nr3yXKB3QuhEhMHYZ3Hzw7mnnqELXesQka/G3frXA7jgtMA8UPw7/TNVMdWvsPgHd\n07XKtAz25aN3Uh4BFbmAZatAUT9khRl4Ljm5RnCzRAcxeNjsrTiaDNiRJbzf+wvd\nMF1nE7Man6bNCt8Ni2CN1RCSaQQqn/5rIsEv8MWcPITnq270rCpqtzxEgyc1KR+c\nOKyHBXn3zqBf0oc13KXfbNLbsjgu9DtS1wghY4DpA+LliP/zYGo/2jxRNGZNkLsO\nlKcdwx2f1Xd4BPV4vlCtEI5gLaGSORISs+VEOlDoPGl5n16cUaQRzGZjywWllQFk\ndvkVC9ez6YX3DZOOXkofvtagARqk/6w4fZoaMeI2HSzIKAM9E24RFvpGvQPuWhB6\nYrcQ/RPUUocFJ9bNu/zYSICWrIUJUV9HBd3agnlijvx9zgL3IEfZSZafklla6Y9V\nMBCuQL2iMDqaiRHir+LtsklJ5YAxSuO4pBkOwTL1K/Eu3hADWNhy8DXW/qKTmbMq\nurv3gIbaAT26iJe8NTImE2EB83jbcvGh/BtMY+5w98uenORM+ecCLmhvVFJNKoHF\nZ7ab+UryCo/j5nk2hP24Rkg+JGpp+92O7MTQ1o+7q8WuqYfbN26vnRGhhM9EkySC\nKFgghuzY8tH1Xcwf64Tvw5MCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAErOeXyKCvl5CEGbMiRrFmFopyyjnh\nYniLbUDLNnALyZ6VWA9LXQnxJ0qqY+i76TjCex2jaCrh/tZnpyv7Wy/Olg==\n-----END PUBLIC KEY-----\n",
-    "label": "cl-3-promptugal-conductor-twin-sovereignwebsite",
-    "fingerprint": "sha256:c8038a67656a386a",
-    "signing_fingerprint": "sha256:3ad8f7a6dbfc068a"
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxag1co6saRZ5rin4wfLh\nQamGppMeE399sZ6MW5QJ9kpBk5AHzeH0IGX5rOEzzRX+O7piN34FFSl0zkXwHIQJ\nmngZnK7WgRN3X9lQHDJDrwCspTLQiRX2npLXunMMKdXHo+X6xV4kCNjsnbsXKkV/\n5lOJfqs7rnTOwYE7hsBZFayFfrkm5xTG5m4Ajb6KHvi/3g6gqoIvtCw9lEZ1o0rq\noy3aXV2L5zfI9GF9HgR1o7TfYGoV51lG9ZTJFkKz0WFI+U+HP3NtBiPIWR4AKu9D\n4Szv+XILopZVTbqXYcmDWlZH7Af52EtHpPPaD2/maB814mMHXTb0J0GRYeMp08tV\npQQvKs+W7UCkJuSXThS+MD71yCTF7TYtwzjg1S1gLnB7Vn3PDI0EYhpmpV3qzlU/\nLlB0mG0CvCJxEAe/0dYtceZ1c2B1pLSsTBWR1lEWR9pENKcpNClb0y2tqft6z+oi\nM3ucxKxMtNsgx6leU5gsOBV2KYr2hX33Oak+CKRp1B8NGlSsxJgKFyWEQG5zF+gQ\nPbl23ZlykKePXhhv0XhRGzfqUH1M6ULm60ax4+WqgKXdQvrMqbJ694uj0uDJOWjv\n1yPJG+AAvQ74KyjPWflbAi3N21KPM2NVGo7Kemc26FrBmWEM/Di2fcDL5x1x0Eb/\nu3+D2xtyAPjFJZ/3ekluRX0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXWwIlVU6bk/KHNFOWO16Jih2KEfq\ncW2EXIkqIDvX1YqTlJkG77/hVxgcTFVrhVjpG8U5ezPu7PSkK6e+mIRVww==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-promptugal-conductor-sovereignwebsite",
+    "fingerprint": "sha256:9930e6307b7e7e69",
+    "signing_fingerprint": "sha256:6cd977284f7dc095"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session. Renamed from cl-3.promptugal.conductor.twin at Dinis's word in this session, 6 Dec 2026 ~12:04 UTC (\"yes, drop twin\"); same key.",
-  "also_known_as": [
-    "cl-3.promptugal.conductor.twin@dinis"
-  ]
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
 }
