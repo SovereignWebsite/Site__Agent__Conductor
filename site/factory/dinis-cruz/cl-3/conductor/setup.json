@@ -23,28 +23,32 @@
       "branch": "work/conductor.c",
       "role": "conductor.c's board (status.json, claims.md, restart.md hand-over 1a13e66)",
       "access": "read (shallow clone); attach with push only to write the board",
-      "push_needed": true
+      "push_needed": true,
+      "checked": "2026-12-06T19:45Z (shallow clone, origin checked)"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Studio",
       "branch": "dev",
       "role": "c.productions' pipeline (site/productions/**)",
       "access": "read",
-      "push_needed": false
+      "push_needed": false,
+      "checked": "2026-12-06T19:45Z (shallow clone, origin checked)"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Maestro",
       "branch": "dev",
       "role": "account C logistics (site/factory/dinis-cruz/account-c/): licence round, asks, outboxes",
       "access": "read",
-      "push_needed": false
+      "push_needed": false,
+      "checked": "2026-12-06T19:45Z (shallow clone, origin checked)"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__JML",
       "branch": "dev",
       "role": "health scores and the start-prompt template (.agent-setup.md 2.7)",
       "access": "read",
-      "push_needed": false
+      "push_needed": false,
+      "checked": "2026-12-06T19:45Z (shallow clone, origin checked)"
     }
   ],
   "key": {
@@ -61,11 +65,16 @@
     "successor_started_by": "cl-3.maestro@dinis",
     "how": "get_session context_usage each turn; at 375k: ♻️ title and hand-over in restart.md"
   },
-  "budget": "No new sessions (other than refreshes under the 28 Nov standing rule), paid runs or connectors without Dinis's yes in this session.",
+  "budget": {
+    "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
+    "model": "opus",
+    "paid_tools": "none; no paid runs, new sessions (other than refreshes under the 28 Nov rule) or connectors without Dinis's yes in this session",
+    "cost_line": "now.md"
+  },
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area"
   },
-  "updated_at": "2026-12-06T19:45Z",
+  "updated_at": "2026-12-06T19:50Z",
   "started_at": "2026-12-06T19:33Z",
   "basis": {
     "words": "Started by cl-3.maestro gen 6 as conductor.c gen 5's successor (refresh: gen 5 at ~406k, past the 375k mark).",
@@ -90,5 +99,10 @@
       "of": "cl-3.conductor gen 6"
     }
   ],
-  "updated": "2026-12-06T19:45Z"
+  "updated": "2026-12-06T19:50Z",
+  "leaver_key": {
+    "what": "gen 4's conductor-c-4-sovereignwebsite still active in IaC team/keys.json on dev",
+    "fix": "land IaC 0241874 alone (gen 4's own signed retirement, on work/conductor.c-key-6); eb8c1c9 on that branch adds gen 5's key, now ended, so it should not land",
+    "raised": "to cl-3.maestro 2026-12-06 ~19:50 UTC for factory.c and Dinis's merge"
+  }
 }
