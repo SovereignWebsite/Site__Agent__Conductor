@@ -1,5 +1,5 @@
 {
-  "schema": "agent-setup/1 (draft, per Site__Agent__Maestro account-c/license-to-operate.md)",
+  "schema": "agent.setup/1 (per Site__Agent__Maestro account-c/licence/jml/.agent-setup.md draft 0.1)",
   "agent": "cl-3.services.conductor@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
   "generation": 1,
@@ -9,8 +9,11 @@
     "agent": "cl-3.maestro@dinis (gen 5)",
     "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"
   },
-  "started": "2026-12-06T12:30Z",
-  "basis": "Task T-003 (Site__Agent__Maestro site/factory/dinis-cruz/account-c/asks/2026-12-06__T-003__cl-3-services-conductor.md), approved by Dinis Cruz in cl-3.maestro gen 5's session ~12:25 UTC 6 Dec 2026 (\"yes, approve T-003 and start the services conductor\")",
+  "basis": {
+    "words": "yes, approve T-003 and start the services conductor",
+    "where": "cl-3.maestro gen 5's session (session_01Kw9UwBagytrbQ7memd2piK); task T-003 at Site__Agent__Maestro site/factory/dinis-cruz/account-c/asks/2026-12-06__T-003__cl-3-services-conductor.md",
+    "when": "2026-12-06 ~12:25 UTC"
+  },
   "lane": "Account C counterpart of cl-4.services.conductor for the Factory (SovereignWeb-Site/Site__Factory). Once licensed: delivery lead for F-0016 (streaming comedy movies video); plans, but does not start without Dinis's yes, the agents that will build https://sovereignweb.site/ and improve https://agents.sovereignweb.site/.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": [
@@ -23,7 +26,8 @@
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-3/services/",
     "access": "push (attached 6 Dec ~12:33 UTC; key commit 7777e17 pushed)",
-    "why_not_site_agent": "Shared home for every conductor; the set-up file lives in this agent's area."
+    "why_not_site_agent": "Shared home for every conductor; the set-up file lives in this agent's area.",
+    "last_pushed": "9e5c7d9"
   },
   "working_repositories": [
     {
@@ -32,21 +36,24 @@
       "role": "the Factory: requests, board, deliveries",
       "access": "read (session source); push REFUSED (push_denied for account C)",
       "push_needed": true,
-      "why": "key file under keys/, own team area, F-0016 request folder"
+      "why": "key file under keys/, own team area, F-0016 request folder",
+      "checked": "2026-12-06T12:34Z (push refused, gate push_denied; local commit 44ae8f8 unpushed)"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Maestro",
       "branch": "dev",
       "role": "account C control centre, asks, licence, outboxes",
       "access": "read (shallow clone)",
-      "push_needed": false
+      "push_needed": false,
+      "checked": "2026-12-06T12:34Z"
     },
     {
       "repo": "SovereignWebsite/AgileCell__CRM__Design-Agencies",
       "branch": "dev",
       "role": "vault lanes (docs/lane-mvp.md) for reports to cl-4",
       "access": "not yet read",
-      "push_needed": "to be confirmed"
+      "push_needed": "to be confirmed",
+      "checked": "2026-12-06T12:34Z"
     }
   ],
   "planned_repositories": [
@@ -64,11 +71,10 @@
     "factory_copy": "keys/cl-3.services.conductor.json committed locally in Site__Factory (44ae8f8), push refused (see blockers)"
   },
   "wake": "none of its own; woken by Dinis or messages from cl-3.maestro",
-  "recycle_at_tokens": 375000,
   "budget": {
     "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
     "paid_tools": "none; no paid runs (quote first), new sessions, sign-offs, delivery repositories or outreach without Dinis's yes in this session",
-    "cost_reporting": "a cost line in now.md at each update (tokens used as get_session reports)"
+    "cost_line": "a cost line in now.md at each update (tokens used as get_session reports)"
   },
   "blockers": [
     {
@@ -77,6 +83,21 @@
       "since": "2026-12-06T12:32Z"
     }
   ],
-  "licence": "not yet issued (round: cl-3.jml, cl-3.abp, cl-3.security-accountant)",
-  "updated": "2026-12-06T12:32Z"
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "not yet issued; round: cl-3.jml, cl-3.abp, cl-3.security-accountant"
+  },
+  "started_at": "2026-12-06T12:30Z",
+  "title": "🟣 ▶️ 🏭 cl-3.services.conductor@dinis (gen 1)",
+  "recycle": {
+    "mark": 375000,
+    "recycle_by": 375000,
+    "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
+    "successor_started_by": "cl-3.maestro@dinis"
+  },
+  "updated_at": "2026-12-06T12:34Z",
+  "checks": {
+    "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
+  }
 }
