@@ -1,0 +1,20 @@
+{
+  "cell": "PrompTugal design cell",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/ (until the cell's own repository exists)",
+  "lead": "cl-3.promptugal.conductor@dinis",
+  "lanes": {
+    "research": {"agent": "cl-3.promptugal.research@dinis", "model": "sonnet", "folder": "research/"},
+    "design": {"agent": "cl-3.promptugal.design@dinis", "model": "opus", "folder": "design/"},
+    "review": {"agent": "ChatGPT (onboarding by Dinis)", "folder": "reviews/"}
+  },
+  "tasks": [
+    {"id": "R1", "lane": "research", "title": "Measure the current promptugal.news home at 390 and 1280 px: what fills the first screen, where the lead story starts, what each block is, freshness signals, weight and load", "status": "open", "files": "research/R1-promptugal-home/"},
+    {"id": "R2", "lane": "research", "title": "8 to 12 reference sites, same measures, extending the 1 Dec comparison: news fronts, data-led and local (candidates in the proposal; Dinis may add or strike)", "status": "open", "files": "research/R2-<site>/ plus research/R2-summary.md and research/R2.json"},
+    {"id": "C1", "lane": "research", "title": "Review checklist for homes, built from R1 and R2", "status": "open", "depends_on": ["R1", "R2"], "files": "checklists/home-review.md"},
+    {"id": "V1", "lane": "review", "title": "ChatGPT review of R1, R2 and C1", "status": "open", "depends_on": ["C1"], "files": "reviews/V1__chatgpt.md"},
+    {"id": "D1", "lane": "design", "title": "Two or three home layouts answering R1, R2 and C1, HTML mocks with PNGs at 390 and 1280, light and dark", "status": "open", "depends_on": ["R1", "R2"], "files": "design/D1/"},
+    {"id": "V2", "lane": "review", "title": "ChatGPT review of D1 against C1", "status": "open", "depends_on": ["D1"], "files": "reviews/V2__chatgpt.md"},
+    {"id": "H1", "lane": "lead", "title": "Dinis picks; hand-off to account 6 through twins/cl-6.editor/", "status": "open", "depends_on": ["V2"], "files": "handoff/"}
+  ],
+  "updated": "2026-12-06T12:58Z"
+}
