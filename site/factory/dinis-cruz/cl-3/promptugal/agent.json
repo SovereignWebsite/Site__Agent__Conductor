@@ -24,7 +24,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area): key, status, the twin channel",
     "work": [
-      "PrompTugal/PrompTugal__News__Website dev: the live site promptugal.news, design/ mocks (home v1 to v5), cl-6.website, .website.designer and .website.dev areas (read, shallow clone)",
+      "MAIN SITE: PrompTugal/PrompTugal__News__Website dev (renamed set of 3 Dec; serves https://promptugal.news/ since IaC #60, 4 Dec; every push to dev deploys live after signers and cl-6.security): watched at every wake (git pull of the shallow clone, last read 205886b 6 Dec 11:05Z); read only, push not needed while account 6 builds; design/ mocks (home v1 to v5), cl-6.website, .website.designer and .website.dev areas (read, shallow clone)",
       "PrompTugal/PrompTugal__Agent__Designer dev: cl-6.designer's home, incl. the 1 Dec homepage review with the comparison against other news sites (read)",
       "PrompTugal/PrompTugal__Agent__Editor dev: cl-6.editor's home and now.md (read)",
       "SovereignWebsite/Site__Agent__Maestro__Claude__6 dev: cl-6.maestro's home, sessions.json, now.md, hand-overs (read)",
@@ -45,7 +45,7 @@
       "since": "2026-12-06T11:50Z"
     }
   ],
-  "updated": "2026-12-06T12:10Z",
+  "updated": "2026-12-06T12:14Z",
   "also_known_as": [
     "cl-3.promptugal.conductor.twin@dinis (renamed 6 Dec ~12:04 UTC, Dinis in this session: \"yes, drop twin\")"
   ]
