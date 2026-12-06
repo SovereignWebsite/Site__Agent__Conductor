@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **15:49 UTC, 6 Dec (relayed):** account C push: cl-3's facts (Site__Agent__Maestro 3b85a86) with cl-4.infra: gate push_denied (identity scope); account C pushes as GitHub user riskmandate-agent, which needs write on SovereignWeb-Site/Site__Factory and the Claude GitHub App on that organisation. Infra acts on Dinis's yes in its session.
+
 - **15:05 UTC, 6 Dec:** F-0022 filed (Site__Factory 3c54825, board row composer-promo, owner the Workshop); request.json withholds the name and the relation sentence (no consent record), accepted. Suno questions relayed by cl-4.maestro to b.maestro and cl-8.maestro (Site__Agent__Maestro 777c32c); answers come back through it.
 
 - **15:04 UTC, 6 Dec:** the Workshop takes the composer promo, after F-0021 (its deliveries.md). Maker: a new Workshop agent started at Dinis's word in the delivery manager's session (session_015gaHdctMJi14GBcRWvXznj); audio by cl-4.workshop.audio. Needs from Dinis: consent record (use, where, credit), tracks and assets with links, length and format of each part, channels, voice or music only, yes on any paid run.
