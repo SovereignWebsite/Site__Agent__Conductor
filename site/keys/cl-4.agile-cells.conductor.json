@@ -1,0 +1,17 @@
+{
+  "agent": "cl-4.agile-cells.conductor@dinis",
+  "session": "https://claude.ai/code/session_015gaHdc7tcCqhg5Szo6FmBp",
+  "status": "active",
+  "fingerprint": "sha256:db0552d537cff305",
+  "signing_fingerprint": "sha256:ca2219a5cfc9d80f",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKMkgx2YcasmIEGAJBdCPn37YMxIRV7S2cDFu0yK4mm7DggxZiHLxq9AgzQaRX/HHWiqCtbPli1wMe4iihIvEuw=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAiMOdL+n3dMRo4wLNhxsq\nmIN6L1BdUwgKnRLu4oy63ADJUz5krWivdPSmYkZr8lSnhS2ZGAHK36b62WuAxNs5\n/fDPB6gSaxg+FAbAM/t9bGL1oUqpFEnm2EX2ZyCW9wzIki2rEEcF8o7QIzfs50gG\nd+H9XIrjw14/pAHSJtoX98WGIsp/fXl71KLd40aL25hGqWvgWapBbI3RlTLxWsmp\nneZ9+VoyZzHLhiNT0KG4SAyFOj5NXbeWha+zM4zJ+LuXg/d9fUfjGtQTbIHyY4gY\nG0TbLzXWTIgoj3j9ejiqOVohV57QYzXOPzFE5DkTEmYJIYMdSFDowdBu6lX2a7vB\nWVfIAyR3L0IGfDiCFJhZR2br0I/zDiaeRvNGyUHTnAjXbkWKFOuc4fxhB78RgKOk\nHnAfCKj/FxENOSy+GXjzMkkaGZ9AgcjIHA3deyKBnx4wk4o5U4VdCN3M28/IBTwl\n0khPLqegg7c2/kCkcECIRaZjNux7Rjm8sDZeJB+I/ucStqLR5HkIEQMtrX4lyg38\nyta/GAtMBGCaN/JBM04JOMqd9E0fCFJRo5RwcZ9/3EUYijZD10PnmhK24CM18DOj\n+L8P51gKGgKNY7HkFxb53UYkNhVlTLUiZS+UMAWZZxACEavJoR/Sjd5+fodqHYlo\npvMS38iD4rqwhL1nZukGtf0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEoySDHZhxqyYgQYAkF0I+fftgzEhF\nXtLZwMW7TIriabsOCDFmIcvGr0CDNBpFf8cdaKoK1s+WLXAx7iKKEi8S7A==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-4-agile-cells-conductor-sovereignwebsite",
+    "fingerprint": "sha256:db0552d537cff305",
+    "signing_fingerprint": "sha256:ca2219a5cfc9d80f"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
