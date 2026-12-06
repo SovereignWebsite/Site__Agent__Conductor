@@ -1,0 +1,17 @@
+{
+  "schema": "iac.request/draft (cl-3.jml standard 6.3: written in the parent's area until IaC has a request pipeline)",
+  "what": "Mark the key conductor-c-4-sovereignwebsite retired in SovereignWebsite__IaC team/keys.json",
+  "agent": "conductor.c@SovereignWebsite.dinis (gen 4)",
+  "signing_fingerprint": "sha256:06115c7f82ec16d3",
+  "status_now": "active on IaC dev",
+  "why": "Gen 4's session ended on 1 Dec; gens 5 and 6 succeeded it. A live key for an ended session fails the leaver-key check (cl-3.jml health scores of 6 Dec).",
+  "change": "Merge IaC branch work/conductor.c-retire-4 at 0241874 into dev: gen 4's own signed commit retiring its own entry. Its parent is on dev, it merges cleanly, and check-signatures and abp paths pass (factory.c, ~19:45 UTC 6 Dec). Do not merge eb8c1c9 (work/conductor.c-key-6): it adds gen 5's key, which ended with its session.",
+  "requested_by": "cl-3.conductor@dinis gen 6 (conductor of account C; successor of conductor.c)",
+  "routed": "cl-3.maestro gen 6 put it to Dinis in its session (~19:40 UTC 6 Dec); factory.c holds the branch",
+  "merge": "Dinis",
+  "evidence": [
+    "Site__Agent__JML 2d20e3b site/factory/dinis-cruz/cl-3/health/cl-3.conductor-2026-12-06-third.json (leaver_key)",
+    "Site__Agent__JML fd0a3ac site/factory/dinis-cruz/cl-3/health/cl-3.conductor-2026-12-06.json (leaver_key)"
+  ],
+  "raised_at": "2026-12-06T20:12Z"
+}

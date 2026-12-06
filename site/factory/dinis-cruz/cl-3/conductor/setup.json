@@ -20,11 +20,12 @@
   "working_repositories": [
     {
       "repo": "SovereignWebsite/SovereignWebsite__IaC",
-      "branch": "work/conductor.c",
+      "branch": "work/conductor.c (the board; never dev or main from here)",
       "role": "conductor.c's board (status.json, claims.md, restart.md hand-over 1a13e66)",
-      "access": "read (shallow clone); attach with push only to write the board",
+      "access": "push (attached 6 Dec ~19:42 UTC; clone checked out on work/conductor.c before every push)",
       "push_needed": true,
-      "checked": "2026-12-06T19:45Z (shallow clone, origin checked)"
+      "checked": "2026-12-06T19:45Z (shallow clone, origin checked)",
+      "last_pushed": "0cdaaae"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Studio",
@@ -75,7 +76,7 @@
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area",
     "leak_scan": "tools/check.sh quality step fails 5 leak-scan hits in site/factory/dinis-cruz/cl-8/send/dev/ (test fixtures 'sk-test-0123456' and the prefixes 'sgit_private_vault_', 'sgit_public_read_' in a patch): not real secrets, not this agent's area; told cl-3.security-accountant"
   },
-  "updated_at": "2026-12-06T20:02Z",
+  "updated_at": "2026-12-06T20:12Z",
   "started_at": "2026-12-06T19:33Z",
   "basis": {
     "words": "Started by cl-3.maestro gen 6 as conductor.c gen 5's successor; gen 5 was past the recycle mark (~406k at hand-over, ~487k when it stopped).",
@@ -97,7 +98,7 @@
   "lane": "Account C's conductor: starts, recycles and checks account C's agents (c.productions and its leads and seats, instagram.c, cl-3.social, cl-3.crm.design-agencies, factory.c, c.abp, c.sgit, data-centres lead); keeps their claims and asks; reports to Dinis and cl-3.maestro.",
   "title": "🟣 ⏳ 🧭 cl-3.conductor@dinis (gen 6)",
   "licence": {
-    "state": "not yet licensed: ask cl-3.maestro for the License to Operate round once set-up passes",
+    "state": "reviews in: JML pass (Site__Agent__Maestro 19d7e40), ABP pass (84b2c52), security conditions met (34b39f3), accountant pass; license.json to be issued by cl-3.maestro",
     "file": null
   },
   "health": [
@@ -110,13 +111,19 @@
       "score": 67,
       "file": "Site__Agent__JML fd0a3ac site/factory/dinis-cruz/cl-3/health/cl-3.conductor-2026-12-06.json",
       "of": "cl-3.conductor gen 6"
+    },
+    {
+      "score": 89,
+      "file": "Site__Agent__JML 2d20e3b site/factory/dinis-cruz/cl-3/health/cl-3.conductor-2026-12-06-third.json",
+      "of": "cl-3.conductor gen 6"
     }
   ],
-  "updated": "2026-12-06T20:02Z",
+  "updated": "2026-12-06T20:12Z",
   "leaver_key": {
     "what": "gen 4's conductor-c-4-sovereignwebsite still active in IaC team/keys.json on dev",
     "fix": "land IaC 0241874 alone (gen 4's own signed retirement, on work/conductor.c-key-6); eb8c1c9 on that branch adds gen 5's key, now ended, so it should not land",
-    "raised": "to cl-3.maestro 2026-12-06 ~19:50 UTC for factory.c and Dinis's merge"
+    "raised": "to cl-3.maestro 2026-12-06 ~19:50 UTC for factory.c and Dinis's merge",
+    "request_file": "site/factory/dinis-cruz/cl-3/conductor/requests/2026-12-06__iac-retire-conductor-c-4-key.json"
   },
   "credentials_used": {
     "used": [
