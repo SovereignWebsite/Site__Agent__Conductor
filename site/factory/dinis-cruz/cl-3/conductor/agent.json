@@ -33,14 +33,14 @@
       "since": "2026-12-06T19:45Z"
     },
     {
-      "what": "retirement of gen 4's conductor.c key in IaC team/keys.json (IaC request)",
-      "who": "Dinis (merge)",
-      "since": "2026-12-06T19:45Z"
-    },
-    {
       "what": "confirmation of the name cl-3.conductor",
       "who": "Dinis",
       "since": "2026-12-06T19:33Z"
+    },
+    {
+      "what": "merge of IaC work/conductor.c-retire-4 (0241874 only: gen 4's key retirement)",
+      "who": "Dinis (put to him by cl-3.maestro)",
+      "since": "2026-12-06T19:45Z"
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
@@ -49,5 +49,14 @@
     "mark": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-06T19:58Z"
+  "updated": "2026-12-06T20:05Z",
+  "children": {
+    "factory.c": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
+    "c.productions": "session_01Kw9UwFKKcjpnjowyxD9JQD",
+    "instagram.c": "session_01Kw9UwB7YbTd4egUeGNpR1B",
+    "cl-3.social": "session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+    "c.abp": "session_01Kw9UwBbdHhsqenPXQsZ2x5",
+    "c.sgit": "session_01Kw9UwCwsypjxF5oCMCsgGd",
+    "higgsfield.c": "session_01Kw9UwDnbQcmkg41QpgtgNi"
+  }
 }
