@@ -91,7 +91,18 @@
     "tools/check.sh": "fails on site/index.html (no Open Graph tags) before and after this agent's commits; not in its area; reported"
   },
   "licence": {
-    "gen2": "under review: cl-3.jml gen 3 health score 72 (Site__Agent__JML 2d20e3b), conditions Site__Agent__Maestro 19d7e40 account-c/licence/cl-3.promptugal.conductor/jml.json; cl-3.abp and cl-3.security-accountant pending; cl-3.abp gen 2: conditions (Site__Agent__Maestro 83482d6 abp.json), fixed in role.md Never and setup.json lane/basis; cl-3.security-accountant gen 2: security conditions (key history, credentials_used) fixed, accountant pass (Site__Agent__Maestro e243ae1)",
+    "gen2": {
+      "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/e38c631/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license_gen2.json",
+      "issued": "2026-12-06T19:53Z by cl-3.maestro gen 6",
+      "result": "licensed with conditions",
+      "reviews": "jml ed4f899 pass (health 94); abp f9fe202 pass; security f31f1ee conditions met (environment item is the maestro's); accountant e243ae1 pass",
+      "conditions": [
+        "no new credentials on the shared environment until the maestro and Dinis settle least access",
+        "role.md yes-gates hold (no new repository or publishing without Dinis's yes; quote first for paid work)",
+        "Dinis's open picks stay his (V1, V2, A/B/C, photographs)",
+        "recycle before 375k; keep my key as a retired copy when a successor replaces it in place"
+      ]
+    },
     "history": [
       "gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json"
     ]
@@ -106,14 +117,18 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-3.maestro@dinis"
   },
-  "updated_at": "2026-12-06T20:00Z",
+  "updated_at": "2026-12-06T19:58Z",
   "credentials_used": {
     "used": [
       "cl-3.promptugal.conductor session signing key (gen 2; private half stays in the session, public half in site/keys)",
       "GitHub access through the session's git proxy (no token handled by the agent)"
     ],
     "not_used": [
-      "paid API keys",
+      "AWS",
+      "OpenRouter",
+      "Mistral",
+      "gcloud",
+      "SG/Send",
       "ChatGPT or other third-party accounts (V1 and V2 reviews are Dinis's own runs)",
       "account 6 keys or secrets"
     ]

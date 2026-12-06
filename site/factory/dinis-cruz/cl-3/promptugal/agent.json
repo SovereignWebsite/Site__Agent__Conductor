@@ -53,7 +53,18 @@
   "previous_session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6 (gen 1, stopped 19:37 UTC 6 Dec 2026)",
   "started_at": "2026-12-06T19:34Z (gen 2; gen 1 started 2026-12-06T11:47Z)",
   "licence": {
-    "gen2": "under review: cl-3.jml gen 3 health score 72 (Site__Agent__JML 2d20e3b), conditions Site__Agent__Maestro 19d7e40 account-c/licence/cl-3.promptugal.conductor/jml.json; cl-3.abp and cl-3.security-accountant pending",
+    "gen2": {
+      "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/e38c631/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license_gen2.json",
+      "issued": "2026-12-06T19:53Z by cl-3.maestro gen 6",
+      "result": "licensed with conditions",
+      "reviews": "jml ed4f899 pass (health 94); abp f9fe202 pass; security f31f1ee conditions met (environment item is the maestro's); accountant e243ae1 pass",
+      "conditions": [
+        "no new credentials on the shared environment until the maestro and Dinis settle least access",
+        "role.md yes-gates hold (no new repository or publishing without Dinis's yes; quote first for paid work)",
+        "Dinis's open picks stay his (V1, V2, A/B/C, photographs)",
+        "recycle before 375k; keep my key as a retired copy when a successor replaces it in place"
+      ]
+    },
     "history": [
       "gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1186643/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json"
     ]
