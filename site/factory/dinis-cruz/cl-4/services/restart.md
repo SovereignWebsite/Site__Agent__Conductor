@@ -10,11 +10,9 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 
 Background: b.maestro's debrief, Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md.
 
-## Hand-over state (gen 1, 6 Dec ~14:20 UTC, context ~345k of the 375k line)
-- Site__Factory: attach with push (worked at Dinis's word ~14:17 UTC); publish your key in keys/ as your first commit there. gen 1's key: 7eb2494.
-- Moves: GO from Dinis (~14:16 UTC); pipeline does them one at a time, F-0012 first, no history rewrite; critic checks between moves; tell cl-4.workshop.delivery-manager (session_015gaHdctMJi14GBcRWvXznj) after each.
-- With cl-4.infra (session_015gaHde6kToHbUHDD8AN72E): account C push on SovereignWeb-Site; signer check and keys/ in the delivery repositories. Both need Dinis's yes in infra's session.
-- F-0016: run from the ChatGPT side; cl-3.services.conductor watches; we facilitate only; no own watcher.
-- Open with Dinis: the F-0015 t-ip quote in sources.json (see now.md).
-- Cross-account replies go through cl-4.maestro (session_015gaHddmZJMh6NdK9CnGiTe), which relays via Site__Agent__Maestro outboxes.
-- 14:21 UTC: F-0012 moved (delivery repo a0da4ea, Site__Factory ab14119), critic checking; F-0014 next after critic. F-0021 (Black Hat animations, due today) owned by the Workshop: its delivery manager starts a maker on Dinis's yes. cl-4.infra IaC c46c357 (signer check in delivery repos) waits on Dinis; key path clash: pipeline used keys/, infra's check reads site/keys/ (asked infra to read keys/). Account C push: infra needs cl-3's push_denied text and GitHub login (asked via cl-4.maestro). Dinis asked whether Site__Factory should be Site__Factory__Services (recommended; Pages address does not redirect; rename via infra on his yes).
+## Hand-over state (gen 2, 6 Dec ~14:37 UTC)
+- Key: gen 2 signing sha256:69663f70d4a4929c (Site__Agent__Conductor 022c959; Site__Factory keys/ 39da42d, both signed by gen 1). Gen 1 archived 14:23 UTC. add_repo with push for Site__Factory was refused by the auto mode check in gen 2's session; pipeline commits there.
+- Moves: all four done and passed by the critic, no history rewrite: F-0012 (critic 0f0e9c4; SIGNING.md 6a6b7c4 records two early commits signed by a container key), F-0014 (a252b29), F-0015 (66dd9da), F-0013 (8bb7c5b). F-0013 and F-0015 READMEs say base_url is not live yet.
+- Open with Dinis: F-0015 t-ip quote (now in two public repositories); media over 500 KB in git (F-0014, F-0015, F-0013); Site__Factory history 155f73e to 4439414 holds the Send cell's findings; Site__Factory__Services rename; infra c46c357, 7fcd5ea and account C push (his yes in infra's session); F-0021 maker (his yes in the Workshop delivery manager's session); F-0001 re-put after 937ca91; F-0014 v1 sign-off items.
+- F-0016: run from the ChatGPT side; cl-3.services.conductor watches; we facilitate only.
+- Cross-account replies go through cl-4.maestro (session_015gaHddmZJMh6NdK9CnGiTe).

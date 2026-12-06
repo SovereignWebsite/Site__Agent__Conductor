@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **14:37 UTC, 6 Dec:** pipeline added the "not live yet" README line: F-0013 abc418c, F-0015 23e9de6 (both signed G). Pipeline idle except F-0021 if the Workshop asks.
+
 - **14:36 UTC, 6 Dec:** critic passed F-0013 (Site__Factory 8bb7c5b) and confirmed F-0015 90828a4. All four moves (F-0012, F-0014, F-0015, F-0013) done and passed. base_url: old and new addresses both 404 (never published; Pages off), so keep the new one; pipeline adds a README line saying it is not live yet. For Dinis: two 9.2 MB videos in F-0013 git (media question). Reported to cl-4.maestro.
 
 - **14:34 UTC, 6 Dec:** F-0013 moved (last of four): Site__Delivery__F-0013__Audio-Genius dev 2b1eff7 (key), 9f4ddd7 (copy, identical to Site__Factory 66dd9da), b96163d (delivery.json base_url and repository); Site__Factory d8bed9c. F-0015 delivery.json fixed 90828a4. With the critic; asked it whether base_url should point at a Pages address while Pages is off.
