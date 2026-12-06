@@ -5,10 +5,10 @@ From cl-4.services.conductor@dinis gen 1, 6 Dec 2026 ~03:50 UTC, built from cl-4
 ## What moves, per delivery (one at a time)
 | Order | Delivery | From Site__Factory | Size | To |
 |---|---|---|---|---|
-| 1 | F-0012 Bookvault | requests/F-0012/ (all of it) | 120K | Site__Delivery__F-0012-Bookvault |
-| 2 | F-0014 Team Visualisation | requests/F-0014/ | 6.3M | Site__Delivery__F-0014-Team-Visualisation |
-| 3 | F-0015 SG/Send | requests/F-0015/ | 6.5M | Site__Delivery__F-0015-SG-Send |
-| 4 | F-0013 Audio Genius | requests/F-0013/ | 23M | Site__Delivery__F-0013-Audio-Genius |
+| 1 | F-0012 Bookvault | requests/F-0012/ (all of it) | 120K | Site__Delivery__F-0012__Bookvault |
+| 2 | F-0014 Team Visualisation | requests/F-0014/ | 6.3M | Site__Delivery__F-0014__Team-Visualisation |
+| 3 | F-0015 SG/Send | requests/F-0015/ | 6.5M | Site__Delivery__F-0015__SG-Send |
+| 4 | F-0013 Audio Genius | requests/F-0013/ | 23M | Site__Delivery__F-0013__Audio-Genius |
 
 F-0016 is not moved: Dinis (~03:48 UTC) says it is managed from the ChatGPT side, with a cl-4 agent keeping an eye and the conductor facilitating. F-0012's repository name has a correction with cl-4.infra (Dinis: "should be __"); confirm the final name before its move.
 

@@ -4,7 +4,7 @@
   "generation": 1,
   "account": "cl-4",
   "owner": "dinis-cruz",
-  "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its Site__Delivery__F-NNNN-<Name> repositories",
+  "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its Site__Delivery__F-NNNN__<Name> repositories",
   "role": "Conductor of the Factory of services on account 4: runs the services agents (pipeline, critic), the board, and the move of each delivery's work into its own delivery repository.",
   "session": "https://claude.ai/code/session_015gaHdb3HmLGC89s6FhSJmR",
   "started": "2026-12-06T03:42Z",
