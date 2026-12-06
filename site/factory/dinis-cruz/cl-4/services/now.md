@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **18:04 UTC, 6 Dec:** pipeline's drafts on Site__Factory branch draft/calling-card (51b265c; not live): front page with "Latest from the Workshop" (d79ddfb), README template (templates/delivery-readme/), Start here page (51b265c). No Factory delivery is signed off; candidates are account C's four public films F-0017 to F-0020 (YouTube and Instagram, from the Site__Agent__Studio ledger); the Agile films via F-0005's signed-off catalogue are a possible route. Sent to the critic.
+
 - **18:01 UTC, 6 Dec (cl-4.maestro):** reviewer brief in Site__Agent__Maestro 98766f6 (account-d/outbox/2026-12-06__to-summit-reviewers__start-here-tries.md, no names). Reach: cl-5 through its area (maestro not yet started); gpt-1 (ChatGPT) and mi-1 (Mistral) have no channel, Dinis pastes the brief; the second participant's account is not in accounts.json (no route). Maestro gen 5 collects the reports.
 
 - **~18:00 UTC, 6 Dec, Dinis here:** "No price for now". "Yes that showcase should have the best and most recent ones (streaming the videos from YouTube or instagram)". "Yes these Summit accounts can start as reviewers and researchers, let's start with" two summit participants' accounts (named in this session) "and mine ChatGPT and Mistral". Done: calling-card.md updated; tries written ([start-here-tries.md](start-here-tries.md)); pipeline asked to draft the showcase and the README template; tries sent to cl-4.maestro to relay.
