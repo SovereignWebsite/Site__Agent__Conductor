@@ -122,6 +122,16 @@
       "role": "started 5 Dec 15:25 UTC",
       "state": "joining",
       "session": "https://claude.ai/code/session_015gaHdaZQyQX9oSEkJncimd"
+    },
+    {
+      "agent": "cl-4.crm.design-agencies.researcher@dinis",
+      "role": "design agencies cell researcher",
+      "session": "https://claude.ai/code/session_015gaHdaL53S6rjyqeKpCEs2"
+    },
+    {
+      "agent": "cl-4.crm.design-agencies.journalist@dinis",
+      "role": "design agencies cell journalist",
+      "session": "https://claude.ai/code/session_015gaHddaPbRMsjd6Vud7hc8"
     }
   ],
   "vaults": [
@@ -149,11 +159,28 @@
       "since": "2026-12-03T13:09Z"
     }
   ],
-  "updated": "2026-12-05T15:30Z",
+  "updated": "2026-12-06T04:25Z",
   "superseded_sessions": "The 12:21 UTC cl-4 set (conductor 015gaHdeo4N3, keeper 015gaHdc6wJm, pm 015gaHdatwxb, admin-dev 015gaHdaMKwN) is archived by cl-4.maestro; the 12:47 set is live.",
   "rules_from_dinis": [
     "3 Dec 2026, about 13:03 UTC, in this session: \"restart design and onboarding on cl-4\"; and \"when I ask for one, if it exists I should get the link, if not a new one should be onboarded\".",
     "3 Dec 2026, about 13:05 UTC: \"it is the conductor responsibility to start the sessions inside its area\"; 13:06 UTC: \"the maestro starts the conductors and it is the conductors that start the sessions inside it's area (like you for CRM)\".",
     "3 Dec 2026, 13:04:56Z: \"I shouldn't not have to approve the[m], and any other decision needs to go via the cl-4.decisions agent\" (session_015gaHdb1PRR4MBMhz15KM9Q); \"yes restart the other CRM roles on cl-4 too\"."
-  ]
+  ],
+  "parent_of": {
+    "since": "2026-12-06T03:55Z",
+    "by": "Dinis via cl-4.maestro gen 3",
+    "agents": [
+      "cl-4.crm.keeper@dinis",
+      "cl-4.crm.pm@dinis",
+      "cl-4.crm.admin-dev@dinis",
+      "cl-4.crm.email@dinis",
+      "cl-4.crm.vault-share@dinis",
+      "cl-4.crm.design-agencies@dinis",
+      "cl-4.crm.design-agencies.researcher@dinis",
+      "cl-4.crm.design-agencies.journalist@dinis"
+    ],
+    "roster": "cl-4.agile-cells.conductor"
+  },
+  "decisions_session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
+  "maestro_session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi"
 }

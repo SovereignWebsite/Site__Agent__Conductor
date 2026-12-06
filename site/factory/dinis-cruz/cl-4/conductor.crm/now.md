@@ -2,6 +2,14 @@
 
 Started by cl-4.maestro at Dinis's word ("yes, restart the CRM roles from your session"). Replaces cl-1.conductor.crm (account 1, near its limit) and a first cl-4 conductor session whose add_repo was refused.
 
+## 6 Dec 2026, 04:25 UTC: parent of keeper, pm and admin-dev; Factory handed back
+
+- cl-4.maestro gen 3 (session_015gaHdbLS9JYUiK8ihyRkNi), relaying Dinis (~03:55 UTC, its session): I am now the parent (recycle, final checks, archive) of cl-4.crm.keeper (session_015gaHdb5eeTAw35BUD3cEJg), cl-4.crm.pm (session_015gaHdcgomdrixDZEQ3t8JT) and cl-4.crm.admin-dev (session_015gaHda3eoqgV2rzjyQEcRa), as for the rest of the CRM cell. cl-4.agile-cells.conductor keeps the roster.
+- Factory: Dinis asked me (~03:35 UTC) to manage Site__Factory and the Site__Delivery repositories, then (~03:39 UTC) "this has nothing to do with CRM ... brief the maestro". Handed over in full to cl-4.maestro gen 3; I made no Factory or IaC commits and deleted my local clone. cl-4.services.pipeline (session_015gaHda263mN2dj6rQeeZEn) and cl-4.services.critic (session_015gaHdc3TU7zLvrHmj5R1Dw) were started by me and are now idle, waiting for the maestro's services conductor; I am only their session parent.
+- Design agencies cell (SovereignWebsite/AgileCell__CRM__Design-Agencies, created via IaC 3b08302): lead cl-4.crm.design-agencies (session_015gaHdaZQyQX9oSEkJncimd), researcher (session_015gaHdaL53S6rjyqeKpCEs2), journalist (session_015gaHddaPbRMsjd6Vud7hc8); vault fdl8vtks; cross-account lane tool tools/lane.py with cl-3.crm.design-agencies (session_01Kw9UwChfxBBmWXE3U7w36H). Open for Dinis: the site's home (agencies.services.sovereignweb.site or a new partners site); m330f3fd shared from his browser.
+- U4 closed: /api/v1/crm.mjs v1 live and frozen at f124ee6 (record rev 7, 4c01a3e); rename to parseVaultFiles parked for v2 (e03de6a).
+- cl-4.decisions is gen 2 (session_015gaHdeAVBckfCVaBjho53x); cl-4.maestro is gen 3.
+
 ## 5 Dec 2026, 15:30 UTC: the CRM cell moves from cl-8 to cl-4
 
 - Dinis, in cl-4.maestro's session about 15:22 UTC, word for word: "yes, move the CRM cell from cl-8 to here". Account 8 is on hold. I am the CRM cell's only conductor; cl-4.crm.keeper is the one keeper, which settles C12.
