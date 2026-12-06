@@ -8,3 +8,5 @@
 
 Hand-over notes (latest first):
 - gen 1 (6 Dec 2026): set-up done; renamed (dropped .twin); design cell proposal drafted, waiting on Dinis (now.md).
+
+Start prompts this conductor writes (for its cell's agents) always include: name and generation, model, both repositories (agent type and work), lane folder, key steps, trailers, the accountant's push rule, recycle point, reporting by send_message, and a role.md with Do, Never and Wrong session naming the owners (cl-3.abp's licence condition, Site__Agent__Maestro cc1448f). Templates: the research and design prompts of 6 Dec 12:47 UTC (sessions session_01Kw9UwDiKRiLHk8Ka1pBWgD, session_01Kw9UwFKFAZ1B1YqA7saBRh).

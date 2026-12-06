@@ -74,11 +74,12 @@
       "id": "V2",
       "lane": "review",
       "title": "ChatGPT review of D1 against C1",
-      "status": "open",
+      "status": "ready",
       "depends_on": [
         "D1"
       ],
-      "files": "reviews/V2__chatgpt.md"
+      "files": "reviews/V2__chatgpt.md",
+      "how": "reviews/README.md (same prompt, task V2: the options in design/D1/ against checklists/home-review.md)"
     },
     {
       "id": "P1",
@@ -112,6 +113,6 @@
       "files": "handoff/"
     }
   ],
-  "updated": "2026-12-06T13:05Z",
+  "updated": "2026-12-06T13:12Z",
   "delivery": "Factory delivery requested (delivery-request/request.json); F number and Site__Delivery__ repository from cl-4, pending"
 }
