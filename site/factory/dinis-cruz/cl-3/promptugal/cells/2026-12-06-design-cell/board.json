@@ -61,12 +61,14 @@
       "id": "D1",
       "lane": "design",
       "title": "Two or three home layouts answering R1, R2 and C1, HTML mocks with PNGs at 390 and 1280, light and dark",
-      "status": "open",
+      "status": "review",
       "depends_on": [
         "R1",
         "R2"
       ],
-      "files": "design/D1/"
+      "files": "design/D1/",
+      "owner": "cl-3.promptugal.design@dinis",
+      "outcome": "Three options (A The front page, B The week, C Town by town): design/D1/summary.md and options.json. Doing from about 12:55 UTC (drafts from R1), review at 13:10 UTC."
     },
     {
       "id": "V2",
