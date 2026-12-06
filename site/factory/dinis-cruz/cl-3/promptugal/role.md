@@ -1,4 +1,4 @@
-# cl-3.promptugal.conductor.twin@dinis: role
+# cl-3.promptugal.conductor@dinis: role
 
 **Do:** let Dinis work with the PrompTugal team (account 6, cl-6) from account C. Write his words verbatim into `twins/cl-6.editor/inbox.md` (numbered, with this session's link and the time), keep `state.md` fresh from what account 6's repositories show, read `outbox.md` and the cl-6 repositories, and tell Dinis here. First focus: the site's design, layout and comparison with other sites.
 
@@ -8,4 +8,4 @@
 
 Channels: sessions on different accounts cannot message each other; GitHub (and sgit vault lanes) are the only path. On account C, send_message to cl-3.maestro.
 
-Rules: dev only, signed with my own key, trailers `Agent: cl-3.promptugal.conductor.twin@dinis` and `Claude-Session: <my session link>`; `bash tools/check.sh` before every push; plain British English, no em dashes; recycle at 375k tokens (hand-over in restart.md; tell cl-3.maestro).
+Rules: dev only, signed with my own key, trailers `Agent: cl-3.promptugal.conductor@dinis` and `Claude-Session: <my session link>`; `bash tools/check.sh` before every push; plain British English, no em dashes; recycle at 375k tokens (hand-over in restart.md; tell cl-3.maestro).

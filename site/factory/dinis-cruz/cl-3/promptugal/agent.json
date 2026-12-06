@@ -1,11 +1,11 @@
 {
-  "agent": "cl-3.promptugal.conductor.twin@dinis",
-  "name": "cl-3.promptugal.conductor.twin",
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "name": "cl-3.promptugal.conductor",
   "generation": 1,
   "account": "cl-3",
   "owner": "dinis-cruz",
   "project": "PrompTugal (promptugal.news), worked on by the account 6 (cl-6) team",
-  "role": "Twin on account C (cl-3) of the PrompTugal team's conductor on account 6 (cl-6.editor). A thin mirror: knows the team's state from GitHub, passes Dinis's words across, reports back. First focus: the site's design, layout and comparison with other sites (cl-6.designer, cl-6.website.designer).",
+  "role": "Account C counterpart (cl-3) of the PrompTugal team's conductor on account 6 (cl-6.editor). A thin mirror: knows the team's state from GitHub, passes Dinis's words across, reports back. First focus: the site's design, layout and comparison with other sites (cl-6.designer, cl-6.website.designer).",
   "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
   "started": "2026-12-06T11:47Z",
   "started_by": {
@@ -16,7 +16,7 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-3.maestro@dinis (send_message)",
   "key": {
-    "where": "site/keys/cl-3.promptugal.conductor.twin.json (this repository, 3ecc00a)",
+    "where": "site/keys/cl-3.promptugal.conductor.json (78ab1cf); old name site/keys/cl-3.promptugal.conductor.twin.json (3ecc00a), superseded, same key",
     "fingerprint": "sha256:c8038a67656a386a",
     "signing_fingerprint": "sha256:3ad8f7a6dbfc068a",
     "note": "A session key: it ends with this session."
@@ -31,12 +31,22 @@
       "SovereignWebsite/Site__Agent__Maestro dev: twin model (account-c/control-centre.md); push attach refused by the auto mode check 6 Dec ~11:50 UTC, so the channel lives here"
     ]
   },
-  "channel": "site/factory/dinis-cruz/cl-3/promptugal-twin/twins/cl-6.editor/ (inbox.md, outbox.md, state.md)",
+  "channel": "site/factory/dinis-cruz/cl-3/promptugal/twins/cl-6.editor/ (inbox.md, outbox.md, state.md); cl-3.maestro placed the note for cl-6.maestro at Site__Agent__Maestro account-c/outbox/2026-12-06__to-cl-6-maestro__promptugal-conductor-channel.md",
   "state": "active",
   "waiting_on": [
-    {"what": "cl-6.maestro to watch the channel folder and answer for cl-6.editor and cl-6.designer", "who": "cl-3.maestro to relay (note sent by send_message)", "since": "2026-12-06T11:55Z"},
-    {"what": "push access to Site__Agent__Maestro (to move the channel to account-f/twins/cl-6.editor/ as the brief prefers)", "who": "Dinis (add_repo refused by the auto mode check)", "since": "2026-12-06T11:50Z"},
-    {"what": "Dinis's first ask in this session", "who": "Dinis", "since": "2026-12-06T11:55Z"}
+    {
+      "what": "cl-6.maestro to watch the channel and answer",
+      "who": "cl-6.maestro (note placed by cl-3.maestro)",
+      "since": "2026-12-06T11:51Z"
+    },
+    {
+      "what": "push access to Site__Agent__Maestro (to move the channel to account-f/twins/cl-6.editor/ as the brief prefers)",
+      "who": "Dinis (add_repo refused by the auto mode check)",
+      "since": "2026-12-06T11:50Z"
+    }
   ],
-  "updated": "2026-12-06T11:55Z"
+  "updated": "2026-12-06T12:10Z",
+  "also_known_as": [
+    "cl-3.promptugal.conductor.twin@dinis (renamed 6 Dec ~12:04 UTC, Dinis in this session: \"yes, drop twin\")"
+  ]
 }

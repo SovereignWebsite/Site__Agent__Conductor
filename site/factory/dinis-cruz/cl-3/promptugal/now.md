@@ -1,0 +1,12 @@
+# cl-3.promptugal.conductor: now (6 Dec 2026, 12:15 UTC)
+
+Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key signing sha256:3ad8f7a6dbfc068a (site/keys/cl-3.promptugal.conductor.json, 78ab1cf).
+
+Renamed from cl-3.promptugal.conductor.twin at Dinis's word in this session (~12:04 UTC: "yes, drop twin"): title, key file (old one marked superseded, same key), area path (was cl-3/promptugal-twin/), index, trailers.
+
+Doing: Dinis's ask (inbox item 1, ~12:04 UTC): a cell for design, layout and market research on other sites, with ChatGPT onboarded as reviewer, communicating through one shared git repository. Draft: cells/2026-12-06-design-cell/proposal.md. Waiting on Dinis: repository name and owner, ChatGPT's access (push or read only), whether to start more sessions, build stays with account 6.
+
+Open
+- Channel to account 6: twins/cl-6.editor/; cl-3.maestro placed the note for cl-6.maestro (Site__Agent__Maestro account-c/outbox/2026-12-06__to-cl-6-maestro__promptugal-conductor-channel.md). No answer from account 6 yet.
+- Brief vs records: cl-6.editor's current session per account 6 is session_016CrbJNbuUZZbhasEjY94H6, not the brief's session_016CrbJMggC4y2hshcvCKav4 (state.md).
+- tools/check.sh fails on site/index.html (no Open Graph tags): there before my commits, not in my area.

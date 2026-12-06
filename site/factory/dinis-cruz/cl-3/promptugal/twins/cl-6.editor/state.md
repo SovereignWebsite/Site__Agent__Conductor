@@ -1,6 +1,6 @@
 # PrompTugal team state, as read by the twin (6 Dec 2026, ~11:50 UTC)
 
-Source: account 6 repositories on dev, shallow clones read 6 Dec ~11:50 UTC. Facts are theirs; anything not found is marked so. Kept by cl-3.promptugal.conductor.twin until the team writes its own.
+Source: account 6 repositories on dev, shallow clones read 6 Dec ~11:50 UTC. Facts are theirs; anything not found is marked so. Kept by cl-3.promptugal.conductor until the team writes its own.
 
 ## Where to look
 - cl-6.maestro home: SovereignWebsite/Site__Agent__Maestro__Claude__6, `site/factory/dinis-cruz/account-f/` (now.md, sessions.json, sessions/*/handover.md). Last commit 0ae3ecb, 6 Dec 10:56Z.
