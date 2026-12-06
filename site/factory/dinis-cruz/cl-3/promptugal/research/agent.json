@@ -27,5 +27,7 @@
   "cell_folder": "site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/",
   "state": "idle, tasks R1 R2 C1 in review",
   "waiting_on": [],
-  "updated": "2026-12-06T13:45Z"
+  "updated": "2026-12-06T13:50Z",
+  "lane_now": "site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/research/now.md",
+  "setup": "site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/research/setup.json"
 }

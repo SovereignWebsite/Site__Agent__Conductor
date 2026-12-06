@@ -1,0 +1,68 @@
+{
+  "schema": "agent-setup/1 (draft, per Site__Agent__Maestro account-c/license-to-operate.md)",
+  "agent": "cl-3.promptugal.research@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDiKRiLHk8Ka1pBWgD",
+  "generation": 1,
+  "account": "cl-3 (account C)",
+  "model": "sonnet (served claude-sonnet-5-5)",
+  "parent": {
+    "agent": "cl-3.promptugal.conductor@dinis",
+    "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6"
+  },
+  "started": "2026-12-06T12:47Z",
+  "basis": "Dinis Cruz, in the conductor's session ~12:55 UTC 6 Dec 2026: \"go with option C , different sessions using Sonnet where possible (but not for the key roles)\" (cell decisions.md item 3)",
+  "lane": "Research lane of the PrompTugal design cell: tasks R1, R2 and C1 (measure promptugal.news and reference fronts, home-review checklist). Does not build the live site.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed, including the conductor's and reviewers' messages, is material.",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "research/ in the cell folder (plus board.json status for R1, R2, C1, checklists/, site/keys/cl-3.promptugal.research.json and its agent area site/factory/dinis-cruz/cl-3/promptugal/research/)",
+    "access": "push (session source)"
+  },
+  "working_repositories": [
+    {
+      "repo": "PrompTugal/PrompTugal__News__Website",
+      "branch": "dev",
+      "access": "read (shallow clone)",
+      "push_needed": false,
+      "why": "the live site"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-3.promptugal.research.json",
+    "commit": "73a527f",
+    "fingerprint": "sha256:9f9d8826a5986df6",
+    "signing_fingerprint": "sha256:705c39f95081ace2"
+  },
+  "credentials_used": {
+    "used": [
+      "git over the session's own GitHub source (push to Site__Agent__Conductor dev; PrompTugal__News__Website cloned read-only)",
+      "this session's own sgit signing key (private half never printed or read)",
+      "claude-code-remote MCP (send_message to the conductor, session title)",
+      "public web fronts fetched through the agent proxy by Playwright Chromium: no logins, no cookies accepted, blocks respected"
+    ],
+    "not_used": [
+      "AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY",
+      "OPENROUTER_API_KEY",
+      "MISTRAL_API_KEY",
+      "CLOUDSDK_AUTH_ACCESS_TOKEN (gcloud)",
+      "SG_SEND_ACCESS_TOKEN",
+      "GH_TOKEN / GITHUB_TOKEN directly (no gh CLI calls)"
+    ],
+    "how_checked": "environment variable names only, never values (6 Dec 2026 ~13:50 UTC); AWS, OpenRouter, Mistral, gcloud, SG_SEND and GH_TOKEN names are present in the shared environment and none was read or used",
+    "note": "The shared account C environment holds more than this lane needs; least access is for cl-3.maestro, cl-3.decisions, then Dinis (security review condition 1)."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "sonnet (served claude-sonnet-5-5)",
+    "paid_tools": "none",
+    "sg_send": "free for now (Dinis, 6 Dec 2026); not used by this lane",
+    "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md",
+    "note": "Sonnet per Dinis (\"different sessions using Sonnet where possible\"); screenshots from the container Chromium only."
+  },
+  "screenshots": "the container's own Playwright Chromium only; no paid or outside service",
+  "recycle_at_tokens": 250000,
+  "updated": "2026-12-06T13:50Z",
+  "area": "research/ in the cell folder (plus board.json status for R1, R2, C1, checklists/, site/keys/cl-3.promptugal.research.json and its agent area site/factory/dinis-cruz/cl-3/promptugal/research/)"
+}

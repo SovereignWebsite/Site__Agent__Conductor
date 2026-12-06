@@ -84,3 +84,13 @@ Read: the site is very light and fast. The cost is not weight, it is what comes 
 
 ## Method
 `node tools/measure.js https://promptugal.news/ R1-promptugal-home` (see `../README.md`). Chromium, no cache, desktop-class network from a cloud container, so absolute times are indicative only; the pixel positions and counts are exact for that run. The lead story is the first non-header heading with a font size of at least 22 px. I checked it by eye against the screenshots.
+
+## Finding ids (cited by the design lane; list in `../findings.json`)
+- **R1-F1**: Lead headline starts at 1,564 px (390) and 971 px (1280).
+- **R1-F2**: Header chrome is 429 px = 51% of the phone first screen and 328 px = 41% on desktop.
+- **R1-F3**: Six data boxes sit before the lead: 958 px (390) and 500 px (1280).
+- **R1-F4**: No photograph on the page; only wordmark, video poster and two small SVG thumbnails.
+- **R1-F5**: Freshness line 'Updated 6 Dec 2026 · nothing new since 1 Dec' sits after the data boxes (about 860 px desktop, 1,430 px phone); lead dated 30 Nov.
+- **R1-F6**: Video tile: Play button drawn over the wordmark inside the poster; falls after the lead on the phone (about 2,020 px).
+- **R1-F7**: Page is 99 KB in 4 requests, load event 0.14 s (1280) and 0.86 s (390).
+- **R1-F8**: No consent wall, paywall, pop-up or advert.

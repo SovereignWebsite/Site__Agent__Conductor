@@ -69,3 +69,6 @@ All positions are px from the top of the page. Heuristics are automatic; the Mar
     "top_advert_px", "minor_overlays", "time_elements", "region_served", "what_reader_sees", "freshness_visible", "notes" } ]
 ```
 A field is `null` when it could not be measured; "reached": false rows carry the reason in "notes". Field names are the same in R1's measures.json, so the cell's pages can draw R1 and R2 with one reader.
+
+## Finding ids
+`findings.json` lists every finding with a stable id: `R1-F1` to `R1-F8` (the current home, in `R1-promptugal-home/notes.md`) and `R2-F1` to `R2-F9` (patterns across sites, numbered in `R2-summary.md` as `[R2-Fn]`). Shape: `[ {id, finding, measure, source} ]`. Ids do not change; a new finding gets the next number.

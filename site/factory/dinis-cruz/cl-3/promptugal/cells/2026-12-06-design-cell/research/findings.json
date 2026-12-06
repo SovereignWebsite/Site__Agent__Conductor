@@ -1,0 +1,104 @@
+[
+ {
+  "id": "R1-F1",
+  "finding": "Lead headline starts at 1,564 px (390) and 971 px (1280)",
+  "measure": "lead_top_px 1564 / 971",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R1-F2",
+  "finding": "Header chrome is 429 px = 51% of the phone first screen and 328 px = 41% on desktop",
+  "measure": "chrome_bottom_px 429 / 328",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R1-F3",
+  "finding": "Six data boxes sit before the lead: 958 px (390) and 500 px (1280)",
+  "measure": "strip 443-1401 / 342-842",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R1-F4",
+  "finding": "No photograph on the page; only wordmark, video poster and two small SVG thumbnails",
+  "measure": "images_total 3, svg 4",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R1-F5",
+  "finding": "Freshness line 'Updated 6 Dec 2026 · nothing new since 1 Dec' sits after the data boxes (about 860 px desktop, 1,430 px phone); lead dated 30 Nov",
+  "measure": "",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R1-F6",
+  "finding": "Video tile: Play button drawn over the wordmark inside the poster; falls after the lead on the phone (about 2,020 px)",
+  "measure": "",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R1-F7",
+  "finding": "Page is 99 KB in 4 requests, load event 0.14 s (1280) and 0.86 s (390)",
+  "measure": "kb 99, requests 4",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R1-F8",
+  "finding": "No consent wall, paywall, pop-up or advert",
+  "measure": "",
+  "source": "R1-promptugal-home/notes.md"
+ },
+ {
+  "id": "R2-F1",
+  "finding": "Lead headline in first screen on 12 of 13 (phone, median 577 px) and 12 of 14 (desktop, median 706 px); PrompTugal lowest",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F2",
+  "finding": "First picture in first screen on 10 of 13 (phone, median 433 px) and 13 of 14 (desktop, median 480 px); PrompTugal about 1,406 px desktop",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F3",
+  "finding": "Header median 123 px phone (14%) and 250 px desktop; PrompTugal tallest non-advert header",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F4",
+  "finding": "9 of 14 have a 100 to 295 px advert above the lead; PrompTugal none",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F5",
+  "finding": "8 of 14 interrupt the first screen; 5 of 14 cover its centre with a consent card or pop-up; PrompTugal none",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F6",
+  "finding": "10 of 14 date or age their cards; none showed a 'nothing new since' line",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F7",
+  "finding": "Median 8.4 MB and about 146 requests; PrompTugal 99 KB and 4 requests",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F8",
+  "finding": "Data-led fronts (Our World in Data, The Pudding) do not put data boxes before the story",
+  "measure": "",
+  "source": "R2-summary.md"
+ },
+ {
+  "id": "R2-F9",
+  "finding": "11 of 14 pair a picture lead with a latest list or column",
+  "measure": "",
+  "source": "R2-summary.md"
+ }
+]
