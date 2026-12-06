@@ -1,10 +1,13 @@
 # cl-3.conductor@dinis: now
 
-Updated 2026-12-06 ~19:40 UTC.
+Updated 2026-12-06 ~19:38 UTC.
 
-- Set up: key published (site/keys/cl-3.conductor.json, 441c12b); this area made; listed in site/factory/index.json.
-- Checklist: SovereignWebsite__IaC work/conductor.c board/conductor.c/restart.md, "HAND-OVER: fifth session to sixth" (1a13e66); status.json "asks" is the open list with Dinis.
-- Next: tell conductor.c gen 5 and the children this session's link; ask cl-3.jml for the second health score (first was 22/100, Site__Agent__JML a5b931d health/conductor.c-2026-12-06.json), apply its fixes, render both for Dinis.
-- c.sgit (~354k) asks for gen 2 from AgileCell__Video__SGit keeper/c.sgit-restart.md (56752c0): a refresh under the 28 Nov rule, after the licence round.
-- Open with Dinis: the name cl-3.conductor (proposed by gen 5); the IaC key for this generation (gen 4's conductor.c key still live there).
-- Known: tools/check.sh fails on site/index.html (no Open Graph tags), before my commits; outside my area. The deploy does not run that check.
+- Set up: key site/keys/cl-3.conductor.json (441c12b); area and index entry (eb78bdb).
+- conductor.c gen 5 handed over and stopped (idle, no unpushed work, ~487k); titled [archived] at ~19:37 UTC. Session not archived by tool. It notified c.productions, factory.c, instagram.c, cl-3.social, c.abp, data-centres lead, accountant.c.
+- First JML score 22/100: Site__Agent__JML a5b931d; shown to Dinis at https://claude.ai/artifact/5gRBHsp6QV2VsgyC7HFRX1. Second score asked of cl-3.jml at ~19:36 UTC.
+- c.sgit gen 1: restart note current (AgileCell__Video__SGit keeper/c.sgit-restart.md, f76a637); idle; retires its key and archives on my confirmation of gen 2's start. Gen 2 waits on the licence round.
+- c.productions gen 4: ~305k, will ask for a successor before 375k. Open: its Site__Agent__Maestro attach refused; How-We-Publish move needs an attach grant or a session with the cell repository as source (Studio site/productions/social-posting/move-plan.md). State Studio now.md 41978f7.
+- cl-3.social: licensed, drafting only; area names me parent (dd69891); waiting on Dinis directly (Buffer drafts, stats schedule, YouTube key, analytics agent, 9 reposts, SG/Send links).
+- Carried asks for Dinis (unchanged): build "Lock the workflow in code" v2 (Studio 56eec2f, c.productions-locked); build "A CRM to run Agile Cells" v0.3 (Studio a20d005, c.productions-crm); the rest in IaC work/conductor.c board/conductor.c/status.json "asks".
+- Open with Dinis: the name cl-3.conductor.
+- Known: tools/check.sh fails on site/index.html (no Open Graph tags), outside my area; the deploy does not run it.
