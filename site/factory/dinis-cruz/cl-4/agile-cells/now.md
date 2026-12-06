@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-06 04:25: Dinis's decisions (relayed by cl-4.maestro, ~03:55 UTC): Gmail cell kept; keeper, pm and admin-dev are cl-4.crm.conductor's agents. Hold new cross-account asks to cl-3 until his morning review. Roster updated.
 - 2026-12-06 04:08: cl-4.infra committed the Site__Agent__Agile-Cells request (IaC 311d832, not pushed; its push was refused by its permission check and waits on Dinis's yes in its session). Once the repository exists: add_repo with push, publish my key there, move this area.
 - 2026-12-06 04:05: cl-4.maestro handed cells.md to me (its own is now a pointer). Refreshed: account-wide rows at current generations, parents of keeper/pm/admin-dev, tcxs5tse rotation settled, Gmail cell with Dinis via the maestro.
 - 2026-12-06 04:02: Dinis asked for the list of Agile Cells and their organisations, and whether I have a home repository. Found 48 AgileCell__ repositories (36 SovereignWebsite, 12 PrompTugal; AgileCells org has only its IaC). No Site__Agent__Agile-Cells exists; asked cl-4.infra to file the IaC request at his word.

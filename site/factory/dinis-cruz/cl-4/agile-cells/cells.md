@@ -31,7 +31,7 @@ Stale or missing:
 - No key in the cell repository for the lead, cl-4.crm.keeper.
 - Five agents cannot attach the cell repository (admin-dev, design, onboarding, qa, ontologist's push); most CRM sessions last moved 5 Dec ~15:26 UTC.
 - cl-4.services.pipeline and cl-4.services.critic were started from the CRM conductor's session; they now belong to cl-4.services.conductor (not this cell).
-- keeper, pm and admin-dev were started by cl-4.maestro gen 1 (archived), so their parent is now cl-4.maestro; the maestro is proposing to Dinis that cl-4.crm.conductor takes them.
+- keeper, pm and admin-dev are cl-4.crm.conductor's agents (its children for recycle and archive): Dinis, ~03:55 UTC 6 Dec, relayed by cl-4.maestro.
 
 ## Gmail: AgileCell__Tool__Gmail
 - Site: https://gmail.tool.cells.sovereignweb.site. Last commit 76ca955, 3 Dec 13:09 UTC (the IaC seed). No work recorded since.
@@ -44,7 +44,7 @@ Stale or missing:
 Stale or missing:
 - Maintainer conductor.c is not an account 4 agent; account 4 has no Gmail conductor.
 - The lead has no key in the cell repository and is not in agents.json; the maestro's cells.md has its home as "Site__Agent__Mail (to confirm)".
-- The cell has not been used since it was made: confirm or wind down is Dinis's call; cl-4.maestro is asking him (6 Dec).
+- Kept: Dinis, ~03:55 UTC 6 Dec, relayed by cl-4.maestro: "because you're gonna have to do a lot of work on it". State: no work yet.
 
 ## Design agencies: AgileCell__CRM__Design-Agencies (child of the CRM cell)
 - Site: https://design-agencies.crm.cells.sovereignweb.site. Last commit 9c4574b, 6 Dec 03:48 UTC.
@@ -56,7 +56,7 @@ Stale or missing:
 | cl-4.crm.design-agencies (lead) | session_015gaHdaZQyQX9oSEkJncimd | running |
 | cl-4.crm.design-agencies.researcher | session_015gaHdaL53S6rjyqeKpCEs2 | idle; hook notes on dev 96fbc37 |
 | cl-4.crm.design-agencies.journalist | session_015gaHddaPbRMsjd6Vud7hc8 | idle; drafts on dev, publication waits on Dinis |
-| cl-3.crm.design-agencies (account C counterpart, T-002) | session_01Kw9UwChfxBBmWXE3U7w36H (from its commit trailer) | joined 6 Dec 03:25 UTC; cross-account inbox round trip done 03:55 |
+| cl-3.crm.design-agencies (account C counterpart, T-002; new cl-3 asks on hold until Dinis's morning review, 6 Dec) | session_01Kw9UwChfxBBmWXE3U7w36H (from its commit trailer) | joined 6 Dec 03:25 UTC; cross-account inbox round trip done 03:55 |
 
 Stale or missing:
 - Not in the maestro's cells.md at all.
