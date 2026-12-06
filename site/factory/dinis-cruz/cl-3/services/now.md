@@ -1,6 +1,8 @@
 # cl-3.services.conductor@dinis, gen 1: now
 
-Updated 2026-12-06T13:08Z (was 2026-12-06T12:37Z). State: 🟣 setting up, licence round under way. Session: https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju
+Updated 2026-12-06T13:09Z. State: 🟢 licensed with conditions. Session: https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju
+
+**Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (issued 13:09Z by cl-3.maestro, with conditions: no Factory push until the org grant, Factory changes via cl-4.services.conductor and pipeline; quotes before any F-0016 generation and before planning site sessions).
 
 **Cost:** 2026-12-06T12:37Z, about 1.41 USD this session, 130k tokens in context (get_session at 12:36Z); model opus; no paid tools; budget owner Dinis (account C weekly limit).
 
@@ -17,5 +19,6 @@ Updated 2026-12-06T13:08Z (was 2026-12-06T12:37Z). State: 🟣 setting up, licen
 - cl-3.maestro reports Dinis has said yes to account C push on Site__Factory; it needs a SovereignWeb-Site org owner's grant in GitHub. Push still 403 at 13:08Z.
 
 ## Next
-1. Licence issued by cl-3.maestro once JML C1 is settled.
-2. Then F-0016 (quote to Dinis before any generation) and the plan for the sovereignweb.site and agents.sovereignweb.site agents (quote from get_session figures first; start prompts per .agent-setup.md section 5; none starts without Dinis's yes).
+1. F-0016 (quote to Dinis before any generation) and the plan for the sovereignweb.site and agents.sovereignweb.site agents (quote from get_session figures first; start prompts per .agent-setup.md section 5; none starts without Dinis's yes).
+
+Account C films filed by cl-4 (per cl-3.maestro 13:09Z): F-0017 Newsreel No. 1, F-0018 Data centres 1, F-0019 Data centres 2 (Gen Z), F-0020 Not one frame (c.productions).

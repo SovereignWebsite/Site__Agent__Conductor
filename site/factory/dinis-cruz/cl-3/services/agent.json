@@ -22,19 +22,15 @@
     "signing_fingerprint": "sha256:e25107a52f898e9f",
     "factory_copy": "44ae8f8, local branch hold/cl-3.services.conductor-key, unpushed"
   },
-  "state": "🟣 setting up; awaiting the licence round",
+  "state": "🟢 licensed with conditions",
   "waiting_on": [
     {
       "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",
       "who": "SovereignWeb-Site org owner's GitHub grant (Dinis has said yes, per cl-3.maestro 13:07Z); meanwhile Factory changes via cl-4.services.conductor and cl-4.services.pipeline (61abcd4)",
       "since": "2026-12-06T12:32Z"
-    },
-    {
-      "what": "licence round",
-      "who": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
-      "since": "2026-12-06T12:32Z"
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/services/setup.json",
-  "updated": "2026-12-06T13:08Z"
+  "updated": "2026-12-06T13:09Z",
+  "licence": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json"
 }
