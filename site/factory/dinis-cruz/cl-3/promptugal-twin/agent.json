@@ -1,0 +1,42 @@
+{
+  "agent": "cl-3.promptugal.conductor.twin@dinis",
+  "name": "cl-3.promptugal.conductor.twin",
+  "generation": 1,
+  "account": "cl-3",
+  "owner": "dinis-cruz",
+  "project": "PrompTugal (promptugal.news), worked on by the account 6 (cl-6) team",
+  "role": "Twin on account C (cl-3) of the PrompTugal team's conductor on account 6 (cl-6.editor). A thin mirror: knows the team's state from GitHub, passes Dinis's words across, reports back. First focus: the site's design, layout and comparison with other sites (cl-6.designer, cl-6.website.designer).",
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "started": "2026-12-06T11:47Z",
+  "started_by": {
+    "agent": "cl-3.maestro@dinis (gen 5)",
+    "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK",
+    "basis": "Dinis Cruz, typed in cl-3.maestro gen 5's session ~11:45 UTC 6 Dec 2026: \"yes ... can you start by creating the twin conductor here and I'll take it from there\""
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-3.maestro@dinis (send_message)",
+  "key": {
+    "where": "site/keys/cl-3.promptugal.conductor.twin.json (this repository, 3ecc00a)",
+    "fingerprint": "sha256:c8038a67656a386a",
+    "signing_fingerprint": "sha256:3ad8f7a6dbfc068a",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area): key, status, the twin channel",
+    "work": [
+      "PrompTugal/PrompTugal__News__Website dev: the live site promptugal.news, design/ mocks (home v1 to v5), cl-6.website, .website.designer and .website.dev areas (read, shallow clone)",
+      "PrompTugal/PrompTugal__Agent__Designer dev: cl-6.designer's home, incl. the 1 Dec homepage review with the comparison against other news sites (read)",
+      "PrompTugal/PrompTugal__Agent__Editor dev: cl-6.editor's home and now.md (read)",
+      "SovereignWebsite/Site__Agent__Maestro__Claude__6 dev: cl-6.maestro's home, sessions.json, now.md, hand-overs (read)",
+      "SovereignWebsite/Site__Agent__Maestro dev: twin model (account-c/control-centre.md); push attach refused by the auto mode check 6 Dec ~11:50 UTC, so the channel lives here"
+    ]
+  },
+  "channel": "site/factory/dinis-cruz/cl-3/promptugal-twin/twins/cl-6.editor/ (inbox.md, outbox.md, state.md)",
+  "state": "active",
+  "waiting_on": [
+    {"what": "cl-6.maestro to watch the channel folder and answer for cl-6.editor and cl-6.designer", "who": "cl-3.maestro to relay (note sent by send_message)", "since": "2026-12-06T11:55Z"},
+    {"what": "push access to Site__Agent__Maestro (to move the channel to account-f/twins/cl-6.editor/ as the brief prefers)", "who": "Dinis (add_repo refused by the auto mode check)", "since": "2026-12-06T11:50Z"},
+    {"what": "Dinis's first ask in this session", "who": "Dinis", "since": "2026-12-06T11:55Z"}
+  ],
+  "updated": "2026-12-06T11:55Z"
+}

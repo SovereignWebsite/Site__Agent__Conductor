@@ -162,6 +162,12 @@
           "account": "cl-4",
           "project": "Agile Cells (account 4)",
           "path": "/factory/dinis-cruz/cl-4/agile-cells/agent.json"
+        },
+        {
+          "agent": "cl-3.promptugal.conductor.twin@dinis",
+          "account": "cl-3",
+          "project": "PrompTugal (twin of cl-6.editor)",
+          "path": "/factory/dinis-cruz/cl-3/promptugal-twin/agent.json"
         }
       ]
     }
