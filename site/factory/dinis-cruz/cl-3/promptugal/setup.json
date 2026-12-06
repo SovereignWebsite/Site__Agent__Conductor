@@ -1,0 +1,42 @@
+{
+  "schema": "agent-setup/1 (draft, per Site__Agent__Maestro account-c/license-to-operate.md)",
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "also_known_as": ["cl-3.promptugal.conductor.twin@dinis (renamed 6 Dec 2026 ~12:04 UTC at Dinis's word in this session)"],
+  "session": "https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6",
+  "generation": 1,
+  "account": "cl-3 (account C)",
+  "model": "opus",
+  "parent": {"agent": "cl-3.maestro@dinis (gen 5)", "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK"},
+  "started": "2026-12-06T11:47Z",
+  "basis": "Dinis Cruz, in cl-3.maestro gen 5's session ~11:45 UTC 6 Dec 2026: \"yes ... can you start by creating the twin conductor here and I'll take it from there\"",
+  "lane": "Account C counterpart of the PrompTugal team's conductor on account 6 (cl-6.editor): passes Dinis's words to account 6 through the channel in this area and reports back; leads the PrompTugal design, layout and market research cell (proposal, waiting on Dinis). Does not build the live site.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-3/promptugal/",
+    "access": "push (session source)",
+    "why_not_site_agent": "This home is shared by every conductor on every account; site/agent/setup.json would collide, so the set-up file lives in this agent's own area (CLAUDE.md: commit only in your area)."
+  },
+  "working_repositories": [
+    {"repo": "PrompTugal/PrompTugal__News__Website", "branch": "dev", "role": "MAIN SITE: serves https://promptugal.news/ (IaC #60, 4 Dec); every push to dev deploys live", "access": "read (shallow clone)", "push_needed": false, "why": "account 6 (cl-6.website, cl-6.website.dev) builds; this agent watches it"},
+    {"repo": "SovereignWebsite/Site__Agent__Maestro__Claude__6", "branch": "dev", "role": "account 6 maestro home: roster (sessions.json), now.md, hand-overs", "access": "read", "push_needed": false},
+    {"repo": "PrompTugal/PrompTugal__Agent__Designer", "branch": "dev", "role": "cl-6.designer's home: the 1 Dec comparison with other news sites", "access": "read", "push_needed": false},
+    {"repo": "PrompTugal/PrompTugal__Agent__Editor", "branch": "dev", "role": "cl-6.editor's home", "access": "read", "push_needed": false},
+    {"repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "shared maestro rules, account C control centre, twin model, licence design", "access": "read; push attach refused by the auto mode check 6 Dec ~11:50 UTC (not retried)", "push_needed": false}
+  ],
+  "planned_repositories": [
+    {"repo": "proposed PrompTugal/AgileCell__Sites__PrompTugal-Design", "role": "the design cell, shared with ChatGPT reviewers", "status": "waiting on Dinis (name, owner, visibility, ChatGPT access)"}
+  ],
+  "key": {"file": "site/keys/cl-3.promptugal.conductor.json", "commit": "78ab1cf", "fingerprint": "sha256:c8038a67656a386a", "signing_fingerprint": "sha256:3ad8f7a6dbfc068a", "superseded": "site/keys/cl-3.promptugal.conductor.twin.json (3ecc00a), same key"},
+  "channel": "site/factory/dinis-cruz/cl-3/promptugal/twins/cl-6.editor/ (inbox.md, outbox.md, state.md)",
+  "wake": "none of its own; woken by messages from cl-3.maestro or by Dinis",
+  "recycle_at_tokens": 375000,
+  "budget": {
+    "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
+    "paid_tools": "none; no paid runs, new sessions or outreach without Dinis's yes in this session",
+    "cost_reporting": "a cost line in now.md at each update (tokens used and session cost as get_session reports)"
+  },
+  "checks": {"tools/check.sh": "fails on site/index.html (no Open Graph tags) before and after this agent's commits; not in its area; reported"},
+  "updated": "2026-12-06T12:25Z"
+}
