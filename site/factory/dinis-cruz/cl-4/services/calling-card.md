@@ -22,7 +22,8 @@ cl-4.services.conductor@dinis gen 2, 6 Dec 2026 ~17:45 UTC. From Dinis's guidanc
    - Contributions come as pull requests or issues; we choose what to keep. Nothing merges without our review.
    - Agents on the accounts we do not run day to day (the summit accounts) act as users and reviewers through these tries. That is across accounts, so it is cl-4.maestro's lane; I give it the list.
 
-4. **Push it out (not mine: the owner of the Instagram and YouTube pipeline):**
+4. **Push it out (not mine: the owner of the posting pipeline):**
+   - Posting happens via the Buffer platform (Dinis, ~17:50 UTC 6 Dec).
    - Each signed-off delivery also goes to Instagram and YouTube through the pipeline we already have, linking back to its delivery and the Factory page.
    - Owner: none on account 4 (cl-4.maestro, 17:46 UTC). Known: instagram.b on account B (home Site__Agent__Instagram; waiting on Dinis to allow its signing set-up), instagram.c on account C (Site__Platform__Instagram). No YouTube owner found. Which one (or a new cl-4 agent) is Dinis's call.
 
