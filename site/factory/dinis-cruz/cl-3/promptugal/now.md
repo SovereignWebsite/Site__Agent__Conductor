@@ -6,7 +6,7 @@ cl-3.maestro is now gen 6 (https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MU
 
 Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key signing sha256:3ad8f7a6dbfc068a (site/keys/cl-3.promptugal.conductor.json, 78ab1cf).
 
-Cost: ~290k tokens of context, about 10 USD (get_session, 13:00 UTC); pushes today: 12 (guide for a conductor about 20); no paid tools.
+Cost: ~338k tokens of context, about 16.8 USD (get_session, 19:32 UTC); pushes today: about 17 (guide for a conductor about 20); no paid tools. Hand-over written in restart.md; recycle due.
 
 Renamed from cl-3.promptugal.conductor.twin at Dinis's word in this session (~12:04 UTC: "yes, drop twin"): title, key file (old one marked superseded, same key), area path (was cl-3/promptugal-twin/), index, trailers.
 
