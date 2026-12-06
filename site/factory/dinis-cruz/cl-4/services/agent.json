@@ -43,11 +43,6 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "F-0016 filed on the board",
-      "who": "cl-4.services.pipeline",
-      "since": "2026-12-06T03:45Z"
-    },
-    {
       "what": "the sixth delivery repository's name",
       "who": "Dinis",
       "since": "2026-12-06T03:46Z"
@@ -58,12 +53,12 @@
       "since": "2026-12-06T14:18Z"
     },
     {
-      "what": "F-0012 moved",
-      "who": "cl-4.services.pipeline",
-      "since": "2026-12-06T14:18Z"
+      "what": "F-0014 moved, then critic check",
+      "who": "cl-4.services.pipeline, cl-4.services.critic",
+      "since": "2026-12-06T14:26Z"
     }
   ],
-  "updated": "2026-12-06T14:30Z",
+  "updated": "2026-12-06T14:26Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
