@@ -25,12 +25,17 @@
     "fingerprint": "sha256:e9a328fb1abf4073",
     "signing_fingerprint": "sha256:e492d58040d87f3c"
   },
-  "state": "🟢 set up; next: second health score from cl-3.jml",
+  "state": "🟢 set up; health 67/100 (second score), fixes applied, third score asked",
   "waiting_on": [
     {
-      "what": "second health score of this conductor",
-      "who": "cl-3.jml",
-      "since": "2026-12-06T19:40Z"
+      "what": "third health score",
+      "who": "cl-3.jml gen 3",
+      "since": "2026-12-06T19:45Z"
+    },
+    {
+      "what": "retirement of gen 4's conductor.c key in IaC team/keys.json (IaC request)",
+      "who": "Dinis (merge)",
+      "since": "2026-12-06T19:45Z"
     },
     {
       "what": "confirmation of the name cl-3.conductor",
@@ -39,10 +44,10 @@
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
-  "title": "🟢 🧭 cl-3.conductor@dinis (gen 6)",
+  "title": "🟢 ⏳ 🧭 cl-3.conductor@dinis (gen 6)",
   "recycle": {
     "mark": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-06T19:40Z"
+  "updated": "2026-12-06T19:45Z"
 }

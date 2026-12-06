@@ -1,6 +1,8 @@
 # cl-3.conductor@dinis: now
 
-Updated 2026-12-06 ~19:38 UTC.
+Updated 2026-12-06 ~19:45 UTC.
+
+Cost: model Opus (claude-opus-5-5); context and cost_usd not yet reported by get_session (0 at 19:37 UTC); paid tools none; pushes today 5 to Site__Agent__Conductor dev; wakes from others today 3 (cl-3.maestro, cl-3.jml, children's replies).
 
 - Set up: key site/keys/cl-3.conductor.json (441c12b); area and index entry (eb78bdb).
 - conductor.c gen 5 handed over and stopped (idle, no unpushed work, ~487k); titled [archived] at ~19:37 UTC. Session not archived by tool. It notified c.productions, factory.c, instagram.c, cl-3.social, c.abp, data-centres lead, accountant.c.
@@ -13,3 +15,5 @@ Updated 2026-12-06 ~19:38 UTC.
 - Known: tools/check.sh fails on site/index.html (no Open Graph tags), outside my area; the deploy does not run it.
 - Pages deploys on dev: failed at actions/deploy-pages ("Deployment failed, try again later") on 441c12b, 7e66372, 9651435, while eb78bdb and 689f6c6 passed: collisions between near-simultaneous pushes, not content. Fix (a concurrency group in pages.yml) needs the owner's word; reported to cl-3.maestro ~19:39 UTC. site/index.html's missing Open Graph tags (check.sh only) belong to conductor.b (account B, area account-b/sovereignwebsite, last updated 26 Nov); cross-account, so via cl-3.maestro.
 - c.abp told my link (session_01Kw9UwBbdHhsqenPXQsZ2x5). factory.c's id asked of c.productions.
+- Health: second score 67/100 from cl-3.jml gen 2 (Site__Agent__JML fd0a3ac). Fixes applied in this commit: setup.json fields and recycle block, role.md owners, this cost line, area pages (site.json and _render/). Still open: licence (via cl-3.maestro), IaC request to retire gen 4's conductor.c key (Dinis merges). Third score to ask of cl-3.jml gen 3.
+- pages.yml already has a concurrency group (pages, cancel-in-progress false); the failed deploys are GitHub's 'try again later', so no workflow change from me.

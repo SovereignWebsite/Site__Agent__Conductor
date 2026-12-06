@@ -56,11 +56,39 @@
   "wake": "none of its own; woken by Dinis or messages",
   "recycle": {
     "mark": 375000,
+    "recycle_by": 375000,
+    "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md",
+    "successor_started_by": "cl-3.maestro@dinis",
     "how": "get_session context_usage each turn; at 375k: ♻️ title and hand-over in restart.md"
   },
   "budget": "No new sessions (other than refreshes under the 28 Nov standing rule), paid runs or connectors without Dinis's yes in this session.",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area"
   },
-  "updated_at": "2026-12-06T19:40Z"
+  "updated_at": "2026-12-06T19:45Z",
+  "started_at": "2026-12-06T19:33Z",
+  "basis": {
+    "words": "Started by cl-3.maestro gen 6 as conductor.c gen 5's successor (refresh: gen 5 at ~406k, past the 375k mark).",
+    "where": "cl-3.maestro gen 6's start prompt to this session; recycle rule in SovereignWebsite__IaC work/conductor.c board/conductor.c/restart.md (Dinis, 28 Nov: conductors and maestros may refresh a session once clearly needed)",
+    "when": "2026-12-06 ~19:33 UTC"
+  },
+  "lane": "Account C's conductor: starts, recycles and checks account C's agents (c.productions and its leads and seats, instagram.c, cl-3.social, cl-3.crm.design-agencies, factory.c, c.abp, c.sgit, data-centres lead); keeps their claims and asks; reports to Dinis and cl-3.maestro.",
+  "title": "🟢 ⏳ 🧭 cl-3.conductor@dinis (gen 6)",
+  "licence": {
+    "state": "not yet licensed: ask cl-3.maestro for the License to Operate round once set-up passes",
+    "file": null
+  },
+  "health": [
+    {
+      "score": 22,
+      "file": "Site__Agent__JML a5b931d site/factory/dinis-cruz/cl-3/health/conductor.c-2026-12-06.json",
+      "of": "conductor.c gen 5"
+    },
+    {
+      "score": 67,
+      "file": "Site__Agent__JML fd0a3ac site/factory/dinis-cruz/cl-3/health/cl-3.conductor-2026-12-06.json",
+      "of": "cl-3.conductor gen 6"
+    }
+  ],
+  "updated": "2026-12-06T19:45Z"
 }

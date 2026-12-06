@@ -15,3 +15,10 @@ Account C's conductor (gen 6; gens 1 to 5 ran as conductor.c@SovereignWebsite.di
 
 ## Children
 c.productions (gen 4) and its leads and seats, instagram.c (gen 2), cl-3.social, cl-3.crm.design-agencies (gen 2 not started), factory.c, c.abp, c.sgit (asks for gen 2), data-centres lead (idle).
+
+## Wrong session? Who owns what
+- Across cells and accounts, starting maestros and conductors: cl-3.maestro@dinis.
+- Agent set-up, health scores and leavers: cl-3.jml.
+- Policy (ABP): cl-3.abp (c.abp until renamed).
+- Keys and budget: cl-3.security-accountant.
+- A child's own lane: that child (c.productions for films, instagram.c for Instagram, cl-3.social for social drafts, factory.c for IaC requests and keys, c.sgit for the SGit cell).
