@@ -55,7 +55,10 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new repository or outreach"
+    "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new repository or outreach",
+    "model": "read from get_session (no model names in pushed files)",
+    "cost_line": "now.md",
+    "wake": "none"
   },
   "recycle": {
     "mark": 380000,
@@ -63,5 +66,6 @@
     "successor_started_by": "b.maestro"
   },
   "role_file": "role.md",
-  "updated_at": "2026-12-07T22:26Z"
+  "updated_at": "2026-12-07T22:26Z",
+  "wake": "none"
 }

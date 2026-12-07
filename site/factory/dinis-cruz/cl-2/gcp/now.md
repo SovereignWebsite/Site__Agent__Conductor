@@ -12,9 +12,10 @@ Open:
 4. Licence round open (issuer gen 3, 22:25Z): cl-2.jml, cl-2.abp, cl-2.security gen 4, cl-2.accountant asked. Until licensed, nothing beyond set-up and answering Dinis.
 5. cl-2.aws.iam's point 3 (a) to (d): quotes from Google's pages being fetched.
 
-Cost: not reported, 0 tokens of context reported (get_session, 22:26 UTC; the session does not yet report cost or context); paid tools: none; pushes today: 3
+Cost: not reported by get_session at 22:26 UTC (cost and context); paid tools: none; pushes today: 6
 
 ## Log
+- 2026-12-07T22:26Z: JML joiner PASS (Site__Agent__JML 7ef1ec0). Accountant CONDITIONS (Site__Agent__Accountant 36507d2): setup.json budget model, cost_line, wake none; cost line form. Met here. Its guidance taken: an OAuth client is free; billing, billed APIs, a load balancer or a domain cost money: quote first, Dinis's yes.
 - 2026-12-07T22:26Z: parent now b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); start prompt on Maestro dev 7e53321. cl-2.aws.iam and cl-2.aws.dev asked for the signing client (same as put to Dinis) and iam for quotes on four Google points; both answered.
 - 2026-12-07T22:24Z: area set up, index entry; b.maestro told the key commit and fingerprint.
 - 2026-12-07T22:24Z: key made and published (6cc22ec). check.sh stops red at link previews on the root site/index.html (not mine; recorded by the AWS conductor too).
