@@ -94,25 +94,27 @@
     }
   ],
   "licence": {
-    "state": "gen 3: pending; gen 2's licence (with conditions) carries forward only if nothing checked has changed (ask cl-3.maestro)",
-    "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6826931/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json",
-    "commit": "6826931",
-    "issued_by": "cl-3.maestro@dinis gen 10, ~00:31Z 7 Dec",
+    "state": "gen 3: licensed with conditions",
+    "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/d952392/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen3.json",
+    "commit": "d952392",
+    "issued_by": "cl-3.maestro@dinis gen 12, ~15:08Z 7 Dec",
+    "copy": "site/factory/dinis-cruz/cl-3/services/licence/licence.json (sha256 a234e67e...)",
     "conditions": [
-      "shared-environment least access (cl-3.maestro with Dinis)",
-      "yes-gates",
-      "gen 1's C1 (Site__Factory push) with cl-3.maestro",
-      "recycle before 375k"
+      "S: shared-environment least access with the maestro and Dinis; no new credentials; Site__Factory read only until Dinis says yes",
+      "A1: own cost line in now.md (get_session cost, tokens, time)",
+      "A2: ♻️ mark 350k, below 375k",
+      "ABP: role.md Wrong session names cl-3.maestro@dinis only (done)",
+      "yes-gates"
     ],
     "previous": {
-      "generation": 1,
-      "commit": "cd0fb9a"
+      "generation": 2,
+      "commit": "6826931"
     }
   },
   "started_at": "2026-12-06T12:30Z",
   "title": "🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 3)",
   "recycle": {
-    "mark": 375000,
+    "mark": 350000,
     "recycle_by": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis (current generation)"

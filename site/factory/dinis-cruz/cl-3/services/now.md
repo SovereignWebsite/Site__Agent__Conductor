@@ -4,7 +4,9 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 **Key gen 3:** id cl-3.services.conductor-3 (supersedes -2), signing sha256:7fc021be4f028dc2; published in place by gen 2 (0be5e77).
 
-**Licence gen 3:** pending. cl-3.maestro gen 12 (15:06Z): not carried forward automatically; delta checks asked of cl-3.jml, cl-3.abp and cl-3.security-accountant; it then signs license_gen3.json and sends the commit. Then the four publishing steps (.agent-setup.md 5b.3): licence/licence.json byte for byte, link to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz), render with lto-render.py and show it here, 🪪 in title. Pass the same steps to cl-3.services.video and cl-3.suno with their next real message. Gen 2's below.
+**Licence gen 3:** licensed with conditions, Site__Agent__Maestro d952392 (license_gen3.json; S least access and Factory read only, A1 cost line, A2 ♻️ mark 350k, ABP role.md fix done, yes-gates). Copy: licence/licence.json; link and render to follow. Gen 2's below.
+
+**Cost gen 3:** 2026-12-07T15:10Z, get_session: context_usage.used_tokens 0 reported (no cost field returned); session started 15:04Z; model opus; no paid tools. ♻️ mark 350k, recycle by 375k.
 
 **Licence:** gen 2: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6826931/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json (cl-3.maestro gen 10, ~00:31Z 7 Dec; conditions: shared-environment least access with the maestro and Dinis, yes-gates, gen 1's C1, recycle before 375k). Previous, gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 

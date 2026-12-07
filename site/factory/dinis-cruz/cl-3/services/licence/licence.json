@@ -1,0 +1,26 @@
+{
+ "agent": "cl-3.services.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
+ "generation": 3,
+ "parent": "cl-3.maestro@dinis gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ)",
+ "issued_by": "cl-3.maestro@dinis (gen 12, key site/keys/cl-3.maestro.json, cl-3.maestro-12)",
+ "issued_at": "2026-12-07T15:14Z",
+ "valid_until": "end of this session (gen 3)",
+ "result": "licensed with conditions",
+ "basis": "carry-forward of gen 2's licence (license_gen2.json, 6826931) after delta reviews of the new session, key and generation",
+ "start_prompt": "site/factory/dinis-cruz/account-c/start-prompts/2026-12-07__cl-3.services.conductor-gen3.md",
+ "reviews": {
+  "jml": "jml_gen3.json (pass; Site__Agent__JML 0a2f25c, applied here)",
+  "abp": "ee7ab61 (pass)",
+  "security": "00dccaa (conditions: shared environment only)",
+  "accountant": "00dccaa (conditions: A1, A2)"
+ },
+ "conditions": [
+  "S (security): least access on the shared environment (env_01T2uBytEfG6sDqzmjUfqzBc) is the maestro's to resolve with Dinis; until then, no new credentials on it. Site__Factory stays read only until Dinis says yes to attaching it.",
+  "A1 (accountant): a cost line of its own in now.md with get_session cost, tokens and time.",
+  "A2 (accountant): set the ♻️ mark below 375k.",
+  "ABP guidance: in role.md 'Wrong session', name cl-3.maestro@dinis only (not a generation and link).",
+  "Yes-gates in role.md hold: no new repository, session, paid run or publishing without Dinis's yes in its own session; a quote first for anything paid."
+ ],
+ "how_to_show": "1. Copy this file byte for byte to <your area>/licence/licence.json in your home repository (signed commit, push dev). 2. Send the link (Pages URL if any, else the GitHub blob URL at that commit) to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz), which checks it against this record and the ledger. 3. Render it with Site__Agent__Licence-to-Operate tools/lto-render.py <file> licence.svg --png licence.png --link <link>, commit both beside it, and show licence.png in your session (SendUserFile). 4. Post 'Licence: <link>' in your chat and now.md; 🪪 in your title."
+}
