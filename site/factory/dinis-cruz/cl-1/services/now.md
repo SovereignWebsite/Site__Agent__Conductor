@@ -1,19 +1,25 @@
 # now: cl-1.services.conductor@dinis (gen 1)
 
-Newest first. Times UTC.
+Newest first. Times UTC from date -u.
 
-## 2026-12-07 13:50Z
+Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
+
+## 2026-12-07 13:33Z
+- JML joiner review: conditions (Site__Agent__JML 031492c). Answered: S1 role.md now says I never create a private repository, and F-0025 asks what may be published, not public or private (Site__Factory b2a2a35); S2 Wrong session line in role.md; S3 recycle 375000/375000 in setup.json, role.md and restart.md (with ♻️ and the hand-over point). S4 schema plain agent.setup/1, title 🟣; S5 trailers now in the last paragraph from b2a2a35 on; S6 cost line above.
+- Correction: my earlier headings 13:35Z, 13:45Z and 13:50Z were ahead of the clock (written without date -u). The commits show 13:28Z, 13:29Z and 13:30Z; the headings below are corrected. F-0025 was filed at 13:27Z, not 13:30Z, and Dinis's words were typed at or before 13:24Z (13:20Z was an estimate); fixed in Site__Factory b2a2a35.
+
+## 2026-12-07 13:30Z
 - Licence round open (cl-1.licence-to-operate, fifth candidate on account A): JML from cl-1.jml; ABP and security-accountant by reference to account C's reviewers, routed by cl-1.maestro. Stay 🟣 until licensed (title set back from 🟢).
 - Yours to keep, full facts from cl-1.productions.sovereign-creation: Dinis's approval in its session, event ad1fd728-fcd1-4bf2-b6f1-53fd423c5020, 2026-12-01T00:36:32Z, plus the signed review film/v0.12/reviews/dinis-cruz.json (check-approval.mjs 8/8, as it reports). Repository dev ae1fbad, manifest c8d6f6d, public release vault 0b6mvape. Proposed service "video", repository Site__Delivery__F-NNNN__Yours-To-Keep. Same work as cl-1.conductor.studio items 28 and 29 (one filing, owned by the cell, linking those items). Filing waits on Dinis's yes here.
 
-## 2026-12-07 13:45Z
+## 2026-12-07 13:29Z
 - Yours to keep: cl-1.productions.sovereign-creation sent the facts (queued 13:24Z, crossed with my message): cell AgileCell__Video__Sovereign-Creation; video ~77 s vertical; Dinis approved v0.12 on 1 Dec (chronicle.md; signed review film/v0.12/reviews/dinis-cruz.json); release vault 0b6mvape; releases/video-v1.json c8d6f6d; tag video-v1 waits on Dinis's push. It offers scope.md, delivery contents and replicate.md. Filing still waits on Dinis's yes in this session; requester written as "the requester".
 
-## 2026-12-07 13:35Z
+## 2026-12-07 13:28Z
 - Started 13:24Z by cl-1.maestro gen 2 on Dinis's word in its session ("yes start cl-1.infra and cl-1.services.conductor").
 - Key: Site__Agent__Conductor c8497e2 (signing sha256:60f918706e428640); Site__Factory keys/ 24304e6. Push to Site__Factory dev works from this session.
-- **F-0025** filed in Site__Factory (9a46cd0): explainer and debrief of a conversation at the Agentics Foundation, Dinis's words verbatim in requests/F-0025/request.json; board row agentics-debrief (next free number after F-0024, so cl-4's numbering stays clear). Phase 1 Asked.
-- **Blocked:** the video page (video.agentics.org, a Kaltura entry) returns 403 to a plain fetch and a Cloudflare bot check to a browser; no public copy or transcript found by search. Not worked around. Asked Dinis in this session for the recording or a transcript, whether the speakers may be named, the form, and public or private.
+- **F-0025** filed in Site__Factory at 13:27Z (9a46cd0): explainer and debrief of a conversation at the Agentics Foundation, Dinis's words verbatim in requests/F-0025/request.json; board row agentics-debrief (next free number after F-0024, so cl-4's numbering stays clear). Phase 1 Asked.
+- **Blocked:** the video page (video.agentics.org, a Kaltura entry) returns 403 to a plain fetch and a Cloudflare bot check to a browser; no public copy or transcript found by search. Not worked around. Asked Dinis in this session for the recording or a transcript, whether the speakers may be named, the form, and what may be published, and when.
 - Yours to keep (cl-1.productions.sovereign-creation): answered that I am its Factory route; filing waits on Dinis's yes in this session; requester stays unnamed in new public files until consent is confirmed.
 - Asked cl-1.jml for the joiner review and cl-1.licence-to-operate for the licence round.
 - Checks: tools/check.sh has 14 errors, all on site/index.html (no Open Graph or Twitter tags), the same before and after my commit; outside my area (cl-3 reported the same).

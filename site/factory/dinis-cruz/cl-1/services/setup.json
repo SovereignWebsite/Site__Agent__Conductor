@@ -1,5 +1,5 @@
 {
-  "schema": "agent.setup/1 (per Site__Agent__Maestro account-c/licence/jml/.agent-setup.md draft 0.1)",
+  "schema": "agent.setup/1",
   "agent": "cl-1.services.conductor@dinis",
   "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
   "generation": 1,
@@ -34,7 +34,8 @@
       "role": "requests, board, deliveries",
       "access": "push (attached 13:27Z 7 Dec)",
       "push_needed": true,
-      "key_commit": "24304e6"
+      "key_commit": "24304e6",
+      "checked": "2026-12-07T13:32Z (pushes b2a2a35 signed with trailers)"
     }
   ],
   "planned_repositories": [
@@ -66,15 +67,17 @@
   ],
   "licence": {
     "state": "round open (cl-1.licence-to-operate, 13:29Z 7 Dec); JML by cl-1.jml; ABP and security-accountant by reference, routed by cl-1.maestro",
-    "round_table": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/now.md"
+    "round_table": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/now.md",
+    "jml": "conditions (Site__Agent__JML 031492c); S1 to S3 answered"
   },
   "started_at": "2026-12-07T13:24Z",
   "title": "🟣 🙋 🪪 🏭 cl-1.services.conductor@dinis (gen 1)",
   "recycle": {
-    "mark": 250000,
+    "mark": 375000,
     "recycle_by": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-1/services/restart.md",
-    "successor_started_by": "cl-1.maestro@dinis (current generation)"
+    "successor_started_by": "cl-1.maestro@dinis (current generation)",
+    "note": "start prompt said mark 250k, by 375k; set to 375000/375000 per JML 6.1 for a conductor"
   },
   "credentials_used": {
     "used": [
@@ -91,5 +94,5 @@
     "secrets_incidents": []
   },
   "children": [],
-  "updated_at": "2026-12-07T13:50Z"
+  "updated_at": "2026-12-07T13:33Z"
 }
