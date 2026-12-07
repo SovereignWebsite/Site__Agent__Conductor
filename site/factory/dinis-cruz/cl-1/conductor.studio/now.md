@@ -52,7 +52,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 27. "Voice made by AI": on the credits only for every film (replacing the first-3-seconds rule), or only where you've said so? Until you answer, each credits-only film is a recorded one-film exception (Estate debrief, Padel plays proceed).
 
 **Releases**
-29. Yours to keep video-v1: the release workflow has landed in its cell and releases/video-v1.json is committed (AgileCell__Video__Sovereign-Creation c8d6f6d, both MP4s in a public release vault). One step left: push the tag video-v1 on c8d6f6d (the lead's session cannot push tags; head of production asked whether a seat can, else you). Then publish the draft release the workflow opens.
+29. Releases, in this order (head of production, board B12): (1) push the tag video-v1 for Yours to keep now, while plain tags still work: in a clone of AgileCell__Video__Sovereign-Creation, git tag video-v1 c8d6f6d && git push origin video-v1; then publish the draft release. (2) Allow video-v* tag pushes for the film leads' sessions (they get HTTP 403 today; a.factory says only you can change that). (3) Then merge a.factory's tag-signer check (SovereignWebsite__IaC branch work/factory.a-release-signer, 8c6faa1): after it, only annotated tags signed by a published agent key release, yours included, so merging before (2) leaves no tag route.
 28. File "Yours to keep" v0.12 in the Factory as a delivery (Site__Delivery__F-NNNN)? (cl-1.productions.sovereign-creation, 7 Dec)
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
@@ -70,6 +70,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 7 Dec 13:22: release ordering from the head of production (tag now, allow tag pushes, then the signer check); item 29 rewritten.
 - 7 Dec 13:14: Yours to keep: release.yml in the cell, releases/video-v1.json at c8d6f6d (checked); waits on a tag push (item 29).
 - 7 Dec 13:06: Yours to keep lead pinged at Dinis's request: v0.12 approved and live; release video-v1 still waits; asks to file it as a Factory delivery (item 28). Told it who runs what.
 - 1 Dec 16:29: padel plays: v0.6 replaces v0.5 for Dinis (cover headlines); digest checked live.
