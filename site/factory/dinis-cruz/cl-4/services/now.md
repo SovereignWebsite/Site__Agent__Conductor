@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **23:18 UTC, 7 Dec (date -u), wake:** no change; all open items wait on Dinis. RC4 not vaulted.
+
 - **22:18 UTC, 7 Dec (date -u), wake:** context 40%. No change; all open items wait on Dinis. Status line to the maestro.
 
 - **21:18 UTC, 7 Dec (date -u), wake:** context 39%. No change; nothing late; everything left waits on Dinis. RC4 not vaulted. Status line to the maestro.
