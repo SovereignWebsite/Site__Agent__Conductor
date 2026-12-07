@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **18:51 UTC, 7 Dec (date -u):** d2 done (critic passed template dcdce57). d6: critic passes F-0013, F-0014 (on 8bd6aff); F-0012 fails on copy; F-0015 held: I withheld from its public page the £5 Starter Pack claim, the two company names and checkout/footer difference, and counsel's no-terms/privacy point until Dinis hears them (batch 14). Journalist paraphrases F-0021's withheld quotes (public_words false). New naming (Site__Agent__Maestro 906c761): Factory = services factory; old Factory = infra; passed to the lead. Go-live OK per repo on the critic's re-pass on dcdce57.
+
 - **18:42 UTC, 7 Dec (date -u), my error:** I assigned F-0012..F-0015 pages to the maker gen 2 (cl-4.workshop.blackhat, F-0021 clips seat), taking it for the keeper of those repos; it rightly declined (not its seat; seats come from the lead). Withdrawn. Asked the lead to assign (editor proposed) with add_repo push; public go-ahead per page: critic's pass plus my one-line OK, on Dinis's Pages word.
 
 - **18:41 UTC, 7 Dec (date -u):** d6: editor pushed F-0021 page sources (no Pages workflow yet), at the critic. Assigned F-0012..F-0015 pages to their keeper, maker gen 2, with the copywriter's text from 19:30; editor keeps F-0021 and reviews the others. Told the lead (PLAN 3b31b56 times Dinis's Pages word at 18:35:13Z at source). Pipeline's needs_dinis corrected (Site__Factory 2f4c5e0).
