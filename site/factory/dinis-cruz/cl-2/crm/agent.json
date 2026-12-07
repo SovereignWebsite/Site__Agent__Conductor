@@ -53,7 +53,8 @@
       "started": "2026-12-07T14:01Z",
       "started_by": "cl-2.crm.conductor gen 1, at Dinis's word in b.maestro gen 9's session (~13:56 UTC)",
       "repos": "Site__Agent__CRM dev (source at creation), area site/factory/dinis-cruz/cl-2/design-agencies/; work AgileCell__CRM__Design-Agencies dev",
-      "state": "onboarding"
+      "state": "set up and checked by me (14:05 UTC): key commit holds only its key file and is signed; area Site__Agent__CRM 6c1b65c (agent.json, now.md, role.md, restart.md, setup.json, index entry). Lane hello to twins could not go: proxy refuses dev.send.sgraph.ai (403); left as signed commit b9ada8e in the cell. Asking Dinis in its session what account B's part is.",
+      "key": "Site__Agent__CRM a7798fb (key file alone, signed; signing sha256:b0f877a4bb96fbb0); same key in AgileCell__CRM__Design-Agencies 23b54e5"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
@@ -72,7 +73,7 @@
     }
   ],
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:04Z",
+  "updated": "2026-12-07T14:06Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": {

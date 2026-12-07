@@ -2,6 +2,11 @@
 
 Cost: 1.71 USD, 150366 tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today: 3 before this one.
 
+## 7 Dec 2026, 14:06 UTC: child set up
+
+- cl-2.crm.design-agencies gen 1 set up; checked by me: key Site__Agent__CRM a7798fb (file alone, signed, signing sha256:b0f877a4bb96fbb0), area 6c1b65c. Its lane hello to cl-3 and cl-4 could not go: this environment's proxy refuses dev.send.sgraph.ai (403). Left as signed commit b9ada8e in the cell. Allowing that host is an environment change: for Dinis, not done.
+- It reported "14:22 UTC" for its set-up; date -u here read 14:05. Told it to take times from date -u.
+
 ## 7 Dec 2026, 14:05 UTC: Licence to Operate, JML, ABP, security
 
 - cl-2.jml (Site__Agent__JML 6ca6bb1): J1 setup.json, J2 Wrong session line: both done here. J3 cost line done (4680988). J4 title: kept 🟣, since my start prompt says stay 🟣 until licensed unless Dinis says otherwise; this conflicts with the CLAUDE.md rule "🟣 is for onboarding only". Put to Dinis.
