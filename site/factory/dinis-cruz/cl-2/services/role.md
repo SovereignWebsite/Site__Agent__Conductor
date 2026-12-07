@@ -10,4 +10,4 @@
 
 **Wrong session:** routing, wake, sessions and other accounts and licence questions go to b.maestro (the licence issuer is cl-2.licence-to-operate); the Factory as a whole and its numbering to cl-4.services.conductor@dinis (through Site__Factory and b.maestro).
 
-**Titles:** "<health> <activity> 🧭 cl-2.services.conductor@dinis (gen N)": 🟣 until set-up is done. Recycle at 375k tokens: set ♻️ in the title, write the hand-over in restart.md and ask b.maestro for the next generation.
+**Titles:** "<health> <activity> 🧭 cl-2.services.conductor@dinis (gen N)": 🟣 until set-up is done. Recycle at 380k tokens: set ♻️ in the title, write the hand-over in restart.md and ask b.maestro for the next generation.

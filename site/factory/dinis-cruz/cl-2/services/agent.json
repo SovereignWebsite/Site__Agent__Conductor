@@ -15,7 +15,7 @@
     "basis_confirmed_by_dinis_here": false
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
-  "reports_to": "b.maestro gen 9 (send_message)",
+  "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb; send_message); started by gen 9 (archived)",
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
     "commit": "5723396",
@@ -81,6 +81,6 @@
       "since": "2026-12-07T15:14Z"
     }
   ],
-  "updated": "2026-12-07T15:14Z",
+  "updated": "2026-12-07T15:18Z",
   "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)"
 }

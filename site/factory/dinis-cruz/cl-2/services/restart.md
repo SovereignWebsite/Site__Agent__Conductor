@@ -11,7 +11,7 @@ A new session of me (gen 2 onwards) is started by b.maestro (parent-only rule) a
 Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/services/); b.maestro gen 7's debrief in Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md.
 
 ## Recycle
-At 375k tokens: set ♻️ in the title, write the hand-over below (open claims by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask b.maestro to start the next generation.
+At 380k tokens: set ♻️ in the title, write the hand-over below (open claims by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask b.maestro to start the next generation.
 
 ## Hand-over state
 (none yet: gen 1, started 7 Dec 2026 13:44 UTC)

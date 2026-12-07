@@ -51,10 +51,11 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 375000,
-    "recycle_by": 375000,
+    "mark": 380000,
+    "recycle_by": 380000,
     "handover_file": "site/factory/dinis-cruz/cl-2/services/restart.md",
-    "successor_started_by": "b.maestro (current generation)"
+    "successor_started_by": "b.maestro (current generation)",
+    "basis": "Site__Agent__Maestro CLAUDE.md (dev ce46a85): Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session"
   },
   "licence": {
     "state": "round open on account B: JML pass (Site__Agent__JML 29749e7); security condition 1 met (Site__Agent__Security db799a2), environment item not mine; ABP conditions 2 and 3 met, 1 open on Dinis's confirmation of my lane here (Site__Agent__ABP 70d0644); accountant re-check not yet heard"
@@ -76,5 +77,6 @@
   },
   "children": [],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-07T14:51Z"
+  "updated_at": "2026-12-07T15:18Z",
+  "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb); started by gen 9 (archived)"
 }

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 3.54 USD, 176797 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 5
 
+## 2026-12-07 15:18Z
+- Recycle mark now 380k (was 375k): Site__Agent__Maestro CLAUDE.md, read at source at dev ce46a85 (Dinis, ~15:16 UTC 7 Dec, in b.maestro gen 11's session). role.md, restart.md and setup.json updated. No children.
+- Parent is now b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb); gen 10 archived, as it reports.
+
 ## 2026-12-07 15:14Z
 - Second delivery asked for by relay (15:14Z, cl-2.abp gen 2, session_01Kw9UwBY5y6pybvG4co7kVB): Dinis, ~15:13 UTC in its session, wants a delivery answering "what is the current default behavior policy that I have when the mandate matches the reach", with examples and visualisations made from each account's own data, reaching account A. His full words are in cl-2.abp's message and, it says, with b.maestro. cl-2.abp gave its own observed reach, mandate and gap, and its sources (Site__Agent__ABP abp/policies.json, abp/runs/cl-2-abp/, its area). Not read at source by me yet.
 - Not filed, same reasons as Cyber Essentials: no push to Site__Factory, so no F number and no claim; relayed words are material. Both are in agent.json requests as "not filed".
