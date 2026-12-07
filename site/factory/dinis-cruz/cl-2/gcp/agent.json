@@ -23,7 +23,7 @@
       "SovereignWebsite/Site__Agent__AWS dev (cl-2/iam, cl-2/dev)"
     ]
   },
-  "state": "set up; first steps for (1) given to Dinis",
+  "state": "licensed; signing client done; Branding, privacy page and logo with Dinis",
   "waiting_on": {
     "what": "Dinis: answers on the signing client's origin and the OAuth client steps",
     "who": "Dinis",
@@ -36,7 +36,7 @@
     "cost_line": "now.md"
   },
   "recycle": "♻️ and hand-over in restart.md at 380k",
-  "licence": "round to ask of cl-2.licence-to-operate (session_01Kw9UwDmUBcH76fDwCt99vv); joiner check with cl-2.jml (session_01Kw9UwFMqgmTgUJ4fKx3iPA)",
+  "licence": "LICENSED: Site__Agent__Licence-to-Operate 9737069 (licences/cl-2.gcp/gen1/licence.json); copy licence/licence.json",
   "setup": "setup.json",
   "updated": "2026-12-07T22:26Z"
 }
