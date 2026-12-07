@@ -14,5 +14,15 @@
     "fingerprint": "sha256:d0911402fc324e5e",
     "signing_fingerprint": "sha256:12906658761e2d29"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
+      "signing_fingerprint": "sha256:e25107a52f898e9f",
+      "status": "superseded",
+      "superseded_by": "sha256:12906658761e2d29 (gen 2)",
+      "record": "site/keys/retired/cl-3.services.conductor-1.json"
+    }
+  ]
 }
