@@ -104,7 +104,7 @@
    "agent": "cl-2.crm.blackhat-eu@dinis gen 2",
    "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
    "child": "cl-2.crm.blackhat-eu.journalist@dinis gen 1, session_01Kw9UwEgHAz9yzNvExeV43Y (its parent is blackhat-eu)",
-   "previous": "gen 1 session_01Kw9UwCkV86N31ccGxYGbA6, archive after key swap"
+   "previous": "gen 1 session_01Kw9UwCkV86N31ccGxYGbA6, archived 23:21 UTC"
   }
  ],
  "credentials_used": {

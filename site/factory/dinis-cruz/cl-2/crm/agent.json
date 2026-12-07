@@ -68,8 +68,8 @@
       "started_by": "cl-2.crm.conductor gen 1 at Dinis's word in my session (~15:53 UTC)",
       "repos": "Site__Agent__CRM dev (source), area site/factory/dinis-cruz/cl-2/blackhat-eu/; Site__Tool__CRM (read, vault tooling)",
       "state": "gen 2 started 23:18 UTC, onboarding; becomes parent of the journalist",
-      "key": "Site__Agent__CRM 956bffb (file alone, signed; signing sha256:9f1a3f0c21f8a69f)",
-      "vault": "lw6wfak9, sealed to Dinis, conductor gen 2 (d5bbdf2, opened by me) and gen 1; I seal it to gen 2 after its key swap",
+      "key": "Site__Agent__CRM d8b4438 (gen 2: sha256:f864fd473433ea2f, signing sha256:059605775b394b41), swapped in by gen 1",
+      "vault": "lw6wfak9, sealed to Dinis, conductor gen 2 (Site__Agent__CRM d5bbdf2) and blackhat-eu gen 2 (my sealed/ e1fa886)",
       "children": [
         {
           "agent": "cl-2.crm.blackhat-eu.journalist@dinis",
@@ -80,7 +80,7 @@
           "quote": "about 5 to 15 USD per working session; no paid tools"
         }
       ],
-      "previous_session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6 (gen 1, ♻️ hand-over Site__Agent__CRM d5bbdf2; archive after key swap)"
+      "previous_session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6 (gen 1, ♻️ hand-over Site__Agent__CRM d5bbdf2; archived by me 23:21 UTC after key swap d8b4438)"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",

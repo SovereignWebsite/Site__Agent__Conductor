@@ -6,7 +6,7 @@ Cost: gen 2, get_session at 23:16 UTC reports no usage yet for this session (use
 
 - Security pass (Site__Agent__Security 181c607); JML mover pass (Site__Agent__JML 0d3caad); ABP: R1 only, Dinis's lane in this session (Site__Agent__ABP 1748690; cl-2.abp gen 3 is session_01Kw9UwDFn16qsAhV245Ba8S); accountant pass (Site__Agent__Accountant ec7a3b7, session_01Kw9UwBRjUhoubMSRE9BJaj). Asked Dinis here for the lane word.
 - b.maestro gen 12 moved my sessions.json row and design-agencies gen 2's (Site__Agent__Maestro 1e00383).
-- cl-2.crm.blackhat-eu gen 1 wrote its hand-over and sealed lw6wfak9 to me (Site__Agent__CRM d5bbdf2; my copy opens). Started its gen 2: session_01Kw9UwFGTUTxzkJUAq525jH. I seal the vault to gen 2 after its key swap, then archive gen 1.
+- cl-2.crm.blackhat-eu gen 1 wrote its hand-over and sealed lw6wfak9 to me (Site__Agent__CRM d5bbdf2; my copy opens). Started its gen 2: session_01Kw9UwFGTUTxzkJUAq525jH. Gen 2's key swap checked (Site__Agent__CRM d8b4438); vault sealed to it in my sealed/ (e1fa886); gen 1 archived 23:21 UTC. Gen 1's open question for Dinis (a 1:1 on Wed 9 Dec 15:40) is in its restart.md for gen 2.
 
 ## 7 Dec 2026, 23:16 UTC: gen 2 takes over
 
