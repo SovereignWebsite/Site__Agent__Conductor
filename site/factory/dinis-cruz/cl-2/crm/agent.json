@@ -9,7 +9,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
   "started": "2026-12-07T13:59Z",
   "started_by": "b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f), at Dinis's word in its session (~13:56 UTC 7 Dec 2026): \"Next can you start on this account the cells for CRM and Design Studios\". Start prompt: Site__Agent__Maestro dc60772, site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.conductor.md",
-  "reports_to": "b.maestro (SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-b/)",
+  "reports_to": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn; Site__Agent__Maestro site/factory/dinis-cruz/account-b/), my parent since gen 9 archived",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "where": "site/keys/cl-2.crm.conductor.json (this repository, cad7bab, added alone)",
@@ -73,13 +73,10 @@
     }
   ],
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:06Z",
+  "updated": "2026-12-07T15:01Z",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": {
-      "configured": "claude-opus-5-5",
-      "served": "claude-opus-5-5 (get_session 14:03 UTC)"
-    },
+    "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
     "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
     "paid_tools": "none",
     "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",

@@ -1,6 +1,13 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.71 USD, 150366 tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today: 3 before this one.
+Cost: 2.95 USD, 178396 tokens of context (get_session, 15:00 UTC); paid tools: none; pushes today: 6 before this one.
+
+## 7 Dec 2026, 15:01 UTC: new parent; licence line; model names out
+
+- b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) is my parent; gen 9 archived. Recorded in agent.json, setup.json, role.md.
+- Its every-prompt lines (Site__Agent__Maestro 369204b) taken into role.md: the fuller Never line, Wrong session owners (licences to cl-2.licence-to-operate, set-up to cl-2.jml), no model names in pushed files (removed from agent.json and setup.json), the Licence to Operate publish-and-show line.
+- cl-2.security guidance done: AWS keys and gcloud token named in setup.json not_used. Security re-check passed (Site__Agent__Security 929f8a2); JML pass (29749e7); ABP still waits on Dinis's lane words (70d0644).
+- Still open with Dinis: lane confirmation, 🟣 or 🟡, first CRM bugs and flows.
 
 ## 7 Dec 2026, 14:06 UTC: child set up
 

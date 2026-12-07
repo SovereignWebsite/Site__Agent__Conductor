@@ -5,8 +5,9 @@
  "generation": 1,
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis gen 9",
-  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+  "agent": "b.maestro@dinis gen 10",
+  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
+  "note": "since gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f, which started me) archived"
  },
  "started_at": "2026-12-07T13:59Z",
  "basis": {
@@ -74,10 +75,7 @@
  "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
  "budget": {
   "owner": "Dinis Cruz",
-  "model": {
-   "configured": "claude-opus-5-5",
-   "served": "claude-opus-5-5 (get_session 14:03 UTC)"
-  },
+  "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
   "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
   "paid_tools": "none",
   "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",
@@ -104,8 +102,8 @@
    "GitHub (session git proxy)",
    "Claude Code Remote session tools (create_session, send_message, get_session, set_session_title)"
   ],
-  "not_used": "no other credential; the session's Gmail, Drive and other connectors are not used by this conductor"
+  "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-07T14:05Z"
+ "updated_at": "2026-12-07T15:01Z"
 }
