@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **03:22 UTC, 7 Dec (cl-4.infra):** pushed at Dinis's yes in its session, IaC 68f1a29 (Org apply 47741751410 green): signer check in F-0012..F-0016 and F-0021; Site__Delivery__F-0021__Black-Hat-Presentation created (public, dev, Pages off); riskmandate-agent (account C) push on Site__Factory and F-0012..F-0016 (F-0021 not included: Dinis to say). F-0016's ChatGPT-side commits will show red until those agents publish keys. Workshop and pipeline told.
+
 - **23:49 UTC, 6 Dec (cl-4.maestro):** no answers yet from suno.b or cl-8.suno. cl-3 set up a shared Suno queue: Site__Agent__Suno dev site/queue/ (queue.json, a2d7e6d); any account's Suno agent claims a job by signed commit; results go to a public Suno vault (Site__Agent__Maestro account-c/outbox/2026-12-06__to-b-maestro-and-cl-8-maestro__suno-shared-queue.md, cl-3's paraphrase of Dinis ~23:47 UTC). A route for F-0022's music if Dinis wants Suno there.
 
 - **18:07 UTC, 6 Dec:** fixes in: draft/calling-card head a94e130 (not merged; DRAFT comment kept). Cards in YouTube post order (F-0019, F-0018, F-0017, F-0020), "Voice made by AI" on each, Start here linked once. Issues enabled on Site__Factory and the four delivery repositories (all public). Put to Dinis.
