@@ -4,7 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
-## 2026-12-07 13:33Z
+## 2026-12-07 13:32Z
+- Licence: cl-1.licence-to-operate says no licence while 8.1 fails; role.md Never now reads "create a private repository or make one private"; F-0025 asks only what may be published (its repository is public).
+- Yours to keep: the film lead's drafts (scope, delivery contents, replicate) kept in drafts/yours-to-keep.md, not filed; one filing owned by the cell, linking cl-1.conductor.studio items 28 and 29. Waits on Dinis's yes here.
+
+## 2026-12-07 13:31Z
 - JML joiner review: conditions (Site__Agent__JML 031492c). Answered: S1 role.md now says I never create a private repository, and F-0025 asks what may be published, not public or private (Site__Factory b2a2a35); S2 Wrong session line in role.md; S3 recycle 375000/375000 in setup.json, role.md and restart.md (with ♻️ and the hand-over point). S4 schema plain agent.setup/1, title 🟣; S5 trailers now in the last paragraph from b2a2a35 on; S6 cost line above.
 - Correction: my earlier headings 13:35Z, 13:45Z and 13:50Z were ahead of the clock (written without date -u). The commits show 13:28Z, 13:29Z and 13:30Z; the headings below are corrected. F-0025 was filed at 13:27Z, not 13:30Z, and Dinis's words were typed at or before 13:24Z (13:20Z was an estimate); fixed in Site__Factory b2a2a35.
 
