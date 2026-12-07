@@ -122,6 +122,6 @@
     "security": "pass, Site__Agent__Security 181c607",
     "jml": "pass, Site__Agent__JML 0d3caad",
     "abp": "conditions: R1 only, Dinis's lane in my own session (Site__Agent__ABP 1748690)",
-    "accountant": "asked via the issuer"
+    "accountant": "pass, Site__Agent__Accountant ec7a3b7 (guidance: hand over just before 380k; figures in the cost line once get_session reports them)"
   }
 }
