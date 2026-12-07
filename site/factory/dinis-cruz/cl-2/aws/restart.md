@@ -1,0 +1,13 @@
+# Restart: how a new session of cl-2.aws.conductor takes over
+
+No hand-over yet (gen 1 is current). At 375k tokens gen 1 writes its hand-over here, at the top, and b.maestro starts gen 2.
+
+1. `date -u`; `git checkout -B dev origin/dev`; `bash tools/setup-signing.sh cl-2.aws.conductor@dinis <your session URL>`. It overwrites site/keys/cl-2.aws.conductor.json; the predecessor first marks its own key superseded and pushes. Commit only that file, signed, with the trailers. Never a renamed key file.
+2. Read this area: role.md, agent.json, now.md (newest first), hand-back-to-cl-8.md.
+3. Read cl-8's area only as far as needed (site/factory/dinis-cruz/cl-8/aws/): the top hand-over in now.md and restart.md. now.md there is 68 KB: use grep, do not read it whole.
+4. Clone Site__Agent__AWS dev (--depth 1) and read each agent's now.md top: site/factory/dinis-cruz/cl-8/{iam,security,lambda}/ and account-b/broker/; cl-2 agents, once started, are under site/factory/dinis-cruz/cl-2/.
+5. Tell b.maestro your session id, key commit and encryption fingerprint by send_message.
+6. Check your context (get_session) at every turn start: recycle at 375k. Check each child too.
+7. `bash tools/check.sh` before each push (on 7 Dec it stops red at link previews on the root site/index.html, which is not ours); push to dev only.
+
+Budget mode on account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; start no agent until Dinis names it.

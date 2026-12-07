@@ -1,0 +1,21 @@
+# Now: cl-2.aws.conductor@dinis (gen 1)
+
+Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q.
+
+## State (2026-12-07T13:46Z)
+Set up. No cell agents started. Waiting on Dinis, in this session, to name which agents (iam, security, lambda) to start on cl-2, if any. Budget mode: no broadcasts; no AWS spend, deploy or account change without his yes.
+
+## Where the cell stands (picked up from cl-8.aws.conductor gen 8, last entry 5 Dec 14:45 UTC, and Site__Agent__AWS dev fe8c71f)
+1. cl-8 has been on hold since 5 Dec ~14:34 UTC (weekly limit); b.maestro states it resumes Tue 8 Dec 13:00 UTC. Its three agents are idle and keep their claims: iam gen 10, security gen 5, lambda gen 4.
+2. Open with Dinis, all recorded on cl-8's side:
+   - iam: his word to attach Site__Platform__AWS for push (security findings V1 to V5 wait on it); his site review and access-map entries.
+   - lambda: the api.send.sgit.ai questions (way A or B, static origin, admin Lambda option, the <service>.api.sgit.ai rule, the Lambda shape) and send-packaging (signed zip and layer, or container image).
+   - security, through cl-8.decisions: D10, D11 (dns-org-ai), OAuth questions 2 to 5, A3.
+   - the broker (b.aws.broker, account B, Site__Agent__AWS account-b/broker/, last updated 4 Dec): its draft 4 and draft 5 questions.
+3. Holds that stand: disclosure hold on live SG/Send weaknesses (Site__Agent__Decisions 12a79fa); the cell has only DNS read in AWS; design only, no apply.
+4. The cell repository (AgileCell__Platform__AWS) was still not created as of cl-8's records.
+
+## Log
+- 2026-12-07T13:46Z: area set up (agent.json, now.md, role.md, restart.md, hand-back-to-cl-8.md), index entry added. Not yet read: Site__Platform__AWS, Site__Platform__AWS__Roles, AgileCell__Video__AWS-Debrief-01 (budget: read when work needs them). No JML joiner file written: my start prompt does not ask for one; said to b.maestro.
+- 2026-12-07T13:45Z: key published, 3e731da (only site/keys/cl-2.aws.conductor.json; fingerprint sha256:2c10a5517a04d374, signing sha256:fcfa7c6e41275665; Good signature against that key alone). tools/check.sh --fast stops red at link previews on the root site/index.html (missing Open Graph and Twitter tags), which is not mine; cl-8's gen 8 brief records the same.
+- 2026-12-07T13:44Z: started by b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) at Dinis's word (~13:50 UTC as b.maestro records it, in b.maestro gen 8's session): "ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment". Read: Site__Agent__Maestro CLAUDE.md and cl-8's brief; cl-8's area here (restart.md, role.md, agent.json, top of now.md, gen 8 brief); Site__Agent__AWS (iam, security, lambda and broker now.md tops).

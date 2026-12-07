@@ -54,6 +54,12 @@
           "path": "/factory/dinis-cruz/cl-8/aws/agent.json"
         },
         {
+          "agent": "cl-2.aws.conductor@dinis",
+          "account": "cl-2",
+          "project": "AWS Platform (account B twin of the cl-8 cell)",
+          "path": "/factory/dinis-cruz/cl-2/aws/agent.json"
+        },
+        {
           "agent": "cl-8.padel-movie.conductor@dinis",
           "account": "cl-8",
           "project": "Padel movie cell",
