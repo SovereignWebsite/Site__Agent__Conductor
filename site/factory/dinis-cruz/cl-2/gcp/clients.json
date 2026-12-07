@@ -31,6 +31,6 @@
     "privacy": "https://aws.platform.sovereignweb.site/privacy/",
     "terms": "https://aws.platform.sovereignweb.site/terms-of-service/",
     "logo": "not uploaded (logo/logo-google-120.png ready)",
-    "pages_live": "no (dev asked by Dinis)"
+    "pages_live": "yes, 200 (Site__Platform__AWS 261b8b6); home page lacks the privacy link"
   }
 }
