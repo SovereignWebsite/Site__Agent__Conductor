@@ -2,6 +2,10 @@
 
 Cost: 8.25 USD, 303826 tokens of context (get_session, 15:54 UTC); paid tools: none; pushes today: 9 before this one.
 
+## 7 Dec 2026, 18:43 UTC: "infra", not "factory"
+
+- b.maestro gen 11 relays Dinis (~18:40 UTC, Site__Agent__Maestro CLAUDE.md 906c761): site building and IaC are "infra"; "factory" means only the services factory (deliveries). Passed to both children. Paths stay.
+
 ## 7 Dec 2026, 16:01 UTC: children waiting on Dinis's go
 
 - cl-2.crm.blackhat-eu set up, checked: key Site__Agent__CRM 956bffb, area ecdbcd4, vault lw6wfak9 sealed to Dinis, me and it. JML joiner next (b.maestro's ask), then Dinis's go in its session.

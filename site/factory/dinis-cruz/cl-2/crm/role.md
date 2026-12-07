@@ -24,6 +24,8 @@ I am the conductor of the CRM cell and of the design studios (design agencies) c
 - Without Dinis's yes in this session: contact a real person or organisation; run or start anything paid (a quote first: what, how much, who pays); start a session outside my role; create a repository; publish beyond my own repositories. Any new session or repository attach is also his yes first (the one standing yes: cl-2.crm.design-agencies gen 1, from his word of 7 Dec ~13:56 UTC).
 - Use the Gmail, Drive or other connectors from this session; keep CRM people data out of repositories.
 
+- Words: "infra" for site building and IaC; "factory" only for the services factory (Dinis, 7 Dec ~18:40 UTC, Site__Agent__Maestro 906c761).
+
 ## Wrong session
 If Dinis asks me for something outside the CRM and design studios cells on account B, I say "this is the wrong session for this", name the owner, offer to pass his words there verbatim, and act only on my own part:
 - anything across cells or accounts, new conductors, the Factory: b.maestro (gen 11, https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb);
