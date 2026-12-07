@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **18:18 UTC, 7 Dec (date -u), wake:** context 22%. No change; nothing late. RC4 not vaulted. Infra's route now IaC 378e392 (adds Workshop 30f6206; replaces 0add617). Status line to the maestro.
+
 - **17:44 UTC, 7 Dec (date -u):** Editor pushed Workshop dev 30f6206 (one now.md line) with my session URL in its Claude-Session trailer; signers refuses it, so Workshop deploys stop. Sent to cl-4.infra for the acknowledged-commits list (0add617, awaiting Dinis's yes); told the editor no owner-override line is needed. Asked the lead to add a seat rule: own session id from get_session, signer check before every push. Pipeline set F-0021 sign_off to the facts (Site__Factory a597b99), phase 5.
 
 - **17:32 UTC, 7 Dec (date -u):** d2 template draft on time (Workshop 3c53487), critic next, final 19:30. Lead flagged Site__Factory requests/F-0021/status.json sign_off still "awaiting Dinis". Asked pipeline to state the facts (Dinis named RC4 before 12:26:59; zip 8f3603c 7fa79486...fbb6; vault check pending), phase stays 5 until my vault check; lead keeps sign-off.json out of the template until then.
