@@ -15,6 +15,7 @@ Open:
 Cost: not reported by get_session at 22:26 UTC (cost and context); paid tools: none; pushes today: 6
 
 ## Log
+- 2026-12-07T23:17Z: cl-2.aws.conductor gen 3 asked for a /privacy/ draft; written at drafts/2026-12-07__privacy-page.md from the site's own code. Dinis asked, in this session: "can you create a logo that I can use?".
 - 2026-12-07T23:16Z: Dinis, in this session: "yes, your lane is approved"; client ID 374618197906-1r020e1s6eah5sf4msscvhqp28p716no.apps.googleusercontent.com, origin https://aws.platform.sovereignweb.site (option B, the platform origin); audience External, Testing, Publish app greyed until Branding is complete. clients.json added. Checked: https://aws.platform.sovereignweb.site/ 200; /privacy/ and /terms/ 404, so a privacy page is needed before Branding can name one.
 - 2026-12-07T23:12Z: cl-2.abp relayed Dinis's words typed in its session ~23:11 UTC: "yes, you lane is approved". Recorded in setup.json basis as relayed; R1 open until he confirms in this session.
 - 2026-12-07T23:04Z: Dinis, in this session, screenshot of Google Auth Platform > Clients, project sovereign-web-platform: aws-platform-sign (Web, created 7 Dec 2026, client ID 374618197906-1r02... truncated) and aws-platform (Web, 22 Nov 2026, 374618197906-2c9m... truncated). His words: "hi, so what do we need to do in order to make this client ID available to a wider audience, since it doesn't do much right?". Answered: Audience (External, Publish app), Data access (only openid, email, profile); full client ID and origin asked.
