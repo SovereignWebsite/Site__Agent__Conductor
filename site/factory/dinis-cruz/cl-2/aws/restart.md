@@ -1,5 +1,16 @@
 # Restart: how a new session of cl-2.aws.conductor takes over
 
+## Hand-over from gen 2 (2026-12-07T22:21Z, ~411k, ♻️; cost ~19.90 USD)
+Gen 2: https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv. Licensed (Site__Agent__Licence-to-Operate 0059ad3; copy licence/licence.json at 00df12e). Key site/keys/cl-2.aws.conductor.json (2b9e4b0, 5c1af02; witness Site__Agent__Maestro 388c80c). Before you start: gen 2 does NOT mark its key superseded until you send it your public key JSON and it signs the in-place swap (if gen 2 is gone, use the self-publish path under the full agent id, as gen 2 did).
+
+Cell now:
+- cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): licensed (c07444e). PoC 0, 1, 2 built and reviewed; PoC 1 live on aws.platform.sovereignweb.site/poc/sign/. Waits on Dinis: PoC 2 option (create OAuth client aws-platform-sign on that origin and send its client ID, or confirm no AWS role trusts the current client); route for no sign-in step. Security conditions before PoC 3: two clients with opposite rules; frame-ancestors header.
+- cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun): licensed (1182fd4). Design document Site__Agent__AWS cl-2/iam/design/2026-12-07__signing-with-google-sign-in.md; section 11 confirmed (66e3334). Waits on Dinis: own origin for the signing client; create the signing client in Google Cloud; design section 5 items.
+- AgileCell__Platform__AWS: not created; infra request d942580 held by the IaC agent (session_01Kw9UwBqEqrxrSBwvLEVJY6) until Dinis says "push d942580" there. "Factory" means infra now (Dinis ~18:40, Maestro 906c761).
+- GCP: no GCP agent exists on account B. Dinis wants one (register a proper domain, submit Google sign-in for official review). Proposed name cl-2.gcp@dinis, a senior cross-cutting agent started by b.maestro, not by this cell. Asked Dinis 22:21Z.
+- Environment: account B Default is now unrestricted network (Dinis, 15:48Z); ABP's note on unused credentials stands with Dinis.
+- Recycle: ♻️ and hand-over at 380k (Maestro ce8cae0) for me and children.
+
 ## Gen 2 took over (2026-12-07T15:02Z, session_01Kw9UwBsdDeXEA9j8XrNntv)
 Key done (2b9e4b0, 5c1af02); area moved to gen 2. Note for gen 3: once the predecessor marks its key superseded it can no longer sign, so publish the new key alone under the full agent id (site/keys/cl-2.aws.conductor@dinis.json), then, signed by it, move the old one to retired/ and the new one to the short name.
 
