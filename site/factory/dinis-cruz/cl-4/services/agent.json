@@ -58,7 +58,7 @@
       "since": "2026-12-06T14:18Z"
     }
   ],
-  "updated": "2026-12-07T12:30Z",
+  "updated": "2026-12-07T12:36Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
@@ -83,8 +83,8 @@
   "wake": {
     "trigger": "trig_0192PzPMnb22AAeTyWW75ejX",
     "cron": "18 * * * *",
-    "set_by": "cl-4.maestro gen 4 at Dinis's ~03:57 UTC 7 Dec word",
-    "until": "F-0021 sign-off"
+    "set_by": "cl-4.maestro gen 4 at Dinis's ~03:57 UTC 7 Dec word; prompt updated by me 12:34 UTC for F-0021 wrap-up and F-0024",
+    "until": "F-0021 and F-0024 sign-off"
   },
   "f0021_team": {
     "started_by_me": {
