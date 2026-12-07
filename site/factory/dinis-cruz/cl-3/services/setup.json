@@ -110,7 +110,7 @@
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis (current generation)"
   },
-  "updated_at": "2026-12-07T00:25Z",
+  "updated_at": "2026-12-07T00:26Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
   },
@@ -152,5 +152,7 @@
     "agent": "cl-3.maestro@dinis (gen 10)",
     "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i",
     "checked": "key cl-3.maestro-10 at Site__Agent__Maestro bedc14f"
-  }
+  },
+  "secrets_incidents": [],
+  "start_prompt": "site/factory/dinis-cruz/cl-3/services/start-prompt-gen2.md (verbatim, from cl-3.maestro gen 7, 6 Dec ~22:20 UTC)"
 }
