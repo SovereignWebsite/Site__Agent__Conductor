@@ -94,23 +94,30 @@
     }
   ],
   "licence": {
-    "state": "gen 2: none yet, round open (JML Site__Agent__JML d7a6591; security-accountant asked 00:20Z 7 Dec)",
+    "state": "gen 2: licensed with conditions",
+    "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6826931/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json",
+    "commit": "6826931",
+    "issued_by": "cl-3.maestro@dinis gen 10, ~00:31Z 7 Dec",
+    "conditions": [
+      "shared-environment least access (cl-3.maestro with Dinis)",
+      "yes-gates",
+      "gen 1's C1 (Site__Factory push) with cl-3.maestro",
+      "recycle before 375k"
+    ],
     "previous": {
       "generation": 1,
-      "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json",
-      "commit": "cd0fb9a",
-      "state": "licensed with conditions"
+      "commit": "cd0fb9a"
     }
   },
   "started_at": "2026-12-06T12:30Z",
-  "title": "🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 2)",
+  "title": "🟡 🙋 🪪 🏭 cl-3.services.conductor@dinis (gen 2)",
   "recycle": {
     "mark": 375000,
     "recycle_by": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis (current generation)"
   },
-  "updated_at": "2026-12-07T00:26Z",
+  "updated_at": "2026-12-07T00:32Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
   },
