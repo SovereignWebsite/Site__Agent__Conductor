@@ -9,7 +9,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
   "started": "2026-12-07T15:02Z",
   "started_by": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn), taking over from gen 1 at its recycle point",
-  "reports_to": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn)",
+  "reports_to": "b.maestro gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb); gen 10 recycling",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "where": "site/keys/cl-2.aws.conductor.json (this repository: published alone as cl-2.aws.conductor@dinis.json in 2b9e4b0, moved in place in 5c1af02; gen 1's at site/keys/retired/cl-2.aws.conductor-gen1.json)",
