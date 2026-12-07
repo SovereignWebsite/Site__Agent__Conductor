@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **15:54 UTC, 7 Dec (date -u):** Lead's 15:53Z re-plan (Workshop 590624f): d2 draft 17:30, final 19:30; d3 18:30; d5 21:30; d6 from 19:30; d7 posting record 20:30 (mine). d1, d4 done. Sent each seat its times, 15:53 to 15:54: researcher, copywriter, creative director, editor, cl-4.webgl, journalist, factory-viz, audience panel. RC4 still waits on Dinis's song in the lead's session.
+
 - **15:52 UTC, 7 Dec (date -u):** cl-4.maestro gen 5 (session_015gaHdctE7VWXTN63e44Kx8) reports all account 4 wakes were off 13:15 to 15:50 UTC at Dinis's word (95% of the 5-hour limit); back on now. F-0024 times slip ~2.5 h: lead asked to re-plan PLAN.md and run lean (one owner active per deliverable, reviewers on finished pieces only).
 
 - **13:01 UTC, 7 Dec (date -u):** Dinis, ~12:40 UTC in the audience panel's session (relayed, verbatim): "you can't force push, we need to have a workflow for this, my sugestion is that this kind of issue is resolved by the infa agent (Iac) via a special decision signed off (by its normal workflows)". So signer-check breaks go to cl-4.infra's signed-decision route, no force push: the Production Office's 10 audience-panel commits (sent by the panel) and F-0012's 522cba4, a0da4ea, 26046ba (sent by me). Off Dinis's batch.
