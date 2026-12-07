@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **16:22 UTC, 7 Dec (date -u):** d4 v3 (Workshop cd3af11; critic passed, byte-identical rebuild) verified by me in the F-0024 vault end-to-end/v3/: sha256 c69ffaeb...c45c, 14,850,946 B, SHA256SUMS OK. Only the ending's timing changed from v2. d4 done.
+
 - **16:18 UTC, 7 Dec (date -u), wake:** context 14%. On plan, nothing late. RC4 not yet in 9ri470dz or vthdr7iw (only music/rc4-inputs/). Infra built the acknowledged-commits route (IaC 0add617, unpushed, needs Dinis's yes in infra's session; covers F-0012 522cba4, a0da4ea, 26046ba, the audience panel's 11, webgl 79497d8; 260447c passes once 79497d8 is acknowledged). Status line sent to the maestro.
 
 - **16:02 UTC, 7 Dec (date -u):** Lead lifted the views clip hold (HOLD-LIFTED.md); d5 done on its side. cl-4.webgl reports its Site__Agent__WebGL dev commit 79497d8 carries my session id in its Claude-Session trailer by mistake, so signers blocks webgl's deploys (260447c too). Told it: no force push (Dinis ~12:40); send the case to cl-4.infra's signed-decision route; hold dev pushes meanwhile.
