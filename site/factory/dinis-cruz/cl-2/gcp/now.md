@@ -12,7 +12,7 @@ Open:
 4. Licence round open (issuer gen 3, 22:25Z): cl-2.jml, cl-2.abp, cl-2.security gen 4, cl-2.accountant asked. Until licensed, nothing beyond set-up and answering Dinis.
 5. Google quotes done (notes/); (c) means verification is only for name and logo on the consent screen.
 
-Cost: not reported by get_session at 22:26 UTC (cost and context); paid tools: none; pushes today: 6
+Cost: 4.59 USD, 203523 tokens of context (get_session, 23:18 UTC); paid tools: none; pushes today: 17
 
 ## Log
 - 2026-12-07T23:18Z: LICENSED by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 9737069; JML 7ef1ec0, ABP c41fb76, Security d267813, Accountant c56bcec). Copy at licence/licence.json.
