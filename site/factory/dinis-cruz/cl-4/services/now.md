@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **~05:50 UTC, 7 Dec:** Suno downloads blocked in the Suno session: a paid download needs Dinis's yes typed there (nothing spent). Dinis ~05:50 in cl-4.maestro's session (verbatim): "Yeah, I'm not sure we need 11 labs anymore. What is 11 labs doing? I think with the suno, I think we're good, isn't it?" ElevenLabs stood down (no ceiling raise); narration already made is used; editor and maker told. ElevenLabs ceiling off the morning list.
+
 - **~05:45 UTC, 7 Dec, Dinis here (verbatim):** "Uh, Yeah, so for the sooner songs, you can download them, the ones you recommend, and then yeah, I'll look at infrastructure next." Relayed to cl-4.workshop.suno: download its recommended pick for each of the 7 beds, to the vault and the maker, no audio in git. Suno downloads off the morning list.
 
 - **~05:45 UTC, 7 Dec:** all seats moving again or on call as planned; maker v0.3 (73ecb43), final film by 07:30; Factory City final-cut candidate 614fda9; copy v1.5 final (66e4ada); Suno 7 beds picked (17c1c23), budget raised to 500 by Dinis in its session; webgl library v0 (ca55b3b) paused; board row 9272406. Maestro paused on-call wakes to 07:28. Dinis gone to bed (~05:44 via maestro). Morning list for him (in this session): Suno download picks; ElevenLabs ceiling; Workshop history rewrite (7acbe64, f075474, 85a0b77); Higgsfield and ElevenLabs homes (infra 3517eeb); home attaches refused (journalist, copywriter, editor, audience panel, factory-viz); audio's two quotes; the RC and note at 07:45 to approve.
