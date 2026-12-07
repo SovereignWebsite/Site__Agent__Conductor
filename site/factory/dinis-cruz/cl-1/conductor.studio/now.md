@@ -52,6 +52,7 @@ Refreshed 1 Dec 01:20 from the Production Office, the film cells' now.md, accoun
 27. "Voice made by AI": on the credits only for every film (replacing the first-3-seconds rule), or only where you've said so? Until you answer, each credits-only film is a recorded one-film exception (Estate debrief, Padel plays proceed).
 
 **Releases**
+28. File "Yours to keep" v0.12 in the Factory as a delivery (Site__Delivery__F-NNNN)? (cl-1.productions.sovereign-creation, 7 Dec)
 18. a.factory's release workflow (your go, board B12): merge its release.yml branch (b51d472), then publish each draft release. Until then, "Yours to keep" video-v1 is yours to make by hand, or wait for the workflow.
 
 Not on you: B11, the large "Yours to keep" card on the Studio site (account C to apply the studio manager's patch); B3, the account A / account C split (c.productions).
@@ -68,6 +69,7 @@ Not on you: B11, the large "Yours to keep" card on the Studio site (account C to
 - Account C: I read it from public repositories only; I can message account A seats directly, account C only through cl-1.maestro.
 
 ## Log
+- 7 Dec 13:06: Yours to keep lead pinged at Dinis's request: v0.12 approved and live; release video-v1 still waits; asks to file it as a Factory delivery (item 28). Told it who runs what.
 - 1 Dec 16:29: padel plays: v0.6 replaces v0.5 for Dinis (cover headlines); digest checked live.
 - 1 Dec 16:27: padel plays v0.5 ready (reviewed by panel, story editor, creative director); link now serves 200 here; manifest digest checked.
 - 1 Dec 15:50: padel-plays address fails TLS for everyone so far; the lead is checking Pages and the domain.
