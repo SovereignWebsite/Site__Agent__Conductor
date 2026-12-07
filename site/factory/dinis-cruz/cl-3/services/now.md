@@ -6,7 +6,7 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 **Licence gen 3:** licensed with conditions, Site__Agent__Maestro d952392 (license_gen3.json; S least access and Factory read only, A1 cost line, A2 ♻️ mark 350k, ABP role.md fix done, yes-gates). Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a474b212eb7acfe32ff56acfbfd0be7be111d451/site/factory/dinis-cruz/cl-3/services/licence/licence.json (sent to cl-3.licence-to-operate 15:12Z). Render: running lto-render.py refused by the permission classifier in this session; waits on Dinis. Gen 2's below.
 
-**Cost gen 3:** 2026-12-07T15:10Z, get_session: context_usage.used_tokens 0 reported (no cost field returned); session started 15:04Z; model opus; no paid tools. ♻️ mark 350k, recycle by 375k.
+**Cost gen 3:** 2026-12-07T15:13Z, get_session: 121k tokens in context, about 1.41 USD this session, started 15:04Z; model opus; no paid tools; budget owner Dinis (account C weekly limit, allowed_warning). ♻️ mark 350k, recycle by 375k.
 
 **Licence:** gen 2: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6826931/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json (cl-3.maestro gen 10, ~00:31Z 7 Dec; conditions: shared-environment least access with the maestro and Dinis, yes-gates, gen 1's C1, recycle before 375k). Previous, gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 
