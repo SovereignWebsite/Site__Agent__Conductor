@@ -7,6 +7,7 @@ Key published (2b9e4b0 alone under the full agent id, since gen 1's key was alre
 
 Children (15:04Z): cl-2.aws.dev gen 1 ~218k, all four licence reviews pass, waiting on its issuer; told I am its conductor now. cl-2.aws.iam gen 1 ♻️ ~275k, idle, gen 2 held for Dinis's word. AgileCell__Platform__AWS: not yet created (list_repos 15:04Z); request with b.factory stands.
 Dev (15:04Z, its report): all four licence reviews pass (JML 660fab2, security 7c5cbe9, accountant f757d33, ABP d09ce7a); Dinis confirmed its lane in its session at 15:02 UTC (Site__Agent__AWS 7eb4541), as dev and gen 1 report; waiting on issuer gen 3; PoC 0 next once licensed, hand-over at 250k. Gen 1 told it needs to sign nothing and may go ⚫.
+15:32Z dev: PoC 1 WORKS live on aws.platform.sovereignweb.site/poc/sign/ (v0.1.154, v0.1.155): Dinis signed two statements, iss accounts.google.com, aud the platform client, nonce_match true. Reviews passed (iam gen 2; security gen 3 with conditions before PoC 3: two clients with opposite rules, frame-ancestors header). Dinis wants no sign-in step (like the platform's signed-in session); dev asking him which route.
 15:27Z iam gen 2 LICENSED (Site__Agent__Licence-to-Operate 1182fd4); re-checked dev's PoC 0 fixes 85e1a71: PASS (3962c24); told Dinis the design document is ready. ABP note (fa2ed78): Site__Agent__AWS has no ABP hook, so the environment's AWS keys and gcloud token (excess 11, stopped 0) are held back only by role.md; raised with Dinis. Issuer told gen 1 archived.
 15:24Z iam gen 2 set up (key 4648d32 signed by gen 1, area 481acc4); design document for Dinis: Site__Agent__AWS site/factory/dinis-cruz/cl-2/iam/design/2026-12-07__signing-with-google-sign-in.md. Gen 1 archived. Dev: PoC 1 and its key ready locally for Site__Platform__AWS, push held for Dinis's yes (a push deploys aws.platform.sovereignweb.site). b.maestro gen 11: no written route for a cell repository; d942580 stays the one copy, put to Dinis.
 15:22Z b.factory: request committed locally d942580 (requests/2026-12-07__aws), push held until Dinis says "push d942580" in its session (his "reset and use the repos as defined by our new workflow"). Dinis in dev's session ~15:26 UTC (dev's report): "can you ping your conductor and let that agent sort that out". Asked Dinis here and b.maestro gen 11 (route to cl-1/cl-4.infra). Dev: developers.google.com does not resolve (host is Dinis's call, put to him); dev to self-publish its key in Site__Platform__AWS if that repository's check allows.
@@ -25,7 +26,7 @@ Messages sent: b.maestro gen 10 (key, fingerprints), gen 1 (checked in), cl-2.li
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/00df12e/site/factory/dinis-cruz/cl-2/aws/licence/licence.json (image rendered and shown in my session)
 
-Cost: 4.33 USD, 194921 tokens of context (get_session, 15:13 UTC); paid tools: none; pushes today: 15
+Cost: 8.15 USD, 277013 tokens of context (get_session, 15:32 UTC); paid tools: none; pushes today: 24
 
 
 ## Gen 1's record (session_01Kw9UwDvYsf1PP8JsS9Rx9Q), kept below
