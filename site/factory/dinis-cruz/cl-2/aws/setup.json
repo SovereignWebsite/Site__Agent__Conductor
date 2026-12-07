@@ -1,0 +1,101 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.aws.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "b.maestro@dinis gen 9",
+    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+  },
+  "started_at": "2026-12-07T13:44Z",
+  "basis": {
+    "words": "\"ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment\"; then, in this session, \"start the iam agent and I have a question on the google Oauth on the client\" and \"Yes use AgileCell__Platform__AWS\"",
+    "where": "b.maestro gen 8's session (session_01Kw9UwBLaAkyhiYEymyyF1i), then this session",
+    "when": "7 Dec 2026, ~13:43 UTC (b.maestro records ~13:50, ahead of the clock), ~13:49 UTC and ~13:58 UTC"
+  },
+  "start_prompt": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.aws.conductor.md",
+  "lane": "Conductor of the AWS agile cell on account B, twin of cl-8.aws.conductor while cl-8 is on hold: routes Dinis's AWS asks to the cell, starts cell agents he names, checks and recycles them, keeps the hand-back to cl-8. Never does the cell's work.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/aws/",
+    "access": "push"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__AWS",
+      "branch": "dev",
+      "role": "the cell agents' home (iam's area); read to check children",
+      "access": "push",
+      "push_needed": false,
+      "checked": "2026-12-07T14:04Z"
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Platform__AWS",
+      "branch": "dev",
+      "role": "the cell repository: board, claims, order",
+      "access": "push",
+      "push_needed": true,
+      "checked": "not created; request waits on a keeper named by Dinis"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__AWS",
+      "branch": "dev",
+      "role": "the product; read by clone only",
+      "access": "read",
+      "push_needed": false,
+      "checked": "not yet read"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "parent's area and rules",
+      "access": "read",
+      "push_needed": false,
+      "checked": "2026-12-07T14:04Z"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.aws.conductor.json",
+    "commit": "3e731da",
+    "signing_fingerprint": "sha256:fcfa7c6e41275665",
+    "previous_generations": "none (gen 1)"
+  },
+  "title": "🟡 🙋 🧭 cl-2.aws.conductor@dinis (gen 1)",
+  "wake": "none scheduled",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "configured claude-fable-5-2, served claude-opus-5-5 (switched by Dinis, 7 Dec ~13:58 UTC)",
+    "paid_tools": "none",
+    "sg_send": "not used",
+    "quote_rule": "quote in my session (what, how much, who pays) before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mark": 375000,
+    "recycle_by": 375000,
+    "handover_file": "restart.md (written by ~330k)",
+    "successor_started_by": "b.maestro"
+  },
+  "licence": {
+    "file": "",
+    "commit": "",
+    "reviews": {
+      "accountant": "Site__Agent__Accountant c8c9ae1 (conditions, met 14a560f)",
+      "jml": "Site__Agent__JML 6ca6bb1 (conditions)",
+      "abp": "Site__Agent__ABP a98dced (conditions)",
+      "security": "Site__Agent__Security bb88286 (conditions)"
+    }
+  },
+  "updated_at": "2026-12-07T14:04Z",
+  "credentials_used": {
+    "used": [
+      "GitHub (session git proxy)",
+      "Claude Code Remote session tools (create_session, send_message, get_session)"
+    ],
+    "not_used": "AWS credentials present in the environment: never read or used from this session; no other credential"
+  },
+  "role_file": "role.md next to this file: Do, Never, Wrong session"
+}
