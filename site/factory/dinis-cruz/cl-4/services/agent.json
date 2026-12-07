@@ -43,9 +43,9 @@
   "state": "active",
   "waiting_on": [
     {
-      "what": "hourly wake into this session for F-0021: create_trigger refused by the auto mode check at ~04:10 UTC 7 Dec; needs Dinis's word here or a permission rule",
+      "what": "F-0021: topic 1 wording, talk date, clips; yes to the maker's attach of the delivery repository (in the maker's session); WebGL home IaC 6fd4b45 (in infra's session)",
       "who": "Dinis",
-      "since": "2026-12-07T04:10Z"
+      "since": "2026-12-07T04:02Z"
     },
     {
       "what": "the sixth delivery repository's name",
@@ -58,7 +58,7 @@
       "since": "2026-12-06T14:18Z"
     }
   ],
-  "updated": "2026-12-07T04:10Z",
+  "updated": "2026-12-07T04:03Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
@@ -79,5 +79,11 @@
       "signing_fingerprint": "sha256:2aa3d38a0903273f"
     }
   ],
-  "work_now": "F-0021 Black Hat presentation animations, the Factory's top priority (Dinis ~03:57 UTC 7 Dec, relayed by cl-4.maestro); made by the Workshop (delivery manager gen 2 session_015gaHdb5H4g8pa5QywZ5Wrd; maker cl-4.workshop.blackhat session_015gaHdbnWYCNtjPSJZ4zp6u)."
+  "work_now": "F-0021 Black Hat presentation animations, the Factory's top priority (Dinis ~03:57 UTC 7 Dec, relayed by cl-4.maestro); made by the Workshop (delivery manager gen 2 session_015gaHdb5H4g8pa5QywZ5Wrd; maker cl-4.workshop.blackhat session_015gaHdbnWYCNtjPSJZ4zp6u).",
+  "wake": {
+    "trigger": "trig_0192PzPMnb22AAeTyWW75ejX",
+    "cron": "18 * * * *",
+    "set_by": "cl-4.maestro gen 4 at Dinis's ~03:57 UTC 7 Dec word",
+    "until": "F-0021 sign-off"
+  }
 }
