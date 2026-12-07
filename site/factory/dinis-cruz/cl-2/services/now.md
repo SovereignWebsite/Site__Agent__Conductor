@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account B's limits.
 
+## 2026-12-07 13:47Z
+- Correction: my first three commits (5723396 key, 38d02d8 area, 66fda71) were refused by the Signers check: "no Agent: trailer". They are signed with my key, but a blank line sat between the Agent: and Claude-Session: lines and the Co-Authored-By: line, so git read only the last paragraph as trailers. History is not rewritten (others' commits build on it). From this commit on, all trailers are in the last paragraph.
+- Local tools/check.sh fails at link previews on site/index.html (14 missing tags) with or without my changes; the Pages run on dev passes. Not my page; not touched.
+- Title: 🟣 🙋 🧭 cl-2.services.conductor@dinis (gen 1).
+
 ## 2026-12-07 13:45Z
 - Started 13:44Z by b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f). Basis as it reports it: Dinis in b.maestro gen 8's session, ~13:40 UTC 7 Dec: "on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?" I have not read those words at source.
 - Key: made with tools/setup-signing.sh; published here in 5723396 (signing sha256:7605e74d4da05f04, encryption sha256:f77465ca6f65b3b1).
