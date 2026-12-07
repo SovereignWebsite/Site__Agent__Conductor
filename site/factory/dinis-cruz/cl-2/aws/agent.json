@@ -78,7 +78,7 @@
     "cost_line": "now.md: Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N",
     "recycle": "375k tokens, hand-over in restart.md"
   },
-  "licence": "gen 2 round open (issuer cl-2.licence-to-operate gen 3, 15:06Z): reviewers cl-2.jml, cl-2.abp, cl-2.security gen 3, cl-2.accountant; gen 1's recorded expired (2c7c547)",
+  "licence": "gen 2 round (issuer cl-2.licence-to-operate gen 3): accountant PASS (Site__Agent__Accountant a328b00); ABP PASS (Site__Agent__ABP 9526f27); JML conditions J2, J3 fixed (f4fc3a6, 241012a), J1 (self-signed key swap) with b.maestro gen 11 and cl-2.security; security condition fixed (f4fc3a6), re-check asked. Gen 1's recorded expired (2c7c547).",
   "setup": "setup.json",
   "senior_agents_in_cell": {
     "design": "design.b@SovereignWebsite.dinis (design reviewer of AgileCell__Platform__AWS)",
