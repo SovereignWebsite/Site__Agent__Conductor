@@ -2,6 +2,7 @@
 
 Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw. Gen 2: https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv (♻️ at ~411k). Gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q.
 
+23:10Z Licence round (issuer gen 4, opened 23:07Z): ABP PASS carried from gen 2 (Site__Agent__ABP 78568ab; excess 9, stopped 0, no ABP hook here); Accountant CONDITIONS (b9e4aee): setup.json recycle 375k and gen 2 fields, fixed in this commit. JML and Security pending. Gen 2 archived (confirmed to issuer).
 23:07Z Senior agents moved on: cl-2.security gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT), cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM); dev and iam told. My Licence to Operate round asked of the issuer gen 4. iam: C6 key chain IAM pass (Site__Platform__AWS 2624512), one gap open (delete then re-add); iam's agent_key recommendation (Site__Agent__Security 95b0a26) goes to the issuer directly.
 22:55Z dev: PoC 2 reviews passed before the live run: cl-2.security gen 3 (Site__Agent__Security aeeca36, 7136dcb); cl-2.aws.iam gen 2 after re-check (15:38Z). Both clients now exist (aws-platform, aws-platform-sign); frame-ancestors header still open before any token reaches AWS.
 22:54Z dev: PoC 2 WORKS end to end. Dinis signed a committed statement (Site__Agent__AWS bb0f950) on aws.platform/poc/flow-a/ with the new aws-platform-sign client; dev verified the bundle (Google signature, iss, aud/azp, exp, iat, nonce = statement hash) and committed hashes only (27cf378); bundle deleted, never committed. Same sub hash as PoC 1 (brief 11.3). Approver list waits on Dinis naming his approving account. PoC 3 under way (C6 in the browser, Site__Platform__AWS 4d5fa76); security conditions before PoC 3 still stand (two clients with opposite rules; frame-ancestors header).
@@ -14,7 +15,7 @@ Children (22:22Z, get_session): cl-2.aws.dev gen 1 ~417k, past 380k, idle, waits
 GCP agent (Dinis asked gen 2 ~22:20Z): b.maestro's to start (cross-cutting), not this cell's.
 Next: tell b.maestro and both children; Licence to Operate round.
 
-Cost: 1.35 USD, 142966 tokens of context (get_session, 22:27 UTC); paid tools: none; pushes today (gen 3): 1
+Cost: 3.65 USD, 192909 tokens of context (get_session, 23:07 UTC); paid tools: none; pushes today (gen 3): 7
 
 ## Gen 2's record, kept below
 

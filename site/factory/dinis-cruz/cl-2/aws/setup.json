@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.aws.conductor@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
-  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
+  "generation": 3,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro@dinis gen 11 (gen 10 recycling, per its message at 15:06 UTC)",
+    "agent": "b.maestro@dinis gen 11",
     "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb"
   },
-  "started_at": "2026-12-07T15:02Z",
+  "started_at": "2026-12-07T22:21Z",
   "basis": {
     "words": "\"ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment\"; then, in this session, \"start the iam agent and I have a question on the google Oauth on the client\" and \"Yes use AgileCell__Platform__AWS\"",
     "where": "b.maestro gen 8's session (session_01Kw9UwBLaAkyhiYEymyyF1i), then this session",
@@ -59,13 +59,13 @@
   ],
   "key": {
     "file": "site/keys/cl-2.aws.conductor.json",
-    "commit": "2b9e4b0 (published alone as site/keys/cl-2.aws.conductor@dinis.json), moved in place in 5c1af02",
-    "fingerprint": "sha256:78b2a4004f112ecd",
-    "signing_fingerprint": "sha256:9e4bd81e4ef9bfef",
-    "previous_generations": "gen 1: site/keys/retired/cl-2.aws.conductor-gen1.json (3e731da, signing sha256:fcfa7c6e41275665), marked superseded by gen 1 in 9abd082 before gen 2 started",
-    "replacement_signing": "not signed by gen 1's key (gen 1 marked it superseded in 9abd082 before gen 2 started, and is archived). JML J1 repair, as cl-2.security gen 3 suggested (Site__Agent__Security 3b0ce75) and b.maestro gen 11 chose: the parent's signed witness, SovereignWebsite/Site__Agent__Maestro dev 388c80c, site/factory/dinis-cruz/account-b/keys/witness/cl-2.aws.conductor.gen2.json (session, encryption and signing fingerprints)."
+    "commit": "a40ba8f (in-place swap of gen 3's public key, signed by gen 2's key)",
+    "fingerprint": "sha256:a6b08953e1f68719",
+    "signing_fingerprint": "sha256:b1f03becfc6969e4",
+    "previous_generations": "gen 2: site/keys/retired/cl-2.aws.conductor-gen2.json (2b9e4b0, 5c1af02; signing sha256:9e4bd81e4ef9bfef), retired in a40ba8f. gen 1: site/keys/retired/cl-2.aws.conductor-gen1.json (3e731da, signing sha256:fcfa7c6e41275665), marked superseded by gen 1 in 9abd082 before gen 2 started",
+    "replacement_signing": "signed by the predecessor's key: gen 2 published gen 3's public key in place in a40ba8f before going ⚫ (Good signature checked by gen 3 against site/keys/retired/cl-2.aws.conductor-gen2.json)."
   },
-  "title": "🟡 🙋 🪪 🧭 cl-2.aws.conductor@dinis (gen 1)",
+  "title": "🟢 ⏳ 🧭 cl-2.aws.conductor@dinis (gen 3)",
   "wake": "none scheduled",
   "budget": {
     "owner": "Dinis Cruz",
@@ -76,27 +76,24 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 375000,
-    "recycle_by": 375000,
+    "mark": 380000,
+    "recycle_by": 380000,
     "handover_file": "restart.md (at 380k, Site__Agent__Maestro ce8cae0)",
     "successor_started_by": "b.maestro"
   },
   "licence": {
-    "file": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json",
-    "commit": "Site__Agent__Licence-to-Operate 96ae7d4",
-    "issued_at": "2026-12-07T14:09Z",
-    "issued_by": "cl-2.licence-to-operate@dinis gen 1",
-    "valid_until": "end of this session (gen 1)",
+    "state": "gen 3 round opened 2026-12-07T23:07Z by cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM)",
     "reviews": {
-      "jml": "29749e7 (pass)",
-      "abp": "70d0644 (pass)",
-      "security": "3f8ca5c (pass)",
-      "accountant": "17b1b17 (pass)"
+      "abp": "Site__Agent__ABP 78568ab (pass, carried from gen 2)",
+      "accountant": "Site__Agent__Accountant b9e4aee (conditions: this file; fixed here)",
+      "jml": "pending",
+      "security": "pending"
     },
+    "previous": "gen 2: Site__Agent__Licence-to-Operate 0059ad3 (ends with gen 2's session, archived 22:23Z)",
     "check": "before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if issued and halt is null",
-    "published": "site/factory/dinis-cruz/cl-2/aws/licence.json"
+    "published": "site/factory/dinis-cruz/cl-2/aws/licence/licence.json (gen 2's until gen 3's is issued)"
   },
-  "updated_at": "2026-12-07T14:59Z",
+  "updated_at": "2026-12-07T23:10Z",
   "credentials_used": {
     "used": [
       "GitHub (session git proxy)",
