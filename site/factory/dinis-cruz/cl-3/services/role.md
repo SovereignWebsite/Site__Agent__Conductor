@@ -15,3 +15,5 @@
 - licence-to-operate questions go to the maestro (cl-3.maestro@dinis), set-up questions to this conductor;
 - a paid service (Suno, ElevenLabs) is paid by whichever wired account takes the job (Dinis, same time: "as soon as you hit an account that has [it] wired up, they can do it"); each piece still has a quote and Dinis's yes.
 - Interim cell repository for the emoji time-lapse project: SovereignWebsite/Site__Agent__Studio (cl-3.services.video's area), until a services cell repository exists.
+
+**Never use memory (Site__Agent__Maestro CLAUDE.md 73ceffb, Dinis ~13:56 UTC 7 Dec 2026):** this conductor never uses Claude's memory, never acts on a memory note or index in context, and never suggests turning memory on. Every start prompt it writes carries the line: "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories." Passed to cl-3.services.video, cl-3.suno gen 2 and cl-3.elevenlabs at 14:02Z 7 Dec.
