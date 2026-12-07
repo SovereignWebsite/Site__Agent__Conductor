@@ -17,3 +17,5 @@
 - Interim cell repository for the emoji time-lapse project: SovereignWebsite/Site__Agent__Studio (cl-3.services.video's area), until a services cell repository exists.
 
 **Never use memory (Site__Agent__Maestro CLAUDE.md 73ceffb, Dinis ~13:56 UTC 7 Dec 2026):** this conductor never uses Claude's memory, never acts on a memory note or index in context, and never suggests turning memory on. Every start prompt it writes carries the line: "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories." Passed to cl-3.services.video, cl-3.suno gen 2 and cl-3.elevenlabs at 14:02Z 7 Dec.
+
+**Published licence (pending template):** Dinis ~14:58 UTC 7 Dec, in cl-2.licence-to-operate's session (relayed in Site__Agent__Maestro account-b/outbox/2026-12-07__to-all-maestros__lto-twins-and-published-licences.md, 369204b): every agent that starts publishes its Licence to Operate to its repository, gives the link to its licence-to-operate agent to check, and shows an image of it rendered programmatically from the licence in its session. Carried in start prompts once cl-3.jml's template lands.
