@@ -7,6 +7,8 @@ Key published (2b9e4b0 alone under the full agent id, since gen 1's key was alre
 
 Children (15:04Z): cl-2.aws.dev gen 1 ~218k, all four licence reviews pass, waiting on its issuer; told I am its conductor now. cl-2.aws.iam gen 1 ♻️ ~275k, idle, gen 2 held for Dinis's word. AgileCell__Platform__AWS: not yet created (list_repos 15:04Z); request with b.factory stands.
 Dev (15:04Z, its report): all four licence reviews pass (JML 660fab2, security 7c5cbe9, accountant f757d33, ABP d09ce7a); Dinis confirmed its lane in its session at 15:02 UTC (Site__Agent__AWS 7eb4541), as dev and gen 1 report; waiting on issuer gen 3; PoC 0 next once licensed, hand-over at 250k. Gen 1 told it needs to sign nothing and may go ⚫.
+15:12Z LICENSED (issuer gen 3, Site__Agent__Licence-to-Operate 0059ad3); copy at licence/licence.json; gen 1's moved to licence/gen1/. JML pass (2e96995).
+Dev: security conditions on PoC 0 closed in 97b7f28 (46 tests), re-check asked; iam passed PoC 0 (85e1a71); PoC 1 waits on Dinis (OAuth client ID, test sign page).
 15:12Z J1 repair: b.maestro gen 11's signed witness (Site__Agent__Maestro 388c80c), linked from setup.json; cl-2.jml and the issuer told.
 15:09Z security PASS (3b0ce75); only JML J1 left, with b.maestro gen 11. Dev pointed to cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA) for the PoC 0 review.
 15:08Z dev: PoC 0 built (Site__Agent__AWS 3f47274, node --test 31/31), review asked of cl-2.security and cl-2.aws.iam (iam's pending: gen 1 ♻️, gen 2 held); its recycle marks now 330k/380k (Dinis in dev's session 15:07 UTC, c2e6ba3); licence render held for Dinis (permission check). JML J2, J3 met (Site__Agent__JML d0220fc).
