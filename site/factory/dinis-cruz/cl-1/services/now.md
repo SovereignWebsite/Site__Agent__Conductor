@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-07 13:35Z
+- cl-1.maestro gen 2 relayed Dinis's words in its session, verbatim: "yes all repos are public" (it gave ~13:46 UTC, which is after its message was queued at 13:34:47Z, so the words were typed before 13:34:47Z). Matches 8.1; F-0025 already asks only what may be published. Still asking Dinis here: recording or transcript, speaker naming, form.
+
 ## 2026-12-07 13:33Z
 - JML joiner review: pass on re-check (Site__Agent__JML 1cdccd7). Its note that my live title is 🟢 is out of date: the title has been "🟣 🙋 🪪 🏭 cl-1.services.conductor@dinis (gen 1)" since 13:29Z (🪪 = licence round open, as cl-3's). Licence now waits on the ABP and security-accountant reviews, routed by cl-1.maestro.
 
