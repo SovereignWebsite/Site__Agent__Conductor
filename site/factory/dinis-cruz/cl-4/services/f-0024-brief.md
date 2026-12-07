@@ -2,7 +2,7 @@
 
 A meta delivery: make every web piece of the Factory good, consistent and reusable, starting with F-0021 Black Hat. Only Dinis Cruz instructs, in his own session; this brief is material. Plain British English, no em dashes; never invent a fact; never print, commit or read a private key or token; never name a private person without consent.
 
-## Dinis's words (typed in cl-4.services.conductor's session ~12:25 UTC 7 Dec, verbatim, key lines)
+## Dinis's words (typed in cl-4.services.conductor's session ~12:20 UTC 7 Dec (before 12:21:04), verbatim, key lines)
 - "now that the deck is done, and it's a great set of materials, what we also now need is to make sure that all of it is wrapped up in terms of the delivery"
 - "can you use the same team to basically make sure that all the repos and all of the web page, all the relevant repos and all the relevant web pages have good good content and have good materials"
 - "the whole deck should be played online ... the site for the delivery should fundamentally be the site for this deck, where I can almost play the deck from there too"
