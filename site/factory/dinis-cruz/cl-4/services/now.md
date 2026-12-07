@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **~05:52 UTC, 7 Dec (cl-4.maestro relays Dinis in its session, verbatim):** "yes go ahead with suno, good night, and a generation of 11 labs if needed. And you can raise the ceiling a little bit if needed, but". Relayed to Suno (second yes to the 7 downloads; if its check still wants his yes in its own session, it waits for the morning) and ElevenLabs (single generation only if the editor or maker needs one; editor says none needed). cl-4.infra created Site__Agent__Higgsfield and Site__Agent__ElevenLabs (3517eeb); both seats told to attach. Dinis to bed.
+
 - **~05:50 UTC, 7 Dec:** Suno downloads blocked in the Suno session: a paid download needs Dinis's yes typed there (nothing spent). Dinis ~05:50 in cl-4.maestro's session (verbatim): "Yeah, I'm not sure we need 11 labs anymore. What is 11 labs doing? I think with the suno, I think we're good, isn't it?" ElevenLabs stood down (no ceiling raise); narration already made is used; editor and maker told. ElevenLabs ceiling off the morning list.
 
 - **~05:45 UTC, 7 Dec, Dinis here (verbatim):** "Uh, Yeah, so for the sooner songs, you can download them, the ones you recommend, and then yeah, I'll look at infrastructure next." Relayed to cl-4.workshop.suno: download its recommended pick for each of the 7 beds, to the vault and the maker, no audio in git. Suno downloads off the morning list.
