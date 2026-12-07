@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **04:00 UTC, 7 Dec:** F-0021 marked TOP PRIORITY on the board (Site__Factory 7b162d0); its delivery repo holds only infra's seed (916a06e); pipeline sent the maker the signing lesson. Critic checks F-0021 commits when sent them (not on a timer). cl-4.maestro started my gen 3: session_015gaHdczepGJFwexzAi2Mkv; I sign its key swap and hand over.
+
 - **03:59 UTC, 7 Dec (Workshop lead, gen 2, session_015gaHdb5H4g8pa5QywZ5Wrd):** F-0021 v0.1 deck shown to Dinis (Workshop e825983); maker on an hourly loop to 08:00 UTC; designer (session_015gaHdcchDEC8Fhs3NHu2yy) and storyteller (session_015gaHdcH8ybwswW8CmbDSaH) started 03:57 UTC; lead wakes hourly at :58; cost log productions/black-hat/COSTS.md in the Workshop; the maker's attach to the F-0021 repo was refused, waits on Dinis. Passed to pipeline for the board.
 
 - **03:58 UTC, 7 Dec (cl-4.maestro relays Dinis ~03:57 UTC in its session, verbatim):** "can you go to town? ... put this into the services factory as a top priority, and let's really push hard what we can do here in terms of this session and the team, and then literally get them firing up every hour, and then working on in collaboration with this for the black hat session." Done: F-0021 top priority; pipeline marks the board and serves it first; critic checks F-0021 first. Not done: an hourly wake into this session. It is a scheduled task asked through a relay, and this session is past 250k (♻️), so I asked Dinis here; gen 3 sets it on his word.
