@@ -15,6 +15,7 @@ Open:
 Cost: not reported by get_session at 22:26 UTC (cost and context); paid tools: none; pushes today: 6
 
 ## Log
+- 2026-12-07T23:17Z: logo made at Dinis's ask (logo/): original mark, a shield holding three linked nodes; logo-google-120.png (square, 120 px) for the consent screen, logo-512.png and logo.svg. Uploading it on Branding means submitting for verification before publishing.
 - 2026-12-07T23:17Z: cl-2.aws.conductor gen 3 asked for a /privacy/ draft; written at drafts/2026-12-07__privacy-page.md from the site's own code. Dinis asked, in this session: "can you create a logo that I can use?".
 - 2026-12-07T23:16Z: Dinis, in this session: "yes, your lane is approved"; client ID 374618197906-1r020e1s6eah5sf4msscvhqp28p716no.apps.googleusercontent.com, origin https://aws.platform.sovereignweb.site (option B, the platform origin); audience External, Testing, Publish app greyed until Branding is complete. clients.json added. Checked: https://aws.platform.sovereignweb.site/ 200; /privacy/ and /terms/ 404, so a privacy page is needed before Branding can name one.
 - 2026-12-07T23:12Z: cl-2.abp relayed Dinis's words typed in its session ~23:11 UTC: "yes, you lane is approved". Recorded in setup.json basis as relayed; R1 open until he confirms in this session.
