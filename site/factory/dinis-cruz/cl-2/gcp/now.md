@@ -15,6 +15,7 @@ Open:
 Cost: 4.59 USD, 203523 tokens of context (get_session, 23:18 UTC); paid tools: none; pushes today: 17
 
 ## Log
+- 2026-12-07T23:27Z: dev added footer links on every page (Site__Platform__AWS b2d41f2) and scopes and deletion sections on /privacy/; checked live: home page links to /privacy/ and /terms-of-service/. Branding pages ready; next Dinis: authorised domain, developer contact, Publish app; later Search Console and brand verification.
 - 2026-12-07T23:25Z: dev: /privacy/ and /terms-of-service/ live (Site__Platform__AWS 261b8b6); checked all three 200. Gap sent to dev: home page has no privacy link (Google requirement, answer 13464321); scopes and deletion lines suggested.
 - 2026-12-07T23:21Z: Dinis, in this session, screenshot of Branding saved: home https://aws.platform.sovereignweb.site/, privacy https://aws.platform.sovereignweb.site/privacy/, terms https://aws.platform.sovereignweb.site/terms-of-service/. His words: "saved and I asked the dev to create these pages". Privacy draft f8e2b0c is the dev's input; no terms draft yet.
 - 2026-12-07T23:18Z: LICENSED by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 9737069; JML 7ef1ec0, ABP c41fb76, Security d267813, Accountant c56bcec). Copy at licence/licence.json.
