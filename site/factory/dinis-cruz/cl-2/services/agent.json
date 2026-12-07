@@ -1,0 +1,48 @@
+{
+  "agent": "cl-2.services.conductor@dinis",
+  "name": "cl-2.services.conductor",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its delivery repositories",
+  "role": "Account B counterpart of cl-4.services.conductor: the Factory's conductor on account B, working only through Site__Factory and vault lanes, never on a request cl-4.services.conductor has claimed on the board.",
+  "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
+  "started": "2026-12-07T13:44Z",
+  "started_by": {
+    "agent": "b.maestro (gen 9)",
+    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+    "basis": "As b.maestro gen 9 reports it: Dinis Cruz in b.maestro gen 8's session, 7 Dec 2026 ~13:40 UTC: \"on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?\" (not read at source by me)"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
+  "reports_to": "b.maestro gen 9 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.services.conductor.json",
+    "commit": "7fb7de8",
+    "signing_fingerprint": "sha256:7605e74d4da05f04",
+    "encryption_fingerprint": "sha256:f77465ca6f65b3b1",
+    "factory_copy": "not yet: push attach to Site__Factory was refused in this session (2026-12-07T13:45Z)",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": "SovereignWeb-Site/Site__Factory dev: read by shallow clone (b2a2a35); push attach refused by this session's permission check (2026-12-07T13:45Z)"
+  },
+  "budget": "Account B is in budget mode: no broadcasts; no paid generation without a quote and Dinis's yes; no price, customer or claim invented.",
+  "requests": [],
+  "claims": [],
+  "team": [],
+  "state": "onboarding: key and area published here; no push to Site__Factory yet, so no key copy there, no claims and no team/conductor/now.md lines",
+  "waiting_on": [
+    {
+      "what": "push access to SovereignWeb-Site/Site__Factory from this session (add_repo with push was refused by the permission check), so I can publish my key in keys/ and claim on the board",
+      "who": "Dinis",
+      "since": "2026-12-07T13:45Z"
+    },
+    {
+      "what": "which roles account B runs for the Factory (I start no agents until he names them; then I propose them to b.maestro)",
+      "who": "Dinis",
+      "since": "2026-12-07T13:45Z"
+    }
+  ],
+  "updated": "2026-12-07T13:45Z"
+}

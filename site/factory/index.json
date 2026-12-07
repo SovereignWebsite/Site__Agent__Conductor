@@ -192,6 +192,12 @@
           "account": "cl-3",
           "project": "Account C's conductor (successor of conductor.c)",
           "path": "/factory/dinis-cruz/cl-3/conductor/agent.json"
+        },
+        {
+          "agent": "cl-2.services.conductor@dinis",
+          "account": "cl-2",
+          "project": "The Factory of services (account B counterpart of cl-4.services.conductor)",
+          "path": "/factory/dinis-cruz/cl-2/services/agent.json"
         }
       ]
     }
