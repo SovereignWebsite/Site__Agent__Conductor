@@ -68,7 +68,7 @@
   "licence": {
     "state": "round open (cl-1.licence-to-operate, 13:29Z 7 Dec); JML by cl-1.jml; ABP and security-accountant by reference, routed by cl-1.maestro",
     "round_table": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/now.md",
-    "jml": "conditions (Site__Agent__JML 031492c); S1 to S3 answered"
+    "jml": "pass (Site__Agent__JML 1cdccd7, re-check of 81f6d37)"
   },
   "started_at": "2026-12-07T13:24Z",
   "title": "🟣 🙋 🪪 🏭 cl-1.services.conductor@dinis (gen 1)",

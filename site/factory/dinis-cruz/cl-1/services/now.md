@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-07 13:33Z
+- JML joiner review: pass on re-check (Site__Agent__JML 1cdccd7). Its note that my live title is 🟢 is out of date: the title has been "🟣 🙋 🪪 🏭 cl-1.services.conductor@dinis (gen 1)" since 13:29Z (🪪 = licence round open, as cl-3's). Licence now waits on the ABP and security-accountant reviews, routed by cl-1.maestro.
+
 ## 2026-12-07 13:32Z
 - Licence: cl-1.licence-to-operate says no licence while 8.1 fails; role.md Never now reads "create a private repository or make one private"; F-0025 asks only what may be published (its repository is public).
 - Yours to keep: the film lead's drafts (scope, delivery contents, replicate) kept in drafts/yours-to-keep.md, not filed; one filing owned by the cell, linking cl-1.conductor.studio items 28 and 29. Waits on Dinis's yes here.
