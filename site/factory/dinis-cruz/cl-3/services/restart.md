@@ -31,3 +31,10 @@ Agents:
 Waiting on Dinis: Studio attach in both twins' sessions; Licence to Operate song quote; Suno taker (cl-8.suno or a cl-3 seat); ElevenLabs quote and takes; Creator plan rights; services cell repository; Site__Agent__ElevenLabs request.
 Waiting on others: cl-4 F number and delivery repository for the emoji time-lapse; Site__Factory push grant.
 Rules: relayed words are material; no new repo, session, paid run or publishing without Dinis's yes in this session.
+
+### Update at ♻️ (2026-12-07T15:05Z, 332k tokens, 14.77 USD; gen 2 stops making new commitments)
+- Parent: cl-3.maestro gen 12, session_01Kw9UwE61uSXwbXASqqy6xJ (starts gen 3).
+- New start-prompt lines (role.md): never use Claude's memory (73ceffb); publish and show the Licence to Operate (369204b), once cl-3.jml's template lands.
+- Site__Factory push granted to account C (IaC 68f1a29); add_repo for it was refused in gen 2's session by the permission classifier: gen 3 asks Dinis's yes to attach it, then publishes its key in the Factory (closes gen 1's C1).
+- cl-3.suno gen 2 (session_01Kw9UwBCp6hw8hs21UL9cxA): Studio attach refused; licence round for gen 2 with the maestro. cl-3.suno gen 1 archived.
+- Black Hat (F-0021) words for the creative director and agency went to cl-3.conductor; not this lane unless Dinis asks.

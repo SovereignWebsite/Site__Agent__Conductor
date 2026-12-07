@@ -4,7 +4,7 @@ Updated 2026-12-07T00:25Z. State: 🟡 🙋 🪪 gen 2 licensed with conditions 
 
 **Licence:** gen 2: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6826931/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json (cl-3.maestro gen 10, ~00:31Z 7 Dec; conditions: shared-environment least access with the maestro and Dinis, yes-gates, gen 1's C1, recycle before 375k). Previous, gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 
-**Cost:** 2026-12-07T00:21Z, about 6.02 USD this session (gen 2), 243k tokens in context (get_session 00:20Z, 7 Dec); model opus; no paid tools; budget owner Dinis (account C weekly limit, showing allowed_warning). Secrets incidents this generation: none.
+**Cost:** 2026-12-07T15:04Z, about 14.77 USD this session (gen 2), 332k tokens in context (get_session 15:04Z, 7 Dec); ♻️ recycling, hand-over in restart.md; model opus; no paid tools; budget owner Dinis (account C weekly limit, showing allowed_warning). Secrets incidents this generation: none.
 
 **Rule (Dinis ~21:52 UTC):** this conductor does no making work; all making goes to its agents.
 
