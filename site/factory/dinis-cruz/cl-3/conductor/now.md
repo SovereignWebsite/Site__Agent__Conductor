@@ -7,6 +7,7 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 - Waiting on Dinis: (1) may this session start sessions (higgsfield.c gen 2, cl-3.social gen 2, creative-director successor with the Black Hat brief, the sweep's overdue refreshes); (2) IaC 0241874 alone (gen 4's key); (3) the name cl-3.conductor; (4) first archive batch, after unpushed work is checked.
 - Context at start: low (get_session reads 0 used).
 - New start-prompt line (Dinis ~14:58 UTC 7 Dec in cl-2.licence-to-operate's session; relayed by cl-3.maestro gen 12 at 15:03 UTC, Site__Agent__Maestro account-b/outbox/2026-12-07__to-all-maestros__lto-twins-and-published-licences.md, 369204b): every agent that starts publishes its Licence to Operate to its repository, gives the link to its licence-to-operate agent to check, and shows an image of it rendered programmatically from the licence in its session. Carry it in start prompts I write once cl-3.jml's template lands; the two ready prompts in start-prompts/ get it before use.
+- Licence (15:05 UTC, cl-3.maestro gen 12; steps in Site__Agent__JML c7ecc98 .agent-setup.md 5b.3): publish licence/licence.json in my area, render it, send the link to cl-3.licence-to-operate. Not done yet: the only record (Site__Agent__Maestro 981127a) is gen 6's, valid until the end of gen 6's session, so I asked cl-3.maestro to issue or carry forward a gen 7 record. No 🪪 until then. The four steps go to licensed children (cl-3.social first) with their next real message.
 
 ## Carried from gen 6 (history)
 
