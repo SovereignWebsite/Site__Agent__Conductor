@@ -9,11 +9,13 @@ Open:
 1. OAuth clients (waits on Dinis): the signing client's origin (own sub-domain, as cl-2.aws.iam and cl-2.security recommend, or the platform origin); create the signing client; send its public client ID. The platform client already exists (PoC 1 live on aws.platform.sovereignweb.site/poc/sign/).
 2. Domain: which name, and a quote before any purchase.
 3. Consent screen verification: after (1) and (2); needs a home page, a privacy policy page and the authorised domain verified in Search Console.
-4. Licence round (cl-2.licence-to-operate) and joiner check (cl-2.jml): asked.
+4. Licence round open (issuer gen 3, 22:25Z): cl-2.jml, cl-2.abp, cl-2.security gen 4, cl-2.accountant asked. Until licensed, nothing beyond set-up and answering Dinis.
+5. cl-2.aws.iam's point 3 (a) to (d): quotes from Google's pages being fetched.
 
-Cost: see get_session; paid tools: none; pushes today: 2
+Cost: not reported, 0 tokens of context reported (get_session, 22:26 UTC; the session does not yet report cost or context); paid tools: none; pushes today: 3
 
 ## Log
+- 2026-12-07T22:26Z: parent now b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); start prompt on Maestro dev 7e53321. cl-2.aws.iam and cl-2.aws.dev asked for the signing client (same as put to Dinis) and iam for quotes on four Google points; both answered.
 - 2026-12-07T22:35Z: area set up, index entry; b.maestro told the key commit and fingerprint.
 - 2026-12-07T22:24Z: key made and published (6cc22ec). check.sh stops red at link previews on the root site/index.html (not mine; recorded by the AWS conductor too).
 - 2026-12-07T22:22Z: started by b.maestro gen 11 at Dinis's word in its session ("yes, start the GCP agent").

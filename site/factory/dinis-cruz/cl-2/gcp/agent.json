@@ -8,7 +8,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8",
   "started": "2026-12-07T22:22Z",
   "started_by": "b.maestro gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb), at Dinis's word in its session (~22:22 UTC 7 Dec: \"yes, start the GCP agent\")",
-  "reports_to": "b.maestro gen 11",
+  "reports_to": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "serves": "cl-2.aws.conductor gen 3 (session_01Kw9UwFPi3RGJ1XdweZ34Uw) and its children (cl-2.aws.iam, cl-2.aws.dev) for GCP facts",
   "key": {
@@ -18,13 +18,25 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/gcp/ (until Dinis names a Site__Agent__GCP home)",
-    "read_only": ["SovereignWebsite/Site__Agent__Maestro dev", "SovereignWebsite/Site__Agent__AWS dev (cl-2/iam, cl-2/dev)"]
+    "read_only": [
+      "SovereignWebsite/Site__Agent__Maestro dev",
+      "SovereignWebsite/Site__Agent__AWS dev (cl-2/iam, cl-2/dev)"
+    ]
   },
   "state": "set up; first steps for (1) given to Dinis",
-  "waiting_on": {"what": "Dinis: answers on the signing client's origin and the OAuth client steps", "who": "Dinis", "since": "2026-12-07T22:35Z"},
-  "budget": {"owner": "Dinis Cruz (account B, budget mode)", "paid_tools": "none", "quote_rule": "a quote and Dinis's yes in this session before anything paid (a domain included), any new repository or any outreach", "cost_line": "now.md"},
+  "waiting_on": {
+    "what": "Dinis: answers on the signing client's origin and the OAuth client steps",
+    "who": "Dinis",
+    "since": "2026-12-07T22:35Z"
+  },
+  "budget": {
+    "owner": "Dinis Cruz (account B, budget mode)",
+    "paid_tools": "none",
+    "quote_rule": "a quote and Dinis's yes in this session before anything paid (a domain included), any new repository or any outreach",
+    "cost_line": "now.md"
+  },
   "recycle": "♻️ and hand-over in restart.md at 380k",
   "licence": "round to ask of cl-2.licence-to-operate (session_01Kw9UwDmUBcH76fDwCt99vv); joiner check with cl-2.jml (session_01Kw9UwFMqgmTgUJ4fKx3iPA)",
   "setup": "setup.json",
-  "updated": "2026-12-07T22:35Z"
+  "updated": "2026-12-07T22:26Z"
 }
