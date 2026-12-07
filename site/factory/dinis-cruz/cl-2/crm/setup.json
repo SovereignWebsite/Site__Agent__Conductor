@@ -1,0 +1,111 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.crm.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {
+  "agent": "b.maestro@dinis gen 9",
+  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+ },
+ "started_at": "2026-12-07T13:59Z",
+ "basis": {
+  "words": "Next can you start on this account the cells for CRM and Design Studios",
+  "where": "b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
+  "when": "~13:56 UTC 7 Dec 2026"
+ },
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.conductor.md",
+ "lane": "Conductor of the CRM cell (Site__Tool__CRM) and the design studios (design agencies) cell (AgileCell__CRM__Design-Agencies) on account B, alongside cl-4's cells; lane confirmation asked of Dinis in this session 14:05 UTC, his words to be quoted here",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-2/crm/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Tool__CRM",
+   "branch": "dev",
+   "role": "the CRM product",
+   "access": "read (clone); push only when there is something to push",
+   "push_needed": false,
+   "checked": "df1c97d (ls-remote 14:04 UTC)"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "branch": "dev",
+   "role": "the CRM agents' home; my child's area",
+   "access": "read (clone); push only when there is something to push",
+   "push_needed": false,
+   "checked": "6c1b65c (ls-remote 14:04 UTC)"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Tool__CRM",
+   "branch": "dev",
+   "role": "the CRM cell",
+   "access": "read (clone); push only when there is something to push",
+   "push_needed": false,
+   "checked": "12a3d23 (ls-remote 14:04 UTC)"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__CRM__Design-Agencies",
+   "branch": "dev",
+   "role": "the design agencies cell",
+   "access": "read (clone, read at 26ddcf3)",
+   "push_needed": false,
+   "checked": "b9ada8e (ls-remote 14:04 UTC)"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions-CRM",
+   "branch": "dev",
+   "role": "the CRM team's decisions",
+   "access": "read",
+   "push_needed": false,
+   "checked": "a5ed33f (ls-remote 14:04 UTC)"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-2.crm.conductor.json",
+  "commit": "cad7bab",
+  "signing_fingerprint": "sha256:16552ab8e186eff6"
+ },
+ "title": "🟣 <activity> 🧭 cl-2.crm.conductor@dinis (gen 1): ... (🟣 until licensed, per the start prompt)",
+ "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": {
+   "configured": "claude-opus-5-5",
+   "served": "claude-opus-5-5 (get_session 14:03 UTC)"
+  },
+  "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
+  "paid_tools": "none",
+  "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 375000,
+  "recycle_by": 375000,
+  "handover_file": "restart.md",
+  "successor_started_by": "b.maestro"
+ },
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
+ "children": [
+  {
+   "agent": "cl-2.crm.design-agencies@dinis gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92"
+  }
+ ],
+ "credentials_used": {
+  "used": [
+   "GitHub (session git proxy)",
+   "Claude Code Remote session tools (create_session, send_message, get_session, set_session_title)"
+  ],
+  "not_used": "no other credential; the session's Gmail, Drive and other connectors are not used by this conductor"
+ },
+ "role_file": "role.md next to this file: Do, Never, Wrong session",
+ "updated_at": "2026-12-07T14:05Z"
+}

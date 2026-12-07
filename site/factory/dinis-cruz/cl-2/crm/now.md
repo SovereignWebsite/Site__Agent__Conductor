@@ -2,6 +2,12 @@
 
 Cost: 1.71 USD, 150366 tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today: 3 before this one.
 
+## 7 Dec 2026, 14:05 UTC: Licence to Operate, JML, ABP, security
+
+- cl-2.jml (Site__Agent__JML 6ca6bb1): J1 setup.json, J2 Wrong session line: both done here. J3 cost line done (4680988). J4 title: kept 🟣, since my start prompt says stay 🟣 until licensed unless Dinis says otherwise; this conflicts with the CLAUDE.md rule "🟣 is for onboarding only". Put to Dinis.
+- cl-2.abp (Site__Agent__ABP a98dced): (1) Never line on new sessions, repositories and publishing: done; (2) Wrong session line: done; (3) lane confirmation asked of Dinis in this session.
+- cl-2.security (Site__Agent__Security bb88286): (1) setup.json credentials_used: done; (2) environment least access: not mine to fix. Guidance taken: no Gmail or Drive from this session; no CRM people data in repositories.
+
 ## 7 Dec 2026, 14:04 UTC: Licence to Operate, accountant
 
 - cl-2.accountant gen 1: conditions (Site__Agent__Accountant c8c9ae1): a cost line here, and a budget block. Both added in this commit (agent.json `budget`). Quote rule: no further cell agent without a quote here first.
