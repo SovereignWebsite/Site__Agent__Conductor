@@ -21,10 +21,10 @@
     "supersedes": "cl-3.services.conductor-2",
     "fingerprint": "sha256:7f1a7bbd39ad1000",
     "signing_fingerprint": "sha256:7fc021be4f028dc2",
-    "commit": "pending: sent to gen 2 to publish in place (2026-12-07T15:10Z)",
+    "commit": "0be5e77 (published in place by gen 2; gen 2 key retired)",
     "factory_copy": "none yet; Site__Factory attach needs Dinis's yes in this session"
   },
-  "state": "🟣 ▶️ setting up gen 3",
+  "state": "🟡 🙋 gen 3 set up; waiting on Dinis",
   "waiting_on": [
     {
       "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",

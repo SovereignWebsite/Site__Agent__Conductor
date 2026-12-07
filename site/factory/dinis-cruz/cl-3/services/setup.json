@@ -74,7 +74,7 @@
     "supersedes": "cl-3.services.conductor-2",
     "fingerprint": "sha256:7f1a7bbd39ad1000",
     "signing_fingerprint": "sha256:7fc021be4f028dc2",
-    "commit": "pending: sent to gen 2 to publish in place (2026-12-07T15:10Z)",
+    "commit": "0be5e77 (published in place by gen 2; gen 2 key retired)",
     "factory_copy": "none yet; Site__Factory attach needs Dinis's yes in this session"
   },
   "wake": "none of its own; woken by Dinis or messages from cl-3.maestro",
@@ -110,7 +110,7 @@
     }
   },
   "started_at": "2026-12-06T12:30Z",
-  "title": "🟣 ▶️ 🏭 cl-3.services.conductor@dinis (gen 3)",
+  "title": "🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 3)",
   "recycle": {
     "mark": 375000,
     "recycle_by": 375000,
