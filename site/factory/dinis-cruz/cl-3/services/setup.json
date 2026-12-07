@@ -1,13 +1,13 @@
 {
   "schema": "agent.setup/1 (per Site__Agent__Maestro account-c/licence/jml/.agent-setup.md draft 0.1)",
   "agent": "cl-3.services.conductor@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS",
-  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
+  "generation": 3,
   "account": "cl-3 (account C)",
   "model": "opus",
   "parent": {
-    "agent": "cl-3.maestro@dinis (gen 7)",
-    "session": "https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr"
+    "agent": "cl-3.maestro@dinis (gen 12)",
+    "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ"
   },
   "basis": {
     "words": "yes, approve T-003 and start the services conductor",
@@ -70,12 +70,12 @@
   ],
   "key": {
     "file": "site/keys/cl-3.services.conductor.json",
-    "id": "cl-3.services.conductor-2",
-    "commit": "d684ab6 (published in place by gen 1)",
-    "fingerprint": "sha256:d0911402fc324e5e",
-    "signing_fingerprint": "sha256:12906658761e2d29",
-    "retired": "site/keys/retired/cl-3.services.conductor-1.json",
-    "factory_copy": "none yet; gen 1's 44ae8f8 is moot; gen 2 commits its own when account C can push"
+    "id": "cl-3.services.conductor-3",
+    "supersedes": "cl-3.services.conductor-2",
+    "fingerprint": "sha256:7f1a7bbd39ad1000",
+    "signing_fingerprint": "sha256:7fc021be4f028dc2",
+    "commit": "pending: sent to gen 2 to publish in place (2026-12-07T15:10Z)",
+    "factory_copy": "none yet; Site__Factory attach needs Dinis's yes in this session"
   },
   "wake": "none of its own; woken by Dinis or messages from cl-3.maestro",
   "budget": {
@@ -94,7 +94,7 @@
     }
   ],
   "licence": {
-    "state": "gen 2: licensed with conditions",
+    "state": "gen 3: pending; gen 2's licence (with conditions) carries forward only if nothing checked has changed (ask cl-3.maestro)",
     "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6826931/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json",
     "commit": "6826931",
     "issued_by": "cl-3.maestro@dinis gen 10, ~00:31Z 7 Dec",
@@ -110,14 +110,14 @@
     }
   },
   "started_at": "2026-12-06T12:30Z",
-  "title": "🟡 🙋 🪪 🏭 cl-3.services.conductor@dinis (gen 2)",
+  "title": "🟣 ▶️ 🏭 cl-3.services.conductor@dinis (gen 3)",
   "recycle": {
     "mark": 375000,
     "recycle_by": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis (current generation)"
   },
-  "updated_at": "2026-12-07T13:52Z",
+  "updated_at": "2026-12-07T15:12Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
   },
@@ -158,8 +158,13 @@
   "parent_now": {
     "agent": "cl-3.maestro@dinis (gen 12)",
     "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
-    "checked": "parent_session_id gen 11 (get_session 13:52Z 7 Dec)"
+    "checked": "parent_session_id (get_session 15:06Z 7 Dec)"
   },
   "secrets_incidents": [],
-  "start_prompt": "site/factory/dinis-cruz/cl-3/services/start-prompt-gen2.md (verbatim, from cl-3.maestro gen 7, 6 Dec ~22:20 UTC)"
+  "start_prompt": "site/factory/dinis-cruz/cl-3/services/start-prompt-gen3.md (verbatim, from cl-3.maestro gen 12, 7 Dec ~15:04 UTC)",
+  "started_at_gen3": "2026-12-07T15:05Z",
+  "previous_generation": {
+    "generation": 2,
+    "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS"
+  }
 }

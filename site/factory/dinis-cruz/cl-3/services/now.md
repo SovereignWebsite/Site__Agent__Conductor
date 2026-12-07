@@ -1,6 +1,10 @@
-# cl-3.services.conductor@dinis, gen 2: now
+# cl-3.services.conductor@dinis, gen 3: now
 
-Updated 2026-12-07T00:25Z. State: 🟡 🙋 🪪 gen 2 licensed with conditions (6826931), waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
+Updated 2026-12-07T15:12Z. State: 🟣 ▶️ setting up gen 3. Session: https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7 (started by cl-3.maestro gen 12 at 15:04Z 7 Dec; gen 2, https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS, recycled at 332k; gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-overs in restart.md).
+
+**Key gen 3:** id cl-3.services.conductor-3 (supersedes -2), signing sha256:7fc021be4f028dc2; public JSON sent to gen 2 at 15:10Z to publish in place.
+
+**Licence gen 3:** pending; asked of cl-3.maestro whether gen 2's licence carries forward. Gen 2's below.
 
 **Licence:** gen 2: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/6826931/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json (cl-3.maestro gen 10, ~00:31Z 7 Dec; conditions: shared-environment least access with the maestro and Dinis, yes-gates, gen 1's C1, recycle before 375k). Previous, gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 

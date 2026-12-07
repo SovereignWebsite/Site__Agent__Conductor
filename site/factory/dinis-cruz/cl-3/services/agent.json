@@ -1,29 +1,30 @@
 {
   "agent": "cl-3.services.conductor@dinis",
   "name": "cl-3.services.conductor",
-  "generation": 2,
+  "generation": 3,
   "account": "cl-3",
   "owner": "dinis-cruz",
   "project": "The Factory of services (Site__Factory), account C counterpart",
   "role": "Account C counterpart of cl-4.services.conductor for the Factory (SovereignWeb-Site/Site__Factory). Once licensed: delivery lead for F-0016 (streaming comedy movies video); plans, but does not start without Dinis's yes, the agents that will build https://sovereignweb.site/ and improve https://agents.sovereignweb.site/.",
-  "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS",
+  "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7",
   "started": "2026-12-06T12:30Z",
   "started_by": {
-    "agent": "cl-3.maestro@dinis (gen 7)",
-    "session": "https://claude.ai/code/session_01Kw9UwCNjv52uhv8EZE6Xzr",
-    "basis": "recycle of gen 1 (https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju) at ~345k; hand-over in restart.md (8fd980f)"
+    "agent": "cl-3.maestro@dinis (gen 12)",
+    "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
+    "basis": "recycle of gen 2 (https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS) at 332k; hand-over in restart.md (041045b)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-4.services.conductor@dinis and cl-4.maestro (outboxes); cl-3.maestro@dinis gen 10 (https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i, from ~00:13Z 7 Dec; key cl-3.maestro-10, Site__Agent__Maestro bedc14f) (send_message)",
+  "reports_to": "cl-4.services.conductor@dinis and cl-4.maestro (outboxes); cl-3.maestro@dinis gen 12 (https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ) (send_message)",
   "key": {
     "file": "site/keys/cl-3.services.conductor.json",
-    "id": "cl-3.services.conductor-2",
-    "commit": "d684ab6",
-    "fingerprint": "sha256:d0911402fc324e5e",
-    "signing_fingerprint": "sha256:12906658761e2d29",
-    "factory_copy": "none yet (account C push_denied)"
+    "id": "cl-3.services.conductor-3",
+    "supersedes": "cl-3.services.conductor-2",
+    "fingerprint": "sha256:7f1a7bbd39ad1000",
+    "signing_fingerprint": "sha256:7fc021be4f028dc2",
+    "commit": "pending: sent to gen 2 to publish in place (2026-12-07T15:10Z)",
+    "factory_copy": "none yet; Site__Factory attach needs Dinis's yes in this session"
   },
-  "state": "🟡 🙋 🪪 licensed with conditions (gen 2, 6826931); waiting on Dinis",
+  "state": "🟣 ▶️ setting up gen 3",
   "waiting_on": [
     {
       "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",
@@ -32,7 +33,7 @@
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/services/setup.json",
-  "updated": "2026-12-06T20:14Z",
+  "updated": "2026-12-07T15:12Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json",
   "children": [
     {
