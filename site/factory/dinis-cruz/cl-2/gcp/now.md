@@ -15,6 +15,7 @@ Open:
 Cost: 4.59 USD, 203523 tokens of context (get_session, 23:18 UTC); paid tools: none; pushes today: 17
 
 ## Log
+- 2026-12-07T23:38Z: Dinis, in this session: "yes I was the one that added this domain to the Google 'Open Search Console'" (so the TXT record on sovereignweb.site is his). Verification centre (screenshot): Data access, verification not required (no sensitive or restricted scopes); Branding, not shown to users, verify on the Branding page. Next: Branding page, verify branding.
 - 2026-12-07T23:36Z: Dinis, in this session: "published, walk me through Search Console verification"; Audience banner: "Your app requires verification". DNS checked (dns.google): sovereignweb.site NS are Route 53 (awsdns); a google-site-verification TXT record already exists on sovereignweb.site, so a Search Console domain property may already be verified by some Google account. Walk-through given.
 - 2026-12-07T23:27Z: dev added footer links on every page (Site__Platform__AWS b2d41f2) and scopes and deletion sections on /privacy/; checked live: home page links to /privacy/ and /terms-of-service/. Branding pages ready; next Dinis: authorised domain, developer contact, Publish app; later Search Console and brand verification.
 - 2026-12-07T23:25Z: dev: /privacy/ and /terms-of-service/ live (Site__Platform__AWS 261b8b6); checked all three 200. Gap sent to dev: home page has no privacy link (Google requirement, answer 13464321); scopes and deletion lines suggested.
