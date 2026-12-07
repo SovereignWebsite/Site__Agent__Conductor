@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **18:36 UTC, 7 Dec (date -u):** Dinis in cl-4.maestro's session ~18:20Z (relayed by the maestro, verbatim): "we should have pages, but they should not have domains. Depends on only very specific ones needed." So Pages (github.io, no custom domains) for F-0012..F-0015 and F-0021. Told the lead (PLAN.md, d6 owners: pages.yml pushed with each d6 page after the critic's pass; nothing private under site/; F-0021 key only in the fragment) and pipeline (board). Batch item 9 closed.
+
 - **18:18 UTC, 7 Dec (date -u), wake:** context 22%. No change; nothing late. RC4 not vaulted. Infra's route now IaC 378e392 (adds Workshop 30f6206; replaces 0add617). Status line to the maestro.
 
 - **17:44 UTC, 7 Dec (date -u):** Editor pushed Workshop dev 30f6206 (one now.md line) with my session URL in its Claude-Session trailer; signers refuses it, so Workshop deploys stop. Sent to cl-4.infra for the acknowledged-commits list (0add617, awaiting Dinis's yes); told the editor no owner-override line is needed. Asked the lead to add a seat rule: own session id from get_session, signer check before every push. Pipeline set F-0021 sign_off to the facts (Site__Factory a597b99), phase 5.
