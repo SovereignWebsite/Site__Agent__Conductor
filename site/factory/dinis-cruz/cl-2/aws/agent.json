@@ -46,8 +46,13 @@
       "started": "2026-12-07T13:49Z",
       "started_by": "cl-2.aws.conductor gen 1, at Dinis's word in my session",
       "repos": "Site__Agent__AWS dev (source at creation), area site/factory/dinis-cruz/cl-2/iam/",
-      "state": "♻️ gen 1 idle at ~237k; gen 2 held until Dinis gives the word for the document (Dinis ~14:43 UTC)",
-      "key": "Site__Agent__AWS f9ffab9, signing sha256:c547b3dc326e39a8"
+      "state": "gen 1 ♻️ ~275k; gen 2 started 2026-12-07T15:20Z (session_01Kw9UwDzQokPAU3zCer7Eun) at Dinis's word in my session ~15:19 UTC (\"start the iam gen 2\"); brief briefs/cl-2.aws.iam-gen2.md (1639e07); gen 1 to sign the key swap, then archive after gen 2's checks",
+      "key": "Site__Agent__AWS f9ffab9, signing sha256:c547b3dc326e39a8",
+      "next": {
+        "generation": 2,
+        "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
+        "started": "2026-12-07T15:20Z"
+      }
     },
     {
       "agent": "cl-2.aws.dev@dinis",
