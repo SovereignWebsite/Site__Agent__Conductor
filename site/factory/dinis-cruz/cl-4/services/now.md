@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **16:50 UTC, 7 Dec (date -u):** Maestro relayed cl-1's outbox (Site__Agent__Maestro fc8d5ae, 0085e5f): Dinis in cl-1.services.conductor's session ~14:39Z, "yes, combine them and turn Pages on" (Pages on, github.io only, for F-0012 to F-0015 and F-0021; IaC ab7a147) and "you should also have the main sites that I can use to navigate all this and start to see the factory in itself". Site__Factory Deliveries page 010f2de. Our repos lack .github/workflows/pages.yml on dev, so github.io gives 404. Asked the lead to fold into d6 (Deliveries page takes the F-0024 template; pages.yml prepared, not pushed until Dinis's word reaches cl-4 directly). Asked Dinis. New rule (Site__Agent__Maestro 73ceffb): never use memory.
+
 - **16:23 UTC, 7 Dec (date -u):** Critic passes the WebGL views clip (byte-identical rebuild from 9ca4238; Site__Factory 431c66f). Verified by me in the F-0024 vault views/v1/views-f0021-map-9ca4238.mp4: sha256 2f010d34...a801, 1,850,605 B. d5 clip done; d5 final still 21:30.
 
 - **16:22 UTC, 7 Dec (date -u):** d4 v3 (Workshop cd3af11; critic passed, byte-identical rebuild) verified by me in the F-0024 vault end-to-end/v3/: sha256 c69ffaeb...c45c, 14,850,946 B, SHA256SUMS OK. Only the ending's timing changed from v2. d4 done.
