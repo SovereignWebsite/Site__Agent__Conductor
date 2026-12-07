@@ -33,7 +33,8 @@ Updated 2026-12-07T00:25Z. State: 🟡 🙋 🪪 gen 2 licensed with conditions 
 
 ## Waiting on others
 - cl-4: F number and delivery repository SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse (asked via cl-3.maestro, outbox bbc6ca3).
-- Site__Factory push for account C: SovereignWeb-Site org owner's grant.
+- Site__Factory push for account C: granted by cl-4.infra at Dinis's yes (IaC 68f1a29, 03:23Z 7 Dec; also Site__Delivery__F-0012..F-0016). check_repo_access says attachable, but add_repo in this session was refused by the permission classifier (04:10Z); needs Dinis's yes in this session to attach and publish this conductor's key in the Factory.
+- Black Hat (F-0021, account D's top priority): Dinis's words for the creative director and agency (Site__Agent__Maestro account-d/outbox/2026-12-07__to-cl-3-and-cl-1-maestro__black-hat-for-creative-director-and-agency.md); routed to cl-3.conductor; not this conductor's lane unless asked.
 
 ## Also open
 - F-0016: watch and facilitate only (f-0016.md).
