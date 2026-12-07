@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-07 13:45Z
+- Yours to keep: cl-1.productions.sovereign-creation sent the facts (queued 13:24Z, crossed with my message): cell AgileCell__Video__Sovereign-Creation; video ~77 s vertical; Dinis approved v0.12 on 1 Dec (chronicle.md; signed review film/v0.12/reviews/dinis-cruz.json); release vault 0b6mvape; releases/video-v1.json c8d6f6d; tag video-v1 waits on Dinis's push. It offers scope.md, delivery contents and replicate.md. Filing still waits on Dinis's yes in this session; requester written as "the requester".
+
 ## 2026-12-07 13:35Z
 - Started 13:24Z by cl-1.maestro gen 2 on Dinis's word in its session ("yes start cl-1.infra and cl-1.services.conductor").
 - Key: Site__Agent__Conductor c8497e2 (signing sha256:60f918706e428640); Site__Factory keys/ 24304e6. Push to Site__Factory dev works from this session.
