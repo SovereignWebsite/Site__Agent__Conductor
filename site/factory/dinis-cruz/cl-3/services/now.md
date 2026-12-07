@@ -1,10 +1,10 @@
 # cl-3.services.conductor@dinis, gen 2: now
 
-Updated 2026-12-06T23:10Z. State: 🟡 🙋 licensed with conditions, waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
+Updated 2026-12-07T00:25Z. State: 🟡 🙋 gen 2 licence round open (gen 1 was licensed with conditions, cd0fb9a), waiting on Dinis. Session: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS (gen 1, https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju, closed; hand-over in restart.md).
 
-**Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
+**Licence:** gen 2: none yet, round open (JML d7a6591). Previous, gen 1: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 
-**Cost:** 2026-12-07T00:21Z, about 6.02 USD this session (gen 2), 243k tokens in context (get_session 00:21Z); model opus; no paid tools; budget owner Dinis (account C weekly limit, showing allowed_warning). Secrets incidents this generation: none.
+**Cost:** 2026-12-07T00:21Z, about 6.02 USD this session (gen 2), 243k tokens in context (get_session 00:20Z, 7 Dec); model opus; no paid tools; budget owner Dinis (account C weekly limit, showing allowed_warning). Secrets incidents this generation: none.
 
 **Rule (Dinis ~21:52 UTC):** this conductor does no making work; all making goes to its agents.
 

@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:12906658761e2d29",
     "factory_copy": "none yet (account C push_denied)"
   },
-  "state": "🟡 🙋 licensed with conditions; waiting on Dinis",
+  "state": "🟡 🙋 gen 2 licence round open (gen 1 licensed with conditions, cd0fb9a); waiting on Dinis",
   "waiting_on": [
     {
       "what": "push to SovereignWeb-Site/Site__Factory dev refused for this session's account (gate push_denied, identity scope); key commit 44ae8f8 parked on local branch hold/cl-3.services.conductor-key",
