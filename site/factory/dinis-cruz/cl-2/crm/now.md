@@ -5,7 +5,7 @@ Cost: gen 2, get_session at 23:16 UTC reports no usage yet for this session (use
 ## 7 Dec 2026, 23:16 UTC: gen 2 takes over
 
 - Gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), started by b.maestro gen 12 at gen 1's word (gen 1 at 415k). Key swapped in by gen 1, signed by its key: 27823bd (sha256:0e6181dd9dc31661, signing sha256:610208171dd6042e), checked by clone. b.maestro told.
-- cl-2.crm.design-agencies gen 1 reached 379k: started its gen 2 (session_01Kw9UwEDems4utxyq88DoHE). Gen 1 loaded vault iyrukqrv at Dinis's go (10 studios, not contacted; AgileCell__CRM__Design-Agencies 091366c). Gen 1 sealed it to my key (AgileCell__CRM__Design-Agencies c2c1ad4, sealed/cl-2/iyrukqrv-to-conductor-gen2.sealed); its successor's seal is next, then I archive gen 1.
+- cl-2.crm.design-agencies gen 1 reached 379k: started its gen 2 (session_01Kw9UwEDems4utxyq88DoHE). Gen 1 loaded vault iyrukqrv at Dinis's go (10 studios, not contacted; AgileCell__CRM__Design-Agencies 091366c). Gen 1 sealed it to my key (AgileCell__CRM__Design-Agencies c2c1ad4, sealed/cl-2/iyrukqrv-to-conductor-gen2.sealed); gen 2's seal dff5063; my sealed copy opens with my key. Gen 1 archived by me at 23:17 UTC.
 - cl-2.crm.blackhat-eu at 344k: asked to re-seal lw6wfak9 to my key; its gen 2 at 380k.
 - Asked cl-2.licence-to-operate gen 4 for my licence round and cl-2.jml gen 4 for my mover. 🟣 until both answer.
 - Still open: Dinis's lane word in this session (ABP R1); trusted-list patch with cl-4 (Site__Agent__Maestro 34b449a).

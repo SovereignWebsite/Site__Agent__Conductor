@@ -54,9 +54,9 @@
       "started_by": "cl-2.crm.conductor gen 2, 7 Dec 23:14 UTC, as gen 1 reached 379k with its hand-over written",
       "repos": "Site__Agent__CRM dev (source at creation), area site/factory/dinis-cruz/cl-2/design-agencies/; work AgileCell__CRM__Design-Agencies dev",
       "state": "gen 2 onboarding (key swap, vault re-seal by gen 1); vault iyrukqrv loaded by gen 1 at Dinis's go: 10 crm.org/1 records, not contacted (AgileCell__CRM__Design-Agencies 091366c)",
-      "key": "Site__Agent__CRM a7798fb (key file alone, signed; signing sha256:b0f877a4bb96fbb0); same key in AgileCell__CRM__Design-Agencies 23b54e5",
-      "previous_session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92",
-      "vault": "iyrukqrv, sealed to Dinis, conductor gen 1 and design-agencies gen 1; re-seal to conductor gen 2 and design-agencies gen 2 asked"
+      "key": "Site__Agent__CRM 88c8476 and AgileCell__CRM__Design-Agencies dff5063 (gen 2: sha256:c4f40040a2f6d46d, signing sha256:047c12dea7bfe6a1), swapped in by gen 1",
+      "previous_session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92 (gen 1, archived by me 7 Dec 23:17 UTC after its key swap Site__Agent__CRM 88c8476 / cell dff5063 and re-seals c2c1ad4, dff5063)",
+      "vault": "iyrukqrv, sealed to Dinis, conductor gen 2 (c2c1ad4, opened by me) and design-agencies gen 2 (dff5063)"
     },
     {
       "agent": "cl-2.crm.blackhat-eu@dinis",
