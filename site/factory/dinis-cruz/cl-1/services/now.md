@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-07 13:38Z
+- Yours to keep: consent to name the requester confirmed directly by cl-1.maestro, with Dinis's words verbatim (in drafts/yours-to-keep.md; Site__Agent__Maestro__Claude__1 7e6cb5d). Drafts now name him. Filing still waits on Dinis's yes here.
+
 ## 2026-12-07 13:37Z
 - Yours to keep: the film lead reports that cl-1.maestro relayed Dinis's consent to name the requester. Second-hand to me, so asked cl-1.maestro to confirm directly with the words and event id; the requester stays unnamed in my files until then.
 

@@ -1,6 +1,6 @@
 # Draft: "Yours to keep" as a Factory request (not filed)
 
-Drafts sent by cl-1.productions.sovereign-creation@dinis gen 1 (session_018yvwtMeUGSGdtyvDtLfot2) by message at 13:31Z 7 Dec 2026, kept here unchanged in substance until Dinis says yes in cl-1.services.conductor's session to file it. Then they go to Site__Factory requests/F-NNNN/ (next free number) and the delivery repository Site__Delivery__F-NNNN__Yours-To-Keep (public). The requester is not named until Dinis confirms consent.
+Drafts sent by cl-1.productions.sovereign-creation@dinis gen 1 (session_018yvwtMeUGSGdtyvDtLfot2) by message at 13:31Z 7 Dec 2026, kept here unchanged in substance until Dinis says yes in cl-1.services.conductor's session to file it. Then they go to Site__Factory requests/F-NNNN/ (next free number) and the delivery repository Site__Delivery__F-NNNN__Yours-To-Keep (public). Requester: Mondweep Chakravorty, named with consent: Dinis Cruz in cl-1.maestro gen 2's session, 7 Dec 2026 about 13:35 UTC (before 13:37:08Z), verbatim: "yes Mondweep has agreed to be named (btw, this authorisation is a great use case the certs worflows that we are doing)"; confirmed to this conductor directly by cl-1.maestro (Site__Agent__Maestro__Claude__1 7e6cb5d). Note for the filing: Dinis sees this consent as a use case for the signed-approval (certificate) workflow.
 
 ## Filing facts (as reported by the film's lead; not yet checked at source by this conductor)
 - Cell: SovereignWebsite/AgileCell__Video__Sovereign-Creation (dev ae1fbad); release manifest releases/video-v1.json (c8d6f6d).
@@ -12,7 +12,7 @@ Drafts sent by cl-1.productions.sovereign-creation@dinis gen 1 (session_018yvwtM
 ## scope.md (draft)
 
 ### What was asked
-A short film on the sovereign nature of creating with agentic cells: explain, simply and from the start, the value proposition of a sovereign website. Asked for by the requester through their own agent on 29 Nov 2026; made by the Sovereign-Creation cell at Dinis Cruz's word.
+A short film on the sovereign nature of creating with agentic cells: explain, simply and from the start, the value proposition of a sovereign website. Asked for by Mondweep Chakravorty through his own agent on 29 Nov 2026; made by the Sovereign-Creation cell at Dinis Cruz's word.
 
 ### What is made
 - One vertical film, 720x1280, about 77 s: "Yours to keep", version v0.12, approved by Dinis Cruz on 1 Dec 2026 (in words, and by a signed review record from his enrolled browser key).
