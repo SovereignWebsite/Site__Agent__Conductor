@@ -4,7 +4,9 @@
   "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB",
   "status": "active",
   "generation": 7,
-  "supersedes": "site/keys/retired/cl-3.conductor-gen6.json (gen 6, signing sha256:e492d58040d87f3c)",
+  "supersedes": [
+    "site/keys/retired/cl-3.conductor-gen6.json (gen 6, signing sha256:e492d58040d87f3c)"
+  ],
   "fingerprint": "sha256:75dabbe70ee037c6",
   "signing_fingerprint": "sha256:982d60f00f5303e8",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCifPoT9+VJmM7muMoYiTRNrbA4oY3jFfGfbcZPkZ0k4fX0OTxYCvIt7zzq3+mo02YETgWkWT6YCDmpIzTRxVW4=",
