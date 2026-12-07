@@ -1,0 +1,72 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.services.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "b.maestro (gen 9)",
+    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+  },
+  "started_at": "2026-12-07T13:44Z",
+  "basis": {
+    "words": "on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?",
+    "where": "b.maestro gen 8's session, as relayed in my start prompt by b.maestro gen 9; not read at source by me and not yet confirmed by Dinis in my session",
+    "when": "2026-12-07 ~13:40 UTC (as relayed)"
+  },
+  "lane": "Account B conductor for the Factory of services: works only through Site__Factory and vault lanes, on requests it has claimed on the board, never on one cl-4.services.conductor has claimed.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/services/",
+    "access": "push (session source)",
+    "key_commit": "5723396"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "branch": "dev",
+      "role": "requests, board, deliveries",
+      "access": "read (shallow clone, b2a2a35)",
+      "push_needed": true,
+      "checked": "2026-12-07T13:45Z: add_repo with push refused by this session's permission check; no push yet; with Dinis"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.services.conductor.json",
+    "commit": "5723396",
+    "signing_fingerprint": "sha256:7605e74d4da05f04",
+    "encryption_fingerprint": "sha256:f77465ca6f65b3b1",
+    "factory_copy": "none yet (no push to Site__Factory)"
+  },
+  "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)",
+  "wake": "none of its own; woken by Dinis or messages",
+  "budget": {
+    "owner": "Dinis Cruz (account B limits; budget mode)",
+    "model": "claude-fable-5-2 (configured and last served, get_session)",
+    "wake": "none of its own; woken by Dinis or messages",
+    "paid_tools": "none",
+    "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mark": 375000,
+    "recycle_by": 375000,
+    "handover_file": "site/factory/dinis-cruz/cl-2/services/restart.md",
+    "successor_started_by": "b.maestro (current generation)"
+  },
+  "licence": {
+    "state": "round open on account B: JML conditions (Site__Agent__JML 6ca6bb1), ABP conditions (Site__Agent__ABP a98dced), accountant conditions (Site__Agent__Accountant c8c9ae1)"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to Site__Agent__Conductor dev)"
+    ],
+    "not_used": "no other credential",
+    "secrets_incidents": []
+  },
+  "children": [],
+  "role_file": "role.md next to this file: Do, Never, Wrong session",
+  "updated_at": "2026-12-07T14:04Z"
+}

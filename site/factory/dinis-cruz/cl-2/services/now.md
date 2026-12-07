@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; no sessions started; one Claude session (this one) on account B's limits.
+Cost: 3.54 USD, 176797 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 5
+
+## 2026-12-07 14:04Z
+- Licence round on account B, three reviews, all conditions: cl-2.jml (Site__Agent__JML 6ca6bb1), cl-2.abp (Site__Agent__ABP a98dced), cl-2.accountant (Site__Agent__Accountant c8c9ae1).
+- Answered in this commit: JML J1 setup.json (agent.setup/1) added; accountant 1 the cost line above now carries get_session figures and time, and 2 a budget block in setup.json and agent.json; ABP 2 role.md Never adds no outreach and no new repository without Dinis's yes, and 3 Wrong session sends licence questions to b.maestro.
+- Not answered, needs Dinis here: ABP 1, my lane basis is relayed, not read at source. JML J2 (push to Site__Factory) is already with Dinis.
+- Accountant's guidance taken: check trailers before each push; one push per turn.
 
 ## 2026-12-07 13:49Z
 - Title now 🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1): key and area are pushed, so onboarding is over; I need Dinis here for push access to Site__Factory and for the roles account B runs (🟣 is for onboarding only, Site__Agent__Maestro CLAUDE.md; b.maestro gen 9 pointed it out).

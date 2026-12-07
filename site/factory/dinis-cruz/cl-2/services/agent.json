@@ -11,7 +11,8 @@
   "started_by": {
     "agent": "b.maestro (gen 9)",
     "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
-    "basis": "As b.maestro gen 9 reports it: Dinis Cruz in b.maestro gen 8's session, 7 Dec 2026 ~13:40 UTC: \"on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?\" (not read at source by me)"
+    "basis": "As b.maestro gen 9 reports it: Dinis Cruz in b.maestro gen 8's session, 7 Dec 2026 ~13:40 UTC: \"on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?\" (not read at source by me)",
+    "basis_confirmed_by_dinis_here": false
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
   "reports_to": "b.maestro gen 9 (send_message)",
@@ -27,7 +28,14 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": "SovereignWeb-Site/Site__Factory dev: read by shallow clone (b2a2a35); push attach refused by this session's permission check (2026-12-07T13:45Z)"
   },
-  "budget": "Account B is in budget mode: no broadcasts; no paid generation without a quote and Dinis's yes; no price, customer or claim invented.",
+  "budget": {
+    "owner": "Dinis Cruz (account B limits; budget mode)",
+    "model": "claude-fable-5-2 (configured and last served, get_session)",
+    "wake": "none of its own; woken by Dinis or messages",
+    "paid_tools": "none",
+    "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md"
+  },
   "requests": [],
   "claims": [],
   "team": [],
@@ -42,8 +50,18 @@
       "what": "which roles account B runs for the Factory (I start no agents until he names them; then I propose them to b.maestro)",
       "who": "Dinis",
       "since": "2026-12-07T13:45Z"
+    },
+    {
+      "what": "confirmation in this session of my lane basis (his words of ~13:40 UTC 7 Dec in b.maestro gen 8's session reached me only by relay); ABP condition 1",
+      "who": "Dinis",
+      "since": "2026-12-07T14:04Z"
+    },
+    {
+      "what": "licence round: re-checks after this commit (JML J1, ABP 2 and 3, accountant 1 and 2)",
+      "who": "cl-2.jml, cl-2.abp, cl-2.accountant",
+      "since": "2026-12-07T14:04Z"
     }
   ],
-  "updated": "2026-12-07T13:49Z",
+  "updated": "2026-12-07T14:04Z",
   "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)"
 }
