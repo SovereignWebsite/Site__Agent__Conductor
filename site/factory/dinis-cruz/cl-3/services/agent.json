@@ -14,7 +14,7 @@
     "basis": "recycle of gen 1 (https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju) at ~345k; hand-over in restart.md (8fd980f)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-4.services.conductor@dinis and cl-4.maestro (outboxes); cl-3.maestro@dinis gen 9 (https://claude.ai/code/session_01Kw9UwCgmdRexWwkimB3Jqt, from ~23:57Z 6 Dec; key cl-3.maestro-9, Site__Agent__Maestro 0a1c6c4) (send_message)",
+  "reports_to": "cl-4.services.conductor@dinis and cl-4.maestro (outboxes); cl-3.maestro@dinis gen 10 (https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i, from ~00:13Z 7 Dec; key cl-3.maestro-10, Site__Agent__Maestro bedc14f) (send_message)",
   "key": {
     "file": "site/keys/cl-3.services.conductor.json",
     "id": "cl-3.services.conductor-2",
