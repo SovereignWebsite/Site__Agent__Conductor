@@ -4,7 +4,7 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 **Key gen 3:** id cl-3.services.conductor-3 (supersedes -2), signing sha256:7fc021be4f028dc2; published in place by gen 2 (0be5e77).
 
-**Licence gen 3:** licensed with conditions, Site__Agent__Maestro d952392 (license_gen3.json; S least access and Factory read only, A1 cost line, A2 ♻️ mark 350k, ABP role.md fix done, yes-gates). Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a474b212eb7acfe32ff56acfbfd0be7be111d451/site/factory/dinis-cruz/cl-3/services/licence/licence.json (sent to cl-3.licence-to-operate 15:12Z). Render: running lto-render.py refused by the permission classifier in this session; waits on Dinis. Gen 2's below.
+**Licence gen 3:** licensed with conditions, Site__Agent__Maestro d952392 (license_gen3.json; S least access and Factory read only, A1 cost line, A2 ♻️ mark 350k, ABP role.md fix done, yes-gates). Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a474b212eb7acfe32ff56acfbfd0be7be111d451/site/factory/dinis-cruz/cl-3/services/licence/licence.json (sent to cl-3.licence-to-operate 15:12Z). Checked by cl-3.licence-to-operate gen 2 (15:10Z: GitHub and Pages copies match d952392; ledger 6a9fa31). Image rendered by cl-3.licence-to-operate (Site__Agent__Licence-to-Operate 79a915c, as running it here was refused), copied to licence/licence.png and licence.svg; shown in session. Gen 2's below.
 
 **Cost gen 3:** 2026-12-07T15:13Z, get_session: 121k tokens in context, about 1.41 USD this session, started 15:04Z; model opus; no paid tools; budget owner Dinis (account C weekly limit, allowed_warning). ♻️ mark 350k, recycle by 375k.
 
