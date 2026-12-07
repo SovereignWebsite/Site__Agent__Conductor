@@ -60,11 +60,11 @@
   },
   "wake": "none of its own; woken by Dinis or messages",
   "recycle": {
-    "mark": 375000,
-    "recycle_by": 375000,
+    "mark": 350000,
+    "recycle_by": 350000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md",
     "successor_started_by": "cl-3.maestro@dinis",
-    "how": "get_session context_usage each turn; at 375k: ♻️ title and hand-over in restart.md"
+    "how": "get_session context_usage each turn; at 350k: ♻️ title and hand-over in restart.md (accountant A2)"
   },
   "budget": {
     "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
@@ -98,9 +98,10 @@
   "lane": "Account C's conductor: starts, recycles and checks account C's agents (c.productions and its leads and seats, instagram.c, cl-3.social, cl-3.crm.design-agencies, factory.c, c.abp, c.sgit, data-centres lead); keeps their claims and asks; reports to Dinis and cl-3.maestro.",
   "title": "🟡 🙋 🧭 cl-3.conductor@dinis (gen 7)",
   "licence": {
-    "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/322d4cb/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license.json",
-    "commit": "322d4cb",
-    "state": "licensed with conditions"
+    "file": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/e7405e6/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license_gen7.json",
+    "commit": "e7405e6",
+    "state": "licensed with conditions",
+    "copy": "site/factory/dinis-cruz/cl-3/conductor/licence/licence.json"
   },
   "health": [
     {
@@ -148,5 +149,6 @@
     "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
     "from": "2026-12-07T13:51Z",
     "note": "gens 7 to 11 before it; gen 6 started this session"
-  }
+  },
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/start-prompts/2026-12-07__cl-3.conductor-gen7.md"
 }

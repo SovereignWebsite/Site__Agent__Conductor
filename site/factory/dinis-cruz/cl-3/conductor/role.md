@@ -22,6 +22,7 @@ c.productions (gen 4) and its leads and seats, instagram.c (gen 2), cl-3.social,
 ## Wrong session? Who owns what
 - Across cells and accounts, starting maestros and conductors: cl-3.maestro@dinis.
 - Agent set-up, health scores and leavers: cl-3.jml.
+- Licence to Operate questions: cl-3.maestro@dinis.
 - Policy (ABP): cl-3.abp@dinis (https://claude.ai/code/session_01Kw9UwCt9jpiKK4MGhhAvgh). c.abp is a separate, older account C agent that drafts ABP rules; it is not the licence reviewer.
 - Keys and budget: cl-3.security-accountant.
 - A child's own lane: that child (c.productions for films, instagram.c for Instagram, cl-3.social for social drafts, factory.c for IaC requests and keys, c.sgit for the SGit cell).

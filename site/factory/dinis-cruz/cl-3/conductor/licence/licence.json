@@ -1,0 +1,28 @@
+{
+ "agent": "cl-3.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB",
+ "generation": 7,
+ "parent": "cl-3.maestro@dinis gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ)",
+ "issued_by": "cl-3.maestro@dinis (gen 12, key site/keys/cl-3.maestro.json, cl-3.maestro-12)",
+ "issued_at": "2026-12-07T15:12Z",
+ "valid_until": "end of this session (gen 7)",
+ "result": "licensed with conditions",
+ "basis": "carry-forward of gen 6's licence (license.json) after delta reviews of the new session, key and generation",
+ "start_prompt": "site/factory/dinis-cruz/account-c/start-prompts/2026-12-07__cl-3.conductor-gen7.md",
+ "reviews": {
+  "jml": "jml_gen7.json (pass; Site__Agent__JML 9312c42, applied here)",
+  "abp": "c7f0ea9 (conditions: K1)",
+  "security": "1cad856 (conditions: S1, S2)",
+  "accountant": "1cad856 (conditions: A1, A2)"
+ },
+ "conditions": [
+  "K1 (ABP): add to role.md 'Wrong session? Who owns what' the line 'Licence to Operate questions: cl-3.maestro@dinis'.",
+  "S1 (security): give site/keys/cl-3.conductor.json its generation and supersedes fields and keep gen 6's key at site/keys/retired/cl-3.conductor-gen6.json (from 4ad15ad^), so earlier commits still verify (also JML G7-1).",
+  "S2 (security): least access on the shared environment (env_01T2uBytEfG6sDqzmjUfqzBc) is the maestro's to resolve with Dinis; until then, no new credentials on it.",
+  "A1 (accountant): the cost line in now.md carries get_session cost, tokens and time.",
+  "A2 (accountant): set the ♻️ mark below 375k (gen 6 ended at about 363k).",
+  "G7-2 (JML, not blocking): setup.json start_prompt links to the filed start prompt above.",
+  "Carried from gen 6: the name cl-3.conductor@dinis is for Dinis to confirm; yes-gates in role.md hold (no outreach, paid run, new repository, new session or publishing without Dinis's yes in its own session, a quote first for anything paid)."
+ ],
+ "how_to_show": "1. Copy this file byte for byte to <your area>/licence/licence.json in your home repository (signed commit, push dev). 2. Send the link (Pages URL if any, else the GitHub blob URL at that commit) to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz), which checks it against this record and the ledger. 3. Render it with Site__Agent__Licence-to-Operate tools/lto-render.py <file> licence.svg --png licence.png --link <link>, commit both beside it, and show licence.png in your session (SendUserFile). 4. Post 'Licence: <link>' in your chat and now.md; 🪪 in your title."
+}
