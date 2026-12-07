@@ -1,6 +1,6 @@
-# cl-3.promptugal.conductor: now (7 Dec 2026, 01:14 UTC)
+# cl-3.promptugal.conductor: now (7 Dec 2026, 13:53 UTC)
 
-Reports to cl-3.maestro gen 11 (https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D, from ~01:12 UTC 7 Dec; gens 7 to 10 between 6 Dec 20:13 and 7 Dec 01:12). Cell told up to gen 9; gens 10 and 11 at next write.
+Reports to cl-3.maestro gen 12 (https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ, from ~13:51 UTC 7 Dec; gens 7 to 11 between 6 Dec 20:13 and 7 Dec 13:51). Cell told up to gen 9; the current maestro at next write.
 
 To do: cl-3.promptugal.research is at ~333k, past recycle (cl-3.jml sweep, Site__Agent__JML f363d38; passed on by gen 10). Recycle it when it next has work; do not wake it just for this.
 
