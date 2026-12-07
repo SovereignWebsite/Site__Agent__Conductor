@@ -79,7 +79,7 @@
     "cost_line": "now.md: Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N",
     "recycle": "380k tokens, hand-over in restart.md"
   },
-  "licence": "gen 3: Licence to Operate round to ask of cl-2.licence-to-operate. Gen 2's: licence/licence.json (ends with its session).",
+  "licence": "LICENSED gen 3, 2026-12-07 by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate d59fa7f); reviews JML a489ef5, ABP 78568ab, Security 107cc29, Accountant 9c9593a. Copy: licence/licence.json. Gen 2's: licence/gen2/licence.json (expired 547ff6f); gen 1's: licence/gen1/.",
   "setup": "setup.json",
   "senior_agents_in_cell": {
     "design": "design.b@SovereignWebsite.dinis (design reviewer of AgileCell__Platform__AWS)",

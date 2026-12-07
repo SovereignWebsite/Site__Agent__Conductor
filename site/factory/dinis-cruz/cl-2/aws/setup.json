@@ -83,16 +83,17 @@
     "successor_started_by": "b.maestro"
   },
   "licence": {
-    "state": "gen 3 round opened 2026-12-07T23:07Z by cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM)",
+    "state": "LICENSED gen 3 (Site__Agent__Licence-to-Operate d59fa7f)",
     "reviews": {
-      "abp": "Site__Agent__ABP 78568ab (pass, carried from gen 2)",
-      "accountant": "Site__Agent__Accountant b9e4aee (conditions: this file; fixed here)",
-      "jml": "Site__Agent__JML 61320c7 (conditions: setup.json; fixed f78e5c1 and this commit)",
-      "security": "Site__Agent__Security 1ddcef2 (conditions: setup.json, date -u times; fixed f78e5c1 and this commit)"
+      "jml": "a489ef5 (pass)",
+      "abp": "78568ab (pass)",
+      "security": "107cc29 (pass)",
+      "accountant": "9c9593a (pass)"
     },
-    "previous": "gen 2: Site__Agent__Licence-to-Operate 0059ad3 (ends with gen 2's session, archived 22:23Z)",
+    "previous": "gen 2: licence/gen2/licence.json (0059ad3, expired 547ff6f)",
     "check": "before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if issued and halt is null",
-    "published": "site/factory/dinis-cruz/cl-2/aws/licence/licence.json (gen 2's until gen 3's is issued)"
+    "published": "site/factory/dinis-cruz/cl-2/aws/licence/licence.json",
+    "file": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/d59fa7f/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen3/licence.json"
   },
   "updated_at": "2026-12-07T23:08Z",
   "credentials_used": {
