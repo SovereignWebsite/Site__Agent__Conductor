@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **18:56 UTC, 7 Dec (date -u):** Five delivery sites frozen by the editor and passed by the critic on template d887d8d (quote guard now covers every section): F-0012 1b83d89, F-0013 aca95cc, F-0014 0f2829f, F-0015 bfe23b8, F-0021 7ef7a5b. Go-live (pages.yml, github.io, no CNAME) waits on Dinis's yes in this session (batch 15).
+
 - **18:52 UTC, 7 Dec (date -u):** Critic's go-live list (template ee99ae9, all PASS): F-0012 a2fb59c, F-0013 e1fe914, F-0014 935fd51, F-0015 b388062, F-0021 5fa5690. F-0015's three withheld points are already in its public repo files (scope.md, checks.md, result/buy-today.md, sources.json, page-redact.json). Put to Dinis as batch 15 (publish) and 14 (F-0015 content). Copywriter's revised copy Workshop 2bff6c3.
 
 - **18:50 UTC, 7 Dec (date -u):** Critic re-passed on dcdce57 with the new naming: F-0021 48e3b83, F-0013 d01f94f, F-0014 cc631b6 PASS; F-0012 68b6aca FAIL (book title); F-0015 aa1849f FAIL until rebuilt without the three withheld points. My go-live OK message to the editor for the three passes was refused by this session's permission check (publishing public sites on a relayed word). Not sent, not worked around; asked Dinis to confirm in this session.
