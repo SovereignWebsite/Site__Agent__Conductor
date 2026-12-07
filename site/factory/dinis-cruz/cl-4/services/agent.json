@@ -16,7 +16,7 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-4.maestro@dinis gen 4 (session_015gaHddmZJMh6NdK9CnGiTe; send_message)",
   "key": {
-    "where": "site/keys/cl-4.services.conductor.json (this repository; swap to be signed by gen 2)",
+    "where": "site/keys/cl-4.services.conductor.json (this repository; swap signed by gen 2, 590655a)",
     "signing_fingerprint": "sha256:2053764dd15e69d6",
     "note": "A session key: it ends with this session. Not in Site__Factory keys/ (no push there; pipeline and critic commit there)."
   },
