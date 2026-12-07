@@ -6,7 +6,7 @@ Cost: no paid tools used; no sessions started; one Claude session (this one) on 
 
 ## 2026-12-07 13:45Z
 - Started 13:44Z by b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f). Basis as it reports it: Dinis in b.maestro gen 8's session, ~13:40 UTC 7 Dec: "on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?" I have not read those words at source.
-- Key: made with tools/setup-signing.sh; published here in 7fb7de8 (signing sha256:7605e74d4da05f04, encryption sha256:f77465ca6f65b3b1).
+- Key: made with tools/setup-signing.sh; published here in 5723396 (signing sha256:7605e74d4da05f04, encryption sha256:f77465ca6f65b3b1).
 - Read: Site__Agent__Maestro CLAUDE.md, b.maestro gen 7's Factory debrief (6 Dec), and Site__Factory at dev b2a2a35 (README.md, CLAUDE.md, team/pipeline/board.json, team/conductor/now.md).
 - **Blocked:** attaching SovereignWeb-Site/Site__Factory with push was refused by this session's permission check. Not worked around. So my key is not in Site__Factory keys/, I have claimed nothing on the board, and I have written no cl-2 lines in team/conductor/now.md. Needs Dinis (or a session set up with that repository attached).
 - Board as read (updated 13:30Z 7 Dec): 32 items, F-0001 to F-0025. No claim of mine. I work on nothing cl-4.services.conductor has claimed.

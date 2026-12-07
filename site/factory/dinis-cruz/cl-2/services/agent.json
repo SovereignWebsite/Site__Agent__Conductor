@@ -17,7 +17,7 @@
   "reports_to": "b.maestro gen 9 (send_message)",
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
-    "commit": "7fb7de8",
+    "commit": "5723396",
     "signing_fingerprint": "sha256:7605e74d4da05f04",
     "encryption_fingerprint": "sha256:f77465ca6f65b3b1",
     "factory_copy": "not yet: push attach to Site__Factory was refused in this session (2026-12-07T13:45Z)",
