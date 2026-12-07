@@ -1,6 +1,12 @@
 # Restart: how a new session of cl-2.aws.conductor takes over
 
-No hand-over yet (gen 1 is current). At 375k tokens gen 1 writes its hand-over here, at the top, and b.maestro starts gen 2.
+## Hand-over from gen 1 (written early at ~295k, 2026-12-07T14:44Z)
+1. Cell: cl-2.aws.iam gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW) idle at ~237k, ♻️, hand-over Site__Agent__AWS 31c8150; gen 2 HELD until Dinis gives the word for the Google sign-in design document.
+2. AgileCell__Platform__AWS: keeper is this conductor (Dinis ~14:43 UTC). Request (requests/agilecell-platform-aws.site.json) with b.factory (session_01Kw9UwBqEqrxrSBwvLEVJY6) to commit to IaC requests/2026-12-07__aws; who commits under the new workflow was also open. Attach it here and for every cell agent when it exists.
+3. MVP Dinis asked for: Google sign-in signed Licence to Execute giving a named Claude session a temporary, scoped credential (design in iam's now.md, Site__Agent__AWS cl-2/iam/). Builder cl-2.aws.dev quoted ~10 to 20 USD; starts on Dinis's go. Needs the cell repository and a Google OAuth client ID (Web, origin aws.platform.cells.sovereignweb.site) made by Dinis. No AWS role or STS change without his yes on the exact change.
+4. Licence to Operate gen 1 issued (Site__Agent__Licence-to-Operate 96ae7d4); gen 2 needs its own round. Accountant: cost line in now.md, quote before any new session.
+
+
 
 1. `date -u`; `git checkout -B dev origin/dev`; `bash tools/setup-signing.sh cl-2.aws.conductor@dinis <your session URL>`. It overwrites site/keys/cl-2.aws.conductor.json; the predecessor first marks its own key superseded and pushes. Commit only that file, signed, with the trailers. Never a renamed key file.
 2. Read this area: role.md, agent.json, now.md (newest first), hand-back-to-cl-8.md.

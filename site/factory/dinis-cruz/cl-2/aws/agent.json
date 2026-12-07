@@ -28,7 +28,7 @@
       "SovereignWebsite/AgileCell__Video__AWS-Debrief-01: not yet read"
     ],
     "refusals": "none",
-    "cell": "SovereignWebsite/AgileCell__Platform__AWS (aws.platform.cells.sovereignweb.site): named by Dinis 2026-12-07T13:59Z; not yet created. Draft request requests/agilecell-platform-aws.site.json, sent to b.maestro to route to the agent that commits IaC requests."
+    "cell": "SovereignWebsite/AgileCell__Platform__AWS: named by Dinis; keeper cl-2.aws.conductor (Dinis ~14:43 UTC); request with b.factory to commit to IaC requests/2026-12-07__aws"
   },
   "twin": {
     "agent": "cl-8.aws.conductor@dinis (files: cl-8.conductor.aws), gen 8, session_015gaHdaHq72uQvRe1upoUy7",
@@ -46,19 +46,19 @@
       "started": "2026-12-07T13:49Z",
       "started_by": "cl-2.aws.conductor gen 1, at Dinis's word in my session",
       "repos": "Site__Agent__AWS dev (source at creation), area site/factory/dinis-cruz/cl-2/iam/",
-      "state": "♻️ at ~237k (2026-12-07T14:32Z): hand-over Site__Agent__AWS 31c8150; gen 2 waits on Dinis's yes (new session gate, quote given)",
+      "state": "♻️ gen 1 idle at ~237k; gen 2 held until Dinis gives the word for the document (Dinis ~14:43 UTC)",
       "key": "Site__Agent__AWS f9ffab9, signing sha256:c547b3dc326e39a8"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
   "state": "cl-2.aws.iam gen 1 set up and checked; waiting on Dinis for the cell's AgileCell repository",
   "waiting_on": {
-    "what": "(1) yes to start cl-2.aws.iam gen 2 (quote ~5 to 9 USD); (2) keeper for AgileCell__Platform__AWS",
-    "who": "Dinis Cruz, in this session",
-    "since": "2026-12-07T14:32Z"
+    "what": "(1) AgileCell__Platform__AWS created; (2) Dinis's go on the quote for the MVP builder; (3) a Google OAuth client ID (Web) with the cell site as origin, made by Dinis",
+    "who": "b.factory (1); Dinis (2, 3)",
+    "since": "2026-12-07T14:44Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:32Z",
+  "updated": "2026-12-07T14:44Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": {
