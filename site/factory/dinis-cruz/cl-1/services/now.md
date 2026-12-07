@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-07 13:37Z
+- Yours to keep: the film lead reports that cl-1.maestro relayed Dinis's consent to name the requester. Second-hand to me, so asked cl-1.maestro to confirm directly with the words and event id; the requester stays unnamed in my files until then.
+
 ## 2026-12-07 13:35Z
 - cl-1.maestro gen 2 relayed Dinis's words in its session, verbatim: "yes all repos are public" (it gave ~13:46 UTC, which is after its message was queued at 13:34:47Z, so the words were typed before 13:34:47Z). Matches 8.1; F-0025 already asks only what may be published. Still asking Dinis here: recording or transcript, speaker naming, form.
 
