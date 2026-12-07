@@ -28,7 +28,7 @@
       "SovereignWebsite/AgileCell__Video__AWS-Debrief-01: not yet read"
     ],
     "refusals": "none",
-    "cell": "none exists: no AgileCell repository for the AWS platform cell is in the repository list (only AgileCell__Video__AWS-Debrief-01, a video cell). cl-8's records had AgileCell__Platform__AWS as not created. Asked Dinis for the name and who creates it."
+    "cell": "SovereignWebsite/AgileCell__Platform__AWS (aws.platform.cells.sovereignweb.site): named by Dinis 2026-12-07T13:59Z; not yet created. Draft request requests/agilecell-platform-aws.site.json, sent to b.maestro to route to the agent that commits IaC requests."
   },
   "twin": {
     "agent": "cl-8.aws.conductor@dinis (files: cl-8.conductor.aws), gen 8, session_015gaHdaHq72uQvRe1upoUy7",
@@ -53,10 +53,10 @@
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
   "state": "cl-2.aws.iam gen 1 set up and checked; waiting on Dinis for the cell's AgileCell repository",
   "waiting_on": {
-    "what": "the AWS cell's AgileCell repository: its name and who creates it",
-    "who": "Dinis Cruz, in this session",
-    "since": "2026-12-07T13:50Z"
+    "what": "AgileCell__Platform__AWS created (IaC request committed and applied)",
+    "who": "b.maestro, then the infra or Factory agent that commits SovereignWebsite__IaC requests",
+    "since": "2026-12-07T13:59Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T13:52Z"
+  "updated": "2026-12-07T13:59Z"
 }
