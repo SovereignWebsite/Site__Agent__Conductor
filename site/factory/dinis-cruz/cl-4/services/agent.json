@@ -58,7 +58,7 @@
       "since": "2026-12-06T14:18Z"
     }
   ],
-  "updated": "2026-12-07T04:13Z",
+  "updated": "2026-12-07T12:30Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
@@ -79,7 +79,7 @@
       "signing_fingerprint": "sha256:2aa3d38a0903273f"
     }
   ],
-  "work_now": "F-0021 Black Hat presentation animations, the Factory's top priority (Dinis ~03:57 UTC 7 Dec, relayed by cl-4.maestro); made by the Workshop (delivery manager gen 2 session_015gaHdb5H4g8pa5QywZ5Wrd; maker cl-4.workshop.blackhat session_015gaHdbnWYCNtjPSJZ4zp6u).",
+  "work_now": "F-0021 wrap-up (sign-off version being confirmed with the editor) and F-0024 Delivery Sites (Dinis ~12:25 UTC 7 Dec in this session; brief f-0024-brief.md; lead cl-4.workshop.delivery-manager gen 2; same team).",
   "wake": {
     "trigger": "trig_0192PzPMnb22AAeTyWW75ejX",
     "cron": "18 * * * *",
