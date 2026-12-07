@@ -59,7 +59,7 @@
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
   "licence_to_operate": "Account B's reviewers run the round; I stay 🟣 until licensed unless Dinis says otherwise. Accountant: conditions (Site__Agent__Accountant c8c9ae1), met in this commit.",
-  "state": "onboarding: key published, area set up; cl-2.crm.design-agencies gen 1 started, onboarding; asked Dinis which CRM bugs and flows come first",
+  "state": "set up (🟢 at Dinis's word ~15:53 UTC); starting cl-2.crm.blackhat-eu; design studios candidates to a vault via cl-2.crm.design-agencies",
   "waiting_on": [
     {
       "what": "which CRM bugs and flows come first",
@@ -73,7 +73,7 @@
     }
   ],
   "recycle": "♻️ and hand-over at the top of restart.md at 380k tokens (Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0))",
-  "updated": "2026-12-07T15:19Z",
+  "updated": "2026-12-07T15:56Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
@@ -81,5 +81,9 @@
     "paid_tools": "none",
     "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",
     "cost_line": "now.md"
+  },
+  "lane_confirmed": {
+    "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
+    "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green"
   }
 }

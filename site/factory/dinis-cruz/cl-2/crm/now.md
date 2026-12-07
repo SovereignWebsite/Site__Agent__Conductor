@@ -1,6 +1,15 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 4.97 USD, 226280 tokens of context (get_session, 15:19 UTC); paid tools: none; pushes today: 7 before this one.
+Cost: 8.25 USD, 303826 tokens of context (get_session, 15:54 UTC); paid tools: none; pushes today: 9 before this one.
+
+## 7 Dec 2026, 15:56 UTC: Dinis's answers; green; Black Hat EU agent
+
+- Dinis, this session ~15:53 UTC: (1) load the design studios candidates into a vault ("you should have a vault access key that you can use"); (2) "yes recycle (making sure no info is lost) those sessions"; (3) "complete the JML so that you go green"; (4) start a new agent and vault for his Black Hat Europe 2026 week: speakers he knows, topics he wants to see, his contacts, a message unique to each; start with Tuesday 8 Dec (which includes his own panel).
+- Green: JML re-check passed (Site__Agent__JML 29749e7); title now 🟢 at his word, which overrides my start prompt's "stay 🟣". His words quoted in agent.json and setup.json (lane_confirmed) for cl-2.abp.
+- Quote for the new agent (accountant rule): one more Opus session on account B, about 5 to 15 USD per working session, judged from my own get_session figures (8.25 USD in 2 h); no paid tools; Dinis's yes given above.
+- Start prompt: start-prompts/cl-2.crm.blackhat-eu.md. Dinis's schedule export and screenshot go to the agent by message only, to be kept in its vault: no people data in this repository.
+- (1) goes to cl-2.crm.design-agencies; cl-4's lead told, nothing of cl-4's taken.
+- (2) read as: recycle me (304k now) and my children when due, with a full hand-over; asked Dinis whether he also meant other sessions.
 
 ## 7 Dec 2026, 15:25 UTC: Dinis asks how we work here; what I found
 
