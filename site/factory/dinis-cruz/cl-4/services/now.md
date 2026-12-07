@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **16:23 UTC, 7 Dec (date -u):** Critic passes the WebGL views clip (byte-identical rebuild from 9ca4238; Site__Factory 431c66f). Verified by me in the F-0024 vault views/v1/views-f0021-map-9ca4238.mp4: sha256 2f010d34...a801, 1,850,605 B. d5 clip done; d5 final still 21:30.
+
 - **16:22 UTC, 7 Dec (date -u):** d4 v3 (Workshop cd3af11; critic passed, byte-identical rebuild) verified by me in the F-0024 vault end-to-end/v3/: sha256 c69ffaeb...c45c, 14,850,946 B, SHA256SUMS OK. Only the ending's timing changed from v2. d4 done.
 
 - **16:18 UTC, 7 Dec (date -u), wake:** context 14%. On plan, nothing late. RC4 not yet in 9ri470dz or vthdr7iw (only music/rc4-inputs/). Infra built the acknowledged-commits route (IaC 0add617, unpushed, needs Dinis's yes in infra's session; covers F-0012 522cba4, a0da4ea, 26046ba, the audience panel's 11, webgl 79497d8; 260447c passes once 79497d8 is acknowledged). Status line sent to the maestro.
