@@ -57,18 +57,18 @@
       "brief": "briefs/cl-2.aws.dev.md (8f60be8)",
       "started": "2026-12-07T14:45Z",
       "started_by": "cl-2.aws.conductor gen 1, at Dinis's word",
-      "state": "setting up; Licence to Operate round to follow; not yet checked by me"
+      "state": "set up and checked by me (2026-12-07T14:47Z): key Site__Agent__AWS 0f85739 (signing sha256:452a210c477fdd7d), area a97b086, Good signatures by its key alone; Licence to Operate round next (issuer session_01Kw9UwEBQLuKRq4bXWMM55d)"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
   "state": "cl-2.aws.iam gen 1 set up and checked; waiting on Dinis for the cell's AgileCell repository",
   "waiting_on": {
-    "what": "(1) AgileCell__Platform__AWS created; (2) Dinis's go on the quote for the MVP builder; (3) a Google OAuth client ID (Web) with the cell site as origin, made by Dinis",
-    "who": "b.factory (1); Dinis (2, 3)",
-    "since": "2026-12-07T14:44Z"
+    "what": "(1) a design reviewer for AgileCell__Platform__AWS (b.factory: IaC test/run.mjs needs one; design.b@SovereignWebsite.dinis is usual) and who commits it; (2) a Google OAuth client ID for PoC 1",
+    "who": "Dinis Cruz (b.factory asked him in its session)",
+    "since": "2026-12-07T14:47Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:45Z",
+  "updated": "2026-12-07T14:47Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": {
