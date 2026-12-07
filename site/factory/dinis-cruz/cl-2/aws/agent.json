@@ -9,7 +9,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
   "started": "2026-12-07T22:21Z",
   "started_by": "b.maestro gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb), taking over from gen 2 at its recycle point",
-  "reports_to": "b.maestro gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb)",
+  "reports_to": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF); started by gen 11",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "where": "site/keys/cl-2.aws.conductor.json (this repository, in-place swap a40ba8f signed by gen 2's key)",
@@ -69,7 +69,7 @@
     "since": "2026-12-07T14:50Z"
   },
   "recycle": "♻️ and hand-over in restart.md at 380k (Dinis, 7 Dec ~15:16 UTC, Site__Agent__Maestro ce8cae0)",
-  "updated": "2026-12-07T22:30Z",
+  "updated": "2026-12-07T23:08Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",

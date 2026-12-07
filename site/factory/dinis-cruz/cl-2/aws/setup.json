@@ -5,8 +5,9 @@
   "generation": 3,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro@dinis gen 11",
-    "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb"
+    "agent": "b.maestro@dinis gen 12 (gen 11 started me at 22:21Z and recycled at 22:24Z)",
+    "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+    "started_by": "b.maestro gen 11, https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb"
   },
   "started_at": "2026-12-07T22:21Z",
   "basis": {
@@ -86,20 +87,22 @@
     "reviews": {
       "abp": "Site__Agent__ABP 78568ab (pass, carried from gen 2)",
       "accountant": "Site__Agent__Accountant b9e4aee (conditions: this file; fixed here)",
-      "jml": "pending",
-      "security": "pending"
+      "jml": "Site__Agent__JML 61320c7 (conditions: setup.json; fixed f78e5c1 and this commit)",
+      "security": "Site__Agent__Security 1ddcef2 (conditions: setup.json, date -u times; fixed f78e5c1 and this commit)"
     },
     "previous": "gen 2: Site__Agent__Licence-to-Operate 0059ad3 (ends with gen 2's session, archived 22:23Z)",
     "check": "before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if issued and halt is null",
     "published": "site/factory/dinis-cruz/cl-2/aws/licence/licence.json (gen 2's until gen 3's is issued)"
   },
-  "updated_at": "2026-12-07T23:10Z",
+  "updated_at": "2026-12-07T23:08Z",
   "credentials_used": {
+    "as_of": "2026-12-07T23:08Z, gen 3",
     "used": [
       "GitHub (session git proxy)",
-      "Claude Code Remote session tools (create_session, send_message, get_session)"
+      "Claude Code Remote session tools (get_session, send_message, set_session_title, send_later, delete_trigger)",
+      "my own signing key, made in this session (private half never read or printed)"
     ],
-    "not_used": "Not read or used from this session: the AWS credentials in the environment, the gcloud token, the Gmail and Google Drive connectors, and the paid media connectors (Higgsfield, ElevenLabs, Suno). No other credential."
+    "not_used": "Not read or used from this session: the AWS credentials in the environment, the gcloud token, the Gmail and Google Drive connectors, and the paid media connectors. No other credential."
   },
   "role_file": "role.md next to this file: Do, Never, Wrong session"
 }
