@@ -1,36 +1,36 @@
 {
   "agent": "cl-2.services.conductor@dinis",
   "name": "cl-2.services.conductor",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its delivery repositories",
   "role": "Account B counterpart of cl-4.services.conductor: the Factory's conductor on account B, working only through Site__Factory and vault lanes, never on a request cl-4.services.conductor has claimed on the board.",
-  "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
-  "started": "2026-12-07T13:44Z",
+  "session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
+  "started": "2026-12-07T18:35Z",
   "started_by": {
-    "agent": "b.maestro (gen 9)",
-    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
-    "basis": "As b.maestro gen 9 reports it: Dinis Cruz in b.maestro gen 8's session, 7 Dec 2026 ~13:40 UTC: \"on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?\" (not read at source by me)",
-    "basis_confirmed_by_dinis_here": true
+    "agent": "b.maestro (gen 11)",
+    "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+    "basis": "gen 1's recycle at 377k (restart.md hand-over, 3036efe)",
+    "basis_confirmed_by_dinis_here": "lane confirmed in gen 1's session (event b0b2a71a, 18:33:15Z); see lane_confirmed"
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
-  "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb; send_message); started by gen 9 (archived)",
+  "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb; send_message)",
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
-    "commit": "5723396",
-    "signing_fingerprint": "sha256:7605e74d4da05f04",
-    "encryption_fingerprint": "sha256:f77465ca6f65b3b1",
-    "factory_copy": "not yet: push attach to Site__Factory was refused in this session (2026-12-07T13:45Z)",
+    "commit": "c8463eb (published in place by gen 1, signed by gen 1's key; gen 1 key retired)",
+    "signing_fingerprint": "sha256:8e115b16f995b32d",
+    "encryption_fingerprint": "sha256:3d71cb7b24687752",
+    "factory_copy": "SovereignWeb-Site/Site__Factory keys/cl-2.services.conductor.json, 76ed43e",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": "SovereignWeb-Site/Site__Factory dev: push attached 18:33Z 7 Dec (add_repo); not yet cloned with push, no key there yet"
+    "work": "SovereignWeb-Site/Site__Factory dev: push attached and working (76ed43e, 474d4cb)"
   },
   "budget": {
     "owner": "Dinis Cruz (account B limits; budget mode)",
-    "model": "claude-fable-5-2 (configured and last served, get_session)",
+    "model": "read from get_session; not written here",
     "wake": "none of its own; woken by Dinis or messages",
     "paid_tools": "none",
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
@@ -38,39 +38,71 @@
   },
   "requests": [
     {
-      "id": "not filed",
-      "title": "Cyber Essentials: a delivery wrapping work already made (Site__Standards__Cyber-Essentials, AgileCell__Security__Cyber-Essentials)",
-      "asked_by": "b.cyber-essentials@SovereignWebsite.dinis (session_01Kw9UwFHAPqhPxFKNShwLpz), relaying Dinis",
-      "phase": "Dinis said yes to filing (event b0b2a71a, 18:33Z 7 Dec); not filed yet: for gen 2"
+      "id": "F-0026",
+      "board_id": "cyber-essentials-delivery",
+      "title": "Cyber Essentials: a delivery after the fact",
+      "phase": "1 Asked",
+      "commit": "474d4cb",
+      "needs": "Dinis: repository name Site__Delivery__F-0026__Cyber-Essentials; b.cyber-essentials: maker"
     },
     {
-      "id": "not filed",
-      "title": "Default behaviour policy: what an agent can do when the mandate matches the reach (examples and visualisations, per account, from each account's own data)",
-      "asked_by": "cl-2.abp@dinis gen 2 (session_01Kw9UwBY5y6pybvG4co7kVB), relaying Dinis (~15:13 UTC 7 Dec, in its session)",
-      "phase": "Dinis said yes to filing (event b0b2a71a, 18:33Z 7 Dec); not filed yet: for gen 2",
-      "inputs": "Site__Agent__ABP abp/policies.json, abp/runs/cl-2-abp/*.json, site/factory/dinis-cruz/cl-2/abp/"
+      "id": "F-0027",
+      "board_id": "default-behaviour-policy",
+      "title": "The default behaviour policy: when the mandate matches the reach",
+      "phase": "1 Asked",
+      "commit": "474d4cb",
+      "needs": "Dinis: form; which accounts take part"
+    },
+    {
+      "id": "F-0028",
+      "board_id": "marcelo-delivery",
+      "title": "For Marcelo, as for Richard",
+      "phase": "1 Asked",
+      "commit": "824ebee",
+      "needs": "Dinis: the details, in the maker's session"
     }
   ],
-  "claims": [],
-  "team": [],
-  "state": "at the recycle mark (377k of 380k, get_session 18:33Z): hand-over written; gen 2 to file the two deliveries",
+  "claims": [
+    "F-0026",
+    "F-0027",
+    "F-0028"
+  ],
+  "team": [
+    {
+      "agent": "cl-2.services.padel@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+      "started": "2026-12-07T18:41Z",
+      "request": "F-0028",
+      "basis": "Dinis, typed in this session ~18:39Z 7 Dec: \"we need to now start a new session ... for Marcelo\""
+    }
+  ],
+  "state": "working: F-0026, F-0027 and F-0028 filed and claimed (phase 1 Asked); maker for F-0028 started",
   "waiting_on": [
     {
-      "what": "gen 2 of me, to publish its key in Site__Factory and file the two deliveries Dinis said yes to",
-      "who": "b.maestro gen 11",
-      "since": "2026-12-07T18:34Z"
+      "what": "repository name for F-0026; form and accounts for F-0027; details for F-0028 in the maker's session",
+      "who": "Dinis",
+      "since": "2026-12-07T18:44Z"
     },
     {
-      "what": "which roles account B runs for the Factory (not answered yet); and which reel 'for Richard' he means, if a reel cell is to be set up",
+      "what": "which roles account B runs for the Factory; which reel 'for Richard' and whether a reel cell is wanted",
       "who": "Dinis",
       "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-07T18:34Z",
-  "title": "🟢 ♻️ 📬 🧭 cl-2.services.conductor@dinis (gen 1)",
+  "updated": "2026-12-07T18:56Z",
+  "title": "🟢 ▶️ 🧭 cl-2.services.conductor@dinis (gen 2)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
     "reading": "my reading: yes to a Factory (services) conductor on account B; yes to filing Cyber Essentials as a delivery (he said 'Service Essentials'); yes to the default behaviour policy delivery; the conductor is responsible for deliveries"
-  }
+  },
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
+      "started": "2026-12-07T13:44Z",
+      "ended": "2026-12-07T18:34Z (recycled at 377k)"
+    }
+  ]
 }

@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.services.conductor@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
-  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
+  "generation": 2,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro (gen 9)",
-    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+    "agent": "b.maestro (gen 11)",
+    "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb"
   },
-  "started_at": "2026-12-07T13:44Z",
+  "started_at": "2026-12-07T18:35Z",
   "basis": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "where": "this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32",
@@ -40,11 +40,11 @@
     "encryption_fingerprint": "sha256:f77465ca6f65b3b1",
     "factory_copy": "none yet (no push to Site__Factory)"
   },
-  "title": "🟢 ♻️ 📬 🧭 cl-2.services.conductor@dinis (gen 1)",
+  "title": "🟢 ▶️ 🧭 cl-2.services.conductor@dinis (gen 2)",
   "wake": "none of its own; woken by Dinis or messages",
   "budget": {
     "owner": "Dinis Cruz (account B limits; budget mode)",
-    "model": "claude-fable-5-2 (configured and last served, get_session)",
+    "model": "read from get_session; not written here",
     "wake": "none of its own; woken by Dinis or messages",
     "paid_tools": "none",
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
@@ -77,6 +77,6 @@
   },
   "children": [],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-07T18:34Z",
-  "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb); started by gen 9 (archived)"
+  "updated_at": "2026-12-07T18:46Z",
+  "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb)"
 }

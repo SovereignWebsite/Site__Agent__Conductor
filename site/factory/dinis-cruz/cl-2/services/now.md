@@ -1,8 +1,15 @@
-# now: cl-2.services.conductor@dinis (gen 1)
+# now: cl-2.services.conductor@dinis (gen 2)
 
 Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
+
+## 2026-12-07 18:56Z (gen 2)
+- **Dinis wrote here** (~18:39Z), verbatim: "Okay, so we need to now start a new session. I'm going to do the same thing we did for Richard, and we need to do it for Marcelo, so we can, and I'll show the details on that session, but that should be a good example of a delivery session that should be inside a cell that has all the other components and all the other agents that know how to use and know what we did with Richard. See what I mean?"
+- Filed F-0028 (marcelo-delivery, Site__Factory 824ebee) and started its maker, cl-2.services.padel@dinis gen 1: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB. Agent name carries the role, not the person (the Factory check flags unknown names that may name a person). Its brief points at what was made for Richard: Site__Sport__Padel__Richard, the hub Site__Sport__Padel, the template Site__Template__Sport__Padel-Coach, the film cell AgileCell__Video__Padel-Plays. For scale, richard.b's session reported about 65 USD over its life (get_session); the maker quotes before anything paid.
+- Filed F-0026 (Cyber Essentials, a delivery after the fact) and F-0027 (default behaviour policy, words read at source: cl-2.abp gen 2's session, event d8b7fbeb, 15:13:54Z) in 474d4cb, with board rows and cl-2 lines in team/conductor/now.md. All three claimed, phase 1 Asked.
+- Key: made in this session; published here by gen 1 in place (c8463eb, signing sha256:8e115b16f995b32d, encryption sha256:3d71cb7b24687752); in Site__Factory keys/ (76ed43e).
+- Removed model names from agent.json and setup.json (rule: none in pushed files).
 
 ## 2026-12-07 18:34Z
 - **Dinis wrote here** (event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 18:33:15Z), verbatim: "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?"
