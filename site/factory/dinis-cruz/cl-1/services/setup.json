@@ -65,10 +65,11 @@
     }
   ],
   "licence": {
-    "state": "not yet: joiner review asked of cl-1.jml, licence round of cl-1.licence-to-operate (13:35Z 7 Dec)"
+    "state": "round open (cl-1.licence-to-operate, 13:29Z 7 Dec); JML by cl-1.jml; ABP and security-accountant by reference, routed by cl-1.maestro",
+    "round_table": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/now.md"
   },
   "started_at": "2026-12-07T13:24Z",
-  "title": "🟣 cl-1.services.conductor@dinis (gen 1)",
+  "title": "🟣 🙋 🪪 🏭 cl-1.services.conductor@dinis (gen 1)",
   "recycle": {
     "mark": 250000,
     "recycle_by": 375000,
@@ -90,5 +91,5 @@
     "secrets_incidents": []
   },
   "children": [],
-  "updated_at": "2026-12-07T13:35Z"
+  "updated_at": "2026-12-07T13:50Z"
 }

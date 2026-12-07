@@ -35,7 +35,7 @@
     }
   ],
   "team": [],
-  "state": "onboarding",
+  "state": "onboarding (licence round open; stays 🟣 until licensed)",
   "waiting_on": [
     {
       "what": "F-0025: the recording or a transcript (the video page is behind a Cloudflare bot check); may the speakers be named; form; public or private",
@@ -58,5 +58,5 @@
       "since": "2026-12-07T13:35Z"
     }
   ],
-  "updated": "2026-12-07T13:35Z"
+  "updated": "2026-12-07T13:50Z"
 }

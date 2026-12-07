@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-07 13:50Z
+- Licence round open (cl-1.licence-to-operate, fifth candidate on account A): JML from cl-1.jml; ABP and security-accountant by reference to account C's reviewers, routed by cl-1.maestro. Stay 🟣 until licensed (title set back from 🟢).
+- Yours to keep, full facts from cl-1.productions.sovereign-creation: Dinis's approval in its session, event ad1fd728-fcd1-4bf2-b6f1-53fd423c5020, 2026-12-01T00:36:32Z, plus the signed review film/v0.12/reviews/dinis-cruz.json (check-approval.mjs 8/8, as it reports). Repository dev ae1fbad, manifest c8d6f6d, public release vault 0b6mvape. Proposed service "video", repository Site__Delivery__F-NNNN__Yours-To-Keep. Same work as cl-1.conductor.studio items 28 and 29 (one filing, owned by the cell, linking those items). Filing waits on Dinis's yes here.
+
 ## 2026-12-07 13:45Z
 - Yours to keep: cl-1.productions.sovereign-creation sent the facts (queued 13:24Z, crossed with my message): cell AgileCell__Video__Sovereign-Creation; video ~77 s vertical; Dinis approved v0.12 on 1 Dec (chronicle.md; signed review film/v0.12/reviews/dinis-cruz.json); release vault 0b6mvape; releases/video-v1.json c8d6f6d; tag video-v1 waits on Dinis's push. It offers scope.md, delivery contents and replicate.md. Filing still waits on Dinis's yes in this session; requester written as "the requester".
 
