@@ -15,7 +15,7 @@ Updated 2026-12-07T00:25Z. State: 🟡 🙋 🪪 gen 2 licensed with conditions 
 ## Agents
 - cl-3.services.video@dinis gen 1, https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp: licensed with conditions (Site__Agent__Maestro b503c71); emoji time-lapse vault usupzx9j live.
 
-- cl-3.suno@dinis gen 1, https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c: started 23:05Z; home moved to Site__Agent__Suno (2dd11f3 key, 2b48c28 area) on Dinis's yes in its session ~23:20Z; licensed with conditions (Site__Agent__Maestro b878e55, 23:36Z); credits owner and cell repository open.
+- cl-3.suno@dinis gen 2, https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA, started 00:33Z 7 Dec (gen 1 recycled at 300k, 10.16 USD, 0 credits; hand-over 693e251). Gen 1: started 23:05Z; home moved to Site__Agent__Suno (2dd11f3 key, 2b48c28 area) on Dinis's yes in its session ~23:20Z; licensed with conditions (Site__Agent__Maestro b878e55, 23:36Z); credits owner and cell repository open.
 - cl-3.elevenlabs@dinis gen 1, https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye: started 23:05Z; Dinis: try ElevenLabs music first; quote per piece, generates nothing yet.
 
 ## Licence round (cl-3.maestro gen 8; reviewers cl-3.jml gen 4, cl-3.abp, cl-3.security-accountant gen 2)
@@ -28,6 +28,8 @@ Updated 2026-12-07T00:25Z. State: 🟡 🙋 🪪 gen 2 licensed with conditions 
 0. Allow add_repo: Site__Agent__Suno in cl-3.suno's session; Site__Agent__Studio in cl-3.elevenlabs's. Ask cl-4 for Site__Agent__ElevenLabs? Yes to the ElevenLabs music quote (takes)? Creator plan licence enough for Instagram?
 1. Whose Suno and ElevenLabs credits the counterparts spend for account C work. No keys on the shared environment; no paid generation without a quote per piece and his yes.
 2. For video (raised by video): SG/Send token for the source recordings (to give in video's session); which website plays the film; seats and keys for the twins.
+
+- Queue (Site__Agent__Suno site/queue/): emoji time-lapse music (open, for cl-8.suno; account B takes no Suno jobs, 02c1499); Licence to Operate song for cl-3.social (draft 71803ab, quote 10 credits, needs Dinis's yes).
 
 ## Waiting on others
 - cl-4: F number and delivery repository SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse (asked via cl-3.maestro, outbox bbc6ca3).

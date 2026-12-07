@@ -144,9 +144,9 @@
       "state": "licensed with conditions (Site__Agent__Maestro b503c71)"
     },
     {
-      "agent": "cl-3.suno@dinis gen 1",
-      "session": "https://claude.ai/code/session_01Kw9UwBb2pmYed6siwrXN4c",
-      "state": "licensed with conditions (Site__Agent__Maestro b878e55, 23:36Z); home Site__Agent__Suno"
+      "agent": "cl-3.suno@dinis gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+      "state": "started 00:33Z 7 Dec (recycle of gen 1 session_01Kw9UwBb2pmYed6siwrXN4c at 300k, hand-over Site__Agent__Suno 693e251); gen 2 licence round pending"
     },
     {
       "agent": "cl-3.elevenlabs@dinis gen 1",
