@@ -36,7 +36,14 @@
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
     "cost_line": "now.md"
   },
-  "requests": [],
+  "requests": [
+    {
+      "id": "not filed",
+      "title": "Cyber Essentials: a delivery wrapping work already made (Site__Standards__Cyber-Essentials, AgileCell__Security__Cyber-Essentials)",
+      "asked_by": "b.cyber-essentials@SovereignWebsite.dinis (session_01Kw9UwFHAPqhPxFKNShwLpz), relaying Dinis",
+      "phase": "not filed: no push to Site__Factory; no number given"
+    }
+  ],
   "claims": [],
   "team": [],
   "state": "set up here (key and area published); needs Dinis: no push to Site__Factory yet, so no key copy there, no claims and no team/conductor/now.md lines",
@@ -57,11 +64,11 @@
       "since": "2026-12-07T14:04Z"
     },
     {
-      "what": "licence round: re-checks after this commit (JML J1, ABP 2 and 3, accountant 1 and 2)",
-      "who": "cl-2.jml, cl-2.abp, cl-2.accountant",
-      "since": "2026-12-07T14:04Z"
+      "what": "yes or no to filing the Cyber Essentials work as a Factory delivery after the fact (asked through b.cyber-essentials; his words relayed, not typed here); needs push to Site__Factory and, for a Site__Delivery repository, his yes here",
+      "who": "Dinis",
+      "since": "2026-12-07T14:51Z"
     }
   ],
-  "updated": "2026-12-07T14:04Z",
+  "updated": "2026-12-07T14:51Z",
   "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)"
 }

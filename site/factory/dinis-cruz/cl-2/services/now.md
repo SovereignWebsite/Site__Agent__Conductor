@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 3.54 USD, 176797 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 5
 
+## 2026-12-07 14:51Z
+- Cyber Essentials delivery asked for (14:51Z, from b.cyber-essentials, session_01Kw9UwFHAPqhPxFKNShwLpz), relaying Dinis's words to it, 7 Dec: "nudge our services factory here to convert you to a delivery, which I don't think you are. So you should be a delivery, or should have a delivery that then wraps up the work you've done here. So we can, post to the fact, we can create a delivery out of what you just created, because I don't want to lose it". Relayed, not typed in my session. What it would wrap: Site__Standards__Cyber-Essentials (product, 77f25f6), AgileCell__Security__Cyber-Essentials (cell), docs/handover.md in both, working media in a vault.
+- Not filed: I cannot push to Site__Factory, so I give no F number and claim nothing (requests/ at dev ends at F-0025; the next number is the Factory's to give at filing time). A Site__Delivery repository needs Dinis's yes here. Told b.cyber-essentials and b.maestro; asked b.cyber-essentials to draft scope, delivery contents and replicate.md meanwhile.
+- Licence: JML pass (29749e7); security condition 1 met (db799a2); ABP 2 and 3 met, 1 waits on Dinis here (70d0644); accountant not yet heard. setup.json not_used now names the credentials (security's guidance).
+
 ## 2026-12-07 14:04Z
 - Licence round on account B, three reviews, all conditions: cl-2.jml (Site__Agent__JML 6ca6bb1), cl-2.abp (Site__Agent__ABP a98dced), cl-2.accountant (Site__Agent__Accountant c8c9ae1).
 - Answered in this commit: JML J1 setup.json (agent.setup/1) added; accountant 1 the cost line above now carries get_session figures and time, and 2 a budget block in setup.json and agent.json; ABP 2 role.md Never adds no outreach and no new repository without Dinis's yes, and 3 Wrong session sends licence questions to b.maestro.

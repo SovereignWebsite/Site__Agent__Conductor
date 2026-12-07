@@ -57,16 +57,24 @@
     "successor_started_by": "b.maestro (current generation)"
   },
   "licence": {
-    "state": "round open on account B: JML conditions (Site__Agent__JML 6ca6bb1), ABP conditions (Site__Agent__ABP a98dced), accountant conditions (Site__Agent__Accountant c8c9ae1)"
+    "state": "round open on account B: JML pass (Site__Agent__JML 29749e7); security condition 1 met (Site__Agent__Security db799a2), environment item not mine; ABP conditions 2 and 3 met, 1 open on Dinis's confirmation of my lane here (Site__Agent__ABP 70d0644); accountant re-check not yet heard"
   },
   "credentials_used": {
     "used": [
       "GitHub (git push to Site__Agent__Conductor dev)"
     ],
-    "not_used": "no other credential",
-    "secrets_incidents": []
+    "not_used": [
+      "AWS keys",
+      "gcloud token",
+      "Gmail connector",
+      "Drive connector",
+      "paid media connectors (Higgsfield, ElevenLabs, music generation)",
+      "any other credential"
+    ],
+    "secrets_incidents": [],
+    "note": "names only; I have not looked for or read any of these in the environment"
   },
   "children": [],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-07T14:04Z"
+  "updated_at": "2026-12-07T14:51Z"
 }
