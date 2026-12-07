@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **18:50 UTC, 7 Dec (date -u):** Critic re-passed on dcdce57 with the new naming: F-0021 48e3b83, F-0013 d01f94f, F-0014 cc631b6 PASS; F-0012 68b6aca FAIL (book title); F-0015 aa1849f FAIL until rebuilt without the three withheld points. My go-live OK message to the editor for the three passes was refused by this session's permission check (publishing public sites on a relayed word). Not sent, not worked around; asked Dinis to confirm in this session.
+
 - **18:51 UTC, 7 Dec (date -u):** d2 done (critic passed template dcdce57). d6: critic passes F-0013, F-0014 (on 8bd6aff); F-0012 fails on copy; F-0015 held: I withheld from its public page the £5 Starter Pack claim, the two company names and checkout/footer difference, and counsel's no-terms/privacy point until Dinis hears them (batch 14). Journalist paraphrases F-0021's withheld quotes (public_words false). New naming (Site__Agent__Maestro 906c761): Factory = services factory; old Factory = infra; passed to the lead. Go-live OK per repo on the critic's re-pass on dcdce57.
 
 - **18:42 UTC, 7 Dec (date -u), my error:** I assigned F-0012..F-0015 pages to the maker gen 2 (cl-4.workshop.blackhat, F-0021 clips seat), taking it for the keeper of those repos; it rightly declined (not its seat; seats come from the lead). Withdrawn. Asked the lead to assign (editor proposed) with add_repo push; public go-ahead per page: critic's pass plus my one-line OK, on Dinis's Pages word.
