@@ -17,7 +17,9 @@ Dev: security conditions on PoC 0 closed in 97b7f28 (46 tests), re-check asked; 
 15:06Z (b.maestro gen 10): cl-2.aws.dev gen 1 LICENSED (Site__Agent__Licence-to-Operate c07444e). b.maestro recycling: gen 11 is session_01Kw9UwDes48qdb4264DkdMb; I report there now.
 Messages sent: b.maestro gen 10 (key, fingerprints), gen 1 (checked in), cl-2.licence-to-operate gen 3 (round asked), dev (new conductor).
 
-Cost: 2.41 USD, 161218 tokens of context (get_session, 15:06 UTC); paid tools: none; pushes today: 7
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/00df12e/site/factory/dinis-cruz/cl-2/aws/licence/licence.json (image rendered and shown in my session)
+
+Cost: 4.33 USD, 194921 tokens of context (get_session, 15:13 UTC); paid tools: none; pushes today: 15
 
 
 ## Gen 1's record (session_01Kw9UwDvYsf1PP8JsS9Rx9Q), kept below
