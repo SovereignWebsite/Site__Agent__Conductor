@@ -2,6 +2,12 @@
 
 Cost: 8.25 USD, 303826 tokens of context (get_session, 15:54 UTC); paid tools: none; pushes today: 9 before this one.
 
+## 7 Dec 2026, 16:01 UTC: children waiting on Dinis's go
+
+- cl-2.crm.blackhat-eu set up, checked: key Site__Agent__CRM 956bffb, area ecdbcd4, vault lw6wfak9 sealed to Dinis, me and it. JML joiner next (b.maestro's ask), then Dinis's go in its session.
+- cl-2.crm.design-agencies ready but waits for Dinis's go in its own session (its rule; I agreed).
+- b.maestro gen 11: Dinis's "recycle those sessions" is not an early recycle of me; I go on to 380k.
+
 ## 7 Dec 2026, 15:56 UTC: Dinis's answers; green; Black Hat EU agent
 
 - Dinis, this session ~15:53 UTC: (1) load the design studios candidates into a vault ("you should have a vault access key that you can use"); (2) "yes recycle (making sure no info is lost) those sessions"; (3) "complete the JML so that you go green"; (4) start a new agent and vault for his Black Hat Europe 2026 week: speakers he knows, topics he wants to see, his contacts, a message unique to each; start with Tuesday 8 Dec (which includes his own panel).
