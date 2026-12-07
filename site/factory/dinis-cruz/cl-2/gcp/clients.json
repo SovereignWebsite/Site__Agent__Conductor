@@ -25,5 +25,12 @@
       "role": "platform sign-in client"
     }
   ],
-  "secrets": "never recorded"
+  "secrets": "never recorded",
+  "branding": {
+    "home": "https://aws.platform.sovereignweb.site/",
+    "privacy": "https://aws.platform.sovereignweb.site/privacy/",
+    "terms": "https://aws.platform.sovereignweb.site/terms-of-service/",
+    "logo": "not uploaded (logo/logo-google-120.png ready)",
+    "pages_live": "no (dev asked by Dinis)"
+  }
 }

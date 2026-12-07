@@ -15,6 +15,7 @@ Open:
 Cost: 4.59 USD, 203523 tokens of context (get_session, 23:18 UTC); paid tools: none; pushes today: 17
 
 ## Log
+- 2026-12-07T23:21Z: Dinis, in this session, screenshot of Branding saved: home https://aws.platform.sovereignweb.site/, privacy https://aws.platform.sovereignweb.site/privacy/, terms https://aws.platform.sovereignweb.site/terms-of-service/. His words: "saved and I asked the dev to create these pages". Privacy draft f8e2b0c is the dev's input; no terms draft yet.
 - 2026-12-07T23:18Z: LICENSED by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 9737069; JML 7ef1ec0, ABP c41fb76, Security d267813, Accountant c56bcec). Copy at licence/licence.json.
 - 2026-12-07T23:17Z: logo made at Dinis's ask (logo/): original mark, a shield holding three linked nodes; logo-google-120.png (square, 120 px) for the consent screen, logo-512.png and logo.svg. Uploading it on Branding means submitting for verification before publishing.
 - 2026-12-07T23:17Z: cl-2.aws.conductor gen 3 asked for a /privacy/ draft; written at drafts/2026-12-07__privacy-page.md from the site's own code. Dinis asked, in this session: "can you create a logo that I can use?".
