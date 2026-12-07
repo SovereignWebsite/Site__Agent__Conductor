@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-07T15:03:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "checks": [
+  "signatures: pass"
+ ],
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "title": "File the approved film \"Yours to keep\" (Sovereign-Creation cell) as Factory request F-0026 with delivery repository Site__Delivery__F-0026__Yours-To-Keep",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Factory",
+  "branch": "dev",
+  "paths": [
+   "requests/F-0026/**",
+   "team/pipeline/board.json"
+  ]
+ },
+ "why": "Dinis approved v0.12 on 1 Dec (cl-1.productions.sovereign-creation's session, event ad1fd728-fcd1-4bf2-b6f1-53fd423c5020) and the requester's naming consent is confirmed (Dinis via cl-1.maestro, 7 Dec). My start prompt asks for Dinis's yes to the filing. Drafts: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/drafts/yours-to-keep.md.",
+ "kind": "choice",
+ "options": [
+  "a) file it now as F-0026, owned by the cell, linking cl-1.conductor.studio items 28 and 29",
+  "b) wait for the video-v1 tag push first"
+ ],
+ "recommendation": "a)",
+ "needed_by": "2026-12-08T12:00:00Z",
+ "links": [
+  "https://sovereign-creation.video.cells.sovereignweb.site/video/"
+ ],
+ "id": "2026-12-07__file-yours-to-keep-as-f-0026"
+}

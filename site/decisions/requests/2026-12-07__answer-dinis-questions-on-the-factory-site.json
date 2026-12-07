@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-07T15:03:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "checks": [
+  "signatures: pass"
+ ],
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "title": "Let Dinis answer the questions waiting on him on the Factory site with his browser-key signed approval, under F-0024 (Delivery Sites)",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Factory",
+  "branch": "dev",
+  "paths": [
+   "site/deliveries/**",
+   "tools/deliveries.py"
+  ]
+ },
+ "why": "Dinis (this session, 7 Dec before 14:37Z): his questions should be \"answered on the website or via the website ... I need to be able to manage this through there\". The Deliveries page lists them but cannot take an answer. The Sovereign-Creation cell already has a browser-key signed review (film/v0.12/reviews/dinis-cruz.json); Dinis called naming consent a use case for that workflow.",
+ "kind": "choice",
+ "options": [
+  "a) hand it to cl-4.services.conductor's F-0024 team",
+  "b) cl-1.services.conductor builds a first version on the Deliveries page",
+  "c) not now"
+ ],
+ "recommendation": "a)",
+ "needed_by": "2026-12-09T12:00:00Z",
+ "links": [
+  "https://sovereignweb-site.github.io/Site__Factory/deliveries/"
+ ],
+ "id": "2026-12-07__answer-dinis-questions-on-the-factory-site"
+}

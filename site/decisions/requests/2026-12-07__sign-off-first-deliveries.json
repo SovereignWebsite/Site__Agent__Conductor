@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-07T15:03:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "checks": [
+  "signatures: pass"
+ ],
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "title": "Sign-off for F-0002, F-0003 and F-0011 so their results show on Site__Delivery__F-0002__First-Deliveries",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+  "branch": "dev",
+  "paths": [
+   "deliveries/F-0002/sign-off.json",
+   "deliveries/F-0003/sign-off.json",
+   "deliveries/F-0011/sign-off.json"
+  ],
+  "commits": [
+   "d9f8b482c89f2550e5a2c4b0b0ecc3add9908e31"
+  ]
+ },
+ "why": "The pages are live but hide the results until sign-off (template rule). F-0003 and F-0011 are at phase 6 Sign-off, F-0002 at phase 5. Sign-off is Dinis's own act on the exact version; this asks the decisions agent to route it, or to record whether a publish_draft (show before sign-off) is allowed.",
+ "kind": "review",
+ "options": [
+  "a) Dinis signs off each on the exact version",
+  "b) a publish_draft record lets the results show marked as awaiting sign-off",
+  "c) leave as is"
+ ],
+ "recommendation": "a)",
+ "needed_by": "2026-12-09T12:00:00Z",
+ "links": [
+  "https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/"
+ ],
+ "id": "2026-12-07__sign-off-first-deliveries"
+}

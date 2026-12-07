@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-07T15:03:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "checks": [
+  "signatures: pass"
+ ],
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "title": "F-0025 (Agentics Foundation conversation explainer and debrief): source of the transcript, and the form",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Factory",
+  "branch": "dev",
+  "paths": [
+   "requests/F-0025/**"
+  ]
+ },
+ "why": "The video page (video.agentics.org, Kaltura entry 1_m7k8ijwa) returns 403 to a fetch and a Cloudflare bot check to a browser; not worked around. No public transcript found. Nothing can be quoted until a recording or transcript is provided.",
+ "kind": "choice",
+ "options": [
+  "a) Dinis provides the recording or a transcript (an upload or a vault link); form a page on the delivery site",
+  "b) as a), form a PDF",
+  "c) as a), form a short deck",
+  "d) drop F-0025"
+ ],
+ "recommendation": "a); the transcript itself can only come from Dinis or the Agentics Foundation",
+ "needed_by": "2026-12-09T12:00:00Z",
+ "links": [
+  "https://video.agentics.org/media/t/1_m7k8ijwa",
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0025"
+ ],
+ "id": "2026-12-07__f-0025-transcript-and-form"
+}

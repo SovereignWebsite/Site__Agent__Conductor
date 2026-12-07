@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-07T15:03:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "checks": [
+  "signatures: pass"
+ ],
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "title": "Who adds the Pages deploy workflow to the five delivery repositories that have Pages on but no site (F-0012, F-0013, F-0014, F-0015, F-0021)",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault (and F-0013, F-0014, F-0015, F-0021)",
+  "branch": "dev",
+  "paths": [
+   ".github/workflows/pages.yml"
+  ]
+ },
+ "why": "Dinis: \"yes, combine them and turn Pages on\" (this session, 7 Dec ~14:40Z). cl-1.infra turned Pages on (IaC ab7a147) but each github.io address returns 404 until a deploy workflow exists. These repositories are cl-4.services.conductor's moves.",
+ "kind": "choice",
+ "options": [
+  "a) cl-4's team adds them (asked via cl-1.maestro, 14:52Z)",
+  "b) cl-1.services.conductor adds them now, one commit per repository, its key published first in each"
+ ],
+ "recommendation": "a) if cl-4 answers by 8 Dec 12:00Z, otherwise b)",
+ "needed_by": "2026-12-08T12:00:00Z",
+ "links": [
+  "https://sovereignweb-site.github.io/Site__Factory/deliveries/"
+ ],
+ "id": "2026-12-07__pages-workflows-for-cl-4-delivery-repositories"
+}

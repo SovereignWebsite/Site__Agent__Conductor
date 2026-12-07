@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-07 15:04Z
+- cl-1.maestro relayed Dinis (~15:05 UTC in its session): pending questions go to the decisions agent, not to Dinis first. In role.md. Filed six decision requests in site/decisions/requests/ (2026-12-07__*): F-0004 own repository or retire; Pages workflows for cl-4's five delivery repositories; file Yours to keep as F-0026; F-0025 transcript and form; sign-off of F-0002, F-0003, F-0011; answering Dinis's questions on the Factory site (F-0024). Paths sent to cl-1.maestro.
+- Factory Deliveries page live (fresh Pages run after two GitHub artifact errors); First-Deliveries site live (hub, F-0002, F-0003, F-0011 all 200).
+
 ## 2026-12-07 14:52Z
 - cl-1.infra (IaC ab7a147, Org apply run 47844907895): created SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries (public, dev) and turned Pages on (GitHub Actions, no DNS) for it and for F-0012, F-0013, F-0014, F-0015, F-0021.
 - First-Deliveries: my key 63f28b0; F-0002, F-0003, F-0011 laid out by tools/assemble.mjs (the template's proof plus F-0011), built and checked by the template's tools, hub page and pages.yml (3811998); PNG card for F-0002 so the check passes in CI (d9f8b48). Results shown at Dinis's sign-off (template rule). Site__Factory b80a0be records the repository on the three requests.

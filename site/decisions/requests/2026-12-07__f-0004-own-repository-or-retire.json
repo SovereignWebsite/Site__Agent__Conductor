@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-07T15:03:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "checks": [
+  "signatures: pass"
+ ],
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "title": "F-0004 (partner pitch pack, invented partner and client): move to its own delivery repository, or retire it as an example",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Factory",
+  "branch": "dev",
+  "paths": [
+   "requests/F-0004/**",
+   "site/deliveries/F-0004/**"
+  ]
+ },
+ "why": "Dinis asked (7 Dec, before 14:37Z, in this session) to clean up the deliveries and put them in repositories, packaging the early mini ones together unless unique. F-0002, F-0003, F-0011 are done (Site__Delivery__F-0002__First-Deliveries). F-0004 is unlike them (a pitch pack for an invented partner). An earlier Dinis word recorded in cl-4.services.conductor's role.md says to leave F-0004, F-0005, F-0011 as they are; his new words may supersede it.",
+ "kind": "choice",
+ "options": [
+  "a) its own repository Site__Delivery__F-0004__Partner-Pitch-Pack (cl-1.infra creates, I lay it out with the template)",
+  "b) add it to Site__Delivery__F-0002__First-Deliveries",
+  "c) leave it on the Factory site as an example (no repository)",
+  "d) retire it"
+ ],
+ "recommendation": "a)",
+ "needed_by": "2026-12-08T12:00:00Z",
+ "links": [
+  "https://sovereignweb-site.github.io/Site__Factory/deliveries/",
+  "https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0004/"
+ ],
+ "id": "2026-12-07__f-0004-own-repository-or-retire"
+}
