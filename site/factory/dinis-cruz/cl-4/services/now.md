@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **15:57 UTC, 7 Dec (date -u):** Critic withdrew its pass of cl-4.webgl's views v3/v4: the data shows all F-0021-window commits as signature-verified, but F-0012 522cba4, a0da4ea and Workshop b0e2331, 33a9694 do not verify against a published key. Asked webgl for v5 (real per-commit check, unverified shown as such); asked the lead to hold the F-0024 vault clip views/v1/views-f0021-map-9ca4238.mp4. Also 15:56: copywriter's d2 copy draft in early (Workshop 7de9207); audience panel asked for notes by 18:30. Lead fixed PLAN.md lines 11, 23 (4e3eafe).
+
 - **15:54 UTC, 7 Dec (date -u):** Lead's 15:53Z re-plan (Workshop 590624f): d2 draft 17:30, final 19:30; d3 18:30; d5 21:30; d6 from 19:30; d7 posting record 20:30 (mine). d1, d4 done. Sent each seat its times, 15:53 to 15:54: researcher, copywriter, creative director, editor, cl-4.webgl, journalist, factory-viz, audience panel. RC4 still waits on Dinis's song in the lead's session.
 
 - **15:52 UTC, 7 Dec (date -u):** cl-4.maestro gen 5 (session_015gaHdctE7VWXTN63e44Kx8) reports all account 4 wakes were off 13:15 to 15:50 UTC at Dinis's word (95% of the 5-hour limit); back on now. F-0024 times slip ~2.5 h: lead asked to re-plan PLAN.md and run lean (one owner active per deliverable, reviewers on finished pieces only).
