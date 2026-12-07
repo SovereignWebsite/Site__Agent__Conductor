@@ -58,7 +58,7 @@
     "since": "2026-12-07T14:01Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:04Z",
+  "updated": "2026-12-07T14:08Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": {
@@ -72,7 +72,8 @@
     "recycle": "375k tokens, hand-over in restart.md"
   },
   "licence": {
-    "accountant_review": "conditions, cl-2.accountant gen 1, Site__Agent__Accountant c8c9ae1 site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.aws.conductor/accountant.json; met by this commit"
+    "file": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json",
+    "state": "issued 2026-12-07T14:09Z, valid until the end of gen 1"
   },
   "setup": "setup.json"
 }

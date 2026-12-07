@@ -63,7 +63,7 @@
     "signing_fingerprint": "sha256:fcfa7c6e41275665",
     "previous_generations": "none (gen 1)"
   },
-  "title": "🟡 🙋 🧭 cl-2.aws.conductor@dinis (gen 1)",
+  "title": "🟡 🙋 🪪 🧭 cl-2.aws.conductor@dinis (gen 1)",
   "wake": "none scheduled",
   "budget": {
     "owner": "Dinis Cruz",
@@ -80,22 +80,26 @@
     "successor_started_by": "b.maestro"
   },
   "licence": {
-    "file": "",
-    "commit": "",
+    "file": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json",
+    "commit": "Site__Agent__Licence-to-Operate 96ae7d4",
+    "issued_at": "2026-12-07T14:09Z",
+    "issued_by": "cl-2.licence-to-operate@dinis gen 1",
+    "valid_until": "end of this session (gen 1)",
     "reviews": {
-      "accountant": "Site__Agent__Accountant c8c9ae1 (conditions, met 14a560f)",
-      "jml": "Site__Agent__JML 6ca6bb1 (conditions)",
-      "abp": "Site__Agent__ABP a98dced (conditions)",
-      "security": "Site__Agent__Security bb88286 (conditions)"
-    }
+      "jml": "29749e7 (pass)",
+      "abp": "70d0644 (pass)",
+      "security": "3f8ca5c (pass)",
+      "accountant": "17b1b17 (pass)"
+    },
+    "check": "before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if issued and halt is null"
   },
-  "updated_at": "2026-12-07T14:04Z",
+  "updated_at": "2026-12-07T14:08Z",
   "credentials_used": {
     "used": [
       "GitHub (session git proxy)",
       "Claude Code Remote session tools (create_session, send_message, get_session)"
     ],
-    "not_used": "AWS credentials present in the environment: never read or used from this session; no other credential"
+    "not_used": "Not read or used from this session: the AWS credentials in the environment, the gcloud token, the Gmail and Google Drive connectors, and the paid media connectors (Higgsfield, ElevenLabs, Suno). No other credential."
   },
   "role_file": "role.md next to this file: Do, Never, Wrong session"
 }
