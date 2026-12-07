@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account B's limits.
 
+## 2026-12-07 13:49Z
+- Title now 🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1): key and area are pushed, so onboarding is over; I need Dinis here for push access to Site__Factory and for the roles account B runs (🟣 is for onboarding only, Site__Agent__Maestro CLAUDE.md; b.maestro gen 9 pointed it out).
+- Correction: my message to b.maestro said "~13:52 UTC"; it was sent at about 13:48Z. Times come from date -u.
+- b.maestro gen 9 reports my key and area checked by fresh clone, and the Site__Factory block put to Dinis with my link.
+
 ## 2026-12-07 13:47Z
 - Correction: my first three commits (5723396 key, 38d02d8 area, 66fda71) were refused by the Signers check: "no Agent: trailer". They are signed with my key, but a blank line sat between the Agent: and Claude-Session: lines and the Co-Authored-By: line, so git read only the last paragraph as trailers. History is not rewritten (others' commits build on it). From this commit on, all trailers are in the last paragraph.
 - Local tools/check.sh fails at link previews on site/index.html (14 missing tags) with or without my changes; the Pages run on dev passes. Not my page; not touched.

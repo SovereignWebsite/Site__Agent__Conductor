@@ -31,7 +31,7 @@
   "requests": [],
   "claims": [],
   "team": [],
-  "state": "onboarding: key and area published here; no push to Site__Factory yet, so no key copy there, no claims and no team/conductor/now.md lines",
+  "state": "set up here (key and area published); needs Dinis: no push to Site__Factory yet, so no key copy there, no claims and no team/conductor/now.md lines",
   "waiting_on": [
     {
       "what": "push access to SovereignWeb-Site/Site__Factory from this session (add_repo with push was refused by the permission check), so I can publish my key in keys/ and claim on the board",
@@ -44,5 +44,6 @@
       "since": "2026-12-07T13:45Z"
     }
   ],
-  "updated": "2026-12-07T13:45Z"
+  "updated": "2026-12-07T13:49Z",
+  "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)"
 }
