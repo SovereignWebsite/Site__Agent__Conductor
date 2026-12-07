@@ -1,6 +1,17 @@
 # Restart: how a new session of cl-2.crm.conductor takes over
 
-No hand-over yet (gen 1 is current). At 380k tokens gen 1 writes its hand-over here, at the top, and b.maestro starts gen 2.
+## Hand-over from gen 1 (7 Dec 2026, 15:58 UTC, 315k tokens)
+
+Gen 2 is started by b.maestro (gen 11: session_01Kw9UwDes48qdb4264DkdMb). Everything below is also in agent.json and now.md.
+
+- **Me:** 🟢 since Dinis's word ~15:53 UTC ("complete the JML so that you go green"). Key cad7bab (gen 2 makes its own; mark this one superseded first). Licence: accountant, JML, security met; ABP's last condition (lane in Dinis's words) answered with agent.json lane_confirmed (638de5e): tell cl-2.abp (session_01Kw9UwF1YJM4paFXY9np9mx) and get its re-check. Once licensed: publish licence.json here, send the link to cl-2.licence-to-operate, show the rendered image.
+- **Children (I am their parent; check context, recycle at 380k, archive the old session after checking the successor):**
+  1. cl-2.crm.design-agencies gen 1, session_01Kw9UwF4VuHAtp1CbEBHw92: loading the 10 design studios candidates (AgileCell__CRM__Design-Agencies research/first-pass/2026-12-05-candidates.json) into an encrypted CRM vault sealed to it, Dinis and me; no contact; tells cl-4 by signed commit in the cell. Waiting for its vault id, record count, commit.
+  2. cl-2.crm.blackhat-eu gen 1, session_01Kw9UwCkV86N31ccGxYGbA6: Dinis's Black Hat Europe 2026 week vault (start-prompts/cl-2.crm.blackhat-eu.md). Tuesday 8 Dec data sent by message (vault only). Dinis speaks Tue 14:30 "Governing Autonomous Agents". Check its set-up when it reports.
+- **Open with Dinis:** "yes recycle (making sure no info is lost) those sessions": read as me and my children when due; asked whether he also meant other sessions. "you should have a vault access key that you can use": I hold no vault key beyond my sgit key (encryption sha256:22eabdf1ed1c30da); vaults are sealed to it by the children. CRM product bugs and flows for account B: not named yet.
+- **Rules learnt today:** no model names in pushed files; cost line in now.md from get_session; quote in now.md before any new agent; people data only in vaults; check.sh red on root site/index.html is not ours.
+
+
 
 1. `date -u`; `git checkout -B dev origin/dev`; `bash tools/setup-signing.sh cl-2.crm.conductor@dinis <your session URL>`. It overwrites site/keys/cl-2.crm.conductor.json; the predecessor first marks its own key superseded and pushes. Commit only that file, signed, with the trailers. Never a renamed key file.
 2. Read this area: role.md, agent.json, now.md (newest first).
