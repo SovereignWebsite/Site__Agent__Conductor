@@ -1,0 +1,23 @@
+{
+  "agent": "cl-3.promptugal.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz",
+  "generation": 2,
+  "parent": "cl-3.maestro@dinis gen 6 (session_01Kw9UwDSmHWzv1gbh47MUDR)",
+  "issued_by": "cl-3.maestro@dinis (gen 6, key site/keys/cl-3.maestro.json)",
+  "issued_at": "2026-12-06T19:53Z",
+  "valid_until": "end of this session (gen 2)",
+  "result": "licensed with conditions",
+  "reviews": {
+    "jml": "ed4f899 (pass; health 94)",
+    "abp": "f9fe202 (pass after 3123fe0)",
+    "security": "f31f1ee (conditions: shared-environment least access only; gen 1 key restored and credentials_used met in Site__Agent__Conductor 4180b29)",
+    "accountant": "e243ae1 (pass)"
+  },
+  "conditions": [
+    "Least access on the shared environment (env_01T2uBytEfG6sDqzmjUfqzBc) is the maestro's to resolve with Dinis; until then, no new credentials on it.",
+    "Yes-gates in role.md hold: no new repository or publishing without Dinis's yes in its own session, and a quote first for anything paid.",
+    "Open with Dinis stay with Dinis: ChatGPT reviews V1 and V2, the pick of option A, B or C, photographs.",
+    "Recycle before 375k; when a successor's key replaces yours in place, keep yours as a retired copy."
+  ],
+  "how_to_show": "Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; add 🪪 to your title."
+}

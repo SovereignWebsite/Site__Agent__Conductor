@@ -12,7 +12,7 @@ Waiting on Dinis: ChatGPT reviews V1 and V2 (Dinis's own runs; whose ChatGPT pla
 
 Cost (gen 2, 19:50 UTC, get_session): model Opus; context ~111k of 375k recycle mark; about 0.96 USD; paid tools none; pushes today 2 by gen 2 (about 19 for this conductor name with gen 1); wakes from others today 4 (gen 1, cl-3.jml gen 2, cl-3.jml gen 3, start).
 
-Licence (gen 2): https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/e38c631/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license_gen2.json (issued 19:53 UTC by cl-3.maestro gen 6, with conditions: no new credentials on the shared environment until least access is settled; yes-gates in role.md; Dinis's open picks stay his; recycle before 375k, keep my key as a retired copy on hand-over). Reviews: jml pass (94), abp pass, security conditions met, accountant pass.
+Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/licence/licence.json (copy of the record, sha256 c55023d7b35ee90a; rendered as licence/licence.png). Licence (gen 2) record: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/e38c631/site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license_gen2.json (issued 19:53 UTC by cl-3.maestro gen 6, with conditions: no new credentials on the shared environment until least access is settled; yes-gates in role.md; Dinis's open picks stay his; recycle before 375k, keep my key as a retired copy on hand-over). Reviews: jml pass (94), abp pass, security conditions met, accountant pass.
 
 ## Gen 1 record
 
