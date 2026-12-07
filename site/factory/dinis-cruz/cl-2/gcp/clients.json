@@ -2,7 +2,7 @@
   "project": "sovereign-web-platform (project number 374618197906)",
   "consent_screen": {
     "user_type": "External",
-    "publishing_status": "Testing (Publish app greyed: Branding incomplete)",
+    "publishing_status": "In production; branding verified and published (7 Dec 2026)",
     "user_cap": "1 user (1 test, 0 other) / 100, as on Dinis's screenshot 23:16 UTC"
   },
   "clients": [
