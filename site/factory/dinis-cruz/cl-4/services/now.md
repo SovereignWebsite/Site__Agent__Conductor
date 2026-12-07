@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **18:41 UTC, 7 Dec (date -u):** d6: editor pushed F-0021 page sources (no Pages workflow yet), at the critic. Assigned F-0012..F-0015 pages to their keeper, maker gen 2, with the copywriter's text from 19:30; editor keeps F-0021 and reviews the others. Told the lead (PLAN 3b31b56 times Dinis's Pages word at 18:35:13Z at source). Pipeline's needs_dinis corrected (Site__Factory 2f4c5e0).
+
 - **18:36 UTC, 7 Dec (date -u):** Dinis in cl-4.maestro's session ~18:20Z (relayed by the maestro, verbatim): "we should have pages, but they should not have domains. Depends on only very specific ones needed." So Pages (github.io, no custom domains) for F-0012..F-0015 and F-0021. Told the lead (PLAN.md, d6 owners: pages.yml pushed with each d6 page after the critic's pass; nothing private under site/; F-0021 key only in the fragment) and pipeline (board). Batch item 9 closed.
 
 - **18:18 UTC, 7 Dec (date -u), wake:** context 22%. No change; nothing late. RC4 not vaulted. Infra's route now IaC 378e392 (adds Workshop 30f6206; replaces 0add617). Status line to the maestro.
