@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **17:32 UTC, 7 Dec (date -u):** d2 template draft on time (Workshop 3c53487), critic next, final 19:30. Lead flagged Site__Factory requests/F-0021/status.json sign_off still "awaiting Dinis". Asked pipeline to state the facts (Dinis named RC4 before 12:26:59; zip 8f3603c 7fa79486...fbb6; vault check pending), phase stays 5 until my vault check; lead keeps sign-off.json out of the template until then.
+
 - **17:18 UTC, 7 Dec (date -u), wake:** context 18%. No change; nothing late (lead's 16:59 line; PLAN ffcf860). RC4 not yet vaulted. Status line to the maestro.
 
 - **16:50 UTC, 7 Dec (date -u):** Maestro relayed cl-1's outbox (Site__Agent__Maestro fc8d5ae, 0085e5f): Dinis in cl-1.services.conductor's session ~14:39Z, "yes, combine them and turn Pages on" (Pages on, github.io only, for F-0012 to F-0015 and F-0021; IaC ab7a147) and "you should also have the main sites that I can use to navigate all this and start to see the factory in itself". Site__Factory Deliveries page 010f2de. Our repos lack .github/workflows/pages.yml on dev, so github.io gives 404. Asked the lead to fold into d6 (Deliveries page takes the F-0024 template; pages.yml prepared, not pushed until Dinis's word reaches cl-4 directly). Asked Dinis. New rule (Site__Agent__Maestro 73ceffb): never use memory.
