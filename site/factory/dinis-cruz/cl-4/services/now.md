@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **19:18 UTC, 7 Dec (date -u), wake:** context 32%. Nothing late. d6 pages passed and frozen, waiting on Dinis's go-live yes here. RC4 not vaulted. Status line to the maestro.
+
 - **19:09 UTC, 7 Dec (date -u):** d4 v6 (Workshop c79d10b; critic passed, captions paraphrase Dinis faithfully) verified by me in the F-0024 vault end-to-end/v6/: sha256 3c6a23e6...defa8, 14,841,159 B, SHA256SUMS OK. MANIFEST: v6 public, v5 superseded, v1 to v3 private-only.
 
 - **19:04 UTC, 7 Dec (date -u):** d4 v5 (factory-viz aba6fc6, no Dinis quotes) verified by me in the F-0024 vault end-to-end/v5/: sha256 4cabfb7c...5814, 14,841,494 B, SHA256SUMS OK. Vault MANIFEST marks v1 to v3 private-only; public pages use v5 only, after the critic's pass.
