@@ -46,16 +46,17 @@
       "started": "2026-12-07T13:49Z",
       "started_by": "cl-2.aws.conductor gen 1, at Dinis's word in my session",
       "repos": "Site__Agent__AWS dev (source at creation), area site/factory/dinis-cruz/cl-2/iam/",
-      "state": "setting up; key, area and first message not yet checked by me"
+      "state": "set up and checked by me (2026-12-07T13:52Z): key Site__Agent__AWS f9ffab9 (only site/keys/cl-2.aws.iam.json, signing sha256:c547b3dc326e39a8), area 1c4d4ec; good signatures by its key alone; ready for Dinis's Google OAuth question in its session",
+      "key": "Site__Agent__AWS f9ffab9, signing sha256:c547b3dc326e39a8"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
-  "state": "cl-2.aws.iam gen 1 started and setting up",
+  "state": "cl-2.aws.iam gen 1 set up and checked; waiting on Dinis for the cell's AgileCell repository",
   "waiting_on": {
     "what": "the AWS cell's AgileCell repository: its name and who creates it",
     "who": "Dinis Cruz, in this session",
     "since": "2026-12-07T13:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T13:50Z"
+  "updated": "2026-12-07T13:52Z"
 }
