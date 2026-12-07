@@ -1,31 +1,31 @@
 {
   "agent": "cl-3.conductor@dinis",
   "name": "cl-3.conductor",
-  "generation": 6,
+  "generation": 7,
   "predecessor": {
-    "agent": "conductor.c@SovereignWebsite.dinis (gen 5)",
-    "session": "https://claude.ai/code/session_01Kw9UwD3L8zyf39bRYUrKqc"
+    "agent": "cl-3.conductor@dinis (gen 6)",
+    "session": "https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg"
   },
   "name_note": "Name proposed by conductor.c gen 5 because gen 4's conductor.c key is still live in IaC team/keys.json; Dinis may confirm or change it.",
   "account": "cl-3",
   "owner": "dinis-cruz",
   "project": "Account C's sessions (SovereignWebsite, Studio productions, Instagram, social)",
   "role": "Account C's conductor: starts, recycles and checks account C's agents (c.productions, instagram.c, cl-3.social, factory.c, c.abp, c.sgit and the rest); keeps their claims and asks; reports to Dinis and cl-3.maestro.",
-  "session": "https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg",
-  "started": "2026-12-06T19:33Z",
+  "session": "https://claude.ai/code/session_01Kw9UwCW1ypzsRK7UQUFoWB",
+  "started": "2026-12-07T14:11Z",
   "started_by": {
-    "agent": "cl-3.maestro@dinis (gen 6)",
-    "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR"
+    "agent": "cl-3.maestro@dinis (gen 12)",
+    "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "Dinis Cruz; cl-3.maestro@dinis gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ, from 13:51 UTC 7 Dec) by send_message",
   "key": {
     "file": "site/keys/cl-3.conductor.json",
-    "commit": "441c12b",
-    "fingerprint": "sha256:e9a328fb1abf4073",
-    "signing_fingerprint": "sha256:e492d58040d87f3c"
+    "commit": "4ad15ad",
+    "fingerprint": "sha256:75dabbe70ee037c6",
+    "signing_fingerprint": "sha256:982d60f00f5303e8"
   },
-  "state": "♻️ recycling at ~363k: hand-over at the top of restart.md; gen 7 to be started by cl-3.maestro gen 12",
+  "state": "setting up (gen 7): key published by gen 6 (4ad15ad); waiting on Dinis for four items (restart.md hand-over)",
   "waiting_on": [
     {
       "what": "confirmation of the name cl-3.conductor",
@@ -38,23 +38,23 @@
       "since": "2026-12-06T19:45Z"
     },
     {
-      "what": "permission to start higgsfield.c gen 2 (create_session refused by this session's permission check); prompt in start-prompts/2026-12-06__higgsfield.c-gen2.md",
+      "what": "permission to start sessions from this session (gen 6's create_session was refused): higgsfield.c gen 2, cl-3.social gen 2, creative-director successor (with the Black Hat brief), the overdue refreshes in cl-3.jml's sweep; prompts in start-prompts/",
       "who": "Dinis",
       "since": "2026-12-06T20:08Z"
     },
     {
-      "what": "JML licence review and third health score",
-      "who": "cl-3.jml gen 3 (session_01Kw9UwDqsbbLsVK85BJaXHn)",
-      "since": "2026-12-06T19:45Z"
+      "what": "first archive batch (cl-3.jml sweep f363d38): c.productions-abp, c.productions-crm, audience-panel, design.c, old c.productions-social, padel.c, each after its unpushed work is checked",
+      "who": "Dinis (via cl-3.maestro)",
+      "since": "2026-12-07T00:27Z"
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
-  "title": "🟢 🙋 ♻️ 🪪 🧭 cl-3.conductor@dinis (gen 6)",
+  "title": "🟣 ▶️ 🧭 cl-3.conductor@dinis (gen 7)",
   "recycle": {
     "mark": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-07T14:12Z",
+  "updated": "2026-12-07T14:25Z",
   "children": {
     "factory.c": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
     "c.productions": "session_01Kw9UwFKKcjpnjowyxD9JQD",
