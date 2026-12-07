@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **03:24 UTC, 7 Dec (pipeline):** first Signers runs: F-0013, F-0014, F-0015 green; F-0012 red (run 47741818573): refuses 522cba4 and a0da4ea (container key, SIGNING.md) and 26046ba (pipeline's key, but published in the same commit as a README edit, not alone). Ways out offered by the check: key in IaC team/keys.json (fixes 26046ba only) or an owner override in a commit message in Dinis's words. Put to Dinis. Board 856c857.
+
 - **03:23 UTC, 7 Dec (Workshop):** makers started 03:21 UTC at Dinis's word in the delivery manager's session: F-0021 cl-4.workshop.blackhat (session_015gaHdbnWYCNtjPSJZ4zp6u), F-0022 composer (session_015gaHdbfFEWQj7pmNmXY6z4), F-0023 padel (session_015gaHdcHPcP1GgEx6XSkTBx). Dinis wants one ping per delivery, when v1 is fully done.
 
 - **03:22 UTC, 7 Dec (cl-4.infra):** pushed at Dinis's yes in its session, IaC 68f1a29 (Org apply 47741751410 green): signer check in F-0012..F-0016 and F-0021; Site__Delivery__F-0021__Black-Hat-Presentation created (public, dev, Pages off); riskmandate-agent (account C) push on Site__Factory and F-0012..F-0016 (F-0021 not included: Dinis to say). F-0016's ChatGPT-side commits will show red until those agents publish keys. Workshop and pipeline told.
