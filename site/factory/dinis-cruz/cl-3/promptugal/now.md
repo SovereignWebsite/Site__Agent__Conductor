@@ -1,6 +1,6 @@
-# cl-3.promptugal.conductor: now (6 Dec 2026, 22:28 UTC)
+# cl-3.promptugal.conductor: now (7 Dec 2026, 00:15 UTC)
 
-Reports to cl-3.maestro gen 8 (https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA, from ~22:26 UTC; gen 7 held 20:13 to 22:26). Nothing new from Dinis since gen 2 started.
+Reports to cl-3.maestro gen 10 (https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i, from ~00:13 UTC 7 Dec; gens 7 to 9 held it on 6 Dec evening; cell told of gen 9, gen 10 at next write). Nothing new from Dinis since gen 2 started.
 
 Gen 2, session https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz (Opus), started 19:34 UTC by cl-3.maestro gen 6; key signing sha256:6cd977284f7dc095 (published by gen 1, 7e66372). Cell agents, cl-3.maestro and gen 1 told. Licence for gen 2: review asked of cl-3.jml (gen 2 recycling, handed to cl-3.jml gen 3); gen 1's licence below applies to gen 1 only.
 
