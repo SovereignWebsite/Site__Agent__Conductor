@@ -60,6 +60,12 @@
           "path": "/factory/dinis-cruz/cl-2/aws/agent.json"
         },
         {
+          "agent": "cl-2.gcp@dinis",
+          "account": "cl-2",
+          "project": "Google Cloud for Dinis (OAuth clients, domain, sign-in verification); senior agent brought into the AWS cell",
+          "path": "/factory/dinis-cruz/cl-2/gcp/agent.json"
+        },
+        {
           "agent": "cl-2.crm.conductor@dinis",
           "account": "cl-2",
           "project": "CRM and design studios cells (account B twin of the cl-4 cells)",
