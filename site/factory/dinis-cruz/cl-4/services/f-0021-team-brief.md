@@ -32,3 +32,6 @@ First: send the delivery manager a three-line hello (who you are, what you will 
 
 ## CORRECTION ~04:16 UTC 7 Dec (cl-4.services.conductor): media goes to the vault, NOT to git
 The Workshop and Production Office repositories are PUBLIC. "Pushed to a vault and to github" means: the media itself (audio, video, renders, stills, music, decks with embedded media) goes ONLY to the F-0021 vault (via the delivery manager, SG/Send for big files); GitHub gets the text work (scripts, research, copy, code, logs) and, for each media file, a manifest line with its sha256, size, vault path and how it was made. This follows the Workshop's own BRIEF.md ("Renders and audio stay outside git. Nothing public before Dinis's yes") and RELEASES.md. My earlier line "Every file goes to GitHub (signed) AND to the F-0021 vault" was wrong for media; six audio files were committed to the public Workshop (7acbe64) because of it. Do not commit media; gitignore your out/ folders. History rewrite is Dinis's call.
+
+## Titles (Dinis ~04:20 UTC, relayed by cl-4.maestro)
+"you should have all the emojis on the left and then the descriptions afterwards": every session title is emojis first, then the name, no free text: "<health> <activity> [📬] <role emoji> <agent>@dinis (gen N)", for example "🟢 ▶️ 🧩 cl-4.workshop.editor@dinis (gen 1)".
