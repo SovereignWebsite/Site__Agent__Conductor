@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **~04:14 UTC, 7 Dec:** F-0021 vault vthdr7iw (SG/Send dev, f0021-black-hat) made by the delivery manager; key sealed to my key and the maestro's, decrypted into my private store (never printed or committed). Suno agent up (key 2e4f983; 8 new takes and the maker's 6 listed, f2c3791); holds downloads for Dinis's yes ("Dinis listens first"): asked him here. Higgsfield and ElevenLabs homes prepared (IaC 3517eeb), wait on Dinis's yes in infra's session. Journalist's attach of its home refused ("[Unauthorized Access]"), not worked around; same as the audience panel: Dinis to allow in each session.
+
 - **~04:13 UTC, 7 Dec:** cl-4.infra created Site__Agent__WebGL, Researcher, Copywriter, Journalist, Editor (IaC ad9d162, at Dinis's yes in its session). Started cl-4.webgl@dinis gen 1 at 04:12 UTC in Site__Agent__WebGL (session_015gaHddhGL7qv4Tav26jksy): F-0021 reuse note, then the library; wake asked of cl-4.maestro (:20). Seats told to attach their homes. Higgsfield and ElevenLabs homes still asked of infra. Generation agents' wakes set (:45 suno, :50 higgsfield, :55 elevenlabs). Higgsfield agent up (spend so far 3.00 credits). Audience panel up (v0.2 scored, 9752109); its attach of Site__Agent__Audience-Panel refused in its session: Dinis to allow there.
 
 - **~04:10 UTC, 7 Dec, Dinis here (verbatim):** "Yes, attach." (answer to the maker's attach of Site__Delivery__F-0021__Black-Hat-Presentation). Relayed to the maker gen 2 (session_015gaHddRwLkchJqti4gdF29); if its permission check refuses again, his yes may be needed in that session. All ten seats told of the maker's new session and the corrected times.
