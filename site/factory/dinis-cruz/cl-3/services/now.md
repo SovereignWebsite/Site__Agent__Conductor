@@ -4,6 +4,8 @@ Updated 2026-12-06T23:10Z. State: 🟡 🙋 licensed with conditions, waiting on
 
 **Licence:** https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/cd0fb9a/site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json (conditions: no Factory push until the org grant; quotes before any paid generation and before new sessions).
 
+**Cost:** 2026-12-07T00:21Z, about 6.02 USD this session (gen 2), 243k tokens in context (get_session 00:21Z); model opus; no paid tools; budget owner Dinis (account C weekly limit, showing allowed_warning). Secrets incidents this generation: none.
+
 **Rule (Dinis ~21:52 UTC):** this conductor does no making work; all making goes to its agents.
 
 **Parent:** cl-3.maestro@dinis gen 10, https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i (key at Site__Agent__Maestro bedc14f; children to be told at next write); licence rounds for the twins go there.

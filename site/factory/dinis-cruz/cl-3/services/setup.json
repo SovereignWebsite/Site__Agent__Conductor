@@ -79,10 +79,12 @@
   },
   "wake": "none of its own; woken by Dinis or messages from cl-3.maestro",
   "budget": {
-    "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
-    "paid_tools": "none; no paid runs (quote first), new sessions, sign-offs, delivery repositories or outreach without Dinis's yes in this session",
+    "owner": "Dinis (account C weekly limit)",
+    "paid_tools": "none",
     "cost_line": "now.md",
-    "quotes": "F-0016: a quote (service, generations, price basis, who pays) to Dinis before any run. New sessions for the sites: a quote from this account's get_session figures before planning them."
+    "quotes": "F-0016: a quote (service, generations, price basis, who pays) to Dinis before any run. New sessions for the sites: a quote from this account's get_session figures before planning them.",
+    "quote_rule": "no paid run (Suno, ElevenLabs or other) without a per-piece quote and Dinis's yes in the agent's own session; new sessions only on Dinis's yes to a quote (twins: plans/cl-3.suno-and-elevenlabs.md)",
+    "credits_owner": "the wired account that takes the job (Dinis, relayed from cl-3.suno's session ~23:40 UTC 6 Dec)"
   },
   "blockers": [
     {
@@ -104,22 +106,25 @@
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
     "successor_started_by": "cl-3.maestro@dinis (gen 7)"
   },
-  "updated_at": "2026-12-06T22:23Z",
+  "updated_at": "2026-12-07T00:22Z",
   "checks": {
     "tools/check.sh": "fails on site/index.html (no Open Graph or Twitter tags), before and after this agent's commits; outside its area; reported to cl-3.maestro"
   },
   "credentials_used": {
     "used": [
-      "GitHub (git push to Site__Agent__Conductor dev)"
+      "GitHub (git push to Site__Agent__Conductor dev; read clones of public repos)"
     ],
     "not_used": [
       "AWS",
       "OpenRouter",
       "Mistral",
       "gcloud",
-      "SG/Send"
+      "SG/Send",
+      "Suno",
+      "ElevenLabs"
     ],
-    "note": "the shared account C environment holds these; least access is for cl-3.maestro, cl-3.decisions, then Dinis"
+    "note": "gen 2: names only; no secret read, printed or committed",
+    "secrets_incidents": []
   },
   "children": [
     {
