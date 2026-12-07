@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **16:02 UTC, 7 Dec (date -u):** Lead lifted the views clip hold (HOLD-LIFTED.md); d5 done on its side. cl-4.webgl reports its Site__Agent__WebGL dev commit 79497d8 carries my session id in its Claude-Session trailer by mistake, so signers blocks webgl's deploys (260447c too). Told it: no force push (Dinis ~12:40); send the case to cl-4.infra's signed-decision route; hold dev pushes meanwhile.
+
 - **16:00 UTC, 7 Dec (date -u):** Critic corrected itself: views pass again (webgl's verifier fix 862f0f0; F-0021 494 of 494; Workshop b0e2331, 33a9694 verify against the lead's gen 1 key published at f0efc72; F-0012 pair outside the window). Asked the lead to lift the clip hold. Knock-on for Dinis: RC4's coda subtitle says "106 of 108 verified (two carry an earlier, unpublished key)"; all 108 verify under the before-the-commit rule. Fix (RC5 or a note on the delivery page) is his call; RC4 unchanged meanwhile. Batch item 12; item 11 is the Site__Factory draft/calling-card merge (templates/delivery-readme/ for d6).
 
 - **15:57 UTC, 7 Dec (date -u):** Critic withdrew its pass of cl-4.webgl's views v3/v4: the data shows all F-0021-window commits as signature-verified, but F-0012 522cba4, a0da4ea and Workshop b0e2331, 33a9694 do not verify against a published key. Asked webgl for v5 (real per-commit check, unverified shown as such); asked the lead to hold the F-0024 vault clip views/v1/views-f0021-map-9ca4238.mp4. Also 15:56: copywriter's d2 copy draft in early (Workshop 7de9207); audience panel asked for notes by 18:30. Lead fixed PLAN.md lines 11, 23 (4e3eafe).
