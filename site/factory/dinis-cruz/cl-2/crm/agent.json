@@ -1,0 +1,48 @@
+{
+  "agent": "cl-2.crm.conductor@dinis",
+  "name": "cl-2.crm.conductor",
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "CRM (crm.tool.sovereignweb.site) and the design studios cell (design-agencies.crm.cells.sovereignweb.site)",
+  "role": "Conductor of the CRM cell and the design studios (design agencies) cell on account B (cl-2), twin of cl-4.conductor.crm (cl-4) and cl-8.crm.conductor (cl-8, on hold). Routes Dinis Cruz's CRM asks, sets the order, brings back status, decisions and links. Starts CRM product agents only once Dinis names the bugs and flows that come first.",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
+  "started": "2026-12-07T13:59Z",
+  "started_by": "b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f), at Dinis's word in its session (~13:56 UTC 7 Dec 2026): \"Next can you start on this account the cells for CRM and Design Studios\". Start prompt: Site__Agent__Maestro dc60772, site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.conductor.md",
+  "reports_to": "b.maestro (SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-b/)",
+  "instructs": "Dinis Cruz, in this session only. Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-2.crm.conductor.json (this repository, cad7bab, added alone)",
+    "fingerprint": "sha256:22eabdf1ed1c30da",
+    "signing_fingerprint": "sha256:16552ab8e186eff6"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/ (push)",
+    "work": [
+      "SovereignWebsite/Site__Tool__CRM dev (the product): attach with push only when there is something to push",
+      "SovereignWebsite/Site__Agent__CRM dev (the CRM agents' home): attach with push only when there is something to push",
+      "SovereignWebsite/AgileCell__Tool__CRM dev (the CRM cell): attach with push only when there is something to push",
+      "SovereignWebsite/AgileCell__CRM__Design-Agencies dev (the design agencies cell): read (26ddcf3)"
+    ],
+    "read_only": [
+      "SovereignWebsite/Site__Agent__Decisions-CRM",
+      "SovereignWebsite/Site__Agent__Maestro dev (b.maestro's area, cl-8's CRM brief)"
+    ],
+    "refusals": "none"
+  },
+  "twins": [
+    {"agent": "cl-4.conductor.crm@dinis", "area": "site/factory/dinis-cruz/cl-4/conductor.crm/", "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB"},
+    {"agent": "cl-8.crm.conductor@dinis (files: cl-8.conductor.crm)", "area": "site/factory/dinis-cruz/cl-8/crm/", "state": "on hold"}
+  ],
+  "alongside": "I work alongside cl-4's CRM and design agencies cells, never on a claim, branch, key name or request they hold. cl-2 agents use cl-2 names and cl-2 areas.",
+  "cell": [],
+  "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
+  "licence_to_operate": "Account B is setting up its reviewers (one session per role); I stay 🟣 until licensed unless Dinis says otherwise.",
+  "state": "onboarding: key published, area set up; starting cl-2.crm.design-agencies gen 1",
+  "waiting_on": [
+    {"what": "which CRM bugs and flows come first", "who": "Dinis Cruz, in this session", "since": "2026-12-07T14:03Z"},
+    {"what": "Licence to Operate round", "who": "account B's reviewers", "since": "2026-12-07T14:03Z"}
+  ],
+  "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
+  "updated": "2026-12-07T14:03Z"
+}

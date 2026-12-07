@@ -60,6 +60,12 @@
           "path": "/factory/dinis-cruz/cl-2/aws/agent.json"
         },
         {
+          "agent": "cl-2.crm.conductor@dinis",
+          "account": "cl-2",
+          "project": "CRM and design studios cells (account B twin of the cl-4 cells)",
+          "path": "/factory/dinis-cruz/cl-2/crm/agent.json"
+        },
+        {
           "agent": "cl-8.padel-movie.conductor@dinis",
           "account": "cl-8",
           "project": "Padel movie cell",
