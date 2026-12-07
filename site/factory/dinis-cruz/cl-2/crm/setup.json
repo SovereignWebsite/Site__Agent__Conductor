@@ -5,9 +5,9 @@
  "generation": 1,
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis gen 10",
-  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
-  "note": "since gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f, which started me) archived"
+  "agent": "b.maestro@dinis gen 11",
+  "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+  "note": "since gen 10 archived; gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f) started me"
  },
  "started_at": "2026-12-07T13:59Z",
  "basis": {
@@ -82,10 +82,11 @@
   "cost_line": "now.md"
  },
  "recycle": {
-  "mark": 375000,
-  "recycle_by": 375000,
+  "mark": 380000,
+  "recycle_by": 380000,
   "handover_file": "restart.md",
-  "successor_started_by": "b.maestro"
+  "successor_started_by": "b.maestro",
+  "basis": "Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0)"
  },
  "licence": {
   "file": "",
@@ -105,5 +106,5 @@
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-07T15:01Z"
+ "updated_at": "2026-12-07T15:19Z"
 }

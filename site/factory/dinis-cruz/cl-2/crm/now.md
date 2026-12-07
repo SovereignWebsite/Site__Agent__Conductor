@@ -1,6 +1,11 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.95 USD, 178396 tokens of context (get_session, 15:00 UTC); paid tools: none; pushes today: 6 before this one.
+Cost: 4.97 USD, 226280 tokens of context (get_session, 15:19 UTC); paid tools: none; pushes today: 7 before this one.
+
+## 7 Dec 2026, 15:19 UTC: recycle at 380k; parent b.maestro gen 11
+
+- Dinis (~15:16 UTC, b.maestro gen 11's session; Site__Agent__Maestro ce8cae0, checked): every agent, conductors included, puts ♻️ and its hand-over at 380k. Applied to me (agent.json, setup.json, role.md, restart.md) and passed to cl-2.crm.design-agencies.
+- b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb) is my parent; gen 10 archived.
 
 ## 7 Dec 2026, 15:01 UTC: new parent; licence line; model names out
 
