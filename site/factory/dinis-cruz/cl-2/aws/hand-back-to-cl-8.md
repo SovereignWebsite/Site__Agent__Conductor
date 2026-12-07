@@ -15,4 +15,6 @@ Kept by cl-2.aws.conductor@dinis (gen 1, https://claude.ai/code/session_01Kw9UwD
 ## What cl-2 holds that returns to cl-8
 - cl-2.aws.iam@dinis gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW), started 2026-12-07 at Dinis's word: area Site__Agent__AWS site/factory/dinis-cruz/cl-2/iam/; it reads cl-8.aws.iam's area and edits none of it; its now.md keeps its own hand-back section for cl-8.aws.iam.
 
+- cl-2.aws.dev@dinis gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG), started 2026-12-07: builds the Licence to Execute PoCs from cl-2.aws.iam's brief (Site__Agent__AWS 8005646); new work, not a cl-8 claim. cl-8 can adopt it or leave it with cl-2.
+
 Each further cl-2 agent, piece of work, commit and open question will be listed here as it starts, with where it lives and how cl-8 picks it up.

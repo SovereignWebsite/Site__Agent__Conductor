@@ -48,6 +48,16 @@
       "repos": "Site__Agent__AWS dev (source at creation), area site/factory/dinis-cruz/cl-2/iam/",
       "state": "♻️ gen 1 idle at ~237k; gen 2 held until Dinis gives the word for the document (Dinis ~14:43 UTC)",
       "key": "Site__Agent__AWS f9ffab9, signing sha256:c547b3dc326e39a8"
+    },
+    {
+      "agent": "cl-2.aws.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+      "role": "dev: builds the Licence to Execute PoCs 0 to 8 (iam brief v0.1, Site__Agent__AWS 8005646)",
+      "brief": "briefs/cl-2.aws.dev.md (8f60be8)",
+      "started": "2026-12-07T14:45Z",
+      "started_by": "cl-2.aws.conductor gen 1, at Dinis's word",
+      "state": "setting up; Licence to Operate round to follow; not yet checked by me"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
@@ -58,7 +68,7 @@
     "since": "2026-12-07T14:44Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:44Z",
+  "updated": "2026-12-07T14:45Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": {
