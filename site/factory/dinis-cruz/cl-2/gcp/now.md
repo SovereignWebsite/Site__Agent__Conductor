@@ -15,6 +15,7 @@ Open:
 Cost: not reported by get_session at 22:26 UTC (cost and context); paid tools: none; pushes today: 6
 
 ## Log
+- 2026-12-07T23:12Z: cl-2.abp relayed Dinis's words typed in its session ~23:11 UTC: "yes, you lane is approved". Recorded in setup.json basis as relayed; R1 open until he confirms in this session.
 - 2026-12-07T23:04Z: Dinis, in this session, screenshot of Google Auth Platform > Clients, project sovereign-web-platform: aws-platform-sign (Web, created 7 Dec 2026, client ID 374618197906-1r02... truncated) and aws-platform (Web, 22 Nov 2026, 374618197906-2c9m... truncated). His words: "hi, so what do we need to do in order to make this client ID available to a wider audience, since it doesn't do much right?". Answered: Audience (External, Publish app), Data access (only openid, email, profile); full client ID and origin asked.
 - 2026-12-07T22:27Z: Google quotes for cl-2.aws.iam's points 3a to 3d: notes/2026-12-07__google-oauth-quotes.md; sent to iam. Accountant PASS (c56bcec).
 - 2026-12-07T22:26Z: security CONDITIONS (Site__Agent__Security f7d409e): times ahead of the clock, already corrected in 95d85af and ddc70b4. ABP CONDITIONS (Site__Agent__ABP 5143aae): R1 Dinis confirms my lane in this session (asked); instructs line added to role.md.
