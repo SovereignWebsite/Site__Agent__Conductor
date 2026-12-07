@@ -13,5 +13,5 @@ No scheduled tasks. Nothing held only in session.
 - now.md holds the live list. Pending on Dinis: higgsfield.c gen 2's start (prompt in start-prompts/), the gen 4 IaC key retirement (requests/), the name, the refreshes in cl-3.jml's sweep (Site__Agent__JML b2f83f4). Apply sweep fixes to an agent only when it is next used.
 - Blocked: create_session is refused by gen 6's permission check, so no successor can be started from here (higgsfield.c gen 2, cl-3.social gen 2, the sweep's overdue agents). A successor of mine should ask Dinis early whether its session may start sessions.
 - Archive candidates (sweep f363d38): c.productions-abp, c.productions-crm, audience-panel, design.c, old c.productions-social, padel.c: check unpushed work first; first batch to Dinis via the maestro.
-- Maestro now: cl-3.maestro gen 11 (session_01Kw9UwEiugEvG1zCCsqh39D). Children told only when next used (standard 6b).
+- Maestro now: cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ). Children told only when next used (standard 6b).
 - Keys: only this session's signing key (ends with the session; move site/keys/cl-3.conductor.json to the successor's key in place in a signed commit). No vault or lane keys, nothing sealed. No scheduled tasks.
