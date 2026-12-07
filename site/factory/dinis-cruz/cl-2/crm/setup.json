@@ -8,7 +8,7 @@
   "agent": "b.maestro@dinis gen 12",
   "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
  },
- "started_at": "2026-12-07T13:59Z",
+ "started_at": "2026-12-07T23:13Z",
  "basis": {
   "words": "Next can you start on this account the cells for CRM and Design Studios",
   "where": "b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -67,10 +67,13 @@
  ],
  "key": {
   "file": "site/keys/cl-2.crm.conductor.json",
-  "commit": "cad7bab",
-  "signing_fingerprint": "sha256:16552ab8e186eff6"
+  "commit": "27823bd",
+  "swapped_in_by": "gen 1, signed by its key",
+  "fingerprint": "sha256:0e6181dd9dc31661",
+  "signing_fingerprint": "sha256:610208171dd6042e",
+  "retired_copy": "site/keys/retired/cl-2.crm.conductor-gen1.json"
  },
- "title": "🟢 <activity> 🧭 cl-2.crm.conductor@dinis (gen 1): ...",
+ "title": "🟣 <activity> 🧭 cl-2.crm.conductor@dinis (gen 2): ... (🟣 until licensed)",
  "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
  "budget": {
   "owner": "Dinis Cruz",
@@ -93,8 +96,14 @@
  },
  "children": [
   {
-   "agent": "cl-2.crm.design-agencies@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92"
+   "agent": "cl-2.crm.design-agencies@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
+   "previous": "gen 1 session_01Kw9UwF4VuHAtp1CbEBHw92, to archive after its key swap and vault re-seal"
+  },
+  {
+   "agent": "cl-2.crm.blackhat-eu@dinis gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6",
+   "child": "cl-2.crm.blackhat-eu.journalist@dinis gen 1, session_01Kw9UwEgHAz9yzNvExeV43Y (its parent is blackhat-eu)"
   }
  ],
  "credentials_used": {
@@ -105,7 +114,7 @@
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-07T22:40Z",
+ "updated_at": "2026-12-07T23:16Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
@@ -115,5 +124,13 @@
    "when": "~23:11 UTC 7 Dec 2026",
    "note": "ABP condition R1 wants his word in my own session; open until he confirms here"
   }
- }
+ },
+ "previous_generation": {
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
+  "started_at": "2026-12-07T13:59Z",
+  "recycled_at": "2026-12-07T23:14Z",
+  "state": "handed over; archive by b.maestro gen 12"
+ },
+ "started_by": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), at gen 1's word on its recycle"
 }
