@@ -18,7 +18,7 @@
     "session": "https://claude.ai/code/session_01Kw9UwDSmHWzv1gbh47MUDR"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "Dinis Cruz; cl-3.maestro@dinis gen 9 (session_01Kw9UwCgmdRexWwkimB3Jqt, from 23:57 UTC 6 Dec) by send_message",
+  "reports_to": "Dinis Cruz; cl-3.maestro@dinis gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i, from 00:13 UTC 7 Dec) by send_message",
   "key": {
     "file": "site/keys/cl-3.conductor.json",
     "commit": "441c12b",
@@ -54,7 +54,7 @@
     "mark": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-06T23:58Z",
+  "updated": "2026-12-07T00:14Z",
   "children": {
     "factory.c": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
     "c.productions": "session_01Kw9UwFKKcjpnjowyxD9JQD",
@@ -66,10 +66,10 @@
   },
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/322d4cb/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license.json",
   "maestro_now": {
-    "agent": "cl-3.maestro@dinis (gen 9)",
-    "session": "https://claude.ai/code/session_01Kw9UwCgmdRexWwkimB3Jqt",
-    "from": "2026-12-06T23:57Z",
-    "key": "site/keys/cl-3.maestro.json (cl-3.maestro-9, 0a1c6c4)",
-    "note": "gens 7 and 8 before it; gen 6 started this session"
+    "agent": "cl-3.maestro@dinis (gen 10)",
+    "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i",
+    "from": "2026-12-07T00:13Z",
+    "key": "cl-3.maestro-10",
+    "note": "gens 7 to 9 before it; gen 6 started this session"
   }
 }

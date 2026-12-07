@@ -33,4 +33,5 @@ Cost: model Opus (claude-opus-5-5); context ~222k and cost_usd 4.71 (get_session
   - Off dev: studio-manager, ssc. higgsfield.c has no dev revision pinned.
   - Unpushed work to save before any archive: c.productions-abp, -crm, audience-panel, design.c, old c.productions-social, padel.c.
   - My own unpushed flag: a stale local `dev` branch from the container's first clone (50 other agents' commits since replaced on origin); everything of mine is on origin dev.
-- Maestro: cl-3.maestro gen 9 from ~23:57 UTC (session_01Kw9UwCgmdRexWwkimB3Jqt; gen 8 from ~22:26, gen 7 from ~20:13). Children hear it only in their next real message (one line, per 6b).
+- Maestro: cl-3.maestro gen 10 from ~00:13 UTC 7 Dec (session_01Kw9UwDpAQaiCZd1nBPoy9i; gens 7 to 9 before it).
+- cl-3.social: carousel v3 and 9 reposts are Buffer drafts only (Site__Platform__Instagram 7426ecd); Counsel or Dinis's own clearance put to him by cl-3.maestro gen 10. A Counsel agent would be a first start: needs Dinis's yes here. Children hear it only in their next real message (one line, per 6b).
