@@ -5,8 +5,8 @@
   "generation": 1,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro@dinis gen 9",
-    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+    "agent": "b.maestro@dinis gen 10 (gen 9 archived)",
+    "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn"
   },
   "started_at": "2026-12-07T13:44Z",
   "basis": {
@@ -67,7 +67,7 @@
   "wake": "none scheduled",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "configured claude-fable-5-2, served claude-opus-5-5 (switched by Dinis, 7 Dec ~13:58 UTC)",
+    "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",
     "paid_tools": "none",
     "sg_send": "not used",
     "quote_rule": "quote in my session (what, how much, who pays) before any paid run, new session or outreach; Dinis's yes first",
@@ -91,9 +91,10 @@
       "security": "3f8ca5c (pass)",
       "accountant": "17b1b17 (pass)"
     },
-    "check": "before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if issued and halt is null"
+    "check": "before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if issued and halt is null",
+    "published": "site/factory/dinis-cruz/cl-2/aws/licence.json"
   },
-  "updated_at": "2026-12-07T14:08Z",
+  "updated_at": "2026-12-07T14:59Z",
   "credentials_used": {
     "used": [
       "GitHub (session git proxy)",

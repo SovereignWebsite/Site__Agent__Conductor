@@ -9,7 +9,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
   "started": "2026-12-07T13:44Z",
   "started_by": "b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f), at Dinis's word of 7 Dec 2026 ~13:50 UTC in b.maestro gen 8's session (session_01Kw9UwBLaAkyhiYEymyyF1i): \"ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment\"",
-  "reports_to": "b.maestro (SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-b/)",
+  "reports_to": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn); gen 9 archived",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "where": "site/keys/cl-2.aws.conductor.json (this repository, 3e731da, added alone)",
@@ -68,13 +68,10 @@
     "since": "2026-12-07T14:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:52Z",
+  "updated": "2026-12-07T14:59Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
-    "model": {
-      "configured": "claude-fable-5-2",
-      "served": "claude-opus-5-5 (switched by Dinis with /model, 7 Dec 2026 ~13:58 UTC)"
-    },
+    "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",
     "wake": "none scheduled: I act on Dinis's words in this session and on messages",
     "paid_tools": "none",
     "quote_rule": "a cost quote to Dinis before starting any further cell agent (cl-2.accountant guidance, 7 Dec)",
@@ -83,7 +80,8 @@
   },
   "licence": {
     "file": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json",
-    "state": "issued 2026-12-07T14:09Z, valid until the end of gen 1"
+    "state": "issued 2026-12-07T14:09Z, valid until the end of gen 1",
+    "published": "licence.json in this area (copy of https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json)"
   },
   "setup": "setup.json",
   "senior_agents_in_cell": {
