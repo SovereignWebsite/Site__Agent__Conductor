@@ -78,7 +78,7 @@
   "recycle": {
     "mark": 375000,
     "recycle_by": 375000,
-    "handover_file": "restart.md (written by ~330k)",
+    "handover_file": "restart.md (at 380k, Site__Agent__Maestro ce8cae0)",
     "successor_started_by": "b.maestro"
   },
   "licence": {

@@ -8,7 +8,7 @@ Gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q, ♻️, takes no
 
 Open, in order:
 1. AgileCell__Platform__AWS: Dinis named it, the keeper (this conductor) and the design reviewer (design.b), and said "yes build it". Request: requests/agilecell-platform-aws.site.json, with b.factory (session_01Kw9UwBqEqrxrSBwvLEVJY6) to commit as IaC requests/2026-12-07__aws (or pass to cl-1.infra / cl-4.infra). When it exists: attach (push), seed cell.json with the cell's agents and senior agents, attach it for iam and dev, move the open list and the hand-back onto its board.
-2. cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): key 0f85739, area a97b086 (checked). Licence round: JML, security pass; accountant re-check pending; ABP waits on Dinis confirming its lane in its own session. Then PoC 0 to 8 from iam's brief (Site__Agent__AWS 8005646), reviews by cl-2.aws.iam and cl-2.security after each. PoC 1 needs a Google OAuth client ID Dinis makes; PoC 6 and 7 need his yes on the exact AWS call. Check its context; recycle at 250k to 300k.
+2. cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): key 0f85739, area a97b086 (checked). Licence round: JML, security pass; accountant re-check pending; ABP waits on Dinis confirming its lane in its own session. Then PoC 0 to 8 from iam's brief (Site__Agent__AWS 8005646), reviews by cl-2.aws.iam and cl-2.security after each. PoC 1 needs a Google OAuth client ID Dinis makes; PoC 6 and 7 need his yes on the exact AWS call. Check its context; recycle at 380k (ce8cae0).
 3. cl-2.aws.iam gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW): ♻️ ~237k, hand-over Site__Agent__AWS 31c8150. Gen 2 HELD until Dinis gives the word (for the Google sign-in design document). Then archive gen 1 after gen 2's checks.
 4. Rules taken this session (role.md): senior cross-cutting agents brought into the cell, never copied (Dinis; maestro level a2140d0); never Claude's memory; no model names in pushed files; account B every-prompt lines in every brief; quote before any new session; cost line in now.md.
 5. Waiting on Dinis: ABP confirmation in dev's session; OAuth client ID (at PoC 1); iam gen 2 word.
@@ -19,7 +19,7 @@ Open, in order:
 3. Read cl-8's area only as far as needed (site/factory/dinis-cruz/cl-8/aws/): the top hand-over in now.md and restart.md. now.md there is 68 KB: use grep, do not read it whole.
 4. Clone Site__Agent__AWS dev (--depth 1) and read each agent's now.md top: site/factory/dinis-cruz/cl-8/{iam,security,lambda}/ and account-b/broker/; cl-2 agents, once started, are under site/factory/dinis-cruz/cl-2/.
 5. Tell b.maestro your session id, key commit and encryption fingerprint by send_message.
-6. Check your context (get_session) at every turn start: recycle at 375k. Check each child too.
+6. Check your context (get_session) at every turn start: ♻️ and hand-over at 380k (ce8cae0). Check each child too (380k).
 7. `bash tools/check.sh` before each push (on 7 Dec it stops red at link previews on the root site/index.html, which is not ours); push to dev only.
 
 Budget mode on account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; start no agent until Dinis names it.

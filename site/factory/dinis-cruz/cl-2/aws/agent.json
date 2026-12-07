@@ -67,7 +67,7 @@
     "who": "b.factory (commit); Dinis (client ID)",
     "since": "2026-12-07T14:50Z"
   },
-  "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
+  "recycle": "♻️ and hand-over in restart.md at 380k (Dinis, 7 Dec ~15:16 UTC, Site__Agent__Maestro ce8cae0)",
   "updated": "2026-12-07T15:06Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
@@ -76,7 +76,7 @@
     "paid_tools": "none",
     "quote_rule": "a cost quote to Dinis before starting any further cell agent (cl-2.accountant guidance, 7 Dec)",
     "cost_line": "now.md: Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N",
-    "recycle": "375k tokens, hand-over in restart.md"
+    "recycle": "380k tokens, hand-over in restart.md"
   },
   "licence": "LICENSED gen 2, 2026-12-07T15:12Z by cl-2.licence-to-operate gen 3 (Site__Agent__Licence-to-Operate 0059ad3); reviews JML 2e96995, ABP 9526f27, Security 8a7f831, Accountant a328b00. Copy: licence/licence.json. Gen 1's: licence/gen1/licence.json (expired, 2c7c547).",
   "setup": "setup.json",
