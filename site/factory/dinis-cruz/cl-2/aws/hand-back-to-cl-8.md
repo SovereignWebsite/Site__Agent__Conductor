@@ -13,4 +13,6 @@ Kept by cl-2.aws.conductor@dinis (gen 1, https://claude.ai/code/session_01Kw9UwD
 - cl-8.aws.conductor gen 8's own hand-over to gen 9 at the top of ../../cl-8/aws/now.md.
 
 ## What cl-2 holds that returns to cl-8
-Nothing yet. Each cl-2 agent, piece of work, commit and open question will be listed here as it starts, with where it lives and how cl-8 picks it up.
+- cl-2.aws.iam@dinis gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW), started 2026-12-07 at Dinis's word: area Site__Agent__AWS site/factory/dinis-cruz/cl-2/iam/; it reads cl-8.aws.iam's area and edits none of it; its now.md keeps its own hand-back section for cl-8.aws.iam.
+
+Each further cl-2 agent, piece of work, commit and open question will be listed here as it starts, with where it lives and how cl-8 picks it up.

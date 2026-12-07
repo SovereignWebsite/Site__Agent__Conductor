@@ -19,7 +19,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/aws/ (push)",
     "work": [
-      "SovereignWebsite/Site__Agent__AWS dev: read by git clone --depth 1; not attached for push yet",
+      "SovereignWebsite/Site__Agent__AWS dev: attached with push at Dinis's word (2026-12-07T13:50Z), cloned at /home/user/site__agent__aws",
       "SovereignWebsite/Site__Platform__AWS dev: not yet read; attach to push only when there is something to push",
       "SovereignWebsite/Site__Platform__AWS__Roles dev: not yet read"
     ],
@@ -27,7 +27,8 @@
       "SovereignWebsite/Site__Agent__Maestro dev (b.maestro's area, cl-8's brief)",
       "SovereignWebsite/AgileCell__Video__AWS-Debrief-01: not yet read"
     ],
-    "refusals": "none"
+    "refusals": "none",
+    "cell": "none exists: no AgileCell repository for the AWS platform cell is in the repository list (only AgileCell__Video__AWS-Debrief-01, a video cell). cl-8's records had AgileCell__Platform__AWS as not created. Asked Dinis for the name and who creates it."
   },
   "twin": {
     "agent": "cl-8.aws.conductor@dinis (files: cl-8.conductor.aws), gen 8, session_015gaHdaHq72uQvRe1upoUy7",
@@ -35,14 +36,26 @@
     "state": "on hold on cl-8 (weekly limit) until Tue 8 Dec 2026 13:00 UTC, as b.maestro states",
     "hand_back": "hand-back-to-cl-8.md"
   },
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-2.aws.iam@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDZnU7jQp73fWupvaW",
+      "role": "IAM and identity, twin of cl-8.aws.iam; first work: Dinis's question on Google OAuth on the client",
+      "brief": "briefs/cl-2.aws.iam.md (f4dd657)",
+      "started": "2026-12-07T13:49Z",
+      "started_by": "cl-2.aws.conductor gen 1, at Dinis's word in my session",
+      "repos": "Site__Agent__AWS dev (source at creation), area site/factory/dinis-cruz/cl-2/iam/",
+      "state": "setting up; key, area and first message not yet checked by me"
+    }
+  ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
-  "state": "set up; no cell agents started; idle until Dinis names which agents to start",
+  "state": "cl-2.aws.iam gen 1 started and setting up",
   "waiting_on": {
-    "what": "which cell agents (iam, security, lambda) to start on cl-2, if any",
+    "what": "the AWS cell's AgileCell repository: its name and who creates it",
     "who": "Dinis Cruz, in this session",
-    "since": "2026-12-07T13:46Z"
+    "since": "2026-12-07T13:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T13:46Z"
+  "updated": "2026-12-07T13:50Z"
 }
