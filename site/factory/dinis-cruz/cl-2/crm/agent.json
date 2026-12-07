@@ -57,7 +57,7 @@
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
-  "licence_to_operate": "Account B is setting up its reviewers (one session per role); I stay 🟣 until licensed unless Dinis says otherwise.",
+  "licence_to_operate": "Account B's reviewers run the round; I stay 🟣 until licensed unless Dinis says otherwise. Accountant: conditions (Site__Agent__Accountant c8c9ae1), met in this commit.",
   "state": "onboarding: key published, area set up; cl-2.crm.design-agencies gen 1 started, onboarding; asked Dinis which CRM bugs and flows come first",
   "waiting_on": [
     {
@@ -72,5 +72,16 @@
     }
   ],
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:01Z"
+  "updated": "2026-12-07T14:04Z",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": {
+      "configured": "claude-opus-5-5",
+      "served": "claude-opus-5-5 (get_session 14:03 UTC)"
+    },
+    "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
+    "paid_tools": "none",
+    "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",
+    "cost_line": "now.md"
+  }
 }

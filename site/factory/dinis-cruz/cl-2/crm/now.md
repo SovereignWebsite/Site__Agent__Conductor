@@ -1,5 +1,11 @@
 # cl-2.crm.conductor@dinis: now
 
+Cost: 1.71 USD, 150366 tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today: 3 before this one.
+
+## 7 Dec 2026, 14:04 UTC: Licence to Operate, accountant
+
+- cl-2.accountant gen 1: conditions (Site__Agent__Accountant c8c9ae1): a cost line here, and a budget block. Both added in this commit (agent.json `budget`). Quote rule: no further cell agent without a quote here first.
+
 ## 7 Dec 2026, 14:02 UTC: child started, question to Dinis
 
 - Started cl-2.crm.design-agencies gen 1 at 14:01 UTC: https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92 (source Site__Agent__CRM dev). It joins, then asks Dinis in its own session what account B's part is.
