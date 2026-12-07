@@ -1,5 +1,7 @@
 # cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
 
+- **03:58 UTC, 7 Dec (cl-4.maestro relays Dinis ~03:57 UTC in its session, verbatim):** "can you go to town? ... put this into the services factory as a top priority, and let's really push hard what we can do here in terms of this session and the team, and then literally get them firing up every hour, and then working on in collaboration with this for the black hat session." Done: F-0021 top priority; pipeline marks the board and serves it first; critic checks F-0021 first. Not done: an hourly wake into this session. It is a scheduled task asked through a relay, and this session is past 250k (♻️), so I asked Dinis here; gen 3 sets it on his word.
+
 - **03:24 UTC, 7 Dec (pipeline):** first Signers runs: F-0013, F-0014, F-0015 green; F-0012 red (run 47741818573): refuses 522cba4 and a0da4ea (container key, SIGNING.md) and 26046ba (pipeline's key, but published in the same commit as a README edit, not alone). Ways out offered by the check: key in IaC team/keys.json (fixes 26046ba only) or an owner override in a commit message in Dinis's words. Put to Dinis. Board 856c857.
 
 - **03:23 UTC, 7 Dec (Workshop):** makers started 03:21 UTC at Dinis's word in the delivery manager's session: F-0021 cl-4.workshop.blackhat (session_015gaHdbnWYCNtjPSJZ4zp6u), F-0022 composer (session_015gaHdbfFEWQj7pmNmXY6z4), F-0023 padel (session_015gaHdcHPcP1GgEx6XSkTBx). Dinis wants one ping per delivery, when v1 is fully done.
