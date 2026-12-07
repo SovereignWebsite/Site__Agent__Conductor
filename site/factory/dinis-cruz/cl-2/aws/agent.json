@@ -68,7 +68,7 @@
     "since": "2026-12-07T14:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T15:20Z",
+  "updated": "2026-12-07T15:06Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",

@@ -2,16 +2,16 @@
 
 Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv. Gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q (♻️, archived by b.maestro).
 
-## State (2026-12-07T15:20Z): gen 2 taking over
+## State (2026-12-07T15:03Z): gen 2 taking over
 Key published (2b9e4b0 alone under the full agent id, since gen 1's key was already superseded and could not sign an in-place swap; 5c1af02 moved it to site/keys/cl-2.aws.conductor.json and gen 1's to retired/). Encryption fingerprint sha256:78b2a4004f112ecd, signing sha256:9e4bd81e4ef9bfef. Next: Licence to Operate round (issuer cl-2.licence-to-operate gen 3), then the open list in restart.md. No children started by me; dev gen 1 and iam gen 1 carry over from gen 1.
 
-Children (15:10Z): cl-2.aws.dev gen 1 ~218k, all four licence reviews pass, waiting on its issuer; told I am its conductor now. cl-2.aws.iam gen 1 ♻️ ~275k, idle, gen 2 held for Dinis's word. AgileCell__Platform__AWS: not yet created (list_repos 15:10Z); request with b.factory stands.
+Children (15:04Z): cl-2.aws.dev gen 1 ~218k, all four licence reviews pass, waiting on its issuer; told I am its conductor now. cl-2.aws.iam gen 1 ♻️ ~275k, idle, gen 2 held for Dinis's word. AgileCell__Platform__AWS: not yet created (list_repos 15:04Z); request with b.factory stands.
 Dev (15:04Z, its report): all four licence reviews pass (JML 660fab2, security 7c5cbe9, accountant f757d33, ABP d09ce7a); Dinis confirmed its lane in its session at 15:02 UTC (Site__Agent__AWS 7eb4541), as dev and gen 1 report; waiting on issuer gen 3; PoC 0 next once licensed, hand-over at 250k. Gen 1 told it needs to sign nothing and may go ⚫.
 15:06Z (issuer gen 3): my round is open with cl-2.jml, cl-2.abp, cl-2.security gen 3 and cl-2.accountant; gen 1's licence recorded expired (Site__Agent__Licence-to-Operate 2c7c547). I answer reviewers' conditions in this area.
 15:06Z (b.maestro gen 10): cl-2.aws.dev gen 1 LICENSED (Site__Agent__Licence-to-Operate c07444e). b.maestro recycling: gen 11 is session_01Kw9UwDes48qdb4264DkdMb; I report there now.
 Messages sent: b.maestro gen 10 (key, fingerprints), gen 1 (checked in), cl-2.licence-to-operate gen 3 (round asked), dev (new conductor).
 
-Cost: context ~60k of 1M (get_session 15:10Z); paid tools: none
+Cost: 2.41 USD, 161218 tokens of context (get_session, 15:06 UTC); paid tools: none; pushes today: 7
 
 
 ## Gen 1's record (session_01Kw9UwDvYsf1PP8JsS9Rx9Q), kept below
