@@ -31,18 +31,46 @@
     "refusals": "none"
   },
   "twins": [
-    {"agent": "cl-4.conductor.crm@dinis", "area": "site/factory/dinis-cruz/cl-4/conductor.crm/", "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB"},
-    {"agent": "cl-8.crm.conductor@dinis (files: cl-8.conductor.crm)", "area": "site/factory/dinis-cruz/cl-8/crm/", "state": "on hold"}
+    {
+      "agent": "cl-4.conductor.crm@dinis",
+      "area": "site/factory/dinis-cruz/cl-4/conductor.crm/",
+      "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB"
+    },
+    {
+      "agent": "cl-8.crm.conductor@dinis (files: cl-8.conductor.crm)",
+      "area": "site/factory/dinis-cruz/cl-8/crm/",
+      "state": "on hold"
+    }
   ],
   "alongside": "I work alongside cl-4's CRM and design agencies cells, never on a claim, branch, key name or request they hold. cl-2 agents use cl-2 names and cl-2 areas.",
-  "cell": [],
+  "cell": [
+    {
+      "agent": "cl-2.crm.design-agencies@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92",
+      "role": "lead of the design studios (design agencies) cell on account B, twin of cl-4.crm.design-agencies and cl-3.crm.design-agencies",
+      "start_prompt": "Site__Agent__Maestro dc60772, site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.design-agencies.md",
+      "started": "2026-12-07T14:01Z",
+      "started_by": "cl-2.crm.conductor gen 1, at Dinis's word in b.maestro gen 9's session (~13:56 UTC)",
+      "repos": "Site__Agent__CRM dev (source at creation), area site/factory/dinis-cruz/cl-2/design-agencies/; work AgileCell__CRM__Design-Agencies dev",
+      "state": "onboarding"
+    }
+  ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
   "licence_to_operate": "Account B is setting up its reviewers (one session per role); I stay 🟣 until licensed unless Dinis says otherwise.",
-  "state": "onboarding: key published, area set up; starting cl-2.crm.design-agencies gen 1",
+  "state": "onboarding: key published, area set up; cl-2.crm.design-agencies gen 1 started, onboarding; asked Dinis which CRM bugs and flows come first",
   "waiting_on": [
-    {"what": "which CRM bugs and flows come first", "who": "Dinis Cruz, in this session", "since": "2026-12-07T14:03Z"},
-    {"what": "Licence to Operate round", "who": "account B's reviewers", "since": "2026-12-07T14:03Z"}
+    {
+      "what": "which CRM bugs and flows come first",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-07T14:01Z"
+    },
+    {
+      "what": "Licence to Operate round",
+      "who": "account B's reviewers",
+      "since": "2026-12-07T14:01Z"
+    }
   ],
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:03Z"
+  "updated": "2026-12-07T14:01Z"
 }
