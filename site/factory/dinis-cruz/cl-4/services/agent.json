@@ -58,7 +58,7 @@
       "since": "2026-12-06T14:18Z"
     }
   ],
-  "updated": "2026-12-07T04:03Z",
+  "updated": "2026-12-07T04:13Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
@@ -85,5 +85,24 @@
     "cron": "18 * * * *",
     "set_by": "cl-4.maestro gen 4 at Dinis's ~03:57 UTC 7 Dec word",
     "until": "F-0021 sign-off"
+  },
+  "f0021_team": {
+    "started_by_me": {
+      "cl-4.production-office.creative-director": "session_015gaHddK7aJidQ5ihX7JLTD",
+      "cl-4.production-office.audience-panel": "session_015gaHdcxpgZJZoGz5RfhpX5",
+      "cl-4.workshop.researcher": "session_015gaHddHAzwmCYBoWpSZvGA",
+      "cl-4.workshop.copywriter": "session_015gaHda8M6X5JB8vBFNKUmw",
+      "cl-4.workshop.journalist": "session_015gaHdcn3Hm6AwJkywJr5xH",
+      "cl-4.workshop.factory-viz": "session_015gaHdepqmjWDAajN32SMoU",
+      "cl-4.workshop.editor": "session_015gaHdaAhE2jDMjQbt41Hid",
+      "cl-4.workshop.suno": "session_015gaHdbFNHgfvXnFWGby3Fm",
+      "cl-4.workshop.higgsfield": "session_015gaHdauhc7KS23ph83mycQ",
+      "cl-4.workshop.elevenlabs": "session_015gaHdaU8ToayaQgzy7RGGZ",
+      "cl-4.webgl": "session_015gaHddhGL7qv4Tav26jksy"
+    },
+    "lead": "cl-4.workshop.delivery-manager gen 2 session_015gaHdb5H4g8pa5QywZ5Wrd",
+    "maker": "cl-4.workshop.blackhat gen 2 session_015gaHddRwLkchJqti4gdF29",
+    "brief": "f-0021-team-brief.md",
+    "deadline": "2026-12-07T08:00Z"
   }
 }
