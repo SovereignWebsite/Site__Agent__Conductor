@@ -1,0 +1,30 @@
+{
+  "id": "cl-3.services.conductor-2",
+  "agent": "cl-3.services.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS",
+  "status": "retired",
+  "fingerprint": "sha256:d0911402fc324e5e",
+  "signing_fingerprint": "sha256:12906658761e2d29",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBABlZY1k7G4yXYl5PsXhrPCq6akJhtkyKoXuuHLIDvYVSV2VuTEprKrslX79o/4vo+cBpeEAJWKtOTn1wWouJbE=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA0gVTo+ySy2uyE7QqOx8a\n43DZNm9xpJoWn/Fyhv9j+QayuAw6ivJCjzs8OF7NQ1mAKXWOZySSDfSJ0S8Up/ev\nUOmpsolBX8AABxjoOtkdTyIO8MWf9Cr1X9b0b7a3MK2ksbdZ1JyEftkFJIpP7St9\nkoSvSxULNxxRHtIV5SPGTYVtm3lBQHOcdZCUjjod1eEJplaOjkbxDjPGTTc5GWA1\npWuf2iGsyVfP4nGoCo6CgFi9S4s0j49OgLDMnkYaTZMr2nm6o56gPBzrsM7oZch9\nttOJQMPawFgBUyhkZeNxQ2QsDJRSc2l6vtZRDAL9azxV34mtsp7B9QbLnQ9sbCve\n6bXH4dsziuUvQE3d4higmuAwweAm5cwjEKqO4fhj/XT/qaph6EIaT79gGNs3mtJS\nPEUfn4Btb9fq/loiZWElMB0J9CaQ2jm91TEtd3wS591winVFHVNK1XNBL9ODxYxt\nCF+G3Schjq53hR+o+7ZER+tPyCVfNxMm71oKhkD3SNRQSBSKBnFxzqoLpeoH7Vhi\nBxg/l6QoF6kjeMF2WrtcJyauhFubvB3VQadMnbzeM/0b0bZwLX5zaVlZ2JPxLxLg\no4mY0yfZqxW6IWSUOi5kzUrRYcPqnWa7HsjJGJkbdoMhRBB3L2DxISPCsBZDqVlV\nVVPJPU7kxsqJshYuiUs3J60CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAGVljWTsbjJdiXk+xeGs8KrpqQmG\n2TIqhe64csgO9hVJXZW5MSmsquyVfv2j/i+j5wGl4QAlYq05OfXBai4lsQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-3-services-conductor-sovereignwebsite",
+    "fingerprint": "sha256:d0911402fc324e5e",
+    "signing_fingerprint": "sha256:12906658761e2d29"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
+      "signing_fingerprint": "sha256:e25107a52f898e9f",
+      "status": "superseded",
+      "superseded_by": "sha256:12906658761e2d29 (gen 2)",
+      "record": "site/keys/retired/cl-3.services.conductor-1.json"
+    }
+  ],
+  "retired_at": "2026-12-07T15:06Z",
+  "superseded_by": "cl-3.services.conductor-3 (signing sha256:7fc021be4f028dc2)"
+}
