@@ -25,7 +25,7 @@
     "fingerprint": "sha256:75dabbe70ee037c6",
     "signing_fingerprint": "sha256:982d60f00f5303e8"
   },
-  "state": "setting up (gen 7): key published by gen 6 (4ad15ad); waiting on Dinis for four items (restart.md hand-over)",
+  "state": "set up (gen 7, 714b8a8), 🟡 🙋: key 4ad15ad; waiting on Dinis for four items (restart.md hand-over)",
   "waiting_on": [
     {
       "what": "confirmation of the name cl-3.conductor",
@@ -49,7 +49,7 @@
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
-  "title": "🟣 ▶️ 🧭 cl-3.conductor@dinis (gen 7)",
+  "title": "🟡 🙋 🧭 cl-3.conductor@dinis (gen 7)",
   "recycle": {
     "mark": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
