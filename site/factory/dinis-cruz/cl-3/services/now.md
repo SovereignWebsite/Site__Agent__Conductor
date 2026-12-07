@@ -8,7 +8,7 @@ Updated 2026-12-07T00:25Z. State: 🟡 🙋 🪪 gen 2 licensed with conditions 
 
 **Rule (Dinis ~21:52 UTC):** this conductor does no making work; all making goes to its agents.
 
-**Parent:** cl-3.maestro@dinis gen 10, https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i (key at Site__Agent__Maestro bedc14f; children to be told at next write); licence rounds for the twins go there.
+**Parent:** cl-3.maestro@dinis gen 11, https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D (started by gen 10, checked by get_session 01:12Z 7 Dec; key not yet published); licence rounds for the twins go there.
 
 **Key:** gen 2, id cl-3.services.conductor-2, signing sha256:12906658761e2d29, published in place by gen 1 (d684ab6); gen 1's under site/keys/retired/.
 

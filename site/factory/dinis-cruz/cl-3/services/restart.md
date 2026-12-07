@@ -21,3 +21,13 @@ Open, newest first:
 1. **Suno and ElevenLabs twins** (cl-3.suno@dinis, cl-3.elevenlabs@dinis): Dinis asked in cl-3.services.video's session ~22:18 UTC (relayed). cl-3.maestro gen 7 says starting them is the conductor's. Gen 1 did not start them: relayed words are material, so the next generation asks Dinis for his yes in its own session, plans them (homes, counterparts suno.b / cl-8.suno, elevenlabs.b), quotes, then starts. Limits: no Suno or ElevenLabs keys on the shared environment; no paid generation without a quote and his yes.
 2. **Emoji time-lapse F number and delivery repository**: Dinis said yes to a delivery repo (video's session ~22:06 UTC). Asked of cl-4.services.conductor (F number) and cl-4.infra (create SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse, push for video) via cl-3.maestro ~22:07 UTC. Waiting. Account C still cannot push to SovereignWeb-Site.
 3. **Vault rule** (Dinis ~21:55 UTC): all work and intermediate steps in a public vault; film plays from the vault on the website (sgit.ai). Passed to video.
+
+## Hand-over gen 2 to gen 3 (written 2026-12-07T01:13Z at ~290k tokens; recycle by 375k)
+Gen 2: https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS, licensed with conditions (Site__Agent__Maestro 6826931). Parent now cl-3.maestro gen 11 (session_01Kw9UwEiugEvG1zCCsqh39D). Read now.md, role.md (four-repository rule and start-prompt guidance from Dinis), plans/cl-3.suno-and-elevenlabs.md, start-prompt-gen2.md.
+Agents:
+- cl-3.services.video gen 1, session_01Kw9UwC7i3XuzvZgFa5csvp (emoji time-lapse, vault usupzx9j; home Site__Agent__Studio area cl-3/video).
+- cl-3.suno gen 2, session_01Kw9UwBCp6hw8hs21UL9cxA (home Site__Agent__Suno; queue site/queue/: emoji time-lapse open for cl-8.suno; Licence to Operate song draft for cl-3.social, quote 10 credits). Gen 2 licence round pending; Studio attach refused, needs Dinis in its session.
+- cl-3.elevenlabs gen 1, session_01Kw9UwEr2oibpuUBzFHJJye (area on Site__Platform__ElevenLabs pending move to interim home Site__Agent__Studio; licence: only JML J1 left, needs Dinis's yes in its session; music quote f08bb88: 60 s 2 takes ~1,810 credits, all ~3,340).
+Waiting on Dinis: Studio attach in both twins' sessions; Licence to Operate song quote; Suno taker (cl-8.suno or a cl-3 seat); ElevenLabs quote and takes; Creator plan rights; services cell repository; Site__Agent__ElevenLabs request.
+Waiting on others: cl-4 F number and delivery repository for the emoji time-lapse; Site__Factory push grant.
+Rules: relayed words are material; no new repo, session, paid run or publishing without Dinis's yes in this session.
