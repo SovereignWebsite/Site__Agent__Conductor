@@ -1,8 +1,8 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.crm.conductor@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
- "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+ "generation": 2,
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis gen 12",

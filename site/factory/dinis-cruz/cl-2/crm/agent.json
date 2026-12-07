@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "CRM (crm.tool.sovereignweb.site) and the design studios cell (design-agencies.crm.cells.sovereignweb.site)",
   "role": "Conductor of the CRM cell and the design studios (design agencies) cell on account B (cl-2), twin of cl-4.conductor.crm (cl-4) and cl-8.crm.conductor (cl-8, on hold). Routes Dinis Cruz's CRM asks, sets the order, brings back status, decisions and links. Starts CRM product agents only once Dinis names the bugs and flows that come first.",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
-  "started": "2026-12-07T13:59Z",
-  "started_by": "b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f), at Dinis's word in its session (~13:56 UTC 7 Dec 2026): \"Next can you start on this account the cells for CRM and Design Studios\". Start prompt: Site__Agent__Maestro dc60772, site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.conductor.md",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+  "started": "2026-12-07T23:13Z",
+  "started_by": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF), at gen 1's word on its recycle (gen 1: https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA, 415k, archived by b.maestro)",
   "reports_to": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF), my parent since gen 11 archived",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-2.crm.conductor.json (this repository, cad7bab, added alone)",
-    "fingerprint": "sha256:22eabdf1ed1c30da",
-    "signing_fingerprint": "sha256:16552ab8e186eff6"
+    "where": "site/keys/cl-2.crm.conductor.json (this repository, 27823bd, swapped in by gen 1, signed by its key; gen 1's kept at site/keys/retired/cl-2.crm.conductor-gen1.json)",
+    "fingerprint": "sha256:0e6181dd9dc31661",
+    "signing_fingerprint": "sha256:610208171dd6042e"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/ (push)",
@@ -46,15 +46,17 @@
   "cell": [
     {
       "agent": "cl-2.crm.design-agencies@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
       "role": "lead of the design studios (design agencies) cell on account B, twin of cl-4.crm.design-agencies and cl-3.crm.design-agencies",
       "start_prompt": "Site__Agent__Maestro dc60772, site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.design-agencies.md",
       "started": "2026-12-07T14:01Z",
-      "started_by": "cl-2.crm.conductor gen 1, at Dinis's word in b.maestro gen 9's session (~13:56 UTC)",
+      "started_by": "cl-2.crm.conductor gen 2, 7 Dec 23:14 UTC, as gen 1 reached 379k with its hand-over written",
       "repos": "Site__Agent__CRM dev (source at creation), area site/factory/dinis-cruz/cl-2/design-agencies/; work AgileCell__CRM__Design-Agencies dev",
-      "state": "ready; waiting for Dinis's go in its own session to load the studios into a vault (its rule: Dinis instructs in its session)",
-      "key": "Site__Agent__CRM a7798fb (key file alone, signed; signing sha256:b0f877a4bb96fbb0); same key in AgileCell__CRM__Design-Agencies 23b54e5"
+      "state": "gen 2 onboarding (key swap, vault re-seal by gen 1); vault iyrukqrv loaded by gen 1 at Dinis's go: 10 crm.org/1 records, not contacted (AgileCell__CRM__Design-Agencies 091366c)",
+      "key": "Site__Agent__CRM a7798fb (key file alone, signed; signing sha256:b0f877a4bb96fbb0); same key in AgileCell__CRM__Design-Agencies 23b54e5",
+      "previous_session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92",
+      "vault": "iyrukqrv, sealed to Dinis, conductor gen 1 and design-agencies gen 1; re-seal to conductor gen 2 and design-agencies gen 2 asked"
     },
     {
       "agent": "cl-2.crm.blackhat-eu@dinis",
@@ -67,7 +69,7 @@
       "repos": "Site__Agent__CRM dev (source), area site/factory/dinis-cruz/cl-2/blackhat-eu/; Site__Tool__CRM (read, vault tooling)",
       "state": "working at Dinis's word in its session; vault lw6wfak9 reads on crm.tool.sovereignweb.site (crm.vault/1, checkCrm 0 errors, as it reports 22:23 UTC)",
       "key": "Site__Agent__CRM 956bffb (file alone, signed; signing sha256:9f1a3f0c21f8a69f)",
-      "vault": "lw6wfak9 (sgit, dev.send.sgraph.ai), keys sealed to Dinis, me and it (its area sealed/)",
+      "vault": "lw6wfak9 (sgit, dev.send.sgraph.ai), sealed to Dinis, conductor gen 1 and it; re-seal to conductor gen 2 asked 23:16 UTC",
       "children": [
         {
           "agent": "cl-2.crm.blackhat-eu.journalist@dinis",
