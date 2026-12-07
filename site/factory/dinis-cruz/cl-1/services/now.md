@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-07 14:39Z
+- Dinis in this session (before 14:37Z): what he gives is public (except passwords); delivery sites use GitHub Pages addresses with HTTPS, no DNS entry each; deliveries and his questions to be managed on or via the website; clean up current deliveries into repositories, packaging the early mini deliveries together unless unique. Written into Site__Factory CLAUDE.md (369f649). F-0025: speakers named as in the public recording; open only the transcript and the form.
+- Relayed to cl-1.maestro for cl-1.infra, the router owners and cl-4.services.conductor.
+- Inventory: delivery repositories F-0012, F-0013, F-0014, F-0015, F-0021 exist, Pages off on all five (404). Mini deliveries on the Factory site: F-0002 infographics, F-0003 and F-0011 research briefings (PDF), F-0004 partner pitch pack. Earlier Dinis word (cl-4 role.md): leave F-0004, F-0005, F-0011 as they are; asked Dinis whether that still holds.
+- Proposal put to Dinis: answer his questions on the site with the signed-approval (browser key) workflow, as in the film cell's Review and approve, under F-0024.
+
 ## 2026-12-07 13:38Z
 - Yours to keep: consent to name the requester confirmed directly by cl-1.maestro, with Dinis's words verbatim (in drafts/yours-to-keep.md; Site__Agent__Maestro__Claude__1 7e6cb5d). Drafts now name him. Filing still waits on Dinis's yes here.
 
