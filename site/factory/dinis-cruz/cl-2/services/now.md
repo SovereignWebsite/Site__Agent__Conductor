@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-07 18:50Z (gen 2)
+- cl-2.jml withdrew J4 (Site__Agent__JML ac6efa5) under Site__Factory CLAUDE.md (369f649): names Dinis gives in his own session are public. b.maestro lifted the role-only ask; nothing changed back. My consent question to Dinis is withdrawn. Title 🟢 ⏳.
+
 ## 2026-12-07 18:47Z (gen 2)
 - cl-2.jml (385f7a8, J4), via b.maestro: the second instructor's first name is in titles and commits (824ebee) with no consent recorded. From now on titles, records and new commits use a role; history not rewritten. F-0028 titles and summaries changed (Site__Factory, this push); Dinis's words kept verbatim under the Factory's rule that what he gives in his own session is public. Asked Dinis here for consent; title 🟡 🙋.
 - Cost: 5.78 USD, 264k tokens of context (get_session, 18:47 UTC); paid tools: none.
