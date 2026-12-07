@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-07 14:52Z
+- cl-1.infra (IaC ab7a147, Org apply run 47844907895): created SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries (public, dev) and turned Pages on (GitHub Actions, no DNS) for it and for F-0012, F-0013, F-0014, F-0015, F-0021.
+- First-Deliveries: my key 63f28b0; F-0002, F-0003, F-0011 laid out by tools/assemble.mjs (the template's proof plus F-0011), built and checked by the template's tools, hub page and pages.yml (3811998); PNG card for F-0002 so the check passes in CI (d9f8b48). Results shown at Dinis's sign-off (template rule). Site__Factory b80a0be records the repository on the three requests.
+- Site__Factory Pages deploy for 010f2de failed on a GitHub artifact error (not the page); re-ran the failed job once.
+- The five other delivery repositories have Pages on but no deploy workflow, so still 404; they are cl-4's moves. Told cl-1.maestro to relay to cl-4.
+
 ## 2026-12-07 14:47Z
 - Dinis here, between 14:39Z and 14:40Z: "yes, combine them and turn Pages on" (F-0002, F-0003, F-0011 into one repository, proposed Site__Delivery__F-0002__First-Deliveries; Pages on for F-0012, F-0013, F-0014, F-0015, F-0021). Sent to cl-1.infra (session_018yvwtMzG8u34Fn6tu62bSV) to create the repository and turn Pages on. I prepare the combined contents (templates/delivery-site/examples/assemble.mjs) and push once the repository exists.
 - Dinis: "you should also have the main sites that I can use to navigate all this and start to see the factory in itself". Made the Deliveries page, https://sovereignweb-site.github.io/Site__Factory/deliveries/ (Site__Factory 010f2de, tools/deliveries.py from board.json), linked from Home: counts by phase, every question waiting on Dinis, every delivery with where to see it. Overlaps F-0024 deliverable 1 (cl-4's inventory); told cl-1.maestro to relay.

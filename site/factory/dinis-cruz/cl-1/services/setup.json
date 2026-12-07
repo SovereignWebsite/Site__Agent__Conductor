@@ -36,6 +36,14 @@
       "push_needed": true,
       "key_commit": "24304e6",
       "checked": "2026-12-07T13:32Z (pushes b2a2a35 signed with trailers)"
+    },
+    {
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+      "branch": "dev",
+      "role": "the first mini deliveries combined (F-0002, F-0003, F-0011)",
+      "access": "push (attached 14:43Z 7 Dec)",
+      "push_needed": true,
+      "key_commit": "63f28b0"
     }
   ],
   "planned_repositories": [
@@ -94,5 +102,5 @@
     "secrets_incidents": []
   },
   "children": [],
-  "updated_at": "2026-12-07T13:33Z"
+  "updated_at": "2026-12-07T14:52Z"
 }
