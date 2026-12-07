@@ -60,16 +60,16 @@
     },
     {
       "agent": "cl-2.crm.blackhat-eu@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
       "role": "Dinis's Black Hat Europe 2026 week: one vault mapping sessions, speakers, topics, his contacts and a draft message unique to each; starts with Tue 8 Dec",
       "start_prompt": "start-prompts/cl-2.crm.blackhat-eu.md (638de5e)",
       "started": "2026-12-07T15:55Z",
       "started_by": "cl-2.crm.conductor gen 1 at Dinis's word in my session (~15:53 UTC)",
       "repos": "Site__Agent__CRM dev (source), area site/factory/dinis-cruz/cl-2/blackhat-eu/; Site__Tool__CRM (read, vault tooling)",
-      "state": "working at Dinis's word in its session; vault lw6wfak9 reads on crm.tool.sovereignweb.site (crm.vault/1, checkCrm 0 errors, as it reports 22:23 UTC)",
+      "state": "gen 2 started 23:18 UTC, onboarding; becomes parent of the journalist",
       "key": "Site__Agent__CRM 956bffb (file alone, signed; signing sha256:9f1a3f0c21f8a69f)",
-      "vault": "lw6wfak9 (sgit, dev.send.sgraph.ai), sealed to Dinis, conductor gen 1 and it; re-seal to conductor gen 2 asked 23:16 UTC",
+      "vault": "lw6wfak9, sealed to Dinis, conductor gen 2 (d5bbdf2, opened by me) and gen 1; I seal it to gen 2 after its key swap",
       "children": [
         {
           "agent": "cl-2.crm.blackhat-eu.journalist@dinis",
@@ -79,7 +79,8 @@
           "start_prompt": "Site__Agent__CRM site/factory/dinis-cruz/cl-2/blackhat-eu/start-prompts/cl-2.crm.blackhat-eu.journalist.md (82e5dbe)",
           "quote": "about 5 to 15 USD per working session; no paid tools"
         }
-      ]
+      ],
+      "previous_session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6 (gen 1, ♻️ hand-over Site__Agent__CRM d5bbdf2; archive after key swap)"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
@@ -116,5 +117,11 @@
       "when": "~23:11 UTC 7 Dec 2026",
       "note": "ABP condition R1 wants his word in my own session; open until he confirms here"
     }
+  },
+  "licence_gen2": {
+    "security": "pass, Site__Agent__Security 181c607",
+    "jml": "pass, Site__Agent__JML 0d3caad",
+    "abp": "conditions: R1 only, Dinis's lane in my own session (Site__Agent__ABP 1748690)",
+    "accountant": "asked via the issuer"
   }
 }

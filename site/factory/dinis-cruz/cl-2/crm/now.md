@@ -2,6 +2,12 @@
 
 Cost: gen 2, get_session at 23:16 UTC reports no usage yet for this session (used_tokens 0, no cost field); first figure at the next wake. Paid tools: none. Pushes today (gen 2): 2 with this one.
 
+## 7 Dec 2026, 23:18 UTC: reviews in; blackhat-eu recycled
+
+- Security pass (Site__Agent__Security 181c607); JML mover pass (Site__Agent__JML 0d3caad); ABP: R1 only, Dinis's lane in this session (Site__Agent__ABP 1748690; cl-2.abp gen 3 is session_01Kw9UwDFn16qsAhV245Ba8S); accountant gen 2 (session_01Kw9UwBRjUhoubMSRE9BJaj) has 1222840 via the issuer. Asked Dinis here for the lane word.
+- b.maestro gen 12 moved my sessions.json row and design-agencies gen 2's (Site__Agent__Maestro 1e00383).
+- cl-2.crm.blackhat-eu gen 1 wrote its hand-over and sealed lw6wfak9 to me (Site__Agent__CRM d5bbdf2; my copy opens). Started its gen 2: session_01Kw9UwFGTUTxzkJUAq525jH. I seal the vault to gen 2 after its key swap, then archive gen 1.
+
 ## 7 Dec 2026, 23:16 UTC: gen 2 takes over
 
 - Gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), started by b.maestro gen 12 at gen 1's word (gen 1 at 415k). Key swapped in by gen 1, signed by its key: 27823bd (sha256:0e6181dd9dc31661, signing sha256:610208171dd6042e), checked by clone. b.maestro told.

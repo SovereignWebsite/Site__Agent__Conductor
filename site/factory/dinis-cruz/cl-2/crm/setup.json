@@ -101,9 +101,10 @@
    "previous": "gen 1 session_01Kw9UwF4VuHAtp1CbEBHw92, archived 7 Dec 23:17 UTC"
   },
   {
-   "agent": "cl-2.crm.blackhat-eu@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6",
-   "child": "cl-2.crm.blackhat-eu.journalist@dinis gen 1, session_01Kw9UwEgHAz9yzNvExeV43Y (its parent is blackhat-eu)"
+   "agent": "cl-2.crm.blackhat-eu@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
+   "child": "cl-2.crm.blackhat-eu.journalist@dinis gen 1, session_01Kw9UwEgHAz9yzNvExeV43Y (its parent is blackhat-eu)",
+   "previous": "gen 1 session_01Kw9UwCkV86N31ccGxYGbA6, archive after key swap"
   }
  ],
  "credentials_used": {
