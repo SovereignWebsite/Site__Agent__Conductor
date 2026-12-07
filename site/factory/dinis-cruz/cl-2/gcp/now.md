@@ -6,7 +6,7 @@ Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMb
 Key published (6cc22ec, site/keys/cl-2.gcp.json alone; encryption sha256:46533dda0a157472, signing sha256:6e897075a1462014). Area set up. First steps for the OAuth clients given to Dinis in this session.
 
 Open:
-1. OAuth clients: aws-platform-sign created by Dinis (project sovereign-web-platform, 7 Dec). Waits on Dinis: full client ID, its origin, publishing to production.
+1. OAuth clients: aws-platform-sign done (clients.json), origin the platform origin. Next: Branding fields, a privacy page on the platform site (cell work, via cl-2.aws.conductor), then Publish app.
 2. Domain: which name, and a quote before any purchase.
 3. Consent screen verification: after (1) and (2); needs a home page, a privacy policy page and the authorised domain verified in Search Console.
 4. Licence round open (issuer gen 3, 22:25Z): cl-2.jml, cl-2.abp, cl-2.security gen 4, cl-2.accountant asked. Until licensed, nothing beyond set-up and answering Dinis.
@@ -15,6 +15,7 @@ Open:
 Cost: not reported by get_session at 22:26 UTC (cost and context); paid tools: none; pushes today: 6
 
 ## Log
+- 2026-12-07T23:16Z: Dinis, in this session: "yes, your lane is approved"; client ID 374618197906-1r020e1s6eah5sf4msscvhqp28p716no.apps.googleusercontent.com, origin https://aws.platform.sovereignweb.site (option B, the platform origin); audience External, Testing, Publish app greyed until Branding is complete. clients.json added. Checked: https://aws.platform.sovereignweb.site/ 200; /privacy/ and /terms/ 404, so a privacy page is needed before Branding can name one.
 - 2026-12-07T23:12Z: cl-2.abp relayed Dinis's words typed in its session ~23:11 UTC: "yes, you lane is approved". Recorded in setup.json basis as relayed; R1 open until he confirms in this session.
 - 2026-12-07T23:04Z: Dinis, in this session, screenshot of Google Auth Platform > Clients, project sovereign-web-platform: aws-platform-sign (Web, created 7 Dec 2026, client ID 374618197906-1r02... truncated) and aws-platform (Web, 22 Nov 2026, 374618197906-2c9m... truncated). His words: "hi, so what do we need to do in order to make this client ID available to a wider audience, since it doesn't do much right?". Answered: Audience (External, Publish app), Data access (only openid, email, profile); full client ID and origin asked.
 - 2026-12-07T22:27Z: Google quotes for cl-2.aws.iam's points 3a to 3d: notes/2026-12-07__google-oauth-quotes.md; sent to iam. Accountant PASS (c56bcec).

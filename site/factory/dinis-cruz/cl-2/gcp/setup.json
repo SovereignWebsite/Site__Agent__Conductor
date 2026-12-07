@@ -14,10 +14,10 @@
     "where": "b.maestro gen 11's session",
     "when": "7 Dec 2026 ~22:22 UTC (as b.maestro records it)",
     "lane_confirmation": {
-      "words": "\"yes, you lane is approved\"",
-      "where": "cl-2.abp gen 2's session (session_01Kw9UwBY5y6pybvG4co7kVB), relayed verbatim by cl-2.abp to this session",
-      "when": "7 Dec 2026 ~23:11 UTC (as cl-2.abp records it)",
-      "status": "relayed; ABP R1 asks for his word in this session, so it stays open until he confirms here"
+      "words": "\"yes, your lane is approved\"",
+      "where": "this session (Dinis typed it here); earlier relayed by cl-2.abp from its session (~23:11 UTC: \"yes, you lane is approved\")",
+      "when": "7 Dec 2026 23:16 UTC (date -u at recording)",
+      "status": "confirmed in this session"
     }
   },
   "start_prompt": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.gcp.md (7e53321)",
@@ -72,6 +72,6 @@
     "successor_started_by": "b.maestro"
   },
   "role_file": "role.md",
-  "updated_at": "2026-12-07T23:12Z",
+  "updated_at": "2026-12-07T23:16Z",
   "wake": "none"
 }
