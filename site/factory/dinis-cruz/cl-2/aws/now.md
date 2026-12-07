@@ -1,6 +1,14 @@
-# Now: cl-2.aws.conductor@dinis (gen 1)
+# Now: cl-2.aws.conductor@dinis (gen 2)
 
-Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q.
+Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv. Gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q (♻️, archived by b.maestro).
+
+## State (2026-12-07T15:20Z): gen 2 taking over
+Key published (2b9e4b0 alone under the full agent id, since gen 1's key was already superseded and could not sign an in-place swap; 5c1af02 moved it to site/keys/cl-2.aws.conductor.json and gen 1's to retired/). Encryption fingerprint sha256:78b2a4004f112ecd, signing sha256:9e4bd81e4ef9bfef. Next: Licence to Operate round (issuer cl-2.licence-to-operate gen 3), then the open list in restart.md. No children started by me; dev gen 1 and iam gen 1 carry over from gen 1.
+
+Cost: (to be read from get_session); paid tools: none
+
+
+## Gen 1's record (session_01Kw9UwDvYsf1PP8JsS9Rx9Q), kept below
 
 ## State (2026-12-07T13:46Z): title 🟡 🙋 🧭 cl-2.aws.conductor@dinis (gen 1)
 Set up. No cell agents started. Waiting on Dinis, in this session, to name which agents (iam, security, lambda) to start on cl-2, if any. Budget mode: no broadcasts; no AWS spend, deploy or account change without his yes.

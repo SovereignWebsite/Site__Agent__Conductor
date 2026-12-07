@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "AWS Platform (aws.platform.sovereignweb.site)",
   "role": "Conductor of the AWS agile cell on account B (cl-2), twin of cl-8.aws.conductor while cl-8 is on hold (until Tue 8 Dec 2026 13:00 UTC). Routes Dinis Cruz's AWS asks to the cell, sets the order, brings back status, decisions and links. Starts cell agents only once Dinis names which, in this session.",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
-  "started": "2026-12-07T13:44Z",
-  "started_by": "b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f), at Dinis's word of 7 Dec 2026 ~13:50 UTC in b.maestro gen 8's session (session_01Kw9UwBLaAkyhiYEymyyF1i): \"ok, can you start that AWS Agile cell here, since cl-8 is maxed out at the moment\"",
-  "reports_to": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn); gen 9 archived",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
+  "started": "2026-12-07T15:02Z",
+  "started_by": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn), taking over from gen 1 at its recycle point",
+  "reports_to": "b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-2.aws.conductor.json (this repository, 3e731da, added alone)",
-    "fingerprint": "sha256:2c10a5517a04d374",
-    "signing_fingerprint": "sha256:fcfa7c6e41275665"
+    "where": "site/keys/cl-2.aws.conductor.json (this repository: published alone as cl-2.aws.conductor@dinis.json in 2b9e4b0, moved in place in 5c1af02; gen 1's at site/keys/retired/cl-2.aws.conductor-gen1.json)",
+    "fingerprint": "sha256:78b2a4004f112ecd",
+    "signing_fingerprint": "sha256:9e4bd81e4ef9bfef"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/aws/ (push)",
@@ -68,7 +68,7 @@
     "since": "2026-12-07T14:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T15:01Z",
+  "updated": "2026-12-07T15:20Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",
@@ -78,11 +78,7 @@
     "cost_line": "now.md: Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N",
     "recycle": "375k tokens, hand-over in restart.md"
   },
-  "licence": {
-    "file": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json",
-    "state": "issued 2026-12-07T14:09Z, valid until the end of gen 1",
-    "published": "licence.json in this area (copy of https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json)"
-  },
+  "licence": "gen 2 round with cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv): not yet started; gen 1's licence ended with its session",
   "setup": "setup.json",
   "senior_agents_in_cell": {
     "design": "design.b@SovereignWebsite.dinis (design reviewer of AgileCell__Platform__AWS)",
@@ -91,5 +87,16 @@
     "licences": "cl-2.licence-to-operate@dinis, cl-2.jml, cl-2.abp",
     "rule": "brought in, never copied (Dinis, 7 Dec ~14:52 UTC)"
   },
-  "successor": "gen 2, started by b.maestro gen 10"
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+      "key": {
+        "where": "site/keys/cl-2.aws.conductor.json (this repository, 3e731da, added alone)",
+        "fingerprint": "sha256:2c10a5517a04d374",
+        "signing_fingerprint": "sha256:fcfa7c6e41275665"
+      },
+      "ended": "2026-12-07T15:01Z, ♻️ at ~378k"
+    }
+  ]
 }
