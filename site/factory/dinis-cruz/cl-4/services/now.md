@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **21:07 UTC, 7 Dec (date -u):** Final go-live list, all critic PASS and frozen: F-0012 d357745, F-0013 aca95cc, F-0014 ea809e7, F-0015 bfe23b8, F-0021 7ef7a5b (checks.md added to F-0012, F-0014 before the freeze landed). INVENTORY-2 (Workshop 6f6e4a3) agrees. New for Dinis: Site__Factory serves F-0004's story video on public Pages before his sign-off (batch 17); researcher's "Factory (infra)" label for Site__Factory to be corrected. SUMMITS deck variant (Workshop d08ff87) on his ~19:08Z request: which deck to send (batch 16).
+
 - **20:18 UTC, 7 Dec (date -u), wake:** context 35%. No change; nothing late. d7 (mine, nominal 20:30) stays held: cross-account asks closed. Status line to the maestro.
 
 - **20:00 UTC, 7 Dec (date -u):** Workshop d08ff87 (build_summits.py, blackhat gen 2): basis is Dinis in blackhat's session ~19:08Z, "Hi here is the updated deck template, can you convert our current one to this", with Black Hat's EUR26 SUMMITS speaker template (not in git). Shown to him there only; nothing vaulted or public. RC4 stays signed; SUMMITS is a variant until he picks; a full build needs RC4 media and his word.
