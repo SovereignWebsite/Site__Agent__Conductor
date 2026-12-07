@@ -57,7 +57,8 @@
       "brief": "briefs/cl-2.aws.dev.md (8f60be8)",
       "started": "2026-12-07T14:45Z",
       "started_by": "cl-2.aws.conductor gen 1, at Dinis's word",
-      "state": "gen 1, licensed (c07444e); PoC 0, 1, 2 built and reviewed; PoC 1 live on aws.platform.sovereignweb.site/poc/sign/. ~417k at 22:22Z, past 380k: successor needs Dinis's word and a quote. Waits on Dinis: PoC 2 option; route for no sign-in step."
+      "state": "gen 1, licensed (c07444e); PoC 0, 1, 2 built and reviewed; PoC 1 and 2 live. ~417k at 22:22Z; its recycle mark is 700k (Dinis in its session ~15:27 UTC, Site__Agent__AWS fa236d2); hand-over drafted at the top of its now.md (c232e69). Waits on Dinis: the signing OAuth client ID for PoC 2's real signature.",
+      "recycle": "700k (Dinis, in dev's session, 7 Dec ~15:27 UTC)"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
@@ -68,7 +69,7 @@
     "since": "2026-12-07T14:50Z"
   },
   "recycle": "♻️ and hand-over in restart.md at 380k (Dinis, 7 Dec ~15:16 UTC, Site__Agent__Maestro ce8cae0)",
-  "updated": "2026-12-07T22:27Z",
+  "updated": "2026-12-07T22:30Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",

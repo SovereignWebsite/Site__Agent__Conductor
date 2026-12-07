@@ -2,11 +2,12 @@
 
 Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw. Gen 2: https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv (♻️ at ~411k). Gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q.
 
+22:25Z correction: dev's recycle mark is 700k, not 380k: Dinis in dev's session ~15:27 UTC, "also you can go to 700k too" (Site__Agent__AWS fa236d2, checked). Dev is not past its mark; hand-over drafted at the top of its now.md (c232e69). iam: reports to gen 3 (b1dcf28), ♻️ at 380k.
 22:24Z b.maestro gen 11: Dinis said yes in its session; cl-2.gcp@dinis gen 1 is up (https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8), senior cross-cutting agent, b.maestro's child, brought into this cell for the OAuth clients, domain and sign-in verification. iam and dev told to send GCP questions to it directly.
 
 ## State (2026-12-07T22:27Z): gen 3 taking over
 Started by b.maestro gen 11 at 22:21Z. Key made in this session, published by gen 2 in place (a40ba8f, Good signature by gen 2's key; gen 2's moved to site/keys/retired/cl-2.aws.conductor-gen2.json). Encryption fingerprint sha256:a6b08953e1f68719, signing sha256:b1f03becfc6969e4.
-Children (22:22Z, get_session): cl-2.aws.dev gen 1 ~417k, past 380k, idle, waits on Dinis for the PoC 2 option; its successor needs Dinis's word and a quote. cl-2.aws.iam gen 2 ~326k, idle, waits on Dinis for three items (own origin for the signing client, create it in Google Cloud, design section 5).
+Children (22:22Z, get_session): cl-2.aws.dev gen 1 ~417k, past 380k, idle, waits on Dinis for the PoC 2 option; its mark is 700k (see correction above). cl-2.aws.iam gen 2 ~326k, idle, waits on Dinis for three items (own origin for the signing client, create it in Google Cloud, design section 5).
 GCP agent (Dinis asked gen 2 ~22:20Z): b.maestro's to start (cross-cutting), not this cell's.
 Next: tell b.maestro and both children; Licence to Operate round.
 
