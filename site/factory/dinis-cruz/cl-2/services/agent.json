@@ -12,7 +12,7 @@
     "agent": "b.maestro (gen 9)",
     "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
     "basis": "As b.maestro gen 9 reports it: Dinis Cruz in b.maestro gen 8's session, 7 Dec 2026 ~13:40 UTC: \"on 'Factory and its delivery repositories moved to cl-4 at' can you also have that here?\" (not read at source by me)",
-    "basis_confirmed_by_dinis_here": false
+    "basis_confirmed_by_dinis_here": true
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
   "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb; send_message); started by gen 9 (archived)",
@@ -26,7 +26,7 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": "SovereignWeb-Site/Site__Factory dev: read by shallow clone (b2a2a35); push attach refused by this session's permission check (2026-12-07T13:45Z)"
+    "work": "SovereignWeb-Site/Site__Factory dev: push attached 18:33Z 7 Dec (add_repo); not yet cloned with push, no key there yet"
   },
   "budget": {
     "owner": "Dinis Cruz (account B limits; budget mode)",
@@ -41,46 +41,36 @@
       "id": "not filed",
       "title": "Cyber Essentials: a delivery wrapping work already made (Site__Standards__Cyber-Essentials, AgileCell__Security__Cyber-Essentials)",
       "asked_by": "b.cyber-essentials@SovereignWebsite.dinis (session_01Kw9UwFHAPqhPxFKNShwLpz), relaying Dinis",
-      "phase": "not filed: no push to Site__Factory; no number given"
+      "phase": "Dinis said yes to filing (event b0b2a71a, 18:33Z 7 Dec); not filed yet: for gen 2"
     },
     {
       "id": "not filed",
       "title": "Default behaviour policy: what an agent can do when the mandate matches the reach (examples and visualisations, per account, from each account's own data)",
       "asked_by": "cl-2.abp@dinis gen 2 (session_01Kw9UwBY5y6pybvG4co7kVB), relaying Dinis (~15:13 UTC 7 Dec, in its session)",
-      "phase": "not filed: no push to Site__Factory; no number given; b.maestro has the same text for the route to account A",
+      "phase": "Dinis said yes to filing (event b0b2a71a, 18:33Z 7 Dec); not filed yet: for gen 2",
       "inputs": "Site__Agent__ABP abp/policies.json, abp/runs/cl-2-abp/*.json, site/factory/dinis-cruz/cl-2/abp/"
     }
   ],
   "claims": [],
   "team": [],
-  "state": "set up here (key and area published); needs Dinis: no push to Site__Factory yet, so no key copy there, no claims and no team/conductor/now.md lines",
+  "state": "at the recycle mark (377k of 380k, get_session 18:33Z): hand-over written; gen 2 to file the two deliveries",
   "waiting_on": [
     {
-      "what": "push access to SovereignWeb-Site/Site__Factory from this session (add_repo with push was refused by the permission check), so I can publish my key in keys/ and claim on the board",
-      "who": "Dinis",
-      "since": "2026-12-07T13:45Z"
+      "what": "gen 2 of me, to publish its key in Site__Factory and file the two deliveries Dinis said yes to",
+      "who": "b.maestro gen 11",
+      "since": "2026-12-07T18:34Z"
     },
     {
-      "what": "which roles account B runs for the Factory (I start no agents until he names them; then I propose them to b.maestro)",
+      "what": "which roles account B runs for the Factory (not answered yet); and which reel 'for Richard' he means, if a reel cell is to be set up",
       "who": "Dinis",
-      "since": "2026-12-07T13:45Z"
-    },
-    {
-      "what": "confirmation in this session of my lane basis (his words of ~13:40 UTC 7 Dec in b.maestro gen 8's session reached me only by relay); ABP condition 1",
-      "who": "Dinis",
-      "since": "2026-12-07T14:04Z"
-    },
-    {
-      "what": "yes or no to filing the Cyber Essentials work as a Factory delivery after the fact (asked through b.cyber-essentials; his words relayed, not typed here); needs push to Site__Factory and, for a Site__Delivery repository, his yes here",
-      "who": "Dinis",
-      "since": "2026-12-07T14:51Z"
-    },
-    {
-      "what": "yes or no to filing the default behaviour policy delivery (asked through cl-2.abp; relayed, not typed here), and which account's conductor makes it",
-      "who": "Dinis",
-      "since": "2026-12-07T15:14Z"
+      "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-07T15:18Z",
-  "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)"
+  "updated": "2026-12-07T18:34Z",
+  "title": "🟢 ♻️ 📬 🧭 cl-2.services.conductor@dinis (gen 1)",
+  "lane_confirmed": {
+    "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
+    "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
+    "reading": "my reading: yes to a Factory (services) conductor on account B; yes to filing Cyber Essentials as a delivery (he said 'Service Essentials'); yes to the default behaviour policy delivery; the conductor is responsible for deliveries"
+  }
 }

@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 3.54 USD, 176797 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 5
+Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
+
+## 2026-12-07 18:34Z
+- **Dinis wrote here** (event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 18:33:15Z), verbatim: "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?"
+- My reading: lane confirmed (a Factory conductor on account B; ABP condition 1); yes to filing Cyber Essentials as a delivery (he said "Service Essentials"; told him my reading); yes to the default behaviour policy delivery; the conductor is responsible for deliveries. He did not say which roles B runs.
+- Push to SovereignWeb-Site/Site__Factory: add_repo with push now succeeded (18:33Z). Not cloned with push yet; nothing pushed there.
+- **Recycle:** 377k of 380k. ♻️ in the title; hand-over in restart.md; asked b.maestro gen 11 for gen 2. The two filings are gen 2's first job.
+- Answered him on names (services conductor conducts the Factory; "factory" agents make repositories) and on reels (account B sessions list has b.showreel, b.showreel.shorts, richard.b, studio.b, higgsfield.b, suno.b, elevenlabs.b; I found no reel cell and have not read what was made for Richard).
 
 ## 2026-12-07 15:18Z
 - Recycle mark now 380k (was 375k): Site__Agent__Maestro CLAUDE.md, read at source at dev ce46a85 (Dinis, ~15:16 UTC 7 Dec, in b.maestro gen 11's session). role.md, restart.md and setup.json updated. No children.
