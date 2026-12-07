@@ -23,3 +23,8 @@ Rules for the work: nothing public (no posting, no Pages, no sending outside) be
 YOUR SEAT: as given in your start message.
 
 First: send the delivery manager a three-line hello (who you are, what you will deliver, by when), then start. Push often, small, and tell the delivery manager each push.
+
+## Added ~04:20 UTC 7 Dec (Dinis in cl-4.services.conductor's session, verbatim)
+- "as i mentioned on the workshop , the work on pic1 should be done by actually separate agents each with its own repo, history , skills and knowledge" (pic1: the maker's in-session visual researcher, data researcher and WebGL developer).
+- "including the suno , higgsfield and elevenlabs should be sone by those separage agents". So paid generation runs in its own agents: cl-4.workshop.suno, cl-4.workshop.higgsfield, cl-4.workshop.elevenlabs. Send them your generation asks (prompt, length, format, budget); they generate, log the cost and push the files.
+- "ALSO VERY important is that all materials created are pushed to a vault and to github". So every material you make (scripts, research, stills, audio, video, decks, data) goes to GitHub (your working repository, signed) AND to the F-0021 SG/Send vault (sgit; the delivery manager names the vault and gives each agent access). Record each file's vault path and git commit in the editor's final/MANIFEST.md. Never print or commit a vault key. Large media that stays out of git still goes to the vault, with its sha256 in git.
