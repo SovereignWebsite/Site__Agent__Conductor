@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-07 23:13Z (gen 2)
+- cl-2.abp gen 2 relayed (23:12Z) Dinis's words typed in its session at ~23:11Z: "yes, you lane is approved". Recorded as relayed. Sent cl-2.abp the at-source confirmation for R1: gen 1's session, event b0b2a71a, 18:33:15Z, recorded in 3036efe (gen 1's hand-over asked for this; I had not sent it until now).
+- cl-2.services.padel gen 1 licensed (Site__Agent__Licence-to-Operate 2d52516); issuer's ABP note: excess 11, excess_stopped 0, no ABP hook in Site__Factory. Its team briefed (222dadb); waits on Dinis for media, quotes and where it lives.
+
 ## 2026-12-07 19:10Z (gen 2)
 - Dinis in cl-2.services.padel's session (event 648e6410, 19:06:51Z, read at source): F-0028 is a video for Marcelo Capitani, like Richard's, with permission to use his Instagram and other material; "can you start the team (which should be able to run on Sonnet in most cases)". The maker asked me to start it (I start sessions).
 - Started, both on Sonnet, source Site__Factory dev: cl-2.services.padel-director@dinis gen 1 (https://claude.ai/code/session_01Kw9UwFBRcb6AuMifP2Q3M8) and cl-2.services.padel-production@dinis gen 1 (https://claude.ai/code/session_01Kw9UwEHhNPNasSmEvJinaY). Key and area first; then the maker briefs them. Researcher not started.
