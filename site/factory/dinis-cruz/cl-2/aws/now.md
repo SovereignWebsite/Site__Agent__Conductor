@@ -20,6 +20,7 @@ Cost: 8.81 USD, 252374 tokens of context (get_session, 14:04 UTC); paid tools: n
 Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json
 
 ## Log
+- 2026-12-07T14:50Z: Dinis, in this session: "use design.b as the design reviewer and yes build it". Design reviewer set in the cell request; sent to b.factory to commit; dev told the go stands.
 - 2026-12-07T14:47Z: cl-2.aws.dev gen 1 checked: key 0f85739, area a97b086, Good signatures by its key alone; sent the licence issuer's session. b.factory: keeper passes; next blocker, a design reviewer (IaC test/run.mjs); asked Dinis in its session, with who commits.
 - 2026-12-07T14:45Z: cl-2.aws.dev gen 1 started: session_01Kw9UwDJ1SJUY2SXqbXrBUG (source Site__Agent__AWS dev, brief 8f60be8). I check its key and area when it reports.
 - 2026-12-07T14:45Z: cl-2.aws.iam gen 1 relayed Dinis's words in its session (~14:45 UTC): "can you write the brief? And let's have an agent to build this now ... it could be a dev agent, right? But this needs to be managed by the cell that we have here." Brief v0.1: Site__Agent__AWS 8005646 (cl-2/iam/briefs/2026-12-07__licence-to-execute.md), PoC 0 to 8. With his words here ("can you build this MVP") and the quote given (~10 to 20 USD), starting cl-2.aws.dev gen 1 (brief briefs/cl-2.aws.dev.md). Ledger checked at dev head: my licence issued, halt null.

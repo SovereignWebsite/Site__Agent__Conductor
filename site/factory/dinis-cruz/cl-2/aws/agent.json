@@ -63,12 +63,12 @@
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
   "state": "cl-2.aws.iam gen 1 set up and checked; waiting on Dinis for the cell's AgileCell repository",
   "waiting_on": {
-    "what": "(1) a design reviewer for AgileCell__Platform__AWS (b.factory: IaC test/run.mjs needs one; design.b@SovereignWebsite.dinis is usual) and who commits it; (2) a Google OAuth client ID for PoC 1",
-    "who": "Dinis Cruz (b.factory asked him in its session)",
-    "since": "2026-12-07T14:47Z"
+    "what": "AgileCell__Platform__AWS committed and created; a Google OAuth client ID for PoC 1",
+    "who": "b.factory (commit); Dinis (client ID)",
+    "since": "2026-12-07T14:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:47Z",
+  "updated": "2026-12-07T14:50Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": {
