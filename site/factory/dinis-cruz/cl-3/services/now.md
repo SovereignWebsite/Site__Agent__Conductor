@@ -14,7 +14,7 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 **Rule (Dinis ~21:52 UTC):** this conductor does no making work; all making goes to its agents.
 
-**Parent:** cl-3.maestro@dinis gen 12, https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ (started by gen 11, checked by get_session 13:52Z 7 Dec); licence rounds for the twins go there.
+**Parent:** cl-3.maestro@dinis gen 13, https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg (from 16:31Z 7 Dec; started by gen 12, checked by get_session 16:33Z). Gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) started this generation and signed its licence.
 
 **Key:** gen 2, id cl-3.services.conductor-2, signing sha256:12906658761e2d29, published in place by gen 1 (d684ab6); gen 1's under site/keys/retired/.
 
