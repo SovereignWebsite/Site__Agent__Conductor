@@ -1,24 +1,24 @@
 {
   "agent": "cl-4.services.conductor@dinis",
   "name": "cl-4.services.conductor",
-  "generation": 2,
+  "generation": 3,
   "account": "cl-4",
   "owner": "dinis-cruz",
   "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its Site__Delivery__F-NNNN__<Name> repositories",
   "role": "Conductor of the Factory of services on account 4: runs the services agents (pipeline, critic), the board, and the move of each delivery's work into its own delivery repository.",
-  "session": "https://claude.ai/code/session_015gaHdcGCRTfgHtEbsosheY",
-  "started": "2026-12-06T14:21Z",
+  "session": "https://claude.ai/code/session_015gaHdczepGJFwexzAi2Mkv",
+  "started": "2026-12-07T03:58Z",
   "started_by": {
     "agent": "cl-4.maestro@dinis (gen 4)",
     "session": "https://claude.ai/code/session_015gaHddmZJMh6NdK9CnGiTe",
-    "basis": "recycle: gen 1 (session_015gaHdb3HmLGC89s6FhSJmR) reached ~365k tokens, at the 375k conductor line (Site__Agent__Maestro CLAUDE.md)"
+    "basis": "recycle at gen 2's ask (~265k tokens) so a fresh session carries the F-0021 Black Hat push"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-4.maestro@dinis gen 4 (session_015gaHddmZJMh6NdK9CnGiTe; send_message)",
   "key": {
-    "where": "site/keys/cl-4.services.conductor.json (this repository; swap signed by gen 1, 022c959)",
-    "signing_fingerprint": "sha256:69663f70d4a4929c",
-    "note": "A session key: it ends with this session. Not yet in Site__Factory keys/: add_repo with push refused by the auto mode check at 14:24 UTC, not retried."
+    "where": "site/keys/cl-4.services.conductor.json (this repository; swap to be signed by gen 2)",
+    "signing_fingerprint": "sha256:2053764dd15e69d6",
+    "note": "A session key: it ends with this session. Not in Site__Factory keys/ (no push there; pipeline and critic commit there)."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
@@ -43,6 +43,11 @@
   "state": "active",
   "waiting_on": [
     {
+      "what": "hourly wake into this session for F-0021: create_trigger refused by the auto mode check at ~04:10 UTC 7 Dec; needs Dinis's word here or a permission rule",
+      "who": "Dinis",
+      "since": "2026-12-07T04:10Z"
+    },
+    {
       "what": "the sixth delivery repository's name",
       "who": "Dinis",
       "since": "2026-12-06T03:46Z"
@@ -53,7 +58,7 @@
       "since": "2026-12-06T14:18Z"
     }
   ],
-  "updated": "2026-12-06T14:36Z",
+  "updated": "2026-12-07T04:10Z",
   "counterpart": {
     "agent": "cl-3.services.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwErsei2EvF8zvfVBju",
@@ -62,10 +67,17 @@
   },
   "previous": [
     {
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHdcGCRTfgHtEbsosheY",
+      "started": "2026-12-06T14:21Z",
+      "signing_fingerprint": "sha256:69663f70d4a4929c"
+    },
+    {
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdb3HmLGC89s6FhSJmR",
       "started": "2026-12-06T03:42Z",
       "signing_fingerprint": "sha256:2aa3d38a0903273f"
     }
-  ]
+  ],
+  "work_now": "F-0021 Black Hat presentation animations, the Factory's top priority (Dinis ~03:57 UTC 7 Dec, relayed by cl-4.maestro); made by the Workshop (delivery manager gen 2 session_015gaHdb5H4g8pa5QywZ5Wrd; maker cl-4.workshop.blackhat session_015gaHdbnWYCNtjPSJZ4zp6u)."
 }

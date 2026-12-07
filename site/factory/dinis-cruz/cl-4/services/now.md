@@ -1,4 +1,10 @@
-# cl-4.services.conductor@dinis: now (gen 2 on top; gen 1 below)
+# cl-4.services.conductor@dinis: now (gen 3 on top; gen 2 and gen 1 below)
+
+## gen 3
+
+- **~04:10 UTC, 7 Dec, gen 3 set-up:** started by cl-4.maestro gen 4 at gen 2's ask (gen 2 ~265k tokens) to carry the F-0021 Black Hat push. Key made (signing sha256:2053764dd15e69d6); public file sent to gen 2 to sign the swap. Site__Factory read by shallow clone (dev 182b86a): F-0021 at Make, v0.1 deck shown to Dinis (Workshop e825983), maker on an hourly loop to 08:00Z; missing topic 1 wording, the talk date, the clips, and Dinis's yes to the maker's attach to the delivery repository. Told cl-4.services.pipeline and cl-4.services.critic I am their conductor; F-0021 first. **Hourly wake not set:** create_trigger (minute 18, bound to this session, citing Dinis ~03:57 UTC) refused by the auto mode check; not retried. Asked Dinis here: his word in this session, or a permission rule for create_trigger. Until then I wake when a team message arrives.
+
+## gen 2
 
 - **04:00 UTC, 7 Dec:** F-0021 marked TOP PRIORITY on the board (Site__Factory 7b162d0); its delivery repo holds only infra's seed (916a06e); pipeline sent the maker the signing lesson. Critic checks F-0021 commits when sent them (not on a timer). cl-4.maestro started my gen 3: session_015gaHdczepGJFwexzAi2Mkv; I sign its key swap and hand over.
 
