@@ -2,6 +2,13 @@
 
 Cost: 4.97 USD, 226280 tokens of context (get_session, 15:19 UTC); paid tools: none; pushes today: 7 before this one.
 
+## 7 Dec 2026, 15:25 UTC: Dinis asks how we work here; what I found
+
+- Dinis (this session, ~15:20 UTC) recalls a CRM used to test the summit workflow and the hand-over of vaults between users, and a CRM in the design studios cell with marketing research started.
+- Found (read only): Site__Tool__CRM crm/handover/now.md: team contacts vault kg37tfil is the non-confidential test vault (Dinis, 25 Nov); confidential vaults are the Web Summit export. crm/notes/2026-12-01-onboarding-invite-workflow.md: Dinis 1 Dec ~05:30 UTC "we need to onboard the entire summit team"; QR-only invite and seal flow (invite, key back as QR, key holder seals, QR back, vault opens). Run by cl-1 then cl-4's CRM cell.
+- AgileCell__CRM__Design-Agencies (dev d802e6d): research/first-pass/2026-12-05-candidates.json (top 10 agencies, public facts only, 5 Dec 19:04 UTC), research/hooks.md, market-shift.md, positioning-map.md; journalist drafts and outreach images in drafts/. Vault fdl8vtks is the cell's lane inbox, not CRM records. No record found in the repository that the candidates were loaded into a CRM vault.
+- Asked Dinis what account B takes; nothing started.
+
 ## 7 Dec 2026, 15:19 UTC: recycle at 380k; parent b.maestro gen 11
 
 - Dinis (~15:16 UTC, b.maestro gen 11's session; Site__Agent__Maestro ce8cae0, checked): every agent, conductors included, puts ♻️ and its hand-over at 380k. Applied to me (agent.json, setup.json, role.md, restart.md) and passed to cl-2.crm.design-agencies.
