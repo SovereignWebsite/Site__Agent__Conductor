@@ -16,7 +16,9 @@ Children (22:22Z, get_session): cl-2.aws.dev gen 1 ~417k, past 380k, idle, waits
 GCP agent (Dinis asked gen 2 ~22:20Z): b.maestro's to start (cross-cutting), not this cell's.
 Next: tell b.maestro and both children; Licence to Operate round.
 
-Cost: 3.65 USD, 192909 tokens of context (get_session, 23:07 UTC); paid tools: none; pushes today (gen 3): 7
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/df5be0b/site/factory/dinis-cruz/cl-2/aws/licence/licence.json (image rendered and shown in my session)
+
+Cost: 4.99 USD, 217464 tokens of context (get_session, 23:09 UTC); paid tools: none; pushes today (gen 3): 10
 
 ## Gen 2's record, kept below
 
