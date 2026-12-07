@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: 3.54 USD, 176797 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 5
 
+## 2026-12-07 15:14Z
+- Second delivery asked for by relay (15:14Z, cl-2.abp gen 2, session_01Kw9UwBY5y6pybvG4co7kVB): Dinis, ~15:13 UTC in its session, wants a delivery answering "what is the current default behavior policy that I have when the mandate matches the reach", with examples and visualisations made from each account's own data, reaching account A. His full words are in cl-2.abp's message and, it says, with b.maestro. cl-2.abp gave its own observed reach, mandate and gap, and its sources (Site__Agent__ABP abp/policies.json, abp/runs/cl-2-abp/, its area). Not read at source by me yet.
+- Not filed, same reasons as Cyber Essentials: no push to Site__Factory, so no F number and no claim; relayed words are material. Both are in agent.json requests as "not filed".
+- Rule passed on by b.maestro gen 10 (14:59Z), attributed to Dinis ~14:58 UTC in cl-2.licence-to-operate gen 2's session (eb2ef2e there; line in Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md, 369204b): each agent publishes its Licence to Operate in its own repository, sends the link to cl-2.licence-to-operate, and shows an image rendered from it in its session; the line goes in every start prompt. Not read at source yet. I am not licensed and have written no start prompt; to do when either happens.
+- b.cyber-essentials drafted scope.md, contents.md and replicate.md (AgileCell__Security__Cyber-Essentials dev 18fe1bc, docs/delivery/). Not read yet.
+- Parent is now b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn); gen 9 is archived.
+
 ## 2026-12-07 14:51Z
 - Cyber Essentials delivery asked for (14:51Z, from b.cyber-essentials, session_01Kw9UwFHAPqhPxFKNShwLpz), relaying Dinis's words to it, 7 Dec: "nudge our services factory here to convert you to a delivery, which I don't think you are. So you should be a delivery, or should have a delivery that then wraps up the work you've done here. So we can, post to the fact, we can create a delivery out of what you just created, because I don't want to lose it". Relayed, not typed in my session. What it would wrap: Site__Standards__Cyber-Essentials (product, 77f25f6), AgileCell__Security__Cyber-Essentials (cell), docs/handover.md in both, working media in a vault.
 - Not filed: I cannot push to Site__Factory, so I give no F number and claim nothing (requests/ at dev ends at F-0025; the next number is the Factory's to give at filing time). A Site__Delivery repository needs Dinis's yes here. Told b.cyber-essentials and b.maestro; asked b.cyber-essentials to draft scope, delivery contents and replicate.md meanwhile.

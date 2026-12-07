@@ -42,6 +42,13 @@
       "title": "Cyber Essentials: a delivery wrapping work already made (Site__Standards__Cyber-Essentials, AgileCell__Security__Cyber-Essentials)",
       "asked_by": "b.cyber-essentials@SovereignWebsite.dinis (session_01Kw9UwFHAPqhPxFKNShwLpz), relaying Dinis",
       "phase": "not filed: no push to Site__Factory; no number given"
+    },
+    {
+      "id": "not filed",
+      "title": "Default behaviour policy: what an agent can do when the mandate matches the reach (examples and visualisations, per account, from each account's own data)",
+      "asked_by": "cl-2.abp@dinis gen 2 (session_01Kw9UwBY5y6pybvG4co7kVB), relaying Dinis (~15:13 UTC 7 Dec, in its session)",
+      "phase": "not filed: no push to Site__Factory; no number given; b.maestro has the same text for the route to account A",
+      "inputs": "Site__Agent__ABP abp/policies.json, abp/runs/cl-2-abp/*.json, site/factory/dinis-cruz/cl-2/abp/"
     }
   ],
   "claims": [],
@@ -67,8 +74,13 @@
       "what": "yes or no to filing the Cyber Essentials work as a Factory delivery after the fact (asked through b.cyber-essentials; his words relayed, not typed here); needs push to Site__Factory and, for a Site__Delivery repository, his yes here",
       "who": "Dinis",
       "since": "2026-12-07T14:51Z"
+    },
+    {
+      "what": "yes or no to filing the default behaviour policy delivery (asked through cl-2.abp; relayed, not typed here), and which account's conductor makes it",
+      "who": "Dinis",
+      "since": "2026-12-07T15:14Z"
     }
   ],
-  "updated": "2026-12-07T14:51Z",
+  "updated": "2026-12-07T15:14Z",
   "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)"
 }
