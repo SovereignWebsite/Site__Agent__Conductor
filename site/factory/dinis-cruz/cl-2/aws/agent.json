@@ -39,20 +39,15 @@
   "cell": [
     {
       "agent": "cl-2.aws.iam@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwDZnU7jQp73fWupvaW",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
       "role": "IAM and identity, twin of cl-8.aws.iam; first work: Dinis's question on Google OAuth on the client",
       "brief": "briefs/cl-2.aws.iam.md (f4dd657)",
-      "started": "2026-12-07T13:49Z",
+      "started": "2026-12-07T15:20Z",
       "started_by": "cl-2.aws.conductor gen 1, at Dinis's word in my session",
       "repos": "Site__Agent__AWS dev (source at creation), area site/factory/dinis-cruz/cl-2/iam/",
-      "state": "gen 1 ♻️ ~275k; gen 2 started 2026-12-07T15:20Z (session_01Kw9UwDzQokPAU3zCer7Eun) at Dinis's word in my session ~15:19 UTC (\"start the iam gen 2\"); brief briefs/cl-2.aws.iam-gen2.md (1639e07); gen 1 to sign the key swap, then archive after gen 2's checks",
-      "key": "Site__Agent__AWS f9ffab9, signing sha256:c547b3dc326e39a8",
-      "next": {
-        "generation": 2,
-        "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
-        "started": "2026-12-07T15:20Z"
-      }
+      "state": "gen 2 set up and checked by me (15:24Z): area 481acc4 signed by its key; design document for Dinis at site/factory/dinis-cruz/cl-2/iam/design/2026-12-07__signing-with-google-sign-in.md; Licence to Operate round asked. Gen 1 archived 15:24Z.",
+      "key": "Site__Agent__AWS 4648d32 (in-place swap signed by gen 1), signing sha256:1bcc74dfb8c1b785, encryption sha256:ec03f521562f1d29"
     },
     {
       "agent": "cl-2.aws.dev@dinis",
