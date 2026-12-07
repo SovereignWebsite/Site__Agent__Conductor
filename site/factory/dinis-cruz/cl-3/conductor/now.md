@@ -11,6 +11,8 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 
 - Maestro: cl-3.maestro gen 13 from ~16:31 UTC 7 Dec (session_01Kw9UwEfSoyWnK3co9tP7Sg). Licence re-checks all in (JML 185b6ab, ABP bda2300, accountant 9d6f437; S2 with the maestro and Dinis); cl-3.licence-to-operate checked my copy (5e7a434).
 
+- Words rule (Dinis ~18:40 UTC 7 Dec in b.maestro gen 11's session, relayed by cl-3.maestro gen 13; Site__Agent__Maestro CLAUDE.md 906c761): "infra" for site building, IaC and the site pipeline; "factory" only for the services factory (deliveries); repository and folder names stay. In my new titles, messages, records and start prompts; to running agents with their next real message (6b). So factory.c's lane is infra (IaC requests and keys), whatever its name.
+
 ## Carried from gen 6 (history)
 
 Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json (gen 7, licensed with conditions; record Site__Agent__Maestro e7405e6 license_gen7.json; image licence/licence.png). Conditions K1, S1, A1, A2, G7-2 met (f809c08 and this commit); S2 is the maestro's with Dinis; the name waits on Dinis.
