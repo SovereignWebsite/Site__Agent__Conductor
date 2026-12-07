@@ -2,6 +2,10 @@
 
 Cost: 8.25 USD, 303826 tokens of context (get_session, 15:54 UTC); paid tools: none; pushes today: 9 before this one.
 
+## 7 Dec 2026, 22:24 UTC: Black Hat EU cell grows a journalist
+
+- cl-2.crm.blackhat-eu reports: at Dinis's word in its session (~22:19 UTC) it started cl-2.crm.blackhat-eu.journalist gen 1 (session_01Kw9UwEgHAz9yzNvExeV43Y; start prompt Site__Agent__CRM 82e5dbe; quote 5 to 15 USD per working session, no paid tools). Its vault lw6wfak9 now opens on crm.tool.sovereignweb.site.
+
 ## 7 Dec 2026, 18:43 UTC: "infra", not "factory"
 
 - b.maestro gen 11 relays Dinis (~18:40 UTC, Site__Agent__Maestro CLAUDE.md 906c761): site building and IaC are "infra"; "factory" means only the services factory (deliveries). Passed to both children. Paths stay.

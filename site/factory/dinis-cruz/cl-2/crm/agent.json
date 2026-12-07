@@ -65,9 +65,19 @@
       "started": "2026-12-07T15:55Z",
       "started_by": "cl-2.crm.conductor gen 1 at Dinis's word in my session (~15:53 UTC)",
       "repos": "Site__Agent__CRM dev (source), area site/factory/dinis-cruz/cl-2/blackhat-eu/; Site__Tool__CRM (read, vault tooling)",
-      "state": "set up, checked by me 16:00 UTC (area ecdbcd4); JML joiner and Dinis's go in its own session before filling the vault",
+      "state": "working at Dinis's word in its session; vault lw6wfak9 reads on crm.tool.sovereignweb.site (crm.vault/1, checkCrm 0 errors, as it reports 22:23 UTC)",
       "key": "Site__Agent__CRM 956bffb (file alone, signed; signing sha256:9f1a3f0c21f8a69f)",
-      "vault": "lw6wfak9 (sgit, dev.send.sgraph.ai), keys sealed to Dinis, me and it (its area sealed/)"
+      "vault": "lw6wfak9 (sgit, dev.send.sgraph.ai), keys sealed to Dinis, me and it (its area sealed/)",
+      "children": [
+        {
+          "agent": "cl-2.crm.blackhat-eu.journalist@dinis",
+          "generation": 1,
+          "session": "https://claude.ai/code/session_01Kw9UwEgHAz9yzNvExeV43Y",
+          "started_by": "cl-2.crm.blackhat-eu at Dinis's word in its session (~22:19 UTC, as it reports): \"yes bring in the newsroom journalist ...\"",
+          "start_prompt": "Site__Agent__CRM site/factory/dinis-cruz/cl-2/blackhat-eu/start-prompts/cl-2.crm.blackhat-eu.journalist.md (82e5dbe)",
+          "quote": "about 5 to 15 USD per working session; no paid tools"
+        }
+      ]
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
@@ -86,7 +96,7 @@
     }
   ],
   "recycle": "♻️ and hand-over at the top of restart.md at 380k tokens (Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0))",
-  "updated": "2026-12-07T16:01Z",
+  "updated": "2026-12-07T22:24Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
