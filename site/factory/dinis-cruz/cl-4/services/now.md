@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **22:18 UTC, 7 Dec (date -u), wake:** context 40%. No change; all open items wait on Dinis. Status line to the maestro.
+
 - **21:18 UTC, 7 Dec (date -u), wake:** context 39%. No change; nothing late; everything left waits on Dinis. RC4 not vaulted. Status line to the maestro.
 
 - **21:07 UTC, 7 Dec (date -u):** Final go-live list, all critic PASS and frozen: F-0012 d357745, F-0013 aca95cc, F-0014 ea809e7, F-0015 bfe23b8, F-0021 7ef7a5b (checks.md added to F-0012, F-0014 before the freeze landed). INVENTORY-2 (Workshop 6f6e4a3) agrees. New for Dinis: Site__Factory serves F-0004's story video on public Pages before his sign-off (batch 17); researcher's "Factory (infra)" label for Site__Factory to be corrected. SUMMITS deck variant (Workshop d08ff87) on his ~19:08Z request: which deck to send (batch 16).
