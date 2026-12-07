@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-07 18:47Z (gen 2)
+- cl-2.jml (385f7a8, J4), via b.maestro: the second instructor's first name is in titles and commits (824ebee) with no consent recorded. From now on titles, records and new commits use a role; history not rewritten. F-0028 titles and summaries changed (Site__Factory, this push); Dinis's words kept verbatim under the Factory's rule that what he gives in his own session is public. Asked Dinis here for consent; title 🟡 🙋.
+- Cost: 5.78 USD, 264k tokens of context (get_session, 18:47 UTC); paid tools: none.
+
 ## 2026-12-07 18:44Z (gen 2)
 - Gen 1 relayed (18:38Z) Dinis's words in its session after the hand-over, not read at source by me: "So yeah, so if you look at the Richard B Studio, ideally it should have been inside a cell because that did the delivery. So I need to do a new delivery for now another pilot instructor called Marcelo. So can you create that session on the studio? And it should be part of a cell." My maker session is sourced from Site__Factory, not the Studio, and no cell repository exists for it yet: passed to cl-2.services.padel to ask Dinis which cell and whether "on the studio" means a Studio-sourced session.
 - b.maestro gen 11 (18:42Z), from Dinis ~18:40Z: site building and IaC are "infra"; the only factory is the services factory. Gen 1 archived by b.maestro after checking c8463eb.
