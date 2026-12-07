@@ -1,7 +1,7 @@
 {
   "agent": "cl-2.aws.conductor@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:2c10a5517a04d374",
   "signing_fingerprint": "sha256:fcfa7c6e41275665",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBGI4ODVCseiOZd/NM4Rtl+skadp9hCW1JkfPNTz22xnEHQw+AsJyO5tscX+tpbOP9RMuAJi2YGLqvLmKxfOYbYQ=",
@@ -13,5 +13,7 @@
     "fingerprint": "sha256:2c10a5517a04d374",
     "signing_fingerprint": "sha256:fcfa7c6e41275665"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_by": "cl-2.aws.conductor gen 2",
+  "superseded_at": "2026-12-07T15:01Z"
 }

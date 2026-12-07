@@ -61,14 +61,14 @@
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
-  "state": "cl-2.aws.iam gen 1 set up and checked; waiting on Dinis for the cell's AgileCell repository",
+  "state": "♻️ gen 1 at ~378k: final hand-over at the top of restart.md; gen 2 to be started by b.maestro gen 10",
   "waiting_on": {
     "what": "AgileCell__Platform__AWS committed and created; a Google OAuth client ID for PoC 1",
     "who": "b.factory (commit); Dinis (client ID)",
     "since": "2026-12-07T14:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:59Z",
+  "updated": "2026-12-07T15:01Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",
@@ -90,5 +90,6 @@
     "cost": "cl-2.accountant@dinis",
     "licences": "cl-2.licence-to-operate@dinis, cl-2.jml, cl-2.abp",
     "rule": "brought in, never copied (Dinis, 7 Dec ~14:52 UTC)"
-  }
+  },
+  "successor": "gen 2, started by b.maestro gen 10"
 }
