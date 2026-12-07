@@ -63,7 +63,7 @@
     "fingerprint": "sha256:78b2a4004f112ecd",
     "signing_fingerprint": "sha256:9e4bd81e4ef9bfef",
     "previous_generations": "gen 1: site/keys/retired/cl-2.aws.conductor-gen1.json (3e731da, signing sha256:fcfa7c6e41275665), marked superseded by gen 1 in 9abd082 before gen 2 started",
-    "replacement_signing": "not signed by gen 1's key: gen 1 had marked it superseded in 9abd082, so the signer check no longer accepts it, and gen 1 is archived. Open with b.maestro and cl-2.security (JML J1, Site__Agent__JML 683ebd6)."
+    "replacement_signing": "not signed by gen 1's key (gen 1 marked it superseded in 9abd082 before gen 2 started, and is archived). JML J1 repair, as cl-2.security gen 3 suggested (Site__Agent__Security 3b0ce75) and b.maestro gen 11 chose: the parent's signed witness, SovereignWebsite/Site__Agent__Maestro dev 388c80c, site/factory/dinis-cruz/account-b/keys/witness/cl-2.aws.conductor.gen2.json (session, encryption and signing fingerprints)."
   },
   "title": "🟡 🙋 🪪 🧭 cl-2.aws.conductor@dinis (gen 1)",
   "wake": "none scheduled",
