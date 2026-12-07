@@ -49,7 +49,7 @@
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
-  "title": "🟡 🙋 🧭 cl-3.conductor@dinis (gen 7)",
+  "title": "🟡 🙋 🪪 🧭 cl-3.conductor@dinis (gen 7)",
   "recycle": {
     "mark": 350000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"

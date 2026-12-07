@@ -11,9 +11,9 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 
 ## Carried from gen 6 (history)
 
-Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/322d4cb/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license.json (licensed with conditions: shared-environment least access with Dinis; name to confirm; yes-gates; recycle before 375k).
+Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json (gen 7, licensed with conditions; record Site__Agent__Maestro e7405e6 license_gen7.json; image licence/licence.png). Conditions K1, S1, A1, A2, G7-2 met (f809c08 and this commit); S2 is the maestro's with Dinis; the name waits on Dinis.
 
-Cost: model Opus (claude-opus-5-5); gen 7 context low at start (gen 6 ended at ~363k); account C on the seven-day rate-limit warning; paid tools none; pushes today 5 to Site__Agent__Conductor dev; wakes from others today 3 (cl-3.maestro, cl-3.jml, children's replies).
+Cost (get_session, 15:09 UTC 7 Dec): model Opus (claude-opus-5-5); 1.62 USD; context 139,686 tokens of the 350k ♻️ mark; running since 14:11 UTC (about 1 hour); account C on the seven-day rate-limit warning; paid tools none; pushes today 5 to Site__Agent__Conductor dev; wakes from others today 3 (cl-3.maestro, cl-3.jml, children's replies).
 
 - Set up: key site/keys/cl-3.conductor.json (441c12b); area and index entry (eb78bdb).
 - conductor.c gen 5 handed over and stopped (idle, no unpushed work, ~487k); titled [archived] at ~19:37 UTC. Session not archived by tool. It notified c.productions, factory.c, instagram.c, cl-3.social, c.abp, data-centres lead, accountant.c.
