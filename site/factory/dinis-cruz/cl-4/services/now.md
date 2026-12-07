@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **20:00 UTC, 7 Dec (date -u):** Workshop d08ff87 (build_summits.py, blackhat gen 2): basis is Dinis in blackhat's session ~19:08Z, "Hi here is the updated deck template, can you convert our current one to this", with Black Hat's EUR26 SUMMITS speaker template (not in git). Shown to him there only; nothing vaulted or public. RC4 stays signed; SUMMITS is a variant until he picks; a full build needs RC4 media and his word.
+
 - **19:18 UTC, 7 Dec (date -u), wake:** context 32%. Nothing late. d6 pages passed and frozen, waiting on Dinis's go-live yes here. RC4 not vaulted. Status line to the maestro.
 
 - **19:09 UTC, 7 Dec (date -u):** d4 v6 (Workshop c79d10b; critic passed, captions paraphrase Dinis faithfully) verified by me in the F-0024 vault end-to-end/v6/: sha256 3c6a23e6...defa8, 14,841,159 B, SHA256SUMS OK. MANIFEST: v6 public, v5 superseded, v1 to v3 private-only.
