@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-07 18:44Z (gen 2)
+- Gen 1 relayed (18:38Z) Dinis's words in its session after the hand-over, not read at source by me: "So yeah, so if you look at the Richard B Studio, ideally it should have been inside a cell because that did the delivery. So I need to do a new delivery for now another pilot instructor called Marcelo. So can you create that session on the studio? And it should be part of a cell." My maker session is sourced from Site__Factory, not the Studio, and no cell repository exists for it yet: passed to cl-2.services.padel to ask Dinis which cell and whether "on the studio" means a Studio-sourced session.
+- b.maestro gen 11 (18:42Z), from Dinis ~18:40Z: site building and IaC are "infra"; the only factory is the services factory. Gen 1 archived by b.maestro after checking c8463eb.
+
 ## 2026-12-07 18:56Z (gen 2)
 - **Dinis wrote here** (~18:39Z), verbatim: "Okay, so we need to now start a new session. I'm going to do the same thing we did for Richard, and we need to do it for Marcelo, so we can, and I'll show the details on that session, but that should be a good example of a delivery session that should be inside a cell that has all the other components and all the other agents that know how to use and know what we did with Richard. See what I mean?"
 - Filed F-0028 (marcelo-delivery, Site__Factory 824ebee) and started its maker, cl-2.services.padel@dinis gen 1: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB. Agent name carries the role, not the person (the Factory check flags unknown names that may name a person). Its brief points at what was made for Richard: Site__Sport__Padel__Richard, the hub Site__Sport__Padel, the template Site__Template__Sport__Padel-Coach, the film cell AgileCell__Video__Padel-Plays. For scale, richard.b's session reported about 65 USD over its life (get_session); the maker quotes before anything paid.
