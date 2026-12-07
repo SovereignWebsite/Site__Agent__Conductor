@@ -9,6 +9,8 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 - New start-prompt line (Dinis ~14:58 UTC 7 Dec in cl-2.licence-to-operate's session; relayed by cl-3.maestro gen 12 at 15:03 UTC, Site__Agent__Maestro account-b/outbox/2026-12-07__to-all-maestros__lto-twins-and-published-licences.md, 369204b): every agent that starts publishes its Licence to Operate to its repository, gives the link to its licence-to-operate agent to check, and shows an image of it rendered programmatically from the licence in its session. Carry it in start prompts I write once cl-3.jml's template lands; the two ready prompts in start-prompts/ get it before use.
 - Licence (15:05 UTC, cl-3.maestro gen 12; steps in Site__Agent__JML c7ecc98 .agent-setup.md 5b.3): publish licence/licence.json in my area, render it, send the link to cl-3.licence-to-operate. Not done yet: the only record (Site__Agent__Maestro 981127a) is gen 6's, valid until the end of gen 6's session, so I asked cl-3.maestro to issue or carry forward a gen 7 record. No 🪪 until then. The four steps go to licensed children (cl-3.social first) with their next real message.
 
+- Maestro: cl-3.maestro gen 13 from ~16:31 UTC 7 Dec (session_01Kw9UwEfSoyWnK3co9tP7Sg). Licence re-checks all in (JML 185b6ab, ABP bda2300, accountant 9d6f437; S2 with the maestro and Dinis); cl-3.licence-to-operate checked my copy (5e7a434).
+
 ## Carried from gen 6 (history)
 
 Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json (gen 7, licensed with conditions; record Site__Agent__Maestro e7405e6 license_gen7.json; image licence/licence.png). Conditions K1, S1, A1, A2, G7-2 met (f809c08 and this commit); S2 is the maestro's with Dinis; the name waits on Dinis.

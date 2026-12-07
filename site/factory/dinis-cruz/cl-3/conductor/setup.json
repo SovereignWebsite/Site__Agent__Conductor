@@ -120,7 +120,7 @@
       "of": "cl-3.conductor gen 6"
     }
   ],
-  "updated": "2026-12-07T14:25Z",
+  "updated": "2026-12-07T16:33Z",
   "leaver_key": {
     "what": "gen 4's conductor-c-4-sovereignwebsite still active in IaC team/keys.json on dev",
     "fix": "land IaC 0241874 alone (gen 4's own signed retirement, on work/conductor.c-key-6); eb8c1c9 on that branch adds gen 5's key, now ended, so it should not land",
@@ -145,10 +145,10 @@
   },
   "secrets_incidents": [],
   "maestro_now": {
-    "agent": "cl-3.maestro@dinis (gen 12)",
-    "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
-    "from": "2026-12-07T13:51Z",
-    "note": "gens 7 to 11 before it; gen 6 started this session"
+    "agent": "cl-3.maestro@dinis (gen 13)",
+    "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg",
+    "from": "2026-12-07T16:31Z",
+    "note": "started by gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ), which started this session"
   },
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/start-prompts/2026-12-07__cl-3.conductor-gen7.md"
 }
