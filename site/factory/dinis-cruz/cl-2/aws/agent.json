@@ -68,7 +68,7 @@
     "since": "2026-12-07T14:50Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T14:50Z",
+  "updated": "2026-12-07T14:52Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": {
@@ -85,5 +85,12 @@
     "file": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/96ae7d4/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.aws.conductor/gen1/licence.json",
     "state": "issued 2026-12-07T14:09Z, valid until the end of gen 1"
   },
-  "setup": "setup.json"
+  "setup": "setup.json",
+  "senior_agents_in_cell": {
+    "design": "design.b@SovereignWebsite.dinis (design reviewer of AgileCell__Platform__AWS)",
+    "security": "cl-2.security@dinis (reviews each PoC)",
+    "cost": "cl-2.accountant@dinis",
+    "licences": "cl-2.licence-to-operate@dinis, cl-2.jml, cl-2.abp",
+    "rule": "brought in, never copied (Dinis, 7 Dec ~14:52 UTC)"
+  }
 }
