@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **19:04 UTC, 7 Dec (date -u):** d4 v5 (factory-viz aba6fc6, no Dinis quotes) verified by me in the F-0024 vault end-to-end/v5/: sha256 4cabfb7c...5814, 14,841,494 B, SHA256SUMS OK. Vault MANIFEST marks v1 to v3 private-only; public pages use v5 only, after the critic's pass.
+
 - **18:56 UTC, 7 Dec (date -u):** Five delivery sites frozen by the editor and passed by the critic on template d887d8d (quote guard now covers every section): F-0012 1b83d89, F-0013 aca95cc, F-0014 0f2829f, F-0015 bfe23b8, F-0021 7ef7a5b. Go-live (pages.yml, github.io, no CNAME) waits on Dinis's yes in this session (batch 15).
 
 - **18:52 UTC, 7 Dec (date -u):** Critic's go-live list (template ee99ae9, all PASS): F-0012 a2fb59c, F-0013 e1fe914, F-0014 935fd51, F-0015 b388062, F-0021 5fa5690. F-0015's three withheld points are already in its public repo files (scope.md, checks.md, result/buy-today.md, sources.json, page-redact.json). Put to Dinis as batch 15 (publish) and 14 (F-0015 content). Copywriter's revised copy Workshop 2bff6c3.
