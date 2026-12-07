@@ -1,0 +1,94 @@
+{
+  "schema": "agent.setup/1 (per Site__Agent__Maestro account-c/licence/jml/.agent-setup.md draft 0.1)",
+  "agent": "cl-1.services.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "model": "opus",
+  "parent": {
+    "agent": "cl-1.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+  },
+  "basis": {
+    "words": "yes start cl-1.infra and cl-1.services.conductor",
+    "where": "cl-1.maestro@dinis gen 2's session",
+    "when": "2026-12-07, before 13:24 UTC"
+  },
+  "lane": "Account A conductor for the Factory: account A's requests (F-0025 first) and the Factory route for account A's agents (cl-1.productions.sovereign-creation's film).",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.maestro@dinis gen 2 (send_message)",
+    "coordinates with cl-4.services.conductor and cl-3.services.conductor through Site__Factory (board.json, request folders)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/services/",
+    "access": "push (session source)",
+    "key_commit": "c8497e2"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "branch": "dev",
+      "role": "requests, board, deliveries",
+      "access": "push (attached 13:27Z 7 Dec)",
+      "push_needed": true,
+      "key_commit": "24304e6"
+    }
+  ],
+  "planned_repositories": [
+    {
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0025__<Name>",
+      "status": "needs Dinis's yes; cl-1.infra manages repositories"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.services.conductor.json",
+    "commit": "c8497e2",
+    "signing_fingerprint": "sha256:60f918706e428640",
+    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (24304e6)",
+    "note": "A session key: it ends with this session."
+  },
+  "wake": "none of its own; woken by Dinis or messages",
+  "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). No outreach, no paid runs, no publishing beyond the Factory's own pages without Dinis's yes in this session.",
+  "budget": {
+    "owner": "Dinis (account A limits)",
+    "paid_tools": "none",
+    "quote_rule": "no paid run and no new session without a quote and Dinis's yes in this session"
+  },
+  "blockers": [
+    {
+      "what": "F-0025: the recording or a transcript (the video page is behind a Cloudflare bot check); may the speakers be named; form; public or private",
+      "who": "Dinis",
+      "since": "2026-12-07T13:30Z"
+    }
+  ],
+  "licence": {
+    "state": "not yet: joiner review asked of cl-1.jml, licence round of cl-1.licence-to-operate (13:35Z 7 Dec)"
+  },
+  "started_at": "2026-12-07T13:24Z",
+  "title": "🟣 cl-1.services.conductor@dinis (gen 1)",
+  "recycle": {
+    "mark": 250000,
+    "recycle_by": 375000,
+    "handover_file": "site/factory/dinis-cruz/cl-1/services/restart.md",
+    "successor_started_by": "cl-1.maestro@dinis (current generation)"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to Site__Agent__Conductor and Site__Factory dev)"
+    ],
+    "not_used": [
+      "AWS",
+      "OpenRouter",
+      "Mistral",
+      "SG/Send",
+      "Suno",
+      "ElevenLabs"
+    ],
+    "secrets_incidents": []
+  },
+  "children": [],
+  "updated_at": "2026-12-07T13:35Z"
+}
