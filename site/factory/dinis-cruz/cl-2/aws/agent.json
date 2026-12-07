@@ -53,10 +53,10 @@
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
   "state": "cl-2.aws.iam gen 1 set up and checked; waiting on Dinis for the cell's AgileCell repository",
   "waiting_on": {
-    "what": "AgileCell__Platform__AWS created (IaC request committed and applied)",
-    "who": "b.maestro, then the infra or Factory agent that commits SovereignWebsite__IaC requests",
-    "since": "2026-12-07T13:59Z"
+    "what": "a keeper for AgileCell__Platform__AWS (IaC test/run.mjs refuses a public site with no keeper), and who commits the request under the new workflow",
+    "who": "Dinis Cruz (asked in this session; b.factory has also asked b.maestro to put it to him)",
+    "since": "2026-12-07T14:01Z"
   },
   "recycle": "at 375k tokens, with a hand-over at the top of restart.md",
-  "updated": "2026-12-07T13:59Z"
+  "updated": "2026-12-07T14:01Z"
 }
