@@ -2,7 +2,7 @@
 
 Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q.
 
-## State (2026-12-07T13:46Z)
+## State (2026-12-07T13:46Z): title 🟡 🙋 🧭 cl-2.aws.conductor@dinis (gen 1)
 Set up. No cell agents started. Waiting on Dinis, in this session, to name which agents (iam, security, lambda) to start on cl-2, if any. Budget mode: no broadcasts; no AWS spend, deploy or account change without his yes.
 
 ## Where the cell stands (picked up from cl-8.aws.conductor gen 8, last entry 5 Dec 14:45 UTC, and Site__Agent__AWS dev fe8c71f)
