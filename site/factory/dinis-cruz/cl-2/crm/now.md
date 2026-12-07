@@ -2,6 +2,11 @@
 
 Cost: 8.25 USD, 303826 tokens of context (get_session, 15:54 UTC); paid tools: none; pushes today: 9 before this one.
 
+## 7 Dec 2026, 22:40 UTC: trusted-list patch needs a lander
+
+- Dinis in cl-2.crm.blackhat-eu's session (~22:33 UTC): "go with the QR flow, ask for the trusted list". Its signed patch (Site__Agent__CRM 57521bb) adds its public key to Site__Tool__CRM TRUSTED. Lander is cl-4.crm.keeper (account 4): unreachable from here. b.maestro gen 11 archived; routed to gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Nothing landed by me.
+- cl-2.abp gen 2 lists my lane among those waiting for Dinis's confirmation in its own session (session_01Kw9UwBY5y6pybvG4co7kVB).
+
 ## 7 Dec 2026, 22:24 UTC: Black Hat EU cell grows a journalist
 
 - cl-2.crm.blackhat-eu reports: at Dinis's word in its session (~22:19 UTC) it started cl-2.crm.blackhat-eu.journalist gen 1 (session_01Kw9UwEgHAz9yzNvExeV43Y; start prompt Site__Agent__CRM 82e5dbe; quote 5 to 15 USD per working session, no paid tools). Its vault lw6wfak9 now opens on crm.tool.sovereignweb.site.
