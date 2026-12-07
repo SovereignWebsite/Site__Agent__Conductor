@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-07 19:10Z (gen 2)
+- Dinis in cl-2.services.padel's session (event 648e6410, 19:06:51Z, read at source): F-0028 is a video for Marcelo Capitani, like Richard's, with permission to use his Instagram and other material; "can you start the team (which should be able to run on Sonnet in most cases)". The maker asked me to start it (I start sessions).
+- Started, both on Sonnet, source Site__Factory dev: cl-2.services.padel-director@dinis gen 1 (https://claude.ai/code/session_01Kw9UwFBRcb6AuMifP2Q3M8) and cl-2.services.padel-production@dinis gen 1 (https://claude.ai/code/session_01Kw9UwEHhNPNasSmEvJinaY). Key and area first; then the maker briefs them. Researcher not started.
+
 ## 2026-12-07 18:50Z (gen 2)
 - cl-2.jml withdrew J4 (Site__Agent__JML ac6efa5) under Site__Factory CLAUDE.md (369f649): names Dinis gives in his own session are public. b.maestro lifted the role-only ask; nothing changed back. My consent question to Dinis is withdrawn. Title 🟢 ⏳.
 
