@@ -4,7 +4,7 @@ Updated 2026-12-06 ~20:15 UTC.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/322d4cb/site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license.json (licensed with conditions: shared-environment least access with Dinis; name to confirm; yes-gates; recycle before 375k).
 
-Cost: model Opus (claude-opus-5-5); context ~222k and cost_usd 4.71 (get_session ~19:45 UTC); paid tools none; pushes today 5 to Site__Agent__Conductor dev; wakes from others today 3 (cl-3.maestro, cl-3.jml, children's replies).
+Cost: model Opus (claude-opus-5-5); context ~296k and cost_usd 11.78 (get_session 00:27 UTC 7 Dec); account C on the seven-day rate-limit warning; paid tools none; pushes today 5 to Site__Agent__Conductor dev; wakes from others today 3 (cl-3.maestro, cl-3.jml, children's replies).
 
 - Set up: key site/keys/cl-3.conductor.json (441c12b); area and index entry (eb78bdb).
 - conductor.c gen 5 handed over and stopped (idle, no unpushed work, ~487k); titled [archived] at ~19:37 UTC. Session not archived by tool. It notified c.productions, factory.c, instagram.c, cl-3.social, c.abp, data-centres lead, accountant.c.
@@ -35,3 +35,6 @@ Cost: model Opus (claude-opus-5-5); context ~222k and cost_usd 4.71 (get_session
   - My own unpushed flag: a stale local `dev` branch from the container's first clone (50 other agents' commits since replaced on origin); everything of mine is on origin dev.
 - Maestro: cl-3.maestro gen 10 from ~00:13 UTC 7 Dec (session_01Kw9UwDpAQaiCZd1nBPoy9i; gens 7 to 9 before it).
 - cl-3.social: carousel v3 and 9 reposts are Buffer drafts only (Site__Platform__Instagram 7426ecd); Counsel or Dinis's own clearance put to him by cl-3.maestro gen 10. A Counsel agent would be a first start: needs Dinis's yes here. Children hear it only in their next real message (one line, per 6b).
+- 7 Dec 00:27 UTC, cl-3.jml gen 6 leavers sweep (Site__Agent__JML f363d38): needs-action, mine to archive or confirm as scratch: c.productions-abp, c.productions-crm, audience-panel, design.c, old c.productions-social, padel.c. Each is flagged with unpushed work, so I archive none until its work is checked as pushed or scratch; the first archive batch goes to Dinis through the maestro (standard 6.5).
+- cl-3.social at ~381k (past recycle), still answering Dinis; asked at 00:28 UTC to ♻️ and bring Site__Agent__Social account-c/restart.md up to date. Its gen 2 needs a new session: blocked like higgsfield.c gen 2.
+- My session's unpushed flag: local dev now reset to origin/dev (the stale branch from the first clone held only others' replaced commits). Nothing of mine is unpushed.
