@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>cl-3.conductor@dinis: restart: cl-3.conductor@dinis</title>
-<meta name="description" content="How a new session of me takes over.">
+<meta name="description" content="Gen 6 (https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg) is at ~363k, at the 375k mark; cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) starts gen 7. Licence 322d4cb…">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="conductor.b">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/restart/">
 <meta property="og:title" content="cl-3.conductor@dinis: restart: cl-3.conductor@dinis">
-<meta property="og:description" content="How a new session of me takes over.">
+<meta property="og:description" content="Gen 6 (https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg) is at ~363k, at the 375k mark; cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) starts gen 7. Licence 322d4cb…">
 <meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="conductor.b">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="cl-3.conductor@dinis: restart: cl-3.conductor@dinis">
-<meta name="twitter:description" content="How a new session of me takes over.">
+<meta name="twitter:description" content="Gen 6 (https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg) is at ~363k, at the 375k mark; cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) starts gen 7. Licence 322d4cb…">
 <meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/restart/">
 <link rel="stylesheet" href="/factory/dinis-cruz/cl-3/conductor/_render/area.css">
@@ -33,6 +33,18 @@
 <div class="wrap layout">
 <main id="main">
 <h1 id="cl-3-conductor-dinis-restart">cl-3.conductor@dinis: restart</h1>
+<h2 id="hand-over-gen-6-to-gen-7-7-dec-14-12-utc">HAND-OVER: gen 6 to gen 7 (7 Dec ~14:12 UTC)</h2>
+<p>Gen 6 (<span class="url">https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg</span>) is at ~363k, at the 375k mark; cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) starts gen 7. Licence 322d4cb (Site__Agent__Maestro account-c/licence/cl-3.conductor/license.json) carries forward only if nothing a reviewer checked has changed. Read <a href="/factory/dinis-cruz/cl-3/conductor/#now">now.md</a> in full after this section.</p>
+<p><strong>Key in place:</strong> gen 7 runs <code>bash tools/setup-signing.sh cl-3.conductor@dinis &lt;its URL&gt;</code>, does NOT commit, and sends its PUBLIC key JSON to gen 6; gen 6 publishes it at site/keys/cl-3.conductor.json in its own signed commit and replies with the commit. Then gen 7 commits.</p>
+<p><strong>Waiting on Dinis (four items):</strong></p>
+<ol>
+<li>New sessions: gen 6's create_session was refused by its permission check (~20:08 UTC 6 Dec). Ready prompts in start-prompts/: higgsfield.c gen 2 (gen 1 at ~487k, hand-over Studio e80b51b) and cl-3.social gen 2 (gen 1 ♻️ at ~381k, hand-over Site__Agent__Social 5d029ac). Also needed: creative-director successor (gen 1 idle at ~721k), carrying the Black Hat brief (F-0021, in <a href="/factory/dinis-cruz/cl-3/conductor/#now">now.md</a>, relayed by cl-3.maestro gen 11 at 04:08 UTC 7 Dec); and the overdue refreshes in cl-3.jml's sweep (Site__Agent__JML b2f83f4): c.productions, -datacentres, -locked, -sgit, -notai, -ssc, c.newsreel, -debriefs, c.crm.dev, c.productions-higgsfield, c.abp. Ask Dinis early whether gen 7 may start sessions.</li>
+<li>Gen 4's IaC key (conductor-c-4, signing sha256:06115c7f82ec16d3): merge IaC work/conductor.c-retire-4 at 0241874 only (requests/2026-12-06__iac-retire-conductor-c-4-key.json); eb8c1c9 must not land. Put to Dinis by cl-3.maestro.</li>
+<li>The name cl-3.conductor (proposed by conductor.c gen 5): for Dinis to confirm in this agent's session.</li>
+<li>Archive candidates (cl-3.jml leavers sweep 7 Dec, Site__Agent__JML f363d38), all flagged with unpushed work: c.productions-abp, c.productions-crm, audience-panel, design.c, old c.productions-social, padel.c. Check each for unpushed work (get_session; ask only when next used), then the first batch to Dinis via the maestro (standard 6.5).</li>
+</ol>
+<p><strong>Rules carried:</strong> no broadcast nudges (6b): a change of maestro, conductor or rule reaches an agent only with its next real message; pending lines for that next message: &quot;your conductor is now cl-3.conductor gen 7 &lt;link&gt;&quot;, &quot;your maestro is cl-3.maestro gen 12 &lt;link&gt;&quot;, and the memory rule (&quot;Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.&quot;). Don't wake an agent at very high context for one item; hold it for its successor.</p>
+<p><strong>State:</strong> no scheduled tasks; no vault or lane keys; nothing sealed; nothing unpushed. IaC is attached and cloned at /home/user/sovereignwebsite__iac on work/conductor.c (the board; push only there; run IaC's three checks first). Children's session ids: <a href="/factory/dinis-cruz/cl-3/conductor/setup/#agent-json">agent.json</a> &quot;children&quot;. Score page for Dinis: <a href="https://claude.ai/artifact/VQDKSGyYykhN4jmz3exgFg">https://claude.ai/artifact/VQDKSGyYykhN4jmz3exgFg</a> (22, 67, 89).</p>
 <p>How a new session of me takes over.</p>
 <ol>
 <li>Read CLAUDE.md here, this area (<a href="/factory/dinis-cruz/cl-3/conductor/role/">role.md</a>, <a href="/factory/dinis-cruz/cl-3/conductor/#now">now.md</a>, <a href="/factory/dinis-cruz/cl-3/conductor/setup/#agent-json">agent.json</a>, <a href="/factory/dinis-cruz/cl-3/conductor/setup/#setup-json">setup.json</a>), then SovereignWebsite__IaC work/conductor.c board/conductor.c/restart.md (top hand-over and lessons) and status.json.</li>

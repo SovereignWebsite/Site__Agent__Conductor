@@ -25,7 +25,7 @@
     "fingerprint": "sha256:e9a328fb1abf4073",
     "signing_fingerprint": "sha256:e492d58040d87f3c"
   },
-  "state": "🟢 licensed with conditions (322d4cb); waiting on Dinis for higgsfield.c gen 2's start, the gen 4 key merge and the name",
+  "state": "♻️ recycling at ~363k: hand-over at the top of restart.md; gen 7 to be started by cl-3.maestro gen 12",
   "waiting_on": [
     {
       "what": "confirmation of the name cl-3.conductor",
@@ -49,12 +49,12 @@
     }
   ],
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
-  "title": "🟢 🙋 🪪 🧭 cl-3.conductor@dinis (gen 6)",
+  "title": "🟢 🙋 ♻️ 🪪 🧭 cl-3.conductor@dinis (gen 6)",
   "recycle": {
     "mark": 375000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-07T13:52Z",
+  "updated": "2026-12-07T14:12Z",
   "children": {
     "factory.c": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
     "c.productions": "session_01Kw9UwFKKcjpnjowyxD9JQD",
