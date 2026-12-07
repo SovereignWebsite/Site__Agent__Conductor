@@ -18,6 +18,8 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 **Key:** gen 2, id cl-3.services.conductor-2, signing sha256:12906658761e2d29, published in place by gen 1 (d684ab6); gen 1's under site/keys/retired/.
 
+**To pass with the next real message to cl-3.services.video, cl-3.suno, cl-3.elevenlabs:** Licence to Operate publishing steps (.agent-setup.md 5b.3, from cl-3.maestro gen 12 at 15:05Z); "factory" means the services factory only, the old Factory is infra (Site__Agent__Maestro 906c761, relayed by cl-3.maestro gen 13 at 19:07Z).
+
 ## Agents
 - cl-3.services.video@dinis gen 1, https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp: licensed with conditions (Site__Agent__Maestro b503c71); emoji time-lapse vault usupzx9j live.
 
