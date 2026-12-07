@@ -1,6 +1,10 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 8.25 USD, 303826 tokens of context (get_session, 15:54 UTC); paid tools: none; pushes today: 9 before this one.
+Cost: 19.86 USD, 414669 tokens of context (get_session, 23:13 UTC); paid tools: none; pushes today: 18 before this one.
+
+## 7 Dec 2026, 23:14 UTC: ♻️ gen 1 past 380k
+
+- Hand-over updated at the top of restart.md; asked b.maestro gen 12 to start gen 2.
 
 ## 7 Dec 2026, 23:13 UTC: lane approval relayed by cl-2.abp
 

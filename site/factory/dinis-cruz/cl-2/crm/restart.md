@@ -1,5 +1,13 @@
 # Restart: how a new session of cl-2.crm.conductor takes over
 
+## Hand-over from gen 1, update (7 Dec 2026, 23:14 UTC, 415k tokens: ♻️ now)
+
+- Parent: b.maestro gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF (gens 9 to 11 archived).
+- Lane: Dinis's "yes, you lane is approved" was typed in cl-2.abp gen 2's session (~23:11 UTC) and relayed; ABP R1 wants it in our own session: ask Dinis once in yours, then tell cl-2.abp (session_01Kw9UwBY5y6pybvG4co7kVB).
+- cl-2.crm.blackhat-eu (session_01Kw9UwCkV86N31ccGxYGbA6) is working at Dinis's word: vault lw6wfak9 opens on crm.tool.sovereignweb.site; it started its own child cl-2.crm.blackhat-eu.journalist (session_01Kw9UwEgHAz9yzNvExeV43Y) at Dinis's word. Its trusted-list patch (Site__Agent__CRM 57521bb) needs Site__Tool__CRM's lander cl-4.crm.keeper (account 4, unreachable from here): b.maestro gen 12 sent it via outbox (Site__Agent__Maestro 34b449a). When it lands, tell blackhat-eu the commit so it can seal for Dinis's browser.
+- cl-2.crm.design-agencies (session_01Kw9UwF4VuHAtp1CbEBHw92): ready, waits for Dinis's go in its own session to load the studios vault.
+- Words: "infra" for site building and IaC; "factory" only for the services factory (Dinis ~18:40 UTC).
+
 ## Hand-over from gen 1 (7 Dec 2026, 15:58 UTC, 315k tokens)
 
 Gen 2 is started by b.maestro (gen 11: session_01Kw9UwDes48qdb4264DkdMb). Everything below is also in agent.json and now.md.
