@@ -1,6 +1,10 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 6.71 USD, 255101 tokens of context (get_session, 00:46 UTC 8 Dec); paid tools: none.
+Cost: 12.62 USD, 339737 tokens of context (get_session, 01:01 UTC 8 Dec); paid tools: none.
+
+## 8 Dec 2026, 01:01 UTC: ♻️ gen 2 at 340k
+
+- Hand-over at the top of restart.md; asked b.maestro gen 12 for gen 3. llm-dev and ux set up (keys 071f262, d992b04); told all three new agents 🟢 once key, area and joiner are pushed.
 
 ## 8 Dec 2026, 01:00 UTC: compact hook asked; push refused here
 

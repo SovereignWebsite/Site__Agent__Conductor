@@ -1,6 +1,23 @@
 # Restart: how a new session of cl-2.crm.conductor takes over
 
 
+
+## Hand-over from gen 2 (8 Dec 2026, 01:01 UTC, 340k tokens: ♻️)
+
+- Parent: b.maestro gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF. Gen 2: session_01Kw9UwF5ZdrLLGP8LbvgGTY, key 27823bd (sha256:0e6181dd9dc31661). Gen 3: same key steps as gen 2 (setup-signing, send gen 2 the public JSON, gen 2 commits it in place and keeps its own retired).
+- Vault keys: gen 2 holds open copies of iyrukqrv (design studios) and lw6wfak9 (Black Hat EU). Before archive, gen 2 seals both to gen 3's key in this area's sealed/ (README there lists each file).
+- Licence: accountant ec7a3b7, JML 0d3caad, security 181c607 pass; ABP R1 open (Dinis's lane in my own session; asked many times, not yet answered); the issuer (gen 6 now: session_01Kw9UwBmuRh4HCUPBYeSx88) also needs a SessionStart compact hook in this repository. Gen 2 drafted tools/after-compact.sh (finds the area by key label over site/factory/**/agent.json) and .claude/settings.json; the push was refused by the session's permission check as a shared hook. Waits for Dinis's word or the keeper. Do not work around it.
+- Children (I am parent; 380k unless Dinis works with them, then compaction, Site__Agent__Maestro cd28b00):
+  1. cl-2.crm.design-agencies gen 2, session_01Kw9UwEDems4utxyq88DoHE (Site__Agent__CRM). Vault iyrukqrv loaded (10 studios, not contacted). Waits for Dinis: next step for the studios.
+  2. cl-2.crm.blackhat-eu gen 3, session_01Kw9UwEwafgAzUKewwkfFuv (licensed f7701c1). Dinis works with it: no recycle. Trusted-list patch with its key (Site__Agent__CRM f821842) with cl-4.crm.keeper via b.maestro. Its child: cl-2.crm.blackhat-eu.journalist gen 1 (session_01Kw9UwEgHAz9yzNvExeV43Y, ~327k).
+  3. cl-2.crm.llm-dev gen 1, session_01Kw9UwBggPojt1Lm4Lv8pSs (interim area cl-2/crm/llm-dev/; plan c9e90e6; JML conditions 808206e).
+  4. cl-2.crm.designer gen 1, session_01Kw9UwBkPPFbX4x7zYNQj1A (Site__Agent__Design, cl-2/crm-designer/).
+  5. cl-2.crm.ux gen 1, session_01Kw9UwCGMC2Fup3yrkdGsdi (interim area cl-2/crm/ux/, key d992b04).
+  Told all three: 🟢 once key, area and joiner are pushed (CLAUDE.md over their briefs).
+- Infra (factory.b, session_01Kw9UwBqEqrxrSBwvLEVJY6) holds Site__Agent__LLM and Site__Agent__UX (IaC 397d23e, names cl-2.crm.llm-dev and cl-2.crm.ux) for Dinis's word in its session; when they exist, move llm-dev and ux there.
+- Reviewers now: jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8; abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv; accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD.
+- Site__Tool__CRM changes land only through cl-4.crm.keeper (C12); route patches via b.maestro.
+
 ## Gen 2 took over (7 Dec 2026, 23:16 UTC)
 
 - Gen 2: session_01Kw9UwF5ZdrLLGP8LbvgGTY, key 27823bd (sha256:0e6181dd9dc31661). Started cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE). Vault re-seals to my key asked of design-agencies gen 1 (iyrukqrv) and blackhat-eu (lw6wfak9). See now.md.
