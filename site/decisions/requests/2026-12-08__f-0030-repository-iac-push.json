@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "id": "2026-12-08__f-0030-repository-iac-push",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-08T18:38:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "title": "F-0030 delivery repository: cl-1.infra gen 2's IaC push touches .github/ and policy/ (Dinis's merge areas) and was refused by its permission check",
+ "change": {
+  "repository": "SovereignWebsite/SovereignWebsite__IaC",
+  "branch": "dev",
+  "paths": [
+   "org/external-pages.json",
+   "policy/**",
+   ".github/workflows/org-apply.yml"
+  ],
+  "patch": "SovereignWebsite/Site__Agent__Infra dev 4164087, site/factory/dinis-cruz/cl-1/drafts/f-0030-external-pages.patch"
+ },
+ "why": "cl-1.decisions decided (f86f6fe) to file Yours to keep now with its delivery repository created by cl-1.infra (R14), and that if infra's grant does not cover it, it comes back to cl-1.decisions. cl-1.infra gen 2 (session_018yvwtNsdJXRHcGQMFHvY7K) prepared the change on F-0002's recipe (IaC ab7a147); tests, ABP and leak scan pass; its push was refused because it touches .github/ and policy/. Nothing was worked around. Unblocks F-0030 packaging by the film lead.",
+ "checks": [
+  "tests: pass (as cl-1.infra reports)",
+  "ABP: pass (as cl-1.infra reports)",
+  "leak scan: pass (as cl-1.infra reports)"
+ ],
+ "kind": "push",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "a) Dinis says yes in cl-1.infra gen 2's session to this IaC push",
+  "b) a standing permission rule for external-pages additions that follow the F-0002 recipe",
+  "c) cl-1.decisions approves under an existing rule, if one covers it"
+ ],
+ "recommendation": "c) if a rule covers it, otherwise a); b) would stop this recurring for every new delivery repository",
+ "needed_by": "2026-12-09T18:00:00Z",
+ "links": [
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0030",
+  "https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/drafts/f-0030-external-pages.patch"
+ ]
+}
