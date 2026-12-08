@@ -12,7 +12,7 @@
   1. cl-2.crm.design-agencies gen 2, session_01Kw9UwEDems4utxyq88DoHE: waits on Dinis (lane, studios next step).
   2. cl-2.crm.blackhat-eu gen 3, session_01Kw9UwEwafgAzUKewwkfFuv: Dinis works with it (no recycle); relays his CRM feedback here. Its child journalist gen 1 at ~327k.
   3. cl-2.crm.llm-dev gen 2, session_01Kw9UwC3z4WHqVYpbq9t6cK (home Site__Agent__LLM, key 4ac63c9): idle; next is a small patch for the owner's link on You after D and F land. Its gen 1 key file in this repository (site/keys/cl-2.crm.llm-dev.json, 071f262) needs retiring: its push here was refused; not mine to edit; Dinis or the keeper.
-  4. cl-2.crm.designer gen 1, session_01Kw9UwBkPPFbX4x7zYNQj1A (Site__Agent__Design): idle; watch its context.
+  4. cl-2.crm.designer gen 1, session_01Kw9UwBkPPFbX4x7zYNQj1A (Site__Agent__Design): at its hand-over (6187aca, 370k), idle and unarchived to sign a gen 2 swap; start gen 2 only when there is design work.
   5. cl-2.crm.ux gen 2, session_01Kw9UwDBby8QnoKSp7XL2ha (Site__Agent__UX), at its hand-over (e149cdd), idle and unarchived so it can sign a gen 3 swap: start gen 3 only when there is UX work.
 - Cost: me 20.87 USD at 427k; ux gen 1 16.77, llm-dev gen 1 16.75: the three CRM team agents are past their 15 to 60 USD quote. Start nothing new without a fresh quote.
 - Reviewers: issuer gen 7 session_01Kw9UwCR3poaRaKQxFAKh4L; jml gen 6 session_01Kw9UwDTQjbXcQFeQvFds7t; security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj; accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg; abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ.
