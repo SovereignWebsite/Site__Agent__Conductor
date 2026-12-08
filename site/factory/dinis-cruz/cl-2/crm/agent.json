@@ -95,7 +95,8 @@
       "repos": "interim Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/llm-dev/ until infra creates Site__Agent__LLM; work Site__Tool__CRM (read; patches via cl-4.crm.keeper)",
       "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
       "state": "onboarding",
-      "home": "SovereignWebsite/Site__Agent__LLM dev, site/factory/dinis-cruz/cl-2/crm/llm-dev/ (key 79ba4bc, area 06a6bbc; pointer in this repository b06c0ac; all signed by its key, checked 01:18 UTC 8 Dec)"
+      "home": "SovereignWebsite/Site__Agent__LLM dev, site/factory/dinis-cruz/cl-2/crm/llm-dev/ (key 79ba4bc, area 06a6bbc; pointer in this repository b06c0ac; all signed by its key, checked 01:18 UTC 8 Dec)",
+      "successor": "gen 2 started 02:19 UTC 8 Dec, session_01Kw9UwC3z4WHqVYpbq9t6cK (start prompt bc8e77c); gen 1 hand-over Site__Agent__LLM 6f547e1; archive gen 1 after the swap"
     },
     {
       "agent": "cl-2.crm.designer@dinis",
@@ -111,8 +112,8 @@
     },
     {
       "agent": "cl-2.crm.ux@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
       "role": "UX, CRM team: flows and friction on the CRM tool, chat and drawers; Licence to Operate image (reading order, phone, --short form, accessibility)",
       "start_prompt": "start-prompts/cl-2.crm.ux.md (d1022e1)",
       "started": "2026-12-08T00:56Z",
@@ -120,7 +121,9 @@
       "repos": "interim Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/ux/ until infra creates Site__Agent__UX; work Site__Tool__CRM (read)",
       "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
       "state": "onboarding",
-      "home": "SovereignWebsite/Site__Agent__UX dev, site/factory/dinis-cruz/cl-2/crm-ux/ (key 37b5ccb, area d2f1d92, compact hook 83d892f as that repository's first keeper; pointer in this repository f42bf2e; all signed by its key, hook read, checked 01:19 UTC 8 Dec)"
+      "home": "SovereignWebsite/Site__Agent__UX dev, site/factory/dinis-cruz/cl-2/crm-ux/ (key 37b5ccb, area d2f1d92, compact hook 83d892f as that repository's first keeper; pointer in this repository f42bf2e; all signed by its key, hook read, checked 01:19 UTC 8 Dec)",
+      "previous_session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi (gen 1, recycled ~320k at its word, archived by me 02:19 UTC 8 Dec; Dinis typed and uploaded nothing there)",
+      "key": "Site__Agent__UX a3da622 (gen 2: sha256:41217beba245c863, signing sha256:3a46d8f4d061c7e2), swapped in by gen 1"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",

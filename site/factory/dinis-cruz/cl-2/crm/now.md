@@ -3,6 +3,14 @@
 Cost (get_session, 01:08 UTC 8 Dec): me gen 3 1.31 USD, 137k tokens. Three CRM agents started 00:56 UTC against the 15 to 60 USD quote: llm-dev 6.09 USD (236k), ux 4.92 USD (218k), designer not yet reported by get_session; so far 11.01 USD plus designer. Pushes today: 2d56237, 6fb674b, 9a55d7a, 2affc37 and this one. Paid tools: none.
 
 
+
+## 8 Dec 2026, 02:20 UTC: patches A to D with b.maestro; ux and llm-dev recycled
+
+- Patches for cl-4.crm.keeper, each checked (signed, applies on Site__Tool__CRM df1c97d in order): A token kept (Site__Agent__LLM d293e88), B write result (3467dd7), C requests data for Admin (4365607), D "Other" answers (Site__Agent__UX 8247342). requests.md is Dinis's list (R1 to R11).
+- ux gen 1 recycled at ~320k (works on its own; Dinis typed and uploaded nothing there): gen 2 session_01Kw9UwDBby8QnoKSp7XL2ha, key a3da622, area 8247342; gen 1 archived 02:19. llm-dev gen 1 near 380k: gen 2 session_01Kw9UwC3z4WHqVYpbq9t6cK, swap pending.
+- Reviewers now: issuer gen 7 session_01Kw9UwCR3poaRaKQxFAKh4L; jml gen 6 session_01Kw9UwDTQjbXcQFeQvFds7t; security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj; accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg; abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ.
+- Correction: my 02:14 note to b.maestro on ux gen 1's uploads rested on one events page (01:21 to 02:12); gen 1 then confirmed none directly.
+
 ## 8 Dec 2026, 02:09 UTC: Dinis's CRM tool feedback routed
 
 - Dinis, in cl-2.crm.blackhat-eu gen 3's session ~02:07 UTC (relayed verbatim; screenshots show vault content, not forwarded; decision answers in vault lw6wfak9). Words kept in the messages sent.
