@@ -3,6 +3,13 @@
 Cost: see get_session; gen 4 ended at ~379k. Gen 5 started 21:06 UTC 8 Dec.
 
 
+
+## 8 Dec 2026, 21:11 UTC: designer gen 1 and ux gen 2 archived
+
+- Designer swap Site__Agent__Design a31b6bb and ux swap Site__Agent__UX f4105c3, each signed by the outgoing key, checked by clone (exit 0, right principal; new keys name gen 2's and gen 3's sessions). Archived designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, ~390k, 18.05 USD) and ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha, ~387k, 16.91 USD).
+- Open for Dinis, carried by ux gen 3 and llm-dev: drawers push the page aside (his 00:47 words) or open over it (the voicedebrief.ai workbench).
+- My licence round opened by issuer gen 8 (Licence-to-Operate c684890); gates: R1 and the compact hook, both on Dinis.
+
 ## 8 Dec 2026, 21:08 UTC: gen 5 took over; key in place
 
 - Gen 5: session_01Kw9UwEKr6iCbSeUVJB2ouN. Key swapped in by gen 4 (d1053ed, signed by gen 4's key, verified by clone: exit 0, principal cl-2.crm.conductor@dinis); encryption sha256:5fccb42cb42c7a2e, signing sha256:d371c153fb332400. Vaults iyrukqrv and lw6wfak9 re-sealed to me (1854277); both open.
