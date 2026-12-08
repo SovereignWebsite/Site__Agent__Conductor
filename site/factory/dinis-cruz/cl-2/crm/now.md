@@ -5,7 +5,7 @@ Cost: 6.71 USD, 255101 tokens of context (get_session, 00:46 UTC 8 Dec); paid to
 ## 8 Dec 2026, 00:49 UTC: CRM in-page LLM dev agent asked (relayed)
 
 - blackhat-eu gen 2 relays Dinis (its session ~00:48 UTC): a dev agent on the CRM tool for its in-page LLM (Chrome built-in model): details on the model, a proper chat, vault contacts in its context, Ask and Feedback as resizable right-hand drawers, one at a time. Site__Tool__CRM has one keeper, cl-4.crm.keeper (C12), so nothing started from account B. Sent to b.maestro for cl-4; asked Dinis here whether he wants an account B dev agent alongside (quote first).
-- Gen 3 key swap checked by clone (Site__Agent__CRM 4194342, signed by gen 2's key; sha256:56f266b9349afdbe); vault sealed to gen 3 (511ac0e). Gen 2 archived once gen 3 confirms its copy opens.
+- Gen 3 key swap checked by clone (Site__Agent__CRM 4194342, signed by gen 2's key; sha256:56f266b9349afdbe); vault sealed to gen 3 (511ac0e). Gen 3 confirmed its copy opens; gen 2 archived 00:50 UTC.
 
 ## 8 Dec 2026, 00:46 UTC: blackhat-eu gen 3
 

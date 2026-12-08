@@ -67,9 +67,9 @@
       "started": "2026-12-07T15:55Z",
       "started_by": "cl-2.crm.conductor gen 1 at Dinis's word in my session (~15:53 UTC)",
       "repos": "Site__Agent__CRM dev (source), area site/factory/dinis-cruz/cl-2/blackhat-eu/; Site__Tool__CRM (read, vault tooling)",
-      "state": "gen 3 started 8 Dec 00:46 UTC, onboarding",
-      "key": "Site__Agent__CRM d8b4438 (gen 2: sha256:f864fd473433ea2f, signing sha256:059605775b394b41), swapped in by gen 1",
-      "vault": "lw6wfak9, sealed to Dinis, conductor gen 2 (Site__Agent__CRM d5bbdf2) and blackhat-eu gen 2 (my sealed/ e1fa886)",
+      "state": "gen 3 running; licence round and JML mover asked",
+      "key": "Site__Agent__CRM 4194342 (gen 3: sha256:56f266b9349afdbe, signing sha256:c312eee882a608ff), swapped in by gen 2",
+      "vault": "lw6wfak9, sealed to gen 3 (511ac0e, opens), Dinis, me and b.maestro gen 12",
       "children": [
         {
           "agent": "cl-2.crm.blackhat-eu.journalist@dinis",
@@ -80,7 +80,7 @@
           "quote": "about 5 to 15 USD per working session; no paid tools"
         }
       ],
-      "previous_session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH (gen 2, ♻️ hand-over Site__Agent__CRM b597666 at ~350k; archive after key swap and vault seal). Gen 1 session_01Kw9UwCkV86N31ccGxYGbA6 archived 7 Dec 23:21 UTC",
+      "previous_session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH (gen 2, ♻️ hand-over Site__Agent__CRM b597666 at ~350k; archived by me 8 Dec 00:50 UTC). Gen 1 session_01Kw9UwCkV86N31ccGxYGbA6 archived 7 Dec 23:21 UTC",
       "licence": "gen 2 licensed 00:01 UTC 8 Dec, Site__Agent__Licence-to-Operate f0e8693, licence.json at Site__Agent__CRM 4cf05cb",
       "trusted_list": "gen 1 patch trusts a retired key; replacement with gen 2 key (Site__Agent__CRM b06746d) sent by it to b.maestro gen 12 for cl-4.crm.keeper"
     }
