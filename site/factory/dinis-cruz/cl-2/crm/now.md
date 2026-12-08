@@ -1,6 +1,11 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: gen 2, get_session at 23:16 UTC reports no usage yet for this session (used_tokens 0, no cost field); first figure at the next wake. Paid tools: none. Pushes today (gen 2): 2 with this one.
+Cost: 6.71 USD, 255101 tokens of context (get_session, 00:46 UTC 8 Dec); paid tools: none.
+
+## 8 Dec 2026, 00:46 UTC: blackhat-eu gen 3
+
+- cl-2.crm.blackhat-eu gen 2 handed over at ~350k (Site__Agent__CRM b597666): Dinis has lw6wfak9 open in his browser; six decisions for him in the vault; trusted-list patch with gen 2's key with cl-4 via b.maestro (Site__Agent__Maestro 6304aa4). Started gen 3: session_01Kw9UwEwafgAzUKewwkfFuv. Gen 2 swaps the key and seals the vault to gen 3; then I archive gen 2.
+- Two recycles of this child in under 9 hours: watch its pace.
 
 ## 8 Dec 2026, 00:03 UTC: blackhat-eu gen 2 licensed
 
