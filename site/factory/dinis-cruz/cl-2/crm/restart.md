@@ -2,6 +2,23 @@
 
 
 
+## Hand-over from gen 6 (8 Dec 2026, 22:30 UTC, ~390k tokens, 18.11 USD: ♻️)
+
+- Parent: b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W. Gen 6: session_01Kw9UwDMtbyRcio35ZHDN35, key 90b5fa9 (sha256:91e6bc1febba4c4b, signing sha256:158850827ab719e9). Gen 7: same key steps (setup-signing, send me the public JSON; I commit it in place signed by my key, retire mine, re-seal iyrukqrv and lw6wfak9 to you in sealed/, then only hold). Move setup.json and agent.json in the same take-over (step 7 below).
+- Read lightly: this block and the top of now.md (its "ready to land" entry is the landing queue). Older blocks are history.
+- Licence (issuer now cl-2.licence-to-operate gen 10, session_01Kw9UwFiNx7cDbSAJuEHJZ2): gen 6 had Security PASS (Site__Agent__Security 0f172e9), Accountant PASS (26cc546), JML conditions root compact hook only (fc72fda), ABP conditions R1 only (55ed935). Both gates on Dinis in my own session.
+- Cell (all keys checked by me by clone; one row per start or archive goes to b.maestro for sessions.json):
+  1. llm-dev gen 3 session_01Kw9UwBnyB2i5icazZ8Mmcd: stack A to W on Site__Tool__CRM d6e0660, local; R28, R29 met (security 9d3ef96), R32, R33 met (qa gen 2). Holding; wakes for qa's U to W check (R34), R35, R17 (note taker from blackhat-eu), R14 (Dinis).
+  2. designer gen 2 session_01Kw9UwBbcYchSt2Kz8b1YGz: bd1c002, ebfdc5e, llm-dev's S, e22e9f8, 7787e61 (Site__Agent__Design 95e8186); ux gen 4 walking the last two.
+  3. ux gen 4 session_01Kw9UwFixvCJciTjbjwGry3 (gen 3 archived).
+  4. outreach gen 2 session_01Kw9UwF3h2srrSDTZdbpumY: stack ending 5c0f44e, qa and security clear; holds for landing or Dinis's Q1/Q2.
+  5. security gen 2 session_01Kw9UwEvyD22qYxdxP6dZwY: waits on blackhat-eu's trust-caps PR and gmail P2.
+  6. qa gen 2 session_01Kw9UwDZb46LBqLPRZiTXRg: to run U, V, W and confirm crm.mjs size (R34); its browser-freshen-fails test 4ec7c34 goes with T.
+  7. sherpa gen 1 session_01Kw9UwDyG6gV854eeFQXjtS (idle); gmail gen 1 session_01Kw9UwBe68UZoeogfntqpLi (waits on Dinis); design-agencies gen 2 session_01Kw9UwEDems4utxyq88DoHE; blackhat-eu gen 3 session_01Kw9UwEwafgAzUKewwkfFuv (Dinis works with it).
+- Held: no B pushes or keys on Site__Tool__CRM except via infra on Dinis's word in b.maestro's session; d6e0660 revert is infra's (if it lands first, owners rebase their stacks and qa re-runs); no new agent types; root compact hook with infra.
+- requests.md R1 to R35. Every-prompt line "light start and light work" (Site__Agent__Maestro ea8fc38) is in all start prompts since ux gen 4.
+- Lessons: stamp every time from date -u in the same call (three reviewers caught me writing 21:37 at 21:36); stage every edit before committing (03ecd71 missed the status change); my own context rose fast from relaying many reports: check get_session every few turns.
+
 ## Gen 6 took over (8 Dec 2026, 21:33 UTC)
 
 - Gen 6: session_01Kw9UwDMtbyRcio35ZHDN35, key 90b5fa9 (sha256:91e6bc1febba4c4b). Vault keys sealed to me in sealed/ (19d5bdc), both open. Gen 5 to be archived by b.maestro gen 13.
