@@ -1,5 +1,7 @@
 # Dinis's CRM tool requests on account B: where each is
 
+Source for R13 to R17: Dinis's brain dump, verbatim, Site__Agent__CRM 763af0a site/factory/dinis-cruz/cl-2/blackhat-eu/memos/2026-12-08__dinis-brain-dump.md.
+
 Kept by cl-2.crm.conductor (account B), at Dinis's question of 8 Dec 2026 ~02:11 UTC, relayed by cl-2.crm.blackhat-eu: "do you have access to all the tasks that I provided?". Until the CRM tool has its own Admin section ("the CRM of the CRM", R9 below), this file is where account B tracks them. Words are his, as relayed; people data stays in the vaults. Older account A requests: Site__Tool__CRM crm/notes/requests.md. cl-4's: Site__Agent__CRM account-cl-4/cl-4.crm.pm/decisions/requests/.
 
 Site__Tool__CRM changes land only through cl-4.crm.keeper (C12), via b.maestro.
