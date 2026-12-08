@@ -15,7 +15,7 @@ The CRM tool's Admin data reads this table by its headings (Site__Agent__LLM pat
 | R5 | ~02:07 | Icon navigation at the top; more items surfaced on the main view | cl-2.crm.designer, ux | icons: patch E (Site__Agent__Design 1a8d71f) sent to b.maestro for cl-4.crm.keeper 02:30; more items on the main view: patch F (Site__Agent__UX 526f494) sent 02:37 |
 | R6 | ~02:07 | Denser layout (his picture 5: the More menu and big buttons) | cl-2.crm.ux | patch F (Site__Agent__UX 526f494) sent to b.maestro for cl-4.crm.keeper 02:37 |
 | R7 | ~02:07 | Gmail inbox, Google Calendar (meetings, busy or free), Drive and Chat in the CRM tool; "for now, I want to first have Gmail drafts" | b.maestro (across cells) | routed 02:09 |
-| R8 | ~02:11 | Contacts: click a person through to their page (only companies link today) | cl-2.crm.ux | routed 02:10 |
+| R8 | ~02:11 | Contacts: click a person through to their page (only companies link today) | cl-2.crm.ux | patch H (Site__Agent__UX 6d7c92d) routed to b.maestro for cl-4.crm.keeper 02:41 |
 | R9 | ~02:11 | Admin section with "the CRM of the CRM": every issue and request he has reported, to follow up | cl-2.crm.ux, llm-dev | data side: patch C (Site__Agent__LLM 4365607, on A and B) sent to b.maestro for cl-4.crm.keeper 02:18; Admin page with ux |
-| R10 | ~02:11 | "What's new" section: a short article per major release | cl-2.crm.designer, ux | routed 02:10 |
-| R11 | ~02:11 | Version high at the top, linking to that release's page | cl-2.crm.designer | routed 02:10 |
+| R10 | ~02:11 | "What's new" section: a short article per major release | cl-2.crm.designer, ux | plan and mock-up Site__Agent__Design f033616; patch G being built; open for Dinis: what counts as a release (default: each batch cl-4.crm.keeper merges to live) |
+| R11 | ~02:11 | Version high at the top, linking to that release's page | cl-2.crm.designer | in patch G with R10 |
