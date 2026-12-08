@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost (get_session, 01:08 UTC 8 Dec): me gen 3 1.31 USD, 137k tokens. Three CRM agents started 00:56 UTC against the 15 to 60 USD quote: llm-dev 6.09 USD (236k), ux 4.92 USD (218k), designer not yet reported by get_session; so far 11.01 USD plus designer. Pushes today: 2d56237, 6fb674b, 9a55d7a, 2affc37 and this one. Paid tools: none.
+Cost (get_session, 02:22 UTC 8 Dec): the two gen 1s archived today ended at 16.77 USD (ux, 402k tokens) and 16.75 USD (llm-dev, 408k), both past 380k by the time their successors were in. The three agents started 00:56 UTC were quoted 15 to 60 USD; ux and llm-dev gen 1 alone are 33.52 USD, designer still running. Paid tools: none.
 
 
 

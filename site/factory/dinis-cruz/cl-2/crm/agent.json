@@ -86,8 +86,8 @@
     },
     {
       "agent": "cl-2.crm.llm-dev@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwC3z4WHqVYpbq9t6cK",
       "role": "the CRM tool's in-page LLM: model details, a proper chat, vault contacts in context, Ask and Feedback as resizable right-hand drawers",
       "start_prompt": "start-prompts/cl-2.crm.llm-dev.md (d1022e1)",
       "started": "2026-12-08T00:56Z",
@@ -96,7 +96,8 @@
       "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
       "state": "onboarding",
       "home": "SovereignWebsite/Site__Agent__LLM dev, site/factory/dinis-cruz/cl-2/crm/llm-dev/ (key 79ba4bc, area 06a6bbc; pointer in this repository b06c0ac; all signed by its key, checked 01:18 UTC 8 Dec)",
-      "successor": "gen 2 started 02:19 UTC 8 Dec, session_01Kw9UwC3z4WHqVYpbq9t6cK (start prompt bc8e77c); gen 1 hand-over Site__Agent__LLM 6f547e1; archive gen 1 after the swap"
+      "previous_session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs (gen 1, recycled at its word near 380k, archived by me 02:22 UTC 8 Dec; Dinis typed and uploaded nothing there)",
+      "key": "Site__Agent__LLM 4ac63c9 (gen 2: sha256:01dd30ac5cd16ff6, signing sha256:00f4bb53a6530a90), swapped in by gen 1"
     },
     {
       "agent": "cl-2.crm.designer@dinis",
