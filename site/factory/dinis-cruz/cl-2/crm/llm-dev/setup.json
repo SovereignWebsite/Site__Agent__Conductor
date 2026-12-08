@@ -45,7 +45,9 @@
   "owner": "Dinis Cruz",
   "model": "not named in pushed files: read it from get_session",
   "paid_tools": "none",
-  "quote_rule": "no paid run without a quote and Dinis's yes"
+  "quote_rule": "no paid run without a quote and Dinis's yes",
+  "cost_line": "now.md, section Cost",
+  "off_device": "an off-device model provider would be a paid run: quoted to Dinis first"
  },
  "recycle": {
   "mark": 380000,
@@ -68,6 +70,6 @@
   ],
   "note": "present is not permission (R16): none of these is used"
  },
- "updated_at": "2026-12-08T01:00Z",
+ "updated_at": "2026-12-08T01:03Z",
  "time_note": "J1 (cl-2.jml 808206e): c9e90e6 carried 01:10 times written ahead of the clock; corrected to date -u times in this commit."
 }
