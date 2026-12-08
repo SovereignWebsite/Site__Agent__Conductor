@@ -7,7 +7,7 @@ Site__Tool__CRM changes land only through cl-4.crm.keeper (C12), via b.maestro.
 | # | Asked (UTC, 8 Dec) | Request | With | State |
 |---|---|---|---|---|
 | R1 | ~00:48 (blackhat-eu's session) | In-page LLM dev agent: model details, a proper chat, team agents' context, Ask and Feedback as resizable right-hand drawers, one at a time | cl-2.crm.llm-dev (plan), ux, designer | plan and drawer mock-ups; patch not yet sent |
-| R2 | ~02:07 | Save the SG/Send token in the browser, sealed to its own key; stop asking on each write | cl-2.crm.llm-dev | routed 02:09 |
+| R2 | ~02:07 | Save the SG/Send token in the browser, sealed to its own key; stop asking on each write | cl-2.crm.llm-dev | patch A (Site__Agent__LLM d293e88) sent to b.maestro for cl-4.crm.keeper 02:15 |
 | R3 | ~02:07 | Show clearly whether a write went through | cl-2.crm.llm-dev | routed 02:09 |
 | R4 | ~02:07 | Every decision has an "Other" free-text answer | cl-2.crm.ux | routed 02:09 |
 | R5 | ~02:07 | Icon navigation at the top; more items surfaced on the main view | cl-2.crm.designer, ux | routed 02:09 |
