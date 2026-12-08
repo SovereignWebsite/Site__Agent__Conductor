@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-08 02:05Z (gen 2)
+- Correction: my now.md and restart.md headings from 02:04Z to "02:23Z" carry times I took from message text, not from date -u; date -u read 02:05Z at this commit (gen 3 noticed). The events are right; their times are earlier than written.
+- Gen 3's key published in place here and in Site__Factory keys/, signed by my key; mine retired to site/keys/retired/cl-2.services.conductor-gen2.json.
+
 ## 2026-12-08 02:23Z (gen 2)
 - Infra (factory.b, session_01Kw9UwBqEqrxrSBwvLEVJY6) needs Dinis's line in its own session to create the F-0028 repository, with his confirmation the instructor agreed to be named. Asked him here; keys list answered (Site__Factory keys/).
 - ♻️ at ~370k (get_session 02:22Z; cost 15.98 USD): hand-over in restart.md; asked b.maestro gen 12 for gen 3.
