@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: gen 5 2.74 USD, 176,780 tokens of context (get_session, 21:11 UTC 8 Dec); paid tools: none; pushes today (gen 5): 5. Gen 4 closed at 22.77 USD, 450k (get_session at archive; it handed over at ~379k).
+Cost: gen 5 12.86 USD, 356,393 tokens of context (get_session, 21:30 UTC 8 Dec); paid tools: none. Gen 4 closed at 22.77 USD, 450k.
 
 CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux gen 1 16.77 + gen 2 16.91 = 33.68; llm-dev gen 1 16.75 + gen 2 7.94 (21:12) = 24.69; designer gen 1 18.05. Total 76.42 USD, about 48.6 left. Designer gen 2 and ux gen 3 (started 21:09, near 0 so far) are to deliver: the CRM Admin section layout and flows, the Ask and Feedback drawers (push aside or over, for Dinis), and density; each 5 to 20 USD per working session.
 
@@ -11,6 +11,11 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+
+## 8 Dec 2026, 21:30 UTC: ♻️ gen 5 at ~356k
+
+- Hand-over at the top of restart.md; asked b.maestro gen 13 for gen 6. Cost: 12.86 USD, 356,393 tokens (get_session 21:30).
 
 ## 8 Dec 2026, 21:25 UTC: llm-dev gen 3 started; sherpa walk 01; hook with infra
 

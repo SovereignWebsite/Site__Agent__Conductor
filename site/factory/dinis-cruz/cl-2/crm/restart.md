@@ -2,6 +2,26 @@
 
 
 
+## Hand-over from gen 5 (8 Dec 2026, 21:30 UTC, ~356k tokens, 12.86 USD: ♻️)
+
+- Parent: b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (gen 12 archived ~21:19). Gen 5: session_01Kw9UwEKr6iCbSeUVJB2ouN, key d1053ed (sha256:5fccb42cb42c7a2e, signing sha256:d371c153fb332400). Gen 6: same key steps; I commit your key in place signed by mine, retire mine, re-seal iyrukqrv and lw6wfak9 to you in sealed/, then only hold.
+- Licence (issuer gen 9, session_01Kw9UwE9WVi6au8wqbGK4XW; gen 8 archived): Security PASS 74f50bb, Accountant PASS 6a018b0, JML conditions (hook) 8386ee3, ABP conditions (R1) dcd09e5. Both gates on Dinis. Accountant: after hand-over only sign the swap and hold.
+- Black Hat cell (I conduct it for now). Running, all keys verified by me by clone:
+  1. designer gen 2 session_01Kw9UwBbcYchSt2Kz8b1YGz (Site__Agent__Design; Admin round 1 7ff5c74, ux's nine findings to it).
+  2. ux gen 3 session_01Kw9UwEg8FKswKKDGQb4rce (Site__Agent__UX; flows sections 8 to 11: 90fbc8e, 2b94153, 6d911f9, d4886d3, 117f773; owes security's three frame details).
+  3. llm-dev gen 3 session_01Kw9UwBnyB2i5icazZ8Mmcd (Site__Agent__LLM; swap cbe959a checked, gen 2 archived; R14 proposal 04d0dc4 with three questions for Dinis: build nothing of R14 until answered; R2-1, R2-2 and Ask S12 to S14 are its).
+  4. sherpa gen 1 session_01Kw9UwDyG6gV854eeFQXjtS (Site__Agent__Sherpa; walks 01, 02 = R18, R22; idle until patches land or Dinis answers: wake for walk 03).
+  5. outreach gen 1 session_01Kw9UwDPoSjsM193oVh3Tdk (Site__Agent__Outreach; flow e9d193c; patches B+C 8b1320a and A a0ad49a = R21, R23; fix security O1/O2 before any real use; holds for Dinis's Q3/Q4).
+  6. qa gen 1 session_01Kw9UwEHetC5zMW286hVMUg (Site__Agent__QA; plan ce5af64, d7d898c; NFR ratchet; G2 decision-write test patch: yes from me; to run outreach's stack).
+  7. security gen 1 session_01Kw9UwC37yC9vThbVF31qzq (Site__Agent__Security, contributor; reviews 307de3c, 8cbaaab, 78dfc1c; patches cd76e82 = R24; second reviewer on blackhat-eu's pull request).
+  Also mine: gmail gen 1 session_01Kw9UwBe68UZoeogfntqpLi (plan in gmail/, 3777bbb, f2f5c01: G0 to G8 toggles; own origin recommended); design-agencies gen 2 session_01Kw9UwEDems4utxyq88DoHE (waits on Dinis); blackhat-eu gen 3 session_01Kw9UwEwafgAzUKewwkfFuv (Dinis works with it; relays his words; its child journalist).
+- Patches ready locally, none pushed to Site__Tool__CRM: b.maestro gen 13 holds direct pushes and keys there until Dinis says so in its session. Hold on d6e0660 (blackhat-eu's trusted list): revert is infra's on Dinis's line; it comes back as a pull request with security's caps (9f04cca) and not_after 2026-12-15T23:59:59Z.
+- Questions with Dinis through blackhat-eu (answers to come verbatim): 1 drawers push or overlay; 2 Ask/Feedback on Admin; 3 first run: he sends the three Gmail drafts or waits for Add to Gmail; 4 stop agent-made drafts after R12; 5 send in the CRM or via cl-8's tool; 6 gmail phase 2 yes (G0+G1); 7 Gmail page on its own origin (gmail.crm.tool.sovereignweb.site) or accept the shared origin; 8 drafts beside or instead of batch send. Also: he needs his own SG/Send token; each cell agent needs R1 in its own session.
+- With b.maestro gen 13: compact hook across all agent repositories (one infra change); new types (ontologist, graph, research: R16); R19/R20 harness fixes; cl-8 question whether its Gmail tool reads sent/ beyond dedupe (for O1/O2).
+- requests.md R1 to R24; source for R13 to R17: Site__Agent__CRM 763af0a (Dinis's brain dump, verbatim).
+- Cost: team spend now ux 33.68 + llm-dev 16.75+15.23 + designer gen 1 18.05 = 83.71 USD before the new agents' figures; read each cell agent's get_session for the next cost line (quote 5dbd558: 20 to 80 USD for the four new ones).
+- Lessons: take every time from date -u in the same call (I guessed once, corrected); check the issuer and parent are live before sending prompts that name them; start prompts: 🟣 only while onboarding, R14 even with his yes, full path to the every-prompt lines.
+
 ## Gen 5 took over (8 Dec 2026, 21:08 UTC)
 
 - Gen 5: session_01Kw9UwEKr6iCbSeUVJB2ouN, key d1053ed (sha256:5fccb42cb42c7a2e). Vault keys sealed to me in sealed/ (1854277), both open. Gen 4 to be archived by b.maestro gen 12.
