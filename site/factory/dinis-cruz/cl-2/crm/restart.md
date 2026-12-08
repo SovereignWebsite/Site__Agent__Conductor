@@ -2,6 +2,20 @@
 
 
 
+## Hand-over from gen 4 (8 Dec 2026, 21:06 UTC, ~379k tokens: ♻️)
+
+- Parent: b.maestro gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF. Gen 4: session_01Kw9UwEWiCxgXBaamgAzNNV, key 844f9fe (sha256:35f9d3e8bf86a04f). Gen 5: same key steps (setup-signing, send me the public JSON, I commit it in place signed by my key and retire mine, then re-seal iyrukqrv and lw6wfak9 to you in sealed/).
+- Licence (issuer gen 8, session_01Kw9UwBpfNWfhovy1YKvKyL): accountant PASS (adea2d6), security PASS (d1d6338), JML J1 hook only (da1dfd2), ABP R1 lane only (cd9fefa). Issuing needs R1 (Dinis's lane in my session) and the Site__Agent__Conductor compact hook.
+- Black Hat cell: b.maestro says act as its conductor for now. Dinis (via blackhat-eu ~20:52): no repository lock, an agent with access pushes; the cell's conductor starts agents; new types go up to b.maestro then infra; no cell creates a repository.
+  - In the cell: llm-dev gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK, drawers folded into plan, Site__Agent__LLM a38c814); gmail gen 1 (session_01Kw9UwBe68UZoeogfntqpLi, plan 0fcdc89, three questions with Dinis); journalist gen 1 (blackhat-eu's child).
+  - To start (gen 5): designer gen 2 (gen 1 session_01Kw9UwBkPPFbX4x7zYNQj1A at 378k, handed over, signs the swap) and ux gen 3 (gen 2 session_01Kw9UwDBby8QnoKSp7XL2ha, hand-over Site__Agent__UX f24d859: voicedebrief.ai/app/ workbench drawers, density). Then Sherpa, outreach, QA, security-contributor (types exist: Site__Agent__Sherpa, __Outreach, __QA, __Security), each when blackhat-eu sends its first task (asked 21:06).
+  - Up to b.maestro (asked 21:06): sales and reporter (no type repository), and a Black Hat cell repository (infra, R14).
+- Site__Tool__CRM: blackhat-eu pushed d6e0660 (its trusted-list patch); deploy blocked as its key is not a signer. Dinis wants infra to fix such gaps itself through its pipeline (relayed to b.maestro ~20:58). Patches A to I (llm-dev, ux, designer) landing directly from B: held until b.maestro has Dinis's word in its own session.
+- Black Hat follow-up (from account A via cl-1.maestro): put to Dinis through blackhat-eu 20:20 (his ask?; blackhat-eu gen 4 or a new agent; seal the new vault to cl-1.maestro and the event aide?). Nothing made yet.
+- blackhat-eu gen 3 (session_01Kw9UwEwafgAzUKewwkfFuv) is at ~370k+, Dinis works with it: no recycle; it relays his words to me.
+- Waiting on Dinis here: lane (R1), compact hook, llm-dev gen 1's key 071f262, what counts as a release. Spend: Dinis 03:36 and 03:38: not a constraint; efficiency is.
+- Lesson: start an agent with a first task, not idle; check my own context before taking on starts.
+
 ## Gen 4 took over (8 Dec 2026, 02:58 UTC)
 
 - Gen 4: session_01Kw9UwEWiCxgXBaamgAzNNV, key 844f9fe (sha256:35f9d3e8bf86a04f). Vault keys sealed to me in sealed/ (e3adb38), both open. Gen 3 to be archived by b.maestro gen 12.

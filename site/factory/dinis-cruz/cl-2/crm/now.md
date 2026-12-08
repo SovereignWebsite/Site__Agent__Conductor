@@ -1,10 +1,14 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 16. Gen 3 ended at 20.87 USD, 427k.
+Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 17. Gen 3 ended at 20.87 USD, 427k.
 
 
 
 
+
+## 8 Dec 2026, 21:06 UTC: ♻️ gen 4 at ~379k
+
+- Hand-over at the top of restart.md; asked b.maestro gen 12 for gen 5. Black Hat cell agent list mapped and sent to blackhat-eu and b.maestro (21:06); designer gen 2 and ux gen 3 left for gen 5 to start.
 
 ## 8 Dec 2026, 20:53 UTC: Dinis: no repository lock; agents via the cell's conductor
 
