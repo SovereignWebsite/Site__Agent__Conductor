@@ -53,5 +53,15 @@
     "successor": "started by my conductor, cl-2.crm.conductor",
     "with_dinis": "if Dinis works with me, let compaction happen and reload from this area"
   },
-  "updated_at": "2026-12-08T03:43:19Z"
+  "updated_at": "2026-12-08T03:44:03Z",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "not named in pushed files: read it from get_session",
+    "wake": "on demand only: a message from Dinis in this session, my conductor, or a reviewer; no scheduled task",
+    "paid_tools": "none",
+    "quote_rule": "no paid run and no phase beyond the quoted one without a quote in now.md and Dinis's yes",
+    "phase1_quote": "8 to 15 USD (plan only)",
+    "phase2_quote": "15 to 35 USD, only after Dinis approves the plan",
+    "cost_line": "now.md"
+  }
 }
