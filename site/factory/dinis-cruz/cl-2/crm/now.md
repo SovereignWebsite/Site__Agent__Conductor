@@ -9,6 +9,14 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:21 UTC: all four new agents set up; questions for Dinis
+
+- Keys verified by clone (exit 0, key alone, names its session): sherpa 1f44caf, security ab5958f, qa d6e4974, outreach 4873bae; areas d56d748, 90f07a5, 50caf5a, 073f48f.
+- ux gen 3: R13, R15, R17 flows (Site__Agent__UX 90fbc8e section 8); licence waits on R1 only. gmail gen 1: G0 to G8 small POCs, each a toggle (plan c3574ee). outreach: flow map with 11 gaps (073f48f); yes from me to prepare patches A, B, C (no push). Source for R13 to R17: Site__Agent__CRM 763af0a.
+- For Dinis, through blackhat-eu: (1) drawers push or overlay; (2) Ask and Feedback on Admin; (3) first run: he sends the three existing Gmail drafts or waits for Add to Gmail; (4) stop agent-made Gmail drafts once R12 lands; (5) send one email in the CRM or via the Gmail tool (cl-8). In my session: R1 and the compact hook.
+- b.maestro gen 13 (21:20): direct pushes to Site__Tool__CRM and new types (ontologist, graph, research) held until Dinis says so in its session.
+
 ## 8 Dec 2026, 21:20 UTC: Dinis's brain dump routed; b.maestro is gen 13
 
 - Brain dump via blackhat-eu gen 3 (~21:19; verbatim file to come in its area): R13 to R17 in requests.md (28cff88). Told llm-dev (R13, R14, R15, R17; plan R14 first, it is at ~281k), qa (R14 checks, R13 toggles), designer (R13 place, R15 per-contact card), ux (R13, R15 person flow, R17), outreach and gmail (R15 POCs, sending then receiving). New types (ontologist, graph, research) to b.maestro.
