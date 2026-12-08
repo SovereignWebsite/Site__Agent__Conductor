@@ -1,10 +1,15 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 11. Gen 3 ended at 20.87 USD, 427k.
+Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 12. Gen 3 ended at 20.87 USD, 427k.
 
 
 
 
+
+## 8 Dec 2026, 03:42 UTC: cl-2.crm.gmail plan ready; llm-dev drawers folded in
+
+- cl-2.crm.gmail gen 1: key c9ef7cc (alone), area and plan 0fcdc89 (gmail/plan.md); both verified against its key by me. Plan: /app/gmail/ page, Add to Gmail (gmail.compose, never sends), viewer; then read-only inbox, then Calendar, each on its own yes. Three questions put to Dinis through blackhat-eu 03:42: phase 2 yes; new OAuth client or second origin on the PoC's; drafts beside or instead of the Gmail tool's batch send. Its licence round and joiner asked.
+- llm-dev gen 2: the voicedebrief.ai/app/ workbench drawers folded into its plan (Site__Agent__LLM a38c814). ux gen 2 noted them for gen 3 (Site__Agent__UX f24d859).
 
 ## 8 Dec 2026, 03:38 UTC: Dinis's yes to the Gmail quote; the drawers answer
 
