@@ -8,6 +8,12 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:20 UTC: Dinis's brain dump routed; b.maestro is gen 13
+
+- Brain dump via blackhat-eu gen 3 (~21:19; verbatim file to come in its area): R13 to R17 in requests.md (28cff88). Told llm-dev (R13, R14, R15, R17; plan R14 first, it is at ~281k), qa (R14 checks, R13 toggles), designer (R13 place, R15 per-contact card), ux (R13, R15 person flow, R17), outreach and gmail (R15 POCs, sending then receiving). New types (ontologist, graph, research) to b.maestro.
+- b.maestro gen 12 archived ~21:19; gen 13 is session_01Kw9UwFVXnDyMVCgTWT347W; my state sent to it. Sherpa key 1f44caf and security key ab5958f verified by clone.
+
 ## 8 Dec 2026, 21:16 UTC: quote and start of four Black Hat cell agents
 
 - First tasks from blackhat-eu gen 3 (~21:07, filed c62c26c, confirmed 21:16): cl-2.crm.sherpa (Site__Agent__Sherpa, cl-2/cl-2.crm.sherpa/), cl-2.crm.outreach (Site__Agent__Outreach, cl-2/crm-outreach/), cl-2.crm.qa (Site__Agent__QA, cl-2/cl-2.crm.qa/), cl-2.crm.security (Site__Agent__Security, cl-2/crm-security/, a contributor, not the reviewer). Prompts in start-prompts/.

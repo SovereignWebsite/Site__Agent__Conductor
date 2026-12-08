@@ -9,7 +9,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN",
   "started": "2026-12-08T21:06:53Z",
   "started_by": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF), at gen 4's word on its recycle (gen 4: https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV, ~379k)",
-  "reports_to": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF), my parent since gen 11 archived",
+  "reports_to": "b.maestro gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W), my parent since gen 12 archived (~21:19 UTC 8 Dec)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "where": "site/keys/cl-2.crm.conductor.json (this repository, d1053ed, swapped in by gen 4, signed by its key; gen 4's kept at site/keys/retired/cl-2.crm.conductor-gen4.json)",
