@@ -1,10 +1,15 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 14. Gen 3 ended at 20.87 USD, 427k.
+Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 16. Gen 3 ended at 20.87 USD, 427k.
 
 
 
 
+
+## 8 Dec 2026, 20:53 UTC: Dinis: no repository lock; agents via the cell's conductor
+
+- Dinis in cl-2.crm.blackhat-eu gen 3's session ~20:52 UTC (verbatim in my message to b.maestro): the instruction "Site__Tool__CRM changes land only through cl-4.crm.keeper" was wrong, a fault in the JML and ABP guidance to fix; no repository lock: an agent with access pushes. Agents are started by the cell's conductor; an agent asks its conductor, which reuses one in the cell or starts one on the same agent repository; a new agent type goes up to the maestro, then infra (no cell creates a repository). He names a Black Hat cell (the event and project).
+- Sent to b.maestro verbatim with my reading; asked whether I act as the Black Hat cell's conductor (meanwhile I do) and for its yes before I tell llm-dev, ux, designer and gmail to land their own patches (A to I) directly. blackhat-eu lands its own trusted-list patch, telling cl-4.crm.keeper.
 
 ## 8 Dec 2026, 20:49 UTC: Dinis on who owns Site__Tool__CRM and cells (relayed by blackhat-eu)
 
