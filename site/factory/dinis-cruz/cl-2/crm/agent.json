@@ -161,5 +161,9 @@
     "jml": "pass, Site__Agent__JML 0d3caad",
     "abp": "conditions: R1 only, Dinis's lane in my own session (Site__Agent__ABP 1748690)",
     "accountant": "pass, Site__Agent__Accountant ec7a3b7 (guidance: hand over just before 380k; figures in the cost line once get_session reports them)"
+  },
+  "parent": {
+    "agent": "b.maestro@dinis gen 12",
+    "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
   }
 }
