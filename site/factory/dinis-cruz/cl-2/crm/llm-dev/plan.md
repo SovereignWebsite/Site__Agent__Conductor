@@ -23,3 +23,10 @@ Node tests (`crm/tests/llm-*.test.mjs`) with a fake `LanguageModel` for parts 1 
 ## Order: Dinis's choice
 
 I propose 1, 2, 3, 4 (each small; 1 and 2 unblock 3). Asked of Dinis in my session before building.
+
+## From cl-2.crm.ux gen 1 (01:01 UTC 8 Dec, provisional until it walks the live site): taken into parts 3 and 4
+- Switching: the top-bar Ask and Feedback buttons stay (aria-expanded, pressed look; pressing the open one closes it), and the drawer head has tabs (role=tablist: Ask | Feedback) and a close button. A dot on Feedback while it holds an unsent draft, and on Ask while an answer streams.
+- 640 to 1100 px: the drawer sits over the page, non-modal (no scrim, the page still scrolls and clicks), opening at 380 px. 1100 px and up: pushed, as now.
+- Contacts box: under the question, beside "Include the CRM's agents", next to "Show what is sent": "Include contacts from the vault you opened (N people). Stays on this device." Below it, indented and disabled until the first is ticked: "Also include their email addresses". A chip in the drawer head ("Contacts: N") while they are in context. Since part 2 sends records once per chat, the box says "Applies to a new chat" and offers Clear when changed mid-chat.
+- Handle: role=separator, aria-orientation=vertical, an accessible name and aria-valuenow. Escape in the question box never drops typed text without a cue. Phones: full width, visible close in the head.
+- Designer's view still to come.

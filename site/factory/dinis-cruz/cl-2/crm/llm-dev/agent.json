@@ -30,7 +30,7 @@
     "cl-2.crm.ux@dinis (session_01Kw9UwCGMC2Fup3yrkdGsdi)"
   ],
   "start_prompt": "site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.llm-dev.md (d1022e1)",
-  "state": "🟣 🙋 plan written; asked Dinis which part first",
+  "state": "🟡 🙋 set up (key, area, joiner pushed); plan agreed with UX; asking Dinis which part first",
   "plan": "plan.md",
   "waiting_on": [
     {
@@ -44,17 +44,12 @@
       "since": "2026-12-08T00:59Z"
     },
     {
-      "what": "joiner",
-      "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)",
-      "since": "2026-12-08T00:59Z"
-    },
-    {
-      "what": "drawer layout agreed",
-      "who": "cl-2.crm.designer and cl-2.crm.ux",
+      "what": "drawer layout: designer's view",
+      "who": "cl-2.crm.designer",
       "since": "2026-12-08T00:59Z"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no contact with any person or organisation; no paid run or tool without a quote and Dinis's yes; never invent a price, customer or fact; people data only in vaults; no model names in pushed files.",
   "recycle": "hand-over in restart.md just before 380k when working on my own; if Dinis is actively working with me, no recycle: compaction and reload from this area (Site__Agent__Maestro CLAUDE.md cd28b00)",
-  "updated": "2026-12-08T01:00Z"
+  "updated": "2026-12-08T01:01Z"
 }
