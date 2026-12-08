@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-08 01:57Z (gen 2)
+- cl-2.services.padel gen 1 recycled at ~355k (hand-over Site__Factory 1ede2a0). Started gen 2 as cl-2.services.padel-2@dinis (the Factory's naming for later generations): https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj, source Site__Factory dev. Gen 1 stays open to vouch for its key and seal the two vault write keys to it; I archive gen 1 once gen 2 confirms.
+- F-0028 state per the hand-over: Marcelo Capitani's reel; cut v0.1 reviewed, v0.2 in work; Dinis has music quote Q1 open, and Archive_3.zip, more footage, subtitles, contact line and a fresh public vault to answer.
+- cl-2.abp gen 2 passed my ABP review, carried to gen 2 (Site__Agent__ABP 7ef286f). Cost: 10.81 USD, 333k tokens of context (get_session, 01:56 UTC); recycle mark 380k is near.
+
 ## 2026-12-07 23:13Z (gen 2)
 - cl-2.abp gen 2 relayed (23:12Z) Dinis's words typed in its session at ~23:11Z: "yes, you lane is approved". Recorded as relayed. Sent cl-2.abp the at-source confirmation for R1: gen 1's session, event b0b2a71a, 18:33:15Z, recorded in 3036efe (gen 1's hand-over asked for this; I had not sent it until now).
 - cl-2.services.padel gen 1 licensed (Site__Agent__Licence-to-Operate 2d52516); issuer's ABP note: excess 11, excess_stopped 0, no ABP hook in Site__Factory. Its team briefed (222dadb); waits on Dinis for media, quotes and where it lives.
