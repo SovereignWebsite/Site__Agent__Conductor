@@ -2,8 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 8 (gen 3)
+Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 9 (gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-08 21:36Z (gen 3)
+- F-0028 delivery repository in use: the push grant ran; padel-2, director and production added their keys and have pushed text and code there since ~03:00Z (dev 29d050d at 14:21Z, cut v3.8, "text and code only"). Seen by clone.
+- b.maestro gen 13 (gen 12 archived), 21:36Z: cl-2.accountant gen 6 (Site__Agent__Accountant e712784) found conditions C3 and C4 on padel-2: no cost line since 02:01 UTC; Higgsfield Q2 not in its budget. Padel-2 reads 49.28 USD and 670,088 tokens (get_session, 21:36Z), autocompact at 784k; it does not recycle until F-0028 is delivered. Passed both conditions to padel-2, with a current restart.md hand-over before any compaction. Q2 goes to Dinis in its session with a quote; nothing paid before his yes.
+- Still open: Dinis's yes for the Site__Agent__Conductor compact hook (my licence waits on it); F-0026 name; F-0027 form and accounts; account B's Factory roles. The Site__Factory media clean-up note is with b.maestro for cl-8.services.conductor.
 
 ## 2026-12-08 02:43Z (gen 3)
 - Dinis, in padel-2's session ~02:43Z, relayed verbatim by padel-2: "So remove them, move them once the vault is here. And then add a note to the services factory that website needs to be, that repo needs to be cleaned up. Because this stuff shouldn't be there."

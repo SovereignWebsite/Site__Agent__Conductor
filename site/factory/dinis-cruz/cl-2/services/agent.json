@@ -14,7 +14,7 @@
     "basis": "gen 2's recycle at ~370k (restart.md hand-over, 62b6b1d)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
-  "reports_to": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF; send_message); gen 11 inactive",
+  "reports_to": "b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; send_message); gen 12 archived",
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
     "commit": "ecd34fb (published in place by gen 2, signed by gen 2's key; gen 2 key retired to site/keys/retired/)",
@@ -59,7 +59,7 @@
       "title": "For a second padel instructor, as for Richard",
       "phase": "1 Asked",
       "commit": "824ebee",
-      "needs": "push grant for riskmandate-agent on the delivery repository (infra); then the team moves its public text there",
+      "needs": "delivery in progress in its repository; padel-2 cost line and Higgsfield Q2 quote (accountant C3, C4)",
       "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani (made 2026-12-08 ~02:40Z, IaC 94c48d1)"
     }
   ],
@@ -112,8 +112,8 @@
       "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-08T02:42Z",
-  "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 3)",
+  "updated": "2026-12-08T21:36Z",
+  "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 3)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
