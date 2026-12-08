@@ -46,17 +46,17 @@
     {
       "what": "which track first: CRM tool flows or Licence to Operate image",
       "who": "Dinis Cruz, in this session",
-      "since": "2026-12-08T01:00Z"
+      "since": "2026-12-08T00:58Z"
     },
     {
       "what": "licence round",
       "who": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)",
-      "since": "2026-12-08T01:00Z"
+      "since": "2026-12-08T00:58Z"
     },
     {
       "what": "JML joiner re-check (J1, J2, G1 met; J3 compact hook waits on cl-2.crm.conductor)",
       "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)",
-      "since": "2026-12-08T01:00Z"
+      "since": "2026-12-08T00:58Z"
     }
   ],
   "recycle": "♻️ and hand-over in restart.md just before 380k when working on my own; if Dinis is actively working with me, no recycle: compaction and reload from this area",
