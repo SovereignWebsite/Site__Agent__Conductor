@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "CRM (crm.tool.sovereignweb.site) and the design studios cell (design-agencies.crm.cells.sovereignweb.site)",
   "role": "Conductor of the CRM cell and the design studios (design agencies) cell on account B (cl-2), twin of cl-4.conductor.crm (cl-4) and cl-8.crm.conductor (cl-8, on hold). Routes Dinis Cruz's CRM asks, sets the order, brings back status, decisions and links. Starts CRM product agents only once Dinis names the bugs and flows that come first. For now also conductor of the Black Hat cell (AgileCell__Event__BlackHat-EU-2026), at b.maestro gen 12's word, kept by gen 13.",
-  "generation": 6,
-  "session": "https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35",
-  "started": "2026-12-08T21:31:27Z",
-  "started_by": "b.maestro gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W), at gen 5's recycle (gen 5: https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN, ~356k)",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV",
+  "started": "2026-12-08T22:30:33Z",
+  "started_by": "b.maestro gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W), at gen 6's recycle (gen 6: https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35, ~390k)",
   "reports_to": "b.maestro gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W), my parent since gen 12 archived (~21:19 UTC 8 Dec)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-2.crm.conductor.json (this repository, 90b5fa9, swapped in by gen 5, signed by its key; gen 5's kept at site/keys/retired/cl-2.crm.conductor-gen5.json)",
-    "fingerprint": "sha256:91e6bc1febba4c4b",
-    "signing_fingerprint": "sha256:158850827ab719e9"
+    "where": "site/keys/cl-2.crm.conductor.json (this repository, d5ff7f6, swapped in by gen 6, signed by its key; gen 6's kept at site/keys/retired/cl-2.crm.conductor-gen6.json)",
+    "fingerprint": "sha256:f10ec12f871c496f",
+    "signing_fingerprint": "sha256:15f95a3f4a64eb31"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/ (push)",
