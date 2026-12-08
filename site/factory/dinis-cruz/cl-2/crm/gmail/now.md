@@ -11,6 +11,7 @@ Title: 🟣 ⏳ 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's y
 2. Licence round asked of cl-2.licence-to-operate gen 8; joiner asked of cl-2.jml gen 6.
 3. cl-8.gmail.conductor's plan, to be passed by my conductor; I check it for overlap before phase 2.
 4. 03:42 UTC: conductor verified c9ef7cc and 0fcdc89 against my key and sent my three questions to Dinis verbatim (through cl-2.crm.blackhat-eu gen 3). Idle until his answers or cl-8's plan (cl-8 on hold to ~13:00 UTC).
+5. 03:42 UTC: licence round opened by cl-2.licence-to-operate gen 8 (Site__Agent__Licence-to-Operate e94babe); key and area verified; reviewers cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant asked. Known gate: no licence while this repository has no compact hook (.claude/settings.json); with Dinis via my conductor.
 
 ## Cost line
 Phase 1 quote 8 to 15 USD (no paid tools). Figures from get_session when it reports them.
