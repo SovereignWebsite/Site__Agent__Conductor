@@ -4,7 +4,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
   "generation": 1,
   "account": "cl-2 (account B)",
-  "parent": { "agent": "cl-2.crm.conductor@dinis gen 4", "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV" },
+  "parent": {
+    "agent": "cl-2.crm.conductor@dinis gen 4",
+    "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV"
+  },
   "started_at": "2026-12-08T03:37:59Z",
   "basis": {
     "words": "yes, start the B-side Gmail agent from the Email Cell PoC",
@@ -13,11 +16,42 @@
   },
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/683ecd4/site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.gmail.md",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/crm/gmail/", "access": "push", "note": "interim: no Site__Agent__Gmail exists" },
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/crm/gmail/",
+    "access": "push",
+    "note": "interim: no Site__Agent__Gmail exists"
+  },
   "working_repositories": [
-    { "repo": "AgentiCCells/AgentiCCells__Cell__Email", "branch": "dev", "role": "the Email Cell PoC (source to reuse and port)", "access": "read (clone --depth 1)", "checked": "92bb7de" },
-    { "repo": "SovereignWebsite/Site__Tool__CRM", "branch": "dev", "role": "the CRM tool; patches go to cl-4.crm.keeper via the conductor and b.maestro", "access": "read (clone --depth 1); never push", "checked": "df1c97d" }
+    {
+      "repo": "AgentiCCells/AgentiCCells__Cell__Email",
+      "branch": "dev",
+      "role": "the Email Cell PoC (source to reuse and port)",
+      "access": "read (clone --depth 1)",
+      "checked": "92bb7de"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "branch": "dev",
+      "role": "the CRM tool; patches go to cl-4.crm.keeper via the conductor and b.maestro",
+      "access": "read (clone --depth 1); never push",
+      "checked": "df1c97d"
+    }
   ],
   "connectors": "none used: R16, the Gmail, Drive and other connectors present in this session are not permission",
-  "memory": "never used"
+  "memory": "never used",
+  "key": {
+    "file": "site/keys/cl-2.crm.gmail.json",
+    "commit": "c9ef7cc",
+    "fingerprint": "sha256:3b33175c838a27ae",
+    "signing_fingerprint": "sha256:dec39cd3b20c271b"
+  },
+  "recycle": {
+    "at": "380k tokens (used_tokens from get_session) when working on my own",
+    "hand_over": "restart.md, at its top",
+    "successor": "started by my conductor, cl-2.crm.conductor",
+    "with_dinis": "if Dinis works with me, let compaction happen and reload from this area"
+  },
+  "updated_at": "2026-12-08T03:43:19Z"
 }

@@ -1,6 +1,6 @@
 # cl-2.crm.gmail@dinis: now
 
-Title: 🟣 ⏳ 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's yes and joiner (🟣 until cl-2.jml records the joiner)
+Title: 🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's yes
 
 ## Doing (8 Dec 2026, UTC)
 - 03:38 started; key published alone (c9ef7cc); area set up and listed in site/factory/index.json.
@@ -13,5 +13,7 @@ Title: 🟣 ⏳ 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's y
 4. 03:42 UTC: conductor verified c9ef7cc and 0fcdc89 against my key and sent my three questions to Dinis verbatim (through cl-2.crm.blackhat-eu gen 3). Idle until his answers or cl-8's plan (cl-8 on hold to ~13:00 UTC).
 5. 03:42 UTC: licence round opened by cl-2.licence-to-operate gen 8 (Site__Agent__Licence-to-Operate e94babe); key and area verified; reviewers cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant asked. Known gate: no licence while this repository has no compact hook (.claude/settings.json); with Dinis via my conductor.
 
+6. 03:42 UTC: joiner recorded by cl-2.jml gen 6: CONDITIONS, none blocking (Site__Agent__JML 931bb84). J1 setup.json key, recycle and updated_at: done. J2 cost line: done. J3 compact hook: shared root, with Dinis; I map my area when it lands. J4 title: now 🟡 🙋 (waiting on Dinis). G2: no model-name co-author trailer from now.
+
 ## Cost line
-Phase 1 quote 8 to 15 USD (no paid tools). Figures from get_session when it reports them.
+Phase 1 quote 8 to 15 USD, no paid tools. get_session figures at 2026-12-08T03:43:19Z: context used_tokens not reported yet (reads 0); no cost figure reported.
