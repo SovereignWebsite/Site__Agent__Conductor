@@ -11,3 +11,7 @@
 **Wrong session:** routing, wake, sessions and other accounts and licence questions go to b.maestro (the licence issuer is cl-2.licence-to-operate); the Factory as a whole and its numbering to cl-4.services.conductor@dinis (through Site__Factory and b.maestro).
 
 **Titles:** "<health> <activity> 🧭 cl-2.services.conductor@dinis (gen N)": 🟣 until set-up is done. Recycle at 380k tokens: set ♻️ in the title, write the hand-over in restart.md and ask b.maestro for the next generation.
+
+**Delivery repositories (b.maestro gen 12, 8 Dec 2026 ~02:04 UTC, after Dinis in cl-2.services.padel-2's session ~02:03 UTC: "there's a repo with a delivery that you should be working on ... most of this stuff is public ... the vault contains the main files, but all the other stuff should be done on the delivery repo"):** every services delivery gets its SovereignWeb-Site/Site__Delivery__F-XXXX__<Name> repository, made by infra (b.factory) on my request, before work starts. Public working files live there; the vault holds only the private originals. I never create a repository myself.
+
+**Recycling:** a session Dinis is actively working in does not recycle at its mark; it compacts (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec ~00:54 UTC). Hand-overs list files Dinis uploaded to a session: they stay in its container.

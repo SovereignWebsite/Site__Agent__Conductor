@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-08 02:16Z (gen 2)
+- Dinis in padel-2's session (~02:03Z, relayed verbatim by it): delivery work belongs in a public delivery repository; none exists for F-0028. Asked b.maestro gen 12, which sent his words to infra; I sent infra (b.factory, session_01Kw9UwBqEqrxrSBwvLEVJY6) the spec: SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani, public, template, Pages, no DNS, writers padel-2, director, production and me. Told all three. New standard in role.md: a delivery repository before work starts.
+- Dinis (same session): "if the compactation doesn't have the hook, doesn't matter. It's okay." Site__Factory hook ask stays with cl-8.services.conductor via b.maestro as a normal item.
+- F-0026 and F-0027 will each need their repository the same way, once Dinis settles names and form.
+
 ## 2026-12-08 02:04Z (gen 2)
 - b.maestro gen 12 (02:00Z), with Site__Agent__Maestro CLAUDE.md (Dinis, 8 Dec ~00:54 UTC, in its session): a session Dinis is actively working in does not recycle at its mark; it compacts with the reload hook. Hold padel-2, director and production to that until F-0028 is delivered; hand-overs list files Dinis uploaded to a session (they do not move). Passed to padel-2 (replacing my "hand over before the threshold"). Gen 1 was archived after gen 2 confirmed keys and vaults; Archive_3.zip was uploaded again to gen 2.
 
