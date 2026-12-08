@@ -4,6 +4,13 @@ Cost (get_session, 02:22 UTC 8 Dec): the two gen 1s archived today ended at 16.7
 
 
 
+
+## 8 Dec 2026, 02:55 UTC: nine patches with b.maestro for cl-4.crm.keeper
+
+- Landing order (checked: the whole stack applies on Site__Tool__CRM df1c97d): A token kept, B write result, C requests data (Site__Agent__LLM), E icon nav (Site__Agent__Design), D Other answers (Site__Agent__UX), F density, H person page, G What's new and version (designer, 45a143c), I requests page (Site__Agent__LLM 501085e). Covers R2 to R6 and R8 to R11; R7 (Google feeds) with b.maestro and cl-8; R1 waits on Dinis's order.
+- ux gen 2 idle at its hand-over (Site__Agent__UX e149cdd), kept unarchived to sign a gen 3 swap when there is UX work. designer and llm-dev gen 2 idle until Dinis answers.
+- For Dinis here: my lane (ABP R1); the compact hook; what counts as a release. In llm-dev's session: its lane, the hook in Site__Agent__LLM, its gen 1 key file in this repository; the order of R1 work (part 3 first?).
+
 ## 8 Dec 2026, 02:20 UTC: patches A to D with b.maestro; ux and llm-dev recycled
 
 - Patches for cl-4.crm.keeper, each checked (signed, applies on Site__Tool__CRM df1c97d in order): A token kept (Site__Agent__LLM d293e88), B write result (3467dd7), C requests data for Admin (4365607), D "Other" answers (Site__Agent__UX 8247342). requests.md is Dinis's list (R1 to R11).
