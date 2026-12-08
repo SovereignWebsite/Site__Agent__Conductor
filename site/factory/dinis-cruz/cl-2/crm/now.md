@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 13 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 14 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -12,6 +12,11 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 
 
+
+## 8 Dec 2026, 21:44 UTC: outreach gen 2 started; llm-dev patch L
+
+- outreach gen 2: session_01Kw9UwF3h2srrSDTZdbpumY (started 21:42, prompt 3d818b0). Swap Site__Agent__Outreach fb7ecb3 checked by me by clone (gen 1's retired key; new key sha256:9afc78a536beb08a names gen 2's session). Gen 1 (session_01Kw9UwDPoSjsM193oVh3Tdk, ~361k, ~11.6 USD) to archive once gen 2 has checked the swap and moved its area.
+- llm-dev gen 3: patch L (R13 Experiments, sandboxed vault-loaded code) 629b86c on K, local; area cc95571; 388 tests. Needs a security check before landing: for security gen 2. Next R17, R15.
 
 ## 8 Dec 2026, 21:42 UTC: R27 bug; quote and start of outreach gen 2
 
