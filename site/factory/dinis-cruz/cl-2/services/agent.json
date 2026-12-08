@@ -103,7 +103,7 @@
       "basis": "gen 1's recycle at ~355k (Site__Factory team/padel/restart.md 1ede2a0)"
     }
   ],
-  "state": "working: F-0026, F-0027 and F-0028 filed and claimed (phase 1 Asked); maker for F-0028 started",
+  "state": "recycling at ~370k: hand-over in restart.md",
   "waiting_on": [
     {
       "what": "repository name for F-0026; form and accounts for F-0027; details for F-0028 in the maker's session",
@@ -116,8 +116,8 @@
       "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-08T02:02Z",
-  "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 2)",
+  "updated": "2026-12-08T02:23Z",
+  "title": "🟡 ♻️ 🙋 🧭 cl-2.services.conductor@dinis (gen 2)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",

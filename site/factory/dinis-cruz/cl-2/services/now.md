@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-08 02:23Z (gen 2)
+- Infra (factory.b, session_01Kw9UwBqEqrxrSBwvLEVJY6) needs Dinis's line in its own session to create the F-0028 repository, with his confirmation the instructor agreed to be named. Asked him here; keys list answered (Site__Factory keys/).
+- ♻️ at ~370k (get_session 02:22Z; cost 15.98 USD): hand-over in restart.md; asked b.maestro gen 12 for gen 3.
+
 ## 2026-12-08 02:16Z (gen 2)
 - Dinis in padel-2's session (~02:03Z, relayed verbatim by it): delivery work belongs in a public delivery repository; none exists for F-0028. Asked b.maestro gen 12, which sent his words to infra; I sent infra (b.factory, session_01Kw9UwBqEqrxrSBwvLEVJY6) the spec: SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani, public, template, Pages, no DNS, writers padel-2, director, production and me. Told all three. New standard in role.md: a delivery repository before work starts.
 - Dinis (same session): "if the compactation doesn't have the hook, doesn't matter. It's okay." Site__Factory hook ask stays with cl-8.services.conductor via b.maestro as a normal item.

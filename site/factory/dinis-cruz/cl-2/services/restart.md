@@ -14,10 +14,15 @@ Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/service
 At 380k tokens: set ♻️ in the title, write the hand-over below (open claims by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask b.maestro to start the next generation.
 
 ## Hand-over state
-Gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6), started 2026-12-07T18:35Z by b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb). Gen 3's parent is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) or its current generation. Rewritten in full at recycle.
+Written 2026-12-08 ~02:23Z by gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6) at ~370k tokens. Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Gen 3 makes its key with tools/setup-signing.sh, sends the public JSON to gen 2 (publishes in place, signed) or to b.maestro if gen 2 is gone; then also puts it in Site__Factory keys/ (first commit, file alone; push with git push https://github.com/SovereignWeb-Site/Site__Factory.git HEAD:dev).
 
-1. Key: c8463eb here (signing sha256:8e115b16f995b32d, encryption sha256:3d71cb7b24687752); Site__Factory keys/ 76ed43e. Site__Factory push works (add_repo push); push with `git push https://github.com/SovereignWeb-Site/Site__Factory.git HEAD:dev` (the repository moved; case matters).
-2. Claims: F-0026 cyber-essentials-delivery and F-0027 default-behaviour-policy (474d4cb), F-0028 marcelo-delivery (824ebee), all phase 1 Asked, conductor me. F-0028 maker: cl-2.services.padel@dinis gen 1 (session_01Kw9UwCuBVvruE6ojQQRMgB), started by me at Dinis's word (~18:39Z); check its key and area, then hand it the owner fields. Lines prefixed cl-2 in Site__Factory team/conductor/now.md.
-3. Open asks of Dinis: F-0026 repository name (Site__Delivery__F-0026__Cyber-Essentials; creation through b.maestro); F-0027 form and which accounts; which roles account B runs for the Factory; which reel "for Richard" and whether a reel cell is wanted.
-4. Licence round (issuer cl-2.licence-to-operate, session_01Kw9UwEjqjFAs2bvME1iVpR): ABP condition 1 waits on telling cl-2.abp (session_01Kw9UwBY5y6pybvG4co7kVB or its successor) commit 3036efe; accountant re-check not heard.
-5. Gen 1 (session_01Kw9UwFWwNEQ3Wd2nebG4Ej) is for b.maestro to archive.
+1. Key: c8463eb here (signing sha256:8e115b16f995b32d); Site__Factory keys/ 76ed43e. Licence reviews: ABP PASS (Site__Agent__ABP 7ef286f); JML, security, accountant: check with cl-2.licence-to-operate (current issuer gen 7, session_01Kw9UwCR3poaRaKQxFAKh4L).
+2. Claims in Site__Factory (all phase 1 Asked unless their owners moved them): F-0026 cyber-essentials-delivery and F-0027 default-behaviour-policy (474d4cb), F-0028 marcelo-delivery (824ebee). cl-2 lines in team/conductor/now.md.
+3. My children (keep them; Dinis works in them, so they do NOT recycle mid-delivery: they compact; Site__Agent__Maestro CLAUDE.md, 8 Dec ~00:54 UTC):
+   - cl-2.services.padel-2@dinis gen 2 (titled cl-2.padel.marcelo), owner of F-0028, Marcelo Capitani's reel: session_01Kw9UwELxZkoei5WedN4kjj (started 01:55Z; gen 1 archived 02:00Z). Dinis uploaded Archive_3.zip to that session; it stays there.
+   - cl-2.services.padel-director@dinis gen 1, Sonnet: session_01Kw9UwFBRcb6AuMifP2Q3M8.
+   - cl-2.services.padel-production@dinis gen 1, Sonnet: session_01Kw9UwEHhNPNasSmEvJinaY.
+4. Open: F-0028 delivery repository SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani asked of infra (b.factory / factory.b, session_01Kw9UwBqEqrxrSBwvLEVJY6). Infra needs, in its own session, Dinis's line, e.g. "create Site__Delivery__F-0028__Marcelo-Capitani in SovereignWeb-Site, he agreed to be named" (org-apply waits on his merge). Asked of Dinis in my session ~02:23Z. When it exists: tell padel-2, director, production; work moves there (public files), vault keeps originals. Standard from now: a delivery repository before work starts (role.md).
+5. Open asks of Dinis: F-0026 repository name (Site__Delivery__F-0026__Cyber-Essentials); F-0027 form and accounts; which roles account B runs for the Factory.
+6. Site__Factory has no compact hook; asked of its root keeper cl-8.services.conductor via b.maestro (outbox 2026-12-08__to-cl-8-maestro__site-factory-compact-hook.md); Dinis: "doesn't matter. It's okay." Do not push to the root.
+7. Gen 2 is for b.maestro to archive after gen 3 checks in.
