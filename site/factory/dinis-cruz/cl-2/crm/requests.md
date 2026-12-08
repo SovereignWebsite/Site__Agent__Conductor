@@ -12,7 +12,7 @@ The CRM tool's Admin data reads this table by its headings (Site__Agent__LLM pat
 | R2 | ~02:07 | Save the SG/Send token in the browser, sealed to its own key; stop asking on each write | cl-2.crm.llm-dev | patch A (Site__Agent__LLM d293e88) in b.maestro's outbox to cl-4.crm.keeper 02:16 |
 | R3 | ~02:07 | Show clearly whether a write went through | cl-2.crm.llm-dev | patch B (Site__Agent__LLM 3467dd7, on A) sent to b.maestro for cl-4.crm.keeper 02:15; a live write check is due after landing |
 | R4 | ~02:07 | Every decision has an "Other" free-text answer | cl-2.crm.ux | patch D (Site__Agent__UX 8247342) sent to b.maestro for cl-4.crm.keeper 02:20 |
-| R5 | ~02:07 | Icon navigation at the top; more items surfaced on the main view | cl-2.crm.designer, ux | routed 02:09 |
+| R5 | ~02:07 | Icon navigation at the top; more items surfaced on the main view | cl-2.crm.designer, ux | icons: patch E (Site__Agent__Design 1a8d71f) sent to b.maestro for cl-4.crm.keeper 02:30; more items on the main view with ux |
 | R6 | ~02:07 | Denser layout (his picture 5: the More menu and big buttons) | cl-2.crm.ux | routed 02:09 |
 | R7 | ~02:07 | Gmail inbox, Google Calendar (meetings, busy or free), Drive and Chat in the CRM tool; "for now, I want to first have Gmail drafts" | b.maestro (across cells) | routed 02:09 |
 | R8 | ~02:11 | Contacts: click a person through to their page (only companies link today) | cl-2.crm.ux | routed 02:10 |
