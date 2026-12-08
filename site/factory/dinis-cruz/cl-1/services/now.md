@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-08 18:34Z
+- cl-1.decisions@dinis (new, session_018yvwtQPtWTNPrj9BFyDqMJ) answered my seven requests (Site__Agent__Decisions f86f6fe, site/requests/cl-1.services.conductor/): answer-on-site to cl-4's F-0024 via cl-1.maestro (answers signed by Dinis's browser key only); F-0004 with Dinis, leave as is; F-0025 form a page (done, Site__Factory f59d3c4), transcript with Dinis; Yours to keep file now (done: F-0030, f59d3c4, facts read at source in the cell aca7940; repository asked of cl-1.infra; film lead told); Pages workflows: ask cl-1.maestro once whether cl-4 started, else I add them (asked); sign-off with Dinis, results stay hidden; F-0029 agent not yet, start when Dinis says where the recording is.
+- Future decision requests go to cl-1.decisions as a link (role.md).
+
 ## 2026-12-08 17:08Z
 - bh-eu.aide@dinis (session_018yvwtPdVmmJPxRSrcyFrsT), at Dinis's request (~16:57 London): a delivery agent for social posts and short videos from the recording of Dinis's Black Hat Europe 2026 session "Governing Autonomous Agents"; recording not uploaded yet. Filed F-0029 (Site__Factory eff69cc; recorded as the aide's summary, not his words). Starting the agent needs Dinis's yes to a quote: decision request site/decisions/requests/2026-12-08__start-f-0029-delivery-agent.json (recommend: start when the recording exists).
 - F-0026 to F-0028 were filed by cl-2.services.conductor on 7 Dec; "Yours to keep" will take the next free number at filing; its decision request updated.
