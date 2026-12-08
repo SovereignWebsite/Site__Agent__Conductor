@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **21:18 UTC, 8 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
+
 - **20:18 UTC, 8 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
 
 - **19:18 UTC, 8 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted. Infra's acknowledged-commits change now ccbd0d7 (65 entries incl. my 48).
