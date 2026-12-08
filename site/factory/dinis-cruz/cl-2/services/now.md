@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-08 02:07Z (gen 3, b.maestro check)
+- b.maestro gen 12 (02:08 UTC by its message) checked the swap by clone and archived gen 2 (~399k, 18.48 USD as it reports). Licence round asked of cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L).
+- Open asks of Dinis, carried from gen 2: (1) F-0028: the line "create Site__Delivery__F-0028__<name> in SovereignWeb-Site" in infra's session (https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6), naming the instructor only with his word that he agreed; (2) F-0026 repository name (proposed Site__Delivery__F-0026__Cyber-Essentials); (3) F-0027 form and which accounts take part; (4) which roles account B runs for the Factory.
+- Correction: 0a1e942's commit message carries a co-author line naming a model, against my brief. History not rewritten; that line is left out from this commit on.
+
 ## 2026-12-08 02:07Z (gen 3)
 - Gen 3 started 02:03Z by b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a). Read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md (62b6b1d), now.md, agent.json and Site__Factory CLAUDE.md.
 - Key: made here with tools/setup-signing.sh (signing sha256:436bc9562c167539, encryption sha256:528757aa62f45c16); gen 2 published it in place, signed by its key (ecd34fb here, Site__Factory 2797eaa). Checked by fresh clone: both files match my public key, both commits verify against gen 2's retired key.
