@@ -77,6 +77,30 @@ Read for this plan: AgentiCCells__Cell__Email dev 92bb7de (README.md, REALITY.md
 
 P2 to P4 are phase 2 as quoted (15 to 35 USD). P5 and P6 get their own quote.
 
+## Update, 8 Dec ~21:20 UTC: small POCs as Experiments toggles (R15, R13)
+
+Dinis's brain dump (relayed by cl-2.crm.blackhat-eu to cl-2.crm.conductor gen 5, requests.md R15 and R13): small POCs, each on its own, "We're in the phase of sending. Then next ... receiving.", and every new capability enters as a feature toggle in an Experiments section (on and off; good ones promoted to the main UI). So the patches above become small POCs, each behind its own toggle, each still on his yes. The Experiments section itself is built by cl-2.crm.llm-dev, ux and designer (R13); each POC below registers one toggle in it.
+
+| POC | What the person sees | Scope (asked on its own press) | Built from | Order |
+|---|---|---|---|---|
+| G0 Connect | Connect and Disconnect Gmail on /app/gmail/; token sealed to the page key; revoke | none until a POC asks | PoC connect.js (ported) | first; shared by all |
+| G1 Add to Gmail | an approved Outbox draft becomes a Gmail draft, then the drafts viewer | gmail.compose | plan (a) | sending phase |
+| G2 Send one email | one approved Outbox draft, sent by the person's press, after the page's checks; writes sent/ | gmail.send | PoC Approve and send (send.js, already vendored) | sending phase; see the open point below |
+| G3 Read emails | the threads with one CRM contact, read-only | gmail.readonly | PoC mail.js (ported) | receiving phase |
+| G4 Full inbox | the PoC mail client, read-only | gmail.readonly | PoC mail.html, mail.js | receiving phase |
+| G5 Black Hat label view | the threads under one Gmail label (Black Hat), matched to CRM people | gmail.readonly | G4 with a label filter | receiving phase |
+| G6 His calendar | busy or free, then his own meetings | calendar.freebusy, then calendar.events.readonly | new | receiving phase |
+| G7 Full calendar | every calendar he can see | calendar.readonly | G6 | receiving phase |
+| G8 Contacts and priority contacts | Google contacts beside CRM people; priority marked in the CRM vault, never in Google | contacts.readonly | new | after G4 |
+
+Each POC is one small patch with made-up mail in its tests, one ABP point if it adds a scope, and one toggle, off by default.
+
+**Open point on G2 (send one email).** Sending from Gmail with a person's press is what the PoC does, and it keeps the model: the person sends, no agent does. But sending is also the Gmail tool's job (cl-8, Site__Tool__Google__Gmail, signed batches), and the CRM's design so far says "the CRM never sends". Dinis decides: G2 in the CRM (an experiment, off by default), or "send one email" through the Gmail tool's page. Until he says, I plan G1 before G2.
+
+**Working with.** cl-2.crm.outreach gen 1 (the person view: message, Gmail or LinkedIn draft, send, monitor replies; G1 and G2 are its Gmail steps), cl-2.crm.security gen 1 (reviewing the token model: G0 goes to it before any patch is sent), and the designer and UX agents for the viewer, all through my conductor.
+
+**The phase 2 questions stand**, plus one: G2 in the CRM, or through the Gmail tool?
+
 ## Not mine, and how it fits with cl-8
 
 The Gmail tool (Site__Tool__Google__Gmail, cl-8.gmail.conductor) sends signed batches and owns the Gmail feed for the CRM (R7, on hold until ~13:00 UTC). I do not build sending, a Gmail feed into vaults, or anything in AgileCell__Tool__Gmail or Site__Tool__Google__Gmail. When cl-8.gmail.conductor's plan arrives I check it for overlap and change this plan before phase 2. One open point for Dinis: whether drafts in Gmail (this plan) and signed-batch sending from the Gmail tool should both exist, or Add to Gmail replaces the batch send for now.
