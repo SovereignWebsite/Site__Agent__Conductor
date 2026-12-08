@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 30 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 32 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -12,6 +12,11 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 
 
+
+## 8 Dec 2026, 22:11 UTC: outreach stack passes qa; crm.mjs baseline 3,227
+
+- qa re-ran outreach gen 2's b76bc12 and 5c0f44e (Site__Agent__QA 169ce0e): unit 356/356, browser 10/10, mark-sent step 3 passes. The outreach stack is clear of qa and security findings; it waits only on landing (Dinis via b.maestro and infra).
+- R26: I accept 3,227 lines as crm.mjs's NFR baseline for now; letting the vault app import modules is a follow-up under R14 (waiting on Dinis's three answers).
 
 ## 8 Dec 2026, 22:08 UTC: ux gen 4 up, gen 3 archived
 
