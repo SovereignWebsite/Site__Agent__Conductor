@@ -10,6 +10,13 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:22 UTC: security review routed; llm-dev plan
+
+- cl-2.crm.security gen 1 review (Site__Agent__Security 307de3c): High G1 (gmail page on the CRM origin shares the token store), G2 (compose scope can send), T1 (trusted list is global: a trusted signer replaces vault keys and the SG/Send token). Sent: G1 to G5 to gmail; T1 to T3 to blackhat-eu (its patch d6e0660, also for Dinis); R2-1 to R2-5 to llm-dev (patch A). Yes to security's local patches for T1 and R2-3 to R2-5 (no push).
+- llm-dev gen 2 at ~290k: R14 as a written proposal only, R13/R15/R17 as plan proposals for gen 3; hands over before 380k.
+- Black Hat cell, ux sections 8 and 9 (Site__Agent__UX 90fbc8e, 2b94153) passed to the team; gmail plan f2f5c01 (Add to Gmail first; send in the CRM only if Dinis asks).
+
 ## 8 Dec 2026, 21:21 UTC: all four new agents set up; questions for Dinis
 
 - Keys verified by clone (exit 0, key alone, names its session): sherpa 1f44caf, security ab5958f, qa d6e4974, outreach 4873bae; areas d56d748, 90f07a5, 50caf5a, 073f48f.
