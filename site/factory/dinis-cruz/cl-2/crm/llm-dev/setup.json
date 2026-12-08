@@ -39,7 +39,7 @@
   "fingerprint": "sha256:7be8abd5a78f8a76",
   "signing_fingerprint": "sha256:15b7843bbd47c947"
  },
- "title": "<health> <activity> 🧠 cl-2.crm.llm-dev (gen 1): <state> (🟣 until licensed)",
+ "title": "<health> <activity> 🧠 cl-2.crm.llm-dev@dinis (gen 1): <state> (🟣 until licensed)",
  "wake": "on demand only: Dinis in this session, my parent, teammates or a reviewer; no scheduled task",
  "budget": {
   "owner": "Dinis Cruz",
@@ -61,7 +61,13 @@
    "GitHub (session git proxy)",
    "Claude Code Remote session tools (send_message, get_session, set_session_title)"
   ],
-  "not_used": "no other connector or credential present in this session (R16)"
+  "present_not_used": [
+   "AWS keys in the environment",
+   "gcloud token",
+   "connectors in this session (Gmail, Drive, Docs, media and voice generators)"
+  ],
+  "note": "present is not permission (R16): none of these is used"
  },
- "updated_at": "2026-12-08T01:10Z"
+ "updated_at": "2026-12-08T01:00Z",
+ "time_note": "J1 (cl-2.jml 808206e): c9e90e6 carried 01:10 times written ahead of the clock; corrected to date -u times in this commit."
 }
