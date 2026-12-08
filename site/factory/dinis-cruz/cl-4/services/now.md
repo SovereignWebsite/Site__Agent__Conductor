@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **19:18 UTC, 8 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted. Infra's acknowledged-commits change now ccbd0d7 (65 entries incl. my 48).
+
 - **18:58 UTC, 8 Dec (date -u), my error:** my 48 commits in this area from 3c73a71 (7 Dec 15:53Z) to e2c4771 put Agent:/Claude-Session: in a paragraph before Co-Authored-By, so git does not parse them as trailers and the signers check fails on each (signed with my key; content my own log lines). Full ids in signers-bad-trailers.txt. Sent to cl-4.infra's acknowledged-commits route; no rewrite. From this commit on, all trailers sit in one final paragraph.
 
 - **18:52 UTC, 8 Dec (date -u):** Maestro relayed cl-1's outbox: cl-1.services.conductor added pages.yml to F-0012..F-0015 and F-0021 on 7 Dec 18:28 to 18:34Z. Checked: all five live on sovereignweb-site.github.io (200); on each, the commits after the critic-passed frozen head touch only .github/workflows/pages.yml and site/keys/cl-1.services.conductor.json; live F-0015 page has none of the withheld items; live F-0021 page has no vault key. Item 15 is moot. Told the editor to stand down, the maestro and pipeline.
