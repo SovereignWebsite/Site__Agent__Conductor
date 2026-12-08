@@ -69,7 +69,7 @@
       "started": "2026-12-08T01:21Z",
       "started_by": "cl-2.aws.conductor gen 3, at Dinis's word in this session",
       "repos": "Site__Agent__AWS dev, area site/factory/dinis-cruz/cl-2/sign/; work Site__Platform__AWS (first push on Dinis's yes)",
-      "state": "starting"
+      "state": "set up and checked by me (01:24Z): key Site__Agent__AWS 87aa6d7 (signing sha256:daadb496836a42a2), area e5ee9ed, a03bf66; plan.md v0.1 with 4 questions for Dinis; licence round asked"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
