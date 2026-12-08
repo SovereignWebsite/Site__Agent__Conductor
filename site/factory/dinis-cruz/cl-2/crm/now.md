@@ -15,7 +15,7 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 ## 8 Dec 2026, 22:29 UTC: qa gen 2 up, gen 1 archived; R32, R33 met
 
-- qa gen 2 checked its swap af90da4, area 735d1c3; gen 1 (session_01Kw9UwEHetC5zMW286hVMUg, ~356k, ~10.6 USD) archived by me.
+- qa gen 2 checked its swap af90da4, area 735d1c3; gen 1 (session_01Kw9UwEHetC5zMW286hVMUg, 372k, 11.76 USD at archive) archived by me.
 - Re-run of A to T: 411/411 unit, two-writers and share-e2e pass at 390 and 1440: R32, R33 met. New browser-freshen-fails test (local 4ec7c34) to carry with T. R34 (crm.mjs growth from S; V should cover it, qa to confirm on A to W), R35 (outbox test screenshot path, low).
 - qa gen 2's 735d1c3 message names the model in a Co-Authored-By line; shared dev not rewritten; it leaves it out from now on.
 
