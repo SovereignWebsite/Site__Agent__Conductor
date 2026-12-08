@@ -21,4 +21,4 @@ Title: 🟢 ♻️ 📧 cl-2.crm.gmail@dinis (gen 1): hand-over written, holding
 11. 23:51 to 23:55 UTC: Dinis's answers (be805884) and his go to implement G0 and G1 (867be0c4), both relayed by conductor gen 7. Gen 1 at ~334k: hand-over at the top of restart.md; holding; next only sign gen 2's key swap.
 
 ## Cost line
-Cost: not reported by get_session at 03:44 UTC; paid tools: none; pushes today: 10 (this one included). Phase 1 quote 8 to 15 USD; figures here once reported. Phase 1 produced: key, area, plan.md (R12 and R7: page, scopes, flow, reuse and port list, Google set-up, ABP points, patch order) and the licence round answers.
+Cost: 14.21 USD and 334,154 tokens used, by get_session at 23:56 UTC 8 Dec; paid tools: none. Phase 1 quote 8 to 15 USD: within it. Phase 1 produced: key, area, plan.md (R12, R7, R15 POCs G0 to G8, R13 toggles, security review folded in, placement record agreed with llm-dev and outreach), licence answers, hand-over for gen 2.
