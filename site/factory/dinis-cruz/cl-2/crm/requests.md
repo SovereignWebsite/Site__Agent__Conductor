@@ -13,7 +13,7 @@ Site__Tool__CRM changes land only through cl-4.crm.keeper (C12), via b.maestro.
 | R5 | ~02:07 | Icon navigation at the top; more items surfaced on the main view | cl-2.crm.designer, ux | routed 02:09 |
 | R6 | ~02:07 | Denser layout (his picture 5: the More menu and big buttons) | cl-2.crm.ux | routed 02:09 |
 | R7 | ~02:07 | Gmail inbox, Google Calendar (meetings, busy or free), Drive and Chat in the CRM tool; "for now, I want to first have Gmail drafts" | b.maestro (across cells) | routed 02:09 |
-| R8 | ~02:11 | Contacts: click a person through to their page (only companies link today) | cl-2.crm.ux | routed 02:13 |
-| R9 | ~02:11 | Admin section with "the CRM of the CRM": every issue and request he has reported, to follow up | cl-2.crm.ux, llm-dev | routed 02:13 |
-| R10 | ~02:11 | "What's new" section: a short article per major release | cl-2.crm.designer, ux | routed 02:13 |
-| R11 | ~02:11 | Version high at the top, linking to that release's page | cl-2.crm.designer | routed 02:13 |
+| R8 | ~02:11 | Contacts: click a person through to their page (only companies link today) | cl-2.crm.ux | routed 02:10 |
+| R9 | ~02:11 | Admin section with "the CRM of the CRM": every issue and request he has reported, to follow up | cl-2.crm.ux, llm-dev | routed 02:10 |
+| R10 | ~02:11 | "What's new" section: a short article per major release | cl-2.crm.designer, ux | routed 02:10 |
+| R11 | ~02:11 | Version high at the top, linking to that release's page | cl-2.crm.designer | routed 02:10 |
