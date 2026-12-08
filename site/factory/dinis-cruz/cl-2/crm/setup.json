@@ -146,10 +146,11 @@
    "previous": "gen 1 session_01Kw9UwDPoSjsM193oVh3Tdk, archived 8 Dec ~21:53 UTC after swap fb7ecb3"
   },
   {
-   "agent": "cl-2.crm.qa@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwEHetC5zMW286hVMUg",
-   "started": "2026-12-08T21:17Z",
-   "start_prompt": "start-prompts/cl-2.crm.qa.md (5dbd558)"
+   "agent": "cl-2.crm.qa@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwDZb46LBqLPRZiTXRg",
+   "started": "2026-12-08T22:16Z",
+   "start_prompt": "start-prompts/cl-2.crm.qa.gen2.md (ae446fa)",
+   "previous": "gen 1 session_01Kw9UwEHetC5zMW286hVMUg, archived 8 Dec ~22:30 UTC after swap af90da4"
   },
   {
    "agent": "cl-2.crm.security@dinis gen 2",
