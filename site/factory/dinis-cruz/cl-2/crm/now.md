@@ -2,6 +2,11 @@
 
 Cost: 6.71 USD, 255101 tokens of context (get_session, 00:46 UTC 8 Dec); paid tools: none.
 
+## 8 Dec 2026, 00:54 UTC: trusted-list patch now with gen 3's key
+
+- blackhat-eu gen 3 area at gen 3 (Site__Agent__CRM 56c7545); licence and mover asked of gen 5 reviewers. Gen 2's licence recorded expired by the issuer gen 5 (Site__Agent__Licence-to-Operate 0f6a131).
+- Trusted-list patch replaced: gen 3's (Site__Agent__CRM f821842, d7c11f7 on Site__Tool__CRM df1c97d; two files, public key only, read by me) sent to b.maestro gen 12 for cl-4.crm.keeper; gen 2's withdrawn.
+
 ## 8 Dec 2026, 00:49 UTC: CRM in-page LLM dev agent asked (relayed)
 
 - blackhat-eu gen 2 relays Dinis (its session ~00:48 UTC): a dev agent on the CRM tool for its in-page LLM (Chrome built-in model): details on the model, a proper chat, vault contacts in its context, Ask and Feedback as resizable right-hand drawers, one at a time. Site__Tool__CRM has one keeper, cl-4.crm.keeper (C12), so nothing started from account B. Sent to b.maestro for cl-4; asked Dinis here whether he wants an account B dev agent alongside (quote first).
