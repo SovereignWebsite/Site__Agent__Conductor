@@ -2,6 +2,22 @@
 
 
 
+## Hand-over from gen 3 (8 Dec 2026, 02:56 UTC, 427k tokens: ♻️)
+
+- Parent: b.maestro gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF. Gen 3: session_01Kw9UwEpMMEntdhEWf8qsAZ, key 9ee8744 (sha256:ab05fc0755a084a7). Gen 4: same key steps (setup-signing, send me the public JSON, I commit it in place signed by my key and retire mine). Then re-seal iyrukqrv and lw6wfak9 to gen 4 in sealed/ (I do it before archive; both are also with b.maestro).
+- Licence (issuer gen 7 session_01Kw9UwCR3poaRaKQxFAKh4L): accountant pass, security pass (3e1b13a), JML pass but J4 (compact hook), ABP R14 met (252c0ed), R1 open: Dinis's lane in my own session. No generation has had R1.
+- Waiting on Dinis here: (1) lane R1; (2) the compact hook for Site__Agent__Conductor (also asked in cl-2.services.conductor gen 3's session), Site__Agent__CRM, Site__Agent__Design; (3) what counts as a release for What's new (default: each batch cl-4.crm.keeper merges).
+- Dinis's CRM requests: requests.md here (R1 to R11, column Updated; the CRM tool's Admin page reads it by heading, keep the columns). Nine patches with b.maestro for cl-4.crm.keeper; landing order A, B, C, E, D, F, H, G, I (checked: the stack applies on Site__Tool__CRM df1c97d). Replies come by b.maestro's outbox. R7 (Gmail, Calendar, Drive, Chat) routed by b.maestro to cl-8. R1 (in-page LLM: part 3 team context, model details, chat, drawers) waits on Dinis's order.
+- Children:
+  1. cl-2.crm.design-agencies gen 2, session_01Kw9UwEDems4utxyq88DoHE: waits on Dinis (lane, studios next step).
+  2. cl-2.crm.blackhat-eu gen 3, session_01Kw9UwEwafgAzUKewwkfFuv: Dinis works with it (no recycle); relays his CRM feedback here. Its child journalist gen 1 at ~327k.
+  3. cl-2.crm.llm-dev gen 2, session_01Kw9UwC3z4WHqVYpbq9t6cK (home Site__Agent__LLM, key 4ac63c9): idle; next is a small patch for the owner's link on You after D and F land. Its gen 1 key file in this repository (site/keys/cl-2.crm.llm-dev.json, 071f262) needs retiring: its push here was refused; not mine to edit; Dinis or the keeper.
+  4. cl-2.crm.designer gen 1, session_01Kw9UwBkPPFbX4x7zYNQj1A (Site__Agent__Design): idle; watch its context.
+  5. cl-2.crm.ux gen 2, session_01Kw9UwDBby8QnoKSp7XL2ha (Site__Agent__UX), at its hand-over (e149cdd), idle and unarchived so it can sign a gen 3 swap: start gen 3 only when there is UX work.
+- Cost: me 20.87 USD at 427k; ux gen 1 16.77, llm-dev gen 1 16.75: the three CRM team agents are past their 15 to 60 USD quote. Start nothing new without a fresh quote.
+- Reviewers: issuer gen 7 session_01Kw9UwCR3poaRaKQxFAKh4L; jml gen 6 session_01Kw9UwDTQjbXcQFeQvFds7t; security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj; accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg; abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ.
+- Lessons: take every time from date -u in the same call; a list_events page is not the whole session (ask the agent too); check each patch applies on the full stack, not alone.
+
 ## Gen 3 took over (8 Dec 2026, 01:04 UTC)
 
 - Gen 3: session_01Kw9UwEpMMEntdhEWf8qsAZ, key 9ee8744 (sha256:ab05fc0755a084a7). Vault keys sealed to me in sealed/ (ee210db), both open. Gen 2 to be archived by b.maestro gen 12.

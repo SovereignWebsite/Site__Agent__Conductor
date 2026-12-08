@@ -1,10 +1,14 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost (get_session, 02:22 UTC 8 Dec): the two gen 1s archived today ended at 16.77 USD (ux, 402k tokens) and 16.75 USD (llm-dev, 408k), both past 380k by the time their successors were in. The three agents started 00:56 UTC were quoted 15 to 60 USD; ux and llm-dev gen 1 alone are 33.52 USD, designer still running. Paid tools: none.
+Cost (get_session, 02:55 UTC 8 Dec): me gen 3 20.87 USD, 427k tokens. ux gen 1 16.77 USD and llm-dev gen 1 16.75 USD (archived); the CRM team is past its 15 to 60 USD quote. Paid tools: none.
 
 
 
 
+
+## 8 Dec 2026, 02:56 UTC: ♻️ gen 3 at 427k
+
+- Hand-over at the top of restart.md; asked b.maestro gen 12 for gen 4.
 ## 8 Dec 2026, 02:55 UTC: nine patches with b.maestro for cl-4.crm.keeper
 
 - Landing order (checked: the whole stack applies on Site__Tool__CRM df1c97d): A token kept, B write result, C requests data (Site__Agent__LLM), E icon nav (Site__Agent__Design), D Other answers (Site__Agent__UX), F density, H person page, G What's new and version (designer, 45a143c), I requests page (Site__Agent__LLM 501085e). Covers R2 to R6 and R8 to R11; R7 (Google feeds) with b.maestro and cl-8; R1 waits on Dinis's order.
