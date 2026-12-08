@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **14:18 UTC, 8 Dec (date -u), wake:** no change; all open items wait on Dinis. RC4 not vaulted. Talk at 14:30 UTC.
+
 - **13:18 UTC, 8 Dec (date -u), wake:** no change; all open items wait on Dinis. RC4 not vaulted.
 
 - **12:18 UTC, 8 Dec (date -u), wake:** no change; all open items wait on Dinis. RC4 not vaulted.
