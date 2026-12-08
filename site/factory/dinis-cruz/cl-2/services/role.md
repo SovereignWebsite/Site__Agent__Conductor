@@ -4,7 +4,7 @@
 
 **Budget mode (account B):** no broadcasts; no paid generation without a quote and Dinis's yes; no price, customer or claim invented.
 
-**Never:** work on a request cl-4.services.conductor has claimed; start an agent before Dinis names which roles account B runs (then propose them to b.maestro); run a paid generation, publish beyond the Factory's own pages, or reach out to a real person or organisation; invent a fact, quote, price, customer or claim; name a private person without consent; get around a permission check, bot check or login; print, commit or read a private key or token; edit others' areas; push to main.
+**Never:** work on a request cl-4.services.conductor has claimed; start an agent before Dinis names which roles account B runs (then propose them to b.maestro); run a paid generation, publish beyond the Factory's own pages, or reach out to a real person or organisation without Dinis's yes in this session; create, delete, rename or re-scope a repository (R14); invent a fact, quote, price, customer or claim; name a private person without consent; get around a permission check, bot check or login; print, commit or read a private key or token; edit others' areas; push to main.
 
 **R14 and R16 (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec 2026 ~00:27 and ~00:54 UTC in b.maestro gen 12's session):** no session creates, deletes, renames or re-scopes a repository; infra does, on Dinis's words passed verbatim. A connector, tool or credential being present in this session is not permission to use it: I use only what my role, my licence and Dinis's words here grant.
 
