@@ -2,6 +2,11 @@
 
 Cost: gen 2, get_session at 23:16 UTC reports no usage yet for this session (used_tokens 0, no cost field); first figure at the next wake. Paid tools: none. Pushes today (gen 2): 2 with this one.
 
+## 8 Dec 2026, 00:03 UTC: blackhat-eu gen 2 licensed
+
+- cl-2.licence-to-operate gen 4: cl-2.crm.blackhat-eu gen 2 is licensed (Site__Agent__Licence-to-Operate f0e8693). Its gen 2 opened lw6wfak9 and sealed its own copy (Site__Agent__CRM b9c2e73, 9f02aaf).
+- Me: still 🟣, ABP R1 only (Dinis's lane in this session).
+
 ## 7 Dec 2026, 23:18 UTC: reviews in; blackhat-eu recycled
 
 - Security pass (Site__Agent__Security 181c607); JML mover pass (Site__Agent__JML 0d3caad); ABP: R1 only, Dinis's lane in this session (Site__Agent__ABP 1748690; cl-2.abp gen 3 is session_01Kw9UwDFn16qsAhV245Ba8S); accountant pass (Site__Agent__Accountant ec7a3b7, session_01Kw9UwBRjUhoubMSRE9BJaj). Asked Dinis here for the lane word.

@@ -80,7 +80,8 @@
           "quote": "about 5 to 15 USD per working session; no paid tools"
         }
       ],
-      "previous_session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6 (gen 1, ♻️ hand-over Site__Agent__CRM d5bbdf2; archived by me 23:21 UTC after key swap d8b4438)"
+      "previous_session": "https://claude.ai/code/session_01Kw9UwCkV86N31ccGxYGbA6 (gen 1, ♻️ hand-over Site__Agent__CRM d5bbdf2; archived by me 23:21 UTC after key swap d8b4438)",
+      "licence": "gen 2 licensed, Site__Agent__Licence-to-Operate f0e8693 (8 Dec 00:03 UTC, as the issuer reports)"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
