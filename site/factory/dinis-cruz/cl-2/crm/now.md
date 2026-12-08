@@ -4,7 +4,7 @@ Cost: gen 2, get_session at 23:16 UTC reports no usage yet for this session (use
 
 ## 8 Dec 2026, 00:03 UTC: blackhat-eu gen 2 licensed
 
-- cl-2.licence-to-operate gen 4: cl-2.crm.blackhat-eu gen 2 is licensed (Site__Agent__Licence-to-Operate f0e8693). Its gen 2 opened lw6wfak9 and sealed its own copy (Site__Agent__CRM b9c2e73, 9f02aaf).
+- cl-2.licence-to-operate gen 4: cl-2.crm.blackhat-eu gen 2 is licensed (Site__Agent__Licence-to-Operate f0e8693). Its gen 2 opened lw6wfak9 and sealed its own copy (Site__Agent__CRM b9c2e73, 9f02aaf). Dinis confirmed its lane in its session (23:59 UTC, as it reports); licence.json at 4cf05cb. Trusted-list patch replaced with its gen 2 key (b06746d), sent to b.maestro for cl-4.crm.keeper.
 - Me: still 🟣, ABP R1 only (Dinis's lane in this session).
 
 ## 7 Dec 2026, 23:18 UTC: reviews in; blackhat-eu recycled
