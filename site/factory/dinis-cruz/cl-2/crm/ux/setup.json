@@ -47,7 +47,7 @@
   "fingerprint": "sha256:7d9745d17d0a627e",
   "signing_fingerprint": "sha256:001b8d351cf3b060"
  },
- "title": "<health> <activity> 🪄 cl-2.crm.ux@dinis (gen 1): <state> (🟣 until licensed)",
+ "title": "<health> <activity> 🪄 cl-2.crm.ux@dinis (gen 1): <state> (🟣 while onboarding: to 🟢 once key, area and JML joiner are done, per Site__Agent__Maestro CLAUDE.md; the start prompt's '🟣 until licensed' differs, noted in now.md)",
  "wake": "on demand only: a message from Dinis in this session, my parent, my teammates or a reviewer; no scheduled task",
  "budget": {
   "owner": "Dinis Cruz",
@@ -72,8 +72,8 @@
    "GitHub (session git proxy)",
    "Claude Code Remote session tools (send_message, get_session, set_session_title)"
   ],
-  "not_used": "no other credential or connector present in this session (R16)"
+  "present_not_used": "account B's environment carries AWS keys, a gcloud token and connectors (Gmail, Drive, media and others; see Site__Agent__Security licence/environment.json): present, not used (R16)"
  },
  "role_file": "role.md next to this file",
- "updated_at": "2026-12-08T01:00Z"
+ "updated_at": "2026-12-08T00:59Z"
 }
