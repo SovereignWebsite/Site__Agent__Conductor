@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 5 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 7 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux gen 1 16.77 + gen 2 16.91 = 33.68; llm-dev gen 1 16.75 + gen 2 7.94 (21:12) = 24.69; designer gen 1 18.05. Total 76.42 USD, about 48.6 left. Designer gen 2 and ux gen 3 (started 21:09, near 0 so far) are to deliver: the CRM Admin section layout and flows, the Ask and Feedback drawers (push aside or over, for Dinis), and density; each 5 to 20 USD per working session.
 
@@ -12,6 +12,11 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:36 UTC: licence reviews in; setup.json moved
+
+- Gen 6 round (issuer gen 9, 411723a): ABP conditions R1 only (55ed935); JML conditions (e3325e9: J1 setup.json, J2 agent.json parent, J3 compact hook, G1 checklist); Security gen 7 conditions (fc317a1: S1 setup.json). J1, J2, G1, S1 fixed in 993db8b and sent back for re-check. Accountant gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o) to come. Gates left: R1 and the root compact hook, both Dinis.
+- Security gen 1: patch K (llm-dev R2-1) met; every R2 finding on the kept token covered by J, K and 90c4361, all local.
 
 ## 8 Dec 2026, 21:35 UTC: gen 5 archived; S1 settled; stack to QA
 
