@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "CRM (crm.tool.sovereignweb.site) and the design studios cell (design-agencies.crm.cells.sovereignweb.site)",
   "role": "Conductor of the CRM cell and the design studios (design agencies) cell on account B (cl-2), twin of cl-4.conductor.crm (cl-4) and cl-8.crm.conductor (cl-8, on hold). Routes Dinis Cruz's CRM asks, sets the order, brings back status, decisions and links. Starts CRM product agents only once Dinis names the bugs and flows that come first.",
-  "generation": 2,
-  "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
-  "started": "2026-12-07T23:13Z",
-  "started_by": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF), at gen 1's word on its recycle (gen 1: https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA, 415k, archived by b.maestro)",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+  "started": "2026-12-08T01:01Z",
+  "started_by": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF), at gen 2's word on its recycle (gen 2: https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY, 340k)",
   "reports_to": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF), my parent since gen 11 archived",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-2.crm.conductor.json (this repository, 27823bd, swapped in by gen 1, signed by its key; gen 1's kept at site/keys/retired/cl-2.crm.conductor-gen1.json)",
-    "fingerprint": "sha256:0e6181dd9dc31661",
-    "signing_fingerprint": "sha256:610208171dd6042e"
+    "where": "site/keys/cl-2.crm.conductor.json (this repository, 9ee8744, swapped in by gen 2, signed by its key; gen 2's kept at site/keys/retired/cl-2.crm.conductor-gen2.json)",
+    "fingerprint": "sha256:ab05fc0755a084a7",
+    "signing_fingerprint": "sha256:44ef00decdfaa1d4"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/ (push)",
