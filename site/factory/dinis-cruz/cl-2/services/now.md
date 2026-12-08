@@ -2,8 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 4 (gen 3)
+Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 5 (gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-08 02:10Z (gen 3)
+- Licence reviews on gen 3: accountant PASS (Site__Agent__Accountant 9badfa6), ABP PASS (Site__Agent__ABP 36dc479), security PASS (Site__Agent__Security 8b41b7c), JML J1 to J3 met, J4 (compact hook) open and not blocking (Site__Agent__JML f3699d2). The issuer gen 7 says issue.py refuses without the hook.
+- Compact hook: b.maestro gen 12 said to push it (02:09 UTC by its message, quoting Site__Agent__Maestro CLAUDE.md "repositories with agents copy it" and Dinis ~01:18 UTC 8 Dec on the shared-homes hook). The push was refused by this session's permission check; not worked around, nothing written. Waits on Dinis's own word here.
+- Padel: gen 1's key retired by padel-2 (Site__Factory d1aaec2). JML padel J1: I named it cl-2.services.padel-2@dinis, in title and now.md too, with no person's name in its title; told padel-2.
 
 ## 2026-12-08 02:08Z (gen 3)
 - Licence round (issuer gen 7): ABP conditions (9c8c1ca): R14 clause dropped from Never; R14 and R16 line added in role.md. Security (080dae2) and accountant (5a3c599): setup.json moved to gen 3 (key ecd34fb, fingerprints, signing key named in credentials_used, children, parent); gen 3 cost line on top; padel cell's paid-run line added; successor asked near 350k.

@@ -61,7 +61,7 @@
     "note": "ask b.maestro for the successor near 350k (gen 2 ran from ~370k to ~399k before archive; cl-2.accountant gen 4 guidance, Site__Agent__Accountant 5a3c599)"
   },
   "licence": {
-    "state": "gen 3 round open (cl-2.licence-to-operate gen 7, 02:07Z): ABP conditions (Site__Agent__ABP 9c8c1ca), security conditions (Site__Agent__Security 080dae2), accountant conditions (Site__Agent__Accountant 5a3c599), JML pending; issuer needs a compact hook in this repository (waits on the root's owner)"
+    "state": "gen 3: accountant PASS (9badfa6), ABP PASS (36dc479), security PASS (8b41b7c), JML J1-J3 met, J4 hook open (f3699d2); issue waits on the compact hook, which waits on Dinis"
   },
   "credentials_used": {
     "used": [
@@ -101,6 +101,6 @@
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-08T02:08Z",
+  "updated_at": "2026-12-08T02:10Z",
   "reports_to": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)"
 }
