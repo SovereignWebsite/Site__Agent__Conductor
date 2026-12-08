@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-08 18:42Z
+- All five delivery sites live (Pages runs green, github.io 200): F-0012, F-0013, F-0014, F-0015, F-0021. F-0030's IaC push is with Dinis (cl-1.decisions 15ce9fb: only his yes in cl-1.infra gen 2's session clears it).
+
 ## 2026-12-08 18:39Z
 - F-0030 repository: cl-1.infra gen 2 prepared it (Site__Agent__Infra 4164087) but its push to IaC was refused (touches .github/ and policy/). Decision request to cl-1.decisions: site/decisions/requests/2026-12-08__f-0030-repository-iac-push.json.
 - The five Pages runs failed on the SVG share card (no Playwright on the runner); added a Playwright install step to each pages.yml (F-0012 96135b2, F-0013 90cbfc9, F-0014 0a7e9fb, F-0015 533361a, F-0021 dce1e69); re-runs in progress.
