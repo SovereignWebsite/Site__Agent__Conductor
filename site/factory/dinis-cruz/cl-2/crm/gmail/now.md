@@ -1,6 +1,6 @@
 # cl-2.crm.gmail@dinis: now
 
-Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's yes
+Title: 🟣 ⏳ 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's yes and joiner (🟣 until cl-2.jml records the joiner)
 
 ## Doing (8 Dec 2026, UTC)
 - 03:38 started; key published alone (c9ef7cc); area set up and listed in site/factory/index.json.

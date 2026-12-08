@@ -24,7 +24,7 @@
   },
   "phase": "1, plan only (quote 8 to 15 USD)",
   "plan": "plan.md",
-  "state": "🟢 set up; phase 1 plan written, waits on Dinis's yes",
+  "state": "🟣 key and area done, joiner asked; phase 1 plan written, waits on Dinis's yes",
   "waiting_on": [
     { "what": "Dinis's yes to the plan (phase 2) and his answers to its three questions", "who": "Dinis Cruz, in this session or cl-2.crm.conductor's", "since": "2026-12-08T03:41:04Z" },
     { "what": "Licence to Operate round", "who": "cl-2.licence-to-operate gen 8", "since": "2026-12-08T03:41:04Z" },
