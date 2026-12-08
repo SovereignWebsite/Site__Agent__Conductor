@@ -107,16 +107,22 @@
    "previous": "gen 2 session_01Kw9UwFGTUTxzkJUAq525jH, archived 8 Dec 00:50 UTC"
   },
   {
-   "agent": "cl-2.crm.llm-dev@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs"
-  },
-  {
    "agent": "cl-2.crm.designer@dinis gen 1",
    "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A"
   },
   {
-   "agent": "cl-2.crm.ux@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi"
+   "agent": "cl-2.crm.llm-dev@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwC3z4WHqVYpbq9t6cK"
+  },
+  {
+   "agent": "cl-2.crm.ux@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha"
+  },
+  {
+   "agent": "cl-2.crm.gmail@dinis gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+   "started": "2026-12-08T03:38Z",
+   "start_prompt": "start-prompts/cl-2.crm.gmail.md (683ecd4)"
   }
  ],
  "credentials_used": {
