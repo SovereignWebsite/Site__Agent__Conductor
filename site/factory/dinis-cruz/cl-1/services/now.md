@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-08 18:45Z
+- cl-1.maestro checked (18:31Z): cl-4 had not started the Pages workflows; go ahead. Added pages.yml to the five delivery repositories, key first, one commit each, using each repository's own F-0024 build (tools/build-site.sh, or for F-0021 the template commands in its README): F-0012 a0160de key, 4736373 pages; F-0013 8fff3c9, 60a0784; F-0014 f807a75, 07b60ec; F-0015 9b671e0, 8189471; F-0021 658955d, 7bfa21c. Each built and passed its check locally before the push. F-0021's page plays the deck from its encrypted vault; no media or key in the build.
+- F-0030: the film lead is packaging it; it pushes from its own session once cl-1.infra gen 2 makes the repository.
+
 ## 2026-12-08 18:35Z
 - cl-1.infra gen 1 is handing over and did not create F-0030's repository; queued as item 4 in its hand-over (Site__Agent__Infra ae8fa1b). Asked cl-1.maestro whether gen 2 runs.
 
