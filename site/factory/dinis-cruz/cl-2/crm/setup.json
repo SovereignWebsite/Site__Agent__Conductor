@@ -126,11 +126,11 @@
    "previous": "gen 1 session_01Kw9UwBkPPFbX4x7zYNQj1A, archived 8 Dec ~21:11 UTC after swap a31b6bb"
   },
   {
-   "agent": "cl-2.crm.ux@dinis gen 3",
-   "session": "https://claude.ai/code/session_01Kw9UwEg8FKswKKDGQb4rce",
-   "started": "2026-12-08T21:09Z",
-   "start_prompt": "start-prompts/cl-2.crm.ux.gen3.md (66c80ce)",
-   "previous": "gen 2 session_01Kw9UwDBby8QnoKSp7XL2ha, archived 8 Dec ~21:11 UTC after swap f4105c3"
+   "agent": "cl-2.crm.ux@dinis gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwFixvCJciTjbjwGry3",
+   "started": "2026-12-08T22:05Z",
+   "start_prompt": "start-prompts/cl-2.crm.ux.gen4.md (9ade9eb)",
+   "previous": "gen 3 session_01Kw9UwEg8FKswKKDGQb4rce, archived 8 Dec ~22:09 UTC after swap f962464"
   },
   {
    "agent": "cl-2.crm.sherpa@dinis gen 1",
@@ -168,7 +168,7 @@
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-08T21:36:09Z",
+ "updated_at": "2026-12-08T22:08:36Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
