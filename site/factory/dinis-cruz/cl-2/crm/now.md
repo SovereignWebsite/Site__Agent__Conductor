@@ -11,6 +11,14 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:25 UTC: llm-dev gen 3 started; sherpa walk 01; hook with infra
+
+- llm-dev gen 2 handed over at ~290k (Site__Agent__LLM 04d0dc4: R14 proposal with three questions for Dinis; R13/R15/R17 in plan.md). Started gen 3: session_01Kw9UwBnyB2i5icazZ8Mmcd (prompt 07a60e8); gen 2 signs the swap, then I archive it.
+- Sherpa walk 01 logged as R18 (296033c), routed to ux and designer. ABP: the four new role.md list "create a repository" with Dinis's yes against R14; each told to fix; prompts say "even with his yes"; source line in Maestro's every-prompt lines sent to b.maestro.
+- b.maestro gen 13: compact hook across all agent repositories is one infra change on Dinis's list; hold on d6e0660 backed, revert needs Dinis in infra's session. sent/ shape (Site__Tool__Google__Gmail 38b8567 signoff.mjs) passed to outreach for patch A.
+- blackhat-eu removed the token-carrying sealed copy from vault lw6wfak9 (security R2-2); Dinis needs his own SG/Send token (on its list for him). ux folded F-B1 (6d911f9).
+
 ## 8 Dec 2026, 21:22 UTC: security review routed; llm-dev plan
 
 - cl-2.crm.security gen 1 review (Site__Agent__Security 307de3c): High G1 (gmail page on the CRM origin shares the token store), G2 (compose scope can send), T1 (trusted list is global: a trusted signer replaces vault keys and the SG/Send token). Sent: G1 to G5 to gmail; T1 to T3 to blackhat-eu (its patch d6e0660, also for Dinis); R2-1 to R2-5 to llm-dev (patch A). Yes to security's local patches for T1 and R2-3 to R2-5 (no push).

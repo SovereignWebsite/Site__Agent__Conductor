@@ -107,8 +107,10 @@
    "previous": "gen 2 session_01Kw9UwFGTUTxzkJUAq525jH, archived 8 Dec 00:50 UTC"
   },
   {
-   "agent": "cl-2.crm.llm-dev@dinis gen 2",
-   "session": "https://claude.ai/code/session_01Kw9UwC3z4WHqVYpbq9t6cK"
+   "agent": "cl-2.crm.llm-dev@dinis gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwBnyB2i5icazZ8Mmcd",
+   "previous": "gen 2 session_01Kw9UwC3z4WHqVYpbq9t6cK, handed over 21:24 UTC 8 Dec (04d0dc4)",
+   "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen3.md (07a60e8)"
   },
   {
    "agent": "cl-2.crm.gmail@dinis gen 1",
