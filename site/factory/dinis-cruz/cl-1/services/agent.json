@@ -33,6 +33,12 @@
       "title": "Explainer and debrief of an Agentics Foundation conversation",
       "phase": "1 Asked",
       "blocked_on": "recording or transcript from Dinis"
+    },
+    {
+      "id": "F-0029",
+      "title": "Black Hat Europe session recording: social posts and short videos",
+      "phase": "1 Asked",
+      "blocked_on": "recording upload; Dinis's yes to starting a delivery agent"
     }
   ],
   "team": [],
@@ -44,7 +50,7 @@
       "since": "2026-12-07T13:27Z"
     },
     {
-      "what": "Yours to keep film: Dinis's yes in this session to file it as a Factory request (naming consent confirmed 13:38Z)",
+      "what": "Yours to keep film: Dinis's yes in this session to file it as a Factory request (naming consent confirmed; number at filing, F-0026 taken)",
       "who": "Dinis",
       "since": "2026-12-07T13:29Z"
     },
@@ -52,7 +58,12 @@
       "what": "licence round: JML passed (Site__Agent__JML 1cdccd7); ABP and security-accountant reviews by reference, routed by cl-1.maestro",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-07T13:29Z"
+    },
+    {
+      "what": "F-0029: recording upload; yes to starting the delivery agent (decision request 2026-12-08__start-f-0029-delivery-agent)",
+      "who": "Dinis via cl-8.decisions",
+      "since": "2026-12-08T17:08Z"
     }
   ],
-  "updated": "2026-12-07T14:52Z"
+  "updated": "2026-12-08T17:08Z"
 }

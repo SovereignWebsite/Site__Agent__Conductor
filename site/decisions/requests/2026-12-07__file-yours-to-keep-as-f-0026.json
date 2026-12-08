@@ -15,7 +15,7 @@
   "private_person": false,
   "unfixed_vulnerability": false
  },
- "title": "File the approved film \"Yours to keep\" (Sovereign-Creation cell) as Factory request F-0026 with delivery repository Site__Delivery__F-0026__Yours-To-Keep",
+ "title": "File the approved film \"Yours to keep\" (Sovereign-Creation cell) as the next free Factory request (F-0026 was taken by account B on 7 Dec; now F-0030 or later) with delivery repository Site__Delivery__F-NNNN__Yours-To-Keep",
  "change": {
   "repository": "SovereignWeb-Site/Site__Factory",
   "branch": "dev",
@@ -27,7 +27,7 @@
  "why": "Dinis approved v0.12 on 1 Dec (cl-1.productions.sovereign-creation's session, event ad1fd728-fcd1-4bf2-b6f1-53fd423c5020) and the requester's naming consent is confirmed (Dinis via cl-1.maestro, 7 Dec). My start prompt asks for Dinis's yes to the filing. Drafts: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services/drafts/yours-to-keep.md.",
  "kind": "choice",
  "options": [
-  "a) file it now as F-0026, owned by the cell, linking cl-1.conductor.studio items 28 and 29",
+  "a) file it now as the next free F number, owned by the cell, linking cl-1.conductor.studio items 28 and 29",
   "b) wait for the video-v1 tag push first"
  ],
  "recommendation": "a)",
@@ -35,5 +35,6 @@
  "links": [
   "https://sovereign-creation.video.cells.sovereignweb.site/video/"
  ],
- "id": "2026-12-07__file-yours-to-keep-as-f-0026"
+ "id": "2026-12-07__file-yours-to-keep-as-f-0026",
+ "note_2026-12-08": "F-0026, F-0027, F-0028 were filed by cl-2.services.conductor on 7 Dec and F-0029 by this conductor on 8 Dec; the number is taken at filing. File name kept so the path given to cl-1.maestro stays valid."
 }

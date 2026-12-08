@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "id": "2026-12-08__start-f-0029-delivery-agent",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-08T17:07:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "title": "Start a delivery agent for F-0029 (Black Hat Europe session recording: social posts and short videos)",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Factory",
+  "branch": "dev",
+  "paths": [
+   "requests/F-0029/**"
+  ]
+ },
+ "why": "Dinis asked, via bh-eu.aide@dinis (8 Dec about 16:57Z, session_018yvwtPdVmmJPxRSrcyFrsT), for a new delivery agent in the Factory for this content. cl-1.services.conductor's role: no session started without a quote and Dinis's yes. F-0029 is filed (Site__Factory eff69cc) and waits on the recording.",
+ "quote": {
+  "what": "one new Claude Code session, cl-1.services.f-0029@dinis gen 1, child of cl-1.services.conductor, on account A",
+  "money": "none outside account A's Claude subscription limits; no paid tools at start",
+  "usage": "light until the recording is uploaded (set-up, key, area, licence round); then cutting and drafting; recycle by 375k tokens; usage reported from get_session in its now.md",
+  "paid_generation": "none included: any voice, video, music or image generation is quoted separately, per piece, before any run"
+ },
+ "checks": [
+  "signatures: pass"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "a) start it now, so it is set up and licensed when the recording arrives",
+  "b) start it when Dinis says where the recording is",
+  "c) cl-1.services.conductor makes the delivery itself, no new session"
+ ],
+ "recommendation": "b) (nothing to cut until the recording exists; avoids an idle session), or a) if Dinis wants it ready on upload",
+ "needed_by": "2026-12-09T12:00:00Z",
+ "links": [
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0029",
+  "https://newsroom.sgit.ai/articles/governing-autonomous-agents.html"
+ ]
+}

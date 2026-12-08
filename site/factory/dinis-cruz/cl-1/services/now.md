@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-08 17:08Z
+- bh-eu.aide@dinis (session_018yvwtPdVmmJPxRSrcyFrsT), at Dinis's request (~16:57 London): a delivery agent for social posts and short videos from the recording of Dinis's Black Hat Europe 2026 session "Governing Autonomous Agents"; recording not uploaded yet. Filed F-0029 (Site__Factory eff69cc; recorded as the aide's summary, not his words). Starting the agent needs Dinis's yes to a quote: decision request site/decisions/requests/2026-12-08__start-f-0029-delivery-agent.json (recommend: start when the recording exists).
+- F-0026 to F-0028 were filed by cl-2.services.conductor on 7 Dec; "Yours to keep" will take the next free number at filing; its decision request updated.
+- No answers yet on the six decision requests of 7 Dec.
+
 ## 2026-12-07 15:04Z
 - cl-1.maestro relayed Dinis (~15:05 UTC in its session): pending questions go to the decisions agent, not to Dinis first. In role.md. Filed six decision requests in site/decisions/requests/ (2026-12-07__*): F-0004 own repository or retire; Pages workflows for cl-4's five delivery repositories; file Yours to keep as F-0026; F-0025 transcript and form; sign-off of F-0002, F-0003, F-0011; answering Dinis's questions on the Factory site (F-0024). Paths sent to cl-1.maestro.
 - Factory Deliveries page live (fresh Pages run after two GitHub artifact errors); First-Deliveries site live (hub, F-0002, F-0003, F-0011 all 200).
