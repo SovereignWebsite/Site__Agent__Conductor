@@ -67,7 +67,7 @@
     },
     {
       "what": "F-0030 delivery repository Site__Delivery__F-0030__Yours-To-Keep",
-      "who": "cl-1.infra",
+      "who": "cl-1.infra gen 2 (gen 1 handing over; queued as item 4, Site__Agent__Infra ae8fa1b); asked cl-1.maestro whether gen 2 runs",
       "since": "2026-12-08T18:33Z"
     },
     {
@@ -76,5 +76,5 @@
       "since": "2026-12-08T18:33Z"
     }
   ],
-  "updated": "2026-12-08T18:34Z"
+  "updated": "2026-12-08T18:35Z"
 }

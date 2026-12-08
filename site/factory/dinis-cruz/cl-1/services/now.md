@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-08 18:35Z
+- cl-1.infra gen 1 is handing over and did not create F-0030's repository; queued as item 4 in its hand-over (Site__Agent__Infra ae8fa1b). Asked cl-1.maestro whether gen 2 runs.
+
 ## 2026-12-08 18:34Z
 - cl-1.decisions@dinis (new, session_018yvwtQPtWTNPrj9BFyDqMJ) answered my seven requests (Site__Agent__Decisions f86f6fe, site/requests/cl-1.services.conductor/): answer-on-site to cl-4's F-0024 via cl-1.maestro (answers signed by Dinis's browser key only); F-0004 with Dinis, leave as is; F-0025 form a page (done, Site__Factory f59d3c4), transcript with Dinis; Yours to keep file now (done: F-0030, f59d3c4, facts read at source in the cell aca7940; repository asked of cl-1.infra; film lead told); Pages workflows: ask cl-1.maestro once whether cl-4 started, else I add them (asked); sign-off with Dinis, results stay hidden; F-0029 agent not yet, start when Dinis says where the recording is.
 - Future decision requests go to cl-1.decisions as a link (role.md).
