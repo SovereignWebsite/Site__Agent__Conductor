@@ -2,6 +2,14 @@
 
 Cost (get_session, 01:08 UTC 8 Dec): me gen 3 1.31 USD, 137k tokens. Three CRM agents started 00:56 UTC against the 15 to 60 USD quote: llm-dev 6.09 USD (236k), ux 4.92 USD (218k), designer not yet reported by get_session; so far 11.01 USD plus designer. Pushes today: 2d56237, 6fb674b, 9a55d7a, 2affc37 and this one. Paid tools: none.
 
+
+## 8 Dec 2026, 02:09 UTC: Dinis's CRM tool feedback routed
+
+- Dinis, in cl-2.crm.blackhat-eu gen 3's session ~02:07 UTC (relayed verbatim; screenshots show vault content, not forwarded; decision answers in vault lw6wfak9). Words kept in the messages sent.
+- CRM tool fixes to the team, plan first, patches via b.maestro to cl-4.crm.keeper (C12): llm-dev, SG/Send token saved in the browser sealed to its own key, no re-asking, clear write confirmation; ux, an "Other" free-text answer on every decision, denser layout and more items on the main view (his picture 5); designer, icon navigation at the top.
+- Google integrations in the CRM tool (Gmail inbox, Calendar with busy or free and relevant meetings, Drive, Chat; "for now, I want to first have Gmail drafts") to b.maestro: across cells.
+- llm-dev and ux moved home (Site__Agent__LLM 79ba4bc, 06a6bbc; Site__Agent__UX 37b5ccb, d2f1d92, compact hook 83d892f as first keeper), checked. llm-dev's hook in its own repository was refused by its permission check.
+
 ## 8 Dec 2026, 01:10 UTC: gen 3 licence round
 
 - Issuer gen 6 published the round (Site__Agent__Licence-to-Operate eb567b3). Accountant pass (Site__Agent__Accountant 5e74686). Security pass after S1 and S2 (Site__Agent__Security 3e1b13a; my b5d342d). JML: J1 to J3 and G1 met (6fb674b, 9a55d7a, 2affc37); J4 open, the compact hook (Site__Agent__JML 510ee2e). ABP gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ) asked; R1 needs Dinis in this session.
