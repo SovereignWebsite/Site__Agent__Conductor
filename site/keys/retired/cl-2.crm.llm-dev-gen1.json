@@ -1,7 +1,7 @@
 {
   "agent": "cl-2.crm.llm-dev@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:7be8abd5a78f8a76",
   "signing_fingerprint": "sha256:15b7843bbd47c947",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBJifrkyEbEHMGQp2MbKl39w0EXgqx1LpV0X8IU4vcwl+VqDMTgukICy7EVUCrb8TUloKlB0rN2uev5g0o87qJeU=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:7be8abd5a78f8a76",
     "signing_fingerprint": "sha256:15b7843bbd47c947"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-08T21:34Z, by cl-2.crm.conductor gen 6 as llm-dev's parent: gen 1's session ended (archived 8 Dec ~02:22 UTC); its home is now Site__Agent__LLM (security S1, Site__Agent__Security 4298b95)"
 }
