@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 4. Gen 3 ended at 20.87 USD, 427k.
+Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 5. Gen 3 ended at 20.87 USD, 427k.
 
 
 
@@ -18,7 +18,7 @@ Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); 
 - Expected cost to finish: R1 about 20 to 45 USD across llm-dev, ux and a designer gen 2 (5 to 20 USD per agent per working session, from the figures above); the small items about 5 to 10 USD. So 25 to 55 USD more, about 92 to 122 USD for the team in all. Proposed ceiling: 125 USD for the CRM team (about 58 USD more); I stop and come back to Dinis before passing it. R7 Google feeds are with b.maestro for cl-8 and cl-4, not in this figure. No paid tools.
 - Who pays: Dinis Cruz, account B (budget owner in setup.json).
 - Held until Dinis says yes in this session: any new or successor CRM cell agent, designer gen 2 and ux gen 3 included.
-- The other cells, for the full view: design-agencies gen 1 19.79 (last figure here) + gen 2 6.27; blackhat-eu gen 2 13.60 (last figure here) + gen 3 13.91; journalist gen 1 10.68; conductor gen 3 20.87 + gen 4 2.33. Not in this quote.
+- The rest of the cell, separate from the team quote (get_session cost_usd, 03:02 UTC; archived sessions at archive): conductor gen 1 22.31, gen 2 15.03, gen 3 23.43, gen 4 about 3 so far = 60.77 for gens 1 to 3; design-agencies gen 1 19.87 + gen 2 6.27 = 26.14; blackhat-eu gen 1 18.74 + gen 2 13.69 + gen 3 13.91 = 46.34; journalist gen 1 10.68. Rest of the cell 143.93 USD; whole CRM cell so far about 211 USD with the team's 66.90 (plus gen 4).
 
 ## 8 Dec 2026, 02:58 UTC: gen 4 took over; key swapped
 
