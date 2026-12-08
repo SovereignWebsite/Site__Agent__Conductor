@@ -119,7 +119,8 @@
       "started_by": "cl-2.crm.conductor gen 2, at Dinis Cruz, verbatim, in b.maestro gen 12's session ~00:54 UTC 8 Dec 2026, relayed by b.maestro: \"add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2\" and \"yes add a designer and UX agent to the CRM team\"",
       "repos": "interim Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/ux/ until infra creates Site__Agent__UX; work Site__Tool__CRM (read)",
       "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
-      "state": "onboarding"
+      "state": "onboarding",
+      "home": "SovereignWebsite/Site__Agent__UX dev, site/factory/dinis-cruz/cl-2/crm-ux/ (key 37b5ccb, area d2f1d92, compact hook 83d892f as that repository's first keeper; pointer in this repository f42bf2e; all signed by its key, hook read, checked 01:19 UTC 8 Dec)"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
