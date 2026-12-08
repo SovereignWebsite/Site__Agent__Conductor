@@ -29,5 +29,5 @@ Cost line (01:03 UTC, get_session): context_usage.used_tokens 0 reported of 1,00
 ## Licence round (gen 6 issuing)
 - Security (cl-2.security gen 5): PASS, Site__Agent__Security 4a1888c (01:04 UTC).
 - JML (cl-2.jml gen 5): conditions, only J4 open (compact hook, held by my parent).
-- Accountant (cl-2.accountant gen 3): cost_line condition met in 50ab7fa and 2abda35; re-check asked.
+- Accountant (cl-2.accountant gen 3): PASS, Site__Agent__Accountant e9cf9f0 (01:04 UTC).
 - ABP (cl-2.abp gen 3): conditions, Site__Agent__ABP d262766 (01:04 UTC): R1 Dinis confirms my lane in this session (his words with time, recorded here); the compact hook (my parent's). Its denials list includes: vault contacts only to an on-device model, never off the page.
