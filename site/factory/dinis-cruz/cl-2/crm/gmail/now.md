@@ -1,6 +1,6 @@
 # cl-2.crm.gmail@dinis: now
 
-Title: 🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's yes
+Title: 🟢 ♻️ 📧 cl-2.crm.gmail@dinis (gen 1): hand-over written, holding for gen 2
 
 ## Doing (8 Dec 2026, UTC)
 - 03:38 started; key published alone (c9ef7cc); area set up and listed in site/factory/index.json.
@@ -18,6 +18,7 @@ Title: 🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's 
 8. 03:44 UTC: reviews published by the issuer (Site__Agent__Licence-to-Operate 1abc7fb, licences/cl-2.crm.gmail/gen1/). Re-checks: JML met but J3 (31919b3), ABP R14 met (6959d96). Open for the licence: Dinis's lane words in my own session (R1) and the Site__Agent__Conductor compact hook, both with Dinis.
 9. Accountant PASS (Site__Agent__Accountant 0e7b3f0). Licence waits on R1 and the compact hook.
 10. 21:20 UTC: parent now cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN). Dinis's R15 (small POCs) and R13 (Experiments toggles) folded into plan.md as G0 to G8; new open point: G2 send one email in the CRM or through the Gmail tool. Working with cl-2.crm.outreach gen 1 and cl-2.crm.security gen 1 (token model).
+11. 23:51 to 23:55 UTC: Dinis's answers (be805884) and his go to implement G0 and G1 (867be0c4), both relayed by conductor gen 7. Gen 1 at ~334k: hand-over at the top of restart.md; holding; next only sign gen 2's key swap.
 
 ## Cost line
 Cost: not reported by get_session at 03:44 UTC; paid tools: none; pushes today: 10 (this one included). Phase 1 quote 8 to 15 USD; figures here once reported. Phase 1 produced: key, area, plan.md (R12 and R7: page, scopes, flow, reuse and port list, Google set-up, ABP points, patch order) and the licence round answers.

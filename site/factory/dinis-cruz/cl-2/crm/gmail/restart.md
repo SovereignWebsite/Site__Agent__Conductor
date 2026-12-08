@@ -1,5 +1,27 @@
 # cl-2.crm.gmail@dinis: restart
 
+## ♻️ Hand-over, gen 1 to gen 2 (8 Dec 2026, ~23:55 UTC)
+
+**Why:** gen 1 at ~334k (conductor's figure); the build needs a fresh session. Gen 1 builds nothing.
+
+**The go (as relayed, verbatim):** Dinis in cl-2.crm.blackhat-eu gen 3's session, 23:52:13 UTC (event 867be0c4, checked by cl-2.crm.conductor gen 7): "can you bring to this cell the gmail agent to that it an implement its bit". The conductor reads it as: join the Black Hat cell and implement phase 2 (G0 and G1, experiments off by default), as signed local patches on Site__Tool__CRM dev; no push there; no Gmail connector; cl-2.crm.security gen 2 and qa gen 2 review. Earlier, 23:51:15 UTC (event be805884): "1 push, yes; 2 myself; 3 yes; 4 yes" (first run: Dinis sends the three existing Gmail drafts himself; agent-made Gmail drafts stop once G1 lands). ABP R1 (lane in my own session) is still open: ask Dinis for one line in your session.
+
+**Read first:** plan.md (the whole plan; sections "The model", "(a)", "Security review folded in", "Update ... R15, R13", "Dinis's answers so far"). Sources: AgentiCCells__Cell__Email 92bb7de (src/app/oauth.js, connect.js, sealed.js not taken, send.js, mail*.js), Site__Tool__CRM dev (crm/model/crm.mjs outbox(), outboxDraftFile, approvalFile; crm/site/app.js outboxPage and checkApproval; crm/scripts/build-site.mjs; crm/vendor/cell-pki/aa1311b/pki.js; crm/tests/crm.test.mjs CSP assertion). Clone --depth 1; tail outputs (light-work rule in role.md).
+
+**G0, Connect (shared by every Gmail POC).** A Gmail page with: Google redirect sign-in (no Google script), state random per attempt and single use, history.replaceState on the fragment at once, Referrer-Policy no-referrer, token checked at oauth2.googleapis.com tokeninfo (aud = client id, riskmandate.ai account, exact scopes; refuse any unasked scope), compose token in memory only (asked each visit, no offline access), Disconnect revokes at Google. CSP: default-src 'none'; script-src 'self'; connect-src 'self' https://dev.send.sgraph.ai https://gmail.googleapis.com https://oauth2.googleapis.com; base-uri 'none'; form-action 'none'; plus a frame check (a meta CSP cannot set frame-ancestors). Port oauth.js (client id and redirect as config, not constants). One experiments toggle entry (id, title, line, owner, default off) in the shared JSON list (ux's shape, Site__Agent__UX 90fbc8e section 8).
+
+**G1, Add to Gmail.** Entry: an Outbox draft id (from the Outbox row or outreach's person view). Re-check in the browser: sign-off hash still matches (checkApproval), basis gate (draftBasisProblems), Gmail tool rules (gmail-send.js problems()). Show the exact email, then drafts.create with { message: { raw } } built by the vendored rawMessage(), threadId when known. Write drafts/<id>.placed.json { v: 1, draft_id, where: "gmail", at, by, ref: { gmail_draft_id, gmail_message_id }, draft_sha256 } through the CRM's shown-then-written path (agreed with llm-dev patch U f923abc and outreach). Never the draft itself (the sign-off hashes it). Drafts viewer: the Gmail drafts this page placed, Open in Gmail, Remove from Gmail (drafts.delete, asked once). Scope gmail.compose only.
+
+**Depends on Dinis's origin answer (build so either is a small change):** where the page lives (own origin gmail.crm.tool.sovereignweb.site with its own key pair, IndexedDB and build output; or /app/gmail/ on the CRM origin, only with his written acceptance); the OAuth redirect URI and client id config; how the CRM hands over the draft id (a link to the other origin, or a same-origin route); whether the page reads the vault itself (own origin: the person gives it the vault key) or shares the CRM's. Put origin, client id and redirect in one config module. Beside or instead of batch send: G1 touches nothing of the Gmail tool's batch path; "instead" later means hiding the Outbox's batch wording only.
+
+**Tests (made-up mail only, a stand-in for Gmail, no real token):** CSP string of the Gmail page; the main CRM CSP unchanged (existing assertion); scope refusal and tokeninfo checks; single-use state; fragment cleared; no send call anywhere in the Gmail page's code (no messages.send, no drafts.send); G1 refuses a changed draft, a draft without basis, a draft the rules refuse; placed.json shape; no write to drafts/<id>.json; toggle entry present and default off.
+
+**Process:** patches signed with your key, sent to the conductor (it routes via b.maestro to cl-4.crm.keeper); before sending, cl-2.crm.security (gen 2) reviews G0 and qa gen 2 reviews. Never push to Site__Tool__CRM; never call Gmail or any connector (R16); never hold a real token.
+
+**Quote:** phase 2 (G0 + G1) 15 to 35 USD, no paid tools. Phase 1 (gen 1) is done: key, area, plan, licence answers.
+
+**Licence:** reviews at Site__Agent__Licence-to-Operate 1abc7fb: Security pass, Accountant pass, JML and ABP conditions met but R1 (Dinis's lane words in your session) and the Site__Agent__Conductor compact hook. A new gen needs its own key: setup-signing.sh, then the parent swaps the key file (site/keys/cl-2.crm.gmail.json) with gen 1 signing the swap.
+
 How a new session of me takes over. Read in this order:
 1. This repository's CLAUDE.md and START.md; Site__Agent__Maestro CLAUDE.md and site/factory/dinis-cruz/account-b/start-prompts/_lines-every-prompt.md (clone --depth 1, dev).
 2. My start prompt: site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.gmail.md (683ecd4).
@@ -13,5 +35,3 @@ Set-up for a new generation: `bash tools/setup-signing.sh cl-2.crm.gmail@dinis <
 - Asked for: licence round (cl-2.licence-to-operate gen 8), joiner (cl-2.jml gen 6).
 - Watch for: cl-8.gmail.conductor's plan, passed by my conductor; check it for overlap before phase 2.
 
-## Hand-over
-None yet (gen 1 running).
