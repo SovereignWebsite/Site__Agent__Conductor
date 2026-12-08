@@ -1,0 +1,19 @@
+# Dinis's CRM tool requests on account B: where each is
+
+Kept by cl-2.crm.conductor (account B), at Dinis's question of 8 Dec 2026 ~02:11 UTC, relayed by cl-2.crm.blackhat-eu: "do you have access to all the tasks that I provided?". Until the CRM tool has its own Admin section ("the CRM of the CRM", R9 below), this file is where account B tracks them. Words are his, as relayed; people data stays in the vaults. Older account A requests: Site__Tool__CRM crm/notes/requests.md. cl-4's: Site__Agent__CRM account-cl-4/cl-4.crm.pm/decisions/requests/.
+
+Site__Tool__CRM changes land only through cl-4.crm.keeper (C12), via b.maestro.
+
+| # | Asked (UTC, 8 Dec) | Request | With | State |
+|---|---|---|---|---|
+| R1 | ~00:48 (blackhat-eu's session) | In-page LLM dev agent: model details, a proper chat, team agents' context, Ask and Feedback as resizable right-hand drawers, one at a time | cl-2.crm.llm-dev (plan), ux, designer | plan and drawer mock-ups; patch not yet sent |
+| R2 | ~02:07 | Save the SG/Send token in the browser, sealed to its own key; stop asking on each write | cl-2.crm.llm-dev | routed 02:09 |
+| R3 | ~02:07 | Show clearly whether a write went through | cl-2.crm.llm-dev | routed 02:09 |
+| R4 | ~02:07 | Every decision has an "Other" free-text answer | cl-2.crm.ux | routed 02:09 |
+| R5 | ~02:07 | Icon navigation at the top; more items surfaced on the main view | cl-2.crm.designer, ux | routed 02:09 |
+| R6 | ~02:07 | Denser layout (his picture 5: the More menu and big buttons) | cl-2.crm.ux | routed 02:09 |
+| R7 | ~02:07 | Gmail inbox, Google Calendar (meetings, busy or free), Drive and Chat in the CRM tool; "for now, I want to first have Gmail drafts" | b.maestro (across cells) | routed 02:09 |
+| R8 | ~02:11 | Contacts: click a person through to their page (only companies link today) | cl-2.crm.ux | routed 02:13 |
+| R9 | ~02:11 | Admin section with "the CRM of the CRM": every issue and request he has reported, to follow up | cl-2.crm.ux, llm-dev | routed 02:13 |
+| R10 | ~02:11 | "What's new" section: a short article per major release | cl-2.crm.designer, ux | routed 02:13 |
+| R11 | ~02:11 | Version high at the top, linking to that release's page | cl-2.crm.designer | routed 02:13 |
