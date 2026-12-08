@@ -78,6 +78,12 @@
           "path": "/factory/dinis-cruz/cl-2/crm/ux/agent.json"
         },
         {
+          "agent": "cl-2.crm.llm-dev@dinis",
+          "account": "cl-2",
+          "project": "CRM tool: the in-page model (Ask chat, vault contacts in context, Ask and Feedback drawers); interim area until Site__Agent__LLM exists",
+          "path": "/factory/dinis-cruz/cl-2/crm/llm-dev/agent.json"
+        },
+        {
           "agent": "cl-8.padel-movie.conductor@dinis",
           "account": "cl-8",
           "project": "Padel movie cell",
