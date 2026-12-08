@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **08:18 UTC, 8 Dec (date -u), wake:** no change; all open items wait on Dinis. RC4 not vaulted. Editor notes the talk is at 14:30 UTC today; the RC4 deck Dinis holds does not depend on the open items.
+
 - **07:18 UTC, 8 Dec (date -u), wake:** no change; all open items wait on Dinis. RC4 not vaulted.
 
 - **06:18 UTC, 8 Dec (date -u), wake:** no change; all open items wait on Dinis. RC4 not vaulted.
