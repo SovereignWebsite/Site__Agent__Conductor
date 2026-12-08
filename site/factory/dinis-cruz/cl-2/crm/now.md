@@ -2,6 +2,12 @@
 
 Cost: 6.71 USD, 255101 tokens of context (get_session, 00:46 UTC 8 Dec); paid tools: none.
 
+## 8 Dec 2026, 00:56 UTC: three new CRM team agents (LLM dev, designer, UX)
+
+- b.maestro gen 12 relays Dinis, verbatim, in its session ~00:54 UTC: "add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2" and "yes add a designer and UX agent to the CRM team". Checked: Site__Agent__Maestro cd28b00 (CLAUDE.md, same hour: sessions Dinis works in do not recycle).
+- Quote (accountant rule), from this account's own get_session figures: my session 7.19 USD over about 1 h 35 min; blackhat-eu gen 2 13.60 USD over 1 h 30 min; design-agencies gen 1 19.79 USD over 9 h. So about 5 to 20 USD per agent per working session, 15 to 60 USD for the three; no paid tools; Dinis's yes is his words above.
+- Start prompts: start-prompts/cl-2.crm.llm-dev.md (interim home here, cl-2/crm/llm-dev/, until infra creates Site__Agent__LLM), cl-2.crm.designer.md (home Site__Agent__Design), cl-2.crm.ux.md (interim home cl-2/crm/ux/ until Site__Agent__UX). Site__Tool__CRM changes only through cl-4.crm.keeper. Designer and UX also take cl-2.abp's licence image brief (Site__Agent__ABP dbdda1a).
+
 ## 8 Dec 2026, 00:54 UTC: trusted-list patch now with gen 3's key
 
 - blackhat-eu gen 3 area at gen 3 (Site__Agent__CRM 56c7545); licence and mover asked of gen 5 reviewers. Gen 2's licence recorded expired by the issuer gen 5 (Site__Agent__Licence-to-Operate 0f6a131).
