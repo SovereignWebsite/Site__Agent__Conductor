@@ -6,6 +6,12 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:13 UTC: gen 5 licence round, reviews in
+
+- Security PASS (Site__Agent__Security 74f50bb); Accountant PASS (Site__Agent__Accountant 6a018b0); JML CONDITIONS, compact hook only (Site__Agent__JML 8386ee3); ABP CONDITIONS, R1 only (Site__Agent__ABP dcd09e5). Issuer gen 8 (Licence-to-Operate c684890) issues only with R1 and the hook: both for Dinis in this session.
+- Accountant guidance: after a hand-over the outgoing generation only signs the swap and holds (gen 4 ran on from ~379k to ~450k). Noted for my own recycle.
+
 ## 8 Dec 2026, 21:11 UTC: designer gen 1 and ux gen 2 archived
 
 - Designer swap Site__Agent__Design a31b6bb and ux swap Site__Agent__UX f4105c3, each signed by the outgoing key, checked by clone (exit 0, right principal; new keys name gen 2's and gen 3's sessions). Archived designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, ~390k, 18.05 USD) and ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha, ~387k, 16.91 USD).
