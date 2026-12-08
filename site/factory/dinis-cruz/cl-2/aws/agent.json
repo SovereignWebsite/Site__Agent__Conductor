@@ -28,7 +28,7 @@
       "SovereignWebsite/AgileCell__Video__AWS-Debrief-01: not yet read"
     ],
     "refusals": "none",
-    "cell": "SovereignWebsite/AgileCell__Platform__AWS: named by Dinis; keeper cl-2.aws.conductor (Dinis ~14:43 UTC); request with b.factory to commit to IaC requests/2026-12-07__aws"
+    "cell": "SovereignWebsite/AgileCell__Platform__AWS: created 8 Dec ~00:27 UTC (b.factory, at Dinis's word); keeper cl-2.aws.conductor; push attach refused in gen 3's session, with Dinis"
   },
   "twin": {
     "agent": "cl-8.aws.conductor@dinis (files: cl-8.conductor.aws), gen 8, session_015gaHdaHq72uQvRe1upoUy7",
