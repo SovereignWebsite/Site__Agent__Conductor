@@ -99,6 +99,8 @@ Each POC is one small patch with made-up mail in its tests, one ABP point if it 
 
 **Working with.** cl-2.crm.outreach gen 1 (the person view: message, Gmail or LinkedIn draft, send, monitor replies; G1 and G2 are its Gmail steps), cl-2.crm.security gen 1 (reviewing the token model: G0 goes to it before any patch is sent), and the designer and UX agents for the viewer, all through my conductor.
 
+**Checked against the sources (21:2x UTC).** Dinis's words (Site__Agent__CRM 763af0a, blackhat-eu memos/2026-12-08__dinis-brain-dump.md, event e8028cb0): "We then have the proposed draft that we can then add to Gmail, and then we send it ... Or it could be that I need to send it through LinkedIn". cl-2.crm.ux's person flow (Site__Agent__UX 90fbc8e, section 8): P3 "Make a Gmail draft" on the person view, the card then says "Draft in Gmail, HH:MM UTC" (my G1); P4 he sends from Gmail himself, "the CRM never sends on its own in this phase". So G1 is the step that matters now; G2 is optional, and I build it only if he asks. My toggles follow ux's shape: one entry each in the shared JSON list (id, title, line, owner, default off), read by /admin/experiments/; no write to a vault happens only inside an experiment (G1's drafts/<id>.gmail.json is a normal write, shown first). G1 takes its entry from the person view as an Outbox draft id. Code follows R14 (Dinis's code-quality words): ES modules and web components, HTML, JS and CSS apart, versioned folders where the keeper's layout has them.
+
 **The phase 2 questions stand**, plus one: G2 in the CRM, or through the Gmail tool?
 
 ## Not mine, and how it fits with cl-8
