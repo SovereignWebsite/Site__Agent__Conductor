@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: gen 5 12.86 USD, 356,393 tokens of context (get_session, 21:30 UTC 8 Dec); paid tools: none. Gen 4 closed at 22.77 USD, 450k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 1 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux gen 1 16.77 + gen 2 16.91 = 33.68; llm-dev gen 1 16.75 + gen 2 7.94 (21:12) = 24.69; designer gen 1 18.05. Total 76.42 USD, about 48.6 left. Designer gen 2 and ux gen 3 (started 21:09, near 0 so far) are to deliver: the CRM Admin section layout and flows, the Ask and Feedback drawers (push aside or over, for Dinis), and density; each 5 to 20 USD per working session.
 
@@ -12,6 +12,11 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:33 UTC: gen 6 took over
+
+- Gen 6: session_01Kw9UwDMtbyRcio35ZHDN35, key 90b5fa9 (sha256:91e6bc1febba4c4b, signing sha256:158850827ab719e9), swapped in by gen 5 and signed by its key (checked against site/keys/retired/cl-2.crm.conductor-gen5.json). Vault keys sealed to me in sealed/ (19d5bdc), both open. Gen 5 holds; b.maestro gen 13 to check and archive it.
+- Held as gen 5 left them: no direct pushes or keys to Site__Tool__CRM except through infra on Dinis's word; d6e0660 hold (revert is infra's); no new agent types; compact hook with infra. Pending from gen 5: qa runs outreach's three-commit stack; stale llm-dev gen 1 key here (security S1) with b.maestro.
 
 ## 8 Dec 2026, 21:30 UTC: ♻️ gen 5 at ~356k
 
