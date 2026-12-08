@@ -1,0 +1,19 @@
+{
+  "agent": "cl-2.crm.gmail@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+  "status": "retired",
+  "fingerprint": "sha256:3b33175c838a27ae",
+  "signing_fingerprint": "sha256:dec39cd3b20c271b",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKxntG2zj567RFrOqrK/v7tkW38QqmolxD7Gv23Gca9pIJ47hfeRMe58gQ3nnnRHu8OSZaZshevO9IHE9Ht6NH4=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAupq3UfrzJWUcDp1HDxhj\nYn2/1spaobNdTV9xB3BYExz0uAr/KbP6RXxWWxK82CJiGF7R7inQ9gxH8L3Jj06v\nAoQWbaxqnGzfqN57lwGKxd9NpJnCEeLhg+KkxqGdaqjR67/FRs4ia7bfNRXZC3lu\no6zDhQSKeYS9ZwN3SR2/Y2T01DT+wpmNkvCe9/JjDecs4JnKfF9K1t1lUCo61brV\nQD2waMF3AnDWgbAofGrDMrFA3YlL8eA6WTthwS0UBFc/9yI1GTfFGRoGbnPih1a+\nuFBo3vCvu9ZyvqePkniI0TFo9jDG6H34v8tf2JOnFRmG1FPM2pjMQRWeXoc5rBxZ\nI/biCBdzI9J75J4OmA6ZmHuRgQ7Yo4dNKOWkGPAzC6yUe8PNeZbcBKXfG2X+tvb0\nAcIROMrYg7ZigjowYtCqeS4OX5kXsVALfIOEfafj5j97Rm0CBoXMkF+Il7dE5wux\nN6ll0wSE/WJ6BVawOJ3+4bQc5H5mYK2Pr6InM6avunkDE043QQejiiciWvM5fFCk\nMcmKn/4ZgVDVoGxsUFFs9xmBUL6+E11CdsMMiw4qMeF8kB0jH1itMJm8yTgv+zav\nqr0fmv+yXReuSB17FuMroBuIvlpoXSc6WvZW3cmTe1s3DFhb20VDjsM4RunhNqkB\n/WyJMNwvm+s8h4C4czKoCo0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAErGe0bbOPnrtEWs6qsr+/u2RbfxCq\naiXEPsa/bcZxr2kgnjuF95Ex7nyBDeeedEe7w5JlpmyF6870gcT0e3o0fg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-2-crm-gmail-sovereignwebsite",
+    "fingerprint": "sha256:3b33175c838a27ae",
+    "signing_fingerprint": "sha256:dec39cd3b20c271b"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired_at": "2026-12-08T23:56Z",
+  "retired_by": "gen 1 itself, at its recycle; replaced by gen 2 (session_01Kw9UwC5RcyUq5qcobVQjwJ)"
+}
