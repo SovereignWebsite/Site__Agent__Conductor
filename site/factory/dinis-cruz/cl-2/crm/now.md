@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 9 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 10 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -12,6 +12,10 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 
 
+
+## 8 Dec 2026, 21:38 UTC: outreach and security hand-overs ready
+
+- outreach gen 1 at 344,837 (its 292k was stale): hand-over refreshed, Site__Agent__Outreach 5d66b76; recycles before any new work. security gen 1 at 343k: hand-over Site__Agent__Security ba9b058; signs gen 2's swap. I start each gen 2 when its next work comes due (quote first).
 
 ## 8 Dec 2026, 21:37 UTC: Accountant PASS; spend line refreshed
 
