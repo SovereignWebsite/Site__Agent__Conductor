@@ -46,3 +46,4 @@ I propose 3 (the bug) first, then 1, 2, 4: 3 is what he saw fail, and 1 gives it
 - Handle: a 6 px hit strip on the left edge, invisible at rest; on hover and focus a 2 px accent line, col-resize cursor and a three-dot grip; visible focus ring.
 - Head: one 48 px row, Ask | Feedback tabs on the left (UX's dots), close on the right with a 44 px target; the selected tab is the title.
 - A static mock-up comes in its area before I build.
+- Mock-up round 1 (01:12 UTC): Site__Agent__Design dev 2dbde1e, site/factory/dinis-cruz/cl-2/crm-designer/drawers/ (index.html, drawers.css, screenshots wide, mid and phone); live after deploy at https://design.agents.sovereignweb.site/factory/dinis-cruz/cl-2/crm-designer/drawers/ . Working drag, keys, Escape, tabs and dots, with the CRM's own tokens. Build notes from the designer: a contacts tickbox, if ever built, needs label.check specificity over the panel's block labels.
