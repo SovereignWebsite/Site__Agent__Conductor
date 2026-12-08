@@ -2,8 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 6 (gen 3)
+Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 7 (gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-08 02:42Z (gen 3)
+- F-0028 delivery repository made by infra: SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani (Dinis's word in infra's session, 02:38 UTC, as infra quotes: "create Site__Delivery__F-0028__Marcelo-Capitani in SovereignWeb-Site, he agreed to be named ... Yes, he completely accepted it"; IaC 94c48d1; Org apply run 47972568193). Seen by git ls-remote: dev 1faad86. Pages at https://sovereignweb-site.github.io/Site__Delivery__F-0028__Marcelo-Capitani/ once it has content.
+- Open: push grant for account B. This session's GitHub login is riskmandate-agent (gh api user, 02:38Z), already granted on Site__Factory and F-0012..F-0016, F-0021 (IaC org/external-collaborators.json); asked infra for the same on F-0028. Padel-2, director and production wait for it, then each adds only its own key as first commit there.
+- Production asked to move seven images (3.4 MB, cuts/v0.1 to v0.6) from Site__Factory dev to the F-0028 vault, references left in Git, no history rewrite (b.maestro agrees). Director's area holds text only.
 
 ## 2026-12-08 02:37Z (gen 3)
 - Dinis, in padel-2's session ~02:37Z, relayed verbatim by padel-2 (not read at source by me), called it "a big bug": "No, you should not put anything in Git. Just to be clear, because Git is too big. What you put in Git is, well, you put the text, you put the links, you put the reference to the vaults keys. You publish the vault public key on Git, but you never publish data to the repo. And also, see, you're missing the vault here, the repo here. You need the repo for this project, for the F28. You should have it here. Can you again relay this message to the agent that is managing you, because this is a big bug?"

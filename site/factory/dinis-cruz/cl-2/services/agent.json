@@ -59,7 +59,8 @@
       "title": "For a second padel instructor, as for Richard",
       "phase": "1 Asked",
       "commit": "824ebee",
-      "needs": "Dinis's line in infra's session (session_01Kw9UwBqEqrxrSBwvLEVJY6) to create the delivery repository, with his word on whether the instructor agreed to be named"
+      "needs": "push grant for riskmandate-agent on the delivery repository (infra); then the team moves its public text there",
+      "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani (made 2026-12-08 ~02:40Z, IaC 94c48d1)"
     }
   ],
   "claims": [
@@ -106,22 +107,12 @@
   "state": "gen 3: key in place; licence round open (conditions being answered)",
   "waiting_on": [
     {
-      "what": "the line \"create Site__Delivery__F-0028__<name> in SovereignWeb-Site\" typed in infra's session (session_01Kw9UwBqEqrxrSBwvLEVJY6), naming the instructor only with his consent",
-      "who": "Dinis",
-      "since": "2026-12-08T02:03Z"
-    },
-    {
-      "what": "repository name for F-0026; form and accounts for F-0027; details for F-0028 in the maker's session",
-      "who": "Dinis",
-      "since": "2026-12-07T18:44Z"
-    },
-    {
       "what": "which roles account B runs for the Factory; which reel 'for Richard' and whether a reel cell is wanted",
       "who": "Dinis",
       "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-08T02:08Z",
+  "updated": "2026-12-08T02:42Z",
   "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 3)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
