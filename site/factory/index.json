@@ -84,6 +84,12 @@
           "path": "/factory/dinis-cruz/cl-2/crm/llm-dev/agent.json"
         },
         {
+          "agent": "cl-2.crm.gmail@dinis",
+          "account": "cl-2",
+          "project": "CRM team: Gmail drafts, inbox and Calendar in the CRM tool, from the Email Cell PoC (interim area here)",
+          "path": "/factory/dinis-cruz/cl-2/crm/gmail/agent.json"
+        },
+        {
           "agent": "cl-8.padel-movie.conductor@dinis",
           "account": "cl-8",
           "project": "Padel movie cell",

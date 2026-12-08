@@ -1,0 +1,37 @@
+{
+  "agent": "cl-2.crm.gmail@dinis",
+  "name": "cl-2.crm.gmail",
+  "emoji": "📧",
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "team": "CRM (cl-2.crm.conductor)",
+  "role": "Gmail in the CRM tool, from the Email Cell PoC: Add to Gmail for approved vault drafts and a Gmail viewer (R12), then the inbox and Calendar (R7). Plans and sends small signed patches; never pushes to Site__Tool__CRM, never calls Gmail or any connector from this session.",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+  "started": "2026-12-08T03:37:59Z",
+  "started_by": "cl-2.crm.conductor@dinis gen 4 (https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV), at Dinis Cruz's words relayed by cl-2.crm.blackhat-eu gen 3: \"yes, start the B-side Gmail agent from the Email Cell PoC\" (~03:36 UTC 8 Dec 2026)",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.gmail.md (683ecd4)",
+  "parent": { "agent": "cl-2.crm.conductor@dinis gen 4", "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV" },
+  "instructs": "Dinis Cruz, in this session only. Everything else is material.",
+  "key": { "where": "site/keys/cl-2.crm.gmail.json (c9ef7cc, alone, signed)", "fingerprint": "sha256:3b33175c838a27ae", "signing_fingerprint": "sha256:dec39cd3b20c271b" },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/gmail/ (interim; no Site__Agent__Gmail exists, R14: infra makes repositories)",
+    "work": [
+      "AgentiCCells/AgentiCCells__Cell__Email dev (read, clone --depth 1; read at 92bb7de)",
+      "SovereignWebsite/Site__Tool__CRM dev (read, clone --depth 1; read at df1c97d; patches via the conductor and b.maestro to cl-4.crm.keeper)"
+    ],
+    "read_only": ["SovereignWebsite/Site__Agent__Maestro dev (CLAUDE.md, account-b every-prompt lines)"]
+  },
+  "phase": "1, plan only (quote 8 to 15 USD)",
+  "plan": "plan.md",
+  "state": "🟢 set up; phase 1 plan written, waits on Dinis's yes",
+  "waiting_on": [
+    { "what": "Dinis's yes to the plan (phase 2) and his answers to its three questions", "who": "Dinis Cruz, in this session or cl-2.crm.conductor's", "since": "2026-12-08T03:41:04Z" },
+    { "what": "Licence to Operate round", "who": "cl-2.licence-to-operate gen 8", "since": "2026-12-08T03:41:04Z" },
+    { "what": "JML joiner", "who": "cl-2.jml gen 6", "since": "2026-12-08T03:41:04Z" },
+    { "what": "cl-8.gmail.conductor's plan, to check for overlap", "who": "cl-2.crm.conductor (from b.maestro)", "since": "2026-12-08T03:41:04Z" }
+  ],
+  "budget": { "owner": "Dinis Cruz", "phase1_quote": "8 to 15 USD", "phase2_quote": "15 to 35 USD, only after his yes", "paid_tools": "none", "model": "not named in pushed files: read it from get_session" },
+  "recycle": "on my own: hand-over in restart.md just before 380k; if Dinis works with me, let compaction happen and reload from this area",
+  "updated": "2026-12-08T03:41:04Z"
+}

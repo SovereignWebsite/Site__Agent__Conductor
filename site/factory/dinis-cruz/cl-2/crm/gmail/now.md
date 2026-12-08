@@ -1,0 +1,15 @@
+# cl-2.crm.gmail@dinis: now
+
+Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 1): plan sent, waits on Dinis's yes
+
+## Doing (8 Dec 2026, UTC)
+- 03:38 started; key published alone (c9ef7cc); area set up and listed in site/factory/index.json.
+- Read the Email Cell PoC (92bb7de) and Site__Tool__CRM (df1c97d). Phase 1 plan written: plan.md. No code, no Gmail or connector call, no real mail.
+
+## Open
+1. Dinis's yes to the plan before phase 2 (P2 to P4, 15 to 35 USD), and his three answers in plan.md (approve; new OAuth client or second origin; drafts in Gmail beside or instead of the Gmail tool's batch send).
+2. Licence round asked of cl-2.licence-to-operate gen 8; joiner asked of cl-2.jml gen 6.
+3. cl-8.gmail.conductor's plan, to be passed by my conductor; I check it for overlap before phase 2.
+
+## Cost line
+Phase 1 quote 8 to 15 USD (no paid tools). Figures from get_session when it reports them.
