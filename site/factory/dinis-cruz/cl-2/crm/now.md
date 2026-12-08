@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.26 USD, 155,587 tokens of context (get_session, 22:35 UTC); pushes today: 8 (gen 7); paid tools: none. Gen 6 closed at 20.19 USD, 416,859 tokens (accountant's get_session at archive, 22:33); gen 5 at 12.86 USD, 356k.
+Cost: 2.26 USD, 155,587 tokens of context (get_session, 22:35 UTC); pushes today: 9 (gen 7); paid tools: none. Gen 6 closed at 20.19 USD, 416,859 tokens (accountant's get_session at archive, 22:33); gen 5 at 12.86 USD, 356k.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -23,6 +23,7 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 - 22:33: b.maestro gen 13 checked the swap by clone and archived gen 6 (244e7ae). For infra (shared home, not mine): tools/check.sh fails on dev at link previews, the site root index.html has no og/twitter tags. Lesson: my 22:34 to b.maestro was sent at 22:32; take times from date -u in the same call.
 - 22:35: licence round (gen 10): Accountant PASS (Site__Agent__Accountant 8250856); Security pass after follow-up (01867c4); JML conditions, J3 hook only (3a88eec); ABP conditions R1 only (d0f9807). Left: Dinis's R1 here, root compact hook (infra). b.maestro opened iyrukqrv.b.maestro-gen13.enc (05eb65d); blackhat-eu asked to re-seal its lw6wfak9 copy to b.maestro gen 13.
 - 22:42: llm-dev gen 3 recycled at ~525k, 25.01 USD (its get_session read 0 until 22:40, so the mark passed unseen; over the 5 to 20 USD quote); hand-over Site__Agent__LLM 09b05a0, stack A to X all reviewed, nothing pushed to Site__Tool__CRM. Gen 4 started: session_01Kw9UwFQhaQ3Cw6GLGrzr4k (prompt 3f91644); archive gen 3 after the swap. Lesson: prompts now say check again after long turns and hand over near 350k.
+- 22:47: llm-dev gen 4 swap Site__Agent__LLM cbe3d13 checked by clone, area c3915b4, stack A to X rebuilt on d6e0660 (412/412, check.sh passes); gen 3 archived by me, closed at 27.12 USD, 548,787 tokens (get_session at archive). Rows to b.maestro.
 - Landing queue as gen 6 left it (8906c8a: llm-dev A to X, R34 met by V). Holds unchanged. Next: licence round with cl-2.licence-to-operate gen 10.
 
 ## 8 Dec 2026, 22:30 UTC: ♻️ gen 6 at ~390k
