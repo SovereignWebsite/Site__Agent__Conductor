@@ -7,6 +7,12 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:16 UTC: quote and start of four Black Hat cell agents
+
+- First tasks from blackhat-eu gen 3 (~21:07, filed c62c26c, confirmed 21:16): cl-2.crm.sherpa (Site__Agent__Sherpa, cl-2/cl-2.crm.sherpa/), cl-2.crm.outreach (Site__Agent__Outreach, cl-2/crm-outreach/), cl-2.crm.qa (Site__Agent__QA, cl-2/cl-2.crm.qa/), cl-2.crm.security (Site__Agent__Security, cl-2/crm-security/, a contributor, not the reviewer). Prompts in start-prompts/.
+- Quote (from this cell's get_session figures, 5 to 20 USD per agent per working session): 20 to 80 USD for the four first sessions; no paid tools; Dinis pays. With the team's 76.42 USD this passes the 125 USD ceiling at the top end; Dinis's relayed words (03:36, 03:38): spend is not a constraint, efficiency is. Deliverables: Sherpa a friction list from real flows; outreach the outreach flow and gaps; QA a test plan and bugs; security three reviews (R2 token, trusted list, Gmail token model). No contact, no sends, no real vault writes.
+
 ## 8 Dec 2026, 21:13 UTC: gen 5 licence round, reviews in
 
 - Security PASS (Site__Agent__Security 74f50bb); Accountant PASS (Site__Agent__Accountant 6a018b0); JML CONDITIONS, compact hook only (Site__Agent__JML 8386ee3); ABP CONDITIONS, R1 only (Site__Agent__ABP dcd09e5). Issuer gen 8 (Licence-to-Operate c684890) issues only with R1 and the hook: both for Dinis in this session.
