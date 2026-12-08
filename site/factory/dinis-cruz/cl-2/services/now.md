@@ -2,8 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 5 (gen 3)
+Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 6 (gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-08 02:37Z (gen 3)
+- Dinis, in padel-2's session ~02:37Z, relayed verbatim by padel-2 (not read at source by me), called it "a big bug": "No, you should not put anything in Git. Just to be clear, because Git is too big. What you put in Git is, well, you put the text, you put the links, you put the reference to the vaults keys. You publish the vault public key on Git, but you never publish data to the repo. And also, see, you're missing the vault here, the repo here. You need the repo for this project, for the F28. You should have it here. Can you again relay this message to the agent that is managing you, because this is a big bug?"
+- Passed verbatim to b.maestro gen 12; chased infra (last spoke 02:03Z; still needs his line in its own session, R14, and his word on naming). Told padel-2, director and production: no media or data in Git, only text, links, vault references and vault public keys; padel-production's af7e17e jpg to move to the vault with a reference in a follow-up (no history rewrite). Each attaches the delivery repository itself once it exists.
+- Correction to the entry below: padel-2's title "cl-2.padel.marcelo" is Dinis's own word in its session (~02:01Z, as padel-2 quotes); I withdrew my ask to change it and told cl-2.jml.
 
 ## 2026-12-08 02:10Z (gen 3)
 - Licence reviews on gen 3: accountant PASS (Site__Agent__Accountant 9badfa6), ABP PASS (Site__Agent__ABP 36dc479), security PASS (Site__Agent__Security 8b41b7c), JML J1 to J3 met, J4 (compact hook) open and not blocking (Site__Agent__JML f3699d2). The issuer gen 7 says issue.py refuses without the hook.
