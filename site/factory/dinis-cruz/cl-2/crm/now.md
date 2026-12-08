@@ -1,8 +1,8 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: gen 3 just started (get_session, 01:10 UTC 8 Dec); paid tools: none.
+Cost: gen 3 just started (get_session, 01:06 UTC 8 Dec: 1.31 USD, 137k tokens); paid tools: none.
 
-## 8 Dec 2026, 01:10 UTC: gen 3 took over; key swapped
+## 8 Dec 2026, 01:04 UTC: gen 3 took over; key swapped
 
 - Gen 3: session_01Kw9UwEpMMEntdhEWf8qsAZ, started by b.maestro gen 12 at gen 2's word. Key 9ee8744 (sha256:ab05fc0755a084a7, signing sha256:44ef00decdfaa1d4), committed by gen 2 signed with its key; gen 2's retired. Vault keys iyrukqrv and lw6wfak9 sealed to me (ee210db); both open here. Both commits verified against gen 2's key.
 - Told b.maestro gen 12 for its check and gen 2's archive. Next: licence round (cl-2.licence-to-operate gen 6) and JML mover (cl-2.jml gen 5). Still open: ABP R1 (Dinis's lane in my session); compact hook (Dinis's word or the keeper).
