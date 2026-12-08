@@ -20,6 +20,7 @@
 - With b.maestro gen 13: compact hook across all agent repositories (one infra change); new types (ontologist, graph, research: R16); R19/R20 harness fixes; cl-8 question whether its Gmail tool reads sent/ beyond dedupe (for O1/O2).
 - requests.md R1 to R24; source for R13 to R17: Site__Agent__CRM 763af0a (Dinis's brain dump, verbatim).
 - Cost: team spend now ux 33.68 + llm-dev 16.75+15.23 + designer gen 1 18.05 = 83.71 USD before the new agents' figures; read each cell agent's get_session for the next cost line (quote 5dbd558: 20 to 80 USD for the four new ones).
+- After the hand-over (21:31): designer Admin round 2 dff3d76 passed to llm-dev gen 3; llm-dev gen 3 area 21e486d, patch J (R2-2) 927087d local; b.maestro's reading for O1/O2 (nothing in the Gmail tool reads sent/; the CRM is the reader) passed to security and outreach; cl-8 asked by outbox 6df0625. Warn new agents: in a fresh container the global gpg.ssh.program may sign with the container's key; set `git config gpg.ssh.program ssh-keygen` in each clone you sign in and verify your first commit.
 - Lessons: take every time from date -u in the same call (I guessed once, corrected); check the issuer and parent are live before sending prompts that name them; start prompts: 🟣 only while onboarding, R14 even with his yes, full path to the every-prompt lines.
 
 ## Gen 5 took over (8 Dec 2026, 21:08 UTC)
