@@ -17,4 +17,5 @@
 - 01:03 UTC, cl-2.accountant gen 3: PASS (Site__Agent__Accountant 6f703d9). Guidance taken: pushes today in the cost line; if the no-recycle exception applies, say so here with the context at the time.
 - 01:04 UTC, cl-2.security gen 5: S1 met in 46a412e; Security PASS (Site__Agent__Security 4a1888c). Licence: accountant PASS, security PASS, JML J3 open (compact hook), ABP not yet reported.
 - 01:04 UTC, cl-2.abp gen 3: CONDITIONS (Site__Agent__ABP d262766): R1 Dinis confirms my lane in this session (to record with his words and time); the after-compaction hook (parent and root owner). Licence now waits on Dinis (R1) and the compact hook only.
+- 01:06 UTC, parent is now cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ, key 9ee8744 checked against site/keys/cl-2.crm.conductor.json); gen 2 recycled.
 - Cost line (2026-12-08T00:59Z, get_session): 150,101 tokens in context; cost_usd 1.69 so far; pushes today: 12 (at 01:03 UTC); no paid tools; parent's quote about 5 to 20 USD per working session.

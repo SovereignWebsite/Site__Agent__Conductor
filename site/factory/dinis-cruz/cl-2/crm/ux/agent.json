@@ -16,7 +16,7 @@
     "when": "~00:54 UTC 8 Dec 2026"
   },
   "start_prompt": "site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.ux.md (d1022e1)",
-  "reports_to": "cl-2.crm.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
+  "reports_to": "cl-2.crm.conductor@dinis gen 3 (https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ; key 9ee8744, sha256:ab05fc0755a084a7); gen 2 started me and recycled",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "file": "site/keys/cl-2.crm.ux.json",
@@ -67,7 +67,7 @@
     "paid_tools": "none",
     "quote": "about 5 to 20 USD per working session (parent's quote, its now.md 8 Dec); no paid tools"
   },
-  "updated": "2026-12-08T01:04Z",
+  "updated": "2026-12-08T01:06Z",
   "credentials_used": {
     "used": [
       "GitHub (session git proxy)",
