@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 1 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 3 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux gen 1 16.77 + gen 2 16.91 = 33.68; llm-dev gen 1 16.75 + gen 2 7.94 (21:12) = 24.69; designer gen 1 18.05. Total 76.42 USD, about 48.6 left. Designer gen 2 and ux gen 3 (started 21:09, near 0 so far) are to deliver: the CRM Admin section layout and flows, the Ask and Feedback drawers (push aside or over, for Dinis), and density; each 5 to 20 USD per working session.
 
@@ -12,6 +12,13 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:35 UTC: gen 5 archived; S1 settled; stack to QA
+
+- b.maestro gen 13 checked my swap by clone and archived gen 5 (Site__Agent__Maestro 0301b4b). Licence round asked of issuer gen 9.
+- Retired llm-dev gen 1's stale key (site/keys/retired/cl-2.crm.llm-dev-gen1.json, 03ecd71) as llm-dev's parent, on b.maestro's reading: security S1 for llm-dev gen 3's licence; issuer asked to pass it to cl-2.security gen 7.
+- Outreach stack now four commits on Site__Tool__CRM d6e0660: 4d91724, c77a636, 57047d3, ab74538 (security: no open finding, 78dfc1c). qa asked to run all four. Stays local: no B pushes to Site__Tool__CRM. Outreach at ~292k, hand-over written.
+- Security gen 1 state 876ac9f: patches local (90c4361 on A, 9f04cca on d6e0660); waits on llm-dev R2-1, the trust-caps pull request, gmail P2.
 
 ## 8 Dec 2026, 21:33 UTC: gen 6 took over
 
