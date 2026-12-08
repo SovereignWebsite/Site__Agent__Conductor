@@ -6,7 +6,8 @@ Cost: see get_session; gen 4 ended at ~379k. Gen 5 started 21:06 UTC 8 Dec.
 ## 8 Dec 2026, 21:10 UTC: gen 5 took over; key in place
 
 - Gen 5: session_01Kw9UwEKr6iCbSeUVJB2ouN. Key swapped in by gen 4 (d1053ed, signed by gen 4's key, verified by clone: exit 0, principal cl-2.crm.conductor@dinis); encryption sha256:5fccb42cb42c7a2e, signing sha256:d371c153fb332400. Vaults iyrukqrv and lw6wfak9 re-sealed to me (1854277); both open.
-- Next: designer gen 2 and ux gen 3 (start prompts in start-prompts/, gen2/gen3 files); licence round with issuer gen 8.
+- Started for the Black Hat cell (21:09 UTC): cl-2.crm.designer gen 2, session_01Kw9UwBbcYchSt2Kz8b1YGz (start-prompts/cl-2.crm.designer.gen2.md); cl-2.crm.ux gen 3, session_01Kw9UwEg8FKswKKDGQb4rce (start-prompts/cl-2.crm.ux.gen3.md). First task: Admin section, drawers, density. Patches only to Site__Tool__CRM until b.maestro confirms direct pushes and infra has their keys. Designer gen 1 and ux gen 2 asked to sign the swaps; I archive them after.
+- Told b.maestro the key (21:11); asked issuer gen 8 for my licence round (21:12).
 
 ## 8 Dec 2026, 21:06 UTC: ♻️ gen 4 at ~379k
 
