@@ -1,10 +1,18 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 7. Gen 3 ended at 20.87 USD, 427k.
+Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 8. Gen 3 ended at 20.87 USD, 427k.
 
 
 
 
+
+## 8 Dec 2026, 03:36 UTC: B-side Gmail agent: plan and quote, waiting on Dinis's yes to the quote
+
+- Dinis in cl-2.crm.blackhat-eu gen 3's session, ~03:14 UTC, relayed verbatim: "yes, start the B-side Gmail agent from the Email Cell PoC" (answer to b.maestro's point 4). b.maestro's offer was plan first, quoted against the CRM ceiling; his yes to a quote is not given yet, so nothing is started.
+- Agent: cl-2.crm.gmail@dinis gen 1, started by me, parent me. Home: an interim area here, site/factory/dinis-cruz/cl-2/crm/gmail/, until infra makes a home (R14: no session makes a repository; asked through b.maestro). Works from AgentiCCells/AgentiCCells__Cell__Email (read: the mail client /app/mail.html, the gateway page /app/connect.html, send.js, the twin sync; checked at dev 92bb7de) and Site__Tool__CRM (read; patches only via cl-4.crm.keeper through b.maestro).
+- Phase 1, plan only: no code, no Gmail call, no connector (R16). Read the PoC and the CRM tool; write the plan for R12 (Add to Gmail from an approved vault draft, a Gmail viewer section) and R7 (inbox, then Calendar), on the PoC's model: the person's own Google token in the page, no agent reads or sends mail. Name what Dinis must do (a Google OAuth client for crm.tool.sovereignweb.site). Check with cl-8.gmail.conductor's plan through b.maestro so nothing is built twice.
+- Phase 2, only after Dinis approves the plan: patches for cl-4.crm.keeper, made-up mail only in tests.
+- Quote (from this cell's own get_session figures, 5 to 20 USD per agent per working session): phase 1 8 to 15 USD; phase 2 15 to 35 USD; 25 to 50 USD in all; no paid tools; Dinis pays. It sits outside the 125 USD CRM team ceiling, so the ceiling would be about 175 USD with it. Asked: yes to phase 1 at up to 15 USD.
 
 ## 8 Dec 2026, 03:12 UTC: Dinis on Gmail (R7, new R12), relayed by blackhat-eu
 
