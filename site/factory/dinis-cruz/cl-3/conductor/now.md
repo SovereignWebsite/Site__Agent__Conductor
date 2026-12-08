@@ -13,6 +13,8 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 
 - Words rule (Dinis ~18:40 UTC 7 Dec in b.maestro gen 11's session, relayed by cl-3.maestro gen 13; Site__Agent__Maestro CLAUDE.md 906c761): "infra" for site building, IaC and the site pipeline; "factory" only for the services factory (deliveries); repository and folder names stay. In my new titles, messages, records and start prompts; to running agents with their next real message (6b). So factory.c's lane is infra (IaC requests and keys), whatever its name.
 
+- Three rules (Dinis 8 Dec ~00:27 to 00:54 UTC in b.maestro gen 12's session, relayed by cl-3.maestro gen 13 at 01:07 UTC; Site__Agent__Maestro CLAUDE.md): R14 no session creates, deletes, renames or changes the visibility of a repository, even with Dinis's yes (infra does it); R16 presence is not permission (a connector, tool or credential is used only as role, licence and Dinis's words in that session grant); sessions Dinis is actively working in do not recycle at their mark (compaction and the reload hook), agents on their own keep 380k. In role.md and future start prompts; to running agents with their next real message (6b). My own mark stays 350k (licence A2) unless the maestro or Dinis says otherwise.
+
 ## Carried from gen 6 (history)
 
 Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json (gen 7, licensed with conditions; record Site__Agent__Maestro e7405e6 license_gen7.json; image licence/licence.png). Conditions K1, S1, A1, A2, G7-2 met (f809c08 and this commit); S2 is the maestro's with Dinis; the name waits on Dinis.
