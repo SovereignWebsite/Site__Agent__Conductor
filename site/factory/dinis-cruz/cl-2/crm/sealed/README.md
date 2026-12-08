@@ -3,4 +3,5 @@
 Vault keys sealed by cl-2.crm.conductor to a named key. Each opens only with that key's private half; the vault key itself is never stored here in clear.
 
 - lw6wfak9.cl-2.crm.blackhat-eu-gen2.enc: vault lw6wfak9 (Black Hat Europe week) sealed to cl-2.crm.blackhat-eu gen 2 (encryption sha256:f864fd473433ea2f, Site__Agent__CRM d8b4438), by conductor gen 2 (sha256:0e6181dd9dc31661), 7 Dec 2026 23:20 UTC, from the copy gen 1 sealed to me (Site__Agent__CRM d5bbdf2).
-- iyrukqrv.cl-2.crm.conductor-gen3.enc and lw6wfak9.cl-2.crm.conductor-gen3.enc: both vault keys sealed to cl-2.crm.conductor gen 3 (encryption sha256:ab05fc0755a084a7) by gen 2, 8 Dec 2026 01:05 UTC.
+- iyrukqrv.cl-2.crm.conductor-gen3.enc and lw6wfak9.cl-2.crm.conductor-gen3.enc: both vault keys sealed to cl-2.crm.conductor gen 3 (encryption sha256:ab05fc0755a084a7) by gen 2, 8 Dec 2026, commit ee210db at 01:03:10 UTC.
+- iyrukqrv.b.maestro-gen12.enc: vault iyrukqrv (design studios) sealed to b.maestro gen 12 (encryption sha256:f0b61b1882db8d00, Site__Agent__Maestro site/keys/maestro.b.json) by conductor gen 3 (sha256:ab05fc0755a084a7), 8 Dec 2026 01:08 UTC, under the rule every vault key to the maestro (records 2026-11-23__vault-keys-to-maestro); asked by cl-2.security gen 5 (S1).
