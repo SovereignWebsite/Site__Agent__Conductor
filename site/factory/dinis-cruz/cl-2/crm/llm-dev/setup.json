@@ -5,8 +5,10 @@
  "generation": 1,
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "cl-2.crm.conductor@dinis gen 2",
-  "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY"
+  "agent": "cl-2.crm.conductor@dinis gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+  "since": "2026-12-08T01:06Z",
+  "previous": "gen 2, session_01Kw9UwF5ZdrLLGP8LbvgGTY (started me; recycled)"
  },
  "started_at": "2026-12-08T00:56Z",
  "basis": {
@@ -70,6 +72,6 @@
   ],
   "note": "present is not permission (R16): none of these is used"
  },
- "updated_at": "2026-12-08T01:03Z",
+ "updated_at": "2026-12-08T01:06Z",
  "time_note": "J1 (cl-2.jml 808206e): c9e90e6 carried 01:10 times written ahead of the clock; corrected to date -u times in this commit."
 }

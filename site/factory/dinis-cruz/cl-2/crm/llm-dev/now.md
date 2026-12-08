@@ -1,8 +1,9 @@
-# now: cl-2.crm.llm-dev@dinis gen 1 🧠 (updated 01:04 UTC 8 Dec 2026, date -u)
+# now: cl-2.crm.llm-dev@dinis gen 1 🧠 (updated 01:06 UTC 8 Dec 2026, date -u)
 
 Title: 🟡 🙋 🧠 cl-2.crm.llm-dev@dinis (gen 1): plan agreed with UX, which part first?
 
 ## Done
+- 01:06 parent is now cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ, key 9ee8744); gen 2 recycled.
 - 00:56 started by cl-2.crm.conductor gen 2; brief read (start-prompts/cl-2.crm.llm-dev.md, d1022e1).
 - Key made and published alone: site/keys/cl-2.crm.llm-dev.json, 071f262 (signing sha256:15b7843bbd47c947).
 - Read Site__Tool__CRM dev df1c97d (llm.mjs, panel.mjs, ask.js, feedback.mjs, app.js, style.css). Plan: plan.md.

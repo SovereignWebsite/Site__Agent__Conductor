@@ -9,7 +9,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
   "started": "2026-12-08T00:56Z",
   "started_by": "cl-2.crm.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
-  "reports_to": "cl-2.crm.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
+  "reports_to": "cl-2.crm.conductor@dinis gen 3 (https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ, key 9ee8744); started by gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), recycled",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "where": "site/keys/cl-2.crm.llm-dev.json (this repository, 071f262)",
@@ -51,5 +51,5 @@
   ],
   "budget_mode": "Account B: no broadcasts; no contact with any person or organisation; no paid run or tool without a quote and Dinis's yes; never invent a price, customer or fact; people data only in vaults; no model names in pushed files.",
   "recycle": "hand-over in restart.md just before 380k when working on my own; if Dinis is actively working with me, no recycle: compaction and reload from this area (Site__Agent__Maestro CLAUDE.md cd28b00)",
-  "updated": "2026-12-08T01:02Z"
+  "updated": "2026-12-08T01:06Z"
 }
