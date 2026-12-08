@@ -2,6 +2,7 @@
 
 Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw. Gen 2: https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv (♻️ at ~411k). Gen 1: https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q.
 
+8 Dec 00:56Z Compact hook in Site__Agent__AWS at Dinis's yes in dev's session: 324d628 (from Site__Agent__Maestro cd28b00; labels: cl-2 dev and iam, cl-8 iam, lambda, security, account-b broker); dev ran it once. At Dinis's word, cl-2.abp, cl-2.jml and cl-2.licence-to-operate told it is now a check for new sessions. b.maestro gen 12 told.
 8 Dec 00:32Z AgileCell__Platform__AWS created by b.factory at Dinis's word (~00:27 UTC, relayed by b.maestro gen 12; dev 1d88dfa, seed e28ca77 seen by clone). My push attach (add_repo) was refused in this session: put to Dinis. Seeding the board waits on it. Dev and iam told (read by clone only).
 8 Dec 00:31Z Dinis ran /compact in dev's session (~00:20 UTC; b.maestro gen 12). Dev reloaded restart.md, now.md, role.md, setup.json and its licence (Site__Agent__AWS 5c73b07: ~645k before, ~149k after). Dev successor quote withdrawn. Stop-gap compact hook for Site__Agent__AWS (b.maestro's ask): held by dev for Dinis's yes in dev's session, since .claude/ and tools/ are outside its area and the hook covers iam's area too. Site__Agent__Conductor has no compact hook either (keeper's call; told b.maestro).
 8 Dec 00:15Z dev at ~645k of 700k; successor dev gen 2 put to Dinis with a quote (10 to 25 USD), alongside iam gen 3 (5 to 12 USD).
