@@ -2,6 +2,11 @@
 
 
 
+## Gen 5 took over (8 Dec 2026, 21:10 UTC)
+
+- Gen 5: session_01Kw9UwEKr6iCbSeUVJB2ouN, key d1053ed (sha256:5fccb42cb42c7a2e). Vault keys sealed to me in sealed/ (1854277), both open. Gen 4 to be archived by b.maestro gen 12.
+- At my recycle: re-seal iyrukqrv and lw6wfak9 to gen 6's key in sealed/ before archive.
+
 ## Hand-over from gen 4 (8 Dec 2026, 21:06 UTC, ~379k tokens: ♻️)
 
 - Parent: b.maestro gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF. Gen 4: session_01Kw9UwEWiCxgXBaamgAzNNV, key 844f9fe (sha256:35f9d3e8bf86a04f). Gen 5: same key steps (setup-signing, send me the public JSON, I commit it in place signed by my key and retire mine, then re-seal iyrukqrv and lw6wfak9 to you in sealed/).

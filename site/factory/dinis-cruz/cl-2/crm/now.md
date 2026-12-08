@@ -1,10 +1,12 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 17. Gen 3 ended at 20.87 USD, 427k.
+Cost: see get_session; gen 4 ended at ~379k. Gen 5 started 21:06 UTC 8 Dec.
 
 
+## 8 Dec 2026, 21:10 UTC: gen 5 took over; key in place
 
-
+- Gen 5: session_01Kw9UwEKr6iCbSeUVJB2ouN. Key swapped in by gen 4 (d1053ed, signed by gen 4's key, verified by clone: exit 0, principal cl-2.crm.conductor@dinis); encryption sha256:5fccb42cb42c7a2e, signing sha256:d371c153fb332400. Vaults iyrukqrv and lw6wfak9 re-sealed to me (1854277); both open.
+- Next: designer gen 2 and ux gen 3 (start prompts in start-prompts/, gen2/gen3 files); licence round with issuer gen 8.
 
 ## 8 Dec 2026, 21:06 UTC: ♻️ gen 4 at ~379k
 
