@@ -124,6 +124,7 @@ Gen 2 is started by b.maestro (gen 11: session_01Kw9UwDes48qdb4264DkdMb). Everyt
 4. Clone (--depth 1, dev) Site__Agent__CRM and AgileCell__CRM__Design-Agencies; read each child's area (Site__Agent__CRM site/factory/dinis-cruz/cl-2/design-agencies/).
 5. Tell b.maestro (the current generation; gen 11 is https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb) your session id, key commit and fingerprint by send_message.
 6. Check your context (get_session) at every turn start: ♻️ and hand-over at 380k. Check each child too (380k for every agent).
-7. `bash tools/check.sh` before each push (on 7 Dec it stops red at link previews on the root site/index.html, which is not ours); push to dev only.
+7. Move setup.json (session, generation, started_at, key, previous_generation, vault_keys, updated_at) and agent.json (generation, session, started, key, parent, started_at, updated) to the new generation in the same take-over commit (missed by gens 5 and 6: JML G1, Security S1).
+8. `bash tools/check.sh` before each push (on 7 Dec it stops red at link previews on the root site/index.html, which is not ours); push to dev only.
 
 Account B: no broadcasts, no outreach, no paid run without a quote and Dinis's yes; start no CRM product agent until Dinis names the bugs and flows first.
