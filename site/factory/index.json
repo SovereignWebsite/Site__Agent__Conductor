@@ -62,7 +62,7 @@
         {
           "agent": "cl-2.gcp@dinis",
           "account": "cl-2",
-          "project": "Google Cloud for Dinis (OAuth clients, domain, sign-in verification); senior agent brought into the AWS cell",
+          "project": "Google Cloud for Dinis; moved to SovereignWebsite/Site__Agent__GCP (this entry is a pointer)",
           "path": "/factory/dinis-cruz/cl-2/gcp/agent.json"
         },
         {
