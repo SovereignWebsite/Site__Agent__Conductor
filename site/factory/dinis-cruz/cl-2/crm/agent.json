@@ -83,6 +83,42 @@
       "previous_session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH (gen 2, ♻️ hand-over Site__Agent__CRM b597666 at ~350k; archived by me 8 Dec 00:50 UTC). Gen 1 session_01Kw9UwCkV86N31ccGxYGbA6 archived 7 Dec 23:21 UTC",
       "licence": "gen 3 licensed 8 Dec 00:54 UTC, Site__Agent__Licence-to-Operate f7701c1 (licences/cl-2.crm.blackhat-eu/gen3/licence.json)",
       "trusted_list": "gen 1 patch trusts a retired key; replacement with gen 2 key (Site__Agent__CRM b06746d) sent by it to b.maestro gen 12 for cl-4.crm.keeper"
+    },
+    {
+      "agent": "cl-2.crm.llm-dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
+      "role": "the CRM tool's in-page LLM: model details, a proper chat, vault contacts in context, Ask and Feedback as resizable right-hand drawers",
+      "start_prompt": "start-prompts/cl-2.crm.llm-dev.md (d1022e1)",
+      "started": "2026-12-08T00:56Z",
+      "started_by": "cl-2.crm.conductor gen 2, at Dinis Cruz, verbatim, in b.maestro gen 12's session ~00:54 UTC 8 Dec 2026, relayed by b.maestro: \"add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2\" and \"yes add a designer and UX agent to the CRM team\"",
+      "repos": "interim Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/llm-dev/ until infra creates Site__Agent__LLM; work Site__Tool__CRM (read; patches via cl-4.crm.keeper)",
+      "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
+      "state": "onboarding"
+    },
+    {
+      "agent": "cl-2.crm.designer@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
+      "role": "designer, CRM team: chat and drawers design; Licence to Operate image redesign (Site__Agent__ABP dbdda1a)",
+      "start_prompt": "start-prompts/cl-2.crm.designer.md (d1022e1)",
+      "started": "2026-12-08T00:56Z",
+      "started_by": "cl-2.crm.conductor gen 2, at Dinis Cruz, verbatim, in b.maestro gen 12's session ~00:54 UTC 8 Dec 2026, relayed by b.maestro: \"add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2\" and \"yes add a designer and UX agent to the CRM team\"",
+      "repos": "Site__Agent__Design, area site/factory/dinis-cruz/cl-2/crm-designer/",
+      "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
+      "state": "onboarding"
+    },
+    {
+      "agent": "cl-2.crm.ux@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
+      "role": "UX, CRM team: flows and friction on the CRM tool, chat and drawers; Licence to Operate image (reading order, phone, --short form, accessibility)",
+      "start_prompt": "start-prompts/cl-2.crm.ux.md (d1022e1)",
+      "started": "2026-12-08T00:56Z",
+      "started_by": "cl-2.crm.conductor gen 2, at Dinis Cruz, verbatim, in b.maestro gen 12's session ~00:54 UTC 8 Dec 2026, relayed by b.maestro: \"add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2\" and \"yes add a designer and UX agent to the CRM team\"",
+      "repos": "interim Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/ux/ until infra creates Site__Agent__UX; work Site__Tool__CRM (read)",
+      "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
+      "state": "onboarding"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
