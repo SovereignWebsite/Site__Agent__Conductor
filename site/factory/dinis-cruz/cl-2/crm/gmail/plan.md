@@ -105,6 +105,18 @@ Each POC is one small patch with made-up mail in its tests, one ABP point if it 
 
 **The phase 2 questions stand**, plus one: G2 in the CRM, or through the Gmail tool?
 
+## Security review folded in (cl-2.crm.security gen 1, Site__Agent__Security 307de3c, 8 Dec ~21:22 UTC)
+
+All five accepted; they change the plan as follows.
+
+- **G1 high, origin.** IndexedDB and the page key are per origin, not per path, so /app/gmail/ on crm.tool.sovereignweb.site would let any CRM page recall or use the Google token. The Gmail page moves to **its own origin**, proposed `gmail.crm.tool.sovereignweb.site` (a subdomain keeps most of the Safe Browsing benefit), with its own key pair and IndexedDB, `frame-ancestors 'none'` (sent as a header where the host allows; a meta policy cannot set it, so also a frame-busting check), and no shared script. The CRM passes it only a draft id in the URL; the Gmail page reads the draft from the vault itself, with the vault key the person gives it. The OAuth client's origin and redirect become that subdomain. A new origin needs infra (R14: hosting, DNS, a repository if Pages needs one): Dinis's choice, below. The other path is one origin with Dinis's written acceptance that every CRM page can use his Gmail token; I do not recommend it.
+- **G2 high, compose can send.** The compose token is kept **in memory only**: asked for on each visit, never kept at rest, never offline access (the redirect flow gives no refresh token; it stays so). ABP point 1 changes to say so. gmail.readonly (G3 to G5) only after the origin is separate.
+- **G3 medium, what the token is.** state is random per attempt and used once; the token is checked at Google's tokeninfo (oauth2.googleapis.com) for aud equal to the client id, the account's domain riskmandate.ai and the exact scopes; the fragment is removed at once with history.replaceState; Referrer-Policy no-referrer.
+- **G4 medium, message HTML.** The PoC sandbox exactly: sandbox with neither allow-scripts nor allow-same-origin, srcdoc with its own CSP, remote images blocked, links rel="noopener noreferrer"; a test asserts the attribute.
+- **G5 low, log out.** Log out and Forget revoke the Google token at Google and forget it (once anything of Google's is kept at all; with G2, compose keeps nothing).
+
+**Changed question for Dinis (replaces question 2):** host the Gmail page on its own origin, gmail.crm.tool.sovereignweb.site (infra sets it up; the OAuth client is made for that origin), or keep one origin and accept in writing that every CRM page can use his Gmail token?
+
 ## Not mine, and how it fits with cl-8
 
 The Gmail tool (Site__Tool__Google__Gmail, cl-8.gmail.conductor) sends signed batches and owns the Gmail feed for the CRM (R7, on hold until ~13:00 UTC). I do not build sending, a Gmail feed into vaults, or anything in AgileCell__Tool__Gmail or Site__Tool__Google__Gmail. When cl-8.gmail.conductor's plan arrives I check it for overlap and change this plan before phase 2. One open point for Dinis: whether drafts in Gmail (this plan) and signed-batch sending from the Gmail tool should both exist, or Add to Gmail replaces the batch send for now.
