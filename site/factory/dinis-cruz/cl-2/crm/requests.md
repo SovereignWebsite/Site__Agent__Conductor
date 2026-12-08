@@ -8,7 +8,7 @@ The CRM tool's Admin data reads this table by its headings (Site__Agent__LLM pat
 
 | # | Asked (UTC, 8 Dec) | Request | With | State | Updated |
 |---|---|---|---|---|---|
-| R1 | ~00:48 (blackhat-eu's session) | In-page LLM dev agent: model details, a proper chat, team agents' context, Ask and Feedback as resizable right-hand drawers, one at a time | cl-2.crm.llm-dev (plan), ux, designer | plan and drawer mock-ups; patch not yet sent | 2026-12-08 |
+| R1 | ~00:48 (blackhat-eu's session) | In-page LLM dev agent: model details, a proper chat, team agents' context, Ask and Feedback as resizable right-hand drawers, one at a time | cl-2.crm.llm-dev (plan), ux, designer | plan and drawer mock-ups; patch not yet sent; drawers: Dinis 03:38 "see the https://voicedebrief.ai/app/ workbench", sent to llm-dev and ux | 2026-12-08 |
 | R2 | ~02:07 | Save the SG/Send token in the browser, sealed to its own key; stop asking on each write | cl-2.crm.llm-dev | patch A (Site__Agent__LLM d293e88) in b.maestro's outbox to cl-4.crm.keeper 02:16 | 2026-12-08 |
 | R3 | ~02:07 | Show clearly whether a write went through | cl-2.crm.llm-dev | patch B (Site__Agent__LLM 3467dd7, on A) sent to b.maestro for cl-4.crm.keeper 02:15; a live write check is due after landing | 2026-12-08 |
 | R4 | ~02:07 | Every decision has an "Other" free-text answer | cl-2.crm.ux | patch D (Site__Agent__UX 8247342) sent to b.maestro for cl-4.crm.keeper 02:20 | 2026-12-08 |
