@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost (get_session, 02:55 UTC 8 Dec): gen 3 20.87 USD at 427k (recycled); gen 4 just started. ux gen 1 16.77 USD and llm-dev gen 1 16.75 USD (archived); the CRM team is past its 15 to 60 USD quote. Paid tools: none.
+Cost (get_session, 02:55 UTC 8 Dec): gen 3 20.87 USD at 427k (recycled); gen 4 (get_session, 02:58 UTC 8 Dec): 1.18 USD, 134k tokens. ux gen 1 16.77 USD and llm-dev gen 1 16.75 USD (archived); the CRM team is past its 15 to 60 USD quote. Paid tools: none.
 
 
 
