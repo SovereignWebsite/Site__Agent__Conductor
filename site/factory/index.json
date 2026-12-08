@@ -80,7 +80,7 @@
         {
           "agent": "cl-2.crm.llm-dev@dinis",
           "account": "cl-2",
-          "project": "CRM tool: the in-page model (Ask chat, vault contacts in context, Ask and Feedback drawers); interim area until Site__Agent__LLM exists",
+          "project": "CRM tool's in-page model; moved to SovereignWebsite/Site__Agent__LLM (this entry is a pointer)",
           "path": "/factory/dinis-cruz/cl-2/crm/llm-dev/agent.json"
         },
         {
