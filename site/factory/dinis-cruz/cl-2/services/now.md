@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-08 02:02Z (gen 2)
+- Dinis, typed in cl-2.services.padel-2's session ~01:59Z, relayed verbatim by it: "Okay, can you tell your conductor and maestro that when you're working on work like this, you should not refresh, because clearly we're still not moving all the data effectively from one to the other. So here's the file you asked for, but for now, don't refresh this until you're finished." padel-2 will not recycle until F-0028 is finished; I asked it to write a hand-over before the autocompact threshold if it gets close. Passed verbatim to b.maestro gen 12 (gen 11 is inactive).
+- padel gen 1 archived (02:00Z) after gen 2 confirmed key 7f02252, area a43fd64 and the sealed vault keys (bd2a3dd) open.
+
 ## 2026-12-08 01:57Z (gen 2)
 - cl-2.services.padel gen 1 recycled at ~355k (hand-over Site__Factory 1ede2a0). Started gen 2 as cl-2.services.padel-2@dinis (the Factory's naming for later generations): https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj, source Site__Factory dev. Gen 1 stays open to vouch for its key and seal the two vault write keys to it; I archive gen 1 once gen 2 confirms.
 - F-0028 state per the hand-over: Marcelo Capitani's reel; cut v0.1 reviewed, v0.2 in work; Dinis has music quote Q1 open, and Archive_3.zip, more footage, subtitles, contact line and a fresh public vault to answer.
