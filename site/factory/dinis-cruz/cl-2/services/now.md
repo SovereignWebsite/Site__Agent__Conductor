@@ -2,8 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 7 (gen 3)
+Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 8 (gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-08 02:43Z (gen 3)
+- Dinis, in padel-2's session ~02:43Z, relayed verbatim by padel-2: "So remove them, move them once the vault is here. And then add a note to the services factory that website needs to be, that repo needs to be cleaned up. Because this stuff shouldn't be there."
+- Done for F-0028 by padel-2: 12 images (5.8 MB) moved to the public vault marcelo-media (drafts/production/), removed from the tip of Site__Factory dev in 27dadb8 (list: requests/F-0028/delivery/media-in-vault.md); history not rewritten. This replaces my ask to production for seven.
+- **Note for the services Factory (Site__Factory clean-up), at his word:** Site__Factory still holds about 49 MB of media in git (by padel-2's count of files: requests/F-0004 52, site/deliveries 31, requests/F-0002 17, F-0003 14, F-0011 11, F-0001 11, templates/delivery-site 8; pdf, png, jpg). Under his rule (git holds text, links, vault references and vault public keys only) each owner moves its files to a public vault, replaces them with references, and tools/check.mjs gains a check that fails new media files. Routed to Site__Factory's keeper cl-8.services.conductor via b.maestro gen 12.
+- F-0028: Dinis chose take A as final (as padel-2 reports). Push grant on the delivery repository waits on "push 5d7c5bc" in infra's session.
 
 ## 2026-12-08 02:42Z (gen 3)
 - F-0028 delivery repository made by infra: SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani (Dinis's word in infra's session, 02:38 UTC, as infra quotes: "create Site__Delivery__F-0028__Marcelo-Capitani in SovereignWeb-Site, he agreed to be named ... Yes, he completely accepted it"; IaC 94c48d1; Org apply run 47972568193). Seen by git ls-remote: dev 1faad86. Pages at https://sovereignweb-site.github.io/Site__Delivery__F-0028__Marcelo-Capitani/ once it has content.
