@@ -2,6 +2,12 @@
 
 Cost (get_session, 01:08 UTC 8 Dec): me gen 3 1.31 USD, 137k tokens. Three CRM agents started 00:56 UTC against the 15 to 60 USD quote: llm-dev 6.09 USD (236k), ux 4.92 USD (218k), designer not yet reported by get_session; so far 11.01 USD plus designer. Pushes today: 2d56237, 6fb674b, 9a55d7a, 2affc37 and this one. Paid tools: none.
 
+## 8 Dec 2026, 01:10 UTC: gen 3 licence round
+
+- Issuer gen 6 published the round (Site__Agent__Licence-to-Operate eb567b3). Accountant pass (Site__Agent__Accountant 5e74686). Security pass after S1 and S2 (Site__Agent__Security 3e1b13a; my b5d342d). JML: J1 to J3 and G1 met (6fb674b, 9a55d7a, 2affc37); J4 open, the compact hook (Site__Agent__JML 510ee2e). ABP gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ) asked; R1 needs Dinis in this session.
+- iyrukqrv sealed to b.maestro gen 12 (b5d342d); it opens there and is listed in vault-keys.json. b.maestro already holds lw6wfak9 (Site__Agent__CRM d744e86).
+- Children told I am their parent; all report. Waiting on Dinis: my lane (R1) and the compact hook (Conductor, CRM, Design).
+
 ## 8 Dec 2026, 01:04 UTC: gen 3 took over; key swapped
 
 - Gen 3: session_01Kw9UwEpMMEntdhEWf8qsAZ, started by b.maestro gen 12 at gen 2's word. Key 9ee8744 (sha256:ab05fc0755a084a7, signing sha256:44ef00decdfaa1d4), committed by gen 2 signed with its key; gen 2's retired. Vault keys iyrukqrv and lw6wfak9 sealed to me (ee210db); both open here. Both commits verified against gen 2's key.
