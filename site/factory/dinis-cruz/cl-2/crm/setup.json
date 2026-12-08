@@ -1,14 +1,14 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.crm.conductor@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
- "generation": 2,
+ "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+ "generation": 3,
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis gen 12",
   "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
  },
- "started_at": "2026-12-07T23:13Z",
+ "started_at": "2026-12-08T01:01Z",
  "basis": {
   "words": "Next can you start on this account the cells for CRM and Design Studios",
   "where": "b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -67,13 +67,13 @@
  ],
  "key": {
   "file": "site/keys/cl-2.crm.conductor.json",
-  "commit": "27823bd",
-  "swapped_in_by": "gen 1, signed by its key",
-  "fingerprint": "sha256:0e6181dd9dc31661",
-  "signing_fingerprint": "sha256:610208171dd6042e",
-  "retired_copy": "site/keys/retired/cl-2.crm.conductor-gen1.json"
+  "commit": "9ee8744",
+  "swapped_in_by": "gen 2, signed by its key",
+  "fingerprint": "sha256:ab05fc0755a084a7",
+  "signing_fingerprint": "sha256:44ef00decdfaa1d4",
+  "retired_copy": "site/keys/retired/cl-2.crm.conductor-gen2.json"
  },
- "title": "🟣 <activity> 🧭 cl-2.crm.conductor@dinis (gen 2): ... (🟣 until licensed)",
+ "title": "🟣 <activity> 🧭 cl-2.crm.conductor@dinis (gen 3): ... (🟣 until licensed)",
  "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
  "budget": {
   "owner": "Dinis Cruz",
@@ -81,7 +81,7 @@
   "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
   "paid_tools": "none",
   "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",
-  "cost_line": "now.md"
+  "cost_line": "now.md (gen 3 at 01:06 UTC 8 Dec: 1.31 USD, 137k tokens, get_session)"
  },
  "recycle": {
   "mark": 380000,
@@ -127,7 +127,7 @@
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-07T23:16Z",
+ "updated_at": "2026-12-08T01:07Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
@@ -139,11 +139,12 @@
   }
  },
  "previous_generation": {
-  "generation": 1,
-  "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
-  "started_at": "2026-12-07T13:59Z",
-  "recycled_at": "2026-12-07T23:14Z",
-  "state": "handed over; archive by b.maestro gen 12"
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+  "started_at": "2026-12-07T23:13Z",
+  "recycled_at": "2026-12-08T01:01Z",
+  "state": "handed over (restart.md 3a0a986); key retired 9ee8744; vault keys sealed to gen 3 ee210db; archive by b.maestro gen 12"
  },
- "started_by": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), at gen 1's word on its recycle"
+ "started_by": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), at gen 2's word on its recycle",
+ "vault_keys": "iyrukqrv and lw6wfak9, sealed to gen 3 in sealed/ (ee210db), opened 01:03 UTC 8 Dec, never printed"
 }
