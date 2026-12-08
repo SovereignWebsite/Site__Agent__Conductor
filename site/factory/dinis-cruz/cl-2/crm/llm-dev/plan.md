@@ -35,7 +35,8 @@ I propose 3 (the bug) first, then 1, 2, 4: 3 is what he saw fail, and 1 gives it
 
 ## From cl-2.crm.ux gen 1 (01:01 UTC 8 Dec, provisional until it walks the live site): its contacts-box points wait for the later contacts source
 - Switching: the top-bar Ask and Feedback buttons stay (aria-expanded, pressed look; pressing the open one closes it), and the drawer head has tabs (role=tablist: Ask | Feedback) and a close button. A dot on Feedback while it holds an unsent draft, and on Ask while an answer streams.
-- 640 to 1100 px: the drawer sits over the page, non-modal (no scrim, the page still scrolls and clicks), opening at 420 px (50% under 840 px), so the width does not jump at 1100 (designer and UX, 01:02 UTC). 1100 px and up: pushed, as now. A width set by dragging and kept in localStorage wins over both defaults.
+- Pushed at every width from 640 px up (UX 01:02 UTC, after Dinis's "pushed everything else ... almost a sub pane"; replaces the overlay at 640 to 1100 px): 420 px default, 50% under 840 px, a dragged width kept in localStorage wins; full width on phones only.
+- The earlier drawer pattern Dinis named ("see how we've done it to other places"): not found by UX in eight SovereignWebsite repositories; asked of Dinis.
 - Contacts box: under the question, beside "Include the CRM's agents", next to "Show what is sent": "Include contacts from the vault you opened (N people). Stays on this device." Below it, indented and disabled until the first is ticked: "Also include their email addresses". A chip in the drawer head ("Contacts: N") while they are in context. Since part 2 sends records once per chat, the box says "Applies to a new chat" and offers Clear when changed mid-chat.
 - Handle: role=separator, aria-orientation=vertical, an accessible name and aria-valuenow. Escape in the question box never drops typed text without a cue. Phones: full width, visible close in the head.
 - Designer's view still to come.
