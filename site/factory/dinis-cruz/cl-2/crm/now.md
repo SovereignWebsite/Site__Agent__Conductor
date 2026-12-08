@@ -1,10 +1,19 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost (get_session, 02:55 UTC 8 Dec): gen 3 20.87 USD at 427k (recycled); gen 4 (get_session, 02:58 UTC 8 Dec): 1.18 USD, 134k tokens. ux gen 1 16.77 USD and llm-dev gen 1 16.75 USD (archived); the CRM team is past its 15 to 60 USD quote. Paid tools: none.
+Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); paid tools: none; pushes today (gen 4): 3. Gen 3 ended at 20.87 USD, 427k.
 
 
 
 
+
+## 8 Dec 2026, 03:02 UTC: new quote for the CRM team, for Dinis (accountant condition 1)
+
+- Spend so far (get_session, 03:01 UTC; archived sessions from their last figures here): ux gen 1 16.77 + gen 2 12.34 = 29.11 USD; llm-dev gen 1 16.75 + gen 2 6.43 = 23.18 USD; designer gen 1 14.61 USD. Team total 66.90 USD against the 15 to 60 USD quote (now.md, 7 Dec): about 7 USD over.
+- What remains: R1 (in-page LLM: model details, chat, team context, Ask and Feedback drawers), which waits on Dinis's order and the drawers answer; llm-dev's small patch for the owner's link on You after D and F land; a live write check after A and B land; fixes if cl-4.crm.keeper sends any of the nine patches back. Designer gen 1 is at 378k and handed over, so designer work needs a gen 2.
+- Expected cost to finish: R1 about 20 to 45 USD across llm-dev, ux and a designer gen 2 (5 to 20 USD per agent per working session, from the figures above); the small items about 5 to 10 USD. So 25 to 55 USD more, about 92 to 122 USD for the team in all. No paid tools.
+- Who pays: Dinis Cruz, account B (budget owner in setup.json).
+- Held until Dinis says yes in this session: any new or successor CRM cell agent, designer gen 2 and ux gen 3 included.
+- The other cells, for the full view: design-agencies gen 1 19.79 (last figure here) + gen 2 6.27; blackhat-eu gen 2 13.60 (last figure here) + gen 3 13.91; journalist gen 1 10.68; conductor gen 3 20.87 + gen 4 2.33. Not in this quote.
 
 ## 8 Dec 2026, 02:58 UTC: gen 4 took over; key swapped
 
