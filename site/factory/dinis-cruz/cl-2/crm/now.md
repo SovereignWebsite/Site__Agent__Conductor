@@ -12,6 +12,7 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 - First tasks from blackhat-eu gen 3 (~21:07, filed c62c26c, confirmed 21:16): cl-2.crm.sherpa (Site__Agent__Sherpa, cl-2/cl-2.crm.sherpa/), cl-2.crm.outreach (Site__Agent__Outreach, cl-2/crm-outreach/), cl-2.crm.qa (Site__Agent__QA, cl-2/cl-2.crm.qa/), cl-2.crm.security (Site__Agent__Security, cl-2/crm-security/, a contributor, not the reviewer). Prompts in start-prompts/.
 - Quote (from this cell's get_session figures, 5 to 20 USD per agent per working session): 20 to 80 USD for the four first sessions; no paid tools; Dinis pays. With the team's 76.42 USD this passes the 125 USD ceiling at the top end; Dinis's relayed words (03:36, 03:38): spend is not a constraint, efficiency is. Deliverables: Sherpa a friction list from real flows; outreach the outreach flow and gaps; QA a test plan and bugs; security three reviews (R2 token, trusted list, Gmail token model). No contact, no sends, no real vault writes.
+- Started 21:17 UTC: sherpa session_01Kw9UwDyG6gV854eeFQXjtS; outreach session_01Kw9UwDPoSjsM193oVh3Tdk; qa session_01Kw9UwEHetC5zMW286hVMUg; security session_01Kw9UwC37yC9vThbVF31qzq.
 
 ## 8 Dec 2026, 21:13 UTC: gen 5 licence round, reviews in
 
