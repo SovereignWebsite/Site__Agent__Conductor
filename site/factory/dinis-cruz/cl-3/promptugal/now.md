@@ -1,6 +1,6 @@
-# cl-3.promptugal.conductor: now (7 Dec 2026, 16:33 UTC)
+# cl-3.promptugal.conductor: now (8 Dec 2026, 01:10 UTC)
 
-Reports to cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, from ~16:32 UTC 7 Dec; gens 7 to 12 between 6 Dec 20:13 and 7 Dec 16:32). Cell told of gen 12 and the no-memory rule (14:03 UTC 7 Dec); rule added to role.md and to the start-prompt list in restart.md.
+Reports to cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, from ~16:32 UTC 7 Dec; gens 7 to 12 between 6 Dec 20:13 and 7 Dec 16:32). Cell told of gen 12 and the no-memory rule (14:03 UTC 7 Dec); rule added to role.md and to the start-prompt list in restart.md. 8 Dec: R14 (no repository changes by sessions; infra does them) and R16 (presence is not permission) in role.md; infra/factory wording, R14, R16 and the recycle rule in the start-prompt list. My recycle point stays 375k (licence condition), below the new 380k default.
 
 To do: cl-3.promptugal.research is at ~333k, past recycle (cl-3.jml sweep, Site__Agent__JML f363d38; passed on by gen 10). Recycle it when it next has work; do not wake it just for this.
 
