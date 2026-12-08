@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 18 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 19 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -12,6 +12,11 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 
 
+
+## 8 Dec 2026, 21:55 UTC: R30 fixed locally; llm-dev N and O
+
+- outreach gen 2: R30 fixed in signed local commit 5c0f44e on b76bc12 (Site__Agent__Outreach 64c199f); back to security gen 2 and qa.
+- llm-dev gen 3: N 4ac0f4b (L review: MessagePort nonce, vault-code warning) and O b2e6dc3 (J-1, K-2, M wording) on M; 397 tests. Asked to fix R28 (sandbox self-check) next unless N already does, then R29. Stack A to O local.
 
 ## 8 Dec 2026, 21:54 UTC: security checked b76bc12: R30
 
