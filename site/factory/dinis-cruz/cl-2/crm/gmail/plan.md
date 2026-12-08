@@ -115,6 +115,10 @@ All five accepted; they change the plan as follows.
 - **G4 medium, message HTML.** The PoC sandbox exactly: sandbox with neither allow-scripts nor allow-same-origin, srcdoc with its own CSP, remote images blocked, links rel="noopener noreferrer"; a test asserts the attribute.
 - **G5 low, log out.** Log out and Forget revoke the Google token at Google and forget it (once anything of Google's is kept at all; with G2, compose keeps nothing).
 
+- **F-G6 high (security's addendum, 8cbaaab): no scope on a shared origin.** gmail.send (G2), gmail.readonly (G3 to G5), calendar.readonly (G7) and contacts.readonly (G8) are asked for only on the Gmail page's own origin; a default-off toggle does not limit a granted token. If Dinis keeps one origin, only G1 (compose, in memory) is possible, with his written acceptance.
+- **F-B1 high (code from a vault ending in the main UI):** no code loaded from a vault ever runs on the Gmail page's origin; such code runs only in an opaque-origin sandbox (allow-scripts, never allow-same-origin) or on another origin, and is promoted only as signed, versioned files in the repository.
+- Security's IDs are F-G1 to F-G6 and F-B1 (Site__Agent__Security 8cbaaab); its offer to review P2 (G0) before it goes to the keeper is taken.
+
 **Changed question for Dinis (replaces question 2):** host the Gmail page on its own origin, gmail.crm.tool.sovereignweb.site (infra sets it up; the OAuth client is made for that origin), or keep one origin and accept in writing that every CRM page can use his Gmail token?
 
 ## Not mine, and how it fits with cl-8
