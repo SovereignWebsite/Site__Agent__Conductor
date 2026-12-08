@@ -6,9 +6,9 @@ Cost: 2.33 USD, 163250 tokens of context (get_session, 03:01 UTC 8 Dec, gen 4); 
 
 
 
-## 8 Dec 2026, 20:50 UTC: Dinis on who owns Site__Tool__CRM and cells (relayed by blackhat-eu)
+## 8 Dec 2026, 20:49 UTC: Dinis on who owns Site__Tool__CRM and cells (relayed by blackhat-eu)
 
-- Dinis in cl-2.crm.blackhat-eu gen 3's session ~20:49 UTC (verbatim in my message to b.maestro, 20:50): nobody exclusively owns the CRM repository or UI; the agent whose ABP lets it connect may change it; work through real use cases; each project is a cell with its agents, onboarded with access to their agent repository, the cell repository and the CRM repository.
+- Dinis in cl-2.crm.blackhat-eu gen 3's session ~20:49 UTC (verbatim in my message to b.maestro, 20:49): nobody exclusively owns the CRM repository or UI; the agent whose ABP lets it connect may change it; work through real use cases; each project is a cell with its agents, onboarded with access to their agent repository, the cell repository and the CRM repository.
 - It differs from C12 (Site__Tool__CRM lands only through cl-4.crm.keeper), the parent-starts rule and R14. blackhat-eu is asking him three points before acting (direct push; who starts cell agents; which cell repository). Nothing acted on; sent to b.maestro (across cells). Still with him: follow-up vault (A1 to A3), Gmail plan (B1 to B3).
 
 ## 8 Dec 2026, 20:20 UTC: Black Hat Europe follow-up ask (from account A), put to Dinis
