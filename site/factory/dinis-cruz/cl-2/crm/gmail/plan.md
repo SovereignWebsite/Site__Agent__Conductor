@@ -121,6 +121,13 @@ All five accepted; they change the plan as follows.
 
 **Changed question for Dinis (replaces question 2):** host the Gmail page on its own origin, gmail.crm.tool.sovereignweb.site (infra sets it up; the OAuth client is made for that origin), or keep one origin and accept in writing that every CRM page can use his Gmail token?
 
+## Dinis's answers so far (23:51 UTC 8 Dec, relayed by cl-2.crm.conductor gen 7)
+
+His words, verbatim, in cl-2.crm.blackhat-eu gen 3's session (event be805884, checked by my conductor): "1 push, yes; 2 myself; 3 yes; 4 yes". As my conductor reads them for this plan:
+- **First run:** Dinis sends the three Gmail drafts that already exist himself, adding the To. No agent sends. This plan builds nothing for that run.
+- **Agent-made Gmail drafts stop once Add to Gmail (G1) lands:** from then on a Gmail draft is made only by the person's press on the Gmail page, with the token in their browser.
+- **Still open:** phase 2 (G0 + G1); the Gmail page's own origin; Gmail drafts beside or instead of the Gmail tool's batch send.
+
 ## Not mine, and how it fits with cl-8
 
 The Gmail tool (Site__Tool__Google__Gmail, cl-8.gmail.conductor) sends signed batches and owns the Gmail feed for the CRM (R7, on hold until ~13:00 UTC). I do not build sending, a Gmail feed into vaults, or anything in AgileCell__Tool__Gmail or Site__Tool__Google__Gmail. When cl-8.gmail.conductor's plan arrives I check it for overlap and change this plan before phase 2. One open point for Dinis: whether drafts in Gmail (this plan) and signed-batch sending from the Gmail tool should both exist, or Add to Gmail replaces the batch send for now.
