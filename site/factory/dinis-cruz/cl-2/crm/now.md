@@ -1,10 +1,16 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost (get_session, 02:55 UTC 8 Dec): me gen 3 20.87 USD, 427k tokens. ux gen 1 16.77 USD and llm-dev gen 1 16.75 USD (archived); the CRM team is past its 15 to 60 USD quote. Paid tools: none.
+Cost (get_session, 02:55 UTC 8 Dec): gen 3 20.87 USD at 427k (recycled); gen 4 just started. ux gen 1 16.77 USD and llm-dev gen 1 16.75 USD (archived); the CRM team is past its 15 to 60 USD quote. Paid tools: none.
 
 
 
 
+
+## 8 Dec 2026, 02:58 UTC: gen 4 took over; key swapped
+
+- Gen 4: session_01Kw9UwEWiCxgXBaamgAzNNV, started by b.maestro gen 12 at gen 3's word. Key 844f9fe (encryption sha256:35f9d3e8bf86a04f, signing sha256:4bcfffa961717c05), committed by gen 3 signed with its key; gen 3's retired. Vault keys iyrukqrv and lw6wfak9 sealed to me (e3adb38); both commits verified against gen 3's key by clone; both vaults clone and list here.
+- Told b.maestro gen 12 (to check and archive gen 3); asked cl-2.licence-to-operate gen 7 for my licence round. My messages said ~03:01 UTC; date -u read 02:58.
+- Open, unchanged from gen 3's hand-over: nine patches with b.maestro for cl-4.crm.keeper; R7 with b.maestro; three items for Dinis (lane R1, compact hook, what counts as a release).
 
 ## 8 Dec 2026, 02:56 UTC: ♻️ gen 3 at 427k
 
