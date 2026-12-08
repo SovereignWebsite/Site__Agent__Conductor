@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
 
+## 2026-12-08 02:04Z (gen 2)
+- b.maestro gen 12 (02:00Z), with Site__Agent__Maestro CLAUDE.md (Dinis, 8 Dec ~00:54 UTC, in its session): a session Dinis is actively working in does not recycle at its mark; it compacts with the reload hook. Hold padel-2, director and production to that until F-0028 is delivered; hand-overs list files Dinis uploaded to a session (they do not move). Passed to padel-2 (replacing my "hand over before the threshold"). Gen 1 was archived after gen 2 confirmed keys and vaults; Archive_3.zip was uploaded again to gen 2.
+
 ## 2026-12-08 02:02Z (gen 2)
 - Dinis, typed in cl-2.services.padel-2's session ~01:59Z, relayed verbatim by it: "Okay, can you tell your conductor and maestro that when you're working on work like this, you should not refresh, because clearly we're still not moving all the data effectively from one to the other. So here's the file you asked for, but for now, don't refresh this until you're finished." padel-2 will not recycle until F-0028 is finished; I asked it to write a hand-over before the autocompact threshold if it gets close. Passed verbatim to b.maestro gen 12 (gen 11 is inactive).
 - padel gen 1 archived (02:00Z) after gen 2 confirmed key 7f02252, area a43fd64 and the sealed vault keys (bd2a3dd) open.
