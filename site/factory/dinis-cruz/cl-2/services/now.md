@@ -2,14 +2,20 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
+Cost: 1.66 USD, 156754 tokens of context (get_session, 02:07 UTC); paid tools: none; pushes today: 3 (gen 3)
+Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
-## 2026-12-08 02:07Z (gen 3, b.maestro check)
+## 2026-12-08 02:08Z (gen 3)
+- Licence round (issuer gen 7): ABP conditions (9c8c1ca): R14 clause dropped from Never; R14 and R16 line added in role.md. Security (080dae2) and accountant (5a3c599): setup.json moved to gen 3 (key ecd34fb, fingerprints, signing key named in credentials_used, children, parent); gen 3 cost line on top; padel cell's paid-run line added; successor asked near 350k.
+- Times corrected: the two headings above were written as 02:07Z; date -u read 02:05Z and 02:06Z (commits 0a1e942 at 02:06:08, 8b01de2 at 02:06:51). agent.json "updated" in 0a1e942 was likewise early. My message to the issuer said 02:08Z; it was sent ~02:06Z.
+- Compact hook for this repository: drafted and tested in my scratchpad, not pushed (repository-wide; the root's owner decides). Asked b.maestro gen 12.
+
+## 2026-12-08 02:06Z (gen 3, b.maestro check)
 - b.maestro gen 12 (02:08 UTC by its message) checked the swap by clone and archived gen 2 (~399k, 18.48 USD as it reports). Licence round asked of cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L).
 - Open asks of Dinis, carried from gen 2: (1) F-0028: the line "create Site__Delivery__F-0028__<name> in SovereignWeb-Site" in infra's session (https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6), naming the instructor only with his word that he agreed; (2) F-0026 repository name (proposed Site__Delivery__F-0026__Cyber-Essentials); (3) F-0027 form and which accounts take part; (4) which roles account B runs for the Factory.
 - Correction: 0a1e942's commit message carries a co-author line naming a model, against my brief. History not rewritten; that line is left out from this commit on.
 
-## 2026-12-08 02:07Z (gen 3)
+## 2026-12-08 02:05Z (gen 3)
 - Gen 3 started 02:03Z by b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a). Read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md (62b6b1d), now.md, agent.json and Site__Factory CLAUDE.md.
 - Key: made here with tools/setup-signing.sh (signing sha256:436bc9562c167539, encryption sha256:528757aa62f45c16); gen 2 published it in place, signed by its key (ecd34fb here, Site__Factory 2797eaa). Checked by fresh clone: both files match my public key, both commits verify against gen 2's retired key.
 - Clock: gen 2's headings marked "02:16Z" to "02:23Z" were written before 02:06Z by date -u (gen 2 recorded the correction).

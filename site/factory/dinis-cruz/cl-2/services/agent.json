@@ -33,7 +33,8 @@
     "wake": "none of its own; woken by Dinis or messages",
     "paid_tools": "none",
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
-    "cost_line": "now.md"
+    "cost_line": "now.md",
+    "cell_paid_runs": "padel cell (F-0028): Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z)"
   },
   "requests": [
     {
@@ -102,7 +103,7 @@
       "basis": "gen 1's recycle at ~355k (Site__Factory team/padel/restart.md 1ede2a0)"
     }
   ],
-  "state": "gen 3 set up: key swapped and checked; licence round to ask",
+  "state": "gen 3: key in place; licence round open (conditions being answered)",
   "waiting_on": [
     {
       "what": "the line \"create Site__Delivery__F-0028__<name> in SovereignWeb-Site\" typed in infra's session (session_01Kw9UwBqEqrxrSBwvLEVJY6), naming the instructor only with his consent",
@@ -120,8 +121,8 @@
       "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-08T02:07Z",
-  "title": "🟢 ▶️ 🧭 cl-2.services.conductor@dinis (gen 3)",
+  "updated": "2026-12-08T02:08Z",
+  "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 3)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",

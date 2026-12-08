@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.services.conductor@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
-  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+  "generation": 3,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro (gen 11)",
-    "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb"
+    "agent": "b.maestro (gen 12)",
+    "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
   },
-  "started_at": "2026-12-07T18:35Z",
+  "started_at": "2026-12-08T02:03Z",
   "basis": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "where": "this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32",
@@ -21,26 +21,26 @@
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/services/",
     "access": "push (session source)",
-    "key_commit": "5723396"
+    "key_commit": "ecd34fb"
   },
   "working_repositories": [
     {
       "repo": "SovereignWeb-Site/Site__Factory",
       "branch": "dev",
       "role": "requests, board, deliveries",
-      "access": "push (attached 18:33Z 7 Dec)",
+      "access": "push (attached by gen 2; gen 3 has not pushed there)",
       "push_needed": true,
-      "checked": "2026-12-07T18:33Z: add_repo push succeeded; no push made yet"
+      "checked": "2026-12-08T02:05Z: gen 3 key in keys/ (2797eaa, published by gen 2)"
     }
   ],
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
-    "commit": "5723396",
-    "signing_fingerprint": "sha256:7605e74d4da05f04",
-    "encryption_fingerprint": "sha256:f77465ca6f65b3b1",
-    "factory_copy": "none yet (no push to Site__Factory)"
+    "commit": "ecd34fb (published in place by gen 2, signed by gen 2's key)",
+    "signing_fingerprint": "sha256:436bc9562c167539",
+    "encryption_fingerprint": "sha256:528757aa62f45c16",
+    "factory_copy": "SovereignWeb-Site/Site__Factory keys/cl-2.services.conductor.json, 2797eaa"
   },
-  "title": "🟢 ▶️ 🧭 cl-2.services.conductor@dinis (gen 2)",
+  "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 3)",
   "wake": "none of its own; woken by Dinis or messages",
   "budget": {
     "owner": "Dinis Cruz (account B limits; budget mode)",
@@ -48,21 +48,25 @@
     "wake": "none of its own; woken by Dinis or messages",
     "paid_tools": "none",
     "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
-    "cost_line": "now.md"
+    "cost_line": "now.md",
+    "cell_paid_runs": "padel cell (F-0028): Suno quote Q1 approved, cap 60 credits, Dinis pays (as cl-2.accountant gen 4 reports, 02:07Z); usage to be read from the cell's runs"
   },
   "recycle": {
     "mark": 380000,
     "recycle_by": 380000,
     "handover_file": "site/factory/dinis-cruz/cl-2/services/restart.md",
     "successor_started_by": "b.maestro (current generation)",
-    "basis": "Site__Agent__Maestro CLAUDE.md (dev ce46a85): Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session"
+    "basis": "Site__Agent__Maestro CLAUDE.md (dev ce46a85): Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session",
+    "ask_successor_at": 350000,
+    "note": "ask b.maestro for the successor near 350k (gen 2 ran from ~370k to ~399k before archive; cl-2.accountant gen 4 guidance, Site__Agent__Accountant 5a3c599)"
   },
   "licence": {
-    "state": "round open on account B: JML pass (Site__Agent__JML 29749e7); security condition 1 met (Site__Agent__Security db799a2), environment item not mine; ABP conditions 2 and 3 met, 1 open on Dinis's confirmation of my lane here (Site__Agent__ABP 70d0644); accountant re-check not yet heard"
+    "state": "gen 3 round open (cl-2.licence-to-operate gen 7, 02:07Z): ABP conditions (Site__Agent__ABP 9c8c1ca), security conditions (Site__Agent__Security 080dae2), accountant conditions (Site__Agent__Accountant 5a3c599), JML pending; issuer needs a compact hook in this repository (waits on the root's owner)"
   },
   "credentials_used": {
     "used": [
-      "GitHub (git push to Site__Agent__Conductor dev)"
+      "GitHub (git push to Site__Agent__Conductor dev)",
+      "my session signing key, signing sha256:436bc9562c167539 (private half only in this session's container, never read or printed)"
     ],
     "not_used": [
       "AWS keys",
@@ -73,10 +77,30 @@
       "any other credential"
     ],
     "secrets_incidents": [],
-    "note": "names only; I have not looked for or read any of these in the environment"
+    "note": "names only; I have not looked for or read any of these in the environment",
+    "vault_keys_held": "none"
   },
-  "children": [],
+  "children": [
+    {
+      "agent": "cl-2.services.padel-2@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj",
+      "request": "F-0028"
+    },
+    {
+      "agent": "cl-2.services.padel-director@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwFBRcb6AuMifP2Q3M8",
+      "request": "F-0028"
+    },
+    {
+      "agent": "cl-2.services.padel-production@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwEHhNPNasSmEvJinaY",
+      "request": "F-0028"
+    }
+  ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-07T18:46Z",
-  "reports_to": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb)"
+  "updated_at": "2026-12-08T02:08Z",
+  "reports_to": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)"
 }
