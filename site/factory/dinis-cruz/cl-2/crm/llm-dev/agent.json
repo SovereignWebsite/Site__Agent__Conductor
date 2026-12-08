@@ -26,11 +26,11 @@
     ]
   },
   "teammates": [
-    "cl-2.crm.designer@dinis",
-    "cl-2.crm.ux@dinis"
+    "cl-2.crm.designer@dinis (session_01Kw9UwBkPPFbX4x7zYNQj1A)",
+    "cl-2.crm.ux@dinis (session_01Kw9UwCGMC2Fup3yrkdGsdi)"
   ],
   "start_prompt": "site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.llm-dev.md (d1022e1)",
-  "state": "🟣 onboarding: key published, area set up, plan written; asking Dinis the order",
+  "state": "🟣 🙋 plan written; asked Dinis which part first",
   "plan": "plan.md",
   "waiting_on": [
     {
@@ -49,9 +49,9 @@
       "since": "2026-12-08T01:10Z"
     },
     {
-      "what": "designer and UX sessions, to agree the drawer layout",
-      "who": "cl-2.crm.conductor gen 2",
-      "since": "2026-12-08T01:10Z"
+      "what": "drawer layout agreed",
+      "who": "cl-2.crm.designer and cl-2.crm.ux",
+      "since": "2026-12-08T01:15Z"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no contact with any person or organisation; no paid run or tool without a quote and Dinis's yes; never invent a price, customer or fact; people data only in vaults; no model names in pushed files.",
