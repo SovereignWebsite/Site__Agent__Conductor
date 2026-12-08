@@ -15,7 +15,7 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 ## 8 Dec 2026, 22:08 UTC: ux gen 4 up, gen 3 archived
 
-- ux gen 4 checked its swap f962464 and moved its area (6e069f8); 1.23 USD, 137k at start. Gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce, 357k, 13.88 USD) archived by me.
+- ux gen 4 checked its swap f962464 and moved its area (6e069f8); 1.23 USD, 137k at start. Gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce, 378k, 15.72 USD at archive) archived by me.
 
 ## 8 Dec 2026, 22:08 UTC: ux swap checked; llm-dev R, S; qa hand-over
 
