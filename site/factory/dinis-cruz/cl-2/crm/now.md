@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 33 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 34 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -13,12 +13,16 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 
 
+## 8 Dec 2026, 22:11 UTC: patch L cleared by security
+
+- security gen 2 (9d3ef96): Q 9bc1a34 meets R28 and R29 (unsandboxed framing gets nothing; declared fields only; SHA-256 in signed experiments.json; frame removed on second load). Residual accepted: declared fields can leave by WebRTC. llm-dev's stack now waits on R32 and R33.
+
 ## 8 Dec 2026, 22:11 UTC: ready to land (when pushes open)
 
 All local, on Site__Tool__CRM dev d6e0660, waiting on Dinis's word in b.maestro gen 13's session and infra:
 1. Outreach stack (outreach gen 2, Site__Agent__Outreach 64c199f patches/): ddbf560, 334c3ae, 9f4576f, 9c5b25f, QA 83d13e2 and 202de65, b76bc12, 5c0f44e. QA and security clear.
 2. Designer (Site__Agent__Design 66974b3): bd1c002 (I1 to I3 invitation) then ebfdc5e (P0 Find a contact, replaces d99e41c); ux agreed both.
-3. llm-dev stack A to S (Site__Agent__LLM patches/): not ready: R32 (M fails open) open, Q's security re-check (R28, R29) pending, R33.
+3. llm-dev stack A to S (Site__Agent__LLM patches/): not ready: R32 (M fails open) and R33 open; R28 and R29 met (security 9d3ef96).
 
 ## 8 Dec 2026, 22:11 UTC: outreach stack passes qa; crm.mjs baseline 3,227
 
