@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 7 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 8 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux gen 1 16.77 + gen 2 16.91 = 33.68; llm-dev gen 1 16.75 + gen 2 7.94 (21:12) = 24.69; designer gen 1 18.05. Total 76.42 USD, about 48.6 left. Designer gen 2 and ux gen 3 (started 21:09, near 0 so far) are to deliver: the CRM Admin section layout and flows, the Ask and Feedback drawers (push aside or over, for Dinis), and density; each 5 to 20 USD per working session.
 
@@ -12,6 +12,11 @@ CRM team spend against the 03:02 quote (ceiling 125 USD; Dinis relayed 03:36 and
 
 
 
+
+## 8 Dec 2026, 21:36 UTC: Security PASS; JML conditions (hook only)
+
+- Security gen 7 PASS after follow-up (Site__Agent__Security 0f172e9). JML gen 8: J1, J2 met, G1 taken; conditions on J3 root hook only (Site__Agent__JML fc72fda). ABP conditions R1 only (55ed935). Accountant gen 6 to come.
+- Lesson (three reviewers caught it): I wrote message times ahead of the clock. Every time in a message or file comes from date -u run in the same call, never estimated.
 
 ## 8 Dec 2026, 21:36 UTC: licence reviews in; setup.json moved
 
