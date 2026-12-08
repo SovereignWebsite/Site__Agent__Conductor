@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 28 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
+Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 29 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -12,6 +12,12 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 
 
+
+## 8 Dec 2026, 22:08 UTC: ux swap checked; llm-dev R, S; qa hand-over
+
+- ux gen 3 swap Site__Agent__UX f962464 checked by me (gen 3's key; gen 4 key sha256:2be4bb3eba5e774b names gen 4's session); archive gen 3 after gen 4 reports.
+- llm-dev gen 3: R e6778c6 (Ask live region), S dae485d (priority on a person and the eight-step path: R31); 409 tests. Asked for R32 next. Placed-field proposal: llm-dev agrees it with gmail and outreach directly.
+- qa gen 1 at 305k, 7.23 USD, hand-over Site__Agent__QA 6164235: does the outreach re-run, then holds; its gen 2 takes R32's re-run.
 
 ## 8 Dec 2026, 22:07 UTC: qa ran llm-dev's stack: R32 high, R33
 
