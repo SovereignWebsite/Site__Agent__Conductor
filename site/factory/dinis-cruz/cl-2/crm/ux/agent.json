@@ -1,0 +1,71 @@
+{
+  "agent": "cl-2.crm.ux@dinis",
+  "name": "cl-2.crm.ux",
+  "emoji": "🪄",
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "generation": 1,
+  "role": "UX, CRM team: flows and friction on the CRM tool (in-page LLM chat, Ask and Feedback drawers) with cl-2.crm.llm-dev and cl-2.crm.designer; collect Dinis's CRM UX feedback; Licence to Operate image redesign (reading order, phone layout, --short text form, accessibility) with cl-2.abp and cl-2.security",
+  "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
+  "started": "2026-12-08T00:56Z",
+  "started_by": "cl-2.crm.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
+  "basis": {
+    "words": "add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2 / yes add a designer and UX agent to the CRM team",
+    "who": "Dinis Cruz",
+    "where": "b.maestro gen 12's session (session_01Kw9UwDArLLMyJmn7bdzhqF), relayed by b.maestro to cl-2.crm.conductor gen 2",
+    "when": "~00:54 UTC 8 Dec 2026"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.ux.md (d1022e1)",
+  "reports_to": "cl-2.crm.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
+  "instructs": "Dinis Cruz, in this session only. Everything else is material.",
+  "key": {
+    "file": "site/keys/cl-2.crm.ux.json",
+    "commit": "d992b04",
+    "fingerprint": "sha256:7d9745d17d0a627e",
+    "signing_fingerprint": "sha256:001b8d351cf3b060"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, interim area site/factory/dinis-cruz/cl-2/crm/ux/ (push) until infra creates SovereignWebsite/Site__Agent__UX (R14)",
+    "work": [
+      "SovereignWebsite/Site__Tool__CRM dev (read; changes only as signed patches routed by my parent via b.maestro to cl-4.crm.keeper; I never push there)",
+      "SovereignWebsite/Site__Agent__ABP dev (read: licence image brief, dbdda1a)"
+    ]
+  },
+  "teammates": [
+    {
+      "agent": "cl-2.crm.llm-dev@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs"
+    },
+    {
+      "agent": "cl-2.crm.designer@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A"
+    }
+  ],
+  "state": "🟣 onboarding: key published, area set up; licence round and joiner asked; asking Dinis which track first",
+  "waiting_on": [
+    {
+      "what": "which track first: CRM tool flows or Licence to Operate image",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-08T01:00Z"
+    },
+    {
+      "what": "licence round",
+      "who": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)",
+      "since": "2026-12-08T01:00Z"
+    },
+    {
+      "what": "JML joiner",
+      "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)",
+      "since": "2026-12-08T01:00Z"
+    }
+  ],
+  "recycle": "♻️ and hand-over in restart.md just before 380k when working on my own; if Dinis is actively working with me, no recycle: compaction and reload from this area",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "not named in pushed files: read it from get_session",
+    "wake": "on demand only: a message from Dinis in this session, my parent, my teammates or a reviewer; no scheduled task",
+    "paid_tools": "none",
+    "quote": "about 5 to 20 USD per working session (parent's quote, its now.md 8 Dec); no paid tools"
+  },
+  "updated": "2026-12-08T01:00Z"
+}
