@@ -119,7 +119,7 @@ Gen 2 is started by b.maestro (gen 11: session_01Kw9UwDes48qdb4264DkdMb). Everyt
 
 
 1. `date -u`; `git checkout -B dev origin/dev`; `bash tools/setup-signing.sh cl-2.crm.conductor@dinis <your session URL>`. It overwrites site/keys/cl-2.crm.conductor.json; the predecessor first marks its own key superseded and pushes. Commit only that file, signed, with the trailers. Never a renamed key file.
-2. Read this area: role.md, agent.json, now.md (newest first).
+2. Read this area lightly (every-prompt line, Site__Agent__Maestro ea8fc38): the top hand-over block of this file and the top of now.md; role.md, agent.json, setup.json by section when needed. Older hand-overs below are history: read them only to answer a question.
 3. Read cl-4's area (site/factory/dinis-cruz/cl-4/conductor.crm/now.md top) to know what cl-4 holds; never take it.
 4. Clone (--depth 1, dev) Site__Agent__CRM and AgileCell__CRM__Design-Agencies; read each child's area (Site__Agent__CRM site/factory/dinis-cruz/cl-2/design-agencies/).
 5. Tell b.maestro (the current generation; gen 11 is https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb) your session id, key commit and fingerprint by send_message.
