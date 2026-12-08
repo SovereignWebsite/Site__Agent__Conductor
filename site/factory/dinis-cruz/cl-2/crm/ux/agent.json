@@ -49,14 +49,14 @@
       "since": "2026-12-08T00:58Z"
     },
     {
-      "what": "licence round",
-      "who": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8)",
-      "since": "2026-12-08T00:58Z"
+      "what": "lane confirmation in this session (ABP R1)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-08T01:04Z"
     },
     {
-      "what": "JML joiner re-check (J1, J2, G1 met; J3 compact hook waits on cl-2.crm.conductor)",
-      "who": "cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8)",
-      "since": "2026-12-08T00:58Z"
+      "what": "after-compaction hook mapped to my area (ABP, JML J3)",
+      "who": "cl-2.crm.conductor (waits on Dinis's word or cl-4.crm.keeper)",
+      "since": "2026-12-08T01:04Z"
     }
   ],
   "recycle": "♻️ and hand-over in restart.md just before 380k when working on my own; if Dinis is actively working with me, no recycle: compaction and reload from this area",
@@ -67,7 +67,7 @@
     "paid_tools": "none",
     "quote": "about 5 to 20 USD per working session (parent's quote, its now.md 8 Dec); no paid tools"
   },
-  "updated": "2026-12-08T01:01Z",
+  "updated": "2026-12-08T01:04Z",
   "credentials_used": {
     "used": [
       "GitHub (session git proxy)",
@@ -75,5 +75,12 @@
     ],
     "present_not_used": "account B's environment carries AWS keys, a gcloud token and connectors (Gmail, Drive, media and others; see Site__Agent__Security licence/environment.json): present, not used (R16)"
   },
-  "jml": "joiner: conditions, none blocking (Site__Agent__JML 02ea8fe); J1, J2, G1 met in this commit; J3 waits on the compact hook (cl-2.crm.conductor)"
+  "jml": "joiner: conditions, none blocking (Site__Agent__JML 02ea8fe); J1, J2, G1 met in this commit; J3 waits on the compact hook (cl-2.crm.conductor)",
+  "licence": {
+    "round": "Site__Agent__Licence-to-Operate f138cc1 (issuer gen 6, session_01Kw9UwBmuRh4HCUPBYeSx88)",
+    "security": "pass 4a1888c",
+    "accountant": "pass 6f703d9",
+    "jml": "J3 open (250c83c)",
+    "abp": "R1 and compact hook open (d262766)"
+  }
 }
