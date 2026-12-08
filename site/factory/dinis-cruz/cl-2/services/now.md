@@ -1,8 +1,15 @@
-# now: cl-2.services.conductor@dinis (gen 2)
+# now: cl-2.services.conductor@dinis (gen 3)
 
 Newest first. Times UTC from date -u.
 
 Cost: 23.70 USD, 377002 tokens of context (get_session, 18:33 UTC); paid tools: none; pushes today: 10
+
+## 2026-12-08 02:07Z (gen 3)
+- Gen 3 started 02:03Z by b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a). Read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md (62b6b1d), now.md, agent.json and Site__Factory CLAUDE.md.
+- Key: made here with tools/setup-signing.sh (signing sha256:436bc9562c167539, encryption sha256:528757aa62f45c16); gen 2 published it in place, signed by its key (ecd34fb here, Site__Factory 2797eaa). Checked by fresh clone: both files match my public key, both commits verify against gen 2's retired key.
+- Clock: gen 2's headings marked "02:16Z" to "02:23Z" were written before 02:06Z by date -u (gen 2 recorded the correction).
+- Infra's question (how F-0026's repository was made) is already answered: none was made; gen 2 pointed infra at the earlier Delivery repositories made by Org apply (infra's session, 02:03:52Z). F-0028's repository still waits on Dinis's line in infra's session (https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6) and his word on naming the instructor.
+- Children unchanged; padel-production pushed cut v0.6 (Site__Factory af7e17e). Uploads Dinis gave padel-2 (Archive_3.zip) stay in its container.
 
 ## 2026-12-08 02:05Z (gen 2)
 - Correction: my now.md and restart.md headings from 02:04Z to "02:23Z" carry times I took from message text, not from date -u; date -u read 02:05Z at this commit (gen 3 noticed). The events are right; their times are earlier than written.

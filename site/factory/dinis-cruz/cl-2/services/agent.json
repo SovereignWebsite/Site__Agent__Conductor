@@ -1,27 +1,26 @@
 {
   "agent": "cl-2.services.conductor@dinis",
   "name": "cl-2.services.conductor",
-  "generation": 2,
+  "generation": 3,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its delivery repositories",
   "role": "Account B counterpart of cl-4.services.conductor: the Factory's conductor on account B, working only through Site__Factory and vault lanes, never on a request cl-4.services.conductor has claimed on the board.",
-  "session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
-  "started": "2026-12-07T18:35Z",
+  "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+  "started": "2026-12-08T02:03Z",
   "started_by": {
-    "agent": "b.maestro (gen 11)",
-    "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
-    "basis": "gen 1's recycle at 377k (restart.md hand-over, 3036efe)",
-    "basis_confirmed_by_dinis_here": "lane confirmed in gen 1's session (event b0b2a71a, 18:33:15Z); see lane_confirmed"
+    "agent": "b.maestro (gen 12)",
+    "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+    "basis": "gen 2's recycle at ~370k (restart.md hand-over, 62b6b1d)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
   "reports_to": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF; send_message); gen 11 inactive",
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
-    "commit": "c8463eb (published in place by gen 1, signed by gen 1's key; gen 1 key retired)",
-    "signing_fingerprint": "sha256:8e115b16f995b32d",
-    "encryption_fingerprint": "sha256:3d71cb7b24687752",
-    "factory_copy": "SovereignWeb-Site/Site__Factory keys/cl-2.services.conductor.json, 76ed43e",
+    "commit": "ecd34fb (published in place by gen 2, signed by gen 2's key; gen 2 key retired to site/keys/retired/)",
+    "signing_fingerprint": "sha256:436bc9562c167539",
+    "encryption_fingerprint": "sha256:528757aa62f45c16",
+    "factory_copy": "SovereignWeb-Site/Site__Factory keys/cl-2.services.conductor.json, 2797eaa",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -59,7 +58,7 @@
       "title": "For a second padel instructor, as for Richard",
       "phase": "1 Asked",
       "commit": "824ebee",
-      "needs": "Dinis: the details, in the maker's session"
+      "needs": "Dinis's line in infra's session (session_01Kw9UwBqEqrxrSBwvLEVJY6) to create the delivery repository, with his word on whether the instructor agreed to be named"
     }
   ],
   "claims": [
@@ -103,8 +102,13 @@
       "basis": "gen 1's recycle at ~355k (Site__Factory team/padel/restart.md 1ede2a0)"
     }
   ],
-  "state": "recycling at ~370k: hand-over in restart.md",
+  "state": "gen 3 set up: key swapped and checked; licence round to ask",
   "waiting_on": [
+    {
+      "what": "the line \"create Site__Delivery__F-0028__<name> in SovereignWeb-Site\" typed in infra's session (session_01Kw9UwBqEqrxrSBwvLEVJY6), naming the instructor only with his consent",
+      "who": "Dinis",
+      "since": "2026-12-08T02:03Z"
+    },
     {
       "what": "repository name for F-0026; form and accounts for F-0027; details for F-0028 in the maker's session",
       "who": "Dinis",
@@ -116,8 +120,8 @@
       "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-08T02:23Z",
-  "title": "🟡 ♻️ 🙋 🧭 cl-2.services.conductor@dinis (gen 2)",
+  "updated": "2026-12-08T02:07Z",
+  "title": "🟢 ▶️ 🧭 cl-2.services.conductor@dinis (gen 3)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
@@ -129,6 +133,12 @@
       "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
       "started": "2026-12-07T13:44Z",
       "ended": "2026-12-07T18:34Z (recycled at 377k)"
+    },
+    {
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
+      "started": "2026-12-07T18:35Z",
+      "ended": "2026-12-08T02:06Z (recycled at ~370k; archive is b.maestro's)"
     }
   ]
 }
