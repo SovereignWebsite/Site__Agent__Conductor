@@ -2,6 +2,12 @@
 
 Cost: 6.71 USD, 255101 tokens of context (get_session, 00:46 UTC 8 Dec); paid tools: none.
 
+## 8 Dec 2026, 01:00 UTC: compact hook asked; push refused here
+
+- b.maestro gen 12 relays Dinis (~00:56 UTC, cl-2.aws.dev's session): the SessionStart "compact" hook is now a licence check (Site__Agent__Licence-to-Operate 57f005a); asked me to add it to Site__Agent__Conductor (all areas) and Site__Agent__CRM.
+- Drafted tools/after-compact.sh (finds the agent's area by key label over site/factory/**/agent.json; maps 35 areas; tested) and .claude/settings.json. The push was refused by this session's permission check (a shared hook that runs in every agent's sessions). Not worked around; nothing committed. Needs Dinis's word here or the repository keeper to land it. Told b.maestro.
+- infra (factory.b, session_01Kw9UwBqEqrxrSBwvLEVJY6): Site__Agent__LLM and Site__Agent__UX held in IaC 397d23e with names cl-2.crm.llm-dev and cl-2.crm.ux, waiting for Dinis's word in its session.
+
 ## 8 Dec 2026, 00:56 UTC: three new CRM team agents (LLM dev, designer, UX)
 
 - b.maestro gen 12 relays Dinis, verbatim, in its session ~00:54 UTC: "add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2" and "yes add a designer and UX agent to the CRM team". Checked: Site__Agent__Maestro cd28b00 (CLAUDE.md, same hour: sessions Dinis works in do not recycle).
