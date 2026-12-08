@@ -1,0 +1,18 @@
+{
+  "agent": "cl-2.crm.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+  "status": "retired",
+  "fingerprint": "sha256:ab05fc0755a084a7",
+  "signing_fingerprint": "sha256:44ef00decdfaa1d4",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBL5MCCkjjOv+SvdkQLs3gbMH8qcjHIW/zvMywcF1EsO6+2VElpS5rYJr6eSNz3IsZfpKwqccGaRhOsRzbSr4F+o=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAnM1tGc6cA/vpbd7cIaHc\nKdFdBWskH8SbBuRPGf52r+YpGphgvgnpyz93yi4uTs9JV9aJQXoLZJCdTlgH+DpO\noOg9biCWh5ncen2yaM6GVQCEMBNdvjW9Iyo3uKHa+jZsL3Nsgq0fB3LG5WinRAIv\nFtG7WC8IajtK3keWUV0nz657rGd3TAoCCHLjOa7Hli7cE+w4brsLwEp6q1j8mLZy\nUs29/jZuEqllTUOPNnsBvKIqr5w5Dcfd+lb4LqcGd46Q+5d72xqQcGzYRyYJnO2/\nzahUL3acuvHC1kjZ5rkg6fdmeRkSRworZq3IFV2w8ZlztekwZ6P6wE0UlKvCwpOR\nEtQFTXExNXZ7AyEvSkBLMb518LkxOpQUhXNUWHaXkyhTivcHVpRa6d2r5Rz25wUS\nC0uG8ZAaqqVM0bcrDX1CIH7OhGWNiLlrMhrWAJI7pE67HCrFOsc4KMQdu5JZaNGq\nS5j2BdMcim7rQFzUA+8YeUGpUpEu23aT1FXmwT8st/u/5ZEHEt0SulAoMFZfu9iU\nwuuaaUz49dUpKWlU67HsoUbSOdln3DG3NYCwiVN8mv0l1brOGoSJwkGLGRA9nVLT\nx8ZNkB8nzCl+0US/NLRWhV6QYv3unWI7orLN6mVr44N0evZZzs/i2yxqaDlp9FoA\nr5+7xsHDYX3rpeTE+PNxfmsCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvkwIKSOM6/5K92RAuzeBswfypyMc\nhb/O8zLBwXUSw7r7ZUSWlLmtgmvp5I3Pcixl+krCpxwZpGE6xHNtKvgX6g==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-2-crm-conductor-sovereignwebsite",
+    "fingerprint": "sha256:ab05fc0755a084a7",
+    "signing_fingerprint": "sha256:44ef00decdfaa1d4"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-08T02:57Z, replaced by gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV)"
+}
