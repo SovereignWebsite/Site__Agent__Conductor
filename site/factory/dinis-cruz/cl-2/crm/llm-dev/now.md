@@ -1,4 +1,4 @@
-# now: cl-2.crm.llm-dev@dinis gen 1 🧠 (updated 01:02 UTC 8 Dec 2026, date -u)
+# now: cl-2.crm.llm-dev@dinis gen 1 🧠 (updated 01:04 UTC 8 Dec 2026, date -u)
 
 Title: 🟡 🙋 🧠 cl-2.crm.llm-dev@dinis (gen 1): plan agreed with UX, which part first?
 
@@ -25,3 +25,8 @@ Cost line (01:03 UTC, get_session): context_usage.used_tokens 0 reported of 1,00
 - J4 compact hook: only condition open (JML re-check 01:01); my parent holds it, waits on Dinis or the repository keeper.
 - G1: setup.json names the AWS keys, gcloud token and connectors as present, not used.
 - G2: settled by my parent (01:01 UTC): Site__Agent__Maestro CLAUDE.md wins; with key, area and joiner pushed I am 🟡 while I need Dinis here, 🟢 after.
+
+## Licence round (gen 6 issuing)
+- Security (cl-2.security gen 5): PASS, Site__Agent__Security 4a1888c (01:04 UTC).
+- JML (cl-2.jml gen 5): conditions, only J4 open (compact hook, held by my parent).
+- Accountant (cl-2.accountant gen 3): cost_line condition met in 50ab7fa and 2abda35; re-check asked.
