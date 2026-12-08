@@ -15,6 +15,8 @@
 - blackhat-eu gen 3 (session_01Kw9UwEwafgAzUKewwkfFuv) is at ~370k+, Dinis works with it: no recycle; it relays his words to me.
 - Waiting on Dinis here: lane (R1), compact hook, llm-dev gen 1's key 071f262, what counts as a release. Spend: Dinis 03:36 and 03:38: not a constraint; efficiency is.
 - Lesson: start an agent with a first task, not idle; check my own context before taking on starts.
+- After the hand-over (21:07): first tasks per role from blackhat-eu (its message ~21:07; Dinis's brain dump to be filed in its area). Thread: the CRM site's Admin section and the Explorer phase (no email sent, no reply, no sale yet). designer, ux: Admin layout plus drawers and density. Sherpa: walk Dinis's real flows on crm.tool.sovereignweb.site, frictions as requests. outreach: end-to-end outreach flow for the Black Hat vault, first real run with the three approved drafts once Dinis sends them. QA: test plan for main flows against dev, bugs into requests. security contributor: review R2 token in browser, sealed-invitation trust list, gmail plan's token model. llm-dev: append lane (vault as messaging) and the in-page agent in Admin. journalist: debrief articles (blackhat-eu briefs it). Media for articles in a vault via its public read key, not in repositories.
+- b.maestro 21:06: cell repository is SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (exists). Sales and reporter wait for infra to make Site__Agent__Sales and Site__Agent__Reporter on Dinis's line in infra's session. Each new agent's key reaches Site__Tool__CRM site/keys/ through infra before its first push there.
 
 ## Gen 4 took over (8 Dec 2026, 02:58 UTC)
 
