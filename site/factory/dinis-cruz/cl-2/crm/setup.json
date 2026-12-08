@@ -139,10 +139,11 @@
    "start_prompt": "start-prompts/cl-2.crm.sherpa.md (5dbd558)"
   },
   {
-   "agent": "cl-2.crm.outreach@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
-   "started": "2026-12-08T21:17Z",
-   "start_prompt": "start-prompts/cl-2.crm.outreach.md (5dbd558)"
+   "agent": "cl-2.crm.outreach@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwF3h2srrSDTZdbpumY",
+   "started": "2026-12-08T21:42Z",
+   "start_prompt": "start-prompts/cl-2.crm.outreach.gen2.md (3d818b0)",
+   "previous": "gen 1 session_01Kw9UwDPoSjsM193oVh3Tdk, swap fb7ecb3 checked; archive after gen 2 reports"
   },
   {
    "agent": "cl-2.crm.qa@dinis gen 1",
@@ -151,10 +152,11 @@
    "start_prompt": "start-prompts/cl-2.crm.qa.md (5dbd558)"
   },
   {
-   "agent": "cl-2.crm.security@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq",
-   "started": "2026-12-08T21:17Z",
-   "start_prompt": "start-prompts/cl-2.crm.security.md (5dbd558)"
+   "agent": "cl-2.crm.security@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
+   "started": "2026-12-08T21:45Z",
+   "start_prompt": "start-prompts/cl-2.crm.security.gen2.md (902b2b2)",
+   "previous": "gen 1 session_01Kw9UwC37yC9vThbVF31qzq, archived 8 Dec ~21:52 UTC after swap 1e50ddc"
   }
  ],
  "credentials_used": {
