@@ -5,4 +5,6 @@
 - Asked: licence round (cl-2.licence-to-operate gen 5), joiner (cl-2.jml gen 5).
 - Asking Dinis in this session: which track first, (1) CRM tool flows and friction (chat, Ask and Feedback drawers) or (2) Licence to Operate image redesign.
 - Open: Site__Agent__UX not yet created (R14, infra); this area is interim.
+- 00:58 UTC, from my parent: CRM UX feedback source is cl-2.crm.blackhat-eu gen 3 (session_01Kw9UwEwafgAzUKewwkfFuv); licence image lead cl-2.abp gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S).
+- 00:58 UTC, from cl-2.abp gen 3: brief Site__Agent__ABP dbdda1a; the renderer is the issuer's (cl-2.licence-to-operate): propose to it, never edit its files; cl-2.security reviews security usability; check the --short form (what a session sees after compaction).
 - Cost line: no paid tools; parent's quote about 5 to 20 USD per working session.
