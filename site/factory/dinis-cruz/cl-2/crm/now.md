@@ -13,6 +13,11 @@ Spend from get_session, read 09:32 UTC 9 Dec (stale: refresh before starting or 
 
 
 
+## 9 Dec 2026, 14:50 UTC: qa gen 3 passes R38-1, R38-2; licence reviews pass
+
+- qa gen 3 (session_01Kw9UwBYmebvkDEWPWhDCZX): R38-1 a4914c7 and R38-2 346e323 PASS (Site__Agent__QA 81010f3, runs/2026-12-09__llm-dev-R38-1-R38-2.md): 452/452 unit, browser-events 54 checks at 390, 900, 1440, axe clean. Findings Q11 (medium) to Q15 (low), none blocking, sent to llm-dev gen 6; Q9 (R35) open. ux gen 5 told it can walk. Left before R38-3: ux gen 5.
+- My licence (Licence-to-Operate 24574f8): ABP 7352211, Security 5937067, Accountant 503b3ee pass; JML cd7957c hook only. Gate: root compact hook (infra).
+
 ## 9 Dec 2026, 14:41 UTC: gen 10 took over
 
 - Key swap 7ada37e and vault reseal a54eb0b by gen 9, both checked by clone (signed by gen 9's retired key; both vaults open, never printed). Told b.maestro to check and archive gen 9. Open: qa gen 3 run and ux gen 5 on R38-1/R38-2, then R38-3 onward; licence round for gen 10.
