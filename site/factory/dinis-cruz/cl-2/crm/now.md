@@ -2,7 +2,7 @@
 
 Cost: 10.69 USD, 308,679 tokens of context (get_session, 16:12 UTC 9 Dec, gen 11); pushes today by gen 11: 36; paid tools: none. Gen 10 closed at 14.00 USD, 359,224 tokens (archived by b.maestro gen 14, 15:34). Gen 9 closed at 23.74 USD, 445,953 tokens.
 
-Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 3 54.30 (587k), blackhat-eu.day2 gen 1 31.57 (715k; Dinis works there, mark 800k by his word), crm.ios gen 1 14.01 (371k: recycle when work comes), crm.security gen 3 8.98 (288k), llm-dev gen 6 8.96 (309k, handed over), ux gen 5 5.28 (236k), qa gen 3 4.84 (219k), me ~3.5 (~200k): 131.44 USD. Holding, not re-read since 09:32: designer gen 2, gmail gen 2, outreach gen 2, sherpa gen 1, design-agencies gen 2. Closed today: conductor gen 9 23.74, qa gen 2 19.88. Ceiling 125 USD for the CRM team is past; Dinis relayed (03:36, 03:38 8 Dec) spend not a constraint, efficiency is.
+Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen 11: blackhat-eu.day2 gen 1 43.42, llm-dev gen 8 13.91, ux gen 5 11.51, crm.security gen 4 9.95; me 10.69 (308k). Active: day2 gen 2 0.56 (its 16:08 read), ux gen 6 1.30 (its read), llm-dev gen 9 and crm.security gen 5 and blackhat-eu gen 4 just started (llm-dev reads 0), qa gen 3 not re-read, blackhat-eu gen 3 ~580k holding for archive. Dinis relayed spend not a constraint, efficiency is; account B's seven-day limit is high.
 
 
 
