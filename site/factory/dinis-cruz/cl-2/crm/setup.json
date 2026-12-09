@@ -204,7 +204,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
   "started_at": "2026-12-09T00:05:09Z",
   "recycled_at": "2026-12-09T09:25Z",
-  "state": "handed over (restart.md e2b718f); key retired d2ec228; vault keys sealed to gen 9 2e79f8b; ~357k tokens, 15.19 USD at hand-over; archived by b.maestro gen 14 (its rule)"
+  "state": "handed over (restart.md e2b718f); key retired d2ec228; vault keys sealed to gen 9 2e79f8b; ~357k tokens, 15.19 USD at hand-over; archived by b.maestro gen 14 (its rule) at 09:30 UTC 9 Dec, closed at 17.66 USD, 406,869 tokens"
  },
  "started_by": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), at gen 8's recycle",
  "vault_keys": "iyrukqrv and lw6wfak9, sealed to gen 9 in sealed/ (2e79f8b), both decrypted 09:29 UTC 9 Dec to check (exit 0, non-empty, never printed, then deleted); iyrukqrv also sealed to b.maestro gen 14 (3b0f7f5)"
