@@ -125,6 +125,17 @@
       "home": "SovereignWebsite/Site__Agent__UX dev, site/factory/dinis-cruz/cl-2/crm-ux/ (key 37b5ccb, area d2f1d92, compact hook 83d892f as that repository's first keeper; pointer in this repository f42bf2e; all signed by its key, hook read, checked 01:19 UTC 8 Dec)",
       "previous_session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi (gen 1, recycled ~320k at its word, archived by me 02:19 UTC 8 Dec; Dinis typed and uploaded nothing there)",
       "key": "Site__Agent__UX a3da622 (gen 2: sha256:41217beba245c863, signing sha256:3a46d8f4d061c7e2), swapped in by gen 1"
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu.day2@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBcy9sg3SWH5FszvSR",
+      "role": "Black Hat Europe 2026 day 2 for Dinis (sessions, people, drafts he sends himself); day 1's agent keeps only day 1's follow-up",
+      "start_prompt": "start-prompts/cl-2.crm.blackhat-eu.day2.md (c991f1b)",
+      "started": "2026-12-09T10:27Z",
+      "started_by": "cl-2.crm.conductor gen 9",
+      "basis": "Dinis Cruz, b.maestro gen 14's session, event 7a1344b7, 10:26:22 UTC 9 Dec (checked with get_event)",
+      "home": "SovereignWebsite/Site__Agent__CRM site/factory/dinis-cruz/cl-2/blackhat-eu-day2/"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
@@ -143,7 +154,7 @@
     }
   ],
   "recycle": "♻️ and hand-over at the top of restart.md at 380k tokens (Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0))",
-  "updated": "2026-12-09T09:32:00Z",
+  "updated": "2026-12-09T10:28:00Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
