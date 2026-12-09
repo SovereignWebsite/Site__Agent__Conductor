@@ -2,8 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 5 (9 Dec, gen 3)
+Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 7 (9 Dec, gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:10Z (gen 3)
+- cl-2.services.catalog gen 1 checked by clone: key 37db5e3 (key file only) and area fcdb693 verify against its key (signing sha256:1eb595a39eb7448a). Named F-0031's maker on the board (Site__Factory a951260); I stay conductor and keep the claim.
+- Infra gen 2 made SovereignWebsite/Site__Services__Catalog and Site__Agent__Catalog (IaC db2765a, as b.maestro gen 14 reports; both seen by git ls-remote). Both public by the pipeline default; Dinis asked whether they stay so; nothing private in them until he answers. Told the catalogue agent to move in.
+- Compact hook on Site__Agent__Conductor dev (887a236, via infra on Dinis's word). The licence issuer gen 7 is inactive; asked b.maestro which session issues now.
 
 ## 2026-12-09 16:04Z (gen 3)
 - Started cl-2.services.catalog@dinis gen 1, my child: https://claude.ai/code/session_01Kw9UwBqA8F9Z8tPxkhMEyE (source Site__Agent__Conductor dev). Basis: Dinis in b.maestro gen 14's session, 16:04 UTC, relayed verbatim: "Can you start the agent so I can start talking to it? The services catalog one." Temporary area site/factory/dinis-cruz/cl-2/catalog/ until infra makes its two repositories; it compacts rather than recycles (Dinis works with it). F-0031 to be handed to it on the board once its key is in place.
