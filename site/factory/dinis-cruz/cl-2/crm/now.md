@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 14:57 UTC: llm-dev gen 7 started, gen 6 archived
+
+- llm-dev gen 7 started 14:55, session_01Kw9UwFbR1N2GaGbnFD4YEg (prompt ddd647b); told to do R38-2b first (Site__Agent__LLM 8ea6ffb: crm.security R38-2a-1 from df418bc, R38-2a PASS; ux gen 5's six points from UX 86f9f2e, W3 waits on Dinis), then R38-3; plan before code.
+- Swap Site__Agent__LLM 5c847ad checked by clone (signed by gen 6's retired key; key names gen 7's session, sha256:1e8a5774080ff84e). Gen 6 archived by me 14:57, closed 12.02 USD, 369,510 tokens (get_session at archive). Rows to b.maestro.
+
 ## 9 Dec 2026, 14:55 UTC: llm-dev gen 7 for R38-3
 
 - llm-dev gen 6 handed over at 308,724 tokens, 8.96 USD (Site__Agent__LLM dc060a5), ahead of 350k; R38-2a 016e1d3 fixes qa's Q11 to Q15 (455/455), with qa, crm.security and ux. Starting gen 7 (prompt start-prompts/cl-2.crm.llm-dev.gen7.md) for R38-3 onward; quote 5 to 20 USD per working session, no paid tools. Spend line refreshed before the start (accountant C4).
