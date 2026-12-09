@@ -18,6 +18,7 @@ Spend from get_session, read 09:32 UTC 9 Dec (running or idle sessions): blackha
 - Dinis, verbatim, typed in b.maestro gen 14's session, event 7a1344b7, 10:26:22 UTC (checked by me with get_event; relayed by b.maestro 10:26): "Next can you create a new agent for day 2 of the bh event? So that the of from yesterday can be focused on the follow up of those contacts from yesterday".
 - 10:27: cl-2.crm.blackhat-eu.day2 gen 1 started, session_01Kw9UwBcy9sg3SWH5FszvSR (prompt c991f1b; home Site__Agent__CRM, area blackhat-eu-day2/). Quote 10 to 30 USD for onboarding, licence and first pass (crm.ios gen 1 8.48 USD at 302k; day 1's agent 38.75 over a long day); no paid tools. Day 2 vault only on Dinis's yes in its session. Row to b.maestro.
 - blackhat-eu gen 3 told its narrowed lane (day 1 follow-up only) with his words; past 380k, no recycle while Dinis works there; its successor keeps the follow-up lane.
+- 10:29: Dinis, verbatim, in b.maestro's session (relayed 10:29): "The IOs CRM doesn't need access to the GitHub repo , since they are now communicating via vaults". Push access to voicedebrief withdrawn by b.maestro (infra, cl-1); crm.ios told.
 
 ## 9 Dec 2026, 09:29 UTC: gen 9 took over
 
