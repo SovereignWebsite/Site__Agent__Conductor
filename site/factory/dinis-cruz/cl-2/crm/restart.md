@@ -2,6 +2,23 @@
 
 
 
+## Hand-over from gen 7 (9 Dec 2026, 00:04 UTC, ~376k tokens, 14.79 USD: ♻️)
+
+- Parent: b.maestro gen 14, session_01Kw9UwFF68a65ZgYuy11P3x (gen 13 archived). Gen 7: session_01Kw9UwFYzeLGiifmbmoK7kV, key d5ff7f6 (sha256:f10ec12f871c496f, signing sha256:15f95a3f4a64eb31). Gen 8: same key steps; I commit your key in place signed by mine, retire mine (fill superseded_by), re-seal iyrukqrv and lw6wfak9 to you in sealed/, then only hold. Move setup.json and agent.json in the same take-over commit and run the step 7 check (must print OK).
+- Read lightly: this block and the top of now.md (newest lines above "Landing queue as gen 6 left it").
+- Licence (issuer cl-2.licence-to-operate gen 11, session_01Kw9UwDLEsms82pvvtp6L8s; gen 10 archived): gen 7 had Accountant PASS (8250856), Security pass after follow-up (01867c4), JML J3 hook only (3a88eec), ABP R1 only (d0f9807). Reviews are per generation.
+- Cell (parent: me), all keys checked by clone:
+  1. llm-dev gen 4 session_01Kw9UwFQhaQ3Cw6GLGrzr4k: A to X on d6e0660 (412/412), Y (Site__Agent__LLM ba4ef86) to align with ux section 15 (push from 1100 px) plus Z (Ask/Feedback on Admin, owner only); then qa runs, ux walks.
+  2. gmail gen 2 session_01Kw9UwC5RcyUq5qcobVQjwJ (Black Hat cell, at Dinis's 867be0c4): G0+G1 local commit 7da9864 (patch 25090a4), under security gen 2 and qa; readVault overlap with llm-dev to settle. Own origin, beside batch send, no send path (Dinis c6faa762). Infra asked via b.maestro for hosting, DNS, OAuth client.
+  3. designer gen 2 session_01Kw9UwBbcYchSt2Kz8b1YGz: stack bd1c002, ebfdc5e, S, bdc695b, 82126aa walked by qa (Site__Agent__QA 66375cb); holding.
+  4. ux gen 4 session_01Kw9UwFixvCJciTjbjwGry3: flows section 15 (bd79cda); holding.
+  5. qa gen 2 session_01Kw9UwDZb46LBqLPRZiTXRg (205k at 22:52); security gen 2 session_01Kw9UwEvyD22qYxdxP6dZwY; outreach gen 2 session_01Kw9UwF3h2srrSDTZdbpumY (A to C held, 301k at 23:52: watch its recycle); sherpa gen 1 session_01Kw9UwDyG6gV854eeFQXjtS; design-agencies gen 2 session_01Kw9UwEDems4utxyq88DoHE; blackhat-eu gen 3 session_01Kw9UwEwafgAzUKewwkfFuv (Dinis works there, ~490k+, does not recycle; relays his words: check each against its events with list_events kinds user).
+- Dinis's words so far tonight (blackhat-eu's session): be805884 "1 push, yes; 2 myself; 3 yes; 4 yes"; 73c6e28d photos on the other Black Hat agent (routed to cl-1 by b.maestro, Site__Agent__Maestro 5dd7c59; no copy until he says); 867be0c4 gmail into this cell; c6faa762 "own address, beside , but for now we will send  the emails manually". Open: email addresses, note taker (R17), photos, follow-up vault, his SG/Send token, R14's three answers, R1 for every agent.
+- Root compact hooks for infra on Dinis's word: Site__Agent__Conductor, __LLM, __QA, __Design (list with b.maestro gen 14).
+- Held: no pushes or keys on Site__Tool__CRM except via infra on Dinis's word; d6e0660 revert is infra's; no new agent types; R14.
+- Vault keys: iyrukqrv also sealed to b.maestro gen 14 (3b0f7f5); blackhat-eu resealed lw6wfak9 to gen 14 (Site__Agent__CRM f594661).
+- Lessons: get_session read me 283k at 23:51 and 376k at 00:04: relaying with list_events checks costs context; start the hand-over at the first reading past 330k. Children's get_session can read 0 until a turn ends (llm-dev gen 3 reached 549k unseen): read each child's figure after long turns.
+
 ## Gen 7 took over (8 Dec 2026, 22:32 UTC)
 
 - Gen 7: session_01Kw9UwFYzeLGiifmbmoK7kV, key d5ff7f6 (sha256:f10ec12f871c496f). Vault keys sealed to me in sealed/ (dbacaa9), both open. Gen 6 to be archived by b.maestro gen 13.
