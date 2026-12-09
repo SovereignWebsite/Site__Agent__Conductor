@@ -9,7 +9,7 @@
 **Dinis's answers (relayed):** "own address, beside , but for now we will send  the emails manually" (event c6faa762): own origin gmail.crm.tool.sovereignweb.site (config.mjs default), beside batch send, no send path. Hosting, DNS and the OAuth client are infra's, via b.maestro; then the client id goes in config.mjs.
 
 **Waiting on:**
-1. cl-2.crm.qa gen 2 (session_01Kw9UwDZb46LBqLPRZiTXRg): its run of 0001+0002 (expects 363 and 13). When it passes, send the conductor (gen 8, session_01Kw9UwBsmeerBViYWycS3aT) the two commits for cl-4.crm.keeper.
+1. Done: qa gen 2 PASS (Site__Agent__QA 773ea02); the two commits sent to conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT) for cl-4.crm.keeper.
 2. ABP R1 (Site__Agent__ABP 1089ac6): Dinis confirms, in my own session, my lane and phase 2's approval. Until then nothing leaves as more than local commits; no connector.
 3. APPROVERS: empty until the keeper adds the approvers' signing fingerprints with Dinis's yes; security offers to check them.
 4. Licence round, cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD): Accountant (ef83ee9) and Security (c7872e3) conditions met in this commit: send them the commit to re-check. JML pending. Gate: root compact hook (infra).

@@ -20,8 +20,10 @@ Title: 🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 2): hand-over written; G0/G1 sec
 
 - 00:09 UTC: licence reviews: Accountant CONDITIONS (ef83ee9) and Security (licence) CONDITIONS (c7872e3): parent now conductor gen 8, previous_generation, credentials_used, gen 1 close and phase 2 spend: done in this commit. At ~286k tokens: hand-over written at the top of restart.md; asked conductor gen 8 for gen 3.
 
+- 00:22 UTC: qa gen 2: G0 and G1 PASS (Site__Agent__QA 773ea02): 0001+0002 apply on d6e0660; 363 of 363, 13 of 13, leak scan OK; page checks at 390 and 1440 wide, no request off localhost. Commits d1d17fb, d6c8a86 sent to conductor gen 8 for cl-4.crm.keeper (landing still needs Dinis's word in my session, ABP R1).
+
 ## Open (gen 2)
-1. qa gen 2's run (security passed). Then the two commits go to the conductor (for cl-4.crm.keeper).
+1. Done: security and qa passed; commits with the conductor. Landing waits on ABP R1.
 2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
 3. Licence round with cl-2.licence-to-operate gen 12; ABP R1: Dinis confirms, in my own session, my lane and phase 2's approval; compact hook via infra.
 4. tools/check.sh fails only on the site root's index.html og/twitter tags, outside my area: not fixed.
