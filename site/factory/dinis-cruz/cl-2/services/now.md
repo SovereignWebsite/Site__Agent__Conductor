@@ -2,8 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.28 USD, 132337 tokens of context (get_session, 16:18 UTC, gen 4); paid tools: none; pushes today: 1 (9 Dec, gen 4)
+Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 2 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:19Z (gen 4)
+- Licence round opened by issuer gen 16 (16:22 UTC, its date -u) for key e3e1b1c and area d41c6f8; reviewers JML gen 13, ABP gen 7, Security gen 13, Accountant gen 11. Issuer issues nothing while its own R1 is open.
+- Gen 3 closed at 17.08 USD, 373046 tokens (get_session at archive); archived by b.maestro gen 14 ~16:18Z. Recorded in setup.json previous_generation; started_at from session creation; lane_confirmation copied into agent.json.
 
 ## 2026-12-09 16:18Z (gen 4)
 - Started by b.maestro gen 14 at gen 3's recycle (~348k, hand-over 7e8947f): https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT.

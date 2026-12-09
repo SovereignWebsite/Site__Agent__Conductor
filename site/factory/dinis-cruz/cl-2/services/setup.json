@@ -9,7 +9,7 @@
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
     "note": "gen 3's recycle at ~348k (restart.md hand-over, 7e8947f)"
   },
-  "started_at": "2026-12-09T16:16Z",
+  "started_at": "2026-12-09T16:16:21Z (session creation, get_session)",
   "basis": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "where": "this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32",
@@ -121,11 +121,14 @@
   "previous_generation": {
     "generation": 3,
     "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
-    "archived_by": "b.maestro gen 14, once gen 4 checks in"
+    "close": "17.08 USD, 373046 tokens of context at archive (get_session, read 16:19 UTC; archived by b.maestro gen 14 ~16:18Z)",
+    "handover": "restart.md 7e8947f",
+    "archived_by": "b.maestro gen 14, 2026-12-09 ~16:18Z, after checking key swap e3e1b1c by clone"
   },
   "compact_hook": {
     "settings": ".claude/settings.json (matcher compact)",
     "script": "tools/after-compact.sh",
     "commit": "887a236"
-  }
+  },
+  "key_swap": "e3e1b1c: key files only (site/keys/cl-2.services.conductor.json and site/keys/retired/cl-2.services.conductor-gen3.json), signed by gen 3"
 }
