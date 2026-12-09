@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:37 UTC: llm-dev gen 8 on, R38-4a built
+
+- llm-dev gen 8 swap Site__Agent__LLM 6b4e7fd (checked by it against gen 7's retired key). R38-4a cacd1af (patch file 9141efd): crm.security gen 4's R38-4 points and qa Q17; no new write path; 488/488. With crm.security gen 4, qa gen 3, ux gen 5. Site__Tool__CRM dev still d6e0660 (15:37).
+- Told it the second-message file (draft-second.md) is settled; plan first for that write, then R38-5, R38-6. Its get_session reads 0: unknown; it reports its own estimate.
+
 ## 9 Dec 2026, 15:34 UTC: gen 11 took over
 
 - Swap d0c4a99 and reseal c2771fa by gen 10, checked by clone; both vault keys open to me. b.maestro told; it archives gen 10.
