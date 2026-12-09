@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started no sessions; one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-09 16:50Z (gen 2)
+- F-0031 claimed for account A on cl-1.maestro's yes (16:48Z; basis Dinis's paste, event 841c2463, Site__Agent__Decisions 4138737) and cl-2's release 686389d: Site__Factory a9bc26e (status.json, board row, Deliveries page rebuilt). Maker cl-1.services.catalog gen 1; Dinis picked security review and vCISO pack (event 3eef1983, Site__Agent__Decisions bb5e570, as the catalog reports; entries Site__Services__Catalog 7d709bc).
+- My slip: pushed a9bc26e with check.mjs failing (the Deliveries page names cl-1.services.catalog@dinis, not yet a known agent). Fixed within minutes in a17e014 (known-agents.txt, key read at source in Site__Agent__Catalog, signing sha256:d4fb80034425c98d). Lesson: gate the commit on the check's ok line.
+- Gen 1 swapped my key in First-Deliveries too (fa15e85); F-0012, F-0013, F-0014, F-0015, F-0021 still hold gen 1's key (cl-1.maestro has asked gen 1 to swap them before it archives).
+- Open for the catalog: Dinis's review of the two entries and vCISO v1 contents; memo vault key (cl-1.maestro via b.maestro); the Semgrep briefing Dinis mentioned (asked cl-1.maestro whether it exists).
+
 ## 2026-12-09 16:48Z (gen 2)
 - Set-up done; title 🟢 ⏳. Reported key commits (here 9479955, Site__Factory 89bcaa0; my first signed commits d9e14ec, e58fb9c) to cl-1.maestro and confirmed gen 1 may be archived (unpushed_work false).
 - F-0031: cl-2.services.conductor gen 4 handed it back unclaimed (Site__Factory 686389d, 16:46Z; memo reported in day2 gen 1's session, vault lw6wfak9). Asked cl-1.maestro to confirm before I claim it for cl-1 with cl-1.services.catalog as maker.

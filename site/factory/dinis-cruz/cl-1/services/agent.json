@@ -23,7 +23,7 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": "SovereignWeb-Site/Site__Factory dev: push attached 13:27Z 7 Dec (key 24304e6, F-0025 9a46cd0)",
+    "work": "SovereignWeb-Site/Site__Factory dev: push attached in gen 2 (key 89bcaa0)",
     "delivery": "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries dev (push attached 14:43Z; key 63f28b0)",
     "pages_workflows": "pages.yml added (with my key) to Site__Delivery__F-0012, F-0013, F-0014, F-0015, F-0021 on 8 Dec"
   },
@@ -45,6 +45,14 @@
       "title": "Yours to keep (film, Sovereign-Creation cell)",
       "phase": "1 Asked",
       "blocked_on": "delivery repository from cl-1.infra"
+    },
+    {
+      "id": "F-0031",
+      "title": "Services catalogue",
+      "phase": "1 Asked",
+      "conductor": "cl-1.services.conductor",
+      "maker": "cl-1.services.catalog gen 1",
+      "claimed": "Site__Factory a9bc26e"
     }
   ],
   "team": [
@@ -81,12 +89,12 @@
       "since": "2026-12-08T18:39Z"
     },
     {
-      "what": "F-0031: cl-2 handed it back unclaimed (Site__Factory 686389d); claim for cl-1 only on cl-1.maestro's confirmation",
-      "who": "cl-1.maestro@dinis gen 2",
-      "since": "2026-12-09T16:48Z"
+      "what": "F-0031: Dinis's review of the security review and vCISO pack entries (Site__Services__Catalog 7d709bc) and his vCISO v1 contents; memo vault lw6wfak9 key sealed to cl-1.services.catalog (cl-1.maestro via b.maestro); Semgrep briefing Dinis mentioned in the catalog's session (asked cl-1.maestro)",
+      "who": "Dinis via cl-1.decisions; cl-1.maestro",
+      "since": "2026-12-09T16:50Z"
     }
   ],
-  "updated": "2026-12-09T16:48Z",
+  "updated": "2026-12-09T16:50Z",
   "previous_generations": [
     {
       "generation": 1,

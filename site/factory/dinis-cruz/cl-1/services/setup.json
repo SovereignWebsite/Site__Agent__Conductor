@@ -33,7 +33,7 @@
       "repo": "SovereignWeb-Site/Site__Factory",
       "branch": "dev",
       "role": "requests, board, deliveries",
-      "access": "push: to attach in gen 2 when first needed (add_repo push)",
+      "access": "push (attached in gen 2, 16:49Z 9 Dec)",
       "push_needed": true,
       "key_commit": "89bcaa0 (gen 1 swap, signed by its key)"
     },
@@ -103,7 +103,7 @@
       "state": "started 2026-12-09T16:31Z; licence round to come"
     }
   ],
-  "updated_at": "2026-12-09T16:48Z",
+  "updated_at": "2026-12-09T16:50Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
     "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)"
