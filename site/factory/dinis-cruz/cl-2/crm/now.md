@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:53 UTC: R38-5 and R38-6 plans
+
+- R38-5 (L3 articles to contacts, S3) agreed: articles grouped by checked link; a why: front matter line; "Articles at this event" page; ticks through the R38-4 write only. No newsroom record shape (none known; b.maestro's lane); no bulk skip for now.
+- R38-6 (L4 materials requests, S4) agreed in principle: one request file crm/materials/<event>/<slug>/<id>.json and a cancel delete; built after crm.security gen 4 rules on both. Reader: this cell's designer agent (successor started when a first real request exists); delivery marker <id>.delivered.json. llm-dev estimate ~210k.
+
 ## 9 Dec 2026, 15:52 UTC: day 2 closed; day 3 keeper and a catalogue ask
 
 - blackhat-eu.day2 gen 1: Dinis closed day 2 at 15:49 (its relay); wrap in lw6wfak9 days/2026-12-09/wrap.md, nothing sent; area Site__Agent__CRM 14157c5; 40.15 USD (15:51). Asks: a day 3 keeper (Thu 10 Dec, days/2026-12-10/), and for b.maestro a packaged-services catalogue (cells sold as repos, vCISO and vCTO first), an article series on how we use Claude Code, a backup plan. Asked for event uuids to read Dinis's words with get_event before acting or passing on; day 3 keeper to start Thursday morning from day2's start note.
