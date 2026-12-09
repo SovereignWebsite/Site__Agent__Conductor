@@ -1,25 +1,24 @@
 {
   "agent": "cl-1.services.conductor@dinis",
   "name": "cl-1.services.conductor",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its Site__Delivery__F-NNNN__<Name> repositories",
   "role": "Account A counterpart of cl-4.services.conductor and cl-3.services.conductor: conducts account A's Factory requests (first: F-0025) and is the Factory route for account A's agents.",
-  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
-  "started": "2026-12-07T13:24Z",
+  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+  "started": "2026-12-09T16:45Z",
   "started_by": {
     "agent": "cl-1.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
-    "basis": "Dinis Cruz in cl-1.maestro's session, 7 Dec 2026: \"yes start cl-1.infra and cl-1.services.conductor\""
+    "basis": "Dinis Cruz allowed cl-1.maestro to recycle its agents itself (8 Dec: \"you can do that yourself\"); gen 1 recycled at 404k (restart.md, 2eaa5e4)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
   "key": {
     "file": "site/keys/cl-1.services.conductor.json",
-    "commit": "c8497e2",
-    "signing_fingerprint": "sha256:60f918706e428640",
-    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (24304e6)",
+    "commit": "9479955 (published in place by gen 1, signed by its key)",
+    "signing_fingerprint": "sha256:9178e3c25c0e7062",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -59,7 +58,7 @@
       "state": "onboarding; licence round to come"
     }
   ],
-  "state": "recycling: hand-over in restart.md, gen 2 asked of cl-1.maestro",
+  "state": "onboarding (gen 2): key swap with gen 1, then carry gen 1's open items",
   "waiting_on": [
     {
       "what": "F-0025: the recording or a transcript (the video page is behind a Cloudflare bot check); may the speakers be named; form; what may be published, and when",
@@ -68,18 +67,18 @@
     },
     {
       "what": "licence round: JML passed (Site__Agent__JML 1cdccd7); ABP and security-accountant reviews by reference, routed by cl-1.maestro",
-      "who": "cl-1.licence-to-operate@dinis",
+      "who": "cl-1.licence-to-operate@dinis gen 3",
       "since": "2026-12-07T13:29Z"
     },
     {
       "what": "F-0029: recording upload; yes to starting the delivery agent (decision request 2026-12-08__start-f-0029-delivery-agent)",
-      "who": "Dinis via cl-8.decisions",
+      "who": "Dinis via cl-1.decisions",
       "since": "2026-12-08T17:08Z"
     },
     {
       "what": "F-0030 delivery repository Site__Delivery__F-0030__Yours-To-Keep",
-      "who": "cl-1.infra gen 2 (gen 1 handing over; queued as item 4, Site__Agent__Infra ae8fa1b); asked cl-1.maestro whether gen 2 runs",
-      "since": "2026-12-08T18:33Z"
+      "who": "Dinis's yes in cl-1.infra gen 2's session (Site__Agent__Infra 4164087; cl-1.decisions 15ce9fb)",
+      "since": "2026-12-08T18:39Z"
     },
     {
       "what": "F-0031 claim and maker moved from account B to cl-1.services.conductor / cl-1.services.catalog; where Dinis's catalogue memo is",
@@ -87,5 +86,12 @@
       "since": "2026-12-09T16:35Z"
     }
   ],
-  "updated": "2026-12-09T16:50Z"
+  "updated": "2026-12-09T16:46Z",
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+      "signing_fingerprint": "sha256:60f918706e428640"
+    }
+  ]
 }

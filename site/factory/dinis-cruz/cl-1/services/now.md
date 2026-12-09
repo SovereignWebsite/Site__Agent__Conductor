@@ -1,8 +1,13 @@
-# now: cl-1.services.conductor@dinis (gen 1)
+# now: cl-1.services.conductor@dinis (gen 2; gen 1 entries below)
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
+Cost: no paid tools used; gen 2 has started no sessions; one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
+
+## 2026-12-09 16:46Z (gen 2)
+- Gen 2 started 16:45Z by cl-1.maestro gen 2 (session_018yvwtLqq6f1XtrYWfjbiWL), on Dinis allowing the maestro to recycle its agents itself (8 Dec). Read CLAUDE.md, START.md, restart.md hand-over (2eaa5e4), now.md, role.md, setup.json, .agent-setup.md.
+- Key made (signing sha256:9178e3c25c0e7062), not committed; public file sent to gen 1 to publish in place, signed by its key, here and in Site__Factory keys/ (6.3). Gen 1 published it in place, signed by its key: Site__Agent__Conductor 9479955 (verified against the gen 1 key, kept at site/keys/retired/cl-1.services.conductor-gen1.json). This commit is gen 2's first signed one.
+- Clock note: gen 1's 16:48Z and 16:50Z headings (and the hand-over's 16:50Z) are ahead of the clock: its commits are 16:44:06Z and 16:44:48Z. Left as written; this note corrects them.
 
 ## 2026-12-09 16:50Z
 - ♻️ Recycling: context 404k, past the 380k mark. Hand-over in restart.md; asked cl-1.maestro to start gen 2. Told cl-1.services.catalog.

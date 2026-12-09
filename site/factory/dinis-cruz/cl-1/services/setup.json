@@ -1,8 +1,8 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-1.services.conductor@dinis",
-  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
-  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+  "generation": 2,
   "account": "cl-1 (account A)",
   "model": "opus",
   "parent": {
@@ -10,9 +10,10 @@
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
   },
   "basis": {
-    "words": "yes start cl-1.infra and cl-1.services.conductor",
-    "where": "cl-1.maestro@dinis gen 2's session",
-    "when": "2026-12-07, before 13:24 UTC"
+    "words": "you can do that yourself",
+    "where": "cl-1.maestro@dinis gen 2's session (Dinis allowing the maestro to recycle its agents itself)",
+    "when": "2026-12-08",
+    "note": "gen 1 was started on \"yes start cl-1.infra and cl-1.services.conductor\" (7 Dec, before 13:24 UTC, same session)"
   },
   "lane": "Account A conductor for the Factory: account A's requests (F-0025 first) and the Factory route for account A's agents (cl-1.productions.sovereign-creation's film).",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -25,25 +26,24 @@
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-1/services/",
     "access": "push (session source)",
-    "key_commit": "c8497e2"
+    "key_commit": "9479955"
   },
   "working_repositories": [
     {
       "repo": "SovereignWeb-Site/Site__Factory",
       "branch": "dev",
       "role": "requests, board, deliveries",
-      "access": "push (attached 13:27Z 7 Dec)",
+      "access": "push: to attach in gen 2 when first needed (add_repo push)",
       "push_needed": true,
-      "key_commit": "24304e6",
-      "checked": "2026-12-07T13:32Z (pushes b2a2a35 signed with trailers)"
+      "key_commit": "Site__Factory: check gen 1's swap"
     },
     {
       "repo": "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
       "branch": "dev",
       "role": "the first mini deliveries combined (F-0002, F-0003, F-0011)",
-      "access": "push (attached 14:43Z 7 Dec)",
+      "access": "push: to attach in gen 2 when first needed (add_repo push)",
       "push_needed": true,
-      "key_commit": "63f28b0"
+      "key_commit": "9479955"
     }
   ],
   "planned_repositories": [
@@ -54,9 +54,10 @@
   ],
   "key": {
     "file": "site/keys/cl-1.services.conductor.json",
-    "commit": "c8497e2",
-    "signing_fingerprint": "sha256:60f918706e428640",
-    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (24304e6)",
+    "commit": "9479955 (published in place by gen 1, signed by its key; gen 1 key kept at site/keys/retired/cl-1.services.conductor-gen1.json)",
+    "fingerprint": "sha256:aa543a12553ce45f",
+    "signing_fingerprint": "sha256:9178e3c25c0e7062",
+    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (pending, gen 1)",
     "note": "A session key: it ends with this session."
   },
   "wake": "none of its own; woken by Dinis or messages",
@@ -66,20 +67,14 @@
     "paid_tools": "none",
     "quote_rule": "no paid run and no new session without a quote and Dinis's yes in this session"
   },
-  "blockers": [
-    {
-      "what": "F-0025: the recording or a transcript (the video page is behind a Cloudflare bot check); may the speakers be named; form; public or private",
-      "who": "Dinis",
-      "since": "2026-12-07T13:30Z"
-    }
-  ],
+  "blockers": [],
   "licence": {
     "state": "round open (cl-1.licence-to-operate, 13:29Z 7 Dec); JML by cl-1.jml; ABP and security-accountant by reference, routed by cl-1.maestro",
     "round_table": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/now.md",
     "jml": "pass (Site__Agent__JML 1cdccd7, re-check of 81f6d37)"
   },
-  "started_at": "2026-12-07T13:24Z",
-  "title": "🟢 ⏳ 🏭 cl-1.services.conductor@dinis (gen 1)",
+  "started_at": "2026-12-09T16:45Z",
+  "title": "🟣 ▶️ 🏭 cl-1.services.conductor@dinis (gen 2)",
   "recycle": {
     "mark": 380000,
     "recycle_by": 380000,
@@ -108,8 +103,18 @@
       "state": "started 2026-12-09T16:31Z; licence round to come"
     }
   ],
-  "updated_at": "2026-12-09T16:48Z",
+  "updated_at": "2026-12-09T16:46Z",
   "start_prompt": {
-    "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md"
-  }
+    "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
+    "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)"
+  },
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+      "started": "2026-12-07T13:24Z",
+      "recycled": "2026-12-09T16:44Z at 404k",
+      "signing_fingerprint": "sha256:60f918706e428640"
+    }
+  ]
 }
