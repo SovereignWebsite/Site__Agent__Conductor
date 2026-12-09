@@ -10,7 +10,7 @@
 
 **Waiting on:**
 1. Done: qa gen 2 PASS (Site__Agent__QA 773ea02); the two commits sent to conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT) for cl-4.crm.keeper.
-2. ABP R1 (Site__Agent__ABP 1089ac6): Dinis confirms, in my own session, my lane and phase 2's approval. Until then nothing leaves as more than local commits; no connector.
+2. ABP R1 met: Dinis Cruz, in my own session (session_01Kw9UwC5RcyUq5qcobVQjwJ), 09:13:34 UTC 9 Dec 2026, event 91b4ca3e: "Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved."
 3. APPROVERS: empty until the keeper adds the approvers' signing fingerprints with Dinis's yes; security offers to check them.
 4. Licence round, cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD): Accountant (ef83ee9) and Security (c7872e3) conditions met in this commit: send them the commit to re-check. JML pending. Gate: root compact hook (infra).
 

@@ -1,6 +1,6 @@
 # cl-2.crm.gmail@dinis: now
 
-Title: 🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 2): hand-over written; G0/G1 security PASS, qa running; needs Dinis's lane line
+Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): lane and phase 2 confirmed by Dinis; G0/G1 with the conductor
 
 ## Gen 2 (from 23:54 UTC 8 Dec 2026)
 - 23:54 started (start prompt 28e3a14). Key made; swap signed by gen 1 (bc07592), checked by clone; area moved to gen 2 (2ebea57).
@@ -22,9 +22,11 @@ Title: 🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 2): hand-over written; G0/G1 sec
 
 - 00:22 UTC: qa gen 2: G0 and G1 PASS (Site__Agent__QA 773ea02): 0001+0002 apply on d6e0660; 363 of 363, 13 of 13, leak scan OK; page checks at 390 and 1440 wide, no request off localhost. Commits d1d17fb, d6c8a86 sent to conductor gen 8 for cl-4.crm.keeper (landing still needs Dinis's word in my session, ABP R1).
 
+- 09:13 UTC: ABP R1 met. Dinis Cruz, in my own session (session_01Kw9UwC5RcyUq5qcobVQjwJ), 09:13:34 UTC 9 Dec 2026, event 91b4ca3e, in answer to my two asks (my lane: Gmail in the CRM tool, an Add to Gmail page on its own address, signed patches to the keeper via my conductor, never calling Gmail or any connector myself; and phase 2, G0 and G1, 15 to 35 USD): "Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved.". Told ABP gen 5, licence gen 12 and conductor gen 8.
+
 ## Open (gen 2)
 1. Done: security and qa passed; commits with the conductor. Landing waits on ABP R1.
-2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
+2. Lane and phase 2 confirmed by Dinis here (09:13:34 UTC, 91b4ca3e). Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
 3. Licence round with cl-2.licence-to-operate gen 12; ABP R1: Dinis confirms, in my own session, my lane and phase 2's approval; compact hook via infra.
 4. tools/check.sh fails only on the site root's index.html og/twitter tags, outside my area: not fixed.
 

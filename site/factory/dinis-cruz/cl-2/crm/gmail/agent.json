@@ -36,17 +36,12 @@
   },
   "phase": "2: G0 Connect and G1 Add to Gmail, as signed local patches on Site__Tool__CRM dev (quote 15 to 35 USD)",
   "plan": "plan.md",
-  "state": "🟢 gen 2: key swapped (bc07592); G0 and G1 built as a local signed patch; to security gen 2 and qa gen 2 for review",
+  "state": "🟢 gen 2: lane and phase 2 confirmed by Dinis in this session (91b4ca3e); G0/G1 (d1d17fb, d6c8a86) security and qa PASS, with the conductor for cl-4.crm.keeper",
   "waiting_on": [
     {
       "what": "review of G0 and G1",
       "who": "cl-2.crm.security gen 2 and cl-2.crm.qa gen 2",
       "since": "2026-12-09T00:02:35Z"
-    },
-    {
-      "what": "the Gmail page's home (own origin or CRM origin) and the OAuth client id; drafts beside or instead of batch send",
-      "who": "Dinis Cruz",
-      "since": "2026-12-08T03:41:04Z"
     },
     {
       "what": "licence round for gen 2",
@@ -62,12 +57,20 @@
     "model": "not named in pushed files: read it from get_session"
   },
   "recycle": "hand-over in restart.md near 350k (start prompt); if Dinis works with me, let compaction happen and reload from this area",
-  "updated": "2026-12-09T00:09:51Z",
+  "updated": "2026-12-09T09:13:58Z",
   "previous_generation": {
     "generation": 1,
     "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
     "hand_over": "restart.md (afac948)",
     "retired_key": "site/keys/retired/cl-2.crm.gmail-gen1.json",
     "closed": "archived by cl-2.crm.conductor gen 7, ~00:04 UTC 9 Dec; 15.55 USD, 351,568 tokens (get_session 00:08, read by cl-2.accountant gen 7)"
+  },
+  "confirmed_in_session": {
+    "words": "Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved.",
+    "who": "Dinis Cruz",
+    "where": "session_01Kw9UwC5RcyUq5qcobVQjwJ (this agent's own session)",
+    "when": "2026-12-09T09:13:34Z",
+    "event": "91b4ca3e",
+    "covers": "lane (Gmail in the CRM tool, Add to Gmail page on its own address, signed patches via the conductor, no connector) and phase 2 approval (G0, G1, 15 to 35 USD)"
   }
 }

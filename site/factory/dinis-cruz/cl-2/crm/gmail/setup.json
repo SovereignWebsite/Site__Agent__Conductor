@@ -55,7 +55,7 @@
     "successor": "started by my conductor, cl-2.crm.conductor",
     "with_dinis": "if Dinis works with me, let compaction happen and reload from this area"
   },
-  "updated_at": "2026-12-09T00:10:45Z",
+  "updated_at": "2026-12-09T09:13:58Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files: read it from get_session",
@@ -87,5 +87,13 @@
       "Claude's memory"
     ]
   },
-  "title": "🟡 ♻️ 📧 cl-2.crm.gmail@dinis (gen 2): hand-over written, gen 3 asked; needs Dinis's lane line"
+  "title": "🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): lane and phase 2 confirmed by Dinis; G0/G1 with the conductor",
+  "confirmed_in_session": {
+    "words": "Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved.",
+    "who": "Dinis Cruz",
+    "where": "session_01Kw9UwC5RcyUq5qcobVQjwJ (this agent's own session)",
+    "when": "2026-12-09T09:13:34Z",
+    "event": "91b4ca3e",
+    "covers": "lane (Gmail in the CRM tool, Add to Gmail page on its own address, signed patches via the conductor, no connector) and phase 2 approval (G0, G1, 15 to 35 USD)"
+  }
 }
