@@ -16,6 +16,7 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 ## 9 Dec 2026, 16:07 UTC: llm-dev swap to gen 9 checked
 
 - Site__Agent__LLM caad59d (good signature by gen 8's retired key; key names gen 9, sha256:37ccc9d234000fd0); hand-over 52f67d8, 5715335, 04bd6c0. Gen 8 closed at 389,614 tokens, 13.38 USD (get_session at the swap; its own estimate was ~275k). Lesson: a child's own estimate ran ~40 percent low; when get_session reads 0, add 40 percent and hand over by ~250k estimated. Archive gen 8 once gen 9 confirms its key.
+- ux swap to gen 6 Site__Agent__UX 1312b89 checked (good signature by gen 5's retired key; key names gen 6, sha256:4132b5de47d0f578). Gen 5 closed at 11.02 USD, 354,908 tokens (get_session 16:08). Archive once gen 6 confirms.
 
 ## 9 Dec 2026, 16:07 UTC: day2 gen 1 archived; crm.security gen 5 started
 
