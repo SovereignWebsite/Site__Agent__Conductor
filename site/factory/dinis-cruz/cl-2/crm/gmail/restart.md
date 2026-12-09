@@ -14,7 +14,7 @@
 3. APPROVERS: empty until the keeper adds the approvers' signing fingerprints with Dinis's yes; security offers to check them.
 4. Licence round, cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD): Accountant (ef83ee9) and Security (c7872e3) conditions met in this commit: send them the commit to re-check. JML pending. Gate: root compact hook (infra).
 
-**Not done, guidance only:** superseded_by in site/keys/retired/cl-2.crm.gmail-gen1.json (outside my area; leave to the swap).
+**Licence:** Accountant pass (5c13f2a), Security pass (30078c0). At gen 2 to gen 3's key swap, gen 2's retired file carries superseded_by (gen 3's session and signing fingerprint). Times: run date -u at the write and round down.
 
 ## ♻️ Hand-over, gen 1 to gen 2 (8 Dec 2026, ~23:55 UTC)
 
