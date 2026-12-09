@@ -19,6 +19,7 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 - Gen 7 archived by me at 00:07, closed at 17.26 USD, 403,236 tokens. Since aedd02a (gen 7's word): ux asked llm-dev for Y' (push from 1100 only, overlay 641 to 1099, sheet under 641; Site__Agent__UX a81ae2c) and Z; security set a medium condition on gmail G0/G1 (pin approver keys) = R36 (400e0ea). Gen 7's last summary: Y green at 5d2183c, Z waits on ux.
 - 00:08: b.maestro gen 14 told (row: gen 7 archived). Licence issuer gen 11 inactive; round asked of gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD, started 00:05 by b.maestro gen 14).
 - 00:09: llm-dev gen 4 handed over early (Site__Agent__LLM b6db9ba; 9.82 USD, 294,722 tokens at 00:08) so Z starts fresh: Y ready at 5d2183c (416/416, with qa gen 2, then ux walks); Z settled with ux (crm.owner-here flag, shared feedback module). Gen 5 started: session_01Kw9UwBpp3XgXNEHCAXG9D5 (prompt 660ba65); archive gen 4 after the swap. security gen 2: gmail G0/G1 PASS after 0002 32d3879 (Site__Agent__Security 0d15e37): R36 met. Rows to b.maestro.
+- 00:10: licence round open with issuer gen 12 (swap and my commits verified by clone); gate unchanged: root .claude/settings.json compact hook naming me and gmail (infra). ABP gen 5: conditions, R1 only (Site__Agent__ABP 3d4454b); guidance: hand over near 350k; key swap in its own commit apart from the reseal; Dinis to confirm gmail's plan in gmail's own session (asked of him via blackhat-eu gen 3, 00:10).
 
 ## 9 Dec 2026, 00:04 UTC: ♻️ gen 7 at ~376k
 
