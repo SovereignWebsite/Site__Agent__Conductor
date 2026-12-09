@@ -204,21 +204,26 @@
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
   "licence_to_operate": "Account B's reviewers run the round; I stay 🟣 until licensed unless Dinis says otherwise. Accountant: conditions (Site__Agent__Accountant c8c9ae1), met in this commit.",
-  "state": "🟢 set up; two children working (design studios vault; Black Hat EU vault); hand-over written in restart.md at 315k so nothing is lost",
+  "state": "🟢 gen 11 conducting the CRM cell: R38 patches through review (nothing landed); children llm-dev gen 9, qa gen 3, ux gen 6, crm.security gen 5, blackhat-eu gen 4, blackhat-eu.day2 gen 2; T1 trust risk with Dinis via b.maestro; hand-over prepared in restart.md (~310k)",
   "waiting_on": [
     {
-      "what": "which CRM bugs and flows come first",
-      "who": "Dinis Cruz, in this session",
-      "since": "2026-12-07T14:01Z"
+      "what": "R1 lane yes (or ABP's ruling on \"Yes for all those lanes\")",
+      "who": "Dinis Cruz / ABP gen 7",
+      "since": "2026-12-09T15:32Z"
     },
     {
-      "what": "Licence to Operate round",
-      "who": "account B's reviewers",
-      "since": "2026-12-07T14:01Z"
+      "what": "T1: revert of d6e0660's TRUSTED line or trust caps for blackhat-eu gen 4's key",
+      "who": "Dinis Cruz via b.maestro gen 14 and infra gen 2",
+      "since": "2026-12-09T16:17Z"
+    },
+    {
+      "what": "landing of the R38 stack",
+      "who": "cl-4.crm.keeper via b.maestro gen 14",
+      "since": "2026-12-09T09:12Z"
     }
   ],
   "recycle": "♻️ and hand-over at the top of restart.md at 380k tokens (Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0))",
-  "updated": "2026-12-09T15:28:51Z",
+  "updated": "2026-12-09T16:18:30Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
