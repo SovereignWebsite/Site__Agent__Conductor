@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; gen 2 has started no sessions; one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
 ## 2026-12-09 16:50Z (gen 2)
+- Gen 1 swapped my key into the five delivery repositories too; checked at source on dev, each carries signing sha256:9178e3c25c0e7062: F-0012 d6597e4, F-0013 df2f570, F-0014 ffdd815, F-0015 8588cbe, F-0021 b5938b3 (and First-Deliveries fa15e85). All eight repositories now carry my key; gen 1 pushes nothing more.
+- cl-1.services.catalog has asked Dinis in its session to paste the Semgrep briefing; it holds no key to vault lw6wfak9 and will file Dinis's memo words only from a source copy.
+
+## 2026-12-09 16:50Z (gen 2)
 - F-0031 claimed for account A on cl-1.maestro's yes (16:48Z; basis Dinis's paste, event 841c2463, Site__Agent__Decisions 4138737) and cl-2's release 686389d: Site__Factory a9bc26e (status.json, board row, Deliveries page rebuilt). Maker cl-1.services.catalog gen 1; Dinis picked security review and vCISO pack (event 3eef1983, Site__Agent__Decisions bb5e570, as the catalog reports; entries Site__Services__Catalog 7d709bc).
 - My slip: pushed a9bc26e with check.mjs failing (the Deliveries page names cl-1.services.catalog@dinis, not yet a known agent). Fixed within minutes in a17e014 (known-agents.txt, key read at source in Site__Agent__Catalog, signing sha256:d4fb80034425c98d). Lesson: gate the commit on the check's ok line.
 - Gen 1 swapped my key in First-Deliveries too (fa15e85); F-0012, F-0013, F-0014, F-0015, F-0021 still hold gen 1's key (cl-1.maestro has asked gen 1 to swap them before it archives).
