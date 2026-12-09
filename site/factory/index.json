@@ -92,7 +92,7 @@
         {
           "agent": "cl-2.services.catalog@dinis",
           "account": "cl-2",
-          "project": "Services catalogue (F-0031); temporary area here until its own repositories exist",
+          "project": "Services catalogue (F-0031); moved to SovereignWebsite/Site__Agent__Catalog (this entry is a pointer)",
           "path": "/factory/dinis-cruz/cl-2/catalog/agent.json"
         },
         {
