@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 10.69 USD, 308,679 tokens of context (get_session, 16:12 UTC 9 Dec, gen 11); pushes today by gen 11: 36; paid tools: none. Gen 10 closed at 14.00 USD, 359,224 tokens (archived by b.maestro gen 14, 15:34). Gen 9 closed at 23.74 USD, 445,953 tokens.
+Cost: 15.87 USD, 375,439 tokens of context (get_session, 16:20 UTC 9 Dec, gen 11); pushes today by gen 11: 36; paid tools: none. Gen 10 closed at 14.00 USD, 359,224 tokens (archived by b.maestro gen 14, 15:34). Gen 9 closed at 23.74 USD, 445,953 tokens.
 
 Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen 11: blackhat-eu.day2 gen 1 43.42, llm-dev gen 8 13.91, ux gen 5 11.51, crm.security gen 4 9.95; me 10.69 (308k). Active: day2 gen 2 0.56 (its 16:08 read), ux gen 6 1.30 (its read), llm-dev gen 9 and crm.security gen 5 and blackhat-eu gen 4 just started (llm-dev reads 0), qa gen 3 not re-read, blackhat-eu gen 3 ~580k holding for archive. Dinis relayed spend not a constraint, efficiency is; account B's seven-day limit is high.
 
@@ -12,6 +12,10 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
+
+## 9 Dec 2026, 16:20 UTC: ♻️ gen 11 at 375k; llm-dev gen 10 started
+
+- Hand-over at the top of restart.md. Asked b.maestro gen 14 for gen 12. llm-dev gen 10 session_01Kw9UwFTMa1r9Hoe7QdaJ63 (prompt 7ac2718) at gen 9's recycle (hand-over Site__Agent__LLM 62737b4). ux gen 6 agreed R38-6 words with M1 to M5.
 
 ## 9 Dec 2026, 16:19 UTC: R38-5 qa PASS; R38-6 security PASS; R38-6a built
 
