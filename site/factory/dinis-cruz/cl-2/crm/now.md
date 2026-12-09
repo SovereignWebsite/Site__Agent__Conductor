@@ -13,6 +13,12 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
+## 9 Dec 2026, 16:15 UTC: Site__Tool__CRM dev moved; retired key flag
+
+- blackhat-eu gen 3 flags (checked by clone): infra gen 2 added gen 3's key, now retired (Site__Agent__CRM 22b941d), to Site__Tool__CRM site/keys (dev ca56e69 on d6e0660), then a bot refresh 1e6e293; d6e0660 had a revert held since 8 Dec on crm.security's T1 high. Gen 3's 7ef1330 not on dev. To b.maestro (infra to revert or swap in gen 4's key sha256:7a51f4bbaab2877d), crm.security gen 5 (read against T1), llm-dev gen 9 (check the stack on the new head).
+- blackhat-eu swap 22b941d and reseal 6506400 checked (good signatures by gen 3's retired key); archive gen 3 once gen 4 confirms.
+- Licence gen 11: Accountant PASS (after C1, C2 fixed in ebeddde), Security PASS (d9ee6e4); JML, ABP to report; R1 open. b.maestro: conductors recycle at 380k (compaction is for licence and daily agents only).
+
 ## 9 Dec 2026, 16:12 UTC: crm.security gen 4 archived; my licence round
 
 - crm.security gen 5 confirmed its key (area e4a1e38); gen 4 archived 16:12, closed 9.95 USD, 321,311 tokens (get_session).
