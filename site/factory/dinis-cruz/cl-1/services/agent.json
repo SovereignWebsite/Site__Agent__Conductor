@@ -59,7 +59,7 @@
       "state": "onboarding; licence round to come"
     }
   ],
-  "state": "active (set-up done, JML passed; licence round open: ABP and security-accountant by reference)",
+  "state": "recycling: hand-over in restart.md, gen 2 asked of cl-1.maestro",
   "waiting_on": [
     {
       "what": "F-0025: the recording or a transcript (the video page is behind a Cloudflare bot check); may the speakers be named; form; what may be published, and when",
@@ -87,5 +87,5 @@
       "since": "2026-12-09T16:35Z"
     }
   ],
-  "updated": "2026-12-09T16:48Z"
+  "updated": "2026-12-09T16:50Z"
 }

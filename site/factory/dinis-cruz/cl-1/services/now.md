@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-09 16:50Z
+- ♻️ Recycling: context 404k, past the 380k mark. Hand-over in restart.md; asked cl-1.maestro to start gen 2. Told cl-1.services.catalog.
+
 ## 2026-12-09 16:48Z
 - cl-1.jml's review of cl-1.services.catalog (Site__Agent__JML e611a9e, K4): my start prompt fell short of .agent-setup.md 2.7 and stated two unchecked facts (memo in notes/, account B's agent not started). Patched the prompt to the full template; sent the agent the missing parts; the facts were already corrected with it at 16:33Z. Applied the same rules to myself: title 🟢 ⏳ (set-up done; a licence is not part of set-up, 2.3), recycle 380k, memory line in the 2.7 words, licence questions to cl-1.maestro, 6.4a.
 
