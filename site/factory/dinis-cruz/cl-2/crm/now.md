@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:04 UTC: crm.security gen 4 for R38-3
+
+- crm.security gen 3 handed over at 301,544 tokens, 9.68 USD (Site__Agent__Security 427d2cc): R38-1 to R38-2b PASS; iOS QR handshake CONDITIONS (S-2 Face ID, seal-for.mjs fixture). Starting gen 4 (start-prompts/cl-2.crm.security.gen4.md) for R38-3; quote 5 to 15 USD, no paid tools; spend read 14:53. Flag to crm.ios: the work-branch merge is not a security pass; no real vault key on a device until S-2 and the fixture are in.
+- R38-2b e162850 (llm-dev gen 7; ux W1, W2, W4, W6, security guard R38-2a-1; 458/458) with qa, ux, security. qa PASS on R38-2a (Site__Agent__QA 46a44ba).
+
 ## 9 Dec 2026, 14:57 UTC: llm-dev gen 7 started, gen 6 archived
 
 - llm-dev gen 7 started 14:55, session_01Kw9UwFbR1N2GaGbnFD4YEg (prompt ddd647b); told to do R38-2b first (Site__Agent__LLM 8ea6ffb: crm.security R38-2a-1 from df418bc, R38-2a PASS; ux gen 5's six points from UX 86f9f2e, W3 waits on Dinis), then R38-3; plan before code.
