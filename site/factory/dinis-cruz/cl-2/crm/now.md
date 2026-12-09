@@ -13,6 +13,12 @@ Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blac
 
 
 
+## 9 Dec 2026, 09:10 UTC: cl-2.crm.ios gen 1 (Dinis's word)
+
+- Dinis, verbatim, typed in b.maestro gen 14's session, event 232367ca, 09:08:58 UTC (checked by me with list_events; relayed by b.maestro 09:09): "Yes, can you start our agent? The CL2 CRM. iOS. Because we need it because it's going to be another very powerful way to access the data. And can you also see what cell you need to start And actually, sorry, that should go into the CRM Black Hat. Cell. because this is going to be a continuation of the work that we're doing there."
+- Quote for gen 1 (from this account's figures: llm-dev gens 9.6 to 27 USD, gmail gen 1 15.55): 10 to 30 USD for onboarding, licence and a first plan (no app code); the build gets its own quote in its plan. No paid tools. Spend is not a constraint, efficiency is (Dinis, relayed 03:36 8 Dec).
+- Home Site__Agent__Dev-iOS (area site/factory/dinis-cruz/cl-2/crm-ios/); works on the Black Hat cell and reads Site__Tool__CRM; reuses account A's SGit Vaults iOS (cl-1.ios.sgit, via b.maestro). No source repository yet: it drafts name and layout, b.maestro puts it to Dinis for infra (R14). Prompt start-prompts/cl-2.crm.ios.md.
+
 ## 9 Dec 2026, 00:07 UTC: gen 8 took over
 
 - Gen 8: session_01Kw9UwBsmeerBViYWycS3aT, key 1e3c49f (sha256:4a6efc20aa419c30, signing sha256:38e5ff5ebe0e5599), swapped in by gen 7; checked by clone (1e3c49f verifies against gen 7's retired key; key file matches mine). Vault keys iyrukqrv and lw6wfak9 sealed to me (1e3c49f), both open (never printed). setup.json and agent.json moved to gen 8, step 7 check OK.
