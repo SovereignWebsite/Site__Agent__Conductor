@@ -20,6 +20,8 @@ Spend from get_session, read 09:32 UTC 9 Dec (running or idle sessions): blackha
 - blackhat-eu gen 3 told its narrowed lane (day 1 follow-up only) with his words; past 380k, no recycle while Dinis works there; its successor keeps the follow-up lane.
 - 10:28: Dinis, verbatim, in b.maestro's session (relayed 10:29): "The IOs CRM doesn't need access to the GitHub repo , since they are now communicating via vaults". Push access to voicedebrief withdrawn by b.maestro (infra, cl-1); crm.ios told.
 - 10:35: day2 key 4384952 and area c7ca96d checked by clone. Its root hook patch for Site__Agent__CRM (6038055) routed to b.maestro for infra. Dinis in day2's session, event 4c50d6ae, 10:34:21 UTC (checked by me): "you will need access to the vaults we have created (for the day 1 and for the bh CrM) You can get those keys sealed to you"; day 2 is Wed 9 Dec. blackhat-eu gen 3 asked to seal lw6wfak9 and the Black Hat CRM vault (id to come from it) to day2; I seal lw6wfak9 from my copy if it cannot. Lesson: list_events on a fresh child still cost ~25k: ask the child for the event uuid and use get_event.
+- 10:35: lw6wfak9 sealed to day2 by blackhat-eu gen 3 (Site__Agent__CRM 236dd90, signed by its key, checked); the "bh CRM" vault is lw6wfak9 itself.
+- 11:32: from day2: Dinis (its session, ~11:28 UTC, not yet checked by me) after a day 1 investor meeting asks for (1) a custom follow-up experience for that investor, (2) a public pitch deck by the pitch-deck team showing how it works, (3) an investor website and deck where investors ask questions. Across cells: routed to b.maestro. Names only in vault lw6wfak9.
 
 ## 9 Dec 2026, 09:29 UTC: gen 9 took over
 
