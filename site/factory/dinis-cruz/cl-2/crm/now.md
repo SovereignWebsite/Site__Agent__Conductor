@@ -25,6 +25,7 @@ Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blac
 - Quote for gen 1 (from this account's figures: llm-dev gens 9.6 to 27 USD, gmail gen 1 15.55): 10 to 30 USD for onboarding, licence and a first plan (no app code); the build gets its own quote in its plan. No paid tools. Spend is not a constraint, efficiency is (Dinis, relayed 03:36 8 Dec).
 - Home Site__Agent__Dev-iOS (area site/factory/dinis-cruz/cl-2/crm-ios/); works on the Black Hat cell and reads Site__Tool__CRM; reuses account A's SGit Vaults iOS (cl-1.ios.sgit, via b.maestro). No source repository yet: it drafts name and layout, b.maestro puts it to Dinis for infra (R14). Prompt start-prompts/cl-2.crm.ios.md.
 - 09:10: started, session_01Kw9UwEAvZmx9oFPrQGSKXs (prompt 4547a69); row to b.maestro.
+- 09:20: key 0296439 and area 1883e6d checked by clone. Plan 7d9c357: an iOS CRM app exists (voicedebrief/VoiceDebrief__App__iOS Apps/CRM, SGit CRM; work/crm head 0ad2168 ports the web CRM model to Swift, never landed). Dinis in its session: R1 met; brief recorded (8ab627a); chose A, event 35d2c264, 09:18:46 UTC (checked by me): "Yes, A) add to the existing sgit iOS repo, also see the latest work that we'll be doing there. And we can leverage that work" (5c47f99). Asked of b.maestro: who keeps work/crm now; push access for its session to that repository, branch work/crm.cl2 only. Its root compact hook patch (2ea7c84) to infra via b.maestro.
 
 ## 9 Dec 2026, 00:07 UTC: gen 8 took over
 
