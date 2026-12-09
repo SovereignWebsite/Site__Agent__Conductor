@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:55 UTC: Dinis's day 2 close read; catalogue to b.maestro
+
+- Read with get_event: day2's event f1a67e5d-1e94-4b6f-8bbe-6d8a3392e324 (15:49:49 UTC): the packaged-services catalogue (cells sold as repos, consultants delivering, vCISO and vCTO with templates and policies), an article series on using Claude this way, a backup plan; and "tomorrow we'll have day 3". Catalogue, articles, backup plan passed to b.maestro (its lane), a private person he named left out.
+- Day 3 keeper: start Thursday 10 Dec from day2's note (Site__Agent__CRM aa2a783, e5ae076); reminder set for 07:45 UTC; lw6wfak9 sealed to it once its key is in.
+
 ## 9 Dec 2026, 15:54 UTC: crm.security rules for R38-5 and R38-6
 
 - Site__Agent__Security 3ee7bfb: cancel delete allowed (one file, confirm step, path from checked ids, existing valid request, Dinis's own, refused once delivered); R38-5 picks rewrite changes one item and stops on a changed file; delivered.json checked hard; a request is not leave to spend. llm-dev builds R38-5 then R38-6 on these rules.
