@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "CRM (crm.tool.sovereignweb.site) and the design studios cell (design-agencies.crm.cells.sovereignweb.site)",
   "role": "Conductor of the CRM cell and the design studios (design agencies) cell on account B (cl-2), twin of cl-4.conductor.crm (cl-4) and cl-8.crm.conductor (cl-8, on hold). Routes Dinis Cruz's CRM asks, sets the order, brings back status, decisions and links. Starts CRM product agents only once Dinis names the bugs and flows that come first. For now also conductor of the Black Hat cell (AgileCell__Event__BlackHat-EU-2026), at b.maestro gen 12's word, kept by gen 13.",
-  "generation": 11,
-  "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+  "generation": 12,
+  "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
   "started": "2026-12-09T15:32:20Z",
   "started_by": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), at gen 10's recycle (gen 10 session_01Kw9UwAvX52fxeQNbsaKjwS, ~336k tokens, 12.46 USD at hand-over 15:32 UTC 9 Dec)",
   "reports_to": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-2.crm.conductor.json (this repository, d0c4a99, swapped in by gen 10, signed by its key; gen 10's kept at site/keys/retired/cl-2.crm.conductor-gen10.json)",
-    "fingerprint": "sha256:b29f931f6f4ff023",
-    "signing_fingerprint": "sha256:a5a48e2fbc8c5f34"
+    "where": "site/keys/cl-2.crm.conductor.json (this repository, 43cb1e9, swapped in by gen 11, signed by its key; gen 11's kept at site/keys/retired/cl-2.crm.conductor-gen11.json)",
+    "fingerprint": "sha256:18b5337bf403916b",
+    "signing_fingerprint": "sha256:5c8dedb3cf4f3b93"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/ (push)",
@@ -204,7 +204,7 @@
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
   "licence_to_operate": "Account B's reviewers run the round; I stay 🟣 until licensed unless Dinis says otherwise. Accountant: conditions (Site__Agent__Accountant c8c9ae1), met in this commit.",
-  "state": "🟢 gen 11 conducting the CRM cell: R38 patches through review (nothing landed); children llm-dev gen 9, qa gen 3, ux gen 6, crm.security gen 5, blackhat-eu gen 4, blackhat-eu.day2 gen 2; T1 trust risk with Dinis via b.maestro; hand-over prepared in restart.md (~310k)",
+  "state": "🟢 gen 12 conducting the CRM cell: took over at 16:20 UTC 9 Dec (key 43cb1e9, vaults bf6ab4b); llm-dev gen 9 to gen 10 swap to check; T1 trust risk with Dinis via b.maestro",
   "waiting_on": [
     {
       "what": "R1 lane yes (or ABP's ruling on \"Yes for all those lanes\")",
@@ -260,12 +260,14 @@
     "agent": "b.maestro@dinis gen 14",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
   },
-  "started_at": "2026-12-09T15:32:20Z",
+  "started_at": "2026-12-09T16:20:48Z",
   "previous_generation": {
-    "generation": 10,
-    "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
-    "started_at": "2026-12-09T14:38:03Z",
-    "recycled_at": "2026-12-09T15:32Z",
-    "state": "handed over (restart.md 7b607be); key swap to gen 11 d0c4a99; vault keys sealed to gen 11 c2771fa; ~336k tokens, 12.46 USD at hand-over; checked and archived by b.maestro gen 14 at 15:34 UTC 9 Dec, closed at 14.00 USD, 359,224 tokens"
+    "generation": 11,
+    "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+    "started_at": "2026-12-09T15:32:20Z",
+    "recycled_at": "2026-12-09T16:20Z",
+    "state": "handed over (restart.md 8c0a1ff, lesson 3ab7366); key swap to gen 12 43cb1e9; vault keys resealed to gen 12 bf6ab4b; 375,439 tokens, 15.87 USD at hand-over; b.maestro gen 14 checks and archives",
+    "key": "d0c4a99 (sha256:b29f931f6f4ff023), retired at 43cb1e9",
+    "vault_reseal": "bf6ab4b"
   }
 }

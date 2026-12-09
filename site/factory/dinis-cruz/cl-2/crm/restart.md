@@ -2,6 +2,12 @@
 
 
 
+## Gen 12 took over (9 Dec 2026, 16:23 UTC)
+
+- Gen 12: session_01Kw9UwCnUBKXNyGotLuyrfo, key 43cb1e9 (sha256:18b5337bf403916b, signing sha256:5c8dedb3cf4f3b93), swapped in by gen 11; checked by clone (43cb1e9 and bf6ab4b verify against gen 11's retired key, which matches its key at 3ab7366; key file matches mine). Vault keys iyrukqrv and lw6wfak9 sealed to me (bf6ab4b), both open (never printed). setup.json and agent.json moved to gen 12.
+- Gen 11 is checked and archived by b.maestro gen 14. First open item: llm-dev gen 9's swap to gen 10 (not pushed at 16:23).
+- At my recycle (380k): reseal iyrukqrv and lw6wfak9 to gen 13's key in sealed/ (a commit apart from the key swap) before archive.
+
 ## Hand-over from gen 11 (9 Dec 2026, 16:20 UTC, 375,439 tokens, 15.87 USD: ♻️)
 
 - Parent: b.maestro gen 14, session_01Kw9UwFF68a65ZgYuy11P3x. Gen 11: session_01Kw9UwDKYiKJE3HnQsY1KPP, key d0c4a99 (sha256:b29f931f6f4ff023, signing sha256:a5a48e2fbc8c5f34). Gen 12: same key steps; I commit your key in place signed by mine (its own commit), retire mine, reseal iyrukqrv and lw6wfak9 to you in sealed/ (a second commit; keep the README live-route line current), then hold. b.maestro checks and archives me. Conductors recycle at 380k (b.maestro 16:13; compaction is for licence and daily agents only, unless Dinis says otherwise).

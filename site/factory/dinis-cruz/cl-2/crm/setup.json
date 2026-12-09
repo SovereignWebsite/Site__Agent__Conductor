@@ -1,14 +1,14 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.crm.conductor@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
- "generation": 11,
+ "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
+ "generation": 12,
  "account": "cl-2 (account B)",
  "parent": {
   "agent": "b.maestro@dinis gen 14",
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
  },
- "started_at": "2026-12-09T15:32:20Z",
+ "started_at": "2026-12-09T16:20:48Z",
  "basis": {
   "words": "Next can you start on this account the cells for CRM and Design Studios",
   "where": "b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -67,13 +67,13 @@
  ],
  "key": {
   "file": "site/keys/cl-2.crm.conductor.json",
-  "commit": "d0c4a99",
-  "swapped_in_by": "gen 10, signed by its key",
-  "fingerprint": "sha256:b29f931f6f4ff023",
-  "signing_fingerprint": "sha256:a5a48e2fbc8c5f34",
-  "retired_copy": "site/keys/retired/cl-2.crm.conductor-gen10.json"
+  "commit": "43cb1e9",
+  "swapped_in_by": "gen 11, signed by its key",
+  "fingerprint": "sha256:18b5337bf403916b",
+  "signing_fingerprint": "sha256:5c8dedb3cf4f3b93",
+  "retired_copy": "site/keys/retired/cl-2.crm.conductor-gen11.json"
  },
- "title": "<health> <activity> 🧭 cl-2.crm.conductor@dinis (gen 11): <state>",
+ "title": "<health> <activity> 🧭 cl-2.crm.conductor@dinis (gen 12): <state>",
  "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
  "budget": {
   "owner": "Dinis Cruz",
@@ -81,7 +81,7 @@
   "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
   "paid_tools": "none",
   "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",
-  "cost_line": "now.md (gen 11 started 15:32 UTC 9 Dec)"
+  "cost_line": "now.md (gen 12 started 16:20 UTC 9 Dec)"
  },
  "recycle": {
   "mark": 380000,
@@ -179,7 +179,7 @@
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-09T16:13:00Z",
+ "updated_at": "2026-12-09T16:23:00Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
@@ -200,16 +200,16 @@
   }
  },
  "previous_generation": {
-  "generation": 10,
-  "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
-  "started_at": "2026-12-09T14:38:03Z",
-  "recycled_at": "2026-12-09T15:32Z",
-  "state": "handed over (restart.md 7b607be); key swap to gen 11 d0c4a99; vault keys sealed to gen 11 c2771fa; ~336k tokens, 12.46 USD at hand-over; checked and archived by b.maestro gen 14 at 15:34 UTC 9 Dec, closed at 14.00 USD, 359,224 tokens",
-  "key": "7ada37e (sha256:2b9d5711e87523a1), retired at d0c4a99",
-  "vault_reseal": "c2771fa"
+  "generation": 11,
+  "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+  "started_at": "2026-12-09T15:32:20Z",
+  "recycled_at": "2026-12-09T16:20Z",
+  "state": "handed over (restart.md 8c0a1ff, lesson 3ab7366); key swap to gen 12 43cb1e9; vault keys resealed to gen 12 bf6ab4b; 375,439 tokens, 15.87 USD at hand-over; b.maestro gen 14 checks and archives",
+  "key": "d0c4a99 (sha256:b29f931f6f4ff023), retired at 43cb1e9",
+  "vault_reseal": "bf6ab4b"
  },
- "started_by": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), at gen 10's recycle",
- "vault_keys": "iyrukqrv and lw6wfak9, sealed to gen 11 in sealed/ (c2771fa), both decrypted to stdout 15:34 UTC 9 Dec to check (non-empty, never printed, never written); iyrukqrv also sealed to b.maestro gen 14 (3b0f7f5)",
+ "started_by": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), at gen 11's recycle",
+ "vault_keys": "iyrukqrv and lw6wfak9, sealed to gen 12 in sealed/ (bf6ab4b), both decrypted to memory 16:23 UTC 9 Dec to check (non-empty, never printed, never written); iyrukqrv also sealed to b.maestro gen 14",
  "compact_hook": {
   "state": "887a236",
   "note": "root .claude/settings.json compact hook added by infra gen 2 on Dinis's line, 9 Dec 2026 ~16:10 UTC (b.maestro gen 14 relay); tell the licence issuer"
