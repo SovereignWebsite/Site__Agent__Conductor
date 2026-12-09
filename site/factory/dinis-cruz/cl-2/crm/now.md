@@ -13,6 +13,10 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 16:11 UTC: blackhat-eu gen 4 started
+
+- blackhat-eu gen 3 idle at ~580k, handed over (Site__Agent__CRM 11a6206), compact hook pulled. Gen 4: session_01Kw9UwBrRXQQvYmHBDfoVPw, on the model Dinis named (prompt c318ec4), day 1 follow-ups. Gen 3 signs the swap and reseals lw6wfak9; I check and archive it.
+
 ## 9 Dec 2026, 16:10 UTC: qa R38-4d PASS; Q25 medium
 
 - Site__Agent__QA 2f07b87 (497/497): Q24 resolved; new medium Q25 (a first follow-up sent from a derived event is forgotten once the event record is added; duplicate second message possible). To llm-dev gen 9, before R38-6. qa runs R38-5 next.
