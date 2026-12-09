@@ -2,8 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 3 (9 Dec, gen 3)
+Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 4 (9 Dec, gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:02Z (gen 3)
+- b.maestro gen 14 (16:02 to 16:03 UTC) relayed Dinis in its session, verbatim: "We have an agent for the services catalog." then "The service catalog needs its own repository because it needs its own agent." Catalogue work held after F-0031 (no entry drafts).
+- Start prompt written for that agent, my child to be: start-prompts/cl-2.services.catalog.md (names proposed by b.maestro: home SovereignWebsite/Site__Agent__Catalog, work SovereignWebsite/Site__Services__Catalog; infra makes both on Dinis's line, R14). It carries the plan (79a093c) and F-0031 (Site__Factory 108d57b). Not started: waits on the repositories and a quote to Dinis.
 
 ## 2026-12-09 16:01Z (gen 3)
 - Filed and claimed F-0031 (services-catalogue) in Site__Factory 108d57b: request.json, scope.md, status.json, board row, cl-2 line in team/conductor/now.md; phase 1 Asked. Checked first: no other conductor holds a services catalogue; F-0005 (cl-8's examples catalogue) is related and used as evidence. tools/check.mjs ok.
