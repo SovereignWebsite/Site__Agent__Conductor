@@ -11,7 +11,8 @@
 - Recycles pending (start successor only when work comes): llm-dev gen 6; gmail gen 3 (gen 2 at 356k, hand-over 31e0a5d; APPROVERS and infra's OAuth client next); designer gen 3 (gen 2 handed over Site__Agent__Design 313c568). Archive each old gen after checking its swap.
 - cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs, Site__Agent__Dev-iOS area crm-ios/): Dinis chose A (35d2c264): build in voicedebrief/VoiceDebrief__App__iOS Apps/CRM on work/crm.cl2 from work/crm 0ad2168; QR handshake patch 728ccc5 (local 918ae98, uncompiled) with crm.security gen 2. Push said yes by Dinis (b08ec928) but refused: account B has no write access there; asked of infra via b.maestro (09:25). Also with b.maestro: who keeps work/crm (cl-1 or cl-4). Its hand-over 6d63fc7 (near 290k): recycle soon.
 - Root compact hooks for infra: Site__Agent__Conductor, __LLM, __QA, __Design, __Dev-iOS (patch Site__Agent__Dev-iOS 2ea7c84).
-- Others holding: ux gen 4, qa gen 2, security gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), outreach gen 2, sherpa gen 1, design-agencies gen 2, blackhat-eu gen 3 (Dinis works there; 528k). cl-2.security is gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2).
+- crm.security gen 3 started 09:26 (session_01Kw9UwBhZyRXzyzWsbH3uGW, prompt 33deed2) at gen 2's recycle (389k, 16.45 USD, cb51cd8): check its swap by clone and archive gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY) if I have not.
+- Others holding: ux gen 4, qa gen 2, outreach gen 2, sherpa gen 1, design-agencies gen 2, blackhat-eu gen 3 (Dinis works there; 528k). cl-2.security is gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2).
 - Lessons: list_events on a busy session costs 20k to 80k tokens: use limit 5 to 10 with kinds user, or get_event with the full uuid. Write times from date -u, rounded down.
 
 ## Gen 8 took over (9 Dec 2026, 00:07 UTC)
