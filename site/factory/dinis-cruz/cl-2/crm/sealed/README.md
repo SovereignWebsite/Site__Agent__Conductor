@@ -1,5 +1,7 @@
 # Sealed vault keys
 
+**Live routes (9 Dec 2026 00:12 UTC):** iyrukqrv and lw6wfak9 to cl-2.crm.conductor gen 8 (*.cl-2.crm.conductor-gen8.enc); iyrukqrv to b.maestro gen 14 (iyrukqrv.b.maestro-gen14.enc); lw6wfak9 to cl-2.crm.blackhat-eu (its copies in Site__Agent__CRM). **Retired (inert; the sessions and keys have ended):** every copy sealed to conductor gens 3 to 7 and to b.maestro gens 12 and 13; kept as history only (cl-2.security gen 9 G2, c51a6e2).
+
 Vault keys sealed by cl-2.crm.conductor to a named key. Each opens only with that key's private half; the vault key itself is never stored here in clear.
 
 - lw6wfak9.cl-2.crm.blackhat-eu-gen2.enc: vault lw6wfak9 (Black Hat Europe week) sealed to cl-2.crm.blackhat-eu gen 2 (encryption sha256:f864fd473433ea2f, Site__Agent__CRM d8b4438), by conductor gen 2 (sha256:0e6181dd9dc31661), 7 Dec 2026 23:20 UTC, from the copy gen 1 sealed to me (Site__Agent__CRM d5bbdf2).
