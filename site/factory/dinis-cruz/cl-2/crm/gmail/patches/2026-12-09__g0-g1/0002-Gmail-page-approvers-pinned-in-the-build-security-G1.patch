@@ -1,8 +1,8 @@
-From 32d3879e74a027115572d750977b9a2927bc219e Mon Sep 17 00:00:00 2001
+From d6c8a8620bf12324e449d450ea743ca0239d36bf Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 9 Dec 2026 00:06:31 +0000
-Subject: [PATCH] Gmail page: approvers pinned in the build (security G1-1);
- tokeninfo by POST
+Subject: [PATCH 2/2] Gmail page: approvers pinned in the build (security
+ G1-1); tokeninfo by POST
 
 cl-2.crm.security gen 2 (Site__Agent__Security 2831b67), G1-1: a vault key record alone made a signer, so anyone
 with the write token could add a key and an approval. Now config.mjs holds APPROVERS, the signing fingerprints whose

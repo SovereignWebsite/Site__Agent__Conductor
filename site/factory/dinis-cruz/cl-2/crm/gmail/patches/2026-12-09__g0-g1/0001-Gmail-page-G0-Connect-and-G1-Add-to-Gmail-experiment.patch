@@ -1,8 +1,8 @@
-From 7da986420f7685fd05a4dc412741be14b09888f8 Mon Sep 17 00:00:00 2001
+From d1d17fbbdb3f366823c8a8c983c670d85374cf33 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 9 Dec 2026 00:02:00 +0000
-Subject: [PATCH] Gmail page: G0 Connect and G1 Add to Gmail (experiment, off
- by default)
+Subject: [PATCH 1/2] Gmail page: G0 Connect and G1 Add to Gmail (experiment,
+ off by default)
 
 A new page, built from crm/gmail/ by crm/scripts/build-gmail.mjs, for either home Dinis chooses (its own origin
 gmail.crm.tool.sovereignweb.site, the default, or /app/gmail/ on the CRM's origin): one config module holds the
@@ -39,10 +39,10 @@ Co-Authored-By: Claude <noreply@anthropic.com>
  crm/gmail/gmail.js          | 134 ++++++++++++++++++++++++
  crm/gmail/index.html        |  78 ++++++++++++++
  crm/gmail/oauth.mjs         |  70 +++++++++++++
- crm/model/crm.mjs           |   5 +-
+ crm/model/crm.mjs           |   4 +-
  crm/scripts/build-gmail.mjs |  32 ++++++
  crm/tests/gmail.test.mjs    | 196 ++++++++++++++++++++++++++++++++++++
- 12 files changed, 686 insertions(+), 2 deletions(-)
+ 12 files changed, 685 insertions(+), 2 deletions(-)
  create mode 100644 crm/gmail/README.md
  create mode 100644 crm/gmail/add.mjs
  create mode 100644 crm/gmail/api.mjs
@@ -565,17 +565,16 @@ index 0000000..7536e69
 +  return e.endsWith('@' + cfg.hosted_domain) ? [] : [`${e} is not a ${cfg.hosted_domain} account; disconnect and choose that account`];
 +}
 diff --git a/crm/model/crm.mjs b/crm/model/crm.mjs
-index 2d6111d..7b06e1d 100644
+index 2d6111d..bb9187c 100644
 --- a/crm/model/crm.mjs
 +++ b/crm/model/crm.mjs
-@@ -198,8 +198,9 @@ export function readVault(files, { vault_id = null } = {}) {
+@@ -198,8 +198,8 @@ export function readVault(files, { vault_id = null } = {}) {
      people_in_both: ppl.both,
      // drafts/: the twin's own drafts (any shape but v:1), the outbox drafts (v:1, the signed-batch format agreed with
      // mail.dev.a and a.mail.conductor, 24 Nov 2026) and their sign-offs (drafts/<id>.approved.json); sent/: what the cell sent.
 -    drafts: Object.keys(files).filter((p) => p.startsWith('drafts/') && p.endsWith('.json') && !p.endsWith('.approved.json')).sort().map((p) => json(files[p])).filter((d) => d.v !== 1),
 -    outbox: Object.keys(files).filter((p) => /^drafts\/[^/]+\.json$/.test(p) && !p.endsWith('.approved.json')).sort().map((p) => json(files[p])).filter((d) => d.v === 1),
 +    drafts: Object.keys(files).filter((p) => p.startsWith('drafts/') && p.endsWith('.json') && !p.endsWith('.approved.json') && !p.endsWith('.placed.json')).sort().map((p) => json(files[p])).filter((d) => d.v !== 1),
-+    // drafts/<id>.placed.json (where a person placed a draft, G1 Add to Gmail, crm/gmail/add.mjs) is neither a draft nor an outbox draft.
 +    outbox: Object.keys(files).filter((p) => /^drafts\/[^/]+\.json$/.test(p) && !p.endsWith('.approved.json') && !p.endsWith('.placed.json')).sort().map((p) => json(files[p])).filter((d) => d.v === 1),
      approvals: Object.keys(files).filter((p) => /^drafts\/[^/]+\.approved\.json$/.test(p)).sort().map((p) => json(files[p])),
      sent: under(files, 'sent/'),

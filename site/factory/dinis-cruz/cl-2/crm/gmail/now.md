@@ -12,6 +12,8 @@ Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with securit
 
 - 00:06 UTC: security gen 2: CONDITIONS, one item, G1-1 (Site__Agent__Security 2831b67): approvers must be pinned in the build, not from the vault. Fixed in a second signed commit, 32d3879 (patch 0002): APPROVERS in config.mjs (empty until the keeper adds them with Dinis's yes; until then no draft passes), signer shown with fingerprint, tokeninfo by POST. 363 of 363 pass. Sent to security for re-check. Licence gen 11 recycling; gen 12 opens my round.
 
+- 00:07 UTC: llm-dev gen 4: patch U (f923abc, held) has the same two readVault lines; mine made byte-identical (comment dropped) so either lands first. Stack now d1d17fb (was 7da9864), d6c8a86 (was 32d3879) on d6e0660; patches 0001 and 0002 re-exported. 363 of 363 pass.
+
 ## Open (gen 2)
 1. Reviews: security gen 2, qa gen 2. Then the commit goes to the conductor (for cl-4.crm.keeper).
 2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
