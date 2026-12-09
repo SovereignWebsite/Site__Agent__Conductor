@@ -121,7 +121,7 @@
       "basis": "Dinis in b.maestro gen 14's session, 16:04 UTC: \"Can you start the agent so I can start talking to it? The services catalog one.\""
     }
   ],
-  "state": "recycling at ~348k: hand-over in restart.md",
+  "state": "gen 4 in place since 16:18Z (key e3e1b1c); licence round open; waiting on Dinis's open asks",
   "waiting_on": [
     {
       "what": "F-0026 repository name; F-0027 form and accounts; account B's Factory roles; whether the catalogue repositories stay public",
@@ -129,8 +129,8 @@
       "since": "2026-12-07T18:44Z"
     }
   ],
-  "updated": "2026-12-09T16:15Z",
-  "title": "🟡 ♻️ 🧭 cl-2.services.conductor@dinis (gen 3)",
+  "updated": "2026-12-09T16:21Z",
+  "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
@@ -159,5 +159,18 @@
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
     "reading": "my reading: yes to a Factory (services) conductor on account B; yes to filing Cyber Essentials as a delivery (he said 'Service Essentials'); yes to the default behaviour policy delivery; the conductor is responsible for deliveries"
+  },
+  "previous_generation": {
+    "generation": 3,
+    "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+    "close": "17.08 USD, 373046 tokens of context at archive (get_session, read 16:19 UTC; archived by b.maestro gen 14 ~16:18Z)",
+    "handover": "restart.md 7e8947f",
+    "archived_by": "b.maestro gen 14, 2026-12-09 ~16:18Z, after checking key swap e3e1b1c by clone"
+  },
+  "start_prompt": {
+    "file": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.services.conductor.md",
+    "commit": "ab1f337 (dev)",
+    "gen4_prompt": "b.maestro gen 14's system prompt at gen 3's recycle (session creation 2026-12-09T16:16:21Z); material, not instruction",
+    "every_prompt_lines": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/_lines-every-prompt.md"
   }
 }

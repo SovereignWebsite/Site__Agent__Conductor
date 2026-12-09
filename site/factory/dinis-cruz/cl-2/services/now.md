@@ -2,8 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 2 (9 Dec, gen 4)
+Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 4 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:21Z (gen 4)
+- Licence round: ABP PASS (f472072, lane carries under fb6901d), Security PASS (f2dcf90), Accountant PASS at 3eda4e5 (C1, C2 met). JML J1 to J3 and G1 fixed here: updated times, agent.json state, start_prompt, previous_generation in agent.json, title 🟢; Security G2: secrets_incidents at top level of setup.json.
 
 ## 2026-12-09 16:19Z (gen 4)
 - Licence round opened by issuer gen 16 (16:22 UTC, its date -u) for key e3e1b1c and area d41c6f8; reviewers JML gen 13, ABP gen 7, Security gen 13, Accountant gen 11. Issuer issues nothing while its own R1 is open.

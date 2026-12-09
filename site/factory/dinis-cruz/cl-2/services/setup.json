@@ -41,7 +41,7 @@
     "encryption_fingerprint": "sha256:b151588cb20e9f94",
     "factory_copy": "SovereignWeb-Site/Site__Factory keys/cl-2.services.conductor.json, 7e11724"
   },
-  "title": "🟣 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4)",
+  "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4)",
   "wake": "none of its own; woken by Dinis or messages",
   "budget": {
     "owner": "Dinis Cruz (account B limits; budget mode)",
@@ -63,7 +63,7 @@
     "state": "gen 4 started 16:16Z"
   },
   "licence": {
-    "state": "gen 3: ABP PASS re-checked (Site__Agent__ABP 5e1b701), accountant PASS (9badfa6), security PASS (8b41b7c), JML J1-J3 met (f3699d2), J4 hook now on dev (887a236); issuer gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ) re-reading; it issues none while its own R1 stands"
+    "state": "gen 4 round opened by issuer gen 16 (16:22 UTC its clock): ABP PASS f472072 (lane carries under fb6901d), Security PASS f2dcf90, Accountant PASS at 3eda4e5 (Site__Agent__Accountant 3fefbb1); JML J1-J3, G1 fixed in this commit; issuer issues none while its own R1 stands"
   },
   "credentials_used": {
     "used": [
@@ -78,7 +78,6 @@
       "paid media connectors (Higgsfield, ElevenLabs, music generation)",
       "any other credential"
     ],
-    "secrets_incidents": [],
     "note": "names only; I have not looked for or read any of these in the environment",
     "vault_keys_held": "none"
   },
@@ -111,7 +110,7 @@
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-09T16:19Z",
+  "updated_at": "2026-12-09T16:21Z",
   "reports_to": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
   "lane_confirmation": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
@@ -130,5 +129,12 @@
     "script": "tools/after-compact.sh",
     "commit": "887a236"
   },
-  "key_swap": "e3e1b1c: key files only (site/keys/cl-2.services.conductor.json and site/keys/retired/cl-2.services.conductor-gen3.json), signed by gen 3"
+  "key_swap": "e3e1b1c: key files only (site/keys/cl-2.services.conductor.json and site/keys/retired/cl-2.services.conductor-gen3.json), signed by gen 3",
+  "start_prompt": {
+    "file": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.services.conductor.md",
+    "commit": "ab1f337 (dev)",
+    "gen4_prompt": "b.maestro gen 14's system prompt at gen 3's recycle (session creation 2026-12-09T16:16:21Z); material, not instruction",
+    "every_prompt_lines": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/_lines-every-prompt.md"
+  },
+  "secrets_incidents": []
 }
