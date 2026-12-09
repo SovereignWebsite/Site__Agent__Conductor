@@ -13,6 +13,11 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
+## 9 Dec 2026, 16:17 UTC: T1 live risk to Dinis
+
+- crm.security gen 5 (clone 16:17): ca56e69 adds only a signer key; IaC overrides accept d6e0660, whose build-site.mjs line puts blackhat-eu gen 3's key (session archived) in the one flat TRUSTED list with no caps or expiry; Pages builds from dev, so the next build publishes it (deploy state unknown). Dinis's quoted yes covered the signer override, not T1. To b.maestro for Dinis: option (a), infra reverts that line on dev now, keeping ca56e69, then trust caps for gen 4's key. Review base unaffected (only site/keys and .github/ci changed).
+- llm-dev gen 9 read 239,172 tokens at 16:15 (estimate was ~120k): Q25 (R38-6a) is its last build, hand-over near 300k. Given it crm.security gen 5 and ux gen 6 sessions for R38-6.
+
 ## 9 Dec 2026, 16:16 UTC: R38-6 built
 
 - llm-dev gen 9: R38-6 bed65ad (patch Site__Agent__LLM 9456ac6) on crm.security's rules; Q23 and ux's R38-5 additions folded in; crm.mjs +0 (3,252); 508/508. With crm.security, qa, ux. Asked: Q25 next as R38-6a; check the stack on Site__Tool__CRM's new head; then S5 plan only. b.maestro: infra drafts the swap to blackhat-eu gen 4's key, held for Dinis's line in infra's session.
