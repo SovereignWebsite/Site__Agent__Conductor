@@ -10,7 +10,7 @@ A new session of me (gen 2 onwards) is started by cl-1.maestro (parent-only rule
 Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/services/) for how the Factory is run; cl-3's for the account C counterpart.
 
 ## Recycle
-At 375k tokens (recycle mark and recycle-by for a conductor, JML 6.1): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
+At 380k tokens (recycle mark and recycle-by, .agent-setup.md 6.1, Dinis 7 Dec): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
 
 ## Hand-over state
 (none yet: gen 1, started 7 Dec 2026 13:24 UTC)

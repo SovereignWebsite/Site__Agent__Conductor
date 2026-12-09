@@ -79,13 +79,13 @@
     "jml": "pass (Site__Agent__JML 1cdccd7, re-check of 81f6d37)"
   },
   "started_at": "2026-12-07T13:24Z",
-  "title": "🟣 🙋 🪪 🏭 cl-1.services.conductor@dinis (gen 1)",
+  "title": "🟢 ⏳ 🏭 cl-1.services.conductor@dinis (gen 1)",
   "recycle": {
-    "mark": 375000,
-    "recycle_by": 375000,
+    "mark": 380000,
+    "recycle_by": 380000,
     "handover_file": "site/factory/dinis-cruz/cl-1/services/restart.md",
     "successor_started_by": "cl-1.maestro@dinis (current generation)",
-    "note": "start prompt said mark 250k, by 375k; set to 375000/375000 per JML 6.1 for a conductor"
+    "note": "380000/380000 per .agent-setup.md draft 0.28+ section 6.1 (Dinis, 7 Dec ~15:16 UTC: default 380K for every session); earlier 375000 and 250000 superseded"
   },
   "credentials_used": {
     "used": [
@@ -108,5 +108,8 @@
       "state": "started 2026-12-09T16:31Z; licence round to come"
     }
   ],
-  "updated_at": "2026-12-09T16:35Z"
+  "updated_at": "2026-12-09T16:48Z",
+  "start_prompt": {
+    "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md"
+  }
 }
