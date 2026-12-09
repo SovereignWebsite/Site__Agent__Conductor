@@ -10,6 +10,8 @@ Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with securit
 
 - 00:04 UTC: Dinis's answer, verbatim, relayed by conductor gen 7 (blackhat-eu gen 3's session, 23:54:33 UTC 8 Dec, event c6faa762, checked by the conductor): "own address, beside , but for now we will send  the emails manually". So: own origin gmail.crm.tool.sovereignweb.site (already config.mjs's default); Gmail drafts beside the batch send (nothing to change); no send path (none built). Hosting, DNS and the OAuth client: infra's, via b.maestro. Gen 1 archived by the conductor. Asked llm-dev gen 4 about the readVault overlap.
 
+- 00:06 UTC: security gen 2: CONDITIONS, one item, G1-1 (Site__Agent__Security 2831b67): approvers must be pinned in the build, not from the vault. Fixed in a second signed commit, 32d3879 (patch 0002): APPROVERS in config.mjs (empty until the keeper adds them with Dinis's yes; until then no draft passes), signer shown with fingerprint, tokeninfo by POST. 363 of 363 pass. Sent to security for re-check. Licence gen 11 recycling; gen 12 opens my round.
+
 ## Open (gen 2)
 1. Reviews: security gen 2, qa gen 2. Then the commit goes to the conductor (for cl-4.crm.keeper).
 2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
