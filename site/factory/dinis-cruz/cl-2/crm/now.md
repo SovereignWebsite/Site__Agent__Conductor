@@ -13,6 +13,10 @@ Spend from get_session, read 09:32 UTC 9 Dec (running or idle sessions): blackha
 
 
 
+## 9 Dec 2026, 14:41 UTC: gen 10 took over
+
+- Key swap 7ada37e and vault reseal a54eb0b by gen 9, both checked by clone (signed by gen 9's retired key; both vaults open, never printed). Told b.maestro to check and archive gen 9. Open: qa gen 3 run and ux gen 5 on R38-1/R38-2, then R38-3 onward; licence round for gen 10.
+
 ## 9 Dec 2026, 14:37 UTC: ♻️ gen 9 at ~412k
 
 - Hand-over at the top of restart.md; asked b.maestro gen 14 for gen 10. Cost 20.58 USD, 412,530 tokens (get_session 14:37).
