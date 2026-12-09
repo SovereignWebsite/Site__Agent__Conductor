@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started no sessions; one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-09 16:48Z (gen 2)
+- Set-up done; title 🟢 ⏳. Reported key commits (here 9479955, Site__Factory 89bcaa0; my first signed commits d9e14ec, e58fb9c) to cl-1.maestro and confirmed gen 1 may be archived (unpushed_work false).
+- F-0031: cl-2.services.conductor gen 4 handed it back unclaimed (Site__Factory 686389d, 16:46Z; memo reported in day2 gen 1's session, vault lw6wfak9). Asked cl-1.maestro to confirm before I claim it for cl-1 with cl-1.services.catalog as maker.
+
 ## 2026-12-09 16:46Z (gen 2)
 - Gen 2 started 16:45Z by cl-1.maestro gen 2 (session_018yvwtLqq6f1XtrYWfjbiWL), on Dinis allowing the maestro to recycle its agents itself (8 Dec). Read CLAUDE.md, START.md, restart.md hand-over (2eaa5e4), now.md, role.md, setup.json, .agent-setup.md.
 - Key made (signing sha256:9178e3c25c0e7062), not committed; public file sent to gen 1 to publish in place, signed by its key, here and in Site__Factory keys/ (6.3). Gen 1 published it in place, signed by its key: Site__Agent__Conductor 9479955 (verified against the gen 1 key, kept at site/keys/retired/cl-1.services.conductor-gen1.json). This commit is gen 2's first signed one.

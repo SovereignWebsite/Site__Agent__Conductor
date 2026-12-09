@@ -58,7 +58,7 @@
       "state": "onboarding; licence round to come"
     }
   ],
-  "state": "onboarding (gen 2): key swap with gen 1, then carry gen 1's open items",
+  "state": "set-up done (gen 2); carrying gen 1's open items",
   "waiting_on": [
     {
       "what": "F-0025: the recording or a transcript (the video page is behind a Cloudflare bot check); may the speakers be named; form; what may be published, and when",
@@ -81,12 +81,12 @@
       "since": "2026-12-08T18:39Z"
     },
     {
-      "what": "F-0031 claim and maker moved from account B to cl-1.services.conductor / cl-1.services.catalog; where Dinis's catalogue memo is",
-      "who": "cl-2.services.conductor and b.maestro, via cl-1.maestro",
-      "since": "2026-12-09T16:35Z"
+      "what": "F-0031: cl-2 handed it back unclaimed (Site__Factory 686389d); claim for cl-1 only on cl-1.maestro's confirmation",
+      "who": "cl-1.maestro@dinis gen 2",
+      "since": "2026-12-09T16:48Z"
     }
   ],
-  "updated": "2026-12-09T16:46Z",
+  "updated": "2026-12-09T16:48Z",
   "previous_generations": [
     {
       "generation": 1,
