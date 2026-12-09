@@ -13,6 +13,10 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
+## 9 Dec 2026, 16:26 UTC: crm.security R38 series PASS to R38-6b
+
+- crm.security gen 5: R38-6 PASS (R38-6-1 low), R38-6a PASS, R38-6b ca48bea PASS (R38-6-1 met); 510/510; no open note to R38-6b (Site__Agent__Security 6b3dc62, f6759ef, 93077c9). Open: T1 high (already with Dinis via b.maestro), its licence (JML pending, ABP R1), iOS waits for crm.ios gen 2.
+
 ## 9 Dec 2026, 16:26 UTC: day 3 keeper started
 
 - Dinis, typed in b.maestro's session, relayed verbatim 16:24: "Can you start the CRM day 3 agent to capture what happens". Started cl-2.crm.blackhat-eu.day3 gen 1, session_01Kw9UwDCCw9Yi9Kkw5SW31t (prompt d6fdcbd; daily model; capture only, drafts only). Quote in its prompt: 5 to 20 USD. lw6wfak9 to be sealed to it after its key. Day 3 reminder deleted. Exhibitor research on another account, no reporter here.
