@@ -24,6 +24,7 @@ Spend from get_session, read 09:32 UTC 9 Dec (running or idle sessions): blackha
 - 11:32: from day2: Dinis (its session, ~11:28 UTC, not yet checked by me) after a day 1 investor meeting asks for (1) a custom follow-up experience for that investor, (2) a public pitch deck by the pitch-deck team showing how it works, (3) an investor website and deck where investors ask questions. Across cells: routed to b.maestro. Names only in vault lw6wfak9.
 - 11:32: b.maestro checked Dinis's line (event 15a17767, 11:29:48 UTC): tailored follow-up to blackhat-eu gen 3 (drafts only); public deck and investor site to a new investor cell b.maestro puts to Dinis.
 - 13:11: day2 reports Dinis in its session (~13:11 UTC): "Don't worry about context , since we are Woking here you can go to 800k"; its recycle mark is now 800k (hand-over current, a158b16). At 13:09 490k, 13.98 USD; day 2: 2 sessions, 11 meetings, 13 new people, 9 drafts, 0 sent (all in lw6wfak9).
+- 13:23: day2 reports, at Dinis's request (its session): every agent comment and analysis about a contact goes raw into that contact's vault folder (days/<date>/people/<slug>/notes.md), toward a "CRM of CRMs" joined to his LinkedIn CRM; note copied to blackhat-eu. Idea only, not an instruction: an identity and PKI key pair per contact (Dinis to follow up).
 
 ## 9 Dec 2026, 09:29 UTC: gen 9 took over
 
