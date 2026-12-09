@@ -101,6 +101,12 @@
     ],
     "secrets_incidents": []
   },
-  "children": [],
-  "updated_at": "2026-12-07T14:52Z"
+  "children": [
+    {
+      "agent": "cl-1.services.catalog@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+      "state": "started 2026-12-09T16:31Z; licence round to come"
+    }
+  ],
+  "updated_at": "2026-12-09T16:35Z"
 }
