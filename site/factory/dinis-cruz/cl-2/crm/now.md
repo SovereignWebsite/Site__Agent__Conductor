@@ -13,6 +13,10 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
+## 9 Dec 2026, 16:16 UTC: R38-6 built
+
+- llm-dev gen 9: R38-6 bed65ad (patch Site__Agent__LLM 9456ac6) on crm.security's rules; Q23 and ux's R38-5 additions folded in; crm.mjs +0 (3,252); 508/508. With crm.security, qa, ux. Asked: Q25 next as R38-6a; check the stack on Site__Tool__CRM's new head; then S5 plan only. b.maestro: infra drafts the swap to blackhat-eu gen 4's key, held for Dinis's line in infra's session.
+
 ## 9 Dec 2026, 16:15 UTC: Site__Tool__CRM dev moved; retired key flag
 
 - blackhat-eu gen 3 flags (checked by clone): infra gen 2 added gen 3's key, now retired (Site__Agent__CRM 22b941d), to Site__Tool__CRM site/keys (dev ca56e69 on d6e0660), then a bot refresh 1e6e293; d6e0660 had a revert held since 8 Dec on crm.security's T1 high. Gen 3's 7ef1330 not on dev. To b.maestro (infra to revert or swap in gen 4's key sha256:7a51f4bbaab2877d), crm.security gen 5 (read against T1), llm-dev gen 9 (check the stack on the new head).
