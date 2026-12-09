@@ -2,8 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 8 (9 Dec, gen 3)
+Cost: 15.37 USD, 347815 tokens of context (get_session, 16:15 UTC); paid tools: none; pushes today: 9 (9 Dec, gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:15Z (gen 3)
+- JML gen 13 re-check (via issuer gen 16): J4 hook MET; new J1 to J3 fixed here: parent named (b.maestro gen 14, started by gen 12), previous_generation and compact_hook in setup.json; cost line current; model names replaced with "the model Dinis named" in agent.json, now.md, restart.md.
+- ♻️ at ~348k (get_session 16:15 UTC): hand-over in restart.md; asked b.maestro gen 14 for gen 4.
 
 ## 2026-12-09 16:14Z (gen 3)
 - Licence: issuer is now cl-2.licence-to-operate gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ); it issues none while its own R1 stands (not a condition of mine). ABP gen 7 re-checked me: PASS, no conditions (5e1b701); my lane is not among the 14 open. Lane confirmation copied into setup.json (ABP guidance). JML J4, security and accountant re-reads to come.
@@ -103,8 +107,8 @@ Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pay
 - cl-2.services.padel gen 1 licensed (Site__Agent__Licence-to-Operate 2d52516); issuer's ABP note: excess 11, excess_stopped 0, no ABP hook in Site__Factory. Its team briefed (222dadb); waits on Dinis for media, quotes and where it lives.
 
 ## 2026-12-07 19:10Z (gen 2)
-- Dinis in cl-2.services.padel's session (event 648e6410, 19:06:51Z, read at source): F-0028 is a video for Marcelo Capitani, like Richard's, with permission to use his Instagram and other material; "can you start the team (which should be able to run on Sonnet in most cases)". The maker asked me to start it (I start sessions).
-- Started, both on Sonnet, source Site__Factory dev: cl-2.services.padel-director@dinis gen 1 (https://claude.ai/code/session_01Kw9UwFBRcb6AuMifP2Q3M8) and cl-2.services.padel-production@dinis gen 1 (https://claude.ai/code/session_01Kw9UwEHhNPNasSmEvJinaY). Key and area first; then the maker briefs them. Researcher not started.
+- Dinis in cl-2.services.padel's session (event 648e6410, 19:06:51Z, read at source): F-0028 is a video for Marcelo Capitani, like Richard's, with permission to use his Instagram and other material; "can you start the team (which should be able to run on [the model Dinis named] in most cases)". The maker asked me to start it (I start sessions).
+- Started, both on the model Dinis named, source Site__Factory dev: cl-2.services.padel-director@dinis gen 1 (https://claude.ai/code/session_01Kw9UwFBRcb6AuMifP2Q3M8) and cl-2.services.padel-production@dinis gen 1 (https://claude.ai/code/session_01Kw9UwEHhNPNasSmEvJinaY). Key and area first; then the maker briefs them. Researcher not started.
 
 ## 2026-12-07 18:50Z (gen 2)
 - cl-2.jml withdrew J4 (Site__Agent__JML ac6efa5) under Site__Factory CLAUDE.md (369f649): names Dinis gives in his own session are public. b.maestro lifted the role-only ask; nothing changed back. My consent question to Dinis is withdrawn. Title 🟢 ⏳.

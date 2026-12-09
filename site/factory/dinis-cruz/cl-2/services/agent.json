@@ -14,7 +14,7 @@
     "basis": "gen 2's recycle at ~370k (restart.md hand-over, 62b6b1d)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
-  "reports_to": "b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; send_message); gen 12 archived",
+  "reports_to": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
     "commit": "ecd34fb (published in place by gen 2, signed by gen 2's key; gen 2 key retired to site/keys/retired/)",
@@ -93,7 +93,7 @@
       "started": "2026-12-07T19:09Z",
       "request": "F-0028",
       "role": "creative director",
-      "basis": "Dinis in cl-2.services.padel's session, event 648e6410, 19:06:51Z: \"can you start the team (which should be able to run on Sonnet in most cases)\""
+      "basis": "Dinis in cl-2.services.padel's session, event 648e6410, 19:06:51Z: \"can you start the team (which should be able to run on [the model Dinis named] in most cases)\""
     },
     {
       "agent": "cl-2.services.padel-production@dinis",
@@ -102,7 +102,7 @@
       "started": "2026-12-07T19:09Z",
       "request": "F-0028",
       "role": "editor and producer",
-      "basis": "Dinis in cl-2.services.padel's session, event 648e6410, 19:06:51Z: \"can you start the team (which should be able to run on Sonnet in most cases)\""
+      "basis": "Dinis in cl-2.services.padel's session, event 648e6410, 19:06:51Z: \"can you start the team (which should be able to run on [the model Dinis named] in most cases)\""
     },
     {
       "agent": "cl-2.services.padel-2@dinis",
@@ -121,16 +121,16 @@
       "basis": "Dinis in b.maestro gen 14's session, 16:04 UTC: \"Can you start the agent so I can start talking to it? The services catalog one.\""
     }
   ],
-  "state": "gen 3: key in place; licence round open (conditions being answered)",
+  "state": "recycling at ~348k: hand-over in restart.md",
   "waiting_on": [
     {
-      "what": "which roles account B runs for the Factory; which reel 'for Richard' and whether a reel cell is wanted",
+      "what": "F-0026 repository name; F-0027 form and accounts; account B's Factory roles; whether the catalogue repositories stay public",
       "who": "Dinis",
-      "since": "2026-12-07T18:34Z"
+      "since": "2026-12-07T18:44Z"
     }
   ],
-  "updated": "2026-12-09T16:04Z",
-  "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 3)",
+  "updated": "2026-12-09T16:15Z",
+  "title": "🟡 ♻️ 🧭 cl-2.services.conductor@dinis (gen 3)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
     "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
@@ -149,5 +149,10 @@
       "started": "2026-12-07T18:35Z",
       "ended": "2026-12-08T02:06Z (recycled at ~370k; archive is b.maestro's)"
     }
-  ]
+  ],
+  "parent": {
+    "agent": "b.maestro (gen 14)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "note": "started by b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF, get_session parent_session_id; archived); gens 13 and 14 succeeded it"
+  }
 }
