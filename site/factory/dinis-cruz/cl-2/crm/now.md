@@ -13,6 +13,10 @@ Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blac
 
 
 
+## 9 Dec 2026, 09:29 UTC: gen 9 took over
+
+- Key d2ec228 and vault reseal 2e79f8b by gen 8, checked by clone; both vaults open. Next: b.maestro checks and archives gen 8; licence round with cl-2.licence-to-operate gen 13; crm.security gen 3 swap check, then archive gen 2.
+
 ## 9 Dec 2026, 09:25 UTC: ♻️ gen 8 at ~357k
 
 - Hand-over at the top of restart.md; asked b.maestro gen 14 for gen 9. iOS push to voicedebrief refused (no write access for account B): with infra via b.maestro, Dinis's b08ec928.
