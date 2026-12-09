@@ -14,14 +14,16 @@ Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with securit
 
 - 00:07 UTC: llm-dev gen 4: patch U (f923abc, held) has the same two readVault lines; mine made byte-identical (comment dropped) so either lands first. Stack now d1d17fb (was 7da9864), d6c8a86 (was 32d3879) on d6e0660; patches 0001 and 0002 re-exported. 363 of 363 pass.
 
+- 00:08 UTC: security gen 2: G0/G1 PASS (Site__Agent__Security 0d15e37), G1-1 met; offers to check APPROVERS fingerprints when the keeper fills them. Licence gen 12 opened my round (all my commits verified by clone); gate: the root compact hook (conductor's and Dinis's). Waiting on qa gen 2.
+
 ## Open (gen 2)
-1. Reviews: security gen 2, qa gen 2. Then the commit goes to the conductor (for cl-4.crm.keeper).
+1. qa gen 2's run (security passed). Then the two commits go to the conductor (for cl-4.crm.keeper).
 2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
 3. Licence round with cl-2.licence-to-operate gen 11; R1 (Dinis's lane words in my own session) still open.
 4. tools/check.sh fails only on the site root's index.html og/twitter tags, outside my area: not fixed.
 
 ## Cost line (gen 2)
-Cost: not reported by get_session yet at 00:03 UTC 9 Dec (no used_tokens or cost field); paid tools: none. Phase 2 quote 15 to 35 USD.
+Cost: 6.87 USD and 270,927 tokens used, by get_session at 00:08 UTC 9 Dec; paid tools: none. Phase 2 quote 15 to 35 USD: within it. Hand-over mark 350k.
 
 ## Gen 1 (history)
 
