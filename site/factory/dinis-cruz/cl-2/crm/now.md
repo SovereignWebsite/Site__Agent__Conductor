@@ -13,6 +13,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 9 Dec 2026, 16:42 UTC: Dinis's services words, gathered in the vault
+
+- b.maestro (16:42), Dinis asked where his Semgrep and services ideas went (account A could not find them): day2 gen 1 (session_01Kw9UwBcy9sg3SWH5FszvSR, archived). Asked day2 gen 2 to gather his words verbatim into lw6wfak9 days/2026-12-09/services-strategy.md (vault only). Told b.maestro who lw6wfak9 is sealed to: no account A agent key.
+
 ## 9 Dec 2026, 16:35 UTC: qa PASS to R38-6b; whole stack passes on 1e6e293
 
 - qa gen 3: R38-6b PASS; the whole R38 stack (42 patches, keeper's order) applies on Site__Tool__CRM dev 1e6e293 and passes (510/510, browser-events 108, 24 browser tests, NFR same; Site__Agent__QA 76f8179). Next for qa: R38-6c and 6d (Q26). Pre-existing, not the stack's: Site__Tool__CRM's own check.sh fails axe landmark-unique on three /workshop/ pages at 1e6e293 (for the CRM keeper at landing).
