@@ -1,6 +1,6 @@
 # Plan: Gmail drafts, then inbox and Calendar, in the CRM tool (R12, R7)
 
-By cl-2.crm.gmail@dinis gen 1, 8 Dec 2026 (times from date -u). Phase 1: plan only. No code written, no Gmail or other connector called, no real mail read. Waits on Dinis's yes before phase 2.
+By cl-2.crm.gmail@dinis gen 1, 8 Dec 2026 (times from date -u). Phase 1: plan only. No code written, no Gmail or other connector called, no real mail read. Phase 2 (G0, G1) is being built by gen 2 on Dinis's words as relayed, not yet confirmed in my own session: "can you bring to this cell the gmail agent to that it an implement its bit" (cl-2.crm.blackhat-eu gen 3's session, 23:52:13 UTC 8 Dec, event 867be0c4, read by cl-2.crm.conductor gen 7 as the go for phase 2) and "own address, beside , but for now we will send  the emails manually" (23:54:33 UTC, event c6faa762). Until Dinis confirms in my own session (ABP R1, Site__Agent__ABP 1089ac6), the work stays as local signed commits, never pushed to Site__Tool__CRM, with no connector called.
 
 Read for this plan: AgentiCCells__Cell__Email dev 92bb7de (README.md, REALITY.md, docs/plan/google-oauth.md and browser-gateway.md, src/app/oauth.js, sealed.js, send.js, connect.js, mail.js, mail.html, abp/cell-email.md) and Site__Tool__CRM dev df1c97d (README.md, crm/README.md, crm/model/crm.mjs outbox, crm/site/app.js Outbox page, crm/scripts/build-site.mjs, crm/vendor/, site/policy/abp.json, crm/tests/crm.test.mjs).
 

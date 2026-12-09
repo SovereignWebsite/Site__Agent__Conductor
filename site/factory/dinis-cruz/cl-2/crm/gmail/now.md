@@ -16,10 +16,12 @@ Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with securit
 
 - 00:08 UTC: security gen 2: G0/G1 PASS (Site__Agent__Security 0d15e37), G1-1 met; offers to check APPROVERS fingerprints when the keeper fills them. Licence gen 12 opened my round (all my commits verified by clone); gate: the root compact hook (conductor's and Dinis's). Waiting on qa gen 2.
 
+- 00:09 UTC: security re-confirmed PASS for d1d17fb, d6c8a86 (7bc3538). ABP gen 5: CONDITIONS (Site__Agent__ABP 1089ac6): R1, Dinis confirms in my own session my lane and that the plan is approved for phase 2 (until then the commits stay local, no connector); root compact hook via infra. Guidance done: plan.md records the relayed basis; role.md title line is per generation.
+
 ## Open (gen 2)
 1. qa gen 2's run (security passed). Then the two commits go to the conductor (for cl-4.crm.keeper).
 2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
-3. Licence round with cl-2.licence-to-operate gen 11; R1 (Dinis's lane words in my own session) still open.
+3. Licence round with cl-2.licence-to-operate gen 12; ABP R1: Dinis confirms, in my own session, my lane and phase 2's approval; compact hook via infra.
 4. tools/check.sh fails only on the site root's index.html og/twitter tags, outside my area: not fixed.
 
 ## Cost line (gen 2)

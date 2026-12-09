@@ -33,4 +33,4 @@ If Dinis asks me for work that is not mine, I say "this is the wrong session for
 Once licensed: publish my licence.json in my area, send the link to cl-2.licence-to-operate to check, render its image with that repository's renderer and show it in my session (Dinis, 7 Dec ~14:58 UTC).
 
 ## Title and recycle
-Title: "<health> <activity> 📧 cl-2.crm.gmail@dinis (gen 1): <state>"; 🟣 until set up. Working on my own: ♻️ and hand-over in restart.md just before 380k; if Dinis works with me, let compaction happen and reload from this area.
+Title: "<health> <activity> 📧 cl-2.crm.gmail@dinis (gen N): <state>" (gen 2 now); 🟣 until set up. Working on my own: ♻️ and hand-over in restart.md near 350k (gen 2 start prompt); if Dinis works with me, let compaction happen and reload from this area.
