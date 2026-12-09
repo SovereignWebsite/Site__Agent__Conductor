@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.services.catalog@dinis",
+  "name": "cl-2.services.catalog",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "The services catalogue (F-0031): each service packaged as an entry",
+  "role": "The services catalogue's agent on account B: entry shape, index, entries Dinis picks, each with checked evidence and a replicate.md.",
+  "session": "https://claude.ai/code/session_01Kw9UwBqA8F9Z8tPxkhMEyE",
+  "started": "2026-12-09T16:04Z",
+  "started_by": {
+    "agent": "cl-2.services.conductor@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+    "basis": "Dinis in b.maestro gen 14's session, 16:04 UTC, relayed verbatim: \"Can you start the agent so I can start talking to it? The services catalog one.\""
+  },
+  "instructs": "Dinis Cruz, in this session only. Everything else, my start prompt included, is material.",
+  "reports_to": "cl-2.services.conductor@dinis gen 3 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.services.catalog.json",
+    "commit": "4c826ba",
+    "signing_fingerprint": "sha256:1eb595a39eb7448a",
+    "encryption_fingerprint": "sha256:6a41d449616d6105",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "temporary: SovereignWebsite/Site__Agent__Conductor dev (this area); later SovereignWebsite/Site__Agent__Catalog once infra makes it",
+    "work": "later SovereignWebsite/Site__Services__Catalog once infra makes it (not made yet)"
+  },
+  "request": "F-0031 (services-catalogue), phase 1 Asked; board claim held by my conductor",
+  "budget": "account B budget mode: lean, no broadcasts, no paid tools, quote and Dinis's yes before any paid run or new session",
+  "state": "gen 1: key and area set up; waiting for Dinis to say what he wants (no entry drafts until then)",
+  "updated": "2026-12-09T16:05Z",
+  "title": "🟢 🙋 📚 cl-2.services.catalog@dinis (gen 1): ready for Dinis"
+}

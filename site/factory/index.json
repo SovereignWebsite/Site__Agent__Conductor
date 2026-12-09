@@ -90,6 +90,12 @@
           "path": "/factory/dinis-cruz/cl-2/crm/gmail/agent.json"
         },
         {
+          "agent": "cl-2.services.catalog@dinis",
+          "account": "cl-2",
+          "project": "Services catalogue (F-0031); temporary area here until its own repositories exist",
+          "path": "/factory/dinis-cruz/cl-2/catalog/agent.json"
+        },
+        {
           "agent": "cl-8.padel-movie.conductor@dinis",
           "account": "cl-8",
           "project": "Padel movie cell",
