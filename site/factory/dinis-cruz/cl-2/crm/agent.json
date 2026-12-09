@@ -139,12 +139,23 @@
     },
     {
       "agent": "cl-2.crm.llm-dev@dinis",
+      "generation": 7,
+      "session": "https://claude.ai/code/session_01Kw9UwFbR1N2GaGbnFD4YEg",
+      "role": "LLM dev, CRM team: R38-2b then R38-3 onward",
+      "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen7.md (ddd647b)",
+      "started": "2026-12-09T14:55:13Z",
+      "started_by": "cl-2.crm.conductor gen 10, at gen 6's recycle",
+      "state": "onboarding; key 5c847ad (sha256:1e8a5774080ff84e)"
+    },
+    {
+      "agent": "cl-2.crm.llm-dev@dinis",
       "generation": 6,
       "session": "https://claude.ai/code/session_01Kw9UwDcjL13CZph3bvm59d",
       "role": "LLM dev, CRM team: R38 follow-up at scale (ux 8ba86a5)",
       "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen6.md (72e91d7)",
       "started": "2026-12-09T14:14Z",
-      "started_by": "cl-2.crm.conductor gen 9, at gen 5's recycle"
+      "started_by": "cl-2.crm.conductor gen 9, at gen 5's recycle",
+      "state": "archived by cl-2.crm.conductor gen 10 at 14:57 UTC 9 Dec after swap 5c847ad; closed 12.02 USD, 369,510 tokens"
     },
     {
       "agent": "cl-2.crm.ux@dinis",
