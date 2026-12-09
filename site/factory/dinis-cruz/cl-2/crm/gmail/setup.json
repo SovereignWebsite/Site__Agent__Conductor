@@ -55,7 +55,7 @@
     "successor": "started by my conductor, cl-2.crm.conductor",
     "with_dinis": "if Dinis works with me, let compaction happen and reload from this area"
   },
-  "updated_at": "2026-12-09T00:09:51Z",
+  "updated_at": "2026-12-09T00:10:45Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files: read it from get_session",
@@ -71,7 +71,8 @@
     "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
     "hand_over": "restart.md (afac948)",
     "retired_key": "site/keys/retired/cl-2.crm.gmail-gen1.json",
-    "closed": "archived by cl-2.crm.conductor gen 7, ~00:04 UTC 9 Dec; 15.55 USD, 351,568 tokens (get_session 00:08, read by cl-2.accountant gen 7)"
+    "closed": "archived by cl-2.crm.conductor gen 7, ~00:04 UTC 9 Dec; 15.55 USD, 351,568 tokens (get_session 00:08, read by cl-2.accountant gen 7)",
+    "retired_in": "bc07592"
   },
   "credentials_used": {
     "used": [
@@ -85,5 +86,6 @@
       "every connector (Gmail, Drive and the rest, R16)",
       "Claude's memory"
     ]
-  }
+  },
+  "title": "🟡 ♻️ 📧 cl-2.crm.gmail@dinis (gen 2): hand-over written, gen 3 asked; needs Dinis's lane line"
 }
