@@ -107,16 +107,18 @@
    "previous": "gen 2 session_01Kw9UwFGTUTxzkJUAq525jH, archived 8 Dec 00:50 UTC"
   },
   {
-   "agent": "cl-2.crm.llm-dev@dinis gen 3",
-   "session": "https://claude.ai/code/session_01Kw9UwBnyB2i5icazZ8Mmcd",
-   "previous": "gen 2 session_01Kw9UwC3z4WHqVYpbq9t6cK, handed over 21:24 UTC 8 Dec (04d0dc4)",
-   "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen3.md (07a60e8)"
+   "agent": "cl-2.crm.llm-dev@dinis gen 5",
+   "session": "https://claude.ai/code/session_01Kw9UwBpp3XgXNEHCAXG9D5",
+   "previous": "gen 4 session_01Kw9UwFQhaQ3Cw6GLGrzr4k, handed over 00:08 UTC 9 Dec (b6db9ba); gen 3 archived 22:47 UTC 8 Dec",
+   "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen5.md (660ba65)",
+   "started": "2026-12-09T00:09Z"
   },
   {
-   "agent": "cl-2.crm.gmail@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
-   "started": "2026-12-08T03:38Z",
-   "start_prompt": "start-prompts/cl-2.crm.gmail.md (683ecd4)"
+   "agent": "cl-2.crm.gmail@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
+   "started": "2026-12-08T23:55Z",
+   "start_prompt": "start-prompts (28e3a14)",
+   "previous": "gen 1 session_01Kw9UwBe68UZoeogfntqpLi, archived 00:04 UTC 9 Dec after swap bc07592"
   },
   {
    "agent": "cl-2.crm.designer@dinis gen 2",
@@ -169,7 +171,7 @@
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-09T00:07:00Z",
+ "updated_at": "2026-12-09T00:10:00Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
