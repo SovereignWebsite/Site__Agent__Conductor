@@ -13,6 +13,10 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:54 UTC: crm.security rules for R38-5 and R38-6
+
+- Site__Agent__Security 3ee7bfb: cancel delete allowed (one file, confirm step, path from checked ids, existing valid request, Dinis's own, refused once delivered); R38-5 picks rewrite changes one item and stops on a changed file; delivered.json checked hard; a request is not leave to spend. llm-dev builds R38-5 then R38-6 on these rules.
+
 ## 9 Dec 2026, 15:53 UTC: qa R38-4b PASS
 
 - Site__Agent__QA 2fcb06d (491/491): Q17 to Q22 resolved (known gap: a day folder deleted mid-run); NFR baseline 3,251 recorded with my words. Only Q9 (R35, low) open. qa runs R38-4c next.
