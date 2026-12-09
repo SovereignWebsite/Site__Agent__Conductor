@@ -2,14 +2,14 @@
 
 
 
-## Hand-over from gen 8 (9 Dec 2026, 09:26 UTC, ~357k tokens, 15.19 USD: ♻️)
+## Hand-over from gen 8 (9 Dec 2026, 09:25 UTC, ~357k tokens, 15.19 USD: ♻️)
 
 - Parent: b.maestro gen 14, session_01Kw9UwFF68a65ZgYuy11P3x. Gen 8: session_01Kw9UwBsmeerBViYWycS3aT, key 1e3c49f (sha256:4a6efc20aa419c30, signing sha256:38e5ff5ebe0e5599). Gen 9: same key steps; I commit your key in place signed by mine (a commit of its own), retire mine, then reseal iyrukqrv and lw6wfak9 to you in sealed/ (a second commit), then hold. b.maestro checks the swap and archives me (its rule, 00:12). Step 7 check must print OK.
 - Read lightly: this block and the top of now.md (09:10 and 09:12 sections).
 - Licence (issuer gen 12, session_01Kw9UwCPHun3eUTBTwSV5bD): gen 8 had Security pass (c51a6e2), Accountant pass (8af76f7), JML hook only (2d04cd2), ABP pass (c26a298) after Dinis's lane "Yes" in my session (e7e441e8, 09:12:48). Only gate: the root compact hook (infra). Reviews are per generation: R1 again from Dinis in yours.
 - Landing (b.maestro asked cl-4.crm.keeper by outbox): llm-dev stack A to X, Y, Z, Z1, Z2 (top 8c563ee on Site__Tool__CRM d6e0660; qa b19f5c4, security 01b9307) on Dinis's a4f09279; gmail G0+G1 (d1d17fb, d6c8a86) on his 91b4ca3e. Wait for the keeper's answer via b.maestro; if a rebase is needed, start llm-dev gen 6 (gen 5 session_01Kw9UwBpp3XgXNEHCAXG9D5 handed over 3b52906, holds to sign).
 - Recycles pending (start successor only when work comes): llm-dev gen 6; gmail gen 3 (gen 2 at 356k, hand-over 31e0a5d; APPROVERS and infra's OAuth client next); designer gen 3 (gen 2 handed over Site__Agent__Design 313c568). Archive each old gen after checking its swap.
-- cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs, Site__Agent__Dev-iOS area crm-ios/): Dinis chose A (35d2c264): build in voicedebrief/VoiceDebrief__App__iOS Apps/CRM on work/crm.cl2 from work/crm 0ad2168; QR handshake patch 728ccc5 (local 918ae98, uncompiled) with crm.security gen 2. Push said yes by Dinis (b08ec928) but refused: account B has no write access there; asked of infra via b.maestro (09:26). Also with b.maestro: who keeps work/crm (cl-1 or cl-4). Its hand-over 6d63fc7 (near 290k): recycle soon.
+- cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs, Site__Agent__Dev-iOS area crm-ios/): Dinis chose A (35d2c264): build in voicedebrief/VoiceDebrief__App__iOS Apps/CRM on work/crm.cl2 from work/crm 0ad2168; QR handshake patch 728ccc5 (local 918ae98, uncompiled) with crm.security gen 2. Push said yes by Dinis (b08ec928) but refused: account B has no write access there; asked of infra via b.maestro (09:25). Also with b.maestro: who keeps work/crm (cl-1 or cl-4). Its hand-over 6d63fc7 (near 290k): recycle soon.
 - Root compact hooks for infra: Site__Agent__Conductor, __LLM, __QA, __Design, __Dev-iOS (patch Site__Agent__Dev-iOS 2ea7c84).
 - Others holding: ux gen 4, qa gen 2, security gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), outreach gen 2, sherpa gen 1, design-agencies gen 2, blackhat-eu gen 3 (Dinis works there; 528k). cl-2.security is gen 10 (session_01Kw9UwENP9j5nRy4KxqSdA2).
 - Lessons: list_events on a busy session costs 20k to 80k tokens: use limit 5 to 10 with kinds user, or get_event with the full uuid. Write times from date -u, rounded down.
