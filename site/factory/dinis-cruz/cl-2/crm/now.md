@@ -13,6 +13,10 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:53 UTC: crm.security R38-4b, R38-4c PASS
+
+- Site__Agent__Security d84a1c3 (496/496); R38-4a-1 met; low R38-4c-1 (gate per person not per event; what closes an open second draft) to llm-dev for R38-5. crm.security asked to rule on R38-6's two writes (request file; cancel delete).
+
 ## 9 Dec 2026, 15:53 UTC: R38-5 and R38-6 plans
 
 - R38-5 (L3 articles to contacts, S3) agreed: articles grouped by checked link; a why: front matter line; "Articles at this event" page; ticks through the R38-4 write only. No newsroom record shape (none known; b.maestro's lane); no bulk skip for now.
