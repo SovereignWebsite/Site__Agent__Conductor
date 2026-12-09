@@ -168,6 +168,13 @@
    "start_prompt": "start-prompts/cl-2.crm.ios.md (4547a69)",
    "basis": "Dinis Cruz, b.maestro gen 14's session, event 232367ca, 09:08:58 UTC 9 Dec",
    "home": "SovereignWebsite/Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-2/crm-ios/"
+  },
+  {
+   "agent": "cl-2.crm.blackhat-eu.day3@dinis gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwDCCw9Yi9Kkw5SW31t",
+   "started": "2026-12-09T16:25:50Z",
+   "start_prompt": "start-prompts/cl-2.crm.blackhat-eu.day3.md (d6fdcbd)",
+   "basis": "Dinis Cruz, typed in b.maestro gen 14's session, relayed verbatim 16:24 UTC 9 Dec: \"Can you start the CRM day 3 agent to capture what happens\""
   }
  ],
  "credentials_used": {
@@ -179,7 +186,7 @@
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-09T16:23:00Z",
+ "updated_at": "2026-12-09T16:26:00Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
