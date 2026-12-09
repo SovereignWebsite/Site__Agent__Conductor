@@ -13,6 +13,12 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 16:10 UTC: ux gen 5 archived; crm.security swap checked; day2 disclosure
+
+- ux gen 6 confirmed its key (area 270259a); gen 5 archived, closed 11.51 USD, 362,615 tokens (get_session).
+- crm.security swap Site__Agent__Security fef9b80 checked (good signature by gen 4's retired key; key names gen 5, sha256:b981b1558831effe). Archive gen 4 once gen 5 confirms.
+- day2 gen 2 disclosed one vault push to lw6wfak9 (~16:09, the engineer package draft) on gen 1's yes, which does not carry; stopped; no more until Dinis's yes in its session. Asked b.maestro to tell Dinis it needs R1 and that yes there. Its estimate ~180k (with 40 percent added).
+
 ## 9 Dec 2026, 16:07 UTC: llm-dev swap to gen 9 checked
 
 - Site__Agent__LLM caad59d (good signature by gen 8's retired key; key names gen 9, sha256:37ccc9d234000fd0); hand-over 52f67d8, 5715335, 04bd6c0. Gen 8 closed at 389,614 tokens, 13.38 USD (get_session at the swap; its own estimate was ~275k). Lesson: a child's own estimate ran ~40 percent low; when get_session reads 0, add 40 percent and hand over by ~250k estimated. Archive gen 8 once gen 9 confirms its key.
