@@ -211,7 +211,7 @@
  "started_by": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), at gen 10's recycle",
  "vault_keys": "iyrukqrv and lw6wfak9, sealed to gen 11 in sealed/ (c2771fa), both decrypted to stdout 15:34 UTC 9 Dec to check (non-empty, never printed, never written); iyrukqrv also sealed to b.maestro gen 14 (3b0f7f5)",
  "compact_hook": {
-  "state": null,
-  "note": "no .claude/settings.json compact hook at the Site__Agent__Conductor root, as of 14:43 UTC 9 Dec 2026; asked of infra via b.maestro (licence issue gate)"
+  "state": "887a236",
+  "note": "root .claude/settings.json compact hook added by infra gen 2 on Dinis's line, 9 Dec 2026 ~16:10 UTC (b.maestro gen 14 relay); tell the licence issuer"
  }
 }

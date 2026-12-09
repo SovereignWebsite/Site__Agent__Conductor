@@ -13,6 +13,10 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 16:10 UTC: root compact hooks on dev
+
+- infra gen 2, on Dinis's line (via b.maestro): Conductor 887a236, LLM 80f1f01, QA 7723950, Design 65ecd6b, Dev-iOS 4901d9b, CRM 55b1d92. Children told to pull and tell the issuer (llm-dev gen 9, qa gen 3, day2 gen 2, blackhat-eu gen 3). Rule (b.maestro): a child whose get_session reads 0 asks me for a read before each big step. No news from cl-4's keeper on landing.
+
 ## 9 Dec 2026, 16:10 UTC: ux gen 5 archived; crm.security swap checked; day2 disclosure
 
 - ux gen 6 confirmed its key (area 270259a); gen 5 archived, closed 11.51 USD, 362,615 tokens (get_session).
