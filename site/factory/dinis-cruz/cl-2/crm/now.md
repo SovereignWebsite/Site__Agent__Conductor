@@ -13,6 +13,10 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 16:01 UTC: blackhat-eu.day2 gen 2 started
+
+- Gen 1 done in lw6wfak9 (engineer task in the follow-up, interview marked unpublished; check-crm 0 errors) and handed over (Site__Agent__CRM d339a60). Gen 2: session_01Kw9UwDKefdRZq21JE1g6Jo, on the model Dinis named (prompt 100df72); gen 1 signs the swap and reseals lw6wfak9, then I check by clone and archive gen 1. b.maestro told.
+
 ## 9 Dec 2026, 16:00 UTC: Dinis's answers via b.maestro (event 93a56c22, 15:58 UTC)
 
 - Relayed by b.maestro gen 14, verbatim: "no, let's not publish the OWASP interview, not yet."; "Add that freelance AI engineer task to the CrM and BH follow-up", "We will do that follow-up work as part of the CRM follow-up work (and via the CRM vault)"; "No we can close the external group testing for now (IOS)"; "Yes move the CRM daily existing and the one for tomorrow, to Sonnet", "And now you can compact or restart them"; "Yes for all those lanes" (ABP gen 7 rules on R1); infra has his yes for the root compaction hooks.
