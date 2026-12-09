@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 1.11 USD, 137,245 tokens of context (get_session read by cl-2.accountant gen 7 and by me at 00:09 to 00:10 UTC 9 Dec); pushes today: 7 (gen 8); paid tools: none. Gen 7 closed at 17.26 USD, 403,236 tokens (my read at archive, 00:07; the accountant read 17.35 at 00:09); gen 6 at 20.19 USD, 416,859 tokens.
+Cost: 15.19 USD, 357,002 tokens of context (get_session, 09:25 UTC 9 Dec); paid tools: none. Gen 7 closed at 17.26 USD, 403,236 tokens.
 
 Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blackhat-eu gen 3 38.75 (528k), designer gen 2 22.67 (478k, past 380k), security gen 2 12.17 (328k), outreach gen 2 10.67 (307k), llm-dev gen 4 10.02 (297k, handed over), ux gen 4 8.90 (290k), design-agencies gen 2 9.71 (263k), gmail gen 2 7.92 (286k), qa gen 2 6.52 (239k), sherpa gen 1 4.99 (245k), me 1.11 (137k), llm-dev gen 5 unknown (just started): 133.43 USD. Closed since the 21:37 line: gmail gen 1 15.55, llm-dev gen 3 27.24, conductor gen 6 20.19 and gen 7 17.26: 80.24 USD. Ceiling 125 USD for the CRM team is past; Dinis relayed (03:36, 03:38 8 Dec) spend not a constraint, efficiency is.
 
@@ -12,6 +12,10 @@ Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blac
 
 
 
+
+## 9 Dec 2026, 09:26 UTC: ♻️ gen 8 at ~357k
+
+- Hand-over at the top of restart.md; asked b.maestro gen 14 for gen 9. iOS push to voicedebrief refused (no write access for account B): with infra via b.maestro, Dinis's b08ec928.
 
 ## 9 Dec 2026, 09:12 UTC: Dinis lifts the hold on the llm-dev stack
 
