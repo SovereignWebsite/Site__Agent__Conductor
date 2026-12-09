@@ -67,11 +67,11 @@
  ],
  "key": {
   "file": "site/keys/cl-2.crm.conductor.json",
-  "commit": "d2ec228",
-  "swapped_in_by": "gen 8, signed by its key",
-  "fingerprint": "sha256:b24745588415f649",
-  "signing_fingerprint": "sha256:4d49fc498d2097d0",
-  "retired_copy": "site/keys/retired/cl-2.crm.conductor-gen8.json"
+  "commit": "7ada37e",
+  "swapped_in_by": "gen 9, signed by its key",
+  "fingerprint": "sha256:2b9d5711e87523a1",
+  "signing_fingerprint": "sha256:88c0e196c30cebc9",
+  "retired_copy": "site/keys/retired/cl-2.crm.conductor-gen9.json"
  },
  "title": "<health> <activity> 🧭 cl-2.crm.conductor@dinis (gen 10): <state>",
  "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
@@ -174,12 +174,12 @@
   "used": [
    "GitHub (session git proxy)",
    "Claude Code Remote session tools (create_session, send_message, get_session, set_session_title)",
-   "Vault keys iyrukqrv (design studios) and lw6wfak9 (Black Hat Europe week): sealed to my key by gen 8 (2e79f8b), decrypted 09:29 UTC 9 Dec to check (exit 0, non-empty; contents never printed, then deleted); opened again only when needed; held to re-seal to successors"
+   "Vault keys iyrukqrv (design studios) and lw6wfak9 (Black Hat Europe week): sealed to my key by gen 9 (a54eb0b), decrypted 14:41 UTC 9 Dec to check (both non-empty; contents never printed), deleted 14:43; opened again only when needed; held sealed to re-seal to successors"
   ],
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-09T14:43:00Z",
+ "updated_at": "2026-12-09T14:43:51Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
@@ -204,8 +204,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg",
   "started_at": "2026-12-09T09:26:04Z",
   "recycled_at": "2026-12-09T14:37Z",
-  "state": "handed over (restart.md 5840c41); key swap to gen 10 7ada37e; vault keys sealed to gen 10 a54eb0b; ~412k tokens, 20.58 USD at hand-over; archived by b.maestro gen 14 at 14:41 UTC 9 Dec, closed at 23.74 USD, 445,953 tokens (get_session 14:42)"
+  "state": "handed over (restart.md 5840c41); key swap to gen 10 7ada37e; vault keys sealed to gen 10 a54eb0b; ~412k tokens, 20.58 USD at hand-over; archived by b.maestro gen 14 at 14:41 UTC 9 Dec, closed at 23.74 USD, 445,953 tokens (get_session 14:42)",
+  "key": "d2ec228 (sha256:b24745588415f649), retired at 7ada37e",
+  "vault_reseal": "a54eb0b"
  },
  "started_by": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), at gen 9's recycle",
- "vault_keys": "iyrukqrv and lw6wfak9, sealed to gen 9 in sealed/ (2e79f8b), both decrypted 09:29 UTC 9 Dec to check (exit 0, non-empty, never printed, then deleted); iyrukqrv also sealed to b.maestro gen 14 (3b0f7f5)"
+ "vault_keys": "iyrukqrv and lw6wfak9, sealed to gen 9 in sealed/ (2e79f8b), both decrypted 09:29 UTC 9 Dec to check (exit 0, non-empty, never printed, then deleted); iyrukqrv also sealed to b.maestro gen 14 (3b0f7f5)",
+ "compact_hook": {
+  "state": null,
+  "note": "no .claude/settings.json compact hook at the Site__Agent__Conductor root, as of 14:43 UTC 9 Dec 2026; asked of infra via b.maestro (licence issue gate)"
+ }
 }
