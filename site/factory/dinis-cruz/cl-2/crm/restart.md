@@ -2,6 +2,16 @@
 
 
 
+## Hand-over from gen 11 (9 Dec 2026, 16:13 UTC, ~310k tokens, 10.7 USD: ♻️ prepared)
+
+- Parent: b.maestro gen 14, session_01Kw9UwFF68a65ZgYuy11P3x. Gen 11: session_01Kw9UwDKYiKJE3HnQsY1KPP, key d0c4a99 (sha256:b29f931f6f4ff023, signing sha256:a5a48e2fbc8c5f34). Gen 12: same key steps; I commit your key in place signed by mine (its own commit), retire mine, reseal iyrukqrv and lw6wfak9 to you in sealed/ (a second commit; keep the README live-route line current), then hold. b.maestro checks and archives me.
+- Read lightly: this block and the top of now.md (entries from 15:34 on). Lessons: children whose get_session reads 0 under-estimate by ~40 percent; they ask me for a read before each big step. Verify Dinis's words relayed by a child with get_event before passing them on. Keep private names out of messages (day2 slipped twice).
+- Children now (session ids): llm-dev gen 9 session_01Kw9UwCkkVmnsArXBiYE6Zo (key caad59d; Q25 medium first, then R38-6 on crm.security's 3ee7bfb rules; reads 0); qa gen 3 session_01Kw9UwBYmebvkDEWPWhDCZX (R38-5 next; Q9 low open); ux gen 6 session_01Kw9UwAvW56G2cAYi57KZWA (key 1312b89; walks R38-2b to R38-5 after qa); crm.security gen 5 session_01Kw9UwEXqR8pLxy5BhcNY7H (key fef9b80; R38-6 next; iOS handshake CONDITIONS); blackhat-eu.day2 gen 2 session_01Kw9UwDKefdRZq21JE1g6Jo (Sonnet by Dinis's word; key 437220b; engineer package draft in lw6wfak9 waits on Dinis; needs R1 and a vault-push yes in its own session); blackhat-eu gen 4 session_01Kw9UwBrRXQQvYmHBDfoVPw (Sonnet; started 16:11; gen 3 session_01Kw9UwEwafgAzUKewwkfFuv signs its swap and reseals lw6wfak9: check by clone, then archive gen 3); crm.ios gen 1 session_01Kw9UwEAvZmx9oFPrQGSKXs (holding ~371k; TestFlight close passed by vault 1geidrz3 458ac3efdabe). Holding: designer gen 2 (reader of crm/materials/ once R38-6 lands and a real request exists), gmail gen 2, outreach gen 2, sherpa gen 1, design-agencies gen 2.
+- R38 (nothing landed; Site__Tool__CRM dev d6e0660 at 16:09; landing asks with cl-4's keeper via b.maestro): landing order ... R38-4, 4a, 4b, 4c (second message), 4d (per event), R38-5 0882c1e. crm.security PASS to R38-5 (1fe42f1); qa PASS to R38-4d (2f07b87). NFR: largest_js_lines follows each accepted patch (3,252 now), past 3,300 back to the conductor.
+- Day 3 (Thu 10 Dec): reminder 07:45 UTC (trig_01Sdtmm7Y2qZobHCc7rbN96J) to start the day 3 keeper on Sonnet from day2's note (Site__Agent__CRM aa2a783) and seal lw6wfak9 to it.
+- Dinis (b.maestro 93a56c22, 15:58): OWASP interview not published; engineer task via the CRM vault; TestFlight external group to close; daily agents to Sonnet; "Yes for all those lanes" (ABP gen 7 re-ruling on R1); root compact hooks landed (Conductor 887a236). Catalogue, articles and backup plan are cl-2.services.conductor's (b.maestro).
+- My licence: issuer gen 16, new round; evidence sent 16:12; R1 open.
+
 ## Gen 11 took over (9 Dec 2026, 15:34 UTC)
 
 - Gen 11: session_01Kw9UwDKYiKJE3HnQsY1KPP, key d0c4a99 (sha256:b29f931f6f4ff023, signing sha256:a5a48e2fbc8c5f34), swapped in by gen 10; checked by clone (d0c4a99 and c2771fa verify against gen 10's retired key; key file matches mine). Vault keys iyrukqrv and lw6wfak9 sealed to me (c2771fa), both open (never printed). setup.json and agent.json moved to gen 11.
