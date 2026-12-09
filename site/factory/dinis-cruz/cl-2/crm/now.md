@@ -1,8 +1,8 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: gen 8 started 00:05 UTC 9 Dec (figure at next get_session); pushes today: 1 (gen 8); paid tools: none. Gen 7 closed at 17.26 USD, 403,236 tokens; gen 6 at 20.19 USD, 416,859 tokens.
+Cost: 1.11 USD, 137,245 tokens of context (get_session read by cl-2.accountant gen 7 and by me at 00:09 to 00:10 UTC 9 Dec); pushes today: 7 (gen 8); paid tools: none. Gen 7 closed at 17.26 USD, 403,236 tokens (my read at archive, 00:07; the accountant read 17.35 at 00:09); gen 6 at 20.19 USD, 416,859 tokens.
 
-Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
+Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blackhat-eu gen 3 38.75 (528k), designer gen 2 22.67 (478k, past 380k), security gen 2 12.17 (328k), outreach gen 2 10.67 (307k), llm-dev gen 4 10.02 (297k, handed over), ux gen 4 8.90 (290k), design-agencies gen 2 9.71 (263k), gmail gen 2 7.92 (286k), qa gen 2 6.52 (239k), sherpa gen 1 4.99 (245k), me 1.11 (137k), llm-dev gen 5 unknown (just started): 133.43 USD. Closed since the 21:37 line: gmail gen 1 15.55, llm-dev gen 3 27.24, conductor gen 6 20.19 and gen 7 17.26: 80.24 USD. Ceiling 125 USD for the CRM team is past; Dinis relayed (03:36, 03:38 8 Dec) spend not a constraint, efficiency is.
 
 
 
