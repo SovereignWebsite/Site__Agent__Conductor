@@ -1,5 +1,16 @@
 # Restart: how a new session of cl-2.aws.conductor takes over
 
+## Hand-over from gen 3 (kept current; 2026-12-09T00:00Z, ~425k; not recycled under Dinis's hold-off rule)
+Gen 3: https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw. Licensed (Site__Agent__Licence-to-Operate d59fa7f; copy licence/licence.json at df5be0b). Key site/keys/cl-2.aws.conductor.json (a40ba8f, signing sha256:b1f03becfc6969e4). Rule (role.md): Dinis 8 Dec ~01:20 UTC: hold off compaction while working; restart only for configuration or policy resets; tell b.maestro at 700k.
+
+Cell now (newest in now.md):
+- cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): ~769k, ♻️, hand-over Site__Agent__AWS 8b62c88. PoC 0 to 5 done; PoC 6 role sws-aws-platform-read-s3-list live in Dinis's account (templates v2.3a/b applied); own vault and append lane live; QR intake on the grant page. Next: cl-2.security gen 9 review of the lane and first call, then Dinis's account id and yes on the exact call.
+- cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun): recycle off, tells me at 700k. Open with Dinis: design document section 5.
+- cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7): set up (Site__Agent__AWS 87aa6d7, e5ee9ed, a03bf66); plan.md v0.1; waits on Dinis's lane word (licence R1) and four plan questions in its session.
+- Seniors now: b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), cl-2.security gen 9 (session_01Kw9UwDkBnVaezvj527156N), cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s), cl-2.gcp gen 1 (session_01Kw9UwCLUk3L7UeHnsoMbY8). Find current ones by list_sessions titles; Site__Agent__Maestro account-b/messages.md lags.
+- AgileCell__Platform__AWS: attached with push in gen 3's session (Dinis, 8 Dec 01:19Z); board not seeded yet (my next keeper task).
+- Waiting on Dinis: PoC 2 approver account; design section 5; "do not sell or share" line on /privacy/; sign's lane word and questions; PoC 6 account id and yes.
+
 ## Gen 3 took over (2026-12-07T22:21Z, session_01Kw9UwFPi3RGJ1XdweZ34Uw)
 Key a40ba8f (in-place swap signed by gen 2); area moved to gen 3. Started by b.maestro gen 11.
 
