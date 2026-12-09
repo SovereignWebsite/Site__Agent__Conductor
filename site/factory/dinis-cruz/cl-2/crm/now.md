@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 9 Dec 2026, 16:34 UTC: R38-6d PASS; my licence: R1 only
+
+- llm-dev gen 10: R38-6d 44560ea (spend words name Dinis; crm.security agreed the wording at 16:32:46 before the build). crm.security gen 5 PASS, 511/511; R38 series through R38-6d has no open note (Site__Agent__Security 35600c0). qa and ux walk next. llm-dev's 16:34 read lagged (234,090); treated as 260k+, no build until reviews answer.
+- Licence gen 12: Accountant PASS, JML PASS (G1 met 2c8ef93), Security PASS after follow-up (1e34428); ABP R1 only (Dinis's yes in this session).
+
 ## 9 Dec 2026, 16:33 UTC: licence round; ux M2; R38-6d yes
 
 - Licence gen 12 round opened by issuer gen 16 (reviewers JML 13, ABP 7, Security 13, Accountant 11). Accountant PASS, no conditions (Site__Agent__Accountant 219b54e); guidance: pushes today in the cost line, ask for my successor near 350k. ABP R1: item 6 on b.maestro's showing (ABP 9ccbfd0), waits on Dinis.
