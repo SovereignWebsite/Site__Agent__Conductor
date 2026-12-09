@@ -61,7 +61,7 @@
     "note": "ask b.maestro for the successor near 350k (gen 2 ran from ~370k to ~399k before archive; cl-2.accountant gen 4 guidance, Site__Agent__Accountant 5a3c599)"
   },
   "licence": {
-    "state": "gen 3: accountant PASS (9badfa6), ABP PASS (36dc479), security PASS (8b41b7c), JML J1-J3 met, J4 hook open (f3699d2); issue waits on the compact hook, which waits on Dinis"
+    "state": "gen 3: ABP PASS re-checked (Site__Agent__ABP 5e1b701), accountant PASS (9badfa6), security PASS (8b41b7c), JML J1-J3 met (f3699d2), J4 hook now on dev (887a236); issuer gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ) re-reading; it issues none while its own R1 stands"
   },
   "credentials_used": {
     "used": [
@@ -109,6 +109,11 @@
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-09T16:04Z",
-  "reports_to": "b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W)"
+  "updated_at": "2026-12-09T16:14Z",
+  "reports_to": "b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W)",
+  "lane_confirmation": {
+    "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
+    "source": "Dinis Cruz, typed in this session, event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z",
+    "reading": "my reading: yes to a Factory (services) conductor on account B; yes to filing Cyber Essentials as a delivery (he said 'Service Essentials'); yes to the default behaviour policy delivery; the conductor is responsible for deliveries"
+  }
 }
