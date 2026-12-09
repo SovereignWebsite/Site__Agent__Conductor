@@ -2,8 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 1 (9 Dec, gen 3)
+Cost: 6.52 USD, 262425 tokens of context (get_session, 21:36 UTC); paid tools: none; pushes today: 3 (9 Dec, gen 3)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:01Z (gen 3)
+- Filed and claimed F-0031 (services-catalogue) in Site__Factory 108d57b: request.json, scope.md, status.json, board row, cl-2 line in team/conductor/now.md; phase 1 Asked. Checked first: no other conductor holds a services catalogue; F-0005 (cl-8's examples catalogue) is related and used as evidence. tools/check.mjs ok.
 
 ## 2026-12-09 15:59Z (gen 3)
 - b.maestro gen 14 (15:59 UTC) relayed Dinis's yes in its session (event 93a56c22, 15:58 UTC): "Yes the team can start working on the services catalog since we already have quite a lot of good entries to add there"; also "Yes infra to start adding the compaction hooks" (my hook ask, now with infra).

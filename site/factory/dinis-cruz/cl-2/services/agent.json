@@ -61,12 +61,21 @@
       "commit": "824ebee",
       "needs": "delivery in progress in its repository; padel-2 cost line and Higgsfield Q2 quote (accountant C3, C4)",
       "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani (made 2026-12-08 ~02:40Z, IaC 94c48d1)"
+    },
+    {
+      "id": "F-0031",
+      "board_id": "services-catalogue",
+      "title": "Services catalogue: each service packaged as an entry",
+      "phase": "1 Asked",
+      "commit": "108d57b",
+      "needs": "Dinis: which entries first; Site__Factory catalog/ or its own repository; a writer agent or not (quote first)"
     }
   ],
   "claims": [
     "F-0026",
     "F-0027",
-    "F-0028"
+    "F-0028",
+    "F-0031"
   ],
   "team": [
     {
@@ -112,7 +121,7 @@
       "since": "2026-12-07T18:34Z"
     }
   ],
-  "updated": "2026-12-08T21:36Z",
+  "updated": "2026-12-09T16:01Z",
   "title": "🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 3)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
