@@ -13,6 +13,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 9 Dec 2026, 16:35 UTC: qa PASS to R38-6b; whole stack passes on 1e6e293
+
+- qa gen 3: R38-6b PASS; the whole R38 stack (42 patches, keeper's order) applies on Site__Tool__CRM dev 1e6e293 and passes (510/510, browser-events 108, 24 browser tests, NFR same; Site__Agent__QA 76f8179). Next for qa: R38-6c and 6d (Q26). Pre-existing, not the stack's: Site__Tool__CRM's own check.sh fails axe landmark-unique on three /workshop/ pages at 1e6e293 (for the CRM keeper at landing).
+
 ## 9 Dec 2026, 16:34 UTC: R38-6d PASS; my licence: R1 only
 
 - llm-dev gen 10: R38-6d 44560ea (spend words name Dinis; crm.security agreed the wording at 16:32:46 before the build). crm.security gen 5 PASS, 511/511; R38 series through R38-6d has no open note (Site__Agent__Security 35600c0). qa and ux walk next. llm-dev's 16:34 read lagged (234,090); treated as 260k+, no build until reviews answer.
