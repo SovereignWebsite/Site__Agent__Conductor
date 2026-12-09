@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started no sessions; one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-09 16:51Z (gen 2)
+- cl-1.maestro (16:50Z): gen 1 archived. Semgrep: Dinis's request reached cl-1.maestro, which started cl-1.security.semgrep@dinis (session_018yvwtM77ch1gVzgod24u6X) to own it; the briefing goes there and any catalogue entry comes back to cl-1.services.catalog. Not my item.
+
 ## 2026-12-09 16:50Z (gen 2)
 - Gen 1 swapped my key into the five delivery repositories too; checked at source on dev, each carries signing sha256:9178e3c25c0e7062: F-0012 d6597e4, F-0013 df2f570, F-0014 ffdd815, F-0015 8588cbe, F-0021 b5938b3 (and First-Deliveries fa15e85). All eight repositories now carry my key; gen 1 pushes nothing more.
 - cl-1.services.catalog has asked Dinis in its session to paste the Semgrep briefing; it holds no key to vault lw6wfak9 and will file Dinis's memo words only from a source copy.

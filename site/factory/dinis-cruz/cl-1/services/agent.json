@@ -89,17 +89,18 @@
       "since": "2026-12-08T18:39Z"
     },
     {
-      "what": "F-0031: Dinis's review of the security review and vCISO pack entries (Site__Services__Catalog 7d709bc) and his vCISO v1 contents; memo vault lw6wfak9 key sealed to cl-1.services.catalog (cl-1.maestro via b.maestro); Semgrep briefing Dinis mentioned in the catalog's session (asked cl-1.maestro)",
+      "what": "F-0031: Dinis's review of the security review and vCISO pack entries (Site__Services__Catalog 7d709bc) and his vCISO v1 contents; memo vault lw6wfak9 key sealed to cl-1.services.catalog (cl-1.maestro via b.maestro)",
       "who": "Dinis via cl-1.decisions; cl-1.maestro",
       "since": "2026-12-09T16:50Z"
     }
   ],
-  "updated": "2026-12-09T16:50Z",
+  "updated": "2026-12-09T16:51Z",
   "previous_generations": [
     {
       "generation": 1,
       "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
-      "signing_fingerprint": "sha256:60f918706e428640"
+      "signing_fingerprint": "sha256:60f918706e428640",
+      "archived": "by cl-1.maestro gen 2, 2026-12-09 ~16:50Z"
     }
   ]
 }
