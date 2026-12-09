@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 15.19 USD, 357,002 tokens of context (get_session, 09:25 UTC 9 Dec); paid tools: none. Gen 7 closed at 17.26 USD, 403,236 tokens.
+Cost: 1.09 USD, 132,453 tokens of context (get_session, 09:31 UTC 9 Dec); paid tools: none. Gen 8 handed over at 15.19 USD, ~357k tokens.
 
 Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blackhat-eu gen 3 38.75 (528k), designer gen 2 22.67 (478k, past 380k), security gen 2 12.17 (328k), outreach gen 2 10.67 (307k), llm-dev gen 4 10.02 (297k, handed over), ux gen 4 8.90 (290k), design-agencies gen 2 9.71 (263k), gmail gen 2 7.92 (286k), qa gen 2 6.52 (239k), sherpa gen 1 4.99 (245k), me 1.11 (137k), llm-dev gen 5 unknown (just started): 133.43 USD. Closed since the 21:37 line: gmail gen 1 15.55, llm-dev gen 3 27.24, conductor gen 6 20.19 and gen 7 17.26: 80.24 USD. Ceiling 125 USD for the CRM team is past; Dinis relayed (03:36, 03:38 8 Dec) spend not a constraint, efficiency is.
 
@@ -16,6 +16,7 @@ Spend from get_session, read 00:10:45 UTC 9 Dec (running or idle sessions): blac
 ## 9 Dec 2026, 09:29 UTC: gen 9 took over
 
 - Key d2ec228 and vault reseal 2e79f8b by gen 8, checked by clone; both vaults open. Next: b.maestro checks and archives gen 8; licence round with cl-2.licence-to-operate gen 13; crm.security gen 3 swap check, then archive gen 2.
+- 09:31: crm.security gen 3 swap 4a67338 checked by clone; gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY) archived by me, 20.77 USD, 411,866 tokens; row to b.maestro. Gen 8 archived (b.maestro). Licence round asked of gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc). crm.security gen 3 and crm.ios gen 1 told I am their conductor. R1 asked of Dinis in my session.
 
 ## 9 Dec 2026, 09:25 UTC: ♻️ gen 8 at ~357k
 
