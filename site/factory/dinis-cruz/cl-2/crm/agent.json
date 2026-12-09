@@ -222,6 +222,6 @@
     "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg",
     "started_at": "2026-12-09T09:26:04Z",
     "recycled_at": "2026-12-09T14:37Z",
-    "state": "handed over (restart.md 5840c41); key swap to gen 10 7ada37e; vault keys sealed to gen 10 a54eb0b; to be checked and archived by b.maestro gen 14"
+    "state": "handed over (restart.md 5840c41); key swap to gen 10 7ada37e; vault keys sealed to gen 10 a54eb0b; archived by b.maestro gen 14 at 14:41 UTC 9 Dec, closed at 23.74 USD, 445,953 tokens"
   }
 }
