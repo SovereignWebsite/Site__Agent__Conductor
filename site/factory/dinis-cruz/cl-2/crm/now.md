@@ -13,6 +13,12 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 16:05 UTC: R38-5 built; llm-dev gen 9 started; day2 swap checked
+
+- llm-dev gen 8: R38-5 0882c1e (patch Site__Agent__LLM 52f67d8; 500/500; crm.mjs 3,252), with crm.security, qa, ux. Handed over at ~270k (own estimate). Gen 9: session_01Kw9UwCkkVmnsArXBiYE6Zo (prompt 00a3b6c) for R38-6 and review findings; gen 8 signs the swap, I check and archive it.
+- day2: swap and reseal Site__Agent__CRM 437220b checked by clone (good signature by gen 1's retired key; key names gen 2's session, sha256:f671a08b9fb560dd). Archive gen 1 once gen 2 confirms its key and the vault. Gen 1 closed at about 42 USD (its figure).
+- qa gen 3: R38-4c PASS (e10338a); runs R38-4d next.
+
 ## 9 Dec 2026, 16:02 UTC: qa R38-4c PASS; lanes yes ruled
 
 - qa gen 3: R38-4c PASS (Site__Agent__QA e10338a, 496/496); low Q23 (model would put links in the first follow-up; page guards it), Q24 (any earlier sent email counts as the first follow-up; R38-4d may close it) to llm-dev. qa runs R38-4d next.
