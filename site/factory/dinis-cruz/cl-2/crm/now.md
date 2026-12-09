@@ -13,6 +13,11 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
+## 9 Dec 2026, 16:19 UTC: R38-5 qa PASS; R38-6 security PASS; R38-6a built
+
+- qa gen 3: R38-5 PASS (Site__Agent__QA 1240e45, 500/500); baseline 3,253 accepted. crm.security gen 5: R38-6 PASS (Security 6b3dc62, 508/508), low R38-6-1 (Cancel races a late delivery); caps patch 9f04cca applies on 1e6e293 (infra asked).
+- llm-dev gen 9: R38-6a befe09f (Q25; patch 260234c; 509/509; crm.mjs 3,252); stack applies unchanged on Site__Tool__CRM 1e6e293. Last: R38-6b (R38-6-1), S5 plan into its hand-over, then hand over (~270k). Licence J1, C1, G1 fixed for me (d3492e4) and for it (e7f62c4); ABP R1 open for both.
+
 ## 9 Dec 2026, 16:17 UTC: T1 live risk to Dinis
 
 - crm.security gen 5 (clone 16:17): ca56e69 adds only a signer key; IaC overrides accept d6e0660, whose build-site.mjs line puts blackhat-eu gen 3's key (session archived) in the one flat TRUSTED list with no caps or expiry; Pages builds from dev, so the next build publishes it (deploy state unknown). Dinis's quoted yes covered the signer override, not T1. To b.maestro for Dinis: option (a), infra reverts that line on dev now, keeping ca56e69, then trust caps for gen 4's key. Review base unaffected (only site/keys and .github/ci changed).
