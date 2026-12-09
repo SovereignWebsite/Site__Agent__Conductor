@@ -145,6 +145,22 @@
       "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen6.md (72e91d7)",
       "started": "2026-12-09T14:14Z",
       "started_by": "cl-2.crm.conductor gen 9, at gen 5's recycle"
+    },
+    {
+      "agent": "cl-2.crm.ux@dinis",
+      "generation": 5,
+      "session": "https://claude.ai/code/session_01Kw9UwFQ67qNUBu7TjnRVM1",
+      "start_prompt": "start-prompts/cl-2.crm.ux.gen5.md (bb2e131)",
+      "started": "2026-12-09T14:28Z",
+      "started_by": "cl-2.crm.conductor gen 9, at gen 4's recycle"
+    },
+    {
+      "agent": "cl-2.crm.qa@dinis",
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
+      "start_prompt": "start-prompts/cl-2.crm.qa.gen3.md (5c2a2f2)",
+      "started": "2026-12-09T14:37Z",
+      "started_by": "cl-2.crm.conductor gen 9, at gen 2's recycle"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
@@ -163,7 +179,7 @@
     }
   ],
   "recycle": "♻️ and hand-over at the top of restart.md at 380k tokens (Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0))",
-  "updated": "2026-12-09T14:14:00Z",
+  "updated": "2026-12-09T14:37:00Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",

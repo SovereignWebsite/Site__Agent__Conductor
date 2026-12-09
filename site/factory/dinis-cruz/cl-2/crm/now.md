@@ -34,6 +34,7 @@ Spend from get_session, read 09:32 UTC 9 Dec (running or idle sessions): blackha
 - 14:28: ux gen 4 agreed R38-1 and R38-2; handed over at 356k (Site__Agent__UX 828a08a). ux gen 5 started, session_01Kw9UwFQ67qNUBu7TjnRVM1 (prompt bb2e131); row to b.maestro.
 - 14:31: crm.security gen 3: R38-1 and R38-2 PASS, one low note R38-a (Site__Agent__Security 4a287a1). ux swap to gen 5 checked by clone (Site__Agent__UX 3953db6); ux gen 4 archived by me, 16.34 USD, 377,202 tokens; row to b.maestro.
 - 14:32: llm-dev gen 6: landing order with gmail G0+G1 checked (Site__Agent__LLM 2d71358), all apply; 450/451, gmail's own CSP test pins the pre-K CSP: llm-dev adds a labelled fixup at the end. R38-1/R38-2 now a4914c7, d853425 (ux's points). ux gen 5 area 63bc187; asked Dinis R1 and R38's two questions. Issuer now cl-2.licence-to-operate gen 14 session_01Kw9UwDhjCicGvuPrtJZrSv (gen 13 archived 14:30, rounds carried); jml gen 11, accountant gen 9, security gen 11; children told.
+- 14:37: llm-dev gen 6: gmail test fixup 436b89d at the end of the order, 452/452 (Site__Agent__LLM 29053d2); R38-a taken, R38-2 now 346e323. qa gen 2 at its mark (hand-over Site__Agent__QA 8fe2bbf): qa gen 3 started, session_01Kw9UwBYmebvkDEWPWhDCZX (prompt 5c2a2f2); rows to b.maestro.
 
 ## 9 Dec 2026, 09:29 UTC: gen 9 took over
 
