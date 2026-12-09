@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:07 UTC: crm.security gen 4 started, gen 3 archived; crm.ios handed over
+
+- crm.security gen 4 started 15:04, session_01Kw9UwDGH1S4YaU7n2DX3qd (prompt 808d408). Swap Site__Agent__Security e7e82be checked by clone (signed by gen 3's retired key; key names gen 4's session, sha256:6e9fc6c021c3df97). Gen 3 archived 15:07, closed 11.42 USD, 336,415 tokens. Rows to b.maestro.
+- crm.ios gen 1: title and now.md no longer show the work/crm merge as a pass; hand-over Site__Agent__Dev-iOS 13a7453. Start gen 2 when work comes. Before archiving gen 1: it seals patch vault 1geidrz3's key (only in its scratchpad) to gen 2's key once published.
+
 ## 9 Dec 2026, 15:04 UTC: crm.security gen 4 for R38-3
 
 - crm.security gen 3 handed over at 301,544 tokens, 9.68 USD (Site__Agent__Security 427d2cc): R38-1 to R38-2b PASS; iOS QR handshake CONDITIONS (S-2 Face ID, seal-for.mjs fixture). Starting gen 4 (start-prompts/cl-2.crm.security.gen4.md) for R38-3; quote 5 to 15 USD, no paid tools; spend read 14:53. Flag to crm.ios: the work-branch merge is not a security pass; no real vault key on a device until S-2 and the fixture are in.
