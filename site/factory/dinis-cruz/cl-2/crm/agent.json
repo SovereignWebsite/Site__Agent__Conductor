@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "CRM (crm.tool.sovereignweb.site) and the design studios cell (design-agencies.crm.cells.sovereignweb.site)",
   "role": "Conductor of the CRM cell and the design studios (design agencies) cell on account B (cl-2), twin of cl-4.conductor.crm (cl-4) and cl-8.crm.conductor (cl-8, on hold). Routes Dinis Cruz's CRM asks, sets the order, brings back status, decisions and links. Starts CRM product agents only once Dinis names the bugs and flows that come first. For now also conductor of the Black Hat cell (AgileCell__Event__BlackHat-EU-2026), at b.maestro gen 12's word, kept by gen 13.",
-  "generation": 10,
-  "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
-  "started": "2026-12-09T14:38:03Z",
-  "started_by": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), at gen 8's recycle (gen 8 session_01Kw9UwBsmeerBViYWycS3aT, ~357k tokens, 15.19 USD at hand-over 09:25 UTC 9 Dec)",
+  "generation": 11,
+  "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+  "started": "2026-12-09T15:32:20Z",
+  "started_by": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), at gen 10's recycle (gen 10 session_01Kw9UwAvX52fxeQNbsaKjwS, ~336k tokens, 12.46 USD at hand-over 15:32 UTC 9 Dec)",
   "reports_to": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-2.crm.conductor.json (this repository, 7ada37e, swapped in by gen 9, signed by its key; gen 9's kept at site/keys/retired/cl-2.crm.conductor-gen9.json)",
-    "fingerprint": "sha256:2b9d5711e87523a1",
-    "signing_fingerprint": "sha256:88c0e196c30cebc9"
+    "where": "site/keys/cl-2.crm.conductor.json (this repository, d0c4a99, swapped in by gen 10, signed by its key; gen 10's kept at site/keys/retired/cl-2.crm.conductor-gen10.json)",
+    "fingerprint": "sha256:b29f931f6f4ff023",
+    "signing_fingerprint": "sha256:a5a48e2fbc8c5f34"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/ (push)",
@@ -255,12 +255,12 @@
     "agent": "b.maestro@dinis gen 14",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
   },
-  "started_at": "2026-12-09T14:38:03Z",
+  "started_at": "2026-12-09T15:32:20Z",
   "previous_generation": {
-    "generation": 9,
-    "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg",
-    "started_at": "2026-12-09T09:26:04Z",
-    "recycled_at": "2026-12-09T14:37Z",
-    "state": "handed over (restart.md 5840c41); key swap to gen 10 7ada37e; vault keys sealed to gen 10 a54eb0b; archived by b.maestro gen 14 at 14:41 UTC 9 Dec, closed at 23.74 USD, 445,953 tokens"
+    "generation": 10,
+    "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
+    "started_at": "2026-12-09T14:38:03Z",
+    "recycled_at": "2026-12-09T15:32Z",
+    "state": "handed over (restart.md 7b607be); key swap to gen 11 d0c4a99; vault keys sealed to gen 11 c2771fa; ~336k tokens, 12.46 USD at hand-over; checked and archived by b.maestro gen 14"
   }
 }
