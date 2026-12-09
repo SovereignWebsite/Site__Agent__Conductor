@@ -13,6 +13,10 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:58 UTC: R38-4d built
+
+- llm-dev gen 8: R38-4d 561195c (patch Site__Agent__LLM c545ac3): R38-4c-1 met (second message only after a first follow-up of the same event; drafts carry crm.event); 497/497; crm.mjs 3,250. Withdraw of an open second draft: not built (no need yet). Its estimate ~240k: hand over after R38-5 if R38-6 will not fit.
+
 ## 9 Dec 2026, 15:55 UTC: Dinis's day 2 close read; catalogue to b.maestro
 
 - Read with get_event: day2's event f1a67e5d-1e94-4b6f-8bbe-6d8a3392e324 (15:49:49 UTC): the packaged-services catalogue (cells sold as repos, consultants delivering, vCISO and vCTO with templates and policies), an article series on using Claude this way, a backup plan; and "tomorrow we'll have day 3". Catalogue, articles, backup plan passed to b.maestro (its lane), a private person he named left out.
