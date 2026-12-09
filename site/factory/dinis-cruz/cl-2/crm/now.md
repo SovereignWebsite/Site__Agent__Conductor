@@ -31,6 +31,7 @@ Spend from get_session, read 09:32 UTC 9 Dec (running or idle sessions): blackha
 - 14:16: llm-dev swap to gen 6 checked by clone (Site__Agent__LLM 49878f5, signed by gen 5's retired key); gen 5 archived by me, 16.19 USD, 370,366 tokens; row to b.maestro.
 - 14:17: llm-dev gen 6 plan for R38 (six patches R38-1 to R38-6, about 2,000 lines with tests, on 8c563ee): go from me; R38-1 (model, read only) and R38-2 (batch view and Communication block, read only) first, to qa, ux and crm.security; no built-in due gap and an unset first-or-second-message setting until Dinis answers.
 - 14:27: R38-1 5546a61 (model, read only, 12 tests) and R38-2 3e4a005 (#/events batch view, Communication block; browser test at 390, 900, 1440 with axe clean; 438 unit pass), patch files Site__Agent__LLM f9bca88; to qa, ux, crm.security. gen 6 to check they rebase over gmail G0+G1.
+- 14:28: ux gen 4 agreed R38-1 and R38-2; handed over at ~325k (Site__Agent__UX 828a08a). ux gen 5 started, session_01Kw9UwFQ67qNUBu7TjnRVM1 (prompt bb2e131); row to b.maestro.
 
 ## 9 Dec 2026, 09:29 UTC: gen 9 took over
 
@@ -382,6 +383,7 @@ All local, on Site__Tool__CRM dev d6e0660, waiting on Dinis's word in b.maestro 
 - Landing order (checked: the whole stack applies on Site__Tool__CRM df1c97d): A token kept, B write result, C requests data (Site__Agent__LLM), E icon nav (Site__Agent__Design), D Other answers (Site__Agent__UX), F density, H person page, G What's new and version (designer, 45a143c), I requests page (Site__Agent__LLM 501085e). Covers R2 to R6 and R8 to R11; R7 (Google feeds) with b.maestro and cl-8; R1 waits on Dinis's order.
 - ux gen 2 idle at its hand-over (Site__Agent__UX e149cdd), kept unarchived to sign a gen 3 swap when there is UX work. designer and llm-dev gen 2 idle until Dinis answers.
 - 14:27: R38-1 5546a61 (model, read only, 12 tests) and R38-2 3e4a005 (#/events batch view, Communication block; browser test at 390, 900, 1440 with axe clean; 438 unit pass), patch files Site__Agent__LLM f9bca88; to qa, ux, crm.security. gen 6 to check they rebase over gmail G0+G1.
+- 14:28: ux gen 4 agreed R38-1 and R38-2; handed over at ~325k (Site__Agent__UX 828a08a). ux gen 5 started, session_01Kw9UwFQ67qNUBu7TjnRVM1 (prompt bb2e131); row to b.maestro.
 - For Dinis here: my lane (ABP R1); the compact hook; what counts as a release. In llm-dev's session: its lane, the hook in Site__Agent__LLM, its gen 1 key file in this repository; the order of R1 work (part 3 first?).
 
 ## 8 Dec 2026, 02:20 UTC: patches A to D with b.maestro; ux and llm-dev recycled
