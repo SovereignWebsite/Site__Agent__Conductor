@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:43 UTC: R38-4b built; second-message plan agreed
+
+- llm-dev gen 8: R38-4b aea1d45 on R38-4a (R38-4-1 hidden characters now stop the follow-up; R38-4-2; Q17 probe 11 and ticks, read side only; Q18 titles not file names; Q19 to Q22; ux words); 491/491; crm.mjs 3,250 (R38-4a +13, R38-4b +7). Q17 read-side carry-over stands unless qa shows a case it still loses.
+- Second message plan agreed: draft-second.md read with draft.md's rules; shown only after the first follow-up is sent; one new outbox draft (page-made id, refused if it exists), never edits existing or signed drafts, approved only via the existing sign-off. Built after crm.security gen 4 gives its rules for this write.
+
 ## 9 Dec 2026, 15:38 UTC: crm.security gen 4: R38-4 with R38-4a PASS
 
 - Site__Agent__Security 7663d68 (488/488); low note R38-4a-1 (visible marks for hidden characters in the draft preview), not blocking, to llm-dev with Q18. iOS handshake still CONDITIONS; it waits for crm.ios gen 2's session. Its cost 4.76 USD at 222k (15:26, its read).
