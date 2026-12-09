@@ -2,8 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 4 (9 Dec, gen 4)
+Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:27Z (gen 4)
+- Licence: Accountant PASS re-checked at 3eda4e5; JML fixes in bba77e0 (sent by the issuer). Reviewer sessions: JML gen 13 session_01Kw9UwFha5g9y2pwdozf51x, Accountant gen 11 session_01Kw9UwFZ85oYZtrovbUM1op, ABP gen 7 session_01Kw9UwBMuHWqGetEFDKi29a, Security gen 13 session_01Kw9UwB5ckrv9PiLvNYPWzY.
+- b.maestro gen 14 relayed Dinis (its session, ~16:24 UTC), verbatim: "Actually can you also include in this prompt to a maestro the instructions to start the services catalogue session on that separate account (and wind down and archive the session we started here (making sure the memo and ideas I just provided to that session are preserved)". cl-2.services.catalog wound down: notes Site__Services__Catalog fb65555, area Site__Agent__Catalog 3e54d80 (checked by clone). No memo from Dinis ever reached it (its transcript read by me: start prompt and tool results only); told b.maestro the memo is elsewhere and not yet preserved.
+- Archive of cl-2.services.catalog refused by this session's permission check: it is idle, not archived. F-0031 hand-back to unclaimed prepared in Site__Factory, held until b.maestro says where the memo is.
 
 ## 2026-12-09 16:21Z (gen 4)
 - Licence round: ABP PASS (f472072, lane carries under fb6901d), Security PASS (f2dcf90), Accountant PASS at 3eda4e5 (C1, C2 met). JML J1 to J3 and G1 fixed here: updated times, agent.json state, start_prompt, previous_generation in agent.json, title 🟢; Security G2: secrets_incidents at top level of setup.json.
