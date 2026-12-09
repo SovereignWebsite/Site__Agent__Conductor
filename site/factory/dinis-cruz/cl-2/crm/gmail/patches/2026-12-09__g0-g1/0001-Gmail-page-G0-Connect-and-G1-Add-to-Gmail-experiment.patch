@@ -1,0 +1,825 @@
+From 7da986420f7685fd05a4dc412741be14b09888f8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 9 Dec 2026 00:02:00 +0000
+Subject: [PATCH] Gmail page: G0 Connect and G1 Add to Gmail (experiment, off
+ by default)
+
+A new page, built from crm/gmail/ by crm/scripts/build-gmail.mjs, for either home Dinis chooses (its own origin
+gmail.crm.tool.sovereignweb.site, the default, or /app/gmail/ on the CRM's origin): one config module holds the
+home, redirect and OAuth client id (empty until Dinis makes the client; the page then never goes to Google).
+
+G0: Google redirect sign-in with no Google script; gmail.compose only, asked on its own press; state random per
+attempt and used once; any other scope refused; token checked at tokeninfo (aud, exact scope, expiry) and the
+account at Gmail's profile (riskmandate.ai) before use; token in memory only, no offline access; fragment cleared
+at once; Referrer-Policy no-referrer; hidden when framed; Disconnect revokes at Google. CSP default-src 'none';
+script-src 'self'; connect-src 'self' https://dev.send.sgraph.ai https://gmail.googleapis.com
+https://oauth2.googleapis.com; base-uri 'none'; form-action 'none'.
+
+G1: an Outbox draft id becomes a Gmail draft (drafts.create, raw from the Gmail tool's rawMessage) only after the
+page re-checks the sign-off (verifyApproval against keys pinned from the vault's verified key records), the
+person's basis and the Gmail tool's rules, and shows the exact email. It writes drafts/<id>.placed.json
+{ v:1, draft_id, where, at, by, ref, draft_sha256 } through a shown-then-written step, never the draft. A viewer
+lists the placed drafts: Open in Gmail, Remove from Gmail (asked once). No send call anywhere.
+
+crm.mjs readVault: drafts/<id>.placed.json is neither a draft nor an Outbox draft (the placements are read in
+crm/gmail/add.mjs, not in readVault, whose read is frozen in /api/v1/).
+
+Tests: crm/tests/gmail.test.mjs, 12, made-up mail and a stand-in for Google. All 362 CRM tests pass; leak scan OK.
+
+Agent: cl-2.crm.gmail@dinis
+Claude-Session: https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ crm/gmail/README.md         |  13 +++
+ crm/gmail/add.mjs           |  74 ++++++++++++++
+ crm/gmail/api.mjs           |  41 ++++++++
+ crm/gmail/config.mjs        |  25 +++++
+ crm/gmail/experiment.json   |   7 ++
+ crm/gmail/gmail.css         |  13 +++
+ crm/gmail/gmail.js          | 134 ++++++++++++++++++++++++
+ crm/gmail/index.html        |  78 ++++++++++++++
+ crm/gmail/oauth.mjs         |  70 +++++++++++++
+ crm/model/crm.mjs           |   5 +-
+ crm/scripts/build-gmail.mjs |  32 ++++++
+ crm/tests/gmail.test.mjs    | 196 ++++++++++++++++++++++++++++++++++++
+ 12 files changed, 686 insertions(+), 2 deletions(-)
+ create mode 100644 crm/gmail/README.md
+ create mode 100644 crm/gmail/add.mjs
+ create mode 100644 crm/gmail/api.mjs
+ create mode 100644 crm/gmail/config.mjs
+ create mode 100644 crm/gmail/experiment.json
+ create mode 100644 crm/gmail/gmail.css
+ create mode 100644 crm/gmail/gmail.js
+ create mode 100644 crm/gmail/index.html
+ create mode 100644 crm/gmail/oauth.mjs
+ create mode 100644 crm/scripts/build-gmail.mjs
+ create mode 100644 crm/tests/gmail.test.mjs
+
+diff --git a/crm/gmail/README.md b/crm/gmail/README.md
+new file mode 100644
+index 0000000..489b2d7
+--- /dev/null
++++ b/crm/gmail/README.md
+@@ -0,0 +1,13 @@
++# Add to Gmail (G0 Connect, G1 Add to Gmail)
++
++An experiment, off by default (`experiment.json`, for the shared Experiments list). A person puts a signed-off Outbox draft into their own Gmail drafts, from their browser; they send from Gmail themselves. Nothing here sends.
++
++- `config.mjs`: where the page lives and its OAuth client. Two homes: its own origin, `gmail.crm.tool.sovereignweb.site` (security's F-G1, the default), or `/app/gmail/` on the CRM's origin (only with Dinis's written acceptance). `CLIENT_ID` is empty until Dinis makes the client; the page then says "not set up yet" and never goes to Google.
++- `oauth.mjs`: G0. Redirect sign-in (no Google script), gmail.compose only, single-use state, exact-scope check, tokeninfo and account checks. The token is kept in memory only; Disconnect revokes it at Google.
++- `api.mjs`: the only calls to Google (tokeninfo, revoke, profile, drafts create, get, delete). No send.
++- `add.mjs`: G1. Re-checks the sign-off against keys pinned from the vault's verified key records, the person's basis and the Gmail tool's rules; writes `drafts/<id>.placed.json`, shown first, never the draft.
++- `index.html`, `gmail.js`, `gmail.css`: the page. CSP `default-src 'none'`, no inline script, Referrer-Policy no-referrer, hidden when framed.
++
++Build: `node crm/scripts/build-gmail.mjs [out] [own-origin|crm-origin]` (default `crm/_build/gmail`). Tests: `node --test crm/tests/gmail.test.mjs` (made-up mail, a stand-in for Google). On its own origin the host should also send `frame-ancestors 'none'` as a header where it can.
++
++By cl-2.crm.gmail@dinis. Apache-2.0.
+diff --git a/crm/gmail/add.mjs b/crm/gmail/add.mjs
+new file mode 100644
+index 0000000..9520daf
+--- /dev/null
++++ b/crm/gmail/add.mjs
+@@ -0,0 +1,74 @@
++// G1 Add to Gmail, as pure functions over a vault read (crm.mjs readVault), so tests run them with made-up mail.
++// An Outbox draft (drafts/<id>.json, v:1, signed off in drafts/<id>.approved.json) becomes a Gmail draft only after the
++// page checks, again, in this browser: the sign-off is good for these exact bytes (signoff.mjs verifyApproval, against
++// keys pinned from the vault's verified key records), the person still has a recorded basis for email
++// (crm.mjs draftBasisProblems), and the Gmail tool's own sending rules pass (gmail-send.js problems). The person sees the
++// exact email first. What the page writes back is drafts/<id>.placed.json (the shape agreed with cl-2.crm.llm-dev patch U
++// f923abc and cl-2.crm.outreach), never the draft itself, which the sign-off hashes.
++// By cl-2.crm.gmail@dinis gen 2, 9 Dec 2026. Apache-2.0.
++import { readVault, outbox, draftBasisProblems, gmailMeta } from './crm.mjs';
++import { messageOf, problems as gmailProblems, rawMessage } from './gmail-send.js';
++import { verifyApproval, draftHash, draftProblems, fingerprint } from './signoff.mjs';
++import { parseKeyCode } from './vendor/pki/v0.2.28/message.js';
++
++const ISO = (d) => d.toISOString().replace(/\.\d+Z$/, 'Z');
++const unpemDer = (pem) => Uint8Array.from(atob(String(pem).replace(/-----[^-]+-----|\s/g, '')), (c) => c.charCodeAt(0));
++
++// The signing keys this page trusts for sign-offs: the vault's verified key records (crm/keys/<person>.json, crm.key/1),
++// each read from its key code and kept only if its signing fingerprint is the one recorded. extra: keys the host adds
++// (on the CRM's origin, this browser's own key, as the Outbox's checkApproval pins it).
++export async function pinnedKeys(V, extra = []) {
++  const out = [...extra];
++  for (const k of V?.keys || []) {
++    if (k?.schema !== 'crm.key/1' || !k.verified_by) continue;
++    const b = await parseKeyCode(k.code).catch(() => null);
++    if (!b || b.signing_fingerprint !== k.fp) continue;
++    const spki = unpemDer(b.sign);
++    if ((await fingerprint(spki)) !== k.fp) continue;
++    const who = (V.people || []).find((p) => p.id === k.person)?.name || k.person;
++    out.push({ fingerprint: k.fp, spki, name: who });
++  }
++  return out;
++}
++
++// Everything G1 needs to show and place one draft: { row, message, raw, problems, signer }. problems empty means the
++// person may press Add to Gmail.
++export async function addCheck(V, id, pinned) {
++  const row = outbox(V).find((r) => r.draft.id === id);
++  if (!row) return { problems: [`no Outbox draft ${id} in this vault`] };
++  const d = row.draft, problems = [];
++  const m = messageOf(gmailMeta(d), d.text);
++  problems.push(...draftProblems(d));
++  if (d.attachments?.length) problems.push('it has attachments, which Add to Gmail does not carry yet');
++  if (row.state === 'sent') problems.push('it is already sent');
++  let signer = null;
++  if (!row.approved) problems.push('it is not signed off');
++  else {
++    const c = await verifyApproval(d, row.approved, pinned, row.approved.batch_id);
++    if (c.ok) signer = c.signer; else problems.push(`its sign-off fails: ${c.reason}`);
++  }
++  problems.push(...draftBasisProblems(V, d));
++  problems.push(...gmailProblems(m, { sentToday: 0 }));
++  const placed = placedFor(V, id);
++  if (placed.length) problems.push(`it is already in Gmail (placed ${placed[0].at})`);
++  return { row, message: m, raw: problems.length ? '' : rawMessage(m), problems: [...new Set(problems)], signer };
++}
++
++// The record written after drafts.create: drafts/<id>.placed.json.
++export async function placedFile(row, res, { by, at = new Date() }) {
++  if (!by) throw new Error('set your name first');
++  if (!res?.id || !res?.message?.id) throw new Error('Gmail did not return the draft');
++  const record = { v: 1, draft_id: row.draft.id, where: 'gmail', at: typeof at === 'string' ? at : ISO(at), by, ref: { gmail_draft_id: res.id, gmail_message_id: res.message.id, ...(res.message.threadId ? { gmail_thread_id: res.message.threadId } : {}) }, draft_sha256: await draftHash(row.draft) };
++  return { path: `drafts/${row.draft.id}.placed.json`, record, text: JSON.stringify(record, null, 2) + '\n' };
++}
++
++// After Remove from Gmail: the placed record goes too (the page shows this before it writes it).
++export const unplacedFile = (id) => ({ path: `drafts/${id}.placed.json`, text: null });
++
++// The placements this vault records, newest first; for one draft with id.
++export const placedFor = (V, id = null) => (V?.placed || []).filter((p) => p?.where === 'gmail' && (!id || p.draft_id === id)).sort((a, b) => String(b.at).localeCompare(String(a.at)));
++export const PLACED = /^drafts\/[^/]+\.placed\.json$/;
++const parse = (t) => { try { return typeof t === 'string' ? JSON.parse(t) : t; } catch { return null; } };
++// The vault as this page reads it: the CRM's own read (crm.mjs readVault, which leaves placed records out of the Outbox),
++// plus placed: the drafts/<id>.placed.json records (kept here, not in readVault, whose read is frozen in /api/v1/).
++export const readGmailVault = (files) => ({ ...readVault(files), placed: Object.keys(files).filter((p) => PLACED.test(p)).sort().map((p) => parse(files[p])).filter((x) => x && x.v === 1) });
+diff --git a/crm/gmail/api.mjs b/crm/gmail/api.mjs
+new file mode 100644
+index 0000000..395e1f3
+--- /dev/null
++++ b/crm/gmail/api.mjs
+@@ -0,0 +1,41 @@
++// The only calls the Gmail page makes to Google, with fetch passed in, so tests run them against a stand-in. Endpoints:
++// oauth2.googleapis.com (tokeninfo, revoke) and gmail.googleapis.com (users.getProfile, users.drafts create, get, delete).
++// There is no sending here: neither Gmail's message send nor its draft send (tests/gmail.test.mjs reads this file to keep it so). The token is passed in
++// for each call and never kept by this module. By cl-2.crm.gmail@dinis gen 2, 9 Dec 2026. Apache-2.0.
++import { TOKENINFO, REVOKE } from './oauth.mjs';
++
++export const GMAIL = 'https://gmail.googleapis.com/gmail/v1/users/me';
++
++async function call(fetchFn, url, token, init = {}) {
++  const r = await fetchFn(url, { ...init, headers: { ...(init.headers || {}), Authorization: `Bearer ${token}` }, referrerPolicy: 'no-referrer', cache: 'no-store', credentials: 'omit' });
++  if (r.status === 204) return {};
++  const body = await r.json().catch(() => ({}));
++  if (!r.ok) throw new Error(`Gmail said ${r.status}: ${body?.error?.message || 'no reason given'}`);
++  return body;
++}
++
++export async function tokenInfo(fetchFn, token) {
++  const r = await fetchFn(`${TOKENINFO}?access_token=${encodeURIComponent(token)}`, { referrerPolicy: 'no-referrer', cache: 'no-store', credentials: 'omit' });
++  return r.json().catch(() => ({ error: 'unreadable answer' }));
++}
++
++// Disconnect: revoke at Google. The page forgets the token whatever the answer.
++export async function revoke(fetchFn, token) {
++  const r = await fetchFn(REVOKE, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ token }).toString(), referrerPolicy: 'no-referrer', cache: 'no-store', credentials: 'omit' });
++  return { ok: r.ok, status: r.status };
++}
++
++export const profile = (fetchFn, token) => call(fetchFn, `${GMAIL}/profile`, token);
++
++// drafts.create with { message: { raw, threadId? } }: returns { id, message: { id, threadId } }.
++export function createDraft(fetchFn, token, { raw, threadId = '' }) {
++  if (!raw) throw new Error('no message to place');
++  const message = threadId ? { raw, threadId } : { raw };
++  return call(fetchFn, `${GMAIL}/drafts`, token, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message }) });
++}
++const draftId = (id) => { if (!/^[A-Za-z0-9_-]{1,200}$/.test(id || '')) throw new Error('not a Gmail draft id'); return id; };
++export const getDraft = (fetchFn, token, id) => call(fetchFn, `${GMAIL}/drafts/${draftId(id)}?format=metadata`, token);
++export const deleteDraft = (fetchFn, token, id) => call(fetchFn, `${GMAIL}/drafts/${draftId(id)}`, token, { method: 'DELETE' });
++
++// Open in Gmail: the draft's own compose window (by its message id), in the signed-in account.
++export const openInGmail = (messageId) => `https://mail.google.com/mail/u/0/#drafts?compose=${encodeURIComponent(messageId)}`;
+diff --git a/crm/gmail/config.mjs b/crm/gmail/config.mjs
+new file mode 100644
+index 0000000..621cea6
+--- /dev/null
++++ b/crm/gmail/config.mjs
+@@ -0,0 +1,25 @@
++// Where the Gmail page lives, and the OAuth client it uses: the one module to change once Dinis answers.
++// Two homes, both built from the same files (crm/scripts/build-gmail.mjs):
++//   'own-origin': https://gmail.crm.tool.sovereignweb.site/ (security's F-G1: its own key pair, IndexedDB and storage;
++//                 the CRM passes it only a draft id; the page reads the vault itself, with the key the person gives it).
++//   'crm-origin': https://crm.tool.sovereignweb.site/app/gmail/ (only with Dinis's written acceptance that every CRM
++//                 page can use his Gmail token; compose only, in memory, F-G6).
++// client_id stays empty until Dinis makes the OAuth client for that origin in RiskMandate's Google Cloud project; while it
++// is empty the page says "not set up yet" and never goes to Google. A client id is public; there is no client secret.
++// By cl-2.crm.gmail@dinis gen 2, 9 Dec 2026. Apache-2.0.
++
++export const HOMES = {
++  'own-origin': { origin: 'https://gmail.crm.tool.sovereignweb.site', path: '/', crm: 'https://crm.tool.sovereignweb.site/app/' },
++  'crm-origin': { origin: 'https://crm.tool.sovereignweb.site', path: '/app/gmail/', crm: '/app/' },
++};
++
++export const HOME = 'own-origin';
++export const CLIENT_ID = '';
++export const HOSTED_DOMAIN = 'riskmandate.ai';
++
++export function configFor(home = HOME, clientId = CLIENT_ID) {
++  const h = HOMES[home];
++  if (!h) throw new Error(`no such home for the Gmail page: ${home}`);
++  return { home, origin: h.origin, redirect_uri: h.origin + h.path, crm: h.crm, client_id: clientId, hosted_domain: HOSTED_DOMAIN };
++}
++export const CONFIG = configFor();
+diff --git a/crm/gmail/experiment.json b/crm/gmail/experiment.json
+new file mode 100644
+index 0000000..2d2a264
+--- /dev/null
++++ b/crm/gmail/experiment.json
+@@ -0,0 +1,7 @@
++{
++  "id": "gmail-add-to-gmail",
++  "title": "Add to Gmail",
++  "line": "Put a signed-off Outbox draft into your own Gmail drafts (G0 Connect and G1 Add to Gmail). Nothing is sent.",
++  "owner": "cl-2.crm.gmail@dinis",
++  "default": false
++}
+diff --git a/crm/gmail/gmail.css b/crm/gmail/gmail.css
+new file mode 100644
+index 0000000..551f606
+--- /dev/null
++++ b/crm/gmail/gmail.css
+@@ -0,0 +1,13 @@
++/* The Add to Gmail page: plain, readable, one column. */
++:root { --fg: #1b1b1b; --bg: #fff; --muted: #5a5a5a; --line: #d0d0d0; --bad: #a00000; --ok: #146c2e; }
++@media (prefers-color-scheme: dark) { :root { --fg: #ececec; --bg: #161616; --muted: #b0b0b0; --line: #444; --bad: #ff8a8a; --ok: #7ad48f; } }
++body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
++main { max-width: 46rem; margin: 0 auto; padding: 1rem; }
++section { border-top: 1px solid var(--line); padding: 0.5rem 0 1rem; }
++label { display: block; margin-top: 0.5rem; }
++input { width: 100%; box-sizing: border-box; padding: 0.4rem; font: inherit; }
++button { margin-top: 0.5rem; padding: 0.4rem 0.8rem; font: inherit; }
++pre { white-space: pre-wrap; word-break: break-word; border: 1px solid var(--line); padding: 0.5rem; }
++.muted, .note { color: var(--muted); }
++.bad { color: var(--bad); }
++.ok { color: var(--ok); }
+diff --git a/crm/gmail/gmail.js b/crm/gmail/gmail.js
+new file mode 100644
+index 0000000..10c7d03
+--- /dev/null
++++ b/crm/gmail/gmail.js
+@@ -0,0 +1,134 @@
++// The Add to Gmail page (G0 Connect, G1 Add to Gmail). Wiring only: the checks are in oauth.mjs, api.mjs and add.mjs.
++// The Gmail token, the vault key and the write token live in this module's variables only: never in storage, never in
++// the URL after the first line below runs. By cl-2.crm.gmail@dinis gen 2, 9 Dec 2026. Apache-2.0.
++import { CONFIG } from './config.mjs';
++import { authUrl, newState, keepState, takeState, parseFragment, tokenInfoProblems, accountProblems } from './oauth.mjs';
++import * as API from './api.mjs';
++import { pinnedKeys, addCheck, placedFile, unplacedFile, placedFor, readGmailVault as readVault } from './add.mjs';
++import { openVault, readAll, writeFiles } from './vault.js';
++
++// The fragment holds Google's answer: read it, then take it out of the address bar at once.
++const HASH = location.hash;
++if (HASH) history.replaceState(null, '', location.pathname + location.search);
++// No framing: a meta policy cannot set frame-ancestors, so a framed page shows nothing (F-G1).
++const FRAMED = window.top !== window.self;
++
++const $ = (s) => document.querySelector(s);
++const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); e.append(...kids); return e; };
++const say = (sel, text, cls = 'muted') => { const e = $(sel); e.textContent = text; e.className = cls; };
++const WANT = 'crm.gmail.draft';
++let TOKEN = '', VAULT = null, V = null, PINNED = [];
++
++function nowIso() { return new Date().toISOString().replace(/\.\d+Z$/, 'Z'); }
++
++async function connect() {
++  if (!CONFIG.client_id) return say('#g-status', 'Not set up yet: this page has no Google sign-in client. Nothing was sent to Google.', 'bad');
++  const state = newState(crypto.getRandomValues(new Uint8Array(16)));
++  keepState(sessionStorage, state);
++  const id = $('#d-id').value.trim(); if (id) sessionStorage.setItem(WANT, id);
++  location.assign(authUrl(CONFIG, state, 'compose'));
++}
++
++async function arrive() {
++  const a = parseFragment(HASH, takeState(sessionStorage), 'compose');
++  if (a.none) return;
++  if (a.error) return say('#g-status', a.error, 'bad');
++  say('#g-status', 'Checking the token with Google…');
++  const bad = tokenInfoProblems(await API.tokenInfo(fetch, a.token), CONFIG, 'compose');
++  if (!bad.length) { try { bad.push(...accountProblems(await API.profile(fetch, a.token), CONFIG)); } catch (e) { bad.push(e.message); } }
++  if (bad.length) { await API.revoke(fetch, a.token).catch(() => {}); return say('#g-status', 'Not used, and revoked: ' + bad.join('; '), 'bad'); }
++  TOKEN = a.token;
++  say('#g-status', 'Connected: drafts only, for this tab. Disconnect when you are done.', 'ok');
++  $('#g-connect').hidden = true; $('#g-disconnect').hidden = false;
++}
++
++async function disconnect() {
++  const t = TOKEN; TOKEN = '';
++  $('#g-connect').hidden = false; $('#g-disconnect').hidden = true;
++  const r = t ? await API.revoke(fetch, t).catch(() => ({ ok: false })) : { ok: true };
++  say('#g-status', r.ok ? 'Disconnected, and revoked at Google.' : 'Forgotten here; Google did not confirm the revoke: remove access at myaccount.google.com.', r.ok ? 'muted' : 'bad');
++}
++
++async function openIt() {
++  const key = $('#v-key').value.trim(); $('#v-key').value = '';
++  if (!key) return say('#v-status', 'Give the vault key first.', 'bad');
++  say('#v-status', 'Reading your vault…');
++  try { VAULT = await openVault(key); V = readVault(await readAll(VAULT)); PINNED = await pinnedKeys(V); }
++  catch (e) { VAULT = null; V = null; return say('#v-status', 'Not opened: ' + e.message, 'bad'); }
++  say('#v-status', `Open. ${V.outbox.length} Outbox drafts; ${PINNED.length} verified signing keys.`, 'ok');
++  drawPlaced();
++}
++
++function emailView(m) {
++  return el('pre', {}, `To: ${m.to.join(', ')}\nSubject: ${m.subject}\n\n${m.text}`);
++}
++
++async function check() {
++  const out = $('#d-out'); out.replaceChildren();
++  if (!V) return out.append(el('p', { class: 'bad' }, 'Open your vault first.'));
++  const c = await addCheck(V, $('#d-id').value.trim(), PINNED);
++  if (c.message) out.append(el('p', {}, 'The exact email Gmail will hold:'), emailView(c.message));
++  if (c.problems.length) return out.append(el('p', { class: 'bad' }, 'Not added: ' + c.problems.join('; ') + '.'));
++  out.append(el('p', { class: 'ok' }, `Signed off by ${c.signer}; basis recorded; the Gmail tool's rules pass.`));
++  const b = el('button', { type: 'button' }, 'Add to Gmail'); out.append(b);
++  b.addEventListener('click', () => place(c, b));
++}
++
++async function place(c, b) {
++  const out = $('#d-out');
++  if (!TOKEN) return out.append(el('p', { class: 'bad' }, 'Connect Gmail first (step 1).'));
++  b.disabled = true;
++  let res; try { res = await API.createDraft(fetch, TOKEN, { raw: c.raw, threadId: c.message.threadId }); }
++  catch (e) { b.disabled = false; return out.append(el('p', { class: 'bad' }, 'Not added: ' + e.message)); }
++  out.append(el('p', { class: 'ok' }, 'In your Gmail drafts. '), el('a', { href: API.openInGmail(res.message.id), target: '_blank', rel: 'noopener noreferrer' }, 'Open in Gmail'));
++  const f = await placedFile(c.row, res, { by: $('#v-me').value.trim() || 'unnamed', at: nowIso() });
++  showThenWrite([f], 'Record where it went, in your vault:');
++}
++
++// The CRM's shown-then-written path: the files are shown as they will be written, then the person presses Write.
++function showThenWrite(files, line) {
++  const out = $('#d-out');
++  out.append(el('p', {}, line));
++  for (const f of files) out.append(el('pre', {}, `${f.path}\n${f.text == null ? '(removed)' : f.text}`));
++  const w = el('button', { type: 'button' }, 'Write to my vault'); out.append(w);
++  w.addEventListener('click', async () => {
++    const token = $('#v-token').value.trim();
++    if (!token) return out.append(el('p', { class: 'bad' }, 'Not written: give the write token (step 2).'));
++    w.disabled = true;
++    try { await writeFiles(VAULT, token, files.map(({ path, text }) => ({ path, text }))); V = readVault(await readAll(VAULT)); }
++    catch (e) { w.disabled = false; return out.append(el('p', { class: 'bad' }, 'Not written: ' + e.message)); }
++    out.append(el('p', { class: 'ok' }, 'Written.')); drawPlaced();
++  });
++}
++
++function drawPlaced() {
++  const out = $('#p-out'); out.replaceChildren();
++  const rows = placedFor(V);
++  if (!rows.length) return out.append(el('p', { class: 'muted' }, 'None yet.'));
++  const ul = el('ul'); out.append(ul);
++  for (const p of rows) {
++    const li = el('li', {}, `${p.draft_id}, ${p.at}, by ${p.by} `);
++    li.append(el('a', { href: API.openInGmail(p.ref.gmail_message_id), target: '_blank', rel: 'noopener noreferrer' }, 'Open in Gmail'), ' ');
++    const rm = el('button', { type: 'button' }, 'Remove from Gmail'); li.append(rm);
++    rm.addEventListener('click', async () => {
++      if (!TOKEN) return li.append(el('span', { class: 'bad' }, ' Connect Gmail first.'));
++      if (!confirm(`Remove draft ${p.draft_id} from your Gmail drafts?`)) return;
++      try { await API.deleteDraft(fetch, TOKEN, p.ref.gmail_draft_id); } catch (e) { return li.append(el('span', { class: 'bad' }, ' ' + e.message)); }
++      $('#d-out').replaceChildren(); showThenWrite([unplacedFile(p.draft_id)], 'Removed from Gmail. Take the record out of your vault:');
++    });
++    ul.append(li);
++  }
++}
++
++if (!FRAMED) {
++  $('#page').hidden = false;
++  const want = new URLSearchParams(location.search).get('draft') || sessionStorage.getItem(WANT) || '';
++  sessionStorage.removeItem(WANT);
++  if (/^[A-Za-z0-9._-]{1,80}$/.test(want)) $('#d-id').value = want;
++  $('#g-connect').addEventListener('click', connect);
++  $('#g-disconnect').addEventListener('click', disconnect);
++  $('#v-open').addEventListener('click', openIt);
++  $('#d-check').addEventListener('click', check);
++  addEventListener('pagehide', () => { TOKEN = ''; VAULT = null; V = null; });
++  arrive();
++}
+diff --git a/crm/gmail/index.html b/crm/gmail/index.html
+new file mode 100644
+index 0000000..c42cc6c
+--- /dev/null
++++ b/crm/gmail/index.html
+@@ -0,0 +1,78 @@
++<!doctype html>
++<html lang="en-GB">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://dev.send.sgraph.ai https://gmail.googleapis.com https://oauth2.googleapis.com; base-uri 'none'; form-action 'none'">
++<meta name="referrer" content="no-referrer">
++<title>Add to Gmail: CRM</title>
++<meta name="description" content="An experiment, off by default: put a signed-off CRM Outbox draft into your own Gmail drafts, from your browser. Nothing is sent.">
++<meta property="og:type" content="website">
++<meta property="og:site_name" content="CRM">
++<meta property="og:locale" content="en_GB">
++<meta property="og:url" content="__URL__">
++<meta property="og:title" content="Add to Gmail: CRM">
++<meta property="og:description" content="An experiment, off by default: put a signed-off CRM Outbox draft into your own Gmail drafts, from your browser. Nothing is sent.">
++<meta property="og:image" content="https://crm.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
++<meta property="og:image:type" content="image/jpeg">
++<meta property="og:image:width" content="1200">
++<meta property="og:image:height" content="630">
++<meta property="og:image:alt" content="CRM">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="twitter:title" content="Add to Gmail: CRM">
++<meta name="twitter:description" content="An experiment, off by default: put a signed-off CRM Outbox draft into your own Gmail drafts, from your browser. Nothing is sent.">
++<meta name="twitter:image" content="https://crm.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
++<link rel="stylesheet" href="gmail.css">
++</head>
++<body>
++<main id="page" hidden>
++  <h1>Add to Gmail</h1>
++  <p class="note">An experiment, off by default. This page puts a signed-off Outbox draft into your own Gmail drafts. It never sends: you send from Gmail yourself. Your Gmail access stays in this tab's memory and is gone when you close it.</p>
++
++  <section aria-labelledby="h-connect">
++    <h2 id="h-connect">1. Gmail</h2>
++    <p id="g-status" class="muted">Not connected.</p>
++    <button type="button" id="g-connect">Connect Gmail (drafts only)</button>
++    <button type="button" id="g-disconnect" hidden>Disconnect</button>
++  </section>
++
++  <section aria-labelledby="h-vault">
++    <h2 id="h-vault">2. Your CRM vault</h2>
++    <label for="v-key">Vault key</label>
++    <input id="v-key" type="password" autocomplete="off" spellcheck="false">
++    <label for="v-token">Write token (to record where the draft went)</label>
++    <input id="v-token" type="password" autocomplete="off" spellcheck="false">
++    <label for="v-me">Your name (recorded with the draft's placing)</label>
++    <input id="v-me" type="text" autocomplete="name">
++    <button type="button" id="v-open">Open</button>
++    <p id="v-status" class="muted">Kept in this tab's memory only.</p>
++  </section>
++
++  <section aria-labelledby="h-draft">
++    <h2 id="h-draft">3. The draft</h2>
++    <label for="d-id">Outbox draft id</label>
++    <input id="d-id" type="text" autocomplete="off" spellcheck="false">
++    <button type="button" id="d-check">Check</button>
++    <div id="d-out"></div>
++  </section>
++
++  <section aria-labelledby="h-placed">
++    <h2 id="h-placed">Drafts this page put in Gmail</h2>
++    <div id="p-out"><p class="muted">Open your vault to see them.</p></div>
++  </section>
++</main>
++<script defer src="vendor/sg-vault/v0.2.3/sg-send/sg-send-crypto.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-send/sg-send.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault-crypto.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault-object-store.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault-ref-manager.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault-commit.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault--file-ops.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault--folder-ops.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault--sync.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault--history.js"></script>
++<script defer src="vendor/sg-vault/v0.2.3/sg-vault/sg-vault--branches.js"></script>
++<script type="module" src="gmail.js"></script>
++</body>
++</html>
+diff --git a/crm/gmail/oauth.mjs b/crm/gmail/oauth.mjs
+new file mode 100644
+index 0000000..7536e69
+--- /dev/null
++++ b/crm/gmail/oauth.mjs
+@@ -0,0 +1,70 @@
++// G0 Connect: Google's sign-in for a page with no server, as pure functions (no page access), so tests run them.
++// Ported from the Email Cell PoC's src/app/oauth.js (AgentiCCells__Cell__Email 92bb7de): the person goes to Google's own
++// consent screen and comes back with an access token in the URL fragment, which a browser never sends to a server. No
++// Google script is loaded. Changes from the PoC, from cl-2.crm.security's review (Site__Agent__Security 307de3c, 8cbaaab):
++// the client id and redirect come from config.mjs; the only scope is gmail.compose (G1), asked on its own press; any
++// other scope granted means the token is not used; state is random per attempt and used once; the token is checked at
++// Google's tokeninfo (aud, account domain, exact scope) before any use; no refresh token (response_type=token) and the
++// token is never kept at rest. By cl-2.crm.gmail@dinis gen 2, 9 Dec 2026. Apache-2.0.
++
++export const AUTH_ENDPOINT = 'https://accounts.google.com/o/oauth2/v2/auth';
++export const TOKENINFO = 'https://oauth2.googleapis.com/tokeninfo';
++export const REVOKE = 'https://oauth2.googleapis.com/revoke';
++export const COMPOSE_SCOPE = 'https://www.googleapis.com/auth/gmail.compose';
++// The scopes this page may ever ask for, by POC. Only G1's is here: G2 to G8 add theirs only on the page's own origin.
++export const SCOPES = { compose: COMPOSE_SCOPE };
++export const STATE_KEY = 'crm.gmail.state';
++
++export const newState = (randomBytes) => Array.from(randomBytes, (b) => b.toString(16).padStart(2, '0')).join('');
++
++export function authUrl(cfg, state, want = 'compose') {
++  if (!cfg?.client_id) throw new Error('the Gmail page is not set up yet: it has no OAuth client id');
++  const scope = SCOPES[want];
++  if (!scope) throw new Error(`this page does not ask for ${want}`);
++  if (!/^[0-9a-f]{32,}$/.test(state || '')) throw new Error('state must be at least 16 random bytes, in hex');
++  const q = new URLSearchParams({ client_id: cfg.client_id, redirect_uri: cfg.redirect_uri, response_type: 'token', scope, state, hd: cfg.hosted_domain, include_granted_scopes: 'false', prompt: 'select_account' });
++  return `${AUTH_ENDPOINT}?${q}`;
++}
++
++// The state of one sign-in attempt, kept in sessionStorage (store: { getItem, setItem, removeItem }) and used once:
++// reading it removes it, so a replayed or second answer finds none.
++export function keepState(store, state) { store.setItem(STATE_KEY, state); }
++export function takeState(store) { const s = store.getItem(STATE_KEY); store.removeItem(STATE_KEY); return s || ''; }
++
++// Google's answer from the fragment: { none } | { error } | { token, expiresIn, scope }. want: the scope asked for.
++export function parseFragment(hash, expectedState, want = 'compose') {
++  const f = new URLSearchParams(String(hash || '').replace(/^#/, ''));
++  if (!f.toString()) return { none: true };
++  if (f.get('error')) return { error: `Google said: ${f.get('error')}` };
++  if (!expectedState || f.get('state') !== expectedState) return { error: "the answer did not match this page's sign-in request (state), so it was ignored" };
++  const token = f.get('access_token');
++  if (!token || f.get('token_type')?.toLowerCase() !== 'bearer') return { error: 'no access token in the answer' };
++  const granted = (f.get('scope') || '').split(' ').filter(Boolean);
++  const asked = SCOPES[want];
++  if (granted.length !== 1 || granted[0] !== asked) return { error: `Google granted ${granted.join(' ') || 'nothing'}, not exactly ${asked}; the token was not used` };
++  return { token, expiresIn: Number(f.get('expires_in') || 0), scope: granted[0] };
++}
++
++// Every reason not to use a token, from Google's tokeninfo answer; empty means it is the one this page asked for.
++// tokeninfo names the account only with an openid or email scope, which this page does not ask for, so the account's
++// domain is also checked from Gmail's own profile answer (accountProblems, below) before any draft is made.
++export function tokenInfoProblems(info, cfg, want = 'compose') {
++  const out = [];
++  if (!info || typeof info !== 'object') return ['no answer from tokeninfo'];
++  if (info.error || info.error_description) out.push(`tokeninfo said: ${info.error_description || info.error}`);
++  if (info.aud !== cfg.client_id && info.azp !== cfg.client_id) out.push('the token was not made for this page (aud)');
++  const granted = String(info.scope || '').split(' ').filter(Boolean);
++  if (granted.length !== 1 || granted[0] !== SCOPES[want]) out.push(`the token carries ${granted.join(' ') || 'no scope'}, not exactly ${SCOPES[want]}`);
++  if (info.hd !== undefined && info.hd !== cfg.hosted_domain) out.push(`the account is not a ${cfg.hosted_domain} account`);
++  if (info.email && !String(info.email).toLowerCase().endsWith('@' + cfg.hosted_domain)) out.push(`the account is not a ${cfg.hosted_domain} account`);
++  if (!(Number(info.expires_in) > 0)) out.push('the token has expired');
++  if (info.refresh_token || info.access_type === 'offline') out.push('offline access was granted; this page never asks for it');
++  return out;
++}
++
++// The Gmail account behind the token (users.getProfile's emailAddress) must be one of the hosted domain's.
++export function accountProblems(profile, cfg) {
++  const e = String(profile?.emailAddress || '').toLowerCase();
++  if (!e) return ['Gmail did not say which account this is'];
++  return e.endsWith('@' + cfg.hosted_domain) ? [] : [`${e} is not a ${cfg.hosted_domain} account; disconnect and choose that account`];
++}
+diff --git a/crm/model/crm.mjs b/crm/model/crm.mjs
+index 2d6111d..7b06e1d 100644
+--- a/crm/model/crm.mjs
++++ b/crm/model/crm.mjs
+@@ -198,8 +198,9 @@ export function readVault(files, { vault_id = null } = {}) {
+     people_in_both: ppl.both,
+     // drafts/: the twin's own drafts (any shape but v:1), the outbox drafts (v:1, the signed-batch format agreed with
+     // mail.dev.a and a.mail.conductor, 24 Nov 2026) and their sign-offs (drafts/<id>.approved.json); sent/: what the cell sent.
+-    drafts: Object.keys(files).filter((p) => p.startsWith('drafts/') && p.endsWith('.json') && !p.endsWith('.approved.json')).sort().map((p) => json(files[p])).filter((d) => d.v !== 1),
+-    outbox: Object.keys(files).filter((p) => /^drafts\/[^/]+\.json$/.test(p) && !p.endsWith('.approved.json')).sort().map((p) => json(files[p])).filter((d) => d.v === 1),
++    drafts: Object.keys(files).filter((p) => p.startsWith('drafts/') && p.endsWith('.json') && !p.endsWith('.approved.json') && !p.endsWith('.placed.json')).sort().map((p) => json(files[p])).filter((d) => d.v !== 1),
++    // drafts/<id>.placed.json (where a person placed a draft, G1 Add to Gmail, crm/gmail/add.mjs) is neither a draft nor an outbox draft.
++    outbox: Object.keys(files).filter((p) => /^drafts\/[^/]+\.json$/.test(p) && !p.endsWith('.approved.json') && !p.endsWith('.placed.json')).sort().map((p) => json(files[p])).filter((d) => d.v === 1),
+     approvals: Object.keys(files).filter((p) => /^drafts\/[^/]+\.approved\.json$/.test(p)).sort().map((p) => json(files[p])),
+     sent: under(files, 'sent/'),
+     threads: under(files, 'mail/threads/'),
+diff --git a/crm/scripts/build-gmail.mjs b/crm/scripts/build-gmail.mjs
+new file mode 100644
+index 0000000..93b8f1e
+--- /dev/null
++++ b/crm/scripts/build-gmail.mjs
+@@ -0,0 +1,32 @@
++// Build the Add to Gmail page (crm/gmail/) into its own folder, for whichever home Dinis chooses (crm/gmail/config.mjs):
++// its own origin (gmail.crm.tool.sovereignweb.site, served from the output folder's root) or /app/gmail/ on the CRM's
++// origin. Nothing of the CRM's page code is loaded from the CRM's origin: what the page needs is copied in, unedited
++// (crm.mjs, vault.js, the Gmail tool's signoff.mjs and send.js at e31d4c2, sg-vault and pki). No pki.js page key: the
++// page keeps nothing at rest. Use: node crm/scripts/build-gmail.mjs [out] [home].
++// By cl-2.crm.gmail@dinis gen 2, 9 Dec 2026. Apache-2.0.
++import { cpSync, rmSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
++import { join, dirname } from 'node:path';
++import { fileURLToPath } from 'node:url';
++import { configFor, HOME } from '../gmail/config.mjs';
++
++const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
++const SRC = ['config.mjs', 'oauth.mjs', 'api.mjs', 'add.mjs', 'gmail.js', 'gmail.css'];
++
++export function buildGmail(out = join(ROOT, 'crm/_build/gmail'), home = HOME) {
++  const cfg = configFor(home);
++  rmSync(out, { recursive: true, force: true });
++  mkdirSync(out, { recursive: true });
++  for (const f of SRC) cpSync(join(ROOT, 'crm/gmail', f), join(out, f));
++  // config.mjs as built names the home it was built for.
++  writeFileSync(join(out, 'config.mjs'), readFileSync(join(ROOT, 'crm/gmail/config.mjs'), 'utf8').replace(/^export const HOME = '[^']*';$/m, `export const HOME = '${home}';`));
++  writeFileSync(join(out, 'index.html'), readFileSync(join(ROOT, 'crm/gmail/index.html'), 'utf8').replaceAll('__URL__', cfg.redirect_uri));
++  cpSync(join(ROOT, 'crm/model/crm.mjs'), join(out, 'crm.mjs'));
++  cpSync(join(ROOT, 'crm/site/vault.js'), join(out, 'vault.js'));
++  cpSync(join(ROOT, 'crm/vendor/gmail-signoff/e31d4c2/signoff.mjs'), join(out, 'signoff.mjs'));
++  cpSync(join(ROOT, 'crm/vendor/gmail-send/e31d4c2/send.js'), join(out, 'gmail-send.js'));
++  cpSync(join(ROOT, 'crm/vendor/sg-vault'), join(out, 'vendor/sg-vault'), { recursive: true });
++  cpSync(join(ROOT, 'crm/vendor/pki'), join(out, 'vendor/pki'), { recursive: true });
++  return out;
++}
++
++if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(buildGmail(process.argv[2] || undefined, process.argv[3] || undefined));
+diff --git a/crm/tests/gmail.test.mjs b/crm/tests/gmail.test.mjs
+new file mode 100644
+index 0000000..4b1f162
+--- /dev/null
++++ b/crm/tests/gmail.test.mjs
+@@ -0,0 +1,196 @@
++// Tests for the Add to Gmail page (G0 Connect, G1 Add to Gmail), with made-up mail at reserved example domains and a
++// stand-in for Google: no real token, no call to Google. By cl-2.crm.gmail@dinis gen 2, 9 Dec 2026. Apache-2.0.
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { readFileSync, readdirSync, mkdtempSync } from 'node:fs';
++import { join } from 'node:path';
++import { tmpdir } from 'node:os';
++import { buildGmail } from '../scripts/build-gmail.mjs';
++
++const OUT = buildGmail(mkdtempSync(join(tmpdir(), 'gmail-')));
++const G = (f) => import(join(OUT, f));
++const O = await G('oauth.mjs'), A = await G('api.mjs'), ADD = await G('add.mjs'), C = await G('config.mjs');
++const { readVault, outboxDraftFile, approvalFile } = await G('crm.mjs');
++const B = await G('signoff.mjs');
++const { generate } = await import(join(OUT, 'vendor/pki/v0.2.28/keys.js'));
++const { keyCode } = await import(join(OUT, 'vendor/pki/v0.2.28/message.js'));
++const CFG = C.configFor('own-origin', '123-test.apps.googleusercontent.com');
++const STATE = 'ab'.repeat(16);
++const FAKE = 'test-token-not-real';
++
++test('gmail page: CSP is the agreed one, with no inline script and no Google script', () => {
++  const html = readFileSync(join(OUT, 'index.html'), 'utf8');
++  const csp = html.match(/Content-Security-Policy" content="([^"]+)"/)[1];
++  assert.equal(csp, "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://dev.send.sgraph.ai https://gmail.googleapis.com https://oauth2.googleapis.com; base-uri 'none'; form-action 'none'");
++  assert.match(html, /<meta name="referrer" content="no-referrer">/);
++  assert.ok(!/<script(?![^>]*\bsrc=)/.test(html), 'no inline script');
++  assert.ok(!/google\.com\/|gstatic|apis\.google/.test([...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map((m) => m[1]).join(' ')), 'no Google script');
++  assert.ok(!html.includes('__URL__'), 'the page URL is filled in');
++});
++
++test('gmail page: the main CRM page CSP is unchanged', () => {
++  const html = readFileSync(new URL('../site/index.html', import.meta.url), 'utf8');
++  assert.equal(html.match(/Content-Security-Policy" content="([^"]+)"/)[1], "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://dev.send.sgraph.ai; base-uri 'none'; form-action 'none'");
++});
++
++test('gmail page: no send call anywhere in its own code, and only the agreed hosts', () => {
++  for (const f of ['oauth.mjs', 'api.mjs', 'add.mjs', 'gmail.js', 'config.mjs']) {
++    const src = readFileSync(join(OUT, f), 'utf8');
++    assert.ok(!/messages\/send|messages\.send|drafts\/send|drafts\.send|\/send['"`?]/.test(src), `${f} sends nothing`);
++    assert.ok(!/refresh_token['"]?\s*:|access_type=offline|localStorage\.setItem/.test(src) || f === 'oauth.mjs', `${f} keeps nothing at rest`);
++    for (const h of src.match(/https:\/\/[a-z0-9.-]+/g) || []) assert.ok(['https://accounts.google.com', 'https://oauth2.googleapis.com', 'https://gmail.googleapis.com', 'https://mail.google.com', 'https://gmail.crm.tool.sovereignweb.site', 'https://crm.tool.sovereignweb.site', 'https://www.googleapis.com'].includes(h), `${f}: ${h}`);
++  }
++  assert.ok(!/localStorage/.test(readFileSync(join(OUT, 'gmail.js'), 'utf8')), 'the page uses no localStorage');
++});
++
++test('G0: sign-in URL asks for gmail.compose only, as a token, no offline access, with the configured client', () => {
++  const u = new URL(O.authUrl(CFG, STATE));
++  assert.equal(u.origin + u.pathname, O.AUTH_ENDPOINT);
++  assert.equal(u.searchParams.get('scope'), 'https://www.googleapis.com/auth/gmail.compose');
++  assert.equal(u.searchParams.get('response_type'), 'token');
++  assert.equal(u.searchParams.get('client_id'), CFG.client_id);
++  assert.equal(u.searchParams.get('redirect_uri'), 'https://gmail.crm.tool.sovereignweb.site/');
++  assert.equal(u.searchParams.get('hd'), 'riskmandate.ai');
++  assert.equal(u.searchParams.get('include_granted_scopes'), 'false');
++  assert.equal(u.searchParams.get('access_type'), null);
++  assert.throws(() => O.authUrl(C.configFor('own-origin', ''), STATE), /not set up yet/);
++  assert.throws(() => O.authUrl(CFG, STATE, 'send'), /does not ask/);
++  assert.throws(() => O.authUrl(CFG, 'short'), /state/);
++  assert.equal(C.configFor('crm-origin', 'x').redirect_uri, 'https://crm.tool.sovereignweb.site/app/gmail/');
++  assert.equal(C.CLIENT_ID, '', 'no client id until Dinis makes one');
++});
++
++test('G0: state is used once', () => {
++  const m = new Map(), store = { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v), removeItem: (k) => m.delete(k) };
++  O.keepState(store, STATE);
++  assert.equal(O.takeState(store), STATE);
++  assert.equal(O.takeState(store), '', 'a second answer finds no state');
++  const hash = `#state=${STATE}&access_token=${FAKE}&token_type=Bearer&expires_in=3599&scope=${encodeURIComponent(O.COMPOSE_SCOPE)}`;
++  assert.match(O.parseFragment(hash, '').error, /state/);
++  assert.match(O.parseFragment(hash, 'cd'.repeat(16)).error, /state/);
++  assert.equal(O.parseFragment(hash, STATE).token, FAKE);
++  assert.deepEqual(O.parseFragment('', STATE), { none: true });
++});
++
++test('G0: any scope other than exactly gmail.compose is refused', () => {
++  const h = (scope) => `#state=${STATE}&access_token=${FAKE}&token_type=Bearer&expires_in=3599&scope=${encodeURIComponent(scope)}`;
++  for (const s of ['https://www.googleapis.com/auth/gmail.send', `${O.COMPOSE_SCOPE} https://www.googleapis.com/auth/gmail.readonly`, `${O.COMPOSE_SCOPE} https://mail.google.com/`, ''])
++    assert.match(O.parseFragment(h(s), STATE).error, /not exactly|no access token/, s);
++  assert.match(O.parseFragment(`#state=${STATE}&error=access_denied`, STATE).error, /access_denied/);
++});
++
++test('G0: tokeninfo and the account are checked before use', () => {
++  const good = { aud: CFG.client_id, azp: CFG.client_id, scope: O.COMPOSE_SCOPE, expires_in: '3500' };
++  assert.deepEqual(O.tokenInfoProblems(good, CFG), []);
++  assert.match(O.tokenInfoProblems({ ...good, aud: 'other', azp: 'other' }, CFG).join(), /aud/);
++  assert.match(O.tokenInfoProblems({ ...good, scope: `${O.COMPOSE_SCOPE} https://www.googleapis.com/auth/gmail.send` }, CFG).join(), /not exactly/);
++  assert.match(O.tokenInfoProblems({ ...good, hd: 'example.com' }, CFG).join(), /riskmandate\.ai/);
++  assert.match(O.tokenInfoProblems({ ...good, expires_in: '0' }, CFG).join(), /expired/);
++  assert.match(O.tokenInfoProblems({ error_description: 'Invalid Value' }, CFG).join(), /Invalid Value/);
++  assert.deepEqual(O.accountProblems({ emailAddress: 'someone@riskmandate.ai' }, CFG), []);
++  assert.match(O.accountProblems({ emailAddress: 'someone@example.com' }, CFG).join(), /not a riskmandate\.ai account/);
++});
++
++// A stand-in for Google: records every call; never reaches the network.
++function standIn() {
++  const calls = [];
++  const fetchFn = async (url, init = {}) => {
++    calls.push({ url, method: init.method || 'GET', body: init.body, auth: init.headers?.Authorization, referrerPolicy: init.referrerPolicy, credentials: init.credentials });
++    const u = new URL(url);
++    const reply = (status, body) => ({ ok: status < 300, status, json: async () => body });
++    if (u.host === 'oauth2.googleapis.com' && u.pathname === '/revoke') return reply(200, {});
++    if (u.host === 'oauth2.googleapis.com' && u.pathname === '/tokeninfo') return reply(200, { aud: CFG.client_id, scope: O.COMPOSE_SCOPE, expires_in: '3500' });
++    if (u.pathname.endsWith('/drafts') && init.method === 'POST') return reply(200, { id: 'r-made-up-1', message: { id: 'm-made-up-1', threadId: 't-made-up-1' } });
++    if (/\/drafts\/[^/]+$/.test(u.pathname) && init.method === 'DELETE') return { ok: true, status: 204, json: async () => ({}) };
++    return reply(404, { error: { message: 'not in the stand-in' } });
++  };
++  return { calls, fetchFn };
++}
++
++test('G0: Disconnect revokes at Google; calls carry the token only in the header, no referrer, no cookies', async () => {
++  const s = standIn();
++  assert.deepEqual(await A.revoke(s.fetchFn, FAKE), { ok: true, status: 200 });
++  assert.equal(s.calls[0].url, 'https://oauth2.googleapis.com/revoke');
++  assert.equal(s.calls[0].method, 'POST');
++  assert.match(s.calls[0].body, /token=test-token-not-real/);
++  await A.createDraft(s.fetchFn, FAKE, { raw: 'eA' });
++  assert.equal(s.calls[1].auth, `Bearer ${FAKE}`);
++  assert.ok(!s.calls[1].url.includes(FAKE));
++  assert.equal(s.calls[1].referrerPolicy, 'no-referrer');
++  assert.equal(s.calls[1].credentials, 'omit');
++  assert.throws(() => A.getDraft(s.fetchFn, FAKE, '../send'), /not a Gmail draft id/);
++});
++
++// A made-up vault: one company, one person with a basis, a verified signing key, one draft signed off by that key.
++async function vault({ basis = true, sign = true, keyRecorded = true } = {}) {
++  const files = {
++    'orgs/o01.json': { id: 'o01', name: 'Example Analytics (demo)', domain: 'analytics.example.com', synthetic: true },
++    'people/p01.json': { id: 'p01', org: 'o01', name: 'Pat Example (demo)', emails: ['pat@analytics.example.com'], ...(basis ? { email_basis: { text: 'Asked us to write (made up, test data)', by: 'Owner A', at: '2026-12-08T10:00:00Z' } } : {}) },
++  };
++  const withBasis = { ...files, 'people/p01.json': { ...files['people/p01.json'], email_basis: { text: 'x (test)', by: 'Owner A', at: '2026-12-08T10:00:00Z' } } };
++  const [d] = outboxDraftFile(readVault(withBasis), { id: 'd-g1', org: 'o01', person: 'p01', subject: 'A made-up hello', text: 'Hello Pat, this is test data.', created_at: '2026-12-08T11:00:00Z', created_by: 'Owner A' });
++  files[d.path] = d.text;
++  const id = await generate('signer (test)');
++  const bundle = id.bundle;
++  if (sign) {
++    const priv = await crypto.subtle.importKey('pkcs8', id.private.sign, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
++    const spki = Uint8Array.from(atob(String(bundle.sign).replace(/-----[^-]+-----|\s/g, '')), (c) => c.charCodeAt(0));
++    const a = await B.approve(priv, spki, JSON.parse(d.text), B.newBatchId(new Date('2026-12-08T11:05:00Z')), new Date('2026-12-08T11:05:00Z'));
++    const f = approvalFile(a); files[f.path] = f.text;
++  }
++  if (keyRecorded) files['crm/keys/p01.json'] = { schema: 'crm.key/1', person: 'p01', code: keyCode(bundle).code, fp: bundle.signing_fingerprint, enc_fp: bundle.fingerprint, label: '', how: 'text', verified_by: 'Owner A', verified_at: '2026-12-08T10:30:00Z', verifier: 'k1.x', verifier_fp: 'sha256:0000000000000000' };
++  return files;
++}
++
++test('G1: a signed-off draft with a basis passes, shows the exact email, and is placed as a Gmail draft only', async () => {
++  const V = readVault(await vault()), pinned = await ADD.pinnedKeys(V);
++  assert.equal(pinned.length, 1);
++  const c = await ADD.addCheck(V, 'd-g1', pinned);
++  assert.deepEqual(c.problems, []);
++  assert.equal(c.signer, 'Pat Example (demo)');
++  assert.deepEqual(c.message.to, ['pat@analytics.example.com']);
++  const s = standIn();
++  const res = await A.createDraft(s.fetchFn, FAKE, { raw: c.raw, threadId: c.message.threadId });
++  assert.equal(s.calls.length, 1);
++  assert.equal(s.calls[0].url, 'https://gmail.googleapis.com/gmail/v1/users/me/drafts');
++  const body = JSON.parse(s.calls[0].body);
++  assert.deepEqual(Object.keys(body), ['message']);
++  const mime = Buffer.from(body.message.raw, 'base64url').toString('utf8');
++  assert.match(mime, /^To: pat@analytics\.example\.com\r\nSubject: A made-up hello\r\n/);
++  const f = await ADD.placedFile(c.row, res, { by: 'Owner A', at: '2026-12-08T11:10:00Z' });
++  assert.equal(f.path, 'drafts/d-g1.placed.json');
++  assert.deepEqual(Object.keys(f.record), ['v', 'draft_id', 'where', 'at', 'by', 'ref', 'draft_sha256']);
++  assert.deepEqual(f.record.ref, { gmail_draft_id: 'r-made-up-1', gmail_message_id: 'm-made-up-1', gmail_thread_id: 't-made-up-1' });
++  assert.equal(f.record.draft_sha256, c.row.approved.draft_sha256, 'the placing names the bytes that were signed off');
++  assert.ok(!f.path.endsWith('d-g1.json'), 'never the draft itself');
++  // Read back: the placing is not an Outbox draft, and the draft cannot be placed twice.
++  const V2 = ADD.readGmailVault({ ...(await vault()), [f.path]: f.text });
++  assert.equal(V2.outbox.length, 1);
++  assert.equal(ADD.placedFor(V2, 'd-g1').length, 1);
++  assert.deepEqual(ADD.unplacedFile('d-g1'), { path: 'drafts/d-g1.placed.json', text: null });
++});
++
++test('G1: refuses a changed draft, an unsigned draft, an unknown signer, a draft without basis, and one the rules refuse', async () => {
++  const files = await vault();
++  const changed = { ...files, 'drafts/d-g1.json': JSON.stringify({ ...JSON.parse(files['drafts/d-g1.json']), subject: 'Changed after sign-off' }, null, 2) + '\n' };
++  let V = readVault(changed); assert.match((await ADD.addCheck(V, 'd-g1', await ADD.pinnedKeys(V))).problems.join(), /changed after it was signed off/);
++  V = readVault(await vault({ sign: false })); assert.match((await ADD.addCheck(V, 'd-g1', await ADD.pinnedKeys(V))).problems.join(), /not signed off/);
++  V = readVault(await vault({ keyRecorded: false })); assert.match((await ADD.addCheck(V, 'd-g1', await ADD.pinnedKeys(V))).problems.join(), /not pinned/);
++  V = readVault(await vault({ basis: false })); assert.match((await ADD.addCheck(V, 'd-g1', await ADD.pinnedKeys(V))).problems.join(), /no recorded basis/);
++  const leaky = { ...files, 'drafts/d-g1.json': JSON.stringify({ ...JSON.parse(files['drafts/d-g1.json']), text: 'key: ' + '-----BEGIN ' + 'PRIVATE KEY-----' + '\n' }, null, 2) + '\n' };
++  V = readVault(leaky); assert.match((await ADD.addCheck(V, 'd-g1', await ADD.pinnedKeys(V))).problems.join(), /private key/);
++  V = readVault(files); assert.match((await ADD.addCheck(V, 'nope', [])).problems.join(), /no Outbox draft/);
++  const c = await ADD.addCheck(readVault(leaky), 'd-g1', []); assert.equal(c.raw, '', 'nothing to place when refused');
++});
++
++test('G1: a key record whose code is not its fingerprint is not pinned', async () => {
++  const files = await vault();
++  files['crm/keys/p01.json'] = { ...files['crm/keys/p01.json'], fp: 'sha256:1111111111111111' };
++  assert.equal((await ADD.pinnedKeys(readVault(files))).length, 0);
++});
++
++test('experiment toggle: one entry, ux\'s shape, off by default', () => {
++  const x = JSON.parse(readFileSync(new URL('../gmail/experiment.json', import.meta.url), 'utf8'));
++  assert.deepEqual(Object.keys(x).sort(), ['default', 'id', 'line', 'owner', 'title']);
++  assert.equal(x.default, false);
++});
+-- 
+2.43.0
+

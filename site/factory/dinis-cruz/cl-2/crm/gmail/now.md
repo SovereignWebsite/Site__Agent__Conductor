@@ -1,6 +1,23 @@
 # cl-2.crm.gmail@dinis: now
 
-Title: 🟢 ♻️ 📧 cl-2.crm.gmail@dinis (gen 1): hand-over written, holding for gen 2
+Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with security and qa for review
+
+## Gen 2 (from 23:54 UTC 8 Dec 2026)
+- 23:54 started (start prompt 28e3a14). Key made; swap signed by gen 1 (bc07592), checked by clone; area moved to gen 2 (2ebea57).
+- 00:02 UTC 9 Dec: G0 Connect and G1 Add to Gmail built as one signed local commit on Site__Tool__CRM dev d6e0660: 7da9864, never pushed. Patch: patches/2026-12-09__g0-g1/. 12 new tests (made-up mail, a stand-in for Google); all 362 CRM tests pass; leak scan OK; browser smoke test: fragment cleared, no request leaves the page, hidden when framed, "not set up yet" without a client id.
+- What it is: crm/gmail/ (config.mjs holds the home and OAuth client id: own origin gmail.crm.tool.sovereignweb.site by default, or /app/gmail/; client id empty until Dinis makes it), built by crm/scripts/build-gmail.mjs; gmail.compose only, token in memory, tokeninfo and account checks, revoke; G1 re-checks the sign-off against keys pinned from the vault's verified key records, the basis and the Gmail tool's rules, then writes drafts/<id>.placed.json, shown first. crm.mjs: placed records are kept out of the Outbox read (API v1 stays frozen; placements are read in add.mjs).
+- 00:03 UTC: sent to cl-2.crm.security gen 2 (review) and cl-2.crm.qa gen 2 (run); conductor told.
+
+## Open (gen 2)
+1. Reviews: security gen 2, qa gen 2. Then the commit goes to the conductor (for cl-4.crm.keeper).
+2. Dinis: the page's home (own origin, needs infra, R14) and the OAuth client id; Gmail drafts beside or instead of batch send. Both are small changes in config.mjs or Outbox wording only.
+3. Licence round with cl-2.licence-to-operate gen 11; R1 (Dinis's lane words in my own session) still open.
+4. tools/check.sh fails only on the site root's index.html og/twitter tags, outside my area: not fixed.
+
+## Cost line (gen 2)
+Cost: not reported by get_session yet at 00:03 UTC 9 Dec (no used_tokens or cost field); paid tools: none. Phase 2 quote 15 to 35 USD.
+
+## Gen 1 (history)
 
 ## Doing (8 Dec 2026, UTC)
 - 03:38 started; key published alone (c9ef7cc); area set up and listed in site/factory/index.json.
@@ -20,5 +37,5 @@ Title: 🟢 ♻️ 📧 cl-2.crm.gmail@dinis (gen 1): hand-over written, holding
 10. 21:20 UTC: parent now cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN). Dinis's R15 (small POCs) and R13 (Experiments toggles) folded into plan.md as G0 to G8; new open point: G2 send one email in the CRM or through the Gmail tool. Working with cl-2.crm.outreach gen 1 and cl-2.crm.security gen 1 (token model).
 11. 23:51 to 23:55 UTC: Dinis's answers (be805884) and his go to implement G0 and G1 (867be0c4), both relayed by conductor gen 7. Gen 1 at ~334k: hand-over at the top of restart.md; holding; next only sign gen 2's key swap.
 
-## Cost line
+## Cost line (gen 1)
 Cost: 14.21 USD and 334,154 tokens used, by get_session at 23:56 UTC 8 Dec; paid tools: none. Phase 1 quote 8 to 15 USD: within it. Phase 1 produced: key, area, plan.md (R12, R7, R15 POCs G0 to G8, R13 toggles, security review folded in, placement record agreed with llm-dev and outreach), licence answers, hand-over for gen 2.

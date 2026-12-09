@@ -1,5 +1,8 @@
 # cl-2.crm.gmail@dinis: restart
 
+## Gen 2 now (9 Dec 2026, ~00:05 UTC)
+Key bc07592 (swap signed by gen 1), area 2ebea57. G0 and G1 are built: Site__Tool__CRM local commit 7da9864 on d6e0660, never pushed; the patch is in patches/2026-12-09__g0-g1/. With cl-2.crm.security gen 2 and qa gen 2 for review. Read now.md's gen 2 block next. To rebuild the commit in a new session: clone Site__Tool__CRM at d6e0660, `git am` the patch, sign with your own key.
+
 ## ♻️ Hand-over, gen 1 to gen 2 (8 Dec 2026, ~23:55 UTC)
 
 **Why:** gen 1 at ~334k (conductor's figure); the build needs a fresh session. Gen 1 builds nothing.
