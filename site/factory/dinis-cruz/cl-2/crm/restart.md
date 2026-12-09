@@ -6,7 +6,7 @@
 
 - Gen 12: session_01Kw9UwCnUBKXNyGotLuyrfo, key 43cb1e9 (sha256:18b5337bf403916b, signing sha256:5c8dedb3cf4f3b93), swapped in by gen 11; checked by clone (43cb1e9 and bf6ab4b verify against gen 11's retired key, which matches its key at 3ab7366; key file matches mine). Vault keys iyrukqrv and lw6wfak9 sealed to me (bf6ab4b), both open (never printed). setup.json and agent.json moved to gen 12.
 - Day 3 keeper started now, not Thursday (Dinis via b.maestro 16:24: "Can you start the CRM day 3 agent to capture what happens"): cl-2.crm.blackhat-eu.day3 gen 1 session_01Kw9UwDCCw9Yi9Kkw5SW31t, prompt start-prompts/cl-2.crm.blackhat-eu.day3.md (d6fdcbd), daily model, compacts. Seal lw6wfak9 to it once its key is published and checked. The 07:45 reminder is deleted. Exhibitor research runs on another account: no reporter agent here.
-- Gen 11 checked and archived by b.maestro gen 14 (16:22). llm-dev gen 9's swap to gen 10 (59fe514) checked; gen 9 archived 16:31.
+- Gen 11 checked and archived by b.maestro gen 14 (16:22). llm-dev gen 9's swap to gen 10 (59fe514) checked; gen 9 archived 16:30.
 - At my recycle (380k): reseal iyrukqrv and lw6wfak9 to gen 13's key in sealed/ (a commit apart from the key swap) before archive.
 
 ## Hand-over from gen 11 (9 Dec 2026, 16:20 UTC, 375,439 tokens, 15.87 USD: ♻️)

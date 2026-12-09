@@ -13,7 +13,7 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
-## 9 Dec 2026, 16:31 UTC: llm-dev gen 9 archived; R38-6c PASS
+## 9 Dec 2026, 16:30 UTC: llm-dev gen 9 archived; R38-6c PASS
 
 - llm-dev swap 59fe514 checked by clone (good signature by gen 9's retired key, which matches its key at 62737b4; key names gen 10's session); gen 10 confirmed it (31e9738). Gen 9 archived, closed at 9.29 USD, 313,600 tokens (get_session). Gen 10 reads 181,105 tokens, 2.87 USD.
 - crm.security gen 5: R38-6c 77325bf (qa Q26) PASS, 511/511; no open note through R38-6c (Site__Agent__Security b73a48b). qa next on R38-6b and 6c.
