@@ -13,6 +13,12 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:29 UTC: llm-dev gen 7 archived; R38-4 CONDITIONS
+
+- Swap Site__Agent__LLM 6b4e7fd checked by clone (signed by gen 7's retired key; key names gen 8's session, sha256:cbf6df2066d6247f). Gen 7 archived 15:29, closed 16.70 USD, 412,388 tokens: its own get_session read 0 all session, so it passed 380k unseen. Lesson: when a child reads 0, read its figure from my side after each long turn.
+- crm.security gen 4: R38-4 CONDITIONS (Security 15dc15e): R38-4-1 medium (hidden and direction-changing characters in draft text not flagged; must be met before landing), R38-4-2 low (no size cap). qa gen 3: R38-3a, R38-3b PASS (QA 23fb273); Q17 half open (a due date on a derived event stops applying when the record is added or an earlier day joins). Both are R38-4a for gen 8 (hand-over 09b35d2).
+- Second message: draft-second.md beside draft.md, written by the event agent only when Dinis chose "second" (ux gen 5 agreed; blackhat-eu gen 3 and day2 told).
+
 ## 9 Dec 2026, 15:27 UTC: llm-dev gen 8 for R38-4 onward; day2 relays
 
 - llm-dev gen 7: R38-4 5147f4b (Site__Agent__LLM 626c966; 483/483) with crm.security gen 4, qa gen 3, ux gen 5; asks to recycle (get_session reads 0; past 300k by its estimate; hand-over in 626c966). Starting gen 8 (start-prompts/cl-2.crm.llm-dev.gen8.md): Q17 (qa medium, Site__Agent__QA 17e72c1), R38-4 findings, then R38-5, R38-6. crm.security gen 4 PASS R38-3 to R38-3b (Security fa1ce40, low note R38-3-1 folded into R38-4).

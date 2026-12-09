@@ -139,13 +139,23 @@
     },
     {
       "agent": "cl-2.crm.llm-dev@dinis",
+      "generation": 8,
+      "session": "https://claude.ai/code/session_01Kw9UwD7pWvWQnonjBFBmkP",
+      "role": "LLM dev, CRM team: R38-4a (security R38-4-1, R38-4-2, qa Q17), then R38-5, R38-6",
+      "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen8.md (c749430)",
+      "started": "2026-12-09T15:27:20Z",
+      "started_by": "cl-2.crm.conductor gen 10, at gen 7's recycle",
+      "state": "onboarding; key 6b4e7fd (sha256:cbf6df2066d6247f)"
+    },
+    {
+      "agent": "cl-2.crm.llm-dev@dinis",
       "generation": 7,
       "session": "https://claude.ai/code/session_01Kw9UwFbR1N2GaGbnFD4YEg",
       "role": "LLM dev, CRM team: R38-2b then R38-3 onward",
       "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen7.md (ddd647b)",
       "started": "2026-12-09T14:55:13Z",
       "started_by": "cl-2.crm.conductor gen 10, at gen 6's recycle",
-      "state": "onboarding; key 5c847ad (sha256:1e8a5774080ff84e)"
+      "state": "archived by cl-2.crm.conductor gen 10 at 15:29 UTC 9 Dec after swap 6b4e7fd; closed 16.70 USD, 412,388 tokens"
     },
     {
       "agent": "cl-2.crm.llm-dev@dinis",
@@ -208,7 +218,7 @@
     }
   ],
   "recycle": "♻️ and hand-over at the top of restart.md at 380k tokens (Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0))",
-  "updated": "2026-12-09T15:07:15Z",
+  "updated": "2026-12-09T15:28:51Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
