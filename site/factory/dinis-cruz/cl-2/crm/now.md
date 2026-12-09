@@ -17,6 +17,7 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 - Relayed by b.maestro gen 14, verbatim: "no, let's not publish the OWASP interview, not yet."; "Add that freelance AI engineer task to the CrM and BH follow-up", "We will do that follow-up work as part of the CRM follow-up work (and via the CRM vault)"; "No we can close the external group testing for now (IOS)"; "Yes move the CRM daily existing and the one for tomorrow, to Sonnet", "And now you can compact or restart them"; "Yes for all those lanes" (ABP gen 7 rules on R1); infra has his yes for the root compaction hooks.
 - Done: day2 told (interview kept in the vault; engineer task into the follow-up; hand-over for day2 gen 2 on that model, swap and reseal by gen 1, I archive gen 1). crm.ios gen 1 asked to pass the TestFlight close verbatim to cl-1.ios.crm by its vault lane. Day 3 keeper tomorrow on the same model (reminder 07:45 UTC). Daily agents compact rather than recycle.
+- crm.ios gen 1 (16:00): TestFlight close passed by vault 1geidrz3 commit 458ac3efdabe (requests/2026-12-09__close-external-testflight.md, reply asked in replies/); cl-1.ios.crm reads it on its own pull or when Dinis tells it.
 
 ## 9 Dec 2026, 15:58 UTC: R38-4d built
 
