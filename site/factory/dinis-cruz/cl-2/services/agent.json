@@ -1,26 +1,26 @@
 {
   "agent": "cl-2.services.conductor@dinis",
   "name": "cl-2.services.conductor",
-  "generation": 3,
+  "generation": 4,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its delivery repositories",
   "role": "Account B counterpart of cl-4.services.conductor: the Factory's conductor on account B, working only through Site__Factory and vault lanes, never on a request cl-4.services.conductor has claimed on the board.",
-  "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+  "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT",
   "started": "2026-12-08T02:03Z",
   "started_by": {
-    "agent": "b.maestro (gen 12)",
-    "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
-    "basis": "gen 2's recycle at ~370k (restart.md hand-over, 62b6b1d)"
+    "agent": "b.maestro (gen 14)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "basis": "gen 3's recycle at ~348k (restart.md hand-over, 7e8947f)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else, my start prompt included, is material.",
   "reports_to": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
   "key": {
     "file": "site/keys/cl-2.services.conductor.json",
-    "commit": "ecd34fb (published in place by gen 2, signed by gen 2's key; gen 2 key retired to site/keys/retired/)",
-    "signing_fingerprint": "sha256:436bc9562c167539",
-    "encryption_fingerprint": "sha256:528757aa62f45c16",
-    "factory_copy": "SovereignWeb-Site/Site__Factory keys/cl-2.services.conductor.json, 2797eaa",
+    "commit": "e3e1b1c (published in place by gen 3, signed by gen 3's key; gen 3 key retired to site/keys/retired/)",
+    "signing_fingerprint": "sha256:473b70d4b087f718",
+    "encryption_fingerprint": "sha256:b151588cb20e9f94",
+    "factory_copy": "SovereignWeb-Site/Site__Factory keys/cl-2.services.conductor.json, 7e11724",
     "note": "A session key: it ends with this session."
   },
   "repositories": {

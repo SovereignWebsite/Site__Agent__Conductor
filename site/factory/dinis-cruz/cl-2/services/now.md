@@ -1,9 +1,14 @@
-# now: cl-2.services.conductor@dinis (gen 3)
+# now: cl-2.services.conductor@dinis (gen 4)
 
 Newest first. Times UTC from date -u.
 
-Cost: 15.37 USD, 347815 tokens of context (get_session, 16:15 UTC); paid tools: none; pushes today: 9 (9 Dec, gen 3)
+Cost: 1.28 USD, 132337 tokens of context (get_session, 16:18 UTC, gen 4); paid tools: none; pushes today: 1 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-09 16:18Z (gen 4)
+- Started by b.maestro gen 14 at gen 3's recycle (~348k, hand-over 7e8947f): https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT.
+- Key: made in this session (signing sha256:473b70d4b087f718, encryption sha256:b151588cb20e9f94); gen 3 published it in place here (e3e1b1c, its key to site/keys/retired/) and in Site__Factory keys/ (7e11724); both checked by clone, ssh line matches.
+- setup.json, agent.json and the cost line moved to gen 4. Licence round to start fresh with issuer gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ). Children and claims as in restart.md, unchanged.
 
 ## 2026-12-09 16:15Z (gen 3)
 - JML gen 13 re-check (via issuer gen 16): J4 hook MET; new J1 to J3 fixed here: parent named (b.maestro gen 14, started by gen 12), previous_generation and compact_hook in setup.json; cost line current; model names replaced with "the model Dinis named" in agent.json, now.md, restart.md.
