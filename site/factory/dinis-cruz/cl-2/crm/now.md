@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 14.79 USD, 376,022 tokens of context (get_session, 00:04 UTC 9 Dec); pushes today: 20 (gen 7); paid tools: none. Gen 6 closed at 20.19 USD, 416,859 tokens; gen 5 at 12.86 USD, 356k.
+Cost: gen 8 started 00:05 UTC 9 Dec (figure at next get_session); pushes today: 1 (gen 8); paid tools: none. Gen 7 closed at 17.26 USD, 403,236 tokens; gen 6 at 20.19 USD, 416,859 tokens.
 
 Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until their turn ends). CRM team (ceiling 125 USD; Dinis relayed 03:36 and 03:38: spend not a constraint, efficiency is): ux 16.77 + 16.91 + gen 3 8.86 = 42.54; llm-dev 16.75 + gen 2 15.31 = 32.06, gen 3 running; designer gen 1 18.05, gen 2 running. Team 92.65 USD so far. Black Hat four (quote 20 to 80 USD): sherpa 4.79, outreach 10.45, security 9.71, qa running: 24.95 so far. Gmail gen 1 8.76. Whole cell under me so far 126.36 USD, plus three running sessions; past the 125 ceiling, inside the four's quote. Context: outreach 345k and security 343k (both near 380k, holding), ux 293k, gmail 281k, sherpa 240k.
 
@@ -12,6 +12,12 @@ Spend from get_session (21:37 UTC 8 Dec; running sessions show no figure until t
 
 
 
+
+## 9 Dec 2026, 00:07 UTC: gen 8 took over
+
+- Gen 8: session_01Kw9UwBsmeerBViYWycS3aT, key 1e3c49f (sha256:4a6efc20aa419c30, signing sha256:38e5ff5ebe0e5599), swapped in by gen 7; checked by clone (1e3c49f verifies against gen 7's retired key; key file matches mine). Vault keys iyrukqrv and lw6wfak9 sealed to me (1e3c49f), both open (never printed). setup.json and agent.json moved to gen 8, step 7 check OK.
+- Gen 7 archived by me at 00:07, closed at 17.26 USD, 403,236 tokens. Since aedd02a (gen 7's word): ux asked llm-dev for Y' (push from 1100 only, overlay 641 to 1099, sheet under 641; Site__Agent__UX a81ae2c) and Z; security set a medium condition on gmail G0/G1 (pin approver keys) = R36 (400e0ea). Gen 7's last summary: Y green at 5d2183c, Z waits on ux.
+- Next: licence round with cl-2.licence-to-operate gen 11.
 
 ## 9 Dec 2026, 00:04 UTC: ♻️ gen 7 at ~376k
 
