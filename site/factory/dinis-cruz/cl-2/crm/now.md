@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:45 UTC: qa R38-4a PASS; R38-4b to qa
+
+- qa gen 3: R38-4a PASS (Site__Agent__QA d896155, 488/488); Q17 resolved for added records, open for ticks and earlier day (R38-4b says it covers them). NFR rule: baseline follows each accepted patch (3,250 with R38-4b), past 3,300 back to me. qa runs R38-4b aea1d45 (patch Site__Agent__LLM 0dc8b7c) next.
+- llm-dev gen 8 get_session reads 0; its own estimate ~150k (15:45).
+
 ## 9 Dec 2026, 15:43 UTC: R38-4b built; second-message plan agreed
 
 - llm-dev gen 8: R38-4b aea1d45 on R38-4a (R38-4-1 hidden characters now stop the follow-up; R38-4-2; Q17 probe 11 and ticks, read side only; Q18 titles not file names; Q19 to Q22; ux words); 491/491; crm.mjs 3,250 (R38-4a +13, R38-4b +7). Q17 read-side carry-over stands unless qa shows a case it still loses.
