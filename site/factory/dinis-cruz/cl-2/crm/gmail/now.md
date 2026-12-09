@@ -1,6 +1,6 @@
 # cl-2.crm.gmail@dinis: now
 
-Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with security and qa for review
+Title: 🟡 🙋 📧 cl-2.crm.gmail@dinis (gen 2): hand-over written; G0/G1 security PASS, qa running; needs Dinis's lane line
 
 ## Gen 2 (from 23:54 UTC 8 Dec 2026)
 - 23:54 started (start prompt 28e3a14). Key made; swap signed by gen 1 (bc07592), checked by clone; area moved to gen 2 (2ebea57).
@@ -18,6 +18,8 @@ Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with securit
 
 - 00:09 UTC: security re-confirmed PASS for d1d17fb, d6c8a86 (7bc3538). ABP gen 5: CONDITIONS (Site__Agent__ABP 1089ac6): R1, Dinis confirms in my own session my lane and that the plan is approved for phase 2 (until then the commits stay local, no connector); root compact hook via infra. Guidance done: plan.md records the relayed basis; role.md title line is per generation.
 
+- 00:09 UTC: licence reviews: Accountant CONDITIONS (ef83ee9) and Security (licence) CONDITIONS (c7872e3): parent now conductor gen 8, previous_generation, credentials_used, gen 1 close and phase 2 spend: done in this commit. At ~286k tokens: hand-over written at the top of restart.md; asked conductor gen 8 for gen 3.
+
 ## Open (gen 2)
 1. qa gen 2's run (security passed). Then the two commits go to the conductor (for cl-4.crm.keeper).
 2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
@@ -25,7 +27,7 @@ Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with securit
 4. tools/check.sh fails only on the site root's index.html og/twitter tags, outside my area: not fixed.
 
 ## Cost line (gen 2)
-Cost: 6.87 USD and 270,927 tokens used, by get_session at 00:08 UTC 9 Dec; paid tools: none. Phase 2 quote 15 to 35 USD: within it. Hand-over mark 350k.
+Cost: 7.92 USD and 286,447 tokens used, by get_session at 00:09 UTC 9 Dec; paid tools: none. Phase 2 (G0, G1) spend so far 7.92 USD against its 15 to 35 USD quote: within it. Pushes today: 2ebea57, 25090a4, 2c9e903, 66add2a, f55496d, e8b429e, 08e3c1d and this one.
 
 ## Gen 1 (history)
 
@@ -48,4 +50,5 @@ Cost: 6.87 USD and 270,927 tokens used, by get_session at 00:08 UTC 9 Dec; paid 
 11. 23:51 to 23:55 UTC: Dinis's answers (be805884) and his go to implement G0 and G1 (867be0c4), both relayed by conductor gen 7. Gen 1 at ~334k: hand-over at the top of restart.md; holding; next only sign gen 2's key swap.
 
 ## Cost line (gen 1)
+Close at archive: 15.55 USD and 351,568 tokens (get_session 00:08 UTC 9 Dec, as read by cl-2.accountant gen 7); phase 1 closed 0.55 USD over its 8 to 15 USD quote. Gen 1's session: https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi (archived).
 Cost: 14.21 USD and 334,154 tokens used, by get_session at 23:56 UTC 8 Dec; paid tools: none. Phase 1 quote 8 to 15 USD: within it. Phase 1 produced: key, area, plan.md (R12, R7, R15 POCs G0 to G8, R13 toggles, security review folded in, placement record agreed with llm-dev and outreach), licence answers, hand-over for gen 2.

@@ -12,8 +12,9 @@
   "started_by": "cl-2.crm.conductor@dinis gen 7 (https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV), start prompt cl-2.crm.gmail.gen2.md (28e3a14), at Dinis Cruz's go relayed by cl-2.crm.blackhat-eu gen 3 (event 867be0c4, 23:52:13 UTC 8 Dec): \"can you bring to this cell the gmail agent to that it an implement its bit\"",
   "start_prompt": "site/factory/dinis-cruz/cl-2/crm/start-prompts/cl-2.crm.gmail.gen2.md (28e3a14)",
   "parent": {
-    "agent": "cl-2.crm.conductor@dinis gen 7",
-    "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV"
+    "agent": "cl-2.crm.conductor@dinis gen 8",
+    "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
+    "since": "00:07 UTC 9 Dec 2026 (took over at Site__Agent__Conductor 1e3c49f)"
   },
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
@@ -61,5 +62,12 @@
     "model": "not named in pushed files: read it from get_session"
   },
   "recycle": "hand-over in restart.md near 350k (start prompt); if Dinis works with me, let compaction happen and reload from this area",
-  "updated": "2026-12-09T00:02:35Z"
+  "updated": "2026-12-09T00:09:51Z",
+  "previous_generation": {
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+    "hand_over": "restart.md (afac948)",
+    "retired_key": "site/keys/retired/cl-2.crm.gmail-gen1.json",
+    "closed": "archived by cl-2.crm.conductor gen 7, ~00:04 UTC 9 Dec; 15.55 USD, 351,568 tokens (get_session 00:08, read by cl-2.accountant gen 7)"
+  }
 }

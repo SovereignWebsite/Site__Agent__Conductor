@@ -5,8 +5,9 @@
   "generation": 2,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "cl-2.crm.conductor@dinis gen 7",
-    "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV"
+    "agent": "cl-2.crm.conductor@dinis gen 8",
+    "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
+    "since": "00:07 UTC 9 Dec 2026 (took over at Site__Agent__Conductor 1e3c49f)"
   },
   "started_at": "2026-12-08T23:54:13Z",
   "basis": {
@@ -54,7 +55,7 @@
     "successor": "started by my conductor, cl-2.crm.conductor",
     "with_dinis": "if Dinis works with me, let compaction happen and reload from this area"
   },
-  "updated_at": "2026-12-09T00:02:35Z",
+  "updated_at": "2026-12-09T00:09:51Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files: read it from get_session",
@@ -64,5 +65,25 @@
     "phase1_quote": "8 to 15 USD (plan only)",
     "phase2_quote": "15 to 35 USD",
     "cost_line": "now.md"
+  },
+  "previous_generation": {
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+    "hand_over": "restart.md (afac948)",
+    "retired_key": "site/keys/retired/cl-2.crm.gmail-gen1.json",
+    "closed": "archived by cl-2.crm.conductor gen 7, ~00:04 UTC 9 Dec; 15.55 USD, 351,568 tokens (get_session 00:08, read by cl-2.accountant gen 7)"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git proxy",
+      "my own signing key (session key, site/keys/cl-2.crm.gmail.json)",
+      "the session's Claude Code Remote tools (send_message, get_session, titles)"
+    ],
+    "not_used": [
+      "AWS",
+      "gcloud",
+      "every connector (Gmail, Drive and the rest, R16)",
+      "Claude's memory"
+    ]
   }
 }

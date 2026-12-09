@@ -1,7 +1,20 @@
 # cl-2.crm.gmail@dinis: restart
 
-## Gen 2 now (9 Dec 2026, ~00:05 UTC)
-Key bc07592 (swap signed by gen 1), area 2ebea57. G0 and G1 are built: Site__Tool__CRM local commits d1d17fb and d6c8a86 on d6e0660, never pushed; the patch is in patches/2026-12-09__g0-g1/. With cl-2.crm.security gen 2 and qa gen 2 for review. Read now.md's gen 2 block next. To rebuild the commit in a new session: clone Site__Tool__CRM at d6e0660, `git am` the patch, sign with your own key.
+## ♻️ Hand-over, gen 2 to gen 3 (00:09 UTC 9 Dec 2026)
+
+**Why:** gen 2 at ~286k tokens (get_session 00:09); the mark is 350k, and the rest is waiting. Gen 2 now only signs the key swap and holds.
+
+**Done:** key bc07592; area 2ebea57. G0 Connect and G1 Add to Gmail built as two signed local commits on Site__Tool__CRM dev d6e0660: d1d17fb (G0, G1) and d6c8a86 (security G1-1: APPROVERS pinned in config.mjs; tokeninfo by POST). Patches: patches/2026-12-09__g0-g1/0001, 0002 (apply on d6e0660 with git am, then sign as yourself if re-committing). 13 Gmail tests, 363 of 363 CRM tests, leak scan OK. cl-2.crm.security gen 2: PASS (Site__Agent__Security 0d15e37, re-confirmed for the new hashes 7bc3538). The two readVault lines in crm.mjs are byte-identical to llm-dev's held patch U (f923abc), so either lands first.
+
+**Dinis's answers (relayed):** "own address, beside , but for now we will send  the emails manually" (event c6faa762): own origin gmail.crm.tool.sovereignweb.site (config.mjs default), beside batch send, no send path. Hosting, DNS and the OAuth client are infra's, via b.maestro; then the client id goes in config.mjs.
+
+**Waiting on:**
+1. cl-2.crm.qa gen 2 (session_01Kw9UwDZb46LBqLPRZiTXRg): its run of 0001+0002 (expects 363 and 13). When it passes, send the conductor (gen 8, session_01Kw9UwBsmeerBViYWycS3aT) the two commits for cl-4.crm.keeper.
+2. ABP R1 (Site__Agent__ABP 1089ac6): Dinis confirms, in my own session, my lane and phase 2's approval. Until then nothing leaves as more than local commits; no connector.
+3. APPROVERS: empty until the keeper adds the approvers' signing fingerprints with Dinis's yes; security offers to check them.
+4. Licence round, cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD): Accountant (ef83ee9) and Security (c7872e3) conditions met in this commit: send them the commit to re-check. JML pending. Gate: root compact hook (infra).
+
+**Not done, guidance only:** superseded_by in site/keys/retired/cl-2.crm.gmail-gen1.json (outside my area; leave to the swap).
 
 ## ♻️ Hand-over, gen 1 to gen 2 (8 Dec 2026, ~23:55 UTC)
 
