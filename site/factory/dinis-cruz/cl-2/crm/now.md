@@ -16,6 +16,7 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 ## 9 Dec 2026, 15:58 UTC: R38-4d built
 
 - llm-dev gen 8: R38-4d 561195c (patch Site__Agent__LLM c545ac3): R38-4c-1 met (second message only after a first follow-up of the same event; drafts carry crm.event); 497/497; crm.mjs 3,250. Withdraw of an open second draft: not built (no need yet). Its estimate ~240k: hand over after R38-5 if R38-6 will not fit.
+- crm.security gen 4 (15:58): R38-4 to R38-4d PASS on the keeper's order, 497/497, no open note (Site__Agent__Security c0169d4).
 
 ## 9 Dec 2026, 15:55 UTC: Dinis's day 2 close read; catalogue to b.maestro
 
