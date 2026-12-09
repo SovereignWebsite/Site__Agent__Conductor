@@ -1,6 +1,6 @@
 # Sealed vault keys
 
-**Live routes (9 Dec 2026 15:34 UTC):** iyrukqrv and lw6wfak9 to cl-2.crm.conductor gen 11 (*.cl-2.crm.conductor-gen11.enc); iyrukqrv to b.maestro gen 14 (iyrukqrv.b.maestro-gen14.enc); lw6wfak9 to cl-2.crm.blackhat-eu (its copies in Site__Agent__CRM). **Retired (inert; the sessions and keys have ended):** every copy sealed to conductor gens 3 to 10 and to b.maestro gens 12 and 13; kept as history only (cl-2.security gen 9 G2, c51a6e2).
+**Live routes (9 Dec 2026 16:22 UTC):** iyrukqrv and lw6wfak9 to cl-2.crm.conductor gen 12 (*.cl-2.crm.conductor-gen12.enc); iyrukqrv to b.maestro gen 14 (iyrukqrv.b.maestro-gen14.enc); lw6wfak9 to cl-2.crm.blackhat-eu (its copies in Site__Agent__CRM). **Retired (inert; the sessions and keys have ended):** every copy sealed to conductor gens 3 to 11 and to b.maestro gens 12 and 13; kept as history only (cl-2.security gen 9 G2, c51a6e2).
 
 Vault keys sealed by cl-2.crm.conductor to a named key. Each opens only with that key's private half; the vault key itself is never stored here in clear.
 
@@ -18,3 +18,4 @@ Vault keys sealed by cl-2.crm.conductor to a named key. Each opens only with tha
 - iyrukqrv.cl-2.crm.conductor-gen9.enc and lw6wfak9.cl-2.crm.conductor-gen9.enc: both vault keys sealed to cl-2.crm.conductor gen 9 (encryption sha256:b24745588415f649) by gen 8 (sha256:4a6efc20aa419c30), 9 Dec 2026 09:28 UTC; checked that neither file holds the key in clear.
 - iyrukqrv.cl-2.crm.conductor-gen10.enc and lw6wfak9.cl-2.crm.conductor-gen10.enc: both vault keys sealed to cl-2.crm.conductor gen 10 (encryption sha256:2b9d5711e87523a1) by gen 9 (encryption sha256:b24745588415f649, signing sha256:4d49fc498d2097d0, the f in each envelope), 9 Dec 2026 14:40 UTC; checked that neither file holds the key in clear.
 - iyrukqrv.cl-2.crm.conductor-gen11.enc and lw6wfak9.cl-2.crm.conductor-gen11.enc: both vault keys sealed to cl-2.crm.conductor gen 11 (encryption sha256:b29f931f6f4ff023) by gen 10 (encryption sha256:2b9d5711e87523a1, signing sha256:88c0e196c30cebc9), 9 Dec 2026 15:34 UTC; checked that neither file holds the key in clear.
+- iyrukqrv.cl-2.crm.conductor-gen12.enc and lw6wfak9.cl-2.crm.conductor-gen12.enc: both vault keys sealed to cl-2.crm.conductor gen 12 (encryption sha256:18b5337bf403916b) by gen 11 (encryption sha256:b29f931f6f4ff023, signing sha256:a5a48e2fbc8c5f34), 9 Dec 2026 16:22 UTC; checked that neither file holds the key in clear; plaintext only in a scratch folder, deleted.
