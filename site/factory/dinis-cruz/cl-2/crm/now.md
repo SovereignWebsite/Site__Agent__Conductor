@@ -69,7 +69,7 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 ## 9 Dec 2026, 16:00 UTC: Dinis's answers via b.maestro (event 93a56c22, 15:58 UTC)
 
-- Relayed by b.maestro gen 14, verbatim: "no, let's not publish the OWASP interview, not yet."; "Add that freelance AI engineer task to the CrM and BH follow-up", "We will do that follow-up work as part of the CRM follow-up work (and via the CRM vault)"; "No we can close the external group testing for now (IOS)"; "Yes move the CRM daily existing and the one for tomorrow, to Sonnet", "And now you can compact or restart them"; "Yes for all those lanes" (ABP gen 7 rules on R1); infra has his yes for the root compaction hooks.
+- Relayed by b.maestro gen 14, verbatim: "no, let's not publish the OWASP interview, not yet."; "Add that freelance AI engineer task to the CrM and BH follow-up", "We will do that follow-up work as part of the CRM follow-up work (and via the CRM vault)"; "No we can close the external group testing for now (IOS)"; "Yes move the CRM daily existing and the one for tomorrow, to [the model he named]", "And now you can compact or restart them"; "Yes for all those lanes" (ABP gen 7 rules on R1); infra has his yes for the root compaction hooks.
 - Done: day2 told (interview kept in the vault; engineer task into the follow-up; hand-over for day2 gen 2 on that model, swap and reseal by gen 1, I archive gen 1). crm.ios gen 1 asked to pass the TestFlight close verbatim to cl-1.ios.crm by its vault lane. Day 3 keeper tomorrow on the same model (reminder 07:45 UTC). Daily agents compact rather than recycle.
 - crm.ios gen 1 (16:00): TestFlight close passed by vault 1geidrz3 commit 458ac3efdabe (requests/2026-12-09__close-external-testflight.md, reply asked in replies/); cl-1.ios.crm reads it on its own pull or when Dinis tells it.
 
@@ -675,7 +675,7 @@ All local, on Site__Tool__CRM dev d6e0660, waiting on Dinis's word in b.maestro 
 
 - Dinis, this session ~15:53 UTC: (1) load the design studios candidates into a vault ("you should have a vault access key that you can use"); (2) "yes recycle (making sure no info is lost) those sessions"; (3) "complete the JML so that you go green"; (4) start a new agent and vault for his Black Hat Europe 2026 week: speakers he knows, topics he wants to see, his contacts, a message unique to each; start with Tuesday 8 Dec (which includes his own panel).
 - Green: JML re-check passed (Site__Agent__JML 29749e7); title now 🟢 at his word, which overrides my start prompt's "stay 🟣". His words quoted in agent.json and setup.json (lane_confirmed) for cl-2.abp.
-- Quote for the new agent (accountant rule): one more Opus session on account B, about 5 to 15 USD per working session, judged from my own get_session figures (8.25 USD in 2 h); no paid tools; Dinis's yes given above.
+- Quote for the new agent (accountant rule): one more session on account B, about 5 to 15 USD per working session, judged from my own get_session figures (8.25 USD in 2 h); no paid tools; Dinis's yes given above.
 - Start prompt: start-prompts/cl-2.crm.blackhat-eu.md. Dinis's schedule export and screenshot go to the agent by message only, to be kept in its vault: no people data in this repository.
 - (1) goes to cl-2.crm.design-agencies; cl-4's lead told, nothing of cl-4's taken.
 - (2) read as: recycle me (304k now) and my children when due, with a full hand-over; asked Dinis whether he also meant other sessions.
