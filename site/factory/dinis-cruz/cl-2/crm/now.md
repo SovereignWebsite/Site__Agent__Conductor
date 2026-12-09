@@ -13,6 +13,10 @@ Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen
 
 
 
+## 9 Dec 2026, 16:28 UTC: qa PASS to R38-6a; Q26 to llm-dev gen 10
+
+- qa gen 3: R38-1 to R38-6a PASS on the keeper's order (Site__Agent__QA 0e5ab3d: 509/509, browser-events 108). Open: Q26 medium (materials request on a derived event dropped once the event record is added), Q9 low. Q26 carried to llm-dev gen 10 (gen 9 had it, not in its hand-over); R38-6b ca48bea to qa next. qa licence: only ABP R1 left.
+
 ## 9 Dec 2026, 16:26 UTC: crm.security R38 series PASS to R38-6b
 
 - crm.security gen 5: R38-6 PASS (R38-6-1 low), R38-6a PASS, R38-6b ca48bea PASS (R38-6-1 met); 510/510; no open note to R38-6b (Site__Agent__Security 6b3dc62, f6759ef, 93077c9). Open: T1 high (already with Dinis via b.maestro), its licence (JML pending, ABP R1), iOS waits for crm.ios gen 2.
