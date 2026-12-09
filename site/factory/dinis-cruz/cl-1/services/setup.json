@@ -35,7 +35,7 @@
       "role": "requests, board, deliveries",
       "access": "push: to attach in gen 2 when first needed (add_repo push)",
       "push_needed": true,
-      "key_commit": "Site__Factory: check gen 1's swap"
+      "key_commit": "89bcaa0 (gen 1 swap, signed by its key)"
     },
     {
       "repo": "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
@@ -57,7 +57,7 @@
     "commit": "9479955 (published in place by gen 1, signed by its key; gen 1 key kept at site/keys/retired/cl-1.services.conductor-gen1.json)",
     "fingerprint": "sha256:aa543a12553ce45f",
     "signing_fingerprint": "sha256:9178e3c25c0e7062",
-    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (pending, gen 1)",
+    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (89bcaa0, gen 1 swap)",
     "note": "A session key: it ends with this session."
   },
   "wake": "none of its own; woken by Dinis or messages",
