@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:38 UTC: qa gen 3 report; NFR baseline raised
+
+- qa gen 3 (key db4cfcb): R38-1 to R38-4 PASS (Site__Agent__QA 78d8cdf for R38-4: 483/483). Open with llm-dev gen 8: Q17, Q18 medium (approved email labels links with file names); Q19 to Q22 low; Q9 (R35) still open. Asked to run R38-4a cacd1af next.
+- My call: largest_js_lines baseline 3,231 for R38-4 (crm.mjs imports nothing, the vault app inlines it); llm-dev states each patch's crm.mjs delta; past 3,300 back to me. Q18 folded into llm-dev's next patch.
+
 ## 9 Dec 2026, 15:37 UTC: llm-dev gen 8 on, R38-4a built
 
 - llm-dev gen 8 swap Site__Agent__LLM 6b4e7fd (checked by it against gen 7's retired key). R38-4a cacd1af (patch file 9141efd): crm.security gen 4's R38-4 points and qa Q17; no new write path; 488/488. With crm.security gen 4, qa gen 3, ux gen 5. Site__Tool__CRM dev still d6e0660 (15:37).
