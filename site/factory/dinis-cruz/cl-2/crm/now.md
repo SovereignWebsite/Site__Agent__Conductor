@@ -13,6 +13,11 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 16:00 UTC: Dinis's answers via b.maestro (event 93a56c22, 15:58 UTC)
+
+- Relayed by b.maestro gen 14, verbatim: "no, let's not publish the OWASP interview, not yet."; "Add that freelance AI engineer task to the CrM and BH follow-up", "We will do that follow-up work as part of the CRM follow-up work (and via the CRM vault)"; "No we can close the external group testing for now (IOS)"; "Yes move the CRM daily existing and the one for tomorrow, to Sonnet", "And now you can compact or restart them"; "Yes for all those lanes" (ABP gen 7 rules on R1); infra has his yes for the root compaction hooks.
+- Done: day2 told (interview kept in the vault; engineer task into the follow-up; hand-over for day2 gen 2 on that model, swap and reseal by gen 1, I archive gen 1). crm.ios gen 1 asked to pass the TestFlight close verbatim to cl-1.ios.crm by its vault lane. Day 3 keeper tomorrow on the same model (reminder 07:45 UTC). Daily agents compact rather than recycle.
+
 ## 9 Dec 2026, 15:58 UTC: R38-4d built
 
 - llm-dev gen 8: R38-4d 561195c (patch Site__Agent__LLM c545ac3): R38-4c-1 met (second message only after a first follow-up of the same event; drafts carry crm.event); 497/497; crm.mjs 3,250. Withdraw of an open second draft: not built (no need yet). Its estimate ~240k: hand over after R38-5 if R38-6 will not fit.
