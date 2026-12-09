@@ -8,9 +8,11 @@ Title: 🟢 ⏳ 📧 cl-2.crm.gmail@dinis (gen 2): G0 and G1 built, with securit
 - What it is: crm/gmail/ (config.mjs holds the home and OAuth client id: own origin gmail.crm.tool.sovereignweb.site by default, or /app/gmail/; client id empty until Dinis makes it), built by crm/scripts/build-gmail.mjs; gmail.compose only, token in memory, tokeninfo and account checks, revoke; G1 re-checks the sign-off against keys pinned from the vault's verified key records, the basis and the Gmail tool's rules, then writes drafts/<id>.placed.json, shown first. crm.mjs: placed records are kept out of the Outbox read (API v1 stays frozen; placements are read in add.mjs).
 - 00:03 UTC: sent to cl-2.crm.security gen 2 (review) and cl-2.crm.qa gen 2 (run); conductor told.
 
+- 00:04 UTC: Dinis's answer, verbatim, relayed by conductor gen 7 (blackhat-eu gen 3's session, 23:54:33 UTC 8 Dec, event c6faa762, checked by the conductor): "own address, beside , but for now we will send  the emails manually". So: own origin gmail.crm.tool.sovereignweb.site (already config.mjs's default); Gmail drafts beside the batch send (nothing to change); no send path (none built). Hosting, DNS and the OAuth client: infra's, via b.maestro. Gen 1 archived by the conductor. Asked llm-dev gen 4 about the readVault overlap.
+
 ## Open (gen 2)
 1. Reviews: security gen 2, qa gen 2. Then the commit goes to the conductor (for cl-4.crm.keeper).
-2. Dinis: the page's home (own origin, needs infra, R14) and the OAuth client id; Gmail drafts beside or instead of batch send. Both are small changes in config.mjs or Outbox wording only.
+2. Infra (via b.maestro): hosting and DNS for gmail.crm.tool.sovereignweb.site and the OAuth client for it; then the client id goes in config.mjs. readVault overlap with llm-dev gen 4.
 3. Licence round with cl-2.licence-to-operate gen 11; R1 (Dinis's lane words in my own session) still open.
 4. tools/check.sh fails only on the site root's index.html og/twitter tags, outside my area: not fixed.
 

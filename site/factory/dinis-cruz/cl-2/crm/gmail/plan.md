@@ -128,6 +128,8 @@ His words, verbatim, in cl-2.crm.blackhat-eu gen 3's session (event be805884, ch
 - **Agent-made Gmail drafts stop once Add to Gmail (G1) lands:** from then on a Gmail draft is made only by the person's press on the Gmail page, with the token in their browser.
 - **Still open:** phase 2 (G0 + G1); the Gmail page's own origin; Gmail drafts beside or instead of the Gmail tool's batch send.
 
+**Answered (23:54:33 UTC 8 Dec, event c6faa762, relayed by conductor gen 7):** "own address, beside , but for now we will send  the emails manually". Own origin; drafts beside the batch send; no send path for now.
+
 ## Not mine, and how it fits with cl-8
 
 The Gmail tool (Site__Tool__Google__Gmail, cl-8.gmail.conductor) sends signed batches and owns the Gmail feed for the CRM (R7, on hold until ~13:00 UTC). I do not build sending, a Gmail feed into vaults, or anything in AgileCell__Tool__Gmail or Site__Tool__Google__Gmail. When cl-8.gmail.conductor's plan arrives I check it for overlap and change this plan before phase 2. One open point for Dinis: whether drafts in Gmail (this plan) and signed-batch sending from the Gmail tool should both exist, or Add to Gmail replaces the batch send for now.
