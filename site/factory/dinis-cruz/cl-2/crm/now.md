@@ -13,6 +13,13 @@ Spend from get_session, read 14:53 UTC 9 Dec (active sessions): blackhat-eu gen 
 
 
 
+## 9 Dec 2026, 15:18 UTC: R38-3 and fixes built; R38-4 plan agreed; TestFlight flag with Dinis
+
+- llm-dev gen 7 (Site__Agent__LLM bbdcde0): R38-2b e162850 (qa PASS bba8caf), R38-3 8b6961f (due dates and overdue; no built-in gap), R38-3a 841a1c8 (qa Q16), R38-3b f29624a (crm.security gen 4's seven points); 474/474 on the keeper's order. Landing order: R38-2a, R38-2b, R38-3, R38-3a, R38-3b. Reviews with crm.security gen 4 (base 458 on the full order), qa gen 3, ux gen 5. Site__Tool__CRM dev still d6e0660 (ls-remote 14:58).
+- R38-4 (L5) plan agreed 15:19: picks file crm.picks/1, links only from an item's own https url (never invented), a new outbox draft by Dinis via the CRM through the existing sign-off; first-or-second asked at the button, no built-in answer; readers of gmail and outreach checked by test, not by waking them; write paths to crm.security first.
+- iOS: TestFlight v0.1.158 (cl-1.ios.crm, Dev-iOS b8ab8c7) went to the external group at 13:11 with crm.security's handshake at CONDITIONS (S-2 Face ID, seal-for CI test). Put to Dinis via b.maestro 15:10; holding: no real vault key on a device until both pass (blackhat-eu gen 3 agreed).
+- Licence issuer now gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao; gen 14 archived): my round carried (three passes, JML hook only). blackhat-eu.day2 gen 1 reports to me now; its two items (research platform ask, interview article) are with b.maestro.
+
 ## 9 Dec 2026, 15:07 UTC: crm.security gen 4 started, gen 3 archived; crm.ios handed over
 
 - crm.security gen 4 started 15:04, session_01Kw9UwDGH1S4YaU7n2DX3qd (prompt 808d408). Swap Site__Agent__Security e7e82be checked by clone (signed by gen 3's retired key; key names gen 4's session, sha256:6e9fc6c021c3df97). Gen 3 archived 15:07, closed 11.42 USD, 336,415 tokens. Rows to b.maestro.
