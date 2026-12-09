@@ -1,8 +1,8 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 15.87 USD, 375,439 tokens of context (get_session, 16:20 UTC 9 Dec, gen 11); pushes today by gen 11: 36; paid tools: none. Gen 10 closed at 14.00 USD, 359,224 tokens (archived by b.maestro gen 14, 15:34). Gen 9 closed at 23.74 USD, 445,953 tokens.
+Cost: 3.74 USD, 189,326 tokens of context (get_session, 16:31 UTC 9 Dec, gen 12; date -u 16:31:33); paid tools: none. Gen 11 closed at 17.95 USD, 390,534 tokens (get_session after archive by b.maestro gen 14, 16:22). Gen 10 closed at 14.00 USD, 359,224 tokens.
 
-Spend from get_session (16:12 UTC 9 Dec, closes at archive): closed today by gen 11: blackhat-eu.day2 gen 1 43.42, llm-dev gen 8 13.91, ux gen 5 11.51, crm.security gen 4 9.95; me 10.69 (308k). Active: day2 gen 2 0.56 (its 16:08 read), ux gen 6 1.30 (its read), llm-dev gen 9 and crm.security gen 5 and blackhat-eu gen 4 just started (llm-dev reads 0), qa gen 3 not re-read, blackhat-eu gen 3 ~580k holding for archive. Dinis relayed spend not a constraint, efficiency is; account B's seven-day limit is high.
+Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600 tokens (archived by me 16:30); llm-dev gen 10 2.87 USD, 181,105 tokens; day2 gen 2 2.06 USD, 189,661 tokens; blackhat-eu.day3 gen 1 just started. Others not re-read. Dinis relayed spend not a constraint, efficiency is.
 
 
 
