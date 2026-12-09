@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 3.74 USD, 189,326 tokens of context (get_session, 16:31 UTC 9 Dec, gen 12; date -u 16:31:33); paid tools: none. Gen 11 closed at 17.95 USD, 390,534 tokens (get_session after archive by b.maestro gen 14, 16:22). Gen 10 closed at 14.00 USD, 359,224 tokens.
+Cost: 3.74 USD, 189,326 tokens of context (get_session, 16:31 UTC 9 Dec, gen 12; date -u 16:31:33); pushes today by gen 12: 12; paid tools: none. Gen 11 closed at 17.95 USD, 390,534 tokens (get_session after archive by b.maestro gen 14, 16:22). Gen 10 closed at 14.00 USD, 359,224 tokens.
 
 Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600 tokens (archived by me 16:30); llm-dev gen 10 2.87 USD, 181,105 tokens; day2 gen 2 2.06 USD, 189,661 tokens; blackhat-eu.day3 gen 1 just started. Others not re-read. Dinis relayed spend not a constraint, efficiency is.
 
@@ -12,6 +12,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+
+## 9 Dec 2026, 16:33 UTC: licence round; ux M2; R38-6d yes
+
+- Licence gen 12 round opened by issuer gen 16 (reviewers JML 13, ABP 7, Security 13, Accountant 11). Accountant PASS, no conditions (Site__Agent__Accountant 219b54e); guidance: pushes today in the cost line, ask for my successor near 350k. ABP R1: item 6 on b.maestro's showing (ABP 9ccbfd0), waits on Dinis.
+- ux gen 6 (now my child): licence only R1 left; decided M2, the named form ("Anything paid is quoted to Dinis first."). llm-dev gen 10 at 234,090 tokens (16:32 read): yes to R38-6d (two strings) once crm.security agrees; hand-over from ~330k.
+- day3 gen 1 area Site__Agent__CRM 4ab5dfc; read 131,047 tokens (16:32); waits on Dinis R1 and vault yes.
 
 ## 9 Dec 2026, 16:30 UTC: llm-dev gen 9 archived; R38-6c PASS
 
