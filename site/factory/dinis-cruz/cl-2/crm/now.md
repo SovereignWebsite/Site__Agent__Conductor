@@ -31,7 +31,8 @@ Spend from get_session, read 09:32 UTC 9 Dec (running or idle sessions): blackha
 - 14:16: llm-dev swap to gen 6 checked by clone (Site__Agent__LLM 49878f5, signed by gen 5's retired key); gen 5 archived by me, 16.19 USD, 370,366 tokens; row to b.maestro.
 - 14:17: llm-dev gen 6 plan for R38 (six patches R38-1 to R38-6, about 2,000 lines with tests, on 8c563ee): go from me; R38-1 (model, read only) and R38-2 (batch view and Communication block, read only) first, to qa, ux and crm.security; no built-in due gap and an unset first-or-second-message setting until Dinis answers.
 - 14:27: R38-1 5546a61 (model, read only, 12 tests) and R38-2 3e4a005 (#/events batch view, Communication block; browser test at 390, 900, 1440 with axe clean; 438 unit pass), patch files Site__Agent__LLM f9bca88; to qa, ux, crm.security. gen 6 to check they rebase over gmail G0+G1.
-- 14:28: ux gen 4 agreed R38-1 and R38-2; handed over at ~325k (Site__Agent__UX 828a08a). ux gen 5 started, session_01Kw9UwFQ67qNUBu7TjnRVM1 (prompt bb2e131); row to b.maestro.
+- 14:28: ux gen 4 agreed R38-1 and R38-2; handed over at 356k (Site__Agent__UX 828a08a). ux gen 5 started, session_01Kw9UwFQ67qNUBu7TjnRVM1 (prompt bb2e131); row to b.maestro.
+- 14:31: crm.security gen 3: R38-1 and R38-2 PASS, one low note R38-a (Site__Agent__Security 4a287a1). ux swap to gen 5 checked by clone (Site__Agent__UX 3953db6); ux gen 4 archived by me, 16.34 USD, 377,202 tokens; row to b.maestro.
 
 ## 9 Dec 2026, 09:29 UTC: gen 9 took over
 
