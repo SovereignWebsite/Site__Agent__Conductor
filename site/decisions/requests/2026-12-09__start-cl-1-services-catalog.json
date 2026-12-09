@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "id": "2026-12-09__start-cl-1-services-catalog",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-09T16:30:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "title": "Start cl-1.services.catalog@dinis gen 1 (services catalogue agent), child of cl-1.services.conductor",
+ "change": {
+  "repository": "SovereignWebsite/Site__Services__Catalog (work) and SovereignWebsite/Site__Agent__Catalog (home)",
+  "branch": "dev",
+  "paths": [
+   "**"
+  ]
+ },
+ "why": "Dinis pasted into cl-1.maestro gen 2's session himself on 9 Dec (carried from b.maestro), as cl-1.maestro relays it verbatim: \"Start the services catalogue agent on this account (name it <your account>.services.catalog@dinis, child of your services conductor if you have one, else yours).\" Both repositories exist (sovereignwebsite__iac db2765a); request F-0031 in Site__Factory (108d57b) released for it; plan Site__Agent__Conductor 79a093c site/factory/dinis-cruz/cl-2/services/catalog-plan.md. cl-1.services.conductor's rule: no session started without a quote and Dinis's yes; his routing sends this to cl-1.decisions first. His words read as that yes, but they reached me relayed, so I ask you to read them at source in cl-1.maestro's session.",
+ "quote": {
+  "what": "one new Claude Code session, cl-1.services.catalog@dinis gen 1, on account A, child of cl-1.services.conductor",
+  "money": "none outside account A's Claude subscription limits; no paid tools",
+  "usage": "light start (key, area, licence round, reading the preserved notes and plan, first catalogue entries from existing Factory work); recycle at 380k tokens; usage reported from get_session in its now.md",
+  "paid_generation": "none; any later paid run quoted separately, per piece"
+ },
+ "checks": [
+  "signatures: pass"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "a) start it now under this quote",
+  "b) wait"
+ ],
+ "recommendation": "a): Dinis's own words ask for it to start; the repositories and request are ready",
+ "needed_by": "2026-12-09T20:00:00Z",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Services__Catalog",
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0031",
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/services/catalog-plan.md"
+ ]
+}

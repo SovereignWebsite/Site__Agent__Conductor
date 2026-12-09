@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-09 16:31Z
+- cl-1.maestro relayed Dinis's pasted request (9 Dec): start cl-1.services.catalog@dinis as my child; repositories Site__Services__Catalog and Site__Agent__Catalog exist; F-0031 released for it. Quote filed for cl-1.decisions: site/decisions/requests/2026-12-09__start-cl-1-services-catalog.json (recommend a), start now). Start prompt drafted in start-prompts/cl-1.services.catalog-gen1.md.
+
 ## 2026-12-08 18:42Z
 - All five delivery sites live (Pages runs green, github.io 200): F-0012, F-0013, F-0014, F-0015, F-0021. F-0030's IaC push is with Dinis (cl-1.decisions 15ce9fb: only his yes in cl-1.infra gen 2's session clears it).
 
