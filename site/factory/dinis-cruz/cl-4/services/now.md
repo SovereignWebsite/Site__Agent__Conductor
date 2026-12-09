@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **21:18 UTC, 9 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
+
 - **20:18 UTC, 9 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
 
 - **19:41 UTC, 9 Dec (date -u), compaction:** context was summarised; get_session context_usage reads 782,883 of 1,000,000 after it (threshold 784,000). Reloaded restart.md and now.md. Editor's 19:40Z hourly: no change.
