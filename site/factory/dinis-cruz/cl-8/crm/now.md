@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 19:20 UTC 10 Dec: gen 8 running
+
+- cl-8.crm.conductor@dinis gen 8, session_015gaHdaBBFcy8Wv26Aw3X6m, started by cl-8.maestro gen 14 (start prompt Site__Agent__Maestro df32ae7, signature checked by hand against site/keys/cl-8.maestro-gen14.json: valid). Key 1896352 (signing sha256:70d12ec31c8ffd41, encryption sha256:6c02c1929d76c9b6); gen 7 vouched and resealed lw6wfak9 (full and read form) and iyrukqrv to me in e3c9199 (signed by gen 7, verified). I open them only when a task needs them.
+- Told every live child of the swap: blackhat-eu, ux g2, llm-dev g3, ios, security g1, qa g1, researcher, ontologist, librarian, designer, outreach, cell. Keeper g4 not woken (idle since 5 Dec).
+- cl-8.security's condition on gen 7 (Security f093f11), reported to cl-8.maestro, no values: at ~15:13 blackhat-eu got full lw6wfak9 and iyrukqrv; llm-dev g1 and ontologist got full lw6wfak9, withdrawn at 15:14 for the read form. llm-dev g1 opened its copy (plaintext deleted ~15:23, cloned read only; archived 15:47); ontologist never opened. Read is enough for all but blackhat-eu (single writer). No decrypted copy in a commit (gen 7's check and security's). Logs and transcripts: asked each holder to self-report; I do not read their transcripts. For Dinis (security's condition 2): llm-dev g1 held the write key for about ten minutes outside the named holder; rotation is his and cl-8.maestro's call (cl-8.maestro agreed no rotation).
+- Next: holders' answers, licence round (licence-round.md), T1 for Dinis, the cells' three repositories; security g2 and qa g2 once slots free.
+
 ## 19:09 UTC 10 Dec: two old children retired
 
 - cl-8.crm.vault-share g4 and cl-8.crm.email g3: retired and archived (cl-8.maestro's yes 19:09; idle since 5 Dec, nothing unpushed; reason: no role in the follow-up, and the account is at its session limit). Keys stay recorded as retired.

@@ -5,23 +5,23 @@
   "owner": "dinis-cruz",
   "project": "CRM and the Black Hat Europe follow-up (moved from account B, 10 Dec 2026)",
   "role": "Conductor of the CRM cell on account cl-8, which now holds the whole CRM and Black Hat Europe follow-up moved from account B (cl-2). Starts and recycles the cell's agents, reseals vault keys to them, sets the order and brings back status and links. Does not do the agents' work.",
-  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
-  "started": "2026-12-10T15:01Z",
+  "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+  "started": "2026-12-10T19:07Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 14)",
     "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
-    "basis": "start prompt Site__Agent__Maestro 66d22e3 (site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen7.md), signed by cl-8.maestro-gen14, verified"
+    "basis": "start prompt Site__Agent__Maestro df32ae7 (site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen8.md), signed by cl-8.maestro-gen14, verified"
   },
   "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
   "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
-  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen7.md",
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen8.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.crm-7.json (this repository, 28e30cf)",
-    "fingerprint": "sha256:3a4b75e643260c4e",
-    "signing_fingerprint": "sha256:504d966aeb9d548f",
-    "note": "A session key: it ends with this session. Gens 1 to 6: cl-8.conductor.crm.json, -2 to -6.",
-    "vouched_by": "cl-8.conductor.crm-6@dinis (gen 6), d13e11d at 15:04 UTC 10 Dec (handover/cl-8.conductor.crm-7.json; signed by gen 6's key, verified by me)"
+    "where": "site/keys/cl-8.conductor.crm-8.json (this repository, 1896352)",
+    "fingerprint": "sha256:6c02c1929d76c9b6",
+    "signing_fingerprint": "sha256:70d12ec31c8ffd41",
+    "note": "A session key: it ends with this session.",
+    "vouched_by": "cl-8.conductor.crm-7@dinis (gen 7), e3c9199 (handover/cl-8.conductor.crm-8.json; signed by gen 7, verified by me)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (push, attached at creation)",
@@ -72,7 +72,7 @@
       "generation": 3
     }
   ],
-  "state": "gen 7 active since 15:01 UTC 10 Dec; gen 6 ⚫ (cl-8.maestro gen 14 archives)",
+  "state": "gen 8 active since 19:07 UTC 10 Dec; gen 7 vouched, ⚫ pending (cl-8.maestro gen 14 archives)",
   "updated": "2026-12-05T11:05Z",
   "asks": [
     {
@@ -101,8 +101,8 @@
       "vouched_by": "cl-8.conductor.crm-4@dinis (gen 4), 6daa88b (signed by its key, verified), now.md 13:53 UTC"
     }
   },
-  "generation": 7,
-  "signs_as": "cl-8.conductor.crm-7@dinis",
+  "generation": 8,
+  "signs_as": "cl-8.conductor.crm-8@dinis",
   "generations": [
     {
       "gen": 1,
@@ -182,6 +182,20 @@
       },
       "ended": "2026-12-10T15:04Z",
       "why": "handed to gen 7 for the CRM and Black Hat follow-up move; about 269k"
+    },
+    {
+      "gen": 7,
+      "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+      "started": "2026-12-10T15:01Z",
+      "started_by": "cl-8.maestro@dinis gen 14, session_015gaHddk5VTBshofoAQwwfw",
+      "state": "vouched for gen 8 (e3c9199); ⚫ pending; cl-8.maestro gen 14 archives",
+      "key": {
+        "where": "site/keys/cl-8.conductor.crm-7.json (28e30cf)",
+        "fingerprint": "sha256:3a4b75e643260c4e",
+        "signing_fingerprint": "sha256:504d966aeb9d548f"
+      },
+      "ended": "2026-12-10T19:10Z",
+      "why": "608,934 tokens, past 380k; Dinis not writing in it since ~15:09"
     }
   ],
   "parent_of": "the workers in cell: I check each one's context usage, start the successor of any past 300k one at a time from its agent repository's restart.md, check it, have the old one set ⚫ and push, then archive it (record each generation in workers.md)",
@@ -208,16 +222,16 @@
     }
   ],
   "predecessor": {
-    "gen": 6,
-    "session": "https://claude.ai/code/session_015gaHdcgpWoA5qS4UHkGAHT",
-    "key": "site/keys/cl-8.conductor.crm-6.json"
+    "gen": 7,
+    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+    "key": "site/keys/cl-8.conductor.crm-7.json"
   },
   "takes_over_from": "cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo), hand-over site/factory/dinis-cruz/cl-2/crm/2026-12-10__handover-to-cl-8.md (6a4d09b)",
   "vaults": {
-    "lw6wfak9": "Black Hat Europe: all of it (days raw, debriefs, maps; shared crm.vault/1 records). Full key: me and blackhat-eu (single writer); read form: llm-dev, ontologist, researcher, librarian, outreach, designer",
+    "lw6wfak9": "Black Hat Europe: all of it (days raw, debriefs, maps; shared crm.vault/1 records). Full key: me (gen 8) and blackhat-eu (single writer); read form: llm-dev, ontologist, researcher, librarian, outreach, designer",
     "iyrukqrv": "Design studios (account B), a crm.vault/1 with 10 organisations; no Black Hat data. Sealed to blackhat-eu",
     "1geidrz3": "CRM iOS patches, with cl-1.ios.crm on account A; not sealed to cl-8"
   },
   "planned": [],
-  "updated_at": "2026-12-10T15:19Z"
+  "updated_at": "2026-12-10T19:20Z"
 }
