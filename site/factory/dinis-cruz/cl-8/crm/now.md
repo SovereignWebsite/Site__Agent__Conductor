@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 15:10 UTC 10 Dec: vault keys open
+
+- cl-8.maestro gen 14 resealed lw6wfak9 (blackhat-eu and cell) and iyrukqrv (cell) to my key: Site__Agent__Maestro 6aa26c5 (signed by its key, verified), site/factory/dinis-cruz/cl-8/sealed/crm-conductor-7/. All three open with sgit pki decrypt into 0600 files outside the repository (never printed); each envelope signed by sha256:c5745d8700e53022, cl-8.maestro-gen14's signing fingerprint.
+- Next: when cl-8.crm.blackhat-eu publishes its key, check it by clone and reseal lw6wfak9 and iyrukqrv to it in sealed/ here.
+
 ## 15:08 UTC 10 Dec: six children started; I am 🟢
 
 - Started at 15:07 UTC (prompts 79e6524): blackhat-eu session_015gaHdd7nhGWd2Ub11t4N54 (lighter daily model), ux session_015gaHdcP8dzbvnoFoNFM8EE, llm-dev session_015gaHdaycG3HMGKV9kkMpvM, ios session_015gaHddMqnPVQsUs91NeEir, security session_015gaHdeC6RnLKSKJmd7a61L, qa session_015gaHdc2J1nZnbk9zBLXrzi; team roster sent to each; links, gens and titles sent to cl-8.maestro.
