@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
+Cost: no paid tools used; no sessions started; this session at 20:30Z (get_session): 141k context tokens, cost_usd 3.75 on account A limits.
+
+## 2026-12-10 20:31Z
+- JML review "conditions" (Site__Agent__JML 191314d): S1 setup.json fixed (commits read, 8.1 and memory statements, licence shape, start_prompt link, basis time and event, model field dropped); S3 cost line from get_session. S2 noted: write date -u at the moment.
 
 ## 2026-12-10 20:30Z
 - Licence round opened by cl-1.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 2ce338d): key and area verified; JML asked of cl-1.jml gen 2; ABP and security-accountant routed to account C by cl-1.maestro (Site__Agent__Maestro 26d1bfc).

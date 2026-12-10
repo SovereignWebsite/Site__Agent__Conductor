@@ -4,7 +4,6 @@
   "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
   "generation": 1,
   "account": "cl-1 (account A)",
-  "model": "opus",
   "parent": {
     "agent": "cl-1.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
@@ -13,8 +12,9 @@
   "basis": {
     "words": "So can you set up the agentic team here? I'd set up the cells here, prepare for, so basically I should be able to go to another account and just say, hey, can you start the send cell? That's the send.sgit, and then you should be able to, start the cell.",
     "where": "cl-1.maestro@dinis gen 2's session (voice note)",
-    "when": "2026-12-10 ~20:20 UTC",
-    "memo": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev b763a53, site/factory/dinis-cruz/cl-1/memos/2026-12-10__crm-follow-ups-and-sg-send-push.md"
+    "when": "2026-12-10T20:22:38Z",
+    "memo": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev b763a53, site/factory/dinis-cruz/cl-1/memos/2026-12-10__crm-follow-ups-and-sg-send-push.md",
+    "event": "96e96c5a (cl-1.maestro gen 2's session session_018yvwtQ8JszmVNHVrwRPTPC)"
   },
   "lane": "Conductor of the SG/Send product cell on account A: the product line SG/Send and its vaults (send.sgit.ai, dev.send.sgraph.ai); cell charter, backlog and the cell start prompt any account's maestro can use; starts the cell's agents on account A on Dinis's yes.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -35,7 +35,7 @@
       "role": "the app (has its own agentic team docs: build on them)",
       "access": "read (clone)",
       "push_needed": false,
-      "checked": "2026-12-10 clone depth 1, origin and dev branch confirmed"
+      "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 522192c (dev, 2026-11-25)"
     },
     {
       "repo": "SGit-AI/SGit-AI__Website__Send",
@@ -43,7 +43,7 @@
       "role": "product website",
       "access": "read (clone)",
       "push_needed": false,
-      "checked": "2026-12-10 clone depth 1, origin and dev branch confirmed"
+      "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 063bef9 (dev, 2026-10-20)"
     },
     {
       "repo": "SGit-AI/SGit-AI__Website__Send__API",
@@ -51,7 +51,7 @@
       "role": "API website",
       "access": "read (clone)",
       "push_needed": false,
-      "checked": "2026-12-10 clone depth 1, origin and dev branch confirmed"
+      "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 1c9056b (dev, 2026-10-20)"
     }
   ],
   "planned_repositories": [
@@ -94,9 +94,13 @@
     "secrets_incidents": []
   },
   "licence": {
-    "state": "round to ask: cl-1.jml gen 2, cl-1.licence-to-operate gen 4"
+    "file": null,
+    "commit": null,
+    "state": "round open: Site__Agent__Licence-to-Operate 2ce338d; JML conditions Site__Agent__JML 191314d"
   },
   "children": [],
-  "updated_at": "2026-12-10T20:30Z",
-  "start_prompt": "from cl-1.maestro gen 2 in this session's first turn (not filed)"
+  "updated_at": "2026-12-10T20:31Z",
+  "start_prompt": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R (first turn, from cl-1.maestro gen 2; not filed)",
+  "public_repositories": "8.1: every repository listed here is public; this agent never creates a private repository or makes one private (and never creates, deletes, renames or changes the visibility of any repository, R14).",
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories."
 }
