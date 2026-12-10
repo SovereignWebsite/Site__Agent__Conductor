@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 15:18 UTC 10 Dec: single vault writer; day 3 sequences
+
+- Rule set: cl-8.crm.blackhat-eu is the single writer to lw6wfak9; readers send it text by send_message; it writes only after Dinis's yes in its session, check-crm errors 0.
+- Outreach: day 3 placed, 7 sequences for 8 people, step 1 = each existing draft unchanged, tiers A 6, B 1 (Outreach 3f46272); per-lead file only in its container. Step 1 blocked on Dinis: contacts (0 of 8), three shared links, interview and article locations, two drafts asking for an interview already recorded. Asked in its own session.
+- Ontologist 0.2.0 (2dd84f1): 54 of 57 people link to crm.person/1; status_state accepted.
+- Licence-ready: security (f9872ec), researcher (8ef5579), plus ux and ios.
+
 ## 15:17 UTC 10 Dec: read-key review
 
 - crm.security (Security 17ef3d1): in sgit-ai 0.27.0 the write key is a separate derivation, not computable from the read key; a read-key clone has an empty write key; server writes need the write-key header. Not proved live: the throwaway-vault test was refused by its session's permission check (creating a vault) and it did not work around it. Closing it needs a throwaway vault made by someone allowed to, or Dinis's yes in security's session. bc35ec4 stands.
