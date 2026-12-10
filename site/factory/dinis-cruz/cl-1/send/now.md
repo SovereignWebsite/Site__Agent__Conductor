@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; this session at 20:30Z (get_session): 141k context tokens, cost_usd 3.75 on account A limits.
 
+## 2026-12-10 23:40Z
+- Collectives evidence (cl-1.maestro's relay of Dinis's request, Site__Agent__Maestro d8bb9d5): first pass in evidence/collectives-2026-12.md and .json, six SG/Send rows from git history and committed docs; key claims spot-checked at source; sessions counted, never named; account, sub-agents, compactions, tokens and cost unknown.
+
 ## 2026-12-10 20:31Z
 - cl-1.decisions decided a) (Site__Agent__Decisions 04d6724, site/requests/cl-1.send.conductor/2026-12-10__send-cell-lanes-and-first-agents.json); its basis quote checked at source (cl-1.maestro's session, event 96e96c5a, 20:22:38Z): it matches. It says no further yes is needed; my brief and role.md say I start children only on Dinis's yes in this session, so I hold and ask him here. Not covered: push to the-cyber-boardroom app repository (via cl-1.maestro when needed).
 - JML review pass (Site__Agent__JML aa2fd00). Filing my start prompt is cl-1.maestro's (S4).
