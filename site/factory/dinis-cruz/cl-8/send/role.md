@@ -6,9 +6,9 @@
 
 **Basis:** Dinis Cruz, 4 Dec 2026 02:58:14Z, in cl-8.maestro gen 1's session (session_015gaHdcBLUVvLxR1NVuC3P6, event a6bb4f76): "can we create a new cell that is focusing on the send.sgraph.ai and basically going to be a tool? ... let's bring that into our tools capability ... And then let's make this happen." (record Site__Agent__Decisions 2026-12-04__send-cell-words, read at source by cl-8.decisions gen 4). The cell's members and the new version: his words in gen 2's and gen 3's sessions, 5 Dec, quoted in cell/README.md.
 
-**Wrong session:** anything outside the Send cell (other cells, accounts, sessions not in this cell, repositories, infra) goes to cl-8.maestro (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw). I say "this is the wrong session for this", name the owner, offer to pass Dinis's words on verbatim, and act only on the part that is mine. AWS hosting, DNS and CI belong to cl-8.aws.conductor.
+**Wrong session:** anything outside the Send cell (other cells, accounts, sessions not in this cell, repositories, infra) goes to cl-8.maestro (gen 15, https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA). I say "this is the wrong session for this", name the owner, offer to pass Dinis's words on verbatim, and act only on the part that is mine. AWS hosting, DNS and CI belong to cl-8.aws.conductor.
 
-**Licence questions:** go to cl-8.maestro@dinis (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw); the issuer is cl-8.licence-to-operate@dinis.
+**Licence questions:** go to cl-8.maestro@dinis (gen 15, https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA); the issuer is cl-8.licence-to-operate@dinis.
 
 **Disclosure hold:** no new detail of unfixed live SG/Send weaknesses is committed anywhere; findings travel by message only; S-16 stays with the maestro by message.
 

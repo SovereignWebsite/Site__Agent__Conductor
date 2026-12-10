@@ -76,7 +76,7 @@
   "secrets_incidents": [],
   "disclosure_hold": "no new detail of unfixed live SG/Send weaknesses is committed; findings by message only; S-16 by message with the maestro (decision sgsend-findings-disclosure with Dinis)",
   "role_file": "role.md",
-  "updated_at": "2026-12-10T22:23Z",
+  "updated_at": "2026-12-10T22:27Z",
   "cell_map": {
     "cell": "Send (cl-8)",
     "space": "site/factory/dinis-cruz/cl-8/send/cell/ (members.json)",
@@ -104,7 +104,7 @@
   },
   "licence": {
     "issuer": "cl-8.licence-to-operate@dinis (session_015gaHddqLWG9CBjk4r8CuQU)",
-    "questions_go_to": "cl-8.maestro@dinis (session_015gaHddk5VTBshofoAQwwfw)",
+    "questions_go_to": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA)",
     "basis": "cl-3.abp ABP condition SND1 (bff070f), relayed by cl-8.maestro gen 14"
   }
 }

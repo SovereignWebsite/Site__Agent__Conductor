@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 22:27Z: maestro is gen 15
+- cl-8.maestro gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee names that session (active), commit signature good against it. Gen 14 archived. Report and licence questions go there.
+
 ## 2026-12-10 22:23Z: ABP SND1
 - cl-3.abp (bff070f, relayed by maestro gen 14): name cl-8.maestro as where licence questions go. Added to role.md and setup.json (licence block).
 
