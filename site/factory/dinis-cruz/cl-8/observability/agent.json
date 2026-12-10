@@ -54,7 +54,7 @@
       "home": "SovereignWebsite/Site__Agent__Observability site/factory/dinis-cruz/cl-8/reporter/",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.reporter.md",
       "record": "Site__Agent__Decisions records/2026-12-04__cl-8-reporter.json (3e6eae7)",
-      "state": "gen 3 starting 2026-12-10T15:18Z; gen 2 at about 240k does its key swap",
+      "state": "gen 3 active; key Site__Agent__Observability 1d63d51 (signing sha256:98af5462b2dbe9cc, verified), gen 2 retired 92e45c4, gen 2 archived 2026-12-10; run 3 with cl-8.security gen 5",
       "generation": 3,
       "earlier": [
         "https://claude.ai/code/session_015gaHdbqj1wc2TQpTRMjUJG (gen 2, hand-over at about 240k)",
