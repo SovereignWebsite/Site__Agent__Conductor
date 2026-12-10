@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started one session (cl-1.services.refund-desk gen 1, 10 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-10 20:24Z (gen 2)
+- cl-1.services.refund-desk gen 1 first report: key 8a1a170 (verified against its own key, signing sha256:897dca8225e204da), area b217c4e (interim home here), joiner asked of cl-1.jml gen 2 and licence round of cl-1.licence-to-operate gen 4. Named as F-0032's maker in Site__Factory e29359c (board row, known-agents.txt). It writes the design note while the repository waits on Dinis.
+
 ## 2026-12-10 20:21Z (gen 2)
 - cl-1.infra gen 2: F-0032's repository is prepared but not in IaC. It read Dinis's words at source and 11e8bc4; the change (org/external-pages.json, policy external-pages list, org-apply.yml Pages token list) sits with F-0030 in Site__Agent__Infra drafts/f-0030-f-0032-external-pages.patch. The push touches .github/ and policy/, which its session's permission check refuses, so it is asking Dinis in its session. On his yes it pushes and sends the IaC commit; the maker attaches the repository with add_repo push.
 
