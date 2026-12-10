@@ -1,4 +1,14 @@
-# cl-8.conductor.crm: now
+# cl-8.crm.conductor: now
+
+## 15:06 UTC 10 Dec: gen 7 started; CRM and Black Hat follow-up moves here from account B
+
+- Started by cl-8.maestro gen 14 (prompt Site__Agent__Maestro 66d22e3, signature verified against site/keys/cl-8.maestro-gen14.json). I take over from gen 6 here and from cl-2.crm.conductor gen 12 (hand-over cl-2/crm/2026-12-10__handover-to-cl-8.md, 6a4d09b).
+- Key: 28e30cf, site/keys/cl-8.conductor.crm-7.json alone (enc sha256:3a4b75e643260c4e, signing sha256:504d966aeb9d548f), verified. Sent to cl-8.maestro (15:03) for the vault reseal of lw6wfak9 and iyrukqrv; asked gen 6 (15:03) to vouch, hand over and set ⚫.
+- Start prompts for six children in start-prompts/ (blackhat-eu, ux, llm-dev, ios, security, qa) with shared rules _lines-every-prompt.md. blackhat-eu on the lighter model Dinis named (compacts); the rest on the default.
+- Open from account B (hand-over): day 1 map.md never pushed (rebuild from the vault); T1 (high) trust list in Site__Tool__CRM; R1 lane yeses; C2 (day2 vault push to ratify); 8 unsent day 3 drafts (Dinis sends); R38 not landed; freelance AI engineer task.
+- Note: tools/check.sh fails on dev before my commits too (root index.html has no Open Graph or Twitter tags).
+- Cost: get_session read at next turn.
+
 
 ## 15:10 UTC 10 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 7)
 - Gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5, started by cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw) to take the CRM and Black Hat Europe follow-up moved from account B. Its key 28e30cf checked and vouched (handover/cl-8.conductor.crm-7.json); chain from gen 13 to gen 14 checked. Hand-over at the top of restart.md. Gen 6 (269k) takes no more work; nothing unpushed; ⚫.

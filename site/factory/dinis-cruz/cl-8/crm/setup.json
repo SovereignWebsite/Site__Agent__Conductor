@@ -1,6 +1,6 @@
 {
-  "agent": "cl-8.conductor.crm@dinis",
-  "session": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
+  "agent": "cl-8.crm.conductor@dinis",
+  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
   "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "access": "push",
@@ -42,5 +42,17 @@
     "JML joiner: jml.json and jml.txt"
   ],
   "status": "key 557b9a8; area and JML f16c653; cell repositories attached 18:52 UTC (Dinis's ask to look at the bugs)",
-  "updated": "2026-12-03T18:53Z"
+  "updated": "2026-12-03T18:53Z",
+  "signs_as": "cl-8.conductor.crm-7@dinis",
+  "generation": 7,
+  "model_for_daily_agents": "the lighter model Dinis named: read with get_session (configured_model) of cl-8.licence-to-operate; never written here",
+  "licence_round": {
+    "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), started by cl-8.maestro gen 14 at 14:48 UTC 10 Dec",
+    "state": "not started for me; the issuer is blocked on write access to Site__Agent__Licence-to-Operate (its own question to Dinis)",
+    "lanes": "R1: Dinis's one-sentence yes to my lane, typed in this session"
+  },
+  "credentials_used": [
+    "own signing key made in this session with tools/setup-signing.sh at 15:02 UTC 10 Dec (public half 28e30cf)"
+  ],
+  "updated_at": "2026-12-10T15:05Z"
 }

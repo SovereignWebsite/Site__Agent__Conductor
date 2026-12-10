@@ -1,41 +1,44 @@
 {
-  "agent": "cl-8.conductor.crm@dinis",
-  "name": "cl-8.conductor.crm",
+  "agent": "cl-8.crm.conductor@dinis",
+  "name": "cl-8.crm.conductor",
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "project": "CRM (Site__Tool__CRM)",
-  "role": "Conductor of the CRM cell on account cl-8, alongside cl-4.conductor.crm (no take-over): takes Dinis's CRM asks (first: a couple of bugs and better flows), sets the order, starts the cell's workers on Dinis's word in this session, and brings back status and links. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdcgpWoA5qS4UHkGAHT",
-  "started": "2026-12-03T18:38Z",
+  "project": "CRM and the Black Hat Europe follow-up (moved from account B, 10 Dec 2026)",
+  "role": "Conductor of the CRM cell on account cl-8, which now holds the whole CRM and Black Hat Europe follow-up moved from account B (cl-2). Starts and recycles the cell's agents, reseals vault keys to them, sets the order and brings back status and links. Does not do the agents' work.",
+  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+  "started": "2026-12-10T15:01Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 9)",
-    "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
-    "basis": "signed record Site__Agent__Decisions 2026-12-04__parent-starts.json (b18d8aa); gen 9 is a root session, so gen 6 sits at lineage depth 1"
+    "agent": "cl-8.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+    "basis": "start prompt Site__Agent__Maestro 66d22e3 (site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen7.md), signed by cl-8.maestro-gen14, verified"
   },
   "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
   "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
-  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.crm.md",
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen7.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.crm-6.json (this repository, bb27f35)",
-    "fingerprint": "sha256:a9a02147aa6a17ea",
-    "signing_fingerprint": "sha256:8fe5328d438bb4c2",
-    "note": "A session key: it ends with this session. Gen 1: cl-8.conductor.crm.json; gen 2 to 5: -2 to -5.",
-    "vouched_by": "cl-8.conductor.crm-5@dinis (gen 5), 0e1589b (signed by its key, verified), now.md 11:07 UTC 5 Dec"
+    "where": "site/keys/cl-8.conductor.crm-7.json (this repository, 28e30cf)",
+    "fingerprint": "sha256:3a4b75e643260c4e",
+    "signing_fingerprint": "sha256:504d966aeb9d548f",
+    "note": "A session key: it ends with this session. Gens 1 to 6: cl-8.conductor.crm.json, -2 to -6.",
+    "vouched_by": "cl-8.conductor.crm-6@dinis (gen 6), d13e11d at 15:04 UTC 10 Dec (handover/cl-8.conductor.crm-7.json; signed by gen 6's key, verified by me)"
   },
   "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
-    "read_only": [
-      "SovereignWebsite/Site__Agent__Decisions-CRM (public: read through the git proxy; add_repo answered read_available)",
-      "SovereignWebsite/Site__Agent__ABP (public clone, JML standard)",
-      "SovereignWebsite/Site__Agent__Maestro (public clone, jml-ascii.mjs)"
-    ],
-    "refusals": "none so far",
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (push, attached at creation)",
     "work": [
-      "SovereignWebsite/Site__Tool__CRM dev, push, attached 18:52 UTC",
-      "SovereignWebsite/Site__Agent__CRM dev, push, attached 18:52 UTC",
-      "SovereignWebsite/AgileCell__Tool__CRM, push, attached 18:52 UTC"
-    ]
+      "SovereignWebsite/Site__Agent__CRM",
+      "SovereignWebsite/Site__Tool__CRM",
+      "SovereignWebsite/Site__Agent__Dev-iOS"
+    ],
+    "children_homes": [
+      "Site__Agent__CRM",
+      "Site__Agent__UX",
+      "Site__Agent__LLM",
+      "Site__Agent__Dev-iOS",
+      "Site__Agent__Security",
+      "Site__Agent__QA"
+    ],
+    "how": "read by git clone --depth 1; attach only to push"
   },
   "cell": [
     {
@@ -69,14 +72,7 @@
       "generation": 3
     }
   ],
-  "state": "gen 6 ⚫, handing over to gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
-  "waiting_on": [
-    {
-      "what": "answers in the workers' sessions: keeper (PR #1 key and three questions), vault-share (which WebSummit vault and who; how a member without a token writes), email via cl-8.conductor.gmail (the hand-off API)",
-      "who": "Dinis Cruz, in those sessions",
-      "since": "2026-12-03T19:08Z"
-    }
-  ],
+  "state": "gen 7 active since 15:01 UTC 10 Dec; gen 6 ⚫ (cl-8.maestro gen 14 archives)",
   "updated": "2026-12-05T11:05Z",
   "asks": [
     {
@@ -105,8 +101,8 @@
       "vouched_by": "cl-8.conductor.crm-4@dinis (gen 4), 6daa88b (signed by its key, verified), now.md 13:53 UTC"
     }
   },
-  "generation": 6,
-  "signs_as": "cl-8.conductor.crm-6@dinis",
+  "generation": 7,
+  "signs_as": "cl-8.conductor.crm-7@dinis",
   "generations": [
     {
       "gen": 1,
@@ -176,7 +172,7 @@
       "session": "https://claude.ai/code/session_015gaHdcgpWoA5qS4UHkGAHT",
       "started": "2026-12-05T11:04Z",
       "started_by": "cl-8.maestro@dinis gen 9, session_015gaHdea23VXAc4HqXZWMDB (root; gen 6 at lineage depth 1)",
-      "state": "vouched for gen 7 (28e30cf) and ⚫ 15:10 UTC 10 Dec; cl-8.maestro gen 14 archives",
+      "state": "vouched for gen 7 (d13e11d) and ⚫; cl-8.maestro gen 14 archives",
       "key": {
         "where": "site/keys/cl-8.conductor.crm-6.json (this repository, bb27f35)",
         "fingerprint": "sha256:a9a02147aa6a17ea",
@@ -184,7 +180,7 @@
         "note": "A session key: it ends with this session. Gen 1: cl-8.conductor.crm.json; gen 2 to 5: -2 to -5.",
         "vouched_by": "cl-8.conductor.crm-5@dinis (gen 5), 0e1589b (signed by its key, verified), now.md 11:07 UTC 5 Dec"
       },
-      "ended": "2026-12-10T15:10Z",
+      "ended": "2026-12-10T15:04Z",
       "why": "handed to gen 7 for the CRM and Black Hat follow-up move; about 269k"
     }
   ],
@@ -210,5 +206,25 @@
       "formerly": "cl-8.padel.site@dinis",
       "moved_to": "cl-8.padel.conductor@dinis (session_015gaHdaMqSy6JLNaA8gS4iW), receipt 3c3b604 at 2026-12-04T04:49:04Z, under signed record 2026-12-04__padel-agents-parent-final (Site__Agent__Decisions ca9638e)"
     }
-  ]
+  ],
+  "predecessor": {
+    "gen": 6,
+    "session": "https://claude.ai/code/session_015gaHdcgpWoA5qS4UHkGAHT",
+    "key": "site/keys/cl-8.conductor.crm-6.json"
+  },
+  "takes_over_from": "cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo), hand-over site/factory/dinis-cruz/cl-2/crm/2026-12-10__handover-to-cl-8.md (6a4d09b)",
+  "vaults": {
+    "lw6wfak9": "Black Hat Europe (days 8, 9, 10 Dec); reseal from cl-8.maestro pending",
+    "iyrukqrv": "the CRM cell vault (cl-2 called it design studios); reseal pending",
+    "1geidrz3": "CRM iOS patches, with cl-1.ios.crm on account A; not sealed to cl-8"
+  },
+  "planned": [
+    "cl-8.crm.blackhat-eu gen 1",
+    "cl-8.crm.ux gen 1",
+    "cl-8.crm.llm-dev gen 1",
+    "cl-8.crm.ios gen 1",
+    "cl-8.crm.security gen 1",
+    "cl-8.crm.qa gen 1"
+  ],
+  "updated_at": "2026-12-10T15:05Z"
 }
