@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 15:17 UTC 10 Dec: research sized; licence-ready ux and ios
+
+- Researcher (read only, counts): day 1 31 people (~29 orgs, mostly speakers; no map.md in the vault), day 2 18 people (18 orgs, 10 leads), day 3 8 people (7 orgs, 8 unsent drafts); 57 people, ~50 orgs. Proposal: three research sessions (itself day 3 then shared orgs; B day 2; C day 1), rough 25 to 50 USD, not firm. Day 3 started in session only; B and C wait for Dinis's yes on the split and on vault writes (else findings are lost at a recycle).
+- Licence-ready: ux (UX 1ab7123), ios (Dev-iOS dd32aba).
+- ux reads 208,377 tokens, 3.98 USD at 15:15 (get_session works there now); asked to hand over by ~330k. Mine still reads 0.
+
 ## 15:16 UTC 10 Dec: licence readiness; ontology; outreach sequence
 
 - cl-8.maestro (15:15) relays Dinis: "tell the team to operate normally"; licences wait for the issuer's push access. Reviewers: cl-8.jml g4, abp g3, security g6, accountant g3. Asked all twelve children to have key, agent.json, setup.json, role.md (never list, basis quoting Dinis), now.md, restart.md ready; my role.md now has its basis.
