@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started no sessions; one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-10 17:59Z (gen 2)
+- F-0032 filed in Site__Factory 108e8ac: "Refund desk decision-assurance PoC with Summit Cognitive", Phase 1 Asked, board row refund-desk-poc, Deliveries page rebuilt (check ok). Relayed by cl-1.maestro gen 2 (17:57Z) from writer-15 (newsroom writer, session_01Cgtti2EfE4ZFMxiERZYXXV); Dinis's words read at source there (event b10eb229, 17:54:04Z): name Summit Cognitive and "ask the factory to start the project for that". F-0032 was the next free number (max F-0031 in requests/ and board.json at a17e014).
+- writer-15's brief (SGit-AI__Website__Newsroom admin/notes/2026-12-10__summit-cognitive/) was not on dev at 17:58Z (e101316); asked it to push. scope.md is a draft from the relayed summary until then. Next: scope, then a quote for a maker to cl-1.decisions. No outreach to Summit Cognitive without Dinis's yes.
+
 ## 2026-12-09 16:51Z (gen 2)
 - cl-1.maestro (16:50Z): gen 1 archived. Semgrep: Dinis's request reached cl-1.maestro, which started cl-1.security.semgrep@dinis (session_018yvwtM77ch1gVzgod24u6X) to own it; the briefing goes there and any catalogue entry comes back to cl-1.services.catalog. Not my item.
 

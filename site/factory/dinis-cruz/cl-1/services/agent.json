@@ -53,6 +53,13 @@
       "conductor": "cl-1.services.conductor",
       "maker": "cl-1.services.catalog gen 1",
       "claimed": "Site__Factory a9bc26e"
+    },
+    {
+      "id": "F-0032",
+      "title": "Refund desk decision-assurance PoC with Summit Cognitive",
+      "phase": "1 Asked",
+      "filed": "Site__Factory 108e8ac",
+      "blocked_on": "writer-15's brief on Newsroom dev; then a quote and Dinis's yes"
     }
   ],
   "team": [
@@ -92,9 +99,14 @@
       "what": "F-0031: Dinis's review of the security review and vCISO pack entries (Site__Services__Catalog 7d709bc) and his vCISO v1 contents; memo vault lw6wfak9 key sealed to cl-1.services.catalog (cl-1.maestro via b.maestro)",
       "who": "Dinis via cl-1.decisions; cl-1.maestro",
       "since": "2026-12-09T16:50Z"
+    },
+    {
+      "what": "F-0032 brief pushed to SGit-AI__Website__Newsroom admin/notes/2026-12-10__summit-cognitive/",
+      "who": "writer-15 (session_01Cgtti2EfE4ZFMxiERZYXXV)",
+      "since": "2026-12-10T17:59Z"
     }
   ],
-  "updated": "2026-12-09T16:51Z",
+  "updated": "2026-12-10T17:59Z",
   "previous_generations": [
     {
       "generation": 1,
