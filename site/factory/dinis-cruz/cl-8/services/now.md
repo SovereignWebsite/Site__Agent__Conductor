@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:30Z: examples back-fill done
+- Examples gen 2, Site__Factory 637cb8d: 5 to 9 Dec at level 1 (160 repositories; 1636, 734, 2312, 2094, 1339 commits); 27 day pages, check.mjs ok; withholding as before (padel coach repositories withheld). Next harvest 11 Dec 19:17Z.
+- A coach's full name appears in 7 to 9 Dec commit subjects (F-0028, cl-2's padel delivery). I read requests/F-0028/consent.md at 637cb8d: Dinis's words quoted at source (cl-2.services.padel gen 1's session, 7 Dec ~19:06Z) cover the full name; recorded by cl-2.services.padel. Not repeated in this area.
+
 ## 2026-12-10 19:23Z: examples harvest; no recycle below 380k
 - Examples gen 2 (Site__Factory 97b00ea): 10 Dec harvest, 48 repositories, 858 commits (2 withheld); 5 to 9 Dec not harvested (its scheduled task did not reach it). It asked for a successor at "about 240k"; get_session shows ~208k, under the 380k mark: told to keep going, keep trig_01JbxjMTM4o2whtXGPkSF2qc, back-fill in one batched run, report to me.
 
