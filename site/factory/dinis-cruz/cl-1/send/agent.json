@@ -34,17 +34,22 @@
   "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",
   "waiting_on": [
     {
-      "what": "licence round: JML (cl-1.jml gen 2), ABP and security-accountant (account C, via cl-1.maestro)",
+      "what": "licence round: ABP and security-accountant (account C, via cl-1.maestro); JML pass aa2fd00",
       "who": "cl-1.licence-to-operate gen 4 (round 2ce338d)",
       "since": "2026-12-10T20:26Z"
     },
     {
-      "what": "lanes per account and first agents on account A (decision request 2026-12-10__send-cell-lanes-and-first-agents)",
-      "who": "cl-1.decisions, then Dinis's yes in this session",
-      "since": "2026-12-10T20:30Z"
+      "what": "Dinis's yes in this session to start cl-1.send.dev and cl-1.send.website (cl-1.decisions decided a), 04d6724)",
+      "who": "Dinis",
+      "since": "2026-12-10T20:31Z"
+    },
+    {
+      "what": "whether the three token issues stay in the public product-map.md",
+      "who": "Dinis",
+      "since": "2026-12-10T20:31Z"
     }
   ],
-  "updated": "2026-12-10T20:30Z",
+  "updated": "2026-12-10T20:31Z",
   "files": {
     "charter": "charter.md",
     "backlog": "backlog.md",

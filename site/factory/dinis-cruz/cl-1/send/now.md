@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; no sessions started; this session at 20:30Z (get_session): 141k context tokens, cost_usd 3.75 on account A limits.
 
 ## 2026-12-10 20:31Z
+- cl-1.decisions decided a) (Site__Agent__Decisions 04d6724, site/requests/cl-1.send.conductor/2026-12-10__send-cell-lanes-and-first-agents.json); its basis quote checked at source (cl-1.maestro's session, event 96e96c5a, 20:22:38Z): it matches. It says no further yes is needed; my brief and role.md say I start children only on Dinis's yes in this session, so I hold and ask him here. Not covered: push to the-cyber-boardroom app repository (via cl-1.maestro when needed).
+- JML review pass (Site__Agent__JML aa2fd00). Filing my start prompt is cl-1.maestro's (S4).
+
+## 2026-12-10 20:31Z
 - cl-1.security.semgrep: S-09 needs Dinis's word in its session, a per-engagement licence and read-only repositories; findings may need a private place (backlog S-09). The three token issues in product-map.md section 5 come from public code and the README; asked Dinis whether they stay public.
 
 ## 2026-12-10 20:31Z
