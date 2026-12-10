@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.conductor.crm-7@dinis",
   "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:3a4b75e643260c4e",
   "signing_fingerprint": "sha256:504d966aeb9d548f",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBJMLXhpsx3Svmi96UQEqLj4+305Zx+HS1d7qZgVuFGew8+RjRTr71xP3fYGC7DfgV+VKYlViKGTIPHE5IsgN27s=",
