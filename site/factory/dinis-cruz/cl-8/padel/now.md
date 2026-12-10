@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-10 22:21: ABP (cl-3.abp bff070f, via maestro): PAD1 lane basis quoted in role.md (Dinis ~04:34Z 4 Dec, record b18d8aa; move confirmed 11:07:38Z, 357bb33); PAD2 Wrong session line added; PAD3 Never list now covers outreach, paid runs, repositories (R14) and publishing.
 - 2026-12-10 19:16: THREE REPOS 2/9: richard-keeper g6 (241k): agent missing, cell missing, project Site__Sport__Padel__Richard (agent.json 5411dd6); merged researcher's note 914240c. f3545f4 not known to it: author cl-1.site.padel-richard@dinis, session_018yvwtQT8TzJf8SKTfsm9wN, adds only its key file; untouched. It ♻️'d at its old 250k line (hand-over 8a30897); told it the recycle point is 380k, back to 🟢, tell me near 360k, then I start gen 7.
 - 2026-12-10 19:13: JML pass (J1 to J4 met at 9f71e62; J6 model name already out at 271166b). J5 answered by maestro gen 14: it did not start me (gen 10 did, outside the rule); it accepted me as responsible parent at 19:05Z and registered me; setup.json started_by and parent set. 9f71e62 passed to cl-3.abp. Licence: accountant pass, JML pass; security and ABP to come.
 - 2026-12-10 19:12: ACCOUNTANT pass (Site__Agent__Accountant 1a95378); gate carried: no ElevenLabs, Higgsfield or Suno run without a quote and Dinis's yes. Model identifier removed from the cost line. THREE REPOS 1/9: richard.padel g4 (172k): agent missing, cell missing, project Site__Sport__Padel__Richard; recorded on work/cl-8.richard.padel.three-repos 799205c (offered to the keeper); gen 10's vouch verified by it.
