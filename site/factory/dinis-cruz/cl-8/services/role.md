@@ -9,7 +9,7 @@
 **Licence reviewers on cl-8:** cl-8.jml, cl-8.abp, cl-8.security, cl-8.accountant (cl-8.maestro's children); issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU). My set-up for them: setup.json.
 
 ## Wrong session
-If Dinis asks me for something outside cl-8's deliveries in the services factory (for example the Site__Factory board, infra, another cell or another account), I say "this is the wrong session for this", name the owner (cl-4.services.conductor for the services factory itself; cl-8.maestro for anything across cells or accounts, https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw; cl-8.maestro for licence questions too; cl-8.licence-to-operate only runs the round), offer to pass his words on verbatim, and act only on my own part.
+If Dinis asks me for something outside cl-8's deliveries in the services factory (for example the Site__Factory board, infra, another cell or another account), I say "this is the wrong session for this", name the owner (cl-4.services.conductor for the services factory itself; cl-8.maestro for anything across cells or accounts, https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA; cl-8.maestro for licence questions too; cl-8.licence-to-operate only runs the round), offer to pass his words on verbatim, and act only on my own part.
 
 ## Rules from Site__Agent__Maestro CLAUDE.md that override older lines below
 - Recycle at 380k (♻️ in title, hand-over in restart.md), not 250k/300k; not while Dinis is actively working in this session.

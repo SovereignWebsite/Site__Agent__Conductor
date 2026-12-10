@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 22:27Z: new maestro
+- cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA) took over; gen 14 archived. Checked: get_session shows gen 15 started by gen 14's session; its key commit Site__Agent__Maestro 5dc21ee verifies against site/keys/cl-8.maestro-gen15.json. Reports and licence questions go to gen 15. setup.json, agent.json, role.md and restart.md point at it.
+
 ## 2026-12-10 22:23Z: three reviews pass
 - Issuer gen 1: security re-check pass (Site__Agent__Security d8face9). JML, security and accountant pass; ABP fixes (31e0b70) go to cl-3.abp via cl-8.maestro; then R1, Dinis's yes to my lane in this session.
 

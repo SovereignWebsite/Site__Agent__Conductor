@@ -1,7 +1,7 @@
 # Restart: how a new session of cl-8.services.conductor takes over
 
 ## Top block: gen 5 (current; read first after a restart or a compaction)
-- Session: https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh, cl-8.services.conductor@dinis gen 5, since 18:59Z 10 Dec. Parent: cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw).
+- Session: https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh, cl-8.services.conductor@dinis gen 5, since 18:59Z 10 Dec. Parent: cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA, key Site__Agent__Maestro 5dc21ee; gen 14 archived ~22:22Z 10 Dec). Licence questions go to it.
 - Key: site/keys/cl-8.services.conductor-5.json, 7645f83, signing sha256:555876ae4b8ff47d, vouched by gen 4 (5bf4051).
 - Recycle: 380k (♻️, hand-over here); not while Dinis is actively working here. If compacted anyway, reload CLAUDE.md, this block, setup.json, now.md from the top and agent.json cell; re-check context with get_session.
 - Open: licence conditions (JML J1 to J4, security 1 and 2, accountant 1 to 3); R1, Dinis's yes to my lane in this session; cl-4 split (maestro's outbox to cl-4.maestro); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open for Dinis's F-0011 answers.
