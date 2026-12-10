@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 19:12 UTC 10 Dec: freeze, quote, vault answers
+
+- cl-8.maestro (19:10): no new work in any cell until Dinis gives a budget; recycles only mid-item; one revised quote per cell. Applied: security g2 and qa g2 not started (both wait on T1). Quote: quote-2026-12-10.md (spent ~196.7 USD; next ~61 to 113 if every item goes). Sent to cl-8.maestro for Dinis.
+- Gen 7 ⚫ (19:10, nothing unpushed by its word); asked cl-8.maestro to archive it.
+- Vault answers (no values): researcher, ontologist, librarian, outreach opened their read seals, read enough, nothing in a commit, log or transcript; llm-dev g3 never opened; ontologist never opened the full one. Blackhat-eu opened full lw6wfak9 and iyrukqrv at 15:13, deleted iyrukqrv 19:09; its sgit clone log in its scratchpad held the read key in plain text (outside Git, never shown), deleted; a read-key-only clone failed for it. Designer pending. Passed to cl-8.maestro for cl-8.security.
+- Lesson: my swap message woke all twelve children at 200k to 400k context; wake only what an item needs.
+
 ## 19:11 UTC 10 Dec: gen 8 running
 
 - cl-8.crm.conductor@dinis gen 8, session_015gaHdaBBFcy8Wv26Aw3X6m, started by cl-8.maestro gen 14 (start prompt Site__Agent__Maestro df32ae7, signature checked by hand against site/keys/cl-8.maestro-gen14.json: valid). Key 1896352 (signing sha256:70d12ec31c8ffd41, encryption sha256:6c02c1929d76c9b6); gen 7 vouched and resealed lw6wfak9 (full and read form) and iyrukqrv to me in e3c9199 (signed by gen 7, verified). I open them only when a task needs them.
