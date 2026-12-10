@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 19:16 UTC 10 Dec: gen 8 licence set-up
+
+- Cost: gen 8 239,202 tokens, 4.95 USD (get_session 19:16). setup.json updated (budget, model read, environment, credentials, secrets_incidents, vaults_held); restart.md compaction rule. Sent to cl-8.jml, cl-8.security, cl-8.accountant. Carried over: the read-only key write test (waits on Dinis or a vault maker).
+
 ## 19:14 UTC 10 Dec: key policy rule 8; designer's answer
 
 - Designer never opened its read seal; nothing decrypted (Design 7d58268). All vault holders have now answered.

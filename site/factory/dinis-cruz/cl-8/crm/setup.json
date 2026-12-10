@@ -53,17 +53,18 @@
   },
   "credentials_used": [
     "own signing key made in this session (public half 1896352)",
-    "vault keys lw6wfak9 (full and read form) and iyrukqrv, resealed to me by gen 7 (e3c9199), opened only when a task needs them, to reseal to children"
+    "vault keys lw6wfak9 (full and read form) and iyrukqrv sealed to me by gen 7 (e3c9199): not opened by gen 8"
   ],
-  "updated_at": "2026-12-10T19:11Z",
+  "updated_at": "2026-12-10T19:16Z",
   "model": {
     "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
-    "last_read": "2026-12-10T15:16Z, default model"
+    "last_read": "2026-12-10T19:16Z, read from get_session (gen 8), default model"
   },
   "budget": {
     "quote": "conducting 5 to 10 USD per day",
-    "spent": "gen 7: 608,934 tokens, 45.84 USD (get_session 19:06 UTC 10 Dec)",
-    "rule": "no paid run or paid tool without a quote and Dinis's yes in this session"
+    "spent": "gen 7: 608,934 tokens, 45.84 USD (archived); gen 8: 239,202 tokens, 4.95 USD (get_session 19:16 UTC 10 Dec)",
+    "rule": "no paid run or paid tool without a quote and Dinis's yes in this session",
+    "cell": "revised quote for the cell: quote-2026-12-10.md (48d996f, 0e57874), with Dinis through cl-8.maestro; no new work until he gives a budget"
   },
   "repositories_by_kind": {
     "agent_type": "SovereignWebsite/Site__Agent__Conductor (push)",
@@ -87,9 +88,9 @@
     ]
   },
   "cell_map": "three-repositories.md (this area) for every agent of the cell; cell.json and org chart by cl-8.crm.cell (Site__Agent__Agile-Cells site/factory/dinis-cruz/cl-8/crm-cell/)",
-  "secrets_incidents": "none leaked: no key value printed, committed or logged by me (each .enc checked for clear text before push). One over-grant: full lw6wfak9 copies to llm-dev gen 1 and ontologist at 15:13, withdrawn at 15:14 for the read-only form (see vaults_resealed).",
+  "secrets_incidents": [],
   "lane_confirmation": "for gen 8 to ask Dinis in its session",
-  "environment": "claude.ai cloud session, environment env_01SXbi2s3vpJYxREyCxBU5em (cl-8), permission mode auto; repositories read by clone, Site__Agent__Conductor attached with push",
+  "environment": "claude.ai cloud session, environment env_01SXbi2s3vpJYxREyCxBU5em (cl-8), permission mode auto; repositories read by clone, Site__Agent__Conductor attached with push. Credentials reachable: none saved by me on the environment; GitHub through the session's git proxy. Used: own signing key only.",
   "vaults_held": [
     {
       "vault": "lw6wfak9",
@@ -163,5 +164,7 @@
     }
   ],
   "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
-  "key": "site/keys/cl-8.conductor.crm-8.json (1896352, vouched by gen 7 e3c9199)"
+  "key": "site/keys/cl-8.conductor.crm-8.json (1896352, vouched by gen 7 e3c9199)",
+  "secrets_incidents_note": "gen 8: none. Gen 7: one over-grant at 15:13 (full lw6wfak9 to llm-dev g1 and ontologist), withdrawn 15:14; llm-dev g1 opened it; cl-8.maestro ruled no rotation (Maestro 7679e01). Blackhat-eu's sgit clone log held the read key in its scratchpad (deleted; no rotation). Key policy rule 8 cleanups done by all five who opened a key.",
+  "vaults_resealed_gen8": "none yet"
 }

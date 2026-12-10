@@ -4,7 +4,7 @@
 
 - Name cl-8.crm.conductor@dinis (gen 8), signs cl-8.conductor.crm-8@dinis, session_015gaHdaBBFcy8Wv26Aw3X6m; parent cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). Start prompt: Site__Agent__Maestro df32ae7. Key 1896352, vouched by gen 7 e3c9199; vaults resealed to me there.
 - Then read gen 7's hand-over below (it is the live state) and now.md top.
-- Recycle: ♻️ and hand-over at 380k unless Dinis is working in this session. ssh-keygen is missing here: verify signatures with an SSHSIG check in Node (the gpgsig over the commit object minus that header).
+- Recycle: ♻️ and hand-over at 380k unless Dinis is working in this session; if he is, compact and reload (this block, gen 7's hand-over, now.md top, sessions.json, licence-round.md, quote-2026-12-10.md) instead. ssh-keygen is missing here: verify signatures with an SSHSIG check in Node (the gpgsig over the commit object minus that header).
 
 ---
 
