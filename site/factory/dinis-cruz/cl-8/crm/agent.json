@@ -218,13 +218,6 @@
     "iyrukqrv": "the CRM cell vault (cl-2 called it design studios); same reseal; open",
     "1geidrz3": "CRM iOS patches, with cl-1.ios.crm on account A; not sealed to cl-8"
   },
-  "planned": [
-    "cl-8.crm.blackhat-eu gen 1",
-    "cl-8.crm.ux gen 1",
-    "cl-8.crm.llm-dev gen 1",
-    "cl-8.crm.ios gen 1",
-    "cl-8.crm.security gen 1",
-    "cl-8.crm.qa gen 1"
-  ],
-  "updated_at": "2026-12-10T15:09Z"
+  "planned": [],
+  "updated_at": "2026-12-10T15:13Z"
 }

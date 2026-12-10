@@ -94,7 +94,73 @@
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.qa.md (79e6524)",
       "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.researcher@dinis",
+      "gen": 1,
+      "id": "session_015gaHdekuPZEmMgxZjCDfUy",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:11Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.researcher.md (a115d2b)",
+      "basis": "Dinis in my session ~15:09 UTC 10 Dec",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.ontologist@dinis",
+      "gen": 1,
+      "id": "session_015gaHddhCNBy6vdyMcxjDsg",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:11Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.ontologist.md (a115d2b)",
+      "basis": "Dinis in my session ~15:09 UTC 10 Dec",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.librarian@dinis",
+      "gen": 1,
+      "id": "session_015gaHdbAfWvh92VdSqCMxgd",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:11Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.librarian.md (a115d2b)",
+      "basis": "Dinis in my session ~15:09 UTC 10 Dec",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.designer@dinis",
+      "gen": 1,
+      "id": "session_015gaHdegq4rmUfQKWBBAd1j",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:11Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.designer.md (a115d2b)",
+      "basis": "Dinis in my session ~15:09 UTC 10 Dec",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.outreach@dinis",
+      "gen": 1,
+      "id": "session_015gaHddvaGg6DX8nB7d4dQS",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:11Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.outreach.md (a115d2b)",
+      "basis": "Dinis in my session ~15:09 UTC 10 Dec",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.cell@dinis",
+      "gen": 1,
+      "id": "session_015gaHddsfu92d7TYtyPoMKy",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:11Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.cell.md (a115d2b)",
+      "basis": "Dinis in my session ~15:09 UTC 10 Dec",
+      "status": "onboarding"
     }
   ],
-  "updated_at": "2026-12-10T15:08Z"
+  "updated_at": "2026-12-10T15:13Z"
 }

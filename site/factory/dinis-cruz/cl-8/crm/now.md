@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 15:13 UTC 10 Dec: Dinis in this session (~15:09): focus, first flow, more agents
+
+- Dinis (his words, shortened only by "..."): "now we have a full account here that we really want to be focusing on ... start with the follow-up of the Black Hat stuff, but also the CRM development ... much better to develop this ... on top of a real world case ... also us to stress test our technology and our workflows." On moving vault keys between accounts: "that's actually super powerful, and that's actually something that we want to do, and that we want to implement". First flow: "the agents have written for every memo that I provided ... a mini debrief ... the company, the person, etc. So what we need to do here is ... expose that to the CRM app, and then allow me to consume that and start to A, provide more details, B ... fire up a bunch of researchers". Also ontology, librarian, workflow and action mapping, designer, UX, outreach: "every one of these is a potential sales lead ... the first time that we actually have for them to experience what an agentic team does". Governance: ABP, accountant, security and JML sign off, licence to operate visualises. Cell agent: a JSON plus a code-rendered visualisation of the cell's org chart and graph, up to the maestro. "make sure that you relay this information back to the maestro here too."
+- Done: started researcher, ontologist, librarian, designer, outreach and cell (gen 1, 15:11 UTC, prompts a115d2b); relayed all of it to cl-8.maestro (15:12); first flow (mini debriefs to web and app) sent to blackhat-eu, ux, llm-dev and ios; blackhat-eu asked to confirm what each vault holds (counts only).
+- Vaults, from the records (to be confirmed): lw6wfak9 holds the three days (raw sources, debriefs, analyses, maps, crm.vault/1 records); iyrukqrv is called the CRM cell vault in the move brief and design studios in cl-2's hand-over.
+- Dinis is working in this session: I compact, not recycle. Lineage: I am depth 6 of 8.
+
 ## 15:09 UTC 10 Dec: vault keys open
 
 - cl-8.maestro gen 14 resealed lw6wfak9 (blackhat-eu and cell) and iyrukqrv (cell) to my key: Site__Agent__Maestro 6aa26c5 (signed by its key, verified), site/factory/dinis-cruz/cl-8/sealed/crm-conductor-7/. All three open with sgit pki decrypt into 0600 files outside the repository (never printed); each envelope signed by sha256:c5745d8700e53022, cl-8.maestro-gen14's signing fingerprint.
