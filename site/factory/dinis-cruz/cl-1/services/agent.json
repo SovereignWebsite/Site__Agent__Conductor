@@ -102,7 +102,7 @@
     },
     {
       "what": "F-0030 delivery repository Site__Delivery__F-0030__Yours-To-Keep",
-      "who": "Dinis's yes in cl-1.infra gen 2's session (Site__Agent__Infra 4164087; cl-1.decisions 15ce9fb)",
+      "who": "Dinis's yes in cl-1.infra gen 2's session (session_018yvwtNsdJXRHcGQMFHvY7K): one patch for F-0030 and F-0032, Site__Agent__Infra drafts/f-0030-f-0032-external-pages.patch",
       "since": "2026-12-08T18:39Z"
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "what": "F-0032 delivery repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk",
-      "who": "cl-1.infra@dinis gen 2",
+      "who": "Dinis's yes in cl-1.infra gen 2's session (session_018yvwtNsdJXRHcGQMFHvY7K): one patch for F-0030 and F-0032, Site__Agent__Infra drafts/f-0030-f-0032-external-pages.patch",
       "since": "2026-12-10T20:21Z"
     }
   ],
