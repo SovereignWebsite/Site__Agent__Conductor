@@ -169,7 +169,7 @@
       "started_at": "2026-12-10T15:39Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.llm-dev.gen2.md (bf3106e)",
-      "status": "♻️ recycling to gen 3 (~330k by turns)"
+      "status": "archived 16:18 UTC by conductor gen 7; closed 432,352 tokens, 17.13 USD"
     },
     {
       "agent": "cl-8.crm.ux@dinis",
@@ -189,8 +189,8 @@
       "started_at": "2026-12-10T16:13Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.llm-dev.gen3.md (e714227)",
-      "status": "onboarding"
+      "status": "running (key swap LLM 141b05d, area 1baa649); R39-0d3 fc6f9ce in review"
     }
   ],
-  "updated_at": "2026-12-10T16:13Z"
+  "updated_at": "2026-12-10T16:18Z"
 }
