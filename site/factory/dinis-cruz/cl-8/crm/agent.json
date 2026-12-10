@@ -73,7 +73,7 @@
     }
   ],
   "state": "gen 8 active since 19:07 UTC 10 Dec; gen 7 vouched, ⚫ pending (cl-8.maestro gen 14 archives)",
-  "updated": "2026-12-05T11:05Z",
+  "updated": "2026-12-10T19:17Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
@@ -233,5 +233,5 @@
     "1geidrz3": "CRM iOS patches, with cl-1.ios.crm on account A; not sealed to cl-8"
   },
   "planned": [],
-  "updated_at": "2026-12-10T19:11Z"
+  "updated_at": "2026-12-10T19:17Z"
 }
