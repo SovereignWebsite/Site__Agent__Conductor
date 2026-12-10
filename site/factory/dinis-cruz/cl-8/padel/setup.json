@@ -72,7 +72,7 @@
     "read the rest by git clone --depth 1"
   ],
   "status": "set up 4 Dec 2026; gen 11 from 10 Dec 2026",
-  "updated": "2026-12-10T19:20Z",
+  "updated": "2026-12-10T19:13Z",
   "generation": 11,
   "signs_as": "cl-8.padel.conductor-11@dinis (site/keys/cl-8.padel.conductor-11.json, commit 2b3b114, signing sha256:e3583c872761dc3b; vouched by gen 10 e895f63)",
   "three_repositories": {
@@ -101,5 +101,25 @@
     ],
     "network_secrets": [],
     "use": "none: I do not read or use these; they are the environment's, for the maestro to register"
-  }
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session at each turn start (session_context.model, last_served_model), not written here",
+    "wake": "on messages from Dinis, cl-8.maestro, cl-8.decisions or my cell; no scheduled wakes",
+    "paid_tools": "none used by me; in the cell: ElevenLabs (sound), Higgsfield (production), Suno (via cl-8.suno), each only after a quote and Dinis's yes",
+    "quote_rule": "no paid run without a quote shown to Dinis and his yes, read at source",
+    "cost_line": "now.md, from get_session usage.cost_usd and context_usage with the time, at each batch"
+  },
+  "live_padel_sessions": [
+    "cl-8.padel.conductor g11 session_015gaHdc9ZKY2GeVxtRXiqjK",
+    "cl-8.padel.richard-keeper g6 session_015gaHdcge6mPjm18HUdPNrj",
+    "cl-8.richard.padel g4 session_015gaHdbiNk8NjBJmntbmiVr",
+    "cl-8.padel.studio g4 session_015gaHdcDRjmiJow8VpnfFiN",
+    "cl-8.padel.production g2 session_015gaHdapcGAXXGhEpFgwQUA",
+    "cl-8.padel.sound g2 session_015gaHdaUtrwouuMcSobpt3n",
+    "cl-8.padel.hub g2 session_015gaHdc7K91XkRiAPebnUUA",
+    "cl-8.padel.oscar g2 session_015gaHdcz2NV2ikbGRtZYxtM",
+    "cl-8.padel.dima g3 session_015gaHdcjJLteJcbn47dqMNV",
+    "cl-8.crm.padel g2 session_015gaHddUQuwPexsb6nPw6hS"
+  ]
 }
