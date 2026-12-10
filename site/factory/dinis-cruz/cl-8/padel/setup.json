@@ -72,7 +72,7 @@
     "read the rest by git clone --depth 1"
   ],
   "status": "set up 4 Dec 2026; gen 11 from 10 Dec 2026",
-  "updated": "2026-12-10T19:12Z",
+  "updated": "2026-12-10T19:13Z",
   "generation": 11,
   "signs_as": "cl-8.padel.conductor-11@dinis (site/keys/cl-8.padel.conductor-11.json, commit 2b3b114, signing sha256:e3583c872761dc3b; vouched by gen 10 e895f63)",
   "credentials": {
@@ -119,9 +119,9 @@
   ],
   "schema": "agent.setup/1",
   "parent": {
-    "agent": "cl-8.padel.conductor@dinis gen 10",
-    "session": "https://claude.ai/code/session_015gaHdaJajqW52PB8Mpscit",
-    "note": "get_session names this parent; the maestro starts conductors and their successors and accepted this start (its registration 1d15f7ff); its confirmation goes here when it gives it (J5)"
+    "agent": "cl-8.maestro@dinis gen 14",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+    "note": "accepted as responsible parent after the fact, 19:05Z 10 Dec, registered in Site__Agent__Maestro cl-8/sessions.json (maestro message, J5)"
   },
   "title": "🟢 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 11)",
   "key": {
@@ -143,5 +143,10 @@
     "cell": "missing (no cl-8 padel cell repository; AgileCell__Video__Padel-Plays is cl-1-led, put to Dinis by the maestro)",
     "delivery": "SovereignWebsite/Site__Sport__Padel and the coach sites (read only)"
   },
-  "cell_map": "three-repositories.md (agent, cell, delivery per padel agent); padel-map.md (who keeps what)"
+  "cell_map": "three-repositories.md (agent, cell, delivery per padel agent); padel-map.md (who keeps what)",
+  "started_by": {
+    "agent": "cl-8.padel.conductor@dinis gen 10",
+    "session": "https://claude.ai/code/session_015gaHdaJajqW52PB8Mpscit",
+    "note": "outside the rule (only the maestro starts conductors)"
+  }
 }
