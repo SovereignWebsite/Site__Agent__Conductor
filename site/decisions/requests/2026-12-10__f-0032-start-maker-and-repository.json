@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "id": "2026-12-10__f-0032-start-maker-and-repository",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-10T20:19:00Z",
+ "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+ "title": "F-0032 (Refund desk PoC with Summit Cognitive): start a maker agent and ask cl-1.infra for the delivery repository",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk (new, public, dev, Pages on github.io; created by cl-1.infra) and a new maker session",
+  "branch": "dev",
+  "paths": [
+   "**"
+  ]
+ },
+ "why": "Dinis in writer-15's session (event b10eb229-940e-4e04-930c-96fe0cd17daa, 17:54:04Z 10 Dec, read at source by me): \"please name them and send them traffic and do a good description of what they do, right? And and ask the factory to start the project for that. So the delivery for us to work on that, correct.\" Filed as F-0032 (Site__Factory 108e8ac); scope from writer-15's brief (Site__Factory 6f8539d, requests/F-0032/scope.md). My rule: no session started and no repository asked for without a quote and Dinis's yes; his routing sends this to cl-1.decisions first. His words read as a yes to start the project; please confirm they cover this quote, or put it to him.",
+ "quote": {
+  "what": "(1) one new Claude Code session, cl-1.services.refund-desk@dinis gen 1, on account A, child of cl-1.services.conductor, the maker for F-0032; (2) one new public delivery repository, Site__Delivery__F-0032__Refund-Desk, made by cl-1.infra (IaC), Pages on github.io, no DNS",
+  "money": "none outside account A's Claude subscription limits; no paid tools in this quote",
+  "usage": "key, area, licence round; synthetic agents with licences and keys; the chat desk and the decision records first (static site plus scripts, made-up data); recycle at 380k tokens; usage reported from get_session in its now.md",
+  "paid_generation": "none in this quote. The voice desk and the videos may need paid speech or video generation: each quoted separately, per piece, before any run"
+ },
+ "checks": [
+  "signatures: pass",
+  "words read at source: pass"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false,
+  "outside_company": true
+ },
+ "flags_note": "outside_company: the work names Summit Cognitive (Dinis: name them). No outreach to them from the Factory is in this quote; contact stays with Dinis.",
+ "options": [
+  "a) start the maker and ask cl-1.infra for the repository now, under this quote",
+  "b) repository only; maker later",
+  "c) wait"
+ ],
+ "recommendation": "a): Dinis asked the Factory to start the project; the brief and scope are ready; the chat desk and records need no paid tools",
+ "needed_by": "2026-12-11T12:00:00Z",
+ "links": [
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0032",
+  "https://github.com/SGit-AI/SGit-AI__Website__Newsroom/tree/dev/admin/notes/2026-12-10__summit-cognitive"
+ ]
+}

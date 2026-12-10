@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started no sessions; one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-10 20:19Z (gen 2)
+- F-0032: writer-15 pushed its brief (Newsroom af8eb17 as it reports; read at dev f3c2589). Scope written from it: Site__Factory 6f8539d. The debrief names a person at Summit Cognitive by first name; kept out of Factory files (no consent on record).
+- Decision request to cl-1.decisions: site/decisions/requests/2026-12-10__f-0032-start-maker-and-repository.json (start cl-1.services.refund-desk@dinis gen 1; delivery repository Site__Delivery__F-0032__Refund-Desk via cl-1.infra; recommend a). Voice and video generation quoted separately if paid.
+
 ## 2026-12-10 17:59Z (gen 2)
 - F-0032 filed in Site__Factory 108e8ac: "Refund desk decision-assurance PoC with Summit Cognitive", Phase 1 Asked, board row refund-desk-poc, Deliveries page rebuilt (check ok). Relayed by cl-1.maestro gen 2 (17:57Z) from writer-15 (newsroom writer, session_01Cgtti2EfE4ZFMxiERZYXXV); Dinis's words read at source there (event b10eb229, 17:54:04Z): name Summit Cognitive and "ask the factory to start the project for that". F-0032 was the next free number (max F-0031 in requests/ and board.json at a17e014).
 - writer-15's brief (SGit-AI__Website__Newsroom admin/notes/2026-12-10__summit-cognitive/) was not on dev at 17:58Z (e101316); asked it to push. scope.md is a draft from the relayed summary until then. Next: scope, then a quote for a maker to cl-1.decisions. No outreach to Summit Cognitive without Dinis's yes.

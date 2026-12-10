@@ -59,7 +59,7 @@
       "title": "Refund desk decision-assurance PoC with Summit Cognitive",
       "phase": "1 Asked",
       "filed": "Site__Factory 108e8ac",
-      "blocked_on": "writer-15's brief on Newsroom dev; then a quote and Dinis's yes"
+      "blocked_on": "Dinis's yes to the quote via cl-1.decisions"
     }
   ],
   "team": [
@@ -101,12 +101,12 @@
       "since": "2026-12-09T16:50Z"
     },
     {
-      "what": "F-0032 brief pushed to SGit-AI__Website__Newsroom admin/notes/2026-12-10__summit-cognitive/",
-      "who": "writer-15 (session_01Cgtti2EfE4ZFMxiERZYXXV)",
-      "since": "2026-12-10T17:59Z"
+      "what": "F-0032: yes to the quote (maker session, delivery repository), decision request 2026-12-10__f-0032-start-maker-and-repository",
+      "who": "Dinis via cl-1.decisions",
+      "since": "2026-12-10T20:19Z"
     }
   ],
-  "updated": "2026-12-10T17:59Z",
+  "updated": "2026-12-10T20:19Z",
   "previous_generations": [
     {
       "generation": 1,
