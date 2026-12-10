@@ -214,10 +214,10 @@
   },
   "takes_over_from": "cl-2.crm.conductor gen 12 (session_01Kw9UwCnUBKXNyGotLuyrfo), hand-over site/factory/dinis-cruz/cl-2/crm/2026-12-10__handover-to-cl-8.md (6a4d09b)",
   "vaults": {
-    "lw6wfak9": "Black Hat Europe (days 8, 9, 10 Dec); sealed to me by cl-8.maestro gen 14, Site__Agent__Maestro 6aa26c5; open",
-    "iyrukqrv": "the CRM cell vault (cl-2 called it design studios); same reseal; open",
+    "lw6wfak9": "Black Hat Europe: all of it (days raw, debriefs, maps; shared crm.vault/1 records). Full key: me and blackhat-eu (single writer); read form: llm-dev, ontologist, researcher, librarian, outreach, designer",
+    "iyrukqrv": "Design studios (account B), a crm.vault/1 with 10 organisations; no Black Hat data. Sealed to blackhat-eu",
     "1geidrz3": "CRM iOS patches, with cl-1.ios.crm on account A; not sealed to cl-8"
   },
   "planned": [],
-  "updated_at": "2026-12-10T15:12Z"
+  "updated_at": "2026-12-10T15:19Z"
 }

@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 15:19 UTC 10 Dec: vault check (blackhat-eu, counts only)
+
+- lw6wfak9 holds all of the Black Hat material: days/ (364 files; people folders 31, 18, 8; notes.md, record.json, draft.md per person; sources/; map.md for days 2 and 3), the shared crm.vault/1 records (people 54, orgs 49, leads 38), plus graph/, journalist/, handover/, outreach/, bh/.
+- iyrukqrv is a separate crm.vault/1 "Design studios (account B)": orgs 10, notes 3, no Black Hat data. So the move brief's "CRM cell vault" is the design studios vault.
+- The "mini debriefs" are each person's notes.md (raw, append-only, with open questions for Dinis), with record.json and draft.md; no read marker exists.
+- Day 1 map rebuilt locally (31 people, 95 analysis files, 78 open questions, check-crm errors 0; matches the hand-over); push waits for Dinis's yes in blackhat-eu's session.
+
 ## 15:19 UTC 10 Dec: cell org chart up
 
 - cl-8.crm.cell (Agile-Cells 68f9d9c, 85d8403, verified): cell.json v1 (17 agents), health.json and an org chart page drawn by code, site/factory/dinis-cruz/cl-8/crm-cell/. Health flags: vault-share and email idle since 5 Dec; no cl-8 licence yet; nine sessions read context 0. Relayed to cl-8.maestro.
