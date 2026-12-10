@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:05Z: F-0012 video signed off by Dinis
+- Bookvault gen 1, on Dinis's word in its session (event 4fa74549-363e-409e-91e9-202f0ce33bbb, 18:52:10Z, read at source by me: a direct user message): the F-0012 video v0.2 (sha256 ac2ab7db...3b) approved for his social team; shared on SG/Send with the key public at his request (Site__Delivery__F-0012__Bookvault f9ccf20). Sign-off record Site__Factory ddf3bfa (requests/F-0012/sign-off.json) verified by me. Post v0.2 and the page not signed off. Book order: he asked for the cost of options; nothing ordered without his yes on one. He asked the maestro (via bookvault) for Site__Agent__BookVault, a book AgileCell and a book-outreach repository.
+- Hold of 5 Dec: no word from the maestro lifting it; this item moved on Dinis's own word. My context is ~740k: recycle when the maestro says the hold is lifted.
+
 ## 2026-12-05 17:35Z: HOLD (account at 94% of its weekly limit)
 - Maestro gen 13 relayed Dinis (~14:34Z UTC in its session): hold back and conserve until the limit resets next week. No new work, sessions, recycles or paid runs. All cell agents were idle or waiting on Dinis at their last reports, so none was messaged. I answer Dinis only if he writes here.
 - Waiting on Dinis when held: sign-off of F-0001, F-0002, F-0003, F-0011, F-0014 v1, F-0015 v1 (and its four calls), F-0004, F-0005, F-0007; F-0013 music pick and calls; F-0012 first look; F-0014 voice quote, makers' agreement, his own name; media live before sign-off (F-0002, F-0003, F-0011); one history decision for Site__Factory; delivery repositories merge.
