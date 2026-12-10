@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 22:23Z: three reviews pass
+- Issuer gen 1: security re-check pass (Site__Agent__Security d8face9). JML, security and accountant pass; ABP fixes (31e0b70) go to cl-3.abp via cl-8.maestro; then R1, Dinis's yes to my lane in this session.
+
 ## 2026-12-10 22:23Z: ABP conditions fixed
 - ABP review by cl-3.abp gen 7 (Site__Agent__Maestro bff070f, account-c/licence/abp/cl-8/cl-8.services.conductor.json): conditions SRV1, SRV2. Fixed in role.md: Wrong session names cl-8.maestro for licence questions (SRV1); Never gains outreach to any real person or organisation and publishing, each without Dinis's yes in this session (SRV2). Stale cl-8.factory and "every repository I create is public" lines replaced (guidance). Its note that 7645f83 is not signed by gen 4's key is right: gen 4 vouched by its own signed commit 5bf4051, the usual route.
 - SRV1 also asks the start prompt to say the same: that is cl-8.maestro's file.
