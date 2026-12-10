@@ -15,7 +15,7 @@
     "session": "https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
     "basis": "take-over prompt from the conductor; restart.md hand-over at 3b366b8"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 5, session_015gaHdbZrnUfohefLZdu79n, key 0c92a37)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.dev-2.json (this repository, 0f1bd6d)",
@@ -32,7 +32,25 @@
     ],
     "local_branches": [
       "SGit-AI/SGit-AI__Website__Send__API feature/v0.1.2-secrets rebuilt in gen 2's container from patches 0001 to 0004 (tree 959082d), local only, never pushed"
-    ]
+    ],
+    "three": {
+      "agent_type": {
+        "repo": "SovereignWebsite/Site__Agent__Dev",
+        "state": "not attached: add_repo (access push) refused by this session's auto mode check, reason \"[Unauthorized Access]\", 2026-12-10T19:08Z; not worked around, with the conductor"
+      },
+      "cell": {
+        "repo": null,
+        "state": "none for Send yet; the conductor has asked infra; meanwhile cell/ here on Site__Agent__Conductor"
+      },
+      "project": {
+        "repo": [
+          "SGit-AI/SGit-AI__Website__Send",
+          "SGit-AI/SGit-AI__Website__Send__API"
+        ],
+        "state": "read by clone only; push waits on Dinis (send-site-push)"
+      },
+      "basis": "cl-8.send.conductor gen 5 message 2026-12-10T19:07Z; Dinis 10 Dec 18:52:57Z event 2df39931 in cl-8.maestro gen 14's session (as quoted by the conductor); survey Site__Agent__Factory 94de379"
+    }
   },
   "work": [
     {
@@ -67,7 +85,7 @@
     }
   ],
   "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
-  "updated": "2026-12-05T11:36Z",
+  "updated": "2026-12-10T19:10Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_015gaHdehAAWJBQp1kzDn4d2",

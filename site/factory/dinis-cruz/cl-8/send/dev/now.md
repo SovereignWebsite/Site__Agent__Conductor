@@ -1,5 +1,10 @@
 # Now: cl-8.send.dev@dinis (gen 2)
 
+2026-12-10T19:10Z
+- Conductor is now gen 5 (session_015gaHdbZrnUfohefLZdu79n, key 0c92a37, session checked against site/keys/cl-8.send.conductor-5.json).
+- Three repositories: agent type SovereignWebsite/Site__Agent__Dev: add_repo with push access refused by this session's auto mode check ("[Unauthorized Access]"); stopped there, not worked around, told the conductor. Cell: none yet (infra asked); cell/ here meanwhile. Project: SGit-AI__Website__Send and __API by clone only. agent.json "repositories" updated.
+- Contact rule and disclosure hold unchanged.
+
 2026-12-05T12:10Z
 - Two cell rules at the top of role.md, as read at the top of ../cell/README.md: contact links use agent@riskmandate.ai, labelled "Contact us"; disclosure hold on new detail of unfixed weaknesses in live SG/Send (to the conductor by message only; no deletions). Idle, as the conductor asked (11:34Z).
 
