@@ -1,5 +1,12 @@
 # cl-2.crm.gmail@dinis: restart
 
+## Wrap-up of account B (14:50 UTC 10 Dec 2026, at conductor gen 12's ask; the work moves to the cl-8 account)
+- **Done:** G0 Connect and G1 Add to Gmail, two signed commits on Site__Tool__CRM dev d6e0660 (d1d17fb, d6c8a86), never pushed by me; in Git as patches/2026-12-09__g0-g1/0001 and 0002 (apply with git am). Security PASS (Site__Agent__Security 0d15e37, 7bc3538), qa PASS (Site__Agent__QA 773ea02). Sent to b.maestro for cl-4.crm.keeper by conductor gen 8. Lane and phase 2 confirmed by the owner in my own session (event 91b4ca3e). Licence: Accountant, Security, ABP R1 met; JML conditions; gate the root compact hook.
+- **Open:** APPROVERS in crm/gmail/config.mjs (empty: no draft passes until the keeper pins signing fingerprints with the owner's yes); hosting, DNS and the OAuth client for gmail.crm.tool.sovereignweb.site (infra); the keeper's landing of the two commits.
+- **Where:** this area (plan.md, now.md, patches/); the gen 3 hand-over below still holds for whoever takes Gmail up on cl-8.
+- **Not saved anywhere else:** nothing; the local CRM clone holds only what the patches hold.
+
+
 ## ♻️ Hand-over, gen 2 to gen 3 (00:09 UTC 9 Dec 2026)
 
 **Why:** gen 2 at ~286k tokens (get_session 00:09); the mark is 350k, and the rest is waiting. Gen 2 now only signs the key swap and holds.
