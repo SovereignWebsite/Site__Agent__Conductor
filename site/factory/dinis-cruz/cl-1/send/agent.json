@@ -1,0 +1,43 @@
+{
+  "agent": "cl-1.send.conductor@dinis",
+  "name": "cl-1.send.conductor",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "SG/Send and its vaults (the product line): send.sgit.ai, dev.send.sgraph.ai",
+  "role": "Conductor of the SG/Send product cell on account A; writes the cell charter, backlog and the cell start prompt for every account.",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+  "started": "2026-12-10T20:23Z",
+  "started_by": {
+    "agent": "cl-1.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+    "basis": "Dinis, 10 Dec ~20:20 UTC, in cl-1.maestro's session (memo b763a53)"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.send.conductor.json",
+    "commit": "603d367",
+    "signing_fingerprint": "sha256:2923460218f64076",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": [
+      "the-cyber-boardroom/SGraph-AI__App__Send (read)",
+      "SGit-AI/SGit-AI__Website__Send (read)",
+      "SGit-AI/SGit-AI__Website__Send__API (read)"
+    ],
+    "cell": "SovereignWebsite/AgileCell__Product__Send (suggested; needs Dinis's yes in cl-1.infra's session)"
+  },
+  "team": [],
+  "state": "set-up done; mapping the product",
+  "waiting_on": [
+    {
+      "what": "licence round (joiner review and licence)",
+      "who": "cl-1.jml gen 2, cl-1.licence-to-operate gen 4",
+      "since": "2026-12-10T20:26Z"
+    }
+  ],
+  "updated": "2026-12-10T20:26Z"
+}

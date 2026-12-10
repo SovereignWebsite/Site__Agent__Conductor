@@ -1,0 +1,102 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.send.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "model": "opus",
+  "parent": {
+    "agent": "cl-1.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+  },
+  "started_at": "2026-12-10T20:23Z",
+  "basis": {
+    "words": "So can you set up the agentic team here? I'd set up the cells here, prepare for, so basically I should be able to go to another account and just say, hey, can you start the send cell? That's the send.sgit, and then you should be able to, start the cell.",
+    "where": "cl-1.maestro@dinis gen 2's session (voice note)",
+    "when": "2026-12-10 ~20:20 UTC",
+    "memo": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev b763a53, site/factory/dinis-cruz/cl-1/memos/2026-12-10__crm-follow-ups-and-sg-send-push.md"
+  },
+  "lane": "Conductor of the SG/Send product cell on account A: the product line SG/Send and its vaults (send.sgit.ai, dev.send.sgraph.ai); cell charter, backlog and the cell start prompt any account's maestro can use; starts the cell's agents on account A on Dinis's yes.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.maestro@dinis gen 2 (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/send/",
+    "access": "push (session source)",
+    "key_commit": "603d367"
+  },
+  "working_repositories": [
+    {
+      "repo": "the-cyber-boardroom/SGraph-AI__App__Send",
+      "branch": "dev",
+      "role": "the app (has its own agentic team docs: build on them)",
+      "access": "read (clone)",
+      "push_needed": false,
+      "checked": null
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev",
+      "role": "product website",
+      "access": "read (clone)",
+      "push_needed": false,
+      "checked": null
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send__API",
+      "branch": "dev",
+      "role": "API website",
+      "access": "read (clone)",
+      "push_needed": false,
+      "checked": null
+    }
+  ],
+  "planned_repositories": [
+    {
+      "repo": "SovereignWebsite/AgileCell__Product__Send (suggested name)",
+      "status": "needs Dinis's yes in cl-1.infra gen 2's session (R14); public"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.send.conductor.json",
+    "commit": "603d367",
+    "signing_fingerprint": "sha256:2923460218f64076",
+    "note": "A session key: it ends with this session."
+  },
+  "title": "🟢 ▶️ 🧭 cl-1.send.conductor@dinis (gen 1)",
+  "wake": "none of its own; woken by Dinis or messages",
+  "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). No outreach, no paid tools (Devin or any vendor account included) without a quote and Dinis's yes in this session.",
+  "budget": {
+    "owner": "Dinis (account A limits)",
+    "paid_tools": "none",
+    "quote_rule": "no paid run and no new session without a quote and Dinis's yes in this session",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mark": 380000,
+    "recycle_by": 380000,
+    "handover_file": "site/factory/dinis-cruz/cl-1/send/restart.md",
+    "successor_started_by": "cl-1.maestro@dinis (current generation)"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to Site__Agent__Conductor dev)"
+    ],
+    "not_used": [
+      "AWS",
+      "SG/Send (dev.send.sgraph.ai proxy credential present: not used)",
+      "Mistral (proxy credential present: not used)",
+      "Google Drive"
+    ],
+    "secrets_incidents": []
+  },
+  "licence": {
+    "state": "round to ask: cl-1.jml gen 2, cl-1.licence-to-operate gen 4"
+  },
+  "children": [],
+  "updated_at": "2026-12-10T20:26Z",
+  "start_prompt": "from cl-1.maestro gen 2 in this session's first turn (not filed)"
+}
