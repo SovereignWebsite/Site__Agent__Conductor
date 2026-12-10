@@ -1,11 +1,23 @@
 # Restart: how a new session of cl-8.crm.conductor takes over
 
+## Hand-over from gen 7 (10 Dec 2026, 19:07 UTC, 608,934 tokens, 45.84 USD: ♻️)
+
+- Read: this block, now.md top (from 19:06 down to 15:06), sessions.json, licence-round.md, three-repositories.md, sealed/README.md, start-prompts/. Do not re-read the cl-2 history: the children did.
+- Gen 8: bash tools/setup-signing.sh cl-8.conductor.crm-8@dinis <session>; key file alone in its own commit; send it to gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5) to vouch; gen 7 reseals lw6wfak9 (full and read form) and iyrukqrv to you in sealed/ before ⚫; cl-8.maestro archives gen 7.
+- Children (13 live; my children, depth 7; I start their successors, they never do): blackhat-eu g1 (vault full key, single writer to lw6wfak9; holds day 1 map, day 3 map fix, outreach's sequences.md for Dinis's yes in its session), ux g2, llm-dev g3 (idle at hand-over LLM f972d10; start g4 only with T1 and R39-0e), ios g1 (waits on Dinis: current build; pin ends 15 Dec 23:59:59Z), security g1, qa g1, researcher g1 (day 3 findings in session; split and write yes with Dinis), ontologist g1 (idle), librarian g1, designer g1 (templates b10f7b0 wait for Dinis), outreach g1 (four step-1 questions with Dinis), cell g1 (cell.json, org chart; drafting cross-account member additions in its own area for cl-8.maestro to relay; no cross-account pushes). Older: keeper g4, vault-share g4, email g3, idle since 5 Dec.
+- CRM: R38 and R39 series (60 patches over Site__Tool__CRM a88ddfc: debrief pages, day and company pages, additions and research read only, Add a detail, Ask the researcher) is security-clear and QA PASS (QA 1aff7d0 landing order). Landing by cl-8.crm.keeper waits only on Dinis's word on T1 (Security dbc8792: drop the retired cl-2 blackhat-eu gen 3 key from build-site.mjs TRUSTED). Then qa re-runs on the landed head; then R39-0e (llm-dev g4).
+- Open for Dinis: T1; vault writes (research/, added/, day 1 map, sequences) and researcher B (revised 15 to 30 USD); sources/ in or out; security's live read-key test; ios current build; outreach step 1; designer templates; my lane confirmation (licence round).
+- Licence round (19:04): table licence-round.md sent to the issuer; children asked for setup.json budget, model from get_session, repositories by kind, cell_map, secrets_incidents, restart.md compaction rule, Dinis's lane yes. Three repositories recorded by 9 of 12 (designer, cell pending).
+- Rules learned: get_session can read 0 for a whole session: treat as unknown, hand over by turns x1.3. A start costs ~130k: start successors only when work waits. Take every time from date -u. Messages to an archived session bounce: tell peers the new session id at each swap.
+
+---
+
 ## Gen 7 (10 Dec 2026, from 15:01 UTC): read this block first
 
 - Name cl-8.crm.conductor@dinis (gen 7), signs cl-8.conductor.crm-7@dinis, session_015gaHdb8HeiLXaxEQJSV8Q5; parent cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). Start prompt: Site__Agent__Maestro site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen7.md (66d22e3).
 - The cell now holds the CRM and Black Hat Europe follow-up from account B. Read: cl-2/crm/2026-12-10__handover-to-cl-8.md and cl-2/crm/plans/2026-12-10__black-hat-analyses-in-the-crm.md (in this repository), then now.md top, sessions.json, start-prompts/.
 - ssh-keygen may be missing at start: tools/setup-signing.sh installs it. To verify a commit by key file without it, an SSHSIG check in Node works (verify the gpgsig over the commit object without the gpgsig header).
-- At 380k (or Dinis working here: compact): ♻️, hand-over here, ask cl-8.maestro for gen 8; reseal lw6wfak9 and iyrukqrv to gen 8 in sealed/ before archive.
+- Compaction rule: Dinis works in this session, so I compact rather than recycle (CLAUDE.md; Dinis 8 Dec ~00:54 UTC); after a compaction reload this block, now.md top, sessions.json, licence-round.md. If he stops working here: ♻️ and hand-over at 380k on a real get_session read, ask cl-8.maestro for gen 8, reseal lw6wfak9 and iyrukqrv to gen 8 in sealed/ before archive.
 
 ---
 

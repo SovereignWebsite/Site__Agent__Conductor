@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10T19:08Z
+- Conductor is now gen 5 (session_015gaHdbZrnUfohefLZdu79n; key 0c92a37, gen 4 hand-over d98b09e). Job: three repositories per agent (cl-8.infra survey, Site__Agent__Factory 94de379).
+- Agent type SovereignWebsite/Site__Agent__Synthetic-Users: add_repo with push refused by this session's auto mode check ("[Unauthorized Access]"). Stopped there, as asked; not worked around. Reported to gen 5.
+- Cell repository: none yet (infra batch). Project repositories: read by clone only; push waits on Dinis.
+- S-7, S-12 still in review.
+
 ## 2026-12-05T12:06Z
 - Conductor is now gen 4 (session_015gaHddgtGLrYuDsywAiHYh); reporting there.
 - Contact rule and disclosure hold put at the top of role.md. From now on, weakness findings about the live SG/Send go to the conductor by message only; existing files left as they are.

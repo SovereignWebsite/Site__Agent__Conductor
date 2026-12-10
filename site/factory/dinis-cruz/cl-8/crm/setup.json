@@ -52,7 +52,114 @@
     "lanes": "R1: Dinis's one-sentence yes to my lane, typed in this session"
   },
   "credentials_used": [
-    "own signing key made in this session with tools/setup-signing.sh at 15:02 UTC 10 Dec (public half 28e30cf)"
+    "own signing key made in this session (public half 28e30cf)",
+    "vault keys lw6wfak9 and iyrukqrv, resealed to me by cl-8.maestro gen 14 (Site__Agent__Maestro 6aa26c5), used only to reseal to children"
   ],
-  "updated_at": "2026-12-10T15:05Z"
+  "updated_at": "2026-12-10T19:07Z",
+  "model": {
+    "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
+    "last_read": "2026-12-10T15:16Z, default model"
+  },
+  "budget": {
+    "quote": "conducting 5 to 10 USD per day",
+    "spent": "gen 7: 608,934 tokens, 45.84 USD (get_session 19:06 UTC 10 Dec)",
+    "rule": "no paid run or paid tool without a quote and Dinis's yes in this session"
+  },
+  "repositories_by_kind": {
+    "agent_type": "SovereignWebsite/Site__Agent__Conductor (push)",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM (read by clone; cl-4's record)",
+    "project": "SovereignWebsite/Site__Tool__CRM (read by clone; lands via cl-8.crm.keeper)",
+    "other_read": [
+      "Site__Agent__Maestro",
+      "Site__Agent__CRM",
+      "Site__Agent__LLM",
+      "Site__Agent__UX",
+      "Site__Agent__Security",
+      "Site__Agent__QA",
+      "Site__Agent__Dev-iOS",
+      "Site__Agent__Researcher",
+      "Site__Agent__Ontologist",
+      "Site__Agent__Librarian",
+      "Site__Agent__Design",
+      "Site__Agent__Outreach",
+      "Site__Agent__Agile-Cells",
+      "Site__Agent__Factory"
+    ]
+  },
+  "cell_map": "three-repositories.md (this area) for every agent of the cell; cell.json and org chart by cl-8.crm.cell (Site__Agent__Agile-Cells site/factory/dinis-cruz/cl-8/crm-cell/)",
+  "secrets_incidents": "none leaked: no key value printed, committed or logged by me (each .enc checked for clear text before push). One over-grant: full lw6wfak9 copies to llm-dev gen 1 and ontologist at 15:13, withdrawn at 15:14 for the read-only form (see vaults_resealed).",
+  "lane_confirmation": "for gen 8 to ask Dinis in its session",
+  "environment": "claude.ai cloud session, environment env_01SXbi2s3vpJYxREyCxBU5em (cl-8), permission mode auto; repositories read by clone, Site__Agent__Conductor attached with push",
+  "vaults_held": [
+    {
+      "vault": "lw6wfak9",
+      "what": "Black Hat Europe (full: vault_key and read_key)",
+      "from": "cl-8.maestro gen 14, Site__Agent__Maestro 6aa26c5, 10 Dec ~15:08 UTC",
+      "to_me": "sha256:3a4b75e643260c4e"
+    },
+    {
+      "vault": "iyrukqrv",
+      "what": "design studios (account B) cell entry",
+      "from": "same",
+      "to_me": "sha256:3a4b75e643260c4e"
+    }
+  ],
+  "vaults_resealed": [
+    {
+      "commit": "44b9f6c",
+      "at": "15:13 UTC",
+      "file": "lw6wfak9.cl-8.crm.blackhat-eu-gen1.enc",
+      "form": "full",
+      "to": "cl-8.crm.blackhat-eu gen 1 sha256:0f72dde09a8b8c4f",
+      "state": "held (single writer)"
+    },
+    {
+      "commit": "44b9f6c",
+      "at": "15:13 UTC",
+      "file": "iyrukqrv.cl-8.crm.blackhat-eu-gen1.enc",
+      "form": "full",
+      "to": "cl-8.crm.blackhat-eu gen 1 sha256:0f72dde09a8b8c4f",
+      "state": "held; not needed for the freelance task (that lives in lw6wfak9): proposed for deletion by the holder"
+    },
+    {
+      "commit": "44b9f6c",
+      "at": "15:13 UTC",
+      "file": "lw6wfak9.cl-8.crm.llm-dev-gen1.enc",
+      "form": "full",
+      "to": "cl-8.crm.llm-dev gen 1 sha256:f40626ac57bd0b55",
+      "state": "withdrawn bc35ec4 15:14; holder reported plaintext deleted ~15:23, its clone used the read key only; session archived 15:47, its private key ended with it"
+    },
+    {
+      "commit": "44b9f6c",
+      "at": "15:13 UTC",
+      "file": "lw6wfak9.cl-8.crm.ontologist-gen1.enc",
+      "form": "full",
+      "to": "cl-8.crm.ontologist gen 1 sha256:3439333616bb4a4b",
+      "state": "withdrawn bc35ec4 15:14; holder reported never opened"
+    },
+    {
+      "commit": "bc35ec4",
+      "at": "15:14 UTC",
+      "form": "read only (read_key, no vault_key)",
+      "to": "llm-dev gen 1, ontologist, researcher, librarian, outreach"
+    },
+    {
+      "commit": "965c848",
+      "at": "15:18 UTC",
+      "form": "read only",
+      "to": "designer"
+    },
+    {
+      "commit": "e2e74db",
+      "at": "15:44 UTC",
+      "form": "read only",
+      "to": "llm-dev gen 2 (reported never opened; archived)"
+    },
+    {
+      "commit": "1bd8641",
+      "at": "16:15 UTC",
+      "form": "read only",
+      "to": "llm-dev gen 3 sha256:94941385f996b9de"
+    }
+  ]
 }
