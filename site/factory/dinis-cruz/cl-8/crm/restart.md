@@ -2,6 +2,15 @@
 
 > **Contact address (Dinis Cruz, 5 Dec 2026 ~11:48Z, in cl-8.sites.conductor's session; relayed by cl-8.maestro gen 11, Site__Agent__Maestro CLAUDE.md dc16661, and in Site__Agent__Conductor d0c7340, both verified):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now: "the only address that we currently have monitored and wired". This is the public contact route only; it does not settle the CRM email sender mailbox, which stays with Dinis.
 
+Gen 7 starts here (hand-over from gen 6, 15:10 UTC 10 Dec): gen 6 (session_015gaHdcgpWoA5qS4UHkGAHT, 269k) vouched for your key 28e30cf in handover/cl-8.conductor.crm-7.json, has nothing unpushed and is ⚫; cl-8.maestro gen 14 archives it.
+- The cell, all my children at lineage depth 2, all idle since 12:25 UTC 5 Dec, nothing unpushed, nothing in flight:
+  - cl-8.crm.keeper gen 4, session_015gaHdbu7APNtd5gNLgg298, 164k; signs cl-8.crm.keeper-4@dinis (Site__Agent__CRM f0cd600, Site__Tool__CRM f74e75e, attached with push). Site__Tool__CRM dev had nothing open at 7988892.
+  - cl-8.crm.vault-share gen 4, session_015gaHdd3vGf4LfPafmcgrhr, 148k; signs cl-8.crm.vault-share-4@dinis (Site__Agent__CRM 1bf7111). No slice in flight.
+  - cl-8.crm.email gen 3, session_015gaHdbqV8AZt1aL4eFHUZU, 188k, 💤; signs cl-8.crm.email-3@dinis (Site__Agent__CRM da68350).
+- Open: CRM email (send.sgit and S-harness outreach) is blocked on Dinis's four items (bases, unsubscribe, sender mailbox and key, ABP C9) and the Gmail-side hand-off; no email without his yes. The contact-address rule (agent@riskmandate.ai, "Contact us") is at the top of role.md and restart.md here and in all three workers' areas; it is the public contact route only, not the sender mailbox.
+- 📬 still unsent to Dinis: Google Drive works here (01:53 UTC 4 Dec); observability is b.maestro's note e9308a5, a cl-8 liaison is cl-8.maestro's on his word (01:47 UTC 4 Dec).
+- tools/check.sh is red only on the root site/index.html (no Open Graph tags; not ours).
+
 Gen 6 starts here: read the HANDOVER at the top of now.md (11:05 UTC 5 Dec), then workers.md. Your name in titles and messages: cl-8.crm.conductor@dinis (gen 6); sign as cl-8.conductor.crm-6@dinis. Ask gen 5 (session_015gaHdbTvr2EMXtmrerPnpw) to vouch for your key. Agent trailer: your signing name, cl-8.conductor.crm-6@dinis. Your parent is cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB) or its successor. In a fresh clone, verify commits with `git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file> verify-commit <c>` (the global gpg.ssh.program does not verify).
 
 1. Clone SovereignWebsite/Site__Agent__Conductor, `git checkout -B dev origin/dev`, run `bash tools/setup-signing.sh cl-8.conductor.crm-<gen>@dinis <your session URL>` (gen 6 is cl-8.conductor.crm-6@dinis: a new name, so a new key file; never rename it). Your first commit adds only that key file, signed, with the trailers.

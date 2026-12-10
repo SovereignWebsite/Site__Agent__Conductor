@@ -1,5 +1,8 @@
 # cl-8.conductor.crm: now
 
+## 15:10 UTC 10 Dec: HANDOVER to cl-8.crm.conductor@dinis (gen 7)
+- Gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5, started by cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw) to take the CRM and Black Hat Europe follow-up moved from account B. Its key 28e30cf checked and vouched (handover/cl-8.conductor.crm-7.json); chain from gen 13 to gen 14 checked. Hand-over at the top of restart.md. Gen 6 (269k) takes no more work; nothing unpushed; ⚫.
+
 ## 12:26 UTC 5 Dec: contact rule in the whole cell
 - Keeper gen 4 (Site__Agent__CRM 0b47673), vault-share gen 4 (b468c97) and email gen 3 (64bcf49) each put the contact-address rule at the top of role.md and restart.md; each commit verified by me against that worker's key. All idle (email 💤).
 

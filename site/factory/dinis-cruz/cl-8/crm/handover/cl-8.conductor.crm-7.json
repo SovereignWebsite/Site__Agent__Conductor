@@ -1,0 +1,18 @@
+{
+  "vouch": "cl-8.conductor.crm-6@dinis (gen 6, session_015gaHdcgpWoA5qS4UHkGAHT) vouches for cl-8.conductor.crm-7@dinis (gen 7)",
+  "at": "2026-12-10T15:10Z",
+  "key": {
+    "path": "site/keys/cl-8.conductor.crm-7.json",
+    "commit": "28e30cf",
+    "signing_fingerprint": "sha256:504d966aeb9d548f",
+    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  "checked": [
+    "28e30cf holds only site/keys/cl-8.conductor.crm-7.json; Agent: cl-8.conductor.crm-7@dinis and Claude-Session match the key file's agent and session; status active",
+    "28e30cf verifies against that key alone (git verify-commit, allowed signers = that key only)",
+    "get_session: gen 7's parent is session_015gaHddk5VTBshofoAQwwfw",
+    "that session is cl-8.maestro gen 14: Site__Agent__Maestro 2f30015f adds site/keys/cl-8.maestro-gen14.json alone, names it, verifies against it; gen 13's hand-over f0465f3f and vault reseal 6ff22976 verify against gen 13's key (which I checked at 12:25 UTC 5 Dec)",
+    "gen 7's start prompt, Site__Agent__Maestro 66d22e3 (starts/2026-12-10__crm.conductor-gen7.md), verifies against gen 14's key"
+  ],
+  "result": "vouched"
+}
