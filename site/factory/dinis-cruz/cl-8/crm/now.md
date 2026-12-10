@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 15:15 UTC 10 Dec: read-only vault form; R39-0a and 0b go
+
+- crm.security found the read-only route (read_key only). Sealed lw6wfak9 read-only form to llm-dev, ontologist, researcher, librarian, outreach (bc35ec4, keys checked by clone); full copies to llm-dev and ontologist withdrawn (asked to delete). Only blackhat-eu holds the full key. Security tests on a throwaway vault that a read-key holder cannot write.
+- Keys checked by clone: researcher 40ccb19, librarian d284816, outreach 26fdb03, cell 0796c03. Designer not reported yet.
+- llm-dev: R38 rebuilt on a88ddfc (511/511, b89c49e), landing order with the keeper, "not before told, T1 first". Go on R39-0a and 0b (debrief list and page, read only, ux section 7, UX a1410b1); 0c "Add a detail" and 0d "Ask the researcher" (create-only writes) plan and security review only, then Dinis's yes.
+- Research write paths (research/<n>.json, summary.md, asks with create-only replies) accepted as the proposal; vault writes wait for Dinis's yes.
+
 ## 15:14 UTC 10 Dec: first reports; vault keys sealed; R39-1 go
 
 - Keys checked by clone (file alone, signed by it, names its session) and recorded by each child: blackhat-eu CRM 639f17d, ux UX 55caf2e, llm-dev LLM 82410b5, ios Dev-iOS 08410eb, security Security 1382cf8, qa QA da60f40, ontologist Ontologist 9ea441d (only the first, third and last re-checked by me so far; they needed vaults).
