@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **23:47 UTC, 10 Dec (date -u):** cl-4.maestro sent Dinis's words for F-0033 (said in its session before 23:35Z; 258 words). Passed verbatim to cl-4.services.pipeline for request.json, provenance marked as relayed.
+
 - **23:46 UTC, 10 Dec (date -u):** pipeline filed F-0033 (controlled language, meta language and team dictionary), Site__Factory dev a03be76, status.json only, phase 1 Asked; no board.py run, no board row. Told cl-4.maestro the number; request.json waits on Dinis's own words.
 
 - **23:45 UTC, 10 Dec (date -u):** Research lead's draft record ready (Site__Agent__Researcher dev 2b77c37, research-lead/delivery.md). Asked cl-4.services.pipeline to file the next F-number in Site__Factory requests/ (status.json only, no board.py run). Cell repo AgileCell__Research__Lab is proposed, not created; waits on Dinis.
