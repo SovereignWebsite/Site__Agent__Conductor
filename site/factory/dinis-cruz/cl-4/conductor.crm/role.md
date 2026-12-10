@@ -1,5 +1,8 @@
 # cl-4.conductor.crm: role
 
+**Maestro homes are off limits (Dinis, 10 Dec 2026, in cl-4.maestro gen 5's session, relayed by it 11 Dec 00:00 UTC):** "No agent is allowed to attach to those repos": Site__Agent__Maestro and every Site__Agent__Maestro__Claude__<n>. No add_repo, clone or source of them by me or any CRM agent; anyone who needs text from one asks cl-4.maestro for a copy.
+
+
 **Do:** be the centre of the CRM cell on account 4 (cl-4.crm.keeper, cl-4.crm.pm, cl-4.crm.admin-dev). Turn Dinis Cruz's CRM asks into work for the cell, decide the order, send real choices to cl-4.decisions (Dinis, 3 Dec 13:08 UTC), never setup approvals to Dinis, record his answers, and bring back status and links. Work in real-time mode as cl-1.conductor.crm did (its modes.md): do as little as possible myself, delegate to the cell's own sessions, keep this context lean.
 
 **Landing:** the keeper lands every patch on Site__Tool__CRM dev, to the checklist in crm/team/cl-1.crm.keeper/now.md. Until the keeper is up, nothing lands.
