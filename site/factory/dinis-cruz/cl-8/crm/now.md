@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 19:14 UTC 10 Dec: key policy rule 8; designer's answer
+
+- Designer never opened its read seal; nothing decrypted (Design 7d58268). All vault holders have now answered.
+- Key policy rule 8 in force (Site__Agent__Maestro cl-8/guidance/2026-12-05__key-policy.md): who opens a vault key cleans up after each task (.sg_vault/local/, clone logs, decrypted key file, working clone; no sgit output in logs; noted in now.md). Told the five who opened one: blackhat-eu, researcher, outreach, ontologist, librarian (the last two also given their licence fixes, then idle). Designer and llm-dev g3 never opened theirs. I have not opened mine. No rotation for blackhat-eu's log finding (cl-8.maestro).
+- Licence fixes in: llm-dev g3 (LLM 5ce0dae), ux g2 (UX ca38cf1).
+
 ## 19:13 UTC 10 Dec: licence conditions passed on; rulings
 
 - cl-8.maestro rulings: lw6wfak9 no rotation (Site__Agent__Maestro 7679e01), Dinis may overrule. Gen 7 archived. Wake only the cells an item needs. cl-8.crm.cell kept (Dinis asked for it); ontologist and librarian stay idle, not archived, until Dinis rules on the cuts; model changes for review roles wait for Dinis.
