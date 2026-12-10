@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 15:19 UTC 10 Dec: cell org chart up
+
+- cl-8.crm.cell (Agile-Cells 68f9d9c, 85d8403, verified): cell.json v1 (17 agents), health.json and an org chart page drawn by code, site/factory/dinis-cruz/cl-8/crm-cell/. Health flags: vault-share and email idle since 5 Dec; no cl-8 licence yet; nine sessions read context 0. Relayed to cl-8.maestro.
+
 ## 15:18 UTC 10 Dec: catalogue and first research yield
 
 - Librarian (Librarian 21215cb, counts only): 533 files; 57 person-days, 56 distinct people; states 38 debriefed, 16 researched, 3 reviewed. Gaps to blackhat-eu: day 1 no map.md or wrap.md, day 2's 72 photos not indexed, 18 person-day gaps.
