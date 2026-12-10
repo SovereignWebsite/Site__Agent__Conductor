@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 19:14 UTC 10 Dec: licence conditions passed on; rulings
+
+- cl-8.maestro rulings: lw6wfak9 no rotation (Site__Agent__Maestro 7679e01), Dinis may overrule. Gen 7 archived. Wake only the cells an item needs. cl-8.crm.cell kept (Dinis asked for it); ontologist and librarian stay idle, not archived, until Dinis rules on the cuts; model changes for review roles wait for Dinis.
+- Licence round (issuer, cl-8.security 2cac435): PASS blackhat-eu, ios, security, qa. Conditions sent, one message each, fix commits straight to the reviewers: llm-dev g3 (retire gen 1 and 2 key files, stale signing fingerprint, vaults_held), ux and cell (credentials_used; cell also JML fields), researcher, designer, outreach (credentials_used, secrets_incidents, vaults_held; outreach: no message to a real person without Dinis's yes). Held while idle: ontologist and librarian (setup.json fields for security and JML). My own licence is for gen 8.
+
 ## 19:12 UTC 10 Dec: freeze, quote, vault answers
 
 - cl-8.maestro (19:10): no new work in any cell until Dinis gives a budget; recycles only mid-item; one revised quote per cell. Applied: security g2 and qa g2 not started (both wait on T1). Quote: quote-2026-12-10.md (spent ~196.7 USD; next ~61 to 113 if every item goes). Sent to cl-8.maestro for Dinis.
