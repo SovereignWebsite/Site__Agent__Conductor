@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 15:26 UTC 10 Dec: R39-1a; additions path
+
+- llm-dev: withdrawn full key deleted (~15:23; clone was read only); licence-ready (LLM 81dd951); R39-1a built (ux words, open questions, other files by name, status line), 517/517, real vault 57 of 57 render. Decided: additions at days/<date>/people/<slug>/added/<UTC>.json, create only; R39-0b read only with made-up fixtures.
+- Licence-ready: 11 of 12 (designer to confirm).
+
 ## 15:25 UTC 10 Dec: reviews
 
 - security PASS R39-1 (Security de538d3, 516/516 on the full stack); shipping needs a site/app rebuild, so T1 lands first or with it.
