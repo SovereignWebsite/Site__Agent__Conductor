@@ -1,6 +1,6 @@
 # cl-8.crm.conductor: now
 
-## 15:47 UTC 10 Dec: llm-dev swap done
+## 15:46 UTC 10 Dec: llm-dev swap done
 
 - Gen 1 read 451,167 tokens, 18.50 USD (get_session 15:46; past the 380k mark, so the recycle was right); no unpushed work; hand-over LLM 0afa364; R39-3 built (0eaccc8; security PASS c388bf7). Gen 2 key swap e46c404 signed by gen 1 (checked by clone), area d8ab668; read form sealed (e2e74db). Archive gen 1 once ⚫.
 - security: R39-2 PASS (02c3823), R39-3 PASS; R39-0b to R39-3 have no open finding.
