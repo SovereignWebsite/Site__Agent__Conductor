@@ -70,8 +70,8 @@
       "agent": "cl-8.soundcloud@dinis",
       "repo": "SovereignWebsite/Site__Platform__SoundCloud",
       "role": "uploads cl-8.suno's best take every 8 hours to SoundCloud, AI-labelled",
-      "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
-      "state": "gen 1 started 2026-12-10 18:17 UTC at Dinis's word (cl-8.suno's session, event 02a7ab38); waits for Dinis's access in its own session."
+      "session": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
+      "state": "gen 2 started 2026-12-10 18:35 UTC at Dinis's word in gen 1's session (events c972b13a, c7328d36: gen 1 out of disk); gen 1 session_015gaHdaoiguGqcYFS7ZEt7D archived after the key swap."
     },
     {
       "agent": "cl-8.elevenlabs@dinis",
