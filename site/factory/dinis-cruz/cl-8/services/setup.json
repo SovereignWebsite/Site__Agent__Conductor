@@ -53,8 +53,87 @@
   ],
   "licence_round": {
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
-    "state": "not started for me; setup.json and role.md ready for the reviewers",
-    "trailer": "Licence: trailer added to my commits once a licence is issued"
+    "state": "asked 19:04Z; issuer waits for cl-8.maestro to list me, then asks cl-8.jml gen 4, cl-8.security gen 6, cl-8.accountant gen 3 and ABP (via cl-8.maestro to cl-3.abp)",
+    "trailer": "Licence: trailer on my commits once issued"
   },
-  "updated_at": "2026-12-10T19:03Z"
+  "updated_at": "2026-12-10T19:06Z",
+  "schema": "agent.setup/1",
+  "budget": {
+    "model": "read from get_session (configured_model) of this session; never written here",
+    "recycle_at": "380k context (♻️ and hand-over in restart.md); not while Dinis is actively working in this session",
+    "paid_runs": "none without a quote and Dinis's yes or a signed record; none run by me",
+    "usage_2026_12_10T19_05Z": "get_session reports context_usage.used_tokens 0 and no usage/cost field for this session yet; recorded at each wake once it does",
+    "lineage": "depth 6 of 8: I can start my agents' successors (depth 7)"
+  },
+  "repositories_by_kind": {
+    "agent_type": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Conductor",
+        "branch": "dev",
+        "access": "push (attached at creation)",
+        "use": "my area, key and index entry only"
+      }
+    ],
+    "where_i_work": [
+      {
+        "repo": "SovereignWeb-Site/Site__Factory",
+        "branch": "dev",
+        "access": "read by git clone --depth 1",
+        "use": "status, briefs and sign-offs of cl-8's deliveries; cl-4 manages it"
+      }
+    ],
+    "read_only": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Maestro",
+        "access": "read by clone"
+      },
+      {
+        "repo": "SovereignWebsite/Site__Agent__Decisions",
+        "access": "read by clone"
+      }
+    ],
+    "never": "creating, deleting, renaming or changing the visibility of any repository (R14)"
+  },
+  "cell_map": {
+    "account": "cl-8",
+    "cell": "Services (cl-8's deliveries in the services factory)",
+    "parent": "cl-8.maestro",
+    "conductor": "cl-8.services.conductor (this agent)",
+    "agents": [
+      "cl-8.services.bookvault gen 1 (F-0012)",
+      "cl-8.services.audiogenius gen 1 (F-0013)",
+      "cl-8.services.visualisation gen 2 (F-0014)",
+      "cl-8.services.sgsend gen 1 (F-0015)",
+      "cl-8.services.research gen 4 (F-0003, F-0011)",
+      "cl-8.services.examples gen 2 (F-0004, F-0005)",
+      "cl-8.services.infographic gen 1 (F-0002)",
+      "cl-8.services.critic gen 4 (checks)",
+      "cl-8.services.outreach gen 1",
+      "cl-8.services.site gen 1 (F-0001; proposed to move to cl-4)",
+      "cl-8.services.pipeline gen 3 (stood down; board is cl-4's)",
+      "cl-8.services.research gen 2 (retired, kept open for Dinis's F-0011 answers)"
+    ],
+    "works_with": [
+      "cl-4.services.conductor (manages Site__Factory)",
+      "cl-8.infra gen 7 (repositories, R14)",
+      "cl-8.decisions (signed records)"
+    ]
+  },
+  "scope": {
+    "repositories": [
+      "SovereignWebsite/Site__Agent__Conductor (push, my area only)",
+      "SovereignWeb-Site/Site__Factory (read)",
+      "SovereignWebsite/Site__Agent__Maestro (read)",
+      "SovereignWebsite/Site__Agent__Decisions (read)"
+    ],
+    "cells": [
+      "cl-8 Services"
+    ],
+    "environment": "env_01SXbi2s3vpJYxREyCxBU5em (cl-8 cloud environment of this session)"
+  },
+  "secrets_incidents": [],
+  "secrets_note": "None in gen 5. My signing key's private half is in ~/.sw-secret and ~/.sg-send (mode 600), never printed, read or committed.",
+  "lane_confirmation_R1": {
+    "state": "not yet: needs Dinis's one-sentence yes to this lane, typed in this session"
+  }
 }

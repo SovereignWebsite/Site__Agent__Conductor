@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:06Z: licence pre-work
+- Issuer gen 1: it issues, the four reviewers review (cl-8.jml gen 4, cl-8.security gen 6, cl-8.accountant gen 3, ABP via cl-8.maestro to cl-3.abp), once cl-8.maestro lists me. setup.json now has budget, repositories by kind, cell_map, scope, secrets_incidents (none); restart.md has a top block with the compaction rule.
+- Cost line: get_session at 19:05Z reports 0 used tokens and no cost field for this session yet; pushes today: 7 to Site__Agent__Conductor dev.
+- R1 still open: Dinis's yes to my lane, typed in this session.
+
 ## 2026-12-10 19:05Z: maestro answers; licence asked
 - Maestro gen 14: gen 4 archived. Agreed: no recycle of idle agents, recycle when work arrives. Research gen 2 stays open (idle) until Dinis answers F-0011 or says retire. My split proposal is in its outbox to cl-4.maestro (2026-12-10__to-cl-4-maestro__site-factory-board-owner.md). Licence round open for conductors.
 - Licence: setup.json (c39cb6e) sent to cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU).

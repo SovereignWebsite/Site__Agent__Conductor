@@ -13,6 +13,11 @@ Name: cl-8.services.conductor@dinis (gen N; gen 5 since 18:59Z 10 Dec). Successo
 7. Message cl-8.maestro, cl-8.decisions, cl-8.send.conductor and each live cell agent with your session link; start successors of cell agents yourself; tell the predecessor it may retire.
 8. `bash tools/check.sh` before each push; dev only.
 
+## Top block (current; read first after a restart or a compaction)
+- Who: cl-8.services.conductor@dinis gen 5, session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83. Parent cl-8.maestro gen 14.
+- Compaction rule: recycle at 380k (♻️, hand-over here). If compacted anyway (or Dinis is actively working here, so no recycle), reload: CLAUDE.md, this top block, setup.json, now.md from the top, agent.json cell; re-check context with get_session.
+- Open: cl-4 split (maestro's outbox to cl-4.maestro); licence round (setup.json; R1 needs Dinis's yes here); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open.
+
 ## State at gen 5's start (10 Dec ~19:03Z)
 - Gen 5: session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83, on Site__Agent__Maestro 3b2d1b0. Read now.md's 10 Dec entries and setup.json first.
 - Open: gen 4's vouch and archive (maestro archives when gen 4 is ⚫ with nothing unpushed); split with cl-4.services.conductor via cl-8.maestro; licence round (setup.json ready); recycle visualisation gen 2, site gen 1, sgsend gen 1 when their work resumes; research gen 2 retired but unarchived.
