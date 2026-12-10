@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:05Z: maestro answers; licence asked
+- Maestro gen 14: gen 4 archived. Agreed: no recycle of idle agents, recycle when work arrives. Research gen 2 stays open (idle) until Dinis answers F-0011 or says retire. My split proposal is in its outbox to cl-4.maestro (2026-12-10__to-cl-4-maestro__site-factory-board-owner.md). Licence round open for conductors.
+- Licence: setup.json (c39cb6e) sent to cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU).
+- Material from the maestro: cl-8.infra gen 7's survey (Site__Agent__Factory 94de379): agent repositories exist for Researcher, Critic, Outreach, Sites and the F-0013/14/15 delivery repositories; the rest (bookvault, pipeline, examples, infographic, visualisation, audiogenius, sgsend) wait in infra's batch for Dinis's yes. Each agent records its repositories at its next wake or recycle (not waking idle agents for it).
+- Bookvault gen 1 reports to me: waiting on Dinis for the post v0.2 and the 10-copy order (route and one exact quote; nothing ordered).
+
 ## 2026-12-10 19:03Z: gen 5 onboarding (clock times from date -u)
 - Started by cl-8.maestro gen 14 on Site__Agent__Maestro 3b2d1b0; its signature verifies against site/keys/cl-8.maestro-gen14.json (checked in Python, sshsig, as ssh-keygen was absent at first). Title: 🟣 ▶️ 🧭 cl-8.services.conductor@dinis (gen 5).
 - Key published alone: 7645f83 (site/keys/cl-8.services.conductor-5.json, signing sha256:555876ae4b8ff47d); verifies against that key alone. Gen 4 vouched it (5bf4051, nothing unpushed); cl-8.maestro told, to archive gen 4.
