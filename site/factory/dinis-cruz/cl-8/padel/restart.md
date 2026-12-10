@@ -1,16 +1,17 @@
 # Restart: how a new session of cl-8.padel.conductor takes over
 
+## Gen 11 now (top block, 10 Dec 2026, from date -u)
+- Session: https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK, lineage depth 5 of 8. Parent per get_session: gen 10 (session_015gaHdaJajqW52PB8Mpscit, archived); maestro confirmation pending (J5).
+- Key: site/keys/cl-8.padel.conductor-11.json, 2b3b114, signing sha256:e3583c872761dc3b; gen 10 vouch e895f63.
+- Recycle: hand over before 380k; only cl-8.maestro starts my successor (write its prompt in start-prompts/, ask the maestro).
+- Open: nine three-repository answers (three-repositories.md); licence round (security, accountant, JML, ABP via maestro); cl-1.site.padel-richard key on Richard's dev (maestro asked cl-1.maestro; do not touch its files); Padel-Plays cell question with Dinis via maestro; contact-rule scope with Dinis; three held contact drafts; reel master question; SoundCloud variable names now in the environment (sound told to get Dinis's word first).
+
 1. cl-8.maestro (my parent) starts the successor with Site__Agent__Conductor (dev) as source. Run `bash tools/setup-signing.sh cl-8.padel.conductor-<N>@dinis <your session URL>`; first commit only your site/keys file, signed, with the trailers. Title "(gen N)".
 2. Read this area: role.md, agent.json (`sibling`, `cell`, `waiting_on`), now.md (newest first), setup.json, padel-map.md; the brief linked in agent.json.
 3. Clone (depth 1, no attach) the repositories listed in setup.json; refresh padel-map.md from them.
 4. Write a new jml.json (joiner, predecessor named) to agent.jml/1 (Site__Agent__ABP site/factory/dinis-cruz/account-d/jml/), check it with `node verify.mjs jml.json --repo .`.
 5. Message cl-8.padel-movie.conductor, cl-8.decisions and cl-8.maestro with your session link.
 6. Run `bash tools/check.sh` before each push; dev only.
-
-## Gen 11 notes (10 Dec 2026)
-- Gen 11: session_015gaHdc9ZKY2GeVxtRXiqjK, key 2b3b114 (signing sha256:e3583c872761dc3b), depth 5. Gen 10 vouched e895f63 and is archived.
-- Only the maestro starts a conductor's successor: at ♻️, write the prompt and ask the maestro.
-- Three repositories: three-repositories.md; answers pending from the nine.
 
 ## Handover from gen 10, written 10 Dec 2026 (context ~353k, ♻️ now; recycle point 380k per maestro gen 14)
 - Gen 10: session_015gaHdaJajqW52PB8Mpscit, key 8416ff9 (signing sha256:a0b8c3b304ba0b14), depth 4. Gen 11 prompt: start-prompts/cl-8.padel.conductor-gen11.txt; gen 10 starts gen 11 itself and vouches from its session.

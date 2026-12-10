@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "successor: gen 8 takes over from gen 7 (session_015gaHdbiGo9AW4hvog7AfFN, handover restart.md 4515963)",
+  "change": "successor: gen 11 takes over from gen 10 (session_015gaHdaJajqW52PB8Mpscit, hand-over restart.md 3f7318c, vouch e895f63)",
   "agent": "cl-8.padel.conductor@dinis",
   "account": "cl-8",
   "cell": "Padel",
-  "session": "https://claude.ai/code/session_015gaHdcyoy1M3UswcUBDz3C",
-  "at": "2026-12-04T23:15Z",
+  "session": "https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK",
+  "at": "2026-12-10T19:12Z",
   "checks": [
     {
       "group": "identity",
@@ -16,9 +16,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "092a28d",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 092a28d",
-        "out": "cl-8.padel.conductor-8@dinis"
+        "commit": "2b3b114",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 2b3b114",
+        "out": "cl-8.padel.conductor-11@dinis"
       },
       "note": "Session title: 🟢 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 8). Key and Agent trailer use the numbered name cl-8.padel.conductor-8."
     },
@@ -29,7 +29,7 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdcyoy1M3UswcUBDz3C",
+        "url": "https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK",
         "path": "site/factory/dinis-cruz/cl-8/padel/agent.json"
       },
       "note": "Gen 8; predecessor gen 7 https://claude.ai/code/session_015gaHdbiGo9AW4hvog7AfFN (handover restart.md 4515963). Started by cl-8.maestro gen 8."
@@ -41,9 +41,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.padel.conductor-8.json",
-        "commit": "092a28d",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor-8.json"
+        "path": "site/keys/cl-8.padel.conductor-11.json",
+        "commit": "2b3b114",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.padel.conductor-11.json"
       },
       "note": "signing sha256:f95bc2ab7d93bb9a. A session key."
     },
@@ -54,9 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "28035d8",
-        "cmd": "git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 28035d8",
-        "out": "Good \"git\" signature for cl-8.padel.conductor-5@dinis with ECDSA key SHA256:Hg9sBmroQ/6ODzVGel53yHr5XaTHCXivRK9GdbB//f0"
+        "commit": "99da26a",
+        "cmd": "git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 99da26a",
+        "out": "Good \"git\" signature for cl-8.padel.conductor-11@dinis with ECDSA key SHA256:TKlphk7Mtusb55AZMnpcpwL/9o9NyKnAXobOmpNZ+BU"
       },
       "note": ""
     },
@@ -130,7 +130,7 @@
           {
             "path": "site/policy/abp.json",
             "sha256": "5317899043426e74",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@9fc70f5",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@027bc12",
             "version": 1
           }
         ]
@@ -159,7 +159,7 @@
           {
             "path": "CLAUDE.md",
             "sha256": "456658957bccdc2d",
-            "repo": "SovereignWebsite/Site__Agent__Conductor@9fc70f5"
+            "repo": "SovereignWebsite/Site__Agent__Conductor@027bc12"
           }
         ]
       },
@@ -184,8 +184,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "28035d8",
-        "tool": "source repository at creation"
+        "commit": "2b3b114",
+        "tool": "source repository at creation; three repositories in setup.json repositories"
       },
       "note": "Site__Agent__Conductor push (pushed 28035d8). Read by git clone --depth 1, no attach, no refusal (gen 4, 11:15Z; gen 5 clones on its first wake): Site__Agent__Maestro, __Decisions, __ABP, __CRM, Site__Sport__Padel, __Oscar, __Richard, __Dima, Site__Template__Sport__Padel-Coach."
     },
@@ -197,7 +197,7 @@
       "proof": "session",
       "evidence": {
         "tool": "session tool list",
-        "result": "Claude Docs and Drive connectors attached to the session"
+        "result": "Claude Docs, Drive, ElevenLabs and a media connector are attached to the session; I use none of them"
       },
       "note": "None granted to me and none used."
     },

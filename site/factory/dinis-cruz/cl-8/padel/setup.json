@@ -72,14 +72,9 @@
     "read the rest by git clone --depth 1"
   ],
   "status": "set up 4 Dec 2026; gen 11 from 10 Dec 2026",
-  "updated": "2026-12-10T19:13Z",
+  "updated": "2026-12-10T19:12Z",
   "generation": 11,
   "signs_as": "cl-8.padel.conductor-11@dinis (site/keys/cl-8.padel.conductor-11.json, commit 2b3b114, signing sha256:e3583c872761dc3b; vouched by gen 10 e895f63)",
-  "three_repositories": {
-    "agent": "SovereignWebsite/Site__Agent__Conductor",
-    "cell": "missing (no cl-8 padel cell repository; see three-repositories.md)",
-    "project": "SovereignWebsite/Site__Sport__Padel and the coach sites (read only)"
-  },
   "credentials": {
     "held": [
       "my own signing key (local to this session, made by tools/setup-signing.sh; never printed or read)"
@@ -121,5 +116,32 @@
     "cl-8.padel.oscar g2 session_015gaHdcz2NV2ikbGRtZYxtM",
     "cl-8.padel.dima g3 session_015gaHdcjJLteJcbn47dqMNV",
     "cl-8.crm.padel g2 session_015gaHddUQuwPexsb6nPw6hS"
-  ]
+  ],
+  "schema": "agent.setup/1",
+  "parent": {
+    "agent": "cl-8.padel.conductor@dinis gen 10",
+    "session": "https://claude.ai/code/session_015gaHdaJajqW52PB8Mpscit",
+    "note": "get_session names this parent; the maestro starts conductors and their successors and accepted this start (its registration 1d15f7ff); its confirmation goes here when it gives it (J5)"
+  },
+  "title": "🟢 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 11)",
+  "key": {
+    "file": "site/keys/cl-8.padel.conductor-11.json",
+    "commit": "2b3b114",
+    "signing_fingerprint": "sha256:e3583c872761dc3b",
+    "ssh": "SHA256:TKlphk7Mtusb55AZMnpcpwL/9o9NyKnAXobOmpNZ+BU",
+    "vouch": "e895f63 (gen 10)"
+  },
+  "recycle": {
+    "mark": "380k",
+    "by": "cl-8.maestro gen 14",
+    "successor_started_by": "cl-8.maestro"
+  },
+  "lane": "padel coordination for cl-8: coaches and their sites, published materials, CRM padel work, padel movie cell; commits only in site/factory/dinis-cruz/cl-8/padel/ here",
+  "secrets_incidents": [],
+  "repositories": {
+    "agent": "SovereignWebsite/Site__Agent__Conductor",
+    "cell": "missing (no cl-8 padel cell repository; AgileCell__Video__Padel-Plays is cl-1-led, put to Dinis by the maestro)",
+    "delivery": "SovereignWebsite/Site__Sport__Padel and the coach sites (read only)"
+  },
+  "cell_map": "three-repositories.md (agent, cell, delivery per padel agent); padel-map.md (who keeps what)"
 }
