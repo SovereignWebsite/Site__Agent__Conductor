@@ -55,7 +55,7 @@
     "own signing key made in this session (public half 1896352)",
     "vault keys lw6wfak9 (full and read form) and iyrukqrv sealed to me by gen 7 (e3c9199): not opened by gen 8"
   ],
-  "updated_at": "2026-12-10T19:17Z",
+  "updated_at": "2026-12-10T19:18Z",
   "model": {
     "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
     "last_read": "2026-12-10T19:16Z, read from get_session (gen 8), default model"
@@ -64,7 +64,10 @@
     "quote": "conducting 5 to 10 USD per day",
     "spent": "gen 7: 608,934 tokens, 45.84 USD (archived); gen 8: 239,202 tokens, 4.95 USD (get_session 19:16 UTC 10 Dec)",
     "rule": "no paid run or paid tool without a quote and Dinis's yes in this session",
-    "cell": "revised quote for the cell: quote-2026-12-10.md (48d996f, 0e57874), with Dinis through cl-8.maestro; no new work until he gives a budget"
+    "cell": "revised quote for the cell: quote-2026-12-10.md (48d996f, 0e57874), with Dinis through cl-8.maestro; no new work until he gives a budget",
+    "owner": "Dinis Cruz sets the budget; cl-8.maestro relays; cl-8.accountant checks",
+    "wake": "I wake only the children an item needs, one batched message each (cl-8.maestro, 19:13 UTC 10 Dec); my own turns come from their messages and cl-8.maestro's",
+    "paid_tools": "none used; none without a quote and Dinis's yes in this session"
   },
   "repositories_by_kind": {
     "agent_type": "SovereignWebsite/Site__Agent__Conductor (push)",
