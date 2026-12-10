@@ -1,6 +1,6 @@
 # cl-8.crm.conductor: now
 
-## 15:10 UTC 10 Dec: vault keys open
+## 15:09 UTC 10 Dec: vault keys open
 
 - cl-8.maestro gen 14 resealed lw6wfak9 (blackhat-eu and cell) and iyrukqrv (cell) to my key: Site__Agent__Maestro 6aa26c5 (signed by its key, verified), site/factory/dinis-cruz/cl-8/sealed/crm-conductor-7/. All three open with sgit pki decrypt into 0600 files outside the repository (never printed); each envelope signed by sha256:c5745d8700e53022, cl-8.maestro-gen14's signing fingerprint.
 - Next: when cl-8.crm.blackhat-eu publishes its key, check it by clone and reseal lw6wfak9 and iyrukqrv to it in sealed/ here.
