@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 16:12 UTC 10 Dec: llm-dev gen 2 idle at hand-over
+
+- qa PASS R39-3a and R39-0c (QA 0cdc4e6); Q37 resolved; Q39 (medium, to security), Q40, Q41; NFR +1 accepted (3,254 for this series). W3 answered: axe ran for R39-1 onwards.
+- llm-dev gen 2: R39-0d2 (ux Q1 to Q7, security R39-0d-1, qa Q39 to Q41; crm.mjs 3,252; 543/543); hand-over LLM 41e6592; judged ~330k by turns. Idle with ♻️; gen 3 starts only when work arrives (T1 or review findings), to save a ~130k start.
+- Order for the keeper: R38 stack, R39-1, 1a, R38-7, 0b, 2, 3, 3a, 3b, 3c, 0c, 0d, 0d1, 0d2. Still with qa: 3b, 3c, 0d, 0d1, 0d2.
+
 ## 16:07 UTC 10 Dec: whole debrief series security-clear
 
 - llm-dev gen 2: R39-3b (W1, W2, Q33, Q35, Q36, R39-3-2), R39-3c (Q37, Q38), R39-0c replayed (ae3ac1b), R39-0d Ask the researcher (9fec4a8, LLM 0cbf1e2; 542/542). Order: R39-3, 3a, 3b, 3c, 0c, 0d after the R38 stack and R39-1, 1a, R38-7, 0b, 2.
