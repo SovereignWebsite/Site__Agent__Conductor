@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 16:07 UTC 10 Dec: whole debrief series security-clear
+
+- llm-dev gen 2: R39-3b (W1, W2, Q33, Q35, Q36, R39-3-2), R39-3c (Q37, Q38), R39-0c replayed (ae3ac1b), R39-0d Ask the researcher (9fec4a8, LLM 0cbf1e2; 542/542). Order: R39-3, 3a, 3b, 3c, 0c, 0d after the R38 stack and R39-1, 1a, R38-7, 0b, 2.
+- security: R39-3b PASS (3781768), R39-0d PASS (53c373e): the series R39-1 to R39-0d with R38-7 has no open finding; 542/542. ux gen 2 checked W1, W2; sent words for 0c (A1 to A7) and 0d (Q1 to Q7). qa on 3b, 3c, 0c, 0d.
+- llm-dev gen 2 on hold (context reads 0; gen 1 reached 451k on the same work): review fixes only, no R39-0e until T1.
+- Gate: T1, Dinis's word.
+
 ## 16:01 UTC 10 Dec: security clear on the whole stack
 
 - security (3781768): R38-7 and R39-1 to R39-0c (order R39-1, 1a, R38-7, 0b, 2, 3, 3a, 3b, 0c on the R38 stack over a88ddfc) have no open finding; 536/536; ready for the keeper once T1 lands.
