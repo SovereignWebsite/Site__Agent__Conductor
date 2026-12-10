@@ -26,7 +26,7 @@
       "cl-8.licence-to-operate@dinis (licences)"
     ]
   },
-  "secrets_incidents": "none",
+  "secrets_incidents": [],
   "credentials": "none held. I never read or hold a token or private key other than my own session signing key (~/.sw-secret, mode 600, ends with the session). SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET live on the Default environment, added by Dinis 10 Dec 18:33Z; I have never read their values.",
   "vaults": "none held by me. Non-own keys are sealed to the maestro (key policy, Site__Agent__Maestro 9805464); cl-8.vault gen 1 holds key vault az8kh7ke under the maestro's policy.",
   "environment": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
@@ -60,5 +60,5 @@
     "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'"
   },
   "cell_map": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (registration), and governance in agent.json here",
-  "updated": "2026-12-10T19:12Z"
+  "updated": "2026-12-10T22:23Z"
 }
