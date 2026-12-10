@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 16:13 UTC 10 Dec: llm-dev gen 3 started
+
+- security R39-0c-2 (medium) arrived; two parts remain (R39-0d3, recorded in LLM 0c30d65): real work, so gen 3 started: session_015gaHdboJufSDNvFxhJ8keK (prompt e714227). Gen 2 signs the swap, then ⚫.
+
 ## 16:12 UTC 10 Dec: llm-dev gen 2 idle at hand-over
 
 - qa PASS R39-3a and R39-0c (QA 0cdc4e6); Q37 resolved; Q39 (medium, to security), Q40, Q41; NFR +1 accepted (3,254 for this series). W3 answered: axe ran for R39-1 onwards.

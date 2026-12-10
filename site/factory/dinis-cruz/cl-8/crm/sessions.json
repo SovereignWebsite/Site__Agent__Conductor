@@ -169,7 +169,7 @@
       "started_at": "2026-12-10T15:39Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.llm-dev.gen2.md (bf3106e)",
-      "status": "running (key e46c404, area d8ab668)"
+      "status": "♻️ recycling to gen 3 (~330k by turns)"
     },
     {
       "agent": "cl-8.crm.ux@dinis",
@@ -180,7 +180,17 @@
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.ux.gen2.md (20f2cbf)",
       "status": "running (key swap UX 0907686, area 6c1f210)"
+    },
+    {
+      "agent": "cl-8.crm.llm-dev@dinis",
+      "gen": 3,
+      "id": "session_015gaHdboJufSDNvFxhJ8keK",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T16:13Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.llm-dev.gen3.md (e714227)",
+      "status": "onboarding"
     }
   ],
-  "updated_at": "2026-12-10T15:52Z"
+  "updated_at": "2026-12-10T16:13Z"
 }
