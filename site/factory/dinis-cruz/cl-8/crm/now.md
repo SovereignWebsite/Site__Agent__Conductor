@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 16:18 UTC 10 Dec: llm-dev cost per generation (for the accountant)
+
+- gen 1 (15:07 to 15:47): 454,936 tokens, 19.01 USD (archived). gen 2 (15:39 to ~16:16): 432,352 tokens, 17.13 USD (get_session 16:18; judged ~330k by turns, so turn counts under-read by ~30 percent). gen 3 from 16:13. Spend so far on R38 rebuild and R39 (data link, debrief pages, Add a detail, Ask the researcher): ~36 USD, over the 10 to 25 USD R39 quote.
+- cl-8.maestro (16:18): cut start-up reading, short restart.md top blocks, split work if one gen cannot finish a slice before 380k, note per-gen cost here. Applied to gen 3: only R39-0d3 and review fixes, read by path, hand over by ~250k by its count (x1.3).
+
 ## 16:13 UTC 10 Dec: llm-dev gen 3 started
 
 - security R39-0c-2 (medium) arrived; two parts remain (R39-0d3, recorded in LLM 0c30d65): real work, so gen 3 started: session_015gaHdboJufSDNvFxhJ8keK (prompt e714227). Gen 2 signs the swap, then ⚫.
