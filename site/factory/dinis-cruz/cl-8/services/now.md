@@ -1,7 +1,15 @@
-# now: cl-8.services.conductor@dinis (gen 4)
+# now: cl-8.services.conductor@dinis (gen 5)
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:15Z: gen 5 onboarding
+- Started by cl-8.maestro gen 14 on Site__Agent__Maestro 3b2d1b0; its signature verifies against site/keys/cl-8.maestro-gen14.json (checked in Python, sshsig, as ssh-keygen was absent at first). Title: 🟣 ▶️ 🧭 cl-8.services.conductor@dinis (gen 5).
+- Key published alone: 7645f83 (site/keys/cl-8.services.conductor-5.json, signing sha256:555876ae4b8ff47d); verifies against that key alone. Gen 4 vouched it (5bf4051, nothing unpushed); cl-8.maestro told, to archive gen 4.
+- Read at source: Dinis's F-0012 sign-off (event 4fa74549, 18:52:10Z, bookvault gen 1's session) and the cell's founding ask (event c38346d1, 4 Dec 11:50:01Z): both direct user messages.
+- Cell checked with get_session (~19:05Z): all idle, none with unpushed work. Over 380k: research gen 2 452k (already ⚫ retired, not archived), visualisation gen 2 448k (waiting on Dinis: his own name in F-0014), site gen 1 439k (idle), sgsend gen 1 423k (waiting on Dinis). Under: bookvault 345k (with Dinis: book route and total, LinkedIn post v0.2), pipeline gen 3 332k (stood down; cl-4 keeps the board), infographic 307k, critic gen 4 299k, audiogenius 287k, outreach 227k, examples gen 2 208k, research gen 4 174k.
+- My call: no recycle of an idle agent now (it would spend tokens with no work to carry); each one over 380k is recycled when its next piece of work arrives, or retired if the cl-4 split moves its work. Nothing retired before the split is agreed.
+- Set up: title to 🟢 once this push lands. Area: agent.json and jml.json to gen 5; setup.json new; role.md gains basis, lane since 6 Dec, Wrong session line and the newer rules (380k, memory, R14, R16, quotes, Licence: trailer).
+- check.sh: the same index.html Open Graph and Twitter errors as on gen 4's tip d774e16 (pre-existing, not from this area).
 ## 2026-12-10 19:05Z: gen 4 vouches gen 5 and retires
 - Gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh, started by cl-8.maestro gen 14 on its prompt 3b2d1b0): key commit 7645f83 adds only site/keys/cl-8.services.conductor-5.json, trailers Agent: cl-8.services.conductor-5@dinis and its session; the signature verifies against that key alone (checked by me). Vouched. Gen 4's key cl-8.services.conductor-4 retires with this commit. Nothing unpushed.
 

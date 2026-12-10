@@ -2,7 +2,7 @@
 
 **Contact address (Dinis, 5 Dec ~11:48Z, in cl-8.sites.conductor's session; Site__Agent__Maestro CLAUDE.md dc16661):** every public contact link or call to action on any site or deliverable uses agent@riskmandate.ai, labelled "Contact us" for now; it is the only address monitored and wired.
 
-Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successors are started by cl-8.maestro (now gen 14, session_015gaHddk5VTBshofoAQwwfw; successors start at depth 1 and can start sessions). Read this whole file first.
+Name: cl-8.services.conductor@dinis (gen N; gen 5 since 18:59Z 10 Dec). Successors are started by cl-8.maestro (now gen 14, session_015gaHddk5VTBshofoAQwwfw; successors start at depth 1 and can start sessions). Read this whole file first.
 
 1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.services.conductor-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, trailers `Agent:` (the name in your key file) and `Claude-Session:`. The outgoing generation vouches for it.
 2. Read this area: role.md, plan.md, agent.json (`cell`, `waiting_on`), now.md (newest first).
@@ -12,6 +12,10 @@ Name: cl-8.services.conductor@dinis (gen N; gen 4 since 10:51Z 5 Dec). Successor
 6. Write a joiner jml.json (predecessor named) to agent.jml/1; render jml.txt with Site__Agent__Maestro site/factory/dinis-cruz/cl-8/jml-ascii.mjs.
 7. Message cl-8.maestro, cl-8.decisions, cl-8.send.conductor and each live cell agent with your session link; start successors of cell agents yourself; tell the predecessor it may retire.
 8. `bash tools/check.sh` before each push; dev only.
+
+## State at gen 5's start (10 Dec ~19:15Z)
+- Gen 5: session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83, on Site__Agent__Maestro 3b2d1b0. Read now.md's 10 Dec entries and setup.json first.
+- Open: gen 4's vouch and archive (maestro archives when gen 4 is ⚫ with nothing unpushed); split with cl-4.services.conductor via cl-8.maestro; licence round (setup.json ready); recycle visualisation gen 2, site gen 1, sgsend gen 1 when their work resumes; research gen 2 retired but unarchived.
 
 ## Standing practice (gen 3)
 - Gen 3 is at lineage depth 8 of 8: it cannot start sessions. Dinis (19:22:23Z, event c49eb437-0b93-4c60-9822-949224e832ef) wants the conductor to start its agents; the route is to commit the start prompt in this area and send the path to cl-8.maestro, which starts the agent with this conductor as named parent (research gen 2 was started this way, session_015gaHddGc1aVRRb23PMKzNn).

@@ -6,8 +6,8 @@
   "agent": "cl-8.services.conductor@dinis",
   "account": "cl-8",
   "cell": "Services (the Factory)",
-  "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
-  "at": "2026-12-05T10:51Z",
+  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+  "at": "2026-12-10T18:59Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "9692e93",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 9692e93",
-        "out": "cl-8.services.conductor-4@dinis"
+        "commit": "7645f83",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 7645f83",
+        "out": "cl-8.services.conductor-5@dinis"
       },
-      "note": "Session title: 🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 4)."
+      "note": "Session title: 🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 5) once set up (was 🟣 while onboarding)."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
+        "url": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
         "path": "site/factory/dinis-cruz/cl-8/services/agent.json"
       },
-      "note": "Generation 4. Predecessor gen 3, session_015gaHdaMWMk2T61jJ46G2Kz (hand-over 0d205f9)."
+      "note": "Generation 5. Predecessor gen 4, session_015gaHdd5mtxvXC1CGCpZdk2 (hand-over d774e16, 5603c9e). Started by cl-8.maestro gen 14 on Site__Agent__Maestro 3b2d1b0 (signature verified)."
     },
     {
       "group": "identity",
@@ -41,11 +41,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.services.conductor.json",
-        "commit": "b802a90",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.services.conductor.json"
+        "commit": "7645f83",
+        "path": "site/keys/cl-8.services.conductor-5.json"
       },
-      "note": "fingerprint sha256:442eacae2552bef6, signing sha256:3d0ca9804fdcc617. A session key."
+      "note": "signing sha256:555876ae4b8ff47d. A session key; vouched by gen 4 at 5bf4051."
     },
     {
       "group": "identity",
@@ -54,11 +53,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "343285f",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit 343285f",
-        "out": "Good \"git\" signature for cl-8.services.conductor@dinis with ECDSA key SHA256:pFLSEUlHYPdEu/CP4OpfSXT58+RY5zmGVdub/lvKOTE"
+        "commit": "7645f83",
+        "out": "Good signature against site/keys/cl-8.services.conductor-5.json alone"
       },
-      "note": ""
+      "note": "Verified in this session (sshsig, ecdsa-sha2-nistp256)."
     },
     {
       "group": "identity",
@@ -70,7 +68,7 @@
         "path": "site/factory/dinis-cruz/cl-8/services/",
         "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/services/"
       },
-      "note": "agent.json, now.md, role.md, restart.md, plan.md, jml.json, jml.txt; listed in site/factory/index.json."
+      "note": "agent.json, setup.json, now.md, role.md, restart.md, plan.md, jml.json, jml.txt; listed in site/factory/index.json."
     },
     {
       "group": "mandate",
@@ -105,7 +103,7 @@
       "evidence": {
         "path": "site/factory/dinis-cruz/cl-8/services/agent.json"
       },
-      "note": "reports_to cl-8.maestro@dinis (gen 5); conductor of the factory of services on cl-8."
+      "note": "reports_to cl-8.maestro@dinis (gen 14); conductor of cl-8's own deliveries in the services factory."
     },
     {
       "group": "mandate",
@@ -175,7 +173,7 @@
         "cmd": "test -e HOLD.md",
         "out": "absent"
       },
-      "note": ""
+      "note": "The 5 Dec usage hold ended 8 Dec 13:00Z (start prompt 3b2d1b0)."
     },
     {
       "group": "repositories",
@@ -187,7 +185,7 @@
         "commit": "343285f",
         "tool": "source repository at creation; list_repos query SovereignWeb-"
       },
-      "note": "Site__Agent__Conductor push (pushed 343285f). Maestro, Strategy, Decisions read by clone. No SovereignWeb-Site repository visible (11:53Z)."
+      "note": "Site__Agent__Conductor push (attached at creation; 7645f83). Site__Agent__Maestro, Site__Factory, Site__Agent__Decisions read by clone. R14: no repository changes."
     },
     {
       "group": "access",
@@ -199,7 +197,7 @@
         "tool": "session tool list",
         "result": "Claude Docs and Google Drive connectors attached"
       },
-      "note": "None granted to me for this work, none used."
+      "note": "None used for this work (R16: presence is not permission)."
     },
     {
       "group": "access",
@@ -238,20 +236,19 @@
       "group": "access",
       "id": "sessions",
       "label": "May I start or archive sessions, on whose word",
-      "status": "partial",
+      "status": "done",
       "proof": "session",
       "evidence": {
         "quote": "The maestro is the only one that can start another maestro or another conductor.",
         "source": "record 2026-12-04__parent-starts (dinis-direct); my start prompt from cl-8.maestro gen 5",
         "tool": "create_session (not used)"
       },
-      "note": "No cell agent live."
+      "note": "Cell checked 10 Dec ~19:05Z with get_session: 11 agents idle, none with unpushed work; see agent.json cell."
     }
   ],
   "predecessor": {
-    "generation": 1,
-    "session": "https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb",
-    "handover": "fc58721",
-    "vouched": "d13d61b"
+    "generation": 4,
+    "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
+    "handover": "d774e16, 5603c9e"
   }
 }

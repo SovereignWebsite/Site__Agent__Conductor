@@ -1,18 +1,18 @@
 {
   "agent": "cl-8.services.conductor@dinis",
   "name": "cl-8.services.conductor",
-  "display_name": "cl-8.services.conductor@dinis (gen 4)",
+  "display_name": "cl-8.services.conductor@dinis (gen 5)",
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "The Factory (factory.sovereignweb.site): the factory of services, all beta, no price; each request tracked in a vault that is also the delivery",
   "role": "Conductor of the factory of services on cl-8: plans the Factory's self-contained environment in SovereignWeb-Site, the common workflow and the seven services; starts, checks and archives its own cl-8.services.<role> agents. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
-  "generation": 4,
-  "started": "2026-12-05T10:51Z",
+  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+  "generation": 5,
+  "started": "2026-12-10T18:59Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 8)",
-    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
-    "basis": "gen 3's hand-over 0d205f9; maestro log Site__Agent__Maestro 6e80a36"
+    "agent": "cl-8.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+    "basis": "start prompt Site__Agent__Maestro 3b2d1b0 (site/factory/dinis-cruz/cl-8/starts/2026-12-10__services.conductor-gen5.md), signature verified against site/keys/cl-8.maestro-gen14.json"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.services.conductor.md (5b0cf9f)",
   "map": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
@@ -20,8 +20,8 @@
   "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.services.conductor-4.json (this repository, 9692e93)",
-    "signing_fingerprint": "sha256:655f772877c4e56d",
+    "where": "site/keys/cl-8.services.conductor-5.json (this repository, 7645f83)",
+    "signing_fingerprint": "sha256:555876ae4b8ff47d",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -36,74 +36,90 @@
     "owned": [
       "SovereignWeb-Site/Site__Factory (created 11:57Z on Dinis's word; private; push; dev 761ecd7)"
     ],
-    "gap_gen2": "add_repo push for SovereignWeb-Site/Site__Factory refused by my session's permission check (17:38Z); reading it by public clone"
+    "gap_gen2": "add_repo push for SovereignWeb-Site/Site__Factory refused by my session's permission check (17:38Z); reading it by public clone",
+    "works_on": [
+      "SovereignWeb-Site/Site__Factory (the services factory; managed by cl-4 since 6 Dec, Site__Factory 1f246be): cl-8's own deliveries F-0001 to F-0015 and their leads",
+      "SovereignWeb-Site/Site__Delivery__F-NNNN__ repositories of cl-8's deliveries"
+    ],
+    "note_gen5": "Read by git clone --depth 1; attach only to push. Repository creation, deletion, rename or visibility: never (R14), infra does it."
   },
   "cell": [
     {
       "agent": "cl-8.services.site@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC",
-      "work": "F-0001 site; idle until Pages is on"
+      "work": "F-0001 site; idle until Pages is on",
+      "context_2026_12_10": "gen 1 439k"
     },
     {
       "agent": "cl-8.services.infographic@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy",
-      "work": "F-0002 delivered, awaiting sign-off"
+      "work": "F-0002 delivered, awaiting sign-off",
+      "context_2026_12_10": "gen 1 307k"
     },
     {
       "agent": "cl-8.services.critic@dinis",
       "generation": 4,
       "session": "https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM",
-      "work": "check step for each delivery (gen 4 on beec5ab; gen 3 vouches)"
+      "work": "check step for each delivery (gen 4 on beec5ab; gen 3 vouches)",
+      "context_2026_12_10": "gen 4 299k"
     },
     {
       "agent": "cl-8.services.outreach@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi",
-      "work": "signals (first: people who experienced a delivery), go-to-market plan; LinkedIn parked"
+      "work": "signals (first: people who experienced a delivery), go-to-market plan; LinkedIn parked",
+      "context_2026_12_10": "gen 1 227k"
     },
     {
       "agent": "cl-8.services.examples@dinis",
       "generation": 2,
       "session": "https://claude.ai/code/session_015gaHda9Rpmc85jrSVQqsNx",
-      "work": "F-0004 anonymised partner/operating-model pack; F-0005 examples catalogue (gen 2 started 11:19Z 5 Dec; predecessor vouches)"
+      "work": "F-0004 anonymised partner/operating-model pack; F-0005 examples catalogue (gen 2 started 11:19Z 5 Dec; predecessor vouches)",
+      "context_2026_12_10": "gen 2 208k"
     },
     {
       "agent": "cl-8.services.pipeline@dinis",
       "generation": 3,
       "session": "https://claude.ai/code/session_015gaHdbYaPwD21S9Kmghn66",
-      "work": "pipeline board and production studio (gen 3 started ~12:00Z 5 Dec on 52d3068; gen 2 vouches)"
+      "work": "pipeline board and production studio (gen 3 started ~12:00Z 5 Dec on 52d3068; gen 2 vouches)",
+      "context_2026_12_10": "gen 3 332k, stood down (cl-4 keeps the board)"
     },
     {
       "agent": "cl-8.services.research@dinis",
       "generation": 4,
       "session": "https://claude.ai/code/session_015gaHddwhW44AdfrWk9qJ1C",
-      "work": "F-0003 (at Check), F-0011 (Sign-off; Dinis's four questions in gen 2's session); gen 4 on 9c71b86"
+      "work": "F-0003 (at Check), F-0011 (Sign-off; Dinis's four questions in gen 2's session); gen 4 on 9c71b86",
+      "context_2026_12_10": "gen 4 174k"
     },
     {
       "agent": "cl-8.services.bookvault@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
-      "work": "F-0012 delivery lead: bookvault.app video, post and making-of (brief-bookvault.md); started by cl-8.maestro gen 8 at 10:51Z 5 Dec"
+      "work": "F-0012 delivery lead: bookvault.app video, post and making-of (brief-bookvault.md); started by cl-8.maestro gen 8 at 10:51Z 5 Dec",
+      "context_2026_12_10": "gen 1 345k"
     },
     {
       "agent": "cl-8.services.audiogenius@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
-      "work": "F-0013 delivery lead: Audio Genius reel with the founder's story (brief-audiogenius.md); started by cl-8.maestro gen 8 at ~10:57Z 5 Dec"
+      "work": "F-0013 delivery lead: Audio Genius reel with the founder's story (brief-audiogenius.md); started by cl-8.maestro gen 8 at ~10:57Z 5 Dec",
+      "context_2026_12_10": "gen 1 287k"
     },
     {
       "agent": "cl-8.services.visualisation@dinis",
       "generation": 2,
       "session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
-      "work": "F-0014 delivery lead (gen 2 on c98caf1; past-data recording, two makers named, voice)"
+      "work": "F-0014 delivery lead (gen 2 on c98caf1; past-data recording, two makers named, voice)",
+      "context_2026_12_10": "gen 2 448k"
     },
     {
       "agent": "cl-8.services.sgsend@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz",
-      "work": "F-0015 delivery lead: SG/Send go-to-market capture (brief-sgsend.md; record Site__Agent__Decisions e906bd0)"
+      "work": "F-0015 delivery lead: SG/Send go-to-market capture (brief-sgsend.md; record Site__Agent__Decisions e906bd0)",
+      "context_2026_12_10": "gen 1 423k"
     }
   ],
   "works_with": {
@@ -112,9 +128,12 @@
     "repositories_and_cost": "cl-8.account.conductor gen 8 (session_015gaHdc6fCYFdkSiRnqhAXN), for cl-8.factory and cl-8.accountant; media agents cl-8.suno and cl-8.higgsfield under it",
     "map_author": "cl-8.strategy gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)",
     "decisions": "cl-8.decisions gen 11 (session_015gaHdc76yjbfWvHFSWQuQN)",
-    "sites": "cl-8.sites.conductor gen 1 (session_015gaHdaytd2ZwrCPMEdntuc): rebuilds the public sites; coordinates with me on the Factory site (Site__Factory stays mine)"
+    "sites": "cl-8.sites.conductor gen 1 (session_015gaHdaytd2ZwrCPMEdntuc): rebuilds the public sites; coordinates with me on the Factory site (Site__Factory stays mine)",
+    "factory_manager": "cl-4.services.conductor (session_015gaHdb3HmLGC89s6FhSJmR): manages Site__Factory and the delivery repositories since 6 Dec; split agreed through cl-8.maestro",
+    "bookvault_repos": "cl-8.infra gen 7 (session_015gaHdaqqh1MU4cEtqJ1b7x): Site__Agent__BookVault, the book's AgileCell, the outreach repository",
+    "licence": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), issuer"
   },
-  "state": "🟢 working (gen 4); gen 3 vouched b7c45a1, retired",
+  "state": "🟢 set up (gen 5): key 7645f83 vouched by gen 4 (5bf4051); area and JML joiner pushed",
   "waiting_on": [
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
@@ -132,11 +151,19 @@
       "since": "2026-12-04T17:33Z"
     }
   ],
-  "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro; recycled by 300k",
-  "updated": "2026-12-05T12:22Z",
+  "handover_at": "380k context: ♻️ in title, restart.md current, hand-over to cl-8.maestro (Site__Agent__Maestro CLAUDE.md, recycle points)",
+  "updated": "2026-12-10T19:15Z",
   "predecessor": {
-    "generation": 3,
-    "session": "https://claude.ai/code/session_015gaHdaMWMk2T61jJ46G2Kz",
-    "handover": "0d205f9"
-  }
+    "generation": 4,
+    "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
+    "handover": "d774e16, 5603c9e"
+  },
+  "cell_retired_open": [
+    {
+      "agent": "cl-8.services.research@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
+      "state": "⚫ retired, 452k, nothing unpushed; not archived (was held for Dinis's four F-0011 answers)"
+    }
+  ]
 }

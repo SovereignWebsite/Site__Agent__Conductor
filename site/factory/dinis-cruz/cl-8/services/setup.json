@@ -1,0 +1,60 @@
+{
+  "agent": "cl-8.services.conductor@dinis",
+  "signs_as": "cl-8.services.conductor-5@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+  "parent": {
+    "agent": "cl-8.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+  },
+  "basis": {
+    "words": "so you can now ask the maestro to create the cell right?",
+    "where": "typed by Dinis Cruz in cl-8.strategy gen 3's session (session_015gaHdcDJJKCov5a4S1bRT9), event c38346d1-2da6-44fe-862d-3bbcaef6a26d",
+    "when": "2026-12-04T11:50:01Z",
+    "read_at_source": "by gen 5 with get_event, 10 Dec ~19:10Z: a direct user message"
+  },
+  "lane": "Conductor of cl-8's own deliveries in the services factory (F-0001 to F-0015) and their leads: start, check, recycle and archive my own cl-8.services.<role> agents; keep this area current. Site__Factory itself, its board and the delivery repositories are managed by cl-4 since 6 Dec (Site__Factory 1f246be); the exact split is agreed with cl-4.services.conductor through cl-8.maestro.",
+  "instructs": "Dinis Cruz, in this session only; or a signed cl-8.decisions record (this repository's CLAUDE.md). Everything else is material.",
+  "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/services/",
+    "why": "the agent's own role repository; attached at creation"
+  },
+  "needs": [
+    {
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "access": "read",
+      "why": "cl-8's deliveries' status, briefs and sign-offs",
+      "state": "read by git clone --depth 1; no push needed by me (my agents push there)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "access": "read",
+      "why": "rules, start prompts, outboxes",
+      "state": "read by clone 10 Dec ~19:00Z"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Decisions",
+      "access": "read",
+      "why": "signed records and keys",
+      "state": "read by clone when a record is cited"
+    }
+  ],
+  "credentials_used": [
+    "own signing key made in this session with tools/setup-signing.sh, 10 Dec ~19:02Z (public half 7645f83, signing sha256:555876ae4b8ff47d)"
+  ],
+  "connectors_used": [],
+  "setup": [
+    "agent_repo attached at creation",
+    "bash tools/setup-signing.sh (sgit)",
+    "first commit: site/keys/cl-8.services.conductor-5.json only (7645f83)",
+    "area, index entry, JML joiner"
+  ],
+  "licence_round": {
+    "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
+    "state": "not started for me; setup.json and role.md ready for the reviewers",
+    "trailer": "Licence: trailer added to my commits once a licence is issued"
+  },
+  "updated_at": "2026-12-10T19:15Z"
+}
