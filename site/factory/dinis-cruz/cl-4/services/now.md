@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **21:18 UTC, 10 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
+
 - **20:18 UTC, 10 Dec (date -u), wake:** no change; RC4 not vaulted. 19:51Z: pipeline confirmed the board.py hold (Site__Factory 0195877) and offered a fix (keep a board field when status.json lacks it); told it not to change board.py yet, fix put to Dinis.
 
 - **19:49 UTC, 10 Dec (date -u):** cl-4.maestro relayed cl-8.maestro's warning (Site__Agent__Maestro 5db9f2b): running Site__Factory gen/board.py now would blank F-0031's hand-set flag and phase_note. Told cl-4.services.pipeline not to run it until further word. Board-keeper split with cl-8 waits on Dinis in the maestro's session; no action here.
