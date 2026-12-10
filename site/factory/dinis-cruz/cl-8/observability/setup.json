@@ -3,7 +3,7 @@
   "agent": "cl-8.conductor.observability@dinis (cl-8.observability.conductor)",
   "generation": 8,
   "session": "https://claude.ai/code/session_015gaHde3YENTWuRnYtNdNM2",
-  "title": "🟣 ▶️ 🧭 cl-8.observability.conductor@dinis (gen 8)",
+  "title": "🟢 ⏳ 🧭 cl-8.observability.conductor@dinis (gen 8)",
   "parent": {
     "agent": "cl-8.maestro@dinis (gen 15; started me from its signed start prompt Site__Agent__Maestro e2444df, verified)",
     "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"
