@@ -19,21 +19,21 @@
       "gen": 4,
       "id": "session_015gaHdbu7APNtd5gNLgg298",
       "parent": "conductor gen 6, now gen 7",
-      "status": "idle since 5 Dec"
+      "status": "kept: it lands the 60-patch R38/R39 series after T1 (queue checked 16:32); idle, unpushed_work false"
     },
     {
       "agent": "cl-8.crm.vault-share@dinis",
       "gen": 4,
       "id": "session_015gaHdd3vGf4LfPafmcgrhr",
       "parent": "conductor gen 6, now gen 7",
-      "status": "idle since 5 Dec"
+      "status": "retired and archived 19:10 UTC by conductor gen 7 (cl-8.maestro yes 19:09; idle since 5 Dec, unpushed_work false; 2.21 USD); key stays recorded"
     },
     {
       "agent": "cl-8.crm.email@dinis",
       "gen": 3,
       "id": "session_015gaHdbqV8AZt1aL4eFHUZU",
       "parent": "conductor gen 6, now gen 7",
-      "status": "idle (💤) since 5 Dec"
+      "status": "retired and archived 19:10 UTC by conductor gen 7 (cl-8.maestro yes 19:09; idle since 5 Dec, unpushed_work false; 4.28 USD); key stays recorded"
     },
     {
       "agent": "cl-8.crm.blackhat-eu@dinis",
@@ -201,5 +201,5 @@
       "status": "created; start refused for an account limit; send it one message when slots free"
     }
   ],
-  "updated_at": "2026-12-10T19:08Z"
+  "updated_at": "2026-12-10T19:10Z"
 }
