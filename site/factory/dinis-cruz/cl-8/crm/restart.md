@@ -1,5 +1,13 @@
 # Restart: how a new session of cl-8.crm.conductor takes over
 
+## Gen 8 (10 Dec 2026, from 19:07 UTC): read this block first
+
+- Name cl-8.crm.conductor@dinis (gen 8), signs cl-8.conductor.crm-8@dinis, session_015gaHdaBBFcy8Wv26Aw3X6m; parent cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). Start prompt: Site__Agent__Maestro df32ae7. Key 1896352, vouched by gen 7 e3c9199; vaults resealed to me there.
+- Then read gen 7's hand-over below (it is the live state) and now.md top.
+- Recycle: ♻️ and hand-over at 380k unless Dinis is working in this session. ssh-keygen is missing here: verify signatures with an SSHSIG check in Node (the gpgsig over the commit object minus that header).
+
+---
+
 ## Hand-over from gen 7 (10 Dec 2026, 19:07 UTC, 608,934 tokens, 45.84 USD: ♻️)
 
 - Read: this block, now.md top (from 19:06 down to 15:06), sessions.json, licence-round.md, three-repositories.md, sealed/README.md, start-prompts/. Do not re-read the cl-2 history: the children did.

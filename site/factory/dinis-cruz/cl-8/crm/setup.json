@@ -1,6 +1,6 @@
 {
   "agent": "cl-8.crm.conductor@dinis",
-  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+  "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
   "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "access": "push",
@@ -43,8 +43,8 @@
   ],
   "status": "key 557b9a8; area and JML f16c653; cell repositories attached 18:52 UTC (Dinis's ask to look at the bugs)",
   "updated": "2026-12-03T18:53Z",
-  "signs_as": "cl-8.conductor.crm-7@dinis",
-  "generation": 7,
+  "signs_as": "cl-8.conductor.crm-8@dinis",
+  "generation": 8,
   "model_for_daily_agents": "the lighter model Dinis named: read with get_session (configured_model) of cl-8.licence-to-operate; never written here",
   "licence_round": {
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), started by cl-8.maestro gen 14 at 14:48 UTC 10 Dec",
@@ -52,10 +52,10 @@
     "lanes": "R1: Dinis's one-sentence yes to my lane, typed in this session"
   },
   "credentials_used": [
-    "own signing key made in this session (public half 28e30cf)",
-    "vault keys lw6wfak9 and iyrukqrv, resealed to me by cl-8.maestro gen 14 (Site__Agent__Maestro 6aa26c5), used only to reseal to children"
+    "own signing key made in this session (public half 1896352)",
+    "vault keys lw6wfak9 (full and read form) and iyrukqrv, resealed to me by gen 7 (e3c9199), opened only when a task needs them, to reseal to children"
   ],
-  "updated_at": "2026-12-10T19:07Z",
+  "updated_at": "2026-12-10T19:11Z",
   "model": {
     "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
     "last_read": "2026-12-10T15:16Z, default model"
@@ -93,15 +93,15 @@
   "vaults_held": [
     {
       "vault": "lw6wfak9",
-      "what": "Black Hat Europe (full: vault_key and read_key)",
-      "from": "cl-8.maestro gen 14, Site__Agent__Maestro 6aa26c5, 10 Dec ~15:08 UTC",
-      "to_me": "sha256:3a4b75e643260c4e"
+      "what": "Black Hat Europe (full: vault_key and read_key; and read form)",
+      "from": "cl-8.crm.conductor gen 7, e3c9199, 19:10 UTC 10 Dec",
+      "to_me": "sha256:6c02c1929d76c9b6"
     },
     {
       "vault": "iyrukqrv",
       "what": "design studios (account B) cell entry",
       "from": "same",
-      "to_me": "sha256:3a4b75e643260c4e"
+      "to_me": "sha256:6c02c1929d76c9b6"
     }
   ],
   "vaults_resealed": [
@@ -161,5 +161,7 @@
       "form": "read only",
       "to": "llm-dev gen 3 sha256:94941385f996b9de"
     }
-  ]
+  ],
+  "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
+  "key": "site/keys/cl-8.conductor.crm-8.json (1896352, vouched by gen 7 e3c9199)"
 }

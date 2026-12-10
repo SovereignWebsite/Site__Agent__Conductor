@@ -199,6 +199,16 @@
       "started_at": "2026-12-10T19:08Z",
       "prompt": "start-prompts/cl-8.crm.security.gen2.md (3889cea)",
       "status": "created; start refused for an account limit; send it one message when slots free"
+    },
+    {
+      "agent": "cl-8.crm.conductor@dinis",
+      "gen": 8,
+      "id": "session_015gaHdaBBFcy8Wv26Aw3X6m",
+      "parent": "cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
+      "started_at": "2026-12-10T19:07Z",
+      "model": "read from get_session",
+      "prompt": "Site__Agent__Maestro df32ae7",
+      "status": "running; key 1896352 vouched e3c9199"
     }
   ],
   "updated_at": "2026-12-10T19:09Z"
