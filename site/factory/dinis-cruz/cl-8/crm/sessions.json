@@ -12,7 +12,7 @@
       "agent": "cl-8.crm.conductor@dinis",
       "gen": 6,
       "id": "session_015gaHdcgpWoA5qS4UHkGAHT",
-      "status": "handing over to gen 7"
+      "status": "⚫, vouched d13e11d; cl-8.maestro archives"
     },
     {
       "agent": "cl-8.crm.keeper@dinis",
@@ -33,8 +33,68 @@
       "gen": 3,
       "id": "session_015gaHdbqV8AZt1aL4eFHUZU",
       "parent": "conductor gen 6, now gen 7",
-      "status": "idle (\ud83d\udca4) since 5 Dec"
+      "status": "idle (💤) since 5 Dec"
+    },
+    {
+      "agent": "cl-8.crm.blackhat-eu@dinis",
+      "gen": 1,
+      "id": "session_015gaHdd7nhGWd2Ub11t4N54",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:07Z",
+      "model": "lighter daily model, compacts",
+      "prompt": "start-prompts/cl-8.crm.blackhat-eu.md (79e6524)",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.ux@dinis",
+      "gen": 1,
+      "id": "session_015gaHdcP8dzbvnoFoNFM8EE",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:07Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.ux.md (79e6524)",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.llm-dev@dinis",
+      "gen": 1,
+      "id": "session_015gaHdaycG3HMGKV9kkMpvM",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:07Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.llm-dev.md (79e6524)",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.ios@dinis",
+      "gen": 1,
+      "id": "session_015gaHddMqnPVQsUs91NeEir",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:07Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.ios.md (79e6524)",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.security@dinis",
+      "gen": 1,
+      "id": "session_015gaHdeC6RnLKSKJmd7a61L",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:07Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.security.md (79e6524)",
+      "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.qa@dinis",
+      "gen": 1,
+      "id": "session_015gaHdc2J1nZnbk9zBLXrzi",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:07Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.qa.md (79e6524)",
+      "status": "onboarding"
     }
   ],
-  "updated_at": "2026-12-10T15:05Z"
+  "updated_at": "2026-12-10T15:08Z"
 }
