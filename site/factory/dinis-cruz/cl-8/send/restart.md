@@ -40,3 +40,14 @@ Read first: cell/README.md, cell/board.md, cell/members.json, cell/specs/2026-12
 5. cl-8.decisions is gen 10, session_015gaHdcP98sBPdLw9oCwboL. AWS cell (cl-8.aws.conductor gen 7) owns send-api-host-way and send-dns; I am copied and stay in item (5). cl-8.services.conductor is gen 4, session_015gaHdd5mtxvXC1CGCpZdk2 (told where the PKI path is: spec H4, A3).
 6. Not done: send-pki-exceptions quotes Dinis as reported by gen 2, not read at source (his ~00:17Z event in session_015gaHdehBtWCnuykqLcSiot).
 7. tools/check.sh fails only on site/index.html's missing Open Graph and Twitter tags (pre-existing, not ours).
+
+## Hand-over from gen 4 (2026-12-10 19:05Z, context ~548k)
+Read first: cell/README.md (two rules at the top: contact address; disclosure hold), cell/board.md, cell/members.json, then now.md from 2026-12-05 11:16Z.
+1. Hold over (maestro gen 14, session_015gaHddk5VTBshofoAQwwfw: ended 8 Dec 13:00Z). Maestro gens 9 to 14 changed during gen 4: check each new maestro's key (Site__Agent__Maestro site/keys/cl-8.maestro-gen<N>.json names its session).
+2. First job from maestro gen 14 (19:02Z 10 Dec): attach each Send agent to its existing repositories, three per agent (agent type, cell, project), per cl-8.infra gen 7's survey (Site__Agent__Factory 94de379, cl-8/survey/2026-12-10__agent-repositories.md). Repositories exist for Dev, QA, Synthetic-Users, Security, Design; the architect's is missing and is in infra's batch for Dinis. Not started by gen 4.
+3. Members (members.json): architect gen 1 session_015gaHddRZ28d4Yw1DTny74e, designer gen 1 session_015gaHdaaRVhScuJ3e4cqZ7w, dev gen 2 session_015gaHdaLmCvdUUK9v77CkEm (key 0f1bd6d), qa gen 2 session_015gaHdaCHyJe72L4edxSyiZ (key 4512775), security gen 1 session_015gaHdd4rKeL7u7q6oECoMi, synthetic gen 1 session_015gaHdcZRGPPKaPF78xRGbZ. All idle; all hold both rules in their role.md. Check gen 1 members' context before giving work.
+4. v0.1.2 candidate: patches 0001 to 0004 in dev/s9/v0.1.2/ on SGit-AI__Website__Send__API 1c9056b; rebuilt exactly by dev gen 2 (dev/restart.md has the checks), 59 of 59, gate passes; qa gen 2 53 of 54 (1 n/a). Nothing pushed to any SGit-AI repository.
+5. Disclosure hold (12:08Z 5 Dec): commit no new detail of unfixed live SG/Send weaknesses; findings by message only; decision with Dinis (sgsend-findings-disclosure). S-16 is done and its result is held by message with the maestro (relayed to Dinis via gen 13); ask the maestro, never write it here.
+6. Waiting on Dinis: the disclosure decision and S-16; spec v0.2 review; ten S-8 questions (Decisions 8ca947e; send-secret-who-creates launch-blocking); S-14 approval in dev gen 2's session; send-site-push.
+7. F-0015 (services, SG/Send go-to-market): fact check sent to cl-8.services.sgsend (session_015gaHdeJi3tqqGV7rbTKotz), applied at Site__Factory 6db2b81.
+8. tools/check.sh fails only on site/index.html's missing Open Graph and Twitter tags (pre-existing).

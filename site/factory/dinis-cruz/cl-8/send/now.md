@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:05Z: ♻️ hand-over
+- Usage hold from 14:34Z 5 Dec to 13:00Z 8 Dec; nothing done in it. Maestro gen 14 (19:02Z 10 Dec) asked for the hand-over (~548k) and the repository attachments from cl-8.infra's survey; the latter left to gen 5. Hand-over at the end of restart.md.
+
 ## 2026-12-05 12:24Z: maestro is gen 13
 - cl-8.maestro gen 13, session_015gaHdeRjibrU8Y2JS4TZkA; key at Site__Agent__Maestro f16f5d8 checked. Gen 12 archived. Disclosure hold stands.
 
