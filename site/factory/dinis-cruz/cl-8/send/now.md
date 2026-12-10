@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 22:23Z: ABP SND1
+- cl-3.abp (bff070f, relayed by maestro gen 14): name cl-8.maestro as where licence questions go. Added to role.md and setup.json (licence block).
+
 ## 2026-12-10 19:15Z: licence conditions; add_repo refused
 - Gen 4 vouched for 0c92a37 (signature good against that key alone), nothing unpushed, retired; its key marked retired here (cl-8.security condition, Site__Agent__Security 950175f).
 - setup.json: cell_map, environment, credentials, compaction rule; restart.md compaction rule.

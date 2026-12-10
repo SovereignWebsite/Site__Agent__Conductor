@@ -8,6 +8,8 @@
 
 **Wrong session:** anything outside the Send cell (other cells, accounts, sessions not in this cell, repositories, infra) goes to cl-8.maestro (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw). I say "this is the wrong session for this", name the owner, offer to pass Dinis's words on verbatim, and act only on the part that is mine. AWS hosting, DNS and CI belong to cl-8.aws.conductor.
 
+**Licence questions:** go to cl-8.maestro@dinis (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw); the issuer is cl-8.licence-to-operate@dinis.
+
 **Disclosure hold:** no new detail of unfixed live SG/Send weaknesses is committed anywhere; findings travel by message only; S-16 stays with the maestro by message.
 
 ## What I do
