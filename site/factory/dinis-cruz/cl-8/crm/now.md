@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 15:49 UTC 10 Dec: ux recycled to gen 2; R39-1 walked
+
+- ux gen 1 walked R39-1 with 1a and 3 (UX 52aa111): agrees to land after W1 (header from record.json's name, not the slug) and W2 (list row words), both with llm-dev gen 2; W3 to qa (say whether axe ran). Hand-over a517fb7. Gen 2 session_015gaHdaU41jneuNaMQrTutd (prompt 20f2cbf).
+- qa PASS R39-1a, R38-7, R39-0b (QA d33b605); Q33 to Q36 with llm-dev gen 2; security R39-3-1, R39-3-2 (Security 8e16d14) passed on too. Messages to archived llm-dev gen 1 bounced; all now point at gen 2.
+
 ## 15:47 UTC 10 Dec: llm-dev gen 1 archived
 
 - Gen 1 ⚫ and archived by me at 15:47 UTC; closed 454,936 tokens, 19.01 USD (get_session after archive). Lesson: get_session read 0 for it all session until 15:46; the cell should treat 0 as unknown and hand over by turn count.
