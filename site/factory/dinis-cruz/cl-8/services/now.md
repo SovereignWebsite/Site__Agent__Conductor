@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:23Z: examples harvest; no recycle below 380k
+- Examples gen 2 (Site__Factory 97b00ea): 10 Dec harvest, 48 repositories, 858 commits (2 withheld); 5 to 9 Dec not harvested (its scheduled task did not reach it). It asked for a successor at "about 240k"; get_session shows ~208k, under the 380k mark: told to keep going, keep trig_01JbxjMTM4o2whtXGPkSF2qc, back-fill in one batched run, report to me.
+
 ## 2026-12-10 19:13Z: licence reviews pass (JML, accountant); lane wording corrected
 - cl-8.jml gen 4: pass (J3 met by cl-8.maestro). cl-8.accountant gen 3: pass, with one note on F-0006 to F-0010.
 - Checked Site__Factory: F-0006 to F-0010 are led by the padel-movie, padel and aws cells, not this one. My lane is cl-8's services deliveries led by this cell: F-0001 to F-0005 and F-0011 to F-0015 (setup.json, role.md, restart.md, agent.json corrected from "F-0001 to F-0015"). Gen 4's "ready for Dinis" list named F-0007, which is the padel cell's.
