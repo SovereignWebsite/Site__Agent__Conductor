@@ -5,23 +5,23 @@
   "owner": "dinis-cruz",
   "project": "Cells monitoring (cl-8 side of estate observability)",
   "role": "Conductor of the cells-monitoring cell on account cl-8: sweeps the estate's dev runs and broken links, raises each to its owner, proposes the cell and a GitHub agent, and starts the cell's workers on a signed cl-8.decisions record or Dinis's word in this session. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
-  "started": "2026-12-05T11:07:49Z",
+  "session": "https://claude.ai/code/session_015gaHde3YENTWuRnYtNdNM2",
+  "started": "2026-12-10T22:26:31Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 9)",
-    "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
-    "basis": "signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "basis": "start prompt Site__Agent__Maestro site/factory/dinis-cruz/cl-8/starts/2026-12-10__observability.conductor-gen8.md (e2444df, signed by cl-8.maestro-gen15, verified)"
   },
   "reports_to": "cl-8.maestro@dinis (gen 15, https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA)",
   "works_alongside": "b.maestro's estate observability cell AgileCell__Observability__Estate (estate.b, reporter.b), and cl-8.observability@dinis (Site__Agent__Observability), per cl-8.decisions record 2026-12-04__estate-liaison",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.observability@dinis.json (live; a612f54)",
-    "fingerprint": "sha256:c3c80086a79d6053",
-    "signing_fingerprint": "sha256:b337c1e641601ea3",
+    "where": "site/keys/cl-8.conductor.observability@dinis.json (live; 5272155)",
+    "fingerprint": "sha256:6d6167227d2a2def",
+    "signing_fingerprint": "sha256:783beeb8551e5ab0",
     "superseded": "site/keys/cl-8.conductor.observability.json (gen 1, not live)",
-    "note": "Handed over by gen 6 in one commit signed by its key (verified); gen 6 retired e30be37."
+    "note": "Handed over by gen 7 in one commit signed by its key (verified); gen 7 retired in my first own commit."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -64,15 +64,25 @@
       ]
     }
   ],
-  "state": "active (gen 5)",
+  "state": "onboarding 🟣: key live, area updated; Licence to Operate re-checks pending (cl-8.security gen 6, cl-3.abp), then R1 from Dinis in this session",
   "waiting_on": [
     {
-      "what": "item 11: retire cl-8-factory-sovereignwebsite in SovereignWebsite__IaC team/keys.json and set cl-8.factory's ABP session to session_015gaHdc359FhQu6j1UGGfvJ, then his merge; blocks Site__Agent__GitHub, cl-8.github and the Actions collector",
-      "who": "Dinis (asked in gen 3's session ~11:31Z; cl-8.decisions gen 5 could not solve it)",
-      "since": "2026-12-04T11:28:57Z"
+      "what": "Licence re-check",
+      "who": "cl-8.security gen 6",
+      "since": "2026-12-10T22:24Z"
+    },
+    {
+      "what": "Licence re-check (via cl-8.maestro)",
+      "who": "cl-3.abp",
+      "since": "2026-12-10T22:24Z"
+    },
+    {
+      "what": "R1 licence yes; reporter runs 5 onwards (quote first)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-10T22:24Z"
     }
   ],
-  "updated": "2026-12-10T22:25:53Z",
+  "updated": "2026-12-10T22:31:00Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
@@ -113,6 +123,13 @@
   ],
   "previous_sessions": [
     {
+      "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+      "from": "2026-12-05T11:07:49Z",
+      "to": "2026-12-10T22:28:17Z",
+      "why": "recycled at about 330k (mark 380k); hand-over 5064c6f",
+      "key": "replaced by gen 8 in 5272155; retired file site/keys/retired/cl-8.conductor.observability-gen7.json"
+    },
+    {
       "session": "https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui",
       "from": "2026-12-04T05:48:52Z",
       "to": "2026-12-04T11:32:06Z",
@@ -134,7 +151,7 @@
       "key": "site/keys/cl-8.conductor.observability.json (sha256:22a7f964678b1044), superseded in 2dee952"
     }
   ],
-  "generation": 7,
+  "generation": 8,
   "name_in_titles": "cl-8.observability.conductor@dinis (gen N)",
   "setup": "setup.json (agent.setup/1, gen 7)"
 }

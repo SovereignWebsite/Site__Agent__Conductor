@@ -1,6 +1,9 @@
-# Restart: taking over cl-8.observability.conductor@dinis (gen 8; current gen 7)
+# Restart: taking over cl-8.observability.conductor@dinis (gen 9; current gen 8)
 
-## Gen 7 (current): read this block first
+## Gen 8 (current): read this block first
+cl-8.observability.conductor@dinis gen 8, session_015gaHde3YENTWuRnYtNdNM2, started 2026-12-10T22:26Z by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA) from its start prompt Site__Agent__Maestro e2444df (signature verified). Key: gen 7 replaced site/keys/cl-8.conductor.observability@dinis.json in 5272155 (signed by gen 7's key, verified); my signing sha256:783beeb8551e5ab0; gen 7 retired as site/keys/retired/cl-8.conductor.observability-gen7.json. Gen 7 ⚫, archived by cl-8.maestro. Cell, reporter cost gate, licence state and open items: "Hand-over from gen 7" below. A gen 9 takes the same key steps with gen 8 as the outgoing session (retired file -gen8.json). This container has no ssh-keygen: verify signatures with a small SSHSIG check (Python cryptography) against the key file before the commit.
+
+## Gen 7 (previous)
 cl-8.observability.conductor@dinis gen 7, session_015gaHdcj9ux5BmVNvygtJKR, started 2026-12-05T11:07Z by cl-8.maestro gen 9; key site/keys/cl-8.conductor.observability@dinis.json (a612f54, signing sha256:b337c1e641601ea3); gen 6 retired e30be37 and archived. Parent now cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). Cell: cl-8.observability gen 4 (session_015gaHdavm77kQ9CXGsQkLPW), cl-8.reporter gen 4 (session_015gaHdaCQfhTdAiDdQQpp3V; runs 3 and 4 pushed after cl-8.security gen 5's review). Setup: setup.json (agent.setup/1). Recycle at 380k. Licence to Operate round in progress (cl-8.licence-to-operate gen 1, session_015gaHddqLWG9CBjk4r8CuQU): conditions from JML (aa04c2d), accountant (4d53725), security (950175f) and ABP (Site__Agent__Maestro bff070f) answered in the commit after {t}; R1 is Dinis in this session.
 
 
