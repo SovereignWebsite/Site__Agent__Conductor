@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
     "basis": "start prompt Site__Agent__Maestro df32ae7 (site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen8.md), signed by cl-8.maestro-gen14, verified"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
+  "reports_to": "cl-8.maestro@dinis gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee, verified); started by gen 14",
   "works_alongside": "cl-4.conductor.crm (site/factory/dinis-cruz/cl-4/conductor.crm/)",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen8.md",
@@ -73,7 +73,7 @@
     }
   ],
   "state": "gen 8 active since 19:07 UTC 10 Dec; gen 7 vouched, ⚫ pending (cl-8.maestro gen 14 archives)",
-  "updated": "2026-12-10T19:17Z",
+  "updated": "2026-12-10T22:25Z",
   "asks": [
     {
       "ask": "the two open items on Site__Tool__CRM: PR #2 (Open button on create's \"Where it lives\" does nothing; one-line fix, 285 tests pass) and PR #1 (g.maestro's key, team area and answers; the key wants Dinis's merge)",
@@ -233,5 +233,5 @@
     "1geidrz3": "CRM iOS patches, with cl-1.ios.crm on account A; not sealed to cl-8"
   },
   "planned": [],
-  "updated_at": "2026-12-10T19:17Z"
+  "updated_at": "2026-12-10T22:25Z"
 }

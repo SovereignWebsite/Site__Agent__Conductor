@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 22:25 UTC 10 Dec: parent is cl-8.maestro gen 15
+
+- cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA): key 5dc21ee checked (file alone, signed by it, names its session); gen 14 sealed its vault to gen 15 (a4afd99, signed by gen 14). Gen 14 archived. ABP CRM1 and CRM2 fixed (5349dfa); CRM3 (Dinis's lane sentence here) open.
+
 ## 22:20 UTC 10 Dec: read-key write test passed
 
 - cl-8.maestro: cl-8.security gen 6 ran the throwaway-vault test on Dinis's word in its session (Site__Agent__Security 7b4409c, security/tests/read-key-write-test.json): a read-only clone works, commit and push are refused, the read key cannot be turned into the write key. Read-key holders cannot write. Security's condition 4 on gen 7 and (b) on me are closed. Vault deleted, rule 8 cleanup done.

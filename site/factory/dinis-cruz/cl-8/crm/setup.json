@@ -55,7 +55,7 @@
     "own signing key made in this session (public half 1896352)",
     "vault keys lw6wfak9 (full and read form) and iyrukqrv sealed to me by gen 7 (e3c9199): not opened by gen 8"
   ],
-  "updated_at": "2026-12-10T19:18Z",
+  "updated_at": "2026-12-10T22:25Z",
   "model": {
     "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
     "last_read": "2026-12-10T19:16Z, read from get_session (gen 8), default model"
@@ -166,14 +166,14 @@
       "to": "llm-dev gen 3 sha256:94941385f996b9de"
     }
   ],
-  "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
+  "parent": "cl-8.maestro@dinis gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee, verified); started by gen 14",
   "key": "site/keys/cl-8.conductor.crm-8.json (1896352, vouched by gen 7 e3c9199)",
   "secrets_incidents_note": "gen 8: none. Gen 7: one over-grant at 15:13 (full lw6wfak9 to llm-dev g1 and ontologist), withdrawn 15:14; llm-dev g1 opened it; cl-8.maestro ruled no rotation (Maestro 7679e01). Blackhat-eu's sgit clone log held the read key in its scratchpad (deleted; no rotation). Key policy rule 8 cleanups done by all five who opened a key.",
   "vaults_resealed_gen8": "none yet",
   "lane": {
     "what": "Conductor of the cl-8 CRM cell: starts, recycles and archives its agents, reseals vault keys to them, sets the order and brings back status and links; does not do the agents' work",
     "nearest_owners": {
-      "parent": "cl-8.maestro@dinis",
+      "parent": "cl-8.maestro@dinis (gen 15)",
       "security": "cl-8.security@dinis",
       "jml": "cl-8.jml@dinis",
       "spend": "cl-8.accountant@dinis",
