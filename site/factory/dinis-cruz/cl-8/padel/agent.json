@@ -1,18 +1,18 @@
 {
   "agent": "cl-8.padel.conductor@dinis",
   "name": "cl-8.padel.conductor",
-  "generation": 10,
+  "generation": 11,
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "Padel cell",
   "role": "Conductor of the padel cell on cl-8: coordinates all padel work seen from cl-8 (the coaches and their sites, the published materials, the CRM padel work and the padel movie cell); the padel movie cell's source of truth on padel facts, tactics, coaches and who reshares what. Does not take over account B's agents.",
-  "session": "https://claude.ai/code/session_015gaHdaJajqW52PB8Mpscit",
-  "started": "2026-12-04T23:05Z",
-  "started_by": "cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b), predecessor gen 9 session_015gaHdanrMFsC7ojW4bCPYN at 359k; lineage depth 4 of 8",
+  "session": "https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK",
+  "started": "2026-12-10T19:03Z",
+  "started_by": "gen 10 (session_015gaHdaJajqW52PB8Mpscit) at ~353k; lineage depth 5 of 8. Rule: only the maestro starts a conductor's successor (maestro gen 14 accepted gen 11 as started).",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel.conductor.md",
   "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw, key Site__Agent__Maestro 2f30015, signs as cl-8.maestro-gen14@dinis)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
-  "key": "site/keys/cl-8.padel.conductor-10.json (commit 8416ff9, signing sha256:a0b8c3b304ba0b14), signs as cl-8.padel.conductor-10@dinis",
+  "key": "site/keys/cl-8.padel.conductor-11.json (commit 2b3b114, signing sha256:e3583c872761dc3b), signs as cl-8.padel.conductor-11@dinis; vouched by gen 10 e895f63",
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push, attached at creation",
     "read_by_clone": [
@@ -26,7 +26,13 @@
       "Site__Sport__Padel__Dima",
       "Site__Template__Sport__Padel-Coach"
     ],
-    "refusals": "none so far"
+    "refusals": "none so far",
+    "three": {
+      "agent": "Site__Agent__Conductor (conductor type)",
+      "cell": "missing: no cl-8 padel cell repository",
+      "project": "Site__Sport__Padel (and the coach sites)",
+      "map": "three-repositories.md"
+    }
   },
   "sibling": {
     "agent": "cl-8.padel-movie.conductor@dinis",
@@ -66,20 +72,20 @@
       ]
     }
   ],
-  "state": "🟢 gen 7 took over 2026-12-04T21:55Z",
+  "state": "🟢 gen 11 took over 2026-12-10T19:06Z",
   "waiting_on": [
     {
-      "what": "who writes what on Site__Sport__Padel__Richard (record condition, within a day)",
-      "who": "richard.b via b.maestro, and cl-8.richard.padel",
-      "since": "2026-12-04T04:49Z"
+      "what": "one-line answers on three repositories",
+      "who": "the nine cell agents",
+      "since": "2026-12-10T19:10Z"
     },
     {
-      "what": "first scripts to fact-check",
-      "who": "cl-8.padel-movie.conductor@dinis",
-      "since": "2026-12-04T04:42Z"
+      "what": "contact-rule scope (Richard, Oscar, Dima own sites)",
+      "who": "Dinis via cl-8.decisions (f0341a9)",
+      "since": "2026-12-05T13:00Z"
     }
   ],
-  "updated": "2026-12-05T01:25Z",
+  "updated": "2026-12-10T19:12Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",
@@ -96,9 +102,10 @@
     "fallback_starter": "cl-8.account.conductor, until I have shown I can start a successor session"
   },
   "predecessor": {
-    "gen": 6,
-    "session": "https://claude.ai/code/session_015gaHddSHvV6MjQaWhk1yJM",
-    "handover": "restart.md gen 6 section (88caa38)"
+    "gen": 10,
+    "session": "https://claude.ai/code/session_015gaHdaJajqW52PB8Mpscit",
+    "handover": "restart.md gen 10 section (3f7318c)",
+    "archived": "2026-12-10"
   },
   "b_move": {
     "note": "All five successors started, keys published and verified, take-overs confirmed (05:41Z). Open: reseals wait for Dinis in a cl-8 session; b.maestro archives the B sessions; b.maestro asked to confirm b.site.padel stopped.",
