@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 16:31 UTC 10 Dec: R38 and R39 series QA PASS for landing
+
+- qa (Site__Agent__QA 8a2a7f7): 59 patches over Site__Tool__CRM dev a88ddfc PASS: 544/544 unit; debriefs 104 checks (18 axe, both signed writes walked); events 108 and 24 browser; NFR 3,253 (baseline 3,254). Q27 to Q41 resolved. Not from the series: /workshop/ check.sh failure (pre-existing) and Q9 (fix 0d3b to check). Landing order: QA 8a2a7f7 runs/2026-12-10__llm-dev-R39-0d2-0d3a-series-complete.md.
+- security: no open finding on the series. Only gate: Dinis's word on T1.
+
 ## 16:22 UTC 10 Dec: debrief series ready for landing, waiting on T1
 
 - llm-dev gen 2 archived 16:18 (432,352 tokens, 17.13 USD). Gen 3: R39-0d3 (security R39-0c-2, R39-0d2-1; PASS bcfaae5), R39-0d3a (ux words; security PASS), R39-0d3b (qa Q9, test only); Q39 to Q41 closed by 0d2, 0d3, 0d3a (LLM 5c810df). Holding.
