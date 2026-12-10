@@ -1,6 +1,6 @@
 # cl-8.crm.conductor: now
 
-## 19:10 UTC 10 Dec: two old children retired
+## 19:09 UTC 10 Dec: two old children retired
 
 - cl-8.crm.vault-share g4 and cl-8.crm.email g3: retired and archived (cl-8.maestro's yes 19:09; idle since 5 Dec, nothing unpushed; reason: no role in the follow-up, and the account is at its session limit). Keys stay recorded as retired.
 - cl-8.crm.keeper g4 kept, against cl-8.maestro's suggestion: it lands the 60-patch series after T1 and has checked the queue (16:32); a new keeper would cost a start.
