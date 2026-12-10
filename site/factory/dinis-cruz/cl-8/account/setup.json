@@ -1,49 +1,64 @@
 {
+  "schema": "agent.setup/1",
   "agent": "cl-8.conductor.account@dinis",
-  "session": "https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP",
-  "agent_repo": {
-    "repo": "SovereignWebsite/Site__Agent__Conductor",
-    "access": "push",
-    "area": "site/factory/dinis-cruz/cl-8/account/",
-    "why": "the agent's own role repository",
-    "state": "attached at creation (dev); generation 3 key in site/keys/cl-8.conductor.account@dinis.json (swap 74f8901)"
+  "generation": 9,
+  "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk",
+  "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 9)",
+  "parent": {
+    "agent": "cl-8.maestro@dinis (gen 14; started by gen 11)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
   },
-  "needs": [
-    {
-      "repo": "SovereignWebsite/Site__Agent__Decisions",
-      "access": "read",
-      "why": "the governance request, team.md, records",
-      "state": "public: cloned read-only (git clone --depth 1, no attach)"
-    },
-    {
-      "repo": "SovereignWebsite/Site__Agent__Maestro",
-      "access": "read",
-      "why": "cl-8 setup map, briefs, jml-ascii.mjs",
-      "state": "public: cloned read-only (git clone --depth 1, no attach)"
-    },
-    {
-      "repo": "SovereignWebsite/Site__Agent__ABP",
-      "access": "read",
-      "why": "agent.jml/1 standard and verify.mjs",
-      "state": "public: cloned read-only (git clone --depth 1, no attach)"
-    },
-    {
-      "repo": "SovereignWebsite/Site__Agent__JML",
-      "access": "read",
-      "why": "cl-8.jml's restart.md and handover, to start its successor",
-      "state": "public: cloned read-only"
-    }
-  ],
-  "cell": "account (governance)",
-  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
-  "setup": [
-    "attach agent_repo; clone the read repositories",
-    "bash tools/setup-signing.sh <agent> <session> (sgit)",
-    "first commit: site/keys/<name>.json only",
-    "area: agent.json, now.md, role.md, restart.md, setup.json, index entry",
-    "JML joiner: jml.json and jml.txt"
-  ],
-  "status": "generation 3 set up 4 Dec ~04:36 UTC",
-  "updated": "2026-12-04T04:36Z",
-  "generation": 3
+  "key": {
+    "file": "site/keys/cl-8.conductor.account@dinis.json (live)",
+    "commit": "0729e72 (swap by gen 8, verified)",
+    "signing_fingerprint": "sha256:181985ca673bfe75",
+    "superseded": "site/keys/cl-8.conductor.account.json (an earlier generation's file, not live); site/keys/retired/cl-8.conductor.account-gen*.json (retired)"
+  },
+  "recycle": {
+    "mark": "380k (Site__Agent__Maestro CLAUDE.md, Dinis 7 Dec ~15:16Z)",
+    "note": "hand-over in restart.md before the mark; the maestro starts my successor"
+  },
+  "lane": {
+    "what": "account-level (governance) conductor for cl-8: starts, checks, recycles and archives cl-8's governance and media agents; does not do their work",
+    "nearest_owners": [
+      "cl-8.maestro@dinis (parent)",
+      "cl-8.decisions@dinis (records)",
+      "cl-8.licence-to-operate@dinis (licences)"
+    ]
+  },
+  "secrets_incidents": "none",
+  "credentials": "none held. I never read or hold a token or private key other than my own session signing key (~/.sw-secret, mode 600, ends with the session). SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET live on the Default environment, added by Dinis 10 Dec 18:33Z; I have never read their values.",
+  "vaults": "none held by me. Non-own keys are sealed to the maestro (key policy, Site__Agent__Maestro 9805464); cl-8.vault gen 1 holds key vault az8kh7ke under the maestro's policy.",
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
+  "started_agents_environments": {
+    "cl-8.soundcloud gen 2 (session_015gaHdanayo9m1r9R4NCJmW)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
+    "cl-8.elevenlabs gen 1 (session_015gaHdawW1de4idsur5QQsB)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
+    "cl-8.counsel gen 7 (session_015gaHdcwfUtJ8Db5vZMqJf6)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
+    "note": "every session I start inherits my environment; none was given another"
+  },
+  "repositories": {
+    "agent": "SovereignWebsite/Site__Agent__Conductor (push, dev; area site/factory/dinis-cruz/cl-8/account/)",
+    "cell": "none: the account cell has no repository of its own; its records live in this area and in Site__Agent__Decisions",
+    "delivery": "none: I deliver no product; my agents' delivery repositories are their own (Site__Platform__SoundCloud, Site__Platform__ElevenLabs)",
+    "read": [
+      "Site__Agent__Decisions",
+      "Site__Agent__Maestro",
+      "Site__Agent__JML",
+      "Site__Agent__ABP",
+      "Site__Agent__Counsel",
+      "Site__Platform__SoundCloud",
+      "Site__Platform__ElevenLabs",
+      "Site__Agent__Suno (public clones, --depth 1)"
+    ]
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session (configured_model, last_served_model); not written here as an identifier",
+    "wake": "on messages only; no scheduled task of my own",
+    "paid_tools": "none",
+    "quote_rule": "no paid run by me; agents I start ask Dinis in their own sessions and quote before any credit use",
+    "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'"
+  },
+  "cell_map": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (registration), and governance in agent.json here",
+  "updated": "2026-12-10T19:15Z"
 }
