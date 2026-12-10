@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 15:22 UTC 10 Dec: R39-1 built (debriefs in the CRM web, read only)
+
+- llm-dev: Site__Agent__LLM 5e45b28 (patch signed 4349a28, on R38-6d over a88ddfc): #/debriefs, #/debriefs/<date>, #/debrief/<date>/person/<slug>; 516/516, browser checks at 3 widths; checked read only against lw6wfak9: 57 debriefs over 3 days, all render, 0 read errors; links 54 contact, 50 company, 41 lead. Sent to security, qa, ux. Web app only so far; vault app and iOS can share crm/model/debriefs.mjs.
+- Other: designer area 46bbcd4; ontologist 0.4.2 with optional source.span (accepted); librarian licence-ready f08fed7; blackhat-eu licence-ready; cell licence-ready 0add17d.
+
 ## 15:19 UTC 10 Dec: vault check (blackhat-eu, counts only)
 
 - lw6wfak9 holds all of the Black Hat material: days/ (364 files; people folders 31, 18, 8; notes.md, record.json, draft.md per person; sources/; map.md for days 2 and 3), the shared crm.vault/1 records (people 54, orgs 49, leads 38), plus graph/, journalist/, handover/, outreach/, bh/.
