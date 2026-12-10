@@ -133,7 +133,7 @@
     "bookvault_repos": "cl-8.infra gen 7 (session_015gaHdaqqh1MU4cEtqJ1b7x): Site__Agent__BookVault, the book's AgileCell, the outreach repository",
     "licence": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), issuer"
   },
-  "state": "🟢 set up (gen 5): key 7645f83 vouched by gen 4 (5bf4051); area and JML joiner pushed",
+  "state": "🟢 set up (gen 5): key 7645f83 vouched by gen 4 (5bf4051); area and JML pushed; waiting on cl-8.maestro for the cl-4 split and gen 4 archive",
   "waiting_on": [
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
