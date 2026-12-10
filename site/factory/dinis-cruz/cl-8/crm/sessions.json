@@ -63,7 +63,7 @@
       "started_at": "2026-12-10T15:07Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.llm-dev.md (79e6524)",
-      "status": "onboarding"
+      "status": "♻️ recycling to gen 2"
     },
     {
       "agent": "cl-8.crm.ios@dinis",
@@ -160,7 +160,17 @@
       "prompt": "start-prompts/cl-8.crm.cell.md (a115d2b)",
       "basis": "Dinis in my session ~15:09 UTC 10 Dec",
       "status": "onboarding"
+    },
+    {
+      "agent": "cl-8.crm.llm-dev@dinis",
+      "gen": 2,
+      "id": "session_015gaHdbi9cJrnoUcsbn5Ca3",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T15:39Z",
+      "model": "default",
+      "prompt": "start-prompts/cl-8.crm.llm-dev.gen2.md (bf3106e)",
+      "status": "onboarding"
     }
   ],
-  "updated_at": "2026-12-10T15:12Z"
+  "updated_at": "2026-12-10T15:39Z"
 }

@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 15:39 UTC 10 Dec: llm-dev recycled to gen 2; R39-1 qa PASS; R39-2 built
+
+- qa PASS R39-1 (QA f6b2dd4), Q29 to Q32 low; crm.mjs 3,263 lines vs baseline 3,253: notes reader to move into crm/model/debriefs.mjs, no baseline raise.
+- llm-dev gen 1 built R39-2 (3758174: day page, map section, company debriefs; 525/525; 63 pages render) and sent the signing note (ca9e736); security agreed R39-0c with C1 to C6 (a05c486). Gen 1 built R39-1 to R39-2 in ~30 minutes with context unreadable: recycled. Gen 2 session_015gaHdbi9cJrnoUcsbn5Ca3 (prompt bf3106e): key swap signed by gen 1, then R39-0c with the fixes.
+- Designer licence-ready (a6b87fa; key file agent field fixed 040270d, verified). All 12 children licence-ready.
+
 ## 15:34 UTC 10 Dec: stack state
 
 - llm-dev stack (not landed): R38 order (qa PASS 9db8afb), R38-7 Q27/Q28 fix (35851f3; security PASS 70fac25), R39-1 debriefs (5e45b28; security PASS de538d3; qa running), R39-1a (517/517), R39-0b added/research read only (5a615c1; security PASS with one low fix 006f907). Landing waits on T1 (Dinis's word) and qa/ux.
