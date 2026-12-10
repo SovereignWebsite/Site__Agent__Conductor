@@ -2,9 +2,28 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:10Z: licence conditions fixed
+- Reviews (all "conditions"): JML Site__Agent__JML aa04c2d; Security Site__Agent__Security 427d203; Accountant Site__Agent__Accountant 4d53725.
+- Fixed here: setup.json key, title, recycle (J1); restart.md gen 5 top block right under the title (J2); cost line (J4, accountant 1); budget owner, wake, paid_tools (accountant 2); environment id and credential names, names only (security 1); cost table below (accountant 3).
+- Not mine: J3 sessions.json (cl-8.maestro); security 2, gen 4's key file still "active": asked cl-8.maestro for its word to mark it retired (never deleted, never replaced).
+
+### Cost per delivery (F-0001 to F-0015), as on record 10 Dec 19:10Z
+Lead session cost is the current generation's cost_usd from get_session (~19:05Z); earlier generations, the critic, pipeline and conductors are not counted.
+- F-0001 (Factory site): site gen 1 session 32.73 USD; paid tools none on record.
+- F-0002: infographic gen 1 session 12.82 USD; OpenRouter images 1.6056 USD (now.md 16:30Z 5 Dec; 0.5078 of it run without a quote).
+- F-0003: 8.96 USD per delivery, make and check (cl-8.account.conductor, 13:28Z 4 Dec, via accountant gen 3); research gen 4 session 1.85 USD.
+- F-0004: Suno 10 credits (1 generation, 2 takes, at Dinis's yes; now.md 22:30Z 4 Dec); examples gen 2 session 4.32 USD, shared with F-0005.
+- F-0005: see F-0004 (examples gen 2); paid tools none on record.
+- F-0006 to F-0010: not counted (no record in this area).
+- F-0011: research gen 2 session 31.43 USD; ChatGPT pass not run.
+- F-0012: bookvault gen 1 session 11.85 USD; book order not placed (quote with Dinis).
+- F-0013: audiogenius gen 1 session 8.66 USD; Suno 10 credits; ElevenLabs via cl-8.higgsfield 904.32 credits (0.16 USD).
+- F-0014: visualisation gen 2 session 18.83 USD; voice quote ~0.29 USD not run.
+- F-0015: sgsend gen 1 session 16.72 USD; demo 0 credits.
+
 ## 2026-12-10 19:06Z: licence pre-work
 - Issuer gen 1: it issues, the four reviewers review (cl-8.jml gen 4, cl-8.security gen 6, cl-8.accountant gen 3, ABP via cl-8.maestro to cl-3.abp), once cl-8.maestro lists me. setup.json now has budget, repositories by kind, cell_map, scope, secrets_incidents (none); restart.md has a top block with the compaction rule.
-- Cost line: get_session at 19:05Z reports 0 used tokens and no cost field for this session yet; pushes today: 7 to Site__Agent__Conductor dev.
+- Cost line (corrected 19:10Z): get_session at 19:08Z: 3.68 USD, 209,148 context tokens, 30,387 output; my earlier "0" was read before get_session reported usage. Pushes today: 9 to Site__Agent__Conductor dev.
 - R1 still open: Dinis's yes to my lane, typed in this session.
 
 ## 2026-12-10 19:05Z: maestro answers; licence asked

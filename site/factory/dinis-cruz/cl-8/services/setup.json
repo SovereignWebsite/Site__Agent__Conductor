@@ -56,14 +56,25 @@
     "state": "asked 19:04Z; issuer waits for cl-8.maestro to list me, then asks cl-8.jml gen 4, cl-8.security gen 6, cl-8.accountant gen 3 and ABP (via cl-8.maestro to cl-3.abp)",
     "trailer": "Licence: trailer on my commits once issued"
   },
-  "updated_at": "2026-12-10T19:06Z",
+  "updated_at": "2026-12-10T19:10Z",
   "schema": "agent.setup/1",
   "budget": {
     "model": "read from get_session (configured_model) of this session; never written here",
     "recycle_at": "380k context (♻️ and hand-over in restart.md); not while Dinis is actively working in this session",
     "paid_runs": "none without a quote and Dinis's yes or a signed record; none run by me",
-    "usage_2026_12_10T19_05Z": "get_session reports context_usage.used_tokens 0 and no usage/cost field for this session yet; recorded at each wake once it does",
-    "lineage": "depth 6 of 8: I can start my agents' successors (depth 7)"
+    "lineage": "depth 6 of 8: I can start my agents' successors (depth 7)",
+    "owner": "Dinis Cruz",
+    "wake": "messages only (send_message from my parent, cell agents, reviewers, or Dinis in this session); no scheduled tasks; batch work per wake (a cold wake costs about 1.7 USD, accountant gen 3)",
+    "paid_tools": "none used by me. Paid tools in my cell (OpenRouter images, Suno, Higgsfield/ElevenLabs, book orders) run only on a quote and Dinis's yes or a signed record, by the agent that owns the tool",
+    "usage": {
+      "at": "2026-12-10T19:08Z",
+      "source": "get_session of this session",
+      "cost_usd": 3.68,
+      "context_tokens": 209148,
+      "output_tokens": 30387,
+      "cache_read_tokens": 7788929,
+      "note": "my 19:05Z line said 0: get_session had not yet reported usage then; corrected"
+    }
   },
   "repositories_by_kind": {
     "agent_type": [
@@ -135,5 +146,31 @@
   "secrets_note": "None in gen 5. My signing key's private half is in ~/.sw-secret and ~/.sg-send (mode 600), never printed, read or committed.",
   "lane_confirmation_R1": {
     "state": "not yet: needs Dinis's one-sentence yes to this lane, typed in this session"
+  },
+  "key": {
+    "file": "site/keys/cl-8.services.conductor-5.json",
+    "commit": "7645f83",
+    "signing_fingerprint": "sha256:555876ae4b8ff47d",
+    "vouched": "gen 4, 5bf4051"
+  },
+  "title": "🟢 ⏳ 🧭 cl-8.services.conductor@dinis (gen 5)",
+  "recycle": {
+    "mark": "380k context",
+    "how": "♻️ in title, hand-over in restart.md top block, successor started by cl-8.maestro",
+    "exception": "not while Dinis is actively working in this session (compact and reload instead)"
+  },
+  "environment": {
+    "id": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "name": "Default (personal)",
+    "network": "unrestricted",
+    "read_at": "get_environment 2026-12-10T19:08Z",
+    "credential_names": [
+      "OPEN_ROUTER_KEY",
+      "SG_SEND_ACCESS_TOKEN",
+      "SOUND_CLOUD_CLIENT_ID",
+      "SOUND_CLOUD_CLIENT_SECRET"
+    ],
+    "network_secrets": [],
+    "what_i_use": "none of them (names only; values never read or printed). My only credential is my own signing key in ~/.sw-secret and ~/.sg-send (mode 600)."
   }
 }
