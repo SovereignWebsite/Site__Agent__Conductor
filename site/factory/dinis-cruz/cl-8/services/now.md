@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 22:23Z: ABP conditions fixed
+- ABP review by cl-3.abp gen 7 (Site__Agent__Maestro bff070f, account-c/licence/abp/cl-8/cl-8.services.conductor.json): conditions SRV1, SRV2. Fixed in role.md: Wrong session names cl-8.maestro for licence questions (SRV1); Never gains outreach to any real person or organisation and publishing, each without Dinis's yes in this session (SRV2). Stale cl-8.factory and "every repository I create is public" lines replaced (guidance). Its note that 7645f83 is not signed by gen 4's key is right: gen 4 vouched by its own signed commit 5bf4051, the usual route.
+- SRV1 also asks the start prompt to say the same: that is cl-8.maestro's file.
+
 ## 2026-12-10 19:30Z: examples back-fill done
 - Examples gen 2, Site__Factory 637cb8d: 5 to 9 Dec at level 1 (160 repositories; 1636, 734, 2312, 2094, 1339 commits); 27 day pages, check.mjs ok; withholding as before (padel coach repositories withheld). Next harvest 11 Dec 19:17Z.
 - A coach's full name appears in 7 to 9 Dec commit subjects (F-0028, cl-2's padel delivery). I read requests/F-0028/consent.md at 637cb8d: Dinis's words quoted at source (cl-2.services.padel gen 1's session, 7 Dec ~19:06Z) cover the full name; recorded by cl-2.services.padel. Not repeated in this area.
