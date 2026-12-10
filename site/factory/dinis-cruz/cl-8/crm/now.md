@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 16:01 UTC 10 Dec: security clear on the whole stack
+
+- security (3781768): R38-7 and R39-1 to R39-0c (order R39-1, 1a, R38-7, 0b, 2, 3, 3a, 3b, 0c on the R38 stack over a88ddfc) have no open finding; 536/536; ready for the keeper once T1 lands.
+- ux gen 2 checked W1 and W2 in R39-3b; sent A1 to A7 words for 0c. qa: R39-2 and R39-3 PASS (192f228); Q37 (medium, gates landing) and Q38 with llm-dev; 3b and 0c with qa.
+- Gate to Dinis: T1 only (plus qa on 3b, 0c and Q37's fix).
+
 ## 15:57 UTC 10 Dec: R39-0c PASS; 0d plan agreed
 
 - llm-dev gen 2: R39-3a and R39-0c built (LLM 4f37ec9; 535/535; crm.mjs 3,253); security PASS (a1370a1): R39-1 to R39-0c ship together once T1 lands (R39-0c-1 depends on T1: TRUSTED keys vouch for additions). R39-0d plan agreed (Security 97a2661); build after W1 and W2 (asked whether done).
