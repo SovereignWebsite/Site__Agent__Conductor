@@ -2,7 +2,7 @@
 
 Newest first. Times UTC.
 
-## 2026-12-10 19:15Z: gen 5 onboarding
+## 2026-12-10 19:03Z: gen 5 onboarding (clock times from date -u)
 - Started by cl-8.maestro gen 14 on Site__Agent__Maestro 3b2d1b0; its signature verifies against site/keys/cl-8.maestro-gen14.json (checked in Python, sshsig, as ssh-keygen was absent at first). Title: 🟣 ▶️ 🧭 cl-8.services.conductor@dinis (gen 5).
 - Key published alone: 7645f83 (site/keys/cl-8.services.conductor-5.json, signing sha256:555876ae4b8ff47d); verifies against that key alone. Gen 4 vouched it (5bf4051, nothing unpushed); cl-8.maestro told, to archive gen 4.
 - Read at source: Dinis's F-0012 sign-off (event 4fa74549, 18:52:10Z, bookvault gen 1's session) and the cell's founding ask (event c38346d1, 4 Dec 11:50:01Z): both direct user messages.

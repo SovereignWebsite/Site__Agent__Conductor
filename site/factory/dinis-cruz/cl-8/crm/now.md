@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 19:04 UTC 10 Dec: three repositories per agent
+
+- cl-8.maestro (19:02) relayed cl-8.infra gen 7's survey (Factory 94de379): Dinis's rule, three repositories per agent (agent type, cell, project; 10 Dec 15:29:52Z, event c8eefa9f, cl-8.jml's session). Map: three-repositories.md (0b603e3). Cells that exist and fit: AgileCell__Tool__CRM and AgileCell__Event__BlackHat-EU-2026, both led from other accounts; cl-8.crm.cell drafts our member additions; push waits for cl-8.maestro. Each child asked to record its three and attach what it reads.
+- Told cl-8.maestro llm-dev gen 3 is idle by design, not stale.
+
 ## 16:32 UTC 10 Dec: llm-dev gen 3 idle at hand-over
 
 - Gen 3: 212,691 tokens, 4.67 USD (get_session works for it); nothing open from any reviewer; hand-over LLM f972d10; idle. Gen 4 starts only with T1 and R39-0e. llm-dev total so far ~40.8 USD (19.01 + 17.13 + 4.67).
