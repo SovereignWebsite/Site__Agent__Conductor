@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **19:49 UTC, 10 Dec (date -u):** cl-4.maestro relayed cl-8.maestro's warning (Site__Agent__Maestro 5db9f2b): running Site__Factory gen/board.py now would blank F-0031's hand-set flag and phase_note. Told cl-4.services.pipeline not to run it until further word. Board-keeper split with cl-8 waits on Dinis in the maestro's session; no action here.
+
 - **19:18 UTC, 10 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
 
 - **18:18 UTC, 10 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
