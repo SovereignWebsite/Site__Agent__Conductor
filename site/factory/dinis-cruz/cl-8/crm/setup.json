@@ -55,7 +55,7 @@
     "own signing key made in this session (public half 28e30cf)",
     "vault keys lw6wfak9 and iyrukqrv, resealed to me by cl-8.maestro gen 14 (Site__Agent__Maestro 6aa26c5), used only to reseal to children"
   ],
-  "updated_at": "2026-12-10T19:09Z",
+  "updated_at": "2026-12-10T19:07Z",
   "model": {
     "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
     "last_read": "2026-12-10T15:16Z, default model"
