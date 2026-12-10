@@ -101,12 +101,18 @@
       "agent": "cl-1.services.catalog@dinis gen 1",
       "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
       "state": "started 2026-12-09T16:31Z; licence round to come"
+    },
+    {
+      "agent": "cl-1.services.refund-desk@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
+      "state": "started 2026-12-10T20:21Z"
     }
   ],
-  "updated_at": "2026-12-09T16:50Z",
+  "updated_at": "2026-12-10T20:21Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
-    "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)"
+    "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",
+    "cl-1.services.refund-desk gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.refund-desk-gen1.md"
   },
   "previous_generations": [
     {

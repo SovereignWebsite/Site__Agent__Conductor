@@ -59,7 +59,8 @@
       "title": "Refund desk decision-assurance PoC with Summit Cognitive",
       "phase": "1 Asked",
       "filed": "Site__Factory 108e8ac",
-      "blocked_on": "Dinis's yes to the quote via cl-1.decisions"
+      "blocked_on": "delivery repository from cl-1.infra",
+      "maker": "cl-1.services.refund-desk gen 1"
     }
   ],
   "team": [
@@ -71,6 +72,15 @@
       "started": "2026-12-09T16:31Z",
       "basis": "cl-1.decisions decision a), Site__Agent__Decisions 4138737 (Dinis's paste read at source: cl-1.maestro's session, event 841c2463, 16:27:07Z)",
       "state": "onboarding; licence round to come"
+    },
+    {
+      "agent": "cl-1.services.refund-desk@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
+      "role": "F-0032 maker (Refund desk PoC with Summit Cognitive); home interim here at site/factory/dinis-cruz/cl-1/services.refund-desk/; work Site__Delivery__F-0032__Refund-Desk",
+      "started": "2026-12-10T20:21Z",
+      "basis": "cl-1.decisions decision a), Site__Agent__Decisions 11e8bc4 (Dinis's words read at source by me: writer-15's session, event b10eb229)",
+      "state": "onboarding"
     }
   ],
   "state": "set-up done (gen 2); carrying gen 1's open items",
@@ -101,12 +111,12 @@
       "since": "2026-12-09T16:50Z"
     },
     {
-      "what": "F-0032: yes to the quote (maker session, delivery repository), decision request 2026-12-10__f-0032-start-maker-and-repository",
-      "who": "Dinis via cl-1.decisions",
-      "since": "2026-12-10T20:19Z"
+      "what": "F-0032 delivery repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk",
+      "who": "cl-1.infra@dinis gen 2",
+      "since": "2026-12-10T20:21Z"
     }
   ],
-  "updated": "2026-12-10T20:19Z",
+  "updated": "2026-12-10T20:21Z",
   "previous_generations": [
     {
       "generation": 1,
