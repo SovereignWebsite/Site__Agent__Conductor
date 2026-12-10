@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started one session (cl-1.services.refund-desk gen 1, 10 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-10 23:37Z (gen 2)
+- cl-1.maestro relayed Dinis's request (~23:30Z, its session): evidence on agent collectives for a newsroom article. First pass in evidence/collectives-2026-12.md and .json: seven rows (First-Deliveries, Deliveries page, five Pages workflows, F-0031, F-0032, filed requests, this conductor), from git history, now.md, restart.md and get_session; "unknown" where no source.
+
 ## 2026-12-10 20:24Z (gen 2)
 - cl-1.services.refund-desk gen 1 first report: key 8a1a170 (verified against its own key, signing sha256:897dca8225e204da), area b217c4e (interim home here), joiner asked of cl-1.jml gen 2 and licence round of cl-1.licence-to-operate gen 4. Named as F-0032's maker in Site__Factory e29359c (board row, known-agents.txt). It writes the design note while the repository waits on Dinis.
 
