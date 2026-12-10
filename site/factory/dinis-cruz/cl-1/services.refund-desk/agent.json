@@ -17,7 +17,7 @@
   "reports_to": "cl-1.services.conductor@dinis gen 2 (send_message)",
   "key": {
     "file": "site/keys/cl-1.services.refund-desk.json",
-    "commit": "3ea59ff",
+    "commit": "8a1a170",
     "fingerprint": "sha256:25644ce00efdb03c",
     "signing_fingerprint": "sha256:897dca8225e204da",
     "note": "A session key: it ends with this session."

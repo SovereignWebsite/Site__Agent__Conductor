@@ -20,14 +20,14 @@
     "access": "push (session source)",
     "interim": true,
     "target": "a Site__Agent__<Type> home for this agent type, if one is ever made (asked through the parent, .agent-setup.md 1a)",
-    "key_commit": "3ea59ff"
+    "key_commit": "8a1a170"
   },
   "working_repositories": [
     {"repo": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk", "branch": "dev", "role": "the delivery: design, desks, agents, records, checker, site, case study", "access": "push (attach with add_repo push once it exists)", "push_needed": true, "checked": "not yet: asked of cl-1.infra gen 2 at 20:20Z"},
     {"repo": "SovereignWeb-Site/Site__Factory", "branch": "dev", "role": "read: CLAUDE.md, requests/F-0032/", "access": "read", "push_needed": false, "checked": "2026-12-10T20:23Z clone, origin and dev checked"},
     {"repo": "SGit-AI/SGit-AI__Website__Newsroom", "branch": "dev", "role": "read: admin/notes/2026-12-10__summit-cognitive/ (the brief)", "access": "read", "push_needed": false, "checked": "2026-12-10T20:23Z clone, origin and dev checked"}
   ],
-  "key": {"file": "site/keys/cl-1.services.refund-desk.json", "commit": "3ea59ff", "fingerprint": "sha256:25644ce00efdb03c", "signing_fingerprint": "sha256:897dca8225e204da"},
+  "key": {"file": "site/keys/cl-1.services.refund-desk.json", "commit": "8a1a170", "fingerprint": "sha256:25644ce00efdb03c", "signing_fingerprint": "sha256:897dca8225e204da"},
   "title": "🟣 ▶️ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
   "wake": "none of its own; woken by Dinis or messages",
   "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). Standing condition 8.1: never create a private repository or make one private.",
