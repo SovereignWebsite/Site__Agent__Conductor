@@ -1,6 +1,6 @@
 # cl-8.crm.conductor: now
 
-## 15:19 UTC 10 Dec: catalogue and first research yield
+## 15:18 UTC 10 Dec: catalogue and first research yield
 
 - Librarian (Librarian 21215cb, counts only): 533 files; 57 person-days, 56 distinct people; states 38 debriefed, 16 researched, 3 reviewed. Gaps to blackhat-eu: day 1 no map.md or wrap.md, day 2's 72 photos not indexed, 18 person-day gaps.
 - Researcher, day 3 first pass (in session): 8 people, 1 role confirmed by two or more sources, 7 with nothing public; 2 organisations with findings; 5 findings. Lesson: non-public attendees rarely show in search; organisation-first research gives more. Revised: day 1 (public speakers) by search; days 2 and 3 organisation first plus Dinis's context; about 15 to 30 USD, two sessions may be enough.
