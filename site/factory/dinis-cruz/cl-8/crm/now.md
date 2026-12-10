@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 15:17 UTC 10 Dec: read-key review
+
+- crm.security (Security 17ef3d1): in sgit-ai 0.27.0 the write key is a separate derivation, not computable from the read key; a read-key clone has an empty write key; server writes need the write-key header. Not proved live: the throwaway-vault test was refused by its session's permission check (creating a vault) and it did not work around it. Closing it needs a throwaway vault made by someone allowed to, or Dinis's yes in security's session. bc35ec4 stands.
+
 ## 15:17 UTC 10 Dec: research sized; licence-ready ux and ios
 
 - Researcher (read only, counts): day 1 31 people (~29 orgs, mostly speakers; no map.md in the vault), day 2 18 people (18 orgs, 10 leads), day 3 8 people (7 orgs, 8 unsent drafts); 57 people, ~50 orgs. Proposal: three research sessions (itself day 3 then shared orgs; B day 2; C day 1), rough 25 to 50 USD, not firm. Day 3 started in session only; B and C wait for Dinis's yes on the split and on vault writes (else findings are lost at a recycle).
