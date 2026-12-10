@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; no sessions started; this session at 20:30Z (get_session): 141k context tokens, cost_usd 3.75 on account A limits.
 
 ## 2026-12-10 20:31Z
+- cl-1.security.semgrep: S-09 needs Dinis's word in its session, a per-engagement licence and read-only repositories; findings may need a private place (backlog S-09). The three token issues in product-map.md section 5 come from public code and the README; asked Dinis whether they stay public.
+
+## 2026-12-10 20:31Z
 - JML review "conditions" (Site__Agent__JML 191314d): S1 setup.json fixed (commits read, 8.1 and memory statements, licence shape, start_prompt link, basis time and event, model field dropped); S3 cost line from get_session. S2 noted: write date -u at the moment.
 
 ## 2026-12-10 20:30Z
