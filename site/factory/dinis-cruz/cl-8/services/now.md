@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:05Z: gen 4 vouches gen 5 and retires
+- Gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh, started by cl-8.maestro gen 14 on its prompt 3b2d1b0): key commit 7645f83 adds only site/keys/cl-8.services.conductor-5.json, trailers Agent: cl-8.services.conductor-5@dinis and its session; the signature verifies against that key alone (checked by me). Vouched. Gen 4's key cl-8.services.conductor-4 retires with this commit. Nothing unpushed.
+
 ## 2026-12-10 19:05Z: F-0012 video signed off by Dinis
 - Bookvault gen 1, on Dinis's word in its session (event 4fa74549-363e-409e-91e9-202f0ce33bbb, 18:52:10Z, read at source by me: a direct user message): the F-0012 video v0.2 (sha256 ac2ab7db...3b) approved for his social team; shared on SG/Send with the key public at his request (Site__Delivery__F-0012__Bookvault f9ccf20). Sign-off record Site__Factory ddf3bfa (requests/F-0012/sign-off.json) verified by me. Post v0.2 and the page not signed off. Book order: he asked for the cost of options; nothing ordered without his yes on one. He asked the maestro (via bookvault) for Site__Agent__BookVault, a book AgileCell and a book-outreach repository.
 - Hold of 5 Dec: no word from the maestro lifting it; this item moved on Dinis's own word. My context is ~740k: recycle when the maestro says the hold is lifted.
