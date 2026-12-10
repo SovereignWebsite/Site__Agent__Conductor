@@ -189,8 +189,8 @@
       "started_at": "2026-12-10T16:13Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.llm-dev.gen3.md (e714227)",
-      "status": "running (key swap LLM 141b05d, area 1baa649); R39-0d3 fc6f9ce in review"
+      "status": "idle at hand-over (LLM f972d10); 212,691 tokens, 4.67 USD at 16:32; gen 4 only when T1 and R39-0e come"
     }
   ],
-  "updated_at": "2026-12-10T16:18Z"
+  "updated_at": "2026-12-10T16:32Z"
 }

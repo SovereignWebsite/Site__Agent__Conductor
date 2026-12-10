@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 16:32 UTC 10 Dec: llm-dev gen 3 idle at hand-over
+
+- Gen 3: 212,691 tokens, 4.67 USD (get_session works for it); nothing open from any reviewer; hand-over LLM f972d10; idle. Gen 4 starts only with T1 and R39-0e. llm-dev total so far ~40.8 USD (19.01 + 17.13 + 4.67).
+
 ## 16:31 UTC 10 Dec: R38 and R39 series QA PASS for landing
 
 - qa (Site__Agent__QA 8a2a7f7): 59 patches over Site__Tool__CRM dev a88ddfc PASS: 544/544 unit; debriefs 104 checks (18 axe, both signed writes walked); events 108 and 24 browser; NFR 3,253 (baseline 3,254). Q27 to Q41 resolved. Not from the series: /workshop/ check.sh failure (pre-existing) and Q9 (fix 0d3b to check). Landing order: QA 8a2a7f7 runs/2026-12-10__llm-dev-R39-0d2-0d3a-series-complete.md.
