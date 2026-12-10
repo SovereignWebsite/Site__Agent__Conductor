@@ -99,8 +99,8 @@
     "state": "round open: Site__Agent__Licence-to-Operate 2ce338d; JML conditions Site__Agent__JML 191314d"
   },
   "children": [],
-  "updated_at": "2026-12-10T20:31Z",
-  "start_prompt": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R (first turn, from cl-1.maestro gen 2; not filed)",
+  "updated_at": "2026-12-10T20:33Z",
+  "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.conductor-gen1.md (verbatim, from cl-1.maestro gen 2's first turn)",
   "public_repositories": "8.1: every repository listed here is public; this agent never creates a private repository or makes one private (and never creates, deletes, renames or changes the visibility of any repository, R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories."
 }
