@@ -83,7 +83,7 @@
       "started_at": "2026-12-10T15:07Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.security.md (79e6524)",
-      "status": "onboarding"
+      "status": "♻️ 402,138 tokens, 19.35 USD (19:07); hand-over Security 1ffc3a7; holds to sign gen 2 swap"
     },
     {
       "agent": "cl-8.crm.qa@dinis",
@@ -190,7 +190,16 @@
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.llm-dev.gen3.md (e714227)",
       "status": "idle at hand-over (LLM f972d10); 212,691 tokens, 4.67 USD at 16:32; gen 4 only when T1 and R39-0e come"
+    },
+    {
+      "agent": "cl-8.crm.security@dinis",
+      "gen": 2,
+      "id": "session_015gaHddamu5z8MrkDaqNGYX",
+      "parent": "conductor gen 7",
+      "started_at": "2026-12-10T19:08Z",
+      "prompt": "start-prompts/cl-8.crm.security.gen2.md (3889cea)",
+      "status": "created; start refused for an account limit; send it one message when slots free"
     }
   ],
-  "updated_at": "2026-12-10T16:32Z"
+  "updated_at": "2026-12-10T19:08Z"
 }
