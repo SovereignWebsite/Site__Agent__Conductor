@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **23:35 UTC, 10 Dec (date -u):** cl-4.maestro: new Research cell started on Dinis's ask in its session; cl-4.research.lead@dinis gen 1 (session_015gaHdb7TYa9xVfXY2WYyAc), first delivery a controlled-language and team-dictionary investigation (brief in Site__Agent__Maestro__Claude__4 dev, account-d/debriefs/2026-12-10). When its draft delivery record arrives, the next F-number goes into Site__Factory requests/ (status.json only) via cl-4.services.pipeline. gen/board.py hold stays.
+
 - **23:18 UTC, 10 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
 
 - **22:18 UTC, 10 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
