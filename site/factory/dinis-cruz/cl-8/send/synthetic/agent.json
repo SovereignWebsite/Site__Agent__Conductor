@@ -15,7 +15,7 @@
     "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
     "basis": "start prompt committed by cl-8.send.conductor gen 3 at e53d1be: cell/starts/cl-8.send.synthetic.md"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh; gen 3 retired, a24f4a7)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 5, session_015gaHdbZrnUfohefLZdu79n; key 0c92a37; gen 4 hand-over d98b09e)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.synthetic.json (this repository, 48bfb87)",
@@ -26,11 +26,20 @@
   },
   "keys_held": "none but my own signing and sealing key; nothing to seal to cl-8.maestro",
   "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and cell/)",
-    "read_by_clone": [
-      "SGit-AI/SGit-AI__Website__Send__API 1c9056b (client v0.1.1, in-memory API)",
-      "SGit-AI/SGit-AI__Website__Send 063bef9 (send.sgit.ai v0.1.4)"
-    ]
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and cell/), until the cell and agent-type repositories are attached",
+    "agent_type": {
+      "repo": "SovereignWebsite/Site__Agent__Synthetic-Users",
+      "state": "not attached: add_repo (access push) refused 2026-12-10T19:08Z by this session's auto mode check, reason [Unauthorized Access]; not worked around; reported to the conductor"
+    },
+    "cell": {
+      "repo": null,
+      "state": "none for Send yet; the conductor asked cl-8.infra (survey Site__Agent__Factory 94de379)"
+    },
+    "project_read_by_clone": [
+      "SGit-AI/SGit-AI__Website__Send (063bef9 read)",
+      "SGit-AI/SGit-AI__Website__Send__API (1c9056b read)"
+    ],
+    "project_push": "waits on Dinis (send-site-push)"
   },
   "items": [
     {
@@ -49,9 +58,9 @@
   "state": "S-7 and S-12 in review; next: walk the designer's v0.2 screens (S-13) and the UI when built",
   "waiting_on": [
     {
-      "what": "the conductor's reading of the S-7 review",
-      "who": "cl-8.send.conductor@dinis",
-      "since": "2026-12-05T01:21Z"
+      "what": "attach SovereignWebsite/Site__Agent__Synthetic-Users with push: refused by this session's permission check",
+      "who": "the conductor, then Dinis (a permission rule for add_repo, or his word in this session)",
+      "since": "2026-12-10T19:08Z"
     },
     {
       "what": "browser pages for secrets (S-3 screens, then the UI) to walk on a phone viewport",
@@ -59,5 +68,5 @@
       "since": "2026-12-05T01:21Z"
     }
   ],
-  "updated": "2026-12-05T12:06Z"
+  "updated": "2026-12-10T19:08Z"
 }
