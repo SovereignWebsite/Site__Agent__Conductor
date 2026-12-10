@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHda4X9yGgV1LiWZvAWs",
     "basis": "signed records Site__Agent__Decisions 2026-12-04__parent-starts and 2026-12-04__conductors-start-agents-final (de7b36c); start prompt account/starts/2026-12-05__account-conductor-gen9.md (8c42db6)"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 14, https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw; key Site__Agent__Maestro site/keys/cl-8.maestro-gen14.json, 2f30015, verified)",
+  "reports_to": "cl-8.maestro@dinis (gen 15, https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.account.md",
   "key": {
