@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 15:34 UTC 10 Dec: stack state
+
+- llm-dev stack (not landed): R38 order (qa PASS 9db8afb), R38-7 Q27/Q28 fix (35851f3; security PASS 70fac25), R39-1 debriefs (5e45b28; security PASS de538d3; qa running), R39-1a (517/517), R39-0b added/research read only (5a615c1; security PASS with one low fix 006f907). Landing waits on T1 (Dinis's word) and qa/ux.
+- Ontology 0.4.5 (489ca8a) aligned to added/. Designer templates b10f7b0 (waits for Dinis in its session).
+- Open for Dinis: T1; vault writes and research B/C; sources/ in or out; read-key live test; ios current build; outreach step 1 items; day 1 map push.
+
 ## 15:26 UTC 10 Dec: R39-1a; additions path
 
 - llm-dev: withdrawn full key deleted (~15:23; clone was read only); licence-ready (LLM 81dd951); R39-1a built (ux words, open questions, other files by name, status line), 517/517, real vault 57 of 57 render. Decided: additions at days/<date>/people/<slug>/added/<UTC>.json, create only; R39-0b read only with made-up fixtures.
