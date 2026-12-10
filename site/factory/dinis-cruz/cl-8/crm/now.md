@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 15:50 UTC 10 Dec: recycle mark (cl-8.maestro's check)
+
+- cl-8.maestro noted ux gen 1 recycled at ~284k, below 380k (CLAUDE.md, Dinis 7 Dec ~15:16Z). Reason: get_session read 0 for llm-dev gen 1 until it was already at 451k, and ux climbed ~75k in its last half hour; with readings unreliable, I chose a margin. From now: the cell recycles at 380k on a real reading; where get_session reads 0, the child hands over by turn count and says so. Children never start their own successors (lineage: they are at depth 7).
+
 ## 15:49 UTC 10 Dec: ux recycled to gen 2; R39-1 walked
 
 - ux gen 1 walked R39-1 with 1a and 3 (UX 52aa111): agrees to land after W1 (header from record.json's name, not the slug) and W2 (list row words), both with llm-dev gen 2; W3 to qa (say whether axe ran). Hand-over a517fb7. Gen 2 session_015gaHdaU41jneuNaMQrTutd (prompt 20f2cbf).
