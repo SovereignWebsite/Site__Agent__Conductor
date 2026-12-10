@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 15:47 UTC 10 Dec: llm-dev gen 1 archived
+
+- Gen 1 ⚫ and archived by me at 15:47 UTC; closed 454,936 tokens, 19.01 USD (get_session after archive). Lesson: get_session read 0 for it all session until 15:46; the cell should treat 0 as unknown and hand over by turn count.
+
 ## 15:46 UTC 10 Dec: llm-dev swap done
 
 - Gen 1 read 451,167 tokens, 18.50 USD (get_session 15:46; past the 380k mark, so the recycle was right); no unpushed work; hand-over LLM 0afa364; R39-3 built (0eaccc8; security PASS c388bf7). Gen 2 key swap e46c404 signed by gen 1 (checked by clone), area d8ab668; read form sealed (e2e74db). Archive gen 1 once ⚫.
