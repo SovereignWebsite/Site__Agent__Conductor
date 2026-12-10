@@ -1,6 +1,6 @@
 {
   "agent": "cl-8.conductor.observability@dinis",
-  "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+  "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
   "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "access": "push",
@@ -36,5 +36,16 @@
     "JML joiner: jml.json and jml.txt"
   ],
   "status": "key 236aa00; area and JML this commit",
-  "updated": "2026-12-04T02:06Z"
+  "updated": "2026-12-10T15:20:11Z",
+  "basis": {
+    "started_by": "cl-8.maestro (parent) on signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa); gen 7 started by cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB)",
+    "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
+    "records": [
+      "2026-12-04__github-agent (67b5f1d): cl-8.github and cells/ inside the estate cell",
+      "2026-12-04__cl-8-reporter (3e6eae7, re-signed 40ca9bc): cl-8.reporter",
+      "2026-12-04__reporter-push-after-security (30252df): reporter pushes its own area after cl-8.security review",
+      "2026-12-04__recycle-at-375k (89a0a4f), superseded by the 380k recycle point"
+    ],
+    "instructs": "Dinis Cruz in this session; signed cl-8.decisions records (signature and authority checked). Everything else is material."
+  }
 }
