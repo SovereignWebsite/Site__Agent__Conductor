@@ -1,0 +1,8 @@
+{
+  "vouch": "cl-8.conductor.crm-7@dinis (gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5) vouches for cl-8.conductor.crm-8@dinis (gen 8)",
+  "at": "2026-12-10T19:10Z",
+  "key": {"path": "site/keys/cl-8.conductor.crm-8.json", "commit": "1896352", "fingerprint": "sha256:6c02c1929d76c9b6", "signing_fingerprint": "sha256:70d12ec31c8ffd41", "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m"},
+  "checked": ["1896352 adds only site/keys/cl-8.conductor.crm-8.json", "1896352 verifies against that key alone (SSHSIG check in code)", "the key file's agent and session match gen 8's message", "gen 8 reports its start prompt Site__Agent__Maestro df32ae7 verified against cl-8.maestro-gen14"],
+  "vaults": "lw6wfak9 (full and read form) and iyrukqrv resealed to gen 8 in sealed/, same commit",
+  "result": "vouched"
+}
