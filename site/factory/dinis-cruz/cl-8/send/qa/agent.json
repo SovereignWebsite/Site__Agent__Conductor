@@ -15,7 +15,7 @@
     "session": "https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
     "basis": "start message from the conductor gen 4; gen 1's start prompt cell/starts/cl-8.send.qa.md"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 5, session_015gaHdbZrnUfohefLZdu79n; key Site__Agent__Conductor dev 0c92a37)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.qa-2.json (this repository, 4512775)",
@@ -26,12 +26,15 @@
   },
   "keys_held": "none but my own signing and sealing key",
   "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push",
-    "read_by_clone": [
-      "SGit-AI/SGit-AI__Website__Send__API (1c9056b, client v0.1.1 and its in-memory server)",
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area and cell/), push",
+    "agent_type": "SovereignWebsite/Site__Agent__QA: not attached. add_repo (push) refused 10 Dec 19:08Z by this session's auto mode check: [Unauthorized Access]. Waits on Dinis or the permission rule; no workaround tried.",
+    "cell": "none yet for Send (conductor gen 5 has asked cl-8.infra); stay on Site__Agent__Conductor meanwhile",
+    "project_read_by_clone": [
+      "SGit-AI/SGit-AI__Website__Send__API (1c9056b, client v0.1.1; v0.1.2 = dev's patches 0001 to 0004)",
       "SGit-AI/SGit-AI__Website__Send (063bef9, site v0.1.4)",
-      "the-cyber-boardroom/SGraph-AI__App__Send (522192c, transfer routes and service, sparse)"
-    ]
+      "the-cyber-boardroom/SGraph-AI__App__Send (522192c, sparse)"
+    ],
+    "project_push": "waits on Dinis (send-site-push)"
   },
   "work": [
     {
@@ -64,7 +67,7 @@
       "since": "2026-12-05T01:20Z"
     }
   ],
-  "updated": "2026-12-05T12:06Z",
+  "updated": "2026-12-10T19:08Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_015gaHdbZpYurT6FchcwVGP4",

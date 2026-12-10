@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:08Z
+- Conductor gen 5 (session_015gaHdbZrnUfohefLZdu79n, key 0c92a37 on dev; gen 4's hand-over in ../now.md 19:05Z) asked me to attach my agent-type repository SovereignWebsite/Site__Agent__QA (basis: Dinis 10 Dec 18:52:57Z, event 2df39931, as quoted by gen 5; cl-8.infra survey, Site__Agent__Factory 94de379, not read by me).
+- add_repo (push) was refused by this session's auto mode check: "[Unauthorized Access]". Stopped there, no workaround. Cell repository: none yet. Project repositories: read by clone only. agent.json "repositories" updated.
+
 ## 2026-12-05 12:06Z
 - Conductor (11:50Z, 12:06Z): contact-address top rule and disclosure hold, both read at the top of ../cell/README.md (0a5a40f, 668dee4). Both now at the top of role.md; test plan section 13 adds page checks K-01 to K-04 for the contact rule, to run when pages exist. Findings on the live SG/Send go to the conductor by message only from now.
 
