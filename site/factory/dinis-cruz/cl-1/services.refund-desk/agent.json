@@ -1,0 +1,36 @@
+{
+  "agent": "cl-1.services.refund-desk@dinis",
+  "name": "cl-1.services.refund-desk",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "F-0032 Refund desk decision-assurance PoC with Summit Cognitive (SovereignWeb-Site/Site__Factory requests/F-0032/)",
+  "role": "F-0032 maker: the refund workflow, both desks (chat first, voice after), the synthetic agents and their records, the offline checker, the delivery site and case study, on made-up data only.",
+  "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
+  "title": "🟣 ▶️ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
+  "started": "2026-12-10T20:21Z",
+  "parent": {
+    "agent": "cl-1.services.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.services.conductor@dinis gen 2 (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.services.refund-desk.json",
+    "commit": "3ea59ff",
+    "fingerprint": "sha256:25644ce00efdb03c",
+    "signing_fingerprint": "sha256:897dca8225e204da",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim: no Site__Agent__<Type> for this agent exists)",
+    "work": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk dev (asked of cl-1.infra gen 2 at 20:20Z; not yet created)"
+  },
+  "state": "onboarding: key and area pushed; JML joiner review and licence round asked",
+  "waiting_on": [
+    {"what": "delivery repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk", "who": "cl-1.infra@dinis gen 2 (via cl-1.services.conductor)", "since": "2026-12-10T20:21Z"},
+    {"what": "JML joiner review", "who": "cl-1.jml@dinis gen 2", "since": "2026-12-10T20:23Z"},
+    {"what": "licence round", "who": "cl-1.licence-to-operate@dinis gen 4 (licence questions: cl-1.maestro gen 2)", "since": "2026-12-10T20:23Z"}
+  ],
+  "updated": "2026-12-10T20:23Z"
+}

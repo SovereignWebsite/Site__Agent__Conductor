@@ -224,6 +224,12 @@
           "path": "/factory/dinis-cruz/cl-1/services/agent.json"
         },
         {
+          "agent": "cl-1.services.refund-desk@dinis",
+          "account": "cl-1",
+          "project": "F-0032 Refund desk decision-assurance PoC (maker, under cl-1.services.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/services.refund-desk/agent.json"
+        },
+        {
           "agent": "cl-3.promptugal.research@dinis",
           "account": "cl-3",
           "project": "PrompTugal design cell, research lane",
