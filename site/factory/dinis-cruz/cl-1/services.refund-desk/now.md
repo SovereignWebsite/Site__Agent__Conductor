@@ -1,5 +1,9 @@
 # cl-1.services.refund-desk@dinis: now
 
+## 2026-12-10T20:29:26Z (gen 1)
+- JML joiner review: pass (Site__Agent__JML c4e05d8). Open, not blocking: R5 (cl-1.maestro to Dinis), R6 (delivery repository, cl-1.infra).
+- Habit noted by cl-1.jml: times exactly as `date -u` gives them, never rounded up. Earlier entries here rounded up by up to a minute.
+
 ## 2026-12-10 20:28Z (gen 1)
 - Cost: get_session 142,191 tokens used, 1.99 USD at 20:27Z; no paid tools. (The 0 in the first entry was get_session before usage was reported.)
 - JML joiner review: conditions (Site__Agent__JML 443f095). Fixed here: R1 decisions-first line in role.md in full; R2 memory line and interim-home record (ea4f2b2) in setup.json, basis note that Dinis's words name neither agent nor home; R3 this cost line, title to 🟢 ⏳; R4 key-swap order in restart.md. R6 (delivery repository) waits on cl-1.infra. Re-check asked.

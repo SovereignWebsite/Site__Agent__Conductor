@@ -95,9 +95,9 @@
     "commit": null
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.refund-desk-gen1.md",
-  "updated_at": "2026-12-10T20:28Z",
+  "updated_at": "2026-12-10T20:29:26Z",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "jml": {
-    "review": "conditions, Site__Agent__JML 443f095 (cl-1.jml gen 2); R1 to R4 fixed 2026-12-10T20:28Z; R6 waits on cl-1.infra"
+    "review": "pass, Site__Agent__JML c4e05d8 (re-check of 443f095 at 46fcd2a); open, not blocking: R5 (cl-1.maestro to Dinis), R6 (cl-1.infra)"
   }
 }
