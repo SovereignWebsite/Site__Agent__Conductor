@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 16:22 UTC 10 Dec: debrief series ready for landing, waiting on T1
+
+- llm-dev gen 2 archived 16:18 (432,352 tokens, 17.13 USD). Gen 3: R39-0d3 (security R39-0c-2, R39-0d2-1; PASS bcfaae5), R39-0d3a (ux words; security PASS), R39-0d3b (qa Q9, test only); Q39 to Q41 closed by 0d2, 0d3, 0d3a (LLM 5c810df). Holding.
+- qa PASS R39-3b, 3c, 0c, 0d, 0d1 (fe4124e); qa to confirm 0d2, 0d3, 0d3a, 0d3b. security: no open finding on the series.
+- Landing (keeper, llm-dev's README order on the R38 stack over a88ddfc) waits on Dinis's word on T1 (dbc8792 recommended, or caps).
+
 ## 16:18 UTC 10 Dec: llm-dev cost per generation (for the accountant)
 
 - gen 1 (15:07 to 15:47): 454,936 tokens, 19.01 USD (archived). gen 2 (15:39 to ~16:16): 432,352 tokens, 17.13 USD (get_session 16:18; judged ~330k by turns, so turn counts under-read by ~30 percent). gen 3 from 16:13. Spend so far on R38 rebuild and R39 (data link, debrief pages, Add a detail, Ask the researcher): ~36 USD, over the 10 to 25 USD R39 quote.
