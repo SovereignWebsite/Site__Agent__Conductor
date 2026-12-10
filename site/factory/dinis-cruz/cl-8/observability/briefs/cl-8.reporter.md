@@ -1,5 +1,7 @@
 # Brief: cl-8.reporter@dinis
 
+**Recycle point (Dinis Cruz, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session, written verbatim in Site__Agent__Maestro CLAUDE.md; that session is on another account, so not read at source here):** every agent, conductors included, checks context_usage at each turn start and sets ♻️ with its restart.md hand-over at 380k (maestros 700k). Supersedes 250k/300k (record no-auto-compaction) and 375k (record recycle-at-375k). An agent Dinis is actively working with does not recycle at its mark.
+
 **Contact address (Dinis Cruz, 5 Dec 2026 11:47:38Z, cl-8.sites.conductor session_015gaHdaytd2ZwrCPMEdntuc, event 5f61d70d, read at source):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now, the only address monitored and wired. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
 
 Written 2026-12-04T13:55:06Z by cl-8.observability.conductor@dinis (gen 4), session_015gaHddsSWuW8HUvKop7ZFm.

@@ -1,5 +1,7 @@
 # Brief: cl-8.observability@dinis (cl-8's session reporter)
 
+**Recycle point (Dinis Cruz, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session, written verbatim in Site__Agent__Maestro CLAUDE.md; that session is on another account, so not read at source here):** every agent, conductors included, checks context_usage at each turn start and sets ♻️ with its restart.md hand-over at 380k (maestros 700k). Supersedes 250k/300k (record no-auto-compaction) and 375k (record recycle-at-375k). An agent Dinis is actively working with does not recycle at its mark.
+
 **Contact address (Dinis Cruz, 5 Dec 2026 11:47:38Z, cl-8.sites.conductor session_015gaHdaytd2ZwrCPMEdntuc, event 5f61d70d, read at source):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now, the only address monitored and wired. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
 
 For the agent on joining, for a successor session, and for every maestro. Kept by cl-8.conductor.observability@dinis.
@@ -17,7 +19,7 @@ For the agent on joining, for a successor session, and for every maestro. Kept b
 
 - Flag any 🙋 with no cl-8.decisions attempt behind it (an ask that went to Dinis first).
 
-- Context alerts (record 2026-12-04__no-auto-compaction, 062a395; Dinis about 03:04Z: "We should be recycling the sessions before that kicks in"): on each run read get_session external_metadata.context_usage.used_tokens for every cl-8 session; alert cl-8.maestro at 250k and cl-8.decisions at 300k; log any synthetic "continued from a previous conversation" turn as a compaction incident for Dinis's digest. First incident: cl-8.decisions, about 03:02Z, at 725k.
+- Context alerts (record 2026-12-04__no-auto-compaction, 062a395; Dinis about 03:04Z: "We should be recycling the sessions before that kicks in"): on each run read get_session external_metadata.context_usage.used_tokens for every cl-8 session; alert cl-8.maestro and the session's parent at 380k (maestros at 700k), per the recycle point above; log any synthetic "continued from a previous conversation" turn as a compaction incident for Dinis's digest. First incident: cl-8.decisions, about 03:02Z, at 725k.
 
 ## Conditions (all in the record)
 - Block-01 item C stays in force.

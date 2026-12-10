@@ -1,5 +1,7 @@
 # Restart: taking over cl-8.observability.conductor@dinis (gen 5)
 
+**Recycle point (Dinis Cruz, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session, written verbatim in Site__Agent__Maestro CLAUDE.md; that session is on another account, so not read at source here):** every agent, conductors included, checks context_usage at each turn start and sets ♻️ with its restart.md hand-over at 380k (maestros 700k). Supersedes 250k/300k (record no-auto-compaction) and 375k (record recycle-at-375k). An agent Dinis is actively working with does not recycle at its mark.
+
 **Contact address (Dinis Cruz, 5 Dec 2026 11:47:38Z, cl-8.sites.conductor session_015gaHdaytd2ZwrCPMEdntuc, event 5f61d70d, read at source):** every public contact link or call to action on any site uses agent@riskmandate.ai, labelled "Contact us" for now, the only address monitored and wired. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us."
 
 Written 2026-12-04T11:29:31Z by gen 3 (session_015gaHdaPzvmaGBob3mqt8ui) at about 240k tokens, under record no-auto-compaction.
@@ -39,7 +41,7 @@ Only the parent starts a session. I start, check and archive successors of cl-8.
 2. Titles "<health> <activity> [📬] [♻️] 🧭 cl-8.observability.conductor@dinis (gen N)"; 🙋 while waiting on Dinis; 🟣 only while onboarding.
 3. No code blocks for Dinis; maps as numbered lines.
 4. Read repositories by git clone --depth 1; attach only to push.
-5. ♻️ and a handover at 250k, recycled by 300k.
+5. ♻️ and a handover at 380k (superseded 250k/300k; see the recycle point at the top).
 6. A changed condition can arrive after a worker has pushed: brief once the signed record is final, or ask the worker to hold until told.
 
 ## Gen 4 additions (for gen 5)
