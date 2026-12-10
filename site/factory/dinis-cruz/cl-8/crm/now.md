@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 22:20 UTC 10 Dec: read-key write test passed
+
+- cl-8.maestro: cl-8.security gen 6 ran the throwaway-vault test on Dinis's word in its session (Site__Agent__Security 7b4409c, security/tests/read-key-write-test.json): a read-only clone works, commit and push are refused, the read key cannot be turned into the write key. Read-key holders cannot write. Security's condition 4 on gen 7 and (b) on me are closed. Vault deleted, rule 8 cleanup done.
+
 ## 19:18 UTC 10 Dec: my licence reviews
 
 - cl-8.jml (gen 4): conditions J1 (setup.json lane, recycle, title) and J2 (agent.json time), fixed 43a4a4b; re-checked: JML pass (19:18). cl-8.security (a9a17f9): gen 7 key retired and no reseal needed (2a845ae); read-key write test open with Dinis. cl-8.accountant (gen 3, Accountant 54a5e64): pass with a gate (no new work or paid tool until Dinis's budget and yes); owner, wake, paid_tools added to the budget block.
