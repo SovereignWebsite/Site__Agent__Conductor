@@ -65,6 +65,20 @@
       "role": "panel: personal data and platform terms",
       "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
       "state": "joined by 03:04 UTC 4 Dec on cl-8.decisions's signed record counsel-join (60b98fe): key 38deb16 (signing sha256:5cc04dfc66b6bcd3), area and JML de7b72f, opinions on blocks 01 to 05 98b80b5 (Site__Agent__Counsel). Title 🟢 💤 📜."
+    },
+    {
+      "agent": "cl-8.soundcloud@dinis",
+      "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+      "role": "uploads cl-8.suno's best take every 8 hours to SoundCloud, AI-labelled",
+      "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+      "state": "gen 1 started 2026-12-10 18:17 UTC at Dinis's word (cl-8.suno's session, event 02a7ab38); waits for Dinis's access in its own session."
+    },
+    {
+      "agent": "cl-8.elevenlabs@dinis",
+      "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+      "role": "every 5 songs, builds the album with ElevenLabs and publishes it to SoundCloud",
+      "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
+      "state": "gen 1 started 2026-12-10 18:17 UTC at Dinis's word (cl-8.suno's session, event 02a7ab38); waits for Dinis's access in its own session."
     }
   ],
   "request": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",

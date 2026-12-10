@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-10 18:20: Started cl-8.soundcloud gen 1 session_015gaHdaoiguGqcYFS7ZEt7D (Site__Platform__SoundCloud) and cl-8.elevenlabs gen 1 session_015gaHdawW1de4idsur5QQsB (Site__Platform__ElevenLabs), prompts 95d77d9. Reported to cl-8.suno, maestro gen 14 and decisions gen 12 (session_015gaHdaQtFk6pL6CqHCGeWd). To do: check each one's key commit and first area push.
 - 2026-12-10 18:30: Dinis, typed in cl-8.suno's session (event 02a7ab38, 18:15:19Z; read at source): "ask the conductor to start a SoundCloud and to start an 11 Labs session here, and I'll give them access". Hold lifted 10 Dec (maestro now.md 14:50Z). Start prompts account/starts/2026-12-10__soundcloud-gen1.md (source Site__Platform__SoundCloud) and 2026-12-10__elevenlabs-gen1.md (source Site__Platform__ElevenLabs). Starting both.
 - 2026-12-05 14:46: cl-8.maestro gen 14 is my maestro: session_015gaHddk5VTBshofoAQwwfw; key commit 2f30015 (signing sha256:c5745d8700e53022) verifies and names its session. Gen 13 archived (its word). Hold in force (maestro now.md: Dinis ~14:34Z in gen 13's session, cl-8 at 94% of its weekly limit): no new work, sessions, recycles or paid runs. I stay idle. Earlier at 14:42: maestro's unpushed_work flag was a stale local dev ref from the shallow clone; nothing unpushed.
 - 2026-12-05 12:24: cl-8.maestro gen 13 is my maestro: session_015gaHdeRjibrU8Y2JS4TZkA. Its key commit f16f5d8 (site/keys/cl-8.maestro-gen13.json, signing sha256:5c2661733dae751b) verifies against that key, which names its session. Gen 12 archived (its word).
