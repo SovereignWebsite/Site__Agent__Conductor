@@ -4,6 +4,7 @@
 
 - Designer never opened its read seal; nothing decrypted (Design 7d58268). All vault holders have now answered.
 - Key policy rule 8 in force (Site__Agent__Maestro cl-8/guidance/2026-12-05__key-policy.md): who opens a vault key cleans up after each task (.sg_vault/local/, clone logs, decrypted key file, working clone; no sgit output in logs; noted in now.md). Told the five who opened one: blackhat-eu, researcher, outreach, ontologist, librarian (the last two also given their licence fixes, then idle). Designer and llm-dev g3 never opened theirs. I have not opened mine. No rotation for blackhat-eu's log finding (cl-8.maestro).
+- Rule 8 cleanup done (19:15): outreach (Outreach 5472260), ontologist (7e3a93d, licence fields too), blackhat-eu (80d35a6). Pending: researcher, librarian. Outreach's own revised estimate 5 to 10 USD more: quote updated.
 - Licence fixes in (19:14): llm-dev g3 (LLM 5ce0dae), ux g2 (UX ca38cf1, addd03f), researcher (Researcher 2f3b8a0), outreach (Outreach edfe412), cell (Agile-Cells 2c682fc). Pending: designer, ontologist, librarian. Fix commits go to the reviewer that raised the condition (cl-8.jml, cl-8.security, cl-8.accountant), not the issuer. ux and cell over quote: covered by quote-2026-12-10.md, with Dinis.
 
 ## 19:13 UTC 10 Dec: licence conditions passed on; rulings
