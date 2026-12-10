@@ -1,5 +1,12 @@
 # Restart: how a new session of cl-8.services.conductor takes over
 
+## Top block: gen 5 (current; read first after a restart or a compaction)
+- Session: https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh, cl-8.services.conductor@dinis gen 5, since 18:59Z 10 Dec. Parent: cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw).
+- Key: site/keys/cl-8.services.conductor-5.json, 7645f83, signing sha256:555876ae4b8ff47d, vouched by gen 4 (5bf4051).
+- Recycle: 380k (♻️, hand-over here); not while Dinis is actively working here. If compacted anyway, reload CLAUDE.md, this block, setup.json, now.md from the top and agent.json cell; re-check context with get_session.
+- Open: licence conditions (JML J1 to J4, security 1 and 2, accountant 1 to 3); R1, Dinis's yes to my lane in this session; cl-4 split (maestro's outbox to cl-4.maestro); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open for Dinis's F-0011 answers.
+
+
 **Contact address (Dinis, 5 Dec ~11:48Z, in cl-8.sites.conductor's session; Site__Agent__Maestro CLAUDE.md dc16661):** every public contact link or call to action on any site or deliverable uses agent@riskmandate.ai, labelled "Contact us" for now; it is the only address monitored and wired.
 
 Name: cl-8.services.conductor@dinis (gen N; gen 5 since 18:59Z 10 Dec). Successors are started by cl-8.maestro (now gen 14, session_015gaHddk5VTBshofoAQwwfw; successors start at depth 1 and can start sessions). Read this whole file first.
@@ -12,11 +19,6 @@ Name: cl-8.services.conductor@dinis (gen N; gen 5 since 18:59Z 10 Dec). Successo
 6. Write a joiner jml.json (predecessor named) to agent.jml/1; render jml.txt with Site__Agent__Maestro site/factory/dinis-cruz/cl-8/jml-ascii.mjs.
 7. Message cl-8.maestro, cl-8.decisions, cl-8.send.conductor and each live cell agent with your session link; start successors of cell agents yourself; tell the predecessor it may retire.
 8. `bash tools/check.sh` before each push; dev only.
-
-## Top block (current; read first after a restart or a compaction)
-- Who: cl-8.services.conductor@dinis gen 5, session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83. Parent cl-8.maestro gen 14.
-- Compaction rule: recycle at 380k (♻️, hand-over here). If compacted anyway (or Dinis is actively working here, so no recycle), reload: CLAUDE.md, this top block, setup.json, now.md from the top, agent.json cell; re-check context with get_session.
-- Open: cl-4 split (maestro's outbox to cl-4.maestro); licence round (setup.json; R1 needs Dinis's yes here); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open.
 
 ## State at gen 5's start (10 Dec ~19:03Z)
 - Gen 5: session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83, on Site__Agent__Maestro 3b2d1b0. Read now.md's 10 Dec entries and setup.json first.

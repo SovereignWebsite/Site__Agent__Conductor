@@ -1,6 +1,6 @@
 **JML joiner: cl-8.send.conductor@dinis**
 
-cl-8, 2026-12-05T00:23Z
+cl-8, 2026-12-10T19:10Z
 
 13 of 19 done, 4 partial, 0 missing, 2 n/a.
 
@@ -30,7 +30,7 @@ cl-8, 2026-12-05T00:23Z
 **Repositories** 0/1
 
 - 🟠 repos
-  - Site__Agent__Conductor push (pushed dd8d9cb). Site__Agent__Maestro, Site__Agent__Decisions read by clone. No refusals.
+  - Home Site__Agent__Conductor (push). Cell repository: none (suggested to cl-8.infra gen 7, 10 Dec). Project SGit-AI__Website__Send and __API read by clone; push waits on send-site-push. Listed in setup.json repositories.
 
 **Access** 3/5
 
@@ -42,6 +42,6 @@ cl-8, 2026-12-05T00:23Z
 - ➖ schedules (self-attested)
   - Messages wake me.
 - 🟠 sessions (self-attested)
-  - No cell agent live.
+  - Lineage depth 6 of 8 (get_session 19:08Z). Members started from cell/starts/.
 
 ✅ done, 🟠 partial, ❌ missing, ➖ n/a.
