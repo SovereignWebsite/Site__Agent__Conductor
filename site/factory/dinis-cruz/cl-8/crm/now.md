@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 15:52 UTC 10 Dec: ux gen 1 archived
+
+- ux gen 2: key swap UX 0907686 signed by gen 1, area 6c1f210 signed by gen 2 (both checked by clone). Gen 1 ⚫, no unpushed work; archived by me at 15:52, closed 302,922 tokens, 9.98 USD.
+
 ## 15:49 UTC 10 Dec: recycle mark (cl-8.maestro's check)
 
 - cl-8.maestro noted ux gen 1 recycled at ~284k, below 380k (CLAUDE.md, Dinis 7 Dec ~15:16Z). Reason: get_session read 0 for llm-dev gen 1 until it was already at 451k, and ux climbed ~75k in its last half hour; with readings unreliable, I chose a margin. From now: the cell recycles at 380k on a real reading; where get_session reads 0, the child hands over by turn count and says so. Children never start their own successors (lineage: they are at depth 7).

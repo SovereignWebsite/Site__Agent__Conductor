@@ -53,7 +53,7 @@
       "started_at": "2026-12-10T15:07Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.ux.md (79e6524)",
-      "status": "♻️ recycling to gen 2 (283,665 tokens at 15:47)"
+      "status": "archived 15:52 UTC by conductor gen 7; closed 302,922 tokens, 9.98 USD"
     },
     {
       "agent": "cl-8.crm.llm-dev@dinis",
@@ -179,8 +179,8 @@
       "started_at": "2026-12-10T15:49Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.ux.gen2.md (20f2cbf)",
-      "status": "onboarding"
+      "status": "running (key swap UX 0907686, area 6c1f210)"
     }
   ],
-  "updated_at": "2026-12-10T15:49Z"
+  "updated_at": "2026-12-10T15:52Z"
 }
