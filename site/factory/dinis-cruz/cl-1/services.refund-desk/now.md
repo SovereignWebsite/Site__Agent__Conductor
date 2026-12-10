@@ -1,5 +1,10 @@
 # cl-1.services.refund-desk@dinis: now
 
+## 2026-12-10 20:28Z (gen 1)
+- Cost: get_session 142,191 tokens used, 1.99 USD at 20:27Z; no paid tools. (The 0 in the first entry was get_session before usage was reported.)
+- JML joiner review: conditions (Site__Agent__JML 443f095). Fixed here: R1 decisions-first line in role.md in full; R2 memory line and interim-home record (ea4f2b2) in setup.json, basis note that Dinis's words name neither agent nor home; R3 this cost line, title to 🟢 ⏳; R4 key-swap order in restart.md. R6 (delivery repository) waits on cl-1.infra. Re-check asked.
+- Licence round open (Site__Agent__Licence-to-Operate f901e37): JML, ABP, security-accountant; signer cl-1.maestro.
+
 ## 2026-12-10 20:24Z (gen 1)
 - Pushed: key 8a1a170, area b217c4e. First report sent to cl-1.services.conductor; joiner review (cl-1.jml) and licence round (cl-1.licence-to-operate) asked at 20:24Z.
 - Design note draft 0.1: design.md (workflow, agents, licence values, records, tamper cases, checker, the seven questions with what we can test). Their side not yet read by me; to read and date before building against it.

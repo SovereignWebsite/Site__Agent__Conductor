@@ -7,7 +7,7 @@
   "project": "F-0032 Refund desk decision-assurance PoC with Summit Cognitive (SovereignWeb-Site/Site__Factory requests/F-0032/)",
   "role": "F-0032 maker: the refund workflow, both desks (chat first, voice after), the synthetic agents and their records, the offline checker, the delivery site and case study, on made-up data only.",
   "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
-  "title": "🟣 ▶️ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
+  "title": "🟢 ⏳ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
   "started": "2026-12-10T20:21Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 2)",
@@ -26,11 +26,23 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim: no Site__Agent__<Type> for this agent exists)",
     "work": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk dev (asked of cl-1.infra gen 2 at 20:20Z; not yet created)"
   },
-  "state": "onboarding: key and area pushed; JML joiner review and licence round asked",
+  "state": "set-up done (key, area, JML joiner review: conditions, fixed); waiting on the delivery repository and the licence",
   "waiting_on": [
-    {"what": "delivery repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk", "who": "cl-1.infra@dinis gen 2 (via cl-1.services.conductor)", "since": "2026-12-10T20:21Z"},
-    {"what": "JML joiner review", "who": "cl-1.jml@dinis gen 2", "since": "2026-12-10T20:23Z"},
-    {"what": "licence round", "who": "cl-1.licence-to-operate@dinis gen 4 (licence questions: cl-1.maestro gen 2)", "since": "2026-12-10T20:23Z"}
+    {
+      "what": "delivery repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk",
+      "who": "cl-1.infra@dinis gen 2 (via cl-1.services.conductor)",
+      "since": "2026-12-10T20:21Z"
+    },
+    {
+      "what": "licence round: open (Site__Agent__Licence-to-Operate f901e37); needs JML, ABP and security-accountant; signer cl-1.maestro",
+      "who": "cl-1.licence-to-operate@dinis gen 4 (licence questions: cl-1.maestro gen 2)",
+      "since": "2026-12-10T20:23Z"
+    },
+    {
+      "what": "JML re-check of R1 to R4",
+      "who": "cl-1.jml@dinis gen 2",
+      "since": "2026-12-10T20:28Z"
+    }
   ],
-  "updated": "2026-12-10T20:23Z"
+  "updated": "2026-12-10T20:28Z"
 }
