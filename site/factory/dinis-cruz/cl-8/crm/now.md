@@ -1,5 +1,13 @@
 # cl-8.crm.conductor: now
 
+## 15:14 UTC 10 Dec: first reports; vault keys sealed; R39-1 go
+
+- Keys checked by clone (file alone, signed by it, names its session) and recorded by each child: blackhat-eu CRM 639f17d, ux UX 55caf2e, llm-dev LLM 82410b5, ios Dev-iOS 08410eb, security Security 1382cf8, qa QA da60f40, ontologist Ontologist 9ea441d (only the first, third and last re-checked by me so far; they needed vaults).
+- Sealed (44b9f6c): lw6wfak9 to blackhat-eu, llm-dev, ontologist; iyrukqrv to blackhat-eu. Read only is by lane, not enforced: the file holds both keys (told security).
+- llm-dev: go on R39-1 (debriefs read only, person page blocks 1 and 2); R40 (Dinis adds detail) plan only; sources/ out until Dinis says (his own session words); no vault-app copy into the vault root without his yes.
+- For Dinis: T1 (security 017661b): recommended fix (a) dbc8792, drop the retired key's TRUSTED entry before the next site/app rebuild; lands via the keeper on his word. ios: pinned CRM agent key ends 15 Dec 23:59:59Z, builds red from 16 Dec.
+- get_session reads context 0 for every session on this account, mine too.
+
 ## 15:12 UTC 10 Dec: Dinis in this session (~15:09): focus, first flow, more agents
 
 - Dinis (his words, shortened only by "..."): "now we have a full account here that we really want to be focusing on ... start with the follow-up of the Black Hat stuff, but also the CRM development ... much better to develop this ... on top of a real world case ... also us to stress test our technology and our workflows." On moving vault keys between accounts: "that's actually super powerful, and that's actually something that we want to do, and that we want to implement". First flow: "the agents have written for every memo that I provided ... a mini debrief ... the company, the person, etc. So what we need to do here is ... expose that to the CRM app, and then allow me to consume that and start to A, provide more details, B ... fire up a bunch of researchers". Also ontology, librarian, workflow and action mapping, designer, UX, outreach: "every one of these is a potential sales lead ... the first time that we actually have for them to experience what an agentic team does". Governance: ABP, accountant, security and JML sign off, licence to operate visualises. Cell agent: a JSON plus a code-rendered visualisation of the cell's org chart and graph, up to the maestro. "make sure that you relay this information back to the maestro here too."
