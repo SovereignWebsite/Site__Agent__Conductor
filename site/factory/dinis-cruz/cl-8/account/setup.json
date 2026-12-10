@@ -5,8 +5,8 @@
   "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk",
   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 9)",
   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 14; started by gen 11)",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+    "agent": "cl-8.maestro@dinis (gen 15; I was started by gen 11)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"
   },
   "key": {
     "file": "site/keys/cl-8.conductor.account@dinis.json (live)",
