@@ -1,6 +1,6 @@
 # cl-8.crm.conductor: now
 
-## 15:18 UTC 10 Dec: single vault writer; day 3 sequences
+## 15:17 UTC 10 Dec: single vault writer; day 3 sequences
 
 - Rule set: cl-8.crm.blackhat-eu is the single writer to lw6wfak9; readers send it text by send_message; it writes only after Dinis's yes in its session, check-crm errors 0.
 - Outreach: day 3 placed, 7 sequences for 8 people, step 1 = each existing draft unchanged, tiers A 6, B 1 (Outreach 3f46272); per-lead file only in its container. Step 1 blocked on Dinis: contacts (0 of 8), three shared links, interview and article locations, two drafts asking for an interview already recorded. Asked in its own session.
