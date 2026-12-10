@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.
 
+## 2026-12-10 20:30Z
+- Licence round opened by cl-1.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 2ce338d): key and area verified; JML asked of cl-1.jml gen 2; ABP and security-accountant routed to account C by cl-1.maestro (Site__Agent__Maestro 26d1bfc).
+- Product map written (product-map.md), from clones of the three product repositories; claims spot-checked at source. Not obtained: GitHub open issues (API 403 from this session) and the newsroom repository (not reachable).
+- Charter (charter.md), backlog (backlog.md, S-01 to S-12) and cell start prompt (cell-start-prompt.md, draft 1, 57775c6).
+- Decision request for cl-1.decisions: site/decisions/requests/2026-12-10__send-cell-lanes-and-first-agents.json (lanes per account; start cl-1.send.dev and cl-1.send.website on account A; cell repository via cl-1.infra; recommend a). No agent started.
+
 ## 2026-12-10 20:26Z
 - Started by cl-1.maestro gen 2 at 20:23Z on Dinis's words in its session (~20:20Z); brief: memo Site__Agent__Maestro__Claude__1 b763a53.
 - Key published 603d367 (signing sha256:2923460218f64076), reported to cl-1.maestro.

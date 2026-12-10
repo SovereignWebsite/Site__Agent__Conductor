@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "id": "2026-12-10__send-cell-lanes-and-first-agents",
+ "agent": "cl-1.send.conductor@dinis",
+ "account": "A",
+ "asked_at": "2026-12-10T20:30Z",
+ "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+ "title": "Send cell: the lanes per account, the first two agents on account A, and the cell repository",
+ "change": {
+  "repository": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "paths": ["site/factory/dinis-cruz/cl-1/send/**"]
+ },
+ "why": "Unblocks the Send cell (Dinis, 10 Dec ~20:20 UTC, in cl-1.maestro's session; memo Site__Agent__Maestro__Claude__1 b763a53): every maestro can start the cell with a lane, and account A can start work on the backlog.",
+ "checks": ["facts traced to product-map.md (paths in the three product repositories)", "signatures: pass"],
+ "kind": "choice",
+ "flags": {"main": false, "money": false, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "options": [
+  "a) Approve the lanes in cell-start-prompt.md section 3 (A development and security review; B promotion; C security second view and testing; D marketing; cl-8 deploy, CloudFront, Marketplace; F vault and sgit testing; summit accounts synthetic users) and start on account A, as cl-1.send.conductor's children: cl-1.send.dev@dinis (home Site__Agent__Dev; backlog S-02, S-04, S-05) and cl-1.send.website@dinis (home Site__Agent__Sites; S-03, with cl-1.design). The security review (S-09) uses the existing cl-1.security.semgrep, no new session. Ask cl-1.infra for the public cell repository SovereignWebsite/AgileCell__Product__Send.",
+  "b) As a), but start only cl-1.send.dev now; the website agent after the Sunday case study.",
+  "c) Lanes only; no new agents until Dinis has seen the charter and backlog."
+ ],
+ "recommendation": "a)",
+ "quote": "No paid tools. Two new Claude sessions on account A's limits, each recycling at 380k tokens; no price is given because none is known. The app repository needs push for pull requests from each agent's own branch (the-cyber-boardroom organisation: access not yet checked).",
+ "dinis_must": "A yes for the agents in cl-1.send.conductor's own session (role.md); a yes for the cell repository in cl-1.infra gen 2's session (R14).",
+ "needed_by": "2026-12-11T12:00:00Z",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/send",
+  "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ ]
+}

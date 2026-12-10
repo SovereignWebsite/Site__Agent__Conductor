@@ -35,7 +35,7 @@
       "role": "the app (has its own agentic team docs: build on them)",
       "access": "read (clone)",
       "push_needed": false,
-      "checked": null
+      "checked": "2026-12-10 clone depth 1, origin and dev branch confirmed"
     },
     {
       "repo": "SGit-AI/SGit-AI__Website__Send",
@@ -43,7 +43,7 @@
       "role": "product website",
       "access": "read (clone)",
       "push_needed": false,
-      "checked": null
+      "checked": "2026-12-10 clone depth 1, origin and dev branch confirmed"
     },
     {
       "repo": "SGit-AI/SGit-AI__Website__Send__API",
@@ -51,7 +51,7 @@
       "role": "API website",
       "access": "read (clone)",
       "push_needed": false,
-      "checked": null
+      "checked": "2026-12-10 clone depth 1, origin and dev branch confirmed"
     }
   ],
   "planned_repositories": [
@@ -97,6 +97,6 @@
     "state": "round to ask: cl-1.jml gen 2, cl-1.licence-to-operate gen 4"
   },
   "children": [],
-  "updated_at": "2026-12-10T20:26Z",
+  "updated_at": "2026-12-10T20:30Z",
   "start_prompt": "from cl-1.maestro gen 2 in this session's first turn (not filed)"
 }
