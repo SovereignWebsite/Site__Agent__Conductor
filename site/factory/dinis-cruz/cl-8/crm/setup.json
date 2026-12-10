@@ -55,7 +55,7 @@
     "own signing key made in this session (public half 1896352)",
     "vault keys lw6wfak9 (full and read form) and iyrukqrv, resealed to me by gen 7 (e3c9199), opened only when a task needs them, to reseal to children"
   ],
-  "updated_at": "2026-12-10T19:20Z",
+  "updated_at": "2026-12-10T19:11Z",
   "model": {
     "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
     "last_read": "2026-12-10T15:16Z, default model"
