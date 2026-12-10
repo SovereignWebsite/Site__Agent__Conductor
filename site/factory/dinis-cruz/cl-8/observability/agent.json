@@ -12,7 +12,7 @@
     "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
     "basis": "signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa)"
   },
-  "reports_to": "cl-8.maestro@dinis (gen 14, https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw)",
+  "reports_to": "cl-8.maestro@dinis (gen 15, https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA)",
   "works_alongside": "b.maestro's estate observability cell AgileCell__Observability__Estate (estate.b, reporter.b), and cl-8.observability@dinis (Site__Agent__Observability), per cl-8.decisions record 2026-12-04__estate-liaison",
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
@@ -55,7 +55,7 @@
       "home": "SovereignWebsite/Site__Agent__Observability site/factory/dinis-cruz/cl-8/reporter/",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.reporter.md",
       "record": "Site__Agent__Decisions records/2026-12-04__cl-8-reporter.json (3e6eae7)",
-      "state": "gen 4 active; key Site__Agent__Observability ad5cbbc (signing sha256:12c93a32d1c66fbe, verified), gen 3 retired e07bccd, gen 3 archived 2026-12-10; run 3 pushed 2c3e474; run 4 with cl-8.security gen 5",
+      "state": "gen 4 on hold (2b7694a): no runs until Dinis says yes, quote first; runs 3 and 4 pushed",
       "generation": 4,
       "earlier": [
         "https://claude.ai/code/session_015gaHdbE5euENZzjyDDNUjk (gen 3, hand-over debb9cf at about 285k)",
@@ -72,7 +72,7 @@
       "since": "2026-12-04T11:28:57Z"
     }
   ],
-  "updated": "2026-12-10T22:24:31Z",
+  "updated": "2026-12-10T22:25:53Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
