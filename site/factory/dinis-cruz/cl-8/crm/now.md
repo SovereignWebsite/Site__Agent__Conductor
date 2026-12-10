@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 15:25 UTC 10 Dec: reviews
+
+- security PASS R39-1 (Security de538d3, 516/516 on the full stack); shipping needs a site/app rebuild, so T1 lands first or with it.
+- qa PASS R38-6c and 6d (QA 9db8afb; 44 patches on a88ddfc; 511/511, events 108, 24 browser; only the old /workshop/ axe failure, same on bare a88ddfc). New: Q27 (medium, before day 1's map lands) and Q28 (low), with llm-dev. qa now on R39-1.
+- ios planned the debrief screen on R39-1 (Dev-iOS fc42d70); blocked on Dinis (current build), security conditions, the 16 Dec pin end, R39-1 landing.
+- Licence-ready so far: ux, ios, security, researcher, outreach, ontologist, cell, librarian, blackhat-eu, qa (10 of 12; llm-dev and designer to confirm).
+
 ## 15:22 UTC 10 Dec: R39-1 built (debriefs in the CRM web, read only)
 
 - llm-dev: Site__Agent__LLM 5e45b28 (patch signed 4349a28, on R38-6d over a88ddfc): #/debriefs, #/debriefs/<date>, #/debrief/<date>/person/<slug>; 516/516, browser checks at 3 widths; checked read only against lw6wfak9: 57 debriefs over 3 days, all render, 0 read errors; links 54 contact, 50 company, 41 lead. Sent to security, qa, ux. Web app only so far; vault app and iOS can share crm/model/debriefs.mjs.
