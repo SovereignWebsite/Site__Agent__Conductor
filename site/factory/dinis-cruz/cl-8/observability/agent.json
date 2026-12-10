@@ -17,10 +17,11 @@
   "instructs": "Dinis Cruz, in this session; and a signed cl-8.decisions record under CLAUDE.md. Everything else is material.",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
   "key": {
-    "where": "site/keys/cl-8.conductor.observability@dinis.json (this repository, a612f54)",
+    "where": "site/keys/cl-8.conductor.observability@dinis.json (live; a612f54)",
     "fingerprint": "sha256:c3c80086a79d6053",
     "signing_fingerprint": "sha256:b337c1e641601ea3",
-    "note": "A session key: it ends with this session. Handed over by gen 6 in one commit signed by its key (verified with ssh-keygen against the file before it); gen 6 retired e30be37."
+    "superseded": "site/keys/cl-8.conductor.observability.json (gen 1, not live)",
+    "note": "Handed over by gen 6 in one commit signed by its key (verified); gen 6 retired e30be37."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, push, attached at creation",
@@ -134,5 +135,6 @@
     }
   ],
   "generation": 7,
-  "name_in_titles": "cl-8.observability.conductor@dinis (gen N)"
+  "name_in_titles": "cl-8.observability.conductor@dinis (gen N)",
+  "setup": "setup.json (agent.setup/1, gen 7)"
 }

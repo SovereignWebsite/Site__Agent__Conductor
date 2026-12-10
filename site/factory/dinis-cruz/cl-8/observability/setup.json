@@ -1,51 +1,101 @@
 {
-  "agent": "cl-8.conductor.observability@dinis",
+  "schema": "agent.setup/1",
+  "agent": "cl-8.conductor.observability@dinis (cl-8.observability.conductor)",
+  "generation": 7,
   "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
-  "agent_repo": {
-    "repo": "SovereignWebsite/Site__Agent__Conductor",
-    "access": "push",
-    "area": "site/factory/dinis-cruz/cl-8/observability/",
-    "why": "the agent's own role repository"
+  "title": "🟢 ▶️ 🧭 cl-8.observability.conductor@dinis (gen 7)",
+  "parent": {
+    "agent": "cl-8.maestro@dinis (gen 14; I was started by gen 9 at lineage depth 1)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
   },
-  "needs": [
-    {
-      "repo": "every repository swept",
-      "access": "push (for gh api Actions runs)",
-      "why": "read dev Actions results",
-      "state": "refused for Site__Agent__Strategy, 02:04 UTC (permission check); read via git proxy works for public repositories"
-    },
-    {
-      "repo": "the cell repository (to propose)",
-      "access": "push",
-      "why": "the cell's work",
-      "state": "not yet named"
-    },
-    {
-      "repo": "a GitHub agent's own repository (to propose)",
-      "access": "push",
-      "why": "the GitHub agent",
-      "state": "none exists"
-    }
-  ],
-  "cell": "Cells monitoring",
-  "setup": [
-    "agent_repo attached at creation",
-    "bash tools/setup-signing.sh (sgit)",
-    "first commit: site/keys/cl-8.conductor.observability.json only (236aa00)",
-    "area and index entry",
-    "JML joiner: jml.json and jml.txt"
-  ],
-  "status": "key 236aa00; area and JML this commit",
-  "updated": "2026-12-10T15:20:11Z",
+  "key": {
+    "file": "site/keys/cl-8.conductor.observability@dinis.json (live)",
+    "commit": "a612f54 (swap signed by gen 6, verified); my first own commit e30be37",
+    "signing_fingerprint": "sha256:b337c1e641601ea3",
+    "superseded": "site/keys/cl-8.conductor.observability.json (gen 1's short-name file, superseded, not live); site/keys/retired/cl-8.conductor.observability-gen*.json (retired)"
+  },
+  "recycle": {
+    "mark": "380k (Site__Agent__Maestro CLAUDE.md, Dinis 7 Dec ~15:16Z)",
+    "note": "♻️ and hand-over in restart.md at the mark; the maestro starts my successor"
+  },
   "basis": {
-    "started_by": "cl-8.maestro (parent) on signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (b18d8aa); gen 7 started by cl-8.maestro gen 9 (session_015gaHdea23VXAc4HqXZWMDB)",
-    "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md",
-    "records": [
-      "2026-12-04__github-agent (67b5f1d): cl-8.github and cells/ inside the estate cell",
-      "2026-12-04__cl-8-reporter (3e6eae7, re-signed 40ca9bc): cl-8.reporter",
-      "2026-12-04__reporter-push-after-security (30252df): reporter pushes its own area after cl-8.security review",
-      "2026-12-04__recycle-at-375k (89a0a4f), superseded by the 380k recycle point"
+    "dinis_words": [
+      {
+        "words": "So we should have picked up and make sure that every single repo is fixed, because we should monitor that. In fact, do we have a GitHub agent, which I think we should add to that observability and that sort of status agent, because I think we need that cell now. It's big enough for observability that cell needs to keep track of it. In fact, we need a cell for cells monitoring, right?",
+        "session": "cl-8.maestro's session, 4 Dec 2026 ~02:01 UTC",
+        "as_quoted_in": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md (not re-read at source by gen 7)",
+        "for": "this lane: the cells-monitoring cell"
+      },
+      {
+        "words": "... that site agent GitHub is very important. Remember that all GitHub, all repos are public, right? So you could always just clone it ...",
+        "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+        "event": "0f76e41f-8ba3-45a0-a981-94b90b7b0be9",
+        "at": "2026-12-04T02:13:01Z",
+        "as_quoted_in": "record 2026-12-04__github-agent (Site__Agent__Decisions 67b5f1d), read at source by its recorder",
+        "for": "cl-8.github (waits on its repository)"
+      },
+      {
+        "words": "hi have you seen and adopted the \"reporter\" idea and agent ... we need that one here so that we can start to have a collection of all sorts of metrics",
+        "session": "https://claude.ai/code/session_015gaHdd8cYVGbL6zq3HK43A",
+        "event": "cfbeaab6-f033-46fd-8cf9-4597dd0067a9",
+        "at": "2026-12-04T13:52:31Z",
+        "as_quoted_in": "record 2026-12-04__cl-8-reporter (3e6eae7, 40ca9bc), read at source by me (gen 4) and its recorder",
+        "for": "cl-8.reporter"
+      }
     ],
-    "instructs": "Dinis Cruz in this session; signed cl-8.decisions records (signature and authority checked). Everything else is material."
-  }
+    "records": [
+      "2026-12-04__parent-starts (b18d8aa): the parent starts successors",
+      "2026-12-04__github-agent (67b5f1d)",
+      "2026-12-04__cl-8-reporter (3e6eae7, 40ca9bc)",
+      "2026-12-04__reporter-push-after-security (30252df; Dinis 4 Dec 14:22:47Z, event 0826d866)"
+    ],
+    "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.conductor.observability.md"
+  },
+  "lane": {
+    "what": "conductor of the cl-8 cells-monitoring cell: starts, checks, recycles and archives cl-8.observability and cl-8.reporter (and cl-8.github once its repository exists); routes their sweeps and reports to owners; does not do their work",
+    "nearest_owners": [
+      "cl-8.maestro@dinis (parent; anything across cells or accounts; licence questions)",
+      "cl-8.decisions@dinis (records; fixes in other agents' areas)",
+      "cl-8.licence-to-operate@dinis (licences)",
+      "b.maestro's estate cell AgileCell__Observability__Estate (estate.b, reporter.b), on account B"
+    ]
+  },
+  "reads": "public files only, by git clone --depth 1, and other cl-8 sessions' metadata and events through the session tools; it never quotes a point raised privately with Dinis (the reporter conditions of cl-8.security apply to anything I relay)",
+  "secrets_incidents": [],
+  "credentials": {
+    "held": "none. I hold no token, cloud key or vault key; only my own session signing key (~/.sw-secret, mode 600, ends with this session), never printed or committed.",
+    "reachable_names": "none known in this environment beyond the git proxy and the session tools; I have read no environment variable values",
+    "used": "none"
+  },
+  "vaults": "none held",
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
+  "started_agents_environments": {
+    "cl-8.reporter gen 3 (session_015gaHdbE5euENZzjyDDNUjk, archived)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
+    "cl-8.reporter gen 4 (session_015gaHdaCQfhTdAiDdQQpp3V)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
+    "note": "cl-8.observability gen 4 (session_015gaHdavm77kQ9CXGsQkLPW) was started by maestro gen 9 on my brief; same environment"
+  },
+  "repositories": {
+    "agent": "SovereignWebsite/Site__Agent__Conductor (push, dev; area site/factory/dinis-cruz/cl-8/observability/)",
+    "cell": "SovereignWebsite/Site__Agent__Observability (my workers' home; I read it, I do not push there)",
+    "delivery": "none: the cell delivers sweeps, maps and reports in its own repository",
+    "read": [
+      "Site__Agent__Observability",
+      "Site__Agent__Maestro",
+      "Site__Agent__Decisions",
+      "Site__Agent__Security",
+      "Site__Agent__JML",
+      "Site__Agent__Accountant (public clones, --depth 1)"
+    ]
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session (configured_model, last_served_model); not written here as an identifier",
+    "wake": "on messages only; no scheduled task of my own. A reporter run starts on its own restart.md plan (run 5 onwards: forward from cursors, hourly at most, or when pinged)",
+    "paid_tools": "none",
+    "quote_rule": "no paid run by me or my workers; anything paid needs a quote and Dinis's yes in the asking session",
+    "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'",
+    "reporter_per_run": "get_session cost_usd per generation, each covering set-up plus one full run: gen 3 (run 3) 51.54 USD; gen 4 (run 4) 55.82 USD at 22:2xZ 10 Dec. Runs 5 onwards are incremental and should cost far less; recorded per run in now.md"
+  },
+  "cell_map": "agent.json here (cell list); registration in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (1d15f7f)",
+  "updated": "2026-12-10T22:30Z"
 }
