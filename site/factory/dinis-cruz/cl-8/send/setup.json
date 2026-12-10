@@ -66,7 +66,8 @@
     "mode": "recycle",
     "at": "380k",
     "handover_file": "restart.md",
-    "note": "♻️ in title and hand-over at 380k; cl-8.maestro starts the successor"
+    "note": "♻️ in title and hand-over at 380k; cl-8.maestro starts the successor",
+    "compaction": "if this session is compacted anyway: re-read restart.md (top block and newest hand-over), agent.json, setup.json and now.md before any action; check get_session context; no memory"
   },
   "sessions": {
     "lineage_depth": "6 of 8 (get_session 19:08Z)",
@@ -75,5 +76,30 @@
   "secrets_incidents": [],
   "disclosure_hold": "no new detail of unfixed live SG/Send weaknesses is committed; findings by message only; S-16 by message with the maestro (decision sgsend-findings-disclosure with Dinis)",
   "role_file": "role.md",
-  "updated_at": "2026-12-10T19:10Z"
+  "updated_at": "2026-12-10T19:14Z",
+  "cell_map": {
+    "cell": "Send (cl-8)",
+    "space": "site/factory/dinis-cruz/cl-8/send/cell/ (members.json)",
+    "conductor": "cl-8.send.conductor@dinis gen 5",
+    "members": {
+      "architect": "gen 1 session_015gaHddRZ28d4Yw1DTny74e",
+      "designer": "gen 1 session_015gaHdaaRVhScuJ3e4cqZ7w",
+      "dev": "gen 2 session_015gaHdaLmCvdUUK9v77CkEm",
+      "qa": "gen 2 session_015gaHdaCHyJe72L4edxSyiZ",
+      "security": "gen 1 session_015gaHdd4rKeL7u7q6oECoMi",
+      "synthetic": "gen 1 session_015gaHdcZRGPPKaPF78xRGbZ"
+    },
+    "shares_with": "cl-8.aws.conductor (Lambdas, deploy, DNS, CI)"
+  },
+  "environment": {
+    "id": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "shared_with": "the cl-8 agents on the same environment (same id in their get_session)",
+    "network_secrets_added_by_me": "none"
+  },
+  "credentials": {
+    "held": "only this session's own signing key (private half in the session, never printed or committed)",
+    "platform_keys_or_tokens": "none",
+    "vaults_held": "none",
+    "sealed": "nothing to seal"
+  }
 }

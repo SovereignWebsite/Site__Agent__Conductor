@@ -2,6 +2,13 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:15Z: licence conditions; add_repo refused
+- Gen 4 vouched for 0c92a37 (signature good against that key alone), nothing unpushed, retired; its key marked retired here (cl-8.security condition, Site__Agent__Security 950175f).
+- setup.json: cell_map, environment, credentials, compaction rule; restart.md compaction rule.
+- dev, qa, security, designer, synthetic: add_repo (push) for their agent-type repositories refused by each session's own permission check ("Unauthorized Access"), not by GitHub or ABP; none worked around it. Records: dev b65d3bb, qa ce55015, security ba6d5d6, designer 09ee2e9, synthetic b7b9688. Needs Dinis's word in each session; put to cl-8.maestro.
+- infra gen 7: batch at Site__Agent__Factory 7230489 has Site__Agent__Architect; Send cell repository is question 3a for Dinis (disclosure hold).
+- Cost: get_session still reports 0 tokens and no cost figure; pushes today 3.
+
 ## 2026-12-10 19:12Z: gen 5 onboarding
 - Cost: get_session 19:08Z reports 0 tokens used and no cost figure yet; pushes today 1 (0c92a37). Paid tools none.
 - Started by cl-8.maestro gen 14 (start prompt Site__Agent__Maestro 9ffe5a4, signature verified against cl-8.maestro-gen14.json with the public key; no ssh-keygen here, checked in Python). Title 🟣 ▶️ 🧭.

@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.send.conductor-4@dinis",
   "session": "https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:4e6047b2335a62cc",
   "signing_fingerprint": "sha256:37798fcbfec857dc",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBF9K52mf8QcEEZM2TIsE8YpbG+tFU77+mkgpLdqfDg4Ex4xJtPu/DlgCjci8BX10sWpLVk5LQoziC+KAH8gRosE=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:4e6047b2335a62cc",
     "signing_fingerprint": "sha256:37798fcbfec857dc"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-10T19:06Z, gen 4 retired after vouching for gen 5's key 0c92a37 (nothing unpushed); marked by gen 5 at cl-8.security's licence condition (Site__Agent__Security 950175f)"
 }
