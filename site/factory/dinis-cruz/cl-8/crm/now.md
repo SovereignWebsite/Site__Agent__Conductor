@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 15:57 UTC 10 Dec: R39-0c PASS; 0d plan agreed
+
+- llm-dev gen 2: R39-3a and R39-0c built (LLM 4f37ec9; 535/535; crm.mjs 3,253); security PASS (a1370a1): R39-1 to R39-0c ship together once T1 lands (R39-0c-1 depends on T1: TRUSTED keys vouch for additions). R39-0d plan agreed (Security 97a2661); build after W1 and W2 (asked whether done).
+- D3 rule (researchers send outside only what finds public facts, never vault text) sent to the researcher and added to _lines-every-prompt.md.
+
 ## 15:52 UTC 10 Dec: ux gen 1 archived
 
 - ux gen 2: key swap UX 0907686 signed by gen 1, area 6c1f210 signed by gen 2 (both checked by clone). Gen 1 ⚫, no unpushed work; archived by me at 15:52, closed 302,922 tokens, 9.98 USD.
