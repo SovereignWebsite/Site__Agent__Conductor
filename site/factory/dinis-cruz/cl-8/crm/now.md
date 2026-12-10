@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 19:07 UTC 10 Dec: ♻️ gen 7 hands over
+
+- get_session 19:06: 608,934 tokens, 45.84 USD; past 380k and Dinis has not written here since ~15:09, so I recycle. Hand-over at the top of restart.md. Asked cl-8.maestro for gen 8.
+
 ## 19:06 UTC 10 Dec: Licence to Operate round
 
 - cl-8.maestro (19:04): the CRM cell is first in the round. Table to the issuer: licence-round.md (e27ac9e). Each child asked for setup.json (budget, model from get_session, repositories by kind, cell_map, secrets_incidents), now.md cost line, restart.md compaction rule, and Dinis's lane confirmation in its own session. My own setup.json and restart.md updated; my lane confirmation asked of Dinis here.
