@@ -14,7 +14,7 @@
     "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
     "basis": "start prompt committed by cl-8.send.conductor@dinis gen 3 at e53d1be: site/factory/dinis-cruz/cl-8/send/cell/starts/cl-8.send.security.md"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 5, session_015gaHdbZrnUfohefLZdu79n; key site/keys/cl-8.send.conductor-5.json, 0c92a37)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that; everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.security.json (this repository, e6d05f8)",
@@ -30,7 +30,10 @@
       "SGit-AI/SGit-AI__Website__Send__API dev",
       "SGit-AI/SGit-AI__Website__Send dev",
       "the-cyber-boardroom/SGraph-AI__App__Send dev"
-    ]
+    ],
+    "agent_type": "SovereignWebsite/Site__Agent__Security: not attached; add_repo (push) refused by this session auto-mode permission check (\"Unauthorized Access\"), 2026-12-10T19:08Z",
+    "cell": "none yet for Send (infra batch, for Dinis); work stays in this repository: send/cell/ and send/security/",
+    "project": "SGit-AI/SGit-AI__Website__Send and SGit-AI__Website__Send__API, read by clone only; push waits on Dinis (send-site-push)"
   },
   "work": "S-6, S-10, S-15 in review: cell/reviews/2026-12-05__secret-sharing__security.md, cell/reviews/2026-12-05__client-v0-1-2__security.md",
   "state": "S-6, S-10, S-15 in review; S-16 done (result held for Dinis, sent by message)",
@@ -41,10 +44,10 @@
       "since": "2026-12-05T01:32Z"
     },
     {
-      "what": "dev builds parseSecretLink and test 4a (plan 2.5a, my three conditions); I re-check",
-      "who": "cl-8.send.dev@dinis",
-      "since": "2026-12-05T01:41Z"
+      "what": "permission to attach SovereignWebsite/Site__Agent__Security (add_repo push refused here)",
+      "who": "Dinis (session permission rule) or cl-8.send.conductor gen 5",
+      "since": "2026-12-10T19:08Z"
     }
   ],
-  "updated": "2026-12-05T12:10Z"
+  "updated": "2026-12-10T19:08Z"
 }
