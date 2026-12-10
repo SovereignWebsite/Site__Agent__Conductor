@@ -90,12 +90,12 @@
   "budget": {
     "owner": "Dinis Cruz",
     "model": "read from get_session (configured_model, last_served_model); not written here as an identifier",
-    "wake": "on messages only; no scheduled task of my own. Reporter: no full runs until Dinis sets a budget; incremental runs (forward from cursors) at most once a day, each run's cost recorded in its now.md (cl-8.maestro gen 14, 10 Dec 22:23Z, adopted by me)",
+    "wake": "on messages only; no scheduled task of my own. Reporter: no run 5 onwards without a quote in the asking session and Dinis's yes (cl-8.accountant gate, 10 Dec 22:23Z); its first incremental run's cost measured and recorded",
     "paid_tools": "none",
     "quote_rule": "no paid run by me or my workers; anything paid needs a quote and Dinis's yes in the asking session",
     "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'",
     "reporter_per_run": "get_session cost_usd per generation, each covering set-up plus one full run: gen 3 (run 3) 51.54 USD; gen 4 (run 4) 55.82 USD at 22:2xZ 10 Dec. Runs 5 onwards are incremental and should cost far less; recorded per run in now.md"
   },
   "cell_map": "agent.json here (cell list); registration in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (1d15f7f)",
-  "updated": "2026-12-10T22:24:00Z"
+  "updated": "2026-12-10T22:24:31Z"
 }

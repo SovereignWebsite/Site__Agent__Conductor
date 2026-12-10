@@ -72,7 +72,7 @@
       "since": "2026-12-04T11:28:57Z"
     }
   ],
-  "updated": "2026-12-04T18:56:22Z",
+  "updated": "2026-12-10T22:24:31Z",
   "asks": [
     {
       "ask": "monitor that every repository is fixed after the newsroom refactor; a GitHub agent in the observability cell; a cell for cells monitoring",
