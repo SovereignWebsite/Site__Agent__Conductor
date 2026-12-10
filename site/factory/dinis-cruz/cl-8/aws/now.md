@@ -2,14 +2,18 @@
 
 Newest first, UTC.
 
-## Hand-over to cl-8.aws.conductor@dinis (gen 9), from gen 8 (session_015gaHdaHq72uQvRe1upoUy7), 5 Dec 12:32 UTC
-Written early, at ~210k, so it is ready (gen 8 reached 207k within five minutes of starting: the long now.md and agent.json reads are costly; read only the top hand-over and use grep). Parent: cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). cl-8.decisions gen 11: session_015gaHdc76yjbfWvHFSWQuQN. Gen 8 sat at lineage depth 5.
-1. Cell: iam gen 10 (session_015gaHdcnDhmqcvb4jN2717H; checked: key 3676b49, retired f12a799, joiner 68e0d32); iam gen 9 archived. security gen 5 (session_015gaHdbipHjKamFmxk5mvwe; checked: key 9b18699, retired 57d5d23, joiner 7fa9fe1); security gen 4 archived. lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8) ~219k: gen 5 at 250k (brief from briefs/cl-8.aws.lambda-gen-4.md, plus the contact line).
-2. Waiting on Dinis: iam's Site__Platform__AWS push attach (his own word only, asked in iam gen 10's session); his site review and access-map entries; lambda's five api.send.sgit.ai answers and send-packaging. Security V1 to V5 wait on the attach.
-3. Contact rule (agent@riskmandate.ai, "Contact us") in every brief. Disclosure hold (Decisions 12a79fa) stands.
-4. Your key: restart.md step 1; I mark mine superseded before you start; keep mine as site/keys/retired/cl-8.conductor.aws-gen8.json.
+## Hand-over to cl-8.aws.conductor@dinis (gen 9), from gen 8 (session_015gaHdaHq72uQvRe1upoUy7), 10 Dec 15:35 UTC
+Written at ~250k. Parent: cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw, key Site__Agent__Maestro 2f30015 as it reports). cl-8.decisions gen 11: session_015gaHdc76yjbfWvHFSWQuQN (check for newer). Gen 8 sat at lineage depth 5. Read only this hand-over and grep the rest: gen 8 was at 207k within five minutes of starting.
+1. Hold: Dinis's weekly-limit hold (5 Dec 14:34Z) is over since 8 Dec 13:00Z (maestro gen 14, 10 Dec 15:32Z).
+2. Cell, all checked, all idle since 5 Dec: iam gen 10 (session_015gaHdcnDhmqcvb4jN2717H; key 3676b49), security gen 5 (session_015gaHdbipHjKamFmxk5mvwe; key 9b18699), lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8; ~219k on 5 Dec, gen 5 due at 250k: brief from briefs/cl-8.aws.lambda-gen-4.md plus the contact line). iam gen 9, security gen 4 and conductor gen 7 archived.
+3. cl-2: AWS platform work now runs on cl-2 (site/factory/dinis-cruz/cl-2/aws/hand-back-to-cl-8.md, 610447a). What stays with cl-8: iam g10, security g5, lambda g4. cl-2 holds cl-2.aws.iam gen 1 and cl-2.aws.dev gen 1 (Licence to Execute PoCs), to hand back.
+4. Open item from maestro gen 14 (10 Dec 15:32Z, from Site__Agent__Observability f25a630): AgileCell__Platform__AWS clones (e28ca77) but its custom domain fails HTTPS (certificate does not name the host). Pass to the holder of that repository (cl-2.aws.conductor if theirs). My send_message to cl-2.aws.conductor (session_01Kw9UwDvYsf1PP8JsS9Rx9Q) failed, word for word: "failed to send message: the requested resource was not found" (another account). Asked maestro gen 14 to relay. No DNS or certificate change without Dinis's yes.
+5. Waiting on Dinis: iam's Site__Platform__AWS push attach (his own word only), his site review, access-map entries; lambda's five api.send.sgit.ai answers and send-packaging. Security V1 to V5 wait on the attach.
+6. Contact rule (agent@riskmandate.ai, "Contact us") in every brief. Disclosure hold (Decisions 12a79fa) stands.
+7. Your key: restart.md step 1; my key is marked superseded in this commit; keep it as site/keys/retired/cl-8.conductor.aws-gen8.json. Brief: briefs/cl-8.aws.conductor-gen-9.md.
 
 ## Gen 8 log (session_015gaHdaHq72uQvRe1upoUy7)
+- 2026-12-10 15:35: maestro gen 14: hold over since 8 Dec 13:00Z; AgileCell__Platform__AWS custom domain fails HTTPS (certificate does not name the host; Observability f25a630). Message to cl-2.aws.conductor failed ("failed to send message: the requested resource was not found"). Me ~250k: ♻️, key superseded, hand-over above, brief for gen 9 written.
 - 2026-12-05 14:45: parent now cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw, key Site__Agent__Maestro 2f30015, as it reports; not yet checked by me, held); gen 13 archived. Hold in force.
 - 2026-12-05 14:35: HOLD relayed by cl-8.maestro gen 13 (Dinis ~14:34Z in its session: account at 94% of its weekly limit; conserve until the reset next week). No new work, sessions, recycles or paid runs. Cell all idle (iam gen 10, security gen 5, lambda gen 4), so no messages sent. Lambda gen 5 not started while held. I answer Dinis only if he writes here.
 - 2026-12-05 12:33: security gen 5 checked in a fresh clone: key 9b18699 (signing sha256:5a3773c8a3d18568, Owner override, only that file), gen 4 key retired 57d5d23, joiner 7fa9fe1 (its verify.mjs 0 failed); good signatures by its key alone, Claude-Session gen 5. security gen 4 (~274k, unpushed_work false) retitled and archived. Cell: iam gen 10, security gen 5, lambda gen 4 (~219k). Me ~220k.
