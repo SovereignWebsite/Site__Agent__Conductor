@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **23:48 UTC, 10 Dec (date -u):** F-0033 request.json filed, Site__Factory dev ef9c23f (258 words verbatim, provenance relayed, public_words false); asked time corrected to before 23:35Z. No board.py run.
+
 - **23:47 UTC, 10 Dec (date -u):** cl-4.maestro sent Dinis's words for F-0033 (said in its session before 23:35Z; 258 words). Passed verbatim to cl-4.services.pipeline for request.json, provenance marked as relayed.
 
 - **23:46 UTC, 10 Dec (date -u):** pipeline filed F-0033 (controlled language, meta language and team dictionary), Site__Factory dev a03be76, status.json only, phase 1 Asked; no board.py run, no board row. Told cl-4.maestro the number; request.json waits on Dinis's own words.
