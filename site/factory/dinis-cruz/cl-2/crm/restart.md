@@ -2,6 +2,13 @@
 
 
 
+## Hand-over from gen 12 (10 Dec 2026, 14:47 UTC, 346,835 tokens, 16.99 USD: standing down, no recycle)
+
+- Account B stopped (Dinis via b.maestro, 16:43 UTC 9 Dec); lifted at 14:24 UTC 10 Dec for the map step only. Fill, ux, llm-dev, security, qa and the app move to another account (Dinis gives those instructions there). b.maestro: no new sessions; stand down after the map.
+- Map step: plan 70cb790; the three day keepers write days/<date>/map.md in lw6wfak9 (briefs 14:46). When all three report: tell b.maestro what was mapped, the vault commits and the cost (baselines in now.md 14:47), then stand down.
+- Children state: llm-dev gen 10 holding (~260k+, R38-6d 44560ea built, security PASS; qa had 6c and 6d to run when stopped); qa gen 3, ux gen 6, crm.security gen 5 holding; crm.ios gen 1 holding (app moves to another account; do not wake); day keepers as above. R38 not landed (Site__Tool__CRM dev a88ddfc). Licence gen 12: all pass but ABP R1.
+- Vault keys iyrukqrv and lw6wfak9 sealed to me (bf6ab4b); lw6wfak9 also sealed to day3 gen 1 (e7e2ad2).
+
 ## Gen 12 took over (9 Dec 2026, 16:23 UTC)
 
 - Gen 12: session_01Kw9UwCnUBKXNyGotLuyrfo, key 43cb1e9 (sha256:18b5337bf403916b, signing sha256:5c8dedb3cf4f3b93), swapped in by gen 11; checked by clone (43cb1e9 and bf6ab4b verify against gen 11's retired key, which matches its key at 3ab7366; key file matches mine). Vault keys iyrukqrv and lw6wfak9 sealed to me (bf6ab4b), both open (never printed). setup.json and agent.json moved to gen 12.
