@@ -5,7 +5,7 @@
 - Name cl-8.crm.conductor@dinis (gen 7), signs cl-8.conductor.crm-7@dinis, session_015gaHdb8HeiLXaxEQJSV8Q5; parent cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw). Start prompt: Site__Agent__Maestro site/factory/dinis-cruz/cl-8/starts/2026-12-10__crm.conductor-gen7.md (66d22e3).
 - The cell now holds the CRM and Black Hat Europe follow-up from account B. Read: cl-2/crm/2026-12-10__handover-to-cl-8.md and cl-2/crm/plans/2026-12-10__black-hat-analyses-in-the-crm.md (in this repository), then now.md top, sessions.json, start-prompts/.
 - ssh-keygen may be missing at start: tools/setup-signing.sh installs it. To verify a commit by key file without it, an SSHSIG check in Node works (verify the gpgsig over the commit object without the gpgsig header).
-- At 380k (or Dinis working here: compact): ♻️, hand-over here, ask cl-8.maestro for gen 8; reseal lw6wfak9 and iyrukqrv to gen 8 in sealed/ before archive.
+- Compaction rule: Dinis works in this session, so I compact rather than recycle (CLAUDE.md; Dinis 8 Dec ~00:54 UTC); after a compaction reload this block, now.md top, sessions.json, licence-round.md. If he stops working here: ♻️ and hand-over at 380k on a real get_session read, ask cl-8.maestro for gen 8, reseal lw6wfak9 and iyrukqrv to gen 8 in sealed/ before archive.
 
 ---
 

@@ -52,7 +52,41 @@
     "lanes": "R1: Dinis's one-sentence yes to my lane, typed in this session"
   },
   "credentials_used": [
-    "own signing key made in this session with tools/setup-signing.sh at 15:02 UTC 10 Dec (public half 28e30cf)"
+    "own signing key made in this session (public half 28e30cf)",
+    "vault keys lw6wfak9 and iyrukqrv, resealed to me by cl-8.maestro gen 14 (Site__Agent__Maestro 6aa26c5), used only to reseal to children"
   ],
-  "updated_at": "2026-12-10T15:05Z"
+  "updated_at": "2026-12-10T19:06Z",
+  "model": {
+    "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
+    "last_read": "2026-12-10T15:16Z, default model"
+  },
+  "budget": {
+    "quote": "conducting 5 to 10 USD per day",
+    "spent": "unknown for me (get_session reads context 0); children's spend in now.md and licence-round.md",
+    "rule": "no paid run or paid tool without a quote and Dinis's yes in this session"
+  },
+  "repositories_by_kind": {
+    "agent_type": "SovereignWebsite/Site__Agent__Conductor (push)",
+    "cell": "SovereignWebsite/AgileCell__Tool__CRM (read by clone; cl-4's record)",
+    "project": "SovereignWebsite/Site__Tool__CRM (read by clone; lands via cl-8.crm.keeper)",
+    "other_read": [
+      "Site__Agent__Maestro",
+      "Site__Agent__CRM",
+      "Site__Agent__LLM",
+      "Site__Agent__UX",
+      "Site__Agent__Security",
+      "Site__Agent__QA",
+      "Site__Agent__Dev-iOS",
+      "Site__Agent__Researcher",
+      "Site__Agent__Ontologist",
+      "Site__Agent__Librarian",
+      "Site__Agent__Design",
+      "Site__Agent__Outreach",
+      "Site__Agent__Agile-Cells",
+      "Site__Agent__Factory"
+    ]
+  },
+  "cell_map": "three-repositories.md (this area) for every agent of the cell; cell.json and org chart by cl-8.crm.cell (Site__Agent__Agile-Cells site/factory/dinis-cruz/cl-8/crm-cell/)",
+  "secrets_incidents": "none. Vault keys lw6wfak9 and iyrukqrv held as sealed files opened into 0600 files outside any repository, never printed; one full lw6wfak9 copy sealed to llm-dev gen 1 and ontologist at 15:13 UTC was withdrawn at 15:14 for the read-only form (both deleted or never opened; recorded in sealed/README.md)",
+  "lane_confirmation": "asked of Dinis in this session at ~19:06 UTC 10 Dec; pending"
 }
