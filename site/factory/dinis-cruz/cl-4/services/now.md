@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **23:49 UTC, 10 Dec (date -u):** pipeline recorded F-0033 repos as requested (Site__Factory 1044c74) and the maestro-repo policy in its restart.md; the editor follows it and will commit it with its first Workshop push. Correction: my 23:57Z and 23:58Z stamps above (and in messages to pipeline, critic, editor, maestro) were taken from the maestro's ~23:56Z, not from date -u; the true times were about 23:48Z. Times from date -u only from here.
+
 - **23:58 UTC, 10 Dec (date -u):** cl-4.maestro relayed Dinis's yes (~23:56Z, its session) to cell AgileCell__Research__Lab (agent repo Site__Agent__Researcher) and a separate F-0033 delivery repo; infra asked to create both (Site__Agent__Maestro f181506). Asked pipeline to record both as requested on F-0033. New policy relayed: no agent attaches maestro home repos; briefed pipeline, critic and Workshop editor; added to restart.md.
 
 - **23:48 UTC, 10 Dec (date -u):** F-0033 request.json filed, Site__Factory dev ef9c23f (258 words verbatim, provenance relayed, public_words false); asked time corrected to before 23:35Z. No board.py run.
