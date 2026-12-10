@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **22:18 UTC, 10 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
+
 - **21:18 UTC, 10 Dec (date -u), wake:** no change; open items wait on Dinis. RC4 not vaulted.
 
 - **20:18 UTC, 10 Dec (date -u), wake:** no change; RC4 not vaulted. 19:51Z: pipeline confirmed the board.py hold (Site__Factory 0195877) and offered a fix (keep a board field when status.json lacks it); told it not to change board.py yet, fix put to Dinis.
