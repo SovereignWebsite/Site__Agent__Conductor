@@ -1,5 +1,12 @@
 # cl-8.crm.conductor: now
 
+## 15:16 UTC 10 Dec: licence readiness; ontology; outreach sequence
+
+- cl-8.maestro (15:15) relays Dinis: "tell the team to operate normally"; licences wait for the issuer's push access. Reviewers: cl-8.jml g4, abp g3, security g6, accountant g3. Asked all twelve children to have key, agent.json, setup.json, role.md (never list, basis quoting Dinis), now.md, restart.md ready; my role.md now has its basis.
+- crm.security agreed llm-dev's R39-0 plan with P1 to P6 (Security 65f6ba6): 0a and 0b building.
+- Ontologist 09ab0a8 (15 types, 17 links, 13 follow-up steps): handed to llm-dev, ux, librarian, researcher. Outreach sequence 845727c (four steps then park, tiers A/B/C; four questions for Dinis, asked in its own session).
+- Keeper g4, vault-share g4, email g3 (idle since 5 Dec) not yet brought to licence readiness: next.
+
 ## 15:15 UTC 10 Dec: read-only vault form; R39-0a and 0b go
 
 - crm.security found the read-only route (read_key only). Sealed lw6wfak9 read-only form to llm-dev, ontologist, researcher, librarian, outreach (bc35ec4, keys checked by clone); full copies to llm-dev and ontologist withdrawn (asked to delete). Only blackhat-eu holds the full key. Security tests on a throwaway vault that a read-key holder cannot write.
