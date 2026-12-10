@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **23:58 UTC, 10 Dec (date -u):** cl-4.maestro relayed Dinis's yes (~23:56Z, its session) to cell AgileCell__Research__Lab (agent repo Site__Agent__Researcher) and a separate F-0033 delivery repo; infra asked to create both (Site__Agent__Maestro f181506). Asked pipeline to record both as requested on F-0033. New policy relayed: no agent attaches maestro home repos; briefed pipeline, critic and Workshop editor; added to restart.md.
+
 - **23:48 UTC, 10 Dec (date -u):** F-0033 request.json filed, Site__Factory dev ef9c23f (258 words verbatim, provenance relayed, public_words false); asked time corrected to before 23:35Z. No board.py run.
 
 - **23:47 UTC, 10 Dec (date -u):** cl-4.maestro sent Dinis's words for F-0033 (said in its session before 23:35Z; 258 words). Passed verbatim to cl-4.services.pipeline for request.json, provenance marked as relayed.

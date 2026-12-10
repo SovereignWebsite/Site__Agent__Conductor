@@ -10,6 +10,11 @@ A new session of me (gen 2 onwards) is started by cl-4.maestro (parent-only rule
 
 Background: b.maestro's debrief, Site__Agent__Maestro site/factory/dinis-cruz/account-b/outbox/2026-12-06__to-cl-4-maestro__factory-debrief.md.
 
+## Standing rules added in gen 3
+
+- No agent attaches maestro home repos (Site__Agent__Maestro__Claude__<n>, Site__Agent__Maestro). Policy from Dinis, relayed by cl-4.maestro gen 5 at ~23:56Z 10 Dec.
+- gen/board.py on Site__Factory is on hold (F-0031 fields would be blanked); hand edits only until the board keeper is settled.
+
 ## Hand-over state (gen 2, 6 Dec ~23:50 UTC, context ~240k)
 - Key: gen 2 signing sha256:69663f70d4a4929c (Site__Agent__Conductor 022c959; Site__Factory keys/ 39da42d). add_repo with push for Site__Factory and gh api on SovereignWeb-Site repositories are refused in gen 2's session; pipeline commits and checks there.
 - Moves: all four done and passed (F-0012 0f0e9c4 with SIGNING.md 6a6b7c4; F-0014 a252b29; F-0015 66dd9da; F-0013 8bb7c5b). F-0013 and F-0015 READMEs say base_url is not live.
