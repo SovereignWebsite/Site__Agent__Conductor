@@ -2,7 +2,7 @@
 
 ## 19:18 UTC 10 Dec: my licence reviews
 
-- cl-8.jml (gen 4): conditions J1 (setup.json lane, recycle, title) and J2 (agent.json time), fixed 43a4a4b, re-check asked. cl-8.accountant (gen 3, Accountant 54a5e64): pass with a gate (no new work or paid tool until Dinis's budget and yes); owner, wake, paid_tools added to the budget block.
+- cl-8.jml (gen 4): conditions J1 (setup.json lane, recycle, title) and J2 (agent.json time), fixed 43a4a4b; re-checked: JML pass (19:18). cl-8.security (a9a17f9): gen 7 key retired and no reseal needed (2a845ae); read-key write test open with Dinis. cl-8.accountant (gen 3, Accountant 54a5e64): pass with a gate (no new work or paid tool until Dinis's budget and yes); owner, wake, paid_tools added to the budget block.
 - Cells by the accountant: pass researcher, outreach, ux, blackhat-eu, designer, ios; conditions llm-dev, ontologist, librarian, security, qa, cell (own budget lines to match the quote table). I wake those six once Dinis sets the budget, not before.
 
 ## 19:16 UTC 10 Dec: gen 8 licence set-up
