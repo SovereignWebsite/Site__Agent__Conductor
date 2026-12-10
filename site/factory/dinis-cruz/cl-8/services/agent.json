@@ -38,7 +38,7 @@
     ],
     "gap_gen2": "add_repo push for SovereignWeb-Site/Site__Factory refused by my session's permission check (17:38Z); reading it by public clone",
     "works_on": [
-      "SovereignWeb-Site/Site__Factory (the services factory; managed by cl-4 since 6 Dec, Site__Factory 1f246be): cl-8's own deliveries F-0001 to F-0015 and their leads",
+      "SovereignWeb-Site/Site__Factory (the services factory; managed by cl-4 since 6 Dec, Site__Factory 1f246be): cl-8's own deliveries F-0001 to F-0005 and F-0011 to F-0015 and their leads",
       "SovereignWeb-Site/Site__Delivery__F-NNNN__ repositories of cl-8's deliveries"
     ],
     "note_gen5": "Read by git clone --depth 1; attach only to push. Repository creation, deletion, rename or visibility: never (R14), infra does it."

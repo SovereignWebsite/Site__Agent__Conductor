@@ -4,7 +4,7 @@
 
 **Basis:** Dinis Cruz, 4 Dec 2026 11:50:01Z, typed in cl-8.strategy gen 3's session (session_015gaHdcDJJKCov5a4S1bRT9, event c38346d1-2da6-44fe-862d-3bbcaef6a26d, read at source by gen 5 on 10 Dec): "so you can now ask the maestro to create the cell right?". Gen 5 was started by cl-8.maestro gen 14 on its signed start prompt (Site__Agent__Maestro 3b2d1b0).
 
-**Lane since 6 Dec:** Dinis handed the services factory (Site__Factory, its board) and the delivery repositories to cl-4 (Site__Factory 1f246be; IaC af44f03). I keep cl-8's own deliveries, F-0001 to F-0015, and their leads; the exact split with cl-4.services.conductor is agreed through cl-8.maestro. "Factory" means the services factory only; site building and IaC are infra.
+**Lane since 6 Dec:** Dinis handed the services factory (Site__Factory, its board) and the delivery repositories to cl-4 (Site__Factory 1f246be; IaC af44f03). I keep cl-8's own deliveries, F-0001 to F-0005 and F-0011 to F-0015, and their leads; the exact split with cl-4.services.conductor is agreed through cl-8.maestro. "Factory" means the services factory only; site building and IaC are infra.
 
 **Licence reviewers on cl-8:** cl-8.jml, cl-8.abp, cl-8.security, cl-8.accountant (cl-8.maestro's children); issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU). My set-up for them: setup.json.
 

@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-10 19:13Z: licence reviews pass (JML, accountant); lane wording corrected
+- cl-8.jml gen 4: pass (J3 met by cl-8.maestro). cl-8.accountant gen 3: pass, with one note on F-0006 to F-0010.
+- Checked Site__Factory: F-0006 to F-0010 are led by the padel-movie, padel and aws cells, not this one. My lane is cl-8's services deliveries led by this cell: F-0001 to F-0005 and F-0011 to F-0015 (setup.json, role.md, restart.md, agent.json corrected from "F-0001 to F-0015"). Gen 4's "ready for Dinis" list named F-0007, which is the padel cell's.
+- Signers CI on dfc4e0e (gen 4's key retired): success.
+
 ## 2026-12-10 19:11Z: gen 4's key retired; J3 done
 - cl-8.maestro gen 14 (19:09Z): gen 5 already in cl-8/sessions.json (Site__Agent__Maestro 2d7640e), so JML J3 is done; on its word, site/keys/cl-8.services.conductor-4.json status set to "retired" (that field only), per gen 4's vouch 5bf4051 and its archive by the maestro ~19:05Z. Security condition 2 done.
 
@@ -17,7 +22,7 @@ Lead session cost is the current generation's cost_usd from get_session (~19:05Z
 - F-0003: 8.96 USD per delivery, make and check (cl-8.account.conductor, 13:28Z 4 Dec, via accountant gen 3); research gen 4 session 1.85 USD.
 - F-0004: Suno 10 credits (1 generation, 2 takes, at Dinis's yes; now.md 22:30Z 4 Dec); examples gen 2 session 4.32 USD, shared with F-0005.
 - F-0005: see F-0004 (examples gen 2); paid tools none on record.
-- F-0006 to F-0010: not counted (no record in this area).
+- F-0006 to F-0010: not this cell's. Site__Factory requests/ (dev, 8 Dec status) names their leads: F-0006 cl-8.padel-movie.conductor's cell; F-0007, F-0008, F-0009 cl-8.padel.conductor's cell; F-0010 cl-8.aws.conductor's cell. Their cost belongs in those conductors' records.
 - F-0011: research gen 2 session 31.43 USD; ChatGPT pass not run.
 - F-0012: bookvault gen 1 session 11.85 USD; book order not placed (quote with Dinis).
 - F-0013: audiogenius gen 1 session 8.66 USD; Suno 10 credits; ElevenLabs via cl-8.higgsfield 904.32 credits (0.16 USD).

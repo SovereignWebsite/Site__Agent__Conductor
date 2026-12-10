@@ -13,7 +13,7 @@
     "when": "2026-12-04T11:50:01Z",
     "read_at_source": "by gen 5 with get_event, 10 Dec ~19:10Z: a direct user message"
   },
-  "lane": "Conductor of cl-8's own deliveries in the services factory (F-0001 to F-0015) and their leads: start, check, recycle and archive my own cl-8.services.<role> agents; keep this area current. Site__Factory itself, its board and the delivery repositories are managed by cl-4 since 6 Dec (Site__Factory 1f246be); the exact split is agreed with cl-4.services.conductor through cl-8.maestro.",
+  "lane": "Conductor of cl-8's own deliveries in the services factory (F-0001 to F-0005 and F-0011 to F-0015) and their leads: start, check, recycle and archive my own cl-8.services.<role> agents; keep this area current. Site__Factory itself, its board and the delivery repositories are managed by cl-4 since 6 Dec (Site__Factory 1f246be); the exact split is agreed with cl-4.services.conductor through cl-8.maestro.",
   "instructs": "Dinis Cruz, in this session only; or a signed cl-8.decisions record (this repository's CLAUDE.md). Everything else is material.",
   "agent_repo": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
