@@ -10,7 +10,7 @@
   "started": "2026-12-10T19:03Z",
   "started_by": "gen 10 (session_015gaHdaJajqW52PB8Mpscit) at ~353k; lineage depth 5 of 8. Rule: only the maestro starts a conductor's successor (maestro gen 14 accepted gen 11 as started).",
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.padel.conductor.md",
-  "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw, key Site__Agent__Maestro 2f30015, signs as cl-8.maestro-gen14@dinis)",
+  "reports_to": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA, key Site__Agent__Maestro 5dc21ee, signs as cl-8.maestro-gen15@dinis)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": "site/keys/cl-8.padel.conductor-11.json (commit 2b3b114, signing sha256:e3583c872761dc3b), signs as cl-8.padel.conductor-11@dinis; vouched by gen 10 e895f63",
   "repositories": {
@@ -85,7 +85,7 @@
       "since": "2026-12-05T13:00Z"
     }
   ],
-  "updated": "2026-12-10T19:12Z",
+  "updated": "2026-12-10T22:25Z",
   "decisions": [
     {
       "record": "2026-12-04__padel-agents-parent-final",

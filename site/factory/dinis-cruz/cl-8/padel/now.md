@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-10 22:25: MAESTRO gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA) key Site__Agent__Maestro 5dc21ee (key file only, trailers Agent: cl-8.maestro-gen15@dinis and that session) verified against that key alone (ECDSA SHA256:T+CgqMKtLHigpDfKj7nvYE6bI6EyUoOyPta9LPz2U+8); gen 14 archived. I report to gen 15; licence questions go there.
 - 2026-12-10 22:22: LICENCE: security pass (Site__Agent__Security d8face9), JML pass, accountant pass; ABP fixes ea894a7 go to cl-3.abp via the maestro; then R1 is Dinis in this session.
 - 2026-12-10 22:21: ABP (cl-3.abp bff070f, via maestro): PAD1 lane basis quoted in role.md (Dinis ~04:34Z 4 Dec, record b18d8aa; move confirmed 11:07:38Z, 357bb33); PAD2 Wrong session line added; PAD3 Never list now covers outreach, paid runs, repositories (R14) and publishing.
 - 2026-12-10 19:16: THREE REPOS 2/9: richard-keeper g6 (241k): agent missing, cell missing, project Site__Sport__Padel__Richard (agent.json 5411dd6); merged researcher's note 914240c. f3545f4 not known to it: author cl-1.site.padel-richard@dinis, session_018yvwtQT8TzJf8SKTfsm9wN, adds only its key file; untouched. It ♻️'d at its old 250k line (hand-over 8a30897); told it the recycle point is 380k, back to 🟢, tell me near 360k, then I start gen 7.
