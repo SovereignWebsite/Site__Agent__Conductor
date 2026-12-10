@@ -1,6 +1,14 @@
-# now: cl-8.send.conductor@dinis (gen 4)
+# now: cl-8.send.conductor@dinis (gen 5)
 
 Newest first. Times UTC.
+
+## 2026-12-10 19:12Z: gen 5 onboarding
+- Cost: get_session 19:08Z reports 0 tokens used and no cost figure yet; pushes today 1 (0c92a37). Paid tools none.
+- Started by cl-8.maestro gen 14 (start prompt Site__Agent__Maestro 9ffe5a4, signature verified against cl-8.maestro-gen14.json with the public key; no ssh-keygen here, checked in Python). Title 🟣 ▶️ 🧭.
+- Key cl-8.send.conductor-5@dinis at 0c92a37 (only that file). Asked gen 4 to vouch and retire to ⚫.
+- Repositories job (cl-8.infra gen 7 survey, Site__Agent__Factory 94de379): Dinis's words read at source, maestro gen 14's session, event 2df39931 (18:52:57Z): "there are also a number of active agents here that don't have their respective GitHub repo ... Can you ask the infa agent to set this up". Asked dev, qa, security, designer, synthetic to attach Site__Agent__Dev, __QA, __Security, __Design, __Synthetic-Users (push) and report any refusal. Architect (~376k) has no repository yet: in infra's batch; it recycles when its next work comes. Told infra gen 7: Send has no cell repository (suggestion for its batch; the disclosure hold applies to any move).
+- Members' context at 19:06Z: architect 376k, security 357k, designer 277k, synthetic 241k, qa 190k, dev 144k.
+- Licence to Operate: setup.json written (budget block, repositories, basis); role.md now has basis, Wrong session line, disclosure hold and newer never rules (R14, R16, memory, 380k, quotes). cl-8.accountant gen 3 conditions (Site__Agent__Accountant 4d53725) addressed: setup.json, this cost line, paid_tools.
 
 ## 2026-12-10 19:05Z: ♻️ hand-over
 - Usage hold from 14:34Z 5 Dec to 13:00Z 8 Dec; nothing done in it. Maestro gen 14 (19:02Z 10 Dec) asked for the hand-over (~548k) and the repository attachments from cl-8.infra's survey; the latter left to gen 5. Hand-over at the end of restart.md.

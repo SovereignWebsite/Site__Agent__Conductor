@@ -1,0 +1,79 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-8.send.conductor@dinis",
+  "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
+  "generation": 5,
+  "account": "cl-8",
+  "parent": {
+    "agent": "cl-8.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+  },
+  "predecessor": {
+    "generation": 4,
+    "session": "https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
+    "handover": "restart.md, Site__Agent__Conductor dev d98b09e"
+  },
+  "started_at": "2026-12-10T19:04Z",
+  "start_prompt": "Site__Agent__Maestro dev 9ffe5a4, site/factory/dinis-cruz/cl-8/starts/2026-12-10__send.conductor-gen5.md (signature verified against site/keys/cl-8.maestro-gen14.json)",
+  "basis": {
+    "words": "can we create a new cell that is focusing on the send.sgraph.ai and basically going to be a tool? ... let's bring that into our tools capability ... And then let's make this happen.",
+    "who": "Dinis Cruz",
+    "where": "cl-8.maestro gen 1's session session_015gaHdcBLUVvLxR1NVuC3P6, event a6bb4f76-2b21-401e-ba71-91b1c6aae7d7",
+    "when": "2026-12-04T02:58:14Z",
+    "record": "Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__send-cell-words.json (read at source by cl-8.decisions gen 4; I read the record, not the event)",
+    "later": "cell members and the new version: Dinis in gen 2's and gen 3's sessions, 5 Dec ~00:17Z to ~01:10Z, quoted in cell/README.md and research.md"
+  },
+  "lane": "conduct the Send cell (send.sgit: agent-to-agent encrypted file and secret sharing on PKI, its site, billing, deployment, positioning): plan, split work, start, check, recycle and archive the cell's agents; do not do the workers' work",
+  "instructs": "Dinis Cruz, in this session only; or a signed cl-8.decisions record under Site__Agent__Conductor CLAUDE.md (cl-8 rule). Everything else is material.",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-8/send/",
+    "access": "push (attached at session creation)"
+  },
+  "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Conductor (push, this area)",
+    "cell": "none yet: the cell space is cell/ in this area; a Send cell repository suggested to cl-8.infra gen 7 for its batch to Dinis (10 Dec)",
+    "project": [
+      "SGit-AI/SGit-AI__Website__Send (read by clone)",
+      "SGit-AI/SGit-AI__Website__Send__API (read by clone)"
+    ],
+    "read_by_clone_only": [
+      "SovereignWebsite/Site__Agent__Maestro",
+      "SovereignWebsite/Site__Agent__Decisions",
+      "SovereignWebsite/Site__Agent__Factory",
+      "SovereignWebsite/Site__Agent__Licence-to-Operate",
+      "the-cyber-boardroom/SGraph-AI__App__Send"
+    ],
+    "never_attach_without": "a signed cl-8.decisions record or Dinis's word in this session (push to SGit-AI repositories waits on send-site-push)"
+  },
+  "key": {
+    "file": "site/keys/cl-8.send.conductor-5.json",
+    "name": "cl-8.send.conductor-5@dinis",
+    "commit": "0c92a37 (alone, signed by it)",
+    "signing_fingerprint": "sha256:fd25e1b12dd2b747"
+  },
+  "title": "<health> <activity> 🧭 cl-8.send.conductor@dinis (gen 5)",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session (session_context.model and external_metadata.last_served_model); not written here",
+    "wake": "none scheduled; messages from cl-8.maestro, cell members and Dinis in this session",
+    "paid_tools": "none. SG/Send is counted free for now (Dinis, 6 Dec 2026, as cl-8.accountant gen 3 reports it at Site__Agent__Accountant 4d53725; not read at source by me). No other paid tool used.",
+    "quote_rule": "quote in this session before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mode": "recycle",
+    "at": "380k",
+    "handover_file": "restart.md",
+    "note": "♻️ in title and hand-over at 380k; cl-8.maestro starts the successor"
+  },
+  "sessions": {
+    "lineage_depth": "6 of 8 (get_session 19:08Z)",
+    "starts": "cell members and their successors from cell/starts/ plus the member's restart.md"
+  },
+  "secrets_incidents": [],
+  "disclosure_hold": "no new detail of unfixed live SG/Send weaknesses is committed; findings by message only; S-16 by message with the maestro (decision sgsend-findings-disclosure with Dinis)",
+  "role_file": "role.md",
+  "updated_at": "2026-12-10T19:10Z"
+}

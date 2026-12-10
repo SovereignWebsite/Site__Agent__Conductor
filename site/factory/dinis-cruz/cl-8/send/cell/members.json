@@ -1,80 +1,86 @@
 {
-  "cell": "Send",
-  "account": "cl-8",
-  "conductor": {
-    "agent": "cl-8.send.conductor@dinis",
-    "generation": 4,
-    "session": "https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
-    "key": "site/keys/cl-8.send.conductor-4.json"
+ "cell": "Send",
+ "account": "cl-8",
+ "conductor": {
+  "agent": "cl-8.send.conductor@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
+  "key": "site/keys/cl-8.send.conductor-5.json"
+ },
+ "members": [
+  {
+   "role": "architect",
+   "agent": "cl-8.send.architect@dinis",
+   "generation": 1,
+   "state": "set up; S-2 in review (f4b76ee)",
+   "session": "https://claude.ai/code/session_015gaHddRZ28d4Yw1DTny74e",
+   "key": "site/keys/cl-8.send.architect.json (0598744; verified against that key alone by the conductor, 01:21Z)",
+   "area": "site/factory/dinis-cruz/cl-8/send/architect/",
+   "start_prompt": "starts/cl-8.send.architect.md",
+   "borrowed_from": null,
+   "agent_type_repository": "none yet (in cl-8.infra gen 7's batch for Dinis)"
   },
-  "members": [
-    {
-      "role": "architect",
-      "agent": "cl-8.send.architect@dinis",
-      "generation": 1,
-      "state": "set up; S-2 in review (f4b76ee)",
-      "session": "https://claude.ai/code/session_015gaHddRZ28d4Yw1DTny74e",
-      "key": "site/keys/cl-8.send.architect.json (0598744; verified against that key alone by the conductor, 01:21Z)",
-      "area": "site/factory/dinis-cruz/cl-8/send/architect/",
-      "start_prompt": "starts/cl-8.send.architect.md",
-      "borrowed_from": null
-    },
-    {
-      "role": "designer",
-      "agent": "cl-8.send.designer@dinis",
-      "generation": 1,
-      "state": "set up; S-3 in review (98b23a6)",
-      "session": "https://claude.ai/code/session_015gaHdaaRVhScuJ3e4cqZ7w",
-      "key": "site/keys/cl-8.send.designer.json (534f834; verified against that key alone by the conductor, 01:21Z)",
-      "area": "site/factory/dinis-cruz/cl-8/send/designer/",
-      "start_prompt": "starts/cl-8.send.designer.md",
-      "borrowed_from": null
-    },
-    {
-      "role": "dev",
-      "agent": "cl-8.send.dev@dinis",
-      "generation": 2,
-      "state": "gen 2 set up; v0.1.2 rebuilt from patches, 59 of 59, gate passes (232c0d4); idle, waiting on Dinis",
-      "session": "https://claude.ai/code/session_015gaHdaLmCvdUUK9v77CkEm",
-      "key": "site/keys/cl-8.send.dev-2.json (0f1bd6d; verified against that key alone by conductor gen 4, 11:37Z)",
-      "area": "site/factory/dinis-cruz/cl-8/send/dev/",
-      "start_prompt": "starts/cl-8.send.dev.md",
-      "borrowed_from": null
-    },
-    {
-      "role": "qa",
-      "agent": "cl-8.send.qa@dinis",
-      "generation": 2,
-      "state": "gen 2 set up; v0.1.2 rerun 59 of 59, suites 53 of 54 (857a1be); idle",
-      "session": "https://claude.ai/code/session_015gaHdaCHyJe72L4edxSyiZ",
-      "key": "site/keys/cl-8.send.qa-2.json (4512775; verified against that key alone by conductor gen 4, 11:37Z)",
-      "area": "site/factory/dinis-cruz/cl-8/send/qa/",
-      "start_prompt": "starts/cl-8.send.qa.md",
-      "borrowed_from": null
-    },
-    {
-      "role": "security",
-      "agent": "cl-8.send.security@dinis",
-      "generation": 1,
-      "state": "set up; S-6 doing",
-      "session": "https://claude.ai/code/session_015gaHdd4rKeL7u7q6oECoMi",
-      "key": "site/keys/cl-8.send.security.json (e6d05f8; verified against that key alone by the conductor, 01:17Z)",
-      "area": "site/factory/dinis-cruz/cl-8/send/security/",
-      "start_prompt": "starts/cl-8.send.security.md",
-      "borrowed_from": null
-    },
-    {
-      "role": "synthetic",
-      "agent": "cl-8.send.synthetic@dinis",
-      "generation": 1,
-      "state": "set up; S-7 doing",
-      "session": "https://claude.ai/code/session_015gaHdcZRGPPKaPF78xRGbZ",
-      "key": "site/keys/cl-8.send.synthetic.json (48bfb87; it and 570e5e3 verified against that key alone by the conductor, 01:17Z)",
-      "area": "site/factory/dinis-cruz/cl-8/send/synthetic/",
-      "start_prompt": "starts/cl-8.send.synthetic.md",
-      "borrowed_from": null
-    }
-  ],
-  "note": "The conductor (gen 4) is at lineage depth 1 and starts and recycles members itself from starts/ plus the member's restart.md. Gen 1 members were started by cl-8.maestro gen 8 on e53d1be.",
-  "updated": "2026-12-05T11:37Z"
+  {
+   "role": "designer",
+   "agent": "cl-8.send.designer@dinis",
+   "generation": 1,
+   "state": "set up; S-3 in review (98b23a6)",
+   "session": "https://claude.ai/code/session_015gaHdaaRVhScuJ3e4cqZ7w",
+   "key": "site/keys/cl-8.send.designer.json (534f834; verified against that key alone by the conductor, 01:21Z)",
+   "area": "site/factory/dinis-cruz/cl-8/send/designer/",
+   "start_prompt": "starts/cl-8.send.designer.md",
+   "borrowed_from": null,
+   "agent_type_repository": "SovereignWebsite/Site__Agent__Design (asked to attach 10 Dec, gen 5)"
+  },
+  {
+   "role": "dev",
+   "agent": "cl-8.send.dev@dinis",
+   "generation": 2,
+   "state": "gen 2 set up; v0.1.2 rebuilt from patches, 59 of 59, gate passes (232c0d4); idle, waiting on Dinis",
+   "session": "https://claude.ai/code/session_015gaHdaLmCvdUUK9v77CkEm",
+   "key": "site/keys/cl-8.send.dev-2.json (0f1bd6d; verified against that key alone by conductor gen 4, 11:37Z)",
+   "area": "site/factory/dinis-cruz/cl-8/send/dev/",
+   "start_prompt": "starts/cl-8.send.dev.md",
+   "borrowed_from": null,
+   "agent_type_repository": "SovereignWebsite/Site__Agent__Dev (asked to attach 10 Dec, gen 5)"
+  },
+  {
+   "role": "qa",
+   "agent": "cl-8.send.qa@dinis",
+   "generation": 2,
+   "state": "gen 2 set up; v0.1.2 rerun 59 of 59, suites 53 of 54 (857a1be); idle",
+   "session": "https://claude.ai/code/session_015gaHdaCHyJe72L4edxSyiZ",
+   "key": "site/keys/cl-8.send.qa-2.json (4512775; verified against that key alone by conductor gen 4, 11:37Z)",
+   "area": "site/factory/dinis-cruz/cl-8/send/qa/",
+   "start_prompt": "starts/cl-8.send.qa.md",
+   "borrowed_from": null,
+   "agent_type_repository": "SovereignWebsite/Site__Agent__QA (asked to attach 10 Dec, gen 5)"
+  },
+  {
+   "role": "security",
+   "agent": "cl-8.send.security@dinis",
+   "generation": 1,
+   "state": "set up; S-6 doing",
+   "session": "https://claude.ai/code/session_015gaHdd4rKeL7u7q6oECoMi",
+   "key": "site/keys/cl-8.send.security.json (e6d05f8; verified against that key alone by the conductor, 01:17Z)",
+   "area": "site/factory/dinis-cruz/cl-8/send/security/",
+   "start_prompt": "starts/cl-8.send.security.md",
+   "borrowed_from": null,
+   "agent_type_repository": "SovereignWebsite/Site__Agent__Security (asked to attach 10 Dec, gen 5)"
+  },
+  {
+   "role": "synthetic",
+   "agent": "cl-8.send.synthetic@dinis",
+   "generation": 1,
+   "state": "set up; S-7 doing",
+   "session": "https://claude.ai/code/session_015gaHdcZRGPPKaPF78xRGbZ",
+   "key": "site/keys/cl-8.send.synthetic.json (48bfb87; it and 570e5e3 verified against that key alone by the conductor, 01:17Z)",
+   "area": "site/factory/dinis-cruz/cl-8/send/synthetic/",
+   "start_prompt": "starts/cl-8.send.synthetic.md",
+   "borrowed_from": null,
+   "agent_type_repository": "SovereignWebsite/Site__Agent__Synthetic-Users (asked to attach 10 Dec, gen 5)"
+  }
+ ],
+ "note": "The conductor (gen 4) is at lineage depth 1 and starts and recycles members itself from starts/ plus the member's restart.md. Gen 1 members were started by cl-8.maestro gen 8 on e53d1be.",
+ "updated": "2026-12-10T19:12Z"
 }

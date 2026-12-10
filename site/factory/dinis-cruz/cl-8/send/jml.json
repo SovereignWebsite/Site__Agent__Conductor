@@ -2,12 +2,12 @@
   "schema": "agent.jml/1",
   "event": "joiner",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "gen 3 replaces gen 2 (session_015gaHdehBtWCnuykqLcSiot, context ~250k; hand-over e6f5ffa)",
+  "change": "gen 5 replaces gen 4 (session_015gaHddgtGLrYuDsywAiHYh, context ~548k; hand-over d98b09e)",
   "agent": "cl-8.send.conductor@dinis",
   "account": "cl-8",
   "cell": "Send",
-  "session": "https://claude.ai/code/session_015gaHdcoWbDKw6qbj3Mqn3g",
-  "at": "2026-12-05T00:23Z",
+  "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
+  "at": "2026-12-10T19:10Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "dd8d9cb",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' dd8d9cb",
-        "out": "cl-8.send.conductor-3@dinis"
+        "commit": "0c92a37",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 0c92a37",
+        "out": "cl-8.send.conductor-5@dinis"
       },
-      "note": "Session title: 🟢 ▶️ 🧭 cl-8.send.conductor@dinis (gen 3). Key name cl-8.send.conductor-3@dinis."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.send.conductor@dinis (gen 5) while onboarding. Key name cl-8.send.conductor-5@dinis."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdcoWbDKw6qbj3Mqn3g",
+        "url": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
         "path": "site/factory/dinis-cruz/cl-8/send/agent.json"
       },
-      "note": "Generation 3. Predecessor gen 2, session_015gaHdehBtWCnuykqLcSiot."
+      "note": "Generation 5. Predecessor gen 4, session_015gaHddgtGLrYuDsywAiHYh. Started by cl-8.maestro gen 14 (start prompt Site__Agent__Maestro 9ffe5a4, signature verified)."
     },
     {
       "group": "identity",
@@ -41,11 +41,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "path": "site/keys/cl-8.send.conductor-3.json",
-        "commit": "dd8d9cb",
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-8.send.conductor-3.json"
+        "commit": "0c92a37",
+        "path": "site/keys/cl-8.send.conductor-5.json"
       },
-      "note": "fingerprint sha256:c62997af174c4b90, signing sha256:677d2e2d6ca90119. A session key."
+      "note": "Commit holds only the key file. Signing sha256:fd25e1b12dd2b747. Vouch asked of gen 4."
     },
     {
       "group": "identity",
@@ -54,11 +53,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "dd8d9cb",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> verify-commit dd8d9cb",
-        "out": "Good \"git\" signature ... ECDSA key SHA256:FR96yqgPTb+Kh2sOtrsCykeIH3C4X8gwml5iiyeWr4c"
+        "commit": "0c92a37"
       },
-      "note": ""
+      "note": "Signed with the session key; later commits signed with the same key."
     },
     {
       "group": "identity",
@@ -187,7 +184,7 @@
         "commit": "dd8d9cb",
         "tool": "source repository at creation"
       },
-      "note": "Site__Agent__Conductor push (pushed dd8d9cb). Site__Agent__Maestro, Site__Agent__Decisions read by clone. No refusals."
+      "note": "Home Site__Agent__Conductor (push). Cell repository: none (suggested to cl-8.infra gen 7, 10 Dec). Project SGit-AI__Website__Send and __API read by clone; push waits on send-site-push. Listed in setup.json repositories."
     },
     {
       "group": "access",
@@ -245,7 +242,7 @@
         "source": "record 2026-12-04__parent-starts (Dinis 04:09:20Z, event 8b0e53c4); my start prompt from cl-8.maestro gen 4",
         "tool": "create_session (not used)"
       },
-      "note": "No cell agent live."
+      "note": "Lineage depth 6 of 8 (get_session 19:08Z). Members started from cell/starts/."
     }
   ]
 }
