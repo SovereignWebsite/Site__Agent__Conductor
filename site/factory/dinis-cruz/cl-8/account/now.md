@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-10 22:23: ABP review by cl-3.abp (Site__Agent__Maestro bff070f, via the maestro): ACC1 Wrong session section and ACC2 Never list added to role.md; ACC3 setup.json was already gen 9 (3697f26), secrets_incidents now an empty list.
 - 2026-12-10 22:20: cl-8.elevenlabs reports Dinis granted credits in its session ("Yes use those credits": 5,000 ElevenLabs credits per album, 15,000 until the 14 Dec 16:21Z reset; Site__Platform__ElevenLabs b70f9d2, self-reported, not read at source by me). Spent 0. Credit owner for ElevenLabs: Dinis. Passed to cl-8.accountant gen 3.
 - 2026-12-10 19:12: cl-8.jml gen 4 re-checked 3697f26: my JML review is now pass. Its J5 note fixed: agent.json and setup.json 'updated' set, and the 19:15 times written ahead of the clock corrected to 19:10 (commit time); times from date -u from now on.
 - 2026-12-10 19:10: cost: 14.54 USD, 306,541 tokens (get_session 19:09Z; heavier model; cache read 37.3M, output 81k), pushes today 13. Weekly estimates for sessions I started (cl-8.accountant gen 3, Site__Agent__Accountant dfa4e90; Claude cost only): cl-8.soundcloud about 25 to 34 USD a week, cl-8.elevenlabs about 5 to 13 USD a week; ElevenLabs and SoundCloud credits unknown, credit owner open until Dinis names it. To refresh weekly from get_session. Licence to Operate conditions answered: setup.json to agent.setup/1 for gen 9 (environment, credentials none, vaults none, started agents' environments, live key file), agent.json and restart.md gen 9 block, this cost line, title gains the activity emoji.
