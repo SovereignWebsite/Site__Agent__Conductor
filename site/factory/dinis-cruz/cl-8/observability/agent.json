@@ -50,13 +50,14 @@
     },
     {
       "agent": "cl-8.reporter@dinis",
-      "session": "https://claude.ai/code/session_015gaHdbqj1wc2TQpTRMjUJG",
+      "session": "https://claude.ai/code/session_015gaHdbE5euENZzjyDDNUjk",
       "home": "SovereignWebsite/Site__Agent__Observability site/factory/dinis-cruz/cl-8/reporter/",
       "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.reporter.md",
       "record": "Site__Agent__Decisions records/2026-12-04__cl-8-reporter.json (3e6eae7)",
-      "state": "gen 2 active; key Site__Agent__Observability d6a3223 (signing sha256:d441bb8f7b7f1678, verified), gen 1 retired a4e3e7f, gen 1 archived; run 1 pushed a7dea3d; pushes to its own area after cl-8.security review (record 30252df)",
-      "generation": 2,
+      "state": "gen 3 starting 2026-12-10T15:18Z; gen 2 at about 240k does its key swap",
+      "generation": 3,
       "earlier": [
+        "https://claude.ai/code/session_015gaHdbqj1wc2TQpTRMjUJG (gen 2, hand-over at about 240k)",
         "https://claude.ai/code/session_015gaHdaTyo6r68iNpZYKicw (gen 1, hand-over at ~236k)"
       ]
     }
