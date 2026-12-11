@@ -39,5 +39,18 @@
   "lane": "conductor of the knee VR cell on cl-8: drafts and keeps the cell, starts and recycles its agents (only once the cell repository exists and Dinis says where each role runs), relays to the partner's maestro through cl-8.maestro",
   "recycle": "♻️ and hand-over in restart.md at 600k context_usage (Maestro CLAUDE.md, Dinis 11 Dec 10:44Z); SessionStart compact hook in this repository",
   "cell": "knee-vr",
-  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session (configured_model, last_served_model); not written here as an identifier",
+    "wake": "on messages only; no scheduled task of my own",
+    "paid_tools": "none",
+    "quote_rule": "no paid run by me; agents I start quote before any credit use and ask Dinis in their own sessions",
+    "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'"
+  },
+  "cell_map": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (registration); the cell itself: cell/cell.json here until AgileCell__Education__Knee-VR exists",
+  "credentials_used": [],
+  "credentials_note": "none: no network secret or API key used; my session signing key only (outside the repository, mode 600, never printed)",
+  "secrets_incidents": [],
+  "compaction": "recycle at 600k context_usage with ♻️ and hand-over in restart.md, not before; if compacted first, the SessionStart compact hook (.claude/settings.json, tools/after-compact.sh) reloads state"
 }

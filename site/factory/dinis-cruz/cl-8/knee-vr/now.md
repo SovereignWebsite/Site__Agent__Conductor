@@ -17,3 +17,8 @@ Updated 2026-12-11 ~11:40 UTC.
 ## 11:32Z update
 - cl-8.maestro gen 15 relays Dinis: the partner is the account riskmandate-indy; pushed files name it by that account id only (personal consent still open). Partner kit and cell.json updated for riskmandate-indy's maestro (twins on Claude and ChatGPT). The id is already public in SovereignWebsite__IaC requests/2026-12-11__knee-vr/ (d52f10e).
 - Cell repository requested and merged in IaC (PR #10, d52f10e); infra reports to cl-8.maestro when it exists. Role split and the two new homes are with Dinis via cl-8.maestro.
+
+## 11:31Z licence round
+- cl-8.licence-to-operate opened my round (reviewers: cl-8.jml, cl-8.security, cl-8.accountant; ABP from cl-3.abp via cl-8.maestro; R1 is Dinis confirming my lane in this session).
+- Added to setup.json: budget block, cell_map, environment, credentials_used (none), secrets_incidents (none), compaction.
+- 11:31Z cost: not reported (get_session gives no cost field and used_tokens 0), pushes today 4.
