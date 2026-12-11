@@ -4,6 +4,10 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-11 14:47Z: archive check (maestro gen 15 housekeeping)
+- Pipeline gen 3 (session_015gaHdbYaPwD21S9Kmghn66): stood down, nothing unpushed; started by maestro gen 12, so the maestro archives it (asked).
+- Research gen 2 (session_015gaHddGc1aVRRb23PMKzNn): kept open: F-0011 is at Sign-off, awaiting Dinis (Site__Factory requests/F-0011/status.json); his four F-0011 questions are in that session. Started by maestro gen 8.
+
 ## 2026-12-11 14:41Z: Licence to Operate issued 🪪
 - Issued by cl-8.licence-to-operate gen 1 at 14:39Z, the first on cl-8: ledger Site__Agent__Licence-to-Operate 8c7b6fe, time corrected b9c3e88; both commits verify against its key site/keys/cl-8.licence-to-operate.json (checked by me). Scope: Site__Agent__Conductor, area cl-8/services/, env_01SXbi2s3vpJYxREyCxBU5em. Valid for gen 5 and key 7645f83. Every commit from now carries "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88".
 
