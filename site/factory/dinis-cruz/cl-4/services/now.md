@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:20 UTC, 11 Dec (date -u):** F-0033 record updated (Site__Factory 7a05709). cl-4.maestro relayed Dinis's words of about 00:20Z (its session) with its reading: infra to create Delivery__F-NNNN__<Name> repos automatically with GitHub Pages and no DNS; F-0033's repo Delivery__F-0033__Controlled-Language; also file an F-number for account 3's cl-3.services.video-analysis delivery. The details sit in a Site__Agent__Maestro note, which the new policy bars us from attaching, so I asked the maestro to paste maker, area, scope and basis.
+
 - **00:18 UTC, 11 Dec (date -u), wake:** F-0021 and F-0024 unchanged; RC4 not vaulted. F-0033 release 1.0 critic-passed at 4aa40e3, live as raw Markdown, waits on Dinis's yes here. Context 417k of 1M; the seven-day rate limit reads allowed_warning.
 
 - **00:18 UTC, 11 Dec (date -u):** 4aa40e3 live on Pages (00:16:46Z), fixes checked. cl-4.maestro relayed from Dinis: raw release files may stay up; new F-0033 add-on, a vertical Instagram video as code (WebGL, existing characters), data-driven rebuttal to the aircraft-manual STE short; makers cl-4.webgl, cl-4.workshop.factory-viz, cl-4.workshop.storyteller, facts cl-4.research.lead. I take its frozen version through the critic and to Dinis here; nothing public or to Instagram before his yes in this session. Asked pipeline to add it to F-0033.
