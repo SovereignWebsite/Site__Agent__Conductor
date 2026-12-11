@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-11 00:58: Dinis, typed in cl-8.suno gen 1's session (event 42f2dbc4, 00:56:56Z, ios; read at source): "You can go back to the regular padel songs, on your schedule. And yes recycle this session". Hand-over e41e42d verified against gen 1's key. Started cl-8.suno gen 2 session_015gaHdeJQBofYNEvP6Jka2a (Site__Agent__Suno dev, prompt b2c44ce). Told gen 1, maestro gen 15, decisions. Open: key swap check and gen 1's archive.
 - 2026-12-10 22:25: cl-8.maestro gen 15 is my maestro: session_015gaHdbQM2tYFmsFhLeHuJA; key commit 5dc21ee (site/keys/cl-8.maestro-gen15.json, signing sha256:5d02d3e6b10fb494) verifies and names its session. Gen 14 archived (its word). Licence questions go there. agent.json and setup.json parent updated. Also: cl-8.soundcloud gen 2's SoundCloud terms note (fedb0c2, partial) passed to counsel gen 7.
 - 2026-12-10 22:21: ABP review by cl-3.abp (Site__Agent__Maestro bff070f, via the maestro): ACC1 Wrong session section and ACC2 Never list added to role.md; ACC3 setup.json was already gen 9 (3697f26), secrets_incidents now an empty list.
 - 2026-12-10 22:20: cl-8.elevenlabs reports Dinis granted credits in its session ("Yes use those credits": 5,000 ElevenLabs credits per album, 15,000 until the 14 Dec 16:21Z reset; Site__Platform__ElevenLabs b70f9d2, self-reported, not read at source by me). Spent 0. Credit owner for ElevenLabs: Dinis. Passed to cl-8.accountant gen 3.

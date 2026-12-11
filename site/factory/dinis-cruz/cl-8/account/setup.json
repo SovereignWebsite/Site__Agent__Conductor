@@ -34,7 +34,8 @@
     "cl-8.soundcloud gen 2 (session_015gaHdanayo9m1r9R4NCJmW)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
     "cl-8.elevenlabs gen 1 (session_015gaHdawW1de4idsur5QQsB)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
     "cl-8.counsel gen 7 (session_015gaHdcwfUtJ8Db5vZMqJf6)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)",
-    "note": "every session I start inherits my environment; none was given another"
+    "note": "every session I start inherits my environment; none was given another",
+    "cl-8.suno gen 2 (session_015gaHdeJQBofYNEvP6Jka2a)": "env_01SXbi2s3vpJYxREyCxBU5em (Default)"
   },
   "repositories": {
     "agent": "SovereignWebsite/Site__Agent__Conductor (push, dev; area site/factory/dinis-cruz/cl-8/account/)",
@@ -60,5 +61,5 @@
     "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'"
   },
   "cell_map": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (registration), and governance in agent.json here",
-  "updated": "2026-12-10T22:21Z"
+  "updated": "2026-12-11T00:58Z"
 }
