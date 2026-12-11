@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 22:03Z (gen 2)
+- F-0036: sign-off target now delivery dev c1393fd (media in the vault only, after Dinis's word in the maker's session ~21:58 UTC as it reports), vault head obj-cas-imm-c88a3f39a27e; both checked at source.
+
 ## 2026-12-11 21:31Z (gen 2)
 - F-0036: the lead's fixes in; sign-off target now delivery dev 6d093e3 (checked at source), vault head obj-cas-imm-26cfb1110627 (checked in vault/manifest.json). Decision request and Site__Factory updated.
 
