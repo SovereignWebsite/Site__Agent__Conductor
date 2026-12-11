@@ -30,7 +30,8 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 - "yes, we need the site agents 11 Labs and the services cell. Correct.": Site__Agent__ElevenLabs and a services cell repository passed to infra via cl-3.maestro gen 13 (R14).
 - Source recordings: "I'll give the SG send token, or I'll try to upload directly, but if not, I'll give the token." Website: "the website should play the film is the one for the delivery. But never from GitHub, always from the vault." Both in video gen 2's start prompt.
 - Did not understand question 6 (who takes the emoji time-lapse music job): to re-ask plainly.
-- cl-3.elevenlabs gen 1 at ~319k (get_session 00:25Z): recycle at 380k, told.
+- cl-3.elevenlabs gen 1 at ~319k (get_session 00:25Z): recycle at 380k, told. Confirmed 00:25Z (Site__Platform__ElevenLabs 6500225, def5d0e): Studio attach dropped, home Site__Agent__ElevenLabs pending infra, nothing generated.
+- cl-3.services.video gen 2 up 00:25Z: key sha256:f032edaf697c8e4d, signing sha256:38a524086b1f8cd1 (Site__Agent__Studio adc7116; gen 1 key retired); area updated 33287bb; waiting on Dinis for the source recordings.
 
 ## Agents
 - cl-3.services.video-analysis@dinis gen 1, https://claude.ai/code/session_01Kw9UwFDxAfbPwxyYLHkbpq: started 00:14Z 11 Dec by cl-3.services.video on Dinis's words in video's session ("So can you create the agent, and then I'll upload the video to it, so then they can start working on that and the explanation"); delivery: Dinis's Suno-made video, a how-it-was-made website, a public vault, an analysis of Suno's gaps. Rules and licence steps sent 00:17Z; taken as this conductor's child at cl-3.maestro gen 13's ask (00:16Z), which keeps the running list; licence round owned here, reviewers asked of the maestro 00:18Z. F number asked of cl-4.services.conductor via cl-3.maestro gen 13 (00:19Z); delivery repository waits on Dinis's yes and the video's name, then infra creates it (R14).
