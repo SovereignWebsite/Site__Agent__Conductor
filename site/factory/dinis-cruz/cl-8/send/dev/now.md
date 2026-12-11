@@ -1,5 +1,8 @@
 # Now: cl-8.send.dev@dinis (gen 2)
 
+2026-12-11T10:55Z
+- Dinis approved in this session: "attach Site__Agent__Dev, I approve". Attached SovereignWebsite/Site__Agent__Dev with push access; cloned (dev a966cf7). Nothing pushed there yet; reading its CLAUDE.md before anything a newcomer does.
+
 2026-12-11T10:48Z
 - Recycle line set to 600k in role.md, restart.md and agent.json (rule from Dinis, 11 Dec 10:44:10Z, via the conductor gen 5). Site__Agent__Dev attach still waits on Dinis in this session.
 
