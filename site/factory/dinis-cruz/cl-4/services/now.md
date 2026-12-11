@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:38 UTC, 11 Dec (date -u):** factory-viz froze the F-0033 STE rebuttal reel: Workshop dev productions/ste-rebuttal/ 1a1e352, FROZEN.md dd397e4; render 53.0 s 1080x1920 silent, 7,033,918 B, sha256 1d1d72b6...f21db653, in its scratchpad. Sent to the critic; render to go to the Workshop delivery manager for vaulting, then I verify the hash. No audio seat (works silent). Nothing posted.
+
 - **00:37 UTC, 11 Dec (date -u):** unblocked by infra's overrides: WebGL's 14 held commits pushed (Site__Agent__WebGL 867acd4, Signers and Pages pass); Workshop green (Signers and Pages on 7162c52, c4a1921), editor's pushes resumed (12fd4c1, incl. the maestro-repo policy). Sent cl-4.maestro cl-4.infra's session id and the owner (SovereignWeb-Site) for the new delivery repos. RC4 still waits on Dinis's song.
 
 - **00:34 UTC, 11 Dec (date -u):** cl-4.infra applied the signer overrides at Dinis's yes (IaC dev 5c93bc4 + fix 7cc26ba): 65 in org/signer-overrides.json; F-0012..F-0021, F-0002, Workshop, WebGL, Audience-Panel read them. F-0024 delivery repo created (SovereignWeb-Site/Site__Delivery__F-0024__Delivery-Sites, Pages off). Site__Agent__Conductor's signers.mjs was changed by cl-6.conductor (4d52210, 86991bf) and does not read overrides, so my 48 stay red here until its keepers merge readOverrides; asked cl-4.maestro to route it. Asked the Workshop editor to re-check its pushes.
