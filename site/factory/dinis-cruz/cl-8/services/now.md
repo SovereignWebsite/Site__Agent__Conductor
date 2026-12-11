@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-11 19:21Z: examples harvest 11 Dec
+- Examples gen 2, Site__Factory 1ae59dd: level 1, 92 repositories, 1109 commits (3 withheld); level 2 made/2026-12-11.md: F-0033 opened (asked, not made); no new catalogue candidates; check.mjs ok (28 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-11 14:47Z: archive check (maestro gen 15 housekeeping)
 - Pipeline gen 3 (session_015gaHdbYaPwD21S9Kmghn66): stood down, nothing unpushed; started by maestro gen 12, so the maestro archives it (asked).
 - Research gen 2 (session_015gaHddGc1aVRRb23PMKzNn): kept open: F-0011 is at Sign-off, awaiting Dinis (Site__Factory requests/F-0011/status.json); his four F-0011 questions are in that session. Started by maestro gen 8.
