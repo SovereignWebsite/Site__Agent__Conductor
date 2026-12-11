@@ -30,7 +30,7 @@ header,footer{border-bottom:1px solid var(--line);padding:.75rem 0}footer{border
 table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border-bottom:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top}
 .scroll{overflow-x:auto}.lv{font-weight:700;font-variant-numeric:tabular-nums}
 .l0{color:var(--l0)}.l1{color:var(--l1)}.l2{color:var(--l2)}.l3{color:var(--l3)}.l4{color:var(--l4)}.na{color:var(--muted)}
-code{font-size:.9em}.muted{color:var(--muted)}</style>
+code{font-size:.9em}pre{overflow-x:auto;padding:.6rem;border:1px solid var(--line)}pre code{word-break:break-all;white-space:pre-wrap}.muted{color:var(--muted)}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,7 +48,10 @@ code{font-size:.9em}.muted{color:var(--muted)}</style>
 <tr><th scope="row"><a href="repos/Site__Agent__DevRel/">SovereignWebsite/Site__Agent__DevRel</a></th><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td><td><span class="na">-</span></td></tr>
 </tbody></table></div>
 <h2 id="proposals">Proposals</h2>
-<p>public proposals vault on dev.send.sgraph.ai: one folder per repository and proposal, with patch, signed bundle, proposal.md and proposal.json. Vault <code>psxmqxas</code>.</p>
+<p>public proposals vault on dev.send.sgraph.ai: one folder per repository and proposal, with patch, signed bundle, proposal.md and proposal.json. Vault <code>psxmqxas</code> on https://dev.send.sgraph.ai.</p>
+<p>Open it (read-only, anyone, human or agent):</p>
+<pre><code>pip install sgit-ai &amp;&amp; sgit clone sgit_public_read_4639b5d98defe58d092e1781b8d13215b0423d6b2eec52fbf4f84ce482dd68fd:psxmqxas devrel-proposals</code></pre>
+<p class="muted">public read-only key, published on Dinis's yes (11 Dec 2026, in this session). It reads; it cannot write: a commit on a clone made with it is refused ('This vault was cloned read-only').</p>
 <ol><li>I score a repository and test it as a new user</li><li>I write the change as a signed commit on the keeper's base commit</li><li>the patch and bundle go into the vault</li><li>I message the keeper (or the account's maestro) with the vault folder</li><li>the keeper reviews, applies and merges, or says why not</li><li>this file and the repository's page record the outcome</li></ol>
 <div class="scroll"><table><thead><tr><th scope="col">Proposal</th><th scope="col">Repository</th><th scope="col">Commit</th><th scope="col">Status</th></tr></thead><tbody>
 <tr><td><code>SGit-AI__CLI/2026-12-11__first-five-minutes</code></td><td>SGit-AI/SGit-AI__CLI</td><td><code>c677772</code> on <code>ada1813</code></td><td>proposed</td></tr>

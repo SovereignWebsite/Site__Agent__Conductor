@@ -6,10 +6,10 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - Dinis's brief: dinis/2026-12-11T1818Z.md (read it in full). Working model: maturity-model.json, proposals.json, repos/<repo>/status.json, rendered by render.mjs into index.html pages.
-- Proposals vault: vault id psxmqxas on dev.send.sgraph.ai. The working clone was in this session's scratchpad; its key is not in Git. If the clone is gone, ask Dinis whether to start a new vault.
+- Proposals vault: psxmqxas on dev.send.sgraph.ai. Read-only key public in proposals.json. Full key sealed to cl-1.maestro (sealed/), never in plain text in Git or messages; a successor gets it resealed to its own key.
 - SGit-AI__CLI proposal first-five-minutes: sent for routing to cl-1.maestro; waiting on the keeper.
 - Site__Agent__DevRel: requested from cl-1.infra; when it exists, move there, key first, signed.
-- Waiting on Dinis: how to reach the ChatGPT synthetic-user account; whether the vault read key may be published on my page.
+- Waiting on Dinis: how to reach the ChatGPT synthetic-user account; S-Harness repository; keeper of SGit-AI__CLI; next repositories.
 - JML (cl-1.jml) and licence (cl-1.licence-to-operate): asked once the area passes check-joiner.
 
 ## After every compaction

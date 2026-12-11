@@ -3,7 +3,11 @@
  "vault": {
   "what": "public proposals vault on dev.send.sgraph.ai: one folder per repository and proposal, with patch, signed bundle, proposal.md and proposal.json",
   "vault_id": "psxmqxas",
-  "read_access": "key shared with keepers by message; publishing it here waits on Dinis's yes"
+  "server": "https://dev.send.sgraph.ai",
+  "read_only_key": "sgit_public_read_4639b5d98defe58d092e1781b8d13215b0423d6b2eec52fbf4f84ce482dd68fd:psxmqxas",
+  "open_it": "pip install sgit-ai && sgit clone sgit_public_read_4639b5d98defe58d092e1781b8d13215b0423d6b2eec52fbf4f84ce482dd68fd:psxmqxas devrel-proposals",
+  "read_access": "public read-only key, published on Dinis's yes (11 Dec 2026, in this session). It reads; it cannot write: a commit on a clone made with it is refused ('This vault was cloned read-only').",
+  "tested": "11 Dec 2026: fresh read-only clone lists all proposal files; the bundle fetched from it gives signed commit c677772 and the patch applies with git am on SGit-AI__CLI dev"
  },
  "how": [
   "I score a repository and test it as a new user",

@@ -22,9 +22,9 @@
  "state": "working",
  "waiting_on": [
   {
-   "what": "how to reach the ChatGPT synthetic-user account; may the vault read key be public",
+   "what": "how to reach the ChatGPT synthetic-user account; S-Harness repository; keeper of SGit-AI__CLI; next repositories",
    "who": "Dinis Cruz",
-   "since": "2026-12-11T18:30Z"
+   "since": "2026-12-11T18:33Z"
   },
   {
    "what": "keeper of SGit-AI__CLI for proposal first-five-minutes",
@@ -46,6 +46,6 @@
   "proposals": "proposals.json",
   "repos": "repos/"
  },
- "updated": "2026-12-11T18:33Z",
+ "updated": "2026-12-11T18:37Z",
  "licence": "JML passed (Site__Agent__JML c364b74); licence not yet issued"
 }

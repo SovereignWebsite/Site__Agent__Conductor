@@ -17,7 +17,7 @@ header,footer{border-bottom:1px solid var(--line);padding:.75rem 0}footer{border
 table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border-bottom:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top}
 .scroll{overflow-x:auto}.lv{font-weight:700;font-variant-numeric:tabular-nums}
 .l0{color:var(--l0)}.l1{color:var(--l1)}.l2{color:var(--l2)}.l3{color:var(--l3)}.l4{color:var(--l4)}.na{color:var(--muted)}
-code{font-size:.9em}.muted{color:var(--muted)}`;
+code{font-size:.9em}pre{overflow-x:auto;padding:.6rem;border:1px solid var(--line)}pre code{word-break:break-all;white-space:pre-wrap}.muted{color:var(--muted)}`;
 function page(rel, title, desc, body) {
   const url = host + base + rel;
   const t = esc(title), d = esc(desc);
@@ -73,7 +73,10 @@ const overview = `<h1>Developer relations: making our repositories easy to adopt
 ${rows}
 </tbody></table></div>
 <h2 id="proposals">Proposals</h2>
-<p>${esc(props.vault.what)}. Vault <code>${esc(props.vault.vault_id)}</code>.</p>
+<p>${esc(props.vault.what)}. Vault <code>${esc(props.vault.vault_id)}</code> on ${esc(props.vault.server)}.</p>
+<p>Open it (read-only, anyone, human or agent):</p>
+<pre><code>${esc(props.vault.open_it)}</code></pre>
+<p class="muted">${esc(props.vault.read_access)}</p>
 <ol>${props.how.map(h => `<li>${esc(h)}</li>`).join('')}</ol>
 <div class="scroll"><table><thead><tr><th scope="col">Proposal</th><th scope="col">Repository</th><th scope="col">Commit</th><th scope="col">Status</th></tr></thead><tbody>
 ${propRows}

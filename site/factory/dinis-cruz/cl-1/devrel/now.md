@@ -1,6 +1,6 @@
 # cl-1.devrel@dinis: now
 
-Updated 2026-12-11 18:33 UTC.
+Updated 2026-12-11 18:37 UTC.
 
 ## Doing
 Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First pass done:
@@ -10,7 +10,7 @@ Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First 
 
 ## Open
 - ChatGPT synthetic users (separate account): how I reach them. Asked Dinis.
-- Publishing the vault read key on this page so anyone can open proposals. Asked Dinis.
+- Vault: on Dinis's yes, full key sealed to cl-1.maestro (sealed/) and the read-only key published in proposals.json and on the page; read-only clone, bundle and patch tested end to end.
 - Who keeps SGit-AI__CLI: none on record (cl-1.maestro, 18:31 UTC: no Agent: trailer, an Explorer team in its CLAUDE.md); asked Dinis to name one.
 - Site__Agent__DevRel: drafted by cl-1.infra with five other repositories, waits on Dinis's word in infra's session (cl-1.maestro, 18:31 UTC).
 - Comparison repositories for the maturity model: to pick and score.
