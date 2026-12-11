@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **04:18 UTC, 11 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
+
 - **03:18 UTC, 11 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
 
 - **02:18 UTC, 11 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted. Reel v2 both cuts in 8h50qoci (delivery manager, byte-identical); its read key waits on Dinis naming the sales vault.
