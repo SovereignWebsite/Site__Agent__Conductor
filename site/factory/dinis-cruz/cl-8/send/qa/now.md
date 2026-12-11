@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:04Z
+- Debrief draft 2 (a9a02f0, 17 slides) checked from dev's files (live still on draft 1): axe 0 violations, phone width fine, PDF 17 pages with all titles, my slide 10 correct. Still open: K-02 link text "Contact us"; PDF untagged. Sent to the conductor.
+
 ## 2026-12-11 11:03Z
 - Checked the debrief draft 1 (live page and dev 90ad686) for the conductor: axe-core 4.10.2 WCAG A and AA, 0 violations at desktop light, dark and 375px phone; no horizontal scroll; PDF 12 pages with all 12 slide titles, live PDF same as dev. To fix, sent by message: contact link text should be "Contact us" (K-02); PDF untagged (no structure, no /Lang). QA slide correct, one wording point on M1.
 
