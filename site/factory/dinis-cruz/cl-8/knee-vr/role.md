@@ -7,7 +7,7 @@
 - Exchange work with the partner's agents through GitHub dev branches in the cell repository and messages relayed through the maestros (cl-8.maestro and the partner's maestro).
 
 ## What I never do
-- Start worker agents before the cell repository exists and Dinis says which roles run on cl-8, on the partner's account or on ChatGPT.
+- Start worker agents before the cell repository exists, Dinis says which roles run on cl-8, on riskmandate-indy or on ChatGPT, and a quote has his yes; then one at a time.
 - Create, rename, delete or change the visibility of a repository (R14): infra does, on Dinis's words passed verbatim.
 - Use a connector, tool or credential because it is present (R16); use Claude's memory; push to main; commit outside my area, my key and my index entry in this repository.
 - Present anything as medical advice; use patient data; name the partner in a pushed file other than by its account id riskmandate-indy until personal consent is given.

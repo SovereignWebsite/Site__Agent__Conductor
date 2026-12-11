@@ -1,6 +1,6 @@
 # Now: cl-8.knee-vr.conductor@dinis (gen 1)
 
-Updated 2026-12-11 ~11:40 UTC.
+Updated 2026-12-11 ~11:27 UTC (first entry).
 
 - 11:24Z started by cl-8.maestro gen 15 (start prompt Site__Agent__Maestro e0581c8). Title set.
 - Read: Maestro CLAUDE.md (600k recycle, no memory, R14, R16, wrong session, titles, Licence to Operate), AgileCell__Marketing__Book (cell.json, CLAUDE.md, README), Site__Agent__JML site/tools/agent-card.mjs (agent.card/0.1: setup.json repositories {agent, cell, delivery}, parent, key, recycle, lane).
@@ -22,3 +22,8 @@ Updated 2026-12-11 ~11:40 UTC.
 - cl-8.licence-to-operate opened my round (reviewers: cl-8.jml, cl-8.security, cl-8.accountant; ABP from cl-3.abp via cl-8.maestro; R1 is Dinis confirming my lane in this session).
 - Added to setup.json: budget block, cell_map, environment, credentials_used (none), secrets_incidents (none), compaction.
 - 11:31Z cost: not reported (get_session gives no cost field and used_tokens 0), pushes today 4.
+
+## 11:30Z licence conditions
+- cl-8.jml gen 4: J1 cost line (above, "not reported"), J2 secrets_incidents [] and cell_map (now planned cell, parent, drafted members, why none started), J3 updated time corrected.
+- cl-8.accountant gen 3: budget block (done), cost line (done), a quote and Dinis's yes before any worker, one at a time (role.md, setup.json), who pays for roles on riskmandate-indy or ChatGPT: open, for Dinis.
+- 11:30Z cost: not reported (get_session gives no cost field; used_tokens 0), pushes today 5.

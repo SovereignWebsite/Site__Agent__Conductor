@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:8ab89483c5dbf63c"
   },
   "setup": "setup.json",
-  "state": "Set up; cell drafted in cell/; waiting on the cell repository (infra, R14) and on Dinis's choice of where each role runs",
+  "state": "Set up; licence round open (conditions from cl-8.jml and cl-8.accountant answered); waiting on the cell repository and on Dinis",
   "waiting_on": [
     {
       "who": "cl-8.infra, via cl-8.maestro (R14)",
@@ -33,12 +33,17 @@
     {
       "who": "Dinis Cruz",
       "what": "which roles run on cl-8, on riskmandate-indy, on ChatGPT; the two new homes (3D-Modeller, Medical-Education-Reviewer); put to Dinis by cl-8.maestro",
-      "since": "2026-12-11T11:40Z"
+      "since": "2026-12-11T11:27Z"
     },
     {
       "who": "cl-8.licence-to-operate (session_015gaHddqLWG9CBjk4r8CuQU)",
       "what": "Licence to Operate for this conductor",
-      "since": "2026-12-11T11:40Z"
+      "since": "2026-12-11T11:27Z"
+    },
+    {
+      "who": "Dinis Cruz",
+      "what": "a quote's yes before any worker starts; who pays for roles on riskmandate-indy or ChatGPT",
+      "since": "2026-12-11T11:30Z"
     }
   ],
   "generations": [
@@ -53,5 +58,5 @@
     "note": "Agents I start as parent (only once the cell repository exists and Dinis says where each role runs).",
     "list": []
   },
-  "updated": "2026-12-11T11:32Z"
+  "updated": "2026-12-11T11:30Z"
 }

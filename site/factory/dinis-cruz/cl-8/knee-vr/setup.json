@@ -46,9 +46,27 @@
     "wake": "on messages only; no scheduled task of my own",
     "paid_tools": "none",
     "quote_rule": "no paid run by me; agents I start quote before any credit use and ask Dinis in their own sessions",
-    "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'"
+    "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'",
+    "before_workers": "a quote and Dinis's yes before any worker starts; start them one at a time (cl-8.accountant estimate: about 40 to 75 USD for six workers' set-up and first pass)",
+    "who_pays_off_cl8": "open, put to Dinis: who pays for roles placed on riskmandate-indy or on ChatGPT"
   },
-  "cell_map": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (registration); the cell itself: cell/cell.json here until AgileCell__Education__Knee-VR exists",
+  "cell_map": {
+    "cell": "AgileCell__Education__Knee-VR (planned; requested in SovereignWebsite__IaC d52f10e, not yet created)",
+    "parent": "cl-8.maestro@dinis (gen 15)",
+    "conductor": "cl-8.knee-vr.conductor@dinis",
+    "members_drafted": [
+      "learning-design",
+      "xr-dev",
+      "anatomy-modeller",
+      "med-ed-reviewer",
+      "qa",
+      "security"
+    ],
+    "members_started": [],
+    "why_none_yet": "no worker starts before the cell repository exists, Dinis places each role (cl-8, riskmandate-indy, ChatGPT) and a quote has Dinis's yes",
+    "draft": "site/factory/dinis-cruz/cl-8/knee-vr/cell/cell.json",
+    "registration": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json"
+  },
   "credentials_used": [],
   "credentials_note": "none: no network secret or API key used; my session signing key only (outside the repository, mode 600, never printed)",
   "secrets_incidents": [],
