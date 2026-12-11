@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Review 3 of draft 0.4: ready for Dinis on the analysis. Site review 1 (delivery repository 0a48eb7, review/): ready for Dinis, fixes S1 to S4 open. Next: re-check the maker's site fixes; push to the delivery repository from /home/user/site__delivery__f-0035__secure-file-transfer (my key at site/keys/ there, 1d34d4c).
+- Review 3 of draft 0.4: ready for Dinis on the analysis. Site review 1 with re-check (delivery e2c3112): ready for Dinis, S1 to S4 met. Next: re-check any further revision; push to the delivery repository from /home/user/site__delivery__f-0035__secure-file-transfer (my key at site/keys/ there, 1d34d4c).
 - JML joiner review (cl-1.jml gen 4, session_018yvwtQruxK95SaJFLZEPty) and licence round (cl-1.licence-to-operate gen 4, session_018yvwtMuk2hgB66c4ojiTc6).
 
 ## After every compaction
