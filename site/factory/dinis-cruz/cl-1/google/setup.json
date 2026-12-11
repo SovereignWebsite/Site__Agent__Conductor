@@ -1,0 +1,99 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.google.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "started_at": "2026-12-11T14:22:34Z",
+ "basis": {
+  "words": "yes start the google conductor and tools agents",
+  "where": "cl-1.maestro@dinis gen 2's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+  "when": "about 2026-12-11T14:22Z as relayed in the start prompt; exact second not read first hand",
+  "event": "unknown: the start prompt gives none",
+  "seen": "relayed by cl-1.maestro@dinis gen 2 (not read first hand)",
+  "answering": {
+   "words": "So you should have a cell here that I think is probably, we can call it probably Google platform, unless we have one already. But let's create a cell to really map out properly these Google services, to really clean this up.",
+   "where": "cl-1.gcp@dinis's session, session_018yvwtNsiX2th9DHAaRWn9Y",
+   "when": "about 2026-12-11T13:08Z as relayed",
+   "seen": "relayed by cl-1.maestro@dinis gen 2 (not read first hand)"
+  }
+ },
+ "relayed_intent": "cl-1.maestro gen 2, in the start prompt: Dinis chose a new OAuth client in the sovereign-web-platform project for this cell; cl-1.gcp serves the cell on Google Cloud and Dinis makes console changes himself.",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/google/start-prompt.md",
+ "lane": "Map the Google services we use or touch (sites, repositories, OAuth clients, projects, keepers), keep a clean-up backlog, and conduct the Google platform cell for Dinis's no-backend proof of concept.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/google/",
+  "access": "push",
+  "push_works": "9433419"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__GCP",
+   "branch": "dev",
+   "role": "cl-1.gcp's assessment, estate notes and appdata test (material for the map)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "b1692d5"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Platform__Google",
+   "branch": "dev",
+   "role": "suggested cell repository; does not exist yet; needs cl-1.infra on Dinis's word in infra's session",
+   "access": "push",
+   "push_needed": true,
+   "checked": "not yet created"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.google.conductor.json",
+  "commit": "9433419",
+  "signing_fingerprint": "sha256:1e24fa7794f47a91",
+  "previous_generations": "none"
+ },
+ "title": "🟢 ▶️ 🧭 cl-1.google.conductor@dinis (gen 1)",
+ "wake": "none",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at 51d97aa (this home)",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "gcloud, bq, gsutil CLIs",
+   "Google Drive connector",
+   "Claude Docs connector",
+   "proxy credentials for api.mistral.ai and dev.send.sgraph.ai"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-11T14:24Z"
+}

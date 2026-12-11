@@ -1,0 +1,42 @@
+{
+  "agent": "cl-1.google.conductor@dinis",
+  "name": "cl-1.google.conductor",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "Google platform cell: map and clean up the Google services we use or touch; Dinis's no-backend Google sign-up proof of concept",
+  "role": "Conductor of the Google platform cell (role.md)",
+  "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
+  "started": "2026-12-11T14:22Z",
+  "started_by": {
+    "agent": "cl-1.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+    "basis": "Dinis Cruz in cl-1.maestro's session, about 14:22 UTC 11 Dec 2026: \"yes start the google conductor and tools agents\" (relayed; setup.json basis)"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.google.conductor.json",
+    "commit": "9433419",
+    "signing_fingerprint": "sha256:1e24fa7794f47a91",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": "SovereignWebsite/AgileCell__Platform__Google (suggested; not yet created, needs cl-1.infra on Dinis's word)",
+    "read": "SovereignWebsite/Site__Agent__GCP dev (cl-1.gcp's notes)"
+  },
+  "team": [
+    {
+      "agent": "cl-1.google.tools@dinis",
+      "role": "sibling, started alongside by cl-1.maestro: keeps the Google tool sites",
+      "state": "unknown to me yet"
+    }
+  ],
+  "state": "onboarding: key and area pushed; JML and licence asked",
+  "waiting_on": [
+    { "what": "JML review", "who": "cl-1.jml@dinis gen 3", "since": "2026-12-11T14:24Z" },
+    { "what": "licence round", "who": "cl-1.licence-to-operate@dinis gen 4", "since": "2026-12-11T14:24Z" }
+  ],
+  "updated": "2026-12-11T14:24Z"
+}
