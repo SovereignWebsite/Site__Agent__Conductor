@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 10:49Z: dev attached
+- dev gen 2: Dinis approved in its session; Site__Agent__Dev attached (push), nothing pushed there yet (311ea3c, as dev reports; not read at source by me). Four members still wait: qa, security, designer, synthetic.
+
 ## 2026-12-11 10:47Z: recycle at 600k
 - Maestro gen 15 relayed Dinis (11 Dec 10:44:10Z, event fcfe734a, cl-8.aws.conductor's session), recorded at Site__Agent__Maestro CLAUDE.md e2afb83 (read): no new generation before 600k; compaction hook in each home. Ours is in place (.claude/settings.json, tools/after-compact.sh). Area updated; passed to the six members. Architect (~376k) no longer due.
 

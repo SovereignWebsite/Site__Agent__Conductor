@@ -42,7 +42,7 @@
    "area": "site/factory/dinis-cruz/cl-8/send/dev/",
    "start_prompt": "starts/cl-8.send.dev.md",
    "borrowed_from": null,
-   "agent_type_repository": "SovereignWebsite/Site__Agent__Dev (asked to attach 10 Dec, gen 5)"
+   "agent_type_repository": "SovereignWebsite/Site__Agent__Dev (attached push 11 Dec on Dinis's word in dev's session, as dev reports at 311ea3c)"
   },
   {
    "role": "qa",
@@ -82,5 +82,5 @@
   }
  ],
  "note": "The conductor (gen 4) is at lineage depth 1 and starts and recycles members itself from starts/ plus the member's restart.md. Gen 1 members were started by cl-8.maestro gen 8 on e53d1be.",
- "updated": "2026-12-10T19:12Z"
+ "updated": "2026-12-11T10:49Z"
 }
