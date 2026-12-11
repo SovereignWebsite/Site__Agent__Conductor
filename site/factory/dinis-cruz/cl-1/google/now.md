@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-11T14:27Z
+- cl-1.infra gen 2 (14:23Z, on Dinis's words in its session) asked for keeper, description and domain of the three repositories. Answered: AgileCell__Platform__Google (keeper me, github.io, AWS cell shape), Site__Tool__Google__Appdata (keeper cl-1.google.tools, custom domain appdata.google.tool.sovereignweb.site per Dinis's 14:17Z decision in cl-1.gcp's session, and because a github.io origin is shared by every Pages site), Site__Tool__Google__Contacts (keeper cl-1.google.tools, github.io for now). Waiting on its IaC commit.
+- cl-1.licence-to-operate gen 4 opened my round; ABP and security-accountant routed by cl-1.maestro; signer cl-1.maestro.
+
 ## 2026-12-11T14:26Z
 - map.md (Google services map: 2 projects, 3 live clients, 15 repositories, 4 hosts that do not resolve, 3 duplicates) and backlog.md (16 items, owner and needed yes each). Survey by a read-only subagent of this session, checked against cl-1.gcp's estate note (Site__Agent__GCP b1692d5).
 - No further agents proposed yet: the backlog fits cl-1.google.tools, cl-1.gcp and cl-1.infra.

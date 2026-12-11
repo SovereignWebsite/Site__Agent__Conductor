@@ -7,7 +7,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 ## Open now (keep this block current)
 - JML review asked of cl-1.jml@dinis gen 3 (session_018yvwtMfaF7Q3TT3L9hfrmr); licence round told to cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6).
 - Google services map, clean-up backlog and cell charter: map.md, backlog.md, charter.md in this area.
-- Cell repository SovereignWebsite/AgileCell__Platform__Google: needs Dinis's word in cl-1.infra gen 2's session (session_018yvwtNsdJXRHcGQMFHvY7K).
+- Repositories AgileCell__Platform__Google, Site__Tool__Google__Appdata, Site__Tool__Google__Contacts: details sent to cl-1.infra gen 2 (14:27Z); waiting on its IaC commit.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
