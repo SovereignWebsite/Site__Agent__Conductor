@@ -21,13 +21,13 @@
     "fingerprint": "sha256:6fb9af395ba5b2c3",
     "signing_fingerprint": "sha256:2421e2e4a8674481",
     "note": "A session key: it ends with this session.",
-    "delivery_commit": null
+    "delivery_commit": "6668d4e"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "work": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer dev (asked of cl-1.infra at 16:31Z; may not exist yet; until then drafts live in this area)"
+    "work": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer dev (attached push 2026-12-11T21:11:44Z; key 6668d4e; analysis and site e993a9e)"
   },
-  "state": "analysis draft 0.4 ready for Dinis (critic review 3, de098b4); opinion unsigned in vault 30121die; site waits on the delivery repository",
+  "state": "delivery repository attached; analysis 0.4 and site (sections 1 to 12, banner) pushed e993a9e; critic to check the site",
   "waiting_on": [
     {
       "what": "licence round",
@@ -35,10 +35,15 @@
       "since": "2026-12-11T16:34Z"
     },
     {
-      "what": "delivery repository Site__Delivery__F-0035__Secure-File-Transfer",
-      "who": "cl-1.infra@dinis gen 2",
-      "since": "2026-12-11T16:31Z"
+      "what": "critic check of the site and replicate.md",
+      "who": "cl-1.services.critic@dinis gen 1",
+      "since": "2026-12-11T21:11:44Z"
+    },
+    {
+      "what": "Dinis's reading of the analysis and the view",
+      "who": "Dinis via cl-1.decisions (2026-12-11__f-0035-review-and-opinion)",
+      "since": "2026-12-11T16:57Z"
     }
   ],
-  "updated": "2026-12-11T16:56:57Z"
+  "updated": "2026-12-11T21:11:44Z"
 }

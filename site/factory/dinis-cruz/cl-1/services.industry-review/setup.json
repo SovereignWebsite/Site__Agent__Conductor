@@ -32,10 +32,10 @@
       "repo": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
       "branch": "dev",
       "role": "the delivery: template, review, sources.json, example site, replicate.md",
-      "access": "push (to attach once it exists)",
+      "access": "push (attached with add_repo push 2026-12-11T21:11:44Z)",
       "push_needed": true,
-      "checked": null,
-      "key_commit": null
+      "checked": "2026-12-11T21:11:44Z: clone origin SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer, branch dev (created from IaC 7903fcc, dev c0c1101)",
+      "key_commit": "6668d4e"
     },
     {
       "repo": "SovereignWeb-Site/Site__Factory",
@@ -127,7 +127,7 @@
     "commit": null
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md",
-  "updated_at": "2026-12-11T16:48:08Z",
+  "updated_at": "2026-12-11T21:11:44Z",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "jml": {
     "review": "pass, Site__Agent__JML 4e82708 (re-check of 5055449 at 03bdec4); open, not blocking: IR7 (cl-1.infra), IR8 (cl-1.maestro)"

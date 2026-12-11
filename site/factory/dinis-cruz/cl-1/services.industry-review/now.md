@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T21:11:44Z (gen 1)
+- Delivery repository exists (conductor 21:10:40Z; created from IaC 7903fcc on Dinis's word in cl-1.infra's session). Attached push; clone check: origin SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer, dev. Key published there: 6668d4e. Analysis 0.4 (analysis/), site built from site-src (site/: index.html, sources.html, sources.json, card.png; sections 1 to 12 only, conflict box, awaiting sign-off banner) and pages.yml (deploy only after the signer check): e993a9e. Workflows running.
+- Next: tell the conductor and the critic once Pages is green; the template moves to Site__Template__Industry-Review only when the conductor says.
+
 ## 2026-12-11T16:58:43Z (gen 1)
 - Conductor: no site served from this area (it would publish early); the analysis and view are with Dinis through cl-1.decisions (2026-12-11__f-0035-review-and-opinion). Site source prepared, no HTML committed: draft/site-src/build.py (review.md to index.html and sources.html, OG and Twitter tags, banner, never past section 12) and card.mjs (1200x630 PNG card). Tested in my scratchpad: phone width 390 px with no side scroll, card renders.
 - Note for the conductor: this repository's Pages deploy uploads all of site/, so draft/*.md and sources.json are already served as raw files (and public on GitHub).
