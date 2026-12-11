@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:59Z: agent homes exist, without the hook
+- Maestro gen 15: infra's org apply created agent repositories for the cell (IaC d52f10e; Site__Agent__Factory survey). Checked by shallow clone at 11:58Z: Site__Agent__BookVault, Pipeline, Examples, Infographic, Visualisation, Audio-Genius, SoundCloud, Architect exist on dev; none has .claude/settings.json or tools/after-compact.sh, so the compaction hook gap stands. Told maestro gen 15 (for cl-8.infra). Each agent moves to its own home at its next generation, or sooner on Dinis's word.
+
 ## 2026-12-11 10:47Z: bookvault order plan; hook gap with cl-4
 - Bookvault gen 1, on Dinis's words in its session (11 Dec): "yes, join AgileCell__Marketing__Book" (told cl-8.infra); he asked whether it can set up a purchase of books to his address. Its plan, nothing done: a Bookvault draft order through the API (validate, then a Draft order he pays in the portal); API key via the secure credential form; his address passed straight to Bookvault, never written; his yes on one exact quote (proposed GBP 60.73, standard production, DPD tracked, 10 copies). Within the rules; no action from me.
 - Maestro gen 15: the Site__Factory compaction hook gap is with cl-4.maestro (outbox 2026-12-11__to-cl-4-maestro__site-factory-compaction-hook.md).
