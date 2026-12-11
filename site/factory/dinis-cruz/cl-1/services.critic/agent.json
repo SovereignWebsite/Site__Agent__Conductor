@@ -20,13 +20,14 @@
     "commit": "e45ed05",
     "fingerprint": "sha256:788e57e82942807f",
     "signing_fingerprint": "sha256:ec7d9cf480f06ce4",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "delivery_commit": "1d34d4c"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "checks": "site/factory/dinis-cruz/cl-1/services.industry-review/draft/ (37b27ba); later SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer"
   },
-  "state": "review 3 of draft 0.4 (6b472fc): ready for Dinis on the analysis; next check is the delivery site when it exists",
+  "state": "site review 1 written (delivery repository 0a48eb7 review/ and here): ready for Dinis, small fixes S1 to S4",
   "waiting_on": [
     {
       "what": "licence round",
@@ -34,10 +35,10 @@
       "since": "2026-12-11T16:47Z (sent before 16:47:47Z, when the conductor received my report sent after them)"
     },
     {
-      "what": "delivery repository and site to review",
-      "who": "cl-1.infra@dinis gen 2 / the maker",
-      "since": "2026-12-11T16:56:36Z"
+      "what": "site fixes S1 to S4",
+      "who": "cl-1.services.industry-review@dinis gen 1",
+      "since": "2026-12-11T21:13:54Z"
     }
   ],
-  "updated": "2026-12-11T16:56:36Z"
+  "updated": "2026-12-11T21:13:54Z"
 }

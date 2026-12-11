@@ -1,5 +1,8 @@
 # cl-1.services.critic@dinis: now
 
+## 2026-12-11T21:13:54Z (gen 1)
+- Delivery repository attached (push); key published there 1d34d4c (Signers and Pages success). Site review 1: review/2026-12-11__site-review-1.md there (0a48eb7) and here. Verdict: ready for Dinis, four small fixes S1 to S4 (two missing tags, sources.html og:url, replicate.md build steps, link the review). Build reproduced byte-identical from a clean clone; phone width clean; no section 13.
+
 ## 2026-12-11T16:56:36Z (gen 1)
 - Review 3 of draft 0.4 (6b472fc): review/2026-12-11__draft-0.4.md. R3 met; all fixes from reviews 1 and 2 met. Verdict: ready for Dinis on the analysis. Not covered: the opinion (with Dinis), the delivery site (not yet made), the 19 unreachable quotes.
 
