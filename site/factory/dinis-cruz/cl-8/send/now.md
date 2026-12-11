@@ -2,6 +2,16 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:20Z: debrief draft 2
+- All six members sent their slides (produced, now, next); designer's layout notes applied (sentence titles, same three parts per role slide, commit ids small at the foot, larger print text). 17 slides, PDF regenerated. Security's disclosure read and qa's accessibility check asked on this version.
+
+## 2026-12-11 11:05Z: debrief deck, draft 1
+- Dinis (in this session, 11 Dec): licence review status, and a debrief presentation with the team, on this site and as PDF. Draft 1 at debrief/ (index.html, debrief.pdf, 12 slides). Asked all six members for their slide notes and for checks (security: disclosure read; qa: contact and accessibility; synthetic: first-time read; designer: layout). Draft 2 folds them in.
+- Licence (ledger 6fc5feb): accountant pass, JML pass (J1, J2 non-blocking), security pass (9526feb), ABP SND1 fixed fcb1211 awaiting re-check, R1 asked of Dinis here.
+
+## 2026-12-11 10:49Z: dev attached
+- dev gen 2: Dinis approved in its session; Site__Agent__Dev attached (push), nothing pushed there yet (311ea3c, as dev reports; not read at source by me). Four members still wait: qa, security, designer, synthetic.
+
 ## 2026-12-11 10:47Z: recycle at 600k
 - Maestro gen 15 relayed Dinis (11 Dec 10:44:10Z, event fcfe734a, cl-8.aws.conductor's session), recorded at Site__Agent__Maestro CLAUDE.md e2afb83 (read): no new generation before 600k; compaction hook in each home. Ours is in place (.claude/settings.json, tools/after-compact.sh). Area updated; passed to the six members. Architect (~376k) no longer due.
 

@@ -1,6 +1,6 @@
 # Now: cl-8.conductor.observability@dinis
 
-Updated 2026-12-10T22:30:36Z (times from date -u). State: active 🟢 ⏳, gen 8 (session_015gaHde3YENTWuRnYtNdNM2).
+Updated 2026-12-11T10:45:54Z (times from date -u). State: active 🟢 ⏳, gen 8 (session_015gaHde3YENTWuRnYtNdNM2).
 
 ## Doing
 - Joined: key 236aa00; area, JML and index entry (this commit).
@@ -11,6 +11,7 @@ Updated 2026-12-10T22:30:36Z (times from date -u). State: active 🟢 ⏳, gen 8
 - Decided: GitHub agent cl-8.github@dinis at Site__Agent__GitHub, cells/ inside the estate cell (record 2026-12-04__github-agent, Site__Agent__Decisions 67b5f1d; signature verified; Dinis's words read at source, event 0f76e41f). Brief: [briefs/cl-8.github.md](briefs/cl-8.github.md). Repository asked of cl-8.factory (02:14 UTC); request filed, IaC work/cl-8.factory-github-agent 541389a, not on dev: its push was refused by its session check, so it waits on Dinis's yes in cl-8.factory's session. I start it once the repository exists.
 
 ## Open
+- 2026-12-11T10:45:54Z: Recycle at 600k, not before (Dinis 11 Dec 10:44:10Z in cl-8.aws.conductor gen 8's session, event fcfe734a; relayed by cl-8.maestro gen 15, Site__Agent__Maestro CLAUDE.md e2afb83, signature verified). Put at the top of role.md, restart.md and the three briefs; setup.json mark 600k; observability brief's alert point 600k. Compaction hook: present in Site__Agent__Conductor (.claude/settings.json, tools/after-compact.sh); missing in Site__Agent__Observability (dev 2b7694a has no .claude/settings.json): asked cl-8.observability gen 4 to add it. Passed to observability gen 4 and reporter gen 4.
 - 2026-12-10T22:30:36Z: cl-8.jml gen 4 pass for gen 8 (Site__Agent__JML licence/cl-8.observability.conductor-gen8/jml.json). Its non-blocking points fixed here: setup.json title now 🟢 ⏳; entry times corrected to commit times (two were written ahead of date -u); get_session's unpushed_work flag is stale (git shows nothing ahead of origin/dev). Licence re-checks: jml pass, accountant pass with gate, security gen 6 pass; waiting cl-3.abp.
 - 2026-12-10T22:30:36Z: cost: 2.55 USD, 170,038 tokens (get_session 22:30Z), pushes today 3 (gen 8).
 - 2026-12-10T22:30:13Z: Gen 7 archived by cl-8.maestro gen 15 (which checked 5272155 and 9ce552b and told the licence round this session is mine). Licence re-check: cl-8.security gen 6 pass, no conditions (Site__Agent__Security 23306f7, reviews/cl-8.observability.conductor-gen8.json; signature verified against site/keys/cl-8.security-6.json). Waiting: cl-3.abp (via maestro), then R1 from Dinis here.

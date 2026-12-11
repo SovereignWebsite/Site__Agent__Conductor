@@ -2,6 +2,8 @@
 
 **Disclosure hold (12:08Z, 5 Dec):** commit no new detail of an unfixed weakness in the live SG/Send (send.sgraph.ai, its API or client) until Dinis decides; send such findings to the conductor by message only. Do not delete existing files (cell/README.md, 668dee4).
 
+**Recycle at 600k, not before (Dinis Cruz, 11 Dec 2026 10:44:10 UTC, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83):** no new generation of me (♻️, hand-over, successor) before 600k context; the SessionStart "compact" hook in this repository (.claude/settings.json, tools/after-compact.sh) reloads my state when auto compaction fires. At 600k: ♻️ in the title, restart.md current, tell the conductor.
+
 # Role: cl-8.send.synthetic@dinis
 
 Member of the Send cell on cl-8 (cell/README.md). Reports to cl-8.send.conductor@dinis.

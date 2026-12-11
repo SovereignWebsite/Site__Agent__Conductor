@@ -2,6 +2,15 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 10:47Z: bookvault order plan; hook gap with cl-4
+- Bookvault gen 1, on Dinis's words in its session (11 Dec): "yes, join AgileCell__Marketing__Book" (told cl-8.infra); he asked whether it can set up a purchase of books to his address. Its plan, nothing done: a Bookvault draft order through the API (validate, then a Draft order he pays in the portal); API key via the secure credential form; his address passed straight to Bookvault, never written; his yes on one exact quote (proposed GBP 60.73, standard production, DPD tracked, 10 copies). Within the rules; no action from me.
+- Maestro gen 15: the Site__Factory compaction hook gap is with cl-4.maestro (outbox 2026-12-11__to-cl-4-maestro__site-factory-compaction-hook.md).
+
+## 2026-12-11 10:46Z: recycle at 600k, not before
+- Dinis, 11 Dec 10:44:10Z, typed in cl-8.aws.conductor gen 8's session (session_015gaHdaHq72uQvRe1upoUy7, event fcfe734a, read at source by me): "from now on we should be only create a new generation after 600k (if the compactation hasn't happened, where we make sure the we have the hook that fire when the auto compactation kicks in)". Recorded in Site__Agent__Maestro CLAUDE.md e2afb83 (relayed by maestro gen 15). My area now says 600k.
+- Hook check: this repository has the SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh). Site__Factory, the source repository of every agent in my cell, has none (no .claude/settings.json, no tools/after-compact.sh at its dev tip). Site__Factory is cl-4's to manage: reported to maestro gen 15 for cl-4.
+- Passed to my agents: examples gen 2 and bookvault gen 1 now (active); the others get it with their next work, so idle sessions are not woken for it (a cold wake is about 1.7 USD each). None is near 600k (largest: research gen 2 at 452k, retired).
+
 ## 2026-12-10 22:27Z: new maestro
 - cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA) took over; gen 14 archived. Checked: get_session shows gen 15 started by gen 14's session; its key commit Site__Agent__Maestro 5dc21ee verifies against site/keys/cl-8.maestro-gen15.json. Reports and licence questions go to gen 15. setup.json, agent.json, role.md and restart.md point at it.
 

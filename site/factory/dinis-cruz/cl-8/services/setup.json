@@ -61,7 +61,7 @@
   "schema": "agent.setup/1",
   "budget": {
     "model": "read from get_session (configured_model) of this session; never written here",
-    "recycle_at": "380k context (♻️ and hand-over in restart.md); not while Dinis is actively working in this session",
+    "recycle_at": "600k context, not before (Dinis 11 Dec 10:44:10Z; Maestro CLAUDE.md e2afb83) (♻️ and hand-over in restart.md); not while Dinis is actively working in this session",
     "paid_runs": "none without a quote and Dinis's yes or a signed record; none run by me",
     "lineage": "depth 6 of 8: I can start my agents' successors (depth 7)",
     "owner": "Dinis Cruz",
@@ -156,7 +156,7 @@
   },
   "title": "🟢 ⏳ 🧭 cl-8.services.conductor@dinis (gen 5)",
   "recycle": {
-    "mark": "380k context",
+    "mark": "600k context, not before",
     "how": "♻️ in title, hand-over in restart.md top block, successor started by cl-8.maestro",
     "exception": "not while Dinis is actively working in this session (compact and reload instead)"
   },

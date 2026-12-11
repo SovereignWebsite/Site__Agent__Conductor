@@ -15,8 +15,8 @@
     "superseded": "site/keys/cl-8.conductor.observability.json (gen 1's short-name file, superseded, not live); site/keys/retired/cl-8.conductor.observability-gen*.json (retired)"
   },
   "recycle": {
-    "mark": "380k (Site__Agent__Maestro CLAUDE.md, Dinis 7 Dec ~15:16Z)",
-    "note": "♻️ and hand-over in restart.md at the mark; the maestro starts my successor"
+    "mark": "600k, not before (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44:10Z, event fcfe734a); was 380k (Dinis 7 Dec ~15:16Z)",
+    "note": "♻️ and hand-over in restart.md at the mark; the maestro starts my successor. Compaction reload hook: .claude/settings.json and tools/after-compact.sh in Site__Agent__Conductor (present)"
   },
   "basis": {
     "dinis_words": [

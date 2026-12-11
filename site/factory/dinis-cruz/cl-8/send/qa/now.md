@@ -2,6 +2,18 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:04Z
+- Debrief draft 2 (a9a02f0, 17 slides) checked from dev's files (live still on draft 1): axe 0 violations, phone width fine, PDF 17 pages with all titles, my slide 10 correct. Still open: K-02 link text "Contact us"; PDF untagged. Sent to the conductor.
+
+## 2026-12-11 11:03Z
+- Checked the debrief draft 1 (live page and dev 90ad686) for the conductor: axe-core 4.10.2 WCAG A and AA, 0 violations at desktop light, dark and 375px phone; no horizontal scroll; PDF 12 pages with all 12 slide titles, live PDF same as dev. To fix, sent by message: contact link text should be "Contact us" (K-02); PDF untagged (no structure, no /Lang). QA slide correct, one wording point on M1.
+
+## 2026-12-11 11:00Z
+- Conductor gen 5 (11:00Z): debrief deck for Dinis. Sent my slide by message (produced, where it stands, what next; no live weakness detail). Next: check the deck page for contact links and accessibility when the link comes.
+
+## 2026-12-11 10:46Z
+- Conductor gen 5 (10:45Z): recycle threshold now 600k context (Dinis, 11 Dec 10:44:10Z, as quoted). Line added to role.md and restart.md. Site__Agent__QA attach still waits on Dinis in this session.
+
 ## 2026-12-10 19:08Z
 - Conductor gen 5 (session_015gaHdbZrnUfohefLZdu79n, key 0c92a37 on dev; gen 4's hand-over in ../now.md 19:05Z) asked me to attach my agent-type repository SovereignWebsite/Site__Agent__QA (basis: Dinis 10 Dec 18:52:57Z, event 2df39931, as quoted by gen 5; cl-8.infra survey, Site__Agent__Factory 94de379, not read by me).
 - add_repo (push) was refused by this session's auto mode check: "[Unauthorized Access]". Stopped there, no workaround. Cell repository: none yet. Project repositories: read by clone only. agent.json "repositories" updated.

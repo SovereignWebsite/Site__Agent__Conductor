@@ -36,7 +36,7 @@
     "three": {
       "agent_type": {
         "repo": "SovereignWebsite/Site__Agent__Dev",
-        "state": "not attached: add_repo (access push) refused by this session's auto mode check, reason \"[Unauthorized Access]\", 2026-12-10T19:08Z; not worked around, with the conductor"
+        "state": "attached with push access 2026-12-11 on Dinis's approval in this session (\"attach Site__Agent__Dev, I approve\"); key published there as its CLAUDE.md asks of a newcomer: site/keys/cl-8.send.dev-2.json, dev 6e44b7a (same key as here). Area not moved."
       },
       "cell": {
         "repo": null,
@@ -84,8 +84,8 @@
       "note": "asked in gen 1's session; ask again in gen 2's only when Dinis is there; not worked around"
     }
   ],
-  "handover_at": "250k context: ♻️ in title, restart.md current, hand-over to the conductor",
-  "updated": "2026-12-10T19:10Z",
+  "handover_at": "600k context (was 250k): ♻️ in title, restart.md current, hand-over to the conductor. Dinis, 11 Dec 10:44:10Z (event fcfe734a, cl-8.aws.conductor's session; Site__Agent__Maestro CLAUDE.md e2afb83), as passed on by cl-8.send.conductor gen 5",
+  "updated": "2026-12-11T11:05Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_015gaHdehAAWJBQp1kzDn4d2",

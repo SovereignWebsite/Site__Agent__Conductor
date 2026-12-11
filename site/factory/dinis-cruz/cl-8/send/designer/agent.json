@@ -45,6 +45,6 @@
       "since": "2026-12-10T19:08Z"
     }
   ],
-  "handover_at": "250k context: ♻️ in title, restart.md current, message to the conductor",
-  "updated": "2026-12-10T19:08Z"
+  "handover_at": "600k context (Dinis 11 Dec 10:44:10Z, event fcfe734a, Site__Agent__Maestro CLAUDE.md e2afb83; was 250k): ♻️ in title, restart.md current, message to the conductor. The compaction reload hook stays (.claude/settings.json, tools/after-compact.sh).",
+  "updated": "2026-12-11T10:46Z"
 }
