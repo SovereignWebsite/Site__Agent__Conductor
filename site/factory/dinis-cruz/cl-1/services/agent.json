@@ -66,9 +66,9 @@
     {
       "id": "F-0035",
       "title": "Industry review for investors: template, example, secure file transfer",
-      "phase": "4 Check",
+      "phase": "6 Sign-off",
       "filed": "Site__Factory 2831865",
-      "blocked_on": "Dinis: the analysis and the view; the maker builds the site (repository created, IaC 7903fcc)",
+      "blocked_on": "Dinis: read, sign or amend the view, sign off",
       "maker": "cl-1.services.industry-review gen 1",
       "critic": "cl-1.services.critic gen 1",
       "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs",
@@ -77,10 +77,10 @@
     {
       "id": "F-0036",
       "title": "Predictions 2027 delivery",
-      "phase": "3 Make",
+      "phase": "5 Package",
       "filed": "Site__Factory 39317fd",
       "maker": "cl-1.newsroom.predictions-2027 gen 1 (not my child; started by writer-15)",
-      "blocked_on": "the maker commits its key and package (repository created, IaC 7903fcc)"
+      "blocked_on": "the maker: replicate try and content review"
     }
   ],
   "team": [
@@ -154,7 +154,7 @@
       "since": "2026-12-11T16:57Z"
     }
   ],
-  "updated": "2026-12-11T21:11Z",
+  "updated": "2026-12-11T21:15Z",
   "previous_generations": [
     {
       "generation": 1,

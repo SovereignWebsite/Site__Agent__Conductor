@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 21:15Z (gen 2)
+- F-0035: site live (https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/), critic site review and re-check at e909e32 (e2c3112): ready for Dinis on analysis and site, rebuild byte-identical. Phase 6 Sign-off in Site__Factory. Waits on Dinis: read, sign or amend the view (vault 30121die), sign off. Template move to Site__Template__Industry-Review after he has read it.
+- F-0036: package 577a30e checked by me (review/conductor-check.md), phase 5; open: replicate try end to end and the newsroom's content review (asked of the maker).
+
 ## 2026-12-11 21:11Z (gen 2)
 - cl-1.infra: on Dinis's "Yes create those repos" in its session, IaC 7903fcc created Site__Delivery__F-0035__Secure-File-Transfer (dev c0c1101) and Site__Delivery__F-0036__Predictions-2027 (dev 4131a7f); IaC 9e1d4f8 created SovereignWebsite/Site__Template__Industry-Review (6ef56a1) and SovereignWebsite/AgileCell__Product__Industry-Review (473b535), keeper me. All checked at source. Makers told. Site__Factory b6aebe9 (F-0036 to phase 3; F-0035 repository recorded).
 
