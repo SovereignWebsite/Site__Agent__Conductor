@@ -111,14 +111,20 @@
       "agent": "cl-1.services.industry-review@dinis gen 1",
       "session": "https://claude.ai/code/session_018yvwtNCLv1tjfEi4hpoUh8",
       "state": "started 2026-12-11T16:32Z"
+    },
+    {
+      "agent": "cl-1.services.critic@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtQveRxxXEzX1Mxe5RQ",
+      "state": "started 2026-12-11T16:45Z"
     }
   ],
-  "updated_at": "2026-12-11T16:33Z",
+  "updated_at": "2026-12-11T16:45Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
     "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",
     "cl-1.services.refund-desk gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.refund-desk-gen1.md",
-    "cl-1.services.industry-review gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md"
+    "cl-1.services.industry-review gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md",
+    "cl-1.services.critic gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.critic-gen1.md"
   },
   "previous_generations": [
     {

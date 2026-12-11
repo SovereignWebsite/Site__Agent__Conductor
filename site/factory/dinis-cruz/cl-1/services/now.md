@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; gen 2 has started two sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
+Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
+
+## 2026-12-11 16:45Z (gen 2)
+- F-0035 first draft exists (Site__Agent__Conductor 37b27ba: template, review sections 1 to 12, 100 sources, replicate.md). Started the critic cl-1.services.critic@dinis gen 1 (session_018yvwtQveRxxXEzX1Mxe5RQ) on decision 191e813; start prompt c14b290, built on cl-1.jml's templates and its review 5055449 (600k, decisions-first in full, basis with time and event id).
+- The opinionated view (section 13) is drafted but kept out of Git by the maker (public repositories). Decision request: site/decisions/requests/2026-12-11__f-0035-opinionated-view-storage.json (recommend a vault, key sealed to cl-1.maestro). Until answered it stays in the maker's session.
 
 ## 2026-12-11 16:39Z (gen 2)
 - cl-1.jml gen 4's review of cl-1.services.industry-review (Site__Agent__JML 5055449, relayed by cl-1.maestro): my start prompt bedc572 carried 380k and a short decisions-first line, which the joiner copied. Lesson in role.md: next prompts start from cl-1.jml's templates, checked with tools/check-joiner.mjs, 600k, decisions-first in full, basis with UTC time and event id. The maker already has 600k from me.

@@ -68,7 +68,8 @@
       "phase": "1 Asked",
       "filed": "Site__Factory 2831865",
       "blocked_on": "delivery repository (Dinis's word in cl-1.infra's session); critic at the first draft",
-      "maker": "cl-1.services.industry-review gen 1"
+      "maker": "cl-1.services.industry-review gen 1",
+      "critic": "cl-1.services.critic gen 1"
     }
   ],
   "team": [
@@ -98,6 +99,15 @@
       "started": "2026-12-11T16:32Z",
       "basis": "cl-1.decisions decision b), Site__Agent__Decisions 191e813 (Dinis's words read at source: cl-1.maestro's session, event 40893cc4)",
       "state": "set up (key 42b85db, area 991a236); drafting the template"
+    },
+    {
+      "agent": "cl-1.services.critic@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQveRxxXEzX1Mxe5RQ",
+      "role": "F-0035 independent critic; home interim at site/factory/dinis-cruz/cl-1/services.critic/",
+      "started": "2026-12-11T16:45Z",
+      "basis": "cl-1.decisions decision b), Site__Agent__Decisions 191e813 (critic when the first draft exists; first draft 37b27ba)",
+      "state": "onboarding"
     }
   ],
   "state": "set-up done (gen 2); carrying gen 1's open items",
@@ -131,9 +141,14 @@
       "what": "F-0035 delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
       "who": "Dinis's word in cl-1.infra gen 2's session (bundled with cl-1.maestro's nine items)",
       "since": "2026-12-11T16:32Z"
+    },
+    {
+      "what": "F-0035: where the unpublished opinionated view lives (decision request 2026-12-11__f-0035-opinionated-view-storage)",
+      "who": "Dinis via cl-1.decisions",
+      "since": "2026-12-11T16:45Z"
     }
   ],
-  "updated": "2026-12-11T16:35Z",
+  "updated": "2026-12-11T16:45Z",
   "previous_generations": [
     {
       "generation": 1,

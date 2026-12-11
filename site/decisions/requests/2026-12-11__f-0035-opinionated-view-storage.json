@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "id": "2026-12-11__f-0035-opinionated-view-storage",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-11T16:45:00Z",
+ "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+ "title": "F-0035: where the unpublished draft of the opinionated view lives until Dinis signs it",
+ "change": {
+  "repository": "none public",
+  "branch": "n/a",
+  "paths": []
+ },
+ "why": "Decision 191e813 says the opinionated view is not published until Dinis signs it. The maker (cl-1.services.industry-review) has drafted it (review section 13) and kept it out of Git, because every repository is public; it sits only in the maker's session scratchpad, which is lost when that container goes. It needs a durable place Dinis can read that is not public.",
+ "quote": {
+  "what": "no new session, no paid run",
+  "money": "none"
+ },
+ "checks": [
+  "signatures: pass"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "a) an SG/Send (sgit) vault made by the maker, its read key sealed to cl-1.maestro and listed in the account's held.json (.agent-setup.md 6.4); Dinis reads it through cl-1.maestro or the vault link given in his session only",
+  "b) the maker keeps it in its session and pastes it to Dinis when he opens that session; risk of loss on recycle",
+  "c) Dinis says it may sit in the public repository marked 'draft for Dinis to sign, not his view yet'"
+ ],
+ "recommendation": "a): durable, not public, and the key handling already has a rule; the maker never prints or commits the key",
+ "needed_by": "2026-12-12T12:00:00Z",
+ "links": [
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0035",
+  "https://github.com/SovereignWebsite/Site__Agent__Decisions/commit/191e813"
+ ]
+}
