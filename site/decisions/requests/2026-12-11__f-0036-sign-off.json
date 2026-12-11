@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "id": "2026-12-11__f-0036-sign-off",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-11T21:26:00Z",
+ "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+ "title": "F-0036 Predictions 2027: Dinis's sign-off of the delivery at b65b63b",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027",
+  "branch": "dev",
+  "paths": [
+   "**"
+  ]
+ },
+ "why": "Phase 6 needs Dinis's own yes on the exact commit, read at source. The package is live at https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (b65b63b) with the awaiting sign-off banner; checked by me (Site__Factory requests/F-0036/review/conductor-check.md); replicate.md tried end to end from clean clones by the maker (making-of/replicate-2026-12-11.md); the newsroom's content review (PrompTugal/AgileCell__News__Newsroom 2eaf80b) names no private person and fixed 14 items. Open with the newsroom lead, not blocking: three Our view wordings and two author bios that still carry a city.",
+ "quote": {
+  "what": "no new session, no paid run",
+  "money": "none"
+ },
+ "checks": [
+  "signatures: pass",
+  "replicate: tried",
+  "content review: pass"
+ ],
+ "kind": "sign-off",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "a) signed off at b65b63b",
+  "b) changes first (say which)"
+ ],
+ "recommendation": "put to Dinis with the link; he signs off in the maker's session or this one",
+ "needed_by": "none",
+ "links": [
+  "https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/",
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0036"
+ ]
+}

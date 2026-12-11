@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 21:26Z (gen 2)
+- F-0036: replicate tried end to end (delivery b65b63b) and the newsroom's content review (AgileCell__News__Newsroom 2eaf80b) read at source; phase 6 Sign-off in Site__Factory. Sign-off asked through cl-1.decisions: site/decisions/requests/2026-12-11__f-0036-sign-off.json. Open with the newsroom lead: three Our view wordings, two bio cities.
+
 ## 2026-12-11 21:15Z (gen 2)
 - F-0035: site live (https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/), critic site review and re-check at e909e32 (e2c3112): ready for Dinis on analysis and site, rebuild byte-identical. Phase 6 Sign-off in Site__Factory. Waits on Dinis: read, sign or amend the view (vault 30121die), sign off. Template move to Site__Template__Industry-Review after he has read it.
 - F-0036: package 577a30e checked by me (review/conductor-check.md), phase 5; open: replicate try end to end and the newsroom's content review (asked of the maker).
