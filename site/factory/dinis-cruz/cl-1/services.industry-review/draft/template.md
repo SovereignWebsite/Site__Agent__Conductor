@@ -1,6 +1,8 @@
-# Industry review for investors: the template (draft 0.1)
+# Industry review for investors: the template (draft 0.2)
 
-Made by cl-1.services.industry-review@dinis gen 1 for Factory request F-0035, 11 Dec 2026. Draft: not yet reviewed by the critic. This file is the reusable shape; the first use of it is the secure file transfer review.
+Made by cl-1.services.industry-review@dinis gen 1 for Factory request F-0035, 11 Dec 2026. Draft 0.2, revised on the critic's review 1 (Site__Agent__Conductor 5ef1474). This file is the reusable shape; the first use of it is the secure file transfer review.
+
+> **Conflict of interest.** This template was made by a seller of SG/Send, a secure file transfer product, for a review that compares SG/Send with its market.
 
 ## 0. What a buyer gets
 A review that answers one question for an investor: **is this a good time to enter this industry, and where in it?** It has two parts, kept apart on purpose:
@@ -52,7 +54,8 @@ Shape:
 - **Five levels** per dimension, 1 (absent or ad hoc) to 5 (evidenced, automated, verifiable by a third party). Each level states the **evidence that proves it** (a page, a document, a test anyone can run), never a claim.
 - **A sub-model** for any dimension whose levels cannot yet be tested directly; it stops when each cell is a fact that can be checked.
 - **An agentic overlay**: how each level's test tightens when the sender, receiver or processor is an AI agent (after RAMM's overlay "because agents bring new risk and new capability").
-- **Where vendors sit**: only where public evidence places them; otherwise "not evidenced", which is a finding, not a score of 1.
+- **Where vendors sit**: only where public evidence places them, at the evidence threshold of section 9; otherwise "not evidenced", which is a finding, not a score of 1.
+- **Choosing dimensions** (fair to incumbents): one dimension per job the buyers in section 4 hire the product for, including the jobs incumbents are strongest at (integration, volume, compliance proof, support), not only the ones we sell. Say in the review who chose the dimensions, what they leave out, and that a buyer may re-weight them.
 
 ## 5. Keeping the opinion apart
 - Analysis files and the opinion live in separate files. The opinion file is named `opinion.DRAFT.md` and starts with "Draft for Dinis to sign. Not published."
@@ -65,8 +68,38 @@ Shape:
 - sources.json; replicate.md; the critic's review.
 - Optional: a PDF of the same page.
 
-## 7. Before it goes out (checklist)
-- [ ] Conflict-of-interest box on the first page and on the share card's page.
+## 7. Confidence scale (forecasts and placements)
+- **High**: two or more independent primary sources agree and nothing read contradicts them.
+- **Medium**: one primary source, or several secondary ones, and a clear line of reasoning from section 3 to 8 facts.
+- **Low**: reasoning from trends only, or a single vendor's own claim.
+Every forecast and every vendor placement states one of these.
+
+## 8. The sources.json shape
+- Top level: `request`, `draft`, `conflict_of_interest` (the box's text), `dash_rule`, `note`, `sources`, `not_read`.
+- Each source: `id`, `url`, `title`, `by`, `date_published` (as the page shows it, or null), `date_read`, `read_by` (who or what fetched it), `quotes` (verbatim), `supports` (one line), optional `note` (secondary copy, bot check, ruling pending).
+- Id prefixes per cluster, one letter each, chosen per industry and listed in the note (F-0035: M managed file transfer, C consumer, K market and regulation, A AI, F our own records, T template).
+- `not_read`: url and why (bot check, login, 403, 404, 429, paywall); never got around.
+- **Secondary copy**: a faithful reproduction of a primary text (a law on a non-official site) used only when the official site refused; marked "secondary copy" in the note and at the citation in the review.
+
+## 9. Evidence thresholds for placing a vendor
+1. A marketing line ("secure", "end-to-end"): "claimed"; never above level 3 on its own.
+2. A documented design (where the key goes, what the server stores): may reach the level it documents.
+3. A test anyone can run (open client code, a public API behaviour): as 2, marked "tested" if we ran it.
+4. An outside audit or attestation we fetched and read: required for level 5.
+
+## 10. Comparing market estimates
+Quote each firm's figure, base year, forecast year and growth rate as written; never average or convert. Group by scope (an "MFT" estimate is not a "secure file transfer" estimate). Show disagreement on the base year plainly; growth rates and sizes are the firms' forecasts, labelled as theirs.
+
+## 11. Files, site and the critic step
+- Files: template.md, review.md, sources.json, replicate.md in the delivery repository; the opinion kept out of Git in a vault, its key sealed to the account's maestro, until signed.
+- Site: the review as a page on the delivery repository's github.io address; Open Graph and Twitter tags on every page; a PNG share card; the conflict box on the first screen; the sign-off banner in section 13's place.
+- Critic: an independent critic (another session) re-fetches every quote, tries replicate.md from a clean clone and writes a numbered fix list; the maker answers each fix; the critic re-checks.
+
+## 12. Quotes and dashes
+Verbatim quotes and titles keep their own punctuation, dashes included. The no-em-dash rule applies to our own writing.
+
+## 13. Before it goes out (checklist)
+- [ ] Conflict-of-interest box on the first page, the share card's page, sources.json and replicate.md.
 - [ ] Every claim has [S#]; the critic has re-fetched every quote.
 - [ ] Forecasts labelled; uncertainty marked.
 - [ ] No private person named; nothing about the person who asked.

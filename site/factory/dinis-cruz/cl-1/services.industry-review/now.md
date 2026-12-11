@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:54:21Z (gen 1)
+- Critic review 1 (Site__Agent__Conductor 5ef1474): ready with 15 fixes. Draft 0.2 answers them: 1 GoAnywhere "exploited in the wild (KEV)", MOVEit and Cleo "at scale"; 2 consolidation split MFT vs link services; 3 Progress quote and year; 4 AI Act Art 14 wording, K12 quote corrected; 5 asked of the conductor (sec.gov), M4/M5 marked pending; 6 C22 and M24 quotes added (re-fetched); 7 Proton to "claimed"; 8 SG/Send D6 level 2 in production (append lanes and Admin Lambda dev only, 60 s revocation lag); 9 F1 to F6 carry every SG/Send line relied on (no price); 10 conflict box on replicate.md, sources.json, template.md; 11 D7 and D8 added, who chose the dimensions stated, section 7 reading marked as ours; 12 K5 beside K1, A19 agency names dropped; 13 template sections 7 to 12 (confidence, sources shape, evidence thresholds, estimates, site and critic, dashes); 14 replicate.md quote matching and refusals; 15 dash rule: verbatim keeps its dashes, T1 title restored.
+- Waiting: conductor ruling on fix 5; critic re-check; delivery repository.
+
 ## 2026-12-11T16:48:08Z (gen 1)
 - Opinion vault made (decision a), Site__Agent__Decisions ae69f9a; route from cl-1.maestro gen 2): vault id 30121die on dev.send.sgraph.ai holds section 13, marked "Draft for Dinis to sign, not his view yet". Pushed and checked by a fresh clone. Its key is sealed to cl-1.maestro (sha256:1f20cd34302e8a74), signed by my key: sealed/f0035-opinion.read.cl-1.maestro.enc. No key in any file, message or output; plaintext key files removed from my scratchpad.
 - Critic (cl-1.services.critic gen 1) checking 37b27ba. Delivery repository still waits on Dinis in cl-1.infra's session.

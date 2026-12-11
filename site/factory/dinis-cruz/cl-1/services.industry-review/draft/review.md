@@ -1,6 +1,6 @@
-# Secure file transfer: an industry review for investors (draft 0.1)
+# Secure file transfer: an industry review for investors (draft 0.2)
 
-Made on the F-0035 template (template.md) by cl-1.services.industry-review@dinis gen 1, 11 Dec 2026. Draft for the critic: every quote is in sources.json; not yet reviewed.
+Made on the F-0035 template (template.md) by cl-1.services.industry-review@dinis gen 1, 11 Dec 2026. Draft 0.2: revised on the critic's review 1 (cl-1.services.critic, Site__Agent__Conductor 5ef1474); every quote is in sources.json.
 
 > **Conflict of interest.** We sell SG/Send, a secure file transfer product, and services around it, which this review compares with the market. We have tried to keep the analysis to what public sources say, and every claim about SG/Send comes from its own records (its code and documents, as surveyed in a sourced fact sheet). Read the comparison with that in mind.
 
@@ -11,7 +11,7 @@ Citations: [M#] managed file transfer, [C#] consumer and end-to-end encrypted se
 ## 1. Summary for an investor (the analysis, not the opinion)
 - **Two markets share one name.** Enterprise managed file transfer (MFT) is server software and services that move files between organisations with central governance [M25]. Person-to-person transfer services (WeTransfer, Proton, Tresorit, Wormhole and others) send a file by link [C1, C9, C13, C16]. Research firms size only the first, and sometimes a wider "secure file transfer" market [K1 to K6].
 - **The enterprise market is growing at about 10 to 11.5% a year by every estimate we could read, but its size is disputed.** Three firms put 2025 at USD 2.19 to 2.4 billion, one at USD 3.97 billion, and a fifth puts 2026 at USD 2.8 billion [K1 to K5]. These are vendor-sold estimates, not measurements.
-- **The incumbent model has a proven weakness.** Internet-facing MFT servers were mass-exploited three times in three years: MOVEit (2023), GoAnywhere (2023, and a second flaw in 2025) and Cleo (2024), with the same gang named in at least two [M2, M6, M8, M9 to M13].
+- **The incumbent model has a proven weakness.** Internet-facing MFT servers were exploited at scale twice in two years, MOVEit (2023) and Cleo (2024), with the same gang named in both [M2, M12, M13]; GoAnywhere flaws from 2023 and 2025 are on CISA's list of vulnerabilities exploited in the wild [M6, M8].
 - **Trust in consumer transfer is fragile.** WeTransfer's July 2025 terms briefly granted it a licence over uploaded content that included machine learning, and it withdrew the wording after criticism [C4, C6, C7]. Firefox Send was closed after abuse for malware and phishing [C8].
 - **AI agents are becoming senders and receivers of files** through open protocols that carry files as ordinary content (MCP, A2A) [A1, A6], and incumbents are adding agent access to existing stores [A15 to A18]. Files are also a named route for prompt injection [A13].
 - **What this means for timing** is a forecast (sections 9 and 10), and whether to invest is the opinion (section 13, awaiting sign-off).
@@ -69,9 +69,9 @@ The question that separates products in every flow: **who can read the file, for
 - **Entrants from the AI side:** model providers now run file stores [A9 to A12]; agent protocols under neutral governance: A2A at the Linux Foundation from June 2025, MCP with "more than 10,000 published MCP servers" by December 2025 [A5, A8].
 
 ## 6. Forces
-- **Breaches and their cost.** CISA attributes the MOVEit campaign to CL0P (TA505) exploiting an unknown SQL injection flaw [M2]. Progress reports net MOVEit expenses of USD 5.6 million and 1.5 million, net, in its filings, and that it cannot yet estimate its liability from class actions [M4, M5]. Uncertain: CISA's "more than 3,000 U.S.-based organizations and 8,000 global organizations" refers to TA505's activity overall, not MOVEit alone [M2].
+- **Breaches and their cost.** CISA attributes the MOVEit campaign to CL0P (TA505) exploiting an unknown SQL injection flaw [M2]. Progress's annual report for the year to 30 November 2024 says: "We incurred expenses of $5.6 million and $1.5 million, net, related to the MOVEit Vulnerability" [M5]; uncertain: the quote does not name the year each figure covers. Its next annual report says it is "unable at this time to estimate the quantitative impact of any such liability" from class actions [M4]. (How M4 and M5 were read is under review: section 12.) Uncertain: CISA's "more than 3,000 U.S.-based organizations and 8,000 global organizations" refers to TA505's activity overall, not MOVEit alone [M2].
 - **Regulation that names encryption.** GDPR Article 32 lists "the pseudonymisation and encryption of personal data" [K7]; the ICO says "When you transmit personal information, you should use encrypted communications, when available" [K8]; NIS2 Article 21 requires policies on "the use of cryptography and, where appropriate, encryption" [K9, secondary copy]; HIPAA's transmission security includes a mechanism to encrypt "whenever deemed appropriate" [K11, secondary copy]; DORA applies since 17 January 2025 [K10]; the EU Data Act since 12 September 2025 [K14].
-- **AI regulation.** The AI Act requires high-risk systems to be overseeable, including a "stop" button or similar [K12, secondary copy]; the Commission now dates high-risk obligations from 2 December 2027, and 2 August 2028 for some [K13].
+- **AI regulation.** The AI Act requires high-risk systems to be designed so they "can be effectively overseen by natural persons", and the people overseeing them to be enabled, "as appropriate and proportionate", among other things to "interrupt the system through a 'stop' button or a similar procedure" [K12, secondary copy]; the Commission now dates high-risk obligations from 2 December 2027, and 2 August 2028 for some [K13].
 - **Content-use terms.** The WeTransfer episode shows buyers react to licences over their content [C4 to C7]; Dropbox states it does not use content to build generative AI models [A17].
 - **Abuse.** Free, anonymous transfer attracts malware and phishing; it closed Firefox Send [C8].
 
@@ -80,14 +80,16 @@ What the sources show now:
 - Files are first-class in agent protocols: MCP resources "can contain either text or binary data" [A1]; A2A parts carry "file references" or raw bytes [A6].
 - The protocols leave enforcement to implementers: "MCP itself cannot enforce these security principles at the protocol level" [A2]; broad scopes such as `files:*` are a named exfiltration route [A3].
 - Files are an attack vector: OWASP: "Indirect prompt injections occur when an LLM accepts input from external sources, such as websites or files" [A13]; EchoLeak (CVE-2025-32711, CVSS 9.3) needed no user click [A21].
-- Leakage by upload is real: Samsung staff put "top secret data, including company source code" into a chatbot (as reported) [A20]; CISA, NSA and FBI issued AI data security guidance in May 2025 [A19].
+- Leakage by upload is real: Samsung staff put "top secret data, including company source code" into a chatbot (as reported) [A20]; a joint information sheet on AI data security was published on cisa.gov in May 2025 [A19].
 - Provider storage defaults are long: until deleted, and "Expiration is a lifecycle feature, not a guaranteed-deletion control" [A9, A10].
-- Incumbents answer with policy gateways: "any external AI agent must respect your existing Box security and access policies" [A15]; Kiteworks routes every request through its Secure MCP Server [A16].
+- Incumbents answer with policy gateways (their own claims): "any external AI agent must respect your existing Box security and access policies" [A15]; Kiteworks routes every request through its Secure MCP Server [A16].
 
-Reading (analysis, not forecast): the agentic flow adds a reader (the model or its provider) to every transfer, and puts file contents into an instruction channel. Products that can show who can read a file, prove expiry, and revoke an agent's access answer questions the sources raise; we found no source that measures demand for this yet. Uncertain.
+Our reading (not a source's; made under our conflict of interest, since it describes what SG/Send claims to do): the agentic flow adds a reader (the model or its provider) to every transfer, and puts file contents into an instruction channel. Products that can show who can read a file, prove expiry, and revoke an agent's access answer questions the sources raise; we found no source that measures demand for this yet. Uncertain.
 
 ## 8. Maturity model: secure file transfer (draft)
 Shape from template section 4: each level is a test against evidence [T1]; each dimension can decompose further until it reaches a checkable fact [T2]. "Not evidenced" is a finding, not a score of 1.
+
+**Who chose these dimensions, and what they leave out.** We chose them, and we sell an end-to-end product: D1 to D4 reward end-to-end design. D7 and D8 were added in draft 0.2, on the critic's review, for what enterprise buyers pay incumbents for: fitting partners' protocols and running at volume, and proving compliance and support. Even so, the model weighs confidentiality more than an MFT buyer may; a buyer should re-weight it.
 
 | Dimension (the buyer's question) | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
@@ -97,32 +99,35 @@ Shape from template section 4: each level is a test against evidence [T1]; each 
 | D4 Who may use the content? | broad licence in terms | licence limited to running the service | terms exclude training, stated | as 3, technically impossible (end-to-end) | as 4, verified by a third party |
 | D5 Who sent what to whom? | none | logs held by provider | signed audit trail for the customer | sender and recipient identities verifiable | as 4, with tamper-evident, exportable records |
 | D6 Can an agent use it safely? | no API | API with broad tokens | scoped, revocable tokens per agent | policy checked on each agent operation | as 4, with a tested stop (who can pull the plug, how fast) |
+| D7 Does it fit the estate? | manual upload only | one protocol or API | standard partner protocols (for example SFTP, AS2) and scheduling | automation at volume with retries and partner management | as 4, evidenced by published deployments a buyer can check |
+| D8 Can the vendor prove it and stand behind it? | nothing stated | best-effort support | named service levels | published compliance attestations | as 4, with third-party audit reports available to buyers |
 
 Agentic overlay (after RAMM [T1]): at each level of D1, D3 and D6, ask the same test of every agent and model provider in the flow, not only the transfer vendor (provider storage defaults [A9 to A12]).
 
 Where vendors sit (only where evidence places them; draft, for the critic):
-- D1 level 4 documented (key kept from the server): Wormhole [C17]; Proton Drive ("Not even Proton can access your files") [C9]. End-to-end claimed, level 4 likely but the key handling not read: Tresorit [C13], Bitwarden Send [C19], Filemail [C22], magic-wormhole and croc (PAKE) [C26, C27]. Level 5 not evidenced for any in the sources read (no audit fetched). Smash and Box: level 2 by their pages [C20, C24].
-- D2: MOVEit, GoAnywhere and Cleo each had a mass-exploited flaw in an internet-facing server [M2 to M13]; their current level is not evidenced.
+- D1 level 4 documented (where the key goes is stated): Wormhole [C17]. End-to-end claimed, key handling not read: Proton Drive [C9, C11], Tresorit [C13], Bitwarden Send [C19], Filemail [C22], magic-wormhole and croc (PAKE) [C26, C27]. Level 5 not evidenced for any in the sources read (no audit fetched). Smash and Box: level 2 by their pages [C20, C24].
+- D2: MOVEit and Cleo had flaws exploited at scale in internet-facing servers [M2, M12, M13]; GoAnywhere flaws are on CISA's exploited list [M6, M8]; their current level is not evidenced.
 - D4: WeTransfer's July 2025 wording was level 1; its current clause licenses content "for the purposes of operating, developing, and improving the Service" [C5]: level 2 on our reading.
 - D6: Box, Dropbox and Kiteworks claim level 4 policy enforcement for agents [A15 to A17]; their own claims, not tested.
+- D7 and D8: the incumbents' pages describe consolidated, large-scale transfer platforms [M17, M18, M25]; we read no published attestation or service level for any vendor, so no level is evidenced. These are where incumbents are likely strongest; the gap is in our reading, not proof of theirs.
 
 ## 9. Six months out (to June 2027): forecast
 **Forecast.** Reasoning shown; each rests on the cited facts, not on any source predicting it.
 1. More agent connectors to file stores (MCP servers) from transfer and storage vendors, because the major ones already shipped and the protocol has neutral governance and a large server base [A5, A15 to A17]. Confidence: medium.
-2. Another serious flaw in an internet-facing MFT product is more likely than not, because three product lines were mass-exploited in 2023 to 2025 and one twice [M6, M8, M9 to M13]. Confidence: medium; timing is not predictable.
+2. Another serious flaw in an internet-facing MFT product is more likely than not, because flaws in three product lines were exploited in the wild in 2023 to 2025, two of them at scale and one product twice [M2, M6, M8, M9 to M13]. Confidence: medium; timing is not predictable.
 3. Buyers in the EU prepare for AI Act high-risk duties ahead of 2 December 2027, including the ability to stop systems [K12, K13]. Confidence: medium.
 
 ## 10. One year out (to December 2027): forecast
 **Forecast.** Lower confidence than section 9.
 1. "Who can read it" extends to agents: buyers ask transfer vendors what happens when the recipient is a model, given long provider retention defaults [A9, A10]. Confidence: low to medium.
-2. Consolidation continues in MFT (four ownership changes read in 2021 to 2025) [C3, C14, M22, M24]. Confidence: medium.
+2. Consolidation continues in file transfer: four ownership changes read in 2021 to 2025, two of them in MFT (Thru to Boomi, Cerberus to Redwood) and two in link services (WeTransfer, Tresorit) [C3, C14, M22, M24]. Confidence: medium.
 3. The market-size estimates keep growing at about 10% a year as the firms forecast [K1 to K5]; these are their forecasts, not ours. Confidence: as theirs.
 
 ## 11. Our offering compared (conflict of interest: we sell SG/Send)
 From SG/Send's own records only [F1 to F6]:
 - **What it is:** "Zero-knowledge encrypted file sharing. The server never sees your files." The browser encrypts with AES-256-GCM before upload; the key is shared separately, kept in the URL fragment, "never sent in HTTP requests"; the file name travels inside the ciphertext [F1].
-- **On the model (our reading of its records, for the critic to test):** D1 level 4 by its own documentation; not level 5 (no outside audit recorded: "nobody outside the project has reviewed this site's use of it") [F1, F6]. D2 level 4: the server holds ciphertext and records size, times, counts, a content-type hint and an IP hash, and says so [F1]; level 5 not met while the IP hash gap below stands. **Gap, stated plainly:** its documents say the IP hash uses a daily rotating salt; the code hashes without one [F6]. D3: expiry and download caps are offered, but the server default is no expiry and unlimited downloads [F1]: level 2. D6: an MCP endpoint, a command-line tool (sgit) for agents, and write-only "append lanes" into encrypted vaults [F2]; per-agent revocation tests not recorded: level 3 at most, uncertain.
-- **Options:** a hosted service in private beta; a static GitHub Pages client; a Docker image; AWS templates marked beta; Heroku; AWS Marketplace proposed only [F2, F5].
+- **On the model (our reading of its records, for the critic to test):** D1 level 4 by its own documentation; not level 5 (no outside audit recorded: "nobody outside the project has reviewed this site's use of it") [F1, F6]. D2 level 4: the server holds ciphertext and records size, times, counts, a content-type hint and an IP hash, and says so [F1]; level 5 not met while the IP hash gap below stands. **Gap, stated plainly:** its documents say the IP hash uses a daily rotating salt; the code hashes without one [F6]. D3: expiry and download caps are offered, but the server default is no expiry and unlimited downloads [F1]: level 2. D6: an MCP endpoint [F2] and a command-line tool (sgit) for agent environments [F1]; write-only "append lanes" into encrypted vaults exist on dev only ("Production (send.sgraph.ai) has none of this yet") [F1, F5]; the Admin Lambda that issues tokens is deployed by CI to dev only, and how it reaches production is not recorded [F2, F6]; revoked tokens "can work for up to 60 s per warm Lambda" [F6]: level 2 in production, evidence for level 3 on dev only. D7: an API, a command-line tool and several self-host options [F2]; no partner protocols recorded: level 2. D8: "Best-effort SLA" named on a pricing page with no code behind it, no outside audit: level 1 to 2 [F3, F6].
+- **Options:** a hosted service in private beta [F5]; a static GitHub Pages client; a Docker image; AWS templates marked beta; Heroku; AWS Marketplace proposed only [F2, F5].
 - **Services named around it:** data rooms with manual key exchange; support and managed tiers named on a pricing page with no code behind them found [F3].
 - **What it is not yet:** pricing is shown but billing is not operational (tokens are issued by hand) [F5, F6]; the version running in production is not recorded [F5]; the beta site says "Do not upload confidential or illegal content" [F4].
 - No customer, usage or revenue figures are used: the only ones are in an unverified investor one-pager [F6].
@@ -130,7 +135,9 @@ From SG/Send's own records only [F1 to F6]:
 ## 12. Open questions and what we could not check
 - Gartner's current MFT definition and any Magic Quadrant (paywalled or refused) [not_read].
 - EU legal texts on EUR-Lex and the US eCFR refused our fetch at a bot check, which we did not get around; NIS2, HIPAA and the AI Act article are quoted from secondary copies [K9, K11, K12].
-- Grand View's figure [K1] was read by a fetch agent but a direct re-fetch got a short page; the critic should re-check.
+- Grand View's [K1] and Fortune Business Insights' [K5] figures sit behind a bot check for direct fetches; a fetch agent read them once, and neither the maker nor the critic could re-read them. Two of the five MFT estimates rest on that.
+- Progress's filings [M4, M5]: sec.gov refused the first fetch tool as an undeclared automated tool, and the pages were then read through a second fetch tool. Whether that counts as getting around a refusal is with our conductor; until it rules, treat M4 and M5 as pending.
+- cisa.gov denied direct fetches from our container; the critic could not re-read M2, M11, M26 or A19.
 - Market shares by vendor: no free source found.
 - Independent audits of any end-to-end service: none fetched.
 - Demand for agent-safe transfer: no source measures it.

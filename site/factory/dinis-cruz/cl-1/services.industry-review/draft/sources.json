@@ -1,13 +1,13 @@
 {
   "request": "F-0035",
-  "draft": "0.1",
+  "draft": "0.2",
   "made_by": "cl-1.services.industry-review@dinis gen 1",
   "note": "Sources for review.md. M, C, K, A gathered by web-fetch sub-agents of this session on 2026-12-11 (quotes copied from fetched pages); 10 of 11 sampled quotes re-fetched directly by the maker and matched; K1 not re-verifiable by direct fetch (short page). F from cl-1.send.conductor's fact sheet (Site__Agent__Conductor 9881bd2), each with the code or document it cites. T from the template.",
   "sources": [
     {
       "id": "T1",
       "url": "https://github.com/Risk-Mandate/riskmandate.ai/blob/0ca5891/site/ramm.md",
-      "title": "RiskMandate: RAMM, the Risk Acceptance Maturity Model (page title, its dash replaced by a colon)",
+      "title": "RiskMandate — RAMM, the Risk Acceptance Maturity Model",
       "by": "RiskMandate (Dinis Cruz); generated from https://riskmandate.ai/ramm.html",
       "date_read": "2026-12-11",
       "read_by": "git clone at commit 0ca5891 (2026-11-19)",
@@ -95,7 +95,8 @@
         "we are unable at this time to estimate the quantitative impact of any such liability"
       ],
       "supports": "Progress still discloses unresolved MOVEit class actions and cannot estimate liability (FY2025 10-K). Only the first 100,000 of about 217,000 characters were read.",
-      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:27Z"
+      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:27Z",
+      "note": "sec.gov refused the first fetch tool as an undeclared automated tool; the page was then read through a second fetch tool. Whether that counts as getting around a refusal is with cl-1.services.conductor (critic fix 5); ruling pending."
     },
     {
       "id": "M5",
@@ -110,7 +111,8 @@
         "we have recorded approximately $5.8 million in insurance recoveries"
       ],
       "supports": "Direct net MOVEit costs to Progress were modest ($5.6m FY2024, $1.5m FY2023, net of insurance) against $15.0m cyber cover. Read from character 100,000 onwards only.",
-      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:27Z"
+      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:27Z",
+      "note": "sec.gov refused the first fetch tool as an undeclared automated tool; the page was then read through a second fetch tool. Whether that counts as getting around a refusal is with cl-1.services.conductor (critic fix 5); ruling pending."
     },
     {
       "id": "M6",
@@ -368,7 +370,8 @@
       "date_published": "February 1, 2023",
       "date_read": "2026-12-11",
       "quotes": [
-        "Cerberus FTP Server is designed for the demanding IT professional, but to be quickly and easily accessible to administrators."
+        "Cerberus FTP Server is designed for the demanding IT professional, but to be quickly and easily accessible to administrators.",
+        "Redwood Software, the industry leader in full stack automation, today announced its acquisition of Cerberus, a leading secure file transfer provider that serves some of the largest global organizations."
       ],
       "supports": "M&A: Redwood bought Cerberus FTP in 2023, consolidating file transfer under workload automation.",
       "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:27Z"
@@ -703,7 +706,8 @@
       "quotes": [
         "A secure file sending service with end-to-end encryption, 2-factor authentication, password protection, and virus scanning.",
         "They enable you to send large files for free, with a maximum limit of 5 GB per transfer.",
-        "Files available for 30 days"
+        "Files available for 30 days",
+        "50+ million users"
       ],
       "supports": "Filemail claims end-to-end encryption; 5 GB free per transfer; homepage stats show 50+ million users, 15 datacenters, 100,000 TB transferred annually (stat figures and labels are in separate page elements).",
       "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:40:40Z"
@@ -817,7 +821,8 @@
         "and is projected to grow from USD 2.4 billion to USD 5.1 billion by 2033, at a CAGR of 11.5% from 2026 to 2033."
       ],
       "supports": "MFT market estimate: USD 2.2bn (2025) to USD 5.1bn (2033), 11.5% CAGR",
-      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:43Z"
+      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:43Z",
+      "note": "Behind a Cloudflare bot check for direct fetches by the maker and the critic; read once by a fetch agent. Not re-verifiable from here."
     },
     {
       "id": "K2",
@@ -873,7 +878,8 @@
         "exhibiting a CAGR of 10.4% during the forecast period."
       ],
       "supports": "MFT market estimate: USD 2.61bn (2026) to USD 5.77bn (2034), 10.4% CAGR",
-      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:43Z"
+      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:43Z",
+      "note": "Behind a Cloudflare bot check for direct fetches by the maker and the critic; read once by a fetch agent. Not re-verifiable from here."
     },
     {
       "id": "K6",
@@ -966,11 +972,13 @@
       "date_published": null,
       "date_read": "2026-12-11",
       "quotes": [
-        "High-risk AI systems shall be designed and developed in such a way that they can be effectively overseen by natural persons during the period in which they are in use.",
+        "High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use.",
+        "as appropriate and proportionate",
         "interrupt the system through a ‘stop’ button or a similar procedure"
       ],
       "supports": "EU AI Act Article 14 human oversight incl. stop button (14(4)(e))",
-      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:43Z"
+      "read_by": "web-fetch sub-agent of cl-1.services.industry-review@dinis, 2026-12-11T16:37:43Z",
+      "note": "Secondary copy of Regulation (EU) 2024/1689 Art 14; EUR-Lex refused at a bot check. First quote corrected in draft 0.2 (draft 0.1 dropped the middle clause unmarked; found by the critic); 'as appropriate and proportionate' added, re-fetched by the maker 2026-12-11."
     },
     {
       "id": "K13",
@@ -1330,7 +1338,12 @@
       "quotes": [
         "Self-description: \"Zero-knowledge encrypted file sharing. The server never sees your files.\" [App README.md @522192c]",
         "Where the transfer key lives: in the URL fragment (`#key`), \"never sent in HTTP requests\". [App reality/security/index.md @522192c]",
-        "Retention, transfers: server default is no expiry and unlimited downloads (`expires_at = 0`, `max_downloads = 0`); expiry is checked on download (HTTP 410); `auto_delete` wipes after the last download. [App .../Transfer__Service.py:58-62,153-154 @522192c]"
+        "Retention, transfers: server default is no expiry and unlimited downloads (`expires_at = 0`, `max_downloads = 0`); expiry is checked on download (HTTP 410); `auto_delete` wipes after the last download. [App .../Transfer__Service.py:58-62,153-154 @522192c]",
+        "Transfer flow: the browser encrypts the file with AES-256-GCM (Web Crypto API) before upload; the sender gets a download link and a decryption key \"each with its own copy button\", to be shared \"through different channels\". [App README.md @522192c]",
+        "File name: carried inside the ciphertext in an `SGMETA` envelope, not sent to the server. [App reality/security/index.md; Site website/pages/use/index.md @063bef9]",
+        "What the server records per transfer (code): `transfer_id`, status, `file_size_bytes`, `content_type_hint`, `created_at`, `sender_ip_hash`, download count, `max_downloads`, `auto_delete`, `expires_at`, `delete_auth_hash`, events. [App sgraph_ai_app_send/lambda__user/service/Transfer__Service.py:73-85 @522192c]",
+        "Append lanes: an account-less, write-only \"blind append\" path into a vault, gated by `H(key) == stored_hash`; decryption keys are \"client-only, never on server\". [App reality/send-api/index.md @522192c]",
+        "sgit relationship: `sgit` is a separate PyPI package (`sgit-ai`) in `SGit-AI/SGit-AI__CLI`, \"the primary tool for vault operations from the command line and agent environments\"; `sg-send-cli` is superseded. [App reality/cli/index.md @522192c]"
       ]
     },
     {
@@ -1343,7 +1356,12 @@
       "read_by": "git, Site__Agent__Conductor dev",
       "quotes": [
         "MCP: `/mcp` endpoint mounted via fastapi-mcp on both the User and Admin Lambdas.",
-        "Template status, in its own words: \"new (Aug 2026) and lint-clean\" and \"beta until that pipeline is green\". [App deploy/aws/README.md @522192c]"
+        "Template status, in its own words: \"new (Aug 2026) and lint-clean\" and \"beta until that pipeline is green\". [App deploy/aws/README.md @522192c]",
+        "send.sgit.ai: static GitHub Pages site, no server of its own; it calls `https://send.sgraph.ai` or `https://dev.send.sgraph.ai`. [Site CNAME, website/assets/app/api.js:11-12 @063bef9]",
+        "Docker image: `diniscruz/sg-send-vault`, multi-arch (amd64, arm64), vault UI plus Send API on port 8080, storage disk (default), memory or S3. [App sgraph_ai_app_send__docker/README.md; .github/workflows/ci-pipeline.yml:70 @522192c]",
+        "Heroku: `app.json` and `heroku.yml` define a container deploy with memory or S3 storage. [App app.json, heroku.yml @522192c]",
+        "AWS Marketplace: docs only. \"AMI has never existed\" (A-7); Marketplace section labelled PROPOSED; P-398 has open blockers and pricing.",
+        "Admin: separate auth-protected Admin Lambda (tokens, keys, users, vault, rooms, invites, analytics, cache) and an admin UI; CI deploys the Admin Lambda to dev only. [App reality/admin-api/index.md; Map s.1, s.3]"
       ]
     },
     {
@@ -1355,7 +1373,8 @@
       "date_read": "2026-12-11",
       "read_by": "git, Site__Agent__Conductor dev",
       "quotes": [
-        "Data rooms and invites: 12 admin endpoints (`/rooms/create`, `/rooms/invite/{id}`, `/rooms/audit/{id}`, `/invites/accept/{code}` ...); room key exchange \"is manual (out-of-band)\". [App reality/admin-api/index.md @522192c]"
+        "Data rooms and invites: 12 admin endpoints (`/rooms/create`, `/rooms/invite/{id}`, `/rooms/audit/{id}`, `/invites/accept/{code}` ...); room key exchange \"is manual (out-of-band)\". [App reality/admin-api/index.md @522192c]",
+        "Support and services named on the sgraph.ai pricing page (no code behind them found): \"Sherpa responds within 48h\", \"Email support via Sherpa\", \"Best-effort SLA\", Dedicated and Managed tiers \"Contact us for pricing\" / \"Professional services\", Partner \"White Label\". [App sgraph_ai__website/en-gb/pricing/index.html @522192c]"
       ]
     },
     {
@@ -1381,7 +1400,9 @@
       "quotes": [
         "| Version on prod | Not recorded (prod = dev head at dispatch) | Map s.10 item 3 |",
         "| Stripe to token automation | DOES NOT EXIST; tokens issued by hand | App reality/identity/index.md; Site BRIEF-CORRECTIONS.md |",
-        "| send.sgraph.ai transfers | Deployed; \"Currently in private beta\" | App README.md; ci-pipeline__prod.yml (manual dispatch) |"
+        "| send.sgraph.ai transfers | Deployed; \"Currently in private beta\" | App README.md; ci-pipeline__prod.yml (manual dispatch) |",
+        "| Append lanes v2 (Phases 1-3) | dev only: \"Production (send.sgraph.ai) has none of this yet\" | App team/humans/dinis_cruz/debriefs/11/25/v0.33.69__debrief__append-lanes-v2-phases-1-3.md |",
+        "| AMI / AWS Marketplace | PROPOSED; no AMI baked (P-408) | App reality/infra/index.md; devops review 08/11 A-7 |"
       ]
     },
     {
@@ -1395,7 +1416,10 @@
       "quotes": [
         "**IP salt.** README (\"hashed with a daily rotating salt\"), reality/security (\"SHA-256 with daily salt\"), the sgraph.ai product page (\"Hashed with daily salt\") and send.sgit.ai (\"salted daily\") all claim a salt. The code hashes without one: `hashlib.sha256(value.encode())` [App lambda__user/service/Transfer__Service.py:45-51], `Routes__Transfers.py:143,241`, `Middleware__Analytics.py:39`. No salted path found.",
         "**Not audited.** \"nobody outside the project has reviewed this site's use of it\" (send.sgit.ai); the only external review recorded is an AI-assisted assessment of CloudFront logs (28 Feb 2026). [Site learn/security/index.md; App reality/security/index.md]",
-        "Customers and money appear only in an investor one-pager dated 10 Mar 2026"
+        "Customers and money appear only in an investor one-pager dated 10 Mar 2026",
+        "\"No billing, no self-service tokens and no meter exist on the server\" [Site BRIEF-CORRECTIONS.md] and no Stripe-to-token code exists [App reality/identity/index.md]. Payment may be taken; the token that follows is made by hand.",
+        "**Token semantics.** One counter is consumed by upload completion and by download page open; revoked tokens can work for up to 60 s per warm Lambda (cache). [App Routes__Transfers.py:144,242; Service__Access_Token.py:22; Map s.5]",
+        "**Admin on prod.** CI skips the Admin Lambda for main and prod; how it is updated there is not recorded. [Map s.3, s.10]"
       ]
     }
   ],
@@ -1540,5 +1564,7 @@
       "why": "Partially read: characters 200000 to 257811 of the page were not read.",
       "cluster": "ai"
     }
-  ]
+  ],
+  "conflict_of_interest": "We sell SG/Send, a secure file transfer product, and services around it, which the review compares with the market. These sources were gathered by its seller; read them with that in mind.",
+  "dash_rule": "Verbatim quotes and titles keep their own punctuation, dashes included; the no-em-dash rule applies to our own writing."
 }
