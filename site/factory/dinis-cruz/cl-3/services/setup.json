@@ -114,10 +114,11 @@
   "started_at": "2026-12-06T12:30Z",
   "title": "🟡 🙋 🏭 cl-3.services.conductor@dinis (gen 3)",
   "recycle": {
-    "mark": 350000,
-    "recycle_by": 375000,
+    "mark": 600000,
+    "recycle_by": 600000,
     "handover_file": "site/factory/dinis-cruz/cl-3/services/restart.md",
-    "successor_started_by": "cl-3.maestro@dinis (current generation)"
+    "successor_started_by": "cl-3.maestro@dinis (current generation)",
+    "basis": "Maestro CLAUDE.md e2afb83 (Dinis 11 Dec 10:44 UTC); cl-3.maestro gen 13 11:12Z: supersedes licence A2; amendment note asked of cl-3.licence-to-operate"
   },
   "updated_at": "2026-12-07T16:33Z",
   "checks": {
