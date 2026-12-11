@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:56:57Z (gen 1)
+- Critic review 3 (de098b4): all fixes met; verdict ready for Dinis on the analysis (draft 0.4, 6b472fc). Not covered: the opinion (vault 30121die, unsigned), the delivery site (to review once it exists), 19 quotes the critic could not reach.
+- Next: the delivery site, share card and sign-off banner, once cl-1.infra makes Site__Delivery__F-0035__Secure-File-Transfer.
+
 ## 2026-12-11T16:56:06Z (gen 1)
 - Critic review 2 (100df94): 14 of 15 met, fix 5 met in 0.3. Draft 0.4 answers R3: a confidence level on every vendor placement in section 8 and on SG/Send's in section 11. Sent for the last re-check.
 

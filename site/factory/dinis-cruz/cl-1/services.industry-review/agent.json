@@ -27,7 +27,7 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "work": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer dev (asked of cl-1.infra at 16:31Z; may not exist yet; until then drafts live in this area)"
   },
-  "state": "draft 0.2 answers critic review 1; re-check asked; fix 5 with the conductor",
+  "state": "analysis draft 0.4 ready for Dinis (critic review 3, de098b4); opinion unsigned in vault 30121die; site waits on the delivery repository",
   "waiting_on": [
     {
       "what": "licence round",
@@ -38,12 +38,7 @@
       "what": "delivery repository Site__Delivery__F-0035__Secure-File-Transfer",
       "who": "cl-1.infra@dinis gen 2",
       "since": "2026-12-11T16:31Z"
-    },
-    {
-      "what": "critic review of 37b27ba",
-      "who": "cl-1.services.critic@dinis gen 1",
-      "since": "2026-12-11T16:45Z"
     }
   ],
-  "updated": "2026-12-11T16:54:21Z"
+  "updated": "2026-12-11T16:56:57Z"
 }
