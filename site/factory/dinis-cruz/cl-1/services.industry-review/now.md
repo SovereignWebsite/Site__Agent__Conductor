@@ -1,5 +1,8 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T21:14:24Z (gen 1)
+- Site live (Signers and Pages green on e993a9e). Critic site review 1 (delivery 0a48eb7): ready for Dinis, four small fixes; S1 to S4 made in e909e32. The delivery repository's analysis/ is now the canonical copy; draft/ here is kept as the record of drafts 0.1 to 0.4.
+
 ## 2026-12-11T21:11:44Z (gen 1)
 - Delivery repository exists (conductor 21:10:40Z; created from IaC 7903fcc on Dinis's word in cl-1.infra's session). Attached push; clone check: origin SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer, dev. Key published there: 6668d4e. Analysis 0.4 (analysis/), site built from site-src (site/: index.html, sources.html, sources.json, card.png; sections 1 to 12 only, conflict box, awaiting sign-off banner) and pages.yml (deploy only after the signer check): e993a9e. Workflows running.
 - Next: tell the conductor and the critic once Pages is green; the template moves to Site__Template__Industry-Review only when the conductor says.
