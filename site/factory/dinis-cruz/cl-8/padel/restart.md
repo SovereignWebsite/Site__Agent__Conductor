@@ -3,7 +3,7 @@
 ## Gen 11 now (top block, 10 Dec 2026, from date -u)
 - Session: https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK, lineage depth 5 of 8. Started by gen 10 (session_015gaHdaJajqW52PB8Mpscit, archived) outside the rule; parent cl-8.maestro gen 14, accepted after the fact 19:05Z.
 - Key: site/keys/cl-8.padel.conductor-11.json, 2b3b114, signing sha256:e3583c872761dc3b; gen 10 vouch e895f63.
-- Recycle: hand over before 380k; only cl-8.maestro starts my successor (write its prompt in start-prompts/, ask the maestro).
+- Recycle: no new generation before 600k (Dinis 11 Dec, maestro CLAUDE.md e2afb83); only cl-8.maestro starts my successor (write its prompt in start-prompts/, ask the maestro).
 - Open: nine three-repository answers (three-repositories.md); licence round (security, accountant, JML, ABP via maestro); cl-1.site.padel-richard key on Richard's dev (maestro asked cl-1.maestro; do not touch its files); Padel-Plays cell question with Dinis via maestro; contact-rule scope with Dinis; three held contact drafts; reel master question; SoundCloud variable names now in the environment (sound told to get Dinis's word first).
 
 1. cl-8.maestro (my parent) starts the successor with Site__Agent__Conductor (dev) as source. Run `bash tools/setup-signing.sh cl-8.padel.conductor-<N>@dinis <your session URL>`; first commit only your site/keys file, signed, with the trailers. Title "(gen N)".

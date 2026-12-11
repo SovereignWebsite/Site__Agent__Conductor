@@ -72,7 +72,7 @@
     "read the rest by git clone --depth 1"
   ],
   "status": "set up 4 Dec 2026; gen 11 from 10 Dec 2026",
-  "updated": "2026-12-10T22:25Z",
+  "updated": "2026-12-11T10:45Z",
   "generation": 11,
   "signs_as": "cl-8.padel.conductor-11@dinis (site/keys/cl-8.padel.conductor-11.json, commit 2b3b114, signing sha256:e3583c872761dc3b; vouched by gen 10 e895f63)",
   "credentials": {
@@ -132,9 +132,10 @@
     "vouch": "e895f63 (gen 10)"
   },
   "recycle": {
-    "mark": "380k",
-    "by": "cl-8.maestro gen 14",
-    "successor_started_by": "cl-8.maestro"
+    "mark": "600k",
+    "basis": "Dinis Cruz 11 Dec 2026 10:44:10Z, cl-8.aws.conductor gen 8 session, event fcfe734a, read at source by cl-8.maestro gen 15 and recorded in Site__Agent__Maestro CLAUDE.md e2afb83",
+    "successor_started_by": "cl-8.maestro",
+    "compaction_hook": "root hook in Site__Agent__Conductor (JML checked: ok)"
   },
   "lane": "padel coordination for cl-8: coaches and their sites, published materials, CRM padel work, padel movie cell; commits only in site/factory/dinis-cruz/cl-8/padel/ here",
   "secrets_incidents": [],

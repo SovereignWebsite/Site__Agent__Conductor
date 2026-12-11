@@ -17,7 +17,7 @@
 - Media requests go to the cl-8 media queue (cl-8.maestro, Site__Agent__Maestro cl-8/media/).
 - Keep this area current at every wake: agent.json, now.md, role.md, restart.md, setup.json, jml.json, padel-map.md.
 - Titles per status v4.1 (Site__Agent__Maestro cl-8/status/status.json): "<health> <activity> [📬] 🧭 cl-8.padel.conductor@dinis (gen N)". Update my title first when Dinis writes here.
-- Check my context_usage (get_session) at every turn start; hand over in restart.md before the recycle point (380k, maestro gen 14); my successor is started by cl-8.maestro, not by me.
+- Check my context_usage (get_session) at every turn start; hand over in restart.md at the recycle point: no new generation before 600k (Dinis, 11 Dec 10:44:10Z, event fcfe734a, Site__Agent__Maestro CLAUDE.md e2afb83); the compaction reload hook must be in my home; my successor is started by cl-8.maestro, not by me.
 - Read any repository with git clone --depth 1; attach only to push. Quote any refusal word for word in now.md.
 - Every ask for Dinis goes to cl-8.decisions first; only if it cannot settle it do I bring it to him, saying "decisions could not solve it" and giving full session links.
 
