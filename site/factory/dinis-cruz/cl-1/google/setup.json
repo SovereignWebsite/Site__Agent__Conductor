@@ -52,6 +52,22 @@
    "push_needed": true,
    "checked": "697bace",
    "push_works": "1c144f6 (key), 697bace"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Product__Health-Check",
+   "branch": "dev",
+   "role": "health check product cell (keeper)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "a7694e9"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Health-Check",
+   "branch": "dev",
+   "role": "health check site (keeper cell: Google platform)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "8ab2df3 (not yet seeded)"
   }
  ],
  "key": {
@@ -61,7 +77,7 @@
   "previous_generations": "none"
  },
  "title": "🟢 ▶️ 🧭 cl-1.google.conductor@dinis (gen 1)",
- "wake": "none",
+ "wake": "hourly at :10 UTC, scheduled task trig_01L9PXS6p9atCpmJL8MuasGG into this session (Dinis's request in this session, 2026-12-11 ~21:10Z)",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
@@ -98,5 +114,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T14:32Z"
+ "updated_at": "2026-12-11T21:10Z"
 }
