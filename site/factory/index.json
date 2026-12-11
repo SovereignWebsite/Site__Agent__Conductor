@@ -220,7 +220,7 @@
         {
           "agent": "cl-1.devrel@dinis",
           "account": "cl-1",
-          "project": "Developer relations: repository maturity scorecards and signed proposals to keepers (interim home until Site__Agent__DevRel)",
+          "project": "Developer relations: moved to SovereignWebsite/Site__Agent__DevRel (this path holds a pointer)",
           "path": "/factory/dinis-cruz/cl-1/devrel/agent.json"
         },
         {
