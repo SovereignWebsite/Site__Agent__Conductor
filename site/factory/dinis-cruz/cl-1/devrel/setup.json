@@ -12,7 +12,7 @@
  "basis": {
   "words": "\"what should be call the agent that is responsible for developer relations and community? this would be the agent that is responsible for example for making sure that the GitHub repos are well maintained, documented and easy to use\" (about 14:34 UTC); \"Yes go with DevRel\" (about 16:10 UTC); \"do we have the DevRel agent here so I can have a conversation with it?\" (18:04 UTC)",
   "where": "cl-1.maestro@dinis gen 2's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-  "when": "2026-12-11, times as above (about, as relayed)",
+  "when": "2026-12-11T18:04:00Z (the last of the three; the others about 14:34 and 16:10 UTC, as relayed)",
   "event": "unknown: not given in the start prompt",
   "seen": "relayed by cl-1.maestro@dinis gen 2 (not read first hand)"
  },
@@ -32,7 +32,7 @@
  },
  "working_repositories": [
   {"repo": "SGit-AI/SGit-AI__CLI", "branch": "dev", "role": "first repository scored; proposal written against it", "access": "read", "push_needed": false, "checked": "ada1813776266cb6c74eed9fc39ca8b9c0b11d5a"},
-  {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "templates and check-joiner", "access": "read", "push_needed": false, "checked": "dev at clone, 11 Dec 2026"}
+  {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "templates and check-joiner", "access": "read", "push_needed": false, "checked": "d3ffa9fff2dface869feffcf3b8fcae0c2c2db7d"}
  ],
  "key": {
   "file": "site/keys/cl-1.devrel.json",
@@ -69,5 +69,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T18:30Z"
+ "updated_at": "2026-12-11T18:33Z"
 }
