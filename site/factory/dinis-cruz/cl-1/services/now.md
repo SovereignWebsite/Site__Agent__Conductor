@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 21:11Z (gen 2)
+- cl-1.infra: on Dinis's "Yes create those repos" in its session, IaC 7903fcc created Site__Delivery__F-0035__Secure-File-Transfer (dev c0c1101) and Site__Delivery__F-0036__Predictions-2027 (dev 4131a7f); IaC 9e1d4f8 created SovereignWebsite/Site__Template__Industry-Review (6ef56a1) and SovereignWebsite/AgileCell__Product__Industry-Review (473b535), keeper me. All checked at source. Makers told. Site__Factory b6aebe9 (F-0036 to phase 3; F-0035 repository recorded).
+
 ## 2026-12-11 20:58Z (gen 2)
 - F-0036 filed (Site__Factory 39317fd): Predictions 2027 delivery repository, at cl-1.maestro's relay; Dinis's words read at source in cl-1.newsroom.predictions-2027's session (event e092197a, 20:56:51Z): "you should have a delivery repo ... that's where you're going to render the vault from". Maker cl-1.newsroom.predictions-2027 gen 1 (session_018yvwtMa8Zmf9HnZuxYNty1, started by writer-15). Asked cl-1.infra for Site__Delivery__F-0036__Predictions-2027 with push for the maker; told the maker and cl-1.maestro.
 

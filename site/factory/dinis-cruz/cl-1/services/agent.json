@@ -25,7 +25,8 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": "SovereignWeb-Site/Site__Factory dev: push attached in gen 2 (key 89bcaa0)",
     "delivery": "SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries dev (push attached 14:43Z; key 63f28b0)",
-    "pages_workflows": "pages.yml added (with my key) to Site__Delivery__F-0012, F-0013, F-0014, F-0015, F-0021 on 8 Dec"
+    "pages_workflows": "pages.yml added (with my key) to Site__Delivery__F-0012, F-0013, F-0014, F-0015, F-0021 on 8 Dec",
+    "kept": "SovereignWebsite/Site__Template__Industry-Review (6ef56a1), SovereignWebsite/AgileCell__Product__Industry-Review (473b535), created by IaC 9e1d4f8; keeper cl-1.services.conductor"
   },
   "requests": [
     {
@@ -67,7 +68,7 @@
       "title": "Industry review for investors: template, example, secure file transfer",
       "phase": "4 Check",
       "filed": "Site__Factory 2831865",
-      "blocked_on": "Dinis: the view (decision request 2026-12-11__f-0035-review-and-opinion) and the delivery repository",
+      "blocked_on": "Dinis: the analysis and the view; the maker builds the site (repository created, IaC 7903fcc)",
       "maker": "cl-1.services.industry-review gen 1",
       "critic": "cl-1.services.critic gen 1",
       "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs",
@@ -76,10 +77,10 @@
     {
       "id": "F-0036",
       "title": "Predictions 2027 delivery",
-      "phase": "1 Asked",
+      "phase": "3 Make",
       "filed": "Site__Factory 39317fd",
       "maker": "cl-1.newsroom.predictions-2027 gen 1 (not my child; started by writer-15)",
-      "blocked_on": "delivery repository from cl-1.infra"
+      "blocked_on": "the maker commits its key and package (repository created, IaC 7903fcc)"
     }
   ],
   "team": [
@@ -148,22 +149,12 @@
       "since": "2026-12-11T14:42Z"
     },
     {
-      "what": "F-0035 delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
-      "who": "Dinis's word in cl-1.infra gen 2's session (bundled with cl-1.maestro's nine items)",
-      "since": "2026-12-11T16:32Z"
-    },
-    {
       "what": "F-0035: Dinis reads the analysis and signs or amends the opinionated view",
       "who": "Dinis via cl-1.decisions",
       "since": "2026-12-11T16:57Z"
-    },
-    {
-      "what": "F-0036 delivery repository SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027",
-      "who": "cl-1.infra@dinis gen 2",
-      "since": "2026-12-11T20:58Z"
     }
   ],
-  "updated": "2026-12-11T20:58Z",
+  "updated": "2026-12-11T21:11Z",
   "previous_generations": [
     {
       "generation": 1,
