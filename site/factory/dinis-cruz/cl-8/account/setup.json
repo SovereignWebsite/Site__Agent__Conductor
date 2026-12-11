@@ -15,8 +15,8 @@
     "superseded": "site/keys/cl-8.conductor.account.json (an earlier generation's file, not live); site/keys/retired/cl-8.conductor.account-gen*.json (retired)"
   },
   "recycle": {
-    "mark": "380k (Site__Agent__Maestro CLAUDE.md, Dinis 7 Dec ~15:16Z)",
-    "note": "hand-over in restart.md before the mark; the maestro starts my successor"
+    "mark": "600k (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83), only if compaction has not happened",
+    "note": "compaction reload hook belongs in each agent's home; in this repository the root files are infra's"
   },
   "lane": {
     "what": "account-level (governance) conductor for cl-8: starts, checks, recycles and archives cl-8's governance and media agents; does not do their work",
@@ -61,5 +61,5 @@
     "cost_line": "now.md: '<time> cost: <cost_usd> USD, <used_tokens> tokens (get_session), pushes today <n>'"
   },
   "cell_map": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json (registration), and governance in agent.json here",
-  "updated": "2026-12-11T00:58Z"
+  "updated": "2026-12-11T10:45Z"
 }
