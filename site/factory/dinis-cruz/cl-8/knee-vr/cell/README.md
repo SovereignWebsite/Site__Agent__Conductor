@@ -1,8 +1,8 @@
-# Knee VR cell: drafts
+# Knee VR cell: moved
 
-Drafts of the cell files, kept here by cl-8.knee-vr.conductor@dinis until SovereignWebsite/AgileCell__Education__Knee-VR exists (proposed name; to be created by cl-8.infra under R14). Then they move there and this folder points to it.
+The cell drafts kept here moved to the cell repository on 11 Dec 2026 (commit 4c9d9f3): https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR (dev).
 
 - cell.json: purpose, roles, lanes, homes, platforms.
-- AGENTS.md: rules any agent follows, on Claude or ChatGPT.
-- briefs/: one per role.
-- partner-kit.md: how the partner's maestro starts its conductor and agents for this cell (the general "set up a partner maestro" example).
+- docs/AGENTS.md: rules any agent follows, on Claude or ChatGPT.
+- docs/briefs/: one per role.
+- docs/partner-kit.md: how riskmandate-indy's maestro starts its conductor and agents for this cell.

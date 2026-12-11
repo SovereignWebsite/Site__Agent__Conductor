@@ -22,11 +22,12 @@
     },
     "cell": {
       "repo": "SovereignWebsite/AgileCell__Education__Knee-VR",
-      "note": "proposed name; does not exist yet; to be created by cl-8.infra under R14 (public, no secrets). Until then the cell is drafted in my area, cell/."
+      "access": "push (dev), attached 11 Dec ~11:59Z",
+      "note": "made by SovereignWebsite__IaC org apply of d52f10e; key 1ca78ab, drafts 4c9d9f3"
     },
     "delivery": {
       "repo": "SovereignWebsite/AgileCell__Education__Knee-VR",
-      "note": "the knee site is the cell's own site (static files, WebXR in the browser); same repository as the cell, once it exists"
+      "note": "the knee site is the cell's own site (site/, static files, WebXR in the browser)"
     }
   },
   "read_only": [
@@ -51,7 +52,7 @@
     "who_pays_off_cl8": "open, put to Dinis: who pays for roles placed on riskmandate-indy or on ChatGPT"
   },
   "cell_map": {
-    "cell": "AgileCell__Education__Knee-VR (planned; requested in SovereignWebsite__IaC d52f10e, not yet created)",
+    "cell": "AgileCell__Education__Knee-VR (exists; cell.json there)",
     "parent": "cl-8.maestro@dinis (gen 15)",
     "conductor": "cl-8.knee-vr.conductor@dinis",
     "members_drafted": [
@@ -63,8 +64,8 @@
       "security"
     ],
     "members_started": [],
-    "why_none_yet": "no worker starts before the cell repository exists, Dinis places each role (cl-8, riskmandate-indy, ChatGPT) and a quote has Dinis's yes",
-    "draft": "site/factory/dinis-cruz/cl-8/knee-vr/cell/cell.json",
+    "why_none_yet": "no worker starts before Dinis places each role (cl-8, riskmandate-indy, ChatGPT) and a quote has his yes",
+    "draft": "moved to the cell repository (4c9d9f3)",
     "registration": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/sessions.json"
   },
   "credentials_used": [],

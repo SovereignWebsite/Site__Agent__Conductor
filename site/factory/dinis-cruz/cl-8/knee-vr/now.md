@@ -27,3 +27,9 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 - cl-8.jml gen 4: J1 cost line (above, "not reported"), J2 secrets_incidents [] and cell_map (now planned cell, parent, drafted members, why none started), J3 updated time corrected.
 - cl-8.accountant gen 3: budget block (done), cost line (done), a quote and Dinis's yes before any worker, one at a time (role.md, setup.json), who pays for roles on riskmandate-indy or ChatGPT: open, for Dinis.
 - 11:30Z cost: not reported (get_session gives no cost field; used_tokens 0), pushes today 5.
+
+## 11:59Z cell repository
+- cl-8.maestro: AgileCell__Education__Knee-VR exists (IaC org apply of d52f10e); the riskmandate-indy invitation failed and is with Dinis.
+- Attached it (push), published my key there alone (1ca78ab), moved the drafts in (4c9d9f3): cell.json, docs/AGENTS.md, docs/briefs/, docs/partner-kit.md, backlog and board B1 to B9. Its tools/check.sh passes. CLAUDE.md, .github and site/policy untouched (need Dinis's yes under its ABP); a root AGENTS.md pointer is backlog B9.
+- cell/ here now points there. cl-8.jml asked for a new review once the cell repository exists: asked.
+- 11:59Z cost: not reported (get_session gives no cost field; used_tokens 0), pushes today 7.
