@@ -12,6 +12,7 @@ Background: b.maestro's debrief, Site__Agent__Maestro site/factory/dinis-cruz/ac
 
 ## Standing rules added in gen 3
 
+- Answer lane: inbox vault cwbxtmdh on dev.send.sgraph.ai; lane file (append_token, enum_key) and the vault clone live only in this container (secret dir inbox-lane.json, scratchpad inbox-cl4). A successor that lost them creates a new inbox vault and lane, configures it, and puts the new token in watch.js. The parts vault uqqj10qm is public (read key on the page).
 - No agent attaches maestro home repos (Site__Agent__Maestro__Claude__<n>, Site__Agent__Maestro). Policy from Dinis, relayed by cl-4.maestro gen 5 at ~23:56Z 10 Dec.
 - gen/board.py on Site__Factory is on hold (F-0031 fields would be blanked); hand edits only until the board keeper is settled.
 
