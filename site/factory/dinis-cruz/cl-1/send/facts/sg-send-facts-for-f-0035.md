@@ -3,7 +3,7 @@
 Read-only survey of committed files, 11 Dec 2026. No live service was called. Sources in brackets:
 - **App** = `SGraph-AI__App__Send`, dev, head `522192c` (25 Nov 2026); GitHub owner per `app.json`: the-cyber-boardroom.
 - **Site** = `SGit-AI__Website__Send`, dev, head `063bef9` (20 Oct 2026). **API** = `SGit-AI__Website__Send__API`, dev, head `1c9056b` (20 Oct 2026).
-- **Map** = `scratchpad/map/product-map.md` (earlier sourced survey of the same three clones). "reality/" = App `team/roles/librarian/reality/`.
+- **Map** = `../product-map.md` (this area) (earlier sourced survey of the same three clones). "reality/" = App `team/roles/librarian/reality/`.
 
 ## 1. What it is and how it works
 
