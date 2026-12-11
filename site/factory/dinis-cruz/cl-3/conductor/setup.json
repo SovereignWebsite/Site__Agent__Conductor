@@ -60,11 +60,11 @@
   },
   "wake": "none of its own; woken by Dinis or messages",
   "recycle": {
-    "mark": 350000,
-    "recycle_by": 350000,
+    "mark": 600000,
+    "recycle_by": 600000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md",
     "successor_started_by": "cl-3.maestro@dinis",
-    "how": "get_session context_usage each turn; at 350k: ♻️ title and hand-over in restart.md (accountant A2)"
+    "how": "get_session context_usage each turn; at 600k (Dinis 11 Dec 10:44 UTC, Site__Agent__Maestro CLAUDE.md e2afb83; supersedes 350k): ♻️ title and hand-over in restart.md; SessionStart compact hook in .claude/settings.json (tools/after-compact.sh)"
   },
   "budget": {
     "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
@@ -120,7 +120,7 @@
       "of": "cl-3.conductor gen 6"
     }
   ],
-  "updated": "2026-12-07T16:33Z",
+  "updated": "2026-12-11T11:20Z",
   "leaver_key": {
     "what": "gen 4's conductor-c-4-sovereignwebsite still active in IaC team/keys.json on dev",
     "fix": "land IaC 0241874 alone (gen 4's own signed retirement, on work/conductor.c-key-6); eb8c1c9 on that branch adds gen 5's key, now ended, so it should not land",

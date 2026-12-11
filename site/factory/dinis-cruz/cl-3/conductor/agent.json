@@ -51,10 +51,10 @@
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
   "title": "🟡 🙋 🪪 🧭 cl-3.conductor@dinis (gen 7)",
   "recycle": {
-    "mark": 350000,
+    "mark": 600000,
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-07T16:33Z",
+  "updated": "2026-12-11T11:20Z",
   "children": {
     "factory.c": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
     "c.productions": "session_01Kw9UwFKKcjpnjowyxD9JQD",

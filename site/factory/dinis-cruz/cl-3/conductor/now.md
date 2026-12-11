@@ -15,6 +15,9 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 
 - Three rules (Dinis 8 Dec ~00:27 to 00:54 UTC in b.maestro gen 12's session, relayed by cl-3.maestro gen 13 at 01:07 UTC; Site__Agent__Maestro CLAUDE.md): R14 no session creates, deletes, renames or changes the visibility of a repository, even with Dinis's yes (infra does it); R16 presence is not permission (a connector, tool or credential is used only as role, licence and Dinis's words in that session grant); sessions Dinis is actively working in do not recycle at their mark (compaction and the reload hook), agents on their own keep 380k. In role.md and future start prompts; to running agents with their next real message (6b). My own mark stays 350k (licence A2) unless the maestro or Dinis says otherwise.
 
+- Recycle at 600k (Dinis 11 Dec 10:44:10 UTC in cl-8.aws.conductor gen 8's session, event fcfe734a, verbatim via cl-3.maestro gen 13; Site__Agent__Maestro CLAUDE.md e2afb83): no new generation before 600k; every home has the SessionStart compact hook. My mark is now 600k; this home has .claude/settings.json and tools/after-compact.sh. Children's homes to check, and the rule to pass, with their next real message (6b).
+- AgileCell__Marketing__Book (I am its maintainer, conductor.c's successor): cl-8.services.bookvault joins as a member (Dinis 11 Dec 10:45:27 UTC, event 3b9b6500, relayed). Key published and member added in two signed local commits; the push was held by this session's permission check, for Dinis to allow.
+
 ## Carried from gen 6 (history)
 
 Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json (gen 7, licensed with conditions; record Site__Agent__Maestro e7405e6 license_gen7.json; image licence/licence.png). Conditions K1, S1, A1, A2, G7-2 met (f809c08 and this commit); S2 is the maestro's with Dinis; the name waits on Dinis.
