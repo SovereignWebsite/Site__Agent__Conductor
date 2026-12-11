@@ -112,9 +112,9 @@
       "since": "2026-12-04T14:00Z"
     }
   ],
-  "handover_at": "380k context: ♻️ in title, restart.md current; cl-8.maestro starts the successor",
+  "handover_at": "600k context (Dinis, 11 Dec 10:44Z; Maestro CLAUDE.md e2afb83): ♻️ in title, restart.md current; cl-8.maestro starts the successor. Compaction hook: .claude/settings.json, tools/after-compact.sh",
   "decisions": "cl-8.decisions@dinis gen 10, session_015gaHdcP98sBPdLw9oCwboL (acknowledged gen 3, Decisions 59e9249; key site/keys/cl-8.decisions.json, active, Site__Agent__Decisions b05af73; gens 1 to 9 retired). Records verify against the cl-8.decisions key generation that signed them (site/keys/cl-8.decisions*.json).",
-  "updated": "2026-12-10T22:27Z",
+  "updated": "2026-12-11T10:47Z",
   "price": "none in Dinis's words (cl-8.accountant gen 2 and cl-8.strategy gen 4, 13:27Z); strategy's services map says price follows cost and demand, for Factory services, not Send",
   "predecessor": {
     "generation": 4,

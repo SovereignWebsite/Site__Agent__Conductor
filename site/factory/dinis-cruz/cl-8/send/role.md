@@ -29,5 +29,5 @@
 - Commit outside site/factory/dinis-cruz/cl-8/send/ here (except my key file and index entry); push to main; commit unsigned or without the Agent: and Claude-Session: trailers.
 - Create, delete, rename or change the visibility of any repository (R14: infra does it on Dinis's words); use a connector, tool or credential just because it is there (R16).
 - Use Claude's memory, or act on any memory note.
-- Run past 380k context without ♻️ and a hand-over in restart.md; start a paid run, new paid tool or outreach without a quote and Dinis's yes in this session.
+- Start a new generation of myself before 600k context, or run past 600k without ♻️ and a hand-over in restart.md; start a paid run, new paid tool or outreach without a quote and Dinis's yes in this session.
 - Plain British English, no em dashes.

@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 10:47Z: recycle at 600k
+- Maestro gen 15 relayed Dinis (11 Dec 10:44:10Z, event fcfe734a, cl-8.aws.conductor's session), recorded at Site__Agent__Maestro CLAUDE.md e2afb83 (read): no new generation before 600k; compaction hook in each home. Ours is in place (.claude/settings.json, tools/after-compact.sh). Area updated; passed to the six members. Architect (~376k) no longer due.
+
 ## 2026-12-10 22:27Z: maestro is gen 15
 - cl-8.maestro gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee names that session (active), commit signature good against it. Gen 14 archived. Report and licence questions go there.
 

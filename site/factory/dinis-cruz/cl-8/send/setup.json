@@ -64,9 +64,9 @@
   },
   "recycle": {
     "mode": "recycle",
-    "at": "380k",
+    "at": "600k",
     "handover_file": "restart.md",
-    "note": "♻️ in title and hand-over at 380k; cl-8.maestro starts the successor",
+    "note": "no new generation before 600k (Dinis, 11 Dec 10:44:10Z, event fcfe734a, cl-8.aws.conductor gen 8's session; Site__Agent__Maestro CLAUDE.md e2afb83); compaction reload hook in this home: .claude/settings.json and tools/after-compact.sh",
     "compaction": "if this session is compacted anyway: re-read restart.md (top block and newest hand-over), agent.json, setup.json and now.md before any action; check get_session context; no memory"
   },
   "sessions": {
@@ -76,7 +76,7 @@
   "secrets_incidents": [],
   "disclosure_hold": "no new detail of unfixed live SG/Send weaknesses is committed; findings by message only; S-16 by message with the maestro (decision sgsend-findings-disclosure with Dinis)",
   "role_file": "role.md",
-  "updated_at": "2026-12-10T22:27Z",
+  "updated_at": "2026-12-11T10:47Z",
   "cell_map": {
     "cell": "Send (cl-8)",
     "space": "site/factory/dinis-cruz/cl-8/send/cell/ (members.json)",
