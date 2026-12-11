@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **03:18 UTC, 11 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
+
 - **02:18 UTC, 11 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted. Reel v2 both cuts in 8h50qoci (delivery manager, byte-identical); its read key waits on Dinis naming the sales vault.
 
 - **01:19 UTC, 11 Dec (date -u), wake:** lane empty; RC4 not vaulted. Reel v2 frozen by factory-viz at Workshop c761ae2 in two cuts (full 120.5 s a6fea37a...d08a, reel 93 s e3a1355e...e48f), research lead and storyteller PASS; delivery manager rebuilding and storing in 8h50qoci ste-rebuttal/v2/. Dinis (01:05Z, storyteller's session, relayed) wants them in 'the sales vault' with its key public; nobody knows which vault; asked Dinis. Asked the delivery manager for 8h50qoci's read key to publish.
