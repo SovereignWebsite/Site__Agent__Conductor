@@ -349,12 +349,68 @@ async function play(btn) {
   if (!key) { status('This video needs the read key of vault ' + vaultId + '. Paste it in that vault\'s box, or open a link that carries it.', true); return; }
   try {
     status('Opening vault ' + vaultId + ' and decrypting ' + path + ' in this browser...');
-    const v = await open(vaultId, key);
-    const url = await v.blobUrl(path, 'video/mp4');
+    let url;
+    if (btn.dataset.parts) {
+      // A big video is kept as parts under 4 MB in the page's own public vault (read through the API route,
+      // which every site may use), then joined here and checked against the whole file's sha256.
+      const pv = document.querySelector('#videos-vault');
+      const w = await open(pv.dataset.vault, pv.dataset.key);
+      const dir = 'parts/' + btn.dataset.parts + '/';
+      const man = JSON.parse(await w.text(dir + 'manifest.json'));
+      const chunks = [];
+      for (let i = 0; i < man.parts; i++) {
+        status('Fetching part ' + (i + 1) + ' of ' + man.parts + ' of ' + path + '...');
+        chunks.push(await w.bytes(dir + 'part-' + String(i).padStart(3, '0')));
+      }
+      const blob = new Blob(chunks, { type: 'video/mp4' });
+      const got = await sha256hex(await blob.arrayBuffer());
+      if (got !== man.sha256) throw new Error(path + ' did not match its sha256 after joining its parts.');
+      url = URL.createObjectURL(blob);
+    } else {
+      const v = await open(vaultId, key);
+      url = await v.blobUrl(path, 'video/mp4');
+    }
     const vid = card.querySelector('video');
     vid.src = url; vid.hidden = false; vid.play().catch(() => {});
     status('Playing ' + path + ' from vault ' + vaultId + '.');
   } catch (e) { opened.delete(vaultId); status(e.message || String(e), true); }
 }
 document.querySelectorAll('button[data-path]').forEach((b) => b.addEventListener('click', () => play(b)));
+
+// Part 3: the answer lane. An answer is sealed in this browser to the conductor's public encryption key
+// (sgit pki envelope v2: AES-256-GCM, the key wrapped with RSA-OAEP-SHA256), then appended to the conductor's
+// private vault through its append lane. The lane token below can only write: it cannot read, list or delete,
+// and the server answers {"ok": true} and nothing else. Only the conductor's private key opens the message.
+const LANE = {"endpoint": "https://dev.send.sgraph.ai", "vault_id": "cwbxtmdh", "append_token": "d7e9474b942b8633bba73fa9a1d80d2b4ebd64186815db931890fbbae2890b4f"};
+const RECIPIENT = { fp: "sha256:45050d5e24f12ba5", pem: "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAp26vzF7MHcfLopr1mQhf\n4RsFSGA9eD+FkEh6uohnPgzewvHfkAF1l8zSwFWnWv8y2T1Pe4HpPwWCY43vcy5a\nhEmrpxsKBPCh3oW4R2U07g/5A8b3DKO5tHIq80+uM9wlLEa7jrR3ykypFbcAGvrG\ndg9ztfgOeWALd58d/b/bDhDIcrGJIF3iB9znvKn5nstEBhoCdP5Jc0vmSq8uhw85\nyj5XnvW3DrhS6OP1/9qk5SZGHrSNMhjlWMFNKu+MiwXPUaN5Hlr/LhooehmVbxbV\nCZIF3hkYYCpI+9Pjx8zKbMvxvQP7d1thltiA5XQ7wOFRQGP+i0Ah6V1S+fw7rzow\n0GQYEbnX5EHCeKJ6UbkhQdcHk/mvBYqzpnUEjRAYaJ1VVmIgeUtze3Qgsh1ewQ9Z\nYdxjTE/YW8EPXVzZaCFrX8KRSnb/73ppx/XHizwXT2DBuSt2L122+BEhYlWCImnr\ngCJW1Zp8etVR1gmVaNl6mC8BJ8Woz8AZdkTU2qe91G1TgvcOHU7p4P61aqb2eQfV\ndb4Xayt/zOal/XnnQnQaRcHnIQv35LRAGc4nwj/q8rZ8qZ7ITlcTbsmlgCC4AQYp\ndlAOk+/2x8KOJLDQPvyQgT2u/Xezv7F5VeNZmh8NMLqViU0VQPpTpwRDDmKHshzO\nXE51t31iC9wAHh7wK8ZgV+MCAwEAAQ==\n-----END PUBLIC KEY-----\n" };
+const tob64 = (u8) => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode(...u8.subarray(i, i + 0x8000)); return btoa(s); };
+async function seal(text) {
+  const spki = Uint8Array.from(atob(RECIPIENT.pem.replace(/-----[^-]+-----/g, '').replace(/\s/g, '')), (c) => c.charCodeAt(0));
+  const pub = await crypto.subtle.importKey('spki', spki, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['encrypt']);
+  const aes = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt']);
+  const raw = new Uint8Array(await crypto.subtle.exportKey('raw', aes));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, aes, enc.encode(text)));
+  const w = new Uint8Array(await crypto.subtle.encrypt({ name: 'RSA-OAEP' }, pub, raw));
+  const file = btoa(JSON.stringify({ v: 2, w: tob64(w), i: tob64(iv), c: tob64(c) }));   // what `sgit pki encrypt` writes
+  return btoa(file);                                                                    // the lane payload: base64 of the file
+}
+async function send(form) {
+  const out = form.querySelector('.sent');
+  const choice = (form.querySelector('input[type=radio]:checked') || {}).value || '';
+  const text = form.querySelector('textarea').value.trim();
+  if (!choice && !text) { out.textContent = 'Write an answer or pick a choice first.'; return; }
+  const msg = ['To: cl-4.services.conductor@dinis', 'Decision: ' + (form.dataset.decision || 'general'),
+    'Question: ' + (form.dataset.question || ''), 'Choice: ' + (choice || '-'), 'Sent: ' + new Date().toISOString(), 'Page: ' + location.href, '', text].join('\n');
+  try {
+    out.textContent = 'Sealing and sending...';
+    const payload = await seal(msg);
+    const r = await fetch(LANE.endpoint + '/api/vault/append/write/' + LANE.vault_id, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ append_token: LANE.append_token, payload }) });
+    if (!r.ok) throw new Error('the lane answered HTTP ' + r.status);
+    out.textContent = 'Sent at ' + new Date().toISOString().slice(11, 16) + ' UTC, sealed to ' + RECIPIENT.fp + '. The conductor reads it at its next wake.';
+    form.querySelector('textarea').value = '';
+  } catch (e) { out.textContent = 'Not sent: ' + (e.message || e); }
+}
+document.querySelectorAll('form.answer').forEach((f) => f.addEventListener('submit', (e) => { e.preventDefault(); send(f); }));
+
 })();

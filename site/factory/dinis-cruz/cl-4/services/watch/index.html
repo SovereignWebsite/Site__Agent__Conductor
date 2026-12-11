@@ -49,6 +49,7 @@ video{width:100%;margin-top:.6rem;background:#000;border-radius:4px}
 .size{color:var(--mute);font-size:.8rem}
 #vstatus{position:sticky;top:0;background:var(--paper);padding:.5rem 0;margin:0;color:var(--mute);font-size:.9rem}#vstatus.bad{color:var(--warn)}
 .pending{color:var(--mute);font-style:italic}
+.ev{margin:.4rem 0 0;font-size:.9rem}fieldset{border:1px solid var(--line);border-radius:4px;margin:.6rem 0 0;padding:.4rem .7rem}legend{font-size:.85rem;color:var(--mute)}form.answer label{margin-right:1rem;font-size:.92rem}form.answer .note{display:block;margin:.4rem 0}form.answer textarea{display:block;width:100%;font:inherit;font-size:.9rem;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink)}form.answer button{font:inherit;font-size:.9rem;padding:.25rem .8rem;border:1px solid var(--accent);border-radius:4px;background:none;color:var(--accent);cursor:pointer}.sent{font-size:.85rem;color:var(--mute)}
 footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--mute)}
 </style>
 </head>
@@ -56,59 +57,136 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <a class="skip" href="#main">Skip to content</a>
 <main id="main">
 <h1>Decisions and videos for Dinis</h1>
-<p class="lede">Kept by <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-4/services/now.md">cl-4.services.conductor@dinis</a>, the services conductor of account 4. Updated 11 Dec 2026, 00:47 UTC. Answers count only when Dinis gives them in the conductor's own Claude session; this page lists the questions, it does not take answers.</p>
+<p class="lede">Kept by <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-4/services/now.md">cl-4.services.conductor@dinis</a>, the services conductor of account 4. Updated 11 Dec 2026, 01:20 UTC. Answers count only when Dinis gives them in the conductor's own Claude session; You can answer here: each answer is sealed in your browser to the conductor's key and dropped into its private vault through a write-only lane; it reads them at every wake. Until answers are signed, the conductor confirms a lane answer with you before acting on anything public.</p>
 
 <h2 id="decisions">Open decisions</h2>
+<form class="answer" data-decision="general" data-question="General message"><fieldset><legend>Message to the conductor</legend><label class="note">Message <textarea name="note" rows="3"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form>
 <ol class="dec">
-<li class="urgent"><p class="q"><span class="tag">F-0033</span>Release 1.0: is it the release?</p>
-<p class="why">Critic passed it at Site__Agent__Researcher 4aa40e3. A yes adds an index page for the folder and moves F-0033 to delivered. Read it: <a href="https://sovereignwebsite.github.io/Site__Agent__Researcher/factory/dinis-cruz/cl-4/research-lead/release/f-0033/README.md">README.md (raw Markdown, live)</a>.</p></li>
-<li class="urgent"><p class="q"><span class="tag">F-0033</span>The STE rebuttal reel, v2: yes to the frozen version?</p>
-<p class="why">In the making on your word: ElevenLabs voices, more animation, rolling subtitles, conclusion first, an origin note. It comes here, playable from its vault, once the research lead, storyteller and critic pass it. v1 (1a1e352) is withdrawn.</p></li>
-<li class="urgent"><p class="q"><span class="tag">F-0033</span>May the research lead attach the new delivery repository?</p>
-<p class="why">Its session's permission check refused it. Either a yes in the research lead's own session, or another agent copies the release into Site__Delivery__F-0033__Controlled-Language.</p></li>
-<li><p class="q"><span class="tag">F-0021</span>Upload the RC4 song</p>
-<p class="why">factory-city-rock-1m04.mp4, into the Workshop delivery manager's session. RC4 cannot be vaulted or signed off without it.</p></li>
-<li><p class="q"><span class="tag">F-0021</span>Which deck goes to Black Hat: RC4 as signed, or a rebuild on the SUMMITS template?</p></li>
-<li><p class="q"><span class="tag">F-0021</span>RC4 coda subtitle error: a note on the delivery page, or an RC5?</p><p class="why">Recommended: a note.</p></li>
-<li><p class="q"><span class="tag">Research</span>Rewrite the history of Site__Agent__Researcher?</p>
-<p class="why">Two removed files that described another agent's notes were served for about 23 minutes and stay in its git history.</p></li>
-<li><p class="q"><span class="tag">Board</span>Who keeps the Factory board, and may the board script keep fields it does not know?</p>
-<p class="why">gen/board.py is on hold: run now, it would blank F-0031's hand-set fields. The split with account 8 waits on you in cl-4.maestro's session.</p></li>
-<li><p class="q"><span class="tag">Signers</span>Ask account 6 to add the override reader to this site's signer check</p>
-<p class="why">48 of this conductor's commits are accepted everywhere else but still fail here, because this repository's checker was changed by its keepers. A cross-account ask, held by cl-4.maestro.</p></li>
-<li><p class="q"><span class="tag">F-0015</span>Change the public files that still name the pack price, company names and the terms point?</p><p class="why">Recommended: keep those internal.</p></li>
-<li><p class="q"><span class="tag">F-0004</span>Its story video is public on Site__Factory before sign-off: leave it, or take it down?</p></li>
-<li><p class="q"><span class="tag">F-0014</span>Does "names I give are public" lift the role-only condition for its makers?</p></li>
-<li><p class="q"><span class="tag">Wakes</span>Slow the hourly wakes to every 3 hours?</p><p class="why">Recommended: the account shows a seven-day usage warning.</p></li>
+<li id="d1" class="urgent"><p class="q"><span class="tag">F-0033</span>Release 1.0: is it the release?</p>
+<p class="why">Critic passed it at Site__Agent__Researcher 4aa40e3; its release and investigation folders are unchanged since. A yes adds an index page and moves F-0033 to delivered.</p>
+<p class="ev">Evidence: <a href="https://sovereignwebsite.github.io/Site__Agent__Researcher/factory/dinis-cruz/cl-4/research-lead/release/f-0033/README.md">Release README (live)</a> · <a href="https://sovereignwebsite.github.io/Site__Agent__Researcher/factory/dinis-cruz/cl-4/research-lead/release/f-0033/findings.md">Findings</a> · <a href="https://sovereignwebsite.github.io/Site__Agent__Researcher/factory/dinis-cruz/cl-4/research-lead/release/f-0033/recommendation.md">Recommendation</a> · <a href="https://github.com/SovereignWebsite/Site__Agent__Researcher/commit/4aa40e3">Commit 4aa40e3</a> · <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0033">F-0033 record</a></p>
+<form class="answer" data-decision="d1 F-0033" data-question="Release 1.0: is it the release?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d1" value="Yes"> Yes</label>
+<label><input type="radio" name="d1" value="No"> No</label>
+<label><input type="radio" name="d1" value="Changes first"> Changes first</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d2" class="urgent"><p class="q"><span class="tag">F-0033</span>The STE rebuttal reel, v2: yes to the frozen version?</p>
+<p class="why">In the making on your word: ElevenLabs voices, more animation, rolling subtitles, conclusion first, an origin note. It comes here, playable, once the research lead, storyteller and critic pass it. v1 (1a1e352) is withdrawn; it is below as a record.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/tree/dev/productions/ste-rebuttal">Reel source</a> · <a href="https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/commit/dd397e4">v1 freeze record dd397e4</a></p>
+<form class="answer" data-decision="d2 F-0033" data-question="The STE rebuttal reel, v2: yes to the frozen version?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d2" value="Noted"> Noted</label>
+<label><input type="radio" name="d2" value="Comment"> Comment</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d3" class="urgent"><p class="q"><span class="tag">F-0033</span>May the research lead attach the new delivery repository?</p>
+<p class="why">Its session&#x27;s permission check refused it. Either a yes in the research lead&#x27;s own session, or another agent copies the release in.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0033__Controlled-Language">Site__Delivery__F-0033__Controlled-Language</a></p>
+<form class="answer" data-decision="d3 F-0033" data-question="May the research lead attach the new delivery repository?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d3" value="Research lead may attach"> Research lead may attach</label>
+<label><input type="radio" name="d3" value="Another agent copies it"> Another agent copies it</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d4" class="urgent"><p class="q"><span class="tag">F-0024</span>Go live with the five F-0024 delivery sites?</p>
+<p class="why">The Workshop delivery manager reports all five frozen and waiting on your go-live yes.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0024__Delivery-Sites">F-0024 delivery repository</a> · <a href="https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/blob/dev/productions/delivery-sites/PLAN.md">F-0024 plan</a> · <a href="#v2">End-to-end video (v6, below)</a></p>
+<form class="answer" data-decision="d4 F-0024" data-question="Go live with the five F-0024 delivery sites?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d4" value="Yes, go live"> Yes, go live</label>
+<label><input type="radio" name="d4" value="Not yet"> Not yet</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d5"><p class="q"><span class="tag">F-0021</span>Upload the RC4 song</p>
+<p class="why">factory-city-rock-1m04.mp4, into the Workshop delivery manager&#x27;s session. RC4 cannot be vaulted or signed off without it.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0021">F-0021 record</a> · <a href="https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/commit/8f3603c">RC4 commit 8f3603c</a></p>
+<form class="answer" data-decision="d5 F-0021" data-question="Upload the RC4 song"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d5" value="Uploaded"> Uploaded</label>
+<label><input type="radio" name="d5" value="Comment"> Comment</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d6"><p class="q"><span class="tag">F-0021</span>Which deck goes to Black Hat: RC4 as signed, or a rebuild on the SUMMITS template?</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/commit/8f3603c">RC4 8f3603c</a> · <a href="https://github.com/SovereignWebsite/AgileCell__Studio__Workshop/commit/d08ff87">SUMMITS rebuild d08ff87</a> · <a href="#v1">RC3 videos (below)</a></p>
+<form class="answer" data-decision="d6 F-0021" data-question="Which deck goes to Black Hat: RC4 as signed, or a rebuild on the SUMMITS template?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d6" value="RC4 as signed"> RC4 as signed</label>
+<label><input type="radio" name="d6" value="SUMMITS rebuild"> SUMMITS rebuild</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d7"><p class="q"><span class="tag">F-0021</span>RC4 coda subtitle error: a note on the delivery page, or an RC5?</p>
+<p class="why">Recommended: a note.</p>
+<p class="ev">Evidence: <a href="#v1">Coda video, RC3 (below)</a></p>
+<form class="answer" data-decision="d7 F-0021" data-question="RC4 coda subtitle error: a note on the delivery page, or an RC5?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d7" value="A note"> A note</label>
+<label><input type="radio" name="d7" value="An RC5"> An RC5</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d8"><p class="q"><span class="tag">Research</span>Rewrite the history of Site__Agent__Researcher?</p>
+<p class="why">Two removed files that described another agent&#x27;s notes were served for about 23 minutes and stay in its git history (e4afe00 to d0a9e55).</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWebsite/Site__Agent__Researcher/commit/e4afe00">Commit e4afe00</a> · <a href="https://github.com/SovereignWebsite/Site__Agent__Researcher/commit/d0a9e55">Commit d0a9e55</a></p>
+<form class="answer" data-decision="d8 Research" data-question="Rewrite the history of Site__Agent__Researcher?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d8" value="Rewrite"> Rewrite</label>
+<label><input type="radio" name="d8" value="Leave it"> Leave it</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d9"><p class="q"><span class="tag">Board</span>Who keeps the Factory board, and may the board script keep fields it does not know?</p>
+<p class="why">gen/board.py is on hold: run now, it would blank F-0031&#x27;s hand-set fields. The split with account 8 waits on you in cl-4.maestro&#x27;s session.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWeb-Site/Site__Factory/blob/dev/team/pipeline/board.json">Factory board</a> · <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0031">F-0031 record</a></p>
+<form class="answer" data-decision="d9 Board" data-question="Who keeps the Factory board, and may the board script keep fields it does not know?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d9" value="Pipeline may change the script"> Pipeline may change the script</label>
+<label><input type="radio" name="d9" value="Wait"> Wait</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d10"><p class="q"><span class="tag">Signers</span>Ask account 6 to add the override reader to this site&#x27;s signer check</p>
+<p class="why">48 of this conductor&#x27;s commits are accepted everywhere else but still fail here. A cross-account ask, held by cl-4.maestro.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-4/services/signers-bad-trailers.txt">The 48 commits</a> · <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/.github/ci/signers.mjs">This site&#x27;s checker</a></p>
+<form class="answer" data-decision="d10 Signers" data-question="Ask account 6 to add the override reader to this site&#x27;s signer check"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d10" value="Ask account 6"> Ask account 6</label>
+<label><input type="radio" name="d10" value="Leave it"> Leave it</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d11"><p class="q"><span class="tag">F-0015</span>Change the public files that still name the pack price, company names and the terms point?</p>
+<p class="why">Recommended: keep those internal.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0015__SG-Send">F-0015 repository</a></p>
+<form class="answer" data-decision="d11 F-0015" data-question="Change the public files that still name the pack price, company names and the terms point?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d11" value="Change them"> Change them</label>
+<label><input type="radio" name="d11" value="Leave them"> Leave them</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d12"><p class="q"><span class="tag">F-0004</span>Its story video is public on Site__Factory before sign-off: leave it, or take it down?</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0004">F-0004 record</a></p>
+<form class="answer" data-decision="d12 F-0004" data-question="Its story video is public on Site__Factory before sign-off: leave it, or take it down?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d12" value="Leave it"> Leave it</label>
+<label><input type="radio" name="d12" value="Take it down"> Take it down</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d13"><p class="q"><span class="tag">F-0014</span>Does &quot;names I give are public&quot; lift the role-only condition for its makers?</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation/blob/dev/consent.json">F-0014 consent</a></p>
+<form class="answer" data-decision="d13 F-0014" data-question="Does &quot;names I give are public&quot; lift the role-only condition for its makers?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d13" value="Yes, names public"> Yes, names public</label>
+<label><input type="radio" name="d13" value="No, roles only"> No, roles only</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
+<li id="d14"><p class="q"><span class="tag">Wakes</span>Slow the hourly wakes to every 3 hours?</p>
+<p class="why">Recommended: the account shows a seven-day usage warning.</p>
+<p class="ev">Evidence: <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-4/services/now.md">Wake log</a></p>
+<form class="answer" data-decision="d14 Wakes" data-question="Slow the hourly wakes to every 3 hours?"><fieldset><legend>Your answer</legend>
+<label><input type="radio" name="d14" value="Every 3 hours"> Every 3 hours</label>
+<label><input type="radio" name="d14" value="Keep hourly"> Keep hourly</label>
+<label class="note">Note <textarea name="note" rows="2"></textarea></label><button type="submit">Send to the conductor</button> <span class="sent" role="status"></span></fieldset></form></li>
 </ol>
 
 <h2 id="videos">Videos to watch</h2>
 <p class="lede">Every video lives in an encrypted vault, not in git. It plays here: this page fetches the encrypted file and decrypts it in your browser. These vaults hold nothing confidential, so their read keys are published in this page (owner's decision, 11 Dec 2026); a read key can read, never write. A vault without a published key still takes a key pasted in its box or carried in a link (#vault=&lt;id&gt;&amp;key=&lt;read key&gt;).</p>
+<p id="videos-vault" hidden data-vault="uqqj10qm" data-key="6ee26e6924e1bdf72ed943253e603fb3b6de2934586bd87548a5fe09d4d975ae"></p>
 <p id="vstatus" role="status">Choose a video.</p>
 <div class="grid">
 <section class="vault" data-vault="9ri470dz" data-key="e414b24c90ccacbe53d867802825cde9ce06c004b6db961d2cf8d5d11ce91452" aria-labelledby="v1"><h3 id="v1">F-0021 Black Hat deck, RC3 media</h3><span class="id">vault 9ri470dz</span>
 <p class="size">Public read key, published at the owner's word (11 Dec 2026).</p>
 <ul>
-<li><button type="button" data-path="site/f-0021/rc3/media/1a-now-narrated.mp4">1a Now, narrated <span class="size">27.1 MB</span></button></li>
-<li><button type="button" data-path="site/f-0021/rc3/media/1b-governing-narrated.mp4">1b Governing, narrated <span class="size">8.0 MB</span></button></li>
-<li><button type="button" data-path="site/f-0021/rc3/media/2-superpower-narrated.mp4">2 Superpower, narrated <span class="size">8.8 MB</span></button></li>
-<li><button type="button" data-path="site/f-0021/rc3/media/3-incidents-narrated.mp4">3 Incidents, narrated <span class="size">8.8 MB</span></button></li>
-<li><button type="button" data-path="site/f-0021/rc3/media/coda-how-this-deck-was-made.mp4">Coda: how this deck was made <span class="size">6.5 MB</span></button></li>
-<li><button type="button" data-path="site/f-0021/rc3/media/viz-factory.mp4">The factory city <span class="size">29.5 MB</span></button></li>
+<li><button type="button" data-path="site/f-0021/rc3/media/1a-now-narrated.mp4" data-parts="f0021-rc3-1a-now-narrated">1a Now, narrated <span class="size">27.1 MB</span></button></li>
+<li><button type="button" data-path="site/f-0021/rc3/media/1b-governing-narrated.mp4" data-parts="f0021-rc3-1b-governing-narrated">1b Governing, narrated <span class="size">8.0 MB</span></button></li>
+<li><button type="button" data-path="site/f-0021/rc3/media/2-superpower-narrated.mp4" data-parts="f0021-rc3-2-superpower-narrated">2 Superpower, narrated <span class="size">8.8 MB</span></button></li>
+<li><button type="button" data-path="site/f-0021/rc3/media/3-incidents-narrated.mp4" data-parts="f0021-rc3-3-incidents-narrated">3 Incidents, narrated <span class="size">8.8 MB</span></button></li>
+<li><button type="button" data-path="site/f-0021/rc3/media/coda-how-this-deck-was-made.mp4" data-parts="f0021-rc3-coda">Coda: how this deck was made <span class="size">6.5 MB</span></button></li>
+<li><button type="button" data-path="site/f-0021/rc3/media/viz-factory.mp4" data-parts="f0021-rc3-viz-factory">The factory city <span class="size">29.5 MB</span></button></li>
 </ul>
 <video controls playsinline hidden></video></section>
 <section class="vault" data-vault="1ad0bhjk" data-key="7ea17af1f4c1ca9f44c3d4792cc78cc53217c7c25e937edfbc0c4307851707d9" aria-labelledby="v2"><h3 id="v2">F-0024 Delivery Sites</h3><span class="id">vault 1ad0bhjk</span>
 <p class="size">Public read key, published at the owner's word (11 Dec 2026).</p>
 <ul>
-<li><button type="button" data-path="end-to-end/v6/black-hat-end-to-end.mp4">Black Hat, end to end (v6) <span class="size">14.5 MB</span></button></li>
+<li><button type="button" data-path="end-to-end/v6/black-hat-end-to-end.mp4" data-parts="f0024-end-to-end-v6">Black Hat, end to end (v6) <span class="size">14.5 MB</span></button></li>
 <li><button type="button" data-path="views/v1/views-f0021-map-9ca4238.mp4">F-0021 map view <span class="size">1.8 MB</span></button></li>
 </ul>
 <video controls playsinline hidden></video></section>
 <section class="vault" data-vault="vthdr7iw" data-key="507838b778d1b57d033efed48a49f3183aa61075cb6481cc2872300d180a1760" aria-labelledby="v3"><h3 id="v3">F-0021 Workshop vault</h3><span class="id">vault vthdr7iw</span>
 <p class="size">Public read key, published at the owner's word (11 Dec 2026).</p>
 <ul>
-<li><button type="button" data-path="factory-viz/final/factory-city-614fda9.mp4">Factory city, final <span class="size">29.5 MB</span></button></li>
-<li><button type="button" data-path="editor/rc3-8969be9/media/1a-now-narrated.mp4">RC3 1a Now, narrated <span class="size">27.1 MB</span></button></li>
+<li><button type="button" data-path="factory-viz/final/factory-city-614fda9.mp4" data-parts="f0021-factory-city-final">Factory city, final <span class="size">29.5 MB</span></button></li>
 </ul>
 <video controls playsinline hidden></video></section>
 <section class="vault" data-vault="8h50qoci" aria-labelledby="v4"><h3 id="v4">F-0033 STE rebuttal reel</h3><span class="id">vault 8h50qoci</span>
@@ -123,6 +201,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 </div>
 <footer>No cookies, no tracking, no storage. Source: <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-4/services/watch">site/factory/dinis-cruz/cl-4/services/watch</a>. The vault reader is copied from the F-0021 delivery (Apache-2.0).</footer>
 </main>
-<script src="watch.js"></script>
+<script src="watch.js?v=3"></script>
 </body>
 </html>
