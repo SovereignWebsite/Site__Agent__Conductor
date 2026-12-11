@@ -107,7 +107,7 @@
       "role": "F-0035 independent critic; home interim at site/factory/dinis-cruz/cl-1/services.critic/",
       "started": "2026-12-11T16:45Z",
       "basis": "cl-1.decisions decision b), Site__Agent__Decisions 191e813 (critic when the first draft exists; first draft 37b27ba)",
-      "state": "onboarding"
+      "state": "set up (key e45ed05, area af224ff); reviewing draft 0.1"
     }
   ],
   "state": "set-up done (gen 2); carrying gen 1's open items",
@@ -148,7 +148,7 @@
       "since": "2026-12-11T16:45Z"
     }
   ],
-  "updated": "2026-12-11T16:45Z",
+  "updated": "2026-12-11T16:47Z",
   "previous_generations": [
     {
       "generation": 1,

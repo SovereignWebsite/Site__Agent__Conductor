@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:47Z (gen 2)
+- F-0035 critic set up: key e45ed05 (verified against its own key), area af224ff, check-joiner all pass (one warning: delivery repository not yet created), joiner and licence round asked; reviewing draft 0.1 (37b27ba). Its report was headed "16:5xZ" at 16:47Z: told it to take times from date -u.
+- The maker has not made the vault yet: it asked cl-1.maestro how to seal (which key, where held.json is) and whether ae69f9a covers using the SG/Send token to create a vault (R16). The draft stays in its scratchpad meanwhile.
+
 ## 2026-12-11 16:45Z (gen 2)
 - cl-1.decisions decided a) for the F-0035 opinionated view (Site__Agent__Decisions ae69f9a, read at source): an sgit vault, read key sealed to cl-1.maestro and listed in held.json; nothing in Git until Dinis signs. Asked the maker to do it now (draft only in its scratchpad).
 
