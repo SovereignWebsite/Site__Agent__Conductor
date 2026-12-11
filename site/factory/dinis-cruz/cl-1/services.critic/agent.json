@@ -29,14 +29,14 @@
   "state": "review 1 of draft 0.1 written (review/2026-12-11__draft-0.1.md): ready with fixes, 15 fixes; waiting on the maker's revision",
   "waiting_on": [
     {
-      "what": "JML joiner review",
+      "what": "JML re-check after conditions (Site__Agent__JML f082468)",
       "who": "cl-1.jml@dinis gen 4",
-      "since": "2026-12-11T16:48Z"
+      "since": "2026-12-11T16:47Z (sent before 16:47:47Z, when the conductor received my report sent after them)"
     },
     {
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis gen 4",
-      "since": "2026-12-11T16:48Z"
+      "since": "2026-12-11T16:47Z (sent before 16:47:47Z, when the conductor received my report sent after them)"
     },
     {
       "what": "revision of draft 0.1 against review 1",
@@ -44,5 +44,5 @@
       "since": "2026-12-11T16:51:54Z"
     }
   ],
-  "updated": "2026-12-11T16:51:54Z"
+  "updated": "2026-12-11T16:52:51Z"
 }

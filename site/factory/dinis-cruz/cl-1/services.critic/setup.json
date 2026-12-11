@@ -14,7 +14,8 @@
   "where": "Dinis Cruz in cl-1.maestro gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC), voice",
   "when": "2026-12-11T16:28:34Z",
   "event": "40893cc4-28ba-4a2b-94c2-be103967d72c",
-  "seen": "relayed by cl-1.services.conductor gen 2 in the start prompt (not read first hand)"
+  "seen": "relayed by cl-1.services.conductor gen 2 in the start prompt (not read first hand)",
+  "note": "Dinis's words (event 40893cc4, 16:28:34Z) ask for a template, an example and a delivery; they do not name a critic. The critic comes from cl-1.decisions decision b), Site__Agent__Decisions 191e813, and the conductor's start prompt (c14b290)."
  },
  "relayed_intent": "cl-1.decisions decided b): a maker now and an independent critic when the first draft exists (Site__Agent__Decisions 191e813, record 2026-12-11__f-0035-makers-and-critic.json, 16:30Z 11 Dec)",
  "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.critic-gen1.md (Site__Agent__Conductor c14b290)",
@@ -116,7 +117,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "not yet asked"
+  "state": "round opened by cl-1.licence-to-operate gen 4 (message queued 16:47:51Z); JML review: conditions, Site__Agent__JML f082468"
  },
  "credentials_used": {
   "checked": "env | cut -d= -f1 (names only, never values), 2026-12-11T16:46:35Z",
@@ -135,11 +136,12 @@
    "GITHUB_TOKEN",
    "proxy credentials: api.mistral.ai, dev.send.sgraph.ai",
    "connectors: Google Drive, Claude Docs",
-   "CLIs: gcloud, bq, gsutil; sgit only through setup-signing.sh for my own key"
+   "CLIs: gcloud, bq, gsutil; sgit only through setup-signing.sh for my own key",
+   "harness: CLAUDE_CODE_MESSAGING_TOKEN, CLAUDE_SESSION_INGRESS_TOKEN_FILE (the session's own plumbing; send_message only)"
   ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T16:51Z"
+ "updated_at": "2026-12-11T16:52Z"
 }
