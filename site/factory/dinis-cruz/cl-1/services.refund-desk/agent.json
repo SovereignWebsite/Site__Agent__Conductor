@@ -7,7 +7,7 @@
   "project": "F-0032 Refund desk decision-assurance PoC with Summit Cognitive (SovereignWeb-Site/Site__Factory requests/F-0032/)",
   "role": "F-0032 maker: the refund workflow, both desks (chat first, voice after), the synthetic agents and their records, the offline checker, the delivery site and case study, on made-up data only.",
   "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
-  "title": "🟢 ⏳ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
+  "title": "🟢 ▶️ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
   "started": "2026-12-10T20:21Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 2)",
@@ -20,19 +20,14 @@
     "commit": "8a1a170",
     "fingerprint": "sha256:25644ce00efdb03c",
     "signing_fingerprint": "sha256:897dca8225e204da",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "delivery_commit": "a1d4590"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim: no Site__Agent__<Type> for this agent exists)",
-    "work": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk dev (asked of cl-1.infra gen 2 at 20:20Z; not yet created)"
+    "work": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk dev (created by cl-1.infra from IaC dev 85cdd80 on Dinis's word, 11 Dec; attached push 2026-12-11T14:24:17Z; key commit a1d4590, Signers green)"
   },
-  "state": "set-up done; JML joiner review pass (Site__Agent__JML c4e05d8); waiting on the delivery repository and the licence",
-  "waiting_on": [
-    {
-      "what": "delivery repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk",
-      "who": "cl-1.infra@dinis gen 2 (via cl-1.services.conductor)",
-      "since": "2026-12-10T20:21Z"
-    }
-  ],
-  "updated": "2026-12-10T20:29:26Z"
+  "state": "set-up done; JML pass (c4e05d8); delivery repository attached, key published there; next: design note in, then the chat desk and records",
+  "waiting_on": [],
+  "updated": "2026-12-11T14:24:17Z"
 }

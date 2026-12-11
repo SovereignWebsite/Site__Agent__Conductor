@@ -32,9 +32,10 @@
       "repo": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk",
       "branch": "dev",
       "role": "the delivery: design, desks, agents, records, checker, site, case study",
-      "access": "push (attach with add_repo push once it exists)",
+      "access": "push (attached with add_repo push 2026-12-11T14:24:17Z)",
       "push_needed": true,
-      "checked": "not yet: asked of cl-1.infra gen 2 at 20:20Z"
+      "checked": "2026-12-11T14:24:17Z: clone origin https://github.com/SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk, branch dev",
+      "key_commit": "a1d4590 (Signers success)"
     },
     {
       "repo": "SovereignWeb-Site/Site__Factory",
@@ -59,7 +60,7 @@
     "fingerprint": "sha256:25644ce00efdb03c",
     "signing_fingerprint": "sha256:897dca8225e204da"
   },
-  "title": "🟢 ⏳ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
+  "title": "🟢 ▶️ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
   "wake": "none of its own; woken by Dinis or messages",
   "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). Standing condition 8.1: never create a private repository or make one private.",
   "budget": {
@@ -95,7 +96,7 @@
     "commit": null
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.refund-desk-gen1.md",
-  "updated_at": "2026-12-10T20:29:26Z",
+  "updated_at": "2026-12-11T14:24:17Z",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "jml": {
     "review": "pass, Site__Agent__JML c4e05d8 (re-check of 443f095 at 46fcd2a); open, not blocking: R5 (cl-1.maestro to Dinis), R6 (cl-1.infra)"

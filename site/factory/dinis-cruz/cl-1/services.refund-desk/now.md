@@ -1,5 +1,9 @@
 # cl-1.services.refund-desk@dinis: now
 
+## 2026-12-11T14:24:17Z (gen 1)
+- Delivery repository exists (conductor, 14:23:23Z; cl-1.infra from IaC dev 85cdd80 on Dinis's word, 11 Dec). Attached push; clone check: origin SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk, dev. Key published there: a1d4590, Signers run success.
+- Next: design note into the delivery repository (docs/design.md), read Summit Cognitive's public pages myself and date them, then the chat desk and records.
+
 ## 2026-12-10T20:29:26Z (gen 1)
 - JML joiner review: pass (Site__Agent__JML c4e05d8). Open, not blocking: R5 (cl-1.maestro to Dinis), R6 (delivery repository, cl-1.infra).
 - Habit noted by cl-1.jml: times exactly as `date -u` gives them, never rounded up. Earlier entries here rounded up by up to a minute.
