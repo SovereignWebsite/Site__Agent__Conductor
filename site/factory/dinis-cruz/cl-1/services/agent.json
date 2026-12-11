@@ -69,7 +69,8 @@
       "filed": "Site__Factory 2831865",
       "blocked_on": "delivery repository (Dinis's word in cl-1.infra's session); critic at the first draft",
       "maker": "cl-1.services.industry-review gen 1",
-      "critic": "cl-1.services.critic gen 1"
+      "critic": "cl-1.services.critic gen 1",
+      "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs"
     }
   ],
   "team": [
@@ -141,14 +142,9 @@
       "what": "F-0035 delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
       "who": "Dinis's word in cl-1.infra gen 2's session (bundled with cl-1.maestro's nine items)",
       "since": "2026-12-11T16:32Z"
-    },
-    {
-      "what": "F-0035: the maker puts the unsigned opinionated view in an sgit vault sealed to cl-1.maestro (decided a), ae69f9a)",
-      "who": "cl-1.services.industry-review; cl-1.maestro (held.json)",
-      "since": "2026-12-11T16:45Z"
     }
   ],
-  "updated": "2026-12-11T16:47Z",
+  "updated": "2026-12-11T16:48Z",
   "previous_generations": [
     {
       "generation": 1,

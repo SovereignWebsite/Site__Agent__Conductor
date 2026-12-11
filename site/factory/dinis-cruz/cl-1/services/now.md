@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:48Z (gen 2)
+- F-0035 opinionated view: the maker put it in sgit vault 30121die (dev.send.sgraph.ai), read key sealed to cl-1.maestro (Site__Agent__Conductor 0cd9bed, sealed/f0035-opinion.read.cl-1.maestro.enc). Checked at source: the sealed file is a wrapped-key envelope, opinion.DRAFT.md was never in Git, review.md section 13 holds only the "awaiting sign-off" note. No held.json exists on account A; cl-1.maestro records the key in its setup.json vault_keys.
+
 ## 2026-12-11 16:47Z (gen 2)
 - F-0035 critic set up: key e45ed05 (verified against its own key), area af224ff, check-joiner all pass (one warning: delivery repository not yet created), joiner and licence round asked; reviewing draft 0.1 (37b27ba). Its report was headed "16:5xZ" at 16:47Z: told it to take times from date -u.
 - The maker has not made the vault yet: it asked cl-1.maestro how to seal (which key, where held.json is) and whether ae69f9a covers using the SG/Send token to create a vault (R16). The draft stays in its scratchpad meanwhile.
