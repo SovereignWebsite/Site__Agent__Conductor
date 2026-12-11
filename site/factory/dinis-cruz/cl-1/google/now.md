@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-11T14:32Z
+- cl-1.infra gen 2: AgileCell__Platform__Google cd895bc, Site__Tool__Google__Appdata b9e2d53, Site__Tool__Google__Contacts 9604f8a (IaC 741f6e5). Appdata's DNS and certificate pending (up to an hour). Design reviewer cl-1.design (named by infra).
+- Attached the cell with push; key 1c144f6; charter, map and backlog moved to its docs/ with cell.json members, backlog.json (G1 to G16), board, chronicle (697bace). Removed the copies here; this area keeps my status only.
+
 ## 2026-12-11T14:30Z
 - cl-1.maestro: backlog 5 asked of the cl-2, b and cl-3 maestros (Site__Agent__Maestro outbox 2026-12-11__to-cl-2-b-cl-3-maestros__google-tool-sites-keeper.md); Dinis asked cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X) to join the cell and use its code as a security case study (relayed).
 

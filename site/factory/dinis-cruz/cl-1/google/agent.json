@@ -23,7 +23,7 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": "SovereignWebsite/AgileCell__Platform__Google (suggested; not yet created, needs cl-1.infra on Dinis's word)",
+    "work": "SovereignWebsite/AgileCell__Platform__Google dev (key 1c144f6; record moved in 697bace: docs/charter.md, docs/map.md, docs/backlog.md)",
     "read": "SovereignWebsite/Site__Agent__GCP dev (cl-1.gcp's notes)"
   },
   "team": [
@@ -48,7 +48,7 @@
       "state": "to introduce itself"
     }
   ],
-  "state": "set up; map, backlog and charter draft pushed",
+  "state": "set up; cell repository live, record moved there",
   "waiting_on": [
     {
       "what": "JML review",
@@ -61,15 +61,10 @@
       "since": "2026-12-11T14:24Z"
     },
     {
-      "what": "three repositories (AgileCell__Platform__Google, Site__Tool__Google__Appdata, Site__Tool__Google__Contacts), IaC commit",
-      "who": "cl-1.infra@dinis gen 2",
-      "since": "2026-12-11T14:27Z"
-    },
-    {
       "what": "backlog 5: cl-2, b and cl-3 maestros confirm the stale tool-site keepers are stopped",
       "who": "cl-1.maestro gen 2 (relaying)",
       "since": "2026-12-11T14:30Z"
     }
   ],
-  "updated": "2026-12-11T14:30Z"
+  "updated": "2026-12-11T14:32Z"
 }
