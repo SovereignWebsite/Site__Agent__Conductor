@@ -345,7 +345,7 @@ async function open(vaultId, keyInput) {
 async function play(btn) {
   const card = btn.closest('[data-vault]');
   const vaultId = card.dataset.vault, path = btn.dataset.path;
-  const key = (card.querySelector('input[type=password]') || {}).value || (params.get('vault') === vaultId ? params.get('key') : '');
+  const key = card.dataset.key || (card.querySelector('input[type=password]') || {}).value || (params.get('vault') === vaultId ? params.get('key') : '');
   if (!key) { status('This video needs the read key of vault ' + vaultId + '. Paste it in that vault\'s box, or open a link that carries it.', true); return; }
   try {
     status('Opening vault ' + vaultId + ' and decrypting ' + path + ' in this browser...');
