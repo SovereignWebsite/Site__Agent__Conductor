@@ -218,6 +218,12 @@
           "path": "/factory/dinis-cruz/cl-3/services/agent.json"
         },
         {
+          "agent": "cl-1.devrel@dinis",
+          "account": "cl-1",
+          "project": "Developer relations: repository maturity scorecards and signed proposals to keepers (interim home until Site__Agent__DevRel)",
+          "path": "/factory/dinis-cruz/cl-1/devrel/agent.json"
+        },
+        {
           "agent": "cl-1.services.conductor@dinis",
           "account": "cl-1",
           "project": "The Factory of services (account A counterpart of cl-4.services.conductor)",

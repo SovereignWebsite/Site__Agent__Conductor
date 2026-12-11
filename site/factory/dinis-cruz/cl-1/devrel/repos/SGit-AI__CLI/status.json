@@ -1,0 +1,38 @@
+{
+ "schema": "devrel.repo-status/0.1",
+ "repo": "SGit-AI/SGit-AI__CLI",
+ "url": "https://github.com/SGit-AI/SGit-AI__CLI",
+ "what": "sgit, git for encrypted vaults: a command-line tool (pip install sgit-ai)",
+ "why_first": "the most mature and most starred SGit product; Dinis named SGit first",
+ "audience": ["developers who need version control for files the host must not read", "AI agents that need shared, encrypted, versioned state across sessions"],
+ "keeper": "to confirm: asked cl-1.maestro to route",
+ "checked": {"commit": "ada1813776266cb6c74eed9fc39ca8b9c0b11d5a", "branch": "dev", "at": "2026-12-11", "how": "fresh venv, pip install sgit-ai 0.27.0, README followed as written; unit tests run"},
+ "traction": {"stars": 6, "forks": 1, "watchers": 6, "open_issues": 5, "at": "2026-12-11"},
+ "scores": {
+  "value": {"level": 3, "why": "Why this exists, honest limits page, use cases on sgit.ai"},
+  "first_five_minutes": {"level": 1, "why": "Quick Start commit and push lines fail from outside the vault (exit 1)"},
+  "examples": {"level": 2, "why": "recipes on sgit.ai/use-cases; no runnable examples/ in the repository"},
+  "docs": {"level": 3, "why": "sgit.ai, git-to-sgit mapping, generated command reference"},
+  "agent_ready": {"level": 4, "why": "llms.txt and llms-full.txt, --json, sgit help --format llms, CLAUDE.md"},
+  "contributing": {"level": 1, "why": "no CONTRIBUTING.md; pip install -e .[dev] installs no test tools"},
+  "community": {"level": 0, "why": "no issue templates, no SECURITY.md, discussions off"},
+  "trust": {"level": 3, "why": "Apache-2.0, CHANGELOG, PyPI releases, security workflow, signed commits supported"},
+  "discoverability": {"level": 1, "why": "GitHub description is 'repo for SGit-AI__CLI'; topic typo 'encryptio'; homepage sgit.ai is set"},
+  "forkability": {"level": null, "why": "not an agent or site repository"}
+ },
+ "objectives": [
+  "the README quick start works as written for a human and for an agent",
+  "a first-time contributor can run the tests from CONTRIBUTING.md alone",
+  "outside users have a template for 'this did not work in my first five minutes'",
+  "the GitHub description says what sgit is in one line"
+ ],
+ "proposals": [
+  {"id": "SGit-AI__CLI/2026-12-11__first-five-minutes", "what": "fix Quick Start and dev install; add CONTRIBUTING.md and two issue templates", "status": "proposed", "commit": "c677772cda97f99ea1958475d2a80e2384ea0fe8"}
+ ],
+ "settings_for_keeper": [
+  "GitHub description: suggest 'sgit: git for encrypted vaults. Clone, commit, branch and merge files encrypted before they leave your machine.'",
+  "topic 'encryptio' to 'encryption'; add 'end-to-end-encryption', 'cli', 'python', 'ai-agents'",
+  "turn on Discussions, or name where people ask",
+  "SECURITY.md needs a reporting contact the keeper chooses"
+ ]
+}

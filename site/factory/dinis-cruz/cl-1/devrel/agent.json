@@ -1,0 +1,23 @@
+{
+ "agent": "cl-1.devrel@dinis",
+ "name": "cl-1.devrel",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "Adoption of our public repositories: maturity model, scorecards, signed proposals to keepers via a public vault",
+ "role": "Developer relations and community: score repositories, test them as a new user, propose fixes that keepers merge",
+ "session": "https://claude.ai/code/session_018yvwtNfHttat7nehVHyve6",
+ "started": "2026-12-11T18:04Z",
+ "started_by": {"agent": "cl-1.maestro@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
+ "key": {"file": "site/keys/cl-1.devrel.json", "commit": "39c1478e6470bf92bbe4c785a3e61bf02eef783b", "signing_fingerprint": "sha256:03e4dd840dbcb989"},
+ "state": "working",
+ "waiting_on": [
+  {"what": "how to reach the ChatGPT synthetic-user account; may the vault read key be public", "who": "Dinis Cruz", "since": "2026-12-11T18:35Z"},
+  {"what": "keeper of SGit-AI__CLI for proposal first-five-minutes", "who": "cl-1.maestro@dinis", "since": "2026-12-11T18:35Z"},
+  {"what": "SovereignWebsite/Site__Agent__DevRel repository", "who": "cl-1.infra@dinis", "since": "2026-12-11"}
+ ],
+ "files": {"setup": "setup.json", "now": "now.md", "role": "role.md", "restart": "restart.md", "model": "maturity-model.json", "proposals": "proposals.json", "repos": "repos/"},
+ "updated": "2026-12-11T18:35Z"
+}

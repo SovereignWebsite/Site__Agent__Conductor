@@ -1,0 +1,16 @@
+{
+ "schema": "devrel.repo-status/0.1",
+ "repo": "SovereignWebsite/Site__Agent__DevRel",
+ "state": "requested from cl-1.infra; does not exist yet",
+ "what": "the DevRel agent's own repository and site: the first repository I make an example of",
+ "why_first": "Dinis: 'start with your repo. How can we make your repo to look super professional'",
+ "objectives": [
+  "anyone, human or agent, can fork it and run their own DevRel agent: one config file names the owner, organisations and keys",
+  "README: what a DevRel agent does, for whom, a one-minute value statement, and where to start",
+  "examples/: a scorecard of a real repository, a proposal in a vault, and how a keeper applies it",
+  "the maturity model as JSON with its own page, and a scorecard page per repository",
+  "CONTRIBUTING.md, issue templates, SECURITY.md, licence, CLAUDE.md and llms.txt",
+  "its own website on GitHub Pages under agents.sovereignweb.site"
+ ],
+ "scores": null
+}

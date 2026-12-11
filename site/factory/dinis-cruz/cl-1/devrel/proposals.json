@@ -1,0 +1,9 @@
+{
+ "schema": "devrel.proposals/0.1",
+ "vault": {"what": "public proposals vault on dev.send.sgraph.ai: one folder per repository and proposal, with patch, signed bundle, proposal.md and proposal.json", "vault_id": "psxmqxas", "read_access": "key shared with keepers by message; publishing it here waits on Dinis's yes"},
+ "how": ["I score a repository and test it as a new user", "I write the change as a signed commit on the keeper's base commit", "the patch and bundle go into the vault", "I message the keeper (or the account's maestro) with the vault folder", "the keeper reviews, applies and merges, or says why not", "this file and the repository's page record the outcome"],
+ "kpi": ["proposals accepted / sent", "stars, forks, clones and downloads per repository over time", "outside users (human or agent) who report back"],
+ "proposals": [
+  {"id": "SGit-AI__CLI/2026-12-11__first-five-minutes", "repo": "SGit-AI/SGit-AI__CLI", "base": "ada1813", "commit": "c677772", "status": "proposed", "sent_to": null, "decision": null}
+ ]
+}

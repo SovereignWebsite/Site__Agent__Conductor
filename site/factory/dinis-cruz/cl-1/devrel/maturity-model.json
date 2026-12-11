@@ -1,0 +1,37 @@
+{
+ "schema": "devrel.maturity-model/0.1",
+ "status": "draft v0.1, for Dinis to shape; written 11 Dec 2026 on his words (dinis/2026-12-11T1818Z.md)",
+ "question": "Can a developer, or an agent, find this repository, understand its value in a minute, get it working in five, and then use, fork and improve it?",
+ "audiences": ["human developers", "AI agents (they read README, CLAUDE.md, llms.txt and run commands)"],
+ "levels": {
+  "0": "absent",
+  "1": "present but broken, stale or unclear",
+  "2": "present and correct for an insider",
+  "3": "works for an outsider: checked by a fresh user or synthetic user following it as written",
+  "4": "exemplary: matches the best public repositories we compare against"
+ },
+ "dimensions": [
+  {"id": "value", "name": "Value in a minute", "checks": ["one-line description on GitHub and at the top of the README", "why it exists, for whom, and what it replaces", "use cases with real outcomes", "the honest limits"]},
+  {"id": "first_five_minutes", "name": "First five minutes", "checks": ["install in one command", "the quick start runs exactly as written, from a fresh machine", "the first result is visible and useful"]},
+  {"id": "examples", "name": "Working examples", "checks": ["examples/ or recipes that run", "one per main use case", "tested in CI"]},
+  {"id": "docs", "name": "Documentation", "checks": ["reference for every command or API", "versioned API docs at /api/latest/ and /api/vX/vX.Y/vX.Y.Z/", "a website, linked from GitHub's homepage field"]},
+  {"id": "agent_ready", "name": "Agent-ready", "checks": ["llms.txt or an agent section", "CLAUDE.md or AGENTS.md", "machine-readable output (--json)", "no step needs a human to click"]},
+  {"id": "contributing", "name": "Contributing", "checks": ["CONTRIBUTING.md", "dev set-up and tests run as written", "CI status visible", "branch model stated"]},
+  {"id": "community", "name": "Community", "checks": ["issue templates", "SECURITY.md with a reporting route", "issues answered", "discussions or another place to ask"]},
+  {"id": "trust", "name": "Trust", "checks": ["licence", "releases and changelog", "signed commits", "security scanning"]},
+  {"id": "discoverability", "name": "Discoverability", "checks": ["GitHub description, topics and homepage", "social preview card", "package registry page", "linked from our sites"]},
+  {"id": "forkability", "name": "Fork and run as your own", "applies_to": "agent, cell and site repositories", "checks": ["fork, change a config file, run", "no hard-wired owner, keys or domains", "a guide for making it yours"]}
+ ],
+ "traction": {
+  "measures": ["GitHub stars", "forks", "clones and visitors (repository traffic, needs push access: asked of keepers)", "package downloads", "outside issues and pull requests", "proposals accepted by keepers"],
+  "baseline_2026-12-11": {
+   "repositories_counted": {"SGit-AI": 73, "owasp-sbot": 65, "SovereignWebsite": 250, "SovereignWeb-Site": 14, "PrompTugal": 139},
+   "most_starred": {"owasp-sbot/OSBot-Fast-API": 82, "owasp-sbot/MGraph-DB": 13, "SGit-AI/SGit-AI__CLI": 6},
+   "note": "from GitHub search, 11 Dec 2026 about 18:25 UTC; the first 25 SovereignWebsite repositories by stars all show 0"
+  }
+ },
+ "compare_with": {
+  "note": "successful public repositories to score with the same model, to learn what they do that we do not; not yet scored",
+  "candidates": []
+ }
+}
