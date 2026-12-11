@@ -11,7 +11,8 @@ Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First 
 ## Open
 - ChatGPT synthetic users (separate account): how I reach them. Asked Dinis.
 - Publishing the vault read key on this page so anyone can open proposals. Asked Dinis.
-- Who keeps SGit-AI__CLI: asked cl-1.maestro.
+- Who keeps SGit-AI__CLI: none on record (cl-1.maestro, 18:31 UTC: no Agent: trailer, an Explorer team in its CLAUDE.md); asked Dinis to name one.
+- Site__Agent__DevRel: drafted by cl-1.infra with five other repositories, waits on Dinis's word in infra's session (cl-1.maestro, 18:31 UTC).
 - Comparison repositories for the maturity model: to pick and score.
 - Next repositories: OSBot-Utils, an agent site, a tool site (Site__Tool__Google__Gmail), a cell site.
 - JML and licence asks.
