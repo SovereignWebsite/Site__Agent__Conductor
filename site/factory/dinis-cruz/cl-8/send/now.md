@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:16Z: Send cell repository requested
+- cl-8.infra gen 7: Dinis in its session ~11:15Z, "yes create a send cell repository" (as infra reports; not read at source by me). IaC request bfb369a: AgileCell__App__SGit-Send, keeper cl-8.send.conductor, design cl-8.send.designer; Site__Agent__Architect in the same branch. Both after Dinis's merge and Org apply. Disclosure hold applies to any move.
+
 ## 2026-12-11 11:50Z: debrief final
 - qa: PASS on the live deck at 6a03b11 (axe 0 violations at 1280 light/dark and 375; table wrappers keyboard-reachable; K-01 to K-03 pass; PDF tagged, 19 pages). security: disclosure pass on draft 3, nothing changed since but layout. Deck final for Dinis; not covered by tools: screen-reader pass of the PDF, full keyboard order.
 
