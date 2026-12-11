@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:58:43Z (gen 1)
+- Conductor: no site served from this area (it would publish early); the analysis and view are with Dinis through cl-1.decisions (2026-12-11__f-0035-review-and-opinion). Site source prepared, no HTML committed: draft/site-src/build.py (review.md to index.html and sources.html, OG and Twitter tags, banner, never past section 12) and card.mjs (1200x630 PNG card). Tested in my scratchpad: phone width 390 px with no side scroll, card renders.
+- Note for the conductor: this repository's Pages deploy uploads all of site/, so draft/*.md and sources.json are already served as raw files (and public on GitHub).
+
 ## 2026-12-11T16:56:57Z (gen 1)
 - Critic review 3 (de098b4): all fixes met; verdict ready for Dinis on the analysis (draft 0.4, 6b472fc). Not covered: the opinion (vault 30121die, unsigned), the delivery site (to review once it exists), 19 quotes the critic could not reach.
 - Next: the delivery site, share card and sign-off banner, once cl-1.infra makes Site__Delivery__F-0035__Secure-File-Transfer.
