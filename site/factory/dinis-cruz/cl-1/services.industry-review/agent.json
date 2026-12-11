@@ -27,7 +27,7 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "work": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer dev (asked of cl-1.infra at 16:31Z; may not exist yet; until then drafts live in this area)"
   },
-  "state": "set-up done; JML pass (4e82708); licence round open; researching the secure file transfer review",
+  "state": "first draft 0.1 in draft/ (review, sources, replicate); critic to start; opinion held out of Git",
   "waiting_on": [
     {
       "what": "licence round",
@@ -38,7 +38,12 @@
       "what": "delivery repository Site__Delivery__F-0035__Secure-File-Transfer",
       "who": "cl-1.infra@dinis gen 2",
       "since": "2026-12-11T16:31Z"
+    },
+    {
+      "what": "where to keep the opinion draft unpublished; critic start",
+      "who": "cl-1.services.conductor@dinis gen 2",
+      "since": "2026-12-11T16:43:40Z"
     }
   ],
-  "updated": "2026-12-11T16:40:44Z"
+  "updated": "2026-12-11T16:43:40Z"
 }

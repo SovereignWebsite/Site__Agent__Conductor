@@ -1,5 +1,10 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:43:40Z (gen 1)
+- First draft exists (0.1): draft/review.md (sections 1 to 12 on the template, maturity model D1 to D6, SG/Send compared from its own records with the IP-salt gap stated), draft/sources.json (100 sources: M26, C29, K14, A22, F6, T3; not_read listed), draft/replicate.md. Maker spot check: 10 of 11 quotes re-fetched directly and matched; K1 (Grand View) gave a short page to a direct fetch, flagged for the critic.
+- Opinion (section 13): drafted but kept out of Git, since this repository is public and the view is not published before Dinis signs. Asked the conductor where an unpublished draft should live.
+- Told the conductor: start the critic. Next: the delivery site (when the repository exists), share card, sign-off banner.
+
 ## 2026-12-11T16:40:44Z (gen 1)
 - JML joiner review: pass (Site__Agent__JML 4e82708). Title to 🟢. Decisions-first basis quote added to role.md (conductor's relay of Dinis, 7 Dec ~15:05 UTC).
 
