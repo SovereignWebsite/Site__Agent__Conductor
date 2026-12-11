@@ -15,7 +15,7 @@
     "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
     "basis": "the send conductor's committed start prompt (this repository e53d1be, cell/starts/cl-8.send.architect.md), signature verified by the maestro; the conductor's session is at lineage depth 8 and cannot start sessions"
   },
-  "reports_to": "cl-8.send.conductor@dinis (gen 4, session_015gaHddgtGLrYuDsywAiHYh; gen 3 before, session_015gaHdcoWbDKw6qbj3Mqn3g)",
+  "reports_to": "cl-8.send.conductor@dinis (gen 5, session_015gaHdbZrnUfohefLZdu79n; gen 4 retired)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). The conductor assigns work within that. Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.send.architect.json (this repository, 0598744)",
@@ -36,6 +36,6 @@
   },
   "state": "S-2 and S-9 done; v0.1.2 candidate read; nothing assigned",
   "waiting_on": [],
-  "handover_at": "250k context: restart.md current, tell the conductor",
-  "updated": "2026-12-05T11:50Z"
+  "handover_at": "600k context (Dinis, 11 Dec 10:44:10Z, event fcfe734a in cl-8.aws.conductor's session; Site__Agent__Maestro CLAUDE.md e2afb83; passed by cl-8.send.conductor gen 5): restart.md current, tell the conductor",
+  "updated": "2026-12-11T10:46Z"
 }
