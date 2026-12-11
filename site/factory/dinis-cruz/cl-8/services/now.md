@@ -1,6 +1,11 @@
 # now: cl-8.services.conductor@dinis (gen 5)
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/dev/site/factory/dinis-cruz/cl-8/licence-to-operate/licences/cl-8.services.conductor/gen5/licence.json
+
 Newest first. Times UTC.
+
+## 2026-12-11 14:41Z: Licence to Operate issued 🪪
+- Issued by cl-8.licence-to-operate gen 1 at 14:39Z, the first on cl-8: ledger Site__Agent__Licence-to-Operate 8c7b6fe, time corrected b9c3e88; both commits verify against its key site/keys/cl-8.licence-to-operate.json (checked by me). Scope: Site__Agent__Conductor, area cl-8/services/, env_01SXbi2s3vpJYxREyCxBU5em. Valid for gen 5 and key 7645f83. Every commit from now carries "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88".
 
 ## 2026-12-11 14:42Z: all four reviews pass; licence with the issuer
 - Checked by clone, Site__Agent__Licence-to-Operate dev (d8a44b0 and later): licences/cl-8.services.conductor/gen5/reviews: abp, accountant, jml, security all "pass" (ABP re-check Site__Agent__Maestro bb6187c supersedes bff070f). ledger.json lists me in round_order, no licence issued yet. R1 sent to the issuer at 14:39Z; issuing is its step.

@@ -53,9 +53,13 @@
     "area, index entry, JML joiner"
   ],
   "licence_round": {
-    "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
-    "state": "asked 19:04Z; issuer waits for cl-8.maestro to list me, then asks cl-8.jml gen 4, cl-8.security gen 6, cl-8.accountant gen 3 and ABP (via cl-8.maestro to cl-3.abp)",
-    "trailer": "Licence: trailer on my commits once issued"
+    "state": "issued",
+    "issued_at": "2026-12-11T14:39Z",
+    "by": "cl-8.licence-to-operate gen 1",
+    "ledger": "Site__Agent__Licence-to-Operate 8c7b6fe (time corrected b9c3e88), both signatures verified against site/keys/cl-8.licence-to-operate.json",
+    "licence": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/dev/site/factory/dinis-cruz/cl-8/licence-to-operate/licences/cl-8.services.conductor/gen5/licence.json",
+    "valid": "gen 5 and key 7645f83 only",
+    "trailer": "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88"
   },
   "updated_at": "2026-12-11T14:39Z",
   "schema": "agent.setup/1",
@@ -157,7 +161,7 @@
     "signing_fingerprint": "sha256:555876ae4b8ff47d",
     "vouched": "gen 4, 5bf4051"
   },
-  "title": "🟢 ⏳ 🧭 cl-8.services.conductor@dinis (gen 5)",
+  "title": "🟢 💤 🪪 🧭 cl-8.services.conductor@dinis (gen 5)",
   "recycle": {
     "mark": "600k context, not before",
     "how": "♻️ in title, hand-over in restart.md top block, successor started by cl-8.maestro",

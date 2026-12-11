@@ -133,7 +133,7 @@
     "bookvault_repos": "cl-8.infra gen 7 (session_015gaHdaqqh1MU4cEtqJ1b7x): Site__Agent__BookVault, the book's AgileCell, the outreach repository",
     "licence": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), issuer"
   },
-  "state": "🟢 set up (gen 5): key 7645f83 vouched by gen 4 (5bf4051); area and JML pushed; waiting on cl-8.maestro for the cl-4 split and gen 4 archive",
+  "state": "🟢 licensed (gen 5), 🪪 issued 11 Dec 14:39Z",
   "waiting_on": [
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
@@ -165,5 +165,9 @@
       "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
       "state": "⚫ retired, 452k, nothing unpushed; not archived (was held for Dinis's four F-0011 answers)"
     }
-  ]
+  ],
+  "licence": {
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/dev/site/factory/dinis-cruz/cl-8/licence-to-operate/licences/cl-8.services.conductor/gen5/licence.json",
+    "trailer": "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88"
+  }
 }
