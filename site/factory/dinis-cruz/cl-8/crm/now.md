@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 14:46 UTC 11 Dec: security gen 2 archived unstarted
+
+- cl-8.maestro gen 15 flagged security gen 2 (session_015gaHddamu5z8MrkDaqNGYX) pending since 19:08 UTC 10 Dec, never started. Gen 1 reads 430,147 tokens (25.01 USD), under 600k and holding, so no successor is due: I archived the unstarted gen 2 (no key, no work). A fresh gen 2 when gen 1 nears 600k.
+
 ## 10:46 UTC 11 Dec: recycle at 600k
 
 - Dinis (11 Dec 10:44:10Z, cl-8.aws.conductor's session, event fcfe734a), relayed by cl-8.maestro gen 15 (Site__Agent__Maestro CLAUDE.md e2afb83, signed, verified): no new generation before 600k context, if compaction has not happened; every agent's home has the compaction reload hook. My setup.json and restart.md moved to 600k; this repository has the hook.

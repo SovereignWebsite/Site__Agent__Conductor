@@ -83,7 +83,7 @@
       "started_at": "2026-12-10T15:07Z",
       "model": "default",
       "prompt": "start-prompts/cl-8.crm.security.md (79e6524)",
-      "status": "♻️ 402,138 tokens, 19.35 USD (19:07); hand-over Security 1ffc3a7; holds to sign gen 2 swap"
+      "status": "running, holding; 430,147 tokens, 25.01 USD (14:46 UTC 11 Dec); no successor before 600k"
     },
     {
       "agent": "cl-8.crm.qa@dinis",
@@ -198,7 +198,7 @@
       "parent": "conductor gen 7",
       "started_at": "2026-12-10T19:08Z",
       "prompt": "start-prompts/cl-8.crm.security.gen2.md (3889cea)",
-      "status": "created; start refused for an account limit; send it one message when slots free"
+      "status": "never started (pending since 19:08 UTC 10 Dec); archived by conductor gen 8 at 14:46 UTC 11 Dec: not needed under the 600k rule (gen 1 at 430k). A fresh gen 2 when gen 1 nears 600k."
     },
     {
       "agent": "cl-8.crm.conductor@dinis",
