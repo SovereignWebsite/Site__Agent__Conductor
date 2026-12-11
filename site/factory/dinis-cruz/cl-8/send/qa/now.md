@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:08Z
+- Live debrief at 6a03b11: PASS sent to the conductor. axe 0 violations at desktop light, dark and 375px (table wrappers now keyboard-reachable); contact K-01 to K-03 pass; PDF tagged, 19 pages. Not tool-checked: screen reader on the PDF, full keyboard order.
+
 ## 2026-12-11 11:07Z
 - Live debrief draft 4 (12315cd) checked, live equals dev: contact K-01 to K-03 pass, PDF tagged, 19 pages, all titles; axe 0 on desktop. Still open: slides 5 and 6 table wrappers not keyboard-reachable at 375px (tabindex, role, aria-label). Sent to the conductor. My own reminder for a live recheck cancelled (done).
 
