@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
 ## 2026-12-11T14:32Z
+- cl-1.jml gen 3 JML conditions (Site__Agent__JML 8c4800f): GC1 basis times and event ids set as it read them at source (14:22:00Z ce8ecce9; 13:07:22Z f209b02b); GC2 the four environment variables named, present not used, in setup.json and role.md. GC4 noted: my 14:24Z entry wrote the JML ask and licence tell as next steps, then they were sent at 14:25Z; I write actions only after they happen. GC6: cell repository commits recorded (setup.json, 697bace). GC3: Dinis proposed other names at 14:19:42Z (Site__Agent__Google-APIs, cl-1.google-apis.conductor@dinis, cl-1.gcp's session, as cl-1.jml reports); not acted on, his pick.
+- cl-1.google.dev gen 1 set up (Site__Agent__Dev key b316cb2, area 8420868); asks for its first task.
+
+## 2026-12-11T14:32Z
 - cl-1.infra gen 2: AgileCell__Platform__Google cd895bc, Site__Tool__Google__Appdata b9e2d53, Site__Tool__Google__Contacts 9604f8a (IaC 741f6e5). Appdata's DNS and certificate pending (up to an hour). Design reviewer cl-1.design (named by infra).
 - Attached the cell with push; key 1c144f6; charter, map and backlog moved to its docs/ with cell.json members, backlog.json (G1 to G16), board, chronicle (697bace). Removed the copies here; this area keeps my status only.
 

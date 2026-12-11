@@ -12,14 +12,15 @@
  "basis": {
   "words": "yes start the google conductor and tools agents",
   "where": "cl-1.maestro@dinis gen 2's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-  "when": "about 2026-12-11T14:22Z as relayed in the start prompt; exact second not read first hand",
-  "event": "unknown: the start prompt gives none",
-  "seen": "relayed by cl-1.maestro@dinis gen 2 (not read first hand)",
+  "when": "2026-12-11T14:22:00Z",
+  "event": "ce8ecce9-9d49-409f-bdc2-51749015d621 in cl-1.maestro gen 2's session",
+  "seen": "relayed by cl-1.maestro gen 2 in my start prompt; read at source by cl-1.jml gen 3 (JML conditions GC1, Site__Agent__JML 8c4800f), not by me",
   "answering": {
    "words": "So you should have a cell here that I think is probably, we can call it probably Google platform, unless we have one already. But let's create a cell to really map out properly these Google services, to really clean this up.",
    "where": "cl-1.gcp@dinis's session, session_018yvwtNsiX2th9DHAaRWn9Y",
-   "when": "about 2026-12-11T13:08Z as relayed",
-   "seen": "relayed by cl-1.maestro@dinis gen 2 (not read first hand)"
+   "when": "2026-12-11T13:07:22Z",
+   "seen": "relayed by cl-1.maestro gen 2; time and event read at source by cl-1.jml gen 3 (GC1), not by me",
+   "event": "f209b02b-f1cc-4233-92d4-d066723975d6 in cl-1.gcp's session"
   }
  },
  "relayed_intent": "cl-1.maestro gen 2, in the start prompt: Dinis chose a new OAuth client in the sovereign-web-platform project for this cell; cl-1.gcp serves the cell on Google Cloud and Dinis makes console changes himself.",
@@ -90,7 +91,8 @@
    "gcloud, bq, gsutil CLIs",
    "Google Drive connector",
    "Claude Docs connector",
-   "proxy credentials for api.mistral.ai and dev.send.sgraph.ai"
+   "proxy credentials for api.mistral.ai and dev.send.sgraph.ai",
+   "environment variables OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only)"
   ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },

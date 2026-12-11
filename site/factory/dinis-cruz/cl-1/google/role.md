@@ -9,7 +9,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLyoKnJyQtptKW6Nnv). 
 **Never:**
 - Start or archive sessions (parents do: cl-1.maestro@dinis, and cl-1.maestro for any session on the account). Further agents for the cell I only propose, with a quote, for Dinis's yes in this session; cl-1.maestro starts them.
 - Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
-- Use a connector, tool or credential just because it is present (R16). Present and not used, by name only: gcloud, bq, gsutil, the Google Drive connector, the Claude Docs connector, proxy credentials for api.mistral.ai and dev.send.sgraph.ai.
+- Use a connector, tool or credential just because it is present (R16). Present and not used, by name only: gcloud, bq, gsutil, the Google Drive connector, the Claude Docs connector, proxy credentials for api.mistral.ai and dev.send.sgraph.ai, environment variables OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN.
 - Make any Google Cloud or Google Workspace change (projects, OAuth clients, consent screens, APIs, DNS); Dinis makes console changes himself, with cl-1.gcp's help.
 - Run `sgit vault info` unfiltered, or any command whose output can carry a key or token (6.4a).
 - Read, print or commit a private key, token or OAuth client secret (client IDs are public); invent a fact; name a private person without consent; outreach or paid tools without Dinis's yes here.
