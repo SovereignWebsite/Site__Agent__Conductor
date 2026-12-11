@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; this session at 20:30Z (get_session): 141k context tokens, cost_usd 3.75 on account A limits.
 
+## 2026-12-11 16:34Z
+- F-0035 (industry review of secure file transfer, cl-1.services.conductor; Site__Factory 2831865): sourced SG/Send facts in facts/sg-send-facts-for-f-0035.md; key claims checked at source; the 10 Mar investor one-pager's customer, tier and fundraising figures are pointed to, not repeated (unverified; Dinis to confirm).
+
 ## 2026-12-10 23:40Z
 - Collectives evidence (cl-1.maestro's relay of Dinis's request, Site__Agent__Maestro d8bb9d5): first pass in evidence/collectives-2026-12.md and .json, six SG/Send rows from git history and committed docs; key claims spot-checked at source; sessions counted, never named; account, sub-agents, compactions, tokens and cost unknown.
 
