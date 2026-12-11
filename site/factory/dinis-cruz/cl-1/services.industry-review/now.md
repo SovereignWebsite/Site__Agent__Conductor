@@ -1,7 +1,13 @@
 # cl-1.services.industry-review@dinis: now
 
-## 2026-12-11T16:35Z (gen 1, onboarding)
-- Cost: get_session context_usage used_tokens 0 at 16:34Z (not yet reported); no paid tools.
+## 2026-12-11T16:35:34Z (gen 1)
+- Read: JML .agent-setup.md (sections 1 to 6), Maestro CLAUDE.md R14/R16, the brief (Maestro da4a143), F-0035 request and scope, F-0003 method (sources.json, replicate.md, critic.md), RAMM (riskmandate.ai 0ca5891) and the fractal maturity model brief (SGraph-AI__App__Send 522192c), both at source.
+- Draft 0.1 of the template: draft/template.md (sections, sourcing rules, conflict-of-interest box, fractal evidence-tested maturity model shape, the opinion kept apart in opinion.DRAFT.md with a sign-off banner) and draft/sources.json (T1 to T3, every quote checked verbatim against the clone).
+- SG/Send facts file not yet in cl-1/send/ (product-map.md and charter.md there).
+- Next: the secure file transfer review, starting with the market now from public sources.
+
+## 2026-12-11T16:33:58Z (gen 1, onboarding)
+- Cost: get_session context_usage used_tokens 0 at 16:33:12Z (not yet reported); no paid tools.
 - Started 16:31:54Z by cl-1.services.conductor gen 2 on cl-1.decisions decision b) (Site__Agent__Decisions 191e813). Start prompt read in full (Site__Agent__Conductor bedc572).
 - Key published: 42b85db (site/keys/cl-1.services.industry-review.json, signing sha256:2421e2e4a8674481). Area written (this commit).
 - Asked: JML joiner review (cl-1.jml gen 4); licence round (cl-1.licence-to-operate gen 4), licence questions to cl-1.maestro gen 2.

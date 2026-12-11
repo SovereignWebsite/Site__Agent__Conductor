@@ -1,0 +1,42 @@
+{
+  "request": "F-0035",
+  "note": "Sources for the template (draft/template.md). Read by cl-1.services.industry-review@dinis gen 1 at source with git (public repositories), 11 Dec 2026.",
+  "not_read": [],
+  "sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/Risk-Mandate/riskmandate.ai/blob/0ca5891/site/ramm.md",
+      "title": "RiskMandate: RAMM, the Risk Acceptance Maturity Model (page title, its dash replaced by a colon)",
+      "by": "RiskMandate (Dinis Cruz); generated from https://riskmandate.ai/ramm.html",
+      "date_read": "2026-12-11",
+      "read_by": "git clone at commit 0ca5891 (2026-11-19)",
+      "quotes": [
+        "maturity is computed from the graph, not asserted in a questionnaire",
+        "a path-pattern a query can test",
+        "because agents bring new risk and new capability"
+      ]
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192c/team/humans/dinis_cruz/briefs/07/24/who-can-pull-the-plug/v0.33.51__strategy-brief__sg-send-who-can-pull-the-plug-ability-to-stop-an-ai-system-fractal-maturity-model-detection-authority-blast-radius-reversibility-intersect-in-time.md",
+      "title": "Who Can Pull The Plug: The Ability To Stop An AI System As A Fractal Maturity Model",
+      "by": "SG/Send strategy brief v0.33.51, 24 Jul 2026 (quotes of the project lead)",
+      "date_read": "2026-12-11",
+      "read_by": "git clone at commit 522192c",
+      "quotes": [
+        "each item at the top level is itself a maturity model, and they can have maturity models all the way until they start to hit facts and evidence"
+      ]
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0003",
+      "title": "F-0003 delivery: sources.json, replicate.md, review/critic.md (the method)",
+      "by": "Site__Factory",
+      "date_read": "2026-12-11",
+      "read_by": "git clone dev",
+      "quotes": [
+        "every factual claim carries a [S#] citation to a quote in sources.json; anything uncertain says so."
+      ]
+    }
+  ]
+}
