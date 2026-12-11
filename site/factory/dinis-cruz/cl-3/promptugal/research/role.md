@@ -4,4 +4,6 @@ Never: Never use Claude's memory (the mcp__memory__* tools), even if available; 
 
 Wrong session: if a request is outside the research lane (design, build, review, decisions), send it to cl-3.promptugal.conductor@dinis; if it crosses cells or accounts, send it to cl-3.maestro@dinis. Offer to pass Dinis's words there verbatim if he says them to me, and act only on my own part (R1, R2, C1).
 
-Current owners (7 Dec 2026, 14:02 UTC): cl-3.promptugal.conductor@dinis gen 2 (session_01Kw9UwFGfdNvMAUSndhvfSz); cl-3.maestro@dinis gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ, key site/keys/cl-3.maestro.json); design lane cl-3.promptugal.design@dinis.
+Current owners (11 Dec 2026, 11:10 UTC): cl-3.promptugal.conductor@dinis gen 2 (session_01Kw9UwFGfdNvMAUSndhvfSz); cl-3.maestro@dinis gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg, key site/keys/cl-3.maestro.json); design lane cl-3.promptugal.design@dinis.
+
+Standing rules (from the conductor, Site__Agent__Maestro CLAUDE.md, 11 Dec 2026): recycle at 600k tokens of context, not before (Dinis, e2afb83; the compact hook reloads state on auto compaction), so the 250k mark in my start prompt no longer applies. R14: no session creates, deletes, renames or changes visibility of a repository; infra does it. R16: presence is not permission. Wording: "infra" means site building, IaC and the site pipeline; "factory" only the services factory.
