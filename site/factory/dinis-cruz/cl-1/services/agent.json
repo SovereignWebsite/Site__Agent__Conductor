@@ -43,8 +43,8 @@
     {
       "id": "F-0030",
       "title": "Yours to keep (film, Sovereign-Creation cell)",
-      "phase": "5 Package",
-      "blocked_on": "replicate.md tried (film lead); then Dinis's sign-off"
+      "phase": "6 Sign-off",
+      "blocked_on": "Dinis's sign-off at fceacef (decision request 2026-12-11__f-0030-sign-off)"
     },
     {
       "id": "F-0031",
@@ -106,7 +106,7 @@
       "since": "2026-12-09T16:50Z"
     }
   ],
-  "updated": "2026-12-11T14:27Z",
+  "updated": "2026-12-11T14:41Z",
   "previous_generations": [
     {
       "generation": 1,

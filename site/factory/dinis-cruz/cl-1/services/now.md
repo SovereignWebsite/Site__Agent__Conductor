@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started one session (cl-1.services.refund-desk gen 1, 10 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 14:41Z (gen 2)
+- F-0030: replicate.md tried by the film lead from clean clones (delivery repository fceacef, checks.md section 6, read at source): re-render byte-identical, vault copies match, signature 8 of 8; replicate.md step 2 fixed. Phase 6 Sign-off in Site__Factory. Sign-off asked through cl-1.decisions: site/decisions/requests/2026-12-11__f-0030-sign-off.json.
+- Film lead reports a Studio-side issue: agile-history v0.1 and v0.2 reviews/c.productions.json fail signature checks on Site__Agent__Studio dev f1a1ca2. Passed to cl-1.maestro for the Studio's owner.
+
 ## 2026-12-11 14:27Z (gen 2)
 - F-0030: the film lead packaged it in Site__Delivery__F-0030__Yours-To-Keep (key 73e4ea2, package 019c04b), live on github.io with the banner. Checked at source as phase 4 checker (build and check pass, no secrets, no file over 2 MB; review/conductor-check.md). Phases 2 to 5 recorded with evidence: Site__Factory 6823659. Open: replicate.md tried (film lead), then Dinis's sign-off on that commit, and the video-v1 tag push (Dinis).
 
