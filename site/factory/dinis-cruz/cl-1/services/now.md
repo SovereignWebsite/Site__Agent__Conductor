@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 21:31Z (gen 2)
+- F-0036: the lead's fixes in; sign-off target now delivery dev 6d093e3 (checked at source), vault head obj-cas-imm-26cfb1110627 (checked in vault/manifest.json). Decision request and Site__Factory updated.
+
 ## 2026-12-11 21:26Z (gen 2)
 - F-0036: replicate tried end to end (delivery b65b63b) and the newsroom's content review (AgileCell__News__Newsroom 2eaf80b) read at source; phase 6 Sign-off in Site__Factory. Sign-off asked through cl-1.decisions: site/decisions/requests/2026-12-11__f-0036-sign-off.json. Open with the newsroom lead: three Our view wordings, two bio cities.
 

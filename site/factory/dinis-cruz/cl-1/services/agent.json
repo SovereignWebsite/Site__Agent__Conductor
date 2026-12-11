@@ -80,7 +80,7 @@
       "phase": "6 Sign-off",
       "filed": "Site__Factory 39317fd",
       "maker": "cl-1.newsroom.predictions-2027 gen 1 (not my child; started by writer-15)",
-      "blocked_on": "Dinis's sign-off at b65b63b (decision request 2026-12-11__f-0036-sign-off)"
+      "blocked_on": "Dinis's sign-off at 6d093e3 (decision request 2026-12-11__f-0036-sign-off)"
     }
   ],
   "team": [
@@ -154,7 +154,7 @@
       "since": "2026-12-11T16:57Z"
     }
   ],
-  "updated": "2026-12-11T21:26Z",
+  "updated": "2026-12-11T21:31Z",
   "previous_generations": [
     {
       "generation": 1,
