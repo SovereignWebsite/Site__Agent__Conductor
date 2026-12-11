@@ -22,7 +22,7 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 ## Dinis's answers, ~00:23 UTC 11 Dec (this session)
 - "Yes, start video Gen 2.": started cl-3.services.video gen 2, https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t (00:24Z); gen 1 told to stop.
-- "The video is called Suno Paddle Video.": delivery repository for cl-3.services.video-analysis passed to infra via cl-3.maestro gen 13 (00:25Z), F number from cl-4 pending.
+- "The video is called Suno Paddle Video.": delivery is F-0034 (Site__Factory d007f3c); delivery repositories now made automatically by infra (Pages, no DNS); name Site__Delivery__F-0034__Suno-Paddle-Video suggested (provisional Suno-Video-Analysis). Told video-analysis 00:27Z.
 - Site__Factory: "No, you can't attach to the site factory because that can only be done by the infrastructure." Closed as not this conductor's.
 - Site__Agent__Studio attaches only to the studio agent (rule in role.md); cl-3.suno and cl-3.elevenlabs told to drop the Studio attach (00:26Z).
 - "Yes, you can get License to Operate song.": passed to cl-3.suno (10 credits, at most 20).
