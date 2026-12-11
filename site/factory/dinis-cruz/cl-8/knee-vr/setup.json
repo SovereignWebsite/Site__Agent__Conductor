@@ -1,0 +1,43 @@
+{
+  "agent": "cl-8.knee-vr.conductor@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+  "title": "🟢 ⏳ 🧭 cl-8.knee-vr.conductor@dinis (gen 1)",
+  "parent": {
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev site/factory/dinis-cruz/cl-8/starts/2026-12-11__knee-vr.conductor-gen1.md (commit e0581c8)"
+  },
+  "key": {
+    "path": "site/keys/cl-8.knee-vr.conductor.json",
+    "commit": "f0c6588",
+    "fingerprint": "sha256:789ca44971ff1e54",
+    "signing_fingerprint": "sha256:8ab89483c5dbf63c"
+  },
+  "repositories": {
+    "agent": {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "access": "push (dev), attached at creation",
+      "area": "site/factory/dinis-cruz/cl-8/knee-vr/"
+    },
+    "cell": {
+      "repo": "SovereignWebsite/AgileCell__Education__Knee-VR",
+      "note": "proposed name; does not exist yet; to be created by cl-8.infra under R14 (public, no secrets). Until then the cell is drafted in my area, cell/."
+    },
+    "delivery": {
+      "repo": "SovereignWebsite/AgileCell__Education__Knee-VR",
+      "note": "the knee site is the cell's own site (static files, WebXR in the browser); same repository as the cell, once it exists"
+    }
+  },
+  "read_only": [
+    "SovereignWebsite/Site__Agent__Maestro (clone --depth 1; CLAUDE.md, start prompt)",
+    "SovereignWebsite/AgileCell__Marketing__Book (clone --depth 1; cell pattern)",
+    "SovereignWebsite/Site__Agent__JML (clone --depth 1; site/tools/agent-card.mjs)",
+    "SovereignWebsite/Site__Agent__ABP (clone --depth 1; agent.jml/1 verify.mjs)",
+    "SovereignWebsite/Site__Agent__WebGL (clone --depth 1; candidate XR developer home)"
+  ],
+  "lane": "conductor of the knee VR cell on cl-8: drafts and keeps the cell, starts and recycles its agents (only once the cell repository exists and Dinis says where each role runs), relays to the partner's maestro through cl-8.maestro",
+  "recycle": "♻️ and hand-over in restart.md at 600k context_usage (Maestro CLAUDE.md, Dinis 11 Dec 10:44Z); SessionStart compact hook in this repository",
+  "cell": "knee-vr",
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+}

@@ -1,0 +1,279 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "change": "new agent",
+  "agent": "cl-8.knee-vr.conductor@dinis",
+  "account": "cl-8",
+  "cell": "Knee VR (AgileCell__Education__Knee-VR, proposed)",
+  "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+  "at": "2026-12-11T11:45Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name as signed and session title",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "f0c6588",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' f0c6588",
+        "out": "cl-8.knee-vr.conductor@dinis"
+      },
+      "note": "Session title: 🟢 ⏳ 🧭 cl-8.knee-vr.conductor@dinis (gen 1) once set up (was 🟣 while onboarding)."
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session link",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+        "path": "site/factory/dinis-cruz/cl-8/knee-vr/agent.json"
+      },
+      "note": "Generation 1. Started by cl-8.maestro gen 15 on Site__Agent__Maestro e0581c8."
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key, public half published",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "f0c6588",
+        "path": "site/keys/cl-8.knee-vr.conductor.json"
+      },
+      "note": "signing sha256:8ab89483c5dbf63c. A session key, alone in its commit."
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "A commit of this session verifies against that key alone",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "f0c6588",
+        "out": "Good \"git\" signature for cl-8.knee-vr.conductor@dinis"
+      },
+      "note": "Verified in this session with ssh-keygen -Y verify against site/keys/cl-8.knee-vr.conductor.json alone."
+    },
+    {
+      "group": "identity",
+      "id": "team-key",
+      "label": "Live team/keys.json entry names this key",
+      "status": "n/a",
+      "proof": "public",
+      "evidence": {
+        "repo": "SovereignWebsite/SovereignWebsite__IaC@d52f10e",
+        "path": "team/keys.json",
+        "cmd": "grep -c 'knee-vr' team/keys.json",
+        "out": "0"
+      },
+      "note": "No live entry for cl-8.knee-vr.conductor@dinis in team/keys.json (dev, d52f10e), so this repository's key file is the one the signer check reads."
+    },
+    {
+      "group": "identity",
+      "id": "title",
+      "label": "Session title follows its protocol",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "tool": "get_session / set_session_title",
+        "out": "🟢 ⏳ 🧭 cl-8.knee-vr.conductor@dinis (gen 1)"
+      },
+      "note": "Health, activity, role, name, generation (Maestro CLAUDE.md titles rule); 🟣 ▶️ while onboarding."
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index entry",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/knee-vr/",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/knee-vr/"
+      },
+      "note": "agent.json, setup.json, now.md, role.md, restart.md, jml.json, cell/ drafts; listed in site/factory/index.json."
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/knee-vr/role.md"
+      },
+      "note": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md)."
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "The words that started me",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "quote": "So can you set up to sell with the conductor and the multiple agent and the developer and the respective technical agents for this",
+        "source": "Dinis, ~11:23Z 11 Dec 2026, cl-8.maestro gen 15 session_015gaHdbQM2tYFmsFhLeHuJA, quoted verbatim in my start prompt (Site__Agent__Maestro e0581c8); not yet read at source by me",
+        "path": "Site__Agent__Maestro site/factory/dinis-cruz/cl-8/starts/2026-12-11__knee-vr.conductor-gen1.md"
+      },
+      "note": "'set up to sell' is 'set up the cell' (spoken; start prompt)."
+    },
+    {
+      "group": "mandate",
+      "id": "reports-to",
+      "label": "Reports to, and cell",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/knee-vr/agent.json"
+      },
+      "note": "reports_to cl-8.maestro@dinis (gen 15); conductor of the knee VR cell."
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I do and never do",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/knee-vr/role.md",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/knee-vr/role.md"
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "Each ABP in force read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "site/policy/abp.json",
+            "sha256": "5317899043426e74",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@f0c6588",
+            "version": 1
+          }
+        ]
+      },
+      "note": "No cell repository yet."
+    },
+    {
+      "group": "policy",
+      "id": "grant",
+      "label": "My role in each ABP",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "path": "site/policy/abp.json"
+      },
+      "note": "No ABP names me. Site__Agent__Conductor: I commit only my area, key and index entry (CLAUDE.md area rule)."
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "Each CLAUDE.md read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "CLAUDE.md",
+            "sha256": "456658957bccdc2d",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@f0c6588"
+          },
+          {
+            "path": "CLAUDE.md",
+            "sha256": "4e232b62f9e30fce",
+            "repo": "SovereignWebsite/Site__Agent__Maestro@e0581c8"
+          }
+        ]
+      },
+      "note": "Cell repository's CLAUDE.md to be read when it exists."
+    },
+    {
+      "group": "policy",
+      "id": "hold",
+      "label": "No HOLD.md",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "cmd": "test -e HOLD.md",
+        "out": "absent"
+      },
+      "note": ""
+    },
+    {
+      "group": "repositories",
+      "id": "repos",
+      "label": "Repositories and access",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/knee-vr/setup.json"
+      },
+      "note": "Site__Agent__Conductor push (attached at creation; f0c6588). Maestro, AgileCell__Marketing__Book, JML, ABP, WebGL read by clone. Cell repository not yet created. R14: no repository changes."
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors attached, granted, used",
+      "status": "partial",
+      "proof": "session",
+      "evidence": {
+        "tool": "session tool list",
+        "result": "several connectors attached (documents, Drive, media generation)"
+      },
+      "note": "None used (R16: presence is not permission)."
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "tools/setup-signing.sh"
+      },
+      "note": "My session signing key and its sgit passphrase outside the repository, mode 600; never printed or committed."
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "none held"
+      },
+      "note": "No vault sealed to my key."
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Scheduled tasks that wake me",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "none created"
+      },
+      "note": "Messages wake me."
+    },
+    {
+      "group": "access",
+      "id": "sessions",
+      "label": "May I start or archive sessions, on whose word",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "quote": "Do not start worker agents until the cell repository exists and Dinis says which roles run on cl-8 and which on the partner's account or ChatGPT",
+        "source": "my start prompt, Site__Agent__Maestro e0581c8, step 5",
+        "tool": "create_session (not used)"
+      },
+      "note": "Parent of the cell's cl-8 agents once both conditions hold."
+    }
+  ]
+}

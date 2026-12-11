@@ -1,0 +1,37 @@
+{
+  "cell": "AgileCell__Education__Knee-VR",
+  "state_of_this_file": "draft, in cl-8.knee-vr.conductor's area until the repository exists (proposed name, to be created by cl-8.infra under R14)",
+  "title": "Knee VR",
+  "topic": "education",
+  "name": "knee-vr",
+  "address": "https://knee-vr.education.cells.sovereignweb.site (proposed, following the cells pattern)",
+  "purpose": "A web site that teaches the knee in 3D and VR: rotate and explore it, see where the meniscus, ligaments and cartilage are, try simple changes and a guided procedure, and an MRI-like slice view. For students learning the knee. It teaches anatomy only: no clinical advice, no patient data.",
+  "basis": "Dinis Cruz, 11 Dec 2026 ~11:23Z, in cl-8.maestro gen 15's session (quoted in Site__Agent__Maestro e0581c8). The knee is the first example of a pattern meant for other topics.",
+  "conductor": "cl-8.knee-vr.conductor@dinis",
+  "partner": "the partner (named in pushed files only once Dinis confirms they agree); their maestro on their own account runs twins of our roles",
+  "platforms": {
+    "cl-8": "Claude Code sessions on Dinis's cl-8 account",
+    "partner": "Claude sessions on the partner's own account",
+    "chatgpt": "ChatGPT agents (Dinis: 'ChatGPT is also quite good at this')",
+    "which_role_where": "to be decided by Dinis (start prompt step 5); nothing runs before that"
+  },
+  "roles": [
+    {"role": "conductor", "lane": "cell.json, now.md, board.json, backlog.json, chronicle.md, AGENTS.md, briefs/", "home": "Site__Agent__Conductor (exists)", "brief": "briefs/conductor.md"},
+    {"role": "learning-design", "lane": "content/lessons/, content/glossary.json", "home": "Site__Agent__UX (exists, closest); a Site__Agent__Learning-Design only if Dinis wants a separate type", "brief": "briefs/learning-design.md"},
+    {"role": "xr-dev", "lane": "site/ (static files: HTML, JS, three.js and WebXR; no server code)", "home": "Site__Agent__WebGL (exists)", "brief": "briefs/xr-dev.md"},
+    {"role": "anatomy-modeller", "lane": "site/assets/models/, assets/LICENCES.json", "home": "none yet: Site__Agent__3D-Modeller (proposed, needs infra)", "brief": "briefs/anatomy-modeller.md"},
+    {"role": "med-ed-reviewer", "lane": "reviews/medical/", "home": "none yet: Site__Agent__Medical-Education-Reviewer (proposed, needs infra)", "brief": "briefs/med-ed-reviewer.md"},
+    {"role": "qa", "lane": "reviews/qa/, tests/", "home": "Site__Agent__QA (exists)", "brief": "briefs/qa.md"},
+    {"role": "security", "lane": "reviews/security/", "home": "Site__Agent__Security (exists)", "brief": "briefs/security.md"}
+  ],
+  "members": [],
+  "members_note": "Filled as agents start, one entry per agent and platform: {agent, role, platform, account, session or equivalent link, key path in site/keys/, generation}. A role may have a member on more than one platform (twins); they share the lane and hand over through files.",
+  "hand_over_files": ["now.md (cell)", "board.json", "handover/<role>/<date>__<slug>.md", "reviews/<kind>/<date>__<slug>.md"],
+  "outputs": {
+    "site": "static files in site/ of this repository, published from dev",
+    "models": "openly licensed 3D models in site/assets/models/, each with its licence and source in assets/LICENCES.json; nothing over 2 MB in git without a decision record"
+  },
+  "status": "draft",
+  "started": "2026-12-11",
+  "ends": ""
+}

@@ -252,6 +252,12 @@
           "account": "cl-1",
           "project": "SG/Send (product cell)",
           "path": "/factory/dinis-cruz/cl-1/send/agent.json"
+        },
+        {
+          "agent": "cl-8.knee-vr.conductor@dinis",
+          "account": "cl-8",
+          "project": "Knee VR cell",
+          "path": "/factory/dinis-cruz/cl-8/knee-vr/agent.json"
         }
       ]
     }

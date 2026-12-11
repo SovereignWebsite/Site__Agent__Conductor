@@ -1,0 +1,57 @@
+{
+  "agent": "cl-8.knee-vr.conductor@dinis",
+  "name": "cl-8.knee-vr.conductor",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Knee VR cell: a web site that teaches the knee in 3D and VR, built with a partner's agents on their own account and on ChatGPT",
+  "role": "Conductor of the knee VR cell on cl-8. Drafts and keeps the cell (cell.json, roles, platform-neutral instruction pack, partner kit), starts and recycles the cell's cl-8 agents, relays to the partner's maestro through cl-8.maestro. Presents nothing medical as advice.",
+  "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+  "title": "🟢 ⏳ 🧭 cl-8.knee-vr.conductor@dinis (gen 1)",
+  "generation": 1,
+  "started": "2026-12-11T11:24Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "basis": "Dinis Cruz, in cl-8.maestro gen 15's session ~11:23Z 11 Dec 2026, quoted verbatim in my start prompt (Site__Agent__Maestro e0581c8)"
+  },
+  "reports_to": "cl-8.maestro@dinis (gen 15, session https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA)",
+  "instructs": "Dinis Cruz, in this session; signed cl-8.decisions records (CLAUDE.md). Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.knee-vr.conductor.json (this repository)",
+    "commit": "f0c6588",
+    "fingerprint": "sha256:789ca44971ff1e54",
+    "signing_fingerprint": "sha256:8ab89483c5dbf63c"
+  },
+  "setup": "setup.json",
+  "state": "Set up; cell drafted in cell/; waiting on the cell repository (infra, R14) and on Dinis's choice of where each role runs",
+  "waiting_on": [
+    {
+      "who": "cl-8.infra, via cl-8.maestro (R14)",
+      "what": "create SovereignWebsite/AgileCell__Education__Knee-VR (public, no secrets)",
+      "since": "2026-12-11T11:25Z"
+    },
+    {
+      "who": "Dinis Cruz",
+      "what": "which roles run on cl-8, which on the partner's account, which on ChatGPT; agree the role list and the two new agent-type homes",
+      "since": "2026-12-11T11:40Z"
+    },
+    {
+      "who": "cl-8.licence-to-operate (session_015gaHddqLWG9CBjk4r8CuQU)",
+      "what": "Licence to Operate for this conductor",
+      "since": "2026-12-11T11:40Z"
+    }
+  ],
+  "generations": [
+    {
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+      "started": "2026-12-11T11:24Z",
+      "started_by": "cl-8.maestro@dinis (gen 15)"
+    }
+  ],
+  "agent_generations": {
+    "note": "Agents I start as parent (only once the cell repository exists and Dinis says where each role runs).",
+    "list": []
+  },
+  "updated": "2026-12-11T11:40Z"
+}
