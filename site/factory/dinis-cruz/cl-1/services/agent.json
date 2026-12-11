@@ -57,7 +57,7 @@
     {
       "id": "F-0032",
       "title": "Refund desk decision-assurance PoC with Summit Cognitive",
-      "phase": "1 Asked",
+      "phase": "3 Make",
       "filed": "Site__Factory 108e8ac",
       "blocked_on": "none: repository created (IaC 85cdd80); the maker builds",
       "maker": "cl-1.services.refund-desk gen 1"
@@ -80,7 +80,7 @@
       "role": "F-0032 maker (Refund desk PoC with Summit Cognitive); home interim here at site/factory/dinis-cruz/cl-1/services.refund-desk/; work Site__Delivery__F-0032__Refund-Desk",
       "started": "2026-12-10T20:21Z",
       "basis": "cl-1.decisions decision a), Site__Agent__Decisions 11e8bc4 (Dinis's words read at source by me: writer-15's session, event b10eb229)",
-      "state": "set up (key 8a1a170, area b217c4e); joiner and licence round asked; design note"
+      "state": "making (F-0032 phase 3); key a1d4590 in the delivery repository"
     }
   ],
   "state": "set-up done (gen 2); carrying gen 1's open items",
@@ -106,7 +106,7 @@
       "since": "2026-12-09T16:50Z"
     }
   ],
-  "updated": "2026-12-11T14:23Z",
+  "updated": "2026-12-11T14:25Z",
   "previous_generations": [
     {
       "generation": 1,
