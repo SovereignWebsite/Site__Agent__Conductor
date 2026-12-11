@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started one session (cl-1.services.refund-desk gen 1, 10 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 14:27Z (gen 2)
+- F-0030: the film lead packaged it in Site__Delivery__F-0030__Yours-To-Keep (key 73e4ea2, package 019c04b), live on github.io with the banner. Checked at source as phase 4 checker (build and check pass, no secrets, no file over 2 MB; review/conductor-check.md). Phases 2 to 5 recorded with evidence: Site__Factory 6823659. Open: replicate.md tried (film lead), then Dinis's sign-off on that commit, and the video-v1 tag push (Dinis).
+
 ## 2026-12-11 14:25Z (gen 2)
 - F-0032: the maker attached the delivery repository, clone check passed, key a1d4590 there (Signers passed). Wrote requests/F-0032/definition-of-done.md (map, checker: me unless an independent critic is agreed, v1) to pass phase 2, then phase 3 Make: Site__Factory 4ae6dcd. The maker owns the Pages workflow (pages.yml with the first pages; PNG card or Playwright install).
 

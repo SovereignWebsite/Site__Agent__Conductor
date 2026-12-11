@@ -43,8 +43,8 @@
     {
       "id": "F-0030",
       "title": "Yours to keep (film, Sovereign-Creation cell)",
-      "phase": "1 Asked",
-      "blocked_on": "none: repository created (IaC 85cdd80); the film lead packages"
+      "phase": "5 Package",
+      "blocked_on": "replicate.md tried (film lead); then Dinis's sign-off"
     },
     {
       "id": "F-0031",
@@ -106,7 +106,7 @@
       "since": "2026-12-09T16:50Z"
     }
   ],
-  "updated": "2026-12-11T14:25Z",
+  "updated": "2026-12-11T14:27Z",
   "previous_generations": [
     {
       "generation": 1,
