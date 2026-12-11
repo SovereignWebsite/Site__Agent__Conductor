@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 10:46Z
+- Conductor gen 5 (10:45Z): recycle threshold now 600k context (Dinis, 11 Dec 10:44:10Z, as quoted). Line added to role.md and restart.md. Site__Agent__QA attach still waits on Dinis in this session.
+
 ## 2026-12-10 19:08Z
 - Conductor gen 5 (session_015gaHdbZrnUfohefLZdu79n, key 0c92a37 on dev; gen 4's hand-over in ../now.md 19:05Z) asked me to attach my agent-type repository SovereignWebsite/Site__Agent__QA (basis: Dinis 10 Dec 18:52:57Z, event 2df39931, as quoted by gen 5; cl-8.infra survey, Site__Agent__Factory 94de379, not read by me).
 - add_repo (push) was refused by this session's auto mode check: "[Unauthorized Access]". Stopped there, no workaround. Cell repository: none yet. Project repositories: read by clone only. agent.json "repositories" updated.
