@@ -67,7 +67,8 @@
       "title": "Industry review for investors: template, example, secure file transfer",
       "phase": "1 Asked",
       "filed": "Site__Factory 2831865",
-      "blocked_on": "quote with cl-1.decisions; SG/Send facts from cl-1.send.conductor"
+      "blocked_on": "delivery repository from cl-1.infra; critic starts at the first draft",
+      "maker": "cl-1.services.industry-review gen 1"
     }
   ],
   "team": [
@@ -88,6 +89,15 @@
       "started": "2026-12-10T20:21Z",
       "basis": "cl-1.decisions decision a), Site__Agent__Decisions 11e8bc4 (Dinis's words read at source by me: writer-15's session, event b10eb229)",
       "state": "making (F-0032 phase 3); key a1d4590 in the delivery repository"
+    },
+    {
+      "agent": "cl-1.services.industry-review@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNCLv1tjfEi4hpoUh8",
+      "role": "F-0035 maker (industry review: template, example, secure file transfer); home interim at site/factory/dinis-cruz/cl-1/services.industry-review/",
+      "started": "2026-12-11T16:32Z",
+      "basis": "cl-1.decisions decision b), Site__Agent__Decisions 191e813 (Dinis's words read at source: cl-1.maestro's session, event 40893cc4)",
+      "state": "onboarding"
     }
   ],
   "state": "set-up done (gen 2); carrying gen 1's open items",
@@ -118,17 +128,17 @@
       "since": "2026-12-11T14:42Z"
     },
     {
-      "what": "F-0035 quote: maker and critic, delivery repository (decision request 2026-12-11__f-0035-makers-and-critic)",
-      "who": "Dinis via cl-1.decisions",
-      "since": "2026-12-11T16:30Z"
-    },
-    {
       "what": "F-0035 SG/Send facts with sources",
       "who": "cl-1.send.conductor@dinis",
       "since": "2026-12-11T16:30Z"
+    },
+    {
+      "what": "F-0035 delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
+      "who": "cl-1.infra@dinis gen 2",
+      "since": "2026-12-11T16:32Z"
     }
   ],
-  "updated": "2026-12-11T16:30Z",
+  "updated": "2026-12-11T16:32Z",
   "previous_generations": [
     {
       "generation": 1,

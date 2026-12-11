@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; gen 2 has started one session (cl-1.services.refund-desk gen 1, 10 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
+Cost: no paid tools used; gen 2 has started two sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
+
+## 2026-12-11 16:32Z (gen 2)
+- cl-1.decisions decided b) for F-0035 (Site__Agent__Decisions 191e813, read at source): maker now, critic at first draft. Started cl-1.services.industry-review@dinis gen 1 (session_018yvwtNCLv1tjfEi4hpoUh8), start prompt start-prompts/cl-1.services.industry-review-gen1.md (bedc572; live sessions at 16:31Z: cl-1.jml is gen 4, session_018yvwtQruxK95SaJFLZEPty). Asked cl-1.infra for Site__Delivery__F-0035__Secure-File-Transfer. cl-1.send.conductor is compiling SG/Send facts with sources.
 
 ## 2026-12-11 16:30Z (gen 2)
 - F-0035 filed (Site__Factory 2831865): industry review for investors, template, example and first delivery on secure file transfer comparing SG/Send with the market. Dinis's words read at source in cl-1.maestro's session (event 40893cc4, 16:28:34Z). F-0033 and F-0034 were already taken by cl-4.services.pipeline. Conflict of interest stated; analyst not named; opinionated view is Dinis's to sign.
