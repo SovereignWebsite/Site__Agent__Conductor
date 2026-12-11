@@ -143,8 +143,8 @@
       "since": "2026-12-11T16:32Z"
     },
     {
-      "what": "F-0035: where the unpublished opinionated view lives (decision request 2026-12-11__f-0035-opinionated-view-storage)",
-      "who": "Dinis via cl-1.decisions",
+      "what": "F-0035: the maker puts the unsigned opinionated view in an sgit vault sealed to cl-1.maestro (decided a), ae69f9a)",
+      "who": "cl-1.services.industry-review; cl-1.maestro (held.json)",
       "since": "2026-12-11T16:45Z"
     }
   ],
