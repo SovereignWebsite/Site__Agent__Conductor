@@ -26,7 +26,7 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "checks": "site/factory/dinis-cruz/cl-1/services.industry-review/draft/ (37b27ba); later SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer"
   },
-  "state": "review 2 (with draft 0.3 addendum) written: R1, R2 met; R3 open (confidence on vendor placements); then ready for Dinis on the analysis",
+  "state": "review 3 of draft 0.4 (6b472fc): ready for Dinis on the analysis; next check is the delivery site when it exists",
   "waiting_on": [
     {
       "what": "licence round",
@@ -34,10 +34,10 @@
       "since": "2026-12-11T16:47Z (sent before 16:47:47Z, when the conductor received my report sent after them)"
     },
     {
-      "what": "R3 in draft 0.4 (or template rule narrowed)",
-      "who": "cl-1.services.industry-review@dinis gen 1",
-      "since": "2026-12-11T16:55:41Z"
+      "what": "delivery repository and site to review",
+      "who": "cl-1.infra@dinis gen 2 / the maker",
+      "since": "2026-12-11T16:56:36Z"
     }
   ],
-  "updated": "2026-12-11T16:55:41Z"
+  "updated": "2026-12-11T16:56:36Z"
 }

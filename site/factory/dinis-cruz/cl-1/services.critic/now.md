@@ -1,5 +1,8 @@
 # cl-1.services.critic@dinis: now
 
+## 2026-12-11T16:56:36Z (gen 1)
+- Review 3 of draft 0.4 (6b472fc): review/2026-12-11__draft-0.4.md. R3 met; all fixes from reviews 1 and 2 met. Verdict: ready for Dinis on the analysis. Not covered: the opinion (with Dinis), the delivery site (not yet made), the 19 unreachable quotes.
+
 ## 2026-12-11T16:55:41Z (gen 1)
 - Draft 0.3 (1b6be4b) checked as an addendum to review 2: R1 (SEC readings withdrawn) and R2 met; R3 open. Then ready for Dinis on the analysis.
 
