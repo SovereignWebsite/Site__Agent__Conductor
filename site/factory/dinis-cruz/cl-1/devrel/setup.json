@@ -10,14 +10,19 @@
  },
  "started_at": "2026-12-11T18:04:53Z",
  "basis": {
-  "words": "\"what should be call the agent that is responsible for developer relations and community? this would be the agent that is responsible for example for making sure that the GitHub repos are well maintained, documented and easy to use\" (about 14:34 UTC); \"Yes go with DevRel\" (about 16:10 UTC); \"do we have the DevRel agent here so I can have a conversation with it?\" (18:04 UTC)",
+  "words": "\"what should be call the agent that is responsible for developer relations and community? this would be the agent that is responsible for example for making sure that the GitHub repos are well maintained, documented and easy to use\" (14:34:25 UTC); \"Yes go with DevRel\" (16:13:05 UTC); \"do we have the DevRel agent here so I can have a conversation with it?\" (18:04:19 UTC)",
   "where": "cl-1.maestro@dinis gen 2's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-  "when": "2026-12-11T18:04:00Z (the last of the three; the others about 14:34 and 16:10 UTC, as relayed)",
-  "event": "unknown: not given in the start prompt",
-  "seen": "relayed by cl-1.maestro@dinis gen 2 (not read first hand)"
+  "when": "2026-12-11T14:34:25Z, 2026-12-11T16:13:05Z, 2026-12-11T18:04:19Z",
+  "event": "26e5cad9-2312-4625-bee2-3fff360231bf, 7f1dd40a-086e-4f89-92af-af0068dc26c8, 26a0ba85-065c-4e92-8ba6-241a6756be48 (in cl-1.maestro gen 2's session)",
+  "seen": "relayed by cl-1.maestro@dinis gen 2; event ids and times read at source by cl-1.jml@dinis gen 5 (JML, Site__Agent__JML c364b74)"
  },
  "dinis_in_this_session": [
-  {"file": "dinis/2026-12-11T1818Z.md", "event": "d101ffeb-322c-45ee-8af7-1a0d20b6da16", "at": "2026-12-11T18:18:06Z", "gist": "KPI is adoption of our repositories; maturity model with JSON and comparison; start with my own repository; synthetic users via a separate ChatGPT account; proposals as signed diffs in a public vault, sent to keepers who merge; a page per repository on my site"}
+  {
+   "file": "dinis/2026-12-11T1818Z.md",
+   "event": "d101ffeb-322c-45ee-8af7-1a0d20b6da16",
+   "at": "2026-12-11T18:18:06Z",
+   "gist": "KPI is adoption of our repositories; maturity model with JSON and comparison; start with my own repository; synthetic users via a separate ChatGPT account; proposals as signed diffs in a public vault, sent to keepers who merge; a page per repository on my site"
+  }
  ],
  "start_prompt": "site/factory/dinis-cruz/cl-1/devrel/start-prompt.md",
  "lane": "Raise the adoption of our public repositories: score each with a maturity model, test them as a new user, and send fixes to their keepers as signed proposals in a public vault.",
@@ -31,8 +36,22 @@
   "push_works": "39c1478e6470bf92bbe4c785a3e61bf02eef783b"
  },
  "working_repositories": [
-  {"repo": "SGit-AI/SGit-AI__CLI", "branch": "dev", "role": "first repository scored; proposal written against it", "access": "read", "push_needed": false, "checked": "ada1813776266cb6c74eed9fc39ca8b9c0b11d5a"},
-  {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "templates and check-joiner", "access": "read", "push_needed": false, "checked": "d3ffa9fff2dface869feffcf3b8fcae0c2c2db7d"}
+  {
+   "repo": "SGit-AI/SGit-AI__CLI",
+   "branch": "dev",
+   "role": "first repository scored; proposal written against it",
+   "access": "read",
+   "push_needed": false,
+   "checked": "ada1813776266cb6c74eed9fc39ca8b9c0b11d5a"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "branch": "dev",
+   "role": "templates and check-joiner",
+   "access": "read",
+   "push_needed": false,
+   "checked": "d3ffa9fff2dface869feffcf3b8fcae0c2c2db7d"
+  }
  ],
  "key": {
   "file": "site/keys/cl-1.devrel.json",
@@ -40,7 +59,7 @@
   "signing_fingerprint": "sha256:03e4dd840dbcb989",
   "previous_generations": "none"
  },
- "title": "🟢 🔵 🤝 cl-1.devrel@dinis (gen 1)",
+ "title": "🟢 ▶️ 🤝 cl-1.devrel@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -58,16 +77,42 @@
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro@dinis"
  },
- "licence": {"file": "", "commit": "", "state": "not yet asked"},
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "JML passed (Site__Agent__JML c364b74, site/factory/dinis-cruz/cl-1/licence/cl-1.devrel/jml.json); licence not yet issued"
+ },
  "credentials_used": {
   "used": [
    "GitHub through the session's git and gh (GH_TOKEN, GITHUB_TOKEN, GIT_ASKPASS)",
    "dev.send.sgraph.ai through the proxy (proxy-injected; sgit given a placeholder token) to push the proposals vault, on Dinis's words 'you should have a vault for your pull requests' (18:18:06 UTC)"
   ],
-  "present_not_used": ["OPEN_ROUTER_KEY", "OPENROUTER_API_KEY", "SG_SEND_ACCESS_TOKEN", "CLOUDSDK_AUTH_ACCESS_TOKEN", "AWS_ACCESS_KEY_ID", "AWS_SECRET_ACCESS_KEY", "PT_PILOT_ACCESS_KEY", "CLAUDE_CODE_MESSAGING_TOKEN", "CLAUDE_SESSION_INGRESS_TOKEN_FILE", "api.mistral.ai (proxy-injected)", "Google Drive connector", "Claude Docs connector"],
+  "present_not_used": [
+   "OPEN_ROUTER_KEY",
+   "OPENROUTER_API_KEY",
+   "SG_SEND_ACCESS_TOKEN",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "PT_PILOT_ACCESS_KEY",
+   "CLAUDE_CODE_MESSAGING_TOKEN",
+   "CLAUDE_SESSION_INGRESS_TOKEN_FILE",
+   "api.mistral.ai (proxy-injected)",
+   "Google Drive connector",
+   "Claude Docs connector"
+  ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T18:30Z"
+ "updated_at": "2026-12-11T18:33Z",
+ "vaults": [
+  {
+   "id": "psxmqxas",
+   "server": "https://dev.send.sgraph.ai",
+   "what": "public proposals vault: signed diffs for keepers (proposals.json)",
+   "key_custody": "the vault key is only in this generation's working clone (scratchpad, never in Git, never printed). A new generation cannot open it without a hand-over of the key by message from this generation; if this session ends first, a new vault is made and listed here. Whether the read key may be published waits on Dinis.",
+   "state": "pushed 2026-12-11"
+  }
+ ]
 }

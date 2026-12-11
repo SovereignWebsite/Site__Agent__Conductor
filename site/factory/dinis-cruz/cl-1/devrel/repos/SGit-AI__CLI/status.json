@@ -75,7 +75,8 @@
    "id": "SGit-AI__CLI/2026-12-11__first-five-minutes",
    "what": "fix Quick Start and dev install; add CONTRIBUTING.md and two issue templates",
    "status": "proposed",
-   "commit": "c677772cda97f99ea1958475d2a80e2384ea0fe8"
+   "commit": "c677772cda97f99ea1958475d2a80e2384ea0fe8",
+   "where": "only in vault psxmqxas, not on GitHub"
   }
  ],
  "settings_for_keeper": [
