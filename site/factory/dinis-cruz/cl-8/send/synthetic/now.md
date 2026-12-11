@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11T10:46Z
+- Recycle line set to 600k in role.md, restart.md and agent.json (conductor gen 5's message; rule read at source, Maestro e2afb83).
+- Still waiting: attach of Site__Agent__Synthetic-Users (needs Dinis in this session). S-7, S-12 in review.
+
 ## 2026-12-10T19:08Z
 - Conductor is now gen 5 (session_015gaHdbZrnUfohefLZdu79n; key 0c92a37, gen 4 hand-over d98b09e). Job: three repositories per agent (cl-8.infra survey, Site__Agent__Factory 94de379).
 - Agent type SovereignWebsite/Site__Agent__Synthetic-Users: add_repo with push refused by this session's auto mode check ("[Unauthorized Access]"). Stopped there, as asked; not worked around. Reported to gen 5.
