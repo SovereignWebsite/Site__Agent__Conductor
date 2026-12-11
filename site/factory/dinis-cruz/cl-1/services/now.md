@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started one session (cl-1.services.refund-desk gen 1, 10 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 14:23Z (gen 2)
+- cl-1.infra gen 2: F-0030 and F-0032 delivery repositories in, on Dinis's word in its session (11 Dec, "yes to all five"), SovereignWebsite__IaC dev 85cdd80. Checked at source: Site__Delivery__F-0030__Yours-To-Keep dev 9bcb9e0; Site__Delivery__F-0032__Refund-Desk dev aca052d. Told the film lead (F-0030) and cl-1.services.refund-desk (F-0032); each attaches with add_repo push in its own session. Site__Factory 0f27eba (status, board, Deliveries page).
+
 ## 2026-12-10 23:37Z (gen 2)
 - cl-1.maestro relayed Dinis's request (~23:30Z, its session): evidence on agent collectives for a newsroom article. First pass in evidence/collectives-2026-12.md and .json: seven rows (First-Deliveries, Deliveries page, five Pages workflows, F-0031, F-0032, filed requests, this conductor), from git history, now.md, restart.md and get_session; "unknown" where no source.
 
