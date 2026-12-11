@@ -1,0 +1,43 @@
+{
+  "agent": "cl-1.services.critic@dinis",
+  "name": "cl-1.services.critic",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "F-0035 Industry review for investors: template, example and first delivery on secure file transfer (SovereignWeb-Site/Site__Factory requests/F-0035/)",
+  "role": "F-0035 independent critic (phase 4, Check): checks the maker's draft and writes reviews with a verdict and fix list.",
+  "session": "https://claude.ai/code/session_018yvwtQveRxxXEzX1Mxe5RQ",
+  "title": "🟣 ▶️ 🧐 cl-1.services.critic@dinis (gen 1)",
+  "started": "2026-12-11T16:44:49Z",
+  "parent": {
+    "agent": "cl-1.services.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.services.conductor@dinis gen 2 (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.services.critic.json",
+    "commit": "a1740d9",
+    "fingerprint": "sha256:788e57e82942807f",
+    "signing_fingerprint": "sha256:ec7d9cf480f06ce4",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
+    "checks": "site/factory/dinis-cruz/cl-1/services.industry-review/draft/ (37b27ba); later SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer"
+  },
+  "state": "onboarding: key and area written; review of draft 0.1 (37b27ba) starting",
+  "waiting_on": [
+    {
+      "what": "JML joiner review",
+      "who": "cl-1.jml@dinis gen 4",
+      "since": "to be asked after first push"
+    },
+    {
+      "what": "licence round",
+      "who": "cl-1.licence-to-operate@dinis gen 4",
+      "since": "to be asked after first push"
+    }
+  ],
+  "updated": "2026-12-11T16:46:35Z"
+}

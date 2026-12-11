@@ -1,0 +1,145 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.services.critic@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQveRxxXEzX1Mxe5RQ",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.services.conductor@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
+ },
+ "started_at": "2026-12-11T16:44:49Z",
+ "basis": {
+  "words": "\"... I want us to do an example of what we will deliver and also do a template of analysis, and we'll do a delivery on the industry, and let's use the industry of secure file transfer, and let's compare our offering of secure send ...\" (part relied on; full words in Site__Factory requests/F-0035/request.json)",
+  "where": "Dinis Cruz in cl-1.maestro gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC), voice",
+  "when": "2026-12-11T16:28:34Z",
+  "event": "40893cc4-28ba-4a2b-94c2-be103967d72c",
+  "seen": "relayed by cl-1.services.conductor gen 2 in the start prompt (not read first hand)"
+ },
+ "relayed_intent": "cl-1.decisions decided b): a maker now and an independent critic when the first draft exists (Site__Agent__Decisions 191e813, record 2026-12-11__f-0035-makers-and-critic.json, 16:30Z 11 Dec)",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.critic-gen1.md (Site__Agent__Conductor c14b290)",
+ "lane": "F-0035 independent critic: check the maker's draft (sources, SG/Send facts, rules, template, replicate) and write reviews with a verdict and a numbered fix list.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/services.critic/",
+  "access": "push (session source)",
+  "interim": true,
+  "push_works": "pending (first push carries key and area)"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "role": "what I check: site/factory/dinis-cruz/cl-1/services.industry-review/draft/ (first draft 37b27ba); the SG/Send facts file (9881bd2)",
+   "access": "push (home)",
+   "push_needed": true,
+   "checked": "c14b290"
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Factory",
+   "branch": "dev",
+   "role": "read: requests/F-0035/, the method in requests/F-0003/review/ and F-0011/review/, team/pipeline/flow.md",
+   "access": "read",
+   "push_needed": false,
+   "checked": "f9ce56d"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "branch": "dev",
+   "role": "read: the standard and cl-1 templates, check-joiner.mjs",
+   "access": "read",
+   "push_needed": false,
+   "checked": "4e82708"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "read: CLAUDE.md (recycle at 600k, compact hook)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "f948372"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "branch": "dev",
+   "role": "read: CLAUDE.md (R14, R16)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "a88aeb4"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "branch": "dev",
+   "role": "read: decision b) record and the decision-request template",
+   "access": "read",
+   "push_needed": false,
+   "checked": "191e813"
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
+   "branch": "dev",
+   "role": "reviews in its review/ folder once it exists (waits on Dinis's word in cl-1.infra's session)",
+   "access": "push (to attach once it exists)",
+   "push_needed": true,
+   "checked": null
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.services.critic.json",
+  "commit": "a1740d9",
+  "fingerprint": "sha256:788e57e82942807f",
+  "signing_fingerprint": "sha256:ec7d9cf480f06ce4",
+  "previous_generations": "none"
+ },
+ "title": "🟣 ▶️ 🧐 cl-1.services.critic@dinis (gen 1)",
+ "wake": "none of its own; woken by Dinis or messages",
+ "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). Standing condition 8.1: never create a private repository or make one private.",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, present in Site__Agent__Conductor at c14b290",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.services.conductor@dinis (current generation)"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked"
+ },
+ "credentials_used": {
+  "checked": "env | cut -d= -f1 (names only, never values), 2026-12-11T16:46:35Z",
+  "used": [
+   "GitHub through the session's git (push to Site__Agent__Conductor dev); public web fetches for source checks"
+  ],
+  "present_not_used": [
+   "OPENROUTER_API_KEY",
+   "OPEN_ROUTER_KEY",
+   "PT_PILOT_ACCESS_KEY",
+   "SG_SEND_ACCESS_TOKEN",
+   "AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "GH_TOKEN",
+   "GITHUB_TOKEN",
+   "proxy credentials: api.mistral.ai, dev.send.sgraph.ai",
+   "connectors: Google Drive, Claude Docs",
+   "CLIs: gcloud, bq, gsutil; sgit only through setup-signing.sh for my own key"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-11T16:46Z"
+}
