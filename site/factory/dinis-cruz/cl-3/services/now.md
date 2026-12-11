@@ -25,7 +25,7 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 - "The video is called Suno Paddle Video.": delivery is F-0034 (Site__Factory d007f3c); delivery repositories now made automatically by infra (Pages, no DNS); name Site__Delivery__F-0034__Suno-Paddle-Video suggested (provisional Suno-Video-Analysis). Told video-analysis 00:27Z.
 - Site__Factory: "No, you can't attach to the site factory because that can only be done by the infrastructure." Closed as not this conductor's.
 - Site__Agent__Studio attaches only to the studio agent (rule in role.md); cl-3.suno and cl-3.elevenlabs told to drop the Studio attach (00:26Z).
-- "Yes, you can get License to Operate song.": passed to cl-3.suno (10 credits, at most 20).
+- "Yes, you can get License to Operate song.": passed to cl-3.suno (10 credits, at most 20). cl-3.suno (00:25Z, Site__Agent__Suno 5ea0b8f) holds it at draft: its licence needs Dinis's yes in its own session (session_01Kw9UwBCp6hw8hs21UL9cxA); it has no Suno key, so a taker (cl-8.suno or a cl-3 seat) is still needed, and lyrics are to write. Its licence is published and rendered.
 - ElevenLabs music: "Yes, for 11 Lab music, we need to look at it." Not a yes to generate; no takes yet.
 - "yes, we need the site agents 11 Labs and the services cell. Correct.": Site__Agent__ElevenLabs and a services cell repository passed to infra via cl-3.maestro gen 13 (R14).
 - Source recordings: "I'll give the SG send token, or I'll try to upload directly, but if not, I'll give the token." Website: "the website should play the film is the one for the delivery. But never from GitHub, always from the vault." Both in video gen 2's start prompt.
