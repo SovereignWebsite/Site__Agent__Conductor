@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:41 UTC, 11 Dec (date -u):** infra created Site__Delivery__F-0033__Controlled-Language (dev 8d5ce12), Site__Delivery__F-0034__Suno-Video-Analysis (9eadb5e) and AgileCell__Research__Lab (8d604be), IaC f72d33f; pipeline recorded them (Site__Factory 04a91da). Research lead's attach of the delivery repo was refused by its session's permission check; the move waits on Dinis or the maestro. Lead's diff 4aa40e3..875d8f7: release/ and investigation/ unchanged, so the critic's pass stands; new video-factsheet.md and delivery.md need the critic when they move.
+
 - **00:38 UTC, 11 Dec (date -u):** factory-viz froze the F-0033 STE rebuttal reel: Workshop dev productions/ste-rebuttal/ 1a1e352, FROZEN.md dd397e4; render 53.0 s 1080x1920 silent, 7,033,918 B, sha256 1d1d72b6...f21db653, in its scratchpad. Sent to the critic; render to go to the Workshop delivery manager for vaulting, then I verify the hash. No audio seat (works silent). Nothing posted.
 
 - **00:37 UTC, 11 Dec (date -u):** unblocked by infra's overrides: WebGL's 14 held commits pushed (Site__Agent__WebGL 867acd4, Signers and Pages pass); Workshop green (Signers and Pages on 7162c52, c4a1921), editor's pushes resumed (12fd4c1, incl. the maestro-repo policy). Sent cl-4.maestro cl-4.infra's session id and the owner (SovereignWeb-Site) for the new delivery repos. RC4 still waits on Dinis's song.
