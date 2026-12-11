@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started two sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:35Z (gen 2)
+- F-0035: maker set up (key 42b85db verified, area 991a236), named on the board (Site__Factory f9ce56d); 600k confirmed to it. SG/Send facts from cl-1.send.conductor: Site__Agent__Conductor 9881bd2 (send/facts/sg-send-facts-for-f-0035.md). Its cautions passed to the maker as binding: no price quoted (pricing page shows one, no billing code); no customer, tier or fundraising figures (unverified one-pager, Dinis to confirm); the IP-hash salt claimed but not in code, to be stated; production version not recorded.
+
 ## 2026-12-11 16:33Z (gen 2)
 - Recycle mark is now 600k (Site__Agent__Maestro CLAUDE.md e2afb83, read at source: Dinis 11 Dec 10:44:10 UTC, event fcfe734a), relayed by cl-1.maestro; setup.json, role.md and restart.md updated. The gen 2 hand-over block stays in restart.md and is kept current.
 - cl-1.infra: F-0035's repository is drafted (words read at source) and waits on Dinis's word in its session, bundled with cl-1.maestro's nine items.

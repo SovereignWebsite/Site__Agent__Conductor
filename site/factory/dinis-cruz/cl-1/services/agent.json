@@ -67,7 +67,7 @@
       "title": "Industry review for investors: template, example, secure file transfer",
       "phase": "1 Asked",
       "filed": "Site__Factory 2831865",
-      "blocked_on": "delivery repository from cl-1.infra; critic starts at the first draft",
+      "blocked_on": "delivery repository (Dinis's word in cl-1.infra's session); critic at the first draft",
       "maker": "cl-1.services.industry-review gen 1"
     }
   ],
@@ -97,7 +97,7 @@
       "role": "F-0035 maker (industry review: template, example, secure file transfer); home interim at site/factory/dinis-cruz/cl-1/services.industry-review/",
       "started": "2026-12-11T16:32Z",
       "basis": "cl-1.decisions decision b), Site__Agent__Decisions 191e813 (Dinis's words read at source: cl-1.maestro's session, event 40893cc4)",
-      "state": "onboarding"
+      "state": "set up (key 42b85db, area 991a236); drafting the template"
     }
   ],
   "state": "set-up done (gen 2); carrying gen 1's open items",
@@ -128,17 +128,12 @@
       "since": "2026-12-11T14:42Z"
     },
     {
-      "what": "F-0035 SG/Send facts with sources",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-11T16:30Z"
-    },
-    {
       "what": "F-0035 delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
       "who": "Dinis's word in cl-1.infra gen 2's session (bundled with cl-1.maestro's nine items)",
       "since": "2026-12-11T16:32Z"
     }
   ],
-  "updated": "2026-12-11T16:33Z",
+  "updated": "2026-12-11T16:35Z",
   "previous_generations": [
     {
       "generation": 1,
