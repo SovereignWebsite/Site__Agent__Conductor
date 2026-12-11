@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:16 UTC, 11 Dec (date -u):** critic PASS on F-0033 release 1.0 at Site__Agent__Researcher 4aa40e3 (findings 1, 2, 4, 5 fixed). Finding 3 (maestro-derived key.json and questions.md in history e4afe00 to d0a9e55, served until abed241) is for Dinis. Put 4aa40e3 to Dinis in this session for his yes; Pages still served the 00:14:02Z build at 00:16Z, watching for the redeploy.
+
 - **00:16 UTC, 11 Dec (date -u):** research lead's fixes for the critic's four findings in Site__Agent__Researcher dev 4aa40e3; new candidate head, with the critic for re-review. Correction: my stamps 00:13Z to 00:16Z were written ahead of date -u by up to two minutes; stamps now from date -u at the moment of writing.
 
 - **00:16 UTC, 11 Dec (date -u):** critic on F-0033 abed241: not yet a pass. Fixes with the research lead: other agents' state text in investigation/data/corpus (STE rewrites), maestro now.md and restart.md content beyond counts (report.md:375-377, data/behaviour/README.md:9-12), committed __pycache__, a real vault id in global-ontology.md:40,48. For Dinis: behaviour/key.json and questions.md (maestro restart facts incl. an environment id and the account B revert ask) were public e4afe00 to abed241 and stay in history. Told cl-4.maestro.
