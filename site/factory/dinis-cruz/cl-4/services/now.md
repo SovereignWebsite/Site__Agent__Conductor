@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:16 UTC, 11 Dec (date -u):** checked with curl: F-0033 release 1.0 is already public as raw Markdown on Site__Agent__Researcher's Pages (https://sovereignwebsite.github.io/Site__Agent__Researcher/factory/dinis-cruz/cl-4/research-lead/release/f-0033/README.md and eight more, text/markdown, last-modified 00:14:02Z); folder URL 404. Published by the lead's own dev push, before critic and before Dinis's yes. Told cl-4.maestro (with URL and critic status) and asked the critic for any must-not-be-public finding first. Not taken down; Dinis's call.
+
 - **00:13 UTC, 11 Dec (date -u):** F-0033 words_2 recorded (Site__Factory a83b9f6). Research lead sent release 1.0: Site__Agent__Researcher dev abed241, release/f-0033/ (Markdown, needs OG and Twitter heads to be site pages). Sent to cl-4.services.critic as frozen head; lead asked not to push to the release folder meanwhile.
 
 - **00:11 UTC, 11 Dec (date -u):** cl-4.maestro relayed Dinis (about 00:10Z, its session): wrap F-0033 as a release and push it to the website; a newsroom article follows. Asked pipeline to add his words to F-0033's record. Plan: critic review of the research lead's release commit, then put that frozen commit to Dinis in this session; publish and move to delivered only on his yes here (relayed word not enough). gen/board.py hold stays.
