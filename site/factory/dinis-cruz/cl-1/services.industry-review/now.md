@@ -1,5 +1,8 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:40:44Z (gen 1)
+- JML joiner review: pass (Site__Agent__JML 4e82708). Title to 🟢. Decisions-first basis quote added to role.md (conductor's relay of Dinis, 7 Dec ~15:05 UTC).
+
 ## 2026-12-11T16:39:42Z (gen 1)
 - JML joiner review: conditions (Site__Agent__JML 5055449). Fixed here: IR2 every credential present named in setup.json credentials_used and role.md's R16 line (names from env | cut -d= -f1, never values); IR3 decisions-first in full in role.md; IR4 Key and Recycle headings in restart.md; IR6 basis.words quotes the part of Dinis's words relied on. IR5 kept as habit (times after the act from date -u). IR7 and IR8 wait on others; IR9 title to 🟢 when the review lands. Re-check asked.
 - Research: four fetch sub-agents gathering public sources (MFT vendors and breaches; consumer and E2EE; market size and regulation; AI and agentic flows). Market and regulation in: 14 sources; EUR-Lex and eCFR refused at a bot check (not got around).
