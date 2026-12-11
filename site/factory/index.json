@@ -230,6 +230,12 @@
           "path": "/factory/dinis-cruz/cl-1/services.refund-desk/agent.json"
         },
         {
+          "agent": "cl-1.services.industry-review@dinis",
+          "account": "cl-1",
+          "project": "F-0035 Industry review for investors, secure file transfer (maker, under cl-1.services.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/services.industry-review/agent.json"
+        },
+        {
           "agent": "cl-1.google.conductor@dinis",
           "account": "cl-1",
           "project": "Google platform cell: map and clean up the Google services (conductor)",

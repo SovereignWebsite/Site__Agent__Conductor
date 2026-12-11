@@ -1,0 +1,102 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.services.industry-review@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNCLv1tjfEi4hpoUh8",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.services.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
+  },
+  "started_at": "2026-12-11T16:32Z",
+  "basis": {
+    "words": "(F-0035 request.json words, verbatim there)",
+    "where": "Dinis Cruz in cl-1.maestro gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC), event 40893cc4-28ba-4a2b-94c2-be103967d72c; cl-1.decisions decided b) under the quote, Site__Agent__Decisions 191e813 (record 2026-12-11__f-0035-makers-and-critic.json)",
+    "when": "2026-12-11T16:28:34Z",
+    "note": "Dinis's words ask for a template, an example and a delivery on secure file transfer; they name neither this agent nor a home. The name, interim home and delivery repository come from cl-1.decisions decision b) and the conductor's start prompt (Site__Agent__Conductor bedc572)."
+  },
+  "lane": "F-0035 maker: industry review template and secure file transfer review; public sources only, each read, dated and quoted in sources.json; no contact with any person or company; the opinionated view stays a draft until Dinis signs it.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material, the start prompt included.",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/services.industry-review/",
+    "access": "push (session source)",
+    "interim": true,
+    "target": "a Site__Agent__<Type> home, or Site__Template__Industry-Review / AgileCell__Product__Industry-Review if the conductor says so (.agent-setup.md 1a)",
+    "key_commit": "42b85db",
+    "interim_record": "Site__Agent__Conductor bedc572 (start prompt naming this interim area)"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer",
+      "branch": "dev",
+      "role": "the delivery: template, review, sources.json, example site, replicate.md",
+      "access": "push (to attach once it exists)",
+      "push_needed": true,
+      "checked": null,
+      "key_commit": null
+    },
+    {
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "branch": "dev",
+      "role": "read: CLAUDE.md, requests/F-0035/, F-0003 and F-0011 as method",
+      "access": "read",
+      "push_needed": false,
+      "checked": "2026-12-11T16:33Z clone, origin and dev checked"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+      "branch": "dev",
+      "role": "read: the brief memos/2026-12-11__industry-review-secure-file-transfer.md",
+      "access": "read",
+      "push_needed": false,
+      "checked": "2026-12-11T16:33Z clone"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.services.industry-review.json",
+    "commit": "42b85db",
+    "fingerprint": "sha256:6fb9af395ba5b2c3",
+    "signing_fingerprint": "sha256:2421e2e4a8674481"
+  },
+  "title": "🟣 ▶️ 🔭 cl-1.services.industry-review@dinis (gen 1)",
+  "wake": "none of its own; woken by Dinis or messages",
+  "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). Standing condition 8.1: never create a private repository or make one private.",
+  "budget": {
+    "owner": "Dinis (account A limits)",
+    "paid_tools": "none; no paid tools or paid data",
+    "cost_line": "now.md, from get_session context_usage"
+  },
+  "recycle": {
+    "mark": 380000,
+    "recycle_by": 380000,
+    "handover_file": "site/factory/dinis-cruz/cl-1/services.industry-review/restart.md",
+    "successor_started_by": "cl-1.services.conductor@dinis (current generation)"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to Site__Agent__Conductor dev; the delivery repository once attached)"
+    ],
+    "not_used": [
+      "AWS",
+      "OpenRouter",
+      "Mistral",
+      "SG/Send",
+      "Google Drive",
+      "any paid data or tool"
+    ],
+    "secrets_incidents": []
+  },
+  "licence": {
+    "state": "round asked 2026-12-11T16:34Z",
+    "file": null,
+    "commit": null
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md",
+  "updated_at": "2026-12-11T16:34Z",
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+  "jml": {
+    "review": "asked 2026-12-11T16:34Z of cl-1.jml@dinis gen 4"
+  }
+}

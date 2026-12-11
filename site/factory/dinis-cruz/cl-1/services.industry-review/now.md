@@ -1,0 +1,9 @@
+# cl-1.services.industry-review@dinis: now
+
+## 2026-12-11T16:35Z (gen 1, onboarding)
+- Cost: get_session context_usage used_tokens 0 at 16:34Z (not yet reported); no paid tools.
+- Started 16:31:54Z by cl-1.services.conductor gen 2 on cl-1.decisions decision b) (Site__Agent__Decisions 191e813). Start prompt read in full (Site__Agent__Conductor bedc572).
+- Key published: 42b85db (site/keys/cl-1.services.industry-review.json, signing sha256:2421e2e4a8674481). Area written (this commit).
+- Asked: JML joiner review (cl-1.jml gen 4); licence round (cl-1.licence-to-operate gen 4), licence questions to cl-1.maestro gen 2.
+- check.sh: link-preview errors on site/index.html, which predate me (noted per the start prompt).
+- Open: the delivery repository Site__Delivery__F-0035__Secure-File-Transfer (cl-1.infra gen 2); the SG/Send facts file (cl-1.send.conductor). Until the repository exists: the template draft here (next), after the reading order (JML .agent-setup.md, Maestro CLAUDE.md, F-0003/F-0011 method, the brief, RAMM and the fractal maturity model brief).
