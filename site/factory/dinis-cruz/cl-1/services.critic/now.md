@@ -1,5 +1,8 @@
 # cl-1.services.critic@dinis: now
 
+## 2026-12-11T16:54:05Z (gen 1)
+- JML joiner review: pass (Site__Agent__JML c1f9ccb, message queued 16:53:55Z). Title to 🟢 (⏸️ waiting on the maker's revision). Licence round open with cl-1.licence-to-operate gen 4.
+
 ## 2026-12-11T16:52:51Z (gen 1)
 - JML joiner review: conditions (Site__Agent__JML f082468). CR1 (a1740d9 not in history) already fixed in 5ef1474; CR2 basis note added; CR3 memory line in full; CR4 times of the asks corrected, "asked" only after sending; CR5 started_at 16:44:49Z; CR6 harness token names added. CR7 waits on cl-1.infra; CR8 title at pass. Re-check asked.
 - Licence round opened by cl-1.licence-to-operate gen 4 (message queued 16:47:51Z); signer cl-1.maestro.

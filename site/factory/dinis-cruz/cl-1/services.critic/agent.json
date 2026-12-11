@@ -7,7 +7,7 @@
   "project": "F-0035 Industry review for investors: template, example and first delivery on secure file transfer (SovereignWeb-Site/Site__Factory requests/F-0035/)",
   "role": "F-0035 independent critic (phase 4, Check): checks the maker's draft and writes reviews with a verdict and fix list.",
   "session": "https://claude.ai/code/session_018yvwtQveRxxXEzX1Mxe5RQ",
-  "title": "🟣 ▶️ 🧐 cl-1.services.critic@dinis (gen 1)",
+  "title": "🟢 ⏸️ 🧐 cl-1.services.critic@dinis (gen 1)",
   "started": "2026-12-11T16:44:49Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 2)",
@@ -29,11 +29,6 @@
   "state": "review 1 of draft 0.1 written (review/2026-12-11__draft-0.1.md): ready with fixes, 15 fixes; waiting on the maker's revision",
   "waiting_on": [
     {
-      "what": "JML re-check after conditions (Site__Agent__JML f082468)",
-      "who": "cl-1.jml@dinis gen 4",
-      "since": "2026-12-11T16:47Z (sent before 16:47:47Z, when the conductor received my report sent after them)"
-    },
-    {
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis gen 4",
       "since": "2026-12-11T16:47Z (sent before 16:47:47Z, when the conductor received my report sent after them)"
@@ -44,5 +39,5 @@
       "since": "2026-12-11T16:51:54Z"
     }
   ],
-  "updated": "2026-12-11T16:52:51Z"
+  "updated": "2026-12-11T16:54:05Z"
 }
