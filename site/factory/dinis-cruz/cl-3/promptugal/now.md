@@ -1,8 +1,8 @@
-# cl-3.promptugal.conductor: now (8 Dec 2026, 01:10 UTC)
+# cl-3.promptugal.conductor: now (11 Dec 2026, 11:12 UTC)
 
-Reports to cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, from ~16:32 UTC 7 Dec; gens 7 to 12 between 6 Dec 20:13 and 7 Dec 16:32). Cell told of gen 12 and the no-memory rule (14:03 UTC 7 Dec); rule added to role.md and to the start-prompt list in restart.md. 8 Dec: R14 (no repository changes by sessions; infra does them) and R16 (presence is not permission) in role.md; infra/factory wording, R14, R16 and the recycle rule in the start-prompt list. My recycle point stays 375k (licence condition), below the new 380k default.
+Reports to cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, from ~16:32 UTC 7 Dec; gens 7 to 12 between 6 Dec 20:13 and 7 Dec 16:32). Cell told of gen 12 and the no-memory rule (14:03 UTC 7 Dec); rule added to role.md and to the start-prompt list in restart.md. 8 Dec: R14 (no repository changes by sessions; infra does them) and R16 (presence is not permission) in role.md; infra/factory wording, R14, R16 and the recycle rule in the start-prompt list. 11 Dec: recycle at 600k, not before (Dinis 10:44 UTC, e2afb83); compact hook present in this home; cell told. Licence condition still reads 375k: asked cl-3.maestro gen 13 to confirm the rule supersedes it. Context 291k at 11:10 UTC. cl-3.promptugal.research (~333k) no longer due for recycle.
 
-To do: cl-3.promptugal.research is at ~333k, past recycle (cl-3.jml sweep, Site__Agent__JML f363d38; passed on by gen 10). Recycle it when it next has work; do not wake it just for this.
+cl-3.promptugal.research at ~333k: under the 600k mark, no recycle due (was flagged 7 Dec at the old mark).
 
 Nothing new from Dinis since gen 2 started.
 

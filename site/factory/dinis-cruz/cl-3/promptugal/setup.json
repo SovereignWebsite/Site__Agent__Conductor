@@ -81,7 +81,7 @@
   },
   "channel": "site/factory/dinis-cruz/cl-3/promptugal/twins/cl-6.editor/ (inbox.md, outbox.md, state.md)",
   "wake": "none of its own; woken by messages from cl-3.maestro or by Dinis",
-  "recycle_at_tokens": 375000,
+  "recycle_at_tokens": 600000,
   "budget": {
     "owner": "Dinis (account C weekly limit; cl-3.maestro reports the account's room)",
     "paid_tools": "none; no paid runs, new sessions or outreach without Dinis's yes in this session",
@@ -112,12 +112,13 @@
   "started_at": "2026-12-06T19:34Z (gen 2; gen 1 started 2026-12-06T11:47Z)",
   "title": "<health> <activity> 🧭 cl-3.promptugal.conductor@dinis (gen 2); health 🟣 until gen 2 licence is issued, then 🟢",
   "recycle": {
-    "mark": 375000,
-    "recycle_by": 375000,
+    "mark": 600000,
+    "recycle_by": 600000,
     "handover_file": "restart.md",
-    "successor_started_by": "cl-3.maestro@dinis"
+    "successor_started_by": "cl-3.maestro@dinis",
+    "basis": "Dinis 11 Dec 10:44 UTC, Site__Agent__Maestro CLAUDE.md e2afb83 (supersedes 375k/380k); compact hook present in this home (.claude/settings.json, tools/after-compact.sh). Licence gen 2 condition still says 375k: asked cl-3.maestro gen 13 to confirm it is superseded."
   },
-  "updated_at": "2026-12-07T16:33Z",
+  "updated_at": "2026-12-11T11:12Z",
   "credentials_used": {
     "used": [
       "cl-3.promptugal.conductor session signing key (gen 2; private half stays in the session, public half in site/keys)",
