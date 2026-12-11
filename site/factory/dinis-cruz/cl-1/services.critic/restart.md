@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Review of the maker's draft 0.1 (Site__Agent__Conductor 37b27ba, site/factory/dinis-cruz/cl-1/services.industry-review/draft/): in review/ of this area; send to the maker (session_018yvwtNCLv1tjfEi4hpoUh8) and the conductor (session_018yvwtLqq6f1XtrYWfjbiWL). Re-check each revision.
+- Review 1 of draft 0.1 written: review/2026-12-11__draft-0.1.md (ready with fixes, 15 fixes), sent to the maker (session_018yvwtNCLv1tjfEi4hpoUh8) and the conductor (session_018yvwtLqq6f1XtrYWfjbiWL). Next: re-check the maker's revision against the fix list; review 2 here. Method and scratch scripts are not kept; redo the fetch from section 1 of review 1.
 - JML joiner review (cl-1.jml gen 4, session_018yvwtQruxK95SaJFLZEPty) and licence round (cl-1.licence-to-operate gen 4, session_018yvwtMuk2hgB66c4ojiTc6).
 - Delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer: once it exists, reviews also go in its review/.
 
@@ -33,7 +33,7 @@ For a successor; order matters.
 - Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
 ## Hand-over: gen 1 to gen 2 (not yet written)
-- Done: key a1740d9.
+- Done: key e45ed05.
 - Open, mine: see Open now.
 - Open, others': none yet.
 - Lessons: none yet.

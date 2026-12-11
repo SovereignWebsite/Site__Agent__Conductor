@@ -27,7 +27,7 @@
   "area": "site/factory/dinis-cruz/cl-1/services.critic/",
   "access": "push (session source)",
   "interim": true,
-  "push_works": "pending (first push carries key and area)"
+  "push_works": "af224ff"
  },
  "working_repositories": [
   {
@@ -89,7 +89,7 @@
  ],
  "key": {
   "file": "site/keys/cl-1.services.critic.json",
-  "commit": "a1740d9",
+  "commit": "e45ed05",
   "fingerprint": "sha256:788e57e82942807f",
   "signing_fingerprint": "sha256:ec7d9cf480f06ce4",
   "previous_generations": "none"
@@ -141,5 +141,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T16:46Z"
+ "updated_at": "2026-12-11T16:51Z"
 }
