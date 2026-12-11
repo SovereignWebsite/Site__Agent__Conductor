@@ -20,6 +20,18 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 **To pass with the next real message to cl-3.services.video, cl-3.suno, cl-3.elevenlabs:** Licence to Operate publishing steps (.agent-setup.md 5b.3, from cl-3.maestro gen 12 at 15:05Z); "factory" means the services factory only, the old Factory is infra (Site__Agent__Maestro 906c761, relayed by cl-3.maestro gen 13 at 19:07Z). Also R14 (no session touches repositories), R16 (presence is not permission) and the recycle rule (Maestro CLAUDE.md, relayed by cl-3.maestro gen 13 at 01:07Z 8 Dec). Renderer v2 (Site__Agent__Licence-to-Operate 943cbfa, be1986c) needs --state issued (or the ledger state) when re-rendering (01:09Z).
 
+## Dinis's answers, ~00:23 UTC 11 Dec (this session)
+- "Yes, start video Gen 2.": started cl-3.services.video gen 2, https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t (00:24Z); gen 1 told to stop.
+- "The video is called Suno Paddle Video.": delivery repository for cl-3.services.video-analysis passed to infra via cl-3.maestro gen 13 (00:25Z), F number from cl-4 pending.
+- Site__Factory: "No, you can't attach to the site factory because that can only be done by the infrastructure." Closed as not this conductor's.
+- Site__Agent__Studio attaches only to the studio agent (rule in role.md); cl-3.suno and cl-3.elevenlabs told to drop the Studio attach (00:26Z).
+- "Yes, you can get License to Operate song.": passed to cl-3.suno (10 credits, at most 20).
+- ElevenLabs music: "Yes, for 11 Lab music, we need to look at it." Not a yes to generate; no takes yet.
+- "yes, we need the site agents 11 Labs and the services cell. Correct.": Site__Agent__ElevenLabs and a services cell repository passed to infra via cl-3.maestro gen 13 (R14).
+- Source recordings: "I'll give the SG send token, or I'll try to upload directly, but if not, I'll give the token." Website: "the website should play the film is the one for the delivery. But never from GitHub, always from the vault." Both in video gen 2's start prompt.
+- Did not understand question 6 (who takes the emoji time-lapse music job): to re-ask plainly.
+- cl-3.elevenlabs gen 1 at ~319k (get_session 00:25Z): recycle at 380k, told.
+
 ## Agents
 - cl-3.services.video-analysis@dinis gen 1, https://claude.ai/code/session_01Kw9UwFDxAfbPwxyYLHkbpq: started 00:14Z 11 Dec by cl-3.services.video on Dinis's words in video's session ("So can you create the agent, and then I'll upload the video to it, so then they can start working on that and the explanation"); delivery: Dinis's Suno-made video, a how-it-was-made website, a public vault, an analysis of Suno's gaps. Rules and licence steps sent 00:17Z; taken as this conductor's child at cl-3.maestro gen 13's ask (00:16Z), which keeps the running list; licence round owned here, reviewers asked of the maestro 00:18Z. F number asked of cl-4.services.conductor via cl-3.maestro gen 13 (00:19Z); delivery repository waits on Dinis's yes and the video's name, then infra creates it (R14).
 - cl-3.services.video gen 1: ~360k, past recycle (hand-over Site__Agent__Studio c796590); gen 2 put to Dinis 00:17Z 11 Dec (cl-3.maestro gen 13 asked for it too, 00:16Z; still needs Dinis's yes in this session).

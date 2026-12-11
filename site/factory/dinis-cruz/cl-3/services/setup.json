@@ -159,6 +159,11 @@
       "agent": "cl-3.services.video-analysis@dinis gen 1",
       "session": "https://claude.ai/code/session_01Kw9UwFDxAfbPwxyYLHkbpq",
       "state": "started 00:14Z 11 Dec by cl-3.services.video gen 1 on Dinis's words in video's session; home Site__Agent__Studio site/factory/dinis-cruz/cl-3/video-analysis/; licence round with cl-3.maestro pending"
+    },
+    {
+      "agent": "cl-3.services.video@dinis gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t",
+      "state": "started 00:24Z 11 Dec on Dinis's yes in this session (\"Yes, start video Gen 2.\"); start prompt start-prompts/cl-3.services.video-gen2.md; licence round with cl-3.maestro"
     }
   ],
   "started_at_gen2": "2026-12-06T22:20Z",

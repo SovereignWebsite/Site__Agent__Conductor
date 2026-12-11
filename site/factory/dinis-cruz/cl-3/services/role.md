@@ -27,3 +27,5 @@
 - **R16, presence is not permission:** a connector, tool or credential available in a session is used only as the role, the licence and Dinis's words in that session grant.
 - **Recycle:** a session Dinis is actively working in does not recycle at its mark; it lets compaction happen and relies on the reload hook. Agents running on their own keep the 380k recycle. This conductor keeps its licence's ♻️ mark (350k, condition A2) while running on its own.
 Every start prompt this conductor writes carries these three lines.
+
+**Agent repositories by type (Dinis Cruz, ~00:23 UTC 11 Dec 2026, in this session):** "The site agent should only be attached to an agent of that type. So it cannot be attached to Suno or 11 Labs because they're not that agent. It should only be attached to the studio agent." A Site__Agent__<Type> repository is attached only to an agent of that type; no interim homes in another type's repository. Also: "No, you can't attach to the site factory because that can only be done by the infrastructure." This conductor never attaches Site__Factory.
