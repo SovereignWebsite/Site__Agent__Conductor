@@ -72,6 +72,14 @@
       "critic": "cl-1.services.critic gen 1",
       "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs",
       "review": "critic review 3 (de098b4): ready for Dinis on the analysis"
+    },
+    {
+      "id": "F-0036",
+      "title": "Predictions 2027 delivery",
+      "phase": "1 Asked",
+      "filed": "Site__Factory 39317fd",
+      "maker": "cl-1.newsroom.predictions-2027 gen 1 (not my child; started by writer-15)",
+      "blocked_on": "delivery repository from cl-1.infra"
     }
   ],
   "team": [
@@ -148,9 +156,14 @@
       "what": "F-0035: Dinis reads the analysis and signs or amends the opinionated view",
       "who": "Dinis via cl-1.decisions",
       "since": "2026-12-11T16:57Z"
+    },
+    {
+      "what": "F-0036 delivery repository SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027",
+      "who": "cl-1.infra@dinis gen 2",
+      "since": "2026-12-11T20:58Z"
     }
   ],
-  "updated": "2026-12-11T16:57Z",
+  "updated": "2026-12-11T20:58Z",
   "previous_generations": [
     {
       "generation": 1,
