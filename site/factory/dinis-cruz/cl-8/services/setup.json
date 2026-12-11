@@ -57,7 +57,7 @@
     "state": "asked 19:04Z; issuer waits for cl-8.maestro to list me, then asks cl-8.jml gen 4, cl-8.security gen 6, cl-8.accountant gen 3 and ABP (via cl-8.maestro to cl-3.abp)",
     "trailer": "Licence: trailer on my commits once issued"
   },
-  "updated_at": "2026-12-10T19:10Z",
+  "updated_at": "2026-12-11T14:39Z",
   "schema": "agent.setup/1",
   "budget": {
     "model": "read from get_session (configured_model) of this session; never written here",
@@ -68,13 +68,11 @@
     "wake": "messages only (send_message from my parent, cell agents, reviewers, or Dinis in this session); no scheduled tasks; batch work per wake (a cold wake costs about 1.7 USD, accountant gen 3)",
     "paid_tools": "none used by me. Paid tools in my cell (OpenRouter images, Suno, Higgsfield/ElevenLabs, book orders) run only on a quote and Dinis's yes or a signed record, by the agent that owns the tool",
     "usage": {
-      "at": "2026-12-10T19:08Z",
+      "at": "2026-12-11T14:38Z",
       "source": "get_session of this session",
-      "cost_usd": 3.68,
-      "context_tokens": 209148,
-      "output_tokens": 30387,
-      "cache_read_tokens": 7788929,
-      "note": "my 19:05Z line said 0: get_session had not yet reported usage then; corrected"
+      "cost_usd": 14.96,
+      "context_tokens": 302521,
+      "output_tokens": 65164
     }
   },
   "repositories_by_kind": {
@@ -146,7 +144,12 @@
   "secrets_incidents": [],
   "secrets_note": "None in gen 5. My signing key's private half is in ~/.sw-secret and ~/.sg-send (mode 600), never printed, read or committed.",
   "lane_confirmation_R1": {
-    "state": "not yet: needs Dinis's one-sentence yes to this lane, typed in this session"
+    "state": "confirmed",
+    "words": "yes, I confirm your lane",
+    "who": "Dinis Cruz, typed in this session",
+    "event": "a3a92cd6-1b1e-478d-abf3-35b621b653a8",
+    "at": "2026-12-11T14:38:11Z",
+    "lane": "cl-8's services deliveries led by this cell: F-0001 to F-0005 and F-0011 to F-0015, and their leads; Site__Factory and its board are cl-4's"
   },
   "key": {
     "file": "site/keys/cl-8.services.conductor-5.json",

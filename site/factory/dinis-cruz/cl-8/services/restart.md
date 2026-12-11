@@ -4,7 +4,7 @@
 - Session: https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh, cl-8.services.conductor@dinis gen 5, since 18:59Z 10 Dec. Parent: cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA, key Site__Agent__Maestro 5dc21ee; gen 14 archived ~22:22Z 10 Dec). Licence questions go to it.
 - Key: site/keys/cl-8.services.conductor-5.json, 7645f83, signing sha256:555876ae4b8ff47d, vouched by gen 4 (5bf4051).
 - Recycle: 600k, not before (Dinis 11 Dec, Maestro CLAUDE.md e2afb83) (♻️, hand-over here); compact hook in this repository (.claude/settings.json, tools/after-compact.sh); not while Dinis is actively working here. If compacted anyway, reload CLAUDE.md, this block, setup.json, now.md from the top and agent.json cell; re-check context with get_session.
-- Open: licence conditions (JML J1 to J4, security 1 and 2, accountant 1 to 3); R1, Dinis's yes to my lane in this session; cl-4 split (maestro's outbox to cl-4.maestro); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open for Dinis's F-0011 answers.
+- Open: licence conditions (JML J1 to J4, security 1 and 2, accountant 1 to 3); cl-4 split (maestro's outbox to cl-4.maestro); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open for Dinis's F-0011 answers.
 
 
 **Contact address (Dinis, 5 Dec ~11:48Z, in cl-8.sites.conductor's session; Site__Agent__Maestro CLAUDE.md dc16661):** every public contact link or call to action on any site or deliverable uses agent@riskmandate.ai, labelled "Contact us" for now; it is the only address monitored and wired.
