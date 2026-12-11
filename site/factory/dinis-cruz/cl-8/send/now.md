@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:45Z: debrief draft 4
+- Security: draft 3 disclosure pass (no lines to change). Late notes on draft 2 applied: architect headline "proposed", designer screens "specify", synthetic phone timing, pace line, Dinis's asks moved to slide 2. qa asked to re-check live.
+
+## 2026-12-11 11:35Z: debrief draft 3
+- Members' checks on draft 1: security disclosure pass (softening applied); qa axe-core 0 violations, fixes applied (Contact us link text, tagged PDF); designer phone tables and layout fixes; synthetic names line, why idle, why secrets first, glossary, H1 journey slide; architect and dev precision fixes (integrity wording, in-memory API matched by reading code). 19 slides.
+
 ## 2026-12-11 11:20Z: debrief draft 2
 - All six members sent their slides (produced, now, next); designer's layout notes applied (sentence titles, same three parts per role slide, commit ids small at the foot, larger print text). 17 slides, PDF regenerated. Security's disclosure read and qa's accessibility check asked on this version.
 
