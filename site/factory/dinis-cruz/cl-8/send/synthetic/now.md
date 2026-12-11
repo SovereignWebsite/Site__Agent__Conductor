@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11T11:03Z
+- Debrief deck (conductor gen 5, Dinis's ask): slide sent by message; walked draft 1 (dev 90ad686) as a first-time reader and sent seven notes (names, idle reason, why secrets first, jargon, test counts, a user-flow picture, plain question ids).
+
 ## 2026-12-11T10:46Z
 - Recycle line set to 600k in role.md, restart.md and agent.json (conductor gen 5's message; rule read at source, Maestro e2afb83).
 - Still waiting: attach of Site__Agent__Synthetic-Users (needs Dinis in this session). S-7, S-12 in review.
