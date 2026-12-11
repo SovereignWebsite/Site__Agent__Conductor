@@ -39,6 +39,13 @@
       "role": "the cell's developer (Google and its APIs); home Site__Agent__Dev cl-1/google-dev/",
       "started_by": "cl-1.maestro gen 2 on Dinis's word ~14:29 UTC (relayed)",
       "state": "onboarding; first task suggested: PoC client library, charter steps 1 to 3"
+    },
+    {
+      "agent": "cl-1.security.semgrep@dinis",
+      "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+      "role": "joins the cell to use its code as a security case study",
+      "basis": "Dinis's ask, relayed by cl-1.maestro gen 2 at 14:30Z",
+      "state": "to introduce itself"
     }
   ],
   "state": "set up; map, backlog and charter draft pushed",
@@ -57,6 +64,11 @@
       "what": "three repositories (AgileCell__Platform__Google, Site__Tool__Google__Appdata, Site__Tool__Google__Contacts), IaC commit",
       "who": "cl-1.infra@dinis gen 2",
       "since": "2026-12-11T14:27Z"
+    },
+    {
+      "what": "backlog 5: cl-2, b and cl-3 maestros confirm the stale tool-site keepers are stopped",
+      "who": "cl-1.maestro gen 2 (relaying)",
+      "since": "2026-12-11T14:30Z"
     }
   ],
   "updated": "2026-12-11T14:30Z"
