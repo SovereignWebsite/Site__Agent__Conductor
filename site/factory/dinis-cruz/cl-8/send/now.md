@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:20Z: debrief draft 2
+- All six members sent their slides (produced, now, next); designer's layout notes applied (sentence titles, same three parts per role slide, commit ids small at the foot, larger print text). 17 slides, PDF regenerated. Security's disclosure read and qa's accessibility check asked on this version.
+
 ## 2026-12-11 11:05Z: debrief deck, draft 1
 - Dinis (in this session, 11 Dec): licence review status, and a debrief presentation with the team, on this site and as PDF. Draft 1 at debrief/ (index.html, debrief.pdf, 12 slides). Asked all six members for their slide notes and for checks (security: disclosure read; qa: contact and accessibility; synthetic: first-time read; designer: layout). Draft 2 folds them in.
 - Licence (ledger 6fc5feb): accountant pass, JML pass (J1, J2 non-blocking), security pass (9526feb), ABP SND1 fixed fcb1211 awaiting re-check, R1 asked of Dinis here.

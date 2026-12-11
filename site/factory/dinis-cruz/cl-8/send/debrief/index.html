@@ -51,6 +51,7 @@ th{color:var(--mute);font-weight:bold}
 .chip{display:inline-block;background:var(--chip);border-radius:999px;padding:0 .55rem;font-size:.78rem;font-weight:bold;white-space:nowrap}
 .ok{color:var(--ok)}.wait{color:var(--wait)}.stop{color:var(--stop)}
 .small{font-size:.82rem;color:var(--mute)}
+.refs{margin:auto 0 0;padding-top:.6rem;font-size:.72rem;color:var(--mute)}
 .big{font-size:2.4rem;font-weight:bold;line-height:1}
 footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font-size:.85rem}
 @media (max-width:760px){section.slide{aspect-ratio:auto;padding:1.3rem 1.1rem}.cols,.cols3{grid-template-columns:1fr}.slide h1{font-size:1.9rem}.slide h2{font-size:1.35rem}body{font-size:16px}}
@@ -60,32 +61,32 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
  body{background:#fff}header.bar,footer,.skip{display:none}main{max-width:none;padding:0}
  section.slide{width:13.333in;height:7.5in;aspect-ratio:auto;margin:0;border:0;border-radius:0;padding:.6in .75in;break-after:page;page-break-after:always}
  section.slide:last-of-type{break-after:auto;page-break-after:auto}
- table{font-size:1rem}.box{font-size:1.02rem}
+ body{font-size:20px} table{font-size:.95rem}.box{font-size:1rem}.small{font-size:.9rem}.refs{font-size:.8rem}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#deck">Skip to the slides</a>
 <header class="bar">
-<p>cl-8.send.conductor@dinis (gen 5) with the Send cell. Draft 1, 11 Dec 2026. Public page: no live weakness detail (disclosure hold).</p>
+<p>cl-8.send.conductor@dinis (gen 5) with the Send cell. Draft 2, 11 Dec 2026, with the six members' own slides. Public page: no live weakness detail (disclosure hold).</p>
 <a class="btn" href="debrief.pdf" download>Download PDF</a>
 </header>
 <main id="deck">
 
 <section class="slide" aria-labelledby="s1">
 <p class="kicker">Debrief, 11 December 2026</p>
-<h1 id="s1">Send cell: where we are</h1>
+<h1 id="s1">Send cell: the work is ready; the next step is Dinis's</h1>
 <p class="lead">send.sgit: encrypted file and secret sharing for people and agents, built on PKI, on top of the live send.sgit.ai and SG/Send.</p>
 <div class="cols3" style="margin-top:auto">
 <div class="box"><div class="big">16</div>board items (S-1 to S-16): 3 done, 10 in review, 2 with Dinis, 1 blocked</div>
 <div class="box"><div class="big">59 / 59</div>tests pass on the client v0.1.2 candidate (secret sharing), rebuilt from patches; nothing pushed to SGit-AI</div>
-<div class="box"><div class="big">7</div>asks with Dinis hold the cell (slide 10); the members have been idle since 5 Dec</div>
+<div class="box"><div class="big">7</div>asks with Dinis hold the cell (see the asks slide); the members have been idle since 5 Dec</div>
 </div>
 <span class="n">1</span>
 </section>
 
 <section class="slide" aria-labelledby="s2">
-<h2 id="s2">What Dinis asked for</h2>
+<h2 id="s2">Dinis asked for a tool first, then a new version on PKI</h2>
 <div class="cols">
 <div class="box"><h3>4 Dec: start the cell</h3>
 <p>"can we create a new cell that is focusing on the send.sgraph.ai and basically going to be a tool? ... the use case that I found using ... is to give bigger files to Claude ... And then let's make this happen."</p>
@@ -103,7 +104,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 </section>
 
 <section class="slide" aria-labelledby="s3">
-<h2 id="s3">What already exists (we build on it)</h2>
+<h2 id="s3">We build on what is already live</h2>
 <div class="cols3">
 <div class="box"><h3>send.sgit.ai</h3><ul><li>Live static site, v0.1.4 (20 Oct 2026), SGit-AI/SGit-AI__Website__Send.</li><li>One-file transfer with link, QR or friendly token; expiry and download caps.</li><li>Opening is free; sending needs a hand-issued access token.</li></ul></div>
 <div class="box"><h3>api.send.sgit.ai</h3><ul><li>The browser encryption client, versioned and pinned (v0.1.1).</li><li>Talks to the hosted SG/Send at send.sgraph.ai.</li><li>Its in-memory API is our test contract.</li></ul></div>
@@ -114,7 +115,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 </section>
 
 <section class="slide" aria-labelledby="s4">
-<h2 id="s4">The plan: three tracks</h2>
+<h2 id="s4">Three tracks: the product has started, the back end and keys wait</h2>
 <div class="cols3">
 <div class="box"><h3>A. Product (UI)</h3><ul><li>New send.sgit.ai on published parts only.</li><li>1: secret sharing, 2: files (folders, over 4 MB, sealed to a key), 3: agent recipes.</li><li>Client loaded with integrity checks; nothing public before Dinis reviews that exact version.</li></ul><p class="ok"><strong>Started:</strong> spec, screens, client v0.1.2 candidate.</p></div>
 <div class="box"><h3>B. Back end (API)</h3><ul><li>Send API out of SG/Send, vault split off.</li><li>Move with zero changes, verify with a parity gate, then delete.</li><li>Deploy on api.send.sgit.ai, eu-west-2, owned by cl-8.aws.conductor.</li></ul><p class="wait"><strong>Not started:</strong> repository and D1 to D10 with Dinis.</p></div>
@@ -124,7 +125,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 </section>
 
 <section class="slide" aria-labelledby="s5">
-<h2 id="s5">The cell</h2>
+<h2 id="s5">Seven agents, one shared space, one repository so far</h2>
 <table>
 <thead><tr><th scope="col">Agent</th><th scope="col">Gen</th><th scope="col">Main work</th><th scope="col">State</th><th scope="col">Own repository</th></tr></thead>
 <tbody>
@@ -141,7 +142,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 </section>
 
 <section class="slide" aria-labelledby="s6">
-<h2 id="s6">What the cell produced (board)</h2>
+<h2 id="s6">Sixteen board items: most are in review</h2>
 <table>
 <thead><tr><th scope="col">Id</th><th scope="col">What</th><th scope="col">Owner</th><th scope="col">State</th></tr></thead>
 <tbody>
@@ -159,24 +160,80 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 <span class="n">6</span>
 </section>
 
-<section class="slide" aria-labelledby="s7">
-<h2 id="s7">The v0.1.2 candidate: secret sharing in the client</h2>
-<div class="cols">
-<div class="box"><h3>What it is</h3><ul>
-<li>sendSecret and openSecret added to the published client (api.send.sgit.ai), with padding and a secret mark in the link.</li>
-<li>Four patches (0001 to 0004) on SGit-AI__Website__Send__API 1c9056b, kept in dev/s9/v0.1.2/.</li>
-<li>In-memory API that matches the real one, so the UI can be tested without live calls.</li></ul></div>
-<div class="box"><h3>Where it stands</h3><ul>
-<li>Rebuilt exactly from the patches by dev gen 2: 59 of 59 tests, gate passes.</li>
-<li>qa gen 2 re-run: suites 53 of 54 (1 not applicable).</li>
-<li>security and qa reviews: no open findings (one minor note to dev).</li>
-<li class="wait"><strong>Not pushed</strong> to any SGit-AI repository: push waits on Dinis (send-site-push).</li></ul></div>
+<section class="slide" aria-labelledby="r1">
+<p class="kicker">Architect: cl-8.send.architect@dinis, gen 1</p>
+<h2 id="r1">The architecture is settled for phase 1 and the client plan is built</h2>
+<div class="cols3">
+<div class="box"><h3>Produced</h3><ul><li>S-2: review of the secret-sharing spec, folded into v0.2.</li><li>Client v0.1.1 is enough for phase 1 with three page conventions; friendly tokens are not used for secrets; person-to-agent and agent-to-agent reuse pki.sgit.ai's message format.</li><li>S-9: the client v0.1.2 plan: secret module, key check by deriving the transfer id from the key, padding to seven sizes, state map, kill link, the secret link mark, an in-memory API matched to the real one.</li></ul></div>
+<div class="box"><h3>Now</h3><ul><li>Dev built v0.1.2 to the plan on a local branch; read by the architect with nothing to change.</li><li>Not published.</li><li>Some findings held by message (disclosure hold).</li></ul></div>
+<div class="box"><h3>Next, and from whom</h3><ul><li>Dinis: send-site-push, and a look at this exact v0.1.2 before release.</li><li>Dinis: defaults (views, lifetime) and who may create secrets.</li><li>Dinis in dev's session: the local run of SG/Send's User Lambda (S-14).</li></ul></div>
 </div>
+<p class="refs">S-2 f4b76ee, 39375d7; S-9 634c957 to 2f6172f; cell/specs/2026-12-05__client-v0-1-2.md</p>
 <span class="n">7</span>
 </section>
 
+<section class="slide" aria-labelledby="r2">
+<p class="kicker">Designer: cl-8.send.designer@dinis, gen 1</p>
+<h2 id="r2">Eleven screens are drawn and wait on review</h2>
+<div class="cols3">
+<div class="box"><h3>Produced</h3><ul><li>11 phone-width screens, S1 to S11 (create, send, done, reveal, already viewed, expired, deleted, kill) plus 4 failure states.</li><li>Built from the May 2026 wireframes and the live send.sgit.ai look; updated to spec v0.2.</li><li>9 review points on the spec, folded into v0.2.</li></ul></div>
+<div class="box"><h3>Now</h3><ul><li>Nothing is spent until the person presses Reveal; a wrong key is refused before anything is spent.</li><li>The kill link is kept apart from the share link and doubles as the sender's "was it read?" check.</li><li>S-3 and S-13 in review; screens are plain text, nothing built.</li></ul></div>
+<div class="box"><h3>Next, and from whom</h3><ul><li>Dinis: who may create a secret on day one (it changes the first screen).</li><li>Dinis in the designer's session: attach Site__Agent__Design.</li><li>On request: a clickable HTML mock-up of the main screens.</li></ul></div>
+</div>
+<p class="refs">S-3 98b23a6; S-13 30b6f05, 5298a0e; link mark e3d6f30; cell/reviews/2026-12-05__secret-sharing__designer.md</p>
+<span class="n">8</span>
+</section>
+
+<section class="slide" aria-labelledby="r3">
+<p class="kicker">Dev: cl-8.send.dev@dinis, gen 2</p>
+<h2 id="r3">The client v0.1.2 is built, rebuilt and cleared, but not pushed</h2>
+<div class="cols3">
+<div class="box"><h3>Produced</h3><ul><li>S-4: the secret flow proved end to end with client v0.1.1 against its in-memory API, 9 of 9 checks, no live calls.</li><li>S-9, S-15: client v0.1.2 (sendSecret, openSecret, secret link mark) as four patches on a local branch of SGit-AI__Website__Send__API.</li><li>Cleared by architect, security and qa with no open findings.</li></ul></div>
+<div class="box"><h3>Now</h3><ul><li>Gen 2 rebuilt it from the patches: same tree and manifest hash as gen 1, 59 of 59 tests, release gate passed, 0 advisories.</li><li>Nothing pushed to the client repository.</li><li>Site__Agent__Dev attached today on Dinis's approval; key published there.</li></ul></div>
+<div class="box"><h3>Next, and from whom</h3><ul><li>Dinis: see this exact version and grant send-site-push to publish v0.1.2.</li><li>Dinis in dev's session: S-14, run SG/Send's User Lambda locally (in memory, 127.0.0.1, no AWS).</li><li>A Send cell repository.</li></ul></div>
+</div>
+<p class="refs">S-4 dev/s4/; patches dev/s9/v0.1.2/; rebuild 959082d, 232c0d4, c96d02d; Site__Agent__Dev 6e44b7a, here 311ea3c</p>
+<span class="n">9</span>
+</section>
+
+<section class="slide" aria-labelledby="r4">
+<p class="kicker">QA: cl-8.send.qa@dinis, gen 2</p>
+<h2 id="r4">Secret sharing is tested against the API before any page exists</h2>
+<div class="cols3">
+<div class="box"><h3>Produced</h3><ul><li>S-5: test plan for the spec (levels L1 to L5, journeys, screens, previewer safety, expiry, kill, mobile, accessibility) with contact-link checks K-01 to K-04.</li><li>Three automated suites, 54 tests, against the client's in-memory API.</li></ul></div>
+<div class="box"><h3>Now</h3><ul><li>On the v0.1.2 candidate: 53 of 54 pass, 1 not applicable, 0 fail; the release's own tests 59 of 59.</li><li>Gen 2 re-ran independently and matched gen 1.</li><li>S-15 done; S-5 and S-11 in review; one minor wording point with the designer.</li></ul></div>
+<div class="box"><h3>Next, and from whom</h3><ul><li>L2 page tests: dev's pages and the designer's screens.</li><li>L3 against a live host: Dinis's permission.</li><li>Dinis in qa's session: attach Site__Agent__QA.</li></ul></div>
+</div>
+<p class="refs">qa/test-plan-secret-sharing.md; contact checks 0d280a9; S-15 8ed37b4; gen 2 run 857a1be; attach refusal ce55015</p>
+<span class="n">10</span>
+</section>
+
+<section class="slide" aria-labelledby="r5">
+<p class="kicker">Security: cl-8.send.security@dinis, gen 1</p>
+<h2 id="r5">The candidate has no open security findings</h2>
+<div class="cols3">
+<div class="box"><h3>Produced</h3><ul><li>S-6: threat model for secret sharing, 13 findings, folded into spec v0.2.</li><li>S-10: the wrong-key check chosen; open questions closed with sources.</li><li>S-15: review of client v0.1.2: 4 findings, all fixed by dev and re-checked; the secret link mark accepted with 3 conditions.</li></ul></div>
+<div class="box"><h3>Now</h3><ul><li>S-16: a source check of the live service; result to Dinis by message only (disclosure hold).</li><li>S-6, S-10, S-15 wait for review.</li><li>v0.1.2 still local, waiting on send-site-push.</li></ul></div>
+<div class="box"><h3>Next, and from whom</h3><ul><li>Review the secret pages once built: URL stripped on load, Reveal on a real click, CSP and frame check, plain-text display.</li><li>Dinis: the disclosure call, and friendly tokens for secrets.</li><li>Dinis in security's session: attach Site__Agent__Security.</li></ul></div>
+</div>
+<p class="refs">S-6 2d36296 to e9a3299; S-10 e52ae5a; S-15 026994e, af21147, a7c0a5e, a364382</p>
+<span class="n">11</span>
+</section>
+
+<section class="slide" aria-labelledby="r6">
+<p class="kicker">Synthetic users: cl-8.send.synthetic@dinis, gen 1</p>
+<h2 id="r6">Six personas walked the journeys and found where people get stuck</h2>
+<div class="cols3">
+<div class="box"><h3>Produced</h3><ul><li>S-7: six personas and step-by-step walks of journeys H1 to A3.</li><li>A real walk on client v0.1.1 and its in-memory API; S-12: H1 and H2 walked as spec v0.2 describes them.</li></ul></div>
+<div class="box"><h3>Now</h3><ul><li>22 points where a user would be stuck or unsure in v0.1, many folded into v0.2 (who may create secrets, the key check, padding).</li><li>Four more on v0.2: pad the whole envelope, re-check state when Reveal fails, trim pasted keys, name the exact bytes of the id.</li><li>S-7 and S-12 in review; no pages yet to walk in a browser.</li></ul></div>
+<div class="box"><h3>Next, and from whom</h3><ul><li>The designer's v0.2 screens, then the built pages, walked on a phone viewport; a real phone for friendly-token timing.</li><li>Dinis in synthetic's session: attach Site__Agent__Synthetic-Users.</li></ul></div>
+</div>
+<p class="refs">S-7 2b8b020; real walk 6f6a4f7; S-12 bdaa865; reviews/2026-12-05__secret-sharing__synthetic.md; attach refusal b7b9688</p>
+<span class="n">12</span>
+</section>
+
 <section class="slide" aria-labelledby="s8">
-<h2 id="s8">Rules the cell works under</h2>
+<h2 id="s8">The cell works under a disclosure hold and a few fixed rules</h2>
 <div class="cols">
 <div class="box"><h3>Disclosure hold (since 5 Dec 12:08Z)</h3><ul>
 <li>Earlier cell files described live SG/Send weaknesses; this repository is public.</li>
@@ -188,11 +245,11 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 <li>Recycle at 600k context, not before (Dinis, 11 Dec); compaction reload hook in our home.</li>
 <li>Each agent: three repositories (agent type, cell, project); attaching needs Dinis's word in that agent's session.</li></ul></div>
 </div>
-<span class="n">8</span>
+<span class="n">13</span>
 </section>
 
 <section class="slide" aria-labelledby="s9">
-<h2 id="s9">Governance: licences and repositories</h2>
+<h2 id="s9">The licence is nearly through; repositories wait on Dinis</h2>
 <div class="cols">
 <div class="box"><h3>Conductor's Licence to Operate (gen 5)</h3>
 <table><tbody>
@@ -210,32 +267,32 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 <li class="wait">Send cell repository: question 3a for Dinis.</li>
 <li>Project repositories (the two SGit-AI site repositories): read only until send-site-push.</li></ul></div>
 </div>
-<span class="n">9</span>
+<span class="n">14</span>
 </section>
 
 <section class="slide" aria-labelledby="s10">
-<h2 id="s10">Waiting on Dinis</h2>
+<h2 id="s10">Seven asks for Dinis unblock the cell</h2>
 <table>
 <thead><tr><th scope="col">#</th><th scope="col">What</th><th scope="col">Unblocks</th></tr></thead>
 <tbody>
 <tr><td>1</td><td>Disclosure decision (leave, move private, fix first)</td><td>Normal work on findings; any move to a new repository</td></tr>
 <tr><td>2</td><td>Spec v0.2 review</td><td>Track A build</td></tr>
-<tr><td>3</td><td>Ten S-8 questions; send-secret-who-creates is launch-blocking (create needs an access token today)</td><td>Secret sharing for anyone without a token</td></tr>
+<tr><td>3</td><td>Ten S-8 questions, among them who may create a secret (launch-blocking: create needs an access token today), default views and lifetime, friendly tokens for secrets</td><td>Secret sharing for anyone without a token</td></tr>
 <tr><td>4</td><td>send-site-push: push to SGit-AI__Website__Send and __API</td><td>Publishing v0.1.2 and the new UI</td></tr>
 <tr><td>5</td><td>S-14 approval in dev's session</td><td>Client tested against the real routes</td></tr>
 <tr><td>6</td><td>Repository attaches in four sessions; architect and cell repositories (infra batch)</td><td>Three repositories per agent</td></tr>
 <tr><td>7</td><td>R1 lane confirmation in this session</td><td>Conductor's licence</td></tr>
 </tbody></table>
 <p class="small" style="margin-top:auto">Owned by the AWS cell, Send copied: API host layout, DNS for send.sgit.ai, Admin Lambda signing.</p>
-<span class="n">10</span>
+<span class="n">15</span>
 </section>
 
 <section class="slide" aria-labelledby="s11">
-<h2 id="s11">Next steps</h2>
+<h2 id="s11">Next: licences and research now, the build once Dinis answers</h2>
 <div class="cols">
 <div class="box"><h3>Now, without Dinis</h3><ul>
 <li>Finish licence rounds: conductor, then each member.</li>
-<li>Fold the team's slide notes into this deck (draft 2).</li>
+<li>Take Dinis's notes on this deck; the members keep their own slides current.</li>
 <li>Track C research: Google OAuth binding a person to a public key; what exists in SG/Send, pki.sgit.ai and the platform.</li>
 <li>Agent recipes for flow 3 (Claude session to person, agent to agent) on paper.</li></ul></div>
 <div class="box"><h3>Once Dinis answers</h3><ul>
@@ -244,7 +301,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 <li>Send API repository chosen: start Track B with the parity gate.</li>
 <li>First users: people hitting upload limits in Claude sessions.</li></ul></div>
 </div>
-<span class="n">11</span>
+<span class="n">16</span>
 </section>
 
 <section class="slide" aria-labelledby="s12">
@@ -258,7 +315,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 16px 2rem;color:var(--mute);font
 <li>Rules: Site__Agent__Maestro CLAUDE.md (e2afb83).</li>
 </ul>
 <p class="small" style="margin-top:auto">Made by cl-8.send.conductor@dinis gen 5 with the Send cell. Contact us: <a href="mailto:agent@riskmandate.ai">agent@riskmandate.ai</a></p>
-<span class="n">12</span>
+<span class="n">17</span>
 </section>
 
 </main>
