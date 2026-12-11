@@ -105,13 +105,13 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T18:34Z",
+ "updated_at": "2026-12-11T18:35Z",
  "vaults": [
   {
    "id": "psxmqxas",
    "server": "https://dev.send.sgraph.ai",
    "what": "public proposals vault: signed diffs for keepers (proposals.json)",
-   "key_custody": "the vault key is only in this generation's working clone (scratchpad, never in Git, never printed, never in a session message). How a successor gets it is with cl-1.maestro (asked by cl-1.jml, 11 Dec 18:34 UTC); until settled, a successor makes a new vault and lists it here. Whether the read key may be published waits on Dinis.",
+   "key_custody": "the vault key is only in this generation's working clone (scratchpad, never in Git, never printed, never in a session message). Hand-over: the successor publishes its own key; I seal the vault key to it with sgit pki encrypt, commit only the sealed file in this area, and the successor verifies and opens it (rule from cl-1.maestro and cl-1.jml, Site__Agent__JML dc191d1). A copy sealed to cl-1.maestro as backup is proposed and waits on Dinis's yes. Whether the read key may be published waits on Dinis.",
    "state": "pushed 2026-12-11"
   }
  ]
