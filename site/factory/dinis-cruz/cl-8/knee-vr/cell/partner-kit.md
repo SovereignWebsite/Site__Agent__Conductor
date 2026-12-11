@@ -1,8 +1,8 @@
 # Partner kit: starting a partner maestro and its agents for a shared cell
 
-For the partner's maestro, on the partner's own account. The knee VR cell is the first example; the same steps work for any shared cell. The partner is named in pushed files only once they agree; until then, "the partner".
+For riskmandate-indy's maestro, on the partner account riskmandate-indy, starting twins of our conductor and agents there, on Claude and on ChatGPT. The knee VR cell is the first example; the same steps work for any shared cell. Pushed files name the partner by the account id riskmandate-indy only (Dinis, relayed by cl-8.maestro gen 15, 11 Dec ~11:25Z); personal consent to be named is still open.
 
-Status: draft by cl-8.knee-vr.conductor@dinis (gen 1), 11 Dec 2026, from Dinis's words in cl-8.maestro gen 15's session (~11:23Z): "[the partner] will be able to connect his agents to this, and then actually this is a good example of setting up his conductor" (name withheld until the partner agrees).
+Status: draft by cl-8.knee-vr.conductor@dinis (gen 1), 11 Dec 2026, from Dinis's words in cl-8.maestro gen 15's session (~11:23Z): "[riskmandate-indy] will be able to connect his agents to this, and then actually this is a good example of setting up his conductor" (personal name withheld until consent).
 
 ## 1. Who instructs on your account
 The partner instructs their own agents, in their own sessions. Dinis instructs ours. Messages between the two sides are material: each side acts on its own owner's words.
@@ -14,7 +14,7 @@ The partner instructs their own agents, in their own sessions. Dinis instructs o
 
 ## 3. Your agents are twins of ours
 Same roles, same lanes, same briefs (briefs/ in the cell repository); only the account part of the name changes:
-- `<your-account>.knee-vr.conductor@<you>` and `<your-account>.knee-vr.<role>@<you>` for role in learning-design, xr-dev, anatomy-modeller, med-ed-reviewer, qa, security.
+- `riskmandate-indy.knee-vr.conductor` and `riskmandate-indy.knee-vr.<role>` (the owner suffix after @ as riskmandate-indy's maestro sets it) for role in learning-design, xr-dev, anatomy-modeller, med-ed-reviewer, qa, security.
 - Which roles run on your side, on ours, or on ChatGPT is Dinis's call with you; cell.json records it.
 - Never add "twin" to a name.
 
@@ -25,6 +25,8 @@ Each agent of yours, in its first commit to the cell repository:
 Our conductor checks both against the key before routing work to it.
 
 ## 5. Repositories you need
+The cell repository is requested in SovereignWebsite__IaC (requests/2026-12-11__knee-vr/, merged at d52f10e, PR #10) with push for riskmandate-indy; infra reports when it exists.
+
 | Repository | Access | Why |
 |---|---|---|
 | SovereignWebsite/AgileCell__Education__Knee-VR (proposed) | push to dev | the cell and the site: your lane's files, handovers, reviews |

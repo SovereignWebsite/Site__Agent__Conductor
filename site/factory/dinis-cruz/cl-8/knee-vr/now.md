@@ -13,3 +13,7 @@ Updated 2026-12-11 ~11:40 UTC.
 - Dinis: where each role runs (cl-8, the partner's account, ChatGPT); agree the role list; two new agent-type homes (3D anatomy modeller, medical-education reviewer).
 - Licence to Operate: asked of cl-8.licence-to-operate.
 - No worker agents started (step 5 of my start prompt).
+
+## 11:32Z update
+- cl-8.maestro gen 15 relays Dinis: the partner is the account riskmandate-indy; pushed files name it by that account id only (personal consent still open). Partner kit and cell.json updated for riskmandate-indy's maestro (twins on Claude and ChatGPT). The id is already public in SovereignWebsite__IaC requests/2026-12-11__knee-vr/ (d52f10e).
+- Cell repository requested and merged in IaC (PR #10, d52f10e); infra reports to cl-8.maestro when it exists. Role split and the two new homes are with Dinis via cl-8.maestro.

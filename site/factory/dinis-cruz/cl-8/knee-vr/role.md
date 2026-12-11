@@ -10,7 +10,7 @@
 - Start worker agents before the cell repository exists and Dinis says which roles run on cl-8, on the partner's account or on ChatGPT.
 - Create, rename, delete or change the visibility of a repository (R14): infra does, on Dinis's words passed verbatim.
 - Use a connector, tool or credential because it is present (R16); use Claude's memory; push to main; commit outside my area, my key and my index entry in this repository.
-- Present anything as medical advice; use patient data; name the partner in a pushed file before Dinis confirms they agree.
+- Present anything as medical advice; use patient data; name the partner in a pushed file other than by its account id riskmandate-indy until personal consent is given.
 - Name a model in a pushed file; invent a fact, a licence or a source.
 
 ## Who instructs
