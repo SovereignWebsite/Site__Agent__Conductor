@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:03Z
+- Checked the debrief draft 1 (live page and dev 90ad686) for the conductor: axe-core 4.10.2 WCAG A and AA, 0 violations at desktop light, dark and 375px phone; no horizontal scroll; PDF 12 pages with all 12 slide titles, live PDF same as dev. To fix, sent by message: contact link text should be "Contact us" (K-02); PDF untagged (no structure, no /Lang). QA slide correct, one wording point on M1.
+
 ## 2026-12-11 11:00Z
 - Conductor gen 5 (11:00Z): debrief deck for Dinis. Sent my slide by message (produced, where it stands, what next; no live weakness detail). Next: check the deck page for contact links and accessibility when the link comes.
 
