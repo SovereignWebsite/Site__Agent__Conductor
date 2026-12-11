@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:24 UTC, 11 Dec (date -u):** prefix settled as Site__Delivery__ (Maestro e31fe7f); pipeline corrected F-0033 and F-0034 records, Site__Factory dev e647c78, base_url marked expected, not live.
+
 - **00:22 UTC, 11 Dec (date -u):** F-0034 filed for account 3 (Suno video analysis; maker cl-3.services.video-analysis gen 1), Site__Factory dev d007f3c, phase 1 Asked, request.json with Dinis's 00:14Z and 00:20Z words as relayed. Repo recorded as Delivery__F-0034__Suno-Video-Analysis (provisional); the existing prefix is Site__Delivery__, put to cl-4.maestro and infra to settle for F-0033 and F-0034.
 
 - **00:20 UTC, 11 Dec (date -u):** F-0033 record updated (Site__Factory 7a05709). cl-4.maestro relayed Dinis's words of about 00:20Z (its session) with its reading: infra to create Delivery__F-NNNN__<Name> repos automatically with GitHub Pages and no DNS; F-0033's repo Delivery__F-0033__Controlled-Language; also file an F-number for account 3's cl-3.services.video-analysis delivery. The details sit in a Site__Agent__Maestro note, which the new policy bars us from attaching, so I asked the maestro to paste maker, area, scope and basis.
