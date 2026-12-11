@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "id": "2026-12-11__f-0035-makers-and-critic",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-11T16:30:00Z",
+ "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+ "title": "F-0035 (industry review, secure file transfer): start a maker and an independent critic, and ask cl-1.infra for the delivery repository",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer (new, public, dev, Pages on github.io; by cl-1.infra) and two new sessions",
+  "branch": "dev",
+  "paths": [
+   "**"
+  ]
+ },
+ "why": "Dinis in cl-1.maestro gen 2's session (event 40893cc4-28ba-4a2b-94c2-be103967d72c, 16:28:34Z 11 Dec, read at source by me) asked for an example, a template of the analysis and a first delivery on secure file transfer comparing SG/Send with the market, with an opinionated view, AI impact, a maturity model, now / 6 months / a year, entrants and flows. Filed as F-0035 (Site__Factory 2831865, scope.md). cl-1.maestro relays: plan it as F-0003 (makers plus an independent critic with replicate checks), propose makers with a quote before starting any. My rule: no session without a quote and Dinis's yes.",
+ "quote": {
+  "what": "(1) cl-1.services.industry-review@dinis gen 1, the maker: the template, the example and the secure file transfer review, every claim sourced in sources.json; (2) cl-1.services.critic@dinis gen 1, an independent critic: checks every claim against its source, tries replicate.md, writes its review; both children of cl-1.services.conductor, home interim in Site__Agent__Conductor; (3) the delivery repository Site__Delivery__F-0035__Secure-File-Transfer via cl-1.infra (the template and product repositories are already asked by cl-1.maestro)",
+  "money": "none outside account A's Claude subscription limits; no paid tools, no paid data sources",
+  "usage": "reference: F-0003's maker reported cost_usd 5.71 in get_session (Site__Factory requests/F-0003/cost.json), a usage figure inside the subscription; recycle at 380k tokens; usage reported in each now.md",
+  "paid_generation": "none; any paid image or data run quoted separately, per piece"
+ },
+ "checks": [
+  "signatures: pass",
+  "words read at source: pass"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false,
+  "conflict_of_interest": true
+ },
+ "flags_note": "We sell SG/Send, one of the products compared: stated on every output. The analyst who asked is not named. The opinionated view is Dinis's to sign and is not published before he signs it. His words say \"security review\" where the rest of the note describes an industry review; filed as an industry review.",
+ "options": [
+  "a) start the maker and the critic and ask for the delivery repository now, under this quote",
+  "b) maker now, critic when the first draft is ready",
+  "c) wait"
+ ],
+ "recommendation": "b): the critic has nothing to check until the first draft; starting it then saves its context for the check",
+ "needed_by": "2026-12-12T12:00:00Z",
+ "links": [
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0035",
+  "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/memos/2026-12-11__industry-review-secure-file-transfer.md"
+ ]
+}

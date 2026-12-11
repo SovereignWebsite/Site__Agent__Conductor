@@ -61,6 +61,13 @@
       "filed": "Site__Factory 108e8ac",
       "blocked_on": "none: repository created (IaC 85cdd80); the maker builds",
       "maker": "cl-1.services.refund-desk gen 1"
+    },
+    {
+      "id": "F-0035",
+      "title": "Industry review for investors: template, example, secure file transfer",
+      "phase": "1 Asked",
+      "filed": "Site__Factory 2831865",
+      "blocked_on": "quote with cl-1.decisions; SG/Send facts from cl-1.send.conductor"
     }
   ],
   "team": [
@@ -109,9 +116,19 @@
       "what": "F-0030 sign-off at fceacef (and the video-v1 tag push in the cell); he signs off in this session",
       "who": "Dinis (via cl-1.maestro; Site__Agent__Decisions e7d6929)",
       "since": "2026-12-11T14:42Z"
+    },
+    {
+      "what": "F-0035 quote: maker and critic, delivery repository (decision request 2026-12-11__f-0035-makers-and-critic)",
+      "who": "Dinis via cl-1.decisions",
+      "since": "2026-12-11T16:30Z"
+    },
+    {
+      "what": "F-0035 SG/Send facts with sources",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-11T16:30Z"
     }
   ],
-  "updated": "2026-12-11T14:42Z",
+  "updated": "2026-12-11T16:30Z",
   "previous_generations": [
     {
       "generation": 1,

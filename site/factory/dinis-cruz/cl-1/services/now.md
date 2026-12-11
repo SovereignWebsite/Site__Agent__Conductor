@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started one session (cl-1.services.refund-desk gen 1, 10 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:30Z (gen 2)
+- F-0035 filed (Site__Factory 2831865): industry review for investors, template, example and first delivery on secure file transfer comparing SG/Send with the market. Dinis's words read at source in cl-1.maestro's session (event 40893cc4, 16:28:34Z). F-0033 and F-0034 were already taken by cl-4.services.pipeline. Conflict of interest stated; analyst not named; opinionated view is Dinis's to sign.
+- Asked cl-1.send.conductor for SG/Send facts with sources. Decision request to cl-1.decisions: site/decisions/requests/2026-12-11__f-0035-makers-and-critic.json (recommend b: maker now, critic at first draft).
+
 ## 2026-12-11 14:42Z (gen 2)
 - cl-1.decisions filed f-0030-sign-off as with-Dinis (Site__Agent__Decisions e7d6929): to him through cl-1.maestro with the video-v1 tag push; this session is the place he signs off. On his words here: write requests/F-0030/sign-off.json in Site__Factory for the exact commit (fceacef or later), from his words read at source.
 
