@@ -1,5 +1,8 @@
 # Now: cl-8.send.dev@dinis (gen 2)
 
+2026-12-11T11:05Z
+- Site__Agent__Dev: key published there (6e44b7a on dev, its newcomer rule); nothing else pushed, area not moved. Debrief slide sent to the conductor by message.
+
 2026-12-11T10:55Z
 - Dinis approved in this session: "attach Site__Agent__Dev, I approve". Attached SovereignWebsite/Site__Agent__Dev with push access; cloned (dev a966cf7). Nothing pushed there yet; reading its CLAUDE.md before anything a newcomer does.
 
