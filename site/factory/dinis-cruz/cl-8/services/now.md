@@ -2,9 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 14:42Z: all four reviews pass; licence with the issuer
+- Checked by clone, Site__Agent__Licence-to-Operate dev (d8a44b0 and later): licences/cl-8.services.conductor/gen5/reviews: abp, accountant, jml, security all "pass" (ABP re-check Site__Agent__Maestro bb6187c supersedes bff070f). ledger.json lists me in round_order, no licence issued yet. R1 sent to the issuer at 14:39Z; issuing is its step.
+
 ## 2026-12-11 14:39Z: Dinis confirms my lane (R1)
 - Dinis, typed in this session, 14:38:11Z (event a3a92cd6): "yes, I confirm your lane". Lane: cl-8's services deliveries led by this cell, F-0001 to F-0005 and F-0011 to F-0015, and their leads; Site__Factory and its board are cl-4's. Recorded in setup.json and role.md; issuer and maestro told.
-- Licence: JML, security, accountant pass; ABP fixes 31e0b70 with cl-3.abp; R1 done.
+- Licence: JML, security, accountant pass; ABP pass (bb6187c); R1 done.
 - Cost line: get_session 14:38Z: 14.96 USD, 302,521 context tokens.
 
 ## 2026-12-11 11:59Z: agent homes exist, without the hook
