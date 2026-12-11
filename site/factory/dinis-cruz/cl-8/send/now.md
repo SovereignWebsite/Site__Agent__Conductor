@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:50Z: debrief final
+- qa: PASS on the live deck at 6a03b11 (axe 0 violations at 1280 light/dark and 375; table wrappers keyboard-reachable; K-01 to K-03 pass; PDF tagged, 19 pages). security: disclosure pass on draft 3, nothing changed since but layout. Deck final for Dinis; not covered by tools: screen-reader pass of the PDF, full keyboard order.
+
 ## 2026-12-11 11:45Z: debrief draft 4
 - Security: draft 3 disclosure pass (no lines to change). Late notes on draft 2 applied: architect headline "proposed", designer screens "specify", synthetic phone timing, pace line, Dinis's asks moved to slide 2. qa asked to re-check live.
 
