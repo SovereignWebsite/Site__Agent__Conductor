@@ -31,7 +31,7 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 - Source recordings: "I'll give the SG send token, or I'll try to upload directly, but if not, I'll give the token." Website: "the website should play the film is the one for the delivery. But never from GitHub, always from the vault." Both in video gen 2's start prompt.
 - Did not understand question 6 (who takes the emoji time-lapse music job): to re-ask plainly.
 - cl-3.elevenlabs gen 1 at ~319k (get_session 00:25Z): recycle at 380k, told. Confirmed 00:25Z (Site__Platform__ElevenLabs 6500225, def5d0e): Studio attach dropped, home Site__Agent__ElevenLabs pending infra, nothing generated.
-- cl-3.services.video gen 2 JML T-019 (Site__Agent__JML 59953e4, owner this conductor): J2 recycle 380k in setup.json and restart.md (sent to gen 2 00:28Z); J1 key swap adc7116 signed by gen 2 not gen 1 (needs Dinis's owner override or the key in IaC; no history rewrite); J5 whether video agents may stay in Site__Agent__Studio, with Dinis via cl-3.maestro.
+- cl-3.services.video gen 2 JML T-019 (Site__Agent__JML 59953e4, owner this conductor): J2 recycle 380k done (Site__Agent__Studio 6396f56, with J3 and J6); J1 key swap adc7116 signed by gen 2 not gen 1 (needs Dinis's owner override or the key in IaC; no history rewrite); J5 whether video agents may stay in Site__Agent__Studio, with Dinis via cl-3.maestro.
 - cl-3.services.video gen 1 final check 00:28Z: idle, ~387k, no unpushed work, hand-over c796590, successor up, key retired: passes; archive on Dinis's acknowledgement.
 - cl-3.services.video gen 2 up 00:25Z: key sha256:f032edaf697c8e4d, signing sha256:38a524086b1f8cd1 (Site__Agent__Studio adc7116; gen 1 key retired); area updated 33287bb; waiting on Dinis for the source recordings.
 
