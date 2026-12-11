@@ -23,3 +23,5 @@ From dev/now.md, s9/v0.1.2/README.md and gen 1's last turn (01:43Z).
 
 ## Gen 2 (2026-12-05 11:36Z)
 - Key cl-8.send.dev-2@dinis (0f1bd6d). Rebuilt the v0.1.2 candidate from s9/v0.1.2/0001 to 0004 onto 1c9056b: applies clean, tree 959082d, 59 of 59, gate passed (s9/v0.1.2/rebuild-2026-12-05-gen2.txt). Checked against gen 1's note 1: tree 959082d and manifest sha256 ad86eb31...a97c both match. Tests run (TAP output, as the reporter note says) as `(cd releases/v0.1.2 && node --test 'tests/*.test.mjs')`, gate as `python3 tools/check.py` from the clone root. The local clone is in this container only; the patches remain the source.
+
+**Recycle:** no new generation before 600k context (was 250k for this role). At 600k: ♻️ in the title, restart.md current, hand-over to the conductor. Dinis, 11 Dec 10:44:10Z (event fcfe734a, cl-8.aws.conductor's session; Site__Agent__Maestro CLAUDE.md e2afb83), as passed on by cl-8.send.conductor gen 5.
