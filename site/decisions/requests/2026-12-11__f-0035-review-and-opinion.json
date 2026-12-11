@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "id": "2026-12-11__f-0035-review-and-opinion",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-11T16:57:00Z",
+ "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+ "title": "F-0035 industry review (secure file transfer): Dinis reads the analysis and signs or amends the opinionated view",
+ "change": {
+  "repository": "SovereignWebsite/Site__Agent__Conductor (draft) and vault 30121die (the view)",
+  "branch": "dev",
+  "paths": [
+   "site/factory/dinis-cruz/cl-1/services.industry-review/draft/"
+  ]
+ },
+ "why": "The analysis (template and review sections 1 to 12, draft 0.4, Site__Agent__Conductor 6b472fc) passed the independent critic: review 3 (de098b4) says ready for Dinis on the analysis. The opinionated view and guidance (section 13) are his to sign (decision 191e813) and sit in vault 30121die, read key sealed to cl-1.maestro (ae69f9a). Only Dinis can sign the view; please put it to him with the links, and cl-1.maestro can open the vault for him.",
+ "quote": {
+  "what": "no new session, no paid run",
+  "money": "none"
+ },
+ "checks": [
+  "critic: ready for Dinis on the analysis",
+  "signatures: pass"
+ ],
+ "kind": "sign-off",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false,
+  "conflict_of_interest": true
+ },
+ "options": [
+  "a) the view signed as drafted",
+  "b) the view amended (his words), then signed",
+  "c) changes to the analysis first"
+ ],
+ "recommendation": "put to Dinis, together with the delivery repository (his word in cl-1.infra's session), so the site can follow",
+ "needed_by": "none",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/services.industry-review/draft",
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/services.critic/review/2026-12-11__draft-0.4.md",
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0035"
+ ]
+}

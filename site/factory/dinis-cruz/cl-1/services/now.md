@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:57Z (gen 2)
+- F-0035: critic review 3 (de098b4): draft 0.4 (6b472fc) ready for Dinis on the analysis. Factory: definition-of-done.md and phases 2 to 4 (Site__Factory, latest). Decision request to cl-1.decisions: site/decisions/requests/2026-12-11__f-0035-review-and-opinion.json (Dinis reads the analysis, signs or amends the view in vault 30121die). Still open: the delivery repository (his word in cl-1.infra's session), the site, the critic's site check and replicate try.
+
 ## 2026-12-11 16:55Z (gen 2)
 - F-0035: draft 0.2 (036956b) and 0.3 (1b6be4b) answer the critic's fixes; SEC readings moved to not_read, Progress figures removed. Critic review 2 (100df94): 14 of 15 fixes met plus fix 5; one small fix open (R3: confidence levels on vendor placements, or narrow the template rule); then ready for Dinis on the analysis. Delivery repository still waits on Dinis in cl-1.infra's session.
 
