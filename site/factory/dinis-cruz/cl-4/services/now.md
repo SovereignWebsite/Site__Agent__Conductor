@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:34 UTC, 11 Dec (date -u):** cl-4.infra applied the signer overrides at Dinis's yes (IaC dev 5c93bc4 + fix 7cc26ba): 65 in org/signer-overrides.json; F-0012..F-0021, F-0002, Workshop, WebGL, Audience-Panel read them. F-0024 delivery repo created (SovereignWeb-Site/Site__Delivery__F-0024__Delivery-Sites, Pages off). Site__Agent__Conductor's signers.mjs was changed by cl-6.conductor (4d52210, 86991bf) and does not read overrides, so my 48 stay red here until its keepers merge readOverrides; asked cl-4.maestro to route it. Asked the Workshop editor to re-check its pushes.
+
 - **00:24 UTC, 11 Dec (date -u):** prefix settled as Site__Delivery__ (Maestro e31fe7f); pipeline corrected F-0033 and F-0034 records, Site__Factory dev e647c78, base_url marked expected, not live.
 
 - **00:22 UTC, 11 Dec (date -u):** F-0034 filed for account 3 (Suno video analysis; maker cl-3.services.video-analysis gen 1), Site__Factory dev d007f3c, phase 1 Asked, request.json with Dinis's 00:14Z and 00:20Z words as relayed. Repo recorded as Delivery__F-0034__Suno-Video-Analysis (provisional); the existing prefix is Site__Delivery__, put to cl-4.maestro and infra to settle for F-0033 and F-0034.
