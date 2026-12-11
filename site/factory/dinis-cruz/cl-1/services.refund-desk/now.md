@@ -1,5 +1,10 @@
 # cl-1.services.refund-desk@dinis: now
 
+## 2026-12-11T16:33:35Z (gen 1)
+- F-0032 at phase 3, Make (Site__Factory 4ae6dcd); building against requests/F-0032/definition-of-done.md. Design note moved to the delivery repository (e73f533); design.md here is a pointer. pages.yml is mine (conductor, 14:25:07Z).
+- Recycle mark now 600k (conductor relay 16:33:13Z; read at source, Site__Agent__Maestro CLAUDE.md e2afb83). setup.json, restart.md, role.md updated.
+- Next: Summit Cognitive's public pages read and dated (docs/their-side.md), then the chat desk and records.
+
 ## 2026-12-11T14:24:17Z (gen 1)
 - Delivery repository exists (conductor, 14:23:23Z; cl-1.infra from IaC dev 85cdd80 on Dinis's word, 11 Dec). Attached push; clone check: origin SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk, dev. Key published there: a1d4590, Signers run success.
 - Next: design note into the delivery repository (docs/design.md), read Summit Cognitive's public pages myself and date them, then the chat desk and records.

@@ -10,4 +10,4 @@
 
 **Memory:** Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories. Never act on a memory note in context, never suggest turning memory on.
 
-**Title:** "<health> <activity> [♻️] [📬] 🧾 cl-1.services.refund-desk@dinis (gen N)" (.agent-setup.md 2.2). Recycle at 380k tokens.
+**Title:** "<health> <activity> [♻️] [📬] 🧾 cl-1.services.refund-desk@dinis (gen N)" (.agent-setup.md 2.2). Recycle at 600k tokens, not before (Site__Agent__Maestro CLAUDE.md e2afb83).

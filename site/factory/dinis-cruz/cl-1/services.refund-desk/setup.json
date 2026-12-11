@@ -70,10 +70,11 @@
     "cost_line": "now.md, from get_session context_usage"
   },
   "recycle": {
-    "mark": 380000,
-    "recycle_by": 380000,
+    "mark": 600000,
+    "recycle_by": 600000,
     "handover_file": "site/factory/dinis-cruz/cl-1/services.refund-desk/restart.md",
-    "successor_started_by": "cl-1.services.conductor@dinis (current generation)"
+    "successor_started_by": "cl-1.services.conductor@dinis (current generation)",
+    "note": "600k per Site__Agent__Maestro CLAUDE.md e2afb83 (Dinis Cruz, 11 Dec 2026 10:44:10 UTC, cl-8.aws.conductor gen 8's session, event fcfe734a), read at source 2026-12-11T16:33:35Z; supersedes 380k"
   },
   "credentials_used": {
     "used": [
@@ -96,7 +97,7 @@
     "commit": null
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.refund-desk-gen1.md",
-  "updated_at": "2026-12-11T14:24:17Z",
+  "updated_at": "2026-12-11T16:33:35Z",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "jml": {
     "review": "pass, Site__Agent__JML c4e05d8 (re-check of 443f095 at 46fcd2a); open, not blocking: R5 (cl-1.maestro to Dinis), R6 (cl-1.infra)"
