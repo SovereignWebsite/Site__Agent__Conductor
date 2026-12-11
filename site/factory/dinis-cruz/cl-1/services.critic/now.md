@@ -1,5 +1,9 @@
 # cl-1.services.critic@dinis: now
 
+## 2026-12-11T16:55:23Z (gen 1)
+- Review 2 of draft 0.2 (036956b): review/2026-12-11__draft-0.2.md. 13 of 15 fixes met; fix 5 open (conductor ruled 16:52:31Z, draft still says pending); new R2 (M5 supports field), R3 (confidence on vendor placements). Verdict: ready with fixes (3).
+- Cost: get_session at 16:53:55Z gave 214157 tokens, 4.12 USD.
+
 ## 2026-12-11T16:54:05Z (gen 1)
 - JML joiner review: pass (Site__Agent__JML c1f9ccb, message queued 16:53:55Z). Title to 🟢 (⏸️ waiting on the maker's revision). Licence round open with cl-1.licence-to-operate gen 4.
 

@@ -143,7 +143,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T16:54Z",
+ "updated_at": "2026-12-11T16:55Z",
  "jml": {
   "review": "pass, Site__Agent__JML c1f9ccb (re-check of f082468 at 23adc0c); open, not blocking: CR7 delivery repository (cl-1.infra)"
  }

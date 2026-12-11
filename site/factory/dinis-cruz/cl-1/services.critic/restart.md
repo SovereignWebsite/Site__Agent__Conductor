@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Review 1 of draft 0.1 written: review/2026-12-11__draft-0.1.md (ready with fixes, 15 fixes), sent to the maker (session_018yvwtNCLv1tjfEi4hpoUh8) and the conductor (session_018yvwtLqq6f1XtrYWfjbiWL). Next: re-check the maker's revision against the fix list; review 2 here. Method and scratch scripts are not kept; redo the fetch from section 1 of review 1.
+- Review 2 of draft 0.2 written: review/2026-12-11__draft-0.2.md (ready with fixes R1 to R3). Next: re-check draft 0.3. Method: section 1 of review 1.
 - JML joiner review (cl-1.jml gen 4, session_018yvwtQruxK95SaJFLZEPty) and licence round (cl-1.licence-to-operate gen 4, session_018yvwtMuk2hgB66c4ojiTc6).
 - Delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer: once it exists, reviews also go in its review/.
 
