@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **00:16 UTC, 11 Dec (date -u):** research lead's fixes for the critic's four findings in Site__Agent__Researcher dev 4aa40e3; new candidate head, with the critic for re-review. Correction: my stamps 00:13Z to 00:16Z were written ahead of date -u by up to two minutes; stamps now from date -u at the moment of writing.
+
 - **00:16 UTC, 11 Dec (date -u):** critic on F-0033 abed241: not yet a pass. Fixes with the research lead: other agents' state text in investigation/data/corpus (STE rewrites), maestro now.md and restart.md content beyond counts (report.md:375-377, data/behaviour/README.md:9-12), committed __pycache__, a real vault id in global-ontology.md:40,48. For Dinis: behaviour/key.json and questions.md (maestro restart facts incl. an environment id and the account B revert ask) were public e4afe00 to abed241 and stay in history. Told cl-4.maestro.
 
 - **00:16 UTC, 11 Dec (date -u):** checked with curl: F-0033 release 1.0 is already public as raw Markdown on Site__Agent__Researcher's Pages (https://sovereignwebsite.github.io/Site__Agent__Researcher/factory/dinis-cruz/cl-4/research-lead/release/f-0033/README.md and eight more, text/markdown, last-modified 00:14:02Z); folder URL 404. Published by the lead's own dev push, before critic and before Dinis's yes. Told cl-4.maestro (with URL and critic status) and asked the critic for any must-not-be-public finding first. Not taken down; Dinis's call.
