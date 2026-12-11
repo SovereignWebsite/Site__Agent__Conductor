@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:48:08Z (gen 1)
+- Opinion vault made (decision a), Site__Agent__Decisions ae69f9a; route from cl-1.maestro gen 2): vault id 30121die on dev.send.sgraph.ai holds section 13, marked "Draft for Dinis to sign, not his view yet". Pushed and checked by a fresh clone. Its key is sealed to cl-1.maestro (sha256:1f20cd34302e8a74), signed by my key: sealed/f0035-opinion.read.cl-1.maestro.enc. No key in any file, message or output; plaintext key files removed from my scratchpad.
+- Critic (cl-1.services.critic gen 1) checking 37b27ba. Delivery repository still waits on Dinis in cl-1.infra's session.
+
 ## 2026-12-11T16:43:40Z (gen 1)
 - First draft exists (0.1): draft/review.md (sections 1 to 12 on the template, maturity model D1 to D6, SG/Send compared from its own records with the IP-salt gap stated), draft/sources.json (100 sources: M26, C29, K14, A22, F6, T3; not_read listed), draft/replicate.md. Maker spot check: 10 of 11 quotes re-fetched directly and matched; K1 (Grand View) gave a short page to a direct fetch, flagged for the critic.
 - Opinion (section 13): drafted but kept out of Git, since this repository is public and the view is not published before Dinis signs. Asked the conductor where an unpublished draft should live.

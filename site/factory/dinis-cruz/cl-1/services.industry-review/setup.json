@@ -86,7 +86,8 @@
   "credentials_used": {
     "checked": "env | cut -d= -f1 (names only, never values), 2026-12-11 16:39Z",
     "used": [
-      "GitHub through git and the session's git proxy (push to Site__Agent__Conductor dev; the delivery repository once attached). GH_TOKEN and GITHUB_TOKEN are not read or used directly."
+      "GitHub through git and the session's git proxy (push to Site__Agent__Conductor dev; the delivery repository once attached). GH_TOKEN and GITHUB_TOKEN are not read or used directly.",
+      "dev.send.sgraph.ai through the session proxy (no token read or handled by me), for the F-0035 opinion vault only. Basis: cl-1.decisions a), Site__Agent__Decisions ae69f9a; route from cl-1.maestro gen 2 16:46Z."
     ],
     "present_not_used": {
       "environment_variables": [
@@ -101,8 +102,7 @@
         "GITHUB_TOKEN"
       ],
       "proxy_credentials": [
-        "api.mistral.ai",
-        "dev.send.sgraph.ai"
+        "api.mistral.ai"
       ],
       "connectors": [
         "Google Drive",
@@ -127,9 +127,20 @@
     "commit": null
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md",
-  "updated_at": "2026-12-11T16:40:44Z",
+  "updated_at": "2026-12-11T16:48:08Z",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "jml": {
     "review": "pass, Site__Agent__JML 4e82708 (re-check of 5055449 at 03bdec4); open, not blocking: IR7 (cl-1.infra), IR8 (cl-1.maestro)"
-  }
+  },
+  "vaults": [
+    {
+      "vault_id": "30121die",
+      "name": "f0035-opinion",
+      "server": "https://dev.send.sgraph.ai",
+      "holds": "F-0035 section 13, the unsigned opinionated view (draft for Dinis to sign, not his view yet)",
+      "key": "sealed to cl-1.maestro (sha256:1f20cd34302e8a74), signed by my key: sealed/f0035-opinion.read.cl-1.maestro.enc",
+      "basis": "Site__Agent__Decisions ae69f9a",
+      "made": "2026-12-11T16:48:08Z"
+    }
+  ]
 }

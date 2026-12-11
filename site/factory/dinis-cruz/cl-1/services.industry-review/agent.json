@@ -27,7 +27,7 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "work": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer dev (asked of cl-1.infra at 16:31Z; may not exist yet; until then drafts live in this area)"
   },
-  "state": "first draft 0.1 in draft/ (review, sources, replicate); critic to start; opinion held out of Git",
+  "state": "first draft 0.1 under critic review; opinion in vault 30121die, key sealed to cl-1.maestro",
   "waiting_on": [
     {
       "what": "licence round",
@@ -40,10 +40,10 @@
       "since": "2026-12-11T16:31Z"
     },
     {
-      "what": "where to keep the opinion draft unpublished; critic start",
-      "who": "cl-1.services.conductor@dinis gen 2",
-      "since": "2026-12-11T16:43:40Z"
+      "what": "critic review of 37b27ba",
+      "who": "cl-1.services.critic@dinis gen 1",
+      "since": "2026-12-11T16:45Z"
     }
   ],
-  "updated": "2026-12-11T16:43:40Z"
+  "updated": "2026-12-11T16:48:08Z"
 }
