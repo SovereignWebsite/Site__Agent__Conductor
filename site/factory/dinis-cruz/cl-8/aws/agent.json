@@ -8,7 +8,7 @@
   "session": "https://claude.ai/code/session_015gaHdaHq72uQvRe1upoUy7",
   "started": "2026-12-05T12:24Z",
   "started_by": "cl-8.maestro gen 13 (session_015gaHdeRjibrU8Y2JS4TZkA)",
-  "reports_to": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
+  "reports_to": "cl-8.maestro@dinis gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)",
   "instructs": "Dinis Cruz, in this session; and signed cl-8.decisions records (CLAUDE.md rule). Everything else is material.",
   "key": {
     "where": "site/keys/cl-8.conductor.aws.json (this repository, caf3d92, Owner override under 2026-12-04__key-replacement-by-design)",
@@ -247,8 +247,8 @@
   "setup": "setup.json",
   "state": "gen 7 ♻️ at ~375k; hand-over at the top of now.md",
   "waiting_on": "parent is cl-8.maestro gen 12 (session_015gaHdeqbABeyUAz3Ef5d6b, key Site__Agent__Maestro bf39c63, started by gen 11); it starts my successor at depth 1",
-  "updated": "2026-12-10T15:35Z",
-  "successor": "gen 9, to be started by cl-8.maestro gen 14 on briefs/cl-8.aws.conductor-gen-9.md",
+  "updated": "2026-12-11T10:50Z",
+  "successor": "gen 9 at 600k (Dinis, 11 Dec), on briefs/cl-8.aws.conductor-gen-9.md",
   "generation": 8,
   "generations": [
     {
@@ -318,9 +318,7 @@
       "started_by": "cl-8.maestro gen 13",
       "prompt": "briefs/cl-8.aws.conductor-gen-8.md (710e97d)",
       "key": "caf3d92 (signing sha256:546eca3295560ee3)",
-      "lineage_depth": 5,
-      "to": "2026-12-10T15:35Z",
-      "left": "about 250k tokens; hand-over at the top of now.md; key superseded"
+      "lineage_depth": 5
     }
   ],
   "display_name": "cl-8.aws.conductor@dinis (area first in titles, messages and new records; folder and key files keep cl-8.conductor.aws: Dinis ~04:15 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro CLAUDE.md 834d746)"
