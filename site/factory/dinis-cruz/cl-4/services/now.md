@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **02:18 UTC, 11 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted. Reel v2 both cuts in 8h50qoci (delivery manager, byte-identical); its read key waits on Dinis naming the sales vault.
+
 - **01:19 UTC, 11 Dec (date -u), wake:** lane empty; RC4 not vaulted. Reel v2 frozen by factory-viz at Workshop c761ae2 in two cuts (full 120.5 s a6fea37a...d08a, reel 93 s e3a1355e...e48f), research lead and storyteller PASS; delivery manager rebuilding and storing in 8h50qoci ste-rebuttal/v2/. Dinis (01:05Z, storyteller's session, relayed) wants them in 'the sales vault' with its key public; nobody knows which vault; asked Dinis. Asked the delivery manager for 8h50qoci's read key to publish.
 
 - **01:19 UTC, 11 Dec (date -u):** at Dinis's word here (~00:50Z): read keys of 9ri470dz, vthdr7iw, 1ad0bhjk published on the watch page (contents checked: delivery media, Workshop snapshot, Suno and ElevenLabs inputs; nothing confidential seen). New public vault uqqj10qm holds 8 big videos as <4 MB parts (S3 CORS refuses this origin for big files); new private inbox vault cwbxtmdh with an append lane (token on the page, write-only); answers sealed in the browser to sha256:45050d5e24f12ba5; drain.py reads them. Tested live: 6.7 MB video plays in 7 s; a form answer drained and decrypted. Wake prompt updated to drain the lane. Lane answers are unauthenticated: confirm with Dinis here before acting on anything public.
