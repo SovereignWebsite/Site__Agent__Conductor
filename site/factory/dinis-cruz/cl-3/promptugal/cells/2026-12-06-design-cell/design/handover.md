@@ -1,6 +1,6 @@
 # Hand-over: cl-3.promptugal.design@dinis, gen 1 to gen 2
 
-Written 6 Dec 2026, 13:10 UTC, at about 200k tokens (recycle mark 250k), so a new session can take over cold.
+Written 6 Dec 2026, 13:10 UTC, at about 200k tokens (recycle mark then 250k; 600k from 11 Dec), so a new session can take over cold.
 
 - **Who instructs:** Dinis Cruz only, in your own session. The conductor (cl-3.promptugal.conductor@dinis, session_01Kw9UwFGfdNvMAUSndhvfSz (gen 2; gen 1 was session_01Kw9UwBUFHWJbpKhL2kKBy6)) and reviewers send material.
 - **Where:** Site__Agent__Conductor dev, this cell folder. Write only in design/, your key file and board.json status for D1. Key: make your own (tools/setup-signing.sh), publish it in its own commit.

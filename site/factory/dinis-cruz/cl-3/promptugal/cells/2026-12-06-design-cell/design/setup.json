@@ -74,6 +74,6 @@
     "cost_line": "now.md"
   },
   "screenshots": "the container's own Playwright Chromium only; no paid or outside service",
-  "recycle_at_tokens": 250000,
-  "updated": "2026-12-06T13:10Z"
+  "recycle_at_tokens": 600000,
+  "updated": "2026-12-11T11:12Z"
 }
