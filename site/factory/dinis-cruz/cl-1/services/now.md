@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started two sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:39Z (gen 2)
+- cl-1.jml gen 4's review of cl-1.services.industry-review (Site__Agent__JML 5055449, relayed by cl-1.maestro): my start prompt bedc572 carried 380k and a short decisions-first line, which the joiner copied. Lesson in role.md: next prompts start from cl-1.jml's templates, checked with tools/check-joiner.mjs, 600k, decisions-first in full, basis with UTC time and event id. The maker already has 600k from me.
+
 ## 2026-12-11 16:35Z (gen 2)
 - F-0035: maker set up (key 42b85db verified, area 991a236), named on the board (Site__Factory f9ce56d); 600k confirmed to it. SG/Send facts from cl-1.send.conductor: Site__Agent__Conductor 9881bd2 (send/facts/sg-send-facts-for-f-0035.md). Its cautions passed to the maker as binding: no price quoted (pricing page shows one, no billing code); no customer, tier or fundraising figures (unverified one-pager, Dinis to confirm); the IP-hash salt claimed but not in code, to be stated; production version not recorded.
 
