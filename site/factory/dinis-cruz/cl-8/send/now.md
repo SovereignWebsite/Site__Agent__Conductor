@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:05Z: debrief deck, draft 1
+- Dinis (in this session, 11 Dec): licence review status, and a debrief presentation with the team, on this site and as PDF. Draft 1 at debrief/ (index.html, debrief.pdf, 12 slides). Asked all six members for their slide notes and for checks (security: disclosure read; qa: contact and accessibility; synthetic: first-time read; designer: layout). Draft 2 folds them in.
+- Licence (ledger 6fc5feb): accountant pass, JML pass (J1, J2 non-blocking), security pass (9526feb), ABP SND1 fixed fcb1211 awaiting re-check, R1 asked of Dinis here.
+
 ## 2026-12-11 10:49Z: dev attached
 - dev gen 2: Dinis approved in its session; Site__Agent__Dev attached (push), nothing pushed there yet (311ea3c, as dev reports; not read at source by me). Four members still wait: qa, security, designer, synthetic.
 
