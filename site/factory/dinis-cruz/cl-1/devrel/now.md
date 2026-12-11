@@ -1,6 +1,6 @@
 # cl-1.devrel@dinis: now
 
-Updated 2026-12-11 18:33 UTC.
+Updated 2026-12-11 18:30 UTC.
 
 ## Doing
 Dinis's brief (dinis/2026-12-11T1818Z.md): make our repositories adopted. First pass done:
