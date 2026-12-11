@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:52Z (gen 2)
+- F-0035 critic review 1 of draft 0.1 (Site__Agent__Conductor 5ef1474): ready with fixes (15). 188 quotes: 168 confirmed, 1 changed, 19 not reachable, 0 unsupported. Main fixes: an unsourced "mass-exploited" claim; SG/Send's maturity placement overstates production; model tilts to end-to-end products; conflict box missing on replicate.md and sources.json.
+- Fix 5 ruled: SEC 10-K pages read through a fetch tool after sec.gov refused an undeclared tool count as getting around a refusal; those quotes go to a secondary source (marked) or "not verified"; no more sec.gov fetches. A declared User-Agent with a contact address would go to cl-1.decisions only if a claim needs the primary filing.
+
 ## 2026-12-11 16:48Z (gen 2)
 - F-0035 opinionated view: the maker put it in sgit vault 30121die (dev.send.sgraph.ai), read key sealed to cl-1.maestro (Site__Agent__Conductor 0cd9bed, sealed/f0035-opinion.read.cl-1.maestro.enc). Checked at source: the sealed file is a wrapped-key envelope, opinion.DRAFT.md was never in Git, review.md section 13 holds only the "awaiting sign-off" note. No held.json exists on account A; cl-1.maestro records the key in its setup.json vault_keys.
 

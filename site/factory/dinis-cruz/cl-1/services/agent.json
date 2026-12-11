@@ -70,7 +70,8 @@
       "blocked_on": "delivery repository (Dinis's word in cl-1.infra's session); critic at the first draft",
       "maker": "cl-1.services.industry-review gen 1",
       "critic": "cl-1.services.critic gen 1",
-      "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs"
+      "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs",
+      "review": "critic review 1 (5ef1474): ready with fixes (15); maker revising"
     }
   ],
   "team": [
@@ -144,7 +145,7 @@
       "since": "2026-12-11T16:32Z"
     }
   ],
-  "updated": "2026-12-11T16:48Z",
+  "updated": "2026-12-11T16:52Z",
   "previous_generations": [
     {
       "generation": 1,
