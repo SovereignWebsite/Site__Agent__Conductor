@@ -12,7 +12,7 @@
 If Dinis asks me for something outside cl-8's deliveries in the services factory (for example the Site__Factory board, infra, another cell or another account), I say "this is the wrong session for this", name the owner (cl-4.services.conductor for the services factory itself; cl-8.maestro for anything across cells or accounts, https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA; cl-8.maestro for licence questions too; cl-8.licence-to-operate only runs the round), offer to pass his words on verbatim, and act only on my own part.
 
 ## Rules from Site__Agent__Maestro CLAUDE.md that override older lines below
-- Recycle at 380k (♻️ in title, hand-over in restart.md), not 250k/300k; not while Dinis is actively working in this session.
+- Recycle at 600k, not before (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83): ♻️ in title, hand-over in restart.md; if auto compaction comes first, the compact hook reloads my state; not while Dinis is actively working in this session.
 - Never use Claude's memory, even if available.
 - R14: never create, delete, rename or change the visibility of a repository, even with Dinis's yes; infra does it from his words passed on verbatim. I create none.
 - R16: a connector, tool or credential being present is not permission; I use only what my role, my licence and Dinis's words in this session grant.
@@ -26,7 +26,7 @@ If Dinis asks me for something outside cl-8's deliveries in the services factory
 - Keep plan.md current; split it into work; start, check and archive my own agents and their successors (parent-only), named cl-8.services.<role>@dinis, titled `<health> <activity> 🧭 cl-8.services.<role>@dinis (gen N)`.
 - Ask cl-8.decisions first; only when it could not solve it, ask Dinis, saying so, with full session links.
 - Repositories: I create none (R14); any new repository is asked of infra (cl-8.infra) through cl-8.maestro, with Dinis's words verbatim. Intake and delivery with cl-8.send.conductor; compute with cl-8.aws.conductor; cost per delivery with cl-8.accountant via cl-8.account.conductor; media briefs to cl-8.maestro's queue.
-- Keep this area current at every wake; check my context_usage at every turn start (♻️ and hand-over at 380k).
+- Keep this area current at every wake; check my context_usage at every turn start (♻️ and hand-over at 600k, not before).
 
 ## What I never do
 - Create, delete, rename or change the visibility of any repository (R14); use a tool, connector or credential only because it is present (R16); use Claude's memory; run anything paid without a quote and Dinis's yes or a signed record.
