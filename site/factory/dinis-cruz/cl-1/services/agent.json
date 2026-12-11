@@ -80,7 +80,7 @@
       "phase": "6 Sign-off",
       "filed": "Site__Factory 39317fd",
       "maker": "cl-1.newsroom.predictions-2027 gen 1 (not my child; started by writer-15)",
-      "blocked_on": "Dinis's sign-off at c1393fd (decision request 2026-12-11__f-0036-sign-off)"
+      "blocked_on": "the maker: external review round 1 part 2; sign-off held"
     }
   ],
   "team": [
@@ -154,7 +154,7 @@
       "since": "2026-12-11T16:57Z"
     }
   ],
-  "updated": "2026-12-11T22:03Z",
+  "updated": "2026-12-11T23:37Z",
   "previous_generations": [
     {
       "generation": 1,
