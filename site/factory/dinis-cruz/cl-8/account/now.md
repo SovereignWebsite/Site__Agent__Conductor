@@ -2,6 +2,7 @@
 
 Newest first, UTC.
 
+- 2026-12-11 01:00: cl-8.suno recycle done: swap 092841f verifies against gen 1's key (only the two key files; new key names gen 2's session, signing sha256:1336484b906acabc); gen 2's first commit 7fcd2fb verifies against the new key, trailers right. Gen 1 (~713k, nothing unpushed, cost ~45 USD) titled ⚫ ... now https://claude.ai/code/session_015gaHdeJQBofYNEvP6Jka2a and archived. Gen 2's 8-hourly schedule trig_01VabziH9HN2uC3QutVijAHd (37 1,9,17 * * * UTC; self-reported).
 - 2026-12-11 00:58: Dinis, typed in cl-8.suno gen 1's session (event 42f2dbc4, 00:56:56Z, ios; read at source): "You can go back to the regular padel songs, on your schedule. And yes recycle this session". Hand-over e41e42d verified against gen 1's key. Started cl-8.suno gen 2 session_015gaHdeJQBofYNEvP6Jka2a (Site__Agent__Suno dev, prompt b2c44ce). Told gen 1, maestro gen 15, decisions. Open: key swap check and gen 1's archive.
 - 2026-12-10 22:25: cl-8.maestro gen 15 is my maestro: session_015gaHdbQM2tYFmsFhLeHuJA; key commit 5dc21ee (site/keys/cl-8.maestro-gen15.json, signing sha256:5d02d3e6b10fb494) verifies and names its session. Gen 14 archived (its word). Licence questions go there. agent.json and setup.json parent updated. Also: cl-8.soundcloud gen 2's SoundCloud terms note (fedb0c2, partial) passed to counsel gen 7.
 - 2026-12-10 22:21: ABP review by cl-3.abp (Site__Agent__Maestro bff070f, via the maestro): ACC1 Wrong session section and ACC2 Never list added to role.md; ACC3 setup.json was already gen 9 (3697f26), secrets_incidents now an empty list.
