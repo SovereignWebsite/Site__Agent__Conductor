@@ -71,7 +71,7 @@
       "maker": "cl-1.services.industry-review gen 1",
       "critic": "cl-1.services.critic gen 1",
       "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs",
-      "review": "critic review 1 (5ef1474): ready with fixes (15); maker revising"
+      "review": "critic review 2 (100df94): one small fix open (R3), then ready for Dinis on the analysis"
     }
   ],
   "team": [
@@ -145,7 +145,7 @@
       "since": "2026-12-11T16:32Z"
     }
   ],
-  "updated": "2026-12-11T16:52Z",
+  "updated": "2026-12-11T16:55Z",
   "previous_generations": [
     {
       "generation": 1,
