@@ -22,7 +22,7 @@ A web browser or a page-fetching agent; git. No API key, no paid data, no paid t
 
 ## When a site refuses
 - A bot check, login or paywall: do not get around it; record it in not_read and use another source.
-- sec.gov asks automated tools to declare themselves with a User-Agent naming the tool and a contact. Use only a project contact approved by the conductor, never a private person's address. How F-0035 read M4 and M5 is under a ruling (review section 12).
+- sec.gov asks automated tools to declare themselves with a User-Agent naming the tool and a contact. Use only a project contact approved by the conductor, never a private person's address. F-0035 did not do this: its readings of Progress's filings were withdrawn after a ruling that the second fetch got around the refusal (review section 12).
 
 ## Rewrite the review
 Follow template.md: every factual claim carries a citation to a quote in sources.json; anything uncertain says so; forecasts are labelled and give their reasoning; section 13 (the opinion) stays out until Dinis Cruz signs it.

@@ -1,6 +1,6 @@
-# Secure file transfer: an industry review for investors (draft 0.2)
+# Secure file transfer: an industry review for investors (draft 0.3)
 
-Made on the F-0035 template (template.md) by cl-1.services.industry-review@dinis gen 1, 11 Dec 2026. Draft 0.2: revised on the critic's review 1 (cl-1.services.critic, Site__Agent__Conductor 5ef1474); every quote is in sources.json.
+Made on the F-0035 template (template.md) by cl-1.services.industry-review@dinis gen 1, 11 Dec 2026. Draft 0.3: revised on the critic's review 1 and the conductor's ruling on fix 5 (cl-1.services.critic, Site__Agent__Conductor 5ef1474); every quote is in sources.json.
 
 > **Conflict of interest.** We sell SG/Send, a secure file transfer product, and services around it, which this review compares with the market. We have tried to keep the analysis to what public sources say, and every claim about SG/Send comes from its own records (its code and documents, as surveyed in a sourced fact sheet). Read the comparison with that in mind.
 
@@ -69,7 +69,7 @@ The question that separates products in every flow: **who can read the file, for
 - **Entrants from the AI side:** model providers now run file stores [A9 to A12]; agent protocols under neutral governance: A2A at the Linux Foundation from June 2025, MCP with "more than 10,000 published MCP servers" by December 2025 [A5, A8].
 
 ## 6. Forces
-- **Breaches and their cost.** CISA attributes the MOVEit campaign to CL0P (TA505) exploiting an unknown SQL injection flaw [M2]. Progress's annual report for the year to 30 November 2024 says: "We incurred expenses of $5.6 million and $1.5 million, net, related to the MOVEit Vulnerability" [M5]; uncertain: the quote does not name the year each figure covers. Its next annual report says it is "unable at this time to estimate the quantitative impact of any such liability" from class actions [M4]. (How M4 and M5 were read is under review: section 12.) Uncertain: CISA's "more than 3,000 U.S.-based organizations and 8,000 global organizations" refers to TA505's activity overall, not MOVEit alone [M2].
+- **Breaches and their cost.** CISA attributes the MOVEit campaign to CL0P (TA505) exploiting an unknown SQL injection flaw [M2]. Progress's own figures for the cost of the incident and its open class actions are in its annual filings, which we could not read at source (section 12); not verified, so no figures are given here. Uncertain: CISA's "more than 3,000 U.S.-based organizations and 8,000 global organizations" refers to TA505's activity overall, not MOVEit alone [M2].
 - **Regulation that names encryption.** GDPR Article 32 lists "the pseudonymisation and encryption of personal data" [K7]; the ICO says "When you transmit personal information, you should use encrypted communications, when available" [K8]; NIS2 Article 21 requires policies on "the use of cryptography and, where appropriate, encryption" [K9, secondary copy]; HIPAA's transmission security includes a mechanism to encrypt "whenever deemed appropriate" [K11, secondary copy]; DORA applies since 17 January 2025 [K10]; the EU Data Act since 12 September 2025 [K14].
 - **AI regulation.** The AI Act requires high-risk systems to be designed so they "can be effectively overseen by natural persons", and the people overseeing them to be enabled, "as appropriate and proportionate", among other things to "interrupt the system through a 'stop' button or a similar procedure" [K12, secondary copy]; the Commission now dates high-risk obligations from 2 December 2027, and 2 August 2028 for some [K13].
 - **Content-use terms.** The WeTransfer episode shows buyers react to licences over their content [C4 to C7]; Dropbox states it does not use content to build generative AI models [A17].
@@ -136,7 +136,7 @@ From SG/Send's own records only [F1 to F6]:
 - Gartner's current MFT definition and any Magic Quadrant (paywalled or refused) [not_read].
 - EU legal texts on EUR-Lex and the US eCFR refused our fetch at a bot check, which we did not get around; NIS2, HIPAA and the AI Act article are quoted from secondary copies [K9, K11, K12].
 - Grand View's [K1] and Fortune Business Insights' [K5] figures sit behind a bot check for direct fetches; a fetch agent read them once, and neither the maker nor the critic could re-read them. Two of the five MFT estimates rest on that.
-- Progress's filings [M4, M5]: sec.gov refused the first fetch tool as an undeclared automated tool, and the pages were then read through a second fetch tool. Whether that counts as getting around a refusal is with our conductor; until it rules, treat M4 and M5 as pending.
+- Progress's annual filings on sec.gov: sec.gov refused our fetch tool as an undeclared automated tool. A second fetch tool then read them, which our conductor ruled was getting around the refusal; those readings are withdrawn (moved to not_read) and nothing in this review rests on them.
 - cisa.gov denied direct fetches from our container; the critic could not re-read M2, M11, M26 or A19.
 - Market shares by vendor: no free source found.
 - Independent audits of any end-to-end service: none fetched.
