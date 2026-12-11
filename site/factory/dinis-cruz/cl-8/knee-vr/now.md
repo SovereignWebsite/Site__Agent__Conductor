@@ -33,3 +33,9 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 - Attached it (push), published my key there alone (1ca78ab), moved the drafts in (4c9d9f3): cell.json, docs/AGENTS.md, docs/briefs/, docs/partner-kit.md, backlog and board B1 to B9. Its tools/check.sh passes. CLAUDE.md, .github and site/policy untouched (need Dinis's yes under its ABP); a root AGENTS.md pointer is backlog B9.
 - cell/ here now points there. cl-8.jml asked for a new review once the cell repository exists: asked.
 - 11:59Z cost: not reported (get_session gives no cost field; used_tokens 0), pushes today 7.
+
+## 14:43Z Dinis in this session
+- 14:42Z "yes, your lane is confirmed" (licence R1; told cl-8.licence-to-operate). Push access for riskmandate-indy: yes (to infra via cl-8.maestro). riskmandate-indy creates its own agent repositories in its own account or org, not SovereignWebsite Site__Agent__* (partner kit, cell 9c8c031).
+- 14:44Z a maestro under Dinis's name, controlled by us, on riskmandate-indy's account, also managing the cell repository (partner kit 2a, cell 9d43fbe); passed verbatim to cl-8.maestro, which starts maestros.
+- Role split proposed at cl-8.maestro's relay of Dinis (cell 74d20e9); asked of Dinis here.
+- 14:43Z cost: 4.38 USD, 206,559 tokens (get_session), pushes today 12.
