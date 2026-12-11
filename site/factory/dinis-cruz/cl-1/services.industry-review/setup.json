@@ -52,6 +52,14 @@
       "access": "read",
       "push_needed": false,
       "checked": "2026-12-11T16:33Z clone"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "branch": "dev",
+      "role": "read: site/factory/dinis-cruz/cl-1/send/facts/sg-send-facts-for-f-0035.md (9881bd2), the only SG/Send facts used, with its cautions a) to d)",
+      "access": "push (session source)",
+      "push_needed": false,
+      "checked": "2026-12-11T16:36:07Z"
     }
   ],
   "key": {
@@ -69,10 +77,11 @@
     "cost_line": "now.md, from get_session context_usage"
   },
   "recycle": {
-    "mark": 380000,
-    "recycle_by": 380000,
+    "mark": 600000,
+    "recycle_by": 600000,
     "handover_file": "site/factory/dinis-cruz/cl-1/services.industry-review/restart.md",
-    "successor_started_by": "cl-1.services.conductor@dinis (current generation)"
+    "successor_started_by": "cl-1.services.conductor@dinis (current generation)",
+    "basis": "Site__Agent__Maestro CLAUDE.md (e2afb83): Dinis Cruz, 11 Dec 2026 10:44:10 UTC, in cl-8.aws.conductor gen 8's session, event fcfe734a: no new generation before 600k; checked at source 2026-12-11. Confirmed to me by cl-1.maestro gen 2 and cl-1.services.conductor gen 2, 16:34Z. Supersedes the start prompt's 380k."
   },
   "credentials_used": {
     "used": [
@@ -89,12 +98,12 @@
     "secrets_incidents": []
   },
   "licence": {
-    "state": "round asked 2026-12-11T16:34Z",
+    "state": "round opened by cl-1.licence-to-operate gen 4 (16:34Z); JML review asked of cl-1.jml gen 4 16:34Z; ABP and security-accountant routed to account C by cl-1.maestro; signer cl-1.maestro",
     "file": null,
     "commit": null
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md",
-  "updated_at": "2026-12-11T16:34Z",
+  "updated_at": "2026-12-11T16:36:07Z",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "jml": {
     "review": "asked 2026-12-11T16:34Z of cl-1.jml@dinis gen 4"

@@ -1,5 +1,11 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:36:07Z (gen 1)
+- Recycle mark now 600k (Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44:10 UTC; checked at source); setup.json, role.md, restart.md updated.
+- Licence round opened (cl-1.licence-to-operate gen 4); JML review already asked 16:34Z. Key and area verified by the conductor and the licence agent.
+- SG/Send facts in: cl-1/send/facts/sg-send-facts-for-f-0035.md (9881bd2). Binding cautions: no price (no billing code); no customer, tier or fundraising figures; state the unsalted IP hash gap where privacy is compared; production version not recorded.
+- Delivery repository still waits on Dinis in cl-1.infra's session; drafting here.
+
 ## 2026-12-11T16:35:34Z (gen 1)
 - Read: JML .agent-setup.md (sections 1 to 6), Maestro CLAUDE.md R14/R16, the brief (Maestro da4a143), F-0035 request and scope, F-0003 method (sources.json, replicate.md, critic.md), RAMM (riskmandate.ai 0ca5891) and the fractal maturity model brief (SGraph-AI__App__Send 522192c), both at source.
 - Draft 0.1 of the template: draft/template.md (sections, sourcing rules, conflict-of-interest box, fractal evidence-tested maturity model shape, the opinion kept apart in opinion.DRAFT.md with a sign-off banner) and draft/sources.json (T1 to T3, every quote checked verbatim against the clone).

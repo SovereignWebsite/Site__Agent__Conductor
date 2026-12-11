@@ -29,10 +29,21 @@
   },
   "state": "onboarding; template draft 0.1 in draft/; next: the secure file transfer review",
   "waiting_on": [
-    {"what": "JML joiner review", "who": "cl-1.jml@dinis gen 4", "since": "2026-12-11T16:34Z"},
-    {"what": "licence round", "who": "cl-1.licence-to-operate@dinis gen 4", "since": "2026-12-11T16:34Z"},
-    {"what": "delivery repository Site__Delivery__F-0035__Secure-File-Transfer", "who": "cl-1.infra@dinis gen 2", "since": "2026-12-11T16:31Z"},
-    {"what": "SG/Send facts file for F-0035", "who": "cl-1.send.conductor@dinis", "since": "2026-12-11T16:32Z"}
+    {
+      "what": "JML joiner review",
+      "who": "cl-1.jml@dinis gen 4",
+      "since": "2026-12-11T16:34Z"
+    },
+    {
+      "what": "licence round",
+      "who": "cl-1.licence-to-operate@dinis gen 4",
+      "since": "2026-12-11T16:34Z"
+    },
+    {
+      "what": "delivery repository Site__Delivery__F-0035__Secure-File-Transfer",
+      "who": "cl-1.infra@dinis gen 2",
+      "since": "2026-12-11T16:31Z"
+    }
   ],
-  "updated": "2026-12-11T16:35:34Z"
+  "updated": "2026-12-11T16:36:07Z"
 }
