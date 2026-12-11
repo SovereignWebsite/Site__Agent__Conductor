@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:07Z
+- Live debrief draft 4 (12315cd) checked, live equals dev: contact K-01 to K-03 pass, PDF tagged, 19 pages, all titles; axe 0 on desktop. Still open: slides 5 and 6 table wrappers not keyboard-reachable at 375px (tabindex, role, aria-label). Sent to the conductor. My own reminder for a live recheck cancelled (done).
+
 ## 2026-12-11 11:05Z
 - Debrief draft 3 (2fc5cbb, 19 slides) checked from dev's files: K-01 to K-03 pass, PDF tagged with 19 pages and all titles, axe 0 at desktop light and dark. One fix sent: at 375px the scrolling table wrappers on slides 5 and 6 are not keyboard-focusable (axe scrollable-region-focusable); tabindex="0", role="region" and aria-label. Live recheck when deployed.
 
