@@ -55,7 +55,7 @@
     "own signing key made in this session (public half 1896352)",
     "vault keys lw6wfak9 (full and read form) and iyrukqrv sealed to me by gen 7 (e3c9199): not opened by gen 8"
   ],
-  "updated_at": "2026-12-10T22:25Z",
+  "updated_at": "2026-12-11T10:46Z",
   "model": {
     "how": "read from get_session (session_context.model and last_served_model) at each wake; never typed here",
     "last_read": "2026-12-10T19:16Z, read from get_session (gen 8), default model"
@@ -183,8 +183,9 @@
     "confirmation": "Dinis's one-sentence yes in this session: not yet given"
   },
   "recycle": {
-    "at": "380k tokens (get_session context_usage.used_tokens)",
-    "exception": "while Dinis works in this session: compact and reload (restart.md gen 8 block) instead of recycling",
+    "at": "600k tokens (get_session context_usage.used_tokens), and only if compaction has not happened (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83)",
+    "exception": "while Dinis works in this session: compact and reload instead",
+    "hook": ".claude/settings.json SessionStart compact matcher, tools/after-compact.sh (this repository)",
     "successor": "started by cl-8.maestro"
   },
   "title": "🟢 ⏳ 🧭 cl-8.crm.conductor@dinis (gen 8)"

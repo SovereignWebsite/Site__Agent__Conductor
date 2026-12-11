@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 10:46 UTC 11 Dec: recycle at 600k
+
+- Dinis (11 Dec 10:44:10Z, cl-8.aws.conductor's session, event fcfe734a), relayed by cl-8.maestro gen 15 (Site__Agent__Maestro CLAUDE.md e2afb83, signed, verified): no new generation before 600k context, if compaction has not happened; every agent's home has the compaction reload hook. My setup.json and restart.md moved to 600k; this repository has the hook.
+- Hook by clone of each home (dev): present in CRM, UX, LLM, Dev-iOS, Security, QA, Researcher, Design; missing in Ontologist, Librarian, Outreach, Agile-Cells: those four asked to add it. security g1 (~415k) and qa g1 (~397k) told: drop ♻️, no gen 2 now; security gen 2 stays unstarted. The other six (blackhat-eu, ux, llm-dev, ios, researcher, designer) have the hook and are under 380k: told at their next wake, not woken for this.
+
 ## 22:25 UTC 10 Dec: parent is cl-8.maestro gen 15
 
 - cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA): key 5dc21ee checked (file alone, signed by it, names its session); gen 14 sealed its vault to gen 15 (a4afd99, signed by gen 14). Gen 14 archived. ABP CRM1 and CRM2 fixed (5349dfa); CRM3 (Dinis's lane sentence here) open.
