@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-11 11:05Z
+- Debrief draft 3 (2fc5cbb, 19 slides) checked from dev's files: K-01 to K-03 pass, PDF tagged with 19 pages and all titles, axe 0 at desktop light and dark. One fix sent: at 375px the scrolling table wrappers on slides 5 and 6 are not keyboard-focusable (axe scrollable-region-focusable); tabindex="0", role="region" and aria-label. Live recheck when deployed.
+
 ## 2026-12-11 11:04Z
 - Debrief draft 2 (a9a02f0, 17 slides) checked from dev's files (live still on draft 1): axe 0 violations, phone width fine, PDF 17 pages with all titles, my slide 10 correct. Still open: K-02 link text "Contact us"; PDF untagged. Sent to the conductor.
 
