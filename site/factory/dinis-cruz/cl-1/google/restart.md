@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- JML review asked of cl-1.jml@dinis gen 3 (session_018yvwtMfaF7Q3TT3L9hfrmr); licence round told to cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6).
+- JML passed (Site__Agent__JML bef1a67); licence round told to cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6).
 - The cell's record lives in SovereignWebsite/AgileCell__Platform__Google dev, docs/ (charter.md, map.md, backlog.md), backlog.json and board.json; clone it and run tools/setup-signing.sh there too.
 - Site__Tool__Google__Appdata and Contacts exist (IaC 741f6e5), kept by cl-1.google.tools; appdata DNS and certificate pending.
 
