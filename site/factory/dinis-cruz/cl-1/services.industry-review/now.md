@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-11T16:39:42Z (gen 1)
+- JML joiner review: conditions (Site__Agent__JML 5055449). Fixed here: IR2 every credential present named in setup.json credentials_used and role.md's R16 line (names from env | cut -d= -f1, never values); IR3 decisions-first in full in role.md; IR4 Key and Recycle headings in restart.md; IR6 basis.words quotes the part of Dinis's words relied on. IR5 kept as habit (times after the act from date -u). IR7 and IR8 wait on others; IR9 title to 🟢 when the review lands. Re-check asked.
+- Research: four fetch sub-agents gathering public sources (MFT vendors and breaches; consumer and E2EE; market size and regulation; AI and agentic flows). Market and regulation in: 14 sources; EUR-Lex and eCFR refused at a bot check (not got around).
+
 ## 2026-12-11T16:36:07Z (gen 1)
 - Recycle mark now 600k (Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44:10 UTC; checked at source); setup.json, role.md, restart.md updated.
 - Licence round opened (cl-1.licence-to-operate gen 4); JML review already asked 16:34Z. Key and area verified by the conductor and the licence agent.
