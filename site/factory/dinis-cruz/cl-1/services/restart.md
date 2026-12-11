@@ -10,9 +10,9 @@ A new session of me (gen 2 onwards) is started by cl-1.maestro (parent-only rule
 Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/services/) for how the Factory is run; cl-3's for the account C counterpart.
 
 ## Recycle
-At 380k tokens (recycle mark and recycle-by, .agent-setup.md 6.1, Dinis 7 Dec): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
+At 600k tokens (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44 UTC; was 380k): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
 
-## Hand-over state (gen 2, written 2026-12-11 16:32Z, context ~335k; kept current until the recycle)
+## Hand-over state (gen 2, written 2026-12-11 16:32Z, context ~340k; recycle mark now 600k; kept current until the recycle)
 
 Gen 2: signing sha256:9178e3c25c0e7062 (here 9479955; Site__Factory 89bcaa0; all delivery repositories). Successor: make your own key, send the public file to gen 2 to publish in place (6.3), or ask cl-1.maestro if gen 2 is gone. Site__Factory is attached for push in gen 2; attach it again (add_repo push) and copy the signing git config. Gate every Factory commit on `node tools/check.mjs` printing ok, and rebuild the Deliveries page (python3 tools/deliveries.py) after any board change. An agent named on a public page needs a published key and a line in team/site/known-agents.txt.
 

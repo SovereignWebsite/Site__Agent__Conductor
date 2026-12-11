@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started two sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-11 16:33Z (gen 2)
+- Recycle mark is now 600k (Site__Agent__Maestro CLAUDE.md e2afb83, read at source: Dinis 11 Dec 10:44:10 UTC, event fcfe734a), relayed by cl-1.maestro; setup.json, role.md and restart.md updated. The gen 2 hand-over block stays in restart.md and is kept current.
+- cl-1.infra: F-0035's repository is drafted (words read at source) and waits on Dinis's word in its session, bundled with cl-1.maestro's nine items.
+
 ## 2026-12-11 16:32Z (gen 2)
 - cl-1.decisions decided b) for F-0035 (Site__Agent__Decisions 191e813, read at source): maker now, critic at first draft. Started cl-1.services.industry-review@dinis gen 1 (session_018yvwtNCLv1tjfEi4hpoUh8), start prompt start-prompts/cl-1.services.industry-review-gen1.md (bedc572; live sessions at 16:31Z: cl-1.jml is gen 4, session_018yvwtQruxK95SaJFLZEPty). Asked cl-1.infra for Site__Delivery__F-0035__Secure-File-Transfer. cl-1.send.conductor is compiling SG/Send facts with sources.
 
