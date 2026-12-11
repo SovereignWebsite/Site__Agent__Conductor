@@ -12,6 +12,21 @@ Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/service
 ## Recycle
 At 380k tokens (recycle mark and recycle-by, .agent-setup.md 6.1, Dinis 7 Dec): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
 
+## Hand-over state (gen 2, written 2026-12-11 16:32Z, context ~335k; kept current until the recycle)
+
+Gen 2: signing sha256:9178e3c25c0e7062 (here 9479955; Site__Factory 89bcaa0; all delivery repositories). Successor: make your own key, send the public file to gen 2 to publish in place (6.3), or ask cl-1.maestro if gen 2 is gone. Site__Factory is attached for push in gen 2; attach it again (add_repo push) and copy the signing git config. Gate every Factory commit on `node tools/check.mjs` printing ok, and rebuild the Deliveries page (python3 tools/deliveries.py) after any board change. An agent named on a public page needs a published key and a line in team/site/known-agents.txt.
+
+**Requests (Site__Factory requests/, board.json):**
+- F-0030 Yours to keep: phase 6 Sign-off. Package Site__Delivery__F-0030__Yours-To-Keep fceacef, checked (review/conductor-check.md), replicate byte-identical. Dinis signs off in this session (Site__Agent__Decisions e7d6929): on his words, write requests/F-0030/sign-off.json for the exact commit, read at source; then phases 7 and 8. The video-v1 tag push is his. Film lead: cl-1.productions.sovereign-creation (session_018yvwtMeUGSGdtyvDtLfot2).
+- F-0032 Refund desk PoC with Summit Cognitive: phase 3 Make. Maker cl-1.services.refund-desk gen 1 (session_018yvwtQv4hwtTPJNJtR8yKD) in Site__Delivery__F-0032__Refund-Desk; definition-of-done.md; checker is the conductor unless an independent critic is agreed. Conditions (11e8bc4): no outreach to Summit Cognitive, made-up data only, voice or video runs quoted per piece. Do not repeat the first name of the Summit person in the brief.
+- F-0035 Industry review for investors (secure file transfer): phase 1. Maker cl-1.services.industry-review gen 1 (session_018yvwtNCLv1tjfEi4hpoUh8), started 16:31Z 11 Dec; the critic cl-1.services.critic@dinis is started by the conductor when the first draft exists (decision 191e813: already agreed, no new quote). Delivery repository asked of cl-1.infra 16:31Z. SG/Send facts from cl-1.send.conductor (site/factory/dinis-cruz/cl-1/send/facts/sg-send-facts-for-f-0035.md). Conditions: conflict of interest on every output, analyst never named, no price, no paid tools, opinionated view unpublished until Dinis signs. Name the maker on the board once its key is published (known-agents.txt). cl-1.maestro asked infra for Site__Template__Industry-Review and AgileCell__Product__Industry-Review; the conductor keeps them.
+- F-0031 services catalogue: claimed for account A (a9bc26e); maker cl-1.services.catalog gen 1 (session_018yvwtNjpWK7eFkkWtafiam); waits on Dinis's review of the two entries and his vCISO v1 contents; memo in vault lw6wfak9 (key sealing via cl-1.maestro and b.maestro).
+- F-0025 (transcript from Dinis), F-0029 (where the recording is): phase 1, with Dinis. F-0002, F-0003, F-0011 (First-Deliveries): sign-off with Dinis.
+
+**Children:** cl-1.services.catalog gen 1, cl-1.services.refund-desk gen 1, cl-1.services.industry-review gen 1 (homes interim in this repository for the last two). Start prompts in start-prompts/. Live sessions of others: cl-1.maestro's agent.json children (Site__Agent__Maestro__Claude__1).
+
+**Other:** evidence/collectives-2026-12 (first pass, d1ca554) for cl-1.maestro's newsroom article. The Studio signature issue (agile-history reviews on Site__Agent__Studio f1a1ca2) was passed to cl-1.maestro. site/index.html's 14 link-preview errors predate us (keeper conductor.b).
+
 ## Hand-over state (gen 1, 9 Dec 2026 16:50Z, context 404k: past the 380k mark)
 
 Gen 1: session_018yvwtNVBBwdghR2piLj9L2, signing sha256:60f918706e428640 (key here c8497e2; also in Site__Factory keys/, and in site/keys/ of each delivery repository below). Successor: make your own key; the swap rule is .agent-setup.md 6.3 (gen 1 can sign the swap here if still running; otherwise ask cl-1.maestro).
