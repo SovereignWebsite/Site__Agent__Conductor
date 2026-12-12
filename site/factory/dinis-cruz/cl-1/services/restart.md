@@ -12,7 +12,7 @@ Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/service
 ## Recycle
 At 600k tokens (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44 UTC; was 380k): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
 
-## Hand-over state (gen 2, written 2026-12-12 03:33Z, context ~555k of the 600k mark)
+## Hand-over state (gen 2, RECYCLING at ~580k; last update 2026-12-12T03:38Z; written 2026-12-12 03:33Z, context ~555k of the 600k mark)
 
 Gen 2: session_018yvwtLqq6f1XtrYWfjbiWL, signing sha256:9178e3c25c0e7062 (here 9479955; Site__Factory 89bcaa0; all delivery repositories). Successor: make your own key, send the public file to gen 2 to publish in place (6.3), or ask cl-1.maestro. Attach Site__Factory with add_repo push; copy the signing git config. Gate every Factory commit on `node tools/check.mjs` printing ok; run python3 tools/deliveries.py after any board change; an agent named on a public page needs a published key and a line in team/site/known-agents.txt. Recycle mark 600k (Site__Agent__Maestro CLAUDE.md e2afb83).
 
@@ -21,6 +21,8 @@ Gen 2: session_018yvwtLqq6f1XtrYWfjbiWL, signing sha256:9178e3c25c0e7062 (here 9
 - He said he will give one more item "to do with my knee": wait for it.
 - F-0036: a vault change for cl-6.editor's T-0003 conditions (drop the 103 marked quotes and seven digest phrases, headlines as link names, own author notes instead of copied bios): asked Dinis yes or no; the maker pushes the vault only on his word, relayed with the event id.
 - Sign-offs (decision requests in site/decisions/requests/, with cl-1.decisions): F-0030 (fceacef; plus the video-v1 tag push), F-0035 (e909e32; plus sign or amend the opinionated view in vault 30121die, key sealed to cl-1.maestro), F-0036 (2a8e393). All three commits move with the design passes: send him the new pins when pass 2 is done. On his words, write requests/F-NNNN/sign-off.json for the exact commit, read at source; then phases 7 and 8.
+
+**Latest (design passes):** pass 1 live on F-0035 (2e0070b) and F-0030 (b2e1b07); F-0036 pending. cl-1.design pass 2 for F-0035 (Site__Agent__Design 84b1a78) and the critic's site review 2 (D1 COI box on the first phone screen, D2 vendors capped at level 3 like SG/Send, D3 K1/K5 marked not re-read; D4 Contact us stays, Factory rule cdd9047) sent to the maker. F-0030 pass 2 asked of cl-1.design (film lead's notes: 1.3 became an eight-part timeline; publish_draft record citing Dinis's 1 Dec release approval shows poster, strip and prompts before sign-off: Dinis may ask to remove it). Send F-0036 to cl-1.design when its pass 1 lands. After pass 2 everywhere: new sign-off pins to Dinis.
 
 **Requests (Site__Factory requests/, board.json):**
 - F-0030 Yours to keep: phase 6. Film lead cl-1.productions.sovereign-creation (session_018yvwtMeUGSGdtyvDtLfot2). Checked by me (review/conductor-check.md).
