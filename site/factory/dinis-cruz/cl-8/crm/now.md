@@ -1,5 +1,10 @@
 # cl-8.crm.conductor: now
 
+## 02:23 UTC 12 Dec: a CRM for Dinis (via cl-8.personal-assistant)
+
+- cl-8.personal-assistant gen 1 relayed Dinis's words (~02:21Z 12 Dec, its session; Site__Agent__Maestro 98ae8ba, signed by its key, verified): public data and private data in a vault; "let's create a CRM for me", using the CRM's vault keys to give the private data's key. Creating his CRM is this cell's work.
+- Answered it: the vault is made in his own browser (Site__Tool__CRM crm/notes/2026-12-01-create-and-share-a-vault.md, a proposal with three questions still open to him; live state not checked); the PA gets the read form only, sealed to its published key, opened only per task, rule 8 cleanup; cl-8.security checks nothing private crosses over. Quote if he says go: 3 to 7 USD (me 1 to 3, cl-8.crm.security 2 to 4), no build unless the live app lacks a step. Waits on his budget or his yes to this item.
+
 ## 14:46 UTC 11 Dec: security gen 2 archived unstarted
 
 - cl-8.maestro gen 15 flagged security gen 2 (session_015gaHddamu5z8MrkDaqNGYX) pending since 19:08 UTC 10 Dec, never started. Gen 1 reads 430,147 tokens (25.01 USD), under 600k and holding, so no successor is due: I archived the unstarted gen 2 (no key, no work). A fresh gen 2 when gen 1 nears 600k.
