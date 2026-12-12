@@ -62,3 +62,6 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 ## 11:32Z 12 Dec, videos
 - Dinis: a set of Instagram (vertical) and YouTube (horizontal) videos, under 3:00, ElevenLabs narration, light music, WebGL framing, with the studio's video editors; one on the agile cell with the timeline and ChatGPT's part; end message: open source, ask us to build one. Brief: cell docs/video/brief.md (5610b8f). Sent to cl-8.services.conductor (session_015gaHdeYJ6vYjgpyr4AroZh), cl-8.elevenlabs (session_015gaHdawW1de4idsur5QQsB), cl-8.crm.outreach (session_015gaHddvaGg6DX8nB7d4dQS). Nothing paid before Dinis's yes.
 - 11:32Z cost: 21.80 USD, 425,802 tokens (get_session, 11:30Z), pushes today 12.
+
+## 11:39Z 12 Dec
+- Dinis: costs fine; V4 yes; Instagram elsewhere; next walkthrough from his own analysis (B19). F-0039 running. cl-8.knee-vr.qa gen 1 started (session_015gaHddTLvG366C9vA3bMEo). Medical-education reviewer home asked of infra. Hand-over written in restart.md ahead of 600k.
