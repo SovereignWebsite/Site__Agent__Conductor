@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 19:27Z: gen 5 vouches gen 6 and retires
+- Gen 6 (session_015gaHdecnEWuXborQ9sFDVa, started by cl-8.maestro gen 15 on Site__Agent__Maestro a4054b6): key commit 5d8a14b adds only site/keys/cl-8.services.conductor-6.json (signing sha256:a037e2d7db8bf325), trailer Agent: cl-8.services.conductor-6@dinis; its signature verifies against that key alone (checked by me). Vouched. Gen 5's key marked retired in this commit (status field only). Nothing unpushed; title ⚫.
+
 ## 2026-12-12 19:25Z: gen 5 at 649k: hand-over
 - Context 648,983 (get_session 19:23Z); Dinis not active here since ~11:38Z, so recycle at the 600k mark. Hand-over: restart.md top block. Asked cl-8.maestro gen 15 to start gen 6. Title ♻️.
 
