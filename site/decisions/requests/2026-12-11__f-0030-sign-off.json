@@ -5,7 +5,7 @@
  "account": "A (cl-1)",
  "asked_at": "2026-12-11T14:41:00Z",
  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
- "title": "F-0030 Yours to keep: Dinis's sign-off of the delivery at commit fceacef",
+ "title": "F-0030 Yours to keep: Dinis's sign-off of the delivery at f3894b2 (after his design passes)",
  "change": {
   "repository": "SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep",
   "branch": "dev",
@@ -13,7 +13,7 @@
    "**"
   ]
  },
- "why": "Phase 6 of the Factory flow needs Dinis's own yes on the exact commit, read at source. The film v0.12 he approved on 1 Dec is packaged at fceacef: live at https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/ with the awaiting sign-off banner; checked by me (Site__Factory requests/F-0030/review/conductor-check.md); replicate.md tried from clean clones by the film lead, re-render byte-identical to the released file, vault copies match, his signature verifies 8 of 8 (checks.md section 6). Only Dinis can sign off; please put it to him, with the link.",
+ "why": "Phase 6 of the Factory flow needs Dinis's own yes on the exact commit, read at source. The film v0.12 he approved on 1 Dec is packaged at fceacef: live at https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/ with the awaiting sign-off banner; checked by me (Site__Factory requests/F-0030/review/conductor-check.md); replicate.md tried from clean clones by the film lead, re-render byte-identical to the released file, vault copies match, his signature verifies 8 of 8 (checks.md section 6). Only Dinis can sign off; please put it to him, with the link. Updated 2026-12-12T03:41Z: after the two design passes Dinis asked for (event bf6584a0), the sign-off pin is f3894b2 (live, checked at source).",
  "quote": {
   "what": "no new session, no paid run",
   "money": "none"
@@ -32,7 +32,7 @@
   "unfixed_vulnerability": false
  },
  "options": [
-  "a) signed off at fceacef: the results show, the banner goes",
+  "a) signed off at f3894b2: the results show, the banner goes",
   "b) changes first (say which)"
  ],
  "recommendation": "put to Dinis; also the video-v1 tag push in the cell, which only he does (decision 2026-12-07__video-v1-release-tag)",

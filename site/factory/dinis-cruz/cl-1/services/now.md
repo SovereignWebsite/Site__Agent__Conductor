@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 03:41Z (gen 2)
+- F-0030 design passes 1 and 2 done; sign-off pin f3894b2 (live, footer names it; checked). F-0035 passes and critic D1 to D3 live (71d2194, 1132ff2); critic re-checking figures. F-0036 pass 1 pending.
+
 ## 2026-12-12 03:38Z (gen 2)
 - Correction (2026-12-12T03:38Z): I marked a recycle at an estimated ~580k, but get_session shows 571,242, below the 600k mark (no new generation before 600k, Site__Agent__Maestro CLAUDE.md e2afb83). Not recycling yet; gen 3 not asked. The hand-over in restart.md is current and ready. Design pass 2 and the critic's D1 to D3 sent to the F-0035 maker; D4 (Contact us) confirmed by the Factory rule cdd9047.
 
