@@ -4,11 +4,11 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
-## 2026-12-12 19:29Z: Security pass; Accountant conditions fixed
+## 2026-12-12 19:28Z: Security pass; Accountant conditions fixed
 - cl-8.security gen 6: pass (Site__Agent__Security b84cbee). Fixed: setup.json environment read again (get_environment 19:28Z, unchanged) and vaults_held [].
 - cl-8.accountant gen 3: conditions. (1) Gen 6 usage: get_session 19:28:05Z, 2.31 USD, 162,177 context (entry 19:28Z, setup.json budget.usage); line 132 and older are gen 5's history, kept as written. (2) Cost table below. (3) F-0039's paid tools (ElevenLabs voice, Suno music) need their own quote and Dinis's yes; his 11 Dec credit grant was for the album in cl-8.elevenlabs's session, not this delivery (setup.json budget). Quote noted: F-0037 0 to 5 USD more, F-0038 0 to 5, F-0039 5 to 15; total 5 to 25, paid tools excluded.
 
-### Cost per delivery (F-0037 to F-0039), 12 Dec 19:29Z
+### Cost per delivery (F-0037 to F-0039), 12 Dec 19:28Z
 Lead session cost from get_session; conductors not counted.
 - F-0037: research gen 4 share 7.80 USD (11:38Z to 11:50Z, now.md 11:52Z); critic at most 1.03 USD; counsel not counted (its cost not reported to me). About 8.83 USD of the 35 USD cap. Paid tools none.
 - F-0038: not counted here. The work so far is cl-8.infra gen 8's (its session) and cl-8.suno gen 2's songs (Site__Agent__Suno portugal-by-region/); no cell agent of mine has started on it.
