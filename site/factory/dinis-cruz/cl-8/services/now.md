@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:46Z: critic stays gen 4
+- Critic gen 4 asked to recycle at ~299k under the old 250k line (hand-over Site__Factory b663ff0). Told it: 600k rule (Dinis 11 Dec, Maestro CLAUDE.md e2afb83); stay, take the F-0039 early look (b4a18ad), and checks for F-0037 to F-0039.
+
 ## 2026-12-12 11:45Z: F-0039 frame proof 1
 - Visualisation gen 2: proof 1 at Site__Factory b4a18ad (team/visualisation/f0039/: stills and small review copies, 16:9 and 9:16), three.js frame reusing the cell's knee model; ~7.5 rendered frames a second (a 3-minute master ~12 min). Sent to the knee-vr conductor and critic gen 4. Next: scripts to Dinis via me; local captures. Cost delta to come with its next usage reading.
 
