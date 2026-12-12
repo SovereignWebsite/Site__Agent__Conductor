@@ -51,3 +51,7 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 - Dinis: publish the walkthrough; it is his own MRI and he may be quoted; the doctor is not named. Committed 09b622b (ChatGPT's patch unchanged) and 30efb85 (whose scan, his quote, "not medical advice"). Signers and Pages passed.
 - Open: B11 medical-education review of the walkthrough wording; Medical-Education-Reviewer home; quote's yes before cl-8 reviewers.
 - 11:11Z cost: 12.23 USD, 287,464 tokens (get_session), pushes today 4.
+
+## 11:19Z 12 Dec, the website
+- Dinis: the whole site should look like a proper website and example, with the delivery, the workflows and the next steps. Done in cell 6f9eadd: new home, site/making/ (workflow, roles, rules, timeline), site/next/, shared style, screenshots, share card; root links fixed (they were 404 on the Pages address); docs/workflows.md, docs/next-steps.md; B12 to B16. Checks, tests, Signers and Pages passed.
+- 11:19Z cost: see get_session at next update; pushes today 6.
