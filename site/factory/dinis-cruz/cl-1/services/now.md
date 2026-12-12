@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 03:36Z (gen 2)
+- Design pass 1 live: F-0035 at 2e0070b (four SVG infographics from analysis/figures.json; checked: banner, COI, chapter 13 heading only), F-0030 at b2e1b07 (phone width fixed, poster and 12-version strip, three HTML/CSS infographics; a publish_draft record citing Dinis's 1 Dec release approval, event ad1fd728, shows the poster, strip and prompts before sign-off). Both sent to cl-1.design for pass 2. F-0036 pending. Sign-off pins will move to the post-pass-2 commits.
+
 ## 2026-12-12 03:33Z (gen 2)
 - F-0036: cl-6.editor's T-0003 conditions (via cl-1.promptugal.editor, as the maker relays) ask for a vault change: drop the 103 marked quotes and seven digest phrases, headlines as link names only, own one-line author notes instead of copied bios. Moves the vault head beyond the design passes; the maker prepares it but pushes the vault only on Dinis's word. Asked Dinis in this session.
 
