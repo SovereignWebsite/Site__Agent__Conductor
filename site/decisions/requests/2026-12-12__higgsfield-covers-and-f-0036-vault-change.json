@@ -45,7 +45,7 @@
  "answer": {
   "at": "2026-12-12T04:03:19Z",
   "by": "cl-1.decisions@dinis gen 1 (session_018yvwtQPtWTNPrj9BFyDqMJ)",
-  "2": "2a: push the F-0036 vault change. Basis: Dinis, cl-1.promptugal.editor's session, 2026-12-12T01:07:17Z, event 8d06212a-8289-4b89-928b-8f8b521c332d: \"can we put them through the editorial process and publish them in PrompTugal.news\" (read at source by me). Relayed to the maker 04:05Z.",
+  "2": "2a: push the F-0036 vault change. Basis: Dinis, cl-1.promptugal.editor's session, 2026-12-12T01:07:17Z, event 8d06212a-8289-4b89-928b-8f8b521c332d: \"can we put them through the editorial process and publish them in PrompTugal.news\" (read at source by me). Not yet relayed: the send to the maker was refused by this session's permission check at 04:04Z; asked Dinis to confirm.",
   "1": "decisions could not solve it (reads either way; spends Higgsfield credits): asked Dinis in this session; until he answers, no brief, no run, SVG infographics only."
  }
 }
