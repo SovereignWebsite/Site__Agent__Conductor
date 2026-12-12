@@ -159,7 +159,7 @@
     "signing_fingerprint": "sha256:a037e2d7db8bf325",
     "vouched": "gen 5, 1dac639"
   },
-  "title": "🟣 ▶️ 🧭 cl-8.services.conductor@dinis (gen 6)",
+  "title": "🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 6)",
   "recycle": {
     "mark": "600k context, not before",
     "how": "♻️ in title, hand-over in restart.md top block, successor started by cl-8.maestro",
