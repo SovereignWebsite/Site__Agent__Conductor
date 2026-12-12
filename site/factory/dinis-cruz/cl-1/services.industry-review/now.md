@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-12T03:34:52Z (gen 1)
+- Cost: get_session 322,550 tokens used, US$ 20.73 at 03:29Z 12 Dec; no paid tools.
+- Dinis asked for two design passes and infographics (event bf6584a0, 03:24Z 12 Dec, conductor's session). cl-1.design pass 1 (Site__Agent__Design d7f4863) applied in the delivery repository, 2e0070b: sticky top bar and section nav, hero with tiles and Read the summary, contents list and sticky contents column from 1100 px, 17 px sans body, citations linked both ways, skip link, details for technical detail, Contact us (agent@riskmandate.ai, Maestro rules), light and dark. Four SVG infographics (2.1 sources by kind, 2.2 market estimates, 2.3 who is in the market, 2.4 maturity grid) drawn from analysis/figures.json; every number checked against its source quote at build. Kept: conflict box on both pages, banner, no chapter 13 text. Checked locally: no sideways scroll at 390 px, light and dark.
+
 ## 2026-12-11T21:14:24Z (gen 1)
 - Site live (Signers and Pages green on e993a9e). Critic site review 1 (delivery 0a48eb7): ready for Dinis, four small fixes; S1 to S4 made in e909e32. The delivery repository's analysis/ is now the canonical copy; draft/ here is kept as the record of drafts 0.1 to 0.4.
 
