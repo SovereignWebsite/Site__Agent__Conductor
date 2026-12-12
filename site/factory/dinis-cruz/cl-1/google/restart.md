@@ -9,6 +9,8 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - The cell's record lives in SovereignWebsite/AgileCell__Platform__Google dev, docs/ (charter.md, map.md, backlog.md), backlog.json and board.json; clone it and run tools/setup-signing.sh there too.
 - Site__Tool__Google__Appdata and Contacts exist (IaC 741f6e5), kept by cl-1.google.tools; appdata DNS and certificate pending.
 
+- Twin: cg-1.google.conductor@dinis (ChatGPT, Dinis's SovereignWebsite ChatGPT project) may send commits or PRs to the cell's repositories. Dinis's rule, relayed by cl-1.maestro 12 Dec 16:12Z (roster Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/chatgpt-twins.md, 500ba61): "this need to be very carefully reviewed, and if all good, merged". Review as an outside change (author named, scope matches, no secrets, no workflow or permission changes, base dev); relayed, so confirm with Dinis in this session before the first merge.
+
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
 1. `date -u`; `git pull` on dev.
