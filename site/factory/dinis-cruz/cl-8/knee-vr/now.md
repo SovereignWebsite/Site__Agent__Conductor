@@ -65,3 +65,6 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 
 ## 11:39Z 12 Dec
 - Dinis: costs fine; V4 yes; Instagram elsewhere; next walkthrough from his own analysis (B19). F-0039 running. cl-8.knee-vr.qa gen 1 started (session_015gaHddTLvG366C9vA3bMEo). Medical-education reviewer home asked of infra. Hand-over written in restart.md ahead of 600k.
+
+## 11:57Z 12 Dec, at the 600k mark
+- Narrated lesson of Dinis's own knee findings live (cell f991676, 06f04bf). QA review in (d392e27). ♻️: hand-over update at the top of restart.md; successor asked of cl-8.maestro.
