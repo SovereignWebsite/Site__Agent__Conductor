@@ -76,7 +76,9 @@
       "cost_usd": 2.31,
       "context_tokens": 162177,
       "output_tokens": 13382
-    }
+    },
+    "paid_tools_F-0039": "F-0039's paid tools (voice: ElevenLabs credits; music: Suno credits) need their own quote and Dinis's yes for this delivery; Dinis's 11 Dec credit grant was for the album in cl-8.elevenlabs's session, not F-0039 (cl-8.accountant gen 3, 12 Dec)",
+    "quote_F-0037_to_F-0039": "cl-8.accountant gen 3, 12 Dec, Claude cost only, estimates: F-0037 0 to 5 USD more, F-0038 0 to 5, F-0039 5 to 15 more; total 5 to 25; paid tools excluded"
   },
   "repositories_by_kind": {
     "agent_type": [
@@ -170,7 +172,7 @@
     "id": "env_01SXbi2s3vpJYxREyCxBU5em",
     "name": "Default (personal)",
     "network": "unrestricted",
-    "read_at": "get_environment 2026-12-10T19:08Z",
+    "read_at": "get_environment 2026-12-12T19:29Z (gen 6): unchanged from gen 5's reading of 10 Dec: Default, personal, unrestricted, same four variable names, no network secrets, no setup script",
     "credential_names": [
       "OPEN_ROUTER_KEY",
       "SG_SEND_ACCESS_TOKEN",
@@ -192,5 +194,6 @@
       "event": "1e976654-cd2c-4d06-8867-cd95950baa59",
       "at": "2026-12-12T11:36:26Z"
     }
-  ]
+  ],
+  "vaults_held": []
 }
