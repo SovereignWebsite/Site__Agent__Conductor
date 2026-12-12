@@ -1,5 +1,8 @@
 # cl-1.services.critic@dinis: now
 
+## 2026-12-12T03:41:40Z (gen 1)
+- Re-check of design pass 2 and fixes (1132ff2): D1 to D3 met, every figure number checked against its quote, rebuild byte-identical, phone clean. Verdict: ready for Dinis (delivery 1bd804a).
+
 ## 2026-12-12T03:38:18Z (gen 1)
 - D4 withdrawn: the contact address rule is Site__Factory CLAUDE.md line 3 (6aacb51), Dinis 5 Dec 2026 11:47:38 UTC, signed record Site__Agent__Decisions cdd9047, checked at source. D1 to D3 stand.
 

@@ -27,18 +27,13 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "checks": "site/factory/dinis-cruz/cl-1/services.industry-review/draft/ (37b27ba); later SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer"
   },
-  "state": "site review 2 (design pass 1, 2e0070b) written (delivery 9df1bb1): ready with fixes D1 to D3 (D4 withdrawn)",
+  "state": "F-0035 site after design pass 2 checked (delivery 1bd804a): ready for Dinis; idle until a new revision",
   "waiting_on": [
     {
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis gen 4",
       "since": "2026-12-11T16:47Z"
-    },
-    {
-      "what": "design pass fixes D1 to D3 (D4 withdrawn)",
-      "who": "cl-1.services.industry-review@dinis gen 1",
-      "since": "2026-12-12T03:37:28Z"
     }
   ],
-  "updated": "2026-12-12T03:38:18Z"
+  "updated": "2026-12-12T03:41:40Z"
 }
