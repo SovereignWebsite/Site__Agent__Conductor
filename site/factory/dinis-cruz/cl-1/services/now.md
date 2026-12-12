@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 03:26Z (gen 2)
+- Infographics route (cl-1.maestro, from git): no Higgsfield agent on account A; cl-8.higgsfield@dinis (SovereignWebsite/Site__Platform__Higgsfield) takes a brief and quote from my area, relayed by cl-1.maestro through the cl-8 maestro's outbox. Fallback: OpenRouter via the infographic generator (dev.tools.sgraph.ai), only if Dinis prefers speed, quote first. Next: cl-1.design's per-site infographic list, then the brief and quote in this area.
+
 ## 2026-12-12 03:25Z (gen 2)
 - Dinis here (event bf6584a0-dbd8-41f4-904c-61a4ecfcc760, 03:24:41Z 12 Dec, voice): "Okay, great reviews, great materials. Those websites, can you do a couple of design passes on it? Work with the design agent to make it just a more professional, more easy to navigate. Also need some infographics of it. Use if we don't have the Higgs thingy here, Higgs fields, you can use Open Router, but ideally use Higgs field because we have more credits there, or ask one of the agents that have access to it. And then, I want to give you one more to do next, which to do with my knee."
 - Read as: two design passes on the F-0030, F-0035 and F-0036 delivery sites with cl-1.design (session_018yvwtQYcry6HugnkXPUoMn), makers apply in their own repositories; infographics per site via Higgsfield (preferred) or OpenRouter, a count and credit quote before any run. Briefed cl-1.design; asked cl-1.maestro which agent runs Higgsfield for account A. Next from Dinis: an item about his knee (waiting for him).
