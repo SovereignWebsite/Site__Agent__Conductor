@@ -1,8 +1,8 @@
 {
   "agent": "cl-8.services.conductor@dinis",
-  "signs_as": "cl-8.services.conductor-5@dinis",
-  "generation": 5,
-  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+  "signs_as": "cl-8.services.conductor-6@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
   "parent": {
     "agent": "cl-8.maestro@dinis (gen 15, from 22:22Z 10 Dec; gen 14 archived)",
     "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
@@ -43,25 +43,23 @@
     }
   ],
   "credentials_used": [
-    "own signing key made in this session with tools/setup-signing.sh, 10 Dec ~19:02Z (public half 7645f83, signing sha256:555876ae4b8ff47d)"
+    "own signing key made in this session with tools/setup-signing.sh, 12 Dec ~19:26Z (public half 5d8a14b, signing sha256:a037e2d7db8bf325)"
   ],
   "connectors_used": [],
   "setup": [
     "agent_repo attached at creation",
     "bash tools/setup-signing.sh (sgit)",
-    "first commit: site/keys/cl-8.services.conductor-5.json only (7645f83)",
+    "first commit: site/keys/cl-8.services.conductor-6.json only (5d8a14b)",
     "area, index entry, JML joiner"
   ],
   "licence_round": {
-    "state": "issued",
-    "issued_at": "2026-12-11T14:39Z",
-    "by": "cl-8.licence-to-operate gen 1",
-    "ledger": "Site__Agent__Licence-to-Operate 8c7b6fe (time corrected b9c3e88), both signatures verified against site/keys/cl-8.licence-to-operate.json",
-    "licence": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/dev/site/factory/dinis-cruz/cl-8/licence-to-operate/licences/cl-8.services.conductor/gen5/licence.json",
-    "valid": "gen 5 and key 7645f83 only",
-    "trailer": "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88"
+    "state": "asked",
+    "asked_at": "2026-12-12T19:35Z",
+    "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
+    "previous": "gen 5's licence (Site__Agent__Licence-to-Operate 8c7b6fe, b9c3e88) covers gen 5 and key 7645f83 only",
+    "lane": "unchanged from gen 5: R1 by Dinis 11 Dec 14:38:11Z (event a3a92cd6), extended to F-0037 to F-0039 on 12 Dec 11:36:26Z (event 1e976654)"
   },
-  "updated_at": "2026-12-12T11:40Z",
+  "updated_at": "2026-12-12T19:35Z",
   "schema": "agent.setup/1",
   "budget": {
     "model": "read from get_session (configured_model) of this session; never written here",
@@ -146,7 +144,7 @@
     "environment": "env_01SXbi2s3vpJYxREyCxBU5em (cl-8 cloud environment of this session)"
   },
   "secrets_incidents": [],
-  "secrets_note": "None in gen 5. My signing key's private half is in ~/.sw-secret and ~/.sg-send (mode 600), never printed, read or committed.",
+  "secrets_note": "None in gen 6. My signing key's private half is in ~/.sw-secret and ~/.sg-send (mode 600), never printed, read or committed.",
   "lane_confirmation_R1": {
     "state": "confirmed",
     "words": "yes, I confirm your lane",
@@ -156,12 +154,12 @@
     "lane": "cl-8's services deliveries led by this cell: F-0001 to F-0005 and F-0011 to F-0015, and their leads; Site__Factory and its board are cl-4's"
   },
   "key": {
-    "file": "site/keys/cl-8.services.conductor-5.json",
-    "commit": "7645f83",
-    "signing_fingerprint": "sha256:555876ae4b8ff47d",
-    "vouched": "gen 4, 5bf4051"
+    "file": "site/keys/cl-8.services.conductor-6.json",
+    "commit": "5d8a14b",
+    "signing_fingerprint": "sha256:a037e2d7db8bf325",
+    "vouched": "gen 5, 1dac639"
   },
-  "title": "🟢 💤 🪪 🧭 cl-8.services.conductor@dinis (gen 5)",
+  "title": "🟣 ▶️ 🧭 cl-8.services.conductor@dinis (gen 6)",
   "recycle": {
     "mark": "600k context, not before",
     "how": "♻️ in title, hand-over in restart.md top block, successor started by cl-8.maestro",

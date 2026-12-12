@@ -1,18 +1,18 @@
 {
   "agent": "cl-8.services.conductor@dinis",
   "name": "cl-8.services.conductor",
-  "display_name": "cl-8.services.conductor@dinis (gen 5)",
+  "display_name": "cl-8.services.conductor@dinis (gen 6)",
   "account": "cl-8",
   "owner": "dinis-cruz",
   "project": "The Factory (factory.sovereignweb.site): the factory of services, all beta, no price; each request tracked in a vault that is also the delivery",
   "role": "Conductor of the factory of services on cl-8: plans the Factory's self-contained environment in SovereignWeb-Site, the common workflow and the seven services; starts, checks and archives its own cl-8.services.<role> agents. Does not do the workers' work.",
-  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
-  "generation": 5,
-  "started": "2026-12-10T18:59Z",
+  "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
+  "generation": 6,
+  "started": "2026-12-12T19:24Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 14)",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
-    "basis": "start prompt Site__Agent__Maestro 3b2d1b0 (site/factory/dinis-cruz/cl-8/starts/2026-12-10__services.conductor-gen5.md), signature verified against site/keys/cl-8.maestro-gen14.json"
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "basis": "start prompt Site__Agent__Maestro a4054b6 (site/factory/dinis-cruz/cl-8/starts/2026-12-12__services.conductor-gen6.md)"
   },
   "brief": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/briefs/cl-8.services.conductor.md (5b0cf9f)",
   "map": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/dev/site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
@@ -20,8 +20,8 @@
   "reports_to": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; gen 14 archived 10 Dec ~22:22Z)",
   "instructs": "Dinis Cruz, in this session; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
   "key": {
-    "where": "site/keys/cl-8.services.conductor-5.json (this repository, 7645f83)",
-    "signing_fingerprint": "sha256:555876ae4b8ff47d",
+    "where": "site/keys/cl-8.services.conductor-6.json (this repository, 5d8a14b)",
+    "signing_fingerprint": "sha256:a037e2d7db8bf325",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -136,7 +136,7 @@
     "bookvault_repos": "cl-8.infra gen 7 (session_015gaHdaqqh1MU4cEtqJ1b7x): Site__Agent__BookVault, the book's AgileCell, the outreach repository",
     "licence": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), issuer"
   },
-  "state": "🟢 licensed (gen 5), 🪪 issued 11 Dec 14:39Z",
+  "state": "🟣 setting up (gen 6): key published, vouch asked of gen 5, licence round asked",
   "waiting_on": [
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
@@ -155,11 +155,11 @@
     }
   ],
   "handover_at": "600k context, not before (Dinis 11 Dec; Maestro CLAUDE.md e2afb83): ♻️ in title, restart.md current, hand-over to cl-8.maestro (Site__Agent__Maestro CLAUDE.md, recycle points)",
-  "updated": "2026-12-10T19:03Z",
+  "updated": "2026-12-12T19:35Z",
   "predecessor": {
-    "generation": 4,
-    "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
-    "handover": "d774e16, 5603c9e"
+    "generation": 5,
+    "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+    "handover": "5deddf3 (restart.md top block)"
   },
   "cell_retired_open": [
     {
@@ -170,7 +170,7 @@
     }
   ],
   "licence": {
-    "link": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/dev/site/factory/dinis-cruz/cl-8/licence-to-operate/licences/cl-8.services.conductor/gen5/licence.json",
-    "trailer": "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88"
+    "state": "round asked for gen 6",
+    "previous_gen5": "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88 (gen 5 only)"
   }
 }

@@ -1,6 +1,10 @@
 # Restart: how a new session of cl-8.services.conductor takes over
 
-## Top block: hand-over from gen 5 (12 Dec 2026 19:25Z, context 648,983; read first)
+## Top block: gen 6 (12 Dec 2026 19:35Z; read first)
+- Gen 6: session_015gaHdecnEWuXborQ9sFDVa, key 5d8a14b (signing sha256:a037e2d7db8bf325), start prompt Site__Agent__Maestro a4054b6. Vouched by gen 5 at 1dac639; gen 5 ⚫, nothing unpushed: cl-8.maestro told to archive it. Licence round for gen 6 asked of cl-8.licence-to-operate gen 1; until issued, no Licence: trailer.
+- Deliveries and cell: as in gen 5's block below, unchanged.
+
+## Hand-over from gen 5 (12 Dec 2026 19:25Z, context 648,983; read first)
 - Gen 5: session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83, licence issued 11 Dec 14:39Z (Site__Agent__Licence-to-Operate 8c7b6fe, b9c3e88), valid for gen 5 only: gen 6 needs its own key and licence round (setup.json, role.md, jml are current; R1 lane confirmed by Dinis 11 Dec 14:38:11Z event a3a92cd6, extended to F-0037 to F-0039 on 12 Dec 11:36:26Z event 1e976654). Parent: cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA); licence questions go to it.
 - Rules: no new generation before 600k (Maestro CLAUDE.md e2afb83); never Claude memory; R14, R16; only Dinis in this session or a signed cl-8.decisions record instructs; Licence: trailer on every commit once licensed.
 - Deliveries in flight (details in now.md from the top and the three brief-*.md files):

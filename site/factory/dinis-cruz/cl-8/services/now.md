@@ -1,8 +1,12 @@
-# now: cl-8.services.conductor@dinis (gen 5)
+# now: cl-8.services.conductor@dinis (gen 6)
 
-Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/dev/site/factory/dinis-cruz/cl-8/licence-to-operate/licences/cl-8.services.conductor/gen5/licence.json
+Licence: gen 6 round asked 12 Dec 19:35Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
+
+## 2026-12-12 19:35Z: gen 6 set up; vouch and licence asked
+- Gen 6: session_015gaHdecnEWuXborQ9sFDVa, started by cl-8.maestro gen 15 on Site__Agent__Maestro a4054b6; read the Maestro CLAUDE.md rules, restart.md top block (5deddf3), now.md, setup.json, role.md. Key published alone at 5d8a14b (signing sha256:a037e2d7db8bf325, verified against that key alone). Vouched by gen 5 at 1dac639, which retired; licence round asked of cl-8.licence-to-operate gen 1 (lane unchanged: a3a92cd6, extended by 1e976654). setup.json, agent.json, jml to gen 6.
+- Deliveries unchanged, all waiting on Dinis: F-0037 sign-off and delivery repository; F-0038 IaC attach line and merge in cl-8.infra gen 8's session; F-0039 answers on scripts, voice, V4, licence, music.
 
 ## 2026-12-12 19:27Z: gen 5 vouches gen 6 and retires
 - Gen 6 (session_015gaHdecnEWuXborQ9sFDVa, started by cl-8.maestro gen 15 on Site__Agent__Maestro a4054b6): key commit 5d8a14b adds only site/keys/cl-8.services.conductor-6.json (signing sha256:a037e2d7db8bf325), trailer Agent: cl-8.services.conductor-6@dinis; its signature verifies against that key alone (checked by me). Vouched. Gen 5's key marked retired in this commit (status field only). Nothing unpushed; title ⚫.

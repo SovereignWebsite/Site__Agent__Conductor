@@ -6,8 +6,8 @@
   "agent": "cl-8.services.conductor@dinis",
   "account": "cl-8",
   "cell": "Services (the Factory)",
-  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
-  "at": "2026-12-10T18:59Z",
+  "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
+  "at": "2026-12-12T19:24Z",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "7645f83",
-        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 7645f83",
-        "out": "cl-8.services.conductor-5@dinis"
+        "commit": "5d8a14b",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 5d8a14b",
+        "out": "cl-8.services.conductor-6@dinis"
       },
-      "note": "Session title: 🟢 ▶️ 🧭 cl-8.services.conductor@dinis (gen 5) once set up (was 🟣 while onboarding)."
+      "note": "Session title: 🟣 ▶️ 🧭 cl-8.services.conductor@dinis (gen 6) while onboarding; 🟢 once set up."
     },
     {
       "group": "identity",
@@ -29,10 +29,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "url": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+        "url": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
         "path": "site/factory/dinis-cruz/cl-8/services/agent.json"
       },
-      "note": "Generation 5. Predecessor gen 4, session_015gaHdd5mtxvXC1CGCpZdk2 (hand-over d774e16, 5603c9e). Started by cl-8.maestro gen 14 on Site__Agent__Maestro 3b2d1b0 (signature verified)."
+      "note": "Generation 6. Predecessor gen 5, session_015gaHdeYJ6vYjgpyr4AroZh (hand-over 5deddf3). Started by cl-8.maestro gen 15 on Site__Agent__Maestro a4054b6."
     },
     {
       "group": "identity",
@@ -41,10 +41,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "7645f83",
-        "path": "site/keys/cl-8.services.conductor-5.json"
+        "commit": "5d8a14b",
+        "path": "site/keys/cl-8.services.conductor-6.json"
       },
-      "note": "signing sha256:555876ae4b8ff47d. A session key; vouched by gen 4 at 5bf4051."
+      "note": "signing sha256:a037e2d7db8bf325. A session key; vouched by gen 5 at 1dac639."
     },
     {
       "group": "identity",
@@ -53,10 +53,10 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "7645f83",
-        "out": "Good signature against site/keys/cl-8.services.conductor-5.json alone"
+        "commit": "5d8a14b",
+        "out": "Good signature against site/keys/cl-8.services.conductor-6.json alone"
       },
-      "note": "Verified in this session (sshsig, ecdsa-sha2-nistp256)."
+      "note": "Verified in this session (git verify-commit with that key as the only allowed signer, ECDSA)."
     },
     {
       "group": "identity",
@@ -185,7 +185,7 @@
         "commit": "343285f",
         "tool": "source repository at creation; list_repos query SovereignWeb-"
       },
-      "note": "Site__Agent__Conductor push (attached at creation; 7645f83). Site__Agent__Maestro, Site__Factory, Site__Agent__Decisions read by clone. R14: no repository changes."
+      "note": "Site__Agent__Conductor push (attached at creation; 5d8a14b). Site__Agent__Maestro, Site__Factory, Site__Agent__Decisions read by clone. R14: no repository changes."
     },
     {
       "group": "access",
