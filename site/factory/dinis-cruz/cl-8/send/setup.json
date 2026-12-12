@@ -33,7 +33,7 @@
   },
   "repositories": {
     "agent_type": "SovereignWebsite/Site__Agent__Conductor (push, this area)",
-    "cell": "SovereignWebsite/AgileCell__App__SGit-Send: Dinis said yes in cl-8.infra's session (~11:15Z 11 Dec, as infra reports); IaC request bfb369a on work/cl-8.factory-agent-repos; exists after Dinis merges and Org apply runs. Nothing under the disclosure hold moves there without Dinis's call. Meanwhile cell/ in this area.",
+    "cell": "SovereignWebsite/AgileCell__App__SGit-Send: exists (9f540fc, empty, compaction hook), per cl-8.maestro gen 15, 12 Dec ~02:51Z; keeper cl-8.send.conductor. Not attached: attaching to push needs Dinis's word in each session (mine included). Nothing under the disclosure hold goes into it. Meanwhile cell/ in this area.",
     "project": [
       "SGit-AI/SGit-AI__Website__Send (read by clone)",
       "SGit-AI/SGit-AI__Website__Send__API (read by clone)"
@@ -76,7 +76,7 @@
   "secrets_incidents": [],
   "disclosure_hold": "no new detail of unfixed live SG/Send weaknesses is committed; findings by message only; S-16 by message with the maestro (decision sgsend-findings-disclosure with Dinis)",
   "role_file": "role.md",
-  "updated_at": "2026-12-11T11:16Z",
+  "updated_at": "2026-12-12T02:53Z",
   "cell_map": {
     "cell": "Send (cl-8)",
     "space": "site/factory/dinis-cruz/cl-8/send/cell/ (members.json)",

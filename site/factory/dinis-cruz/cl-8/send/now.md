@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-12 02:53Z: Send cell repository exists
+- cl-8.maestro gen 15: AgileCell__App__SGit-Send created (9f540fc, empty, compaction hook). Not attached by me or the members yet: push attach needs Dinis's word in each session. Disclosure hold applies.
+
 ## 2026-12-11 11:16Z: Send cell repository requested
 - cl-8.infra gen 7: Dinis in its session ~11:15Z, "yes create a send cell repository" (as infra reports; not read at source by me). IaC request bfb369a: AgileCell__App__SGit-Send, keeper cl-8.send.conductor, design cl-8.send.designer; Site__Agent__Architect in the same branch. Both after Dinis's merge and Org apply. Disclosure hold applies to any move.
 
