@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:58Z: visualisation gen 2 under 600k; F-0039 cost
+- Refreshed reading 588,575 tokens at 11:57Z: under 600k, carries on (title 🟢). Gen 3 start prompt ready (Site__Factory 38ac6b7; restart notes 55f1917). I start gen 3 when it passes 600k. F-0039 cost so far 14.55 USD of 80 (18.83 to 33.38 USD): frame, proofs 1 and 2, scripts, capture tool, take 1. V4 material noted by the knee-vr conductor; V4 still waits on Dinis's word here.
+
 ## 2026-12-12 11:55Z: F-0039 filed; near 600k
 - Visualisation gen 2: F-0039 filed at Site__Factory 6d58ca6 (request.json with Dinis's ask 021889d5, his yes 1e976654, his answers d242a146; "reserved for cl-8, awaiting cl-4 confirmation"). Proof 2 at 384a722 (both reviews applied); V3 script 1.1 with the knee-vr fact check; classroom capture take 1. Music: cl-8.suno quotes 10 song credits (2 takes; up to 20) and 1 download, asks Dinis's yes in its own session. Voice: the cell's brief section 13 records Clara V as fine (not read at source by me). Near 600k: hand-over to gen 3 in Site__Agent__Visualisation at the next natural stop; I start gen 3 from its brief.
 
