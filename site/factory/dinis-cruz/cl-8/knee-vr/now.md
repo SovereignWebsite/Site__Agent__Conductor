@@ -45,3 +45,9 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 - Start prompt for the anatomy-modeller on Dinis's ChatGPT account (cell 9764ae2, docs/starts/anatomy-modeller-chatgpt.md), for Dinis to paste.
 - Open: Medical-Education-Reviewer home; quote's yes before any cl-8 reviewer; riskmandate-indy push (Dinis invites by hand); riskmandate-indy.maestro@dinis start prompt (Site__Agent__Maestro) for Dinis to paste.
 - 02:29Z cost: 6.93 USD, 248,192 tokens (get_session), pushes today 2.
+
+## 11:11Z 12 Dec, first site work live
+- Dinis uploaded ChatGPT's patch (classroom, 3D explorer, MRI walkthrough). Reviewed: applies cleanly, checks and its three browser tests pass, model licence (SPL Knee Atlas) recorded, no external calls.
+- Dinis: publish the walkthrough; it is his own MRI and he may be quoted; the doctor is not named. Committed 09b622b (ChatGPT's patch unchanged) and 30efb85 (whose scan, his quote, "not medical advice"). Signers and Pages passed.
+- Open: B11 medical-education review of the walkthrough wording; Medical-Education-Reviewer home; quote's yes before cl-8 reviewers.
+- 11:11Z cost: 12.23 USD, 287,464 tokens (get_session), pushes today 4.
