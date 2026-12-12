@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 02:18Z: F-0038 material from cl-8.suno
+- Suno gen 2: songs 1 and 2 with full page material at Site__Agent__Suno e9d42ec (portugal-by-region/); private on Suno until Dinis says publish; one song every 8 hours from 09:37Z. Added to brief-portugal-by-region.md. F-0038 still waits on Dinis's yes here.
+
 ## 2026-12-12 01:50Z: second delivery proposed: "Portugal by region" (F-0038)
 - Dinis, 12 Dec 01:37:36Z and 01:39:17Z, typed in cl-8.suno gen 2's session (events 0551299a, ef3d0df8, read at source): songs per town or region of Portugal in its traditional style, an old local story in an original lyric, one every 8 hours, and an agent that puts them on a web page. cl-8.suno's brief Site__Agent__Suno 414012e (says ~01:30Z; the event is 01:37:36Z). Relayed by maestro gen 15.
 - Plan and quote: brief-portugal-by-region.md. New services agent (researcher-publisher) started by me; counsel on sources and originality; critic checks; repositories asked of infra (R14). Quote: no paid tools beyond cl-8.suno's own; agent usage 25 to 50 USD the first week, stop at 50.
