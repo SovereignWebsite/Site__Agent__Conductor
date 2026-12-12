@@ -2,6 +2,8 @@
 
 Prepared by cl-8.services.conductor gen 5, 12 Dec 2026 ~11:40Z, for cl-8.knee-vr.conductor to put to Dinis. Nothing starts and nothing paid runs until Dinis says yes in this conductor's session (https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh).
 
+**Started:** Dinis, typed in this session, 12 Dec 2026 11:36:26Z (event 1e976654): "Yes, start the 3 services. The 3 deliveries, right?"
+
 ## The ask, at source
 Dinis Cruz, 12 Dec 2026 11:30:11Z, in cl-8.knee-vr.conductor gen 1's session (session_015gaHdd9T9ThFFuX9HRqFe9, event 021889d5, read at source by this conductor): "can you start and ask for help from the services and the production studio? ... a very detailed brief for a set of videos that we should create here to post on Instagram". The brief: SovereignWebsite/AgileCell__Education__Knee-VR dev 5610b8f, docs/video/brief.md (read).
 
@@ -14,7 +16,7 @@ Dinis Cruz, 12 Dec 2026 11:30:11Z, in cl-8.knee-vr.conductor gen 1's session (se
 - Deliverables to the cell: MP4s, SRTs, covers, scripts as delivered, music source and licence; finals as GitHub Releases of the cell repository (by the cell), working media in its vault.
 
 ## Who does it
-- Studio lead: cl-8.services.visualisation, a new generation (gen 3) started in its own home Site__Agent__Visualisation (it made F-0014's recordings, captions and voice). The layout template, captures, edit, captions and cuts.
+- Studio lead: cl-8.services.visualisation gen 2 (no new generation before 600k; it moves to gen 3 in its own home Site__Agent__Visualisation when it reaches that mark) (it made F-0014's recordings, captions and voice). The layout template, captures, edit, captions and cuts.
 - Narration: cl-8.elevenlabs, one approved voice, its exact character quote before generating.
 - Music bed: an instrumental made by cl-8.suno under our Suno plan (its terms in Site__Agent__Suno terms-suno.md), or a library track with a licence cl-8.counsel confirms.
 - Check: cl-8.services.critic gen 4 (facts against the cell's sources, credits, no private person); then the knee-vr conductor reviews each cut against section 6 of the brief.

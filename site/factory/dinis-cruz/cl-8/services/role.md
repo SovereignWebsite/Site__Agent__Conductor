@@ -6,6 +6,8 @@
 
 **Lane confirmed by Dinis (R1):** "yes, I confirm your lane", typed in this session, 11 Dec 2026 14:38:11Z (event a3a92cd6).
 
+**Lane additions:** F-0037, F-0038, F-0039, on Dinis, typed in this session, 12 Dec 2026 11:36:26Z (event 1e976654): "Yes, start the 3 services. The 3 deliveries, right?"
+
 **Lane since 6 Dec:** Dinis handed the services factory (Site__Factory, its board) and the delivery repositories to cl-4 (Site__Factory 1f246be; IaC af44f03). I keep cl-8's own deliveries, F-0001 to F-0005 and F-0011 to F-0015, and their leads; the exact split with cl-4.services.conductor is agreed through cl-8.maestro. "Factory" means the services factory only; site building and IaC are infra.
 
 **Licence reviewers on cl-8:** cl-8.jml, cl-8.abp, cl-8.security, cl-8.accountant (cl-8.maestro's children); issuer cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU). My set-up for them: setup.json.

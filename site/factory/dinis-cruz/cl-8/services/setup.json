@@ -61,7 +61,7 @@
     "valid": "gen 5 and key 7645f83 only",
     "trailer": "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88"
   },
-  "updated_at": "2026-12-11T14:39Z",
+  "updated_at": "2026-12-12T11:40Z",
   "schema": "agent.setup/1",
   "budget": {
     "model": "read from get_session (configured_model) of this session; never written here",
@@ -180,5 +180,18 @@
     ],
     "network_secrets": [],
     "what_i_use": "none of them (names only; values never read or printed). My only credential is my own signing key in ~/.sw-secret and ~/.sg-send (mode 600)."
-  }
+  },
+  "lane_additions": [
+    {
+      "deliveries": [
+        "F-0037 Portuguese traditional music map (cap 35 USD)",
+        "F-0038 Portugal by region (cap 50 USD first week)",
+        "F-0039 Knee VR explainer videos (cap 80 USD agent usage; paid tools as quoted)"
+      ],
+      "words": "Yes, start the 3 services. The 3 deliveries, right?",
+      "who": "Dinis Cruz, typed in this session",
+      "event": "1e976654-cd2c-4d06-8867-cd95950baa59",
+      "at": "2026-12-12T11:36:26Z"
+    }
+  ]
 }

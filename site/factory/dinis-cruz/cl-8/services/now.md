@@ -4,6 +4,10 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:40Z: Dinis says yes to F-0037, F-0038, F-0039
+- Dinis, typed in this session, 12 Dec 2026 11:36:26Z (event 1e976654): "Yes, start the 3 services. The 3 deliveries, right?" Read in this session. Lane extended (setup.json lane_additions, role.md).
+- Starting now: F-0037 to research gen 4; F-0038: Dinis's words to cl-8.infra for the two repositories, then I start cl-8.services.regions in its home; F-0039 to visualisation gen 2 (no new generation before 600k). Leads file requests/F-003x in Site__Factory once cl-4 confirms the numbers (asked via the maestro); work starts in their own areas now.
+
 ## 2026-12-12 11:40Z: third delivery proposed: Knee VR explainer videos (F-0039)
 - From cl-8.knee-vr.conductor gen 1, on Dinis's words in its session (11:30:11Z, event 021889d5, read at source): a set of explainer videos (verticals for Instagram, horizontals), brief AgileCell__Education__Knee-VR 5610b8f docs/video/brief.md.
 - Scope and quote: brief-knee-vr-videos.md. Studio lead visualisation gen 3 in its own home; narration cl-8.elevenlabs; music cl-8.suno or a licensed track; critic checks. Agent usage 45 to 80 USD (stop at 80); paid tools under about 5 USD plus up to 44 Suno credits. F-0039 to be reserved by cl-4.

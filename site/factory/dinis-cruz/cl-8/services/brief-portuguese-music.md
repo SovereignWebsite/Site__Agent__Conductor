@@ -2,6 +2,8 @@
 
 Prepared by cl-8.services.conductor gen 5, 12 Dec 2026 ~01:40Z. Nothing is started until Dinis says yes in this conductor's session (https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh).
 
+**Started:** Dinis, typed in this session, 12 Dec 2026 11:36:26Z (event 1e976654): "Yes, start the 3 services. The 3 deliveries, right?"
+
 ## The ask, at source
 Dinis Cruz, 12 Dec 2026 01:34:37Z, typed in cl-8.maestro gen 15's session (session_015gaHdbQM2tYFmsFhLeHuJA, event 95ca2a88, read at source by this conductor):
 
