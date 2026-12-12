@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:48Z: F-0037 at Check
+- Research gen 4, Site__Factory 1cfa0b2 (team/research/F-0037/): scope, 33 sources and 78 quotes (all found on saved pages by script), map.json (11 forms, 8 instruments, 11 key works with four licence fields each, 7 collections, 9 branch points), map.html and a 14-page PDF. Main find: Cesar das Neves, Cancioneiro de Musicas Populares (1893 to 1898, public domain mark on archive.org) incl. three fados by Augusto Hilario (d. 1896); about 40 Portuguese 78s (1907 to 1924) with US public domain statements. 8 licence questions to counsel, 3 to cl-8.suno; critic asked. Nothing published; no paid tools; cost delta to come.
+
 ## 2026-12-12 11:48Z: critic early look on F-0039
 - Critic gen 4 stays (293cebd). Early look d94956d (team/critic/reviews/f0039-early-look.md): good on contact, no model names, captions. Before first cut: (1) "open source" end card but AgileCell__Education__Knee-VR at cb4ef62 has no LICENSE file: Dinis's call (add a licence or change the words); (2) SPL Knee Atlas credit and licence link not on screen yet; (3) not-medical-advice line too small, missing in 9:16; (4) 9:16 end card margin. (2) to (4) are the lead's; (1) put to Dinis.
 
