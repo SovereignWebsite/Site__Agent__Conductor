@@ -3,7 +3,7 @@
 ## 02:23 UTC 12 Dec: a CRM for Dinis (via cl-8.personal-assistant)
 
 - cl-8.personal-assistant gen 1 relayed Dinis's words (~02:21Z 12 Dec, its session; Site__Agent__Maestro 98ae8ba, signed by its key, verified): public data and private data in a vault; "let's create a CRM for me", using the CRM's vault keys to give the private data's key. Creating his CRM is this cell's work.
-- Answered it: the vault is made in his own browser (Site__Tool__CRM crm/notes/2026-12-01-create-and-share-a-vault.md, a proposal with three questions still open to him; live state not checked); the PA gets the read form only, sealed to its published key, opened only per task, rule 8 cleanup; cl-8.security checks nothing private crosses over. Quote if he says go: 3 to 7 USD (me 1 to 3, cl-8.crm.security 2 to 4), no build unless the live app lacks a step. Waits on his budget or his yes to this item.
+- Answered it: the vault is made in his own browser (Site__Tool__CRM crm/notes/2026-12-01-create-and-share-a-vault.md, a proposal with three questions still open to him; live state not checked); the PA gets the read form only, sealed to its published key, opened only per task, rule 8 cleanup; cl-8.security checks nothing private crosses over. Quote if he says go: 3 to 7 USD (me 1 to 3, cl-8.crm.security 2 to 4), no build unless the live app lacks a step. Waits on his budget or his yes to this item. PA (02:25): cl-8.security agreed its design (Maestro c282ebb): read form only, sealed to the PA alone; this conductor decides who holds a read key and withdraws or rotates it on a PA session swap or if Dinis stops the PA. On his yes: I check what of the flow is live, cl-8.crm.security reviews the read path.
 
 ## 14:46 UTC 11 Dec: security gen 2 archived unstarted
 
