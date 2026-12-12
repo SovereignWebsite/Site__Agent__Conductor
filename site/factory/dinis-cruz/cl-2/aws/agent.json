@@ -5,16 +5,16 @@
   "owner": "dinis-cruz",
   "project": "AWS Platform (aws.platform.sovereignweb.site)",
   "role": "Conductor of the AWS agile cell on account B (cl-2), twin of cl-8.aws.conductor while cl-8 is on hold (until Tue 8 Dec 2026 13:00 UTC). Routes Dinis Cruz's AWS asks to the cell, sets the order, brings back status, decisions and links. Starts cell agents only once Dinis names which, in this session.",
-  "generation": 3,
-  "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
-  "started": "2026-12-07T22:21Z",
-  "started_by": "b.maestro gen 11 (https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb), taking over from gen 2 at its recycle point",
-  "reports_to": "b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF); started by gen 11",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwBQ8Utam4k3Zx8WqGC",
+  "started": "2026-12-12T22:39Z",
+  "started_by": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), taking over from gen 3 at its recycle",
+  "reports_to": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-2.aws.conductor.json (this repository, in-place swap a40ba8f signed by gen 2's key)",
-    "fingerprint": "sha256:a6b08953e1f68719",
-    "signing_fingerprint": "sha256:b1f03becfc6969e4"
+    "where": "site/keys/cl-2.aws.conductor.json (this repository, in-place swap 8cc4778 signed by gen 3's key)",
+    "fingerprint": "sha256:ec5b2f95af0acaae",
+    "signing_fingerprint": "sha256:fe206758e9bdc1cc"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/aws/ (push)",
@@ -39,15 +39,15 @@
   "cell": [
     {
       "agent": "cl-2.aws.iam@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwEibZy8zL89RsK8edx",
       "role": "IAM and identity, twin of cl-8.aws.iam; first work: Dinis's question on Google OAuth on the client",
-      "brief": "briefs/cl-2.aws.iam.md (f4dd657)",
-      "started": "2026-12-07T15:20Z",
-      "started_by": "cl-2.aws.conductor gen 1, at Dinis's word in my session",
+      "brief": "briefs (83e40a5)",
+      "started": "2026-12-12T22:38Z",
+      "started_by": "cl-2.aws.conductor gen 3, at Dinis's word (~22:37 UTC 12 Dec: reset the iam session)",
       "repos": "Site__Agent__AWS dev (source at creation), area site/factory/dinis-cruz/cl-2/iam/",
-      "state": "gen 2, licensed (1182fd4); ~326k at 22:22Z. Waits on Dinis: own origin for the signing client; create the signing client in Google Cloud; design section 5 items.",
-      "key": "Site__Agent__AWS 4648d32 (in-place swap signed by gen 1), signing sha256:1bcc74dfb8c1b785, encryption sha256:ec03f521562f1d29"
+      "state": "gen 3 setting up; gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun) archived, swap checked by gen 4 22:41Z",
+      "key": "Site__Agent__AWS 010eac3 (in-place swap signed by gen 2, checked by gen 4), signing key SHA256:SuEuKJF9HpVTIAapJ6O84LjDtegmK2OMUmyr5acKdl4 (ssh)"
     },
     {
       "agent": "cl-2.aws.dev@dinis",
@@ -73,24 +73,24 @@
     }
   ],
   "budget_mode": "Account B: no broadcasts; no AWS spend, deploy or account change without Dinis's yes; no cell agents until Dinis names which.",
-  "state": "gen 3 taking over (22:21Z): key published a40ba8f; children told",
+  "state": "gen 4 taking over (22:40Z): key swapped 8cc4778 (checked); coordination check trig_01VvVwB2pPz5ETFDht9Ep8vX",
   "waiting_on": {
     "what": "AgileCell__Platform__AWS committed and created; a Google OAuth client ID for PoC 1",
     "who": "b.factory (commit); Dinis (client ID)",
     "since": "2026-12-07T14:50Z"
   },
-  "recycle": "Dinis 8 Dec ~01:20 UTC: hold off compaction while working; restart only for configuration or policy resets; tell b.maestro at 700k",
-  "updated": "2026-12-08T01:21Z",
+  "recycle": "600k (b.maestro gen 14 start prompt); while Dinis works with me, compact instead of recycling",
+  "updated": "2026-12-12T22:42Z",
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",
-    "wake": "none scheduled: I act on Dinis's words in this session and on messages",
+    "wake": "scheduled task trig_01VvVwB2pPz5ETFDht9Ep8vX, cron 13 * * * * (hourly coordination with cg-1, Dinis 12 Dec); messages",
     "paid_tools": "none",
     "quote_rule": "a cost quote to Dinis before starting any further cell agent (cl-2.accountant guidance, 7 Dec)",
     "cost_line": "now.md: Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N",
     "recycle": "380k tokens, hand-over in restart.md"
   },
-  "licence": "LICENSED gen 3, 2026-12-07 by cl-2.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate d59fa7f); reviews JML a489ef5, ABP 78568ab, Security 107cc29, Accountant 9c9593a. Copy: licence/licence.json. Gen 2's: licence/gen2/licence.json (expired 547ff6f); gen 1's: licence/gen1/.",
+  "licence": "gen 4: not yet licensed; a new round is due (the licence ends with each generation). Gen 3's: licence/licence.json (Site__Agent__Licence-to-Operate d59fa7f).",
   "setup": "setup.json",
   "senior_agents_in_cell": {
     "design": "design.b@SovereignWebsite.dinis (design reviewer of AgileCell__Platform__AWS)",
@@ -100,6 +100,16 @@
     "rule": "brought in, never copied (Dinis, 7 Dec ~14:52 UTC)"
   },
   "previous_generations": [
+    {
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
+      "key": {
+        "where": "site/keys/retired/cl-2.aws.conductor-gen3.json (retired in 8cc4778)",
+        "fingerprint": "sha256:a6b08953e1f68719",
+        "signing_fingerprint": "sha256:b1f03becfc6969e4"
+      },
+      "ended": "2026-12-12T22:40Z, recycled at ~575k at Dinis's word (~22:37 UTC 12 Dec); final hand-over 51142a7"
+    },
     {
       "generation": 2,
       "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
