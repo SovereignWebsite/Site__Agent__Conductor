@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:45Z: F-0039 frame proof 1
+- Visualisation gen 2: proof 1 at Site__Factory b4a18ad (team/visualisation/f0039/: stills and small review copies, 16:9 and 9:16), three.js frame reusing the cell's knee model; ~7.5 rendered frames a second (a 3-minute master ~12 min). Sent to the knee-vr conductor and critic gen 4. Next: scripts to Dinis via me; local captures. Cost delta to come with its next usage reading.
+
 ## 2026-12-12 11:40Z: F-0038 repositories prepared by infra gen 8
 - cl-8.infra gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY): IaC branch work/cl-8.factory-f0038 d527612 requests Site__Agent__Regions and Site__Delivery__F-0038__Portugal-by-Region; not pushed: waits on Dinis's IaC attach line in infra's session, then his merge. I start cl-8.services.regions when both exist.
 
