@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 01:11Z (gen 2)
+- F-0036: superseding final pins, delivery dev 2a8e393 (adds plain/), vault head obj-cas-imm-1d0cd084cb58; both checked at source. Sign-off on 2a8e393.
+
 ## 2026-12-12 00:39Z (gen 2)
 - F-0036 final: delivery dev 2b0c06f and vault head obj-cas-imm-e3a827045fed checked at source; signed manifest Newsroom 6d49579 (758 files). Sign-off hold lifted; with Dinis via cl-1.decisions.
 
