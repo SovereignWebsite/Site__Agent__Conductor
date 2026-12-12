@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 13:33Z: F-0039 all rough cuts; waits on Dinis
+- Visualisation gen 3, Site__Factory f77ee68: rough cuts for V1, V1v, V2, V3, V3v and covers draft 1 (proof/); restart notes 30e872e. Critic 5c10a3c: all cuts pass except the licence point. Blocked on Dinis: scripts sign-off, Clara V quote, music yes (cl-8.suno), end-card licence, V4; ChatGPT debrief via the knee-vr conductor. Gen 3 told to hold and end its turn.
+
 ## 2026-12-12 13:17Z: F-0039 four rough cuts
 - Visualisation gen 3, Site__Factory 3d7a0ff (requests/F-0039/proof/): silent rough cuts with draft captions: V1 175 s (16:9), V1v 62 s (9:16), V2 45 s (9:16), V3 167 s (16:9); phone frame for 9:16; V3 timeline (ChatGPT slot muted and empty) and record cards from the cell's own files; no pictures of signed-in sessions. Critic's V1 early look (ea91171): facts confirmed, privacy clean; only the licence point open. Gen 3's cost still unreadable (its first turn has not ended). Next: V3v, covers.
 
