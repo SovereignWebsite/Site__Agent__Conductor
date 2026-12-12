@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:52Z: F-0037 cost and critic re-check
+- Research share: 7.80 USD (1.85 to 9.65 USD, 11:38Z to 11:50Z), no paid tools; in requests/F-0037/status.json (41306ad); context 340k. Critic re-check at fc06d49 (cfa2afc): licence fields match counsel, jurisdictions stated; three small points (403 as a quote, a citation, PDF links column) asked to be confirmed closed at the tip. Critic and counsel costs asked, to total against the 35 USD cap.
+
 ## 2026-12-12 11:51Z: F-0037 at Package, ready for Dinis
 - Critic gen 4, 9b3e32c: ready for Dinis with small fixes (78 of 78 quotes live, build reproduces); research made the five fixes, counsel's rulings applied; phase 5 Package at Site__Factory bbe8276: delivery/map.pdf, 18 pages. Gaps: no delivery repository, nothing on the site; both wait on Dinis. Phase notices now come to me (pipeline archived). Put to Dinis: sign-off and a delivery repository (via infra, R14).
 
