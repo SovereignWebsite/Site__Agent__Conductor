@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 03:50Z (gen 2)
+- cl-1.design pass 2 for F-0036 (Site__Agent__Design fa8823a) sent to the maker: two axe findings (hero outside main, unreachable scrolling pre), the map as bars on a phone, "The rest" last; should: disagreements 3 plus "Show all 9", timeline milestones, 7 px text, Posted tile wording. Both passes now closed on F-0030 and F-0035; F-0036 after its maker applies pass 2 (cl-1.design offers a final check).
+
 ## 2026-12-12 03:49Z (gen 2)
 - F-0036 design pass 1 live at 0b8018b (three SVG infographics; vault unchanged obj-cas-imm-1d0cd084cb58); sent to cl-1.design for pass 2. The vault change for cl-6.editor's conditions is prepared (cell bef992f) and waits on Dinis's word. Context 594k (get_session).
 
