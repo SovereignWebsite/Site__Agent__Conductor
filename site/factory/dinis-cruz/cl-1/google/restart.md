@@ -4,12 +4,12 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current)
-- JML passed (Site__Agent__JML bef1a67); licence round told to cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6).
-- The cell's record lives in SovereignWebsite/AgileCell__Platform__Google dev, docs/ (charter.md, map.md, backlog.md), backlog.json and board.json; clone it and run tools/setup-signing.sh there too.
-- Site__Tool__Google__Appdata and Contacts exist (IaC 741f6e5), kept by cl-1.google.tools; appdata DNS and certificate pending.
-
-- Twin: cg-1.google.conductor@dinis (ChatGPT, Dinis's SovereignWebsite ChatGPT project) may send commits or PRs to the cell's repositories. Dinis's rule, relayed by cl-1.maestro 12 Dec 16:12Z (roster Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/chatgpt-twins.md, 500ba61): "this need to be very carefully reviewed, and if all good, merged". Review as an outside change (author named, scope matches, no secrets, no workflow or permission changes, base dev); relayed, so confirm with Dinis in this session before the first merge.
+## Open now (keep this block current, 2026-12-12T21:17Z)
+- Repositories I keep (signing key in each): AgileCell__Platform__Google (record: docs/charter.md, map.md, backlog.md), AgileCell__Product__Health-Check (docs/charter.md, plan.md, google-client-setup.md), Site__Template__Health-Check (live https://health-check.template.sovereignweb.site/, demo mode, 39 tests, reviewed by cl-1.google.dev and attested by cl-1.security.semgrep at 532b6bd; site at b759b1a). Clone each and run tools/setup-signing.sh there.
+- Hourly scheduled task trig_01L9PXS6p9atCpmJL8MuasGG (:10 UTC): scans for ChatGPT branches, PRs and plan and routes them (Dinis, 12 Dec ~21:15 UTC, this session). Keepers review and merge with cl-1.google.dev (code) and cl-1.security.semgrep (scan); I keep the cells and the health check site; cl-1.google.tools keeps the tool sites.
+- Twin cg-1.google.conductor (ChatGPT): its PRs "very carefully reviewed, and if all good, merged" (relayed by cl-1.maestro 12 Dec 16:12Z).
+- Waiting on Dinis: Google Cloud project for the health check (separate recommended; via cl-1.maestro item 14, answered in cl-1.gcp's session); push of cl-1.google.dev's G17 library (its session); encrypt every answer by default (H15); seed fix (cl-1.infra item 14).
+- Dinis works in this session: compact, do not recycle; context 549k at 21:16Z.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
