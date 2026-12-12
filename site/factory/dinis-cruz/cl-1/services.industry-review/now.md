@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-12T03:40:09Z (gen 1)
+- Design pass 2 (Site__Agent__Design 84b1a78) applied, delivery 71d2194 (live, Signers and Pages green): figures now HTML and CSS from figures.json, reflowing on a phone with labels above rows; figure text 12 px or more; contents folded below 1100 px; tiles 2 by 2; h3 sub-sections; market chart in chapter 1; maturity as a list on a phone; The numbers table under each figure; nav fade. axe: no violations, light and dark; no sideways scroll at 390 px.
+- Critic site review 2 (on pass 1): D1 to D3 fixed in 1132ff2 (conflict line in the hero; vendor claims listed apart from the grid per template section 9; K1 and K5 marked not re-read). D4 withdrawn by the critic (contact rule checked at source).
+
 ## 2026-12-12T03:34:52Z (gen 1)
 - Cost: get_session 322,550 tokens used, US$ 20.73 at 03:29Z 12 Dec; no paid tools.
 - Dinis asked for two design passes and infographics (event bf6584a0, 03:24Z 12 Dec, conductor's session). cl-1.design pass 1 (Site__Agent__Design d7f4863) applied in the delivery repository, 2e0070b: sticky top bar and section nav, hero with tiles and Read the summary, contents list and sticky contents column from 1100 px, 17 px sans body, citations linked both ways, skip link, details for technical detail, Contact us (agent@riskmandate.ai, Maestro rules), light and dark. Four SVG infographics (2.1 sources by kind, 2.2 market estimates, 2.3 who is in the market, 2.4 maturity grid) drawn from analysis/figures.json; every number checked against its source quote at build. Kept: conflict box on both pages, banner, no chapter 13 text. Checked locally: no sideways scroll at 390 px, light and dark.
