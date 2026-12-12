@@ -85,9 +85,9 @@
    "role": "reviews in its review/ folder once it exists (waits on Dinis's word in cl-1.infra's session)",
    "access": "push (attached 21:12Z)",
    "push_needed": true,
-   "checked": "e909e32",
+   "checked": "2e0070b",
    "key_commit": "1d34d4c",
-   "review_commit": "e2c3112"
+   "review_commit": "9df1bb1"
   }
  ],
  "key": {
@@ -145,7 +145,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T21:14Z",
+ "updated_at": "2026-12-12T03:37Z",
  "jml": {
   "review": "pass, Site__Agent__JML c1f9ccb (re-check of f082468 at 23adc0c); open, not blocking: CR7 delivery repository (cl-1.infra)"
  }

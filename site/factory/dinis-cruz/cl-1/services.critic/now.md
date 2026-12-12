@@ -1,5 +1,8 @@
 # cl-1.services.critic@dinis: now
 
+## 2026-12-12T03:37:28Z (gen 1)
+- Site review 2 on design pass 1 (2e0070b): review/2026-12-12__site-review-2-design-pass-1.md (delivery 9df1bb1, copy here). Text unchanged, chart numbers all match quotes, rebuild byte-identical, phone width clean. Fixes: D1 conflict box below the first screen on a phone; D2 claims drawn at level 4 against the template's threshold; D3 mark K1 and K5 as not re-read; D4 new Contact us address (agent@riskmandate.ai) without a stated basis.
+
 ## 2026-12-11T21:14:55Z (gen 1)
 - Site re-check at e909e32: S1 to S4 met; clean-clone build byte-identical. Verdict: ready for Dinis (delivery e2c3112). Idle until a new revision or Dinis's sign-off.
 
