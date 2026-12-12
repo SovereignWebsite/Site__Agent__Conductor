@@ -5,6 +5,7 @@
 - Key: site/keys/cl-8.services.conductor-5.json, 7645f83, signing sha256:555876ae4b8ff47d, vouched by gen 4 (5bf4051).
 - Recycle: 600k, not before (Dinis 11 Dec, Maestro CLAUDE.md e2afb83) (♻️, hand-over here); compact hook in this repository (.claude/settings.json, tools/after-compact.sh); not while Dinis is actively working here. If compacted anyway, reload CLAUDE.md, this block, setup.json, now.md from the top and agent.json cell; re-check context with get_session.
 - Licence: issued 11 Dec 14:39Z (8c7b6fe, b9c3e88), gen 5 and key 7645f83 only; trailer Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88. A successor needs its own licence.
+- Agent homes with the compaction hook (checked 12 Dec 02:53Z): BookVault, Pipeline, Examples, Infographic, Visualisation, Audio-Genius, SoundCloud, Architect. Move each agent home at its next generation or next work.
 - Open: cl-4 split (maestro's outbox to cl-4.maestro); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open for Dinis's F-0011 answers.
 
 

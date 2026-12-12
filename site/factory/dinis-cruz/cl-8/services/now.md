@@ -4,6 +4,10 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 02:53Z: compaction hook gap closed for the agent homes
+- Checked by clone: Site__Agent__BookVault, Pipeline, Examples, Infographic, Visualisation, Audio-Genius, SoundCloud, Architect all now have .claude/settings.json (compact hook) and tools/after-compact.sh (infra org apply; record Site__Agent__Factory 89aebdb).
+- Move plan: each agent moves to its own home at its next generation (600k) or when its next work starts, as a new session sourced from that home. Bookvault gen 1 stays put while Dinis works with it (no recycle in sessions he is actively using). Research and critic homes (Site__Agent__Researcher, Critic) not checked yet.
+
 ## 2026-12-12 02:26Z: two open asks of Dinis confirmed (maestro and PA)
 - F-0013 (audiogenius gen 1) and F-0014 (visualisation gen 2) still await Dinis at Site__Factory dev (status unchanged since 5 Dec); confirmed still needed to cl-8.personal-assistant with both session links.
 
