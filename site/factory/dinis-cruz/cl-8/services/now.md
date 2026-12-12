@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 14:05Z: F-0039 rough cut 2 for V1 and V3
+- Visualisation gen 3, Site__Factory 3ad9043: V1 and V3 rough cut 2 with the knee-vr conductor's two picture notes (wide layout without the side knee where the capture shows it; "Narration: ElevenLabs" on V1's credits). Reviews recorded 7263e28. Holding; V4 only on my word. get_session still shows no usage or context for gen 3 (0 tokens, no cost field) though turns have ended: its cost is not readable from here yet.
+
 ## 2026-12-12 13:33Z: F-0039 all rough cuts; waits on Dinis
 - Visualisation gen 3, Site__Factory f77ee68: rough cuts for V1, V1v, V2, V3, V3v and covers draft 1 (proof/); restart notes 30e872e. Critic 5c10a3c: all cuts pass except the licence point. Blocked on Dinis: scripts sign-off, Clara V quote, music yes (cl-8.suno), end-card licence, V4; ChatGPT debrief via the knee-vr conductor. Gen 3 told to hold and end its turn.
 
