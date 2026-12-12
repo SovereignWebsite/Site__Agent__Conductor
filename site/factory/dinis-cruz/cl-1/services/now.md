@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
 ## 2026-12-12 03:38Z (gen 2)
-- ♻️ Recycling: context ~580k, near the 600k mark. Hand-over in restart.md (top block, current). Asked cl-1.maestro to start gen 3. Design pass 2 and the critic's D1 to D3 sent to the F-0035 maker; D4 (Contact us) confirmed by the Factory rule cdd9047.
+- Correction (2026-12-12T03:38Z): I marked a recycle at an estimated ~580k, but get_session shows 571,242, below the 600k mark (no new generation before 600k, Site__Agent__Maestro CLAUDE.md e2afb83). Not recycling yet; gen 3 not asked. The hand-over in restart.md is current and ready. Design pass 2 and the critic's D1 to D3 sent to the F-0035 maker; D4 (Contact us) confirmed by the Factory rule cdd9047.
 
 ## 2026-12-12 03:36Z (gen 2)
 - Design pass 1 live: F-0035 at 2e0070b (four SVG infographics from analysis/figures.json; checked: banner, COI, chapter 13 heading only), F-0030 at b2e1b07 (phone width fixed, poster and 12-version strip, three HTML/CSS infographics; a publish_draft record citing Dinis's 1 Dec release approval, event ad1fd728, shows the poster, strip and prompts before sign-off). Both sent to cl-1.design for pass 2. F-0036 pending. Sign-off pins will move to the post-pass-2 commits.

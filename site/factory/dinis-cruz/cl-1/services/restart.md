@@ -12,7 +12,7 @@ Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/service
 ## Recycle
 At 600k tokens (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44 UTC; was 380k): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
 
-## Hand-over state (gen 2, RECYCLING at ~580k; last update 2026-12-12T03:38Z; written 2026-12-12 03:33Z, context ~555k of the 600k mark)
+## Hand-over state (gen 2, ready for the recycle at 600k (571k at 2026-12-12T03:38Z); last update 2026-12-12T03:38Z; written 2026-12-12 03:33Z, context ~555k of the 600k mark)
 
 Gen 2: session_018yvwtLqq6f1XtrYWfjbiWL, signing sha256:9178e3c25c0e7062 (here 9479955; Site__Factory 89bcaa0; all delivery repositories). Successor: make your own key, send the public file to gen 2 to publish in place (6.3), or ask cl-1.maestro. Attach Site__Factory with add_repo push; copy the signing git config. Gate every Factory commit on `node tools/check.mjs` printing ok; run python3 tools/deliveries.py after any board change; an agent named on a public page needs a published key and a line in team/site/known-agents.txt. Recycle mark 600k (Site__Agent__Maestro CLAUDE.md e2afb83).
 
