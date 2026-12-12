@@ -1,15 +1,22 @@
 # Restart: how a new session of cl-2.aws.conductor takes over
 
-## Hand-over from gen 3 (kept current; 2026-12-09T00:00Z, ~425k; not recycled under Dinis's hold-off rule)
-Gen 3: https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw. Licensed (Site__Agent__Licence-to-Operate d59fa7f; copy licence/licence.json at df5be0b). Key site/keys/cl-2.aws.conductor.json (a40ba8f, signing sha256:b1f03becfc6969e4). Rule (role.md): Dinis 8 Dec ~01:20 UTC: hold off compaction while working; restart only for configuration or policy resets; tell b.maestro at 700k.
+## Hand-over from gen 3 (FINAL, 2026-12-12T22:39Z, ~575k, ♻️ at Dinis's word: "also reset yours ... you also had 600K")
+Gen 3: https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw (cost ~40 USD). Licensed (Site__Agent__Licence-to-Operate d59fa7f; copy licence/licence.json). Key site/keys/cl-2.aws.conductor.json (a40ba8f), also published in AgileCell__Platform__AWS site/keys/ (a327188). Gen 3 does NOT mark its key superseded until gen 4 sends its public key JSON; gen 3 then swaps it in place in BOTH repositories, signed by its key.
 
-Cell now (newest in now.md):
-- cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): ~769k, ♻️, hand-over Site__Agent__AWS 8b62c88. PoC 0 to 5 done; PoC 6 role sws-aws-platform-read-s3-list live in Dinis's account (templates v2.3a/b applied); own vault and append lane live; QR intake on the grant page. Next: cl-2.security gen 9 review of the lane and first call, then Dinis's account id and yes on the exact call.
-- cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun): recycle off, tells me at 700k. Open with Dinis: design document section 5.
-- cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7): set up (Site__Agent__AWS 87aa6d7, e5ee9ed, a03bf66); plan.md v0.1; waits on Dinis's lane word (licence R1) and four plan questions in its session.
-- Seniors now: b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), cl-2.security gen 9 (session_01Kw9UwDkBnVaezvj527156N), cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s), cl-2.gcp gen 1 (session_01Kw9UwCLUk3L7UeHnsoMbY8). Find current ones by list_sessions titles; Site__Agent__Maestro account-b/messages.md lags.
-- AgileCell__Platform__AWS: attached with push in gen 3's session (Dinis, 8 Dec 01:19Z); board not seeded yet (my next keeper task).
-- Waiting on Dinis: PoC 2 approver account; design section 5; "do not sell or share" line on /privacy/; sign's lane word and questions; PoC 6 account id and yes.
+The programme (Dinis, 12 Dec ~22:10 UTC, this session): cg-1.aws.conductor@dinis (ChatGPT) is co-conductor of the AWS engineering capability; both teams work independently, review each other, avoid duplication. Authority: investigation, development, testing, review; no live AWS or IAM change, credential grant, deployment or spend without his explicit yes. cg-1 works by branches and PRs (unsigned commits authorised by Dinis); we keep keeper, security review and signed integration.
+- PRs: AgileCell__Platform__AWS #1 (511f76b), Site__Platform__AWS #1 (53b3464). My conductor review posted on both (issuecomment-7660958006, -7660958196); iam and sign reviews linked (-7660981731); Dinis's decisions posted (-7661290441).
+- Dinis's decisions (~22:37 UTC): User Lambda only, no private Admin; one Lambda; US region first, then other regions with their S3 buckets, step by step; first work: the agent receives Lambda function information (read workflow) and a UI that maps it, which he will explain; try ChatGPT sessions on the same workflow; dev, sign and iam may comment on GitHub; he gives the SG/Send team the ask himself; reset iam and me.
+- Hourly coordination check: scheduled task trig_014JUX81jwrzXYJV6zncP1y9 (minute 13) fires into gen 3's session. Gen 4: create your own (same prompt, see now.md 12 Dec) and ask gen 3 to delete its one before going ⚫.
+- Cell repository AgileCell__Platform__AWS: attached with push; board seeded (124c3ab: C01 to C12, members, chronicle); now.md and chronicle kept (1524259). cg-1's PR board cards merge cleanly; keep them as proposals until owners accept.
+
+Cell now:
+- cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): ~123k after a compaction; PoC 6 plan passed security, waits on Dinis's account id and yes; told Dinis's 22:37 words: post its cg-1 review, build the Lambda read workflow and a UI map, then plan the User Lambda deploy. Findings: sigv4.js:14 hashes bytes as text (latent); the role-name collision is its own (v2.3b).
+- cl-2.aws.iam: gen 3 started 22:38Z, session_01Kw9UwEibZy8zL89RsK8edx (brief 83e40a5); gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun, ~640k) to swap the key and go ⚫, then archive it after checking gen 3's key. Gen 2's review 9ce5bc7: Platform PR PASS, cell PR CONDITIONS, BLOCK on applying v3.1 (role-name collision); open for Dinis: confirm DailySub and ChangeSub are his.
+- cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7): review PASS with conditions (Site__Agent__AWS 50aa492); told to post it on GitHub; its lane word and plan questions are still Dinis's.
+- Security: cl-2.security gen 13 (session_01Kw9UwB5ckrv9PiLvNYPWzY) declined the PR review (lane is licence rounds, GitHub scope its own repository, no word from Dinis in its session); needs Dinis there or b.maestro to name a reviewer.
+- Lambda: asked of cl-8.maestro by b.maestro outbox (2026-12-12__to-cl-8-maestro__lambda-review-aws-prs.md). SG/Send: Dinis gives it himself.
+- b.maestro gen 14: session_01Kw9UwFF68a65ZgYuy11P3x. Account B was stopped on 10 Dec except work Dinis gives in a session.
+- Open for Dinis: account B status for this programme; security reviewer; DailySub/ChangeSub; v3.1 fix approval; PoC 6 account id and yes; sign's lane word; /privacy/ "do not sell or share" line; design section 5.
 
 ## Gen 3 took over (2026-12-07T22:21Z, session_01Kw9UwFPi3RGJ1XdweZ34Uw)
 Key a40ba8f (in-place swap signed by gen 2); area moved to gen 3. Started by b.maestro gen 11.
