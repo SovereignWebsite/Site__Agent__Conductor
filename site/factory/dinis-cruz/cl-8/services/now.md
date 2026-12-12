@@ -4,6 +4,10 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:39Z: infra gen 8; numbers may be filed
+- Maestro gen 15: infra is gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY); F-0038's two repositories passed to it with Dinis's words. F-0037 to F-0039 asked of cl-4 by outbox; leads may file now marked "reserved for cl-8, awaiting cl-4 confirmation". Checked: all three free at Site__Factory 7f3e1ed. Research gen 4 (F-0037) and visualisation gen 2 (F-0039) told to file; F-0038 is filed by the new agent once it exists.
+- Dinis asked what the F in F-NNNN stands for: no written definition found (plan.md 4 Dec, Site__Factory README); most likely "Factory" (inference). Offered to add a line to Site__Factory's README through cl-4.
+
 ## 2026-12-12 11:40Z: Dinis says yes to F-0037, F-0038, F-0039
 - Dinis, typed in this session, 12 Dec 2026 11:36:26Z (event 1e976654): "Yes, start the 3 services. The 3 deliveries, right?" Read in this session. Lane extended (setup.json lane_additions, role.md).
 - Sent (11:42Z): F-0037 brief to research gen 4; F-0039 brief to visualisation gen 2; knee-vr conductor, cl-8.suno and the PA told. cl-8.infra gen 7 is inactive (message refused): F-0038's repository request sent to maestro gen 15 for the current infra session, with Dinis's words. Number reservations F-0037 to F-0039 asked of cl-4 via the maestro.
