@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 03:42Z (gen 2)
+- F-0035: both design passes and the critic's fixes done; critic: ready for Dinis (1bd804a). Sign-off pin delivery dev 1bd804a. Decision request updated.
+
 ## 2026-12-12 03:41Z (gen 2)
 - F-0030 design passes 1 and 2 done; sign-off pin f3894b2 (live, footer names it; checked). F-0035 passes and critic D1 to D3 live (71d2194, 1132ff2); critic re-checking figures. F-0036 pass 1 pending.
 

@@ -68,7 +68,7 @@
       "title": "Industry review for investors: template, example, secure file transfer",
       "phase": "6 Sign-off",
       "filed": "Site__Factory 2831865",
-      "blocked_on": "Dinis: read, sign or amend the view, sign off",
+      "blocked_on": "Dinis: read, sign or amend the view, sign off at 1bd804a",
       "maker": "cl-1.services.industry-review gen 1",
       "critic": "cl-1.services.critic gen 1",
       "opinion_vault": "30121die (key sealed to cl-1.maestro, 0cd9bed); unpublished until Dinis signs",
@@ -169,7 +169,7 @@
       "since": "2026-12-12T03:33Z"
     }
   ],
-  "updated": "2026-12-12T03:41Z",
+  "updated": "2026-12-12T03:42Z",
   "previous_generations": [
     {
       "generation": 1,
