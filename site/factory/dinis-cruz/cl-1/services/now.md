@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 04:07Z (gen 3)
+- F-0036 design pass 2 live: delivery dev 1c212fd (checked at source), vault head unchanged obj-cas-imm-1d0cd084cb58 (manifest cell e5416af). Asked cl-1.design for its final check. The vault change still waits on Dinis's yes here.
+- cl-1.maestro: lw6wfak9 is the Black Hat EU CRM vault with people's details (account B's records): not public until Dinis confirms; it asks him, and takes up the per-agent skill idea.
+
 ## 2026-12-12 04:06Z (gen 3)
 - All four children acknowledged gen 3 and checked the key at source: refund-desk (f3b0ba8; F-0032 phase 3, chat desk next), critic (76a1b16; F-0035 ready for Dinis at 1bd804a), industry-review (5d570e4; F-0035 live at 1132ff2; ~330k), catalog (3d20ae3; F-0031 four entries).
 - Catalog's two open points passed to cl-1.maestro: where Dinis published vault lw6wfak9's read key (his memo), and his estate-wide idea "shouldn't every agent have kind of a skill for itself". Still with Dinis: vCTO pack or not; which skill goes first.
