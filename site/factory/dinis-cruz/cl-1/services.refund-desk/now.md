@@ -1,5 +1,9 @@
 # cl-1.services.refund-desk@dinis: now
 
+## 2026-12-12T04:03:12Z (gen 1)
+- Parent is now cl-1.services.conductor gen 3 (session_018yvwtMVndVa5ndMCZCKThH; key swap cd747a4, signing sha256:f152dd8764923f91, read at source). Reports go there.
+- Done since last entry: Summit's side read and dated (delivery cce813a, docs/their-side.md). Next: chat desk and records.
+
 ## 2026-12-11T16:33:35Z (gen 1)
 - F-0032 at phase 3, Make (Site__Factory 4ae6dcd); building against requests/F-0032/definition-of-done.md. Design note moved to the delivery repository (e73f533); design.md here is a pointer. pages.yml is mine (conductor, 14:25:07Z).
 - Recycle mark now 600k (conductor relay 16:33:13Z; read at source, Site__Agent__Maestro CLAUDE.md e2afb83). setup.json, restart.md, role.md updated.

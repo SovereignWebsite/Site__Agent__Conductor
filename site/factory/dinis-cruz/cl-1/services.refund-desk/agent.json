@@ -10,11 +10,12 @@
   "title": "🟢 ▶️ 🧾 cl-1.services.refund-desk@dinis (gen 1)",
   "started": "2026-12-10T20:21Z",
   "parent": {
-    "agent": "cl-1.services.conductor@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
+    "agent": "cl-1.services.conductor@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+    "note": "gen 3 from 2026-12-12 (key swap Site__Agent__Conductor cd747a4, signing sha256:f152dd8764923f91); gen 2 was session_018yvwtLqq6f1XtrYWfjbiWL"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.services.conductor@dinis gen 2 (send_message)",
+  "reports_to": "cl-1.services.conductor@dinis gen 3 (send_message)",
   "key": {
     "file": "site/keys/cl-1.services.refund-desk.json",
     "commit": "8a1a170",
@@ -29,5 +30,5 @@
   },
   "state": "set-up done; JML pass (c4e05d8); delivery repository attached, key published there; next: design note in, then the chat desk and records",
   "waiting_on": [],
-  "updated": "2026-12-11T16:33:35Z"
+  "updated": "2026-12-12T04:03:12Z"
 }
