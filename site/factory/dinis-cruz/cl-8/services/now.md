@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:47Z: F-0039 scripts draft 1 for Dinis
+- Visualisation gen 2, Site__Factory 64ce818, team/visualisation/f0039/scripts/: V1 2:55, V1v 62 s, V2 45 s, V3 2:47 (ChatGPT slot empty until its debrief), V3v 66 s. Narration 5,243 characters (about 3,970 if cuts reuse master audio); about 2,000 to 2,600 ElevenLabs credits one take at the brief's Clara V estimate; exact quote after sign-off. Knee-vr conductor fact-checking. Put to Dinis with the voice question.
+
 ## 2026-12-12 11:46Z: critic stays gen 4
 - Critic gen 4 asked to recycle at ~299k under the old 250k line (hand-over Site__Factory b663ff0). Told it: 600k rule (Dinis 11 Dec, Maestro CLAUDE.md e2afb83); stay, take the F-0039 early look (b4a18ad), and checks for F-0037 to F-0039.
 
