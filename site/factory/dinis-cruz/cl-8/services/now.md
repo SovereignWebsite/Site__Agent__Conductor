@@ -6,7 +6,8 @@ Newest first. Times UTC.
 
 ## 2026-12-12 11:40Z: Dinis says yes to F-0037, F-0038, F-0039
 - Dinis, typed in this session, 12 Dec 2026 11:36:26Z (event 1e976654): "Yes, start the 3 services. The 3 deliveries, right?" Read in this session. Lane extended (setup.json lane_additions, role.md).
-- Starting now: F-0037 to research gen 4; F-0038: Dinis's words to cl-8.infra for the two repositories, then I start cl-8.services.regions in its home; F-0039 to visualisation gen 2 (no new generation before 600k). Leads file requests/F-003x in Site__Factory once cl-4 confirms the numbers (asked via the maestro); work starts in their own areas now.
+- Sent (11:42Z): F-0037 brief to research gen 4; F-0039 brief to visualisation gen 2; knee-vr conductor, cl-8.suno and the PA told. cl-8.infra gen 7 is inactive (message refused): F-0038's repository request sent to maestro gen 15 for the current infra session, with Dinis's words. Number reservations F-0037 to F-0039 asked of cl-4 via the maestro.
+- Plan was: F-0037 to research gen 4; F-0038: Dinis's words to cl-8.infra for the two repositories, then I start cl-8.services.regions in its home; F-0039 to visualisation gen 2 (no new generation before 600k). Leads file requests/F-003x in Site__Factory once cl-4 confirms the numbers (asked via the maestro); work starts in their own areas now.
 
 ## 2026-12-12 11:40Z: third delivery proposed: Knee VR explainer videos (F-0039)
 - From cl-8.knee-vr.conductor gen 1, on Dinis's words in its session (11:30:11Z, event 021889d5, read at source): a set of explainer videos (verticals for Instagram, horizontals), brief AgileCell__Education__Knee-VR 5610b8f docs/video/brief.md.
