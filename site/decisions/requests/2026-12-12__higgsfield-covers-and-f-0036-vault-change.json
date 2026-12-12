@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "id": "2026-12-12__higgsfield-covers-and-f-0036-vault-change",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-12T04:02:00Z",
+ "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+ "title": "Two open questions from gen 2: Higgsfield cover images (want or won't) and the F-0036 vault change for cl-6.editor's conditions",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027 (and its vault); a Higgsfield brief in this area if a",
+  "branch": "dev",
+  "paths": ["**"]
+ },
+ "why": "1) Higgsfield: gen 2 asked Dinis whether to make one Higgsfield cover image per delivery site (F-0030, F-0035, F-0036; 3 images; the 10 infographics are drawn as SVG from each repository's data, per cl-1.design). His voice reply in gen 2's session (event e314e04b-42a2-4b22-8325-3025ccde2780, 2026-12-12T03:59:53Z) reads \"Yes, we won't cover images\", which a transcript cannot tell apart from \"we want cover images\". Nothing is ordered until this is clear. If yes: a brief and quote in this area, relayed by cl-1.maestro to cl-8.higgsfield@dinis. 2) F-0036: cl-6.editor's T-0003 conditions (relayed by the maker) ask for a vault change: drop the 103 marked quotes and seven digest phrases, headlines as link names only, own one-line author notes instead of copied bios. The maker has it prepared (cell bef992f) and pushes the vault only on Dinis's word; asked in gen 2's session at 2026-12-12T03:33Z, unanswered.",
+ "quote": {
+  "what": "1) three Higgsfield images on account 8's credits, quote to follow before any run; 2) no new session, no paid run",
+  "money": "1) Higgsfield credits (quote first); 2) none"
+ },
+ "checks": [
+  "source: gen 2 now.md and restart.md (Site__Agent__Conductor 0afa368)"
+ ],
+ "kind": "decision",
+ "flags": {
+  "main": false,
+  "money": true,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "1a) yes, one Higgsfield cover per site (3): brief and quote first",
+  "1b) no cover images: SVG infographics only",
+  "2a) yes, apply the vault change for cl-6.editor's conditions",
+  "2b) no, keep the vault as it is"
+ ],
+ "recommendation": "1: only Dinis can say which he meant; ask him in one line. 2: his call; the change lowers the copied-text risk and moves the sign-off pin.",
+ "needed_by": "before the F-0036 sign-off pin is sent",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/services/now.md",
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0036"
+ ]
+}

@@ -1,24 +1,25 @@
 {
   "agent": "cl-1.services.conductor@dinis",
   "name": "cl-1.services.conductor",
-  "generation": 2,
+  "generation": 3,
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "project": "The Factory of services (SovereignWeb-Site/Site__Factory) and its Site__Delivery__F-NNNN__<Name> repositories",
   "role": "Account A counterpart of cl-4.services.conductor and cl-3.services.conductor: conducts account A's Factory requests (first: F-0025) and is the Factory route for account A's agents.",
-  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
-  "started": "2026-12-09T16:45Z",
+  "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+  "started": "2026-12-12T04:03Z",
   "started_by": {
     "agent": "cl-1.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
-    "basis": "Dinis Cruz allowed cl-1.maestro to recycle its agents itself (8 Dec: \"you can do that yourself\"); gen 1 recycled at 404k (restart.md, 2eaa5e4)"
+    "basis": "Dinis Cruz in gen 2's session, 2026-12-12T03:59:53Z (event e314e04b): \"you need to refresh you because you are 500k context. Yeah, can you do the handover?\"; gen 2 recycled at 598k"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
   "key": {
     "file": "site/keys/cl-1.services.conductor.json",
-    "commit": "9479955 (published in place by gen 1, signed by its key)",
-    "signing_fingerprint": "sha256:9178e3c25c0e7062",
+    "commit": "cd747a4 (published in place by gen 2, signed by its key; gen 2 key at site/keys/retired/cl-1.services.conductor-gen2.json)",
+    "fingerprint": "sha256:28dfcd6158bad273",
+    "signing_fingerprint": "sha256:f152dd8764923f91",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -174,7 +175,7 @@
       "since": "2026-12-12T04:00Z"
     }
   ],
-  "updated": "2026-12-12T04:00Z",
+  "updated": "2026-12-12T04:03Z",
   "previous_generations": [
     {
       "generation": 1,

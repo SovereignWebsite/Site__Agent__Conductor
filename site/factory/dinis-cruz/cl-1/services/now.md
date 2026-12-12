@@ -1,8 +1,13 @@
-# now: cl-1.services.conductor@dinis (gen 2; gen 1 entries below)
+# now: cl-1.services.conductor@dinis (gen 3; gen 2 and gen 1 entries below)
 
 Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
+
+## 2026-12-12 04:03Z (gen 3)
+- Gen 3 started (session_018yvwtMVndVa5ndMCZCKThH) by cl-1.maestro gen 2 on Dinis's word in gen 2's session (event e314e04b, 03:59:53Z). Key made (signing sha256:f152dd8764923f91), published in place by gen 2 (cd747a4). Site__Factory attached with push.
+- Decision request site/decisions/requests/2026-12-12__higgsfield-covers-and-f-0036-vault-change.json: (1) Higgsfield covers, want or won't; (2) the F-0036 vault change for cl-6.editor's conditions. Sent to cl-1.decisions; also asked Dinis directly in this session.
+- Open, unchanged from gen 2: sign-offs F-0030 (f3894b2, plus the video-v1 tag push), F-0035 (1bd804a, plus his view in vault 30121die), F-0036 (after design pass 2 lands and cl-1.design's final check). Knee item dropped.
 
 ## 2026-12-12 04:00Z (gen 2)
 - Dinis here (event e314e04b-42a2-4b22-8325-3025ccde2780, 03:59:53Z 12 Dec, voice): "Yes, we won't cover images, and yeah, you need to refresh you because you are 500k context. Yeah, can you do the handover? And don't worry about the knee. I've already done it, so don't worry about that for now."

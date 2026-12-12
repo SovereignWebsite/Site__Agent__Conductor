@@ -1,8 +1,8 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-1.services.conductor@dinis",
-  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
-  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+  "generation": 3,
   "account": "cl-1 (account A)",
   "model": "opus",
   "parent": {
@@ -10,10 +10,11 @@
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
   },
   "basis": {
-    "words": "you can do that yourself",
-    "where": "cl-1.maestro@dinis gen 2's session (Dinis allowing the maestro to recycle its agents itself)",
-    "when": "2026-12-08",
-    "note": "gen 1 was started on \"yes start cl-1.infra and cl-1.services.conductor\" (7 Dec, before 13:24 UTC, same session)"
+    "words": "you need to refresh you because you are 500k context. Yeah, can you do the handover?",
+    "where": "cl-1.services.conductor gen 2's session (session_018yvwtLqq6f1XtrYWfjbiWL), voice",
+    "when": "2026-12-12T03:59:53Z",
+    "event": "e314e04b-42a2-4b22-8325-3025ccde2780",
+    "note": "gen 3 started by cl-1.maestro gen 2, which may recycle its children itself (Dinis, 8 Dec: \"you can do that yourself\")"
   },
   "lane": "Account A conductor for the Factory: account A's requests (F-0025 first) and the Factory route for account A's agents (cl-1.productions.sovereign-creation's film).",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -26,7 +27,7 @@
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-1/services/",
     "access": "push (session source)",
-    "key_commit": "9479955"
+    "key_commit": "cd747a4"
   },
   "working_repositories": [
     {
@@ -54,11 +55,11 @@
   ],
   "key": {
     "file": "site/keys/cl-1.services.conductor.json",
-    "commit": "9479955 (published in place by gen 1, signed by its key; gen 1 key kept at site/keys/retired/cl-1.services.conductor-gen1.json)",
-    "fingerprint": "sha256:aa543a12553ce45f",
-    "signing_fingerprint": "sha256:9178e3c25c0e7062",
-    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (89bcaa0, gen 1 swap)",
-    "note": "A session key: it ends with this session."
+    "commit": "cd747a4 (published in place by gen 2, signed by its key; gen 2 key at site/keys/retired/cl-1.services.conductor-gen2.json)",
+    "fingerprint": "sha256:28dfcd6158bad273",
+    "signing_fingerprint": "sha256:f152dd8764923f91",
+    "note": "A session key: it ends with this session.",
+    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (gen 2 swap; commit per gen 2's reply)"
   },
   "wake": "none of its own; woken by Dinis or messages",
   "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). No outreach, no paid runs, no publishing beyond the Factory's own pages without Dinis's yes in this session.",
@@ -73,8 +74,8 @@
     "round_table": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/now.md",
     "jml": "pass (Site__Agent__JML 1cdccd7, re-check of 81f6d37)"
   },
-  "started_at": "2026-12-09T16:45Z",
-  "title": "🟢 ⏳ ♻️ 🏭 cl-1.services.conductor@dinis (gen 2)",
+  "started_at": "2026-12-12T04:03Z",
+  "title": "🟢 ⏳ 🏭 cl-1.services.conductor@dinis (gen 3)",
   "recycle": {
     "mark": 600000,
     "recycle_by": 600000,
@@ -118,13 +119,14 @@
       "state": "started 2026-12-11T16:45Z"
     }
   ],
-  "updated_at": "2026-12-12T04:00Z",
+  "updated_at": "2026-12-12T04:03Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
     "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",
     "cl-1.services.refund-desk gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.refund-desk-gen1.md",
     "cl-1.services.industry-review gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md",
-    "cl-1.services.critic gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.critic-gen1.md"
+    "cl-1.services.critic gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.critic-gen1.md",
+    "cl-1.services.conductor gen 3": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)"
   },
   "previous_generations": [
     {
@@ -133,6 +135,13 @@
       "started": "2026-12-07T13:24Z",
       "recycled": "2026-12-09T16:44Z at 404k",
       "signing_fingerprint": "sha256:60f918706e428640"
+    },
+    {
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+      "started": "2026-12-09T16:45Z",
+      "recycled": "2026-12-12T04:00Z at 598k on Dinis's word (event e314e04b)",
+      "signing_fingerprint": "sha256:9178e3c25c0e7062"
     }
   ]
 }
