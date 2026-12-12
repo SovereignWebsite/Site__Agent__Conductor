@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 00:01Z (gen 2)
+- F-0036: review round 1 in (delivery cb6c414, vault head obj-cas-imm-11a32233cb89, both checked; signed sha256 manifest of 754 files in cell 80aaa73). Sign-off still held until two follow-ups land and the maker says "final" (Site__Factory 0540805).
+
 ## 2026-12-11 23:37Z (gen 2)
 - F-0036: the maker is applying external review round 1 (part 1 at delivery dev cc28fd6, vault head obj-cas-imm-cd7056e94bec; part 2 in progress). Sign-off held until it sends the final commits; decision request and Factory marked held.
 
