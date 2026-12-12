@@ -4,6 +4,11 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 01:50Z: second delivery proposed: "Portugal by region" (F-0038)
+- Dinis, 12 Dec 01:37:36Z and 01:39:17Z, typed in cl-8.suno gen 2's session (events 0551299a, ef3d0df8, read at source): songs per town or region of Portugal in its traditional style, an old local story in an original lyric, one every 8 hours, and an agent that puts them on a web page. cl-8.suno's brief Site__Agent__Suno 414012e (says ~01:30Z; the event is 01:37:36Z). Relayed by maestro gen 15.
+- Plan and quote: brief-portugal-by-region.md. New services agent (researcher-publisher) started by me; counsel on sources and originality; critic checks; repositories asked of infra (R14). Quote: no paid tools beyond cl-8.suno's own; agent usage 25 to 50 USD the first week, stop at 50.
+- Not started: needs Dinis's yes in this session (and on the repositories).
+
 ## 2026-12-12 01:40Z: new delivery proposed: Portuguese traditional music map (F-0037)
 - Dinis, 12 Dec 01:34:37Z, typed in cl-8.maestro gen 15's session (event 95ca2a88, read at source by me): a delivery researching Portuguese traditional music, scores and examples, and which have copyrights we can use; a mapping, as a release, for focused follow-on deliveries. Relayed by maestro gen 15.
 - Plan and quote: brief-portuguese-music.md (this area). Next free number F-0037 (Site__Factory dev 6aacb51; cl-4 keeps the board, to confirm). Lead research gen 4; counsel on licence calls; critic checks. No paid tools; agent usage estimated 15 to 35 USD. Starting point: cl-8.suno gen 1's notes (Site__Agent__Suno).
