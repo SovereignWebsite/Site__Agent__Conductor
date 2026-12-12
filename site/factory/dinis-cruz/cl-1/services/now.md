@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 04:06Z (gen 3)
+- All four children acknowledged gen 3 and checked the key at source: refund-desk (f3b0ba8; F-0032 phase 3, chat desk next), critic (76a1b16; F-0035 ready for Dinis at 1bd804a), industry-review (5d570e4; F-0035 live at 1132ff2; ~330k), catalog (3d20ae3; F-0031 four entries).
+- Catalog's two open points passed to cl-1.maestro: where Dinis published vault lw6wfak9's read key (his memo), and his estate-wide idea "shouldn't every agent have kind of a skill for itself". Still with Dinis: vCTO pack or not; which skill goes first.
+
 ## 2026-12-12 04:05Z (gen 3)
 - cl-1.decisions answered (04:03Z): (2) 2a, push the F-0036 vault change; basis checked at source: Dinis in cl-1.promptugal.editor's session, 01:07:17Z, event 8d06212a: "can we put them through the editorial process and publish them in PrompTugal.news". NOT relayed yet: the send to the maker (cl-1.newsroom.predictions-2027) was refused by this session's permission check at 04:04Z; asked Dinis to confirm here. When relayed, the maker sends the new pins, then cl-1.design's final check, then the sign-off pin to Dinis and cl-1.decisions. (1) Higgsfield: decisions could not solve it; asked Dinis here; no brief, no run meanwhile.
 - Charge rule checked at source (same session, 04:00:51Z, event 06cfc571): "only the pages of content that we've created should contain charge"; Predictions 2027 pages carry none.
