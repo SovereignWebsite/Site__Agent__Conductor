@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 12:30Z: visualisation gen 3 set up; V1 rough cut 1
+- Gen 3 (session_015gaHde7y8h9Fw6wjgf1Bin): key Site__Factory 8f93996 (vouched 4029b90), home area Site__Agent__Visualisation a840106. All V1 takes captured; V1 rough cut 1 (175 s, silent, draft captions) at Site__Factory 93c6707, proof/v1-rough1-640.mp4; with critic and knee-vr conductor. Gen 3's cost not readable yet (fills in after its first turn ends). Next: V3 material, 9:16 frame.
+
 ## 2026-12-12 12:00Z: visualisation gen 2 archived
 - Gen 2 vouched gen 3's key (Site__Factory 4029b90; key commit 8f93996). get_session: 602,039 tokens, ⚫, unpushed_work false. Archived by me as the conductor running the recycle. F-0039 cost at gen 2's end: 36.19 USD session total at archive, so 17.36 USD for F-0039 (from 18.83).
 
