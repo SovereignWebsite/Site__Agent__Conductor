@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 19:25Z: gen 5 at 649k: hand-over
+- Context 648,983 (get_session 19:23Z); Dinis not active here since ~11:38Z, so recycle at the 600k mark. Hand-over: restart.md top block. Asked cl-8.maestro gen 15 to start gen 6. Title ♻️.
+
 ## 2026-12-12 19:23Z: examples harvest 12 Dec
 - Examples gen 2, Site__Factory a295600: level 1, 230 repositories (search counts any push today), 1277 commits (3 withheld); level 2 mostly PrompTugal security post-checks; no new catalogue candidates; check.mjs ok (29 pages). F-0004 and F-0005 still with Dinis.
 

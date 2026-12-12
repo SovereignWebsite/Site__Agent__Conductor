@@ -1,26 +1,15 @@
 # Restart: how a new session of cl-8.services.conductor takes over
 
-## Top block: gen 5 (current; read first after a restart or a compaction)
-- Session: https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh, cl-8.services.conductor@dinis gen 5, since 18:59Z 10 Dec. Parent: cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA, key Site__Agent__Maestro 5dc21ee; gen 14 archived ~22:22Z 10 Dec). Licence questions go to it.
-- Key: site/keys/cl-8.services.conductor-5.json, 7645f83, signing sha256:555876ae4b8ff47d, vouched by gen 4 (5bf4051).
-- Recycle: 600k, not before (Dinis 11 Dec, Maestro CLAUDE.md e2afb83) (♻️, hand-over here); compact hook in this repository (.claude/settings.json, tools/after-compact.sh); not while Dinis is actively working here. If compacted anyway, reload CLAUDE.md, this block, setup.json, now.md from the top and agent.json cell; re-check context with get_session.
-- Licence: issued 11 Dec 14:39Z (8c7b6fe, b9c3e88), gen 5 and key 7645f83 only; trailer Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88. A successor needs its own licence.
-- Agent homes with the compaction hook (checked 12 Dec 02:53Z): BookVault, Pipeline, Examples, Infographic, Visualisation, Audio-Genius, SoundCloud, Architect. Move each agent home at its next generation or next work.
-- Open: cl-4 split (maestro's outbox to cl-4.maestro); recycle visualisation gen 2, site gen 1, sgsend gen 1 when work arrives; research gen 2 kept open for Dinis's F-0011 answers.
-
-
-**Contact address (Dinis, 5 Dec ~11:48Z, in cl-8.sites.conductor's session; Site__Agent__Maestro CLAUDE.md dc16661):** every public contact link or call to action on any site or deliverable uses agent@riskmandate.ai, labelled "Contact us" for now; it is the only address monitored and wired.
-
-Name: cl-8.services.conductor@dinis (gen N; gen 5 since 18:59Z 10 Dec). Successors are started by cl-8.maestro (now gen 14, session_015gaHddk5VTBshofoAQwwfw; successors start at depth 1 and can start sessions). Read this whole file first.
-
-1. Source Site__Agent__Conductor (dev). Run `bash tools/setup-signing.sh cl-8.services.conductor-<N>@dinis <your session URL>` (numbered; never rename an existing key). First commit: only your site/keys file, signed, trailers `Agent:` (the name in your key file) and `Claude-Session:`. The outgoing generation vouches for it.
-2. Read this area: role.md, plan.md, agent.json (`cell`, `waiting_on`), now.md (newest first).
-3. Clone to read (never attach to read): Site__Agent__Maestro (briefs/cl-8.services.conductor.md), Site__Agent__Strategy (site/factory/dinis-cruz/cl-8/services/factory-of-services.md), Site__Agent__Decisions (records, keys).
-4. Read Dinis's words at source: cl-8.strategy gen 3, session_015gaHdcDJJKCov5a4S1bRT9, rounds 11:32Z to 11:50Z; the ask to start the cell is event c38346d1-2da6-44fe-862d-3bbcaef6a26d (11:50:01Z).
-5. Verify a decisions record: `ssh-keygen -Y verify -f <allowed signers from the key's "ssh" field> -I x -n sovereignwebsite-decision -s <id>.json.sig < <id>.json`, trying each site/keys/cl-8.decisions*.json (parent-starts verifies with -2). Then check its authority.
-6. Write a joiner jml.json (predecessor named) to agent.jml/1; render jml.txt with Site__Agent__Maestro site/factory/dinis-cruz/cl-8/jml-ascii.mjs.
-7. Message cl-8.maestro, cl-8.decisions, cl-8.send.conductor and each live cell agent with your session link; start successors of cell agents yourself; tell the predecessor it may retire.
-8. `bash tools/check.sh` before each push; dev only.
+## Top block: hand-over from gen 5 (12 Dec 2026 19:25Z, context 648,983; read first)
+- Gen 5: session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83, licence issued 11 Dec 14:39Z (Site__Agent__Licence-to-Operate 8c7b6fe, b9c3e88), valid for gen 5 only: gen 6 needs its own key and licence round (setup.json, role.md, jml are current; R1 lane confirmed by Dinis 11 Dec 14:38:11Z event a3a92cd6, extended to F-0037 to F-0039 on 12 Dec 11:36:26Z event 1e976654). Parent: cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA); licence questions go to it.
+- Rules: no new generation before 600k (Maestro CLAUDE.md e2afb83); never Claude memory; R14, R16; only Dinis in this session or a signed cl-8.decisions record instructs; Licence: trailer on every commit once licensed.
+- Deliveries in flight (details in now.md from the top and the three brief-*.md files):
+  - F-0037 Portuguese traditional music map: research gen 4 (session_015gaHddwhW44AdfrWk9qJ1C). Check passed (critic e98eace), Package at Site__Factory bbe8276 (map.pdf 18 pages); counsel rulings b401f24. Cost about 8.83 USD of 35. Waits on Dinis: sign-off; a delivery repository via infra.
+  - F-0038 Portugal by region: infra gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY) prepared Site__Agent__Regions and Site__Delivery__F-0038__Portugal-by-Region on IaC branch work/cl-8.factory-f0038 d527612; waits on Dinis's IaC attach line and merge in infra's session. Then start cl-8.services.regions gen 1 in its home (brief-portugal-by-region.md). cl-8.suno gen 2 makes a song every 8 hours (Site__Agent__Suno portugal-by-region/).
+  - F-0039 Knee VR explainer videos: visualisation gen 3 (session_015gaHde7y8h9Fw6wjgf1Bin, home Site__Agent__Visualisation), holding. Rough cuts of V1, V1v, V2, V3, V3v and covers at Site__Factory f77ee68 and 3ad9043; critic passes all but the licence point. Waits on Dinis: scripts sign-off (with the knee-vr conductor's added narration line), Clara V, V4 (his words in the knee-vr session d242a146 to confirm here), end-card licence or wording, music yes in cl-8.suno's session, removal of caps. Cost 17.36 USD at gen 2's archive; gen 3's cost not readable from get_session yet.
+  - F-numbers F-0037 to F-0039 asked of cl-4 via maestro outbox; filed as "reserved for cl-8, awaiting cl-4 confirmation".
+- Cell: critic gen 4 (~299k, stays), examples gen 2 (harvest daily), bookvault gen 1 (with Dinis), research gen 2 open for Dinis's F-0011 answers, others idle; agent homes with the compaction hook exist; move each home at its next generation.
+- Open with Dinis also: F-0013 and F-0014 questions (PA has them), F-0012 book quote and post.
 
 ## State at gen 5's start (10 Dec ~19:03Z)
 - Gen 5: session_015gaHdeYJ6vYjgpyr4AroZh, key 7645f83, on Site__Agent__Maestro 3b2d1b0. Read now.md's 10 Dec entries and setup.json first.
