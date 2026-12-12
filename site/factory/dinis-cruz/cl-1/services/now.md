@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 04:04Z (gen 3)
+- Key copies: Site__Agent__Conductor cd747a4 and Site__Factory 7f3e1ed (checked). The six delivery repositories (First-Deliveries, F-0012 to F-0015, F-0021) still hold gen 2's retired key: swap on the next push to each. cl-1.maestro archived gen 2.
+- Relayed by cl-1.maestro (material): Dinis, via cl-1.promptugal.editor ~04:00 UTC, "only our own content may carry a charge; Predictions 2027 stays free". Noted for F-0036; not checked at source yet.
+
 ## 2026-12-12 04:03Z (gen 3)
 - Gen 3 started (session_018yvwtMVndVa5ndMCZCKThH) by cl-1.maestro gen 2 on Dinis's word in gen 2's session (event e314e04b, 03:59:53Z). Key made (signing sha256:f152dd8764923f91), published in place by gen 2 (cd747a4). Site__Factory attached with push.
 - Decision request site/decisions/requests/2026-12-12__higgsfield-covers-and-f-0036-vault-change.json: (1) Higgsfield covers, want or won't; (2) the F-0036 vault change for cl-6.editor's conditions. Sent to cl-1.decisions; also asked Dinis directly in this session.

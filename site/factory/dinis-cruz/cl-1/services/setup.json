@@ -59,7 +59,8 @@
     "fingerprint": "sha256:28dfcd6158bad273",
     "signing_fingerprint": "sha256:f152dd8764923f91",
     "note": "A session key: it ends with this session.",
-    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (gen 2 swap; commit per gen 2's reply)"
+    "factory_copy": "Site__Factory keys/cl-1.services.conductor.json (7f3e1ed, gen 2 swap, signed by its key)",
+    "delivery_repositories": "First-Deliveries, F-0012, F-0013, F-0014, F-0015, F-0021 still hold gen 2's (retired) key: swap in gen 3's on the next push to each (add_repo push then)"
   },
   "wake": "none of its own; woken by Dinis or messages",
   "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). No outreach, no paid runs, no publishing beyond the Factory's own pages without Dinis's yes in this session.",
@@ -119,7 +120,7 @@
       "state": "started 2026-12-11T16:45Z"
     }
   ],
-  "updated_at": "2026-12-12T04:03Z",
+  "updated_at": "2026-12-12T04:04Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
     "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",
