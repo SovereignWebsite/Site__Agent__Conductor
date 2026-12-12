@@ -55,3 +55,6 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 ## 11:19Z 12 Dec, the website
 - Dinis: the whole site should look like a proper website and example, with the delivery, the workflows and the next steps. Done in cell 6f9eadd: new home, site/making/ (workflow, roles, rules, timeline), site/next/, shared style, screenshots, share card; root links fixed (they were 404 on the Pages address); docs/workflows.md, docs/next-steps.md; B12 to B16. Checks, tests, Signers and Pages passed.
 - 11:19Z cost: see get_session at next update; pushes today 6.
+
+## 11:28Z 12 Dec, guided tour
+- Dinis: the site must walk a newcomer through it, with screenshots, and articles giving a guided tour; then a video explaining it (he is expanding the brief). Done: six articles and 20 screenshots (cell 41cd575, aac1412, 995dfcf); Signers and Pages passed. Video is B18: via the cl-8 media queue, quoted first.
