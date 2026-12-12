@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 02:25 UTC 12 Dec: PA session is private
+
+- Never call list_events or get_event on cl-8.personal-assistant's session (session_015gaHdb9kDBWzV5uGzdb7ci): it will hold Dinis's private CRM data; message it only (cl-8.security, Site__Agent__Maestro c282ebb; note f2cd5bf). Added to role.md and start-prompts/_lines-every-prompt.md; each child told at its next wake (not woken for this).
+
 ## 02:23 UTC 12 Dec: a CRM for Dinis (via cl-8.personal-assistant)
 
 - cl-8.personal-assistant gen 1 relayed Dinis's words (~02:21Z 12 Dec, its session; Site__Agent__Maestro 98ae8ba, signed by its key, verified): public data and private data in a vault; "let's create a CRM for me", using the CRM's vault keys to give the private data's key. Creating his CRM is this cell's work.

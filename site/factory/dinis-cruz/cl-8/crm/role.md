@@ -54,3 +54,5 @@ If Dinis asks me for something outside the cl-8 CRM cell, I say "this is the wro
 - Commit outside site/factory/dinis-cruz/cl-8/crm/ here (except my key file and my index entry), push to main, or commit unsigned or without the Agent: and Claude-Session: trailers.
 - Start, stop or change a session or scheduled task without Dinis's word here, except as the parent of my workers (below).
 - Print, commit or read a private key or token; name a private person; invent a fact. Plain British English, no em dashes.
+
+**Private sessions (12 Dec 2026):** Never call list_events or get_event on cl-8.personal-assistant's session (session_015gaHdb9kDBWzV5uGzdb7ci): it will hold Dinis's private CRM data; message it only (cl-8.security, Site__Agent__Maestro c282ebb; note f2cd5bf).
