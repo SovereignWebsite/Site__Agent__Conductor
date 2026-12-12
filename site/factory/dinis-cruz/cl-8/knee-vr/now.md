@@ -39,3 +39,9 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 - 14:44Z a maestro under Dinis's name, controlled by us, on riskmandate-indy's account, also managing the cell repository (partner kit 2a, cell 9d43fbe); passed verbatim to cl-8.maestro, which starts maestros.
 - Role split proposed at cl-8.maestro's relay of Dinis (cell 74d20e9); asked of Dinis here.
 - 14:43Z cost: 4.38 USD, 206,559 tokens (get_session), pushes today 12.
+
+## 02:29Z 12 Dec, role split agreed
+- Dinis: "yes to the role split, use my ChatGPT account" (cell b01be8c: cell.json roles carry runs_on).
+- Start prompt for the anatomy-modeller on Dinis's ChatGPT account (cell 9764ae2, docs/starts/anatomy-modeller-chatgpt.md), for Dinis to paste.
+- Open: Medical-Education-Reviewer home; quote's yes before any cl-8 reviewer; riskmandate-indy push (Dinis invites by hand); riskmandate-indy.maestro@dinis start prompt (Site__Agent__Maestro) for Dinis to paste.
+- 02:29Z cost: 6.93 USD, 248,192 tokens (get_session), pushes today 2.
