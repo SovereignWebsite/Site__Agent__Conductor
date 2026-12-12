@@ -4,6 +4,10 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:44Z: leads started; Dinis on cost and V4 (knee-vr session)
+- Research gen 4 took F-0037 (11:40Z; baseline 1.85 USD; working in team/research/F-0037/ in Site__Factory). Visualisation gen 2 took F-0039 (baseline 18.83 USD, ~448k; plan: three.js frame proof, local captures, scripts to Dinis via me before any ElevenLabs quote, Suno quote for a bed; brief now at cb4ef62).
+- Dinis, 11:38:12Z, typed in cl-8.knee-vr.conductor's session (event d242a146, read at source): "Don't worry about the cost on these projects because we are covered by the Ultra account ... We're still in 43% ... the V4 ... yes, version 4. Don't worry about Instagram, we have that sorted in another account." Asked him here to confirm V4 in F-0039 and what happens to the three caps; asked the voice (Clara V).
+
 ## 2026-12-12 11:39Z: infra gen 8; numbers may be filed
 - Maestro gen 15: infra is gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY); F-0038's two repositories passed to it with Dinis's words. F-0037 to F-0039 asked of cl-4 by outbox; leads may file now marked "reserved for cl-8, awaiting cl-4 confirmation". Checked: all three free at Site__Factory 7f3e1ed. Research gen 4 (F-0037) and visualisation gen 2 (F-0039) told to file; F-0038 is filed by the new agent once it exists.
 - Dinis asked what the F in F-NNNN stands for: no written definition found (plan.md 4 Dec, Site__Factory README); most likely "Factory" (inference). Offered to add a line to Site__Factory's README through cl-4.
