@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 02:26Z: two open asks of Dinis confirmed (maestro and PA)
+- F-0013 (audiogenius gen 1) and F-0014 (visualisation gen 2) still await Dinis at Site__Factory dev (status unchanged since 5 Dec); confirmed still needed to cl-8.personal-assistant with both session links.
+
 ## 2026-12-12 02:18Z: F-0038 material from cl-8.suno
 - Suno gen 2: songs 1 and 2 with full page material at Site__Agent__Suno e9d42ec (portugal-by-region/); private on Suno until Dinis says publish; one song every 8 hours from 09:37Z. Added to brief-portugal-by-region.md. F-0038 still waits on Dinis's yes here.
 
