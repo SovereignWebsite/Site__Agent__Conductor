@@ -152,9 +152,19 @@
       "what": "F-0035: Dinis reads the analysis and signs or amends the opinionated view",
       "who": "Dinis via cl-1.decisions",
       "since": "2026-12-11T16:57Z"
+    },
+    {
+      "what": "design pass 1 briefs for the F-0030, F-0035, F-0036 sites and the infographic list",
+      "who": "cl-1.design@dinis",
+      "since": "2026-12-12T03:25Z"
+    },
+    {
+      "what": "which agent runs Higgsfield (or OpenRouter) for account A's infographics",
+      "who": "cl-1.maestro@dinis gen 2",
+      "since": "2026-12-12T03:25Z"
     }
   ],
-  "updated": "2026-12-12T01:11Z",
+  "updated": "2026-12-12T03:25Z",
   "previous_generations": [
     {
       "generation": 1,
