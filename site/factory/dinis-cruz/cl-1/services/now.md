@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 03:33Z (gen 2)
+- F-0036: cl-6.editor's T-0003 conditions (via cl-1.promptugal.editor, as the maker relays) ask for a vault change: drop the 103 marked quotes and seven digest phrases, headlines as link names only, own one-line author notes instead of copied bios. Moves the vault head beyond the design passes; the maker prepares it but pushes the vault only on Dinis's word. Asked Dinis in this session.
+
 ## 2026-12-12 03:28Z (gen 2)
 - cl-1.design pass 1 (Site__Agent__Design 84649cd, d7f4863; jobs/factory-delivery-sites/pass-1.md): measured at 390 and 1366 px; F-0030 and F-0036 overflow sideways on phones, F-0035 has no navigation; a 15-item shared pattern and one brief per site; 10 infographics (3, 4, 3) recommended as SVG drawn from each repository's data at build time (exact numbers, free). Briefs sent to the three makers. Higgsfield (cl-8.higgsfield) only for a cover per site if Dinis wants one; asked him.
 
