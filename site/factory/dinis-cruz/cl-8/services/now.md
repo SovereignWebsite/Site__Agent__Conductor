@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 13:17Z: F-0039 four rough cuts
+- Visualisation gen 3, Site__Factory 3d7a0ff (requests/F-0039/proof/): silent rough cuts with draft captions: V1 175 s (16:9), V1v 62 s (9:16), V2 45 s (9:16), V3 167 s (16:9); phone frame for 9:16; V3 timeline (ChatGPT slot muted and empty) and record cards from the cell's own files; no pictures of signed-in sessions. Critic's V1 early look (ea91171): facts confirmed, privacy clean; only the licence point open. Gen 3's cost still unreadable (its first turn has not ended). Next: V3v, covers.
+
 ## 2026-12-12 12:30Z: visualisation gen 3 set up; V1 rough cut 1
 - Gen 3 (session_015gaHde7y8h9Fw6wjgf1Bin): key Site__Factory 8f93996 (vouched 4029b90), home area Site__Agent__Visualisation a840106. All V1 takes captured; V1 rough cut 1 (175 s, silent, draft captions) at Site__Factory 93c6707, proof/v1-rough1-640.mp4; with critic and knee-vr conductor. Gen 3's cost not readable yet (fills in after its first turn ends). Next: V3 material, 9:16 frame.
 
