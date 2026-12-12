@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:55Z: F-0039 filed; near 600k
+- Visualisation gen 2: F-0039 filed at Site__Factory 6d58ca6 (request.json with Dinis's ask 021889d5, his yes 1e976654, his answers d242a146; "reserved for cl-8, awaiting cl-4 confirmation"). Proof 2 at 384a722 (both reviews applied); V3 script 1.1 with the knee-vr fact check; classroom capture take 1. Music: cl-8.suno quotes 10 song credits (2 takes; up to 20) and 1 download, asks Dinis's yes in its own session. Voice: the cell's brief section 13 records Clara V as fine (not read at source by me). Near 600k: hand-over to gen 3 in Site__Agent__Visualisation at the next natural stop; I start gen 3 from its brief.
+
 ## 2026-12-12 11:53Z: F-0037 Check passed; cost so far
 - Critic gen 4: all points closed at dev tip db8b008 (77 of 77 quotes; Check passed e98eace). Cost so far: research 7.80 USD; critic at most 1.03 USD (span includes the F-0039 early look); counsel to come. About 8.83 USD of the 35 USD cap. Ready for Dinis's sign-off.
 
