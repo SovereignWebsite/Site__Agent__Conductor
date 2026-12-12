@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 00:39Z (gen 2)
+- F-0036 final: delivery dev 2b0c06f and vault head obj-cas-imm-e3a827045fed checked at source; signed manifest Newsroom 6d49579 (758 files). Sign-off hold lifted; with Dinis via cl-1.decisions.
+
 ## 2026-12-12 00:01Z (gen 2)
 - F-0036: review round 1 in (delivery cb6c414, vault head obj-cas-imm-11a32233cb89, both checked; signed sha256 manifest of 754 files in cell 80aaa73). Sign-off still held until two follow-ups land and the maker says "final" (Site__Factory 0540805).
 
