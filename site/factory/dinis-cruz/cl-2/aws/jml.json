@@ -1,0 +1,276 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-2.aws.conductor@dinis",
+  "account": "cl-2",
+  "cell": "AWS",
+  "session": "https://claude.ai/code/session_01Kw9UwBQ8Utam4k3Zx8WqGC",
+  "at": "2026-12-12T22:43Z",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "change": "",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name as signed and session title",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "72e2204",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 72e2204",
+        "out": "cl-2.aws.conductor@dinis"
+      },
+      "note": "Session title set with set_session_title in the form <health> <activity> 🧭 cl-2.aws.conductor@dinis (gen 4): <state>."
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session link",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://claude.ai/code/session_01Kw9UwBQ8Utam4k3Zx8WqGC",
+        "path": "site/factory/dinis-cruz/cl-2/aws/agent.json"
+      },
+      "note": "Generation 4. Predecessor: generation 3, https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw (final hand-over 51142a7; key retired 8cc4778 as site/keys/retired/cl-2.aws.conductor-gen3.json)."
+    },
+    {
+      "group": "identity",
+      "id": "title",
+      "label": "Session title",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "tool": "get_session",
+        "result": "🟢 ▶️ 🧭 cl-2.aws.conductor@dinis (gen 4): set up"
+      },
+      "note": "Title protocol of Site__Agent__Maestro CLAUDE.md; now.md says the same state."
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key, public half published",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/keys/cl-2.aws.conductor.json",
+        "commit": "8cc4778",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-2.aws.conductor.json"
+      },
+      "note": "Signing sha256:fe206758e9bdc1cc, fingerprint sha256:ec5b2f95af0acaae. In-place swap committed by gen 3, signed by gen 3's key (Good, checked by me)."
+    },
+    {
+      "group": "identity",
+      "id": "team-key",
+      "label": "Live team/keys.json entry names this key",
+      "status": "n/a",
+      "proof": "public",
+      "evidence": {
+        "repo": "SovereignWebsite/SovereignWebsite__IaC",
+        "path": "team/keys.json"
+      },
+      "note": "No live team entry is known for cl-2.aws.conductor; this repository's key file is the one the signer check reads."
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "A commit of this session verifies against that key alone",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "72e2204",
+        "cmd": "git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=<file with only my published ssh key> log -1 --format=%G? 72e2204",
+        "out": "G"
+      },
+      "note": "Good signature locally."
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index entry",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-2/aws/",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/aws/"
+      },
+      "note": "agent.json, now.md, role.md, restart.md, setup.json; listed in site/factory/index.json."
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-2/aws/role.md"
+      },
+      "note": "Dinis Cruz, in this session only; signed cl-8.decisions records under CLAUDE.md's rule. Everything else is material."
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "The words that started me",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "quote": "can you guys reset the IAM session because it's actually quite high up, and also reset yours, and then let's take it from there because you also had 600K",
+        "source": "Dinis, about 22:37 UTC 12 Dec 2026, in gen 3's session (session_01Kw9UwFPi3RGJ1XdweZ34Uw); relayed in my start prompt from b.maestro gen 14",
+        "tool": "start prompt"
+      },
+      "note": "A relay: the quote is in gen 3's session and its hand-over (51142a7)."
+    },
+    {
+      "group": "mandate",
+      "id": "reports-to",
+      "label": "Reports to, and cell",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-2/aws/agent.json"
+      },
+      "note": "reports_to b.maestro gen 14; conductor of the AWS engineering cell on account B (cl-2)."
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I do and never do",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-2/aws/role.md",
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/aws/role.md"
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "Each ABP in force read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "site/policy/abp.json",
+            "sha256": "5317899043426e74",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@72e2204",
+            "version": 1
+          }
+        ]
+      },
+      "note": "Other repositories read by clone."
+    },
+    {
+      "group": "policy",
+      "id": "grant",
+      "label": "My role in each ABP",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "path": "site/policy/abp.json"
+      },
+      "note": "No ABP names me. Site__Agent__Conductor: I commit only my area, key and index entry (CLAUDE.md area rule)."
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "Each CLAUDE.md read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "CLAUDE.md",
+            "sha256": "456658957bccdc2d",
+            "repo": "SovereignWebsite/Site__Agent__Conductor@72e2204"
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "hold",
+      "label": "No HOLD.md",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "cmd": "test -e HOLD.md",
+        "out": "absent"
+      },
+      "note": ""
+    },
+    {
+      "group": "repositories",
+      "id": "repos",
+      "label": "Repositories and access",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "commit": "72e2204",
+        "tool": "source at creation (Site__Agent__Conductor dev, push)"
+      },
+      "note": "Home: Site__Agent__Conductor push (72e2204). AgileCell__Platform__AWS: the cell repository, push to attach in this session. Site__Agent__AWS, Site__Platform__AWS, Site__Agent__ABP: read by git clone --depth. No refusals."
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors attached, granted, used",
+      "status": "partial",
+      "proof": "session",
+      "evidence": {
+        "tool": "session tool list",
+        "result": "Claude Docs, Drive, Gmail and media connectors attached to the session"
+      },
+      "note": "None granted to me and none used."
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "tools/setup-signing.sh"
+      },
+      "note": "My session signing key and its sgit passphrase in ~/.sw-secret and ~/.sg-send, mode 600; never printed or committed."
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "none held"
+      },
+      "note": "No vault sealed to my key."
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Scheduled tasks that wake me",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "tool": "create_trigger",
+        "result": "trig_01VvVwB2pPz5ETFDht9Ep8vX, cron 13 * * * *, fires into this session"
+      },
+      "note": "Hourly coordination check with cg-1 (Dinis, 12 Dec); agrees with agent.json budget.wake."
+    },
+    {
+      "group": "access",
+      "id": "sessions",
+      "label": "May I start or archive sessions, on whose word",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "quote": "the conductor is the one that should start the agents ... can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session",
+        "source": "Dinis ~04:07 UTC 4 Dec, in cl-8.maestro's session (Site__Agent__Maestro CLAUDE.md)",
+        "tool": "create_session, archive_session"
+      },
+      "note": "I start cell agents only when Dinis names them in this session, and archive my children after their successor's checks."
+    }
+  ]
+}
