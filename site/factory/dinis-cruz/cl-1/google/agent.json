@@ -75,6 +75,11 @@
   "state": "gen 2 running: keyed, hourly task and ChatGPT watcher armed",
   "waiting_on": [
     {
+      "what": "IaC signer overrides for gen 1's three swap commits (deploys blocked in the health check and both cells)",
+      "who": "Dinis, in cl-1.infra's session",
+      "since": "2026-12-12T23:48Z"
+    },
+    {
       "what": "live two-account test of the health check's Google mode",
       "who": "Dinis",
       "since": "2026-12-12"
@@ -93,14 +98,9 @@
       "what": "H21 tests gate",
       "who": "cl-1.infra",
       "since": "2026-12-12"
-    },
-    {
-      "what": "Site__Template__Health-Check PR #4 (cg-1.design) to merge dev, then review and scan",
-      "who": "cg-1.design, cl-1.google.dev, cl-1.security.semgrep",
-      "since": "2026-12-12"
     }
   ],
-  "updated": "2026-12-12T22:58Z",
+  "updated": "2026-12-12T23:53Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
