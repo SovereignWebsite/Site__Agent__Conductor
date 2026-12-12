@@ -4,6 +4,12 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 01:40Z: new delivery proposed: Portuguese traditional music map (F-0037)
+- Dinis, 12 Dec 01:34:37Z, typed in cl-8.maestro gen 15's session (event 95ca2a88, read at source by me): a delivery researching Portuguese traditional music, scores and examples, and which have copyrights we can use; a mapping, as a release, for focused follow-on deliveries. Relayed by maestro gen 15.
+- Plan and quote: brief-portuguese-music.md (this area). Next free number F-0037 (Site__Factory dev 6aacb51; cl-4 keeps the board, to confirm). Lead research gen 4; counsel on licence calls; critic checks. No paid tools; agent usage estimated 15 to 35 USD. Starting point: cl-8.suno gen 1's notes (Site__Agent__Suno).
+- Not started: needs Dinis's yes in this session on the plan and quote (it also adds F-0037 to my confirmed lane). Sent to maestro gen 15 and cl-8.personal-assistant.
+- Pipeline gen 3 is archived (maestro).
+
 ## 2026-12-11 19:21Z: examples harvest 11 Dec
 - Examples gen 2, Site__Factory 1ae59dd: level 1, 92 repositories, 1109 commits (3 withheld); level 2 made/2026-12-11.md: F-0033 opened (asked, not made); no new catalogue candidates; check.mjs ok (28 pages). F-0004 and F-0005 still with Dinis.
 
