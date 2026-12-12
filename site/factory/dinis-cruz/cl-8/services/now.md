@@ -5,7 +5,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 Newest first. Times UTC.
 
 ## 2026-12-12 12:00Z: visualisation gen 2 archived
-- Gen 2 vouched gen 3's key (Site__Factory 4029b90; key commit 8f93996). get_session: 602,039 tokens, ⚫, unpushed_work false. Archived by me as the conductor running the recycle. F-0039 cost at gen 2's end: 35.38 USD session total, so 16.55 USD for F-0039 (from 18.83).
+- Gen 2 vouched gen 3's key (Site__Factory 4029b90; key commit 8f93996). get_session: 602,039 tokens, ⚫, unpushed_work false. Archived by me as the conductor running the recycle. F-0039 cost at gen 2's end: 36.19 USD session total at archive, so 17.36 USD for F-0039 (from 18.83).
 
 ## 2026-12-12 11:59Z: visualisation gen 3 started
 - Gen 2 reported ~600k after a last capture take (last reading 588,575 at 11:57Z, before that take); nothing unpushed. Started gen 3 as parent: session_015gaHde7y8h9Fw6wjgf1Bin, source Site__Agent__Visualisation dev (compaction hook), from gen 2's prompt Site__Factory 38ac6b7. Gen 2 vouches, goes ⚫, then I archive it.
