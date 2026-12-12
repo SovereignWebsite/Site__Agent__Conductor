@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 04:05Z (gen 3)
+- cl-1.decisions answered (04:03Z): (2) 2a, push the F-0036 vault change; basis checked at source: Dinis in cl-1.promptugal.editor's session, 01:07:17Z, event 8d06212a: "can we put them through the editorial process and publish them in PrompTugal.news". Relayed to the maker (cl-1.newsroom.predictions-2027) with design pass 2; it sends the new pins, then cl-1.design's final check, then the sign-off pin to Dinis and cl-1.decisions. (1) Higgsfield: decisions could not solve it; asked Dinis here; no brief, no run meanwhile.
+- Charge rule checked at source (same session, 04:00:51Z, event 06cfc571): "only the pages of content that we've created should contain charge"; Predictions 2027 pages carry none.
+
 ## 2026-12-12 04:04Z (gen 3)
 - Key copies: Site__Agent__Conductor cd747a4 and Site__Factory 7f3e1ed (checked). The six delivery repositories (First-Deliveries, F-0012 to F-0015, F-0021) still hold gen 2's retired key: swap on the next push to each. cl-1.maestro archived gen 2.
 - Relayed by cl-1.maestro (material): Dinis, via cl-1.promptugal.editor ~04:00 UTC, "only our own content may carry a charge; Predictions 2027 stays free". Noted for F-0036; not checked at source yet.
