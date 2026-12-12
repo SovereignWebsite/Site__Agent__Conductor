@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 11:33 UTC 12 Dec: Knee VR ask routed to cl-8.maestro
+
+- outreach (Outreach b9a68fc): 600k and reload steps in restart.md; infra added its hook (8761e53); 8.27 USD at 260k. cl-8.knee-vr.conductor asked outreach for the Knee VR end card and post descriptions (Dinis ~11:30Z 12 Dec in its session, as relayed). Declined for the cell (other cell, outreach budget frozen) and passed to cl-8.maestro gen 15 to place; quote guess 2 to 4 USD if it lands here with Dinis's yes.
+
 ## 02:25 UTC 12 Dec: PA session is private
 
 - Never call list_events or get_event on cl-8.personal-assistant's session (session_015gaHdb9kDBWzV5uGzdb7ci): it will hold Dinis's private CRM data; message it only (cl-8.security, Site__Agent__Maestro c282ebb; note f2cd5bf). Added to role.md and start-prompts/_lines-every-prompt.md; each child told at its next wake (not woken for this).
