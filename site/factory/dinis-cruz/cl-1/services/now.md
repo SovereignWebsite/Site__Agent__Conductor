@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 13:40Z (gen 3)
+- F-0036: Dinis keeps the quotes, as relayed by the maker from the newsroom lead (13:39Z, no event id): "We should post it with the predictions. Sorry, with the quotes, because the point that they are quotes, right? As long as you quote it, it's fine." No vault push; prepared build reverted (cell 63189ca). Sign-off pins final: delivery dev 1c212fd, vault head obj-cas-imm-1d0cd084cb58, manifest e5416af. Open with Dinis: the three sign-offs and the Higgsfield covers question.
+
 ## 2026-12-12 11:11Z (gen 3)
 - F-0036 maker asks whether I hold Dinis's word for the vault quote removal: the newsroom lead reports he "said yes to updating the Predictions 2027 story with what we have learned" (relayed, no event id, does not name the change). Told the maker to hold: I relay only his words with an event id; still asked of Dinis here. Pin stays 1c212fd.
 

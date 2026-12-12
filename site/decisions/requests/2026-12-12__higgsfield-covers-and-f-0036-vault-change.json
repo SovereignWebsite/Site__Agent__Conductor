@@ -46,6 +46,7 @@
   "at": "2026-12-12T04:03:19Z",
   "by": "cl-1.decisions@dinis gen 1 (session_018yvwtQPtWTNPrj9BFyDqMJ)",
   "2": "2a: push the F-0036 vault change. Basis: Dinis, cl-1.promptugal.editor's session, 2026-12-12T01:07:17Z, event 8d06212a-8289-4b89-928b-8f8b521c332d: \"can we put them through the editorial process and publish them in PrompTugal.news\" (read at source by me). Not yet relayed: the send to the maker was refused by this session's permission check at 04:04Z; asked Dinis to confirm.",
-  "1": "decisions could not solve it (reads either way; spends Higgsfield credits): asked Dinis in this session; until he answers, no brief, no run, SVG infographics only."
+  "1": "decisions could not solve it (reads either way; spends Higgsfield credits): asked Dinis in this session; until he answers, no brief, no run, SVG infographics only.",
+  "2_update": "2026-12-12T13:39Z: the maker relays the newsroom lead: Dinis decided to keep the quotes (\"As long as you quote it, it's fine\"; relayed, no event id). Effect is 2b, the vault stays as it is; the prepared build is reverted (cell 63189ca). No change to make, so no confirmation needed."
  }
 }
