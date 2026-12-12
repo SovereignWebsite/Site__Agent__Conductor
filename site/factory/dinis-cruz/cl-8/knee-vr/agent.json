@@ -6,7 +6,7 @@
   "project": "Knee VR cell: a web site that teaches the knee in 3D and VR, built with a partner's agents on their own account and on ChatGPT",
   "role": "Conductor of the knee VR cell on cl-8. Drafts and keeps the cell (cell.json, roles, platform-neutral instruction pack, partner kit), starts and recycles the cell's cl-8 agents, relays to the partner's maestro through cl-8.maestro. Presents nothing medical as advice.",
   "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
-  "title": "🟢 ♻️ 🧭 cl-8.knee-vr.conductor@dinis (gen 1)",
+  "title": "🟢 ⏳ 🧭 cl-8.knee-vr.conductor@dinis (gen 1)",
   "generation": 1,
   "started": "2026-12-11T11:24Z",
   "started_by": {
@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:8ab89483c5dbf63c"
   },
   "setup": "setup.json",
-  "state": "At the 600k mark: hand-over in restart.md; successor asked of cl-8.maestro. Narrated lesson live (cell f991676, 06f04bf); QA review in (d392e27); F-0039 videos in the studio",
+  "state": "Hand-over kept current in restart.md; successor at 600k (542k now; an early ask was withdrawn). Narrated lesson live (cell f991676, 06f04bf); QA review in (d392e27); F-0039 videos in the studio",
   "waiting_on": [
     {
       "who": "Dinis Cruz, in this session",

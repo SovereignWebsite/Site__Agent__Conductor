@@ -68,3 +68,4 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 
 ## 11:57Z 12 Dec, at the 600k mark
 - Narrated lesson of Dinis's own knee findings live (cell f991676, 06f04bf). QA review in (d392e27). ♻️: hand-over update at the top of restart.md; successor asked of cl-8.maestro.
+- 11:57Z correction: get_session shows 542k, not 600k; the successor ask to cl-8.maestro is withdrawn until 600k. Hand-over stays current.
