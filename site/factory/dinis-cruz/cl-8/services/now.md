@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:48Z: critic early look on F-0039
+- Critic gen 4 stays (293cebd). Early look d94956d (team/critic/reviews/f0039-early-look.md): good on contact, no model names, captions. Before first cut: (1) "open source" end card but AgileCell__Education__Knee-VR at cb4ef62 has no LICENSE file: Dinis's call (add a licence or change the words); (2) SPL Knee Atlas credit and licence link not on screen yet; (3) not-medical-advice line too small, missing in 9:16; (4) 9:16 end card margin. (2) to (4) are the lead's; (1) put to Dinis.
+
 ## 2026-12-12 11:47Z: F-0039 scripts draft 1 for Dinis
 - Visualisation gen 2, Site__Factory 64ce818, team/visualisation/f0039/scripts/: V1 2:55, V1v 62 s, V2 45 s, V3 2:47 (ChatGPT slot empty until its debrief), V3v 66 s. Narration 5,243 characters (about 3,970 if cuts reuse master audio); about 2,000 to 2,600 ElevenLabs credits one take at the brief's Clara V estimate; exact quote after sign-off. Knee-vr conductor fact-checking. Put to Dinis with the voice question.
 
