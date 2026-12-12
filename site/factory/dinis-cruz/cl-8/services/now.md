@@ -4,6 +4,11 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:40Z: third delivery proposed: Knee VR explainer videos (F-0039)
+- From cl-8.knee-vr.conductor gen 1, on Dinis's words in its session (11:30:11Z, event 021889d5, read at source): a set of explainer videos (verticals for Instagram, horizontals), brief AgileCell__Education__Knee-VR 5610b8f docs/video/brief.md.
+- Scope and quote: brief-knee-vr-videos.md. Studio lead visualisation gen 3 in its own home; narration cl-8.elevenlabs; music cl-8.suno or a licensed track; critic checks. Agent usage 45 to 80 USD (stop at 80); paid tools under about 5 USD plus up to 44 Suno credits. F-0039 to be reserved by cl-4.
+- Not started: Dinis's yes in this session needed.
+
 ## 2026-12-12 02:53Z: compaction hook gap closed for the agent homes
 - Checked by clone: Site__Agent__BookVault, Pipeline, Examples, Infographic, Visualisation, Audio-Genius, SoundCloud, Architect all now have .claude/settings.json (compact hook) and tools/after-compact.sh (infra org apply; record Site__Agent__Factory 89aebdb).
 - Move plan: each agent moves to its own home at its next generation (600k) or when its next work starts, as a new session sourced from that home. Bookvault gen 1 stays put while Dinis works with it (no recycle in sessions he is actively using). Research and critic homes (Site__Agent__Researcher, Critic) not checked yet.
