@@ -74,7 +74,7 @@
     "jml": "pass (Site__Agent__JML 1cdccd7, re-check of 81f6d37)"
   },
   "started_at": "2026-12-09T16:45Z",
-  "title": "🟢 🙋 🏭 cl-1.services.conductor@dinis (gen 2)",
+  "title": "🟢 ⏳ ♻️ 🏭 cl-1.services.conductor@dinis (gen 2)",
   "recycle": {
     "mark": 600000,
     "recycle_by": 600000,
@@ -118,7 +118,7 @@
       "state": "started 2026-12-11T16:45Z"
     }
   ],
-  "updated_at": "2026-12-12T03:38Z",
+  "updated_at": "2026-12-12T04:00Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
     "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",

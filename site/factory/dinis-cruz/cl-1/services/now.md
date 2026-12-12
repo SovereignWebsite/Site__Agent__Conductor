@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 04:00Z (gen 2)
+- Dinis here (event e314e04b-42a2-4b22-8325-3025ccde2780, 03:59:53Z 12 Dec, voice): "Yes, we won't cover images, and yeah, you need to refresh you because you are 500k context. Yeah, can you do the handover? And don't worry about the knee. I've already done it, so don't worry about that for now."
+- Read as: recycle now, on his word (context 598k); the knee item is dropped. "we won't cover images" is ambiguous in a voice transcript ("want" or "won't"): gen 3 confirms with him before any Higgsfield brief; nothing ordered. The F-0036 vault change for cl-6.editor's conditions is still unanswered.
+- ♻️ Recycling: hand-over in restart.md; asked cl-1.maestro to start gen 3.
+
 ## 2026-12-12 03:50Z (gen 2)
 - cl-1.design pass 2 for F-0036 (Site__Agent__Design fa8823a) sent to the maker: two axe findings (hero outside main, unreachable scrolling pre), the map as bars on a phone, "The rest" last; should: disagreements 3 plus "Show all 9", timeline milestones, 7 px text, Posted tile wording. Both passes now closed on F-0030 and F-0035; F-0036 after its maker applies pass 2 (cl-1.design offers a final check).
 

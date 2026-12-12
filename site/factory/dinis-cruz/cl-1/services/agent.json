@@ -121,7 +121,7 @@
       "state": "set up (key e45ed05, area af224ff); reviewing draft 0.1"
     }
   ],
-  "state": "working; hand-over ready in restart.md for the recycle at 600k",
+  "state": "recycling on Dinis's word: hand-over in restart.md, gen 3 asked of cl-1.maestro",
   "waiting_on": [
     {
       "what": "F-0025: the recording or a transcript (the video page is behind a Cloudflare bot check); may the speakers be named; form; what may be published, and when",
@@ -167,9 +167,14 @@
       "what": "F-0036 vault change for cl-6.editor's T-0003 conditions (drop 103 quotes, 7 digest phrases; headlines as link names; own author notes): yes or no",
       "who": "Dinis (asked in this session)",
       "since": "2026-12-12T03:33Z"
+    },
+    {
+      "what": "gen 3 of cl-1.services.conductor",
+      "who": "cl-1.maestro@dinis gen 2",
+      "since": "2026-12-12T04:00Z"
     }
   ],
-  "updated": "2026-12-12T03:42Z",
+  "updated": "2026-12-12T04:00Z",
   "previous_generations": [
     {
       "generation": 1,
