@@ -53,11 +53,12 @@
     "area, index entry, JML joiner"
   ],
   "licence_round": {
-    "state": "asked",
+    "state": "open; R1 waits on Dinis naming gen 6 (asked by cl-8.maestro in its session)",
     "asked_at": "2026-12-12T19:35Z",
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
     "previous": "gen 5's licence (Site__Agent__Licence-to-Operate 8c7b6fe, b9c3e88) covers gen 5 and key 7645f83 only",
-    "lane": "unchanged from gen 5: R1 by Dinis 11 Dec 14:38:11Z (event a3a92cd6), extended to F-0037 to F-0039 on 12 Dec 11:36:26Z (event 1e976654)"
+    "lane": "unchanged from gen 5: R1 by Dinis 11 Dec 14:38:11Z (event a3a92cd6), extended to F-0037 to F-0039 on 12 Dec 11:36:26Z (event 1e976654)",
+    "gen5_expired": "Site__Agent__Licence-to-Operate 6d3ea7f"
   },
   "updated_at": "2026-12-12T19:35Z",
   "schema": "agent.setup/1",
