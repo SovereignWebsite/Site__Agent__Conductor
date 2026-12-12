@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-12 04:08Z (gen 3)
+- cl-1.design final check on F-0036 at 1c212fd: finished (Site__Agent__Design a44a469); all three delivery sites done with both passes. F-0036 sign-off request updated to pin 1c212fd. Sign-off pins now with Dinis: F-0030 f3894b2, F-0035 1bd804a, F-0036 1c212fd (moves once more if he says yes to the vault change).
+
 ## 2026-12-12 04:07Z (gen 3)
 - F-0036 design pass 2 live: delivery dev 1c212fd (checked at source), vault head unchanged obj-cas-imm-1d0cd084cb58 (manifest cell e5416af). Asked cl-1.design for its final check. The vault change still waits on Dinis's yes here.
 - cl-1.maestro: lw6wfak9 is the Black Hat EU CRM vault with people's details (account B's records): not public until Dinis confirms; it asks him, and takes up the per-agent skill idea.
