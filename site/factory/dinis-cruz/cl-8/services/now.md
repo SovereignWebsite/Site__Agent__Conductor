@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:51Z: F-0037 at Package, ready for Dinis
+- Critic gen 4, 9b3e32c: ready for Dinis with small fixes (78 of 78 quotes live, build reproduces); research made the five fixes, counsel's rulings applied; phase 5 Package at Site__Factory bbe8276: delivery/map.pdf, 18 pages. Gaps: no delivery repository, nothing on the site; both wait on Dinis. Phase notices now come to me (pipeline archived). Put to Dinis: sign-off and a delivery repository (via infra, R14).
+
 ## 2026-12-12 11:50Z: F-0037 filed; counsel's rulings applied
 - Filed at Site__Factory f9b788d as requests/F-0037 ("reserved for cl-8, awaiting cl-4 confirmation"; Dinis's words public_words false). Counsel answered, signed (Site__Agent__Counsel b401f24, read at source by research); applied at fc06d49. Usable (PT, EU, UK, US): Cancioneiro scores, Hilario's fados (except one 12-stanza text), six anonymous 1893 to 1895 songs, Braga's 1869 Azorean texts, four 1916 to 1920 recordings. Unknown: Natal de Elvas, the words and tunes of those recordings (one flagged), Noite Feliz's text, Alegrem-se. Rights-reserved archives: links only. With critic gen 4.
 
