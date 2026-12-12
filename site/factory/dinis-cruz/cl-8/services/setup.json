@@ -54,28 +54,28 @@
   ],
   "licence_round": {
     "state": "open; R1 waits on Dinis naming gen 6 (asked by cl-8.maestro in its session)",
-    "asked_at": "2026-12-12T19:35Z",
+    "asked_at": "2026-12-12T19:27Z",
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
     "previous": "gen 5's licence (Site__Agent__Licence-to-Operate 8c7b6fe, b9c3e88) covers gen 5 and key 7645f83 only",
     "lane": "unchanged from gen 5: R1 by Dinis 11 Dec 14:38:11Z (event a3a92cd6), extended to F-0037 to F-0039 on 12 Dec 11:36:26Z (event 1e976654)",
     "gen5_expired": "Site__Agent__Licence-to-Operate 6d3ea7f"
   },
-  "updated_at": "2026-12-12T19:35Z",
+  "updated_at": "2026-12-12T19:27Z",
   "schema": "agent.setup/1",
   "budget": {
     "model": "read from get_session (configured_model) of this session; never written here",
     "recycle_at": "600k context, not before (Dinis 11 Dec 10:44:10Z; Maestro CLAUDE.md e2afb83) (♻️ and hand-over in restart.md); not while Dinis is actively working in this session",
     "paid_runs": "none without a quote and Dinis's yes or a signed record; none run by me",
-    "lineage": "depth 6 of 8: I can start my agents' successors (depth 7)",
+    "lineage": "depth 7 of 8 (gen 6): I can start my agents' successors at depth 8, which cannot start further sessions",
     "owner": "Dinis Cruz",
     "wake": "messages only (send_message from my parent, cell agents, reviewers, or Dinis in this session); no scheduled tasks; batch work per wake (a cold wake costs about 1.7 USD, accountant gen 3)",
     "paid_tools": "none used by me. Paid tools in my cell (OpenRouter images, Suno, Higgsfield/ElevenLabs, book orders) run only on a quote and Dinis's yes or a signed record, by the agent that owns the tool",
     "usage": {
-      "at": "2026-12-11T14:38Z",
+      "at": "2026-12-12T19:28:05Z",
       "source": "get_session of this session",
-      "cost_usd": 14.96,
-      "context_tokens": 302521,
-      "output_tokens": 65164
+      "cost_usd": 2.31,
+      "context_tokens": 162177,
+      "output_tokens": 13382
     }
   },
   "repositories_by_kind": {

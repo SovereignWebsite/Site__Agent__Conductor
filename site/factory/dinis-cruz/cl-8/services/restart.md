@@ -1,6 +1,6 @@
 # Restart: how a new session of cl-8.services.conductor takes over
 
-## Top block: gen 6 (12 Dec 2026 19:35Z; read first)
+## Top block: gen 6 (12 Dec 2026 19:27Z; read first)
 - Gen 6: session_015gaHdecnEWuXborQ9sFDVa, key 5d8a14b (signing sha256:a037e2d7db8bf325), start prompt Site__Agent__Maestro a4054b6. Vouched by gen 5 at 1dac639; gen 5 ⚫, nothing unpushed: cl-8.maestro told to archive it. Licence round for gen 6 asked of cl-8.licence-to-operate gen 1; until issued, no Licence: trailer.
 - Deliveries and cell: as in gen 5's block below, unchanged.
 

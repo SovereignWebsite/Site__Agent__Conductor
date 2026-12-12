@@ -1,13 +1,17 @@
 # now: cl-8.services.conductor@dinis (gen 6)
 
-Licence: gen 6 round asked 12 Dec 19:35Z (gen 5's licence covered gen 5 only).
+Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
+
+## 2026-12-12 19:28Z: gen 6 cost; JML conditions fixed
+- get_session at 19:28:05Z (date -u): context 162,177 tokens, cost 2.31 USD (gen 6 session total). Lineage depth 7 of 8.
+- JML review (cl-8.jml gen 4, Site__Agent__JML 2744f55): J1 cost line, above; J2 my earlier entries said 19:35Z, ahead of the clock: corrected to 19:27Z (setup was 19:24Z to 19:27Z).
 
 ## 2026-12-12 19:28Z: licence round; R1 needs Dinis naming gen 6
 - Issuer (cl-8.licence-to-operate gen 1): gen 5's licence expired at 6d3ea7f; my round opens on my key commit (sent 5d8a14b): JML, Security, Accountant, ABP, R1. Maestro gen 15: the earlier R1 events name gen 5, so Dinis must confirm the lane naming gen 6; the maestro has asked him in its session and will tell me and the issuer. check.sh on site/index.html stays with cl-4 (maestro).
 
-## 2026-12-12 19:35Z: gen 6 set up; vouch and licence asked
+## 2026-12-12 19:27Z: gen 6 set up; vouch and licence asked
 - Gen 6: session_015gaHdecnEWuXborQ9sFDVa, started by cl-8.maestro gen 15 on Site__Agent__Maestro a4054b6; read the Maestro CLAUDE.md rules, restart.md top block (5deddf3), now.md, setup.json, role.md. Key published alone at 5d8a14b (signing sha256:a037e2d7db8bf325, verified against that key alone). Vouched by gen 5 at 1dac639, which retired (get_session: ⚫, nothing unpushed, already archived); maestro told. Title 🟢; licence round asked of cl-8.licence-to-operate gen 1 (lane unchanged: a3a92cd6, extended by 1e976654). setup.json, agent.json, jml to gen 6.
 - Deliveries unchanged, all waiting on Dinis: F-0037 sign-off and delivery repository; F-0038 IaC attach line and merge in cl-8.infra gen 8's session; F-0039 answers on scripts, voice, V4, licence, music.
 

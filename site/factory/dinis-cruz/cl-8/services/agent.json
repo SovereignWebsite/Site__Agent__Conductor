@@ -136,7 +136,7 @@
     "bookvault_repos": "cl-8.infra gen 7 (session_015gaHdaqqh1MU4cEtqJ1b7x): Site__Agent__BookVault, the book's AgileCell, the outreach repository",
     "licence": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), issuer"
   },
-  "state": "🟢 set up (gen 6): key vouched (1dac639); licence round asked 19:35Z; gen 5 archived",
+  "state": "🟢 set up (gen 6): key vouched (1dac639); licence round asked 19:27Z; gen 5 archived",
   "waiting_on": [
     {
       "what": "SovereignWeb-AI linked to the Claude App (Dinis: 'I'll link the Sovereign Web AI, so you can do that'); then create a PUBLIC repository for sovereignweb.ai",
@@ -155,7 +155,7 @@
     }
   ],
   "handover_at": "600k context, not before (Dinis 11 Dec; Maestro CLAUDE.md e2afb83): ♻️ in title, restart.md current, hand-over to cl-8.maestro (Site__Agent__Maestro CLAUDE.md, recycle points)",
-  "updated": "2026-12-12T19:35Z",
+  "updated": "2026-12-12T19:27Z",
   "predecessor": {
     "generation": 5,
     "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
