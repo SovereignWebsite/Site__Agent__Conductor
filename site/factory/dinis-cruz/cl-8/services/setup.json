@@ -172,7 +172,7 @@
     "id": "env_01SXbi2s3vpJYxREyCxBU5em",
     "name": "Default (personal)",
     "network": "unrestricted",
-    "read_at": "get_environment 2026-12-12T19:29Z (gen 6): unchanged from gen 5's reading of 10 Dec: Default, personal, unrestricted, same four variable names, no network secrets, no setup script",
+    "read_at": "get_environment 2026-12-12T19:28Z (gen 6): unchanged from gen 5's reading of 10 Dec: Default, personal, unrestricted, same four variable names, no network secrets, no setup script",
     "credential_names": [
       "OPEN_ROUTER_KEY",
       "SG_SEND_ACCESS_TOKEN",
