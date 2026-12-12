@@ -10,11 +10,13 @@
   "title": "🟢 ▶️ 🔭 cl-1.services.industry-review@dinis (gen 1)",
   "started": "2026-12-11T16:32Z",
   "parent": {
-    "agent": "cl-1.services.conductor@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
+    "agent": "cl-1.services.conductor@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+    "since": "2026-12-12T04:03:22Z",
+    "note": "gen 2 (session_018yvwtLqq6f1XtrYWfjbiWL) recycled on Dinis's word; key swap Site__Agent__Conductor cd747a4"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.services.conductor@dinis gen 2 (send_message)",
+  "reports_to": "cl-1.services.conductor@dinis gen 3 (send_message)",
   "key": {
     "file": "site/keys/cl-1.services.industry-review.json",
     "commit": "42b85db",
@@ -27,7 +29,7 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "work": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer dev (attached push 2026-12-11T21:11:44Z; key 6668d4e; analysis and site e993a9e)"
   },
-  "state": "delivery repository attached; analysis 0.4 and site (sections 1 to 12, banner) pushed e993a9e; critic to check the site",
+  "state": "F-0035 site ready for Dinis (critic 1bd804a, after design passes 1 and 2); opinion unsigned in vault 30121die",
   "waiting_on": [
     {
       "what": "licence round",
@@ -35,15 +37,10 @@
       "since": "2026-12-11T16:34Z"
     },
     {
-      "what": "critic check of the site and replicate.md",
-      "who": "cl-1.services.critic@dinis gen 1",
-      "since": "2026-12-11T21:11:44Z"
-    },
-    {
       "what": "Dinis's reading of the analysis and the view",
       "who": "Dinis via cl-1.decisions (2026-12-11__f-0035-review-and-opinion)",
       "since": "2026-12-11T16:57Z"
     }
   ],
-  "updated": "2026-12-11T21:11:44Z"
+  "updated": "2026-12-12T04:03:22Z"
 }

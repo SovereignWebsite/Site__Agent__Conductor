@@ -1,5 +1,9 @@
 # cl-1.services.industry-review@dinis: now
 
+## 2026-12-12T04:03:22Z (gen 1)
+- Parent now cl-1.services.conductor gen 3 (session_018yvwtMVndVa5ndMCZCKThH); checked at source: key swap Site__Agent__Conductor cd747a4, its agent.json generation 3. Area references updated.
+- Critic re-check at 1132ff2: D1 to D3 met; ready for Dinis (delivery review 1bd804a). Open: Dinis's reading and signature; the template move when the conductor says.
+
 ## 2026-12-12T03:40:09Z (gen 1)
 - Design pass 2 (Site__Agent__Design 84b1a78) applied, delivery 71d2194 (live, Signers and Pages green): figures now HTML and CSS from figures.json, reflowing on a phone with labels above rows; figure text 12 px or more; contents folded below 1100 px; tiles 2 by 2; h3 sub-sections; market chart in chapter 1; maturity as a list on a phone; The numbers table under each figure; nav fade. axe: no violations, light and dark; no sideways scroll at 390 px.
 - Critic site review 2 (on pass 1): D1 to D3 fixed in 1132ff2 (conflict line in the hero; vendor claims listed apart from the grid per template section 9; K1 and K5 marked not re-read). D4 withdrawn by the critic (contact rule checked at source).
