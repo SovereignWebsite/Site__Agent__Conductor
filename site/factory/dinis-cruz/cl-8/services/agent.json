@@ -109,10 +109,13 @@
     },
     {
       "agent": "cl-8.services.visualisation@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
-      "work": "F-0014 delivery lead (gen 2 on c98caf1; past-data recording, two makers named, voice)",
-      "context_2026_12_10": "gen 2 448k"
+      "generation": 3,
+      "session": "https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin",
+      "work": "F-0039 Knee VR explainer videos (studio lead); F-0014 open question",
+      "context_2026_12_10": "gen 2 448k",
+      "home": "SovereignWebsite/Site__Agent__Visualisation (dev)",
+      "predecessor": "gen 2, session_015gaHdeqHKDVq7fBqpiVtcm (hand-over Site__Factory 38ac6b7)",
+      "started": "2026-12-12T11:58Z by this conductor"
     },
     {
       "agent": "cl-8.services.sgsend@dinis",

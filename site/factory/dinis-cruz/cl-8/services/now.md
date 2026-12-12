@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:59Z: visualisation gen 3 started
+- Gen 2 reported ~600k after a last capture take (last reading 588,575 at 11:57Z, before that take); nothing unpushed. Started gen 3 as parent: session_015gaHde7y8h9Fw6wjgf1Bin, source Site__Agent__Visualisation dev (compaction hook), from gen 2's prompt Site__Factory 38ac6b7. Gen 2 vouches, goes ⚫, then I archive it.
+
 ## 2026-12-12 11:58Z: visualisation gen 2 under 600k; F-0039 cost
 - Refreshed reading 588,575 tokens at 11:57Z: under 600k, carries on (title 🟢). Gen 3 start prompt ready (Site__Factory 38ac6b7; restart notes 55f1917). I start gen 3 when it passes 600k. F-0039 cost so far 14.55 USD of 80 (18.83 to 33.38 USD): frame, proofs 1 and 2, scripts, capture tool, take 1. V4 material noted by the knee-vr conductor; V4 still waits on Dinis's word here.
 
