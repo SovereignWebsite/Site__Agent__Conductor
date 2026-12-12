@@ -4,12 +4,13 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-12T21:17Z)
+## Open now (keep this block current, 2026-12-12T22:58Z)
+- Gen 2 running since 2026-12-12T22:56Z: session_018yvwtQ1DEkQMk9eSaxSs2n, signing sha256:2099f5c0bb0c9ed9 (published by gen 1 in all four repositories). Hourly task (:10 UTC) and watcher (scratchpad watch.sh, re-arm on exit) are gen 2's own; gen 1's disabled at the swap.
 - Repositories I keep (signing key in each): AgileCell__Platform__Google (record: docs/charter.md, map.md, backlog.md), AgileCell__Product__Health-Check (docs/charter.md, plan.md, google-client-setup.md), Site__Template__Health-Check (live https://health-check.template.sovereignweb.site/, demo mode, 39 tests, reviewed by cl-1.google.dev and attested by cl-1.security.semgrep at 532b6bd; site at b759b1a). Clone each and run tools/setup-signing.sh there.
-- Hourly scheduled task trig_01L9PXS6p9atCpmJL8MuasGG (:10 UTC): scans for ChatGPT branches, PRs and plan and routes them (Dinis, 12 Dec ~21:15 UTC, this session). Keepers review and merge with cl-1.google.dev (code) and cl-1.security.semgrep (scan); I keep the cells and the health check site; cl-1.google.tools keeps the tool sites.
+- Hourly scheduled task (:10 UTC, bound to the running generation's session): scans for ChatGPT branches, PRs and plan and routes them (Dinis, 12 Dec ~21:15 UTC, this session). Keepers review and merge with cl-1.google.dev (code) and cl-1.security.semgrep (scan); I keep the cells and the health check site; cl-1.google.tools keeps the tool sites.
 - Twin cg-1.google.conductor (ChatGPT): its PRs "very carefully reviewed, and if all good, merged" (relayed by cl-1.maestro 12 Dec 16:12Z).
 - Waiting on Dinis: Google Cloud project for the health check (separate recommended; via cl-1.maestro item 14, answered in cl-1.gcp's session); push of cl-1.google.dev's G17 library (its session); encrypt every answer by default (H15); seed fix (cl-1.infra item 14).
-- Dinis works in this session: compact, do not recycle; context 770k at 22:28Z (compacted). Watch ChatGPT pushes and PRs (scratchpad watch.sh, 2 min) and coordinate via twins/claims.md (Dinis 22:25Z).
+- Dinis works in this session: compact when needed; recycle at 600k by asking cl-1.maestro (gen 1 ran to ~800k). Watch ChatGPT pushes and PRs (scratchpad watch.sh, 2 min) and coordinate via twins/claims.md (Dinis 22:25Z).
 
 - cl-1.google.dev gen 2 started by cl-1.maestro 12 Dec 22:23Z: session_018yvwtMNQdHpUoU6rdcdxXZ (Gmail connector and pages, G8/G26). Gen 1 (session_018yvwtPsZrxKuvhqhMJP5po) hands over (Site__Agent__Dev 8673914).
 - Twin protocol: AgileCell__Platform__Google twins/ (my log CL-20261211-1..CL-20261212-11). Briefs docs/briefs/, NFRs docs/nfr.md, status page site/status/.

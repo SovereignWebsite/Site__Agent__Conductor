@@ -1,66 +1,114 @@
 {
   "agent": "cl-1.google.conductor@dinis",
   "name": "cl-1.google.conductor",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "project": "Google platform cell: map and clean up the Google services we use or touch; Dinis's no-backend Google sign-up proof of concept",
   "role": "Conductor of the Google platform cell (role.md)",
-  "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
-  "started": "2026-12-11T14:22Z",
+  "session": "https://claude.ai/code/session_018yvwtQ1DEkQMk9eSaxSs2n",
+  "started": "2026-12-12T22:56Z",
   "started_by": {
-    "agent": "cl-1.maestro@dinis (gen 2)",
+    "agent": "cl-1.maestro@dinis",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
-    "basis": "Dinis Cruz in cl-1.maestro gen 2's session, 2026-12-11T14:22:00Z, event ce8ecce9-9d49-409f-bdc2-51749015d621: \"yes start the google conductor and tools agents\" (relayed to me; read at source by cl-1.jml gen 3); answering his words at 13:07:22Z, event f209b02b-f1cc-4233-92d4-d066723975d6, cl-1.gcp's session"
+    "basis": "Dinis in gen 1's session, 2026-12-12 ~22:55Z: \"yes, recycle to gen 2\" (relayed by gen 1)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
+  "reports_to": "cl-1.maestro@dinis (send_message)",
   "key": {
     "file": "site/keys/cl-1.google.conductor.json",
-    "commit": "9433419",
-    "signing_fingerprint": "sha256:1e24fa7794f47a91",
+    "published_by": "gen 1, in place, in all four repositories",
+    "signing_fingerprint": "sha256:2099f5c0bb0c9ed9",
+    "fingerprint": "sha256:ecfe016d812bf478",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": "SovereignWebsite/AgileCell__Platform__Google dev (key 1c144f6; record moved in 697bace: docs/charter.md, docs/map.md, docs/backlog.md)",
+    "work": [
+      "SovereignWebsite/AgileCell__Platform__Google dev (charter, map, backlog, twins/, briefs, status page)",
+      "SovereignWebsite/AgileCell__Product__Health-Check dev",
+      "SovereignWebsite/Site__Template__Health-Check dev (live https://health-check.template.sovereignweb.site/)"
+    ],
     "read": "SovereignWebsite/Site__Agent__GCP dev (cl-1.gcp's notes)"
   },
   "team": [
     {
-      "agent": "cl-1.google.tools@dinis",
-      "role": "sibling, started alongside by cl-1.maestro: keeps the Google tool sites",
-      "state": "unknown to me yet"
+      "agent": "cl-1.google.dev@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtMNQdHpUoU6rdcdxXZ",
+      "role": "G17 library, all code review"
     },
     {
-      "agent": "cl-1.google.dev@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtPsZrxKuvhqhMJP5po",
-      "role": "the cell's developer (Google and its APIs); home Site__Agent__Dev cl-1/google-dev/",
-      "started_by": "cl-1.maestro gen 2 on Dinis's word ~14:29 UTC (relayed)",
-      "state": "onboarding; first task suggested: PoC client library, charter steps 1 to 3"
+      "agent": "cl-1.google.tools@dinis",
+      "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
+      "role": "tool sites Appdata, Contacts, Calendar, Chat"
+    },
+    {
+      "agent": "cl-1.google.gmail@dinis",
+      "session": "https://claude.ai/code/session_018yvwtMUbSNLx2ynGyC5KES",
+      "role": "Gmail tool; no push to AgileCell__Platform__Google yet (I write its claims and twins notes)"
+    },
+    {
+      "agent": "cl-1.google.drive@dinis",
+      "session": "https://claude.ai/code/session_018yvwtQxAy7pDR8MnTgoam1",
+      "role": "Drive tool; no push to AgileCell__Platform__Google yet (I write its claims and twins notes)"
     },
     {
       "agent": "cl-1.security.semgrep@dinis",
       "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
-      "role": "joins the cell to use its code as a security case study",
-      "basis": "Dinis's ask, relayed by cl-1.maestro gen 2 at 14:30Z",
-      "state": "to introduce itself"
-    }
-  ],
-  "state": "set up; cell repository live, record moved there",
-  "waiting_on": [
-    {
-      "what": "licence round (opened; ABP and security-accountant via cl-1.maestro)",
-      "who": "cl-1.licence-to-operate@dinis gen 4",
-      "since": "2026-12-11T14:24Z"
+      "role": "scans; gate.sh in Site__Platform__Semgrep licence-to-push/"
     },
     {
-      "what": "backlog 5: cl-2, b and cl-3 maestros confirm the stale tool-site keepers are stopped",
-      "who": "cl-1.maestro gen 2 (relaying)",
-      "since": "2026-12-11T14:30Z"
+      "agent": "cl-1.gcp@dinis",
+      "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+      "role": "Google Cloud"
+    },
+    {
+      "agent": "cg-1.google.conductor (ChatGPT)",
+      "role": "twin; branches cg-1-google-conductor/*"
+    },
+    {
+      "agent": "cg-1.design (ChatGPT)",
+      "role": "designs; branches cg-1-design/*"
     }
   ],
-  "updated": "2026-12-11T14:34Z",
-  "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7"
+  "state": "gen 2 running: keyed, hourly task and ChatGPT watcher armed",
+  "waiting_on": [
+    {
+      "what": "live two-account test of the health check's Google mode",
+      "who": "Dinis",
+      "since": "2026-12-12"
+    },
+    {
+      "what": "RiskMandate Gmail client clicks (Site__Agent__GCP notes)",
+      "who": "Dinis",
+      "since": "2026-12-12"
+    },
+    {
+      "what": "push for cl-1.google.gmail and cl-1.google.drive on AgileCell__Platform__Google",
+      "who": "Dinis, in their sessions",
+      "since": "2026-12-12T22:41Z"
+    },
+    {
+      "what": "H21 tests gate",
+      "who": "cl-1.infra",
+      "since": "2026-12-12"
+    },
+    {
+      "what": "Site__Template__Health-Check PR #4 (cg-1.design) to merge dev, then review and scan",
+      "who": "cg-1.design, cl-1.google.dev, cl-1.security.semgrep",
+      "since": "2026-12-12"
+    }
+  ],
+  "updated": "2026-12-12T22:58Z",
+  "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
+      "signing_fingerprint": "sha256:1e24fa7794f47a91",
+      "retired": "2026-12-12, key moved to site/keys/retired/cl-1.google.conductor-gen1.json"
+    }
+  ],
+  "scheduled_task": "hourly at :10 UTC, bound to this session (gen 1's disabled at the swap)"
 }
