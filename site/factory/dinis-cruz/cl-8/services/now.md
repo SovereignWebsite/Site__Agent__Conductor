@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-12 19:29Z: Accountant pass; F-0039 at the top of its range
+- cl-8.accountant gen 3: pass (generation_6.follow_up, checked 1bc5ab1). Flag: F-0039 is at 29.55 USD, the top of its quoted range (about 17 plus 5 to 15), so any F-0039 work beyond the finished rough cuts needs a fresh quote before it runs. Gate unchanged: no voice, music, Suno or ElevenLabs credits without a quote and Dinis's yes in the owner agent's session.
+- Licence now waits on ABP (via cl-8.maestro) and R1 from Dinis naming gen 6.
+
 ## 2026-12-12 19:29Z: JML pass; Security pass stands
 - cl-8.jml gen 4: pass, all items done (Site__Agent__JML f9b8521). cl-8.security gen 6: 1bc5ab1 checked, pass b84cbee stands. Its note: if Dinis picks (b) "ranges only" in his open spend-public decision, trim the exact cost_usd figures in setup.json and now.md then.
 - Licence still waits on: Accountant re-check, ABP (via cl-8.maestro), R1 from Dinis naming gen 6.
