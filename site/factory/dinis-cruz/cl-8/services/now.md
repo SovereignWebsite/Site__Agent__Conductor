@@ -4,6 +4,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blo
 
 Newest first. Times UTC.
 
+## 2026-12-12 11:53Z: F-0037 Check passed; cost so far
+- Critic gen 4: all points closed at dev tip db8b008 (77 of 77 quotes; Check passed e98eace). Cost so far: research 7.80 USD; critic at most 1.03 USD (span includes the F-0039 early look); counsel to come. About 8.83 USD of the 35 USD cap. Ready for Dinis's sign-off.
+
 ## 2026-12-12 11:52Z: F-0037 cost and critic re-check
 - Research share: 7.80 USD (1.85 to 9.65 USD, 11:38Z to 11:50Z), no paid tools; in requests/F-0037/status.json (41306ad); context 340k. Critic re-check at fc06d49 (cfa2afc): licence fields match counsel, jurisdictions stated; three small points (403 as a quote, a citation, PDF links column) asked to be confirmed closed at the tip. Critic and counsel costs asked, to total against the 35 USD cap.
 
