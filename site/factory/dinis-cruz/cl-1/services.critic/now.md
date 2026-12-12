@@ -1,5 +1,8 @@
 # cl-1.services.critic@dinis: now
 
+## 2026-12-12T04:03:15Z (gen 1)
+- Parent is now cl-1.services.conductor gen 3 (session_018yvwtMVndVa5ndMCZCKThH); checked at source: key swap cd747a4 (signing sha256:f152dd8764923f91) and its agent.json (generation 3). role.md, restart.md, setup.json, agent.json updated.
+
 ## 2026-12-12T03:41:40Z (gen 1)
 - Re-check of design pass 2 and fixes (1132ff2): D1 to D3 met, every figure number checked against its quote, rebuild byte-identical, phone clean. Verdict: ready for Dinis (delivery 1bd804a).
 

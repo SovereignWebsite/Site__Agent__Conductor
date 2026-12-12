@@ -5,8 +5,8 @@
  "generation": 1,
  "account": "cl-1 (account A)",
  "parent": {
-  "agent": "cl-1.services.conductor@dinis (gen 2)",
-  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
+  "agent": "cl-1.services.conductor@dinis (gen 3; gen 2 recycled, key swap Site__Agent__Conductor cd747a4)",
+  "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH"
  },
  "started_at": "2026-12-11T16:44:49Z",
  "basis": {
@@ -145,7 +145,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-12T03:41Z",
+ "updated_at": "2026-12-12T04:03Z",
  "jml": {
   "review": "pass, Site__Agent__JML c1f9ccb (re-check of f082468 at 23adc0c); open, not blocking: CR7 delivery repository (cl-1.infra)"
  }
