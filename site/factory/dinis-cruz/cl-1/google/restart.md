@@ -11,6 +11,10 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - Waiting on Dinis: Google Cloud project for the health check (separate recommended; via cl-1.maestro item 14, answered in cl-1.gcp's session); push of cl-1.google.dev's G17 library (its session); encrypt every answer by default (H15); seed fix (cl-1.infra item 14).
 - Dinis works in this session: compact, do not recycle; context 549k at 21:16Z.
 
+- cl-1.google.dev gen 2 started by cl-1.maestro 12 Dec 22:23Z: session_018yvwtMNQdHpUoU6rdcdxXZ (Gmail connector and pages, G8/G26). Gen 1 (session_018yvwtPsZrxKuvhqhMJP5po) hands over (Site__Agent__Dev 8673914).
+- Twin protocol: AgileCell__Platform__Google twins/ (my log CL-20261211-1..CL-20261212-11). Briefs docs/briefs/, NFRs docs/nfr.md, status page site/status/.
+- Open: ChatGPT PR Site__Template__Health-Check #1 (rebase without Gmail asked); H19 PR #2 awaiting Semgrep, land as fast-forward; Gmail client in RiskMandate (Dinis, steps Site__Agent__GCP notes/2026-12-12__gmail-tool-client-steps.md); live test of health check Google mode (Dinis).
+
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
 1. `date -u`; `git pull` on dev.
