@@ -73,7 +73,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 4 running (~480k); gen 5 to be asked of cl-1.maestro at ~570k (no new generation before 600k)",
+  "state": "gen 4 running (~524k): health check 5b5675c live, all reviewed and attested; gen 5 at ~570k",
   "waiting_on": [
     {
       "what": "live two-account test of the health check's Google mode",
@@ -111,7 +111,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T13:30Z",
+  "updated": "2026-12-13T16:11Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
