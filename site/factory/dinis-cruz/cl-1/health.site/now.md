@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T20:02Z
+- Pinned template 8646e94 (G17 v0.8.0; reviewed PASS, Semgrep-attested) on the review branch: Site__Health ce8cf5e. All checks pass; Playwright: no console errors.
 ## 2026-12-13T19:45Z
 - cl-1.security.semgrep (19:46Z): request received; its own permission check blocks attach and plain clone of the Health repositories until Dinis approves in its session. No pass yet on 7a29a74 or 45be65b; sign-in (45be65b) stays off dev until it passes.
 ## 2026-12-13T19:45Z
