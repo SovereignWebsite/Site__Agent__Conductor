@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T19:02Z
+- Round 11 fully cleared: cl-1.google.dev PASS, no findings (Site__Agent__Dev d139d75); Semgrep PASS 28861a2..2ec0dce and dd06f13 (Site__Platform__Semgrep 61938ad).
+- Safari sign-in fix 28861a2 (token request inside the tap; "Continue with Google" retry when blocked) "has worked" (Dinis, in cl-1.health.template's session, relayed 19:02Z). A proven pattern for every G17 site on Safari: to raise with cl-1.google.dev for the library and the tool sites.
+
 ## 2026-12-13T18:36Z
 - Health check handed over to cl-1.health.template@dinis gen 1 (session_018yvwtMSUwP2sEEbWeiifEJ), started by cl-1.maestro 18:26Z in the Sovereignty Health cell: its key published (Site__Template__Health-Check 54d47f2, AgileCell__Product__Health-Check dd06f13); round 11 landed and live (3135232, d06cc76, 2ec0dce; 305/305, check.sh pass; research d9c966f), review (cl-1.google.dev) and scan (Semgrep) asked with verdicts to both of us; keeper role moved in the charter (6cd2d57, times fixed cea2a75); Note-CL-15 to ChatGPT (AgileCell__Platform__Google 28f08e9, log CL-20261213-18); hourly task cut to the Google platform.
 - Round 11 for Dinis: R11-04 version bar links too small on /start/ at 390 (written by .github/ci/build.mjs); R10-04, R10-05, R10-07 still open. These and the earlier list are cl-1.health.template's now.
