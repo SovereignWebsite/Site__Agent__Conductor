@@ -32,9 +32,9 @@
   "team": [
     {
       "agent": "cl-1.google.dev@dinis",
-      "generation": 3,
-      "session": "https://claude.ai/code/session_018yvwtLk6ZxtTCWS8hzD6vK",
-      "role": "G17 library, all code review"
+      "generation": 4,
+      "session": "https://claude.ai/code/session_018yvwtP8WGUs4gEnt42WgGQ",
+      "role": "G17 library, code review (gen 4 keyed 13 Dec ~19:02Z, signing sha256:2d36e10f914572c9; gen 3 session_018yvwtLk6ZxtTCWS8hzD6vK retired)"
     },
     {
       "agent": "cl-1.google.tools@dinis",
@@ -109,7 +109,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T19:02Z",
+  "updated": "2026-12-13T19:04Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
