@@ -1,5 +1,9 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T19:19Z
+- Blocked (🔴): the fast-forward of Site__Health dev was refused by this session's permission check (a live deploy on an instruction relayed from another session). Dinis's words are on record in health.mykneescore's decisions.md (~19:10Z) but were not said here. Not worked around; cleared by Dinis in this session.
+- Built on the review branch, Site__Health ba3be2e (all checks pass; Playwright: no console errors; phone width fits): capture-first home and short how-it-works as overlay pages; demo/, check/, admin/digital-me/, terms/ left out with their links; masthead Start a check-up, How it works, Privacy; no simulated credit meter; designs in the footer only; the template's test-data footnote replaced. Semgrep scans by clone (decisions.md 19:13Z).
+- Template ask: /google/ still shows sharing and fictional-answers copy from visit.mjs login() even with sharing false.
 ## 2026-12-13T19:13Z
 - Dinis about 19:11Z (../health/decisions.md bcd7fb4, read at source): the health site super professional, light and tight for go-to-market within days, focused on capture and linking to the other sites; no doctor article or presentation; one family bar and footer (AgileCell__Service__Health family.md 03ed58f).
 - Site__Health d2fb9b9 (review branch): articles/ and presentations/ left out with their footer links; family bar (aria-current page) and footer (Technology by RiskMandate linking riskmandate.ai, sponsor, not medical advice, Privacy, based on the template); privacy page family lines; overlay/family/README.md is the reference the other keepers copy. All checks pass.
