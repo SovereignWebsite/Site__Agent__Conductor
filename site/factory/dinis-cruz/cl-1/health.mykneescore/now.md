@@ -1,5 +1,9 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T21:58Z
+- Dinis: "darken the colours just enough to pass". css/contrast.css on every page; check.sh passes every check; the deploy should now publish the site.
+- Waiting: Semgrep (needs Dinis's approval in its own session to clone), then the client id; then Dinis's first real sign-in.
+
 ## 2026-12-13T20:05Z
 - Site__Health__MyKneeScore dev 98e0553 is fully reviewed by cl-1.google.dev gen 4 (all of 7477071..98e0553 PASS; M1, N1, N2 and the label nit closed).
 - Template closure at 8646e94 (G17 v0.8.0), reviewed and attested. CSP on the home page, fonts self-hosted, family bar and footer.

@@ -18,3 +18,9 @@ Read as, answering map.md section 6:
 
 - Answering my question (push the build to dev with the colour-contrast check still failing, or wait): push to dev. Site__Health__MyKneeScore dev at c5c6601; review and scan asked.
 - The colour question (darken the original's gold and grey labels, or keep exact) is still open.
+
+## 2026-12-13T21:58Z, in this session
+
+> darken the colours just enough to pass
+
+- Answering the colour-contrast question: css/contrast.css darkens only the labels axe flagged, each by the least that passes 4.5:1. Site__Health__MyKneeScore dev, after f7661d3.

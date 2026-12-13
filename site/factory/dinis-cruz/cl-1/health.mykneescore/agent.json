@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: Site__Health__MyKneeScore dev 98e0553 fully reviewed; client id ready; waiting on Semgrep and on Dinis's contrast decision to deploy",
+  "state": "gen 1: contrast fixed on Dinis's word; all deploy checks pass; waiting on Semgrep (Dinis's approval in its session) before the client id",
   "waiting_on": [
     {
       "what": "which is the 24th questionnaire (live site has 23)",
@@ -39,15 +39,10 @@
       "since": "2026-12-13T18:43Z"
     },
     {
-      "what": "live colours kept (Dinis ~19:11Z) but the deploy's axe color-contrast check fails on 6 pages: how to deploy (Dinis, via cl-1.health.conductor)",
-      "who": "Dinis, in this session",
-      "since": "2026-12-13T18:53Z"
-    },
-    {
-      "what": "Semgrep scan of Site__Health__MyKneeScore 7477071..98e0553 (then the client id goes in)",
+      "what": "Semgrep scan of Site__Health__MyKneeScore (whole dev range); cl-1.security.semgrep waits on Dinis's approval in its own session to clone (then the client id goes in)",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-13T20:05Z"
     }
   ],
-  "updated": "2026-12-13T20:05Z"
+  "updated": "2026-12-13T21:58Z"
 }
