@@ -68,7 +68,7 @@ New, each a session started by cl-1.maestro on your yes, home in Site__Agent__Co
 
 Existing, asked through their owners, no new session: cl-1.google.dev (code review), cl-1.security.semgrep (scans), cl-1.gcp (Google clients and consent screen), cl-1.jml (joiner checks).
 
-I cannot quote a cost per session from my own records; cl-1.maestro holds the account's figures and I will ask it for a quote per agent before you decide.
+**Quote** (cl-1.maestro, 13:28Z, from get_session cost_usd at archive on account A, one generation to about 600k tokens: cl-1.google.dev 36.96 and 37.22; cl-1.gcp 46.17; cl-1.infra 73.43; cl-1.google.conductor 49.47, 100.72 and 101.81 USD): about 40 USD per generation for a keeper, up to 100 USD for a conductor running an hourly loop; a generation lasted from 2.5 hours to 2 days. Five new keepers: about 200 USD for their first generations. Paid by Dinis's account A subscription use; no paid tools.
 
 **Start prompt, common part** (each agent adds its own job line and repository):
 

@@ -8,7 +8,8 @@ Updated 2026-12-13 13:40Z.
 
 ## Open
 - Dinis: proposal.md; the domain (not used until he confirms); three product questions in proposal.md.
-- cl-1.maestro: who holds mykneescore.com; a cost quote per proposed agent.
+- mykneescore.com: not in cl-1.maestro's records either; it has asked Dinis (13:28Z).
+- Quote in proposal.md (cl-1.maestro, 13:28Z). Verbatim start prompt and check.sh: cl-1.maestro confirms both as they are.
 - Not yet: cl-1.jml check-joiner on this area; licence.
 
 ## Notes
