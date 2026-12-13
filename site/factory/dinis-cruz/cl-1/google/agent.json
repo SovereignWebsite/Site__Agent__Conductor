@@ -72,7 +72,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 3 running: keyed, hourly task (:10 UTC) and ChatGPT watcher armed; working the overnight queue Dinis authorised (restart.md)",
+  "state": "gen 3 handing over to gen 4 (key swap at 2026-12-13T08:22Z)",
   "waiting_on": [
     {
       "what": "live two-account test of the health check's Google mode",
@@ -100,7 +100,7 @@
       "since": "2026-12-13T00:47Z"
     }
   ],
-  "updated": "2026-12-13T00:53Z",
+  "updated": "2026-12-13T08:22Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
