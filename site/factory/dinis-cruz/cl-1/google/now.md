@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T19:11Z
+- Wake 19:10Z: context 278k; no open PRs in the seven Google platform repositories; ChatGPT twin-log unchanged since 17:20Z. cl-1.google.dev now gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ).
+- Safari sign-in for every G17 site: brief AgileCell__Platform__Google cf41f50, c33321f. G17 v0.8.0 (err.reason, loadGis(), no-await test, README Safari rule) go given to cl-1.google.dev gen 4. Per site: Calendar /app/connect/ and Appdata /test/ affected (GIS loaded inside the tap), fixed by cl-1.google.tools after v0.8.0; Gmail already safe (two clicks), adds only the Continue with Google retry; Drive needs nothing (full-page redirect, no GIS); Contacts, Chat nothing. Health metrics told via cl-1.health.conductor.
+- For Dinis: GIS at page load only on sign-in pages (Google learns of the visit before any tap) vs two taps (as Gmail does) vs full-page redirect (as Drive does); iPhone/iPad Safari tests of Calendar, Appdata /test/, Gmail.
+
 ## 2026-12-13T19:02Z
 - Round 11 fully cleared: cl-1.google.dev PASS, no findings (Site__Agent__Dev d139d75); Semgrep PASS 28861a2..2ec0dce and dd06f13 (Site__Platform__Semgrep 61938ad).
 - Safari sign-in fix 28861a2 (token request inside the tap; "Continue with Google" retry when blocked) "has worked" (Dinis, in cl-1.health.template's session, relayed 19:02Z). A proven pattern for every G17 site on Safari: to raise with cl-1.google.dev for the library and the tool sites.

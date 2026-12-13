@@ -74,6 +74,11 @@
   "state": "gen 5 running; Google platform cell; health check handed to cl-1.health.template (round 11 landed 2ec0dce, review and scan asked)",
   "waiting_on": [
     {
+      "what": "Safari sign-in privacy trade-off for G17 sites: GIS at page load on sign-in pages, two taps, or full-page redirect; and iPhone/iPad tests",
+      "who": "Dinis",
+      "since": "2026-12-13T19:09Z"
+    },
+    {
       "what": "live two-account test of the health check's Google mode",
       "who": "Dinis",
       "since": "2026-12-12"
@@ -109,7 +114,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T19:04Z",
+  "updated": "2026-12-13T19:11Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
