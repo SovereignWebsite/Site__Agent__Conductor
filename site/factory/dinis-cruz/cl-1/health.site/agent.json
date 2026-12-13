@@ -32,17 +32,12 @@
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: review branch at the branch head (template 8646e94, client id, sign-in first); dev waits on the push permission in this session and Semgrep on Site__Health (itself waiting on Dinis)",
+  "state": "gen 1: Site__Health c43795c (review branch) reviewed and Semgrep PASS in full (Site__Platform__Semgrep 8bf8332), sign-in included; the only blocker is the dev push permission in this session",
   "waiting_on": [
     {
-      "what": "permission in this session to push Site__Health dev (fast-forward to 7a29a74 or c43795c): the session's permission check refused it as a live deploy on a relayed instruction; Dinis's words 'Everybody here should be pushing to dev' (health.mykneescore decisions.md ~19:10Z) were not said in this session",
+      "what": "permission in this session to push Site__Health dev (fast-forward to c43795c, which reviews and Semgrep have passed): refused by the session's permission check as a live deploy on a relayed instruction",
       "who": "Dinis, in this session (session_018yvwtLcShUd1RyeR1Ch5ut): approve the push or add a permission rule",
       "since": "2026-12-13T19:15Z"
-    },
-    {
-      "what": "Semgrep scan of Site__Health 71b7234..c43795c: received 19:46Z, but cl-1.security.semgrep's permission check blocks both attach and plain clone of the Health repositories; no sign-in on dev until it passes",
-      "who": "Dinis, in cl-1.security.semgrep's session (session_018yvwtM77ch1gVzgod24u6X)",
-      "since": "2026-12-13T19:45Z"
     },
     {
       "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
@@ -55,6 +50,6 @@
       "since": "2026-12-13T19:31Z"
     }
   ],
-  "updated": "2026-12-13T22:12Z",
+  "updated": "2026-12-13T22:32Z",
   "title": "🔴 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
