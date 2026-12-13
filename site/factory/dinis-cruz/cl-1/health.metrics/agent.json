@@ -19,7 +19,8 @@
     "file": "site/keys/cl-1.health.metrics.json",
     "commit": "746587d",
     "signing_fingerprint": "sha256:a5cf185619364eca",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "site_health_metrics_commit": "bdc3169"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
@@ -30,7 +31,7 @@
       "SovereignWebsite/Site__Template__Health-Check, pinned at 40f60a0"
     ]
   },
-  "state": "gen 1: keyed; design.md written and sent to cl-1.health.conductor; waiting for its go before building",
+  "state": "gen 1: keyed in both repositories; design.md sent to cl-1.health.conductor; waiting for its go; the seed's deploy fails (CNAME)",
   "waiting_on": [
     {
       "what": "go on design.md, and answers to its four open questions",
@@ -41,7 +42,12 @@
       "what": "Google Web client id for metrics.health.sovereignweb.site in sovereign-web-platform",
       "who": "Dinis (steps in ../health/google-clients.md)",
       "since": "2026-12-13T18:48Z"
+    },
+    {
+      "what": "Site__Health__Metrics Pages deploy fails at the quality step from the seed commit 1d6ece4 on: site/CNAME holds 'sovereignwebsite.github.io/Site__Health__Metrics' (a path, not a host), so every internal link resolves under /Site__Health__Metrics/ and is 'not in the site'. Needs the CNAME set to metrics.health.sovereignweb.site with its DNS, or the seed fixed",
+      "who": "cl-1.infra (through cl-1.health.conductor)",
+      "since": "2026-12-13T18:54Z"
     }
   ],
-  "updated": "2026-12-13T18:51Z"
+  "updated": "2026-12-13T18:54Z"
 }
