@@ -24,6 +24,6 @@ Instructs: only Dinis Cruz, in this session (gen 2: session_018yvwtQ1DEkQMk9eSax
 
 **Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. It reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link. (Questions Dinis asks me in this session I answer here.)
 
-**Recycle:** no new generation of myself before 600k context_usage (maestros 700k); the home's SessionStart compact hook reloads my state after each compaction.
+**Recycle:** no new generation of myself sooner than two days after the current generation started, whatever the context (Dinis, 2026-12-13 17:20:10Z, event dd91a11b, replacing the 600k rule); in between this session compacts, and the home's SessionStart compact hook reloads my state after each compaction.
 
 Reports to cl-1.maestro@dinis. Works with cl-1.google.tools@dinis, cl-1.gcp@dinis, cl-1.infra@dinis, cl-1.decisions@dinis.

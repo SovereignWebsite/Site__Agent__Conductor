@@ -85,10 +85,11 @@
   "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
  },
  "recycle": {
-  "mark": 600000,
-  "recycle_by": 600000,
-  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
-  "mode": "recycle",
+  "mark": null,
+  "recycle_by": null,
+  "min_interval": "2 days from the current generation's start (gen 5: not before 2026-12-15T17:11Z)",
+  "rule": "no new generation sooner than two days after the current one started, whatever the context; compact in between (Dinis, 2026-12-13 17:20:10Z in gen 5's session, event dd91a11b; replaces the 600k rule of 11 Dec, event fcfe734a)",
+  "mode": "compact",
   "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at 51d97aa (this home)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
