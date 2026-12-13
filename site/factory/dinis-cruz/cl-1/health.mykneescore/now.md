@@ -1,5 +1,12 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T18:43Z
+- Dinis, 18:41:54Z in this session (decisions.md): keep every link and everything exactly as the live site; add a link at the top to health.sovereignweb.site; rebuild every questionnaire; "Technology by RiskMandate" at the bottom; everything runs on Google and Drive.
+- Scaffold redone from a full copy of the live site (28 pages, the advanced assets, icons, sitemap). Only changes: the top link, "Technology by RiskMandate" in every footer, canonical, og:url and og:image on our domain, the missing Twitter tags (check.sh needs them). Playwright: home, footer and an advanced page load with no errors.
+- Count: the live site has 23 questionnaires (home + 22 advanced); Dinis said 24; asked which.
+- Google client, my answer to Dinis: yes, a new one. The health-check template's client is registered for the template's origin and shows the "Sovereign Web Platform" consent screen. His earlier decision is one Google sign-in for all health sites, so one new Web client for the health sites (health.sovereignweb.site and each site's origin), with each site keeping its own Drive files (Q4 prefix). cl-1.gcp to confirm the project and consent screen; Dinis makes the console change.
+- The redaction: start-prompt.md now writes the owner's name as [its owner], as cl-1.health.conductor's decisions.md does.
+
 ## 2026-12-13T18:41Z
 - cl-1.health.conductor (18:39Z): pin the template at 40f60a0; home quiz first; no links out, organisations or people in the repository; do not edit copied modules; Q1 to Q3 with Dinis; Q4 (per-site store prefix) asked of cl-1.health.template.
 - Found: at 40f60a0, drive-store.mjs only accepts the health check's 18 questions and labels with test/synthetic/fictional, and reads the health check's config. store.mjs's GoogleStore is generic. Asked cl-1.health.conductor to request a createDriveStore option from cl-1.health.template.

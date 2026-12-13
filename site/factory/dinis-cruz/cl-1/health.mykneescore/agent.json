@@ -31,16 +31,11 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: map done; build scaffold ready in scratch (home page, template closure at 40f60a0); waiting for the repository and a drive-store option",
+  "state": "gen 1: Dinis decided (decisions.md 18:41:54Z): exact copy plus top link and Technology by RiskMandate, all questionnaires, on Google and Drive; scaffold redone; waiting for the repository, the client and the drive-store option",
   "waiting_on": [
     {
       "what": "repository SovereignWebsite/Site__Health__MyKneeScore and DNS for mykneescore.health.sovereignweb.site",
       "who": "cl-1.infra, on Dinis's yes (requested by cl-1.health.conductor)",
-      "since": "2026-12-13T18:38Z"
-    },
-    {
-      "what": "answers to map.md open questions Q1 to Q4 (links out, advanced scores, branding and sponsors, Drive file names)",
-      "who": "Dinis, through cl-1.health.conductor",
       "since": "2026-12-13T18:38Z"
     },
     {
@@ -52,7 +47,12 @@
       "what": "createDriveStore option for question count and label rule, and per-site store prefix, in Site__Template__Health-Check",
       "who": "cl-1.health.template, asked through cl-1.health.conductor",
       "since": "2026-12-13T18:41Z"
+    },
+    {
+      "what": "which is the 24th questionnaire (live site has 23)",
+      "who": "Dinis",
+      "since": "2026-12-13T18:43Z"
     }
   ],
-  "updated": "2026-12-13T18:41Z"
+  "updated": "2026-12-13T18:43Z"
 }

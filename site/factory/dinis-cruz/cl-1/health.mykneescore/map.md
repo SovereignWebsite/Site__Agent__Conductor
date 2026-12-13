@@ -107,6 +107,8 @@ All run by one engine (`advanced/assets/engine.js`, which says it ports the scor
 
 ## 6. Open questions for Dinis (through cl-1.health.conductor)
 
+Q1 to Q3 answered by Dinis at 18:41:54Z in my session: see decisions.md. Q4 is with cl-1.health.template.
+
 - **Q1 Links out.** Keep the owner's outbound links (sister sites, personal site, clinic) as on the live site, or drop or replace them? Keeping them names organisations and a person in our repository, which my rules forbid without your word.
 - **Q2 Advanced scores.** Rebuild all 22 now, or the home Short Knee Score first? The 18 published questionnaires belong to their authors; the site marks them all "Free", which I have not verified. Phase one could ship the home quiz and the owner's own four.
 - **Q3 Branding.** Same name "My Knee Score" and look on mykneescore.health.sovereignweb.site, with a line saying it is a rebuild with its owner's agreement? And where do the sponsors OmKneeHealth and RiskMandate appear?
