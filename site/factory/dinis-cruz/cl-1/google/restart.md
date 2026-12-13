@@ -4,9 +4,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-13T08:24Z)
+## Open now (keep this block current, 2026-12-13T08:30Z)
 - Gen 4 running since 2026-12-13T08:12Z: session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4 (published by gen 3 in all four repositories at 08:23Z; gen 3 retired). Watcher (scratchpad watch.sh, re-arm on exit) armed. Hourly task: not yet created (refused by the auto-mode permission check; waits on Dinis to allow it in this session).
-- Round 7 (54a90ce..bb006a4) reviewed PASS by cl-1.google.dev gen 3; Semgrep scan awaited.
+- Round 7 (54a90ce..bb006a4) reviewed and scanned PASS (Semgrep 209af35); everything on health check dev to bb006a4 is reviewed and attested. Open: HCPR-2 (mine, Drive share privacy wording).
 - Overnight (Dinis ~01:39Z and ~01:40Z, gen 3's session): watch PRs; loop design + synthetic users + dev, one round per hourly wake; give ChatGPT tasks and review requests. The hourly task (at :10 UTC, bound to the running generation) carries the loop; gen 3's is disabled.
 - Health check dev (Site__Template__Health-Check): everything landed to c66bcab is reviewed (cl-1.google.dev gen 3, session_018yvwtLk6ZxtTCWS8hzD6vK) and scanned (cl-1.security.semgrep) PASS. Research and round log: AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md (rounds 1 to 4; rounds 5 to 7 landed to bb006a4; round 7 review and scan asked at 08:22Z, results to gen 4; research 67cd75f has the table of all rounds and one "For Dinis" list of 10).
 - Parked for Dinis: branch gen3/r1-02-report (6e85c1a, scale end labels in the shared report written to Drive).

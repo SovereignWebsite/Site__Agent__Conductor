@@ -73,7 +73,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 4 running: keyed (swap verified 08:24Z); watcher armed; hourly task not yet created (needs Dinis to allow it in this session); round 7 review PASS, scan awaited",
+  "state": "gen 4 running: keyed (swap verified 08:24Z); watcher armed; hourly task not yet created (needs Dinis to allow it in this session); round 7 reviewed and scanned PASS",
   "waiting_on": [
     {
       "what": "live two-account test of the health check's Google mode",
@@ -106,17 +106,12 @@
       "since": "2026-12-13T08:14Z"
     },
     {
-      "what": "Semgrep scan of round 7 (Site__Template__Health-Check 54a90ce..bb006a4)",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-13T08:22Z"
-    },
-    {
       "what": "10 product decisions (AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md, round 7 'For Dinis'); branch gen3/r1-02-report",
       "who": "Dinis",
       "since": "2026-12-13T08:22Z"
     }
   ],
-  "updated": "2026-12-13T08:24Z",
+  "updated": "2026-12-13T08:30Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {

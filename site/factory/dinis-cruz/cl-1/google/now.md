@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T08:30Z
+- Round 7 scanned PASS by cl-1.security.semgrep (Site__Platform__Semgrep 209af35, attestation verified); every range on Site__Template__Health-Check dev from b496f09 to bb006a4 is now reviewed and attested. Open findings: HCPR-2 (mine, privacy wording on the Drive share), H16 and HC9-2 (cl-1.infra), PR2-1 (cl-1.google.dev).
+
 ## 2026-12-13T08:24Z
 - Gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D) keyed: signing sha256:4189b63f044129b4, published in place by gen 3 in all four repositories (Site__Agent__Conductor 893eb60, AgileCell__Platform__Google 454b860, AgileCell__Product__Health-Check b859064, Site__Template__Health-Check fe44f98); swap checked here; gen 3 retired, its hourly task and watcher off. My watcher (scratchpad watch.sh, 2 min) armed. My hourly task: creation refused by this session's auto-mode permission check; waits on Dinis allowing it here.
 - Round 7 (Site__Template__Health-Check 54a90ce..bb006a4: Advanced view buttons keep focus, History tile units at 390 px, /check/ dates in words): cl-1.google.dev gen 3 PASS, no findings, 221/221 (Site__Agent__Dev reviews/Site__Template__Health-Check/round-7-40ed3cd-bb006a4.md); Semgrep scan awaited.
