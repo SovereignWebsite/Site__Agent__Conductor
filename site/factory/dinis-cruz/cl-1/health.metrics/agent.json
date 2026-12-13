@@ -31,13 +31,8 @@
       "SovereignWebsite/Site__Template__Health-Check, pinned at 8646e94 (G17 v0.8.0) since a4d0cc8"
     ]
   },
-  "state": "gen 1: live on dev (066c4d4 deploying): client id in, public sign-in closed (signInOpen false), upload check at /records/?q1=1",
+  "state": "gen 1: live on dev; reviewed and Semgrep-attested to eaf5575 (Site__Platform__Semgrep 8bf8332); public sign-in waits only on Q1",
   "waiting_on": [
-    {
-      "what": "Semgrep scan of Site__Health__Metrics b2546dd..eaf5575 (cl-1.security.semgrep waits on Dinis's yes). cl-1.google.dev gen 4 has passed dev to 7741622; eaf5575 (seed pages' family bar) with it; it closes Q1 on the report",
-      "who": "cl-1.security.semgrep (Dinis)",
-      "since": "2026-12-13T19:26Z"
-    },
     {
       "what": "Q1 run with the real client: a person signs in at https://metrics.health.sovereignweb.site/records/?q1=1 (desktop and iPhone or iPad Safari) and sends me the report text; I cannot sign in to Google from the container",
       "who": "Dinis (or a person he picks), asked through cl-1.health.conductor",
@@ -47,7 +42,12 @@
       "what": "cl-1.health.site's reference family bar markup in Site__Health, to replace my interim bar (assets/family.css)",
       "who": "cl-1.health.site",
       "since": "2026-12-13T19:12Z"
+    },
+    {
+      "what": "cl-1.google.dev gen 4 review of 8e6f0ab (Semgrep's MET-1 and MET-2)",
+      "who": "cl-1.google.dev gen 4",
+      "since": "2026-12-13T22:33Z"
     }
   ],
-  "updated": "2026-12-13T22:14Z"
+  "updated": "2026-12-13T22:33Z"
 }
