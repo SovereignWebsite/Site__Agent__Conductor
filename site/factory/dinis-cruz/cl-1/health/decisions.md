@@ -1,0 +1,33 @@
+# Dinis's decisions in this session
+
+## 13 Dec 2026, 18:31:26Z (event 030486d6, this session), on proposal.md
+
+His words (speech transcription), quoted:
+
+> Yes, send that request to the infrastructure And this is going to be the main wellness project. That is going to be based on the work we've been doing on that template. So this is the top level project, and yes, is health.summit. Actually, question. Yeah, it's health because digital me. Actually, that's the question. Should it be health or digital me? Yeah, I think it's health because digital me is part of. Digital me can be interpreted a lot of stuff, and the health is the one that has the digital me stuff. All right, cool. I agree with that. Yes. The supplement is also, so the supplements is a separate website, so this will be supplements.health. Sovereign website, and it's fundamentally a place for the person to upload the supplements that it's using and start tracking it. So to start with, let's keep the AI usage quite light. In fact, a lot of the AI usage here is going to be fundamentally based on cloning the repo and using Claude to manage it. So for now, let's say that Claude is the one that is actually providing the AI analysis by somebody cloning it if they want to. Yeah, and again, all the data is stored on their Google Drive, right? So for the health metrics, I think we need to find a way to submit data, right? And again, I think we should be using Claude for this. I think it should be a Google sign-in across all sites, and the data stays, each site should hold its own data, but it should be a Google sign-in there. Let me get you the correct spelling.
+>
+> It is https://www.omkneehealth.com
+>
+> And can you read the latest articles at newsroom.sgit.ai to see the strategy
+
+How I read it (corrections welcome):
+
+| Question | Decision |
+|---|---|
+| Repository request | Yes: send it to cl-1.infra. |
+| Top level | The main wellness project, built on the health-check template. Named "health", not "Digital Me": Digital Me is part of it. |
+| Domain | health.sovereignweb.site (heard as "health.summit" and earlier "health.sovereignty.web.site"; read with the pattern "supplements.health. Sovereign website"). |
+| Supplements | A separate site, supplements.health.sovereignweb.site: the person uploads the supplements they take and tracks them. |
+| AI use | Light. No AI in the sites themselves for now: a person who wants analysis clones the repository and uses Claude on it. Data in their own Google Drive. |
+| Health metrics | Needs a way to submit data; Claude for that too (same pattern). |
+| Google sign-in | One Google sign-in across all sites; each site keeps its own data. |
+| Sponsor | OmKneeHealth (https://www.omkneehealth.com; its pages write "OmKneeHealth"). The newsroom writes the other sponsor "RiskMandate". |
+
+## Strategy, from newsroom.sgit.ai (8 articles, all 13 Dec 2026, read 18:32Z)
+
+What bears on this cell:
+- Product ladder: free Digital Me (sponsored by OmKneeHealth and RiskMandate), then My Knee Score (3D knee, daily record, follow-ups), then blood tests with a supplement plan and retest, then a knee club.
+- Phase one runs on synthetic data only, with no doctor connection, until clinical review, consent and privacy terms, encryption Google cannot read, and legal advice are in place ("Our go-to-market with OmKneeHealth"; "Google as the data store").
+- Data pattern: Google sign-in, data in the person's own Drive, no backend, static site; scopes openid, email, profile, drive.appdata, drive.file.
+- My Knee Score: mykneescore.com today offers ten questions and a score out of 100; the planned version adds the Knee VR 3D knee and a daily record via Digital Me. It is in OmKneeHealth's ecosystem (its site links to mykneescore.com).
+- Agents draft and track; a person sends every message. "It is not medical advice."

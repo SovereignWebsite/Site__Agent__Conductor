@@ -40,23 +40,18 @@
       "started": "2026-12-13T18:26Z by cl-1.maestro, on Dinis 18:24:47Z (event de95715e, cl-1.google.conductor's session): 'Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team'"
     }
   ],
-  "state": "gen 1 keyed; area set up; first-work proposal (proposal.md) put to Dinis in this session",
+  "state": "gen 1: Dinis decided names, domain, AI use and sign-in (decisions.md, 18:31:26Z); repository and DNS request sent to cl-1.infra",
   "waiting_on": [
     {
-      "what": "domain: health.sovereignweb.site or other (he said 'health.sovereignty.web.site' by speech); not used until he confirms",
-      "who": "Dinis",
-      "since": "2026-12-13T13:12Z"
+      "what": "repositories and DNS (infra-request.md)",
+      "who": "cl-1.infra, with Dinis's yes in its session",
+      "since": "2026-12-13T18:35Z"
     },
     {
-      "what": "yes or changes to the cell name, the five repository names, the charter and the agents to onboard (proposal.md)",
-      "who": "Dinis, in this session",
-      "since": "2026-12-13T13:40Z"
-    },
-    {
-      "what": "which account and agent holds mykneescore.com (asked cl-1.maestro)",
-      "who": "cl-1.maestro",
-      "since": "2026-12-13T13:40Z"
+      "what": "start of the first keepers (designer, top-level site keeper); start prompts after the repositories exist",
+      "who": "cl-1.maestro, on Dinis's yes",
+      "since": "2026-12-13T18:35Z"
     }
   ],
-  "updated": "2026-12-13T18:27Z"
+  "updated": "2026-12-13T18:35Z"
 }

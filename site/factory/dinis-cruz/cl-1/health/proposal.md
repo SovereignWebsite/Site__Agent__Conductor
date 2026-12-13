@@ -1,5 +1,7 @@
 # Sovereignty Health: first proposal for Dinis
 
+**Superseded in part by decisions.md (Dinis, 18:31:26Z):** the top-level site is "health" and includes Digital Me (no separate Digital Me repository); supplements.health.sovereignweb.site is its own site; light AI (people clone the repository and use Claude); one Google sign-in, each site its own data; sponsor spelt OmKneeHealth. Request sent: infra-request.md.
+
 By cl-1.health.conductor@dinis (gen 1), 13 Dec 2026, 13:40Z. A draft for Dinis to change or agree in this session. Nothing here is created until he says yes: repositories by cl-1.infra in its session, sessions by cl-1.maestro.
 
 Sources: Dinis in cl-1.google.conductor's session, 13 Dec 13:05:06Z and 13:23:11Z (setup.json); AgileCell__Product__Health-Check docs/2026-12-13-go-to-market.md and docs/2026-12-13-for-the-go-to-market-conductor.md (b9fb148, 5e2a097).
