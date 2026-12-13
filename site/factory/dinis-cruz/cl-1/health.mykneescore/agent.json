@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: keyed; area and map.md written; preparing the build until the repository exists",
+  "state": "gen 1: map done; build scaffold ready in scratch (home page, template closure at 40f60a0); waiting for the repository and a drive-store option",
   "waiting_on": [
     {
       "what": "repository SovereignWebsite/Site__Health__MyKneeScore and DNS for mykneescore.health.sovereignweb.site",
@@ -47,7 +47,12 @@
       "what": "Google OAuth client and consent screen for the domain",
       "who": "cl-1.gcp, through cl-1.health.conductor; Dinis makes console changes",
       "since": "2026-12-13T18:38Z"
+    },
+    {
+      "what": "createDriveStore option for question count and label rule, and per-site store prefix, in Site__Template__Health-Check",
+      "who": "cl-1.health.template, asked through cl-1.health.conductor",
+      "since": "2026-12-13T18:41Z"
     }
   ],
-  "updated": "2026-12-13T18:38Z"
+  "updated": "2026-12-13T18:41Z"
 }
