@@ -35,7 +35,7 @@
   "state": "gen 1: first home page live on dev (2f1a13d); v1 built on review branch cl-1-health-supplements/v1 (c5cafc9), sign-in closed, waiting on review and Semgrep before merging to dev",
   "waiting_on": [
     {
-      "what": "cl-1.google.dev review of 2f1a13d and of v1 c5cafc9",
+      "what": "cl-1.google.dev review of v1 c5cafc9 (2f1a13d passed, 7/7: Site__Agent__Dev reviews/Site__Health__Supplements/f26f1b4..2f1a13d.md)",
       "who": "cl-1.google.dev gen 4",
       "since": "2026-12-13T23:40Z"
     },
@@ -50,5 +50,5 @@
       "since": "2026-12-13T23:46Z"
     }
   ],
-  "updated": "2026-12-13T23:46Z"
+  "updated": "2026-12-13T23:47Z"
 }
