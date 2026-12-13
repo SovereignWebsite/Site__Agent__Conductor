@@ -73,7 +73,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 4 running: health check 7bcdf9d live, all reviewed and attested; round 9 running",
+  "state": "gen 4 at ~480k: handing over to gen 5 (asked of cl-1.maestro); template live with presentations and articles",
   "waiting_on": [
     {
       "what": "live two-account test of the health check's Google mode",
@@ -111,7 +111,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T12:10Z",
+  "updated": "2026-12-13T13:30Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {

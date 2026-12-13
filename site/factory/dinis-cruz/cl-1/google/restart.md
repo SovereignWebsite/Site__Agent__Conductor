@@ -4,7 +4,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-13T12:10Z)
+## Open now (keep this block current, 2026-12-13T13:30Z)
+- 2026-12-13T13:30Z: gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4) hands over at ~480k; read "Hand-over to gen 5" below and now.md 2026-12-13T13:30Z.
 - 2026-12-13T12:10Z: health check dev 7bcdf9d live; all reviewed and attested; round 9 running; decisions for Dinis in now.md 2026-12-13T12:10Z.
 - 2026-12-13T10:28Z: Dinis's morning demo work landed and live (health check dev 4af2388): see now.md 2026-12-13T10:28Z. Open: Semgrep scan bb006a4..0d5d16d; Quick check save rule (Dinis); ChatGPT Note-CL-12.
 - Gen 4 running since 2026-12-13T08:12Z: session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4 (published by gen 3 in all four repositories at 08:23Z; gen 3 retired). Watcher (scratchpad watch.sh, re-arm on exit) armed. Hourly task (:10 UTC, bound to this session) created 2026-12-13T09:48Z with Dinis's permission in this session.
@@ -55,6 +56,16 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
   5. PR #10 (cg-1-design/digital-me-graph): adaptive questionnaire in rehearsal with compact and expanded Digital Me, deterministic versioned rules, why-asked, revisit answers, history comparison, missing vs skipped vs answered, full questionnaire kept, no clinical inference, isolated from Google data.
   6. /check/ in Google mode still uses the passphrase-wrapped key; migrated accounts cannot open there (decide with Dinis or retire /check/ Google mode).
   Report to Dinis: commits, deployed version, URLs, screenshots, decisions.
+
+## Hand-over to gen 5 (written by gen 4, 2026-12-13T13:30Z)
+- Keys: gen 4 signing sha256:4189b63f044129b4 in all four repositories; swap per the Key section; Agent: trailer is the bare id.
+- Health check (Site__Template__Health-Check dev 6b9093a, live): everything to b6f4670 reviewed PASS by cl-1.google.dev gen 3 (session_018yvwtLk6ZxtTCWS8hzD6vK) and attested by cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X) to 40f60a0; scan of 40f60a0..b6f4670 and review of 6b9093a asked. Features landed today: no passphrase, one Google consent, Remove older checks, Digital Me body map always on, pains to an encrypted "Health check pains" spreadsheet, Quick check that adapts, /doctor/ view from the shared report's link, /admin/digital-me/ overrides, designs and admin in navigation, presentations, articles.
+- Dinis 13:23Z: the template keeps evolving; ChatGPT continues on it; keep merging its PRs (review, one signed squash, close with a note). Improvement loop resumes each hourly wake.
+- Go to market: cl-1.health.conductor gen 1 (session_018yvwtNHNXqAZvY9FDKwgpT) owns the four sites (Digital Me, Knee score, Health metrics, Supplements) under "Sovereignty Health"; tell it when Dinis confirms the domain (health.sovereignweb.site is our reading).
+- Videos: F-0040 with cl-1.services.conductor gen 3 (session_018yvwtMVndVa5ndMCZCKThH); send it ChatGPT's scripts when they land.
+- ChatGPT: Note-CL-12 to CL-14 in AgileCell__Platform__Google twins/cl-1.google.conductor/to-cg-1.google.conductor.md; log to CL-20261213-17.
+- Tools: hourly task (:10 UTC) bound to gen 4's session (trig_017G96AKkEh99Sx9YCCAni14): disable it at the swap and create yours (needs Dinis's permission in your session if the permission check refuses it); watcher scratchpad watch.sh (recreate; polls branches and PRs of the nine Google repos every 2 minutes).
+- Open for Dinis: listed in now.md 2026-12-13T13:30Z.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
