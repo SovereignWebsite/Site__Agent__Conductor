@@ -20,6 +20,8 @@ Updated 2026-12-13T19:26Z.
 
 - d288d47 passed review (0f067bd): everything 7551283..d288d47 has cl-1.google.dev's pass. cl-1.security.semgrep (19:20Z) asked to hold dev; its message crossed Dinis's push-to-dev word, dev had moved; told it and the conductor (revert only on Dinis's word). No client id before its scan.
 
+- 369edad passed review: dev is fully reviewed by cl-1.google.dev gen 4. The conductor agrees: no rollback; client id only after Semgrep's pass and Q1 (2026-12-13T19:26Z).
+
 ## Open
 - Replace my interim family bar with cl-1.health.site's reference markup when it lands in Site__Health.
 - Test sign-in on iPhone or iPad Safari once the client exists (Dinis); move to G17 v0.8.0 err.reason when the template pins it.
