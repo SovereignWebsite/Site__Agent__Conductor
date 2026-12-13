@@ -4,7 +4,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-13T10:28Z)
+## Open now (keep this block current, 2026-12-13T12:10Z)
+- 2026-12-13T12:10Z: health check dev 7bcdf9d live; all reviewed and attested; round 9 running; decisions for Dinis in now.md 2026-12-13T12:10Z.
 - 2026-12-13T10:28Z: Dinis's morning demo work landed and live (health check dev 4af2388): see now.md 2026-12-13T10:28Z. Open: Semgrep scan bb006a4..0d5d16d; Quick check save rule (Dinis); ChatGPT Note-CL-12.
 - Gen 4 running since 2026-12-13T08:12Z: session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4 (published by gen 3 in all four repositories at 08:23Z; gen 3 retired). Watcher (scratchpad watch.sh, re-arm on exit) armed. Hourly task (:10 UTC, bound to this session) created 2026-12-13T09:48Z with Dinis's permission in this session.
 - Round 7 (54a90ce..bb006a4) reviewed and scanned PASS (Semgrep 209af35); everything on health check dev to bb006a4 is reviewed and attested. Open: HCPR-2 (mine, Drive share privacy wording).

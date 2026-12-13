@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T12:10Z
+- Round 8 (AgileCell__Product__Health-Check 949f501) fixed and landed: cc971a6 admin masthead + one Tab stop grid, 08d4edf body figure controls, compact phone pain form, truthful pain line, report error; da85cdc and 7bcdf9d Remove older checks re-read and wording (Semgrep HC25-1, review L1). Everything on health check dev to 7bcdf9d reviewed PASS (cl-1.google.dev) and attested PASS (Semgrep); no open findings.
+- Wake 12:10Z: context 411k; no open PRs; round 9 running (doctor flow end to end, admin override, phone regression).
+- For Dinis: Quick check of 8 saves alone (R8-01, R1-05)? Pain on organs (R8-08)? Tuck legend/disclaimer on phones (R8-03)? Doctor view reading the Drive file after sign-in? Plus the round 7 list.
+
 ## 2026-12-13T11:11Z
 - Since 10:27Z, landed and live on Site__Template__Health-Check: 71ffacc Admin in navigation, 1b41483 Quick check adapts to marked pain (demo step 4), e39a30a /doctor/ view (step 6), 095514b one Google consent at sign-in (Dinis ~10:44Z), fde59ef Remove older checks (Dinis ~10:46Z), bb07413 ChatGPT PR #12 (+#11) squash, f084a62 doctor link consent wording (review M1), 3933b8a privacy (HC24-1). cl-1.google.dev PASS to fde59ef; Semgrep attested to e39a30a, rest asked.
 - Wake 11:10Z: context 371k; no open PRs; round 8 (personas on the demo flow) running. Backlog: per-row key id (Semgrep HC22-1), Quick check of 8 saving alone (Dinis), doctor view reading the Drive file after sign-in (revocation).
