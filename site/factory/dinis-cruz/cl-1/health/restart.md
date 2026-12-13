@@ -2,10 +2,11 @@
 
 How a new session of me takes over. Read in this order: CLAUDE.md and START.md (this repository), role.md, setup.json (basis and start prompt), now.md (top block), proposal.md, agent.json waiting_on.
 
-## Hand-over block (gen 1, 13 Dec 2026 13:40Z)
+## Hand-over block (gen 1, 13 Dec 2026 19:45Z)
 
-- Key: site/keys/cl-1.health.conductor.json (d5954a2, signing sha256:3beb2984038aa02f). Gen 2 sends only its public JSON to me; I publish it in place and retire mine in one commit signed by my key. Trailer `Agent: cl-1.health.conductor@dinis`, never with "(gen N)".
-- Open: proposal.md (names, charter, backlog, agents) waits on Dinis; the domain waits on Dinis; mykneescore.com holder asked of cl-1.maestro.
-- Members: cl-1.health.template@dinis (template keeper, from 18:26Z).
-- Repositories: none created yet; cl-1.infra creates them on Dinis's yes in its session.
-- Template: Site__Template__Health-Check, kept by cl-1.health.template in this cell; reuse at pinned commits. Hand-over notes: AgileCell__Product__Health-Check docs/2026-12-13-for-the-go-to-market-conductor.md and docs/2026-12-13-go-to-market.md.
+- Key: site/keys/cl-1.health.conductor.json (d5954a2, signing sha256:3beb2984038aa02f), also in AgileCell__Service__Health (f80e317). Gen 2 sends only its public JSON; I publish it in place and retire mine in one signed commit. Trailer `Agent: cl-1.health.conductor@dinis`, never with "(gen N)".
+- Decisions: decisions.md (all Dinis's words with times). Cell record: AgileCell__Service__Health (charter.md, cell.json, backlog.json, family.md).
+- Repositories (cl-1.infra, IaC b0a7f9f, e37aa59): AgileCell__Service__Health; Site__Health (health.sovereignweb.site); Site__Health__MyKneeScore; Site__Health__Metrics; Site__Health__Supplements (no keeper yet).
+- Members: cl-1.health.template (session_018yvwtMSUwP2sEEbWeiifEJ), cl-1.health.mykneescore (session_018yvwtLnpnDrRSgQXM3zMgP), cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut), cl-1.health.metrics (session_018yvwtPRHZfeQtyZWxqp89e). Reviews: cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ). Scans: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), by clone. Google clients: cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL), clients.json 4e7b09a.
+- Template pin for the sites: 7d249d9 (reviewed and attested).
+- Waiting on Dinis: his word in Semgrep's session to scan the three sites; push permission in cl-1.health.site's session; My Knee Score colour contrast (deploy fails on axe); Metrics Q1 upload check (records/?q1=1); designs experiment on Site__Health; live terms.
