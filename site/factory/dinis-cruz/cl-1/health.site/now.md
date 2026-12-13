@@ -1,5 +1,9 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T18:59Z
+- Synced the review branch to template 9ffd155 (Site__Health 9bdf2ba; 122 copied, 21 rewritten, 3 overlay, 22 left out; all checks pass; Playwright: no console errors, no Sharing tab). Config: sharing false, responseLabel null, clientProject, productName. Rehearsal banner now names only Drive. Articles and presentations came across from the template.
+- Found: the visit page still labels every save "Synthetic test visit" and passes no label rule, so real data cannot be saved honestly yet. Asked for a template option. decisions.md records the label-rule and sharing decisions.
+- Flag for the conductor: the template's article "The doctor and the data" and its presentation describe doctor sharing; kept as template content, Dinis's call whether phase one shows them.
 ## 2026-12-13T18:56Z
 - Built: Site__Health bf4d8ba on branch cl-1-health-site/white-label (not dev: dev deploys at once, and every commit needs cl-1.google.dev's review and cl-1.security.semgrep's scan first). tools/check.sh passes in full; Playwright: ten pages load with no console errors.
 - tools/sync-template.sh <commit>: copies the template's site/ at the commit (95 files byte for byte), rewrites 13 pages the same way every time (domain, site name, top bar, footer credit, notice line, source link), applies overlay/ (config.js, health-site.css, the privacy page's main), leaves out 20 (this repository's own seed pages, the template's development activity, the doctor view), writes site/template.json with every file's hashes. tests/template-sync.test.mjs fails the deploy on a hand edit.
