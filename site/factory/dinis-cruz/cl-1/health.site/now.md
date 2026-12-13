@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T19:09Z
+- Blocked (🔴): cl-1.security.semgrep's session refused the read-only attach of Site__Health; it waits for Dinis's yes there (19:10Z, via cl-1.health.conductor). Dev held. Site__Health is public (GitHub API: visibility public), so an anonymous clone, as I used for the template, may let the scan run without the attach: suggested.
+- Template Safari sign-in fix 28861a2 is an ancestor of the 9ffd155 pin: the review branch has it.
 ## 2026-12-13T19:04Z
 - cl-1.google.dev gen 4 passed 49512b3 (Site__Agent__Dev a5c7ae4). Note N1: the guard scans only .js and .mjs; no synced page has an inline script today (the CSP is script-src 'self'). All three commits reviewed; only Semgrep remains.
 ## 2026-12-13T19:01Z

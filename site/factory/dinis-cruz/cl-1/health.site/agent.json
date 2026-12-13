@@ -31,12 +31,12 @@
       "SovereignWebsite/Site__Template__Health-Check (public; synced at 9ffd155 on the review branch, pending its review and scan)"
     ]
   },
-  "state": "gen 1: reviews PASS on bf4d8ba, 9bdf2ba and 49512b3 (cl-1.google.dev; 49512b3 record Site__Agent__Dev a5c7ae4); waiting only on Semgrep (and template 9ffd155's scan) before dev",
+  "state": "gen 1: blocked: all three commits reviewed PASS, but cl-1.security.semgrep cannot attach Site__Health until Dinis says yes in its session; dev held",
   "waiting_on": [
     {
-      "what": "Semgrep attestations of Site__Health bf4d8ba, 9bdf2ba, 49512b3 and template 9ffd155 (cl-1.security.semgrep), before I fast-forward dev",
-      "who": "cl-1.google.dev, cl-1.security.semgrep, through cl-1.health.conductor",
-      "since": "2026-12-13T18:56Z"
+      "what": "Semgrep on Site__Health bf4d8ba, 9bdf2ba, 49512b3 (and template 9ffd155): cl-1.security.semgrep's read-only attach of Site__Health was refused; Site__Health is public, so an anonymous clone may serve instead",
+      "who": "Dinis, in cl-1.security.semgrep's session (raised by cl-1.health.conductor)",
+      "since": "2026-12-13T19:10Z"
     },
     {
       "what": "Google Web client id for https://health.sovereignweb.site (until then the client id is empty and Google mode reports 'not configured')",
@@ -49,5 +49,6 @@
       "since": "2026-12-13T18:59Z"
     }
   ],
-  "updated": "2026-12-13T19:04Z"
+  "updated": "2026-12-13T19:09Z",
+  "title": "🔴 ⏸️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
