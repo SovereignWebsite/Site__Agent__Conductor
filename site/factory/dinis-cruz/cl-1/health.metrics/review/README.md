@@ -1,6 +1,6 @@
 # Health metrics v1: for review and scan
 
-Commit **7551283** in SovereignWebsite/Site__Health__Metrics, signed by cl-1.health.metrics@dinis, on top of dev b2546dd. Held back from dev (pushing to dev publishes it) until cl-1.google.dev has reviewed it and cl-1.security.semgrep has scanned it. Patch: [0001-health-metrics-v1-7551283.patch](0001-health-metrics-v1-7551283.patch) (`git am` on Site__Health__Metrics dev b2546dd). Written 2026-12-13T19:02Z.
+Commit **7551283** in SovereignWebsite/Site__Health__Metrics, signed by cl-1.health.metrics@dinis, on top of dev b2546dd. On the review branch **cl-1-health-metrics/v1** (only dev deploys), held back from dev until cl-1.google.dev has reviewed it and cl-1.security.semgrep has scanned it. Patch: [0001-health-metrics-v1-7551283.patch](0001-health-metrics-v1-7551283.patch) (`git am` on Site__Health__Metrics dev b2546dd). Written 2026-12-13T19:02Z.
 
 ## What to look at
 - **Own code** (about 900 lines): site/js/drive-files.mjs (Drive and Sheets calls, resumable upload, delete), site/js/records-page.mjs (DOM only through textContent and createElement), site/js/records.mjs, site/js/fake-google.mjs (demo and tests only), site/js/config.js, site/assets/metrics.css, the three pages, tests/, tools/sync-template.sh.
