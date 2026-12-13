@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T22:34Z.
+Updated 2026-12-13T23:28Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -34,6 +34,8 @@ Updated 2026-12-13T22:34Z.
 - Semgrep PASS for b2546dd..eaf5575 (Site__Platform__Semgrep 8bf8332, 22:33Z); its info notes MET-1 (safe types in demo Open) and MET-2 (sheet metadata first) fixed in 8e6f0ab (2026-12-13T22:33Z). Public sign-in waits only on Q1.
 
 - 8e6f0ab passed review and Semgrep (Site__Platform__Semgrep 5aa65b8): MET-1 and MET-2 closed, nothing open (2026-12-13T22:34Z).
+
+- Dinis ~23:25Z (decisions.md 564a464): review branches allowed, merged to dev when ready; never main. From now on, unreviewed work goes on a review branch (cl-1-health-metrics/<topic>) and is fast-forwarded into dev once cl-1.google.dev and Semgrep pass (2026-12-13T23:28Z).
 
 ## Open
 - Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
