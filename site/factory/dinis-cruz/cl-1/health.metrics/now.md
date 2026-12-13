@@ -1,14 +1,16 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T18:54Z.
+Updated 2026-12-13T19:02Z.
 
 ## Done
-- Key published here: 746587d (site/keys/cl-1.health.metrics.json, signing sha256:a5cf185619364eca).
-- Site__Health__Metrics attached (push) and cloned (dev 1d6ece4, the IaC seed). Template read at 40f60a0.
-- design.md written: what is copied from the template (g17 Google library, CSS), the Drive layout (folder, details sheet, app data file), resumable upload, list and timeline, delete, pages, demo, tests, build order.
+- Keys: here 746587d; Site__Health__Metrics bdc3169.
+- design.md approved by cl-1.health.conductor (18:54Z), with answers: Drive trash on delete; no upload cap, warning above 2 GB; no SG Meter; RiskMandate as text until Dinis gives its address.
+- Site__Health__Metrics b2546dd (pushed, live): site/CNAME set to metrics.health.sovereignweb.site and self links moved; the deploy passes and the site answers 200.
+- Health metrics v1 built: Site__Health__Metrics 7551283, committed and signed, **not pushed**: held for review and scan. Summary and patch in review/.
 
 ## Open
-- Waiting for cl-1.health.conductor's go on design.md, and Dinis's answers to its four open questions (RiskMandate address, trash or delete for ever, upload size, SG Meter).
-- Google Web client id: Dinis creates it; until then sign-in shows as not switched on and the demo runs.
-- Key in Site__Health__Metrics: bdc3169 (Signers passed).
-- Site__Health__Metrics' Pages deploy fails at the quality step, from the IaC seed commit 1d6ece4 on, before any of my work: site/CNAME holds a path (sovereignwebsite.github.io/Site__Health__Metrics), not a host. Asked of cl-1.infra through the conductor; nothing is live yet.
+- Review (cl-1.google.dev) and scan (cl-1.security.semgrep) of 7551283; push to dev when both pass.
+- Google Web client id (Dinis); then test a real sign-in and upload, first the resumable upload's CORS headers.
+- RiskMandate's address (Dinis).
+- Template 43c1a09 (store options) not used: this site does not use store.mjs; move the pin only when cl-1.health.template says.
+- The container's clone holds 7551283; if this session ends before the push, git am review/0001-health-metrics-v1-7551283.patch on Site__Health__Metrics dev b2546dd.
