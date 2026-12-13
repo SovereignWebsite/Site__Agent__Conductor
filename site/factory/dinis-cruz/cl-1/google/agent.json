@@ -1,25 +1,25 @@
 {
   "agent": "cl-1.google.conductor@dinis",
   "name": "cl-1.google.conductor",
-  "generation": 2,
+  "generation": 3,
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "project": "Google platform cell: map and clean up the Google services we use or touch; Dinis's no-backend Google sign-up proof of concept",
   "role": "Conductor of the Google platform cell (role.md)",
-  "session": "https://claude.ai/code/session_018yvwtQ1DEkQMk9eSaxSs2n",
-  "started": "2026-12-12T22:56Z",
+  "session": "https://claude.ai/code/session_018yvwtPidqe2jCkk93yQXzA",
+  "started": "2026-12-13T00:47Z",
   "started_by": {
     "agent": "cl-1.maestro@dinis",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
-    "basis": "Dinis in gen 1's session, 2026-12-12 ~22:55Z: \"yes, recycle to gen 2\" (relayed by gen 1)"
+    "basis": "gen 2 at ~570k context asked cl-1.maestro for gen 3 (13 Dec 00:47Z)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-1.maestro@dinis (send_message)",
   "key": {
     "file": "site/keys/cl-1.google.conductor.json",
-    "published_by": "gen 1, in place, in all four repositories",
-    "signing_fingerprint": "sha256:2099f5c0bb0c9ed9",
-    "fingerprint": "sha256:ecfe016d812bf478",
+    "published_by": "gen 2, in place, in all four repositories (Site__Agent__Conductor ff5371c, AgileCell__Platform__Google 5c54285, AgileCell__Product__Health-Check b6a5b5c, Site__Template__Health-Check 02250bb)",
+    "signing_fingerprint": "sha256:130689e9f70bc310",
+    "fingerprint": "sha256:d1964548d9228582",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
@@ -72,7 +72,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 2 running: keyed, hourly task and ChatGPT watcher armed",
+  "state": "gen 3 running: keyed, hourly task (:10 UTC) and ChatGPT watcher armed; working the overnight queue Dinis authorised (restart.md)",
   "waiting_on": [
     {
       "what": "live two-account test of the health check's Google mode",
@@ -93,9 +93,14 @@
       "what": "H21 tests gate",
       "who": "cl-1.infra",
       "since": "2026-12-12"
+    },
+    {
+      "what": "/check/ Google mode still uses the passphrase-wrapped key: fix or retire",
+      "who": "Dinis",
+      "since": "2026-12-13T00:47Z"
     }
   ],
-  "updated": "2026-12-13T00:05Z",
+  "updated": "2026-12-13T00:53Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
@@ -103,7 +108,13 @@
       "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
       "signing_fingerprint": "sha256:1e24fa7794f47a91",
       "retired": "2026-12-12, key moved to site/keys/retired/cl-1.google.conductor-gen1.json"
+    },
+    {
+      "generation": 2,
+      "session": "https://claude.ai/code/session_018yvwtQ1DEkQMk9eSaxSs2n",
+      "signing_fingerprint": "sha256:2099f5c0bb0c9ed9",
+      "retired": "2026-12-13T00:51Z, key moved to site/keys/retired/cl-1.google.conductor-gen2.json"
     }
   ],
-  "scheduled_task": "hourly at :10 UTC, bound to this session (gen 1's disabled at the swap)"
+  "scheduled_task": "hourly at :10 UTC, bound to this session (gen 2's disabled at the swap)"
 }

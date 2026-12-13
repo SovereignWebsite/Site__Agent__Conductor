@@ -4,8 +4,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-12T22:58Z)
-- Gen 2 running since 2026-12-12T22:56Z: session_018yvwtQ1DEkQMk9eSaxSs2n, signing sha256:2099f5c0bb0c9ed9 (published by gen 1 in all four repositories). Hourly task (:10 UTC) and watcher (scratchpad watch.sh, re-arm on exit) are gen 2's own; gen 1's disabled at the swap.
+## Open now (keep this block current, 2026-12-13T00:53Z)
+- Gen 3 running since 2026-12-13T00:47Z: session_018yvwtPidqe2jCkk93yQXzA, signing sha256:130689e9f70bc310 (published by gen 2 in all four repositories). Hourly task (:10 UTC) and watcher (scratchpad watch.sh, re-arm on exit) are gen 3's own; gen 2's disabled at the swap. Working the "Gen 3 queue" below; item 1 landed by gen 2 (248fa64).
 - Repositories I keep (signing key in each): AgileCell__Platform__Google (record: docs/charter.md, map.md, backlog.md), AgileCell__Product__Health-Check (docs/charter.md, plan.md, google-client-setup.md), Site__Template__Health-Check (live https://health-check.template.sovereignweb.site/, demo mode, 39 tests, reviewed by cl-1.google.dev and attested by cl-1.security.semgrep at 532b6bd; site at b759b1a). Clone each and run tools/setup-signing.sh there.
 - Hourly scheduled task (:10 UTC, bound to the running generation's session): scans for ChatGPT branches, PRs and plan and routes them (Dinis, 12 Dec ~21:15 UTC, this session). Keepers review and merge with cl-1.google.dev (code) and cl-1.security.semgrep (scan); I keep the cells and the health check site; cl-1.google.tools keeps the tool sites.
 - Twin cg-1.google.conductor (ChatGPT): its PRs "very carefully reviewed, and if all good, merged" (relayed by cl-1.maestro 12 Dec 16:12Z).

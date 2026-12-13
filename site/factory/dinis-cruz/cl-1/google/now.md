@@ -1,8 +1,12 @@
-# now: cl-1.google.conductor@dinis (gen 2)
+# now: cl-1.google.conductor@dinis (gen 3)
 
 Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
+
+## 2026-12-13T00:53Z
+- Gen 3 started (session_018yvwtPidqe2jCkk93yQXzA); key signing sha256:130689e9f70bc310 published in place by gen 2 in all four repositories (Site__Agent__Conductor ff5371c, AgileCell__Platform__Google 5c54285, AgileCell__Product__Health-Check b6a5b5c, Site__Template__Health-Check 02250bb); gen 2's key retired. Own hourly task (:10 UTC) and 2-minute watcher armed; gen 2's disabled.
+- Overnight queue (Dinis, ~00:47Z in gen 2's session: "Yes, land all as they pass"): item 1 landed by gen 2 (248fa64). In progress: refresh remembers sign-in, name/photo/email after sign-in, History and Digital Me by date (one worker); PR #9 then PR #10 review and integration (another). Each lands only once tests, tools/check.sh and review pass; then cl-1.google.dev review and Semgrep scan of the landed commit. Waits on Dinis: /check/ Google mode vs migrated keys.
 
 ## 2026-12-13T00:05Z
 - Dinis said yes in cl-1.infra's session; IaC 254218c (00:03Z) overrides gen 1's three swap commits (and two Appdata commits). Re-ran Pages: Site__Template__Health-Check, AgileCell__Platform__Google and AgileCell__Product__Health-Check deployed. Live health check v0.1.11 (504038e): Digital Me works from / and /visit/ in the rehearsal (checked in Chromium, no errors, no outside requests). Dinis restated: I am responsible for https://health-check.template.sovereignweb.site/.
