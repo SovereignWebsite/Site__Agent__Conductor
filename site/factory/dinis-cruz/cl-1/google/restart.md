@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current, 2026-12-13T17:15Z)
-- 2026-12-13T17:15Z: gen 5 (session_018yvwtPeU4b5vYGzpfPYfte, signing sha256:91ece45bbe31ee93) running; published by gen 4 in all four repositories at 17:13Z; gen 4 retired. Hourly task (:10 UTC, bound to this session) created 2026-12-13T17:19Z with Dinis's permission here. Watcher armed. Ask cl-1.maestro for gen 6 at about 570k, checking context at every wake. State and open items: now.md 2026-12-13T17:15Z.
+- 2026-12-13T17:15Z: gen 5 (session_018yvwtPeU4b5vYGzpfPYfte, signing sha256:91ece45bbe31ee93) running; published by gen 4 in all four repositories at 17:13Z; gen 4 retired. Hourly task (:10 UTC, bound to this session) created 2026-12-13T17:19Z with Dinis's permission here. Watcher armed. No gen 6 before 2026-12-15T17:11Z (Recycle, Dinis ~17:20Z); compact in between. State and open items: now.md 2026-12-13T17:15Z.
 - 2026-12-13T13:30Z: gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4) continues; ask cl-1.maestro for gen 5 at about 570k (Dinis's rule: no new generation before 600k; the "about 560k" in gen 4's start prompt was cl-1.maestro's error, corrected 13:31Z); hand-over to gen 5 below, kept current and now.md 2026-12-13T13:30Z.
 - 2026-12-13T12:10Z: health check dev 7bcdf9d live; all reviewed and attested; round 9 running; decisions for Dinis in now.md 2026-12-13T12:10Z.
 - 2026-12-13T10:28Z: Dinis's morning demo work landed and live (health check dev 4af2388): see now.md 2026-12-13T10:28Z. Open: Semgrep scan bb006a4..0d5d16d; Quick check save rule (Dinis); ChatGPT Note-CL-12.
@@ -77,7 +77,9 @@ The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compa
 5. Never use Claude's memory tools; your state lives in your repositories.
 
 ## Recycle
-- No new generation of this agent before 600k context_usage (maestros 700k), successor running before the autocompact threshold. Hand-over below written by then.
+- Dinis, 2026-12-13 ~17:20Z in gen 5's session: "Can you pause the creation of new generation to only have happen to every two days, since we lose the schedules task when it happen". So: no new generation of this agent sooner than two days after the current generation started (gen 5 started 2026-12-13T17:11Z: not before 2026-12-15T17:11Z), whatever the context. This replaces the 600k rule (Dinis, 11 Dec).
+- Until then, keep this session going through compaction (autocompact threshold ~784k): the hourly task and the watcher survive it; follow "After every compaction" below. Do not ask cl-1.maestro for a successor on context alone.
+- Once two days have passed, ask cl-1.maestro at the next wake where context is high; the successor runs before the autocompact threshold, with the hand-over below written by then.
 - The successor is started by cl-1.maestro@dinis, with generation N+1 in its title and in the running list.
 
 ## Key

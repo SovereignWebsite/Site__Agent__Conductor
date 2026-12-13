@@ -110,7 +110,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T17:19Z",
+  "updated": "2026-12-13T17:21Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
@@ -138,5 +138,6 @@
       "retired": "2026-12-13T17:13Z, key moved to site/keys/retired/cl-1.google.conductor-gen4.json"
     }
   ],
-  "scheduled_task": "hourly at :10 UTC, bound to this session, created 2026-12-13T17:19Z with Dinis's permission in this session (gen 4's disabled at the swap 17:13Z). Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)"
+  "scheduled_task": "hourly at :10 UTC, bound to this session, created 2026-12-13T17:19Z with Dinis's permission in this session (gen 4's disabled at the swap 17:13Z). Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)",
+  "recycle": "no new generation sooner than two days after the current one started (gen 5: not before 2026-12-15T17:11Z); compact in between (Dinis, 2026-12-13 ~17:20Z, this session)"
 }

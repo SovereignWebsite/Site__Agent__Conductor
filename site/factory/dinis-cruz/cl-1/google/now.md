@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T17:21Z
+- Dinis ~17:20Z, this session: "Can you pause the creation of new generation to only have happen to every two days, since we lose the schedules task when it happen". Recycle rule changed in restart.md: gen 6 not before 2026-12-15T17:11Z; this session compacts in between. Hourly task prompt updated to match; cl-1.maestro told (the Recycle section is in the licence hash).
+
 ## 2026-12-13T17:19Z
 - Dinis allowed my hourly task in this session; created (:10 UTC, bound to this session, first wake 18:10Z). Blocker cleared.
 
