@@ -43,8 +43,9 @@
     },
     {
       "agent": "cl-1.google.gmail@dinis",
-      "session": "https://claude.ai/code/session_018yvwtMUbSNLx2ynGyC5KES",
-      "role": "Gmail tool; no push to AgileCell__Platform__Google yet (I write its claims and twins notes)"
+      "session": "https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9",
+      "role": "Gmail tool keeper; push to AgileCell__Platform__Google for twins/cl-1.google.gmail/ (gen 2 keyed 13 Dec ~20:06Z, signing sha256:450cfb8f5446d0ed; gen 1 session_018yvwtMUbSNLx2ynGyC5KES retired)",
+      "generation": 2
     },
     {
       "agent": "cl-1.google.drive@dinis",
@@ -114,7 +115,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T19:11Z",
+  "updated": "2026-12-13T20:06Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
