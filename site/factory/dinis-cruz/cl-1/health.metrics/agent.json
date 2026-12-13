@@ -28,13 +28,13 @@
       "SovereignWebsite/Site__Health__Metrics dev (attached, push)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check, pinned at 40f60a0"
+      "SovereignWebsite/Site__Template__Health-Check, pinned at 8646e94 (G17 v0.8.0) since a4d0cc8"
     ]
   },
   "state": "gen 1: live on dev (066c4d4 deploying): client id in, public sign-in closed (signInOpen false), upload check at /records/?q1=1",
   "waiting_on": [
     {
-      "what": "Semgrep scan of Site__Health__Metrics b2546dd..369edad (cl-1.security.semgrep waits on Dinis's yes). cl-1.google.dev gen 4 has passed all of dev to 369edad",
+      "what": "Semgrep scan of Site__Health__Metrics b2546dd..a4d0cc8 (cl-1.security.semgrep waits on Dinis's yes); cl-1.google.dev gen 4 review of 066c4d4 and a4d0cc8 (all to 369edad passed)",
       "who": "cl-1.security.semgrep (Dinis)",
       "since": "2026-12-13T19:26Z"
     },
@@ -49,5 +49,5 @@
       "since": "2026-12-13T19:13Z"
     }
   ],
-  "updated": "2026-12-13T19:33Z"
+  "updated": "2026-12-13T20:03Z"
 }

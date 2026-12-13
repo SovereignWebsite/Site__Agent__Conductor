@@ -19,6 +19,8 @@ A test (`tests/vendor.test.mjs`) checks every copied file against a list of sha2
 
 Not copied: the SG Meter (js/meter.mjs, a simulated 10p charge per page kept in local storage; see open question 4), the questionnaire, store.mjs (its sheet shape is the health check's answers, not files), the doctor link, doctor page and report sharing (none in phase one). So none of the template options in progress (question count, label rule, injected config, store prefix) block this site; the per-site store prefix would matter only if both sites shared app data names, and this site uses its own (`health-metrics.json`).
 
+Pin history: 40f60a0 (v1, 7551283), then 8646e94 (G17 v0.8.0, Site__Health__Metrics a4d0cc8, 13 Dec 2026 20:03Z). The paths below say 40f60a0; read the current pin.
+
 ## Google and Drive
 
 - **One consent** at sign-in, as the template does since 13 Dec: `openid email profile drive.appdata drive.file`, and no other scope. `drive.file` means the site sees only files it made; it can never read the rest of the person's Drive.
