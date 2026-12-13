@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T19:08Z.
+Updated 2026-12-13T19:09Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -15,6 +15,7 @@ Updated 2026-12-13T19:08Z.
 - cl-1.google.dev gen 4 passed the 7551283..1898e97 delta (Site__Agent__Dev c4cd4c6). 6373895 (Safari) still to review.
 
 ## Open
+- Dev held at b2546dd: cl-1.security.semgrep cannot attach the health repositories until Dinis says yes in its session (19:10Z). Then scan, then fast-forward dev.
 - Nit from c4cd4c6, for the next commit: a Delete click while an add is running returns silently; show a status line.
 - Test sign-in on iPhone or iPad Safari once the client exists (Dinis); move to G17 v0.8.0 err.reason when the template pins it.
 - Q1 from the review, before switching sign-in on: with the real client, upload a file over 8 MiB and cancel one; if Location is not readable, add a multipart fallback for small files.
