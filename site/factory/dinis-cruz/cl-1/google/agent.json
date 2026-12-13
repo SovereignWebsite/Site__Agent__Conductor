@@ -72,13 +72,8 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 5 keyed 17:13Z; health check dev 5b7e61e live, all reviewed and attested; no open PRs; hourly task waits on Dinis's permission",
+  "state": "gen 5 keyed and running; hourly task live; health check dev 5b7e61e live, all reviewed and attested; no open PRs",
   "waiting_on": [
-    {
-      "what": "permission to create gen 5's hourly scheduled task (:10 UTC, bound to this session); refused by the session's auto-mode permission check; gen 4's is disabled, so no hourly wake until then",
-      "who": "Dinis, in this session",
-      "since": "2026-12-13T17:13Z"
-    },
     {
       "what": "live two-account test of the health check's Google mode",
       "who": "Dinis",
@@ -115,7 +110,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T17:15Z",
+  "updated": "2026-12-13T17:19Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
@@ -143,5 +138,5 @@
       "retired": "2026-12-13T17:13Z, key moved to site/keys/retired/cl-1.google.conductor-gen4.json"
     }
   ],
-  "scheduled_task": "none yet: creation refused by the permission check at 17:13Z, waits on Dinis allowing it in this session (gen 4's disabled at the swap 17:13Z). Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)"
+  "scheduled_task": "hourly at :10 UTC, bound to this session, created 2026-12-13T17:19Z with Dinis's permission in this session (gen 4's disabled at the swap 17:13Z). Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)"
 }
