@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T22:11Z
+- Dinis (this session): loop until every *.health site is in good shape. Self-paced rounds: crawl all four sites (JS errors, CSP, 4xx/5xx, family bar and footer per family.md, Privacy, not medical advice). I fix My Knee Score only; other sites go to their keepers through cl-1.health.conductor.
+- Round 1: My Knee Score 30 pages, 0 issues after two fixes: GitHub Pages had served js/short-knee-score.mjs as 0 bytes (re-ran the Pages job), and the seed pages lacked the bar and footer (15b4595). Reported: health and supplements are still the seed; metrics' seed pages lack the bar and footer.
+- Still waiting: Semgrep (Dinis's approval in its own session), then the client id, then Dinis's first real sign-in.
+
 ## 2026-12-13T21:58Z
 - Dinis: "darken the colours just enough to pass". css/contrast.css on every page; check.sh passes every check; the deploy should now publish the site.
 - Waiting: Semgrep (needs Dinis's approval in its own session to clone), then the client id; then Dinis's first real sign-in.

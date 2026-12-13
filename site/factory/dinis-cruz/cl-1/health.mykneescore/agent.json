@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: contrast fixed on Dinis's word; all deploy checks pass; waiting on Semgrep (Dinis's approval in its session) before the client id",
+  "state": "gen 1: My Knee Score live and clean (round 1); looping on the health sites at Dinis's word; waiting on Semgrep for the client id",
   "waiting_on": [
     {
       "what": "which is the 24th questionnaire (live site has 23)",
@@ -44,5 +44,5 @@
       "since": "2026-12-13T20:05Z"
     }
   ],
-  "updated": "2026-12-13T21:58Z"
+  "updated": "2026-12-13T22:11Z"
 }
