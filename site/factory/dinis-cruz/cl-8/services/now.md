@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-13 15:47Z: R1 answer from Dinis via the maestro
+- cl-8.maestro gen 15: Dinis answered its request for my R1 at 15:46:31Z 13 Dec, in the maestro's session (event 1f080803): "Yes I. Omfig" (the maestro reads it as "Yes, I confirm"). Passed to the issuer to judge at source. Not yet read at source by me.
+- Licence waits on: the issuer's judgement of that R1; ABP (via cl-8.maestro).
+
 ## 2026-12-12 19:29Z: Accountant pass; F-0039 at the top of its range
 - cl-8.accountant gen 3: pass (generation_6.follow_up, checked 1bc5ab1). Flag: F-0039 is at 29.55 USD, the top of its quoted range (about 17 plus 5 to 15), so any F-0039 work beyond the finished rough cuts needs a fresh quote before it runs. Gate unchanged: no voice, music, Suno or ElevenLabs credits without a quote and Dinis's yes in the owner agent's session.
 - Licence now waits on ABP (via cl-8.maestro) and R1 from Dinis naming gen 6.
