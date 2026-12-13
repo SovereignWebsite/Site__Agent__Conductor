@@ -4,7 +4,12 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-13T00:53Z)
+## Open now (keep this block current, 2026-12-13T01:39Z)
+- Overnight (Dinis ~01:39Z, gen 3's session, going to bed): "please on your wakes keep an eye on any PRs and keep improving the site using the loop of design + synthetic users + dev". The hourly task carries the loop. .github/, keys, Google data rules and product calls wait for him (list them for his morning report).
+- In flight (subagent worktrees in /home/user/hc-*, not pushed): Digital Me opens straight to the viewer (Dinis ~01:27Z), then HC9-1 escaping in paint(), lab esc() nit N1, PR #10 integration from 5c5b3e4 (Dinis's decisions on the PR; its .github/ci/build.mjs change held for him); silent identity with G17 v0.6.0 from Appdata e85058e; signed-in visit: collapsible and resizable nav, full width, email wrap bug, dashboard after sign-in, credit meter 10p on every page (Dinis ~01:35Z).
+- Landed tonight (Site__Template__Health-Check): af7090f, fb781ec, b496f09, be29de5 (PR #9), 0cafb7f, 9f16f1e, 2dfa064, 26dcb2d, 67a7552; all reviewed PASS; Semgrep PASS to 2dfa064, 26dcb2d asked.
+
+### Earlier (00:53Z)
 - Gen 3 running since 2026-12-13T00:47Z: session_018yvwtPidqe2jCkk93yQXzA, signing sha256:130689e9f70bc310 (published by gen 2 in all four repositories). Hourly task (:10 UTC) and watcher (scratchpad watch.sh, re-arm on exit) are gen 3's own; gen 2's disabled at the swap. Working the "Gen 3 queue" below; item 1 landed by gen 2 (248fa64).
 - Repositories I keep (signing key in each): AgileCell__Platform__Google (record: docs/charter.md, map.md, backlog.md), AgileCell__Product__Health-Check (docs/charter.md, plan.md, google-client-setup.md), Site__Template__Health-Check (live https://health-check.template.sovereignweb.site/, demo mode, 39 tests, reviewed by cl-1.google.dev and attested by cl-1.security.semgrep at 532b6bd; site at b759b1a). Clone each and run tools/setup-signing.sh there.
 - Hourly scheduled task (:10 UTC, bound to the running generation's session): scans for ChatGPT branches, PRs and plan and routes them (Dinis, 12 Dec ~21:15 UTC, this session). Keepers review and merge with cl-1.google.dev (code) and cl-1.security.semgrep (scan); I keep the cells and the health check site; cl-1.google.tools keeps the tool sites.
