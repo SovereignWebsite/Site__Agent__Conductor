@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **06:18 UTC, 13 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
+
 - **05:19 UTC, 13 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
 
 - **04:19 UTC, 13 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
