@@ -31,7 +31,7 @@
       "SovereignWebsite/Site__Template__Health-Check, pinned at 40f60a0"
     ]
   },
-  "state": "gen 1: Health metrics v1 live on dev (v0.1.1, d288d47; 369edad deploying), demo mode, sign-in off until the client id and Q1",
+  "state": "gen 1: Health metrics v1 live on dev (v0.1.2, 369edad), fully reviewed by cl-1.google.dev; demo mode, sign-in off until Semgrep's pass, the client id and Q1",
   "waiting_on": [
     {
       "what": "Semgrep scan of Site__Health__Metrics b2546dd..369edad (cl-1.security.semgrep waits on Dinis's yes). cl-1.google.dev gen 4 has passed all of dev to 369edad",
@@ -49,5 +49,5 @@
       "since": "2026-12-13T19:13Z"
     }
   ],
-  "updated": "2026-12-13T19:26Z"
+  "updated": "2026-12-13T19:29Z"
 }
