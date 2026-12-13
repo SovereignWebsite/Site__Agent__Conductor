@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: build on Site__Health__MyKneeScore dev (c5c6601); review and scan asked; colour contrast and client id open",
+  "state": "gen 1: Site__Health__MyKneeScore dev eeba397 (family bar and footer); review and scan asked; deploy blocked by axe color-contrast on the original colours, with Dinis",
   "waiting_on": [
     {
       "what": "Google OAuth client and consent screen for the domain",
@@ -44,7 +44,7 @@
       "since": "2026-12-13T18:43Z"
     },
     {
-      "what": "colour contrast: darken the original's gold and grey labels slightly, or keep exact (deploy's axe check fails otherwise)",
+      "what": "live colours kept (Dinis ~19:11Z) but the deploy's axe color-contrast check fails on 6 pages: how to deploy (Dinis, via cl-1.health.conductor)",
       "who": "Dinis, in this session",
       "since": "2026-12-13T18:53Z"
     },
@@ -54,5 +54,5 @@
       "since": "2026-12-13T19:11Z"
     }
   ],
-  "updated": "2026-12-13T19:11Z"
+  "updated": "2026-12-13T19:14Z"
 }

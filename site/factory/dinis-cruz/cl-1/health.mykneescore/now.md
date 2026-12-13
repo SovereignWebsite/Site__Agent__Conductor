@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T19:14Z
+- Dinis via cl-1.health.conductor (decisions.md bcd7fb4, ~19:11Z): keep the live colours; RiskMandate is https://riskmandate.ai/; family bar and footer per AgileCell__Service__Health family.md.
+- Site__Health__MyKneeScore dev eeba397: family bar (all four sites live), family footer, About lines on privacy.html. Review and scan extended to 7477071..eeba397.
+- Deploy: Pages job build fails only at "Accessibility (axe-core)", color-contrast on /, /anatomy.html, /female-knee-score.html, /paediatrics.html, /track-progress.html, /privacy.html, all from the original colours; exact elements sent to cl-1.health.conductor for Dinis. Check not weakened. Nothing deploys until he decides.
+
 ## 2026-12-13T19:11Z
 - Site__Health__MyKneeScore dev at c5c6601 (Dinis: "push for dev"): the exact copy, privacy.html, mks-drive.mjs, template closure at c369718 (cl-1.google.dev PASS; Semgrep pending), config with sharing off, 5 tests pass.
 - Review asked of cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ), scan of cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), copying cl-1.health.conductor.
