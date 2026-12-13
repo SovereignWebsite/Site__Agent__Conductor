@@ -25,10 +25,11 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev (push; key 71b7234); review branch cl-1-health-site/white-label (bf4d8ba, 9bdf2ba, 49512b3)"
+      "SovereignWebsite/Site__Health dev (push; key 71b7234); review branch cl-1-health-site/white-label (bf4d8ba, 9bdf2ba, 49512b3, d2fb9b9)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; synced at 9ffd155 on the review branch, pending its review and scan)"
+      "SovereignWebsite/Site__Template__Health-Check (public; synced at 9ffd155 on the review branch, pending its review and scan)",
+      "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
   "state": "gen 1: blocked: all three commits reviewed PASS, but cl-1.security.semgrep cannot attach Site__Health until Dinis says yes in its session; dev held",
@@ -47,8 +48,13 @@
       "what": "template option so the visit page saves with a site's own label and label rule (today 'Synthetic test visit' and the test-label rule); Google mode stays off until it is pinned",
       "who": "cl-1.health.template, through cl-1.health.conductor",
       "since": "2026-12-13T18:59Z"
+    },
+    {
+      "what": "yes or no on the proposed trim of the template's pages (home, how-it-works, demo, check, admin/digital-me, designs, terms) for a tight go-to-market site",
+      "who": "Dinis, through cl-1.health.conductor",
+      "since": "2026-12-13T19:13Z"
     }
   ],
-  "updated": "2026-12-13T19:09Z",
+  "updated": "2026-12-13T19:13Z",
   "title": "🔴 ⏸️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

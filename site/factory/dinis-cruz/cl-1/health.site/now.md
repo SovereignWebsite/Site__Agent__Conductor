@@ -1,5 +1,9 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T19:13Z
+- Dinis about 19:11Z (../health/decisions.md bcd7fb4, read at source): the health site super professional, light and tight for go-to-market within days, focused on capture and linking to the other sites; no doctor article or presentation; one family bar and footer (AgileCell__Service__Health family.md 03ed58f).
+- Site__Health d2fb9b9 (review branch): articles/ and presentations/ left out with their footer links; family bar (aria-current page) and footer (Technology by RiskMandate linking riskmandate.ai, sponsor, not medical advice, Privacy, based on the template); privacy page family lines; overlay/family/README.md is the reference the other keepers copy. All checks pass.
+- Proposed trim sent to cl-1.health.conductor, nothing cut until Dinis answers: home as a capture-first overlay page; how-it-works dropped or overlaid; demo, check and admin/digital-me dropped; designs kept but off the home page and masthead (he asked to keep it at about 18:45Z); terms as an overlay with live terms once he gives the substance.
 ## 2026-12-13T19:09Z
 - Blocked (🔴): cl-1.security.semgrep's session refused the read-only attach of Site__Health; it waits for Dinis's yes there (19:10Z, via cl-1.health.conductor). Dev held. Site__Health is public (GitHub API: visibility public), so an anonymous clone, as I used for the template, may let the scan run without the attach: suggested.
 - Template Safari sign-in fix 28861a2 is an ancestor of the 9ffd155 pin: the review branch has it.
