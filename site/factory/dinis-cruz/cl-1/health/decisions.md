@@ -62,3 +62,10 @@ Confirms AgileCell__Service__Health and Site__Health and the full request in inf
 ## 13 Dec 2026, 18:41:54Z (event 9ac18872, in cl-1.health.mykneescore's session; recorded there in decisions.md, 0fdb15d)
 
 As relayed by cl-1.health.mykneescore: keep every link and everything exactly as the live site; a link at the top to health.sovereignweb.site; rebuild every questionnaire; "Technology by RiskMandate" at the bottom; everything on Google and Drive. Replaces my 18:39Z steer on links and names. A new Google Web client for the health sites, asked of cl-1.gcp.
+
+## 13 Dec 2026, about 18:45Z (this session): Site__Health white-labels the health check
+
+> Okay, so I think I've already answered some of those answers, right? On links, keep exactly the same, question exactly the same, branding exactly the same. On the money score, on the health, we need to keep the current experiment with the multiple designs that we have. On the health check. So the health check template, which we continue to work on parallel, is where you're going to grab a lot of that content and then put it here. And for now, try to reuse as much code from there so that when I make a change on a health check, in fact, I think for now we should almost white label the health check code on the top level. So we just make some changes, but we try to reuse as much coding, as much JavaScript, as much CSS from the health check, the template one.
+
+- My Knee Score: links, questions and branding exactly as the live site (as he told cl-1.health.mykneescore at 18:41:54Z).
+- Site__Health (health.sovereignweb.site): a white label of Site__Template__Health-Check. Keep the current experiment with the multiple designs. Reuse as much of the template's JavaScript, CSS and content as possible, with a thin layer of changes on top, so his changes to the health check flow into the health site.
