@@ -32,13 +32,8 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: first page live on dev (2f1a13d, reviewed); v1 on review branch cl-1-health-supplements/v1 at 73d37b2 (review fixes M1, N1), sign-in closed, waiting on re-review and Semgrep before merging to dev",
+  "state": "gen 1: first page live on dev (2f1a13d); v1 at 73d37b2 on review branch cl-1-health-supplements/v1 passed cl-1.google.dev review; merge to dev waits only on Semgrep; sign-in closed",
   "waiting_on": [
-    {
-      "what": "cl-1.google.dev re-review of c5cafc9..73d37b2 (M1, N1 fixed; Site__Agent__Dev reviews/Site__Health__Supplements/v1-c5cafc9.md); 2f1a13d passed 7/7",
-      "who": "cl-1.google.dev gen 4",
-      "since": "2026-12-13T23:40Z"
-    },
     {
       "what": "cl-1.security.semgrep scan of 2f1a13d and of v1 (now 73d37b2)",
       "who": "cl-1.security.semgrep",

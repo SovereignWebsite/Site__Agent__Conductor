@@ -10,8 +10,10 @@ Updated 2026-12-13T23:48Z.
 - 2f1a13d passed cl-1.google.dev gen 4 review, 7/7 (Site__Agent__Dev reviews/Site__Health__Supplements/f26f1b4..2f1a13d.md, 23:39Z).
 - Review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) requested for 2f1a13d and c5cafc9, copying the conductor.
 - v1 review (cl-1.google.dev gen 4, Site__Agent__Dev reviews/Site__Health__Supplements/v1-c5cafc9.md): one change, M1 (an edit racing a delete above could overwrite the wrong row), and N1 (message after a part-way delete). Both fixed in 73d37b2 with tests (41 pass); re-review asked.
+- 73d37b2 passed cl-1.google.dev re-review (23:48Z): M1, N1 closed, ready to merge from its side. Its note for later: developer metadata per row (or append-only edits) before many devices are usual.
 
 ## Open
-- Review and Semgrep findings: fix on the branch, then fast-forward dev to it; check live file sizes after the deploy.
+- Semgrep's findings: fix on the branch, then fast-forward dev to it; check live file sizes after the deploy.
 - Then the first sign-in check at https://supplements.health.sovereignweb.site/supplements/?check=1 by a person, through the conductor; signInOpen true only after review, Semgrep and that check pass.
 - Swap the interim family bar for cl-1.health.site's reference markup when it lands.
+- Later (cl-1.google.dev): row developer metadata or append-only edits before many devices are usual.
