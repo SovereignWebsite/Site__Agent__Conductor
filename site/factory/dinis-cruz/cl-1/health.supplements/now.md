@@ -1,14 +1,15 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-13T23:40Z.
+Updated 2026-12-13T23:46Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
-- Site__Health__Supplements attached (push) and cloned.
-- First home page, 2f1a13d on dev: what the site is for, data in the person's own Drive, special category data under UK GDPR, information not medical advice, sign-in not yet open. Family bar (Supplements current) on the home page and the seed pages, family footer line on the seed pages. Template CSS copied byte for byte at 8646e94 (MANIFEST.json plus tests/vendor.test.mjs); family.css from Site__Health__Metrics 8e6f0ab. No script yet. tools/check.sh passes; no sideways scroll at 375px or 1200px.
-- design.md written and sent to cl-1.health.conductor.
+- First home page live on dev, 2f1a13d: family bar and footer on every page, template CSS copied at 8646e94.
+- design.md approved by cl-1.health.conductor (23:39Z): optional stop_date; photo names only in v1; how often as a choice plus free text. Build on a review branch, merge to dev when review and Semgrep pass.
+- v1 built: Site__Health__Supplements branch cl-1-health-supplements/v1, c5cafc9. One page /supplements/ (tick by day, add, edit, delete, photos, list and timeline), /privacy/, ?demo=1, ?check=1 (first sign-in check). Deviation from design.md: one page, not /today/ plus /supplements/, so one sign-in serves both (the token is in page memory only); "other" added to the how-often choices. Client id in config.js, signInOpen false. 39 tests and check.sh pass; demo driven in Chromium, no console errors.
+- Review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) requested for 2f1a13d and c5cafc9, copying the conductor.
 
 ## Open
-- The conductor's answer on design.md, then build v1 (on dev, with review and Semgrep following).
-- Review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) of 2f1a13d.
-- No privacy page yet: it comes with v1, when there is something stored to describe; the home page carries the core points meanwhile.
+- Review and Semgrep findings: fix on the branch, then fast-forward dev to it; check live file sizes after the deploy.
+- Then the first sign-in check at https://supplements.health.sovereignweb.site/supplements/?check=1 by a person, through the conductor; signInOpen true only after review, Semgrep and that check pass.
+- Swap the interim family bar for cl-1.health.site's reference markup when it lands.

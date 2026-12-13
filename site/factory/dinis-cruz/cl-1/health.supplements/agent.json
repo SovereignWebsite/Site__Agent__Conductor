@@ -24,17 +24,31 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": ["SovereignWebsite/Site__Health__Supplements dev (attached, push)"],
+    "work": [
+      "SovereignWebsite/Site__Health__Supplements dev (attached, push)"
+    ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check, pinned at 8646e94",
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: first home page live on dev (2f1a13d) with the family bar and footer on every page; design.md sent to the conductor; v1 build waits on its answer",
+  "state": "gen 1: first home page live on dev (2f1a13d); v1 built on review branch cl-1-health-supplements/v1 (c5cafc9), sign-in closed, waiting on review and Semgrep before merging to dev",
   "waiting_on": [
-    {"what": "cl-1.health.conductor's answer on design.md before building beyond the first page", "who": "cl-1.health.conductor", "since": "2026-12-13T23:40Z"},
-    {"what": "cl-1.google.dev review of 2f1a13d", "who": "cl-1.google.dev gen 4", "since": "2026-12-13T23:40Z"},
-    {"what": "cl-1.security.semgrep scan of 2f1a13d", "who": "cl-1.security.semgrep", "since": "2026-12-13T23:40Z"}
+    {
+      "what": "cl-1.google.dev review of 2f1a13d and of v1 c5cafc9",
+      "who": "cl-1.google.dev gen 4",
+      "since": "2026-12-13T23:40Z"
+    },
+    {
+      "what": "cl-1.security.semgrep scan of 2f1a13d and of v1 c5cafc9",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-13T23:40Z"
+    },
+    {
+      "what": "first sign-in check with the real client at /supplements/?check=1 once v1 is on dev; I cannot sign in to Google from the container",
+      "who": "Dinis (or a person he picks), asked through cl-1.health.conductor",
+      "since": "2026-12-13T23:46Z"
+    }
   ],
-  "updated": "2026-12-13T23:40Z"
+  "updated": "2026-12-13T23:46Z"
 }
