@@ -23,12 +23,20 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": [],
+    "work": [
+      "SovereignWebsite/AgileCell__Service__Health dev (charter, cell.json, backlog; key f80e317, seed 45a2238)"
+    ],
     "proposed": "proposal.md: cell repository and one Site__ repository per site, to be created by cl-1.infra on Dinis's yes",
     "read": [
       "SovereignWebsite/AgileCell__Product__Health-Check dev (hand-over, b9fb148 and 5e2a097)",
       "SovereignWebsite/Site__Template__Health-Check dev (the template; kept by cl-1.health.template; reuse at pinned commits)",
       "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev (cell-conductor skill draft v0.1)"
+    ],
+    "cell_sites": [
+      "Site__Health (health.sovereignweb.site)",
+      "Site__Health__MyKneeScore (mykneescore.health.sovereignweb.site)",
+      "Site__Health__Metrics (metrics.health.sovereignweb.site)",
+      "Site__Health__Supplements (supplements.health.sovereignweb.site)"
     ]
   },
   "team": [
@@ -48,18 +56,23 @@
       "brief": "briefs/mykneescore.md"
     }
   ],
-  "state": "gen 1: Dinis decided names, domain, AI use and sign-in (decisions.md, 18:31:26Z); repository and DNS request sent to cl-1.infra",
+  "state": "gen 1: repositories and DNS made by cl-1.infra (IaC b0a7f9f, e37aa59); cell seeded; cl-1.health.mykneescore building",
   "waiting_on": [
     {
-      "what": "repositories and DNS (infra-request.md)",
-      "who": "cl-1.infra, with Dinis's yes in its session",
-      "since": "2026-12-13T18:35Z"
+      "what": "Google Web clients per site (google-clients.md)",
+      "who": "Dinis (console)",
+      "since": "2026-12-13T18:46Z"
     },
     {
-      "what": "start of the first keepers (designer, top-level site keeper); start prompts after the repositories exist",
-      "who": "cl-1.maestro, on Dinis's yes",
-      "since": "2026-12-13T18:35Z"
+      "what": "yes to start cl-1.health.site and cl-1.health.metrics; confirm lifting synthetic-only on Metrics for a person's own data",
+      "who": "Dinis, in this session",
+      "since": "2026-12-13T18:46Z"
+    },
+    {
+      "what": "template options for reuse (question count, label rule, config, store prefix)",
+      "who": "cl-1.health.template",
+      "since": "2026-12-13T18:42Z"
     }
   ],
-  "updated": "2026-12-13T18:37Z"
+  "updated": "2026-12-13T18:52Z"
 }

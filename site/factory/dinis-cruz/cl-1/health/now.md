@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 1)
 
-Updated 2026-12-13 18:37Z.
+Updated 2026-12-13 18:52Z.
 
 - 13:24Z started by cl-1.maestro (start-prompt.md). Read CLAUDE.md, START.md, the cell-conductor skill (draft v0.1), the health-check hand-over (AgileCell__Product__Health-Check b9fb148, 5e2a097).
 - Key published alone: d5954a2 (signing sha256:3beb2984038aa02f). Title 🟢. Told cl-1.maestro.
@@ -10,6 +10,7 @@ Updated 2026-12-13 18:37Z.
 
 - 18:31Z Dinis decided (decisions.md): top-level site 'health' at health.sovereignweb.site, includes Digital Me; supplements.health.sovereignweb.site; light AI via Claude on a clone; one Google sign-in, data per site; OmKneeHealth. Read the newsroom's 8 articles (strategy in decisions.md). 18:35Z request to cl-1.infra (infra-request.md).
 - 18:35Z on Dinis's word (18:33:54Z, event 49799ae3) started cl-1.health.mykneescore@dinis (session_018yvwtLnpnDrRSgQXM3zMgP) to rebuild mykneescore.com with Google sign-in and Drive storage; its owner agrees. Added Site__Health__MyKneeScore and mykneescore.health.sovereignweb.site to the cl-1.infra request.
+- 18:45Z cl-1.infra: all five repositories created (IaC b0a7f9f), DNS for health, supplements, mykneescore, metrics (e37aa59). AgileCell__Service__Health keyed (f80e317) and seeded (45a2238); its check.sh has 95 errors from the seed itself (github.io path prefix), same before my commits; told cl-1.infra.
 
 ## Open
 - cl-1.infra: repositories and DNS. Then start prompts for the first keepers to cl-1.maestro.
