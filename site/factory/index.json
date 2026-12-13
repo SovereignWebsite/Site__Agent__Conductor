@@ -278,6 +278,12 @@
           "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json"
         },
         {
+          "agent": "cl-1.health.supplements@dinis",
+          "account": "cl-1",
+          "project": "Supplements: a record of the supplements a person takes, with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json"
+        },
+        {
           "agent": "cl-3.promptugal.research@dinis",
           "account": "cl-3",
           "project": "PrompTugal design cell, research lane",

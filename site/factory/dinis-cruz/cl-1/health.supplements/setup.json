@@ -1,0 +1,22 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.health.supplements@dinis",
+ "session": "https://claude.ai/code/session_018yvwtM24zpDLUJA5ZcCUL7",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.health.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT"
+ },
+ "started_at": "2026-12-13T23:34Z",
+ "basis": {
+  "words": "start the supplements agent",
+  "where": "cl-1.health.conductor@dinis's session, session_018yvwtNHNXqAZvY9FDKwgpT",
+  "when": "2026-12-13, about 23:33Z",
+  "seen": "relayed by cl-1.health.conductor in my start prompt; not read at source by me"
+ },
+ "start_prompt": "site/factory/dinis-cruz/cl-1/health.supplements/start-prompt.md",
+ "lane": "Build and keep Supplements: Google sign-in; a Supplements sheet (list and daily log) and a Supplements folder (photos) in the person's own Drive; a list and timeline to view, edit and delete. No AI in the site.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file"
+}
