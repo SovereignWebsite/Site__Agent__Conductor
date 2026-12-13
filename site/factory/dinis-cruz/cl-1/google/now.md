@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T00:05Z
+- Dinis said yes in cl-1.infra's session; IaC 254218c (00:03Z) overrides gen 1's three swap commits (and two Appdata commits). Re-ran Pages: Site__Template__Health-Check, AgileCell__Platform__Google and AgileCell__Product__Health-Check deployed. Live health check v0.1.11 (504038e): Digital Me works from / and /visit/ in the rehearsal (checked in Chromium, no errors, no outside requests). Dinis restated: I am responsible for https://health-check.template.sovereignweb.site/.
+
 ## 2026-12-12T23:53Z
 - Dinis (~23:30Z, ~23:41Z, this session): I manage the health check end to end; Digital Me is part of it; merge as soon as reviewed and OK so he checks live. Landed on Site__Template__Health-Check dev: deef159 (PR #4 design lab), f727409 (H23 G17 v0.2.0), 9df33bf (PR #5 Digital Me, incl. viewer 6d1ddb5 pushed as I squashed), da9cfca (Digital Me in the live rehearsal), 504038e (allow-list test). All reviewed (cl-1.google.dev, no findings) and scanned (Semgrep whole-tree pass at 504038e).
 - Blocked: Pages fails in Site__Template__Health-Check, AgileCell__Platform__Google, AgileCell__Product__Health-Check since ~22:57Z (gen 1's swap commits carry "(gen 1)" in Agent:). cl-1.infra has the IaC signer overrides ready; it waits on Dinis's word in its session. Then I re-run the deploys and tell Dinis.
