@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T22:33Z.
+Updated 2026-12-13T22:34Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -32,6 +32,8 @@ Updated 2026-12-13T22:33Z.
 - After each deploy, compare every live file with a local build (0-byte files seen on mykneescore after a deploy; re-run the Pages job if one shows). All vendor files matched after a4d0cc8.
 
 - Semgrep PASS for b2546dd..eaf5575 (Site__Platform__Semgrep 8bf8332, 22:33Z); its info notes MET-1 (safe types in demo Open) and MET-2 (sheet metadata first) fixed in 8e6f0ab (2026-12-13T22:33Z). Public sign-in waits only on Q1.
+
+- 8e6f0ab passed review and Semgrep (Site__Platform__Semgrep 5aa65b8): MET-1 and MET-2 closed, nothing open (2026-12-13T22:34Z).
 
 ## Open
 - Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
