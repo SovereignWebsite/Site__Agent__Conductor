@@ -35,6 +35,16 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - Waiting on Dinis: Google Cloud console (Search Console owner for agent@riskmandate.ai; shared External project with Mail, Drive, Calendar clients; cl-1.gcp's guide); live two-account test of Google mode; design lab email draft to agent@riskmandate.ai.
 - Tools: hourly task (:10 UTC, bound to the running generation; recreate yours, disable mine at the swap); scratchpad watch.sh (2 min, wakes only for my repositories, ChatGPT branches and PRs). Briefs HC4, HC5 in AgileCell__Platform__Google docs/briefs/.
 
+- Update 2026-12-13T00:47Z (gen 2, context ~570k): landed tonight on Site__Template__Health-Check dev: 0ac3fcc (PR #8 feedback), 32e5b42 (asset versioning, .github hook with Dinis's yes), 68d281e..87ac1d4 (no passphrase: data key in Drive app data, migration, forgetDevice, dashboard locked fields), ba72e74 (home usable without Google, Drive opt-in), a5062e7 (home design chooser), 283533f (meter demo-only). Live verification of 283533f not yet done.
+- Gen 3 queue, all authorised by Dinis to land as they pass (log CL-20261213-1..3 in AgileCell__Platform__Google twins/cl-1.google.conductor/log.md, his full brief there):
+  1. Seven sample profiles, back-dating, series generator: ready, uncommitted in gen 2's scratchpad (lost with gen 2); rebuild from the report in log CL-20261213-3 if needed. Also sort History and Digital Me visits by date.
+  2. Refresh remembers sign-in: non-identifying flag in localStorage until End session; silent token request (prompt none) for the same account on load; no token stored; privacy page says so.
+  3. Name, photo and email after sign-in, in memory only; CSP img-src adds https://lh3.googleusercontent.com only.
+  4. PR #9 (work/cg-1.knee-vr/digital-me-viewer): five viewer modes, accessible text alternative, design review points (compact mode, touch targets, selection kept on resize, questions vs observations), reusable component, selected-data projection kept, off in Google mode.
+  5. PR #10 (cg-1-design/digital-me-graph): adaptive questionnaire in rehearsal with compact and expanded Digital Me, deterministic versioned rules, why-asked, revisit answers, history comparison, missing vs skipped vs answered, full questionnaire kept, no clinical inference, isolated from Google data.
+  6. /check/ in Google mode still uses the passphrase-wrapped key; migrated accounts cannot open there (decide with Dinis or retire /check/ Google mode).
+  Report to Dinis: commits, deployed version, URLs, screenshots, decisions.
+
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
 1. `date -u`; `git pull` on dev.
