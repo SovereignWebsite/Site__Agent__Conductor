@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T22:41Z
+- Semgrep PASS 15b4595..7ea6934, MKS-1 closed (Site__Platform__Semgrep, attestation verified at source). cl-1.google.dev PASS to 7ea6934.
+- Client id in: Site__Health__MyKneeScore 07fe0bb, deployed; serve-check 47 files, 0 mismatches. Live test: Drive panel shows after the quiz; Google's pop-up opens for our client (Sovereign Web Platform), no error. Review of 07fe0bb and Semgrep quick check asked.
+- Left for My Knee Score: Dinis's first real sign-in and save on the live site (cl-1.gcp: Sheets API must be on).
+
 ## 2026-12-13T22:36Z
 - Semgrep PASS on Site__Health__MyKneeScore 7477071..15b4595 (Site__Platform__Semgrep 8bf8332), with one low finding, MKS-1: CSP on every page. Fixed in 7ea6934 (inline code moved to files, app.js data-css-* attributes, standard CSP on all pages). Re-check asked of cl-1.security.semgrep, review of cl-1.google.dev.
 - The client id goes in after the MKS-1 re-check passes.

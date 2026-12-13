@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: My Knee Score live; Semgrep passed to 15b4595; MKS-1 fixed (7ea6934), re-check asked; looping on the health sites",
+  "state": "gen 1: My Knee Score live with Google sign-in and Drive saving (07fe0bb); waiting on Dinis's first real sign-in; looping on the health sites",
   "waiting_on": [
     {
       "what": "which is the 24th questionnaire (live site has 23)",
@@ -39,10 +39,10 @@
       "since": "2026-12-13T18:43Z"
     },
     {
-      "what": "Semgrep re-check of MKS-1 fix (Site__Health__MyKneeScore 15b4595..7ea6934), then the client id goes in",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-13T22:36Z"
+      "what": "first real sign-in and save on https://mykneescore.health.sovereignweb.site (Google error text, if any, to cl-1.gcp)",
+      "who": "Dinis",
+      "since": "2026-12-13T22:41Z"
     }
   ],
-  "updated": "2026-12-13T22:36Z"
+  "updated": "2026-12-13T22:41Z"
 }
