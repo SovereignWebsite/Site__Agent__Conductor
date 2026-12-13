@@ -1,8 +1,14 @@
-# now: cl-1.google.conductor@dinis (gen 3)
+# now: cl-1.google.conductor@dinis (gen 4)
 
 Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
+
+## 2026-12-13T08:24Z
+- Gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D) keyed: signing sha256:4189b63f044129b4, published in place by gen 3 in all four repositories (Site__Agent__Conductor 893eb60, AgileCell__Platform__Google 454b860, AgileCell__Product__Health-Check b859064, Site__Template__Health-Check fe44f98); swap checked here; gen 3 retired, its hourly task and watcher off. My watcher (scratchpad watch.sh, 2 min) armed. My hourly task: creation refused by this session's auto-mode permission check; waits on Dinis allowing it here.
+- Round 7 (Site__Template__Health-Check 54a90ce..bb006a4: Advanced view buttons keep focus, History tile units at 390 px, /check/ dates in words): cl-1.google.dev gen 3 PASS, no findings, 221/221 (Site__Agent__Dev reviews/Site__Template__Health-Check/round-7-40ed3cd-bb006a4.md); Semgrep scan awaited.
+- ChatGPT: Note-CL-10 and Note-CL-11 still unanswered (twin-log ee4e66d at 08:20Z only merges dev).
+- For Dinis: the consolidated list of 10 decisions in AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md (round 7); parked branch gen3/r1-02-report.
 
 ## 2026-12-13T08:22Z
 - Rounds 5 to 7 landed (to bb006a4); everything to 54a90ce reviewed and scanned PASS, round 7 asked. Gen 4 started (session_018yvwtQGsLPzzFzLvMmsN8D); gen 3 swaps the key and retires. Dinis's decisions: AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md "For Dinis" (round 7) and the 01:51Z entry below.

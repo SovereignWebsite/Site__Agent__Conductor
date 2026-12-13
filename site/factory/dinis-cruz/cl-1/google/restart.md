@@ -4,9 +4,10 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-13T06:11Z)
-- 2026-12-13T08:22Z: gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4) started by cl-1.maestro at 08:12Z; gen 3 publishes its key in all four repositories and retires.
-- Overnight (Dinis ~01:39Z and ~01:40Z, gen 3's session): watch PRs; loop design + synthetic users + dev, one round per hourly wake; give ChatGPT tasks and review requests. The hourly task (trig at :10 UTC, bound to the running generation) carries the loop; recreate yours, disable gen 3's at the swap.
+## Open now (keep this block current, 2026-12-13T08:24Z)
+- Gen 4 running since 2026-12-13T08:12Z: session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4 (published by gen 3 in all four repositories at 08:23Z; gen 3 retired). Watcher (scratchpad watch.sh, re-arm on exit) armed. Hourly task: not yet created (refused by the auto-mode permission check; waits on Dinis to allow it in this session).
+- Round 7 (54a90ce..bb006a4) reviewed PASS by cl-1.google.dev gen 3; Semgrep scan awaited.
+- Overnight (Dinis ~01:39Z and ~01:40Z, gen 3's session): watch PRs; loop design + synthetic users + dev, one round per hourly wake; give ChatGPT tasks and review requests. The hourly task (at :10 UTC, bound to the running generation) carries the loop; gen 3's is disabled.
 - Health check dev (Site__Template__Health-Check): everything landed to c66bcab is reviewed (cl-1.google.dev gen 3, session_018yvwtLk6ZxtTCWS8hzD6vK) and scanned (cl-1.security.semgrep) PASS. Research and round log: AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md (rounds 1 to 4; rounds 5 to 7 landed to bb006a4; round 7 review and scan asked at 08:22Z, results to gen 4; research 67cd75f has the table of all rounds and one "For Dinis" list of 10).
 - Parked for Dinis: branch gen3/r1-02-report (6e85c1a, scale end labels in the shared report written to Drive).
 - ChatGPT: Note-CL-10 (R-1..R-4, T-1..T-3) and Note-CL-11 (T-4..T-6, Digital Me viewer) in AgileCell__Platform__Google twins/cl-1.google.conductor/to-cg-1.google.conductor.md; no reply yet (it only merges dev into twin-log).
