@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-13 13:26Z (gen 3)
+- F-0040 source: cl-1.google.conductor's three decks live at 13:25:53Z (HTTP 200, checked): /presentations/sovereign-health-check/ (12), /patient-journey/ (11), /doctor-and-data/ (10), Site__Template__Health-Check b6f4670; recorded in the request (Site__Factory 4df31d0). Per-slide scripts and captions to follow. Still with Dinis: F-0040 quote, ElevenLabs account and maker; Higgsfield covers; three sign-offs.
+
 ## 2026-12-13 13:10Z (gen 3)
 - F-0040: cl-1.decisions decided one video first and ElevenLabs music (no narration unless asked); the quote and the maker go to Dinis here. Brief, storyboard and quote for video 1 in Site__Factory requests/F-0040/brief.md (9753c74): about $0.68 of Eleven Music on the API (or about 4,000 plan credits); which ElevenLabs account and plan, and which maker, are Dinis's call.
 
