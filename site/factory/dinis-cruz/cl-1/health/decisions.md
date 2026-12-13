@@ -86,3 +86,14 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 - The health sites go live now. People may put their own real health data in, kept in their own area of their own Google Drive. The synthetic-only rule is lifted on the live sites for that use; repositories, tests and demos stay fictional.
 - Phase one has no sharing with a doctor (no doctor link, no shared report). A security review comes before any sharing.
 - Started on this word: cl-1.health.site@dinis (Site__Health) and cl-1.health.metrics@dinis (Site__Health__Metrics).
+
+## 13 Dec 2026, about 19:11Z (this session): family, template link, answers
+
+> Great. So now that we have all these websites, it's also very important that there's a continuity between them, and they kind of all link together, and there's a nice way to navigate across all of them, right? They're part of the same family, and basically also, I want to continue to do some more work on the template, and also we should link to the template in there, right? Because especially maybe on the about or something like that, I need to be able to find the template, or maybe say based on the template, because I want to make sure that the template site is also, that's what I feel I want to do some changes before the health one becomes the top level. Well, it is a top level, but I want to keep improving and innovating on because the template one I can add the doctor, where not, and here we can't. So what's the session with the template? And waiting. Oh yeah, I need to. Okay, I'll create the Google sign-ins, the color code. Use what's there already. And yes, risk mandate AI is the address. No, the health side needs to be now super professional. In a way, the health side needs to now be super tight, right? In terms of going to market. We want to go to market this in the next couple of days. So it needs to be super professional, super effective, super light, just focusing on capturing that information and then linking to the other sides for needs and metrics, etc. Right? Yeah.
+
+- Family: one navigation bar and footer across all the health sites, linking to the template ("based on the template"): AgileCell__Service__Health family.md (03ed58f).
+- The template stays the place to innovate (doctor sharing and the like); the family sites do not carry it yet.
+- Dinis creates the Google sign-ins.
+- My Knee Score colours: use what is there (the live site's colours).
+- RiskMandate: https://riskmandate.ai/.
+- Site__Health: no doctor article or presentation; super professional, light and tight for go-to-market within days, focused on capturing the person's information and linking to the other sites.
