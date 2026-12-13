@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T19:29Z
+- Pinned template 53bd0dd on the review branch (Site__Health 7a29a74; reviewed PASS and Semgrep-attested): live saves labelled "Check-up", label rule lifted; the rehearsal keeps its synthetic label. admin/questions/ (new, an admin tool saying test data only) left out. Visit and Google pages get this site's titles and descriptions. All checks pass.
+- Next pin: 7d249d9 once attested (the /google/ sharing and fictional copy). Google mode then waits only on Dinis's client id. Dev still waits on the push permission in this session.
 ## 2026-12-13T19:20Z
 - Pinned template c369718 on the review branch (Site__Health 92fd7f9): reviewed PASS and Semgrep-attested (Site__Platform__Semgrep c3d5916); it contains 9ffd155. Config adds visitLabel 'Check-up' and labelRule null, read from 53bd0dd on (reviewed PASS, scan pending). Meter removal confirmed by the conductor.
 ## 2026-12-13T19:19Z

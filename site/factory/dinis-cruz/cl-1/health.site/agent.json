@@ -25,24 +25,19 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label at 92fd7f9 (template c369718)"
+      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label at 7a29a74 (template 53bd0dd)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; pinned at c369718: reviewed PASS, Semgrep c3d5916)",
+      "SovereignWebsite/Site__Template__Health-Check (public; pinned at 53bd0dd: reviewed PASS, Semgrep-attested)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: tight site built (Site__Health 92fd7f9 on branch cl-1-health-site/white-label, all checks pass); blocked on the dev push, which this session's permission check refused (the go-ahead came relayed, not in this session)",
+  "state": "gen 1: tight site built (Site__Health 7a29a74 on branch cl-1-health-site/white-label, all checks pass); blocked on the dev push, which this session's permission check refused (the go-ahead came relayed, not in this session)",
   "waiting_on": [
     {
-      "what": "permission in this session to push Site__Health dev (fast-forward to 92fd7f9): the session's permission check refused it as a live deploy on a relayed instruction; Dinis's words 'Everybody here should be pushing to dev' (health.mykneescore decisions.md ~19:10Z) were not said in this session",
+      "what": "permission in this session to push Site__Health dev (fast-forward to 7a29a74): the session's permission check refused it as a live deploy on a relayed instruction; Dinis's words 'Everybody here should be pushing to dev' (health.mykneescore decisions.md ~19:10Z) were not said in this session",
       "who": "Dinis, in this session (session_018yvwtLcShUd1RyeR1Ch5ut): approve the push or add a permission rule",
       "since": "2026-12-13T19:15Z"
-    },
-    {
-      "what": "Google Web client id for https://health.sovereignweb.site (until then the client id is empty and Google mode reports 'not configured')",
-      "who": "Dinis (console steps in ../health/google-clients.md), through cl-1.health.conductor",
-      "since": "2026-12-13T18:48Z"
     },
     {
       "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
@@ -50,16 +45,16 @@
       "since": "2026-12-13T19:13Z"
     },
     {
-      "what": "template: with sharing false, visit.mjs login() still shows 'choose what to share' and 'Use fictional answers only' (lines 543, 556 at 9ffd155) on /google/",
-      "who": "cl-1.health.template, through cl-1.health.conductor",
-      "since": "2026-12-13T19:19Z"
+      "what": "review and Semgrep of template 7d249d9 (/google/ sharing and fictional-answers copy follow config) and 8b2e00f, then the pin",
+      "who": "cl-1.google.dev, cl-1.security.semgrep, via cl-1.health.template",
+      "since": "2026-12-13T19:29Z"
     },
     {
-      "what": "Semgrep attestation of template 53bd0dd (visitLabel, labelRule; reviewed PASS, Site__Agent__Dev 79ee33b), then the pin; with Dinis's client id that unblocks Google mode",
-      "who": "cl-1.security.semgrep via cl-1.health.template",
-      "since": "2026-12-13T19:20Z"
+      "what": "Google Web client id for https://health.sovereignweb.site: the last thing before Google mode",
+      "who": "Dinis",
+      "since": "2026-12-13T18:48Z"
     }
   ],
-  "updated": "2026-12-13T19:20Z",
+  "updated": "2026-12-13T19:29Z",
   "title": "🔴 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
