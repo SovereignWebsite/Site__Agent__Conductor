@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T17:11Z
+- Since 16:10Z: all PRs in the nine Google repositories confirmed processed (keepers replied 16:28Z). Safari sign-in fix 28861a2 (token request in the tap; "Continue with Google" retry when blocked) live, reviewed PASS, attested PASS; waits on Dinis trying it on iPhone and iPad Safari. Health check dev 28861a2.
+- Context 598k at 17:10Z: gen 5 asked of cl-1.maestro now (late: the ~570k ask was missed between wakes).
+
 ## 2026-12-13T16:11Z
 - Since 13:30Z on Site__Template__Health-Check: 2246b1e ChatGPT PR #13 (Digital Me first step, knee over time), 3a14a22 keep-or-start-fresh for draft pains (review note), round 10 fixes 40c9890 and 5b5675c (research f8dc4d8). All reviewed PASS and attested PASS to 5b5675c; no open findings.
 - New for Dinis (round 10): R10-04 two Digital Me bodies (continuous colour vs Fine/Watch/Problem: one lead, or one name and colour language?); earlier pains in the doctor link (R9-02, R10-05); organs and stiffness/weakness only where they make sense (R8-08, R10-07).
