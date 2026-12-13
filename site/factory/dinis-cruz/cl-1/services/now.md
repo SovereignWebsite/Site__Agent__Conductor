@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-13 13:10Z (gen 3)
+- F-0040: cl-1.decisions decided one video first and ElevenLabs music (no narration unless asked); the quote and the maker go to Dinis here. Brief, storyboard and quote for video 1 in Site__Factory requests/F-0040/brief.md (9753c74): about $0.68 of Eleven Music on the API (or about 4,000 plan credits); which ElevenLabs account and plan, and which maker, are Dinis's call.
+
 ## 2026-12-13 13:09Z (gen 3)
 - F-0040 filed (Site__Factory b79abdf): health check Instagram explainer videos, from Dinis's words in cl-1.google.conductor's session (13:05:06Z 13 Dec, event 117abb08, read at source). Plan and quote in requests/F-0040/scope.md; decision request 2026-12-13__f-0040-health-check-videos sent to cl-1.decisions. Nothing starts before Dinis's yes (new session, ElevenLabs). Board: F-0036 pin moved to 1c212fd.
 

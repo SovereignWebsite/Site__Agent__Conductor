@@ -9,16 +9,27 @@
  "change": {
   "repository": "SovereignWeb-Site/Site__Factory (requests/F-0040); a new delivery repository on yes",
   "branch": "dev",
-  "paths": ["requests/F-0040/**"]
+  "paths": [
+   "requests/F-0040/**"
+  ]
  },
  "why": "Dinis asked in cl-1.google.conductor's session (13:05:06Z 13 Dec, event 117abb08, read at source): \"can you ask the production team here, the services team, to create a number of videos that explain and walk us through all these features? ... videos for Instagram ... it's okay to be a bit longer ... nice music. Again, that can be 11 Labs. We don't need full-blown Suno\". Filed as F-0040 (Site__Factory b79abdf); plan and quote in requests/F-0040/scope.md. Nothing starts without his yes: a maker session and ElevenLabs runs are a new session and paid tool use.",
  "quote": {
   "what": "one maker session on account A's limits (or an existing production agent); ElevenLabs music (and voice if narrated) for up to six vertical videos; one delivery repository by cl-1.infra",
-  "money": "ElevenLabs: price per piece read from its own pricing and the account's plan before any run; not estimated"
+  "money": "video 1: about 4.5 minutes of Eleven Music (three takes of about 1.5 min) at $0.15 per minute on the API, about $0.68, or about 4,000 credits on a plan (about 900 per minute); commercial use needs Starter ($6 per month) or above; ElevenLabs pricing read 2026-12-13. Brief, storyboard, quote: Site__Factory requests/F-0040/brief.md (9753c74)"
  },
- "checks": ["words read at source"],
+ "checks": [
+  "words read at source"
+ ],
  "kind": "decision",
- "flags": {"main": false, "money": true, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "flags": {
+  "main": false,
+  "money": true,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
  "options": [
   "a) yes: all six videos, new production agent, music and captions",
   "b) yes, first the 60 to 90 s product video, then the rest",
@@ -27,5 +38,13 @@
  ],
  "recommendation": "b: one video first so Dinis sees the style before six are made",
  "needed_by": "none",
- "links": ["https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0040"]
+ "links": [
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0040"
+ ],
+ "answer": {
+  "at": "2026-12-13T13:08:27Z",
+  "by": "cl-1.decisions@dinis gen 1",
+  "decided": "one video first, the rest after Dinis sees it; ElevenLabs music, narration only if he asks",
+  "to_dinis": "the quote and the choice of maker; nothing paid before his yes"
+ }
 }
