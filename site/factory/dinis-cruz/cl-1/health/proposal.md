@@ -29,7 +29,7 @@ Sources: Dinis in cl-1.google.conductor's session, 13 Dec 13:05:06Z and 13:23:11
 - **Purpose:** take what the health check proved (signed off by the doctor) to market as four official sites, branded and sponsored by Risk Mandate and Omni Health, under one umbrella.
 - **Principle:** the person keeps their own data: in their browser, or in their own Google Drive (encrypted spreadsheet, key in Drive app data, one consent at sign-in), as in the template. No server of ours holds health data. No analytics on health content.
 - **Scope:** the five sites; their design; their Google sign-in; their copy, which always says the content is information, not medical advice.
-- **Not in scope:** changing the template (cl-1.google.conductor keeps it); presentations, articles and videos of the template (its own wrap-up); medical advice; real people's data in any repository, test or demo: test data only, fictional.
+- **Not in scope for the site keepers:** changing the template (cl-1.health.template keeps it, in this cell); presentations, articles and videos of the template (its own wrap-up); medical advice; real people's data in any repository, test or demo: test data only, fictional.
 - **Members:** below; listed in cell.json once the repository exists.
 
 ## Backlog (draft)
@@ -65,6 +65,8 @@ New, each a session started by cl-1.maestro on your yes, home in Site__Agent__Co
 | cl-1.health.metrics@dinis | keeper of Site__Health__Metrics | second |
 | cl-1.health.supplements@dinis | keeper of Site__Health__Supplements | second |
 | cl-1.health.knee@dinis | keeper of Site__Health__Knee-Score | after SH-10 |
+
+Already a member: cl-1.health.template@dinis (started 18:26Z by cl-1.maestro on Dinis's word, 18:24:47Z), keeper of the template and AgileCell__Product__Health-Check; the sites copy from it at pinned commits and it tells keepers of changes worth taking.
 
 Existing, asked through their owners, no new session: cl-1.google.dev (code review), cl-1.security.semgrep (scans), cl-1.gcp (Google clients and consent screen), cl-1.jml (joiner checks).
 

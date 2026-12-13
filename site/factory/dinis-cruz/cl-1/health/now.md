@@ -6,6 +6,8 @@ Updated 2026-12-13 13:40Z.
 - Key published alone: d5954a2 (signing sha256:3beb2984038aa02f). Title 🟢. Told cl-1.maestro.
 - Area set up; first proposal for Dinis: proposal.md (names, five repositories, charter, backlog, agents).
 
+- 18:27Z: cl-1.maestro relays Dinis (18:24:47Z, event de95715e): the template moves to a dedicated agent in an agile team; cl-1.health.template@dinis started as a member of this cell. role.md, agent.json team, proposal.md and restart.md updated.
+
 ## Open
 - Dinis: proposal.md; the domain (not used until he confirms); three product questions in proposal.md.
 - mykneescore.com: not in cl-1.maestro's records either; it has asked Dinis (13:28Z).

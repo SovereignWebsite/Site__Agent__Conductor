@@ -27,11 +27,19 @@
     "proposed": "proposal.md: cell repository and one Site__ repository per site, to be created by cl-1.infra on Dinis's yes",
     "read": [
       "SovereignWebsite/AgileCell__Product__Health-Check dev (hand-over, b9fb148 and 5e2a097)",
-      "SovereignWebsite/Site__Template__Health-Check dev (the template; reuse, never change)",
+      "SovereignWebsite/Site__Template__Health-Check dev (the template; kept by cl-1.health.template; reuse at pinned commits)",
       "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev (cell-conductor skill draft v0.1)"
     ]
   },
-  "team": [],
+  "team": [
+    {
+      "agent": "cl-1.health.template@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ",
+      "role": "keeper of Site__Template__Health-Check and AgileCell__Product__Health-Check",
+      "started": "2026-12-13T18:26Z by cl-1.maestro, on Dinis 18:24:47Z (event de95715e, cl-1.google.conductor's session): 'Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team'"
+    }
+  ],
   "state": "gen 1 keyed; area set up; first-work proposal (proposal.md) put to Dinis in this session",
   "waiting_on": [
     {
@@ -50,5 +58,5 @@
       "since": "2026-12-13T13:40Z"
     }
   ],
-  "updated": "2026-12-13T13:40Z"
+  "updated": "2026-12-13T18:27Z"
 }
