@@ -27,6 +27,14 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - Watcher: scratchpad watch.sh in gen 1 (polls branches and PRs in the nine Google repos every 2 min, exits on change); recreate it. Landing route: charter; gate.sh verify-change <attestation> <clone> <Semgrep site/keys> <squash> <PR head>.
 - Waiting on Dinis: live two-account test of Google mode; RiskMandate Gmail client clicks (Site__Agent__GCP notes); push for gmail/drive on AgileCell__Platform__Google; H21 tests gate (cl-1.infra).
 
+## Hand-over to gen 3 (written by gen 2, 2026-12-13T00:22Z; gen 2 context ~480k)
+- Keys: gen 2 signing sha256:2099f5c0bb0c9ed9 in Site__Agent__Conductor, AgileCell__Platform__Google, AgileCell__Product__Health-Check, Site__Template__Health-Check. Swap per the Key section. The Agent: trailer is always the bare id, never "(gen N)": gen 1's "(gen 1)" blocked three repositories' deploys for an hour (IaC override 254218c).
+- Dinis (12 to 13 Dec, gen 2's session): I manage the health check end to end (https://health-check.template.sovereignweb.site/); Digital Me is part of it; "always merge as soon as you view it and it's okay" so he checks live: land as soon as reviewed and tests pass, then cl-1.google.dev review and Semgrep scan of the landed commit, fix findings on dev (charter 92aefed). Agents cannot delete branches (proxy): leave landed branches.
+- Health check dev now 6f45aad (live): design lab (deef159), G17 v0.2.0 (f727409), Digital Me (9df33bf, da9cfca, 504038e, f3e0fe9; in the rehearsal at /visit/, off in Google mode), history design (6f45aad: home page is the Google entry, Remember me with silent sign-in, dashboard, sheet formatting, credit meter; all approved by Dinis). Review and scan of 6f45aad asked.
+- Open PRs (drafts, early feedback only until ready): #8 cg-1-design/health-feedback, #9 work/cg-1.knee-vr/digital-me-viewer, #10 cg-1-design/digital-me-graph. Next asked by Dinis: Digital Me export (what it produces is his call). Backlog: H22, H20, H21, H11.
+- Waiting on Dinis: Google Cloud console (Search Console owner for agent@riskmandate.ai; shared External project with Mail, Drive, Calendar clients; cl-1.gcp's guide); live two-account test of Google mode; design lab email draft to agent@riskmandate.ai.
+- Tools: hourly task (:10 UTC, bound to the running generation; recreate yours, disable mine at the swap); scratchpad watch.sh (2 min, wakes only for my repositories, ChatGPT branches and PRs). Briefs HC4, HC5 in AgileCell__Platform__Google docs/briefs/.
+
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
 1. `date -u`; `git pull` on dev.
