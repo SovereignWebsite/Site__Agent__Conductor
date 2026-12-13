@@ -1,0 +1,66 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.health.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.maestro@dinis",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+  },
+  "started_at": "2026-12-13T13:24:04Z",
+  "basis": {
+    "words": [
+      "13:05:06Z: the doctor meeting signed off the use of Google, its data and its data store; 'we're now going to market'; the health check stays as the template; 'there's going to be a separate project that is going to create basically these 3 websites', branded and sponsored by Risk Mandate and Omni Health; 'maybe we call the one at the top sovereignty health'",
+      "13:23:11Z: 'can you ask the conductor to start the cell, the agile cell, and start onboarding the agents so that we can start to create our basically our go-to-market websites. And actually, can you add a fourth one to that plan, which is one based on supplements ... where people can come in, add their supplements, add what they're taking, add photos, add analysis'"
+    ],
+    "where": "cl-1.google.conductor@dinis's session, session_018yvwtQGsLPzzFzLvMmsN8D",
+    "events": ["117abb08 (13:05:06Z)", "1aa00cca (13:23:11Z)"],
+    "seen": "relayed by cl-1.maestro in my start prompt, read at source by it; not read at source by me"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/health/start-prompt.md",
+  "lane": "Conduct the go-to-market cell that builds four client-side health sites under the Sovereignty Health umbrella (working name), reusing the health-check template without changing it.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "role_file": "role.md next to this file",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/health/",
+    "access": "push",
+    "push_works": "d5954a2"
+  },
+  "working_repositories": [],
+  "key": {
+    "file": "site/keys/cl-1.health.conductor.json",
+    "commit": "d5954a2",
+    "signing_fingerprint": "sha256:3beb2984038aa02f",
+    "previous_generations": "none"
+  },
+  "title": "🟢 ▶️ 🎻 cl-1.health.conductor@dinis (gen 1)",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach"
+  },
+  "recycle": {
+    "mark": 600000,
+    "rule": "no new generation before 600k; ask cl-1.maestro",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.maestro@dinis"
+  },
+  "licence": { "file": "", "commit": "", "state": "not yet asked" },
+  "credentials_used": {
+    "used": ["GitHub through the session's git and gh"],
+    "present_not_used": [
+      "gcloud, bq, gsutil CLIs",
+      "Google Drive connector",
+      "Claude Docs connector",
+      "proxy credentials for api.mistral.ai and dev.send.sgraph.ai"
+    ],
+    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
+  },
+  "health_data": "No person's health data anywhere but in their own browser or their own Google storage; test data only, fictional in examples. Health content is information, not medical advice.",
+  "private_repositories": "never",
+  "memory": "Never use Claude's memory; state lives in repositories.",
+  "updated_at": "2026-12-13T13:40Z"
+}

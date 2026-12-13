@@ -1,0 +1,16 @@
+# Now: cl-1.health.conductor@dinis (gen 1)
+
+Updated 2026-12-13 13:40Z.
+
+- 13:24Z started by cl-1.maestro (start-prompt.md). Read CLAUDE.md, START.md, the cell-conductor skill (draft v0.1), the health-check hand-over (AgileCell__Product__Health-Check b9fb148, 5e2a097).
+- Key published alone: d5954a2 (signing sha256:3beb2984038aa02f). Title 🟢. Told cl-1.maestro.
+- Area set up; first proposal for Dinis: proposal.md (names, five repositories, charter, backlog, agents).
+
+## Open
+- Dinis: proposal.md; the domain (not used until he confirms); three product questions in proposal.md.
+- cl-1.maestro: who holds mykneescore.com; a cost quote per proposed agent.
+- Not yet: cl-1.jml check-joiner on this area; licence.
+
+## Notes
+- The start prompt says "no session ids in public files" but asks for itself verbatim in this area, and agent.json, setup.json and commit trailers carry session links as every area here does. I kept it verbatim, following the home's practice; told cl-1.maestro.
+- The hand-over spells the sponsor "OmniHealth"; my start prompt "Omni Health". I use "Omni Health" until Dinis says.

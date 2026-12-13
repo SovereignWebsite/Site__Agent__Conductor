@@ -254,6 +254,12 @@
           "path": "/factory/dinis-cruz/cl-1/google/agent.json"
         },
         {
+          "agent": "cl-1.health.conductor@dinis",
+          "account": "cl-1",
+          "project": "Sovereignty Health go-to-market cell (working name): four client-side health sites (conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health/agent.json"
+        },
+        {
           "agent": "cl-3.promptugal.research@dinis",
           "account": "cl-3",
           "project": "PrompTugal design cell, research lane",

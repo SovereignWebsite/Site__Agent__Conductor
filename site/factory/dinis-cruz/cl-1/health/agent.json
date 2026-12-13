@@ -1,0 +1,54 @@
+{
+  "agent": "cl-1.health.conductor@dinis",
+  "name": "cl-1.health.conductor",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "Sovereignty Health go-to-market cell (working name): four client-side health sites (Digital Me, Knee score, Health metrics, Supplements), sponsored by Risk Mandate and Omni Health",
+  "role": "Conductor of the Sovereignty Health go-to-market cell (role.md)",
+  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+  "started": "2026-12-13T13:24Z",
+  "started_by": {
+    "agent": "cl-1.maestro@dinis",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+    "basis": "Dinis in cl-1.google.conductor's session, 13 Dec 13:05:06Z (event 117abb08) and 13:23:11Z (event 1aa00cca), read at source by cl-1.maestro (setup.json)"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.maestro@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.health.conductor.json",
+    "commit": "d5954a2",
+    "signing_fingerprint": "sha256:3beb2984038aa02f",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": [],
+    "proposed": "proposal.md: cell repository and one Site__ repository per site, to be created by cl-1.infra on Dinis's yes",
+    "read": [
+      "SovereignWebsite/AgileCell__Product__Health-Check dev (hand-over, b9fb148 and 5e2a097)",
+      "SovereignWebsite/Site__Template__Health-Check dev (the template; reuse, never change)",
+      "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev (cell-conductor skill draft v0.1)"
+    ]
+  },
+  "team": [],
+  "state": "gen 1 keyed; area set up; first-work proposal (proposal.md) put to Dinis in this session",
+  "waiting_on": [
+    {
+      "what": "domain: health.sovereignweb.site or other (he said 'health.sovereignty.web.site' by speech); not used until he confirms",
+      "who": "Dinis",
+      "since": "2026-12-13T13:12Z"
+    },
+    {
+      "what": "yes or changes to the cell name, the five repository names, the charter and the agents to onboard (proposal.md)",
+      "who": "Dinis, in this session",
+      "since": "2026-12-13T13:40Z"
+    },
+    {
+      "what": "which account and agent holds mykneescore.com (asked cl-1.maestro)",
+      "who": "cl-1.maestro",
+      "since": "2026-12-13T13:40Z"
+    }
+  ],
+  "updated": "2026-12-13T13:40Z"
+}
