@@ -109,3 +109,13 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 > Sorry, on the security, the semgrep should not attach. It should clone, right? Because you shouldn't be making changes to that site unless he does. Actually, if he does need to attach to add some security metrics, no, even then you shouldn't. You should be sending a PR. I guess he probably needs to attach. Okay, if he needs to, yes, but ideally he should be using a GitHub clone and then send his recommendations directly to the respective agents, because or else that site is going to end up connecting to a large number of repos.
 
 - cl-1.security.semgrep scans the health sites from a plain git clone, makes no changes there, and sends findings straight to each keeper. An attach only if truly needed. Relayed to it at 19:13Z.
+
+## 13 Dec 2026, about 23:25Z (cl-1.maestro's session, relayed by it at 23:28Z)
+
+> Yes to different google sign ins (which I though we had already done)
+
+> Yes they can use review branches , which when ready merged to dev
+
+- Google: one Web client per site, already done (Dinis created four at ~19:30Z; Site__Agent__GCP 4e7b09a).
+- Keepers may use review branches (never main, never deployed), merged to dev when ready.
+- G17 may keep the sign-in token in tab storage, encrypted to a key pair made and kept in that browser (cl-1.google.dev builds it).
