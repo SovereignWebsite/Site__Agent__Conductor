@@ -69,3 +69,11 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 
 - My Knee Score: links, questions and branding exactly as the live site (as he told cl-1.health.mykneescore at 18:41:54Z).
 - Site__Health (health.sovereignweb.site): a white label of Site__Template__Health-Check. Keep the current experiment with the multiple designs. Reuse as much of the template's JavaScript, CSS and content as possible, with a thin layer of changes on top, so his changes to the health check flow into the health site.
+
+## 13 Dec 2026, about 18:47Z (this session): Health metrics
+
+> The metrics one should be a complete separate website and complete separate section here that we do. And the idea there is to start capturing metrics from the user, allowing the user to upload their own data and allow the user to start managing their own data. So I'm going to upload my own videos, I'm going to upload my back information, I'm going to upload stuff. So basically it's more like a health data repository for now. And then we'll look at ways to make that kind of more interesting. But the idea there is to start capturing the user metrics in terms of health and information.
+
+- Site__Health__Metrics is its own website: a personal health data repository. The person uploads their own files (videos, reports, notes) and manages them, all in their own Google Drive. Making it "more interesting" comes later.
+- Address proposed, following the pattern: metrics.health.sovereignweb.site (added to the cl-1.infra request).
+- Open: Dinis will upload his own data. The template's synthetic-only rule is his to lift; for this site I read his words as lifting it for his own data in his own Drive. To confirm.

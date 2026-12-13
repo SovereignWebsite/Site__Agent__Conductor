@@ -23,6 +23,7 @@ Not now: a separate Digital Me repository (Dinis: Digital Me is part of the heal
 | health.sovereignweb.site | Site__Health |
 | supplements.health.sovereignweb.site | Site__Health__Supplements |
 | mykneescore.health.sovereignweb.site | Site__Health__MyKneeScore |
+| metrics.health.sovereignweb.site | Site__Health__Metrics (added about 18:47Z: Dinis made it a complete separate website) |
 
 The domain was given by speech ("health.summit", earlier "health.sovereignty.web.site"); I read it as health.sovereignweb.site following "supplements.health. Sovereign website" and the existing pattern. Dinis wrote the names out in full at 18:33:54Z ("mykneescore.health.sovereignweb.site", "supplements.health.sovereignweb.site"), which settles the spelling. Previously: please confirm the spelling with Dinis in your session before applying. No DNS name for Metrics yet (Dinis named none).
 
