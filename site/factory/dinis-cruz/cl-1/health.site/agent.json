@@ -25,19 +25,24 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label: 7a29a74 (template 53bd0dd, no client id) then ef2f32d (client id health-hub)"
+      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label: 7a29a74 (no client id) then ef2f32d, 45be65b (template 7d249d9, sign-in on)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; pinned at 53bd0dd: reviewed PASS, Semgrep-attested)",
+      "SovereignWebsite/Site__Template__Health-Check (public; pinned at 7d249d9: reviewed PASS, Semgrep ac7dec8)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: tight site built (Site__Health 7a29a74 on branch cl-1-health-site/white-label, all checks pass); blocked on the dev push, which this session's permission check refused (the go-ahead came relayed, not in this session)",
+  "state": "gen 1: review branch at 45be65b (template 7d249d9, client id, sign-in first); dev waits on the push permission in this session and Semgrep on Site__Health",
   "waiting_on": [
     {
-      "what": "permission in this session to push Site__Health dev (fast-forward to 7a29a74): the session's permission check refused it as a live deploy on a relayed instruction; Dinis's words 'Everybody here should be pushing to dev' (health.mykneescore decisions.md ~19:10Z) were not said in this session",
+      "what": "permission in this session to push Site__Health dev (fast-forward to 7a29a74 or 45be65b): the session's permission check refused it as a live deploy on a relayed instruction; Dinis's words 'Everybody here should be pushing to dev' (health.mykneescore decisions.md ~19:10Z) were not said in this session",
       "who": "Dinis, in this session (session_018yvwtLcShUd1RyeR1Ch5ut): approve the push or add a permission rule",
       "since": "2026-12-13T19:15Z"
+    },
+    {
+      "what": "Semgrep scan of Site__Health 71b7234..45be65b (asked directly, by public clone)",
+      "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
+      "since": "2026-12-13T19:45Z"
     },
     {
       "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
@@ -45,16 +50,11 @@
       "since": "2026-12-13T19:13Z"
     },
     {
-      "what": "review and Semgrep of template 7d249d9 (/google/ sharing and fictional-answers copy follow config) and 8b2e00f, then the pin",
-      "who": "cl-1.google.dev, cl-1.security.semgrep, via cl-1.health.template",
-      "since": "2026-12-13T19:29Z"
-    },
-    {
       "what": "first real Google sign-in on https://health.sovereignweb.site (needs dev live with ef2f32d, and a person to sign in); result to cl-1.gcp and cl-1.health.conductor",
       "who": "after the dev push, 7d249d9 pin and Semgrep",
       "since": "2026-12-13T19:31Z"
     }
   ],
-  "updated": "2026-12-13T19:31Z",
+  "updated": "2026-12-13T19:45Z",
   "title": "🔴 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
