@@ -72,7 +72,7 @@
       "brief": "briefs/metrics.md"
     }
   ],
-  "state": "gen 1: repositories and DNS made by cl-1.infra (IaC b0a7f9f, e37aa59); cell seeded; cl-1.health.mykneescore building",
+  "state": "gen 1: five repositories; four keepers working; Site__Health white label reviewed (bf4d8ba, 9bdf2ba pass), awaiting scans; My Knee Score ready, awaiting Dinis's colour answer; Metrics building",
   "waiting_on": [
     {
       "what": "Google Web clients per site (google-clients.md)",
@@ -80,10 +80,24 @@
       "since": "2026-12-13T18:46Z"
     },
     {
-      "what": "template options for reuse (question count, label rule, config, store prefix)",
+      "what": "My Knee Score colour contrast; RiskMandate's web address; doctor article and presentation on Site__Health in phase one",
+      "who": "Dinis",
+      "since": "2026-12-13T19:00Z"
+    },
+    {
+      "what": "template visitLabel and labelRule options for live saves",
       "who": "cl-1.health.template",
-      "since": "2026-12-13T18:42Z"
+      "since": "2026-12-13T19:00Z"
+    },
+    {
+      "what": "Semgrep on Site__Health bf4d8ba, 9bdf2ba, 49512b3 and template 43c1a09..9ffd155; review of 49512b3",
+      "who": "cl-1.security.semgrep, cl-1.google.dev gen 4",
+      "since": "2026-12-13T19:02Z"
     }
   ],
-  "updated": "2026-12-13T18:50Z"
+  "updated": "2026-12-13T19:03Z",
+  "reviewers": {
+    "code": "cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ, from 19:01Z)",
+    "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
+  }
 }
