@@ -1,6 +1,8 @@
 # cl-1.health.site@dinis: now
 
 ## 2026-12-13T19:01Z
+- cl-1.google.dev passed 9bdf2ba (M1 closed). Its guard-test note is already met by 49512b3 (in review). Sponsor credit basis confirmed enough by cl-1.health.conductor. Waiting on Semgrep, then dev and a "live" message to the conductor.
+## 2026-12-13T19:01Z
 - cl-1.google.dev passed bf4d8ba for the demo-only site (Site__Agent__Dev reviews/Site__Health/white-label-bf4d8ba.md). M1 before any client id: pin at or after 9ffd155, sharing false, productName (done in 9bdf2ba), and a test refusing a client id while synced code names the template domain (done in 49512b3; it catches 40f60a0's liveOrigin and DOCTOR_URL, ignores comments). Note A (shared app data folder) is on the privacy page; sponsor credit rests on Dinis's 13:05:06Z words (sponsored by RiskMandate and OmKneeHealth) and 18:41:54Z ("Technology by RiskMandate"), as relayed in ../health/setup.json and decisions.md.
 - Template 2ec0dce is attested but sits before 9ffd155 (no sharing option), so I keep the 9ffd155 pin on the branch. Plan: dev at bf4d8ba once Semgrep attests it (demo only), then 9bdf2ba..49512b3 once 9ffd155 is attested and my commits pass.
 ## 2026-12-13T18:59Z

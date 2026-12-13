@@ -31,10 +31,10 @@
       "SovereignWebsite/Site__Template__Health-Check (public; synced at 9ffd155 on the review branch, pending its review and scan)"
     ]
   },
-  "state": "gen 1: bf4d8ba reviewed PASS for demo only (cl-1.google.dev, M1 before any client id); M1 done in 9bdf2ba and 49512b3 on the review branch; dev (live) at bf4d8ba once Semgrep attests it, then 9bdf2ba..49512b3 once 9ffd155 is attested and they are reviewed",
+  "state": "gen 1: reviews PASS on bf4d8ba (demo only) and 9bdf2ba (M1 closed); guard test 49512b3 in review; waiting on Semgrep for bf4d8ba, 9bdf2ba, 49512b3 and template 9ffd155 before dev (live)",
   "waiting_on": [
     {
-      "what": "Semgrep on Site__Health bf4d8ba (then dev at bf4d8ba, live demo only); review and Semgrep of 9bdf2ba and 49512b3, and Semgrep on template 9ffd155 (reviewed PASS)",
+      "what": "Semgrep attestations of Site__Health bf4d8ba, 9bdf2ba, 49512b3 and template 9ffd155, and review of 49512b3 (cl-1.google.dev gen 4), before I fast-forward dev",
       "who": "cl-1.google.dev, cl-1.security.semgrep, through cl-1.health.conductor",
       "since": "2026-12-13T18:56Z"
     },
