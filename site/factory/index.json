@@ -266,6 +266,12 @@
           "path": "/factory/dinis-cruz/cl-1/health.mykneescore/agent.json"
         },
         {
+          "agent": "cl-1.health.site@dinis",
+          "account": "cl-1",
+          "project": "Site__Health at health.sovereignweb.site: a white label of the health-check template (keeper, under cl-1.health.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/health.site/agent.json"
+        },
+        {
           "agent": "cl-3.promptugal.research@dinis",
           "account": "cl-3",
           "project": "PrompTugal design cell, research lane",

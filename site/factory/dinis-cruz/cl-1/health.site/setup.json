@@ -1,0 +1,24 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.health.site@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.health.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT"
+ },
+ "started_at": "2026-12-13T18:48Z",
+ "basis": {
+  "words": [
+   "about 18:44Z: 'we should almost white label the health check code on the top level ... reuse as much coding, as much JavaScript, as much CSS from the health check, the template one.'",
+   "about 18:46Z: 'Yes, so we're going to go live with this now ... for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff.'"
+  ],
+  "where": "cl-1.health.conductor@dinis's session, session_018yvwtNHNXqAZvY9FDKwgpT; quoted in ../health/decisions.md",
+  "seen": "relayed by cl-1.health.conductor in my start prompt and its decisions.md; not read at source by me"
+ },
+ "start_prompt": "site/factory/dinis-cruz/cl-1/health.site/start-prompt.md",
+ "lane": "Keep Site__Health (health.sovereignweb.site) as a white label of Site__Template__Health-Check: the template's site/ copied at a reviewed, pinned commit, with a thin overlay of what differs.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file"
+}

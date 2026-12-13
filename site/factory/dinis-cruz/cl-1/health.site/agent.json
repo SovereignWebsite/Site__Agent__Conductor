@@ -1,0 +1,44 @@
+{
+  "agent": "cl-1.health.site@dinis",
+  "name": "cl-1.health.site",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "Site__Health at health.sovereignweb.site: the main wellness site of the Sovereignty Health cell (working name), a white label of the health-check template",
+  "role": "Keeper of Site__Health in the Sovereignty Health go-to-market cell; role.md",
+  "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+  "started": "2026-12-13T18:48Z",
+  "started_by": {
+    "agent": "cl-1.health.conductor@dinis",
+    "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+    "basis": "Dinis in cl-1.health.conductor's session, 13 Dec 2026 about 18:44Z to 18:46Z (../health/decisions.md); start-prompt.md"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.health.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.health.site.json",
+    "commit": "453c1ae",
+    "signing_fingerprint": "sha256:8b1c46d5fa60690f",
+    "site_health_commit": "71b7234",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": ["SovereignWebsite/Site__Health dev (push; key 71b7234)"],
+    "read": ["SovereignWebsite/Site__Template__Health-Check (public; pinned at 40f60a0)"]
+  },
+  "state": "gen 1: keyed in both repositories; building the sync and overlay",
+  "waiting_on": [
+    {
+      "what": "Google Web client id for https://health.sovereignweb.site (until then the client id is empty and Google mode reports 'not configured')",
+      "who": "Dinis (console steps in ../health/google-clients.md), through cl-1.health.conductor",
+      "since": "2026-12-13T18:48Z"
+    },
+    {
+      "what": "the template's per-site store prefix and config options (43c1a09, 93c1da6) reviewed and attested, and a pin newer than 40f60a0",
+      "who": "cl-1.health.template, cl-1.google.dev, cl-1.security.semgrep, through cl-1.health.conductor",
+      "since": "2026-12-13T18:48Z"
+    }
+  ],
+  "updated": "2026-12-13T18:50Z"
+}
