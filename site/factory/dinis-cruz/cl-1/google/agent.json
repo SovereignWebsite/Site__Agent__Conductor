@@ -73,7 +73,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 4 running: keyed (swap verified 08:24Z); watcher armed; hourly task not yet created (needs Dinis to allow it in this session); round 7 reviewed and scanned PASS",
+  "state": "gen 4 running: keyed, hourly task (:10 UTC) and watcher armed; round 7 reviewed and scanned PASS",
   "waiting_on": [
     {
       "what": "live two-account test of the health check's Google mode",
@@ -101,17 +101,12 @@
       "since": "2026-12-13T00:47Z"
     },
     {
-      "what": "allow gen 4's hourly scheduled task (creation refused by this session's auto-mode permission check)",
-      "who": "Dinis, in this session",
-      "since": "2026-12-13T08:14Z"
-    },
-    {
       "what": "10 product decisions (AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md, round 7 'For Dinis'); branch gen3/r1-02-report",
       "who": "Dinis",
       "since": "2026-12-13T08:22Z"
     }
   ],
-  "updated": "2026-12-13T08:30Z",
+  "updated": "2026-12-13T09:48Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
@@ -133,5 +128,5 @@
       "retired": "2026-12-13T08:24Z, key moved to site/keys/retired/cl-1.google.conductor-gen3.json"
     }
   ],
-  "scheduled_task": "hourly at :10 UTC, bound to this session: to be created once allowed (gen 3's disabled at the swap)"
+  "scheduled_task": "hourly at :10 UTC, bound to this session, created 2026-12-13T09:48Z with Dinis's permission in this session (gen 3's disabled at the swap)"
 }

@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T09:48Z
+- Dinis allowed my hourly task in this session; created (:10 UTC, bound to this session, first wake 10:10Z). Watcher re-armed; 09:21Z change was ChatGPT merging dev into twin-log only.
+
 ## 2026-12-13T08:30Z
 - Round 7 scanned PASS by cl-1.security.semgrep (Site__Platform__Semgrep 209af35, attestation verified); every range on Site__Template__Health-Check dev from b496f09 to bb006a4 is now reviewed and attested. Open findings: HCPR-2 (mine, privacy wording on the Drive share), H16 and HC9-2 (cl-1.infra), PR2-1 (cl-1.google.dev).
 
