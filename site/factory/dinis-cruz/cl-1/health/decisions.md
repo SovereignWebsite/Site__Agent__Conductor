@@ -78,7 +78,7 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 - Address proposed, following the pattern: metrics.health.sovereignweb.site (added to the cl-1.infra request).
 - Open: Dinis will upload his own data. The template's synthetic-only rule is his to lift; for this site I read his words as lifting it for his own data in his own Drive. To confirm.
 
-## 13 Dec 2026, about 18:48Z (this session): go live with real data in people's own Drive
+## 13 Dec 2026, about 18:46Z (this session): go live with real data in people's own Drive
 
 > Yes, so we're going to go live with this now. So we really need to start taking into account that users are going to publish their own health data here, which is again okay because it goes into their own area and in Google Drive. And again, for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff. But for now, this is just going to market with somebody's ability to basically to capture their own data.
 
