@@ -8,13 +8,13 @@ Sources: Dinis in cl-1.google.conductor's session, 13 Dec 13:05:06Z and 13:23:11
 
 ## (a) Name, sites and repositories
 
-**Cell:** Sovereignty Health (working name, Dinis's). Cell repository: `SovereignWebsite/AgileCell__Product__Sovereignty-Health` (charter, backlog, cell.json, briefs, research, review log).
+**Cell:** Sovereignty Health (working name, Dinis's). Cell repository: `SovereignWebsite/AgileCell__Service__Health` (charter, backlog, cell.json, briefs, research, review log).
 
 **Sites:** five Site__ repositories, one per site, each with its own keeper, deploy, review trail and scan trail:
 
 | Repository | Site | What it is |
 |---|---|---|
-| `Site__Health__Sovereignty-Health` | the one at the top | the principle (your data, your browser, your Google storage), the four sites, the sponsors, "information, not medical advice" |
+| `Site__Health` | the one at the top | the principle (your data, your browser, your Google storage), the four sites, the sponsors, "information, not medical advice" |
 | `Site__Health__Digital-Me` | Digital Me | the body map and feedback loop from the template |
 | `Site__Health__Knee-Score` | Knee score | with Omni Health, connected to mykneescore.com (holder not yet known; see below) |
 | `Site__Health__Metrics` | Health metrics | blood reports and other data points, client-side store |
@@ -62,7 +62,7 @@ New, each a session started by cl-1.maestro on your yes, home in Site__Agent__Co
 
 | Agent | Job | Start |
 |---|---|---|
-| cl-1.health.design@dinis | brand, shared design, umbrella site (Site__Health__Sovereignty-Health) | first |
+| cl-1.health.design@dinis | brand, shared design, umbrella site (Site__Health) | first |
 | cl-1.health.digital-me@dinis | keeper of Site__Health__Digital-Me | first |
 | cl-1.health.metrics@dinis | keeper of Site__Health__Metrics | second |
 | cl-1.health.supplements@dinis | keeper of Site__Health__Supplements | second |

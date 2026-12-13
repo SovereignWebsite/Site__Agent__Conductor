@@ -41,3 +41,14 @@ What bears on this cell:
 - Start a keeper now, in this cell: cl-1.health.mykneescore@dinis (brief: briefs/mykneescore.md), started by me on his word "start an agent here".
 - My Knee Score rebuilt exactly as mykneescore.com, with Google sign-in and data in the person's Google Drive; its owner agrees we use all of it.
 - Domains, written out by Dinis: mykneescore.health.sovereignweb.site (repository Site__Health__MyKneeScore) and supplements.health.sovereignweb.site.
+
+## 13 Dec 2026, about 18:36Z (this session), repository names
+
+> AgileCell__Product__Health
+> Site__Health
+> This are better names for the repos
+> Also isn't this a service?
+> AgileCell__Service__Health
+
+- Top-level site: `Site__Health` at health.sovereignweb.site (as cl-1.infra also proposed).
+- Cell repository: `AgileCell__Service__Health`. My answer to his question: yes, a service. It runs for people over time (a free record, follow-ups, a club, sponsors), as AgileCell__Service__Web-Archive does, rather than one product; and `AgileCell__Product__Health` would sit confusingly beside AgileCell__Product__Health-Check (the template).
