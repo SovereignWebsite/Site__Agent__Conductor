@@ -40,8 +40,8 @@
       "since": "2026-12-13T19:15Z"
     },
     {
-      "what": "Semgrep scan of Site__Health 71b7234..45be65b (asked directly, by public clone)",
-      "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)",
+      "what": "Semgrep scan of Site__Health 71b7234..45be65b: received 19:46Z, but cl-1.security.semgrep's permission check blocks both attach and plain clone of the Health repositories; no sign-in on dev until it passes",
+      "who": "Dinis, in cl-1.security.semgrep's session (session_018yvwtM77ch1gVzgod24u6X)",
       "since": "2026-12-13T19:45Z"
     },
     {

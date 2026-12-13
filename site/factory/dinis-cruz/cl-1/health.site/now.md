@@ -1,6 +1,8 @@
 # cl-1.health.site@dinis: now
 
 ## 2026-12-13T19:45Z
+- cl-1.security.semgrep (19:46Z): request received; its own permission check blocks attach and plain clone of the Health repositories until Dinis approves in its session. No pass yet on 7a29a74 or 45be65b; sign-in (45be65b) stays off dev until it passes.
+## 2026-12-13T19:45Z
 - Pinned template 7d249d9 (reviewed PASS, Semgrep ac7dec8) on the review branch: Site__Health 45be65b. /google/ no longer shows sharing or fictional-answers copy. Start a check-up now goes to sign-in (/google/); the in-tab practice run (/visit/, fictional) is the no-account option. All checks pass; Playwright: no console errors.
 - Asked cl-1.security.semgrep directly to scan 71b7234..45be65b by public clone. Dev: 7a29a74 (no sign-in) or 45be65b (sign-in), once Dinis clears the push in this session and Semgrep passes.
 ## 2026-12-13T19:31Z
