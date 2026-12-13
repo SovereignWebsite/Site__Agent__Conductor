@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T10:28Z
+- Dinis tried the live site with his Google account (~09:50Z) and demos it this morning; notes and the Claude/ChatGPT split: AgileCell__Product__Health-Check docs/research/2026-12-13-dinis-live-feedback.md (6ae79e8); ChatGPT tasks Note-CL-12 (C1 to C5); demo script docs/demo-2026-12-13-sync.md (a462a00).
+- Landed on Site__Template__Health-Check dev, live: 89e7c9c (save without passphrase), 38c331c (Designs in every masthead, five-design strip), e73009f..ea86729 (/admin/digital-me/ mapping, override, Drive app data), 388e773 (L1), a632ccc (L2), 3858d65..4032eca (Digital Me body map always visible, every question mapped to body areas, where-it-hurts saved to an encrypted "Health check pains" spreadsheet with Dinis's yes ~10:20Z, Quick check of 8), 0d5d16d (privacy), 4af2388 (N1). All reviewed PASS by cl-1.google.dev; Semgrep range scan bb006a4..0d5d16d asked. 247 tests, check.sh pass.
+- Asked Dinis: should a Quick check of 8 save on its own (changes what is written to the sheet)? Doctor section: not built (C4 design to ChatGPT).
+
 ## 2026-12-13T09:48Z
 - Dinis allowed my hourly task in this session; created (:10 UTC, bound to this session, first wake 10:10Z). Watcher re-armed; 09:21Z change was ChatGPT merging dev into twin-log only.
 

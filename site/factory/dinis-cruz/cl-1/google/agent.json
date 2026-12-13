@@ -73,7 +73,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 4 running: keyed, hourly task (:10 UTC) and watcher armed; round 7 reviewed and scanned PASS",
+  "state": "gen 4 running: Dinis's morning demo work landed and live (health check 4af2388); reviews PASS, Semgrep scan asked",
   "waiting_on": [
     {
       "what": "live two-account test of the health check's Google mode",
@@ -104,9 +104,14 @@
       "what": "10 product decisions (AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md, round 7 'For Dinis'); branch gen3/r1-02-report",
       "who": "Dinis",
       "since": "2026-12-13T08:22Z"
+    },
+    {
+      "what": "Quick check of 8 saves on its own (sheet write rule)",
+      "who": "Dinis",
+      "since": "2026-12-13T10:28Z"
     }
   ],
-  "updated": "2026-12-13T09:48Z",
+  "updated": "2026-12-13T10:28Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
