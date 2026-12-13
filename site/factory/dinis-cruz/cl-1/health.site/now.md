@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T19:20Z
+- Pinned template c369718 on the review branch (Site__Health 92fd7f9): reviewed PASS and Semgrep-attested (Site__Platform__Semgrep c3d5916); it contains 9ffd155. Config adds visitLabel 'Check-up' and labelRule null, read from 53bd0dd on (reviewed PASS, scan pending). Meter removal confirmed by the conductor.
 ## 2026-12-13T19:19Z
 - Blocked (🔴): the fast-forward of Site__Health dev was refused by this session's permission check (a live deploy on an instruction relayed from another session). Dinis's words are on record in health.mykneescore's decisions.md (~19:10Z) but were not said here. Not worked around; cleared by Dinis in this session.
 - Built on the review branch, Site__Health ba3be2e (all checks pass; Playwright: no console errors; phone width fits): capture-first home and short how-it-works as overlay pages; demo/, check/, admin/digital-me/, terms/ left out with their links; masthead Start a check-up, How it works, Privacy; no simulated credit meter; designs in the footer only; the template's test-data footnote replaced. Semgrep scans by clone (decisions.md 19:13Z).
