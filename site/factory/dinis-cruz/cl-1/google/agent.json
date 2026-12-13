@@ -24,11 +24,10 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/AgileCell__Platform__Google dev (charter, map, backlog, twins/, briefs, status page)",
-      "SovereignWebsite/AgileCell__Product__Health-Check dev",
-      "SovereignWebsite/Site__Template__Health-Check dev (live https://health-check.template.sovereignweb.site/)"
+      "SovereignWebsite/AgileCell__Platform__Google dev (charter, map, backlog, twins/, briefs, status page)"
     ],
-    "read": "SovereignWebsite/Site__Agent__GCP dev (cl-1.gcp's notes)"
+    "read": "SovereignWebsite/Site__Agent__GCP dev (cl-1.gcp's notes)",
+    "handed_over": "AgileCell__Product__Health-Check and Site__Template__Health-Check to cl-1.health.template@dinis (session_018yvwtMSUwP2sEEbWeiifEJ), 2026-12-13T18:35Z, Dinis 18:24Z; my key stays published there for support commits"
   },
   "team": [
     {
@@ -72,13 +71,8 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 5 keyed and running; hourly task live; health check dev 5b7e61e live, all reviewed and attested; no open PRs",
+  "state": "gen 5 running; Google platform cell; health check handed to cl-1.health.template (round 11 landed 2ec0dce, review and scan asked)",
   "waiting_on": [
-    {
-      "what": "dedicated health-check agile team (names, sessions) to hand the health check app to",
-      "who": "cl-1.maestro, on Dinis's yes",
-      "since": "2026-12-13T18:25Z"
-    },
     {
       "what": "live two-account test of the health check's Google mode",
       "who": "Dinis",
@@ -115,7 +109,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T18:25Z",
+  "updated": "2026-12-13T18:36Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
@@ -143,6 +137,6 @@
       "retired": "2026-12-13T17:13Z, key moved to site/keys/retired/cl-1.google.conductor-gen4.json"
     }
   ],
-  "scheduled_task": "hourly at :10 UTC, bound to this session, created 2026-12-13T17:19Z with Dinis's permission in this session (gen 4's disabled at the swap 17:13Z). Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)",
+  "scheduled_task": "hourly at :10 UTC, bound to this session (Google platform cell since 18:36Z), created 2026-12-13T17:19Z with Dinis's permission. Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)",
   "recycle": "no new generation sooner than two days after the current one started (gen 5: not before 2026-12-15T17:11Z); compact in between (Dinis, 2026-12-13 ~17:20Z, this session)"
 }

@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T18:36Z
+- Health check handed over to cl-1.health.template@dinis gen 1 (session_018yvwtMSUwP2sEEbWeiifEJ), started by cl-1.maestro 18:26Z in the Sovereignty Health cell: its key published (Site__Template__Health-Check 54d47f2, AgileCell__Product__Health-Check dd06f13); round 11 landed and live (3135232, d06cc76, 2ec0dce; 305/305, check.sh pass; research d9c966f), review (cl-1.google.dev) and scan (Semgrep) asked with verdicts to both of us; keeper role moved in the charter (6cd2d57, times fixed cea2a75); Note-CL-15 to ChatGPT (AgileCell__Platform__Google 28f08e9, log CL-20261213-18); hourly task cut to the Google platform.
+- Round 11 for Dinis: R11-04 version bar links too small on /start/ at 390 (written by .github/ci/build.mjs); R10-04, R10-05, R10-07 still open. These and the earlier list are cl-1.health.template's now.
+- Noted: a bare node --test also runs tools/upgrade-test.mjs, which fails in a shallow clone (needs f727409^); the suite is node --test tests/*.test.mjs (305/305).
+
 ## 2026-12-13T18:25Z
 - Dinis ~18:24Z, this session: "Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team, can you coordinate with the maestro on that Since we already have proven that the Google Auth and workflows works,". Sent cl-1.maestro a proposal: a dedicated health-check team (conductor/keeper, dev, ux), placed in cl-1.health's cell or its own (product call for Dinis); I hand over keeper role, keys in both repositories, ChatGPT routing and open items once it is keyed; I keep the Google platform and support auth questions. Round 11 lands before hand-over.
 
