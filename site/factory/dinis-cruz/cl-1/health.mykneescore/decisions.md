@@ -11,3 +11,10 @@ Read as, answering map.md section 6:
 - Q3: same branding; "Technology by RiskMandate" at the bottom of every page.
 - The difference: everything runs on Google sign-in and Google Drive.
 - Google client: he asks whether a new one is needed (answer in now.md 2026-12-13T18:43Z).
+
+## 2026-12-13 ~19:10Z, in this session
+
+> Yes, push for dev. Everybody here should be pushing to dev. That's fine.
+
+- Answering my question (push the build to dev with the colour-contrast check still failing, or wait): push to dev. Site__Health__MyKneeScore dev at c5c6601; review and scan asked.
+- The colour question (darken the original's gold and grey labels, or keep exact) is still open.

@@ -1,5 +1,11 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T19:11Z
+- Site__Health__MyKneeScore dev at c5c6601 (Dinis: "push for dev"): the exact copy, privacy.html, mks-drive.mjs, template closure at c369718 (cl-1.google.dev PASS; Semgrep pending), config with sharing off, 5 tests pass.
+- Review asked of cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ), scan of cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), copying cl-1.health.conductor.
+- Safari brief (AgileCell__Platform__Google cf41f50): mks-drive.mjs follows it; device test waits on the client id.
+- Open: colour contrast (Dinis); client id (Dinis, sovereign-web-platform); Drive saving for the advanced questionnaires.
+
 ## 2026-12-13T18:53Z
 - Site__Health__MyKneeScore attached (push) and signed: key commit 7477071 on dev.
 - Dinis (cl-1.health.conductor's decisions.md 3dc1c55, ~18:48Z): go live with real data in people's own Drive; no doctor sharing in phase one; privacy page. Synthetic-only label rule off on the live site; repositories, tests and demos stay fictional.

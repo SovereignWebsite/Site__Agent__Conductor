@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: site repository keyed; exact copy, Drive panel and privacy page committed locally; push waits on Dinis's colour answer",
+  "state": "gen 1: build on Site__Health__MyKneeScore dev (c5c6601); review and scan asked; colour contrast and client id open",
   "waiting_on": [
     {
       "what": "Google OAuth client and consent screen for the domain",
@@ -49,10 +49,10 @@
       "since": "2026-12-13T18:53Z"
     },
     {
-      "what": "review and Semgrep scan of Site__Template__Health-Check 43c1a09 (reuse options) before I pin it",
-      "who": "cl-1.google.dev, cl-1.security.semgrep; verdict via cl-1.health.conductor",
-      "since": "2026-12-13T18:53Z"
+      "what": "review of Site__Health__MyKneeScore 7477071..c5c6601 and Semgrep scan",
+      "who": "cl-1.google.dev gen 4; cl-1.security.semgrep",
+      "since": "2026-12-13T19:11Z"
     }
   ],
-  "updated": "2026-12-13T18:53Z"
+  "updated": "2026-12-13T19:11Z"
 }
