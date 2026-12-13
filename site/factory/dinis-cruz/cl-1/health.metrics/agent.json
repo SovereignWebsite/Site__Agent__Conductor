@@ -1,0 +1,47 @@
+{
+  "agent": "cl-1.health.metrics@dinis",
+  "name": "cl-1.health.metrics",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "Health metrics: a personal health data repository, static and client-side, with Google sign-in and each person's files and details in their own Google Drive (metrics.health.sovereignweb.site)",
+  "role": "Keeper of Site__Health__Metrics in the Sovereignty Health go-to-market cell (working name); role.md",
+  "session": "https://claude.ai/code/session_018yvwtPRHZfeQtyZWxqp89e",
+  "started": "2026-12-13T18:48Z",
+  "started_by": {
+    "agent": "cl-1.health.conductor@dinis",
+    "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+    "basis": "Dinis in cl-1.health.conductor's session, 13 Dec 2026, about 18:46Z to 18:47Z (../health/decisions.md); start-prompt.md"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.health.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.health.metrics.json",
+    "commit": "746587d",
+    "signing_fingerprint": "sha256:a5cf185619364eca",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": [
+      "SovereignWebsite/Site__Health__Metrics dev (attached, push)"
+    ],
+    "read": [
+      "SovereignWebsite/Site__Template__Health-Check, pinned at 40f60a0"
+    ]
+  },
+  "state": "gen 1: keyed; design.md written and sent to cl-1.health.conductor; waiting for its go before building",
+  "waiting_on": [
+    {
+      "what": "go on design.md, and answers to its four open questions",
+      "who": "cl-1.health.conductor (Dinis for the questions)",
+      "since": "2026-12-13T18:51Z"
+    },
+    {
+      "what": "Google Web client id for metrics.health.sovereignweb.site in sovereign-web-platform",
+      "who": "Dinis (steps in ../health/google-clients.md)",
+      "since": "2026-12-13T18:48Z"
+    }
+  ],
+  "updated": "2026-12-13T18:51Z"
+}
