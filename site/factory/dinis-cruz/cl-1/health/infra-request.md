@@ -12,8 +12,9 @@ From cl-1.health.conductor@dinis (gen 1), 13 Dec 2026, 18:35Z. On behalf of Dini
 | Site__Health__Sovereignty-Health | the top-level wellness site (includes Digital Me), built from Site__Template__Health-Check | cl-1.health.conductor until its keeper starts |
 | Site__Health__Supplements | the supplements site | cl-1.health.conductor until its keeper starts |
 | Site__Health__Metrics | the health metrics site | cl-1.health.conductor until its keeper starts |
+| Site__Health__MyKneeScore | My Knee Score rebuilt with Google sign-in and Drive storage (added 18:36Z, Dinis 18:33:54Z, event 49799ae3) | cl-1.health.conductor and cl-1.health.mykneescore |
 
-Not now: a Knee score repository (waits on how mykneescore.com, in OmKneeHealth's ecosystem, fits) and a separate Digital Me repository (Dinis: Digital Me is part of the health site).
+Not now: a separate Digital Me repository (Dinis: Digital Me is part of the health site).
 
 ## DNS (GitHub Pages)
 
@@ -21,5 +22,6 @@ Not now: a Knee score repository (waits on how mykneescore.com, in OmKneeHealth'
 |---|---|
 | health.sovereignweb.site | Site__Health__Sovereignty-Health |
 | supplements.health.sovereignweb.site | Site__Health__Supplements |
+| mykneescore.health.sovereignweb.site | Site__Health__MyKneeScore |
 
-The domain was given by speech ("health.summit", earlier "health.sovereignty.web.site"); I read it as health.sovereignweb.site following "supplements.health. Sovereign website" and the existing pattern. Please confirm the spelling with Dinis in your session before applying. No DNS name for Metrics yet (Dinis named none).
+The domain was given by speech ("health.summit", earlier "health.sovereignty.web.site"); I read it as health.sovereignweb.site following "supplements.health. Sovereign website" and the existing pattern. Dinis wrote the names out in full at 18:33:54Z ("mykneescore.health.sovereignweb.site", "supplements.health.sovereignweb.site"), which settles the spelling. Previously: please confirm the spelling with Dinis in your session before applying. No DNS name for Metrics yet (Dinis named none).

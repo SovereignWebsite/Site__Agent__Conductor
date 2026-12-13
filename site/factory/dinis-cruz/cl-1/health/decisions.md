@@ -31,3 +31,13 @@ What bears on this cell:
 - Data pattern: Google sign-in, data in the person's own Drive, no backend, static site; scopes openid, email, profile, drive.appdata, drive.file.
 - My Knee Score: mykneescore.com today offers ten questions and a score out of 100; the planned version adds the Knee VR 3D knee and a daily record via Digital Me. It is in OmKneeHealth's ecosystem (its site links to mykneescore.com).
 - Agents draft and track; a person sends every message. "It is not medical advice."
+
+## 13 Dec 2026, 18:33:54Z (event 49799ae3, this session)
+
+> Can you also start an agent here to create a version of this My Niche score, which is literally should look exactly like this website, which by the way it's owned by [its owner], so we can use it all of it. And basically we need to do the exact same thing, but with the data stored in Google Drive and with the Google login. https://mykneescore.com And this should go on the domain and repo mykneescore.health.sovereignweb.site With the supplements going on supplements.health.sovereignweb.site
+
+(The owner's name is left out here: a private person, named by Dinis in session only.)
+
+- Start a keeper now, in this cell: cl-1.health.mykneescore@dinis (brief: briefs/mykneescore.md), started by me on his word "start an agent here".
+- My Knee Score rebuilt exactly as mykneescore.com, with Google sign-in and data in the person's Google Drive; its owner agrees we use all of it.
+- Domains, written out by Dinis: mykneescore.health.sovereignweb.site (repository Site__Health__MyKneeScore) and supplements.health.sovereignweb.site.
