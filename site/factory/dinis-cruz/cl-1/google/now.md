@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T11:11Z
+- Since 10:27Z, landed and live on Site__Template__Health-Check: 71ffacc Admin in navigation, 1b41483 Quick check adapts to marked pain (demo step 4), e39a30a /doctor/ view (step 6), 095514b one Google consent at sign-in (Dinis ~10:44Z), fde59ef Remove older checks (Dinis ~10:46Z), bb07413 ChatGPT PR #12 (+#11) squash, f084a62 doctor link consent wording (review M1), 3933b8a privacy (HC24-1). cl-1.google.dev PASS to fde59ef; Semgrep attested to e39a30a, rest asked.
+- Wake 11:10Z: context 371k; no open PRs; round 8 (personas on the demo flow) running. Backlog: per-row key id (Semgrep HC22-1), Quick check of 8 saving alone (Dinis), doctor view reading the Drive file after sign-in (revocation).
+
 ## 2026-12-13T10:28Z
 - Dinis tried the live site with his Google account (~09:50Z) and demos it this morning; notes and the Claude/ChatGPT split: AgileCell__Product__Health-Check docs/research/2026-12-13-dinis-live-feedback.md (6ae79e8); ChatGPT tasks Note-CL-12 (C1 to C5); demo script docs/demo-2026-12-13-sync.md (a462a00).
 - Landed on Site__Template__Health-Check dev, live: 89e7c9c (save without passphrase), 38c331c (Designs in every masthead, five-design strip), e73009f..ea86729 (/admin/digital-me/ mapping, override, Drive app data), 388e773 (L1), a632ccc (L2), 3858d65..4032eca (Digital Me body map always visible, every question mapped to body areas, where-it-hurts saved to an encrypted "Health check pains" spreadsheet with Dinis's yes ~10:20Z, Quick check of 8), 0d5d16d (privacy), 4af2388 (N1). All reviewed PASS by cl-1.google.dev; Semgrep range scan bb006a4..0d5d16d asked. 247 tests, check.sh pass.
