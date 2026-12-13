@@ -42,6 +42,11 @@
       "what": "Q1 run with the real client: a person signs in at https://metrics.health.sovereignweb.site/records/?q1=1 (desktop and iPhone or iPad Safari) and sends me the report text; I cannot sign in to Google from the container",
       "who": "Dinis (or a person he picks), asked through cl-1.health.conductor",
       "since": "2026-12-13T19:33Z"
+    },
+    {
+      "what": "cl-1.health.site's reference family bar markup in Site__Health, to replace my interim bar (assets/family.css)",
+      "who": "cl-1.health.site",
+      "since": "2026-12-13T19:12Z"
     }
   ],
   "updated": "2026-12-13T22:14Z"
