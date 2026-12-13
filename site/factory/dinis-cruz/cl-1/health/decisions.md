@@ -58,3 +58,7 @@ What bears on this cell:
 > Yes perfect
 
 Confirms AgileCell__Service__Health and Site__Health and the full request in infra-request.md.
+
+## 13 Dec 2026, 18:41:54Z (event 9ac18872, in cl-1.health.mykneescore's session; recorded there in decisions.md, 0fdb15d)
+
+As relayed by cl-1.health.mykneescore: keep every link and everything exactly as the live site; a link at the top to health.sovereignweb.site; rebuild every questionnaire; "Technology by RiskMandate" at the bottom; everything on Google and Drive. Replaces my 18:39Z steer on links and names. A new Google Web client for the health sites, asked of cl-1.gcp.
