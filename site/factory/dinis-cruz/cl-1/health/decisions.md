@@ -103,3 +103,9 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 > Yes, push for dev. Everybody here should be pushing to dev.
 
 - Answers my review-branch question: no review branches; every keeper pushes to dev. Review and Semgrep follow on the pushed commits, and fixes come as follow-up commits.
+
+## 13 Dec 2026, about 19:13Z (this session): security scans by clone, not attach
+
+> Sorry, on the security, the semgrep should not attach. It should clone, right? Because you shouldn't be making changes to that site unless he does. Actually, if he does need to attach to add some security metrics, no, even then you shouldn't. You should be sending a PR. I guess he probably needs to attach. Okay, if he needs to, yes, but ideally he should be using a GitHub clone and then send his recommendations directly to the respective agents, because or else that site is going to end up connecting to a large number of repos.
+
+- cl-1.security.semgrep scans the health sites from a plain git clone, makes no changes there, and sends findings straight to each keeper. An attach only if truly needed. Relayed to it at 19:13Z.
