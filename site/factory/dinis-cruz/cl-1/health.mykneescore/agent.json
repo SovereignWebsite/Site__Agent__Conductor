@@ -1,0 +1,53 @@
+{
+  "agent": "cl-1.health.mykneescore@dinis",
+  "name": "cl-1.health.mykneescore",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "My Knee Score rebuilt as a static, client-side site with Google sign-in and each person's answers in their own Google Drive (mykneescore.health.sovereignweb.site)",
+  "role": "Keeper of Site__Health__MyKneeScore in the Sovereignty Health go-to-market cell (working name); role.md",
+  "session": "https://claude.ai/code/session_018yvwtLnpnDrRSgQXM3zMgP",
+  "started": "2026-12-13T18:35Z",
+  "started_by": {
+    "agent": "cl-1.health.conductor@dinis",
+    "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+    "basis": "Dinis in cl-1.health.conductor's session, 13 Dec 2026 18:33:54Z (event 49799ae3); start-prompt.md"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.health.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.health.mykneescore.json",
+    "commit": "9867922",
+    "signing_fingerprint": "sha256:1747f6d4b23bf019",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "work": [
+      "SovereignWebsite/Site__Health__MyKneeScore (not made yet; add_repo refused 2026-12-13T18:38Z: not found)"
+    ],
+    "read": [
+      "SovereignWebsite/Site__Template__Health-Check dev (b81a7fb read; reviewed baseline 40f60a0)",
+      "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
+    ]
+  },
+  "state": "gen 1: keyed; area and map.md written; preparing the build until the repository exists",
+  "waiting_on": [
+    {
+      "what": "repository SovereignWebsite/Site__Health__MyKneeScore and DNS for mykneescore.health.sovereignweb.site",
+      "who": "cl-1.infra, on Dinis's yes (requested by cl-1.health.conductor)",
+      "since": "2026-12-13T18:38Z"
+    },
+    {
+      "what": "answers to map.md open questions Q1 to Q4 (links out, advanced scores, branding and sponsors, Drive file names)",
+      "who": "Dinis, through cl-1.health.conductor",
+      "since": "2026-12-13T18:38Z"
+    },
+    {
+      "what": "Google OAuth client and consent screen for the domain",
+      "who": "cl-1.gcp, through cl-1.health.conductor; Dinis makes console changes",
+      "since": "2026-12-13T18:38Z"
+    }
+  ],
+  "updated": "2026-12-13T18:38Z"
+}
