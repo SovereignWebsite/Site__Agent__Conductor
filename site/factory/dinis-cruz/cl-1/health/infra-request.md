@@ -25,3 +25,7 @@ Not now: a separate Digital Me repository (Dinis: Digital Me is part of the heal
 | mykneescore.health.sovereignweb.site | Site__Health__MyKneeScore |
 
 The domain was given by speech ("health.summit", earlier "health.sovereignty.web.site"); I read it as health.sovereignweb.site following "supplements.health. Sovereign website" and the existing pattern. Dinis wrote the names out in full at 18:33:54Z ("mykneescore.health.sovereignweb.site", "supplements.health.sovereignweb.site"), which settles the spelling. Previously: please confirm the spelling with Dinis in your session before applying. No DNS name for Metrics yet (Dinis named none).
+
+## cl-1.infra's naming point (18:34Z)
+
+IaC names a site from its address: the site at health.sovereignweb.site would be `Site__Health` (the health group's own root, as Site__Agents is for agents); `Site__Health__Sovereignty-Health` would sit at sovereignty-health.health.sovereignweb.site. Put to Dinis by cl-1.infra in its session; my recommendation: `Site__Health` at health.sovereignweb.site. Metrics and the cell repository get github.io addresses until Dinis names a domain.
