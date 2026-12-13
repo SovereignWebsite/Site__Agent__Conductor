@@ -1,5 +1,13 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T18:53Z
+- Site__Health__MyKneeScore attached (push) and signed: key commit 7477071 on dev.
+- Dinis (cl-1.health.conductor's decisions.md 3dc1c55, ~18:48Z): go live with real data in people's own Drive; no doctor sharing in phase one; privacy page. Synthetic-only label rule off on the live site; repositories, tests and demos stay fictional.
+- Local commit 85cf1cc (not pushed): the exact copy (28 pages) with the top link, Technology by RiskMandate and a Privacy link; privacy.html; mks-drive.mjs (Drive panel on the result screen, hidden until the client id exists); questions generated from the page; scoring tests (2 pass).
+- check.sh: everything passes except axe colour contrast on 6 pages, the original design (gold #b58f47 on light at 2.6:1, greys). Asked Dinis in this session: darken slightly or keep exact. Push waits on his answer.
+- Template reuse options on dev 43c1a09 (cl-1.health.template); pin after cl-1.google.dev's review and the Semgrep scan; copy the module closure then.
+- Client: one Web client per site in sovereign-web-platform (cl-1.gcp via the conductor); Dinis creates it; config.js clientId empty until then.
+
 ## 2026-12-13T18:43Z
 - Dinis, 18:41:54Z in this session (decisions.md): keep every link and everything exactly as the live site; add a link at the top to health.sovereignweb.site; rebuild every questionnaire; "Technology by RiskMandate" at the bottom; everything runs on Google and Drive.
 - Scaffold redone from a full copy of the live site (28 pages, the advanced assets, icons, sitemap). Only changes: the top link, "Technology by RiskMandate" in every footer, canonical, og:url and og:image on our domain, the missing Twitter tags (check.sh needs them). Playwright: home, footer and an advanced page load with no errors.

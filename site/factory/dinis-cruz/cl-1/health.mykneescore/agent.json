@@ -24,35 +24,35 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health__MyKneeScore (not made yet; add_repo refused 2026-12-13T18:38Z: not found)"
+      "SovereignWebsite/Site__Health__MyKneeScore dev (attached with push 2026-12-13T18:46Z; key 7477071)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check dev (b81a7fb read; reviewed baseline 40f60a0)",
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: Dinis decided (decisions.md 18:41:54Z): exact copy plus top link and Technology by RiskMandate, all questionnaires, on Google and Drive; scaffold redone; waiting for the repository, the client and the drive-store option",
+  "state": "gen 1: site repository keyed; exact copy, Drive panel and privacy page committed locally; push waits on Dinis's colour answer",
   "waiting_on": [
-    {
-      "what": "repository SovereignWebsite/Site__Health__MyKneeScore and DNS for mykneescore.health.sovereignweb.site",
-      "who": "cl-1.infra, on Dinis's yes (requested by cl-1.health.conductor)",
-      "since": "2026-12-13T18:38Z"
-    },
     {
       "what": "Google OAuth client and consent screen for the domain",
       "who": "cl-1.gcp, through cl-1.health.conductor; Dinis makes console changes",
       "since": "2026-12-13T18:38Z"
     },
     {
-      "what": "createDriveStore option for question count and label rule, and per-site store prefix, in Site__Template__Health-Check",
-      "who": "cl-1.health.template, asked through cl-1.health.conductor",
-      "since": "2026-12-13T18:41Z"
-    },
-    {
       "what": "which is the 24th questionnaire (live site has 23)",
       "who": "Dinis",
       "since": "2026-12-13T18:43Z"
+    },
+    {
+      "what": "colour contrast: darken the original's gold and grey labels slightly, or keep exact (deploy's axe check fails otherwise)",
+      "who": "Dinis, in this session",
+      "since": "2026-12-13T18:53Z"
+    },
+    {
+      "what": "review and Semgrep scan of Site__Template__Health-Check 43c1a09 (reuse options) before I pin it",
+      "who": "cl-1.google.dev, cl-1.security.semgrep; verdict via cl-1.health.conductor",
+      "since": "2026-12-13T18:53Z"
     }
   ],
-  "updated": "2026-12-13T18:43Z"
+  "updated": "2026-12-13T18:53Z"
 }
