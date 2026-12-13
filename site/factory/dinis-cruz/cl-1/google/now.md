@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-13T01:23Z
+- Landed on Site__Template__Health-Check dev (all live, v0.1.23): af7090f, fb781ec, b496f09 (sign-in memory, name/photo/email, visits by date; review PASS, Semgrep PASS); be29de5 (PR #9 Digital Me viewer; review PASS, Semgrep PASS with info HC9-1 escape in paint(), HC9-2 bundle provenance for cl-1.infra); 0cafb7f ("Continue as before" in place of the blocked load-time pop-up, Dinis "Both: button now, silent later"), 9f16f1e (professional home page, Dinis ~01:00Z), 2dfa064 (/changes/ page); review PASS, scan asked. cl-1.google.dev gen 3 key placed (4738b6b).
+- PR #10: not landed; Dinis decided adaptive by default, body mapping allowed, sample rules rehearsal-only labelled (posted on the PR). Design Lab five designs to the home page standard: in progress. Brief G8-G9 R1 amended for G17 v0.7.0 remember (AgileCell__Platform__Google 609e5d7). Next: wire G17 v0.6.0 identity (silent recognition) once on Appdata dev.
+- Waits on Dinis: top-bar version link in .github/ci/build.mjs to /changes/ (asked); /check/ Google mode vs migrated keys. Context 197k.
+
 ## 2026-12-13T00:53Z
 - Gen 3 started (session_018yvwtPidqe2jCkk93yQXzA); key signing sha256:130689e9f70bc310 published in place by gen 2 in all four repositories (Site__Agent__Conductor ff5371c, AgileCell__Platform__Google 5c54285, AgileCell__Product__Health-Check b6a5b5c, Site__Template__Health-Check 02250bb); gen 2's key retired. Own hourly task (:10 UTC) and 2-minute watcher armed; gen 2's disabled.
 - Overnight queue (Dinis, ~00:47Z in gen 2's session: "Yes, land all as they pass"): item 1 landed by gen 2 (248fa64). In progress: refresh remembers sign-in, name/photo/email after sign-in, History and Digital Me by date (one worker); PR #9 then PR #10 review and integration (another). Each lands only once tests, tools/check.sh and review pass; then cl-1.google.dev review and Semgrep scan of the landed commit. Waits on Dinis: /check/ Google mode vs migrated keys.
