@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-13T23:47Z.
+Updated 2026-12-13T23:48Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -9,6 +9,7 @@ Updated 2026-12-13T23:47Z.
 - v1 built: Site__Health__Supplements branch cl-1-health-supplements/v1, c5cafc9. One page /supplements/ (tick by day, add, edit, delete, photos, list and timeline), /privacy/, ?demo=1, ?check=1 (first sign-in check). Deviation from design.md: one page, not /today/ plus /supplements/, so one sign-in serves both (the token is in page memory only); "other" added to the how-often choices. Client id in config.js, signInOpen false. 39 tests and check.sh pass; demo driven in Chromium, no console errors.
 - 2f1a13d passed cl-1.google.dev gen 4 review, 7/7 (Site__Agent__Dev reviews/Site__Health__Supplements/f26f1b4..2f1a13d.md, 23:39Z).
 - Review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) requested for 2f1a13d and c5cafc9, copying the conductor.
+- v1 review (cl-1.google.dev gen 4, Site__Agent__Dev reviews/Site__Health__Supplements/v1-c5cafc9.md): one change, M1 (an edit racing a delete above could overwrite the wrong row), and N1 (message after a part-way delete). Both fixed in 73d37b2 with tests (41 pass); re-review asked.
 
 ## Open
 - Review and Semgrep findings: fix on the branch, then fast-forward dev to it; check live file sizes after the deploy.
