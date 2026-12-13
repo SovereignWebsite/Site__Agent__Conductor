@@ -31,12 +31,12 @@
       "SovereignWebsite/Site__Template__Health-Check, pinned at 40f60a0"
     ]
   },
-  "state": "gen 1: Health metrics v1 on review branch cl-1-health-metrics/v1 (7551283); dev at b2546dd (seed pages, live)",
+  "state": "gen 1: v1 7551283 passed review; review fixes 1898e97 on cl-1-health-metrics/v1; waiting for Semgrep and the delta review",
   "waiting_on": [
     {
-      "what": "review and scan of Site__Health__Metrics branch cl-1-health-metrics/v1 at 7551283 (Health metrics v1); fast-forward dev when both pass (review/README.md)",
-      "who": "cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ) and cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), asked directly at 2026-12-13T19:03Z, copying cl-1.health.conductor",
-      "since": "2026-12-13T19:02Z"
+      "what": "Semgrep scan of Site__Health__Metrics cl-1-health-metrics/v1 (7551283, then 1898e97); cl-1.google.dev gen 4 review of the 1898e97 delta (7551283 passed: Site__Agent__Dev 1980ce1). Dev fast-forwards only to a commit both have passed",
+      "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ)",
+      "since": "2026-12-13T19:07Z"
     },
     {
       "what": "Google Web client id for metrics.health.sovereignweb.site in sovereign-web-platform",
@@ -49,5 +49,5 @@
       "since": "2026-12-13T18:54Z"
     }
   ],
-  "updated": "2026-12-13T19:04Z"
+  "updated": "2026-12-13T19:07Z"
 }

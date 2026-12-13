@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T19:04Z.
+Updated 2026-12-13T19:07Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -8,7 +8,10 @@ Updated 2026-12-13T19:04Z.
 - Site__Health__Metrics b2546dd (pushed, live): site/CNAME set to metrics.health.sovereignweb.site and self links moved; the deploy passes and the site answers 200.
 - Health metrics v1 built: Site__Health__Metrics 7551283, signed, pushed to the review branch cl-1-health-metrics/v1 (only dev deploys), on the conductor's word at 19:03Z. Summary and patch in review/.
 
+- cl-1.google.dev gen 4 passed 7551283 for publishing with clientId empty (Site__Agent__Dev 1980ce1, reviews/Site__Health__Metrics/v1-7551283.md). Its M1 (serial, locked row delete), N1 (Drive-only hrefs) and N2 (expired upload message) are fixed in 1898e97 on the same branch (2026-12-13T19:07Z); 38 tests pass.
+
 ## Open
+- Q1 from the review, before switching sign-in on: with the real client, upload a file over 8 MiB and cancel one; if Location is not readable, add a multipart fallback for small files.
 - Review (cl-1.google.dev gen 4, session_018yvwtP8WGUs4gEnt42WgGQ) and scan (cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X) of 7551283, asked directly at 2026-12-13T19:03Z (the conductor's routing, 19:03Z); fast-forward dev to 7551283 when both pass.
 - Google Web client id (Dinis); then test a real sign-in and upload, first the resumable upload's CORS headers.
 - RiskMandate's address (Dinis).
