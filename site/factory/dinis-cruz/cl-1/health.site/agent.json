@@ -24,11 +24,20 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": ["SovereignWebsite/Site__Health dev (push; key 71b7234)"],
-    "read": ["SovereignWebsite/Site__Template__Health-Check (public; pinned at 40f60a0)"]
+    "work": [
+      "SovereignWebsite/Site__Health dev (push; key 71b7234); review branch cl-1-health-site/white-label (bf4d8ba)"
+    ],
+    "read": [
+      "SovereignWebsite/Site__Template__Health-Check (public; pinned at 40f60a0)"
+    ]
   },
-  "state": "gen 1: keyed in both repositories; building the sync and overlay",
+  "state": "gen 1: white label built (Site__Health bf4d8ba on branch cl-1-health-site/white-label, all checks pass); waiting on review and Semgrep before dev (live)",
   "waiting_on": [
+    {
+      "what": "review of Site__Health bf4d8ba by cl-1.google.dev and a Semgrep scan by cl-1.security.semgrep, before I fast-forward dev (dev deploys at once)",
+      "who": "cl-1.google.dev, cl-1.security.semgrep, through cl-1.health.conductor",
+      "since": "2026-12-13T18:56Z"
+    },
     {
       "what": "Google Web client id for https://health.sovereignweb.site (until then the client id is empty and Google mode reports 'not configured')",
       "who": "Dinis (console steps in ../health/google-clients.md), through cl-1.health.conductor",
@@ -38,7 +47,12 @@
       "what": "the template's per-site store prefix and config options (43c1a09, 93c1da6) reviewed and attested, and a pin newer than 40f60a0",
       "who": "cl-1.health.template, cl-1.google.dev, cl-1.security.semgrep, through cl-1.health.conductor",
       "since": "2026-12-13T18:48Z"
+    },
+    {
+      "what": "a template option to turn off report sharing and the doctor view (they live inside visit.mjs); Google mode stays off here until it is pinned, or sharing would go live with sign-in",
+      "who": "cl-1.health.template, through cl-1.health.conductor",
+      "since": "2026-12-13T18:56Z"
     }
   ],
-  "updated": "2026-12-13T18:50Z"
+  "updated": "2026-12-13T18:56Z"
 }

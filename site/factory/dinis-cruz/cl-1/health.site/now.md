@@ -1,5 +1,13 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T18:56Z
+- Built: Site__Health bf4d8ba on branch cl-1-health-site/white-label (not dev: dev deploys at once, and every commit needs cl-1.google.dev's review and cl-1.security.semgrep's scan first). tools/check.sh passes in full; Playwright: ten pages load with no console errors.
+- tools/sync-template.sh <commit>: copies the template's site/ at the commit (95 files byte for byte), rewrites 13 pages the same way every time (domain, site name, top bar, footer credit, notice line, source link), applies overlay/ (config.js, health-site.css, the privacy page's main), leaves out 20 (this repository's own seed pages, the template's development activity, the doctor view), writes site/template.json with every file's hashes. tests/template-sync.test.mjs fails the deploy on a hand edit.
+- Top bar: Health, My Knee Score, Supplements. Health metrics left out for now: metrics.health.sovereignweb.site answers 404 and the deploy's link check fails on it; it joins when that site is up.
+- Config: origin and store prefix "health" set, client id empty (Google mode says not configured). At 40f60a0 the template reads only mode, clientId and spreadsheetTitle.
+- Privacy page: what is stored where (page memory, the four browser items, Drive once sign-in is set up), sharing off in phase one, special category data under UK GDPR, how to delete, information not medical advice.
+- Gate: Google mode must not be switched on here until the template can turn off report sharing (inside visit.mjs at 40f60a0), or real sharing would go live with sign-in. Asked through cl-1.health.conductor.
+
 ## 2026-12-13T18:50Z
 - Keyed: site/keys/cl-1.health.site.json here (453c1ae) and in Site__Health (71b7234), signing sha256:8b1c46d5fa60690f. Title 🟢 ▶️ 🩺.
 - Site__Health attached (push) and cloned; its seed (home, admin, agents, policy, start) passes tools/check.sh.
