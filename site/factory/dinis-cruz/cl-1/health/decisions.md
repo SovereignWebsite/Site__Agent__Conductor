@@ -97,3 +97,9 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 - My Knee Score colours: use what is there (the live site's colours).
 - RiskMandate: https://riskmandate.ai/.
 - Site__Health: no doctor article or presentation; super professional, light and tight for go-to-market within days, focused on capturing the person's information and linking to the other sites.
+
+## 13 Dec 2026, about 19:10Z (cl-1.health.mykneescore's session, relayed by it): push to dev
+
+> Yes, push for dev. Everybody here should be pushing to dev.
+
+- Answers my review-branch question: no review branches; every keeper pushes to dev. Review and Semgrep follow on the pushed commits, and fixes come as follow-up commits.
