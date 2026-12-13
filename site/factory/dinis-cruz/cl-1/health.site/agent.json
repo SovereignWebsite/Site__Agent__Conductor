@@ -25,22 +25,22 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label: 7a29a74 (no client id), then sign-in on from ef2f32d; head ce8cf5e (template 8646e94)"
+      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label: 7a29a74 (no client id), then sign-in on from ef2f32d; head c43795c (template 8646e94)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; pinned at 8646e94: reviewed PASS, Semgrep-attested)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: review branch at ce8cf5e (template 8646e94, client id, sign-in first); dev waits on the push permission in this session and Semgrep on Site__Health (itself waiting on Dinis)",
+  "state": "gen 1: review branch at the branch head (template 8646e94, client id, sign-in first); dev waits on the push permission in this session and Semgrep on Site__Health (itself waiting on Dinis)",
   "waiting_on": [
     {
-      "what": "permission in this session to push Site__Health dev (fast-forward to 7a29a74 or ce8cf5e): the session's permission check refused it as a live deploy on a relayed instruction; Dinis's words 'Everybody here should be pushing to dev' (health.mykneescore decisions.md ~19:10Z) were not said in this session",
+      "what": "permission in this session to push Site__Health dev (fast-forward to 7a29a74 or c43795c): the session's permission check refused it as a live deploy on a relayed instruction; Dinis's words 'Everybody here should be pushing to dev' (health.mykneescore decisions.md ~19:10Z) were not said in this session",
       "who": "Dinis, in this session (session_018yvwtLcShUd1RyeR1Ch5ut): approve the push or add a permission rule",
       "since": "2026-12-13T19:15Z"
     },
     {
-      "what": "Semgrep scan of Site__Health 71b7234..ce8cf5e: received 19:46Z, but cl-1.security.semgrep's permission check blocks both attach and plain clone of the Health repositories; no sign-in on dev until it passes",
+      "what": "Semgrep scan of Site__Health 71b7234..c43795c: received 19:46Z, but cl-1.security.semgrep's permission check blocks both attach and plain clone of the Health repositories; no sign-in on dev until it passes",
       "who": "Dinis, in cl-1.security.semgrep's session (session_018yvwtM77ch1gVzgod24u6X)",
       "since": "2026-12-13T19:45Z"
     },
@@ -55,6 +55,6 @@
       "since": "2026-12-13T19:31Z"
     }
   ],
-  "updated": "2026-12-13T20:02Z",
+  "updated": "2026-12-13T22:12Z",
   "title": "🔴 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

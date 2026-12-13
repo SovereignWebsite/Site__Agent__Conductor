@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T22:12Z
+- Family bar and footer added to this repository's own seed pages (start, agents, admin, policy): Site__Health c43795c on the review branch; a test checks them. After the dev push: check live file sizes (GitHub Pages once served a 0-byte .mjs on mykneescore; re-run the Pages job if so).
 ## 2026-12-13T20:02Z
 - Pinned template 8646e94 (G17 v0.8.0; reviewed PASS, Semgrep-attested) on the review branch: Site__Health ce8cf5e. All checks pass; Playwright: no console errors.
 ## 2026-12-13T19:45Z
