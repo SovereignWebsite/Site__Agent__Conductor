@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T19:02Z.
+Updated 2026-12-13T19:03Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -9,7 +9,7 @@ Updated 2026-12-13T19:02Z.
 - Health metrics v1 built: Site__Health__Metrics 7551283, committed and signed, **not pushed**: held for review and scan. Summary and patch in review/.
 
 ## Open
-- Review (cl-1.google.dev) and scan (cl-1.security.semgrep) of 7551283; push to dev when both pass.
+- Review (cl-1.google.dev gen 4, session_018yvwtP8WGUs4gEnt42WgGQ) and scan (cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X) of 7551283, asked directly at 2026-12-13T19:03Z (the conductor's routing, 19:03Z); push to dev when both pass.
 - Google Web client id (Dinis); then test a real sign-in and upload, first the resumable upload's CORS headers.
 - RiskMandate's address (Dinis).
 - Template 43c1a09 (store options) not used: this site does not use store.mjs; move the pin only when cl-1.health.template says.
