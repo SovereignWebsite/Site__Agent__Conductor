@@ -75,6 +75,11 @@
   "state": "gen 5 keyed and running; hourly task live; health check dev 5b7e61e live, all reviewed and attested; no open PRs",
   "waiting_on": [
     {
+      "what": "dedicated health-check agile team (names, sessions) to hand the health check app to",
+      "who": "cl-1.maestro, on Dinis's yes",
+      "since": "2026-12-13T18:25Z"
+    },
+    {
       "what": "live two-account test of the health check's Google mode",
       "who": "Dinis",
       "since": "2026-12-12"
@@ -110,7 +115,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-13T18:12Z",
+  "updated": "2026-12-13T18:25Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
