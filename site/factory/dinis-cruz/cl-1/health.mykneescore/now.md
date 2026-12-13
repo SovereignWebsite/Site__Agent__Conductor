@@ -1,5 +1,12 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T20:05Z
+- Site__Health__MyKneeScore dev 98e0553 is fully reviewed by cl-1.google.dev gen 4 (all of 7477071..98e0553 PASS; M1, N1, N2 and the label nit closed).
+- Template closure at 8646e94 (G17 v0.8.0), reviewed and attested. CSP on the home page, fonts self-hosted, family bar and footer.
+- Client id health-mykneescore (Site__Agent__GCP 4e7b09a) tested headless under the CSP: Google accepts client and origin, five scopes, no error. Goes into config.js once Semgrep passes 7477071..98e0553.
+- Deploy still stops only at axe color-contrast (live colours kept); with Dinis.
+- After deploy: Dinis's first real sign-in and save (cl-1.gcp: Sheets API must be on in sovereign-web-platform).
+
 ## 2026-12-13T19:18Z
 - Review: cl-1.google.dev gen 4 passed 7477071..eeba397 (Site__Agent__Dev 0e354f5, 0f067bd). Its M1 (CSP on index.html) and N1 (self-host fonts) done in 50ae816; review of eeba397..50ae816 asked.
 - Template closure c369718 reviewed and Semgrep-attested (Site__Platform__Semgrep c3d5916); README updated.

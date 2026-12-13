@@ -31,13 +31,8 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: Site__Health__MyKneeScore dev eeba397 (family bar and footer); review and scan asked; deploy blocked by axe color-contrast on the original colours, with Dinis",
+  "state": "gen 1: Site__Health__MyKneeScore dev 98e0553 fully reviewed; client id ready; waiting on Semgrep and on Dinis's contrast decision to deploy",
   "waiting_on": [
-    {
-      "what": "Google OAuth client and consent screen for the domain",
-      "who": "cl-1.gcp, through cl-1.health.conductor; Dinis makes console changes",
-      "since": "2026-12-13T18:38Z"
-    },
     {
       "what": "which is the 24th questionnaire (live site has 23)",
       "who": "Dinis",
@@ -49,10 +44,10 @@
       "since": "2026-12-13T18:53Z"
     },
     {
-      "what": "review of Site__Health__MyKneeScore eeba397..50ae816 (7477071..eeba397 passed) and Semgrep scan of 7477071..50ae816",
-      "who": "cl-1.google.dev gen 4; cl-1.security.semgrep",
-      "since": "2026-12-13T19:11Z"
+      "what": "Semgrep scan of Site__Health__MyKneeScore 7477071..98e0553 (then the client id goes in)",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-13T20:05Z"
     }
   ],
-  "updated": "2026-12-13T19:18Z"
+  "updated": "2026-12-13T20:05Z"
 }
