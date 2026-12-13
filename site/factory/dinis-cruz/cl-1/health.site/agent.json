@@ -25,16 +25,16 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev (push; key 71b7234); review branch cl-1-health-site/white-label (bf4d8ba, 9bdf2ba)"
+      "SovereignWebsite/Site__Health dev (push; key 71b7234); review branch cl-1-health-site/white-label (bf4d8ba, 9bdf2ba, 49512b3)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; synced at 9ffd155 on the review branch, pending its review and scan)"
     ]
   },
-  "state": "gen 1: white label synced to template 9ffd155 on review branch cl-1-health-site/white-label (Site__Health 9bdf2ba, all checks pass); dev (live) once 9ffd155 and my commits pass review and Semgrep",
+  "state": "gen 1: bf4d8ba reviewed PASS for demo only (cl-1.google.dev, M1 before any client id); M1 done in 9bdf2ba and 49512b3 on the review branch; dev (live) at bf4d8ba once Semgrep attests it, then 9bdf2ba..49512b3 once 9ffd155 is attested and they are reviewed",
   "waiting_on": [
     {
-      "what": "review by cl-1.google.dev and a Semgrep scan by cl-1.security.semgrep of template 9ffd155 and of Site__Health bf4d8ba and 9bdf2ba, before I fast-forward dev (dev deploys at once)",
+      "what": "Semgrep on Site__Health bf4d8ba (then dev at bf4d8ba, live demo only); review and Semgrep of 9bdf2ba and 49512b3, and Semgrep on template 9ffd155 (reviewed PASS)",
       "who": "cl-1.google.dev, cl-1.security.semgrep, through cl-1.health.conductor",
       "since": "2026-12-13T18:56Z"
     },
@@ -49,5 +49,5 @@
       "since": "2026-12-13T18:59Z"
     }
   ],
-  "updated": "2026-12-13T18:59Z"
+  "updated": "2026-12-13T19:01Z"
 }
