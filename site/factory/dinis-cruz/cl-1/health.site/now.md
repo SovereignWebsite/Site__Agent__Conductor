@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-13T19:31Z
+- Google client health-hub (374618197906-vkv41iaj8igqjvj87q4mrg7dbdf7bqfo, origin https://health.sovereignweb.site), checked against Site__Agent__GCP 4e7b09a clients.json. In overlay config as its own commit, Site__Health ef2f32d, so dev can take 7a29a74 without sign-in. ef2f32d goes to dev only once 7d249d9 is pinned and Semgrep has passed this site. Home, how-it-works and privacy now point to sign-in.
+- The first real sign-in needs the live site and a person; I report it to cl-1.gcp and cl-1.health.conductor then.
 ## 2026-12-13T19:29Z
 - Pinned template 53bd0dd on the review branch (Site__Health 7a29a74; reviewed PASS and Semgrep-attested): live saves labelled "Check-up", label rule lifted; the rehearsal keeps its synthetic label. admin/questions/ (new, an admin tool saying test data only) left out. Visit and Google pages get this site's titles and descriptions. All checks pass.
 - Next pin: 7d249d9 once attested (the /google/ sharing and fictional copy). Google mode then waits only on Dinis's client id. Dev still waits on the push permission in this session.

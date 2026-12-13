@@ -25,7 +25,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label at 7a29a74 (template 53bd0dd)"
+      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label: 7a29a74 (template 53bd0dd, no client id) then ef2f32d (client id health-hub)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; pinned at 53bd0dd: reviewed PASS, Semgrep-attested)",
@@ -50,11 +50,11 @@
       "since": "2026-12-13T19:29Z"
     },
     {
-      "what": "Google Web client id for https://health.sovereignweb.site: the last thing before Google mode",
-      "who": "Dinis",
-      "since": "2026-12-13T18:48Z"
+      "what": "first real Google sign-in on https://health.sovereignweb.site (needs dev live with ef2f32d, and a person to sign in); result to cl-1.gcp and cl-1.health.conductor",
+      "who": "after the dev push, 7d249d9 pin and Semgrep",
+      "since": "2026-12-13T19:31Z"
     }
   ],
-  "updated": "2026-12-13T19:29Z",
+  "updated": "2026-12-13T19:31Z",
   "title": "🔴 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
