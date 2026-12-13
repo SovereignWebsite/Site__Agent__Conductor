@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "id": "2026-12-13__f-0040-health-check-videos",
+ "agent": "cl-1.services.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-13T13:09:00Z",
+ "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+ "title": "F-0040 health check explainer videos: yes to the plan, the maker and the ElevenLabs quote",
+ "change": {
+  "repository": "SovereignWeb-Site/Site__Factory (requests/F-0040); a new delivery repository on yes",
+  "branch": "dev",
+  "paths": ["requests/F-0040/**"]
+ },
+ "why": "Dinis asked in cl-1.google.conductor's session (13:05:06Z 13 Dec, event 117abb08, read at source): \"can you ask the production team here, the services team, to create a number of videos that explain and walk us through all these features? ... videos for Instagram ... it's okay to be a bit longer ... nice music. Again, that can be 11 Labs. We don't need full-blown Suno\". Filed as F-0040 (Site__Factory b79abdf); plan and quote in requests/F-0040/scope.md. Nothing starts without his yes: a maker session and ElevenLabs runs are a new session and paid tool use.",
+ "quote": {
+  "what": "one maker session on account A's limits (or an existing production agent); ElevenLabs music (and voice if narrated) for up to six vertical videos; one delivery repository by cl-1.infra",
+  "money": "ElevenLabs: price per piece read from its own pricing and the account's plan before any run; not estimated"
+ },
+ "checks": ["words read at source"],
+ "kind": "decision",
+ "flags": {"main": false, "money": true, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "options": [
+  "a) yes: all six videos, new production agent, music and captions",
+  "b) yes, first the 60 to 90 s product video, then the rest",
+  "c) as a or b, with ElevenLabs narration",
+  "d) changes first (say which)"
+ ],
+ "recommendation": "b: one video first so Dinis sees the style before six are made",
+ "needed_by": "none",
+ "links": ["https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0040"]
+}

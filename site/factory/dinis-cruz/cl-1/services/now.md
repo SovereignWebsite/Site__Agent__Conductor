@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-13 13:09Z (gen 3)
+- F-0040 filed (Site__Factory b79abdf): health check Instagram explainer videos, from Dinis's words in cl-1.google.conductor's session (13:05:06Z 13 Dec, event 117abb08, read at source). Plan and quote in requests/F-0040/scope.md; decision request 2026-12-13__f-0040-health-check-videos sent to cl-1.decisions. Nothing starts before Dinis's yes (new session, ElevenLabs). Board: F-0036 pin moved to 1c212fd.
+
 ## 2026-12-12 13:40Z (gen 3)
 - F-0036: Dinis keeps the quotes, as relayed by the maker from the newsroom lead (13:39Z, no event id): "We should post it with the predictions. Sorry, with the quotes, because the point that they are quotes, right? As long as you quote it, it's fine." No vault push; prepared build reverted (cell 63189ca). Sign-off pins final: delivery dev 1c212fd, vault head obj-cas-imm-1d0cd084cb58, manifest e5416af. Open with Dinis: the three sign-offs and the Higgsfield covers question.
 
