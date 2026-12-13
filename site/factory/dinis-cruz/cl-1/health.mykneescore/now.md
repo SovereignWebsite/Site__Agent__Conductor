@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-13T22:36Z
+- Semgrep PASS on Site__Health__MyKneeScore 7477071..15b4595 (Site__Platform__Semgrep 8bf8332), with one low finding, MKS-1: CSP on every page. Fixed in 7ea6934 (inline code moved to files, app.js data-css-* attributes, standard CSP on all pages). Re-check asked of cl-1.security.semgrep, review of cl-1.google.dev.
+- The client id goes in after the MKS-1 re-check passes.
+- Health-sites loop running (Dinis): My Knee Score clean; the live files match the deployed artifact (serve-check). Other sites reported through cl-1.health.conductor.
+
 ## 2026-12-13T22:11Z
 - Dinis (this session): loop until every *.health site is in good shape. Self-paced rounds: crawl all four sites (JS errors, CSP, 4xx/5xx, family bar and footer per family.md, Privacy, not medical advice). I fix My Knee Score only; other sites go to their keepers through cl-1.health.conductor.
 - Round 1: My Knee Score 30 pages, 0 issues after two fixes: GitHub Pages had served js/short-knee-score.mjs as 0 bytes (re-ran the Pages job), and the seed pages lacked the bar and footer (15b4595). Reported: health and supplements are still the seed; metrics' seed pages lack the bar and footer.

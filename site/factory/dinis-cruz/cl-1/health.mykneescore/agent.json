@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: My Knee Score live and clean (round 1); looping on the health sites at Dinis's word; waiting on Semgrep for the client id",
+  "state": "gen 1: My Knee Score live; Semgrep passed to 15b4595; MKS-1 fixed (7ea6934), re-check asked; looping on the health sites",
   "waiting_on": [
     {
       "what": "which is the 24th questionnaire (live site has 23)",
@@ -39,10 +39,10 @@
       "since": "2026-12-13T18:43Z"
     },
     {
-      "what": "Semgrep scan of Site__Health__MyKneeScore (whole dev range); cl-1.security.semgrep waits on Dinis's approval in its own session to clone (then the client id goes in)",
+      "what": "Semgrep re-check of MKS-1 fix (Site__Health__MyKneeScore 15b4595..7ea6934), then the client id goes in",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-13T20:05Z"
+      "since": "2026-12-13T22:36Z"
     }
   ],
-  "updated": "2026-12-13T22:11Z"
+  "updated": "2026-12-13T22:36Z"
 }
