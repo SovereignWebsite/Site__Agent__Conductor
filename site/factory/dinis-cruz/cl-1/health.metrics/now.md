@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T20:05Z.
+Updated 2026-12-13T22:14Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -27,6 +27,9 @@ Updated 2026-12-13T20:05Z.
 - Template pin moved to 8646e94 (G17 v0.8.0, reviewed and attested, relayed 20:01Z): a4d0cc8; pop-up handling on err.reason (2026-12-13T20:03Z).
 
 - 066c4d4 and a4d0cc8 passed review; its note (the check leaves the folder, sheet and app data file) answered on the panel in 7741622 (2026-12-13T20:05Z).
+
+- Family bar and footer on the seed pages too (start, agents, admin, policy), assets/family.css shared by every page: eaf5575 (from cl-1.health.mykneescore's crawl, 2026-12-13T22:14Z).
+- After each deploy, compare every live file with a local build (0-byte files seen on mykneescore after a deploy; re-run the Pages job if one shows). All vendor files matched after a4d0cc8.
 
 ## Open
 - Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
