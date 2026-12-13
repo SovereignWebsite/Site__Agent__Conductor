@@ -1,8 +1,13 @@
-# now: cl-1.google.conductor@dinis (gen 4)
+# now: cl-1.google.conductor@dinis (gen 5)
 
 Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
+
+## 2026-12-13T17:15Z
+- Gen 5 (session_018yvwtPeU4b5vYGzpfPYfte) keyed: signing sha256:91ece45bbe31ee93, published in place by gen 4 in all four repositories (Site__Agent__Conductor 40fa245, AgileCell__Platform__Google 38964dd, AgileCell__Product__Health-Check 157c4f7, Site__Template__Health-Check 5b7e61e), checked here; gen 4 retired, its hourly task disabled and watcher stopped.
+- Watcher armed (scratchpad watch.sh, git ls-remote on the nine Google repos, 2 min). My hourly task: refused by this session's auto-mode permission check (17:13Z); waits on Dinis allowing it here. Until then no hourly wake; cl-1.maestro told.
+- State: health check dev 5b7e61e (28861a2 + key swap), everything reviewed and attested; no open PRs in the nine Google repos. Open for Dinis: Safari sign-in test of 28861a2 on iPhone and iPad; decisions in the 16:10Z and 12:10Z entries; domain (health.sovereignweb.site?); F-0040 video go-aheads. ChatGPT: Note-CL-12 to CL-14 open.
 
 ## 2026-12-13T17:11Z
 - Since 16:10Z: all PRs in the nine Google repositories confirmed processed (keepers replied 16:28Z). Safari sign-in fix 28861a2 (token request in the tap; "Continue with Google" retry when blocked) live, reviewed PASS, attested PASS; waits on Dinis trying it on iPhone and iPad Safari. Health check dev 28861a2.

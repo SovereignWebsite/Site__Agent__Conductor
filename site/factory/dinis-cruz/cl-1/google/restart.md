@@ -4,7 +4,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-13T13:30Z)
+## Open now (keep this block current, 2026-12-13T17:15Z)
+- 2026-12-13T17:15Z: gen 5 (session_018yvwtPeU4b5vYGzpfPYfte, signing sha256:91ece45bbe31ee93) running; published by gen 4 in all four repositories at 17:13Z; gen 4 retired. Hourly task not yet created (permission check refused it; waits on Dinis in this session). Watcher armed. Ask cl-1.maestro for gen 6 at about 570k, checking context at every wake. State and open items: now.md 2026-12-13T17:15Z.
 - 2026-12-13T13:30Z: gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4) continues; ask cl-1.maestro for gen 5 at about 570k (Dinis's rule: no new generation before 600k; the "about 560k" in gen 4's start prompt was cl-1.maestro's error, corrected 13:31Z); hand-over to gen 5 below, kept current and now.md 2026-12-13T13:30Z.
 - 2026-12-13T12:10Z: health check dev 7bcdf9d live; all reviewed and attested; round 9 running; decisions for Dinis in now.md 2026-12-13T12:10Z.
 - 2026-12-13T10:28Z: Dinis's morning demo work landed and live (health check dev 4af2388): see now.md 2026-12-13T10:28Z. Open: Semgrep scan bb006a4..0d5d16d; Quick check save rule (Dinis); ChatGPT Note-CL-12.
