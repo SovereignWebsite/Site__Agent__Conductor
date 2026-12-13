@@ -52,3 +52,9 @@ What bears on this cell:
 
 - Top-level site: `Site__Health` at health.sovereignweb.site (as cl-1.infra also proposed).
 - Cell repository: `AgileCell__Service__Health`. My answer to his question: yes, a service. It runs for people over time (a free record, follow-ups, a club, sponsors), as AgileCell__Service__Web-Archive does, rather than one product; and `AgileCell__Product__Health` would sit confusingly beside AgileCell__Product__Health-Check (the template).
+
+## 13 Dec 2026, 18:37Z (this session)
+
+> Yes perfect
+
+Confirms AgileCell__Service__Health and Site__Health and the full request in infra-request.md.
