@@ -13,6 +13,7 @@ Updated 2026-12-13 19:03Z.
 - 18:45Z cl-1.infra: all five repositories created (IaC b0a7f9f), DNS for health, supplements, mykneescore, metrics (e37aa59). AgileCell__Service__Health keyed (f80e317) and seeded (45a2238); its check.sh has 95 errors from the seed itself (github.io path prefix), same before my commits; told cl-1.infra.
 - 18:46Z Dinis: go live now with people's own data in their own Drive; no doctor sharing in phase one; security review before sharing. 18:48Z started cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut) and cl-1.health.metrics (session_018yvwtPRHZfeQtyZWxqp89e); told cl-1.maestro, cl-1.health.template, cl-1.health.mykneescore.
 - 18:48 to 19:03Z: template store options, sharing: false, productName (cl-1.health.template, reviewed PASS to 9ffd155, Semgrep pending); Site__Health white label bf4d8ba and 9bdf2ba reviewed PASS, 49512b3 guard test sent to cl-1.google.dev gen 4; My Knee Score copy ready, waits on Dinis's colour answer; Metrics design approved, building. cl-1.google.dev gen 3 retired at 19:01Z.
+- 19:10 to 23:48Z: Semgrep and review passed Site__Health (c43795c), MyKneeScore (live, Drive saving on, contrast fixed on Dinis's word), Metrics (live demo). Dinis: review branches allowed (23:25Z); started cl-1.health.supplements (23:33Z), first page live, v1 in review.
 
 ## Open
 - cl-1.infra: repositories and DNS. Then start prompts for the first keepers to cl-1.maestro.

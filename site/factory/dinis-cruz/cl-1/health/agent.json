@@ -70,32 +70,35 @@
       "role": "keeper of Site__Health__Metrics (metrics.health.sovereignweb.site), personal health data repository",
       "started": "2026-12-13T18:48Z by me, on Dinis ~18:46Z",
       "brief": "briefs/metrics.md"
+    },
+    {
+      "agent": "cl-1.health.supplements@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtM24zpDLUJA5ZcCUL7",
+      "role": "keeper of Site__Health__Supplements",
+      "started": "2026-12-13T23:33Z by me, on Dinis ~23:33Z",
+      "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 1: five repositories; four keepers working; Site__Health white label reviewed (bf4d8ba, 9bdf2ba pass), awaiting scans; My Knee Score ready, awaiting Dinis's colour answer; Metrics building",
+  "state": "gen 1: My Knee Score live with Drive saving; Metrics live (demo, sign-in after Q1); Supplements live (first page, v1 in review); Site__Health cleared, waits on Dinis's push in its session",
   "waiting_on": [
     {
-      "what": "Google Web clients per site (google-clients.md)",
-      "who": "Dinis (console)",
-      "since": "2026-12-13T18:46Z"
-    },
-    {
-      "what": "My Knee Score colour contrast; RiskMandate's web address; doctor article and presentation on Site__Health in phase one",
+      "what": "'Yes, push c43795c to Site__Health dev' in cl-1.health.site's session",
       "who": "Dinis",
-      "since": "2026-12-13T19:00Z"
+      "since": "2026-12-13T19:14Z"
     },
     {
-      "what": "template visitLabel and labelRule options for live saves",
-      "who": "cl-1.health.template",
-      "since": "2026-12-13T19:00Z"
+      "what": "first real sign-ins: My Knee Score save; Metrics Q1 (records/?q1=1); Supplements check (supplements/?check=1) once on dev",
+      "who": "Dinis or a person he picks",
+      "since": "2026-12-13T19:33Z"
     },
     {
-      "what": "Semgrep on Site__Health bf4d8ba, 9bdf2ba, 49512b3 and template 43c1a09..9ffd155; review of 49512b3",
-      "who": "cl-1.security.semgrep, cl-1.google.dev gen 4",
-      "since": "2026-12-13T19:02Z"
+      "what": "designs experiment on Site__Health; live terms",
+      "who": "Dinis",
+      "since": "2026-12-13T19:14Z"
     }
   ],
-  "updated": "2026-12-13T19:03Z",
+  "updated": "2026-12-13T23:48Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ, from 19:01Z)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
