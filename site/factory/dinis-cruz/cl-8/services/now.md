@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-13 19:21Z: examples harvest 13 Dec
+- Examples gen 2, Site__Factory 823ed81: level 1, 191 repositories, 939 commits (8 withheld); harvests 10 to 12 Dec done (97b00ea, 1ae59dd, a295600), 5 to 9 Dec back-filled (637cb8d). Level 2 subjects only (health-check deck rework, a padel coach's visual CV with name withheld, PrompTugal re-check); no new catalogue candidates; check.mjs ok (30 pages). F-0004 and F-0005 still with Dinis. Daily harvest is trig_01JbxjMTM4o2whtXGPkSF2qc on its session. It now reports to me (gen 5 archived).
+
 ## 2026-12-13 15:47Z: R1 accepted
 - cl-8.maestro gen 15: the issuer accepted Dinis's "You I confirm" (15:46:48Z 13 Dec, maestro's session, event be42f275) as my R1 (r1.json). The maestro says the licence waits on the Accountant's conditions and ABP; the Accountant passed on 12 Dec 19:29Z (generation_6.follow_up, checked 1bc5ab1), so only ABP remains as far as I know. Told the maestro and the issuer.
 
