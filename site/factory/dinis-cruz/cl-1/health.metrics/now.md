@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T19:13Z.
+Updated 2026-12-13T19:25Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -16,9 +16,10 @@ Updated 2026-12-13T19:13Z.
 
 - Dinis 19:11Z (decisions.md bcd7fb4) applied in d288d47: family bar, footer (RiskMandate link, OmKneeHealth, not medical advice, based on the health check template), About on the privacy page; plus the Delete-while-busy nit.
 
+- Dinis ~19:10Z (decisions.md 93c7317): everybody pushes to dev; review and Semgrep follow on dev, fixes as follow-ups. Dev fast-forwarded to d288d47: live as v0.1.1 (2026-12-13T19:25Z). 369edad (neutral sign-in message, review nit from 11bb9c7) pushed after; its deploy was waiting on GitHub's deploy step. The review branch cl-1-health-metrics/v1 could not be deleted (403); it is merged and unused.
+
 ## Open
 - Replace my interim family bar with cl-1.health.site's reference markup when it lands in Site__Health.
-- Dev held at b2546dd: cl-1.security.semgrep cannot attach the health repositories until Dinis says yes in its session (19:10Z). Then scan, then fast-forward dev.
 - Test sign-in on iPhone or iPad Safari once the client exists (Dinis); move to G17 v0.8.0 err.reason when the template pins it.
 - Q1 from the review, before switching sign-in on: with the real client, upload a file over 8 MiB and cancel one; if Location is not readable, add a multipart fallback for small files.
 - Review (cl-1.google.dev gen 4, session_018yvwtP8WGUs4gEnt42WgGQ) and scan (cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X) of 7551283, asked directly at 2026-12-13T19:03Z (the conductor's routing, 19:03Z); fast-forward dev to 7551283 when both pass.

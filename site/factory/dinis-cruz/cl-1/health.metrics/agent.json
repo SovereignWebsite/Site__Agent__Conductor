@@ -31,17 +31,12 @@
       "SovereignWebsite/Site__Template__Health-Check, pinned at 40f60a0"
     ]
   },
-  "state": "gen 1: v1 plus fixes on cl-1-health-metrics/v1 (d288d47); dev held at b2546dd for Semgrep",
+  "state": "gen 1: Health metrics v1 live on dev (v0.1.1, d288d47; 369edad deploying), demo mode, sign-in off until the client id and Q1",
   "waiting_on": [
     {
-      "what": "Semgrep scan blocked: cl-1.security.semgrep cannot attach the health site repositories until Dinis says yes in its own session (relayed by cl-1.health.conductor, 19:10Z). Dev held at b2546dd until then",
-      "who": "Dinis (raised by cl-1.health.conductor)",
-      "since": "2026-12-13T19:09Z"
-    },
-    {
-      "what": "cl-1.google.dev gen 4 review of 6373895 (Safari retry) and d288d47 (family bar and footer); 7551283 and 1898e97 passed (Site__Agent__Dev 1980ce1, c4cd4c6)",
-      "who": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ)",
-      "since": "2026-12-13T19:08Z"
+      "what": "follow-up review of d288d47 and 369edad (on dev); Semgrep findings on dev (scans by clone, findings to me). 7551283, 1898e97, 6373895 passed (Site__Agent__Dev 1980ce1, c4cd4c6, 11bb9c7)",
+      "who": "cl-1.google.dev gen 4, cl-1.security.semgrep",
+      "since": "2026-12-13T19:25Z"
     },
     {
       "what": "Google Web client id for metrics.health.sovereignweb.site (Dinis is creating the sign-ins, 19:11Z); then Q1 (multi-chunk upload and cancel) and Safari tests",
@@ -54,5 +49,5 @@
       "since": "2026-12-13T19:13Z"
     }
   ],
-  "updated": "2026-12-13T19:13Z"
+  "updated": "2026-12-13T19:25Z"
 }
