@@ -53,7 +53,7 @@
     "area, index entry, JML joiner"
   ],
   "licence_round": {
-    "state": "open; JML, Security, Accountant pass; ABP via cl-8.maestro; R1 answer from Dinis 13 Dec 15:46:31Z in cl-8.maestro's session (event 1f080803), with the issuer to judge",
+    "state": "open; JML, Security, Accountant pass; R1 accepted by the issuer (Dinis, 13 Dec 15:46:48Z, cl-8.maestro's session, event be42f275); ABP via cl-8.maestro outstanding",
     "asked_at": "2026-12-12T19:27Z",
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
     "previous": "gen 5's licence (Site__Agent__Licence-to-Operate 8c7b6fe, b9c3e88) covers gen 5 and key 7645f83 only",
