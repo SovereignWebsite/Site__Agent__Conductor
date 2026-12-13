@@ -54,6 +54,22 @@
       "role": "keeper of Site__Health__MyKneeScore (mykneescore.health.sovereignweb.site): My Knee Score rebuilt with Google sign-in and Drive storage",
       "started": "2026-12-13T18:35Z by me, on Dinis 18:33:54Z (event 49799ae3, this session)",
       "brief": "briefs/mykneescore.md"
+    },
+    {
+      "agent": "cl-1.health.site@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+      "role": "keeper of Site__Health (health.sovereignweb.site), white label of the health check",
+      "started": "2026-12-13T18:48Z by me, on Dinis ~18:46Z",
+      "brief": "briefs/site.md"
+    },
+    {
+      "agent": "cl-1.health.metrics@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPRHZfeQtyZWxqp89e",
+      "role": "keeper of Site__Health__Metrics (metrics.health.sovereignweb.site), personal health data repository",
+      "started": "2026-12-13T18:48Z by me, on Dinis ~18:46Z",
+      "brief": "briefs/metrics.md"
     }
   ],
   "state": "gen 1: repositories and DNS made by cl-1.infra (IaC b0a7f9f, e37aa59); cell seeded; cl-1.health.mykneescore building",
@@ -64,15 +80,10 @@
       "since": "2026-12-13T18:46Z"
     },
     {
-      "what": "yes to start cl-1.health.site and cl-1.health.metrics; confirm lifting synthetic-only on Metrics for a person's own data",
-      "who": "Dinis, in this session",
-      "since": "2026-12-13T18:46Z"
-    },
-    {
       "what": "template options for reuse (question count, label rule, config, store prefix)",
       "who": "cl-1.health.template",
       "since": "2026-12-13T18:42Z"
     }
   ],
-  "updated": "2026-12-13T18:52Z"
+  "updated": "2026-12-13T18:50Z"
 }
