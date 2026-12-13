@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T19:25Z.
+Updated 2026-12-13T19:26Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -17,6 +17,8 @@ Updated 2026-12-13T19:25Z.
 - Dinis 19:11Z (decisions.md bcd7fb4) applied in d288d47: family bar, footer (RiskMandate link, OmKneeHealth, not medical advice, based on the health check template), About on the privacy page; plus the Delete-while-busy nit.
 
 - Dinis ~19:10Z (decisions.md 93c7317): everybody pushes to dev; review and Semgrep follow on dev, fixes as follow-ups. Dev fast-forwarded to d288d47: live as v0.1.1 (2026-12-13T19:25Z). 369edad (neutral sign-in message, review nit from 11bb9c7) pushed after; its deploy was waiting on GitHub's deploy step. The review branch cl-1-health-metrics/v1 could not be deleted (403); it is merged and unused.
+
+- d288d47 passed review (0f067bd): everything 7551283..d288d47 has cl-1.google.dev's pass. cl-1.security.semgrep (19:20Z) asked to hold dev; its message crossed Dinis's push-to-dev word, dev had moved; told it and the conductor (revert only on Dinis's word). No client id before its scan.
 
 ## Open
 - Replace my interim family bar with cl-1.health.site's reference markup when it lands in Site__Health.

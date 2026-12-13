@@ -34,9 +34,9 @@
   "state": "gen 1: Health metrics v1 live on dev (v0.1.1, d288d47; 369edad deploying), demo mode, sign-in off until the client id and Q1",
   "waiting_on": [
     {
-      "what": "follow-up review of d288d47 and 369edad (on dev); Semgrep findings on dev (scans by clone, findings to me). 7551283, 1898e97, 6373895 passed (Site__Agent__Dev 1980ce1, c4cd4c6, 11bb9c7)",
-      "who": "cl-1.google.dev gen 4, cl-1.security.semgrep",
-      "since": "2026-12-13T19:25Z"
+      "what": "cl-1.google.dev gen 4 review of 369edad (7551283..d288d47 passed: Site__Agent__Dev 1980ce1, c4cd4c6, 11bb9c7, 0f067bd). Semgrep scan of b2546dd..369edad: cl-1.security.semgrep still waits on Dinis's yes (19:20Z); told it the public repository can be cloned and that the client id waits for its scan",
+      "who": "cl-1.google.dev gen 4; cl-1.security.semgrep (Dinis)",
+      "since": "2026-12-13T19:26Z"
     },
     {
       "what": "Google Web client id for metrics.health.sovereignweb.site (Dinis is creating the sign-ins, 19:11Z); then Q1 (multi-chunk upload and cancel) and Safari tests",
@@ -49,5 +49,5 @@
       "since": "2026-12-13T19:13Z"
     }
   ],
-  "updated": "2026-12-13T19:25Z"
+  "updated": "2026-12-13T19:26Z"
 }
