@@ -1,7 +1,7 @@
 # Restart: how a new session of cl-2.aws.conductor takes over
 
 ## Gen 4 took over (2026-12-12T22:40Z, session_01Kw9UwBQ8Utam4k3Zx8WqGC)
-Key 8cc4778 (in-place swap signed by gen 3); area moved to gen 4. Started by b.maestro gen 14. Recycle at 600k; compact instead while Dinis works with me.
+Key 8cc4778 (in-place swap signed by gen 3); area moved to gen 4. Started by b.maestro gen 14. Compact, do not recycle (Dinis, 14 Dec; Site__Agent__Maestro CLAUDE.md).
 
 ## Hand-over from gen 3 (FINAL, 2026-12-12T22:39Z, ~575k, ♻️ at Dinis's word: "also reset yours ... you also had 600K")
 Gen 3: https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw (cost ~40 USD). Licensed (Site__Agent__Licence-to-Operate d59fa7f; copy licence/licence.json). Key site/keys/cl-2.aws.conductor.json (a40ba8f), also published in AgileCell__Platform__AWS site/keys/ (a327188). Gen 3 does NOT mark its key superseded until gen 4 sends its public key JSON; gen 3 then swaps it in place in BOTH repositories, signed by its key.
