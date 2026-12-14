@@ -25,14 +25,14 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at f3be380 (live at https://health.sovereignweb.site, API v0.3); review branch cl-1-health-site/api-v0.5 at 4112c4f"
+      "SovereignWebsite/Site__Health dev at 1b2bff9 (live at https://health.sovereignweb.site)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; synced at 0090c76; API v0.3 pinned, manifest sha256 f7eeda17..., Semgrep 196b9a7 / ee96069)",
+      "SovereignWebsite/Site__Template__Health-Check (public; synced at 23cc418; API v0.5 pinned, manifest sha256 89a6e354..., Semgrep freeze 0968fbf)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE at Site__Health 2e143f2 (tooling to f3be380) on the template's API v0.3; every commit code-reviewed and Semgrep-attested (Site__Platform__Semgrep 6a08c37)",
+  "state": "gen 1: LIVE at Site__Health 1b2bff9 on the template's API v0.5 (frozen 23cc418, manifest 89a6e354; agent access off); reviewed (cl-1.google.dev gen 6) and Semgrep-passed to 4112c4f",
   "waiting_on": [
     {
       "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
@@ -40,11 +40,11 @@
       "since": "2026-12-14T04:00Z"
     },
     {
-      "what": "review (cl-1.google.dev gen 6, session_018yvwtPKKdefAQhpEQAwnMK, forwarded by the conductor) and Semgrep of Site__Health cl-1-health-site/api-v0.5 (4112c4f: API v0.5, agent access off, privacy page per storage.json), then merge to dev",
-      "who": "cl-1.google.dev gen 6, cl-1.security.semgrep",
-      "since": "2026-12-14T10:31Z"
+      "what": "Semgrep of Site__Health 4112c4f..1b2bff9 (privacy page and a test only; code-reviewed)",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-14T10:50Z"
     }
   ],
-  "updated": "2026-12-14T10:31Z",
+  "updated": "2026-12-14T10:50Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

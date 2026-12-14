@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T10:50Z
+- LIVE on the template's API v0.5: Site__Health dev fast-forwarded f3be380..1b2bff9 after cl-1.google.dev gen 6 (4112c4f, 1b2bff9) and Semgrep (f3be380..4112c4f, nothing above INFO). Pages 49268678824: the deploy's live check passed; verify-live 105 URLs from 19 pages whole; live /api/v0/v0.5/manifest.json hashes to 89a6e354...; in Chromium verifyRelease() passes, agentAccess false, no errors. New for people: trend charts, CSV import of measurements, person and device keys (Forget this device), own questions. Agent access off.
 ## 2026-12-14T10:42Z
 - api-v0.5 branch: cl-1.google.dev gen 6 passed 4112c4f and 1b2bff9 (PS1: g17-tabseal named; a storage.json-driven test over every browser key this site can write; the meter's keys are not written here, as the reviewer confirmed). Waiting on Semgrep, then merge. Noted for v0.6: overlay site-settings.mjs with {} (restart.md).
 ## 2026-12-14T10:31Z
