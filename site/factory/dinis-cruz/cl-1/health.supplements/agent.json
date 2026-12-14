@@ -32,23 +32,23 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1, 🔴 blocked: dev bf3d82a live (home, privacy, family bar and footer; reviewed). v1 rebased on it as ccb0c0e (branch cl-1-health-supplements/v1-on-privacy, same tree as reviewed 73d37b2); merge waits on cl-1.security.semgrep, whose clone waits on Dinis",
+  "state": "gen 1: v1 live on dev ccb0c0e (reviewed, Semgrep-attested), sign-in closed. Pin 75fd07e + staySignedIn on branch cl-1-health-supplements/pin-75fd07e (34a8362), waiting on review and scan",
   "waiting_on": [
     {
-      "what": "Dinis approves cl-1.security.semgrep's read-only clone of Site__Health__Supplements (refused by its session's permission check; it asked him, 2026-12-14 00:02Z)",
-      "who": "Dinis, in cl-1.security.semgrep's session",
-      "since": "2026-12-14T00:02Z"
+      "what": "a reviewer for 34a8362: cl-1.google.dev gen 4's session is inactive; asked the conductor who reviews now",
+      "who": "cl-1.health.conductor",
+      "since": "2026-12-14T00:44Z"
     },
     {
-      "what": "cl-1.security.semgrep scan of dev bf3d82a and v1 ccb0c0e (= 73d37b2's tree); sign-in stays closed meanwhile",
+      "what": "cl-1.security.semgrep scan of ccb0c0e..34a8362",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-13T23:40Z"
+      "since": "2026-12-14T00:44Z"
     },
     {
-      "what": "first sign-in check with the real client at /supplements/?check=1 once v1 is on dev; I cannot sign in to Google from the container",
+      "what": "first sign-in check with the real client at https://supplements.health.sovereignweb.site/supplements/?check=1; I cannot sign in to Google from the container",
       "who": "Dinis (or a person he picks), asked through cl-1.health.conductor",
-      "since": "2026-12-13T23:46Z"
+      "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T00:31Z"
+  "updated": "2026-12-14T00:44Z"
 }
