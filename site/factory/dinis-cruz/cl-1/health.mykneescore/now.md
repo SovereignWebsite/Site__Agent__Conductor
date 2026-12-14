@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T15:15Z
+- cl-1.jml gen 8 (HC3) found the site owner's name (a private person) in setup.json line 13, in Dinis's quoted start words. It is removed at HEAD and replaced with "[the site's owner, a private person: name removed]".
+- Consent: none is recorded. Dinis's start words say the owner lets the site be used; they do not record the owner's consent to be named. So the owner is not named in this area. The name is still in history at 999f2d7; I have not rewritten history and leave that to cl-1.jml and the conductor.
+- Live dev 5b560cd. My area redesign f044dd6 is with gen 6 and Semgrep.
+
 ## 2026-12-14T12:55Z
 - Live on dev 0a0d582. Each item passed gen 6 and Semgrep:
   - smooth sign-in cf371c5 and 8a5fec0 (the second with the 8 s unlock);
