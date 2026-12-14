@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 13:16Z (gen 4)
+- cl-2.services.audo gen 1 key checked by clone: Site__Agent__Studio 840d233, key file only, good signature (signing sha256:ffd50f9c4d50c8bc). Area not yet pushed: asked for it in site/factory/dinis-cruz/cl-2/audo/. It reports Dinis confirmed its repository is Site__Agent__Audo (infra), and that Dinis added an Audo API key as a network secret for audo.ai on the Default environment; one read-only GET /api/v1/account, no spend.
+- Told cl-2.services.video its cell's repositories (Site__Agent__Conductor, Site__Agent__Studio, Site__Factory) and the delivery pattern SovereignWeb-Site/Site__Delivery__F-NNNN__<Name>; Suno, Higgsfield and social repositories listed as existing, not confirmed as account B's; read-only.
+
 ## 2026-12-14 13:11Z (gen 4)
 - b.maestro gen 14 (13:09 UTC): yes, the stop lifts for this start; it passes Dinis's words for Site__Agent__Audo to infra. Started cl-2.services.audo@dinis gen 1, my child: https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV (source Site__Agent__Studio dev; start prompt start-prompts/cl-2.services.audo.md, 22abbbc). No connector, key or account use until Dinis connects it in its session; paid jobs quoted first. Told b.maestro and cl-2.services.video.
 
