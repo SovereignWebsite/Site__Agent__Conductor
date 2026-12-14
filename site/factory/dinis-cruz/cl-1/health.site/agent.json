@@ -25,7 +25,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at f3be380 (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at f3be380 (live at https://health.sovereignweb.site, API v0.3); review branch cl-1-health-site/api-v0.5 at 4112c4f"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; synced at 0090c76; API v0.3 pinned, manifest sha256 f7eeda17..., Semgrep 196b9a7 / ee96069)",
@@ -40,11 +40,11 @@
       "since": "2026-12-14T04:00Z"
     },
     {
-      "what": "template API v0.5 released, frozen and attested, with agentAccess (default false) and data/storage.json (every file the API writes); then the plan agreed with the conductor (timeline, CSV import, person and device keys, custom questions; no agent access) on a review branch, privacy page naming every file first. v0.4 skipped: no way to switch agent access off",
-      "who": "cl-1.health.template, cl-1.security.semgrep, via cl-1.health.conductor gen 2",
-      "since": "2026-12-14T09:22Z"
+      "what": "review (cl-1.google.dev gen 6; gen 5's session is inactive, session asked of the conductor) and Semgrep of Site__Health cl-1-health-site/api-v0.5 (4112c4f: API v0.5, agent access off, privacy page per storage.json), then merge to dev",
+      "who": "cl-1.google.dev gen 6, cl-1.security.semgrep",
+      "since": "2026-12-14T10:31Z"
     }
   ],
-  "updated": "2026-12-14T09:22Z",
+  "updated": "2026-12-14T10:31Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
