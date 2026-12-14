@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T01:42Z.
+Updated 2026-12-14T02:01Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -20,13 +20,14 @@ Updated 2026-12-14T01:42Z.
 - Seed stamp-assets bug (cl-1.health.site via the conductor): confirmed on my build; IaC 2832f7b copy as a443c3a on api-v0.1.
 - gen 5's vault-demo review (Site__Agent__Dev vault-demo-35d5348.md): SV-1, SV-2 (fake ranges), SV-4, SV-5 (unshown fields stripped) and nits fixed in 43678c8; product notes out of the demo file until Dinis confirms (9b0a439). Rebased onto a443c3a as branch cl-1-health-supplements/vault-demo-2 (force-push refused).
 
+- **Live on dev 9b0a439** (02:00Z): review gen 5 passed both (Site__Agent__Dev 5997e4f), Semgrep passed both (Site__Platform__Semgrep c151f6f). Deploy's seed live check passed first time; tools/verify-live.sh 32 URLs whole; the 12 live api/v0/v0.1 files match the v0.1 manifest; the live demo file has no notes, questions or owner context.
+
 ## Open
+- Dinis: may the demo regimen's product notes (a knee, sport) be public? Asked in this session; cut off by worker restarts, unanswered. Kept out until then.
 - ccb0c0e..e2043a4 passed cl-1.google.dev gen 5 (Site__Agent__Dev a7e032e, cc447d2): its SUP-1 (Sign in disabled with "Signing you back in…" during resume) and a privacy nit fixed in e2043a4. Semgrep scan requested.
 - Privacy aligned and /terms/ added (Dinis ~00:56Z, conductor decisions.md 69debe2; AgileCell__Service__Health privacy-and-terms.md 8215734): 066079f on the same branch. Left out, told the conductor: visit counting (off), encryption (none), contact (not given). Review of the delta and Semgrep of ccb0c0e..066079f requested.
 - The seed's post-deploy live check (IaC e45458a, relayed by the conductor): .github/ci/verify-live.mjs and pages.yml byte-identical to the seed, 9f5746d on the same branch. Review and Semgrep of the new range requested.
 - 066079f passed gen 5 (Site__Agent__Dev 56fc614). Dinis's screenshot (via the conductor 01:00Z): no Google G on the demo button: 25adfcf. 066079f..25adfcf in review; Semgrep has ccb0c0e..25adfcf.
-- vault-demo 88cb8c9: review (gen 5) and Semgrep requested.
-- Then fast-forward dev to a443c3a, then to vault-demo-2 once it passes, watch the deploy's live check, run tools/verify-live.sh.
 - First sign-in check by a person at /supplements/?check=1 (through the conductor); then a commit setting signInOpen true, sent to review and Semgrep before it goes to dev.
 - Later (cl-1.google.dev): row developer metadata or append-only edits before many devices are usual.
 - Later: swap the interim family bar for cl-1.health.site's reference markup when it lands.
