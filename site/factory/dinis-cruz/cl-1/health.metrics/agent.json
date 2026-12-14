@@ -35,12 +35,17 @@
   "state": "gen 2: live v0.1.13 (dev 276a8e1): template API v0.3, G17 v0.10.0 persist 'device'; reviewed and attested (Site__Platform__Semgrep dd3d844)",
   "waiting_on": [
     {
+      "what": "template API v0.4 (ceae0f9): Semgrep's attestation of the frozen files, and the conductor's yes to the plan (CSV import of measurements and a measurements chart; no agent access)",
+      "who": "cl-1.security.semgrep; cl-1.health.conductor gen 2",
+      "since": "2026-12-14T09:19Z"
+    },
+    {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
       "who": "me, then cl-1.maestro",
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T06:00Z",
+  "updated": "2026-12-14T09:19Z",
   "previous_generations": [
     {
       "generation": 1,

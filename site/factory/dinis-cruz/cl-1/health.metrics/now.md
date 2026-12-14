@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T06:00Z.
+Updated 2026-12-14T09:19Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -17,6 +17,7 @@ Updated 2026-12-14T06:00Z.
 - Hold (conductor, 2026-12-14T05:41Z): template v0.4 (unreleased) has HC61-1, a ReDoS from a crafted CSV in its import. Stay on v0.3; copy neither v0.4 nor latest until the fix is released and attested. This site is on v0.3 and uses only G17.
 - Hold lifted (conductor, 2026-12-14T05:55Z): HC61-1 fixed in template 6992e93, attested (Site__Platform__Semgrep 8363086). Prefer released, frozen versions over latest; v0.4 only once released and attested, and only if this site needs something in it.
 - The conductor is now gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (its message, 2026-12-14T06:00Z; matches health/agent.json). Reports go there.
+- Template API v0.4 released (ceae0f9, manifest e02d3959..., relayed by the conductor 09:19Z); Semgrep still checking the frozen files. Cell rules: released AND attested before copying; new app-data files on the privacy page first; agent access (agent-grants, qr, grants.json) never enabled on a live site until Dinis decides. Proposed to the conductor (2026-12-14T09:19Z): take CSV import of measurements (planImport into the existing details sheet, no new app-data file) and a measurements chart (timeline(), pure); not custom questions, person or device keys, or agent access. Waiting for its yes and the attestation.
 
 ## Gen 1 record
 
