@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T01:10Z.
+Updated 2026-12-14T01:11Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -12,13 +12,15 @@ Updated 2026-12-14T01:10Z.
 
 - Dinis in this session ~01:04Z (decisions.md): the Supplement Stack vault as the demo (fictional-only rule lifted for that published data); timing, route, ingredients per nutrient, daily totals vs UK RNI and EFSA UL. Built: branch cl-1-health-supplements/vault-demo, 35d5348, on top of 25adfcf. Totals match the vault's totals.py output exactly (tests/totals.test.mjs). 41 tests pass.
 
+- Contact (Dinis via the conductor, decisions.md 1538eee; privacy-and-terms.md 0cdf426): "Contact us" mailto agent@riskmandate.ai in every footer and on /terms/: 26fa2fb on vault-demo.
+
 ## Open
 - ccb0c0e..e2043a4 passed cl-1.google.dev gen 5 (Site__Agent__Dev a7e032e, cc447d2): its SUP-1 (Sign in disabled with "Signing you back in…" during resume) and a privacy nit fixed in e2043a4. Semgrep scan requested.
 - Privacy aligned and /terms/ added (Dinis ~00:56Z, conductor decisions.md 69debe2; AgileCell__Service__Health privacy-and-terms.md 8215734): 066079f on the same branch. Left out, told the conductor: visit counting (off), encryption (none), contact (not given). Review of the delta and Semgrep of ccb0c0e..066079f requested.
 - The seed's post-deploy live check (IaC e45458a, relayed by the conductor): .github/ci/verify-live.mjs and pages.yml byte-identical to the seed, 9f5746d on the same branch. Review and Semgrep of the new range requested.
 - 066079f passed gen 5 (Site__Agent__Dev 56fc614). Dinis's screenshot (via the conductor 01:00Z): no Google G on the demo button: 25adfcf. 066079f..25adfcf in review; Semgrep has ccb0c0e..25adfcf.
-- vault-demo 35d5348: review (gen 5) and Semgrep requested.
-- Then fast-forward dev to 25adfcf, then to 35d5348 once it passes, watch the deploy's live check, run tools/verify-live.sh.
+- vault-demo 26fa2fb: review (gen 5) and Semgrep requested.
+- Then fast-forward dev to 25adfcf, then to 26fa2fb once it passes, watch the deploy's live check, run tools/verify-live.sh.
 - First sign-in check by a person at /supplements/?check=1 (through the conductor); then a commit setting signInOpen true, sent to review and Semgrep before it goes to dev.
 - Later (cl-1.google.dev): row developer metadata or append-only edits before many devices are usual.
 - Later: swap the interim family bar for cl-1.health.site's reference markup when it lands.

@@ -32,15 +32,15 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: v1 live on dev ccb0c0e, sign-in closed. Branch api-v0.1 at 25adfcf passed review, waits on Semgrep. On top, branch vault-demo 35d5348 (Dinis 01:04Z: the Supplement Stack vault as the demo; timing, route, ingredients, daily totals) in review and scan",
+  "state": "gen 1: v1 live on dev ccb0c0e, sign-in closed. Branch api-v0.1 at 25adfcf passed review, waits on Semgrep. On top, branch vault-demo 26fa2fb (Dinis 01:04Z: the Supplement Stack vault as the demo; timing, route, ingredients, daily totals; Contact us agent@riskmandate.ai) in review and scan",
   "waiting_on": [
     {
-      "what": "cl-1.google.dev gen 5 review of 25adfcf..35d5348 (vault demo, ingredients, totals)",
+      "what": "cl-1.google.dev gen 5 review of 25adfcf..26fa2fb (vault demo, ingredients, totals, contact)",
       "who": "cl-1.google.dev gen 5",
       "since": "2026-12-14T01:10Z"
     },
     {
-      "what": "cl-1.security.semgrep scan of ccb0c0e..35d5348 (api-v0.1 then vault-demo)",
+      "what": "cl-1.security.semgrep scan of ccb0c0e..26fa2fb (api-v0.1 then vault-demo)",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-14T01:10Z"
     },
@@ -50,5 +50,5 @@
       "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T01:10Z"
+  "updated": "2026-12-14T01:11Z"
 }
