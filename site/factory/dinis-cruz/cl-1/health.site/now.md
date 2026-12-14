@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T04:32Z
+- Semgrep on 63df4a9..bfe843c: hand review clean; insecure-innerhtml on health-nav.mjs triaged safe, and SH5-1 taken: ba271fd restores the signed-out nav from cloned nodes (no innerHTML). Live (deploy and its live check passed). Rescan, attestation and review of ba271fd asked.
 ## 2026-12-14T04:09Z
 - LIVE on the template's API v0.3: Site__Health dev fast-forwarded 63df4a9..bfe843c after cl-1.google.dev passed d95992d, 93aa07d, 59c9c5b (HS3 closed) and bfe843c. Pages 49210029969: the deploy's live check passed; verify-live 91 URLs from 15 pages whole; live /api/v0/v0.3/manifest.json hashes to f7eeda17...; in Chromium verifyRelease() passes (G17 v0.10.0), getConfig() is this site's, no errors. Semgrep asked for 63df4a9..bfe843c.
 ## 2026-12-14T04:06Z

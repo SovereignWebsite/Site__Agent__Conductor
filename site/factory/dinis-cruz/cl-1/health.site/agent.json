@@ -25,14 +25,14 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at bfe843c (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at ba271fd (live at https://health.sovereignweb.site)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; synced at 0090c76; API v0.3 pinned, manifest sha256 f7eeda17..., Semgrep 196b9a7 / ee96069)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE at Site__Health bfe843c on the template's API v0.3 (frozen, pinned, configured and locked; device sign-in; signed-in journey via js/health-nav.mjs); code-reviewed; Semgrep of 63df4a9..bfe843c asked",
+  "state": "gen 1: LIVE at Site__Health ba271fd on the template's API v0.3 (frozen, pinned, configured and locked; device sign-in; signed-in journey via js/health-nav.mjs); code-reviewed; Semgrep of 63df4a9..ba271fd asked",
   "waiting_on": [
     {
       "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
@@ -40,11 +40,11 @@
       "since": "2026-12-14T04:00Z"
     },
     {
-      "what": "Semgrep of Site__Health 63df4a9..bfe843c (API v0.3, the template's pages at 0090c76, health-nav.mjs; live)",
-      "who": "cl-1.security.semgrep",
+      "what": "Semgrep's attestation of Site__Health 63df4a9..ba271fd (hand review clean; insecure-innerhtml triaged, and removed in ba271fd per SH5-1); review of ba271fd",
+      "who": "cl-1.security.semgrep, cl-1.google.dev gen 5",
       "since": "2026-12-14T04:09Z"
     }
   ],
-  "updated": "2026-12-14T04:09Z",
+  "updated": "2026-12-14T04:32Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
