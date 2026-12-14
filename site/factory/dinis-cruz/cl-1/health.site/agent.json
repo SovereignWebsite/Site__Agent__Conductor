@@ -32,7 +32,7 @@
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE at Site__Health f3be380 on the template's API v0.3 (pinned at template 0090c76; v0.4 held for HC61-1)",
+  "state": "gen 1: LIVE at Site__Health 2e143f2 (tooling to f3be380) on the template's API v0.3; every commit code-reviewed and Semgrep-attested (Site__Platform__Semgrep 6a08c37)",
   "waiting_on": [
     {
       "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
@@ -40,11 +40,11 @@
       "since": "2026-12-14T04:00Z"
     },
     {
-      "what": "Semgrep scan of Site__Health b64c8e3..f3be380 (hand review of ba271fd..2e143f2 clean; SH6-1 done in a0c39f8 and f3be380); cl-1.google.dev passed 2e143f2, nits fixed in a0c39f8",
-      "who": "cl-1.security.semgrep (queued after the HC61 fix scan)",
-      "since": "2026-12-14T05:48Z"
+      "what": "template API v0.4 released, frozen and attested, then move the sync to it (and empty sync-overrides.txt)",
+      "who": "cl-1.health.template, cl-1.security.semgrep",
+      "since": "2026-12-14T06:03Z"
     }
   ],
-  "updated": "2026-12-14T06:00Z",
+  "updated": "2026-12-14T06:03Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

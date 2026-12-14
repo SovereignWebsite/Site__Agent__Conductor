@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T06:03Z
+- Semgrep attested Site__Health ba271fd..f3be380 (Site__Platform__Semgrep 6a08c37; SH6-1 closed). Every commit on dev is code-reviewed and attested; both queues empty. Next: template API v0.4 when released and attested.
 ## 2026-12-14T06:00Z
 - cl-1.health.conductor is gen 2: session_018yvwtLnVvwo6gA9RyuDa4d (messages there, not @parent). The v0.4 hold is lifted (HC61-1 fixed in template 6992e93, Semgrep 8363086); Site__Health stays on v0.3 until v0.4 is released and attested.
 ## 2026-12-14T05:49Z
