@@ -122,9 +122,14 @@
       "who": "Dinis, via cl-1.maestro (cl-1.jml: his call)",
       "since": "2026-12-14T15:16Z",
       "why_dinis": "a private person's name and a history rewrite: cl-1.jml says it is Dinis's call"
+    },
+    {
+      "what": "supplements agentic cell (Dinis 21:06:57Z, event fce472c1, supplements' session): which expert-role agents, as dedicated sessions or sub-agents, and Dinis's yes to start them",
+      "who": "Dinis, in this session (starting sessions); proposal from me and cl-1.maestro",
+      "since": "2026-12-14T21:08Z"
     }
   ],
-  "updated": "2026-12-14T16:47Z",
+  "updated": "2026-12-14T21:08Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

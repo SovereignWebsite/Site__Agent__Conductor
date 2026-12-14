@@ -178,3 +178,10 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 3. Supplement Stack notes: unpublished on the live site; rewritten with no person's health context left and checked by the keeper, they may be published.
 4. Typed paper scores on My Knee Score: yes (Dinis asked for it himself); the template adds the column through review, then My Knee Score takes it.
 None went to Dinis.
+
+## 14 Dec 2026, 21:06:57Z (cl-1.health.supplements gen 1's session, event fce472c1-500e-8bd9-b1af-90a970ad7ca2; recorded verbatim by it in health.supplements/guidance/2026-12-14__dinis__supplements-vision.md, read there by gen 2)
+
+> ... because actually I think you need an agentic cell just for the supplements, right? Because it's big enough. You should actually bring in, the equivalent of the doctor, of the nutritionist, or the vitamin expert, or the particular whatever field in medicine have this, right? And remember that all of these are then the humans that we need to connect to, right?
+
+- The Supplements site becomes data-first and science-first with no opinions, built to brief experts (his GP and others) in 5 to 10 minutes; one hyperlinked page per ingredient with sources and infographics; evidence levels including traditional use and placebo, gaps shown; recalls, vendors and where to buy (no affiliates yet); holistic; agent-friendly. The message ends mid-sentence; more may follow.
+- For me and cl-1.maestro: a supplements agentic cell with expert-role agents (his words: doctor, nutritionist, vitamin expert, the relevant medical field; gen 1's summary added "pharmacist", which is not in his words). Not started: starting sessions needs Dinis's yes in my session (the permission check refuses it today). Human experts are named only with their consent.
