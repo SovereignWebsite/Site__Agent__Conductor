@@ -19,3 +19,12 @@ Dinis's words are quoted in cl-1.health.conductor's ../health/decisions.md; I ha
 - Pushed: Site__Health dev fast-forwarded 71b7234..c43795c.
 - From now on I push to dev directly (review branches still allowed, Dinis 23:25Z via cl-1.maestro); review and Semgrep follow on the pushed commits.
 - Direction: Site__Health is a real-world site built on the template's API. When the template publishes /api/latest and pinned versions (v0.1 first, v0.2 in development), Site__Health consumes the API, pinned to v0.1, instead of copying the template's JavaScript. Today (checked 2026-12-14T00:23Z) https://health-check.template.sovereignweb.site/api/latest/ answers 404, so the copy at a pinned commit stays until v0.1 exists.
+
+## Dinis, 14 Dec 2026 about 00:35Z and 00:56Z (cl-1.health.conductor's session; its decisions.md f768ac6, 69debe2; read at source)
+> yes, keep sign-in across reloads on all sites
+
+> The design experiments actually. Keep it on a template for now. Yes, visit accounts and the live terms and the privacy page should basically just confirm what we're doing, what we're collecting, but also that all the data is stored on on Google, and no data come to us.
+
+- staySignedIn true (Site__Health 5f94382), privacy wording as the template's.
+- designs/ out of Site__Health; /privacy/ and /terms/ from AgileCell__Service__Health privacy-and-terms.md 8215734 (Site__Health 39b1a9e). No visit counting on this site. No contact line until Dinis gives one.
+- The post-deploy live check from the IaC seed (e45458a; Dinis in cl-1.infra's session: "yes, add the post-deploy check to the templates"): Site__Health 1ca5a39.

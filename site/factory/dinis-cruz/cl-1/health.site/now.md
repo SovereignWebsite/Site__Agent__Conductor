@@ -1,5 +1,9 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:01Z
+- 39b1a9e live and verified (74 URLs, 11 pages; /designs/ 404): designs on the template only; /privacy/ rebuilt and /terms/ back from the family's shared text, with this site's real facts; no contact line.
+- 1ca5a39: the IaC seed's post-deploy live check (verify-live.mjs, pages.yml blocks) copied byte for byte; the deploy now checks the live site against its manifest, deploys once more if short, fails if still short.
+- Asked: the footer's "Contact us" (agent@riskmandate.ai, template) stays or goes.
 ## 2026-12-14T00:54Z
 - cl-1.google.dev gen 5 passed 5f94382..6f8d5a2 (Site__Agent__Dev f1a6236); its nit (two landmarks labelled "Health family" on the design lab) fixed in 5ba1cfd: the credit aside is "Health family credit". Live; verify-live 91 URLs whole.
 ## 2026-12-14T00:51Z

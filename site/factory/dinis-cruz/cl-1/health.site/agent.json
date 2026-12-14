@@ -25,20 +25,15 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at 5ba1cfd (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at 1ca5a39 (live at https://health.sovereignweb.site)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; pinned at 75fd07e: reviewed PASS, Semgrep-attested)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE. Site__Health dev at 5ba1cfd (template 75fd07e; stay signed in; family bar on every page incl. design pages); verify-live passes; next: template API v0.2",
+  "state": "gen 1: LIVE. Site__Health dev at 1ca5a39 (template 75fd07e; privacy and terms from the family text; designs on the template only; the deploy now checks the live site itself); next: template API v0.2",
   "waiting_on": [
-    {
-      "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
-      "who": "Dinis, through cl-1.health.conductor",
-      "since": "2026-12-13T19:13Z"
-    },
     {
       "what": "first real Google sign-in on https://health.sovereignweb.site (needs a person); result to cl-1.gcp and cl-1.health.conductor",
       "who": "Dinis or anyone signing in",
@@ -48,8 +43,13 @@
       "what": "the template's API v0.2 released (frozen), with configure(config) for site config and site/js/api.mjs as the one place a site pins its version (cl-1.health.template doing both, 00:42Z); then review and Semgrep; Site__Health stays on the 75fd07e copy until then",
       "who": "cl-1.health.template, on Dinis's word",
       "since": "2026-12-14T00:45Z"
+    },
+    {
+      "what": "the footer's 'Contact us' (mailto:agent@riskmandate.ai, from the template): keep as the contact or remove until Dinis names one",
+      "who": "Dinis, through cl-1.health.conductor",
+      "since": "2026-12-14T01:01Z"
     }
   ],
-  "updated": "2026-12-14T00:54Z",
+  "updated": "2026-12-14T01:01Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
