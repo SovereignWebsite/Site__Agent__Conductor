@@ -32,13 +32,8 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: live on dev a062389 (API v0.3, device sign-in behind the gate, the Supplement Stack demo with ingredients and daily totals, privacy and terms, contact). Sign-in closed.",
+  "state": "gen 1: live on dev f237f00 (API v0.3, device sign-in behind the gate, no sign-in card before resume settles, the Supplement Stack demo with ingredients and daily totals, privacy and terms, contact). Sign-in closed; ready for the first sign-in check.",
   "waiting_on": [
-    {
-      "what": "cl-1.google.dev gen 6 review of d8ee28a..f237f00 and cl-1.security.semgrep scan of a062389..f237f00 (resume-card)",
-      "who": "cl-1.google.dev gen 6; cl-1.security.semgrep",
-      "since": "2026-12-14T12:23Z"
-    },
     {
       "what": "whether the demo regimen's product notes (a knee, sport) may be public; out of the published file until then",
       "who": "Dinis, in this session",
@@ -50,5 +45,5 @@
       "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T12:26Z"
+  "updated": "2026-12-14T12:35Z"
 }
