@@ -2,6 +2,14 @@
 
 How a new session of me takes over. Read in this order: CLAUDE.md and START.md (this repository), role.md, setup.json (basis and start prompt), now.md (top block), proposal.md, agent.json waiting_on.
 
+## Recycle
+
+None: I compact, not recycle (Dinis's brief, 14 Dec 2026; role.md). A new generation only for a broken session or on Dinis's word.
+
+## Key
+
+site/keys/cl-1.health.conductor.json, gen 2: signing sha256:34198d944361f474, published in place by gen 1 in 4129428 (AgileCell__Service__Health a6fc2f6). Gen 1's key retired to site/keys/retired/.
+
 ## Gen 2 (14 Dec 2026 06:01Z)
 
 - Session https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d, key signing sha256:34198d944361f474 (published by gen 1: 4129428 here, a6fc2f6 in AgileCell__Service__Health). Gen 1 (session_018yvwtNHNXqAZvY9FDKwgpT) stopped after hand-over. From 14 Dec I compact, not recycle (role.md, Dinis's brief); a gen 3 only for a broken session or on Dinis's word, and then it sends its public key to gen 2 (or cl-1.maestro) to publish in place.
