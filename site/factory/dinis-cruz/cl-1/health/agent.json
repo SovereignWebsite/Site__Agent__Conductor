@@ -114,9 +114,9 @@
       "since": "2026-12-14T09:19Z"
     },
     {
-      "what": "template API v0.5 (agentAccess option, default false; data/storage.json) frozen and attested, before Health moves off v0.3",
-      "who": "cl-1.health.template",
-      "since": "2026-12-14T09:23Z"
+      "what": "Semgrep freeze record for template API v0.5 (23cc418), before Health moves off v0.3",
+      "who": "cl-1.security.semgrep, via cl-1.health.template",
+      "since": "2026-12-14T10:28Z"
     },
     {
       "what": "My Knee Score: typing a score number for old paper results (needs a score column, a template change)?",
@@ -129,7 +129,7 @@
       "since": "2026-12-14T06:00Z"
     }
   ],
-  "updated": "2026-12-14T09:51Z",
+  "updated": "2026-12-14T10:30Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (seen reviewing from 14 Dec ~09:30Z; gen 5 was session_018yvwtQF3CTAj9iBRVhuHKG)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
