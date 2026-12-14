@@ -13,3 +13,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 13:55Z Supplements: Dinis's first sign-in check passed (iPhone); sign-in open 13:59Z (942ec2d).
 - 14:59Z cl-1.maestro relays Dinis's brief "A home, a cell and a workplace" (14 Dec): conductors compact, not recycle; recorded in role.md and restart.md.
 - 15:00Z template: API v0.7 frozen (9c3faa4, manifest a28d26df...1dcc): G17 v0.11.0, abortable resumeWithin, family-profile 15/15; reviewed; Semgrep 8a14dfd and freeze check 68f4a48. Health told to build it (15:02Z).
+- 15:01Z cl-1.maestro: join the Licence to Operate round. 15:02Z cl-1.licence-to-operate gen 4 opened my round (verified 4129428, f2dc7d5); none of my five members had joined. 15:05Z asked cl-1.jml for my JML review and told all five members to join.

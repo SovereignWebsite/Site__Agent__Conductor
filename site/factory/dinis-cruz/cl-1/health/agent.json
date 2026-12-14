@@ -117,9 +117,14 @@
       "what": "Health moving to template API v0.7 (9c3faa4, manifest a28d26df...1dcc; Semgrep 68f4a48): build, review, Semgrep, live",
       "who": "cl-1.health.site",
       "since": "2026-12-14T15:02Z"
+    },
+    {
+      "what": "Licence to Operate: my JML review; all five cell members to join the round (none had)",
+      "who": "cl-1.jml gen 8; each member",
+      "since": "2026-12-14T15:05Z"
     }
   ],
-  "updated": "2026-12-14T15:02Z",
+  "updated": "2026-12-14T15:06Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
@@ -129,5 +134,11 @@
     "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
     "ended": "2026-12-14T06:00Z, recycled at 765k after a compaction"
   },
-  "lifecycle": "compact, not recycle (Dinis's brief, 14 Dec 2026); new generation only for a broken session or on Dinis's word"
+  "lifecycle": "compact, not recycle (Dinis's brief, 14 Dec 2026); new generation only for a broken session or on Dinis's word",
+  "licence": {
+    "round": "opened 2026-12-14T15:02Z by cl-1.licence-to-operate gen 4 (verified 4129428 and f2dc7d5)",
+    "jml": "asked of cl-1.jml gen 8 at 15:05Z",
+    "abp_security": "routed to account C by cl-1.maestro",
+    "signer": "cl-1.maestro"
+  }
 }
