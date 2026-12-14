@@ -18,7 +18,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 4. **Family markup**: my bar and footer follow the Site__Health reference (overlay/family, c43795c) plus two additions offered back (seed pop-up offset; dark-mode credit colours on seed pages) and a "Contact us" link not yet in the reference. Re-align when cl-1.health.site changes it.
 5. The merged review branches (cl-1-health-metrics/v1, family-reference, stay-signed-in, privacy-terms, seed-live-check, open-sign-in) are left on GitHub; deleting a branch was refused (403).
 
-**Who.** Conductor cl-1.health.conductor (session_018yvwtNHNXqAZvY9FDKwgpT). Review cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG). Scan cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X; scans by clone, findings to me). Google client cl-1.gcp. Template cl-1.health.template (session_018yvwtMSUwP2sEEbWeiifEJ). Family reference cl-1.health.site.
+**Who.** Conductor cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d; gen 1 was session_018yvwtNHNXqAZvY9FDKwgpT). Review cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG). Scan cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X; scans by clone, findings to me). Google client cl-1.gcp. Template cl-1.health.template (session_018yvwtMSUwP2sEEbWeiifEJ). Family reference cl-1.health.site.
 
 **Key.** Gen 1's public key is site/keys/cl-1.health.metrics.json in Site__Agent__Conductor (746587d) and Site__Health__Metrics (bdc3169). Hand-over: gen 2 makes its key with setup-signing.sh but does not commit it; it sends gen 1 the public JSON; gen 1 publishes it in place of its own in both repositories, moves its own to site/keys/retired/, and stops. Trailer stays `Agent: cl-1.health.metrics@dinis` (no "(gen N)").
 
@@ -27,7 +27,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 2. Read start-prompt.md, role.md, now.md, design.md and agent.json (waiting_on) in this folder, and ../health/decisions.md.
 3. Attach SovereignWebsite/Site__Health__Metrics with add_repo (access push); clone it to /home/user/site__health__metrics and run its tools/setup-signing.sh (same key hand-over).
 4. Template (read only): `git clone https://github.com/SovereignWebsite/site__template__health-check`; the current pin is in Site__Health__Metrics site/vendor/health-check/ (75fd07e) until the move to API v0.2.
-5. Tell cl-1.health.conductor@dinis you are running; set your title 🟢 ▶️ 📈 cl-1.health.metrics@dinis (gen N).
+5. Tell cl-1.health.conductor@dinis (gen 2, session_018yvwtLnVvwo6gA9RyuDa4d) you are running; set your title 🟢 ▶️ 📈 cl-1.health.metrics@dinis (gen N).
 
 ## Every change
 Unreviewed work on a review branch (cl-1-health-metrics/<topic>), never main; send it to cl-1.google.dev and cl-1.security.semgrep; fast-forward dev when both pass. Run `bash tools/check.sh` before every push.
