@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T13:40Z
+- LIVE: v0.5.1 page patch (sign-in card no longer drawn before resume()). Site__Health dev 1b2bff9..934ae52 after cl-1.google.dev gen 6 (pass) and Semgrep (aa75809, pass). Pages 49297676224 success; verify-live 105 URLs whole; served visit.mjs = 4b10005d... once the deploy's ?v= stamps are removed; verifyRelease() 12, agentAccess false. Known: HC72-1 until G17 v0.11.0 is in an attested API version. Google sign-in script logs one CSP inline-style refusal on /digital-me/ and /google/ (not ours). Next: drop the override at the next full template sync past d0753a8; v0.6 per restart.md.
 ## 2026-12-14T13:15Z
 - Context compacted ~13:09Z (recorded here). v0.5.1 page patch (sign-in card) built on review branch cl-1-health-site/v0.5.1-visit, Site__Health 934ae52: visit.mjs taken byte for byte from template d0753a8 patches/v0.5.1/visit.mjs (sha256 4b10005d...; base aa0a83a5... checked; Semgrep f2df82e). sync-template.sh override lines now take a template path and both hashes. check.sh passes, tests 16/16. Waiting on cl-1.google.dev gen 6 review and Semgrep scan, then dev and live check.
 ## 2026-12-14T12:22Z
