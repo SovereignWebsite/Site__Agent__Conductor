@@ -24,3 +24,5 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-14 15:01Z | cl-3.maestro gen 13 | interim cell in T-051; emoji time-lapse F number re-asked of cl-4; services cell repo added to Dinis's list (replied: his word exists, 00:23 UTC 11 Dec, relayed 00:25Z)
 - 2026-12-14 15:01Z | cl-3.services.video gen 2 | home, cell, workplace named (Studio 2050f96); vault usupzx9j is a work vault, no people's data
 - 2026-12-14 15:01Z | cl-3.suno gen 2 | home, cell, workplace named (Suno a98eefc); waiting on Dinis in its session: compact hook, song yes, its lane, public or private vault
+- 2026-12-14 15:01Z | cl-3.maestro gen 13 | services cell and Site__Agent__ElevenLabs re-asked of infra via b.maestro (account-c outbox 2026-12-14), quoting Dinis; first asked 11 Dec, no answer
+- 2026-12-14 15:01Z | cl-3.elevenlabs gen 1 | home, cell, workplace named (Platform d522682, 65c1c8a); 371k tokens, 21.95 USD, 0 credits
