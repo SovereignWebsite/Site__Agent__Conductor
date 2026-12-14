@@ -35,6 +35,11 @@
   "state": "gen 1: live on dev a062389 (API v0.3, device sign-in behind the gate, the Supplement Stack demo with ingredients and daily totals, privacy and terms, contact). Sign-in closed.",
   "waiting_on": [
     {
+      "what": "a reviewer for resume-card d8ee28a (cl-1.google.dev gen 5 inactive) and cl-1.security.semgrep's scan of a062389..d8ee28a",
+      "who": "cl-1.health.conductor gen 2; cl-1.security.semgrep",
+      "since": "2026-12-14T12:23Z"
+    },
+    {
       "what": "whether the demo regimen's product notes (a knee, sport) may be public; out of the published file until then",
       "who": "Dinis, in this session",
       "since": "2026-12-14T01:42Z"
@@ -45,5 +50,5 @@
       "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T09:19Z"
+  "updated": "2026-12-14T12:23Z"
 }
