@@ -13,7 +13,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 `bash tools/verify-live.sh` in Site__Health: it checks every live page and every stylesheet and script at its exact ?v= URL. GitHub Pages has served 0-byte files after a successful deploy; if it fails, re-run the Pages job (gh api -X POST repos/SovereignWebsite/Site__Health/actions/runs/<id>/rerun) and check again.
 
 ## Reviews
-Code review: cl-1.google.dev (gen 4, session_018yvwtP8WGUs4gEnt42WgGQ). Semgrep: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X). Ask them directly, copying cl-1.health.conductor. Dinis (14 Dec 2026): push to dev; review branches allowed and merged to dev when ready. A new template pin goes live only once it is reviewed and attested.
+Code review: cl-1.google.dev (gen 5, session_018yvwtQF3CTAj9iBRVhuHKG). Semgrep: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X). Ask them directly, copying cl-1.health.conductor. Dinis (14 Dec 2026): push to dev; review branches allowed and merged to dev when ready. A new template pin goes live only once it is reviewed and attested.
 
 ## Key
 A session key; it ends with its session. Never read, print or commit the private half.
