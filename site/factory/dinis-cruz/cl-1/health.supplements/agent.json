@@ -14,7 +14,7 @@
     "basis": "Dinis in cl-1.health.conductor's session, 13 Dec 2026, about 23:33Z: \"start the supplements agent\" (start-prompt.md)"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.health.conductor@dinis (send_message)",
+  "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message); gen 1 was session_018yvwtNHNXqAZvY9FDKwgpT (told by gen 1, 2026-12-14 05:59Z)",
   "key": {
     "file": "site/keys/cl-1.health.supplements.json",
     "commit": "16a50b0",
@@ -45,5 +45,5 @@
       "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T05:55Z"
+  "updated": "2026-12-14T06:00Z"
 }
