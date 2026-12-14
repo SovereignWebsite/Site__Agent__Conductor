@@ -1,5 +1,13 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T02:00Z
+- Live on dev a5242e0:
+  - stamp-fix d1a7fca (the IaC seed stamp-assets.mjs): the live api/v0/v0.1 matches the manifest for 36 of 36 files.
+  - edit-scores (gen 5 pass b286d48; ES-1, ES-2 and the nit fixed in 076952c): the account menu with Sign out, a report for any result, editing answers and date, adding a past score, and delete.
+  - serve-check: 60 files, 0 mismatches.
+- Still waiting: Semgrep's attestation for 17b7920..a5242e0 (its hand review passed).
+- Next: API v0.2 (attested, Semgrep 1626683) on a review branch; sg-obs (waiting on Dinis); the profile (needs v0.3).
+
 ## 2026-12-14T01:58Z
 - Compacted at about 01:28Z.
 - Dev is at 17b7920: account and terms (reviewed by gen 5; Semgrep cd1b229) and verify-live are merged. Dev now has the top-right account control, My area and /terms/.
