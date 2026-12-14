@@ -39,10 +39,10 @@
       "since": "2026-12-13T19:33Z"
     },
     {
-      "what": "review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) of review branch cl-1-health-metrics/family-reference (ccbb3e9: bar and footer aligned with the Site__Health reference); then fast-forward dev",
-      "who": "cl-1.google.dev gen 4, cl-1.security.semgrep",
+      "what": "Semgrep scan of review branch cl-1-health-metrics/family-reference (ccbb3e9; cl-1.google.dev passed it); then fast-forward dev",
+      "who": "cl-1.security.semgrep",
       "since": "2026-12-14T00:31Z"
     }
   ],
-  "updated": "2026-12-14T00:31Z"
+  "updated": "2026-12-14T00:32Z"
 }

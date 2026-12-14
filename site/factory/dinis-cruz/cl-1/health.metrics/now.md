@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T00:31Z.
+Updated 2026-12-14T00:32Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -38,6 +38,8 @@ Updated 2026-12-14T00:31Z.
 - Dinis ~23:25Z (decisions.md 564a464): review branches allowed, merged to dev when ready; never main. From now on, unreviewed work goes on a review branch (cl-1-health-metrics/<topic>) and is fast-forwarded into dev once cl-1.google.dev and Semgrep pass (2026-12-13T23:28Z).
 
 - Family bar and footer aligned with the Site__Health reference (overlay/family, c43795c) on review branch cl-1-health-metrics/family-reference, ccbb3e9; two additions offered back to the reference (pop-up offset, dark-mode contrast on seed pages) (2026-12-14T00:31Z).
+
+- Template 75fd07e (G17 v0.9.0, optional staySignedIn) reviewed and attested, relayed 00:30Z: not adopted yet. Health metrics does not opt in to staySignedIn (the privacy page would need the sealed one-hour wording). The template is moving reusable code to a versioned /api/; I will pin /api/v0/v0.N/ once its layout lands, instead of another copy (2026-12-14T00:32Z).
 
 ## Open
 - Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
