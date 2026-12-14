@@ -1,9 +1,12 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 06:01Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 09:20Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
+
+- 06:02Z Signers refused gen 1's f734fd4 on its own push only; later pushes and Pages pass; no override asked (told cl-1.maestro). All keepers reported, no change.
+- 09:19Z template API v0.4 released and frozen (ceae0f9, manifest e02d3959...ee7f; reviewed; Semgrep checking frozen files). Relayed to all four keepers with cell rules: copy only once attested; name new app-data files on the privacy page first; agent access (agent-grants, AI provider gets the data key) stays OFF on live sites until Dinis decides after a security review.
 
 ## Gen 1 log
 

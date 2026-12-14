@@ -107,9 +107,19 @@
       "what": "visit counts: yes in cl-1.observability's session; counted pages",
       "who": "Dinis",
       "since": "2026-12-14T00:56Z"
+    },
+    {
+      "what": "agent access (template v0.4 agent-grants: full data key to an AI provider) on any health site: off until decided, after a security review",
+      "who": "Dinis",
+      "since": "2026-12-14T09:19Z"
+    },
+    {
+      "what": "Semgrep attestation of frozen template API v0.4 (ceae0f9) before any site copies it",
+      "who": "cl-1.security.semgrep, via cl-1.health.template",
+      "since": "2026-12-14T09:19Z"
     }
   ],
-  "updated": "2026-12-14T06:01Z",
+  "updated": "2026-12-14T09:20Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG, from 00:37Z 14 Dec)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
