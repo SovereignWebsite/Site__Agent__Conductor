@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 21:09Z (gen 4)
+- rec-02 v1.0 ready (video agent's check: OCR every 0.1 s, 1502 frames each, 0 email matches): vault 1xbx1xfl recordings/rec-02/work/v1.0/ (landscape, portrait, srt, post-brief.md). Sent to b.social (session_01Kw9UwF8CPq1t72KDUezjB7) with Dinis's words, ElevenLabs terms check and its own go with Dinis; links to come to me.
+- editor-2 key checked by clone: Site__Agent__Studio dcd6742, key file only, good signature (signing sha256:2725a5325c134f11).
+
 ## 2026-12-14 20:38Z (gen 4, later)
 - b.maestro routed rec-02 publishing to account B's social agent, b.social@SovereignWebsite.dinis (session_01Kw9UwF8CPq1t72KDUezjB7), with Dinis's words, vault path, post brief and the ElevenLabs terms check; it confirms with Dinis in its own session and sends me the links when live. Video agent told.
 
