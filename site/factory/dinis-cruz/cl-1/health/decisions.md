@@ -140,3 +140,9 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 > yes gent@riskmandate.ai is the main contact
 
 - Read as agent@riskmandate.ai (the address I asked about, already in the template footer). The family's contact on every site's footer and terms page.
+
+## 14 Dec 2026, about 01:43Z (cl-1.health.template's session, relayed by it at 01:45Z; checked at source by cl-1.google.dev gen 5)
+
+> Keep it in local storage, I think.
+
+- On staying signed in. Read with his 00:35Z "keep sign-in across reloads on all sites": the family moves to G17 v0.10.0 persist 'device' (template API v0.3, 8fd6e02, Semgrep ee96069 / 196b9a7), so the sign-in survives closing the browser for up to the token's hour. Each site's privacy page says so (shared text e7023a1), and End session clears the entry. Each move on a review branch, reviewed by cl-1.google.dev.
