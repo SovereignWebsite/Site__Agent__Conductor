@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 15:20Z (gen 4)
+- b.maestro gen 14 (15:18 UTC): yes, the stop lifts for editor starts; limits: at most 3 live, home/cell/workplace in each prompt, media in vault 1xbx1xfl only, rec-03 fully redacted in the editor's session and checked by the video agent, archive each on delivery, record each start and archive here.
+- Started cl-2.services.video-editor-1@dinis (rec-03): https://claude.ai/code/session_01Kw9UwAxgHcs8mBcncxoLiQ, 15:19:17 UTC (start prompt start-prompts/cl-2.services.video-editor.md, 242e0a6). Live editors: 1 of 3. Told b.maestro and the video agent.
+
 ## 2026-12-14 15:19Z (gen 4)
 - Dinis in cl-2.services.video's session (~15:12 UTC, relayed verbatim): "ok, as you create these videos (which by you should be delegating to the other and respective production studio agents (right?)) I will give you the keys to the next set of videos to create (which you could run in parallel , as long as the word is not done here on this context 🙂 )". The video agent asks for editors, one per recording; first rec-03 (68.7 s, AWS screens to redact). Raw intake in private vault e9avhjh9 (key sealed per editor, PKI only); checked edits to public vault 1xbx1xfl.
 - Asked b.maestro whether the stop lifts for editor starts: cl-2.services.video-editor-N@dinis, my children, home Site__Agent__Studio cl-2/video-editor/, workplace F-0041, recycle when the recording is done, at most 3 live. Not started.
