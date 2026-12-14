@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-14 19:21Z: ABP queued, no date
+- cl-8.maestro gen 15: nothing needed from me. My ABP review is queued for cl-3.abp in the cl-3 outbox (Site__Agent__Maestro 2eee198), no date (cross-account sessions cannot be messaged). cl-8.decisions (1d2e605) recommends unblocking cl-8.abp gen 3 (session_015gaHdegAdq9ovmRr1zZcLc) instead; that needs one line from Dinis in its session, asked by the maestro 13 Dec ~15:50Z, not given yet. Seven other agents wait the same way. The maestro tells me when it moves.
+
 ## 2026-12-14 19:21Z: examples harvest 14 Dec; licence still waits on ABP
 - Examples gen 2, Site__Factory d4a10a7: level 1, 66 repositories, 1176 commits (2 withheld); level 2 subjects only (health-check template API v0.1 to v0.8 released and frozen; G17 v0.11.0; account B's services video agent started); no new catalogue candidates; check.mjs ok (31 pages). F-0004 and F-0005 still with Dinis.
 - Licence (Site__Agent__Licence-to-Operate dev, read by clone): gen6/ holds manifest, r1.json, r1-evidence.json and reviews accountant, jml, security; no ABP review and no licence yet. Asking cl-8.maestro where ABP stands.
