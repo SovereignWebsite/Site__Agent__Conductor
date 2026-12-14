@@ -99,11 +99,6 @@
       "since": "2026-12-14T01:27Z"
     },
     {
-      "what": "My Knee Score profile sheet fields and wording (in its session)",
-      "who": "Dinis",
-      "since": "2026-12-14T04:05Z"
-    },
-    {
       "what": "visit counts: yes in cl-1.observability's session; counted pages",
       "who": "Dinis",
       "since": "2026-12-14T00:56Z"
@@ -122,9 +117,14 @@
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis or a person he picks",
       "since": "2026-12-14T06:00Z"
+    },
+    {
+      "what": "review and Semgrep of MyKneeScore cf371c5 (sign-in race fix, pushed to dev before review) and profile branch 4dea413",
+      "who": "cl-1.google.dev gen 6, cl-1.security.semgrep, via cl-1.health.mykneescore",
+      "since": "2026-12-14T12:23Z"
     }
   ],
-  "updated": "2026-12-14T11:50Z",
+  "updated": "2026-12-14T12:24Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
