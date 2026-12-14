@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T01:01Z.
+Updated 2026-12-14T01:10Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -10,12 +10,15 @@ Updated 2026-12-14T01:01Z.
 - Branch cl-1-health-supplements/v1 stays at 73d37b2 (a force-push after the rebase was refused); the rebased v1 was cl-1-health-supplements/v1-on-privacy, now on dev.
 - staySignedIn and the template move. First built on 75fd07e (34a8362); then, on the conductor's word (00:42Z), G17 from the template's frozen API v0.1 (48b87d3, manifest sha256 7765e2d4...e3a) as a same-origin copy at site/api/v0/v0.1/, checked by tests/api.test.mjs (314238f, branch cl-1-health-supplements/api-v0.1). CSS stays at 75fd07e. tools/verify-live.sh copied from Site__Health (run after every deploy). Earlier detail: pin 75fd07e (G17 v0.9.0) and staySignedIn (Dinis ~00:35Z, conductor decisions.md f768ac6, checked): branch cl-1-health-supplements/pin-75fd07e, 34a8362. Privacy wording made true for this site: Sign out here revokes at Google (g17 signOut); closing the tab without signing out leaves the access valid at Google until it expires (told the conductor 00:50Z). 43 tests pass.
 
+- Dinis in this session ~01:04Z (decisions.md): the Supplement Stack vault as the demo (fictional-only rule lifted for that published data); timing, route, ingredients per nutrient, daily totals vs UK RNI and EFSA UL. Built: branch cl-1-health-supplements/vault-demo, 35d5348, on top of 25adfcf. Totals match the vault's totals.py output exactly (tests/totals.test.mjs). 41 tests pass.
+
 ## Open
 - ccb0c0e..e2043a4 passed cl-1.google.dev gen 5 (Site__Agent__Dev a7e032e, cc447d2): its SUP-1 (Sign in disabled with "Signing you back in…" during resume) and a privacy nit fixed in e2043a4. Semgrep scan requested.
 - Privacy aligned and /terms/ added (Dinis ~00:56Z, conductor decisions.md 69debe2; AgileCell__Service__Health privacy-and-terms.md 8215734): 066079f on the same branch. Left out, told the conductor: visit counting (off), encryption (none), contact (not given). Review of the delta and Semgrep of ccb0c0e..066079f requested.
 - The seed's post-deploy live check (IaC e45458a, relayed by the conductor): .github/ci/verify-live.mjs and pages.yml byte-identical to the seed, 9f5746d on the same branch. Review and Semgrep of the new range requested.
 - 066079f passed gen 5 (Site__Agent__Dev 56fc614). Dinis's screenshot (via the conductor 01:00Z): no Google G on the demo button: 25adfcf. 066079f..25adfcf in review; Semgrep has ccb0c0e..25adfcf.
-- Then fast-forward dev to 25adfcf, watch the deploy's live check, run tools/verify-live.sh.
+- vault-demo 35d5348: review (gen 5) and Semgrep requested.
+- Then fast-forward dev to 25adfcf, then to 35d5348 once it passes, watch the deploy's live check, run tools/verify-live.sh.
 - First sign-in check by a person at /supplements/?check=1 (through the conductor); then a commit setting signInOpen true, sent to review and Semgrep before it goes to dev.
 - Later (cl-1.google.dev): row developer metadata or append-only edits before many devices are usual.
 - Later: swap the interim family bar for cl-1.health.site's reference markup when it lands.
