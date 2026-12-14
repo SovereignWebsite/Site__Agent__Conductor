@@ -115,7 +115,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-14T14:11Z",
+  "updated": "2026-12-14T15:01Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
@@ -144,5 +144,5 @@
     }
   ],
   "scheduled_task": "hourly at :10 UTC, bound to this session (Google platform cell since 18:36Z), created 2026-12-13T17:19Z with Dinis's permission. Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)",
-  "recycle": "no new generation sooner than two days after the current one started (gen 5: not before 2026-12-15T17:11Z); compact in between (Dinis, 2026-12-13 ~17:20Z, this session)"
+  "recycle": "none: conductors compact, never recycle; new generation only for a broken session or on Dinis's word (Dinis, 14 Dec article \"A home, a cell and a workplace\")"
 }

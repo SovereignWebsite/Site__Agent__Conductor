@@ -87,8 +87,7 @@
  "recycle": {
   "mark": null,
   "recycle_by": null,
-  "min_interval": "2 days from the current generation's start (gen 5: not before 2026-12-15T17:11Z)",
-  "rule": "no new generation sooner than two days after the current one started, whatever the context; compact in between (Dinis, 2026-12-13 17:20:10Z in gen 5's session, event dd91a11b; replaces the 600k rule of 11 Dec, event fcfe734a)",
+  "rule": "conductors compact, never recycle; a new generation only for a broken session or on Dinis's word (Dinis Cruz, \"A home, a cell and a workplace\", 14 Dec 2026 (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md), passed on by cl-1.maestro 14:59Z and read at source 15:00Z); replaces the two-day rule (13 Dec, event dd91a11b) and the 600k rule (11 Dec, event fcfe734a)",
   "mode": "compact",
   "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at 51d97aa (this home)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",

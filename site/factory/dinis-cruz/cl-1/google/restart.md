@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current, 2026-12-13T18:36Z)
 - 2026-12-13T18:36Z: the health check is handed over to cl-1.health.template@dinis (session_018yvwtMSUwP2sEEbWeiifEJ; Dinis 18:24Z). I keep the Google platform cell (AgileCell__Platform__Google, G17 with cl-1.google.dev, tool sites via their keepers) and support the health check on Google sign-in and Drive/Sheets only. Hand-over record: now.md 2026-12-13T18:36Z.
-- 2026-12-13T17:15Z: gen 5 (session_018yvwtPeU4b5vYGzpfPYfte, signing sha256:91ece45bbe31ee93) running; published by gen 4 in all four repositories at 17:13Z; gen 4 retired. Hourly task (:10 UTC, bound to this session) created 2026-12-13T17:19Z with Dinis's permission here. Watcher armed. No gen 6 before 2026-12-15T17:11Z (Recycle, Dinis ~17:20Z); compact in between. State and open items: now.md 2026-12-13T17:15Z.
+- 2026-12-13T17:15Z: gen 5 (session_018yvwtPeU4b5vYGzpfPYfte, signing sha256:91ece45bbe31ee93) running; published by gen 4 in all four repositories at 17:13Z; gen 4 retired. Hourly task (:10 UTC, bound to this session) created 2026-12-13T17:19Z with Dinis's permission here. Watcher armed. No gen 6: conductors compact, never recycle (Recycle section, Dinis 14 Dec article). State and open items: now.md 2026-12-13T17:15Z.
 - 2026-12-13T13:30Z: gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4) continues; ask cl-1.maestro for gen 5 at about 570k (Dinis's rule: no new generation before 600k; the "about 560k" in gen 4's start prompt was cl-1.maestro's error, corrected 13:31Z); hand-over to gen 5 below, kept current and now.md 2026-12-13T13:30Z.
 - 2026-12-13T12:10Z: health check dev 7bcdf9d live; all reviewed and attested; round 9 running; decisions for Dinis in now.md 2026-12-13T12:10Z.
 - 2026-12-13T10:28Z: Dinis's morning demo work landed and live (health check dev 4af2388): see now.md 2026-12-13T10:28Z. Open: Semgrep scan bb006a4..0d5d16d; Quick check save rule (Dinis); ChatGPT Note-CL-12.
@@ -78,10 +78,10 @@ The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compa
 5. Never use Claude's memory tools; your state lives in your repositories.
 
 ## Recycle
-- Dinis, 2026-12-13 ~17:20Z in gen 5's session: "Can you pause the creation of new generation to only have happen to every two days, since we lose the schedules task when it happen". So: no new generation of this agent sooner than two days after the current generation started (gen 5 started 2026-12-13T17:11Z: not before 2026-12-15T17:11Z), whatever the context. This replaces the 600k rule (Dinis, 11 Dec).
-- Until then, keep this session going through compaction (autocompact threshold ~784k): the hourly task and the watcher survive it; follow "After every compaction" below. Do not ask cl-1.maestro for a successor on context alone.
-- Once two days have passed, ask cl-1.maestro at the next wake where context is high; the successor runs before the autocompact threshold, with the hand-over below written by then.
-- The successor is started by cl-1.maestro@dinis, with generation N+1 in its title and in the running list.
+- Dinis Cruz, "A home, a cell and a workplace", 14 Dec 2026 (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md), passed on by cl-1.maestro 14:59Z and read at source 15:00Z: "Maestros and conductors now compact; they do not recycle." "A new generation happens only for a broken session, or when I say so." This replaces the two-day rule (Dinis, 13 Dec ~17:20Z) and the 600k rule before it.
+- So: never ask for a successor on context or time. Compact when Dinis triggers it or when auto compaction runs (threshold ~784k); after every compaction detect it, reload ("After every compaction" below; the home's SessionStart "compact" hook runs tools/after-compact.sh) and check I am on the right work, the right way.
+- Keep Git current as I go: state, hand-over notes, messages and the sessions list, so a compaction loses nothing ("Git is the memory. The context is a working copy.").
+- If this session breaks, or Dinis says so, cl-1.maestro@dinis starts the successor with generation N+1 in its title and the running list; the hand-over and Key sections below still apply.
 
 ## Key
 For a successor; order matters.
