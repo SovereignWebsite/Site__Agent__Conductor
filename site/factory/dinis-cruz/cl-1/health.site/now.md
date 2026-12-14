@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:10Z
+- Family credit: "Contact us" (agent@riskmandate.ai) after Privacy, matching Site__Health__Metrics 9837018; in the reference partial and the seed pages. Site__Health 53d9b07 live (deploy and live check passed).
 ## 2026-12-14T01:08Z
 - Contact agent@riskmandate.ai (Dinis ~01:04Z): Contact line on /terms/, footer link kept. Site__Health 5cb2e23 live (deploy and its live check passed; the line is served).
 ## 2026-12-14T01:03Z
