@@ -40,7 +40,7 @@
       "since": "2026-12-14T04:00Z"
     },
     {
-      "what": "review (cl-1.google.dev gen 6; gen 5's session is inactive, session asked of the conductor) and Semgrep of Site__Health cl-1-health-site/api-v0.5 (4112c4f: API v0.5, agent access off, privacy page per storage.json), then merge to dev",
+      "what": "review (cl-1.google.dev gen 6, session_018yvwtPKKdefAQhpEQAwnMK, forwarded by the conductor) and Semgrep of Site__Health cl-1-health-site/api-v0.5 (4112c4f: API v0.5, agent access off, privacy page per storage.json), then merge to dev",
       "who": "cl-1.google.dev gen 6, cl-1.security.semgrep",
       "since": "2026-12-14T10:31Z"
     }
