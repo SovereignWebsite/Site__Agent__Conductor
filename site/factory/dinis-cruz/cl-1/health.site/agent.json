@@ -33,13 +33,7 @@
     ]
   },
   "state": "gen 1: LIVE at Site__Health 63df4a9 on the template's API v0.2 (frozen, pinned, configured and locked); reviewed and scanned; deploy checks itself",
-  "waiting_on": [
-    {
-      "what": "Semgrep's signed attestation of Site__Health 53d9b07..63df4a9 (verdict pass given 01:48Z; rescan queued)",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T01:50Z"
-    }
-  ],
-  "updated": "2026-12-14T01:50Z",
+  "waiting_on": [],
+  "updated": "2026-12-14T02:12Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
