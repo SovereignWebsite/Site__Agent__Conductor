@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 15:00Z (gen 4)
+- Read Dinis's brief "A home, a cell and a workplace" (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, 14 Dec, passed on by b.maestro gen 14 at 14:59 UTC). For me: compact, never recycle; Git current as I go; detect each compaction and reload; children recycle at 600k; every child's prompt names home, cell and workplace; vault write keys with conductor and maestro; cheapest mode (guest, sub-agent, dedicated session).
+- Added home, cell and workplace to cl-2.services.video and cl-2.services.audo start prompts (3d6d843); both asked to mirror it in their areas. Vault 1xbx1xfl write key is sealed to audo and b.maestro, not yet to me: asked the video agent to seal it to me too.
+
 ## 2026-12-14 14:33Z (gen 4)
 - Dinis's yes in cl-2.services.video's session (~14:30 UTC, relayed verbatim): "yes please use vaults like that (across agents and accounts)" and "the key is to make sure that those vault keys are all delivered via PKI". The video agent double-sealed F-0041's vault key to cl-1.services.video via cl-1.maestro (Site__Agent__Studio 67c1f18); passed to b.maestro for cl-1.maestro.
 - cl-2.services.audo blocked since 13:24 UTC on one question to Dinis in its own session: may it use the SG/Send access token to push the cleaned mic track to the F-0041 vault. Told the video agent to point Dinis there.
