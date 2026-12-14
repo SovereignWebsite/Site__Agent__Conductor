@@ -122,14 +122,9 @@
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis or a person he picks",
       "since": "2026-12-14T06:00Z"
-    },
-    {
-      "what": "Semgrep attestation of Site__Health 4112c4f..1b2bff9 (live privacy fix)",
-      "who": "cl-1.security.semgrep, via cl-1.health.site",
-      "since": "2026-12-14T10:51Z"
     }
   ],
-  "updated": "2026-12-14T10:52Z",
+  "updated": "2026-12-14T11:05Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
