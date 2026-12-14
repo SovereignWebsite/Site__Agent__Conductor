@@ -98,9 +98,9 @@
       "since": "2026-12-13T19:14Z"
     }
   ],
-  "updated": "2026-12-13T23:48Z",
+  "updated": "2026-12-14T00:46Z",
   "reviewers": {
-    "code": "cl-1.google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ, from 19:01Z)",
+    "code": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG, from 00:37Z 14 Dec)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
   }
 }
