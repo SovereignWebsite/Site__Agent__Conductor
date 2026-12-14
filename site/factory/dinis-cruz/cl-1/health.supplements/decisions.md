@@ -10,3 +10,7 @@ I asked two questions; his answers, as chosen in this session:
 2. "Should the site start recording any of these?": **"Timing and route", "Ingredients per nutrient", "Totals vs UK references"**: add timing and oral or topical route to each supplement; record each product's nutrients and amounts; add up each nutrient across what is taken and show it against the UK RNI and EFSA upper limit, flagged incomplete where an amount is missing. Plain arithmetic, no AI, as information, not advice.
 
 Source read: the vault cloned read-only with its published read key, sgit-ai 0.27.0, 2026-12-14T01:04Z.
+
+## 14 Dec 2026, 13:51Z to 13:53Z: the first sign-in check
+
+Dinis opened /supplements/ on his iPhone (sign-in closed, as designed), then, on my pointer, /supplements/?check=1, and sent screenshots of the report: "Ok I got this". Report: 13:52:50Z signed in, scopes 5; 1. folder, sheet and app data file found or made: passed; 2. check entry added, edited and ticked: passed; 3. a 9437184-byte generated photo in 2 chunks (resumable start 200 with Location readable; 308 with Range bytes=0-8388607; final 200), read back: passed; 4. entry, tick and photo removed: passed. Per the start prompt, public sign-in may open after review, Semgrep and a person's first sign-in: the commit that opens it (Site__Health__Supplements 942ec2d) goes to review and Semgrep first.
