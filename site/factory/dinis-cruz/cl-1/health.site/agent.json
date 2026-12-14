@@ -35,16 +35,11 @@
   "state": "gen 1: LIVE at Site__Health 3483dda. API v0.2 move on review branch cl-1-health-site/api-v0.2 (63df4a9, rebase of 4d47f00): code review PASS (Site__Agent__Dev c1b2458); merges to dev once Semgrep's signed attestation of v0.2 lands and it scans the branch",
   "waiting_on": [
     {
-      "what": "Semgrep of Site__Health 322fe59..53d9b07 (live); code review of 6f8d5a2..53d9b07 passed (Site__Agent__Dev a94a641)",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T01:15Z"
-    },
-    {
       "what": "Semgrep's signed attestation of template API v0.2 (3172831) and its scan of Site__Health cl-1-health-site/api-v0.2 (63df4a9; code review passed, Site__Agent__Dev c1b2458), then merge to dev",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-14T01:24Z"
     }
   ],
-  "updated": "2026-12-14T01:27Z",
+  "updated": "2026-12-14T01:31Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

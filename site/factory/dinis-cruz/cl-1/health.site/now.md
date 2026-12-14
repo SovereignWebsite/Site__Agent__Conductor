@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:31Z
+- Semgrep passed Site__Health 322fe59..53d9b07 (Site__Platform__Semgrep d1e7100): every commit to 53d9b07 is reviewed and scanned. cl-1.google.dev passed api-v0.2 at 63df4a9 (Site__Agent__Dev c54da25). Semgrep's look at api-v0.2: v0.2 files match 3172831, configure() locked first, stamp-assets matches; its signed attestations of template v0.2 and of the branch to follow, then I merge.
 ## 2026-12-14T01:27Z
 - Round 5 fixed: dark-mode credit colours keyed on header.top (all four seed pages), so /policy/ gets them; Site__Health 3483dda live. Review branch rebased: api-v0.2 head 63df4a9 (same change as 4d47f00).
 - cl-1.google.dev gen 5 passed api-v0.2 at 4d47f00 (Site__Agent__Dev c1b2458): v0.2 identical to the template's, manifest as pinned, sync refuses every bad case, no v0.2 module reads config at load, settings unchanged, 11/11 tests. Waiting on Semgrep's v0.2 attestation, then merge.
