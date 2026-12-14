@@ -24,3 +24,16 @@ Read as, answering map.md section 6:
 > darken the colours just enough to pass
 
 - Answering the colour-contrast question: css/contrast.css darkens only the labels axe flagged, each by the least that passes 4.5:1. Site__Health__MyKneeScore dev, after f7661d3.
+
+## 2026-12-14 ~00:30Z, in this session
+
+> Okay, so I I I signed in and the sign in worked well, but then what happened? Nothing happened, right? [...] how can I see my last scores [...] we can expand now this from the current website [...] So we can expand now this part here of seeing the last scores.
+
+- Expand beyond the original: a signed-in confirmation with recent scores at the start, and a My scores page (review branch cl-1-health-mykneescore/my-scores).
+
+## 2026-12-14 ~00:35Z and ~00:40Z, in this session
+
+> Also, can we add observability straight away to this site? Because we want to see who's watching the site and who's actually seeing it. [...] the ability to see the traffic on the website.
+
+Asked how (the repository's CLAUDE.md says no tracking; the privacy page promised none; health data): "use our observability vault append pattern, which is well documented".
+- sg-obs from SovereignWebsite/Site__Template__Observability, FORKING.md route A, through cl-1.observability: anonymous page views and reading, no cookie, IP, user agent or fingerprint, nothing from forms. The privacy page will carry the disclosure and the Pause switch.

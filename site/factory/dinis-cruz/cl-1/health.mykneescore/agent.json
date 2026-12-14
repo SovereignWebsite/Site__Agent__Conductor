@@ -42,7 +42,17 @@
       "what": "first real sign-in and save on https://mykneescore.health.sovereignweb.site (Google error text, if any, to cl-1.gcp)",
       "who": "Dinis",
       "since": "2026-12-13T22:41Z"
+    },
+    {
+      "what": "sites/mykneescore.health.sovereignweb.site/site.json for sg-obs (route A)",
+      "who": "cl-1.observability",
+      "since": "2026-12-14T00:39Z"
+    },
+    {
+      "what": "review and Semgrep scan of review branch cl-1-health-mykneescore/my-scores",
+      "who": "cl-1.google.dev; cl-1.security.semgrep",
+      "since": "2026-12-14T00:39Z"
     }
   ],
-  "updated": "2026-12-14T00:05Z"
+  "updated": "2026-12-14T00:39Z"
 }

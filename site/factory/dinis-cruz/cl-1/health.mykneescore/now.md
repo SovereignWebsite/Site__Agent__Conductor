@@ -1,5 +1,9 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T00:39Z
+- Dinis signed in on the live site; the sheet "My Knee Score results" exists in that account (created 00:25:34Z), no result yet (he did not reach the result screen). The page gave no confirmation: fixed on review branch cl-1-health-mykneescore/my-scores (85e3bed): signed-in card with recent scores, and a My scores page (trend, every result, breakdown). Review and Semgrep asked.
+- Observability: Dinis chose sg-obs (vault append). Asked cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo) for route A setup; then I add sg-obs.js (pinned), connect-src https://dev.send.sgraph.ai, and the disclosure on privacy.html.
+
 ## 2026-12-14T00:05Z
 - Dinis (this session): sign in with Google at the start with one permission request; fold the light version row into the top bar. Built on review branch cl-1-health-mykneescore/sign-in-first (Dinis allows review branches, 564a464); cl-1.google.dev PASS (M1 fixed: signed in only after the Drive grant, the button retries a failed save; Chromium UI test), Semgrep PASS attested (07fe0bb..b14aabc). Merged to dev b14aabc, deployed, serve-check 47/47.
 - Live: the start card shows when the test opens; Google's pop-up has the five scopes; the version strip sits in the family bar row.
