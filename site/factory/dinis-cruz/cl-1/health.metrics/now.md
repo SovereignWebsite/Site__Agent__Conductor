@@ -61,7 +61,7 @@ Updated 2026-12-14T01:22Z.
 
 - 9837018 (Contact us) passed Semgrep (Site__Platform__Semgrep dd0179c); dev fast-forwarded to 9837018 (2026-12-14T01:21Z). Next: API v0.2 (3172831) instead of v0.1, once attested.
 
-- Hand-over written: restart.md top block (2026-12-14T01:22Z). Gen 2 to be started by cl-1.maestro.
+- Hand-over written and kept current: restart.md top block; recycle asked of cl-1.maestro at about 570k (correction 01:21Z) (2026-12-14T01:22Z). Gen 2 to be started by cl-1.maestro.
 
 ## Open
 - Safari on iPhone or iPad: sign-in not yet tried there (ask Dinis).

@@ -38,4 +38,4 @@ The Pages workflow runs the seed's live check itself (verify-live.mjs: every fil
 A session key; it ends with its session. Never read, print or commit the private half.
 
 ## Recycle
-At 600k context, ask cl-1.health.conductor; cl-1.maestro starts the next generation with this file as the brief.
+At about 570k context, ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying cl-1.health.conductor; it starts the next generation with this file as the brief (no new generation before 600k is reached in practice).
