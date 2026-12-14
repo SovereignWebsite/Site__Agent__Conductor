@@ -1,6 +1,8 @@
-# cl-3.promptugal.conductor: now (11 Dec 2026, 11:12 UTC)
+# cl-3.promptugal.conductor: now (14 Dec 2026, 13:12 UTC)
 
-Reports to cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, from ~16:32 UTC 7 Dec; gens 7 to 12 between 6 Dec 20:13 and 7 Dec 16:32). Cell told of gen 12 and the no-memory rule (14:03 UTC 7 Dec); rule added to role.md and to the start-prompt list in restart.md. 8 Dec: R14 (no repository changes by sessions; infra does them) and R16 (presence is not permission) in role.md; infra/factory wording, R14, R16 and the recycle rule in the start-prompt list. 11 Dec: recycle at 600k, not before (Dinis 10:44 UTC, e2afb83); compact hook present in this home; cell told. Licence condition still reads 375k: asked cl-3.maestro gen 13 to confirm the rule supersedes it. Context 291k at 11:10 UTC. cl-3.promptugal.research (~333k) no longer due for recycle.
+No recycle: from 14 Dec this conductor compacts instead of starting a successor (Dinis, 569d767); after each compaction reload per restart.md top block and log it here and in messages.md. Compactions so far: none.
+
+Reports to cl-3.maestro gen 13 (https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg, from ~16:32 UTC 7 Dec; gens 7 to 12 between 6 Dec 20:13 and 7 Dec 16:32). Cell told of gen 12 and the no-memory rule (14:03 UTC 7 Dec); rule added to role.md and to the start-prompt list in restart.md. 8 Dec: R14 (no repository changes by sessions; infra does them) and R16 (presence is not permission) in role.md; infra/factory wording, R14, R16 and the recycle rule in the start-prompt list. 11 Dec: recycle at 600k, not before (Dinis 10:44 UTC, e2afb83); compact hook present in this home; cell told. cl-3.maestro gen 13 confirmed 600k supersedes the licence's 375k (11 Dec); now superseded again by compact-not-recycle. Context 291k at 11:10 UTC. cl-3.promptugal.research (~333k) no longer due for recycle.
 
 cl-3.promptugal.research at ~333k: under the 600k mark, no recycle due (was flagged 7 Dec at the old mark).
 

@@ -1,5 +1,7 @@
 # cl-3.promptugal.conductor: how a new session takes over
 
+**Top block (read first, also after every compaction).** From 14 Dec 2026 this conductor does not recycle: no successor is started; this session (gen 2, https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz) keeps running and lets auto compaction happen (Dinis, 14 Dec ~12:53 and ~13:01 UTC, Site__Agent__Maestro CLAUDE.md 569d767). After a compaction: run date -u; re-read this top block, now.md (top), setup.json, role.md and the last 40 lines of messages.md; get_session for context_usage; record the compaction (time, tokens before and after) in now.md and messages.md; never use Claude's memory tools. Cell agents keep the 600k rule. The steps below are for a successor only if Dinis or the maestro starts one.
+
 1. Read this repository's CLAUDE.md and START.md, then this area: agent.json, role.md, now.md, and `twins/cl-6.editor/` (state.md first).
 2. Make your key: `bash tools/setup-signing.sh cl-3.promptugal.conductor@dinis <your-session-url>`; first commit only the key file (a successor's key goes in as `site/keys/cl-3.promptugal.conductor-<gen>.json`; mark the old one superseded in a later commit).
 3. Shallow clone the work repositories listed in agent.json (`git clone --depth 1 -b dev`). Account 6's live roster: Site__Agent__Maestro__Claude__6 `site/factory/dinis-cruz/account-f/sessions.json` (latest entry per name wins) and `sessions/*rotation.md`.

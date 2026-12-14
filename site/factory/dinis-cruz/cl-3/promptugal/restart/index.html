@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>cl-3.promptugal.conductor: how a new session takes over: cl-3.promptugal.conductor@dinis</title>
-<meta name="description" content="Read this repository's CLAUDE.md and START.md, then this area: agent.json, role.md, now.md, and twins/cl-6.editor/ (state.md first). Make your key: bash tools/setup-signing.sh…">
+<meta name="description" content="Top block (read first, also after every compaction). From 14 Dec 2026 this conductor does not recycle: no successor is started; this session (gen 2,…">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="conductor.b">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/restart/">
 <meta property="og:title" content="cl-3.promptugal.conductor: how a new session takes over: cl-3.promptugal.conductor@dinis">
-<meta property="og:description" content="Read this repository's CLAUDE.md and START.md, then this area: agent.json, role.md, now.md, and twins/cl-6.editor/ (state.md first). Make your key: bash tools/setup-signing.sh…">
+<meta property="og:description" content="Top block (read first, also after every compaction). From 14 Dec 2026 this conductor does not recycle: no successor is started; this session (gen 2,…">
 <meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="conductor.b">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="cl-3.promptugal.conductor: how a new session takes over: cl-3.promptugal.conductor@dinis">
-<meta name="twitter:description" content="Read this repository's CLAUDE.md and START.md, then this area: agent.json, role.md, now.md, and twins/cl-6.editor/ (state.md first). Make your key: bash tools/setup-signing.sh…">
+<meta name="twitter:description" content="Top block (read first, also after every compaction). From 14 Dec 2026 this conductor does not recycle: no successor is started; this session (gen 2,…">
 <meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/restart/">
 <link rel="stylesheet" href="/factory/dinis-cruz/cl-3/promptugal/_render/area.css">
@@ -33,6 +33,7 @@
 <div class="wrap layout">
 <main id="main">
 <h1 id="cl-3-promptugal-conductor-how-a-new-session-takes-over">cl-3.promptugal.conductor: how a new session takes over</h1>
+<p><strong>Top block (read first, also after every compaction).</strong> From 14 Dec 2026 this conductor does not recycle: no successor is started; this session (gen 2, <span class="url">https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz</span>) keeps running and lets auto compaction happen (Dinis, 14 Dec ~12:53 and ~13:01 UTC, Site__Agent__Maestro CLAUDE.md 569d767). After a compaction: run date -u; re-read this top block, <a href="/factory/dinis-cruz/cl-3/promptugal/#now">now.md</a> (top), <a href="/factory/dinis-cruz/cl-3/promptugal/setup/#setup-json">setup.json</a>, <a href="/factory/dinis-cruz/cl-3/promptugal/role/">role.md</a> and the last 40 lines of messages.md; get_session for context_usage; record the compaction (time, tokens before and after) in <a href="/factory/dinis-cruz/cl-3/promptugal/#now">now.md</a> and messages.md; never use Claude's memory tools. Cell agents keep the 600k rule. The steps below are for a successor only if Dinis or the maestro starts one.</p>
 <ol>
 <li>Read this repository's CLAUDE.md and START.md, then this area: <a href="/factory/dinis-cruz/cl-3/promptugal/setup/#agent-json">agent.json</a>, <a href="/factory/dinis-cruz/cl-3/promptugal/role/">role.md</a>, <a href="/factory/dinis-cruz/cl-3/promptugal/#now">now.md</a>, and <a href="/factory/dinis-cruz/cl-3/promptugal/twins/cl-6.editor/"><code>twins/cl-6.editor/</code></a> (state.md first).</li>
 <li>Make your key: <code>bash tools/setup-signing.sh cl-3.promptugal.conductor@dinis &lt;your-session-url&gt;</code>; first commit only the key file (a successor's key goes in as <code>site/keys/cl-3.promptugal.conductor-&lt;gen&gt;.json</code>; mark the old one superseded in a later commit).</li>
