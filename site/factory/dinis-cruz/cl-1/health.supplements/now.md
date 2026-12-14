@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T15:12Z. Cost line (get_session, 15:11Z): used_tokens 712662; cost_usd 65.82. Past the 600k mark: compaction mode (Dinis works in this session), conductor told.
+Updated 2026-12-14T15:14Z. ♻️ Recycling: gen 1 stopped new work at 712k context (conductor gen 2, 15:14Z); hand-over at the top of restart.md; cl-1.maestro starts gen 2.
 
 ## Live (Site__Health__Supplements dev 942ec2d, https://supplements.health.sovereignweb.site)
 - Home, /supplements/ (tick by day grouped by time of day; add, edit, delete; form, route, times of day; ingredients per nutrient; label photos; list and timeline; daily totals vs UK RNI and EFSA UL, flagged incomplete where amounts are missing), /privacy/ and /terms/ per AgileCell__Service__Health privacy-and-terms.md, "Contact us" agent@riskmandate.ai in every footer, family bar and footer on every page.

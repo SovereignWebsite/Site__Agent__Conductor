@@ -32,8 +32,13 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: live on dev 942ec2d with sign-in OPEN (API v0.3, device sign-in, the Supplement Stack demo with ingredients and daily totals, privacy and terms, contact). Every dev commit reviewed and Semgrep-attested.",
+  "state": "gen 1 recycling (712k context): no new work; hand-over in restart.md; gen 2 to be started by cl-1.maestro. Site live on dev 942ec2d with sign-in open.",
   "waiting_on": [
+    {
+      "what": "cl-1.maestro to start cl-1.health.supplements gen 2 (asked by cl-1.health.conductor gen 2, 15:14Z)",
+      "who": "cl-1.maestro",
+      "since": "2026-12-14T15:14Z"
+    },
     {
       "what": "cl-1.jml gen 8 to check SU1 and SU2 fixes; licence round with cl-1.licence-to-operate gen 4",
       "who": "cl-1.jml gen 8; cl-1.licence-to-operate gen 4",
@@ -45,5 +50,5 @@
       "since": "2026-12-14T01:42Z"
     }
   ],
-  "updated": "2026-12-14T15:12Z"
+  "updated": "2026-12-14T15:14Z"
 }
