@@ -32,7 +32,7 @@
       "SovereignWebsite/Site__Template__Health-Check: API v0.2 at 3172831 (site/api/v0/v0.2, copied whole); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.11 (dev 4002777): template API v0.2 copied whole, G17 from it; reviewed (Site__Agent__Dev 4fe744a) and attested (Site__Platform__Semgrep 8728783)",
+  "state": "gen 2: dev 884d365 (live v0.1.11 code: API v0.2; README note on the blocked GIS style); nothing open beyond Safari and family markup items in restart.md",
   "waiting_on": [
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
@@ -40,7 +40,7 @@
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T02:02Z",
+  "updated": "2026-12-14T02:03Z",
   "previous_generations": [
     {
       "generation": 1,
