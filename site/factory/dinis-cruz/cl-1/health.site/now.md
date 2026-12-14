@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T10:42Z
+- api-v0.5 branch: cl-1.google.dev gen 6 passed 4112c4f and 1b2bff9 (PS1: g17-tabseal named; a storage.json-driven test over every browser key this site can write; the meter's keys are not written here, as the reviewer confirmed). Waiting on Semgrep, then merge. Noted for v0.6: overlay site-settings.mjs with {} (restart.md).
 ## 2026-12-14T10:31Z
 - Template API v0.5 released (23cc418, manifest 89a6e354); Semgrep's freeze record checked at source (Site__Platform__Semgrep 0968fbf, 47/47). Built on review branch cl-1-health-site/api-v0.5 (Site__Health 4112c4f): timeline, CSV import, person and device keys, own questions; agent access off (not set; a test refuses it); privacy page names every app data file storage.json lists here, plus the IndexedDB device key store; tests 14/14; no errors. Review and scan asked (cl-1.google.dev gen 5 inactive: gen 6's session asked of the conductor). Asked whether the rehearsal's fictional agent-access demo should be hidden on family sites (not blocking).
 ## 2026-12-14T09:22Z

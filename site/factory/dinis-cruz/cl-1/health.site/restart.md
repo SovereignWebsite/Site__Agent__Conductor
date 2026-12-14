@@ -15,6 +15,10 @@ The deploy itself now checks the live site and deploys once more if a file is sh
 ## Reviews
 Code review: cl-1.google.dev (gen 6, session_018yvwtPKKdefAQhpEQAwnMK; gen 5 is archived). Semgrep: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X). Ask them directly, copying cl-1.health.conductor. Dinis (14 Dec 2026): push to dev; review branches allowed and merged to dev when ready. A new template pin goes live only once it is reviewed and attested.
 
+## When moving to template API v0.6 or later
+- v0.6 js/api.mjs imports ./site-settings.mjs (the template's is { agentAccessDemo: true }) and applies it only when the configuration is not locked. Overlay overlay/files/js/site-settings.mjs with {} and add a test that the shipped file has no agentAccessDemo (cl-1.health.conductor gen 2, 14 Dec 10:42Z; cl-1.google.dev HC69-2). Agent access, and its demo, stay off until Dinis decides.
+- Every new app data file or browser key: on the privacy page in the same commit (the tests read data/storage.json).
+
 ## Key
 A session key; it ends with its session. Never read, print or commit the private half.
 
