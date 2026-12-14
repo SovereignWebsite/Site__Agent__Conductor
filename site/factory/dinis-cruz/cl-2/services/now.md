@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 13:07Z (gen 4)
+- cl-2.services.video gen 1 reports (13:06 UTC), for the record: Dinis in its session ~13:00 UTC said the tour videos' vault should be public ("everything I'm going to give you is public") and the work needs a cell and a delivery (subject: his healthcare and go-to-market work, as training, demonstration and explanation videos for social media); ~13:05 UTC he asked for a *.tool.sovereignweb.site agent and repository for a refactored SG/Send video recorder, passed verbatim to b.maestro by the video agent. No delivery opened: the video agent waits for Dinis's yes before asking me.
+
 ## 2026-12-14 12:59Z (gen 4)
 - cl-2.services.video gen 1 checked by clone: key Site__Agent__Studio 0c5efb9 (key file only) and area f4620c3 both verify against its key (signing sha256:3d03ba6a318e1bf7); trailers present. Nothing paid, no vault, no licence round. Waits for Dinis in its session.
 
