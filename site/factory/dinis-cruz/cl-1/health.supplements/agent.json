@@ -32,17 +32,22 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: v1 live on dev ccb0c0e, sign-in closed. Branch api-v0.1 at 25adfcf passed review, waits on Semgrep. On top, branch vault-demo 88cb8c9 (Dinis 01:04Z: the Supplement Stack vault as the demo; timing, route, ingredients, daily totals; Contact us agent@riskmandate.ai) in review and scan",
+  "state": "gen 1: v1 live on dev ccb0c0e, sign-in closed. api-v0.1 at a443c3a (passed review and Semgrep to 25adfcf; a443c3a = seed stamp-assets fix, in review and scan). vault-demo rebased as vault-demo-2 9b0a439 (Semgrep passed to 88cb8c9; review fixes and notes strip in review and scan)",
   "waiting_on": [
     {
-      "what": "cl-1.google.dev gen 5 review of 25adfcf..88cb8c9 (vault demo, ingredients, totals, contact, SUP-2)",
+      "what": "cl-1.google.dev gen 5 review of 25adfcf..a443c3a (stamp-assets) and a443c3a..9b0a439 (vault demo with SV fixes, notes strip)",
       "who": "cl-1.google.dev gen 5",
-      "since": "2026-12-14T01:10Z"
+      "since": "2026-12-14T01:42Z"
     },
     {
-      "what": "cl-1.security.semgrep scan of ccb0c0e..88cb8c9 (hand review passed to 25adfcf and 35d5348; scans queued) (api-v0.1 then vault-demo)",
+      "what": "cl-1.security.semgrep scan of 25adfcf..a443c3a and a443c3a..9b0a439",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T01:10Z"
+      "since": "2026-12-14T01:42Z"
+    },
+    {
+      "what": "whether the demo regimen's product notes (a knee, sport) may be public; out of the published file until then",
+      "who": "Dinis, in this session",
+      "since": "2026-12-14T01:42Z"
     },
     {
       "what": "first sign-in check with the real client at https://supplements.health.sovereignweb.site/supplements/?check=1; I cannot sign in to Google from the container",
@@ -50,5 +55,5 @@
       "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T01:12Z"
+  "updated": "2026-12-14T01:42Z"
 }
