@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T09:19Z.
+Updated 2026-12-14T09:25Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -18,6 +18,7 @@ Updated 2026-12-14T09:19Z.
 - Hold lifted (conductor, 2026-12-14T05:55Z): HC61-1 fixed in template 6992e93, attested (Site__Platform__Semgrep 8363086). Prefer released, frozen versions over latest; v0.4 only once released and attested, and only if this site needs something in it.
 - The conductor is now gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (its message, 2026-12-14T06:00Z; matches health/agent.json). Reports go there.
 - Template API v0.4 released (ceae0f9, manifest e02d3959..., relayed by the conductor 09:19Z); Semgrep still checking the frozen files. Cell rules: released AND attested before copying; new app-data files on the privacy page first; agent access (agent-grants, qr, grants.json) never enabled on a live site until Dinis decides. Proposed to the conductor (2026-12-14T09:19Z): take CSV import of measurements (planImport into the existing details sheet, no new app-data file) and a measurements chart (timeline(), pure); not custom questions, person or device keys, or agent access. Waiting for its yes and the attestation.
+- Conductor gen 2 said yes (09:21Z) with conditions; Semgrep's v0.4 freeze check verified (Site__Platform__Semgrep fee187e, 46/46). Branch 1: cl-1-health-metrics/api-v0.4-csv-import, 551a36f: v0.4 copied whole, CSV import into the details sheet (js/measure-import.mjs, addMany), privacy paragraph in the same commit, agent access never imported (test). 47 tests. With cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK; gen 5 archived) and Semgrep (2026-12-14T09:25Z). Next: the chart, on its own branch, once this is live.
 
 ## Gen 1 record
 

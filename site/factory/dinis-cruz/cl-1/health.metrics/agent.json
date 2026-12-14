@@ -32,12 +32,12 @@
       "SovereignWebsite/Site__Template__Health-Check: API v0.3 at 8fd6e02 (site/api/v0/v0.3, copied whole); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.13 (dev 276a8e1): template API v0.3, G17 v0.10.0 persist 'device'; reviewed and attested (Site__Platform__Semgrep dd3d844)",
+  "state": "gen 2: live v0.1.13 (API v0.3, persist 'device'); v0.4 with CSV import on review branch cl-1-health-metrics/api-v0.4-csv-import (551a36f)",
   "waiting_on": [
     {
-      "what": "template API v0.4 (ceae0f9): Semgrep's attestation of the frozen files, and the conductor's yes to the plan (CSV import of measurements and a measurements chart; no agent access)",
-      "who": "cl-1.security.semgrep; cl-1.health.conductor gen 2",
-      "since": "2026-12-14T09:19Z"
+      "what": "review and scan of Site__Health__Metrics 276a8e1..551a36f (API v0.4, CSV import); fast-forward dev when both pass, then the measurements chart",
+      "who": "cl-1.google.dev gen 6 and cl-1.security.semgrep",
+      "since": "2026-12-14T09:25Z"
     },
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
@@ -45,7 +45,7 @@
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T09:19Z",
+  "updated": "2026-12-14T09:25Z",
   "previous_generations": [
     {
       "generation": 1,
