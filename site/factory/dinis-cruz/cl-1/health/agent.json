@@ -109,9 +109,9 @@
       "since": "2026-12-14T00:56Z"
     },
     {
-      "what": "agent access (template v0.4 agent-grants: full data key to an AI provider) on any health site: off until decided, after a security review",
+      "what": "agent access on the family sites: Dinis put it live on the template's own site (11:48Z, template session); family sites stay off until he says here which sites and which security review counts",
       "who": "Dinis",
-      "since": "2026-12-14T09:19Z"
+      "since": "2026-12-14T11:50Z"
     },
     {
       "what": "My Knee Score: typing a score number for old paper results (needs a score column, a template change)?",
@@ -124,7 +124,7 @@
       "since": "2026-12-14T06:00Z"
     }
   ],
-  "updated": "2026-12-14T11:05Z",
+  "updated": "2026-12-14T11:50Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

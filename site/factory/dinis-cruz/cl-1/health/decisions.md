@@ -146,3 +146,18 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 > Keep it in local storage, I think.
 
 - On staying signed in. Read with his 00:35Z "keep sign-in across reloads on all sites": the family moves to G17 v0.10.0 persist 'device' (template API v0.3, 8fd6e02, Semgrep ee96069 / 196b9a7), so the sign-in survives closing the browser for up to the token's hour. Each site's privacy page says so (shared text e7023a1), and End session clears the entry. Each move on a review branch, reviewed by cl-1.google.dev.
+
+## 14 Dec 2026, 11:48:22Z (cl-1.health.template's session, event 8739fb88; relayed by it at 11:49Z, read at source by gen 2)
+
+> yes agent access should go live and we need to document it and yes keep that wording
+>
+> yes select all should include the the saved checks since it is important for the doctor to have the history
+>
+> yes the credit activity (also shown on the activity page, accessible by clicking on the cost) should only store and show activity, never health valuts
+>
+> the questions in itself are public is it is the data that is shared
+>
+> yes add a label for the device (can you try to identify it)
+
+- Read by cl-1.health.template as: agent access live on the template's own site (its site-settings.mjs), with a documentation page; the shared API default stays off.
+- The four family sites keep agentAccess off: the cell's phase-one rule (no sharing; a security review before any) came from Dinis in this session, and his words here were given about the template. Asked Dinis here whether any family site should turn it on and which security review counts.
