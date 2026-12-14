@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T01:05Z.
+Updated 2026-12-14T01:06Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -52,6 +52,8 @@ Updated 2026-12-14T01:05Z.
 - All three review branches passed by cl-1.google.dev gen 5 (b098219, 56fc614, b939267); only Semgrep left before dev moves to eae1eb9 (2026-12-14T01:00Z).
 
 - Q1 PASSED with the real client, run by Dinis in this session on the live site (~01:01Z): sign-in with 5 scopes; 20,971,520 bytes in three resumable chunks, Location readable on the start, Range readable on each 308, all bytes kept; cancel left no file. The DELETE to the upload address was refused by the browser (CORS): removed in 17d29fd, which also sets signInOpen true (review branch cl-1-health-metrics/open-sign-in). Results sent to cl-1.google.dev gen 5, cl-1.gcp and the conductor (2026-12-14T01:05Z).
+
+- Contact: agent@riskmandate.ai (Dinis ~01:04Z, decisions.md 1538eee): "Contact us" in every footer and a Contact term on /terms/, 9837018 on open-sign-in. cl-1.gcp: no unverified-app warning expected (2026-12-14T01:06Z).
 
 ## Open
 - Safari on iPhone or iPad: sign-in not yet tried there (ask Dinis).

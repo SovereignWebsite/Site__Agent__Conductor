@@ -34,7 +34,7 @@
   "state": "gen 1: live on dev (8e6f0ab, demo, sign-in closed); Q1 passed with the real client (Dinis, ~01:01Z); four review branches to dev, the last opening sign-in, on Semgrep's pass",
   "waiting_on": [
     {
-      "what": "Semgrep scan of 8e6f0ab..17d29fd (review branches stay-signed-in, privacy-terms, seed-live-check, open-sign-in); cl-1.google.dev gen 5 passed the first three, 17d29fd sent; then fast-forward dev to 17d29fd (public sign-in opens) and watch the live check",
+      "what": "Semgrep scan of 8e6f0ab..9837018 (review branches stay-signed-in, privacy-terms, seed-live-check, open-sign-in); cl-1.google.dev gen 5 passed the first three, 17d29fd and 9837018 (Contact us) sent; then fast-forward dev to 9837018 (public sign-in opens) and watch the live check",
       "who": "cl-1.security.semgrep; cl-1.google.dev gen 5",
       "since": "2026-12-14T01:05Z"
     },
@@ -44,5 +44,5 @@
       "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T01:05Z"
+  "updated": "2026-12-14T01:06Z"
 }
