@@ -81,7 +81,7 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2 from 06:00Z: took over; all four sites live on template API v0.3 with device sign-in (G17 v0.10.0); HC61-1 fixed (template 6992e93, attested 8363086), v0.4 hold lifted; Supplements sign-in waits on a first check",
+  "state": "gen 2 from 06:00Z: took over; all four sites live (Metrics on template API v0.4 from 09:36Z, others on v0.3) with device sign-in (G17 v0.10.0); HC61-1 fixed (template 6992e93, attested 8363086), v0.4 hold lifted; Supplements sign-in waits on a first check",
   "waiting_on": [
     {
       "what": "Supplements first sign-in check (supplements/?check=1)",
@@ -124,9 +124,9 @@
       "since": "2026-12-14T09:19Z"
     }
   ],
-  "updated": "2026-12-14T09:28Z",
+  "updated": "2026-12-14T09:37Z",
   "reviewers": {
-    "code": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG, from 00:37Z 14 Dec)",
+    "code": "cl-1.google.dev gen 6 (seen reviewing from 14 Dec ~09:30Z; gen 5 was session_018yvwtQF3CTAj9iBRVhuHKG)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
   },
   "previous": {
