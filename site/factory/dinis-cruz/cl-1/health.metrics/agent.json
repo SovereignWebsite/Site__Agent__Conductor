@@ -35,12 +35,17 @@
   "state": "gen 2: live v0.1.16 (dev d321c6a): API v0.4, CSV import, measurements chart, device sign-in with no sign-in card before resume settles; nothing open with review or Semgrep",
   "waiting_on": [
     {
+      "what": "Licence to Operate round entry and JML review for gen 2",
+      "who": "cl-1.licence-to-operate gen 4; cl-1.jml gen 8",
+      "since": "2026-12-14T15:02Z"
+    },
+    {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
       "who": "me, then cl-1.maestro",
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T12:36Z",
+  "updated": "2026-12-14T15:02Z",
   "previous_generations": [
     {
       "generation": 1,
