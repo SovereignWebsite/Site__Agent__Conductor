@@ -1,6 +1,6 @@
 # Dinis's decisions in this session (cl-1.health.supplements)
 
-## 14 Dec 2026, about 01:04Z: the Supplement Stack vault
+## 14 Dec 2026, 01:02:18Z: the Supplement Stack vault (event 3f2aec44-24e8-4bf5-8461-ca29b1488fd3 in this session; answers to my two questions 01:04:05Z, event 9203100c-a635-474b-a847-16619da0dfbd)
 
 His message, quoted: "hi please see this vault https://sgit.ai/demos/vaults/supplement-stack/index.html which has the first good batch of data to add to this site"
 
@@ -13,4 +13,4 @@ Source read: the vault cloned read-only with its published read key, sgit-ai 0.2
 
 ## 14 Dec 2026, 13:51Z to 13:53Z: the first sign-in check
 
-Dinis opened /supplements/ on his iPhone (sign-in closed, as designed), then, on my pointer, /supplements/?check=1, and sent screenshots of the report: "Ok I got this". Report: 13:52:50Z signed in, scopes 5; 1. folder, sheet and app data file found or made: passed; 2. check entry added, edited and ticked: passed; 3. a 9437184-byte generated photo in 2 chunks (resumable start 200 with Location readable; 308 with Range bytes=0-8388607; final 200), read back: passed; 4. entry, tick and photo removed: passed. Per the start prompt, public sign-in may open after review, Semgrep and a person's first sign-in: the commit that opens it (Site__Health__Supplements 942ec2d) goes to review and Semgrep first.
+Events in this session: 9ee9ba48-a6f6-4277-8ff0-d57b49ba9a45 (13:52:19Z, "Humm, just tried it and it says that the signin is not enabled") and fa43e8ef-19de-4ef5-9b8e-71822923a063 (13:53:37Z, "Ok I got this", with the report screenshots). Dinis opened /supplements/ on his iPhone (sign-in closed, as designed), then, on my pointer, /supplements/?check=1, and sent screenshots of the report: "Ok I got this". Report: 13:52:50Z signed in, scopes 5; 1. folder, sheet and app data file found or made: passed; 2. check entry added, edited and ticked: passed; 3. a 9437184-byte generated photo in 2 chunks (resumable start 200 with Location readable; 308 with Range bytes=0-8388607; final 200), read back: passed; 4. entry, tick and photo removed: passed. Per the start prompt, public sign-in may open after review, Semgrep and a person's first sign-in: the commit that opens it (Site__Health__Supplements 942ec2d) goes to review and Semgrep first.

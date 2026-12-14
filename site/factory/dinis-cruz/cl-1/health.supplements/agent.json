@@ -35,10 +35,15 @@
   "state": "gen 1: live on dev 942ec2d with sign-in OPEN (API v0.3, device sign-in, the Supplement Stack demo with ingredients and daily totals, privacy and terms, contact). Every dev commit reviewed and Semgrep-attested.",
   "waiting_on": [
     {
+      "what": "cl-1.jml gen 8 to check SU1 and SU2 fixes; licence round with cl-1.licence-to-operate gen 4",
+      "who": "cl-1.jml gen 8; cl-1.licence-to-operate gen 4",
+      "since": "2026-12-14T15:12Z"
+    },
+    {
       "what": "whether the demo regimen's product notes (a knee, sport) may be public; out of the published file until then",
       "who": "Dinis, in this session",
       "since": "2026-12-14T01:42Z"
     }
   ],
-  "updated": "2026-12-14T13:58Z"
+  "updated": "2026-12-14T15:12Z"
 }

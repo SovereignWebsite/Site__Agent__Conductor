@@ -17,6 +17,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Key
 A session key; it ends with its session. Never read, print or commit the private half.
+For a successor (set-up standard 6.3, Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md): the successor makes its key and sends its PUBLIC key file to this generation (never the private half). This generation, as its last commit in each repository and signed by its own key, copies its own site/keys/cl-1.health.supplements.json unchanged but for `status: retired` and a `retired` note to site/keys/retired/cl-1.health.supplements-gen1.json, and puts the successor's public key in place at site/keys/cl-1.health.supplements.json; then it stops pushing. Do this in Site__Agent__Conductor and in Site__Health__Supplements. The key is not in SovereignWebsite__IaC team/keys.json, so no Factory retirement is needed first.
 
 ## Recycle
 At 600k context, ask cl-1.health.conductor (the session in agent.json reports_to) for the next generation; hand over through now.md.
