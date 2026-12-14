@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T05:48Z
+- cl-1.google.dev passed b64c8e3. Pain editor's summary (axe summary-name) fixed by taking body-figure.mjs alone from template b411f32 (one line; the template's other page changes since 0090c76 touch v0.4, held): new tools/sync-overrides.txt, recorded in template.json "overrides". Site__Health 2e143f2 live (deploy and live check passed; the fix is served). Review asked; Semgrep to ask.
 ## 2026-12-14T05:45Z
 - Hold on template v0.4 (HC61-1, ReDoS in its CSV import): Site__Health stays on v0.3; the sync never copies latest or a version in progress.
 - Round 7: the example pages answered 404 because js/visit-pages.mjs routes example steps to them; synced again in b64c8e3 (live), with a test over every route. The pain-editor summary with no text (axe, dark mode) is template code; asked of cl-1.health.template through the conductor.
