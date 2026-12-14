@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T00:32Z.
+Updated 2026-12-14T00:44Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -41,7 +41,10 @@ Updated 2026-12-14T00:32Z.
 
 - Template 75fd07e (G17 v0.9.0, optional staySignedIn) reviewed and attested, relayed 00:30Z: not adopted yet. Health metrics does not opt in to staySignedIn (the privacy page would need the sealed one-hour wording). The template is moving reusable code to a versioned /api/; I will pin /api/v0/v0.N/ once its layout lands, instead of another copy (2026-12-14T00:32Z).
 
+- Dinis ~00:35Z (decisions.md f768ac6): stay signed in across reloads on all sites. Done on review branch cl-1-health-metrics/stay-signed-in, 47a8358: pin 75fd07e (G17 v0.9.0), staySignedIn, resume() at load once sign-in opens, privacy "Staying signed in" section. Sign out here does revoke at Google (g17 signOut); closing the tab does not (2026-12-14T00:44Z).
+
 ## Open
+- cl-1.google.dev gen 4's session is inactive (send_message refused); asked the conductor which session reviews now.
 - Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
 - Test sign-in on iPhone or iPad Safari once the client exists (Dinis); (G17 v0.8.0 err.reason: done in a4d0cc8).
 - Q1 from the review, before switching sign-in on: with the real client, upload a file over 8 MiB and cancel one; if Location is not readable, add a multipart fallback for small files.

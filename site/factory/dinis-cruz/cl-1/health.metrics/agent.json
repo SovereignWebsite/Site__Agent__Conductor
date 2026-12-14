@@ -28,7 +28,7 @@
       "SovereignWebsite/Site__Health__Metrics dev (attached, push)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check, pinned at 8646e94 (G17 v0.8.0) since a4d0cc8"
+      "SovereignWebsite/Site__Template__Health-Check: dev pinned at 8646e94; 75fd07e (G17 v0.9.0) on review branch cl-1-health-metrics/stay-signed-in"
     ]
   },
   "state": "gen 1: live on dev (8e6f0ab), fully reviewed (cl-1.google.dev) and Semgrep-attested (Site__Platform__Semgrep 8bf8332, 5aa65b8), nothing open; public sign-in waits only on Q1",
@@ -39,10 +39,10 @@
       "since": "2026-12-13T19:33Z"
     },
     {
-      "what": "Semgrep scan of review branch cl-1-health-metrics/family-reference (ccbb3e9; cl-1.google.dev passed it); then fast-forward dev",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T00:31Z"
+      "what": "review and Semgrep scan of review branch cl-1-health-metrics/stay-signed-in (47a8358, on ccbb3e9 which cl-1.google.dev passed): template 75fd07e, staySignedIn, privacy wording; then fast-forward dev. cl-1.google.dev gen 4's session is inactive; asked the conductor who reviews now",
+      "who": "reviewer to be named by cl-1.health.conductor; cl-1.security.semgrep",
+      "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T00:32Z"
+  "updated": "2026-12-14T00:44Z"
 }
