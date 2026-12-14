@@ -5,19 +5,104 @@
  "generation": 1,
  "account": "cl-1 (account A)",
  "parent": {
-  "agent": "cl-1.health.conductor@dinis",
+  "agent": "cl-1.health.conductor@dinis (gen 1; gen 2 from 14 Dec 06:00Z, session_018yvwtLnVvwo6gA9RyuDa4d)",
   "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT"
  },
- "started_at": "2026-12-13T18:35Z",
+ "started_at": "2026-12-13T18:35:16Z",
  "basis": {
   "words": "Can you also start an agent here to create a version of this My Niche score, which is literally should look exactly like this website, which by the way it's owned by [the site's owner, a private person: name removed], so we can use it all of it. And basically we need to do the exact same thing, but with the data stored in Google Drive and with the Google login. https://mykneescore.com And this should go on the domain and repo mykneescore.health.sovereignweb.site",
   "where": "cl-1.health.conductor@dinis's session, session_018yvwtNHNXqAZvY9FDKwgpT",
   "when": "2026-12-13T18:33:54Z",
-  "event": "49799ae3",
-  "seen": "relayed by cl-1.health.conductor in my start prompt; not read at source by me"
+  "event": "49799ae3-8b9d-437b-bbe6-abc0eefdba48",
+  "seen": "relayed by cl-1.health.conductor in my start prompt (not read first hand by me); read at source by cl-1.jml gen 8/9 (Site__Agent__JML 385f3ba, evidence.md MK1)"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/health.mykneescore/start-prompt.md",
  "lane": "Rebuild mykneescore.com as a static, client-side site that looks and works the same, with Google sign-in and results in the person's own Google Drive.",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
- "role_file": "role.md next to this file"
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/health.mykneescore/",
+  "access": "push",
+  "push_works": "9867922"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Health__MyKneeScore",
+   "branch": "dev",
+   "role": "the site I keep (review branches cl-1-health-mykneescore/*)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "5b560cd"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Health-Check",
+   "branch": "dev",
+   "role": "the frozen API I pin (v0.3, 8fd6e02)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "8fd6e02"
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "branch": "dev",
+   "role": "seed files (stamp-assets.mjs, verify-live.mjs)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "2832f7b"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Design",
+   "branch": "dev",
+   "role": "cl-1.design's My area proposal",
+   "access": "read",
+   "push_needed": false,
+   "checked": "87f847c"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.health.mykneescore.json",
+  "commit": "9867922",
+  "signing_fingerprint": "sha256:1747f6d4b23bf019",
+  "previous_generations": "none"
+ },
+ "title": "🟢 ▶️ 🦵 cl-1.health.mykneescore@dinis (gen 1)",
+ "wake": "self-paced health round (ScheduleWakeup), about hourly, while Dinis's /loop runs",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a. Dinis's start rule here: 'Recycle at 600k context by asking me'",
+  "mode": "recycle (asked of Dinis at 600k)",
+  "compact_hook": "Site__Agent__Conductor .claude/settings.json SessionStart 'compact' (fired 14 Dec ~01:28Z)",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.health.conductor@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "round open (Site__Agent__Licence-to-Operate now.md, 14 Dec ~15:09Z); JML review by cl-1.jml gen 8/9 (Site__Agent__JML 385f3ba)"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh",
+   "Google Drive connector, once, read only (14 Dec 00:39Z)"
+  ],
+  "present_not_used": [
+   "Claude Docs connector",
+   "api.mistral.ai (proxy credential)",
+   "dev.send.sgraph.ai (proxy credential)"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-14T15:17Z"
 }

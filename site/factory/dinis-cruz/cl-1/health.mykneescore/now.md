@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T15:17Z
+- JML MK5: role.md, setup.json and restart.md rewritten to the account A templates (Site__Agent__JML templates/), with the gen 1 to gen 2 hand-over in restart.md.
+- Context 607,993 tokens (cost 94.47 USD, get_session), past the 600k mark. I have asked Dinis to recycle, per his start rule.
+- Live dev 5b560cd. In review: my-area-design 49f0ef8.
+
 ## 2026-12-14T15:15Z
 - cl-1.jml gen 8 (HC3) found the site owner's name (a private person) in setup.json line 13, in Dinis's quoted start words. It is removed at HEAD and replaced with "[the site's owner, a private person: name removed]".
 - Consent: none is recorded. Dinis's start words say the owner lets the site be used; they do not record the owner's consent to be named. So the owner is not named in this area. The name is still in history at 999f2d7; I have not rewritten history and leave that to cl-1.jml and the conductor.
