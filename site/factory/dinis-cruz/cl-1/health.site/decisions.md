@@ -10,3 +10,12 @@ Dinis's words are quoted in cl-1.health.conductor's ../health/decisions.md; I ha
 ## No sharing in phase one
 - Basis: the same words: "for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff."
 - Use: overlay config `sharing: false` (template 4da256b); doctor/ and its files left out of the sync; the rehearsal banner names only Drive.
+
+## Dinis in this session, 14 Dec 2026 (about 2026-12-14T00:23Z)
+> Yes, push c43795c to Site__Health dev
+
+> from now on. Push to dev. Also, by the way, you are going to try to reuse as much files in JavaScript from this site, right? https://health-check.template.sovereignweb.site/ In a way, this site is a demo, not a demo, it's a real world example of sites that should be built on top of the API. So the logic is that API should be the one that you use here. And again, that's why we need to introduce what we're doing there right now, which is the /API/latest, which you should be consuming, but you could also pin specific versions that they're working on. And then we'll take it from there. In fact, let me ask them to pin version 0.1 and then start working on version 0.2.
+
+- Pushed: Site__Health dev fast-forwarded 71b7234..c43795c.
+- From now on I push to dev directly (review branches still allowed, Dinis 23:25Z via cl-1.maestro); review and Semgrep follow on the pushed commits.
+- Direction: Site__Health is a real-world site built on the template's API. When the template publishes /api/latest and pinned versions (v0.1 first, v0.2 in development), Site__Health consumes the API, pinned to v0.1, instead of copying the template's JavaScript. Today (checked 2026-12-14T00:23Z) https://health-check.template.sovereignweb.site/api/latest/ answers 404, so the copy at a pinned commit stays until v0.1 exists.

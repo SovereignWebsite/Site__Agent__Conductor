@@ -25,31 +25,31 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev (push; key 71b7234; still at the seed); review branch cl-1-health-site/white-label: 7a29a74 (no client id), then sign-in on from ef2f32d; head c43795c (template 8646e94)"
+      "SovereignWebsite/Site__Health dev at c43795c (live at https://health.sovereignweb.site); review branch cl-1-health-site/white-label merged"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; pinned at 8646e94: reviewed PASS, Semgrep-attested)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: Site__Health c43795c (review branch) reviewed and Semgrep PASS in full (Site__Platform__Semgrep 8bf8332), sign-in included; the only blocker is the dev push permission in this session",
+  "state": "gen 1: LIVE. Site__Health dev at c43795c (template 8646e94, Google sign-in on), deployed and checked; pushing to dev directly from now on (Dinis); next: consume the template's API once /api/v0.1 exists",
   "waiting_on": [
-    {
-      "what": "permission in this session to push Site__Health dev (fast-forward to c43795c, which reviews and Semgrep have passed): refused by the session's permission check as a live deploy on a relayed instruction",
-      "who": "Dinis, in this session (session_018yvwtLcShUd1RyeR1Ch5ut): approve the push or add a permission rule",
-      "since": "2026-12-13T19:15Z"
-    },
     {
       "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
       "who": "Dinis, through cl-1.health.conductor",
       "since": "2026-12-13T19:13Z"
     },
     {
-      "what": "first real Google sign-in on https://health.sovereignweb.site (needs dev live with ef2f32d, and a person to sign in); result to cl-1.gcp and cl-1.health.conductor",
-      "who": "after the dev push, 7d249d9 pin and Semgrep",
-      "since": "2026-12-13T19:31Z"
+      "what": "first real Google sign-in on https://health.sovereignweb.site (needs a person); result to cl-1.gcp and cl-1.health.conductor",
+      "who": "Dinis or anyone signing in",
+      "since": "2026-12-14T00:29Z"
+    },
+    {
+      "what": "the template's API: /api/v0.1 pinned and /api/latest published at health-check.template.sovereignweb.site (404 today), so Site__Health can consume it instead of copying",
+      "who": "cl-1.health.template, on Dinis's word",
+      "since": "2026-12-14T00:29Z"
     }
   ],
-  "updated": "2026-12-13T22:32Z",
-  "title": "🔴 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
+  "updated": "2026-12-14T00:29Z",
+  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

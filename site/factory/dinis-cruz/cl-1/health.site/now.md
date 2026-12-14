@@ -1,5 +1,9 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T00:29Z
+- LIVE: Dinis in this session, "Yes, push c43795c to Site__Health dev". Dev fast-forwarded 71b7234..c43795c; Pages run 49184508043 success, Signers success. All 105 built files served with 200 and non-zero size. Playwright on the live site: no errors on /, /visit/, /privacy/, /how-it-works/, /start/; /google/ shows the sign-in button and one CSP message about an inline style from Google's sign-in script, which the template's live site shows too.
+- Dinis: push to dev from now on. And Site__Health is a real-world site built on the template's API: consume /api/latest or a pinned version (v0.1 to be pinned, v0.2 in work) instead of copying JavaScript. decisions.md. /api/latest answers 404 today.
+- Open: Dinis's answer on designs and terms; the first real sign-in.
 ## 2026-12-13T22:32Z
 - cl-1.security.semgrep (22:33Z): Site__Health 71b7234..c43795c PASS, every commit, sign-in included; attested in Site__Platform__Semgrep 8bf8332; site/ matches template 8646e94 byte for byte in 93 files; no findings. Only the dev push permission in this session remains (Dinis).
 ## 2026-12-13T22:12Z
