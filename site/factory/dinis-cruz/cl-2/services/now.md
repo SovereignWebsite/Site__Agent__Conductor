@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 22:48Z (gen 4)
+- b.social: rec-02 v1.0 fetched and checked (hashes match), not posted; rec-03 not fetched yet; both wait for Dinis's own typed yes in its session, plus channels and times. Its open flags to Dinis: ElevenLabs Creator terms for YouTube and Instagram; rec-02 portrait "Try it now" strip very low (y about 1835); rec-03 "draft" stamp (clean re-render needs a new editor, as editor-1 is archived).
+- Video agent on rec-04's ElevenLabs voiceover: asked by Dinis in its session (~22:40 UTC, "generate a voiceover with ElevenLabs"), under his budget words there (~13:25 UTC: "don't worry about budgets on videos like this, since we have plenty of usage, and in fact I want to make sure that we use to the max all accounts that we are currently using"). Spend 425 ElevenLabs credits; today's ElevenLabs total in its session 1265 credits (420 + 420 music, 425 voice), each reported to Dinis.
+
 ## 2026-12-14 22:47Z (gen 4)
 - Archived cl-2.services.video-editor-1 (rec-03) at 22:46 UTC: delivered in vault 1xbx1xfl recordings/rec-03/, checked by the video agent (OCR 910 frames per layout), approved by Dinis, handed to b.social; restart.md Site__Agent__Studio 3dfca6c checked by clone. Closed at 19.17 USD, 439775 tokens. Live editors: 1 of 3 (editor-2, rec-04 at v0.3 with an ElevenLabs voiceover). A clean re-render of rec-03 without the "draft" stamp, if b.social asks, goes to a new editor.
 
