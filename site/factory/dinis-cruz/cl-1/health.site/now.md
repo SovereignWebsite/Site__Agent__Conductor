@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T00:33Z
+- cl-1.google.dev gen 4 passed Site__Health 49512b3..322fe59 (8/8; Site__Agent__Dev reviews/Site__Health/49512b3..322fe59.md): copies byte-identical to template 75fd07e, client id matches clients.json, sharing off, visitLabel generic, staySignedIn off. This closes the review gap after 49512b3. 322fe59 live (106 files checked). 2954306 (family reference alignment with cl-1.health.metrics) deploying; Semgrep asked for c43795c..322fe59.
 ## 2026-12-14T00:32Z
 - Live f397c8f: Health metrics in the family bar (its site answers 200), and named on home and privacy. Deploy succeeded; checked live.
 - Pushed 322fe59 to dev: template 75fd07e (G17 v0.9.0, "what we know about you", delete chosen checks). staySignedIn left off (Dinis's call for this site, asked). admin/decisions/ (the template's own decisions record) left out. Privacy page: delete chosen check-ups from History.
