@@ -29,23 +29,18 @@
       "SovereignWebsite/Site__Health__Metrics dev (attached, push)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check: API v0.3 at 8fd6e02 (site/api/v0/v0.3, copied whole); CSS at 75fd07e"
+      "SovereignWebsite/Site__Template__Health-Check: API v0.4 at ceae0f9 (site/api/v0/v0.4, copied whole; agent access never imported); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.13 (API v0.3, persist 'device'); v0.4 with CSV import on review branch cl-1-health-metrics/api-v0.4-csv-import (551a36f)",
+  "state": "gen 2: live v0.1.14 (dev 4b2b467): template API v0.4, CSV import of measurements, device sign-in; next the measurements chart",
   "waiting_on": [
-    {
-      "what": "re-review and scan of 551a36f..4b2b467 (HM1 to HM7 fixed); then fast-forward dev to 4b2b467, then the measurements chart",
-      "who": "cl-1.google.dev gen 6 and cl-1.security.semgrep",
-      "since": "2026-12-14T09:32Z"
-    },
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
       "who": "me, then cl-1.maestro",
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T09:32Z",
+  "updated": "2026-12-14T09:36Z",
   "previous_generations": [
     {
       "generation": 1,
