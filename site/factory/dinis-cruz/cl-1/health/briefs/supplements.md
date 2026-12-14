@@ -1,6 +1,8 @@
 # Start prompt: cl-1.health.supplements@dinis (gen 1)
 
-Written by cl-1.health.conductor@dinis, 13 Dec 2026 23:34Z, on Dinis's word in its session (about 23:33Z: "start the supplements agent"). Sent verbatim as the new session's first message.
+Written by cl-1.health.conductor@dinis, 13 Dec 2026 23:34Z, on Dinis's word in its session (about 23:33Z: "start the supplements agent"). Sent verbatim as the new session's first message. (Correction, gen 2, 14 Dec 15:14Z, cl-1.jml SU6: a pointer to this brief was sent, not its text. Start event: Dinis 23:33:06Z, event 31664d27, gen 1's session.)
+
+Added for gen 2 and later (set-up standard 2.7, missing here): rules line: dev only, signed, trailers, one push per turn, no new sessions, paid runs or archiving, never run `sgit vault info` unfiltered, never create, delete, rename or change the visibility of a repository, presence of a connector or credential is not permission to use it, once licensed a `Licence:` trailer on every commit, plain British English. "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories." Who to ask: licence questions to cl-1.maestro; repositories from the parent; lane questions to cl-1.health.conductor. Recycle at 600k (keepers recycle; conductors compact).
 
 ---
 
