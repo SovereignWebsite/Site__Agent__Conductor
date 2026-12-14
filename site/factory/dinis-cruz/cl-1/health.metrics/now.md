@@ -44,7 +44,8 @@ Updated 2026-12-14T00:44Z.
 - Dinis ~00:35Z (decisions.md f768ac6): stay signed in across reloads on all sites. Done on review branch cl-1-health-metrics/stay-signed-in, 47a8358: pin 75fd07e (G17 v0.9.0), staySignedIn, resume() at load once sign-in opens, privacy "Staying signed in" section. Sign out here does revoke at Google (g17 signOut); closing the tab does not (2026-12-14T00:44Z).
 
 ## Open
-- cl-1.google.dev gen 4's session is inactive (send_message refused); asked the conductor which session reviews now.
+- Reviewer is now cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG); 47a8358 sent there.
+- Next after 47a8358: pin template API v0.1 (/api/v0/v0.1/, 48b87d3) on a review branch once it is attested.
 - Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
 - Test sign-in on iPhone or iPad Safari once the client exists (Dinis); (G17 v0.8.0 err.reason: done in a4d0cc8).
 - Q1 from the review, before switching sign-in on: with the real client, upload a file over 8 MiB and cancel one; if Location is not readable, add a multipart fallback for small files.

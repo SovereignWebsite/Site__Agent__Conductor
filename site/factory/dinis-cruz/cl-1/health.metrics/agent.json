@@ -39,8 +39,13 @@
       "since": "2026-12-13T19:33Z"
     },
     {
-      "what": "review and Semgrep scan of review branch cl-1-health-metrics/stay-signed-in (47a8358, on ccbb3e9 which cl-1.google.dev passed): template 75fd07e, staySignedIn, privacy wording; then fast-forward dev. cl-1.google.dev gen 4's session is inactive; asked the conductor who reviews now",
-      "who": "reviewer to be named by cl-1.health.conductor; cl-1.security.semgrep",
+      "what": "review (cl-1.google.dev gen 5, session_018yvwtQF3CTAj9iBRVhuHKG) and Semgrep scan of review branch cl-1-health-metrics/stay-signed-in (47a8358, on ccbb3e9 which gen 4 passed); then fast-forward dev",
+      "who": "cl-1.google.dev gen 5; cl-1.security.semgrep",
+      "since": "2026-12-14T00:44Z"
+    },
+    {
+      "what": "template API v0.1 (48b87d3, /api/v0/v0.1/, manifest sha256 7765e2d4...) attested by review and Semgrep; then pin it on a review branch instead of the copy (the conductor: after 47a8358 lands)",
+      "who": "cl-1.google.dev gen 5, cl-1.security.semgrep (through cl-1.health.template)",
       "since": "2026-12-14T00:44Z"
     }
   ],
