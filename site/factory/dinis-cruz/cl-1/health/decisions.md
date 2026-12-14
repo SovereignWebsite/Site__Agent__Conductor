@@ -185,3 +185,9 @@ None went to Dinis.
 
 - The Supplements site becomes data-first and science-first with no opinions, built to brief experts (his GP and others) in 5 to 10 minutes; one hyperlinked page per ingredient with sources and infographics; evidence levels including traditional use and placebo, gaps shown; recalls, vendors and where to buy (no affiliates yet); holistic; agent-friendly. The message ends mid-sentence; more may follow.
 - For me and cl-1.maestro: a supplements agentic cell with expert-role agents (his words: doctor, nutritionist, vitamin expert, the relevant medical field; gen 1's summary added "pharmacist", which is not in his words). Not started: starting sessions needs Dinis's yes in my session (the permission check refuses it today). Human experts are named only with their consent.
+
+## 14 Dec 2026, 21:31:56Z (cl-1.health.supplements gen 1's session, event 8eb3a1ee; recorded verbatim in the same guidance file)
+
+> we need to make it super easy for agents to find the data we have collected and have mapped the provenance. For example for each product that can be bought from the market we should be able to find everything about it, including (very importantly) all ingredients and formulations
+
+- Supplements: provenance for every value; per product, full ingredients and formulation, each traced to its source (guidance principles 10 and 11).
