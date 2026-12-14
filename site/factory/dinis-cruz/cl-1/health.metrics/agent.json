@@ -31,17 +31,12 @@
       "SovereignWebsite/Site__Template__Health-Check: dev pinned at 8646e94; 75fd07e (G17 v0.9.0) on review branch cl-1-health-metrics/stay-signed-in"
     ]
   },
-  "state": "gen 1: live on dev (8e6f0ab), fully reviewed (cl-1.google.dev) and Semgrep-attested (Site__Platform__Semgrep 8bf8332, 5aa65b8), nothing open; public sign-in waits only on Q1",
+  "state": "gen 1: live on dev (8e6f0ab, demo, sign-in closed); Q1 passed with the real client (Dinis, ~01:01Z); four review branches to dev, the last opening sign-in, on Semgrep's pass",
   "waiting_on": [
     {
-      "what": "Semgrep scan of 8e6f0ab..eae1eb9 (review branches stay-signed-in, privacy-terms, seed-live-check; all three passed by cl-1.google.dev gen 5: Site__Agent__Dev b098219, 56fc614, b939267); then fast-forward dev to eae1eb9 and watch the first run of the seed's live check",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T01:00Z"
-    },
-    {
-      "what": "Q1 run with the real client: a person signs in at https://metrics.health.sovereignweb.site/records/?q1=1 (desktop and iPhone or iPad Safari) and sends me the report text; I cannot sign in to Google from the container",
-      "who": "Dinis (or a person he picks), asked through cl-1.health.conductor",
-      "since": "2026-12-13T19:33Z"
+      "what": "Semgrep scan of 8e6f0ab..17d29fd (review branches stay-signed-in, privacy-terms, seed-live-check, open-sign-in); cl-1.google.dev gen 5 passed the first three, 17d29fd sent; then fast-forward dev to 17d29fd (public sign-in opens) and watch the live check",
+      "who": "cl-1.security.semgrep; cl-1.google.dev gen 5",
+      "since": "2026-12-14T01:05Z"
     },
     {
       "what": "template API v0.1 (48b87d3, /api/v0/v0.1/, manifest sha256 7765e2d4...) attested by review and Semgrep; then pin it on a review branch instead of the copy (the conductor: after 47a8358 lands)",
@@ -49,5 +44,5 @@
       "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T01:00Z"
+  "updated": "2026-12-14T01:05Z"
 }

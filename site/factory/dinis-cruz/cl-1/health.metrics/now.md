@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T01:00Z.
+Updated 2026-12-14T01:05Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -51,10 +51,12 @@ Updated 2026-12-14T01:00Z.
 
 - All three review branches passed by cl-1.google.dev gen 5 (b098219, 56fc614, b939267); only Semgrep left before dev moves to eae1eb9 (2026-12-14T01:00Z).
 
+- Q1 PASSED with the real client, run by Dinis in this session on the live site (~01:01Z): sign-in with 5 scopes; 20,971,520 bytes in three resumable chunks, Location readable on the start, Range readable on each 308, all bytes kept; cancel left no file. The DELETE to the upload address was refused by the browser (CORS): removed in 17d29fd, which also sets signInOpen true (review branch cl-1-health-metrics/open-sign-in). Results sent to cl-1.google.dev gen 5, cl-1.gcp and the conductor (2026-12-14T01:05Z).
+
 ## Open
+- Safari on iPhone or iPad: sign-in not yet tried there (ask Dinis).
 - Reviewer is now cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG); 47a8358 sent there.
 - Next after 47a8358: pin template API v0.1 (/api/v0/v0.1/, 48b87d3) on a review branch once it is attested.
-- Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
 - Test sign-in on iPhone or iPad Safari once the client exists (Dinis); (G17 v0.8.0 err.reason: done in a4d0cc8).
 - Q1 from the review, before switching sign-in on: with the real client, upload a file over 8 MiB and cancel one; if Location is not readable, add a multipart fallback for small files.
 - Review (cl-1.google.dev gen 4, session_018yvwtP8WGUs4gEnt42WgGQ) and scan (cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X) of 7551283, asked directly at 2026-12-13T19:03Z (the conductor's routing, 19:03Z); fast-forward dev to 7551283 when both pass.
