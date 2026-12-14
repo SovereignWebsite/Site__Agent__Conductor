@@ -117,9 +117,19 @@
       "what": "Semgrep attestation of frozen template API v0.4 (ceae0f9) before any site copies it",
       "who": "cl-1.security.semgrep, via cl-1.health.template",
       "since": "2026-12-14T09:19Z"
+    },
+    {
+      "what": "template agentAccess option (default false) and list of v0.4 live-mode app-data files, before Health takes v0.4",
+      "who": "cl-1.health.template",
+      "since": "2026-12-14T09:23Z"
+    },
+    {
+      "what": "My Knee Score: typing a score number for old paper results (needs a score column, a template change)?",
+      "who": "Dinis (in cl-1.health.mykneescore's session)",
+      "since": "2026-12-14T09:19Z"
     }
   ],
-  "updated": "2026-12-14T09:20Z",
+  "updated": "2026-12-14T09:24Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG, from 00:37Z 14 Dec)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
