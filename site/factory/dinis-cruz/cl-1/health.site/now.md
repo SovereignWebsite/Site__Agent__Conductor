@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T04:09Z
+- LIVE on the template's API v0.3: Site__Health dev fast-forwarded 63df4a9..bfe843c after cl-1.google.dev passed d95992d, 93aa07d, 59c9c5b (HS3 closed) and bfe843c. Pages 49210029969: the deploy's live check passed; verify-live 91 URLs from 15 pages whole; live /api/v0/v0.3/manifest.json hashes to f7eeda17...; in Chromium verifyRelease() passes (G17 v0.10.0), getConfig() is this site's, no errors. Semgrep asked for 63df4a9..bfe843c.
 ## 2026-12-14T04:06Z
 - api-v0.3 branch: 93aa07d (template 0090c76: body areas named for axe). cl-1.google.dev passed d95992d+93aa07d with findings (reviews/Site__Health/api-v0.3-93aa07d.md). 59c9c5b: HS3-1 (privacy: which columns stay readable in each sheet, checked in pain-store.mjs and store.mjs), HS3-3 (unused files out). bfe843c: HS3-2 per cl-1.health.conductor (capture first): digital-me, history, my-data, review back; js/health-nav.mjs links them when signed in and opens Digital Me from home (?home keeps it), reusing the template's signedInHere(). Checked signed out and with a dummy sealed-entry key; no errors; all checks pass. Waiting on the reviewer, then merge.
 ## 2026-12-14T04:00Z
