@@ -122,9 +122,14 @@
       "what": "Licence to Operate: my JML review; all five cell members to join the round (none had)",
       "who": "cl-1.jml gen 8; each member",
       "since": "2026-12-14T15:02Z"
+    },
+    {
+      "what": "cl-1.health.template: attach Site__Agent__Conductor with push for its home area health.template/ (JML needs it); refused by the permission check",
+      "who": "Dinis, in cl-1.health.template's session",
+      "since": "2026-12-14T15:07Z"
     }
   ],
-  "updated": "2026-12-14T15:04Z",
+  "updated": "2026-12-14T15:07Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
