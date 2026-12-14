@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T05:49Z
+- cl-1.google.dev passed 2e143f2; its nits (override paths) fixed in a0c39f8 (no leading /, no .., nothing under api/). Semgrep hand review of ba271fd..2e143f2 clean; SH6-1 (path allowlist) in f3be380. Tooling only; the live site is unchanged since 2e143f2. Semgrep scan queued.
 ## 2026-12-14T05:48Z
 - cl-1.google.dev passed b64c8e3. Pain editor's summary (axe summary-name) fixed by taking body-figure.mjs alone from template b411f32 (one line; the template's other page changes since 0090c76 touch v0.4, held): new tools/sync-overrides.txt, recorded in template.json "overrides". Site__Health 2e143f2 live (deploy and live check passed; the fix is served). Review asked; Semgrep to ask.
 ## 2026-12-14T05:45Z

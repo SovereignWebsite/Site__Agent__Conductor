@@ -25,14 +25,14 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at 2e143f2 (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at f3be380 (live at https://health.sovereignweb.site)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; synced at 0090c76; API v0.3 pinned, manifest sha256 f7eeda17..., Semgrep 196b9a7 / ee96069)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE at Site__Health 2e143f2 on the template's API v0.3 (pinned at template 0090c76; v0.4 held for HC61-1)",
+  "state": "gen 1: LIVE at Site__Health f3be380 on the template's API v0.3 (pinned at template 0090c76; v0.4 held for HC61-1)",
   "waiting_on": [
     {
       "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
@@ -40,11 +40,11 @@
       "since": "2026-12-14T04:00Z"
     },
     {
-      "what": "review of Site__Health 2e143f2 (sync-overrides.txt; body-figure.mjs from template b411f32) and Semgrep of b64c8e3..2e143f2",
-      "who": "cl-1.google.dev gen 5, cl-1.security.semgrep",
+      "what": "Semgrep scan of Site__Health b64c8e3..f3be380 (hand review of ba271fd..2e143f2 clean; SH6-1 done in a0c39f8 and f3be380); cl-1.google.dev passed 2e143f2, nits fixed in a0c39f8",
+      "who": "cl-1.security.semgrep (queued after the HC61 fix scan)",
       "since": "2026-12-14T05:48Z"
     }
   ],
-  "updated": "2026-12-14T05:48Z",
+  "updated": "2026-12-14T05:49Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
