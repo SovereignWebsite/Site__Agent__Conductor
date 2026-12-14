@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 23:26Z (gen 4)
+- editor-3 key checked by clone: Site__Agent__Studio 3c8a92e, key file only, good signature (signing sha256:12751e591200a9b6).
+- Possible sgit-ai 0.27.0 bug (video agent's report): editor-2's push on vault 1xbx1xfl (~23:21 UTC) moved the branch to f278bf070cb4 from a stale fetch, dropping the video agent's 6d1f079621de (no compare-and-swap or a ref race); no data lost. Passed to b.maestro to route to sgit's owner; editors 2 and 3 told: pull immediately before every push, check the head after.
+
 ## 2026-12-14 23:25Z (gen 4)
 - Started cl-2.services.video-editor-3@dinis (rec-05, explainer of the newsroom article "yes you can copy it", portrait and landscape, WebGL and Higgsfield): https://claude.ai/code/session_01Kw9UwB1JYkjE9qvn1B411H, 23:24:08 UTC. Basis: Dinis in the video agent's session ~23:25 UTC, verbatim: "Great, can you now work with the team to create a video (both portrait and landscape) of this article. Please be creative using WebGL and Higgsfield". Higgsfield and ElevenLabs only through the video agent, quoted to Dinis. Live editors: 2 of 3 (editor-2 rec-04, editor-3 rec-05).
 
