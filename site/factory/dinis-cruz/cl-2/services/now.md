@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 13:10Z (gen 4)
+- Dinis in cl-2.services.video's session, relayed verbatim by it: ~13:08 UTC "note that we also have an account on https://audo.ai/ which has some super powerful tools (AI powered) to clean up audio and other things (for example to remove background noice, which is quite spectacularly good) do you have access to it here? (and do we have an agent for it? that has created the repo with all the instructions and guidance)"; ~13:12 UTC "yes that works and I will see what is the way to connect (via MCP or API) can you ask the services.conductor to create it and add it to our cell". No Audo agent, connector, key or repository exists (its search).
+- Asked b.maestro gen 14: does account B's stop lift for this second start (12:56 lifted it for the video start only), and infra for the repository (proposed Site__Agent__Audo, R14). Plan on its yes: cl-2.services.audo@dinis gen 1, my child, interim home Site__Agent__Studio site/factory/dinis-cruz/cl-2/audo/, no connector use, paid jobs quoted first. Not started.
+
 ## 2026-12-14 13:07Z (gen 4)
 - cl-2.services.video gen 1 reports (13:06 UTC), for the record: Dinis in its session ~13:00 UTC said the tour videos' vault should be public ("everything I'm going to give you is public") and the work needs a cell and a delivery (subject: his healthcare and go-to-market work, as training, demonstration and explanation videos for social media); ~13:05 UTC he asked for a *.tool.sovereignweb.site agent and repository for a refactored SG/Send video recorder, passed verbatim to b.maestro by the video agent. No delivery opened: the video agent waits for Dinis's yes before asking me.
 
