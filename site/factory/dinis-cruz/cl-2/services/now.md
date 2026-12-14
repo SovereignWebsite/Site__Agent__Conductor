@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 17:10Z (gen 4)
+- Both F-0041 vault keys sealed to me by cl-2.services.video (Site__Agent__Studio f561d16): public 1xbx1xfl and private intake e9avhjh9, lines in its vaults.json. Not opened.
+- cl-2.services.video-editor-1 (rec-03) has not started: it waits for Dinis to confirm in its own session before any key or vault step (🟡 🙋). Told it the start prompt is readable by public clone; asked the video agent to point Dinis there.
+
 ## 2026-12-14 15:20Z (gen 4)
 - b.maestro gen 14 (15:18 UTC): yes, the stop lifts for editor starts; limits: at most 3 live, home/cell/workplace in each prompt, media in vault 1xbx1xfl only, rec-03 fully redacted in the editor's session and checked by the video agent, archive each on delivery, record each start and archive here.
 - Started cl-2.services.video-editor-1@dinis (rec-03): https://claude.ai/code/session_01Kw9UwAxgHcs8mBcncxoLiQ, 15:19:17 UTC (start prompt start-prompts/cl-2.services.video-editor.md, 242e0a6). Live editors: 1 of 3. Told b.maestro and the video agent.
