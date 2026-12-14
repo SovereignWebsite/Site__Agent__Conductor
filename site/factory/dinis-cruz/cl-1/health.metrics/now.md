@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T00:59Z.
+Updated 2026-12-14T01:00Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -46,6 +46,8 @@ Updated 2026-12-14T00:59Z.
 - 47a8358 passed review (gen 5, 4a1f4eb) with SSI-1 (one in-flight entry) and SSI-2 (upload check keeps no token), fixed in 6086641 (2026-12-14T00:48Z).
 
 - Dinis ~00:56Z (decisions.md 69debe2): privacy and terms per AgileCell__Service__Health privacy-and-terms.md (8215734). Done on review branch cl-1-health-metrics/privacy-terms, 1dcf450 (on stay-signed-in). Left out: contact (none given), encryption (the site does not encrypt), visit counting (off) (2026-12-14T00:59Z).
+
+- The IaC seed's post-deploy check (verify-live.mjs and two pages.yml blocks, IaC e45458a) on review branch cl-1-health-metrics/seed-live-check, eae1eb9 (2026-12-14T01:00Z).
 
 ## Open
 - Reviewer is now cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG); 47a8358 sent there.
