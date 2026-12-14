@@ -81,33 +81,19 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2: all four sites live. Health on template API v0.5 plus v0.5.1 visit.mjs patch (Site__Health 934ae52, agent access off); Metrics on v0.4 (v0.1.16); My Knee Score on v0.3 with profile (0a0d582); Supplements on v0.3 with sign-in open (942ec2d, from 13:59Z). Sign-in card race fixed on all four. Template v0.6 (resumeWithin, agentAccessDemo) pending freeze.",
+  "state": "gen 2: BLOCKED on starting supplements gen 2. All four sites live and taking sign-ins; Health on v0.5 + v0.5.1, v0.7 in review; agent access off on family sites (cl-1.decisions, 15:13Z).",
   "waiting_on": [
     {
-      "what": "top bar: combined, SovereignWeb plus family, or family only",
-      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
-      "since": "2026-12-14T04:01Z"
-    },
-    {
-      "what": "Supplement Stack demo product notes public?",
-      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
-      "since": "2026-12-14T01:27Z"
+      "what": "start cl-1.health.supplements gen 2 (gen 1 at 712k, hand-over written): create_session refused by this session's permission check",
+      "who": "Dinis, in this session (approve the start), or cl-1.maestro starting it with briefs/supplements-gen2.md",
+      "since": "2026-12-14T15:15Z",
+      "why_dinis": "a permission only the session owner can grant"
     },
     {
       "what": "visit counts: yes in cl-1.observability's session; counted pages",
       "who": "Dinis",
       "since": "2026-12-14T00:56Z",
       "why_dinis": "needs Dinis's yes in cl-1.observability's own session (its rule); his conditions given in cl-1.health.mykneescore's session ~15:01 to 15:12Z: https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo"
-    },
-    {
-      "what": "agent access on the family sites: Dinis put it live on the template's own site (11:48Z, template session); family sites stay off until he says here which sites and which security review counts",
-      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
-      "since": "2026-12-14T11:50Z"
-    },
-    {
-      "what": "My Knee Score: typing a score number for old paper results (needs a score column, a template change)?",
-      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
-      "since": "2026-12-14T09:19Z"
     },
     {
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
@@ -130,9 +116,14 @@
       "who": "Dinis, in cl-1.health.template's session",
       "since": "2026-12-14T15:06Z",
       "why_dinis": "the push attach needs Dinis's yes in cl-1.health.template's own session (cl-1.maestro, 15:06Z): https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
+    },
+    {
+      "what": "template typed-score column for My Knee Score (decided yes by cl-1.decisions)",
+      "who": "cl-1.health.template",
+      "since": "2026-12-14T15:15Z"
     }
   ],
-  "updated": "2026-12-14T15:12Z",
+  "updated": "2026-12-14T15:15Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

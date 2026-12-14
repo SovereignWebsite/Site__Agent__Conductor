@@ -170,3 +170,11 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 - Go live, no doctor sharing in phase one, security review first: 18:46:38Z, event 3e3ef93d-a274-4e0a-8a75-50f749dbada4 (the basis for starting cl-1.health.site and cl-1.health.metrics at 18:48Z).
 - Supplements keeper start: 23:33:06Z, event 31664d27 (as cl-1.jml read it).
 - Correction: brief 61c3b1d says it was "sent verbatim as first message"; a pointer to the brief was sent, not its text.
+
+## 14 Dec 2026 15:13Z: cl-1.decisions on the health cell's open choices (Site__Agent__Decisions site/requests/cl-1.health.conductor/; request site/decisions/requests/2026-12-14__health-cell-open-choices.json)
+
+1. Agent access: off on all four family sites until a named security review passes (Dinis's phase-one rule, event 3e3ef93d, stands; his 14 Dec yes was for the template's own site).
+2. Top bar: family bar only for now.
+3. Supplement Stack notes: unpublished on the live site; rewritten with no person's health context left and checked by the keeper, they may be published.
+4. Typed paper scores on My Knee Score: yes (Dinis asked for it himself); the template adds the column through review, then My Knee Score takes it.
+None went to Dinis.
