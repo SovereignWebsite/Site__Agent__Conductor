@@ -1,5 +1,11 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T04:25Z
+- Round 6: the crawl found 0 issues on all four sites. New: health /visit/ fails aria-command-name in dark mode (reported to the conductor). The /policy/ contrast issue is gone.
+- Live a5242e0: gen 5 passed it (0915bd5) and Semgrep attested it (7bf826e).
+- API v0.3 (frozen 8fd6e02) is on review branch api-v0.3, 3830bf9. It brings configure(), device sign-in (family decision 2b3cdbf) and the privacy text from e7023a1. v0.1 rows read, edit and delete under v0.3. Review and Semgrep asked.
+- Profile sheet (v0.3 sheet('profile')): the fields and privacy wording are with Dinis for approval.
+
 ## 2026-12-14T02:00Z
 - Live on dev a5242e0:
   - stamp-fix d1a7fca (the IaC seed stamp-assets.mjs): the live api/v0/v0.1 matches the manifest for 36 of 36 files.
