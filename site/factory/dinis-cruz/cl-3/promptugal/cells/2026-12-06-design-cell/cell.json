@@ -183,5 +183,37 @@
         }
       ]
     }
-  ]
+  ],
+  "members": {
+    "checked": "2026-12-14T15:10Z by cl-3.promptugal.conductor gen 2, per \"A home, a cell and a workplace\" (Dinis, 14 Dec, Site__Agent__Maestro CLAUDE.md f50692c)",
+    "conductor": {
+      "agent": "cl-3.promptugal.conductor@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz",
+      "active": true
+    },
+    "agents": [
+      {
+        "agent": "cl-3.promptugal.research@dinis",
+        "model": "sonnet",
+        "session": "https://claude.ai/code/session_01Kw9UwDiKRiLHk8Ka1pBWgD",
+        "active": "idle (R1, R2, C1 in review)",
+        "mode": "dedicated session",
+        "home": "now Site__Agent__Conductor (this cell folder, research/); type home SovereignWebsite/Site__Agent__Researcher exists, move there at its next generation",
+        "cell": "this cell: Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/",
+        "workplace": "PrompTugal/PrompTugal__News__Website dev (read); the competitive-analysis delivery repository Site__Delivery__F-NNNN__PrompTugal-Competitive-Analysis once cl-4 names it"
+      },
+      {
+        "agent": "cl-3.promptugal.design@dinis",
+        "model": "opus",
+        "session": "https://claude.ai/code/session_01Kw9UwFKFAZ1B1YqA7saBRh",
+        "active": "idle (D1 in review)",
+        "mode": "dedicated session",
+        "home": "now Site__Agent__Conductor (this cell folder, design/); type home SovereignWebsite/Site__Agent__Design exists, move there at its next generation",
+        "cell": "this cell: Site__Agent__Conductor site/factory/dinis-cruz/cl-3/promptugal/cells/2026-12-06-design-cell/",
+        "workplace": "PrompTugal/PrompTugal__News__Website dev (read); the delivery repository above once named"
+      }
+    ],
+    "left": [],
+    "modes_note": "Next work picks the cheapest mode: a guest for a question, a sub-agent for a pass, a dedicated session only for ongoing work."
+  }
 }
