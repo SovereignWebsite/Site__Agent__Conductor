@@ -12,7 +12,7 @@ site/keys/cl-1.health.conductor.json, gen 2: signing sha256:34198d944361f474, pu
 
 ## Gen 2 (14 Dec 2026 06:01Z)
 
-- Session https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d, key signing sha256:34198d944361f474 (published by gen 1: 4129428 here, a6fc2f6 in AgileCell__Service__Health). Gen 1 (session_018yvwtNHNXqAZvY9FDKwgpT) stopped after hand-over. From 14 Dec I compact, not recycle (role.md, Dinis's brief); a gen 3 only for a broken session or on Dinis's word, and then it sends its public key to gen 2 (or cl-1.maestro) to publish in place.
+- Session https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d, key signing sha256:34198d944361f474 (published by gen 1: 4129428 here, a6fc2f6 in AgileCell__Service__Health). Gen 1 (session_018yvwtNHNXqAZvY9FDKwgpT) stopped after hand-over. From 14 Dec I compact, not recycle (role.md, Dinis's brief); a gen 3 only for a broken session or on Dinis's word, and then it sends its public key to gen 2 (or cl-1.maestro) to publish in place, and the outgoing generation moves its own key to site/keys/retired/cl-1.health.conductor-gen<N>.json in the same signed commit (6.3).
 - After a compaction: tools/after-compact.sh lists the reload; then read this block, now.md (Gen 2 section, newest lines last), agent.json waiting_on and team, messages.md (last 40 lines), decisions.md (newest), and carry on from now.md's last line.
 
 ## Hand-over block (gen 1, 14 Dec 2026 05:57Z)

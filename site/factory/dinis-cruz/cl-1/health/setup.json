@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-1.health.conductor@dinis",
-  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
-  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
+  "generation": 2,
   "account": "cl-1 (account A)",
   "parent": {
     "agent": "cl-1.maestro@dinis",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
   },
-  "started_at": "2026-12-13T13:24:04Z",
+  "started_at": "2026-12-14T05:58:03Z (gen 2 session created by cl-1.maestro; took over 06:00Z)",
   "basis": {
     "words": [
       "13:05:06Z: the doctor meeting signed off the use of Google, its data and its data store; 'we're now going to market'; the health check stays as the template; 'there's going to be a separate project that is going to create basically these 3 websites', branded and sponsored by Risk Mandate and Omni Health; 'maybe we call the one at the top sovereignty health'",
@@ -19,7 +19,8 @@
       "117abb08 (13:05:06Z)",
       "1aa00cca (13:23:11Z)"
     ],
-    "seen": "relayed by cl-1.maestro in my start prompt, read at source by it; not read at source by me"
+    "seen": "relayed by cl-1.maestro in gen 1's start prompt; read at source by cl-1.jml gen 8 (JML 4bb93ac, 14 Dec): events 117abb08 (13:05:06Z) and 1aa00cca (13:23:11Z) in cl-1.google.conductor gen 4's session",
+    "when": "13 Dec 2026, 13:05:06Z and 13:23:11Z"
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/health/start-prompt.md",
   "lane": "Conduct the go-to-market cell that builds four client-side health sites under the Sovereignty Health umbrella (working name), reusing the health-check template without changing it.",
@@ -30,31 +31,43 @@
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-1/health/",
     "access": "push",
-    "push_works": "d5954a2"
+    "push_works": "6eeb50e (gen 2)"
   },
-  "working_repositories": [],
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/AgileCell__Service__Health",
+      "branch": "dev",
+      "role": "the cell: charter, cell.json, backlog, members",
+      "access": "push",
+      "push_needed": true,
+      "checked": "a6fc2f6 (gen 2 key published there by gen 1)"
+    }
+  ],
   "key": {
     "file": "site/keys/cl-1.health.conductor.json",
-    "commit": "d5954a2",
-    "signing_fingerprint": "sha256:3beb2984038aa02f",
-    "previous_generations": "none"
+    "commit": "4129428",
+    "signing_fingerprint": "sha256:34198d944361f474",
+    "previous_generations": "gen 1 d5954a2 (sha256:3beb2984038aa02f), retired to site/keys/retired/cl-1.health.conductor-gen1.json in 4129428"
   },
-  "title": "🟢 ▶️ 🎻 cl-1.health.conductor@dinis (gen 1)",
+  "title": "🟢 ▶️ 🎻 cl-1.health.conductor@dinis (gen 2)",
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach"
+    "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+    "cost_line": "now.md top: cost so far from get_session usage.cost_usd, with context tokens and time"
   },
   "recycle": {
-    "mark": 600000,
-    "rule": "no new generation before 600k; ask cl-1.maestro",
+    "mode": "compact",
+    "recycle_by": null,
+    "rule": "I compact, not recycle (Dinis's article 'A home, a cell and a workplace', 14 Dec 2026); a new generation only for a broken session or on Dinis's word",
+    "compact_hook": "tools/after-compact.sh (root .claude/settings.json SessionStart compact); finds this area by current.session below",
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.maestro@dinis"
   },
   "licence": {
     "file": "",
     "commit": "",
-    "state": "not yet asked"
+    "state": "round opened 2026-12-14T15:02Z by cl-1.licence-to-operate gen 4; JML conditions (Site__Agent__JML 4bb93ac) being met; ABP and security via account C; signer cl-1.maestro"
   },
   "credentials_used": {
     "used": [
@@ -70,12 +83,26 @@
   },
   "health_data": "No person's health data anywhere but in their own browser or their own Google storage; test data only, fictional in examples. Health content is information, not medical advice.",
   "private_repositories": "never",
-  "memory": "Never use Claude's memory; state lives in repositories.",
-  "updated_at": "2026-12-13T13:40Z",
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+  "updated_at": "2026-12-14T15:12Z",
   "current": {
     "generation": 2,
     "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
     "since": "2026-12-14T06:00Z",
     "note": "gen 1 above; the compaction hook (tools/after-compact.sh) finds this area by the current session id here"
-  }
+  },
+  "wake": "by messages only (send_message from cell members, cl-1.maestro, reviewers) and Dinis in this session; no scheduled wake; checks context (get_session) at each wake",
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+      "started_at": "2026-12-13T13:24:04Z",
+      "ended": "2026-12-14T06:00Z (recycled at 765k; archived by cl-1.maestro)",
+      "key": {
+        "commit": "d5954a2",
+        "signing_fingerprint": "sha256:3beb2984038aa02f",
+        "retired": "site/keys/retired/ in 4129428"
+      }
+    }
+  ]
 }

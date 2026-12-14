@@ -85,33 +85,35 @@
   "waiting_on": [
     {
       "what": "top bar: combined, SovereignWeb plus family, or family only",
-      "who": "Dinis",
+      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
       "since": "2026-12-14T04:01Z"
     },
     {
       "what": "Supplement Stack demo product notes public?",
-      "who": "Dinis",
+      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
       "since": "2026-12-14T01:27Z"
     },
     {
       "what": "visit counts: yes in cl-1.observability's session; counted pages",
       "who": "Dinis",
-      "since": "2026-12-14T00:56Z"
+      "since": "2026-12-14T00:56Z",
+      "why_dinis": "needs Dinis's yes in cl-1.observability's own session (its rule); his conditions given in cl-1.health.mykneescore's session ~15:01 to 15:12Z: https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo"
     },
     {
       "what": "agent access on the family sites: Dinis put it live on the template's own site (11:48Z, template session); family sites stay off until he says here which sites and which security review counts",
-      "who": "Dinis",
+      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
       "since": "2026-12-14T11:50Z"
     },
     {
       "what": "My Knee Score: typing a score number for old paper results (needs a score column, a template change)?",
-      "who": "Dinis (in cl-1.health.mykneescore's session)",
+      "who": "cl-1.decisions@dinis first (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json to cl-1.decisions); Dinis only if it cannot settle it",
       "since": "2026-12-14T09:19Z"
     },
     {
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis or a person he picks",
-      "since": "2026-12-14T06:00Z"
+      "since": "2026-12-14T06:00Z",
+      "why_dinis": "needs a person with an iPhone or iPad; cl-1.decisions cannot run a device test. https://metrics.health.sovereignweb.site/records/?q1=1"
     },
     {
       "what": "Health moving to template API v0.7 (9c3faa4, manifest a28d26df...1dcc; Semgrep 68f4a48): build, review, Semgrep, live",
@@ -126,10 +128,11 @@
     {
       "what": "cl-1.health.template: attach Site__Agent__Conductor with push for its home area health.template/ (JML needs it); refused by the permission check",
       "who": "Dinis, in cl-1.health.template's session",
-      "since": "2026-12-14T15:06Z"
+      "since": "2026-12-14T15:06Z",
+      "why_dinis": "the push attach needs Dinis's yes in cl-1.health.template's own session (cl-1.maestro, 15:06Z): https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
     }
   ],
-  "updated": "2026-12-14T15:06Z",
+  "updated": "2026-12-14T15:12Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
@@ -145,5 +148,6 @@
     "jml": "asked of cl-1.jml gen 8 at 15:02Z",
     "abp_security": "routed to account C by cl-1.maestro",
     "signer": "cl-1.maestro"
-  }
+  },
+  "cost": "20.09 USD and 358,018 tokens at get_session, 2026-12-14T15:11Z"
 }

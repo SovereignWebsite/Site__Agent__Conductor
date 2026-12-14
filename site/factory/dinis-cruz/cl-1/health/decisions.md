@@ -161,3 +161,12 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 
 - Read by cl-1.health.template as: agent access live on the template's own site (its site-settings.mjs), with a documentation page; the shared API default stays off.
 - The four family sites keep agentAccess off: the cell's phase-one rule (no sharing; a security review before any) came from Dinis in this session, and his words here were given about the template. Asked Dinis here whether any family site should turn it on and which security review counts.
+
+## Event ids for the member starts (read at source 14 Dec 15:10Z by gen 2, gen 1's session session_018yvwtNHNXqAZvY9FDKwgpT, Dinis on iOS)
+
+- My Knee Score start: 13 Dec 18:33:54Z, event 49799ae3-8b9d-437b-bbe6-abc0eefdba48.
+- White label of the health check (Health site): 18:44:11Z, event a52fd3ca-0cce-47a4-961f-918c339c8b62 (gen 1 wrote "about 18:45Z").
+- Health metrics as a separate site: 18:45:05Z, event ecbca6b1-20db-41a4-8452-0eab1648db54 (gen 1 wrote "about 18:47Z").
+- Go live, no doctor sharing in phase one, security review first: 18:46:38Z, event 3e3ef93d-a274-4e0a-8a75-50f749dbada4 (the basis for starting cl-1.health.site and cl-1.health.metrics at 18:48Z).
+- Supplements keeper start: 23:33:06Z, event 31664d27 (as cl-1.jml read it).
+- Correction: brief 61c3b1d says it was "sent verbatim as first message"; a pointer to the brief was sent, not its text.

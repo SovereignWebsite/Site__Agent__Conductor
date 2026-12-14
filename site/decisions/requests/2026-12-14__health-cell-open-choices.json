@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "id": "2026-12-14__health-cell-open-choices",
+ "agent": "cl-1.health.conductor@dinis",
+ "account": "A (cl-1)",
+ "asked_at": "2026-12-14T15:12Z",
+ "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
+ "title": "Health cell: four open product choices (agent access on the family sites, top bar, Supplement Stack notes public, typed paper scores)",
+ "change": {
+  "repository": "the four health sites (Site__Health, Site__Health__MyKneeScore, Site__Health__Metrics, Site__Health__Supplements) and Site__Template__Health-Check",
+  "branch": "dev",
+  "paths": ["config and pages only; any change goes through review branch, cl-1.google.dev and Semgrep"]
+ },
+ "why": "Filed decisions first after cl-1.jml's HC2 (Site__Agent__JML 4bb93ac): these were waiting on Dinis directly. Each is a product choice; if cl-1.decisions cannot settle one (for example because it changes Dinis's own phase-one health data rule), it goes to Dinis with this link.",
+ "questions": [
+  {
+   "q": "1. Agent access (template v0.5+ agentAccess: the person's data key is handed to an AI provider) on any of the four family sites?",
+   "context": "Dinis, 13 Dec 18:46:38Z (event 3e3ef93d, gen 1's session, read at source): 'for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff.' Dinis, 14 Dec 11:48:22Z (event 8739fb88, cl-1.health.template's session, read at source): 'yes agent access should go live and we need to document it' (said about the template's own site). Family sites have it off and tested (family-profile.test.mjs 15/15).",
+   "options": ["a) keep off on all four family sites until a named security review passes", "b) on for one site after that review", "c) on now (needs Dinis: it changes his phase-one rule)"],
+   "recommendation": "a; this changes Dinis's own phase-one rule, so anything but a goes to Dinis"
+  },
+  {
+   "q": "2. Top bar on the family sites: combined, SovereignWeb plus family, or family only?",
+   "context": "asked by gen 1 at 2026-12-14T04:01Z; cl-1.google.dev gen 6 also lists the template's SovereignWeb bar as optional",
+   "options": ["a) family bar only", "b) SovereignWeb bar plus family bar", "c) one combined bar"],
+   "recommendation": "a for now (simplest, each site already has the family masthead); b later if the SovereignWeb brand should lead"
+  },
+  {
+   "q": "3. May the Supplement Stack demo's product notes (they mention a knee and sport) be public on supplements.health.sovereignweb.site?",
+   "context": "asked by cl-1.health.supplements in its session, cut off twice by worker restarts; notes are not published today",
+   "options": ["a) keep them unpublished", "b) publish them", "c) publish rewritten without the personal context"],
+   "recommendation": "a or c: they read as one person's health context; c keeps the demo useful without it"
+  },
+  {
+   "q": "4. My Knee Score: allow typing a score number for old paper results (needs a score column, a template change)?",
+   "context": "Dinis asked in cl-1.health.mykneescore's session ~12:35Z 14 Dec; the keeper explained it needs a template change and is waiting",
+   "options": ["a) yes, template adds a typed-score column, MKS takes it", "b) no, answers only"],
+   "recommendation": "needs Dinis: he asked for it himself; filed here for completeness"
+  }
+ ],
+ "checks": ["Dinis's words read at source where quoted"],
+ "kind": "decision",
+ "flags": {"main": false, "money": false, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "needed_by": "none",
+ "links": ["https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/health"]
+}
