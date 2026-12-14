@@ -35,9 +35,9 @@
   "state": "gen 2: live v0.1.16 (dev d321c6a): API v0.4, CSV import, measurements chart, device sign-in with no sign-in card before resume settles; nothing open with review or Semgrep",
   "waiting_on": [
     {
-      "what": "Licence to Operate: JML re-check of the changed files (HM1 to HM5, Site__Agent__Conductor fe575d4 and this commit), then ABP and security-accountant via cl-1.maestro",
-      "who": "cl-1.jml gen 8; cl-1.maestro",
-      "since": "2026-12-14T15:10Z"
+      "what": "Licence to Operate: ABP and security-accountant reviews (account C) and cl-1.maestro's signature; JML passed (Site__Agent__JML c087172)",
+      "who": "cl-1.maestro",
+      "since": "2026-12-14T15:12Z"
     },
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",

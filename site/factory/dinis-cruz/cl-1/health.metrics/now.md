@@ -30,6 +30,7 @@ Updated 2026-12-14T15:12Z.
 - Licence to Operate (conductor's message, received 15:02Z; its own text said 15:05Z): sent cl-1.licence-to-operate gen 4 (session_018yvwtMuk2hgB66c4ojiTc6) the key swap (e511fa1, Site__Health__Metrics 181610f) and area commits; asked cl-1.jml gen 8 (session_018yvwtMP1bB6FdCPjy72znP) for my JML review (2026-12-14T15:02Z).
 - JML (cl-1.jml gen 8, Site__Agent__JML 96eaa2b): conditions. HM1 setup.json rewritten for gen 2 from the account template; HM2 role.md given the account A lines; HM3 restart.md key step names site/keys/retired/, start-prompt.md notes the conductor is now gen 2, gen 2's start prompt filed as start-prompt-gen2.md; HM4 two times corrected; HM5 gen 1's retired key file now says retired. Gen 1's basis: events ecbca6b1 (18:45:05Z) and 3e3ef93d (18:46:38Z), 13 Dec, ids from the conductor and read at source; in setup.json (asked 2026-12-14T15:10Z).
 - Cost line (2026-12-14T15:10Z, get_session): used_tokens 428,255; cost_usd 30.77.
+- JML re-check: pass (cl-1.jml gen 8, Site__Agent__JML c087172). Its follow-up done: setup.json carries top-level basis words, where, when (2026-12-14T15:12Z). Licence still needs ABP and security-accountant via cl-1.maestro.
 
 ## Gen 1 record
 

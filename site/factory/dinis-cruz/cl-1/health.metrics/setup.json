@@ -14,6 +14,12 @@
  },
  "started_at": "2026-12-14T01:24:02Z",
  "basis": {
+  "words": "The metrics one should be a complete separate website and complete separate section here that we do. And the idea there is to start capturing metrics from the user, allowing the user to upload their own data and allow the user to start managing their own data. So I'm going to upload my own videos, I'm going to upload my back information, I'm going to upload stuff. So basically it's more like a health data repository for now. And then we'll look at ways to make that kind of more interesting. But the idea there is to start capturing the user metrics in terms of health and information. / Yes, so we're going to go live with this now. So we really need to start taking into account that users are going to publish their own health data here, which is again okay because it goes into their own area and in Google Drive. And again, for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff. But for now, this is just going to market with somebody's ability to basically to capture their own data.",
+  "where": "cl-1.health.conductor@dinis gen 1's session, session_018yvwtNHNXqAZvY9FDKwgpT (typed on iOS)",
+  "when": "2026-12-13T18:45:05Z and 2026-12-13T18:46:38Z",
+  "event": "ecbca6b1-20db-41a4-8452-0eab1648db54 and 3e3ef93d-a274-4e0a-8a75-50f749dbada4",
+  "seen": "first hand: read at source with get_event in this session on 2026-12-14 (ids from cl-1.health.conductor gen 2, 15:12Z)",
+  "note": "Top level: Dinis's words that started this agent (the cell's Health metrics site). This generation's own start, a recycle, is under generation.",
   "cell": {
    "words": "The metrics one should be a complete separate website and complete separate section here that we do. And the idea there is to start capturing metrics from the user, allowing the user to upload their own data and allow the user to start managing their own data. So I'm going to upload my own videos, I'm going to upload my back information, I'm going to upload stuff. So basically it's more like a health data repository for now. And then we'll look at ways to make that kind of more interesting. But the idea there is to start capturing the user metrics in terms of health and information. / Yes, so we're going to go live with this now. So we really need to start taking into account that users are going to publish their own health data here, which is again okay because it goes into their own area and in Google Drive. And again, for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff. But for now, this is just going to market with somebody's ability to basically to capture their own data.",
    "where": "cl-1.health.conductor@dinis gen 1's session, session_018yvwtNHNXqAZvY9FDKwgpT (typed on iOS)",
@@ -102,7 +108,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "round open (cl-1.licence-to-operate gen 4, Site__Agent__Licence-to-Operate now.md round table, 2026-12-14 ~15:04Z); JML conditions from cl-1.jml gen 8 (Site__Agent__JML 96eaa2b) being met"
+  "state": "round open (cl-1.licence-to-operate gen 4); JML pass on re-check (cl-1.jml gen 8, Site__Agent__JML c087172); ABP and security-accountant via cl-1.maestro to come"
  },
  "credentials_used": {
   "used": [
