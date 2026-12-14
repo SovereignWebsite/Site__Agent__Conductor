@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:16Z
+- cl-1.google.dev gen 5 passed Site__Health 6f8d5a2..53d9b07 (Site__Agent__Dev a94a641): the privacy facts match the code (scopes store.mjs 33-38, sealed sign-in and End session, health.signed-in.v1, History delete with pains); verify-live.mjs and pages.yml byte-identical to IaC e45458a. Every live commit is now code-reviewed; Semgrep pending for 322fe59..53d9b07.
+- Template API: waiting for v0.2 (not pinning v0.1: its config is inside the frozen folder).
 ## 2026-12-14T01:15Z
 - Semgrep passed Site__Health c43795c..322fe59 (Site__Platform__Semgrep 5c2f08a). Asked for 322fe59..53d9b07; review asked of cl-1.google.dev gen 5 for 6f8d5a2..53d9b07.
 ## 2026-12-14T01:10Z

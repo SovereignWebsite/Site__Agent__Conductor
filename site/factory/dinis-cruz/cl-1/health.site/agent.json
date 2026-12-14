@@ -40,11 +40,11 @@
       "since": "2026-12-14T00:45Z"
     },
     {
-      "what": "after-the-fact review of Site__Health 6f8d5a2..53d9b07 and Semgrep of 322fe59..53d9b07 (live)",
-      "who": "cl-1.google.dev gen 5, cl-1.security.semgrep",
+      "what": "Semgrep of Site__Health 322fe59..53d9b07 (live); code review of 6f8d5a2..53d9b07 passed (Site__Agent__Dev a94a641)",
+      "who": "cl-1.security.semgrep",
       "since": "2026-12-14T01:15Z"
     }
   ],
-  "updated": "2026-12-14T01:15Z",
+  "updated": "2026-12-14T01:16Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
