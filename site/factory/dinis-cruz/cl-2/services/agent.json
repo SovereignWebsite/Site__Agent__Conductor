@@ -69,6 +69,14 @@
       "phase": "1 Asked",
       "commit": "108d57b",
       "needs": "Dinis: which entries first; Site__Factory catalog/ or its own repository; a writer agent or not (quote first)"
+    },
+    {
+      "id": "F-0041",
+      "name": "healthcare-gtm-videos",
+      "title": "Healthcare and go-to-market videos",
+      "filed": "Site__Factory ba01980",
+      "maker": "cl-2.services.video@dinis gen 1",
+      "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos (asked of infra)"
     }
   ],
   "claims": [

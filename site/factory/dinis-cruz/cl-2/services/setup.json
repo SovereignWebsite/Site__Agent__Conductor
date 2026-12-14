@@ -125,6 +125,14 @@
       "start_prompt": "start-prompts/cl-2.services.audo.md (22abbbc)",
       "started_at": "2026-12-14T13:10:15Z",
       "basis": "Dinis in cl-2.services.video's session, ~13:12 UTC 14 Dec: \"yes that works and I will see what is the way to connect (via MCP or API) can you ask the services.conductor to create it and add it to our cell\"; b.maestro gen 14 yes, 13:09 UTC"
+    },
+    {
+      "id": "F-0041",
+      "name": "healthcare-gtm-videos",
+      "title": "Healthcare and go-to-market videos",
+      "filed": "Site__Factory ba01980",
+      "maker": "cl-2.services.video@dinis gen 1",
+      "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos (asked of infra)"
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
