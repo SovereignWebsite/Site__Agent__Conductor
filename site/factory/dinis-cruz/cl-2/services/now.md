@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 17:53Z (gen 4)
+- cl-2.services.video-editor-1: Dinis said "yes start" in its session (as it reports); key Site__Agent__Studio bbda665 checked by clone (signing sha256:7ebcd49611a9206c), key file only. Dinis told it Site__Agent__Conductor is not its repository: sent it the start prompt in full by message; asked the video agent to copy it to Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md (future editors read it there) and to seal both vault keys to editor-1.
+
 ## 2026-12-14 17:10Z (gen 4)
 - Both F-0041 vault keys sealed to me by cl-2.services.video (Site__Agent__Studio f561d16): public 1xbx1xfl and private intake e9avhjh9, lines in its vaults.json. Not opened.
 - cl-2.services.video-editor-1 (rec-03) has not started: it waits for Dinis to confirm in its own session before any key or vault step (🟡 🙋). Told it the start prompt is readable by public clone; asked the video agent to point Dinis there.
