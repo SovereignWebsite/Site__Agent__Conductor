@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 15:09Z (gen 4)
+- Lesson from cl-2.services.audo at Dinis's word (~15:07 UTC): its title stayed 🟣 "starting" while blocked 13:24 to 15:05 UTC; should have been 🔴. Rule added to my children's start prompts: title health follows state at every change (🟣 booting, 🔴 blocked and on what, 🟢 otherwise). I keep it too. Dinis asked audo for its licence: none yet, the round waits on his stop.
+
 ## 2026-12-14 15:08Z (gen 4)
 - cl-2.services.audo: home, cell and workplace in its area (Site__Agent__Studio fa097b7). rec-01 mic cleaned with Audo remove-noise, free use, 0 credits (job job_yzrf00l7t0201pg0zamjv2m4); pushed to vault 1xbx1xfl at 15:07 UTC (object obj-cas-imm-982845d2442b) on Dinis's yes in its session (~15:05 UTC) to use SG_SEND_ACCESS_TOKEN, as it reports. Video agent told.
 
