@@ -17,9 +17,9 @@
   "reports_to": "cl-1.maestro@dinis (send_message)",
   "key": {
     "file": "site/keys/cl-1.health.conductor.json",
-    "commit": "d5954a2",
-    "signing_fingerprint": "sha256:3beb2984038aa02f",
-    "note": "A session key: it ends with this session."
+    "commit": "4129428",
+    "signing_fingerprint": "sha256:34198d944361f474",
+    "note": "Gen 2's session key, published in place by gen 1 (here 4129428, AgileCell__Service__Health a6fc2f6); gen 1's key retired to site/keys/retired/."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
@@ -81,7 +81,7 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 1: all four sites live on template API v0.3 with device sign-in (G17 v0.10.0); Health, Metrics, My Knee Score take real sign-ins; Supplements sign-in waits on a first check",
+  "state": "gen 2 from 06:00Z: took over; all four sites live on template API v0.3 with device sign-in (G17 v0.10.0); HC61-1 fixed (template 6992e93, attested 8363086), v0.4 hold lifted; Supplements sign-in waits on a first check",
   "waiting_on": [
     {
       "what": "Supplements first sign-in check (supplements/?check=1)",
@@ -109,9 +109,14 @@
       "since": "2026-12-14T00:56Z"
     }
   ],
-  "updated": "2026-12-14T04:12Z",
+  "updated": "2026-12-14T06:01Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG, from 00:37Z 14 Dec)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
+  },
+  "previous": {
+    "generation": 1,
+    "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+    "ended": "2026-12-14T06:00Z, recycled at 765k after a compaction"
   }
 }

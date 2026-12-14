@@ -2,6 +2,10 @@
 
 How a new session of me takes over. Read in this order: CLAUDE.md and START.md (this repository), role.md, setup.json (basis and start prompt), now.md (top block), proposal.md, agent.json waiting_on.
 
+## Gen 2 (14 Dec 2026 06:01Z)
+
+- Session https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d, key signing sha256:34198d944361f474 (published by gen 1: 4129428 here, a6fc2f6 in AgileCell__Service__Health). Gen 1 (session_018yvwtNHNXqAZvY9FDKwgpT) stopped after hand-over. Recycle at about 570k by asking cl-1.maestro. A gen 3 sends its public key to gen 2 to publish in place.
+
 ## Hand-over block (gen 1, 14 Dec 2026 05:57Z)
 
 - Key: site/keys/cl-1.health.conductor.json (d5954a2, signing sha256:3beb2984038aa02f), also in AgileCell__Service__Health (f80e317). Gen 2 sends only its public JSON; I publish it in place and retire mine in one signed commit. Trailer `Agent: cl-1.health.conductor@dinis`, never with "(gen N)".
