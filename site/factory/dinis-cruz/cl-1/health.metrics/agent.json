@@ -28,15 +28,15 @@
       "SovereignWebsite/Site__Health__Metrics dev (attached, push)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check: dev pinned at 8646e94; 75fd07e (G17 v0.9.0) on review branch cl-1-health-metrics/stay-signed-in"
+      "SovereignWebsite/Site__Template__Health-Check: pinned at 75fd07e (G17 v0.9.0) on dev since 17d29fd; API v0.1 next"
     ]
   },
-  "state": "gen 1: live on dev (8e6f0ab, demo, sign-in closed); Q1 passed with the real client (Dinis, ~01:01Z); four review branches to dev, the last opening sign-in, on Semgrep's pass",
+  "state": "gen 1: public sign-in OPEN on dev 17d29fd (stay signed in, privacy and terms, seed live check), reviewed (gen 5) and Semgrep-passed; Contact us (9837018) next, then API v0.1",
   "waiting_on": [
     {
-      "what": "Semgrep pass of the head, 8e6f0ab..9837018 (stay-signed-in, privacy-terms, seed-live-check, open-sign-in). cl-1.google.dev gen 5 passed to 17d29fd and closed Q1 (Site__Agent__Dev 2a518b2), on condition that signInOpen true goes live only after Semgrep passes the head; 9837018 (Contact us) with gen 5. Then fast-forward dev to the head",
-      "who": "cl-1.security.semgrep; cl-1.google.dev gen 5 (9837018)",
-      "since": "2026-12-14T01:07Z"
+      "what": "Semgrep scan of 17d29fd..9837018 (Contact us; gen 5 passed it, e406464); then fast-forward dev. Signed attestation of 8e6f0ab..17d29fd to follow from Semgrep",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-14T01:19Z"
     },
     {
       "what": "pin template API v0.1 (/api/v0/v0.1/, manifest sha256 7765e2d4...3e3a; reviewed and Semgrep-attested, Site__Platform__Semgrep 5c2f08a) on a review branch once the open-sign-in chain lands on dev; v0.2 (configure() with lock, single api.mjs) after",
@@ -44,5 +44,5 @@
       "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T01:15Z"
+  "updated": "2026-12-14T01:19Z"
 }

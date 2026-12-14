@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T01:07Z.
+Updated 2026-12-14T01:19Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -56,6 +56,8 @@ Updated 2026-12-14T01:07Z.
 - Contact: agent@riskmandate.ai (Dinis ~01:04Z, decisions.md 1538eee): "Contact us" in every footer and a Contact term on /terms/, 9837018 on open-sign-in. cl-1.gcp: no unverified-app warning expected (2026-12-14T01:06Z).
 
 - Q1 closed by cl-1.google.dev gen 5 (2a518b2); 17d29fd passes on condition: signInOpen true goes live only after Semgrep passes the head. Dev moves only then (2026-12-14T01:07Z).
+
+- Semgrep passed 8e6f0ab..17d29fd (01:19Z); dev fast-forwarded to 17d29fd: PUBLIC SIGN-IN OPEN, with stay signed in, privacy and terms, and the seed's post-deploy live check (2026-12-14T01:19Z). 9837018 (Contact us) waits on Semgrep.
 
 ## Open
 - Safari on iPhone or iPad: sign-in not yet tried there (ask Dinis).
