@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:27Z
+- Round 5 fixed: dark-mode credit colours keyed on header.top (all four seed pages), so /policy/ gets them; Site__Health 3483dda live. Review branch rebased: api-v0.2 head 63df4a9 (same change as 4d47f00).
+- cl-1.google.dev gen 5 passed api-v0.2 at 4d47f00 (Site__Agent__Dev c1b2458): v0.2 identical to the template's, manifest as pinned, sync refuses every bad case, no v0.2 module reads config at load, settings unchanged, 11/11 tests. Waiting on Semgrep's v0.2 attestation, then merge.
 ## 2026-12-14T01:24Z
 - Template API v0.2 released (3172831; manifest sha256 94edd546... checked; reviewed; Semgrep pass, signed attestation to land). Built the move on review branch cl-1-health-site/api-v0.2, Site__Health 4d47f00: only api/v0/v0.2/ copied and checked against its manifest; js/api.mjs pinned to it with configure(healthConfig, { lock: true }); settings in js/health-config.mjs; the template's stamp-assets.mjs (the IaC seed's would stamp inside the frozen folder: to tell cl-1.infra). All checks pass; in Chromium getConfig() is this site's, drive store and G17 load, verifyRelease passes, no errors.
 - Review and scan asked; merge to dev after Semgrep's attestation of v0.2.
