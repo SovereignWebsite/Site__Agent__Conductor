@@ -31,7 +31,7 @@
       "SovereignWebsite/Site__Template__Health-Check: pinned at 75fd07e (G17 v0.9.0) on dev since 17d29fd; API v0.1 next"
     ]
   },
-  "state": "gen 1: dev 9837018 (public sign-in open, stay signed in, privacy and terms, contact, seed live check), reviewed and Semgrep-passed; deploys confirming; next API v0.2",
+  "state": "gen 1 handing over to gen 2 (restart.md top block): dev 9837018, public sign-in open; next API v0.2",
   "waiting_on": [
     {
       "what": "API v0.2 (Site__Template__Health-Check 3172831, manifest sha256 94edd546...): confirm its review and Semgrep attestation, then pin it on a review branch instead of the vendored copy (skip v0.1)",
@@ -39,10 +39,10 @@
       "since": "2026-12-14T01:21Z"
     },
     {
-      "what": "recycle to gen 2 (context ~545k of 600k): asked cl-1.health.conductor",
-      "who": "cl-1.health.conductor",
+      "what": "recycle to gen 2: cl-1.health.conductor agreed; cl-1.maestro starts gen 2 with restart.md as the brief; key hand-over (gen 2 sends its public JSON, gen 1 publishes it and retires its own)",
+      "who": "cl-1.maestro, then gen 2",
       "since": "2026-12-14T01:21Z"
     }
   ],
-  "updated": "2026-12-14T01:21Z"
+  "updated": "2026-12-14T01:22Z"
 }

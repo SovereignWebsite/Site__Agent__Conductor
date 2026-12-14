@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T01:21Z.
+Updated 2026-12-14T01:22Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -60,6 +60,8 @@ Updated 2026-12-14T01:21Z.
 - Semgrep passed 8e6f0ab..17d29fd (01:19Z); dev fast-forwarded to 17d29fd: PUBLIC SIGN-IN OPEN, with stay signed in, privacy and terms, and the seed's post-deploy live check (2026-12-14T01:19Z). 9837018 (Contact us) waits on Semgrep.
 
 - 9837018 (Contact us) passed Semgrep (Site__Platform__Semgrep dd0179c); dev fast-forwarded to 9837018 (2026-12-14T01:21Z). Next: API v0.2 (3172831) instead of v0.1, once attested.
+
+- Hand-over written: restart.md top block (2026-12-14T01:22Z). Gen 2 to be started by cl-1.maestro.
 
 ## Open
 - Safari on iPhone or iPad: sign-in not yet tried there (ask Dinis).
