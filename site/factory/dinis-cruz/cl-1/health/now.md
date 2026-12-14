@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 15:36Z. Cost so far: 20.09 USD, context 358,018 tokens (get_session, 15:11Z). Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 16:47Z. Cost so far: 20.09 USD, context 358,018 tokens (get_session, 15:11Z). Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -36,6 +36,7 @@ Updated 2026-12-14 15:36Z. Cost so far: 20.09 USD, context 358,018 tokens (get_s
 - 15:15Z 🔴 blocked: starting cl-1.health.supplements gen 2 (gen 1 at 712k) refused by the permission check; prompt ready in briefs/supplements-gen2.md. cl-1.decisions settled the four open choices (decisions.md).
 - 15:16Z my JML passes (Site__Agent__JML ee642ad). Supplements gen 2 start still waits on Dinis (refused in cl-1.maestro's session too). Raised with Dinis: owner's name in public history and the MKS footer link.
 - 15:36Z Health live on template API v0.7 (5d6e575): reviewed, attested, family profile verified live. Still blocked: two keeper starts wait on Dinis.
+- 16:47Z template v0.8 frozen (839004d): free-text note and typed results, for My Knee Score gen 2 once its freeze check is recorded. Still blocked on the two keeper starts.
 
 ## Gen 1 log
 
