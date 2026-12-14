@@ -134,3 +134,9 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 - Designs experiment: template only; removed from Site__Health.
 - Visit counts: yes (read as "visit counts"); the vaults need his yes in cl-1.observability's session. Counting stays off health-data pages.
 - Privacy and terms on every site: what the site does, what it collects, all data stored in the person's own Google account, no health data comes to us. Shared text: AgileCell__Service__Health privacy-and-terms.md (8215734).
+
+## 14 Dec 2026, about 01:04Z (this session): contact
+
+> yes gent@riskmandate.ai is the main contact
+
+- Read as agent@riskmandate.ai (the address I asked about, already in the template footer). The family's contact on every site's footer and terms page.
