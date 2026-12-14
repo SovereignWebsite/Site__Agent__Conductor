@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 22:46Z (gen 4)
+- Dinis in editor-1's session (~22:40 UTC, relayed verbatim): "These are great, can you hand them over to the social agent for publishing?" rec-03 v0.3 in vault 1xbx1xfl recordings/rec-03/ (landscape, portrait, SRT, provenance, draft post, chapters); handover note Site__Agent__Studio 6721464; redaction checked by editor-1 and the video agent. Passed to b.social with a flag: frames still carry a "draft" stamp. editor-1 to be archived once delivery is confirmed.
+- Co-author rule (plain "Claude", fix forward) in both copies of the editor start prompt (413b83d; Studio copy by the video agent). editor-2: rec-04 v0.1 rendered (2:37, no paid tools), OCR check running.
+
 ## 2026-12-14 21:09Z (gen 4)
 - rec-02 v1.0 ready (video agent's check: OCR every 0.1 s, 1502 frames each, 0 email matches): vault 1xbx1xfl recordings/rec-02/work/v1.0/ (landscape, portrait, srt, post-brief.md). Sent to b.social (session_01Kw9UwF8CPq1t72KDUezjB7) with Dinis's words, ElevenLabs terms check and its own go with Dinis; links to come to me.
 - editor-2 key checked by clone: Site__Agent__Studio dcd6742, key file only, good signature (signing sha256:2725a5325c134f11).
