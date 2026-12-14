@@ -78,11 +78,10 @@
   "started_at": "2026-12-12T04:03Z",
   "title": "🟢 ⏳ 🏭 cl-1.services.conductor@dinis (gen 3)",
   "recycle": {
-    "mark": 600000,
-    "recycle_by": 600000,
-    "handover_file": "site/factory/dinis-cruz/cl-1/services/restart.md",
-    "successor_started_by": "cl-1.maestro@dinis (current generation)",
-    "note": "600000 per Site__Agent__Maestro CLAUDE.md (e2afb83; Dinis Cruz 11 Dec 2026 10:44:10 UTC, event fcfe734a): no new generation before 600k; earlier 380000 superseded"
+    "mark": null,
+    "rule": "compact, do not recycle (Dinis, 14 Dec 2026, article a-home-a-cell-and-a-workplace; relayed by cl-1.maestro 14:59Z); new generation only for a broken session or on his word",
+    "children_recycle_at": 600000,
+    "handover_file": "site/factory/dinis-cruz/cl-1/services/restart.md"
   },
   "credentials_used": {
     "used": [
@@ -120,7 +119,7 @@
       "state": "started 2026-12-11T16:45Z"
     }
   ],
-  "updated_at": "2026-12-12T04:04Z",
+  "updated_at": "2026-12-14T15:00Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
     "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",

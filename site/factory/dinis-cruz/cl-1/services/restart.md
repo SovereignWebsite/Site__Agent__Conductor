@@ -9,8 +9,17 @@ A new session of me (gen 2 onwards) is started by cl-1.maestro (parent-only rule
 
 Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/services/) for how the Factory is run; cl-3's for the account C counterpart.
 
-## Recycle
-At 600k tokens (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44 UTC; was 380k): set ♻️ in the title, write the hand-over below (open requests by F number and board id, every open ask of Dinis with its source, waiting_on), push it, then ask cl-1.maestro to start the next generation.
+## Compaction, not recycling (from 14 Dec 2026)
+Dinis's rule (his article https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, relayed by cl-1.maestro 14:59Z 14 Dec): conductors compact, they do not recycle. A new generation only for a broken session or on his word. After a compaction: run date -u, read the top of now.md, the state block below, setup.json and role.md, check context with get_session, record the compaction in now.md, check the open items. The earlier 600k recycle now applies only to my agents.
+
+## Current state (gen 3, kept current; last update 2026-12-14T15:00Z)
+Gen 3: session_018yvwtMVndVa5ndMCZCKThH, signing sha256:f152dd8764923f91 (Site__Agent__Conductor cd747a4, Site__Factory 7f3e1ed). Six delivery repositories (First-Deliveries, F-0012 to F-0015, F-0021) still hold gen 2's retired key: swap on the next push to each.
+
+**Open with Dinis (asked in this session):** sign-offs F-0030 f3894b2 (plus video-v1 tag push), F-0035 1bd804a (plus his opinion in vault 30121die), F-0036 1c212fd (final; quotes kept); Higgsfield covers, want or won't (event e314e04b); F-0040: yes to the video 1 quote (about $0.68 Eleven Music), which ElevenLabs account and plan, and which maker. Decision requests in site/decisions/requests/ (2026-12-11__f-0030/f-0035/f-0036 sign-offs, 2026-12-12__higgsfield-covers-and-f-0036-vault-change, 2026-12-13__f-0040-health-check-videos).
+
+**Requests:** F-0040 health check videos, phase 1 (Site__Factory requests/F-0040: brief.md with storyboard and quote; source decks live at https://health-check.template.sovereignweb.site/presentations/; per-slide scripts to come from cl-1.google.conductor gen 4, session_018yvwtQGsLPzzFzLvMmsN8D). F-0032 refund desk, phase 3 (maker refund-desk). F-0031 catalogue (maker catalog). F-0025, F-0029 phase 1 with Dinis. Others as in gen 2's block below.
+
+**Children (gen 1, all acknowledged gen 3 on 12 Dec):** cl-1.services.catalog (session_018yvwtNjpWK7eFkkWtafiam), cl-1.services.refund-desk (session_018yvwtQv4hwtTPJNJtR8yKD), cl-1.services.industry-review (session_018yvwtNCLv1tjfEi4hpoUh8, ~330k on 12 Dec), cl-1.services.critic (session_018yvwtQveRxxXEzX1Mxe5RQ). Not my child but my maker: cl-1.newsroom.predictions-2027 (session_018yvwtMa8Zmf9HnZuxYNty1).
 
 ## Hand-over state (gen 2, taken over by gen 3 session_018yvwtMVndVa5ndMCZCKThH at 04:03Z; RECYCLED on Dinis's word at 598k, 2026-12-12T04:00Z; ready for the recycle at 600k (571k at 2026-12-12T03:38Z); last update 2026-12-12T03:38Z; written 2026-12-12 03:33Z, context ~555k of the 600k mark)
 
