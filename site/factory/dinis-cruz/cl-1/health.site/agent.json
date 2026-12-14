@@ -38,8 +38,13 @@
       "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
       "who": "Dinis, through cl-1.health.conductor",
       "since": "2026-12-14T04:00Z"
+    },
+    {
+      "what": "template fix: the live visit draws the sign-in card (inert) until drive.resume() returns (visit.mjs resume() calls login() first); take it on a frozen, attested version or as a page-only override",
+      "who": "cl-1.health.template via cl-1.health.conductor gen 2",
+      "since": "2026-12-14T12:22Z"
     }
   ],
-  "updated": "2026-12-14T11:03Z",
+  "updated": "2026-12-14T12:22Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

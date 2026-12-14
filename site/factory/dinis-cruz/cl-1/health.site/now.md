@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T12:22Z
+- From cl-1.health.mykneescore's defect (sign-in card before resume()): yes here too, milder. The template's visit.mjs resume() calls login() first, so the sign-in card shows (inert, not clickable) until drive.resume() returns, then the person's data replaces it; no second sign-in unless resume fails. Template code: fix asked of cl-1.health.template through the conductor; not patched here (a copied file).
 ## 2026-12-14T11:03Z
 - Semgrep attested Site__Health f3be380..4112c4f (8f3d5c8) and 4112c4f..1b2bff9 (6f62be8). Live 1b2bff9 fully reviewed and attested; queues empty. Next: template v0.6 when frozen and attested (site-settings.mjs overlay, restart.md).
 ## 2026-12-14T10:50Z
