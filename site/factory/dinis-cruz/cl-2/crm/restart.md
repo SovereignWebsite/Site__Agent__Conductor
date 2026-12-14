@@ -2,6 +2,8 @@
 
 
 
+- 14 Dec 2026, b.maestro (sent to the services conductor, reached me): from Dinis, conductors no longer recycle; they compact and keep everything committed and pushed (CLAUDE.md 394e1a0); agents keep the 600k mark. Also misrouted here 12:55: the services video agent start (told b.maestro, started nothing).
+
 ## Hand-over from gen 12 (10 Dec 2026, 14:47 UTC, 346,835 tokens, 16.99 USD: standing down, no recycle)
 
 - Account B stopped (Dinis via b.maestro, 16:43 UTC 9 Dec); lifted at ~14:46 UTC 10 Dec for the map step only. Fill, ux, llm-dev, security, qa and the app move to another account (Dinis gives those instructions there). b.maestro: no new sessions; stand down after the map.
