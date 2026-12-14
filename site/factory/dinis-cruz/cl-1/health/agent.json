@@ -118,12 +118,18 @@
       "why_dinis": "the push attach needs Dinis's yes in cl-1.health.template's own session (cl-1.maestro, 15:06Z): https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
     },
     {
-      "what": "template typed-score column for My Knee Score (decided yes by cl-1.decisions)",
+      "what": "template v0.8: free-text note answer type (Dinis ~12:35Z, MKS session), then a typed paper-score result (decided yes by cl-1.decisions; range from MKS)",
       "who": "cl-1.health.template",
       "since": "2026-12-14T15:15Z"
+    },
+    {
+      "what": "My Knee Score: the site owner's name in public history (Site__Agent__Conductor 999f2d7; removed at HEAD d67029b, no consent on record): rewrite history or not; and the footer link to the owner's own domain (copied on Dinis's 'keep exactly the same')",
+      "who": "Dinis, via cl-1.maestro (cl-1.jml: his call)",
+      "since": "2026-12-14T15:16Z",
+      "why_dinis": "a private person's name and a history rewrite: cl-1.jml says it is Dinis's call"
     }
   ],
-  "updated": "2026-12-14T15:15Z",
+  "updated": "2026-12-14T15:16Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
@@ -136,7 +142,7 @@
   "lifecycle": "compact, not recycle (Dinis's brief, 14 Dec 2026); new generation only for a broken session or on Dinis's word",
   "licence": {
     "round": "opened 2026-12-14T15:02Z by cl-1.licence-to-operate gen 4 (verified 4129428 and f2dc7d5)",
-    "jml": "asked of cl-1.jml gen 8 at 15:02Z",
+    "jml": "PASS on re-check at f3aa0ac (Site__Agent__JML ee642ad)",
     "abp_security": "routed to account C by cl-1.maestro",
     "signer": "cl-1.maestro"
   },
