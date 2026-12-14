@@ -37,16 +37,11 @@
  "state": "Live 934ae52 (v0.5 + v0.5.1 sign-in patch), reviewed and attested. API v0.7 on review branch 5d6e575, reviewed by cl-1.google.dev gen 6, Semgrep pending. Licence to Operate round open; JML conditions (Site__Agent__JML 4bb93ac) being met.",
  "waiting_on": [
   {
-   "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
-   "who": "Dinis, through cl-1.health.conductor",
-   "since": "2026-12-14T04:00Z"
-  },
-  {
    "what": "Semgrep scan of Site__Health 934ae52..5d6e575 (API v0.7)",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-14T15:05Z"
   }
  ],
- "updated": "2026-12-14T15:12Z",
+ "updated": "2026-12-14T15:15Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

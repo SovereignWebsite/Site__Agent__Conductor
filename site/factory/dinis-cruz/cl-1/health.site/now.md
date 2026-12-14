@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T15:15Z
+- From cl-1.health.conductor (relaying cl-1.decisions, 15:13Z): family bar only on the family sites, no SovereignWeb top bar (Site__Health already so; waiting_on closed); agent access off on all four until a named security review passes. cl-1.jml: ecbca6b1 was its error (the metrics words); my basis stands (Site__Agent__JML ee642ad).
 ## 2026-12-14T15:14Z
 - JML: pass on re-check (Site__Agent__JML 53e6948); conditions HS1 to HS5 met in b65ec35 and 6eb1318; both basis events read at source by cl-1.jml. Licence to Operate round open. v0.7 branch 5d6e575: review passed, Semgrep pending.
 ## 2026-12-14T15:07Z
