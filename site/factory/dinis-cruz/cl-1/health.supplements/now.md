@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T00:47Z.
+Updated 2026-12-14T00:50Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -11,8 +11,8 @@ Updated 2026-12-14T00:47Z.
 - staySignedIn and the template move. First built on 75fd07e (34a8362); then, on the conductor's word (00:42Z), G17 from the template's frozen API v0.1 (48b87d3, manifest sha256 7765e2d4...e3a) as a same-origin copy at site/api/v0/v0.1/, checked by tests/api.test.mjs (314238f, branch cl-1-health-supplements/api-v0.1). CSS stays at 75fd07e. tools/verify-live.sh copied from Site__Health (run after every deploy). Earlier detail: pin 75fd07e (G17 v0.9.0) and staySignedIn (Dinis ~00:35Z, conductor decisions.md f768ac6, checked): branch cl-1-health-supplements/pin-75fd07e, 34a8362. Privacy wording made true for this site: Sign out here revokes at Google (g17 signOut); closing the tab without signing out leaves the access valid at Google until it expires (told the conductor 00:50Z). 43 tests pass.
 
 ## Open
-- Review of ccb0c0e..314238f by cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG; gen 4 retired) and Semgrep scan: requested.
-- Then fast-forward dev to 314238f, run tools/verify-live.sh.
+- ccb0c0e..e2043a4 passed cl-1.google.dev gen 5 (Site__Agent__Dev a7e032e, cc447d2): its SUP-1 (Sign in disabled with "Signing you back in…" during resume) and a privacy nit fixed in e2043a4. Semgrep scan of ccb0c0e..e2043a4 requested.
+- Then fast-forward dev to e2043a4, run tools/verify-live.sh.
 - First sign-in check by a person at /supplements/?check=1 (through the conductor); then a commit setting signInOpen true, sent to review and Semgrep before it goes to dev.
 - Later (cl-1.google.dev): row developer metadata or append-only edits before many devices are usual.
 - Later: swap the interim family bar for cl-1.health.site's reference markup when it lands.
