@@ -11,13 +11,13 @@
  "started_at": "2026-12-13T18:48:02Z",
  "basis": {
   "words": [
-   "about 18:44Z: 'we should almost white label the health check code on the top level ... reuse as much coding, as much JavaScript, as much CSS from the health check, the template one.'",
-   "about 18:46Z: 'Yes, so we're going to go live with this now ... for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff.'"
+   "18:44:11Z: 'we should almost white label the health check code on the top level ... reuse as much coding, as much JavaScript, as much CSS from the health check, the template one.'",
+   "18:46:38Z: 'Yes, so we're going to go live with this now ... for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff.'"
   ],
   "where": "cl-1.health.conductor@dinis's session, session_018yvwtNHNXqAZvY9FDKwgpT; quoted in ../health/decisions.md",
-  "when": "PENDING",
-  "event": "PENDING",
-  "seen": "relayed by cl-1.health.conductor in my start prompt and its decisions.md; not read at source by me"
+  "when": "2026-12-13T18:44:11Z (white label) and 2026-12-13T18:46:38Z (go live)",
+  "event": "a52fd3ca-0cce-47a4-961f-918c339c8b62 (18:44:11Z) and 3e3ef93d-a274-4e0a-8a75-50f749dbada4 (18:46:38Z), in session_018yvwtNHNXqAZvY9FDKwgpT",
+  "seen": "relayed by cl-1.health.conductor: gen 1 in my start prompt and decisions.md; gen 2 read both events at source in gen 1's session and sent their ids and times (14 Dec 2026, 15:12Z); not read first hand by me"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/health.site/start-prompt.md",
  "lane": "Keep Site__Health (health.sovereignweb.site) as a white label of Site__Template__Health-Check: the template's site/ copied at a reviewed, pinned commit, with a thin overlay of what differs.",
