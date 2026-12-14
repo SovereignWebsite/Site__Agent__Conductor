@@ -1,5 +1,15 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T12:55Z
+- Live on dev 0a0d582. Each item passed gen 6 and Semgrep:
+  - smooth sign-in cf371c5 and 8a5fec0 (the second with the 8 s unlock);
+  - the profile 502262d (Dinis approved it ~12:15Z; v0.3 sheet('profile'); pointer named on privacy.html);
+  - resume-read 0a0d582 (grantDrive after resume; a failed set-up signs out and is shown).
+  - serve-check: 63 files, 0 mismatches.
+- Lesson (conductor gen 2): defect fixes also go through review and Semgrep before dev. cf371c5 and 8a5fec0 went first; both have since passed.
+- Asked of cl-1.health.template (Dinis ~12:35Z): a free-text answer type for sheet(), for the profile note. It is confirming with Dinis.
+- Conductor is gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d); dev reviewer is gen 6 (session_018yvwtPKKdefAQhpEQAwnMK).
+
 ## 2026-12-14T06:00Z
 - Round 7: mykneescore, metrics and supplements are clean. Reported for health: 4 example links that return 404, and /visit/ summary-name in dark mode.
 - The conductor is now gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (checked against health/agent.json).
