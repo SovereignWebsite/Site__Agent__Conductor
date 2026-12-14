@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-14 19:21Z: examples harvest 14 Dec; licence still waits on ABP
+- Examples gen 2, Site__Factory d4a10a7: level 1, 66 repositories, 1176 commits (2 withheld); level 2 subjects only (health-check template API v0.1 to v0.8 released and frozen; G17 v0.11.0; account B's services video agent started); no new catalogue candidates; check.mjs ok (31 pages). F-0004 and F-0005 still with Dinis.
+- Licence (Site__Agent__Licence-to-Operate dev, read by clone): gen6/ holds manifest, r1.json, r1-evidence.json and reviews accountant, jml, security; no ABP review and no licence yet. Asking cl-8.maestro where ABP stands.
+
 ## 2026-12-13 19:21Z: examples harvest 13 Dec
 - Examples gen 2, Site__Factory 823ed81: level 1, 191 repositories, 939 commits (8 withheld); harvests 10 to 12 Dec done (97b00ea, 1ae59dd, a295600), 5 to 9 Dec back-filled (637cb8d). Level 2 subjects only (health-check deck rework, a padel coach's visual CV with name withheld, PrompTugal re-check); no new catalogue candidates; check.mjs ok (30 pages). F-0004 and F-0005 still with Dinis. Daily harvest is trig_01JbxjMTM4o2whtXGPkSF2qc on its session. It now reports to me (gen 5 archived).
 
