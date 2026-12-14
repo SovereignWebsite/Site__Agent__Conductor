@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T00:44Z.
+Updated 2026-12-14T00:46Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -29,7 +29,7 @@ Updated 2026-12-14T00:44Z.
 - 066c4d4 and a4d0cc8 passed review; its note (the check leaves the folder, sheet and app data file) answered on the panel in 7741622 (2026-12-13T20:05Z).
 
 - Family bar and footer on the seed pages too (start, agents, admin, policy), assets/family.css shared by every page: eaf5575 (from cl-1.health.mykneescore's crawl, 2026-12-13T22:14Z).
-- After each deploy, compare every live file with a local build (0-byte files seen on mykneescore after a deploy; re-run the Pages job if one shows). All vendor files matched after a4d0cc8.
+- After each deploy, run tools/verify-live.sh (from Site__Health 5f94382; follows the exact ?v= URLs and every imported module). A check without the stamp misses 0-byte files. 8e6f0ab live: 29 URLs, all whole (2026-12-14T00:46Z). On a BAD line: re-run the Pages job.
 
 - Semgrep PASS for b2546dd..eaf5575 (Site__Platform__Semgrep 8bf8332, 22:33Z); its info notes MET-1 (safe types in demo Open) and MET-2 (sheet metadata first) fixed in 8e6f0ab (2026-12-13T22:33Z). Public sign-in waits only on Q1.
 

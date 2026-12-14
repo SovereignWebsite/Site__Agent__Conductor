@@ -39,7 +39,7 @@
       "since": "2026-12-13T19:33Z"
     },
     {
-      "what": "review (cl-1.google.dev gen 5, session_018yvwtQF3CTAj9iBRVhuHKG) and Semgrep scan of review branch cl-1-health-metrics/stay-signed-in (47a8358, on ccbb3e9 which gen 4 passed); then fast-forward dev",
+      "what": "review (cl-1.google.dev gen 5, session_018yvwtQF3CTAj9iBRVhuHKG) and Semgrep scan of review branch cl-1-health-metrics/stay-signed-in (47a8358 and aafa01f verify-live.sh, on ccbb3e9 which gen 4 passed); then fast-forward dev",
       "who": "cl-1.google.dev gen 5; cl-1.security.semgrep",
       "since": "2026-12-14T00:44Z"
     },
@@ -49,5 +49,5 @@
       "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T00:44Z"
+  "updated": "2026-12-14T00:46Z"
 }

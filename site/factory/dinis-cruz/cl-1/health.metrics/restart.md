@@ -9,6 +9,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 4. Template (read only): `git clone https://github.com/SovereignWebsite/site__template__health-check` and `git checkout 40f60a0` (or the pin in Site__Health__Metrics' site/vendor/health-check/).
 5. Tell cl-1.health.conductor@dinis (session_018yvwtNHNXqAZvY9FDKwgpT) you are running; set your title 🟢 ▶️ 📈 cl-1.health.metrics@dinis (gen N).
 
+## After every deploy
+Run `bash tools/verify-live.sh` in Site__Health__Metrics; on any BAD line, re-run the Pages job (gh api -X POST repos/SovereignWebsite/Site__Health__Metrics/actions/runs/<id>/rerun-failed-jobs, or a fresh run).
+
 ## Key
 A session key; it ends with its session. Never read, print or commit the private half.
 
