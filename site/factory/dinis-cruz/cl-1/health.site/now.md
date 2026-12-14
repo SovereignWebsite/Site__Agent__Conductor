@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T05:45Z
+- Hold on template v0.4 (HC61-1, ReDoS in its CSV import): Site__Health stays on v0.3; the sync never copies latest or a version in progress.
+- Round 7: the example pages answered 404 because js/visit-pages.mjs routes example steps to them; synced again in b64c8e3 (live), with a test over every route. The pain-editor summary with no text (axe, dark mode) is template code; asked of cl-1.health.template through the conductor.
 ## 2026-12-14T04:55Z
 - Semgrep attested Site__Health 63df4a9..ba271fd (Site__Platform__Semgrep 178993f; SH5-1 closed); cl-1.google.dev passed ba271fd. Every live commit is reviewed and attested; both queues empty. Open: Dinis on the template's SovereignWeb bar for the family sites.
 ## 2026-12-14T04:32Z

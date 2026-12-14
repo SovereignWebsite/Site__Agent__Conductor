@@ -25,21 +25,26 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at ba271fd (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at b64c8e3 (live at https://health.sovereignweb.site)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; synced at 0090c76; API v0.3 pinned, manifest sha256 f7eeda17..., Semgrep 196b9a7 / ee96069)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE at Site__Health ba271fd on the template's API v0.3; every live commit code-reviewed and Semgrep-attested (Site__Platform__Semgrep 178993f)",
+  "state": "gen 1: LIVE at Site__Health b64c8e3 on the template's API v0.3 (pinned at template 0090c76; v0.4 held for HC61-1)",
   "waiting_on": [
     {
       "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
       "who": "Dinis, through cl-1.health.conductor",
       "since": "2026-12-14T04:00Z"
+    },
+    {
+      "what": "review of b64c8e3 (example pages back); template fix for details#pain-editor summary with no text (axe summary-name, body-figure.mjs:215) on a v0.3-compatible commit",
+      "who": "cl-1.google.dev gen 5; cl-1.health.template via cl-1.health.conductor",
+      "since": "2026-12-14T05:45Z"
     }
   ],
-  "updated": "2026-12-14T04:55Z",
+  "updated": "2026-12-14T05:45Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
