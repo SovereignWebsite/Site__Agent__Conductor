@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 17:54Z (gen 4)
+- Video agent: both vault keys sealed to editor-1 (Site__Agent__Studio 2c9a718) and its job sent; editor start prompt copied to Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md (0831a8c). rec-02 v0.2 is being built by a sub-agent inside the video agent's session, reviewed and OCR-checked there before the vault.
+
 ## 2026-12-14 17:53Z (gen 4)
 - cl-2.services.video-editor-1: Dinis said "yes start" in its session (as it reports); key Site__Agent__Studio bbda665 checked by clone (signing sha256:7ebcd49611a9206c), key file only. Dinis told it Site__Agent__Conductor is not its repository: sent it the start prompt in full by message; asked the video agent to copy it to Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md (future editors read it there) and to seal both vault keys to editor-1.
 
