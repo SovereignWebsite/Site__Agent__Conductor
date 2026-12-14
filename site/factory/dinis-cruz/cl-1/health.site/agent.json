@@ -33,7 +33,13 @@
     ]
   },
   "state": "gen 1: LIVE at Site__Health 63df4a9 on the template's API v0.2 (frozen, pinned, configured and locked); reviewed and scanned; deploy checks itself",
-  "waiting_on": [],
-  "updated": "2026-12-14T02:12Z",
+  "waiting_on": [
+    {
+      "what": "template API v0.3 (8fd6e02): its staySignedIn keeps the sign-in after the browser is closed (up to an hour); Dinis approved across reloads only. Stay on v0.2 unless he says yes (and v0.3's frozen-folder file check passes)",
+      "who": "Dinis, through cl-1.health.conductor",
+      "since": "2026-12-14T03:56Z"
+    }
+  ],
+  "updated": "2026-12-14T03:56Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

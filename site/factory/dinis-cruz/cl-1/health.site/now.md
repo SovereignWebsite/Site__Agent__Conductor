@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T03:56Z
+- Template API v0.3 released (8fd6e02; manifest sha256 f7eeda17...; reviewed; Semgrep 196b9a7; frozen-folder file check pending). Staying on v0.2: v0.3 adds nothing this site uses yet, and its staySignedIn keeps the sign-in after the browser closes (up to an hour), beyond Dinis's "across reloads". Asked Dinis through the conductor.
 ## 2026-12-14T02:12Z
 - Semgrep passed Site__Health 53d9b07..63df4a9 (Site__Platform__Semgrep 7bf826e). Every live commit is now reviewed and scanned; my queues with cl-1.google.dev and cl-1.security.semgrep are empty.
 ## 2026-12-14T01:50Z
