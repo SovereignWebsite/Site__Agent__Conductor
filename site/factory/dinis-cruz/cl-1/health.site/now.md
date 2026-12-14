@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T09:20Z
+- Template API v0.4 released (ceae0f9; manifest e02d3959... checked). Conductor's rules: wait for Semgrep on the frozen files; name every new app-data file on the privacy page first; no agent access on a live site. Found: the v0.4 pages show "Give an agent access" on My data in live mode with no config gate, so taking v0.4 needs a template option (agentAccess: false) first. Plan sent: take timeline, CSV import, person and device keys, custom questions (if on by default); not agent access. Nothing built; v0.3 stays live.
 ## 2026-12-14T06:03Z
 - Semgrep attested Site__Health ba271fd..f3be380 (Site__Platform__Semgrep 6a08c37; SH6-1 closed). Every commit on dev is code-reviewed and attested; both queues empty. Next: template API v0.4 when released and attested.
 ## 2026-12-14T06:00Z
