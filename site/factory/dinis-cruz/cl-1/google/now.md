@@ -23,6 +23,8 @@ Cost: no paid tools used; no sessions started; one Claude session (this one) on 
 - Wake 11:10Z: context 443k; quiet; watcher re-armed.
 - Wake 12:10Z: context 448k; quiet.
 - Wake 13:10Z: context 453k; quiet; watcher re-armed.
+- G17 v0.11.0 (Appdata 9a022cd, Semgrep aa75809): fixes HC72-1 (a late-failing sign-in check no longer removes a newer kept sign-in), resume({ signal }), loadGis fix; by cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK).
+- Wake 14:10Z: context 460k; no PRs; ChatGPT CG-20261214-2 (13:55Z) picks up health check T-18 from cl-1.health.template's notes (not mine).
 
 ## 2026-12-13T21:11Z
 - Wake 21:10Z: context 320k; no open PRs, no new ChatGPT branches (watcher quiet since 20:22Z). Gmail gen 2 landed Bin view and restore (302b586), Cc (9e37c09), drafts (fd39bb2), all reviewed and scanned. Open for Dinis unchanged (Safari privacy trade-off; iPhone/iPad tests).
