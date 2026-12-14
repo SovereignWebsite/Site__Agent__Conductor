@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T04:55Z
+- Semgrep attested Site__Health 63df4a9..ba271fd (Site__Platform__Semgrep 178993f; SH5-1 closed); cl-1.google.dev passed ba271fd. Every live commit is reviewed and attested; both queues empty. Open: Dinis on the template's SovereignWeb bar for the family sites.
 ## 2026-12-14T04:32Z
 - Semgrep on 63df4a9..bfe843c: hand review clean; insecure-innerhtml on health-nav.mjs triaged safe, and SH5-1 taken: ba271fd restores the signed-out nav from cloned nodes (no innerHTML). Live (deploy and its live check passed). Rescan, attestation and review of ba271fd asked.
 ## 2026-12-14T04:09Z

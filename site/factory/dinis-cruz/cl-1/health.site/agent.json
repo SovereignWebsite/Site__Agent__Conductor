@@ -32,19 +32,14 @@
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE at Site__Health ba271fd on the template's API v0.3 (frozen, pinned, configured and locked; device sign-in; signed-in journey via js/health-nav.mjs); code-reviewed; Semgrep of 63df4a9..ba271fd asked",
+  "state": "gen 1: LIVE at Site__Health ba271fd on the template's API v0.3; every live commit code-reviewed and Semgrep-attested (Site__Platform__Semgrep 178993f)",
   "waiting_on": [
     {
       "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
       "who": "Dinis, through cl-1.health.conductor",
       "since": "2026-12-14T04:00Z"
-    },
-    {
-      "what": "Semgrep's attestation of Site__Health 63df4a9..ba271fd (hand review clean; insecure-innerhtml triaged, and removed in ba271fd per SH5-1); review of ba271fd",
-      "who": "cl-1.security.semgrep, cl-1.google.dev gen 5",
-      "since": "2026-12-14T04:09Z"
     }
   ],
-  "updated": "2026-12-14T04:32Z",
+  "updated": "2026-12-14T04:55Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
