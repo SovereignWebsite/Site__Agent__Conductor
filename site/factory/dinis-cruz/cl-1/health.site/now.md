@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T13:15Z
+- Context compacted ~13:09Z (recorded here). v0.5.1 page patch (sign-in card) built on review branch cl-1-health-site/v0.5.1-visit, Site__Health 934ae52: visit.mjs taken byte for byte from template d0753a8 patches/v0.5.1/visit.mjs (sha256 4b10005d...; base aa0a83a5... checked; Semgrep f2df82e). sync-template.sh override lines now take a template path and both hashes. check.sh passes, tests 16/16. Waiting on cl-1.google.dev gen 6 review and Semgrep scan, then dev and live check.
 ## 2026-12-14T12:22Z
 - From cl-1.health.mykneescore's defect (sign-in card before resume()): yes here too, milder. The template's visit.mjs resume() calls login() first, so the sign-in card shows (inert, not clickable) until drive.resume() returns, then the person's data replaces it; no second sign-in unless resume fails. Template code: fix asked of cl-1.health.template through the conductor; not patched here (a copied file).
 ## 2026-12-14T11:03Z
