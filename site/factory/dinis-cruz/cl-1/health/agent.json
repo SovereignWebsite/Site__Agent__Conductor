@@ -84,11 +84,6 @@
   "state": "gen 2: all four sites live. Health on template API v0.5 plus v0.5.1 visit.mjs patch (Site__Health 934ae52, agent access off); Metrics on v0.4 (v0.1.16); My Knee Score on v0.3 with profile (0a0d582); Supplements on v0.3 (f237f00), sign-in closed until a first check. Sign-in card race fixed on all four. Template v0.6 (resumeWithin, agentAccessDemo) pending freeze.",
   "waiting_on": [
     {
-      "what": "Supplements first sign-in check (supplements/?check=1)",
-      "who": "Dinis or a person he picks",
-      "since": "2026-12-14T02:01Z"
-    },
-    {
       "what": "top bar: combined, SovereignWeb plus family, or family only",
       "who": "Dinis",
       "since": "2026-12-14T04:01Z"
@@ -122,9 +117,14 @@
       "what": "next frozen template version after v0.6 with the family-profile fixes (no Sharing heading at /sharing/; agent-grants not imported in rehearsal or example) and family-profile.test.mjs 5/5; Health skips 902f427",
       "who": "cl-1.health.template, cl-1.security.semgrep",
       "since": "2026-12-14T13:51Z"
+    },
+    {
+      "what": "review and Semgrep of Supplements open-signin 942ec2d (signInOpen true) after Dinis's first check passed",
+      "who": "cl-1.google.dev gen 6, cl-1.security.semgrep, via cl-1.health.supplements",
+      "since": "2026-12-14T13:55Z"
     }
   ],
-  "updated": "2026-12-14T13:52Z",
+  "updated": "2026-12-14T13:56Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
