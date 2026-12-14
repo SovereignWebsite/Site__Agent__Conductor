@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 12:37Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 12:47Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -21,6 +21,7 @@ Updated 2026-12-14 12:37Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d)
 - 12:22 to 12:27Z sign-in race across the family: Health (template visit.mjs, card visible but inert): template publishing a frozen v0.5.1 visit.mjs patch, reviewed and attested, no hand ports; Supplements fixed on branch d8ee28a (not live: sign-in closed); Metrics fixed on branch d321c6a. All with gen 6 (session_018yvwtPKKdefAQhpEQAwnMK) and Semgrep.
 - 12:29Z My Knee Score: cf371c5 passed after the fact (gen 6, Semgrep 2a76579..cf371c5); 8a5fec0 also went to dev before review (keeper acknowledges; no exception from Dinis; review-first from now). Profile review fixes in 502262d, off dev until both pass. Template: v0.6 resume-with-timeout helper; v0.5.1 patch carries the same 8 s bound.
 - 12:37Z Supplements live f237f00: resume-card fix with 8 s limit, reviewed (gen 6) and attested; sign-in still closed, ready for the first check (asked Dinis).
+- 12:36 to 12:47Z Metrics resume fix live v0.1.16 (d321c6a; Semgrep 185bc4d). Template v0.5.1 patch and v0.6 resumeWithin in review (d0753a8). My Knee Score: cf371c5 and 8a5fec0 fully passed (Semgrep b7a70df); profile live 502262d; new live defect (no grantDrive after resume, error swallowed) fixed on branch 0a0d582; Dinis asked for a sheet note field (with the template). Asked Metrics and Supplements to check their resume read path.
 
 ## Gen 1 log
 

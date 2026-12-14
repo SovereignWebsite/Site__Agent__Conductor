@@ -119,12 +119,12 @@
       "since": "2026-12-14T06:00Z"
     },
     {
-      "what": "review and Semgrep of MyKneeScore 8a5fec0 (resume timeout, pushed to dev before review; cf371c5 now passed) and profile fixes 502262d",
+      "what": "review and Semgrep of MyKneeScore resume-read 0a0d582 (live defect: no grantDrive after resume, reads failed silently)",
       "who": "cl-1.google.dev gen 6, cl-1.security.semgrep, via cl-1.health.mykneescore",
-      "since": "2026-12-14T12:23Z"
+      "since": "2026-12-14T12:45Z"
     }
   ],
-  "updated": "2026-12-14T12:30Z",
+  "updated": "2026-12-14T12:47Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
