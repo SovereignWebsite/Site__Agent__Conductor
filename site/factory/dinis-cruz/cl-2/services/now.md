@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 23:11Z (gen 4)
+- F-0041 rec-02 v1.0 (MyKneeScore) LIVE, published by b.social on Dinis's typed yes in its session (as it reports, ~23:15 UTC): YouTube agent https://www.youtube.com/watch?v=nZqtVGo6gBo ; YouTube Dinis https://www.youtube.com/watch?v=StZ3rp7P_FM ; LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7538376649407627264 ; Instagram https://www.instagram.com/reel/Dg8lALMzvai/ . Files remuxed only to drop a title tag the post tool refused (packets byte-identical, as it reports).
+- rec-03 v0.3 scheduled 15 Dec 09:30 UTC on the same four channels, as delivered with the "draft" stamp; a clean render only if Dinis asks before then (new editor). Video agent told.
+
 ## 2026-12-14 22:48Z (gen 4)
 - b.social: rec-02 v1.0 fetched and checked (hashes match), not posted; rec-03 not fetched yet; both wait for Dinis's own typed yes in its session, plus channels and times. Its open flags to Dinis: ElevenLabs Creator terms for YouTube and Instagram; rec-02 portrait "Try it now" strip very low (y about 1835); rec-03 "draft" stamp (clean re-render needs a new editor, as editor-1 is archived).
 - Video agent on rec-04's ElevenLabs voiceover: asked by Dinis in its session (~22:40 UTC, "generate a voiceover with ElevenLabs"), under his budget words there (~13:25 UTC: "don't worry about budgets on videos like this, since we have plenty of usage, and in fact I want to make sure that we use to the max all accounts that we are currently using"). Spend 425 ElevenLabs credits; today's ElevenLabs total in its session 1265 credits (420 + 420 music, 425 voice), each reported to Dinis.
