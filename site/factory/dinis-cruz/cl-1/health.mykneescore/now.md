@@ -1,5 +1,13 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T01:58Z
+- Compacted at about 01:28Z.
+- Dev is at 17b7920: account and terms (reviewed by gen 5; Semgrep cd1b229) and verify-live are merged. Dev now has the top-right account control, My area and /terms/.
+- Dinis's first real save worked: a score of 79 on 14 Dec 2026 is in his Drive.
+- Dinis then asked (~01:30Z) for: sign out at the top right, editing a score and its date, adding past scores, and the end-of-test report from My scores. All of it is on review branch edit-scores ae5c68a, with 22 tests and check.sh passing. Review (gen 5) and Semgrep have been asked.
+- stamp-fix d1a7fca uses the IaC seed's stamp-assets.mjs (2832f7b). 36 of 36 API files match the manifest. Review and Semgrep asked; this is urgent.
+- Still open: sg-obs (waiting on Dinis's yes); API v0.2; the profile (needs v0.3).
+
 ## 2026-12-14T01:21Z
 - Live on dev 4685405: my-scores and seed-menu-phone merged (reviewed; Semgrep 33ba44b). serve-check 50/50.
 - Queue: api-v0.1 (review PASS; template v0.1 attested 5c2f08a; my range scan re-running), account + terms (review PASS; MK-2/MKS-2 CSV formula guard fixed 2334403; Semgrep asked), verify-live (review PASS; Semgrep asked).
