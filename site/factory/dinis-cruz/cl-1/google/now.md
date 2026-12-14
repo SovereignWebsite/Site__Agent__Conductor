@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-14T00:12Z
+- Wake 00:10Z: context 349k; no open PRs in the Google platform repositories.
+- G17 v0.9.0 released (Appdata 2113e24, Semgrep pass): opt-in persist 'tab' (sign-in in this tab's sessionStorage sealed to a browser-held key), Dinis 23:25:46Z in cl-1.maestro's session; cl-1.health.template changed its charter line with Dinis's words (AgileCell__Product__Health-Check d6ed6d3) and moves the template to v0.9.0.
+- ChatGPT: cg-1.google.conductor gen 2 started (CG-20261213-1, CG-20261214-1); Note-CL-16 (AgileCell__Platform__Google 9410361) points it at cl-1.health.template's notes. Its health check PR #14 (captions, narration) and T-8/T-10 findings passed to cl-1.health.template. Watcher no longer wakes on twin-log checkpoints; read at each wake.
+
 ## 2026-12-13T21:11Z
 - Wake 21:10Z: context 320k; no open PRs, no new ChatGPT branches (watcher quiet since 20:22Z). Gmail gen 2 landed Bin view and restore (302b586), Cc (9e37c09), drafts (fd39bb2), all reviewed and scanned. Open for Dinis unchanged (Safari privacy trade-off; iPhone/iPad tests).
 - Wake 22:10Z: context 325k; quiet (no PRs, no ChatGPT branches, no messages).
