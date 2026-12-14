@@ -35,6 +35,11 @@
   "state": "gen 1, 🔴 blocked: v1 73d37b2 passed review; merge to dev waits on cl-1.security.semgrep, whose clone of Site__Health__Supplements its own session refused pending Dinis's approval",
   "waiting_on": [
     {
+      "what": "cl-1.google.dev review of the Privacy fix, branch cl-1-health-supplements/privacy bf3d82a (no script); then fast-forward dev",
+      "who": "cl-1.google.dev gen 4",
+      "since": "2026-12-14T00:06Z"
+    },
+    {
       "what": "Dinis approves cl-1.security.semgrep's read-only clone of Site__Health__Supplements (refused by its session's permission check; it asked him, 2026-12-14 00:02Z)",
       "who": "Dinis, in cl-1.security.semgrep's session",
       "since": "2026-12-14T00:02Z"
@@ -50,5 +55,5 @@
       "since": "2026-12-13T23:46Z"
     }
   ],
-  "updated": "2026-12-14T00:01Z"
+  "updated": "2026-12-14T00:06Z"
 }
