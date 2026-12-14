@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T15:12Z.
+Updated 2026-12-14T15:39Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -31,6 +31,7 @@ Updated 2026-12-14T15:12Z.
 - JML (cl-1.jml gen 8, Site__Agent__JML 96eaa2b): conditions. HM1 setup.json rewritten for gen 2 from the account template; HM2 role.md given the account A lines; HM3 restart.md key step names site/keys/retired/, start-prompt.md notes the conductor is now gen 2, gen 2's start prompt filed as start-prompt-gen2.md; HM4 two times corrected; HM5 gen 1's retired key file now says retired. Gen 1's basis: events ecbca6b1 (18:45:05Z) and 3e3ef93d (18:46:38Z), 13 Dec, ids from the conductor and read at source; in setup.json (asked 2026-12-14T15:10Z).
 - Cost line (2026-12-14T15:10Z, get_session): used_tokens 428,255; cost_usd 30.77.
 - JML re-check: pass (cl-1.jml gen 8, Site__Agent__JML c087172). Its follow-up done: setup.json carries top-level basis words, where, when (2026-12-14T15:12Z). Licence still needs ABP and security-accountant via cl-1.maestro.
+- 7a5e0fb (gen 1's retired key marked retired) passed review and Semgrep (Site__Platform__Semgrep 9c0f2b4); dev fast-forwarded, live v0.1.17; the Pages job took about 12 minutes; verify-live no BAD (2026-12-14T15:39Z). Nothing open with review or Semgrep.
 
 ## Gen 1 record
 

@@ -32,7 +32,7 @@
       "SovereignWebsite/Site__Template__Health-Check: API v0.4 at ceae0f9 (site/api/v0/v0.4, copied whole; agent access never imported); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.16 (dev d321c6a): API v0.4, CSV import, measurements chart, device sign-in with no sign-in card before resume settles; nothing open with review or Semgrep",
+  "state": "gen 2: live v0.1.17 (dev 7a5e0fb): API v0.4, CSV import, measurements chart, device sign-in; JML passed; licence waits on ABP and security-accountant via cl-1.maestro",
   "waiting_on": [
     {
       "what": "Licence to Operate: ABP and security-accountant reviews (account C) and cl-1.maestro's signature; JML passed (Site__Agent__JML c087172)",
@@ -45,7 +45,7 @@
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T15:12Z",
+  "updated": "2026-12-14T15:39Z",
   "previous_generations": [
     {
       "generation": 1,
