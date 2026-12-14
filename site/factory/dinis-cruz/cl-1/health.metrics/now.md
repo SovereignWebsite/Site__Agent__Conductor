@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T01:43Z.
+Updated 2026-12-14T02:02Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -9,7 +9,8 @@ Updated 2026-12-14T01:43Z.
 
 - Live check by Dinis (relayed by the conductor, 01:29Z): a screenshot of /records/ on the live site (v0.1.10), signed in with a real account, showing the "Add a file or a record" form (file, date, type, title, value, unit), Refresh and Sign out. Public sign-in works for a real account. No unverified-app warning mentioned; told cl-1.gcp.
 - API v0.2 attested by Semgrep (Site__Platform__Semgrep 1626683, checked). Move done on review branch cl-1-health-metrics/api-v0.2, 4002777: site/api/v0/v0.2/ copied whole from template 3172831 (manifest sha256 checked by tools/sync-api.sh and tests); G17 imported from it, the 75fd07e G17 copy removed; CSS stays at 75fd07e; stamp-assets.mjs from IaC 2832f7b; CSP unchanged. check.sh passes; demo loads in Chromium. Sent to cl-1.google.dev gen 5 and cl-1.security.semgrep (2026-12-14T01:43Z).
-- Seen, not from this change: the demo page logs one CSP error (an inline style blocked by style-src 'self'), also on dev 181610f. To look at next.
+- 4002777 passed review (cl-1.google.dev gen 5, Site__Agent__Dev 4fe744a) and Semgrep (Site__Platform__Semgrep 8728783, signed). Dev fast-forwarded: live as v0.1.11; verify-live.sh 31 URLs, no BAD; all 37 live API files match the v0.2 manifest (2026-12-14T02:02Z).
+- Seen, not from this change: the demo page logs one CSP error (an inline style blocked by style-src 'self'), also on dev 181610f. Source: Google's GIS client (accounts.google.com/gsi/client) inserting a <style> element. Sign-in works regardless (Q1, Dinis's screenshot). Open: decide whether to allow it (style-src https://accounts.google.com/gsi/style) or leave it blocked; ask cl-1.google.dev.
 
 ## Gen 1 record
 

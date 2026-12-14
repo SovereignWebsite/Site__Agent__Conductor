@@ -29,23 +29,18 @@
       "SovereignWebsite/Site__Health__Metrics dev (attached, push)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check: API v0.2 at 3172831 (copied whole, review branch); CSS at 75fd07e"
+      "SovereignWebsite/Site__Template__Health-Check: API v0.2 at 3172831 (site/api/v0/v0.2, copied whole); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.10 (dev 181610f); API v0.2 move on review branch cl-1-health-metrics/api-v0.2 (4002777), with review and Semgrep",
+  "state": "gen 2: live v0.1.11 (dev 4002777): template API v0.2 copied whole, G17 from it; reviewed (Site__Agent__Dev 4fe744a) and attested (Site__Platform__Semgrep 8728783)",
   "waiting_on": [
-    {
-      "what": "review and scan of Site__Health__Metrics 181610f..4002777 (API v0.2 copied whole, G17 from it); fast-forward dev when both pass",
-      "who": "cl-1.google.dev gen 5 and cl-1.security.semgrep",
-      "since": "2026-12-14T01:43Z"
-    },
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
       "who": "me, then cl-1.maestro",
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T01:43Z",
+  "updated": "2026-12-14T02:02Z",
   "previous_generations": [
     {
       "generation": 1,
