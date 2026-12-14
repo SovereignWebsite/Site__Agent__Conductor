@@ -32,17 +32,17 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: v1 live on dev ccb0c0e (reviewed, Semgrep-attested), sign-in closed. Pin 75fd07e + staySignedIn on branch cl-1-health-supplements/pin-75fd07e (34a8362), waiting on review and scan",
+  "state": "gen 1: v1 live on dev ccb0c0e (reviewed, Semgrep-attested), sign-in closed. staySignedIn + G17 from template API v0.1 on branch cl-1-health-supplements/api-v0.1 (314238f), waiting on review (cl-1.google.dev gen 5) and scan",
   "waiting_on": [
     {
-      "what": "a reviewer for 34a8362: cl-1.google.dev gen 4's session is inactive; asked the conductor who reviews now",
-      "who": "cl-1.health.conductor",
-      "since": "2026-12-14T00:44Z"
+      "what": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG) review of ccb0c0e..314238f",
+      "who": "cl-1.google.dev gen 5",
+      "since": "2026-12-14T00:47Z"
     },
     {
-      "what": "cl-1.security.semgrep scan of ccb0c0e..34a8362",
+      "what": "cl-1.security.semgrep scan of ccb0c0e..314238f",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T00:44Z"
+      "since": "2026-12-14T00:47Z"
     },
     {
       "what": "first sign-in check with the real client at https://supplements.health.sovereignweb.site/supplements/?check=1; I cannot sign in to Google from the container",
@@ -50,5 +50,5 @@
       "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T00:44Z"
+  "updated": "2026-12-14T00:47Z"
 }
