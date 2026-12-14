@@ -49,6 +49,8 @@ Updated 2026-12-14T01:00Z.
 
 - The IaC seed's post-deploy check (verify-live.mjs and two pages.yml blocks, IaC e45458a) on review branch cl-1-health-metrics/seed-live-check, eae1eb9 (2026-12-14T01:00Z).
 
+- All three review branches passed by cl-1.google.dev gen 5 (b098219, 56fc614, b939267); only Semgrep left before dev moves to eae1eb9 (2026-12-14T01:00Z).
+
 ## Open
 - Reviewer is now cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG); 47a8358 sent there.
 - Next after 47a8358: pin template API v0.1 (/api/v0/v0.1/, 48b87d3) on a review branch once it is attested.
