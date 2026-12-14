@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 10:36Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 10:52Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -14,6 +14,7 @@ Updated 2026-12-14 10:36Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d)
 - 10:28Z template API v0.5 frozen (23cc418, manifest 89a6e354...41bc): config.agentAccess off unless true; data/storage.json lists every file written. Reviewed (gen 6), Semgrep attested to e27c723, freeze check pending. Relayed to Health (target v0.5, after the freeze record).
 - 10:30Z Semgrep's v0.5 freeze record exists (47/47 files). Health told to start its v0.5 plan.
 - 10:31 to 10:35Z Health v0.5 on review branch cl-1-health-site/api-v0.5 (4112c4f); review request forwarded to cl-1.google.dev gen 6 (gen 5 archived). Asked cl-1.health.template to make rehearsal and example follow agentAccess (not blocking).
+- 10:33 to 10:50Z Health review passed (gen 6, Site__Agent__Dev 828dc89; PS1 fixed in 1b2bff9). Health live on template API v0.5 at Site__Health 1b2bff9 (Pages 49268678824): trend charts, CSV import, person and device keys, own questions; agent access off. Semgrep attested to 4112c4f; asked for 4112c4f..1b2bff9. Template v0.6 in progress: agentAccessDemo (default false) and a site-settings.mjs overlay (HC69-2); Health told to overlay {} and test it when it syncs v0.6.
 
 ## Gen 1 log
 

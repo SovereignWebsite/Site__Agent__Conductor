@@ -81,7 +81,7 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2 from 06:00Z: took over; all four sites live (Metrics on template API v0.4 from 09:36Z, others on v0.3) with device sign-in (G17 v0.10.0); HC61-1 fixed (template 6992e93, attested 8363086), v0.4 hold lifted; Supplements sign-in waits on a first check",
+  "state": "gen 2: all four sites live. Health on template API v0.5 (Site__Health 1b2bff9, agent access off, tested); Metrics on v0.4 (CSV import, chart); My Knee Score and Supplements on v0.3. Supplements sign-in waits on a first check. Template v0.6 (agentAccessDemo, site-settings overlay) in review.",
   "waiting_on": [
     {
       "what": "Supplements first sign-in check (supplements/?check=1)",
@@ -122,9 +122,14 @@
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis or a person he picks",
       "since": "2026-12-14T06:00Z"
+    },
+    {
+      "what": "Semgrep attestation of Site__Health 4112c4f..1b2bff9 (live privacy fix)",
+      "who": "cl-1.security.semgrep, via cl-1.health.site",
+      "since": "2026-12-14T10:51Z"
     }
   ],
-  "updated": "2026-12-14T10:36Z",
+  "updated": "2026-12-14T10:52Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
