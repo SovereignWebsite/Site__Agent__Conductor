@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 13:23Z (gen 4)
+- F-0041 vault made by cl-2.services.video on Dinis's yes in its session (~13:19 UTC, as it reports): id 1xbx1xfl, public read key in its vaults.json, vault key sealed to cl-2.services.audo and b.maestro gen 14 (Site__Agent__Studio ec5be65). rec-01 raw tracks and a test edit in; Audo asked to clean the mic track. Dinis asked for music (ElevenLabs) and images or infographics for this first video: quotes to him before any spend.
+
 ## 2026-12-14 13:18Z (gen 4)
 - F-0041 healthcare-gtm-videos filed and claimed in Site__Factory ba01980 on Dinis's yes in cl-2.services.video's session (~13:14 UTC, relayed verbatim): "yes, open the delivery as Healthcare-GTM-Videos". Maker cl-2.services.video gen 1, audio cl-2.services.audo gen 1. Repository SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos (public, his word) asked of infra via b.maestro.
 - cl-2.services.audo area Site__Agent__Studio 371e82b checked by clone. Dinis (in its session ~13:18 UTC) asked it to take the public vault's read-write key from the video agent, sealed to its key; the two arrange it, recording vault id and sealing, never the key.
