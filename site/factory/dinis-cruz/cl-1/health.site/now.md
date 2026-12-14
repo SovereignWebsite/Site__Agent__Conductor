@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T00:45Z
+- URGENT fixed: Dinis saw the live site unstyled. GitHub Pages was serving many files as 200 with 0 bytes after 2954306's successful deploy (styles, scripts and four pages); my earlier check had missed them because it requested paths without the ?v= stamp. Re-ran the Pages job (49185765739 attempt 2); tools/verify-live.sh then found all 91 live URLs whole; desktop and phone screenshots styled. The tool runs after every deploy now (restart.md).
+- Pushed 5f94382: staySignedIn true (Dinis ~00:35Z, conductor decisions.md f768ac6) with the privacy wording; tools/verify-live.sh.
 ## 2026-12-14T00:42Z
 - 2954306 live (deploy success; 4.4rem offset served).
 - Template API v0.1 live at /api/v0/v0.1/ (template 48b87d3; review and scan to follow). Read with docs/api-guide.md. Two blockers for Site__Health to pin it byte for byte: (1) doctor-link.mjs, rehearsal.mjs and sheet-format.mjs import ./config.js inside the frozen folder, so a site cannot set productName, painTitle or origin without breaking the manifest; (2) the template's page scripts import ../api/latest/. Asked cl-1.health.template for config injection (v0.2) and one site-level API map. Site__Health stays on the 75fd07e copy meanwhile.

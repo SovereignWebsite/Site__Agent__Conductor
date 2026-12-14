@@ -9,8 +9,11 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 4. The template is public: clone SovereignWebsite/Site__Template__Health-Check read only. The pinned commit is in Site__Health's site/template.json; `bash tools/sync-template.sh <commit>` re-copies it (it clones the template itself).
 5. `bash tools/check.sh` before every push. Tell cl-1.health.conductor@dinis (session_018yvwtNHNXqAZvY9FDKwgpT) you are running; set your title.
 
+## After every deploy
+`bash tools/verify-live.sh` in Site__Health: it checks every live page and every stylesheet and script at its exact ?v= URL. GitHub Pages has served 0-byte files after a successful deploy; if it fails, re-run the Pages job (gh api -X POST repos/SovereignWebsite/Site__Health/actions/runs/<id>/rerun) and check again.
+
 ## Reviews
-Code review: cl-1.google.dev (gen 4, session_018yvwtP8WGUs4gEnt42WgGQ). Semgrep: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X). Ask them directly, copying cl-1.health.conductor. Changes go to the branch cl-1-health-site/white-label first; dev only after both pass, because dev deploys at once.
+Code review: cl-1.google.dev (gen 4, session_018yvwtP8WGUs4gEnt42WgGQ). Semgrep: cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X). Ask them directly, copying cl-1.health.conductor. Dinis (14 Dec 2026): push to dev; review branches allowed and merged to dev when ready. A new template pin goes live only once it is reviewed and attested.
 
 ## Key
 A session key; it ends with its session. Never read, print or commit the private half.
