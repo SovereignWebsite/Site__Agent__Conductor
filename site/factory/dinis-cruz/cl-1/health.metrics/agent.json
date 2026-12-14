@@ -35,12 +35,17 @@
   "state": "gen 2: live v0.1.14 (dev 4b2b467): template API v0.4, CSV import of measurements, device sign-in; next the measurements chart",
   "waiting_on": [
     {
+      "what": "review and scan of Site__Health__Metrics 4b2b467..2a042ae (measurements chart); fast-forward dev when both pass",
+      "who": "cl-1.google.dev gen 6 and cl-1.security.semgrep",
+      "since": "2026-12-14T09:38Z"
+    },
+    {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
       "who": "me, then cl-1.maestro",
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T09:36Z",
+  "updated": "2026-12-14T09:38Z",
   "previous_generations": [
     {
       "generation": 1,
