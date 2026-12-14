@@ -119,3 +119,10 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 - Google: one Web client per site, already done (Dinis created four at ~19:30Z; Site__Agent__GCP 4e7b09a).
 - Keepers may use review branches (never main, never deployed), merged to dev when ready.
 - G17 may keep the sign-in token in tab storage, encrypted to a key pair made and kept in that browser (cl-1.google.dev builds it).
+
+## 14 Dec 2026, about 00:35Z (this session): stay signed in across reloads
+
+> yes, keep sign-in across reloads on all sites
+
+- Every health site sets config.staySignedIn: true (G17 v0.9.0, template 75fd07e or later) and its privacy page says the sign-in is kept, sealed, in that tab for up to an hour, and that End session does not withdraw it at Google until it expires.
+- Also reported with a screenshot: the health site's family bar and masthead render unstyled (0-byte CSS served by Pages); sent to cl-1.health.site.
