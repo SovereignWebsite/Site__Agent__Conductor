@@ -20,6 +20,8 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 
 - No self-recycle (14 Dec): Dinis 14 Dec ~12:53 and ~13:01 UTC in b.maestro gen 14's session (Site__Agent__Maestro CLAUDE.md 569d767; relayed by cl-3.maestro gen 13): maestros and conductors do not recycle or start a new generation of themselves; auto compaction runs with the SessionStart compact hook; after each compaction reload now.md, restart.md's top block and messages.md and record it. Agents I start keep the 600k rule. So no gen 8; this session stays and its agents stay nested under it. messages.md started for the hook. The 600k line above applies to my agents only.
 
+- Home, cell and workplace check (14 Dec, after Dinis's brief, read in full): checks/2026-12-14__home-cell-workplace.md. No cell found for c.productions, higgsfield.c, instagram.c, cl-3.social, c.abp, factory.c; c.sgit has AgileCell__Video__SGit. Cell proposals there; repositories are infra's (R14). Cheapest mode first: guest, sub-agent, then a session.
+
 ## Carried from gen 6 (history)
 
 Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json (gen 7, licensed with conditions; record Site__Agent__Maestro e7405e6 license_gen7.json; image licence/licence.png). Conditions K1, S1, A1, A2, G7-2 met (f809c08 and this commit); S2 is the maestro's with Dinis; the name waits on Dinis.
