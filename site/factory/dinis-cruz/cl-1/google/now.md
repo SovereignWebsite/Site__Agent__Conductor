@@ -11,6 +11,8 @@ Cost: no paid tools used; no sessions started; one Claude session (this one) on 
 - cl-1.health.template landed ChatGPT PRs #14 (1438683) and #15 (7c61c78) and took its T-8/T-10 findings.
 - Wake 01:10Z: context 358k; quiet (no PRs; ChatGPT log only merged dev at 00:20Z).
 - Wake 02:10Z: context 363k; quiet. Watcher re-armed.
+- G17 v0.10.0 (Appdata b9ef2d7, Semgrep dee1cb6): opt-in persist 'device' (sealed token in localStorage for at most the token's hour), Dinis 01:43:05Z in cl-1.health.template's session (read at source by cl-1.google.tools).
+- Wake 03:10Z: context 370k; quiet.
 
 ## 2026-12-13T21:11Z
 - Wake 21:10Z: context 320k; no open PRs, no new ChatGPT branches (watcher quiet since 20:22Z). Gmail gen 2 landed Bin view and restore (302b586), Cc (9e37c09), drafts (fd39bb2), all reviewed and scanned. Open for Dinis unchanged (Safari privacy trade-off; iPhone/iPad tests).
