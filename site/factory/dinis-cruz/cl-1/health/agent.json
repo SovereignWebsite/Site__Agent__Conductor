@@ -126,10 +126,10 @@
     {
       "what": "cl-1.health.template: attach Site__Agent__Conductor with push for its home area health.template/ (JML needs it); refused by the permission check",
       "who": "Dinis, in cl-1.health.template's session",
-      "since": "2026-12-14T15:07Z"
+      "since": "2026-12-14T15:06Z"
     }
   ],
-  "updated": "2026-12-14T15:07Z",
+  "updated": "2026-12-14T15:06Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

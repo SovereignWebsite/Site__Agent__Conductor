@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 15:07Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 15:06Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -31,7 +31,7 @@ Updated 2026-12-14 15:07Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d)
 - 15:00Z Dinis's brief (14 Dec, via cl-1.maestro, read at source): I compact, not recycle; role.md, restart.md updated; messages.md started; setup.json names gen 2 so the root compaction hook finds this area.
 - 15:02Z template v0.7 frozen and attested (9c3faa4; Semgrep 68f4a48); Health told to build it with site-settings {} and the family-profile checks.
 - 15:02Z Licence to Operate round opened for me; JML asked; all five members told to join (none had).
-- 15:07Z Health v0.7 passed review (a9a5f82), Semgrep pending. Template's home area health.template/ waits on Dinis's yes in its session for push access.
+- 15:06Z Health v0.7 passed review (a9a5f82), Semgrep pending. Template's home area health.template/ waits on Dinis's yes in its session for push access.
 
 ## Gen 1 log
 
