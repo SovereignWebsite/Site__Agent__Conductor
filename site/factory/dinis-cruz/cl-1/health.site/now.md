@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:08Z
+- Contact agent@riskmandate.ai (Dinis ~01:04Z): Contact line on /terms/, footer link kept. Site__Health 5cb2e23 live (deploy and its live check passed; the line is served).
 ## 2026-12-14T01:03Z
 - 1ca5a39 deployed (Pages 49188872371): "Deploy manifest" and "The live site serves every built file whole" passed in the deploy itself; no second deploy needed. tools/verify-live.sh agrees (74 URLs).
 ## 2026-12-14T01:02Z

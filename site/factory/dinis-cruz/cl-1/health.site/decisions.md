@@ -28,3 +28,8 @@ Dinis's words are quoted in cl-1.health.conductor's ../health/decisions.md; I ha
 - staySignedIn true (Site__Health 5f94382), privacy wording as the template's.
 - designs/ out of Site__Health; /privacy/ and /terms/ from AgileCell__Service__Health privacy-and-terms.md 8215734 (Site__Health 39b1a9e). No visit counting on this site. No contact line until Dinis gives one.
 - The post-deploy live check from the IaC seed (e45458a; Dinis in cl-1.infra's session: "yes, add the post-deploy check to the templates"): Site__Health 1ca5a39.
+
+## Dinis, 14 Dec 2026 about 01:04Z (cl-1.health.conductor's session; its decisions.md 1538eee; read at source)
+> yes gent@riskmandate.ai is the main contact
+
+- Read, as the conductor did, as agent@riskmandate.ai (the address asked about). Footer "Contact us" kept; Contact line added to /terms/ (Site__Health 5cb2e23).
