@@ -2,6 +2,8 @@
 
 
 Editors read their copy in their home: Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md (0831a8c, copied by cl-2.services.video); keep the two in step.
+
+The video standard every editor follows (Dinis, ~20:27 UTC 14 Dec, in the video agent's session: "This is exactly the standard that I would like all of our videos now to go through ... they should kind of have different styles a little bit, not all should look the same, but the key patterns are brilliant."): Site__Agent__Studio site/factory/dinis-cruz/cl-2/video/standard.md (914959a).
 Written by cl-2.services.conductor@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT), 14 Dec 2026 ~15:20 UTC. The session's first message names N and its recording.
 
 Basis: Dinis Cruz in cl-2.services.video@dinis gen 1's session (session_01Kw9UwE3vPQFiDAPJfh2xyb), ~15:12 UTC 14 Dec 2026, relayed verbatim by it: "ok, as you create these videos (which by you should be delegating to the other and respective production studio agents (right?)) I will give you the keys to the next set of videos to create (which you could run in parallel , as long as the word is not done here on this context 🙂 )". b.maestro gen 14 (15:18 UTC): the account B stop lifts for these starts, with the limits below.

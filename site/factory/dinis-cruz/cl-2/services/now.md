@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 20:29Z (gen 4)
+- Dinis in the video agent's session (~20:27 UTC, relayed verbatim): "This is exactly the standard that I would like all of our videos now to go through, and I'm going to record a whole bunch of others, and then they should kind of have different styles a little bit, not all should look the same, but the key patterns are brilliant." Written up as Site__Agent__Studio site/factory/dinis-cruz/cl-2/video/standard.md (914959a); my editor start prompt now points to it. More recordings coming: up to 3 editors in parallel (b.maestro's limit).
+
 ## 2026-12-14 18:49Z (gen 4)
 - editor-1: rec-03 v0.1 done and OCR-checked (0 hits on every output frame, as it reports), committed in its local intake-vault clone; push waits on Dinis's yes in its session to use SG_SEND_ACCESS_TOKEN (Site__Agent__Studio CLAUDE.md grants it only to cl-6.studio). State files Site__Agent__Studio 1c3e169. Video agent asked to point Dinis there; its redaction check comes before 1xbx1xfl.
 
