@@ -1,5 +1,8 @@
 # cl-3.conductor@dinis: restart
 
+## AFTER A COMPACTION (gen 7, from 14 Dec)
+This session does not recycle (Dinis, 14 Dec; Site__Agent__Maestro CLAUDE.md 569d767). After each compaction: date -u; read now.md (top, "Gen 7 (live)"), this block, messages.md (last 40 lines), setup.json, role.md; get_session context_usage; record the compaction (time, tokens before and after) in now.md and messages.md; commit and push. Open: the four items for Dinis (below), the held AgileCell__Marketing__Book push (/home/user/agilecell__marketing__book: key commit a8d81a4 local, cell.json and chronicle.md edited; pull past 7000972 first).
+
 ## HAND-OVER: gen 6 to gen 7 (7 Dec ~14:12 UTC)
 
 Gen 6 (https://claude.ai/code/session_01Kw9UwED53tm429J4oMx2Bg) is at ~363k, at the 375k mark; cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) starts gen 7. Licence 322d4cb (Site__Agent__Maestro account-c/licence/cl-3.conductor/license.json) carries forward only if nothing a reviewer checked has changed. Read now.md in full after this section.

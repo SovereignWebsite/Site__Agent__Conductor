@@ -51,10 +51,13 @@
   "setup": "site/factory/dinis-cruz/cl-3/conductor/setup.json",
   "title": "🟡 🙋 🪪 🧭 cl-3.conductor@dinis (gen 7)",
   "recycle": {
-    "mark": 600000,
+    "mark": null,
+    "rule": "Dinis 14 Dec ~12:53 and ~13:01 UTC in b.maestro gen 14's session (Site__Agent__Maestro CLAUDE.md 569d767; relayed by cl-3.maestro gen 13): maestros and conductors do not recycle or start a new generation of themselves; auto compaction runs with the SessionStart compact hook; after each compaction reload now.md, restart.md's top block and messages.md and record it. Agents I start keep the 600k rule.",
+    "compact_hook": ".claude/settings.json (SessionStart compact) runs tools/after-compact.sh",
+    "after_compaction": "reload now.md, restart.md top block, messages.md (last 40 lines); record time and tokens in now.md and messages.md",
     "handover_file": "site/factory/dinis-cruz/cl-3/conductor/restart.md"
   },
-  "updated": "2026-12-11T11:20Z",
+  "updated": "2026-12-14T13:12Z",
   "children": {
     "factory.c": "session_01Kw9UwFQ86g2ZeXQ2edTAjh",
     "c.productions": "session_01Kw9UwFKKcjpnjowyxD9JQD",

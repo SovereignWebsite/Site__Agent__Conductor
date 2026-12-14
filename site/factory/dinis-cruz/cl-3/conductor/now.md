@@ -18,6 +18,8 @@ Updated 2026-12-07 ~14:25 UTC by gen 7 (https://claude.ai/code/session_01Kw9UwCW
 - Recycle at 600k (Dinis 11 Dec 10:44:10 UTC in cl-8.aws.conductor gen 8's session, event fcfe734a, verbatim via cl-3.maestro gen 13; Site__Agent__Maestro CLAUDE.md e2afb83): no new generation before 600k; every home has the SessionStart compact hook. My mark is now 600k; this home has .claude/settings.json and tools/after-compact.sh. Children's homes to check, and the rule to pass, with their next real message (6b).
 - AgileCell__Marketing__Book (I am its maintainer, conductor.c's successor): cl-8.services.bookvault joins as a member (Dinis 11 Dec 10:45:27 UTC, event 3b9b6500, relayed). Key published and member added in two signed local commits; the push was held by this session's permission check, for Dinis to allow.
 
+- No self-recycle (14 Dec): Dinis 14 Dec ~12:53 and ~13:01 UTC in b.maestro gen 14's session (Site__Agent__Maestro CLAUDE.md 569d767; relayed by cl-3.maestro gen 13): maestros and conductors do not recycle or start a new generation of themselves; auto compaction runs with the SessionStart compact hook; after each compaction reload now.md, restart.md's top block and messages.md and record it. Agents I start keep the 600k rule. So no gen 8; this session stays and its agents stay nested under it. messages.md started for the hook. The 600k line above applies to my agents only.
+
 ## Carried from gen 6 (history)
 
 Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json (gen 7, licensed with conditions; record Site__Agent__Maestro e7405e6 license_gen7.json; image licence/licence.png). Conditions K1, S1, A1, A2, G7-2 met (f809c08 and this commit); S2 is the maestro's with Dinis; the name waits on Dinis.
