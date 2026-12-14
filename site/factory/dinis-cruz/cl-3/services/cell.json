@@ -1,0 +1,58 @@
+{
+  "cell": "cl-3 services cell (interim)",
+  "basis": "Dinis's brief 'A home, a cell and a workplace' (newsroom article v1.0.0, 14 Dec 2026; Site__Agent__Maestro CLAUDE.md f50692c): every agent works inside a cell. Interim here, in the services conductor's area, until infra creates the services cell repository (Dinis, ~00:23 UTC 11 Dec: \"yes, we need the site agents 11 Labs and the services cell\"); then it moves there.",
+  "objective": "Account C's media services: video, Suno music, ElevenLabs audio, for the factory's deliveries.",
+  "lead": {
+    "agent": "cl-3.services.conductor@dinis gen 3",
+    "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7"
+  },
+  "behaviour_policy": "Each member's role.md and licence; Site__Agent__Maestro CLAUDE.md rules (R14, R16, 600k, factory/infra); no paid run without a per-piece quote and Dinis's yes; films play from the vault, never from GitHub.",
+  "members": [
+    {
+      "agent": "cl-3.services.video@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t",
+      "mode": "dedicated session",
+      "active": true,
+      "home": "SovereignWebsite/Site__Agent__Studio site/factory/dinis-cruz/cl-3/video/ (whether video agents belong in Studio is with Dinis, JML J5)",
+      "workplace": "emoji time-lapse: delivery repository not yet made (F number asked of cl-4 on 6 Dec, status open); vault usupzx9j (work vault, read key public)"
+    },
+    {
+      "agent": "cl-3.services.video-analysis@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwFDxAfbPwxyYLHkbpq",
+      "mode": "dedicated session",
+      "active": true,
+      "home": "SovereignWebsite/Site__Agent__Studio site/factory/dinis-cruz/cl-3/video-analysis/ (same J5 question)",
+      "workplace": "F-0034 Suno Paddle Video: SovereignWeb-Site/Site__Delivery__F-0034__<name> (infra, automatic, name provisional)"
+    },
+    {
+      "agent": "cl-3.suno@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwBCp6hw8hs21UL9cxA",
+      "mode": "dedicated session",
+      "active": true,
+      "home": "SovereignWebsite/Site__Agent__Suno",
+      "workplace": "queue in Site__Agent__Suno site/queue/ (Licence to Operate song, emoji time-lapse music); platform reference Site__Platform__Suno; no delivery repository of its own"
+    },
+    {
+      "agent": "cl-3.elevenlabs@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+      "mode": "dedicated session",
+      "active": true,
+      "home": "SovereignWebsite/Site__Agent__ElevenLabs (asked of infra; interim area in Site__Platform__ElevenLabs)",
+      "workplace": "emoji time-lapse music quote; platform reference Site__Platform__ElevenLabs; no delivery repository of its own"
+    }
+  ],
+  "left": [
+    {
+      "agent": "cl-3.services.video@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
+      "state": "recycled 11 Dec; idle; archive on Dinis's word"
+    }
+  ],
+  "guests": "none yet; for one question ask an existing agent (guest), for a pass run a sub-agent from the role's home, a dedicated session only for ongoing work",
+  "updated": "2026-12-14T15:05Z"
+}

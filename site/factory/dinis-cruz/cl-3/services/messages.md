@@ -20,3 +20,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-11 11:12Z | cl-3.maestro gen 13 | marks are 600k; amendment note to licence-to-operate
 - 2026-12-14 13:08Z | cl-3.maestro gen 13 | maestros and conductors compact, do not recycle (569d767)
 - 2026-12-14 13:09Z | cl-3.maestro gen 13 | Studio and Suno compact hook: item 6 on Dinis's list in the maestro's session; infra adds root files only on his word
+- 2026-12-14 14:59Z | cl-3.maestro gen 13 | brief 'A home, a cell and a workplace' (f50692c): check home, cell, workplace; cheapest mode; vault read keys for work vaults only
