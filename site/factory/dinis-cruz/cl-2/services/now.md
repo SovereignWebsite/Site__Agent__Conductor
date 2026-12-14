@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 18:49Z (gen 4)
+- editor-1: rec-03 v0.1 done and OCR-checked (0 hits on every output frame, as it reports), committed in its local intake-vault clone; push waits on Dinis's yes in its session to use SG_SEND_ACCESS_TOKEN (Site__Agent__Studio CLAUDE.md grants it only to cl-6.studio). State files Site__Agent__Studio 1c3e169. Video agent asked to point Dinis there; its redaction check comes before 1xbx1xfl.
+
 ## 2026-12-14 17:54Z (gen 4)
 - Video agent: both vault keys sealed to editor-1 (Site__Agent__Studio 2c9a718) and its job sent; editor start prompt copied to Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md (0831a8c). rec-02 v0.2 is being built by a sub-agent inside the video agent's session, reviewed and OCR-checked there before the vault.
 
