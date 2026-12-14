@@ -40,11 +40,11 @@
       "since": "2026-12-14T04:00Z"
     },
     {
-      "what": "template API v0.4 (ceae0f9, manifest e02d3959...): released; waiting on (a) a template option agentAccess: false (the v0.4 pages show 'Give an agent access' with no gate; conductor rule 4: no agent access on live sites), (b) Semgrep's attestation of the frozen v0.4 files, (c) the list of app-data files v0.4 writes, for the privacy page. Plan sent to the conductor; nothing built",
+      "what": "template API v0.5 released, frozen and attested, with agentAccess (default false) and data/storage.json (every file the API writes); then the plan agreed with the conductor (timeline, CSV import, person and device keys, custom questions; no agent access) on a review branch, privacy page naming every file first. v0.4 skipped: no way to switch agent access off",
       "who": "cl-1.health.template, cl-1.security.semgrep, via cl-1.health.conductor gen 2",
-      "since": "2026-12-14T09:20Z"
+      "since": "2026-12-14T09:22Z"
     }
   ],
-  "updated": "2026-12-14T09:20Z",
+  "updated": "2026-12-14T09:22Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
