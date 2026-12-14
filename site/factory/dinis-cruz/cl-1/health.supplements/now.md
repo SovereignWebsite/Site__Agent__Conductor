@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T00:08Z.
+Updated 2026-12-14T00:31Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -21,3 +21,4 @@ Updated 2026-12-14T00:08Z.
 - Then the first sign-in check at https://supplements.health.sovereignweb.site/supplements/?check=1 by a person, through the conductor; signInOpen true only after review, Semgrep and that check pass.
 - Swap the interim family bar for cl-1.health.site's reference markup when it lands.
 - Later (cl-1.google.dev): row developer metadata or append-only edits before many devices are usual.
+- Template pin 75fd07e (G17 v0.9.0, reviewed and attested; relayed by the conductor 00:30Z): move after v1 merges, as its own reviewed and scanned commit (proposed to the conductor). staySignedIn not opted in; if ever opted in, the privacy page must say the sign-in is kept, sealed, in that tab for up to an hour, and End session does not withdraw it at Google until it expires. Later: pin /api/v0/v0.N/ when the template's layout lands.
