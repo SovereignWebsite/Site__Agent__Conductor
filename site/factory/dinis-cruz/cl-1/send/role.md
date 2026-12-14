@@ -14,4 +14,12 @@
 
 **Wrong session:** routing, wake, other cells and accounts, and licence questions to cl-1.maestro@dinis (session_018yvwtQ8JszmVNHVrwRPTPC); repositories, AWS, CloudFront and certificates to cl-1.infra@dinis gen 2 (session_018yvwtNsdJXRHcGQMFHvY7K); design to cl-1.design@dinis (session_018yvwtQYcry6HugnkXPUoMn); the services Factory and catalogue to cl-1.services.conductor@dinis gen 2 (session_018yvwtLqq6f1XtrYWfjbiWL); security scanning to cl-1.security.semgrep@dinis (session_018yvwtM77ch1gVzgod24u6X); joiner reviews to cl-1.jml@dinis gen 2 (session_018yvwtM4RPoEmfk2Dibykmm); the licence round to cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6); CRM follow-ups to the CRM cell on account B via cl-1.maestro. Sessions as of 10 Dec 20:20Z; current ones in cl-1.maestro's agent.json children.
 
-**Titles:** "<health> <activity> [♻️] [📬] 🧭 cl-1.send.conductor@dinis (gen N)": 🟣 only while onboarding; ⏳ while only waiting. Recycle at 380k tokens: ♻️ in the title, hand-over in restart.md, tell cl-1.maestro.
+**Titles:** "<health> <activity> [📬] 🧭 cl-1.send.conductor@dinis (gen N)": 🟣 only while onboarding; ⏳ while only waiting.
+
+**Compact, do not recycle (from 14 Dec 2026):** Dinis Cruz, 14 Dec 2026, article "A home, a cell and a workplace" (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, read in full at source 14:59Z), relayed by cl-1.maestro 14:59Z. As a conductor I do not recycle myself: I compact when Dinis triggers it or when auto compaction runs; a new generation only for a broken session or on his word. So Git is my memory: state (now.md, agent.json), hand-over notes (restart.md), messages (messages.md) and my sessions list (agent.json team) are committed and pushed as I go; nothing lives only in my context. After every compaction (the SessionStart "compact" hook, tools/after-compact.sh, prints what to reload) I reload, record it in now.md, and check I am still on the right work.
+
+**My agents:** recycle at 600k tokens or when their work ends; I start them, check the recycle and archive the old session. Every agent I start gets a home (its role's Site__Agent__<Type>), a cell (the Send cell: this area until AgileCell__Product__Send exists) and a workplace (the product repository it works in), all three named in its start prompt. No agent works outside a cell.
+
+**Vaults:** heavy files go in vaults; the read key is published in Git, the write key stays with me and cl-1.maestro. People's-data vaults stay private, their keys only sealed.
+
+**Cheapest mode:** a guest (an existing agent in the account) for a question, a sub-agent for a pass, a dedicated session for ongoing work.

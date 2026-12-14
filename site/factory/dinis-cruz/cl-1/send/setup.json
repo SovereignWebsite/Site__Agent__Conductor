@@ -76,10 +76,12 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 380000,
-    "recycle_by": 380000,
-    "handover_file": "site/factory/dinis-cruz/cl-1/send/restart.md",
-    "successor_started_by": "cl-1.maestro@dinis (current generation)"
+    "mode": "compact, do not recycle (conductor)",
+    "basis": "Dinis Cruz, 14 Dec 2026, article \"A home, a cell and a workplace\" (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, read in full at source 14:59Z), relayed by cl-1.maestro 14:59Z",
+    "new_generation": "only for a broken session or on Dinis's word, started by cl-1.maestro",
+    "reload": "tools/after-compact.sh (SessionStart compact hook) then restart.md top block",
+    "agents_recycle_at": 600000,
+    "superseded": "380000 recycle mark (until 14 Dec 2026)"
   },
   "credentials_used": {
     "used": [
@@ -99,7 +101,7 @@
     "state": "round open: Site__Agent__Licence-to-Operate 2ce338d; JML conditions Site__Agent__JML 191314d"
   },
   "children": [],
-  "updated_at": "2026-12-10T20:33Z",
+  "updated_at": "2026-12-14T15:05Z",
   "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.conductor-gen1.md (verbatim, from cl-1.maestro gen 2's first turn)",
   "public_repositories": "8.1: every repository listed here is public; this agent never creates a private repository or makes one private (and never creates, deletes, renames or changes the visibility of any repository, R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories."
