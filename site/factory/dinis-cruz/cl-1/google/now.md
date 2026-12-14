@@ -7,6 +7,7 @@ Cost: no paid tools used; no sessions started; one Claude session (this one) on 
 ## 2026-12-14T15:01Z
 - Rule change (Dinis, article "A home, a cell and a workplace", 14 Dec, passed on by cl-1.maestro 14:59Z, read at source): conductors compact, never recycle; a new generation only for a broken session or on his word. Recorded in restart.md Recycle, role.md, setup.json, agent.json; hourly task prompt updated. Compaction reload already in place (SessionStart "compact" hook, tools/after-compact.sh). Also: keep Git current as I go; agents I start still recycle at 600k; home, cell and workplace in every start prompt; heavy files in vaults; cheapest mode first.
 - Wake 15:10Z: context 482k; quiet (no PRs, ChatGPT log unchanged since 13:55Z).
+- Wake 16:10Z: context 489k; quiet.
 
 ## 2026-12-14T00:12Z
 - Wake 00:10Z: context 349k; no open PRs in the Google platform repositories.
