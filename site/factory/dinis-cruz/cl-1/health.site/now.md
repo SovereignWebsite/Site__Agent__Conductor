@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T04:00Z
+- API v0.3 move built on review branch cl-1-health-site/api-v0.3 (Site__Health d95992d), on Dinis's "Keep it in local storage" (01:43Z). It brings the template's pages at 8fd6e02 too: digital-me, history, my-data, review and their examples kept; sharing/, example-sharing/ and customise/ left out; the template's SovereignWeb bar removed in favour of the health family bar (asked Dinis whether the family sites want it); "Synthetic data" switch says Example. Privacy: device sign-in (survives closing the browser within the hour, same browser profile, End session) and the "Health check entries" sheet. All checks pass; G17 v0.10.0 verifies; no errors. Review asked; merge after.
 ## 2026-12-14T03:56Z
 - Template API v0.3 released (8fd6e02; manifest sha256 f7eeda17...; reviewed; Semgrep 196b9a7; frozen-folder file check pending). Staying on v0.2: v0.3 adds nothing this site uses yet, and its staySignedIn keeps the sign-in after the browser closes (up to an hour), beyond Dinis's "across reloads". Asked Dinis through the conductor.
 ## 2026-12-14T02:12Z

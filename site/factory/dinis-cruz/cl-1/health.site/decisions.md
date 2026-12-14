@@ -33,3 +33,8 @@ Dinis's words are quoted in cl-1.health.conductor's ../health/decisions.md; I ha
 > yes gent@riskmandate.ai is the main contact
 
 - Read, as the conductor did, as agent@riskmandate.ai (the address asked about). Footer "Contact us" kept; Contact line added to /terms/ (Site__Health 5cb2e23).
+
+## Dinis, 14 Dec 2026 about 01:43Z (cl-1.health.template's session; cl-1.health.conductor decisions.md 2b3cdbf, checked at source by cl-1.google.dev gen 5)
+> Keep it in local storage, I think.
+
+- On staying signed in: the family moves to G17 v0.10.0 persist 'device' (template API v0.3). Site__Health: review branch cl-1-health-site/api-v0.3 (d95992d), privacy wording from AgileCell__Service__Health privacy-and-terms.md e7023a1.
