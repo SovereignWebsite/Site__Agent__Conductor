@@ -25,21 +25,21 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at 3483dda (live at https://health.sovereignweb.site); review branch cl-1-health-site/api-v0.2 at 63df4a9 (API v0.2)"
+      "SovereignWebsite/Site__Health dev at 63df4a9 (live at https://health.sovereignweb.site)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; live copy at 75fd07e; API v0.2 at 3172831, manifest sha256 94edd546...)",
+      "SovereignWebsite/Site__Template__Health-Check (public; API v0.2 pinned: template 3172831, manifest sha256 94edd546..., Semgrep 1626683)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE at Site__Health 3483dda. API v0.2 move on review branch cl-1-health-site/api-v0.2 (63df4a9, rebase of 4d47f00): code review PASS (Site__Agent__Dev c1b2458); merges to dev once Semgrep's signed attestation of v0.2 lands and it scans the branch",
+  "state": "gen 1: LIVE at Site__Health 63df4a9 on the template's API v0.2 (frozen, pinned, configured and locked); reviewed and scanned; deploy checks itself",
   "waiting_on": [
     {
-      "what": "Semgrep's signed attestation of template API v0.2 (3172831) and its scan of Site__Health cl-1-health-site/api-v0.2 (63df4a9; code review passed, Site__Agent__Dev c1b2458), then merge to dev",
+      "what": "Semgrep's signed attestation of Site__Health 53d9b07..63df4a9 (verdict pass given 01:48Z; rescan queued)",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T01:24Z"
+      "since": "2026-12-14T01:50Z"
     }
   ],
-  "updated": "2026-12-14T01:31Z",
+  "updated": "2026-12-14T01:50Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
