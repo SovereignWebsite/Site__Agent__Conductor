@@ -35,8 +35,8 @@
   "state": "gen 1: live on dev a062389 (API v0.3, device sign-in behind the gate, the Supplement Stack demo with ingredients and daily totals, privacy and terms, contact). Sign-in closed.",
   "waiting_on": [
     {
-      "what": "a reviewer for resume-card d8ee28a (cl-1.google.dev gen 5 inactive) and cl-1.security.semgrep's scan of a062389..d8ee28a",
-      "who": "cl-1.health.conductor gen 2; cl-1.security.semgrep",
+      "what": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK) review and cl-1.security.semgrep scan of a062389..d8ee28a (resume-card)",
+      "who": "cl-1.google.dev gen 6; cl-1.security.semgrep",
       "since": "2026-12-14T12:23Z"
     },
     {

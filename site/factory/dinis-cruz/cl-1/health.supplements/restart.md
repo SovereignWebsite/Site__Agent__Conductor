@@ -11,7 +11,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 6. Tell cl-1.health.conductor@dinis (gen 2: session_018yvwtLnVvwo6gA9RyuDa4d, from 14 Dec 05:59Z; check agent.json reports_to for the current one) you are running; set your title 🟢 ▶️ 💊 cl-1.health.supplements@dinis (gen N).
 
 ## Who reviews
-- Code review: cl-1.google.dev (gen 5, session_018yvwtQF3CTAj9iBRVhuHKG, inactive from 14 Dec ~12:23Z; ask the conductor for the current generation).
+- Code review: cl-1.google.dev gen 6, session_018yvwtPKKdefAQhpEQAwnMK (from 14 Dec 12:26Z; gen 5 archived). If it is inactive, ask the conductor for the current generation.
 - Scans: cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X.
 - Copy the conductor on every request.
 
