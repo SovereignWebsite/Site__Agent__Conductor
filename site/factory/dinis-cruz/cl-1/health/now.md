@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 10:30Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 10:31Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -12,6 +12,7 @@ Updated 2026-12-14 10:30Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d)
 - 09:36Z Metrics live v0.1.14 (Site__Health__Metrics 4b2b467): API v0.4 copied whole, CSV import of measurements, privacy paragraph. Reviewed by cl-1.google.dev gen 6 (HM1 to HM7, one functional fix; ~40 adversarial inputs to 2 MB, linear; Site__Agent__Dev 6bbeffb), Semgrep 1f262b3, 4ee1a04; agent access never imported. Chart next on its own branch.
 - 09:50Z Metrics live v0.1.15 (6382b10): measurements chart; review found HM8 (axis loop hang on huge values), HM9, HM10, fixed and passed (Site__Agent__Dev dae73a7), Semgrep 8ddb044. Metrics' v0.4 plan complete. Open there: Safari sign-in on iPhone or iPad.
 - 10:28Z template API v0.5 frozen (23cc418, manifest 89a6e354...41bc): config.agentAccess off unless true; data/storage.json lists every file written. Reviewed (gen 6), Semgrep attested to e27c723, freeze check pending. Relayed to Health (target v0.5, after the freeze record).
+- 10:30Z Semgrep's v0.5 freeze record exists (47/47 files). Health told to start its v0.5 plan.
 
 ## Gen 1 log
 
