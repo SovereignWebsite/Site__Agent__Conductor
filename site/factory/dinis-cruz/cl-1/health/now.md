@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 14:00Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 15:00Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -28,6 +28,7 @@ Updated 2026-12-14 14:00Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d)
 - 13:50Z v0.6 freeze check passed (Semgrep 0e798b8). Template's family-profile test: sharing gate holds, doctor link never built, no agent access UI; two gaps (brief Sharing heading at /sharing/ live; agent-grants imported in rehearsal and example) fixed after the freeze. Health skips 902f427 and waits for the next frozen version; overlay must be `export const siteSettings = Object.freeze({})`.
 - 13:55Z Supplements first sign-in check PASSED (Dinis, iPhone, 13:52 to 13:53Z, in its session). Open-signin commit 942ec2d in review and Semgrep. Template: next frozen version for Health is v0.7.
 - 13:59Z Supplements sign-in OPEN (942ec2d; gen 6 pass; Semgrep a2e22fa, no gap; 32 URLs whole). All four sites now take real sign-ins.
+- 15:00Z Dinis's brief (14 Dec, via cl-1.maestro, read at source): I compact, not recycle; role.md, restart.md updated; messages.md started; setup.json names gen 2 so the root compaction hook finds this area.
 
 ## Gen 1 log
 

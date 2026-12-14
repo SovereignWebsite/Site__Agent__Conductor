@@ -119,7 +119,7 @@
       "since": "2026-12-14T13:51Z"
     }
   ],
-  "updated": "2026-12-14T14:00Z",
+  "updated": "2026-12-14T15:00Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
@@ -128,5 +128,6 @@
     "generation": 1,
     "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
     "ended": "2026-12-14T06:00Z, recycled at 765k after a compaction"
-  }
+  },
+  "lifecycle": "compact, not recycle (Dinis's brief, 14 Dec 2026); new generation only for a broken session or on Dinis's word"
 }
