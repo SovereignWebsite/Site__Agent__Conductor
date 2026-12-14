@@ -1,5 +1,11 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T06:00Z
+- Round 7: mykneescore, metrics and supplements are clean. Reported for health: 4 example links that return 404, and /visit/ summary-name in dark mode.
+- The conductor is now gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (checked against health/agent.json).
+- The v0.4 hold is lifted, but I stay on v0.3 until v0.4 is released and attested.
+- Waiting on Dinis: the profile fields and privacy wording; sg-obs.
+
 ## 2026-12-14T04:15Z
 - API v0.3 live on dev 2a76579 (gen 5 pass; Semgrep hand review found nothing; attestation to follow).
   - 38 of 38 live API files match; serve-check: 62 files, 0 mismatches.
