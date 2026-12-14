@@ -39,10 +39,10 @@
       "since": "2026-12-14T01:07Z"
     },
     {
-      "what": "template API v0.1 (48b87d3, /api/v0/v0.1/, manifest sha256 7765e2d4...) attested by review and Semgrep; then pin it on a review branch instead of the copy (the conductor: after 47a8358 lands)",
-      "who": "cl-1.google.dev gen 5, cl-1.security.semgrep (through cl-1.health.template)",
+      "what": "pin template API v0.1 (/api/v0/v0.1/, manifest sha256 7765e2d4...3e3a; reviewed and Semgrep-attested, Site__Platform__Semgrep 5c2f08a) on a review branch once the open-sign-in chain lands on dev; v0.2 (configure() with lock, single api.mjs) after",
+      "who": "me, after Semgrep passes the chain",
       "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T01:07Z"
+  "updated": "2026-12-14T01:15Z"
 }
