@@ -38,8 +38,13 @@
       "what": "the template's API v0.2 released (frozen), with configure(config) for site config and site/js/api.mjs as the one place a site pins its version (cl-1.health.template doing both, 00:42Z); then review and Semgrep; Site__Health stays on the 75fd07e copy until then",
       "who": "cl-1.health.template, on Dinis's word",
       "since": "2026-12-14T00:45Z"
+    },
+    {
+      "what": "after-the-fact review of Site__Health 6f8d5a2..53d9b07 and Semgrep of 322fe59..53d9b07 (live)",
+      "who": "cl-1.google.dev gen 5, cl-1.security.semgrep",
+      "since": "2026-12-14T01:15Z"
     }
   ],
-  "updated": "2026-12-14T01:10Z",
+  "updated": "2026-12-14T01:15Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
