@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T15:36Z
+- LIVE: template API v0.7. Site__Health dev 934ae52..5d6e575 after cl-1.google.dev gen 6 and Semgrep (dd06a92, two ranges). Pages 49323293288 success; verify-live 111 URLs from 20 pages whole; live v0.7 manifest = a28d26df...; site-settings.mjs {}; verifyRelease() 12, config locked, agentAccess, agentAccessDemo and sharing false; only health.timeline.v1 written on a visit (on the privacy page). Queues empty. Cost (get_session 15:11Z): used_tokens 222139, cost_usd 96.00.
 ## 2026-12-14T15:15Z
 - From cl-1.health.conductor (relaying cl-1.decisions, 15:13Z): family bar only on the family sites, no SovereignWeb top bar (Site__Health already so; waiting_on closed); agent access off on all four until a named security review passes. cl-1.jml: ecbca6b1 was its error (the metrics words); my basis stands (Site__Agent__JML ee642ad).
 ## 2026-12-14T15:14Z
