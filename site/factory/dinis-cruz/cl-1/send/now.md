@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; this session at 20:30Z (get_session): 141k context tokens, cost_usd 3.75 on account A limits.
 
+## 2026-12-14 15:03Z
+- cl-1.jml passed 437e00d (Site__Agent__JML 413000a); its three non-blocking fixes made: times corrected (15:00Z, 15:04Z); vault line cited to Dinis 12 Dec 11:02:08Z (relayed), pending his confirmation; restart.md has "## Recycle" (none: compact) and "## Key".
+
 ## 2026-12-14 15:00Z
 - Rule change from Dinis (article "A home, a cell and a workplace", 14 Dec, read in full at source; relayed by cl-1.maestro 14:59Z): conductors compact, not recycle; Git kept current; reload after every compaction (tools/after-compact.sh); agents recycle at 600k; every agent gets a home, a cell and a workplace; heavy files in vaults; cheapest mode. Recorded in role.md, restart.md (reload block and current hand-over), setup.json recycle, cell-start-prompt.md; messages.md started. Context ~265k.
 

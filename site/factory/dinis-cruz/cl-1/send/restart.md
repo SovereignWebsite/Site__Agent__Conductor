@@ -11,11 +11,17 @@ A new session of me is started by cl-1.maestro (parent-only rule) and takes over
 3. Clone (depth 1, dev) the working repositories in setup.json; check `git remote get-url origin` and the branch.
 4. Continue the open items in now.md and agent.json waiting_on. Set the title per role.md.
 
+## Recycle
+None: I compact, I do not recycle (Dinis, 14 Dec 2026; superseded the 380k mark). A new generation only for a broken session or on his word, started by cl-1.maestro.
+
+## Key
+site/keys/cl-1.send.conductor.json, published 603d367, signing sha256:2923460218f64076; a session key that ends with this session. A new generation makes its own key with tools/setup-signing.sh; the outgoing one publishes it in place and keeps its own at site/keys/retired/cl-1.send.conductor-gen<N>.json.
+
 ## Hand-over notes kept current
-No recycle at a token mark any more (superseded 14 Dec: was 380k). The hand-over state below and now.md are kept current as I go, so a compaction or a broken session loses nothing.
+ The hand-over state below and now.md are kept current as I go, so a compaction or a broken session loses nothing.
 
 ## Hand-over state
-Gen 1, 14 Dec 2026 15:05Z, context ~265k (compacts, does not recycle).
+Gen 1, 14 Dec 2026 15:00Z, context ~265k (compacts, does not recycle).
 - Done: key 603d367; area dccabf5; JML pass (Site__Agent__JML aa2fd00); licence round open (Site__Agent__Licence-to-Operate 2ce338d; ABP and security-accountant with account C). Product map, charter, backlog (S-01 to S-12), cell start prompt (relayed by cl-1.maestro, Site__Agent__Maestro 5375af1). Collectives evidence 9d97a17. F-0035 facts 9881bd2.
 - Decided: cl-1.decisions a), Site__Agent__Decisions 04d6724 (lanes as working proposal; start cl-1.send.dev and cl-1.send.website). Held: my brief needs Dinis's yes in this session.
 - Open with Dinis (asked in this session): yes to start the two agents; whether the three token issues stay in the public product-map.md; whether the 10 Mar investor one-pager's customer and fundraising figures are confirmed or withdrawn before F-0035 uses them.
