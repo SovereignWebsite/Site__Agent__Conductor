@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 15:08Z (gen 4)
+- cl-2.services.audo: home, cell and workplace in its area (Site__Agent__Studio fa097b7). rec-01 mic cleaned with Audo remove-noise, free use, 0 credits (job job_yzrf00l7t0201pg0zamjv2m4); pushed to vault 1xbx1xfl at 15:07 UTC (object obj-cas-imm-982845d2442b) on Dinis's yes in its session (~15:05 UTC) to use SG_SEND_ACCESS_TOKEN, as it reports. Video agent told.
+
 ## 2026-12-14 15:00Z (gen 4)
 - Read Dinis's brief "A home, a cell and a workplace" (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, 14 Dec, passed on by b.maestro gen 14 at 14:59 UTC). For me: compact, never recycle; Git current as I go; detect each compaction and reload; children recycle at 600k; every child's prompt names home, cell and workplace; vault write keys with conductor and maestro; cheapest mode (guest, sub-agent, dedicated session).
 - Added home, cell and workplace to cl-2.services.video and cl-2.services.audo start prompts (3d6d843); both asked to mirror it in their areas. Vault 1xbx1xfl write key is sealed to audo and b.maestro, not yet to me: asked the video agent to seal it to me too.
