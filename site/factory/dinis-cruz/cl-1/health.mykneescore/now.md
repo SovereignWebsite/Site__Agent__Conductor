@@ -1,5 +1,11 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T01:21Z
+- Live on dev 4685405: my-scores and seed-menu-phone merged (reviewed; Semgrep 33ba44b). serve-check 50/50.
+- Queue: api-v0.1 (review PASS; template v0.1 attested 5c2f08a; my range scan re-running), account + terms (review PASS; MK-2/MKS-2 CSV formula guard fixed 2334403; Semgrep asked), verify-live (review PASS; Semgrep asked).
+- Round 5: all four sites 0 issues; health /policy/ footer link fails contrast in dark mode (reported).
+- Profile: cl-1.health.template plans one sign-in over several sheets in API v0.3.
+
 ## 2026-12-14T01:14Z
 - Review branches in Site__Health__MyKneeScore, merge order (each waits on Semgrep; cl-1.google.dev gen 5 is session_018yvwtQF3CTAj9iBRVhuHKG):
   1. my-scores 85e3bed (review PASS): signed-in card with recent scores; My scores page.

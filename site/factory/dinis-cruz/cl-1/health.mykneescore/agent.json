@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: live at b14aabc; six review branches queued (Dinis's asks: My area, top-right login, stay signed in, terms); sg-obs waiting on Dinis",
+  "state": "gen 1: dev 4685405 live (My scores); four branches with Semgrep; sg-obs waiting on Dinis",
   "waiting_on": [
     {
       "what": "which is the 24th questionnaire (live site has 23)",
@@ -54,5 +54,5 @@
       "since": "2026-12-14T01:14Z"
     }
   ],
-  "updated": "2026-12-14T01:14Z"
+  "updated": "2026-12-14T01:21Z"
 }
