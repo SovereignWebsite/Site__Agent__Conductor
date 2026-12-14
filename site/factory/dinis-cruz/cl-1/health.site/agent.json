@@ -25,26 +25,26 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at 53d9b07 (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at 53d9b07 (live at https://health.sovereignweb.site); review branch cl-1-health-site/api-v0.2 at 4d47f00 (API v0.2)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; pinned at 75fd07e: reviewed PASS, Semgrep-attested)",
+      "SovereignWebsite/Site__Template__Health-Check (public; live copy at 75fd07e; API v0.2 at 3172831, manifest sha256 94edd546...)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE. Site__Health dev at 53d9b07 (template 75fd07e; privacy and terms from the family text; designs on the template only; the deploy now checks the live site itself); next: template API v0.2",
+  "state": "gen 1: LIVE at Site__Health 53d9b07 (template 75fd07e copy). The move to the template's API v0.2 is built on review branch cl-1-health-site/api-v0.2 (4d47f00); merges to dev once Semgrep's signed attestation of v0.2 lands and review passes",
   "waiting_on": [
-    {
-      "what": "the template's API v0.2 released (frozen), with configure(config) for site config and site/js/api.mjs as the one place a site pins its version (cl-1.health.template doing both, 00:42Z); then review and Semgrep; Site__Health stays on the 75fd07e copy until then",
-      "who": "cl-1.health.template, on Dinis's word",
-      "since": "2026-12-14T00:45Z"
-    },
     {
       "what": "Semgrep of Site__Health 322fe59..53d9b07 (live); code review of 6f8d5a2..53d9b07 passed (Site__Agent__Dev a94a641)",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-14T01:15Z"
+    },
+    {
+      "what": "Semgrep's signed attestation of template API v0.2 (3172831), and review and scan of Site__Health cl-1-health-site/api-v0.2 (4d47f00), then merge to dev",
+      "who": "cl-1.security.semgrep, cl-1.google.dev gen 5",
+      "since": "2026-12-14T01:24Z"
     }
   ],
-  "updated": "2026-12-14T01:16Z",
+  "updated": "2026-12-14T01:24Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:24Z
+- Template API v0.2 released (3172831; manifest sha256 94edd546... checked; reviewed; Semgrep pass, signed attestation to land). Built the move on review branch cl-1-health-site/api-v0.2, Site__Health 4d47f00: only api/v0/v0.2/ copied and checked against its manifest; js/api.mjs pinned to it with configure(healthConfig, { lock: true }); settings in js/health-config.mjs; the template's stamp-assets.mjs (the IaC seed's would stamp inside the frozen folder: to tell cl-1.infra). All checks pass; in Chromium getConfig() is this site's, drive store and G17 load, verifyRelease passes, no errors.
+- Review and scan asked; merge to dev after Semgrep's attestation of v0.2.
 ## 2026-12-14T01:16Z
 - cl-1.google.dev gen 5 passed Site__Health 6f8d5a2..53d9b07 (Site__Agent__Dev a94a641): the privacy facts match the code (scopes store.mjs 33-38, sealed sign-in and End session, health.signed-in.v1, History delete with pains); verify-live.mjs and pages.yml byte-identical to IaC e45458a. Every live commit is now code-reviewed; Semgrep pending for 322fe59..53d9b07.
 - Template API: waiting for v0.2 (not pinning v0.1: its config is inside the frozen folder).
