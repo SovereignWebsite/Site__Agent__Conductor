@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 12:59Z (gen 4)
+- cl-2.services.video gen 1 checked by clone: key Site__Agent__Studio 0c5efb9 (key file only) and area f4620c3 both verify against its key (signing sha256:3d03ba6a318e1bf7); trailers present. Nothing paid, no vault, no licence round. Waits for Dinis in its session.
+
 ## 2026-12-14 12:58Z (gen 4)
 - 9 Dec 16:43 to 16:46 UTC: stopped on Dinis's word via b.maestro (account at 87%); F-0031 handed back unclaimed in Site__Factory 686389d (memo in day2 gen 1's session, vault lw6wfak9, as b.maestro reports).
 - 14 Dec ~12:56 UTC, Dinis in b.maestro gen 14's session, relayed verbatim: "ok, so can you start that services video agent here on account b (since this is also where we have the social, suno , higsfield agents)"; before it: "what is the agent here for me to give a number of raw video recordings to convert into videos (i.e. guided tours the multiple projects I'm working on)". Lifts the stop for this start.
