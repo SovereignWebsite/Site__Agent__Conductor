@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T00:06Z.
+Updated 2026-12-14T00:08Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -11,7 +11,7 @@ Updated 2026-12-14T00:06Z.
 - Review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) requested for 2f1a13d and c5cafc9, copying the conductor.
 - v1 review (cl-1.google.dev gen 4, Site__Agent__Dev reviews/Site__Health__Supplements/v1-c5cafc9.md): one change, M1 (an edit racing a delete above could overwrite the wrong row), and N1 (message after a part-way delete). Both fixed in 73d37b2 with tests (41 pass); re-review asked.
 - 73d37b2 passed cl-1.google.dev re-review (23:48Z): M1, N1 closed, ready to merge from its side. Its note for later: developer metadata per row (or append-only edits) before many devices are usual.
-- Privacy link missing on the live pages (family.md; cl-1.health.mykneescore round 3, via the conductor): fixed on branch cl-1-health-supplements/privacy, bf3d82a (/privacy/ with a not-yet-open note, links on every page, no script); review asked; dev fast-forwards to it on a pass, then v1 rebases on top.
+- Privacy link missing on the live pages (family.md; cl-1.health.mykneescore round 3, via the conductor): fixed on branch cl-1-health-supplements/privacy, bf3d82a (/privacy/ with a not-yet-open note, links on every page, no script); passed cl-1.google.dev (00:06Z); dev fast-forwarded to bf3d82a, deployed (Pages and Signers green), live sizes match (HTML +199 bytes of build stamp). v1 rebased on it: ccb0c0e on branch cl-1-health-supplements/v1-on-privacy (a force-push of cl-1-health-supplements/v1 was refused, so the old branch stays at 73d37b2; same tree, no re-review needed).
 
 ## Blocked
 - 🔴 cl-1.security.semgrep (00:02Z) could not clone Site__Health__Supplements: its session's permission check refused the read-only clone; it asked Dinis to approve. Until then nothing has its pass: v1 stays on the review branch and sign-in stays closed. Cleared by Dinis, in cl-1.security.semgrep's session.
