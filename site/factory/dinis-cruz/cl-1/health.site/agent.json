@@ -35,21 +35,16 @@
   "state": "gen 1: LIVE. Site__Health dev at 1ca5a39 (template 75fd07e; privacy and terms from the family text; designs on the template only; the deploy now checks the live site itself); next: template API v0.2",
   "waiting_on": [
     {
-      "what": "first real Google sign-in on https://health.sovereignweb.site (needs a person); result to cl-1.gcp and cl-1.health.conductor",
-      "who": "Dinis or anyone signing in",
-      "since": "2026-12-14T00:29Z"
-    },
-    {
       "what": "the template's API v0.2 released (frozen), with configure(config) for site config and site/js/api.mjs as the one place a site pins its version (cl-1.health.template doing both, 00:42Z); then review and Semgrep; Site__Health stays on the 75fd07e copy until then",
       "who": "cl-1.health.template, on Dinis's word",
       "since": "2026-12-14T00:45Z"
     },
     {
-      "what": "the footer's 'Contact us' (mailto:agent@riskmandate.ai, from the template): keep as the contact or remove until Dinis names one",
+      "what": "the footer's 'Contact us' (mailto:agent@riskmandate.ai, from the template): keep as the contact or remove until Dinis names one (left as it is meanwhile; not added to terms)",
       "who": "Dinis, through cl-1.health.conductor",
       "since": "2026-12-14T01:01Z"
     }
   ],
-  "updated": "2026-12-14T01:01Z",
+  "updated": "2026-12-14T01:02Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

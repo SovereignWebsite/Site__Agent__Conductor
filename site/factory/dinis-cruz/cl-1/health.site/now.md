@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:02Z
+- First real Google sign-in works on https://health.sovereignweb.site/google/ (Dinis's screenshot, via cl-1.health.conductor): an account under "Signed in", Digital Me with the body map, family bar styled. No origin_mismatch. Told cl-1.gcp (account not named).
+- Contact: the footer's "Contact us" stays as it is until Dinis answers; not added to terms.
 ## 2026-12-14T01:01Z
 - 39b1a9e live and verified (74 URLs, 11 pages; /designs/ 404): designs on the template only; /privacy/ rebuilt and /terms/ back from the family's shared text, with this site's real facts; no contact line.
 - 1ca5a39: the IaC seed's post-deploy live check (verify-live.mjs, pages.yml blocks) copied byte for byte; the deploy now checks the live site against its manifest, deploys once more if short, fails if still short.
