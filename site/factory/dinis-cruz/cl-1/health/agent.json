@@ -119,12 +119,12 @@
       "since": "2026-12-14T06:00Z"
     },
     {
-      "what": "template v0.6 (902f427): Semgrep file check, and confirmation that the doctor link is fully off under sharing: false (phase one), before Health moves",
+      "what": "next frozen template version after v0.6 with the family-profile fixes (no Sharing heading at /sharing/; agent-grants not imported in rehearsal or example) and family-profile.test.mjs 5/5; Health skips 902f427",
       "who": "cl-1.health.template, cl-1.security.semgrep",
-      "since": "2026-12-14T13:43Z"
+      "since": "2026-12-14T13:51Z"
     }
   ],
-  "updated": "2026-12-14T13:44Z",
+  "updated": "2026-12-14T13:52Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
