@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-14T06:00Z.
+Updated 2026-12-14T09:19Z.
 
 ## Live (Site__Health__Supplements dev a062389, https://supplements.health.sovereignweb.site)
 - Home, /supplements/ (tick by day grouped by time of day; add, edit, delete; form, route, times of day; ingredients per nutrient; label photos; list and timeline; daily totals vs UK RNI and EFSA UL, flagged incomplete where amounts are missing), /privacy/ and /terms/ per AgileCell__Service__Health privacy-and-terms.md, "Contact us" agent@riskmandate.ai in every footer, family bar and footer on every page.
@@ -16,7 +16,7 @@ Updated 2026-12-14T06:00Z.
 
 ## Open
 - Conductor is now gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (from 05:59Z); everything for the conductor goes there.
-- Template API: stay on v0.3 (live). The v0.4 hold is lifted (HC61-1 fixed in template 6992e93, attested Site__Platform__Semgrep 8363086; conductor 05:55Z); move only to a released, frozen, attested version (v0.4 once released), never latest.
+- Template API: stay on v0.3 (live). v0.4 released (ceae0f9, manifest e02d3959...ee7f; conductor gen 2, 09:19Z): its G17 v0.10.0 is byte-identical to the live v0.3 copy and its new modules (timeline, measures, CSV import, question overrides, person and device keys, agent grants and qr) are not used here, so nothing taken (told the conductor 09:21Z). Cell rules: released and attested only; new app-data files on the privacy page first; agent access never on a live site until Dinis decides.
 - Dinis: may the demo regimen's product notes (a knee, sport) be public? Asked in this session twice; cut off by worker restarts, unanswered. Kept out until then.
 - First sign-in check by a person at https://supplements.health.sovereignweb.site/supplements/?check=1 (through the conductor); then a commit setting signInOpen true, sent to review and Semgrep before it goes to dev.
 - Later (cl-1.google.dev SV-3 and earlier note): per-row developer metadata or append-only edits before many devices are usual.
