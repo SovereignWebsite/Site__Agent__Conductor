@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 22:47Z (gen 4)
+- Archived cl-2.services.video-editor-1 (rec-03) at 22:46 UTC: delivered in vault 1xbx1xfl recordings/rec-03/, checked by the video agent (OCR 910 frames per layout), approved by Dinis, handed to b.social; restart.md Site__Agent__Studio 3dfca6c checked by clone. Closed at 19.17 USD, 439775 tokens. Live editors: 1 of 3 (editor-2, rec-04 at v0.3 with an ElevenLabs voiceover). A clean re-render of rec-03 without the "draft" stamp, if b.social asks, goes to a new editor.
+
 ## 2026-12-14 22:46Z (gen 4)
 - Dinis in editor-1's session (~22:40 UTC, relayed verbatim): "These are great, can you hand them over to the social agent for publishing?" rec-03 v0.3 in vault 1xbx1xfl recordings/rec-03/ (landscape, portrait, SRT, provenance, draft post, chapters); handover note Site__Agent__Studio 6721464; redaction checked by editor-1 and the video agent. Passed to b.social with a flag: frames still carry a "draft" stamp. editor-1 to be archived once delivery is confirmed.
 - Co-author rule (plain "Claude", fix forward) in both copies of the editor start prompt (413b83d; Studio copy by the video agent). editor-2: rec-04 v0.1 rendered (2:37, no paid tools), OCR check running.
