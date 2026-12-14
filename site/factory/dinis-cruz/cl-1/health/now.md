@@ -14,6 +14,7 @@ Updated 2026-12-13 19:03Z.
 - 18:46Z Dinis: go live now with people's own data in their own Drive; no doctor sharing in phase one; security review before sharing. 18:48Z started cl-1.health.site (session_018yvwtLcShUd1RyeR1Ch5ut) and cl-1.health.metrics (session_018yvwtPRHZfeQtyZWxqp89e); told cl-1.maestro, cl-1.health.template, cl-1.health.mykneescore.
 - 18:48 to 19:03Z: template store options, sharing: false, productName (cl-1.health.template, reviewed PASS to 9ffd155, Semgrep pending); Site__Health white label bf4d8ba and 9bdf2ba reviewed PASS, 49512b3 guard test sent to cl-1.google.dev gen 4; My Knee Score copy ready, waits on Dinis's colour answer; Metrics design approved, building. cl-1.google.dev gen 3 retired at 19:01Z.
 - 19:10 to 23:48Z: Semgrep and review passed Site__Health (c43795c), MyKneeScore (live, Drive saving on, contrast fixed on Dinis's word), Metrics (live demo). Dinis: review branches allowed (23:25Z); started cl-1.health.supplements (23:33Z), first page live, v1 in review.
+- 14 Dec 00:00 to 02:02Z: all four sites live; Health on template API v0.2; Metrics public sign-in (Q1 passed), gen 2 from 01:24Z; My Knee Score Drive saves confirmed (stamp fix); Supplements v1 with vault demo live. Dinis: stay signed in on all sites, designs to template only, privacy and terms shared text, contact agent@riskmandate.ai, local-storage sign-in (G17 v0.10.0 built). IaC: post-deploy live check (e45458a), stamp-assets fix (2832f7b).
 
 ## Open
 - cl-1.infra: repositories and DNS. Then start prompts for the first keepers to cl-1.maestro.

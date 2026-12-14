@@ -81,25 +81,25 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 1: My Knee Score live with Drive saving; Metrics live (demo, sign-in after Q1); Supplements live (first page, v1 in review); Site__Health cleared, waits on Dinis's push in its session",
+  "state": "gen 1: all four sites live. Health (API v0.2), Metrics and My Knee Score take real sign-ins and Drive saves; Supplements v1 with vault demo live, sign-in closed pending a first sign-in check",
   "waiting_on": [
     {
-      "what": "'Yes, push c43795c to Site__Health dev' in cl-1.health.site's session",
-      "who": "Dinis",
-      "since": "2026-12-13T19:14Z"
-    },
-    {
-      "what": "first real sign-ins: My Knee Score save; Metrics Q1 (records/?q1=1); Supplements check (supplements/?check=1) once on dev",
+      "what": "Supplements first sign-in check (supplements/?check=1)",
       "who": "Dinis or a person he picks",
-      "since": "2026-12-13T19:33Z"
+      "since": "2026-12-14T02:01Z"
     },
     {
-      "what": "designs experiment on Site__Health; live terms",
+      "what": "whether the Supplement Stack demo's product notes may be public",
       "who": "Dinis",
-      "since": "2026-12-13T19:14Z"
+      "since": "2026-12-14T01:27Z"
+    },
+    {
+      "what": "visit counts: yes in cl-1.observability's session; My Knee Score counted pages",
+      "who": "Dinis",
+      "since": "2026-12-14T00:56Z"
     }
   ],
-  "updated": "2026-12-14T01:25Z",
+  "updated": "2026-12-14T02:02Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG, from 00:37Z 14 Dec)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
