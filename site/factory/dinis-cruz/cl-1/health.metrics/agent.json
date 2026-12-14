@@ -34,6 +34,11 @@
   "state": "gen 1: live on dev (8e6f0ab), fully reviewed (cl-1.google.dev) and Semgrep-attested (Site__Platform__Semgrep 8bf8332, 5aa65b8), nothing open; public sign-in waits only on Q1",
   "waiting_on": [
     {
+      "what": "review (cl-1.google.dev gen 5) and Semgrep scan of review branch cl-1-health-metrics/privacy-terms (1dcf450, on stay-signed-in 6086641): privacy per the shared text, new /terms/; then fast-forward dev after stay-signed-in",
+      "who": "cl-1.google.dev gen 5; cl-1.security.semgrep",
+      "since": "2026-12-14T00:59Z"
+    },
+    {
       "what": "Q1 run with the real client: a person signs in at https://metrics.health.sovereignweb.site/records/?q1=1 (desktop and iPhone or iPad Safari) and sends me the report text; I cannot sign in to Google from the container",
       "who": "Dinis (or a person he picks), asked through cl-1.health.conductor",
       "since": "2026-12-13T19:33Z"
@@ -49,5 +54,5 @@
       "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T00:49Z"
+  "updated": "2026-12-14T00:59Z"
 }

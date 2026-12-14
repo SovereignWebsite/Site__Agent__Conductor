@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T00:48Z.
+Updated 2026-12-14T00:59Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -44,6 +44,8 @@ Updated 2026-12-14T00:48Z.
 - Dinis ~00:35Z (decisions.md f768ac6): stay signed in across reloads on all sites. Done on review branch cl-1-health-metrics/stay-signed-in, 47a8358: pin 75fd07e (G17 v0.9.0), staySignedIn, resume() at load once sign-in opens, privacy "Staying signed in" section. Sign out here does revoke at Google (g17 signOut); closing the tab does not (2026-12-14T00:44Z).
 
 - 47a8358 passed review (gen 5, 4a1f4eb) with SSI-1 (one in-flight entry) and SSI-2 (upload check keeps no token), fixed in 6086641 (2026-12-14T00:48Z).
+
+- Dinis ~00:56Z (decisions.md 69debe2): privacy and terms per AgileCell__Service__Health privacy-and-terms.md (8215734). Done on review branch cl-1-health-metrics/privacy-terms, 1dcf450 (on stay-signed-in). Left out: contact (none given), encryption (the site does not encrypt), visit counting (off) (2026-12-14T00:59Z).
 
 ## Open
 - Reviewer is now cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG); 47a8358 sent there.
