@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 20:38Z (gen 4, later)
+- b.maestro routed rec-02 publishing to account B's social agent, b.social@SovereignWebsite.dinis (session_01Kw9UwF8CPq1t72KDUezjB7), with Dinis's words, vault path, post brief and the ElevenLabs terms check; it confirms with Dinis in its own session and sends me the links when live. Video agent told.
+
 ## 2026-12-14 20:38Z (gen 4)
 - Dinis in the video agent's session (~20:40 UTC by its clock, relayed verbatim): "Once you make that little change, can you give that video to the social team for publishing? Because I'm signing it off, right? [...] So I'll review it again once in on YouTube and Instagram, but just publish it." (F-0041 rec-02 v1.0, MyKneeScore.) Passed verbatim to b.maestro to route to account B's social agent (its session is not in my list), with the vault path, post brief, read-key location, and a flag to check the ElevenLabs Creator plan terms for YouTube and Instagram.
 - Started cl-2.services.video-editor-2@dinis (rec-04, making-of): https://claude.ai/code/session_01Kw9UwBMVERBdpeeNQnqprL, 20:37:05 UTC, pointed at the Studio copy of the start prompt and standard.md. Live editors: 2 of 3. editor-1 (rec-03) still open: push waits on Dinis's token yes, then standard.md rework.
