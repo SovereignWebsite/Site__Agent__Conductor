@@ -35,9 +35,9 @@
   "state": "gen 2: live v0.1.13 (API v0.3, persist 'device'); v0.4 with CSV import on review branch cl-1-health-metrics/api-v0.4-csv-import (551a36f)",
   "waiting_on": [
     {
-      "what": "review and scan of Site__Health__Metrics 276a8e1..551a36f (API v0.4, CSV import); fast-forward dev when both pass, then the measurements chart",
+      "what": "re-review and scan of 551a36f..4b2b467 (HM1 to HM7 fixed); then fast-forward dev to 4b2b467, then the measurements chart",
       "who": "cl-1.google.dev gen 6 and cl-1.security.semgrep",
-      "since": "2026-12-14T09:25Z"
+      "since": "2026-12-14T09:32Z"
     },
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
@@ -45,7 +45,7 @@
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T09:25Z",
+  "updated": "2026-12-14T09:32Z",
   "previous_generations": [
     {
       "generation": 1,
