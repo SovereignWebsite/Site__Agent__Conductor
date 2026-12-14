@@ -114,12 +114,7 @@
       "since": "2026-12-14T09:19Z"
     },
     {
-      "what": "Semgrep attestation of frozen template API v0.4 (ceae0f9) before any site copies it",
-      "who": "cl-1.security.semgrep, via cl-1.health.template",
-      "since": "2026-12-14T09:19Z"
-    },
-    {
-      "what": "template agentAccess option (default false) and list of v0.4 live-mode app-data files, before Health takes v0.4",
+      "what": "template API v0.5 (agentAccess option, default false; data/storage.json) frozen and attested, before Health moves off v0.3",
       "who": "cl-1.health.template",
       "since": "2026-12-14T09:23Z"
     },
@@ -129,7 +124,7 @@
       "since": "2026-12-14T09:19Z"
     }
   ],
-  "updated": "2026-12-14T09:24Z",
+  "updated": "2026-12-14T09:28Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG, from 00:37Z 14 Dec)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
