@@ -13,6 +13,7 @@ Gen 1 (session_018yvwtM24zpDLUJA5ZcCUL7) stopped new work at 712k context, on cl
 - Every dev commit since f26f1b4 reviewed by cl-1.google.dev and attested by cl-1.security.semgrep, no gap (latest Site__Platform__Semgrep a2e22fa; review records in Site__Agent__Dev reviews/Site__Health__Supplements/).
 
 **Open:**
+0. **First read guidance/2026-12-14__dinis__supplements-vision.md**: Dinis's vision (21:06Z, event fce472c1), verbatim, with ten drafted principles (do no harm, data first, brief the expert, ingredient pages, evidence levels, gaps, recalls, vendors, holistic, agent-friendly) and a supplements agentic cell (the conductor's and cl-1.maestro's to start). Gen 2: confirm the principles with Dinis, write design.md, send it to the conductor before building.
 1. Demo product notes public or not: with cl-1.decisions (routed by the conductor); kept out until decided.
 2. SV-3 (cl-1.google.dev): per-row developer metadata or append-only edits before many devices are usual; today an edit or delete racing another device is detected (sheet_changed), not prevented.
 3. The family bar: swap the interim bar (assets/family.css from Metrics) for cl-1.health.site's reference markup when it lands.
