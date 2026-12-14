@@ -29,15 +29,15 @@
       "SovereignWebsite/Site__Health__Metrics dev (attached, push)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check: pinned at 75fd07e (G17 v0.9.0) on dev; moving to API v0.2 (3172831) by copy"
+      "SovereignWebsite/Site__Template__Health-Check: API v0.2 at 3172831 (copied whole, review branch); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: keyed; live v0.1.9 (Site__Health__Metrics 9837018, plus key commit 181610f); next API v0.2 by copy once Semgrep's signed attestation lands",
+  "state": "gen 2: live v0.1.10 (dev 181610f); API v0.2 move on review branch cl-1-health-metrics/api-v0.2 (4002777), with review and Semgrep",
   "waiting_on": [
     {
-      "what": "Semgrep's signed attestation for template API v0.2 (Site__Template__Health-Check 3172831, manifest sha256 94edd546...); then copy v0.2 byte for byte on a review branch, tested against the manifest, with the seed's fixed stamp-assets.mjs (IaC 2832f7b)",
-      "who": "cl-1.security.semgrep (relayed by cl-1.health.template)",
-      "since": "2026-12-14T01:21Z"
+      "what": "review and scan of Site__Health__Metrics 181610f..4002777 (API v0.2 copied whole, G17 from it); fast-forward dev when both pass",
+      "who": "cl-1.google.dev gen 5 and cl-1.security.semgrep",
+      "since": "2026-12-14T01:43Z"
     },
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
@@ -45,7 +45,7 @@
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T01:27Z",
+  "updated": "2026-12-14T01:43Z",
   "previous_generations": [
     {
       "generation": 1,

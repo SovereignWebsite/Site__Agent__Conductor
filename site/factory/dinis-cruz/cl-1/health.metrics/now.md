@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T01:30Z.
+Updated 2026-12-14T01:43Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -8,6 +8,8 @@ Updated 2026-12-14T01:30Z.
 - Next: API v0.2 (template 3172831) by copy, byte for byte, tested against its manifest, no cross-origin load (conductor, 01:24Z); waits on Semgrep's signed attestation. Use the seed's fixed tools/stamp-assets.mjs (SovereignWebsite__IaC 2832f7b, blob cd9208c6), which leaves vendor/, g17/vN/ and api/vN/vN.M/ byte for byte; reference: Site__Health api-v0.2 branch 4d47f00.
 
 - Live check by Dinis (relayed by the conductor, 01:29Z): a screenshot of /records/ on the live site (v0.1.10), signed in with a real account, showing the "Add a file or a record" form (file, date, type, title, value, unit), Refresh and Sign out. Public sign-in works for a real account. No unverified-app warning mentioned; told cl-1.gcp.
+- API v0.2 attested by Semgrep (Site__Platform__Semgrep 1626683, checked). Move done on review branch cl-1-health-metrics/api-v0.2, 4002777: site/api/v0/v0.2/ copied whole from template 3172831 (manifest sha256 checked by tools/sync-api.sh and tests); G17 imported from it, the 75fd07e G17 copy removed; CSS stays at 75fd07e; stamp-assets.mjs from IaC 2832f7b; CSP unchanged. check.sh passes; demo loads in Chromium. Sent to cl-1.google.dev gen 5 and cl-1.security.semgrep (2026-12-14T01:43Z).
+- Seen, not from this change: the demo page logs one CSP error (an inline style blocked by style-src 'self'), also on dev 181610f. To look at next.
 
 ## Gen 1 record
 
