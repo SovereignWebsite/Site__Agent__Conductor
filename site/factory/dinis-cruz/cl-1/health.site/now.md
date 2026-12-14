@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T01:03Z
+- 1ca5a39 deployed (Pages 49188872371): "Deploy manifest" and "The live site serves every built file whole" passed in the deploy itself; no second deploy needed. tools/verify-live.sh agrees (74 URLs).
 ## 2026-12-14T01:02Z
 - First real Google sign-in works on https://health.sovereignweb.site/google/ (Dinis's screenshot, via cl-1.health.conductor): an account under "Signed in", Digital Me with the body map, family bar styled. No origin_mismatch. Told cl-1.gcp (account not named).
 - Contact: the footer's "Contact us" stays as it is until Dinis answers; not added to terms.
