@@ -84,7 +84,7 @@
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
     "model": "read from get_session (no model names in pushed files: account B every-prompt line, Site__Agent__Maestro account-b/start-prompts/_lines-every-prompt.md)",
-    "wake": "scheduled task trig_01VvVwB2pPz5ETFDht9Ep8vX, cron 13 * * * * (hourly coordination with cg-1, Dinis 12 Dec); messages",
+    "wake": "woken by cl-2.router gen 1 (session_01Kw9UwFDFkdcRGthqykxY7H) on a change to the AWS PRs; own hourly task trig_01VvVwB2pPz5ETFDht9Ep8vX paused 14 Dec (Dinis: only the router is scheduled)",
     "paid_tools": "none",
     "quote_rule": "a cost quote to Dinis before starting any further cell agent (cl-2.accountant guidance, 7 Dec)",
     "cost_line": "now.md: Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N",
