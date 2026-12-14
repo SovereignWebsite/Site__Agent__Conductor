@@ -1,5 +1,11 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T00:05Z
+- Dinis (this session): sign in with Google at the start with one permission request; fold the light version row into the top bar. Built on review branch cl-1-health-mykneescore/sign-in-first (Dinis allows review branches, 564a464); cl-1.google.dev PASS (M1 fixed: signed in only after the Drive grant, the button retries a failed save; Chromium UI test), Semgrep PASS attested (07fe0bb..b14aabc). Merged to dev b14aabc, deployed, serve-check 47/47.
+- Live: the start card shows when the test opens; Google's pop-up has the five scopes; the version strip sits in the family bar row.
+- Round 3: mykneescore 0 issues, metrics 0, supplements only lacks a Privacy link (5 pages), health still the seed (push waits on Dinis in cl-1.health.site's session).
+- Left for My Knee Score: Dinis's first real sign-in and save.
+
 ## 2026-12-13T22:41Z
 - Semgrep PASS 15b4595..7ea6934, MKS-1 closed (Site__Platform__Semgrep, attestation verified at source). cl-1.google.dev PASS to 7ea6934.
 - Client id in: Site__Health__MyKneeScore 07fe0bb, deployed; serve-check 47 files, 0 mismatches. Live test: Drive panel shows after the quiz; Google's pop-up opens for our client (Sovereign Web Platform), no error. Review of 07fe0bb and Semgrep quick check asked.
