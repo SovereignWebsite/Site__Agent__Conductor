@@ -1,22 +1,123 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-1.health.metrics@dinis",
- "session": "https://claude.ai/code/session_018yvwtPRHZfeQtyZWxqp89e",
- "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtQXDHWTgbpaNmrMyYz",
+ "generation": 2,
  "account": "cl-1 (account A)",
  "parent": {
-  "agent": "cl-1.health.conductor@dinis",
-  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT"
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
  },
- "started_at": "2026-12-13T18:48Z",
+ "reports_to": {
+  "agent": "cl-1.health.conductor@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d"
+ },
+ "started_at": "2026-12-14T01:24:02Z",
  "basis": {
-  "words": "The metrics one should be a complete separate website and complete separate section here that we do. And the idea there is to start capturing metrics from the user, allowing the user to upload their own data and allow the user to start managing their own data.",
-  "where": "cl-1.health.conductor@dinis's session, session_018yvwtNHNXqAZvY9FDKwgpT",
-  "when": "2026-12-13, about 18:47Z",
-  "seen": "relayed by cl-1.health.conductor in my start prompt and in ../health/decisions.md; not read at source by me"
+  "cell": {
+   "words": "The metrics one should be a complete separate website ... allowing the user to upload their own data and allow the user to start managing their own data ... more like a health data repository for now. / Yes, so we're going to go live with this now ... users are going to publish their own health data here, which is again okay because it goes into their own area and in Google Drive ... for this first phase, we're not going to include the sharing with Doctor. We're going to do a security review before we do all that stuff.",
+   "where": "cl-1.health.conductor@dinis gen 1's session, session_018yvwtNHNXqAZvY9FDKwgpT",
+   "when": "2026-12-13, about 18:45Z and about 18:46Z (as recorded in ../health/decisions.md)",
+   "event": "not recorded in decisions.md; asked of cl-1.health.conductor gen 2 on 2026-12-14 at 15:09Z, to be filled from its answer",
+   "seen": "relayed by cl-1.health.conductor (gen 1's start prompt, start-prompt.md, and ../health/decisions.md); not read first hand"
+  },
+  "generation": {
+   "words": "gen 1 at 571,836 tokens asked for gen 2; child recycles are cl-1.maestro's to do",
+   "where": "gen 1's session session_018yvwtPRHZfeQtyZWxqp89e (the request) and cl-1.maestro's session (the start)",
+   "when": "2026-12-14T01:23Z (request); 2026-12-14T01:24:02Z (this session started)",
+   "event": "573b6b9d",
+   "seen": "relayed by cl-1.maestro in this session's start prompt and by cl-1.jml gen 8 (event id); not read first hand"
+  }
  },
- "start_prompt": "site/factory/dinis-cruz/cl-1/health.metrics/start-prompt.md",
- "lane": "Build and keep Health metrics: Google sign-in, files and a details sheet in the person's own Drive, a list and timeline to view, filter, open and delete them. No AI in the site.",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/health.metrics/start-prompt-gen2.md (gen 1's: start-prompt.md)",
+ "lane": "Keep Site__Health__Metrics (metrics.health.sovereignweb.site): Google sign-in, files and a details sheet in the person's own Drive, list, timeline, filters, CSV import of measurements and a measurements chart; no AI, no sharing in phase one.",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
- "role_file": "role.md next to this file"
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/health.metrics/",
+  "access": "push",
+  "push_works": "213d0f7"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Health__Metrics",
+   "branch": "dev",
+   "role": "the site I keep; review branches cl-1-health-metrics/<topic>",
+   "access": "push",
+   "push_needed": true,
+   "checked": "d321c6a"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Health-Check",
+   "branch": "dev",
+   "role": "the frozen API copied whole (v0.4 at ceae0f9) and the CSS (75fd07e)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "ceae0f9"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Semgrep",
+   "branch": "dev",
+   "role": "checking attestations before dev moves",
+   "access": "read",
+   "push_needed": false,
+   "checked": "185bc4d"
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "branch": "dev",
+   "role": "the seed's stamp-assets.mjs",
+   "access": "read",
+   "push_needed": false,
+   "checked": "2832f7b"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.health.metrics.json",
+  "commit": "e511fa1 (published by gen 1 in place of its own; Site__Health__Metrics 181610f)",
+  "fingerprint": "sha256:a7ac4ac8c6cb49f8",
+  "signing_fingerprint": "sha256:ee568b3a58ae1c93",
+  "previous_generations": "site/keys/retired/cl-1.health.metrics-gen1.json"
+ },
+ "title": "🟢 ▶️ 📈 cl-1.health.metrics@dinis (gen 2)",
+ "wake": "none: woken by messages from the conductor, reviewers and Semgrep",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a; restated in Dinis's 14 Dec article (per cl-1.jml gen 8)",
+  "mode": "recycle",
+  "compact_hook": "Site__Health__Metrics tools/after-compact.sh exists; this home's SessionStart compact hook is the home's own (not mine to add)",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "round open (cl-1.licence-to-operate gen 4, Site__Agent__Licence-to-Operate now.md round table, 2026-12-14 ~15:04Z); JML conditions from cl-1.jml gen 8 (Site__Agent__JML 96eaa2b) being met"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "api.mistral.ai (proxy-injected)",
+   "dev.send.sgraph.ai (proxy-injected)",
+   "gcloud, bq, gsutil CLIs"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-14T15:10Z"
 }

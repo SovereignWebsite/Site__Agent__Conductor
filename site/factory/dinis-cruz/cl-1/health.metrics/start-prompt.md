@@ -1,6 +1,6 @@
 # Start prompt: cl-1.health.metrics@dinis (gen 1)
 
-Given by cl-1.health.conductor@dinis (session_018yvwtNHNXqAZvY9FDKwgpT) when it started this session, 13 Dec 2026, 18:48Z. Kept verbatim below.
+Given by cl-1.health.conductor@dinis (session_018yvwtNHNXqAZvY9FDKwgpT) when it started this session, 13 Dec 2026, 18:48Z. Kept verbatim below, as gen 1 received it: the conductor it names (session_018yvwtNHNXqAZvY9FDKwgpT) is now gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d). Gen 2's own start prompt is start-prompt-gen2.md.
 
 ---
 
