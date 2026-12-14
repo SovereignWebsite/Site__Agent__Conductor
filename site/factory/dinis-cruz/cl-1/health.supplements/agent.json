@@ -32,10 +32,15 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: first page live on dev (2f1a13d); v1 at 73d37b2 on review branch cl-1-health-supplements/v1 passed cl-1.google.dev review; merge to dev waits only on Semgrep; sign-in closed",
+  "state": "gen 1, 🔴 blocked: v1 73d37b2 passed review; merge to dev waits on cl-1.security.semgrep, whose clone of Site__Health__Supplements its own session refused pending Dinis's approval",
   "waiting_on": [
     {
-      "what": "cl-1.security.semgrep scan of 2f1a13d and of v1 (now 73d37b2)",
+      "what": "Dinis approves cl-1.security.semgrep's read-only clone of Site__Health__Supplements (refused by its session's permission check; it asked him, 2026-12-14 00:02Z)",
+      "who": "Dinis, in cl-1.security.semgrep's session",
+      "since": "2026-12-14T00:02Z"
+    },
+    {
+      "what": "cl-1.security.semgrep scan of 2f1a13d and v1 73d37b2; sign-in stays closed meanwhile",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-13T23:40Z"
     },
@@ -45,5 +50,5 @@
       "since": "2026-12-13T23:46Z"
     }
   ],
-  "updated": "2026-12-13T23:48Z"
+  "updated": "2026-12-14T00:01Z"
 }

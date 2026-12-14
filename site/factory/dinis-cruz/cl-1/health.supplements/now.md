@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-13T23:48Z.
+Updated 2026-12-14T00:01Z.
 
 ## Done
 - Keys: here 16a50b0; Site__Health__Supplements f26f1b4.
@@ -11,6 +11,9 @@ Updated 2026-12-13T23:48Z.
 - Review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) requested for 2f1a13d and c5cafc9, copying the conductor.
 - v1 review (cl-1.google.dev gen 4, Site__Agent__Dev reviews/Site__Health__Supplements/v1-c5cafc9.md): one change, M1 (an edit racing a delete above could overwrite the wrong row), and N1 (message after a part-way delete). Both fixed in 73d37b2 with tests (41 pass); re-review asked.
 - 73d37b2 passed cl-1.google.dev re-review (23:48Z): M1, N1 closed, ready to merge from its side. Its note for later: developer metadata per row (or append-only edits) before many devices are usual.
+
+## Blocked
+- 🔴 cl-1.security.semgrep (00:02Z) could not clone Site__Health__Supplements: its session's permission check refused the read-only clone; it asked Dinis to approve. Until then nothing has its pass: v1 stays on the review branch and sign-in stays closed. Cleared by Dinis, in cl-1.security.semgrep's session.
 
 ## Open
 - Semgrep's findings: fix on the branch, then fast-forward dev to it; check live file sizes after the deploy.
