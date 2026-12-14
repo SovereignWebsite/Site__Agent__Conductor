@@ -25,14 +25,14 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at c43795c (live at https://health.sovereignweb.site); review branch cl-1-health-site/white-label merged"
+      "SovereignWebsite/Site__Health dev at 322fe59 (live at https://health.sovereignweb.site)"
     ],
     "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; pinned at 8646e94: reviewed PASS, Semgrep-attested)",
+      "SovereignWebsite/Site__Template__Health-Check (public; pinned at 75fd07e: reviewed PASS, Semgrep-attested)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE. Site__Health dev at c43795c (template 8646e94, Google sign-in on), deployed and checked; pushing to dev directly from now on (Dinis); next: consume the template's API once /api/v0.1 exists",
+  "state": "gen 1: LIVE. Site__Health dev at 322fe59 (template 75fd07e, Google sign-in on, Health metrics in the family bar); next: consume the template's API once /api/v0.1 exists",
   "waiting_on": [
     {
       "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
@@ -48,8 +48,13 @@
       "what": "the template's API: /api/v0.1 pinned and /api/latest published at health-check.template.sovereignweb.site (404 today), so Site__Health can consume it instead of copying",
       "who": "cl-1.health.template, on Dinis's word",
       "since": "2026-12-14T00:29Z"
+    },
+    {
+      "what": "stay signed in (config.staySignedIn, template 75fd07e) on this site or not; if yes, the privacy page says the sign-in is kept sealed in the tab for up to an hour and End session does not withdraw it at Google until it expires",
+      "who": "Dinis, through cl-1.health.conductor",
+      "since": "2026-12-14T00:32Z"
     }
   ],
-  "updated": "2026-12-14T00:29Z",
+  "updated": "2026-12-14T00:32Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

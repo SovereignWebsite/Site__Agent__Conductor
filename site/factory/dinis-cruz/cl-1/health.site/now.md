@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T00:32Z
+- Live f397c8f: Health metrics in the family bar (its site answers 200), and named on home and privacy. Deploy succeeded; checked live.
+- Pushed 322fe59 to dev: template 75fd07e (G17 v0.9.0, "what we know about you", delete chosen checks). staySignedIn left off (Dinis's call for this site, asked). admin/decisions/ (the template's own decisions record) left out. Privacy page: delete chosen check-ups from History.
 ## 2026-12-14T00:29Z
 - LIVE: Dinis in this session, "Yes, push c43795c to Site__Health dev". Dev fast-forwarded 71b7234..c43795c; Pages run 49184508043 success, Signers success. All 105 built files served with 200 and non-zero size. Playwright on the live site: no errors on /, /visit/, /privacy/, /how-it-works/, /start/; /google/ shows the sign-in button and one CSP message about an inline style from Google's sign-in script, which the template's live site shows too.
 - Dinis: push to dev from now on. And Site__Health is a real-world site built on the template's API: consume /api/latest or a pinned version (v0.1 to be pinned, v0.2 in work) instead of copying JavaScript. decisions.md. /api/latest answers 404 today.
