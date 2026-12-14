@@ -117,9 +117,14 @@
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis or a person he picks",
       "since": "2026-12-14T06:00Z"
+    },
+    {
+      "what": "template v0.6 (902f427): Semgrep file check, and confirmation that the doctor link is fully off under sharing: false (phase one), before Health moves",
+      "who": "cl-1.health.template, cl-1.security.semgrep",
+      "since": "2026-12-14T13:43Z"
     }
   ],
-  "updated": "2026-12-14T13:34Z",
+  "updated": "2026-12-14T13:44Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

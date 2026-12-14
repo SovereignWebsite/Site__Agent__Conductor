@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-14 13:34Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-14 13:44Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -24,6 +24,7 @@ Updated 2026-12-14 13:34Z. Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d)
 - 12:36 to 12:47Z Metrics resume fix live v0.1.16 (d321c6a; Semgrep 185bc4d). Template v0.5.1 patch and v0.6 resumeWithin in review (d0753a8). My Knee Score: cf371c5 and 8a5fec0 fully passed (Semgrep b7a70df); profile live 502262d; new live defect (no grantDrive after resume, error swallowed) fixed on branch 0a0d582; Dinis asked for a sheet note field (with the template). Asked Metrics and Supplements to check their resume read path.
 - 12:50Z My Knee Score resume-read live 0a0d582 (gen 6 passed; Semgrep f8bba0e, formal attestation of the rebased range to follow); nothing waiting on review there. Metrics and Supplements: no such defect (G17 session keeps scopes; errors shown).
 - 13:08 to 13:33Z template v0.5.1 visit.mjs patch (4b10005d..., reviewed, Semgrep f2df82e); Health live on it at 934ae52 (gen 6 pass; Semgrep aa75809; served file matches the hash once deploy ?v= stamps are removed). Known low limit HC72-1 until G17 v0.11.0 reaches an attested API. Sign-in card race now fixed on all four sites.
+- 13:37Z passed on cl-1.maestro's ruling to the cell: a local check.sh failure on cl-4's site/index.html alone does not block area pushes (note it in the commit). 13:43Z template v0.6 frozen (902f427): includes a doctor link; Health holds on v0.5.1 until Semgrep's file check and the template confirms the doctor link is off under sharing: false; site-settings.mjs overlay with {} required.
 
 ## Gen 1 log
 
