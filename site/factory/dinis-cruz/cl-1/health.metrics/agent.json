@@ -39,7 +39,7 @@
       "since": "2026-12-13T19:33Z"
     },
     {
-      "what": "review (cl-1.google.dev gen 5, session_018yvwtQF3CTAj9iBRVhuHKG) and Semgrep scan of review branch cl-1-health-metrics/stay-signed-in (47a8358 and aafa01f verify-live.sh, on ccbb3e9 which gen 4 passed); then fast-forward dev",
+      "what": "review branch cl-1-health-metrics/stay-signed-in to 6086641: gen 5 passed 47a8358 (Site__Agent__Dev 4a1f4eb, SSI-1 and SSI-2 fixed in 6086641); aafa01f and 6086641 to review; Semgrep 8e6f0ab..6086641; then fast-forward dev",
       "who": "cl-1.google.dev gen 5; cl-1.security.semgrep",
       "since": "2026-12-14T00:44Z"
     },
@@ -49,5 +49,5 @@
       "since": "2026-12-14T00:44Z"
     }
   ],
-  "updated": "2026-12-14T00:46Z"
+  "updated": "2026-12-14T00:48Z"
 }
