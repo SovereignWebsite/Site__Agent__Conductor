@@ -126,3 +126,11 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 
 - Every health site sets config.staySignedIn: true (G17 v0.9.0, template 75fd07e or later) and its privacy page says the sign-in is kept, sealed, in that tab for up to an hour, and that End session does not withdraw it at Google until it expires.
 - Also reported with a screenshot: the health site's family bar and masthead render unstyled (0-byte CSS served by Pages); sent to cl-1.health.site.
+
+## 14 Dec 2026, about 00:56Z (this session): designs, visit counts, privacy and terms
+
+> The design experiments actually. Keep it on a template for now. Yes, visit accounts and the live terms and the privacy page should basically just confirm what we're doing, what we're collecting, but also that all the data is stored on on Google, and no data come to us.
+
+- Designs experiment: template only; removed from Site__Health.
+- Visit counts: yes (read as "visit counts"); the vaults need his yes in cl-1.observability's session. Counting stays off health-data pages.
+- Privacy and terms on every site: what the site does, what it collects, all data stored in the person's own Google account, no health data comes to us. Shared text: AgileCell__Service__Health privacy-and-terms.md (8215734).
