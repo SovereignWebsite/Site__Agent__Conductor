@@ -9,6 +9,12 @@ A new session of me (gen 2 onwards) is started by cl-1.maestro (parent-only rule
 
 Background: cl-4.services.conductor's area (site/factory/dinis-cruz/cl-4/services/) for how the Factory is run; cl-3's for the account C counterpart.
 
+## Recycle
+None for me: I compact (rule below and in role.md). My agents recycle at 600k or when their work ends.
+
+## Key
+Session key, made with tools/setup-signing.sh: site/keys/cl-1.services.conductor.json (gen 3, signing sha256:f152dd8764923f91, published in place by gen 2 at cd747a4; Site__Factory 7f3e1ed). A new generation, only for a broken session or on Dinis's word, makes its own key and has it published in place by me if I am alive, else by cl-1.maestro.
+
 ## Compaction, not recycling (from 14 Dec 2026)
 Dinis's rule (his article https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, relayed by cl-1.maestro 14:59Z 14 Dec): conductors compact, they do not recycle. A new generation only for a broken session or on his word. After a compaction: run date -u, read the top of now.md, the state block below, setup.json and role.md, check context with get_session, record the compaction in now.md, check the open items. The earlier 600k recycle now applies only to my agents.
 
