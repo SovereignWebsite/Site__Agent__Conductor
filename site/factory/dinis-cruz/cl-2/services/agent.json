@@ -128,6 +128,15 @@
       "start_prompt": "start-prompts/cl-2.services.video.md (cb9dfb5)",
       "started_at": "2026-12-14T12:57:30Z",
       "basis": "Dinis in b.maestro gen 14's session, ~12:56 UTC 14 Dec: \"ok, so can you start that services video agent here on account b (since this is also where we have the social, suno , higsfield agents)\""
+    },
+    {
+      "agent": "cl-2.services.audo@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV",
+      "home": "interim: SovereignWebsite/Site__Agent__Studio dev, site/factory/dinis-cruz/cl-2/audo/; own repository Site__Agent__Audo with infra (via b.maestro)",
+      "start_prompt": "start-prompts/cl-2.services.audo.md (22abbbc)",
+      "started_at": "2026-12-14T13:10:15Z",
+      "basis": "Dinis in cl-2.services.video's session, ~13:12 UTC 14 Dec: \"yes that works and I will see what is the way to connect (via MCP or API) can you ask the services.conductor to create it and add it to our cell\"; b.maestro gen 14 yes, 13:09 UTC"
     }
   ],
   "state": "account B stop lifted for this start only (Dinis 14 Dec via b.maestro); started cl-2.services.video gen 1; compacts, does not recycle",
@@ -138,7 +147,7 @@
       "since": "2026-12-07T18:44Z"
     }
   ],
-  "updated": "2026-12-14T12:58Z",
+  "updated": "2026-12-14T13:11Z",
   "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
