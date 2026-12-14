@@ -22,7 +22,14 @@ Code review: cl-1.google.dev (gen 6, session_018yvwtPKKdefAQhpEQAwnMK; gen 5 is 
 - Every new app data file or browser key: on the privacy page in the same commit (the tests read data/storage.json).
 
 ## Key
-A session key; it ends with its session. Never read, print or commit the private half.
+A session key; it ends with its session. Never read, print or commit the private half. For a successor; order matters (Site__Agent__JML templates/restart.md):
+1. The successor makes its key: `bash tools/setup-signing.sh cl-1.health.site@dinis <its session URL>`, then `git checkout site/keys/cl-1.health.site.json` (the script overwrites it), and sends the outgoing generation its public key file (never the private half).
+2. The outgoing generation stops pushing. Its last commit, signed by the outgoing key, publishes the successor's key in place at `site/keys/cl-1.health.site.json` and moves its own, unchanged but for `status: retired` and a `retired` note, to `site/keys/retired/cl-1.health.site-gen<N>.json`, in one commit. Nothing either generation signed lands between. The same in Site__Health (site/keys/).
+3. A generation never replaces its own key in place. If the outgoing session has gone, cl-1.health.conductor arranges the swap.
+4. If the outgoing key is live in SovereignWebsite__IaC team/keys.json, the parent has it marked retired there first; hold the key commit until it lands.
+
+## Licence
+- A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked. Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
 ## Recycle
 At 600k context, ask cl-1.health.conductor for the next generation; hand over through now.md.

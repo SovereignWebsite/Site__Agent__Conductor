@@ -1,50 +1,57 @@
 {
-  "agent": "cl-1.health.site@dinis",
-  "name": "cl-1.health.site",
-  "generation": 1,
-  "account": "cl-1 (account A)",
-  "owner": "dinis-cruz",
-  "project": "Site__Health at health.sovereignweb.site: the main wellness site of the Sovereignty Health cell (working name), a white label of the health-check template",
-  "role": "Keeper of Site__Health in the Sovereignty Health go-to-market cell; role.md",
-  "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
-  "started": "2026-12-13T18:48Z",
-  "started_by": {
-    "agent": "cl-1.health.conductor@dinis",
-    "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
-    "basis": "Dinis in cl-1.health.conductor's session, 13 Dec 2026 about 18:44Z to 18:46Z (../health/decisions.md); start-prompt.md"
-  },
-  "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message; gen 1 was session_018yvwtNHNXqAZvY9FDKwgpT, which started this session)",
-  "key": {
-    "file": "site/keys/cl-1.health.site.json",
-    "commit": "453c1ae",
-    "signing_fingerprint": "sha256:8b1c46d5fa60690f",
-    "site_health_commit": "71b7234",
-    "note": "A session key: it ends with this session."
-  },
-  "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": [
-      "SovereignWebsite/Site__Health dev at 1b2bff9 (live at https://health.sovereignweb.site)"
-    ],
-    "read": [
-      "SovereignWebsite/Site__Template__Health-Check (public; synced at 23cc418; API v0.5 pinned, manifest sha256 89a6e354..., Semgrep freeze 0968fbf)",
-      "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
-    ]
-  },
-  "state": "gen 1: LIVE at Site__Health 1b2bff9 on the template's API v0.5; every commit reviewed and Semgrep-attested (Site__Platform__Semgrep 8f3d5c8, 6f62be8)",
-  "waiting_on": [
-    {
-      "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
-      "who": "Dinis, through cl-1.health.conductor",
-      "since": "2026-12-14T04:00Z"
-    },
-    {
-      "what": "template fix: the live visit draws the sign-in card (inert) until drive.resume() returns (visit.mjs resume() calls login() first); take it on a frozen, attested version or as a page-only override",
-      "who": "cl-1.health.template via cl-1.health.conductor gen 2",
-      "since": "2026-12-14T12:22Z"
-    }
+ "agent": "cl-1.health.site@dinis",
+ "name": "cl-1.health.site",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "Site__Health at health.sovereignweb.site: the main wellness site of the Sovereignty Health cell (working name), a white label of the health-check template",
+ "role": "Keeper of Site__Health in the Sovereignty Health go-to-market cell; role.md",
+ "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+ "started": "2026-12-13T18:48Z",
+ "started_by": {
+  "agent": "cl-1.health.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+  "basis": "Dinis in cl-1.health.conductor's session, 13 Dec 2026 about 18:44Z to 18:46Z (../health/decisions.md); start-prompt.md"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.health.conductor@dinis gen 2, session_018yvwtLnVvwo6gA9RyuDa4d (send_message; gen 1 was session_018yvwtNHNXqAZvY9FDKwgpT, which started this session)",
+ "key": {
+  "file": "site/keys/cl-1.health.site.json",
+  "commit": "453c1ae",
+  "signing_fingerprint": "sha256:8b1c46d5fa60690f",
+  "site_health_commit": "71b7234",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+  "work": [
+   "SovereignWebsite/Site__Health dev at 934ae52, live at https://health.sovereignweb.site (template API v0.5 + v0.5.1 page patch); review branch cl-1-health-site/api-v0.7 at 5d6e575 (API v0.7, reviewed; Semgrep pending)"
   ],
-  "updated": "2026-12-14T12:22Z",
-  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
+  "read": [
+   "SovereignWebsite/Site__Template__Health-Check (public; v0.7 at 9c3faa4, manifest sha256 a28d26df...; Semgrep 8a14dfd, 68f4a48)",
+   "SovereignWebsite/Site__Platform__Semgrep (attestations)",
+   "SovereignWebsite/Site__Agent__JML (templates; my JML record 4bb93ac)",
+   "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
+  ]
+ },
+ "state": "Live 934ae52 (v0.5 + v0.5.1 sign-in patch), reviewed and attested. API v0.7 on review branch 5d6e575, reviewed by cl-1.google.dev gen 6, Semgrep pending. Licence to Operate round open; JML conditions (Site__Agent__JML 4bb93ac) being met.",
+ "waiting_on": [
+  {
+   "what": "whether the family sites carry the template's new SovereignWeb top bar (removed on Site__Health in favour of the health family bar)",
+   "who": "Dinis, through cl-1.health.conductor",
+   "since": "2026-12-14T04:00Z"
+  },
+  {
+   "what": "Semgrep scan of Site__Health 934ae52..5d6e575 (API v0.7)",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-14T15:05Z"
+  },
+  {
+   "what": "event id and time of Dinis's ~18:44Z and ~18:46Z words (setup.json basis; JML HS1)",
+   "who": "cl-1.health.conductor gen 2",
+   "since": "2026-12-14T15:12Z"
+  }
+ ],
+ "updated": "2026-12-14T15:12Z",
+ "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
