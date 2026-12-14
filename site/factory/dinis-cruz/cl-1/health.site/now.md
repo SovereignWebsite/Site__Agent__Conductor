@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T06:00Z
+- cl-1.health.conductor is gen 2: session_018yvwtLnVvwo6gA9RyuDa4d (messages there, not @parent). The v0.4 hold is lifted (HC61-1 fixed in template 6992e93, Semgrep 8363086); Site__Health stays on v0.3 until v0.4 is released and attested.
 ## 2026-12-14T05:49Z
 - cl-1.google.dev passed 2e143f2; its nits (override paths) fixed in a0c39f8 (no leading /, no .., nothing under api/). Semgrep hand review of ba271fd..2e143f2 clean; SH6-1 (path allowlist) in f3be380. Tooling only; the live site is unchanged since 2e143f2. Semgrep scan queued.
 ## 2026-12-14T05:48Z

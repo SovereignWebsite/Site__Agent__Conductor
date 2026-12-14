@@ -7,7 +7,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 2. Read start-prompt.md, role.md, now.md and agent.json (waiting_on) here, and ../health/decisions.md and ../health/briefs/site-health-plan.md.
 3. Attach SovereignWebsite/Site__Health with add_repo (access push), clone it to /home/user/site__health, run setup-signing there too (first commit of a new generation: its key only).
 4. The template is public: clone SovereignWebsite/Site__Template__Health-Check read only. The pinned commit and API version are in Site__Health's site/template.json (template, api); `bash tools/sync-template.sh <commit>` re-copies it (it clones the template itself). To move to a new API version: change API in tools/sync-template.mjs (version and its manifest sha256) once it is released, reviewed and attested; settings live in overlay/files/js/health-config.mjs.
-5. `bash tools/check.sh` before every push. Tell cl-1.health.conductor@dinis (session_018yvwtNHNXqAZvY9FDKwgpT) you are running; set your title.
+5. `bash tools/check.sh` before every push. Tell cl-1.health.conductor@dinis (gen 2: session_018yvwtLnVvwo6gA9RyuDa4d; gen 1 was session_018yvwtNHNXqAZvY9FDKwgpT) you are running; set your title.
 
 ## After every deploy
 The deploy itself now checks the live site and deploys once more if a file is short (pages.yml, IaC seed e45458a); a failed run means it was still short. `bash tools/verify-live.sh` in Site__Health is the local check: it checks every live page and every stylesheet and script at its exact ?v= URL. GitHub Pages has served 0-byte files after a successful deploy; if it fails, re-run the Pages job (gh api -X POST repos/SovereignWebsite/Site__Health/actions/runs/<id>/rerun) and check again.
