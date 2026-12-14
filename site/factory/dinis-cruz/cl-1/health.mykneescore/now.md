@@ -1,5 +1,17 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T01:14Z
+- Review branches in Site__Health__MyKneeScore, merge order (each waits on Semgrep; cl-1.google.dev gen 5 is session_018yvwtQF3CTAj9iBRVhuHKG):
+  1. my-scores 85e3bed (review PASS): signed-in card with recent scores; My scores page.
+  2. seed-menu-phone f335b1a (review PASS): seed corner menu on phones.
+  3. api-v0.1 506d7a6 (review PASS): template API v0.1 byte for byte; staySignedIn (Dinis f768ac6); resume at load; sign out; privacy wording.
+  4. account 35cb5cc (review asked): top-right account control; My area (what is going on, tabs, raw data, CSV, printable report); hero line (Dinis, this session ~01:00Z).
+  5. terms d1e71b3 (review asked): /terms.html, privacy aligned, Contact us (Dinis 69debe2, 1538eee).
+  verify-live 2990771 (review asked): IaC e45458a post-deploy check, independent.
+- sg-obs: waits on Dinis's yes in cl-1.observability's session; counted pages must exclude the quiz (home, /advanced/*) and My area.
+- Profile (which knee, age, sex): asked cl-1.health.template for one sign-in over two stores; left out until then.
+- Rounds: all four sites, 0-byte assets, dark mode, phone width. Health: designs pages and a /terms/ 404 reported.
+
 ## 2026-12-14T00:39Z
 - Dinis signed in on the live site; the sheet "My Knee Score results" exists in that account (created 00:25:34Z), no result yet (he did not reach the result screen). The page gave no confirmation: fixed on review branch cl-1-health-mykneescore/my-scores (85e3bed): signed-in card with recent scores, and a My scores page (trend, every result, breakdown). Review and Semgrep asked.
 - Observability: Dinis chose sg-obs (vault append). Asked cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo) for route A setup; then I add sg-obs.js (pinned), connect-src https://dev.send.sgraph.ai, and the disclosure on privacy.html.

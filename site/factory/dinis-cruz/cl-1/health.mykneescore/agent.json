@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: sign-in at the start live (b14aabc); waiting on Dinis's first real sign-in; looping on the health sites",
+  "state": "gen 1: live at b14aabc; six review branches queued (Dinis's asks: My area, top-right login, stay signed in, terms); sg-obs waiting on Dinis",
   "waiting_on": [
     {
       "what": "which is the 24th questionnaire (live site has 23)",
@@ -49,10 +49,10 @@
       "since": "2026-12-14T00:39Z"
     },
     {
-      "what": "review and Semgrep scan of review branch cl-1-health-mykneescore/my-scores",
-      "who": "cl-1.google.dev; cl-1.security.semgrep",
-      "since": "2026-12-14T00:39Z"
+      "what": "Semgrep (and cl-1.google.dev for account, terms, verify-live) on review branches my-scores, seed-menu-phone, api-v0.1, account, terms, verify-live",
+      "who": "cl-1.security.semgrep; cl-1.google.dev gen 5",
+      "since": "2026-12-14T01:14Z"
     }
   ],
-  "updated": "2026-12-14T00:39Z"
+  "updated": "2026-12-14T01:14Z"
 }
