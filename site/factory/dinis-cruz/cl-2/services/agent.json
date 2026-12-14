@@ -119,9 +119,18 @@
       "started": "2026-12-09T16:04Z",
       "request": "F-0031",
       "basis": "Dinis in b.maestro gen 14's session, 16:04 UTC: \"Can you start the agent so I can start talking to it? The services catalog one.\""
+    },
+    {
+      "agent": "cl-2.services.video@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb",
+      "home": "SovereignWebsite/Site__Agent__Studio dev, site/factory/dinis-cruz/cl-2/video/",
+      "start_prompt": "start-prompts/cl-2.services.video.md (cb9dfb5)",
+      "started_at": "2026-12-14T12:57:30Z",
+      "basis": "Dinis in b.maestro gen 14's session, ~12:56 UTC 14 Dec: \"ok, so can you start that services video agent here on account b (since this is also where we have the social, suno , higsfield agents)\""
     }
   ],
-  "state": "gen 4 in place since 16:18Z (key e3e1b1c); licence round open; waiting on Dinis's open asks",
+  "state": "account B stop lifted for this start only (Dinis 14 Dec via b.maestro); started cl-2.services.video gen 1; compacts, does not recycle",
   "waiting_on": [
     {
       "what": "F-0026 repository name; F-0027 form and accounts; account B's Factory roles; whether the catalogue repositories stay public",
@@ -129,7 +138,7 @@
       "since": "2026-12-07T18:44Z"
     }
   ],
-  "updated": "2026-12-09T16:21Z",
+  "updated": "2026-12-14T12:58Z",
   "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",

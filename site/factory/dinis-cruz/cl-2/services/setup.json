@@ -60,7 +60,7 @@
     "basis": "Site__Agent__Maestro CLAUDE.md (dev ce46a85): Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session",
     "ask_successor_at": 350000,
     "note": "ask b.maestro for the successor near 350k (gen 2 ran from ~370k to ~399k before archive; cl-2.accountant gen 4 guidance, Site__Agent__Accountant 5a3c599)",
-    "state": "gen 4 started 16:16Z"
+    "state": "conductors compact, not recycle (Dinis 14 Dec, CLAUDE.md 394e1a0, via b.maestro): keep everything committed and pushed"
   },
   "licence": {
     "state": "gen 4 round opened by issuer gen 16 (16:22 UTC its clock): ABP PASS f472072 (lane carries under fb6901d), Security PASS f2dcf90, Accountant PASS at 3eda4e5 (Site__Agent__Accountant 3fefbb1); JML J1-J3, G1 fixed in this commit; issuer issues none while its own R1 stands"
@@ -107,10 +107,19 @@
       "started": "2026-12-09T16:04Z",
       "request": "F-0031",
       "basis": "Dinis in b.maestro gen 14's session, 16:04 UTC: \"Can you start the agent so I can start talking to it? The services catalog one.\""
+    },
+    {
+      "agent": "cl-2.services.video@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb",
+      "home": "SovereignWebsite/Site__Agent__Studio dev, site/factory/dinis-cruz/cl-2/video/",
+      "start_prompt": "start-prompts/cl-2.services.video.md (cb9dfb5)",
+      "started_at": "2026-12-14T12:57:30Z",
+      "basis": "Dinis in b.maestro gen 14's session, ~12:56 UTC 14 Dec: \"ok, so can you start that services video agent here on account b (since this is also where we have the social, suno , higsfield agents)\""
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-09T16:21Z",
+  "updated_at": "2026-12-14T12:58Z",
   "reports_to": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
   "lane_confirmation": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",

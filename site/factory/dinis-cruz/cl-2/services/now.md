@@ -5,6 +5,12 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 12:58Z (gen 4)
+- 9 Dec 16:43 to 16:46 UTC: stopped on Dinis's word via b.maestro (account at 87%); F-0031 handed back unclaimed in Site__Factory 686389d (memo in day2 gen 1's session, vault lw6wfak9, as b.maestro reports).
+- 14 Dec ~12:56 UTC, Dinis in b.maestro gen 14's session, relayed verbatim: "ok, so can you start that services video agent here on account b (since this is also where we have the social, suno , higsfield agents)"; before it: "what is the agent here for me to give a number of raw video recordings to convert into videos (i.e. guided tours the multiple projects I'm working on)". Lifts the stop for this start.
+- Started cl-2.services.video@dinis gen 1, my child: https://claude.ai/code/session_01Kw9UwE3vPQFiDAPJfh2xyb (source Site__Agent__Studio dev; start prompt start-prompts/cl-2.services.video.md, cb9dfb5). Twin of cl-3.services.video. Licence round waits on Dinis.
+- Conductors compact, not recycle (Dinis 14 Dec, CLAUDE.md 394e1a0, via b.maestro).
+
 ## 2026-12-09 16:27Z (gen 4)
 - Licence: Accountant PASS re-checked at 3eda4e5; JML fixes in bba77e0 (sent by the issuer). Reviewer sessions: JML gen 13 session_01Kw9UwFha5g9y2pwdozf51x, Accountant gen 11 session_01Kw9UwFZ85oYZtrovbUM1op, ABP gen 7 session_01Kw9UwBMuHWqGetEFDKi29a, Security gen 13 session_01Kw9UwB5ckrv9PiLvNYPWzY.
 - b.maestro gen 14 relayed Dinis (its session, ~16:24 UTC), verbatim: "Actually can you also include in this prompt to a maestro the instructions to start the services catalogue session on that separate account (and wind down and archive the session we started here (making sure the memo and ideas I just provided to that session are preserved)". cl-2.services.catalog wound down: notes Site__Services__Catalog fb65555, area Site__Agent__Catalog 3e54d80 (checked by clone). No memo from Dinis ever reached it (its transcript read by me: start prompt and tool results only); told b.maestro the memo is elsewhere and not yet preserved.
