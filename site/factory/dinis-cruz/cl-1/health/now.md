@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 1)
 
-Updated 2026-12-13 19:03Z.
+Updated 2026-12-14 05:57Z.
 
 - 13:24Z started by cl-1.maestro (start-prompt.md). Read CLAUDE.md, START.md, the cell-conductor skill (draft v0.1), the health-check hand-over (AgileCell__Product__Health-Check b9fb148, 5e2a097).
 - Key published alone: d5954a2 (signing sha256:3beb2984038aa02f). Title 🟢. Told cl-1.maestro.
@@ -15,6 +15,7 @@ Updated 2026-12-13 19:03Z.
 - 18:48 to 19:03Z: template store options, sharing: false, productName (cl-1.health.template, reviewed PASS to 9ffd155, Semgrep pending); Site__Health white label bf4d8ba and 9bdf2ba reviewed PASS, 49512b3 guard test sent to cl-1.google.dev gen 4; My Knee Score copy ready, waits on Dinis's colour answer; Metrics design approved, building. cl-1.google.dev gen 3 retired at 19:01Z.
 - 19:10 to 23:48Z: Semgrep and review passed Site__Health (c43795c), MyKneeScore (live, Drive saving on, contrast fixed on Dinis's word), Metrics (live demo). Dinis: review branches allowed (23:25Z); started cl-1.health.supplements (23:33Z), first page live, v1 in review.
 - 14 Dec 00:00 to 02:02Z: all four sites live; Health on template API v0.2; Metrics public sign-in (Q1 passed), gen 2 from 01:24Z; My Knee Score Drive saves confirmed (stamp fix); Supplements v1 with vault demo live. Dinis: stay signed in on all sites, designs to template only, privacy and terms shared text, contact agent@riskmandate.ai, local-storage sign-in (G17 v0.10.0 built). IaC: post-deploy live check (e45458a), stamp-assets fix (2832f7b).
+- 02:02 to 05:56Z: all four sites on template API v0.3 (device sign-in); body-figure accessibility fix live on Site__Health 2e143f2; HC61-1 found and fixed (6992e93, attested 8363086), v0.4 hold lifted. 05:56Z context 765k after a compaction, past 600k: hand-over refreshed, asked cl-1.maestro for gen 2.
 
 ## Open
 - cl-1.infra: repositories and DNS. Then start prompts for the first keepers to cl-1.maestro.
