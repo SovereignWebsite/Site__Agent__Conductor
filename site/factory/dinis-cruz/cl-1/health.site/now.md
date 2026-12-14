@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T00:54Z
+- cl-1.google.dev gen 5 passed 5f94382..6f8d5a2 (Site__Agent__Dev f1a6236); its nit (two landmarks labelled "Health family" on the design lab) fixed in 5ba1cfd: the credit aside is "Health family credit". Live; verify-live 91 URLs whole.
 ## 2026-12-14T00:51Z
 - Live and verified (verify-live, 91 URLs whole each time): 5f94382 (stay signed in), 9f73940 (review nit: bytes not characters; cl-1.google.dev gen 5 passed 322fe59..5f94382, Site__Agent__Dev 9aad61f), 6f8d5a2 (from cl-1.health.mykneescore's round 4: no /terms/ link from the design lab's footer script; family bar and credit on designs/lab and designs/feedback).
 - The design lab's own content still has the template's sharing and fictional copy and the simulated meter: Dinis's call on designs.

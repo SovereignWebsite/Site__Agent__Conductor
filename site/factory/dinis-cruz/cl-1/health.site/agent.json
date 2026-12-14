@@ -25,14 +25,14 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at 6f8d5a2 (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at 5ba1cfd (live at https://health.sovereignweb.site)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; pinned at 75fd07e: reviewed PASS, Semgrep-attested)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE. Site__Health dev at 6f8d5a2 (template 75fd07e; stay signed in; family bar on every page incl. design pages); verify-live passes; next: template API v0.2",
+  "state": "gen 1: LIVE. Site__Health dev at 5ba1cfd (template 75fd07e; stay signed in; family bar on every page incl. design pages); verify-live passes; next: template API v0.2",
   "waiting_on": [
     {
       "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
@@ -50,6 +50,6 @@
       "since": "2026-12-14T00:45Z"
     }
   ],
-  "updated": "2026-12-14T00:51Z",
+  "updated": "2026-12-14T00:54Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }
