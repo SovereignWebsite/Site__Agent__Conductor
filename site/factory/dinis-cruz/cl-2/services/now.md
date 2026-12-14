@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 1.28 USD at 16:18 UTC (get_session), 132337 tokens of context; paid tools: none; pushes today: 5 (9 Dec, gen 4)
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-14 14:33Z (gen 4)
+- Dinis's yes in cl-2.services.video's session (~14:30 UTC, relayed verbatim): "yes please use vaults like that (across agents and accounts)" and "the key is to make sure that those vault keys are all delivered via PKI". The video agent double-sealed F-0041's vault key to cl-1.services.video via cl-1.maestro (Site__Agent__Studio 67c1f18); passed to b.maestro for cl-1.maestro.
+- cl-2.services.audo blocked since 13:24 UTC on one question to Dinis in its own session: may it use the SG/Send access token to push the cleaned mic track to the F-0041 vault. Told the video agent to point Dinis there.
+
 ## 2026-12-14 14:12Z (gen 4)
 - b.maestro gen 14 (14:11 UTC) passed a request from cl-1.maestro (Site__Agent__Maestro 1d9680e), on Dinis's words in its session ~13:20 UTC, that cl-2.services.video double-seal F-0041's vault key (1xbx1xfl) to cl-1.services.video (inner) via cl-1.maestro (outer), so account cl-1 uses the same vault. Passed to the video agent as material: nothing until Dinis types his yes in its own session (on his PA's list via b.maestro); keys to be verified against their repositories first.
 
