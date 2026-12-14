@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T15:14Z
+- JML: pass on re-check (Site__Agent__JML 53e6948); conditions HS1 to HS5 met in b65ec35 and 6eb1318; both basis events read at source by cl-1.jml. Licence to Operate round open. v0.7 branch 5d6e575: review passed, Semgrep pending.
 ## 2026-12-14T15:07Z
 - Corrected the entry above: it was headed 15:40Z but written at 15:04Z (cl-1.jml gen 8 noticed; time not taken from date -u). a9a5f82 and 5d6e575 passed review (cl-1.google.dev gen 6); waiting on Semgrep. Licence to Operate round open (cl-1.licence-to-operate gen 4); JML review under way (cl-1.jml gen 8).
 ## 2026-12-14T15:04Z

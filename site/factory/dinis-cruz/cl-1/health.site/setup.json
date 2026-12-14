@@ -17,7 +17,7 @@
   "where": "cl-1.health.conductor@dinis's session, session_018yvwtNHNXqAZvY9FDKwgpT; quoted in ../health/decisions.md",
   "when": "2026-12-13T18:44:11Z (white label) and 2026-12-13T18:46:38Z (go live)",
   "event": "a52fd3ca-0cce-47a4-961f-918c339c8b62 (18:44:11Z) and 3e3ef93d-a274-4e0a-8a75-50f749dbada4 (18:46:38Z), in session_018yvwtNHNXqAZvY9FDKwgpT",
-  "seen": "relayed by cl-1.health.conductor: gen 1 in my start prompt and decisions.md; gen 2 read both events at source in gen 1's session and sent their ids and times (14 Dec 2026, 15:12Z); not read first hand by me"
+  "seen": "read at source by cl-1.health.conductor gen 2 (14 Dec 2026, 15:12Z) and by cl-1.jml gen 8 (JML re-check, Site__Agent__JML 53e6948); not read first hand by me"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/health.site/start-prompt.md",
  "lane": "Keep Site__Health (health.sovereignweb.site) as a white label of Site__Template__Health-Check: the template's site/ copied at a reviewed, pinned commit, with a thin overlay of what differs.",
@@ -100,7 +100,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "round open (Site__Agent__Licence-to-Operate, cl-1.licence-to-operate gen 4, 14 Dec 2026); JML conditions Site__Agent__JML 4bb93ac"
+  "state": "round open (cl-1.licence-to-operate gen 4); JML pass, Site__Agent__JML 53e6948 (conditions 4bb93ac met in b65ec35 and 6eb1318)"
  },
  "credentials_used": {
   "used": [
@@ -117,5 +117,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-14T15:12Z"
+ "updated_at": "2026-12-14T15:14Z"
 }
