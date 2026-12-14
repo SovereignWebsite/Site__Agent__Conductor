@@ -2,6 +2,7 @@
 
 
 
+- 14 Dec 2026 ~14:59 UTC: archived (unpushed_work false checked): day2 gen 2, day3 gen 1, ux gen 6, llm-dev gen 10, crm.security gen 5. Archive refused by this session's permission check for journalist, crm.ios, gmail; outreach approval unanswered; designer, sherpa, design-agencies not tried; all seven read unpushed_work false, passed to b.maestro. Kept open on b.maestro's word: blackhat-eu gen 4 (day 1 map unpushed), qa gen 3 (results uncommitted). CRM work now with cl-8; I hold and compact (Dinis's article, CLAUDE.md f50692c).
 - 14 Dec 2026, b.maestro (sent to the services conductor, reached me): from Dinis, conductors no longer recycle; they compact and keep everything committed and pushed (CLAUDE.md 394e1a0); agents keep the 600k mark. Also misrouted here 12:55: the services video agent start (told b.maestro, started nothing).
 
 ## Hand-over from gen 12 (10 Dec 2026, 14:47 UTC, 346,835 tokens, 16.99 USD: standing down, no recycle)
