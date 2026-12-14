@@ -32,20 +32,15 @@
       "SovereignWebsite/Site__Template__Health-Check: API v0.4 at ceae0f9 (site/api/v0/v0.4, copied whole; agent access never imported); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.14 (dev 4b2b467): template API v0.4, CSV import of measurements, device sign-in; next the measurements chart",
+  "state": "gen 2: live v0.1.15 (dev 6382b10): template API v0.4, CSV import of measurements, measurements chart, device sign-in; nothing open with review or Semgrep",
   "waiting_on": [
-    {
-      "what": "re-review and scan of 4b2b467..6382b10 (measurements chart with HM8 to HM10 fixed); fast-forward dev when both pass",
-      "who": "cl-1.google.dev gen 6 and cl-1.security.semgrep",
-      "since": "2026-12-14T09:41Z"
-    },
     {
       "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor",
       "who": "me, then cl-1.maestro",
       "since": "2026-12-14T01:26Z"
     }
   ],
-  "updated": "2026-12-14T09:41Z",
+  "updated": "2026-12-14T09:49Z",
   "previous_generations": [
     {
       "generation": 1,
