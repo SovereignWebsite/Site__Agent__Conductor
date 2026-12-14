@@ -1,5 +1,12 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-14T04:15Z
+- API v0.3 live on dev 2a76579 (gen 5 pass; Semgrep hand review found nothing; attestation to follow).
+  - 38 of 38 live API files match; serve-check: 62 files, 0 mismatches.
+  - Device sign-in and its privacy wording are in.
+- Observed: Google's gsi/client inserts a <style> element that the CSP blocks. Sign-in still works; I left the CSP strict.
+- Waiting on Dinis: the profile fields and privacy wording.
+
 ## 2026-12-14T04:25Z
 - Round 6: the crawl found 0 issues on all four sites. New: health /visit/ fails aria-command-name in dark mode (reported to the conductor). The /policy/ contrast issue is gone.
 - Live a5242e0: gen 5 passed it (0915bd5) and Semgrep attested it (7bf826e).
