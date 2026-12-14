@@ -32,10 +32,15 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1: v1 live on dev ccb0c0e, sign-in closed. Branch cl-1-health-supplements/api-v0.1 at e2043a4 (staySignedIn, G17 from API v0.1, verify-live) passed cl-1.google.dev gen 5 (Site__Agent__Dev cc447d2); merge waits on Semgrep",
+  "state": "gen 1: v1 live on dev ccb0c0e, sign-in closed. Branch cl-1-health-supplements/api-v0.1 at 066079f (staySignedIn, G17 from API v0.1, verify-live; privacy aligned and /terms/ per Dinis 69debe2): review passed to e2043a4, 066079f (pages only) in review; Semgrep scan of ccb0c0e..066079f pending",
   "waiting_on": [
     {
-      "what": "cl-1.security.semgrep scan of ccb0c0e..e2043a4",
+      "what": "cl-1.google.dev gen 5 review of e2043a4..066079f (privacy and terms pages only)",
+      "who": "cl-1.google.dev gen 5",
+      "since": "2026-12-14T00:59Z"
+    },
+    {
+      "what": "cl-1.security.semgrep scan of ccb0c0e..066079f",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-14T00:47Z"
     },
@@ -45,5 +50,5 @@
       "since": "2026-12-14T00:50Z"
     }
   ],
-  "updated": "2026-12-14T00:50Z"
+  "updated": "2026-12-14T00:59Z"
 }
