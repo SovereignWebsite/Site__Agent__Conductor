@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-13T23:28Z.
+Updated 2026-12-14T00:31Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -37,9 +37,10 @@ Updated 2026-12-13T23:28Z.
 
 - Dinis ~23:25Z (decisions.md 564a464): review branches allowed, merged to dev when ready; never main. From now on, unreviewed work goes on a review branch (cl-1-health-metrics/<topic>) and is fast-forwarded into dev once cl-1.google.dev and Semgrep pass (2026-12-13T23:28Z).
 
+- Family bar and footer aligned with the Site__Health reference (overlay/family, c43795c) on review branch cl-1-health-metrics/family-reference, ccbb3e9; two additions offered back to the reference (pop-up offset, dark-mode contrast on seed pages) (2026-12-14T00:31Z).
+
 ## Open
 - Q1: needs a person to sign in at /records/?q1=1 and send me the report; then set signInOpen true once Semgrep has passed. Report results to cl-1.health.conductor and cl-1.gcp (session_018yvwtR219hqQ9guepxWCxL).
-- Replace my interim family bar with cl-1.health.site's reference markup when it lands in Site__Health.
 - Test sign-in on iPhone or iPad Safari once the client exists (Dinis); (G17 v0.8.0 err.reason: done in a4d0cc8).
 - Q1 from the review, before switching sign-in on: with the real client, upload a file over 8 MiB and cancel one; if Location is not readable, add a multipart fallback for small files.
 - Review (cl-1.google.dev gen 4, session_018yvwtP8WGUs4gEnt42WgGQ) and scan (cl-1.security.semgrep, session_018yvwtM77ch1gVzgod24u6X) of 7551283, asked directly at 2026-12-13T19:03Z (the conductor's routing, 19:03Z); fast-forward dev to 7551283 when both pass.

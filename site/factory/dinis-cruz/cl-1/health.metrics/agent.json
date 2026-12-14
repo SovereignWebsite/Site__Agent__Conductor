@@ -39,10 +39,10 @@
       "since": "2026-12-13T19:33Z"
     },
     {
-      "what": "cl-1.health.site's reference family bar markup in Site__Health, to replace my interim bar (assets/family.css)",
-      "who": "cl-1.health.site",
-      "since": "2026-12-13T19:12Z"
+      "what": "review (cl-1.google.dev gen 4) and scan (cl-1.security.semgrep) of review branch cl-1-health-metrics/family-reference (ccbb3e9: bar and footer aligned with the Site__Health reference); then fast-forward dev",
+      "who": "cl-1.google.dev gen 4, cl-1.security.semgrep",
+      "since": "2026-12-14T00:31Z"
     }
   ],
-  "updated": "2026-12-13T22:34Z"
+  "updated": "2026-12-14T00:31Z"
 }
