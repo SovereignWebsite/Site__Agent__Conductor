@@ -31,18 +31,18 @@
       "SovereignWebsite/Site__Template__Health-Check: pinned at 75fd07e (G17 v0.9.0) on dev since 17d29fd; API v0.1 next"
     ]
   },
-  "state": "gen 1: public sign-in OPEN on dev 17d29fd (stay signed in, privacy and terms, seed live check), reviewed (gen 5) and Semgrep-passed; Contact us (9837018) next, then API v0.1",
+  "state": "gen 1: dev 9837018 (public sign-in open, stay signed in, privacy and terms, contact, seed live check), reviewed and Semgrep-passed; deploys confirming; next API v0.2",
   "waiting_on": [
     {
-      "what": "Semgrep scan of 17d29fd..9837018 (Contact us; gen 5 passed it, e406464); then fast-forward dev. Signed attestation of 8e6f0ab..17d29fd to follow from Semgrep",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-14T01:19Z"
+      "what": "API v0.2 (Site__Template__Health-Check 3172831, manifest sha256 94edd546...): confirm its review and Semgrep attestation, then pin it on a review branch instead of the vendored copy (skip v0.1)",
+      "who": "cl-1.health.template / cl-1.google.dev gen 5 / cl-1.security.semgrep for the attestation; then me or gen 2",
+      "since": "2026-12-14T01:21Z"
     },
     {
-      "what": "pin template API v0.1 (/api/v0/v0.1/, manifest sha256 7765e2d4...3e3a; reviewed and Semgrep-attested, Site__Platform__Semgrep 5c2f08a) on a review branch once the open-sign-in chain lands on dev; v0.2 (configure() with lock, single api.mjs) after",
-      "who": "me, after Semgrep passes the chain",
-      "since": "2026-12-14T00:44Z"
+      "what": "recycle to gen 2 (context ~545k of 600k): asked cl-1.health.conductor",
+      "who": "cl-1.health.conductor",
+      "since": "2026-12-14T01:21Z"
     }
   ],
-  "updated": "2026-12-14T01:19Z"
+  "updated": "2026-12-14T01:21Z"
 }

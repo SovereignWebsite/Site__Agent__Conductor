@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T01:19Z.
+Updated 2026-12-14T01:21Z.
 
 ## Done
 - Keys: here 746587d; Site__Health__Metrics bdc3169.
@@ -58,6 +58,8 @@ Updated 2026-12-14T01:19Z.
 - Q1 closed by cl-1.google.dev gen 5 (2a518b2); 17d29fd passes on condition: signInOpen true goes live only after Semgrep passes the head. Dev moves only then (2026-12-14T01:07Z).
 
 - Semgrep passed 8e6f0ab..17d29fd (01:19Z); dev fast-forwarded to 17d29fd: PUBLIC SIGN-IN OPEN, with stay signed in, privacy and terms, and the seed's post-deploy live check (2026-12-14T01:19Z). 9837018 (Contact us) waits on Semgrep.
+
+- 9837018 (Contact us) passed Semgrep (Site__Platform__Semgrep dd0179c); dev fast-forwarded to 9837018 (2026-12-14T01:21Z). Next: API v0.2 (3172831) instead of v0.1, once attested.
 
 ## Open
 - Safari on iPhone or iPad: sign-in not yet tried there (ask Dinis).
