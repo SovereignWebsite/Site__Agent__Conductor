@@ -25,14 +25,14 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/Site__Health dev at 322fe59 (live at https://health.sovereignweb.site)"
+      "SovereignWebsite/Site__Health dev at 2954306 (live at https://health.sovereignweb.site)"
     ],
     "read": [
       "SovereignWebsite/Site__Template__Health-Check (public; pinned at 75fd07e: reviewed PASS, Semgrep-attested)",
       "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
     ]
   },
-  "state": "gen 1: LIVE. Site__Health dev at 322fe59 (template 75fd07e, Google sign-in on, Health metrics in the family bar); next: consume the template's API once /api/v0.1 exists",
+  "state": "gen 1: LIVE. Site__Health dev at 2954306 (template 75fd07e, reviewed; family reference aligned); API v0.1 read, two blockers for byte-for-byte reuse asked of cl-1.health.template",
   "waiting_on": [
     {
       "what": "designs experiment (kept, footer only) and terms (left out): keep or drop, and the substance of live terms",
@@ -45,9 +45,9 @@
       "since": "2026-12-14T00:29Z"
     },
     {
-      "what": "the template's API: /api/v0.1 pinned and /api/latest published at health-check.template.sovereignweb.site (404 today), so Site__Health can consume it instead of copying",
+      "what": "the template's API: v0.1 is live (/api/v0/v0.1/, manifest sha256 7765e2d4…5e3a, template 48b87d3) but not consumable byte for byte: frozen modules (doctor-link, rehearsal, sheet-format) import ./config.js, and page scripts import ../api/latest/. Asked for config injection and a single site-level API map; then review and Semgrep",
       "who": "cl-1.health.template, on Dinis's word",
-      "since": "2026-12-14T00:29Z"
+      "since": "2026-12-14T00:42Z"
     },
     {
       "what": "stay signed in (config.staySignedIn, template 75fd07e) on this site or not; if yes, the privacy page says the sign-in is kept sealed in the tab for up to an hour and End session does not withdraw it at Google until it expires",
@@ -55,6 +55,6 @@
       "since": "2026-12-14T00:32Z"
     }
   ],
-  "updated": "2026-12-14T00:32Z",
+  "updated": "2026-12-14T00:42Z",
   "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

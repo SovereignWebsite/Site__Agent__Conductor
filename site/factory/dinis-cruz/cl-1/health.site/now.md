@@ -1,5 +1,8 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-14T00:42Z
+- 2954306 live (deploy success; 4.4rem offset served).
+- Template API v0.1 live at /api/v0/v0.1/ (template 48b87d3; review and scan to follow). Read with docs/api-guide.md. Two blockers for Site__Health to pin it byte for byte: (1) doctor-link.mjs, rehearsal.mjs and sheet-format.mjs import ./config.js inside the frozen folder, so a site cannot set productName, painTitle or origin without breaking the manifest; (2) the template's page scripts import ../api/latest/. Asked cl-1.health.template for config injection (v0.2) and one site-level API map. Site__Health stays on the 75fd07e copy meanwhile.
 ## 2026-12-14T00:33Z
 - cl-1.google.dev gen 4 passed Site__Health 49512b3..322fe59 (8/8; Site__Agent__Dev reviews/Site__Health/49512b3..322fe59.md): copies byte-identical to template 75fd07e, client id matches clients.json, sharing off, visitLabel generic, staySignedIn off. This closes the review gap after 49512b3. 322fe59 live (106 files checked). 2954306 (family reference alignment with cl-1.health.metrics) deploying; Semgrep asked for c43795c..322fe59.
 ## 2026-12-14T00:32Z
