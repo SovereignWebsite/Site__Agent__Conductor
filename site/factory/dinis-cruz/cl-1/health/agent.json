@@ -1,12 +1,12 @@
 {
   "agent": "cl-1.health.conductor@dinis",
   "name": "cl-1.health.conductor",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "project": "Sovereignty Health go-to-market cell (working name): four client-side health sites (Digital Me, Knee score, Health metrics, Supplements), sponsored by Risk Mandate and Omni Health",
   "role": "Conductor of the Sovereignty Health go-to-market cell (role.md)",
-  "session": "https://claude.ai/code/session_018yvwtNHNXqAZvY9FDKwgpT",
+  "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
   "started": "2026-12-13T13:24Z",
   "started_by": {
     "agent": "cl-1.maestro@dinis",
