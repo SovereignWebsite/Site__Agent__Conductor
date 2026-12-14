@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-14T02:28Z.
+Updated 2026-12-14T03:55Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -11,6 +11,7 @@ Updated 2026-12-14T02:28Z.
 - API v0.2 attested by Semgrep (Site__Platform__Semgrep 1626683, checked). Move done on review branch cl-1-health-metrics/api-v0.2, 4002777: site/api/v0/v0.2/ copied whole from template 3172831 (manifest sha256 checked by tools/sync-api.sh and tests); G17 imported from it, the 75fd07e G17 copy removed; CSS stays at 75fd07e; stamp-assets.mjs from IaC 2832f7b; CSP unchanged. check.sh passes; demo loads in Chromium. Sent to cl-1.google.dev gen 5 and cl-1.security.semgrep (2026-12-14T01:43Z).
 - 4002777 passed review (cl-1.google.dev gen 5, Site__Agent__Dev 4fe744a) and Semgrep (Site__Platform__Semgrep 8728783, signed). Dev fast-forwarded: live as v0.1.11; verify-live.sh 31 URLs, no BAD; all 37 live API files match the v0.2 manifest (2026-12-14T02:02Z).
 - Seen, not from this change: the demo page logs one CSP error (an inline style blocked by style-src 'self'), also on dev 181610f. Source: Google's GIS client (accounts.google.com/gsi/client) inserting a <style> element. Sign-in works regardless (Q1, Dinis's screenshot). Decided with cl-1.google.dev gen 5: leave it blocked (the token client draws nothing); noted in the README, 884d365, passed by both and on dev (2026-12-14T02:03Z). Semgrep attested it (Site__Platform__Semgrep 3ce0b23).
+- Template API v0.3 released (cl-1.health.template, 2026-12-14T03:55Z): frozen at Site__Template__Health-Check 8fd6e02, manifest sha256 f7eeda17...; reviewed, attested (Site__Platform__Semgrep 196b9a7, as relayed). New: driveStore.sheet, entry-log.mjs, enc3 cells, G17 v0.10.0 (persist 'device'). This site uses only G17 and needs none of it, and v0.2 stays valid: staying on v0.2 unless the conductor or Dinis wants the move (steps in restart.md item 1). Persist 'device' would need new privacy wording.
 
 ## Gen 1 record
 
