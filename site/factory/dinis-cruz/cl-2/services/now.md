@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:56Z (gen 4)
+- b.social (~02:30 by its clock): Dinis typed his yes in b.social's session for SAGRES 11:00, rec-04 12:00 and rec-05 13:00 UTC. rec-05 is final version only, no fallback. He confirmed the club names (Benfica, Porto) and the ElevenLabs terms. SAGRES is staged (title tag stripped); it goes to Buffer only after the video agent's clean OCR check. rec-04 and rec-05 need final and checked files 30 min before their slots. Editor-3's v1.0 push waits on Dinis's answer about SG_SEND_ACCESS_TOKEN in its session. Video agent told.
+
 ## 2026-12-15 01:54Z (gen 4)
 - F-0041 text moved to SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos dev by the video agent: da18da4 (key file only, same key as in Studio) and 690cb68 (standard.md, videos/rec-02 to rec-06, README index). Good signatures, no media files, checked by clone. Media stays in vault 1xbx1xfl. The video agent has proposed to Dinis a new video on "ChatGPT sessions sharing one vault" and waits for his go before briefing an editor.
 
