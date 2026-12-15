@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 15:34 UTC: unlock caching; CRM ideas brief
+
+- Dinis, typed in this session ~15:29 UTC, verbatim: "yes but this can't be every time I reload the page ... we need to have some caching here (the best place to put it is on local storage using a per-device PKI key, where we use web crypto to create the keys, and the private key is never exposed)". iOS 0009 (Secure Enclave wrap key, one unlock per session, 5 min background / 8 h) by crm.ios gen 2; web check by llm-dev gen 11.
+- CRM ideas brief for the ChatGPT team's onboarding: 2026-12-15__crm-ideas-brief.md (sub-agent pass, every idea cited).
+
 ## 15 Dec 2026, 14:30 UTC: build 50 installed and running on Dinis's Mac
 
 - Dinis's screenshots (this session): TestFlight "What to Test" for 0.1.158 (50), then the app open on macOS: sidebar Decisions, Follow-ups, Inbox, People, Organisations, Introductions, Drafts, Import, Cards and keys, Agents, Workflows, Vault apps, About; Decisions shows "A CRM vault" with a Vault key field (Paste, Open) and "Try a made-up decision" (demo data). Real vault opening waits on 0005 to 0007 (his call 14:27).
