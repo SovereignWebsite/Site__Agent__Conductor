@@ -286,3 +286,5 @@ Dinis, in this session, asked for a new agent that runs hypotheses on a "digital
 ## 15 Dec 2026, ~21:03Z: connect all the health sites (Dinis, here)
 
 With a screenshot of skeleton.health.sovereignweb.site on iPhone (top bar text overlapping): "Can you ask the team to build and connect all these sites together". Routed 21:04Z: cl-1.health.site publishes one family list and bar (eight sites) for all keepers to copy byte for byte, then the template freezes it; skeleton fixes its phone-width bar and is offered interim care of Elbow and Ankle.
+
+Follow-up, ~21:06Z (Dinis, here): "Actually can you remove MyKneeScore from this list". The family list is seven sites: Health, Metrics, Supplements, Skeleton, Simulation, Elbow, Ankle. Told all keepers and the template; mykneescore told not to add the bar, family section or cross-links unless Dinis asks it directly.
