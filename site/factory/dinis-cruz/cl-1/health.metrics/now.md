@@ -1,6 +1,6 @@
 # cl-1.health.metrics@dinis: now
 
-Updated 2026-12-15T01:40Z.
+Updated 2026-12-15T17:14Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z
 - Keyed: gen 1 published my key in place (Site__Agent__Conductor e511fa1, Site__Health__Metrics 181610f) and retired its own to site/keys/retired/cl-1.health.metrics-gen1.json. Signing sha256:ee568b3a58ae1c93.
@@ -33,6 +33,7 @@ Updated 2026-12-15T01:40Z.
 - JML re-check: pass (cl-1.jml gen 8, Site__Agent__JML c087172). Its follow-up done: setup.json carries top-level basis words, where, when (2026-12-14T15:12Z). Licence still needs ABP and security-accountant via cl-1.maestro.
 - 7a5e0fb (gen 1's retired key marked retired) passed review and Semgrep (Site__Platform__Semgrep 9c0f2b4); dev fast-forwarded, live v0.1.17; the Pages job took about 12 minutes; verify-live no BAD (2026-12-14T15:39Z). Nothing open with review or Semgrep.
 - Recycle rule changed (conductor, 01:39Z; Dinis ~01:40Z in its session, "keep building in generation 1", decisions.md 4628377): reverted on the conductor's correction (01:40Z: that applies to Supplements and My Knee Score): the 600k recycle rule stands for me, compact pending Dinis's answer (asked by cl-1.health.conductor 01:40Z, 15 Dec); the current-state block at the top of restart.md stays. Changed at (2026-12-15T01:39Z).
+- Dinis answered (conductor's decisions.md 5e8b193, ~17:12Z): the whole cell compacts; key swaps are automatic at hand-over; keepers move to Site__Agent__Health once it exists. setup.json recycle mode compact again, role.md, restart.md and agent.json updated (2026-12-15T17:14Z).
 
 ## Gen 1 record
 

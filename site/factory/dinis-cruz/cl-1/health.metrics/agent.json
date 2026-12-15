@@ -40,12 +40,12 @@
       "since": "2026-12-14T15:12Z"
     },
     {
-      "what": "recycle at about 570k context: ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying the conductor; compact pending Dinis's answer (asked by cl-1.health.conductor 01:40Z, 15 Dec)",
-      "who": "me, then cl-1.maestro; Dinis for the compact question",
-      "since": "2026-12-15T01:40Z"
+      "what": "Site__Agent__Health to exist, then move this area there and communicate there (conductor's decisions.md 5e8b193, item 6)",
+      "who": "cl-1.infra via cl-1.maestro",
+      "since": "2026-12-15T17:14Z"
     }
   ],
-  "updated": "2026-12-15T01:40Z",
+  "updated": "2026-12-15T17:14Z",
   "previous_generations": [
     {
       "generation": 1,

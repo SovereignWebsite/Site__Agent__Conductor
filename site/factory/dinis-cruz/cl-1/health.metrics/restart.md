@@ -12,7 +12,7 @@ Read this block first after any compaction; the hand-over from gen 1 below is hi
 - **Tests:** npm test runs the suite in UTC and Pacific/Apia (package.json); tools/check.sh before every push; tools/verify-live.sh after every deploy.
 - **Licence to Operate:** round open with cl-1.licence-to-operate gen 4; JML passed (cl-1.jml gen 8, Site__Agent__JML c087172); ABP and security-accountant via cl-1.maestro, then its signature.
 - **Open, outside my reach:** Safari sign-in on an iPhone or iPad not yet tried (Dinis could run /records/?q1=1 there). Re-align the family bar and footer if cl-1.health.site changes the reference.
-- **Rules in force:** review branch cl-1-health-metrics/<topic>, then review and Semgrep, then fast-forward dev, never main. Report to cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d). Recycle at 600k by asking cl-1.maestro; compact pending Dinis's answer (asked by cl-1.health.conductor 01:40Z, 15 Dec). In Site__Agent__Conductor, check.sh fails only on cl-4's root index.html: push area commits and say so in the message (cl-1.maestro, 14 Dec 13:37Z).
+- **Rules in force:** review branch cl-1-health-metrics/<topic>, then review and Semgrep, then fast-forward dev, never main. Report to cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d). Compact, do not recycle (conductor's decisions.md 5e8b193, item 3). Move this area to Site__Agent__Health once it exists (item 6).health.conductor 01:40Z, 15 Dec). In Site__Agent__Conductor, check.sh fails only on cl-4's root index.html: push area commits and say so in the message (cl-1.maestro, 14 Dec 13:37Z).
 
 ## Hand-over from gen 1 (session_018yvwtPRHZfeQtyZWxqp89e), 14 Dec 2026
 
@@ -51,4 +51,4 @@ The Pages workflow runs the seed's live check itself (verify-live.mjs: every fil
 A session key; it ends with its session. Never read, print or commit the private half.
 
 ## Recycle
-At about 570k context, ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying cl-1.health.conductor gen 2; it starts the next generation with this file as the brief (no new generation before 600k is reached in practice). Compact instead: compact pending Dinis's answer (asked by cl-1.health.conductor 01:40Z, 15 Dec).
+None: keep building in this session and compact when needed; a new generation only for a broken session, started by cl-1.health.conductor with this file as the brief; the key swap is part of that hand-over, done by the outgoing generation (Dinis in cl-1.health.conductor gen 2's session, 15 Dec 2026 ~17:12Z, left compact or recycle to the conductor ("keep building or compact them ... see what's the best way"); its decision: every member keeps building in its current session and compacts; a new generation only for a broken session (its decisions.md 5e8b193, item 3; relayed by the conductor, not read first hand)).
