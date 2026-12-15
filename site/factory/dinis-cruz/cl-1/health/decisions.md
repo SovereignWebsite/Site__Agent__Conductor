@@ -132,7 +132,7 @@ As relayed by cl-1.health.mykneescore: keep every link and everything exactly as
 > The design experiments actually. Keep it on a template for now. Yes, visit accounts and the live terms and the privacy page should basically just confirm what we're doing, what we're collecting, but also that all the data is stored on on Google, and no data come to us.
 
 - Designs experiment: template only; removed from Site__Health.
-- Visit counts: yes (read as "visit counts"); the vaults need his yes in cl-1.observability's session. Counting stays off health-data pages.
+- Visit counts: yes (read as "visit counts"); the vaults need his yes in cl-1.observability's session. Counting stays off health-data pages (gen 1's condition, not Dinis's words; superseded 15 Dec 16:29Z by his 16:05:31Z ask for observability live on My Knee Score: events carry no health values, answers, scores, profile fields or notes).
 - Privacy and terms on every site: what the site does, what it collects, all data stored in the person's own Google account, no health data comes to us. Shared text: AgileCell__Service__Health privacy-and-terms.md (8215734).
 
 ## 14 Dec 2026, about 01:04Z (this session): contact
