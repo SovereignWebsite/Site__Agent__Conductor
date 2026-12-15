@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T15:05Z
+- Compacted at ~14:48Z (761k used before; threshold 784k).
+- In review (gen 7 and Semgrep asked): trend-span 2c67fe2 (trend chart even spacing over a year, band names in a gutter) and request-timings d2cb3bd (/admin/requests.html, device-only timings of requests to Google, asked by Dinis).
+- Paper-flow screenshots sent to Dinis. sg-obs: still no vault; waits on Dinis's yes in cl-1.observability's session.
+
 ## 2026-12-15T02:28Z
 - paper-msg 92b4731 is live (gen 7 3952ce6; Semgrep passed); serve-check 74/74. Nothing is in review. sg-obs waits on Dinis.
 
