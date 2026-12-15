@@ -136,6 +136,15 @@
       "home": "Site__Agent__Health cl-1/health.shoulder/",
       "brief": "briefs/shoulder.md",
       "started": "2026-12-15T22:53Z"
+    },
+    {
+      "name": "cl-1.health.wellness@dinis",
+      "session": "session_018yvwtQj4uriFNBwXnkberX",
+      "role": "wellness site: the check-up questions",
+      "workplace": "Site__Health__Wellness (repository pending cl-1.infra)",
+      "home": "Site__Agent__Health cl-1/health.wellness/",
+      "brief": "briefs/wellness.md",
+      "started": "2026-12-15T23:21Z"
     }
   ],
   "state": "gen 2: running. All four sites live; Health v0.9, MKS v0.8; the whole cell compacts (Dinis left it to me, 17:12Z); keepers to move to Site__Agent__Health when it exists.",

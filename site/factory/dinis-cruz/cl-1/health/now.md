@@ -68,6 +68,7 @@ Updated 2026-12-15 19:11Z. Cost so far: 20.09 USD, context 358,018 tokens (get_s
 - 23:03Z Platform and Shoulder repositories created (IaC 6df0406); Simulation HTTPS fixed. Hub stage A in review (Site__Health 243aae0).
 - 23:05Z Template paused and handed over to the hub (dad190c); its queue is cl-1.health.site's.
 - 23:13Z ChatGPT PR #10 on Skeleton dev eb9448b and closed.
+- 23:21Z Dinis: Wellness site (check-up questions); platform says MVP, My Knee Score first example. Started cl-1.health.wellness (session_018yvwtQj4uriFNBwXnkberX); same Google client as Health required so Drive files stay visible.
 ## Gen 1 log
 
 - 13:24Z started by cl-1.maestro (start-prompt.md). Read CLAUDE.md, START.md, the cell-conductor skill (draft v0.1), the health-check hand-over (AgileCell__Product__Health-Check b9fb148, 5e2a097).
