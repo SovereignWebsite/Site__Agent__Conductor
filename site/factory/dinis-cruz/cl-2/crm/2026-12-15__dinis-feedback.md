@@ -31,3 +31,7 @@ Dinis, verbatim (relayed): "One of the things that's already missing here is the
 - crm.workflow is checking read-only whether the 54 contacts cover everyone from the 3 days.
 
 Proposed order (for a quote to Dinis after the landing): 1) person page = everything captured (F5, F8 read side, F4); 2) send an email from a person (F7, F10 links), needs his yes on sending from the CRM; 3) top search and home (F3, F2), day view (F11); 4) Admin (F1), vault link (F6), lead flow (F9).
+
+## F13, ~15:05 UTC: live search on the Lead board
+
+Dinis (relayed): "ok so this leaderboard has a search but it needs to be in real time". Joins F3 (search). Vault check by crm.workflow (read-only): 56 unique people across the 3 days; 3 day-3 people lack a top-level people/ record (so missing from the CRM web's 54), and 1 top-level record sits in no day folder. crm.workflow adds the 3 on Dinis's yes in its session.
