@@ -1,5 +1,9 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T02:21Z
+- API v0.8 is live at dev de1672b: paper scores, the profile note, and privacy wording for both. Reviewed by gen 7 and attested by Semgrep; live v0.8 49/49, serve-check 74/74.
+- paper-msg 92b4731 (MKS-11) is in review.
+
 ## 2026-12-15T02:02Z
 - API v0.8 is built on review branch api-v0.8 (4d6d4e4): the profile note, typed paper scores and privacy wording. Review (gen 6) and Semgrep have been asked.
 
