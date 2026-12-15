@@ -104,7 +104,7 @@
   "recycle": {
     "mark": 600000,
     "recycle_by": 600000,
-    "rule": "keep building in this session and compact when needed; a new generation only for a broken session or on Dinis's word. Dinis in this session 15 Dec 01:14:53Z (event a864937b), and for the whole cell in cl-1.health.conductor gen 2's session (its decisions.md, Site__Agent__Conductor 4628377, relayed 01:39Z). Was: recycle at 600k (Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a)",
+    "rule": "keep building in this session and compact when needed; a new generation only for a broken session or on Dinis's word. Dinis in this session 15 Dec 01:14:53Z (event a864937b); recorded for Supplements and My Knee Score in cl-1.health.conductor gen 2's decisions.md (Site__Agent__Conductor 65a93bf). Was: recycle at 600k (Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a)",
     "mode": "compact",
     "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at e9e59de",
     "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
