@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 14:25 UTC: Dinis in this session: T1 approved, land the 60 patches, iOS app out, everything on cl-2
+
+- Dinis Cruz, typed in this session (~14:24 UTC 15 Dec): "So the first thing I need to examine to make sure that we have end-to-end solution in the CRM where I can start to follow up and start to get the research happening. So let me jump into the Black Hat CRM and then work there. And then if you keep an eye on it, we start to bring it over. And also, can you... Okay, so approach the trust fix. Yes, I approve that trust fix, so you can push those 60 patches, and then also see if you can start to push the iOS app out there, because I want to start using it on my thing. And by the way, let's keep everything now on this CL2 for now."
+- Read as: T1 revert dbc8792 approved; land R38 plus R39 (60 patches) on Site__Tool__CRM; get the iOS app onto his device; all CRM work on cl-2. He works in the Black Hat CRM (blackhat-eu gen 4); I watch.
+
 ## 10 Dec 2026, 14:47 UTC: map step started (stop lifted for it alone)
 
 - Stop since 16:43 UTC 9 Dec (Dinis via b.maestro). Dinis, b.maestro's session ~14:46 UTC 10 Dec (b.maestro's correction of its first 14:24), relayed verbatim: "Oh yes, of course. To day 1 and day 3, should write to the Black Hat Vault too, of course. So actually, yes, lift a little bit, but I want to move this to another account. I'll give these instructions. Yes, map first and then fill later. And yes, and do some work here. And we're going to build the app on a different account. So actually, yeah, don't worry about the CRM app here. Just make sure that whatever's here is committed."
