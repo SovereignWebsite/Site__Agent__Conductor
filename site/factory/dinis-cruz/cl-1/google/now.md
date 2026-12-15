@@ -23,6 +23,8 @@ Cost: no paid tools used; no sessions started; one Claude session (this one) on 
 - Wake 05:10Z: context 556k; quiet.
 - Wake 06:10Z: context 561k; quiet.
 - Wake 07:10Z: context 566k; quiet; watcher re-armed.
+- 07:38Z: container restarted; clones, scratchpad and signing key intact; watcher re-armed.
+- Wake 08:10Z: context 607k; quiet. No recycle (compact-only rule); auto compaction at ~784k.
 
 ## 2026-12-14T00:12Z
 - Wake 00:10Z: context 349k; no open PRs in the Google platform repositories.
