@@ -91,6 +91,15 @@
       "home": "Site__Agent__Health site/factory/dinis-cruz/cl-1/health.skeleton/",
       "started": "2026-12-15T19:03Z by me, on Dinis ~19:02Z (this session): \"Yes, start those sessions, the C1 health skeleton\"",
       "brief": "briefs/skeleton.md"
+    },
+    {
+      "name": "cl-1.health.simulation@dinis",
+      "session": "session_018yvwtLfC9K3Ht8zFUAApiQ",
+      "role": "what-if simulations on a digital body",
+      "workplace": "Site__Health__Simulation (being created by cl-1.infra)",
+      "home": "Site__Agent__Health cl-1/health.simulation/",
+      "brief": "briefs/simulation.md",
+      "started": "2026-12-15T19:13Z"
     }
   ],
   "state": "gen 2: running. All four sites live; Health v0.9, MKS v0.8; the whole cell compacts (Dinis left it to me, 17:12Z); keepers to move to Site__Agent__Health when it exists.",
