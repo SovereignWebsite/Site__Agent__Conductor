@@ -44,3 +44,7 @@ Dinis (relayed): "ok so this leaderboard has a search but it needs to be in real
 ## Decision, ~15:24 UTC: only Dinis sends email
 
 Dinis, in crm.workflow's session (relayed verbatim): "yes, send the test email to me (but I will send this manually, for now only me sends emails, and at most the CRM creates  drafts)". So E3 (a) sending from the CRM is off; the CRM and agents at most create Gmail drafts, Dinis sends. E1 and E2 stand. E3 (b) (inbox read in the CRM) still open. Test: one Gmail draft to his own address, created by crm.workflow, not sent.
+
+## F14, ~15:28 UTC: use the CRM to manage the CRM
+
+Dinis (relayed by crm.workflow, verbatim): "so can we use the CRM to manage this CRM? for example we could use a vault that we both have access where you capture all question , actions, bugs and issues that I have put here, and you capture the answers ( should then be able to see these on the site)". Plan: a new feedback vault made by crm.workflow on Dinis's yes in its session, keys sealed to Dinis, the conductor and b.maestro, seeded from this file (one record per item, status, answer); shown on the site as a later llm-dev item. Also: crm.workflow's lane R1 confirmed by Dinis ~15:28 ("yes, that lane is right").
