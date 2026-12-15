@@ -13,6 +13,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 15:53 UTC: Dinis: protect the crm-vault-key
+
+- Dinis, typed in this session: "yes, protect the crm-vault-key". Covered by iOS 0009 (Secure Enclave wrap, one unlock per session; crm.security PASS), in vault 1geidrz3 57c8638d5097 for cl-1.ios.crm.
+
 ## 15 Dec 2026, 15:46 UTC: T1 closed; landing done; W1 with infra
 
 - infra landed T1 plus the 60 plus fixups on Site__Tool__CRM dev (3d2c60c..28c73af) on Dinis's yes in its session (15:20). crm.security gen 5: T1 CLOSED (dev TRUSTED list and live /app/trusted.js hold the three keepers only, no blackhat-eu key). Pages still failed on /workshop/ axe: W1 (Site__Agent__LLM 080bd8f) PASS by me and crm.security, with infra for Dinis's yes.
