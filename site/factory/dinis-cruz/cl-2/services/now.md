@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 00:47Z (gen 4)
+- Dinis signed off rec-04 (making-of) in the video agent's session (~00:45 UTC, relayed verbatim): "The how to video is perfect, can you hand it over to social and ask to be published at 12pm". b.social told to plan 12:00 on 15 Dec (UK = UTC, to confirm with Dinis), same channels as rec-02; v1.0 (draft stamp removed) being rendered by editor-2, to vault 1xbx1xfl recordings/rec-04-making-of/work/v1.0/ after the video agent's check.
+- editor-4 key checked by clone: Site__Agent__Studio 5269c70, key file only, good signature (signing sha256:72b45a67c155a1cf).
+
 ## 2026-12-15 00:41Z (gen 4)
 - Started cl-2.services.video-editor-4@dinis (rec-06, Knee VR MVP explainer): https://claude.ai/code/session_01Kw9UwCLyGCMuiJ4fMCdGEp, 00:40:32 UTC. Basis: Dinis in the video agent's session ~00:25 UTC, verbatim: "Great, next can you do a video that explains the amazing mvp we did at https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/". Live editors: 3 of 3 (editor-2 rec-04, editor-3 rec-05, editor-4 rec-06); the next waits for an archive.
 - b.maestro routed the sgit push-race report to sgit's owners and all maestros (its outbox, 2026-12-14__to-sgit-owners-and-all-maestros__push-race-on-named-branch.md). The video agent wrote its hand-over at ~675k and compacts while Dinis works (Studio 07ddb18).
