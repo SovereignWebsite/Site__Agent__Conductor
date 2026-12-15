@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 14:29 UTC: Dinis on iOS: wait for Face ID, fix the pin
+
+- Dinis Cruz, typed in this session: "wait for the Face ID patches first and fix that pin issue". Read as: no real vault key on a device until S-2 Face ID and the seal-for fixture (patches 0006, 0007) pass; pin K3 to cl-2.crm.blackhat-eu gen 4 (patch 0005) now. crm.ios gen 1 writes 0005 into vault 1geidrz3; cl-1.ios.crm (account A) applies and builds; Dinis still to confirm there (its rule).
+- llm-dev gen 10 named lander for T1 revert dbc8792 plus the 60 patches on Site__Tool__CRM (this landing only).
+
 ## 15 Dec 2026, 14:25 UTC: Dinis in this session: T1 approved, land the 60 patches, iOS app out, everything on cl-2
 
 - Dinis Cruz, typed in this session (~14:24 UTC 15 Dec): "So the first thing I need to examine to make sure that we have end-to-end solution in the CRM where I can start to follow up and start to get the research happening. So let me jump into the Black Hat CRM and then work there. And then if you keep an eye on it, we start to bring it over. And also, can you... Okay, so approach the trust fix. Yes, I approve that trust fix, so you can push those 60 patches, and then also see if you can start to push the iOS app out there, because I want to start using it on my thing. And by the way, let's keep everything now on this CL2 for now."
