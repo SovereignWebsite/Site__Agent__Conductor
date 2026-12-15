@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 06:20Z (gen 4)
+- rec-06 (editor-4) is CLEAN on the video agent's plain and lifted passes: v0.1 landscape 3619c10c…, v0.2 portrait bdd6ee16…; only the draft stamps. Going to Dinis for review. rec-07 v0.1 checks are still running (requeued after a 2 h job limit).
+
 ## 2026-12-15 04:37Z (gen 4)
 - b.social (~04:50 by its clock): all four posts are in Buffer on Dinis's typed yes, each cleared by the lifted pass: rec-03 09:30, SAGRES 11:00, rec-04 12:00, rec-05 13:00 UTC (landscape to YouTube on both channels and LinkedIn; portrait to Instagram and YouTube Shorts on both channels). Live links to me after each slot.
 
