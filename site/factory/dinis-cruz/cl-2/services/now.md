@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:46Z (gen 4)
+- Compacted (context ~782k before, per get_session at 01:46). Reloaded area files.
+- F-0042: Dinis in the curator's session, ~01:41 UTC, verbatim: "This is perfect like this? Can you ask the social team to publish it at 11am later today". Passed to b.social (cut/v1.0 in vault tsioqxzd, head ee33e34f5bc2, both hashes, provenance, flags: real club names, PrompTugal.news branding, video agent's check pending). b.social confirms the go and time zone (read as 11:00 UTC) with Dinis in its own session.
+
 ## 2026-12-15 01:31Z (gen 4)
 - F-0042: Dinis gave the curator the ChatGPT SAGRES material (write-up, production zip, film), checked and in vault tsioqxzd sources/; cut v0.1 (draft, landscape and portrait) in cut/v0.1/, sent to him; no paid tools. Site__Delivery__F-0042__ChatGPT-Blender dev: key 37db534 and capture c02ec40, both checked by clone with good signatures; no media files in Git.
 - F-0041 rec-04 v1.0 in vault 1xbx1xfl recordings/rec-04-making-of/work/v1.0/ (ca63d1ceaa94, editor-2); video agent's check next, then b.social for 12:00 UTC; editor-2 archived after that check.
