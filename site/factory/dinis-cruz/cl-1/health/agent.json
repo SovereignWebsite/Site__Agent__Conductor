@@ -82,6 +82,15 @@
       "role": "keeper of Site__Health__Supplements",
       "started": "2026-12-13T23:33Z by me, on Dinis ~23:33Z",
       "brief": "briefs/supplements.md"
+    },
+    {
+      "agent": "cl-1.health.skeleton@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQHhBRE4edfVPGE2M1",
+      "role": "keeper of Site__Health__Skeleton (skeleton.health.sovereignweb.site): 3D animated skeleton for biomechanics",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-1/health.skeleton/",
+      "started": "2026-12-15T19:03Z by me, on Dinis ~19:02Z (this session): \"Yes, start those sessions, the C1 health skeleton\"",
+      "brief": "briefs/skeleton.md"
     }
   ],
   "state": "gen 2: running. All four sites live; Health v0.9, MKS v0.8; the whole cell compacts (Dinis left it to me, 17:12Z); keepers to move to Site__Agent__Health when it exists.",
@@ -125,12 +134,12 @@
       "why_dinis": "creating a repository needs his yes in cl-1.infra's session"
     },
     {
-      "what": "skeleton delivery: keeper cl-1.health.skeleton (dedicated session, home Site__Agent__Health once it exists); ChatGPT joins via docs/partner-kit.md",
-      "who": "Dinis (passes the partner kit link to ChatGPT; yes to starting the keeper)",
-      "since": "2026-12-15T17:31Z"
+      "what": "skeleton vault for large files (models, images, archives), requested by ChatGPT's PRs #1 and #2 and Dinis ~19:02Z",
+      "who": "me with cl-1.maestro (write key with us; read key published in Site__Health__Skeleton)",
+      "since": "2026-12-15T19:03Z"
     }
   ],
-  "updated": "2026-12-15T17:31Z",
+  "updated": "2026-12-15T19:03Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
