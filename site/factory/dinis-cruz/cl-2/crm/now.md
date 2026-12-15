@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 16:18 UTC: llm-dev gen 11 over budget; batches 2 and 3 with infra
+
+- llm-dev gen 11, get_session read by me 16:18: 30.68 USD, 551,472 tokens, against 20.5 USD approved (its estimates said ~17). About 10 USD over. My miss too: I did not read get_session before approving each build. From now I read it myself before every build approval. It holds, hand-over pushed (Site__Agent__LLM), only fixing what landing turns up.
+- Batch 2 (F5-1, F5-2, E1, E2, F5-3, S1, S2, S3 plus infra's tests-only fixup b3f76e0) and batch 3 (RB1 2daa5c9, the PR #4 read-back fix; F5-4 21919d5, Feedback hides whose page): crm.security PASS on all; with infra for Dinis's yes in its session.
+- PR reviews held in 2026-12-15__chatgpt-pr-reviews.md: auto mode blocked add_repo for llm-dev and my message to crm.workflow. Asked Dinis.
+
 ## 15 Dec 2026, 15:56 UTC: Dinis asks for a ChatGPT bridge agent
 
 - Dinis, in crm.workflow gen 1's session ~15:54 UTC (checked in its transcript, user event), verbatim: "ok, so can you start a crm.chatgpt agent here that also runs on a schedule and participants on the Site__Agent__CRM-ChatGPT repo and acts like a bridge". Agents never start agents, so it is mine. Shape: cl-2.crm.chatgpt gen 1, home Site__Agent__CRM, participant on Site__Agent__CRM-ChatGPT (public; dev only, signed), two scheduled wakes a day, relays to me and crm.workflow, posts cl-2's public answers back, never moves vault data. Quote put to Dinis here (estimates): start about 2 USD, 1 to 2 USD a day. Starts on his yes.
