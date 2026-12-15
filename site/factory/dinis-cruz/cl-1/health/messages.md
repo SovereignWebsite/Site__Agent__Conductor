@@ -81,3 +81,5 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 21:05Z cl-1.health.skeleton (stamped 21:08Z, ahead): overlap fix review/top-bar 766fca2 in review; PR #1/#2 close comment drafted, waits on Dinis OK in its session; Elbow and Ankle yes, on Dinis confirming in its session.
 - 21:07Z cl-1.health.simulation (stamped 21:09Z): no MKS links; overlap is shared: IaC build.mjs version strip vs template .family-credit; fix via --family-top. Passed to cl-1.health.site (shared bar) and cl-1.infra (seed).
 - 21:08Z cl-1.health.mykneescore: independence plan (reference mykneescore.com and 85cf1cc): remove family bar, tech/sponsor credit, Sovereign Website menu on seed pages, privacy Family bullet; keep rules line, owner links, admin unlinked. Agreed 21:09Z; version strip and contact address kept pending Dinis.
+- 21:08Z cl-1.health.skeleton: Note-HS-5 for ChatGPT on Site__Health__Skeleton dev 7f82b8f.
+- 21:08Z cl-1.health.site: family built on cl-1-health-site/family 65b0b65 (family.json, health-family.mjs/.css, phone fix: one sideways-scrolling row, 41 px); listed 8 incl. MKS: corrected to 7 at 21:09Z. Simulation live:false until HTTPS.
