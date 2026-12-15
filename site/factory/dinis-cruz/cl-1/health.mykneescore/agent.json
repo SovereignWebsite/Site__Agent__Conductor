@@ -31,7 +31,7 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1 (keeps building): dev de1672b live on API v0.8 (paper scores, profile note); paper-msg in review",
+  "state": "gen 1 (keeps building): dev 92b4731 live on API v0.8; nothing in review; sg-obs waits on Dinis",
   "waiting_on": [
     {
       "what": "Dinis's yes in cl-1.observability's session for sg-obs (separate private vault, append lane, country from time zone)",
@@ -39,5 +39,5 @@
       "since": "2026-12-14T15:01Z"
     }
   ],
-  "updated": "2026-12-15T02:21Z"
+  "updated": "2026-12-15T02:28Z"
 }

@@ -1,5 +1,8 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T02:28Z
+- paper-msg 92b4731 is live (gen 7 3952ce6; Semgrep passed); serve-check 74/74. Nothing is in review. sg-obs waits on Dinis.
+
 ## 2026-12-15T02:21Z
 - API v0.8 is live at dev de1672b: paper scores, the profile note, and privacy wording for both. Reviewed by gen 7 and attested by Semgrep; live v0.8 49/49, serve-check 74/74.
 - paper-msg 92b4731 (MKS-11) is in review.
