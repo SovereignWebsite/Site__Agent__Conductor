@@ -33,3 +33,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 02:26 to 02:29Z template: API v0.9 frozen (329ab10, Semgrep freeze 159db13): one 0 to 10 rating per body area (bands). Health building it (6bf7662, in review with gen 7 and Semgrep); MKS stays on v0.8 (92b4731). Asked the template to document the chest's 7 to 10 range.
 - 02:48Z Health live on template v0.9 at 6bf7662 (gen 7 pass, Semgrep 0d1e675, 115 URLs whole, family profile verified live, bands shown).
 - 15:19Z cl-1.maestro: Dinis told cl-1.health.template (~15:17Z) its home is Site__Agent__Health, a role home for the health cell; cl-1.infra asked to create it. Other keepers stay where they are until Dinis says so.
+- 16:06Z mykneescore relays Dinis (16:05:31Z, event c6774e23, read at source): observability to go live, Google Auth and Drive digital twins, synthetic users, debug mode, speed. Routed (decisions.md).

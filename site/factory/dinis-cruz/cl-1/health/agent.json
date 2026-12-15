@@ -115,9 +115,19 @@
       "who": "Dinis, in cl-1.health.template's session",
       "since": "2026-12-15T02:30Z",
       "why_dinis": "needs his yes in that session: https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
+    },
+    {
+      "what": "Google Auth and Drive digital twins (Dinis 16:05:31Z): who holds the Gmail twin; template design sketch",
+      "who": "cl-1.google.gmail (guest question), cl-1.health.template",
+      "since": "2026-12-15T16:08Z"
+    },
+    {
+      "what": "synthetic users (Dinis 16:05:31Z): which earlier work 'Esquito AI' means",
+      "who": "cl-1.maestro",
+      "since": "2026-12-15T16:08Z"
     }
   ],
-  "updated": "2026-12-15T15:18Z",
+  "updated": "2026-12-15T16:08Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

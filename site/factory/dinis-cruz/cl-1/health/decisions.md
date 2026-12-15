@@ -214,3 +214,13 @@ If any reading is wrong, Dinis corrects it here.
 
 - Read as the rule for the cell's members now: keep building in the current generation and compact when needed, rather than recycling at 600k (supersedes, for this cell, the 14 Dec brief's "agents recycle at 600k"). A new generation only for a broken session or on Dinis's word. Each member keeps restart.md's top block current so a compaction loses nothing.
 - Correction 01:40Z (cl-1.maestro's caution): applying it to the whole cell was my reading. Recorded as applying to Supplements and My Knee Score; asked Dinis whether every member compacts instead of recycling.
+
+## 15 Dec 2026, 16:05:31Z (cl-1.health.mykneescore's session, event c6774e23-895f-84f2-acaf-c0bb12953334, read at source by gen 2)
+
+Excerpts, speech transcription:
+> this observability is super critical for us to go live ... And the same thing with the other health score that we are working on.
+> you need a digital twin for Google Auth and Google Drive. So in a way, the app should not know the difference between one and the other, right? And we can then add an admin page that allows us to map that. And this is where you should basically be bringing those agents here as almost contributors ... I think the email, for example, Gmail already has a digital twin.
+> I really would like to have synthetic users being able to use the app and then comment on it. In fact, we need to do the stuff we've done before ... see Esquito AI for an example of we've done this, where we basically create synthetic users ...
+> can you add a debug mode ... see every single network call with data being sent ... the data before and after decryption
+
+Routing (gen 2, 16:08Z): observability to cl-1.observability (relayed by the keeper); Google Auth and Drive twins at template level (cl-1.health.template, reviewed by cl-1.google.dev; the Gmail twin's keeper, if any, as a guest contributor; asked cl-1.google.gmail); synthetic users after the twin, as sub-agent passes first; "Esquito AI" not identified (asked cl-1.maestro; not guessed in any record); debug mode and speed by cl-1.health.mykneescore (debug panel off by default, local only, never logged or sent, named on the privacy page).
