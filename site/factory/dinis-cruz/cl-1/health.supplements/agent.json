@@ -35,6 +35,11 @@
   "state": "gen 1 building again on Dinis's word (15 Dec 01:14Z): the supplements vision (guidance/2026-12-14__dinis__supplements-vision.md). Site live on dev 942ec2d with sign-in open.",
   "waiting_on": [
     {
+      "what": "cl-1.google.dev gen 6 review and cl-1.security.semgrep scan of 942ec2d..98f0c73 (catalogue v1)",
+      "who": "cl-1.google.dev gen 6; cl-1.security.semgrep",
+      "since": "2026-12-15T01:18Z"
+    },
+    {
       "what": "cl-1.jml gen 8 to check SU1 and SU2 fixes; licence round with cl-1.licence-to-operate gen 4",
       "who": "cl-1.jml gen 8; cl-1.licence-to-operate gen 4",
       "since": "2026-12-14T15:12Z"
@@ -45,5 +50,5 @@
       "since": "2026-12-14T01:42Z"
     }
   ],
-  "updated": "2026-12-15T01:15Z"
+  "updated": "2026-12-15T01:18Z"
 }
