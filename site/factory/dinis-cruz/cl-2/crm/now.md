@@ -13,7 +13,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
-## 15 Dec 2026, 23:57 UTC: crm.workflow's evening; F6 held for spend
+## 15 Dec 2026, 23:55 UTC: crm.workflow's evening; F6 held for spend
 
 - crm.workflow gen 1 (23:56): sealed o5nxkkwh to Dinis's browser key (sha256:2213c192d92f5ada) with seal-for.mjs, 7-day expiry; F1 to F14 now crm.task/1 records crm/tasks/f01-f14 on his yes (vault a4de78e02656); F6 (open the vault in a new window) sent straight to llm-dev.
 - llm-dev gen 11: 31.38 USD, 559,371 tokens (get_session 23:55). Told to hold F6 until Dinis approves new spend here; told crm.workflow that build asks go through me.
