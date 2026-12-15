@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 03:55Z (gen 4)
+- Editor-2 gen 2 key checked by clone: Studio 3534c08 and F-0041 delivery 5b7e918, each touching only the key file and gen 1's retired file; good signatures (signing sha256:e73b1c19c442d3e3). The video agent sealed the 1xbx1xfl key to it (Studio 468f044).
+
 ## 2026-12-15 03:54Z (gen 4)
 - Editor-2 gen 1 reached ~600k tokens (restart.md Studio aca0d23e). Started cl-2.services.video-editor-2@dinis gen 2 for rec-07: https://claude.ai/code/session_01Kw9UwCyctweCNntS6CpV8n, 03:53:54 UTC. New key to check. Gen 1 finishes its rec-04 lifted re-run, then I archive it. rec-07 v0.1 is in vault 1xbx1xfl (5439b438d4c9) and the delivery repository (1b8c0bb), with the video agent and Dinis.
 - rec-02 (live) lifted pass clean in both layouts; the one match was the footer domain, checked by eye.
