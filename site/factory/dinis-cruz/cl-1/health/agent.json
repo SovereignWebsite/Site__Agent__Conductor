@@ -118,6 +118,24 @@
       "home": "Site__Agent__Health cl-1/health.ankle/",
       "brief": "briefs/ankle.md",
       "started": "2026-12-15T22:29Z"
+    },
+    {
+      "name": "cl-1.health.platform@dinis",
+      "session": "session_018yvwtPPSgYTJyhMKWrvKSx",
+      "role": "platform site: explains the family, sells templates, agents, set-up",
+      "workplace": "Site__Health__Platform (repository pending cl-1.infra)",
+      "home": "Site__Agent__Health cl-1/health.platform/",
+      "brief": "briefs/platform.md",
+      "started": "2026-12-15T22:53Z"
+    },
+    {
+      "name": "cl-1.health.shoulder@dinis",
+      "session": "session_018yvwtLLbCvDL99a5JpKnpi",
+      "role": "zoomed-in shoulder, a cast character",
+      "workplace": "Site__Health__Shoulder (repository pending cl-1.infra)",
+      "home": "Site__Agent__Health cl-1/health.shoulder/",
+      "brief": "briefs/shoulder.md",
+      "started": "2026-12-15T22:53Z"
     }
   ],
   "state": "gen 2: running. All four sites live; Health v0.9, MKS v0.8; the whole cell compacts (Dinis left it to me, 17:12Z); keepers to move to Site__Agent__Health when it exists.",
