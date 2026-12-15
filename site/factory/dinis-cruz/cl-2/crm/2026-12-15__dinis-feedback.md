@@ -40,3 +40,7 @@ Dinis (relayed): "ok so this leaderboard has a search but it needs to be in real
 
 - (1) Person page done locally: P1 everything captured, P2 pictures on demand, P3 links and People = Contacts (523/523, browser-person with axe). With crm.security gen 5 (P1 keeps person-folder notes text in memory, reversing R38-1). ~4 USD.
 - (2) Email: E1 "Write to them" on the person page (new outbox draft through sign-off, Add to Gmail, he presses Send in Gmail) and E2 every "What changed" line links to its draft or thread (read-only thread page): building, ~5 USD. E3 needs Dinis's yes: (a) the CRM sends through Gmail after his sign-off; (b) the whole inbox in the CRM (read scope); quote 6 to 10 USD after crm.security shapes the rules.
+
+## Decision, ~15:24 UTC: only Dinis sends email
+
+Dinis, in crm.workflow's session (relayed verbatim): "yes, send the test email to me (but I will send this manually, for now only me sends emails, and at most the CRM creates  drafts)". So E3 (a) sending from the CRM is off; the CRM and agents at most create Gmail drafts, Dinis sends. E1 and E2 stand. E3 (b) (inbox read in the CRM) still open. Test: one Gmail draft to his own address, created by crm.workflow, not sent.
