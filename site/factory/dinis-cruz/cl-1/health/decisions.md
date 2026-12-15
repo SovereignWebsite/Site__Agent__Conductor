@@ -207,3 +207,9 @@ Speech transcription; read as answers to my three questions:
 - "I don't need to move the mail. All that stuff is public anyway." read as "I don't need to remove the name": the site owner's name stays in Site__Agent__Conductor's public history (999f2d7); no history rewrite. It stays out of current files (d67029b).
 - "keep manually scrolling to the owner domain" read as "keep the links to the owner's domain": My Knee Score's footer links to the owner's domain stay.
 If any reading is wrong, Dinis corrects it here.
+
+## 15 Dec 2026, ~01:40Z (this session, gen 2)
+
+> keep building in generation 1.
+
+- Read as the rule for the cell's members now: keep building in the current generation and compact when needed, rather than recycling at 600k (supersedes, for this cell, the 14 Dec brief's "agents recycle at 600k"). A new generation only for a broken session or on Dinis's word. Each member keeps restart.md's top block current so a compaction loses nothing.
