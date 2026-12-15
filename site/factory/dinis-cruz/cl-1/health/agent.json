@@ -137,9 +137,14 @@
       "what": "skeleton vault for large files (models, images, archives), requested by ChatGPT's PRs #1 and #2 and Dinis ~19:02Z",
       "who": "me with cl-1.maestro (write key with us; read key published in Site__Health__Skeleton)",
       "since": "2026-12-15T19:03Z"
+    },
+    {
+      "what": "anonymous visitor id in sg-obs (Dinis ~19:05Z), then Health and My Knee Score take the version with privacy wording",
+      "who": "cl-1.observability; then cl-1.health.site, cl-1.health.mykneescore",
+      "since": "2026-12-15T19:05Z"
     }
   ],
-  "updated": "2026-12-15T19:03Z",
+  "updated": "2026-12-15T19:05Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
