@@ -81,8 +81,14 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2: running. All four sites live and taking sign-ins; Health on template v0.9 (6bf7662) from 15 Dec 02:48Z; My Knee Score on v0.8; Metrics on v0.4; Supplements on v0.3 with the catalogue; Supplements and My Knee Score compact (Dinis); cell-wide compaction asked. Agent access off on family sites.",
+  "state": "gen 2: blocked on the template's recycle-or-compact. All four sites live; Health on v0.9; MKS on v0.8; Supplements catalogue live.",
   "waiting_on": [
+    {
+      "what": "cl-1.health.template stopped at 617k (hand-over Site__Template__Health-Check ce06fe1, docs/keeper/cl-1.health.template/restart.md): keep building in its session (compact) or start its gen 2; the Google twin and the template's other work wait on this",
+      "who": "Dinis, in this session",
+      "since": "2026-12-15T16:08Z",
+      "why_dinis": "a recycle needs his yes here (session starts are refused by the permission check); keep-building is his word"
+    },
     {
       "what": "visit counts: yes in cl-1.observability's session; counted pages",
       "who": "Dinis",

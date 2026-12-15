@@ -46,6 +46,7 @@ Updated 2026-12-15 16:08Z. Cost so far: 20.09 USD, context 358,018 tokens (get_s
 - 02:48Z Health live on template v0.9 (6bf7662): one 0 to 10 rating per body area; reviewed and attested.
 - 15:18Z Dinis (template's session, ~15:17Z, via cl-1.maestro): the template's home is a new Site__Agent__Health role home; cl-1.infra creating it. Keepers not moved.
 - 16:07Z Dinis (MKS session, 16:05:31Z): observability live, Google twins, synthetic users, debug mode, speed. Twins to the template (asked cl-1.google.gmail about a Gmail twin); 'Esquito AI' asked of cl-1.maestro; MKS builds debug mode and speed.
+- 16:08Z 🔴 cl-1.health.template stopped at 617k (hand-over ce06fe1); the Google twin waits on Dinis: keep building there or start gen 2.
 
 ## Gen 1 log
 
