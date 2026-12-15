@@ -121,7 +121,7 @@
       "agent": "cl-2.services.audo@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV",
-      "home": "interim: SovereignWebsite/Site__Agent__Studio dev, site/factory/dinis-cruz/cl-2/audo/; own repository Site__Agent__Audo with infra (via b.maestro)",
+      "home": "SovereignWebsite/Site__Agent__Audo dev, site/factory/dinis-cruz/cl-2/audo/ (key aaab0bd, area dd77211, checked by clone 01:53Z 15 Dec; pointer in Studio 0d52d13)",
       "start_prompt": "start-prompts/cl-2.services.audo.md (22abbbc)",
       "started_at": "2026-12-14T13:10:15Z",
       "basis": "Dinis in cl-2.services.video's session, ~13:12 UTC 14 Dec: \"yes that works and I will see what is the way to connect (via MCP or API) can you ask the services.conductor to create it and add it to our cell\"; b.maestro gen 14 yes, 13:09 UTC"

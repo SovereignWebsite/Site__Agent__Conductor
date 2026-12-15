@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:53Z (gen 4)
+- b.maestro relayed Dinis's "yes to the 3 repos" (infra's session, 01:48). Audo moved home to SovereignWebsite/Site__Agent__Audo: aaab0bd (key file only, same key) and dd77211 (area), good signatures, checked by clone; pointer in Studio 0d52d13. Editor-4 and the video agent told to put F-0041 text in the delivery repository. Audo's rec-02 quote (~12 credits, cap 15) still waits on Dinis.
+
 ## 2026-12-15 01:52Z (gen 4)
 - b.social (~01:55 its clock) holds 09:30 rec-03 (scheduled), 11:00 SAGRES, 12:00 rec-04, 13:00 rec-05, each on Dinis's own yes in its session. It needs final files and the video agent's clean check 30 min before each slot. SAGRES hashes verified by b.social; it will strip the title tag by remux, and the text will say "Voice made by AI". Video agent told the deadlines.
 - cl-2.infra (01:52, on Dinis's yes at 01:48 in its session): SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos exists (IaC 29046f1); SovereignWebsite/Site__Agent__Audo exists (17785e0). Video agent and audo told.
