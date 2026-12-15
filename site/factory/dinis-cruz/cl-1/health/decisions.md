@@ -301,3 +301,13 @@ The only thing you want to remove from MKS is the top nav bar that connected it 
 Add the visitor id to the policy , since we're not capturing any sensitive data"
 
 Routed 22:09 to 22:10Z: template told to resume (if its rules accept the word relayed); skeleton to close PRs #1 and #2 with its drafted comment; mykneescore to restore everything removed in v0.1.32 except the family bar (my reading of "independent" was too wide; version strip and contact stay); visitor id on for Health and My Knee Score with the privacy wording, after cl-1.observability releases rotation and DNT/GPC delete (Semgrep's conditions); Health to mark its cl-1.decisions request as decided by Dinis directly.
+
+## 15 Dec 2026, ~22:24Z: sessions per part, PR review by the conductor, themes (Dinis, here)
+
+"We should have sessions focused on each part
+
+You should review those PR and make the changes that you think are needed (including if needed removing or changing files)
+
+Next can you see the design proposals from ChatGPT for the two themes of all sites?"
+
+Read as: Elbow and Ankle get their own keepers (cl-1.health.elbow, cl-1.health.ankle; briefs/elbow.md, briefs/ankle.md); the conductor reviews ChatGPT's open PRs in Site__Health__Skeleton (#3 to #8; #1 and #2 already landed) and makes the needed changes on a review branch (gen 7 and Semgrep before dev); the conductor reports on the two-theme proposal (#7, light A Field Guide, dark B Motion Lab).
