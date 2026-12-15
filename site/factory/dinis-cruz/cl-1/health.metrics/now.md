@@ -1,5 +1,7 @@
 # cl-1.health.metrics@dinis: now
 
+**Moved:** this area now lives in SovereignWebsite/Site__Agent__Health, site/factory/dinis-cruz/cl-1/health.metrics/ (since 2026-12-15T17:33Z; MOVED.md). This copy is history only.
+
 Updated 2026-12-15T17:14Z.
 
 ## Gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz), from 2026-12-14T01:24Z

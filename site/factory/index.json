@@ -275,7 +275,8 @@
           "agent": "cl-1.health.metrics@dinis",
           "account": "cl-1",
           "project": "Health metrics: a personal health data repository with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json"
+          "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json",
+          "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/blob/dev/site/factory/dinis-cruz/cl-1/health.metrics/agent.json"
         },
         {
           "agent": "cl-1.health.supplements@dinis",

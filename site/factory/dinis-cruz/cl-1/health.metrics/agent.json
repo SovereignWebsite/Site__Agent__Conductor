@@ -32,7 +32,7 @@
       "SovereignWebsite/Site__Template__Health-Check: API v0.4 at ceae0f9 (site/api/v0/v0.4, copied whole; agent access never imported); CSS at 75fd07e"
     ]
   },
-  "state": "gen 2: live v0.1.17 (dev 7a5e0fb): API v0.4, CSV import, measurements chart, device sign-in; JML passed; licence waits on ABP and security-accountant via cl-1.maestro",
+  "state": "moved to Site__Agent__Health (see MOVED.md); this copy is history only",
   "waiting_on": [
     {
       "what": "Licence to Operate: ABP and security-accountant reviews (account C) and cl-1.maestro's signature; JML passed (Site__Agent__JML c087172)",
@@ -45,7 +45,7 @@
       "since": "2026-12-15T17:14Z"
     }
   ],
-  "updated": "2026-12-15T17:14Z",
+  "updated": "2026-12-15T17:33Z",
   "previous_generations": [
     {
       "generation": 1,
@@ -57,5 +57,12 @@
     "at": "2026-12-14T01:24Z",
     "by": "cl-1.maestro@dinis (session_018yvwtQ8JszmVNHVrwRPTPC)",
     "basis": "gen 1 asked for gen 2 at about 571k tokens (14 Dec 01:23Z)"
+  },
+  "moved_to": {
+    "repo": "SovereignWebsite/Site__Agent__Health",
+    "path": "site/factory/dinis-cruz/cl-1/health.metrics/",
+    "commit": "c437fc8",
+    "at": "2026-12-15T17:33Z",
+    "basis": "cl-1.health.conductor decisions.md 5e8b193, item 6"
   }
 }
