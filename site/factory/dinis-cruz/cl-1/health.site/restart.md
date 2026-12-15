@@ -2,6 +2,12 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
+## State (2026-12-15T01:40Z)
+- Site__Health dev 5d6e575 is live on template API v0.7 (pages at 9c3faa4; manifest a28d26df...), reviewed (cl-1.google.dev gen 6) and attested (Semgrep dd06a92). Agent access, its demo and sharing off; site-settings.mjs is {}; tests/family-profile.test.mjs is the template's, adapted by the sync.
+- Queues empty. JML pass (Site__Agent__JML 53e6948, ee642ad); Licence to Operate round open (cl-1.licence-to-operate gen 4).
+- Decided: family bar only on family sites; agent access off until a named security review passes (cl-1.decisions 14 Dec 15:13Z, relayed). Timeline recorder stays on (conductor 14 Dec 15:05Z).
+- Times: run date -u right before writing any time.
+
 ## Take over
 1. In Site__Agent__Conductor (dev): `bash tools/setup-signing.sh cl-1.health.site@dinis <your session URL>`; a new generation's first commit adds only its key file. Trailers: `Agent: cl-1.health.site@dinis` and `Claude-Session: <url>`.
 2. Read start-prompt.md, role.md, now.md and agent.json (waiting_on) here, and ../health/decisions.md and ../health/briefs/site-health-plan.md.
@@ -32,4 +38,4 @@ A session key; it ends with its session. Never read, print or commit the private
 - A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked. Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
 ## Recycle
-At 600k context, ask cl-1.health.conductor for the next generation; hand over through now.md.
+Do not recycle: keep building in generation 1 and let compaction happen (Dinis, 15 Dec 2026 ~01:40Z, relayed by cl-1.health.conductor gen 2, 4628377). A new generation only for a broken session or on Dinis's word. Keep the top block of this file and now.md current so a compaction loses nothing.

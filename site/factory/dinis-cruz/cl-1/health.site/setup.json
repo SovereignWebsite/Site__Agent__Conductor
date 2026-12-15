@@ -91,7 +91,7 @@
   "mark": 600000,
   "recycle_by": 600000,
   "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
-  "mode": "recycle",
+  "mode": "compact (keep building in generation 1: Dinis in cl-1.health.conductor gen 2's session, 15 Dec 2026 ~01:40Z, \"keep building in generation 1.\", relayed by the conductor; its decisions.md, Site__Agent__Conductor 4628377). A new generation only for a broken session or on Dinis's word.",
   "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh in Site__Agent__Conductor (last changed d9dd672)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
@@ -117,5 +117,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-14T15:36Z"
+ "updated_at": "2026-12-15T01:40Z"
 }
