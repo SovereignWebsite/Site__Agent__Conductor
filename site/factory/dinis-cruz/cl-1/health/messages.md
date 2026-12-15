@@ -65,3 +65,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 19:31Z cl-1.health.simulation: answers recorded (719ca49); rig-interface.md to skeleton, licence list to cl-1.maestro; no code until the repository exists.
 - 19:31Z cl-1.security.semgrep: Skeleton a0aeb68..bd19550 passes, attested Site__Platform__Semgrep f436544; SK-1 low (three-0.180.0.js not reproducible from npm), nits CSP and an http link; details to the skeleton keeper.
 - 19:33Z cl-1.health.simulation: licences.md (Site__Agent__Health 4bf8e92): usable Rajagopal, Lai-Arnold (MIT), gait2392 (CC BY 3.0), Seth (CC BY 4.0), Holzbaur (BSD-3); four model choices on cl-1.maestro's list for Dinis (Hamner, full-body lumbar NC no-distribution, MoBL-ARMS, lifting model). H1 Tier A unaffected.
+- 19:46Z cl-1.health.site: sg-obs v1.3.1 (visitor off) live, Site__Health 884d4ce (gen 7; Semgrep 28275af, 95aa3d8); 120 URLs whole; nothing stored. Visitor id waits on Dinis.
