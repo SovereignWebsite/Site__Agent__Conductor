@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:58Z (gen 4)
+- rec-08 (ABP and LtO): Dinis in the video agent's session, verbatim: "Next what about creating a video here (not in blender but using our current workflow) to explain these concepts of ABP and LtO". Briefed to editor-3 to follow rec-05 (Studio d5d1cf4). Editor-3 is at ~396k tokens (15.54 USD); it stays on and is not archived. Editors still 3 of 3: editor-2 on rec-07, editor-3 on rec-05 then rec-08, editor-4 on rec-06.
+
 ## 2026-12-15 01:56Z (gen 4, later)
 - rec-07 "ChatGPT sessions sharing one vault": Dinis in the video agent's session, verbatim: "Yes please brief editor-2 to start it". Brief is in Studio 54a2199. Editor-2 (~385k tokens, 16.22 USD) stays on and will not be archived after rec-04; it recycles at 600k. Its text goes to the F-0041 delivery repository and its media to vault 1xbx1xfl, with no paid generation before the fact-check and Dinis's yes. rec-04 portrait: two likely OCR misreads, which the video agent is checking by eye before 11:30.
 
