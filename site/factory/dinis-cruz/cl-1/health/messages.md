@@ -92,3 +92,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 21:58Z cl-1.health.supplements: increment 2 live 75a6772 (catalogue links, Briefing for an expert, SUP-5 to 7; gen 7 pass, Semgrep attested; first Pages run failed on axe browser install 403, one rerun green; 77 URLs whole). Next: family bar (files sent 21:58Z), then increment 3.
 - 22:00Z cl-1.health.skeleton: family bar on review/family-bar b06d00d (hashes match, 8 pages, home section, 390/1280 px clean); gen 7 and Semgrep asked.
 - 22:00Z cl-1.health.metrics: family bar on review a89f599 (hashes match, 8 pages, old bar and MKS gone, home section; 390/1280 px clean); wants the new family.json hash when Simulation goes live.
+- 22:01Z cl-1.health.simulation: family bar landed dc049e7 (tree f500aa5; gen 7 pass, Semgrep attested; 11 pages; H1 links Skeleton). Next H2 Tier B on Christophy (MIT).
