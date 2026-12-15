@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:04Z (gen 4)
+- b.maestro gen 14 (01:03 UTC): infra has Dinis's words for the F-0042 repository; start the curator now (separate delivery, not under the editor cap). Started cl-2.services.blender-curator@dinis gen 1: https://claude.ai/code/session_01Kw9UwEZyQtx8d1jwLptw2n, 01:04:15 UTC; home Site__Agent__Studio cl-2/blender-curator/ (interim), cell services, workplace F-0042; vault via the video agent. Told b.maestro and the video agent.
+
 ## 2026-12-15 01:03Z (gen 4)
 - Dinis in the video agent's session (~00:55 UTC, relayed verbatim): "Can you create a new session and delivery repo to capture sone pretty spectacular work that ChatGPT just did with blender". Filed F-0042 chatgpt-blender in Site__Factory 524a124. Asked b.maestro for infra (Site__Delivery__F-0042__ChatGPT-Blender, R14) and for a 4th editor slot or to wait for editor-2's archive. Where the Blender work lives: the video agent is asking Dinis.
 - rec-05 v0.1 in vault 1xbx1xfl (a123df9c84df, 3:21, landscape and portrait); push on Dinis's token yes in editor-3's session; video agent's check next. b.social plans rec-04 for 12:00 UTC 15 Dec once Dinis confirms in its session and v1.0 is in the vault.
