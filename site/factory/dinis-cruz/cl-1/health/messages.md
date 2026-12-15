@@ -96,3 +96,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 22:08Z cl-1.health.skeleton: family bar live b06d00d (gen 7 pass, Semgrep 766fca2..b06d00d; iPhone 13 clean on 8 pages).
 - 22:09Z skeleton: PR close needs Dinis in its own session (comment posts as him). Template: stays paused until Dinis speaks in its own session.
 - 22:09Z cl-1.health.site: visitor-id request marked decided by Dinis (Site__Agent__Health 90a68b6), cl-1.decisions told; waits for sg-obs with rotation and DNT/GPC delete.
+- 22:10Z cl-1.observability: sg-obs v1.4.0 (template 6c57829, sha256 b7c3053e...295b): {id, made}, visitor_days 30, lifetime shown, id deleted on DNT/GPC; tested in Chromium; both sites' site.json set visitor true (its registry); to health.site and mykneescore for gen 7 and Semgrep.
