@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:54Z (gen 4)
+- F-0041 text moved to SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos dev by the video agent: da18da4 (key file only, same key as in Studio) and 690cb68 (standard.md, videos/rec-02 to rec-06, README index). Good signatures, no media files, checked by clone. Media stays in vault 1xbx1xfl. The video agent has proposed to Dinis a new video on "ChatGPT sessions sharing one vault" and waits for his go before briefing an editor.
+
 ## 2026-12-15 01:53Z (gen 4)
 - b.maestro relayed Dinis's "yes to the 3 repos" (infra's session, 01:48). Audo moved home to SovereignWebsite/Site__Agent__Audo: aaab0bd (key file only, same key) and dd77211 (area), good signatures, checked by clone; pointer in Studio 0d52d13. Editor-4 and the video agent told to put F-0041 text in the delivery repository. Audo's rec-02 quote (~12 credits, cap 15) still waits on Dinis.
 
