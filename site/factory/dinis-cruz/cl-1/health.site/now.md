@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+**Moved** (2026-12-15T17:55Z): this area now lives in SovereignWebsite/Site__Agent__Health, https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.site (MOVED.md). Nothing here is updated.
+
 ## 2026-12-15T17:21Z
 - Visit counting built on cl-1-health-site/sg-obs, Site__Health b31ecd2 (sg-obs v1.2.0 byte for byte, config, every page, CSP host, footer panel, visit.example on the example only; privacy "Counting visits"). 39/39; Chromium under the real host: notes sealed, panel shows them before sealing, DNT sends none. Waiting on gen 7 review and Semgrep.
 ## 2026-12-15T17:14Z

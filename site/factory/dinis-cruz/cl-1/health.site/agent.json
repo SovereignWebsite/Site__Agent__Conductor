@@ -34,7 +34,7 @@
    "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
   ]
  },
- "state": "Live 6bf7662 on template API v0.9 (one 0 to 10 rating per body area), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Agent access, its demo and sharing off. JML pass; Licence to Operate round open.",
+ "state": "Moved to Site__Agent__Health (2026-12-15T17:55Z); read there. Live 6bf7662 on template API v0.9 (one 0 to 10 rating per body area), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Agent access, its demo and sharing off. JML pass; Licence to Operate round open.",
  "waiting_on": [
   {
    "what": "review (cl-1.google.dev gen 7) and Semgrep (range 6bf7662..b31ecd2 and sg-obs v1.2.0 by hash) for visit counting",
@@ -42,6 +42,7 @@
    "since": "2026-12-15T17:21Z"
   }
  ],
- "updated": "2026-12-15T17:21Z",
- "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
+ "updated": "2026-12-15T17:55Z",
+ "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)",
+ "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/blob/dev/site/factory/dinis-cruz/cl-1/health.site/agent.json"
 }

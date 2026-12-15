@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: restart
 
+**Moved** (2026-12-15T17:55Z): this area now lives in SovereignWebsite/Site__Agent__Health, https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.site (MOVED.md). Nothing here is updated.
+
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## State (2026-12-15T17:21Z)

@@ -1,321 +1,322 @@
 {
-  "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
-  "site": "conductor.agents.sovereignweb.site",
-  "owners": [
+ "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
+ "site": "conductor.agents.sovereignweb.site",
+ "owners": [
+  {
+   "owner": "dinis-cruz",
+   "agents": [
     {
-      "owner": "dinis-cruz",
-      "agents": [
-        {
-          "agent": "cl-6.conductor@sgit.dinis",
-          "account": "account-f",
-          "project": "sgit",
-          "path": "/factory/dinis-cruz/account-f/sgit/agent.json"
-        },
-        {
-          "agent": "cl-6.conductor-cbr@CBR.dinis",
-          "account": "account-f",
-          "project": "The Cyber Boardroom (CBR)",
-          "path": "/factory/dinis-cruz/account-f/cbr/agent.json"
-        },
-        {
-          "agent": "cl-6.conductor@SovereignWebsite.dinis",
-          "account": "account-f",
-          "project": "Sovereign Website",
-          "path": "/factory/dinis-cruz/account-f/sovereignwebsite/agent.json"
-        },
-        {
-          "agent": "conductor.b@SovereignWebsite.dinis",
-          "account": "account-b",
-          "project": "Sovereign Website",
-          "path": "/factory/dinis-cruz/account-b/sovereignwebsite/agent.json"
-        },
-        {
-          "agent": "cl-1.conductor.crm@SovereignWebsite.dinis",
-          "account": "cl-1",
-          "project": "CRM",
-          "path": "/factory/dinis-cruz/cl-1/conductor.crm/agent.json"
-        },
-        {
-          "agent": "cl-1.conductor.studio@SovereignWebsite.dinis",
-          "account": "cl-1",
-          "project": "Sovereign Web Studio",
-          "path": "/factory/dinis-cruz/cl-1/conductor.studio/agent.json"
-        },
-        {
-          "agent": "cl-4.conductor.crm@dinis",
-          "account": "cl-4",
-          "project": "CRM",
-          "path": "/factory/dinis-cruz/cl-4/conductor.crm/agent.json"
-        },
-        {
-          "agent": "cl-8.conductor.aws@dinis",
-          "account": "cl-8",
-          "project": "AWS Platform",
-          "path": "/factory/dinis-cruz/cl-8/aws/agent.json"
-        },
-        {
-          "agent": "cl-2.aws.conductor@dinis",
-          "account": "cl-2",
-          "project": "AWS Platform (account B twin of the cl-8 cell)",
-          "path": "/factory/dinis-cruz/cl-2/aws/agent.json"
-        },
-        {
-          "agent": "cl-2.gcp@dinis",
-          "account": "cl-2",
-          "project": "Google Cloud for Dinis; moved to SovereignWebsite/Site__Agent__GCP (this entry is a pointer)",
-          "path": "/factory/dinis-cruz/cl-2/gcp/agent.json"
-        },
-        {
-          "agent": "cl-2.crm.conductor@dinis",
-          "account": "cl-2",
-          "project": "CRM and design studios cells (account B twin of the cl-4 cells)",
-          "path": "/factory/dinis-cruz/cl-2/crm/agent.json"
-        },
-        {
-          "agent": "cl-2.crm.ux@dinis",
-          "account": "cl-2",
-          "project": "CRM team: UX; moved to SovereignWebsite/Site__Agent__UX (this entry is a pointer)",
-          "path": "/factory/dinis-cruz/cl-2/crm/ux/agent.json"
-        },
-        {
-          "agent": "cl-2.crm.llm-dev@dinis",
-          "account": "cl-2",
-          "project": "CRM tool's in-page model; moved to SovereignWebsite/Site__Agent__LLM (this entry is a pointer)",
-          "path": "/factory/dinis-cruz/cl-2/crm/llm-dev/agent.json"
-        },
-        {
-          "agent": "cl-2.crm.gmail@dinis",
-          "account": "cl-2",
-          "project": "CRM team: Gmail drafts, inbox and Calendar in the CRM tool, from the Email Cell PoC (interim area here)",
-          "path": "/factory/dinis-cruz/cl-2/crm/gmail/agent.json"
-        },
-        {
-          "agent": "cl-2.services.catalog@dinis",
-          "account": "cl-2",
-          "project": "Services catalogue (F-0031); moved to SovereignWebsite/Site__Agent__Catalog (this entry is a pointer)",
-          "path": "/factory/dinis-cruz/cl-2/catalog/agent.json"
-        },
-        {
-          "agent": "cl-8.padel-movie.conductor@dinis",
-          "account": "cl-8",
-          "project": "Padel movie cell",
-          "path": "/factory/dinis-cruz/cl-8/padel-movie/agent.json"
-        },
-        {
-          "agent": "cl-8.send.conductor@dinis",
-          "account": "cl-8",
-          "project": "Send cell (send.sgit)",
-          "path": "/factory/dinis-cruz/cl-8/send/agent.json"
-        },
-        {
-          "agent": "cl-8.send.synthetic@dinis",
-          "account": "cl-8",
-          "project": "Send cell (send.sgit): synthetic users",
-          "path": "/factory/dinis-cruz/cl-8/send/synthetic/agent.json"
-        },
-        {
-          "agent": "cl-8.send.security@dinis",
-          "account": "cl-8",
-          "project": "Send cell (send.sgit): security",
-          "path": "/factory/dinis-cruz/cl-8/send/security/agent.json"
-        },
-        {
-          "agent": "cl-8.send.qa@dinis",
-          "account": "cl-8",
-          "project": "Send cell (send.sgit): QA",
-          "path": "/factory/dinis-cruz/cl-8/send/qa/agent.json"
-        },
-        {
-          "agent": "cl-8.send.designer@dinis",
-          "account": "cl-8",
-          "project": "Send cell (send.sgit): designer",
-          "path": "/factory/dinis-cruz/cl-8/send/designer/agent.json"
-        },
-        {
-          "agent": "cl-8.send.architect@dinis",
-          "account": "cl-8",
-          "project": "Send cell (send.sgit): architect",
-          "path": "/factory/dinis-cruz/cl-8/send/architect/agent.json"
-        },
-        {
-          "agent": "cl-8.send.dev@dinis",
-          "account": "cl-8",
-          "project": "Send cell (send.sgit): dev",
-          "path": "/factory/dinis-cruz/cl-8/send/dev/agent.json"
-        },
-        {
-          "agent": "cl-8.services.conductor@dinis",
-          "account": "cl-8",
-          "project": "The Factory (factory of services)",
-          "path": "/factory/dinis-cruz/cl-8/services/agent.json"
-        },
-        {
-          "agent": "cl-8.conductor.account@dinis",
-          "account": "cl-8",
-          "project": "Account governance",
-          "path": "/factory/dinis-cruz/cl-8/account/agent.json"
-        },
-        {
-          "agent": "cl-8.conductor.crm@dinis",
-          "signs_as": "cl-8.conductor.crm-7@dinis",
-          "account": "cl-8",
-          "project": "CRM",
-          "path": "/factory/dinis-cruz/cl-8/crm/agent.json"
-        },
-        {
-          "agent": "cl-8.conductor.gmail@dinis",
-          "signs_as": "cl-8.conductor.gmail-3@dinis",
-          "account": "cl-8",
-          "project": "Gmail cell",
-          "path": "/factory/dinis-cruz/cl-8/gmail/agent.json"
-        },
-        {
-          "agent": "cl-8.padel.conductor@dinis",
-          "account": "cl-8",
-          "project": "Padel cell",
-          "path": "/factory/dinis-cruz/cl-8/padel/agent.json"
-        },
-        {
-          "agent": "cl-8.conductor.tools-2@dinis",
-          "account": "cl-8",
-          "project": "Tools cell",
-          "path": "/factory/dinis-cruz/cl-8/tools/agent.json"
-        },
-        {
-          "agent": "cl-8.conductor.observability@dinis",
-          "account": "cl-8",
-          "project": "Cells monitoring",
-          "path": "/factory/dinis-cruz/cl-8/observability/agent.json"
-        },
-        {
-          "agent": "cl-8.sites.conductor@dinis",
-          "account": "cl-8",
-          "project": "Sites cell: our own front door",
-          "path": "/factory/dinis-cruz/cl-8/sites/agent.json"
-        },
-        {
-          "agent": "cl-4.services.conductor@dinis",
-          "account": "cl-4",
-          "project": "The Factory of services (Site__Factory) and its delivery repositories",
-          "path": "/factory/dinis-cruz/cl-4/services/agent.json"
-        },
-        {
-          "agent": "cl-4.agile-cells.conductor@dinis",
-          "account": "cl-4",
-          "project": "Agile Cells (account 4)",
-          "path": "/factory/dinis-cruz/cl-4/agile-cells/agent.json"
-        },
-        {
-          "agent": "cl-3.promptugal.conductor@dinis",
-          "account": "cl-3",
-          "project": "PrompTugal (account C counterpart of cl-6.editor; design cell)",
-          "path": "/factory/dinis-cruz/cl-3/promptugal/agent.json"
-        },
-        {
-          "agent": "cl-3.services.conductor@dinis",
-          "account": "cl-3",
-          "project": "The Factory of services (account C counterpart of cl-4.services.conductor)",
-          "path": "/factory/dinis-cruz/cl-3/services/agent.json"
-        },
-        {
-          "agent": "cl-1.devrel@dinis",
-          "account": "cl-1",
-          "project": "Developer relations: moved to SovereignWebsite/Site__Agent__DevRel (this path holds a pointer)",
-          "path": "/factory/dinis-cruz/cl-1/devrel/agent.json"
-        },
-        {
-          "agent": "cl-1.services.conductor@dinis",
-          "account": "cl-1",
-          "project": "The Factory of services (account A counterpart of cl-4.services.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/services/agent.json"
-        },
-        {
-          "agent": "cl-1.services.refund-desk@dinis",
-          "account": "cl-1",
-          "project": "F-0032 Refund desk decision-assurance PoC (maker, under cl-1.services.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/services.refund-desk/agent.json"
-        },
-        {
-          "agent": "cl-1.services.industry-review@dinis",
-          "account": "cl-1",
-          "project": "F-0035 Industry review for investors, secure file transfer (maker, under cl-1.services.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/services.industry-review/agent.json"
-        },
-        {
-          "agent": "cl-1.services.critic@dinis",
-          "account": "cl-1",
-          "project": "F-0035 Industry review for investors, secure file transfer (independent critic, under cl-1.services.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/services.critic/agent.json"
-        },
-        {
-          "agent": "cl-1.google.conductor@dinis",
-          "account": "cl-1",
-          "project": "Google platform cell: map and clean up the Google services (conductor)",
-          "path": "/factory/dinis-cruz/cl-1/google/agent.json"
-        },
-        {
-          "agent": "cl-1.health.conductor@dinis",
-          "account": "cl-1",
-          "project": "Sovereignty Health go-to-market cell (working name): four client-side health sites (conductor)",
-          "path": "/factory/dinis-cruz/cl-1/health/agent.json"
-        },
-        {
-          "agent": "cl-1.health.mykneescore@dinis",
-          "account": "cl-1",
-          "project": "My Knee Score rebuilt with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/health.mykneescore/agent.json"
-        },
-        {
-          "agent": "cl-1.health.site@dinis",
-          "account": "cl-1",
-          "project": "Site__Health at health.sovereignweb.site: a white label of the health-check template (keeper, under cl-1.health.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/health.site/agent.json"
-        },
-        {
-          "agent": "cl-1.health.metrics@dinis",
-          "account": "cl-1",
-          "project": "Health metrics: a personal health data repository with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json",
-          "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/blob/dev/site/factory/dinis-cruz/cl-1/health.metrics/agent.json"
-        },
-        {
-          "agent": "cl-1.health.supplements@dinis",
-          "account": "cl-1",
-          "project": "Supplements: a record of the supplements a person takes, with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json",
-          "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.supplements/"
-        },
-        {
-          "agent": "cl-3.promptugal.research@dinis",
-          "account": "cl-3",
-          "project": "PrompTugal design cell, research lane",
-          "path": "/factory/dinis-cruz/cl-3/promptugal/research/agent.json"
-        },
-        {
-          "agent": "cl-3.conductor@dinis",
-          "account": "cl-3",
-          "project": "Account C's conductor (successor of conductor.c)",
-          "path": "/factory/dinis-cruz/cl-3/conductor/agent.json"
-        },
-        {
-          "agent": "cl-2.services.conductor@dinis",
-          "account": "cl-2",
-          "project": "The Factory of services (account B counterpart of cl-4.services.conductor)",
-          "path": "/factory/dinis-cruz/cl-2/services/agent.json"
-        },
-        {
-          "agent": "cl-1.send.conductor@dinis",
-          "account": "cl-1",
-          "project": "SG/Send (product cell)",
-          "path": "/factory/dinis-cruz/cl-1/send/agent.json"
-        },
-        {
-          "agent": "cl-8.knee-vr.conductor@dinis",
-          "account": "cl-8",
-          "project": "Knee VR cell",
-          "path": "/factory/dinis-cruz/cl-8/knee-vr/agent.json"
-        }
-      ]
+     "agent": "cl-6.conductor@sgit.dinis",
+     "account": "account-f",
+     "project": "sgit",
+     "path": "/factory/dinis-cruz/account-f/sgit/agent.json"
+    },
+    {
+     "agent": "cl-6.conductor-cbr@CBR.dinis",
+     "account": "account-f",
+     "project": "The Cyber Boardroom (CBR)",
+     "path": "/factory/dinis-cruz/account-f/cbr/agent.json"
+    },
+    {
+     "agent": "cl-6.conductor@SovereignWebsite.dinis",
+     "account": "account-f",
+     "project": "Sovereign Website",
+     "path": "/factory/dinis-cruz/account-f/sovereignwebsite/agent.json"
+    },
+    {
+     "agent": "conductor.b@SovereignWebsite.dinis",
+     "account": "account-b",
+     "project": "Sovereign Website",
+     "path": "/factory/dinis-cruz/account-b/sovereignwebsite/agent.json"
+    },
+    {
+     "agent": "cl-1.conductor.crm@SovereignWebsite.dinis",
+     "account": "cl-1",
+     "project": "CRM",
+     "path": "/factory/dinis-cruz/cl-1/conductor.crm/agent.json"
+    },
+    {
+     "agent": "cl-1.conductor.studio@SovereignWebsite.dinis",
+     "account": "cl-1",
+     "project": "Sovereign Web Studio",
+     "path": "/factory/dinis-cruz/cl-1/conductor.studio/agent.json"
+    },
+    {
+     "agent": "cl-4.conductor.crm@dinis",
+     "account": "cl-4",
+     "project": "CRM",
+     "path": "/factory/dinis-cruz/cl-4/conductor.crm/agent.json"
+    },
+    {
+     "agent": "cl-8.conductor.aws@dinis",
+     "account": "cl-8",
+     "project": "AWS Platform",
+     "path": "/factory/dinis-cruz/cl-8/aws/agent.json"
+    },
+    {
+     "agent": "cl-2.aws.conductor@dinis",
+     "account": "cl-2",
+     "project": "AWS Platform (account B twin of the cl-8 cell)",
+     "path": "/factory/dinis-cruz/cl-2/aws/agent.json"
+    },
+    {
+     "agent": "cl-2.gcp@dinis",
+     "account": "cl-2",
+     "project": "Google Cloud for Dinis; moved to SovereignWebsite/Site__Agent__GCP (this entry is a pointer)",
+     "path": "/factory/dinis-cruz/cl-2/gcp/agent.json"
+    },
+    {
+     "agent": "cl-2.crm.conductor@dinis",
+     "account": "cl-2",
+     "project": "CRM and design studios cells (account B twin of the cl-4 cells)",
+     "path": "/factory/dinis-cruz/cl-2/crm/agent.json"
+    },
+    {
+     "agent": "cl-2.crm.ux@dinis",
+     "account": "cl-2",
+     "project": "CRM team: UX; moved to SovereignWebsite/Site__Agent__UX (this entry is a pointer)",
+     "path": "/factory/dinis-cruz/cl-2/crm/ux/agent.json"
+    },
+    {
+     "agent": "cl-2.crm.llm-dev@dinis",
+     "account": "cl-2",
+     "project": "CRM tool's in-page model; moved to SovereignWebsite/Site__Agent__LLM (this entry is a pointer)",
+     "path": "/factory/dinis-cruz/cl-2/crm/llm-dev/agent.json"
+    },
+    {
+     "agent": "cl-2.crm.gmail@dinis",
+     "account": "cl-2",
+     "project": "CRM team: Gmail drafts, inbox and Calendar in the CRM tool, from the Email Cell PoC (interim area here)",
+     "path": "/factory/dinis-cruz/cl-2/crm/gmail/agent.json"
+    },
+    {
+     "agent": "cl-2.services.catalog@dinis",
+     "account": "cl-2",
+     "project": "Services catalogue (F-0031); moved to SovereignWebsite/Site__Agent__Catalog (this entry is a pointer)",
+     "path": "/factory/dinis-cruz/cl-2/catalog/agent.json"
+    },
+    {
+     "agent": "cl-8.padel-movie.conductor@dinis",
+     "account": "cl-8",
+     "project": "Padel movie cell",
+     "path": "/factory/dinis-cruz/cl-8/padel-movie/agent.json"
+    },
+    {
+     "agent": "cl-8.send.conductor@dinis",
+     "account": "cl-8",
+     "project": "Send cell (send.sgit)",
+     "path": "/factory/dinis-cruz/cl-8/send/agent.json"
+    },
+    {
+     "agent": "cl-8.send.synthetic@dinis",
+     "account": "cl-8",
+     "project": "Send cell (send.sgit): synthetic users",
+     "path": "/factory/dinis-cruz/cl-8/send/synthetic/agent.json"
+    },
+    {
+     "agent": "cl-8.send.security@dinis",
+     "account": "cl-8",
+     "project": "Send cell (send.sgit): security",
+     "path": "/factory/dinis-cruz/cl-8/send/security/agent.json"
+    },
+    {
+     "agent": "cl-8.send.qa@dinis",
+     "account": "cl-8",
+     "project": "Send cell (send.sgit): QA",
+     "path": "/factory/dinis-cruz/cl-8/send/qa/agent.json"
+    },
+    {
+     "agent": "cl-8.send.designer@dinis",
+     "account": "cl-8",
+     "project": "Send cell (send.sgit): designer",
+     "path": "/factory/dinis-cruz/cl-8/send/designer/agent.json"
+    },
+    {
+     "agent": "cl-8.send.architect@dinis",
+     "account": "cl-8",
+     "project": "Send cell (send.sgit): architect",
+     "path": "/factory/dinis-cruz/cl-8/send/architect/agent.json"
+    },
+    {
+     "agent": "cl-8.send.dev@dinis",
+     "account": "cl-8",
+     "project": "Send cell (send.sgit): dev",
+     "path": "/factory/dinis-cruz/cl-8/send/dev/agent.json"
+    },
+    {
+     "agent": "cl-8.services.conductor@dinis",
+     "account": "cl-8",
+     "project": "The Factory (factory of services)",
+     "path": "/factory/dinis-cruz/cl-8/services/agent.json"
+    },
+    {
+     "agent": "cl-8.conductor.account@dinis",
+     "account": "cl-8",
+     "project": "Account governance",
+     "path": "/factory/dinis-cruz/cl-8/account/agent.json"
+    },
+    {
+     "agent": "cl-8.conductor.crm@dinis",
+     "signs_as": "cl-8.conductor.crm-7@dinis",
+     "account": "cl-8",
+     "project": "CRM",
+     "path": "/factory/dinis-cruz/cl-8/crm/agent.json"
+    },
+    {
+     "agent": "cl-8.conductor.gmail@dinis",
+     "signs_as": "cl-8.conductor.gmail-3@dinis",
+     "account": "cl-8",
+     "project": "Gmail cell",
+     "path": "/factory/dinis-cruz/cl-8/gmail/agent.json"
+    },
+    {
+     "agent": "cl-8.padel.conductor@dinis",
+     "account": "cl-8",
+     "project": "Padel cell",
+     "path": "/factory/dinis-cruz/cl-8/padel/agent.json"
+    },
+    {
+     "agent": "cl-8.conductor.tools-2@dinis",
+     "account": "cl-8",
+     "project": "Tools cell",
+     "path": "/factory/dinis-cruz/cl-8/tools/agent.json"
+    },
+    {
+     "agent": "cl-8.conductor.observability@dinis",
+     "account": "cl-8",
+     "project": "Cells monitoring",
+     "path": "/factory/dinis-cruz/cl-8/observability/agent.json"
+    },
+    {
+     "agent": "cl-8.sites.conductor@dinis",
+     "account": "cl-8",
+     "project": "Sites cell: our own front door",
+     "path": "/factory/dinis-cruz/cl-8/sites/agent.json"
+    },
+    {
+     "agent": "cl-4.services.conductor@dinis",
+     "account": "cl-4",
+     "project": "The Factory of services (Site__Factory) and its delivery repositories",
+     "path": "/factory/dinis-cruz/cl-4/services/agent.json"
+    },
+    {
+     "agent": "cl-4.agile-cells.conductor@dinis",
+     "account": "cl-4",
+     "project": "Agile Cells (account 4)",
+     "path": "/factory/dinis-cruz/cl-4/agile-cells/agent.json"
+    },
+    {
+     "agent": "cl-3.promptugal.conductor@dinis",
+     "account": "cl-3",
+     "project": "PrompTugal (account C counterpart of cl-6.editor; design cell)",
+     "path": "/factory/dinis-cruz/cl-3/promptugal/agent.json"
+    },
+    {
+     "agent": "cl-3.services.conductor@dinis",
+     "account": "cl-3",
+     "project": "The Factory of services (account C counterpart of cl-4.services.conductor)",
+     "path": "/factory/dinis-cruz/cl-3/services/agent.json"
+    },
+    {
+     "agent": "cl-1.devrel@dinis",
+     "account": "cl-1",
+     "project": "Developer relations: moved to SovereignWebsite/Site__Agent__DevRel (this path holds a pointer)",
+     "path": "/factory/dinis-cruz/cl-1/devrel/agent.json"
+    },
+    {
+     "agent": "cl-1.services.conductor@dinis",
+     "account": "cl-1",
+     "project": "The Factory of services (account A counterpart of cl-4.services.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/services/agent.json"
+    },
+    {
+     "agent": "cl-1.services.refund-desk@dinis",
+     "account": "cl-1",
+     "project": "F-0032 Refund desk decision-assurance PoC (maker, under cl-1.services.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/services.refund-desk/agent.json"
+    },
+    {
+     "agent": "cl-1.services.industry-review@dinis",
+     "account": "cl-1",
+     "project": "F-0035 Industry review for investors, secure file transfer (maker, under cl-1.services.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/services.industry-review/agent.json"
+    },
+    {
+     "agent": "cl-1.services.critic@dinis",
+     "account": "cl-1",
+     "project": "F-0035 Industry review for investors, secure file transfer (independent critic, under cl-1.services.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/services.critic/agent.json"
+    },
+    {
+     "agent": "cl-1.google.conductor@dinis",
+     "account": "cl-1",
+     "project": "Google platform cell: map and clean up the Google services (conductor)",
+     "path": "/factory/dinis-cruz/cl-1/google/agent.json"
+    },
+    {
+     "agent": "cl-1.health.conductor@dinis",
+     "account": "cl-1",
+     "project": "Sovereignty Health go-to-market cell (working name): four client-side health sites (conductor)",
+     "path": "/factory/dinis-cruz/cl-1/health/agent.json"
+    },
+    {
+     "agent": "cl-1.health.mykneescore@dinis",
+     "account": "cl-1",
+     "project": "My Knee Score rebuilt with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/health.mykneescore/agent.json"
+    },
+    {
+     "agent": "cl-1.health.site@dinis",
+     "account": "cl-1",
+     "project": "Site__Health at health.sovereignweb.site: a white label of the health-check template (keeper, under cl-1.health.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/health.site/agent.json",
+     "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/blob/dev/site/factory/dinis-cruz/cl-1/health.site/agent.json"
+    },
+    {
+     "agent": "cl-1.health.metrics@dinis",
+     "account": "cl-1",
+     "project": "Health metrics: a personal health data repository with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/health.metrics/agent.json",
+     "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/blob/dev/site/factory/dinis-cruz/cl-1/health.metrics/agent.json"
+    },
+    {
+     "agent": "cl-1.health.supplements@dinis",
+     "account": "cl-1",
+     "project": "Supplements: a record of the supplements a person takes, with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
+     "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json",
+     "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.supplements/"
+    },
+    {
+     "agent": "cl-3.promptugal.research@dinis",
+     "account": "cl-3",
+     "project": "PrompTugal design cell, research lane",
+     "path": "/factory/dinis-cruz/cl-3/promptugal/research/agent.json"
+    },
+    {
+     "agent": "cl-3.conductor@dinis",
+     "account": "cl-3",
+     "project": "Account C's conductor (successor of conductor.c)",
+     "path": "/factory/dinis-cruz/cl-3/conductor/agent.json"
+    },
+    {
+     "agent": "cl-2.services.conductor@dinis",
+     "account": "cl-2",
+     "project": "The Factory of services (account B counterpart of cl-4.services.conductor)",
+     "path": "/factory/dinis-cruz/cl-2/services/agent.json"
+    },
+    {
+     "agent": "cl-1.send.conductor@dinis",
+     "account": "cl-1",
+     "project": "SG/Send (product cell)",
+     "path": "/factory/dinis-cruz/cl-1/send/agent.json"
+    },
+    {
+     "agent": "cl-8.knee-vr.conductor@dinis",
+     "account": "cl-8",
+     "project": "Knee VR cell",
+     "path": "/factory/dinis-cruz/cl-8/knee-vr/agent.json"
     }
-  ]
+   ]
+  }
+ ]
 }
