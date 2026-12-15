@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:06Z (gen 4)
+- blender-curator key and area checked by clone: Site__Agent__Studio 38e4f79 (key file only) and 0c09ef9 (area), good signatures (signing sha256:6f94f6578c915843). Asked the video agent to make F-0042's vault and seal its key to the curator, me and b.maestro. Curator 🟡 🙋 waiting on Dinis for where the Blender work lives.
+
 ## 2026-12-15 01:04Z (gen 4)
 - b.maestro gen 14 (01:03 UTC): infra has Dinis's words for the F-0042 repository; start the curator now (separate delivery, not under the editor cap). Started cl-2.services.blender-curator@dinis gen 1: https://claude.ai/code/session_01Kw9UwEZyQtx8d1jwLptw2n, 01:04:15 UTC; home Site__Agent__Studio cl-2/blender-curator/ (interim), cell services, workplace F-0042; vault via the video agent. Told b.maestro and the video agent.
 
