@@ -197,3 +197,13 @@ None went to Dinis.
 > So can you continue building this? This is fine. Just keep building here. It's okay. Unless generations 2 has started, which I don't think it has. So just keep building it here.
 
 - Supplements gen 2 is not started; gen 1 resumes and compacts when needed (it was at 763,918 tokens at 01:15Z). briefs/supplements-gen2.md stays for a later recycle.
+
+## 15 Dec 2026, ~01:38Z (this session, gen 2): My Knee Score recycle, the owner's name in history, the footer links
+
+> Keep building. I don't need to move the mail. All that stuff is public anyway. And yes, keep manually scrolling to the owner domain.
+
+Speech transcription; read as answers to my three questions:
+- "Keep building": cl-1.health.mykneescore keeps building in gen 1 and compacts when needed; no gen 2 (as for Supplements, 01:14:53Z).
+- "I don't need to move the mail. All that stuff is public anyway." read as "I don't need to remove the name": the site owner's name stays in Site__Agent__Conductor's public history (999f2d7); no history rewrite. It stays out of current files (d67029b).
+- "keep manually scrolling to the owner domain" read as "keep the links to the owner's domain": My Knee Score's footer links to the owner's domain stay.
+If any reading is wrong, Dinis corrects it here.

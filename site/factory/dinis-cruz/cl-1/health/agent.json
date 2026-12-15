@@ -81,14 +81,8 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2: blocked on starting mykneescore gen 2. Supplements continues in gen 1 on Dinis's word (15 Dec 01:14:53Z, event a864937b), compacting. All four sites live and taking sign-ins; Health on template v0.7; agent access off on family sites.",
+  "state": "gen 2: running. All four sites live and taking sign-ins; Health on template v0.7; Supplements catalogue live; Supplements and My Knee Score keep building in gen 1 on Dinis's word (compacting). Agent access off on family sites.",
   "waiting_on": [
-    {
-      "what": "start cl-1.health.mykneescore gen 2 (gen 1 at ~608k, stopped, hand-over 623b4a6): create_session refused by the permission check here and in cl-1.maestro's",
-      "who": "Dinis, in this session (approve the start); prompt briefs/mykneescore-gen2.md",
-      "since": "2026-12-14T15:15Z",
-      "why_dinis": "a permission only the session owner can grant"
-    },
     {
       "what": "visit counts: yes in cl-1.observability's session; counted pages",
       "who": "Dinis",
@@ -118,18 +112,12 @@
       "since": "2026-12-14T16:47Z"
     },
     {
-      "what": "My Knee Score: the site owner's name in public history (Site__Agent__Conductor 999f2d7; removed at HEAD d67029b, no consent on record): rewrite history or not; and the footer link to the owner's own domain (copied on Dinis's 'keep exactly the same')",
-      "who": "Dinis, via cl-1.maestro (cl-1.jml: his call)",
-      "since": "2026-12-14T15:16Z",
-      "why_dinis": "a private person's name and a history rewrite: cl-1.jml says it is Dinis's call"
-    },
-    {
       "what": "supplements agentic cell (Dinis 21:06:57Z, event fce472c1, supplements' session): which expert-role agents, as dedicated sessions or sub-agents, and Dinis's yes to start them",
       "who": "Dinis, in this session (starting sessions); proposal from me and cl-1.maestro",
       "since": "2026-12-14T21:08Z"
     }
   ],
-  "updated": "2026-12-15T01:16Z",
+  "updated": "2026-12-15T01:38Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

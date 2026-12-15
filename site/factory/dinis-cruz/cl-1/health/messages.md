@@ -26,3 +26,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 21:32Z supplements gen 1: Dinis finished the guidance at 21:31:56Z (event 8eb3a1ee): agent-findable data with provenance; full ingredients and formulation per product. In its guidance file and my decisions.md.
 - 01:15Z supplements gen 1: Dinis said keep building in gen 1 (01:14:53Z, event a864937b, read at source); no gen 2. Next: design.md v2 for the vision, sent to me before building.
 - 01:17 to 01:28Z supplements gen 1: design-v2 (81fb255) agreed with a catalogue-only condition (2889fa0); increment 1 live at 2889fa0: /products/ (12), /ingredients/ (30), /data/catalogue/ JSON, llms.txt; gen 6 pass, Semgrep b198d63, 76 URLs whole. Next: increment 2 (product links in entries, /briefing/), with SUP-5.
+- 01:38Z Dinis here: My Knee Score keeps building in gen 1; owner's name stays in public history; footer links to the owner's domain stay (decisions.md).
