@@ -81,20 +81,8 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2: blocked on the template's recycle-or-compact. All four sites live; Health on v0.9; MKS on v0.8; Supplements catalogue live.",
+  "state": "gen 2: running. All four sites live; Health v0.9, MKS v0.8; the whole cell compacts (Dinis left it to me, 17:12Z); keepers to move to Site__Agent__Health when it exists.",
   "waiting_on": [
-    {
-      "what": "cl-1.health.template stopped at 617k (hand-over Site__Template__Health-Check ce06fe1, docs/keeper/cl-1.health.template/restart.md): keep building in its session (compact) or start its gen 2; the Google twin and the template's other work wait on this",
-      "who": "Dinis, in this session",
-      "since": "2026-12-15T16:08Z",
-      "why_dinis": "a recycle needs his yes here (session starts are refused by the permission check); keep-building is his word"
-    },
-    {
-      "what": "visit counts: yes in cl-1.observability's session; counted pages",
-      "who": "Dinis",
-      "since": "2026-12-14T00:56Z",
-      "why_dinis": "needs Dinis's yes in cl-1.observability's own session (its rule); his conditions given in cl-1.health.mykneescore's session ~15:01 to 15:12Z: https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo"
-    },
     {
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis or a person he picks",
@@ -117,23 +105,17 @@
       "since": "2026-12-14T21:08Z"
     },
     {
-      "what": "cl-1.google.dev gen 7's key swap in Site__Template__Health-Check",
-      "who": "Dinis, in cl-1.health.template's session",
-      "since": "2026-12-15T02:30Z",
-      "why_dinis": "needs his yes in that session: https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
-    },
-    {
       "what": "Google Auth and Drive twin (Dinis 16:05:31Z): design agreed 16:08Z; cl-1.health.template builds googleTwin on G17's env in the next API version (review cl-1.google.dev gen 7, Semgrep)",
       "who": "cl-1.health.template",
       "since": "2026-12-15T16:07Z"
     },
     {
-      "what": "synthetic users (Dinis 16:05:31Z): which earlier work 'Esquito AI' means",
-      "who": "cl-1.maestro",
-      "since": "2026-12-15T16:07Z"
+      "what": "Site__Agent__Health created (role home and communication place for all health keepers; Dinis 17:12Z)",
+      "who": "cl-1.infra (via cl-1.maestro)",
+      "since": "2026-12-15T17:13Z"
     }
   ],
-  "updated": "2026-12-15T16:08Z",
+  "updated": "2026-12-15T17:13Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
