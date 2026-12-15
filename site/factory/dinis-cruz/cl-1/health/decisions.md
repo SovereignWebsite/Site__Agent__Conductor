@@ -290,3 +290,5 @@ With a screenshot of skeleton.health.sovereignweb.site on iPhone (top bar text o
 Follow-up, ~21:06Z (Dinis, here): "Actually can you remove MyKneeScore from this list". The family list is seven sites: Health, Metrics, Supplements, Skeleton, Simulation, Elbow, Ankle. Told all keepers and the template; mykneescore told not to add the bar, family section or cross-links unless Dinis asks it directly.
 
 Follow-up, ~21:07Z (Dinis, here): "and make it independent, just like the original" (about My Knee Score). Conductor's reading, to be confirmed against the keeper's plan: My Knee Score stands alone, as in its first version: no family bar, no cross-site menu or family links, its own name and look; owner footer links stay. Plan asked of cl-1.health.mykneescore before building.
+
+Follow-up, ~21:08Z (Dinis, here): "Then all other websites can be part of the same family. Can you also let chat gpt know about this". Family final: Health, Metrics, Supplements, Skeleton, Simulation, Elbow, Ankle. ChatGPT told through Site__Health__Skeleton docs/to-cg-1.md (asked of the skeleton keeper).
