@@ -1,5 +1,8 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T02:02Z
+- API v0.8 is built on review branch api-v0.8 (4d6d4e4): the profile note, typed paper scores and privacy wording. Review (gen 6) and Semgrep have been asked.
+
 ## 2026-12-15T01:42Z
 - No gen 2: Dinis said "Keep building" (cl-1.health.conductor's decisions.md, 15 Dec ~01:38Z). This session continues and compacts when needed.
 - my-area-design 49f0ef8 merged and live: serve-check 64/64, sign-in pop-up opens with 5 scopes and no errors.

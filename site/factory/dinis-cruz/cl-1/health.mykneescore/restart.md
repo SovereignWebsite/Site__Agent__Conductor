@@ -7,7 +7,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 ## Open now (keep this block current)
 - 2026-12-15T01:42Z: gen 1 keeps building (Dinis, 15 Dec ~01:38Z, "Keep building", in cl-1.health.conductor's session, its decisions.md); compact when needed, no gen 2. The owner's name stays in public history, and the footer links to the owner's domain stay.
 - Live: dev 49f0ef8 (My area redesign, reviewed, Semgrep dd06a92); serve-check 64/64.
-- Now: template API v0.8 (839004d, attested Semgrep 13374cc, manifest ae281117...347e) on a review branch: the profile note (free text, up to 500 characters) and typed paper scores (sheet('results', ..., { typedScore }), saveTyped). Every page moves to v0.8 first; privacy.html changes in the same commit.
+- 2026-12-15T02:02Z: API v0.8 on review branch cl-1-health-mykneescore/api-v0.8 (eb5a597, 4d6d4e4): profile in sheet('about') with a note (a v0.3 'profile' copied once); typed paper scores in sheet('paper'); privacy updated. 42 tests. Asked gen 6 and Semgrep; merge after both.
 - sg-obs: waits on Dinis's yes in cl-1.observability's session (conditions in the hand-over below).
 - Licence round open; JML passed at 623b4a6 (Site__Agent__JML cde9114).
 
