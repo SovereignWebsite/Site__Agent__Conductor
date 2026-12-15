@@ -14,3 +14,9 @@ Source read: the vault cloned read-only with its published read key, sgit-ai 0.2
 ## 14 Dec 2026, 13:51Z to 13:53Z: the first sign-in check
 
 Events in this session: 9ee9ba48-a6f6-4277-8ff0-d57b49ba9a45 (13:52:19Z, "Humm, just tried it and it says that the signin is not enabled") and fa43e8ef-19de-4ef5-9b8e-71822923a063 (13:53:37Z, "Ok I got this", with the report screenshots). Dinis opened /supplements/ on his iPhone (sign-in closed, as designed), then, on my pointer, /supplements/?check=1, and sent screenshots of the report: "Ok I got this". Report: 13:52:50Z signed in, scopes 5; 1. folder, sheet and app data file found or made: passed; 2. check entry added, edited and ticked: passed; 3. a 9437184-byte generated photo in 2 chunks (resumable start 200 with Location readable; 308 with Range bytes=0-8388607; final 200), read back: passed; 4. entry, tick and photo removed: passed. Per the start prompt, public sign-in may open after review, Semgrep and a person's first sign-in: the commit that opens it (Site__Health__Supplements 942ec2d) goes to review and Semgrep first.
+
+## 15 Dec 2026, 01:14:53Z: keep building here (event a864937b-af6a-8a1c-a5e8-52e9d2494de4)
+
+> So can you continue building this? This is fine. Just keep building here. It's okay. Unless generations 2 has started, which I don't think it has. So just keep building it here.
+
+Gen 1 had stopped for recycling at 712k (cl-1.health.conductor gen 2, 14 Dec 15:14Z); gen 2 had not started. On Dinis's word gen 1 resumes and builds the vision in guidance/2026-12-14__dinis__supplements-vision.md, compacting when it must. The conductor is told, so it does not start gen 2.

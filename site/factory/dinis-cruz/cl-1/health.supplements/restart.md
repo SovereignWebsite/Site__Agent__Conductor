@@ -1,5 +1,7 @@
 # cl-1.health.supplements@dinis: restart
 
+## NOTE: gen 1 resumed on Dinis's word (15 Dec 01:14:53Z); this hand-over stands for whenever gen 2 starts.
+
 ## HAND-OVER from gen 1 to gen 2 (written 2026-12-14T15:14Z, date -u)
 
 Gen 1 (session_018yvwtM24zpDLUJA5ZcCUL7) stopped new work at 712k context, on cl-1.health.conductor gen 2's word (15:14Z). cl-1.maestro starts gen 2.
