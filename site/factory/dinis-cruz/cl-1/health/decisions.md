@@ -261,7 +261,7 @@ Read as: tell Dinis here when Site__Health__Skeleton exists; the partner kit for
 
 Read as: start cl-1.health.skeleton now, a member of this cell; it builds on ChatGPT's open PRs #1 (atlas-01) and #2 (atlas) in Site__Health__Skeleton. Large files (models, archives, images) go in a vault, not the repository. Models: open source we can cite and credit, and could contribute back to; read as the site being non-commercial, so a non-commercial licence is acceptable where its terms also allow public display and redistribution on our site (MyoSkeleton's "no redistribution" and AMASS's terms still rule those out); prefer the most open licence (CC0, CC BY, MIT, Apache) where two will do.
 
-## 15 Dec 2026, ~19:05Z (this session, gen 2): an anonymous visitor identifier
+## 15 Dec 2026, ~19:04Z (this session, gen 2): an anonymous visitor identifier
 
 > And yes, keep counting the page views for return visitors. Although we should have a unique identifier for the visitors. We should just know that they are a visitor. We should have a unique identifier. We should not know who they are, but we should at least have a unique identifier. So yes, so you can put that into their local storage, right? So we're not using any cookies, correct? Yes, we just put that on local storage, and it's just a hash, unique hash per user. In fact, per session, right? So that means that if they kill the session, if they're using a different browser, it'll be different, which is okay. They should survive restart, right? Ideally, of the browser.
 
