@@ -13,6 +13,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 14:30 UTC: build 50 installed and running on Dinis's Mac
+
+- Dinis's screenshots (this session): TestFlight "What to Test" for 0.1.158 (50), then the app open on macOS: sidebar Decisions, Follow-ups, Inbox, People, Organisations, Introductions, Drafts, Import, Cards and keys, Agents, Workflows, Vault apps, About; Decisions shows "A CRM vault" with a Vault key field (Paste, Open) and "Try a made-up decision" (demo data). Real vault opening waits on 0005 to 0007 (his call 14:27).
+
 ## 15 Dec 2026, 14:30 UTC: CRM app runs on Dinis's Mac too
 
 - Dinis, in this session, with a TestFlight screenshot: "note that I can also install that CRM on my laptop via Test Flight". The screenshot shows SGit CRM 0.1.158 build 50 (released 9 Dec, expires 9 Mar 2027) installing on his Mac, "Works on this Mac". So 0005 (pin), 0006 (Face ID) and 0007 (seal-for) must hold on macOS as well (Touch ID or the Mac's own unlock instead of Face ID); no real vault key on the Mac either until they pass.
