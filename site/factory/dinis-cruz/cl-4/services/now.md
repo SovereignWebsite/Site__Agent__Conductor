@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **08:18 UTC, 15 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
+
 - **07:20 UTC, 15 Dec (date -u), compaction:** context compacted right after the 07:19 wake (about 780k used against the 784k threshold; get_session reported 779,977 just after). Area files reread; standing rules unchanged.
 
 - **07:19 UTC, 15 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
