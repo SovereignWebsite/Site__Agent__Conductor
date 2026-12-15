@@ -59,6 +59,7 @@ Updated 2026-12-15 19:11Z. Cost so far: 20.09 USD, context 358,018 tokens (get_s
 - 19:10Z health.site: visitor-id code passed (f84be5b); consent question also filed to cl-1.decisions (Site__Agent__Health 50c9753, options A live, B ask first, C hold). Told it v1.3.1 already fixes the panel wording and may land with visitor false; the id waits on the decision.
 - 19:13Z Dinis here: a "what if" simulation agent on a digital body. Started cl-1.health.simulation (session_018yvwtLfC9K3Ht8zFUAApiQ, brief 7a03890); Site__Health__Simulation asked of cl-1.infra. Research and three hypotheses before code; his own health details kept out of public files.
 - 21:04Z Dinis: connect all the health sites. cl-1.health.site leads one family list and bar (8 sites); every keeper copies it; template to freeze it later; skeleton to fix its overlapping bar on iPhone and offered Elbow and Ankle for now.
+- 22:09Z Dinis: template keep building; close ChatGPT PRs; MKS removes only the family bar (restore the rest; it moves to mykneescore.com); visitor id on and in the policy. All routed.
 ## Gen 1 log
 
 - 13:24Z started by cl-1.maestro (start-prompt.md). Read CLAUDE.md, START.md, the cell-conductor skill (draft v0.1), the health-check hand-over (AgileCell__Product__Health-Check b9fb148, 5e2a097).
