@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:56Z (gen 4, later)
+- rec-07 "ChatGPT sessions sharing one vault": Dinis in the video agent's session, verbatim: "Yes please brief editor-2 to start it". Brief is in Studio 54a2199. Editor-2 (~385k tokens, 16.22 USD) stays on and will not be archived after rec-04; it recycles at 600k. Its text goes to the F-0041 delivery repository and its media to vault 1xbx1xfl, with no paid generation before the fact-check and Dinis's yes. rec-04 portrait: two likely OCR misreads, which the video agent is checking by eye before 11:30.
+
 ## 2026-12-15 01:56Z (gen 4)
 - b.social (~02:30 by its clock): Dinis typed his yes in b.social's session for SAGRES 11:00, rec-04 12:00 and rec-05 13:00 UTC. rec-05 is final version only, no fallback. He confirmed the club names (Benfica, Porto) and the ElevenLabs terms. SAGRES is staged (title tag stripped); it goes to Buffer only after the video agent's clean OCR check. rec-04 and rec-05 need final and checked files 30 min before their slots. Editor-3's v1.0 push waits on Dinis's answer about SG_SEND_ACCESS_TOKEN in its session. Video agent told.
 
