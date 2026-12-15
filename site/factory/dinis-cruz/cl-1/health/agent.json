@@ -24,7 +24,10 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "work": [
-      "SovereignWebsite/AgileCell__Service__Health dev (charter, cell.json, backlog; key f80e317, seed 45a2238)"
+      "SovereignWebsite/AgileCell__Service__Health dev (charter, cell.json, backlog; key f80e317, seed 45a2238)",
+      "SovereignWebsite/Site__Health__Skeleton dev (keeper until its own keeper starts; key a479622, partner kit 073c29a)",
+      "SovereignWebsite/Site__Health__Elbow dev (created 953a680; keeper to follow)",
+      "SovereignWebsite/Site__Health__Ankle dev (created 4226766; keeper to follow)"
     ],
     "proposed": "proposal.md: cell repository and one Site__ repository per site, to be created by cl-1.infra on Dinis's yes",
     "read": [
@@ -122,12 +125,12 @@
       "why_dinis": "creating a repository needs his yes in cl-1.infra's session"
     },
     {
-      "what": "skeleton delivery (Dinis ~17:14Z): research pass running; repository Site__Health__Skeleton (skeleton.health.sovereignweb.site) asked of cl-1.infra; 'knee VR' pattern and ChatGPT brief route asked of cl-1.maestro; then the keeper cl-1.health.skeleton; plus Site__Health__Elbow and Site__Health__Ankle (Dinis ~17:18Z), same yes in cl-1.infra's session",
-      "who": "research sub-agent; cl-1.infra (Dinis's yes in its session); cl-1.maestro",
-      "since": "2026-12-15T17:15Z"
+      "what": "skeleton delivery: keeper cl-1.health.skeleton (dedicated session, home Site__Agent__Health once it exists); ChatGPT joins via docs/partner-kit.md",
+      "who": "Dinis (passes the partner kit link to ChatGPT; yes to starting the keeper)",
+      "since": "2026-12-15T17:31Z"
     }
   ],
-  "updated": "2026-12-15T17:27Z",
+  "updated": "2026-12-15T17:31Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
