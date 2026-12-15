@@ -1,5 +1,11 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T17:45Z
+- Live on dev e8e2c4f: observability (sg-obs v1.1.0 on 34 public pages, What this page sent panel, events; 8214391), debug mode (06b150a, follow-up e8e2c4f). Gen 7 and Semgrep passed each.
+- In review: sg-obs-country c4e6a50 (v1.2.0, country from time zone; Dinis's yes, conductor decisions.md 5e8b193).
+- Twin of Google sign-in and Drive: cl-1.health.template builds googleTwin; My Knee Score opts in when it ships. Synthetic users (the sgit synthetic clients pattern) follow.
+- Next: speed (needless Drive reads, slow pages).
+
 ## 2026-12-15T15:33Z
 - Merged to dev fddf6dd: request-timings (/admin/requests.html) and timings-hardening, plus mks-12 (f1b317d). Gen 7 and Semgrep passed each; nothing is open from either. Nothing in review. sg-obs waits on Dinis.
 
