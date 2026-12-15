@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 15:46 UTC: T1 closed; landing done; W1 with infra
+
+- infra landed T1 plus the 60 plus fixups on Site__Tool__CRM dev (3d2c60c..28c73af) on Dinis's yes in its session (15:20). crm.security gen 5: T1 CLOSED (dev TRUSTED list and live /app/trusted.js hold the three keepers only, no blackhat-eu key). Pages still failed on /workshop/ axe: W1 (Site__Agent__LLM 080bd8f) PASS by me and crm.security, with infra for Dinis's yes.
+- Built and in review (llm-dev gen 11): F5 person page, E1 write to them (drafts only), E2 links and thread headers; next S1 search, S2 home, S3 day view. iOS 0005 to 0009 PASS, with cl-1.ios.crm for Dinis's yes. Key resets done (Security 8846b81, LLM aae6fe0).
+
 ## 15 Dec 2026, 15:34 UTC: unlock caching; CRM ideas brief
 
 - Dinis, typed in this session ~15:29 UTC, verbatim: "yes but this can't be every time I reload the page ... we need to have some caching here (the best place to put it is on local storage using a per-device PKI key, where we use web crypto to create the keys, and the private key is never exposed)". iOS 0009 (Secure Enclave wrap key, one unlock per session, 5 min background / 8 h) by crm.ios gen 2; web check by llm-dev gen 11.
