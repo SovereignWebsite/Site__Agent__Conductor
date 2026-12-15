@@ -32,7 +32,7 @@
       "SovereignWebsite/Site__Health__Metrics dev (copy source: family.css, vendor test; later upload and records modules)"
     ]
   },
-  "state": "gen 1 building again on Dinis's word (15 Dec 01:14Z): the supplements vision (guidance/2026-12-14__dinis__supplements-vision.md). Site live on dev 942ec2d with sign-in open.",
+  "state": "moved: see moved_to",
   "waiting_on": [
     {
       "what": "cl-1.jml gen 8 to check SU1 and SU2 fixes; licence round with cl-1.licence-to-operate gen 4",
@@ -45,5 +45,6 @@
       "since": "2026-12-14T01:42Z"
     }
   ],
-  "updated": "2026-12-15T01:28Z"
+  "updated": "2026-12-15T17:33Z",
+  "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.supplements/"
 }

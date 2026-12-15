@@ -282,7 +282,8 @@
           "agent": "cl-1.health.supplements@dinis",
           "account": "cl-1",
           "project": "Supplements: a record of the supplements a person takes, with Google sign-in and Drive storage (keeper, under cl-1.health.conductor)",
-          "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json"
+          "path": "/factory/dinis-cruz/cl-1/health.supplements/agent.json",
+          "moved_to": "https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.supplements/"
         },
         {
           "agent": "cl-3.promptugal.research@dinis",

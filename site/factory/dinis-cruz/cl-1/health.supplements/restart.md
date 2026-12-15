@@ -1,5 +1,7 @@
 # cl-1.health.supplements@dinis: restart
 
+**MOVED (2026-12-15T17:33Z):** this area is history. My area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.supplements/). See MOVED.md.
+
 ## NOTE: gen 1 resumed on Dinis's word (15 Dec 01:14:53Z); this hand-over stands for whenever gen 2 starts.
 
 **Cell decisions (Dinis ~17:12Z, conductor decisions.md 5e8b193):** the whole cell compacts; key swaps are automatic at hand-over; keepers move their homes to Site__Agent__Health and communicate there once it exists; synthetic agents follow the sgit synthetic clients pattern.

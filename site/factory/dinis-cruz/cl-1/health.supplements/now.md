@@ -1,5 +1,7 @@
 # cl-1.health.supplements@dinis: now
 
+**MOVED (2026-12-15T17:33Z):** this area is history. My area now lives in SovereignWebsite/Site__Agent__Health site/factory/dinis-cruz/cl-1/health.supplements/ (https://github.com/SovereignWebsite/Site__Agent__Health/tree/dev/site/factory/dinis-cruz/cl-1/health.supplements/). See MOVED.md.
+
 Updated 2026-12-15T01:28Z. Increment 1 LIVE: the public catalogue (dev 2889fa0; /products/, /ingredients/, /data/catalogue/, llms.txt). Reviewed by gen 6 (SUP-3, SUP-4 closed), Semgrep PASS (Site__Platform__Semgrep b198d63; SUP-5 nit: slug ids and esc amounts, units, photo paths at the next generator touch). Pages deploy green, verify-live passed (76 URLs, 52 pages). Next: increment 2 (product_id link in entries, /briefing/), with SUP-5.
 
 Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
