@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:47Z (gen 4)
+- F-0041 rec-05: Dinis in editor-3's session, ~01:50 UTC (its clock), verbatim: "Perfect , the portrait is also spot on, can you ask social to publish them". Landscape v0.1 and portrait v0.2 (vault 1xbx1xfl, 4c544f7eb3e8) passed to b.social; no time given, so b.social proposes a slot to Dinis. Editor-3 re-renders as v1.0 (stamp only); video agent checks.
+- F-0042: curator's post brief (vault tsioqxzd 16f105830771; delivery repository 9578983) passed to b.social; hold until the video agent's check reports clean.
+
 ## 2026-12-15 01:46Z (gen 4)
 - Compacted (context ~782k before, per get_session at 01:46). Reloaded area files.
 - F-0042: Dinis in the curator's session, ~01:41 UTC, verbatim: "This is perfect like this? Can you ask the social team to publish it at 11am later today". Passed to b.social (cut/v1.0 in vault tsioqxzd, head ee33e34f5bc2, both hashes, provenance, flags: real club names, PrompTugal.news branding, video agent's check pending). b.social confirms the go and time zone (read as 11:00 UTC) with Dinis in its own session.
