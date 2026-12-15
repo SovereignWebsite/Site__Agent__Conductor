@@ -13,7 +13,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
-## 15 Dec 2026, 15:53 UTC: Dinis: protect the crm-vault-key
+## 15 Dec 2026, 15:46 UTC: Dinis: protect the crm-vault-key
 
 - Dinis, typed in this session: "yes, protect the crm-vault-key". Covered by iOS 0009 (Secure Enclave wrap, one unlock per session; crm.security PASS), in vault 1geidrz3 57c8638d5097 for cl-1.ios.crm.
 
