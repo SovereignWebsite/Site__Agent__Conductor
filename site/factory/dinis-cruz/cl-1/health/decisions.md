@@ -266,3 +266,15 @@ Read as: start cl-1.health.skeleton now, a member of this cell; it builds on Cha
 > And yes, keep counting the page views for return visitors. Although we should have a unique identifier for the visitors. We should just know that they are a visitor. We should have a unique identifier. We should not know who they are, but we should at least have a unique identifier. So yes, so you can put that into their local storage, right? So we're not using any cookies, correct? Yes, we just put that on local storage, and it's just a hash, unique hash per user. In fact, per session, right? So that means that if they kill the session, if they're using a different browser, it'll be different, which is okay. They should survive restart, right? Ideally, of the browser.
 
 Read as: visit counting adds an anonymous visitor id: a random value made in the browser (not derived from anything about the person), kept in localStorage (no cookies), sent with each count note so returning visitors can be counted; it survives browser restarts, and is new in another browser or after site data is cleared. It never identifies who someone is and is never linked to their Google account or health data. Each site's privacy page says so; Do Not Track, Global Privacy Control and Pause still send nothing (and Pause removes the id).
+
+## 15 Dec 2026, ~19:10Z: cl-1.health.template keeps building (relayed by cl-1.health.mykneescore)
+
+Dinis, in cl-1.health.mykneescore's session, ~19:10Z, verbatim (as relayed; not yet read at source): "Yes, can you tell it to keep building? You don't need to start the second generation. Tell them to just keep going." About cl-1.health.template at its 600k pause. Relayed to the template by mykneescore.
+
+## 15 Dec 2026, ~19:06Z: skeleton keeper confirmed (in its session)
+
+Dinis to cl-1.health.skeleton, ~19:06Z (as relayed): "Yes. Go ahead ... create the first version so I can see on the website ... all the great work that ChatGPT has done". Landed as bd19550 before review at his ask.
+
+## 15 Dec 2026, 19:09 to 19:10Z: schedules off (via cl-1.maestro)
+
+cl-1.maestro, on Dinis's word in its session ("pause those sessions and also pause the refresh for now"), corrected at 19:10Z: all schedules off, agents reactive; recycle and compact rules unchanged; reports to the maestro only for what needs Dinis or changes the registry.

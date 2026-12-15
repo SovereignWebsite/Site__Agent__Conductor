@@ -51,3 +51,7 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 
 - 19:09Z cl-1.health.site: visitor-id code passed (87cfeb8, HS-OBS-1/2 fixed f84be5b); HS-OBS-3 consent to Dinis and cl-1.decisions (Site__Agent__Health 50c9753); no merge of the id until decided; seed-csp after Semgrep. Replied 19:10Z: panel wording fixed in v1.3.1, may land with visitor false.
 - 19:10Z compaction recorded (781,719 tokens after).
+- 19:09 to 19:10Z cl-1.maestro: schedules off, agents reactive (Dinis); report only what needs Dinis. Relayed to the cell.
+- 19:10Z cl-1.health.skeleton: Dinis confirmed (~19:06Z); key 7771611, PRs #1 and #2 squashed bd19550, area in Site__Agent__Health 69c826c; review asked of gen 7; asks Semgrep attest bd19550 and its sealed write key. Sealed 19:11Z.
+- 19:10Z cl-1.health.mykneescore: Dinis ~19:10Z: template keeps building, no gen 2 (decisions.md).
+- 19:10Z cl-1.health.site: sg-obs v1.3.1 visitor false on cl-1-health-site/sg-obs-131 (e4fd54a); sg-obs-vid parked.
