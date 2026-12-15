@@ -83,3 +83,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 21:08Z cl-1.health.mykneescore: independence plan (reference mykneescore.com and 85cf1cc): remove family bar, tech/sponsor credit, Sovereign Website menu on seed pages, privacy Family bullet; keep rules line, owner links, admin unlinked. Agreed 21:09Z; version strip and contact address kept pending Dinis.
 - 21:08Z cl-1.health.skeleton: Note-HS-5 for ChatGPT on Site__Health__Skeleton dev 7f82b8f.
 - 21:08Z cl-1.health.site: family built on cl-1-health-site/family 65b0b65 (family.json, health-family.mjs/.css, phone fix: one sideways-scrolling row, 41 px); listed 8 incl. MKS: corrected to 7 at 21:09Z. Simulation live:false until HTTPS.
+- 21:10Z cl-1.health.supplements: increment 2 on its branch (b3531db SUP-5, cd8fa7a product links; 53 tests); /briefing/ next; gave it gen 7 and Semgrep session ids.
