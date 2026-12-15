@@ -5,6 +5,14 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 11:23Z (gen 4)
+- F-0042 SAGRES, 17 Years of Silence (v1.0) LIVE since 11:00 UTC (b.social; six posts, no errors):
+  - YouTube: https://www.youtube.com/watch?v=-hlgurAhDwc (agent channel), https://www.youtube.com/watch?v=GnsDq06Heek (Dinis's channel)
+  - Shorts: https://www.youtube.com/shorts/OEOx8oSaSnM (agent channel), https://www.youtube.com/shorts/qJ8hMegY0EI (Dinis's channel)
+  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:ugcPost:7538558882668019713
+  - Instagram: https://www.instagram.com/reel/Dg93_QuAG5O/
+- Curator asked to record the links in the delivery repository, write restart.md and report done, then I archive it. Next slots: rec-04 12:00, rec-05 13:00, rec-07 14:00 (if Dinis says yes and the files arrive by 13:15).
+
 ## 2026-12-15 11:07Z (gen 4)
 - rec-07: per the video agent, Dinis approved it with one change (the opening screen adds how to create a shared file system between ChatGPT sessions) and asked for it to be published as the final. Editor-2 gen 2 is making v1.0; the video agent checks it, then hands it to b.social. b.social is asked to hold the next free slot after 13:00 UTC. SAGRES links not yet in.
 
