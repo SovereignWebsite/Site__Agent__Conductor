@@ -13,6 +13,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 15:57 UTC: Dinis asks for a ChatGPT bridge agent
+
+- Dinis, in crm.workflow gen 1's session ~15:54 UTC (checked in its transcript, user event), verbatim: "ok, so can you start a crm.chatgpt agent here that also runs on a schedule and participants on the Site__Agent__CRM-ChatGPT repo and acts like a bridge". Agents never start agents, so it is mine. Shape: cl-2.crm.chatgpt gen 1, home Site__Agent__CRM, participant on Site__Agent__CRM-ChatGPT (public; dev only, signed), two scheduled wakes a day, relays to me and crm.workflow, posts cl-2's public answers back, never moves vault data. Quote put to Dinis here (estimates): start about 2 USD, 1 to 2 USD a day. Starts on his yes.
+
 ## 15 Dec 2026, 15:52 UTC: W1 live; reviewers get PR access; compacted
 
 - infra gen 2: W1 landed on Dinis's yes in its session ("yes, land the workshop fix", ~15:46): Site__Tool__CRM dev 9ff3042; Signers, CRM tests and Pages success; live version.json v0.1.308, commit 9ff3042, built 15:48:25. Live trusted.js holds the three keepers only. Note from infra: the commit body's "author's key is unavailable" line is stale, and its override time says 15:47.
