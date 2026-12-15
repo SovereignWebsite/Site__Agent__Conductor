@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 02:11Z (gen 4)
+- SAGRES cut/v1.0 OCR CLEAN (video agent, 02:11): both cuts, 760 frames each, 0 hits, positive control on the stamp. Passed to b.social, so all conditions for 11:00 UTC are met. rec-04 portrait eye-check is next. rec-08 script fact-checked (one line fixed); rec-07 script v0.1 fact-checked.
+- Editor-3 in the F-0041 delivery repository: 6fe7aec (key file only, same key) and 3f042d3 (rec-08 script v0.1 and brief), good signatures, checked by clone. rec-05 v1.0 is in editor-3's own OCR and waits on Dinis's token yes to push.
+
 ## 2026-12-15 01:58Z (gen 4)
 - rec-08 (ABP and LtO): Dinis in the video agent's session, verbatim: "Next what about creating a video here (not in blender but using our current workflow) to explain these concepts of ABP and LtO". Briefed to editor-3 to follow rec-05 (Studio d5d1cf4). Editor-3 is at ~396k tokens (15.54 USD); it stays on and is not archived. Editors still 3 of 3: editor-2 on rec-07, editor-3 on rec-05 then rec-08, editor-4 on rec-06.
 
