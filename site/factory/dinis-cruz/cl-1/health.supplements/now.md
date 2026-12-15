@@ -2,6 +2,8 @@
 
 Updated 2026-12-15T01:18Z. Building the vision (design-v2.md). Increment 1, the public catalogue: branch cl-1-health-supplements/catalogue-v1, 98f0c73 (12 products with formulation and provenance, 30 ingredients, JSON for agents, 44 pages, llms.txt); review (gen 6) and Semgrep requested. Next: increment 2 (link entries to catalogue products; the expert briefing).
 
+Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
+
 ## Live (Site__Health__Supplements dev 942ec2d, https://supplements.health.sovereignweb.site)
 - Home, /supplements/ (tick by day grouped by time of day; add, edit, delete; form, route, times of day; ingredients per nutrient; label photos; list and timeline; daily totals vs UK RNI and EFSA UL, flagged incomplete where amounts are missing), /privacy/ and /terms/ per AgileCell__Service__Health privacy-and-terms.md, "Contact us" agent@riskmandate.ai in every footer, family bar and footer on every page.
 - Google: G17 v0.10.0 from the template's frozen API v0.3 (site/api/v0/v0.3/, manifest sha256 f7eeda17...0303, checked by tests/api.test.mjs); stay signed in on this device for at most the token's hour (persist 'device', family decision 2b3cdbf; privacy wording e7023a1); client health-supplements in config.js. **Sign-in OPEN** (signInOpen true, from 14 Dec 13:56Z; first sign-in check passed by Dinis 13:53Z; review gen 6, Semgrep a2e22fa).
