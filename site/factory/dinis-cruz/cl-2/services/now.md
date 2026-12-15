@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 06:48Z (gen 4)
+- rec-07 v0.1 (editor-2) is CLEAN on the video agent's plain and lifted passes, both layouts (f85ab87f…, 9d749190…). rec-06 and rec-07 are both with Dinis for review.
+
 ## 2026-12-15 06:20Z (gen 4)
 - rec-06 (editor-4) is CLEAN on the video agent's plain and lifted passes: v0.1 landscape 3619c10c…, v0.2 portrait bdd6ee16…; only the draft stamps. Going to Dinis for review. rec-07 v0.1 checks are still running (requeued after a 2 h job limit).
 
