@@ -213,3 +213,4 @@ If any reading is wrong, Dinis corrects it here.
 > keep building in generation 1.
 
 - Read as the rule for the cell's members now: keep building in the current generation and compact when needed, rather than recycling at 600k (supersedes, for this cell, the 14 Dec brief's "agents recycle at 600k"). A new generation only for a broken session or on Dinis's word. Each member keeps restart.md's top block current so a compaction loses nothing.
+- Correction 01:40Z (cl-1.maestro's caution): applying it to the whole cell was my reading. Recorded as applying to Supplements and My Knee Score; asked Dinis whether every member compacts instead of recycling.
