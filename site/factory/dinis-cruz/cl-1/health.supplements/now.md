@@ -1,6 +1,6 @@
 # cl-1.health.supplements@dinis: now
 
-Updated 2026-12-15T01:18Z. Building the vision (design-v2.md). Increment 1, the public catalogue: branch cl-1-health-supplements/catalogue-v1, 98f0c73 (12 products with formulation and provenance, 30 ingredients, JSON for agents, 44 pages, llms.txt); review (gen 6) and Semgrep requested. Next: increment 2 (link entries to catalogue products; the expert briefing).
+Updated 2026-12-15T01:21Z. Building the vision (design-v2.md; conductor agreed 01:17Z: catalogue in site/data/, published vault data only, a catalogue not anyone's stack). Increment 1, the public catalogue: branch cl-1-health-supplements/catalogue-v1 at 2889fa0 (98f0c73 passed by gen 6 with nits SUP-3, SUP-4, both fixed in 2889fa0); re-review and Semgrep of 942ec2d..2889fa0 requested. Next: merge, deploy, verify-live; then increment 2.
 
 Compaction: 2026-12-15T01:19Z, context 764k of a 784k threshold after the summary; reloaded restart.md, now.md, setup.json and role.md.
 
