@@ -96,7 +96,7 @@
       "name": "cl-1.health.simulation@dinis",
       "session": "session_018yvwtLfC9K3Ht8zFUAApiQ",
       "role": "what-if simulations on a digital body",
-      "workplace": "Site__Health__Simulation (being created by cl-1.infra)",
+      "workplace": "Site__Health__Simulation (created 20:09Z, IaC e27e536)",
       "home": "Site__Agent__Health cl-1/health.simulation/",
       "brief": "briefs/simulation.md",
       "started": "2026-12-15T19:13Z"

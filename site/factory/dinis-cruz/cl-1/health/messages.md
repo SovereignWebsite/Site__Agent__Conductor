@@ -68,3 +68,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 19:46Z cl-1.health.site: sg-obs v1.3.1 (visitor off) live, Site__Health 884d4ce (gen 7; Semgrep 28275af, 95aa3d8); 120 URLs whole; nothing stored. Visitor id waits on Dinis.
 - 19:47Z cl-1.health.mykneescore: change control live v0.1.31 (33ec3f4), /admin/changes/ with release notes 14 and 15 Dec (gen 7 checked, Semgrep attested); an article per merged release from now on.
 - 19:54Z cl-1.health.skeleton: review fixes live bca9940 (gen 7 re-review pass, Semgrep sk-fixes record): family CSP on all 8 pages, official three r180. Open SK-5, SK-8, an SPL image awaiting Dinis. Next: rig plan to Dinis incl. simulation needs.
+- 20:09Z cl-1.infra: Site__Health__Simulation created (IaC e27e536, Dinis "Yes and yes" in its session), dev ac36ba1. Told the simulation keeper to attach and start H1 Tier A.
