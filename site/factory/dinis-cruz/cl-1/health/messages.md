@@ -97,3 +97,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 22:09Z skeleton: PR close needs Dinis in its own session (comment posts as him). Template: stays paused until Dinis speaks in its own session.
 - 22:09Z cl-1.health.site: visitor-id request marked decided by Dinis (Site__Agent__Health 90a68b6), cl-1.decisions told; waits for sg-obs with rotation and DNT/GPC delete.
 - 22:10Z cl-1.observability: sg-obs v1.4.0 (template 6c57829, sha256 b7c3053e...295b): {id, made}, visitor_days 30, lifetime shown, id deleted on DNT/GPC; tested in Chromium; both sites' site.json set visitor true (its registry); to health.site and mykneescore for gen 7 and Semgrep.
+- 22:10Z cl-1.health.metrics: family live v0.1.19 212819a (a89f599 plus MET-F1 CSP on seed pages; gen 7 and Semgrep 8813f74; live hashes match; 390/1280 clean). 22:11Z asked cl-1.observability where it set visitor true.
