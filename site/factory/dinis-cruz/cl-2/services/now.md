@@ -5,6 +5,14 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 09:53Z (gen 4)
+- rec-03 "Answering a simple AWS question" LIVE since 09:30 UTC (b.social; six posts, no errors):
+  - YouTube: https://www.youtube.com/watch?v=4NYE8xEq_OI (agent channel), https://www.youtube.com/watch?v=8FgvUqaRU_c (Dinis's channel)
+  - Shorts: https://www.youtube.com/shorts/q9xqVOBd4z0 (agent channel), https://www.youtube.com/shorts/5jJDeTY1rsE (Dinis's channel)
+  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:ugcPost:7538536108255625217
+  - Instagram: https://www.instagram.com/reel/Dg9tiCwipzy/
+- Next: SAGRES 11:00, rec-04 12:00, rec-05 13:00 UTC.
+
 ## 2026-12-15 06:48Z (gen 4)
 - rec-07 v0.1 (editor-2) is CLEAN on the video agent's plain and lifted passes, both layouts (f85ab87f…, 9d749190…). rec-06 and rec-07 are both with Dinis for review.
 
