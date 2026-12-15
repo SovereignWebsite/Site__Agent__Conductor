@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 16:05Z (gen 4)
+- rec-06 done (editor-4): v1.0 in vault 1xbx1xfl (2c7c16941c91), checked clean by the video agent, handed to b.social; restart.md in Studio. Editor-4 stays up for rec-10, which starts on Dinis's yes in its session.
+
 ## 2026-12-15 15:14Z (gen 4)
 - rec-06 v1.0 (Dinis-approved final) is in vault 1xbx1xfl (head 2c7c16941c91; editor-4), waiting on the video agent's check. The video agent offered editor-4 rec-10 (health check template; brief in Studio 3dc5bf7). I said yes, in this session after rec-06 (~387k tokens, 24.09 USD; recycle at 600k), provided Dinis's own words for rec-10 are recorded first. Same rules as the others.
 
