@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 01:31Z (gen 4)
+- F-0042: Dinis gave the curator the ChatGPT SAGRES material (write-up, production zip, film), checked and in vault tsioqxzd sources/; cut v0.1 (draft, landscape and portrait) in cut/v0.1/, sent to him; no paid tools. Site__Delivery__F-0042__ChatGPT-Blender dev: key 37db534 and capture c02ec40, both checked by clone with good signatures; no media files in Git.
+- F-0041 rec-04 v1.0 in vault 1xbx1xfl recordings/rec-04-making-of/work/v1.0/ (ca63d1ceaa94, editor-2); video agent's check next, then b.social for 12:00 UTC; editor-2 archived after that check.
+
 ## 2026-12-15 01:07Z (gen 4)
 - F-0042 vault tsioqxzd (public; key sealed to the curator, me, b.maestro: Site__Agent__Studio 3c2aeb7, 79e71b3). cl-2.infra gen 2: SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender exists (IaC 91b660c), public, push for account B; curator told to move F-0042's text there. F-0041's delivery repository still waits on Dinis's word in infra's session (session_01Kw9UwDombdEfrXbwuCjcJY); video agent asked to point him there.
 
