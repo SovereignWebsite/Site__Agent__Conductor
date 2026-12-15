@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-15 01:40Z. Cost so far: 20.09 USD, context 358,018 tokens (get_session, 15:11Z). Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-15 02:21Z. Cost so far: 20.09 USD, context 358,018 tokens (get_session, 15:11Z). Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -42,6 +42,7 @@ Updated 2026-12-15 01:40Z. Cost so far: 20.09 USD, context 358,018 tokens (get_s
 - 01:28Z Supplements catalogue (increment 1 of Dinis's vision) live at 2889fa0, reviewed and attested; products and ingredients only, never who takes them.
 - 01:38Z Dinis here: My Knee Score keeps building in gen 1 (no gen 2); owner's name stays in history; footer links stay. Unblocked.
 - 01:40Z Dinis: "keep building in generation 1": members compact instead of recycling (role.md); told all five.
+- 02:21Z My Knee Score live on template v0.8 (de1672b): typed paper scores and the profile note Dinis asked for; reviewed (gen 7) and attested.
 
 ## Gen 1 log
 

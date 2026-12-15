@@ -81,7 +81,7 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2: running. All four sites live and taking sign-ins; Health on template v0.7; Supplements catalogue live; Supplements and My Knee Score keep building in gen 1 on Dinis's word (compacting). Agent access off on family sites.",
+  "state": "gen 2: running. All four sites live and taking sign-ins; Health on template v0.7; My Knee Score on v0.8 (typed paper scores, profile note) from 15 Dec; Supplements catalogue live; Supplements and My Knee Score compact (Dinis); cell-wide compaction asked of Dinis. Agent access off on family sites.",
   "waiting_on": [
     {
       "what": "visit counts: yes in cl-1.observability's session; counted pages",
@@ -107,19 +107,14 @@
       "why_dinis": "the push attach needs Dinis's yes in cl-1.health.template's own session (cl-1.maestro, 15:06Z): https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
     },
     {
-      "what": "template v0.8 frozen (839004d, manifest ae281117...347e; reviewed; Semgrep e7ad835, freeze check pending): free-text note and typed results, for My Knee Score gen 2 (every page must run v0.8)",
-      "who": "cl-1.health.template",
-      "since": "2026-12-14T16:47Z"
-    },
-    {
       "what": "supplements agentic cell (Dinis 21:06:57Z, event fce472c1, supplements' session): which expert-role agents, as dedicated sessions or sub-agents, and Dinis's yes to start them",
       "who": "Dinis, in this session (starting sessions); proposal from me and cl-1.maestro",
       "since": "2026-12-14T21:08Z"
     }
   ],
-  "updated": "2026-12-15T01:38Z",
+  "updated": "2026-12-15T02:21Z",
   "reviewers": {
-    "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
+    "code": "cl-1.google.dev gen 7 (seen from 15 Dec; gen 6 session_018yvwtPKKdefAQhpEQAwnMK before)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
   },
   "previous": {

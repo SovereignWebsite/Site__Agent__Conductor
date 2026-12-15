@@ -29,3 +29,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 01:38Z Dinis here: My Knee Score keeps building in gen 1; owner's name stays in public history; footer links to the owner's domain stay (decisions.md).
 - 01:40Z Dinis here: "keep building in generation 1": all members compact, no recycles; told all five.
 - 01:40Z cl-1.maestro: the whole-cell reading is mine, not Dinis's words; narrowed to supplements and mykneescore, question put to Dinis; told site, metrics, template the 600k rule stands for now.
+- 02:21Z mykneescore: live on template v0.8 at de1672b (typed paper scores in 'My Knee Score paper scores', profile note in 'My Knee Score about you' with one-time copy from v0.3 profile, privacy wording); cl-1.google.dev gen 7 pass (1ceaa2b, db111b1), Semgrep 00d9ee3, e8cc183; MKS-11 in review.
