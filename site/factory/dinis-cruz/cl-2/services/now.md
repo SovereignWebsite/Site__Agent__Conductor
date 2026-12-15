@@ -2,8 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
+Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
+
+## 2026-12-15 02:26Z (gen 4)
+- rec-04 is fully in Buffer for 12:00 UTC (b.social): landscape to YouTube on both channels and LinkedIn; portrait to Instagram and YouTube Shorts on both channels. Six posts, on Dinis's typed yes. Remaining: rec-05 final v1.0 by 12:30 UTC, no fallback.
 
 ## 2026-12-15 02:22Z (gen 4)
 - rec-04 v1.0 portrait CLEAN on the video agent's check by eye (frames 201, 1301 and 1572; no address) and sent to b.social. rec-04 landscape is already in Buffer for 12:00 UTC (YouTube on both channels, LinkedIn); the portrait goes to Instagram and YouTube Shorts. Editor-2's key is in the F-0041 delivery repository (cae21af, same key, good signature). Only rec-05 v1.0 is still open, waiting on editor-3's push.
