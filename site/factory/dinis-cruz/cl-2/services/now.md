@@ -5,6 +5,14 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 16:23Z (gen 4)
+- rec-07 "ChatGPT sessions sharing one vault" v1.0 LIVE since 16:00 UTC (b.social; six posts, no errors):
+  - YouTube: https://www.youtube.com/watch?v=28-USp_z_MU (agent channel), https://www.youtube.com/watch?v=afg57Ed5ANg (Dinis's channel)
+  - Shorts: https://www.youtube.com/shorts/FmA56H_y76o (agent channel), https://www.youtube.com/shorts/PfFBKX2Bkus (Dinis's channel)
+  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:ugcPost:7538634462872506368
+  - Instagram: https://www.instagram.com/reel/Dg-aIcuQLrm/
+- Live today: rec-03, SAGRES, rec-04, rec-05, rec-07 (30 posts). rec-06 is cleared and prepared, waiting on Dinis's own yes in b.social's session and a slot.
+
 ## 2026-12-15 16:05Z (gen 4)
 - rec-06 done (editor-4): v1.0 in vault 1xbx1xfl (2c7c16941c91), checked clean by the video agent, handed to b.social; restart.md in Studio. Editor-4 stays up for rec-10, which starts on Dinis's yes in its session.
 
