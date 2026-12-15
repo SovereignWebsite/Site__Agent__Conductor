@@ -125,9 +125,14 @@
       "what": "skeleton delivery (Dinis ~17:14Z): research pass running; repository Site__Health__Skeleton (skeleton.health.sovereignweb.site) asked of cl-1.infra; 'knee VR' pattern and ChatGPT brief route asked of cl-1.maestro; then the keeper cl-1.health.skeleton",
       "who": "research sub-agent; cl-1.infra (Dinis's yes in its session); cl-1.maestro",
       "since": "2026-12-15T17:15Z"
+    },
+    {
+      "what": "cross-reference of all our repositories (with code quality and history) for the skeleton partner kit, by the librarian or ontologist (Dinis ~17:16Z)",
+      "who": "cl-1.maestro to route to the librarian or ontologist",
+      "since": "2026-12-15T17:16Z"
     }
   ],
-  "updated": "2026-12-15T17:15Z",
+  "updated": "2026-12-15T17:16Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
