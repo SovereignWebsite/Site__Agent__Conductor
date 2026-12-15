@@ -84,6 +84,12 @@
   "state": "gen 2: running. All four sites live; Health v0.9, MKS v0.8; the whole cell compacts (Dinis left it to me, 17:12Z); keepers to move to Site__Agent__Health when it exists.",
   "waiting_on": [
     {
+      "what": "cl-1.health.template stays stopped past 600k: its permission check refused changing its recycle rule on my relayed decision; resumes only on Dinis's word in its own session (asked there). The Google twin waits on it.",
+      "who": "Dinis, in cl-1.health.template's session",
+      "since": "2026-12-15T17:14Z",
+      "why_dinis": "its own session's permission check needs his word there: https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
+    },
+    {
       "what": "Metrics: Safari sign-in on an iPhone or iPad (/records/?q1=1)",
       "who": "Dinis or a person he picks",
       "since": "2026-12-14T06:00Z",
