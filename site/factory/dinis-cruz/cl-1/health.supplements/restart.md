@@ -2,7 +2,7 @@
 
 ## NOTE: gen 1 resumed on Dinis's word (15 Dec 01:14:53Z); this hand-over stands for whenever gen 2 starts.
 
-**In flight (2026-12-15T01:21Z):** catalogue-v1 at 2889fa0 (Site__Health__Supplements), awaiting gen 6 re-review and Semgrep of 942ec2d..2889fa0; then fast-forward dev, watch the deploy, tools/verify-live.sh. Increment 2 next (product_id link, /briefing/). Increment 4 waits for the supplements cell and Dinis's yes.
+**In flight (2026-12-15T01:28Z):** catalogue v1 LIVE at dev 2889fa0 (review gen 6, Semgrep b198d63). Next: increment 2 (product_id link, /briefing/) plus SUP-5 (slug ids, esc amounts, units, photo paths in tools/catalogue.mjs). Increment 4 waits for the supplements cell and Dinis's yes.
 
 ## HAND-OVER from gen 1 to gen 2 (written 2026-12-14T15:14Z, date -u)
 
