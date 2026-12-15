@@ -31,33 +31,13 @@
       "SovereignWebsite/AgileCell__Product__Health-Check dev (cea2a75)"
     ]
   },
-  "state": "gen 1: dev 5b560cd live (smooth sign-in, profile, test Options, API v0.3); my-area-design 49f0ef8 in review; recycle asked at 607,993 tokens",
+  "state": "gen 1 (keeps building, no gen 2): dev 49f0ef8 live (My area redesign); next API v0.8 (note, typed scores)",
   "waiting_on": [
     {
       "what": "Dinis's yes in cl-1.observability's session for sg-obs (separate private vault, append lane, country from time zone)",
       "who": "Dinis",
       "since": "2026-12-14T15:01Z"
-    },
-    {
-      "what": "Semgrep attestation of 5b560cd..49f0ef8 (my-area-design) and gen 6's confirmation of 49f0ef8 (MKS-6)",
-      "who": "cl-1.security.semgrep; cl-1.google.dev gen 6",
-      "since": "2026-12-14T15:16Z"
-    },
-    {
-      "what": "template v0.8: free-text profile note and typed paper scores (decided yes by cl-1.decisions 15:13Z)",
-      "who": "cl-1.health.template",
-      "since": "2026-12-14T15:16Z"
-    },
-    {
-      "what": "JML review MK5 recheck; licence round",
-      "who": "cl-1.jml gen 9; cl-1.licence-to-operate",
-      "since": "2026-12-14T15:16Z"
-    },
-    {
-      "what": "recycle: next generation",
-      "who": "Dinis (start rule), cl-1.health.conductor starts it",
-      "since": "2026-12-14T15:17Z"
     }
   ],
-  "updated": "2026-12-14T15:17Z"
+  "updated": "2026-12-15T01:42Z"
 }

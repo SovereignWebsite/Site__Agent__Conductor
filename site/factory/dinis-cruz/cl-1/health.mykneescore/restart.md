@@ -5,11 +5,11 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- my-area-design (Site__Health__MyKneeScore branch cl-1-health-mykneescore/my-area-design, head 49f0ef8): My area rebuilt to cl-1.design's proposal (Site__Agent__Design 87f847c; design signed off 033c866). gen 6 passed 5b560cd..f044dd6; 49f0ef8 (tests only, MKS-6) awaits gen 6's confirmation; Semgrep asked for 5b560cd..49f0ef8. Merge to dev (fast-forward) once both pass, then serve-check and tell Dinis with screenshots.
-- sg-obs (visit counting): waits on Dinis's yes in cl-1.observability's session (session_018yvwtP82VgYC5Qc148HBjo). Dinis's conditions in this session, 14 Dec ~15:01Z to 15:12Z: a separate private vault, shared later with the MKS team; the vault append lane; usage only, no IP-related data; country from the browser's time zone (sg-obs v1.1 "country": true); hosts that see IPs named on privacy.html (GitHub Pages, Google, dev.send.sgraph.ai). No counter on home/quiz, /advanced/* or my-scores.html (decision 69debe2).
-- Template v0.8 (cl-1.health.template, session_018yvwtMSUwP2sEEbWeiifEJ): a free-text profile note (up to 500 characters) and typed paper scores (cl-1.decisions said yes 15:13Z; my spec sent 15:17Z). Take it once released and attested; update privacy.html if storage changes.
-- JML (cl-1.jml gen 9, Site__Agent__JML 385f3ba): MK5 fixed in this commit (role.md, setup.json, this file to the templates); send the commit to gen 9 (cl-1.maestro names it). MK2 (owner's name in history 999f2d7; footer link to the owner's domain) is with Dinis via the conductor and cl-1.maestro.
-- Licence round open (cl-1.licence-to-operate gen 4).
+- 2026-12-15T01:42Z: gen 1 keeps building (Dinis, 15 Dec ~01:38Z, "Keep building", in cl-1.health.conductor's session, its decisions.md); compact when needed, no gen 2. The owner's name stays in public history, and the footer links to the owner's domain stay.
+- Live: dev 49f0ef8 (My area redesign, reviewed, Semgrep dd06a92); serve-check 64/64.
+- Now: template API v0.8 (839004d, attested Semgrep 13374cc, manifest ae281117...347e) on a review branch: the profile note (free text, up to 500 characters) and typed paper scores (sheet('results', ..., { typedScore }), saveTyped). Every page moves to v0.8 first; privacy.html changes in the same commit.
+- sg-obs: waits on Dinis's yes in cl-1.observability's session (conditions in the hand-over below).
+- Licence round open; JML passed at 623b4a6 (Site__Agent__JML cde9114).
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json) prints this list; if it did not fire, do it by hand:

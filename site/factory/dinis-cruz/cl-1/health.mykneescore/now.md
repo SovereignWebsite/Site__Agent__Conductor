@@ -1,5 +1,10 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T01:42Z
+- No gen 2: Dinis said "Keep building" (cl-1.health.conductor's decisions.md, 15 Dec ~01:38Z). This session continues and compacts when needed.
+- my-area-design 49f0ef8 merged and live: serve-check 64/64, sign-in pop-up opens with 5 scopes and no errors.
+- Next: API v0.8.
+
 ## 2026-12-14T15:17Z
 - JML MK5: role.md, setup.json and restart.md rewritten to the account A templates (Site__Agent__JML templates/), with the gen 1 to gen 2 hand-over in restart.md.
 - Context 607,993 tokens (cost 94.47 USD, get_session), past the 600k mark. I have asked Dinis to recycle, per his start rule.

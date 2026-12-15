@@ -34,7 +34,7 @@
    "role": "the site I keep (review branches cl-1-health-mykneescore/*)",
    "access": "push",
    "push_needed": true,
-   "checked": "5b560cd"
+   "checked": "49f0ef8"
   },
   {
    "repo": "SovereignWebsite/Site__Template__Health-Check",
@@ -79,7 +79,7 @@
   "mark": 600000,
   "recycle_by": 600000,
   "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a. Dinis's start rule here: 'Recycle at 600k context by asking me'",
-  "mode": "recycle (asked of Dinis at 600k)",
+  "mode": "compact (a session Dinis works in): Dinis, 15 Dec ~01:38Z in cl-1.health.conductor's session, 'Keep building' (its decisions.md); no gen 2",
   "compact_hook": "Site__Agent__Conductor .claude/settings.json SessionStart 'compact' (fired 14 Dec ~01:28Z)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
@@ -104,5 +104,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-14T15:17Z"
+ "updated_at": "2026-12-15T01:42Z"
 }
