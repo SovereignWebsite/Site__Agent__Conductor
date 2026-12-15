@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 02:52Z (gen 4)
+- OCR gap: editor-2 found that plain OCR misses faint text on dark frames, and the video agent confirmed it. The video agent is re-checking SAGRES and rec-04 v1.0 with a lifted pass (brightened and inverted) and asked b.social to hold SAGRES until it confirms (~20 min). The lifted pass becomes a rule in the house standard. Asked the video agent to run it on rec-03 (09:30) first, then on rec-02 (live), reporting anything on rec-02 to Dinis without touching the live posts.
+- rec-05 v1.0 pushed to the vault by editor-3 (835b0492); both passes next.
+
 ## 2026-12-15 02:26Z (gen 4)
 - rec-04 is fully in Buffer for 12:00 UTC (b.social): landscape to YouTube on both channels and LinkedIn; portrait to Instagram and YouTube Shorts on both channels. Six posts, on Dinis's typed yes. Remaining: rec-05 final v1.0 by 12:30 UTC, no fallback.
 
