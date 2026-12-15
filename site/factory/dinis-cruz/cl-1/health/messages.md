@@ -100,3 +100,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 22:10Z cl-1.health.metrics: family live v0.1.19 212819a (a89f599 plus MET-F1 CSP on seed pages; gen 7 and Semgrep 8813f74; live hashes match; 390/1280 clean). 22:11Z asked cl-1.observability where it set visitor true.
 - 22:10Z cl-1.observability: visitor true only in its own registry (Site__Template__Observability 6c57829); no site changed; live pages set no id until keepers ship v1.4.0.
 - 22:11Z cl-1.health.site: visitor id on cl-1-health-site/sg-obs-140 2edbbfc (sg-obs v1.4.0, privacy text, 44/44); review and Semgrep asked.
+- 22:23Z cl-1.health.supplements: family bar live (51d0a19) and seed-page CSP (c75a958); gen 7 and Semgrep pass; 81 URLs. Next increment 3 (recalls FSA, MHRA; vendors).
