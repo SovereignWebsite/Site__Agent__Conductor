@@ -14,7 +14,7 @@ Light start: home SovereignWebsite/Site__Agent__CRM (dev; your area site/factory
 
 Key (first generation, so you publish it yourself): git checkout -B dev origin/dev; git config gpg.ssh.program ssh-keygen; bash tools/setup-signing.sh cl-2.crm.chatgpt@dinis https://claude.ai/code/<your session id>; your first commit adds only site/keys/cl-2.crm.chatgpt.json, signed, with the trailers; verify it. Then your area in a second commit: agent.json, setup.json, role.md (Do, Never, Wrong session, in your own words, with the every-prompt lines), now.md (cost line from get_session and the quote below), restart.md; list it in site/factory/index.json. Send me the key commit.
 
-Schedule: I set two wakes a day into your session (about 07:23 and 19:41 UTC). Each wake: pull, read what changed since your last wake (keep the last commit you read in now.md), relay, record, stop. Keep wakes short. Compact rather than recycle; recycle only at 600k with a hand-over in restart.md.
+Schedule: I set two wakes a day into your session (07:23 and 19:23 UTC). Each wake: pull, read what changed since your last wake (keep the last commit you read in now.md), relay, record, stop. Keep wakes short. Compact rather than recycle; recycle only at 600k with a hand-over in restart.md.
 
 Quote (now.md): start about 2 USD, then about 0.5 to 1 USD a wake. Dinis lifted the budget worry (23:56 UTC 15 Dec), but keep a cost line from get_session in now.md at every wake. No paid tools.
 

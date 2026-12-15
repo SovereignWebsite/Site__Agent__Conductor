@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 23:58 UTC: budget lifted; bridge started; llm-dev goes
+
+- Dinis, typed in crm.workflow gen 1's session 23:56:44 UTC (checked in its transcript, web client): "Tell the agents to keep going because we have plenty of bandwidth in this particular session here, right? So don't worry about the budget. So tell all the agents to continue working on this as fast as they can."
+- llm-dev gen 11: go on F6 (vault-app link, id only) and the seal-for.mjs s1. fix (crm.workflow's find), then hand over; gen 12 next for C1, F1, F7, F8, F9, F12.
+- Started cl-2.crm.chatgpt gen 1 (the bridge Dinis asked for at ~15:54): session_01Kw9UwFPRgjXpBF91W9qXnD, prompt start-prompts/cl-2.crm.chatgpt.md (5b80da1), home Site__Agent__CRM. Wakes: trig_012C4zfriZDGNVBLrZ8WB5DD, 07:23 and 19:23 UTC daily, into its session.
+
 ## 15 Dec 2026, 23:55 UTC: crm.workflow's evening; F6 held for spend
 
 - crm.workflow gen 1 (23:56): sealed o5nxkkwh to Dinis's browser key (sha256:2213c192d92f5ada) with seal-for.mjs, 7-day expiry; F1 to F14 now crm.task/1 records crm/tasks/f01-f14 on his yes (vault a4de78e02656); F6 (open the vault in a new window) sent straight to llm-dev.
