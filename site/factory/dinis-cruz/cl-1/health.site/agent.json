@@ -37,11 +37,11 @@
  "state": "Live 6bf7662 on template API v0.9 (one 0 to 10 rating per body area), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Agent access, its demo and sharing off. JML pass; Licence to Operate round open.",
  "waiting_on": [
   {
-   "what": "plan for visit counting (sg-obs) on health.sovereignweb.site",
-   "who": "cl-1.observability",
-   "since": "2026-12-15T17:14Z"
+   "what": "review (cl-1.google.dev gen 7) and Semgrep (range 6bf7662..b31ecd2 and sg-obs v1.2.0 by hash) for visit counting",
+   "who": "cl-1.google.dev gen 7, cl-1.security.semgrep",
+   "since": "2026-12-15T17:21Z"
   }
  ],
- "updated": "2026-12-15T17:14Z",
+ "updated": "2026-12-15T17:21Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

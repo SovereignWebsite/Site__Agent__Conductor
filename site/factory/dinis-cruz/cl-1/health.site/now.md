@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T17:21Z
+- Visit counting built on cl-1-health-site/sg-obs, Site__Health b31ecd2 (sg-obs v1.2.0 byte for byte, config, every page, CSP host, footer panel, visit.example on the example only; privacy "Counting visits"). 39/39; Chromium under the real host: notes sealed, panel shows them before sealing, DNT sends none. Waiting on gen 7 review and Semgrep.
 ## 2026-12-15T17:14Z
 - From cl-1.health.conductor (Dinis ~17:12Z, its decisions.md 5e8b193, checked): visit counting (sg-obs) on this site, every visit, country from the browser's time zone, a transparency panel, no health value in any event, privacy page in the same commit; the cell compacts (recycle mode set to compact); key swaps automatic at hand-over; keeper homes move to Site__Agent__Health when it exists. Plan asked of cl-1.observability.
 ## 2026-12-15T02:48Z
