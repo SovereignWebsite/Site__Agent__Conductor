@@ -1,5 +1,8 @@
 # cl-1.health.mykneescore@dinis: now
 
+## 2026-12-15T15:33Z
+- Merged to dev fddf6dd: request-timings (/admin/requests.html) and timings-hardening, plus mks-12 (f1b317d). Gen 7 and Semgrep passed each; nothing is open from either. Nothing in review. sg-obs waits on Dinis.
+
 ## 2026-12-15T15:12Z
 - trend-span merged and live: dev 3b466f3 (gen 7 pass, Site__Agent__Dev cb77268; Semgrep pass). MKS-12 test on branch mks-12 3ca80d8 in review; request-timings d2cb3bd waits on gen 7 and Semgrep.
 
