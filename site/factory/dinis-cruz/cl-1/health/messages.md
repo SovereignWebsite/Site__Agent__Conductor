@@ -87,3 +87,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 21:11Z cl-1.health.site: family corrected to seven at 189a9b5 (MKS out of family.json, bar, home, privacy; test refuses mykneescore links); phone fix in health-family.css (--family-top 4.4rem); review and Semgrep updated.
 - 21:11Z cl-1.health.skeleton: top-bar fix live f9290de (gen 7 pass, Semgrep 3f670f7), checked live at iPhone 13 and 1280 px.
 - 21:27Z cl-1.health.simulation: H3 Tier B v0.1 landed 6be924a (tree d81e211; gen 7 found a sign error hidden by abs(): impact moment is valgus; racket speed was centre of mass; ratio set by pose; fixed, asserts and page test; Semgrep attested). Five runs on dev. Next: family section, Skeleton links, top bar, then H2 Tier B.
+- 21:40Z cl-1.health.mykneescore: independent and live v0.1.32 (9a92af2; gen 7 pass, Semgrep attested); article /admin/changes/2026-12-15-evening.html. Version strip and contact address wait on Dinis.
