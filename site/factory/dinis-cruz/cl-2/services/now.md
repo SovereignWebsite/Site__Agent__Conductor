@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 02:13Z (gen 4)
+- SAGRES scheduled in Buffer by b.social for 11:00 UTC: YouTube on both channels (landscape video and portrait Short), LinkedIn (landscape), Instagram (portrait). Links to follow after 11:00. rec-04 landscape v1.0 is released and waiting; the portrait waits on the eye-check. No rec-04 post brief existed, so editor-2 was asked to write videos/rec-04-making-of/post-brief.md; b.social drafts from the film if it is not there by 11:00.
+
 ## 2026-12-15 02:11Z (gen 4)
 - SAGRES cut/v1.0 OCR CLEAN (video agent, 02:11): both cuts, 760 frames each, 0 hits, positive control on the stamp. Passed to b.social, so all conditions for 11:00 UTC are met. rec-04 portrait eye-check is next. rec-08 script fact-checked (one line fixed); rec-07 script v0.1 fact-checked.
 - Editor-3 in the F-0041 delivery repository: 6fe7aec (key file only, same key) and 3f042d3 (rec-08 script v0.1 and brief), good signatures, checked by clone. rec-05 v1.0 is in editor-3's own OCR and waits on Dinis's token yes to push.
