@@ -2,6 +2,8 @@
 
 ## NOTE: gen 1 resumed on Dinis's word (15 Dec 01:14:53Z); this hand-over stands for whenever gen 2 starts.
 
+**Cell decisions (Dinis ~17:12Z, conductor decisions.md 5e8b193):** the whole cell compacts; key swaps are automatic at hand-over; keepers move their homes to Site__Agent__Health and communicate there once it exists; synthetic agents follow the sgit synthetic clients pattern.
+
 **In flight (2026-12-15T01:28Z):** catalogue v1 LIVE at dev 2889fa0 (review gen 6, Semgrep b198d63). Next: increment 2 (product_id link, /briefing/) plus SUP-5 (slug ids, esc amounts, units, photo paths in tools/catalogue.mjs). Increment 4 waits for the supplements cell and Dinis's yes.
 
 ## HAND-OVER from gen 1 to gen 2 (written 2026-12-14T15:14Z, date -u)
