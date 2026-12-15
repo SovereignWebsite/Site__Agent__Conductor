@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 33.15 USD, 492558 tokens of context (get_session, 20:38 UTC 14 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 02:15Z (gen 4)
+- rec-04 post brief: F-0041 delivery repository 96179f8 (editor-2; good signature with its Studio key). Its key file is not yet in that repository, so editor-2 was asked to add it, fixing forward. Thumbnails are in vault 1xbx1xfl (2f30457a4f82). b.social has the path.
+- Paid, rec-07 (editor-2's session, on Dinis's yes to the quote and the overage): ElevenLabs 1,071 voice and 420 music credits; Higgsfield 4. Cuts: portrait 2:56, landscape 3:39, mixing.
+
 ## 2026-12-15 02:13Z (gen 4)
 - SAGRES scheduled in Buffer by b.social for 11:00 UTC: YouTube on both channels (landscape video and portrait Short), LinkedIn (landscape), Instagram (portrait). Links to follow after 11:00. rec-04 landscape v1.0 is released and waiting; the portrait waits on the eye-check. No rec-04 post brief existed, so editor-2 was asked to write videos/rec-04-making-of/post-brief.md; b.social drafts from the film if it is not there by 11:00.
 
