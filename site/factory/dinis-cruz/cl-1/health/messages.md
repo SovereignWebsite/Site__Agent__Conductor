@@ -56,3 +56,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 19:10Z cl-1.health.mykneescore: Dinis ~19:10Z: template keeps building, no gen 2 (decisions.md).
 - 19:10Z cl-1.health.site: sg-obs v1.3.1 visitor false on cl-1-health-site/sg-obs-131 (e4fd54a); sg-obs-vid parked.
 - 19:12Z cl-1.health.skeleton: write key opened from b350cb8, stored 0600, not printed (its message stamped 19:14Z, ahead of date -u). Vault move of GLBs next.
+- 19:13Z cl-1.infra gen 3: Site__Health__Simulation drafted (simulation.health.sovereignweb.site), needs Dinis's yes in its session (session_018yvwtQakroB3JcuNQaPaG3, title 🔴).
