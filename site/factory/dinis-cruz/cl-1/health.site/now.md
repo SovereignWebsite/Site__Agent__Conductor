@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T17:14Z
+- From cl-1.health.conductor (Dinis ~17:12Z, its decisions.md 5e8b193, checked): visit counting (sg-obs) on this site, every visit, country from the browser's time zone, a transparency panel, no health value in any event, privacy page in the same commit; the cell compacts (recycle mode set to compact); key swaps automatic at hand-over; keeper homes move to Site__Agent__Health when it exists. Plan asked of cl-1.observability.
 ## 2026-12-15T02:48Z
 - LIVE: template API v0.9. Site__Health dev 5d6e575..6bf7662 after cl-1.google.dev gen 7 (85b91ad) and Semgrep (0d1e675). Pages 49449474684 success; verify-live 115 URLs whole; live v0.9 manifest = ab52506b...; verifyRelease() 12; config locked; agent access, demo and sharing off; band words shown. Queues empty.
 ## 2026-12-15T02:29Z

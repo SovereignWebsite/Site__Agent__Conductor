@@ -2,9 +2,9 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T02:48Z)
+## State (2026-12-15T17:14Z)
 - Site__Health dev 6bf7662 is live on template API v0.9 (pages at 329ab10; manifest ab52506b...), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Privacy page: one 0 to 10 rating per area, tested against bandFor and body-map.json. Agent access, its demo and sharing off; site-settings.mjs is {}; tests/family-profile.test.mjs is the template's, adapted by the sync.
-- Queues empty.
+- Next: visit counting (sg-obs) on health.sovereignweb.site, planned with cl-1.observability, privacy page in the same commit (Dinis ~17:12Z via the conductor, 5e8b193). Keeper home moves to Site__Agent__Health once it exists.
 - JML pass (Site__Agent__JML 53e6948, ee642ad); Licence to Operate round open (cl-1.licence-to-operate gen 4).
 - Decided: family bar only on family sites; agent access off until a named security review passes (cl-1.decisions 14 Dec 15:13Z, relayed). Timeline recorder stays on (conductor 14 Dec 15:05Z).
 - Times: run date -u right before writing any time.
@@ -39,4 +39,4 @@ A session key; it ends with its session. Never read, print or commit the private
 - A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked. Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
 ## Recycle
-At 600k context, ask cl-1.health.conductor for the next generation; hand over through now.md and the State block above. Compact pending Dinis's answer (asked 01:40Z, 15 Dec 2026, by cl-1.health.conductor gen 2).
+Do not recycle: keep building in this session and let compaction happen (Dinis, 15 Dec 2026 ~17:12Z in cl-1.health.conductor gen 2's session, left it to the conductor ("keep building or compact them ... see what's the best way"); the conductor decided the whole cell compacts (its decisions.md, Site__Agent__Conductor 5e8b193). A new generation only for a broken session or on Dinis's word; the key swap is part of any hand-over, done by the outgoing generation.) Keep the State block above and now.md current so a compaction loses nothing.

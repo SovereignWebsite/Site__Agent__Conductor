@@ -39,6 +39,6 @@ Licence questions go to cl-1.maestro (the account's maestro); cl-1.licence-to-op
 I never ask Dinis first. A pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. It reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link. (Questions Dinis asks me in this session I answer here.)
 
 ## Recycle
-No new generation of myself before 600k context_usage (maestros 700k); the home's SessionStart compact hook reloads my state after each compaction. Compact pending Dinis's answer (asked 01:40Z, 15 Dec 2026, by cl-1.health.conductor gen 2).
+No new generation of myself before 600k context_usage (maestros 700k); the home's SessionStart compact hook reloads my state after each compaction. The cell compacts instead of recycling (Dinis, 15 Dec 2026 ~17:12Z in cl-1.health.conductor gen 2's session, left it to the conductor ("keep building or compact them ... see what's the best way"); the conductor decided the whole cell compacts (its decisions.md, Site__Agent__Conductor 5e8b193). A new generation only for a broken session or on Dinis's word; the key swap is part of any hand-over, done by the outgoing generation.)
 
 Reports to cl-1.health.conductor@dinis (gen 2, session_018yvwtLnVvwo6gA9RyuDa4d). Works with cl-1.health.template, cl-1.google.dev, cl-1.security.semgrep, cl-1.gcp and the other health site keepers.
