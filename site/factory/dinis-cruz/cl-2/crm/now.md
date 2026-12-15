@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 14:30 UTC: CRM app runs on Dinis's Mac too
+
+- Dinis, in this session, with a TestFlight screenshot: "note that I can also install that CRM on my laptop via Test Flight". The screenshot shows SGit CRM 0.1.158 build 50 (released 9 Dec, expires 9 Mar 2027) installing on his Mac, "Works on this Mac". So 0005 (pin), 0006 (Face ID) and 0007 (seal-for) must hold on macOS as well (Touch ID or the Mac's own unlock instead of Face ID); no real vault key on the Mac either until they pass.
+- Landing blocked: llm-dev gen 10's signing key lost in a container rebuild; landing passed to infra via b.maestro with its prep notes.
+
 ## 15 Dec 2026, 14:29 UTC: Dinis on iOS: wait for Face ID, fix the pin
 
 - Dinis Cruz, typed in this session: "wait for the Face ID patches first and fix that pin issue". Read as: no real vault key on a device until S-2 Face ID and the seal-for fixture (patches 0006, 0007) pass; pin K3 to cl-2.crm.blackhat-eu gen 4 (patch 0005) now. crm.ios gen 1 writes 0005 into vault 1geidrz3; cl-1.ios.crm (account A) applies and builds; Dinis still to confirm there (its rule).
