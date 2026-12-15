@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 14:38Z (gen 4)
+- b.maestro lesson (CRM cell): an archived session loses its private key once its container is rebuilt, so it can no longer sign or vouch for a successor. Rule from now on: hold agents that may be needed again, and archive one-off editors only when both their work and their key are no longer needed. Today's two archives (editor-2 gen 1 after gen 2 signed its own key; the curator after F-0042 was delivered) meet that rule.
+
 ## 2026-12-15 13:24Z (gen 4)
 - rec-05 "Yes, you can copy it" v1.0 LIVE since 13:00 UTC (b.social; six posts, no errors):
   - YouTube: https://www.youtube.com/watch?v=RhIegyrt4Ww (agent channel), https://www.youtube.com/watch?v=uRUFJ7xtH5I (Dinis's channel)
