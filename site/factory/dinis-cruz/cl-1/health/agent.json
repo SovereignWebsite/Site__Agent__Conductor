@@ -103,7 +103,7 @@
     {
       "what": "cl-1.health.template's home: Site__Agent__Health (a role home for the health cell), per Dinis ~15:17Z in its session (relayed by cl-1.maestro 15:19Z); replaces the interim health.template/ area here",
       "who": "cl-1.infra (create the repository), then cl-1.health.template",
-      "since": "2026-12-15T15:19Z"
+      "since": "2026-12-15T15:18Z"
     },
     {
       "what": "supplements agentic cell (Dinis 21:06:57Z, event fce472c1, supplements' session): which expert-role agents, as dedicated sessions or sub-agents, and Dinis's yes to start them",
@@ -117,7 +117,7 @@
       "why_dinis": "needs his yes in that session: https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
     }
   ],
-  "updated": "2026-12-15T15:19Z",
+  "updated": "2026-12-15T15:18Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
