@@ -35,3 +35,8 @@ Proposed order (for a quote to Dinis after the landing): 1) person page = everyt
 ## F13, ~15:05 UTC: live search on the Lead board
 
 Dinis (relayed): "ok so this leaderboard has a search but it needs to be in real time". Joins F3 (search). Vault check by crm.workflow (read-only): 56 unique people across the 3 days; 3 day-3 people lack a top-level people/ record (so missing from the CRM web's 54), and 1 top-level record sits in no day folder. crm.workflow adds the 3 on Dinis's yes in its session.
+
+## Build status, 15:23 UTC (llm-dev gen 11, local, nothing pushed until its key reset and reviews)
+
+- (1) Person page done locally: P1 everything captured, P2 pictures on demand, P3 links and People = Contacts (523/523, browser-person with axe). With crm.security gen 5 (P1 keeps person-folder notes text in memory, reversing R38-1). ~4 USD.
+- (2) Email: E1 "Write to them" on the person page (new outbox draft through sign-off, Add to Gmail, he presses Send in Gmail) and E2 every "What changed" line links to its draft or thread (read-only thread page): building, ~5 USD. E3 needs Dinis's yes: (a) the CRM sends through Gmail after his sign-off; (b) the whole inbox in the CRM (read scope); quote 6 to 10 USD after crm.security shapes the rules.
