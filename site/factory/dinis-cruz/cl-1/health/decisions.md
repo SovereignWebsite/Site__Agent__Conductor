@@ -311,3 +311,9 @@ You should review those PR and make the changes that you think are needed (inclu
 Next can you see the design proposals from ChatGPT for the two themes of all sites?"
 
 Read as: Elbow and Ankle get their own keepers (cl-1.health.elbow, cl-1.health.ankle; briefs/elbow.md, briefs/ankle.md); the conductor reviews ChatGPT's open PRs in Site__Health__Skeleton (#3 to #8; #1 and #2 already landed) and makes the needed changes on a review branch (gen 7 and Semgrep before dev); the conductor reports on the two-theme proposal (#7, light A Field Guide, dark B Motion Lab).
+
+## 15 Dec 2026, ~22:49Z: a family of consistent sites and a cast of model characters (Dinis, here)
+
+"Yeah, can you see the latest designs in work? Because I think the PRs look really, really good. And I really like that flow, although we need to think a little bit about the structure. But this is now about creating a whole family of websites that are all consistent with each other. And also take a look at the latest PRs, because we're basically moving to using this sort of cast of characters, which is a digital me, the ankle, the shoulder, the knee, all that stuff, and they become fundamentally characters that we then use because they are our models, right, if you think about it."
+
+Context: ChatGPT PR #9 (Site__Health__Skeleton, "Digital Me leads the seven Health sites with connected motion studies"; docs/model-family.md: programmatic models replace portrait art). Conductor's proposal for the structure sent to Dinis in this session.
