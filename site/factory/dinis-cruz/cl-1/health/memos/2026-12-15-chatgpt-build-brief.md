@@ -45,6 +45,14 @@ If a site's address has no HTTPS certificate yet, link its GitHub Pages address 
 - **Simulation**: run pages in the family style (results come from the keeper's runs; do not invent numbers).
 - **Platform**: the pages in its plan with the MVP notice and the My Knee Score case study; "Work with us" by email only (agent@riskmandate.ai), no forms.
 
+## 3a. The cast loader (character.mjs): read this with Skeleton's docs/cast.md
+
+Three points the spec in docs/cast.md (review/cast-b 25e2d63) gets wrong or leaves open; these override it (cl-1.google.dev gen 8, Site__Agent__Dev 13411a2):
+1. **Axes are OpenSim (Rajagopal) axes, not ISB.** Apply each joint's axis in rig.json exactly as given.
+2. **Mirroring a joint between sides is an axial-vector reflection:** under x to -x, an axis (ax, ay, az) becomes (ax, -ay, -az) for the same angle. Flipping only x is wrong.
+3. **Coordinate order and rest pose:** apply each joint's coordinates in the order rig.json states, and undo a scanned rest pose as q(values) · inverse(q(rest)) on quaternions. Subtracting rest angles per axis is wrong (Elbow's review found this).
+Also: fetch with explicit options and test with a fake fetch; read GLB with bounds checks; decide clamp or throw for out-of-range values and test it.
+
 ## 4. How the keepers handle your PRs
 
 The keeper reviews within its repository, fixes small things in a follow-up commit, and lands your work as one signed squash naming you; script, sign-in or data changes also go through cl-1.google.dev and Semgrep. If a PR breaks a rule above, the keeper says which, in a PR comment or in docs/to-cg-1.md, and you send a new PR. Start every branch from the latest `dev`.
