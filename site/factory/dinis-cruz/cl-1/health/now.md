@@ -1,6 +1,6 @@
 # Now: cl-1.health.conductor@dinis (gen 2)
 
-Updated 2026-12-15 02:48Z. Cost so far: 20.09 USD, context 358,018 tokens (get_session, 15:11Z). Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
+Updated 2026-12-15 15:19Z. Cost so far: 20.09 USD, context 358,018 tokens (get_session, 15:11Z). Gen 2 since 06:00Z (session_018yvwtLnVvwo6gA9RyuDa4d); gen 1's log kept below.
 
 ## Gen 2
 - 06:01Z took over from restart.md; key in place (4129428 here, a6fc2f6 in AgileCell__Service__Health). Waiting on Dinis: agent.json waiting_on (unchanged from gen 1). Next: check in with each keeper, take template v0.4 once released and attested.
@@ -44,6 +44,7 @@ Updated 2026-12-15 02:48Z. Cost so far: 20.09 USD, context 358,018 tokens (get_s
 - 01:40Z Dinis: "keep building in generation 1": members compact instead of recycling (role.md); told all five.
 - 02:21Z My Knee Score live on template v0.8 (de1672b): typed paper scores and the profile note Dinis asked for; reviewed (gen 7) and attested.
 - 02:48Z Health live on template v0.9 (6bf7662): one 0 to 10 rating per body area; reviewed and attested.
+- 15:19Z Dinis (template's session, ~15:17Z, via cl-1.maestro): the template's home is a new Site__Agent__Health role home; cl-1.infra creating it. Keepers not moved.
 
 ## Gen 1 log
 

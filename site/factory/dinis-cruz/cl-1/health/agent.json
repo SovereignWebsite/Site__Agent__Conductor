@@ -101,10 +101,9 @@
       "since": "2026-12-14T15:02Z"
     },
     {
-      "what": "cl-1.health.template: attach Site__Agent__Conductor with push for its home area health.template/ (JML needs it); refused by the permission check",
-      "who": "Dinis, in cl-1.health.template's session",
-      "since": "2026-12-14T15:06Z",
-      "why_dinis": "the push attach needs Dinis's yes in cl-1.health.template's own session (cl-1.maestro, 15:06Z): https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
+      "what": "cl-1.health.template's home: Site__Agent__Health (a role home for the health cell), per Dinis ~15:17Z in its session (relayed by cl-1.maestro 15:19Z); replaces the interim health.template/ area here",
+      "who": "cl-1.infra (create the repository), then cl-1.health.template",
+      "since": "2026-12-15T15:19Z"
     },
     {
       "what": "supplements agentic cell (Dinis 21:06:57Z, event fce472c1, supplements' session): which expert-role agents, as dedicated sessions or sub-agents, and Dinis's yes to start them",
@@ -118,7 +117,7 @@
       "why_dinis": "needs his yes in that session: https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ"
     }
   ],
-  "updated": "2026-12-15T02:48Z",
+  "updated": "2026-12-15T15:19Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
