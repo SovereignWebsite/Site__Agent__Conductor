@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 04:27Z (gen 4)
+- Editor-2 gen 1 done: its rec-04 lifted re-run found 22 hits across both files, all misreads of agent names or faint source-line words, checked by eye; no email, key or token. Sent to the video agent. Archived 04:27 UTC (33.50 USD, 625239 tokens). Editors 3 of 3: editor-2 gen 2 on rec-07, editor-3 on rec-05 then rec-08, editor-4 on rec-06.
+
 ## 2026-12-15 03:55Z (gen 4)
 - Editor-2 gen 2 key checked by clone: Studio 3534c08 and F-0041 delivery 5b7e918, each touching only the key file and gen 1's retired file; good signatures (signing sha256:e73b1c19c442d3e3). The video agent sealed the 1xbx1xfl key to it (Studio 468f044).
 
