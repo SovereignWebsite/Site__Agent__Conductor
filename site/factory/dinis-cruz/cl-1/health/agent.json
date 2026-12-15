@@ -100,6 +100,24 @@
       "home": "Site__Agent__Health cl-1/health.simulation/",
       "brief": "briefs/simulation.md",
       "started": "2026-12-15T19:13Z"
+    },
+    {
+      "name": "cl-1.health.elbow@dinis",
+      "session": "session_018yvwtPdQZtsJ5GquaFuHzF",
+      "role": "zoomed-in elbow and forearm",
+      "workplace": "Site__Health__Elbow",
+      "home": "Site__Agent__Health cl-1/health.elbow/",
+      "brief": "briefs/elbow.md",
+      "started": "2026-12-15T22:29Z"
+    },
+    {
+      "name": "cl-1.health.ankle@dinis",
+      "session": "session_018yvwtMSJ2QcALRZwheCWGJ",
+      "role": "zoomed-in ankle and foot",
+      "workplace": "Site__Health__Ankle",
+      "home": "Site__Agent__Health cl-1/health.ankle/",
+      "brief": "briefs/ankle.md",
+      "started": "2026-12-15T22:29Z"
     }
   ],
   "state": "gen 2: running. All four sites live; Health v0.9, MKS v0.8; the whole cell compacts (Dinis left it to me, 17:12Z); keepers to move to Site__Agent__Health when it exists.",
