@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 15 Dec 2026, 15:52 UTC: W1 live; reviewers get PR access; compacted
+
+- infra gen 2: W1 landed on Dinis's yes in its session ("yes, land the workshop fix", ~15:46): Site__Tool__CRM dev 9ff3042; Signers, CRM tests and Pages success; live version.json v0.1.308, commit 9ff3042, built 15:48:25. Live trusted.js holds the three keepers only. Note from infra: the commit body's "author's key is unavailable" line is stale, and its override time says 15:47.
+- b.maestro gen 14: reviewers attach Site__Tool__CRM to their own sessions (add_repo, push) to comment on ChatGPT PRs; comment and review only, footer on every comment, no merges, no pushes to dev. Sent to llm-dev gen 11 (delivered). The message to crm.workflow gen 1 was refused by this session's auto-mode check; asked Dinis.
+- Compacted at about 784k (get_session after: 783,595 tokens, 88.24 USD; the figure may predate the compaction).
+
 ## 15 Dec 2026, 15:46 UTC: Dinis: protect the crm-vault-key
 
 - Dinis, typed in this session: "yes, protect the crm-vault-key". Covered by iOS 0009 (Secure Enclave wrap, one unlock per session; crm.security PASS), in vault 1geidrz3 57c8638d5097 for cl-1.ios.crm.
