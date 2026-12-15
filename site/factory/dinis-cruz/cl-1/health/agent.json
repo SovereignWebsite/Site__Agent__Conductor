@@ -122,7 +122,7 @@
       "why_dinis": "creating a repository needs his yes in cl-1.infra's session"
     },
     {
-      "what": "skeleton delivery (Dinis ~17:14Z): research pass running; repository Site__Health__Skeleton (skeleton.health.sovereignweb.site) asked of cl-1.infra; 'knee VR' pattern and ChatGPT brief route asked of cl-1.maestro; then the keeper cl-1.health.skeleton",
+      "what": "skeleton delivery (Dinis ~17:14Z): research pass running; repository Site__Health__Skeleton (skeleton.health.sovereignweb.site) asked of cl-1.infra; 'knee VR' pattern and ChatGPT brief route asked of cl-1.maestro; then the keeper cl-1.health.skeleton; plus Site__Health__Elbow and Site__Health__Ankle (Dinis ~17:18Z), same yes in cl-1.infra's session",
       "who": "research sub-agent; cl-1.infra (Dinis's yes in its session); cl-1.maestro",
       "since": "2026-12-15T17:15Z"
     },
@@ -132,7 +132,7 @@
       "since": "2026-12-15T17:16Z"
     }
   ],
-  "updated": "2026-12-15T17:16Z",
+  "updated": "2026-12-15T17:18Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
