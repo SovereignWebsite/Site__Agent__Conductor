@@ -2,9 +2,9 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
-## State (2026-12-15T02:29Z)
-- Site__Health dev 5d6e575 is live on template API v0.7 (pages at 9c3faa4; manifest a28d26df...), reviewed (cl-1.google.dev gen 6) and attested (Semgrep dd06a92). Agent access, its demo and sharing off; site-settings.mjs is {}; tests/family-profile.test.mjs is the template's, adapted by the sync.
-- v0.9 on review branch cl-1-health-site/api-v0.9 (6bf7662): waiting on cl-1.google.dev gen 7 and Semgrep.
+## State (2026-12-15T02:48Z)
+- Site__Health dev 6bf7662 is live on template API v0.9 (pages at 329ab10; manifest ab52506b...), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Privacy page: one 0 to 10 rating per area, tested against bandFor and body-map.json. Agent access, its demo and sharing off; site-settings.mjs is {}; tests/family-profile.test.mjs is the template's, adapted by the sync.
+- Queues empty.
 - JML pass (Site__Agent__JML 53e6948, ee642ad); Licence to Operate round open (cl-1.licence-to-operate gen 4).
 - Decided: family bar only on family sites; agent access off until a named security review passes (cl-1.decisions 14 Dec 15:13Z, relayed). Timeline recorder stays on (conductor 14 Dec 15:05Z).
 - Times: run date -u right before writing any time.

@@ -25,7 +25,7 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
   "work": [
-   "SovereignWebsite/Site__Health dev at 5d6e575, live at https://health.sovereignweb.site (template API v0.7, pages at 9c3faa4)"
+   "SovereignWebsite/Site__Health dev at 6bf7662, live at https://health.sovereignweb.site (template API v0.9, pages at 329ab10)"
   ],
   "read": [
    "SovereignWebsite/Site__Template__Health-Check (public; v0.7 at 9c3faa4, manifest sha256 a28d26df...; Semgrep 8a14dfd, 68f4a48)",
@@ -34,14 +34,8 @@
    "SovereignWebsite/AgileCell__Service__Health (public; family.md 03ed58f)"
   ]
  },
- "state": "Live 5d6e575 on template API v0.7, reviewed (cl-1.google.dev gen 6) and attested (Semgrep dd06a92). Agent access, its demo and sharing off. JML pass (Site__Agent__JML 53e6948, ee642ad); Licence to Operate round open.",
- "waiting_on": [
-  {
-   "what": "review (cl-1.google.dev gen 7) and Semgrep scan of Site__Health 5d6e575..6bf7662 (API v0.9)",
-   "who": "cl-1.google.dev gen 7, cl-1.security.semgrep",
-   "since": "2026-12-15T02:29Z"
-  }
- ],
- "updated": "2026-12-15T02:29Z",
+ "state": "Live 6bf7662 on template API v0.9 (one 0 to 10 rating per body area), reviewed (cl-1.google.dev gen 7) and attested (Semgrep 0d1e675). Agent access, its demo and sharing off. JML pass; Licence to Operate round open.",
+ "waiting_on": [],
+ "updated": "2026-12-15T02:48Z",
  "title": "🟢 ▶️ 🩺 cl-1.health.site@dinis (gen 1)"
 }

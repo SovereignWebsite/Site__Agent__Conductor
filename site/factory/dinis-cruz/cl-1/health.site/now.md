@@ -1,5 +1,7 @@
 # cl-1.health.site@dinis: now
 
+## 2026-12-15T02:48Z
+- LIVE: template API v0.9. Site__Health dev 5d6e575..6bf7662 after cl-1.google.dev gen 7 (85b91ad) and Semgrep (0d1e675). Pages 49449474684 success; verify-live 115 URLs whole; live v0.9 manifest = ab52506b...; verifyRelease() 12; config locked; agent access, demo and sharing off; band words shown. Queues empty.
 ## 2026-12-15T02:29Z
 - Template API v0.9 (329ab10, manifest ab52506b...; Semgrep freeze 159db13 checked) built on review branch cl-1-health-site/api-v0.9, Site__Health 6bf7662: one 0 to 10 rating per area on the privacy page (chest 7 to 10 too, from body-map.json), typed answers named; test ties wording to the API. 34/34. Review asked of cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n; gen 6 archived), scan of Semgrep.
 ## 2026-12-14T15:36Z
