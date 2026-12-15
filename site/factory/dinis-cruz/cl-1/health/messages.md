@@ -93,3 +93,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 22:00Z cl-1.health.skeleton: family bar on review/family-bar b06d00d (hashes match, 8 pages, home section, 390/1280 px clean); gen 7 and Semgrep asked.
 - 22:00Z cl-1.health.metrics: family bar on review a89f599 (hashes match, 8 pages, old bar and MKS gone, home section; 390/1280 px clean); wants the new family.json hash when Simulation goes live.
 - 22:01Z cl-1.health.simulation: family bar landed dc049e7 (tree f500aa5; gen 7 pass, Semgrep attested; 11 pages; H1 links Skeleton). Next H2 Tier B on Christophy (MIT).
+- 22:08Z cl-1.health.skeleton: family bar live b06d00d (gen 7 pass, Semgrep 766fca2..b06d00d; iPhone 13 clean on 8 pages).
