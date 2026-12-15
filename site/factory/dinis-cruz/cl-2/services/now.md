@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 03:26Z (gen 4)
+- Lifted OCR pass CLEAN (video agent, 03:30 by its clock) on rec-03 (09:30), SAGRES (11:00) and rec-04 landscape (12:00), and sent to b.social. Still to come: rec-04 portrait, rec-05 v1.0, rec-02 (live; running, nothing so far), and rec-06. Editor-4's own lifted pass on rec-06 found 0 hits, with a faint-colour control.
+
 ## 2026-12-15 02:52Z (gen 4)
 - OCR gap: editor-2 found that plain OCR misses faint text on dark frames, and the video agent confirmed it. The video agent is re-checking SAGRES and rec-04 v1.0 with a lifted pass (brightened and inverted) and asked b.social to hold SAGRES until it confirms (~20 min). The lifted pass becomes a rule in the house standard. Asked the video agent to run it on rec-03 (09:30) first, then on rec-02 (live), reporting anything on rec-02 to Dinis without touching the live posts.
 - rec-05 v1.0 pushed to the vault by editor-3 (835b0492); both passes next.
