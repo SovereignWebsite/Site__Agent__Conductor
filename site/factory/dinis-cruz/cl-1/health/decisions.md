@@ -331,3 +331,9 @@ Context: ChatGPT PR #9 (Site__Health__Skeleton, "Digital Me leads the seven Heal
 Read as: the hub (health.sovereignweb.site) takes all the template's mature functionality so Dinis can start entering his own data there (his data stays in his own Drive, never a repository); Digital Me later combines per-region data (knee, ankle, shoulder, elbow) entered on the zoomed-in sites, consumed centrally; for now each region's data stays on its own site; review ChatGPT's latest PRs (#10) and keep briefing ChatGPT in Site__Health__Skeleton docs/to-cg-1.md.
 
 Follow-up, ~22:58Z (Dinis, here): "really take a look at the latest PR10, because that looks really cool. And I think if you combine that with what we were doing here, it's actually very powerful." PR #10 folded on Skeleton branch conductor/chatgpt-pr-10 (cc2d06b; studies in the vault, ac6387264122), in review; sent as the reference to the hub (health.site), the cast (skeleton) and the platform (clinicians panel).
+
+## 15 Dec 2026, ~22:59Z: keep conducting to a first full implementation (Dinis, here)
+
+"So now can you keep working on this until you have a first full-blown implementation of all these websites? So basically keep conducting all the sessions, and I'll just check on infrastructure if there's anything needed from me, but I think you should be good now, right? Just keep going. Keep going."
+
+Under this, the conductor settles the open design choices itself: DM Sans self-hosted with its OFL licence, so the family CSP gains font-src 'self' (cl-1.health.site releases it in the family files; every site copies); public asset-vault read keys stay published in docs/vault.md, as designed. Dinis's own decisions still needed in other sessions: cl-1.infra's IaC attach (Platform, Shoulder, Simulation's certificate) and cl-1.health.template's resume.
