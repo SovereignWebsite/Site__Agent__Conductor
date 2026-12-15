@@ -112,9 +112,9 @@
       "since": "2026-12-14T21:08Z"
     }
   ],
-  "updated": "2026-12-15T02:21Z",
+  "updated": "2026-12-15T02:29Z",
   "reviewers": {
-    "code": "cl-1.google.dev gen 7 (seen from 15 Dec; gen 6 session_018yvwtPKKdefAQhpEQAwnMK before)",
+    "code": "cl-1.google.dev gen 7 (session_018yvwtQhLym2hqkHvsxY22n); gen 6 session_018yvwtPKKdefAQhpEQAwnMK before",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"
   },
   "previous": {

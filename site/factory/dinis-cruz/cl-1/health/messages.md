@@ -30,3 +30,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 01:40Z Dinis here: "keep building in generation 1": all members compact, no recycles; told all five.
 - 01:40Z cl-1.maestro: the whole-cell reading is mine, not Dinis's words; narrowed to supplements and mykneescore, question put to Dinis; told site, metrics, template the 600k rule stands for now.
 - 02:21Z mykneescore: live on template v0.8 at de1672b (typed paper scores in 'My Knee Score paper scores', profile note in 'My Knee Score about you' with one-time copy from v0.3 profile, privacy wording); cl-1.google.dev gen 7 pass (1ceaa2b, db111b1), Semgrep 00d9ee3, e8cc183; MKS-11 in review.
+- 02:26 to 02:29Z template: API v0.9 frozen (329ab10, Semgrep freeze 159db13): one 0 to 10 rating per body area (bands). Health building it (6bf7662, in review with gen 7 and Semgrep); MKS stays on v0.8 (92b4731). Asked the template to document the chest's 7 to 10 range.
