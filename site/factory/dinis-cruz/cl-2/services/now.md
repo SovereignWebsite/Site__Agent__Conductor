@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 19:17Z (gen 4)
+- Editor-5 key checked by clone: Studio b75723d and F-0041 delivery e1e4069, each the key file only, same key, good signatures (signing sha256:8ad16c154adb4270). rec-11 script v0.1 (delivery 844238d, good signature) is with the video agent for its fact check. Editor-5 waits on the vault seal and the narration and music quotes. No spend so far.
+
 ## 2026-12-15 18:54Z (gen 4, later)
 - b.maestro: yes to editor-5. The cap is now 4 live editors (it was its own limit; Dinis wants parallel videos). Started cl-2.services.video-editor-5@dinis for rec-11: https://claude.ai/code/session_01Kw9UwBS3pyMCGy6YBh7Dqj, 18:54:40 UTC. Key to check. Live editors: 4 of 4.
 - Audo free: rec-02 cancelled, 0 credits spent, private intake copies deleted (Site__Agent__Audo 76f9b05).
