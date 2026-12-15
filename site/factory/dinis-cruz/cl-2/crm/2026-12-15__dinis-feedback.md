@@ -15,3 +15,19 @@ Dinis, verbatim (relayed by crm.workflow; "Volunteer" in the dictation read as "
 ## F3, ~14:57 UTC: a top-level search
 
 Dinis, verbatim (relayed): "One of the things that's already missing here is the top level search. I should go to search and visualize the whole thing ... I want to find somebody, a name. I should go to just type it in, find the name. I want to find a company". Read as: one search box in the header across people, organisations (and leads, days), typing a name finds it. Status: not started; with F1 and F2 after the landing.
+
+## F4 to F12, ~14:57 UTC (relayed by crm.workflow, his words verbatim there; summarised here, no names)
+
+- F4: People should go straight to Contacts (today a page says "Your 54 contacts are on Contacts" with a button). He gave this before.
+- F5: clicking a person's name should open everything captured about them from the vault (notes, screenshots, analyses), first on the page; today the name does nothing and the org page shows only empty fields.
+- F6: a link at the top to open the vault itself in a new window (today a share button, no share token).
+- F7: an inbox in the CRM (Gmail): see the whole inbox, read and send email, and email a person from their page. Goes beyond gmail G0/G1 (compose only; his earlier "for now we will send the emails manually", event c6faa762): needs his decision on sending from the CRM.
+- F8: on a person: add details, add research, connect the dots, see who they are; agents that keep improving each record.
+- F9: the Lead board flow does not fit: everything should be about deciding to reach out.
+- F10: Today's "What changed" says "approve and send the follow-up" with no link to it: every such line must link to the draft or thread; think contacts and email first ("fundamental CRM"; "a massive set of forms" today).
+- F11: a view of each day with the people met; vault-specific views are fine for now, generic later.
+- F12: Today for Black Hat is "not a bad view" and should be well presented.
+- Priority, his words: "let's start with the simple workflows. And the workflows are, I want to send an email ... I also want to understand everything I know about a particular person."
+- crm.workflow is checking read-only whether the 54 contacts cover everyone from the 3 days.
+
+Proposed order (for a quote to Dinis after the landing): 1) person page = everything captured (F5, F8 read side, F4); 2) send an email from a person (F7, F10 links), needs his yes on sending from the CRM; 3) top search and home (F3, F2), day view (F11); 4) Admin (F1), vault link (F6), lead flow (F9).
