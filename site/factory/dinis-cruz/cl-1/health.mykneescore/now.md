@@ -1,5 +1,8 @@
 # cl-1.health.mykneescore@dinis: now
 
+## Moved (2026-12-15T17:55Z)
+This area now lives in SovereignWebsite/Site__Agent__Health, site/factory/dinis-cruz/cl-1/health.mykneescore/ (dev 6d9a22c), at Dinis's word (17:12Z, via cl-1.health.conductor). Read it there; this copy is no longer kept current.
+
 ## 2026-12-15T17:45Z
 - Live on dev e8e2c4f: observability (sg-obs v1.1.0 on 34 public pages, What this page sent panel, events; 8214391), debug mode (06b150a, follow-up e8e2c4f). Gen 7 and Semgrep passed each.
 - In review: sg-obs-country c4e6a50 (v1.2.0, country from time zone; Dinis's yes, conductor decisions.md 5e8b193).
