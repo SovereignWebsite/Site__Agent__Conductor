@@ -81,11 +81,11 @@
       "brief": "briefs/supplements.md"
     }
   ],
-  "state": "gen 2: BLOCKED on starting two keeper generations (supplements 712k, mykneescore 608k; both stopped, hand-overs pushed). All four sites live and taking sign-ins; Health on template v0.7 (5d6e575) from 15:36Z; agent access off on family sites.",
+  "state": "gen 2: blocked on starting mykneescore gen 2. Supplements continues in gen 1 on Dinis's word (15 Dec 01:14:53Z, event a864937b), compacting. All four sites live and taking sign-ins; Health on template v0.7; agent access off on family sites.",
   "waiting_on": [
     {
-      "what": "start cl-1.health.supplements gen 2 (gen 1 at 712k, hand-over 7804feb) and cl-1.health.mykneescore gen 2 (gen 1 at ~608k): create_session refused by the permission check here and in cl-1.maestro's",
-      "who": "Dinis, in this session (approve the starts); prompts briefs/supplements-gen2.md and briefs/mykneescore-gen2.md",
+      "what": "start cl-1.health.mykneescore gen 2 (gen 1 at ~608k, stopped, hand-over 623b4a6): create_session refused by the permission check here and in cl-1.maestro's",
+      "who": "Dinis, in this session (approve the start); prompt briefs/mykneescore-gen2.md",
       "since": "2026-12-14T15:15Z",
       "why_dinis": "a permission only the session owner can grant"
     },
@@ -129,7 +129,7 @@
       "since": "2026-12-14T21:08Z"
     }
   ],
-  "updated": "2026-12-14T21:08Z",
+  "updated": "2026-12-15T01:16Z",
   "reviewers": {
     "code": "cl-1.google.dev gen 6 (session_018yvwtPKKdefAQhpEQAwnMK, from 14 Dec ~07:49Z; gen 5 archived)",
     "scans": "cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X)"

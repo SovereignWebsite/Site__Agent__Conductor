@@ -191,3 +191,9 @@ None went to Dinis.
 > we need to make it super easy for agents to find the data we have collected and have mapped the provenance. For example for each product that can be bought from the market we should be able to find everything about it, including (very importantly) all ingredients and formulations
 
 - Supplements: provenance for every value; per product, full ingredients and formulation, each traced to its source (guidance principles 10 and 11).
+
+## 15 Dec 2026, 01:14:53Z (cl-1.health.supplements gen 1's session, event a864937b-af6a-8a1c-a5e8-52e9d2494de4, read at source by gen 2)
+
+> So can you continue building this? This is fine. Just keep building here. It's okay. Unless generations 2 has started, which I don't think it has. So just keep building it here.
+
+- Supplements gen 2 is not started; gen 1 resumes and compacts when needed (it was at 763,918 tokens at 01:15Z). briefs/supplements-gen2.md stays for a later recycle.

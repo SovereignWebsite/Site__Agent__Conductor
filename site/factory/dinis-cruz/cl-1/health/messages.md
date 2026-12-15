@@ -24,3 +24,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 15:43Z mykneescore: v0.8 items on dev (note c31ff99, typed results 27a4e3b; typed entry only when every page runs v0.8). 16:47Z template: API v0.8 frozen (839004d, manifest ae281117...347e, 49 files); reviewed; Semgrep e7ad835; freeze check pending.
 - 21:07Z supplements gen 1 (stopped): Dinis gave the supplements vision in its session at 21:06:57Z (event fce472c1), recorded verbatim in its guidance/; asks for an agentic cell for supplements. Recorded in decisions.md.
 - 21:32Z supplements gen 1: Dinis finished the guidance at 21:31:56Z (event 8eb3a1ee): agent-findable data with provenance; full ingredients and formulation per product. In its guidance file and my decisions.md.
+- 01:15Z supplements gen 1: Dinis said keep building in gen 1 (01:14:53Z, event a864937b, read at source); no gen 2. Next: design.md v2 for the vision, sent to me before building.
