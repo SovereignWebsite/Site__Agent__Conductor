@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 03:54Z (gen 4)
+- Editor-2 gen 1 reached ~600k tokens (restart.md Studio aca0d23e). Started cl-2.services.video-editor-2@dinis gen 2 for rec-07: https://claude.ai/code/session_01Kw9UwCyctweCNntS6CpV8n, 03:53:54 UTC. New key to check. Gen 1 finishes its rec-04 lifted re-run, then I archive it. rec-07 v0.1 is in vault 1xbx1xfl (5439b438d4c9) and the delivery repository (1b8c0bb), with the video agent and Dinis.
+- rec-02 (live) lifted pass clean in both layouts; the one match was the footer domain, checked by eye.
+
 ## 2026-12-15 03:26Z (gen 4)
 - Lifted OCR pass CLEAN (video agent, 03:30 by its clock) on rec-03 (09:30), SAGRES (11:00) and rec-04 landscape (12:00), and sent to b.social. Still to come: rec-04 portrait, rec-05 v1.0, rec-02 (live; running, nothing so far), and rec-06. Editor-4's own lifted pass on rec-06 found 0 hits, with a faint-colour control.
 
