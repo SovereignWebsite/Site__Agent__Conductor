@@ -38,4 +38,4 @@ A session key; it ends with its session. Never read, print or commit the private
 - A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked. Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
 ## Recycle
-Do not recycle: keep building in generation 1 and let compaction happen (Dinis, 15 Dec 2026 ~01:40Z, relayed by cl-1.health.conductor gen 2, 4628377). A new generation only for a broken session or on Dinis's word. Keep the top block of this file and now.md current so a compaction loses nothing.
+At 600k context, ask cl-1.health.conductor for the next generation; hand over through now.md and the State block above. (15 Dec 01:40Z: the conductor withdrew its note applying "keep building in generation 1" to this agent; the 600k rule stands until Dinis answers.)

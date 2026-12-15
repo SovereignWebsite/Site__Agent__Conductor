@@ -91,7 +91,7 @@
   "mark": 600000,
   "recycle_by": 600000,
   "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
-  "mode": "compact (keep building in generation 1: Dinis in cl-1.health.conductor gen 2's session, 15 Dec 2026 ~01:40Z, \"keep building in generation 1.\", relayed by the conductor; its decisions.md, Site__Agent__Conductor 4628377). A new generation only for a broken session or on Dinis's word.",
+  "mode": "recycle (the 600k rule stands; cl-1.health.conductor gen 2, 15 Dec 2026 01:40Z, withdrew its 01:39Z note applying 'keep building in generation 1' to this agent, pending Dinis's answer)",
   "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh in Site__Agent__Conductor (last changed d9dd672)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
