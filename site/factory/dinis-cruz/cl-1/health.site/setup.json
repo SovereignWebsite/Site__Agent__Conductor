@@ -91,7 +91,7 @@
   "mark": 600000,
   "recycle_by": 600000,
   "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
-  "mode": "recycle (the 600k rule stands; cl-1.health.conductor gen 2, 15 Dec 2026 01:40Z, withdrew its 01:39Z note applying 'keep building in generation 1' to this agent, pending Dinis's answer)",
+  "mode": "recycle at 600k; compact pending Dinis's answer (asked 01:40Z, 15 Dec 2026, by cl-1.health.conductor gen 2)",
   "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh in Site__Agent__Conductor (last changed d9dd672)",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
