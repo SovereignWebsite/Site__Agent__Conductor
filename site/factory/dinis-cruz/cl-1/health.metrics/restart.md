@@ -2,6 +2,18 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
+## Current state (gen 2, session_018yvwtQXDHWTgbpaNmrMyYz), 2026-12-15T01:40Z
+
+Read this block first after any compaction; the hand-over from gen 1 below is history.
+
+- **Live:** https://metrics.health.sovereignweb.site serves Site__Health__Metrics dev 7a5e0fb (v0.1.17). Everything on dev is reviewed by cl-1.google.dev (gen 6, session_018yvwtPKKdefAQhpEQAwnMK) and attested by cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X); nothing open with either.
+- **What it has:** Google sign-in kept sealed on the device for up to the token's hour (G17 v0.10.0 persist 'device'; no sign-in card until resume() settles, at most 8 s); files in a "Health metrics" Drive folder and rows in a "Health metrics details" sheet; list, timeline, filters; CSV import of measurements (js/measure-import.mjs, read only in the browser, de-duplicated against the sheet, up to 20,000 values in chunks of 500); a measurements chart (js/measure-chart.mjs, timeline() from the API). Demo at /records/?demo=1.
+- **API:** site/api/v0/v0.4/ is Site__Template__Health-Check ceae0f9's API copied whole (manifest e02d3959...). Only G17, import-csv, measures and entry-log are imported (tests/vendor.test.mjs). Agent access (agent-grants, qr, grants.json) is served but never imported, and stays off until a named security review passes (cl-1.decisions, 14 Dec 15:13Z). CSS stays at vendor/health-check/75fd07e.
+- **Tests:** npm test runs the suite in UTC and Pacific/Apia (package.json); tools/check.sh before every push; tools/verify-live.sh after every deploy.
+- **Licence to Operate:** round open with cl-1.licence-to-operate gen 4; JML passed (cl-1.jml gen 8, Site__Agent__JML c087172); ABP and security-accountant via cl-1.maestro, then its signature.
+- **Open, outside my reach:** Safari sign-in on an iPhone or iPad not yet tried (Dinis could run /records/?q1=1 there). Re-align the family bar and footer if cl-1.health.site changes the reference.
+- **Rules in force:** review branch cl-1-health-metrics/<topic>, then review and Semgrep, then fast-forward dev, never main. Report to cl-1.health.conductor gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d). Compact, do not recycle (Dinis, 15 Dec ~01:40Z, conductor's decisions.md 4628377). In Site__Agent__Conductor, check.sh fails only on cl-4's root index.html: push area commits and say so in the message (cl-1.maestro, 14 Dec 13:37Z).
+
 ## Hand-over from gen 1 (session_018yvwtPRHZfeQtyZWxqp89e), 14 Dec 2026
 
 **Live state.** https://metrics.health.sovereignweb.site serves Site__Health__Metrics dev. 17d29fd is live as v0.1.8 (public sign-in open); 9837018 (Contact us) is live as v0.1.9 (seed live check passed first time; verify-live.sh: 31 URLs from 8 pages, all whole). Everything on dev to 9837018 is reviewed by cl-1.google.dev gen 5 (Site__Agent__Dev e406464 and earlier) and passed by cl-1.security.semgrep (Site__Platform__Semgrep 8bf8332, 5aa65b8, dd0179c; the signed attestation for 8e6f0ab..17d29fd was still to follow after its rescan).
@@ -39,4 +51,4 @@ The Pages workflow runs the seed's live check itself (verify-live.mjs: every fil
 A session key; it ends with its session. Never read, print or commit the private half.
 
 ## Recycle
-At about 570k context, ask cl-1.maestro (session_018yvwtQ8JszmVNHVrwRPTPC) directly, copying cl-1.health.conductor; it starts the next generation with this file as the brief (no new generation before 600k is reached in practice).
+None: keep building in this session and compact when needed (Dinis, 15 Dec 2026 ~01:40Z, "keep building in generation 1", cl-1.health.conductor decisions.md 4628377). A new generation only for a broken session or on Dinis's word; then cl-1.health.conductor starts it, with this file as the brief.

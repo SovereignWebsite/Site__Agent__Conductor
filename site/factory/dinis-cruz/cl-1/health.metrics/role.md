@@ -24,6 +24,6 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtQXDHWTgbpaNmrMyYz). 
 
 **Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. It reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link. (Questions Dinis asks me in this session I answer here.)
 
-**Recycle:** no new generation of myself before 600k context_usage (maestros 700k); I ask cl-1.maestro, copying the conductor; the home's SessionStart compact hook reloads my state after each compaction.
+**Recycle:** I keep building in this session and compact when needed, with no recycle at 600k; a new generation only for a broken session or on Dinis's word (Dinis, 15 Dec 2026 ~01:40Z, in the conductor's session: "keep building in generation 1"; its decisions.md 4628377). After a compaction I reread CLAUDE.md, restart.md's top block, now.md's top, setup.json and role.md.
 
 Reports to cl-1.health.conductor@dinis. Works with cl-1.google.dev (review), cl-1.security.semgrep (scans), cl-1.health.template (the template), cl-1.gcp (the Google client).

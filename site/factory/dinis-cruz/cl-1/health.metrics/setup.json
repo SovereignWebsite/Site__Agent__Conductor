@@ -98,9 +98,9 @@
  "recycle": {
   "mark": 600000,
   "recycle_by": 600000,
-  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a; restated in Dinis's 14 Dec article (per cl-1.jml gen 8)",
-  "mode": "recycle",
-  "compact_hook": "Site__Health__Metrics tools/after-compact.sh exists; this home's SessionStart compact hook is the home's own (not mine to add)",
+  "rule": "Keep building in this session and compact when needed; no recycle at 600k. A new generation only for a broken session or on Dinis's word. Dinis in cl-1.health.conductor gen 2's session, 15 Dec 2026 ~01:40Z: \"keep building in generation 1\" (its decisions.md, 4628377; relayed by the conductor, not read first hand). Superseded for this cell: 600k recycle (Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a).",
+  "mode": "compact",
+  "compact_hook": "this home's SessionStart compact hook if present; otherwise after a compaction I reread the files below myself",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro@dinis"
@@ -125,5 +125,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-14T15:12Z"
+ "updated_at": "2026-12-15T01:39Z"
 }
