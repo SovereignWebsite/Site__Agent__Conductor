@@ -255,7 +255,7 @@ Read as: tell Dinis here when Site__Health__Skeleton exists; the partner kit for
 
 - Asked cl-1.infra for Site__Health__Elbow (elbow.health.sovereignweb.site) and Site__Health__Ankle (ankle.health.sovereignweb.site), beside Site__Health__Skeleton: specialised, zoomed-in joint diagrams and animations on the shared skeleton.
 
-## 15 Dec 2026, ~18:15Z (this session, gen 2): start the skeleton keeper; vaults for large files; open-source models
+## 15 Dec 2026, ~19:02Z (this session, gen 2): start the skeleton keeper; vaults for large files; open-source models
 
 > Yes, start those sessions, the C1 health skeleton, because we also already, if you look at ChatGPT, already done quite a lot of good work on that repo. And that's a session that's part of our cell here, right? And remember that all large files and big files go into a vault. They should not go to a repo in principle. We should only use non-commercial open source models that we can quote and reference and eventually even help, right? But we should be using all open source stuff that we can actually use. See the stuff that ChatGPT already created, because they are quite powerful.
 
