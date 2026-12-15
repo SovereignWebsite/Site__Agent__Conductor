@@ -178,6 +178,14 @@
       "started_at": "2026-12-15T00:40:32Z",
       "basis": "Dinis in the video agent's session ~00:25 UTC 15 Dec: \"Great, next can you do a video that explains the amazing mvp we did at https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/\"; b.maestro's editor yes 15:18 UTC 14 Dec",
       "archive": "on delivery, by me"
+    },
+    {
+      "id": "F-0042",
+      "name": "chatgpt-blender",
+      "title": "ChatGPT and Blender showcase",
+      "filed": "Site__Factory 524a124",
+      "maker": "to be started (video curator) when a slot frees",
+      "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender (asked of infra)"
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",

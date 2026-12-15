@@ -77,6 +77,14 @@
       "filed": "Site__Factory ba01980",
       "maker": "cl-2.services.video@dinis gen 1",
       "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos (asked of infra)"
+    },
+    {
+      "id": "F-0042",
+      "name": "chatgpt-blender",
+      "title": "ChatGPT and Blender showcase",
+      "filed": "Site__Factory 524a124",
+      "maker": "to be started (video curator) when a slot frees",
+      "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender (asked of infra)"
     }
   ],
   "claims": [
