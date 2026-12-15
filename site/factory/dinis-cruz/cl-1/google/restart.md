@@ -4,7 +4,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
-## Open now (keep this block current, 2026-12-13T18:36Z)
+## Open now (keep this block current, 2026-12-15T19:10Z; earlier: 2026-12-13T18:36Z)
+- 2026-12-15T19:10Z: PAUSED by Dinis via cl-1.maestro 19:09Z: hourly task disabled, watcher stopped; do not re-arm either until Dinis says so (in this session or via cl-1.maestro).
 - 2026-12-13T18:36Z: the health check is handed over to cl-1.health.template@dinis (session_018yvwtMSUwP2sEEbWeiifEJ; Dinis 18:24Z). I keep the Google platform cell (AgileCell__Platform__Google, G17 with cl-1.google.dev, tool sites via their keepers) and support the health check on Google sign-in and Drive/Sheets only. Hand-over record: now.md 2026-12-13T18:36Z.
 - 2026-12-13T17:15Z: gen 5 (session_018yvwtPeU4b5vYGzpfPYfte, signing sha256:91ece45bbe31ee93) running; published by gen 4 in all four repositories at 17:13Z; gen 4 retired. Hourly task (:10 UTC, bound to this session) created 2026-12-13T17:19Z with Dinis's permission here. Watcher armed. No gen 6: conductors compact, never recycle (Recycle section, Dinis 14 Dec article). State and open items: now.md 2026-12-13T17:15Z.
 - 2026-12-13T13:30Z: gen 4 (session_018yvwtQGsLPzzFzLvMmsN8D, signing sha256:4189b63f044129b4) continues; ask cl-1.maestro for gen 5 at about 570k (Dinis's rule: no new generation before 600k; the "about 560k" in gen 4's start prompt was cl-1.maestro's error, corrected 13:31Z); hand-over to gen 5 below, kept current and now.md 2026-12-13T13:30Z.

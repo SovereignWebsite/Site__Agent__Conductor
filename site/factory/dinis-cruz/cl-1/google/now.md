@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-15T19:10Z
+- PAUSED. cl-1.maestro 19:09Z, on Dinis's word in its session ("pause those sessions and also pause the refresh for now"): my hourly task (trig_01T2znVpCkt4pn4pmGwHCp4z) is disabled (checked: enabled false) and the watcher is stopped. Do not re-arm either; no new generations; compact if needed; message cl-1.maestro only what needs Dinis.
+- Before the pause (18:10Z wake): context 660k; no PRs; ChatGPT CG-20261215-1 (skeleton models for Site__Health__Skeleton) routed to the health cell; Note-CL-17 relayed cl-1.health.conductor gen 2's terms (AgileCell__Platform__Google 0a70e80); the health cell now keeps its own ChatGPT notes (Site__Health__Skeleton docs/to-cg-1.md).
+- Open for Dinis, unchanged: Safari sign-in privacy trade-off (GIS at page load on sign-in pages vs two taps vs redirect); iPhone/iPad tests of Calendar, Appdata /test/, Gmail.
+
 ## 2026-12-14T15:01Z
 - Rule change (Dinis, article "A home, a cell and a workplace", 14 Dec, passed on by cl-1.maestro 14:59Z, read at source): conductors compact, never recycle; a new generation only for a broken session or on his word. Recorded in restart.md Recycle, role.md, setup.json, agent.json; hourly task prompt updated. Compaction reload already in place (SessionStart "compact" hook, tools/after-compact.sh). Also: keep Git current as I go; agents I start still recycle at 600k; home, cell and workplace in every start prompt; heavy files in vaults; cheapest mode first.
 - Wake 15:10Z: context 482k; quiet (no PRs, ChatGPT log unchanged since 13:55Z).

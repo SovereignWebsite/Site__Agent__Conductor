@@ -72,7 +72,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "gen 5 running; Google platform cell; health check handed to cl-1.health.template (round 11 landed 2ec0dce, review and scan asked)",
+  "state": "paused (Dinis via cl-1.maestro 2026-12-15T19:09Z): hourly task disabled, watcher stopped",
   "waiting_on": [
     {
       "what": "Safari sign-in privacy trade-off for G17 sites: GIS at page load on sign-in pages, two taps, or full-page redirect; and iPhone/iPad tests",
@@ -115,7 +115,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-14T15:01Z",
+  "updated": "2026-12-15T19:10Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {
@@ -143,6 +143,6 @@
       "retired": "2026-12-13T17:13Z, key moved to site/keys/retired/cl-1.google.conductor-gen4.json"
     }
   ],
-  "scheduled_task": "hourly at :10 UTC, bound to this session (Google platform cell since 18:36Z), created 2026-12-13T17:19Z with Dinis's permission. Watcher: scratchpad watch.sh (git ls-remote on the nine Google repos, 2 min)",
+  "scheduled_task": "disabled 2026-12-15T19:09Z by cl-1.maestro on Dinis's word (pause); trig_01T2znVpCkt4pn4pmGwHCp4z kept, not deleted",
   "recycle": "none: conductors compact, never recycle; new generation only for a broken session or on Dinis's word (Dinis, 14 Dec article \"A home, a cell and a workplace\")"
 }
