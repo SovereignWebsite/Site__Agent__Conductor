@@ -48,3 +48,7 @@ Dinis, in crm.workflow's session (relayed verbatim): "yes, send the test email t
 ## F14, ~15:28 UTC: use the CRM to manage the CRM
 
 Dinis (relayed by crm.workflow, verbatim): "so can we use the CRM to manage this CRM? for example we could use a vault that we both have access where you capture all question , actions, bugs and issues that I have put here, and you capture the answers ( should then be able to see these on the site)". Plan: a new feedback vault made by crm.workflow on Dinis's yes in its session, keys sealed to Dinis, the conductor and b.maestro, seeded from this file (one record per item, status, answer); shown on the site as a later llm-dev item. Also: crm.workflow's lane R1 confirmed by Dinis ~15:28 ("yes, that lane is right").
+
+## F14 done, 15:50 UTC: the feedback vault exists
+
+crm.workflow made vault o5nxkkwh "CRM: building the CRM" on Dinis's yes in its session ("yes, create the new vault"), seeded with F1 to F14 (feedback/F*.json, crm.feedback/1) and 5 areas as orgs and leads so the CRM web shows them today; 1 open decision (inbox read, E3 b, due 22 Dec); check-crm errors 0 (vault cf818b36ba83, d8a013f38ef0). Key sealed to cl-2.crm.conductor and b.maestro (Site__Agent__CRM crm-workflow/sealed/); Dinis's browser copy by his chosen route. From now on the vault is the record; this file follows it.
