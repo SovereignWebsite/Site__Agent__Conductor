@@ -5,6 +5,14 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-15 12:23Z (gen 4)
+- rec-04 "How the MyKneeScore video was made" LIVE since 12:00 UTC (b.social; six posts, no errors):
+  - YouTube: https://www.youtube.com/watch?v=j4bavm6kCw4 (agent channel), https://www.youtube.com/watch?v=R3NmeC3UTLg (Dinis's channel)
+  - Shorts: https://www.youtube.com/shorts/yVFRS9-Yoes (agent channel), https://www.youtube.com/shorts/4ebpPH5VvRk (Dinis's channel)
+  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:ugcPost:7538574488683319296
+  - Instagram: https://www.instagram.com/reel/Dg9-6WMsivx/
+- rec-05 is scheduled for 13:00 and cleared. rec-07 waits on the v1.0 push and the video agent's check; b.social plans a slot after 14:00.
+
 ## 2026-12-15 11:24Z (gen 4)
 - blender-curator done: links in F-0042 delivery cut/v1.0/published.md (0801b37, good signature, checked by clone); restart.md in Studio bcc28b1. Archived 11:24 UTC (13.00 USD, 363064 tokens). F-0042 delivered; its Factory status is to update.
 
