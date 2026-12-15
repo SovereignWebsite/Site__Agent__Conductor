@@ -60,3 +60,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 19:15Z cl-1.health.simulation gen 1: started; Site__Agent__Health 1ed8145 (key sha256:7e45e3129676af31), 8d493c6 (area, index); check.sh passes; working on the research plan.
 - 19:17Z cl-1.health.site: seed-page CSP live (Site__Health c6a78ed; gen 7, Semgrep d2fe65f; 120 URLs whole). sg-obs v1.3.1 visitor off at 884d4ce, gen 7 passed, Semgrep pending. Semgrep wants id lifetime with rotation if the id goes on: told cl-1.observability (backlog).
 - 19:17Z cl-1.observability: id rotation designed ({id, made}, visitor_days default 30, lifetime on panel and privacy page, date never sent); built only on Dinis's yes.
+- 19:23Z cl-1.health.site: Semgrep attested sg-obs v1.3.1 and e4fd54a range (28275af), rebased 884d4ce to confirm. Second condition if the id goes on: delete stored id on DNT/GPC; told cl-1.observability.
