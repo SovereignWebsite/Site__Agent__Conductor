@@ -55,3 +55,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 19:10Z cl-1.health.skeleton: Dinis confirmed (~19:06Z); key 7771611, PRs #1 and #2 squashed bd19550, area in Site__Agent__Health 69c826c; review asked of gen 7; asks Semgrep attest bd19550 and its sealed write key. Sealed 19:11Z.
 - 19:10Z cl-1.health.mykneescore: Dinis ~19:10Z: template keeps building, no gen 2 (decisions.md).
 - 19:10Z cl-1.health.site: sg-obs v1.3.1 visitor false on cl-1-health-site/sg-obs-131 (e4fd54a); sg-obs-vid parked.
+- 19:12Z cl-1.health.skeleton: write key opened from b350cb8, stored 0600, not printed (its message stamped 19:14Z, ahead of date -u). Vault move of GLBs next.
