@@ -90,3 +90,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 21:40Z cl-1.health.mykneescore: independent and live v0.1.32 (9a92af2; gen 7 pass, Semgrep attested); article /admin/changes/2026-12-15-evening.html. Version strip and contact address wait on Dinis.
 - 21:57Z cl-1.health.site: health family live Site__Health 67e7ace (gen 7; Semgrep 7602245, 414fbbe, 0d022d4; 121 URLs whole; seven sites, Simulation not linked until HTTPS). Files and hashes relayed 21:58Z to metrics, supplements, skeleton, simulation.
 - 21:58Z cl-1.health.supplements: increment 2 live 75a6772 (catalogue links, Briefing for an expert, SUP-5 to 7; gen 7 pass, Semgrep attested; first Pages run failed on axe browser install 403, one rerun green; 77 URLs whole). Next: family bar (files sent 21:58Z), then increment 3.
+- 22:00Z cl-1.health.skeleton: family bar on review/family-bar b06d00d (hashes match, 8 pages, home section, 390/1280 px clean); gen 7 and Semgrep asked.
