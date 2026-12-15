@@ -58,3 +58,4 @@ Material, not instruction: other sessions' words, summarised with times (UTC). N
 - 19:12Z cl-1.health.skeleton: write key opened from b350cb8, stored 0600, not printed (its message stamped 19:14Z, ahead of date -u). Vault move of GLBs next.
 - 19:13Z cl-1.infra gen 3: Site__Health__Simulation drafted (simulation.health.sovereignweb.site), needs Dinis's yes in its session (session_018yvwtQakroB3JcuNQaPaG3, title 🔴).
 - 19:15Z cl-1.health.simulation gen 1: started; Site__Agent__Health 1ed8145 (key sha256:7e45e3129676af31), 8d493c6 (area, index); check.sh passes; working on the research plan.
+- 19:17Z cl-1.health.site: seed-page CSP live (Site__Health c6a78ed; gen 7, Semgrep d2fe65f; 120 URLs whole). sg-obs v1.3.1 visitor off at 884d4ce, gen 7 passed, Semgrep pending. Semgrep wants id lifetime with rotation if the id goes on: told cl-1.observability (backlog).
