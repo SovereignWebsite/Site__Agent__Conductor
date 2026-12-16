@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 17:02Z (gen 4)
+- Black Hat editor key checked by clone: Studio c2a3ebe, key file only, good signature (signing sha256:59387360d708bdb1). Its vault is on hold: it will verify the token's standing yes at source (Maestro 61bd8ed) or ask Dinis in its own session. b.maestro raised the editor cap to 5 and counts this editor.
+- b.social on unlisted posts: Buffer's API has YouTube privacy (private/public/unlisted), and its post tool already sends the field. Not proven until one real test post; b.social is asking Dinis for his typed go in its session to post a 6 s test clip, unlisted, to the agent channel. Interview cuts will go YouTube-only, unlisted; links to interviewees only through Dinis.
+
 ## 2026-12-16 17:00Z (gen 4)
 - b.maestro relayed Dinis's words (its session ~16:55 UTC) asking for an editor for his Black Hat interviews. Started cl-2.services.video-editor-blackhat@dinis gen 1: https://claude.ai/code/session_01Kw9UwDgBgPgaygexCVLBfu, 17:00:10 UTC.
   - Home: Studio cl-2/video-editor/blackhat/.
