@@ -72,6 +72,7 @@
 - 17:45Z cl-8.security stays gen 6 (licence reviewers compact, Dinis 9 Dec; cl-8.maestro corrected: no gen 7). Signed (563b3d6): Ankle, Wellness, Simulation designs; Site__Template__Observability fccf56e..f393b7a. Running Metrics, Supplements; Platform being read; then hub privacy x2, Elbow, Shoulder designs, Skeleton identity, counting. Keepers with signed designs told to land. sg-obs client v1.4.1 merged (Site__Template__Observability f393b7a; sha256 00243a8e...): counting keepers take it in their rebuilt branches; hub as a short branch.
 - 17:48Z Ankle design LANDED: Site__Health__Ankle dev 6ad6183 (live https://ankle.health.sovereignweb.site/; new header, mark, Field notes, teal bar); PR #2 closed with pointer. Next design-2a-fixes (incl. FR-1), family, sg-obs. Hub sg-obs-141 75745ce prepared (v1.4.1, no CSP change).
 - 17:50Z Wellness design LANDED: Site__Health__Wellness dev 58e0b15, live v0.1.9 (https://wellness.health.sovereignweb.site/); PR #2 closed with pointer. Next family files (after hub bar-focus), then check-up rebuild.
+- 17:51Z Simulation design LANDED: Site__Health__Simulation dev ca58827, live v0.1.18; PR #3 closed with pointer. Follow-up family-ec035ce ca58827..4858df4 (family css, S3-R1, R2, FR-1) with programme.dev gen 2.
 
 ## Open
 1. (done) ChatGPT PR closes.
