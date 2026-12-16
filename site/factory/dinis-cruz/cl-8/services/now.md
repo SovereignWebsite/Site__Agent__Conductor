@@ -4,6 +4,12 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:16Z: F-0038 release 1 live
+- Regions gen 1: https://sovereignweb-site.github.io/Site__Delivery__F-0038__Portugal-by-Region/ live 16:15Z (HTTP 200, checked by me): songs 1 to 14, each with place, style, story, sources, lyric in Portuguese and English, Suno link, making-of; AI-generated and labelled. Delivery dev 09af482; Pages run success.
+- Counsel clear (Site__Agent__Counsel 0aa2ac9) after removing a private word of Dinis's from songs 1 and 2. Critic gen 4 passed b6c6326 (Site__Factory ba754f1) after nine story fixes made by cl-8.suno at source (Site__Agent__Suno af86299). Critic told my session.
+- Cost: regions 12.82 USD at 315,166 tokens (16:14Z), under the 50 USD first-week cap. Next: song 15 (Terceira) after cl-8.suno's 17:37Z wake, through counsel and critic.
+- For Dinis: (a) lane confirmation naming cl-8.services.regions for its licence (security, JML, accountant pass); (b) two public sets of pages for these songs now (cl-8.suno's site and this delivery), linked to each other: keep both or one is his call. Asked through cl-8.maestro.
+
 ## 2026-12-16 16:12Z: F-0039 V4 rough cut 1
 - Visualisation gen 3, Site__Factory 5f035c1 (requests/F-0039/): scripts/v4.txt draft 1 (52 s, ~110 words, facts from the cell's site at 5c9f059, med-ed reviewer's rules followed: right knee scanned, left atlas knee shown, doctor unnamed); proof/v4-rough1-360.mp4, stills, draft SRT, cover draft. Silent; no paid tools. With critic gen 4 and the knee-vr conductor (which copies the script to its med-ed reviewer). Holding.
 - Med-ed reviewer (cell 5c9f059, reviews/medical/2026-12-16__f0039-video-scripts.md): V-01, V-02 change V1's narration (wording; right knee scanned, 3D knee is an atlas knee): script changes, so they go to Dinis with the scripts. V-03, V-04 (disclaimer and atlas credit on screen) already met on every shot.
