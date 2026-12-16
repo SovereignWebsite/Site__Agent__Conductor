@@ -28,9 +28,10 @@
 - 02:53Z cl-8.maestro ruled (02:52Z): Dinis's 6afa560c stands for the work; cl-8.security signs health ranges pre-licence; keepers land once both pass; the R1 licence record is a separate formality (maestro asked Dinis to repeat the line in its session) and holds no merge. Passed to cl-8.security and the six keepers with branches in review.
 - 02:52Z first landing on cl-8: Ankle family, Site__Health__Ankle dev 1663daf (signed --no-ff of 81629d7; cl-8.programme.dev pass with low follow-up AK-R1; cl-8.security signed attestation, pre-licence, Site__Agent__Security ef92109). Next AK-5 81629d7..fcabd9b.
 - 02:53Z cl-8.programme.dev first batch: passes for Ankle ak5 fcabd9b, Platform pr1-studio 036464f (PL-R1 low), Simulation v0.2c 11f2612 (V2C-R1, R2 low), Hub family-2a-hub ab56232 (HB-R1 low: bar test covers less than claimed; fix advised before the family file spreads), Skeleton cast-walk fc20534 (SK-R1 to R5 low). Wellness check-up WC-R1 fix before merge (privacy sentence; Site__Health has the same). Spend: session 24.90 USD at 02:53Z, ~17.30 on the review lane since 02:13Z; context 410k. Design call for Dinis: Skeleton home page loads ~3 MB of models and runs its render loop off-screen.
+- 02:56Z Platform LANDED: Site__Health__Platform dev 0ddf686 (signed --no-ff of pr1-studio 036464f, cg-1 PR #1 port credited; cl-8.programme.dev pass; cl-8.security attestation 4355741, pre-licence); live verified (35 files). PL-R1 follow-up cb4d6b9 to both reviewers. PR #1 (2b2299d) ready to close with a pointer to 0ddf686, on Dinis's word. Wellness privacy sentence fixed 14d0644, back with reviewers; wording passed to the hub.
 
 ## Open
-1. Ask Dinis: close Skeleton PR #11 with a pointer? Skeleton cast-walk home page: ~3 MB of models and an off-screen render loop: keep, or lighten?
+1. Ask Dinis: close Skeleton PR #11 and Platform PR #1 (landed as 0ddf686) with pointers? Skeleton cast-walk home page: ~3 MB of models and an off-screen render loop: keep, or lighten?
 2. Reviews running per site; record each landed commit; tell cl-8.maestro when a site is fully moved.
 3. Vault write keys (skeleton pnukntt7, elbow 59m5aufj, ankle lf7vly2x, shoulder aba3brld): awaited from cl-1 (cl-8.maestro outbox).
 4. Held for the tracking decision: every sg-obs branch (Elbow, Platform, Ankle, Wellness, Shoulder, Skeleton, Simulation).
