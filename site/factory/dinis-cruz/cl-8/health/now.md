@@ -60,6 +60,7 @@
 - 16:02Z cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC) took over the review lane; all keepers told; Simulation design-2a passed (e7c8a52).
 - 16:03Z Simulation v0.2c LANDED: Site__Health__Simulation dev 083c51d (security a6d3adf, pre-licence); live v0.1.17, https://simulation.health.sovereignweb.site/runs/h3-v0.2c/. Elbow v0.3 may use its direction (forced wrist flexion), not its sizes.
 - 16:07Z code review passes: Wellness design-2a (WD-R1: design lands before check-up, my call; look moves into overlay/ at the check-up rebuild), Platform field-guide (38d1ed0, PL-R2 low). Security: AK-R1 signed (e08d6af); running Hub privacy (two ranges), Ankle design; then Wellness, Simulation, Supplements, Skeleton identity designs, then Skeleton sg-obs, Elbow, Shoulder counting. Panel fix (Site__Template__Observability) held: cover asked of Dinis.
+- 16:08Z cl-8.programme.dev gen 1 final spend: 67.30 USD session at 15:53Z (45.58 at 15:46Z; the rise mostly eight parallel design-2a review agents). All eight design reviews answered (final passes, low follow-ups). Gen 1 ⚫; gen 2 reports from here. Shoulder field-guide pass (SD-R1 fixed f7cf759, quick re-check by gen 2).
 
 ## Open
 1. PR closes: Dinis to approve in skeleton's (and maybe platform's) own session.
