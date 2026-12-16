@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:58fbdd73e2d540e5"
   },
   "setup": "setup.json",
-  "state": "Whole health cell taking over on cl-8: 13 agents started (My Knee Score keeper and observability, plus 11 keepers); reviewers agreed for My Knee Score",
+  "state": "Conducting My Knee Score (keeper and observability). Eleven family keepers handed to a new cl-8.health.conductor (Dinis ~02:25Z), being renamed cl-8.health.<site>; I answer them until it is up",
   "waiting_on": [
     {
       "who": "Dinis Cruz, carrying the QR to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo)",
@@ -36,9 +36,9 @@
       "since": "2026-12-16T01:56Z"
     },
     {
-      "who": "Dinis Cruz",
-      "what": "do cl-8.programme.dev and cl-8.security cover every health site, not only My Knee Score",
-      "since": "2026-12-16T02:17Z"
+      "who": "cl-8.maestro",
+      "what": "start cl-8.health.conductor and take the eleven family keepers (handover-to-health-conductor.md)",
+      "since": "2026-12-16T02:27Z"
     }
   ],
   "generations": [
@@ -171,5 +171,5 @@
       }
     ]
   },
-  "updated": "2026-12-16T02:17Z"
+  "updated": "2026-12-16T02:27Z"
 }

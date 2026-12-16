@@ -23,6 +23,7 @@
 - 02:24Z all eleven keepers set up (wellness sha256:0b0e419b11d9c471 last). First checks clean so far: platform (pr1-studio ready for a cl-8 pass), simulation (75 tests; v0.2b/v0.2c ready, held), shoulder (no cg-1 in flight). Skeleton PR #13 not landable as is; keeper ports it on a cl-8 review branch, held. Cell AgileCell__Service__Health: my key fa08d0f; cell.json 3c079dd adds the fourteen cl-8 members, marks cl-1 members paused, lead to me.
 - 02:23Z design-status.md (e3612ee) for Dinis. MKS: a439537 (cl-1's late merge) was handover-keys 0e0fd1d, HANDOVER section 6 and one changes line, no logic. Keeper's new branch move-to-cl-8-v2 a439537..93e1714 (article v0.1.37 to v0.1.39, ships v0.1.40; HANDOVER 3, 6, 7 for cl-8) with both reviewers; old move-to-cl-8 superseded, never to merge.
 - ~02:25Z Dinis here: "So the problem here is that literally every agent here, apart from you and the observability, is actually health.site.template.metrics.supplements.skeleton. Omni health is only 2." The eleven family keepers are misnamed cl-8.omkneehealth.<site>; they should be cl-8.health.<site> (as cl-1's brief had it). My error, following cl-8.maestro's naming. Rename plan put to Dinis; asked who conducts the family.
+- ~02:26Z Dinis answered here: family keepers go to a "New health conductor" started by cl-8.maestro; OmKneeHealth is "Keeper and observability". Told cl-8.maestro (verbatim) and the eleven keepers (rename to cl-8.health.<site>: key file under the new name in home and workplace, area moved, index, title). Hand-over: handover-to-health-conductor.md.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
@@ -31,5 +32,5 @@
 4. Licence to Operate for me and both agents (issuer cl-8.licence-to-operate gen 1).
 5. check.sh here fails only on site/index.html Open Graph tags, which predate my work (known, noted in commits).
 6. Move brief section 3, open with Dinis (mine to carry): visitor id and PECR on health.sovereignweb.site; a person's name in Site__Health family.json; Supplement Stack demo history; four simulation model licences; private vaults with people's data; encrypting the health questions file; the SovereignWeb top bar; My Knee Score's move (in hand).
-7. All eleven keepers started 02:15 to 02:16Z; follow their set-up reports. Ask Dinis: do cl-8.programme.dev and cl-8.security cover every health site? Vault write keys (skeleton, elbow, ankle, shoulder) come re-sealed from cl-8.maestro.
+7. (Moving to cl-8.health.conductor.) All eleven keepers started 02:15 to 02:16Z; follow their set-up reports. Ask Dinis: do cl-8.programme.dev and cl-8.security cover every health site? Vault write keys (skeleton, elbow, ankle, shoulder) come re-sealed from cl-8.maestro.
 8. Design status for Dinis: a table of open cg-1 PRs per repository, built from the keepers' first reports.
