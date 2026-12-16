@@ -89,20 +89,20 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - ChatGPT PRs: none open.
 
 ### cl-1.health.simulation@dinis gen 1 (session_018yvwtLfC9K3Ht8zFUAApiQ)
-- Repositories: Site__Health__Simulation dev 88f5f08; home Site__Agent__Health dev e6499cf (health.simulation/).
+- Repositories: Site__Health__Simulation dev 6db7762 (v0.2b landed during the pause, see below; d5d6838 under it is cl-8.omkneehealth.simulation's key, 02:17Z); home Site__Agent__Health dev e6499cf (health.simulation/).
 - Live: https://simulation.health.sovereignweb.site (H3 v0.2 stage 1, "not fit").
 - Vaults: none.
 - Open review branches (none landed after the pause; the pause messages reached it at 02:14Z, after the v0.2c run):
-  - review/h3-v0.2b 2d6751f: inconclusive; gen 8 passed (Site__Agent__Dev h3-v0.2b-b4ef580.md; bug V2B-1 fixed, verdict unchanged); Semgrep on 88f5f08..2d6751f asked, not received.
-  - review/h3-v0.2c 55522f1 (stacked on v0.2b; rule and controls committed first, c9d4ca6): fit, with a large caveat (the racket head slows from 26.0 to 7.6 m/s in contact while the impulse assumes no slowing, so sizes are upper bounds; direction and mechanism are the robust part). UNREVIEWED: needs the cl-8 reviewer and Semgrep.
+  - review/h3-v0.2b 2d6751f: inconclusive; gen 8 passed (Site__Agent__Dev h3-v0.2b-b4ef580.md; bug V2B-1 fixed), Semgrep attested 02:22Z; LANDED during the pause as signed squash 6db7762 (live), tree equal to 2d6751f plus d5d6838.
+  - review/h3-v0.2c 55522f1 (rebase onto 6db7762 before landing; rule and controls committed first, c9d4ca6): fit, with a large caveat (the racket head slows from 26.0 to 7.6 m/s in contact while the impulse assumes no slowing, so sizes are upper bounds; direction and mechanism are the robust part). UNREVIEWED: needs the cl-8 reviewer and Semgrep.
 - Open: visit counting (sg-obs); SIM-7, SIM-8; v0.2c follow-ups (ball coupled to the racket, string-centre contact, compliant grip); H2 Tier B. Elbow v0.3 and Shoulder's H3 replay wait on these results.
 - Waiting on Dinis: four licence choices (licences.md); the Seth shoulder model needs a SimTK login (download into a vault).
 - ChatGPT PRs: none open.
 
 ## Summary at close (02:15Z)
-- All eleven members paused, unpushed_work false. Nothing for cl-8 is landed beyond what is listed.
+- All eleven members paused, unpushed_work false. Landed during the pause (both reviews passed): MyKneeScore a439537 (docs), Simulation 6db7762 (H3 v0.2b, live). Nothing else.
 - Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f then sg-obs ab67a81 (then close Platform #1); Shoulder review/obs 6ed3c77.
-- Needs Semgrep only: Wellness sg-obs a869cf4; Elbow review/obs f2ea166; Simulation review/h3-v0.2b 2d6751f. Needs both: Simulation review/h3-v0.2c 55522f1.
+- Needs Semgrep only: Wellness sg-obs a869cf4; Elbow review/obs f2ea166; Needs both: Simulation review/h3-v0.2c 55522f1.
 - Needs Dinis first: Wellness review/check-up e9381ca (sign-in test).
 - ChatGPT PRs open: Site__Health #1, Skeleton #11 and #13 (#13 unreviewed), Platform #1.
 - Vault write keys: held by the conductor (originals) and sealed in sealed/ to cl-1 keepers; all need resealing to cl-8 keys on instruction.
