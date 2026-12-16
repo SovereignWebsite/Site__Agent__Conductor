@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 17:03 UTC: F9 yes; email send and receive is now top priority
+
+- Dinis, typed in this session, verbatim: "yes, land F9 once it passes". Passed to infra (row 17 with the 21 + row 16 T3).
+- Dinis, same message, verbatim: "The most important workflows that I really want to test, which is the biggest blocker that we have, is I want to really test ASAP to send and receive emails, to have a specific UI to send emails, a specific UI to just see the emails received, and a specific UI that embeds all the inbox, so I can see the full inbox without having to go into the gmail.google.platform be using the APIs and the code from that. So you should not be adding new code here. You should just be embedding the JavaScript from there, which should be already version controlled in /API/latest or /API/vn /vn.y". This supersedes "for now only me sends emails, and at most the CRM creates drafts" to the extent that he sends from the CRM himself. crm.dev gen 2 pauses H1, plans three pages (Send, Received, Inbox) embedding the Gmail tool's pinned JS; crm.workflow points it at the tool.
+
 ## 16 Dec 2026, 16:47 UTC: Dinis: yes to the page folders plan
 
 - Dinis, typed in this session, verbatim: "yes to all three, public folders, built in first, feedback vault lane". Plan plans/2026-12-16__page-folders-and-feedback-loop.md (f3144bd) updated. Passed to crm.dev gen 2, crm.workflow, b.maestro.
