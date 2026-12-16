@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 15:50Z: F-0038 Pages already on
+- cl-8.infra gen 8: no IaC change needed; org apply (IaC run 49836285028) set Pages on, source GitHub Actions, deploys from dev only. The keeper adds .github/workflows/pages.yml with its first page, copying F-0035's (e993a9e). Told regions gen 1 and the maestro; the Pages blocker is closed.
+
 ## 2026-12-16 15:50Z: regions gen 1 set up; Pages asked
 - cl-8.services.regions gen 1: 🟢. Key Site__Agent__Regions 518a156 (signing sha256:678eeadb08dc76dc), verified by me against site/keys/cl-8.services.regions.json alone; also in the delivery repository 43e8dc4; push there works. Area, queue, setup.json: Regions 85a91eb, sent to cl-8.maestro for its licence round. Critic session given.
 - cl-8.suno already has 14 songs public on Suno (15 and 16 Dec, its README bcd299f). First release: those 14, each source opened by regions, then counsel and critic.
