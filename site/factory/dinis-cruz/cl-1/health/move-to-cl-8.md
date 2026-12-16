@@ -87,3 +87,22 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Open: HANDOVER.md section 8.
 - Waiting on Dinis: version strip and contact address; drain workflow; cl-1.health.template resume (cached opens, googleTwin), then synthetic users.
 - ChatGPT PRs: none open.
+
+### cl-1.health.simulation@dinis gen 1 (session_018yvwtLfC9K3Ht8zFUAApiQ)
+- Repositories: Site__Health__Simulation dev 88f5f08; home Site__Agent__Health dev e6499cf (health.simulation/).
+- Live: https://simulation.health.sovereignweb.site (H3 v0.2 stage 1, "not fit").
+- Vaults: none.
+- Open review branches (none landed after the pause; the pause messages reached it at 02:14Z, after the v0.2c run):
+  - review/h3-v0.2b 2d6751f: inconclusive; gen 8 passed (Site__Agent__Dev h3-v0.2b-b4ef580.md; bug V2B-1 fixed, verdict unchanged); Semgrep on 88f5f08..2d6751f asked, not received.
+  - review/h3-v0.2c 55522f1 (stacked on v0.2b; rule and controls committed first, c9d4ca6): fit, with a large caveat (the racket head slows from 26.0 to 7.6 m/s in contact while the impulse assumes no slowing, so sizes are upper bounds; direction and mechanism are the robust part). UNREVIEWED: needs the cl-8 reviewer and Semgrep.
+- Open: visit counting (sg-obs); SIM-7, SIM-8; v0.2c follow-ups (ball coupled to the racket, string-centre contact, compliant grip); H2 Tier B. Elbow v0.3 and Shoulder's H3 replay wait on these results.
+- Waiting on Dinis: four licence choices (licences.md); the Seth shoulder model needs a SimTK login (download into a vault).
+- ChatGPT PRs: none open.
+
+## Summary at close (02:16Z)
+- All eleven members paused, unpushed_work false. Nothing for cl-8 is landed beyond what is listed.
+- Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f (then close Platform #1).
+- Needs Semgrep only: Wellness sg-obs a869cf4; Platform sg-obs ab67a81; Elbow review/obs f2ea166; Shoulder review/obs 6ed3c77; Simulation review/h3-v0.2b 2d6751f. Needs both: Simulation review/h3-v0.2c 55522f1.
+- Needs Dinis first: Wellness review/check-up e9381ca (sign-in test).
+- ChatGPT PRs open: Site__Health #1, Skeleton #11 and #13 (#13 unreviewed), Platform #1.
+- Vault write keys: held by the conductor (originals) and sealed in sealed/ to cl-1 keepers; all need resealing to cl-8 keys on instruction.
