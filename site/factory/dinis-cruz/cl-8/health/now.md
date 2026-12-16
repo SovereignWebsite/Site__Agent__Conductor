@@ -103,6 +103,7 @@
 - 19:38Z Skeleton padel LANDED a345866 (cg-1 #16; live /padel/). #16 stays open until Dinis says so in cl-8.health.skeleton's session (that session closes PRs only on his word there).
 - 19:44Z HUB #4 LANDED Site__Health 924e835 (live; PR #4 closed with pointer); family.json sha256 85464596b2071920...; CSS and mjs unchanged. Sent to all nine keepers with the go to port their two-level-nav PRs from it (Wellness: seed pages only; its menu changes at cut-over). Ankle padel LANDED af7f2fe (live /padel/, #3 closed with pointer).
 - 19:47Z Two-level-nav ports in review: Platform, Supplements, Metrics, Ankle, Skeleton, Elbow, Shoulder, Wellness (seed); Simulation passed; hub cut-over family branch 96ba7c6 held (also drops "(ChatGPT)" from health-family.css comment). Hub #3 (walking reveal) reviewed: ~2.5 MB video (mp4+webm, two copies) vs brief rule 5 (large files to the vault): exception put to Dinis (keeper recommends git with sha256 and a test); video held out of the branch until he answers.
+- 19:54Z All nine two-level-nav ranges passed code review (Site__Agent__Dev 2a2b122, 70dc252, 8e904eb); now to security. Hub wellness-cutover-family 924e835..60eaf7b passed with CF-1 (lands only at the Wellness cut-over); new hashes family.json c464d249..., health-family.css cacf305f... held from keepers until the hub confirms landing. Hub #3 ported without video (not pushed: check.sh needs the files) pending Dinis. programme.dev gen 2 at 611k, gen 3 asked of cl-8.maestro.
 
 ## Open
 1. (done) ChatGPT PR closes.
