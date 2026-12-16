@@ -59,6 +59,7 @@
 - 16:00Z all nine design-2a ports in code review: Metrics 2ae0f4d..76aebff, Supplements bf5fbac..5ed8924, Simulation 8dc4716..4a04783, Elbow 5f8bbbb..5afc42b, Ankle 6e6b0f7..e78eaf8, Shoulder ae39e41..f3e07e3, Wellness 781acb2..1da75da, Skeleton 6c7c16f..54b4370, Platform a92544f..819843d. Each with the hub's fixes (family bar untouched, no "Sovereign " text) and a guard test; security after code review final.
 - 16:02Z cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC) took over the review lane; all keepers told; Simulation design-2a passed (e7c8a52).
 - 16:03Z Simulation v0.2c LANDED: Site__Health__Simulation dev 083c51d (security a6d3adf, pre-licence); live v0.1.17, https://simulation.health.sovereignweb.site/runs/h3-v0.2c/. Elbow v0.3 may use its direction (forced wrist flexion), not its sizes.
+- 16:07Z code review passes: Wellness design-2a (WD-R1: design lands before check-up, my call; look moves into overlay/ at the check-up rebuild), Platform field-guide (38d1ed0, PL-R2 low). Security: AK-R1 signed (e08d6af); running Hub privacy (two ranges), Ankle design; then Wellness, Simulation, Supplements, Skeleton identity designs, then Skeleton sg-obs, Elbow, Shoulder counting. Panel fix (Site__Template__Observability) held: cover asked of Dinis.
 
 ## Open
 1. PR closes: Dinis to approve in skeleton's (and maybe platform's) own session.
