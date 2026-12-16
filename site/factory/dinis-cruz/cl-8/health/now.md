@@ -73,6 +73,7 @@
 - 17:48Z Ankle design LANDED: Site__Health__Ankle dev 6ad6183 (live https://ankle.health.sovereignweb.site/; new header, mark, Field notes, teal bar); PR #2 closed with pointer. Next design-2a-fixes (incl. FR-1), family, sg-obs. Hub sg-obs-141 75745ce prepared (v1.4.1, no CSP change).
 - 17:50Z Wellness design LANDED: Site__Health__Wellness dev 58e0b15, live v0.1.9 (https://wellness.health.sovereignweb.site/); PR #2 closed with pointer. Next family files (after hub bar-focus), then check-up rebuild.
 - 17:51Z Simulation design LANDED: Site__Health__Simulation dev ca58827, live v0.1.18; PR #3 closed with pointer. Follow-up family-ec035ce ca58827..4858df4 (family css, S3-R1, R2, FR-1) with programme.dev gen 2.
+- 17:52Z Platform design LANDED: Site__Health__Platform dev d2b76e0 (security 24ac41a), live; PR #2 closed with pointer. Next pl-r2 (with security), family, counting (v1.4.1 and abp line on branch). Ankle sg-obs on v1.4.1.
 
 ## Open
 1. (done) ChatGPT PR closes.
