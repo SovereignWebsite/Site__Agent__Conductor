@@ -4,6 +4,11 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 15:56Z: F-0038 source checks of songs 1 to 14; cost
+- Regions gen 1 (Site__Agent__Regions 9bd4ddf, checks/): sources of songs 1 to 14 checked; nothing contradicted, no living private person named; unsupported details to remove, corrections sent to cl-8.suno, which fixes its files; then the page, pages.yml (F-0035's), counsel and critic. Song 15 (Terceira, Battle of Salga) accepted by cl-8.suno for 17:37Z.
+- Licence (regions): security pass; JML and accountant conditions met (e64619b); R1 needs Dinis naming it (with the maestro).
+- Cost: 7.59 USD at 243,679 tokens (get_session 15:56Z), over the 3 to 5 USD set-up quote: the check of ~90 sources for 14 existing songs was not in my quote (accountant's estimate for it: 14 to 28 USD). F-0038 first-week cap stays 50 USD for the delivery; I watch it at each report.
+
 ## 2026-12-16 15:50Z: F-0038 Pages already on
 - cl-8.infra gen 8: no IaC change needed; org apply (IaC run 49836285028) set Pages on, source GitHub Actions, deploys from dev only. The keeper adds .github/workflows/pages.yml with its first page, copying F-0035's (e993a9e). Told regions gen 1 and the maestro; the Pages blocker is closed.
 
