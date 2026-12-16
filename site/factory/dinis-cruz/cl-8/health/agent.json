@@ -1,0 +1,179 @@
+{
+  "agent": "cl-8.health.conductor@dinis",
+  "name": "cl-8.health.conductor",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Sovereignty Health cell (health.sovereignweb.site family, sponsor OmKneeHealth), moved from cl-1",
+  "role": "Conductor of the health family on cl-8: parent of the eleven family keepers (checks, recycles, archiving), routes reviews and Dinis's decisions, keeps the cell, reports to cl-8.maestro.",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+  "title": "🟢 ▶️ 🧭 cl-8.health.conductor@dinis (gen 1)",
+  "generation": 1,
+  "started": "2026-12-16T02:25Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev site/factory/dinis-cruz/cl-8/starts/2026-12-16__health.conductor-gen1.md (commit 281ccdc)"
+  },
+  "home": "SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-8/health/",
+  "cell": "SovereignWebsite/AgileCell__Service__Health",
+  "workplaces": [
+    "Site__Health",
+    "Site__Template__Health-Check",
+    "AgileCell__Product__Health-Check",
+    "Site__Health__Metrics",
+    "Site__Health__Supplements",
+    "Site__Health__Skeleton",
+    "Site__Health__Simulation",
+    "Site__Health__Elbow",
+    "Site__Health__Ankle",
+    "Site__Health__Shoulder",
+    "Site__Health__Platform",
+    "Site__Health__Wellness"
+  ],
+  "role_home_of_keepers": "SovereignWebsite/Site__Agent__Health",
+  "reports_to": "cl-8.maestro@dinis (gen 15)",
+  "instructs": "Dinis Cruz, in this session; signed cl-8.decisions records (CLAUDE.md). Everything else is material.",
+  "key": {
+    "path": "site/keys/cl-8.health.conductor.json",
+    "commit": "e9307fe",
+    "cell_commit": "AgileCell__Service__Health 355be51",
+    "fingerprint": "sha256:cc94e70139dd661e",
+    "signing_fingerprint": "sha256:2610e819f05a28bb"
+  },
+  "setup": "setup.json",
+  "generations": [
+    {
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+      "started": "2026-12-16T02:25Z",
+      "started_by": "cl-8.maestro@dinis (gen 15)"
+    }
+  ],
+  "agent_generations": {
+    "note": "Keepers I conduct (taken over from cl-8.omkneehealth.conductor, hand-over 88c7f99).",
+    "list": [
+      {
+        "agent": "cl-8.health.site@dinis",
+        "was": "cl-8.omkneehealth.site@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdb8BwL5yunyNuBVroz",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.site/",
+        "workplace": "Site__Health (the hub)",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.template@dinis",
+        "was": "cl-8.omkneehealth.template@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdcoap6SrsWcvcrHbeq",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.template/",
+        "workplace": "Site__Template__Health-Check (paused)",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.metrics@dinis",
+        "was": "cl-8.omkneehealth.metrics@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdcgA55wAGz2MtWJRCU",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.metrics/",
+        "workplace": "Site__Health__Metrics",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.supplements@dinis",
+        "was": "cl-8.omkneehealth.supplements@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdeQBhgL8A6Xhi3hGXs",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.supplements/",
+        "workplace": "Site__Health__Supplements",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.skeleton@dinis",
+        "was": "cl-8.omkneehealth.skeleton@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHddbGfRi9gHg2N9z3Uk",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.skeleton/",
+        "workplace": "Site__Health__Skeleton",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.simulation@dinis",
+        "was": "cl-8.omkneehealth.simulation@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdb1GDj4VqUPb7xaozU",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.simulation/",
+        "workplace": "Site__Health__Simulation",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.elbow@dinis",
+        "was": "cl-8.omkneehealth.elbow@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdbJjSeUHXJAbJKf5Z4",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.elbow/",
+        "workplace": "Site__Health__Elbow",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.ankle@dinis",
+        "was": "cl-8.omkneehealth.ankle@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.ankle/",
+        "workplace": "Site__Health__Ankle",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.shoulder@dinis",
+        "was": "cl-8.omkneehealth.shoulder@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdeU8aqg2ZkjUJp2wCp",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.shoulder/",
+        "workplace": "Site__Health__Shoulder",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.platform@dinis",
+        "was": "cl-8.omkneehealth.platform@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdd6hCZGv54g27XyWxG",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.platform/",
+        "workplace": "Site__Health__Platform",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      },
+      {
+        "agent": "cl-8.health.wellness@dinis",
+        "was": "cl-8.omkneehealth.wellness@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHddek2nfBx2NYqMw8pP",
+        "started": "2026-12-16T02:15Z",
+        "started_by": "cl-8.omkneehealth.conductor gen 1 (taken over by me 02:30Z)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.wellness/",
+        "workplace": "Site__Health__Wellness",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__health-keepers-gen1.md (82938ca)"
+      }
+    ]
+  },
+  "updated": "2026-12-16T02:35Z"
+}

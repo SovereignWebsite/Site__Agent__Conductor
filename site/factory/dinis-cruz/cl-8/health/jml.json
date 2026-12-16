@@ -1,0 +1,84 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "change": "new agent",
+  "agent": "cl-8.health.conductor@dinis",
+  "account": "cl-8",
+  "cell": "AgileCell__Service__Health",
+  "session": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m",
+  "at": "2026-12-16T02:35Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "key-published",
+      "status": "done",
+      "evidence": {
+        "commit": "e9307fe",
+        "path": "site/keys/cl-8.health.conductor.json"
+      },
+      "note": "signing sha256:2610e819f05a28bb; alone in its commit; also AgileCell__Service__Health 355be51"
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "status": "done",
+      "evidence": {
+        "url": "https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m"
+      },
+      "note": "Generation 1, started by cl-8.maestro gen 15 (281ccdc)"
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "status": "done",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/health/"
+      },
+      "note": "agent.json, setup.json, role.md, now.md, restart.md, jml.json; index entry"
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "status": "done",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/health/role.md"
+      },
+      "note": "Dinis Cruz in this session; signed cl-8.decisions records"
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "status": "done",
+      "note": "my session signing key only, mode 600, never printed"
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "status": "n/a",
+      "note": "no vault key sealed to me; the four write keys go to the keepers"
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "status": "n/a",
+      "note": "none; messages wake me"
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "status": "partial",
+      "note": "several attached, none used (R16)"
+    },
+    {
+      "group": "access",
+      "id": "sessions",
+      "status": "done",
+      "evidence": {
+        "quote": "You become their parent for checks, recycles and archiving.",
+        "source": "start prompt 281ccdc step 4"
+      },
+      "note": "I start successors of the keepers; I do not start new keepers without Dinis's word"
+    }
+  ]
+}

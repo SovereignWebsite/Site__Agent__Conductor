@@ -321,6 +321,12 @@
           "account": "cl-8",
           "project": "OmKneeHealth projects (My Knee Score)",
           "path": "/factory/dinis-cruz/cl-8/omkneehealth/agent.json"
+        },
+        {
+          "agent": "cl-8.health.conductor@dinis",
+          "account": "cl-8",
+          "project": "Sovereignty Health cell (health family)",
+          "path": "/factory/dinis-cruz/cl-8/health/agent.json"
         }
       ]
     }
