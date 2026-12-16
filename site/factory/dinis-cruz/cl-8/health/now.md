@@ -94,6 +94,7 @@
 - 19:10Z Hub #4 ported: Site__Health cl-8.health.site/two-level-nav fe7db84..59ddfa9 (queued after sg-obs-141); family.json after landing sha256 85464596b207...; keepers told only once it lands. Elbow #3: shoulder mapping needs a rig rewrite; findings to docs/to-cg-1.md, PR left open for cg-1, no GitHub comment (asked Dinis). Ankle #3: not Tier B (hand-set illustrative cues on a padel lesson); port with full frame and that label; Simulation told.
 - 19:12Z Metrics family-bar-focus LANDED 76a9e72 (live v0.1.26, CSS 74939987). All ten sites now on the 74939987 family files except Ankle, Shoulder, Elbow (to land). Metrics told #3 (two-level nav) is still open: review now, port after hub #4.
 - 19:14Z Skeleton #16: no Tier B data (hand-timed lesson cues, labelled illustrative), left as is; padel 47c9e53..bbab83e passed programme.dev (6d03993), PD-R1 fix confirming, then security. Skeleton's rig (frame C) not built yet. Elbow Note-EL-3 in docs/to-cg-1.md (Site__Health__Elbow 8446c76); #3 open, unported; family branch (base 7e1e28a) with security lands --no-ff, the merge message naming the docs-only difference.
+- 19:16Z Hub two-level-nav fe7db84..2b273e8 passed code review (Site__Agent__Dev 6463ada), with security after sg-obs-141; family.json after landing 85464596.... Wellness's menu (Check-up link) to be set by the hub in a follow-up from Wellness's answer. Metrics #3 findings N1 to N5 agreed (one mark per site, follow hub). programme.dev gen 2 ~27 USD since 15:48Z, 516k context, gen 3 at 600k.
 
 ## Open
 1. (done) ChatGPT PR closes.
