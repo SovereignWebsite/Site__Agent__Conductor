@@ -10,6 +10,7 @@
 
 - 01:57Z cl-8.maestro: I conduct the whole health cell on cl-8 (move brief c3c0647 read as material). Further keepers one at a time at Dinis's word; tell cl-8.maestro as each site is taken over. Vault write keys: sealed to cl-8.maestro, who re-seals to each site's new agent. Note: the brief says the My Knee Score observability keeper file is also sealed to Dinis's own pki.sgit.ai key (cl-1 observability sealed/), so Dinis can hand it over himself as well as via the QR route.
 - 01:57Z keeper set up, 🟢: signing sha256:9f0132856a4453a2; Site__Agent__Health e2b4cec (key), e2d2efd (area); Site__Health__MyKneeScore 2e0e4d6 (key only, straight to dev); signer workflow green on both. First checks running. Open from cl-1: review branch cl-1-health-mykneescore/handover-keys 0e0fd1d (cl-1.google.dev passed, Semgrep not).
+- 01:57Z observability agent set up, 🟢 ⏳: key 41ed688 (home) and 6434432 (Site__Template__Observability); area 6fda8b6. Waiting for the sealed keeper credentials.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
