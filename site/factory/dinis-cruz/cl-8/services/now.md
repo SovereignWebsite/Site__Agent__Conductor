@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:45Z: F-0039 reviews in; one review pass given
+- Visualisation gen 3: rough cut 2 committed (62204f1, 42ba07e). Reviews in from the knee-vr conductor, its medical reviewer and critic-4. Go given for one pass: V4 script draft 2 (V4-01 to V4-03), larger crop on lesson shots, label "Doctor's finding, shown on an atlas knee", V4 end card to match the script, an on-screen text list per video for the medical reviewer, one re-capture from cell 17d705b or later. No V1 to V3 narration change (with Dinis); no paid tools.
+- Cost: get_session still 15.05 USD and 358,776 context, unchanged since 16:01Z though turns ran: the figure is stale, V4's spend not readable. Told it to keep the pass lean and stop at about 450k context.
+
 ## 2026-12-16 16:44Z: F-0039 9:16 rough cut 2
 - Visualisation gen 3, Site__Factory 62204f1: med-ed reviewer's on-screen note "3D atlas knee: markers show where to look" over the MRI shots in V1 and V1v (no narration change); 9:16 notes now on a dark backing with captions above; V1v, V2, V3v, V4 re-rendered as rough cut 2. No paid tools. Accepted as a picture change; further changes wait for the reviews and my word. Cost still unreadable (turn running); re-read scheduled.
 
