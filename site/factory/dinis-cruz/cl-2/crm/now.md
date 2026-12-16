@@ -13,7 +13,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
-## 16 Dec 2026, 00:05 UTC: llm-dev gen 11 archived; C1 going; feedback vault to ChatGPT
+## 16 Dec 2026, 00:04 UTC: llm-dev gen 11 archived; C1 going; feedback vault to ChatGPT
 
 - llm-dev gen 11 archived by me after the swap check (96b06d1 verifies against its retired key, by clone) and gen 12's own check: closed 42.22 USD, 617,364 tokens (get_session at archive).
 - llm-dev gen 12: C1 vault cache plan approved (per-device non-extractable AES-GCM key in IndexedDB, cache bound to vault id and head commit, live head check first, not for confidential vaults or the demo), plus a "Read again from the vault" action; then F15, F16.
