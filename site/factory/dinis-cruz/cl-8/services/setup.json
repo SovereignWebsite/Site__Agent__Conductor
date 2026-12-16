@@ -79,7 +79,7 @@
     },
     "paid_tools_F-0039": "F-0039's paid tools (voice: ElevenLabs credits; music: Suno credits) need their own quote and Dinis's yes for this delivery; Dinis's 11 Dec credit grant was for the album in cl-8.elevenlabs's session, not F-0039 (cl-8.accountant gen 3, 12 Dec)",
     "quote_F-0037_to_F-0039": "cl-8.accountant gen 3, 12 Dec, Claude cost only, estimates: F-0037 0 to 5 USD more, F-0038 0 to 5, F-0039 5 to 15 more; total 5 to 25; paid tools excluded",
-    "F-0039_gate": "at 29.55 USD (12 Dec 19:28Z), the top of the accountant's range: any work beyond the finished rough cuts needs a fresh quote first (cl-8.accountant gen 3, 19:29Z)"
+    "F-0039_gate": "29.55 USD at 12 Dec 19:28Z; V4 rough cut quoted 16 Dec 16:01Z at 5 to 10 USD agent usage (stop at 10), cap 80 USD; narration and music gated on a quote and Dinis's yes"
   },
   "repositories_by_kind": {
     "agent_type": [

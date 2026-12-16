@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:01Z: F-0039 V4 go
+- cl-8.maestro relayed cl-8.knee-vr.conductor (session_015gaHdd9T9ThFFuX9HRqFe9): visualisation gen 3 waits on my word for V4. Basis: Dinis, typed in knee-vr.conductor's session 12 Dec 11:38:12Z (event d242a146, read at source by gen 5, entry 11:44Z 12 Dec): "... the V4 ... yes, version 4", with "Don't worry about the cost on these projects". Gen 5 had asked him to confirm here; no answer came; I take the yes read at source.
+- Go given to visualisation gen 3: V4 MRI walkthrough reel, 9:16, 45 to 60 s, from classroom/replay.html and guide.html (AgileCell__Education__Knee-VR bbfaf75 or later), rough cut, silent, draft captions. Fresh quote (accountant's condition): agent usage about 5 to 10 USD, stop-and-report at 10; F-0039 then about 35 to 40 of the 80 USD cap. No paid tools; narration and music stay gated. Told knee-vr conductor and the accountant (also F-0038's regions cost).
+
 ## 2026-12-16 15:56Z: F-0038 source checks of songs 1 to 14; cost
 - Regions gen 1 (Site__Agent__Regions 9bd4ddf, checks/): sources of songs 1 to 14 checked; nothing contradicted, no living private person named; unsupported details to remove, corrections sent to cl-8.suno, which fixes its files; then the page, pages.yml (F-0035's), counsel and critic. Song 15 (Terceira, Battle of Salga) accepted by cl-8.suno for 17:37Z.
 - Licence (regions): security pass; JML and accountant conditions met (e64619b); R1 needs Dinis naming it (with the maestro).
