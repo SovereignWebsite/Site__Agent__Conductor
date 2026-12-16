@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:16Z: critic status
+- Critic gen 4: F-0038 first check aef4e01 (needs small revision), fixes passed b6c6326 (Site__Factory ba754f1); release 1 (09af482) adds only the Pages workflow; live index and songs 1 and 14 byte-identical to what it passed. F-0037 Check passed (e98eace). F-0039: early looks on proofs, V1, V1v, V2, V3 (5c10a3c) and V4 (5d48ba4), facts all supported. Open with Dinis: the end card's "All of this is open source" while the Knee VR repository has no LICENSE. Before V4 goes out, the guide change ("one structure at a time") must be deployed on the cell's site (knee-vr conductor).
+
 ## 2026-12-16 16:16Z: F-0038 release 1 live
 - Regions gen 1: https://sovereignweb-site.github.io/Site__Delivery__F-0038__Portugal-by-Region/ live 16:15Z (HTTP 200, checked by me): songs 1 to 14, each with place, style, story, sources, lyric in Portuguese and English, Suno link, making-of; AI-generated and labelled. Delivery dev 09af482; Pages run success.
 - Counsel clear (Site__Agent__Counsel 0aa2ac9) after removing a private word of Dinis's from songs 1 and 2. Critic gen 4 passed b6c6326 (Site__Factory ba754f1) after nine story fixes made by cl-8.suno at source (Site__Agent__Suno af86299). Critic told my session.
