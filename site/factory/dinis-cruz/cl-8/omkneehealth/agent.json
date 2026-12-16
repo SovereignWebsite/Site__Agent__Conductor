@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:58fbdd73e2d540e5"
   },
   "setup": "setup.json",
-  "state": "My Knee Score taken over on cl-8: live v0.1.40 (f967b22), keeper and observability running, reviewers in place",
+  "state": "My Knee Score on cl-8: live v0.1.41 (7dd5911, sg-obs v1.4.1); nothing in review",
   "waiting_on": [
     {
       "who": "Dinis Cruz, carrying the QR to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo)",
@@ -166,5 +166,5 @@
       }
     ]
   },
-  "updated": "2026-12-16T02:32Z"
+  "updated": "2026-12-16T18:10Z"
 }

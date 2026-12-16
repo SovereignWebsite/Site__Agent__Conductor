@@ -34,6 +34,7 @@
 - 15:47Z cl-8.programme.dev spend report: session 45.58 USD (second 15 USD mark, shared across all health reviews); it hands over to its gen 2 at 580k context. Nothing open for My Knee Score.
 - 15:50Z code review is now cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC); keeper told to send ranges there and update HANDOVER section 3 on its next branch.
 - 17:29Z approved keeper's proposal: sg-obs client v1.4.0 to v1.4.1 (panel only: Escape closes "What this page sent", focus returns; sending and config unchanged; v1.4.1 merged and passed in Site__Template__Observability f393b7a, Site__Agent__Dev 8ef6872, Site__Agent__Security 563b3d6), with HANDOVER 3, 4, 6 and a release article, through both reviewers.
+- 18:09Z My Knee Score v0.1.41 live: dev 7dd5911 (signed --no-ff of sg-obs-1.4.1 94b868e; programme.dev gen 2 Site__Agent__Dev 07140d0; security pre-licence Site__Agent__Security b93fd1e); 162 files match; Escape closes the panel live. Open, low: MK-N1 (article says focus returns to the button; in Safari only when opened from the keyboard), wording fixed in the next article. Nothing in review.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
