@@ -4,6 +4,11 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:12Z: F-0039 V4 rough cut 1
+- Visualisation gen 3, Site__Factory 5f035c1 (requests/F-0039/): scripts/v4.txt draft 1 (52 s, ~110 words, facts from the cell's site at 5c9f059, med-ed reviewer's rules followed: right knee scanned, left atlas knee shown, doctor unnamed); proof/v4-rough1-360.mp4, stills, draft SRT, cover draft. Silent; no paid tools. With critic gen 4 and the knee-vr conductor (which copies the script to its med-ed reviewer). Holding.
+- Med-ed reviewer (cell 5c9f059, reviews/medical/2026-12-16__f0039-video-scripts.md): V-01, V-02 change V1's narration (wording; right knee scanned, 3D knee is an atlas knee): script changes, so they go to Dinis with the scripts. V-03, V-04 (disclaimer and atlas credit on screen) already met on every shot.
+- Cost: gen 3 read 15.05 USD at V4's start (16:01Z; was 12.19 at 12 Dec 19:28Z). End figure to read once its turn ends (get_session 16:12Z still in a turn).
+
 ## 2026-12-16 16:01Z: accountant accepts the V4 quote
 - cl-8.accountant gen 3: V4 at 5 to 10 USD, stop at 10, accepted (cautious: four rough cuts cost about 12 USD; a cold wake at gen 3's size is about 2.8 USD). F-0039 then about 35 to 40 of 80: agreed. Dinis's 12 Dec cost words cover session cost on these projects, not paid third-party runs: narration and music stay gated. F-0038 regions reading agreed; its licence passes at 4e70035.
 
