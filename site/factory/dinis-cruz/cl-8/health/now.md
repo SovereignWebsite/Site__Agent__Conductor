@@ -78,6 +78,7 @@
 - 17:56Z Metrics design LANDED: Site__Health__Metrics dev a562e34, live v0.1.24; PR #2 closed with pointer. Seven sites now on the new design (hub, Ankle, Wellness, Simulation, Platform, Supplements, Metrics); Elbow, Shoulder, Skeleton wait for security.
 - 18:05Z Hub privacy-no-signin LANDED and live: Site__Health dev 5985e85 (security 5dc3bef); /privacy/ names the visitor code and utm_source. Next bar-focus (with programme.dev gen 2), abp-counting, sg-obs-141.
 - 18:10Z landed: Ankle design-2a-fixes 0d045f5; Platform pl-r2 039cb0e; Shoulder design 6511a75 (live v0.1.9, PR #2 closed). Eight sites on the new design (hub, Ankle, Wellness, Simulation, Platform, Supplements, Metrics, Shoulder); Elbow and Skeleton wait for security.
+- 18:12Z Elbow design LANDED: Site__Health__Elbow dev e5ba881, live v0.1.10; PR #2 closed. Simulation family-ec035ce LANDED c4d7dab (v0.1.19). Nine sites on the new design; only Skeleton identity waits for security.
 
 ## Open
 1. (done) ChatGPT PR closes.
