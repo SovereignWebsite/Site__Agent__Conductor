@@ -13,7 +13,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
-## 16 Dec 2026, 00:03 UTC: llm-dev gen 12 started; F6 and SF1 built; F15, F16 added
+## 16 Dec 2026, 00:02 UTC: llm-dev gen 12 started; F6 and SF1 built; F15, F16 added
 
 - llm-dev gen 11: F6 fc72813 ("Open in the vault app", key after '#', never sent to a server) and SF1 7ce86b0 (seal-for.mjs adds the sender's s1. line), Site__Agent__LLM ceab080, with crm.security. Handed over at ~560k.
 - Started llm-dev gen 12: session_01Kw9UwBTiY23kcn6wzSrgyw, prompt start-prompts/cl-2.crm.llm-dev.gen12.md (da96cf4); key swap through gen 11. Queue: C1, F15, F16, F1, F7 (plan), F8, F9, F12.
