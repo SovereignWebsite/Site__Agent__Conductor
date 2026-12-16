@@ -82,6 +82,7 @@
 - 18:15Z Skeleton LANDED identity 2cd2e44 (PR #14 in part) and visit counting d0d2129 (sg-obs a877445 + abp-counting ac44868; security b93fd1e). Live: counting on (vault p5qclnmi, not yet drained on cl-8), /policy/#counting. ALL TEN family sites now carry the new design. First counting live after the hub. Next for Skeleton: v1.4.1 + family files follow-up.
 - 18:22Z Dinis asked again for the Site__Health deploy fix and the repository check, and to see the QR here. QR shown in this session (Site__Agent__Observability cl-8/health.observability/key-qr.png; encryption sha256:6ee51b6d60ad8979). Re-verified: Site__Health dev 5985e85 deployed after the overrides (proof the override route works); live health-family.css = dev; live /privacy/ has the new text. Re-ran the signer scan on all twelve repositories: still only 5dfff17 and 854f4e9 (covered by IaC 5e36473); nothing new.
 - 18:28Z Hub bar-focus LANDED and live: Site__Health dev 7c73a03 (security 6c04a82); health-family.css 74939987f5257e38... (white 2px focus ring on bar links). All nine keepers told to copy site/family/ from 7c73a03 in one small branch. Hub next: abp-counting, sg-obs-141.
+- 18:31Z code review (gen 2): FR-1 fixed and passed on every port; bar-focus family files passed on all ten sites; abp line passed on hub, Skeleton, Shoulder, Elbow. Hub's HA-R1/R2 ("no tracking" wording) fix on no-tracking-words ac137df. All now in cl-8.security's queue. Gen 2 near its first 15 USD.
 
 ## Open
 1. (done) ChatGPT PR closes.
