@@ -53,6 +53,8 @@
 - 15:47Z cl-8.health.observability: key d7b7751 QR (Site__Agent__Observability cl-8/health.observability/key-qr.png; encryption sha256:6ee51b6d60ad8979, signing sha256:0a249db05b58f93d; key also Site__Template__Observability fccf56e); for Dinis to pass to cl-1.observability. Platform unblocked: Signers and Pages re-run green, live a92544f.
 - 15:48Z cl-8.security: ran six scans at once, three timed out, the rest lost while its session sat idle ~12 h; no lane, budget or tooling block. Now two at a time, 40 min limit: lane 1 Ankle AK-R1, Wellness check-up, Skeleton sg-obs; lane 2 Simulation v0.2c, Hub privacy (two ranges), Elbow and Shoulder obs last.
 - 15:50Z design-2a ports with programme.dev: Simulation 8dc4716..4a04783, Ankle 6e6b0f7..e78eaf8, Elbow 5f8bbbb..5afc42b (each with hub-style fixes: family bar untouched, no generated "Sovereign ", unused pulse.svg dropped, brand.svg CC BY 4.0). Elbow notes its family files are still 3b60e77 vs hub 7317dc5a: separate branch after hub's hash notice.
+- 15:52Z design-2a ports with programme.dev also: Shoulder ae39e41..f3e07e3, Skeleton identity 6c7c16f..54b4370 (partial: mark, guide.css, Field notes; not the bar restyle, header nav, "For clinics", older viewer). cl-8.health.observability area 9e22f3d, 🟢 ⏳; panel fix Site__Template__Observability review/client-v1.4.1-panel-focus f393b7a (Escape closes, focus returns), sent to both reviewers by it.
+- 15:53Z cl-8.programme.dev spend: 45.58 USD session at 15:46Z (~38 on the review lane since 02:13Z; review agents' usage may be on top); context 580k, asked cl-8.maestro for gen 2 (hand-over Site__Agent__Dev 91df3a5). Simulation v0.2c scan running at security.
 
 ## Open
 1. PR closes: Dinis to approve in skeleton's (and maybe platform's) own session.
