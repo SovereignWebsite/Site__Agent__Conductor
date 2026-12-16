@@ -40,5 +40,5 @@
 4. Held for the tracking decision: every sg-obs branch (Elbow, Platform, Ankle, Wellness, Shoulder, Skeleton, Simulation).
 5. Move brief section 3, mine to carry with Dinis: visitor id and PECR; a person's name in Site__Health family.json and branch hub-a3; Supplement Stack demo history; four simulation licences; private vaults with people's data; encrypting the health questions file; the SovereignWeb top bar. Also: Wellness sign-in test; OmKneeHealth sponsorship on Wellness; Platform prices; Metrics Safari check; Template resume or stay paused.
 6. Licence to Operate for me and the keepers (issuer cl-8.licence-to-operate gen 1).
-7. Platform deploy blocked: signer override for cb4d6b9 from infra (via cl-8.maestro).
+7. Platform deploy blocked: signer override for cb4d6b9 routed 03:05Z by cl-8.maestro to cl-8.infra gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY); Dinis merges it as usual.
 8. Report to cl-8.maestro: key, keepers taken over, each site when fully moved.
