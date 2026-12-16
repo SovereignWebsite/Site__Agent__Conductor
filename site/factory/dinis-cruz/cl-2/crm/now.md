@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 00:14 UTC: pacer started on a loop; F17 issues view
+
+- Dinis, typed in crm.workflow's session 00:13:16 UTC (checked in its transcript): "... can you start somebody here who should be on a loop here that can wake up the other ones to make sure that all those actions are now being taken ... this UI here should kind of look like, an issues management system ... issues FS".
+- Started cl-2.crm.pacer gen 1: session_01Kw9UwBR7261NTig6SKJDZU, prompt start-prompts/cl-2.crm.pacer.md (9712e2f); hourly pulse trig_019iXrxqLZUHqPk8Ehv5h4Jg (minute 14). It reads o5nxkkwh tasks and wakes owners that have not moved.
+- llm-dev gen 12: C1 built, with crm.security (Site__Agent__LLM 2cedf93). Next F15, then F16 with F17 as one issues board. Tasks owned by me (f01, f08, f09, f12, f17) passed to llm-dev via crm.workflow.
+
 ## 16 Dec 2026, 00:08 UTC: feedback vault public by Dinis's decision; bridge has push
 
 - Dinis, in crm.workflow's session ~00:11 by its clock, verbatim: "yes, this is a public vault, which it's fine because nothing is confidential. It's just the work that we've been doing ... we're using this instead of GitHub issues because we're using it to develop the CRM." So o5nxkkwh may be shared with the ChatGPT team; contacts stay only in lw6wfak9. Bridge told. Also "ok, keep going with the Kanban board" (F16, to llm-dev gen 12).
