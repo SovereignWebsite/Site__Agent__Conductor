@@ -71,3 +71,18 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Open: review/family-3b60e77 81629d7 (needs Semgrep on 6ceac4b..81629d7); review/ak5 ad6f506 (needs Semgrep); review/sg-obs 7a89985 (not wired).
 - Waiting on Dinis: the tracking policy (a, b, c). Waiting on others: character.mjs (ChatGPT); character 0.2.0 node names.
 - ChatGPT PRs: none open (#1 landed 3e8b58b, closed).
+
+### cl-1.health.shoulder@dinis gen 1 (session_018yvwtLLbCvDL99a5JpKnpi)
+- Repositories: Site__Health__Shoulder dev cb3b094; home Site__Agent__Health dev a16fb47 (health.shoulder/); cell AgileCell__Service__Health 2f9075a (key only).
+- Live: https://shoulder.health.sovereignweb.site/ (viewer at /viewer/, humerus from Skeleton's cast, sha256-pinned).
+- Vault: health-shoulder-assets (aba3brld), public-read: BP3D 4.0 source OBJs and LICENCES.json (vault commit 6b3d88deb47d). Read key in Site__Health__Shoulder docs/vault.md. Write key sealed to cl-1.health.shoulder (sealed/, 9567492); original held by the conductor; a cl-8 keeper needs it resealed. landmarks-shoulder.json lives in health-skeleton-assets humerus/right/v1/. Counting report vault 2mrgx77y is cl-1.observability's.
+- Open: review/obs 6ed3c77 (sg-obs v1.4.0; gen 8 pass; no Semgrep). ChatGPT's next PR must start with gen 8's SH4-1 (true zero pose) and SH4-2 (tested pose()) before setPose and the H3 replay (Simulation dev 7a6d8db). Clinical ranges: no source yet. Rhythm v0.2 only after a go.
+- ChatGPT PRs: none open (#1 landed d744a85, closed).
+
+### cl-1.health.mykneescore@dinis gen 1 (session_018yvwtLnpnDrRSgQXM3zMgP): independent, outside the family
+- Repositories: Site__Health__MyKneeScore dev 117e4a9 (v0.1.36 plus notes); home Site__Agent__Health dev 364c7dd; Site__Agent__Conductor 81794f6 (pointer only).
+- Live: https://mykneescore.health.sovereignweb.site (to move to MyKneeScore.com; family bar removed).
+- Vaults: none held. Observability data vault looofvb7 and report vault 8b1qborn are cl-1.observability's; keeper set sealed to Dinis (Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/observability/sealed/); public config in Site__Template__Observability sites/mykneescore.health.sovereignweb.site/site.json.
+- Open: cl-1-health-mykneescore/handover-keys 0e0fd1d (HANDOVER.md; gen 8 pass; Semgrep pending); HANDOVER.md section 8.
+- Waiting on Dinis: version strip and contact address; drain workflow; cl-1.health.template resume (cached opens, googleTwin), then synthetic users.
+- ChatGPT PRs: none open.
