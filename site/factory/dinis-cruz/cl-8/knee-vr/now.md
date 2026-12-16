@@ -69,3 +69,7 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 ## 11:57Z 12 Dec, at the 600k mark
 - Narrated lesson of Dinis's own knee findings live (cell f991676, 06f04bf). QA review in (d392e27). ♻️: hand-over update at the top of restart.md; successor asked of cl-8.maestro.
 - 11:57Z correction: get_session shows 542k, not 600k; the successor ask to cl-8.maestro is withdrawn until 600k. Hand-over stays current.
+
+## 15:46Z 16 Dec
+- Site__Agent__Medical-Education-Reviewer exists (IaC PR #18, Dinis's merge). Started cl-8.knee-vr.med-ed-reviewer gen 1 (session_015gaHdckynfftiDb59qLSSY, start prompt 674b705): first job, accuracy and framing of the narrated lesson, the walkthrough, the explorer's anatomy text and the articles.
+- Open with Dinis: the licence (MIT for code, CC BY 4.0 for content, or "The code is on GitHub" on the end card).

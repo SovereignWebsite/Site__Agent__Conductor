@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:8ab89483c5dbf63c"
   },
   "setup": "setup.json",
-  "state": "Hand-over kept current in restart.md; successor at 600k (542k now; an early ask was withdrawn). Narrated lesson live (cell f991676, 06f04bf); QA review in (d392e27); F-0039 videos in the studio",
+  "state": "Medical-education reviewer started (home created by IaC PR #18); QA running; F-0039 videos in the studio (lead visualisation-3); licence question with Dinis",
   "waiting_on": [
     {
       "who": "Dinis Cruz, in this session",
@@ -69,8 +69,16 @@
         "started": "2026-12-12T11:39Z",
         "home": "Site__Agent__QA site/factory/dinis-cruz/cl-8/knee-vr-qa/",
         "start_prompt": "AgileCell__Education__Knee-VR docs/starts/qa-cl8.md (9b0586a)"
+      },
+      {
+        "agent": "cl-8.knee-vr.med-ed-reviewer@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdckynfftiDb59qLSSY",
+        "started": "2026-12-16T15:46Z",
+        "home": "Site__Agent__Medical-Education-Reviewer site/factory/dinis-cruz/cl-8/knee-vr-med-ed/",
+        "start_prompt": "AgileCell__Education__Knee-VR docs/starts/med-ed-reviewer-cl8.md (674b705)"
       }
     ]
   },
-  "updated": "2026-12-12T11:57Z"
+  "updated": "2026-12-16T15:46Z"
 }
