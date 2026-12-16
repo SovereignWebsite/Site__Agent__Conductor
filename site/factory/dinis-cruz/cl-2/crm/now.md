@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 16:47 UTC: Dinis: yes to the page folders plan
+
+- Dinis, typed in this session, verbatim: "yes to all three, public folders, built in first, feedback vault lane". Plan plans/2026-12-16__page-folders-and-feedback-loop.md (f3144bd) updated. Passed to crm.dev gen 2, crm.workflow, b.maestro.
+- crm.dev gen 1 archived (gen 2 holds the key, Site__Agent__CRM aced90c, 7c4bd72): closed 42.07 USD. crm.workflow mapped every ask to a page. F9 building.
+
 ## 16 Dec 2026, 16:35 UTC: Dinis back; PRs to land and close; home asks audit; crm.dev gen 2
 
 - Dinis in b.maestro's session (~16:40 by its clock, relayed verbatim): "land and close all four, I've say yes in infra / also , why don't the changes I have requested to be done on (for example) the home page been done , is this part of those changes?"

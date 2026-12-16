@@ -49,6 +49,9 @@ The panel's feedback box appends one item, never edits or deletes, to an append 
 
 ## Needs his yes or his key
 
+Answered 16 Dec 16:47 UTC, Dinis typed in the conductor's session: "yes to all three, public folders, built in first, feedback vault lane". So 1 yes, 2 built in first, 3 the feedback vault lane; no new key.
+
+
 1. Folders public in Site__Tool__CRM (words about the CRM only). Yes or no.
 2. Loading: built in first (a), live from GitHub (b) later. Yes or change.
 3. Feedback lane: his signed writes into the feedback vault o5nxkkwh (public by his decision). Yes, or another lane.
