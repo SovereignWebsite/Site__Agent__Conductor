@@ -97,6 +97,7 @@
 - 19:16Z Hub two-level-nav fe7db84..2b273e8 passed code review (Site__Agent__Dev 6463ada), with security after sg-obs-141; family.json after landing 85464596.... Wellness's menu (Check-up link) to be set by the hub in a follow-up from Wellness's answer. Metrics #3 findings N1 to N5 agreed (one mark per site, follow hub). programme.dev gen 2 ~27 USD since 15:48Z, 516k context, gen 3 at 600k.
 - 19:18Z Shoulder family files LANDED 295d4fb (live v0.1.11, CSS 74939987); only Ankle and Elbow left. Hub no-tracking-words passed code review (Site__Agent__Dev 5c93c0b), rebuilt after two-level-nav. Naming question to Dinis: family name "Sovereign Health" (target design: "Sovereign Health Platform") or "Sovereignty Health" (seed pages, Wellness about)? Nothing changes until he answers.
 - 19:20Z Ankle LANDED family-bar-focus 1977e37 and visit counting d61be2f (live; one note per load to vault 5hksrlzp, undrained). Family files 74939987 on nine sites (Elbow left). Counting live: hub, Skeleton, Shoulder, Elbow, Ankle.
+- 19:21Z Elbow family files LANDED 5311664 (live v0.1.13). All ten sites now serve health-family.css 74939987. Elbow writes the v0.3 brief for cg-1 in docs/to-cg-1.md (agreed).
 
 ## Open
 1. (done) ChatGPT PR closes.
