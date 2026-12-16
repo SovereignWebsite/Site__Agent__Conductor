@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 18:52Z (gen 4, later)
+- Editor-4 gen 1 recycling at ~530k (restart.md Studio 9eb60ba). Started cl-2.services.video-editor-4@dinis gen 2: https://claude.ai/code/session_01Kw9UwEK9vqXLqfQVBhWfQq, 18:52:22 UTC, for rec-10 v1.0 then rec-14. Key swap to check; gen 1 archived after that.
+
 ## 2026-12-16 18:51Z (gen 4)
 - rec-14 "Os Baleeiros do Pico" music video (cl-8.suno's song, Portugal by region no. 5), asked for by Dinis per the video agent, given to editor-4 (no new session); brief in Studio briefs/rec-14-os-baleeiros-do-pico.md. In the video agent's check: rec-12 v0.2 (editor-3, vault bcf4b20161ec), rec-10 v0.1, rec-13 v1.1. With Dinis: rec-09 v0.1, rec-11 v0.1.
 

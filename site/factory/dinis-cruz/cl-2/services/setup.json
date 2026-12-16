@@ -177,7 +177,7 @@
       "start_prompt": "Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md",
       "started_at": "2026-12-15T00:40:32Z",
       "basis": "Dinis in the video agent's session ~00:25 UTC 15 Dec: \"Great, next can you do a video that explains the amazing mvp we did at https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/\"; b.maestro's editor yes 15:18 UTC 14 Dec",
-      "archive": "on delivery, by me"
+      "archive": "gen 1 recycled at ~530k (18:52Z 16 Dec); archived by me once gen 2 signs its own key"
     },
     {
       "id": "F-0042",
@@ -242,10 +242,21 @@
       "started_at": "2026-12-16T17:00:10Z",
       "basis": "Dinis in b.maestro's session ~16:55 UTC 16 Dec (Black Hat interviews editor), relayed by b.maestro, which asked me to start it",
       "archive": "when the interviews are done and its key is no longer needed, by me"
+    },
+    {
+      "agent": "cl-2.services.video-editor-4@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwEK9vqXLqfQVBhWfQq",
+      "recording": "F-0041 rec-10 v1.0, then rec-14 (Os Baleeiros do Pico)",
+      "home": "Site__Agent__Studio dev, site/factory/dinis-cruz/cl-2/video-editor/4/",
+      "start_prompt": "Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md",
+      "started_at": "2026-12-16T18:52:22Z",
+      "basis": "gen 1 at ~530k tokens (restart.md Studio 9eb60ba)",
+      "archive": "on delivery, once its key is no longer needed, by me"
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
-  "updated_at": "2026-12-16T17:00:29Z",
+  "updated_at": "2026-12-16T18:52:30Z",
   "reports_to": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
   "lane_confirmation": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
