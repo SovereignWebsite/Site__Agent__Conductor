@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 08:16 UTC: pacer paused while all waits on Dinis
+
+- Pacer pulses 6 to 9: no change since 05:15; each idle wake 0.45 to 3.1 USD (re-caches). Moved to every 2 h at 07:15, then paused at 08:15 (trig_019iXrxqLZUHqPk8Ehv5h4Jg enabled false, not deleted). Re-enable hourly when Dinis is back and work moves. Pacer total 13.40 USD, 380,917 tokens.
+- Bridge 07:23 wake: ChatGPT team's "One CRM data vault, two applications" strategy, two public debriefs (no contact data), two trials on copies; no PR replies. Bridge total 6.89 USD.
+
 ## 16 Dec 2026, 05:17 UTC: builders handed over and idle; all waits on Dinis
 
 - crm.dev gen 1: hand-over Site__Agent__CRM 7c8e4ac (crm-dev/restart.md top): rows 1 to 15 all PASS, landing order with llm-dev 0001 to 0011, M1 Map next after the landing. get_session 600,193 tokens, 34.19 USD. Idle, kept up for gen 2's key swap.
