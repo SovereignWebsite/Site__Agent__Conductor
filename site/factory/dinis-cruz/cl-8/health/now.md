@@ -75,6 +75,7 @@
 - 17:51Z Simulation design LANDED: Site__Health__Simulation dev ca58827, live v0.1.18; PR #3 closed with pointer. Follow-up family-ec035ce ca58827..4858df4 (family css, S3-R1, R2, FR-1) with programme.dev gen 2.
 - 17:52Z Platform design LANDED: Site__Health__Platform dev d2b76e0 (security 24ac41a), live; PR #2 closed with pointer. Next pl-r2 (with security), family, counting (v1.4.1 and abp line on branch). Ankle sg-obs on v1.4.1.
 - 17:55Z Supplements design LANDED: Site__Health__Supplements dev fa87e3a (security 273a5bb), live; PR #2 closed with pointer. Next family files (bar-focus version) with FR-1 and SU-R1.
+- 17:56Z Metrics design LANDED: Site__Health__Metrics dev a562e34, live v0.1.24; PR #2 closed with pointer. Seven sites now on the new design (hub, Ankle, Wellness, Simulation, Platform, Supplements, Metrics); Elbow, Shoulder, Skeleton wait for security.
 
 ## Open
 1. (done) ChatGPT PR closes.
