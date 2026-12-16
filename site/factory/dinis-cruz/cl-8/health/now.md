@@ -99,6 +99,7 @@
 - 19:20Z Ankle LANDED family-bar-focus 1977e37 and visit counting d61be2f (live; one note per load to vault 5hksrlzp, undrained). Family files 74939987 on nine sites (Elbow left). Counting live: hub, Skeleton, Shoulder, Elbow, Ankle.
 - 19:21Z Elbow family files LANDED 5311664 (live v0.1.13). All ten sites now serve health-family.css 74939987. Elbow writes the v0.3 brief for cg-1 in docs/to-cg-1.md (agreed).
 - 19:28Z Platform visit counting LANDED 91f612c (sg-obs v1.4.1, /privacy/ new wording; vault opsodmk8 undrained). Counting live on six: hub, Skeleton, Shoulder, Elbow, Ankle, Platform (Wellness after check-up). Elbow v0.3 brief Note-EL-4 (a20e61f). Ankle padel port d61be2f..de0d43f with programme.dev.
+- 19:35Z Hub sg-obs-141 LANDED fee4ab8 (v1.4.1). Wellness check-up-2 9ea1c2f..b3a5a81 fully reviewed (programme.dev ec50821/95134e4; security 3032863, not a review of sign-in or go-live); home keeps the Field Guide look. Held for Dinis: the sign-in test runs on the live site, so the order is Dinis ready with a fictional Google account -> hub family.json (Wellness menu and about) -> Wellness lands -> Dinis runs docs/test-signin.md -> signed revert to v0.1.10 if it fails. Health keeps its check-up throughout.
 
 ## Open
 1. (done) ChatGPT PR closes.
