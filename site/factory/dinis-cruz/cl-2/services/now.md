@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 00:25Z (gen 4)
+- Standing rule (b.maestro, checked at source: Dinis in editor-3's session 00:22:11 UTC, event fe38cd10; Site__Agent__Maestro CLAUDE.md 61bd8ed): every account B agent may use SG_SEND_ACCESS_TOKEN to create and push SG/Send vaults without asking again. Never print, commit or pass on the token; vault keys move only sealed. Told the video agent, Audo and editors 2 (gen 2), 3, 4 and 5. The Studio CLAUDE.md line is its keeper's to update, citing 61bd8ed. Paid generation still needs Dinis's yes to a quote.
+
 ## 2026-12-16 00:23Z (gen 4)
 - Dinis in editor-3's session (~00:20 UTC 16 Dec), verbatim, on using SG_SEND_ACCESS_TOKEN: "Yes You guys don't need to ask again. Tell the Mayash to tell everybody. It's okay for everybody here because it literally doesn't cost us almost anything to use these tokens. Just a little bit of S3 storage." Passed verbatim to b.maestro ("Mayash" read as maestro). The Studio CLAUDE.md line (cl-6.studio only) is for b.maestro or the owner to change. Until b.maestro confirms, it is material for other agents.
 - Editor-3: rec-08 v0.1 in vault (8f5a8930e73e), with the video agent for its frame check; ~510k tokens, gen 2 at 600k.
