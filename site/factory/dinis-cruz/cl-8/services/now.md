@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:17Z: Knee VR guide change live
+- Knee-vr conductor gen 1: site v0.1.34 from cell commit 17d705b; guide.html has "one structure at a time", guide-script.js the medical-review wording. Site moved to http://knee-vr.learn.sovereignweb.site/ (github.io 301s there; HTTPS shows the github.io certificate, raised with infra). The critic's pre-release point for V4 is met; visualisation told (one re-capture pass only after the reviews, if shots differ). Licence wording: with Dinis via the knee-vr conductor.
+
 ## 2026-12-16 16:17Z: critic cost; delivery totals
 - Critic gen 4: 13.13 USD (12 Dec 11:51Z) to 34.80 USD (16 Dec 16:17Z): 21.67 USD for F-0039 early looks (proof 2, V1, V1v, V2, V3, V4) and the F-0038 check and re-check (two fact-check sub-agents, ~380k tokens). Its estimate: F-0038 about two thirds (~14.4), F-0039 about one third (~7.2). Context ~498k; hand-over to gen 5 ready (team/critic/brief-critic-5.md); I start gen 5 when it passes 600k.
 - Totals so far (estimates where split): F-0038 about 27 USD of the 50 USD first-week cap (regions 12.82 plus critic ~14.4; cl-8.suno's spend separate). F-0039 about 37 USD plus V4's share of 80 (29.55 plus critic ~7.2; V4 end figure to read). Told regions: with the critic's share, the delivery is past half its cap.
