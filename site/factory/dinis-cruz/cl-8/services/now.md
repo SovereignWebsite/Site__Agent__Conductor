@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 17:45Z: F-0038 release 2 (song 15); budget at 30
+- Regions gen 1: song 15, A Batalha da Salga (Terceira), live (delivery 1a2a6d1); counsel clear; critic single pass. Regions 13.78 USD (17:45Z); with the critic's checks F-0038 is about 29 to 30 USD of the 50 USD first-week cap; about 1 USD plus a critic pass per song, so roughly 10 more songs this week. Song 16 (Almourol, Ribatejo) with cl-8.suno for 21:37Z. Next stop-and-tell at 40 USD; I put the cap to Dinis before 50.
+
 ## 2026-12-16 16:54Z: F-0039 V4 rough cut 3; cost
 - Visualisation gen 3, Site__Factory 0970984: the review pass, all six points (V4 script draft 2; takes from cell 17d705b; lesson shots 1.3x larger; doctor's-finding note; end card matches the script; scripts/onscreen.md). V4 at rough cut 3, with critic-4 and the knee-vr conductor. No V1 to V3 narration change; no paid tools. Open for the finals: the 16:9 captures' address bar shows the github.io address, while the site now answers at knee-vr.learn.sovereignweb.site (decide at the finals).
 - Cost: get_session 16:54Z: 19.17 USD, 423,131 context (the reading moved; the last turn may add a little). V4 and rough cuts 2 and 3: about 4.12 USD since 15.05, inside the 5 to 10 USD quote. F-0039 now about 44 USD of 80 (visualisation gen 2 share 17.36, gen 3 19.17, critic about 7.2).
