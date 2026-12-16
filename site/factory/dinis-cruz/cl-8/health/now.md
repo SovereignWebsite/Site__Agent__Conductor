@@ -25,6 +25,7 @@
 - 02:48Z in review: Hub family-2a-hub 9dca988..ab56232; Skeleton cast-walk 4cbf751..fc20534; Simulation v0.2c (rebasing). Nothing to send: supplements, shoulder, elbow, template. Awaited: Ankle, Platform.
 - 02:49Z in review also: Platform pr1-studio 072870b..036464f; Wellness check-up 5b338ad..e9381ca (lands only after Dinis's sign-in test); Simulation v0.2c rebased 8dc4716..11f2612 (same change as 55522f1). Metrics: nothing ready.
 - 02:51Z cl-8.security: cl-8.licence-to-operate reads Dinis's 02:46Z cover (my session) as evidence, not a confirmed lane (12 Dec R1 rule: own session or cl-8.maestro's); unsigned findings until cl-8.maestro confirms. Keepers told: land nothing without the signed attestation. Asked cl-8.maestro to record R1 or have Dinis repeat it in its session.
+- 02:53Z cl-8.maestro ruled (02:52Z): Dinis's 6afa560c stands for the work; cl-8.security signs health ranges pre-licence; keepers land once both pass; the R1 licence record is a separate formality (maestro asked Dinis to repeat the line in its session) and holds no merge. Passed to cl-8.security and the six keepers with branches in review.
 
 ## Open
 1. Ask Dinis: close Skeleton PR #11 with a pointer?
