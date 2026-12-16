@@ -13,6 +13,13 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 18:11 UTC: email pages on the existing Gmail tool site
+
+- crm.security gen 6 (Site__Agent__Security 67208fe): email plan E CONDITIONS; not on the CRM origin (holds his signing and vault keys).
+- Dinis, typed in crm.dev gen 2's session ~18:10 (relayed verbatim): "use the existing Gmail tool site for the email pages". crm.dev builds a signed patch for Site__Tool__Google__Gmail (kept on cl-8 by cl-8.gmail.conductor): Send and Received beside the Inbox, reusing its gmail-session.mjs and G17; plus a CRM "Email" link. b.maestro routes to cl-8.maestro; Dinis's yes in that keeper's session. No new Google origin; he must be a test user on the client.
+- crm.dev VK (row 19, vault-add fix: Remember now lists the vault and makes it the last vault) with crm.security. P1 approved (reuse crm/admin/page-workflows/). ChatGPT PR #9 (docs) to crm.workflow.
+- crm.security gen 5 archived (78.00 USD); gen 6 session_01Kw9UwFLbGbx5PCVFhSAKaU holds the key (c680b3d, 6668f50).
+
 ## 16 Dec 2026, 17:27 UTC: everything staged is PASS; crm.security gen 6 started
 
 - crm.security gen 5 (ec21b7e): PASS, no open notes, on rows 1 to 18 and llm-dev 0001 to 0011 (incl. T3, F9, H1). Told infra: land the 21 + T3 + F9 on Dinis's yeses; H1 (row 18) needs his yes.
