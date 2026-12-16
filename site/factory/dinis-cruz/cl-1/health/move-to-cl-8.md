@@ -102,7 +102,7 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 ## Summary at close (02:15Z)
 - All eleven members paused, unpushed_work false. Landed during the pause (both reviews passed): MyKneeScore a439537 (docs), Simulation 6db7762 (H3 v0.2b, live). Nothing else.
 - Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f then sg-obs ab67a81 (then close Platform #1); Shoulder review/obs 6ed3c77.
-- Needs Semgrep only: Wellness sg-obs a869cf4; Elbow review/obs f2ea166; Needs both: Simulation review/h3-v0.2c 55522f1.
+- Needs Semgrep only: Wellness sg-obs a869cf4; Elbow review/obs f2ea166. Needs both: Simulation review/h3-v0.2c 55522f1.
 - Needs Dinis first: Wellness review/check-up e9381ca (sign-in test).
 - ChatGPT PRs open: Site__Health #1, Skeleton #11 and #13 (#13 unreviewed), Platform #1.
 - Vault write keys: held by the conductor (originals) and sealed in sealed/ to cl-1 keepers; all need resealing to cl-8 keys on instruction.
