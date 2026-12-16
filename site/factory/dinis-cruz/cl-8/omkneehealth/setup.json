@@ -68,6 +68,105 @@
       "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/",
       "workplace": "Site__Health__MyKneeScore (dev via review branches)",
       "start_prompt": "starts/2026-12-16__omkneehealth.mykneescore-gen1.md (468db57)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.site@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdb8BwL5yunyNuBVroz",
+      "started": "2026-12-16T02:15Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.site/",
+      "workplace": "Site__Health",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section site (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.template@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdcoap6SrsWcvcrHbeq",
+      "started": "2026-12-16T02:15Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.template/",
+      "workplace": "Site__Template__Health-Check",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section template (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.metrics@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdcgA55wAGz2MtWJRCU",
+      "started": "2026-12-16T02:15Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.metrics/",
+      "workplace": "Site__Health__Metrics",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section metrics (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.supplements@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdeQBhgL8A6Xhi3hGXs",
+      "started": "2026-12-16T02:15Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.supplements/",
+      "workplace": "Site__Health__Supplements",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section supplements (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.skeleton@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHddbGfRi9gHg2N9z3Uk",
+      "started": "2026-12-16T02:16Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.skeleton/",
+      "workplace": "Site__Health__Skeleton",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section skeleton (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.simulation@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdb1GDj4VqUPb7xaozU",
+      "started": "2026-12-16T02:16Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.simulation/",
+      "workplace": "Site__Health__Simulation",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section simulation (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.elbow@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdbJjSeUHXJAbJKf5Z4",
+      "started": "2026-12-16T02:16Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.elbow/",
+      "workplace": "Site__Health__Elbow",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section elbow (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.ankle@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdeUtitAYRzZtphe15Z",
+      "started": "2026-12-16T02:16Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.ankle/",
+      "workplace": "Site__Health__Ankle",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section ankle (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.shoulder@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdeU8aqg2ZkjUJp2wCp",
+      "started": "2026-12-16T02:16Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.shoulder/",
+      "workplace": "Site__Health__Shoulder",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section shoulder (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.platform@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHdd6hCZGv54g27XyWxG",
+      "started": "2026-12-16T02:16Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.platform/",
+      "workplace": "Site__Health__Platform",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section platform (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.wellness@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHddek2nfBx2NYqMw8pP",
+      "started": "2026-12-16T02:16Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.wellness/",
+      "workplace": "Site__Health__Wellness",
+      "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section wellness (82938ca)"
     }
   ],
   "credentials_used": [],
