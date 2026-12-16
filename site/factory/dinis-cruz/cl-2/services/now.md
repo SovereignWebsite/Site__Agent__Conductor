@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 19:23Z (gen 4)
+- Paid (Audo, on Dinis's yes in Audo's session at 19:20Z): Black Hat clean-up experiments 01 and 02, 38 credits, as quoted (Audo balance 971). Results in private vault e71mb7m7 (246924e42923); local copies deleted. Audo has no de-reverb; enhance-voice was used for 02.
+
 ## 2026-12-16 19:00Z (gen 4)
 - Black Hat vault e71mb7m7 key sealed to the editor, Audo, me (sha256:b151588cb20e9f94) and b.maestro (sha256:27c2c9c1b2e6a6bb): Studio af66c46, no names in commits or file names. Vault id sent to b.maestro. Audo quoted interview 01's clean-up (203 s): A 17 credits (0.17 USD), B 24, C 28; waiting on Dinis's yes. The editor asked Dinis who interview 01's interviewee is (not in the CRM records).
 
