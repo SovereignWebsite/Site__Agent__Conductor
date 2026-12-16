@@ -109,6 +109,7 @@
 - 20:21Z Two-level nav LANDED: Platform 98762e1 (#3 closed; pn-r1 follow-up at security), Ankle 4ed2882 (#4 closed; no open PRs), Metrics 01efdd1 (live v0.1.27; #3 closed; MN-R1 not reproduced, asked gen 3). Now on: hub, Simulation, Platform, Ankle, Metrics. Still to land: Supplements, Skeleton, Elbow, Shoulder, Wellness.
 - 20:34Z Two-level nav LANDED: Supplements 164d0c5, Elbow e070241, Skeleton 9940c7d (#16 and #17 open until Dinis's word in its session), Shoulder 2a38180 (no open PRs). Nine of ten sites on the new menu; Wellness's comes with the cut-over (nav-3 at security). Metrics MN-R1 closed as a note (only without the deploy-time version bar).
 - 20:35Z Wellness nav-3 LANDED 3b7dc22 (live v0.1.11, #3 closed). ALL TEN sites now on the two-level menu (family.json 85464596). Platform pn-r1 LANDED c8f8a08 (queue empty; waits on Dinis for prices and terms). Wellness building check-up-3 on 3b7dc22: reviewed and waiting, not landed.
+- 20:52Z Wellness check-up-3 READY and HELD: head 75cc443 on 3b7dc22 (gen 3 final 0eefdba; security 07a3b64, tree c18cb0a4); includes the hub's cut-over family files. Go waits on Dinis being ready for docs/test-signin.md. Skeleton menu-everywhere LANDED 5d1cbf9; Supplements nav-followup LANDED bcc4c2f (it notes earlier commits had a model-naming co-author trailer; stopped, history left).
 
 ## Open
 1. (done) ChatGPT PR closes.
