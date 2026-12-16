@@ -53,7 +53,7 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Repositories: Site__Health__Platform dev 072870b; home Site__Agent__Health dev ecd2a77 (health.platform/).
 - Live: https://platform.health.sovereignweb.site/ (MVP; "template powered by Risk Mandate and Sovereign Website"; My Knee Score as first example).
 - Vaults: none (counting reports would go to cl-1.observability's opsodmk8).
-- Open: cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1; gen 8 2f67a5a) and cl-1-health-platform/sg-obs ab67a81 (gen 8 pass); both wait on Semgrep (072870b..036464f, 036464f..ab67a81).
+- Open: cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1): READY TO LAND (gen 8 2f67a5a; Semgrep 074b388 on 072870b..036464f); held by the pause; landing deploys the live site. cl-1-health-platform/sg-obs ab67a81 (gen 8 pass; Semgrep rescan running).
 - Waiting on Dinis: prices and commercial terms.
 - ChatGPT PRs: #1 (2b2299d) open; close with a pointer once 036464f lands.
 
@@ -68,7 +68,7 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Repositories: Site__Health__Ankle dev 6ceac4b; home Site__Agent__Health dev 2a86b78 (health.ankle/); cell key 871a339.
 - Live: https://ankle.health.sovereignweb.site (family bar, strict CSP, viewer from ChatGPT PR #1); the Ankle character 0.1.0 at https://skeleton.health.sovereignweb.site/cast/characters/ankle/0.1.0/ (Skeleton 0daf431).
 - Vault: health-ankle-assets (lf7vly2x): 30 BodyParts3D OBJs, LICENCES.json, characters/ankle/0.1.0/ (vault commit 375e29c36510). Read key in Site__Health__Ankle docs/vault.md. Write key sealed to cl-1.health.ankle (sealed/, bbbd1e1); original held by the conductor.
-- Open: review/family-3b60e77 81629d7 (needs Semgrep on 6ceac4b..81629d7); review/ak5 ad6f506 (needs Semgrep); review/sg-obs 7a89985 (not wired).
+- Open: review/family-3b60e77 81629d7 and review/ak5 ad6f506: READY TO LAND (gen 8 pass; Semgrep 074b388 on 6ceac4b..81629d7 and 6ceac4b..ad6f506); order family first, then ak5 rebased; held by the pause (hand-over Site__Agent__Health 03669e7). review/sg-obs 7a89985 (not wired).
 - Waiting on Dinis: the tracking policy (a, b, c). Waiting on others: character.mjs (ChatGPT); character 0.2.0 node names.
 - ChatGPT PRs: none open (#1 landed 3e8b58b, closed).
 
