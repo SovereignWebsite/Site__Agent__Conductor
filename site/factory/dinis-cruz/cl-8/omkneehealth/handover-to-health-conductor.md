@@ -32,3 +32,10 @@ Their sessions were created by me, so the session list nests them under me; that
 - **Vault write keys** (skeleton pnukntt7, elbow 59m5aufj, ankle lf7vly2x, shoulder aba3brld): not yet sealed by cl-1 to anyone on cl-8; cl-8.maestro asked cl-1.maestro by outbox. Keepers send their new key paths.
 - **Cell:** AgileCell__Service__Health cell.json (3c079dd and the rename commit after it) lists the cl-8 members; lead to pass to you.
 - **Open with Dinis (move brief section 3):** visitor id and PECR; a person's name in Site__Health family.json and branch hub-a3 (never merge; deletion his); Supplement Stack demo history; four simulation licences; private vaults with people's data; encrypting the health questions file; the SovereignWeb top bar; Wellness sign-in test; OmKneeHealth sponsorship on Wellness; Platform prices; Metrics Safari check.
+
+## Update 02:31Z
+- All eleven renamed (keys and area commits in now.md here, 02:31Z line). Vault re-seal targets: site/keys/cl-8.health.<site>.json.
+- Hub: review branch cl-8.omkneehealth.site/family-2a-hub (ef636f0 cg-1 squash, ab56232 fixes F1 to F3, F5; new test; screenshots Site__Agent__Health b83e7d0), not sent for review. After landing only health-family.css changes for keepers (7317dc5a99d1aa01...).
+- Skeleton: cast-walk fc20534 prepared; PR #11 (docs/hub-platform prototype) open, your call where it belongs.
+- Template: the queue cl-1 handed to the hub is only in Site__Template__Health-Check docs/HANDOVER.md; the hub keeper should take it.
+- Shoulder: review/obs needs a merge onto dev ae39e41 when it lands.
