@@ -102,6 +102,7 @@
 - 19:35Z Hub sg-obs-141 LANDED fee4ab8 (v1.4.1). Wellness check-up-2 9ea1c2f..b3a5a81 fully reviewed (programme.dev ec50821/95134e4; security 3032863, not a review of sign-in or go-live); home keeps the Field Guide look. Held for Dinis: the sign-in test runs on the live site, so the order is Dinis ready with a fictional Google account -> hub family.json (Wellness menu and about) -> Wellness lands -> Dinis runs docs/test-signin.md -> signed revert to v0.1.10 if it fails. Health keeps its check-up throughout.
 - 19:38Z Skeleton padel LANDED a345866 (cg-1 #16; live /padel/). #16 stays open until Dinis says so in cl-8.health.skeleton's session (that session closes PRs only on his word there).
 - 19:44Z HUB #4 LANDED Site__Health 924e835 (live; PR #4 closed with pointer); family.json sha256 85464596b2071920...; CSS and mjs unchanged. Sent to all nine keepers with the go to port their two-level-nav PRs from it (Wellness: seed pages only; its menu changes at cut-over). Ankle padel LANDED af7f2fe (live /padel/, #3 closed with pointer).
+- 19:47Z Two-level-nav ports in review: Platform, Supplements, Metrics, Ankle, Skeleton, Elbow, Shoulder, Wellness (seed); Simulation passed; hub cut-over family branch 96ba7c6 held (also drops "(ChatGPT)" from health-family.css comment). Hub #3 (walking reveal) reviewed: ~2.5 MB video (mp4+webm, two copies) vs brief rule 5 (large files to the vault): exception put to Dinis (keeper recommends git with sha256 and a test); video held out of the branch until he answers.
 
 ## Open
 1. (done) ChatGPT PR closes.
