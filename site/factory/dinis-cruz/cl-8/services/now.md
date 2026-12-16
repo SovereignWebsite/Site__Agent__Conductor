@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:17Z: critic cost; delivery totals
+- Critic gen 4: 13.13 USD (12 Dec 11:51Z) to 34.80 USD (16 Dec 16:17Z): 21.67 USD for F-0039 early looks (proof 2, V1, V1v, V2, V3, V4) and the F-0038 check and re-check (two fact-check sub-agents, ~380k tokens). Its estimate: F-0038 about two thirds (~14.4), F-0039 about one third (~7.2). Context ~498k; hand-over to gen 5 ready (team/critic/brief-critic-5.md); I start gen 5 when it passes 600k.
+- Totals so far (estimates where split): F-0038 about 27 USD of the 50 USD first-week cap (regions 12.82 plus critic ~14.4; cl-8.suno's spend separate). F-0039 about 37 USD plus V4's share of 80 (29.55 plus critic ~7.2; V4 end figure to read). Told regions: with the critic's share, the delivery is past half its cap.
+
 ## 2026-12-16 16:16Z: critic status
 - Critic gen 4: F-0038 first check aef4e01 (needs small revision), fixes passed b6c6326 (Site__Factory ba754f1); release 1 (09af482) adds only the Pages workflow; live index and songs 1 and 14 byte-identical to what it passed. F-0037 Check passed (e98eace). F-0039: early looks on proofs, V1, V1v, V2, V3 (5c10a3c) and V4 (5d48ba4), facts all supported. Open with Dinis: the end card's "All of this is open source" while the Knee VR repository has no LICENSE. Before V4 goes out, the guide change ("one structure at a time") must be deployed on the cell's site (knee-vr conductor).
 
