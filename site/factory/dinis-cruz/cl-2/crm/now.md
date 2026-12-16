@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 18:18 UTC: pacer gen 2; email patch to cl-8; landing waits on one line
+
+- Pacer gen 1 archived (23.28 USD at archive, ~472k; idle re-caches up to 3.6 USD a wake). Gen 2: session_01Kw9UwDupUw5NaPBBQMRPzP, key Site__Agent__CRM 75a6105, prompt start-prompts/cl-2.crm.pacer.gen2.md (fddd780). Wake trig_019iXrxqLZUHqPk8Ehv5h4Jg deleted (bound to gen 1); new trig_01HueG2gaZiFJXtdo3CKNBcP, minute 14 hourly, into gen 2.
+- crm.security gen 6: VK row 19 PASS (b77e57b); E email patch PASS (61bcfe1, one low E-6). E patch path sent to b.maestro for the cl-8 outbox (Site__Agent__CRM 12713c1; commit 962a571 on Site__Tool__Google__Gmail 6eaabc4).
+- infra: 23 (21 + T3 + F9) green on both Chromiums; holds for Dinis's line in its session: push 23 now, or 25 with H1 + VK.
+
 ## 16 Dec 2026, 18:11 UTC: email pages on the existing Gmail tool site
 
 - crm.security gen 6 (Site__Agent__Security 67208fe): email plan E CONDITIONS; not on the CRM origin (holds his signing and vault keys).
