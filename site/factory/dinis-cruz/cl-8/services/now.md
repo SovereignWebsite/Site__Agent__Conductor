@@ -4,6 +4,11 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 15:50Z: regions gen 1 set up; Pages asked
+- cl-8.services.regions gen 1: 🟢. Key Site__Agent__Regions 518a156 (signing sha256:678eeadb08dc76dc), verified by me against site/keys/cl-8.services.regions.json alone; also in the delivery repository 43e8dc4; push there works. Area, queue, setup.json: Regions 85a91eb, sent to cl-8.maestro for its licence round. Critic session given.
+- cl-8.suno already has 14 songs public on Suno (15 and 16 Dec, its README bcd299f). First release: those 14, each source opened by regions, then counsel and critic.
+- Blocker for releases only: the delivery repository has signers.yml but no Pages workflow, and Pages may be off. Asked of cl-8.infra gen 8 through cl-8.maestro (R14).
+
 ## 2026-12-16 15:47Z: F-0038 repositories exist; regions gen 1 started
 - cl-8.maestro gen 15 (relaying cl-8.infra gen 8): SovereignWebsite/Site__Agent__Regions and SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region exist (IaC PR #18 merged by Dinis, org apply green). Checked by clone: both on dev; Regions seeded a05122c with the compaction hook; the delivery repository seeded 06b4cd1 with the signer check.
 - Started cl-8.services.regions gen 1 as its parent: session_015gaHdduM7aTVGjRMYP8rNw, source Site__Agent__Regions dev, start prompt start-regions-gen1.md (f1609d9). Basis: Dinis's yes 12 Dec 11:36:26Z (event 1e976654) on brief-portugal-by-region.md. Budget: first week stops at 50 USD for the delivery unless Dinis raises it.
