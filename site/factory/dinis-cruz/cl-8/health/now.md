@@ -18,9 +18,10 @@
   site (Site__Health b997935): family-2a-hub ready (ef636f0 squash of cg-1 41de2e8, ab56232 fixes F1 to F3, F5), not sent. template (61d1036): paused, 787 tests. simulation (8dc4716): v0.2b 2d6751f then v0.2c 55522f1 held. wellness (781acb2): check-up e9381ca held for sign-in test, sg-obs a869cf4 held. ankle (f038d10): family 81629d7 then ak5 fcabd9b ready. supplements (bf5fbac): clean, nothing open. shoulder (ae39e41): idle, obs 6ed3c77 held. elbow (5f8bbbb): obs f2ea166 held. skeleton (cf22b30): cast-walk fc20534 (port of #13), 34/34, not sent. platform (2583dbe): pr1-studio 036464f ready.
   Every keeper waits on reviewer cover; skeleton, elbow, ankle, shoulder also on vault keys.
 - 02:41Z routed: template's finding (hub queue only in Site__Template__Health-Check docs/HANDOVER.md) to the hub keeper's backlog; Skeleton PR #11 (docs/hub-platform/, 21 files, not on dev) will not land in Skeleton: hub and platform keepers read it as material; PR left open until Dinis's word.
+- 02:32Z metrics reported (Site__Health__Metrics 2ae0f4d, renamed, 73 tests, no PRs, nothing ready; waits on cover, Safari check, cg-1 roll-out). All eleven keepers have now reported to me.
 
 ## Open
-1. Metrics keeper's reply (session_015gaHdcgA55wAGz2MtWJRCU). Ask Dinis: close Skeleton PR #11 with a pointer?
+1. Ask Dinis: close Skeleton PR #11 with a pointer?
 2. Reviewer cover for the family sites (cl-8.programme.dev, cl-8.security): asked of Dinis in cl-8.maestro's session; no merge until confirmed per site.
 3. Vault write keys (skeleton pnukntt7, elbow 59m5aufj, ankle lf7vly2x, shoulder aba3brld): awaited from cl-1 (cl-8.maestro outbox).
 4. Held for the tracking decision: every sg-obs branch (Elbow, Platform, Ankle, Wellness, Shoulder, Skeleton, Simulation).
