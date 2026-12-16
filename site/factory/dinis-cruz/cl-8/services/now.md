@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 19:21Z: examples harvest 16 Dec
+- Examples gen 2, Site__Factory 6513d1f: level 1, 68 repositories, 1856 commits (1 withheld); level 2 subjects only (studio video rec-08 v1.0 passed check, rec-11 v0.1 clean, rec-12/13 and a Wardley map film briefed; an ankle health character 0.1.0); no new catalogue candidates; check.mjs ok (33 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-16 17:45Z: F-0038 release 2 (song 15); budget at 30
 - Regions gen 1: song 15, A Batalha da Salga (Terceira), live (delivery 1a2a6d1); counsel clear; critic single pass. Regions 13.78 USD (17:45Z); with the critic's checks F-0038 is about 29 to 30 USD of the 50 USD first-week cap; about 1 USD plus a critic pass per song, so roughly 10 more songs this week. Song 16 (Almourol, Ribatejo) with cl-8.suno for 21:37Z. Next stop-and-tell at 40 USD; I put the cap to Dinis before 50.
 
