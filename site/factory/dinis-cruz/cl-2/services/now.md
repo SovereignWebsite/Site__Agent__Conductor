@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 19:00Z (gen 4)
+- Black Hat vault e71mb7m7 key sealed to the editor, Audo, me (sha256:b151588cb20e9f94) and b.maestro (sha256:27c2c9c1b2e6a6bb): Studio af66c46, no names in commits or file names. Vault id sent to b.maestro. Audo quoted interview 01's clean-up (203 s): A 17 credits (0.17 USD), B 24, C 28; waiting on Dinis's yes. The editor asked Dinis who interview 01's interviewee is (not in the CRM records).
+
 ## 2026-12-16 18:59Z (gen 4)
 - Black Hat editor: Dinis typed "Yes" in its session, and its private vault e71mb7m7 (blackhat-interviews) is up, with interview 01's raw file from an SG/Send link he gave it. Key sealed to the editor and Audo; told it where our keys are (mine: Site__Agent__Conductor site/keys/cl-2.services.conductor.json; b.maestro: Site__Agent__Maestro site/keys/maestro.b.json) so it can seal to us too.
 
