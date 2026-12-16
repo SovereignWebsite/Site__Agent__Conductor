@@ -35,6 +35,14 @@ If a site's address has no HTTPS certificate yet, link its GitHub Pages address 
 8. **Words**: information, not medical advice; models with stated assumptions, not a diagnosis; cite every number (read the full source, say when only an abstract was read); plain British English, no em dashes.
 9. **Every page** keeps its Open Graph and Twitter tags and passes the repository's `tools/check.sh` (build, link previews, HTML validity, accessibility).
 
+## 2a. First: the family design system, once, in Site__Health (added 16 Dec 00:12Z)
+
+Dinis wants the live sites to look like your PR #7 and #10 designs, which they do not yet. Do this before the per-site PRs, as one PR to Site__Health that changes only `overlay/family/` (the shared family files):
+1. **The two themes as tokens:** Field Guide (light) and Motion Lab (dark) as CSS custom properties in health-family.css, following the device setting until the visitor chooses; the hub's existing Light/Dark switch (stage A3, key `sovereign-health.appearance`) drives them, so do not add a second switch.
+2. **The two navigation levels** from PR #10: the family menu on top (Sovereign Health, every site, Light/Dark) and each site's local menu under it (site name, its pages, "For clinics" on the right), both from family.json, keyboard and phone-width safe.
+3. **The page frame** from PR #10: hero left, character right in its ring, region buttons, Field notes, footer line, as reusable classes.
+Every other site then gets the look by copying the family files and using the classes; your per-site PRs only fill in content. cl-1.health.site reviews this PR.
+
 ## 3. What to build, by site
 
 - **Hub (Site__Health)**: the PR #10 Health page as the first screen, with the walking reveal once the cast module ships; Light/Dark already exists (keep it). Leave sign-in pages alone.
