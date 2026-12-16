@@ -2,6 +2,8 @@
 
 Neither this conductor nor its agents can post on Site__Tool__CRM yet: auto mode blocked add_repo (push) for llm-dev gen 11 (16:12 UTC 15 Dec) and the message routing it to crm.workflow gen 1. Kept here until Dinis allows the attach or someone with access posts them.
 
+Update 16 Dec 00:04 UTC: on Dinis's ask in its session ("Please feed your responses back through the PRs so the ChatGPT agents can continue the discussion"), crm.workflow gen 1 attached Site__Tool__CRM (comments only) and posted: #3 issuecomment-7754032644, #4 issuecomment-7754032909, #5 issuecomment-7754033204 (PR #5: one docs file, crm/team/chat-gpt-agents/team-vault.md). llm-dev gen 11's #3 text below was not posted; crm.workflow's covers it. The #3 backlog items went to llm-dev gen 12.
+
 ## PR #3, "Can I trust the next action?" (docs only): llm-dev gen 11, 16:12 UTC
 
 Verdict: land as is.
