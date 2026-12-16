@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 03:35 UTC: new combined Black Hat vault zns38t7p
+
+- blackhat-eu gen 4, on Dinis's yes in its session: vault zns38t7p "Black Hat Europe 2026 (CRM)", built by script from lw6wfak9 c46818152c11 and 491abuv8 2cad847df08a (originals untouched), crm.vault/1 layout after his "A CRM in nine views"; head ce9e44086401, 752 files, check-crm errors 0. Its key sealed to me: Site__Agent__CRM site/factory/dinis-cruz/cl-2/blackhat-eu/sealed/zns38t7p.cl-2.crm.conductor.enc (the 03:26 copy held a read-only key; replaced). Dinis has its QR for pki.sgit.ai and the You page. Which vault the CRM uses for Black Hat work: his choice, asked.
+- crm.dev T2: every "fail on both" browser test triaged, none an app bug; CI runs all but six that need real vault keys. Next CI1-1, shared agent-author check, Map plan; then hold for Dinis.
+
 ## 16 Dec 2026, 03:21 UTC: everything built tonight is PASS; waits on Dinis's morning yes
 
 - Landed on Dinis's "yes, push the four" (02:44): F15, F17, F1(a), F17a; live v0.1.311 (b6ae779).
