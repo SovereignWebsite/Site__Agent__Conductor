@@ -40,12 +40,14 @@
 - 03:12Z skeleton: PR closes refused by its own session's permission mode on my relay; needs Dinis's approval in its session (session_015gaHddbGfRi9gHg2N9z3Uk); notes drafted, nothing posted. cast-followups 01599df..4fb2208 code pass, awaits security.
 - 03:12Z cl-8.infra pushed IaC work/cl-8.factory-health-override 83d8c0d; waits on Dinis's merge.
 - 03:13Z Dinis here (~03:12:57Z), verbatim: "Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy" (move brief section 3 item 1: visitor id and PECR). 03:15Z applied to the family: sg-obs branches unheld (elbow, ankle, wellness, shoulder, platform after its override, skeleton); each rebuilt on dev, privacy page says what the visitor code is (no name, email, answer or rating; counting only), "no tracking" claims corrected, both reviewers. Hub keeps sg.obs.vid; privacy-no-signin to say the same. Told cl-8.maestro (to close the item with cl-1.maestro). Open: nobody on cl-8 drains the family counting vaults.
+- 03:13Z Platform PR #1 closed with pointer to 0ddf686 (https://github.com/SovereignWebsite/Site__Health__Platform/pull/1#issuecomment-7757832898). Hub: PR #2 head moved to 17a604f (extra cg-1 commit: brand.svg, licence file, CSS, not in ec035ce); closing comment will say so and ask for it with F4 as a new PR. privacy-no-signin 54b8a22 code pass.
+- 03:14Z cl-8.maestro: section 3 item 1 closed with cl-1. Family drain: recommends I start cl-8.health.observability gen 1 (home Site__Agent__Observability cl-8/health.observability/; workplace Site__Template__Observability sites/*.health.sovereignweb.site; QR route as for My Knee Score; read cl-1.observability's handover-health.md, Site__Agent__Maestro__Claude__1 3ed7db3). My start prompt says I start no new agents: asking Dinis.
 
 ## Open
 1. PR closes: Dinis to approve in skeleton's (and maybe platform's) own session.
 2. Reviews running per site; record each landed commit; tell cl-8.maestro when a site is fully moved.
 3. Vault write keys (skeleton pnukntt7, elbow 59m5aufj, ankle lf7vly2x, shoulder aba3brld): awaited from cl-1 (cl-8.maestro outbox).
-4. Family counting vaults (cl-1.observability's): who drains them on cl-8? Asked cl-8.maestro.
+4. Family counting vaults: start cl-8.health.observability? Asked Dinis.
 5. Move brief section 3, mine to carry with Dinis (visitor id settled 03:12Z): a person's name in Site__Health family.json and branch hub-a3; Supplement Stack demo history; four simulation licences; private vaults with people's data; encrypting the health questions file; the SovereignWeb top bar. Also: Wellness sign-in test; OmKneeHealth sponsorship on Wellness; Platform prices; Metrics Safari check; Template resume or stay paused.
 6. Licence to Operate for me and the keepers (issuer cl-8.licence-to-operate gen 1).
 7. Platform and Site__Health deploys blocked (overrides cb4d6b9; 5dfff17, 854f4e9): signer override for cb4d6b9 routed 03:05Z by cl-8.maestro to cl-8.infra gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY); Dinis merges it as usual.
