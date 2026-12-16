@@ -31,6 +31,7 @@
 - 02:32Z My Knee Score first cl-8 release: Site__Health__MyKneeScore dev f967b22 (signed --no-ff of move-to-cl-8-v2 5e536ad; programme.dev Site__Agent__Dev 0e6ca70; security pre-licence Site__Agent__Security ff1e2f7). Live v0.1.40, 161 files match, Pages and Signers green. My Knee Score is taken over on cl-8 (keeper, observability, reviewers, first release). Told cl-8.maestro.
 - 02:33Z keeper reports it merged f967b22 before reading my hold and maestro's yes (the yes, 02:26:56Z, came first and all its conditions held). Accepted; its lesson recorded in its area (read notifications before a gated merge). Nothing to undo.
 - 02:53Z cl-8.programme.dev spend report (15 USD mark): session 24.90 USD, about 17.30 since its health lane began at 02:13Z, shared between My Knee Score (one review, passed) and seven reviews for cl-8.health.conductor's sites; review sub-agents may add to it. Nothing open for My Knee Score.
+- 15:47Z cl-8.programme.dev spend report: session 45.58 USD (second 15 USD mark, shared across all health reviews); it hands over to its gen 2 at 580k context. Nothing open for My Knee Score.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
