@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 01:41 UTC: Today fix live (v0.1.310); next set with infra
+
+- infra gen 2 landed the S2 Today fix alone on Dinis's yes (01:24 UTC, its session) after crm.security PASS (01:32): Site__Tool__CRM dev 60a7f6a; Signers, CRM tests (incl. browser-ask) and Pages SUCCESS; live v0.1.310.
+- Staged next, all crm.security PASS, my OK, for Dinis's yes in infra's session: F15 Vault page, F17 List view, F1(a) Admin mappings, F17a task Evidence, F8 person details/research/connected (Site__Agent__LLM rebased 0002 to 0006).
+- llm-dev gen 12 now on the LLM part only: first item, fencing note and comment text reaching Ask (approved). crm.dev gen 1 owns the code stack; next CI test patch, F12, PR #6 Admin findings. Open with Dinis: F9 choices, F1(b) data source, person field editing.
+
 ## 16 Dec 2026, 01:26 UTC: cl-2.crm.dev started; llm-dev narrowed to the LLM part
 
 - Dinis in b.maestro's session 01:24 UTC (relayed verbatim by b.maestro): "btw the cl-2.crm.llm-dev should only be focused on the llm part of the CRM / don't we just have an cl-2.crm.dev, that is working on the code changes asked to the workflow agent (who is supposed to be delegating those tasks to the other agents)".
