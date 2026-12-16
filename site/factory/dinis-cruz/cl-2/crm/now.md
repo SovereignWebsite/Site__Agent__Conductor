@@ -13,7 +13,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
-## 16 Dec 2026, 19:27 UTC: site/app catch-up staged
+## 16 Dec 2026, 19:26 UTC: site/app catch-up staged
 
 - infra gen 2: last site/app commit 4347b48 (15 Dec 15:21 UTC); 29 commits since, 22 changing crm/site, none copied (incl. 9ff3042, the 16, 60a7f6a, the four). Live app.js = site/app/app.js. Catch-up staged as 8378cc5 (68 files, build-site output over site/app, nothing removed); stack now 34 commits on b6ae779. From now on each landing copies and checks live app.js. Recommends the deploy build crm/ itself (.github change, crm.dev writes, Dinis merges).
 - crm.dev gen 2 archived (41.87 USD); gen 3 holds the key (8499458). P2b built; o5nxkkwh manifest lacks owner_fp (Dinis's yes via crm.workflow).
