@@ -13,6 +13,14 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 16:35 UTC: Dinis back; PRs to land and close; home asks audit; crm.dev gen 2
+
+- Dinis in b.maestro's session (~16:40 by its clock, relayed verbatim): "land and close all four, I've say yes in infra / also , why don't the changes I have requested to be done on (for example) the home page been done , is this part of those changes?"
+- Sent b.maestro the home/Today audit: live F2, F3/F13, F10, Today fix; F12 new Today in the staged 25; F9 not built (waited on his shape since 01:08; recommend build now); PR #3 items queued; R5, R6, R18-S3 from 8 Dec never picked up on cl-2 after the 9 to 10 Dec hand-off: my miss. Asked crm.workflow for anything more and the "5 things to tidy".
+- Asked infra to restage the full 25 (llm-dev 0006, crm.dev rows 1 to 15, llm-dev 0007 to 0011) for one yes, and land PRs #3 to #6 as signed squash commits, then close.
+- Started crm.dev gen 2: session_01Kw9UwFg3on8p7g74qeLB6U, prompt start-prompts/cl-2.crm.dev.gen2.md (f6f96ec); key swap through gen 1. Queue: F9, R5/R6/S3, PR #3 items, M1.
+- Pacer re-enabled hourly (trig_019iXrxqLZUHqPk8Ehv5h4Jg).
+
 ## 16 Dec 2026, 08:16 UTC: pacer paused while all waits on Dinis
 
 - Pacer pulses 6 to 9: no change since 05:15; each idle wake 0.45 to 3.1 USD (re-caches). Moved to every 2 h at 07:15, then paused at 08:15 (trig_019iXrxqLZUHqPk8Ehv5h4Jg enabled false, not deleted). Re-enable hourly when Dinis is back and work moves. Pacer total 13.40 USD, 380,917 tokens.
