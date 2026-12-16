@@ -13,6 +13,15 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 02:47 UTC: Dinis gone to bed; what waits on him
+
+- Live: Tool dev 60a7f6a, v0.1.310 (Today fix). Staged with infra, all PASS, green on both Chromiums: F15, F17, F1(a), F17a, F8 + F8-fix1, L1, L2, L1a, Ask tests (10). Waits on his yes in infra's session.
+- With crm.security: crm.dev CI1 (9 browser tests into CI), I1 inbox read (also fixes the blank Add to Gmail page), V1 header vault menu (his "The header menu is it"), CH1 /changes/ page (his ask).
+- For the inbox, his to do: OAuth client in his Google Cloud project (origin gmail.crm.tool.sovereignweb.site), the client ID, and where the Gmail page lives.
+- Still open with him: F9 Lead board choices, F1(b) data source, person field editing.
+- Vault-app Ask wording bug (L2): the CRM tool site never affected; any vault app rebuilt after 15:21 15 Dec said "on this device" when using the host's OpenRouter model. Told him.
+- crm.dev asked three times to triage person, search, vault-cache failures on Chromium 131; outstanding.
+
 ## 16 Dec 2026, 01:41 UTC: Today fix live (v0.1.310); next set with infra
 
 - infra gen 2 landed the S2 Today fix alone on Dinis's yes (01:24 UTC, its session) after crm.security PASS (01:32): Site__Tool__CRM dev 60a7f6a; Signers, CRM tests (incl. browser-ask) and Pages SUCCESS; live v0.1.310.
