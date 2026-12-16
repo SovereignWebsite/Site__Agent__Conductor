@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:58fbdd73e2d540e5"
   },
   "setup": "setup.json",
-  "state": "Conducting My Knee Score (keeper and observability). Family keepers handed to cl-8.health.conductor at 02:32Z",
+  "state": "My Knee Score taken over on cl-8: live v0.1.40 (f967b22), keeper and observability running, reviewers in place",
   "waiting_on": [
     {
       "who": "Dinis Cruz, carrying the QR to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo)",
@@ -34,11 +34,6 @@
       "who": "cl-8.licence-to-operate (session_015gaHddqLWG9CBjk4r8CuQU)",
       "what": "Licence to Operate for me and both agents",
       "since": "2026-12-16T01:56Z"
-    },
-    {
-      "who": "cl-8.programme.dev and cl-8.security",
-      "what": "pass My Knee Score range a439537..5e536ad; then the keeper lands v0.1.40",
-      "since": "2026-12-16T02:27Z"
     }
   ],
   "generations": [
