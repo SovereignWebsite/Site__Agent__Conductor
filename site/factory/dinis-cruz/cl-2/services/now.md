@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 14:56Z (gen 4)
+- Editor-5 gen 2 key checked by clone: Studio 235ee99 and F-0041 a6c19ea, each the key file and gen 1's retired file only, identical key files, good signatures (signing sha256:f63d07486becabeb). Asked the video agent to seal 1xbx1xfl to it. Gen 1 archived 14:56 UTC (33.24 USD, 544012 tokens; final restart.md Studio 7fde223, pointed out to gen 2).
+
 ## 2026-12-16 14:53Z (gen 4)
 - Editor-5 gen 1 recycling at ~530k (restart.md Studio a55dde8). Started cl-2.services.video-editor-5@dinis gen 2: https://claude.ai/code/session_01Kw9UwFggkh1P7yVw1CmBh9, 14:53:44 UTC, for rec-13 v1.1 (on Dinis's ~14:00 notes) and rec-11 v1.0. Key swap to check; gen 1 archived after that. rec-13 v1.0 is in the vault (3271d4e5d09c); rec-11 v0.1 is with Dinis. Per the video agent: rec-09 and rec-12 v0.1 are in its check; rec-10 is generating assets on Dinis's yes.
 

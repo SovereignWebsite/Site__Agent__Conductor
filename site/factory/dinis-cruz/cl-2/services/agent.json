@@ -229,7 +229,7 @@
       "start_prompt": "Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md",
       "started_at": "2026-12-15T18:54:40Z",
       "basis": "Dinis in the video agent's session ~17:05 UTC 15 Dec: \"Next, can you create a video from the contents of this newsroom article https://newsroom.sgit.ai/articles/five-predictions-on-a-wardley-map.html\"; b.maestro's yes to a fourth editor, 18:54 UTC 15 Dec (cap now 4)",
-      "archive": "gen 1 recycled at ~530k (14:53Z 16 Dec); archived by me once gen 2 signs its own key"
+      "archive": "archived 14:56Z 16 Dec 2026 by me after gen 2 signed its own key (33.24 USD, 544012 tokens); restart.md Studio 7fde223"
     },
     {
       "agent": "cl-2.services.video-editor-5@dinis",
