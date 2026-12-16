@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 01:16 UTC: batches 2 to 5 live; Today bug found, fix forward
+
+- infra gen 2: landed batches 2 to 5 on Dinis's "yes, push all 16" (01:00 UTC, its session): Site__Tool__CRM dev 9e6eb47..68fef97; Signers and Pages success, live v0.1.309.
+- CRM tests FAILED (browser-ask, twice): real bug from S2 (94d9ad9, landed ac3bc98): module-level recentList calls `when`, local to dashboardPanel, so a Today with a non-empty What changed list throws and stays on "Loading...". infra's local run used a newer Chromium and missed it. Fix forward: llm-dev gen 12 now, then crm.security, then infra on Dinis's yes. Lesson: run browser tests with CI's Playwright and Chromium before a landing.
+- Built since 00:14 (llm-dev gen 12): F15 Vault page, F17 List view, F1(a) Admin mappings (with crm.security); F8, F17a, F12 next; F9 and F1(b) wait on Dinis.
+
 ## 16 Dec 2026, 00:14 UTC: pacer started on a loop; F17 issues view
 
 - Dinis, typed in crm.workflow's session 00:13:16 UTC (checked in its transcript): "... can you start somebody here who should be on a loop here that can wake up the other ones to make sure that all those actions are now being taken ... this UI here should kind of look like, an issues management system ... issues FS".
