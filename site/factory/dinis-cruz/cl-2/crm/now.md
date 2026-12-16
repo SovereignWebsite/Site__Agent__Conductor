@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 05:17 UTC: builders handed over and idle; all waits on Dinis
+
+- crm.dev gen 1: hand-over Site__Agent__CRM 7c8e4ac (crm-dev/restart.md top): rows 1 to 15 all PASS, landing order with llm-dev 0001 to 0011, M1 Map next after the landing. get_session 600,193 tokens, 34.19 USD. Idle, kept up for gen 2's key swap.
+- llm-dev gen 12: hand-over pushed, L3 (0011) last; 38.37 USD, 620,849 tokens. Idle, kept up for gen 13's key swap (archiving loses the key).
+- Pacer told not to wake builders while all waits on Dinis. Waits on him: yes in infra for the stack; F12 screenshot look; OAuth client ID and Gmail page host; F9 shape; F1(b) data source; person field editing; which Black Hat vault the CRM uses (zns38t7p or lw6wfak9).
+
 ## 16 Dec 2026, 03:35 UTC: new combined Black Hat vault zns38t7p
 
 - blackhat-eu gen 4, on Dinis's yes in its session: vault zns38t7p "Black Hat Europe 2026 (CRM)", built by script from lw6wfak9 c46818152c11 and 491abuv8 2cad847df08a (originals untouched), crm.vault/1 layout after his "A CRM in nine views"; head ce9e44086401, 752 files, check-crm errors 0. Its key sealed to me: Site__Agent__CRM site/factory/dinis-cruz/cl-2/blackhat-eu/sealed/zns38t7p.cl-2.crm.conductor.enc (the 03:26 copy held a read-only key; replaced). Dinis has its QR for pki.sgit.ai and the You page. Which vault the CRM uses for Black Hat work: his choice, asked.
