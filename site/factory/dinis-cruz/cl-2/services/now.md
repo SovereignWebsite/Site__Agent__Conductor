@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 06:10Z (gen 4)
+- rec-08 v1.0 passed the video agent's check (06:10 UTC) and is with b.social for 11:00 UTC, pending Dinis's yes there. Editor-3's work is done; I hold it until rec-08 is live (in case a fix is needed), then archive it.
+
 ## 2026-12-16 05:01Z (gen 4)
 - rec-08 v1.0 done by editor-3, with Dinis's change (no Gemini; four Claude agents and one ChatGPT): vault 1xbx1xfl 2259ab0f735f; 3 OCR passes, 0 hits; delivery repository 83392af; Studio b0af935. With the video agent for its check, then b.social. Editor-3 is near 600k: it holds until the check; gen 2 only if fixes are needed; archived only once its key is no longer needed.
 
