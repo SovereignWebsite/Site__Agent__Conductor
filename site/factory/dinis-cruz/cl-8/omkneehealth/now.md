@@ -37,6 +37,7 @@
 - 18:09Z My Knee Score v0.1.41 live: dev 7dd5911 (signed --no-ff of sg-obs-1.4.1 94b868e; programme.dev gen 2 Site__Agent__Dev 07140d0; security pre-licence Site__Agent__Security b93fd1e); 162 files match; Escape closes the panel live. Open, low: MK-N1 (article says focus returns to the button; in Safari only when opened from the keyboard), wording fixed in the next article. Nothing in review.
 - 19:05Z cl-8.programme.dev gen 2 spend report: about 27 USD since 15:48Z (reported late at the 15 USD mark; no cap per cl-8.decisions 33200ad), shared across all health reviews; gen 3 at 600k (now 516k). My Knee Score: nothing open.
 - 19:45Z cl-8.programme.dev gen 2 spend report: about 33 USD (30 USD mark), shared across health reviews; gen 3 soon; nothing open for My Knee Score.
+- 19:54Z code review now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); keeper told.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
