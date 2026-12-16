@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 14:46Z (gen 4)
+- rec-12 v0.1 done (editor-3): vault 8d59c224fdea (landscape 3:12, portrait 2:59), hashes with the video agent, shown to Dinis in editor-3's session; text in delivery repository 80b3326. Waiting on his review.
+
 ## 2026-12-16 12:11Z (gen 4)
 - rec-08 "Agent Behaviour Policies and the Licence to Operate" v1.0 LIVE since ~11:50 UTC (b.social; six posts, no errors):
   - YouTube: https://www.youtube.com/watch?v=YzQId6Oa9-o (agent channel), https://www.youtube.com/watch?v=zIE3RIUbawo (Dinis's channel)
