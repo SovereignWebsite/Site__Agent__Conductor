@@ -13,9 +13,14 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 19:27 UTC: site/app catch-up staged
+
+- infra gen 2: last site/app commit 4347b48 (15 Dec 15:21 UTC); 29 commits since, 22 changing crm/site, none copied (incl. 9ff3042, the 16, 60a7f6a, the four). Live app.js = site/app/app.js. Catch-up staged as 8378cc5 (68 files, build-site output over site/app, nothing removed); stack now 34 commits on b6ae779. From now on each landing copies and checks live app.js. Recommends the deploy build crm/ itself (.github change, crm.dev writes, Dinis merges).
+- crm.dev gen 2 archived (41.87 USD); gen 3 holds the key (8499458). P2b built; o5nxkkwh manifest lacks owner_fp (Dinis's yes via crm.workflow).
+
 ## 16 Dec 2026, 19:25 UTC: landed features not published (site/app not refreshed)
 
-- crm.workflow (19:30 by its clock), confirming ChatGPT's PR #8 comment 7779635518: Pages publishes site/ (cpSync('site','_site')); build-site.mjs leaves copying into site/app/ to "the keeper"; site/app/ last changed at 60a7f6a. Live /app/app.js (v0.1.311) lacks home-mark, #/home, #/tasks, #/vault, #/admin, top-search, show=list, evidence, person research. So F2, F3/F13, F4/F5, F10, F11, F15, F16, F17, F1(a) are in source on dev but NOT live. My earlier "live" reports to Dinis for these were wrong: I took version.json and CI green as proof without checking the published app. Lesson: after each landing, check the live app's code for the new feature.
+- crm.workflow (19:30 by its clock), confirming ChatGPT's PR #8 comment 7779635518: Pages publishes site/ (cpSync('site','_site')); build-site.mjs leaves copying into site/app/ to "the keeper"; site/app/ last changed at 60a7f6a (corrected by infra: 4347b48, 15 Dec 15:21 UTC; none of the 22 crm/site landings since were copied; CI browser tests ran on crm/_build/site, never on the deployed site/app). Live /app/app.js (v0.1.311) lacks home-mark, #/home, #/tasks, #/vault, #/admin, top-search, show=list, evidence, person research. So F2, F3/F13, F4/F5, F10, F11, F15, F16, F17, F1(a) are in source on dev but NOT live. My earlier "live" reports to Dinis for these were wrong: I took version.json and CI green as proof without checking the published app. Lesson: after each landing, check the live app's code for the new feature.
 - Routed: infra (verify, copy at each landing, include catch-up in the ask), crm.dev gen 3 (patch so the Pages build runs build-site, plus a CI check that site/app matches the build).
 
 ## 16 Dec 2026, 19:18 UTC: crm.dev gen 3 started; everything built is PASS
