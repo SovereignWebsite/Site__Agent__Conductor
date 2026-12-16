@@ -21,6 +21,8 @@
 - 02:32Z metrics reported (Site__Health__Metrics 2ae0f4d, renamed, 73 tests, no PRs, nothing ready; waits on cover, Safari check, cg-1 roll-out). All eleven keepers have now reported to me.
 - 02:46Z Dinis here (event 6afa560c-f7ed-4048-9cd9-34e026942254), verbatim: "yes, use programme.dev and security as reviewers for all health sites". 02:47Z passed to all eleven keepers, cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua) and cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM); keepers send ready branches themselves, one at a time per site, land after both pass and tell me the commit. Still held: sg-obs branches, Wellness check-up (sign-in test), template, anything touching a score. Told cl-8.maestro.
 - 02:50Z Simulation keeper sent review/h3-v0.2b 2d6751f for review, but v0.2b is already on dev and live as 6db7762 (02:22Z, cl-1 reviews). Corrected: request withdrawn from both reviewers; v0.2c to be rebased on dev 8dc4716 and sent alone. Elbow and template: cover recorded, nothing to send.
+- 02:48Z reviewers ready: cl-8.programme.dev (scope Site__Agent__Dev a4bd9f2; no cap holds reviews; ~7 USD on the review lane since 02:13Z; reports every 15 USD) and cl-8.security (Site__Agent__Security eaff1c7; Semgrep 1.189.0, cl-1 baselines in Site__Platform__Semgrep; pre-licence attestations; cl-1.security.semgrep's notes still missing, not blocking).
+- 02:48Z in review: Hub family-2a-hub 9dca988..ab56232; Skeleton cast-walk 4cbf751..fc20534; Simulation v0.2c (rebasing). Nothing to send: supplements, shoulder, elbow, template. Awaited: Ankle, Platform.
 
 ## Open
 1. Ask Dinis: close Skeleton PR #11 with a pointer?
