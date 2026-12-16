@@ -106,6 +106,7 @@
 - 19:54Z All nine two-level-nav ranges passed code review (Site__Agent__Dev 2a2b122, 70dc252, 8e904eb); now to security. Hub wellness-cutover-family 924e835..60eaf7b passed with CF-1 (lands only at the Wellness cut-over); new hashes family.json c464d249..., health-family.css cacf305f... held from keepers until the hub confirms landing. Hub #3 ported without video (not pushed: check.sh needs the files) pending Dinis. programme.dev gen 2 at 611k, gen 3 asked of cl-8.maestro.
 - 19:55Z cl-8.programme.dev gen 3 running (session_015gaHdargXrjD9amgzZ3nkr); gen 2 goes ⚫ after vouching its key. All keepers told to route new ranges to gen 3. Elbow 70e6d69, Platform a06c623, Skeleton ba77c34 final (fcfae0c).
 - 20:19Z Simulation two-level-nav LANDED aacce23 (live v0.1.21, PR #5 closed with pointer; nothing open). Hub no-tracking-words-2 LANDED 0d8fee6 (live: "No cookies, no advertising"). Hub cut-over branch attested (Site__Agent__Security f83aef7), HELD for the Wellness cut-over. Wellness nav-3 at security; told to prepare check-up-3 now (reviewed, waiting) but not land before my go. Reviewer gen 3 key Site__Agent__Dev 35c7244.
+- 20:21Z Two-level nav LANDED: Platform 98762e1 (#3 closed; pn-r1 follow-up at security), Ankle 4ed2882 (#4 closed; no open PRs), Metrics 01efdd1 (live v0.1.27; #3 closed; MN-R1 not reproduced, asked gen 3). Now on: hub, Simulation, Platform, Ankle, Metrics. Still to land: Supplements, Skeleton, Elbow, Shoulder, Wellness.
 
 ## Open
 1. (done) ChatGPT PR closes.
