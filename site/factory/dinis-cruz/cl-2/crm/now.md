@@ -13,7 +13,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
-## 16 Dec 2026, 00:09 UTC: feedback vault public by Dinis's decision; bridge has push
+## 16 Dec 2026, 00:08 UTC: feedback vault public by Dinis's decision; bridge has push
 
 - Dinis, in crm.workflow's session ~00:11 by its clock, verbatim: "yes, this is a public vault, which it's fine because nothing is confidential. It's just the work that we've been doing ... we're using this instead of GitHub issues because we're using it to develop the CRM." So o5nxkkwh may be shared with the ChatGPT team; contacts stay only in lw6wfak9. Bridge told. Also "ok, keep going with the Kanban board" (F16, to llm-dev gen 12).
 - Dinis, in the bridge's session ~00:06: "You need to attach with push access": cl-2.crm.chatgpt attached Site__Tool__CRM; posted a public status note (CRM-ChatGPT f4d70e4). infra staged batches 2 to 4 (13 commits, 573/573) for one yes.
