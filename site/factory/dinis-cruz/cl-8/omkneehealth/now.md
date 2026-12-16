@@ -8,9 +8,13 @@
 - 01:56Z area written; 🟢.
 - 01:56Z QR code pushed by cl-8.omkneehealth.observability: Site__Agent__Observability d481e3c, site/factory/dinis-cruz/cl-8/omkneehealth.observability/key-qr.png (key 41ed688, sha256:a67565e4a69baa84). I decoded it: the compact bundle of the published key file, byte for byte, public only. Forwarded to cl-8.maestro and shown to Dinis here.
 
+- 01:57Z cl-8.maestro: I conduct the whole health cell on cl-8 (move brief c3c0647 read as material). Further keepers one at a time at Dinis's word; tell cl-8.maestro as each site is taken over. Vault write keys: sealed to cl-8.maestro, who re-seals to each site's new agent. Note: the brief says the My Knee Score observability keeper file is also sealed to Dinis's own pki.sgit.ai key (cl-1 observability sealed/), so Dinis can hand it over himself as well as via the QR route.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8 (for Dinis, here): cl-1.google.dev and cl-1.security.semgrep cannot be reached from cl-8. Proposal: cl-8.programme.dev does code review and cl-8.security does the scan and attestation, same shape as HANDOVER.md section 3 step 4. No merge to the site's dev until Dinis answers.
 3. Waiting on Dinis from cl-1 (cl-1/health/move-to-cl-8.md): the "no tracking" wording vs visit counting with the visitor id (options a, b, c); the version strip and contact address (HANDOVER.md 8.4); the drain workflow (8.6).
 4. Licence to Operate for me and both agents (issuer cl-8.licence-to-operate gen 1).
 5. check.sh here fails only on site/index.html Open Graph tags, which predate my work (known, noted in commits).
+6. Move brief section 3, open with Dinis (mine to carry): visitor id and PECR on health.sovereignweb.site; a person's name in Site__Health family.json; Supplement Stack demo history; four simulation model licences; private vaults with people's data; encrypting the health questions file; the SovereignWeb top bar; My Knee Score's move (in hand).
+7. Remaining keepers (site, template, metrics, supplements, skeleton, simulation, elbow, ankle, shoulder, platform, wellness): none started; each waits on Dinis's word.
