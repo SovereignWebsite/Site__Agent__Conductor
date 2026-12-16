@@ -31,6 +31,7 @@
 - 02:56Z Platform LANDED: Site__Health__Platform dev 0ddf686 (signed --no-ff of pr1-studio 036464f, cg-1 PR #1 port credited; cl-8.programme.dev pass; cl-8.security attestation 4355741, pre-licence); live verified (35 files). PL-R1 follow-up cb4d6b9 to both reviewers. PR #1 (2b2299d) ready to close with a pointer to 0ddf686, on Dinis's word. Wellness privacy sentence fixed 14d0644, back with reviewers; wording passed to the hub.
 - 02:57Z Hub: privacy sentence also untrue on live /privacy/ (stores health.timeline.v1 and sg.obs.vid; others only if changed); fix on cl-8.health.site/privacy-no-signin 54b8a22, queued after family-2a-hub. HB-R1 fixed before landing (efef8e4, test and docs; health-family.css unchanged).
 - 03:00Z Skeleton LANDED: Site__Health__Skeleton dev 01599df (signed squash of cast-walk fc20534, port of cg-1 PR #13; programme.dev pass; cl-8.security fb282ee, pre-licence); live checked. Keeper commented on PR #13 (under Dinis's account): told no more PR comments or closes without his word. Next: cast-followups (SK-R1 to R5, model loads on view and pauses off-screen, walk.mjs gap).
+- 03:05Z Platform 🔴: PL-R1 merged as a92544f (both passes; security 39dc094) but Signers and Pages failed: cb4d6b9 was based on 036464f, before the keeper's key was on dev, so the signer check (keys as of the parent) refuses it; every later deploy blocked while it is in range. Live unharmed (0ddf686). 03:06Z asked cl-8.maestro to route to infra: add {repo Site__Health__Platform, commit cb4d6b954379bc71429354cc12c7b0af39da575e} to SovereignWebsite__IaC org/signer-overrides.json. Keeper pushes nothing to Platform dev until cleared; no force-push. All keepers told: rebase review branches onto current dev (with their key) before review.
 
 ## Open
 1. Ask Dinis: close Platform PR #1 (landed 0ddf686), Skeleton PR #13 (landed 01599df) and #11 with pointers? Visitor id (sg.obs.vid live on the hub) and PECR. Skeleton home page weight: being lightened in cast-followups (no look change).
@@ -39,4 +40,5 @@
 4. Held for the tracking decision: every sg-obs branch (Elbow, Platform, Ankle, Wellness, Shoulder, Skeleton, Simulation).
 5. Move brief section 3, mine to carry with Dinis: visitor id and PECR; a person's name in Site__Health family.json and branch hub-a3; Supplement Stack demo history; four simulation licences; private vaults with people's data; encrypting the health questions file; the SovereignWeb top bar. Also: Wellness sign-in test; OmKneeHealth sponsorship on Wellness; Platform prices; Metrics Safari check; Template resume or stay paused.
 6. Licence to Operate for me and the keepers (issuer cl-8.licence-to-operate gen 1).
-7. Report to cl-8.maestro: key, keepers taken over, each site when fully moved.
+7. Platform deploy blocked: signer override for cb4d6b9 from infra (via cl-8.maestro).
+8. Report to cl-8.maestro: key, keepers taken over, each site when fully moved.
