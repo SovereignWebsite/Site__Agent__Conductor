@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 18:58Z (gen 4)
+- rec-14 needs the Suno song files (c8498fff…: mp3, lyrics alignment, audio analysis), which our connectors cannot see (another account). Routed through b.maestro, which put the ask to cl-8.maestro (Site__Agent__Maestro outbox 2026-12-16__to-cl-8-maestro__suno-files-for-rec-14.md). Target: vault 1xbx1xfl recordings/rec-14-os-baleeiros-do-pico/audio/. Any credits are quoted to Dinis first.
+
 ## 2026-12-16 18:55Z (gen 4)
 - Editor-4 gen 2 key checked by clone: Studio a488273 and F-0041 a79de86, each the key file and gen 1's retired file only, identical key files, good signatures (signing sha256:4c6ec79576a2e1fe). Asked the video agent to seal 1xbx1xfl to it. Gen 1 archived 18:55 UTC (56.10 USD, 548323 tokens).
 
