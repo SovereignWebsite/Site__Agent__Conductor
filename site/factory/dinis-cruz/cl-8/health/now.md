@@ -84,6 +84,7 @@
 - 18:28Z Hub bar-focus LANDED and live: Site__Health dev 7c73a03 (security 6c04a82); health-family.css 74939987f5257e38... (white 2px focus ring on bar links). All nine keepers told to copy site/family/ from 7c73a03 in one small branch. Hub next: abp-counting, sg-obs-141.
 - 18:31Z code review (gen 2): FR-1 fixed and passed on every port; bar-focus family files passed on all ten sites; abp line passed on hub, Skeleton, Shoulder, Elbow. Hub's HA-R1/R2 ("no tracking" wording) fix on no-tracking-words ac137df. All now in cl-8.security's queue. Gen 2 near its first 15 USD.
 - 18:40Z Dinis asked: vault ids needed; his debug-mode and feedback-drawer request; a user PKI; a Google/Gmail agent. Answered from records: counting vaults per site (cl-1 handover-health.md: hub r68sim9z/jdlzpmn7, wellness mhtfzv6w/2h5yucd2, elbow ipg03cri/7jb7o1k2, shoulder ygcoo8ok/2mrgx77y, platform opsodmk8/r801mvmf, ankle 5hksrlzp/xqe96rin, skeleton p5qclnmi/ha81n49o) plus asset write keys (pnukntt7, 59m5aufj, lf7vly2x, aba3brld). Debug mode exists only on My Knee Score (cl-1, 06b150a, /admin/requests.html); no family record of the debug or feedback drawer request, nor of a user PKI. Google agent on cl-8: cl-8.conductor.gmail (session_015gaHdbGdwiXy4d87etVY13). Hub History error from his screenshot sent to the hub keeper.
+- 18:45Z Ankle family-ec035ce LANDED 004e308. Shoulder counting LANDED 92d6c37 (v1.4.1, abp line; live v0.1.10; vault ygcoo8ok undrained). Counting live: hub, Skeleton, Shoulder.
 
 ## Open
 1. (done) ChatGPT PR closes.
