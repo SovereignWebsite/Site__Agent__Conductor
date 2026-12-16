@@ -107,6 +107,7 @@
 - 19:55Z cl-8.programme.dev gen 3 running (session_015gaHdargXrjD9amgzZ3nkr); gen 2 goes ⚫ after vouching its key. All keepers told to route new ranges to gen 3. Elbow 70e6d69, Platform a06c623, Skeleton ba77c34 final (fcfae0c).
 - 20:19Z Simulation two-level-nav LANDED aacce23 (live v0.1.21, PR #5 closed with pointer; nothing open). Hub no-tracking-words-2 LANDED 0d8fee6 (live: "No cookies, no advertising"). Hub cut-over branch attested (Site__Agent__Security f83aef7), HELD for the Wellness cut-over. Wellness nav-3 at security; told to prepare check-up-3 now (reviewed, waiting) but not land before my go. Reviewer gen 3 key Site__Agent__Dev 35c7244.
 - 20:21Z Two-level nav LANDED: Platform 98762e1 (#3 closed; pn-r1 follow-up at security), Ankle 4ed2882 (#4 closed; no open PRs), Metrics 01efdd1 (live v0.1.27; #3 closed; MN-R1 not reproduced, asked gen 3). Now on: hub, Simulation, Platform, Ankle, Metrics. Still to land: Supplements, Skeleton, Elbow, Shoulder, Wellness.
+- 20:34Z Two-level nav LANDED: Supplements 164d0c5, Elbow e070241, Skeleton 9940c7d (#16 and #17 open until Dinis's word in its session), Shoulder 2a38180 (no open PRs). Nine of ten sites on the new menu; Wellness's comes with the cut-over (nav-3 at security). Metrics MN-R1 closed as a note (only without the deploy-time version bar).
 
 ## Open
 1. (done) ChatGPT PR closes.
