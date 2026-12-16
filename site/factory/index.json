@@ -315,6 +315,12 @@
           "account": "cl-8",
           "project": "Knee VR cell",
           "path": "/factory/dinis-cruz/cl-8/knee-vr/agent.json"
+        },
+        {
+          "agent": "cl-8.omkneehealth.conductor@dinis",
+          "account": "cl-8",
+          "project": "OmKneeHealth projects (My Knee Score)",
+          "path": "/factory/dinis-cruz/cl-8/omkneehealth/agent.json"
         }
       ]
     }
