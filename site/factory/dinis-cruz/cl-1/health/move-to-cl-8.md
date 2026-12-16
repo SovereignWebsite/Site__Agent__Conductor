@@ -40,3 +40,34 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Vault: health-skeleton-assets (pnukntt7), large site files, design studies, shared parts (humerus/right/v1/); read key in Site__Health__Skeleton docs/vault.md; write key held by cl-1.health.skeleton, cl-1.maestro and the conductor (sealed copies in sealed/).
 - Cast: /cast/cast.json (cast/1 v1, seven characters); released ankle 0.1.0; drafts skeleton, elbow; planned digital-me, spine, shoulder, knee; parts humerus-right v1; character.mjs specified in docs/cast.md, not built.
 - Open: visit counting waits on Dinis (CLAUDE.md "no tracking"); Skeleton character and rig not started; atlas GLBs in git under 2 MB until a vault-to-build step. ChatGPT PRs open: #11 (to close with pointer), #13 "Walk from Digital Me through the skeleton to the left ankle" (not reviewed, stopped by the pause).
+
+### cl-1.health.wellness@dinis gen 1 (session_018yvwtQj4uriFNBwXnkberX)
+- Repositories: Site__Health__Wellness dev 5b338ad; home Site__Agent__Health dev 9d86ee1 (health.wellness/); cell AgileCell__Service__Health db04f66 (key only).
+- Live: https://wellness.health.sovereignweb.site/ (step 1: family bar, DM Sans, family CSP; home points to Health's check-up). No sign-in and no counting live.
+- Vaults: none. Google client: health-hub (shared with Health; wellness origin added by Dinis ~23:30Z 15 Dec).
+- Open: review/check-up e9381ca (steps 2 and 3, check-up from Site__Health 4430a7c; gen 8 cb27676 and Semgrep passed; landing turns Google sign-in on, so only on the conductor's go after Dinis runs docs/test-signin.md); review/sg-obs a869cf4 (gen 8 0314de4; Semgrep pending on e9381ca..a869cf4; config df8d134, counting vault mhtfzv6w owned by cl-1.observability). Step 4 is cl-1.health.site's.
+- Waiting on Dinis: the sign-in test; OmKneeHealth sponsorship; WL-1 (drop the health origin) at hub stage B.
+- ChatGPT PRs: none open (#1 landed 4fbd2d5, closed).
+
+### cl-1.health.platform@dinis gen 1 (session_018yvwtPPSgYTJyhMKWrvKSx)
+- Repositories: Site__Health__Platform dev 072870b; home Site__Agent__Health dev ecd2a77 (health.platform/).
+- Live: https://platform.health.sovereignweb.site/ (MVP; "template powered by Risk Mandate and Sovereign Website"; My Knee Score as first example).
+- Vaults: none (counting reports would go to cl-1.observability's opsodmk8).
+- Open: cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1; gen 8 2f67a5a) and cl-1-health-platform/sg-obs ab67a81 (gen 8 pass); both wait on Semgrep (072870b..036464f, 036464f..ab67a81).
+- Waiting on Dinis: prices and commercial terms.
+- ChatGPT PRs: #1 (2b2299d) open; close with a pointer once 036464f lands.
+
+### cl-1.health.elbow@dinis gen 1 (session_018yvwtPdQZtsJ5GquaFuHzF)
+- Repositories: Site__Health__Elbow dev 20213d6; home Site__Agent__Health dev 4c24215 (health.elbow/).
+- Live: https://elbow.health.sovereignweb.site/ and /viewer/ (v0.2 plus ChatGPT PR #1; family files from 3b60e77).
+- Vault: health-elbow-assets (59m5aufj, dev.send.sgraph.ai): Elbow model assets and the shared humerus/right/v1 source (BodyParts3D). Read key in Site__Health__Elbow docs/vault.md. Write key sealed to cl-1.health.elbow (sealed/, bbbd1e1); original held by the conductor; a cl-8 keeper needs it resealed.
+- Open: review/obs f2ea166 (sg-obs v1.4.0; gen 8 pass; no Semgrep). v0.3 plan for ChatGPT in plan.md waits on Simulation v0.2c. Elbow as a cast character later.
+- ChatGPT PRs: none open (#1 landed, closed).
+
+### cl-1.health.ankle@dinis gen 1 (session_018yvwtMSJ2QcALRZwheCWGJ)
+- Repositories: Site__Health__Ankle dev 6ceac4b; home Site__Agent__Health dev 2a86b78 (health.ankle/); cell key 871a339.
+- Live: https://ankle.health.sovereignweb.site (family bar, strict CSP, viewer from ChatGPT PR #1); the Ankle character 0.1.0 at https://skeleton.health.sovereignweb.site/cast/characters/ankle/0.1.0/ (Skeleton 0daf431).
+- Vault: health-ankle-assets (lf7vly2x): 30 BodyParts3D OBJs, LICENCES.json, characters/ankle/0.1.0/ (vault commit 375e29c36510). Read key in Site__Health__Ankle docs/vault.md. Write key sealed to cl-1.health.ankle (sealed/, bbbd1e1); original held by the conductor.
+- Open: review/family-3b60e77 81629d7 (needs Semgrep on 6ceac4b..81629d7); review/ak5 ad6f506 (needs Semgrep); review/sg-obs 7a89985 (not wired).
+- Waiting on Dinis: the tracking policy (a, b, c). Waiting on others: character.mjs (ChatGPT); character 0.2.0 node names.
+- ChatGPT PRs: none open (#1 landed 3e8b58b, closed).
