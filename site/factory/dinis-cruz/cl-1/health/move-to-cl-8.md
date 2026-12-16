@@ -53,7 +53,7 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Repositories: Site__Health__Platform dev 072870b; home Site__Agent__Health dev ecd2a77 (health.platform/).
 - Live: https://platform.health.sovereignweb.site/ (MVP; "template powered by Risk Mandate and Sovereign Website"; My Knee Score as first example).
 - Vaults: none (counting reports would go to cl-1.observability's opsodmk8).
-- Open: cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1): READY TO LAND (gen 8 2f67a5a; Semgrep 074b388 on 072870b..036464f); held by the pause; landing deploys the live site. cl-1-health-platform/sg-obs ab67a81 (gen 8 pass; Semgrep rescan running).
+- Open: cl-1-health-platform/pr1-studio 036464f (port of ChatGPT PR #1): READY TO LAND (gen 8 2f67a5a; Semgrep 074b388 on 072870b..036464f); held by the pause; landing deploys the live site. cl-1-health-platform/sg-obs ab67a81: READY TO LAND after it (gen 8 pass; Semgrep 036464f..ab67a81 attested ~02:22Z); fast-forward dev to ab67a81.
 - Waiting on Dinis: prices and commercial terms.
 - ChatGPT PRs: #1 (2b2299d) open; close with a pointer once 036464f lands.
 
@@ -101,8 +101,8 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 
 ## Summary at close (02:15Z)
 - All eleven members paused, unpushed_work false. Nothing for cl-8 is landed beyond what is listed.
-- Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f (then close Platform #1).
-- Needs Semgrep only: Wellness sg-obs a869cf4; Platform sg-obs ab67a81; Elbow review/obs f2ea166; Shoulder review/obs 6ed3c77; Simulation review/h3-v0.2b 2d6751f. Needs both: Simulation review/h3-v0.2c 55522f1.
+- Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f then sg-obs ab67a81 (then close Platform #1).
+- Needs Semgrep only: Wellness sg-obs a869cf4; Elbow review/obs f2ea166; Shoulder review/obs 6ed3c77; Simulation review/h3-v0.2b 2d6751f. Needs both: Simulation review/h3-v0.2c 55522f1.
 - Needs Dinis first: Wellness review/check-up e9381ca (sign-in test).
 - ChatGPT PRs open: Site__Health #1, Skeleton #11 and #13 (#13 unreviewed), Platform #1.
 - Vault write keys: held by the conductor (originals) and sealed in sealed/ to cl-1 keepers; all need resealing to cl-8 keys on instruction.
