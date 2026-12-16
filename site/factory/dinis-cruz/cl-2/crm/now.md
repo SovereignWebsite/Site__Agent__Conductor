@@ -13,7 +13,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
-## 16 Dec 2026, 01:28 UTC: cl-2.crm.dev started; llm-dev narrowed to the LLM part
+## 16 Dec 2026, 01:26 UTC: cl-2.crm.dev started; llm-dev narrowed to the LLM part
 
 - Dinis in b.maestro's session 01:24 UTC (relayed verbatim by b.maestro): "btw the cl-2.crm.llm-dev should only be focused on the llm part of the CRM / don't we just have an cl-2.crm.dev, that is working on the code changes asked to the workflow agent (who is supposed to be delegating those tasks to the other agents)".
 - Started cl-2.crm.dev gen 1: session_01Kw9UwDUn5kT5hBmpXxDN6o, home Site__Agent__CRM (crm-dev/), prompt start-prompts/cl-2.crm.dev.md (e597b20). Takes F15, F17, F17a, F1(a), F8, F12, PR #6 Admin findings, F9 and F1(b) plans. llm-dev gen 12 finishes the S2 Today fix (2e836f0) review, writes its hand-over, then does the LLM part only. crm.workflow now delegates code asks; pacer and infra told; sessions.json row asked of b.maestro.
