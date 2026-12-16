@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 17:11 UTC: zns38t7p is the Black Hat vault; vault-add bug
+
+- Dinis, typed in this session: "point the CRM at zns38t7p for the Black Hat work". Told blackhat-eu (seal to crm.workflow and crm.dev; new writes to zns38t7p) and crm.workflow.
+- Dinis, same message, with two screenshots of v0.1.311: "I was able to add the vault via the vault key, but the data doesn't seem to be loaded and the vault is not added to the list of vaults". Screens: title switches to zns38t7p, "2 things to tidy", but Today shows the same 35 overdue rows as lw6wfak9. To crm.dev gen 2 ahead of H1: stale data or copied leads, and kept-vault list not saved.
+- ChatGPT draft PRs #7 (newsroom guide, docs) and #8 (newsroom preview page, synthetic data): unsigned, riskmandate-agent; to crm.workflow and crm.security for review.
+
 ## 16 Dec 2026, 17:03 UTC: F9 yes; email send and receive is now top priority
 
 - Dinis, typed in this session, verbatim: "yes, land F9 once it passes". Passed to infra (row 17 with the 21 + row 16 T3).
