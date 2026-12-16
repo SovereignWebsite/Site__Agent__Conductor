@@ -13,6 +13,13 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 00:05 UTC: llm-dev gen 11 archived; C1 going; feedback vault to ChatGPT
+
+- llm-dev gen 11 archived by me after the swap check (96b06d1 verifies against its retired key, by clone) and gen 12's own check: closed 42.22 USD, 617,364 tokens (get_session at archive).
+- llm-dev gen 12: C1 vault cache plan approved (per-device non-extractable AES-GCM key in IndexedDB, cache bound to vault id and head commit, live head check first, not for confidential vaults or the demo), plus a "Read again from the vault" action; then F15, F16.
+- Dinis, in crm.workflow's session ~00:06: "I mean the actual ChatGPT one , who has this key" (QR key sha256:02166ba01e7aa892). crm.workflow sealed o5nxkkwh to it, 7 days, and warned him their vault is public by their own rule. The bridge keeps its copy.
+- Bridge schedule: b.maestro agreed it stays (Dinis's own words); the router dropped its bridge wakes. Batch 4 (F6, SF1; crm.security PASS) with infra. F6-1 low (key in browser history) passed to cl-1 by b.maestro.
+
 ## 16 Dec 2026, 00:02 UTC: llm-dev gen 12 started; F6 and SF1 built; F15, F16 added
 
 - llm-dev gen 11: F6 fc72813 ("Open in the vault app", key after '#', never sent to a server) and SF1 7ce86b0 (seal-for.mjs adds the sender's s1. line), Site__Agent__LLM ceab080, with crm.security. Handed over at ~560k.
