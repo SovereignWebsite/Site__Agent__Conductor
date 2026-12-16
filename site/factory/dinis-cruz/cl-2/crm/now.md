@@ -13,6 +13,13 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 17:27 UTC: everything staged is PASS; crm.security gen 6 started
+
+- crm.security gen 5 (ec21b7e): PASS, no open notes, on rows 1 to 18 and llm-dev 0001 to 0011 (incl. T3, F9, H1). Told infra: land the 21 + T3 + F9 on Dinis's yeses; H1 (row 18) needs his yes.
+- ChatGPT PR #8 (newsroom preview): code sound; not ready: unsigned, no OG tags, names not marked synthetic, binaries. crm.workflow reviewed #7 and #8.
+- zns38t7p's leads and decisions are byte copies of lw6wfak9's (blackhat-eu), so the same overdue rows are expected; the vault-list bug stands. blackhat-eu's seal of zns38t7p to crm.workflow and crm.dev refused by its permission check; asking Dinis there.
+- crm.security gen 5 at ~778k: started gen 6, session_01Kw9UwFLbGbx5PCVFhSAKaU, prompt start-prompts/cl-2.crm.security.gen6.md (9e69216); key swap through gen 5.
+
 ## 16 Dec 2026, 17:11 UTC: zns38t7p is the Black Hat vault; vault-add bug
 
 - Dinis, typed in this session: "point the CRM at zns38t7p for the Black Hat work". Told blackhat-eu (seal to crm.workflow and crm.dev; new writes to zns38t7p) and crm.workflow.
