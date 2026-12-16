@@ -23,6 +23,8 @@
 - 02:50Z Simulation keeper sent review/h3-v0.2b 2d6751f for review, but v0.2b is already on dev and live as 6db7762 (02:22Z, cl-1 reviews). Corrected: request withdrawn from both reviewers; v0.2c to be rebased on dev 8dc4716 and sent alone. Elbow and template: cover recorded, nothing to send.
 - 02:48Z reviewers ready: cl-8.programme.dev (scope Site__Agent__Dev a4bd9f2; no cap holds reviews; ~7 USD on the review lane since 02:13Z; reports every 15 USD) and cl-8.security (Site__Agent__Security eaff1c7; Semgrep 1.189.0, cl-1 baselines in Site__Platform__Semgrep; pre-licence attestations; cl-1.security.semgrep's notes still missing, not blocking).
 - 02:48Z in review: Hub family-2a-hub 9dca988..ab56232; Skeleton cast-walk 4cbf751..fc20534; Simulation v0.2c (rebasing). Nothing to send: supplements, shoulder, elbow, template. Awaited: Ankle, Platform.
+- 02:49Z in review also: Platform pr1-studio 072870b..036464f; Wellness check-up 5b338ad..e9381ca (lands only after Dinis's sign-in test); Simulation v0.2c rebased 8dc4716..11f2612 (same change as 55522f1). Metrics: nothing ready.
+- 02:51Z cl-8.security: cl-8.licence-to-operate reads Dinis's 02:46Z cover (my session) as evidence, not a confirmed lane (12 Dec R1 rule: own session or cl-8.maestro's); unsigned findings until cl-8.maestro confirms. Keepers told: land nothing without the signed attestation. Asked cl-8.maestro to record R1 or have Dinis repeat it in its session.
 
 ## Open
 1. Ask Dinis: close Skeleton PR #11 with a pointer?
