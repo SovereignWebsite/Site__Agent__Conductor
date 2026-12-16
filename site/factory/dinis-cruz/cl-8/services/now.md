@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:44Z: F-0039 9:16 rough cut 2
+- Visualisation gen 3, Site__Factory 62204f1: med-ed reviewer's on-screen note "3D atlas knee: markers show where to look" over the MRI shots in V1 and V1v (no narration change); 9:16 notes now on a dark backing with captions above; V1v, V2, V3v, V4 re-rendered as rough cut 2. No paid tools. Accepted as a picture change; further changes wait for the reviews and my word. Cost still unreadable (turn running); re-read scheduled.
+
 ## 2026-12-16 16:43Z: V4 cost not yet readable
 - get_session of visualisation gen 3 at 16:43Z: still 15.05 USD (it updates only when a turn ends); 358,776 context; task line "re-rendering V1v, V2, V3v, V4 in background after notes fix". Asked what notes and whether within the V4 go; told it to end its turn and report commit and cost; stop at 25.05 USD session total.
 
