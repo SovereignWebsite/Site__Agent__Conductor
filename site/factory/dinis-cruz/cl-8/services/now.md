@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 21:44Z: F-0038 release 3 (song 16); cap question to Dinis
+- Regions gen 1: song 16, A Lenda de D. Ramiro (Almourol, Ribatejo), live (delivery f7b2018); counsel and critic clear; songs 1 to 16 live. Regions 18.33 USD (21:43Z; a cold wake after a container restart cost about 4 USD). F-0038 about 34 to 35 USD of 50; cap reached in four to five more songs (about tomorrow afternoon). Song 17 (Povoa de Varzim, the siglas) for cl-8.suno's 01:37Z wake.
+- Told regions: two places per message to cl-8.suno, two songs per release, one counsel and one critic pass per release (halves wakes). Asked Dinis through cl-8.maestro: (a) stop at 50 for the week, (b) raise to 100, (c) one song a day. Stop at 50 stands until he answers.
+
 ## 2026-12-16 19:21Z: examples harvest 16 Dec
 - Examples gen 2, Site__Factory 6513d1f: level 1, 68 repositories, 1856 commits (1 withheld); level 2 subjects only (studio video rec-08 v1.0 passed check, rec-11 v0.1 clean, rec-12/13 and a Wardley map film briefed; an ankle health character 0.1.0); no new catalogue candidates; check.mjs ok (33 pages). F-0004 and F-0005 still with Dinis.
 
