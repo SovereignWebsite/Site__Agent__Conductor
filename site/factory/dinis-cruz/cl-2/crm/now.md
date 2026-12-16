@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 19:26 UTC: landed features not published (site/app not refreshed)
+
+- crm.workflow (19:30 by its clock), confirming ChatGPT's PR #8 comment 7779635518: Pages publishes site/ (cpSync('site','_site')); build-site.mjs leaves copying into site/app/ to "the keeper"; site/app/ last changed at 60a7f6a. Live /app/app.js (v0.1.311) lacks home-mark, #/home, #/tasks, #/vault, #/admin, top-search, show=list, evidence, person research. So F2, F3/F13, F4/F5, F10, F11, F15, F16, F17, F1(a) are in source on dev but NOT live. My earlier "live" reports to Dinis for these were wrong: I took version.json and CI green as proof without checking the published app. Lesson: after each landing, check the live app's code for the new feature.
+- Routed: infra (verify, copy at each landing, include catch-up in the ask), crm.dev gen 3 (patch so the Pages build runs build-site, plus a CI check that site/app matches the build).
+
 ## 16 Dec 2026, 19:18 UTC: crm.dev gen 3 started; everything built is PASS
 
 - crm.security gen 6: PASS on Gmail tool 0ac43e3 (drafts only), rows 20 to 25 and P1s (960050d, c94f4d1); P2 plan answered (47423cf). Open for Dinis: D-5, the Gmail tool's existing Inbox page can still reply and send; and gmail.modify now or wait for a G17 release with gmail.compose.
