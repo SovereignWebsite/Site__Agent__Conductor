@@ -33,6 +33,7 @@
 - 02:53Z cl-8.programme.dev spend report (15 USD mark): session 24.90 USD, about 17.30 since its health lane began at 02:13Z, shared between My Knee Score (one review, passed) and seven reviews for cl-8.health.conductor's sites; review sub-agents may add to it. Nothing open for My Knee Score.
 - 15:47Z cl-8.programme.dev spend report: session 45.58 USD (second 15 USD mark, shared across all health reviews); it hands over to its gen 2 at 580k context. Nothing open for My Knee Score.
 - 15:50Z code review is now cl-8.programme.dev gen 2 (session_015gaHddHUbfHu4KVvq89kfC); keeper told to send ranges there and update HANDOVER section 3 on its next branch.
+- 17:29Z approved keeper's proposal: sg-obs client v1.4.0 to v1.4.1 (panel only: Escape closes "What this page sent", focus returns; sending and config unchanged; v1.4.1 merged and passed in Site__Template__Observability f393b7a, Site__Agent__Dev 8ef6872, Site__Agent__Security 563b3d6), with HANDOVER 3, 4, 6 and a release article, through both reviewers.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
