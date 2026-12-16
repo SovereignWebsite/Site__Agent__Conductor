@@ -98,6 +98,7 @@
 - 19:18Z Shoulder family files LANDED 295d4fb (live v0.1.11, CSS 74939987); only Ankle and Elbow left. Hub no-tracking-words passed code review (Site__Agent__Dev 5c93c0b), rebuilt after two-level-nav. Naming question to Dinis: family name "Sovereign Health" (target design: "Sovereign Health Platform") or "Sovereignty Health" (seed pages, Wellness about)? Nothing changes until he answers.
 - 19:20Z Ankle LANDED family-bar-focus 1977e37 and visit counting d61be2f (live; one note per load to vault 5hksrlzp, undrained). Family files 74939987 on nine sites (Elbow left). Counting live: hub, Skeleton, Shoulder, Elbow, Ankle.
 - 19:21Z Elbow family files LANDED 5311664 (live v0.1.13). All ten sites now serve health-family.css 74939987. Elbow writes the v0.3 brief for cg-1 in docs/to-cg-1.md (agreed).
+- 19:28Z Platform visit counting LANDED 91f612c (sg-obs v1.4.1, /privacy/ new wording; vault opsodmk8 undrained). Counting live on six: hub, Skeleton, Shoulder, Elbow, Ankle, Platform (Wellness after check-up). Elbow v0.3 brief Note-EL-4 (a20e61f). Ankle padel port d61be2f..de0d43f with programme.dev.
 
 ## Open
 1. (done) ChatGPT PR closes.
