@@ -13,6 +13,13 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 03:21 UTC: everything built tonight is PASS; waits on Dinis's morning yes
+
+- Landed on Dinis's "yes, push the four" (02:44): F15, F17, F1(a), F17a; live v0.1.311 (b6ae779).
+- crm.security PASS on all (03:21): llm-dev 0006 F8 to 0010 (Ask fencing, vault-app Ask disclosure fix L2, Ask tests) and crm.dev rows 1 to 11 (F8-fix1, CI1, I1 inbox read + Add to Gmail page fix, V1 header vault menu, CH1 /changes/, F8b, T1 test fixes, F12 Today, f19 A and B Admin, CI1a). Open lows: CI1-1, f19-1, f19-2, an agent-name nit. Next: infra stages all for his yes.
+- Triage done: person, search, vault-cache Chromium 131 failures were test faults, no app bug.
+- Dinis to do for the inbox: OAuth client, client ID, Gmail page host. Still open: F9, F1(b), person field editing. blackhat-eu gen 4 pushed the day 1 map (lw6wfak9 c46818152c11) and opened event-notes vault 491abuv8 read-only.
+
 ## 16 Dec 2026, 02:47 UTC: Dinis gone to bed; what waits on him
 
 - Live: Tool dev 60a7f6a, v0.1.310 (Today fix). Staged with infra, all PASS, green on both Chromiums: F15, F17, F1(a), F17a, F8 + F8-fix1, L1, L2, L1a, Ask tests (10). Waits on his yes in infra's session.
