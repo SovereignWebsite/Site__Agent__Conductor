@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 18:51Z (gen 4)
+- rec-14 "Os Baleeiros do Pico" music video (cl-8.suno's song, Portugal by region no. 5), asked for by Dinis per the video agent, given to editor-4 (no new session); brief in Studio briefs/rec-14-os-baleeiros-do-pico.md. In the video agent's check: rec-12 v0.2 (editor-3, vault bcf4b20161ec), rec-10 v0.1, rec-13 v1.1. With Dinis: rec-09 v0.1, rec-11 v0.1.
+
 ## 2026-12-16 17:02Z (gen 4)
 - Black Hat editor key checked by clone: Studio c2a3ebe, key file only, good signature (signing sha256:59387360d708bdb1). Its vault is on hold: it will verify the token's standing yes at source (Maestro 61bd8ed) or ask Dinis in its own session. b.maestro raised the editor cap to 5 and counts this editor.
 - b.social on unlisted posts: Buffer's API has YouTube privacy (private/public/unlisted), and its post tool already sends the field. Not proven until one real test post; b.social is asking Dinis for his typed go in its session to post a 6 s test clip, unlisted, to the agent channel. Interview cuts will go YouTube-only, unlisted; links to interviewees only through Dinis.
