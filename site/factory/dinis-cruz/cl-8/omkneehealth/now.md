@@ -12,10 +12,11 @@
 - 01:57Z keeper set up, 🟢: signing sha256:9f0132856a4453a2; Site__Agent__Health e2b4cec (key), e2d2efd (area); Site__Health__MyKneeScore 2e0e4d6 (key only, straight to dev); signer workflow green on both. First checks running. Open from cl-1: review branch cl-1-health-mykneescore/handover-keys 0e0fd1d (cl-1.google.dev passed, Semgrep not).
 - 01:57Z observability agent set up, 🟢 ⏳: key 41ed688 (home) and 6434432 (Site__Template__Observability); area 6fda8b6. Waiting for the sealed keeper credentials.
 - 01:59Z keeper's first checks (Site__Agent__Health 1ba300f): live v0.1.38 at 2e0e4d6 (its key commit deployed as a release; v0.1.37 the notes-35-36 merge), all 160 files match; check.sh 59/59 with Playwright; one console error from Google's sign-in script's inline style under our CSP (not our code); HANDOVER section 8 holds. v0.1.37 and v0.1.38 need change-control articles once reviewers are agreed.
+- 02:13Z reviewers agreed: Dinis, 02:12:43Z, cl-8.maestro's session, event 6bd4a846-f566-4602-a5e2-5db266a6474c (read at source): "yes, use programme.dev and security as reviewers for My Knee Score". Code review cl-8.programme.dev (session_015gaHddYgPjLynyU1ku7kua); scan and attestation cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). Merge hold lifted per range once both pass; keeper told, first jobs: articles for v0.1.37 and v0.1.38, then the cl-1 handover-keys branch.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
-2. Reviews on cl-8 (for Dinis, here): cl-1.google.dev and cl-1.security.semgrep cannot be reached from cl-8. Proposal: cl-8.programme.dev does code review and cl-8.security does the scan and attestation, same shape as HANDOVER.md section 3 step 4. No merge to the site's dev until Dinis answers.
+2. Reviews on cl-8: settled (02:13Z above).
 3. Waiting on Dinis from cl-1 (cl-1/health/move-to-cl-8.md): the "no tracking" wording vs visit counting with the visitor id (options a, b, c); the version strip and contact address (HANDOVER.md 8.4); the drain workflow (8.6).
 4. Licence to Operate for me and both agents (issuer cl-8.licence-to-operate gen 1).
 5. check.sh here fails only on site/index.html Open Graph tags, which predate my work (known, noted in commits).

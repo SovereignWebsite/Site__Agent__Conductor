@@ -23,18 +23,8 @@
     "signing_fingerprint": "sha256:58fbdd73e2d540e5"
   },
   "setup": "setup.json",
-  "state": "Set up; both agents started; waiting on the observability QR code and on Dinis for how reviews work on cl-8",
+  "state": "Set up; both agents set up; reviewers agreed (02:12:43Z); waiting on the sealed observability credentials",
   "waiting_on": [
-    {
-      "who": "cl-8.omkneehealth.observability (session_015gaHddvVpTKRgLTahnXRWJ)",
-      "what": "QR code of its public key bundle, path to me and cl-8.maestro",
-      "since": "2026-12-16T01:53Z"
-    },
-    {
-      "who": "Dinis Cruz, in this session",
-      "what": "how reviews work for My Knee Score on cl-8 (proposal: cl-8.programme.dev code review, cl-8.security scan and attestation) before the first merge",
-      "since": "2026-12-16T01:56Z"
-    },
     {
       "who": "Dinis Cruz, carrying the QR to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo)",
       "what": "keeper credentials sealed to cl-8.omkneehealth.observability's key",
@@ -77,5 +67,5 @@
       }
     ]
   },
-  "updated": "2026-12-16T01:56Z"
+  "updated": "2026-12-16T02:14Z"
 }
