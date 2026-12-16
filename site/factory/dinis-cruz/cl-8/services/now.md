@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 16:01Z: accountant accepts the V4 quote
+- cl-8.accountant gen 3: V4 at 5 to 10 USD, stop at 10, accepted (cautious: four rough cuts cost about 12 USD; a cold wake at gen 3's size is about 2.8 USD). F-0039 then about 35 to 40 of 80: agreed. Dinis's 12 Dec cost words cover session cost on these projects, not paid third-party runs: narration and music stay gated. F-0038 regions reading agreed; its licence passes at 4e70035.
+
 ## 2026-12-16 16:01Z: F-0039 V4 go
 - cl-8.maestro relayed cl-8.knee-vr.conductor (session_015gaHdd9T9ThFFuX9HRqFe9): visualisation gen 3 waits on my word for V4. Basis: Dinis, typed in knee-vr.conductor's session 12 Dec 11:38:12Z (event d242a146, read at source by gen 5, entry 11:44Z 12 Dec): "... the V4 ... yes, version 4", with "Don't worry about the cost on these projects". Gen 5 had asked him to confirm here; no answer came; I take the yes read at source.
 - Go given to visualisation gen 3: V4 MRI walkthrough reel, 9:16, 45 to 60 s, from classroom/replay.html and guide.html (AgileCell__Education__Knee-VR bbfaf75 or later), rough cut, silent, draft captions. Fresh quote (accountant's condition): agent usage about 5 to 10 USD, stop-and-report at 10; F-0039 then about 35 to 40 of the 80 USD cap. No paid tools; narration and music stay gated. Told knee-vr conductor and the accountant (also F-0038's regions cost).
