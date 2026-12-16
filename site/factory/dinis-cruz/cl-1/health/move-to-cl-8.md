@@ -16,3 +16,27 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Live: https://health-check.template.sovereignweb.site/ (notice points to the hub).
 - Vaults: none. Key: site/keys/cl-1.health.template.json (signing sha256:c440b89850eb1940).
 - Hand-over: docs/HANDOVER.md and docs/keeper/cl-1.health.template/restart.md. Queue moved to Site__Health (Google call caching, Google twin, status dashboard, regrouping My data). For Dinis: encrypted browser copy (B19), sovereignweb.org ownership.
+
+### cl-1.health.site@dinis gen 1 (session_018yvwtLcShUd1RyeR1Ch5ut): the hub
+- Repositories: Site__Health dev 706333f (live 8a1ef2e plus docs); home Site__Agent__Health dev 30dc39f (health.site/); old area in Site__Agent__Conductor is a MOVED.md pointer.
+- Live: https://health.sovereignweb.site (hub A1 to A3: "How are you feeling today?", Digital Me, site-wide Light/Dark, ten-site family; footer platform links; template API v0.9 at 329ab10, forked; sg-obs v1.4.0 with the visitor id; agent access and sharing off). family.json 06db6865 (attested).
+- Vaults: none.
+- Open: Wellness cut-over (from 4430a7c) after Dinis's sign-in test; refresh family.json Health and Wellness "about" (WC-2); PR #11's hub half after brief 2a; hub stages B (Digital Me reads Wellness) and C. Branch cl-1-health-site/hub-a3 is superseded, carries a person's name in 155b694, must never be merged; deletion asked of Dinis.
+- ChatGPT PRs: Site__Health #1 (reviewed, not merged; close with pointer once brief 2a lands).
+
+### cl-1.health.metrics@dinis gen 2 (session_018yvwtQXDHWTgbpaNmrMyYz)
+- Repositories: Site__Health__Metrics dev 4a29ff1; home Site__Agent__Health (health.metrics/); old area pointer only.
+- Live: https://metrics.health.sovereignweb.site (v0.1.21). Vaults: none.
+- Open: Safari sign-in check on iPhone/iPad (Dinis); licence round; design-system roll-out (brief 2a). ChatGPT PRs: none open (#1 landed 60e50d9, closed).
+
+### cl-1.health.supplements@dinis gen 1 (session_018yvwtM24zpDLUJA5ZcCUL7)
+- Repositories: Site__Health__Supplements dev 1fbd400; home Site__Agent__Health (health.supplements/, dff0529); old area pointer only.
+- Live: https://supplements.health.sovereignweb.site. Vaults: none held (the Supplement Stack vault belongs to its owner).
+- Open: increment 3 recalls and vendors (ChatGPT), increment 4 evidence, SV-3, a CSP inline-style console error on /supplements/, licence round. Waiting on Dinis: may the demo's product notes be public; starting the supplements cell. ChatGPT PRs: none open (#1 landed 3703ab0).
+
+### cl-1.health.skeleton@dinis gen 1 (session_018yvwtQHhBRE4edfVPGE2M1): host of the cast
+- Repositories: Site__Health__Skeleton dev 19844bc; home Site__Agent__Health dev fbd7808 (health.skeleton/).
+- Live: https://skeleton.health.sovereignweb.site (/experiments/atlas/, /atlas-01/, /family/; /cast/).
+- Vault: health-skeleton-assets (pnukntt7), large site files, design studies, shared parts (humerus/right/v1/); read key in Site__Health__Skeleton docs/vault.md; write key held by cl-1.health.skeleton, cl-1.maestro and the conductor (sealed copies in sealed/).
+- Cast: /cast/cast.json (cast/1 v1, seven characters); released ankle 0.1.0; drafts skeleton, elbow; planned digital-me, spine, shoulder, knee; parts humerus-right v1; character.mjs specified in docs/cast.md, not built.
+- Open: visit counting waits on Dinis (CLAUDE.md "no tracking"); Skeleton character and rig not started; atlas GLBs in git under 2 MB until a vault-to-build step. ChatGPT PRs open: #11 (to close with pointer), #13 "Walk from Digital Me through the skeleton to the left ankle" (not reviewed, stopped by the pause).
