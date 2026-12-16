@@ -76,7 +76,7 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Repositories: Site__Health__Shoulder dev cb3b094; home Site__Agent__Health dev a16fb47 (health.shoulder/); cell AgileCell__Service__Health 2f9075a (key only).
 - Live: https://shoulder.health.sovereignweb.site/ (viewer at /viewer/, humerus from Skeleton's cast, sha256-pinned).
 - Vault: health-shoulder-assets (aba3brld), public-read: BP3D 4.0 source OBJs and LICENCES.json (vault commit 6b3d88deb47d). Read key in Site__Health__Shoulder docs/vault.md. Write key sealed to cl-1.health.shoulder (sealed/, 9567492); original held by the conductor; a cl-8 keeper needs it resealed. landmarks-shoulder.json lives in health-skeleton-assets humerus/right/v1/. Counting report vault 2mrgx77y is cl-1.observability's.
-- Open: review/obs 6ed3c77 (sg-obs v1.4.0; gen 8 pass; no Semgrep). ChatGPT's next PR must start with gen 8's SH4-1 (true zero pose) and SH4-2 (tested pose()) before setPose and the H3 replay (Simulation dev 7a6d8db). Clinical ranges: no source yet. Rhythm v0.2 only after a go.
+- Open: review/obs 6ed3c77 (sg-obs v1.4.0): READY TO LAND (gen 8 pass; Semgrep cb3b094..6ed3c77 attested 02:22Z); fast-forward dev cb3b094 to 6ed3c77, then give cl-1.observability's successor the live commit. ChatGPT's next PR must start with gen 8's SH4-1 (true zero pose) and SH4-2 (tested pose()) before setPose and the H3 replay (Simulation dev 7a6d8db). Clinical ranges: no source yet. Rhythm v0.2 only after a go.
 - ChatGPT PRs: none open (#1 landed d744a85, closed).
 
 ### cl-1.health.mykneescore@dinis gen 1 (session_018yvwtLnpnDrRSgQXM3zMgP): independent, outside the family
@@ -101,8 +101,8 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 
 ## Summary at close (02:15Z)
 - All eleven members paused, unpushed_work false. Nothing for cl-8 is landed beyond what is listed.
-- Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f then sg-obs ab67a81 (then close Platform #1).
-- Needs Semgrep only: Wellness sg-obs a869cf4; Elbow review/obs f2ea166; Shoulder review/obs 6ed3c77; Simulation review/h3-v0.2b 2d6751f. Needs both: Simulation review/h3-v0.2c 55522f1.
+- Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f then sg-obs ab67a81 (then close Platform #1); Shoulder review/obs 6ed3c77.
+- Needs Semgrep only: Wellness sg-obs a869cf4; Elbow review/obs f2ea166; Simulation review/h3-v0.2b 2d6751f. Needs both: Simulation review/h3-v0.2c 55522f1.
 - Needs Dinis first: Wellness review/check-up e9381ca (sign-in test).
 - ChatGPT PRs open: Site__Health #1, Skeleton #11 and #13 (#13 unreviewed), Platform #1.
 - Vault write keys: held by the conductor (originals) and sealed in sealed/ to cl-1 keepers; all need resealing to cl-8 keys on instruction.
