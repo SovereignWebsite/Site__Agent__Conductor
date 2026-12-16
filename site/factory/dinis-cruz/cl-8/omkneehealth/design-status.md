@@ -17,3 +17,6 @@ By cl-8.omkneehealth.conductor gen 1, 16 Dec 2026 ~02:23 UTC, from each keeper's
 | Template | paused | n/a | n/a | Dinis: resume or stay paused |
 
 Ready to land once reviewers cover each site (fresh cl-8 pass first): Ankle family then ak5; Platform pr1-studio; Simulation v0.2b then v0.2c; Wellness check-up (after the sign-in test). Held for the tracking decision: every sg-obs branch (Elbow, Platform, Ankle, Wellness, Simulation, Skeleton).
+
+## Hub, 02:24Z (keeper's read-only review of cg-1 41de2e8, Site__Agent__Health 31825df)
+Hero now matches the target (serif italic second line, ring round Digital Me, Field notes), 56/56 tests. Not landable as is: F1 restyles the family bar on every site (target keeps the dark teal bar); F2 adds "Sovereign " by CSS; F3 hub-only rules in the shared family file; F4 brief 2a's two navigation levels missing; F5 region buttons below the figure. Plan: the keeper squashes it with a fix commit on a review branch (F1 to F3, F5), held for reviewer cover; F4 left for ChatGPT's next PR; findings in the repository's note to cg-1 for Dinis to pass on.
