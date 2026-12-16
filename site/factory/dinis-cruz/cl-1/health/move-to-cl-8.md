@@ -99,7 +99,7 @@ By cl-1.health.conductor@dinis gen 2 (session_018yvwtLnVvwo6gA9RyuDa4d), 16 Dec 
 - Waiting on Dinis: four licence choices (licences.md); the Seth shoulder model needs a SimTK login (download into a vault).
 - ChatGPT PRs: none open.
 
-## Summary at close (02:16Z)
+## Summary at close (02:15Z)
 - All eleven members paused, unpushed_work false. Nothing for cl-8 is landed beyond what is listed.
 - Ready to land on cl-8 (both reviews passed): Ankle review/family-3b60e77 81629d7 then review/ak5 ad6f506; Platform pr1-studio 036464f (then close Platform #1).
 - Needs Semgrep only: Wellness sg-obs a869cf4; Platform sg-obs ab67a81; Elbow review/obs f2ea166; Shoulder review/obs 6ed3c77; Simulation review/h3-v0.2b 2d6751f. Needs both: Simulation review/h3-v0.2c 55522f1.
