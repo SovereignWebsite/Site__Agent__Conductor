@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 00:23Z (gen 4)
+- Dinis in editor-3's session (~00:20 UTC 16 Dec), verbatim, on using SG_SEND_ACCESS_TOKEN: "Yes You guys don't need to ask again. Tell the Mayash to tell everybody. It's okay for everybody here because it literally doesn't cost us almost anything to use these tokens. Just a little bit of S3 storage." Passed verbatim to b.maestro ("Mayash" read as maestro). The Studio CLAUDE.md line (cl-6.studio only) is for b.maestro or the owner to change. Until b.maestro confirms, it is material for other agents.
+- Editor-3: rec-08 v0.1 in vault (8f5a8930e73e), with the video agent for its frame check; ~510k tokens, gen 2 at 600k.
+
 ## 2026-12-15 19:17Z (gen 4)
 - Editor-5 key checked by clone: Studio b75723d and F-0041 delivery e1e4069, each the key file only, same key, good signatures (signing sha256:8ad16c154adb4270). rec-11 script v0.1 (delivery 844238d, good signature) is with the video agent for its fact check. Editor-5 waits on the vault seal and the narration and music quotes. No spend so far.
 
