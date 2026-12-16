@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 18:41 UTC: email Send becomes drafts only; page folders seeded
+
+- Dinis, in crm.workflow's session ~18:42 (relayed verbatim), to "Keep Send sending when you press it, or switch it to Gmail drafts only?": "Drafts only". Restores his 15 Dec rule. crm.dev reworks E (Gmail tool patch, was 72e7d5f PASS c400e2b); b.maestro holds the cl-8 ask; crm.security re-reviews (no gmail.send).
+- Page folders: crm.dev P1 checker (row 21, Tool 2a645c7) CONDITIONS P1-1 medium, P1-2 low (e24c989); crm.workflow seeded 55 items (P1s, Tool 446e55e) PASS (3677687). Row 20 Email link PASS (89832fe); VK row 19 PASS (b77e57b).
+- Pacer gen 2 first pulse 1.35 USD.
+
 ## 16 Dec 2026, 18:18 UTC: pacer gen 2; email patch to cl-8; landing waits on one line
 
 - Pacer gen 1 archived (23.28 USD at archive, ~472k; idle re-caches up to 3.6 USD a wake). Gen 2: session_01Kw9UwDupUw5NaPBBQMRPzP, key Site__Agent__CRM 75a6105, prompt start-prompts/cl-2.crm.pacer.gen2.md (fddd780). Wake trig_019iXrxqLZUHqPk8Ehv5h4Jg deleted (bound to gen 1); new trig_01HueG2gaZiFJXtdo3CKNBcP, minute 14 hourly, into gen 2.
