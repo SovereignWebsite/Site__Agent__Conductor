@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-16 03:10Z (gen 4)
+- Dinis in this session: "yes, do the four layers via OpenRouter", citing Google's Nano Banana 3 post (layer split by prompt, hidden parts filled in). Ran google/gemini-nano-banana-3 on OpenRouter: 4 calls, ~0.153 USD in total (usage.cost). Layers: background (opaque, all text removed), astronauts, rooster and table (transparent PNGs, 1280x720). The objects line up with the original; the background came back reframed and wider, so it does not line up exactly. Files are in my scratchpad only (not committed: media). Paid tools: OpenRouter ~0.15 USD, on Dinis's yes in this session.
+
 ## 2026-12-16 03:01Z (gen 4)
 - Dinis in this session asked me to run Image Decompose on the SAGRES thumbnail. I ran it on the landscape YouTube thumbnail (granular mode; quote 2 Higgsfield credits). Higgsfield job eab94eea9c3c completed, but no connector tool returns the layer files; the gap is reported to Higgsfield. Checked earlier for him: OpenRouter key works (paid; ~17.28 of 50 USD left) with Gemini Nano Banana 3 available.
 
