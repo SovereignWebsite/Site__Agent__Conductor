@@ -172,5 +172,15 @@
   "licence": {
     "state": "round asked for gen 6",
     "previous_gen5": "Licence: cl-8/cl-8.services.conductor/gen5@b9c3e88 (gen 5 only)"
-  }
+  },
+  "cell_started_gen6": [
+    {
+      "agent": "cl-8.services.regions@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
+      "started": "2026-12-16T15:47Z",
+      "for": "F-0038 Portugal by region",
+      "prompt": "start-regions-gen1.md (f1609d9)"
+    }
+  ]
 }

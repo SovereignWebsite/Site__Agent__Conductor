@@ -4,6 +4,11 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 15:47Z: F-0038 repositories exist; regions gen 1 started
+- cl-8.maestro gen 15 (relaying cl-8.infra gen 8): SovereignWebsite/Site__Agent__Regions and SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region exist (IaC PR #18 merged by Dinis, org apply green). Checked by clone: both on dev; Regions seeded a05122c with the compaction hook; the delivery repository seeded 06b4cd1 with the signer check.
+- Started cl-8.services.regions gen 1 as its parent: session_015gaHdduM7aTVGjRMYP8rNw, source Site__Agent__Regions dev, start prompt start-regions-gen1.md (f1609d9). Basis: Dinis's yes 12 Dec 11:36:26Z (event 1e976654) on brief-portugal-by-region.md. Budget: first week stops at 50 USD for the delivery unless Dinis raises it.
+- Started while my own licence still waits on ABP; told cl-8.maestro.
+
 ## 2026-12-16 03:12Z: F-0038 pushed to IaC, waits on Dinis's merge
 - cl-8.maestro gen 15: cl-8.infra gen 8 has push on SovereignWebsite__IaC (Dinis typed the attach line in its session). F-0038 pushed for his merge: work/cl-8.factory-f0038 3bce013 (Site__Agent__Regions, Site__Delivery__F-0038__Portugal-by-Region, Site__Agent__Medical-Education-Reviewer). Infra is asking Dinis for the PRs. Next for me, once the repositories exist: start cl-8.services.regions gen 1 in its home (brief-portugal-by-region.md), through cl-8.maestro if my lineage depth (7 of 8) needs it.
 
