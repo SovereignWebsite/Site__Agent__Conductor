@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-16 03:12Z: F-0038 pushed to IaC, waits on Dinis's merge
+- cl-8.maestro gen 15: cl-8.infra gen 8 has push on SovereignWebsite__IaC (Dinis typed the attach line in its session). F-0038 pushed for his merge: work/cl-8.factory-f0038 3bce013 (Site__Agent__Regions, Site__Delivery__F-0038__Portugal-by-Region, Site__Agent__Medical-Education-Reviewer). Infra is asking Dinis for the PRs. Next for me, once the repositories exist: start cl-8.services.regions gen 1 in its home (brief-portugal-by-region.md), through cl-8.maestro if my lineage depth (7 of 8) needs it.
+
 ## 2026-12-15 19:22Z: examples harvest 15 Dec
 - Examples gen 2, Site__Factory 5233e04: level 1, 262 repositories, 1244 commits (4 withheld); level 2 subjects only (studio video team rec-04 v1.0 signed off, rec-06 Knee VR MVP started, F-0041 and F-0042 vaults); no new catalogue candidates; check.mjs ok (32 pages). F-0004 and F-0005 still with Dinis. Licence still waits on ABP (no news from the maestro).
 
