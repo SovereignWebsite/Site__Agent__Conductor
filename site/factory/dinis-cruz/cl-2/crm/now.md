@@ -13,6 +13,13 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 16 Dec 2026, 19:18 UTC: crm.dev gen 3 started; everything built is PASS
+
+- crm.security gen 6: PASS on Gmail tool 0ac43e3 (drafts only), rows 20 to 25 and P1s (960050d, c94f4d1); P2 plan answered (47423cf). Open for Dinis: D-5, the Gmail tool's existing Inbox page can still reply and send; and gmail.modify now or wait for a G17 release with gmail.compose.
+- ChatGPT PRs #10 (header search reflow) and #11 (phone-menu accessibility), unsigned, overlap H1; to crm.workflow; crm.dev folds them into a follow-up row.
+- crm.dev gen 2 at ~600k handed over (Site__Agent__CRM b8c9fee). Started gen 3: session_01Kw9UwB1YveT8Xh1yyoeKgr, prompt start-prompts/cl-2.crm.dev.gen3.md (b9f674e). Queue: P2b feedback box, PR #10/#11 follow-up, PR #3 items, M1.
+- infra holds for Dinis's line: the 23 + H1 + VK + rows 20 to 25 + P1s.
+
 ## 16 Dec 2026, 18:41 UTC: email Send becomes drafts only; page folders seeded
 
 - Dinis, in crm.workflow's session ~18:42 (relayed verbatim), to "Keep Send sending when you press it, or switch it to Gmail drafts only?": "Drafts only". Restores his 15 Dec rule. crm.dev reworks E (Gmail tool patch, was 72e7d5f PASS c400e2b); b.maestro holds the cl-8 ask; crm.security re-reviews (no gmail.send).
