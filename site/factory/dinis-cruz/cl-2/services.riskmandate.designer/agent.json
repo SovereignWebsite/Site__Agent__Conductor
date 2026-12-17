@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice (SovereignWeb-Site/Site__Factory requests/F-0044/), phase 3 Make",
   "role": "F-0044 designer: the look of the journey (slides Dinis can start, stop and export to PDF) and the visual representations of the Licence to Operate and ABPs: diagrams, infographics, animations.",
   "session": "https://claude.ai/code/session_01Kw9UwEkrzSNjsUSDXvDfTs",
-  "title": "🟢 ⏳ 🎨 cl-2.services.riskmandate.designer@dinis (gen 1)",
+  "title": "🟢 working 🎨 cl-2.f-0044.designer@dinis (gen 1): <state>",
   "started": "2026-12-17T11:58:23Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -27,23 +27,26 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, site/slides/ (the one deck; v0.9 639e79d; signed with my key from 76eabc8)",
     "sources": "public only: Risk-Mandate/riskmandate.ai, Site__Agent__ABP, Site__Licences-To-Operate, Site__Agent__Design (cl-1.design's kit)"
   },
-  "state": "slides v0.9 (20 slides) pushed; 1 to 18 passed, 19 and 20 with the editor",
+  "state": "all 20 slides passed by the editor (to 6e424dd); taking over the cell view, team panel, observatory embed and media from the dev",
   "waiting_on": [
     {
-      "what": "editor's pass on slides v0.7",
-      "who": "cl-2.services.riskmandate.editor@dinis",
-      "since": "2026-12-17T12:12Z"
-    },
-    {
-      "what": "Dinis's yes or no to the Higgsfield quote",
-      "who": "b.maestro and higgsfield.b",
-      "since": "2026-12-17T12:17Z"
+      "what": "R12's exact exception for the 14 images (about 1.8 MB) already in git; no new media to git, nothing rewritten until then",
+      "who": "b.maestro",
+      "since": "2026-12-17T12:58Z"
     }
   ],
-  "updated": "2026-12-17T12:55Z",
+  "updated": "2026-12-17T12:58Z",
   "vault": {
     "id": "20q77mno",
     "name": "f0044-media",
     "sealed": "sealed/ in this area (designer, dev, conductor, b.maestro)"
-  }
+  },
+  "name_now": "cl-2.f-0044.designer@dinis (Dinis, 12:54 to 12:56Z in the dev's session, via b.maestro and the conductor); key file, folder and Agent: trailer keep the old name",
+  "owns": [
+    "site/slides/ (the deck: content, deck.css, picture.css)",
+    "the cell view: site/cell/cell.json, cell.js, cell.css",
+    "the team panel (site/team.json, team.js, team.css)",
+    "the observatory embed",
+    "all media and Higgsfield work (quote, Dinis's yes in this session, report straight after)"
+  ]
 }
