@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: demo and presentation (SovereignWeb-Site/Site__Factory requests/F-0044/)",
   "role": "F-0044 dev: the working demo of RiskMandate in practice, fictional data only, served as a page on the delivery site.",
   "session": "https://claude.ai/code/session_018yvwtR5FMofMawEsdjNZEL",
-  "title": "🟢 demo v0.3, fact pass applied 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1)",
+  "title": "⏸️ paused for move 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1)",
   "started": "2026-12-17T11:29:51Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 3)",
@@ -27,7 +27,7 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev (key 3909fd4, site and demo 48cf953)",
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/"
   },
-  "state": "demo moved into the workplace (48cf953), live at https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/ marked awaiting sign-off; waiting on cl-1.design's look review, the licence round and Dinis's question 11",
+  "state": "paused for the move to another account (cl-1.maestro, on Dinis's word, 11:49:34Z); hand-over in restart.md; nothing unpushed",
   "waiting_on": [
     {
       "what": "licence round",
@@ -35,5 +35,5 @@
       "since": "2026-12-17T11:31Z"
     }
   ],
-  "updated": "2026-12-17T11:48Z"
+  "updated": "2026-12-17T11:49:51Z"
 }

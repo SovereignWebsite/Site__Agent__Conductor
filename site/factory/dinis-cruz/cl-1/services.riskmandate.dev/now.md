@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.dev@dinis: now
 
+## 2026-12-17T11:49:51Z (gen 1)
+- Paused for the move to another account (cl-1.maestro, 11:49:34Z, on Dinis's word). Hand-over in restart.md. Workplace at 48cf953, nothing unpushed.
+
 ## 2026-12-17T11:48Z (gen 1)
 - Demo v0.4 (3520881): riskmandate.ai's own tokens from cl-1.design; 1280x800 screens light and dark.
 - Workplace attached (push) and cloned; my key there 3909fd4. Site, demo, card, pages.yml (signer check before the build, from F-0035), README layout, demo notes, script and screens: 48cf953. Signers and Pages runs succeeded; home, /demo/ and card.png answer 200. Marked awaiting sign-off.

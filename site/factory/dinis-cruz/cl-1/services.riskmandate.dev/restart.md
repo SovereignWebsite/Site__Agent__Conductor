@@ -32,5 +32,17 @@ For a successor; order matters.
 - A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked (signature, leaver key). Twins are not carried.
 - Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
-## Hand-over: gen 1 to gen 2
-- Not yet written: gen 1 is running.
+## Hand-over: paused for the move (2026-12-17T11:49:51Z)
+Paused on cl-1.maestro's message (11:49:34Z), on Dinis's word in its session: "Yes paused them and ask to push all work to the respective repos". F-0044 moves to another account; the new maestro picks up from Site__Agent__Maestro cl-1/outbox/2026-12-17__to-any-maestro__f-0044-riskmandate-in-practice.md. Nothing unpushed.
+
+Done:
+- Demo v0.4, live and marked awaiting sign-off: workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev 48cf953: site/demo/index.html (one self-contained page, offline, 8 steps), site/index.html (home), site/card.png, .github/workflows/pages.yml (signer check before deploy), README (layout), demo/README.md (what is fictional, what is quoted, delta rules), demo/script.md (journalist's lines + my clicks), demo/screens/ (1280x800, light and dark). https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/
+- Data: only RiskMandate's public template vault oc433z3m, from its build copy in Risk-Mandate/riskmandate.ai dev 0ca5891 site/vaults/claude-gmail-connector/data/ (not the customer draft). Example Tea Co. (fictional) uses the template's own mandate, so counts are six / one / four.
+- Editor passed the text as ready for Dinis (a4e269a); JML review passed (3f4232b, RD5 3f604a7).
+- The page source is the served file itself (data JSON embedded); to change the data, rebuild it from the build copy as in demo/README.md.
+
+Half done / open:
+- cl-1.design's review of the look (v0.4 tokens are riskmandate.ai's; dark-only greys, red and gold were my picks).
+- Licence round with cl-1.licence-to-operate: asked 11:34Z, no answer.
+- Dinis's question 11 (via the conductor): open vault oc433z3m live to confirm it equals the build copy. Not done, because dev.send.sgraph.ai gets a stored network secret from the proxy here.
+- Earlier versions of the demo stay in this area under demo/ (up to 3520881).
