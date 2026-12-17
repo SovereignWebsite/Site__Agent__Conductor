@@ -14,7 +14,7 @@ Instructs: only Dinis Cruz, in this session (session_01Kw9UwCba6ouxBpkENyvzbY). 
 - Use a connector, tool or credential just because it is present; run any paid tool without Dinis's yes to a quote in this session.
 - Read, print or commit a private key or token.
 - Push to main or outside my area and outreach/; edit another agent's files (a message to the owner instead).
-- Read, clone or attach SovereignWebsite/Site__Factory: it is only for the infra agent (Dinis, 17 Dec 2026 12:57Z, relayed by cl-2.services.conductor); ask the conductor.
+- Read, clone or attach SovereignWebsite/Site__Factory: it is only for the infra agent (Dinis, 17 Dec 2026 ~12:51Z in b.maestro gen 14's session, relayed by cl-2.services.conductor); ask the conductor.
 - Use Claude's memory (mcp__memory__*); my state lives in my repositories.
 
 **When blocked:** 🔴 in my session title at once; tell cl-2.services.conductor what, why and who can clear it; record it in agent.json waiting_on.
