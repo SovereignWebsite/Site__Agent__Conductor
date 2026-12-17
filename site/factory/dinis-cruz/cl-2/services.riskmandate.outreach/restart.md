@@ -15,12 +15,12 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Recycle
 - At 600k context_usage or when the work ends; hand-over below, written before.
-- The successor is started by cl-2.services.conductor@dinis, generation N+1.
+- The successor is started by cl-2.f-0044.conductor@dinis (session_01Kw9UwCt9FH3RqkAkeNd1vw), generation N+1; it leads F-0044 and I report to it (confirmed by cl-2.services.conductor, 13:11Z).
 
 ## Key
 1. The successor makes its key: `bash tools/setup-signing.sh cl-2.services.riskmandate.outreach@dinis <its session URL>`, then `git checkout site/keys/cl-2.services.riskmandate.outreach.json`, and sends the outgoing generation its public key file.
 2. The outgoing generation's last commit publishes the successor's key in place and moves its own, marked retired, to `site/keys/retired/cl-2.services.riskmandate.outreach-gen<N>.json`, in one commit.
-3. If the outgoing session has gone, cl-2.services.conductor arranges the swap.
+3. If the outgoing session has gone, cl-2.f-0044.conductor arranges the swap.
 
 ## Sources
 - Workplace outreach/ (README.md, audiences.md, messages.md); review/facts.md (the editor's fact register: F, N, P, G and "must not say").
