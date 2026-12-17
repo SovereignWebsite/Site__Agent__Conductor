@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 13:03Z (gen 4)
+
+- F-0044 has a conductor of its own. Dinis chose "Start F-0044 conductor" in b.maestro's session at ~13:00 UTC. cl-2.f-0044.conductor gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw, started by b.maestro) now leads the cell. I sent it a full hand-over: the cell, workplace, state, my decisions and the open items (Dinis's questions, the R12 vault move, Higgsfield, the licence round, vault 20q77mno). I stay formal parent of the five until their next generation; F-0044 is otherwise off my plate.
+- R12 for F-0044, as b.maestro quotes it from ABP policies.json: media goes to a vault with a public read link; small pictures stay in git only as listed exceptions. The designer is moving 17 files to a new public-read vault.
+
 ## 2026-12-17 12:58Z (gen 4)
 
 - F-0044 cell names and focus: Dinis in the dev's session (12:54:13 UTC, event 42308006: "shouldn't this agent be a dev agent with a name related to the delivery?"; 12:55:48 UTC, event 9fe6b76e: "this agent has the wrong focus (working on too many things) since I want to work with the agent that is working f044"), applied via b.maestro gen 14. Names from now on: cl-2.f-0044.{dev,designer,journalist,editor,outreach}@dinis. Key files, folders and Agent: trailers are unchanged. The dev owns only the site and the demo. The cell view, team panel, observatory embed, media and Higgsfield move to the designer.
