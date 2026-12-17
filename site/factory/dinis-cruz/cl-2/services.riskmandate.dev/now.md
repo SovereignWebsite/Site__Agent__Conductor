@@ -1,6 +1,6 @@
 # cl-2.services.riskmandate.dev@dinis: now
 
-Updated 2026-12-17T12:58:21Z (date -u). Name: cl-2.f-0044.dev@dinis (key name unchanged). Focus: the site build and the demo only; the cell view, team panel, observatory embed, media and Higgsfield handed to the designer at 13:03Z.
+Updated 2026-12-17T12:58:21Z (date -u). Name: cl-2.f-0044.dev@dinis (key name unchanged). Focus: the site build and the demo only; the cell view, team panel, observatory embed, media and Higgsfield handed to the designer at 12:58Z.
 
 **Live (workplace dev, signed with my key, deploys green since the signer overrides):**
 - slides/ build layer (473bb47)
@@ -13,7 +13,7 @@ Updated 2026-12-17T12:58:21Z (date -u). Name: cl-2.f-0044.dev@dinis (key name un
 - the run: 16 images, 12.00 credits, charged 12:46:55 to 12:47:05 UTC; balance 4,046.52 after
 - reported to higgsfield.b and b.maestro; prompts in site/slides/img/gen/README.md
 
-**Standing rules from the conductor (13:00Z):**
+**Standing rules from the conductor (12:57Z):**
 - no new images or video in Git
 - the 14 JPEGs stay until b.maestro rules on R12, with no history rewrite
 - keep my name; a rename goes through infra
