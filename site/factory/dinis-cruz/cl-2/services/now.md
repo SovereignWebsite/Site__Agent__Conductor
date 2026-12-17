@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:06Z (gen 4)
+- F-0044 first journey: designer slides v0.5 in the workplace site/slides/ (fdc0ef8; key f802deb): 19 slides in 5 chapters with start, stop, step builds and PDF export (19 pages). Real examples in SVG from public records: ABP 16 rules (Site__Agent__ABP policies.json v0.2.0), R16's birth, an issued licence (cl-2.aws.conductor gen 3). Reported to b.maestro. Not yet on Pages: it waits on the dev's pages.yml fix and the editor's and dev's signing fixes. The journalist's workplace attach was refused by its session's permission check; the editor copies v0.5 in with credit.
+
 ## 2026-12-17 12:04Z (gen 4)
 - F-0044 editor verdicts (workplace review/): site at 48cf953 ready with fixes S1 to S3 (dev); story v0.4 ready with V4-1 (journalist); outreach draft 4 ready with O4-1 to O4-3. Demo data matches the public template field by field. The editor sends these directly to each agent.
 - Dinis's F-0044 questions gathered into one message (11 items, each with a default the drafts use) and sent to b.maestro to put to him; I'll also ask in my own session if he is there.
