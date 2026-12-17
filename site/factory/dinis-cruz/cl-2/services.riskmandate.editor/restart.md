@@ -8,6 +8,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Reviewed: outreach draft 4 (O4-1 to O4-3 needed, with outreach). Next: the designer's slides and any new copy for Dinis's brief (the site as the presentation, real ABP and LtO examples).
 - Open for Dinis via the conductor: one read of vault oc433z3m (stored credential), whether riskmandate-indy may be named.
 
+- Signing: in every clone set `git config gpg.ssh.program ssh-keygen` as well as user.signingkey: /root/.gitconfig points it at /tmp/code-sign (not my key).
+- Also reviewed: journey v0.5 (J-1 to J-4), slides v0.5 (SL-1 to SL-5).
+
 ## After every compaction
 1. `date -u`; `git pull` on dev here and in the workplace.
 2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md, and the workplace review/README.md and facts.md.

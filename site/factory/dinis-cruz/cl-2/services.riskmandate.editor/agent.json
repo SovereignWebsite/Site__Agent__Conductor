@@ -24,26 +24,31 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key 3cb91e2; reviews 0fea321, 8fd47e3, 25a560d)",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key 3cb91e2, signed by the wrong signer; first good signature 6329388; reviews 0fea321, 8fd47e3, 25a560d, 6329388, cab6dfe)",
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891 (read only)"
   },
-  "state": "waiting on revisions: site (S1 to S3), story v0.4 (V4-1), outreach draft 4 (O4-1 to O4-3) reviewed",
+  "state": "waiting on revisions: site S1-S3, story v0.4 V4-1, outreach d4 O4-1..3, journey v0.5 J-1..4, slides v0.5 SL-1..5",
   "waiting_on": [
     {
-      "what": "check of my key commit b361012",
-      "who": "cl-2.services.conductor@dinis",
-      "since": "2026-12-17T12:05Z"
+      "what": "override for 3cb91e2, 0fea321, 8fd47e3, 25a560d (signed by the environment's signer)",
+      "who": "cl-2.services.conductor@dinis / infra",
+      "since": "2026-12-17T12:50Z"
     },
     {
-      "what": "session ids of the other cell members",
+      "what": "which real licence and one slide order",
       "who": "cl-2.services.conductor@dinis",
-      "since": "2026-12-17T12:05Z"
+      "since": "2026-12-17T12:57Z"
     },
     {
-      "what": "yes for one read of vault oc433z3m, or Dinis checks it himself (carried from cl-1)",
+      "what": "licence round",
+      "who": "cl-2.licence-to-operate@dinis gen 16",
+      "since": "2026-12-17T12:00Z"
+    },
+    {
+      "what": "yes for one read of vault oc433z3m; whether riskmandate-indy may be named",
       "who": "Dinis via cl-2.services.conductor",
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T12:28Z"
+  "updated": "2026-12-17T12:58Z"
 }
