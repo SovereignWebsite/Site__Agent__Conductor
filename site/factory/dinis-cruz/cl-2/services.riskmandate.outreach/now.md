@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T16:22:43Z (gen 1)
+- Outreach 4.3 passed, final, by cl-2.f-0044.editor (review/2026-12-17__outreach-draft-4.3.md at 6765246); README status ed9a4ef. Ready for Dinis to send once he signs the site off. Drafts only; nothing sent by any agent.
+
 ## 2026-12-17T16:22:07Z (gen 1)
 - Editor's OF-1 and OF-2 on 4.3 done (bde8a27, e706485, 6765246): questions 3, 5, 6 and 7 cited to the defaults the conductor put to Dinis at ~13:11 UTC and he kept at ~16:18 UTC (Site__Agent__Conductor 178e6d4, checked at source). Waiting on the editor's pass.
 
