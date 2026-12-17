@@ -5,9 +5,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Draft 1 of outreach/audiences.md and outreach/messages.md is up; waiting on Dinis's answers to audiences.md questions 1 to 6, through cl-1.services.conductor.
-- Workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice not yet created; move outreach/ there when the conductor says (add_repo, access push).
-- Joiner review (cl-1.jml) and licence round (cl-1.licence-to-operate) to ask.
+- Outreach draft 3 (editor-passed, e30dcb5) is in the workplace; waiting on Dinis's answers to audiences.md questions 1 to 6, through cl-1.services.conductor.
+- Workplace: SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/ (drafts d509ef4; key 4913d22). Attach with add_repo push; copy git signing config from this clone.
+- Joiner review passed (Site__Agent__JML 55efc8e); licence round with cl-1.licence-to-operate open.
 
 ## After every compaction
 1. `date -u`; `git pull` on dev.

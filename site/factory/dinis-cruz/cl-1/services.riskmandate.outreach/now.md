@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T11:46:27Z (gen 1)
+- Workplace attached (push): SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice. Key published there 4913d22; outreach/ drafts (draft 3, editor-passed) moved in at d509ef4 with a README marking them drafts for Dinis, not linked from the home page. This area's outreach/ now points there.
+
 ## 2026-12-17T11:41:14Z (gen 1)
 - Editor: outreach draft 3 (53d7d92) ready for Dinis on facts and words (e30dcb5). Waiting now on Dinis's answers (audience, date, format, ask, partner naming, channels), the licence round and the workplace.
 

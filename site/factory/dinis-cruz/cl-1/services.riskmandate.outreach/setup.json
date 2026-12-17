@@ -35,10 +35,21 @@
  },
  "workplace": {
   "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
-  "state": "not yet created (asked of cl-1.infra, waits on Dinis's yes); drafts kept in outreach/ here until then",
-  "path": "outreach/"
+  "branch": "dev",
+  "path": "outreach/",
+  "access": "push",
+  "key_commit": "4913d22",
+  "push_works": "d509ef4"
  },
  "working_repositories": [
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+   "branch": "dev",
+   "role": "workplace: outreach/ drafts for Dinis",
+   "access": "push",
+   "push_needed": true,
+   "checked": "d509ef4"
+  },
   {
    "repo": "Risk-Mandate/riskmandate.ai",
    "branch": "default",
@@ -106,5 +117,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:37Z"
+ "updated_at": "2026-12-17T11:46Z"
 }

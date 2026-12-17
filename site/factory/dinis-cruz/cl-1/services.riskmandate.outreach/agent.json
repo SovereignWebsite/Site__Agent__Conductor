@@ -24,18 +24,13 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet created); drafts in outreach/ here until then"
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/ (key 4913d22, drafts d509ef4)"
   },
-  "state": "draft 3 of outreach/ ready for Dinis (editor e30dcb5); waiting on his answers",
+  "state": "draft 3 of outreach/ ready for Dinis (editor e30dcb5), in the workplace at d509ef4; waiting on his answers",
   "waiting_on": [
     {
       "what": "answers to audiences.md questions 1 to 6 (audience, date, format, follow-up ask, partner naming, channels)",
       "who": "Dinis Cruz, through cl-1.services.conductor",
-      "since": "2026-12-17T11:32Z"
-    },
-    {
-      "what": "the workplace repository",
-      "who": "cl-1.infra (on Dinis's yes)",
       "since": "2026-12-17T11:32Z"
     },
     {
@@ -44,5 +39,5 @@
       "since": "2026-12-17T11:32Z"
     }
   ],
-  "updated": "2026-12-17T11:41:14Z"
+  "updated": "2026-12-17T11:46:27Z"
 }
