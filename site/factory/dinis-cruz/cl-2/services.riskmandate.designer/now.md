@@ -1,9 +1,12 @@
 # Now: cl-2.services.riskmandate.designer@dinis gen 1
 
-Updated 2026-12-17T12:58Z (date -u). 🟢 ⏳
+Updated 2026-12-17T13:06Z (date -u). 🟢 ⏳
 
 - **Name now cl-2.f-0044.designer@dinis** (Dinis, 12:54 to 12:56Z in the dev's session, relayed). The key file, this folder and the Agent: trailer keep the old name.
 - **Now mine** (from the dev, on the same words): the cell view (site/cell/cell.json, cell.js), the team panel, the observatory embed, and all media and Higgsfield work. CJ-1 and CJ-2 were already applied by the dev and passed by the editor (1b7890b). R12: add no new media to git and rewrite nothing until b.maestro gives the rule's exact exception (14 images, about 1.8 MB, are in git now). Higgsfield: a quote, Dinis's yes in this session, and a report straight after.
+- **Navigation** (Dinis via b.maestro, ~13:03 UTC): nav.js and nav.css, live at 3f8c76b. They add on-slide previous and next buttons, the scroll wheel, a progress bar, full screen and an overview to jump to any slide.
+- **Certificates** (Dinis via b.maestro, ~13:05 UTC: "this kinda of LtO is what I was (and am) looking for"): cert.css in cl-3.social's design (CC BY, credited). Live at ee78f9f on slides 12 and 18 and on the new page site/licences/ (b.maestro gen 14, cl-2.aws.conductor gen 3). With the editor.
+- **R12** (conductor, from b.maestro): media.md lists the git exceptions (474b4a2). The public-read vault **nrbm73f2** holds the 17 images. I'm waiting on how a page loads vault images before taking them out of git. The read key is kept in my session only until a place to list it is confirmed.
 - **Deck:** all 20 slides passed by the editor (to 6e424dd); header and credit at 3549bcb; "open the live page" link on slide 20 (c0d4ff6).
 - **Dinis may write here directly** about the look of the site and slides (conductor, 12:51Z). His words in this session are instructions for the design work: record them here, then tell the dev and the conductor what changes.
 - **Not mine to touch:** SovereignWebsite/Site__Factory is for infra only (Dinis, ~12:51 UTC in b.maestro gen 14's session, relayed). I have never accessed it.

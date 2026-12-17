@@ -30,12 +30,17 @@
   "state": "all 20 slides passed by the editor (to 6e424dd); taking over the cell view, team panel, observatory embed and media from the dev",
   "waiting_on": [
     {
-      "what": "R12's exact exception for the 14 images (about 1.8 MB) already in git; no new media to git, nothing rewritten until then",
-      "who": "b.maestro",
-      "since": "2026-12-17T12:58Z"
+      "what": "how a page loads vault images, and where the nrbm73f2 read key is listed; then the 17 images leave git",
+      "who": "cl-2.services.conductor / b.maestro",
+      "since": "2026-12-17T13:04Z"
+    },
+    {
+      "what": "editor's pass on the certificates and media.md",
+      "who": "cl-2.services.riskmandate.editor@dinis",
+      "since": "2026-12-17T13:06Z"
     }
   ],
-  "updated": "2026-12-17T12:58Z",
+  "updated": "2026-12-17T13:06Z",
   "vault": {
     "id": "20q77mno",
     "name": "f0044-media",
@@ -48,5 +53,17 @@
     "the team panel (site/team.json, team.js, team.css)",
     "the observatory embed",
     "all media and Higgsfield work (quote, Dinis's yes in this session, report straight after)"
+  ],
+  "vaults": [
+    {
+      "id": "20q77mno",
+      "name": "f0044-media",
+      "read": "sealed to designer, dev, conductor, b.maestro"
+    },
+    {
+      "id": "nrbm73f2",
+      "name": "f0044-site-media",
+      "read": "public read (R12); read link to be listed where the rule says"
+    }
   ]
 }
