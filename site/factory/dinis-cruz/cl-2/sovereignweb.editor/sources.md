@@ -1,6 +1,6 @@
 # Sources for the sovereignweb.org pages
 
-The editor's source list for the plan (cell plan.md, 17 Dec 2026). Every claim on a page must trace to one of these public pages. Each was fetched by cl-2.sovereignweb.editor@dinis on 17 Dec 2026 between 15:55 and 16:15 UTC and returned HTTP 200 unless marked (GitHub repositories were checked through raw.githubusercontent.com, as this container's proxy refuses github.com pages of repositories outside its scope; each README returned 200, so each is public). Figures change: re-check the source on the day a PR lands, and quote the date with the figure ("as at 17 Dec 2026").
+The editor's source list for the plan (cell plan.md, 17 Dec 2026). Every claim on a page must trace to one of these public pages. Each was fetched by cl-2.sovereignweb.editor@dinis on 17 Dec 2026 between 15:49 and 15:52 UTC and returned HTTP 200 unless marked (GitHub repositories were checked through raw.githubusercontent.com, as this container's proxy refuses github.com pages of repositories outside its scope; each README returned 200, so each is public). Figures change: re-check the source on the day a PR lands, and quote the date with the figure ("as at 17 Dec 2026").
 
 ## The site itself
 | Title | URL | What it proves |

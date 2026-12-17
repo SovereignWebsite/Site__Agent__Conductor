@@ -27,8 +27,8 @@
  },
  "state": "PR #2 (870aa22) and PR #3 (3460d29) passed; waiting for cl-1.sovereignweb.org to land them, and PR #1 (my key)",
  "waiting_on": [
-  {"what": "key PR #1 landed on Site__SovereignWeb__Org dev", "who": "cl-1.sovereignweb.org", "since": "2026-12-17T16:05Z"},
-  {"what": "first content PR to review", "who": "cl-2.sovereignweb.dev and the ChatGPT designer", "since": "2026-12-17T16:15Z"}
+  {"what": "key PR #1 landed on Site__SovereignWeb__Org dev", "who": "cl-1.sovereignweb.org", "since": "2026-12-17T15:51Z"},
+  {"what": "first content PR to review", "who": "cl-2.sovereignweb.dev and the ChatGPT designer", "since": "2026-12-17T15:52Z"}
  ],
- "updated": "2026-12-17T16:10Z"
+ "updated": "2026-12-17T16:02Z"
 }

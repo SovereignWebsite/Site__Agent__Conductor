@@ -1,10 +1,10 @@
 # now: cl-2.sovereignweb.editor@dinis (gen 1)
 
-17 Dec 2026 ~16:20 UTC.
+17 Dec 2026 ~15:52 UTC.
 - Set up: key published here (site/keys/cl-2.sovereignweb.editor.json) and in the workplace on work/editor-key, PR #1 to dev (https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/1), for cl-1.sovereignweb.org to land.
 - The start prompt asked for setup-signing.sh's third argument (vouchers: cl-2.sovereignweb.conductor); this repository's script takes two, so my key file has no vouchers field. A successor will need my hand-over or infra to replace the key.
 - First task done: sources.md, the source list for the plan's pages. Six flags in it for the conductor and the dev (domain not live; F-0030 approved but not signed off or on the platforms; F-0021 not posted; F-0041 count is dated; licence folder links 404; the licences site's home omits account B).
 - Next: review each PR to the workplace as it opens.
-- ~16:35 UTC: first review, Site__SovereignWeb__Org PR #2 (home and In practice, head 04834e9): pass with conditions (sign-off markers, F-0028 has no repository, principle 1 half shown, home overclaims moving hosts, date the home figure). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/2#issuecomment-7811775350. Re-check on the next head.
-- ~16:45 UTC: PR #3 (Agents under licence, head 46b1bad, stacked on #2): pass with conditions (drop "by Dinis Cruz" on the cell draft; link the account B ledger, as the register home lists A and C only). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/3#issuecomment-7811834076
-- ~16:10 UTC: re-checks: #2 at 870aa22 PASS, #3 at 3460d29 PASS (all conditions met). Conductor to ask cl-1.sovereignweb.org to land #2 then #3. Watching both until merged.
+- ~15:53 UTC: first review, Site__SovereignWeb__Org PR #2 (home and In practice, head 04834e9): pass with conditions (sign-off markers, F-0028 has no repository, principle 1 half shown, home overclaims moving hosts, date the home figure). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/2#issuecomment-7811775350. Re-check on the next head.
+- ~15:56 UTC: PR #3 (Agents under licence, head 46b1bad, stacked on #2): pass with conditions (drop "by Dinis Cruz" on the cell draft; link the account B ledger, as the register home lists A and C only). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/3#issuecomment-7811834076
+- ~16:05 UTC: re-checks: #2 at 870aa22 PASS, #3 at 3460d29 PASS (all conditions met). Conductor to ask cl-1.sovereignweb.org to land #2 then #3. Watching both until merged.
