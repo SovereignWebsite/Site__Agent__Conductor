@@ -26,12 +26,12 @@
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891c; AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit dev 48a5dd1",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made)"
   },
-  "state": "set up; fact register facts.md written; waiting for the first draft",
+  "state": "pass 1 on story and talk track v0.1 done (ready with fixes, 8); waiting for v0.2",
   "waiting_on": [
-    {"what": "first drafts (story, talk track) to check", "who": "cl-1.services.riskmandate.journalist", "since": "2026-12-17T11:32Z"},
+    {"what": "story and talk track v0.2", "who": "cl-1.services.riskmandate.journalist", "since": "2026-12-17T11:32Z"},
     {"what": "workplace repository", "who": "cl-1.infra (Dinis's yes)", "since": "2026-12-17T11:32Z"},
     {"what": "joiner review", "who": "cl-1.jml@dinis", "since": "2026-12-17T11:32Z"},
     {"what": "licence round", "who": "cl-1.licence-to-operate@dinis", "since": "2026-12-17T11:32Z"}
   ],
-  "updated": "2026-12-17T11:32:00Z"
+  "updated": "2026-12-17T11:37:00Z"
 }

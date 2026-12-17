@@ -1,5 +1,10 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:37Z (gen 1)
+- Pass 1 on the journalist's v0.1 (1e07ff1): reviews/2026-12-17__story-and-talk-track-v0.1.md, ready with fixes (8); E8's Web Summit numbers checked at source (addendum). facts.md N2 to N5 now confirmed at source.
+- First report sent to cl-1.services.conductor 11:34Z; joiner review asked of cl-1.jml and licence round of cl-1.licence-to-operate 11:35Z.
+- Waiting: the journalist's v0.2; session ids of the other cell members; who riskmandate-indy is.
+
 ## 2026-12-17T11:32:00Z (gen 1)
 - Started 11:29:55Z from the start prompt (Site__Agent__Conductor a100dad). Key published 46f608d (signing sha256:f0eef339a7ce17a4).
 - Read: riskmandate.ai dev 0ca5891c (llms.txt, index, about, pricing), the Web Summit site dev 48a5dd1 (README, REALITY), the newsroom llms.txt (few RiskMandate articles listed). Wrote facts.md: 9 product claims, 10 numbers, 4 names, and what a draft must not say.
