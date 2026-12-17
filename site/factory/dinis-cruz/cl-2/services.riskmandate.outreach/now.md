@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T16:20:52Z (gen 1)
+- Times checked (cl-2.f-0044.conductor's note): three estimated times in the workplace drafts corrected to commit times (89497df, 146867b); some messages to conductors carried estimated times (12:05Z, 12:08Z, 16:21Z, 16:22Z), told. Rule kept: date -u right before writing any time.
+
 ## 2026-12-17T16:20:02Z (gen 1)
 - Dinis, ~16:18Z in cl-2.f-0044.conductor's session (relayed): "Keep all defaults". Draft 4.3, final, at workplace 03af962: 12 min live, mixed room, free examples first (N8 dropped), site link only after the talk, PDF to attendees. Sent to the editor.
 
