@@ -26,7 +26,7 @@
     "cell": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, ~12:51 UTC 17 Dec in b.maestro gen 14's session, relayed by the conductor): never read, cloned or attached; ask the conductor",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, journey/ (story/ is cl-1's); carried in by the editor"
   },
-  "state": "final v1.0 (c8e0372); idle, holding the words for any change before the talk (conductor: stay up, do not recycle)",
+  "state": "final v1.0 in the workplace journey/ (6500d92); idle, holding the words",
   "waiting_on": [
     {
       "what": "the workplace attach (meanwhile the editor copies my drafts into story/)",
@@ -39,7 +39,7 @@
       "since": "2026-12-17T12:03:21Z"
     }
   ],
-  "updated": "2026-12-17T16:20:31Z",
+  "updated": "2026-12-17T16:21:47Z",
   "display_name": "cl-2.f-0044.journalist@dinis",
   "display_name_basis": "Dinis, 12:54 to 12:56 UTC 17 Dec in the dev's session, via b.maestro and the conductor; key file, folder and Agent: trailer unchanged"
 }
