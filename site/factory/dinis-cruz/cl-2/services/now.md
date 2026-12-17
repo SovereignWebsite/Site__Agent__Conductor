@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:53Z (gen 4)
+
+- Site__Factory is for infra only (Dinis, 12:57 UTC per b.maestro's relay): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". My scratch clone is deleted. The rule is added to role.md, restart.md and all 9 start prompts. It was passed to the F-0044 five, the video agent (for editors 2 to 5), the Black Hat editor and Audo. I asked b.maestro for higgsfield.b's session id for paid-run reports.
+
 ## 2026-12-17 12:51Z (gen 4)
 - F-0041 delivery Signers GREEN (run 49975002607, head 7702eec; 59 signed, 6 overrides). No Pages workflow there.
 - Dinis (~12:55 by b.maestro's clock), verbatim: "for example I need a very simple and easy way to find the designer agents (i..e from link on site) so that can have a thread about this (what it looks like)". Asked the F-0044 dev for a "Who is working on this" panel on the home page and the cell view, from site/team.json, showing role, name, gen, status and an "Open its session" link for all five plus me, designer first. The designer is told to expect Dinis in its session.
