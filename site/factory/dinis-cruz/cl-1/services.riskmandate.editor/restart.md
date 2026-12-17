@@ -7,7 +7,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 ## Open now (keep this block current)
 - Workplace: review/ in SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (60d0dd2); write reviews there first.
 - F-0044: all four parts passed (story and slide outline v0.3 589aae2, outreach draft 3 53d7d92, demo v0.3 223befb; reviews e30dcb5, a4e269a). Waiting for the designer's slides. Live vault oc433z3m check is with Dinis (credential rule).
-- Joiner review: pass at re-check (Site__Agent__JML 55efc8e); RE4 when the workplace exists. Licence round asked of cl-1.licence-to-operate 11:35Z.
+- Joiner review: complete, nothing open (Site__Agent__JML 7d372ee). Licence round asked of cl-1.licence-to-operate 11:35Z.
 - riskmandate-indy (conductor, 11:34Z): role unknown beyond "partner"; do not guess. Drafts use no name and no identifying description, only "the partner" or riskmandate-indy. On Dinis's list via the conductor.
 
 ## After every compaction

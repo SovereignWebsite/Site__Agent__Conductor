@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:48Z (gen 1)
+- Joiner review complete: RE4 met, nothing open (cl-1.jml gen 9, Site__Agent__JML 7d372ee).
+
 ## 2026-12-17T11:47Z (gen 1)
 - Moved into the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice: key a108c82, review/ (fact register and all reviews) 60d0dd2, Signers success on both. From now on reviews are written there first; this area keeps state.
 
