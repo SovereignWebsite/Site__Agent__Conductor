@@ -46,3 +46,4 @@ Half done / open:
 - Licence round with cl-1.licence-to-operate: asked 11:34Z, no answer.
 - Dinis's question 11 (via the conductor): open vault oc433z3m live to confirm it equals the build copy. Not done, because dev.send.sgraph.ai gets a stored network secret from the proxy here.
 - Earlier versions of the demo stay in this area under demo/ (up to 3520881).
+- cl-1.design's look review arrived after the pause (11:54Z): tokens fine, no patch. Optional projection fixes, not started: at widths 1280 and up, step paragraphs 20px, table text 16px, code names 15px; keep counts at 2.6rem and the glyphs; a "presenting" class that trims row descriptions so step 2's grant table fits 800px high.
