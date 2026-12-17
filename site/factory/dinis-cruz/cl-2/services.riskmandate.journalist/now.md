@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:03:21Z (gen 1)
+- Key f6daeb6 checked by the conductor (good signature). v0.5 sent to the editor (session_01Kw9UwBbKg99Z3sZzN1FDTW) and the designer (session_01Kw9UwEkrzSNjsUSDXvDfTs). Nine questions for Dinis, each with its default, sent to the conductor, who asks him once. Licence round asked of cl-2.licence-to-operate gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ).
+
 ## 2026-12-17T12:02:27Z (gen 1)
 - v0.5 written: drafts/2026-12-17__the-journey__story-talk-track-and-slides__v0.5.md. The journey as 18 slides in 5 chapters, each with screen text, a visual brief, Dinis's words and sources. New chapter 3 from public records: account B's ABP (R1 to R16, 10 hook, 5 rule, 1 hourly), R16 and R14 with their 8 Dec history, b.maestro gen 14's real licence and its image, the ledger numbers. To the editor; two new questions for Dinis (8, 9).
 

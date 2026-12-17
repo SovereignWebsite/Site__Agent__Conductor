@@ -26,8 +26,13 @@
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, story/ (push for account B asked of infra by b.maestro)"
   },
-  "state": "set up; drafting v0.5 (the journey as a slide deck) from cl-1's v0.4",
+  "state": "v0.5 (52071cc) with the editor and designer; waiting on review, Dinis's answers, workplace push, licence round",
   "waiting_on": [
+    {
+      "what": "editor review of v0.5",
+      "who": "cl-2.services.riskmandate.editor",
+      "since": "2026-12-17T12:03:21Z"
+    },
     {
       "what": "push access to the workplace for account B",
       "who": "infra, asked by b.maestro",
@@ -40,9 +45,9 @@
     },
     {
       "what": "licence round on account B",
-      "who": "cl-2.services.conductor names the issuer",
-      "since": "2026-12-17T11:58Z"
+      "who": "cl-2.licence-to-operate gen 16",
+      "since": "2026-12-17T12:03:21Z"
     }
   ],
-  "updated": "2026-12-17T12:00:20Z"
+  "updated": "2026-12-17T12:03:21Z"
 }
