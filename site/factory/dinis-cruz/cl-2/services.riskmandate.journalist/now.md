@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:07:23Z (gen 1)
+- Signing checked: f6daeb6 to 83a3917 all verify against my own key (gpg.ssh.program ssh-keygen in this clone), after the cell-wide note on /tmp/code-sign.
+- Slide 9 conflict (designer): abp/policies.json v0.2.0 barriers are 10 hook, 4 rule, 1 check (R13), 1 review (R10); the generated b-abp.md labels R13 a rule (my 10/5/1). Proposed the source figures to the editor; v0.7 once it confirms.
+
 ## 2026-12-17T12:06:31Z (gen 1)
 - Editor: v0.5 ready with fixes (workplace review/2026-12-17__journey-v0.5.md, 6329388); every chapter 3 count matched the records. v0.6 applies J-1 to J-4 and V4-1: drafts/2026-12-17__the-journey__story-talk-track-and-slides__v0.6.md. To the editor to carry into story/.
 
