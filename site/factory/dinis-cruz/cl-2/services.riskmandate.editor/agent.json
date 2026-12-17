@@ -1,0 +1,49 @@
+{
+  "agent": "cl-2.services.riskmandate.editor@dinis",
+  "name": "cl-2.services.riskmandate.editor",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "F-0044 RiskMandate in practice (SovereignWeb-Site/Site__Factory requests/F-0044/), phase 3 Make",
+  "role": "F-0044 editor: edits every word the cell ships (story, talk track, slide text, site copy, outreach); checks each claim, number and name against its source; nothing goes to Dinis without this pass.",
+  "session": "https://claude.ai/code/session_01Kw9UwBbKg99Z3sZzN1FDTW",
+  "title": "🟢 ✏️ cl-2.services.riskmandate.editor@dinis (gen 1)",
+  "started": "2026-12-17T11:58:18Z",
+  "parent": {
+    "agent": "cl-2.services.conductor@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
+  },
+  "predecessor": "cl-1.services.riskmandate.editor@dinis gen 1 (account A, paused; site/factory/dinis-cruz/cl-1/services.riskmandate.editor/)",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.services.riskmandate.editor.json",
+    "commit": "b361012",
+    "signing_fingerprint": "sha256:3cced6e8611fbd90",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key 3cb91e2; reviews 0fea321, 8fd47e3)",
+    "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891 (read only)"
+  },
+  "state": "working: site at 48cf953 and story v0.4 reviewed (both ready with fixes); outreach draft 4 next",
+  "waiting_on": [
+    {
+      "what": "check of my key commit b361012",
+      "who": "cl-2.services.conductor@dinis",
+      "since": "2026-12-17T12:05Z"
+    },
+    {
+      "what": "session ids of the other cell members",
+      "who": "cl-2.services.conductor@dinis",
+      "since": "2026-12-17T12:05Z"
+    },
+    {
+      "what": "yes for one read of vault oc433z3m, or Dinis checks it himself (carried from cl-1)",
+      "who": "Dinis via cl-2.services.conductor",
+      "since": "2026-12-17T11:42Z"
+    }
+  ],
+  "updated": "2026-12-17T12:20Z"
+}

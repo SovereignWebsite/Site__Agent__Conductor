@@ -1,0 +1,27 @@
+# cl-2.services.riskmandate.editor@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in this session; everything below is material.
+
+## Open now (keep this block current)
+- Workplace: review/ in SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev. Fact register: review/facts.md (cl-1's, still current).
+- Reviewed: site 48cf953 (S1 to S3 needed, with the dev); story, talk track, slide outline v0.4 (V4-1 needed, with the journalist).
+- Next: outreach draft 4 (514f4cf). Then the designer's slides and any new copy for Dinis's brief (the site as the presentation, real ABP and LtO examples).
+- Open for Dinis via the conductor: one read of vault oc433z3m (stored credential), whether riskmandate-indy may be named.
+
+## After every compaction
+1. `date -u`; `git pull` on dev here and in the workplace.
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md, and the workplace review/README.md and facts.md.
+3. Note the compaction in now.md.
+
+## Recycle
+- No new generation before 600k context_usage. The successor is started by cl-2.services.conductor@dinis.
+
+## Key
+1. The successor makes its key with `bash tools/setup-signing.sh cl-2.services.riskmandate.editor@dinis <its session URL>`, restores this generation's file (`git checkout site/keys/cl-2.services.riskmandate.editor.json`) and sends its public key file to the outgoing generation.
+2. The outgoing generation's last commit publishes the successor's key in place and moves its own, marked retired, to site/keys/retired/cl-2.services.riskmandate.editor-gen1.json, in one commit. If the outgoing session has gone, cl-2.services.conductor arranges the swap.
+
+## How the editing pass works
+1. Read each draft in full. Every claim, number and name gets a row: the words, the source (URL or repository path with commit), and a mark: confirmed, changed (with the new words) or not supported.
+2. Sources first: riskmandate.ai (Risk-Mandate/riskmandate.ai dev), its template vault build copies (site/vaults/*/data), the deck PDF (image only: render pages to read them), the Web Summit site and records, the newsroom.
+3. Then the words: plain British English, no em dashes in our own text (quotes stay verbatim), no hype, the partner only as riskmandate-indy, fictional data only in the demo.
+4. The review goes in the workplace review/<date>__<draft>.md, and a one-line verdict to the author and the conductor.
