@@ -4,12 +4,13 @@
 Session: https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7. Parent: cl-3.maestro@dinis gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg).
 **No successor (Dinis, 14 Dec 2026 ~12:53 UTC, Site__Agent__Maestro CLAUDE.md 569d767):** maestros and conductors do not recycle; this session keeps running and lets auto compaction happen. After each compaction (the SessionStart compact hook, tools/after-compact.sh, kept by infra): run date -u, re-read this block, now.md, setup.json, role.md and the last 40 lines of messages.md, check get_session, and record the compaction (time, tokens before and after) in now.md and messages.md. Commit and push state as you go.
 Agents (each keeps the 600k recycle; this conductor starts their successors on Dinis's yes): cl-3.services.video gen 2 (session_01Kw9UwEcVi87p7QEjCa6K8t), cl-3.services.video-analysis gen 1 (session_01Kw9UwFDxAfbPwxyYLHkbpq, F-0034), cl-3.suno gen 2 (session_01Kw9UwBCp6hw8hs21UL9cxA), cl-3.elevenlabs gen 1 (session_01Kw9UwEr2oibpuUBzFHJJye). Video gen 1 (session_01Kw9UwC7i3XuzvZgFa5csvp) idle, final check passed, archive on Dinis's word.
+Site__Factory: never read, clone, attach or write (infra's alone, Dinis 17 Dec, Maestro 20cf07b); ask infra.
 Open items: see now.md.
 
 ## Earlier hand-overs
 
 A new generation takes over by:
-1. Reading setup.json, agent.json and now.md in this area, then Site__Factory CLAUDE.md, team/pipeline/flow.md and board.json.
+1. Reading setup.json, agent.json and now.md in this area, (Site__Factory is never read: infra's alone, 17 Dec, Maestro 20cf07b; ask infra for a delivery's registration or phase).
 2. Making its own key with tools/setup-signing.sh (a key ends with its session) and publishing it as its first commit here (and in Site__Factory keys/ if push works).
 3. Updating setup.json (session, generation, key) and passing the licence round again if anything changed.
 4. Telling cl-3.maestro its session id and key fingerprints.
