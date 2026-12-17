@@ -1,5 +1,11 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 17 Dec 2026, 13:20 UTC (date -u)
+- R12 complete for site/: images load from public-read vault nrbm73f2 (designer 485c237, reader from higgsfield.b, credited; read key at site/data/vault.json); the 17 files removed from git with no history rewrite (be68ef3, 0b7785a, a80d2c8); only card.png stays, a listed exception. The 16 demo screens stay until the talk. Home image checked live by me (blob, 1920 px).
+- Vault register entry for nrbm73f2 with b.maestro to forward to b.vault.keeper.
+- Editor passed journey v0.12 (fbe18f0) and rechecked my licence pages (6e37153, f6a7b87). Slide 12 links to /licences/b.maestro-gen14/.
+- team.json names me (designer c86d5c5). Nothing in the cell waits on me; all waits on Dinis's answers.
+
 ## 17 Dec 2026, 13:13 UTC (date -u)
 - Correction: my messages to the cell at ~13:10 to 13:12 carried times 13:14 to 13:17 written without date -u; the real times are the commit times here. I run date -u before every time from now on.
 - Editor passed both licence detail pages (workplace ee27615), re-verifying 7cfa285 and d59fa7f itself. Journalist v0.12 (61e0fe1) links slide 12 to /licences/b.maestro-gen14/, with the editor.
