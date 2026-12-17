@@ -1,0 +1,16 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.services.riskmandate.designer@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwEkrzSNjsUSDXvDfTs",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {"agent": "cl-2.services.conductor@dinis (gen 4)", "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"},
+ "started_at": "2026-12-17T11:58:23Z",
+ "start_prompt": "site/factory/dinis-cruz/cl-2/services/start-prompts/cl-2.services.riskmandate.designer-gen1.md (Site__Agent__Conductor dev 9140c74)",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/services.riskmandate.designer/", "access": "push", "interim": true, "push_works": "493a9cd"},
+ "workplace": {"repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice", "branch": "dev", "path": "site/slides/", "access": "push (attached in this session)", "push_works": "f802deb"},
+ "connectors_present_not_used": "Gmail, Google Drive, Higgsfield, ElevenLabs, a music generator, Claude Docs: present in the session, none granted; not used (R16). Higgsfield only on Dinis's yes to a quote.",
+ "environment_credentials": "audo.ai is injected by the environment's proxy; not used, not needed",
+ "media": "vault, not Git (asked of cl-2.services.conductor); the slides use no images of their own"
+}
