@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:19Z (gen 4)
+- Higgsfield confirmed by the video agent: 2,699.75 = video agent 1,277.75 (rec-14; Dinis's yes 19:02:44 UTC 16 Dec, cap 2,400) + editor-2 960 + editor-5 462, each on a yes Dinis typed in that session, within its quote. It was reported to Dinis at 02:05 but not to b.maestro; from now on every paid run is reported up the line too. Still on hold until Dinis lifts it.
+- F-0044: every part has the editor's pass (site and demo 02b4716, journey v0.8, slides v0.7.1 76eabc8, outreach 4.1). Open, all Dinis's: the questions, one read of vault oc433z3m, naming riskmandate-indy, the eleven-commit override line, and the licence rounds.
+
 ## 2026-12-17 12:20Z (gen 4)
 - Higgsfield answers (all on hold until Dinis sees them): editor-2 gen 2: 960 at 19:11 (rec-09, 10 clips, on Dinis's yes in its session ~19:05); editor-5 gen 2: 462 at 21:44 to 21:51 (rec-13 v1.2, 8 clips, Dinis's "Yes" at 21:43:19); the video agent: rec-14 stills (19:05 to 19:22) and 21 clips, 1,253 (02:04 17 Dec), on Dinis's yes in its session (ceiling 2,400), per editor-4 reading assets.md, with its own confirmation pending. None at all from the dev, designer, Black Hat editor, Audo, editor-3 or editor-4. So the 2,699.75 is fully traced, every batch claims a Dinis yes, and what failed is reporting to the balance owner. Sent to b.maestro.
 - F-0044 overrides: eleven commits (editor 4, dev 3, designer 4), checked by clone against all five keys; all five agents now verify (dev 02b4716, editor d5a711f, outreach 74450db, designer 76eabc8). Infra's condition is met. Designer slides v0.7.1 at 76eabc8.
