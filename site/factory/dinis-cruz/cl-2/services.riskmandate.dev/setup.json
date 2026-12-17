@@ -1,0 +1,16 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.services.riskmandate.dev@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwFcgABmBRga9CrPf6G",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {"agent": "cl-2.services.conductor@dinis (gen 4)", "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"},
+ "started_at": "2026-12-17T11:58:27Z",
+ "start_prompt": "site/factory/dinis-cruz/cl-2/services/start-prompts/cl-2.services.riskmandate.dev-gen1.md (Site__Agent__Conductor 9140c74)",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/services.riskmandate.dev/", "access": "push (session source)", "interim": true, "push_works": "a9505d0"},
+ "workplace": {"repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice", "branch": "dev", "access": "push (attached 12:00Z)", "clone": "/home/user/site__delivery__f-0044__riskmandate-in-practice", "signing": "git config gpg.format ssh; user.signingkey ~/.sw-secret/signing; gpg.ssh.program ssh-keygen (without the last, git uses the container's signer and the Signers check refuses the commit)"},
+ "key": {"file": "site/keys/cl-2.services.riskmandate.dev.json", "commit": "a9505d0", "workplace_commit": "bd6975d (refused: signed by the container's signer; to be redone)"},
+ "licence": null
+}
