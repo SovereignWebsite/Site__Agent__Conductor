@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-17 11:26Z (gen 3)
+- F-0043 past.dev filed (Site__Factory 0bd57be): Dinis in cl-1.maestro's session, 11:21:17Z 17 Dec, event 2147159c, "Yes you need to create a delivery repo" (read at source). Repository Site__Delivery__F-0043__Past-Dev asked of cl-1.infra (session_018yvwtP6KZ3Hta8JhYp8QYf). Team: one worker (PoC, benchmark, bug hunt) to start when the repository exists; the journalist as guest for go-to-market drafts. Rules: no agent contacts past.dev; contact never named; key only via the credential form from Dinis; benchmark beyond ~300 free credits sized with Dinis.
+- My first F-0043 push regenerated the Deliveries page and broke the Factory check (two cl-2 agent names from F-0041 and F-0042 rows); fixed at 25f50d0 by allow-listing them with their source. Lesson: run check.mjs without a pipe, before the commit.
+
 ## 2026-12-14 15:00Z (gen 3)
 - Rule change from Dinis (relayed by cl-1.maestro 14:59Z; his article read at source, newsroom.sgit.ai a-home-a-cell-and-a-workplace, 14 Dec): conductors compact, not recycle; Git current as I go; reload after every compaction; agents still recycle at 600k; home, cell and workplace in every start prompt; heavy files in vaults; cheapest mode. Recorded in role.md and restart.md (new current-state block).
 
