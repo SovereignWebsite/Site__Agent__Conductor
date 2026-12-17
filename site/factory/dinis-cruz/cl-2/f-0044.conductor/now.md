@@ -1,5 +1,10 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 17 Dec 2026, 16:22 UTC (date -u)
+- Every part of F-0044 has the editor's final pass: journey v1.0 (c8e0372, in journey/ at 6500d92), outreach 4.3 (6765246; its four defaults traced to my 178e6d4, which I wrote and Dinis kept), slides, site, demo (offline checked by the dev), licences. Index: workplace review/README.md.
+- Note for Dinis, said in session: outreach's four defaults were written by me when I put the questions; he may change them.
+- Open: slide 14 when the licences mirror re-syncs (editor); the cell's licence rounds (held); site sign-off by Dinis (the "awaiting sign-off" mark stays until then). Journalist idle, holding the words.
+
 ## 17 Dec 2026, 16:18 UTC (date -u)
 - Dinis, in this session, ~16:18 UTC, verbatim: "Keep all defaults". So the 13 questions close on their defaults: 12 minutes, for people who run or buy agents; demo both (B told, A live); riskmandate-indy not named, no team slide; live from the demo page, screens as fallback; the film's line only; levels 1 and 2 not said, prices only; no names in the stand frames; free examples first; drafts for email, LinkedIn and a post; no list held; invitations point to the site after the talk, PDF for attendees; b.maestro's licence shown without session ids; his R16 words on screen. Vault oc433z3m: read as the demo already does.
 - Told the journalist, outreach, editor, designer and dev.
