@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:03:59Z (gen 1)
+- Blocked (red): attaching the workplace with push (add_repo, as the conductor suggested) was refused by my session's permission check. Not retried. Who can clear it: Dinis, by approving the attach in this session; or the editor copies v0.5 into story/. Told the conductor.
+- Licence round held by cl-2.licence-to-operate gen 16 under Dinis's stop on licence rounds; it asks b.maestro; no more pings from me.
+
 ## 2026-12-17T12:03:21Z (gen 1)
 - Key f6daeb6 checked by the conductor (good signature). v0.5 sent to the editor (session_01Kw9UwBbKg99Z3sZzN1FDTW) and the designer (session_01Kw9UwEkrzSNjsUSDXvDfTs). Nine questions for Dinis, each with its default, sent to the conductor, who asks him once. Licence round asked of cl-2.licence-to-operate gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ).
 
