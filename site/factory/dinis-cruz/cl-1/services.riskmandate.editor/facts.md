@@ -37,6 +37,13 @@ What the public sources say about RiskMandate, each with where it was read. A dr
 | P3 | The partner in F-0044 is named only as riskmandate-indy until Dinis confirms (start prompt rule). Who that is: asked of the conductor. | start prompt | rule |
 | P4 | The Web Summit film "Know the Reach" is credited on the site to a named film-maker; reuse the credit only as the site gives it. | site/index.md | read |
 
+## The Gmail shape: two vaults, two sets of counts
+| # | Claim | Source | Status |
+|---|---|---|---|
+| G1 | Public template page text: "Six it can do. One you asked for. Four nothing bounds."; renders live from vault oc433z3m | site/abp-vault-claude-gmail-connector.md lines 5, 29 | read (vault itself not opened) |
+| G2 | Repository instance vaults-instances/claude-gmail-connector--customer-draft: excess 4, unbounded 3, aligned 2, shortfall 0; mandate "a draft for the customer to correct", from "the call of 16 September" | data/delta.json, data/mandate.json | read; whether it may be shown is open with Dinis |
+| G3 | Google's consent screen on 16 Sep 2026: three scope lines pre-ticked under "Select all"; unticking the two send scopes would make sending a boundary | grant.json (send.message.world) | read |
+
 ## Things a draft must not say (no source found)
 - Any named customer, any revenue, any number of paying customers, any insurer partnership or policy written. The site says the website cell is "a proposal and nothing has been sold yet" (AgentiCCells) and levels 1 and 2 are "specified, never run".
 - That RiskMandate enforces or blocks (F4: it does not; hooks and SHarness do, and SHarness binds nothing yet).

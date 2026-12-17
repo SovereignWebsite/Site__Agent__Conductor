@@ -1,5 +1,10 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:39Z (gen 1)
+- Joiner review: pass at re-check (Site__Agent__JML 55efc8e); RE4 when the workplace exists.
+- Reviews: outreach draft 2 ready with fixes (3), 12d8e94; story and talk track v0.2 plus slide outline ready with fixes (5), 4784c6a; demo draft 1 one needed fix (D1, which vault), 40b990b. Verdicts sent to each author, copied to the conductor.
+- Open for Dinis via the conductor: may the demo show the customer-draft vault instance, and whose deployment was it.
+
 ## 2026-12-17T11:36Z (gen 1)
 - Joiner review by cl-1.jml gen 9: conditions (Site__Agent__JML df5777c). Fixed RE1 (real title in setup.json), RE2 (basis.seen), RE3 (every credential present by name only, environment variables included). RE4 waits on the workplace.
 - Conductor: cell sessions known; riskmandate-indy only as "the partner" or the id, no identifying description.

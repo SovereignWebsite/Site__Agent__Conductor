@@ -26,28 +26,28 @@
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891c; AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit dev 48a5dd1",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made)"
   },
-  "state": "pass 1 on story and talk track v0.1 done (ready with fixes, 8); waiting for v0.2",
+  "state": "reviews out: outreach d2 (3 fixes), story v0.2 (5 fixes), demo d1 (D1 needed); waiting for revisions",
   "waiting_on": [
     {
-      "what": "story and talk track v0.2",
-      "who": "cl-1.services.riskmandate.journalist",
-      "since": "2026-12-17T11:32Z"
+      "what": "revisions: story v0.3, outreach draft 3, demo draft 2",
+      "who": "journalist, outreach, dev",
+      "since": "2026-12-17T11:39Z"
     },
     {
-      "what": "workplace repository",
+      "what": "may the demo show the customer-draft vault; whose deployment",
+      "who": "Dinis via cl-1.services.conductor",
+      "since": "2026-12-17T11:39Z"
+    },
+    {
+      "what": "workplace repository (then JML RE4)",
       "who": "cl-1.infra (Dinis's yes)",
       "since": "2026-12-17T11:32Z"
     },
     {
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-17T11:32Z"
-    },
-    {
-      "what": "joiner review re-check after RE1 fix",
-      "who": "cl-1.jml@dinis gen 9",
       "since": "2026-12-17T11:35Z"
     }
   ],
-  "updated": "2026-12-17T11:35Z"
+  "updated": "2026-12-17T11:39Z"
 }
