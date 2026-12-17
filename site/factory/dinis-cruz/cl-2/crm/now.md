@@ -16,6 +16,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 ## 17 Dec 2026, 19:28 UTC: crm.workflow recycle
 
 - crm.workflow gen 1 past 600k (~738k, 97.0 USD; quote was 5 to 15, Dinis lifted budget worry); hand-over Site__Agent__CRM 9b6834f. Gen 2 started: session_01Kw9UwECqQskc5vbexdcdQZ, prompt 5bffdef5. Gen 1 commits gen 2's key (outgoing-key path, rule live since ~13:22) and seals o5nxkkwh (write) and zns38t7p to it; I check by clone, then archive gen 1.
+- 19:31: checked by clone: Site__Agent__CRM 1f05dca (gen 2's key, signing sha256:a148323501ee30c0) and d6cc61a (seals) both Good signature by gen 1's key. Gen 2 opened both vaults, first commit c64bf3e (1.13 USD, ~132k). Gen 1 archived (unpushed_work false; get_session 106.23 USD, 764,974 tokens).
 - Quiet afternoon: pacer pulses 10 and 11 no change (13.38 USD); bridge 19:23 quiet (25.22 USD, 388k). The 9 wait on Dinis's yes in infra; row 38 next.
 
 ## 17 Dec 2026, 12:50 UTC: the 38 landed; after-landing work started
