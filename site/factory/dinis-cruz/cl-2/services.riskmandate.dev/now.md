@@ -1,6 +1,6 @@
 # cl-2.services.riskmandate.dev@dinis: now
 
-Updated 2026-12-17T12:57:34Z (date -u).
+Updated 2026-12-17T12:58:21Z (date -u). Name: cl-2.f-0044.dev@dinis (key name unchanged). Focus: the site build and the demo only; the cell view, team panel, observatory embed, media and Higgsfield handed to the designer at 13:03Z.
 
 **Live (workplace dev, signed with my key, deploys green since the signer overrides):**
 - slides/ build layer (473bb47)
