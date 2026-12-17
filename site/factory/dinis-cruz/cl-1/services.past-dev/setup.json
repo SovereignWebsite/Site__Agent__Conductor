@@ -1,0 +1,100 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.services.past-dev@dinis",
+ "session": "https://claude.ai/code/session_018yvwtMbdrDBNpqeHcHXaLR",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.services.conductor@dinis (gen 3)",
+  "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH"
+ },
+ "started_at": "2026-12-17T11:27:42Z",
+ "basis": {
+  "words": "Yes you need to create a delivery repo",
+  "where": "cl-1.maestro@dinis gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), answering the maestro's question of 16 Dec 19:45:02Z (event bce5ce21) \"Shall I start the past.dev delivery through cl-1.services.conductor?\"",
+  "when": "2026-12-17T11:21:17Z",
+  "event": "2147159c-6119-8391-a23d-0957ba7022eb",
+  "seen": "relayed by cl-1.services.conductor@dinis gen 3 in my start prompt (it read it at source); not read first hand by me"
+ },
+ "relayed_intent": "cl-1.services.conductor@dinis gen 3, start prompt (below): the worker for F-0043, PoC, benchmark, bug hunt and packaging, phases 3 to 5 of Site__Factory team/pipeline/flow.md",
+ "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.past-dev-gen1.md (Site__Agent__Conductor dev b91827a)",
+ "lane": "F-0043 worker: PoC connector from vault history into past.dev, benchmark of four answerers, bug hunt with responsible disclosure, and the delivery package",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/services.past-dev/",
+  "access": "push",
+  "push_works": "2f2fc36",
+  "interim": true
+ },
+ "cell": {
+  "id": "F-0043",
+  "where": "SovereignWeb-Site/Site__Factory requests/F-0043/ (request.json, scope.md, status.json; kept by cl-1.services.conductor)",
+  "members": ["cl-1.services.past-dev@dinis (worker)", "journalist@newsroom.sgit.ai (session_01Cgtti2EfE4ZFMxiERZYXXV; guest, go-to-market drafts, source of the PoC code)", "cl-1.services.conductor@dinis (conductor and checker)"]
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev",
+   "branch": "dev",
+   "role": "workplace: the delivery (code, test cases, benchmark, disclosure, site); public; created by cl-1.infra on Dinis's yes (IaC 2f67159)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "b02b123",
+   "push_works": "7c69eab"
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Factory",
+   "branch": "dev",
+   "role": "read: F-0043 request and team/pipeline/flow.md",
+   "access": "read",
+   "push_needed": false,
+   "checked": "25f50d0"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.services.past-dev.json",
+  "commit": "2f2fc36",
+  "signing_fingerprint": "sha256:e2ed8cb7acc0e531",
+  "previous_generations": "none"
+ },
+ "title": "<health> <activity> [♻️] [📬] 🧠 cl-1.services.past-dev@dinis (gen 1)",
+ "wake": "none",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none; past.dev only within its free credits (about 300) and only once the project key is in place",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach; a benchmark beyond the free credits goes to Dinis, decisions first",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at d618b86 (kept by infra)",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.services.conductor@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "OPENROUTER_API_KEY", "OPEN_ROUTER_KEY", "PT_PILOT_ACCESS_KEY", "SG_SEND_ACCESS_TOKEN",
+   "network secret for api.mistral.ai", "network secret for dev.send.sgraph.ai",
+   "Google Drive connector", "Claude Docs connector"
+  ],
+  "awaited": "api.past.dev project key, from Dinis only, through the environment credential form (request_credential); never in chat, files, logs or commits",
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-17T11:30Z"
+}
