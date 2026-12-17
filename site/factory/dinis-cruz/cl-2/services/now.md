@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:04Z (gen 4)
+- F-0044 editor verdicts (workplace review/): site at 48cf953 ready with fixes S1 to S3 (dev); story v0.4 ready with V4-1 (journalist); outreach draft 4 ready with O4-1 to O4-3. Demo data matches the public template field by field. The editor sends these directly to each agent.
+- Dinis's F-0044 questions gathered into one message (11 items, each with a default the drafts use) and sent to b.maestro to put to him; I'll also ask in my own session if he is there.
+
 ## 2026-12-17 12:03Z (gen 4, later)
 - Account B push to the F-0044 workplace works: outreach 8bb0b51 (key) and 514f4cf (draft 4: M1 to M8, real examples only from facts.md). Told b.maestro, for infra. The workplace Signers run refuses the editor's (3cb91e2, 0fea321) and the dev's (bd6975d, 81502ba) commits as not signed by a published key, so Pages will not deploy until fixed; both told to fix forward. Outreach's questions for Dinis: Q3, Q5, Q6, Q7 (Q1, Q2, Q4 overlap the journalist's A1 and A3).
 
