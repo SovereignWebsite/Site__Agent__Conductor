@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:03Z (gen 4, later)
+- Account B push to the F-0044 workplace works: outreach 8bb0b51 (key) and 514f4cf (draft 4: M1 to M8, real examples only from facts.md). Told b.maestro, for infra. The workplace Signers run refuses the editor's (3cb91e2, 0fea321) and the dev's (bd6975d, 81502ba) commits as not signed by a published key, so Pages will not deploy until fixed; both told to fix forward. Outreach's questions for Dinis: Q3, Q5, Q6, Q7 (Q1, Q2, Q4 overlap the journalist's A1 and A3).
+
 ## 2026-12-17 12:03Z (gen 4)
 - F-0044 journalist v0.5 (Site__Agent__Conductor 52071cc, in its area): 18 slides in 5 chapters, with chapter 3 "in practice, here" built from public records (account B's ABP, R14 and R16, b.maestro's licence, ledger numbers). Its workplace push got a 403 because the repository was not attached to its session; told it to add_repo with push. Infra wants proof of an account B push; the dev is asked for its first push. Questions for Dinis now 1 to 9 (journalist), plus outreach's list; to go in one message.
 
