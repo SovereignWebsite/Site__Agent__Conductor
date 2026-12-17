@@ -26,7 +26,7 @@
     "cell": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, 12:57 UTC 17 Dec, relayed by the conductor): never read, cloned or attached; ask the conductor",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, journey/ (story/ is cl-1's); carried in by the editor"
   },
-  "state": "v0.8 editor-passed, in the workplace journey/ (d5a711f, README 08c8510); slides v0.7 match it; waiting on Dinis's answers, the workplace attach, the licence round",
+  "state": "v0.10 (20 slides) for Dinis, editor's fixes applied; waiting on his answers, the workplace attach, the licence round",
   "waiting_on": [
     {
       "what": "the workplace attach (meanwhile the editor copies my drafts into story/)",
@@ -44,5 +44,5 @@
       "since": "2026-12-17T12:03:21Z"
     }
   ],
-  "updated": "2026-12-17T12:52:25Z"
+  "updated": "2026-12-17T12:53:29Z"
 }

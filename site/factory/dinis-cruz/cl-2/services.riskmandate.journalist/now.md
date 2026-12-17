@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:53:29Z (gen 1)
+- Editor reviewed v0.9; v0.10 applies J9-1 (signing line) and J9-2 (licence line as cell.json has it) on slide 20, and corrects a time I had taken from a message instead of date -u.
+
 ## 2026-12-17T12:52:25Z (gen 1)
 - Dinis, 12:57 UTC (relayed by the conductor), verbatim: "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". I never read, cloned or attached it; the references in agent.json and setup.json are removed. Anything needed from it goes through the conductor.
 
