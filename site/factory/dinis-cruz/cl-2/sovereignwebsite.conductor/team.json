@@ -1,0 +1,13 @@
+{
+ "schema": "cell/1",
+ "cell": "sovereignwebsite.org website cell",
+ "workplace": "SovereignWebsite/SovereignWebsite__Org",
+ "conductor": {"name": "cl-2.sovereignwebsite.conductor@dinis", "gen": 1, "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW"},
+ "members": [],
+ "guests": [
+  {"role": "ChatGPT designer and developer", "via": "cl-2.crm.chatgpt (session_01Kw9UwFPRgjXpBF91W9qXnD), Site__Agent__CRM-ChatGPT", "how": "GitHub pull requests on the workplace; to be confirmed with the bridge"}
+ ],
+ "planned": ["cl-2.sovereignwebsite.designer", "cl-2.sovereignwebsite.dev", "cl-2.sovereignwebsite.editor (as needed, on Dinis's yes to the plan)"],
+ "past": ["conductor.b@SovereignWebsite.dinis (first version of sovereignwebsite.org, 19 to 20 Nov 2026)"],
+ "updated": "2026-12-17T15:55Z"
+}

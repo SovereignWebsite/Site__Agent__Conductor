@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.sovereignwebsite.conductor@dinis",
+ "name": "cl-2.sovereignwebsite.conductor",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "sovereignwebsite.org: the website agile cell",
+ "role": "Conductor of the agile cell that works on https://sovereignwebsite.org; Dinis's point of contact for it.",
+ "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW",
+ "started": "2026-12-17T15:43:45Z",
+ "started_by": {"agent": "b.maestro (gen 14)", "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"},
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "b.maestro gen 14",
+ "key": {"file": "site/keys/cl-2.sovereignwebsite.conductor.json", "commit": "5495c64", "signing_fingerprint": "sha256:ada8f3936053fe82", "note": "A session key: it ends with this session."},
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+  "workplace": "SovereignWebsite/SovereignWebsite__Org dev (GitHub Pages, CNAME sovereignwebsite.org); push access asked of cl-2.infra",
+  "never": "SovereignWebsite/Site__Factory (infra's alone)"
+ },
+ "cell": "team.json in this area",
+ "state": "set up; gathering materials and planning",
+ "waiting_on": [
+  {"what": "push access to SovereignWebsite__Org and any registration", "who": "cl-2.infra", "since": "2026-12-17T15:55Z"},
+  {"what": "how the ChatGPT designer and developer are reached", "who": "cl-2.crm.chatgpt", "since": "2026-12-17T15:55Z"}
+ ],
+ "updated": "2026-12-17T15:55Z"
+}

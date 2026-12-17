@@ -1,0 +1,19 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.sovereignwebsite.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {"agent": "b.maestro (gen 14)", "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"},
+ "started_at": "2026-12-17T15:43:45Z (get_session)",
+ "basis": {
+  "words": "also can you start (or restart) an agent (part of an website agile cell to work on https://sovereignwebsite.org since as you can see on what we have been doing here and on the social we know have pretty amazing materials) / please try to leverage the ChatGPT designer and developer on this site to",
+  "who": "Dinis Cruz", "where": "b.maestro gen 14's session", "when": "~15:43 UTC 17 Dec 2026"
+ },
+ "repositories": {
+  "push": ["SovereignWebsite/Site__Agent__Conductor (home)", "SovereignWebsite/SovereignWebsite__Org (workplace, once infra grants it)"],
+  "read": ["SovereignWebsite/Site__Agent__Maestro", "SovereignWebsite/Site__Agent__CRM-ChatGPT", "SovereignWebsite/Site__Agent__Social"],
+  "never": ["SovereignWebsite/Site__Factory (infra's alone)"]
+ },
+ "rules_read": "Site__Agent__Maestro dev CLAUDE.md and account-b/learnings.md (signing trap), 17 Dec ~15:45 UTC"
+}
