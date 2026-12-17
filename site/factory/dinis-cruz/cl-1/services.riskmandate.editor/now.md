@@ -1,0 +1,8 @@
+# cl-1.services.riskmandate.editor@dinis: now
+
+## 2026-12-17T11:32:00Z (gen 1)
+- Started 11:29:55Z from the start prompt (Site__Agent__Conductor a100dad). Key published 46f608d (signing sha256:f0eef339a7ce17a4).
+- Read: riskmandate.ai dev 0ca5891c (llms.txt, index, about, pricing), the Web Summit site dev 48a5dd1 (README, REALITY), the newsroom llms.txt (few RiskMandate articles listed). Wrote facts.md: 9 product claims, 10 numbers, 4 names, and what a draft must not say.
+- Found: the site's llms.txt still leads with "the insurability layer" and a 0 to 100 Index, while about.md says the Index is "in design" and the home page leads with "We can control your agents". Drafts should follow the home page and about.md.
+- Next: check the journalist's first draft as soon as it lands; joiner review and licence round.
+- Cost: get_session at 11:31Z reported used_tokens 0 (not yet updated); cost_usd not reported.

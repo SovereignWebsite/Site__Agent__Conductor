@@ -1,0 +1,71 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.services.riskmandate.editor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtM1UJ46D76cN3rsheA",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.services.conductor@dinis (gen 3)",
+  "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH"
+ },
+ "started_at": "2026-12-17T11:29:55Z",
+ "basis": {
+  "words": "Actually can you help me with another delivery, we should have a cell here that can take it, which is the creation of a demo and presentation for RiskMandate in practice, we will need a journalist, editor, outreach, dev and designer ... I'm doing this presentation in a hit, so can you start the delivery and agents (and cell if needed ) now",
+  "where": "cl-1.maestro gen 2's session, https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+  "when": "2026-12-17T11:27:34Z",
+  "event": "1e9e8217-2834-877e-84ed-e11a5b163c97",
+  "seen": "relayed by cl-1.services.conductor gen 3 in my start prompt (it read it at source); not read first hand by me"
+ },
+ "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.editor-gen1.md (Site__Agent__Conductor dev a100dad)",
+ "lane": "Editor in the F-0044 cell (RiskMandate in practice: demo and presentation): check every claim, number and name in the story, talk track, slides and outreach drafts against its source, mark each confirmed, changed or not supported, and fix the words; nothing goes to Dinis without my pass.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/services.riskmandate.editor/",
+  "access": "push",
+  "interim": true,
+  "push_works": "46f608d"
+ },
+ "cell": "F-0044 in SovereignWeb-Site/Site__Factory requests/F-0044/ (kept by cl-1.services.conductor)",
+ "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; asked of cl-1.infra, waits on Dinis's yes)",
+ "working_repositories": [
+  {"repo": "Risk-Mandate/riskmandate.ai", "branch": "dev", "role": "source: the product and its site", "access": "read", "push_needed": false, "checked": "0ca5891c"},
+  {"repo": "AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit", "branch": "dev", "role": "source: the Web Summit 2026 site", "access": "read", "push_needed": false, "checked": "48a5dd1"},
+  {"repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice", "branch": "dev", "role": "workplace, once made", "access": "push", "push_needed": true, "checked": "not yet made"}
+ ],
+ "key": {
+  "file": "site/keys/cl-1.services.riskmandate.editor.json",
+  "commit": "46f608d",
+  "signing_fingerprint": "sha256:f0eef339a7ce17a4",
+  "previous_generations": "none"
+ },
+ "title": "<health> <activity> ✍️ cl-1.services.riskmandate.editor@dinis (gen 1)",
+ "wake": "none",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle",
+  "compact_hook": "tools/after-compact.sh in this home (present at a100dad)",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.services.conductor@dinis"
+ },
+ "licence": {"file": "", "commit": "", "state": "not yet asked"},
+ "credentials_used": {
+  "used": ["GitHub through the session's git and gh"],
+  "present_not_used": ["Google Drive connector", "Claude Docs connector", "proxy credential for api.mistral.ai", "proxy credential for dev.send.sgraph.ai"],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-17T11:31Z"
+}
