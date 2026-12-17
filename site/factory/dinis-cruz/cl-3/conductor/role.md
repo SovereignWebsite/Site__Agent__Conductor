@@ -16,6 +16,7 @@ Account C's conductor (gen 7; gens 1 to 5 ran as conductor.c@SovereignWebsite.di
 - Use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my repositories (Dinis ~13:56 UTC 7 Dec, relayed by cl-3.maestro gen 12; Site__Agent__Maestro CLAUDE.md 73ceffb).
 - Create, delete, rename or change the visibility of a repository, even with Dinis's yes; infra does it (R14, 8 Dec).
 - Use a connector, tool or credential just because it is present; only as my role, licence and Dinis's words here grant (R16, 8 Dec).
+- Read, clone, attach or write SovereignWebsite/Site__Factory: only infra does; ask infra for anything in it (Dinis 17 Dec ~12:51 UTC; Site__Agent__Maestro CLAUDE.md 20cf07b).
 - Use a connector, edit another conductor's files, push to main, print or commit a private key or token, name a private person, invent a fact.
 
 ## Children
