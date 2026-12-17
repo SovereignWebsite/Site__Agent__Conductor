@@ -14,7 +14,12 @@
    "gen": 1,
    "start_prompt": "start-prompts/editor-gen1.md",
    "session": "https://claude.ai/code/session_01Kw9UwF8dCG1Z2fBBKKtm72",
-   "started": "2026-12-17T15:48Z"
+   "started": "2026-12-17T15:48Z",
+   "key": {
+    "commit": "04f43a1",
+    "signing_fingerprint": "sha256:db8f6329b812a5da"
+   },
+   "state": "set up; sources.md af3fc54; reviewing PR #2"
   },
   {
    "role": "dev",
@@ -25,9 +30,10 @@
    "started": "2026-12-17T15:48Z",
    "key": {
     "commit": "020edbf",
-    "signing_fingerprint": "sha256:32a10757b928a4b9"
+    "signing_fingerprint": "sha256:32a10757b928a4b9",
+    "workplace_commit": "17386eb"
    },
-   "state": "set up 15:49 UTC; first PR in progress (work/dev-home-in-practice)"
+   "state": "PR #2 open (home + In practice); next Agents under licence"
   }
  ],
  "guests": [
@@ -41,6 +47,10 @@
  "past": [
   "conductor.b@SovereignWebsite.dinis (first version of sovereignwebsite.org, 19 to 20 Nov 2026)"
  ],
- "updated": "2026-12-17T15:55Z",
- "route": "PRs to Site__SovereignWeb__Org dev, landed by cl-1.sovereignweb.org, until cl-1 answers b.maestro's proposal (account B keeps it)"
+ "updated": "2026-12-17T15:54Z",
+ "route": "PRs to Site__SovereignWeb__Org dev, landed by cl-1.sovereignweb.org, until cl-1 answers b.maestro's proposal (account B keeps it)",
+ "open": [
+  "no vouchers on editor or dev keys: this home's setup-signing.sh takes two arguments; ask infra how to add the conductor as voucher",
+  "editor flags: F-0030 not on any platform (link the delivery page); F-0021 films not posted; date the F-0041 count; licence folder URLs 404 on licences-to-operate (link licence.json); that site's home lists accounts A and C, not B"
+ ]
 }
