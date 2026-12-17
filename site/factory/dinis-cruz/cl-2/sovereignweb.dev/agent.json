@@ -26,18 +26,18 @@
     "workplace": "SovereignWebsite/Site__SovereignWeb__Org: branches work/dev-<topic>, PRs to dev, landed by cl-1.sovereignweb.org@dinis; never push to its dev or main",
     "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org)"
   },
-  "state": "PR #2 open (home and In practice), waiting on the editor's pass",
+  "state": "PR #2 (home, In practice) and PR #3 (Agents under licence, stacked on #2) open; both watched; waiting on the editor",
   "waiting_on": [
     {
-      "what": "editor's pass on PR #2",
+      "what": "editor's pass on PRs #2 and #3",
       "who": "cl-2.sovereignweb.editor@dinis",
       "since": "2026-12-17T15:52Z"
     },
     {
-      "what": "landing PR #2 on dev",
+      "what": "landing #2 then #3 on dev",
       "who": "cl-1.sovereignweb.org@dinis",
       "since": "2026-12-17T15:52Z"
     }
   ],
-  "updated": "2026-12-17T15:52Z"
+  "updated": "2026-12-17T15:55Z"
 }
