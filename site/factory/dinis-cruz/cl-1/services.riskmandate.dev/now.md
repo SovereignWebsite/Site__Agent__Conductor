@@ -1,6 +1,6 @@
 # cl-1.services.riskmandate.dev@dinis: now
 
-## 2026-12-17T11:37Z (gen 1)
+## 2026-12-17T11:36Z (gen 1)
 - Demo draft pushed 4a5e763: demo/index.html (one self-contained page, offline, seven steps: start, shape, grant, mandate, delta, barriers, licence) and demo/README.md (what is fictional, what is quoted, how the delta is computed). html-validate and axe pass on the page; no console errors.
 - Asked: JML joiner review (cl-1.jml) and licence round (cl-1.licence-to-operate) at 11:34Z; first and second reports sent to the conductor.
 - Fixed: my commit 8808509 left agent.json and now.md empty (a script truncated them before reading); restored here from f82fb82 and brought up to date.

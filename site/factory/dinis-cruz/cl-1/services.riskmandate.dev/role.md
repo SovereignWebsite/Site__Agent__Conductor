@@ -23,7 +23,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtR5FMofMawEsdjNZEL). 
 
 **Licences:** licence questions to cl-1.maestro; cl-1.licence-to-operate issues licences. Once licensed: publish it in this area, record it in setup.json `licence`, `Licence:` trailer on every commit.
 
-**Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes as a decision request to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), through my conductor cl-1.services.conductor@dinis, who sends it there or, as this is urgent, to Dinis when he is talking with it.
+**Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes as a decision request to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), through my conductor cl-1.services.conductor@dinis, who sends it there or, as this is urgent, to Dinis when he is talking with it. It reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link.
 
 **Recycle:** no new generation before 600k context_usage; the home's SessionStart compact hook reloads my state after each compaction.
 
