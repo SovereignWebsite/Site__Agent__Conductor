@@ -4,7 +4,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep current)
 - PR #2 (home, In practice) and PR #3 (Agents under licence, stacked on #2) on Site__SovereignWeb__Org; both watched (subscribe_pr_activity); editor reviews, cl-1.sovereignweb.org lands #2 then #3.
-- Next: Films (plan.md page 5): stills with links, no embeds, no paid generation.
+- Films: branch work/dev-films (stacked on #3), PR to open (creation returned HTTP 500 at ~16:05 UTC 17 Dec).
 
 ## Set up a clone
 1. `date -u`. Home: this repository on dev. Workplace: clone https://github.com/SovereignWebsite/site__sovereignweb__org to /home/user/site__sovereignweb__org after add_repo (access push).
