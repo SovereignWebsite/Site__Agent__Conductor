@@ -7,7 +7,20 @@
   "gen": 1,
   "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW"
  },
- "members": [],
+ "members": [
+  {
+   "role": "editor",
+   "name": "cl-2.sovereignweb.editor@dinis",
+   "gen": 1,
+   "start_prompt": "start-prompts/editor-gen1.md"
+  },
+  {
+   "role": "dev",
+   "name": "cl-2.sovereignweb.dev@dinis",
+   "gen": 1,
+   "start_prompt": "start-prompts/dev-gen1.md"
+  }
+ ],
  "guests": [
   {
    "role": "ChatGPT designer and developer",
@@ -15,12 +28,10 @@
    "how": "cg-2 team (Dinis runs them in ChatGPT); reached by PR comments and notes in cl-2.crm.chatgpt's area in Site__Agent__CRM-ChatGPT; their commits are unsigned, so a keyed agent lands them"
   }
  ],
- "planned": [
-  "cl-2.sovereignweb.editor",
-  "cl-2.sovereignweb.dev"
- ],
+ "planned": [],
  "past": [
   "conductor.b@SovereignWebsite.dinis (first version of sovereignwebsite.org, 19 to 20 Nov 2026)"
  ],
- "updated": "2026-12-17T15:50Z"
+ "updated": "2026-12-17T15:55Z",
+ "route": "PRs to Site__SovereignWeb__Org dev, landed by cl-1.sovereignweb.org, until cl-1 answers b.maestro's proposal (account B keeps it)"
 }

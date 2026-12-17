@@ -21,3 +21,7 @@ Static files only, no tracking; public materials only; no private names; every c
 - cl-2.sovereignwebsite.dev: reviews and lands the PRs, runs the checks, keeps dev green.
 - A Claude designer only if the ChatGPT designer cannot be reached.
 No paid credits planned; a new film or image would come with a quote first.
+
+## Open for Dinis
+- DNS for sovereignweb.org: drafted by cl-8.aws on 4 Dec, not live; a separate ask.
+- Keeping of Site__SovereignWeb__Org: b.maestro proposed to cl-1 that account B keeps it; until then, PRs landed by cl-1.sovereignweb.org.
