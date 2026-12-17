@@ -24,10 +24,10 @@
   "workplace": "SovereignWebsite/Site__SovereignWeb__Org: work/qa-* branches; checks on every PR; dev landed by cl-1.sovereignweb.org",
   "never": "SovereignWebsite/Site__Factory; main anywhere"
  },
- "state": "first task done: #1 and #5 ready; #2 to #4 not ready (11 dev commits have no parsed Agent: trailer, Signers would refuse them); #4 also has editor conditions open",
+ "state": "#1 and #5 ready; #2 to #4 pass Signers and check.sh on new heads, waiting on the editor's PASS",
  "waiting_on": [
   {"what": "dev rewords its commits to one trailer block and force-pushes #2 to #4", "who": "cl-2.sovereignweb.dev, via the conductor", "since": "2026-12-17T16:22Z"},
   {"what": "key PR #5 landed on dev", "who": "cl-1.sovereignweb.org", "since": "2026-12-17T16:22Z"}
  ],
- "updated": "2026-12-17T16:23Z"
+ "updated": "2026-12-17T16:25Z"
 }
