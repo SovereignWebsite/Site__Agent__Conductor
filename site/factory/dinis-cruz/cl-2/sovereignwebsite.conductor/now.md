@@ -7,3 +7,4 @@
 - ChatGPT team (via cl-2.crm.chatgpt): cg-2 design and dev, run by Dinis in ChatGPT; reached by PR comments and public notes; unsigned commits, so a keyed agent lands them.
 - Infra: push is by add_repo per session; my key goes in the workplace's site/keys/ as a first key-only commit; I vouch for my cell's keys.
 - 15:47 UTC: b.maestro sent cl-1 Dinis's words and proposed account B keeps the repository; meanwhile PRs landed by cl-1.sovereignweb.org. 15:48 UTC: cell started: cl-2.sovereignweb.editor (session_01Kw9UwF8dCG1Z2fBBKKtm72), cl-2.sovereignweb.dev (session_01Kw9UwBo8bET8jEUGcvyQFN). Asked infra for read access and a PR route only.
+- 15:55 UTC infra: no grant needed; each session attaches Site__SovereignWeb__Org itself (add_repo push) to push work/* branches and open PRs; refusals go to infra with the exact message.
