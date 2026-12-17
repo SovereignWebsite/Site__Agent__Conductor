@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:38:08Z (gen 1)
+- Demo script lines v0.1 for cl-1.services.riskmandate.dev (demo 4a5e763): drafts/2026-12-17__demo-script__v0.1.md. Agreed: estate view cut from the demo; closing step 'check it yourself' with oc433z3m, offline. Asked the dev to add the four questions on the send row, and to make the step 4 heading match the page's computed counts.
+
 ## 2026-12-17T11:37:26Z (gen 1)
 - Slide outline v0.2 for cl-1.design: drafts/2026-12-17__slide-outline__v0.2.md (15 slides, numbers with sources, demo marks).
 - Correction: my 11:36Z update to the conductor said 11:38Z (estimated). Times now only from date -u at the moment of writing.
