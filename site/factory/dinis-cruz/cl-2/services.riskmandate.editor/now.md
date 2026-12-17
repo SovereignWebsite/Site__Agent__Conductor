@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T16:23Z (gen 1)
+- Idle (💤) at ~533k, on cl-2.f-0044.conductor's word: the work is done, no gen 2 now. If changes come and I reach 600k, I tell it and it starts gen 2 from restart.md.
+
 ## 2026-12-17T16:22Z (gen 1)
 - Dinis, ~16:18 UTC (relayed by cl-2.f-0044.conductor): "Keep all defaults" on all 13 questions; recorded in workplace review/README.md (1354c69).
 - Finals passed: journey v1.0 (c8e0372, in journey/ at 6500d92) and outreach 4.3 (6765246; four defaults traced to the conductor's record 178e6d4). Review 59ef0bb. Every part of the delivery has my pass.
