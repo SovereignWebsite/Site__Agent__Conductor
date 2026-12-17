@@ -41,6 +41,7 @@
 
 ## 17 Dec 2026
 - 15:58Z observability hand drain at Dinis's ask (its session): 59 pending, 59 kept, 0 undecryptable, 0 rejected. 16 Dec: 26 views, 15 reads, 4 visitors, all direct, 15 automated; 17 Dec so far: 2 views, 1 read. sg-obs.yml still off.
+- 16:35Z Dinis here: "hi, how are we doing with adding those debug features to the site, I really want to understand where are the delays and what is going on here (pic1)" (picture: a saved result's edit view, 62/100 Fair, "Still working on the last request. Wait a moment.", the busy message in site/js/mks-store.mjs). Debug mode and Requests to Google exist since cl-1 (HANDOVER section 5). Asked the keeper for a timeline of that flow and a proposal of debug features (no build until Dinis says yes).
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
