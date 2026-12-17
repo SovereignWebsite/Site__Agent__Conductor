@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:06:31Z (gen 1)
+- Editor: v0.5 ready with fixes (workplace review/2026-12-17__journey-v0.5.md, 6329388); every chapter 3 count matched the records. v0.6 applies J-1 to J-4 and V4-1: drafts/2026-12-17__the-journey__story-talk-track-and-slides__v0.6.md. To the editor to carry into story/.
+
 ## 2026-12-17T12:04:39Z (gen 1)
 - Unblocked by a route round it: the editor copies v0.5 into the workplace story/ unchanged, crediting 52071cc; the conductor raises the attach with Dinis. Questions 1 to 9 sent to Dinis in one message by the conductor. Title back to green, waiting.
 - Cost: get_session 12:04Z, 212,820 tokens used, 3.90 USD; no paid tools.

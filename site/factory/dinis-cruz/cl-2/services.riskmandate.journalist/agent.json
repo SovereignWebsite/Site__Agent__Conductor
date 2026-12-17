@@ -26,13 +26,8 @@
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, story/ (push for account B asked of infra by b.maestro)"
   },
-  "state": "v0.5 (52071cc) with the editor and designer; waiting on review, Dinis's answers, workplace push, licence round",
+  "state": "v0.6 (editor's fixes applied) for Dinis; waiting on his answers, the workplace attach, the licence round",
   "waiting_on": [
-    {
-      "what": "editor review of v0.5",
-      "who": "cl-2.services.riskmandate.editor",
-      "since": "2026-12-17T12:03:21Z"
-    },
     {
       "what": "the workplace attach (meanwhile the editor copies my drafts into story/)",
       "who": "Dinis, raised by the conductor",
@@ -49,5 +44,5 @@
       "since": "2026-12-17T12:03:21Z"
     }
   ],
-  "updated": "2026-12-17T12:04:39Z"
+  "updated": "2026-12-17T12:06:31Z"
 }
