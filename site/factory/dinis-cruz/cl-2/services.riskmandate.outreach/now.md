@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T12:57:57Z (gen 1)
+- Renamed for titles and messages: cl-2.f-0044.outreach@dinis (Dinis ~12:54 to 12:56Z in the dev's session, via b.maestro, relayed by the conductor). Title set. Key, folder and Agent: trailer unchanged.
+
 ## 2026-12-17T12:52:27Z (gen 1)
 - Dinis (~12:51Z in b.maestro gen 14's session, relayed): never access SovereignWebsite/Site__Factory; it is infra's only. I never read, cloned or attached it; the pointer in agent.json and setup.json is replaced, and the rule added to role.md.
 

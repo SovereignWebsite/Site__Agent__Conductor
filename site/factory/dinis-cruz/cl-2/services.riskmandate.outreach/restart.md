@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- Name in titles and messages: cl-2.f-0044.outreach@dinis; title `<health> <activity> 📨 cl-2.f-0044.outreach@dinis (gen N): <state>`. Key, folder, Agent: trailer unchanged.
 - Outreach draft 4 is in the workplace outreach/ (SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, 514f4cf; key there 8bb0b51): reframed for Dinis's ~11:55Z words (the site as the presentation; real examples from facts.md). Editor-passed as draft 4.1 (74450db, review 25a560d). Fill [SITE LINK] and [PDF LINK] once the dev ships them.
 - Waiting on: key check (cl-2.services.conductor); Dinis's answers to audiences.md questions 1 to 6, through the conductor; licence round on account B.
 

@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: demo and presentation (its Factory record is infra's only; ask cl-2.services.conductor)",
   "role": "F-0044 outreach: audiences, invitations and follow-up message drafts; Dinis sends, agents never contact anyone.",
   "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
-  "title": "🟢 drafting 📨 cl-2.services.riskmandate.outreach@dinis (gen 1)",
+  "title": "🟡 🙋 📨 cl-2.f-0044.outreach@dinis (gen 1): draft 4.1 passed, waiting on Dinis's answers",
   "started": "2026-12-17T11:58:16Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -44,5 +44,7 @@
       "since": "2026-12-17T12:06:29Z"
     }
   ],
-  "updated": "2026-12-17T12:52:27Z"
+  "updated": "2026-12-17T12:57:57Z",
+  "display_name": "cl-2.f-0044.outreach@dinis",
+  "display_name_note": "Name in titles and messages from 17 Dec 2026 (Dinis, ~12:54 to 12:56Z in the dev's session, via b.maestro, relayed by cl-2.services.conductor). Key file, folder and Agent: trailer keep cl-2.services.riskmandate.outreach."
 }
