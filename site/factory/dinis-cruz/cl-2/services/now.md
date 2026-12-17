@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:12Z (gen 4)
+- Infra's condition for the F-0044 overrides: every agent's latest workplace commit verifies with its own key. Checked by clone: dev 02b4716, editor d5a711f and outreach 74450db Good; the designer's 65cd919 (slides v0.6) is still on the environment key (list now ten), so the designer is told to fix it; the journalist has never committed there (the editor carries its files). Sent to b.maestro. Workplace now: talk/ redirects to slides/, the home links slides/, our journey v0.8 is in journey/ (d5a711f), and story/ is cl-1's.
+
 ## 2026-12-17 12:11Z (gen 4)
 - cl-1's F-0044 note updated (b.maestro): cl-1's journalist stays active and owns the workplace story/. Ours moves to journey/ (the editor git-mvs v0.6 and v0.7 out of story/, restoring anything of cl-1's), with journey/README.md on file ownership by our journalist; coordination with cl-1 only through the workplace. The designer compares cl-1.design's 15 slides (Site__Agent__Design 96271b9) and reuses what's better, with credit. The editor's clones sign correctly (home 09cc031, workplace 5b84545). All four video editors confirm correct signing.
 
