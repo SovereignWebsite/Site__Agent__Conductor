@@ -1,5 +1,10 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:32Z (gen 1)
+- story/ is cl-1's journalist's (b.maestro via the conductor). Moved our journey v0.8 to journey/ (d5a711f); confirmed nothing of cl-1's was overwritten (its files last changed at 64a0f46).
+- Site S1 to S3 applied by the dev (02b4716): passed (817131e). talk/ now redirects to slides/.
+- Next: the merged slides/ deck in journey/ v0.8's order.
+
 ## 2026-12-17T13:25Z (gen 1)
 - Journey v0.8 (journalist c429410: slide 9 words only) passed; carried into story/ in place of v0.7 (b1e32fb). The two phrases passed to the designer.
 
