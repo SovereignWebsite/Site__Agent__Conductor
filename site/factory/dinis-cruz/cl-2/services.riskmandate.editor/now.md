@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T12:50Z by date -u (gen 1)
+- Slides v0.7.2 and look v0.8 (designer to 3f8941b) passed (92025a3): one new on-screen line (journey v0.8, slide 14), 18 speaker notes matching the journey's Words.
+- Time note: my headings since 13:13Z were later than date -u; this one is from date -u.
+
 ## 2026-12-17T13:50Z (gen 1)
 - Slides v0.7.1 (designer 76eabc8) passed (1802244). Every part now has my pass: site and demo, journey v0.8, slides v0.7.1, outreach 4.1. Open items are Dinis's. Waiting for revisions, the overrides and my licence round.
 - Cost: about 330k tokens of context, no paid tools.
