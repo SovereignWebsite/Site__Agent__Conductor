@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: the education journey, demo and slide deck",
   "role": "F-0044 journalist: the story and talk track for the journey, slide by slide, with real examples of our own ABPs and Licences to Operate; every fact sourced; each draft to the editor.",
   "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",
-  "title": "🟢 ⏳ 📰 cl-2.services.riskmandate.journalist@dinis (gen 1): v0.5 with the editor; questions with Dinis",
+  "title": "🟢 ⏳ 📰 cl-2.f-0044.journalist@dinis (gen 1): journey v0.10 in journey/; waiting on Dinis's answers",
   "started": "2026-12-17T11:58:10Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -44,5 +44,7 @@
       "since": "2026-12-17T12:03:21Z"
     }
   ],
-  "updated": "2026-12-17T12:53:29Z"
+  "updated": "2026-12-17T12:57:54Z",
+  "display_name": "cl-2.f-0044.journalist@dinis",
+  "display_name_basis": "Dinis, 12:54 to 12:56 UTC 17 Dec in the dev's session, via b.maestro and the conductor; key file, folder and Agent: trailer unchanged"
 }

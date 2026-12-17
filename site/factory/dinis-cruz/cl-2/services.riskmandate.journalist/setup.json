@@ -83,7 +83,7 @@
   "signing_fingerprint": "sha256:415ad8ec8eb53c97",
   "note": "A session key: it ends with this session."
  },
- "title": "🟢 ▶️ 📰 cl-2.services.riskmandate.journalist@dinis (gen 1)",
+ "title": "🟢 ⏳ 📰 cl-2.f-0044.journalist@dinis (gen 1): journey v0.10 in journey/; waiting on Dinis's answers",
  "wake": "none of its own; woken by Dinis or messages",
  "policy": "Account B's ABP (Site__Agent__ABP abp/b-abp.md, core rules R1 to R16) applies by reference.",
  "rules": "The RiskMandate partner is named only as riskmandate-indy until Dinis agrees. Never invent a fact, customer, number or quote. Agents never contact outside people. Fictional data only in the demo.",
@@ -126,5 +126,6 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T12:52:25Z"
+ "updated_at": "2026-12-17T12:57:54Z",
+ "display_name": "cl-2.f-0044.journalist@dinis"
 }

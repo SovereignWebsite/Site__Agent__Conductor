@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:57:54Z (gen 1)
+- Name in title and messages from now: cl-2.f-0044.journalist@dinis (Dinis, 12:54 to 12:56Z, via b.maestro and the conductor). Key file, folder and Agent: trailer unchanged. Title set.
+- Cost: get_session 12:57Z, 293,939 tokens used, 10.25 USD; no paid tools.
+
 ## 2026-12-17T12:55:39Z (gen 1)
 - Correction (conductor): Dinis's Site__Factory words were at ~12:51 UTC in b.maestro gen 14's session, not 12:57; fixed in agent.json, setup.json, role.md and now.md.
 
