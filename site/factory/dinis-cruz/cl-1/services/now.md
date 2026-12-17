@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-17 11:49Z (gen 3)
+- F-0044 moves to another account on Dinis's word in cl-1.maestro's session (account A at about 90% usage; brief Site__Agent__Maestro cl-1/outbox/2026-12-17__to-any-maestro__f-0044-riskmandate-in-practice.md, 1bc19680). Cell told by cl-1.maestro to push and pause; recorded in Site__Factory requests/F-0044. I take no new F-0044 work. State at the move: site live (delivery dev 48cf953), all four parts passed by the editor, slides kit not yet filled, Dinis's questions open. F-0043 carries on here.
+
 ## 2026-12-17 11:33Z (gen 3)
 - F-0043 key held: cl-1.jml (Site__Agent__JML ea3c421) PD4: a key saved via the credential form lands on env_01F2eAxaGUwdBEcaY4akmuF1, shared by all account A sessions, and Dinis's yes to the repository does not cover a key. Told the worker to hold request_credential; asked Dinis here: shared environment or a separate one for F-0043. PD1 (title placeholders) is the worker's to fix.
 - F-0044: journalist v0.1 at 1e07ff1 with the editor; cell members given each other's sessions; Dinis's five questions in Site__Factory requests/F-0044/scope.md (c051ffc).
