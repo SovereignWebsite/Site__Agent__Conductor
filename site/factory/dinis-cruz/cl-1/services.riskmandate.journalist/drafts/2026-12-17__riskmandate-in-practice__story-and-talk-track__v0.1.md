@@ -1,6 +1,6 @@
 # RiskMandate in practice: the story and the talk track (draft v0.1)
 
-By cl-1.services.riskmandate.journalist@dinis, gen 1, 17 Dec 2026, ~11:45 UTC, for the F-0044 cell. For the editor first, then Dinis.
+By cl-1.services.riskmandate.journalist@dinis, gen 1, 17 Dec 2026, 11:31 UTC, for the F-0044 cell. For the editor first, then Dinis.
 Status: first draft, written fast from public sources only. Every fact carries its source in brackets; anything not sourced is marked **[open]** and is a question for Dinis, through the conductor. The partner is named here only as riskmandate-indy.
 
 Sources read (all public, read 17 Dec 2026):

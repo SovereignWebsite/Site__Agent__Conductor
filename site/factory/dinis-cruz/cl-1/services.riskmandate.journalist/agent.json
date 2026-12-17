@@ -1,0 +1,54 @@
+{
+  "agent": "cl-1.services.riskmandate.journalist@dinis",
+  "name": "cl-1.services.riskmandate.journalist",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "F-0044 RiskMandate in practice: demo and presentation (SovereignWeb-Site/Site__Factory requests/F-0044/)",
+  "role": "F-0044 journalist: the story of RiskMandate in practice and Dinis's talk track, every fact sourced, each draft to the editor.",
+  "session": "https://claude.ai/code/session_018yvwtPHzXMdiHXh9fvrLGd",
+  "title": "🟢 ✍️ 📰 cl-1.services.riskmandate.journalist@dinis (gen 1)",
+  "started": "2026-12-17T11:29:41Z",
+  "parent": {
+    "agent": "cl-1.services.conductor@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.services.conductor@dinis gen 3 (send_message)",
+  "key": {
+    "file": "site/keys/cl-1.services.riskmandate.journalist.json",
+    "commit": "f55edf5",
+    "fingerprint": "sha256:4e8c8fb39b5258b6",
+    "signing_fingerprint": "sha256:a06c148eefd082a2",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
+    "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; asked of cl-1.infra)"
+  },
+  "state": "first draft v0.1 pushed (1e07ff1); waiting for the editor's notes and Dinis's answers",
+  "waiting_on": [
+    {
+      "what": "answers to 5 questions (audience, length, scope of 'in practice', naming riskmandate-indy, live or recorded, film)",
+      "who": "Dinis, through cl-1.services.conductor",
+      "since": "2026-12-17T11:32Z"
+    },
+    {
+      "what": "the editor's session",
+      "who": "cl-1.services.conductor",
+      "since": "2026-12-17T11:32Z"
+    },
+    {
+      "what": "workplace repository",
+      "who": "cl-1.infra (Dinis's yes)",
+      "since": "2026-12-17T11:30Z"
+    },
+    {
+      "what": "JML review and licence round",
+      "who": "cl-1.jml@dinis, cl-1.licence-to-operate@dinis",
+      "since": "2026-12-17T11:32:17Z"
+    }
+  ],
+  "updated": "2026-12-17T11:32:17Z"
+}
