@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:51Z (gen 4)
+- F-0041 delivery Signers GREEN (run 49975002607, head 7702eec; 59 signed, 6 overrides). No Pages workflow there.
+- Dinis (~12:55 by b.maestro's clock), verbatim: "for example I need a very simple and easy way to find the designer agents (i..e from link on site) so that can have a thread about this (what it looks like)". Asked the F-0044 dev for a "Who is working on this" panel on the home page and the cell view, from site/team.json, showing role, name, gen, status and an "Open its session" link for all five plus me, designer first. The designer is told to expect Dinis in its session.
+
 ## 2026-12-17 12:50Z (gen 4)
 - Dinis in b.maestro's session (~12:50 UTC), verbatim: "lift the Higgsfield hold with the reporting rule". The hold is lifted. Rule: a quote and Dinis's yes in the spending session before a run; straight after, a report to higgsfield.b and b.maestro (job ids, credits, balance after, the yes). Passed to the video agent (for editors 2 to 5), the Black Hat editor, Audo (for its runs too) and the F-0044 designer and dev; added to all my start prompts. The balance is 58.52, so only F-0044's 480p set (34) fits.
 - New F-0044 work (Dinis, relayed by b.maestro): embed https://maestro.agent.sovereignweb.site/observatory/ on the site; add a live view of the F-0044 cell (five agents with role, gen, status, last commit; the path through review, licence and Pages); both as a page and as a journey slide, from public data only. The dev builds, the designer designs.
