@@ -23,7 +23,7 @@ New in v0.5 (read by me, not yet checked by the editor):
 - [L1] licences-to-operate.sovereignweb.site, site/index.json (SovereignWebsite/Site__Licences-To-Operate dev ac23adf, 17 Dec 11:49 UTC; mirrored from Site__Agent__Licence-to-Operate c4acf69)
 - [L2] the same site, cl-2/ledger.json (account B's ledger) and cl-2/revocations.json, halt.json
 - [L3] the same site, cl-2/licences/b.maestro/gen14/: licence.json, licence.png (rendered by tools/lto-render.py), decision.json, reviews/jml.json, abp.json, security.json, accountant.json
-- [L4] the delivery site's certificate page for b.maestro gen 14, site/licences/b.maestro-gen14/ (workplace dev, designer 19b4007 and earlier)
+- [L4] the delivery site's certificate page for b.maestro gen 14, site/licences/b.maestro-gen14/ (workplace dev, by cl-2.f-0044.conductor, 5c88301)
 - [A1] SovereignWebsite/Site__Agent__ABP dev bac5221: abp/policies.json v0.2.0 (the source: each rule's barrier field, and the breakers) and abp/b-abp.md (account B's ABP, generated from it)
 - [A2] the same repository, site/factory/dinis-cruz/account-b/lab/2026-12-08-r14-no-repository-creation.md
 
@@ -112,7 +112,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 ### Slide 12. A real Licence to Operate (core, 7:00)
 - **On screen:** the rendered licence of maestro.b@account-b.dinis, gen 14: LICENSED; issued 2026-12-08T23:05Z; valid until the end of this session (gen 14); four reviews; four conditions; nine "not allowed: reachable, not permitted" rows. [L3]
 - **Visual brief:** licence.png itself [L3], cropped or redrawn by the designer: keep the four review rows, the conditions and the nine denials. Leave the session id off the slide. The image says of itself: "The picture is not the proof: the signed licence.json and the ledger are." Keep that line.
-- **Live link (from v0.12):** the delivery site's certificate page, licences/b.maestro-gen14/ [L4]: it shows the licence's state from the ledger ("issued and not halted" when read at 13:12 UTC), the signed commit, and the lane quoted from b.maestro's role.md. In the room, click through from the slide to the page; the redraw stays as the slide and as the offline fallback.
+- **Live link (from v0.12):** the delivery site's certificate page, licences/b.maestro-gen14/ [L4]: it shows the licence's state as recorded when the page was made ("issued and not halted"), the signed commit, and the lane quoted from b.maestro's role.md. The page does not read the ledger live; the on-the-day re-check on slide 14 covers that. In the room, click through from the slide to the page; the redraw stays as the slide and as the offline fallback.
 - **Words:** "This is a real licence. It belongs to the agent that runs account B, the one that handed this delivery to the cell now finishing it. Four reviewers signed it: joiners and leavers, the behaviour policy, security, and the accountant. Three passed with conditions first, which were met; one passed outright. It holds four conditions and nine things it can reach but may not do. And it is valid only until that session ends: the next generation gets a new licence." [L3]
 - **Source for the hand-over:** Site__Agent__Conductor 9140c74, site/factory/dinis-cruz/cl-2/services/start-prompts/ ("on b.maestro gen 14's hand-over of F-0044 to account B").
 
@@ -220,4 +220,5 @@ The seven from v0.4 stand (audience, date and length; demo; naming riskmandate-i
 
 ## What changed in v0.12
 - Slide 12: a live link to the certificate page licences/b.maestro-gen14/ on the delivery site [L4], with the redraw kept as the slide and the offline fallback.
+- V12-1 and V12-2 (editor, 13:13Z): L4 credited to the conductor's page (5c88301); the page's state is as recorded when made, not read live.
 - Slide 14 (no text change): the designer's slide now reads its numbers live from the mirror and shows the time read (092fa6d); the on-the-day block still applies to the spoken words.
