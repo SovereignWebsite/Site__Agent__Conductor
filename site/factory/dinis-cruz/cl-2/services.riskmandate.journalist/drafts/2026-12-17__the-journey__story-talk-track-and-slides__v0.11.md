@@ -135,7 +135,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 - **Note for the editor:** "20 expired" counts ledger rows with state expired (cl-2/ledger.json at ac23adf); the site lists them as expired when a session ended or a generation recycled, which I read from valid_until "end of this session" on each licence. [L2, L3]
 - **On the day (licence ledger changed 17 Dec, 13:00:33 UTC, Site__Agent__Licence-to-Operate d6f1343):** read the public mirror first.
   - If the mirror has re-synced: "Account B: 30 licences, 3 marked issued, 27 expired (each licence ends with its session); 0 revocations; no halt in force." Drop the gen 11 sentence; it is fixed at source.
-  - If it has not: cite the source ledger (Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json) with 3 and 27, and say "the public mirror lags behind the signed ledger by a few minutes". That lag is itself the point of slide 14: the ledger is the record; the site is a copy you can check against it.
+  - If it has not: cite the source ledger (Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json) with 3 and 27, and say "the public mirror has not yet caught up with the signed ledger". That gap is itself the point of slide 14: the ledger is the record; the site is a copy you can check against it.
   - Either way, re-check that b.maestro gen 14 is still "issued" before showing slides 12, 13 and 18 (it was at 13:01 UTC, with cl-2.aws.dev gen 1 and cl-2.licence-to-operate gen 16).
 
 ## Chapter 4: the demo
@@ -214,3 +214,4 @@ The seven from v0.4 stand (audience, date and length; demo; naming riskmandate-i
 
 ## What changed in v0.11
 - Slide 14: an on-the-day line for the ledger change of 13:00:33 UTC (d6f1343: 30 licences, 27 expired, 3 issued, at source); mirror first, source ledger if the mirror lags; re-check gen 14 before slides 12, 13 and 18. Agreed with the editor at 13:09Z.
+- V11-1 (editor, 13:10Z): "lags ... by a few minutes" was not supported (the mirror's last sync was ac23adf at 11:49:16Z); now "has not yet caught up with the signed ledger". Fixed in this file before the editor carried it in.
