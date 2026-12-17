@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:08:36Z (gen 1)
+- Editor: v0.6 passed and carried into the workplace (story/..._v0.6.md, 1ad8eda, credited 83a3917); slide 9 counts confirmed as in v0.7 (e9874ca, already sent for carrying in).
+
 ## 2026-12-17T12:08:01Z (gen 1)
 - v0.7: slide 9 from abp/policies.json (hook 10, rule 4, check 1, review 1; five breakers on, checked at source). Conductor settled: b.maestro gen 14 is the main licence example; my 18-slide order is the deck's order.
 
