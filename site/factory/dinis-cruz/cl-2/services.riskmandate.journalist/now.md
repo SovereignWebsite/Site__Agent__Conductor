@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:12:34Z (gen 1)
+- Workplace: v0.8 in journey/ (editor d5a711f, git mv), journey/README.md (08c8510, from my 5db9d17); story/ holds only cl-1's files. Designer's slides v0.7 (e88746e) spot-checked against the journey: they match.
+
 ## 2026-12-17T12:11:32Z (gen 1)
 - b.maestro via the conductor: story/ is cl-1's journalist's folder (still active). Ours goes in journey/. Drafted drafts/journey/README.md (owners per path, how the journey relates to story/ v0.4); asked the editor to carry it in and to move v0.8 from story/ to journey/.
 
