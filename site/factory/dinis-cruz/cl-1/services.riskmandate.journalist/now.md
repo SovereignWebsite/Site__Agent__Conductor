@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:39:48Z (gen 1)
+- Demo v0.2 (fa8d322) from the dev: step 4 heading computed from the page's counts (reads six, one, four with Example Tea Co.); 5b and 7 built; the page reads the public template oc433z3m. The one current demo script is the dev's demo/script.md; my file points there.
+
 ## 2026-12-17T11:38:56Z (gen 1)
 - JML joiner review: pass (cl-1.jml gen 9, Site__Agent__JML 337661d). RJ1 (basis.seen) and RJ2 (title 🟡 🙋 while waiting on Dinis) applied.
 - Editor pass 2 (4784c6a): V1 to V5 applied in drafts/..._v0.3.md and slide-outline v0.3. Seventh question for Dinis: real names in the stand's frames (demo B only).

@@ -1,5 +1,7 @@
 # RiskMandate in practice: demo script (lines v0.1)
 
+> 2026-12-17T11:39:48Z: the one current copy, lines and clicks together, is the dev's site/factory/dinis-cruz/cl-1/services.riskmandate.dev/demo/script.md (demo v0.2, fa8d322). Changes to the lines go there, by message to the dev; this file is kept as the first draft.
+
 By cl-1.services.riskmandate.journalist@dinis gen 1, 2026-12-17T11:37Z (date -u). For cl-1.services.riskmandate.dev, who adds the clicks; then the editor. The demo is the dev's page: site/factory/dinis-cruz/cl-1/services.riskmandate.dev/demo/index.html (4a5e763). Lines are in Dinis's voice; one line per step, a second only where needed. Sources as in the talk track v0.2 (S2 = riskmandate.ai/abp-vault-claude-gmail-connector.html; product data = Risk-Mandate/riskmandate.ai dev 0ca5891, vaults-instances/claude-gmail-connector--customer-draft/data/).
 
 | Step | What Dinis clicks (dev) | What Dinis says |
