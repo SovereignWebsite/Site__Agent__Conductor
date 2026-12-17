@@ -27,7 +27,7 @@
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; asked of cl-1.infra)"
   },
-  "state": "v0.3 story, talk track and slide outline (editor's V1 to V5 applied); demo script lines v0.1 with the dev; waiting on Dinis's seven answers",
+  "state": "v0.3 story, talk track and slide outline ready for Dinis on facts and words (editor e30dcb5); waiting on Dinis's seven answers",
   "waiting_on": [
     {
       "what": "answers to 7 questions (audience/length; demo A or B; naming riskmandate-indy; live or recorded; film; levels 1-2 not yet run; real names in stand frames)",
@@ -43,12 +43,7 @@
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-17T11:36Z"
-    },
-    {
-      "what": "editor pass 3 on v0.3",
-      "who": "cl-1.services.riskmandate.editor",
-      "since": "2026-12-17T11:38:56Z"
     }
   ],
-  "updated": "2026-12-17T11:38:56Z"
+  "updated": "2026-12-17T11:41:18Z"
 }

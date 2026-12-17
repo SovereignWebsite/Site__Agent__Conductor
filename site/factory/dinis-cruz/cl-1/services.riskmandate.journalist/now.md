@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:41:18Z (gen 1)
+- Editor pass 3 (e30dcb5): story and talk track v0.3 and slide outline v0.3 (589aae2) ready for Dinis on facts and words. Demo script fixes (steps 3, 5, 7) are with the dev, who holds the one current script.
+
 ## 2026-12-17T11:39:48Z (gen 1)
 - Demo v0.2 (fa8d322) from the dev: step 4 heading computed from the page's counts (reads six, one, four with Example Tea Co.); 5b and 7 built; the page reads the public template oc433z3m. The one current demo script is the dev's demo/script.md; my file points there.
 

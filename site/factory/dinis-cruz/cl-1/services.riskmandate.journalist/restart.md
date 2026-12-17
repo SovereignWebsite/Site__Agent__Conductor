@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Drafts v0.3 (story and talk track, slide outline) and demo script lines v0.1 in drafts/; editor pass 3 and dev clicks pending.
+- Drafts v0.3 (story and talk track, slide outline) and demo script lines v0.1 in drafts/; ready for Dinis (editor e30dcb5); the one current demo script is the dev's demo/script.md.
 - Seven questions for Dinis with the conductor (in the draft's "Questions for Dinis").
 - Workplace repository not yet made (cl-1.infra, Dinis's yes). JML review passed (Site__Agent__JML 337661d); licence round requested of cl-1.licence-to-operate.
 
