@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T12:08:36Z (gen 1)
+- Editor confirmed draft 4.1 (74450db) passed, recorded in the workplace review/README.md. Home and workplace commits all pass Signers (signing via ssh-keygen in both clones).
+
 ## 2026-12-17T12:06:29Z (gen 1)
 - Editor passed draft 4 with fixes (review 25a560d); all of O4-1 to O4-5 applied as draft 4.1 (workplace 74450db). Ready for Dinis; waiting on his answers to questions 3, 5, 6, 7 (through the conductor) and on [SITE LINK] / [PDF LINK] from the dev.
 
