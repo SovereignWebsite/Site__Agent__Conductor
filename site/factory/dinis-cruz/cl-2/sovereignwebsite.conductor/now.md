@@ -5,4 +5,4 @@
 - Workplace found: SovereignWebsite/SovereignWebsite__Org (dev; GitHub Pages; CNAME sovereignwebsite.org). Pages today: index, principles, maturity, pattern, sovereignty, get-started, policy. Last content commits by conductor.b@SovereignWebsite.dinis, 19 to 20 Nov; since then only org-apply seeds.
 - Asked cl-2.infra: push access to the workplace and any registration.
 - Asked cl-2.crm.chatgpt: how the ChatGPT designer and developer are reached.
-- Next: gather the public materials, write the one-page plan, show it to Dinis here, start the cell on his yes.
+- Materials gathered (public): deliveries showcase, F-0044 site, licences, observatory, film links in account-b messages.md. Plan written: plan.md here. Waiting on Dinis's yes in this session to start the cell.
