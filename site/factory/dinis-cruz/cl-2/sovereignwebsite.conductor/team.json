@@ -34,6 +34,13 @@
     "workplace_commit": "17386eb"
    },
    "state": "PR #2 open (home + In practice); next Agents under licence"
+  },
+  {
+   "role": "qa",
+   "name": "cl-2.sovereignweb.qa@dinis",
+   "gen": 1,
+   "start_prompt": "start-prompts/qa-gen1.md",
+   "basis": "Dinis, this session ~16:20 UTC 17 Dec: \"Start QA agent\""
   }
  ],
  "guests": [
@@ -47,7 +54,7 @@
  "past": [
   "conductor.b@SovereignWebsite.dinis (first version of sovereignwebsite.org, 19 to 20 Nov 2026)"
  ],
- "updated": "2026-12-17T15:54Z",
+ "updated": "2026-12-17T16:20Z",
  "route": "PRs to Site__SovereignWeb__Org dev, landed by cl-1.sovereignweb.org, until cl-1 answers b.maestro's proposal (account B keeps it)",
  "open": [
   "no vouchers on editor or dev keys: this home's setup-signing.sh takes two arguments; ask infra how to add the conductor as voucher",
