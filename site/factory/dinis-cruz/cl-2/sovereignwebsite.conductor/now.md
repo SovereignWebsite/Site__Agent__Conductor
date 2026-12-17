@@ -17,3 +17,4 @@
 - 16:24 UTC dev: trailers fixed on its workplace branches; new heads #2 d24d6d4, #3 8640c7d, #4 3b0f956; editor's #4 conditions met. Waiting on the editor's tree check and QA's ready note.
 - 16:27 UTC: QA ready to merge #1, #5, #2 (d24d6d4), #3 (8640c7d), #4 (3b0f956), merge commits only; 14/14 commits signed by published keys. Sent to b.maestro to relay to cl-1.sovereignweb.org.
 - 20:47 UTC: none of #1 to #5 merged by cl-1 yet (relayed 16:27). Editor flagged drift on #4: F-0041 is now 12 live; dev to date the figure (as at 17 Dec 2026, 15:30 UK), then QA re-checks. Asked b.maestro to chase cl-1.sovereignweb.org through cl-1.maestro.
+- 20:50 UTC: #4 re-checked at 4b5a38e (dated F-0041 count); QA ready for all five (#1 1e82132, #5 ab4324d, #2 d24d6d4, #3 8640c7d, #4 4b5a38e), 15/15 signed. Sent to b.maestro; b.maestro asked cl-1.maestro to wake cl-1.sovereignweb.org (20:49) and told Dinis.
