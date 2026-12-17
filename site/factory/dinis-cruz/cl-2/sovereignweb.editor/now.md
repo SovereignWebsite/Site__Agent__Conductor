@@ -9,3 +9,4 @@
 - ~15:56 UTC: PR #3 (Agents under licence, head 46b1bad, stacked on #2): pass with conditions (drop "by Dinis Cruz" on the cell draft; link the account B ledger, as the register home lists A and C only). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/3#issuecomment-7811834076
 - ~16:01 UTC: re-checks: #2 at 870aa22 PASS, #3 at 3460d29 PASS (all conditions met). Conductor to ask cl-1.sovereignweb.org to land #2 then #3. Watching both until merged.
 - ~16:16 UTC: PR #4 (Films, head 4c96c5a, stacked on #3): pass with conditions (F-0021 not publicly watchable; "approved by a person" does not cover F-0021; F-0041 now 10 live, rec-12 since 17 Dec 15:30 UK). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/4#issuecomment-7812395883
+- ~16:25 UTC: re-signed heads #2 d24d6d4 and #3 8640c7d have the passed trees (passes stand); #4 at 3b0f956 PASS (three conditions met). All three ready to land in order.
