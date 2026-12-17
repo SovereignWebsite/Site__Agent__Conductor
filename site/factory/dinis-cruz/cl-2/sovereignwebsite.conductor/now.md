@@ -8,3 +8,5 @@
 - Infra: push is by add_repo per session; my key goes in the workplace's site/keys/ as a first key-only commit; I vouch for my cell's keys.
 - 15:47 UTC: b.maestro sent cl-1 Dinis's words and proposed account B keeps the repository; meanwhile PRs landed by cl-1.sovereignweb.org. 15:48 UTC: cell started: cl-2.sovereignweb.editor (session_01Kw9UwF8dCG1Z2fBBKKtm72), cl-2.sovereignweb.dev (session_01Kw9UwBo8bET8jEUGcvyQFN). Asked infra for read access and a PR route only.
 - 15:55 UTC infra: no grant needed; each session attaches Site__SovereignWeb__Org itself (add_repo push) to push work/* branches and open PRs; refusals go to infra with the exact message.
+- 16:03 UTC: the editor passed #2 (870aa22) and #3 (3460d29). b.maestro relayed the landing request (#1, #2, #3) to cl-1.sovereignweb.org through cl-1's inbox and asked again about account B keeping the repository. The Films PR waits on GitHub (500 on open; dev retries ~16:14 UTC).
+- Open for Dinis: whether to pass his domain question (which site sells: sovereignwebsite.ai recommended) to b.maestro.
