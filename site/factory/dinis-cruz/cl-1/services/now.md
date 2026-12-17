@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-17 11:33Z (gen 3)
+- F-0043 key held: cl-1.jml (Site__Agent__JML ea3c421) PD4: a key saved via the credential form lands on env_01F2eAxaGUwdBEcaY4akmuF1, shared by all account A sessions, and Dinis's yes to the repository does not cover a key. Told the worker to hold request_credential; asked Dinis here: shared environment or a separate one for F-0043. PD1 (title placeholders) is the worker's to fix.
+- F-0044: journalist v0.1 at 1e07ff1 with the editor; cell members given each other's sessions; Dinis's five questions in Site__Factory requests/F-0044/scope.md (c051ffc).
+
 ## 2026-12-17 11:31Z (gen 3)
 - F-0043 worker set up: key 2f2fc36 (signing sha256:e2ed8cb7acc0e531), area 3a09318, check-joiner 30 pass; JML and licence asked. Waits on the journalist's hand-over (TC1, TC2 files; TC3 to TC5 to build from the article) and then the api.past.dev key from Dinis (form after the header name is known). Go-to-market proposals already public in the article (#gtm); the journalist sends a markdown copy, the worker commits it.
 - F-0044 repository prepared by cl-1.infra, waits on Dinis's yes in its session.
