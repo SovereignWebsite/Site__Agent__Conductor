@@ -25,6 +25,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - 13:14: batch at infra for Dinis's yes: rows 31 to 36 and T1 (row 35 ChatGPT #13 PASS fae00ac; row 36 #14 vault part PASS fe554ca). In build: llm-dev T2 (#14 Ask part, on 36, ~2 to 3 USD); crm.dev row 37 PR #3 item 2 Today order (plan 50d5588, ~3 USD, screenshots for Dinis). Signers on Site__Agent__LLM: 9dbc800 passes; red only on 3 old cl-8 commits (override for Dinis if wanted).
 - 13:28: T2 (#14 Ask part, d1f7239; CONDITIONS b637f6e focus bug, fixed) and row 37 (PR #3 item 2 Today order; screenshots sent to Dinis) PASS d58b0fe; batch now rows 31 to 37, T1, T2 at infra for Dinis's yes. Signing check complete: all 8 cell agents OK. Vault tasks 17 of 22 done (crm.workflow).
 - 13:49: infra asked Dinis for the 9 (34, 31, 32, 33, 35, 36, T1, T2, 37 on 61d377b); row 38 M1 (PASS f225640, CI 51/51) waits for the next batch. Holding: crm.dev gen 3 (22.99 USD, 418,828 tokens), llm-dev gen 13 (7.67 USD, 263,674). crm.dev's #12 view to crm.workflow: keep it a study; Mark as read needs a decision on where read state lives.
+- 14:05 (infra): correction, the key rotation rule is already live (org apply sweep ~13:22, Tool 02fa04b); rotations may use the three paths now, hold lifted. The 9 pass 51/51 in both Chromiums, rebased onto 02fa04b; waiting on Dinis's yes.
 - Pacer wake re-enabled hourly (14 * * * *), next 13:14 UTC.
 
 ## 17 Dec 2026, 07:12 UTC: compacted; new ChatGPT branch routed
