@@ -1,5 +1,9 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 17 Dec 2026, 16:18 UTC (date -u)
+- Dinis, in this session, ~16:18 UTC, verbatim: "Keep all defaults". So the 13 questions close on their defaults: 12 minutes, for people who run or buy agents; demo both (B told, A live); riskmandate-indy not named, no team slide; live from the demo page, screens as fallback; the film's line only; levels 1 and 2 not said, prices only; no names in the stand frames; free examples first; drafts for email, LinkedIn and a post; no list held; invitations point to the site after the talk, PDF for attendees; b.maestro's licence shown without session ids; his R16 words on screen. Vault oc433z3m: read as the demo already does.
+- Told the journalist, outreach, editor, designer and dev.
+
 ## 17 Dec 2026, 13:53 UTC (date -u)
 - Key rotations no longer held: infra's rotation rule went live with the org apply at ~13:22 UTC (via services.conductor and b.maestro); the workplace signers.mjs carries it. Paths: outgoing key signs the next key file, a listed voucher, or infra.
 
