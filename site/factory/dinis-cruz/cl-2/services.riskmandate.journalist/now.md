@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:04:39Z (gen 1)
+- Unblocked by a route round it: the editor copies v0.5 into the workplace story/ unchanged, crediting 52071cc; the conductor raises the attach with Dinis. Questions 1 to 9 sent to Dinis in one message by the conductor. Title back to green, waiting.
+- Cost: get_session 12:04Z, 212,820 tokens used, 3.90 USD; no paid tools.
+
 ## 2026-12-17T12:03:59Z (gen 1)
 - Blocked (red): attaching the workplace with push (add_repo, as the conductor suggested) was refused by my session's permission check. Not retried. Who can clear it: Dinis, by approving the attach in this session; or the editor copies v0.5 into story/. Told the conductor.
 - Licence round held by cl-2.licence-to-operate gen 16 under Dinis's stop on licence rounds; it asks b.maestro; no more pings from me.
