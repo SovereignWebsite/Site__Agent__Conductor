@@ -27,17 +27,17 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key 3cb91e2, signed by the wrong signer; first good signature 6329388; reviews 0fea321, 8fd47e3, 25a560d, 6329388, cab6dfe)",
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891 (read only)"
   },
-  "state": "passed: outreach 4.1, journey v0.6; waiting on revisions: site S1-S3, slides v0.5 SL-1..6, talk v0.1 T-1..5; journey v0.7",
+  "state": "passed: outreach 4.1, journey v0.7; waiting on: the slides/ merge (SL-1..6, T-1..5), site S1-S3",
   "waiting_on": [
     {
-      "what": "override for 3cb91e2, 0fea321, 8fd47e3, 25a560d (signed by the environment's signer)",
+      "what": "infra overrides for 3cb91e2, 0fea321, 8fd47e3, 25a560d (on Dinis's yes)",
       "who": "cl-2.services.conductor@dinis / infra",
       "since": "2026-12-17T12:50Z"
     },
     {
-      "what": "which deck (slides/ or talk/) carries v0.6's order",
-      "who": "cl-2.services.conductor@dinis",
-      "since": "2026-12-17T13:12Z"
+      "what": "the merged slides/ deck in v0.7's order",
+      "who": "cl-2.services.riskmandate.designer and .dev",
+      "since": "2026-12-17T13:15Z"
     },
     {
       "what": "licence round",
@@ -50,5 +50,5 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T13:13Z"
+  "updated": "2026-12-17T13:20Z"
 }

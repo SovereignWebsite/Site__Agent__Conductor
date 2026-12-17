@@ -1,5 +1,10 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:20Z (gen 1)
+- Journey v0.7 (journalist e9874ca) passed; carried into the workplace story/ in place of v0.6 (5b84545).
+- Conductor decided: the designer's site/slides/ is the one presentation, in v0.7's order; the dev retires site/talk/ and merges into slides/. Next for me: review that merge.
+- Signing confirmed to the conductor: both clones verify (git verify-commit HEAD); the four early workplace commits get infra overrides on Dinis's yes.
+
 ## 2026-12-17T13:13Z (gen 1)
 - Passed: outreach draft 4.1 (74450db) and the journey v0.6 (journalist 83a3917), both with my fixes applied as worded. Carried v0.6 into the workplace story/ unchanged (1ad8eda), at the conductor's ask.
 - Slide 9 counts for v0.7: abp/policies.json (hook 10, rule 4, check 1, review 1), agreed with the journalist; the conductor settled the same, plus b.maestro gen 14 as the main licence and v0.6's order.
