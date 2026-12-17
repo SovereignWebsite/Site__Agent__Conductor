@@ -19,6 +19,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - crm.dev gen 3 queue: CI fix, then ChatGPT #13 and #14 (with the taskFile() anchor fix), PR #3 item 2, M1.
 - llm-dev gen 13 started for ChatGPT #15: session_01Kw9UwChTYkDQcmuCZkZjyw, prompt 0dda6f2d; key swap from gen 12, then archive gen 12.
 - 12:52: llm-dev key swap Site__Agent__LLM 9dbc800 checked by clone: Good signature by gen 12's retired key; gen 13 signing sha256:95a8e17dc12da496. Gen 12 final 41.19 USD, 650,442 tokens. Archive gen 12 once gen 13 confirms.
+- 12:54: gen 13 confirmed the swap by clone; gen 12 archived (unpushed_work false; get_session 49.77 USD, 692,502 tokens). Gen 13 building #15 (plan ~1 USD; leaves site/app to publish-app). 3 unit tests (outbox/Gmail-pin) fail on 61d377b: passed to crm.dev with the CI red.
 - Pacer wake re-enabled hourly (14 * * * *), next 13:14 UTC.
 
 ## 17 Dec 2026, 07:12 UTC: compacted; new ChatGPT branch routed
