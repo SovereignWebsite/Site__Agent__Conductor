@@ -1,5 +1,11 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 17 Dec 2026, 13:18 UTC
+- All five reported in. Designer: aws gen 3 expired and overview cards link to my detail pages (56a4929); slides UX live since 3f8c76b (mouse, keyboard, touch, counter, overview, full screen).
+- R12 settled by b.maestro (13:12Z): loader from Site__Platform__Higgsfield (ea47227), read key published on the site, vault on b.vault.keeper's register, files under 4 MB. Designer moves the 17 images; dev switches home.jpg and journey.js; editor checks. Demo screens stay until after the talk.
+- Asked the designer to name me in team.json and reseal 20q77mno and nrbm73f2's write key to me.
+- Questions to Dinis: 11 put at ~13:11, plus the journalist's 8 (licence image) and 9 (R16 quote on screen).
+
 ## 17 Dec 2026, 13:15 UTC
 - Hand-over from cl-2.services.conductor received (its now.md 54a2240). The deck is the designer's site/slides/ (20 slides, editor-passed); main licence example b.maestro gen 14.
 - Mandate pills on my licence pages now quote each agent's role.md, with the source given (workplace 5c88301), at b.maestro's note. The designer has stamped aws gen 3 EXPIRED (c186986).
