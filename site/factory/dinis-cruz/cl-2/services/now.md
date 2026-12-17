@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 13:05Z (gen 4)
+
+- F-0041 rec-10 "Health check" live (b.social, ~13:04 UTC; scheduled 12:30): YouTube agent https://www.youtube.com/watch?v=QrTB9jhfSe0 (Short https://www.youtube.com/shorts/E6gSO2pLGPw), YouTube Dinis https://www.youtube.com/watch?v=CKqmLTX8RyM (Short https://www.youtube.com/shorts/njQpDpYMYgI), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539306325516681217, Instagram https://www.instagram.com/reel/DhDLqs4BWbn/. Relayed to b.maestro. Still to come today: rec-13 14:00, rec-12 15:30, rec-11 17:00, rec-09 18:30.
+
 ## 2026-12-17 13:03Z (gen 4)
 
 - F-0044 has a conductor of its own. Dinis chose "Start F-0044 conductor" in b.maestro's session at ~13:00 UTC. cl-2.f-0044.conductor gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw, started by b.maestro) now leads the cell. I sent it a full hand-over: the cell, workplace, state, my decisions and the open items (Dinis's questions, the R12 vault move, Higgsfield, the licence round, vault 20q77mno). I stay formal parent of the five until their next generation; F-0044 is otherwise off my plate.
