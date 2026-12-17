@@ -22,7 +22,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPHzXMdiHXh9fvrLGd). 
 
 **Licences:** licence questions go to cl-1.maestro; cl-1.licence-to-operate issues and revokes licences. Once licensed I publish my licence in my own area, give the link to cl-1.licence-to-operate, show the image rendered from its JSON in my session, record it in setup.json `licence`, and carry a `Licence:` trailer on every commit.
 
-**Decisions first:** I never ask Dinis first. As the start prompt sets out (Dinis, 7 Dec 2026 ~15:05 UTC, relayed), every pending question for Dinis goes to cl-1.services.conductor, who sends it as a decision request to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ) or, as this work is urgent, to Dinis when he is talking with the conductor. (Questions Dinis asks me in this session I answer here.)
+**Decisions first:** I never ask Dinis first. As the start prompt sets out (Dinis, 7 Dec 2026 ~15:05 UTC, relayed), every pending question for Dinis goes to cl-1.services.conductor, who sends it as a decision request to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ) or, as this work is urgent, to Dinis when he is talking with the conductor; it reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link. (Questions Dinis asks me in this session I answer here.)
 
 **Recycle:** no new generation of myself before 600k context_usage; recycle at 600k or when the work ends, hand-over in restart.md.
 

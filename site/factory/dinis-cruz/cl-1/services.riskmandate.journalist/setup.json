@@ -49,20 +49,25 @@
    "repo": "Risk-Mandate/riskmandate.ai",
    "role": "read: the product and its site",
    "access": "read (public clone)",
-   "push_needed": false
+   "push_needed": false,
+   "branch": "dev",
+   "checked": "0ca5891"
   },
   {
    "repo": "AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit",
    "role": "read: Web Summit site",
    "access": "read (public clone)",
-   "push_needed": false
+   "push_needed": false,
+   "branch": "dev",
+   "checked": "48a5dd1"
   },
   {
    "repo": "SovereignWebsite/Site__Agent__JML",
    "branch": "dev",
    "role": "read: templates, check-joiner.mjs",
    "access": "read",
-   "push_needed": false
+   "push_needed": false,
+   "checked": "ccc90ac"
   }
  ],
  "key": {
