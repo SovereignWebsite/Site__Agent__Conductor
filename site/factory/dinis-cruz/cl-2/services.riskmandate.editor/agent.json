@@ -32,7 +32,7 @@
     {
       "what": "infra overrides for 3cb91e2, 0fea321, 8fd47e3, 25a560d (on Dinis's yes)",
       "who": "cl-2.services.conductor@dinis / infra",
-      "since": "2026-12-17T12:50Z"
+      "since": "2026-12-17T12:07Z"
     },
     {
       "what": "licence round",
@@ -45,5 +45,5 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T13:50Z"
+  "updated": "2026-12-17T12:49Z"
 }
