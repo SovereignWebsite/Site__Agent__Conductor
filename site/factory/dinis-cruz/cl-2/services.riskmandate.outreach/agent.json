@@ -1,0 +1,36 @@
+{
+  "agent": "cl-2.services.riskmandate.outreach@dinis",
+  "name": "cl-2.services.riskmandate.outreach",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "F-0044 RiskMandate in practice: demo and presentation (SovereignWeb-Site/Site__Factory requests/F-0044/)",
+  "role": "F-0044 outreach: audiences, invitations and follow-up message drafts; Dinis sends, agents never contact anyone.",
+  "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
+  "title": "🟢 drafting 📨 cl-2.services.riskmandate.outreach@dinis (gen 1)",
+  "started": "2026-12-17T11:58:16Z",
+  "parent": {
+    "agent": "cl-2.services.conductor@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
+  },
+  "predecessor": "cl-1.services.riskmandate.outreach@dinis gen 1 (paused; site/factory/dinis-cruz/cl-1/services.riskmandate.outreach/restart.md)",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.services.riskmandate.outreach.json",
+    "commit": "3bc9357",
+    "signing_fingerprint": "sha256:b841546801bb6de1",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/"
+  },
+  "state": "set up; drafting outreach draft 4 for Dinis's 11:55Z framing (a guided journey on the delivery site)",
+  "waiting_on": [
+    {"what": "key check", "who": "cl-2.services.conductor@dinis", "since": "2026-12-17T12:00Z"},
+    {"what": "answers to audiences.md questions 1 to 6 (audience, date, format, follow-up ask, partner naming, channels)", "who": "Dinis Cruz, through cl-2.services.conductor", "since": "2026-12-17T12:00Z"},
+    {"what": "licence round on account B", "who": "named by cl-2.services.conductor", "since": "2026-12-17T12:00Z"}
+  ],
+  "updated": "2026-12-17T12:00:19Z"
+}
