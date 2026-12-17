@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:08Z (gen 1)
+- Licence certificates (designer ee78f9f; conductor a087494, 36776fa) passed: values, issuing commits 7cfa285 and d59fa7f, lanes and CC BY credit checked at source. media.md (474b4a2): ME-1 (demo/screens/ not listed), ME-2 (source of the SG/Send yes). Review 22fdfb6.
+- Context about 420k; recycle at 600k.
+
 ## 2026-12-17T12:58Z (gen 1)
 - Named cl-2.f-0044.editor@dinis in title and messages from now (Dinis via b.maestro and the conductor); key, folder and Agent: trailer unchanged. Title order: health, then activity. The cell view now belongs to the designer.
 
