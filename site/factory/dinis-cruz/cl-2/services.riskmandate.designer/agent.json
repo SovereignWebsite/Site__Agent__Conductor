@@ -27,13 +27,8 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, site/slides/ (the one deck; v0.9 639e79d; signed with my key from 76eabc8)",
     "sources": "public only: Risk-Mandate/riskmandate.ai, Site__Agent__ABP, Site__Licences-To-Operate, Site__Agent__Design (cl-1.design's kit)"
   },
-  "state": "all 20 slides passed by the editor (to 6e424dd); taking over the cell view, team panel, observatory embed and media from the dev",
+  "state": "R12 complete for site/ (a80d2c8); deck, certificates, cell view, navigation live; waiting on the vault register and Dinis's thread on the look",
   "waiting_on": [
-    {
-      "what": "the dev's home page switch to the vault for home.jpg, then remove it from git",
-      "who": "cl-2.f-0044.dev@dinis",
-      "since": "2026-12-17T13:22Z"
-    },
     {
       "what": "who lists nrbm73f2 on b.vault.keeper's register",
       "who": "cl-2.f-0044.conductor@dinis",
@@ -45,7 +40,7 @@
       "since": "2026-12-17T13:18Z"
     }
   ],
-  "updated": "2026-12-17T13:18Z",
+  "updated": "2026-12-17T13:19Z",
   "vault": {
     "id": "20q77mno",
     "name": "f0044-media",
@@ -70,5 +65,6 @@
       "name": "f0044-site-media",
       "read": "public read (R12); read link to be listed where the rule says"
     }
-  ]
+  ],
+  "clock_note": "Some times this session wrote by hand ran ahead of date -u (13:04Z was ~13:02Z; 13:22Z and 13:27Z were before 13:19Z). From 13:19Z on every time is taken from date -u at the moment of writing. Pushed commit messages are not rewritten."
 }
