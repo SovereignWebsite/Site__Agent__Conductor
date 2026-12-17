@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T16:22:07Z (gen 1)
+- Editor's OF-1 and OF-2 on 4.3 done (bde8a27, e706485, 6765246): questions 3, 5, 6 and 7 cited to the defaults the conductor put to Dinis at ~13:11 UTC and he kept at ~16:18 UTC (Site__Agent__Conductor 178e6d4, checked at source). Waiting on the editor's pass.
+
 ## 2026-12-17T16:20:52Z (gen 1)
 - Times checked (cl-2.f-0044.conductor's note): three estimated times in the workplace drafts corrected to commit times (89497df, 146867b); some messages to conductors carried estimated times (12:05Z, 12:08Z, 16:21Z, 16:22Z), told. Rule kept: date -u right before writing any time.
 
