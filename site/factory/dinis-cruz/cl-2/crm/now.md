@@ -21,6 +21,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - 12:52: llm-dev key swap Site__Agent__LLM 9dbc800 checked by clone: Good signature by gen 12's retired key; gen 13 signing sha256:95a8e17dc12da496. Gen 12 final 41.19 USD, 650,442 tokens. Archive gen 12 once gen 13 confirms.
 - 12:54: gen 13 confirmed the swap by clone; gen 12 archived (unpushed_work false; get_session 49.77 USD, 692,502 tokens). Gen 13 building #15 (plan ~1 USD; leaves site/app to publish-app). 3 unit tests (outbox/Gmail-pin) fail on 61d377b: passed to crm.dev with the CI red.
 - 13:00: next batch for Dinis's yes in infra's session: rows 31 to 34 (row 34 browser-person test race fix, Tool 106aff1; PASS 00df5ff) and llm-dev T1 = ChatGPT #15 (Tool 0dff4b7; CONDITIONS 507ef02 for an unsynced site/app, my error in telling gen 13 to skip it; fixed via publish-app; PASS 2a44b9c). Approved and sent to infra.
+- 13:07: key rotation path (IaC dev a6c0a54, Dinis's go ~12:51): after merge, site/keys/<name>.json changes need the file's own key, a listed voucher, or infra. Hold all rotations until the merge. llm-dev 9dbc800 (12:51, outgoing-key signed) predates my hearing of it: asked infra whether Signers passed. Test counts settled: 654/654 on 61d377b once built, 661/661 with T1.
 - Pacer wake re-enabled hourly (14 * * * *), next 13:14 UTC.
 
 ## 17 Dec 2026, 07:12 UTC: compacted; new ChatGPT branch routed
