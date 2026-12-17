@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T11:41:14Z (gen 1)
+- Editor: outreach draft 3 (53d7d92) ready for Dinis on facts and words (e30dcb5). Waiting now on Dinis's answers (audience, date, format, ask, partner naming, channels), the licence round and the workplace.
+
 ## 2026-12-17T11:37:39Z (gen 1)
 - Editor's pass 1 on outreach draft 2 (12d8e94): ready with fixes O1 to O3. Draft 3 applies all three: M1 demo [live / recorded]; M3 opens with a question, not a market claim; M5 matches business-cases.md line 32.
 
