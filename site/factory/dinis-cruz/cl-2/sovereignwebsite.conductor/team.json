@@ -42,7 +42,13 @@
    "start_prompt": "start-prompts/qa-gen1.md",
    "basis": "Dinis, this session ~16:20 UTC 17 Dec: \"Start QA agent\"",
    "session": "https://claude.ai/code/session_01Kw9UwB1tmYeHE1APxkKJWr",
-   "started": "2026-12-17T16:18Z"
+   "started": "2026-12-17T16:18Z",
+   "key": {
+    "commit": "1d82592",
+    "signing_fingerprint": "sha256:46864fbea4ded917",
+    "workplace_pr": 5
+   },
+   "state": "set up; first check run 16:40 UTC"
   }
  ],
  "guests": [
