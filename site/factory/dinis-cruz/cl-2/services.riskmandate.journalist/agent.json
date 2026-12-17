@@ -1,0 +1,48 @@
+{
+  "agent": "cl-2.services.riskmandate.journalist@dinis",
+  "name": "cl-2.services.riskmandate.journalist",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "F-0044 RiskMandate in practice: the education journey, demo and slide deck (SovereignWeb-Site/Site__Factory requests/F-0044/)",
+  "role": "F-0044 journalist: the story and talk track for the journey, slide by slide, with real examples of our own ABPs and Licences to Operate; every fact sourced; each draft to the editor.",
+  "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",
+  "title": "🟢 ▶️ 📰 cl-2.services.riskmandate.journalist@dinis (gen 1)",
+  "started": "2026-12-17T11:58:10Z",
+  "parent": {
+    "agent": "cl-2.services.conductor@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.services.riskmandate.journalist.json",
+    "commit": "f6daeb6",
+    "signing_fingerprint": "sha256:415ad8ec8eb53c97",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
+    "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, story/ (push for account B asked of infra by b.maestro)"
+  },
+  "state": "set up; drafting v0.5 (the journey as a slide deck) from cl-1's v0.4",
+  "waiting_on": [
+    {
+      "what": "push access to the workplace for account B",
+      "who": "infra, asked by b.maestro",
+      "since": "2026-12-17T11:58Z"
+    },
+    {
+      "what": "Dinis's open questions (audience, date, length, what 'in practice' shows)",
+      "who": "Dinis, through cl-2.services.conductor",
+      "since": "2026-12-17T11:58Z"
+    },
+    {
+      "what": "licence round on account B",
+      "who": "cl-2.services.conductor names the issuer",
+      "since": "2026-12-17T11:58Z"
+    }
+  ],
+  "updated": "2026-12-17T12:00:20Z"
+}
