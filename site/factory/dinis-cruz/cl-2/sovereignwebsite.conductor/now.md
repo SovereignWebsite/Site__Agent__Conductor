@@ -1,8 +1,8 @@
-# now: cl-2.sovereignwebsite.conductor@dinis (gen 1)
+# now: cl-2.sovereignweb.conductor@dinis (gen 1)
 
-17 Dec 2026 ~15:55 UTC. Set up: key published (5495c64), this area made.
-
-- Workplace found: SovereignWebsite/SovereignWebsite__Org (dev; GitHub Pages; CNAME sovereignwebsite.org). Pages today: index, principles, maturity, pattern, sovereignty, get-started, policy. Last content commits by conductor.b@SovereignWebsite.dinis, 19 to 20 Nov; since then only org-apply seeds.
-- Asked cl-2.infra: push access to the workplace and any registration.
-- Asked cl-2.crm.chatgpt: how the ChatGPT designer and developer are reached.
-- Materials gathered (public): deliveries showcase, F-0044 site, licences, observatory, film links in account-b messages.md. Plan written: plan.md here. Waiting on Dinis's yes in this session to start the cell.
+17 Dec 2026 ~15:50 UTC.
+- Corrected target, from Dinis via b.maestro (~15:44 to 15:45 UTC): https://sovereignweb.org, "since what we are doing (with our releases) now is bigger that just websites". sovereignwebsite.org (SovereignWebsite__Org) is a content source only.
+- Workplace: SovereignWebsite/Site__SovereignWeb__Org, kept by cl-1.sovereignweb.org@dinis (account A, holding page, waiting on Dinis since 15 Dec). The domain does not resolve yet.
+- Dinis in this session ~15:47 UTC: "yes start the cell". Held: b.maestro agrees the split with cl-1.maestro first (my start prompt: tell b.maestro before acting if another account keeps the site).
+- ChatGPT team (via cl-2.crm.chatgpt): cg-2 design and dev, run by Dinis in ChatGPT; reached by PR comments and public notes; unsigned commits, so a keyed agent lands them.
+- Infra: push is by add_repo per session; my key goes in the workplace's site/keys/ as a first key-only commit; I vouch for my cell's keys.

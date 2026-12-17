@@ -359,9 +359,9 @@
           "path": "/factory/dinis-cruz/cl-2/services.riskmandate.outreach/agent.json"
         },
         {
-          "agent": "cl-2.sovereignwebsite.conductor@dinis",
+          "agent": "cl-2.sovereignweb.conductor@dinis",
           "account": "cl-2",
-          "project": "sovereignwebsite.org: the website agile cell (under b.maestro)",
+          "project": "sovereignweb.org: the release home's agile cell (under b.maestro)",
           "path": "/factory/dinis-cruz/cl-2/sovereignwebsite.conductor/agent.json"
         },
         {

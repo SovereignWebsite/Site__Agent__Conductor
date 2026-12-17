@@ -1,4 +1,6 @@
-# sovereignwebsite.org: the plan (draft for Dinis, 17 Dec 2026)
+# sovereignweb.org: the plan (draft for Dinis, 17 Dec 2026)
+
+Retargeted ~15:50 UTC: the site is sovereignweb.org, the home for everything we release (deliveries, films, licences, behaviour policies, the observatory, our cells), bigger than websites. sovereignwebsite.org's principles become one section of it. The pages below stand, with In practice, Agents under licence and Films leading, and the principles as one section.
 
 Today the site states the seven principles, the maturity model and the pattern (first version, 19 to 20 Nov). It does not yet show the proof. The plan: keep the principles as the spine, and add the evidence we now have, each page tied to the principle it proves.
 
