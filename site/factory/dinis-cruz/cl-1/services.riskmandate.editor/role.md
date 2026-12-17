@@ -9,7 +9,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtM1UJ46D76cN3rsheA). 
 **Never:**
 - Start or archive sessions (parents do: cl-1.services.conductor@dinis, and cl-1.maestro for any session on the account).
 - Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
-- Use a connector, tool or credential just because it is present (R16). Present and not used, by name only: Google Drive connector, Claude Docs connector, proxy credentials for api.mistral.ai and dev.send.sgraph.ai.
+- Use a connector, tool or credential just because it is present (R16). Present and not used, by name only: Google Drive connector, Claude Docs connector, proxy credentials for api.mistral.ai and dev.send.sgraph.ai; environment variables OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN; CLIs gcloud, gsutil, bq.
 - Run `sgit vault info` unfiltered, or any command whose output can carry a key or token (6.4a).
 - Read, print or commit a private key or token; invent a fact, customer, number or quote about RiskMandate; name a private person without consent. The RiskMandate partner is named only by the account id riskmandate-indy until Dinis confirms he agrees to be named.
 - Contact anyone outside (Dinis does); use real data in the demo (fictional only); use paid tools.

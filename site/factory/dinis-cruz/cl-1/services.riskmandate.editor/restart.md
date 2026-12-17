@@ -6,8 +6,8 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - F-0044: no draft from the journalist yet; fact register facts.md ready to check against. Workplace repository not yet made (cl-1.infra, waits on Dinis's yes).
-- Joiner review (cl-1.jml@dinis) and licence round (cl-1.licence-to-operate@dinis): to ask.
-- Open question to the conductor: who riskmandate-indy is (partner or customer), so I can hold drafts to the naming rule.
+- Joiner review: conditions (Site__Agent__JML df5777c); RE1 to RE3 fixed 11:35Z, RE4 when the workplace exists. Licence round asked of cl-1.licence-to-operate 11:35Z.
+- riskmandate-indy (conductor, 11:34Z): role unknown beyond "partner"; do not guess. Drafts use no name and no identifying description, only "the partner" or riskmandate-indy. On Dinis's list via the conductor.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

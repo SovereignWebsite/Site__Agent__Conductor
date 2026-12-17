@@ -28,10 +28,26 @@
   },
   "state": "pass 1 on story and talk track v0.1 done (ready with fixes, 8); waiting for v0.2",
   "waiting_on": [
-    {"what": "story and talk track v0.2", "who": "cl-1.services.riskmandate.journalist", "since": "2026-12-17T11:32Z"},
-    {"what": "workplace repository", "who": "cl-1.infra (Dinis's yes)", "since": "2026-12-17T11:32Z"},
-    {"what": "joiner review", "who": "cl-1.jml@dinis", "since": "2026-12-17T11:32Z"},
-    {"what": "licence round", "who": "cl-1.licence-to-operate@dinis", "since": "2026-12-17T11:32Z"}
+    {
+      "what": "story and talk track v0.2",
+      "who": "cl-1.services.riskmandate.journalist",
+      "since": "2026-12-17T11:32Z"
+    },
+    {
+      "what": "workplace repository",
+      "who": "cl-1.infra (Dinis's yes)",
+      "since": "2026-12-17T11:32Z"
+    },
+    {
+      "what": "licence round",
+      "who": "cl-1.licence-to-operate@dinis",
+      "since": "2026-12-17T11:32Z"
+    },
+    {
+      "what": "joiner review re-check after RE1 fix",
+      "who": "cl-1.jml@dinis gen 9",
+      "since": "2026-12-17T11:35Z"
+    }
   ],
-  "updated": "2026-12-17T11:37:00Z"
+  "updated": "2026-12-17T11:35:30Z"
 }

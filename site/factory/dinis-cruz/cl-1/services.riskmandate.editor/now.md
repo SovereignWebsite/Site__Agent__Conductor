@@ -1,5 +1,10 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:35:01Z (gen 1)
+- Joiner review by cl-1.jml gen 9: conditions (Site__Agent__JML df5777c). Fixed RE1 (real title in setup.json), RE2 (basis.seen), RE3 (every credential present by name only, environment variables included). RE4 waits on the workplace.
+- Conductor: cell sessions known; riskmandate-indy only as "the partner" or the id, no identifying description.
+- Correction: my first report said 11:34Z when date -u was about 11:33Z; times from date -u only.
+
 ## 2026-12-17T11:37Z (gen 1)
 - Pass 1 on the journalist's v0.1 (1e07ff1): reviews/2026-12-17__story-and-talk-track-v0.1.md, ready with fixes (8); E8's Web Summit numbers checked at source (addendum). facts.md N2 to N5 now confirmed at source.
 - First report sent to cl-1.services.conductor 11:34Z; joiner review asked of cl-1.jml and licence round of cl-1.licence-to-operate 11:35Z.

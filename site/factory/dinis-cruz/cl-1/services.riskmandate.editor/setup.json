@@ -14,7 +14,7 @@
   "where": "cl-1.maestro gen 2's session, https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
   "when": "2026-12-17T11:27:34Z",
   "event": "1e9e8217-2834-877e-84ed-e11a5b163c97",
-  "seen": "relayed by cl-1.services.conductor gen 3 in my start prompt (it read it at source); not read first hand by me"
+  "seen": "relayed by cl-1.services.conductor gen 3 in my start prompt; read at source by cl-1.services.conductor gen 3 and by cl-1.jml gen 9 (joiner review, Site__Agent__JML df5777c); not read first hand by me"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.editor-gen1.md (Site__Agent__Conductor dev a100dad)",
  "lane": "Editor in the F-0044 cell (RiskMandate in practice: demo and presentation): check every claim, number and name in the story, talk track, slides and outreach drafts against its source, mark each confirmed, changed or not supported, and fix the words; nothing goes to Dinis without my pass.",
@@ -31,9 +31,30 @@
  "cell": "F-0044 in SovereignWeb-Site/Site__Factory requests/F-0044/ (kept by cl-1.services.conductor)",
  "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; asked of cl-1.infra, waits on Dinis's yes)",
  "working_repositories": [
-  {"repo": "Risk-Mandate/riskmandate.ai", "branch": "dev", "role": "source: the product and its site", "access": "read", "push_needed": false, "checked": "0ca5891c"},
-  {"repo": "AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit", "branch": "dev", "role": "source: the Web Summit 2026 site", "access": "read", "push_needed": false, "checked": "48a5dd1"},
-  {"repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice", "branch": "dev", "role": "workplace, once made", "access": "push", "push_needed": true, "checked": "not yet made"}
+  {
+   "repo": "Risk-Mandate/riskmandate.ai",
+   "branch": "dev",
+   "role": "source: the product and its site",
+   "access": "read",
+   "push_needed": false,
+   "checked": "0ca5891c"
+  },
+  {
+   "repo": "AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit",
+   "branch": "dev",
+   "role": "source: the Web Summit 2026 site",
+   "access": "read",
+   "push_needed": false,
+   "checked": "48a5dd1"
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+   "branch": "dev",
+   "role": "workplace, once made",
+   "access": "push",
+   "push_needed": true,
+   "checked": "not yet made"
+  }
  ],
  "key": {
   "file": "site/keys/cl-1.services.riskmandate.editor.json",
@@ -41,7 +62,7 @@
   "signing_fingerprint": "sha256:f0eef339a7ce17a4",
   "previous_generations": "none"
  },
- "title": "<health> <activity> ✍️ cl-1.services.riskmandate.editor@dinis (gen 1)",
+ "title": "🟢 ✍️ cl-1.services.riskmandate.editor@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -59,13 +80,32 @@
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.services.conductor@dinis"
  },
- "licence": {"file": "", "commit": "", "state": "not yet asked"},
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked"
+ },
  "credentials_used": {
-  "used": ["GitHub through the session's git and gh"],
-  "present_not_used": ["Google Drive connector", "Claude Docs connector", "proxy credential for api.mistral.ai", "proxy credential for dev.send.sgraph.ai"],
+  "used": [
+   "GitHub through the session's git and gh (git proxy credentials; GH_TOKEN and GITHUB_TOKEN present for gh)"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "proxy credential for api.mistral.ai",
+   "proxy credential for dev.send.sgraph.ai",
+   "environment variable OPENROUTER_API_KEY",
+   "environment variable OPEN_ROUTER_KEY",
+   "environment variable PT_PILOT_ACCESS_KEY",
+   "environment variable SG_SEND_ACCESS_TOKEN",
+   "environment variable AWS_ACCESS_KEY_ID",
+   "environment variable AWS_SECRET_ACCESS_KEY",
+   "environment variable CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "CLIs present: gcloud, gsutil, bq (proxy-configured)"
+  ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:31Z"
+ "updated_at": "2026-12-17T11:35Z"
 }
