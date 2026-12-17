@@ -1,6 +1,6 @@
 # F-0044 outreach: message drafts (draft 2)
 
-Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z; draft 2 ~11:50Z, aligned with the journalist's story v0.1 (three questions: Reach, Mandate, Gap) and checked against the editor's fact register (services.riskmandate.editor/facts.md: F, N and P numbers below). Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim is from riskmandate.ai (read 17 Dec 2026) or will come from the demo once it exists; nothing is invented. The partner is riskmandate-indy until he agrees to be named. Audience codes refer to audiences.md.
+Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z; draft 2 11:35Z, aligned with the journalist's story v0.1 (three questions: Reach, Mandate, Gap) and checked against the editor's fact register (services.riskmandate.editor/facts.md: F, N and P numbers below). Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim is from riskmandate.ai (read 17 Dec 2026) or will come from the demo once it exists; nothing is invented. The partner is riskmandate-indy until he agrees to be named. Audience codes refer to audiences.md.
 
 ## M1. Invitation before the presentation (A1, A7; short enough for LinkedIn or email)
 
