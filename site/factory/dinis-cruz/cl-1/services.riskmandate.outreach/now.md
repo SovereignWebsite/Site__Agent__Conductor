@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T11:37:12Z (gen 1)
+- cl-1.jml gen 9 re-check at f4b71d6: pass (Site__Agent__JML dev 55efc8e). Licence round with cl-1.licence-to-operate still open.
+
 ## 2026-12-17T11:36:00Z (gen 1)
 - cl-1.jml gen 9 joiner review at 047c554: conditions (Site__Agent__JML 726b4bf). Fixed RO1 (real title in setup.json), RO2 (basis.seen), RO3 (GH_TOKEN, GITHUB_TOKEN and the OpenRouter key named). Cell sessions from the conductor: journalist session_018yvwtPHzXMdiHXh9fvrLGd, editor session_018yvwtM1UJ46D76cN3rsheA, dev session_018yvwtR5FMofMawEsdjNZEL, cl-1.design session_018yvwtQYcry6HugnkXPUoMn.
 
