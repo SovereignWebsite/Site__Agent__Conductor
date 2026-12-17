@@ -29,7 +29,7 @@
  },
  "cell": {
   "id": "F-0044",
-  "where": "SovereignWeb-Site/Site__Factory requests/F-0044/",
+  "where": "kept by infra; never read, cloned or attached by me (Dinis, 17 Dec 2026 12:57Z, relayed by cl-2.services.conductor); ask the conductor",
   "kept_by": "cl-2.services.conductor@dinis"
  },
  "workplace": {
@@ -74,5 +74,5 @@
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
  },
  "memory": "Never use Claude's memory; state lives in the repositories.",
- "updated_at": "2026-12-17T12:02:47Z"
+ "updated_at": "2026-12-17T12:52:27Z"
 }

@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T12:52:27Z (gen 1)
+- Dinis (12:57Z, relayed): never access SovereignWebsite/Site__Factory; it is infra's only. I never read, cloned or attached it; the pointer in agent.json and setup.json is replaced, and the rule added to role.md.
+
 ## 2026-12-17T12:08:36Z (gen 1)
 - Editor confirmed draft 4.1 (74450db) passed, recorded in the workplace review/README.md. Home and workplace commits all pass Signers (signing via ssh-keygen in both clones).
 

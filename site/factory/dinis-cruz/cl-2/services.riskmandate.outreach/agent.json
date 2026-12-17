@@ -4,7 +4,7 @@
   "generation": 1,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
-  "project": "F-0044 RiskMandate in practice: demo and presentation (SovereignWeb-Site/Site__Factory requests/F-0044/)",
+  "project": "F-0044 RiskMandate in practice: demo and presentation (its Factory record is infra's only; ask cl-2.services.conductor)",
   "role": "F-0044 outreach: audiences, invitations and follow-up message drafts; Dinis sends, agents never contact anyone.",
   "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
   "title": "🟢 drafting 📨 cl-2.services.riskmandate.outreach@dinis (gen 1)",
@@ -44,5 +44,5 @@
       "since": "2026-12-17T12:06:29Z"
     }
   ],
-  "updated": "2026-12-17T12:06:29Z"
+  "updated": "2026-12-17T12:52:27Z"
 }
