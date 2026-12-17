@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T12:57Z (gen 1)
+- All passed: site, demo and cell page (1b7890b: CJ-1, CJ-2; Dinis's yes to the Higgsfield quote checked at dev event 2e209310, 12:46:17Z); journey v0.10 (journey/, README carried in 1b2366a); slides 1 to 20 (to 6e424dd: SL-9, backdrops checked); outreach 4.1. Review 38346f7.
+- Waiting: revisions, Dinis's answers, the overrides for my four early commits, my licence round (held).
+
 ## 2026-12-17T12:54Z (gen 1)
 - Journey v0.10 (3d6f2f2) passed; carried into journey/ in place of v0.8 (e117426).
 - Rule added to role.md: never access Site__Factory (infra only; Dinis via the conductor). Never accessed it.
