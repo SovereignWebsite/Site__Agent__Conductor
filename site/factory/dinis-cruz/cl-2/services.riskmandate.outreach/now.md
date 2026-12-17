@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T13:12:53Z (gen 1)
+- Draft 4.2 (workplace f36ef52): site links from cl-2.f-0044.dev (13:12Z), all 200 at 13:13Z; the PDF is exported by Dinis from /slides/, never hosted. Nothing goes out while the site is "awaiting sign-off".
+
 ## 2026-12-17T13:11:11Z (gen 1)
 - cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw) now leads F-0044 and I report to it (it says b.maestro started it on Dinis's "Start F-0044 conductor", ~13:00Z); cl-2.services.conductor stays formal parent until gen 2. Sent it my state and open items; it is putting questions 1 to 7 to Dinis.
 
