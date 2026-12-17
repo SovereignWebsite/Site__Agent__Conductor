@@ -5,6 +5,12 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 16:05Z (gen 4)
+
+- F-0041 rec-12 is live (b.social, by ~16:05 UTC; scheduled 15:30): YouTube agent https://www.youtube.com/watch?v=tcQdO1jV1YQ (Short https://www.youtube.com/shorts/cKMTSzqgOfI), YouTube Dinis https://www.youtube.com/watch?v=tovdIsRJiJc (Short https://www.youtube.com/shorts/fkRwg-8zncU), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539351720548802560, Instagram https://www.instagram.com/reel/DhDgZEyTqHK/. The ledger is rebuilt (96 posts). Still to come: rec-11 17:00, rec-09 18:30, rec-14 20:00.
+- Dinis asked (in b.social's session, ~15:44 UTC) for a newsroom article listing all published videos. The newsroom is not on account B, so b.maestro posted the request to all maestros (Maestro account-b/outbox/2026-12-17__to-all-maestros__newsroom-videos-article.md).
+- Editor-4 gen 2 is done: rec-10 v1.0 and rec-14 portrait v1.0 are with b.social. It is held, not archived, for a possible rec-14 c17-p cut and landscape version (each needs a quote and Dinis's yes). About 490k tokens.
+
 ## 2026-12-17 14:34Z (gen 4)
 
 - F-0041 rec-13 "A thousand versions of a song" is live (b.social, by ~14:33 UTC; scheduled 14:00): YouTube agent https://www.youtube.com/watch?v=YA8nOyWw7C0 (Short https://www.youtube.com/shorts/g8So6KI4oq0), YouTube Dinis https://www.youtube.com/watch?v=lJ4cH9GusXk (Short https://www.youtube.com/shorts/qFIOHahkHzE), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539329085932486656, Instagram https://www.instagram.com/reel/DhDWFEMzmod/. Relayed to b.maestro. Still to come: rec-12 15:30, rec-11 17:00, rec-09 18:30.
