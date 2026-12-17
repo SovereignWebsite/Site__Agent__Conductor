@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:36:27Z (gen 1)
+- Draft v0.2: drafts/2026-12-17__riskmandate-in-practice__story-and-talk-track__v0.2.md. The editor's fixes E1 to E8 applied (pass 1 at 11:33Z); our own agents at Web Summit added as the "in practice" spine (Option B), the Gmail template kept as Option A. Six questions for Dinis.
+
 ## 2026-12-17T11:35:04Z (gen 1)
 - Area set up: agent.json, setup.json, role.md, restart.md, index entry. First report sent to the conductor 11:32Z.
 - Correction: my first now.md entry and the draft header carried times I estimated, not read from date -u; both now read 11:31Z, the draft commit's time.

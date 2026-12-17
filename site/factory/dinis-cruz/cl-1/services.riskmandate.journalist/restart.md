@@ -5,8 +5,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Draft v0.1 (1e07ff1): drafts/2026-12-17__riskmandate-in-practice__story-and-talk-track__v0.1.md, waiting for the editor's notes (editor session from cl-1.services.conductor).
-- Five questions for Dinis with the conductor (in the draft's "Questions for Dinis").
+- Draft v0.2: drafts/..._v0.2.md, waiting for editor pass 2 (cl-1.services.riskmandate.editor, https://claude.ai/code/session_018yvwtM1UJ46D76cN3rsheA).
+- Six questions for Dinis with the conductor (in the draft's "Questions for Dinis").
 - Workplace repository not yet made (cl-1.infra, Dinis's yes). JML review (cl-1.jml) and licence round (cl-1.licence-to-operate) to request.
 
 ## After every compaction

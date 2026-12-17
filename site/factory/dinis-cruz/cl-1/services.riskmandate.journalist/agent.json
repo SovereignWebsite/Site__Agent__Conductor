@@ -27,16 +27,11 @@
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; asked of cl-1.infra)"
   },
-  "state": "first draft v0.1 pushed (1e07ff1); waiting for the editor's notes and Dinis's answers",
+  "state": "draft v0.2 pushed (editor's E1 to E8 applied); waiting for editor pass 2 and Dinis's answers",
   "waiting_on": [
     {
       "what": "answers to 5 questions (audience, length, scope of 'in practice', naming riskmandate-indy, live or recorded, film)",
       "who": "Dinis, through cl-1.services.conductor",
-      "since": "2026-12-17T11:32Z"
-    },
-    {
-      "what": "the editor's session",
-      "who": "cl-1.services.conductor",
       "since": "2026-12-17T11:32Z"
     },
     {
@@ -50,5 +45,5 @@
       "since": "2026-12-17T11:32:17Z"
     }
   ],
-  "updated": "2026-12-17T11:32:17Z"
+  "updated": "2026-12-17T11:36:27Z"
 }
