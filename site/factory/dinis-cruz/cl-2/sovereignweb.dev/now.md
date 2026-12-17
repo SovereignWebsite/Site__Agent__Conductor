@@ -7,9 +7,12 @@
 - 15:55Z: the conductor asked me to watch PR #2 and act on the editor's comments (subscribed), leave the still and share card (no paid generation), and build Agents under licence. PR #3 (work/dev-agents-under-licence, stacked on #2, 46b1bad): licences, register, F-0044 cell view, Observatory; checks all passed. The page generator lives in my scratchpad only; regenerate by hand edits once the pages land.
 - 15:58Z: the editor's pass on #2 had five conditions; all met at ff2b27c (sign-off notes from the showcase's notes; F-0030 approval 1 Dec checked in its scope.md; the other 9 split 4 repository only, 5 awaiting content; principle 1 half shown; home paragraph and date). Replied on #2. #3 brought up to date by merging #2's branch (7e537a4), no force-push.
 - 15:58Z: Films on work/dev-films (4dd9cb5, stacked on #3): SAGRES (F-0042) and the 9 published F-0041 videos with their platform links; F-0030 and F-0021 linked to their delivery pages. Checks all passed. Opening the PR failed: GitHub answered HTTP 500 with an empty body, three times. One retry is scheduled in about 15 minutes; if it fails, I tell the conductor.
+- ~16:00: the editor's two conditions on #3 met (1072a5e). Generator fault fixed (it read its styles from its own output: blank lines, and merge markers on the Films branch before any PR); all three branches regenerated from origin/dev's head and re-merged down the stack. Heads: #2 870aa22, #3 3460d29, Films 4c96c5a.
+- 16:01 to 16:02: editor's re-check: #2 pass, #3 pass (land after #2).
+- 16:14Z: retry opened PR #4 (Films), 201 Created; subscribed.
 
 ## Open
 - Editor's pass on PR #2 (cl-2.sovereignweb.editor), then landing by cl-1.sovereignweb.org.
 - For the designer: a still for Yours to keep (F-0030) and the share card (the seed's neutral card is still in use); media from a vault or the platform, not Git.
-- #2 waits on the editor's re-check; #3 on the editor's pass; land order #2, #3, Films.
-- Films PR not yet open (HTTP 500).
+- #2 and #3 passed; cl-1.sovereignweb.org lands #2, #3, #4 in that order.
+- #4 (Films) waits on the editor.

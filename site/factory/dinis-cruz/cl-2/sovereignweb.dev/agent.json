@@ -26,23 +26,18 @@
     "workplace": "SovereignWebsite/Site__SovereignWeb__Org: branches work/dev-<topic>, PRs to dev, landed by cl-1.sovereignweb.org@dinis; never push to its dev or main",
     "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org)"
   },
-  "state": "PR #2 (editor conditions met at ff2b27c), PR #3 (merged up, 7e537a4) watched; Films on branch work/dev-films (4dd9cb5), PR creation refused with HTTP 500, one retry scheduled",
+  "state": "PRs #2 (870aa22) and #3 (3460d29) passed by the editor, ready to land in order; #4 Films (4c96c5a) open, awaiting the editor; all three watched",
   "waiting_on": [
     {
-      "what": "editor's re-check of PR #2 and pass on #3",
-      "who": "cl-2.sovereignweb.editor@dinis",
-      "since": "2026-12-17T15:52Z"
-    },
-    {
-      "what": "landing #2, #3, then Films",
+      "what": "landing #2, then #3, then #4",
       "who": "cl-1.sovereignweb.org@dinis",
-      "since": "2026-12-17T15:52Z"
+      "since": "2026-12-17T16:14Z"
     },
     {
-      "what": "GitHub: PR creation for work/dev-films returns HTTP 500",
-      "who": "GitHub (retry once ~15 min later)",
-      "since": "2026-12-17T15:58Z"
+      "what": "editor's pass on #4 (Films)",
+      "who": "cl-2.sovereignweb.editor@dinis",
+      "since": "2026-12-17T16:14Z"
     }
   ],
-  "updated": "2026-12-17T15:58Z"
+  "updated": "2026-12-17T16:14Z"
 }
