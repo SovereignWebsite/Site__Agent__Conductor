@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:18Z (gen 4)
+- HIGGSFIELD HOLD (b.maestro, urgent): the balance fell from 2,758.27 (19:05 UTC 16 Dec) to 58.52 with no report. All my agents (video agent, editors 2 to 5, Black Hat editor, Audo, the F-0044 designer and dev) are on hold, F-0044 H1 to H3 included, and asked for job ids, credits and Dinis's yes. My trace from the account's transactions, which add up to exactly 2,699.75: Nano Banana 3 33 × 0.75 (19:05 to 19:22); Seedance 2.5 10 × 96 = 960 (19:11); Seedance 2.5 8 clips = 462 (21:45 to 21:51); Seedance 2.5 21 clips = 1,253 (02:04 to 02:05 17 Dec). These are batch calls, timed like the video cell's work (rec-13 transitions, rec-10 assets, rec-14). Sent to b.maestro.
+- F-0044 media vault 20q77mno (designer; key sealed to the designer, dev, me and b.maestro: c57d919).
+
 ## 2026-12-17 12:13Z (gen 4)
 - F-0044 words nearly all passed by the editor: slides v0.7 (designer e88746e, dev build 473bb47) ready with SL-7 and SL-8; site S1 to S3 (02b4716) passed; journey/README.md carried in (08c8510). After SL-7 and SL-8 every word of the site, demo, journey, slides and outreach has the editor's pass; the rest is Dinis's. The designer's e88746e is also on the environment key (three designer commits now); it is told to stop committing until its clone verifies.
 
