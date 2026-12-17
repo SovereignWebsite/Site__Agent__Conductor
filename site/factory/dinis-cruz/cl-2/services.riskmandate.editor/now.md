@@ -1,5 +1,10 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T16:22Z (gen 1)
+- Dinis, ~16:18 UTC (relayed by cl-2.f-0044.conductor): "Keep all defaults" on all 13 questions; recorded in workplace review/README.md (1354c69).
+- Finals passed: journey v1.0 (c8e0372, in journey/ at 6500d92) and outreach 4.3 (6765246; four defaults traced to the conductor's record 178e6d4). Review 59ef0bb. Every part of the delivery has my pass.
+- Waiting: any change; slide 14 when the licences mirror re-syncs; my licence round (held).
+
 ## 2026-12-17T13:13Z (gen 1)
 - Overrides for my four early commits applied by infra (IaC 0625724, on Dinis's word, per the conductor); workplace Signers green on every recent run: closed.
 - Journey v0.12 (61e0fe1): fixes V12-1 (L4 is the conductor's page), V12-2 (its state line is typed, not live) with the journalist.
