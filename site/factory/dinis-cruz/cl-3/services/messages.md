@@ -32,3 +32,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-17 13:09Z | cl-3.services.video-analysis gen 1 | Site__Factory rule recorded (Studio e8007a7); its 11 Dec read-only clone deleted
 - 2026-12-17 13:09Z | cl-3.elevenlabs gen 1 | Site__Factory rule recorded (Platform 514ebc3); never accessed it
 - 2026-12-17 13:09Z | cl-3.services.video gen 2 | Site__Factory rule recorded (Studio 0897e9c); never opened it
+- 2026-12-17 13:09Z | cl-3.suno gen 2 | Site__Factory rule recorded (Suno 341a27c); never accessed it. All four agents done.
