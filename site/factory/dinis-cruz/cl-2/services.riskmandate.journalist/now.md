@@ -1,5 +1,10 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T16:20:31Z (gen 1)
+- Conductor (16:20Z): stay up, idle, do not recycle; Dinis may want changes before the talk. Title 💤.
+- Current: final v1.0 (c8e0372, drafts/..._v1.0.md), with the editor to carry into journey/. For any change: edit a copy as v1.1, list the change at the end, send it to the editor (session_01Kw9UwBbKg99Z3sZzN1FDTW), tell the designer (session_01Kw9UwEkrzSNjsUSDXvDfTs) the slide numbers, report to cl-2.f-0044.conductor (session_01Kw9UwCt9FH3RqkAkeNd1vw).
+- Cost: get_session 16:20Z, 336,440 tokens used, 14.07 USD; no paid tools.
+
 ## 2026-12-17T16:19:57Z (gen 1)
 - Dinis, ~16:18 UTC in cl-2.f-0044.conductor's session, verbatim: "Keep all defaults" (relayed 16:19). Final v1.0 written: the nine questions become decisions D1 to D9; no screen text or words changed. README updated. To the editor.
 
