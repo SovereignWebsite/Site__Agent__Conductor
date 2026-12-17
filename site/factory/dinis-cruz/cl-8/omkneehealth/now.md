@@ -39,6 +39,9 @@
 - 19:45Z cl-8.programme.dev gen 2 spend report: about 33 USD (30 USD mark), shared across health reviews; gen 3 soon; nothing open for My Knee Score.
 - 19:54Z code review now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); keeper told.
 
+## 17 Dec 2026
+- 15:58Z observability hand drain at Dinis's ask (its session): 59 pending, 59 kept, 0 undecryptable, 0 rejected. 16 Dec: 26 views, 15 reads, 4 visitors, all direct, 15 automated; 17 Dec so far: 2 views, 1 read. sg-obs.yml still off.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
