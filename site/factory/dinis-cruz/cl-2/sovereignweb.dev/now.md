@@ -15,6 +15,9 @@
 - 16:24Z: QA (via the conductor) found a blank line between Claude-Session: and Co-Authored-By: in my workplace commits, so git parsed only Co-Authored-By as a trailer. Fixed: all 16 commits reworded into one trailer block, re-signed, same trees, force-pushed with lease (my own branches). The #4 conditions are met in the same push. Heads: #2 d24d6d4, #3 8640c7d, #4 3b0f956. Told QA, the editor and the conductor.
 - Rule for me from now on: Agent:, Claude-Session: and Co-Authored-By: in one block, no blank line.
 
+- 16:25: the editor passed all three heads (#2 d24d6d4, #3 8640c7d, #4 3b0f956).
+- 20:48Z: the editor flagged drift on #4 (F-0041 now 12 live). Dated the count instead: "As at 17 December 2026, 15:30 UK, 10 were published". New head 4b5a38e. Told the editor, QA and the conductor.
+
 ## Open
 - Editor's pass on PR #2 (cl-2.sovereignweb.editor), then landing by cl-1.sovereignweb.org.
 - For the designer: a still for Yours to keep (F-0030) and the share card (the seed's neutral card is still in use); media from a vault or the platform, not Git.

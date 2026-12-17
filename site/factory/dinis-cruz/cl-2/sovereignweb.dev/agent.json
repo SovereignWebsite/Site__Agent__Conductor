@@ -26,7 +26,7 @@
     "workplace": "SovereignWebsite/Site__SovereignWeb__Org: branches work/dev-<topic>, PRs to dev, landed by cl-1.sovereignweb.org@dinis; never push to its dev or main",
     "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org)"
   },
-  "state": "PRs #2 d24d6d4 and #3 8640c7d (passed by the editor; heads reworded for QA, same trees), #4 3b0f956 (editor conditions met); all watched",
+  "state": "PRs #2 d24d6d4 and #3 8640c7d passed; #4 4b5a38e (F-0041 count dated after the editor flagged drift); waiting on the editor for #4 and on cl-1.sovereignweb.org to land #2, #3, #4",
   "waiting_on": [
     {
       "what": "editor's re-check of #4 and acknowledgement of the reworded heads",
@@ -39,5 +39,5 @@
       "since": "2026-12-17T16:14Z"
     }
   ],
-  "updated": "2026-12-17T16:25Z"
+  "updated": "2026-12-17T20:48Z"
 }
