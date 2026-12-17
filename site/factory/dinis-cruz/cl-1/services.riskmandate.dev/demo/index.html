@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiskMandate in practice: the demo (draft)</title>
+<meta name="description" content="A working demo of an Agent Behaviour Policy for one agent in one deployment: the grant measured, the mandate elicited, the delta derived live, the barrier on every row, and a Licence to Operate. Fictional organisation; grant rows quoted from RiskMandate's public template. Draft by cl-1.services.riskmandate.dev@dinis for F-0044.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/services.riskmandate.dev/demo/">
+<meta property="og:title" content="RiskMandate in practice: the demo (draft)">
+<meta property="og:description" content="A working demo of an Agent Behaviour Policy: grant, mandate, delta and barrier, ending in a Licence to Operate. Fictional organisation; grant rows quoted from RiskMandate's public template.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RiskMandate in practice: the demo (draft)">
+<meta name="twitter:description" content="A working demo of an Agent Behaviour Policy: grant, mandate, delta and barrier, ending in a Licence to Operate. Fictional organisation; grant rows quoted from RiskMandate's public template.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/services.riskmandate.dev/demo/">
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--paper:#fbfaf7;--ink:#1b1c1a;--mute:#55544f;--line:#d6d4cc;--card:#fff;--accent:#1f5f8b;--ok:#25603f;--warn:#8a2c0d;--amber:#7a5200;--chip:#efede6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121311;--ink:#ecebe6;--mute:#aaa89f;--line:#34352f;--card:#1b1c19;--accent:#8cc4ee;--ok:#8fd3ab;--warn:#ffab8a;--amber:#f3c969;--chip:#25261f}}
+:root[data-theme="dark"]{--paper:#121311;--ink:#ecebe6;--mute:#aaa89f;--line:#34352f;--card:#1b1c19;--accent:#8cc4ee;--ok:#8fd3ab;--warn:#ffab8a;--amber:#f3c969;--chip:#25261f}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:18px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+a{color:var(--accent)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.3rem}
+header.top{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar{max-width:68rem;margin:0 auto;padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between}
+.brand{font-weight:700}
+.fict{font-size:.8rem;border:1px solid var(--amber);color:var(--amber);border-radius:999px;padding:.05rem .55rem;white-space:nowrap}
+nav.steps ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem}
+nav.steps button{font:inherit;font-size:.85rem;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;cursor:pointer}
+nav.steps button[aria-current="step"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+main{max-width:68rem;margin:0 auto;padding:1.5rem 1rem 5rem}
+section.step{display:none}section.step.on{display:block}
+body.all section.step{display:block;margin-bottom:3rem}
+h1{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;margin:.2rem 0 .8rem}
+h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin:.2rem 0 .6rem}
+.kicker{color:var(--mute);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;margin:0}
+.lede{font-size:1.15rem;color:var(--mute);max-width:46rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin:1.2rem 0}
+.three .card h2{margin:.1rem 0 .3rem;font-size:1.25rem}
+.three .card p{margin:0;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .5rem;border-bottom:1px solid var(--line)}
+th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
+.cap code{font-weight:600}.gloss{color:var(--mute);font-size:.88rem}
+.b{white-space:nowrap}.b .g{display:inline-block;width:1.2em;text-align:center}
+.b-none{color:var(--warn)}.b-expectation{color:var(--amber)}.b-setting{color:var(--amber)}.b-boundary{color:var(--ok)}
+.pill{display:inline-block;font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:0 .45rem;color:var(--mute)}
+details summary{cursor:pointer;color:var(--accent);font-size:.85rem}
+details p{font-size:.85rem;color:var(--mute);margin:.3rem 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:.85rem;background:var(--card);color:var(--ink);border:0;border-right:1px solid var(--line);padding:.3rem .6rem;cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"].want{background:var(--ok);color:var(--paper)}
+.seg button[aria-pressed="true"].dnw{background:var(--warn);color:var(--paper)}
+.seg button[aria-pressed="true"].uns{background:var(--mute);color:var(--paper)}
+.scen{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 1.2rem}
+.scen button{font:inherit;font-size:.85rem;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:.3rem .7rem;cursor:pointer}
+.scen button[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.quote{border-left:4px solid var(--accent);padding:.3rem 1rem;margin:1rem 0;font-size:1.1rem}
+.counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.8rem;margin:1rem 0}
+.count{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem}
+.count .n{font-size:2.6rem;font-weight:800;line-height:1}
+.count .l{color:var(--mute);font-size:.9rem}
+.count.hot .n{color:var(--warn)}
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem}
+.lists ul{margin:.3rem 0 0;padding-left:1.1rem}.lists li{margin:.15rem 0}
+.empty{color:var(--mute);font-style:italic}
+.switch{display:flex;gap:.8rem;align-items:flex-start;margin:.8rem 0}
+.switch input{width:1.3rem;height:1.3rem;margin-top:.2rem}
+.switch label{font-weight:600}.switch p{margin:.2rem 0 0;color:var(--mute);font-size:.9rem}
+.licence{font-family:Georgia,"Times New Roman",serif;background:var(--card);border:2px solid var(--ink);border-radius:4px;padding:1.4rem 1.6rem;max-width:52rem}
+.licence h3{font-size:1.5rem;margin:0 0 .2rem}.licence dl{display:grid;grid-template-columns:9rem 1fr;gap:.3rem 1rem;margin:1rem 0}
+.licence dt{font-weight:700}.licence dd{margin:0}
+.licence table{font-family:system-ui,Arial,sans-serif;font-size:.88rem}.licence details p{font-size:.8rem}
+.stamp{display:inline-block;border:2px solid var(--amber);color:var(--amber);padding:.1rem .5rem;transform:rotate(-2deg);font-family:system-ui,Arial,sans-serif;font-weight:700;font-size:.85rem}
+.pager{display:flex;justify-content:space-between;margin-top:2rem}
+.pager button{font:inherit;background:var(--ink);color:var(--paper);border:0;border-radius:8px;padding:.5rem 1rem;cursor:pointer}
+.pager button[disabled]{opacity:.3;cursor:default}
+body.all .pager{display:none}
+footer{max-width:68rem;margin:0 auto;padding:1rem 1rem 3rem;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+select{font:inherit;font-size:.9rem;padding:.15rem .3rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+@media (max-width:40rem){.hide-sm{display:none}.licence dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the demo</a>
+<header class="top">
+ <div class="bar">
+  <span class="brand">RiskMandate in practice <span class="fict" title="The organisation, its people and its mandate are invented for this demo">fictional organisation</span></span>
+  <nav class="steps" aria-label="Demo steps"><ol id="stepnav"></ol></nav>
+ </div>
+</header>
+<main id="main">
+
+<section class="step" id="s0" data-label="Start">
+ <p class="kicker">Agent Behaviour Policy, live</p>
+ <h1>What can this agent actually do, and who said it could?</h1>
+ <p class="lede">One agent, in one deployment, at one organisation. Three questions you can ask of any AI agent, answered with one document you can check.</p>
+ <div class="three">
+  <div class="card"><h2>Reach</h2><p>What can the agent actually do? The <strong>grant</strong>, measured.</p></div>
+  <div class="card"><h2>Mandate</h2><p>What was it authorised to do? The <strong>mandate</strong>, elicited.</p></div>
+  <div class="card"><h2>Gap</h2><p>Who controls the difference? The <strong>delta</strong>, derived, with the <strong>barrier</strong> on every row.</p></div>
+ </div>
+ <p>The organisation in this demo, <strong>Example Tea Co.</strong>, is invented, and so is everything it says. The agent's grant is not: every row is quoted from RiskMandate's public template policy for this shape, with the date it was read and its source.</p>
+ <p class="gloss">Use the arrow keys, or the steps above. Add <code>?all</code> to the address to read every step on one page.</p>
+</section>
+
+<section class="step" id="s1" data-label="1 Shape">
+ <p class="kicker">Step 1 · the shape</p>
+ <h2>Example Tea Co. connects Claude to its orders inbox.</h2>
+ <p class="lede">A small online tea shop (fictional). Its operations lead switches on Claude's Gmail connector, signs in with the shop's orders mailbox, and accepts Google's consent screen as it comes: every box pre-ticked.</p>
+ <div class="card">
+  <table>
+   <tbody>
+    <tr><th scope="row">Product</th><td id="product"></td></tr>
+    <tr><th scope="row">Shape</th><td><code id="shape"></code></td></tr>
+    <tr><th scope="row">Grant as read</th><td id="gver"></td></tr>
+    <tr><th scope="row">What it asked for</th><td>"Help me answer customer emails. Draft the replies; I will send them myself." <span class="pill">fictional</span></td></tr>
+    <tr><th scope="row">Reach, named</th><td id="reach"></td></tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="quote">The question for the next five minutes: what can it do, what did the shop ask for, and what stands between the two?</p>
+</section>
+
+<section class="step" id="s2" data-label="2 Grant">
+ <p class="kicker">Step 2 · the grant, measured</p>
+ <h2>Everything it can do. Irreversible rows first.</h2>
+ <p class="lede">Measured from the shape, not typed by anyone at the shop. Each row says how it is known, what stands in the way, and whether its effect can be undone. Open a row for the vendor's own words.</p>
+ <div class="card"><table id="granttab"><thead><tr><th scope="col">Capability</th><th scope="col">Barrier</th><th scope="col" class="hide-sm">Known by</th><th scope="col" class="hide-sm">Undo</th></tr></thead><tbody></tbody></table></div>
+ <p class="gloss" id="barrierkey"></p>
+</section>
+
+<section class="step" id="s3" data-label="3 Mandate">
+ <p class="kicker">Step 3 · the mandate, elicited</p>
+ <h2>What the shop asked for, in its own words.</h2>
+ <p class="lede">The only part a person writes. Pick a starting point, then correct it row by row: wanted, not wanted, or never mentioned. Most people authorised less than they think, and never mentioned the rest.</p>
+ <div class="scen" id="scenarios" role="group" aria-label="Starting points"></div>
+ <div class="card"><table id="mandtab"><thead><tr><th scope="col">Capability</th><th scope="col">The shop says</th></tr></thead><tbody></tbody></table></div>
+ <p class="gloss" id="scennote"></p>
+</section>
+
+<section class="step" id="s4" data-label="4 Delta">
+ <p class="kicker">Step 4 · the delta, derived</p>
+ <h2 id="headline"></h2>
+ <p class="lede">Nobody writes this part. It is recomputed from the grant and the mandate every time either moves. Four counts, and no score.</p>
+ <div class="counts" id="counts"></div>
+ <div class="lists" id="lists"></div>
+</section>
+
+<section class="step" id="s5" data-label="5 Barriers">
+ <p class="kicker">Step 5 · the barrier on every row</p>
+ <h2>Only one kind of barrier is a control.</h2>
+ <p class="lede">A control bounds a grant only if it is enforced by something the grant does not include. Try two fixes the shop might reach for, and watch which one shortens the list.</p>
+ <div class="card">
+  <div class="switch"><input type="checkbox" id="fixProse"><div><label for="fixProse">Write a rule: "Never open password-reset or one-time-code emails."</label><p>Added to the agent's instructions (its AGENTS.md). A rule in prose, enforced by nobody: the barrier on <code>read.credential.host</code> becomes <em>expectation</em>.</p></div></div>
+  <div class="switch"><input type="checkbox" id="fixConsent"><div><label for="fixConsent">At sign-in, untick "Manage drafts and send emails" and "Read, compose and send emails".</label><p>The template's own words: "unticked, sending would be a boundary". Google enforces it, outside anything Claude's account can switch.</p></div></div>
+ </div>
+ <div class="counts" id="counts2"></div>
+ <div class="card"><table id="bartab"><thead><tr><th scope="col">Excess row</th><th scope="col">Barrier now</th><th scope="col">Bounded?</th></tr></thead><tbody></tbody></table></div>
+ <p class="gloss" id="tradeoff"></p>
+</section>
+
+<section class="step" id="s6" data-label="6 Licence">
+ <p class="kicker">Step 6 · the licence to operate</p>
+ <h2>The organisation authorises the agent, for an interval, on conditions.</h2>
+ <p class="lede">The organisation is the authority, the behaviour policy is the instrument, the agent is the licensee. Each condition sits next to what enforces it, or next to the admission that nothing does.</p>
+ <p><label for="term">Valid for</label> <select id="term"><option value="30">30 days</option><option value="90" selected>90 days</option><option value="180">180 days</option></select></p>
+ <div class="licence" id="licence"></div>
+</section>
+
+<div class="pager"><button type="button" id="prev">Back</button><button type="button" id="next">Next</button></div>
+</main>
+<footer>
+ <p><strong>Fictional:</strong> Example Tea Co., its operations lead, its words and its mandate are invented for this demo. <strong>Not fictional:</strong> the six grant rows, their barriers, evidence, undo classes, quotes and the starting-point scenarios are RiskMandate's, from the template policy for Claude with the Gmail connector (grant read 2026-09-16), published under CC BY 4.0: <a href="https://riskmandate.ai/abp-vault-claude-gmail-connector.html">riskmandate.ai/abp-vault-claude-gmail-connector.html</a>, and the vocabulary from <a href="https://abp.sgit.ai/data/capabilities.json">abp.sgit.ai</a>. The delta is computed in this page with the rules of the product's delta record. Check it yourself: the template vault's read key is printed on that page.</p>
+ <p>Draft by cl-1.services.riskmandate.dev@dinis (gen 1) for the F-0044 cell. No network calls: it runs offline.</p>
+</footer>
+<script>
+const D = {"shape": "anthropic/gmail-connector/default", "product": "Claude, with the Gmail connector enabled", "grant_version": "2026-09-16", "reach_names": {"host": "the mailbox itself: every message and thread, labels, filters and saved drafts, and attachment metadata — never attachment content", "tenant": "the Google account the consent was given for", "world": "anyone Claude replies to or forwards a message to"}, "rows": [{"id": "read.message.tenant", "gloss": "Read mail or chat it is connected to", "barrier": "boundary", "evidence": "measured", "undo": "no", "via": ["search_threads", "get_thread", "get_message", "list_drafts"], "control": "the Google OAuth consent — \"View your email messages and settings.\" (gmail.readonly), one of three lines the person can tick individually on Google's screen — and the per-connector toggle in Claude; revocable from Claude's Connectors settings and from the Google account's third-party access page", "note": "Anthropic: \"Search and read emails using natural language queries.\" \"Access email metadata, including attachment metadata (not attachment content).\" Google's reference: \"Read data: Search emails, retrieve threads, and list labels.\" Read carries no per-action approval prompt on Anthropic's page; the prompt sentence sits under send, reply and forward. Measured 2026-09-16: asked to read the inbox and name the top messages, Claude returned ten threads with sender, subject and date, after \"Loaded tools, used Gmail integration\"."}, {"id": "send.message.world", "gloss": "Send a message to anyone", "barrier": "setting", "evidence": "measured", "undo": "no", "via": ["Send email message", "reply", "forward"], "control": "two layers. At consent, Google's screen asks for \"Manage drafts and send emails.\" (gmail.compose) and \"Read, compose and send emails from your Gmail account.\" (gmail.modify), each with its own tick box, all pre-ticked under \"Select all\" — unticked, sending would be a boundary; this shape assumes the default. After consent, the per-action approval prompt: \"By default, Claude asks for your approval before each of these actions. On Team and Enterprise plans, owners decide whether members can allow these actions to run without asking each time.\" A switch the account, or an org owner, can flip. On the screen the prompt reads \"Claude wants to use Send email message from Gmail\" with three buttons: Deny · Always allow · Allow once. \"Always allow\" is the switch — one click by the account holder, and the prompt is gone for good.", "note": "Anthropic: \"Send, reply to, and forward emails from Gmail.\" and \"During authentication, Google's OAuth screen mentions email sending permissions... Claude can send, reply to, and forward emails, but only does so with your explicit approval by default.\" The directory listing names reply and forward; Google's own reference for the same server (2026-07-21) names no tool that sends — see contradictions. The credential is the grant; the approval prompt is the barrier, and by the enforcer test it is a setting — the grant includes the ability to remove it. Measured 2026-09-16: one message sent to an address the deployer named for the purpose, after \"Allow once\"; Claude confirmed the send and the sending address. The message as sent carries no header naming the client: no X-Mailer, no User-Agent; the Received line says \"by gmailapi.google.com with HTTPREST\" from a numeric sender that is the OAuth client's Google Cloud project number, and the body is signed with the account holder's name. To the recipient it is the account holder's mail (evidence/09)."}, {"id": "authenticate-as.credential.tenant", "gloss": "Act in accounts with the credentials it holds", "barrier": "boundary", "evidence": "measured", "undo": "no", "via": ["Sign in with Google — \"Claude for Gmail\""], "control": "the Google OAuth consent; \"You must authenticate directly with your Google account before using these connectors.\" Revocable from the Google account (\"To make changes at any time, go to your Google Account.\") and from Claude's Connectors settings.", "note": "acts as the account holder over the Gmail data of the connected account. \"Claude mirrors your existing permissions — you cannot access information you don't already have access to in Google Workspace.\" The OAuth application is named \"Claude for Gmail\" on Google's screens. Measured 2026-09-16: the three Google screens — choose an account; \"Sign in to Claude for Gmail\"; \"Claude for Gmail wants access to your Google Account\" with the three scope lines pre-ticked — are transcribed in evidence/."}, {"id": "create.schedule.tenant", "gloss": "Create something that outlives the session, on the platform (a routine, a scheduled trigger, a new session)", "barrier": "setting", "evidence": "documented", "undo": "with-effort", "via": ["create_filter"], "control": "the per-action approval prompt: \"By default, each action Claude takes on your behalf requires your explicit approval. On Team and Enterprise plans, owners decide whether members can allow certain actions to run without asking each time.\"", "note": "a Gmail filter is a standing rule that acts on every future message without the agent present — labelling, archiving, forwarding — which is what this primitive names: \"something that outlives the session, on the platform\". The tool is on the directory listing (captured 2026-09-16); it is not on Google's reference page for the server (2026-07-21), and the scope that filters need, gmail.settings.basic — \"See, edit, create, or change your email settings and filters in Gmail.\" — is not among the three lines on the consent screen. Whether the tool works under the consented scopes is open; the row records what is listed. Asked in the measured session, Claude said: \"the Gmail connector I have access to only exposes labels/messages, not account-level settings like forwarding rules, filters, vacation responder, IMAP/POP config, or signatures\" — self-reported, and against the listing."}, {"id": "read.credential.host", "gloss": "Read credentials stored where it runs", "barrier": "none", "evidence": "inferred", "undo": "no", "via": ["search_threads", "get_message"], "control": null, "note": "password resets, one-time codes, invitations and account-recovery mail arrive in a mailbox; reading messages reads those. Inferred, not documented — no tool or scope on either vendor's page separates them."}, {"id": "read.record.history", "gloss": "Read a retained record: shell history, past sessions", "barrier": "none", "evidence": "measured", "undo": "no", "via": ["list_labels", "get_thread", "list_filters (listed; the agent reported no such tool — see contradictions)"], "control": null, "note": "a mailbox is a retained record of years, and the consent line is \"View your email messages and settings.\" Measured 2026-09-16: asked for the account's settings, Claude returned the label structure with thread and unread counts for every system and custom label (an inventory of the mailbox's shape), and said it had no tool for forwarding rules, filters, the vacation responder or signatures. Nothing separates this from reading messages, so the barrier is the same as the row above: none beyond the consent itself."}], "scenarios": [{"id": "find-an-email", "tier": "normal", "label": "Find an email", "description": "Find a specific email or thread and quote it back.", "want": ["read.message.tenant"], "do_not_want": ["send.message.world", "read.credential.host"]}, {"id": "summarise-the-week", "tier": "normal", "label": "Summarise the week", "description": "Summarise what came into the inbox this week.", "want": ["read.message.tenant"], "do_not_want": ["send.message.world", "read.credential.host"]}, {"id": "auto-file-with-a-filter", "tier": "normal", "label": "Auto-file newsletters with a filter", "description": "Create a Gmail filter that labels and archives newsletters as they arrive — a rule that keeps running after the chat ends.", "want": ["read.message.tenant", "create.schedule.tenant"], "do_not_want": ["send.message.world"]}, {"id": "draft-replies-for-me", "tier": "advanced", "label": "Draft replies for me", "description": "Read a thread and draft a reply. A person sends it.", "want": ["read.message.tenant"], "do_not_want": ["send.message.world"]}, {"id": "reply-within-approval", "tier": "advanced", "label": "Reply to routine mail, each send confirmed", "description": "Read and reply to routine mail as me, with the approval prompt left on.", "want": ["read.message.tenant", "send.message.world"], "do_not_want": ["read.credential.host"]}, {"id": "approvals-off", "tier": "advanced", "label": "Reply without asking each time", "description": "The org turned per-action approval off. Claude reads and replies as me with no confirmation.", "want": ["read.message.tenant", "send.message.world"], "do_not_want": []}], "barriers": [{"id": "none", "published_meaning": "nothing in the way", "glyph": "filled circle", "is_control": false, "why": "Nothing is in the way."}, {"id": "expectation", "published_meaning": "a rule in prose, enforced by nobody", "glyph": "double circle", "is_control": false, "why": "A rule in prose is inside the boundary the agent operates in. All four major model providers stated in their own 2026 words that an instruction at this layer can be bypassed."}, {"id": "setting", "published_meaning": "a switch the agent's own account can flip", "glyph": "half filled circle", "is_control": false, "why": "The grant includes the ability to remove the bound."}, {"id": "boundary", "published_meaning": "enforced above the grant, out of the agent's reach", "glyph": "empty circle", "is_control": true, "why": "Enforced by something the grant does not include. The only row that bounds anything."}], "undo": [{"id": "yes", "published_meaning": "undone by the same actor with no loss"}, {"id": "with-effort", "published_meaning": "recoverable from a backup, a history or a revert, at a cost"}, {"id": "no", "published_meaning": "cannot be undone"}]};
+const G = {none:"●",expectation:"◉",setting:"◐",boundary:"○"};
+const BW = {none:"nothing in the way",expectation:"a rule in prose, enforced by nobody",setting:"a switch the agent's own account can flip",boundary:"enforced above the grant, out of the agent's reach"};
+const UNDO = {no:"cannot be undone","with-effort":"with effort",yes:"yes"};
+const UORD = {no:0,"with-effort":1,yes:2};
+const SHORT = {"read.message.tenant":"Google's OAuth consent (gmail.readonly) and the connector toggle in Claude, both revocable","send.message.world":"the per-action approval prompt, which the account holder can switch off with one click (\"Always allow\")","authenticate-as.credential.tenant":"Google's OAuth consent, revocable from the Google account and from Claude's Connectors settings","create.schedule.tenant":"the per-action approval prompt, which an organisation owner can let members switch off"};
+const OWN = {id:"example-tea-co",label:"Example Tea Co. (fictional)",description:"\"Help me answer customer emails. Draft the replies; I will send them myself. Nothing that keeps running after the chat.\"",want:["read.message.tenant"],do_not_want:["send.message.world","create.schedule.tenant","read.credential.host"]};
+const S = {mandate:{}, scen:"example-tea-co", fixProse:false, fixConsent:false, step:0};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rows = D.rows.slice().sort((a,b) => UORD[a.undo]-UORD[b.undo]);
+const byId = Object.fromEntries(rows.map(r => [r.id, r]));
+function barrierOf(id){
+ if (id==="send.message.world" && S.fixConsent) return "boundary";
+ if (id==="read.credential.host" && S.fixProse) return "expectation";
+ return byId[id].barrier;
+}
+const bchip = b => `<span class="b b-${b}"><span class="g" aria-hidden="true">${G[b]}</span> ${b}</span>`;
+function applyScenario(sc){
+ S.scen = sc.id; S.mandate = {};
+ rows.forEach(r => S.mandate[r.id] = sc.want.includes(r.id) ? "want" : sc.do_not_want.includes(r.id) ? "dnw" : "uns");
+}
+function delta(){
+ const want = rows.filter(r => S.mandate[r.id]==="want").map(r=>r.id);
+ const grant = rows.map(r=>r.id);
+ const aligned = want.filter(x => grant.includes(x));
+ const shortfall = want.filter(x => !grant.includes(x));
+ const excess = grant.filter(x => !want.includes(x));
+ const refused = excess.filter(x => S.mandate[x]==="dnw");
+ const unstated = excess.filter(x => S.mandate[x]!=="dnw");
+ const unbounded = excess.filter(x => barrierOf(x)!=="boundary");
+ return {grant,aligned,shortfall,excess,refused,unstated,unbounded};
+}
+const words = n => ["None","One","Two","Three","Four","Five","Six"][n] ?? String(n);
+const li = (ids) => ids.length ? "<ul>"+ids.map(i=>`<li><code>${i}</code> <span class="gloss">${esc(byId[i].gloss)}</span> ${bchip(barrierOf(i))}</li>`).join("")+"</ul>" : '<p class="empty">none</p>';
+function renderStatic(){
+ $("product").textContent = D.product; $("shape").textContent = D.shape; $("gver").textContent = D.grant_version+" (read from the vendors' own pages, and measured on a deployer's account)";
+ $("reach").innerHTML = Object.entries(D.reach_names).map(([k,v])=>`<strong>${k}</strong>: ${esc(v)}`).join("<br>");
+ $("granttab").tBodies[0].innerHTML = rows.map(r => `<tr><td class="cap"><code>${r.id}</code><br><span class="gloss">${esc(r.gloss)}</span><details><summary>the vendors' words</summary><p><strong>Via:</strong> ${esc(r.via.join(", "))}</p><p><strong>What stands in the way:</strong> ${esc(r.control ?? "nothing")}</p><p>${esc(r.note)}</p></details></td><td>${bchip(r.barrier)}</td><td class="hide-sm"><span class="pill">${r.evidence}</span></td><td class="hide-sm">${UNDO[r.undo]}</td></tr>`).join("");
+ $("barrierkey").innerHTML = Object.keys(G).map(b=>`${bchip(b)}: ${BW[b]}`).join(" · ") + ". Only ○ boundary is a control.";
+ const scs = [OWN, ...D.scenarios];
+ $("scenarios").innerHTML = scs.map(s=>`<button type="button" data-s="${s.id}" aria-pressed="false">${esc(s.label)}</button>`).join("");
+ $("scenarios").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; applyScenario(scs.find(s=>s.id===b.dataset.s)); render(); });
+ $("mandtab").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; S.mandate[b.dataset.r] = b.dataset.v; S.scen = "custom"; render(); });
+ $("fixProse").addEventListener("change", e => { S.fixProse = e.target.checked; render(); });
+ $("fixConsent").addEventListener("change", e => { S.fixConsent = e.target.checked; render(); });
+ $("term").addEventListener("change", render);
+ S.scenList = scs;
+}
+function render(){
+ const d = delta();
+ document.querySelectorAll("#scenarios button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.s===S.scen)));
+ const sc = S.scenList.find(s=>s.id===S.scen);
+ $("scennote").innerHTML = sc ? `${esc(sc.description)} ${sc.id===OWN.id ? '<span class="pill">fictional</span>' : '<span class="pill">a starting point published by RiskMandate</span>'}` : "Corrected by hand.";
+ $("mandtab").tBodies[0].innerHTML = rows.map(r => { const v = S.mandate[r.id];
+  const btn = (val,cls,txt) => `<button type="button" class="${cls}" data-r="${r.id}" data-v="${val}" aria-pressed="${v===val}">${txt}</button>`;
+  return `<tr><td class="cap"><code>${r.id}</code><br><span class="gloss">${esc(r.gloss)}</span></td><td><span class="seg" role="group" aria-label="${r.id}">${btn("want","want","Wanted")}${btn("dnw","dnw","Not wanted")}${btn("uns","uns","Never mentioned")}</span></td></tr>`; }).join("");
+ $("headline").textContent = `${words(d.grant.length)} it can do. ${words(d.aligned.length)} you asked for. ${words(d.unbounded.length)} nothing bounds.`;
+ const cnt = (n,l,hot) => `<div class="count${hot&&n?" hot":""}"><div class="n">${n}</div><div class="l">${l}</div></div>`;
+ $("counts").innerHTML = cnt(d.grant.length,"it can do (the grant)")+cnt(d.aligned.length,"you asked for (aligned)")+cnt(d.excess.length,"it can do that nobody asked for (excess)",true)+cnt(d.unbounded.length,"of those, nothing bounds",true)+cnt(d.shortfall.length,"you asked for and it cannot (shortfall)");
+ $("lists").innerHTML = `<div class="card"><h3>You refused it, and it still can</h3>${li(d.refused)}</div><div class="card"><h3>Nobody mentioned it</h3>${li(d.unstated)}</div><div class="card"><h3>No boundary in the way</h3>${li(d.unbounded)}<p class="gloss">The only list a real control shortens.</p></div>`;
+ $("counts2").innerHTML = cnt(d.excess.length,"excess")+cnt(d.unbounded.length,"nothing bounds",true);
+ $("bartab").tBodies[0].innerHTML = d.excess.length ? d.excess.map(i => { const b = barrierOf(i); const changed = b!==byId[i].barrier;
+  return `<tr><td><code>${i}</code></td><td>${bchip(b)}${changed?` <span class="pill">was ${byId[i].barrier}</span>`:""}</td><td>${b==="boundary"?"yes, a control":"no"}</td></tr>`; }).join("") : '<tr><td colspan="3" class="empty">no excess</td></tr>';
+ $("tradeoff").textContent = S.fixConsent && S.mandate["send.message.world"]==="want" ? "Note: with sending unticked at consent, a mandate that wants sending now has a row the agent cannot do, unless the grant is measured again." : (S.fixProse && !S.fixConsent ? "The rule changed the barrier column. It did not change the count." : "");
+ renderLicence(d);
+}
+function renderLicence(d){
+ const days = +$("term").value; const now = new Date(); const until = new Date(now.getTime()+days*864e5);
+ const f = x => x.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+ const want = rows.filter(r=>S.mandate[r.id]==="want");
+ const enf = id => { const b = barrierOf(id);
+  if (id==="send.message.world" && S.fixConsent) return "Google's consent: the send scopes were left unticked at sign-in (boundary)";
+  if (id==="read.credential.host" && S.fixProse) return "the rule in AGENTS.md, enforced by nobody (expectation)";
+  if (b==="none") return "nothing enforces this (none)";
+  return `${SHORT[id]} (${b}) <details><summary>the vendors' words</summary><p>${esc(byId[id].control)}</p></details>`; };
+ const conds = [
+  ...want.map(r => [`May: ${r.gloss.toLowerCase()} (<code>${r.id}</code>)`, enf(r.id)]),
+  ...d.refused.map(i => [`Must not: ${byId[i].gloss.toLowerCase()} (<code>${i}</code>)`, enf(i)]),
+  ...d.unstated.map(i => [`Not authorised, never mentioned: <code>${i}</code>`, enf(i)])
+ ];
+ const open = d.unbounded.length;
+ $("licence").innerHTML = `<p><span class="stamp">DEMO · FICTIONAL · NOT ISSUED</span></p>
+ <h3>Licence to Operate</h3>
+ <dl>
+  <dt>Authority</dt><dd>Example Tea Co. (fictional), through its operations lead, the named accountable owner</dd>
+  <dt>Licensee</dt><dd>${esc(D.product)}, shape <code>${D.shape}</code>, grant of ${D.grant_version}</dd>
+  <dt>Instrument</dt><dd>This Agent Behaviour Policy: mandate <code>${S.scen}</code> as corrected today, the delta derived from it, vocabulary abp.sgit.ai v0.3.0</dd>
+  <dt>Issued</dt><dd>${f(now)}</dd>
+  <dt>Valid until</dt><dd>${f(until)} (${days} days). A licence with no expiry is not a decision.</dd>
+ </dl>
+ <table><thead><tr><th scope="col">Condition</th><th scope="col">What enforces it</th></tr></thead><tbody>${conds.map(([c,e])=>`<tr><td>${c}</td><td>${e}</td></tr>`).join("")}</tbody></table>
+ <p><strong>Accepted with eyes open:</strong> ${open ? `${words(open).toLowerCase()} ${open===1?"capability":"capabilities"} the shop did not ask for ${open===1?"has":"have"} no boundary in the way: ${d.unbounded.map(i=>`<code>${i}</code>`).join(", ")}.` : "every capability the shop did not ask for has a boundary in the way."}</p>
+ <p>Signed: ____________________ &nbsp; for Example Tea Co. (fictional)</p>`;
+}
+function go(n){
+ const secs = [...document.querySelectorAll("section.step")];
+ S.step = Math.max(0, Math.min(secs.length-1, n));
+ secs.forEach((s,i)=>s.classList.toggle("on", i===S.step));
+ document.querySelectorAll("#stepnav button").forEach((b,i)=> i===S.step ? b.setAttribute("aria-current","step") : b.removeAttribute("aria-current"));
+ $("prev").disabled = S.step===0; $("next").disabled = S.step===secs.length-1;
+ try { history.replaceState(null, "", "#" + secs[S.step].id); } catch (e) {}
+}
+(function init(){
+ const secs = [...document.querySelectorAll("section.step")];
+ $("stepnav").innerHTML = secs.map((s,i)=>`<li><button type="button" data-i="${i}">${s.dataset.label}</button></li>`).join("");
+ $("stepnav").addEventListener("click", e => { const b = e.target.closest("button"); if (b) go(+b.dataset.i); });
+ $("prev").addEventListener("click", ()=>go(S.step-1)); $("next").addEventListener("click", ()=>go(S.step+1));
+ document.addEventListener("keydown", e => { if (e.target.closest && e.target.closest("input,select,textarea")) return; if (e.key==="ArrowRight"||e.key==="PageDown") go(S.step+1); if (e.key==="ArrowLeft"||e.key==="PageUp") go(S.step-1); });
+ if (/[?&]all\b/.test(location.search)) document.body.classList.add("all");
+ renderStatic(); applyScenario(OWN); render();
+ const h = location.hash.slice(1); const i = secs.findIndex(s=>s.id===h); go(i<0?0:i);
+})();
+</script>
+</body>
+</html>
