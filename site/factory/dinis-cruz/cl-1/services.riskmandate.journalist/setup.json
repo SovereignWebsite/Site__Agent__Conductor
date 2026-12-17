@@ -42,7 +42,9 @@
  },
  "workplace": {
   "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
-  "state": "not yet made; move in when the conductor says (add_repo push)"
+  "branch": "dev",
+  "state": "attached (push) at 11:45Z; my key c670289; story/ 46b1605",
+  "area": "story/"
  },
  "working_repositories": [
   {
@@ -68,6 +70,16 @@
    "access": "read",
    "push_needed": false,
    "checked": "ccc90ac"
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+   "branch": "dev",
+   "role": "workplace: story/ (story, talk track, slide outline)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "21ed4d5",
+   "key_commit": "c670289",
+   "story_commit": "46b1605"
   }
  ],
  "key": {
@@ -124,7 +136,7 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:38:56Z",
+ "updated_at": "2026-12-17T11:46:19Z",
  "jml": {
   "review": "pass, cl-1.jml gen 9, Site__Agent__JML 337661d (at 7bc9777); RJ1 and RJ2 applied"
  }

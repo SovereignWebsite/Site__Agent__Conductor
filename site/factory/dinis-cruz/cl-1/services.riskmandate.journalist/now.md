@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:46:19Z (gen 1)
+- Moved into the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (push): key c670289, then story/ 46b1605 with the passed v0.3 story and talk track, slide outline and a README.
+
 ## 2026-12-17T11:41:18Z (gen 1)
 - Editor pass 3 (e30dcb5): story and talk track v0.3 and slide outline v0.3 (589aae2) ready for Dinis on facts and words. Demo script fixes (steps 3, 5, 7) are with the dev, who holds the one current script.
 

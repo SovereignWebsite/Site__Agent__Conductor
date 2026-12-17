@@ -25,7 +25,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; asked of cl-1.infra)"
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, story/ (key c670289, story 46b1605)"
   },
   "state": "v0.3 story, talk track and slide outline ready for Dinis on facts and words (editor e30dcb5); waiting on Dinis's seven answers",
   "waiting_on": [
@@ -35,15 +35,10 @@
       "since": "2026-12-17T11:32Z"
     },
     {
-      "what": "workplace repository",
-      "who": "cl-1.infra (Dinis's yes)",
-      "since": "2026-12-17T11:30Z"
-    },
-    {
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-17T11:36Z"
     }
   ],
-  "updated": "2026-12-17T11:41:18Z"
+  "updated": "2026-12-17T11:46:19Z"
 }
