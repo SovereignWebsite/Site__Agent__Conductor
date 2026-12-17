@@ -18,6 +18,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - infra: the 38 on Tool dev 61d377b on Dinis's "All of them" (12:30 UTC, infra's session); Signers and Pages pass. I checked live myself: https://crm.tool.sovereignweb.site/app/ is v0.1.312 and live app.js has #/tasks, #/vault, top-search. The 15 Dec publishing gap is closed. CRM tests red only on browser-person's first four checks in CI (pass locally); crm.dev to fix with rows 31 to 33.
 - crm.dev gen 3 queue: CI fix, then ChatGPT #13 and #14 (with the taskFile() anchor fix), PR #3 item 2, M1.
 - llm-dev gen 13 started for ChatGPT #15: session_01Kw9UwChTYkDQcmuCZkZjyw, prompt 0dda6f2d; key swap from gen 12, then archive gen 12.
+- 12:52: llm-dev key swap Site__Agent__LLM 9dbc800 checked by clone: Good signature by gen 12's retired key; gen 13 signing sha256:95a8e17dc12da496. Gen 12 final 41.19 USD, 650,442 tokens. Archive gen 12 once gen 13 confirms.
 - Pacer wake re-enabled hourly (14 * * * *), next 13:14 UTC.
 
 ## 17 Dec 2026, 07:12 UTC: compacted; new ChatGPT branch routed
