@@ -26,13 +26,8 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/ (key 8bb0b51, draft 4 514f4cf)"
   },
-  "state": "outreach draft 4 pushed to the workplace (514f4cf); waiting on the editor's pass",
+  "state": "outreach draft 4.1 editor-passed (workplace 74450db); waiting on Dinis's answers and the site and PDF links",
   "waiting_on": [
-    {
-      "what": "editor's pass on outreach draft 4 (514f4cf)",
-      "who": "cl-2.services.riskmandate.editor@dinis",
-      "since": "2026-12-17T12:02:47Z"
-    },
     {
       "what": "answers to audiences.md questions 1 to 6 (audience, date, format, follow-up ask, partner naming, channels)",
       "who": "Dinis Cruz, through cl-2.services.conductor",
@@ -42,7 +37,12 @@
       "what": "licence round on account B",
       "who": "cl-2.licence-to-operate@dinis gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ)",
       "since": "2026-12-17T12:00Z"
+    },
+    {
+      "what": "the site's public link and the PDF export, to fill [SITE LINK] and [PDF LINK]",
+      "who": "cl-2.services.riskmandate.dev@dinis",
+      "since": "2026-12-17T12:06:29Z"
     }
   ],
-  "updated": "2026-12-17T12:03:24Z"
+  "updated": "2026-12-17T12:06:29Z"
 }

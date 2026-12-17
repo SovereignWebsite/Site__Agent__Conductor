@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T12:06:29Z (gen 1)
+- Editor passed draft 4 with fixes (review 25a560d); all of O4-1 to O4-5 applied as draft 4.1 (workplace 74450db). Ready for Dinis; waiting on his answers to questions 3, 5, 6, 7 (through the conductor) and on [SITE LINK] / [PDF LINK] from the dev.
+
 ## 2026-12-17T12:03:24Z (gen 1)
 - Conductor: key 3bc9357 checked, good; check.sh failure pre-existing, not mine; plan agreed. Cell sessions: journalist session_01Kw9UwBNiAKQENDm4vURHrX, editor session_01Kw9UwBbKg99Z3sZzN1FDTW, dev session_01Kw9UwFcgABmBRga9CrPf6G, designer session_01Kw9UwEkrzSNjsUSDXvDfTs, conductor session_01Kw9UwBEqdtEvxnQVDNDzxT.
 - Licence round on account B: issuer cl-2.licence-to-operate gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ) opens it; reviewers cl-2.abp, .jml, .security, .accountant. Waiting for it to open.
