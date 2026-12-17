@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 19:48Z (gen 4)
+
+- F-0041 rec-09 "From capital to talent" is live (b.social, reported 19:48 UTC; scheduled 18:30): YouTube agent https://www.youtube.com/watch?v=f0FD-ZXL_aM (Short https://www.youtube.com/shorts/tEDeXL_6k2g), YouTube Dinis https://www.youtube.com/watch?v=4Qkta3GaKmY (Short https://www.youtube.com/shorts/KsR_3tbkBqc), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539397183524012034, Instagram https://www.instagram.com/reel/DhD1BaHTvVA/. All five of 17 Dec's films (rec-10, 13, 12, 11, 09) are live; rec-14 follows at 20:00. The newsroom keeper's session is still awaited from b.maestro.
+
 ## 2026-12-17 17:34Z (gen 4)
 
 - F-0041 rec-11 is live (b.social, by ~17:34 UTC; scheduled 17:00): YouTube agent https://www.youtube.com/watch?v=7FRcgCFVYSQ (Short https://www.youtube.com/shorts/Rus1okgmc_I), YouTube Dinis https://www.youtube.com/watch?v=-8EG550QM5I (Short https://www.youtube.com/shorts/QLIjgNCnIvc), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539374845529243648, Instagram https://www.instagram.com/reel/DhDrDBkz28m/. Relayed to b.maestro. Still to come: rec-09 18:30, rec-14 20:00.
