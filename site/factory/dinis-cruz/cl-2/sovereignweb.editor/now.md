@@ -5,3 +5,4 @@
 - The start prompt asked for setup-signing.sh's third argument (vouchers: cl-2.sovereignweb.conductor); this repository's script takes two, so my key file has no vouchers field. A successor will need my hand-over or infra to replace the key.
 - First task done: sources.md, the source list for the plan's pages. Six flags in it for the conductor and the dev (domain not live; F-0030 approved but not signed off or on the platforms; F-0021 not posted; F-0041 count is dated; licence folder links 404; the licences site's home omits account B).
 - Next: review each PR to the workplace as it opens.
+- ~16:35 UTC: first review, Site__SovereignWeb__Org PR #2 (home and In practice, head 04834e9): pass with conditions (sign-off markers, F-0028 has no repository, principle 1 half shown, home overclaims moving hosts, date the home figure). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/2#issuecomment-7811775350. Re-check on the next head.
