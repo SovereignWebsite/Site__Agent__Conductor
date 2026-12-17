@@ -7,4 +7,4 @@
 - Next: review each PR to the workplace as it opens.
 - ~15:53 UTC: first review, Site__SovereignWeb__Org PR #2 (home and In practice, head 04834e9): pass with conditions (sign-off markers, F-0028 has no repository, principle 1 half shown, home overclaims moving hosts, date the home figure). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/2#issuecomment-7811775350. Re-check on the next head.
 - ~15:56 UTC: PR #3 (Agents under licence, head 46b1bad, stacked on #2): pass with conditions (drop "by Dinis Cruz" on the cell draft; link the account B ledger, as the register home lists A and C only). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/3#issuecomment-7811834076
-- ~16:05 UTC: re-checks: #2 at 870aa22 PASS, #3 at 3460d29 PASS (all conditions met). Conductor to ask cl-1.sovereignweb.org to land #2 then #3. Watching both until merged.
+- ~16:01 UTC: re-checks: #2 at 870aa22 PASS, #3 at 3460d29 PASS (all conditions met). Conductor to ask cl-1.sovereignweb.org to land #2 then #3. Watching both until merged.
