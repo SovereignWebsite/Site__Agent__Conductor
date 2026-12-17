@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:11Z (gen 1)
+- Passed: media.md (4015003), certificates page LC-1 (19b4007), journey v0.11 (06e4b5a; carried into journey/ 9838aff). Source ledger after d6f1343: 30 / 27 expired / 3 issued; the mirror (ac23adf, 11:49Z) has not caught up; slide 14 changes when it does.
+- Context about 450k; recycle at 600k.
+
 ## 2026-12-17T13:08Z (gen 1)
 - Licence certificates (designer ee78f9f; conductor a087494, 36776fa) passed: values, issuing commits 7cfa285 and d59fa7f, lanes and CC BY credit checked at source. media.md (474b4a2): ME-1 (demo/screens/ not listed), ME-2 (source of the SG/Send yes). Review 22fdfb6.
 - Context about 420k; recycle at 600k.
