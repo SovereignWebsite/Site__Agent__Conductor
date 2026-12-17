@@ -113,6 +113,7 @@
 
 ## 17 Dec 2026
 - 16:37Z From cl-8.omkneehealth.conductor: Dinis (~16:40Z, its session) wants My Knee Score's My area to stop reloading data on every page load ("Step 2 of 3: Opening your spreadsheet in Google Drive..."). Lasting fix is the template's next API (HANDOVER 8.1: config, data key and key file cached per session), held paused by cl-8.health.template. Its keeper first plans a site-only fix. Asked Dinis whether the template resumes for it. Wellness check-up-3 75cc443 still held for his sign-in test.
+- 16:48Z My Knee Score measured (Site__Agent__Health d580c5d): 43 sequential Google calls per My area load; ~7 repeats per further sheet; Saves refused busy for ~27 calls. Template-only fixes: open once per session and reuse (~43 to ~16 calls), queue instead of busy, read sheets in parallel. Site-side fixes being built by its keeper. Template resume needs Dinis's word in this session (relayed quote is material): asked.
 
 ## Open
 1. (done) ChatGPT PR closes.
