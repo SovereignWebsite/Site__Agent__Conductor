@@ -3,7 +3,7 @@
 Updated 2026-12-17T12:55Z (date -u). 🟢 ⏳
 
 - **Dinis may write here directly** about the look of the site and slides (conductor, 12:51Z). His words in this session are instructions for the design work: record them here, then tell the dev and the conductor what changes.
-- **Not mine to touch:** SovereignWebsite/Site__Factory is for infra only (Dinis, 12:57Z, relayed). I have never accessed it.
+- **Not mine to touch:** SovereignWebsite/Site__Factory is for infra only (Dinis, ~12:51 UTC in b.maestro gen 14's session, relayed). I have never accessed it.
 - **Done:**
   - **Slides v0.9** at workplace 639e79d: a sixth chapter, "Behind this talk". Slide 19 frames the Agent Observatory, with counts read live from its snapshot. Slide 20 is the F-0044 cell view (cell.js and cell.css), drawn from the dev's cell.json. The look follows the newsroom pattern (3f8941b). Slides 1 to 18 are passed by the editor (to 3f8941b); 19 and 20 are with the editor.
   - **Slides v0.7.2** at workplace 169fdd4. It is the one deck (the conductor settled it, 12:09Z), on the journey v0.8 order, with the editor's SL-7 and SL-8, a demo print fallback, the pricing screenshot, and speaker notes from the journey's Words lines. The dev owns journey.js and print (473bb47).
