@@ -18,7 +18,7 @@ Session key, made with tools/setup-signing.sh: site/keys/cl-1.services.conductor
 ## Compaction, not recycling (from 14 Dec 2026)
 Dinis's rule (his article https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, relayed by cl-1.maestro 14:59Z 14 Dec): conductors compact, they do not recycle. A new generation only for a broken session or on his word. After a compaction: run date -u, read the top of now.md, the state block below, setup.json and role.md, check context with get_session, record the compaction in now.md, check the open items. The earlier 600k recycle now applies only to my agents.
 
-## Current state (gen 3, kept current; last update 2026-12-17T11:26Z)
+## Current state (gen 3, kept current; last update 2026-12-17T11:23Z)
 Gen 3: session_018yvwtMVndVa5ndMCZCKThH, signing sha256:f152dd8764923f91 (Site__Agent__Conductor cd747a4, Site__Factory 7f3e1ed). Six delivery repositories (First-Deliveries, F-0012 to F-0015, F-0021) still hold gen 2's retired key: swap on the next push to each.
 
 **Open with Dinis (asked in this session):** sign-offs F-0030 f3894b2 (plus video-v1 tag push), F-0035 1bd804a (plus his opinion in vault 30121die), F-0036 1c212fd (final; quotes kept); Higgsfield covers, want or won't (event e314e04b); F-0040: yes to the video 1 quote (about $0.68 Eleven Music), which ElevenLabs account and plan, and which maker. Decision requests in site/decisions/requests/ (2026-12-11__f-0030/f-0035/f-0036 sign-offs, 2026-12-12__higgsfield-covers-and-f-0036-vault-change, 2026-12-13__f-0040-health-check-videos).
