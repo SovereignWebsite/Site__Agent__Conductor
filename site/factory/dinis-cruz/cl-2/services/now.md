@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:11Z (gen 4)
+- cl-1's F-0044 note updated (b.maestro): cl-1's journalist stays active and owns the workplace story/. Ours moves to journey/ (the editor git-mvs v0.6 and v0.7 out of story/, restoring anything of cl-1's), with journey/README.md on file ownership by our journalist; coordination with cl-1 only through the workplace. The designer compares cl-1.design's 15 slides (Site__Agent__Design 96271b9) and reuses what's better, with credit. The editor's clones sign correctly (home 09cc031, workplace 5b84545). All four video editors confirm correct signing.
+
 ## 2026-12-17 12:10Z (gen 4)
 - F-0044 Pages has not deployed since 48cf953: Signers refuses nine commits signed by the container's ED25519 signer (dev bd6975d, 81502ba, 8b99344; designer f802deb, fdc0ef8; editor 3cb91e2, 0fea321, 8fd47e3, 25a560d). The dev proposed resetting dev and force-pushing; refused, since it is a shared branch. The route is infra's org/signer-overrides.json on Dinis's line, now for nine commits (corrected to b.maestro). The pages.yml fault itself is fixed (81502ba). The dev folds talk/ into slides/ and retires talk/.
 
