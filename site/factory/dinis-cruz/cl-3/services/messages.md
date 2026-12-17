@@ -30,3 +30,5 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-15 00:08Z | cl-3.services.video-analysis gen 1 | home, cell, workplace named (Studio 9898645, 14 Dec 15:02Z); push-race noted; no vault yet (waiting on Dinis's upload)
 - 2026-12-17 13:08Z | cl-3.maestro gen 13 | Site__Factory is infra's alone (20cf07b); Higgsfield rule is account B only
 - 2026-12-17 13:09Z | cl-3.services.video-analysis gen 1 | Site__Factory rule recorded (Studio e8007a7); its 11 Dec read-only clone deleted
+- 2026-12-17 13:09Z | cl-3.elevenlabs gen 1 | Site__Factory rule recorded (Platform 514ebc3); never accessed it
+- 2026-12-17 13:09Z | cl-3.services.video gen 2 | Site__Factory rule recorded (Studio 0897e9c); never opened it
