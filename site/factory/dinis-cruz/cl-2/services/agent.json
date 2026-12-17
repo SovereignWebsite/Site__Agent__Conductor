@@ -265,6 +265,71 @@
       "started_at": "2026-12-16T18:52:22Z",
       "basis": "gen 1 at ~530k tokens (restart.md Studio 9eb60ba)",
       "archive": "on delivery, once its key is no longer needed, by me"
+    },
+    {
+      "agent": "cl-2.services.riskmandate.journalist@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",
+      "delivery": "F-0044 RiskMandate in practice",
+      "home": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/services.riskmandate.journalist/ (interim)",
+      "cell": "F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev",
+      "start_prompt": "start-prompts/cl-2.services.riskmandate.journalist-gen1.md (9140c74)",
+      "started_at": "2026-12-17T11:58Z",
+      "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+    },
+    {
+      "agent": "cl-2.services.riskmandate.editor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBbKg99Z3sZzN1FDTW",
+      "delivery": "F-0044 RiskMandate in practice",
+      "home": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/services.riskmandate.editor/ (interim)",
+      "cell": "F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev",
+      "start_prompt": "start-prompts/cl-2.services.riskmandate.editor-gen1.md (9140c74)",
+      "started_at": "2026-12-17T11:58Z",
+      "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+    },
+    {
+      "agent": "cl-2.services.riskmandate.outreach@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
+      "delivery": "F-0044 RiskMandate in practice",
+      "home": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/services.riskmandate.outreach/ (interim)",
+      "cell": "F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev",
+      "start_prompt": "start-prompts/cl-2.services.riskmandate.outreach-gen1.md (9140c74)",
+      "started_at": "2026-12-17T11:58Z",
+      "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+    },
+    {
+      "agent": "cl-2.services.riskmandate.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwFcgABmBRga9CrPf6G",
+      "delivery": "F-0044 RiskMandate in practice",
+      "home": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/services.riskmandate.dev/ (interim)",
+      "cell": "F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev",
+      "start_prompt": "start-prompts/cl-2.services.riskmandate.dev-gen1.md (9140c74)",
+      "started_at": "2026-12-17T11:58Z",
+      "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+    },
+    {
+      "agent": "cl-2.services.riskmandate.designer@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwEkrzSNjsUSDXvDfTs",
+      "delivery": "F-0044 RiskMandate in practice",
+      "home": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/services.riskmandate.designer/ (interim)",
+      "cell": "F-0044",
+      "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev",
+      "start_prompt": "start-prompts/cl-2.services.riskmandate.designer-gen1.md (9140c74)",
+      "started_at": "2026-12-17T11:58Z",
+      "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
     }
   ],
   "state": "account B stop lifted for this start only (Dinis 14 Dec via b.maestro); started cl-2.services.video gen 1; compacts, does not recycle",
@@ -275,7 +340,7 @@
       "since": "2026-12-07T18:44Z"
     }
   ],
-  "updated": "2026-12-16T18:52:30Z",
+  "updated": "2026-12-17T11:59Z",
   "title": "🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 4)",
   "lane_confirmed": {
     "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
