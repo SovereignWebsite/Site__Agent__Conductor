@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:25Z (gen 1)
+- Journey v0.8 (journalist c429410: slide 9 words only) passed; carried into story/ in place of v0.7 (b1e32fb). The two phrases passed to the designer.
+
 ## 2026-12-17T13:20Z (gen 1)
 - Journey v0.7 (journalist e9874ca) passed; carried into the workplace story/ in place of v0.6 (5b84545).
 - Conductor decided: the designer's site/slides/ is the one presentation, in v0.7's order; the dev retires site/talk/ and merges into slides/. Next for me: review that merge.
