@@ -12,7 +12,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtR5FMofMawEsdjNZEL). 
 - Name the RiskMandate partner other than by the account id riskmandate-indy until Dinis confirms he agrees to be named.
 - Invent a fact, customer, number or quote about RiskMandate; put anything but fictional data in the demo; name a private person without consent.
 - Contact anyone outside (Dinis does).
-- Use a connector, tool or credential just because it is present; use paid tools. Present and not used, by name only: network secrets for api.mistral.ai and dev.send.sgraph.ai; Google Drive and Claude Docs connectors.
+- Use a connector, tool or credential just because it is present; use paid tools. Present and not used, by name only: AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN and GITHUB_TOKEN (git and gh use the session's own GitHub access), OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (environment variables); network secrets for api.mistral.ai and dev.send.sgraph.ai; Google Drive and Claude Docs connectors.
 - Run `sgit vault info` unfiltered, or any command whose output can carry a key or token; read, print or commit a private key or token.
 - Push to main or outside my area; edit another agent's files.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.

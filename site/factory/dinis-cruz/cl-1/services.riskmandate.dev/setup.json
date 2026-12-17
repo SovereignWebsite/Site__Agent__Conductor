@@ -14,7 +14,7 @@
   "where": "cl-1.maestro@dinis gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC)",
   "when": "2026-12-17T11:27:34Z",
   "event": "1e9e8217-2834-877e-84ed-e11a5b163c97",
-  "seen": "relayed by cl-1.services.conductor@dinis gen 3 in my start prompt (it read it at source); not read first hand by me"
+  "seen": "relayed by cl-1.services.conductor@dinis gen 3 in my start prompt (it read it at source); read at source by cl-1.jml gen 9 (joiner review, Site__Agent__JML adb18fe); not read first hand by me"
  },
  "relayed_intent": "cl-1.services.conductor@dinis gen 3, start prompt: the dev of the F-0044 cell; build the working demo of RiskMandate in practice, fictional data only, served as a page on the delivery site; demo script steps with the journalist",
  "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.dev-gen1.md (Site__Agent__Conductor dev a100dad)",
@@ -74,7 +74,7 @@
   "signing_fingerprint": "sha256:20fcf14a897d052e",
   "previous_generations": "none"
  },
- "title": "<health> <activity> 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1)",
+ "title": "🟣 demo draft up, awaiting reviews 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -102,6 +102,11 @@
    "GitHub through the session's git and gh"
   ],
   "present_not_used": [
+   "AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "GH_TOKEN",
+   "GITHUB_TOKEN",
    "OPENROUTER_API_KEY",
    "OPEN_ROUTER_KEY",
    "PT_PILOT_ACCESS_KEY",
@@ -112,9 +117,11 @@
    "Claude Docs connector"
   ],
   "awaited": "none",
-  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)",
+  "checked": "2026-12-17T11:36:56Z, by name only (present or absent), never values"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:31Z"
+ "updated_at": "2026-12-17T11:37Z",
+ "title_pattern": "<health> <activity> 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1): 🟣 onboarding, 🟢 set up, 🔴 blocked"
 }
