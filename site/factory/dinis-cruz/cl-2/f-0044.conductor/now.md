@@ -1,12 +1,18 @@
 # cl-2.f-0044.conductor@dinis: now
 
-## 17 Dec 2026, 13:18 UTC
+## 17 Dec 2026, 13:13 UTC (date -u)
+- Correction: my messages to the cell at ~13:10 to 13:12 carried times 13:14 to 13:17 written without date -u; the real times are the commit times here. I run date -u before every time from now on.
+- Editor passed both licence detail pages (workplace ee27615), re-verifying 7cfa285 and d59fa7f itself. Journalist v0.12 (61e0fe1) links slide 12 to /licences/b.maestro-gen14/, with the editor.
+- Designer sealed 20q77mno and nrbm73f2 keys to me (Site__Agent__Conductor d262b63). Dev sent outreach the site link; the PDF is Export PDF from /slides/ (20 pages), no hosted file.
+- Open for infra: overrides for the editor's four early workplace commits (3cb91e2, 0fea321, 8fd47e3, 25a560d).
+
+## 17 Dec 2026, 13:12 UTC (commit time; first written as 13:18, wrong: not from date -u)
 - All five reported in. Designer: aws gen 3 expired and overview cards link to my detail pages (56a4929); slides UX live since 3f8c76b (mouse, keyboard, touch, counter, overview, full screen).
 - R12 settled by b.maestro (13:12Z): loader from Site__Platform__Higgsfield (ea47227), read key published on the site, vault on b.vault.keeper's register, files under 4 MB. Designer moves the 17 images; dev switches home.jpg and journey.js; editor checks. Demo screens stay until after the talk.
 - Asked the designer to name me in team.json and reseal 20q77mno and nrbm73f2's write key to me.
 - Questions to Dinis: 11 put at ~13:11, plus the journalist's 8 (licence image) and 9 (R16 quote on screen).
 
-## 17 Dec 2026, 13:15 UTC
+## 17 Dec 2026, 13:11 UTC (commit time; first written as 13:15, wrong: not from date -u)
 - Hand-over from cl-2.services.conductor received (its now.md 54a2240). The deck is the designer's site/slides/ (20 slides, editor-passed); main licence example b.maestro gen 14.
 - Mandate pills on my licence pages now quote each agent's role.md, with the source given (workplace 5c88301), at b.maestro's note. The designer has stamped aws gen 3 EXPIRED (c186986).
 - R12: the 17 site images stay in git until b.maestro or infra answer (a) how a page shows vault images and (b) where a public-read key is listed; the 16 demo screens stay until after the talk (Dinis's offline fallback). Vault nrbm73f2 holds copies.
