@@ -1,5 +1,9 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:52:22Z (gen 1)
+- Un-paused at 11:50:50Z: cl-1.maestro, on Dinis's words "The only one that shouldn't stop is the journalist". Editor, outreach and dev stay paused.
+- v0.4 of story and talk track and slide outline in the workplace story/ (64a0f46): assumptions A1 to A7 for the seven pending answers; deck slides 02, 04, 17 read from the PDF itself; Part 2 rewritten to the built demo and its script. Not reviewed; flagged in the commit.
+
 ## 2026-12-17T11:49:50Z (gen 1)
 - Paused: F-0044 moves to another account (cl-1.maestro 11:49:33Z, on Dinis's word). Everything pushed; hand-over in restart.md. No new work.
 

@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: demo and presentation (SovereignWeb-Site/Site__Factory requests/F-0044/)",
   "role": "F-0044 journalist: the story of RiskMandate in practice and Dinis's talk track, every fact sourced, each draft to the editor.",
   "session": "https://claude.ai/code/session_018yvwtPHzXMdiHXh9fvrLGd",
-  "title": "⏸️ 📰 cl-1.services.riskmandate.journalist@dinis (gen 1)",
+  "title": "🟢 ▶️ 📰 cl-1.services.riskmandate.journalist@dinis (gen 1)",
   "started": "2026-12-17T11:29:41Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 3)",
@@ -27,7 +27,7 @@
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, story/ (key c670289, story 46b1605)"
   },
-  "state": "paused for the move of F-0044 to another account; hand-over in restart.md",
+  "state": "un-paused (cl-1.maestro 11:50:50Z, on Dinis's word: the journalist keeps going); v0.4 in the workplace story/ (64a0f46), not reviewed (editor paused); waiting on Dinis's seven answers",
   "waiting_on": [
     {
       "what": "answers to 7 questions (audience/length; demo A or B; naming riskmandate-indy; live or recorded; film; levels 1-2 not yet run; real names in stand frames)",
@@ -40,5 +40,5 @@
       "since": "2026-12-17T11:36Z"
     }
   ],
-  "updated": "2026-12-17T11:49:50Z"
+  "updated": "2026-12-17T11:52:22Z"
 }

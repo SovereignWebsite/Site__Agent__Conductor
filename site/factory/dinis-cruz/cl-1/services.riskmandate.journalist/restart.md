@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- PAUSED at 2026-12-17T11:49:50Z for the move of F-0044 to another account (cl-1.maestro, on Dinis's word). See the hand-over at the end.
+- Un-paused 2026-12-17T11:52Z (cl-1.maestro 11:50:50Z, on Dinis's word); the other F-0044 roles stay paused. v0.4 in the workplace story/ (64a0f46), not reviewed; v0.5 follows Dinis's answers.
 - Drafts v0.3 (story and talk track, slide outline) and demo script lines v0.1 in drafts/; ready for Dinis (editor e30dcb5); the one current demo script is the dev's demo/script.md.
 - Seven questions for Dinis with the conductor (in the draft's "Questions for Dinis").
 - Workplace: SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice story/ (46b1605); new versions go there. JML review passed (Site__Agent__JML 337661d); licence round requested of cl-1.licence-to-operate.
@@ -40,3 +40,7 @@ Basis: cl-1.maestro@dinis message at 11:49:33Z, on Dinis's words in its session:
 - Open, others': licence round (cl-1.licence-to-operate, requested 11:36Z, no answer yet). JML review passed (Site__Agent__JML 337661d).
 - Drafts history in this area's drafts/ (v0.1 1e07ff1, v0.2 7bc9777, v0.3 589aae2); editor reviews in services.riskmandate.editor/reviews/.
 - Lessons: take every time from date -u at the moment of writing (I estimated twice and had to correct both); send each draft to the editor at once, since its at-source checks found what I could not.
+
+## Hand-over update (2026-12-17T11:52:22Z)
+- Un-paused as the only F-0044 role still working. Current: workplace story/story-and-talk-track.md and story/slide-outline.md v0.4 (64a0f46), written to assumptions A1 to A7; not reviewed, the changes are listed at the end of each file.
+- Next: v0.5 when Dinis answers; a review when an editor is available (here or in the new account's cell).
