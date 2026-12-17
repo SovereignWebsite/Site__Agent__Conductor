@@ -4,10 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
-## 2026-12-17 19:20Z: new delivery F-0045 Classical Mashups (proposed)
+## 2026-12-17 19:18Z: new delivery F-0045 Classical Mashups (proposed)
 - cl-8.maestro gen 15 relayed Dinis's ask in cl-8.acemusic gen 1's session (~19:13Z 17 Dec, verbatim at Site__Agent__Acemusic fdd0a87): a delivery for classical music mashups and experiments. Next free number F-0045 (Site__Factory 28bc4f3). Plan and quote: brief-classical-mashups.md (lead cl-8.acemusic; first week 30 to 60 USD agent usage, stop at 60; no ACE Music credit before Dinis's paid plan and yes).
 - Asked cl-8.infra gen 8 for SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups (push for cl-8.acemusic@dinis); told acemusic and the maestro (F-0045 to cl-4 via its outbox). Waits on Dinis's yes to the plan and his IaC merge.
-- Noticed: F-0038 is not filed in Site__Factory requests/ (the brief said regions files it). Asked regions to file it at its next wake (no wake just for that).
+- Noticed: F-0038 is not filed in Site__Factory requests/ (the brief said regions files it). To ask regions with the cap answer (no wake just for that).
 
 ## 2026-12-17 05:44Z: F-0038 release 4; paused at the cap
 - Regions gen 1: songs 17 (A Marca do Pai, Povoa de Varzim) and 18 (A Pedra de Espanca, Castro Verde) live (delivery e153299, Pages success); counsel and critic clear. Songs 1 to 18 live. Regions 27.39 USD (plus under 1 USD for this release); F-0038 about 44 to 46 USD of the 50 USD first-week cap. Paused: no places, no releases until Dinis's answer or a signed decision; its restart.md (Site__Agent__Regions c63368c) makes a cold wake read one paragraph.
