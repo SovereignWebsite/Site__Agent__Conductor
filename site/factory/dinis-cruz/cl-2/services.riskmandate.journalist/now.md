@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T13:09:53Z (gen 1)
+- v0.11: slide 14's on-the-day line (mirror first; source ledger with 3 and 27 if it lags; re-check gen 14). The expiry was recorded in d6f1343 (13:00:33Z), as the editor noted, not fcd078a.
+
 ## 2026-12-17T13:09:21Z (gen 1)
 - Source ledger (Site__Agent__Licence-to-Operate dev fcd078a, 13:01Z): account B 30 licences, 27 expired, 3 issued (cl-2.aws.dev gen 1, maestro.b gen 14, cl-2.licence-to-operate gen 16), halt null. Gen 14 still issued: slides 12, 13, 18 stand. The mirror (ac23adf) still says 20 and 10; slide 14 changes in v0.11 when it re-syncs (3 issued, 27 expired; gen 11 sentence dropped).
 
