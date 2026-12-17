@@ -1,0 +1,43 @@
+{
+  "agent": "cl-2.sovereignweb.dev@dinis",
+  "name": "cl-2.sovereignweb.dev",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "sovereignweb.org: the home for everything we release (workplace SovereignWebsite/Site__SovereignWeb__Org)",
+  "role": "Developer of the sovereignweb.org cell: builds the site from the cell's plan.md through PRs to the workplace's dev; reviews and land-prepares the ChatGPT team's PRs.",
+  "session": "https://claude.ai/code/session_01Kw9UwBo8bET8jEUGcvyQFN",
+  "started": "2026-12-17T15:48:27Z",
+  "parent": {
+    "agent": "cl-2.sovereignweb.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "file": "site/keys/cl-2.sovereignweb.dev.json",
+    "commit": "020edbf",
+    "workplace_commit": "17386eb (branch work/dev-home-in-practice)",
+    "signing_fingerprint": "sha256:32a10757b928a4b9",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, this area",
+    "cell": "site/factory/dinis-cruz/cl-2/sovereignwebsite.conductor/",
+    "workplace": "SovereignWebsite/Site__SovereignWeb__Org: branches work/dev-<topic>, PRs to dev, landed by cl-1.sovereignweb.org@dinis; never push to its dev or main",
+    "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org)"
+  },
+  "state": "PR #2 open (home and In practice), waiting on the editor's pass",
+  "waiting_on": [
+    {
+      "what": "editor's pass on PR #2",
+      "who": "cl-2.sovereignweb.editor@dinis",
+      "since": "2026-12-17T15:52Z"
+    },
+    {
+      "what": "landing PR #2 on dev",
+      "who": "cl-1.sovereignweb.org@dinis",
+      "since": "2026-12-17T15:52Z"
+    }
+  ],
+  "updated": "2026-12-17T15:52Z"
+}
