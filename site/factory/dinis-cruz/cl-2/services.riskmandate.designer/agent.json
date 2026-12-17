@@ -10,12 +10,12 @@
   "title": "🟢 working 🎨 cl-2.f-0044.designer@dinis (gen 1): <state>",
   "started": "2026-12-17T11:58:23Z",
   "parent": {
-    "agent": "cl-2.services.conductor@dinis (gen 4)",
-    "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
+    "agent": "cl-2.f-0044.conductor@dinis (gen 1), from ~13:00 UTC 17 Dec; before: cl-2.services.conductor@dinis gen 4",
+    "session": "https://claude.ai/code/session_01Kw9UwCt9FH3RqkAkeNd1vw"
   },
   "predecessor": "none on account B; on cl-1 the guest designer cl-1.design@dinis (Site__Agent__Design 96271b9), whose slide kit is the base",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
+  "reports_to": "cl-2.f-0044.conductor@dinis gen 1 (send_message)",
   "key": {
     "file": "site/keys/cl-2.services.riskmandate.designer.json",
     "commit": "493a9cd",
@@ -31,7 +31,7 @@
   "waiting_on": [
     {
       "what": "how a page loads vault images, and where the nrbm73f2 read key is listed; then the 17 images leave git",
-      "who": "cl-2.services.conductor / b.maestro",
+      "who": "cl-2.f-0044.conductor / b.maestro",
       "since": "2026-12-17T13:04Z"
     },
     {
@@ -40,7 +40,7 @@
       "since": "2026-12-17T13:06Z"
     }
   ],
-  "updated": "2026-12-17T13:06Z",
+  "updated": "2026-12-17T13:08Z",
   "vault": {
     "id": "20q77mno",
     "name": "f0044-media",
