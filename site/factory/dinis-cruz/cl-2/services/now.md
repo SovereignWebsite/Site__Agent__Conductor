@@ -5,6 +5,13 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:58Z (gen 4)
+
+- F-0044 cell names and focus: Dinis in the dev's session (12:54:13 UTC, event 42308006: "shouldn't this agent be a dev agent with a name related to the delivery?"; 12:55:48 UTC, event 9fe6b76e: "this agent has the wrong focus (working on too many things) since I want to work with the agent that is working f044"), applied via b.maestro gen 14. Names from now on: cl-2.f-0044.{dev,designer,journalist,editor,outreach}@dinis. Key files, folders and Agent: trailers are unchanged. The dev owns only the site and the demo. The cell view, team panel, observatory embed, media and Higgsfield move to the designer.
+- The Site__Factory rule time is corrected to ~12:51 UTC in b.maestro gen 14's session (59a1bbe).
+- Higgsfield claims: the video agent has claimed 1,152 (rec-13), 640 (rec-10) and about 97 in stills. Editor-3 is claiming rec-12 (113), and editors 2 and 5 about 214. The padel spend (315) is padel-2's; it is not my child and I have not woken it. The F-0044 dev's spend was 12.00 credits on Dinis's yes at 12:46:17 UTC (event 2e209310); balance 4,046.52 after.
+- F-0044 deck: the editor passed all 20 slides (6e424dd; designer 3549bcb). Open: CJ-1 and CJ-2 in cell.json; R12 and the 14 images in git (asked of b.maestro). Asked b.maestro whether Dinis wants a dedicated F-0044 lead.
+
 ## 2026-12-17 12:53Z (gen 4)
 
 - Site__Factory is for infra only (Dinis, ~12:51 UTC in b.maestro gen 14's session): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". My scratch clone is deleted. The rule is added to role.md, restart.md and all 9 start prompts. It was passed to the F-0044 five, the video agent (for editors 2 to 5), the Black Hat editor and Audo. I asked b.maestro for higgsfield.b's session id for paid-run reports.

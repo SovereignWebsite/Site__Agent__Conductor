@@ -277,7 +277,8 @@
       "start_prompt": "start-prompts/cl-2.services.riskmandate.journalist-gen1.md (9140c74)",
       "started_at": "2026-12-17T11:58Z",
       "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
-      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me",
+      "display_name": "cl-2.f-0044.journalist@dinis"
     },
     {
       "agent": "cl-2.services.riskmandate.editor@dinis",
@@ -290,7 +291,8 @@
       "start_prompt": "start-prompts/cl-2.services.riskmandate.editor-gen1.md (9140c74)",
       "started_at": "2026-12-17T11:58Z",
       "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
-      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me",
+      "display_name": "cl-2.f-0044.editor@dinis"
     },
     {
       "agent": "cl-2.services.riskmandate.outreach@dinis",
@@ -303,7 +305,8 @@
       "start_prompt": "start-prompts/cl-2.services.riskmandate.outreach-gen1.md (9140c74)",
       "started_at": "2026-12-17T11:58Z",
       "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
-      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me",
+      "display_name": "cl-2.f-0044.outreach@dinis"
     },
     {
       "agent": "cl-2.services.riskmandate.dev@dinis",
@@ -316,7 +319,8 @@
       "start_prompt": "start-prompts/cl-2.services.riskmandate.dev-gen1.md (9140c74)",
       "started_at": "2026-12-17T11:58Z",
       "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
-      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me",
+      "display_name": "cl-2.f-0044.dev@dinis"
     },
     {
       "agent": "cl-2.services.riskmandate.designer@dinis",
@@ -329,7 +333,8 @@
       "start_prompt": "start-prompts/cl-2.services.riskmandate.designer-gen1.md (9140c74)",
       "started_at": "2026-12-17T11:58Z",
       "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
-      "archive": "when F-0044 is delivered and its key is no longer needed, by me"
+      "archive": "when F-0044 is delivered and its key is no longer needed, by me",
+      "display_name": "cl-2.f-0044.designer@dinis"
     }
   ],
   "state": "account B stop lifted for this start only (Dinis 14 Dec via b.maestro); started cl-2.services.video gen 1; compacts, does not recycle",
