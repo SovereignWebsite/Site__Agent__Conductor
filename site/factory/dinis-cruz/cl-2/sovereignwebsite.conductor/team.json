@@ -12,13 +12,17 @@
    "role": "editor",
    "name": "cl-2.sovereignweb.editor@dinis",
    "gen": 1,
-   "start_prompt": "start-prompts/editor-gen1.md"
+   "start_prompt": "start-prompts/editor-gen1.md",
+   "session": "https://claude.ai/code/session_01Kw9UwF8dCG1Z2fBBKKtm72",
+   "started": "2026-12-17T15:48Z"
   },
   {
    "role": "dev",
    "name": "cl-2.sovereignweb.dev@dinis",
    "gen": 1,
-   "start_prompt": "start-prompts/dev-gen1.md"
+   "start_prompt": "start-prompts/dev-gen1.md",
+   "session": "https://claude.ai/code/session_01Kw9UwBo8bET8jEUGcvyQFN",
+   "started": "2026-12-17T15:48Z"
   }
  ],
  "guests": [

@@ -27,14 +27,19 @@
   "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org): content source only"
  },
  "cell": "team.json in this area",
- "state": "Dinis said yes to start the cell (~15:47 UTC); held until b.maestro agrees the split with cl-1",
+ "state": "cell started 15:48 UTC: editor and dev, working by PR to Site__SovereignWeb__Org dev, landed by cl-1.sovereignweb.org",
  "waiting_on": [
   {
-   "what": "split of Site__SovereignWeb__Org with cl-1",
-   "who": "b.maestro gen 14 and cl-1.maestro",
-   "since": "2026-12-17T15:50Z"
+   "what": "answer to b.maestro's proposal that account B keeps Site__SovereignWeb__Org",
+   "who": "cl-1.maestro",
+   "since": "2026-12-17T15:47Z"
+  },
+  {
+   "what": "read access and a PR route to Site__SovereignWeb__Org",
+   "who": "cl-2.infra",
+   "since": "2026-12-17T15:49Z"
   }
  ],
- "updated": "2026-12-17T15:50Z",
+ "updated": "2026-12-17T15:49Z",
  "name_note": "Renamed from cl-2.sovereignwebsite.conductor on Dinis's correction (b.maestro's session ~15:44 UTC 17 Dec: \"actually, shouldn't this be https://sovereignweb.org\"); key file and folder keep the old name."
 }
