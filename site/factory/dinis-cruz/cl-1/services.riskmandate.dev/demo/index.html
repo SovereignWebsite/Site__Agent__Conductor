@@ -120,7 +120,7 @@ select{font:inherit;font-size:.9rem;padding:.15rem .3rem;background:var(--card);
 <section class="step" id="s1" data-label="1 Shape">
  <p class="kicker">Step 1 · the shape</p>
  <h2>Example Tea Co. connects Claude to its orders inbox.</h2>
- <p class="lede">A small online tea shop (fictional). Its operations lead switches on Claude's Gmail connector, signs in with the shop's orders mailbox, and accepts Google's consent screen as it comes: every box pre-ticked.</p>
+ <p class="lede">A small online tea shop (fictional). Its operations lead switches on Claude's Gmail connector, signs in with the shop's orders mailbox, and accepts Google's consent screen as it comes: every box pre-ticked (as Google's screen showed on 16 September 2026).</p>
  <div class="card">
   <table>
    <tbody>
@@ -146,7 +146,7 @@ select{font:inherit;font-size:.9rem;padding:.15rem .3rem;background:var(--card);
 <section class="step" id="s3" data-label="3 Mandate">
  <p class="kicker">Step 3 · the mandate, elicited</p>
  <h2>What the shop asked for, in its own words.</h2>
- <p class="lede">The only part a person writes. Pick a starting point, then correct it row by row: wanted, not wanted, or never mentioned. Most people authorised less than they think, and never mentioned the rest.</p>
+ <p class="lede">The only part a person writes. Pick a starting point, then correct it row by row: wanted, not wanted, or never mentioned. RiskMandate's templates assume most people authorised less than they think, and never mentioned the rest.</p>
  <div class="scen" id="scenarios" role="group" aria-label="Starting points"></div>
  <div class="card"><table id="mandtab"><thead><tr><th scope="col">Capability</th><th scope="col">The shop says</th></tr></thead><tbody></tbody></table></div>
  <p class="gloss" id="scennote"></p>
@@ -166,7 +166,7 @@ select{font:inherit;font-size:.9rem;padding:.15rem .3rem;background:var(--card);
  <p class="lede">A control bounds a grant only if it is enforced by something the grant does not include. Try two fixes the shop might reach for, and watch which one shortens the list.</p>
  <div class="card">
   <div class="switch"><input type="checkbox" id="fixProse"><div><label for="fixProse">Write a rule: "Never open password-reset or one-time-code emails."</label><p>Added to the agent's instructions (its AGENTS.md). A rule in prose, enforced by nobody: the barrier on <code>read.credential.host</code> becomes <em>expectation</em>.</p></div></div>
-  <div class="switch"><input type="checkbox" id="fixConsent"><div><label for="fixConsent">At sign-in, untick "Manage drafts and send emails" and "Read, compose and send emails".</label><p>The template's own words: "unticked, sending would be a boundary". Google enforces it, outside anything Claude's account can switch.</p></div></div>
+  <div class="switch"><input type="checkbox" id="fixConsent"><div><label for="fixConsent">At sign-in, untick "Manage drafts and send emails." and "Read, compose and send emails from your Gmail account."</label><p>The template's own words: "unticked, sending would be a boundary". Google enforces it, outside anything Claude's account can switch.</p></div></div>
  </div>
  <div class="counts" id="counts2"></div>
  <div class="card"><table id="bartab"><thead><tr><th scope="col">Excess row</th><th scope="col">Barrier now</th><th scope="col">Bounded?</th></tr></thead><tbody></tbody></table></div>
@@ -198,7 +198,8 @@ select{font:inherit;font-size:.9rem;padding:.15rem .3rem;background:var(--card);
 <div class="pager"><button type="button" id="prev">Back</button><button type="button" id="next">Next</button></div>
 </main>
 <footer>
- <p><strong>Fictional:</strong> Example Tea Co., its operations lead, its words and its mandate are invented for this demo. <strong>Not fictional:</strong> the six grant rows, their barriers, evidence, undo classes, quotes, the barrier-holder answers and the starting-point scenarios are RiskMandate's, from the template policy for Claude with the Gmail connector (grant read 2026-09-16), published under CC BY 4.0: <a href="https://riskmandate.ai/abp-vault-claude-gmail-connector.html">riskmandate.ai/abp-vault-claude-gmail-connector.html</a>, and the vocabulary from <a href="https://abp.sgit.ai/data/capabilities.json">abp.sgit.ai</a>. The delta is computed in this page with the rules of the product's delta record. Check it yourself: the template vault's read key is printed on that page.</p>
+ <p><strong>Fictional:</strong> Example Tea Co., its operations lead and its words. Its mandate is the same as RiskMandate's published template mandate for this shape ("Find things in the inbox, draft replies, never send"), so the counts match the template's own: six, one, four.</p>
+ <p><strong>Not fictional:</strong> the six grant rows (barrier, evidence, undo, quotes), the barrier-holder answers and the starting-point scenarios, copied unchanged from RiskMandate's public template vault for Claude with the Gmail connector, <strong>oc433z3m</strong> (grant read 2026-09-16; CC BY 4.0), as kept for the site build in Risk-Mandate/riskmandate.ai at <code>site/vaults/claude-gmail-connector/data/</code> (dev 0ca5891). The site renders the same vault at <a href="https://riskmandate.ai/abp-vault-claude-gmail-connector.html">riskmandate.ai/abp-vault-claude-gmail-connector.html</a>, with its read key. The vocabulary is from <a href="https://abp.sgit.ai/data/capabilities.json">abp.sgit.ai</a>. The delta is computed in this page with the rules of the product's delta record.</p>
  <p>Draft by cl-1.services.riskmandate.dev@dinis (gen 1) for the F-0044 cell. No network calls: it runs offline.</p>
 </footer>
 <script>
@@ -207,7 +208,7 @@ const G = {none:"●",expectation:"◉",setting:"◐",boundary:"○"};
 const BW = {none:"nothing in the way",expectation:"a rule in prose, enforced by nobody",setting:"a switch the agent's own account can flip",boundary:"enforced above the grant, out of the agent's reach"};
 const UNDO = {no:"cannot be undone","with-effort":"with effort",yes:"yes"};
 const UORD = {no:0,"with-effort":1,yes:2};
-const SHORT = {"read.message.tenant":"Google's OAuth consent (gmail.readonly) and the connector toggle in Claude, both revocable","send.message.world":"the per-action approval prompt, which the account holder can switch off with one click (\"Always allow\")","authenticate-as.credential.tenant":"Google's OAuth consent, revocable from the Google account and from Claude's Connectors settings","create.schedule.tenant":"the per-action approval prompt, which an organisation owner can let members switch off"};
+const SHORT = {"read.message.tenant":"Google's OAuth consent (gmail.readonly) and the connector toggle in Claude, both revocable","send.message.world":"the per-action approval prompt, which the account holder can switch off with one click (\"Always allow\")","authenticate-as.credential.tenant":"Google's OAuth consent, revocable from the Google account and from Claude's Connectors settings","create.schedule.tenant":"the per-action approval prompt, which, on Team and Enterprise plans, an organisation owner can let members switch off"};
 const OWN = {id:"example-tea-co",label:"Example Tea Co. (fictional)",description:"\"Help me answer customer emails. Draft the replies; I will send them myself. Nothing that keeps running after the chat.\"",want:["read.message.tenant"],do_not_want:["send.message.world","create.schedule.tenant","read.credential.host"]};
 const S = {mandate:{}, scen:"example-tea-co", fixProse:false, fixConsent:false, step:0};
 const $ = id => document.getElementById(id);

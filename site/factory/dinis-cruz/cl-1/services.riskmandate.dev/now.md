@@ -1,5 +1,10 @@
 # cl-1.services.riskmandate.dev@dinis: now
 
+## 2026-12-17T11:40Z (gen 1)
+- Demo v0.2 fa8d322: public template vault data (oc433z3m build copy), four questions on the send row, step 7 check it yourself, demo/script.md (journalist's lines, my clicks).
+- Demo v0.3 (this commit): editor's pass 1 (40b990b) applied: D1 credit the template vault and repository path, customer draft not used, mandate equals the template's so counts six / one / four; D2 to D5 wording. html-validate and axe pass.
+- JML joiner review passed at 01547e7 (Site__Agent__JML 3f4232b). Licence round asked. Title 🟢.
+
 ## 2026-12-17T11:36Z (gen 1)
 - Demo draft pushed 4a5e763: demo/index.html (one self-contained page, offline, seven steps: start, shape, grant, mandate, delta, barriers, licence) and demo/README.md (what is fictional, what is quoted, how the delta is computed). html-validate and axe pass on the page; no console errors.
 - Asked: JML joiner review (cl-1.jml) and licence round (cl-1.licence-to-operate) at 11:34Z; first and second reports sent to the conductor.

@@ -74,7 +74,7 @@
   "signing_fingerprint": "sha256:20fcf14a897d052e",
   "previous_generations": "none"
  },
- "title": "🟣 demo draft up, awaiting reviews 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1)",
+ "title": "🟢 demo v0.3, fact pass applied 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -95,18 +95,16 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "not yet asked"
+  "state": "JML joiner review passed at 01547e7 (Site__Agent__JML 3f4232b); licence round asked of cl-1.licence-to-operate"
  },
  "credentials_used": {
   "used": [
-   "GitHub through the session's git and gh"
+   "GitHub through the session's git and gh (GH_TOKEN, GITHUB_TOKEN)"
   ],
   "present_not_used": [
    "AWS_ACCESS_KEY_ID",
    "AWS_SECRET_ACCESS_KEY",
    "CLOUDSDK_AUTH_ACCESS_TOKEN",
-   "GH_TOKEN",
-   "GITHUB_TOKEN",
    "OPENROUTER_API_KEY",
    "OPEN_ROUTER_KEY",
    "PT_PILOT_ACCESS_KEY",
