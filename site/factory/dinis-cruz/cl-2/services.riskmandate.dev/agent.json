@@ -7,22 +7,37 @@
   "project": "F-0044 RiskMandate in practice: the delivery site as the presentation itself (SovereignWeb-Site/Site__Factory requests/F-0044/)",
   "role": "F-0044 dev: the delivery site, the slide journey's build (keys, click, PDF export), the demo, and the deploy.",
   "session": "https://claude.ai/code/session_01Kw9UwFcgABmBRga9CrPf6G",
-  "title": "🔴 deploy blocked by signer check 🛠️ cl-2.services.riskmandate.dev@dinis (gen 1)",
+  "title": "\ud83d\udfe2 \u23f3 signer overrides with infra \ud83d\udee0\ufe0f cl-2.services.riskmandate.dev@dinis (gen 1)",
   "started": "2026-12-17T11:58:27Z",
-  "parent": {"agent": "cl-2.services.conductor@dinis (gen 4)", "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"},
+  "parent": {
+    "agent": "cl-2.services.conductor@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
+  },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
-  "key": {"file": "site/keys/cl-2.services.riskmandate.dev.json", "commit": "a9505d0", "signing_fingerprint": "sha256:5c29686f1c7e9d81", "note": "A session key: it ends with this session."},
+  "key": {
+    "file": "site/keys/cl-2.services.riskmandate.dev.json",
+    "commit": "a9505d0",
+    "signing_fingerprint": "sha256:5c29686f1c7e9d81",
+    "note": "A session key: it ends with this session."
+  },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev: site/ (home, talk/, demo/), .github/workflows/pages.yml (push works, attached 12:00Z)"
   },
-  "state": "talk/ v0.1 pushed (8b99344); deploy blocked: the signer check refuses commits signed by the container's signer (mine bd6975d, 81502ba, 8b99344, and others'); fix proposed to the conductor",
+  "state": "slides/ is the one presentation; my build layer in 473bb47; talk/ retired (02b4716); deploy waits on signer overrides",
   "waiting_on": [
-    {"what": "decision on resetting the workplace dev to 48cf953 and re-committing with own keys (option A)", "who": "cl-2.services.conductor, on Dinis's word", "since": "2026-12-17T12:10Z"},
-    {"what": "which deck is the presentation: designer's site/slides/ or my site/talk/", "who": "cl-2.services.conductor", "since": "2026-12-17T12:10Z"},
-    {"what": "Higgsfield: a paid tool, not run without Dinis's yes to a quote in my session", "who": "Dinis", "since": "2026-12-17T12:05Z"}
+    {
+      "what": "signer overrides for bd6975d, 81502ba, 8b99344 (and the cell's others)",
+      "who": "infra via b.maestro, on Dinis's yes",
+      "since": "2026-12-17T12:10Z"
+    },
+    {
+      "what": "Higgsfield: a paid tool, not run without Dinis's yes to a quote in my session",
+      "who": "Dinis",
+      "since": "2026-12-17T12:05Z"
+    }
   ],
-  "updated": "2026-12-17T12:10:21Z"
+  "updated": "2026-12-17T12:12:29Z"
 }
