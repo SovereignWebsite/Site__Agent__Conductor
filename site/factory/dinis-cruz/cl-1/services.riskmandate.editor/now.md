@@ -1,5 +1,10 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:42Z (gen 1)
+- Demo v0.3 (223befb) and script (6de38cf): ready for Dinis (a4e269a). All four parts now passed: story and talk track v0.3, slide outline v0.3, outreach draft 3, demo v0.3.
+- For Dinis via the conductor: the live check of vault oc433z3m needs the injected dev.send.sgraph.ai credential; not used.
+- Next: the designer's slides (cl-1.design), and any revision.
+
 ## 2026-12-17T11:41Z (gen 1)
 - Ready for Dinis (facts and words): story and talk track v0.3 and slide outline v0.3 (589aae2); outreach draft 3 (53d7d92). Review e30dcb5.
 - Demo v0.2 (fa8d322): D1 resolved (public template build copy, counts 5 / 4 / 1 give six / one / four); D2 to D7 small fixes open with the dev. The customer-draft question is withdrawn from Dinis's list.

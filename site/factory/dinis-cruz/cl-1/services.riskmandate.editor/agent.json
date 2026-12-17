@@ -26,12 +26,12 @@
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891c; AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit dev 48a5dd1",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made)"
   },
-  "state": "story v0.3 and outreach d3 passed; demo v0.2 ready with fixes (6)",
+  "state": "all four parts passed (story, slides outline, outreach, demo); waiting for the designer's slides",
   "waiting_on": [
     {
-      "what": "demo v0.3 (D2 to D7) and the oc433z3m match",
-      "who": "cl-1.services.riskmandate.dev",
-      "since": "2026-12-17T11:41Z"
+      "what": "slides from the designer",
+      "who": "cl-1.design@dinis",
+      "since": "2026-12-17T11:42Z"
     },
     {
       "what": "workplace repository (then JML RE4)",
@@ -42,7 +42,12 @@
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-17T11:35Z"
+    },
+    {
+      "what": "yes for one read of vault oc433z3m, or Dinis checks it himself",
+      "who": "Dinis via cl-1.services.conductor",
+      "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T11:41Z"
+  "updated": "2026-12-17T11:42Z"
 }
