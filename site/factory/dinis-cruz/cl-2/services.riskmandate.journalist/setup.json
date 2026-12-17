@@ -29,7 +29,7 @@
  },
  "cell": {
   "id": "F-0044",
-  "where": "SovereignWeb-Site/Site__Factory requests/F-0044/",
+  "where": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, 12:57 UTC 17 Dec, relayed by the conductor): never read, cloned or attached; ask the conductor",
   "members": [
    "cl-2.services.riskmandate.journalist",
    "cl-2.services.riskmandate.editor",
@@ -126,5 +126,5 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T12:00:20Z"
+ "updated_at": "2026-12-17T12:52:25Z"
 }

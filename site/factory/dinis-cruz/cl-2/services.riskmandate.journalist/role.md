@@ -27,3 +27,5 @@ Instructs: only Dinis Cruz, in this session (session_01Kw9UwBNiAKQENDm4vURHrX). 
 **Recycle:** no new generation of myself before 600k context_usage; recycle at 600k or when the work ends, hand-over in restart.md.
 
 Reports to cl-2.services.conductor@dinis. Works with cl-2.services.riskmandate.editor, .outreach and .dev, and cl-2.services.riskmandate.designer.
+
+**Site__Factory:** never read, clone or attach it; it is for the infra agent only (Dinis, 12:57 UTC 17 Dec 2026, relayed by cl-2.services.conductor). Ask the conductor, who asks infra.

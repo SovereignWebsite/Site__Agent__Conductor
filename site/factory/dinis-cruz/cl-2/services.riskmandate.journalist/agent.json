@@ -4,7 +4,7 @@
   "generation": 1,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
-  "project": "F-0044 RiskMandate in practice: the education journey, demo and slide deck (SovereignWeb-Site/Site__Factory requests/F-0044/)",
+  "project": "F-0044 RiskMandate in practice: the education journey, demo and slide deck",
   "role": "F-0044 journalist: the story and talk track for the journey, slide by slide, with real examples of our own ABPs and Licences to Operate; every fact sourced; each draft to the editor.",
   "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",
   "title": "🟢 ⏳ 📰 cl-2.services.riskmandate.journalist@dinis (gen 1): v0.5 with the editor; questions with Dinis",
@@ -23,7 +23,7 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
+    "cell": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, 12:57 UTC 17 Dec, relayed by the conductor): never read, cloned or attached; ask the conductor",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, journey/ (story/ is cl-1's); carried in by the editor"
   },
   "state": "v0.8 editor-passed, in the workplace journey/ (d5a711f, README 08c8510); slides v0.7 match it; waiting on Dinis's answers, the workplace attach, the licence round",
@@ -44,5 +44,5 @@
       "since": "2026-12-17T12:03:21Z"
     }
   ],
-  "updated": "2026-12-17T12:12:34Z"
+  "updated": "2026-12-17T12:52:25Z"
 }
