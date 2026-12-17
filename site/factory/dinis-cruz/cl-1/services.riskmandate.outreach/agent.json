@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: demo and presentation (SovereignWeb-Site/Site__Factory requests/F-0044/)",
   "role": "F-0044 outreach: audiences and follow-up message drafts; Dinis sends, agents never contact anyone.",
   "session": "https://claude.ai/code/session_018yvwtNZ8Zd7F57nu5o23Uk",
-  "title": "🟣 📣 cl-1.services.riskmandate.outreach@dinis (gen 1)",
+  "title": "⏸️ 📣 cl-1.services.riskmandate.outreach@dinis (gen 1)",
   "started": "2026-12-17T11:29:48Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 3)",
@@ -26,7 +26,7 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/ (key 4913d22, drafts d509ef4)"
   },
-  "state": "draft 3 of outreach/ ready for Dinis (editor e30dcb5), in the workplace at d509ef4; waiting on his answers",
+  "state": "paused for the F-0044 move to another account; hand-over in restart.md; drafts at the workplace outreach/ (d509ef4)",
   "waiting_on": [
     {
       "what": "answers to audiences.md questions 1 to 6 (audience, date, format, follow-up ask, partner naming, channels)",
@@ -39,5 +39,5 @@
       "since": "2026-12-17T11:32Z"
     }
   ],
-  "updated": "2026-12-17T11:46:27Z"
+  "updated": "2026-12-17T11:49:50Z"
 }

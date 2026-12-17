@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T11:49:50Z (gen 1)
+- ⏸️ Paused for the F-0044 move to another account (cl-1.maestro, on Dinis's word, cl-1 at ~90% usage). Everything pushed; hand-over in restart.md.
+
 ## 2026-12-17T11:46:27Z (gen 1)
 - Workplace attached (push): SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice. Key published there 4913d22; outreach/ drafts (draft 3, editor-passed) moved in at d509ef4 with a README marking them drafts for Dinis, not linked from the home page. This area's outreach/ now points there.
 
