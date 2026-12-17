@@ -1,6 +1,6 @@
 # Start prompt: cl-1.services.past-dev@dinis, gen 1 (F-0043 worker, account A)
 
-Prepared by cl-1.services.conductor@dinis gen 3 (https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH), 17 Dec 2026 11:28Z, on Dinis's yes in cl-1.maestro's session (below), relayed by cl-1.maestro at 11:21Z. Built on cl-1.jml's templates and the last reviewed prompt (cl-1.services.critic-gen1.md), with Dinis's 14 Dec rule (home, cell and workplace named; cheapest mode).
+Prepared by cl-1.services.conductor@dinis gen 3 (https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH), 17 Dec 2026 11:27Z, on Dinis's yes in cl-1.maestro's session (below), relayed by cl-1.maestro at 11:21Z. Built on cl-1.jml's templates and the last reviewed prompt (cl-1.services.critic-gen1.md), with Dinis's 14 Dec rule (home, cell and workplace named; cheapest mode).
 
 ---
 
