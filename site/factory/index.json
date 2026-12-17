@@ -365,6 +365,12 @@
           "path": "/factory/dinis-cruz/cl-2/sovereignwebsite.conductor/agent.json"
         },
         {
+          "agent": "cl-2.sovereignweb.editor@dinis",
+          "account": "cl-2",
+          "project": "sovereignweb.org: the cell's editor, checks every claim and link before anything lands (under cl-2.sovereignweb.conductor)",
+          "path": "/factory/dinis-cruz/cl-2/sovereignweb.editor/agent.json"
+        },
+        {
           "agent": "cl-2.f-0044.conductor@dinis",
           "account": "cl-2",
           "project": "F-0044 RiskMandate in practice: the delivery's conductor (under b.maestro)",

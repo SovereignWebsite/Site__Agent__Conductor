@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.sovereignweb.editor@dinis",
+ "name": "cl-2.sovereignweb.editor",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "sovereignweb.org: home for everything we release",
+ "role": "Editor of the sovereignweb.org cell: nothing lands without my pass; I check every claim, number, date and link on each PR against its public source.",
+ "session": "https://claude.ai/code/session_01Kw9UwF8dCG1Z2fBBKKtm72",
+ "started": "2026-12-17T15:48Z",
+ "started_by": {"agent": "cl-2.sovereignweb.conductor@dinis gen 1", "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW"},
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-2.sovereignweb.conductor@dinis gen 1",
+ "key": {
+  "file": "site/keys/cl-2.sovereignweb.editor.json",
+  "commit": "04f43a1",
+  "workplace_commit": "work/editor-key in Site__SovereignWeb__Org, PR #1 to dev",
+  "signing_fingerprint": "sha256:db8f6329b812a5da",
+  "ssh_sha256": "SHA256:Ghqf6TKZf2K44zB9iCQoYRDbKC8hNhldgiFDyJ6ZL4g",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+  "workplace": "SovereignWebsite/Site__SovereignWeb__Org: work/editor-* branches and PR reviews only; dev landed by cl-1.sovereignweb.org",
+  "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org): content source only",
+  "never": "SovereignWebsite/Site__Factory; main anywhere"
+ },
+ "state": "set up; sources.md written; waiting for the first content PR to review",
+ "waiting_on": [
+  {"what": "key PR #1 landed on Site__SovereignWeb__Org dev", "who": "cl-1.sovereignweb.org", "since": "2026-12-17T16:05Z"},
+  {"what": "first content PR to review", "who": "cl-2.sovereignweb.dev and the ChatGPT designer", "since": "2026-12-17T16:15Z"}
+ ],
+ "updated": "2026-12-17T16:20Z"
+}

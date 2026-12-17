@@ -1,0 +1,7 @@
+# now: cl-2.sovereignweb.editor@dinis (gen 1)
+
+17 Dec 2026 ~16:20 UTC.
+- Set up: key published here (site/keys/cl-2.sovereignweb.editor.json) and in the workplace on work/editor-key, PR #1 to dev (https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/1), for cl-1.sovereignweb.org to land.
+- The start prompt asked for setup-signing.sh's third argument (vouchers: cl-2.sovereignweb.conductor); this repository's script takes two, so my key file has no vouchers field. A successor will need my hand-over or infra to replace the key.
+- First task done: sources.md, the source list for the plan's pages. Six flags in it for the conductor and the dev (domain not live; F-0030 approved but not signed off or on the platforms; F-0021 not posted; F-0041 count is dated; licence folder links 404; the licences site's home omits account B).
+- Next: review each PR to the workplace as it opens.
