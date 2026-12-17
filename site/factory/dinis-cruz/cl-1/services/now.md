@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; gen 2 has started three sessions (cl-1.services.refund-desk gen 1, 10 Dec; cl-1.services.industry-review gen 1 and cl-1.services.critic gen 1, 11 Dec); one Claude session (this one, gen 2) on account A's limits. Gen 1 started one session (cl-1.services.catalog gen 1).
 
+## 2026-12-17 11:31Z (gen 3)
+- F-0043 worker set up: key 2f2fc36 (signing sha256:e2ed8cb7acc0e531), area 3a09318, check-joiner 30 pass; JML and licence asked. Waits on the journalist's hand-over (TC1, TC2 files; TC3 to TC5 to build from the article) and then the api.past.dev key from Dinis (form after the header name is known). Go-to-market proposals already public in the article (#gtm); the journalist sends a markdown copy, the worker commits it.
+- F-0044 repository prepared by cl-1.infra, waits on Dinis's yes in its session.
+
 ## 2026-12-17 11:30Z (gen 3)
 - F-0044 RiskMandate in practice (urgent; Dinis presents soon): Dinis in cl-1.maestro's session, 11:27:34Z, event 1e9e8217 (read at source). Filed (Site__Factory, phase 3). Started four workers from start-prompts (a100dad): cl-1.services.riskmandate.journalist (session_018yvwtPHzXMdiHXh9fvrLGd), .editor (session_018yvwtM1UJ46D76cN3rsheA), .outreach (session_018yvwtNZ8Zd7F57nu5o23Uk), .dev (session_018yvwtR5FMofMawEsdjNZEL); cl-1.design as guest designer (cheapest mode). Repository Site__Delivery__F-0044__RiskMandate-In-Practice asked of cl-1.infra (waits on Dinis's yes there). For Dinis: audience, date and time, length, what "in practice" shows.
 
