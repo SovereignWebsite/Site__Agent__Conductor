@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T13:11:53Z (gen 1)
+- v0.11 in journey/ (9838aff). v0.12: slide 12 links the live certificate page licences/b.maestro-gen14/. journey/README.md Versions updated. To the editor; notes refresh to the designer after it passes.
+
 ## 2026-12-17T13:11:13Z (gen 1)
 - Reports now to cl-2.f-0044.conductor gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw; its parent is b.maestro gen 14's session, checked with get_session). State sent. V11-1 applied in v0.11 (06e4b5a). Next: slide 12 to the live certificate page site/licences/b.maestro-gen14/ (v0.12).
 
