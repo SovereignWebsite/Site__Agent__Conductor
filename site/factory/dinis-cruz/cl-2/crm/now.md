@@ -18,6 +18,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - Compacted (get_session 07:11: 774,006 tokens used, 184.21 USD, autocompact threshold 784,000).
 - cl-2.router 07:09: new branch design/vault-task-retry at ae21c3f on Site__Tool__CRM. Sent to the bridge (who pushed, signed, PR, what it changes) and crm.workflow (review any PR, comment only; after-landing queue). Nothing lands before Dinis's yes in infra's session.
 - Bridge 07:12: it is ChatGPT PR #14 (riskmandate-agent account, unsigned, 7936474 and ae21c3f on b6ae779): vault app shows an unavailable task total with a keyboard Retry instead of an empty queue; adds a browser test; reads only. Passed to crm.workflow for review and the after-landing queue with #13.
+- 11:11: ChatGPT PR #15 (design/ask-restorable-task-paths d7ad55c, unsigned): Ask's next task ID skips deleted-but-restorable and board tasks; proposal card says the ID is a suggestion; adds a test. Touches crm/llm/tools.mjs (LLM part: llm-dev's area if folded in). Bridge sent it to crm.workflow for review; after-landing queue.
 
 ## 17 Dec 2026, 02:15 UTC: pacer paused overnight; all waits on Dinis
 
