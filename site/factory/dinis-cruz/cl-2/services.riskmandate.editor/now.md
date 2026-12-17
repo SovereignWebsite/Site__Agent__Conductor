@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:12Z (gen 1)
+- cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw) now leads F-0044; I report to it. cl-2.services.conductor stays my formal parent until my next generation.
+- Its licence detail pages and live slide 14 passed (ee27615); I re-verified the issuing signatures. Full status sent to it.
+
 ## 2026-12-17T13:11Z (gen 1)
 - Passed: media.md (4015003), certificates page LC-1 (19b4007), journey v0.11 (06e4b5a; carried into journey/ 9838aff). Source ledger after d6f1343: 30 / 27 expired / 3 issued; the mirror (ac23adf, 11:49Z) has not caught up; slide 14 changes when it does.
 - Context about 450k; recycle at 600k.

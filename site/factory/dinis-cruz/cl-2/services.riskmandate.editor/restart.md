@@ -19,7 +19,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 3. Note the compaction in now.md.
 
 ## Recycle
-- No new generation before 600k context_usage. The successor is started by cl-2.services.conductor@dinis.
+- No new generation before 600k context_usage. The successor is started by cl-2.f-0044.conductor@dinis (F-0044's lead from 17 Dec 13:10Z).
 
 ## Key
 1. The successor makes its key with `bash tools/setup-signing.sh cl-2.services.riskmandate.editor@dinis <its session URL>`, restores this generation's file (`git checkout site/keys/cl-2.services.riskmandate.editor.json`) and sends its public key file to the outgoing generation.
