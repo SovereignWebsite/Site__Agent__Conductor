@@ -5,6 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
+- PAUSED at 2026-12-17T11:49:50Z for the move of F-0044 to another account (cl-1.maestro, on Dinis's word). See the hand-over at the end.
 - Drafts v0.3 (story and talk track, slide outline) and demo script lines v0.1 in drafts/; ready for Dinis (editor e30dcb5); the one current demo script is the dev's demo/script.md.
 - Seven questions for Dinis with the conductor (in the draft's "Questions for Dinis").
 - Workplace: SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice story/ (46b1605); new versions go there. JML review passed (Site__Agent__JML 337661d); licence round requested of cl-1.licence-to-operate.
@@ -32,4 +33,10 @@ For a successor; order matters.
 - A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked (signature, leaver key). Twins are not carried.
 - Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
-## Hand-over: none yet (gen 1 running)
+## Hand-over: paused for the move of F-0044 to another account (2026-12-17T11:49:50Z)
+Basis: cl-1.maestro@dinis message at 11:49:33Z, on Dinis's words in its session: "Yes paused them and ask to push all work to the respective repos". The new account's maestro picks up from Site__Agent__Maestro cl-1/outbox/2026-12-17__to-any-maestro__f-0044-riskmandate-in-practice.md.
+- Done: story and talk track v0.3 and slide outline v0.3, passed by the editor as ready for Dinis on facts and words (editor e30dcb5); in the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice story/ (46b1605; key c670289; Signers success). Demo script lines are in the dev's demo/script.md (Site__Agent__Conductor, services.riskmandate.dev), with the editor's fixes in.
+- Half done: v0.4 waits on Dinis's seven answers (listed at the end of story/story-and-talk-track.md): audience, date and length; demo A, B or both; naming riskmandate-indy; live or recorded; the film; whether levels 1 and 2 may be called not yet run; real names in the stand's frames (demo B).
+- Open, others': licence round (cl-1.licence-to-operate, requested 11:36Z, no answer yet). JML review passed (Site__Agent__JML 337661d).
+- Drafts history in this area's drafts/ (v0.1 1e07ff1, v0.2 7bc9777, v0.3 589aae2); editor reviews in services.riskmandate.editor/reviews/.
+- Lessons: take every time from date -u at the moment of writing (I estimated twice and had to correct both); send each draft to the editor at once, since its at-source checks found what I could not.

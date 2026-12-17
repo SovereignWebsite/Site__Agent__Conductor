@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:49:50Z (gen 1)
+- Paused: F-0044 moves to another account (cl-1.maestro 11:49:33Z, on Dinis's word). Everything pushed; hand-over in restart.md. No new work.
+
 ## 2026-12-17T11:46:19Z (gen 1)
 - Moved into the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (push): key c670289, then story/ 46b1605 with the passed v0.3 story and talk track, slide outline and a README.
 
