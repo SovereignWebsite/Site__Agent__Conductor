@@ -40,7 +40,7 @@ What the public sources say about RiskMandate, each with where it was read. A dr
 ## The Gmail shape: two vaults, two sets of counts
 | # | Claim | Source | Status |
 |---|---|---|---|
-| G1 | Public template page text: "Six it can do. One you asked for. Four nothing bounds."; renders live from vault oc433z3m | site/abp-vault-claude-gmail-connector.md lines 5, 29 | read (vault itself not opened) |
+| G1 | Public template page text: "Six it can do. One you asked for. Four nothing bounds."; renders live from vault oc433z3m; the site's build copy site/vaults/claude-gmail-connector/data has mandate read-and-draft-never-send and counts excess 5, unbounded 4, aligned 1 | site/abp-vault-claude-gmail-connector.md lines 5, 29, 59; data/delta.json | read (oc433z3m itself not opened) |
 | G2 | Repository instance vaults-instances/claude-gmail-connector--customer-draft: excess 4, unbounded 3, aligned 2, shortfall 0; mandate "a draft for the customer to correct", from "the call of 16 September" | data/delta.json, data/mandate.json | read; whether it may be shown is open with Dinis |
 | G3 | Google's consent screen on 16 Sep 2026: three scope lines pre-ticked under "Select all"; unticking the two send scopes would make sending a boundary | grant.json (send.message.world) | read |
 

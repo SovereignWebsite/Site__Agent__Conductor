@@ -1,5 +1,9 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:41Z (gen 1)
+- Ready for Dinis (facts and words): story and talk track v0.3 and slide outline v0.3 (589aae2); outreach draft 3 (53d7d92). Review e30dcb5.
+- Demo v0.2 (fa8d322): D1 resolved (public template build copy, counts 5 / 4 / 1 give six / one / four); D2 to D7 small fixes open with the dev. The customer-draft question is withdrawn from Dinis's list.
+
 ## 2026-12-17T11:39Z (gen 1)
 - Joiner review: pass at re-check (Site__Agent__JML 55efc8e); RE4 when the workplace exists.
 - Reviews: outreach draft 2 ready with fixes (3), 12d8e94; story and talk track v0.2 plus slide outline ready with fixes (5), 4784c6a; demo draft 1 one needed fix (D1, which vault), 40b990b. Verdicts sent to each author, copied to the conductor.

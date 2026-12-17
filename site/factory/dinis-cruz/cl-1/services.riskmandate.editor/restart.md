@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- F-0044 reviews out (reviews/): story v0.2 (5 fixes), outreach draft 2 (3 fixes), demo draft 1 (D1 needed: which vault). Waiting for revisions. Workplace repository not yet made (cl-1.infra, waits on Dinis's yes).
+- F-0044: story v0.3, slide outline v0.3 and outreach draft 3 passed (e30dcb5); demo v0.2 ready with fixes D2 to D7, waiting for v0.3.
 - Joiner review: pass at re-check (Site__Agent__JML 55efc8e); RE4 when the workplace exists. Licence round asked of cl-1.licence-to-operate 11:35Z.
 - riskmandate-indy (conductor, 11:34Z): role unknown beyond "partner"; do not guess. Drafts use no name and no identifying description, only "the partner" or riskmandate-indy. On Dinis's list via the conductor.
 
