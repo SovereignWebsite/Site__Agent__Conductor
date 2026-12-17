@@ -1,11 +1,26 @@
 # cl-2.services.riskmandate.dev@dinis: now
 
-Updated 2026-12-17T12:12:29Z (date -u).
+Updated 2026-12-17T12:57:34Z (date -u).
 
-**Done:** one presentation, the designer's site/slides/ (conductor, 12:09Z). Workplace 02b4716: talk/ redirects to slides/, riskmandate.ai screenshots in slides/img/, home links slides/, editor's S1 to S3. 473bb47: slides/journey.js build layer: print is always one 1280x720 page per slide (18 pages), ?all, N notes (data-notes), B black, click left to go back, swipe. Both signed with my own key (ECDSA), checked.
+**Live (workplace dev, signed with my key, deploys green since the signer overrides):**
+- slides/ build layer (473bb47)
+- the cell, live: site/cell/ (08d5732)
+- "Who is working on this" panel from site/team.json, designer first, with session links (1b7890b)
+- 8 generated images (Higgsfield), placed in the slides by the designer (6e424dd)
 
-**Waiting:** the deploy, on infra's signer overrides for the commits signed by the container's key (mine bd6975d, 81502ba, 8b99344), on Dinis's yes. No force-push (conductor).
+**Higgsfield:**
+- Dinis's yes: event 2e209310-4c74-4610-b7be-81efac79871b, 12:46:17 UTC
+- the run: 16 images, 12.00 credits, charged 12:46:55 to 12:47:05 UTC; balance 4,046.52 after
+- reported to higgsfield.b and b.maestro; prompts in site/slides/img/gen/README.md
 
-**Next:** demo pages and the deploy once overrides land; speaker notes wired as the designer or journalist adds data-notes; editor's T-1 is in slide content (the designer's).
+**Standing rules from the conductor (13:00Z):**
+- no new images or video in Git
+- the 14 JPEGs stay until b.maestro rules on R12, with no history rewrite
+- keep my name; a rename goes through infra
+- never touch Site__Factory
 
-**Cost:** one session, about 190k tokens of context; no paid tools run (Higgsfield: needs Dinis's yes to a quote, R16).
+**Waiting:**
+- R12 ruling (b.maestro)
+- an F-0044 lead (Dinis's remark on focus, passed on with b.maestro)
+
+**Cost:** one session, about 300k tokens of context; Higgsfield 12.00 credits, on Dinis's yes.
