@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:42Z (gen 1)
+- journey/README.md carried in for the journalist (08c8510).
+- Slides v0.7 (designer e88746e, dev build 473bb47) reviewed (601430a): ready with 2 fixes, SL-7 (slide 16 labels) and SL-8 (credit). Once in, every part has my pass; open items are Dinis's.
+
 ## 2026-12-17T13:32Z (gen 1)
 - story/ is cl-1's journalist's (b.maestro via the conductor). Moved our journey v0.8 to journey/ (d5a711f); confirmed nothing of cl-1's was overwritten (its files last changed at 64a0f46).
 - Site S1 to S3 applied by the dev (02b4716): passed (817131e). talk/ now redirects to slides/.
