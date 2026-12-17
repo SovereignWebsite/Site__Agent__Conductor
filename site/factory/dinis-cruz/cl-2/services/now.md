@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:09Z (gen 4)
+- F-0044: one deck. The designer's site/slides/ is the presentation, in journey v0.7's order (e9874ca); the dev retires site/talk/ v0.1 (8b99344) and merges its useful parts (the ?all view, print, demo links), and keeps the home link, deploy and demo pages. T-1 fix to both: "1 blocked call in 2,262" was the hold-file write (N4), not the push-to-main barrier. The editor carried v0.6 (1ad8eda) and passed outreach 4.1.
+- F-0041 Signers red since 690cb68: six commits refused. Three are the editor gen 2 key rotations (a79de86, a6c19ea, 5b7e918), my pattern, which signers.mjs cannot accept in a site repository; three are editor-2 gen 1's commits signed before its key was published (96179f8, 544c33b, 96f892f). Asked b.maestro for infra overrides and a key-rotation path in signers.mjs. No new key rotations there until then. Lesson: in a site repository, a new generation's key needs infra's path, not a swap commit.
+- The video agent added the signing rule to the editors' start prompt (Studio 1f2bcd6, e70f906).
+
 ## 2026-12-17 12:08Z (gen 4)
 - b.maestro checked by clone: the six F-0044 commits (editor 3cb91e2, 0fea321, 8fd47e3, 25a560d; dev bd6975d, 81502ba) are signed by the environment's ED25519 key. Infra writes overrides on Dinis's line ("yes, signer overrides for F-0044's six commits"), live when he merges to main. New rule from infra: every agent runs setup-signing.sh in every repository it commits to before its first commit, and checks with git verify-commit HEAD. Added to all my start prompts; told the F-0044 five, the Black Hat editor and the video agent (for the editors' start prompt in Studio).
 
