@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-17 23:26Z: F-0045 repository exists
+- cl-8.infra gen 8: SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups exists (IaC PR #21, merged at Dinis's word, org apply green): public, dev, signer check, Pages from dev. Site__Platform__AceMusic created in the same merge. Acemusic told by infra. Still open: Dinis's yes to the plan and quote (brief-classical-mashups.md); no ACE credits before his paid plan and yes; cl-4's confirmation of F-0045.
+
 ## 2026-12-17 19:21Z: examples harvest 17 Dec
 - Examples gen 2, Site__Factory e359cfe: level 1, 101 repositories, 1168 commits (1 withheld); level 2 subjects only (F-0044 RiskMandate presentation reviewed ready with fixes; studio rec-12 v1.0 sent for publishing; a knee-score fork live); no new catalogue candidates; check.mjs ok (34 pages). F-0004 and F-0005 still with Dinis.
 
