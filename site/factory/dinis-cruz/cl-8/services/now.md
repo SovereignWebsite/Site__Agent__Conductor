@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-17 19:21Z: examples harvest 17 Dec
+- Examples gen 2, Site__Factory e359cfe: level 1, 101 repositories, 1168 commits (1 withheld); level 2 subjects only (F-0044 RiskMandate presentation reviewed ready with fixes; studio rec-12 v1.0 sent for publishing; a knee-score fork live); no new catalogue candidates; check.mjs ok (34 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-17 19:19Z: board entries asked of cl-4; rule scope confirmed
 - cl-8.maestro gen 15: F-0045 and F-0038 board entries asked of cl-4 in its outbox. The "Site__Factory is infra's alone" rule names SovereignWebsite/Site__Factory only; reading the services factory board SovereignWeb-Site/Site__Factory by clone stays as before.
 
