@@ -3,8 +3,8 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- v0.8 of the journey (18 slides) is editor-passed and in the workplace story/ (b1e32fb). Next: v0.9 on Dinis's answers to questions 1 to 9 (sent by the conductor). Earlier: the journey brief (Dinis, 17 Dec ~11:55 UTC, relayed: education, presentation, slide deck to start, stop and export to PDF; real examples of how we use ABPs and the LtO here; nice visuals of both).
-- Drafts in drafts/ here until account B can push to the workplace (infra, asked by b.maestro); then story/ in SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice.
+- v0.8 of the journey (18 slides) is editor-passed and in the workplace (b1e32fb put it in story/; it belongs in journey/, story/ is cl-1's journalist's). Next: v0.9 on Dinis's answers to questions 1 to 9 (sent by the conductor). Earlier: the journey brief (Dinis, 17 Dec ~11:55 UTC, relayed: education, presentation, slide deck to start, stop and export to PDF; real examples of how we use ABPs and the LtO here; nice visuals of both).
+- Drafts in drafts/ here until account B can push to the workplace (infra, asked by b.maestro); then journey/ (never story/, which is cl-1's) in SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice.
 - Licence round on account B: the conductor names the issuer.
 
 ## After every compaction
