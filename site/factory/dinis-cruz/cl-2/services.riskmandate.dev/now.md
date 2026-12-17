@@ -1,5 +1,7 @@
 # cl-2.services.riskmandate.dev@dinis: now
 
+Reports to cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw) from 13:10 UTC; state sent to it at 13:11 UTC.
+
 Updated 2026-12-17T12:58:21Z (date -u). Name: cl-2.f-0044.dev@dinis (key name unchanged). Focus: the site build and the demo only; the cell view, team panel, observatory embed, media and Higgsfield handed to the designer at 12:58Z.
 
 **Live (workplace dev, signed with my key, deploys green since the signer overrides):**
