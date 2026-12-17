@@ -1,8 +1,10 @@
 # Now: cl-2.services.riskmandate.designer@dinis gen 1
 
-Updated 2026-12-17T12:16Z (date -u). 🟢 ⏳
+Updated 2026-12-17T12:19Z (date -u). 🟢 ⏳
 
 - **Done:**
+  - **Slides v0.7.2** at workplace 169fdd4. It is the one deck (the conductor settled it, 12:09Z), on the journey v0.8 order, with the editor's SL-7 and SL-8, a demo print fallback, the pricing screenshot, and speaker notes from the journey's Words lines. The dev owns journey.js and print (473bb47).
+  - **Signing:** the workplace clone used the container's /tmp/code-sign until 76eabc8. From 76eabc8 my workplace commits verify with my own key. fdc0ef8, 65cd919 and e88746e wait on infra's override.
   - **Slides v0.7** are in the workplace at site/slides/ (e88746e). They follow the journey v0.7/v0.8 exactly: 18 slides in five chapters, with Start, Stop, step builds and Export PDF (18 pages).
   - The deck uses one picture system: the three circles on slides 2, 5 and 10, and the barrier ladder on 6, with markers on 11 and 13.
   - Records are drawn from public sources:
@@ -14,7 +16,6 @@ Updated 2026-12-17T12:16Z (date -u). 🟢 ⏳
   - Media vault **20q77mno**: key sealed to the designer, dev, conductor and b.maestro (sealed/, c57d919).
   - Higgsfield brief H1 to H3, about 29 credits on rough figures, is with b.maestro for Dinis (2026-12-17__higgsfield-brief.md).
 - **Waiting:**
-  - the conductor, on which deck the cell uses (slides/ or the dev's talk/);
   - the editor's pass on v0.7;
   - Dinis's yes or no to the Higgsfield quote, through b.maestro and higgsfield.b;
   - the licence round (issuer cl-2.licence-to-operate gen 16).
