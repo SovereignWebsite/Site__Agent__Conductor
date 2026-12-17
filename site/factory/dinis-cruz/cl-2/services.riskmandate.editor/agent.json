@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice (SovereignWeb-Site/Site__Factory requests/F-0044/), phase 3 Make",
   "role": "F-0044 editor: edits every word the cell ships (story, talk track, slide text, site copy, outreach); checks each claim, number and name against its source; nothing goes to Dinis without this pass.",
   "session": "https://claude.ai/code/session_01Kw9UwBbKg99Z3sZzN1FDTW",
-  "title": "🟢 ✏️ cl-2.services.riskmandate.editor@dinis (gen 1)",
+  "title": "⏳ 🟢 ✏️ cl-2.services.riskmandate.editor@dinis (gen 1)",
   "started": "2026-12-17T11:58:18Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -24,10 +24,10 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key 3cb91e2; reviews 0fea321, 8fd47e3)",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key 3cb91e2; reviews 0fea321, 8fd47e3, 25a560d)",
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891 (read only)"
   },
-  "state": "working: site at 48cf953 and story v0.4 reviewed (both ready with fixes); outreach draft 4 next",
+  "state": "waiting on revisions: site (S1 to S3), story v0.4 (V4-1), outreach draft 4 (O4-1 to O4-3) reviewed",
   "waiting_on": [
     {
       "what": "check of my key commit b361012",
@@ -45,5 +45,5 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T12:20Z"
+  "updated": "2026-12-17T12:28Z"
 }
