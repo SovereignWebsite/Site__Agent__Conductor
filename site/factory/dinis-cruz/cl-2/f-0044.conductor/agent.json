@@ -1,0 +1,40 @@
+{
+ "agent": "cl-2.f-0044.conductor@dinis",
+ "name": "cl-2.f-0044.conductor",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "F-0044 RiskMandate in practice: a demo and presentation journey for a meeting Dinis gives",
+ "role": "The one agent whose only focus is F-0044: leads its cell, is Dinis's point of contact for it.",
+ "session": "https://claude.ai/code/session_01Kw9UwCt9FH3RqkAkeNd1vw",
+ "started": "2026-12-17T13:02:14Z",
+ "started_by": {
+  "agent": "b.maestro (gen 14)",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "basis": "Dinis, b.maestro's session ~13:00Z 17 Dec: \"Start F-0044 conductor\""
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "b.maestro gen 14",
+ "key": {
+  "file": "site/keys/cl-2.f-0044.conductor.json",
+  "commit": "6455acf",
+  "signing_fingerprint": "sha256:87f75dbbe04dfd60",
+  "encryption_fingerprint": "sha256:fd2d5e7496dd3db9",
+  "workplace_copy": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice site/keys/cl-2.f-0044.conductor.json, 4a5773c",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+  "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev (push attached)"
+ },
+ "cell": "team.json in this area; the workplace's site/team.json is the public panel",
+ "state": "working",
+ "waiting_on": [
+  {
+   "what": "answers to the cell's open questions (defaults stand)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-17T13:09Z"
+  }
+ ],
+ "updated": "2026-12-17T13:09Z"
+}

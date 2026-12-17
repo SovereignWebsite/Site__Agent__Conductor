@@ -1,0 +1,64 @@
+{
+ "schema": "f0044-cell/1",
+ "delivery": "F-0044 RiskMandate in practice",
+ "conductor": {
+  "name": "cl-2.f-0044.conductor@dinis",
+  "gen": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwCt9FH3RqkAkeNd1vw"
+ },
+ "formal_parent_of_members": "cl-2.services.conductor gen 4 (session_01Kw9UwBEqdtEvxnQVDNDzxT) until each member's next generation, which I start",
+ "members": [
+  {
+   "role": "journalist",
+   "name": "cl-2.f-0044.journalist@dinis",
+   "gen": 1,
+   "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",
+   "does": "story and talk track; commits only through the editor",
+   "key_name": "cl-2.services.riskmandate.journalist"
+  },
+  {
+   "role": "editor",
+   "name": "cl-2.f-0044.editor@dinis",
+   "gen": 1,
+   "session": "https://claude.ai/code/session_01Kw9UwBbKg99Z3sZzN1FDTW",
+   "does": "checks every claim; nothing reaches Dinis without its pass",
+   "key_name": "cl-2.services.riskmandate.editor"
+  },
+  {
+   "role": "outreach",
+   "name": "cl-2.f-0044.outreach@dinis",
+   "gen": 1,
+   "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
+   "does": "drafts only; Dinis sends; people's details in vaults only",
+   "key_name": "cl-2.services.riskmandate.outreach"
+  },
+  {
+   "role": "dev",
+   "name": "cl-2.f-0044.dev@dinis",
+   "gen": 1,
+   "session": "https://claude.ai/code/session_01Kw9UwFcgABmBRga9CrPf6G",
+   "does": "the site and the demo only",
+   "key_name": "cl-2.services.riskmandate.dev"
+  },
+  {
+   "role": "designer",
+   "name": "cl-2.f-0044.designer@dinis",
+   "gen": 1,
+   "session": "https://claude.ai/code/session_01Kw9UwEkrzSNjsUSDXvDfTs",
+   "does": "slides and their UX, the cell view, team panel, licence certificates, media, Higgsfield",
+   "key_name": "cl-2.services.riskmandate.designer"
+  }
+ ],
+ "guests": [
+  {
+   "name": "cl-2.licence-to-operate@dinis",
+   "gen": 16,
+   "for": "licence records and certificates"
+  },
+  {
+   "name": "higgsfield.b",
+   "for": "Higgsfield quotes and run reports"
+  }
+ ],
+ "updated": "2026-12-17T13:09Z"
+}
