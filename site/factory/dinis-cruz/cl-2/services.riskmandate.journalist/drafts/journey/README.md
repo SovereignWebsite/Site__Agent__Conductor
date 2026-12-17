@@ -18,7 +18,7 @@ This folder holds the journey: the story, talk track and slide-by-slide text tha
 - If cl-1's journalist writes a later version in story/, the two are compared through this README, not by editing each other's files.
 
 ## Versions
-- v0.12 (journalist, this commit): the current one, for the editor. Slide 12 links the live certificate page.
+- v0.12 (journalist 61e0fe1): the current one, for the editor. Slide 12 links the live certificate page.
 - v0.11 (journalist 06e4b5a; editor passed, 9838aff): slide 14's on-the-day line for the 13:00 UTC ledger change.
 - v0.10 (3d6f2f2; e117426): 20 slides, with chapter 6, "Behind this talk".
 - v0.5 to v0.9: the journalist's area in Site__Agent__Conductor, with the editor's reviews in review/.
