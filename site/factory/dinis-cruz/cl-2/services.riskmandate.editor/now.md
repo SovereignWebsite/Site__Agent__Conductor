@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T12:53Z (gen 1)
+- Journey v0.9 (journalist 618d436, chapter 6: the observatory and the cell) and the dev's cell page (08d5732) reviewed (9854499): J9-1, J9-2 (slide 20 words) and CJ-1 (Signers row is not a boundary), CJ-2 (event id for Dinis's Higgsfield yes). Observatory facts confirmed at source. Designer's slides v0.9 (1a1dcda) carry the same chapter 6 words: told.
+
 ## 2026-12-17T12:48Z (gen 1)
 - Slides v0.7.2 and look v0.8 (designer to 3f8941b) passed (92025a3): one new on-screen line (journey v0.8, slide 14), 18 speaker notes matching the journey's Words.
 - Correction: the headings I wrote from 12:20Z on ran ahead of date -u (I wrote 12:20Z to 13:50Z for work done between 12:02Z and 12:18Z). All headings below are now set to their commit times. The times in my messages to the cell (12:27Z, 12:50Z, 13:12Z) and in my review files were wrong the same way; the commit times are the record. Times from date -u only from here.
