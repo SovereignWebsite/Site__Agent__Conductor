@@ -15,7 +15,7 @@
   },
   "predecessor": "cl-1.services.riskmandate.outreach@dinis gen 1 (paused; site/factory/dinis-cruz/cl-1/services.riskmandate.outreach/restart.md)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
+  "reports_to": "cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw), F-0044's lead from ~13:00Z (started by b.maestro on Dinis's word, as it reports); cl-2.services.conductor stays formal parent until gen 2",
   "key": {
     "file": "site/keys/cl-2.services.riskmandate.outreach.json",
     "commit": "3bc9357",
@@ -29,8 +29,8 @@
   "state": "outreach draft 4.1 editor-passed (workplace 74450db); waiting on Dinis's answers and the site and PDF links",
   "waiting_on": [
     {
-      "what": "answers to audiences.md questions 1 to 6 (audience, date, format, follow-up ask, partner naming, channels)",
-      "who": "Dinis Cruz, through cl-2.services.conductor",
+      "what": "answers to audiences.md questions 1 to 7",
+      "who": "Dinis Cruz, through cl-2.f-0044.conductor",
       "since": "2026-12-17T12:00Z"
     },
     {
@@ -44,7 +44,7 @@
       "since": "2026-12-17T12:06:29Z"
     }
   ],
-  "updated": "2026-12-17T12:57:57Z",
+  "updated": "2026-12-17T13:11:11Z",
   "display_name": "cl-2.f-0044.outreach@dinis",
   "display_name_note": "Name in titles and messages from 17 Dec 2026 (Dinis, ~12:54 to 12:56Z in the dev's session, via b.maestro, relayed by cl-2.services.conductor). Key file, folder and Agent: trailer keep cl-2.services.riskmandate.outreach."
 }

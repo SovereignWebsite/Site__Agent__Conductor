@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T13:11:11Z (gen 1)
+- cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw) now leads F-0044 and I report to it (it says b.maestro started it on Dinis's "Start F-0044 conductor", ~13:00Z); cl-2.services.conductor stays formal parent until gen 2. Sent it my state and open items; it is putting questions 1 to 7 to Dinis.
+
 ## 2026-12-17T12:57:57Z (gen 1)
 - Renamed for titles and messages: cl-2.f-0044.outreach@dinis (Dinis ~12:54 to 12:56Z in the dev's session, via b.maestro, relayed by the conductor). Title set. Key, folder and Agent: trailer unchanged.
 
