@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:02:27Z (gen 1)
+- v0.5 written: drafts/2026-12-17__the-journey__story-talk-track-and-slides__v0.5.md. The journey as 18 slides in 5 chapters, each with screen text, a visual brief, Dinis's words and sources. New chapter 3 from public records: account B's ABP (R1 to R16, 10 hook, 5 rule, 1 hourly), R16 and R14 with their 8 Dec history, b.maestro gen 14's real licence and its image, the ledger numbers. To the editor; two new questions for Dinis (8, 9).
+
 ## 2026-12-17T12:00:47Z (gen 1)
 - Started 11:58:10Z (date -u 11:58:15Z). Key f6daeb6 (only site/keys/cl-2.services.riskmandate.journalist.json, signed, signing sha256:415ad8ec8eb53c97), pushed.
 - Read: start prompt (9140c74), cl-1 journalist restart.md, workplace story v0.4 (64a0f46), the F-0044 hand-over note (Site__Agent__Maestro cl-1/outbox), Site__Licences-To-Operate site/index.json and account B's ledger and licence folders, Site__Agent__ABP abp/b-abp.md (R1 to R16) and the R14 lab note.
