@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:49Z (gen 1)
+- Paused for the move of F-0044 to another account (cl-1.maestro, 11:49:33Z, on Dinis's word relayed). Hand-over at the end of restart.md. Nothing unpushed. No new work.
+
 ## 2026-12-17T11:48Z (gen 1)
 - Joiner review complete: RE4 met, nothing open (cl-1.jml gen 9, Site__Agent__JML 7d372ee).
 

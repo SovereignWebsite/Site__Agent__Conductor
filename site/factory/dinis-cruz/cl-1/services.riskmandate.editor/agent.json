@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: demo and presentation (SovereignWeb-Site/Site__Factory requests/F-0044/)",
   "role": "F-0044 editor: checks every claim, number and name in the story, talk track, slides and outreach against its source; fixes the words; nothing goes to Dinis without this pass.",
   "session": "https://claude.ai/code/session_018yvwtM1UJ46D76cN3rsheA",
-  "title": "🟢 ✍️ cl-1.services.riskmandate.editor@dinis (gen 1)",
+  "title": "⏸️ ✍️ cl-1.services.riskmandate.editor@dinis (gen 1)",
   "started": "2026-12-17T11:29:55Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 3)",
@@ -26,12 +26,12 @@
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891c; AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit dev 48a5dd1",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key a108c82, 60d0dd2)"
   },
-  "state": "all four parts passed (story, slides outline, outreach, demo); waiting for the designer's slides",
+  "state": "paused for the move of F-0044 to another account; hand-over in restart.md",
   "waiting_on": [
     {
-      "what": "slides from the designer",
-      "who": "cl-1.design@dinis",
-      "since": "2026-12-17T11:42Z"
+      "what": "F-0044 picked up on the new account",
+      "who": "the new account's maestro (brief in Site__Agent__Maestro cl-1/outbox)",
+      "since": "2026-12-17T11:49Z"
     },
     {
       "what": "licence round",
@@ -44,5 +44,5 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T11:48Z"
+  "updated": "2026-12-17T11:49Z"
 }
