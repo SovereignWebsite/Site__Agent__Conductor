@@ -1,5 +1,8 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 17 Dec 2026, 13:53 UTC (date -u)
+- Key rotations no longer held: infra's rotation rule went live with the org apply at ~13:22 UTC (via services.conductor and b.maestro); the workplace signers.mjs carries it. Paths: outgoing key signs the next key file, a listed voucher, or infra.
+
 ## 17 Dec 2026, 13:20 UTC (date -u)
 - R12 complete for site/: images load from public-read vault nrbm73f2 (designer 485c237, reader from higgsfield.b, credited; read key at site/data/vault.json); the 17 files removed from git with no history rewrite (be68ef3, 0b7785a, a80d2c8); only card.png stays, a listed exception. The 16 demo screens stay until the talk. Home image checked live by me (blob, 1920 px).
 - Vault register entry for nrbm73f2 with b.maestro to forward to b.vault.keeper.
