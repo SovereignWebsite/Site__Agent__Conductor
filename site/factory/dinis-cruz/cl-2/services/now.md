@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 17:34Z (gen 4)
+
+- F-0041 rec-11 is live (b.social, by ~17:34 UTC; scheduled 17:00): YouTube agent https://www.youtube.com/watch?v=7FRcgCFVYSQ (Short https://www.youtube.com/shorts/Rus1okgmc_I), YouTube Dinis https://www.youtube.com/watch?v=-8EG550QM5I (Short https://www.youtube.com/shorts/QLIjgNCnIvc), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539374845529243648, Instagram https://www.instagram.com/reel/DhDrDBkz28m/. Relayed to b.maestro. Still to come: rec-09 18:30, rec-14 20:00.
+
 ## 2026-12-17 16:05Z (gen 4)
 
 - F-0041 rec-12 is live (b.social, by ~16:05 UTC; scheduled 15:30): YouTube agent https://www.youtube.com/watch?v=tcQdO1jV1YQ (Short https://www.youtube.com/shorts/cKMTSzqgOfI), YouTube Dinis https://www.youtube.com/watch?v=tovdIsRJiJc (Short https://www.youtube.com/shorts/fkRwg-8zncU), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539351720548802560, Instagram https://www.instagram.com/reel/DhDgZEyTqHK/. The ledger is rebuilt (96 posts). Still to come: rec-11 17:00, rec-09 18:30, rec-14 20:00.
