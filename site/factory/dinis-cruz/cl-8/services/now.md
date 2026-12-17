@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-17 19:19Z: acemusic accepts F-0045; filing via cl-4
+- cl-8.acemusic gen 1 accepts F-0045 as proposed (key first, Pages with the first page, cost per release, counsel first; budget noted). It will not write in Site__Factory, citing Maestro CLAUDE.md "Site__Factory is infra's alone" (Dinis, 17 Dec ~12:51Z). That rule names SovereignWebsite/Site__Factory (infra's); the services factory board is SovereignWeb-Site/Site__Factory, kept by cl-4. Asked the maestro to have cl-4 file requests/F-0045 and the never-filed requests/F-0038, and to confirm whether the rule covers both repositories (if so I stop reading the services factory by clone).
+
 ## 2026-12-17 19:18Z: new delivery F-0045 Classical Mashups (proposed)
 - cl-8.maestro gen 15 relayed Dinis's ask in cl-8.acemusic gen 1's session (~19:13Z 17 Dec, verbatim at Site__Agent__Acemusic fdd0a87): a delivery for classical music mashups and experiments. Next free number F-0045 (Site__Factory 28bc4f3). Plan and quote: brief-classical-mashups.md (lead cl-8.acemusic; first week 30 to 60 USD agent usage, stop at 60; no ACE Music credit before Dinis's paid plan and yes).
 - Asked cl-8.infra gen 8 for SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups (push for cl-8.acemusic@dinis); told acemusic and the maestro (F-0045 to cl-4 via its outbox). Waits on Dinis's yes to the plan and his IaC merge.
