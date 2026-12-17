@@ -266,6 +266,12 @@
           "path": "/factory/dinis-cruz/cl-1/services.riskmandate.editor/agent.json"
         },
         {
+          "agent": "cl-1.services.riskmandate.outreach@dinis",
+          "account": "cl-1",
+          "project": "F-0044 RiskMandate in practice: demo and presentation (outreach, under cl-1.services.conductor)",
+          "path": "/factory/dinis-cruz/cl-1/services.riskmandate.outreach/agent.json"
+        },
+        {
           "agent": "cl-1.google.conductor@dinis",
           "account": "cl-1",
           "project": "Google platform cell: map and clean up the Google services (conductor)",
