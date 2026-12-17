@@ -48,7 +48,7 @@
    "role": "workplace: the delivery site and the demo; asked of cl-1.infra, waits on Dinis's yes",
    "access": "push",
    "push_needed": true,
-   "checked": "",
+   "checked": "not yet created",
    "push_works": ""
   },
   {

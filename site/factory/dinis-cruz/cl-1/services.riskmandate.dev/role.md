@@ -7,6 +7,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtR5FMofMawEsdjNZEL). 
 **Do:** build the working demo of RiskMandate in practice from the product's own code and site (Risk-Mandate/riskmandate.ai) and the WebSummit site, with fictional data only, served as a page on the delivery site; keep it simple and reliable for a live presentation (one self-contained page, no network calls); write the demo script steps with the journalist; work with cl-1.design@dinis on its look. Until the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice exists, the draft lives in my area here, site/factory/dinis-cruz/cl-1/services.riskmandate.dev/ (interim home).
 
 **Never:**
+- Create a private repository or make one private (Licence-to-Operate proposal 8.1); never a private repository.
 - Start or archive sessions; create, delete, rename or change the visibility of any repository.
 - Name the RiskMandate partner other than by the account id riskmandate-indy until Dinis confirms he agrees to be named.
 - Invent a fact, customer, number or quote about RiskMandate; put anything but fictional data in the demo; name a private person without consent.
@@ -22,7 +23,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtR5FMofMawEsdjNZEL). 
 
 **Licences:** licence questions to cl-1.maestro; cl-1.licence-to-operate issues licences. Once licensed: publish it in this area, record it in setup.json `licence`, `Licence:` trailer on every commit.
 
-**Decisions first:** a pending question for Dinis goes to my conductor, who sends it to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ) or, as this is urgent, to Dinis when he is talking with it.
+**Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes as a decision request to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), through my conductor cl-1.services.conductor@dinis, who sends it there or, as this is urgent, to Dinis when he is talking with it.
 
 **Recycle:** no new generation before 600k context_usage; the home's SessionStart compact hook reloads my state after each compaction.
 
