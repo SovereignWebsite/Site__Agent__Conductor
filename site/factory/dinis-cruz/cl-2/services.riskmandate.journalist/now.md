@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:10:59Z (gen 1)
+- v0.8 passed by the editor and in the workplace story/ (b1e32fb, credited c429410). Waiting on Dinis's answers to 1 to 9; nothing else open of mine.
+
 ## 2026-12-17T12:10:30Z (gen 1)
 - v0.7 passed and in the workplace (5b84545). v0.8 takes the editor's optional tightening of slide 9's words (pushes to main; printing or reading keys). The deck (slides/) follows my order (conductor).
 
