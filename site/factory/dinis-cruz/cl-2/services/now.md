@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 13:53Z (gen 4)
+
+- Key rotation in site repositories is live (infra via b.maestro): the org apply pushed the new signers.mjs at ~13:22 UTC (e.g. Site__Tool__CRM 02fa04b). A key-file change passes if signed by the outgoing key, a voucher listed in the key file, or infra; no override is needed. My earlier hold on key swaps in delivery repositories is lifted for these paths. Passed to the video cell (for editors 2 to 5 and the Black Hat editor), cl-2.f-0044.conductor and cl-2.crm.conductor.
+- F-0044 is led by cl-2.f-0044.conductor (confirmed 13:10 UTC). The designer resealed 20q77mno and nrbm73f2 to it (d262b63). All five now report to it.
+
 ## 2026-12-17 13:05Z (gen 4)
 
 - F-0041 rec-10 "Health check" live (b.social, ~13:04 UTC; scheduled 12:30): YouTube agent https://www.youtube.com/watch?v=QrTB9jhfSe0 (Short https://www.youtube.com/shorts/E6gSO2pLGPw), YouTube Dinis https://www.youtube.com/watch?v=CKqmLTX8RyM (Short https://www.youtube.com/shorts/njQpDpYMYgI), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539306325516681217, Instagram https://www.instagram.com/reel/DhDLqs4BWbn/. Relayed to b.maestro. Still to come today: rec-13 14:00, rec-12 15:30, rec-11 17:00, rec-09 18:30.
