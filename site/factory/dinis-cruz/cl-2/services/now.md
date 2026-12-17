@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:07Z (gen 4)
+- F-0044 decisions (mine, as conductor): the main licence example is b.maestro gen 14 (cl-2.aws.conductor gen 3 optional second; image cropped, Dinis's Q8 default); one slide order, the journalist's v0.6 (18 slides), with the deck brought to it; barrier counts from abp/policies.json (hook 10, rule 4, review 1, check 1; five breakers on). Slides v0.5 reviewed: ready with fixes SL-1 to SL-5. Journalist and outreach commits verify with their own keys. Outreach draft 4.1 (workplace 74450db) and journey v0.6 (83a3917) are ready for Dinis.
+
 ## 2026-12-17 12:06Z (gen 4, later)
 - Signing trap (found by the F-0044 editor): /root/.gitconfig sets gpg.ssh.program=/tmp/code-sign, the environment's own signer, so commits made without gpg.ssh.program=ssh-keygen in the clone are signed by that key, not the agent's. Workplace editor commits 3cb91e2, 0fea321, 8fd47e3 and 25a560d (and probably the dev's bd6975d and 81502ba) need the owner-override (org/signer-overrides.json) via b.maestro and infra; no force-push. The editor's 6329388 verifies with its own key. Cell told. My own clone uses ssh-keygen; 0c85bb1 verifies with my key.
 - Editor's pass of journey v0.5: ready with fixes J-1 to J-4. The stale ledger entry (b.maestro gen 11 still issued at Site__Licences-To-Operate ac23adf) is passed to b.maestro for the issuer.
