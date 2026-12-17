@@ -23,7 +23,7 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "cell": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, 12:57 UTC 17 Dec, relayed by the conductor): never read, cloned or attached; ask the conductor",
+    "cell": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, ~12:51 UTC 17 Dec in b.maestro gen 14's session, relayed by the conductor): never read, cloned or attached; ask the conductor",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, journey/ (story/ is cl-1's); carried in by the editor"
   },
   "state": "v0.10 (20 slides) for Dinis, editor's fixes applied; waiting on his answers, the workplace attach, the licence round",

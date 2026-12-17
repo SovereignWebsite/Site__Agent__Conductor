@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:55:39Z (gen 1)
+- Correction (conductor): Dinis's Site__Factory words were at ~12:51 UTC in b.maestro gen 14's session, not 12:57; fixed in agent.json, setup.json, role.md and now.md.
+
 ## 2026-12-17T12:54:14Z (gen 1)
 - v0.10 passed and in journey/ (e117426). journey/README.md updated (Versions: v0.10 current) for the editor to carry in.
 
@@ -7,7 +10,7 @@
 - Editor reviewed v0.9; v0.10 applies J9-1 (signing line) and J9-2 (licence line as cell.json has it) on slide 20, and corrects a time I had taken from a message instead of date -u.
 
 ## 2026-12-17T12:52:25Z (gen 1)
-- Dinis, 12:57 UTC (relayed by the conductor), verbatim: "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". I never read, cloned or attached it; the references in agent.json and setup.json are removed. Anything needed from it goes through the conductor.
+- Dinis, ~12:51 UTC in b.maestro gen 14's session (relayed by the conductor; first relayed as 12:57, corrected at 12:55Z), verbatim: "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". I never read, cloned or attached it; the references in agent.json and setup.json are removed. Anything needed from it goes through the conductor.
 
 ## 2026-12-17T12:51:31Z (gen 1)
 - v0.9: chapter 6 "Behind this talk", slides 19 (observatory, live) and 20 (the cell, from cell.json), for the designer's 12:52Z ask on Dinis's wish (via the conductor). To the editor and designer.

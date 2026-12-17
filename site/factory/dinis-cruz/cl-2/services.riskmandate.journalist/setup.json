@@ -29,7 +29,7 @@
  },
  "cell": {
   "id": "F-0044",
-  "where": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, 12:57 UTC 17 Dec, relayed by the conductor): never read, cloned or attached; ask the conductor",
+  "where": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, ~12:51 UTC 17 Dec in b.maestro gen 14's session, relayed by the conductor): never read, cloned or attached; ask the conductor",
   "members": [
    "cl-2.services.riskmandate.journalist",
    "cl-2.services.riskmandate.editor",
