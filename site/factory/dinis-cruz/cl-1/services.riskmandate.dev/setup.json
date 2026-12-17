@@ -45,11 +45,11 @@
   {
    "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
    "branch": "dev",
-   "role": "workplace: the delivery site and the demo; asked of cl-1.infra, waits on Dinis's yes",
+   "role": "workplace: the delivery site and the demo (site/, demo/); created by cl-1.infra (IaC f9652ca)",
    "access": "push",
    "push_needed": true,
-   "checked": "not yet created",
-   "push_works": ""
+   "checked": "21ed4d5",
+   "push_works": "3909fd4"
   },
   {
    "repo": "Risk-Mandate/riskmandate.ai",
@@ -120,6 +120,6 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:37Z",
+ "updated_at": "2026-12-17T11:48Z",
  "title_pattern": "<health> <activity> 🛠️ cl-1.services.riskmandate.dev@dinis (gen 1): 🟣 onboarding, 🟢 set up, 🔴 blocked"
 }

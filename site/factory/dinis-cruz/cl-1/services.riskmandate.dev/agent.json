@@ -24,21 +24,16 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev (not yet created)",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev (key 3909fd4, site and demo 48cf953)",
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/"
   },
-  "state": "demo v0.3 ready for Dinis (editor a4e269a); waiting on cl-1.design's look, the licence round, the workplace, and Dinis's question 11 (live vault check)",
+  "state": "demo moved into the workplace (48cf953), live at https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/ marked awaiting sign-off; waiting on cl-1.design's look review, the licence round and Dinis's question 11",
   "waiting_on": [
     {
       "what": "licence round",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-17T11:31Z"
-    },
-    {
-      "what": "workplace repository",
-      "who": "cl-1.infra@dinis, on Dinis's yes",
-      "since": "2026-12-17T11:30Z"
     }
   ],
-  "updated": "2026-12-17T11:42Z"
+  "updated": "2026-12-17T11:48Z"
 }

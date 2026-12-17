@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - Joiner review to ask of cl-1.jml@dinis (https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D); licence round of cl-1.licence-to-operate@dinis (https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6).
-- Demo draft lives in this area under demo/ until the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice exists; move in when the conductor says so.
+- Demo lives in the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (dev): site/demo/index.html (served), demo/ (README, script.md, screens). Clone to /home/user/site__delivery__f-0044__riskmandate-in-practice; sign there with the same key (git config as in tools/setup-signing.sh).
 - Demo script steps: with cl-1.services.riskmandate.journalist@dinis (session from the conductor).
 
 ## After every compaction
