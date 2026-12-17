@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 00:28Z (gen 4)
+- rec-12 cleared for publishing by Dinis in editor-3's session (~00:27 UTC 17 Dec), verbatim: "Yes publish rec 12". Editor-3 is rendering v1.0 (v0.2 without the draft stamp), then OCR, the vault work/v1.0/ and hashes to the video agent, which routes it to b.social. Release still needs Dinis's go in b.social's session.
+
 ## 2026-12-16 19:23Z (gen 4)
 - Paid (Audo, on Dinis's yes in Audo's session at 19:20Z): Black Hat clean-up experiments 01 and 02, 38 credits, as quoted (Audo balance 971). Results in private vault e71mb7m7 (246924e42923); local copies deleted. Audo has no de-reverb; enhance-voice was used for 02.
 
