@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice (SovereignWeb-Site/Site__Factory requests/F-0044/), phase 3 Make",
   "role": "F-0044 editor: edits every word the cell ships (story, talk track, slide text, site copy, outreach); checks each claim, number and name against its source; nothing goes to Dinis without this pass.",
   "session": "https://claude.ai/code/session_01Kw9UwBbKg99Z3sZzN1FDTW",
-  "title": "⏳ 🟢 ✏️ cl-2.services.riskmandate.editor@dinis (gen 1)",
+  "title": "🟢 ⏳ ✏️ cl-2.f-0044.editor@dinis (gen 1): all parts passed; waiting on revisions and Dinis's answers",
   "started": "2026-12-17T11:58:18Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -45,5 +45,6 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T12:57Z"
+  "updated": "2026-12-17T12:58Z",
+  "display_name": "cl-2.f-0044.editor@dinis (Dinis, 12:54 to 12:56Z in the dev's session, via b.maestro and the conductor); key, folder and Agent: trailer keep cl-2.services.riskmandate.editor"
 }

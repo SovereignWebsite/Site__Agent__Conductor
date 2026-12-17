@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T12:58Z (gen 1)
+- Named cl-2.f-0044.editor@dinis in title and messages from now (Dinis via b.maestro and the conductor); key, folder and Agent: trailer unchanged. Title order: health, then activity. The cell view now belongs to the designer.
+
 ## 2026-12-17T12:57Z (gen 1)
 - All passed: site, demo and cell page (1b7890b: CJ-1, CJ-2; Dinis's yes to the Higgsfield quote checked at dev event 2e209310, 12:46:17Z); journey v0.10 (journey/, README carried in 1b2366a); slides 1 to 20 (to 6e424dd: SL-9, backdrops checked); outreach 4.1. Review 38346f7.
 - Waiting: revisions, Dinis's answers, the overrides for my four early commits, my licence round (held).
