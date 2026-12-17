@@ -111,6 +111,9 @@
 - 20:35Z Wellness nav-3 LANDED 3b7dc22 (live v0.1.11, #3 closed). ALL TEN sites now on the two-level menu (family.json 85464596). Platform pn-r1 LANDED c8f8a08 (queue empty; waits on Dinis for prices and terms). Wellness building check-up-3 on 3b7dc22: reviewed and waiting, not landed.
 - 20:52Z Wellness check-up-3 READY and HELD: head 75cc443 on 3b7dc22 (gen 3 final 0eefdba; security 07a3b64, tree c18cb0a4); includes the hub's cut-over family files. Go waits on Dinis being ready for docs/test-signin.md. Skeleton menu-everywhere LANDED 5d1cbf9; Supplements nav-followup LANDED bcc4c2f (it notes earlier commits had a model-naming co-author trailer; stopped, history left).
 
+## 17 Dec 2026
+- 16:37Z From cl-8.omkneehealth.conductor: Dinis (~16:40Z, its session) wants My Knee Score's My area to stop reloading data on every page load ("Step 2 of 3: Opening your spreadsheet in Google Drive..."). Lasting fix is the template's next API (HANDOVER 8.1: config, data key and key file cached per session), held paused by cl-8.health.template. Its keeper first plans a site-only fix. Asked Dinis whether the template resumes for it. Wellness check-up-3 75cc443 still held for his sign-in test.
+
 ## Open
 1. (done) ChatGPT PR closes.
 2. Reviews running per site; record each landed commit; tell cl-8.maestro when a site is fully moved.
