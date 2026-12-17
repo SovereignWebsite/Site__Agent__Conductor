@@ -1,5 +1,9 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:38:56Z (gen 1)
+- JML joiner review: pass (cl-1.jml gen 9, Site__Agent__JML 337661d). RJ1 (basis.seen) and RJ2 (title 🟡 🙋 while waiting on Dinis) applied.
+- Editor pass 2 (4784c6a): V1 to V5 applied in drafts/..._v0.3.md and slide-outline v0.3. Seventh question for Dinis: real names in the stand's frames (demo B only).
+
 ## 2026-12-17T11:38:08Z (gen 1)
 - Demo script lines v0.1 for cl-1.services.riskmandate.dev (demo 4a5e763): drafts/2026-12-17__demo-script__v0.1.md. Agreed: estate view cut from the demo; closing step 'check it yourself' with oc433z3m, offline. Asked the dev to add the four questions on the send row, and to make the step 4 heading match the page's computed counts.
 
