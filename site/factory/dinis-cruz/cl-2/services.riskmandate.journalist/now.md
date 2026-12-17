@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:08:01Z (gen 1)
+- v0.7: slide 9 from abp/policies.json (hook 10, rule 4, check 1, review 1; five breakers on, checked at source). Conductor settled: b.maestro gen 14 is the main licence example; my 18-slide order is the deck's order.
+
 ## 2026-12-17T12:07:23Z (gen 1)
 - Signing checked: f6daeb6 to 83a3917 all verify against my own key (gpg.ssh.program ssh-keygen in this clone), after the cell-wide note on /tmp/code-sign.
 - Slide 9 conflict (designer): abp/policies.json v0.2.0 barriers are 10 hook, 4 rule, 1 check (R13), 1 review (R10); the generated b-abp.md labels R13 a rule (my 10/5/1). Proposed the source figures to the editor; v0.7 once it confirms.
