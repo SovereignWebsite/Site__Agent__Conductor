@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-17 19:19Z: F-0045 repository prepared by infra
+- cl-8.infra gen 8: SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups prepared on IaC branch work/cl-8.factory-acemusic-platform d941c00 (on top of b1d0b5d, Site__Platform__AceMusic, so Dinis merges once); set up as F-0038 (public, dev, signer check, Pages from dev). Infra read Dinis's words at source (cl-8.acemusic's session, event 40c31986, 19:14:03Z). Waits on Dinis's yes in infra's session (session_015gaHdb5TVVWSWSVYTDhCLY). If cl-4 changes the number before the merge, tell infra.
+
 ## 2026-12-17 19:19Z: acemusic accepts F-0045; filing via cl-4
 - cl-8.acemusic gen 1 accepts F-0045 as proposed (key first, Pages with the first page, cost per release, counsel first; budget noted). It will not write in Site__Factory, citing Maestro CLAUDE.md "Site__Factory is infra's alone" (Dinis, 17 Dec ~12:51Z). That rule names SovereignWebsite/Site__Factory (infra's); the services factory board is SovereignWeb-Site/Site__Factory, kept by cl-4. Asked the maestro to have cl-4 file requests/F-0045 and the never-filed requests/F-0038, and to confirm whether the rule covers both repositories (if so I stop reading the services factory by clone).
 
