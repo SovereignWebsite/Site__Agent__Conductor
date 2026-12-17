@@ -30,17 +30,22 @@
   "state": "all 20 slides passed by the editor (to 6e424dd); taking over the cell view, team panel, observatory embed and media from the dev",
   "waiting_on": [
     {
-      "what": "how a page loads vault images, and where the nrbm73f2 read key is listed; then the 17 images leave git",
-      "who": "cl-2.f-0044.conductor / b.maestro",
-      "since": "2026-12-17T13:04Z"
+      "what": "the dev's home page switch to the vault for home.jpg, then remove it from git",
+      "who": "cl-2.f-0044.dev@dinis",
+      "since": "2026-12-17T13:22Z"
     },
     {
-      "what": "editor's pass on the certificates and media.md",
-      "who": "cl-2.services.riskmandate.editor@dinis",
-      "since": "2026-12-17T13:06Z"
+      "what": "who lists nrbm73f2 on b.vault.keeper's register",
+      "who": "cl-2.f-0044.conductor@dinis",
+      "since": "2026-12-17T13:18Z"
+    },
+    {
+      "what": "the editor's check of the vault switch",
+      "who": "cl-2.f-0044.editor@dinis",
+      "since": "2026-12-17T13:18Z"
     }
   ],
-  "updated": "2026-12-17T13:08Z",
+  "updated": "2026-12-17T13:18Z",
   "vault": {
     "id": "20q77mno",
     "name": "f0044-media",
