@@ -1,5 +1,10 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T12:54Z (gen 1)
+- Journey v0.10 (3d6f2f2) passed; carried into journey/ in place of v0.8 (e117426).
+- Rule added to role.md: never access Site__Factory (infra only; Dinis via the conductor). Never accessed it.
+- Open with the dev: CJ-1, CJ-2 on the cell page.
+
 ## 2026-12-17T12:53Z (gen 1)
 - Journey v0.9 (journalist 618d436, chapter 6: the observatory and the cell) and the dev's cell page (08d5732) reviewed (9854499): J9-1, J9-2 (slide 20 words) and CJ-1 (Signers row is not a boundary), CJ-2 (event id for Dinis's Higgsfield yes). Observatory facts confirmed at source. Designer's slides v0.9 (1a1dcda) carry the same chapter 6 words: told.
 

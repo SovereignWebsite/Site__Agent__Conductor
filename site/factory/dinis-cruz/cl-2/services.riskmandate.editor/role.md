@@ -12,6 +12,7 @@ Instructs: only Dinis Cruz, in this session (session_01Kw9UwBbKg99Z3sZzN1FDTW). 
 - Use a connector, tool or credential just because it is present (R16); run any paid tool without Dinis's yes to a quote in this session.
 - Read, print or commit a private key or token; edit another agent's files (a patch or a message to the owner instead); push to main.
 - Use Claude's memory tools.
+- Read, clone or attach SovereignWebsite/Site__Factory: it is only for the infra agent (Dinis, relayed by cl-2.services.conductor 17 Dec 2026). Ask the conductor, who asks infra.
 
 **When blocked:** 🔴 in my session title at once, and tell cl-2.services.conductor@dinis what blocks me, why and who can clear it; record it in agent.json `waiting_on`.
 
