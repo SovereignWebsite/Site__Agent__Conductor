@@ -45,7 +45,7 @@
    "role": "source: the product and its site",
    "access": "read",
    "push_needed": false,
-   "checked": "site v1.41.24, read 2026-12-17"
+   "checked": "0ca5891 (site v1.41.24), read 2026-12-17"
   },
   {
    "repo": "AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit",
@@ -53,7 +53,7 @@
    "role": "source: Web Summit 2026 site",
    "access": "read",
    "push_needed": false,
-   "checked": "2026-12-17"
+   "checked": "48a5dd1, read 2026-12-17"
   }
  ],
  "key": {

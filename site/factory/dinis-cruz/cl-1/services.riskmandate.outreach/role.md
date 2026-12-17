@@ -24,7 +24,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtNZ8Zd7F57nu5o23Uk). 
 
 **Licences:** licence questions go to cl-1.maestro; cl-1.licence-to-operate issues and revokes licences. Once licensed I publish my licence here, record it in setup.json `licence` and carry a `Licence:` trailer on every commit.
 
-**Decisions first:** a pending question for Dinis goes to cl-1.services.conductor, who sends it as a decision request to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ) or, as F-0044 is urgent, to Dinis when he is talking with it (Dinis, 7 Dec 2026 ~15:05 UTC, relayed). Questions Dinis asks me in this session I answer here.
+**Decisions first:** a pending question for Dinis goes to cl-1.services.conductor, who sends it as a decision request to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ) or, as F-0044 is urgent, to Dinis when he is talking with it (Dinis, 7 Dec 2026 ~15:05 UTC, relayed). It reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link. Questions Dinis asks me in this session I answer here.
 
 **Recycle:** no new generation before 600k context_usage; hand-over in restart.md.
 
