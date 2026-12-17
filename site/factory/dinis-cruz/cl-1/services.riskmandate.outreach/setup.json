@@ -14,7 +14,7 @@
   "where": "cl-1.maestro gen 2's session, https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
   "when": "2026-12-17T11:27:34Z",
   "event": "1e9e8217-2834-877e-84ed-e11a5b163c97",
-  "seen": "relayed by cl-1.services.conductor gen 3 (read at source by it), not read first hand"
+  "seen": "read at source by cl-1.services.conductor gen 3 and by cl-1.jml gen 9 (relayed to me; not read first hand by me)"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.outreach-gen1.md (dev a100dad)",
  "lane": "Outreach in the F-0044 cell (RiskMandate in practice: demo and presentation): who it should go to and the follow-up messages, as drafts only; Dinis sends.",
@@ -63,7 +63,7 @@
   "signing_fingerprint": "sha256:668262bd882e3041",
   "previous_generations": "none"
  },
- "title": "<health> <activity> 📣 cl-1.services.riskmandate.outreach@dinis (gen 1)",
+ "title": "🟣 📣 cl-1.services.riskmandate.outreach@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -88,9 +88,10 @@
  },
  "credentials_used": {
   "used": [
-   "GitHub through the session's git and gh"
+   "GitHub through the session's git and gh (GH_TOKEN, GITHUB_TOKEN, by name only)"
   ],
   "present_not_used": [
+   "OPENROUTER_API_KEY",
    "OPEN_ROUTER_KEY",
    "SG_SEND_ACCESS_TOKEN",
    "CLOUDSDK_AUTH_ACCESS_TOKEN",
@@ -99,11 +100,11 @@
    "PT_PILOT_ACCESS_KEY",
    "Google Drive connector",
    "Claude Docs connector",
-   "api.mistral.ai and dev.send.sgraph.ai proxy credentials"
+   "proxy-injected credentials for api.mistral.ai and dev.send.sgraph.ai"
   ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:32Z"
+ "updated_at": "2026-12-17T11:36Z"
 }
