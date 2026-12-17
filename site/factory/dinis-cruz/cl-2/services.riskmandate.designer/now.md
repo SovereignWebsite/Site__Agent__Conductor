@@ -1,8 +1,22 @@
 # Now: cl-2.services.riskmandate.designer@dinis gen 1
 
-Updated 2026-12-17T12:05Z (date -u). 🟢 ⏳
+Updated 2026-12-17T12:16Z (date -u). 🟢 ⏳
 
-- **Done:** key 493a9cd (here) and f802deb (workplace). Slides v0.5 in the workplace, site/slides/ at fdc0ef8: 19 slides in five chapters, Start / Stop / step builds / Export PDF (19 pages, checked in Chromium). New diagrams from public records: reach-mandate-gap (3), our ABP as 16 rules by barrier kind (7), how R16 was born (10), a real issued licence, cl-2.aws.conductor gen 3, to the ledger (12). Live demo framed on 13 to 15.
-- **Waiting:** editor's pass on v0.5; b.maestro on b.higgsfield's lane; a media vault; my key check.
-- **Next:** editor fixes; projection pass at 1920 x 1080; Higgsfield quote for Dinis if the lane allows; a link from the site's home page to slides/ (the dev's page: ask, not edit).
-- **Cost:** one session, no paid tools run, no generations.
+- **Done:**
+  - **Slides v0.7** are in the workplace at site/slides/ (e88746e). They follow the journey v0.7/v0.8 exactly: 18 slides in five chapters, with Start, Stop, step builds and Export PDF (18 pages).
+  - The deck uses one picture system: the three circles on slides 2, 5 and 10, and the barrier ladder on 6, with markers on 11 and 13.
+  - Records are drawn from public sources:
+    - account B's ABP from policies.json, 10 hook, 4 rule, 1 check, 1 review, with the five breakers marked (slide 9);
+    - R16 (slide 10) and R14 (slide 11);
+    - b.maestro gen 14's licence, redrawn from licence.json (slides 12, 13 and 18);
+    - how a licence is made, with the ledger table (slide 14).
+  - The editor's fixes SL-1 to SL-5 are applied.
+  - Media vault **20q77mno**: key sealed to the designer, dev, conductor and b.maestro (sealed/, c57d919).
+  - Higgsfield brief H1 to H3, about 29 credits on rough figures, is with b.maestro for Dinis (2026-12-17__higgsfield-brief.md).
+- **Waiting:**
+  - the conductor, on which deck the cell uses (slides/ or the dev's talk/);
+  - the editor's pass on v0.7;
+  - Dinis's yes or no to the Higgsfield quote, through b.maestro and higgsfield.b;
+  - the licence round (issuer cl-2.licence-to-operate gen 16).
+- **Next:** a projection check at 1920 x 1080; Higgsfield media into the vault and the slides, if Dinis says yes.
+- **Cost:** one session. No paid tools run, no generations. One SG/Send vault, under the standing yes.

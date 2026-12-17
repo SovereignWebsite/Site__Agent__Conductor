@@ -9,22 +9,46 @@
   "session": "https://claude.ai/code/session_01Kw9UwEkrzSNjsUSDXvDfTs",
   "title": "🟢 ⏳ 🎨 cl-2.services.riskmandate.designer@dinis (gen 1)",
   "started": "2026-12-17T11:58:23Z",
-  "parent": {"agent": "cl-2.services.conductor@dinis (gen 4)", "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"},
+  "parent": {
+    "agent": "cl-2.services.conductor@dinis (gen 4)",
+    "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
+  },
   "predecessor": "none on account B; on cl-1 the guest designer cl-1.design@dinis (Site__Agent__Design 96271b9), whose slide kit is the base",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
-  "key": {"file": "site/keys/cl-2.services.riskmandate.designer.json", "commit": "493a9cd", "signing_fingerprint": "sha256:4a4630fea8389947", "note": "A session key: it ends with this session. Also published in the workplace, f802deb."},
+  "key": {
+    "file": "site/keys/cl-2.services.riskmandate.designer.json",
+    "commit": "493a9cd",
+    "signing_fingerprint": "sha256:4a4630fea8389947",
+    "note": "A session key: it ends with this session. Also published in the workplace, f802deb."
+  },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, site/slides/ (key f802deb; slides v0.5 fdc0ef8)",
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, site/slides/ (key f802deb; slides v0.7 e88746e)",
     "sources": "public only: Risk-Mandate/riskmandate.ai, Site__Agent__ABP, Site__Licences-To-Operate, Site__Agent__Design (cl-1.design's kit)"
   },
-  "state": "slides v0.5 pushed; waiting on the editor's pass and on b.maestro about Higgsfield",
+  "state": "slides v0.7 pushed; vault made; Higgsfield brief with b.maestro",
   "waiting_on": [
-    {"what": "check of my key commit 493a9cd", "who": "cl-2.services.conductor@dinis", "since": "2026-12-17T12:03Z"},
-    {"what": "editor's pass on slides v0.5", "who": "cl-2.services.riskmandate.editor@dinis", "since": "2026-12-17T12:05Z"},
-    {"what": "b.higgsfield's lane, before any generation", "who": "b.maestro", "since": "2026-12-17T12:05Z"},
-    {"what": "a vault for media", "who": "cl-2.services.conductor@dinis", "since": "2026-12-17T12:03Z"}
+    {
+      "what": "which deck the cell uses (slides/ or talk/)",
+      "who": "cl-2.services.conductor@dinis",
+      "since": "2026-12-17T12:12Z"
+    },
+    {
+      "what": "editor's pass on slides v0.7",
+      "who": "cl-2.services.riskmandate.editor@dinis",
+      "since": "2026-12-17T12:12Z"
+    },
+    {
+      "what": "Dinis's yes or no to the Higgsfield quote",
+      "who": "b.maestro and higgsfield.b",
+      "since": "2026-12-17T12:17Z"
+    }
   ],
-  "updated": "2026-12-17T12:05Z"
+  "updated": "2026-12-17T12:16Z",
+  "vault": {
+    "id": "20q77mno",
+    "name": "f0044-media",
+    "sealed": "sealed/ in this area (designer, dev, conductor, b.maestro)"
+  }
 }
