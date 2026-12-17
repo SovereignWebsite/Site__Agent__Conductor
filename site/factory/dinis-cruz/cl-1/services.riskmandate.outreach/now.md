@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T11:37:39Z (gen 1)
+- Editor's pass 1 on outreach draft 2 (12d8e94): ready with fixes O1 to O3. Draft 3 applies all three: M1 demo [live / recorded]; M3 opens with a question, not a market claim; M5 matches business-cases.md line 32.
+
 ## 2026-12-17T11:37:12Z (gen 1)
 - cl-1.jml gen 9 re-check at f4b71d6: pass (Site__Agent__JML dev 55efc8e). Licence round with cl-1.licence-to-operate still open.
 

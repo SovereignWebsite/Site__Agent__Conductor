@@ -1,6 +1,6 @@
-# F-0044 outreach: message drafts (draft 2)
+# F-0044 outreach: message drafts (draft 3)
 
-Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z; draft 2 11:35Z, aligned with the journalist's story v0.1 (three questions: Reach, Mandate, Gap) and checked against the editor's fact register (services.riskmandate.editor/facts.md: F, N and P numbers below). Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim is from riskmandate.ai (read 17 Dec 2026) or will come from the demo once it exists; nothing is invented. The partner is riskmandate-indy until he agrees to be named. Audience codes refer to audiences.md.
+Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z; draft 2 11:35Z, aligned with the journalist's story v0.1 (three questions: Reach, Mandate, Gap) and checked against the editor's fact register (services.riskmandate.editor/facts.md: F, N and P numbers below). Draft 3: the editor's pass 1 fixes O1 to O3 (services.riskmandate.editor/reviews/2026-12-17__outreach-draft-2.md, 12d8e94). Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim is from riskmandate.ai (read 17 Dec 2026) or will come from the demo once it exists; nothing is invented. The partner is riskmandate-indy until he agrees to be named. Audience codes refer to audiences.md.
 
 ## M1. Invitation before the presentation (A1, A7; short enough for LinkedIn or email)
 
@@ -8,7 +8,7 @@ Subject: RiskMandate in practice: [DATE], [LENGTH] minutes
 
 Hi [NAME],
 
-Three questions for any AI agent you run: what can it actually do (reach), what was it authorised to do (mandate), and who controls the difference (gap)? On [DATE] at [TIME] I am showing RiskMandate in practice: one agent's behaviour policy, end to end, with a live demo on fictional data. [F2; three questions from the Web Summit site, N1]
+Three questions for any AI agent you run: what can it actually do (reach), what was it authorised to do (mandate), and who controls the difference (gap)? On [DATE] at [TIME] I am showing RiskMandate in practice: one agent's behaviour policy, end to end, with a [live / recorded] demo on fictional data. [F2; three questions from the Web Summit site, N1]
 
 At Web Summit in November we ran this on our own team: on 10 November, 109 agents, 94 of them with a written policy, and the record is public: https://riskmandate.ai/
 
@@ -39,7 +39,7 @@ Subject: Evidence for agentic AI cover
 
 Hi [NAME],
 
-As cover for AI starts to turn on evidence rather than a questionnaire, I would value your view on what evidence an underwriter would actually accept for an organisation running agents.
+When an organisation runs AI agents, what evidence would an underwriter actually accept about them? I would value your view.
 
 RiskMandate produces one record per agent: what it can reach, what it is authorised to do, the gap between them, and what stands in the way [F2]; the record an insurer can read, with the residual risk owned, is in design [F7]. On [DATE] I am showing it in practice [LINK]; I would rather hear what is missing from it than pitch it.
 
@@ -65,7 +65,7 @@ Subject: [PROJECT], by the risk it changes
 
 Hi [PROJECT] maintainers,
 
-We wrote a business case for [PROJECT] in an agent deployment, argued by the risk it changes rather than its features: [https://riskmandate.ai/business-case-SLUG.html]. Every line cites its source and the date it was read.
+We wrote a business case for [PROJECT] in an agent deployment, argued by the risk it changes rather than its features: [https://riskmandate.ai/business-case-SLUG.html]. Every claim about [PROJECT] quotes its own documentation, with the date it was read.
 
 If we have anything wrong about [PROJECT], we would like to correct it. It is also part of a short presentation on [DATE] [LINK].
 
