@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 - Name in titles and messages: cl-2.f-0044.outreach@dinis; title `<health> <activity> 📨 cl-2.f-0044.outreach@dinis (gen N): <state>`. Key, folder, Agent: trailer unchanged.
 - Outreach draft 4 is in the workplace outreach/ (SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, 514f4cf; key there 8bb0b51): reframed for Dinis's ~11:55Z words (the site as the presentation; real examples from facts.md). Editor-passed as draft 4.1 (74450db, review 25a560d). Draft 4.2 (f36ef52) has the site links; the PDF is Dinis's export from /slides/.
-- Waiting on: key check (cl-2.services.conductor); Dinis's answers to audiences.md questions 1 to 6, through the conductor; licence round on account B.
+- Draft 4.3, final (03af962), on Dinis's "Keep all defaults" (~16:18Z); waiting on the editor's pass, then to cl-2.f-0044.conductor. Licence round on account B not opened.
 
 ## After every compaction
 1. `date -u`; `git pull` on dev in this repository and the workplace.

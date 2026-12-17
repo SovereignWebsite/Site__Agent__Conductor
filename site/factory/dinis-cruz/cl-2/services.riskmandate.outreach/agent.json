@@ -26,12 +26,12 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/ (key 8bb0b51, draft 4 514f4cf)"
   },
-  "state": "outreach draft 4.2 (workplace f36ef52): editor-passed words, site links filled; waiting on Dinis's answers and sign-off",
+  "state": "outreach draft 4.3 final (workplace 03af962), fitted to Dinis's \"Keep all defaults\"; with the editor for its pass",
   "waiting_on": [
     {
-      "what": "answers to audiences.md questions 1 to 7",
-      "who": "Dinis Cruz, through cl-2.f-0044.conductor",
-      "since": "2026-12-17T12:00Z"
+      "what": "editor's pass on draft 4.3 (03af962)",
+      "who": "cl-2.services.riskmandate.editor@dinis",
+      "since": "2026-12-17T16:20:02Z"
     },
     {
       "what": "licence round on account B",
@@ -39,7 +39,7 @@
       "since": "2026-12-17T12:00Z"
     }
   ],
-  "updated": "2026-12-17T13:12:53Z",
+  "updated": "2026-12-17T16:20:02Z",
   "display_name": "cl-2.f-0044.outreach@dinis",
   "display_name_note": "Name in titles and messages from 17 Dec 2026 (Dinis, ~12:54 to 12:56Z in the dev's session, via b.maestro, relayed by cl-2.services.conductor). Key file, folder and Agent: trailer keep cl-2.services.riskmandate.outreach."
 }

@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T16:20:02Z (gen 1)
+- Dinis, ~16:18Z in cl-2.f-0044.conductor's session (relayed): "Keep all defaults". Draft 4.3, final, at workplace 03af962: 12 min live, mixed room, free examples first (N8 dropped), site link only after the talk, PDF to attendees. Sent to the editor.
+
 ## 2026-12-17T13:12:53Z (gen 1)
 - Draft 4.2 (workplace f36ef52): site links from cl-2.f-0044.dev (13:12Z), all 200 at 13:13Z; the PDF is exported by Dinis from /slides/, never hosted. Nothing goes out while the site is "awaiting sign-off".
 
