@@ -122,9 +122,29 @@
       "agent": "cl-1.services.past-dev@dinis gen 1",
       "session": "https://claude.ai/code/session_018yvwtMbdrDBNpqeHcHXaLR",
       "state": "started 2026-12-17T11:27Z for F-0043 (Dinis, event 2147159c)"
+    },
+    {
+      "agent": "cl-1.services.riskmandate.journalist@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtPHzXMdiHXh9fvrLGd",
+      "state": "started 2026-12-17T11:29Z for F-0044 (Dinis, event 1e9e8217)"
+    },
+    {
+      "agent": "cl-1.services.riskmandate.editor@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtM1UJ46D76cN3rsheA",
+      "state": "started 2026-12-17T11:29Z for F-0044 (Dinis, event 1e9e8217)"
+    },
+    {
+      "agent": "cl-1.services.riskmandate.outreach@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtNZ8Zd7F57nu5o23Uk",
+      "state": "started 2026-12-17T11:29Z for F-0044 (Dinis, event 1e9e8217)"
+    },
+    {
+      "agent": "cl-1.services.riskmandate.dev@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtR5FMofMawEsdjNZEL",
+      "state": "started 2026-12-17T11:29Z for F-0044 (Dinis, event 1e9e8217)"
     }
   ],
-  "updated_at": "2026-12-14T15:00Z",
+  "updated_at": "2026-12-17T11:30Z",
   "start_prompt": {
     "cl-1.services.catalog gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.catalog-gen1.md",
     "cl-1.services.conductor gen 2": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",
@@ -132,7 +152,11 @@
     "cl-1.services.industry-review gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.industry-review-gen1.md",
     "cl-1.services.critic gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.critic-gen1.md",
     "cl-1.services.conductor gen 3": "start prompt from cl-1.maestro gen 2 in this session's first turn (not filed)",
-    "cl-1.services.past-dev gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.past-dev-gen1.md"
+    "cl-1.services.past-dev gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.past-dev-gen1.md",
+    "cl-1.services.riskmandate.journalist gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.journalist-gen1.md",
+    "cl-1.services.riskmandate.editor gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.editor-gen1.md",
+    "cl-1.services.riskmandate.outreach gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.outreach-gen1.md",
+    "cl-1.services.riskmandate.dev gen 1": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.dev-gen1.md"
   },
   "previous_generations": [
     {
