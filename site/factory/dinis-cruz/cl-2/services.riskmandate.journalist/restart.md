@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- Final v1.0 (Dinis kept all defaults, ~16:18 UTC): decisions D1 to D9. With the editor to carry into journey/. After that the journalist's work is done unless Dinis asks for more.
 - v0.11 carries slide 14's on-the-day line for the 13:00Z ledger change. When the mirror re-syncs, a clean version can drop the fallback.
 - v0.8 of the journey (18 slides) is editor-passed and in the workplace journey/ (d5a711f; README 08c8510); story/ is cl-1's journalist's, never ours. Next: v0.9 on Dinis's answers to questions 1 to 9 (sent by the conductor). Earlier: the journey brief (Dinis, 17 Dec ~11:55 UTC, relayed: education, presentation, slide deck to start, stop and export to PDF; real examples of how we use ABPs and the LtO here; nice visuals of both).
 - Drafts in drafts/ here until account B can push to the workplace (infra, asked by b.maestro); then journey/ (never story/, which is cl-1's) in SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice.

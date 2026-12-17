@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T16:19:57Z (gen 1)
+- Dinis, ~16:18 UTC in cl-2.f-0044.conductor's session, verbatim: "Keep all defaults" (relayed 16:19). Final v1.0 written: the nine questions become decisions D1 to D9; no screen text or words changed. README updated. To the editor.
+
 ## 2026-12-17T13:14:07Z (gen 1)
 - v0.12 passed (V12-1, V12-2 applied) and in journey/ with README (fbe18f0; my first read at 13:14Z still showed v0.11, the push landed seconds later). Next: Dinis's answers; the designer refreshes notes to v0.12.
 
