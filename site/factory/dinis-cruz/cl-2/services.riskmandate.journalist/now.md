@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T13:11:13Z (gen 1)
+- Reports now to cl-2.f-0044.conductor gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw; its parent is b.maestro gen 14's session, checked with get_session). State sent. V11-1 applied in v0.11 (06e4b5a). Next: slide 12 to the live certificate page site/licences/b.maestro-gen14/ (v0.12).
+
 ## 2026-12-17T13:09:53Z (gen 1)
 - v0.11: slide 14's on-the-day line (mirror first; source ledger with 3 and 27 if it lags; re-check gen 14). The expiry was recorded in d6f1343 (13:00:33Z), as the editor noted, not fcd078a.
 

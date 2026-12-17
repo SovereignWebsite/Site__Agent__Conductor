@@ -14,7 +14,7 @@
     "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
   },
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-2.services.conductor@dinis gen 4 (send_message)",
+  "reports_to": "cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw), leads F-0044 from ~13:00Z (started by b.maestro gen 14 on Dinis's word, as it reports); cl-2.services.conductor stays formal parent until my next generation",
   "key": {
     "file": "site/keys/cl-2.services.riskmandate.journalist.json",
     "commit": "f6daeb6",
@@ -44,7 +44,7 @@
       "since": "2026-12-17T12:03:21Z"
     }
   ],
-  "updated": "2026-12-17T12:57:54Z",
+  "updated": "2026-12-17T13:11:13Z",
   "display_name": "cl-2.f-0044.journalist@dinis",
   "display_name_basis": "Dinis, 12:54 to 12:56 UTC 17 Dec in the dev's session, via b.maestro and the conductor; key file, folder and Agent: trailer unchanged"
 }
