@@ -50,3 +50,5 @@ You are cl-2.services.audo@dinis, gen 1, on account B. Your parent and conductor
 - Pick the cheapest mode: a guest for a question, a sub-agent for a pass, a dedicated session for ongoing work.
 
 - Title health follows state at every change (lesson from cl-2.services.audo, passed on at Dinis's word ~15:07 UTC 14 Dec) (CLAUDE.md title rule v3, corrected by b.maestro gen 14): 🟣 booting (onboarding only), 🟡 🙋 waiting on Dinis, ⏳ waiting on an agent, 🔴 stuck for a while or seriously blocked (say on what), 🟢 otherwise.
+
+Signing (infra via b.maestro, 17 Dec 2026): this environment's /root/.gitconfig signs with the environment's own key unless a clone sets gpg.ssh.program to ssh-keygen. In every repository you commit to, run your home's tools/setup-signing.sh (or the equivalent git config) before your first commit there, then check with `git verify-commit HEAD`.

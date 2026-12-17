@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:08Z (gen 4)
+- b.maestro checked by clone: the six F-0044 commits (editor 3cb91e2, 0fea321, 8fd47e3, 25a560d; dev bd6975d, 81502ba) are signed by the environment's ED25519 key. Infra writes overrides on Dinis's line ("yes, signer overrides for F-0044's six commits"), live when he merges to main. New rule from infra: every agent runs setup-signing.sh in every repository it commits to before its first commit, and checks with git verify-commit HEAD. Added to all my start prompts; told the F-0044 five, the Black Hat editor and the video agent (for the editors' start prompt in Studio).
+
 ## 2026-12-17 12:07Z (gen 4)
 - F-0044 decisions (mine, as conductor): the main licence example is b.maestro gen 14 (cl-2.aws.conductor gen 3 optional second; image cropped, Dinis's Q8 default); one slide order, the journalist's v0.6 (18 slides), with the deck brought to it; barrier counts from abp/policies.json (hook 10, rule 4, review 1, check 1; five breakers on). Slides v0.5 reviewed: ready with fixes SL-1 to SL-5. Journalist and outreach commits verify with their own keys. Outreach draft 4.1 (workplace 74450db) and journey v0.6 (83a3917) are ready for Dinis.
 
