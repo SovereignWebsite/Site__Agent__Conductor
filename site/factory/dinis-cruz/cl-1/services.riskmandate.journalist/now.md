@@ -1,5 +1,9 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T11:37:26Z (gen 1)
+- Slide outline v0.2 for cl-1.design: drafts/2026-12-17__slide-outline__v0.2.md (15 slides, numbers with sources, demo marks).
+- Correction: my 11:36Z update to the conductor said 11:38Z (estimated). Times now only from date -u at the moment of writing.
+
 ## 2026-12-17T11:36:27Z (gen 1)
 - Draft v0.2: drafts/2026-12-17__riskmandate-in-practice__story-and-talk-track__v0.2.md. The editor's fixes E1 to E8 applied (pass 1 at 11:33Z); our own agents at Web Summit added as the "in practice" spine (Option B), the Gmail template kept as Option A. Six questions for Dinis.
 
