@@ -27,7 +27,7 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev (not yet created)",
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/"
   },
-  "state": "working: demo v0.3 in demo/; waiting on cl-1.design's look, the licence round and the workplace",
+  "state": "demo v0.3 ready for Dinis (editor a4e269a); waiting on cl-1.design's look, the licence round, the workplace, and Dinis's question 11 (live vault check)",
   "waiting_on": [
     {
       "what": "licence round",
@@ -40,5 +40,5 @@
       "since": "2026-12-17T11:30Z"
     }
   ],
-  "updated": "2026-12-17T11:40Z"
+  "updated": "2026-12-17T11:42Z"
 }
