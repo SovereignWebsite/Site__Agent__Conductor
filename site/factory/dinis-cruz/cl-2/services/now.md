@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:49Z (gen 4)
+- Infra: Dinis said "All of them" in infra's session (12:30 UTC). IaC 0625724 on dev holds account B's F-0044 push grant and all 17 signer overrides (F-0044's eleven and F-0041's six). The dev and the video agent are rerunning Signers and Pages. F-0044 slides are already served at https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/ (HTTP 200, v0.7.2 content).
+
 ## 2026-12-17 12:19Z (gen 4)
 - Higgsfield confirmed by the video agent: 2,699.75 = video agent 1,277.75 (rec-14; Dinis's yes 19:02:44 UTC 16 Dec, cap 2,400) + editor-2 960 + editor-5 462, each on a yes Dinis typed in that session, within its quote. It was reported to Dinis at 02:05 but not to b.maestro; from now on every paid run is reported up the line too. Still on hold until Dinis lifts it.
 - F-0044: every part has the editor's pass (site and demo 02b4716, journey v0.8, slides v0.7.1 76eabc8, outreach 4.1). Open, all Dinis's: the questions, one read of vault oc433z3m, naming riskmandate-indy, the eleven-commit override line, and the licence rounds.
