@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:51:31Z (gen 1)
+- v0.9: chapter 6 "Behind this talk", slides 19 (observatory, live) and 20 (the cell, from cell.json), for the designer's 12:52Z ask on Dinis's wish (via the conductor). To the editor and designer.
+
 ## 2026-12-17T12:12:34Z (gen 1)
 - Workplace: v0.8 in journey/ (editor d5a711f, git mv), journey/README.md (08c8510, from my 5db9d17); story/ holds only cl-1's files. Designer's slides v0.7 (e88746e) spot-checked against the journey: they match.
 
