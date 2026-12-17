@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T11:47Z (gen 1)
+- Moved into the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice: key a108c82, review/ (fact register and all reviews) 60d0dd2, Signers success on both. From now on reviews are written there first; this area keeps state.
+
 ## 2026-12-17T11:42Z (gen 1)
 - Demo v0.3 (223befb) and script (6de38cf): ready for Dinis (a4e269a). All four parts now passed: story and talk track v0.3, slide outline v0.3, outreach draft 3, demo v0.3.
 - For Dinis via the conductor: the live check of vault oc433z3m needs the injected dev.send.sgraph.ai credential; not used.

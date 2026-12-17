@@ -24,7 +24,7 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891c; AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit dev 48a5dd1",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made)"
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key a108c82, 60d0dd2)"
   },
   "state": "all four parts passed (story, slides outline, outreach, demo); waiting for the designer's slides",
   "waiting_on": [
@@ -32,11 +32,6 @@
       "what": "slides from the designer",
       "who": "cl-1.design@dinis",
       "since": "2026-12-17T11:42Z"
-    },
-    {
-      "what": "workplace repository (then JML RE4)",
-      "who": "cl-1.infra (Dinis's yes)",
-      "since": "2026-12-17T11:32Z"
     },
     {
       "what": "licence round",
@@ -49,5 +44,5 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T11:42Z"
+  "updated": "2026-12-17T11:47Z"
 }

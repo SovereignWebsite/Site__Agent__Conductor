@@ -29,7 +29,7 @@
   "push_works": "46f608d"
  },
  "cell": "F-0044 in SovereignWeb-Site/Site__Factory requests/F-0044/ (kept by cl-1.services.conductor)",
- "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; asked of cl-1.infra, waits on Dinis's yes)",
+ "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev (attached with push; key a108c82; review/ at 60d0dd2)",
  "working_repositories": [
   {
    "repo": "Risk-Mandate/riskmandate.ai",
@@ -50,10 +50,11 @@
   {
    "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
    "branch": "dev",
-   "role": "workplace, once made",
+   "role": "workplace: review/ holds the fact register and every review",
    "access": "push",
    "push_needed": true,
-   "checked": "not yet made"
+   "checked": "21ed4d5",
+   "push_works": "a108c82 (key), 60d0dd2 (review/); Signers success on both"
   }
  ],
  "key": {
@@ -107,5 +108,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:35Z"
+ "updated_at": "2026-12-17T11:47Z"
 }
