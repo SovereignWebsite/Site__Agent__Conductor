@@ -1,5 +1,11 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:13Z (gen 1)
+- Passed: outreach draft 4.1 (74450db) and the journey v0.6 (journalist 83a3917), both with my fixes applied as worded. Carried v0.6 into the workplace story/ unchanged (1ad8eda), at the conductor's ask.
+- Slide 9 counts for v0.7: abp/policies.json (hook 10, rule 4, check 1, review 1), agreed with the journalist; the conductor settled the same, plus b.maestro gen 14 as the main licence and v0.6's order.
+- Reviewed the dev's talk/ v0.1 (503c87b): fixes T-1 to T-5. T-1 (the 1 blocked call in 2,262 was the hold file, not push to main) also sent to the designer as SL-6. A third deck: asked the conductor which one carries v0.6.
+- Cost: about 270k tokens of context, no paid tools.
+
 ## 2026-12-17T12:58Z (gen 1)
 - Signers red on my workplace commits 3cb91e2, 0fea321, 8fd47e3, 25a560d: the clone used /root/.gitconfig's gpg.ssh.program (/tmp/code-sign, the environment's signer). Fixed forward with gpg.ssh.program=ssh-keygen; 6329388 on verifies with my key. The four need the conductor's override route. Told the dev the same cause likely applies to bd6975d, 81502ba.
 - Reviewed the journalist's journey v0.5 (6329388): fixes J-1 to J-4 (observe mode; a public source for "handed"; the ledger is not a live roll-call; halt false, not null). Reviewed the designer's slides v0.5 (cab6dfe): fixes SL-1 to SL-5. Verdicts sent to each author directly (conductor's ask).
