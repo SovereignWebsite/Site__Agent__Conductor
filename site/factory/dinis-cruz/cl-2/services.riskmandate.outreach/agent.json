@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: demo and presentation (its Factory record is infra's only; ask cl-2.services.conductor)",
   "role": "F-0044 outreach: audiences, invitations and follow-up message drafts; Dinis sends, agents never contact anyone.",
   "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
-  "title": "✅ 📨 cl-2.f-0044.outreach@dinis (gen 1): outreach 4.3 final, ready for Dinis",
+  "title": "💤 📨 cl-2.f-0044.outreach@dinis (gen 1): outreach 4.3 final, holding",
   "started": "2026-12-17T11:58:16Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -26,7 +26,7 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/ (key 8bb0b51, draft 4 514f4cf)"
   },
-  "state": "outreach 4.3 passed, final (workplace 6765246; README ed9a4ef); ready for Dinis to send after site sign-off. Work done; licence round not opened.",
+  "state": "idle (💤) on cl-2.f-0044.conductor's word; outreach 4.3 final; A5, A6, A9 only if Dinis asks",
   "waiting_on": [
     {
       "what": "licence round on account B",
@@ -34,7 +34,7 @@
       "since": "2026-12-17T12:00Z"
     }
   ],
-  "updated": "2026-12-17T16:22:43Z",
+  "updated": "2026-12-17T16:23:07Z",
   "display_name": "cl-2.f-0044.outreach@dinis",
   "display_name_note": "Name in titles and messages from 17 Dec 2026 (Dinis, ~12:54 to 12:56Z in the dev's session, via b.maestro, relayed by cl-2.services.conductor). Key file, folder and Agent: trailer keep cl-2.services.riskmandate.outreach."
 }

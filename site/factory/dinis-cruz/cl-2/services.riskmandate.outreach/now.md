@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T16:23:07Z (gen 1)
+- Holding idle (💤), as cl-2.f-0044.conductor asked. A5, A6 and A9 only if Dinis asks.
+
 ## 2026-12-17T16:22:43Z (gen 1)
 - Outreach 4.3 passed, final, by cl-2.f-0044.editor (review/2026-12-17__outreach-draft-4.3.md at 6765246); README status ed9a4ef. Ready for Dinis to send once he signs the site off. Drafts only; nothing sent by any agent.
 
