@@ -1,6 +1,6 @@
-# F-0044 outreach: message drafts (draft 1)
+# F-0044 outreach: message drafts (draft 2)
 
-Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z. Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim is from riskmandate.ai (read 17 Dec 2026) or will come from the demo once it exists; nothing is invented. The partner is riskmandate-indy until he agrees to be named. Audience codes refer to audiences.md.
+Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z; draft 2 ~11:50Z, aligned with the journalist's story v0.1 (three questions: Reach, Mandate, Gap) and checked against the editor's fact register (services.riskmandate.editor/facts.md: F, N and P numbers below). Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim is from riskmandate.ai (read 17 Dec 2026) or will come from the demo once it exists; nothing is invented. The partner is riskmandate-indy until he agrees to be named. Audience codes refer to audiences.md.
 
 ## M1. Invitation before the presentation (A1, A7; short enough for LinkedIn or email)
 
@@ -8,7 +8,7 @@ Subject: RiskMandate in practice: [DATE], [LENGTH] minutes
 
 Hi [NAME],
 
-If you run AI agents, the useful question is not what they should do but what they can actually reach. On [DATE] at [TIME] I am showing RiskMandate in practice: one agent's behaviour policy, end to end (what it can reach, what was authorised, the gap, and what stands in the way), with a live demo on fictional data.
+Three questions for any AI agent you run: what can it actually do (reach), what was it authorised to do (mandate), and who controls the difference (gap)? On [DATE] at [TIME] I am showing RiskMandate in practice: one agent's behaviour policy, end to end, with a live demo on fictional data. [F2; three questions from the Web Summit site, N1]
 
 At Web Summit in November we ran this on our own team: on 10 November, 109 agents, 94 of them with a written policy, and the record is public: https://riskmandate.ai/
 
@@ -24,12 +24,12 @@ Hi [NAME],
 
 Thank you for [joining / your question about QUESTION]. The demo and slides are here: [LINK].
 
-If you want to see it on one of your own agents, there are three ways in:
+If you want to see it on one of your own agents, start with the free examples; the paid levels are on the pricing page [N7, N8]:
 - sixteen free example policies: https://riskmandate.ai/agent-behaviour-policy.html
-- a behaviour policy run by our agents (£500), or worked through with you (£1,500): https://riskmandate.ai/pricing.html
+- a behaviour policy run by our agents (£500), or worked through with you and signed by a named professional (£1,500): https://riskmandate.ai/pricing.html (note for Dinis: the site says these two levels are "specified, never run", N8; say "you would be among the first" or point to levels 3 and 4 instead)
 - or reply with the agent you worry about most and I will tell you which fits.
 
-RiskMandate is read-only and never in the request path: it measures the gap, it does not get in the way of your agents.
+RiskMandate is read-only and never in the request path: it measures the gap, it does not get in the way of your agents. [F4]
 
 Dinis
 
@@ -41,7 +41,7 @@ Hi [NAME],
 
 As cover for AI starts to turn on evidence rather than a questionnaire, I would value your view on what evidence an underwriter would actually accept for an organisation running agents.
 
-RiskMandate produces one record per agent: what it can reach, what it is authorised to do, the gap between them, and who accepted that risk, for how long. On [DATE] I am showing it in practice [LINK]; I would rather hear what is missing from it than pitch it.
+RiskMandate produces one record per agent: what it can reach, what it is authorised to do, the gap between them, and what stands in the way [F2]; the record an insurer can read, with the residual risk owned, is in design [F7]. On [DATE] I am showing it in practice [LINK]; I would rather hear what is missing from it than pitch it.
 
 Would [twenty minutes / a reply] be possible?
 
@@ -78,6 +78,12 @@ Hi,
 Dinis is presenting RiskMandate in practice on [DATE]. Before anything goes out: (1) do you agree to be named, and how; (2) is there anything in the deck or the demo you want changed? Drafts: [LINK].
 
 [from Dinis]
+
+## Fact check of these drafts (against facts.md)
+
+- Used: F2, F4, N1, N2 (109 agents, 94 with a policy, said as "more than a hundred" or the exact count, never "hundreds"), N7, N8, partners.html.
+- Kept out, per "things a draft must not say": any customer, revenue, insurer partnership or policy written; that RiskMandate enforces or blocks; that the Insurability Index is live.
+- Founders (P1) are public on about.html; the drafts are signed by Dinis only. riskmandate-indy unnamed (P3).
 
 ## Not drafted yet, waiting on Dinis's answers (audiences.md, questions 1 to 6)
 
