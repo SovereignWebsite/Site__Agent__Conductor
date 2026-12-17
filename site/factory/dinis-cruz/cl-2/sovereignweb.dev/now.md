@@ -20,4 +20,4 @@
 - For the designer: a still for Yours to keep (F-0030) and the share card (the seed's neutral card is still in use); media from a vault or the platform, not Git.
 - #2 and #3 passed; cl-1.sovereignweb.org lands #2, #3, #4 in that order.
 - #4 (Films) waits on the editor's re-check.
-- My Site__Agent__Conductor dev commits (020edbf onward) have the same blank line; dev is shared, so not rewritten; asked QA.
+- 16:25Z: QA confirmed: all 12 of my commits on d24d6d4, 8640c7d and 3b0f956 pass signers.mjs, check.sh passes on each head; the home's Signers runs are green and do not name my commits, so the Conductor dev commits stay as they are.
