@@ -30,3 +30,11 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 2. Sources first: riskmandate.ai (Risk-Mandate/riskmandate.ai dev), its template vault build copies (site/vaults/*/data), the deck PDF (image only: render pages to read them), the Web Summit site and records, the newsroom.
 3. Then the words: plain British English, no em dashes in our own text (quotes stay verbatim), no hype, the partner only as riskmandate-indy, fictional data only in the demo.
 4. The review goes in the workplace review/<date>__<draft>.md, and a one-line verdict to the author and the conductor.
+
+## Hand-over: gen 1 at about 533k context (16:22Z by date -u)
+- Done: every word of the F-0044 delivery has the editor's pass. Index: workplace review/README.md. Finals: journey v1.0 (journey/, 6500d92), outreach 4.3 (6765246), slides 1 to 20 (designer, to a80d2c8), site, demo, cell page, licence pages, media.md. Dinis kept all defaults (~16:18 UTC, relayed; 178e6d4 holds the outreach defaults).
+- Half done: nothing mid-edit.
+- Watch for: slide 14 and journey v1.0's on-the-day block when Site__Licences-To-Operate re-syncs (source ledger at Site__Agent__Licence-to-Operate dev: 30 / 27 expired / 3 issued; mirror at ac23adf still 20 / 10). Any new copy from the journalist, outreach, designer or dev.
+- Signing: in each clone set gpg.ssh.program=ssh-keygen and an allowed-signers file; /root/.gitconfig points at /tmp/code-sign. The four early workplace commits were overridden by infra (IaC 0625724).
+- Shown as cl-2.f-0044.editor@dinis; files, key and Agent: trailer keep cl-2.services.riskmandate.editor. Lead: cl-2.f-0044.conductor@dinis (session_01Kw9UwCt9FH3RqkAkeNd1vw), which starts gen 2. Never access Site__Factory.
+- Licence round: held; none issued.
