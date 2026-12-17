@@ -19,6 +19,8 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - cl-2.router 07:09: new branch design/vault-task-retry at ae21c3f on Site__Tool__CRM. Sent to the bridge (who pushed, signed, PR, what it changes) and crm.workflow (review any PR, comment only; after-landing queue). Nothing lands before Dinis's yes in infra's session.
 - Bridge 07:12: it is ChatGPT PR #14 (riskmandate-agent account, unsigned, 7936474 and ae21c3f on b6ae779): vault app shows an unavailable task total with a keyboard Retry instead of an empty queue; adds a browser test; reads only. Passed to crm.workflow for review and the after-landing queue with #13.
 - 11:11: ChatGPT PR #15 (design/ask-restorable-task-paths d7ad55c, unsigned): Ask's next task ID skips deleted-but-restorable and board tasks; proposal card says the ID is a suggestion; adds a test. Touches crm/llm/tools.mjs (LLM part: llm-dev's area if folded in). Bridge sent it to crm.workflow for review; after-landing queue.
+- 12:08: b.maestro's signing trap (/root/.gitconfig gpg.ssh.program=/tmp/code-sign signs with the environment's key; Maestro learnings bcb5f0e). My clone sets ssh-keygen locally; ad8595a and 01b3106 verify against site/keys/cl-2.crm.conductor.json. Asked crm.dev, llm-dev, crm.security, crm.workflow, infra (all 38 staged commits before landing), bridge and blackhat-eu to set it and verify-commit. Pacer paused: check at its next wake.
+- 11:12: llm-dev gen 12 asked for gen 13 for PR #15; held until after the landing (no idle start).
 
 ## 17 Dec 2026, 02:15 UTC: pacer paused overnight; all waits on Dinis
 
