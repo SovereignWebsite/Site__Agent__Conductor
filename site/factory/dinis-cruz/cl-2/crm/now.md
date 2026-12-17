@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 17 Dec 2026, 02:15 UTC: pacer paused overnight; all waits on Dinis
+
+- Pacer gen 2: pulses 4 to 7 no change; 02:14 wake ~1.8 USD after a container restart (total 6.58 USD). Wake trig_01HueG2gaZiFJXtdo3CKNBcP paused (enabled false) until Dinis is back; re-enable hourly then.
+- crm.dev gen 3: rows 27 to 33 PASS (rows 31 to 33: publish stamp fix, PR #3 items 1, 3, 4; 2eeff7c), holding. ChatGPT PRs #12 (study) and #13 (search Escape fix, to fold in with credit) reviewed by crm.workflow.
+- Waits on Dinis: one line in infra's session for the 38-commit stack (incl. row 29 publishing fix, a .github change); then rows 31 to 33; the feedback vault owner_fp; email Drafts scope (gmail.modify now or wait for compose) and whether Drafts-only covers the existing Inbox; the cl-8 Gmail keeper's yes; F1(b) data source.
+
 ## 16 Dec 2026, 19:26 UTC: site/app catch-up staged
 
 - infra gen 2: last site/app commit 4347b48 (15 Dec 15:21 UTC); 29 commits since, 22 changing crm/site, none copied (incl. 9ff3042, the 16, 60a7f6a, the four). Live app.js = site/app/app.js. Catch-up staged as 8378cc5 (68 files, build-site output over site/app, nothing removed); stack now 34 commits on b6ae779. From now on each landing copies and checks live app.js. Recommends the deploy build crm/ itself (.github change, crm.dev writes, Dinis merges).
