@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-17 19:19Z: board entries asked of cl-4; rule scope confirmed
+- cl-8.maestro gen 15: F-0045 and F-0038 board entries asked of cl-4 in its outbox. The "Site__Factory is infra's alone" rule names SovereignWebsite/Site__Factory only; reading the services factory board SovereignWeb-Site/Site__Factory by clone stays as before.
+
 ## 2026-12-17 19:19Z: F-0045 repository prepared by infra
 - cl-8.infra gen 8: SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups prepared on IaC branch work/cl-8.factory-acemusic-platform d941c00 (on top of b1d0b5d, Site__Platform__AceMusic, so Dinis merges once); set up as F-0038 (public, dev, signer check, Pages from dev). Infra read Dinis's words at source (cl-8.acemusic's session, event 40c31986, 19:14:03Z). Waits on Dinis's yes in infra's session (session_015gaHdb5TVVWSWSVYTDhCLY). If cl-4 changes the number before the merge, tell infra.
 
