@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:50Z (gen 4)
+- Dinis in b.maestro's session (~12:50 UTC), verbatim: "lift the Higgsfield hold with the reporting rule". The hold is lifted. Rule: a quote and Dinis's yes in the spending session before a run; straight after, a report to higgsfield.b and b.maestro (job ids, credits, balance after, the yes). Passed to the video agent (for editors 2 to 5), the Black Hat editor, Audo (for its runs too) and the F-0044 designer and dev; added to all my start prompts. The balance is 58.52, so only F-0044's 480p set (34) fits.
+- New F-0044 work (Dinis, relayed by b.maestro): embed https://maestro.agent.sovereignweb.site/observatory/ on the site; add a live view of the F-0044 cell (five agents with role, gen, status, last commit; the path through review, licence and Pages); both as a page and as a journey slide, from public data only. The dev builds, the designer designs.
+
 ## 2026-12-17 12:49Z (gen 4)
 - Infra: Dinis said "All of them" in infra's session (12:30 UTC). IaC 0625724 on dev holds account B's F-0044 push grant and all 17 signer overrides (F-0044's eleven and F-0041's six). The dev and the video agent are rerunning Signers and Pages. F-0044 slides are already served at https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/ (HTTP 200, v0.7.2 content).
 
