@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-17 05:42Z: F-0038 at about 43 of 50; stop after release 4
+- Regions gen 1: 27.39 USD (05:42Z; overnight cold wakes 3 to 5 USD each); with the critic's checks F-0038 is about 43 USD of the 50 USD first-week cap. Release 4 (songs 17 Povoa de Varzim and 18 Castro Verde, both public on Suno) is with counsel and critic; publishing takes it to about 46.
+- Told regions: publish release 4 when cleared, then stop (no places 19 and 20) until Dinis or a signed decision answers the cap question; cheap restart.md; report the final figure. Told the maestro (option a in force); cl-8.suno's 09:37Z wake has no prepared place.
+
 ## 2026-12-16 21:44Z: F-0038 release 3 (song 16); cap question to Dinis
 - Regions gen 1: song 16, A Lenda de D. Ramiro (Almourol, Ribatejo), live (delivery f7b2018); counsel and critic clear; songs 1 to 16 live. Regions 18.33 USD (21:43Z; a cold wake after a container restart cost about 4 USD). F-0038 about 34 to 35 USD of 50; cap reached in four to five more songs (about tomorrow afternoon). Song 17 (Povoa de Varzim, the siglas) for cl-8.suno's 01:37Z wake.
 - Told regions: two places per message to cl-8.suno, two songs per release, one counsel and one critic pass per release (halves wakes). Asked Dinis through cl-8.maestro: (a) stop at 50 for the week, (b) raise to 100, (c) one song a day. Stop at 50 stands until he answers.
