@@ -6,7 +6,7 @@
   "project": "Knee VR cell: a web site that teaches the knee in 3D and VR, built with a partner's agents on their own account and on ChatGPT",
   "role": "Conductor of the knee VR cell on cl-8. Drafts and keeps the cell (cell.json, roles, platform-neutral instruction pack, partner kit), starts and recycles the cell's cl-8 agents, relays to the partner's maestro through cl-8.maestro. Presents nothing medical as advice.",
   "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
-  "title": "🟢 ⏳ 🧭 cl-8.knee-vr.conductor@dinis (gen 1)",
+  "title": "🟡 🙋 🧭 cl-8.knee-vr.conductor@dinis (gen 1)",
   "generation": 1,
   "started": "2026-12-11T11:24Z",
   "started_by": {
@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:8ab89483c5dbf63c"
   },
   "setup": "setup.json",
-  "state": "Medical-education reviewer started (home created by IaC PR #18); QA running; F-0039 videos in the studio (lead visualisation-3); licence question with Dinis",
+  "state": "Site at https://knee-vr.learn.sovereignweb.site/ (cell 443f05a, HTTPS live); QA and medical reviewers running; F-0039 videos in the studio; waiting on Dinis: script sign-off (V1 narration changes), licence, abp.json address",
   "waiting_on": [
     {
       "who": "Dinis Cruz, in this session",
@@ -80,5 +80,5 @@
       }
     ]
   },
-  "updated": "2026-12-16T15:46Z"
+  "updated": "2026-12-17T15:54Z"
 }

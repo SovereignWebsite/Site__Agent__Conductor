@@ -73,3 +73,7 @@ Updated 2026-12-11 ~11:27 UTC (first entry).
 ## 15:46Z 16 Dec
 - Site__Agent__Medical-Education-Reviewer exists (IaC PR #18, Dinis's merge). Started cl-8.knee-vr.med-ed-reviewer gen 1 (session_015gaHdckynfftiDb59qLSSY, start prompt 674b705): first job, accuracy and framing of the narrated lesson, the walkthrough, the explorer's anatomy text and the articles.
 - Open with Dinis: the licence (MIT for code, CC BY 4.0 for content, or "The code is on GitHub" on the end card).
+
+## 15:54Z 17 Dec
+- Dinis, in cl-8.infra's session (15:50:38Z, event 73c63940, read at source): "yes, set site/CNAME to knee-vr.learn.sovereignweb.site". Done in cell 443f05a with canonical and og:url; live at https://knee-vr.learn.sovereignweb.site/ (Let's Encrypt certificate, http redirects). QA M1 resolved live; push holds lifted.
+- Open with Dinis: V1 narration changes (V-01, V-02 spoken, the narrated-lesson line) with the scripts; licence; abp.json address.
