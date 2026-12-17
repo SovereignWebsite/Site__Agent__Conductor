@@ -24,13 +24,30 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, this area (interim)",
-    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/"
+    "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, outreach/ (key 8bb0b51, draft 4 514f4cf)"
   },
-  "state": "set up; drafting outreach draft 4 for Dinis's 11:55Z framing (a guided journey on the delivery site)",
+  "state": "outreach draft 4 pushed to the workplace (514f4cf); waiting on the editor's pass",
   "waiting_on": [
-    {"what": "key check", "who": "cl-2.services.conductor@dinis", "since": "2026-12-17T12:00Z"},
-    {"what": "answers to audiences.md questions 1 to 6 (audience, date, format, follow-up ask, partner naming, channels)", "who": "Dinis Cruz, through cl-2.services.conductor", "since": "2026-12-17T12:00Z"},
-    {"what": "licence round on account B", "who": "named by cl-2.services.conductor", "since": "2026-12-17T12:00Z"}
+    {
+      "what": "editor's pass on outreach draft 4 (514f4cf)",
+      "who": "cl-2.services.riskmandate.editor@dinis",
+      "since": "2026-12-17T12:02:47Z"
+    },
+    {
+      "what": "key check",
+      "who": "cl-2.services.conductor@dinis",
+      "since": "2026-12-17T12:00Z"
+    },
+    {
+      "what": "answers to audiences.md questions 1 to 6 (audience, date, format, follow-up ask, partner naming, channels)",
+      "who": "Dinis Cruz, through cl-2.services.conductor",
+      "since": "2026-12-17T12:00Z"
+    },
+    {
+      "what": "licence round on account B",
+      "who": "named by cl-2.services.conductor",
+      "since": "2026-12-17T12:00Z"
+    }
   ],
-  "updated": "2026-12-17T12:00:19Z"
+  "updated": "2026-12-17T12:02:47Z"
 }

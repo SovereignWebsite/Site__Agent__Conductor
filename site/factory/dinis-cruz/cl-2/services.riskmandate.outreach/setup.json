@@ -4,7 +4,10 @@
  "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
  "generation": 1,
  "account": "cl-2 (account B)",
- "parent": {"agent": "cl-2.services.conductor@dinis (gen 4)", "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"},
+ "parent": {
+  "agent": "cl-2.services.conductor@dinis (gen 4)",
+  "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"
+ },
  "started_at": "2026-12-17T11:58:16Z",
  "basis": {
   "words": "Yes please take on, what is very important is to show real examples of how we use it here and to show those nice visual representations of the LtO and ABPs / Make the delivery site to look as professional as possible and leverage Higgs field for infographics and animations / Basically, I like to do the demo and explanation on top of that website. And also you can use screenshots from the current website, risk mandate, which looks quite good. But I want that journey. So think of it as an education, as a presentation, as kind of slide decks that I can start, stop, and eventually export the PDF from.",
@@ -16,19 +19,60 @@
  "lane": "Outreach in the F-0044 cell: who it should go to and the messages, as drafts only; Dinis sends.",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "role_file": "role.md next to this file",
- "home_repository": {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/services.riskmandate.outreach/", "access": "push", "push_works": "3bc9357", "interim": true},
- "cell": {"id": "F-0044", "where": "SovereignWeb-Site/Site__Factory requests/F-0044/", "kept_by": "cl-2.services.conductor@dinis"},
- "workplace": {"repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice", "branch": "dev", "path": "outreach/", "access": "push (attached; first push pending)"},
- "key": {"file": "site/keys/cl-2.services.riskmandate.outreach.json", "commit": "3bc9357", "signing_fingerprint": "sha256:b841546801bb6de1", "previous_generations": "none"},
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-2/services.riskmandate.outreach/",
+  "access": "push",
+  "push_works": "3bc9357",
+  "interim": true
+ },
+ "cell": {
+  "id": "F-0044",
+  "where": "SovereignWeb-Site/Site__Factory requests/F-0044/",
+  "kept_by": "cl-2.services.conductor@dinis"
+ },
+ "workplace": {
+  "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+  "branch": "dev",
+  "path": "outreach/",
+  "access": "push",
+  "key_commit": "8bb0b51",
+  "push_works": "514f4cf"
+ },
+ "key": {
+  "file": "site/keys/cl-2.services.riskmandate.outreach.json",
+  "commit": "3bc9357",
+  "signing_fingerprint": "sha256:b841546801bb6de1",
+  "previous_generations": "none"
+ },
  "title": "🟢 drafting 📨 cl-2.services.riskmandate.outreach@dinis (gen 1)",
- "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote in this session and Dinis's yes before anything paid", "cost_line": "now.md"},
- "recycle": {"mark": 600000, "handover_file": "restart.md", "successor_started_by": "cl-2.services.conductor@dinis"},
- "licence": {"file": "", "commit": "", "state": "round on account B not yet started"},
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session and Dinis's yes before anything paid",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 600000,
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-2.services.conductor@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "round on account B not yet started"
+ },
  "credentials_used": {
-  "used": ["GitHub through the session's git and gh"],
-  "present_not_used": ["Higgsfield, ElevenLabs, Suno, Gmail, Google Drive and Claude Docs connectors", "proxy-injected credential for audo.ai"],
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "Higgsfield, ElevenLabs, Suno, Gmail, Google Drive and Claude Docs connectors",
+   "proxy-injected credential for audo.ai"
+  ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
  },
  "memory": "Never use Claude's memory; state lives in the repositories.",
- "updated_at": "2026-12-17T12:00:19Z"
+ "updated_at": "2026-12-17T12:02:47Z"
 }

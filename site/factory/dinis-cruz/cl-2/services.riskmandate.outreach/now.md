@@ -1,5 +1,11 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-17T12:02:47Z (gen 1)
+- Workplace: key published 8bb0b51; outreach draft 4 pushed 514f4cf (the site as the presentation: M1 to M6 reframed with real examples from facts.md, M7 PDF covering note, M8 short post, question 7). Signer check passes both my commits.
+- The workplace's Signers run is red for others' commits: 3cb91e2 and 0fea321 (cl-2 editor), bd6975d and 81502ba (cl-2 dev) are refused as not signed by a published key. Told the conductor; theirs to fix.
+- Next: editor's pass on draft 4; then to the conductor for Dinis.
+- Cost: used_tokens about 90k; no paid tool used.
+
 ## 2026-12-17T12:00:19Z (gen 1)
 - Set up: key 3bc9357 (pushed, signed); workplace attached with push, cloned at dev 64a0f46. First report sent to cl-2.services.conductor.
 - Read: start prompt (9140c74), cl-1 outreach restart.md, cl-1.maestro's outbox note, workplace outreach/ draft 3 and review/facts.md.
