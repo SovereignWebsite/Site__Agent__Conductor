@@ -18,4 +18,4 @@
 
 **Recycling:** a session Dinis is actively working in does not recycle at its mark; it compacts (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec ~00:54 UTC). Hand-overs list files Dinis uploaded to a session: they stay in its container.
 
-Site__Factory (Dinis, 17 Dec 2026 12:57 UTC, relayed by b.maestro): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". Never read, clone or attach Site__Factory; anything needed from it (a delivery's registration or phase) is asked of infra. This overrides any mention of Site__Factory above.
+Site__Factory (Dinis, 17 Dec 2026 ~12:51 UTC, in b.maestro gen 14's session, relayed by b.maestro): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". Never read, clone or attach Site__Factory; anything needed from it (a delivery's registration or phase) is asked of infra. This overrides any mention of Site__Factory above.

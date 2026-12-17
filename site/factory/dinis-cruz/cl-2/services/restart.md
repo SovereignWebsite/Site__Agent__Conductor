@@ -28,4 +28,4 @@ Written 2026-12-09 16:15Z by gen 3 (session_01Kw9UwCSsxvwz3Ufcq9SQ9a) at ~348k t
 6. Notes passed on: Site__Factory media clean-up (about 49 MB) to cl-8.services.conductor via b.maestro (d393f60).
 7. Gen 3 is for b.maestro to archive after gen 4 checks in.
 
-Site__Factory (Dinis, 17 Dec 2026 12:57 UTC, relayed by b.maestro): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". Never read, clone or attach Site__Factory; anything needed from it (a delivery's registration or phase) is asked of infra. This overrides any mention of Site__Factory above.
+Site__Factory (Dinis, 17 Dec 2026 ~12:51 UTC, in b.maestro gen 14's session, relayed by b.maestro): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". Never read, clone or attach Site__Factory; anything needed from it (a delivery's registration or phase) is asked of infra. This overrides any mention of Site__Factory above.

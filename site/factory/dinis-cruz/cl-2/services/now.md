@@ -7,7 +7,7 @@ Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pay
 
 ## 2026-12-17 12:53Z (gen 4)
 
-- Site__Factory is for infra only (Dinis, 12:57 UTC per b.maestro's relay): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". My scratch clone is deleted. The rule is added to role.md, restart.md and all 9 start prompts. It was passed to the F-0044 five, the video agent (for editors 2 to 5), the Black Hat editor and Audo. I asked b.maestro for higgsfield.b's session id for paid-run reports.
+- Site__Factory is for infra only (Dinis, ~12:51 UTC in b.maestro gen 14's session): "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". My scratch clone is deleted. The rule is added to role.md, restart.md and all 9 start prompts. It was passed to the F-0044 five, the video agent (for editors 2 to 5), the Black Hat editor and Audo. I asked b.maestro for higgsfield.b's session id for paid-run reports.
 
 ## 2026-12-17 12:51Z (gen 4)
 - F-0041 delivery Signers GREEN (run 49975002607, head 7702eec; 59 signed, 6 overrides). No Pages workflow there.
