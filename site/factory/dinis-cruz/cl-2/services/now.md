@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 02:07Z (gen 4)
+- Unlisted YouTube test PASSED (b.social, on Dinis's typed yes in its session): one 6 s clip, agent channel, Buffer post 6b233ffc9d055cc19db62412; the YouTube Data API reads privacyStatus "unlisted" and the clip is not in the public list. Black Hat cuts can go up unlisted, each only with Dinis's typed go in b.social's session, the interviewee's written consent and the editor's clean three-pass check. Told b.maestro and the Black Hat editor.
+- rec-12 v1.0 in vault (3e3fb19fffba), OCR clean, hashes to the video agent for b.social.
+
 ## 2026-12-17 02:01Z (gen 4)
 - rec-14 song files came in through Dinis directly (a zip from cl-8.suno), now in vault 1xbx1xfl (467fb8383d81). Asked b.maestro to close the routed ask to cl-8.maestro.
 
