@@ -1,4 +1,4 @@
-# cl-3.promptugal.conductor: now (15 Dec 2026, 15:10 UTC)
+# cl-3.promptugal.conductor: now (17 Dec 2026, 13:12 UTC)
 
 No recycle: from 14 Dec this conductor compacts instead of starting a successor (Dinis, 569d767); after each compaction reload per restart.md top block and log it here and in messages.md. Compactions so far: none.
 
@@ -12,7 +12,7 @@ Nothing new from Dinis since gen 2 started.
 
 Gen 2, session https://claude.ai/code/session_01Kw9UwFGfdNvMAUSndhvfSz (Opus), started 19:34 UTC by cl-3.maestro gen 6; key signing sha256:6cd977284f7dc095 (published by gen 1, 7e66372). Cell agents, cl-3.maestro and gen 1 told. Licence for gen 2: review asked of cl-3.jml (gen 2 recycling, handed to cl-3.jml gen 3); gen 1's licence below applies to gen 1 only.
 
-Waiting on Dinis: ChatGPT reviews V1 and V2 (Dinis's own runs; whose ChatGPT plan carries them: not yet stated, to ask Dinis) (prompt in cells/2026-12-06-design-cell/reviews/README.md), a pick of option A, B, C or a mix, photographs. Waiting on cl-4: delivery F-number and repository.
+Waiting on Dinis: ChatGPT reviews V1 and V2 (Dinis's own runs; whose ChatGPT plan carries them: not yet stated, to ask Dinis) (prompt in cells/2026-12-06-design-cell/reviews/README.md), a pick of option A, B, C or a mix, photographs. Waiting on cl-4: delivery F-number and repository (its registration and phase are asked of infra, never read from Site__Factory: rule 20cf07b, 17 Dec).
 
 Cost (gen 2, 19:50 UTC, get_session): model Opus; context ~111k of 375k recycle mark; about 0.96 USD; paid tools none; pushes today 2 by gen 2 (about 19 for this conductor name with gen 1); wakes from others today 4 (gen 1, cl-3.jml gen 2, cl-3.jml gen 3, start).
 
