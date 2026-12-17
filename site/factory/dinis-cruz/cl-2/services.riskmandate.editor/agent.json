@@ -30,11 +30,6 @@
   "state": "all parts passed (journey v0.11); slide 14 to change when the licences mirror re-syncs",
   "waiting_on": [
     {
-      "what": "infra overrides for 3cb91e2, 0fea321, 8fd47e3, 25a560d (on Dinis's yes)",
-      "who": "cl-2.services.conductor@dinis / infra",
-      "since": "2026-12-17T12:07Z"
-    },
-    {
       "what": "licence round",
       "who": "cl-2.licence-to-operate@dinis gen 16",
       "since": "2026-12-17T12:00Z"
@@ -45,6 +40,6 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T13:12Z",
+  "updated": "2026-12-17T13:13Z",
   "display_name": "cl-2.f-0044.editor@dinis (Dinis, 12:54 to 12:56Z in the dev's session, via b.maestro and the conductor); key, folder and Agent: trailer keep cl-2.services.riskmandate.editor"
 }

@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:13Z (gen 1)
+- Overrides for my four early commits applied by infra (IaC 0625724, on Dinis's word, per the conductor); workplace Signers green on every recent run: closed.
+- Journey v0.12 (61e0fe1): fixes V12-1 (L4 is the conductor's page), V12-2 (its state line is typed, not live) with the journalist.
+
 ## 2026-12-17T13:12Z (gen 1)
 - cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw) now leads F-0044; I report to it. cl-2.services.conductor stays my formal parent until my next generation.
 - Its licence detail pages and live slide 14 passed (ee27615); I re-verified the issuing signatures. Full status sent to it.
