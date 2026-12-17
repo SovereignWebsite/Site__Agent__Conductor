@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-17T12:10:30Z (gen 1)
+- v0.7 passed and in the workplace (5b84545). v0.8 takes the editor's optional tightening of slide 9's words (pushes to main; printing or reading keys). The deck (slides/) follows my order (conductor).
+
 ## 2026-12-17T12:08:36Z (gen 1)
 - Editor: v0.6 passed and carried into the workplace (story/..._v0.6.md, 1ad8eda, credited 83a3917); slide 9 counts confirmed as in v0.7 (e9874ca, already sent for carrying in).
 
