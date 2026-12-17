@@ -22,6 +22,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - 12:54: gen 13 confirmed the swap by clone; gen 12 archived (unpushed_work false; get_session 49.77 USD, 692,502 tokens). Gen 13 building #15 (plan ~1 USD; leaves site/app to publish-app). 3 unit tests (outbox/Gmail-pin) fail on 61d377b: passed to crm.dev with the CI red.
 - 13:00: next batch for Dinis's yes in infra's session: rows 31 to 34 (row 34 browser-person test race fix, Tool 106aff1; PASS 00df5ff) and llm-dev T1 = ChatGPT #15 (Tool 0dff4b7; CONDITIONS 507ef02 for an unsynced site/app, my error in telling gen 13 to skip it; fixed via publish-app; PASS 2a44b9c). Approved and sent to infra.
 - 13:07: key rotation path (IaC dev a6c0a54, Dinis's go ~12:51): after merge, site/keys/<name>.json changes need the file's own key, a listed voucher, or infra. Hold all rotations until the merge. llm-dev 9dbc800 (12:51, outgoing-key signed) predates my hearing of it: asked infra whether Signers passed. Test counts settled: 654/654 on 61d377b once built, 661/661 with T1.
+- 13:14: batch at infra for Dinis's yes: rows 31 to 36 and T1 (row 35 ChatGPT #13 PASS fae00ac; row 36 #14 vault part PASS fe554ca). In build: llm-dev T2 (#14 Ask part, on 36, ~2 to 3 USD); crm.dev row 37 PR #3 item 2 Today order (plan 50d5588, ~3 USD, screenshots for Dinis). Signers on Site__Agent__LLM: 9dbc800 passes; red only on 3 old cl-8 commits (override for Dinis if wanted).
 - Pacer wake re-enabled hourly (14 * * * *), next 13:14 UTC.
 
 ## 17 Dec 2026, 07:12 UTC: compacted; new ChatGPT branch routed
