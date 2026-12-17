@@ -11,8 +11,13 @@
 - 16:01 to 16:02: editor's re-check: #2 pass, #3 pass (land after #2).
 - 16:14Z: retry opened PR #4 (Films), 201 Created; subscribed.
 
+- 16:16: the editor's pass on #4 came with three conditions: F-0021 not watchable; "approved by a person" too wide; F-0041 count out of date.
+- 16:24Z: QA (via the conductor) found a blank line between Claude-Session: and Co-Authored-By: in my workplace commits, so git parsed only Co-Authored-By as a trailer. Fixed: all 16 commits reworded into one trailer block, re-signed, same trees, force-pushed with lease (my own branches). The #4 conditions are met in the same push. Heads: #2 d24d6d4, #3 8640c7d, #4 3b0f956. Told QA, the editor and the conductor.
+- Rule for me from now on: Agent:, Claude-Session: and Co-Authored-By: in one block, no blank line.
+
 ## Open
 - Editor's pass on PR #2 (cl-2.sovereignweb.editor), then landing by cl-1.sovereignweb.org.
 - For the designer: a still for Yours to keep (F-0030) and the share card (the seed's neutral card is still in use); media from a vault or the platform, not Git.
 - #2 and #3 passed; cl-1.sovereignweb.org lands #2, #3, #4 in that order.
-- #4 (Films) waits on the editor.
+- #4 (Films) waits on the editor's re-check.
+- My Site__Agent__Conductor dev commits (020edbf onward) have the same blank line; dev is shared, so not rewritten; asked QA.

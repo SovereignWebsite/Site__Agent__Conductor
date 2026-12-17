@@ -26,18 +26,23 @@
     "workplace": "SovereignWebsite/Site__SovereignWeb__Org: branches work/dev-<topic>, PRs to dev, landed by cl-1.sovereignweb.org@dinis; never push to its dev or main",
     "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org)"
   },
-  "state": "PRs #2 (870aa22) and #3 (3460d29) passed by the editor, ready to land in order; #4 Films (4c96c5a) open, awaiting the editor; all three watched",
+  "state": "PRs #2 d24d6d4 and #3 8640c7d (passed by the editor; heads reworded for QA, same trees), #4 3b0f956 (editor conditions met); all watched",
   "waiting_on": [
     {
-      "what": "landing #2, then #3, then #4",
-      "who": "cl-1.sovereignweb.org@dinis",
-      "since": "2026-12-17T16:14Z"
+      "what": "editor's re-check of #4 and acknowledgement of the reworded heads",
+      "who": "cl-2.sovereignweb.editor@dinis",
+      "since": "2026-12-17T16:24Z"
     },
     {
-      "what": "editor's pass on #4 (Films)",
-      "who": "cl-2.sovereignweb.editor@dinis",
+      "what": "QA re-check of trailers",
+      "who": "cl-2.sovereignweb.qa@dinis",
+      "since": "2026-12-17T16:24Z"
+    },
+    {
+      "what": "landing #2, #3, #4 in order",
+      "who": "cl-1.sovereignweb.org@dinis",
       "since": "2026-12-17T16:14Z"
     }
   ],
-  "updated": "2026-12-17T16:14Z"
+  "updated": "2026-12-17T16:24Z"
 }
