@@ -27,17 +27,12 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, review/ (key 3cb91e2, signed by the wrong signer; first good signature 6329388; reviews 0fea321, 8fd47e3, 25a560d, 6329388, cab6dfe)",
     "sources": "Risk-Mandate/riskmandate.ai dev 0ca5891 (read only)"
   },
-  "state": "passed: site, outreach 4.1, journey v0.8; slides v0.7 waiting on SL-7, SL-8",
+  "state": "all parts passed (site, journey v0.8, slides v0.7.1, outreach 4.1); waiting for revisions and Dinis's answers",
   "waiting_on": [
     {
       "what": "infra overrides for 3cb91e2, 0fea321, 8fd47e3, 25a560d (on Dinis's yes)",
       "who": "cl-2.services.conductor@dinis / infra",
       "since": "2026-12-17T12:50Z"
-    },
-    {
-      "what": "SL-7 and SL-8 on slides v0.7",
-      "who": "cl-2.services.riskmandate.designer",
-      "since": "2026-12-17T13:41Z"
     },
     {
       "what": "licence round",
@@ -50,5 +45,5 @@
       "since": "2026-12-17T11:42Z"
     }
   ],
-  "updated": "2026-12-17T13:42Z"
+  "updated": "2026-12-17T13:50Z"
 }

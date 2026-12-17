@@ -11,6 +11,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Signing: in every clone set `git config gpg.ssh.program ssh-keygen` as well as user.signingkey: /root/.gitconfig points it at /tmp/code-sign (not my key).
 - Also reviewed: journey v0.5 (J-1 to J-4), slides v0.5 (SL-1 to SL-5).
 
+- State 13:50Z: all parts passed (site 02b4716, journey v0.8, slides v0.7.1 76eabc8, outreach 4.1 74450db). Re-check any new version against review/ in the workplace.
+
 ## After every compaction
 1. `date -u`; `git pull` on dev here and in the workplace.
 2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md, and the workplace review/README.md and facts.md.

@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-17T13:50Z (gen 1)
+- Slides v0.7.1 (designer 76eabc8) passed (1802244). Every part now has my pass: site and demo, journey v0.8, slides v0.7.1, outreach 4.1. Open items are Dinis's. Waiting for revisions, the overrides and my licence round.
+- Cost: about 330k tokens of context, no paid tools.
+
 ## 2026-12-17T13:42Z (gen 1)
 - journey/README.md carried in for the journalist (08c8510).
 - Slides v0.7 (designer e88746e, dev build 473bb47) reviewed (601430a): ready with 2 fixes, SL-7 (slide 16 labels) and SL-8 (credit). Once in, every part has my pass; open items are Dinis's.
