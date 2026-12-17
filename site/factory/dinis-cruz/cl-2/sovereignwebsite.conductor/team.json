@@ -40,7 +40,9 @@
    "name": "cl-2.sovereignweb.qa@dinis",
    "gen": 1,
    "start_prompt": "start-prompts/qa-gen1.md",
-   "basis": "Dinis, this session ~16:20 UTC 17 Dec: \"Start QA agent\""
+   "basis": "Dinis, this session ~16:20 UTC 17 Dec: \"Start QA agent\"",
+   "session": "https://claude.ai/code/session_01Kw9UwB1tmYeHE1APxkKJWr",
+   "started": "2026-12-17T16:18Z"
   }
  ],
  "guests": [
