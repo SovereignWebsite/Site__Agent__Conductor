@@ -25,10 +25,10 @@
   "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org): content source only",
   "never": "SovereignWebsite/Site__Factory; main anywhere"
  },
- "state": "PRs #2 (d24d6d4), #3 (8640c7d) and #4 (3b0f956) passed; waiting for cl-1.sovereignweb.org to land them and PR #1 (my key)",
+ "state": "#2 and #3 passed; #4 needs its F-0041 count fixed (12 live now) before landing; all waiting on cl-1.sovereignweb.org",
  "waiting_on": [
   {"what": "key PR #1 landed on Site__SovereignWeb__Org dev", "who": "cl-1.sovereignweb.org", "since": "2026-12-17T15:51Z"},
   {"what": "first content PR to review", "who": "cl-2.sovereignweb.dev and the ChatGPT designer", "since": "2026-12-17T15:52Z"}
  ],
- "updated": "2026-12-17T16:25Z"
+ "updated": "2026-12-17T20:48Z"
 }

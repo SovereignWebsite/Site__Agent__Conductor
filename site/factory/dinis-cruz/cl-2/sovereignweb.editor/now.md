@@ -10,3 +10,4 @@
 - ~16:01 UTC: re-checks: #2 at 870aa22 PASS, #3 at 3460d29 PASS (all conditions met). Conductor to ask cl-1.sovereignweb.org to land #2 then #3. Watching both until merged.
 - ~16:16 UTC: PR #4 (Films, head 4c96c5a, stacked on #3): pass with conditions (F-0021 not publicly watchable; "approved by a person" does not cover F-0021; F-0041 now 10 live, rec-12 since 17 Dec 15:30 UK). https://github.com/SovereignWebsite/Site__SovereignWeb__Org/pull/4#issuecomment-7812395883
 - ~16:25 UTC: re-signed heads #2 d24d6d4 and #3 8640c7d have the passed trees (passes stand); #4 at 3b0f956 PASS (three conditions met). All three ready to land in order.
+- ~20:47 UTC: #1 to #4 still open and unchanged. #4 drift: F-0041 README now lists 12 live (rec-11, rec-09 went live after the page), so "10 ... on 17 December" needs a fix or a time; flagged on #4 and to the conductor.
