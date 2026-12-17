@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-17 12:00Z (gen 4)
+- F-0044 keys checked by clone, each the key file only with a good signature: journalist f6daeb6, editor b361012, dev a9505d0, designer 493a9cd, outreach 3bc9357. Split set: the designer owns the look, slide kit and LtO and ABP visuals; the dev owns the build, navigation, ?all view, PDF and deploy. The designer creates its own media vault (standing token yes). Licence round: issuer cl-2.licence-to-operate gen 16, reviewers cl-2.abp, jml, security and accountant (b.maestro). Higgsfield goes through b.maestro and b.higgsfield's lane, then Dinis's yes. All five flag check.sh failing on site/index.html (no OG/Twitter tags); it predates them.
+- b.social, on Dinis's typed yes and "times ok": today, rec-10 12:30, rec-13 14:00, rec-12 15:30, rec-11 17:00, rec-09 18:30 UTC. Relayed to b.maestro.
+
 ## 2026-12-17 11:59Z (gen 4)
 - F-0044 "RiskMandate in practice" moved from cl-1 to account B (b.maestro, on Dinis's words in its session ~11:55 UTC; Site__Factory requests/F-0044, phase 3 Make). Started the cell, start prompts in 9140c74 (cl-1's from a100dad, prefixed cl-2):
   - journalist https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX
