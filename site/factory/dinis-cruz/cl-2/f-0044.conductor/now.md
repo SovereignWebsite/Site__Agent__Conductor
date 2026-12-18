@@ -1,5 +1,11 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 18 Dec 2026, 19:53 UTC (date -u): F-0044 delivered
+- Dinis, in this session, ~19:49 UTC 18 Dec, verbatim: "This is great, can you wrap up this delivery". Taken as his sign-off.
+- Workplace 7a286d5 (signed, verified): draft and "awaiting sign-off" marks removed from every page; README status "delivered". Deploy green; checked live.
+- Told b.maestro (asked to have infra record the phase in Site__Factory, which I never touch), services.conductor, and all five. Each finalises its area and goes idle. Sessions are archived only on Dinis's word.
+- Left open, not mine: outreach is Dinis's to send, after the talk; slide 14 updates when the licences mirror re-syncs; the cell's licence rounds stay held.
+
 ## 17 Dec 2026, 16:22 UTC (date -u)
 - Every part of F-0044 has the editor's final pass: journey v1.0 (c8e0372, in journey/ at 6500d92), outreach 4.3 (6765246; its four defaults traced to my 178e6d4, which I wrote and Dinis kept), slides, site, demo (offline checked by the dev), licences. Index: workplace review/README.md.
 - Note for Dinis, said in session: outreach's four defaults were written by me when I put the questions; he may change them.
