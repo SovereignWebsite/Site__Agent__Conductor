@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 00:56 UTC 18 Dec: T1 to infra, at Dinis's word
+
+- Dinis (~00:56Z 18 Dec, this session): "Can you have a conversation with infrastructure on the best way to do this". Asked cl-8.infra gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY): which option (a revert dbc8792, b caps, or an infra-kept key register feeding the browser trust list), who lands it and how (keeper or infra, site/app rebuild, IaC 7ef1330, order with the debrief series), cost and what needs Dinis. Answer goes back to him with security's.
+
 ## 00:53 UTC 18 Dec: Dinis asked "what's T1?"
 
 - Dinis in this session (~00:53Z 18 Dec): "Okay, what's T1?" Answered from cl-8.crm.security's review (Site__Agent__Security site/factory/dinis-cruz/cl-8/crm-security/reviews/2026-12-10__T1-trusted-list.md): the CRM app's browser trust list in Site__Tool__CRM still names cl-2 blackhat-eu gen 3's retired key with no limits; latent until the next site/app rebuild, which the R38/R39 landing needs. Asked for his word on fix (a) revert (patch dbc8792) or (b) caps, and my lane sentence. Title 🟡 🙋 📬.
