@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-18 12:13Z (gen 4)
+
+- Provenance plan runs on account B. Dinis in cl-2.services.video's session, 18 Dec: "Let's do this here on this account". The account C outbox note (Maestro a3a4d45) is now information only. Done by the video agent: rec-14 signed after the fact, in F-0041 delivery dev 0868410, videos/rec-14-os-baleeiros-do-pico/provenance/ (69 assets in a manifest signed with its key; W3C PROV graph; C2PA test credentials on a copy, not the posted file). Plan in Studio dev 878dc18. No paid tools, no model names. Open for Dinis: a trusted certificate, his own approval key, model names in records, and whether posted files carry credentials.
+
 ## 2026-12-18 12:07Z (gen 4)
 
 - Dinis, in cl-2.services.video's session on 18 Dec: "Yes send this to that conductor". That is his article "A policy harness for media, five identities for everything in a production" (newsroom No. 695, https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.html), whose studio plan is for c.productions on account C. Sent in full to b.maestro to forward through account C's conductor, and asked for confirmation of arrival. A conflict is flagged: "no model names in pushed files" against "an identity for each model and version". Dinis decides; until then the video cell uses an opaque id.
