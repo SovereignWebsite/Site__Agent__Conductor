@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:58fbdd73e2d540e5"
   },
   "setup": "setup.json",
-  "state": "My Knee Score live v0.1.48; nothing in review; browser cache and a real test account wait on Dinis",
+  "state": "My Knee Score live v0.1.49; nothing in review; browser cache and a real test account wait on Dinis",
   "waiting_on": [
     {
       "who": "Dinis Cruz, carrying the QR to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo)",
@@ -186,5 +186,5 @@
       }
     ]
   },
-  "updated": "2026-12-18T17:43Z"
+  "updated": "2026-12-18T18:18Z"
 }
