@@ -7,6 +7,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - If woken:
   - Clone the workplace to /home/user/site__delivery__f-0044__riskmandate-in-practice.
   - Sign with git config gpg.format ssh, user.signingkey ~/.sw-secret/signing, and gpg.ssh.program ssh-keygen. Without the last, git uses the container's signer and the Signers check refuses the commit.
+- Deploy: about one Pages run in three fails at deploy-pages with "No artifacts named github-pages" (the upload succeeded). Re-running only the failed job fails again; re-run the whole run (POST actions/runs/<id>/rerun) or push again.
 - Rules learnt:
   - No images or video in Git; they go to the public-read vault nrbm73f2 (R12).
   - Never touch Site__Factory (infra only).

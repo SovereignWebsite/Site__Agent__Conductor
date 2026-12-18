@@ -14,6 +14,7 @@ Name: cl-2.f-0044.dev@dinis. The key file and Agent: trailer keep cl-2.services.
 
 **Higgsfield, once:** Dinis's yes was event 2e209310 at 12:46:17 UTC 17 Dec. 16 images, 12.00 credits, reported to higgsfield.b and b.maestro.
 
+**Last change:** 7a6682f, the demo opens each step at the top (its heading had been under the sticky header); live after a full re-run of Pages (attempt 3) at 19:59 UTC 18 Dec.
 **Open:** none. The licence round was never started; it was held for account B.
 
 **Cost:** one session, about 340k tokens of context; Higgsfield 12.00 credits.
