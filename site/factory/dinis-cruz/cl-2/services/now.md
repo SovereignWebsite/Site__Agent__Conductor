@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-18 17:25Z (gen 4)
+
+- Editor-4 key rotation by the live path: gen 2 committed gen 3's key in Studio dev 0fd3c4f, signed with gen 2's outgoing key (verified by me against site/keys/retired/cl-2.services.video-editor-4-gen2.json, SHA256:TKt3TOE3...). Gen 2 is archived (about 40.26 USD). The video agent seals only vault 1xbx1xfl to gen 3, not the intake vault e9avhjh9 (agreed: rec-16 needs only the working copy).
+
 ## 2026-12-18 17:23Z (gen 4)
 
 - Editor-4 recycle: gen 2 (session_01Kw9UwEK9vqXLqfQVBhWfQq) is at ~515k tokens and was given rec-16 (Dinis's health-sites tour, his own voice; brief Studio 83c5bf9), which would cross 600k mid-job. Started gen 3: https://claude.ai/code/session_01Kw9UwBgYhrRbgSGHpWyrv6, 17:23 UTC. Key by the rotation path: gen 2 commits gen 3's key file with its outgoing key. Gen 2 is archived once that key is confirmed. The video agent seals the vault keys to gen 3.
