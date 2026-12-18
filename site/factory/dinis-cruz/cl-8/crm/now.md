@@ -1,5 +1,9 @@
 # cl-8.crm.conductor: now
 
+## 00:53 UTC 18 Dec: Dinis asked "what's T1?"
+
+- Dinis in this session (~00:53Z 18 Dec): "Okay, what's T1?" Answered from cl-8.crm.security's review (Site__Agent__Security site/factory/dinis-cruz/cl-8/crm-security/reviews/2026-12-10__T1-trusted-list.md): the CRM app's browser trust list in Site__Tool__CRM still names cl-2 blackhat-eu gen 3's retired key with no limits; latent until the next site/app rebuild, which the R38/R39 landing needs. Asked for his word on fix (a) revert (patch dbc8792) or (b) caps, and my lane sentence. Title 🟡 🙋 📬.
+
 ## 11:33 UTC 12 Dec: Knee VR ask routed to cl-8.maestro
 
 - outreach (Outreach b9a68fc): 600k and reload steps in restart.md; infra added its hook (8761e53); 8.27 USD at 260k. cl-8.knee-vr.conductor asked outreach for the Knee VR end card and post descriptions (Dinis ~11:30Z 12 Dec in its session, as relayed). Declined for the cell (other cell, outreach budget frozen) and passed to cl-8.maestro gen 15 to place; quote guess 2 to 4 USD if it lands here with Dinis's yes.
