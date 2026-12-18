@@ -71,11 +71,11 @@
     "wake": "messages only (send_message from my parent, cell agents, reviewers, or Dinis in this session); no scheduled tasks; batch work per wake (a cold wake costs about 1.7 USD, accountant gen 3)",
     "paid_tools": "none used by me. Paid tools in my cell (OpenRouter images, Suno, Higgsfield/ElevenLabs, book orders) run only on a quote and Dinis's yes or a signed record, by the agent that owns the tool",
     "usage": {
-      "at": "2026-12-12T19:28:05Z",
+      "at": "2026-12-18T19:21Z",
       "source": "get_session of this session",
-      "cost_usd": 2.31,
-      "context_tokens": 162177,
-      "output_tokens": 13382
+      "cost_usd": 36.2,
+      "context_tokens": 394098,
+      "output_tokens": 83796
     },
     "paid_tools_F-0039": "F-0039's paid tools (voice: ElevenLabs credits; music: Suno credits) need their own quote and Dinis's yes for this delivery; Dinis's 11 Dec credit grant was for the album in cl-8.elevenlabs's session, not F-0039 (cl-8.accountant gen 3, 12 Dec)",
     "quote_F-0037_to_F-0039": "cl-8.accountant gen 3, 12 Dec, Claude cost only, estimates: F-0037 0 to 5 USD more, F-0038 0 to 5, F-0039 5 to 15 more; total 5 to 25; paid tools excluded",
