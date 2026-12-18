@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **13:19 UTC, 18 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer. Context compacted just before this wake (about 780k before, against the 784k threshold; get_session still reports the pre-compaction figure).
+
 - **12:18 UTC, 18 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
 
 - **11:18 UTC, 18 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
