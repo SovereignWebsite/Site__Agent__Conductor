@@ -267,6 +267,13 @@
       "archive": "on delivery, once its key is no longer needed, by me"
     },
     {
+      "agent": "cl-2.services.video-editor-4@dinis",
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwBgYhrRbgSGHpWyrv6",
+      "started_at": "2026-12-18T17:23:16Z",
+      "job": "rec-16 (Dinis's health-sites tour)"
+    },
+    {
       "agent": "cl-2.services.riskmandate.journalist@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",

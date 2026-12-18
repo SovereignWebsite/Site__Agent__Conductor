@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-18 17:23Z (gen 4)
+
+- Editor-4 recycle: gen 2 (session_01Kw9UwEK9vqXLqfQVBhWfQq) is at ~515k tokens and was given rec-16 (Dinis's health-sites tour, his own voice; brief Studio 83c5bf9), which would cross 600k mid-job. Started gen 3: https://claude.ai/code/session_01Kw9UwBgYhrRbgSGHpWyrv6, 17:23 UTC. Key by the rotation path: gen 2 commits gen 3's key file with its outgoing key. Gen 2 is archived once that key is confirmed. The video agent seals the vault keys to gen 3.
+
 ## 2026-12-18 12:13Z (gen 4)
 
 - Provenance plan runs on account B. Dinis in cl-2.services.video's session, 18 Dec: "Let's do this here on this account". The account C outbox note (Maestro a3a4d45) is now information only. Done by the video agent: rec-14 signed after the fact, in F-0041 delivery dev 0868410, videos/rec-14-os-baleeiros-do-pico/provenance/ (69 assets in a manifest signed with its key; W3C PROV graph; C2PA test credentials on a copy, not the posted file). Plan in Studio dev 878dc18. No paid tools, no model names. Open for Dinis: a trusted certificate, his own approval key, model names in records, and whether posted files carry credentials.
