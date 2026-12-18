@@ -192,8 +192,18 @@
         "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.drive-lab/",
         "workplace": "to be agreed with Dinis (test harness in Site__Template__Health-Check, or a repo cl-8.infra makes)",
         "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/health/starts/2026-12-18__health.drive-lab-gen1.md (bdf9604)"
+      },
+      {
+        "agent": "cl-8.health.graph@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdbFTk5Ua7cKem7gATU",
+        "started": "2026-12-18T01:06Z",
+        "started_by": "cl-8.health.conductor gen 1, on Dinis's word in its session (18 Dec)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.graph/",
+        "workplace": "to be agreed with Dinis (vault; repo via cl-8.infra if needed)",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/health/starts/2026-12-18__health.graph-gen1.md (ce7c033)"
       }
     ]
   },
-  "updated": "2026-12-18T00:06Z"
+  "updated": "2026-12-18T01:07Z"
 }
