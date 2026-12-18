@@ -53,6 +53,9 @@
 - 17:44Z live: v0.1.42 request visibility (merge 3536f5c; programme.dev gen 3 Site__Agent__Dev 5e3c23d; security Site__Agent__Security bcb9a48) and v0.1.43 save-waits (merge 9a9bead; edf1816; 4fee249); 167 files match; no new console errors. Branch B now 1c4ec60..df6ac31 (review fix MK-R1, stylesheet under a base path), back with both reviewers.
 - 18:00Z v0.1.44 live: merge 8dd884d (programme.dev gen 3 Site__Agent__Dev a7e1925, cc28523; security Site__Agent__Security 3b70357, 047ff83); 168 files match. All three of today's branches live (v0.1.42 to v0.1.44). Open: a code-comment nit; cache choice (b)/(c) with Dinis; template items with cl-8.health.conductor.
 
+## 18 Dec 2026
+- 16:21Z Dinis (observability's session, 16:19:23Z, event e0b1e84e, read at source): "Can you ask the conductor to create a synthetic user agent for this MKS website, which we can run manually for now, and should also produce as a site effect the user documentation and screenshots for the site". Started cl-8.omkneehealth.synthetic@dinis gen 1 (session_015gaHde23BdTdAwkYwN7HdU; home Site__Agent__Synthetic-Users; prompt starts/2026-12-18__omkneehealth.synthetic-gen1.md, 8e493b2). Keeper and observability told.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).

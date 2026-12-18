@@ -167,6 +167,15 @@
       "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.wellness/",
       "workplace": "Site__Health__Wellness",
       "start_prompt": "starts/2026-12-16__health-keepers-gen1.md section wellness (82938ca)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.synthetic@dinis",
+      "gen": 1,
+      "session": "https://claude.ai/code/session_015gaHde23BdTdAwkYwN7HdU",
+      "started": "2026-12-18T16:21Z",
+      "home": "Site__Agent__Synthetic-Users site/factory/dinis-cruz/cl-8/omkneehealth.synthetic/",
+      "workplace": "Site__Health__MyKneeScore (review branches only; keeper merges)",
+      "start_prompt": "starts/2026-12-18__omkneehealth.synthetic-gen1.md (8e493b2)"
     }
   ],
   "credentials_used": [],
