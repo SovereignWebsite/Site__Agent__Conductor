@@ -1,5 +1,8 @@
 # cl-2.services.riskmandate.outreach@dinis: now
 
+## 2026-12-18T19:50:53Z (gen 1)
+- F-0044 signed off and delivered: Dinis, ~19:49 UTC 18 Dec in cl-2.f-0044.conductor's session, "This is great, can you wrap up this delivery" (relayed; site 7a286d5 checked). Outreach README and messages.md now say "signed off 18 Dec 2026; Dinis sends, after the talk" (workplace 677749f); sent to the editor. Drafts only.
+
 ## 2026-12-17T16:23:07Z (gen 1)
 - Holding idle (💤), as cl-2.f-0044.conductor asked. A5, A6 and A9 only if Dinis asks.
 

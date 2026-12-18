@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 - Name in titles and messages: cl-2.f-0044.outreach@dinis; title `<health> <activity> 📨 cl-2.f-0044.outreach@dinis (gen N): <state>`. Key, folder, Agent: trailer unchanged.
 - Outreach draft 4 is in the workplace outreach/ (SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, 514f4cf; key there 8bb0b51): reframed for Dinis's ~11:55Z words (the site as the presentation; real examples from facts.md). Editor-passed as draft 4.1 (74450db, review 25a560d). Draft 4.2 (f36ef52) has the site links; the PDF is Dinis's export from /slides/.
-- Outreach 4.3 passed, final (workplace 6765246, editor's review/2026-12-17__outreach-draft-4.3.md). Work done; open only: Dinis's site sign-off (he sends), the licence round on account B, and A5, A6, A9 drafts if Dinis asks.
+- F-0044 signed off and delivered 18 Dec 2026 (~19:49 UTC). Outreach 4.3 final (workplace 6765246; sign-off status line 677749f). Dinis sends, after the talk. Open only: the licence round on account B, and A5, A6, A9 drafts if Dinis asks.
 
 ## After every compaction
 1. `date -u`; `git pull` on dev in this repository and the workplace.
