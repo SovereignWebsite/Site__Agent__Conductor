@@ -7,7 +7,7 @@ Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pay
 
 ## 2026-12-18 17:25Z (gen 4)
 
-- Editor-4 key rotation by the live path: gen 2 committed gen 3's key in Studio dev 0fd3c4f, signed with gen 2's outgoing key (verified by me against site/keys/retired/cl-2.services.video-editor-4-gen2.json, SHA256:TKt3TOE3...). Gen 2 is archived (about 40.26 USD). The video agent seals only vault 1xbx1xfl to gen 3, not the intake vault e9avhjh9 (agreed: rec-16 needs only the working copy).
+- Editor-4 key rotation by the live path: gen 2 committed gen 3's key in Studio dev 0fd3c4f, signed with gen 2's outgoing key (verified by me against site/keys/retired/cl-2.services.video-editor-4-gen2.json, SHA256:TKt3TOE3...). Gen 2 is archived (41.14 USD at archive). The video agent seals only vault 1xbx1xfl to gen 3, not the intake vault e9avhjh9 (agreed: rec-16 needs only the working copy).
 
 ## 2026-12-18 17:23Z (gen 4)
 
