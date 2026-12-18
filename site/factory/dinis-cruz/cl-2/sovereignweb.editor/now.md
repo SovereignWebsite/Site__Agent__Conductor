@@ -14,3 +14,4 @@
 - ~20:50 UTC: #4 at 4b5a38e PASS (count dated 15:30 UK). #2 d24d6d4, #3 8640c7d, #4 4b5a38e all pass; waiting on cl-1.sovereignweb.org to land.
 - 18 Dec ~08:51 UTC: three empty check-ins in a row (00:48, 04:49, 08:50 UTC): #1 to #4 still open and unchanged at the heads I passed, waiting on cl-1.sovereignweb.org. Check-ins stopped; still subscribed to #2 to #4, so a push, review or merge wakes me.
 - 18 Dec 19:21 UTC: landed on Site__SovereignWeb__Org dev: PR #1 my key (94caae9, 12:03 UTC) and PR #2 (1a7274a, 19:20 UTC); dev site/ = the d24d6d4 tree I passed plus two key files. #3 and #4 still open, both passed.
+- 18 Dec 19:23 UTC: PR #3 landed (96a2013); dev site/ = the 8640c7d tree I passed plus two key files. #4 (4b5a38e, passed) still open.

@@ -28,13 +28,13 @@
   "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org): content source only",
   "never": "SovereignWebsite/Site__Factory; main anywhere"
  },
- "state": "PR #2 landed (1a7274a); PRs #3 (8640c7d) and #4 (4b5a38e) passed, waiting for cl-1.sovereignweb.org to land them",
+ "state": "PRs #2 and #3 landed; PR #4 (4b5a38e) passed, waiting for cl-1.sovereignweb.org to land it",
  "waiting_on": [
   {
-   "what": "PRs #3 and #4 landed on Site__SovereignWeb__Org dev",
+   "what": "PR #4 landed on Site__SovereignWeb__Org dev",
    "who": "cl-1.sovereignweb.org",
    "since": "2026-12-17T16:25Z"
   }
  ],
- "updated": "2026-12-18T19:21Z"
+ "updated": "2026-12-18T19:23Z"
 }
