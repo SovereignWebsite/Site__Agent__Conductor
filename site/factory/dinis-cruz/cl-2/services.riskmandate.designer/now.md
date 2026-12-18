@@ -14,4 +14,4 @@ Updated 2026-12-18T19:51Z (date -u). 🟢 💤 **F-0044 delivered and closed.** 
 - Higgsfield brief H1 to H3 (2026-12-17__higgsfield-brief.md): never quoted or run; superseded by the dev's run on Dinis's yes (12:46:17 UTC, 12.00 credits).
 
 ## Cost
-One session, 17 Dec 11:58 UTC to 18 Dec ~19:55 UTC: 42.14 USD by get_session (usage.cost_usd), 655,100 tokens of context in use at close. No paid tool run by me; no Higgsfield job. Two SG/Send vaults under the standing yes (20q77mno sealed, unused; nrbm73f2 public-read).
+One session, 17 Dec 11:58 UTC to 18 Dec 2026, 19:51 UTC (wrap-up message queued 19:51:42 by the server clock): 42.14 USD by get_session (usage.cost_usd), 655,100 tokens of context in use at close. No paid tool run by me; no Higgsfield job. Two SG/Send vaults under the standing yes (20q77mno sealed, unused; nrbm73f2 public-read).
