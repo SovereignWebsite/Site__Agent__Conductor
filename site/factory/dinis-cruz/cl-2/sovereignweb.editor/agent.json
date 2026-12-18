@@ -28,13 +28,13 @@
   "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org): content source only",
   "never": "SovereignWebsite/Site__Factory; main anywhere"
  },
- "state": "PRs #2 and #3 landed; PR #4 (4b5a38e) passed, waiting for cl-1.sovereignweb.org to land it",
+ "state": "PRs #1 to #4 landed (last 872b560, deploy green); idle until the next PR",
  "waiting_on": [
   {
-   "what": "PR #4 landed on Site__SovereignWeb__Org dev",
-   "who": "cl-1.sovereignweb.org",
-   "since": "2026-12-17T16:25Z"
+   "what": "the next PR to review",
+   "who": "cl-2.sovereignweb.dev and the ChatGPT designer",
+   "since": "2026-12-18T19:27Z"
   }
  ],
- "updated": "2026-12-18T19:23Z"
+ "updated": "2026-12-18T19:27Z"
 }
