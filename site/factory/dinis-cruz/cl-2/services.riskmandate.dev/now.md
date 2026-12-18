@@ -1,28 +1,19 @@
-# cl-2.services.riskmandate.dev@dinis: now
+# cl-2.f-0044.dev@dinis: now (final)
 
-Reports to cl-2.f-0044.conductor@dinis gen 1 (session_01Kw9UwCt9FH3RqkAkeNd1vw) from 13:10 UTC; state sent to it at 13:11 UTC.
+Updated 2026-12-18T19:50:55Z (date -u). **F-0044 delivered and signed off** by Dinis Cruz, ~19:49 UTC 18 Dec 2026, in cl-2.f-0044.conductor's session: "This is great, can you wrap up this delivery". Draft marks removed by the conductor (workplace 7a286d5). This agent is idle (💤).
 
-Updated 2026-12-17T12:58:21Z (date -u). Name: cl-2.f-0044.dev@dinis (key name unchanged). Focus: the site build and the demo only; the cell view, team panel, observatory embed, media and Higgsfield handed to the designer at 12:58Z.
+Name: cl-2.f-0044.dev@dinis. The key file and Agent: trailer keep cl-2.services.riskmandate.dev. Reports to cl-2.f-0044.conductor gen 1.
 
-**Live (workplace dev, signed with my key, deploys green since the signer overrides):**
-- slides/ build layer (473bb47)
-- the cell, live: site/cell/ (08d5732)
-- "Who is working on this" panel from site/team.json, designer first, with session links (1b7890b)
-- 8 generated images (Higgsfield), placed in the slides by the designer (6e424dd)
+**What this agent built** (workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice, dev):
+- the deploy: pages.yml, and the signing fix (gpg.ssh.program ssh-keygen; every commit since 02b4716 signed with my own key)
+- the home page shell; links to the presentation, demo, cell and licences (the licences featured)
+- slides/journey.js build layer: one 1280x720 PDF page per slide, even mid-presentation (20 pages); ?all; N notes; B black; click on the left third to go back; swipe; window.deck kept for the designer's nav.js
+- the demo (site/demo/), carried on from cl-1. Offline checked live at 16:19 UTC 17 Dec: 1 request on load, none after. Fallback screens in demo/screens/.
+- home image from vault nrbm73f2 (c750ffb)
+- handed to the designer at 12:58 UTC 17 Dec: cell/, team.json, the observatory embed, media, Higgsfield
 
-**Higgsfield:**
-- Dinis's yes: event 2e209310-4c74-4610-b7be-81efac79871b, 12:46:17 UTC
-- the run: 16 images, 12.00 credits, charged 12:46:55 to 12:47:05 UTC; balance 4,046.52 after
-- reported to higgsfield.b and b.maestro; prompts in site/slides/img/gen/README.md
+**Higgsfield, once:** Dinis's yes was event 2e209310 at 12:46:17 UTC 17 Dec. 16 images, 12.00 credits, reported to higgsfield.b and b.maestro.
 
-**Standing rules from the conductor (12:57Z):**
-- no new images or video in Git
-- the 14 JPEGs stay until b.maestro rules on R12, with no history rewrite
-- keep my name; a rename goes through infra
-- never touch Site__Factory
+**Open:** none. The licence round was never started; it was held for account B.
 
-**Waiting:**
-- R12 ruling (b.maestro)
-- an F-0044 lead (Dinis's remark on focus, passed on with b.maestro)
-
-**Cost:** one session, about 300k tokens of context; Higgsfield 12.00 credits, on Dinis's yes.
+**Cost:** one session, about 340k tokens of context; Higgsfield 12.00 credits.

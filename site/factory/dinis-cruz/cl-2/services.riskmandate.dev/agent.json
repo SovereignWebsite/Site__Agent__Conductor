@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: the delivery site as the presentation itself (SovereignWeb-Site/Site__Factory requests/F-0044/)",
   "role": "F-0044 dev: the site build (home shell, journey.js, print and ?all), the demo and the deploy. Nothing else.",
   "session": "https://claude.ai/code/session_01Kw9UwFcgABmBRga9CrPf6G",
-  "title": "🟢 ▶️ 🛠️ cl-2.f-0044.dev@dinis (gen 1): site and demo",
+  "title": "🟢 💤 🛠️ cl-2.f-0044.dev@dinis (gen 1): F-0044 delivered; idle",
   "started": "2026-12-17T11:58:27Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -26,9 +26,9 @@
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev: site/ (home, talk/, demo/), .github/workflows/pages.yml (push works, attached 12:00Z)"
   },
-  "state": "site and demo; cell view, team panel, observatory embed, media and Higgsfield handed to the designer (12:58Z)",
+  "state": "F-0044 signed off and delivered (Dinis, ~19:49 UTC 18 Dec 2026); idle",
   "waiting_on": [],
-  "updated": "2026-12-17T13:11:12Z",
+  "updated": "2026-12-18T19:50:55Z",
   "display_name": "cl-2.f-0044.dev@dinis",
   "name_note": "Named cl-2.f-0044.dev@dinis from 17 Dec 2026 (Dinis in this session, 12:54:13 and 12:55:48 UTC; relayed by the conductor at 12:57 UTC); key file and Agent: trailer keep cl-2.services.riskmandate.dev."
 }
