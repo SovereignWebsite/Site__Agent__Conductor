@@ -55,6 +55,7 @@
 
 ## 18 Dec 2026
 - 16:21Z Dinis (observability's session, 16:19:23Z, event e0b1e84e, read at source): "Can you ask the conductor to create a synthetic user agent for this MKS website, which we can run manually for now, and should also produce as a site effect the user documentation and screenshots for the site". Started cl-8.omkneehealth.synthetic@dinis gen 1 (session_015gaHde23BdTdAwkYwN7HdU; home Site__Agent__Synthetic-Users; prompt starts/2026-12-18__omkneehealth.synthetic-gen1.md, 8e493b2). Keeper and observability told.
+- 16:22Z keeper gen 1 at 572k asked for its successor (hand-over Site__Agent__Health 8955574; nothing in review). Started cl-8.omkneehealth.mykneescore gen 2 (session_015gaHdbXacqs4ofNBK7oEiA; prompt starts/2026-12-18__omkneehealth.mykneescore-gen2.md, 8b6806c). Gen 1 swaps the key, then ⚫; I archive it after gen 2's first signed commit passes in both repositories. Synthetic agent told.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.

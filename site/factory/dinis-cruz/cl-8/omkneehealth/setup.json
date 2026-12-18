@@ -176,6 +176,16 @@
       "home": "Site__Agent__Synthetic-Users site/factory/dinis-cruz/cl-8/omkneehealth.synthetic/",
       "workplace": "Site__Health__MyKneeScore (review branches only; keeper merges)",
       "start_prompt": "starts/2026-12-18__omkneehealth.synthetic-gen1.md (8e493b2)"
+    },
+    {
+      "agent": "cl-8.omkneehealth.mykneescore@dinis",
+      "gen": 2,
+      "session": "https://claude.ai/code/session_015gaHdbXacqs4ofNBK7oEiA",
+      "started": "2026-12-18T16:22Z",
+      "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/",
+      "workplace": "Site__Health__MyKneeScore",
+      "start_prompt": "starts/2026-12-18__omkneehealth.mykneescore-gen2.md (8b6806c)",
+      "predecessor": "gen 1 session_015gaHdbcUo9v78kEmMXFTHW (to archive after key swap)"
     }
   ],
   "credentials_used": [],
