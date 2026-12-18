@@ -12,3 +12,4 @@
 - ~16:25 UTC: re-signed heads #2 d24d6d4 and #3 8640c7d have the passed trees (passes stand); #4 at 3b0f956 PASS (three conditions met). All three ready to land in order.
 - ~20:47 UTC: #1 to #4 still open and unchanged. #4 drift: F-0041 README now lists 12 live (rec-11, rec-09 went live after the page), so "10 ... on 17 December" needs a fix or a time; flagged on #4 and to the conductor.
 - ~20:50 UTC: #4 at 4b5a38e PASS (count dated 15:30 UK). #2 d24d6d4, #3 8640c7d, #4 4b5a38e all pass; waiting on cl-1.sovereignweb.org to land.
+- 18 Dec ~08:51 UTC: three empty check-ins in a row (00:48, 04:49, 08:50 UTC): #1 to #4 still open and unchanged at the heads I passed, waiting on cl-1.sovereignweb.org. Check-ins stopped; still subscribed to #2 to #4, so a push, review or merge wakes me.
