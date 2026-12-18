@@ -1,5 +1,10 @@
 # cl-2.services.riskmandate.editor@dinis: now
 
+## 2026-12-18T19:51Z (gen 1): final
+- F-0044 signed off and delivered: Dinis, ~19:49 UTC 18 Dec, relayed by cl-2.f-0044.conductor: "This is great, can you wrap up this delivery". Recorded in workplace review/README.md (92cbe89).
+- Last check of the wrap-up 7a286d5: only sign-off marks removed. One leftover sent to the conductor: site/card.png still shows an AWAITING SIGN-OFF badge.
+- Final state: every part of the delivery passed; nothing mid-edit; idle (💤). Licence round never opened (held). Cost: about 535k tokens of context, no paid tools.
+
 ## 2026-12-17T16:23Z (gen 1)
 - Idle (💤) at ~533k, on cl-2.f-0044.conductor's word: the work is done, no gen 2 now. If changes come and I reach 600k, I tell it and it starts gen 2 from restart.md.
 

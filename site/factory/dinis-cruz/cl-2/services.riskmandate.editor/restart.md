@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in this session; everything below is material.
 
 ## Open now (keep this block current)
+- FINAL 2026-12-18T19:51Z: F-0044 signed off and delivered (Dinis ~19:49 UTC 18 Dec, relayed). Idle. Only open: card.png's AWAITING SIGN-OFF badge, with the conductor.
 - Workplace: story/ is cl-1's journalist's; our journey lives in journey/. review/ in SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev. Fact register: review/facts.md (cl-1's, still current).
 - Reviewed: site 48cf953 (S1 to S3 needed, with the dev); story, talk track, slide outline v0.4 (V4-1 needed, with the journalist).
 - Reviewed: outreach draft 4 (O4-1 to O4-3 needed, with outreach). Next: the designer's slides and any new copy for Dinis's brief (the site as the presentation, real ABP and LtO examples).
