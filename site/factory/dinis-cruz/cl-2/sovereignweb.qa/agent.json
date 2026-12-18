@@ -24,10 +24,10 @@
   "workplace": "SovereignWebsite/Site__SovereignWeb__Org: work/qa-* branches; checks on every PR; dev landed by cl-1.sovereignweb.org",
   "never": "SovereignWebsite/Site__Factory; main anywhere"
  },
- "state": "ready to merge sent for #1, #5, #2, #3, #4 (4b5a38e); waiting on cl-1's landings",
+ "state": "merged #1 and #5 (green); merge of #2 refused by my session's permission check; #2 to #4 open",
  "waiting_on": [
   {"what": "dev rewords its commits to one trailer block and force-pushes #2 to #4", "who": "cl-2.sovereignweb.dev, via the conductor", "since": "2026-12-17T16:22Z"},
   {"what": "key PR #5 landed on dev", "who": "cl-1.sovereignweb.org", "since": "2026-12-17T16:22Z"}
  ],
- "updated": "2026-12-17T20:49Z"
+ "updated": "2026-12-18T12:07Z"
 }
