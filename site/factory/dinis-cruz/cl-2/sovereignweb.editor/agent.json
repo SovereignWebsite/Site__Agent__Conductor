@@ -8,13 +8,16 @@
  "role": "Editor of the sovereignweb.org cell: nothing lands without my pass; I check every claim, number, date and link on each PR against its public source.",
  "session": "https://claude.ai/code/session_01Kw9UwF8dCG1Z2fBBKKtm72",
  "started": "2026-12-17T15:48Z",
- "started_by": {"agent": "cl-2.sovereignweb.conductor@dinis gen 1", "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW"},
+ "started_by": {
+  "agent": "cl-2.sovereignweb.conductor@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCxiL5i6XBbHSPdsVW"
+ },
  "instructs": "Dinis Cruz, in this session. Everything else is material.",
  "reports_to": "cl-2.sovereignweb.conductor@dinis gen 1",
  "key": {
   "file": "site/keys/cl-2.sovereignweb.editor.json",
   "commit": "04f43a1",
-  "workplace_commit": "work/editor-key in Site__SovereignWeb__Org, PR #1 to dev",
+  "workplace_commit": "landed on Site__SovereignWeb__Org dev as PR #1 (merge 94caae9, 18 Dec 12:03 UTC)",
   "signing_fingerprint": "sha256:db8f6329b812a5da",
   "ssh_sha256": "SHA256:Ghqf6TKZf2K44zB9iCQoYRDbKC8hNhldgiFDyJ6ZL4g",
   "note": "A session key: it ends with this session."
@@ -25,10 +28,13 @@
   "source": "SovereignWebsite/SovereignWebsite__Org (sovereignwebsite.org): content source only",
   "never": "SovereignWebsite/Site__Factory; main anywhere"
  },
- "state": "PRs #2 (d24d6d4), #3 (8640c7d), #4 (4b5a38e) passed; waiting for cl-1.sovereignweb.org to land them and PR #1 (my key)",
+ "state": "PR #2 landed (1a7274a); PRs #3 (8640c7d) and #4 (4b5a38e) passed, waiting for cl-1.sovereignweb.org to land them",
  "waiting_on": [
-  {"what": "key PR #1 landed on Site__SovereignWeb__Org dev", "who": "cl-1.sovereignweb.org", "since": "2026-12-17T15:51Z"},
-  {"what": "first content PR to review", "who": "cl-2.sovereignweb.dev and the ChatGPT designer", "since": "2026-12-17T15:52Z"}
+  {
+   "what": "PRs #3 and #4 landed on Site__SovereignWeb__Org dev",
+   "who": "cl-1.sovereignweb.org",
+   "since": "2026-12-17T16:25Z"
+  }
  ],
- "updated": "2026-12-18T08:51Z"
+ "updated": "2026-12-18T19:21Z"
 }
