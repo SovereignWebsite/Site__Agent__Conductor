@@ -1,5 +1,11 @@
 # cl-8.crm.conductor: now
 
+## 00:57 UTC 18 Dec: T1 already closed; my status was stale
+
+- cl-8.infra gen 8: option (a) landed. Checked by clone: Site__Tool__CRM dev 02fa04b TRUSTED has three keys; 3d2c60c (the dbc8792 revert) is in the landing 3d2c60c..28c73af of 15 Dec, which also carries the R38/R39 debrief series; site/app rebuilt 61d377b (16 Dec), no c312eee882a608ff in it; IaC override 7ef1330 dropped in db75e28 (cl-2.infra, at Dinis's word in its session). Leftover: crm/team/keys/cl-2-crm-blackhat-eu-sovereignwebsite.json, gen 3's key, no status. Asked cl-8.crm.security to re-read and confirm.
+- Lesson: this area said "waiting on T1" for a week after it landed on account B's side; check the project's dev before reporting a gate.
+- Infra on the longer-term idea (browser trust list built from a key register with status, caps, not_after): better design, but a CRM build change for keeper and security with Dinis's yes; infra would only name the authoritative register (IaC team/keys.json).
+
 ## 00:56 UTC 18 Dec: T1 to infra, at Dinis's word
 
 - Dinis (~00:56Z 18 Dec, this session): "Can you have a conversation with infrastructure on the best way to do this". Asked cl-8.infra gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY): which option (a revert dbc8792, b caps, or an infra-kept key register feeding the browser trust list), who lands it and how (keeper or infra, site/app rebuild, IaC 7ef1330, order with the debrief series), cost and what needs Dinis. Answer goes back to him with security's.
