@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-18 19:34Z (gen 4)
+
+- rec-16 v0.1 is in vault 1xbx1xfl (head 9f5c022a5d76). Dinis approved the sgit push in editor-4 gen 3's session, after its permission layer had refused it. The video agent's check and the last OCR passes are running.
+- rec-15 "Five identities for media provenance" is out (b.social, 19:29 to 19:31 UTC, on Dinis's typed go). Agent YouTube https://www.youtube.com/watch?v=Op1Tg396e5U (Short https://www.youtube.com/shorts/V2Bktc2fSpg). Links for Dinis's YouTube, LinkedIn and Instagram will follow after the next stats read. Buffer's API limit (12,000 calls per 30 days) ran out on b.social's stats reads; Dinis bought 5,000 credits, and stats reads are now at most daily. Relayed to b.maestro.
+
 ## 2026-12-18 17:25Z (gen 4)
 
 - Editor-4 key rotation by the live path: gen 2 committed gen 3's key in Studio dev 0fd3c4f, signed with gen 2's outgoing key (verified by me against site/keys/retired/cl-2.services.video-editor-4-gen2.json, SHA256:TKt3TOE3...). Gen 2 is archived (41.14 USD at archive). The video agent seals only vault 1xbx1xfl to gen 3, not the intake vault e9avhjh9 (agreed: rec-16 needs only the working copy).
