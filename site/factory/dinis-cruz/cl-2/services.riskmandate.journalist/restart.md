@@ -3,11 +3,9 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- Final v1.0 (Dinis kept all defaults, ~16:18 UTC): decisions D1 to D9. In the workplace journey/ (6500d92). Then idle (conductor, 16:20Z: stay up, do not recycle); hold the words for any change before the talk.
-- v0.11 carries slide 14's on-the-day line for the 13:00Z ledger change. When the mirror re-syncs, a clean version can drop the fallback.
-- v0.8 of the journey (18 slides) is editor-passed and in the workplace journey/ (d5a711f; README 08c8510); story/ is cl-1's journalist's, never ours. Next: v0.9 on Dinis's answers to questions 1 to 9 (sent by the conductor). Earlier: the journey brief (Dinis, 17 Dec ~11:55 UTC, relayed: education, presentation, slide deck to start, stop and export to PDF; real examples of how we use ABPs and the LtO here; nice visuals of both).
-- Drafts in drafts/ here until account B can push to the workplace (infra, asked by b.maestro); then journey/ (never story/, which is cl-1's) in SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice.
-- Licence round on account B: the conductor names the issuer.
+- F-0044 delivered and signed off (Dinis, ~19:49 UTC 18 Dec, relayed by cl-2.f-0044.conductor). Nothing open. Idle.
+- Final: the journey v1.0, workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice journey/ (6500d92); drafts v0.5 to v1.0 in drafts/ here.
+- Not done, and no longer needed for this delivery: my licence round (held under Dinis's stop on licence rounds); the workplace attach (the editor carried every file in).
 
 ## After every compaction
 1. `date -u`; `git pull` on dev.
@@ -25,4 +23,4 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 3. A generation never replaces its own key in place. If the outgoing session has gone, cl-2.services.conductor@dinis arranges the swap.
 
 ## Hand-over
-(none yet)
+F-0044 is delivered; a successor has nothing to pick up unless Dinis reopens the talk. Then: start from v1.0, write v1.1 with its changes listed at the end, send it to the editor, tell the designer the slide numbers, report to the F-0044 conductor. Lessons: take every time from date -u at the moment of writing; check counts against the source file, not a generated copy; a mirror may lag its source, so read both on the day.

@@ -7,7 +7,7 @@
   "project": "F-0044 RiskMandate in practice: the education journey, demo and slide deck",
   "role": "F-0044 journalist: the story and talk track for the journey, slide by slide, with real examples of our own ABPs and Licences to Operate; every fact sourced; each draft to the editor.",
   "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",
-  "title": "🟢 💤 📰 cl-2.f-0044.journalist@dinis (gen 1): final v1.0 done; idle, holding the words",
+  "title": "🟢 💤 📰 cl-2.f-0044.journalist@dinis (gen 1): F-0044 delivered; idle",
   "started": "2026-12-17T11:58:10Z",
   "parent": {
     "agent": "cl-2.services.conductor@dinis (gen 4)",
@@ -26,20 +26,9 @@
     "cell": "F-0044 cell; its Site__Factory record is for the infra agent only (Dinis, ~12:51 UTC 17 Dec in b.maestro gen 14's session, relayed by the conductor): never read, cloned or attached; ask the conductor",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, journey/ (story/ is cl-1's); carried in by the editor"
   },
-  "state": "final v1.0 in the workplace journey/ (6500d92); idle, holding the words",
-  "waiting_on": [
-    {
-      "what": "the workplace attach (meanwhile the editor copies my drafts into story/)",
-      "who": "Dinis, raised by the conductor",
-      "since": "2026-12-17T12:03:59Z"
-    },
-    {
-      "what": "licence round, held under Dinis's stop on licence rounds (b.maestro to say if it covers F-0044)",
-      "who": "cl-2.licence-to-operate gen 16",
-      "since": "2026-12-17T12:03:21Z"
-    }
-  ],
-  "updated": "2026-12-17T16:21:47Z",
+  "state": "F-0044 delivered (Dinis, ~19:49 UTC 18 Dec); final journey v1.0 in the workplace journey/ (6500d92); idle",
+  "waiting_on": [],
+  "updated": "2026-12-18T19:50:44Z",
   "display_name": "cl-2.f-0044.journalist@dinis",
   "display_name_basis": "Dinis, 12:54 to 12:56 UTC 17 Dec in the dev's session, via b.maestro and the conductor; key file, folder and Agent: trailer unchanged"
 }

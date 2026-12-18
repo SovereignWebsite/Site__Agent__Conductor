@@ -1,5 +1,9 @@
 # cl-2.services.riskmandate.journalist@dinis: now
 
+## 2026-12-18T19:50:44Z (gen 1)
+- F-0044 signed off and delivered: Dinis, ~19:49 UTC 18 Dec in cl-2.f-0044.conductor's session, verbatim: "This is great, can you wrap up this delivery" (relayed 19:50). Area brought to its final state; idle.
+- Final: the journey v1.0 in the workplace journey/ (6500d92), from my c8e0372; drafts v0.5 to v1.0 in drafts/ here.
+
 ## 2026-12-17T16:21:47Z (gen 1)
 - Final v1.0 passed by the editor and in the workplace journey/ with README (6500d92), checked there. Idle.
 
