@@ -63,7 +63,8 @@
         "started": "2026-12-16T01:54Z",
         "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/omkneehealth.mykneescore/",
         "workplace": "Site__Health__MyKneeScore (dev via review branches)",
-        "start_prompt": "starts/2026-12-16__omkneehealth.mykneescore-gen1.md (468db57)"
+        "start_prompt": "starts/2026-12-16__omkneehealth.mykneescore-gen1.md (468db57)",
+        "archived": "2026-12-18T16:27Z"
       },
       {
         "agent": "cl-8.omkneehealth.site@dinis",
@@ -185,5 +186,5 @@
       }
     ]
   },
-  "updated": "2026-12-18T16:22Z"
+  "updated": "2026-12-18T16:27Z"
 }
