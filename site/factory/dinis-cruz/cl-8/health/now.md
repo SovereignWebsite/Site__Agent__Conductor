@@ -117,6 +117,7 @@
 
 ## 18 Dec 2026
 - 00:06Z cl-8.maestro asked (Dinis in its session ~00:0xZ, quoted) for a dedicated Drive storage experiments agent in this cell. Start prompt starts/2026-12-18__health.drive-lab-gen1.md (bdf9604); started cl-8.health.drive-lab gen 1, session_015gaHdcVbLRdW9RUdVb9hyz (home Site__Agent__Health; browser test harness, JSON results to a vault append lane; synthetic data in a live Drive Dinis connects; sets up, reads, then waits for Dinis; builds nothing before). Template session-cache resume still asked of Dinis.
+- 00:15Z Dinis asked me to read his newsroom health articles. Read (newsroom.sgit.ai, 15 to 17 Dec): storage-speed brief (7 designs, D2 tuned Sheet first), standard scores brief (pain 0 to 10, RAND-36, Oswestry/Bournemouth licence-gated; split kind from severity on the body map), knowledge graph of three back standards, four environments for My Knee Score, what My Knee Score can see (drive.appdata + drive.file), fork My Knee Score, My Knee Score next steps, Digital Me in 3D (declared gaps: data key in clear, sharing link unencrypted, agent access with no expiry). Relevance and proposals put to Dinis.
 
 ## Open
 1. (done) ChatGPT PR closes.
