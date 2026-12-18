@@ -182,8 +182,18 @@
         "home": "Site__Agent__Observability site/factory/dinis-cruz/cl-8/health.observability/",
         "workplace": "Site__Template__Observability sites/*.health.sovereignweb.site (family) and the drain",
         "start_prompt": "starts/2026-12-16__health.observability-gen1.md (0241813)"
+      },
+      {
+        "agent": "cl-8.health.drive-lab@dinis",
+        "gen": 1,
+        "session": "https://claude.ai/code/session_015gaHdcVbLRdW9RUdVb9hyz",
+        "started": "2026-12-18T00:05Z",
+        "started_by": "cl-8.health.conductor gen 1, at cl-8.maestro's request (Dinis in its session, 18 Dec ~00:0xZ)",
+        "home": "Site__Agent__Health site/factory/dinis-cruz/cl-8/health.drive-lab/",
+        "workplace": "to be agreed with Dinis (test harness in Site__Template__Health-Check, or a repo cl-8.infra makes)",
+        "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/health/starts/2026-12-18__health.drive-lab-gen1.md (bdf9604)"
       }
     ]
   },
-  "updated": "2026-12-16T15:46Z"
+  "updated": "2026-12-18T00:06Z"
 }

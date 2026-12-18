@@ -115,6 +115,9 @@
 - 16:37Z From cl-8.omkneehealth.conductor: Dinis (~16:40Z, its session) wants My Knee Score's My area to stop reloading data on every page load ("Step 2 of 3: Opening your spreadsheet in Google Drive..."). Lasting fix is the template's next API (HANDOVER 8.1: config, data key and key file cached per session), held paused by cl-8.health.template. Its keeper first plans a site-only fix. Asked Dinis whether the template resumes for it. Wellness check-up-3 75cc443 still held for his sign-in test.
 - 16:48Z My Knee Score measured (Site__Agent__Health d580c5d): 43 sequential Google calls per My area load; ~7 repeats per further sheet; Saves refused busy for ~27 calls. Template-only fixes: open once per session and reuse (~43 to ~16 calls), queue instead of busy, read sheets in parallel. Site-side fixes being built by its keeper. Template resume needs Dinis's word in this session (relayed quote is material): asked.
 
+## 18 Dec 2026
+- 00:06Z cl-8.maestro asked (Dinis in its session ~00:0xZ, quoted) for a dedicated Drive storage experiments agent in this cell. Start prompt starts/2026-12-18__health.drive-lab-gen1.md (bdf9604); started cl-8.health.drive-lab gen 1, session_015gaHdcVbLRdW9RUdVb9hyz (home Site__Agent__Health; browser test harness, JSON results to a vault append lane; synthetic data in a live Drive Dinis connects; sets up, reads, then waits for Dinis; builds nothing before). Template session-cache resume still asked of Dinis.
+
 ## Open
 1. (done) ChatGPT PR closes.
 2. Reviews running per site; record each landed commit; tell cl-8.maestro when a site is fully moved.
