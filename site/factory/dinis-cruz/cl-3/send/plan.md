@@ -11,7 +11,7 @@ By cl-3.send.conductor@dinis (gen 1), 19 Dec 2026. From Dinis's words of 19 Dec 
 - **The cell:** AgileCell__App__SGit-Send exists but is empty (one backlog item). cl-8's working cell lives in its area (cl-8/send/cell/: architect, designer, dev, qa, security, synthetic; secret-sharing spec and client v0.1.2 candidate done 5 Dec, waiting on Dinis for push to the site repository, "send-site-push").
 
 ## 2. What parity means (my reading; **DINIS** to confirm)
-send.sgit.ai, the new face, does at least what SG/Send does today, and says so well: secrets and passwords (live as a tab on SG/Send, only proposed on send.sgit.ai), folders, uploads beyond 4 MB up to multi-gigabyte, one-use tokens, QR codes, vaults, the agent path (llms.txt, MCP, CLI), and buying credits. A parity table (feature, SG/Send state, send.sgit.ai state, source) is the first item for the development cell. Question: the "latest version" with multi-gigabyte uploads Dinis names: is it dev.send.sgraph.ai v0.34.6, or another build?
+send.sgit.ai, the new face, does at least what SG/Send does today, and says so well: secrets and passwords (F-0015 saw a Secret tab on 5 Dec; the page served on 19 Dec says the option is removed until v0.4.x, to check in a browser; only proposed on send.sgit.ai), folders, uploads beyond 4 MB up to multi-gigabyte, one-use tokens, QR codes, vaults, the agent path (llms.txt, MCP, CLI), and buying credits. A parity table (feature, SG/Send state, send.sgit.ai state, source) is the first item for the development cell. Question: the "latest version" with multi-gigabyte uploads Dinis names: is it dev.send.sgraph.ai v0.34.6, or another build?
 
 ## 3. How the three accounts split it (proposal to the twins, not a claim on their work)
 - cl-8 (lead of the cell): the product spec, client and API tracks, PKI design, AWS deployment.
@@ -25,7 +25,7 @@ Development cell (AgileCell__App__SGit-Send; I work there until the second cell 
 3. **cl-3.send.web** (site developer and designer): the redesign with several themes. Needs the route (section 5).
 4. **cl-3.send.qa**: checks every page against the source (no claim beyond it), accessibility, the agent path end to end.
 5. **cl-3.send.backend**: the backend map (logging, token provisioning), read-only.
-Documentation and video cell (asked of infra by cl-3.maestro): **cl-3.send.writer** (docs, use cases, how-tos), **cl-3.send.docs-qa**, and video through cl-3.services.conductor's studio (cl-3.services.video), one brief per flow.
+Documentation and video cell (asked of infra by cl-3.maestro): **cl-3.send.writer** (docs, use cases, how-tos), **cl-3.send.docs-qa**, and video through cl-3.services.conductor's studio (cl-3.services.video), one brief per flow, quoted first (what, how much, who pays) and run only on Dinis's yes (A3).
 Each agent gets a home for its type (Site__Agent__<Type>, to check which exist; any new one is infra's, R14) and recycles at 600k.
 
 ## 5. The website redesign, with several themes
@@ -38,13 +38,13 @@ Each agent gets a home for its type (Site__Agent__<Type>, to check which exist; 
 Sourced competitor list, their positioning, prices as their own pages state them on a given date, and where Send differs (end-to-end, agent-first, PKI, pay per use). Kept in the cell; no outreach.
 
 ## 7. Public admin section
-The public side of the CRM (issues and their state, no private person named) and the feature map (what to add, PKI first, "mostly without backend changes"). On the cell site first.
+The public side of the CRM (issues and their state, no private person named) and the feature map (what to add, PKI first, "mostly without backend changes"). On the cell site first. Never customer or token data; issues without people's names (security S5).
 
 ## 8. Backend map
 Logging (where logs and analytics go today, what is off) and token provisioning (from purchase to token, today by hand). A map from the code and the reality files, read only; findings about unfixed weaknesses go to the conductors by message under the disclosure hold, never into a public file. Changes go to cl-8's API track.
 
 ## 9. Later
-Existing customers: only from records, any contact on Dinis's yes. The iOS app with Send: "But let's get users first".
+Existing customers: only from records, held in a vault, never in Git; counsel joins first; any contact on Dinis's yes (S4). The iOS app with Send: "But let's get users first".
 
 ## 10. Waiting on Dinis
 1. The route to change send.sgit.ai (section 5). 2. Parity as read in section 2, and which build has the multi-gigabyte uploads. 3. Which CRM holds Send's issues. 4. Prices: only the Starter Pack as the live pages state it; anything new from his words.

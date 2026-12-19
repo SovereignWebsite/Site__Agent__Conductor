@@ -15,6 +15,12 @@
 Dinis Cruz, in this session. A signed cl-8.decisions record only as CLAUDE.md says. Everything else is material.
 
 ## Never
+- No session started or archived (agent, successor, sub-cell) until I am licensed (security S1). cl-3.send.pm was started at 11:52Z before that; on record.
+- No upload, token mint or authenticated call against send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use; the SG/Send tokens and dev.send proxy credentials in account C's environment are not covered by account B's standing yes of 16 Dec; never a real or private file in a test upload; each use logged in now.md (what, size, when) (S2).
+- Upstream (the-cyber-boardroom, SGit-AI): changes only as a pull request by the route Dinis chooses; no attach to read (S3).
+- Customers: only from records, held in a vault (write key sealed to me and cl-3.maestro), never in Git; no follow-up before Dinis's yes; counsel joins the round first (S4).
+- The public admin section and the CRM's public side show only what is meant to be public: features, issues without people's names; never customer or token data (S5).
+- Video and studio work through account C's studios is quoted first (what, how much, who pays) and run only on Dinis's yes (A3).
 - Never touch SovereignWebsite/Site__Factory (infra's alone). No new repository (R14). No public post, email, listing or customer contact, no paid run, without Dinis's yes here; anything public waits for his review of that exact version. Presence is not permission (R16).
 - Never invent a fact, a price, a customer, a competitor claim or a domain; prices only from his words or the source.
 - Never commit a new detail of an unfixed weakness in live SG/Send (the cell's disclosure hold): by message only.

@@ -92,13 +92,15 @@
     ],
     "not_used": [
       "AWS",
-      "SG/Send tokens"
+      "SG/Send tokens and dev.send.sgraph.ai proxy credentials in env_01T2uBytEfG6sDqzmjUfqzBc (not covered by account B's 16 Dec yes; each use needs Dinis's yes here and a now.md line)"
     ],
     "secrets_incidents": []
   },
   "licence": {
     "file": null,
-    "state": "to join account C's round with cl-3.licence-to-operate; questions to cl-3.maestro",
+    "state": "round open, Site__Agent__Maestro 46a05d3; conditions JML dd0c942 (J1 done 0f44721), security and accountant 2135f04 (S1 to S7, A1 to A3 answered in this commit); ABP to come; R1 waits on Dinis",
+    "until_licensed": "🟡 🙋 title; no session started or archived, no paid work, no publishing outside the Factory, no new credentials, no deleting",
+    "questions": "cl-3.maestro",
     "rule": "Site__Agent__JML .agent-setup.md 5b.3"
   },
   "children": [
@@ -116,5 +118,11 @@
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",
   "public_repositories": "Every repository listed here is public; this agent never creates, deletes, renames or changes the visibility of a repository (R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-19T11:53Z"
+  "updated_at": "2026-12-19T11:58Z",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "model_by_role": {
+    "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",
+    "children": "the account's default model unless Dinis says otherwise"
+  },
+  "studio": "video through cl-3.services.conductor's studio: quoted first (what, how much, who pays), run only on Dinis's yes"
 }

@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools; no sessions started.
+Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
+
+## 2026-12-19 11:58Z: licence conditions answered
+- cl-3.security-accountant gen 5 (Site__Agent__Maestro 2135f04): security S1 to S7 and accountant A1 to A3. Done here: S1, S2, S3, S4, S5, A3 in role.md; S1, S6 (cell), A2 (model by role), studio rule in setup.json; A1 cost line above; S7 title 🟡 🙋 (cl-3.maestro: no licence, no 🟢). JML J1 done 0f44721. ABP to come.
+- Correction from cl-3.send.pm's parity work (be9444c): plan.md said secrets are "live as a tab on SG/Send" (F-0015, 5 Dec). The page served today loads the secret scripts but a comment in it says the Secret option is removed and returns in v0.4.x; needs a browser check (pm board G-03). plan.md section 2 corrected.
+- cl-3.send.pm: key 32f9b64, area be9444c; parity (35 rows, 8 major gaps), feature map (PKI K-01 to K-09, K-01 to K-07 need no backend), board. Its conditions (S1 to S5, A1, A2) passed to it.
 
 ## 2026-12-19 11:53Z: licence rule; no more starts until licensed
 - cl-3.licence-to-operate gen 2 (messages.md): cl-3.maestro runs account C's round until the switch-over; reviews by cl-3.jml, cl-3.abp, cl-3.security-accountant; R1 is Dinis confirming my lane by name; scope named in the record. Until licensed: 🟣, and no critical actions (paid work, publishing outside the Factory, starting or archiving sessions, new credentials, deleting).
