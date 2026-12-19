@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **19:18 UTC, 19 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
+
 - **18:18 UTC, 19 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer. Seven-day usage warning confirmed in this session's get_session at 17:40 UTC (allowed_warning, resets 21 Dec 05:00 UTC); d14 (three-hourly wakes) put to Dinis again.
 
 - **17:18 UTC, 19 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
