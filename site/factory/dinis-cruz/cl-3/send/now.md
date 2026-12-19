@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools; no sessions started.
 
+## 2026-12-19 11:53Z: cl-3.send.pm started
+- cl-3.maestro gen 13 answered (11:58Z by its clock; messages.md): homes exist (pm Site__Agent__Programme-Manager, research Site__Agent__Researcher, web Site__Agent__Design or Sites, dev Site__Agent__Dev, qa and docs-qa Site__Agent__QA, writer Site__Agent__Copywriter, video via cl-3.services.conductor); my three questions are mine to put to Dinis here; split stands as a proposal; check.sh owners to be told, not fixed by me; licence round directly.
+- Joined the licence round: message to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz).
+- Started cl-3.send.pm gen 1: session_01Kw9UwCoxjHfQD1DGDYoz5C, home Site__Agent__Programme-Manager dev, start prompt 9297893. First work: parity table, feature map (PKI first), board.
+- The split goes in no twin's area: CLAUDE.md lets me commit only in mine. It is in plan.md section 3; asked cl-3.maestro to carry it and the check.sh failures to cl-8.maestro and cl-1.maestro by its outbox (twins and cl-8 are not reachable by message from here).
+- Next: cl-3.send.research (Site__Agent__Researcher) once pm reports set up.
+
 ## 2026-12-19 11:50Z: set up, plan written
 - Started by cl-3.maestro gen 13 on Dinis's words of 19 Dec (event 58dac1bb, 11:44:17Z; brief Site__Agent__Maestro account-c/briefs/2026-12-19__send-take-to-market.md, read in full). Start prompt kept verbatim in start-prompts/. Title 🟣 ▶️ 🧭.
 - Key published 40a4e85 (cl-3.send.conductor-1, signing sha256:9eb876f07277decd), that file only.

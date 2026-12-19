@@ -8,7 +8,7 @@ Gen 1, 19 Dec 2026 11:50Z.
 - Done: key 40a4e85; area and plan.md.
 - Open with Dinis: the route to change send.sgit.ai; parity as read; which build has multi-gigabyte uploads; which CRM holds Send's issues.
 - Waiting on others: second cell (infra via cl-3.maestro); licence round (cl-3.licence-to-operate).
-- Children: none started. Next: cl-3.send.pm, then cl-3.send.research.
+- Children: cl-3.send.pm gen 1 (session_01Kw9UwCoxjHfQD1DGDYoz5C, started 11:53Z). Next: cl-3.send.research.
 
 ## A new generation (only for a broken session or on Dinis's word)
 Started by cl-3.maestro. Read CLAUDE.md, START.md, this area (agent.json, now.md, role.md, setup.json, plan.md). Make a key with `bash tools/setup-signing.sh cl-3.send.conductor@dinis <session-url>`; the outgoing generation publishes it in place and keeps its own under site/keys/retired/. Clone (depth 1, dev) the repositories in setup.json and continue the open items.

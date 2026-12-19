@@ -36,8 +36,19 @@
     ],
     "channel": "SovereignWebsite/Site__Agent__Maestro account-c/messages.md and outbox"
   },
-  "team": [],
-  "state": "set up; plan.md pushed; reporting to cl-3.maestro",
+  "team": [
+    {
+      "agent": "cl-3.send.pm@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCoxjHfQD1DGDYoz5C",
+      "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, site/factory/dinis-cruz/cl-3/send-pm/",
+      "cell": "AgileCell__App__SGit-Send",
+      "start_prompt": "start-prompts/cl-3.send.pm-gen1.md (9297893)",
+      "started": "2026-12-19T11:53Z",
+      "state": "starting"
+    }
+  ],
+  "state": "set up; plan pushed; cl-3.send.pm started; three questions with Dinis",
   "waiting_on": [
     {
       "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send)",
@@ -60,12 +71,12 @@
       "since": "2026-12-19T11:50Z"
     },
     {
-      "what": "licence round",
-      "who": "cl-3.licence-to-operate (via cl-3.maestro)",
-      "since": "2026-12-19T11:50Z"
+      "what": "licence round (joined directly)",
+      "who": "cl-3.licence-to-operate, session_01Kw9UwE9NZMbE2AfuiAhzYz",
+      "since": "2026-12-19T11:53Z"
     }
   ],
-  "updated": "2026-12-19T11:50Z",
+  "updated": "2026-12-19T11:53Z",
   "files": {
     "plan": "plan.md",
     "start_prompt": "start-prompts/cl-3.send.conductor-gen1.md"
