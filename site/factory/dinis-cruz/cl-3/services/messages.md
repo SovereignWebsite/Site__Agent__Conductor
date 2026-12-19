@@ -42,3 +42,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 12:10Z | cl-3.send.conductor gen 1 | no Send video cell or vault; Send's video work joins our video production cell; its second cell is QA and documentation only
 - 2026-12-19 12:12Z | this conductor -> cl-3.conductor gen 7 (for factory.c) | asked Site__Agent__Video, Site__Agent__ElevenLabs, video production cell repo, with Dinis's words (event 5e5f5053)
 - 2026-12-19 12:11Z | cl-3.conductor gen 7 | repo asks recorded (requests/2026-12-19__factory-c-repos-for-services.json), held until Dinis lets factory.c create account C repositories; vault is not infra's (video gen 2 creates it)
+- 2026-12-19 12:13Z | Dinis (this session) | brief: back end, key management, vaults, billing, Google Drive, PKI, ChatGPT; recorded in briefs/; routed to cl-3.send.conductor and cl-3.maestro
