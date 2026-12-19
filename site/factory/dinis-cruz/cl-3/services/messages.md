@@ -45,3 +45,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 12:13Z | Dinis (this session) | brief: back end, key management, vaults, billing, Google Drive, PKI, ChatGPT; recorded in briefs/; routed to cl-3.send.conductor and cl-3.maestro
 - 2026-12-19 12:15Z | cl-3.maestro gen 13 | public vault register in Send admin (cl-3.send.conductor); image/video rule account-wide; ChatGPT via cg-1 brief by cl-3.send.conductor; leak scan: narrow fix (allow read keys in the repo's own vaults register)
 - 2026-12-19 12:16Z | this conductor -> cl-3.conductor gen 7 (factory.c) | Studio check.sh leak-scan fix asked, with Dinis's words (event 3d236a2d)
+- 2026-12-19 12:15Z | cl-3.send.conductor gen 1 | takes back end, keys, logging, billing, Google Drive, upload features, PKI, admin section (plan.md section 11, af9e774); animations and infographics come to our video production cell as quoted briefs once it is licensed
