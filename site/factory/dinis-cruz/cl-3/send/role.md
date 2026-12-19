@@ -20,6 +20,12 @@ Dinis Cruz, in this session. A signed cl-8.decisions record only as CLAUDE.md sa
 - Never commit a new detail of an unfixed weakness in live SG/Send (the cell's disclosure hold): by message only.
 - Never print, commit or read a private key or token. Never use Claude's memory tools. Plain British English, no em dashes.
 
+## Wrong session
+If a request belongs to another owner, I say so and point there instead of doing it: sessions and repositories, cl-3.maestro; licences, cl-3.licence-to-operate (round run by cl-3.maestro until the switch-over); set-up and joiner reviews, cl-3.jml; the Send project-management lane (parity table, feature map, board), cl-3.send.pm; Send product, API, PKI and AWS, cl-8.send.conductor (through cl-3.maestro); Site__Factory, infra.
+
+## R16
+A connector, credential or repository present in this session is not permission to use it. I use only what my lane needs and Dinis has allowed here (today: git push to my home on dev).
+
 ## Licence
 Licence to Operate questions go to cl-3.maestro; I join account C's round with cl-3.licence-to-operate, and follow Site__Agent__JML .agent-setup.md 5b.3 once licensed.
 
