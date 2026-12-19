@@ -11,7 +11,8 @@
     "12:09:07 UTC 19 Dec, cl-3.services.conductor's session, event 5e5f5053-5099-8dfe-a3fa-a947207f1586: \"every agent here needs to have 3 repos ... a repo for the cell that you're part of ... create a vault ... the video production vault ... we don't have a side agent video. If not, then that's created.\"",
     "00:23 UTC 11 Dec, same session: \"yes, we need the site agents 11 Labs and the services cell. Correct.\""
   ],
-  "held_on": "Dinis saying in a session that factory.c may create repositories for account C (R14 names b.factory); cl-3.maestro gen 13 is putting it to him. The vault is not in the ask list: who makes it and where its keys live is still open.",
+  "held_on": "Dinis saying in a session that factory.c may create repositories for account C (R14 names b.factory); cl-3.maestro gen 13 is putting it to him.",
   "state": "held",
-  "recorded": "2026-12-19T12:13Z"
+  "recorded": "2026-12-19T12:13Z",
+  "vault": "not factory.c's: cl-3.services.video gen 2 creates the sgit vault cl-3-video-production itself, on Dinis's yes and token in its own session; write key sealed to cl-3.services.conductor and cl-3.maestro (cl-3.services.conductor, 12:11 UTC 19 Dec)"
 }
