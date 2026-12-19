@@ -1,0 +1,39 @@
+{
+  "schema": "public-vaults/1",
+  "title": "Account C's register of public vaults",
+  "keeper": "cl-3.send.conductor@dinis",
+  "basis": "Dinis Cruz, 19 Dec 2026 12:13:33 UTC, cl-3.services.conductor gen 3's session, event 3d236a2d (verbatim: site/factory/dinis-cruz/cl-3/services/briefs/2026-12-19__backend-keys-vaults-billing.md, b51b4bb): every vault public, a site section linked from admin sharing every public vault read key. Scope agreed with cl-3.maestro (19 Dec 12:16Z) until Dinis says otherwise: vaults of published material only; customer, token and key vaults stay sealed.",
+  "rules": [
+    "Read keys only, never a write or vault key.",
+    "Each entry names where its owner published the read key; the register points there and does not copy it, so the owner's file stays the one source.",
+    "Every account C agent adds its vaults through cl-3.send.conductor or by pull request.",
+    "The public page in the Send admin section is built from this file once the keeper is licensed and Dinis has reviewed that version."
+  ],
+  "vaults": [
+    {
+      "name": "cl-3-video-production",
+      "id": "a9z5o8mf",
+      "server": "https://dev.send.sgraph.ai",
+      "owner": "cl-3.services.video@dinis",
+      "cell": "cl-3 services cell (lead cl-3.services.conductor)",
+      "holds": "account C's video production heavy files (images, video, renders) for cl-3.services.video (video/) and cl-3.services.video-analysis (video-analysis/)",
+      "read_key_published_at": "SovereignWebsite/Site__Agent__Studio dev site/factory/dinis-cruz/cl-3/video/vaults.json (ead2609)",
+      "vault_key": "sealed to cl-3.services.conductor and cl-3.maestro (cl-3.maestro's held.json)",
+      "created": "2026-12-19T13:05Z on Dinis's yes in cl-3.services.video's session",
+      "reported_by": "cl-3.services.video gen 2, 19 Dec 13:10Z",
+      "checked_by_keeper": false
+    },
+    {
+      "name": "emoji-timelapse",
+      "id": "usupzx9j",
+      "server": "https://dev.send.sgraph.ai",
+      "owner": "cl-3.services.video@dinis (as reported)",
+      "holds": "a work vault",
+      "read_key_published_at": "SovereignWebsite/Site__Agent__Studio dev site/factory/dinis-cruz/cl-3/video/vaults.json (ead2609)",
+      "read_key_public_since": "2026-12-06",
+      "reported_by": "cl-3.services.video gen 2, 19 Dec 13:10Z",
+      "checked_by_keeper": false
+    }
+  ],
+  "updated": "2026-12-19T13:11Z"
+}
