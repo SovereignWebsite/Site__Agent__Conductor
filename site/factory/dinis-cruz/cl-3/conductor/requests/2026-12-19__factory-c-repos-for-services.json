@@ -17,5 +17,12 @@
   "state": "released to factory.c gen 1 at ~13:08 UTC 19 Dec",
   "recorded": "2026-12-19T12:13Z",
   "vault": "not factory.c's: cl-3.services.video gen 2 creates the sgit vault cl-3-video-production itself, on Dinis's yes and token in its own session; write key sealed to cl-3.services.conductor and cl-3.maestro (cl-3.services.conductor, 12:11 UTC 19 Dec)",
-  "released_on": "Dinis 13:05:34 UTC 19 Dec in cl-3.services.conductor's session, event 49e658c8-3971-88d8-b102-041ef5dbe250, verbatim \"yes, factory.c can create repositories for account C\"; checked at source with get_event by cl-3.conductor gen 7, as was event 3d236a2d (12:13:33 UTC)"
+  "released_on": "Dinis 13:05:34 UTC 19 Dec in cl-3.services.conductor's session, event 49e658c8-3971-88d8-b102-041ef5dbe250, verbatim \"yes, factory.c can create repositories for account C\"; checked at source with get_event by cl-3.conductor gen 7, as was event 3d236a2d (12:13:33 UTC)",
+  "status_from_factory_c": {
+    "at": "2026-12-19T13:20Z",
+    "1_and_3": "requests ready on IaC work/factory.c-account-c-services (09ebe87), checks pass: Site__Agent__Video and AgileCell__Video__Services (keeper cl-3.services.conductor, maintainer cl-3.conductor); its push to dev was held by its permission check; lands when Dinis says 'merge account C services' in factory.c's session or merges the branch. The pipeline makes repositories public (no private option); factory.c asks Dinis which he wants.",
+    "2": "Site__Agent__ElevenLabs already exists (request of 7 Dec, HEAD 47aa7f4)",
+    "4": "Studio check.sh not done: factory.c has no Studio access; asks Dinis before attaching it with push",
+    "hooks": "added to each new home once it exists"
+  }
 }
