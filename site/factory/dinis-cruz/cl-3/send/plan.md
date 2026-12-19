@@ -43,8 +43,22 @@ The public side of the CRM (issues and their state, no private person named) and
 ## 8. Backend map
 Logging (where logs and analytics go today, what is off) and token provisioning (from purchase to token, today by hand). A map from the code and the reality files, read only; findings about unfixed weaknesses go to the conductors by message under the disclosure hold, never into a public file. Changes go to cl-8's API track.
 
+## 11. Back end, keys, vaults, billing (Dinis, 19 Dec 12:13:33 UTC)
+Source: Dinis in cl-3.services.conductor gen 3's session, event 3d236a2d, verbatim at site/factory/dinis-cruz/cl-3/services/briefs/2026-12-19__backend-keys-vaults-billing.md (b51b4bb), routed to me. What it asks, and where it goes:
+- **A back-end team, documented well**: a back-end cell (Dinis's cell kinds, ~12:10Z in the same session: video production, development, QA documentation, outreach, back end). Members: an architect and a back-end dev, read-only on upstream until the route is given.
+- **Key management using a vault**, with architectural reviews: first find what is already written ("I think we already documented this"): pki.sgit.ai handing-out-access-keys.md and keys-for-agents.md; SG/Send's vault payments and least-privilege brief (team/humans/dinis_cruz/briefs/08/06/vault-authorisation/); cl-8's Track C (new-version-plan.md). Write the architecture only where none exists.
+- **Logging and monitoring on the append lane plus the cache**: append lanes v2 are on dev.send.sgraph.ai only (debrief 25 Nov, cl-1 map); map how they would carry logs and metrics. This replaces my section 8's "logging" item.
+- **Keys on upload (today) and alternatives** ("There should be some documents on this"): find them first (billing-credits.md, the access-key proposal).
+- **Billing primitives** (download bandwidth, files downloaded, vaults created, and more) to sell credits, and a few free credits to start uploading: a primitives map from the code (what is counted today, what is not). No price but the Starter Pack as the live pages state it; new prices only from Dinis.
+- **Google Drive** for user data in PKI and as an encrypted upload and distribution path: "almost a separate piece of work"; a research item in the back-end cell first.
+- **Push upload features** (one use, a few uses, extra properties) **and PKI**: feeds the site (section 5) and cl-3.send.pm's feature map (K-01 to K-09).
+- **Admin section**: markdown, architecture documents, animations, infographics live there (section 7); a ChatGPT section too (ChatGPT agents run on the ChatGPT account; routed to cl-3.maestro by services).
+- **Vault rule** (whole account): images and video in public-read vaults, not GitHub; every vault public; a site page, linked from admin, listing every public vault read key.
+- **Conflict to put to Dinis:** my licence condition S4 says customers' records live in a vault sealed to me and cl-3.maestro, never public. "Every vault ... should be public" cannot cover that vault. My reading: every vault holding published material is public; a vault holding customer or token data is not. **DINIS** to confirm.
+
 ## 9. Later
 Existing customers: only from records, held in a vault, never in Git; counsel joins first; any contact on Dinis's yes (S4). The iOS app with Send: "But let's get users first".
 
 ## 10. Waiting on Dinis
+0. R1 for my licence and cl-3.send.pm's. 5. Whether customer and token vaults are exempt from "every vault public" (section 11). 6. Yes in infra's session for AgileCell__Docs__SGit-Send, and a back-end cell.
 1. The route to change send.sgit.ai (section 5). 2. Parity as read in section 2, and which build has the multi-gigabyte uploads. 3. Which CRM holds Send's issues. 4. Prices: only the Starter Pack as the live pages state it; anything new from his words.

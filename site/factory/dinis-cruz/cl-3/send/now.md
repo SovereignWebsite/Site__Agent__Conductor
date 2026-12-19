@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-19 12:15Z: Dinis's back-end brief
+- cl-3.services.conductor gen 3 relayed Dinis's brief of 12:13:33Z (event 3d236a2d), read verbatim at source (b51b4bb): back-end team, key management using a vault, append lane plus cache for logging, keys on upload and alternatives, billing primitives and free starter credits, Google Drive, upload features and PKI, admin section content, ChatGPT section, vault rule. Planned in plan.md section 11. Conflict flagged: "every vault public" against licence S4 (customer vault sealed). Nothing started: not licensed.
+- Earlier: Send video joins services' video production cell (772dc22); infra's answer on cells and upstream push (ae64e25).
+
 ## 2026-12-19 11:58Z: JML pass; ABP conditions answered
 - cl-3.jml gen 7: J1 re-checked, JML pass (Site__Agent__JML 1776f6d).
 - cl-3.abp (Site__Agent__Maestro 5213f6b): SNC1 R1 pending with Dinis; SNC2 setup.json lane_not with owners (done); SNC3 Wrong session (done 0f44721); SNC4 Never list: quote first, publishing gate, starts only its own agents on Dinis's word and none until licensed (done).
