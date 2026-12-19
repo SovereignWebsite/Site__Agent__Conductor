@@ -54,10 +54,10 @@
     }
   ],
   "guests": "none yet; for one question ask an existing agent (guest), for a pass run a sub-agent from the role's home, a dedicated session only for ongoing work",
-  "updated": "2026-12-19T13:21Z",
+  "updated": "2026-12-19T13:10Z",
   "kind": "video production (Dinis 19 Dec 12:09 UTC, event 5e5f5053)",
   "repository": "SovereignWebsite/AgileCell__Video__Services (ready on IaC work/factory.c-account-c-services 09ebe87; lands on Dinis's merge)",
-  "vault": "cl-3-video-production (proposed by cl-3.services.video gen 2; needs Dinis's yes and token in its session)",
+  "vault": "cl-3-video-production, id a9z5o8mf on dev.send.sgraph.ai (created 19 Dec by cl-3.services.video gen 2 on Dinis's yes in its session); public read key in Site__Agent__Studio cl-3/video/vaults.json (6572943); write key sealed to cl-3.services.conductor and cl-3.maestro; folders video/, video-analysis/",
   "associates": [
     {
       "agent": "cl-3.send.conductor@dinis",
