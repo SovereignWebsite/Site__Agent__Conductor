@@ -268,7 +268,9 @@
       "generation": 3,
       "session": "https://claude.ai/code/session_01Kw9UwBgYhrRbgSGHpWyrv6",
       "started_at": "2026-12-18T17:23:16Z",
-      "job": "rec-16 (Dinis's health-sites tour)"
+      "job": "rec-16 (Dinis's health-sites tour)",
+      "archived_at": "2026-12-19T14:41Z",
+      "cost_usd": 49.58
     },
     {
       "agent": "cl-2.services.video-editor-4@dinis",

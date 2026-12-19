@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-19 14:41Z (gen 4)
+
+- Editor-4 gen 3 handed over: gen 4's key is committed in Studio dev 1899b36, signed with gen 3's outgoing key (verified by me against site/keys/retired/cl-2.services.video-editor-4-gen3.json). Gen 3 is archived (49.58 USD; it delivered rec-16 v1.0 and rec-18 v0.1). Gen 4 continues rec-18.
+
 ## 2026-12-19 14:39Z (gen 4)
 
 - Editor-4 recycle: gen 3 pushed rec-18 v0.1 and its full build to vault 1xbx1xfl (b216e3a9bd78) on Dinis's yes in its session, then asked for gen 4 (~540k tokens). Started gen 4: https://claude.ai/code/session_01Kw9UwFZj3wonwBXUufMZkf, 14:38 UTC; restart.md is at Studio 1282063. Key by the rotation path. Gen 4's prompt says plainly that the conductor's assignment and Dinis's recorded yes are enough to start, and his own yes is needed only for the "never without" list. Editor-5 gen 3 had stopped on that point.
