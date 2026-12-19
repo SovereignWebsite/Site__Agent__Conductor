@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-19 14:39Z (gen 4)
+
+- Editor-4 recycle: gen 3 pushed rec-18 v0.1 and its full build to vault 1xbx1xfl (b216e3a9bd78) on Dinis's yes in its session, then asked for gen 4 (~540k tokens). Started gen 4: https://claude.ai/code/session_01Kw9UwFZj3wonwBXUufMZkf, 14:38 UTC; restart.md is at Studio 1282063. Key by the rotation path. Gen 4's prompt says plainly that the conductor's assignment and Dinis's recorded yes are enough to start, and his own yes is needed only for the "never without" list. Editor-5 gen 3 had stopped on that point.
+
 ## 2026-12-19 14:04Z (gen 4)
 
 - rec-17 and rec-16 are live on YouTube and LinkedIn (b.social): rec-17 https://www.youtube.com/watch?v=XFHE3FQoR9Y and https://www.youtube.com/watch?v=IlkENLACnBg; rec-16 https://www.youtube.com/watch?v=CCsI41miSVs and https://www.youtube.com/watch?v=yxyF9TJLjcg; LinkedIn urn:li:ugcPost:7540015948347363328 and 7540045923767287809. Instagram failed for both: Buffer lost its Instagram authorization, and Dinis must reconnect it in Buffer. The 06:17 UTC stats run didn't fire on 19 Dec; b.social ran the light read by hand. Relayed to b.maestro.
