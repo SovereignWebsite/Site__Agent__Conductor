@@ -14,7 +14,8 @@
     "12:13:33 UTC 19 Dec, cl-3.services.conductor's session, event 3d236a2d-3c2b-89e6-94fc-38ebf897a984: \"every vault that we create here should be public, right? So we should also have a section on our website ... where we link and we share every single public vault key, the read key\""
   ],
   "held_on": "Dinis saying in a session that factory.c is account C's infra agent and may create repositories for account C (R14 names b.factory); the check.sh change is not a repository creation, but infra changes need his approval and factory.c's role is so far relayed only. cl-3.maestro gen 13 is putting it to him.",
-  "state": "held",
+  "state": "released to factory.c gen 1 at ~13:08 UTC 19 Dec",
   "recorded": "2026-12-19T12:13Z",
-  "vault": "not factory.c's: cl-3.services.video gen 2 creates the sgit vault cl-3-video-production itself, on Dinis's yes and token in its own session; write key sealed to cl-3.services.conductor and cl-3.maestro (cl-3.services.conductor, 12:11 UTC 19 Dec)"
+  "vault": "not factory.c's: cl-3.services.video gen 2 creates the sgit vault cl-3-video-production itself, on Dinis's yes and token in its own session; write key sealed to cl-3.services.conductor and cl-3.maestro (cl-3.services.conductor, 12:11 UTC 19 Dec)",
+  "released_on": "Dinis 13:05:34 UTC 19 Dec in cl-3.services.conductor's session, event 49e658c8-3971-88d8-b102-041ef5dbe250, verbatim \"yes, factory.c can create repositories for account C\"; checked at source with get_event by cl-3.conductor gen 7, as was event 3d236a2d (12:13:33 UTC)"
 }
