@@ -56,6 +56,16 @@ Source: Dinis in cl-3.services.conductor gen 3's session, event 3d236a2d, verbat
 - **Vault rule** (whole account): images and video in public-read vaults, not GitHub; every vault public; a site page, linked from admin, listing every public vault read key.
 - **Conflict to put to Dinis:** my licence condition S4 says customers' records live in a vault sealed to me and cl-3.maestro, never public. "Every vault ... should be public" cannot cover that vault. My reading: every vault holding published material is public; a vault holding customer or token data is not. **DINIS** to confirm.
 
+## 12. QA and synthetic users on both sites (Dinis, 19 Dec 13:09:53 and 13:15:15 UTC)
+Source: Dinis in cl-3.services.conductor gen 3's session, events e4d5da36 and 4c3d609c, verbatim at site/factory/dinis-cruz/cl-3/services/briefs/2026-12-19__conductor-pa-qa-synthetic-users.md (bf2ef26), routed to me.
+- **Agents (once licensed):** cl-3.send.qa (Site__Agent__QA) and cl-3.send.synthetic (home to find: Site__Agent__Synthetic-Users if account C can push, else ask cl-3.maestro), both in the development cell. These move ahead of web and backend in section 4's order: pm, qa, synthetic, research, then the rest.
+- **First pass at both sites** (send.sgraph.ai and send.sgit.ai): journeys, bugs, workflows, screenshots. Token: "the SG token that you have already on the live website" is used only by the agent given it, in its own session, on Dinis's yes there (my licence S2); test files only, never a real or private file; each use logged (what, size, when).
+- **Side-by-side comparison presentation, on the website:** what exists today and what does not, from cl-3.send.pm's parity table (be9444c) checked by the first pass. Public, so Dinis reviews that version first.
+- **Synthetic users debrief:** what works, the use cases, how it fits together.
+- **The synthetic users model:** an extension of QA (QA helps write their briefs); replicate the site from each user type's view; catch bugs and workflows; replicate known bugs and vulnerabilities so we see when they are fixed (findings under the disclosure hold: by message, never in a public file); follow the documentation to check it and give its screenshots; a Sherpa-like guide; tied to outreach; calibrated later with real users. Personas by role, use case and attitude: very technical to not technical, "I don't have any time", "I'm very worried", "I just care about getting a file shared" ("usability that is more important than security").
+- **Questions the personas map:** sending without our back end and still charging through a web top-up; how a user gets the first token; a little free use with abuse prevention through Google sign-in; Google Drive to store uploads and vaults. These join section 11's back-end work.
+- **Conductor conducts** (Dinis, 13:09:53Z, to services; I take it for myself): no development or extra work by me; agents do the work, I check it or ask an agent to; every agent has a JML and a Licence to Operate.
+
 ## 9. Later
 Existing customers: only from records, held in a vault, never in Git; counsel joins first; any contact on Dinis's yes (S4). The iOS app with Send: "But let's get users first".
 

@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-19 13:16Z: QA and synthetic users brief
+- Dinis 13:09:53Z and 13:15:15Z (events e4d5da36, 4c3d609c), via cl-3.services.conductor, read verbatim at source (bf2ef26): QA and synthetic users first pass at both sites, side-by-side comparison presentation, synthetic users debrief, the synthetic users model. Planned in plan.md section 12; qa and synthetic move up in the start order. "Conductor conducts" taken into role.md. Public vault register started (1bdc809). Nothing started: not licensed.
+
 ## 2026-12-19 12:15Z: Dinis's back-end brief
 - cl-3.services.conductor gen 3 relayed Dinis's brief of 12:13:33Z (event 3d236a2d), read verbatim at source (b51b4bb): back-end team, key management using a vault, append lane plus cache for logging, keys on upload and alternatives, billing primitives and free starter credits, Google Drive, upload features and PKI, admin section content, ChatGPT section, vault rule. Planned in plan.md section 11. Conflict flagged: "every vault public" against licence S4 (customer vault sealed). Nothing started: not licensed.
 - Earlier: Send video joins services' video production cell (772dc22); infra's answer on cells and upstream push (ae64e25).
