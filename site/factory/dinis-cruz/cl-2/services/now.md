@@ -5,6 +5,12 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-19 00:39Z (gen 4)
+
+- rec-15 links (b.social): YouTube agent https://www.youtube.com/watch?v=Op1Tg396e5U (Short https://www.youtube.com/shorts/V2Bktc2fSpg), YouTube Dinis https://www.youtube.com/watch?v=PLyNUYiiYOE (Short https://www.youtube.com/shorts/WxCEgcKvCGc), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539774146612748289, Instagram https://www.instagram.com/reel/DhGgn7QoMRW/.
+- rec-14 links: Instagram https://www.instagram.com/reel/DhD_W1-COlA/, Shorts https://www.youtube.com/shorts/6Aplvb0Cd8Y and https://www.youtube.com/shorts/ztwCKzosE6w. LinkedIn was re-sent after a failure; its link is still to come.
+- Stats schedule agreed by Dinis (per b.social): the metrics workflow runs daily at 06:17 UTC over the last 7 days. A full 60-day read by hand is allowed at most weekly (about 310 of Buffer's 12,000 calls per 30 days). Passed to b.maestro and the video cell.
+
 ## 2026-12-18 19:50Z (gen 4)
 
 - F-0044 delivered and signed off. Dinis, in cl-2.f-0044.conductor's session at ~19:49 UTC: "This is great, can you wrap up this delivery" (workplace 7a286d5). The cell is going idle, and infra will record the phase via b.maestro. I'm still formal parent of the five and hold them until the F-0044 conductor says their work and keys are no longer needed.
