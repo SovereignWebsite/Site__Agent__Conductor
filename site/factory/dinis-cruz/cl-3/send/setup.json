@@ -124,5 +124,19 @@
     "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",
     "children": "the account's default model unless Dinis says otherwise"
   },
-  "studio": "video through cl-3.services.conductor's studio: quoted first (what, how much, who pays), run only on Dinis's yes"
+  "studio": "video through cl-3.services.conductor's studio: quoted first (what, how much, who pays), run only on Dinis's yes",
+  "lane_not": {
+    "what I do not do": {
+      "the Send product spec, client and API code, PKI design, AWS deployment and CI": "cl-8.send.conductor (through cl-3.maestro)",
+      "Send product map, charter and backlog for the multi-account cell": "cl-1.send.conductor (through cl-3.maestro)",
+      "sessions and repositories, anything across cells or accounts": "cl-3.maestro",
+      "licences": "cl-3.licence-to-operate (round run by cl-3.maestro)",
+      "set-up and joiner reviews": "cl-3.jml",
+      "policy (ABP)": "cl-3.abp",
+      "security and cost reviews": "cl-3.security-accountant",
+      "video production": "cl-3.services.conductor (studio)",
+      "Site__Factory, new repositories, DNS": "infra",
+      "the Send project-management lane (parity, feature map, board)": "cl-3.send.pm"
+    }
+  }
 }

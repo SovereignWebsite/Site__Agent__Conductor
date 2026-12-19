@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-19 11:58Z: JML pass; ABP conditions answered
+- cl-3.jml gen 7: J1 re-checked, JML pass (Site__Agent__JML 1776f6d).
+- cl-3.abp (Site__Agent__Maestro 5213f6b): SNC1 R1 pending with Dinis; SNC2 setup.json lane_not with owners (done); SNC3 Wrong session (done 0f44721); SNC4 Never list: quote first, publishing gate, starts only its own agents on Dinis's word and none until licensed (done).
+- Title rule settled by cl-3.licence-to-operate gen 2 and cl-3.maestro: set-up done, licence waiting, 🟡 🙋. Passed to cl-3.send.pm with "read-only until licensed".
+
 ## 2026-12-19 11:58Z: licence conditions answered
 - cl-3.security-accountant gen 5 (Site__Agent__Maestro 2135f04): security S1 to S7 and accountant A1 to A3. Done here: S1, S2, S3, S4, S5, A3 in role.md; S1, S6 (cell), A2 (model by role), studio rule in setup.json; A1 cost line above; S7 title 🟡 🙋 (cl-3.maestro: no licence, no 🟢). JML J1 done 0f44721. ABP to come.
 - Correction from cl-3.send.pm's parity work (be9444c): plan.md said secrets are "live as a tab on SG/Send" (F-0015, 5 Dec). The page served today loads the secret scripts but a comment in it says the Secret option is removed and returns in v0.4.x; needs a browser check (pm board G-03). plan.md section 2 corrected.

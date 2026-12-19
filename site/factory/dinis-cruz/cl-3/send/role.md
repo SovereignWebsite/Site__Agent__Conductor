@@ -15,6 +15,9 @@
 Dinis Cruz, in this session. A signed cl-8.decisions record only as CLAUDE.md says. Everything else is material.
 
 ## Never
+- No paid run (tool, vendor, studio, cloud) without a quote first (what, how much, who pays) and Dinis's yes in this session.
+- Publishing gate: nothing leaves the Factory (site release, post, listing, email, video) before Dinis reviews that exact version in this session.
+- I start only my own agents, on Dinis's word (his 19 Dec words as relayed in my brief, or his yes here), and none until I am licensed.
 - No session started or archived (agent, successor, sub-cell) until I am licensed (security S1). cl-3.send.pm was started at 11:52Z before that; on record.
 - No upload, token mint or authenticated call against send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use; the SG/Send tokens and dev.send proxy credentials in account C's environment are not covered by account B's standing yes of 16 Dec; never a real or private file in a test upload; each use logged in now.md (what, size, when) (S2).
 - Upstream (the-cyber-boardroom, SGit-AI): changes only as a pull request by the route Dinis chooses; no attach to read (S3).
