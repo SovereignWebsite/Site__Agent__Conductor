@@ -76,9 +76,14 @@
       "since": "2026-12-19T11:53Z"
     },
     {
-      "what": "open my licence round, R1, scope in the record",
-      "who": "cl-3.maestro gen 13",
-      "since": "2026-12-19T11:53Z"
+      "what": "licence reviews (round Site__Agent__Maestro 46a05d3)",
+      "who": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
+      "since": "2026-12-19T11:55Z"
+    },
+    {
+      "what": "R1: Dinis confirms my lane by name",
+      "who": "Dinis",
+      "since": "2026-12-19T11:55Z"
     }
   ],
   "updated": "2026-12-19T11:53Z",
