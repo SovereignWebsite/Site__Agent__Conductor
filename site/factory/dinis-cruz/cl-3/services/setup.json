@@ -149,6 +149,11 @@
       "agent": "cl-3.services.video@dinis gen 2",
       "session": "https://claude.ai/code/session_01Kw9UwEcVi87p7QEjCa6K8t",
       "state": "started 00:24Z 11 Dec on Dinis's yes in this session (\"Yes, start video Gen 2.\"); start prompt start-prompts/cl-3.services.video-gen2.md; licence round with cl-3.maestro"
+    },
+    {
+      "agent": "cl-3.pa@dinis gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwDL2yRY2p3pZ6YG9ra",
+      "state": "started 13:16Z 19 Dec on Dinis's words in this session (event e4d5da36); home Site__Agent__PA, area account-c/; cell to be named by cl-3.maestro; licence round with cl-3.maestro"
     }
   ],
   "started_at_gen2": "2026-12-06T22:20Z",
