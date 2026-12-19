@@ -67,6 +67,7 @@
 
 ## 19 Dec 2026
 - 15:38Z cl-8.programme.dev gen 3 spend report, late: about 51 USD for gen 3 (missed the 15, 30 and 45 USD marks; lesson in its restart.md). Recycling at 675k; gen 4 asked of cl-8.maestro. Nothing in review for My Knee Score. Keeper to send new ranges to gen 4 once it is up.
+- 15:39Z code review now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); keeper told.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
