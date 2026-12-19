@@ -51,7 +51,7 @@
   "state": "set up; plan pushed; cl-3.send.pm started before licence (on record); licence round asked; no more starts until licensed",
   "waiting_on": [
     {
-      "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send)",
+      "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send); infra: push there is set in those organisations' own settings, outside IaC",
       "who": "Dinis",
       "since": "2026-12-19T11:50Z"
     },
@@ -66,8 +66,8 @@
       "since": "2026-12-19T11:50Z"
     },
     {
-      "what": "the second cell (QA, documentation, video)",
-      "who": "infra, asked by cl-3.maestro",
+      "what": "AgileCell__Docs__SGit-Send (QA and documentation; drafted and validated by infra): created once Dinis says so in infra's session",
+      "who": "Dinis (in infra's session)",
       "since": "2026-12-19T11:50Z"
     },
     {
