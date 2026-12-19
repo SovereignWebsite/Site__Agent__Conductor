@@ -11,4 +11,5 @@ Cost: no paid tools; no sessions started.
 - Note: cl-3.maestro's brief and messages carry times (11:55Z, 12:00Z) later than this session's clock (date -u 11:50Z when written); I use date -u.
 - plan.md: what exists, parity, the split with the twins, cells and agents in order, redesign, research, admin section, backend map, questions for Dinis.
 - check.sh fails on dev before my change too (clean tree, 11:53Z): link previews (site/index.html has no Open Graph or Twitter tags), quality (internal links 210, one external link, leak scan 5 matches in test fixtures under cl-8/send/dev/). None is in my files (Markdown and JSON only, no page). Not mine to fix; told cl-3.maestro.
-- Next: tell cl-3.maestro and the twins; find the homes for each agent type and the CRM; start cl-3.send.pm and cl-3.send.research.
+- 11:54Z: told cl-3.maestro (messages.md). Title 🟡 🙋 for the three questions to Dinis.
+- Next: tell the twins; find the homes for each agent type and the CRM; start cl-3.send.pm and cl-3.send.research.
