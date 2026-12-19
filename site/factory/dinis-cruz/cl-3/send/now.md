@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools; no sessions started.
 
+## 2026-12-19 11:53Z: licence rule; no more starts until licensed
+- cl-3.licence-to-operate gen 2 (messages.md): cl-3.maestro runs account C's round until the switch-over; reviews by cl-3.jml, cl-3.abp, cl-3.security-accountant; R1 is Dinis confirming my lane by name; scope named in the record. Until licensed: 🟣, and no critical actions (paid work, publishing outside the Factory, starting or archiving sessions, new credentials, deleting).
+- So starting cl-3.send.pm at 11:52Z was before my licence, on my start prompt's step 4, before I knew the rule. Put right on record and told cl-3.maestro; I start and archive nothing more until licensed. cl-3.send.pm stays on read-only set-up in its home unless Dinis or cl-3.maestro says stop. Title back to 🟣 🙋.
+- Asked cl-3.maestro to open my round and name my scope.
+
 ## 2026-12-19 11:53Z: cl-3.send.pm started
 - cl-3.maestro gen 13 answered (11:58Z by its clock; messages.md): homes exist (pm Site__Agent__Programme-Manager, research Site__Agent__Researcher, web Site__Agent__Design or Sites, dev Site__Agent__Dev, qa and docs-qa Site__Agent__QA, writer Site__Agent__Copywriter, video via cl-3.services.conductor); my three questions are mine to put to Dinis here; split stands as a proposal; check.sh owners to be told, not fixed by me; licence round directly.
 - Joined the licence round: message to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz).
