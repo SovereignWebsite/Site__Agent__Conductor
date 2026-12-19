@@ -44,3 +44,5 @@ Every start prompt this conductor writes carries these three lines.
 - Previous generations may be archived.
 
 **Vaults, not GitHub, for images and video; every vault public (Dinis Cruz, 19 Dec 2026 12:13:33 UTC, in this session, event 3d236a2d; brief in briefs/2026-12-19__backend-keys-vaults-billing.md):** "We should really try to not put images on GitHub ... any image and video should go on a vault with public reading. But also, every vault that we create here should be public ... a section on our website ... where we ... share every single public vault key, the read key". This conductor's agents put images and video in public-read vaults, publish each read key, and list it on the account's public vault page once it exists. Briefings from Dinis are recorded on the site (briefs/).
+
+**factory.c creates repositories for account C (Dinis Cruz, 13:05:34 UTC 19 Dec 2026, in this session, event 49e658c8-3971-88d8-b102-041ef5dbe250):** "yes, factory.c can create repositories for account C". Repository asks go to factory.c through cl-3.conductor, with Dinis's words.

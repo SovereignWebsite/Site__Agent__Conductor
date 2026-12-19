@@ -46,3 +46,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 12:15Z | cl-3.maestro gen 13 | public vault register in Send admin (cl-3.send.conductor); image/video rule account-wide; ChatGPT via cg-1 brief by cl-3.send.conductor; leak scan: narrow fix (allow read keys in the repo's own vaults register)
 - 2026-12-19 12:16Z | this conductor -> cl-3.conductor gen 7 (factory.c) | Studio check.sh leak-scan fix asked, with Dinis's words (event 3d236a2d)
 - 2026-12-19 12:15Z | cl-3.send.conductor gen 1 | takes back end, keys, logging, billing, Google Drive, upload features, PKI, admin section (plan.md section 11, af9e774); animations and infographics come to our video production cell as quoted briefs once it is licensed
+- 2026-12-19 13:05Z | Dinis (this session) | "yes, factory.c can create repositories for account C" (event 49e658c8); passed to cl-3.conductor (release) and cl-3.maestro (record)
