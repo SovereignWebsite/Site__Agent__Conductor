@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-19 14:04Z (gen 4)
+
+- rec-17 and rec-16 are live on YouTube and LinkedIn (b.social): rec-17 https://www.youtube.com/watch?v=XFHE3FQoR9Y and https://www.youtube.com/watch?v=IlkENLACnBg; rec-16 https://www.youtube.com/watch?v=CCsI41miSVs and https://www.youtube.com/watch?v=yxyF9TJLjcg; LinkedIn urn:li:ugcPost:7540015948347363328 and 7540045923767287809. Instagram failed for both: Buffer lost its Instagram authorization, and Dinis must reconnect it in Buffer. The 06:17 UTC stats run didn't fire on 19 Dec; b.social ran the light read by hand. Relayed to b.maestro.
+- Waiting on Dinis: editor-5 gen 3's go for rec-21 (in its session), and editor-4 gen 3's rec-18 vault push (in its session; ~535k tokens, gen 4 is started after the push).
+
 ## 2026-12-19 11:39Z (gen 4)
 
 - Editor-5 recycle: gen 2 (session_01Kw9UwFggkh1P7yVw1CmBh9) is at ~507k tokens. rec-21 (supplements site, live-site capture) would pass 600k. Started gen 3: https://claude.ai/code/session_01Kw9UwEHArrgFUe2N6ihFED, 11:38 UTC; restart.md is at Studio 327f80c. Key by the rotation path (gen 2 signs gen 3's key file). Gen 2 has handed over rec-11, 13, 15 and 17. The video agent seals only 1xbx1xfl to gen 3.
