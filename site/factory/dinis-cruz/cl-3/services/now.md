@@ -41,11 +41,13 @@ Updated 2026-12-07T15:12Z. State: 🟡 🙋 gen 3 set up, waiting on Dinis (item
 
 **Home, cell, workplace check (15:05Z 14 Dec, brief f50692c):** all four running agents (video gen 2, video-analysis, suno, elevenlabs) lacked a cell; all four have since named home, cell and workplace (Studio 2050f96 and 9898645, Suno a98eefc, Platform d522682); interim cell named: cell.json in this area ("cl-3 services cell (interim)"), moves to the services cell repository when infra creates it. Homes: video and video-analysis in Studio (J5 open), suno in Site__Agent__Suno, elevenlabs pending Site__Agent__ElevenLabs. Workplaces: F-0034 repository (automatic); emoji time-lapse has no delivery repository yet (F number asked 6 Dec, status open); suno and elevenlabs work from queues and quotes. Vaults: emoji-timelapse is a work vault (read key public).
 
-## Dinis, ~12:10 UTC 19 Dec (this session), key words
+## Dinis, 12:09:07 UTC 19 Dec (this session, event 5e5f5053-5099-8dfe-a3fa-a947207f1586), key words
 - "Yes, you can archive the previous versions": cl-3.services.video gen 1 archived 12:12Z.
 - "every agent here needs to have 3 repos. It needs to have the repo of the agent that it is, and that repo we publish its own session ... the agent can override its own key ... The second one is you need to have a repo for the cell that you're part of ... video production cell, ... development cell, ... QA documentation cell ... outreach ... a back-end cell ... and then ... the delivery ... whatever they're working on".
 - "create a vault ... for example, the video production vault, create a vault for this account ... it's okay for each account to have its own vault".
 - "we don't have a side agent video. If not, then that's created. If you don't have the IAC here, you should be able to create one ... Infrastructure agent here ... And then I'll approve it ... only the IAC agent, the infrastructure agent ... that's the only one that can make changes to that repo."
+- Infra on account C: factory.c gen 1 (parent cl-3.conductor gen 7), per cl-3.maestro 12:10Z; no new cl-3.infra. Repository asks (Site__Agent__Video, Site__Agent__ElevenLabs, video production cell) go to cl-3.conductor for factory.c with these words, after checking overlap with cl-3.send.conductor's QA/documentation/video cell (asked 12:11Z). factory.c needs Dinis's word to create repositories for account C (R14 names b.factory); the maestro puts it to him.
+- Video production vault: video gen 2 proposes cl-3-video-production; needs Dinis's yes and SG/Send token in its session, and Studio's leak scan to allow published read keys.
 - Unclear, asked back: "we've introduced all versions to Opus. So we need to set a journaling and then the license to operate just about most sessions here ... mapping it out in terms of the new model."
 
 ## Agents

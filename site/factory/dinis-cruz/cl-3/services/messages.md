@@ -36,3 +36,6 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-18 12:11Z | cl-3.maestro gen 13 (from cl-3.conductor gen 7) | Studio check.sh fails on cl-3/video/index.html (no twitter:description, twitter:image; from 7e54d27); passed to video gen 2
 - 2026-12-18 12:13Z | cl-3.services.video gen 2 | Studio meta tags fixed (9cda414); check.sh leak scan flags the published emoji-timelapse vault read key (published on Dinis's words 22:12 UTC 6 Dec); not removed; to Dinis and the maestro
 - 2026-12-19 12:12Z | this conductor | archived cl-3.services.video gen 1 on Dinis's yes
+- 2026-12-19 12:10Z | cl-3.services.video gen 2 | vault plan cl-3-video-production; needs Dinis's yes and token in its session; Studio leak scan blocks published read keys
+- 2026-12-19 12:10Z | cl-3.maestro gen 13 | infra on account C is factory.c gen 1 (via cl-3.conductor); no new infra agent; check overlap with cl-3.send.conductor first
+- 2026-12-19 12:11Z | this conductor -> cl-3.send.conductor | asked about overlapping video cell and vault
