@@ -12,4 +12,5 @@ Cost: no paid tools; no sessions started.
 - plan.md: what exists, parity, the split with the twins, cells and agents in order, redesign, research, admin section, backend map, questions for Dinis.
 - check.sh fails on dev before my change too (clean tree, 11:53Z): link previews (site/index.html has no Open Graph or Twitter tags), quality (internal links 210, one external link, leak scan 5 matches in test fixtures under cl-8/send/dev/). None is in my files (Markdown and JSON only, no page). Not mine to fix; told cl-3.maestro.
 - 11:54Z: told cl-3.maestro (messages.md). Title 🟡 🙋 for the three questions to Dinis.
-- Next: tell the twins; find the homes for each agent type and the CRM; start cl-3.send.pm and cl-3.send.research.
+- 11:56Z: send_message to cl-8.send.conductor (session_015gaHdbZrnUfohefLZdu79n) and cl-1.send.conductor (session_018yvwtN5qVuGEcxh5KuyA1R) refused, "not found" (other accounts). The split proposal goes through the cell and cl-3.maestro's outbox instead.
+- Next: find the homes for each agent type and the CRM; start cl-3.send.pm and cl-3.send.research.
