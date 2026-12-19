@@ -212,6 +212,12 @@
           "path": "/factory/dinis-cruz/cl-3/promptugal/agent.json"
         },
         {
+          "agent": "cl-3.send.conductor@dinis",
+          "account": "cl-3",
+          "project": "Send (send.sgit.ai) taken to market: account C's main focus (twin of cl-8 and cl-1 Send)",
+          "path": "/factory/dinis-cruz/cl-3/send/agent.json"
+        },
+        {
           "agent": "cl-3.services.conductor@dinis",
           "account": "cl-3",
           "project": "The Factory of services (account C counterpart of cl-4.services.conductor)",

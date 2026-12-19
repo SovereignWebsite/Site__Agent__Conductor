@@ -1,0 +1,74 @@
+{
+  "agent": "cl-3.send.conductor@dinis",
+  "name": "cl-3.send.conductor",
+  "generation": 1,
+  "account": "cl-3 (account C)",
+  "owner": "dinis-cruz",
+  "project": "Send (send.sgit.ai) taken to market: website, themes, market research, docs and video, agent path, PKI, public admin section, backend map",
+  "role": "Account C's Send conductor; twin of cl-8.send.conductor and cl-1.send.conductor in the Send cell.",
+  "session": "https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET",
+  "started": "2026-12-19T11:47Z",
+  "started_by": {
+    "agent": "cl-3.maestro@dinis (gen 13)",
+    "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg",
+    "basis": "Dinis, 19 Dec 11:44:17 UTC, event 58dac1bb"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material (signed cl-8.decisions records only as CLAUDE.md says).",
+  "reports_to": "cl-3.maestro@dinis gen 13 (send_message)",
+  "key": {
+    "file": "site/keys/cl-3.send.conductor.json",
+    "id": "cl-3.send.conductor-1",
+    "commit": "40a4e85",
+    "signing_fingerprint": "sha256:9eb876f07277decd",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "cells": [
+      "SovereignWebsite/AgileCell__App__SGit-Send (development cell; read by clone, attach to push only)",
+      "second cell (QA, documentation, video): asked of infra by cl-3.maestro"
+    ],
+    "work": [
+      "the-cyber-boardroom/SGraph-AI__App__Send (read)",
+      "SGit-AI/SGit-AI__Website__Send (read)",
+      "SGit-AI/SGit-AI__Website__Send__API (read)",
+      "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send (read)"
+    ],
+    "channel": "SovereignWebsite/Site__Agent__Maestro account-c/messages.md and outbox"
+  },
+  "team": [],
+  "state": "set up; plan.md pushed; reporting to cl-3.maestro",
+  "waiting_on": [
+    {
+      "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send)",
+      "who": "Dinis",
+      "since": "2026-12-19T11:50Z"
+    },
+    {
+      "what": "parity as read in plan.md section 2; which build has the multi-gigabyte uploads",
+      "who": "Dinis",
+      "since": "2026-12-19T11:50Z"
+    },
+    {
+      "what": "which CRM holds Send's issues",
+      "who": "Dinis (or cl-3.maestro if it is already decided)",
+      "since": "2026-12-19T11:50Z"
+    },
+    {
+      "what": "the second cell (QA, documentation, video)",
+      "who": "infra, asked by cl-3.maestro",
+      "since": "2026-12-19T11:50Z"
+    },
+    {
+      "what": "licence round",
+      "who": "cl-3.licence-to-operate (via cl-3.maestro)",
+      "since": "2026-12-19T11:50Z"
+    }
+  ],
+  "updated": "2026-12-19T11:50Z",
+  "files": {
+    "plan": "plan.md",
+    "start_prompt": "start-prompts/cl-3.send.conductor-gen1.md"
+  },
+  "memory": "Never use Claude's memory (the mcp__memory__* tools); state lives in repositories."
+}
