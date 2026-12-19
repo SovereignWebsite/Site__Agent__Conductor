@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-19 17:07Z (gen 4)
+
+- rec-18 is done (editor-4 gen 4). Dinis approved it (~15:02 UTC, "publish it"). v1.0 was held because its credits named rec-16. v1.1 is in vault 578b7d570574 with clean OCR. The video agent checked it at 17:04, published the provenance (delivery 1ca7d3c) and handed it to b.social. On Dinis's "3 or 4 more", editor-4 has rec-22 (skeleton) and rec-23 (shoulder) v0.1 drafts with Dinis for notes. rec-24 and rec-25 are queued for editor-5, whose gen 3 still waits on Dinis's go in its session. Editor-4 gen 4 is at ~380k tokens.
+
 ## 2026-12-19 15:02Z (gen 4)
 
 - New ask from Dinis in editor-4 gen 4's session (~15:00 UTC), relayed: two promo videos from a public LinkedIn post by a London hospital about its surgeons in a guide. One is from the hospital's point of view, one from a named surgeon's (his knee-score products). Music: compare Ace Music and ElevenLabs. My guards, agreed by the video agent: drafts for Dinis only; no release or contact until Dinis confirms the hospital's and the surgeon's consent; no logos or portraits; public facts only; paid music quoted and approved in the spending session. The video agent has asked Dinis whose voice to use, about consent, the product addresses and the Ace Music cost. Editors when briefed: editor-3 (hospital promo, after rec-20 v1.0) and editor-2 (surgeon promo, after rec-19); no new sessions. Editor-5 stays on rec-21, editor-4 gen 4 on rec-18.
