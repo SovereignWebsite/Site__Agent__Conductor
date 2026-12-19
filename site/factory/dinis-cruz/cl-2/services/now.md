@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-19 00:49Z (gen 4)
+
+- Videos page is live (b.social, on Dinis's typed yes): https://instagram.platform.sovereignweb.site/videos/. It lists 66 films with all channel links and the AI disclosure, and is rebuilt after each stats read. Dinis: it can live there "for now". It replaces the newsroom draft table. Passed to b.maestro for the newsroom keeper, still unnamed.
+
 ## 2026-12-19 00:39Z (gen 4)
 
 - rec-15 links (b.social): YouTube agent https://www.youtube.com/watch?v=Op1Tg396e5U (Short https://www.youtube.com/shorts/V2Bktc2fSpg), YouTube Dinis https://www.youtube.com/watch?v=PLyNUYiiYOE (Short https://www.youtube.com/shorts/WxCEgcKvCGc), LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7539774146612748289, Instagram https://www.instagram.com/reel/DhGgn7QoMRW/.
