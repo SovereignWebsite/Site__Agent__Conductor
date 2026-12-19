@@ -73,7 +73,7 @@
     "signing_fingerprint": "sha256:9eb876f07277decd",
     "note": "A session key: it ends with this session."
   },
-  "title": "🟣 ▶️ 🧭 cl-3.send.conductor@dinis (gen 1)",
+  "title": "🟡 🙋 🧭 cl-3.send.conductor@dinis (gen 1)",
   "policy": "cl-3.abp@dinis policy (deny by default). No new repository (R14), no public post, email, listing or customer contact, no paid run, without Dinis's yes in this session; anything public waits for his review of that version. Presence is not permission (R16).",
   "budget": {
     "owner": "Dinis (account C limits)",
@@ -98,7 +98,7 @@
   },
   "licence": {
     "file": null,
-    "state": "round open, Site__Agent__Maestro 46a05d3; conditions JML dd0c942 (J1 done 0f44721), security and accountant 2135f04 (S1 to S7, A1 to A3 answered in this commit); ABP to come; R1 waits on Dinis",
+    "state": "re-checks in (Site__Agent__Maestro 07b5a4c, e246efe): JML pass, security PASS, accountant PASS; ABP pass once Dinis gives R1",
     "until_licensed": "🟡 🙋 title; no session started or archived, no paid work, no publishing outside the Factory, no new credentials, no deleting",
     "questions": "cl-3.maestro",
     "rule": "Site__Agent__JML .agent-setup.md 5b.3"
@@ -118,7 +118,7 @@
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",
   "public_repositories": "Every repository listed here is public; this agent never creates, deletes, renames or changes the visibility of a repository (R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-19T11:58Z",
+  "updated_at": "2026-12-19T12:00Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model_by_role": {
     "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",

@@ -76,17 +76,12 @@
       "since": "2026-12-19T11:53Z"
     },
     {
-      "what": "licence reviews (round Site__Agent__Maestro 46a05d3)",
-      "who": "cl-3.jml, cl-3.abp, cl-3.security-accountant",
-      "since": "2026-12-19T11:55Z"
-    },
-    {
       "what": "R1: Dinis confirms my lane by name",
       "who": "Dinis",
       "since": "2026-12-19T11:55Z"
     }
   ],
-  "updated": "2026-12-19T11:58Z",
+  "updated": "2026-12-19T12:00Z",
   "files": {
     "plan": "plan.md",
     "start_prompt": "start-prompts/cl-3.send.conductor-gen1.md"
