@@ -54,9 +54,9 @@
     }
   ],
   "guests": "none yet; for one question ask an existing agent (guest), for a pass run a sub-agent from the role's home, a dedicated session only for ongoing work",
-  "updated": "2026-12-19T12:13Z",
+  "updated": "2026-12-19T13:21Z",
   "kind": "video production (Dinis 19 Dec 12:09 UTC, event 5e5f5053)",
-  "repository": "asked of factory.c via cl-3.conductor 12:12Z 19 Dec; interim here until made",
+  "repository": "SovereignWebsite/AgileCell__Video__Services (ready on IaC work/factory.c-account-c-services 09ebe87; lands on Dinis's merge)",
   "vault": "cl-3-video-production (proposed by cl-3.services.video gen 2; needs Dinis's yes and token in its session)",
   "associates": [
     {
