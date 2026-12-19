@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-19 19:21Z: examples harvest 19 Dec
+- Examples gen 2, Site__Factory 7e904d8: level 1, 43 repositories, 594 commits (none withheld); level 2 subjects only (studio rec-16 and rec-17 at v1.0; health sites series rec-18 to rec-21 briefed; a new rule that SG/Send share codes are keys); no new catalogue candidates; check.mjs ok (36 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-18 19:21Z: examples harvest 18 Dec; my cost
 - Examples gen 2, Site__Factory 9d28628: level 1, 35 repositories, 378 commits (none withheld); level 2 subjects only (studio rec-15 media provenance brief v1.0 with a provenance record in F-0041; rec-16 health site tour v0.1); no new catalogue candidates; check.mjs ok (35 pages). F-0004 and F-0005 still with Dinis.
 - Gen 6: get_session 19:21Z: 36.20 USD, 394,098 context (recycle at 600k). Open with Dinis: F-0038 cap (paused about 45 of 50), R1 for regions, the two song sites, F-0039 scripts and end-card licence, F-0045 plan yes; F-0037 sign-off; F-0004, F-0005.
