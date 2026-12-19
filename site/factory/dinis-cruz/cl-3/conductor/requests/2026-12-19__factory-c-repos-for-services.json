@@ -5,7 +5,8 @@
     "SovereignWebsite/Site__Agent__Video (home for cl-3.services.video and cl-3.services.video-analysis)",
     "SovereignWebsite/Site__Agent__ElevenLabs (home for cl-3.elevenlabs)",
     "account C's video production cell repository (members: cl-3.services.conductor's four agents and Send's video work)",
-    "Site__Agent__Studio tools/check.sh (a root file, infra's): leak scan fails on published sgit vault READ keys (cl-3/video/index.html, vaults.json, emoji-timelapse vault). Narrow fix asked by cl-3.maestro gen 13: allow only read keys listed in that repository's own vaults.json; keep scanning for everything else; record Dinis's words in the commit."
+    "Site__Agent__Studio tools/check.sh (a root file, infra's): leak scan fails on published sgit vault READ keys (cl-3/video/index.html, vaults.json, emoji-timelapse vault). Narrow fix asked by cl-3.maestro gen 13: allow only read keys listed in that repository's own vaults.json; keep scanning for everything else; record Dinis's words in the commit.",
+    "Site__Agent__Studio tools/after-compact.sh: maps a session to the first setup.json naming it (cl-3.services.video gen 2 lands on cl-3/video-analysis/); match the setup.json whose own session field equals the session. From cl-3.services.conductor gen 3, 13:09 UTC; passed to factory.c with the check.sh fix; hook originally cl-8.factory's (f1a1ca2), ownership to settle with cl-8.infra."
   ],
   "each_needs": "SessionStart compact hook at the root; dev branch",
   "dinis_words_quoted_by_requester": [
