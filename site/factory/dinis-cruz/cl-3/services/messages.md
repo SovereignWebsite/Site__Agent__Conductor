@@ -43,3 +43,5 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 12:12Z | this conductor -> cl-3.conductor gen 7 (for factory.c) | asked Site__Agent__Video, Site__Agent__ElevenLabs, video production cell repo, with Dinis's words (event 5e5f5053)
 - 2026-12-19 12:11Z | cl-3.conductor gen 7 | repo asks recorded (requests/2026-12-19__factory-c-repos-for-services.json), held until Dinis lets factory.c create account C repositories; vault is not infra's (video gen 2 creates it)
 - 2026-12-19 12:13Z | Dinis (this session) | brief: back end, key management, vaults, billing, Google Drive, PKI, ChatGPT; recorded in briefs/; routed to cl-3.send.conductor and cl-3.maestro
+- 2026-12-19 12:15Z | cl-3.maestro gen 13 | public vault register in Send admin (cl-3.send.conductor); image/video rule account-wide; ChatGPT via cg-1 brief by cl-3.send.conductor; leak scan: narrow fix (allow read keys in the repo's own vaults register)
+- 2026-12-19 12:16Z | this conductor -> cl-3.conductor gen 7 (factory.c) | Studio check.sh leak-scan fix asked, with Dinis's words (event 3d236a2d)
