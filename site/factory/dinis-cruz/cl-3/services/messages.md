@@ -56,3 +56,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 13:16Z | this conductor | started cl-3.pa@dinis gen 1 (session_01Kw9UwDL2yRY2p3pZ6YG9ra) on Dinis's words (event e4d5da36)
 - 2026-12-19 13:17Z | this conductor | QA/synthetic first pass, comparison, synthetic users model -> cl-3.send.conductor; ABP -> cl-3.abp; visualisation agent and PA -> cl-3.maestro
 - 2026-12-19 13:16Z | cl-3.send.conductor gen 1 | QA/synthetic/comparison taken into plan.md section 12; cl-3.send.qa and cl-3.send.synthetic start once it is licensed (R1 pending with Dinis); screen recordings later to our video cell, quoted first
+- 2026-12-19 13:17Z | cl-3.abp gen 7 | conduct-only added as CSC-CONDUCT to my ABP record (Maestro 35e72f2, abp_gen3.json); checked: conform, pass
