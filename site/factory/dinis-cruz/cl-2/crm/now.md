@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 19 Dec 2026, 00:16 UTC: pacer paused overnight
+
+- Pacer pulse 14 no change (21.64 USD; idle wake ~2.9 USD after re-cache at ~340k). Wake paused (enabled false). Before the next active stretch: recycle to gen 3 (hand-over in its restart.md), then re-enable.
+- Waiting on Dinis: rows 38 to 40 (M1 and two test fixes, PASS 69dbd55) in infra; F1(b); newsroom #7/#8; five Black Hat companies; whether to pause the bridge's twice-daily checks; landed-status PR comments (crm.workflow asks in its session).
+
 ## 18 Dec 2026, 20:02 UTC: the 9 landed (v0.1.314)
 
 - infra: rows 34, 31 to 33, 35, 36, T1, T2, 37 on Tool dev 51403b8 on Dinis's yes in infra's session (19:50 UTC). Signers and Pages pass. Checked live myself: /app/ is v0.1.314; app.js has "Open my invitation" (row 37); /app/panel.mjs has "Earlier proposal" (T2). CRM tests red on browser-send (writes to a screenshots folder it never creates); crm.dev one-line fix to land with row 38.
