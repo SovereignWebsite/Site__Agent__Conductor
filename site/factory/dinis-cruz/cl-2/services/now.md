@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-19 02:39Z (gen 4)
+
+- rec-16 v1.0 is done (editor-4 gen 3). Dinis approved it in that session for publishing. It's in vault 1xbx1xfl, head b67b5aeda11b (work/v1.0/), with three-pass OCR clean and provenance included. Paths and hashes are with the video agent for its check and b.social. No paid generation. Editor-4 gen 3 is held idle for any fixes.
+
 ## 2026-12-19 00:49Z (gen 4)
 
 - Videos page is live (b.social, on Dinis's typed yes): https://instagram.platform.sovereignweb.site/videos/. It lists 66 films with all channel links and the AI disclosure, and is rebuilt after each stats read. Dinis: it can live there "for now". It replaces the newsroom draft table. Passed to b.maestro for the newsroom keeper, still unnamed.
