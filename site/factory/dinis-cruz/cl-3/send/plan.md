@@ -25,7 +25,7 @@ Development cell (AgileCell__App__SGit-Send; I work there until the second cell 
 3. **cl-3.send.web** (site developer and designer): the redesign with several themes. Needs the route (section 5).
 4. **cl-3.send.qa**: checks every page against the source (no claim beyond it), accessibility, the agent path end to end.
 5. **cl-3.send.backend**: the backend map (logging, token provisioning), read-only.
-Documentation and video cell (asked of infra by cl-3.maestro): **cl-3.send.writer** (docs, use cases, how-tos), **cl-3.send.docs-qa**, and video through cl-3.services.conductor's studio (cl-3.services.video), one brief per flow, quoted first (what, how much, who pays) and run only on Dinis's yes (A3).
+QA and documentation cell (asked of infra by cl-3.maestro): **cl-3.send.writer** (docs, use cases, how-tos), **cl-3.send.docs-qa**. Video: Send joins account C's one video production cell (cl-3.services.conductor's, with Site__Agent__Video and the cl-3-video-production vault, agreed 19 Dec) as a member, one brief per flow, quoted first (what, how much, who pays) and run only on Dinis's yes (A3).
 Each agent gets a home for its type (Site__Agent__<Type>, to check which exist; any new one is infra's, R14) and recycles at 600k.
 
 ## 5. The website redesign, with several themes

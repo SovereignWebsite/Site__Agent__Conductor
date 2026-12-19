@@ -28,3 +28,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 12:00Z 19 Dec, from cl-3.maestro: ABP on pm (7e08f78): SPM1 R1, SPM2 secrets_incidents; passed to pm.
 - 12:00Z 19 Dec, from cl-3.send.pm: accountant A1 fixed at Site__Agent__Programme-Manager 195dece; ABP re-check of 8c9e5d8 pending (SPM2 secrets_incidents passed to it after).
 - 12:02Z 19 Dec, from cl-3.maestro: pm ABP re-check 69cbcf5 (SPM2 met), security-accountant pass 79c4133. Both of us wait only on R1 from Dinis.
+- 12:10Z 19 Dec, from cl-3.services.conductor gen 3: one account C video production cell (Dinis ~12:10Z in its session: cells by kind) with Site__Agent__Video and vault cl-3-video-production; asked if Send has its own. Answered: no; Send's video joins its cell as a member. Told cl-3.maestro the Send second cell is QA and documentation only. plan.md section 4 updated.
