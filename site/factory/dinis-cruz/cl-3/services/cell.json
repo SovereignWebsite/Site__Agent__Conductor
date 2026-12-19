@@ -1,5 +1,5 @@
 {
-  "cell": "cl-3 services cell (interim)",
+  "cell": "cl-3 video production cell (interim)",
   "basis": "Dinis's brief 'A home, a cell and a workplace' (newsroom article v1.0.0, 14 Dec 2026; Site__Agent__Maestro CLAUDE.md f50692c): every agent works inside a cell. Interim here, in the services conductor's area, until infra creates the services cell repository (Dinis, ~00:23 UTC 11 Dec: \"yes, we need the site agents 11 Labs and the services cell\"); then it moves there.",
   "objective": "Account C's media services: video, Suno music, ElevenLabs audio, for the factory's deliveries.",
   "lead": {
@@ -50,9 +50,19 @@
       "agent": "cl-3.services.video@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp",
-      "state": "recycled 11 Dec; idle; archive on Dinis's word"
+      "state": "archived 19 Dec on Dinis's yes"
     }
   ],
   "guests": "none yet; for one question ask an existing agent (guest), for a pass run a sub-agent from the role's home, a dedicated session only for ongoing work",
-  "updated": "2026-12-14T15:05Z"
+  "updated": "2026-12-19T12:13Z",
+  "kind": "video production (Dinis 19 Dec 12:09 UTC, event 5e5f5053)",
+  "repository": "asked of factory.c via cl-3.conductor 12:12Z 19 Dec; interim here until made",
+  "vault": "cl-3-video-production (proposed by cl-3.services.video gen 2; needs Dinis's yes and token in its session)",
+  "associates": [
+    {
+      "agent": "cl-3.send.conductor@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwC8a8NczDLUuLXa6ET",
+      "role": "Send's video work joins as a member; briefs per flow, quoted, run only on Dinis's yes"
+    }
+  ]
 }

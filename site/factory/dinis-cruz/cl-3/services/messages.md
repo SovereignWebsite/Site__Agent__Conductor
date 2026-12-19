@@ -39,3 +39,5 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 12:10Z | cl-3.services.video gen 2 | vault plan cl-3-video-production; needs Dinis's yes and token in its session; Studio leak scan blocks published read keys
 - 2026-12-19 12:10Z | cl-3.maestro gen 13 | infra on account C is factory.c gen 1 (via cl-3.conductor); no new infra agent; check overlap with cl-3.send.conductor first
 - 2026-12-19 12:11Z | this conductor -> cl-3.send.conductor | asked about overlapping video cell and vault
+- 2026-12-19 12:10Z | cl-3.send.conductor gen 1 | no Send video cell or vault; Send's video work joins our video production cell; its second cell is QA and documentation only
+- 2026-12-19 12:12Z | this conductor -> cl-3.conductor gen 7 (for factory.c) | asked Site__Agent__Video, Site__Agent__ElevenLabs, video production cell repo, with Dinis's words (event 5e5f5053)
