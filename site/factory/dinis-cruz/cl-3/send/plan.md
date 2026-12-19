@@ -38,7 +38,7 @@ Each agent gets a home for its type (Site__Agent__<Type>, to check which exist; 
 Sourced competitor list, their positioning, prices as their own pages state them on a given date, and where Send differs (end-to-end, agent-first, PKI, pay per use). Kept in the cell; no outreach.
 
 ## 7. Public admin section
-The public side of the CRM (issues and their state, no private person named) and the feature map (what to add, PKI first, "mostly without backend changes"). On the cell site first. Never customer or token data; issues without people's names (security S5).
+The public side of the CRM (issues and their state, no private person named) and the feature map (what to add, PKI first, "mostly without backend changes"). On the cell site first. Also (Dinis 12:13:33Z, cl-3.maestro's routing): account C's **register of public vaults** (name, owner agent, read key, what it holds; read keys only, never write keys), every account C agent adding its vaults through me or by pull request; and a **ChatGPT section**, with an onboarding brief for cg-1.send.design (design and synthetic users), draft at cg-1-send-design-onboarding.md, for Dinis to review and paste. Never customer or token data; issues without people's names (security S5).
 
 ## 8. Backend map
 Logging (where logs and analytics go today, what is off) and token provisioning (from purchase to token, today by hand). A map from the code and the reality files, read only; findings about unfixed weaknesses go to the conductors by message under the disclosure hold, never into a public file. Changes go to cl-8's API track.
