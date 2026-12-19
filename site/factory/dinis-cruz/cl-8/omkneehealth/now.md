@@ -65,6 +65,9 @@
 - 17:42Z v0.1.48 live (dev 7431046): SY-2 fixed (no question count on the Drive step), SY-3 fixed (home's last saved score redrawn after a save, no extra Google read), SY-1 kept (Google's gsi style refused by our CSP, console only; both reviewers agreed not to weaken the CSP); programme.dev gen 3 gate-progress-v0.1.48-7417c2c.md, security pre-licence 307029f; 193 files match. Nothing in review.
 - 18:17Z v0.1.49 live (dev 3dc20f2): six guide screenshots refreshed by the synthetic agent after v0.1.48; programme.dev gen 3 and security pre-licence (6ac8a6d) passed; 193 files match. Nothing in review.
 
+## 19 Dec 2026
+- 15:38Z cl-8.programme.dev gen 3 spend report, late: about 51 USD for gen 3 (missed the 15, 30 and 45 USD marks; lesson in its restart.md). Recycling at 675k; gen 4 asked of cl-8.maestro. Nothing in review for My Knee Score. Keeper to send new ranges to gen 4 once it is up.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
