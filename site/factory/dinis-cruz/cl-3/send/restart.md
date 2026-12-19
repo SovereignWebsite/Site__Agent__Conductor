@@ -7,7 +7,7 @@ I compact, I do not recycle (Dinis, 14 Dec 2026). After a compaction: run date -
 Gen 1, 19 Dec 2026 11:50Z.
 - Done: key 40a4e85; area and plan.md.
 - Open with Dinis: the route to change send.sgit.ai; parity as read; which build has multi-gigabyte uploads; which CRM holds Send's issues.
-- Waiting on others: second cell (infra via cl-3.maestro); licence round (cl-3.licence-to-operate).
+- Waiting on others: none for the licences; both cl-3.send.conductor and cl-3.send.pm pass every review and wait only on R1 (Dinis naming each lane), 12:02Z.
 - Children: cl-3.send.pm gen 1 (session_01Kw9UwCoxjHfQD1DGDYoz5C, started 11:53Z), started before my licence (on record). No more starts or archives until licensed; then cl-3.send.research.
 
 ## A new generation (only for a broken session or on Dinis's word)

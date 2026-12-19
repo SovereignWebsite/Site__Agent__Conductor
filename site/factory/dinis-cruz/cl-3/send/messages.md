@@ -27,3 +27,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 12:00Z 19 Dec, from cl-3.send.pm: area complete, reviews answered (be9444c, 2a859b1, 8c9e5d8); title 🟡 🙋.
 - 12:00Z 19 Dec, from cl-3.maestro: ABP on pm (7e08f78): SPM1 R1, SPM2 secrets_incidents; passed to pm.
 - 12:00Z 19 Dec, from cl-3.send.pm: accountant A1 fixed at Site__Agent__Programme-Manager 195dece; ABP re-check of 8c9e5d8 pending (SPM2 secrets_incidents passed to it after).
+- 12:02Z 19 Dec, from cl-3.maestro: pm ABP re-check 69cbcf5 (SPM2 met), security-accountant pass 79c4133. Both of us wait only on R1 from Dinis.
