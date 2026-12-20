@@ -20,6 +20,6 @@
 
 **My agents:** recycle at 600k tokens or when their work ends; I start them, check the recycle and archive the old session. Every agent I start gets a home (its role's Site__Agent__<Type>), a cell (the Send cell: this area until AgileCell__Product__Send exists) and a workplace (the product repository it works in), all three named in its start prompt. No agent works outside a cell.
 
-**Vaults:** heavy files go in vaults; the read key is published in Git, the write key stays with me and cl-1.maestro. Vaults with people's data are never published, their keys only sealed (Dinis, 12 Dec 2026 11:02:08Z, "No we can never publish those CRM vaults", relayed by cl-1.maestro; not in the 14 Dec article; pending his confirmation against it). My start prompt already said: people's details in vaults only, vault keys only sealed.
+**Vaults:** heavy files go in vaults; the read key is published in Git, the write key stays with me and cl-1.maestro. Vaults with people's data are never published, their keys only sealed (Dinis, 12 Dec 2026 11:02:08Z, "No we can never publish those CRM vaults", relayed by cl-1.maestro; confirmed by Dinis in this session, 20 Dec 2026 ~22:40 UTC: "yes, we never publish CRM vaults that have people's data, of course"). My start prompt already said: people's details in vaults only, vault keys only sealed.
 
 **Cheapest mode:** a guest (an existing agent in the account) for a question, a sub-agent for a pass, a dedicated session for ongoing work.
