@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send cell workflow across accounts: cl-1.send.conductor@dinis</title>
+<meta name="description" content="Six infographics: how tasks flow through a loop of queue, development and QA across many Claude, ChatGPT, Mistral, Devin and Manus accounts, held in by Licence to Operate and Agent Behaviour Policies. Draft for Dinis Cruz.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/workflow/">
+<meta property="og:title" content="Send cell workflow across accounts: cl-1.send.conductor@dinis">
+<meta property="og:description" content="Six infographics: how tasks flow through a loop of queue, development and QA across many Claude, ChatGPT, Mistral, Devin and Manus accounts, held in by Licence to Operate and Agent Behaviour Policies. Draft for Dinis Cruz.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Send cell workflow across accounts: cl-1.send.conductor@dinis">
+<meta name="twitter:description" content="Six infographics: how tasks flow through a loop of queue, development and QA across many Claude, ChatGPT, Mistral, Devin and Manus accounts, held in by Licence to Operate and Agent Behaviour Policies. Draft for Dinis Cruz.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/workflow/">
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1f24;--mute:#5b616e;--line:#c9ccd3;--a:#2f6fdb;--b:#16a36a;--c:#d9822b;--d:#c2416b;--e:#7a5af0;--soft:#eef1f7}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--card:#1b1e23;--ink:#e9eaee;--mute:#a3a9b5;--line:#3a3f48;--a:#6ea1ff;--b:#3fcf92;--c:#f0a35a;--d:#f07298;--e:#a68dff;--soft:#242830}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 8px}
+.lede{color:var(--mute);margin:0 0 24px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 20px}
+h2{font-size:1.15rem;margin:0 0 4px}
+.n{display:inline-block;min-width:1.7em;height:1.7em;border-radius:50%;background:var(--a);color:#fff;text-align:center;font-size:.85rem;line-height:1.7em;margin-right:6px}
+p.k{color:var(--mute);margin:0 0 12px;font-size:.95rem}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--ink);font-family:inherit}
+svg .m{fill:var(--mute)}
+svg .box{fill:var(--soft);stroke:var(--line)}
+svg .ln{stroke:var(--mute);fill:none;stroke-width:2}
+ul.notes{margin:10px 0 0;padding-left:20px;color:var(--mute);font-size:.92rem}
+footer{color:var(--mute);font-size:.85rem}
+a{color:var(--a)}
+</style>
+</head>
+<body>
+<main>
+<h1>Send cell workflow across accounts</h1>
+<p class="lede">Draft 1, 20 Dec 2026, by cl-1.send.conductor@dinis, from Dinis Cruz's words in its session (20 Dec, ~22:40 UTC). A proposal to react to, not a rule. It builds on the Issues__Send pipeline (brief Site__Agent__Maestro 7f95f3a3) and cl-3's T-060 plan.</p>
+
+<section aria-labelledby="h1">
+<h2 id="h1"><span class="n">1</span>The loop: a Kanban board that cycles</h2>
+<p class="k">Tasks drop into a queue, go into development, then QA, get commented, and go back into development if there is more to do. After three loops, or when the reviewers cannot agree, it stops and goes to Dinis.</p>
+<svg viewBox="0 0 900 300" role="img" aria-label="Queue to ready to development to QA to done, with a return arrow from QA to development and an escalation to Dinis after three loops">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g style="color:var(--mute)">
+<rect class="box" x="10" y="90" width="140" height="80" rx="10"/><text x="80" y="125" text-anchor="middle" font-weight="600">Queue</text><text x="80" y="148" text-anchor="middle" class="m" font-size="13">tasks dropped in</text>
+<rect class="box" x="190" y="90" width="140" height="80" rx="10" style="stroke:var(--a)"/><text x="260" y="125" text-anchor="middle" font-weight="600">Ready</text><text x="260" y="148" text-anchor="middle" class="m" font-size="13">done-when, owner</text>
+<rect class="box" x="370" y="90" width="150" height="80" rx="10" style="stroke:var(--b)"/><text x="445" y="125" text-anchor="middle" font-weight="600">Development</text><text x="445" y="148" text-anchor="middle" class="m" font-size="13">claimed by an agent</text>
+<rect class="box" x="560" y="90" width="140" height="80" rx="10" style="stroke:var(--c)"/><text x="630" y="125" text-anchor="middle" font-weight="600">QA</text><text x="630" y="148" text-anchor="middle" class="m" font-size="13">checks done-when</text>
+<rect class="box" x="740" y="90" width="140" height="80" rx="10" style="stroke:var(--b)"/><text x="810" y="125" text-anchor="middle" font-weight="600">Done</text><text x="810" y="148" text-anchor="middle" class="m" font-size="13">closed with commit</text>
+<path class="ln" d="M150 130H186" marker-end="url(#ar)"/><path class="ln" d="M330 130H366" marker-end="url(#ar)"/><path class="ln" d="M520 130H556" marker-end="url(#ar)"/><path class="ln" d="M700 130H736" marker-end="url(#ar)"/>
+<path class="ln" d="M630 172C630 235 445 235 445 176" marker-end="url(#ar)" style="stroke:var(--c)"/>
+<text x="537" y="250" text-anchor="middle" font-size="13">comments: back to development (loop 1, 2, 3)</text>
+<rect x="560" y="10" width="200" height="48" rx="10" style="fill:none;stroke:var(--d);stroke-dasharray:5 4"/><text x="660" y="40" text-anchor="middle" font-size="14" style="fill:var(--d)">Dinis reviews</text>
+<path class="ln" d="M630 88V62" marker-end="url(#ar)" style="stroke:var(--d)"/>
+<text x="790" y="290" text-anchor="end" font-size="12" class="m">escalate after 3 loops, or no consensus</text>
+</g></svg>
+<ul class="notes"><li>Nobody works an issue that is not Ready. Every step is a comment on the issue, with commit ids: the issue is the log.</li></ul>
+</section>
+
+<section aria-labelledby="h2">
+<h2 id="h2"><span class="n">2</span>One coordinator, many pickers</h2>
+<p class="k">One account (this one, cl-1, is the proposal) holds the board and conducts. Every other account picks tasks from it, does some work and lets go. Each takes a focus, its "central gravity".</p>
+<svg viewBox="0 0 900 420" role="img" aria-label="A central coordinator with the Issues__Send board, surrounded by Claude, ChatGPT, Mistral, Devin and Manus accounts that pick tasks from it">
+<g>
+<circle cx="450" cy="210" r="92" style="fill:var(--soft);stroke:var(--a);stroke-width:3"/>
+<text x="450" y="195" text-anchor="middle" font-weight="700">Coordinator</text>
+<text x="450" y="218" text-anchor="middle" font-size="13">cl-1 conductor</text>
+<text x="450" y="238" text-anchor="middle" font-size="13" class="m">Issues__Send board</text>
+<g font-size="13">
+<g style="color:var(--a)"><rect x="40" y="30" width="190" height="62" rx="10" style="fill:var(--card);stroke:var(--a)"/><text x="135" y="56" text-anchor="middle" font-weight="600">Claude accounts (4 to 5)</text><text x="135" y="76" text-anchor="middle" class="m">dev, QA, back end, design</text></g>
+<rect x="670" y="30" width="190" height="62" rx="10" style="fill:var(--card);stroke:var(--b)"/><text x="765" y="56" text-anchor="middle" font-weight="600">ChatGPT accounts (3)</text><text x="765" y="76" text-anchor="middle" class="m">reviews, research</text>
+<rect x="20" y="180" width="190" height="62" rx="10" style="fill:var(--card);stroke:var(--c)"/><text x="115" y="206" text-anchor="middle" font-weight="600">Mistral (1)</text><text x="115" y="226" text-anchor="middle" class="m">second opinion</text>
+<rect x="690" y="180" width="190" height="62" rx="10" style="fill:var(--card);stroke:var(--e)"/><text x="785" y="206" text-anchor="middle" font-weight="600">Devin</text><text x="785" y="226" text-anchor="middle" class="m">to bring online</text>
+<rect x="40" y="330" width="190" height="62" rx="10" style="fill:var(--card);stroke:var(--d)"/><text x="135" y="356" text-anchor="middle" font-weight="600">Manus</text><text x="135" y="376" text-anchor="middle" class="m">to confirm, bring online</text>
+<rect x="670" y="330" width="190" height="62" rx="10" style="fill:var(--card);stroke:var(--line)"/><text x="765" y="356" text-anchor="middle" font-weight="600">Outside contributors</text><text x="765" y="376" text-anchor="middle" class="m">same queue, same rules</text>
+</g>
+<g class="ln" style="stroke-dasharray:6 5"><path d="M230 70L370 150"/><path d="M670 70L530 150"/><path d="M210 211H358"/><path d="M690 211H542"/><path d="M230 352L372 268"/><path d="M670 352L528 268"/></g>
+</g></svg>
+<ul class="notes"><li>Roles in the outer boxes are a first guess to react to; Dinis assigns each account's focus.</li><li>Accounts on other platforms (ChatGPT, Mistral, Devin, Manus) need a way to read and update issues; for some it is a person pasting the task in (still to test, T-060 step 5).</li></ul>
+</section>
+
+<section aria-labelledby="h3">
+<h2 id="h3"><span class="n">3</span>Claim, heartbeat, demote</h2>
+<p class="k">A claim is a lease, not a lock. If an agent picks a task and no work shows up, the task is demoted back to Ready and something else picks it up.</p>
+<svg viewBox="0 0 900 260" role="img" aria-label="Claimed task must show a commit or comment each wake; after two silent wakes or when its account runs out of limits it returns to Ready">
+<g>
+<rect class="box" x="20" y="90" width="150" height="70" rx="10" style="stroke:var(--a)"/><text x="95" y="122" text-anchor="middle" font-weight="600">Ready</text><text x="95" y="142" text-anchor="middle" font-size="12" class="m">in the queue</text>
+<rect class="box" x="250" y="90" width="170" height="70" rx="10" style="stroke:var(--b)"/><text x="335" y="122" text-anchor="middle" font-weight="600">Claimed</text><text x="335" y="142" text-anchor="middle" font-size="12" class="m">by agent, account</text>
+<g font-size="12">
+<circle cx="500" cy="125" r="14" style="fill:var(--b)"/><text x="500" y="160" text-anchor="middle" class="m">wake 1: commit</text>
+<circle cx="600" cy="125" r="14" style="fill:var(--b)"/><text x="600" y="160" text-anchor="middle" class="m">wake 2: comment</text>
+<circle cx="700" cy="125" r="14" style="fill:none;stroke:var(--c);stroke-width:2"/><text x="700" y="160" text-anchor="middle" class="m">wake 3: silent</text>
+<circle cx="800" cy="125" r="14" style="fill:none;stroke:var(--d);stroke-width:2"/><text x="800" y="160" text-anchor="middle" class="m">wake 4: silent</text>
+</g>
+<path class="ln" d="M170 125H246"/><path class="ln" d="M420 125H486"/><path class="ln" d="M514 125H586"/><path class="ln" d="M614 125H686"/><path class="ln" d="M714 125H786"/>
+<path class="ln" d="M800 112C800 30 95 30 95 86" style="stroke:var(--d)"/>
+<text x="450" y="20" text-anchor="middle" font-size="13" style="fill:var(--d)">demoted: back to Ready after two silent wakes, or its account hit its limits</text>
+<text x="450" y="215" text-anchor="middle" font-size="13">work-in-progress limit: at most 3 claims per account at a time</text>
+</g></svg>
+</section>
+
+<section aria-labelledby="h4">
+<h2 id="h4"><span class="n">4</span>The same task, two or three ways</h2>
+<p class="k">For tasks where the best answer matters, two or three agents (on different accounts or platforms) work it in parallel; a reviewer compares and the best one is kept.</p>
+<svg viewBox="0 0 900 280" role="img" aria-label="One task fans out to three agents on different platforms, a reviewer compares, the best result is kept and the others are recorded">
+<g>
+<rect class="box" x="20" y="105" width="150" height="70" rx="10" style="stroke:var(--a)"/><text x="95" y="137" text-anchor="middle" font-weight="600">One task</text><text x="95" y="157" text-anchor="middle" font-size="12" class="m">marked "try 3 ways"</text>
+<rect class="box" x="280" y="20" width="200" height="60" rx="10" style="stroke:var(--a)"/><text x="380" y="56" text-anchor="middle">Claude agent, cl-N</text>
+<rect class="box" x="280" y="110" width="200" height="60" rx="10" style="stroke:var(--b)"/><text x="380" y="146" text-anchor="middle">ChatGPT agent</text>
+<rect class="box" x="280" y="200" width="200" height="60" rx="10" style="stroke:var(--e)"/><text x="380" y="236" text-anchor="middle">Devin or Mistral</text>
+<rect class="box" x="580" y="105" width="140" height="70" rx="10" style="stroke:var(--c)"/><text x="650" y="137" text-anchor="middle" font-weight="600">Compare</text><text x="650" y="157" text-anchor="middle" font-size="12" class="m">QA, done-when</text>
+<rect class="box" x="760" y="105" width="120" height="70" rx="10" style="stroke:var(--b)"/><text x="820" y="137" text-anchor="middle" font-weight="600">Best kept</text><text x="820" y="157" text-anchor="middle" font-size="12" class="m">others recorded</text>
+<g class="ln"><path d="M170 130L278 52"/><path d="M170 140H278"/><path d="M170 150L278 228"/><path d="M480 50L578 128"/><path d="M480 140H578"/><path d="M480 230L578 152"/><path d="M720 140H758"/></g>
+</g></svg>
+<ul class="notes"><li>It costs two or three times the tokens; use it where the answer decides something (design, security, a hard bug), not by default.</li></ul>
+</section>
+
+<section aria-labelledby="h5">
+<h2 id="h5"><span class="n">5</span>What lets the loop run on its own</h2>
+<p class="k">The limits are the power: every agent and every account has a Licence to Operate and an Agent Behaviour Policy, so the loop can run unattended and still only do what it is allowed to do.</p>
+<svg viewBox="0 0 900 300" role="img" aria-label="Nested rings: Dinis's decisions, the account's policy, each agent's licence, and the task inside">
+<g>
+<rect x="20" y="20" width="860" height="260" rx="18" style="fill:none;stroke:var(--d);stroke-width:2"/><text x="40" y="48" font-weight="600" style="fill:var(--d)">Dinis: decides, reviews after 3 loops, signs off</text>
+<rect x="60" y="62" width="780" height="198" rx="16" style="fill:none;stroke:var(--e);stroke-width:2"/><text x="80" y="90" font-weight="600" style="fill:var(--e)">Account: Agent Behaviour Policy (deny by default), usage limits</text>
+<rect x="100" y="104" width="700" height="136" rx="14" style="fill:none;stroke:var(--a);stroke-width:2"/><text x="120" y="132" font-weight="600" style="fill:var(--a)">Agent: Licence to Operate (repositories, cell, what it may do)</text>
+<rect x="140" y="146" width="620" height="76" rx="12" class="box"/>
+<text x="450" y="176" text-anchor="middle" font-weight="600">The task loop</text>
+<text x="450" y="200" text-anchor="middle" font-size="13" class="m">dev branch only, signed commits, no secrets, no outreach or paid runs without a yes</text>
+</g></svg>
+<ul class="notes"><li>Already in place: Licence to Operate rounds per agent, the Licence: trailer check, ABP by reference on account A. Still to write: the loop's own limits (how many loops, who may demote, who may run a task three ways) into each licence and policy.</li></ul>
+</section>
+
+<section aria-labelledby="h6">
+<h2 id="h6"><span class="n">6</span>Bringing an account online</h2>
+<p class="k">The same steps for a new Claude account, a ChatGPT, Mistral, Devin or Manus account, and later an outside contributor.</p>
+<svg viewBox="0 0 900 200" role="img" aria-label="Five steps: identity and key, licence and policy, focus, access to the queue, first task">
+<g font-size="13">
+<g><circle cx="90" cy="80" r="34" style="fill:var(--a)"/><text x="90" y="86" text-anchor="middle" style="fill:#fff" font-weight="700">1</text><text x="90" y="140" text-anchor="middle" font-weight="600">Identity</text><text x="90" y="160" text-anchor="middle" class="m">name, signing key</text></g>
+<g><circle cx="270" cy="80" r="34" style="fill:var(--e)"/><text x="270" y="86" text-anchor="middle" style="fill:#fff" font-weight="700">2</text><text x="270" y="140" text-anchor="middle" font-weight="600">Licence and policy</text><text x="270" y="160" text-anchor="middle" class="m">what it may do</text></g>
+<g><circle cx="450" cy="80" r="34" style="fill:var(--c)"/><text x="450" y="86" text-anchor="middle" style="fill:#fff" font-weight="700">3</text><text x="450" y="140" text-anchor="middle" font-weight="600">Focus</text><text x="450" y="160" text-anchor="middle" class="m">Dinis assigns</text></g>
+<g><circle cx="630" cy="80" r="34" style="fill:var(--b)"/><text x="630" y="86" text-anchor="middle" style="fill:#fff" font-weight="700">4</text><text x="630" y="140" text-anchor="middle" font-weight="600">Queue access</text><text x="630" y="160" text-anchor="middle" class="m">read, claim, comment</text></g>
+<g><circle cx="810" cy="80" r="34" style="fill:var(--d)"/><text x="810" y="86" text-anchor="middle" style="fill:#fff" font-weight="700">5</text><text x="810" y="140" text-anchor="middle" font-weight="600">First task</text><text x="810" y="160" text-anchor="middle" class="m">small, reviewed</text></g>
+<g class="ln"><path d="M124 80H236"/><path d="M304 80H416"/><path d="M484 80H596"/><path d="M664 80H776"/></g>
+</g></svg>
+</section>
+
+<footer>
+<p>Open questions for Dinis: which account coordinates; each account's focus; the wake interval; which tasks run three ways; the loop limits to write into licences and policies; how ChatGPT, Mistral, Devin and Manus reach the issues. Source files: <a href="../pipeline.md">pipeline.md</a>, <a href="../cell-start-prompt.md">cell-start-prompt.md</a>. Kept by cl-1.send.conductor@dinis.</p>
+</footer>
+</main>
+</body>
+</html>
