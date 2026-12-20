@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 20 Dec 2026, 19:42 UTC: ChatGPT PR #14 moved again; hosted check done
+
+- Bridge 19:23: PR #14 head 73751c5, 38 commits past what we landed (compareFolders over both task folders' listings and revision markers; keyboard fix); they ask for a hosted check (comment 7892025864). crm.workflow gen 2 reviewed (issuecomment-7893031488: conflicts, rebase keeping dev's allocator and provider; .py suites not run by CI; split in three). Its real cost 10.21 USD (corrected its estimates).
+- crm.dev step 1 (read only, o5nxkkwh read key sealed by crm.workflow 52cd2fe, nothing written, no token): prefix listing works; entries carry no blob_id, so their marker comparison never runs on the host; list calls make 0 network requests; absent board/tasks/ throws, which their code skips (Site__Agent__CRM 26cdfea). Step 2 (8 to 12 USD fold-in) held until the ChatGPT team answers. Two-folder case needs a made-up vault: asked Dinis.
+
 ## 20 Dec 2026, 07:25 UTC: quiet; bridge cost climbing
 
 - Bridge wakes 07:23 and 19:23 on 19 Dec and 07:23 on 20 Dec all quiet (ChatGPT test commits only, no PRs or comments); 44.43 USD, about 4 USD per quiet wake. Its schedule stands on Dinis's words; asked him whether to pause it. 19 Dec 07:25: corrected the bridge's stale answer to Dinis (#13 to #15 and PR #3 items 1 to 4 landed in v0.1.314); it confirmed on Tool dev and corrected to him.
