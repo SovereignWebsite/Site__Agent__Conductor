@@ -30,7 +30,32 @@
     ],
     "cell": "SovereignWebsite/AgileCell__Product__Send (suggested; needs Dinis's yes in cl-1.infra's session)"
   },
-  "team": [],
+  "team": [
+    {
+      "agent": "cl-1.send.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC",
+      "home": "SovereignWebsite/Site__Agent__Dev (cl-1/send.dev/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "workplace": "SGit-AI/SGit-AI__Website__Send (+__API), the-cyber-boardroom/SGraph-AI__App__Send (read only until SEND-R1)",
+      "started": "2026-12-20T22:41Z",
+      "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\"",
+      "start_prompt": "start-prompts/cl-1.send.dev-gen1.md (6217a15b)",
+      "state": "onboarding"
+    },
+    {
+      "agent": "cl-1.send.website@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
+      "home": "SovereignWebsite/Site__Agent__Sites (cl-1/send.website/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "workplace": "SGit-AI/SGit-AI__Website__Send (read only until SEND-R1)",
+      "started": "2026-12-20T22:41Z",
+      "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\" (read as cl-1.send.website)",
+      "start_prompt": "start-prompts/cl-1.send.website-gen1.md (6217a15b)",
+      "state": "onboarding"
+    }
+  ],
   "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",
   "waiting_on": [
     {
@@ -39,17 +64,12 @@
       "since": "2026-12-10T20:26Z"
     },
     {
-      "what": "Dinis's yes in this session to start cl-1.send.dev and cl-1.send.website (cl-1.decisions decided a), 04d6724)",
+      "what": "the QR-code memo Dinis mentioned (not found in the repositories read)",
       "who": "Dinis",
-      "since": "2026-12-10T20:31Z"
-    },
-    {
-      "what": "whether the three token issues stay in the public product-map.md",
-      "who": "Dinis",
-      "since": "2026-12-10T20:31Z"
+      "since": "2026-12-20T22:41Z"
     }
   ],
-  "updated": "2026-12-10T20:31Z",
+  "updated": "2026-12-20T22:41Z",
   "files": {
     "charter": "charter.md",
     "backlog": "backlog.md",

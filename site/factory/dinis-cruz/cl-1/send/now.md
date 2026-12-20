@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; no sessions started; this session at 20:30Z (get_session): 141k context tokens, cost_usd 3.75 on account A limits.
+Cost: no paid tools used; sessions started: 2 (cl-1.send.dev, cl-1.send.website, 20 Dec); this session at 22:40Z: ~353k context tokens, cost_usd 23.34 on account A limits.
+
+## 2026-12-20 22:41Z
+- Dinis in this session (~22:40Z): yes to start cl-1.send.dev and cl-1.send.website (his words "CL1 sell website", read as send.website). Started 22:41Z: cl-1.send.dev gen 1 and cl-1.send.website gen 1 (prompts 6217a15b). Investor one-pager retired; people's-data vaults never published (confirmed). Token issues: he reads them as weak tokens and wants to move towards QR codes; asked which memo (not found). Usage near limit.
 
 ## 2026-12-20 22:39Z
 - Dinis in this session (~22:37Z): visualise the multi-account workflow as infographics (queue, development, QA loop; review after 3 loops or no consensus; one coordinator account, others pick; demote a silent claim; same task by 2 or 3 agents; Licence to Operate and ABP as the limits that let loops run; bring Claude, ChatGPT, Mistral, Devin and Manus accounts online; outside contributors). Made workflow/index.html (six SVG panels, no paid tools); his operating-model, ABP and licence points passed to cl-1.maestro (across accounts).
