@@ -43,3 +43,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 16:50Z 20 Dec, from cl-3.send.pm: all-public update at Site__Agent__Programme-Manager 153659a; draft.json valid, 47 issues. Linked in the plan.
 - 18:07Z 20 Dec, from cl-3.maestro: T-060 approved (Dinis ~18:05Z: implement it; accounts and platforms ChatGPT, Claude, Mistral); factory.c asked for Issues__Send; sessions reach repository REST only. Draft 4 written 18:07Z; files asked of cl-3.send.pm (send-pm/issues/impl/).
 - 18:10Z 20 Dec, from cl-3.send.pm: T-060 files ready at Site__Agent__Programme-Manager 1b229a9, bad1674 (forms, 27 labels, 6 milestones, import.py dry-run default, add-to-project and twin workflows). Spot-checked and linked in the plan.
+- 19:57Z 20 Dec, from cl-3.conductor gen 7: AgileCell__Docs__SGit-Send, AgileCell__Backend__SGit-Send and Issues__Send created by factory.c on Dinis's yes (IaC 8105ba8); verified by ls-remote 19:57Z.

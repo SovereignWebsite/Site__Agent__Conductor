@@ -31,14 +31,26 @@
   "cells": [
     {
       "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
-      "role": "development cell (shared with cl-8.send.conductor gen 5, lead, and cl-1.send.conductor gen 1)",
-      "access": "read (clone); attach for push only when needed",
-      "checked": "2026-12-19T11:50Z clone depth 1, dev ffadc08"
+      "role": "development cell",
+      "access": "read (clone); attach for push only when needed"
     },
     {
-      "repo": "(second cell, QA, documentation, video)",
-      "role": "asked of infra by cl-3.maestro",
-      "access": "none yet"
+      "repo": "SovereignWebsite/AgileCell__Docs__SGit-Send",
+      "role": "QA and documentation cell; keeper and design",
+      "access": "read (clone); attach for push after licence",
+      "checked": "2026-12-20T19:57Z ls-remote dev 3ee5378"
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Backend__SGit-Send",
+      "role": "back-end cell; keeper and design",
+      "access": "read (clone); attach for push after licence",
+      "checked": "2026-12-20T19:57Z ls-remote dev d9a9491"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "role": "Send issues (T-060), public",
+      "access": "read (clone); attach for push after licence",
+      "checked": "2026-12-20T19:57Z ls-remote dev bca8128"
     }
   ],
   "working_repositories": [
@@ -118,7 +130,7 @@
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",
   "public_repositories": "Every repository listed here is public; this agent never creates, deletes, renames or changes the visibility of a repository (R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-19T12:00Z",
+  "updated_at": "2026-12-20T19:57Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model_by_role": {
     "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",

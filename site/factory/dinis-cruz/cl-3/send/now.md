@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-20 19:57Z: cells and Issues__Send exist
+- cl-3.conductor gen 7: factory.c created SovereignWebsite/AgileCell__Docs__SGit-Send and AgileCell__Backend__SGit-Send (me keeper and design, cl-3.conductor maintainer) and Issues__Send, on Dinis's yes (IaC 8105ba8). Checked by ls-remote: dev 3ee5378, d9a9491, bca8128. Not attached: attaching and pushing wait on my licence (R1).
+- T-060 since 13:05Z: drafts 1 to 4 (710d22c to f26fe97), approved by Dinis ~18:05Z; implementation files ready at cl-3.send.pm's 1b229a9, bad1674, spot-checked (6b2f489).
+
 ## 2026-12-20 13:07Z: T-060 GitHub Issues plan (proposal)
 - cl-3.maestro gen 13 relayed Dinis (~13:03Z 20 Dec, its session): apply the article "GitHub Issues as our coordination layer" to the Send work; an action plan with repositories, projects, workflows and other GitHub features. Brief 479e6f5 and the article read in full.
 - Draft 1: github-issues-plan.md (one private Issues__Send repository, hub project owned by an organisation with a Send view, 8 types and 5 fields, a 4-level tree, CI adds to the project, nightly Issues-FS twin in the .issues/ format, 10 yes items). Proposal only: nothing created. cl-3.send.pm asked for issue-tree.md.

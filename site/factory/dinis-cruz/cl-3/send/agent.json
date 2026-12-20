@@ -26,7 +26,9 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "cells": [
       "SovereignWebsite/AgileCell__App__SGit-Send (development cell; read by clone, attach to push only)",
-      "second cell (QA, documentation, video): asked of infra by cl-3.maestro"
+      "SovereignWebsite/AgileCell__Docs__SGit-Send (QA and documentation; keeper and design: me; maintainer cl-3.conductor; created by factory.c, IaC 8105ba8; dev 3ee5378)",
+      "SovereignWebsite/AgileCell__Backend__SGit-Send (back end; keeper and design: me; maintainer cl-3.conductor; dev d9a9491)",
+      "SovereignWebsite/Issues__Send (Send issues, public; dev bca8128)"
     ],
     "work": [
       "the-cyber-boardroom/SGraph-AI__App__Send (read)",
@@ -66,11 +68,6 @@
       "since": "2026-12-19T11:50Z"
     },
     {
-      "what": "AgileCell__Docs__SGit-Send (QA and documentation; drafted and validated by infra): created once Dinis says so in infra's session",
-      "who": "Dinis (in infra's session)",
-      "since": "2026-12-19T11:50Z"
-    },
-    {
       "what": "licence round (joined directly)",
       "who": "cl-3.licence-to-operate, session_01Kw9UwE9NZMbE2AfuiAhzYz",
       "since": "2026-12-19T11:53Z"
@@ -81,7 +78,7 @@
       "since": "2026-12-19T11:55Z"
     }
   ],
-  "updated": "2026-12-19T12:00Z",
+  "updated": "2026-12-20T19:57Z",
   "files": {
     "plan": "plan.md",
     "start_prompt": "start-prompts/cl-3.send.conductor-gen1.md"
