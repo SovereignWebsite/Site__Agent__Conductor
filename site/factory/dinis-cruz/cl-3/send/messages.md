@@ -41,3 +41,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 13:08Z 20 Dec, from cl-3.send.pm: project fields need GraphQL; values go as labels in the issue form, CI copies them. Added to the plan.
 - 16:50Z 20 Dec, from cl-3.maestro: Dinis ~16:47Z: everything public (the article's private repo was a mistake); a fully set up GitHub Issues is something we sell; mock it up; maestro publishes the plan as a page. Draft 3 written 16:49Z.
 - 16:50Z 20 Dec, from cl-3.send.pm: all-public update at Site__Agent__Programme-Manager 153659a; draft.json valid, 47 issues. Linked in the plan.
+- 18:07Z 20 Dec, from cl-3.maestro: T-060 approved (Dinis ~18:05Z: implement it; accounts and platforms ChatGPT, Claude, Mistral); factory.c asked for Issues__Send; sessions reach repository REST only. Draft 4 written 18:07Z; files asked of cl-3.send.pm (send-pm/issues/impl/).
