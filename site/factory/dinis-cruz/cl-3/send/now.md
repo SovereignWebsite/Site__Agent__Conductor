@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-20 13:07Z: T-060 GitHub Issues plan (proposal)
+- cl-3.maestro gen 13 relayed Dinis (~13:03Z 20 Dec, its session): apply the article "GitHub Issues as our coordination layer" to the Send work; an action plan with repositories, projects, workflows and other GitHub features. Brief 479e6f5 and the article read in full.
+- Draft 1: github-issues-plan.md (one private Issues__Send repository, hub project owned by an organisation with a Send view, 8 types and 5 fields, a 4-level tree, CI adds to the project, nightly Issues-FS twin in the .issues/ format, 10 yes items). Proposal only: nothing created. cl-3.send.pm asked for issue-tree.md.
+- Not checked: repository settings other than my home's (gh api 403 for the others from this session).
+
 ## 2026-12-19 13:16Z: QA and synthetic users brief
 - Dinis 13:09:53Z and 13:15:15Z (events e4d5da36, 4c3d609c), via cl-3.services.conductor, read verbatim at source (bf2ef26): QA and synthetic users first pass at both sites, side-by-side comparison presentation, synthetic users debrief, the synthetic users model. Planned in plan.md section 12; qa and synthetic move up in the start order. "Conductor conducts" taken into role.md. Public vault register started (1bdc809). Nothing started: not licensed.
 
