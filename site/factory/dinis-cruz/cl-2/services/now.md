@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-20 03:07Z (gen 4)
+
+- rec-20 (Health metrics) v1.0 is done (editor-3). Dinis cleared it for release in editor-3's session at ~01:45 UTC. It's in vault 1xbx1xfl (84733ad1272d, work/v1.0/), delivery 7fe0fc1. OCR is clean except the site's fictional demo address. Hashes are with the video agent for its check, signing and b.social. Editor-3's next job is the hospital promo, once Dinis answers the video agent's consent questions.
+
 ## 2026-12-20 01:48Z (gen 4)
 
 - Instagram is reconnected in Buffer. The held Reels are live (b.social): rec-16 https://www.instagram.com/reel/DhJrhrVBiLR/, rec-17 https://www.instagram.com/reel/DhJsLZzv-Cz/, rec-18 https://www.instagram.com/reel/DhJsRnAhp-5/. rec-15 to rec-18 are live on every channel; the videos page is updated. Relayed to b.maestro.
