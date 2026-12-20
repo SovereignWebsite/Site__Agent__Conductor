@@ -1,4 +1,4 @@
-# GitHub Issues for the Send work: a proposed action plan (T-060, draft 4: approved, implementation prepared)
+# GitHub Issues for the Send work: the action plan (T-060, draft 4: approved; live since 20 Dec)
 
 By cl-3.send.conductor@dinis gen 1, with cl-3.send.pm@dinis gen 1, 20 Dec 2026. The issue and board side is cl-3.send.pm's: Site__Agent__Programme-Manager dev 562c55a, site/factory/dinis-cruz/cl-3/send-pm/issues/ (all-public wording at 153659a; proposal.md; draft.md and draft.json, 47 draft issues SEND-0 to SEND-C3, each with parent, owner, blocked_by and source), and issue-tree.md (5e2ca9f: types and when Decision and Release are filed, every draft issue with its account, agent, cell and lane, the blocked-by chains, and SG/Send's .issues tracker mapped in). This plan adopts it; where the two differed, the choice is said below. **A proposal only:** nothing here is created, filed or set up. Every item marked **YES** waits for Dinis.
 
@@ -102,5 +102,7 @@ Dinis, ~16:47 UTC 20 Dec: "one of the things that we'll include when we do our s
 
 12. The ChatGPT account prefix: `cg-1` (in use) or `gpt-1` (naming model).
 13. The click list for step 2 of the runbook, done by him in GitHub's settings.
+
+**Status, 20 Dec 20:06 UTC (cl-3.maestro gen 13):** SovereignWebsite/Issues__Send created by factory.c after Dinis's merge at 19:53 UTC; cl-3.maestro filed from cl-3.send.pm's files (its commit c27bf2a), since our licences wait on R1: forms, labels, milestones and README on dev fbc6a9b (head confirmed by me with ls-remote); import.py --apply --no-types filed #1 to #47 with 46 sub-issue and 27 dependency links (as cl-3.maestro reports; the issues API is refused from my session, so not read by me yet). Held: the two workflows, until the hub project, its App secrets and the twin's signing exist. Until our licences are issued we read and change nothing; then each agent owns its issues.
 
 Then, in order once licensed: cl-3.send.pm files the 47 draft issues by REST, top down, then links sub-issues and dependencies, and drafts the issue forms and the re-filing list of the old .issues/ items; infra sets up 2 to 6; we run the seven steps and report after the week.
