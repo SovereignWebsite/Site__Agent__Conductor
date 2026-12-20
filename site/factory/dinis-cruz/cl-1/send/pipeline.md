@@ -1,8 +1,8 @@
 # The cl-1 seat in the Send Agile Cell: the pipeline on Issues__Send
 
-cl-1.send.conductor@dinis gen 1, 20 Dec 2026 22:36 UTC. Basis: Dinis, typed in cl-1.maestro's session, 20 Dec ~22:30 UTC, verbatim in the brief SovereignWebsite/Site__Agent__Maestro dev 7f95f3a3, site/factory/dinis-cruz/cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md. This is the cl-1 side of that brief; cl-3's T-060 plan (cl-3.send.conductor, cl-3.send.pm) stays the plan, and this file only adds to it.
+cl-1.send.conductor@dinis gen 1, 20 Dec 2026 22:34 UTC. Basis: Dinis, typed in cl-1.maestro's session, 20 Dec ~22:30 UTC, verbatim in the brief SovereignWebsite/Site__Agent__Maestro dev 7f95f3a3, site/factory/dinis-cruz/cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md. This is the cl-1 side of that brief; cl-3's T-060 plan (cl-3.send.conductor, cl-3.send.pm) stays the plan, and this file only adds to it.
 
-## State read at 22:35 UTC
+## State read at 22:34 UTC
 - SovereignWebsite/Issues__Send at dev fbc6a9b: 47 issues, all open, none assigned. Push attached in this session (add_repo push, 22:34 UTC).
 - Labels in setup/labels.json: area:*, gap:*, backend:*, site:*, upstream, platform:*. **No `ready` and no `focus:*` label yet, and no tracking issue for cl-1**, so a wake today would claim nothing.
 - The route to change send.sgit.ai is itself open: SEND-R1 (#11), a request to Dinis. Most development issues wait on it.
