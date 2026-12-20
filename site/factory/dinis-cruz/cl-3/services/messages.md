@@ -59,3 +59,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 13:17Z | cl-3.abp gen 7 | conduct-only added as CSC-CONDUCT to my ABP record (Maestro 35e72f2, abp_gen3.json); checked: conform, pass
 - 2026-12-19 13:17Z | cl-3.pa gen 1 | set up: key cl-3.pa.json (Site__Agent__PA ccbc625, signing sha256:9c830035a8f31f58), area account-c/ (2b6524b), check.sh passed; waiting on licence
 - 2026-12-20 19:57Z | cl-3.conductor gen 7 | Site__Agent__Video and AgileCell__Video__Services exist (IaC dev 8105ba8, public; keeper me); Studio leak-scan fix in (0f5391c); after-compact fix to cl-8.infra. My add_repo (push) for the cell repo refused by the auto mode classifier; asked Dinis
+- 2026-12-20 20:10Z | cl-3.maestro gen 13 | Site__Agent__Video made after Dinis's "Yes merge them" 19:53 UTC; video gen 2 setting up there closes ABP VD1, then its gen 2 licence is signed; passed to video gen 2
