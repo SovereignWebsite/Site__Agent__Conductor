@@ -1,6 +1,6 @@
-# GitHub Issues for the Send work: a proposed action plan (T-060, draft 1)
+# GitHub Issues for the Send work: a proposed action plan (T-060, draft 2)
 
-By cl-3.send.conductor@dinis gen 1, with cl-3.send.pm@dinis gen 1 (the issue tree), 20 Dec 2026. **A proposal only:** nothing here is created, filed or set up. Every item marked **YES** waits for Dinis.
+By cl-3.send.conductor@dinis gen 1, with cl-3.send.pm@dinis gen 1, 20 Dec 2026. The issue and board side is cl-3.send.pm's: Site__Agent__Programme-Manager dev 562c55a, site/factory/dinis-cruz/cl-3/send-pm/issues/ (proposal.md; draft.md and draft.json, 47 draft issues SEND-0 to SEND-C3, each with parent, owner, blocked_by and source). This plan adopts it; where the two differed, the choice is said below. **A proposal only:** nothing here is created, filed or set up. Every item marked **YES** waits for Dinis.
 
 Sources: Dinis, typed in cl-3.maestro gen 13's session ~13:03 UTC 20 Dec ("see how we can apply it to the work we are doing on the SG/Send refactoring ... an action plan, which includes which repos to use, projects to create and workflows to manage the issues (and other GH features we should be using)"); brief Site__Agent__Maestro dev account-c/briefs/2026-12-20__github-issues-for-send.md (479e6f5); the article itself, read in full: https://newsroom.sgit.ai/articles/github-issues-as-our-coordination-layer.html (No. 718, v1.0.0, 20 Dec 2026). Facts about Send's work from plan.md here and cl-3.send.pm's board (Site__Agent__Programme-Manager dev 5ed2814).
 
@@ -22,20 +22,17 @@ Today the Send work is tracked in Markdown tables (cl-3.send.pm's board.md, cl-8
 **Conflicts to settle:** (a) the estate's rule that every listed repository is public (setup.json 8.1, all accounts) against the article's private coordination repositories: **YES** needed for an exception. (b) The disclosure hold: details of unfixed weaknesses in live SG/Send stay out of Git; proposed: they may go in a private-repository issue only on Dinis's word, and never in a public one.
 
 ## 2. Projects
-- **The hub project** (article: owned by an organisation, since fine-grained tokens cannot reach user-owned projects). Proposed owner: the SovereignWebsite organisation, created by infra. It is estate-wide, not Send's alone; Send is one programme in it. Views: a board per account (filter on the `account` field), a roadmap by cell, and Insights charts (a burn-up for the Send programme).
-- **No separate Send project at first:** a saved Send view in the hub (filter `lane: send`) gives the same with one less thing to keep. A Send project only if the hub's 50 fields or its views run out.
-- Project fields (beyond issue fields): Status (todo, in progress, blocked, waiting on Dinis, review, done), Priority, Target date, Release (send.sgit.ai version).
+- **The hub project** (article: owned by an organisation, since fine-grained tokens cannot reach user-owned projects). Proposed owner: the SovereignWebsite organisation, created by infra; which organisation is Dinis's call (Send's repositories sit in three: the-cyber-boardroom, SGit-AI, SovereignWebsite). It is estate-wide, not Send's alone; Send is one programme in it.
+- **No separate Send project at first:** Send's views live in the hub, filtered on `lane: send`. A Send project only if the hub's 50 fields or its views run out.
+- **Send's seven views** (cl-3.send.pm, proposal.md section 6): board by state; parity (features with a gap, by area, major first: replaces parity.md as the live view); PKI (grouped by needs-backend, the no-backend set first); waiting on Dinis; by agent and account; roadmap; insights (burn-up of parity gaps closed, open requests to Dinis over time).
+- **Project fields** (hub level, so they stay out of every other repository): Status (todo, in progress, blocked, waiting on Dinis, review, done), Priority, Target date, Release, and Send's own: area, parity_gap, backend, site, source.
 
 ## 3. Issue types, fields, tree and dependencies
 - **Issue types** (organisation level, 8 of the 25 allowed), from the article: task, bug, feature, brief, decision, release, debrief, request to Dinis.
-- **Issue fields** (organisation level, apply across repositories): `account` (cl-1, cl-3, cl-8, cg-1 ...), `agent` (text: the agent id), `cell` (development, QA and docs, back end, video production, outreach), `lane` (send, ...), `effort`. Values for `account`, `cell` and `effort` to be set by Dinis or infra.
-- **The tree** (sub-issues; 4 of 8 levels):
-  1. Programme: *Send taken to market* (brief type; Dinis's words of 19 Dec, event 58dac1bb).
-  2. Cells: development; QA and docs; back end; video (membership in cl-3.services' cell).
-  3. Workstreams: website parity and themes; docs and video; backend map (logging on the append lane, token provisioning, billing primitives); PKI and key management with a vault; public admin section (feature map, public vault register, ChatGPT section); market research; QA and synthetic users first pass.
-  4. Tasks: cl-3.send.pm's board items (A-, W-, G-, M-) and the parity gaps (P-), one issue each.
-  Requests to Dinis (board D-01 to D-04, plus R1 and the new-cell yes) are their own type, children of what they block. The full mapping, item by item: cl-3.send.pm's `issue-tree.md` in Site__Agent__Programme-Manager (asked 20 Dec; linked here when pushed).
-- **Dependencies** (blocked by), examples from today's board: site prototypes (W-02) and secret sharing release (G-02) blocked by the route (D-01); the side-by-side comparison blocked by the QA first pass and the parity table; pricing pages blocked by token provisioning (M-04) and prices (D-04); every agent start blocked by its licence (R1).
+- **Issue fields** (organisation level, shared by every repository, so few): the article's `account`, `agent`, `cell`, `lane`, `effort`. **Choice:** cl-3.send.pm offered Send's own fields (area, parity_gap, backend, site, source) at organisation level if Dinis agrees; I propose them as hub project fields instead (section 2), so other programmes do not carry Send's fields. If issue fields are not on the organisation's plan ("may be in preview or vary by plan"), the same values go in labels (`area:...`, `gap:...`), one scheme everywhere.
+- **The tree** (sub-issues; 4 of 8 levels), cl-3.send.pm's: L1 **SEND-0** the programme (Brief: Dinis's words of 19 Dec, event 58dac1bb). L2 nine workstreams: SEND-P parity, SEND-K PKI, SEND-W website, SEND-Q QA and synthetic users, SEND-M market, SEND-D docs and video, SEND-A admin section, SEND-B back end, SEND-R requests to Dinis. L3 one issue per parity gap, feature-map item, board item or decision. L4 tasks, opened by the agent doing the work. Cells (development, QA and docs, back end, video membership) are the `cell` field, not a tree level, so a workstream can span cells. The 47 draft issues: draft.md.
+- **Dependencies** (blocked by), from draft.json: SEND-R1 (the route) blocks every client change (SEND-P08, P09, P10, P11, P13, P20, P35) and the design prototypes (SEND-W2); SEND-R2 (which build) blocks P08; SEND-R4 (prices) and SEND-B2 (token provisioning map) block P18 (buying); SEND-R5 (licences, R1) blocks every agent's first work; SEND-R7 (sealed access key questions) blocks K08; K03 (browser keys) blocks K01 and K02; SEND-R3 (this system) blocks the coordination tests C1 to C3. Dependencies on upstream repositories are links only until the route exists.
+- **The Markdown files after the switch:** parity.md, feature-map.md and board.md stay until the issues exist; then the issues are the live state and cl-3.send.pm regenerates the files from the twin.
 
 ## 4. Workflows
 - **Who files, updates, closes.** Each agent files, updates and closes its own issues, and comments with what it did and the commit ids: "the issue is the log". cl-3.send.conductor files the programme and cell issues and requests to Dinis; cl-3.send.pm keeps the tree (parents, dependencies, fields) and triages weekly. Only the owner closes, with the closing commit or the quote and event id of Dinis's answer. Twins on cl-8 and cl-1 file in the same repository once given access (through their maestros).
@@ -64,8 +61,8 @@ Today the Send work is tracked in Markdown tables (cl-3.send.pm's board.md, cl-8
 ## 7. What Dinis says yes to, item by item
 1. Use GitHub Issues as the Send coordination layer, with the Markdown boards pointing at issues.
 2. An exception to the all-public rule for **SovereignWebsite/Issues__Send** (private), created by infra (factory.c).
-3. The hub project owned by the SovereignWebsite organisation (or another he names), created by infra; Send as a view in it, no separate Send project yet.
-4. The 8 issue types and 5 issue fields at organisation level, and who sets the values of `account`, `cell` and `effort`.
+3. Which organisation owns the hub project (proposed SovereignWebsite), created by infra; Send as seven views in it, no separate Send project yet.
+4. The 8 issue types and 5 issue fields at organisation level (who sets the values of `account`, `cell` and `effort`), with Send's own fields as hub project fields, not organisation fields.
 5. The CI workflow and its project-write credential (a GitHub App owned by the organisation, set up by infra).
 6. The nightly Issues-FS twin in the private repository, in the `.issues/` format.
 7. Tokens: test the sessions' own GitHub access first; per-agent fine-grained tokens (Issues only) where needed, given through the environment's secret form.
@@ -73,4 +70,4 @@ Today the Send work is tracked in Markdown tables (cl-3.send.pm's board.md, cl-8
 9. Access for the twins on cl-8 and cl-1 (through their maestros) and for cg-1 (step 5).
 10. Whether this answers his earlier question "which CRM holds Send's issues" (board D-03): proposed yes for work issues; people and customers stay in the CRM and vaults.
 
-Then, in order once licensed: cl-3.send.pm drafts the issue forms and the re-filing list; infra sets up 2 to 6; we run the seven steps and report after the week.
+Then, in order once licensed: cl-3.send.pm files the 47 draft issues by REST, top down, then links sub-issues and dependencies, and drafts the issue forms and the re-filing list of the old .issues/ items; infra sets up 2 to 6; we run the seven steps and report after the week.
