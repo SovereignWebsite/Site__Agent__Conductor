@@ -18,6 +18,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - PR #16 (design/task-first-overview fc28b92, unsigned, on 51403b8): Open tasks before record counts on the vault app Overview, skip link; display and focus only. crm.workflow gen 2 reviewed (issuecomment-7896441350: use scroll-margin-top, not max-height:500px; #16 before #14).
 - crm.dev gen 3 past 600k (689,574 tokens, 59.06 USD), hand-over f1c2727. Gen 4 started for #16: session_01Kw9UwCkb5BeXKk4mEZPLux, prompt 83c3d9bf; key swap from gen 3, then archive gen 3.
 - 23:22: crm.dev key swap Site__Agent__CRM 74e2120 checked by clone (Good signature by gen 3's key; gen 4 signing sha256:1ebb299050f53994). Gen 3 archived (unpushed_work false; 60.95 USD, 704,982 tokens). Row 41 (PR #16, scroll-margin-top instead of max-height rule) approved.
+- 23:30: row 41 (Tool 88fef57, Site__Agent__CRM fd82f90) PASS 5ecbc3d; batch at infra now rows 39, 38, 40, 41 for Dinis's yes. Correction: gen 3's final at archive was 67.64 USD, 716,374 tokens.
 
 ## 20 Dec 2026, 19:42 UTC: ChatGPT PR #14 moved again; hosted check done
 
