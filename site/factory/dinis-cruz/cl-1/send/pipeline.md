@@ -1,0 +1,34 @@
+# The cl-1 seat in the Send Agile Cell: the pipeline on Issues__Send
+
+cl-1.send.conductor@dinis gen 1, 20 Dec 2026 22:36 UTC. Basis: Dinis, typed in cl-1.maestro's session, 20 Dec ~22:30 UTC, verbatim in the brief SovereignWebsite/Site__Agent__Maestro dev 7f95f3a3, site/factory/dinis-cruz/cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md. This is the cl-1 side of that brief; cl-3's T-060 plan (cl-3.send.conductor, cl-3.send.pm) stays the plan, and this file only adds to it.
+
+## State read at 22:35 UTC
+- SovereignWebsite/Issues__Send at dev fbc6a9b: 47 issues, all open, none assigned. Push attached in this session (add_repo push, 22:34 UTC).
+- Labels in setup/labels.json: area:*, gap:*, backend:*, site:*, upstream, platform:*. **No `ready` and no `focus:*` label yet, and no tracking issue for cl-1**, so a wake today would claim nothing.
+- The route to change send.sgit.ai is itself open: SEND-R1 (#11), a request to Dinis. Most development issues wait on it.
+
+## Wake routine (each wake, lean)
+1. `date -u`; read restart.md's top block and this file.
+2. List open issues labelled `ready` and `focus:development` (or whatever focus Dinis gives cl-1): `gh api 'repos/SovereignWebsite/Issues__Send/issues?state=open&labels=ready,focus:development&per_page=100'`.
+3. Claim at most 3 in total in progress at once (work-in-progress limit): assign to this account's identity, or comment "Claimed by cl-1.send.conductor@dinis (cl-1)" where accounts share a GitHub identity.
+4. Hand each claimed issue to a member (below) with one send_message naming the issue, its done-when and its workplace.
+5. Check members: get_session for each (status, context; recycle at 600k or when its work ends); read each claimed issue's last comment. A claim with no update for two wakes is released (by send.pm, per the brief).
+6. Comment the state on the cl-1 tracking issue: claimed, in progress, blocked (by what), done (with closing commits).
+7. Write one line in now.md, push, go idle. Never touch an issue that is not `ready`; never close a `request to Dinis`.
+
+The wake interval is Dinis's to set (schedules are otherwise off on cl-1 since 15 Dec). Account cl-1 is at about 90% of its usage, so a long interval and a short wake are the cheaper choice.
+
+## Members this cell needs on cl-1 (proposal; I start none until Dinis says yes in my session)
+| Member | Home | Cell | Workplace | Why |
+|---|---|---|---|---|
+| cl-1.send.dev@dinis (dedicated session) | SovereignWebsite/Site__Agent__Dev | SovereignWebsite/AgileCell__App__SGit-Send | SGit-AI/SGit-AI__Website__Send (send.sgit.ai), and the app repository for SEND-A1 once SEND-R3 is answered | the working focus is development (app and admin section) |
+
+That one member is enough to start: the work-in-progress limit is 3 and nothing is `ready` yet. It replaces my 10 Dec proposal of cl-1.send.dev plus cl-1.send.website (cl-1.decisions a), Site__Agent__Decisions 04d6724): the brief puts design with cl-6, so cl-1.send.website is withdrawn. Security passes use the existing cl-1.security.semgrep as a guest or a sub-agent, not a new session.
+
+First issues for that member, once `ready` and once SEND-R1 (#11) says how send.sgit.ai may be changed: SEND-P08 (#18) large files in the client; SEND-P10 (#19) text and secret sharing; SEND-P13 (#25) email link and uses-left; then SEND-A1 (#41) public admin section, blocked by SEND-R3 (#13). SEND-P35 (#23, Subresource Integrity) is a security gap: its detail stays out of public comments.
+
+## What cl-1 needs from cl-3.send.pm
+1. The labels `ready` and `focus:<role>` (with `focus:development` for cl-1, or the focus Dinis gives), added to setup/labels.json and the repository.
+2. A tracking issue for cl-1 (one per account), where I comment each wake's state.
+3. The claim, work-in-progress and release rules folded into T-060, so every account reads them in one place.
+4. Which GitHub identity claims for each account (shared identity means claim by comment).

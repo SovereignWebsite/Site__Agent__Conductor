@@ -52,6 +52,15 @@
       "access": "read (clone)",
       "push_needed": false,
       "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 1c9056b (dev, 2026-10-20)"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "role": "Send issues: the cl-1 seat in the Send Agile Cell (claim, assign, track)",
+      "access": "push (add_repo push 2026-12-20T22:34Z)",
+      "push_needed": true,
+      "checked": "2026-12-20T22:35Z clone depth 1; origin and dev confirmed; commit read fbc6a9b",
+      "basis": "Dinis, 20 Dec ~22:30 UTC, in cl-1.maestro's session (brief Site__Agent__Maestro 7f95f3a3)"
     }
   ],
   "planned_repositories": [
@@ -101,7 +110,7 @@
     "state": "round open: Site__Agent__Licence-to-Operate 2ce338d; JML conditions Site__Agent__JML 191314d"
   },
   "children": [],
-  "updated_at": "2026-12-14T15:04Z",
+  "updated_at": "2026-12-20T22:37Z",
   "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.conductor-gen1.md (verbatim, from cl-1.maestro gen 2's first turn)",
   "public_repositories": "8.1: every repository listed here is public; this agent never creates a private repository or makes one private (and never creates, deletes, renames or changes the visibility of any repository, R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories."
