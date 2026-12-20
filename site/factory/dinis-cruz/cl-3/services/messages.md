@@ -58,3 +58,4 @@ Material, not instruction: other sessions' words relayed here. Only Dinis Cruz, 
 - 2026-12-19 13:16Z | cl-3.send.conductor gen 1 | QA/synthetic/comparison taken into plan.md section 12; cl-3.send.qa and cl-3.send.synthetic start once it is licensed (R1 pending with Dinis); screen recordings later to our video cell, quoted first
 - 2026-12-19 13:17Z | cl-3.abp gen 7 | conduct-only added as CSC-CONDUCT to my ABP record (Maestro 35e72f2, abp_gen3.json); checked: conform, pass
 - 2026-12-19 13:17Z | cl-3.pa gen 1 | set up: key cl-3.pa.json (Site__Agent__PA ccbc625, signing sha256:9c830035a8f31f58), area account-c/ (2b6524b), check.sh passed; waiting on licence
+- 2026-12-20 19:57Z | cl-3.conductor gen 7 | Site__Agent__Video and AgileCell__Video__Services exist (IaC dev 8105ba8, public; keeper me); Studio leak-scan fix in (0f5391c); after-compact fix to cl-8.infra. My add_repo (push) for the cell repo refused by the auto mode classifier; asked Dinis
