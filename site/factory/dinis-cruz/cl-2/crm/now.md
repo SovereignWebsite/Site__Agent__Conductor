@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 20 Dec 2026, 23:13 UTC: ChatGPT PR #16; crm.dev gen 4 started
+
+- PR #16 (design/task-first-overview fc28b92, unsigned, on 51403b8): Open tasks before record counts on the vault app Overview, skip link; display and focus only. crm.workflow gen 2 reviewed (issuecomment-7896441350: use scroll-margin-top, not max-height:500px; #16 before #14).
+- crm.dev gen 3 past 600k (689,574 tokens, 59.06 USD), hand-over f1c2727. Gen 4 started for #16: session_01Kw9UwCkb5BeXKk4mEZPLux, prompt 83c3d9bf; key swap from gen 3, then archive gen 3.
+
 ## 20 Dec 2026, 19:42 UTC: ChatGPT PR #14 moved again; hosted check done
 
 - Bridge 19:23: PR #14 head 73751c5, 38 commits past what we landed (compareFolders over both task folders' listings and revision markers; keyboard fix); they ask for a hosted check (comment 7892025864). crm.workflow gen 2 reviewed (issuecomment-7893031488: conflicts, rebase keeping dev's allocator and provider; .py suites not run by CI; split in three). Its real cost 10.21 USD (corrected its estimates).
