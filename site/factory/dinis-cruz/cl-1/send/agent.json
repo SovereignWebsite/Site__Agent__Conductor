@@ -41,7 +41,8 @@
       "started": "2026-12-20T22:41Z",
       "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\"",
       "start_prompt": "start-prompts/cl-1.send.dev-gen1.md (6217a15b)",
-      "state": "onboarding"
+      "state": "key a59d5d7 (verified); area and JML to come",
+      "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros"
     },
     {
       "agent": "cl-1.send.website@dinis",
@@ -53,7 +54,8 @@
       "started": "2026-12-20T22:41Z",
       "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\" (read as cl-1.send.website)",
       "start_prompt": "start-prompts/cl-1.send.website-gen1.md (6217a15b)",
-      "state": "onboarding"
+      "state": "key 9ca2725, area 97dbefe; JML conditions 77544fb (rebuild from account A templates); licence round asked",
+      "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros"
     }
   ],
   "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",

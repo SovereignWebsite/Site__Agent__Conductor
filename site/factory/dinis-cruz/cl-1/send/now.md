@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 2 (cl-1.send.dev, cl-1.send.website, 20 Dec); this session at 22:40Z: ~353k context tokens, cost_usd 23.34 on account A limits.
 
+## 2026-12-20 22:44Z
+- Members: send.website key 9ca2725, area 97dbefe, cell push attached (key a1bde76 there); JML conditions 77544fb (use account A templates, check-joiner.mjs); send.dev key a59d5d7. Cell lead (cell.json names cl-8.send.conductor) passed to cl-1.maestro; members add themselves only. SW6 answered: cell push on my instruction, Dinis's yes event 2ac5f507.
+
 ## 2026-12-20 22:43Z
 - Dinis in this session: the QR-code memo is account C's brief (Site__Agent__Maestro site/factory/dinis-cruz/account-c/briefs/2026-12-19__send-take-to-market.md; he said "9th of December", the brief is dated 19 Dec). He asks which agent he talks to for daily status, updates, status infographics and a Kanban view, not me (keep my bandwidth clean): proposed cl-1.send.pm (twin of cl-3.send.pm), awaiting his yes.
 
