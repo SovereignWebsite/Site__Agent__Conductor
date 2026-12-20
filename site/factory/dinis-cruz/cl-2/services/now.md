@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-20 01:48Z (gen 4)
+
+- Instagram is reconnected in Buffer. The held Reels are live (b.social): rec-16 https://www.instagram.com/reel/DhJrhrVBiLR/, rec-17 https://www.instagram.com/reel/DhJsLZzv-Cz/, rec-18 https://www.instagram.com/reel/DhJsRnAhp-5/. rec-15 to rec-18 are live on every channel; the videos page is updated. Relayed to b.maestro.
+
 ## 2026-12-19 17:07Z (gen 4)
 
 - rec-18 is done (editor-4 gen 4). Dinis approved it (~15:02 UTC, "publish it"). v1.0 was held because its credits named rec-16. v1.1 is in vault 578b7d570574 with clean OCR. The video agent checked it at 17:04, published the provenance (delivery 1ca7d3c) and handed it to b.social. On Dinis's "3 or 4 more", editor-4 has rec-22 (skeleton) and rec-23 (shoulder) v0.1 drafts with Dinis for notes. rec-24 and rec-25 are queued for editor-5, whose gen 3 still waits on Dinis's go in its session. Editor-4 gen 4 is at ~380k tokens.
