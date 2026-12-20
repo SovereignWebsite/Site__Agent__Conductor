@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 2 (cl-1.send.dev, cl-1.send.website, 20 Dec); this session at 22:40Z: ~353k context tokens, cost_usd 23.34 on account A limits.
 
+## 2026-12-20 22:43Z
+- Dinis in this session: the QR-code memo is account C's brief (Site__Agent__Maestro site/factory/dinis-cruz/account-c/briefs/2026-12-19__send-take-to-market.md; he said "9th of December", the brief is dated 19 Dec). He asks which agent he talks to for daily status, updates, status infographics and a Kanban view, not me (keep my bandwidth clean): proposed cl-1.send.pm (twin of cl-3.send.pm), awaiting his yes.
+
 ## 2026-12-20 22:41Z
 - Dinis in this session (~22:40Z): yes to start cl-1.send.dev and cl-1.send.website (his words "CL1 sell website", read as send.website). Started 22:41Z: cl-1.send.dev gen 1 and cl-1.send.website gen 1 (prompts 6217a15b). Investor one-pager retired; people's-data vaults never published (confirmed). Token issues: he reads them as weak tokens and wants to move towards QR codes; asked which memo (not found). Usage near limit.
 
