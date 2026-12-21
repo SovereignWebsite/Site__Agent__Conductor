@@ -13,6 +13,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 21 Dec 2026, 09:19 UTC: ChatGPT PR #17 as T3
+
+- PR #17 (design/ask-task-escape 97cdf4f, unsigned, fresh PR on 51403b8, crm/llm/panel.mjs): Escape kept after a task decision. crm.workflow reviewed (7907194046). llm-dev gen 13 folded in as T3 (Tool 2bfaf00, focus fix for every proposal, keeps the general comment), PASS bda65ac; llm-dev 8.30 USD. Batch at infra: rows 39, 38, 40, 41, 42, 43, T3.
+
 ## 21 Dec 2026, 08:18 UTC: rows 43 and hosted checks
 
 - Row 43 (vault-page test waits, test only, Tool 15d32ab) PASS 652ca69; batch at infra rows 39, 38, 40, 41, 42, 43.
