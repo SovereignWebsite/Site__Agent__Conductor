@@ -16,6 +16,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 ## 21 Dec 2026, 13:53 UTC: the 7 landed (v0.1.315)
 
 - infra: rows 39, 38, 40, 41, 42, 43 and T3 on Tool dev c82afc7 on Dinis's "Yes to all four" (13:38 UTC, infra's session); Signers, CRM tests (green for the first time since 15 Dec) and Pages pass. PRs #3, #10, #11, #13, #14, #15 closed as superseded with credit notes; #12 open. Checked live: /app/ v0.1.315; panel.mjs has T3's text. Vault app (rows 41, 42) not found under crm.tool.sovereignweb.site: asked infra where it is served.
+- 13:53 infra: the vault app is not deployed by Pages at all; its build (node crm/vault-app/build.mjs: index.html, app.json) is copied into each vault's root and runs in SG/Vault App Mode. So vault-app rows (36 #14 panel, 41, 42, 44 #18) reach users only when a fresh build is copied into a vault. Correction: my earlier reports called these live; they are landed in source only. Proposed to Dinis: crm.workflow installs the build in o5nxkkwh now; zns38t7p on his yes.
 - Builds unpaused: row 44 first in the next batch; crm.dev gen 4 to say whether #12 is worth taking.
 
 ## 21 Dec 2026, 13:33 UTC: ChatGPT PR #18 as row 44
