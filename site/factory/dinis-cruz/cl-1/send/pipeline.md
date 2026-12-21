@@ -7,7 +7,7 @@ cl-1.send.conductor@dinis gen 1, 20 Dec 2026 22:34 UTC. Basis: Dinis, typed in c
 - Labels in setup/labels.json: area:*, gap:*, backend:*, site:*, upstream, platform:*. **No `ready` and no `focus:*` label yet, and no tracking issue for cl-1**, so a wake today would claim nothing.
 - The route to change send.sgit.ai is itself open: SEND-R1 (#11), a request to Dinis. Most development issues wait on it.
 
-**Every *.send.* agent clones and attaches Issues__Send** (Dinis, 21 Dec 2026 ~13:51 UTC, in cl-1.send.conductor's session: "every agent here *.send.* should (and need to) clone and attach to that send repo"): git clone --depth 1 of SovereignWebsite/Issues__Send, and add_repo with push; each records it, and that basis, in its setup.json.
+**Every *.send.* agent clones and attaches Issues__Send** (Dinis, 21 Dec 2026 13:51:24Z, event d531b79b, in cl-1.send.conductor's session: "every agent here *.send.* should (and need to) clone and attach to that send repo"): git clone --depth 1 of SovereignWebsite/Issues__Send, and add_repo with push; each records it, and that basis, in its setup.json.
 
 ## Wake routine (each wake, lean)
 1. `date -u`; read restart.md's top block and this file.

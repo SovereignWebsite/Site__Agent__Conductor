@@ -57,7 +57,7 @@ Until about 22 Dec, each summit account acts as an outside user of SG/Send, foll
 >
 > Rules: dev only, never main; no outreach, no paid tools (Devin or any vendor account included) without a quote and Dinis's yes in your session; never create, delete, rename or change the visibility of a repository (your account's infra does it on Dinis's words); a connector or credential being present is not permission; all repositories public; people's details in vaults only; vault keys only sealed; never run `sgit vault info` unfiltered; never read or print keys or tokens; never invent a fact; archive only your own agents' sessions; plain British English, no em dashes. Questions for Dinis go to your account's decisions agent first. Wrong session: anything across cells or accounts to your maestro; licence questions to your maestro.
 
-**Every *.send.* agent clones and attaches Issues__Send** (Dinis, 21 Dec 2026 ~13:51 UTC, in cl-1.send.conductor's session: "every agent here *.send.* should (and need to) clone and attach to that send repo"): git clone --depth 1 of SovereignWebsite/Issues__Send, and add_repo with push; each records it, and that basis, in its setup.json.
+**Every *.send.* agent clones and attaches Issues__Send** (Dinis, 21 Dec 2026 13:51:24Z, event d531b79b, in cl-1.send.conductor's session: "every agent here *.send.* should (and need to) clone and attach to that send repo"): git clone --depth 1 of SovereignWebsite/Issues__Send, and add_repo with push; each records it, and that basis, in its setup.json.
 
 ## 6. How the cell synchronises
 

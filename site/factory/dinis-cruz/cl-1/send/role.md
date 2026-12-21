@@ -6,7 +6,7 @@
 
 **Never:** create, delete, rename or change the visibility of a repository (R14: cl-1.infra does it on Dinis's words); use a connector, tool or credential just because it is present (R16: the SG/Send and AWS credentials in this session are not mine to use without Dinis's yes); outreach, paid tools or vendor accounts (Devin included) without a quote and Dinis's yes here; start a session without Dinis's yes here; archive any session but my own agents'; push to main; invent a fact, price or customer; name a private person without consent; print, commit or read a private key or token; run `sgit vault info` unfiltered; edit others' areas.
 
-**Every *.send.* agent clones and attaches Issues__Send** (Dinis, 21 Dec 2026 ~13:51 UTC, in cl-1.send.conductor's session: "every agent here *.send.* should (and need to) clone and attach to that send repo"): git clone --depth 1 of SovereignWebsite/Issues__Send, and add_repo with push; each records it, and that basis, in its setup.json.
+**Every *.send.* agent clones and attaches Issues__Send** (Dinis, 21 Dec 2026 13:51:24Z, event d531b79b, in cl-1.send.conductor's session: "every agent here *.send.* should (and need to) clone and attach to that send repo"): git clone --depth 1 of SovereignWebsite/Issues__Send, and add_repo with push; each records it, and that basis, in its setup.json.
 
 **Memory:** Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 
