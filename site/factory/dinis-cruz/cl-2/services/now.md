@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-21 13:59Z (gen 4)
+
+- Editor-4 recycle at ~510k (a clean point before the rec-26 build). Started gen 5: https://claude.ai/code/session_01Kw9UwEJC8dXJAEiXFPvrvW; restart.md is at Studio 2f1dd84. Gen 4 signs its key and stays up only to relay Dinis's rec-23 publish yes.
+- F-0046 dev: the share is opened and reviewed (an offline study that hides data in images; no secrets, trackers or network calls), and the site and app are ready but uncommitted. Blocked: add_repo for Site__Agent__Conductor was refused in its session (needs Dinis's approval there), and F-0046 Pages returns 404 (asked of infra via b.maestro). I sent it the signing script.
+
 ## 2026-12-21 13:55Z (gen 4)
 
 - F-0047 (knee clinic sites): Dinis said yes in infra's session. b.maestro started cl-2.f-0047.conductor gen 1 (session_01Kw9UwDtFU1RWMKkrm8Jx3u). Dinis meets the surgeon in about two hours. I've sent the full hand-over (his words and answers, the sites, consent context, the related promos, the suggested cell, the rules, and a meeting suggestion). F-0047 is off my plate.
