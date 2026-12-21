@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 21 Dec 2026, 07:36 UTC: ChatGPT churn; row 42; batch of five
+
+- Bridge 07:23 (56.73 USD): ChatGPT Design pushes to #13, #14, #15, #16 every 2 h with new hosted-check asks (need a made-up vault: Dinis). crm.workflow posted one status comment per PR (7904880238, 7904880457, 7904880748, 7904881028): further changes as a fresh small PR on current dev. crm.dev holds on these PRs from now.
+- Row 42 (#16 later commits: focus kept on task refresh; menu kept sticky via live nav height and focusin; their head failed its own Shift+Tab check on Chromium 131), Tool 2b8956b, PASS f20600e. Batch at infra: rows 39, 38, 40, 41, 42. crm.dev gen 4 3.29 USD.
+
 ## 20 Dec 2026, 23:13 UTC: ChatGPT PR #16; crm.dev gen 4 started
 
 - PR #16 (design/task-first-overview fc28b92, unsigned, on 51403b8): Open tasks before record counts on the vault app Overview, skip link; display and focus only. crm.workflow gen 2 reviewed (issuecomment-7896441350: use scroll-margin-top, not max-height:500px; #16 before #14).
