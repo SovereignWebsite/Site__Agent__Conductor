@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:57Z: critic gen 5 set up
+- Critic gen 5 (session_015gaHdeWBrkPGxcPoiNtAdR): key Site__Factory 5dd6284 (keys/cl-8.services.critic-5.json, signing sha256:17c3a90e881b4113), sent to gen 4 to vouch. Order given: (1) acemusic's removal of the Free-plan song from F-0045; (2) F-0038 songs when it resumes; (3) F-0039 Check of final cuts after Dinis's answers. Holds otherwise.
+
 ## 2026-12-21 20:57Z: counsel on F-0045
 - cl-8.counsel gen 7, signed opinion Site__Agent__Counsel 6f39ea6 (2026-12-21__f0045-acemusic.json): (1) Creator-plan songs may be published, with plan, model and date recorded per song, no copyright claim, public-domain inputs only, AI label. (2) The Free-plan A Vinganca comes off the page and the vault and is regenerated: a services delivery is not personal use; only Dinis may keep it as his own personal page. Cost about 1 USD. Told acemusic: take it off now; regeneration waits on Dinis's yes and budget.
 
