@@ -49,8 +49,9 @@
     {
       "repo": "SovereignWebsite/Issues__Send",
       "role": "Send issues (T-060), public",
-      "access": "read (clone); attach for push after licence",
-      "checked": "2026-12-20T19:57Z ls-remote dev bca8128"
+      "access": "attached with push (add_repo) 2026-12-21T13:55Z; cloned /home/user/issues__send at fbc6a9b; read only until licensed: no comments, labels, assignments or edits",
+      "checked": "2026-12-21T13:55Z REST: 49 issues (#1 to #49), #1 has 9 sub-issues, 51 labels",
+      "basis": "Dinis, cl-1.send.conductor's session ~13:51Z 21 Dec, as relayed (Site__Agent__Maestro 19004bf): \"every agent here *.send.* should (and need to) clone and attach to that send repo\"; cl-3.maestro gen 13 (14:05Z) told me to attach"
     }
   ],
   "working_repositories": [
@@ -100,7 +101,8 @@
   },
   "credentials_used": {
     "used": [
-      "GitHub (git push to Site__Agent__Conductor dev)"
+      "GitHub (git push to Site__Agent__Conductor dev)",
+      "GitHub (Issues__Send attached with push; read only until licensed)"
     ],
     "not_used": [
       "AWS",
@@ -130,7 +132,7 @@
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",
   "public_repositories": "Every repository listed here is public; this agent never creates, deletes, renames or changes the visibility of a repository (R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-20T19:57Z",
+  "updated_at": "2026-12-21T13:55Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model_by_role": {
     "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",

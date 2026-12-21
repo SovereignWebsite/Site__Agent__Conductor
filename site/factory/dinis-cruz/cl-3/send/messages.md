@@ -57,3 +57,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 13:41Z 21 Dec, from cl-3.send.pm: #36's remove_blocked_by #15 noted in batch-2.json (Site__Agent__Programme-Manager 55727f0).
 - 13:58Z 21 Dec, from cl-3.maestro: batch 2 filed: #48 SEND-Q5, #49 SEND-Q6 (focus:qa, under #5; #48 blocked by #36 and #49); loop and attempt labels filed (loop descriptions shortened to fit GitHub's 100 characters); batch 2 updates not applied (owners' calls). Passed to cl-3.send.pm.
 - 13:43Z 21 Dec, from cl-3.send.pm: b8a6022: labels.json matches GitHub (41, all at 100 characters or fewer); import dry run refuses longer; batch-2 and ready-list record #48, #49.
+- 14:05Z 21 Dec, from cl-3.maestro: Dinis (relayed, 19004bf) asks every *.send.* agent to clone and attach Issues__Send; read and prepare only until licensed. Attached and cloned 13:55Z; told cl-3.send.pm.

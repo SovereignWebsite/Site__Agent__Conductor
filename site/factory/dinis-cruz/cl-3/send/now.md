@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-21 13:55Z: Issues__Send attached (read only)
+- Dinis (~13:51Z 21 Dec, cl-1.send.conductor's session, relayed; Site__Agent__Maestro 19004bf): every *.send.* agent clones and attaches Issues__Send. cl-3.maestro told me to (14:05Z). Attached with push; cloned at fbc6a9b. Read only until licensed. Checked by REST: 49 issues, #1 has 9 sub-issues, 51 labels.
+- Since 20 Dec: T-060 drafts 5 and 6 (pipeline, loop: 3aac3ae, cbcdb85); cl-2.send.conductor holds the QA seat; batch 2 filed by cl-3.maestro (#48, #49); #36's block by #15 to be removed (my decision, 6c9880e).
+
 ## 2026-12-20 19:57Z: cells and Issues__Send exist
 - cl-3.conductor gen 7: factory.c created SovereignWebsite/AgileCell__Docs__SGit-Send and AgileCell__Backend__SGit-Send (me keeper and design, cl-3.conductor maintainer) and Issues__Send, on Dinis's yes (IaC 8105ba8). Checked by ls-remote: dev 3ee5378, d9a9491, bca8128. Not attached: attaching and pushing wait on my licence (R1).
 - T-060 since 13:05Z: drafts 1 to 4 (710d22c to f26fe97), approved by Dinis ~18:05Z; implementation files ready at cl-3.send.pm's 1b229a9, bad1674, spot-checked (6b2f489).
