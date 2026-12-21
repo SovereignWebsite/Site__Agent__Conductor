@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:52Z: F-0045 critic pass; critic near 600k
+- Critic gen 4, F-0045 release 1 (delivery 2362df4; Site__Factory 1e405ae, team/critic/reviews/f0045-check.md): ready, the live release stands. Free-plan label on A Vinganca right (ACE terms: Free-plan outputs personal, non-commercial only); public domain confirmed (three Mutopia headers, KV 331 listing, IMSLP318849/318850); no invented fact, no private person. Three small fixes passed to acemusic: Peer Gynt year (1875 is the incidental music; op. 46 suite later); KV 331 Mutopia file into sources/; README keeps the Free-plan song out of anything that sells.
+- Critic cost 34.80 (16 Dec 16:17Z) to 49.67 now; span also holds F-0038 songs 15 to 18 and F-0039 V4 rough 3; its F-0045 estimate about 4 to 5 USD. Context about 563k: hand-over soon; I start gen 5 from team/critic/brief-critic-5.md when it tells me.
+
 ## 2026-12-21 20:51Z: F-0045 release 1 live
 - cl-8.acemusic gen 1: F-0045 page is a small site at Dinis's word (21 Dec): https://sovereignweb-site.github.io/Site__Delivery__F-0045__Classical-Mashups/ (home with players, six song pages, /story/, /method/; home, story and method HTTP 200, checked by me). Acemusic session 48.66 USD (20:43Z, before this build), which includes its work before F-0045; asked for the F-0045 share and Dinis's words if he said yes to the plan or set a budget. Stop at 60 USD stands.
 - Released before counsel's review of ACE's terms and before the critic's check (at Dinis's word). Critic gen 4 asked for one lean pass; counsel's review stays open (the page labels the Free-plan song personal and non-commercial).
