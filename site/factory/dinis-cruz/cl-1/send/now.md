@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; sessions started: 2 (cl-1.send.dev, cl-1.send.website, 20 Dec); this session at 22:40Z: ~353k context tokens, cost_usd 23.34 on account A limits.
+Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
+
+## 2026-12-21 13:44Z
+- Dinis: "Start send.pm". Started cl-1.send.pm gen 1 at 13:43Z (session_018yvwtLLHqzqGkQEHAfFmz1; home Site__Agent__Programme-Manager; prompt 53b0ffee): status, daily updates, infographics, Kanban view; read only.
 
 ## 2026-12-21 13:43Z
 - Wake set by cl-1.maestro on Dinis's word ("Start dev, wake 4h"): every 4 hours at :42 UTC, first 16:42Z today; routine in pipeline.md. Recorded in setup.json.
