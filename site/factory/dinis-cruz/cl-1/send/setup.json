@@ -76,7 +76,12 @@
     "note": "A session key: it ends with this session."
   },
   "title": "🟢 ▶️ 🧭 cl-1.send.conductor@dinis (gen 1)",
-  "wake": "none of its own; woken by Dinis or messages",
+  "wake": {
+    "schedule": "every 4 hours at :42 UTC, first 2026-12-21T16:42Z",
+    "set_by": "cl-1.maestro@dinis (scheduled task in its account)",
+    "basis": "Dinis in cl-1.maestro's session, 21 Dec 2026: \"Start dev, wake 4h\" (relayed 13:42Z)",
+    "routine": "pipeline.md: claim at most 3 ready issues, hand to cl-1.send.dev or cl-1.send.website, comment state on the cl-1 tracking issue, go idle; nothing ready: one line in now.md and stop"
+  },
   "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). No outreach, no paid tools (Devin or any vendor account included) without a quote and Dinis's yes in this session.",
   "budget": {
     "owner": "Dinis (account A limits)",
@@ -121,7 +126,7 @@
       "state": "started 2026-12-20T22:41Z"
     }
   ],
-  "updated_at": "2026-12-20T22:41Z",
+  "updated_at": "2026-12-21T13:43Z",
   "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.conductor-gen1.md (verbatim, from cl-1.maestro gen 2's first turn)",
   "public_repositories": "8.1: every repository listed here is public; this agent never creates a private repository or makes one private (and never creates, deletes, renames or changes the visibility of any repository, R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",

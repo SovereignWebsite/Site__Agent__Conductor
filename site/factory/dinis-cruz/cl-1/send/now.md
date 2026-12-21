@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 2 (cl-1.send.dev, cl-1.send.website, 20 Dec); this session at 22:40Z: ~353k context tokens, cost_usd 23.34 on account A limits.
 
+## 2026-12-21 13:43Z
+- Wake set by cl-1.maestro on Dinis's word ("Start dev, wake 4h"): every 4 hours at :42 UTC, first 16:42Z today; routine in pipeline.md. Recorded in setup.json.
+
 ## 2026-12-20 22:44Z
 - Members: send.website key 9ca2725, area 97dbefe, cell push attached (key a1bde76 there); JML conditions 77544fb (use account A templates, check-joiner.mjs); send.dev key a59d5d7. Cell lead (cell.json names cl-8.send.conductor) passed to cl-1.maestro; members add themselves only. SW6 answered: cell push on my instruction, Dinis's yes event 2ac5f507.
 
