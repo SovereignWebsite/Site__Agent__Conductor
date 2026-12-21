@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:56Z: F-0045 Check passed; critic gen 5 started
+- Critic gen 4: F-0045 re-check at delivery 7ebcbc8, Site__Factory 07b8516: Check passed (three fixes closed; Sugar Plum Fairy page checks out: IMSLP57454 Jurgenson [1892] and IMSLP231707 first-edition score, both public domain; takes marked waiting for a verdict). Critic cost 56.16 (20:53Z), 56.67 now; F-0045 share about 7 USD in all.
+- Critic gen 4 read 602,084 context: past 600k. Started gen 5 as parent: session_015gaHdeWBrkPGxcPoiNtAdR, source Site__Factory dev, brief team/critic/brief-critic-5.md (131f30e). Gen 4 vouches, goes black; I archive it when nothing is unpushed. Told acemusic.
+
 ## 2026-12-21 20:55Z: F-0045 fixes in; Sugar Plum page; counsel asked; work held on budget
 - Acemusic: the critic's three fixes in delivery 7ebcbc8; also a Sugar Plum Fairy page since the check (a09af89: transcription from IMSLP57454 and IMSLP231707, two ACE takes). Critic asked for one lean pass on both.
 - Dinis's words in acemusic's session (reported by it, not read at source by me): "yes, build the four-part site" (~20:44Z 21 Dec) and "yes, do the Sugar Plum Fairy on guitarra portuguesa" (~20:34Z). No budget set; plan.md section 9 unanswered.
