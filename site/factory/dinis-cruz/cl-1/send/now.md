@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-21 16:42Z
+- Wake (4h loop): no open issue labelled ready; no cl-1 tracking issue yet. Nothing claimed. Idle.
+
 ## 2026-12-21 13:51Z
 - Dinis: "show me the Kanban board link when it's ready" (asked of cl-1.send.pm) and "every agent here *.send.* should (and need to) clone and attach to that send repo": relayed to send.dev, send.website, send.pm; written into role.md, pipeline.md, cell-start-prompt.md.
 
