@@ -52,3 +52,5 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 22:40Z 20 Dec, from cl-3.maestro: commented Dinis's 18:05Z approval on #13 (SEND-R3) and left it open for him; ready labels, six done-whens and section 12 issues wait for our licences or Dinis's word; focus question put to him.
 - 22:45Z 20 Dec, from cl-3.maestro: T-061 addendum (Dinis's loop model, relayed, f19a97a): fold loop, demotion and parallel attempts into T-060.
 - 13:46Z 21 Dec, from cl-3.maestro: cl-2.send.conductor gen 1 seat, focus QA, every 4 hours (a555539); ready and focus labels on Issues__Send; pm to draft section 12 QA issues. Draft 6 written.
+- 13:41Z 21 Dec, from cl-3.send.pm: Site__Agent__Programme-Manager 793e107: labels.json 41 (loop, attempt); batch-2.json: done-when updates for #36 SEND-Q3 and #37 SEND-Q4, new SEND-Q5 debrief and SEND-Q6 synthetic users model; import takes --draft batch-2.json. Asked: #36 blocked by #15 (cl-3 licences).
+- Decision (mine, 21 Dec): drop #36's dependency on #15. QA is cl-2's seat; plan section 4a item 10 already makes each claimant's own licence the gate, so a QA issue is not blocked by cl-3's licences.
