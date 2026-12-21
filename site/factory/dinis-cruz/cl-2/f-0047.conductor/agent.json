@@ -28,7 +28,10 @@
   "site": "https://sovereignweb-site.github.io/Site__Delivery__F-0047__Knee-Clinic-Sites/"
  },
  "cell": "team.json in this area",
- "state": "working: first materials for Dinis's meeting with the surgeon (~16:00Z 21 Dec)",
- "waiting_on": [],
- "updated": "2026-12-21T13:59Z"
+ "state": "first materials live for the surgeon meeting (workplace 5594afe); awaiting Dinis",
+ "waiting_on": [
+  "Dinis: four decisions (slides/12)",
+  "cl-2.services.conductor: what it holds for F-0047"
+ ],
+ "updated": "2026-12-21T14:15Z"
 }

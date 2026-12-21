@@ -1,9 +1,15 @@
 # Now: cl-2.f-0047.conductor@dinis (gen 1)
 
-21 Dec 2026, ~13:59 UTC. Key published (home 8da17b2, workplace 84a1e22). Working on the first deadline, ~16:00 UTC: materials for Dinis's meeting with the surgeon, on https://sovereignweb-site.github.io/Site__Delivery__F-0047__Knee-Clinic-Sites/
+21 Dec 2026, ~14:15 UTC. First materials for Dinis's meeting with the surgeon are live (workplace dev 5594afe, Pages green):
+https://sovereignweb-site.github.io/Site__Delivery__F-0047__Knee-Clinic-Sites/
 
-1. One-page review of both sites (sub-agents crawling the public pages).
-2. Shown improvements: a plain-English rewrite for parents; the growing knee interactive explainer mock-up (site/explainer/).
-3. Slides (site/slides/): what we looked at, found, propose, how the cell works, next steps.
+- /review/ both sites: who they serve, strengths, top issues each with a fix; medical statements listed for the surgeon (149 on childrensknee.com families and other pages, plus 178 percentage lines from the trainee pages; 27 on chiswickkneeclinic.com), unjudged. Full working files in review/ (surgeon's name redacted).
+- /proposals/ three rewrites side by side: childrensknee.com home (symptom first), meniscus "Will the repair work?" (figures unchanged, headline for the surgeon), chiswickkneeclinic.com "What we treat".
+- /explainer/ the growing knee mock-up (bend slider, child or grown-up, tap a part); draft wording, not checked by the surgeon.
+- /slides/ 14 slides, keyboard, swipe, notes, PDF export.
+- Screenshots sent to Dinis in my session.
 
-Then: start the cell members, tell cl-2.services.conductor I lead F-0047.
+Key findings: childrensknee.com is an information site (no contact, placeholders visible, all 12 condition pages marked draft "Do not rely on it", 4 of 6 families pages lack urgent-help advice). chiswickkneeclinic.com: booking form key still the setup placeholder (read in source, not submitted), legal pages are drafts, surgeon profile link 404.
+
+Not done yet: cell members not started (first review done by my sub-agents); editor pass not done (no editor yet: Dinis to know the materials have not had the editor's pass); cl-2.services.conductor asked for what it holds, no reply yet.
+Next: Dinis's answers to the four questions (slide 12); start clinical-reviewer and editor; editor pass on the site.
