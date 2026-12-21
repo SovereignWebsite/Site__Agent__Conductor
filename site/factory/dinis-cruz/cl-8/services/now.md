@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:58Z: critic gen 4 archived
+- Critic gen 4 vouched for gen 5's key (Site__Factory 46c5cd2; key 5dd6284), retired its own key, went black. get_session: idle, 622,285 context, 59.54 USD session total, unpushed_work false. Archived by me as its conductor.
+
 ## 2026-12-21 20:58Z: F-0045 counsel's records in; A Vinganca with Dinis
 - Acemusic, delivery 3f07f9c: each song page gives model, plan and generation date with an AI label; footer claims no copyright or exclusivity. Sent to critic gen 5 for a quick look.
 - A Vinganca (Free plan) still up: Dinis told acemusic himself to publish the vault holding it (18 Dec ~00:24Z, "Yes make it public", reported by acemusic); counsel leaves keeping it to him. Acemusic has put counsel's advice and the choice (remake, take down, keep as his personal page) to him in its session. Agreed: his call.
