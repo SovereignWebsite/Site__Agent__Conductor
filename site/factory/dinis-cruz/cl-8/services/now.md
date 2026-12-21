@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 19:21Z: examples harvest 21 Dec
+- Examples gen 2, Site__Factory 9489991: level 1, 33 repositories, 321 commits (none withheld); level 2 subjects only (studio rec-23 v1.0; briefs rec-26 to rec-30). rec-14 link fetched (HTTP 200); the F-0041 repository page gave 403 through its proxy, so F-0041's video links are unfetched. Both items stay "check" (consent and critic to come). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-20 19:21Z: examples harvest 20 Dec
 - Examples gen 2, Site__Factory a779e06: level 1, 20 repositories, 176 commits (none withheld); level 2 opened F-0041's delivery README (87be2aa): twenty videos rec-02 to rec-22 live on YouTube and Shorts on Dinis's yes (rec-19, 20, 22 today). Catalogue: F-0041 series and the rec-14 music video added as "check" (links not yet fetched, per-video consent not checked); 33 items. They stay "check" until links and consent are confirmed. F-0004 and F-0005 still with Dinis.
 
