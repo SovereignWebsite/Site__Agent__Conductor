@@ -5,6 +5,12 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-21 13:52Z (gen 4)
+
+- F-0046 created (b.maestro): SovereignWeb-Site/Site__Delivery__F-0046__Send-Transfer-Modes (dev e106dcb), keeper me, on Dinis's "Yes to all four" in infra's session at 13:38. Started cl-2.f-0046.dev@dinis gen 1: https://claude.ai/code/session_01Kw9UwDcLkkUvT4JUdDthQn. Its home is Conductor cl-2/f-0046.dev/. Job: open the SG/Send share (token never written down), capture the work, and publish the reviewed mini app on the delivery site. F-0047 (knee clinic sites) is still with infra.
+- Editor-2: gen 3's key is in Studio 830547f, signed by gen 2 (verified by me). Gen 2 is archived (101.30 USD).
+- Editor-4 gen 4: rec-23 v1.0 is in the vault (3d4497b06630); publication waits for Dinis.
+
 ## 2026-12-21 13:51Z (gen 4)
 
 - Dinis in this session (~13:50 UTC), asked about rec-27 and rec-30 having no editor: "Start editor-6", knowing it goes over the 5-editor cap. Started cl-2.services.video-editor-6@dinis gen 1: https://claude.ai/code/session_01Kw9UwEHbufYNgiHs9UuTet, as a new seat (key vouched by me). rec-30 is newsroom No. 728 "One chat is one desk". b.maestro told.

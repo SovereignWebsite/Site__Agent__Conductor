@@ -218,7 +218,9 @@
       "start_prompt": "Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md",
       "started_at": "2026-12-15T03:53:54Z",
       "basis": "gen 1 at 600k (restart.md Studio aca0d23e); rec-07 on Dinis's words in the video agent's session: \"Yes please brief editor-2 to start it\"",
-      "archive": "on delivery, by me"
+      "archive": "on delivery, by me",
+      "archived_at": "2026-12-21T13:51Z",
+      "cost_usd": 101.3
     },
     {
       "agent": "cl-2.services.video-editor-2@dinis",

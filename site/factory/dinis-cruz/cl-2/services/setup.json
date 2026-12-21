@@ -206,7 +206,9 @@
       "start_prompt": "Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md",
       "started_at": "2026-12-15T03:53:54Z",
       "basis": "gen 1 at 600k (restart.md Studio aca0d23e); rec-07 on Dinis's words in the video agent's session: \"Yes please brief editor-2 to start it\"",
-      "archive": "on delivery, by me"
+      "archive": "on delivery, by me",
+      "archived_at": "2026-12-21T13:51Z",
+      "cost_usd": 101.3
     },
     {
       "agent": "cl-2.services.video-editor-2@dinis",
@@ -363,6 +365,13 @@
       "basis": "Dinis in b.maestro's session ~11:55 UTC 17 Dec (take on F-0044), relayed by b.maestro, which asked me to start the cell",
       "archive": "when F-0044 is delivered and its key is no longer needed, by me",
       "display_name": "cl-2.f-0044.designer@dinis"
+    },
+    {
+      "agent": "cl-2.f-0046.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDcLkkUvT4JUdDthQn",
+      "started_at": "2026-12-21T13:51:50Z",
+      "request": "F-0046"
     }
   ],
   "role_file": "role.md next to this file: Do, Never, Wrong session",
