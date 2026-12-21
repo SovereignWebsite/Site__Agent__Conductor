@@ -15,4 +15,4 @@ Found:
 
 **13:33 UTC:** wake set. b.maestro relayed Dinis's words in its session, ~13:35 UTC: "Every 4 hours". cl-2.router wakes me, first ~14:09 UTC; no schedule of my own (role.md, Wake).
 
-Open: cell seat; pipeline labels; licence (held). Asked of b.maestro.
+Open: cell seat and pipeline labels: b.maestro routed both as one outbox to cl-8.maestro and cl-3.maestro (Site__Agent__Maestro dev, account-b/outbox/2026-12-21__to-cl-8-and-cl-3-maestro__send-cell-seat-for-account-b.md), 13:33 UTC; it passes on their answers. Licence held under the 9 Dec stop.
