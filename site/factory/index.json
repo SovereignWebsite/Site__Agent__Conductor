@@ -60,6 +60,12 @@
           "path": "/factory/dinis-cruz/cl-2/aws/agent.json"
         },
         {
+          "agent": "cl-2.send.conductor@dinis",
+          "account": "cl-2",
+          "project": "SG/Send: account B's seat in the Send Agile Cell, focus QA",
+          "path": "/factory/dinis-cruz/cl-2/send.conductor/agent.json"
+        },
+        {
           "agent": "cl-2.gcp@dinis",
           "account": "cl-2",
           "project": "Google Cloud for Dinis; moved to SovereignWebsite/Site__Agent__GCP (this entry is a pointer)",

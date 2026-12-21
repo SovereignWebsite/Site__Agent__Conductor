@@ -1,0 +1,23 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {"agent": "b.maestro gen 14", "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"},
+  "started_at": "2026-12-21T13:29Z",
+  "basis": {
+    "words": "yes, start the Send conductor with QA focus",
+    "where": "b.maestro gen 14's session",
+    "when": "~2026-12-21T13:28Z",
+    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev be5e7bf, site/factory/dinis-cruz/account-b/starts/2026-12-21__send-conductor-gen1.md"
+  },
+  "lane": "Send QA on account B: claim ready QA issues on Issues__Send, check against the done-when, comment pass or fail with evidence. No building.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": ["b.maestro gen 14 (send_message)"],
+  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.conductor/", "access": "push (session source)", "key_commit": "632ee49"},
+  "cell": {"repo": "SovereignWebsite/AgileCell__App__SGit-Send", "access": "read (clone) until the keeper gives a seat", "checked": "2026-12-21T13:31Z clone depth 1; cell.json lead cl-8.send.conductor, one member (cl-1.send.website), status forming"},
+  "working_repositories": [
+    {"repo": "SovereignWebsite/Issues__Send", "branch": "dev", "access": "push (add_repo), for comments, labels and assignment only", "checked": "2026-12-21T13:31Z dev fbc6a9b; 47 open issues (#1 to #47); no ready or focus:* labels yet"}
+  ]
+}
