@@ -209,6 +209,13 @@
       "archive": "on delivery, by me"
     },
     {
+      "agent": "cl-2.services.video-editor-2@dinis",
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwBsFP95p8qaCRFu9bW",
+      "started_at": "2026-12-21T13:47:44Z",
+      "job": "rec-29 (surgeon promo)"
+    },
+    {
       "agent": "cl-2.services.video-editor-5@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_01Kw9UwBS3pyMCGy6YBh7Dqj",

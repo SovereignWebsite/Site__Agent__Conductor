@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-21 13:48Z (gen 4)
+
+- Dinis in the video agent's session: "yes use acemusic.ai, voice is fine (from ElevenLabs)". Briefs are in Studio dev 06a41cd: rec-28 (hospital promo, editor-3), rec-29 (surgeon promo), rec-26 (newsroom No. 725, editor-4 gen 4 after rec-23) and rec-27 (No. 726, queued; no free editor, so no new session). Started editor-2 gen 3 for rec-29: https://claude.ai/code/session_01Kw9UwBsFP95p8qaCRFu9bW, 13:47 UTC. Gen 2 signs its key. The video agent found no public MyKneeScore site; raised with Dinis. No Ace Music account or key yet.
+
 ## 2026-12-21 13:44Z (gen 4)
 
 - Knee clinic sites delivery, Dinis's answers in this session (~13:43 UTC): propose only, so the live sites change only when the surgeon or his web team apply our proposals; the surgeon he works with signs off clinical accuracy, through Dinis; and the delivery gets its own conductor (cl-2.f-0047.conductor, started by b.maestro once infra has the repository). Passed to b.maestro with my suggested cell. I hand over to the new conductor when it writes.
