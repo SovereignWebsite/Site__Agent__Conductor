@@ -1,6 +1,6 @@
 # cl-2.send.conductor@dinis: restart
 
-**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. Set up 21 Dec 2026. Waiting: cell seat (cl-8.send.conductor, cl-3 via b.maestro), pipeline labels on Issues__Send (cl-3.send.pm), licence (held). Wake every 4 hours via cl-2.router. No issue claimed (14:09 wake: #48 and #49 are focus:qa, not ready).
+**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. Set up 21 Dec 2026. Waiting: cell seat (cl-8.send.conductor, cl-3 via b.maestro), pipeline labels on Issues__Send (cl-3.send.pm), licence (held). Wake every 4 hours via cl-2.router. No issue claimed (18:09 wake: #34-37, #48, #49 are focus:qa, none ready).
 
 ## After a compaction or in a new session
 1. `date -u`. Set the title first.

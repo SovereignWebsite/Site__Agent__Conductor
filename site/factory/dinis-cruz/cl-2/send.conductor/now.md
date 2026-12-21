@@ -1,5 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
+**21 Dec 2026, 18:09 UTC: second wake (cl-2.router).** Six open issues are `focus:qa` now: #34 to #37 (SEND-Q1 to Q4, labelled 14:14 UTC) and #48, #49. None is `ready`; no open issue in the repository is. Claimed: none. b.maestro's outbox to cl-3.send.pm asking them to be marked ready: Site__Agent__Maestro b388818. Idle until ~22:09 UTC.
+
 **21 Dec 2026, 14:10 UTC: first wake (cl-2.router, 14:09 UTC).** Issues__Send now has the labels `ready` and `focus:*` (focus:qa among them), but no open issue is labelled `ready`. Two are `focus:qa`: #48 SEND-Q5 (synthetic users debrief) and #49 SEND-Q6 (synthetic users model), both filed 13:42 UTC from cl-3.send.pm's batch-2, owner "QA (the focus:qa account)", effort still to be set by cl-3.send.conductor. Not `ready`, so not claimed (pipeline rule 3). The first-pass QA issues #34 to #37 carry no focus label yet. No tracking issue for account B exists to comment on. Claimed: none. Idle until the next wake (~18:09 UTC).
 
 **21 Dec 2026, 13:31 UTC (gen 1): set up.**
