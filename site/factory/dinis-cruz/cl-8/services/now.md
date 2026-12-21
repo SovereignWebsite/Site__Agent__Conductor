@@ -4,6 +4,10 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:51Z: F-0045 release 1 live
+- cl-8.acemusic gen 1: F-0045 page is a small site at Dinis's word (21 Dec): https://sovereignweb-site.github.io/Site__Delivery__F-0045__Classical-Mashups/ (home with players, six song pages, /story/, /method/; home, story and method HTTP 200, checked by me). Acemusic session 48.66 USD (20:43Z, before this build), which includes its work before F-0045; asked for the F-0045 share and Dinis's words if he said yes to the plan or set a budget. Stop at 60 USD stands.
+- Released before counsel's review of ACE's terms and before the critic's check (at Dinis's word). Critic gen 4 asked for one lean pass; counsel's review stays open (the page labels the Free-plan song personal and non-commercial).
+
 ## 2026-12-21 19:21Z: examples harvest 21 Dec
 - Examples gen 2, Site__Factory 9489991: level 1, 33 repositories, 321 commits (none withheld); level 2 subjects only (studio rec-23 v1.0; briefs rec-26 to rec-30). rec-14 link fetched (HTTP 200); the F-0041 repository page gave 403 through its proxy, so F-0041's video links are unfetched. Both items stay "check" (consent and critic to come). F-0004 and F-0005 still with Dinis.
 
