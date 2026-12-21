@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 21 Dec 2026, 13:53 UTC: the 7 landed (v0.1.315)
+
+- infra: rows 39, 38, 40, 41, 42, 43 and T3 on Tool dev c82afc7 on Dinis's "Yes to all four" (13:38 UTC, infra's session); Signers, CRM tests (green for the first time since 15 Dec) and Pages pass. PRs #3, #10, #11, #13, #14, #15 closed as superseded with credit notes; #12 open. Checked live: /app/ v0.1.315; panel.mjs has T3's text. Vault app (rows 41, 42) not found under crm.tool.sovereignweb.site: asked infra where it is served.
+- Builds unpaused: row 44 first in the next batch; crm.dev gen 4 to say whether #12 is worth taking.
+
 ## 21 Dec 2026, 13:33 UTC: ChatGPT PR #18 as row 44
 
 - PR #18 (design/open-task-deadlines a38fdae, unsigned, fresh, vault-app due dates) reviewed by crm.workflow (7913108605, 7913113141). crm.dev gen 4 row 44 (Tool 86fe600, cf3a371): badge plus a crm.mjs helper so impossible dates are never overdue or soon (5 call sites); decision due days left with the same rollover. PASS a354e9b. Batch at infra: rows 38 to 44 and T3. crm.dev gen 4 10.58 USD; llm-dev gen 13 12.05 USD (T3 3.75 USD, mostly re-cache after 4 idle days).
