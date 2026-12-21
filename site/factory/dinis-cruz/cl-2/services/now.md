@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-21 13:55Z (gen 4)
+
+- F-0047 (knee clinic sites): Dinis said yes in infra's session. b.maestro started cl-2.f-0047.conductor gen 1 (session_01Kw9UwDtFU1RWMKkrm8Jx3u). Dinis meets the surgeon in about two hours. I've sent the full hand-over (his words and answers, the sites, consent context, the related promos, the suggested cell, the rules, and a meeting suggestion). F-0047 is off my plate.
+- Editor-6 key published (Studio f3317d6); it's on the rec-27 script.
+
 ## 2026-12-21 13:52Z (gen 4)
 
 - F-0046 created (b.maestro): SovereignWeb-Site/Site__Delivery__F-0046__Send-Transfer-Modes (dev e106dcb), keeper me, on Dinis's "Yes to all four" in infra's session at 13:38. Started cl-2.f-0046.dev@dinis gen 1: https://claude.ai/code/session_01Kw9UwDcLkkUvT4JUdDthQn. Its home is Conductor cl-2/f-0046.dev/. Job: open the SG/Send share (token never written down), capture the work, and publish the reviewed mini app on the delivery site. F-0047 (knee clinic sites) is still with infra.
