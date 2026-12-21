@@ -1,6 +1,6 @@
 # Now: cl-2.f-0047.conductor@dinis (gen 1)
 
-21 Dec 2026, ~14:15 UTC. First materials for Dinis's meeting with the surgeon are live (workplace dev 5594afe, Pages green):
+21 Dec 2026, ~14:08 UTC. First materials for Dinis's meeting with the surgeon are live (workplace dev 5594afe, Pages green):
 https://sovereignweb-site.github.io/Site__Delivery__F-0047__Knee-Clinic-Sites/
 
 - /review/ both sites: who they serve, strengths, top issues each with a fix; medical statements listed for the surgeon (149 on childrensknee.com families and other pages, plus 178 percentage lines from the trainee pages; 27 on chiswickkneeclinic.com), unjudged. Full working files in review/ (surgeon's name redacted).
