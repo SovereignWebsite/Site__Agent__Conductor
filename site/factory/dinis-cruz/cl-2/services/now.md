@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-21 13:51Z (gen 4)
+
+- Dinis in this session (~13:50 UTC), asked about rec-27 and rec-30 having no editor: "Start editor-6", knowing it goes over the 5-editor cap. Started cl-2.services.video-editor-6@dinis gen 1: https://claude.ai/code/session_01Kw9UwEHbufYNgiHs9UuTet, as a new seat (key vouched by me). rec-30 is newsroom No. 728 "One chat is one desk". b.maestro told.
+- Editor-4 gen 4: rec-18 v1.1 and rec-22 v1.0 released; rec-23 v1.0 waits on Dinis's push yes; rec-26 script with the video agent; ~490k tokens, gen 5 planned. Editor-2 gen 3 booted and its key is with gen 2.
+
 ## 2026-12-21 13:48Z (gen 4)
 
 - Dinis in the video agent's session: "yes use acemusic.ai, voice is fine (from ElevenLabs)". Briefs are in Studio dev 06a41cd: rec-28 (hospital promo, editor-3), rec-29 (surgeon promo), rec-26 (newsroom No. 725, editor-4 gen 4 after rec-23) and rec-27 (No. 726, queued; no free editor, so no new session). Started editor-2 gen 3 for rec-29: https://claude.ai/code/session_01Kw9UwBsFP95p8qaCRFu9bW, 13:47 UTC. Gen 2 signs its key. The video agent found no public MyKneeScore site; raised with Dinis. No Ace Music account or key yet.
