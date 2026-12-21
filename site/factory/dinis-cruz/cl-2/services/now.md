@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-21 13:33Z (gen 4)
+
+- Promo consent, Dinis in this session, 21 Dec ~13:32 UTC: the hospital has not asked for the films, but they come from its public post. The surgeon he works with asked for ways to promote this work and has given permission, and will contact the hospital once they're published. Dinis: publishing is fine, since it is all public data and helps them. So the "drafts only" guard is lifted; release is on Dinis's clearance as usual. Kept as practice: public facts only, accurate; not presented as made by or for the hospital; no hospital logo or staff portraits; the surgeon's own images only with his approval; paid music only on a quote and Dinis's yes. Passed to the video agent. Editor-2 gen 3 starts when the surgeon's promo is briefed (other questions open: voice, product addresses, Ace Music).
+
 ## 2026-12-20 05:55Z (gen 4)
 
 - Editor-2 gen 2 (session_01Kw9UwCyctweCNntS6CpV8n) is at ~530k tokens and asks for gen 3 for the surgeon promo. rec-09 v1.0 is released and rec-19 v1.0 checked clean (video agent 05:54Z) and is with b.social. restart.md is at Studio 86bd1e1. Gen 3 is held until the promo is briefed, which waits on Dinis's answers to the video agent; then I start gen 3 and gen 2 signs its key.
