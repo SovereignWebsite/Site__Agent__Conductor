@@ -13,6 +13,13 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 21 Dec 2026, 19:44 UTC: queue after the 7
+
+- With Dinis in infra (tested green): rows 44 (PR #18 + rolled-date fix) and 45 (test-only waits, PASS aec2c5e).
+- Next batch, all PASS: row 46 (PR #19 vault-app header, ad1ab7b), row 47 (PR #20 task status link, db1623e). PR #18's later commit 324f8f3 not taken unless a fresh PR.
+- Vault app installed in o5nxkkwh only; zns38t7p waits on Dinis.
+- Bridge 19:23: 73.69 USD, 500k context; recycle at the next wake or two. Open ChatGPT PRs: #4 to #9, #12, #16 to #20.
+
 ## 21 Dec 2026, 13:53 UTC: the 7 landed (v0.1.315)
 
 - infra: rows 39, 38, 40, 41, 42, 43 and T3 on Tool dev c82afc7 on Dinis's "Yes to all four" (13:38 UTC, infra's session); Signers, CRM tests (green for the first time since 15 Dec) and Pages pass. PRs #3, #10, #11, #13, #14, #15 closed as superseded with credit notes; #12 open. Checked live: /app/ v0.1.315; panel.mjs has T3's text. Vault app (rows 41, 42) not found under crm.tool.sovereignweb.site: asked infra where it is served.
