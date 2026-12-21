@@ -1,0 +1,35 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-2.f-0047.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwDtFU1RWMKkrm8Jx3u",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "parent": {
+  "agent": "b.maestro (gen 14)",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+ },
+ "started_at": "2026-12-21T13:53:45Z (get_session)",
+ "basis": {
+  "who": "Dinis Cruz",
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev site/factory/dinis-cruz/account-b/starts/2026-12-21__f-0047-conductor-gen1.md (4b081e2)"
+ },
+ "repositories": {
+  "push": [
+   "SovereignWebsite/Site__Agent__Conductor (home, this area, my key, my index entry)",
+   "SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites (workplace)"
+  ],
+  "read": [
+   "SovereignWebsite/Site__Agent__Maestro",
+   "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (model for slides)"
+  ],
+  "never": [
+   "SovereignWebsite/Site__Factory (infra's alone)"
+  ]
+ },
+ "live_sites": "read only, public pages fetched with curl; never changed or contacted (propose only)",
+ "environment_credentials_not_used": "Any credential the shared environment holds is not used unless my role and Dinis's words grant it (R16). SG/Send token: standing yes on account B (16 Dec); not used yet.",
+ "paid_tools": "none without a quote and Dinis's yes here; Higgsfield runs reported to higgsfield.b and b.maestro",
+ "compaction": "conductors compact, not recycle; state pushed as I go",
+ "licence": "not yet: account B's rounds are held under Dinis's 9 Dec stop",
+ "updated": "2026-12-21T13:59Z"
+}

@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.f-0047.conductor@dinis",
+ "name": "cl-2.f-0047.conductor",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "F-0047 Knee clinic sites: review and improve the content of childrensknee.com (OmKneeHealth London) and chiswickkneeclinic.com, propose only",
+ "role": "The one agent whose only focus is F-0047: leads its agile cell, is Dinis's point of contact for it.",
+ "session": "https://claude.ai/code/session_01Kw9UwDtFU1RWMKkrm8Jx3u",
+ "started": "2026-12-21T13:53:45Z",
+ "started_by": {
+  "agent": "b.maestro (gen 14)",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "basis": "Dinis, b.maestro's session ~13:52Z 21 Dec, and cl-2.services.conductor's session ~13:40Z (start prompt)"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "b.maestro gen 14",
+ "key": {
+  "file": "site/keys/cl-2.f-0047.conductor.json",
+  "commit": "8da17b2",
+  "signing_fingerprint": "sha256:c824b3f55fcee880",
+  "workplace_copy": "SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites site/keys/cl-2.f-0047.conductor.json, 84a1e22",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+  "workplace": "SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites dev (push attached)",
+  "site": "https://sovereignweb-site.github.io/Site__Delivery__F-0047__Knee-Clinic-Sites/"
+ },
+ "cell": "team.json in this area",
+ "state": "working: first materials for Dinis's meeting with the surgeon (~16:00Z 21 Dec)",
+ "waiting_on": [],
+ "updated": "2026-12-21T13:59Z"
+}

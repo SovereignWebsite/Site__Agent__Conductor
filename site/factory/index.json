@@ -401,6 +401,12 @@
           "path": "/factory/dinis-cruz/cl-2/f-0044.conductor/agent.json"
         },
         {
+          "agent": "cl-2.f-0047.conductor@dinis",
+          "account": "cl-2",
+          "project": "F-0047 Knee clinic sites: the delivery's conductor (under b.maestro)",
+          "path": "/factory/dinis-cruz/cl-2/f-0047.conductor/agent.json"
+        },
+        {
           "agent": "cl-2.services.conductor@dinis",
           "account": "cl-2",
           "project": "The Factory of services (account B counterpart of cl-4.services.conductor)",

@@ -1,0 +1,41 @@
+{
+ "schema": "f0047-cell/1",
+ "delivery": "F-0047 Knee clinic sites",
+ "conductor": {
+  "name": "cl-2.f-0047.conductor@dinis",
+  "gen": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwDtFU1RWMKkrm8Jx3u"
+ },
+ "clinical_sign_off": "the surgeon Dinis works with, through Dinis (Dinis, ~13:43Z 21 Dec)",
+ "live_sites": "Propose only (Dinis, ~13:43Z 21 Dec)",
+ "members": [
+  {
+   "name": "cl-2.f-0047.clinical-reviewer",
+   "new_role": true,
+   "does": "checks every medical claim against reputable sources and flags issues for the surgeon; gives no medical advice and changes no clinical wording",
+   "state": "not started; first pass done by the conductor's sub-agents for 21 Dec"
+  },
+  {
+   "name": "cl-2.f-0047.editor",
+   "does": "plain English, accessibility, reading age for parents and children; nothing reaches Dinis without its pass",
+   "state": "not started"
+  },
+  {
+   "name": "cl-2.f-0047.writer",
+   "does": "writes and rewrites sections for parents, children and adults",
+   "state": "not started"
+  },
+  {
+   "name": "cl-2.f-0047.designer",
+   "does": "look, the explainer drawings and animations, slides",
+   "state": "not started"
+  },
+  {
+   "name": "cl-2.f-0047.dev",
+   "does": "the delivery site, slides and the animated pieces",
+   "state": "not started"
+  }
+ ],
+ "films": "through cl-2.services.video (session_01Kw9UwE3vPQFiDAPJfh2xyb) and its editors, after 21 Dec",
+ "updated": "2026-12-21T13:59Z"
+}
