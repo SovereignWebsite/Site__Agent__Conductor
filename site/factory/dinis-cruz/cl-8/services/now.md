@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:53Z: critic hand-over held until 600k
+- Critic gen 4 asked to hand over at about 575k (brief refreshed: team/critic/brief-critic-5.md, Site__Factory 131f30e; source Site__Factory dev). Held: under the 600k line (Dinis 11 Dec, Maestro CLAUDE.md). It re-checks F-0045's fixes when acemusic sends them; at a reading of 600k or more I start gen 5 from the brief.
+
 ## 2026-12-21 20:52Z: F-0045 critic pass; critic near 600k
 - Critic gen 4, F-0045 release 1 (delivery 2362df4; Site__Factory 1e405ae, team/critic/reviews/f0045-check.md): ready, the live release stands. Free-plan label on A Vinganca right (ACE terms: Free-plan outputs personal, non-commercial only); public domain confirmed (three Mutopia headers, KV 331 listing, IMSLP318849/318850); no invented fact, no private person. Three small fixes passed to acemusic: Peer Gynt year (1875 is the incidental music; op. 46 suite later); KV 331 Mutopia file into sources/; README keeps the Free-plan song out of anything that sells.
 - Critic cost 34.80 (16 Dec 16:17Z) to 49.67 now; span also holds F-0038 songs 15 to 18 and F-0039 V4 rough 3; its F-0045 estimate about 4 to 5 USD. Context about 563k: hand-over soon; I start gen 5 from team/critic/brief-critic-5.md when it tells me.
