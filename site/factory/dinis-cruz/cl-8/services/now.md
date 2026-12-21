@@ -4,6 +4,12 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:55Z: F-0045 fixes in; Sugar Plum page; counsel asked; work held on budget
+- Acemusic: the critic's three fixes in delivery 7ebcbc8; also a Sugar Plum Fairy page since the check (a09af89: transcription from IMSLP57454 and IMSLP231707, two ACE takes). Critic asked for one lean pass on both.
+- Dinis's words in acemusic's session (reported by it, not read at source by me): "yes, build the four-part site" (~20:44Z 21 Dec) and "yes, do the Sugar Plum Fairy on guitarra portuguesa" (~20:34Z). No budget set; plan.md section 9 unanswered.
+- Budget: acemusic 2.18 USD (17 Dec 19:14Z), 5.84 (~23:31Z, repository open), 48.66 (21 Dec 20:43Z, stale): F-0045 about 43 USD, likely near 60 after today's build. Acemusic holds F-0045 work until Dinis answers on the budget (raising it with him).
+- Counsel (session_015gaHdcwfUtJ8Db5vZMqJf6) asked: may Creator-plan songs be published as ours; may the Free-plan A Vinganca stay public, labelled personal and non-commercial (page and vault abr1nvbi). Material: Site__Platform__AceMusic site/research/terms/terms-acemusic_2026-12-17.md.
+
 ## 2026-12-21 20:53Z: critic hand-over held until 600k
 - Critic gen 4 asked to hand over at about 575k (brief refreshed: team/critic/brief-critic-5.md, Site__Factory 131f30e; source Site__Factory dev). Held: under the 600k line (Dinis 11 Dec, Maestro CLAUDE.md). It re-checks F-0045's fixes when acemusic sends them; at a reading of 600k or more I start gen 5 from the brief.
 
