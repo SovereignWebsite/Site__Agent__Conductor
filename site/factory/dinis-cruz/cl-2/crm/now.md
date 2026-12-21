@@ -13,6 +13,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 21 Dec 2026, 13:33 UTC: ChatGPT PR #18 as row 44
+
+- PR #18 (design/open-task-deadlines a38fdae, unsigned, fresh, vault-app due dates) reviewed by crm.workflow (7913108605, 7913113141). crm.dev gen 4 row 44 (Tool 86fe600, cf3a371): badge plus a crm.mjs helper so impossible dates are never overdue or soon (5 call sites); decision due days left with the same rollover. PASS a354e9b. Batch at infra: rows 38 to 44 and T3. crm.dev gen 4 10.58 USD; llm-dev gen 13 12.05 USD (T3 3.75 USD, mostly re-cache after 4 idle days).
+
 ## 21 Dec 2026, 09:19 UTC: ChatGPT PR #17 as T3
 
 - PR #17 (design/ask-task-escape 97cdf4f, unsigned, fresh PR on 51403b8, crm/llm/panel.mjs): Escape kept after a task decision. crm.workflow reviewed (7907194046). llm-dev gen 13 folded in as T3 (Tool 2bfaf00, focus fix for every proposal, keeps the general comment), PASS bda65ac; llm-dev 8.30 USD. Batch at infra: rows 39, 38, 40, 41, 42, 43, T3.
