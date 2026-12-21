@@ -31,11 +31,23 @@
   "focus": "QA",
   "state": "set up; waiting for the cell seat and for the pipeline labels (ready, focus:qa) on Issues__Send",
   "waiting_on": [
-    {"what": "a seat in AgileCell__App__SGit-Send (account B, focus QA)", "who": "cl-8.send.conductor (via cl-8.maestro, via b.maestro); cl-3.send.conductor and cl-3.send.pm (via b.maestro)", "since": "2026-12-21T13:31Z"},
-    {"what": "pipeline folded into T-060: labels ready and focus:qa, claim rule, work-in-progress limit, release rule (none of these labels exist on Issues__Send yet)", "who": "cl-3.send.pm", "since": "2026-12-21T13:31Z"},
-    {"what": "wake interval", "who": "Dinis (asked in b.maestro's session)", "since": "2026-12-21T13:29Z"},
-    {"what": "licence (account B's rounds held under Dinis's 9 Dec stop)", "who": "b.maestro", "since": "2026-12-21T13:29Z"}
+    {
+      "what": "a seat in AgileCell__App__SGit-Send (account B, focus QA)",
+      "who": "cl-8.send.conductor (via cl-8.maestro, via b.maestro); cl-3.send.conductor and cl-3.send.pm (via b.maestro)",
+      "since": "2026-12-21T13:31Z"
+    },
+    {
+      "what": "pipeline folded into T-060: labels ready and focus:qa, claim rule, work-in-progress limit, release rule (none of these labels exist on Issues__Send yet)",
+      "who": "cl-3.send.pm",
+      "since": "2026-12-21T13:31Z"
+    },
+    {
+      "what": "licence (account B's rounds held under Dinis's 9 Dec stop)",
+      "who": "b.maestro",
+      "since": "2026-12-21T13:29Z"
+    }
   ],
   "team": [],
-  "updated": "2026-12-21T13:31Z"
+  "updated": "2026-12-21T13:34Z",
+  "wake": "every 4 hours, by cl-2.router (Dinis, ~13:35 UTC 21 Dec, in b.maestro's session: \"Every 4 hours\"); first ~14:09 UTC"
 }

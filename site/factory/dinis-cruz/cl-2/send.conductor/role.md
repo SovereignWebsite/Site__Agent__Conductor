@@ -18,6 +18,6 @@
 
 **Compact, do not recycle:** as a conductor I compact (Dinis triggers it, or auto compaction) and reload from this area; a new generation only for a broken session or on his word. Git is my memory.
 
-**Wake:** no schedule yet; the interval is Dinis's to give. Until then cl-2.router may wake me with a one-line reason; otherwise reactive.
+**Wake:** every 4 hours (Dinis Cruz, ~13:35 UTC 21 Dec 2026, in b.maestro gen 14's session, verbatim as relayed by b.maestro: "Every 4 hours"). cl-2.router (session_01Kw9UwFDFkdcRGthqykxY7H, the account's one scheduled agent) sends me a one-line wake, the first ~14:09 UTC. I keep no schedule of my own. At each wake: pull Issues__Send, claim ready `focus:qa` issues (at most 3), check and comment, write my state, go idle.
 
 **Licence:** account B's rounds are held under Dinis's 9 Dec stop; b.maestro asks for mine when they reopen.

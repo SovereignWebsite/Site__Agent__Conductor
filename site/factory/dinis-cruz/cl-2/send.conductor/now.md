@@ -13,4 +13,6 @@ Found:
 - The cell's cell.json has lead cl-8.send.conductor and one member (cl-1.send.website); it takes members' keys in site/keys/. I have not written there: I have no seat yet.
 - Local tools/check.sh fails at the link-preview step on site/index.html (no og/twitter tags), on the untouched base too; the deploy's Pages run on the same commit is green. Not mine to change; noted for whoever keeps the root page.
 
-Open: cell seat; pipeline labels; wake interval; licence (held). Asked of b.maestro.
+**13:34 UTC:** wake set. b.maestro relayed Dinis's words in its session, ~13:35 UTC: "Every 4 hours". cl-2.router wakes me, first ~14:09 UTC; no schedule of my own (role.md, Wake).
+
+Open: cell seat; pipeline labels; licence (held). Asked of b.maestro.
