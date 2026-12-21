@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-21 13:42Z (gen 4)
+
+- F-0046 Send-Transfer-Modes: Dinis says infra is told (this session, ~13:39 UTC). cl-2.f-0046.dev starts once the repository exists.
+- New delivery, Dinis in this session ~13:40 UTC: a team for www.childrensknee.com and/or www.chiswickkneeclinic.com. It is to review the site content; run an AgileCell with the roles needed (new ones if necessary) to review, check, comment, write where needed and make sure all is good, including a designer and dev for animated work like health.sovereignweb.site and the knee VR; and make explainer videos. childrensknee.com's title names OmKneeHealth London. Repository asked of infra via b.maestro (proposed F-0047 Knee-Clinic-Sites). Proposed cell (cl-2.f-0047.<role>): clinical-reviewer (new role: checks every medical claim against sources, with the surgeon's sign-off; gives no medical advice), editor, writer, designer, dev. Films go to the existing video cell.
+
 ## 2026-12-21 13:37Z (gen 4)
 
 - Dinis, in this session ~13:35 UTC: Ace Music "is very cheap and I really want to see if we can use it instead of Suno (since we have a renew of the Suno account commint up really soon, and I need to know which one to keep)"; "use MyKneeScore and OmKneeHealth address". Passed to the video agent: an Ace Music vs Suno test on the promos, with a side-by-side record in Studio before the Suno renewal; quote and yes first. Addresses come from the products' live sites.
