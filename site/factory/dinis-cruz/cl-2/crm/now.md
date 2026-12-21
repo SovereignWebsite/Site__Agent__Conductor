@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 21 Dec 2026, 08:18 UTC: rows 43 and hosted checks
+
+- Row 43 (vault-page test waits, test only, Tool 15d32ab) PASS 652ca69; batch at infra rows 39, 38, 40, 41, 42, 43.
+- Made-up vault allowed under Dinis's standing yes (Site__Agent__Maestro CLAUDE.md line 30, 16 Dec 00:22:11 UTC, event fe38cd10), found by crm.workflow and checked by me. crm.dev gen 4 ran the hosted checks on made-up vault rcv2b3ra (6c93dc1): self-entry, Skip/Tab/Shift+Tab, sticky menu, delayed listing, both Escape orders pass. Finding: Refresh doesn't see another writer's file until reload, so a host collision isn't caught before Confirm (open, not yet a task). Drafts not run (sg.llm real call is paid). ~0.75 USD; gen 4 total 8.63 USD.
+
 ## 21 Dec 2026, 07:36 UTC: ChatGPT churn; row 42; batch of five
 
 - Bridge 07:23 (56.73 USD): ChatGPT Design pushes to #13, #14, #15, #16 every 2 h with new hosted-check asks (need a made-up vault: Dinis). crm.workflow posted one status comment per PR (7904880238, 7904880457, 7904880748, 7904881028): further changes as a fresh small PR on current dev. crm.dev holds on these PRs from now.
