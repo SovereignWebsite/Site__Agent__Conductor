@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-21 20:57Z: counsel on F-0045
+- cl-8.counsel gen 7, signed opinion Site__Agent__Counsel 6f39ea6 (2026-12-21__f0045-acemusic.json): (1) Creator-plan songs may be published, with plan, model and date recorded per song, no copyright claim, public-domain inputs only, AI label. (2) The Free-plan A Vinganca comes off the page and the vault and is regenerated: a services delivery is not personal use; only Dinis may keep it as his own personal page. Cost about 1 USD. Told acemusic: take it off now; regeneration waits on Dinis's yes and budget.
+
 ## 2026-12-21 20:56Z: F-0045 Check passed; critic gen 5 started
 - Critic gen 4: F-0045 re-check at delivery 7ebcbc8, Site__Factory 07b8516: Check passed (three fixes closed; Sugar Plum Fairy page checks out: IMSLP57454 Jurgenson [1892] and IMSLP231707 first-edition score, both public domain; takes marked waiting for a verdict). Critic cost 56.16 (20:53Z), 56.67 now; F-0045 share about 7 USD in all.
 - Critic gen 4 read 602,084 context: past 600k. Started gen 5 as parent: session_015gaHdeWBrkPGxcPoiNtAdR, source Site__Factory dev, brief team/critic/brief-critic-5.md (131f30e). Gen 4 vouches, goes black; I archive it when nothing is unpushed. Told acemusic.
