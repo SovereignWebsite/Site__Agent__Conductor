@@ -14,7 +14,24 @@
   "where": "Dinis Cruz in cl-1.maestro gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
   "when": "2026-12-17T11:27:34Z",
   "event": "1e9e8217-2834-877e-84ed-e11a5b163c97",
-  "seen": "relayed by cl-1.services.conductor gen 3 in the start prompt; read at source by the conductor and by cl-1.jml gen 9 (Site__Agent__JML 337661d); not read first hand by me"
+  "seen": "relayed by cl-1.services.conductor gen 3 in the start prompt; read at source by the conductor and by cl-1.jml gen 9 (Site__Agent__JML 337661d); not read first hand by me",
+  "later_words": [
+   {
+    "words": "The only one that shouldn't stop is the journalist",
+    "where": "cl-1.maestro gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
+    "when": "2026-12-17T11:50:39Z",
+    "event": "becbc3c6-df8b-85ec-bb7f-ba9cc5921a4c",
+    "seen": "read at source by me with get_event, 2026-12-22T19:03Z (typed message)"
+   },
+   {
+    "words": "Since that is what I want to keep using this account for",
+    "where": "cl-1.maestro gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
+    "when": "2026-12-17T11:50:57Z",
+    "event": "a867d293-de9c-8269-85fe-c43c218d64c2",
+    "seen": "read at source by me with get_event, 2026-12-22T19:03Z (typed message)"
+   }
+  ],
+  "naming_limit": "Dinis says 'the journalist', not this agent's full name; cl-1.maestro reads it as this agent (it followed the pause of the F-0044 members), but the account also has the newsroom journalist. RMJ1 waits on Dinis's confirmation naming this agent, which cl-1.maestro is asking for."
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/services/start-prompts/cl-1.services.riskmandate.journalist-gen1.md (Site__Agent__Conductor a100dad)",
  "lane": "F-0044 journalist: the story of RiskMandate in practice and the talk track for Dinis (what it is, the problem, the demo step by step, the close); every fact from a named source; drafts to the editor.",
@@ -111,7 +128,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "reviews in (SovereignWebsite/Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.services.riskmandate.journalist/gen1/reviews/abp.json, security-accountant.json); conditions RMJ2, S1 to S3, A1, A2 fixed 2026-12-22T19:02Z; RMJ1 needs Dinis's words naming this agent (asked of cl-1.maestro)"
+  "state": "reviews in (SovereignWebsite/Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.services.riskmandate.journalist/gen1/reviews/abp.json, security-accountant.json); conditions RMJ2, S1 to S3, A1, A2 fixed 2026-12-22T19:02Z; RMJ1 waits on Dinis's confirmation naming this agent: his 17 Dec words say 'the journalist' (events becbc3c6, a867d293, read at source), and cl-1.maestro is asking him"
  },
  "credentials_used": {
   "checked": "env | cut -d= -f1 (names only), 2026-12-17T11:32:17Z",
@@ -137,7 +154,7 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-22T19:02:25Z",
+ "updated_at": "2026-12-22T19:03:15Z",
  "jml": {
   "review": "pass, cl-1.jml gen 9, Site__Agent__JML 337661d (at 7bc9777); RJ1 and RJ2 applied"
  },

@@ -27,7 +27,7 @@
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0044/",
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, story/ (key c670289, story 46b1605)"
   },
-  "state": "un-paused (cl-1.maestro 11:50:50Z, on Dinis's word: the journalist keeps going); v0.4 in the workplace story/ (64a0f46), not reviewed (editor paused); waiting on Dinis's seven answers",
+  "state": "idle on F-0044 (v0.4 in workplace story/ 64a0f46, waiting on Dinis's seven answers); licence fixes c930ad2, RMJ1 and S1 with Dinis",
   "waiting_on": [
     {
       "what": "answers to 7 questions (audience/length; demo A or B; naming riskmandate-indy; live or recorded; film; levels 1-2 not yet run; real names in stand frames)",
@@ -40,16 +40,16 @@
       "since": "2026-12-22T19:02:25Z"
     },
     {
-      "what": "RMJ1: Dinis's words naming this agent (event id for 'The only one that shouldn't stop is the journalist', 17 Dec ~11:50Z, or a new confirmation)",
-      "who": "cl-1.maestro@dinis",
+      "what": "RMJ1: Dinis's confirmation naming this agent (his 17 Dec words, events becbc3c6 and a867d293, say 'the journalist')",
+      "who": "Dinis, asked by cl-1.maestro@dinis",
       "since": "2026-12-22T19:02:25Z"
     },
     {
       "what": "S1: an environment without the credentials this lane does not need",
-      "who": "cl-1.maestro@dinis",
+      "who": "Dinis, asked by cl-1.maestro@dinis",
       "since": "2026-12-22T19:02:25Z"
     }
   ],
-  "updated": "2026-12-22T19:02:25Z",
+  "updated": "2026-12-22T19:03:15Z",
   "secrets_incidents": []
 }
