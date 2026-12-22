@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 15:49 UTC",
+ "checked_at": "2026-12-22 15:52 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -101,15 +101,15 @@
    "context": [
     "Issue 83: what each action on Send costs. Only you set prices.",
     "Issue 17: five questions on sealed access keys.",
-    "Issue 139: can a website name one exact version of our code, such as v0.5.105? I recommend yes."
+    "Issue 152: four levels of protection for our code. Do the names core, components, blocks and custom work for you?"
    ],
    "why": "These are requests to you. Only you close them.",
-   "unlocks": "The meter on Send (84), sealed access keys (33), and the version folders (150).",
+   "unlocks": "The meter on Send (84), sealed access keys (33), and the checks on locked code (154).",
    "say": null,
    "issues": [
     17,
     83,
-    139
+    152
    ]
   }
  ],

@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
 ## 2026-12-22 15:52Z
+- Dinis: a site pins an exact minor version (.0 is where a major starts), or uses latest. Written into #139 and #150 (Issues__Send af44fb4).
+
+## 2026-12-22 15:52Z
 - From Dinis, by voice: mature components get a version of their own beside the main one, and the code has levels with different checks and sign-offs: encryption and the main upload locked down, screens and customers' code free to change. Filed as #152 to #154 under #139 (Issues__Send e80dd2d). The level names core, components, blocks and custom are my proposal. Exact versions (v0.5.105) still open.
 
 ## 2026-12-22 15:49Z
