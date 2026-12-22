@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 15:10 UTC",
+ "checked_at": "2026-12-22 15:15 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -79,7 +79,7 @@
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Questions I am going through with you",
    "context": [
-    "Which of the new tasks for the four modes may other accounts start on? I propose three: 63, 71 and 81.",
+    "Which tasks may other accounts start on? I propose six that wait for nothing: 63, 71, 81, 90, 91 and 100.",
     "Issue 83: what each action on Send costs. Only you set prices.",
     "Issue 16: may vaults with customers' data stay private? You have said that every vault should be public.",
     "Issue 17: five questions on sealed access keys.",
@@ -93,7 +93,8 @@
     16,
     17,
     62,
-    83
+    83,
+    89
    ]
   }
  ],

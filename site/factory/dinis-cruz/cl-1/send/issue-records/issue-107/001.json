@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 107,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/107",
+ "change": "Created: user stories, page files and designer mode",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:697205005f45b0e387856a3520446cba38fad4ca6583b9b41588bd7dbbcff5e9",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:13:48Z",
+ "recorded_at": "2026-12-22T15:15:35Z",
+ "related_commit": "56a3d6a",
+ "previous_record": null
+}

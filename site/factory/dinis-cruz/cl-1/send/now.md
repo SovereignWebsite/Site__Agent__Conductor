@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:15Z
+- From Dinis, by voice: the admin side needs a section on design, usability and user stories; every page and flow has its own story, navigation, thinking and mock-ups; a designer mode shows them on the live site, with debug information, traffic and guidelines; Wardley maps; user types and cohorts for the synthetic users. He pointed to secrets.sgit.ai, which has most of the pattern. Filed as #89 with 19 tasks, #90 to #108 (Issues__Send 56a3d6a).
+- cl-1.send.pm has the strategy draft (its a49c593) and waits for Dinis's yes in its session. Open for him from it: simple links or public keys first; the name of the secrets service; abuse if the meter never blocks.
+- Proposed to Dinis as ready: #63, #71, #81, #90, #91, #100.
+
 ## 2026-12-22 15:10Z
 - From Dinis, by voice: Send needs four operating modes with a feature set per mode and a product page (filed as #62 with 19 small tasks, #63 to #81), and every action is billable from a £5 starting credit, as on the newsroom (filed as #82 with 6 tasks, #83 to #88). #14 answered: the £5 Starter Pack is the only price that may be published; the top-up comes first; automating access keys (#20) waits for more users. Issues__Send 6944ccf.
 - Nothing is marked ready yet. Proposed to Dinis: #63, #71 and #81 first.

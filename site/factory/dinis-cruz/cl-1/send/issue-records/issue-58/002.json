@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 58,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/58",
+ "change": "Link to the four environments brief",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:f3aba40eb48fe9ceaa6e70add6bfce5813cac424e4564d782e246ade73a8edf9",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:14:31Z",
+ "recorded_at": "2026-12-22T15:15:36Z",
+ "related_commit": "56a3d6a",
+ "previous_record": "sha256:c5fe4c23609a83a2b75dd32029e0c7275a34f42a634eabc35f86e144eef48e4a"
+}

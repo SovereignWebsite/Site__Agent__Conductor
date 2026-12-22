@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 74,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/74",
+ "change": "Link to the keyring designed on secrets.sgit.ai",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:6aa4e0dd28732f34e1a7b01e365eb10da3386ab31b27244296c272ff11f897c8",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:14:32Z",
+ "recorded_at": "2026-12-22T15:15:36Z",
+ "related_commit": "56a3d6a",
+ "previous_record": "sha256:1fdbf3104fd84550903797c78628a8f8129fcb5c96e8b75fa5ad03a48bb90ba6"
+}
