@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 17:11Z
+- **cl-1.infra (17:06Z), on Dinis's "Yes all four":** Issues__Send has a website (https://sovereignwebsite.github.io/Issues__Send/) and versions; GitHub-Issues-FS exists; the release workflow is written. "Collaborators only" has no API: Dinis sets it himself (#53, dinis:computer). Private reports still off at 17:08Z.
+- **GitHub-Issues-FS attached with push** (his plan of 22 Dec: folder first, own repository when infra has made it). Tools moved there (86888ed); clone at /home/user/github-issues-fs; issues__send/GitHub-Issues-FS is a local link to it. The workflow pins the commit: after a change in the tools, raise the pin in .github/workflows/site.yml.
+- **The trial page is public** at .../Issues__Send/issues/send-68/work/secret/, because the website publishes the folders. Not planned; told Dinis. Tried live: works.
+- **Ready, waiting for a go-ahead to push to dev (live at once):** SGit-AI__Website__Send branch send-207-live-waits-for-tests (9926be3), SGit-AI__Website__Send__API branch send-68-secrets (a5cbd82). Both green. Issues__Send 49b0b9a.
+
 ## 2026-12-22 17:01Z
 - **#207 and #208 are ready on the branch send-207-live-waits-for-tests** (SGit-AI__Website__Send 9926be3, ci green, reviewed). The push to dev (live at once) was refused by this session's permission check; it waits for Dinis's go-ahead.
 - **#68: the page works as a prototype** (Issues__Send 0ff576d, issues/send-68/work/; 22 of 22 tests, run twice). Two helpers running: a tester who has never seen Send, and the new release of the Send API on a branch.

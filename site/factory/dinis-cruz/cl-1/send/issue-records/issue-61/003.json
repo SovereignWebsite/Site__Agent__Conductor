@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 61,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/61",
+ "change": "Trial page, tools in their own repository, one setting for Dinis",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:4379af4ae785424ee01409c49d7eacf7f177c8d593ef37349fca0f7174785385",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T17:11:38Z",
+ "recorded_at": "2026-12-22T17:11:55Z",
+ "related_commit": "49b0b9a",
+ "previous_record": "sha256:a03bed7af4c9a129fa2feb8a4bcf36a75f8effd4f1c5e692514cdfe43c75ad1f"
+}

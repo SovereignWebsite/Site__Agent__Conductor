@@ -29,7 +29,7 @@
 <header><div><a class="brand" href="../">Conductor issues</a><nav aria-label="Main"><a href="../">All issues</a><a href="../types/">By type</a><a href="../map/">Map</a><a href="../rules/" aria-current=page>Rules</a><a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/issues">GitHub</a></nav></div></header>
 <main id="main">
 <h1>GitHub-Issues-FS: how issues work here</h1>
-<p><em>Generated from the shared <a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/GitHub-Issues-FS/rules.json">rules.json</a> and this repository's <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/conductor-issues/rules/roles.json">roles.json</a>. Change those, not this page.</em></p>
+<p><em>Generated from the shared <a href="https://github.com/SovereignWebsite/GitHub-Issues-FS/blob/dev/rules.json">rules.json</a> and this repository's <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/conductor-issues/rules/roles.json">roles.json</a>. Change those, not this page.</em></p>
 <p><strong>Status: draft.</strong> The operating model for issues, as data. Part of the same family as Issues-FS and Email-FS: the content lives as files, and a service such as GitHub is a way in. Nothing here is specific to one project: each repository that uses it has its own settings.json and rules/roles.json.</p>
 <h2>Principles</h2>
 <ol>
@@ -46,6 +46,8 @@
 <li><strong>Rules are data.</strong> What a program can check, a program checks, with the same answer for everyone. The readable page is generated.</li>
 <li><strong>Close with the answer.</strong> An issue we have answered but cannot fix is closed as a known limit, with what we do instead.</li>
 <li><strong>Work in the open.</strong> Anyone can see on the issue who is doing a task, how, and where the work is. A task that goes quiet is free for somebody else.</li>
+<li><strong>Know what it costs.</strong> Every account counts the tasks it takes, the tasks it finishes and what they cost. It takes a few at a time, and stops before it runs out.</li>
+<li><strong>Close what is done.</strong> An issue is closed as soon as what it asks for is there. A later review can open it again, or make a new one. An open issue means that there is work to do.</li>
 <li><strong>Each repository keeps its own issues.</strong> The set-up is copied. The issues are not.</li>
 </ol>
 <h2>Rules</h2>
@@ -167,6 +169,18 @@
 <td>no: It happens in comments on GitHub, and the check uses no network</td>
 <td>agreed</td>
 </tr>
+<tr>
+<td><strong>A few at a time</strong></td>
+<td>An account has at most three open tasks. It takes the next one when one is finished or handed back.</td>
+<td>no: It happens in comments on GitHub, and the check uses no network</td>
+<td>agreed</td>
+</tr>
+<tr>
+<td><strong>The cost is on the issue</strong></td>
+<td>When a task is finished, its last comment says what it cost, or that this is not known.</td>
+<td>no: It happens in comments on GitHub, and the check uses no network</td>
+<td>agreed</td>
+</tr>
 </tbody>
 </table></div>
 <h2>Roles</h2>
@@ -203,7 +217,7 @@
 </tbody>
 </table></div>
 <h2>Check it</h2>
-<p><a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/GitHub-Issues-FS/check.py">check.py</a> checks every issue folder, and every commit that changed one. It uses only files, so it gives the same answer to everyone.</p>
+<p><a href="https://github.com/SovereignWebsite/GitHub-Issues-FS/blob/dev/check.py">check.py</a> checks every issue folder, and every commit that changed one. It uses only files, so it gives the same answer to everyone.</p>
 </main>
 <footer>Built from the files in <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor">this repository</a>. <a href="../issues.json">All of this as data</a>, and <a href="../llms.txt">a guide for agents</a>. List of issues read from GitHub at 2026-12-22 16:06 UTC.</footer>
 </body>
