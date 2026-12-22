@@ -29,8 +29,8 @@
 <header><div><a class="brand" href="../">Conductor issues</a><nav aria-label="Main"><a href="../">All issues</a><a href="../types/">By type</a><a href="../map/">Map</a><a href="../rules/" aria-current=page>Rules</a><a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/issues">GitHub</a></nav></div></header>
 <main id="main">
 <h1>GitHub-Issues-FS: how issues work here</h1>
-<p><em>Generated from <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/conductor-issues/rules/rules.json">rules.json</a> and <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/conductor-issues/rules/roles.json">roles.json</a> by build.py. Change those, not this page.</em></p>
-<p><strong>Status: draft.</strong> The operating model for issues, as data. Part of the same family as Issues-FS and Email-FS: the content lives as files, and a service such as GitHub is a way in. Nothing here is specific to one project: another repository copies this set-up and changes only settings.json and rules/roles.json.</p>
+<p><em>Generated from the shared <a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/GitHub-Issues-FS/rules.json">rules.json</a> and this repository's <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/conductor-issues/rules/roles.json">roles.json</a>. Change those, not this page.</em></p>
+<p><strong>Status: draft.</strong> The operating model for issues, as data. Part of the same family as Issues-FS and Email-FS: the content lives as files, and a service such as GitHub is a way in. Nothing here is specific to one project: each repository that uses it has its own settings.json and rules/roles.json.</p>
 <h2>Principles</h2>
 <ol>
 <li><strong>Our files are the record.</strong> The folder in git is the source of truth. GitHub issues are not.</li>
@@ -67,13 +67,13 @@
 </tr>
 <tr>
 <td><strong>Only maintainers change folders and rules</strong></td>
-<td>Every commit that changes issues/ or rules/ is signed by a key listed under maintainer in roles.json.</td>
+<td>Every commit that changes issues/, rules/ or settings.json is signed by a key listed under maintainer in roles.json.</td>
 <td>yes</td>
 <td>draft</td>
 </tr>
 <tr>
 <td><strong>Every commit names the account holder and the agent</strong></td>
-<td>Each commit that changes issues/ or rules/ has an Account: line with the GitHub account it was pushed through and an Agent: line with the agent. The Agent must be the owner of the key that signed it, and the Account must be one listed for that agent in roles.json. It applies to commits made after this rule was added.</td>
+<td>Each commit that changes issues/, rules/ or settings.json has an Account: line with the GitHub account it was pushed through and an Agent: line with the agent. The Agent must be the owner of the key that signed it, and the Account must be one listed for that agent in roles.json. It applies to commits made after commits_name_account_and_agent was set in settings.json.</td>
 <td>yes</td>
 <td>agreed</td>
 </tr>
@@ -149,8 +149,8 @@
 </tbody>
 </table></div>
 <h2>Check it</h2>
-<p><code>python3 rules/check.py</code> checks every issue folder and every commit that changed one. It uses only the files here, so it gives the same answer to everyone.</p>
+<p><a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/GitHub-Issues-FS/check.py">check.py</a> checks every issue folder, and every commit that changed one. It uses only files, so it gives the same answer to everyone.</p>
 </main>
-<footer>Built from the files in <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor">this repository</a>. <a href="../issues.json">All of this as data</a>. List of issues read from GitHub at 2026-12-22 14:29 UTC.</footer>
+<footer>Built from the files in <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor">this repository</a>. <a href="../issues.json">All of this as data</a>. List of issues read from GitHub at 2026-12-22 14:34 UTC.</footer>
 </body>
 </html>

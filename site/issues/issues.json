@@ -3,7 +3,7 @@
  "name": "Conductor issues",
  "about": "Every issue here. Where source is folder, the file at data is the reference for that issue. The others are copied from GitHub's list and have no folder yet.",
  "repository": "SovereignWebsite/Site__Agent__Conductor",
- "github_read_at": "2026-12-22T14:29Z",
+ "github_read_at": "2026-12-22T14:34Z",
  "graph": "https://conductor.agents.sovereignweb.site/issues/graph.json",
  "rules": "https://conductor.agents.sovereignweb.site/issues/rules.json",
  "issues": [
