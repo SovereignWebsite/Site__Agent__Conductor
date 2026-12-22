@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 22 Dec 2026, 07:33 UTC: ChatGPT PRs #21 and #22 as T4
+
+- #21 (design/ask-greeting-focus 1bd67dc) and #22 (design/ask-session-replay 8449541), both crm/llm/panel.mjs, unsigned. crm.workflow reviewed (7941278804; 7941279227, 7941285867: Next step throws on a 0-step log) and asked them to leave site/app out. llm-dev gen 13 T4 (Tool b9debe8 on row 47, Site__Agent__LLM 1b274ed): both folded in, 0-step guard with a test; PASS 0f4c210. llm-dev 15.12 USD before T4.
+- With Dinis in infra: rows 44, 45 (green). Next batch: rows 46, 47, T4 (all PASS), tested once after 44 and 45 land.
+- Bridge 07:23: 78.20 USD, 511,007 tokens (get_session); recycle near 600k. Account usage limit back to allowed.
+
 ## 21 Dec 2026, 19:44 UTC: queue after the 7
 
 - With Dinis in infra (tested green): rows 44 (PR #18 + rolled-date fix) and 45 (test-only waits, PASS aec2c5e).
