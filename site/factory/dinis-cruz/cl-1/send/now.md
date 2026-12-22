@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 23:16Z
+- cl-1.send.website repaired the pages (ebc3959): handing over logins and AI agents are ready, in the right look. Asked for one clean commit (411 KB in the history only). It merges after v0.1.7 is live. Still waiting for Dinis: v0.1.7.
+
 ## 2026-12-22 23:13Z
 - **cl-1.send.website built the six pages** (a19e140, v0.1.8) on Dinis's yes; his words read at source: "you can merge into dev as they are done" (event 3a36c87a, 23:07:25Z). Reviewed: words right, design lost, sent back with five points. It may not merge before v0.1.7 is live, which still waits for his word here. The counting becomes v0.1.9.
 
