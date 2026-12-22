@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:53Z
+- **Dinis: "Yes, connect both"** (answer to: may I connect SGit-AI/SGit-AI__Website__Send and SGit-AI/SGit-AI__Website__Send__API to this session with push access). Attached with push; cloned at /home/user/sgit-ai__website__send (063bef9) and /home/user/sgit-ai__website__send__api (1c9056b). Helpers work on branches; I review before dev; main only through a pull request (#59).
+- Dinis: "I also just said Yes on infra": cl-1.infra is working on the four items (collaborators only, Pages and versions, the GitHub-Issues-FS repository, the release workflow).
+- Next with a free place: #207 (the site waits for its tests), then #208.
+
 ## 2026-12-22 16:48Z
 - #177 closed: the label, with code and 18 tests (Issues__Send 072b240). Running: #140 and #68 (the page of the first version, built as a working prototype in issues/send-68/work/, because the site's repository is not attached yet). #138 waits for Dinis.
 
