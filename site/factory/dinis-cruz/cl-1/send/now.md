@@ -10,6 +10,7 @@ Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; se
 - His page has a "To look at" list now. Issues__Send 3eb902c.
 - 18:46Z: the dev prepares #206 and may not build: its licence is not issued. His word asked, on his page. #206 is `ready`. (The page said "18:58 UTC" for a few minutes: a wrong time, corrected.)
 - 18:50Z: Dinis passed approvals on Send's code to cl-1.maestro (event de6ded86, 18:48:01Z, read at source). It approved: cl-1.send.dev builds #206 and attaches with push, #227 after it, #228 not yet; cl-1.send.website prepares v0.2.0 as a pull request. Live, main, #217 and the daily task stay with him.
+- 18:51Z: **corrected.** cl-1.maestro says its approval did not reach cl-1.send.dev, so the dev has none. I had told it to start (~18:50Z), and took that back. Its item is on the page again.
 - **Waiting for Dinis:** v0.1.6 live and #217 in; whether his signed messages count as instructions (#228); the dev's push access.
 
 ## 2026-12-22 18:39Z
