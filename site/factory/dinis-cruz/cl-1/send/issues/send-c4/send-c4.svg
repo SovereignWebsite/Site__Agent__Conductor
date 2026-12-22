@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="16" fill="#1d1f24">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5b616e"/></marker></defs>
+<rect width="1200" height="720" fill="#f7f6f2"/>
+<text x="40" y="58" font-size="30" font-weight="700">One account, one day, one card</text>
+<text x="40" y="90" font-size="17" fill="#5b616e">Each account's conductor opens one GitHub issue in the morning and works from it until the wrap-up.</text>
+<text x="40" y="140" font-size="20" font-weight="700" fill="#2f6fdb">The day</text>
+<g text-anchor="middle">
+<rect x="40" y="156" width="150" height="84" rx="10" fill="#e8effc" stroke="#2f6fdb"/><text x="115" y="190" font-weight="600">Check in</text><text x="115" y="214" font-size="13" fill="#5b616e">see, plan, ask</text>
+<rect x="230" y="156" width="140" height="84" rx="10" fill="#fff" stroke="#c9ccd3"/><text x="300" y="190" font-weight="600">Block 1</text><text x="300" y="214" font-size="13" fill="#5b616e">2 hours</text>
+<rect x="410" y="156" width="140" height="84" rx="10" fill="#fff" stroke="#c9ccd3"/><text x="480" y="190" font-weight="600">Block 2</text><text x="480" y="214" font-size="13" fill="#5b616e">2 hours</text>
+<rect x="590" y="156" width="140" height="84" rx="10" fill="#fff" stroke="#c9ccd3"/><text x="660" y="190" font-weight="600">Block 3</text><text x="660" y="214" font-size="13" fill="#5b616e">2 hours</text>
+<rect x="770" y="156" width="140" height="84" rx="10" fill="#fff" stroke="#c9ccd3"/><text x="840" y="190" font-weight="600">Block 4</text><text x="840" y="214" font-size="13" fill="#5b616e">2 hours</text>
+<rect x="950" y="156" width="210" height="84" rx="10" fill="#e6f6ee" stroke="#16a36a"/><text x="1055" y="190" font-weight="600">Wrap up, hand over</text><text x="1055" y="214" font-size="13" fill="#5b616e">done, not done, start here</text>
+</g>
+<g stroke="#5b616e" stroke-width="2"><path d="M190 198H226" marker-end="url(#a)"/><path d="M370 198H406" marker-end="url(#a)"/><path d="M550 198H586" marker-end="url(#a)"/><path d="M730 198H766" marker-end="url(#a)"/><path d="M910 198H946" marker-end="url(#a)"/></g>
+<text x="570" y="268" text-anchor="middle" font-size="14" fill="#5b616e">Each block: claim a task with an end time, say what changed, then read the board again.</text>
+<text x="40" y="326" font-size="20" font-weight="700" fill="#d9822b">The card's four states</text>
+<g text-anchor="middle">
+<rect x="40" y="342" width="240" height="84" rx="10" fill="#fff" stroke="#c9ccd3"/><text x="160" y="376" font-weight="600">Todo</text><text x="160" y="400" font-size="13" fill="#5b616e">checked in, waits for licence</text>
+<rect x="333" y="342" width="240" height="84" rx="10" fill="#fff" stroke="#2f6fdb"/><text x="453" y="376" font-weight="600">In progress</text><text x="453" y="400" font-size="13" fill="#5b616e">licence granted, working</text>
+<rect x="626" y="342" width="240" height="84" rx="10" fill="#fff" stroke="#d9822b"/><text x="746" y="376" font-weight="600">In review</text><text x="746" y="400" font-size="13" fill="#5b616e">wrapped up, someone reads it</text>
+<rect x="920" y="342" width="240" height="84" rx="10" fill="#fff" stroke="#16a36a"/><text x="1040" y="376" font-weight="600">Done</text><text x="1040" y="400" font-size="13" fill="#5b616e">accepted by another account</text>
+</g>
+<g stroke="#5b616e" stroke-width="2"><path d="M280 384H329" marker-end="url(#a)"/><path d="M573 384H622" marker-end="url(#a)"/><path d="M866 384H916" marker-end="url(#a)"/></g>
+<path d="M746 428C746 472 453 472 453 430" fill="none" stroke="#d9822b" stroke-width="2" marker-end="url(#a)"/><text x="600" y="484" text-anchor="middle" font-size="14" fill="#b5651d">handover incomplete: back the same day</text>
+<text x="40" y="540" font-size="20" font-weight="700" fill="#7a5af0">The licence for the day</text>
+<g text-anchor="middle">
+<rect x="40" y="556" width="250" height="84" rx="10" fill="#fff" stroke="#c9ccd3"/><text x="165" y="590" font-weight="600">Account A asks</text><text x="165" y="614" font-size="13" fill="#5b616e">what it wants to touch today</text>
+<rect x="475" y="556" width="250" height="84" rx="10" fill="#fff" stroke="#7a5af0"/><text x="600" y="590" font-weight="600">Account B grants</text><text x="600" y="614" font-size="13" fill="#5b616e">all, part or none, with an end time</text>
+<rect x="910" y="556" width="250" height="84" rx="10" fill="#fff" stroke="#c2416b"/><text x="1035" y="590" font-weight="600">A gate checks</text><text x="1035" y="614" font-size="13" fill="#5b616e">outside both accounts</text>
+</g>
+<g stroke="#5b616e" stroke-width="2"><path d="M290 598H471" marker-end="url(#a)"/><path d="M725 598H906" marker-end="url(#a)"/></g>
+<text x="600" y="684" text-anchor="middle" font-size="14" fill="#5b616e">Money, deletions, keys and any wider access go to Dinis. The grant ends with the day.</text>
+</svg>

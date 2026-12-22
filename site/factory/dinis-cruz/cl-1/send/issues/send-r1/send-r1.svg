@@ -2,7 +2,7 @@
 <rect width="1200" height="760" fill="#f7f6f2"/>
 <text x="40" y="58" font-size="30" font-weight="700" fill="#1d1f24">SEND-R1: how may agents change send.sgit.ai?</text>
 <text x="40" y="92" font-size="17" fill="#5b616e">The site lives in SGit-AI/SGit-AI__Website__Send. Every push to its dev branch goes live through GitHub Pages.</text>
-<text x="40" y="116" font-size="17" fill="#5b616e">9 open issues change that site (#18 to #26), and they wait on this choice. Today no agent may push there.</text>
+<text x="40" y="116" font-size="17" fill="#5b616e">9 open issues are about that site (#18 to #26). Accounts A and C treat it as read only until this is decided.</text>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5b616e"/></marker></defs>
 <g font-size="16">
 <!-- lane a -->
