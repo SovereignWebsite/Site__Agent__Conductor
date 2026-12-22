@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 51,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/51",
+ "change": "Agreed first step written in: account holder and agent on every commit",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:36889d9c8af728466841923aaa40af2234a4ca467ee9c1f45d07d0334b24c03b",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:26:03Z",
+ "recorded_at": "2026-12-22T14:26:07Z",
+ "related_commit": "f1ca1b6",
+ "previous_record": "sha256:8f8b071ae2814090a484801bdfc08578e04a3bf39ccf52b0b5ad97cfde0cc2c6"
+}

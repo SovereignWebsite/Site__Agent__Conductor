@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 57,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/57",
+ "change": "Rule count and open points updated",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:52b4fb305bac19d0de775319bf027e1f7355bdf5d1d7d083741c225ccbd71329",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:26:06Z",
+ "recorded_at": "2026-12-22T14:26:09Z",
+ "related_commit": "f1ca1b6",
+ "previous_record": "sha256:6c579004b2697d7b6c399d67c87fb484c80236906280a2e06fbc02bc0b40240c"
+}

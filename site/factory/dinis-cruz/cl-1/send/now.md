@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:26Z
+- Dinis, by voice: start working the real issues and test the workflow; #11 first, with its infographic on a page; a site to navigate; GitHub Pages expected on Issues__Send (it is not on: asked cl-1.infra). His key question is his to check; for now every commit names the account holder and the agent, the agent proved by its key.
+- Built in Issues__Send (6061e06, f1ca1b6): issues/send-11, issues/send-52 (renamed), site/build.py, rule account-and-agent. Preview: issues-site/ here, rebuilt by hand.
+
 ## 2026-12-22 14:21Z
 - Dinis, by voice: folder layout, either one folder per issue with a prefix and the GitHub number, or folders by issue type. Proposed in #55: send-<number> folders, type views generated. Folder 52 is not renamed until he chooses.
 
