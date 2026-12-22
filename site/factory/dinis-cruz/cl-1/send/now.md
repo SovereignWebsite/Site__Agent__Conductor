@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:10Z
+- From Dinis, by voice: Send needs four operating modes with a feature set per mode and a product page (filed as #62 with 19 small tasks, #63 to #81), and every action is billable from a £5 starting credit, as on the newsroom (filed as #82 with 6 tasks, #83 to #88). #14 answered: the £5 Starter Pack is the only price that may be published; the top-up comes first; automating access keys (#20) waits for more users. Issues__Send 6944ccf.
+- Nothing is marked ready yet. Proposed to Dinis: #63, #71 and #81 first.
+
 ## 2026-12-22 15:05Z
 - Dinis asked for one place with a link to every session that needs his word, with the context and the decision. Made: decisions/ in this area, built from decisions.json by build.py. Keep it current: when a session has his answer, move the item to done and rebuild.
 - Dinis on parity (#12): yes, and the site needs four operating modes (this tab, this device, Google, SG/Send service), a feature set per mode, a product page, and tasks small enough for one pull request each. Being filed now.

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 73,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/73",
+ "change": "Created: part of the four modes or the pricing model",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:be94816f8eed3beef342258f30d35022b78edfc7818a33a98b04be2236ea2f66",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:06:51Z",
+ "recorded_at": "2026-12-22T15:10:20Z",
+ "related_commit": "6944ccf",
+ "previous_record": null
+}
