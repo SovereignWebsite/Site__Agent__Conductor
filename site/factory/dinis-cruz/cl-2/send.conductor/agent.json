@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "set up; 22:09 wake: no change since 18:09 (six focus:qa issues, none ready); nothing claimed",
+  "state": "set up; 02:09 wake 22 Dec: no change (six focus:qa issues, none ready); nothing claimed",
   "waiting_on": [
     {
       "what": "a seat in AgileCell__App__SGit-Send (account B, focus QA)",
@@ -48,7 +48,7 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-21T22:10Z",
+  "updated": "2026-12-22T02:09Z",
   "wake": "every 4 hours, by cl-2.router (Dinis, ~13:35 UTC 21 Dec, in b.maestro's session: \"Every 4 hours\"); first ~14:09 UTC",
   "claimed": []
 }
