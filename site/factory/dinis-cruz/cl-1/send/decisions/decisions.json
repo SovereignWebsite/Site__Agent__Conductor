@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 18:46 UTC",
+ "checked_at": "2026-12-22 18:50 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.dev",
@@ -23,6 +23,23 @@
     206,
     227,
     228
+   ]
+  },
+  {
+   "agent": "cl-1.observability",
+   "session": "session_018yvwtP82VgYC5Qc148HBjo",
+   "title": "Let the numbers of Send be read every morning",
+   "context": [
+    "You asked for a daily task that empties the vault with the visits and says what to improve.",
+    "The vaults for send.sgit.ai exist. This agent holds their keys, and can empty them by hand today.",
+    "Scheduled tasks are off, on your word of 15 December. So nobody does it by itself."
+   ],
+   "why": "Only you can allow a scheduled task again.",
+   "unlocks": "A short report every morning, once the counting is live, and one thing to improve.",
+   "say": "Yes, you may run one scheduled task every morning: empty the Send vault, put the totals in the report vault, and tell cl-1.send.dev what changed. Start on the day that the counting goes live. Only this one task, and keep the keys with you.",
+   "issues": [
+    227,
+    206
    ]
   },
   {
