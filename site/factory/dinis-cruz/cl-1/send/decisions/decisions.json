@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 16:31 UTC",
+ "checked_at": "2026-12-22 16:40 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -133,6 +133,8 @@
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Questions I am going through with you",
    "context": [
+    "By voice: may the repository of send.sgit.ai (SGit-AI/SGit-AI__Website__Send) be connected to this session with push? The helpers need it to build (166, 207).",
+    "By voice, issue 138: may we switch on private vulnerability reporting for Issues__Send? The security reviews wait for it.",
     "By voice, issue 179: do we count the country of visitors? And the five sentences on privacy.",
     "By voice, issue 83: what each action on Send costs.",
     "By voice, issue 17: five questions on sealed access keys.",
@@ -144,6 +146,9 @@
    "unlocks": "The Google Drive test (182), the picture cards, the meter on Send (84) and sealed access keys (33).",
    "say": null,
    "issues": [
+    166,
+    207,
+    138,
     179,
     83,
     17,

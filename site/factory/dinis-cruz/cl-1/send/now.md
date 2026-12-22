@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:40Z
+- **#165 closed:** the first version of secret sharing is a link and a QR code; pictures come next on the same page. Reason: the picture prototype reads 52 to 58 of 60 short secrets from a perfect copy, and none on a dark card (repeated by me; test in issues/send-166/work/). Dependencies of #68, #169, #173 and #178 shortened. Dinis may want pictures first: told him.
+- **#138 waits for Dinis:** page written; one question, private vulnerability reporting on Issues__Send (off, checked). Infra switches it on.
+- Running: #186 and #90. Issues__Send d2ce7bb.
+
 ## 2026-12-22 16:37Z
 - **Dinis: "can you now start a number of agents on this account that are going to start addressing these issues", and be disciplined at closing them.** Helpers inside this session, three tasks open at most, each taken with a comment as #175 says. A helper writes only in the scratchpad (work/<n>/); I review, push and close (scratchpad closing.py). The rule on closing is in #175.
 - Closed: #200 and #204 (page live at kpis/, nothing counted yet), #156 (the page on where work belongs). New from them: #206 (counting) and #207 (the live site does not wait for the browser tests; the version check refuses every release). Issues__Send 4260c93.
