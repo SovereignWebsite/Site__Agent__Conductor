@@ -22,5 +22,8 @@ SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups, public, default bra
 - ACE Music: nothing until Dinis's paid plan is confirmed in the connector and he says yes per experiment (or sets a credit budget). Each create_song is 4 credits for two versions; downloads are not charged per file on a paid plan; the full-arrangement MIDI reading may cost credits (to check on the first). API credits are separate and need his key and yes.
 - Agent usage (our sessions), from this cell's records (F-0038: set-up about 8 USD, then 1 to 2 USD per item plus about 4 USD per cold wake): set-up and first pages (section map, library, how-we-work) about 10 to 20 USD; the editor about 10 to 20 USD; each experiment page about 2 to 4 USD plus the critic's pass. First week: 30 to 60 USD. I report weekly and stop at 60 USD in the first week unless Dinis raises it.
 
+## Budget update
+22 Dec ~00:04Z: cap read as 100 USD by cl-8.acemusic from Dinis's "Take it down and remake it" in answer to a question naming the raise to 100 (told to him; he can correct). About 55 USD spent at 00:07Z; stop-and-tell at 85.
+
 ## Waits on Dinis
 His yes to this plan and quote (in this conductor's session or cl-8.maestro's); his IaC merge for the repository; his paid plan before any credit is spent.
