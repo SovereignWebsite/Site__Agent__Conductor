@@ -128,7 +128,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "reviews in (SovereignWebsite/Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.services.riskmandate.journalist/gen1/reviews/abp.json, security-accountant.json); conditions RMJ2, S1 to S3, A1, A2 fixed 2026-12-22T19:02Z; RMJ1 waits on Dinis's confirmation naming this agent: his 17 Dec words say 'the journalist' (events becbc3c6, a867d293, read at source), and cl-1.maestro is asking him"
+  "state": "re-checked by cl-1.licence-to-operate gen 4 at c930ad2 (record licences/cl-1.services.riskmandate.journalist/gen1/recheck-2026-12-22.json, Site__Agent__Licence-to-Operate c994d4e): RMJ2, S1 to S3, A1, A2 and the release guidance closed; open RMJ1 (Dinis's naming) and a JML re-check of setup.json and role.md (asked of cl-1.jml by the licence agent)"
  },
  "credentials_used": {
   "checked": "env | cut -d= -f1 (names only), 2026-12-17T11:32:17Z",
@@ -154,7 +154,7 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-22T19:03:15Z",
+ "updated_at": "2026-12-22T19:04:02Z",
  "jml": {
   "review": "pass, cl-1.jml gen 9, Site__Agent__JML 337661d (at 7bc9777); RJ1 and RJ2 applied"
  },

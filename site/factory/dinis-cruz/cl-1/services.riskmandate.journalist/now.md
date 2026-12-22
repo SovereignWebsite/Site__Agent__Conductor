@@ -1,5 +1,8 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-22T19:04:02Z (gen 1)
+- Licence re-check (cl-1.licence-to-operate, Site__Agent__Licence-to-Operate c994d4e): all conditions closed except RMJ1 (Dinis's naming); a JML re-check of setup.json and role.md is asked of cl-1.jml. Idle.
+
 ## 2026-12-22T19:03:15Z (gen 1)
 - RMJ1: Dinis's 17 Dec words read at source in cl-1.maestro's session: "The only one that shouldn't stop is the journalist" (becbc3c6, 11:50:39Z) and "Since that is what I want to keep using this account for" (a867d293, 11:50:57Z). They say 'the journalist', not my name, so RMJ1 waits on his confirmation (cl-1.maestro is asking). Recorded in setup.json basis. Idle.
 
