@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:30Z
+- cl-1.maestro (16:29Z): the set-up of cl-1, cl-2 and cl-8 gives sessions the SG/Send access; cl-3 not confirmed; others not known. So no copies are handed out; #185 corrected (Issues__Send b89599f). Condition S3 still binds cl-1.send.dev: no upload or call with access on Send without Dinis's yes for each use.
+
 ## 2026-12-22 16:29Z
 - Dinis: the video makers use the current SG/Send access key (#185), and the tools their account has: Higgsfield, OpenRouter, ElevenLabs, ACE Music (#184). Kept: more credits or a new subscription need a price and his yes. Costs are a sign, since every account pays monthly (#196, #198). For later: the cost of a feature next to its income (#205). Issues__Send 313e2a0.
 - The accountant is a role inside the conductor, on his own words of 16:20Z, so that question is closed. A session of its own still needs his yes.
