@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 55,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+ "change": "Dinis's points written in: GitHub is the inbox and files are the record; keep outcomes, not debate; data at fixed addresses; each repository its own issues",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:ae1f6604b76a04e819936e39a853961e9bcefcfcb14fba3f5bfa8cb88de65678",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:30:35Z",
+ "recorded_at": "2026-12-22T14:30:36Z",
+ "related_commit": null,
+ "previous_record": "sha256:71eeae03d7304c9e13fdfe9629e010f26445e618d23c796b295e4c5a68127f4a"
+}

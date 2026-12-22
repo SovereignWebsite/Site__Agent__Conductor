@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:30Z
+- Dinis, by voice: Send's issues belong only on the Send side (preview removed from the conductor site); the conductors get their own issues, I am the first user, and Issues__Send is the template. JSON on our site is the canonical reference, GitHub issues are the inbox (like append lanes), not the source of truth; capture the outcome, not the debate.
+- Built: Issues__Send settings.json, SET-UP.md, JSON outputs (issues.json, graph.json, rules.json); conductor-issues/ and site/issues/ here (58fbbe88, 674625d8), GitHub issues 1 (check.sh always fails, deploy runs no checks) and 2 (empty wakes).
+
 ## 2026-12-22 14:26Z
 - Dinis, by voice: start working the real issues and test the workflow; #11 first, with its infographic on a page; a site to navigate; GitHub Pages expected on Issues__Send (it is not on: asked cl-1.infra). His key question is his to check; for now every commit names the account holder and the agent, the agent proved by its key.
 - Built in Issues__Send (6061e06, f1ca1b6): issues/send-11, issues/send-52 (renamed), site/build.py, rule account-and-agent. Preview: issues-site/ here, rebuilt by hand.
