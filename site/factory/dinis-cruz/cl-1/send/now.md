@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:20Z
+- Dinis, by voice: make the way of working a machine-consumable, deterministic set of rules, linked to keys (a GitHub version of Issues-FS). Drafted Issues__Send rules/ (eac4540): rules.json, roles.json (roles are public keys), check.py, generated README; tested on a tampered copy. Filed #57 (SEND-C11). Open: which rules he agrees, who maintains, how he signs.
+
 ## 2026-12-22 14:19Z
 - Dinis, by voice: yes to the folder trial on #52, and his model: maintainers with write access keep the folder (source of truth, same number, JSON and a semantic graph); others, later outsiders, comment, propose and vote on the GitHub issue; one agent on a schedule turns that into folder changes; must scale beyond Send. Built Issues__Send issues/52/ (46bf1c1), picture shows; model written into #55. Open: which agent is the curator.
 
