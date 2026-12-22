@@ -10,6 +10,9 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 - Seven questions for Dinis with the conductor (in the draft's "Questions for Dinis").
 - Workplace: SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice story/ (46b1605); new versions go there. JML review passed (Site__Agent__JML 337661d); licence round requested of cl-1.licence-to-operate.
 
+- Licence: conditions fixed 2026-12-22T19:02Z except RMJ1 (Dinis's words naming this agent; asked of cl-1.maestro); re-check with cl-1.licence-to-operate.
+- Interim home: when infra makes the type home, publish the key there first, signed, then move the area (S2).
+
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
 1. `date -u`; `git pull` on dev.

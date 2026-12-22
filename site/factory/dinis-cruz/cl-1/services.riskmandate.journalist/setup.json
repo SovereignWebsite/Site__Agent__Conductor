@@ -26,7 +26,8 @@
   "area": "site/factory/dinis-cruz/cl-1/services.riskmandate.journalist/",
   "access": "push (session source)",
   "interim": true,
-  "push_works": "f55edf5"
+  "push_works": "f55edf5",
+  "move_plan": "Interim home. When infra makes the type home, publish my key there first in a signed commit, then move the area (licence condition S2)."
  },
  "cell": {
   "id": "F-0044",
@@ -92,7 +93,7 @@
  "title": "🟢 ▶️ 📰 cl-1.services.riskmandate.journalist@dinis (gen 1)",
  "wake": "none of its own; woken by Dinis or messages",
  "policy": "Account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). Never create a private repository or make one private.",
- "rules": "The RiskMandate partner is named only as riskmandate-indy until Dinis agrees. Never invent a fact, customer, number or quote about RiskMandate. Agents never contact outside people. Fictional data only in the demo.",
+ "rules": "The RiskMandate partner is named only as riskmandate-indy until Dinis agrees. Never invent a fact, customer, number or quote about RiskMandate. Agents never contact outside people. Fictional data only in the demo. Any public call to action uses agent@riskmandate.ai, 'Contact us' (licence condition S3). Each public release of the story or talk track needs Dinis's yes for that version.",
  "budget": {
   "owner": "Dinis Cruz",
   "paid_tools": "none",
@@ -110,7 +111,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "round to open with cl-1.licence-to-operate@dinis (https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6)"
+  "state": "reviews in (SovereignWebsite/Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.services.riskmandate.journalist/gen1/reviews/abp.json, security-accountant.json); conditions RMJ2, S1 to S3, A1, A2 fixed 2026-12-22T19:02Z; RMJ1 needs Dinis's words naming this agent (asked of cl-1.maestro)"
  },
  "credentials_used": {
   "checked": "env | cut -d= -f1 (names only), 2026-12-17T11:32:17Z",
@@ -136,8 +137,14 @@
  },
  "private_repositories": "never",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-17T11:52:22Z",
+ "updated_at": "2026-12-22T19:02:25Z",
  "jml": {
   "review": "pass, cl-1.jml gen 9, Site__Agent__JML 337661d (at 7bc9777); RJ1 and RJ2 applied"
- }
+ },
+ "secrets_incidents": [],
+ "model": {
+  "role": "writer: the most capable tier on the account, set by the conductor at start; no change since",
+  "note": "recorded by role, without product names (licence condition A2)"
+ },
+ "environment_note": "The shared account A environment carries credentials this lane does not need (listed by name in credentials_used). Least access: cl-1.maestro is asked to move the F-cells to an environment without them (licence condition S1). Until then R16 stands: none is used, and any use is an incident recorded in secrets_incidents."
 }

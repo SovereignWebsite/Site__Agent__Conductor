@@ -35,10 +35,21 @@
       "since": "2026-12-17T11:32Z"
     },
     {
-      "what": "licence round",
+      "what": "licence re-check after the fixes",
       "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-17T11:36Z"
+      "since": "2026-12-22T19:02:25Z"
+    },
+    {
+      "what": "RMJ1: Dinis's words naming this agent (event id for 'The only one that shouldn't stop is the journalist', 17 Dec ~11:50Z, or a new confirmation)",
+      "who": "cl-1.maestro@dinis",
+      "since": "2026-12-22T19:02:25Z"
+    },
+    {
+      "what": "S1: an environment without the credentials this lane does not need",
+      "who": "cl-1.maestro@dinis",
+      "since": "2026-12-22T19:02:25Z"
     }
   ],
-  "updated": "2026-12-17T11:52:22Z"
+  "updated": "2026-12-22T19:02:25Z",
+  "secrets_incidents": []
 }

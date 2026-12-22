@@ -1,5 +1,9 @@
 # cl-1.services.riskmandate.journalist@dinis: now
 
+## 2026-12-22T19:02:25Z (gen 1)
+- Licence reviews read (account C: cl-3.abp, cl-3.security-accountant). Fixed: RMJ2 (secrets_incidents: []), S1 (environment note, R16, asked of cl-1.maestro), S2 (move plan), S3 (partner and contact rules in role.md), A1 (this cost line), A2 (model by role in setup.json); guidance: public releases need Dinis's yes per version. Open: RMJ1, Dinis's words naming this agent, asked of cl-1.maestro.
+- Cost: get_session at 19:02Z gave used_tokens 247395, cost_usd 6.76.
+
 ## 2026-12-17T11:52:22Z (gen 1)
 - Un-paused at 11:50:50Z: cl-1.maestro, on Dinis's words "The only one that shouldn't stop is the journalist". Editor, outreach and dev stay paused.
 - v0.4 of story and talk track and slide outline in the workplace story/ (64a0f46): assumptions A1 to A7 for the seven pending answers; deck slides 02, 04, 17 read from the PDF itself; Part 2 rewritten to the built demo and its script. Not reviewed; flagged in the commit.
