@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:44Z
+- Wake (4h loop), list only (S5): 20 ready: [63,71,81,91,100,109,110,118,128,133,140,157,166,172,187,188,189,190,191,194]. Nothing claimed: cl-1 has its three open already (#91, #138, #177), started on Dinis's word.
+
 ## 2026-12-22 16:43Z
 - **Closed today by helpers: #156, #165, #186, #90, #200, #204.** Results are in issues/send-<n>/work/ (Issues__Send 543669f). GitHub's API answered 503 for about a minute shortly before 16:43Z; everything was done again after it.
 - **Running: #177** (the label; first on the road to the first version) and **#91** (what each page has written down). #138 waits for Dinis. That is three open.
