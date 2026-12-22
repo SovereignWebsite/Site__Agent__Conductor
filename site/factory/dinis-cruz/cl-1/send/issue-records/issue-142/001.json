@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 142,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/142",
+ "change": "Architecture and components, white label, or the answer to where issues live",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:bbb25a05b5c56612aeffca5c7acbc26cb7a8898dfd46b80130967ad75b23367d",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:46:13Z",
+ "recorded_at": "2026-12-22T15:49:34Z",
+ "related_commit": "3400b4e",
+ "previous_record": null
+}

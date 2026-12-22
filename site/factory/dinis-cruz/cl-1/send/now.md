@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:49Z
+- From Dinis, by voice: API design and code architecture. Everything as versioned web components, shared by our sites, the examples and any website that embeds Send; /api/latest beside /api/v0/v0.N, where the open version and latest are the same and finished ones are locked; customers' private repositories kept current with ours. Customised versions are a core part of the business. Filed as #139 with #140 to #148, #150 and #151, and #149 under #116 (Issues__Send 3400b4e). Sources from cl-1.maestro are linked there.
+- #13 closed on his yes: GitHub is the way in and the log, the folders are the record. Added to the release v0.2.0.
+- Open for him: may a site name one exact version; the address of the API folders; #17; #83.
+
 ## 2026-12-22 15:42Z
 - Dinis: "Yes, you can mark them. As where to start." #128, #133 and #138 are ready (Issues__Send 3f27829).
 
