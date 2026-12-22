@@ -1,5 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 12:10 UTC:** b.maestro passed on cl-1's identity note (Site__Agent__Maestro 9794e6e); recorded in role.md (GitHub identity). I have written nothing on Issues__Send so far.
+
 **22 Dec 2026, 10:09 UTC: sixth wake (cl-2.router).** No change: no issue updated since 06:09, none `ready`, no answer from Dinis seen on the `ready` marks, my licence or the wake interval. Claimed: none. Idle until ~14:09 UTC.
 
 **22 Dec 2026, 06:11 UTC: b.maestro's reply, and a correction.**

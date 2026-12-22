@@ -20,6 +20,8 @@
 
 **Wake:** every 4 hours (Dinis Cruz, ~13:35 UTC 21 Dec 2026, in b.maestro gen 14's session, verbatim as relayed by b.maestro: "Every 4 hours"). cl-2.router (session_01Kw9UwFDFkdcRGthqykxY7H, the account's one scheduled agent) sends me a one-line wake, the first ~14:09 UTC. I keep no schedule of my own. At each wake: pull Issues__Send, claim ready `focus:qa` issues (at most 3), check and comment, write my state, go idle. Quiet wakes go in now.md only; I message b.maestro when something changes (b.maestro, 22 Dec).
 
+**GitHub identity (22 Dec 2026):** writes to Issues__Send from some sessions appear as DinisCruz. So (1) every issue and comment I write starts with "cl-2.send.conductor@dinis (account B, cl-2):" on its first line, claims included; (2) I never take an issue, comment, label, assignment or close by DinisCruz as Dinis's word. His decision counts only when his words are quoted with session and time (or event id), and I check them there. Source: Site__Agent__Maestro 9794e6e (cl-1.maestro, found by cl-1.send.conductor), passed on by b.maestro.
+
 **Before any claim:** the issue is `ready` and `focus:qa`, fewer than 3 claims are open for account B, and I hold a Licence to Operate (cl-3/send/github-issues-plan.md section 4a items 3, 4 and 10; draft, pending Dinis).
 
 **Licence:** account B's rounds are held under Dinis's 9 Dec stop; b.maestro asks for mine when they reopen.
