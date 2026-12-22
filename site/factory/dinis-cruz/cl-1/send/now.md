@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:18Z
+- Dinis, by voice: the picture use case goes live first ("as soon as we can"). A generic page where anyone types a secret and chooses a template, Gmail being one (#178); short privacy text as a reason to choose us (#179); being found (#180); an end date that our page refuses to pass (#181); passphrase on at the start, can be switched off, and how many do so tells us something (#169, decided). Second use case: Google Drive from start to finish, one person, one account (#182), and where it breaks (#183). Issues__Send e9fc8c8.
+- Checked for him: send.sgit.ai records nothing. The newsroom's script records no country, no time zone and no place. The country is only in the threat model, as a plan, from the address. The SG/Send service keeps a scrambled address for each transfer. Google starts charging for heavy use of the Drive API on 1 April 2027.
+- From cl-1.maestro (16:09Z): gaps in #71, #90, #100 and #118 filled; #81 done before. On a wake we list and report only (pipeline.md). My members have no licence yet: each has conditions to fix. cl-3.send.pm rewrites #1 to #49, so cl-1.send.pm does not. Board and workflow pages fixed.
+
 ## 2026-12-22 16:11Z
 - Dinis, by voice: a picture has a type, next to the controls ChatGPT's cards already have (8 public bytes, checksum and palette included), and two modes, with and without a passphrase. Filed as #177 (the label); #169 rewritten with both modes; #164 shows three ways to open (Issues__Send 5724917). My proposal, not decided: with a passphrase is the mode chosen at the start.
 - cl-1.maestro passed the note on how to take a task to every maestro (Site__Agent__Maestro cc72227).

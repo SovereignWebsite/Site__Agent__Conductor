@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 179,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/179",
+ "change": "Secrets for everyone, privacy, end dates, Google Drive",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:8e47463d600edc6bc751f5c3801c62a97bb48df002763c1e55565c51c33d36af",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:15:21Z",
+ "recorded_at": "2026-12-22T16:18:50Z",
+ "related_commit": "e9fc8c8",
+ "previous_record": null
+}

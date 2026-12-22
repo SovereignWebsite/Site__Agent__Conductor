@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 16:06 UTC",
+ "checked_at": "2026-12-22 16:18 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -68,8 +68,8 @@
     "Its key works for the issues folder only. The check catches any other change."
    ],
    "why": "It takes instructions only from you, and what I passed on was second hand.",
-   "unlocks": "The strategy issue, and better descriptions for the 46 issues that are too thin to start.",
-   "say": "Yes, you may add and change issues in Issues__Send, on GitHub and in the issues folder, within the limits your conductor sent you. Update your role to match.",
+   "unlocks": "The strategy issue. It leaves issues 1 to 49 alone: account C's PM has already drafted better texts for those.",
+   "say": "Yes, you may add and change issues in Issues__Send, on GitHub and in the issues folder, within the limits your conductor sent you. Leave issues 1 to 49 to cl-3.send.pm. Update your role to match.",
    "issues": [
     12,
     55
@@ -134,14 +134,19 @@
    "title": "Questions I am going through with you",
    "context": [
     "Issue 83: what each action on Send costs. Only you set prices.",
-    "Issue 17: five questions on sealed access keys."
+    "Issue 17: five questions on sealed access keys.",
+    "Issue 72: register send.sgit.ai with Google. A person has to do it. The Google Drive test (182) waits for it.",
+    "Issue 179: whether we count the country of visitors, and the five sentences on privacy.",
+    "May cl-3.send.pm's key be added, so that it can also look after the issue folders?"
    ],
    "why": "These are requests to you. Only you close them.",
-   "unlocks": "The meter on Send (84) and sealed access keys (33).",
+   "unlocks": "The meter on Send (84), sealed access keys (33), and the Google Drive test (182).",
    "say": null,
    "issues": [
     17,
-    83
+    83,
+    72,
+    179
    ]
   }
  ],
