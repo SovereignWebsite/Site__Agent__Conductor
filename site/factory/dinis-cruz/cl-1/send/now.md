@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:11Z
+- Dinis, by voice (~14:11Z): "Yes, limit to contributors only", read as our team only (GitHub's "Collaborators only"). Asked cl-1.infra gen 4 to switch it on for Issues__Send; written on #53. Both writing accounts have admin, so no lock-out. Waiting on infra.
+
 ## 2026-12-22 14:10Z
 - Dinis, by voice: test an HTML image tag. Blocked too (#52, 14:09Z): stored as escaped text in code marks, so the block is deliberate; no further attempts. He will try an image by hand later; steps are in #52.
 

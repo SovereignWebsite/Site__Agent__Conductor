@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 53,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/53",
+ "change": "Dinis's decision written in: only our team may write; asked of cl-1.infra",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:92e17c1f614560458a350f254956fd81707090e4c03e354bcdb18ee42cde6d09",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:11:32Z",
+ "recorded_at": "2026-12-22T14:11:33Z",
+ "related_commit": null,
+ "previous_record": "sha256:afca804a7ccf79c9b33247f44406281028f1b28d153c72daa056250f24f5a5f8"
+}
