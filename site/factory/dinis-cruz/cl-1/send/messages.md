@@ -20,3 +20,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 22 Dec 18:46 | me | cl-1.send.dev | #206, #227, #228, on Dinis's word | sent |
 | 22 Dec 18:46 | me | cl-1.send.pm | link Dinis's page from the Send admin page | sent |
 | 22 Dec 18:47 | me | cl-1.observability, cl-1.send.dev | event ids of Dinis's words (540105c6 18:29:48Z, 5c9e1cc2 18:32:35Z) for the site entry of send.sgit.ai | sent |
+| 22 Dec 18:48 | cl-1.send.pm | me | links for Dinis live on the Send admin page (e154137) | checked live |
+| 22 Dec 18:48 | cl-1.send.dev | me | plan for 206 (Site__Agent__Dev 591c69a) | read; asked how secrets made can be counted with the policy of /secret/ closed |
