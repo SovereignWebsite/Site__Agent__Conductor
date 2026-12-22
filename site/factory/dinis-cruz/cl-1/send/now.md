@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:31Z
+- Dinis, by voice: name the model GitHub-Issues-FS (with Issues-FS and Email-FS) and capture it as principles. Done: 8 principles in Issues__Send rules/rules.json (bd7cf31), copied to conductor-issues/; #57 renamed.
+
 ## 2026-12-22 14:30Z
 - Dinis, by voice: Send's issues belong only on the Send side (preview removed from the conductor site); the conductors get their own issues, I am the first user, and Issues__Send is the template. JSON on our site is the canonical reference, GitHub issues are the inbox (like append lanes), not the source of truth; capture the outcome, not the debate.
 - Built: Issues__Send settings.json, SET-UP.md, JSON outputs (issues.json, graph.json, rules.json); conductor-issues/ and site/issues/ here (58fbbe88, 674625d8), GitHub issues 1 (check.sh always fails, deploy runs no checks) and 2 (empty wakes).
