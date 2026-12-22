@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:09Z
+- Dinis: "Yes." #165, #166 and #172 are ready (Issues__Send 36b9ea9).
+
 ## 2026-12-22 16:06Z
 - Dinis, by voice: how an agent takes a task. Every account has a conductor that takes it and gives the work to its agents; a comment with the plan, the agents and the branch; go on without waiting unless the issue says so; an update every hour, or the task is free again. Filed as #175, with three rules and a principle in GitHub-Issues-FS, a label `plan-first`, and all 15 ready tasks pointing to it (Issues__Send f4f72dd). #176: a list that shows what is free.
 - His "Yes" is read as the answer to the question put to him by voice at 15:58Z: #140, #156 and #157 are ready. Not yet answered: #165, #166, #172.
