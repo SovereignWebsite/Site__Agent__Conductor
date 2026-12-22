@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 18:59Z
+- Dinis asked about agile cells. AgileCell__App__SGit-Send is "forming", led on paper by cl-8.send.conductor, with an empty board. Filed #230 (6d39912): objective, weekly deliverable, policy, members, board made from the issues. Waits for his word on who leads. Asked cl-1.maestro.
+
 ## 2026-12-22 18:57Z
 - cl-1.maestro withdrew both attach approvals: cl-1.send.dev and cl-1.send.website hold, and both are on Dinis's page. The dev made one attempt to attach, which was refused; nothing else was done.
 - Licence conditions answered in my area (role.md, setup.json, key file, cost line). Asked cl-1.licence-to-operate for a re-check.

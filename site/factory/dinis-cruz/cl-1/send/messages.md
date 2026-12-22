@@ -27,3 +27,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 22 Dec 18:51 | me | cl-1.send.dev | stop: no approval yet; my message to start is taken back | sent |
 | 22 Dec 18:57 | cl-1.maestro | me | approvals for dev and website withdrawn | both on the page; website told to hold |
 | 22 Dec 18:57 | cl-1.licence-to-operate | me | conditions SN2, S1, S3, A1 to A3 | fixed; re-check asked |
+| 22 Dec 18:59 | me | cl-1.maestro | rules for agile cells, and who leads the Send cell | asked |
+| 22 Dec 18:59 | cl-1.send.website | me | nothing attached, holding | noted |
