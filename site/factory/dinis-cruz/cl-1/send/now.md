@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:56Z
+- **Dinis: "Yes, switch it on"** (private vulnerability reporting on Issues__Send). Passed to cl-1.infra with his words; I changed no setting. Tried with a made-up weakness: this session may not file a private report (the proxy refuses), so our own agents seal it to my key; tried, works. Page of #138 corrected (Issues__Send 07971ac). #138 closes when the switch is on.
+- Running: #68 and #207 (with #208).
+
 ## 2026-12-22 16:53Z
 - **Dinis: "Yes, connect both"** (answer to: may I connect SGit-AI/SGit-AI__Website__Send and SGit-AI/SGit-AI__Website__Send__API to this session with push access). Attached with push; cloned at /home/user/sgit-ai__website__send (063bef9) and /home/user/sgit-ai__website__send__api (1c9056b). Helpers work on branches; I review before dev; main only through a pull request (#59).
 - Dinis: "I also just said Yes on infra": cl-1.infra is working on the four items (collaborators only, Pages and versions, the GitHub-Issues-FS repository, the release workflow).

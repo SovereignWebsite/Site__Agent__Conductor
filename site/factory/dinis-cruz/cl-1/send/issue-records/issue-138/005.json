@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 138,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/138",
+ "change": "Dinis said yes to private reports",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:07bb9c5fbf17185960ac8ddf183419442783071e8d9226152eadebd2dd95808b",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:56:45Z",
+ "recorded_at": "2026-12-22T16:56:52Z",
+ "related_commit": "07971ac",
+ "previous_record": "sha256:c270cf9f49b9e000ea8520c8b0ea5153bedbc4884e000ccff8291243d972d4d2"
+}
