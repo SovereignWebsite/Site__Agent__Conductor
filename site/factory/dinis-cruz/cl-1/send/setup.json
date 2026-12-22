@@ -41,17 +41,19 @@
       "repo": "SGit-AI/SGit-AI__Website__Send",
       "branch": "dev",
       "role": "product website",
-      "access": "read (clone)",
-      "push_needed": false,
-      "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 063bef9 (dev, 2026-10-20)"
+      "access": "push (add_repo push, 22 Dec 2026)",
+      "push_needed": true,
+      "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 063bef9 (dev, 2026-10-20)",
+      "basis": "Dinis in this session, 22 Dec 2026: \"Yes, connect both\". Each push to dev goes live, and needs his go-ahead for that release"
     },
     {
       "repo": "SGit-AI/SGit-AI__Website__Send__API",
       "branch": "dev",
       "role": "API website",
-      "access": "read (clone)",
-      "push_needed": false,
-      "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 1c9056b (dev, 2026-10-20)"
+      "access": "push (add_repo push, 22 Dec 2026)",
+      "push_needed": true,
+      "checked": "2026-12-10T20:27Z clone depth 1; origin and dev branch confirmed; commit read 1c9056b (dev, 2026-10-20)",
+      "basis": "Dinis in this session, 22 Dec 2026: \"Yes, connect both\". Each push to dev goes live, and needs his go-ahead for that release"
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
@@ -61,6 +63,14 @@
       "push_needed": true,
       "checked": "2026-12-20T22:34Z clone depth 1; origin and dev confirmed; commit read fbc6a9b",
       "basis": "Dinis, 20 Dec ~22:30 UTC, in cl-1.maestro's session (brief Site__Agent__Maestro 7f95f3a3)"
+    },
+    {
+      "repo": "SovereignWebsite/GitHub-Issues-FS",
+      "branch": "dev",
+      "role": "tools and rules for the issues folders",
+      "access": "push",
+      "push_needed": true,
+      "checked": "5a4a8bb, 22 Dec 2026"
     }
   ],
   "planned_repositories": [
@@ -87,7 +97,8 @@
     "owner": "Dinis (account A limits)",
     "paid_tools": "none",
     "quote_rule": "no paid run and no new session without a quote and Dinis's yes in this session",
-    "cost_line": "now.md"
+    "cost_line": "now.md",
+    "model": "as get_session reports it; not named in pushed files"
   },
   "recycle": {
     "mode": "compact, do not recycle (conductor)",
@@ -95,7 +106,8 @@
     "new_generation": "only for a broken session or on Dinis's word, started by cl-1.maestro",
     "reload": "tools/after-compact.sh (SessionStart compact hook) then restart.md top block",
     "agents_recycle_at": 600000,
-    "superseded": "380000 recycle mark (until 14 Dec 2026)"
+    "superseded": "380000 recycle mark (until 14 Dec 2026)",
+    "while_dinis_works": "no recycle and no new generation of this agent or its children while Dinis works in that session"
   },
   "credentials_used": {
     "used": [
@@ -124,14 +136,25 @@
       "agent": "cl-1.send.website@dinis gen 1",
       "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
       "state": "started 2026-12-20T22:41Z"
+    },
+    {
+      "agent": "cl-1.send.pm@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
+      "state": "started 2026-12-21T13:43Z"
     }
   ],
-  "updated_at": "2026-12-21T13:43Z",
+  "updated_at": "2026-12-22T18:57Z",
   "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.conductor-gen1.md (verbatim, from cl-1.maestro gen 2's first turn)",
   "public_repositories": "8.1: every repository listed here is public; this agent never creates a private repository or makes one private (and never creates, deletes, renames or changes the visibility of any repository, R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "start_prompt_children": {
     "cl-1.send.dev@dinis": "start-prompts/cl-1.send.dev-gen1.md (6217a15b)",
     "cl-1.send.website@dinis": "start-prompts/cl-1.send.website-gen1.md (6217a15b)"
+  },
+  "lane_confirmed": {
+    "by": "Dinis Cruz",
+    "where": "cl-1.maestro's session",
+    "event": "de6ded86-32fc-85ce-bfb0-b59902bf3552",
+    "when": "2026-12-22T18:48:01Z"
   }
 }

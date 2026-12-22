@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
+Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
+
+## 2026-12-22 18:57Z
+- cl-1.maestro withdrew both attach approvals: cl-1.send.dev and cl-1.send.website hold, and both are on Dinis's page. The dev made one attempt to attach, which was refused; nothing else was done.
+- Licence conditions answered in my area (role.md, setup.json, key file, cost line). Asked cl-1.licence-to-operate for a re-check.
 
 ## 2026-12-22 18:54Z
 - **Outreach strategy** with Dinis (#195, issues/send-195/work/strategy.md, e35b0bd). He decided: a mix of groups, tested side by side, and a page on the site for each, with partners and white label (#229). Proposed: one Ambassador for Send for all accounts (the role from the main repository). **Not started: waits for his yes.** Account C's brief of 19 Dec also has outreach: tell cl-3.maestro when it is decided.
