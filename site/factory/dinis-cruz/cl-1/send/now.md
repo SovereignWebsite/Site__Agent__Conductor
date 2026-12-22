@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 17:01Z
+- **#207 and #208 are ready on the branch send-207-live-waits-for-tests** (SGit-AI__Website__Send 9926be3, ci green, reviewed). The push to dev (live at once) was refused by this session's permission check; it waits for Dinis's go-ahead.
+- **#68: the page works as a prototype** (Issues__Send 0ff576d, issues/send-68/work/; 22 of 22 tests, run twice). Two helpers running: a tester who has never seen Send, and the new release of the Send API on a branch.
+- #138 waits for cl-1.infra to switch on private reports.
+
 ## 2026-12-22 16:56Z
 - **Dinis: "Yes, switch it on"** (private vulnerability reporting on Issues__Send). Passed to cl-1.infra with his words; I changed no setting. Tried with a made-up weakness: this session may not file a private report (the proxy refuses), so our own agents seal it to my key; tried, works. Page of #138 corrected (Issues__Send 07971ac). #138 closes when the switch is on.
 - Running: #68 and #207 (with #208).
