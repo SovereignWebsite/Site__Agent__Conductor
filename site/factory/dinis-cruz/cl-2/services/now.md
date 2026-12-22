@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-22 16:35Z (gen 4)
+
+- rec-27 and rec-30 are live on LinkedIn and Instagram (b.social). Nine YouTube posts across rec-26, rec-27 and rec-30 failed at Buffer's daily posting limit (3 per channel, per b.social). Re-sending waits on Dinis; I asked b.social to offer him a dated schedule within the limit (at least two days). Relayed to b.maestro.
+
 ## 2026-12-22 12:34Z (gen 4)
 
 - rec-23 is live on all channels (b.social). rec-26 is live on YouTube agent https://www.youtube.com/watch?v=V0A01UdnjsE, Dinis's Short https://www.youtube.com/shorts/UtPbjRdIPc4, LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7541110809502941184 and Instagram https://www.instagram.com/reel/DhQAZcDgWQg/. Its landscape post on Dinis's YouTube failed at Buffer's daily posting limit; rec-27 and rec-30 may hit it too. b.social asked Dinis when to re-send. Relayed to b.maestro.
