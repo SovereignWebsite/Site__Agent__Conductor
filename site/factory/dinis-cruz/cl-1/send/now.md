@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:27Z
+- Dinis gave the KPIs for Send: visitors, files sent, secrets sent, repeated visits, shares, mentions and referrals, with the full link for public places, named in the privacy text. Filed as #200 with #201 to #204; #179 changed (Issues__Send 8fdd3c3). Open for him: #201 (may the browser remember that it was here).
+- Not received as a message, seen only in the record of a voice call: a story about sending a new Google account password as a picture, with steps on the other side, and people and agents as senders and recipients. Nothing filed on it. Told him.
+
 ## 2026-12-22 16:24Z
 - Dinis asked for a label for issues that need him, by voice or at a computer: `dinis:voice` (#17, #83, #179, #185, #196) and `dinis:computer` (#72, #167), each with one question at the top. The rule is in #175 (Issues__Send cc71ca5).
 

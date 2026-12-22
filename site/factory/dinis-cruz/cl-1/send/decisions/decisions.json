@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 16:24 UTC",
+ "checked_at": "2026-12-22 16:27 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -134,6 +134,7 @@
    "title": "Questions I am going through with you",
    "context": [
     "By voice, issue 185: which SG/Send access key may the video makers use, the one we have or a new one?",
+    "By voice, issue 201: may the person's own browser remember that it has been here, so that we can count people who come back?",
     "By voice, issue 179: do we count the country of visitors? And the five sentences on privacy.",
     "By voice, issue 196: may each account name an accountant?",
     "By voice, issue 83: what each action on Send costs.",
@@ -147,6 +148,7 @@
    "say": null,
    "issues": [
     185,
+    201,
     179,
     196,
     83,

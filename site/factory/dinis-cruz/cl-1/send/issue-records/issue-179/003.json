@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 179,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/179",
+ "change": "The numbers for Send",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:49a5c68c07c754beda332391707e4280fe5346f6ad94ff712ca92bb0fdaee8a6",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:26:26Z",
+ "recorded_at": "2026-12-22T16:27:08Z",
+ "related_commit": "8fdd3c3",
+ "previous_record": "sha256:2bcbda3ca2b61f0ef480b71734f6ecef7f9332eb4e83aba7370082492aa973bc"
+}
