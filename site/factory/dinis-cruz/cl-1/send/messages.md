@@ -29,3 +29,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 22 Dec 18:57 | cl-1.licence-to-operate | me | conditions SN2, S1, S3, A1 to A3 | fixed; re-check asked |
 | 22 Dec 18:59 | me | cl-1.maestro | rules for agile cells, and who leads the Send cell | asked |
 | 22 Dec 18:59 | cl-1.send.website | me | nothing attached, holding | noted |
+| 22 Dec 19:03 | cl-1.maestro | me | rules for cells, what the Send cell lacks, lead not decided | in 231 |
+| 22 Dec 19:03 | cl-1.licence-to-operate | me | SN2, S1, S3, A1 to A3 closed (92584b0); asked for a source and #175 | sent |
