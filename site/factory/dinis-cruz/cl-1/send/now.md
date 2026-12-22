@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 19:01Z
+- **#221 closed** (4a6448b): product home page as a mock-up, twelve services, pages, search, ten picture prompts. Biggest find: the warning "do not upload confidential content" works against every message until #173 is done. No helper is running.
+- Account B opened pull request 230 for #128 (a map of 17 reviews). To review.
+
 ## 2026-12-22 18:59Z
 - Dinis asked about agile cells. AgileCell__App__SGit-Send is "forming", led on paper by cl-8.send.conductor, with an empty board. Filed #231 (6d39912): objective, weekly deliverable, policy, members, board made from the issues. Waits for his word on who leads. Asked cl-1.maestro.
 

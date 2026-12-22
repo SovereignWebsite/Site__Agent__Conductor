@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 18:57 UTC",
+ "checked_at": "2026-12-22 19:01 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.dev",
@@ -209,6 +209,50 @@
  ],
  "review": [
   {
+   "title": "Send as a product: the new home page, as a mock-up",
+   "text": "Pictures, features, prices, questions, and a door for MSPs. With twelve other services compared.",
+   "links": [
+    [
+     "Home page",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-221/work/home.html"
+    ],
+    [
+     "Other services",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-221/work/competitors.md"
+    ],
+    [
+     "The pages we need",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-221/work/site-map.md"
+    ]
+   ],
+   "issue": 221,
+   "ask": "Is this the look of the product? May the pages be built?"
+  },
+  {
+   "title": "The outreach strategy",
+   "text": "Six groups tested side by side, MSPs first among the companies, and an Ambassador who leads.",
+   "links": [
+    [
+     "Read it, one page",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-195/work/strategy.md"
+    ]
+   ],
+   "issue": 195,
+   "ask": "May the Ambassador be started?"
+  },
+  {
+   "title": "The Send agile cell",
+   "text": "It exists, and is almost empty. What it needs to be a real cell.",
+   "links": [
+    [
+     "The proposal",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-231/"
+    ]
+   ],
+   "issue": 231,
+   "ask": "Who leads it?"
+  },
+  {
    "title": "The main pages of Send, as a mock-up",
    "text": "Open a picture, share a secret, send a file. On a phone and on a computer.",
    "links": [
@@ -251,18 +295,6 @@
    ],
    "issue": 167,
    "ask": "May they go in?"
-  },
-  {
-   "title": "Being worked on: Send as a product website",
-   "text": "How ten other services present themselves, the pages that we need, search, pictures, and a first mock-up of a product home page.",
-   "links": [
-    [
-     "The whole plan",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-220/"
-    ]
-   ],
-   "issue": 221,
-   "ask": "Nothing yet. It appears here when it is ready."
   }
  ]
 }
