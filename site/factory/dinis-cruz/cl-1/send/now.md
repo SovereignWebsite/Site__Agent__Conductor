@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:48Z
+- #177 closed: the label, with code and 18 tests (Issues__Send 072b240). Running: #140 and #68 (the page of the first version, built as a working prototype in issues/send-68/work/, because the site's repository is not attached yet). #138 waits for Dinis.
+
 ## 2026-12-22 16:47Z
 - #91 closed (Issues__Send e49f6ee); bug #208 filed. Running: #177 and #140. #138 waits for Dinis.
 

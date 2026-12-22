@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 177,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/177",
+ "change": "The label is decided",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:7669c91bef254d299a474bd1d8555e14bde9fbea0bf19d74032afd88b1c80e9b",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:48:36Z",
+ "recorded_at": "2026-12-22T16:48:52Z",
+ "related_commit": "072b240",
+ "previous_record": "sha256:424b38f98e68943c8554a5f8231326dd49f2e50a7824657056e434e5bb3f219b"
+}
