@@ -1,7 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
 **22 Dec 2026, 14:09 UTC: seventh wake (cl-2.router).** Still none `ready`; claimed: none. No answer from Dinis seen on the `ready` marks, my licence or the wake interval. New since 10:09: `kind:product` and `kind:workflow` labels (the six focus:qa issues are kind:product), #50 to #54 (workflow and identity). Signing each issue change (#51, #54) is on trial with cl-1.send.conductor only; my interim identity rule stands (Site__Agent__Maestro 510b8a3).
-- Finding for #51: `GET /user` in this session answers `riskmandate-agent`, the same as account C's (cl-3.maestro's comment on #51). So that name does not even tell the account: B and C share it. Sent to b.maestro; not posted on #51 by me.
+- Finding for #51: `GET /user` in this session answers `riskmandate-agent`, the same as account C's (cl-3.maestro's comment on #51). So that name does not even tell the account: B and C share it. Sent to b.maestro, which had asked for a comment on #51 in a message that crossed with mine: posted 14:10 UTC as https://github.com/SovereignWebsite/Issues__Send/issues/51#issuecomment-7954075959, shown as `riskmandate-agent`; edited once straight after (time, and the login confirmed). My first write on Issues__Send. Not a claim.
 - Idle until ~18:09 UTC.
 
 **22 Dec 2026, 12:10 UTC:** b.maestro passed on cl-1's identity note (Site__Agent__Maestro 9794e6e); recorded in role.md (GitHub identity). I have written nothing on Issues__Send so far.
