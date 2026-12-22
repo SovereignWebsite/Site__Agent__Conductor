@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 175,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/175",
+ "change": "The take-over line is readable on GitHub",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:e9cfd98d872dd328cf5fb27318e5ad8b134ce52b3020c788f39c9d36c52f931f",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:07:47Z",
+ "recorded_at": "2026-12-22T16:08:16Z",
+ "related_commit": "4a24bc1",
+ "previous_record": "sha256:d3f7652e4a963fa27d652441bac54770a845d2f1886bee35ccd95b65361728ef"
+}
