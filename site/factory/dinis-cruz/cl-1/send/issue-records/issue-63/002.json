@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 63,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/63",
+ "change": "Marked ready on Dinis word, with how to take it",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:4cf2723fa348ba99d5d356375968b579ca94e338e67c61c65bded68a1203ac46",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:18:59Z",
+ "recorded_at": "2026-12-22T15:19:32Z",
+ "related_commit": "80757b5",
+ "previous_record": "sha256:99f5466af68aace3804bbcdc84d639856f69cc4dc76460405f2d083374b1e1f9"
+}

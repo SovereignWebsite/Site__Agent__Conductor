@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:19Z
+- Dinis: "Yes. Mark them as ready." Label ready on #63, #71, #81, #90, #91 and #100, each with how to take it (Issues__Send 80757b5). cl-1.maestro asked to tell the other accounts.
+
 ## 2026-12-22 15:15Z
 - From Dinis, by voice: the admin side needs a section on design, usability and user stories; every page and flow has its own story, navigation, thinking and mock-ups; a designer mode shows them on the live site, with debug information, traffic and guidelines; Wardley maps; user types and cohorts for the synthetic users. He pointed to secrets.sgit.ai, which has most of the pattern. Filed as #89 with 19 tasks, #90 to #108 (Issues__Send 56a3d6a).
 - cl-1.send.pm has the strategy draft (its a49c593) and waits for Dinis's yes in its session. Open for him from it: simple links or public keys first; the name of the secrets service; abuse if the meter never blocks.

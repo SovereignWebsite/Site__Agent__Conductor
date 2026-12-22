@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 15:15 UTC",
+ "checked_at": "2026-12-22 15:19 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -79,22 +79,19 @@
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Questions I am going through with you",
    "context": [
-    "Which tasks may other accounts start on? I propose six that wait for nothing: 63, 71, 81, 90, 91 and 100.",
     "Issue 83: what each action on Send costs. Only you set prices.",
     "Issue 16: may vaults with customers' data stay private? You have said that every vault should be public.",
     "Issue 17: five questions on sealed access keys.",
     "Issue 13: it proposes that GitHub holds the issues. You have since decided that our folders do. I recommend closing it."
    ],
    "why": "These are requests to you. Only you close them.",
-   "unlocks": "Work that other accounts can pick up, the meter on Send (84), sealed access keys (33), and the four issues that wait on 13.",
+   "unlocks": "The meter on Send (84), sealed access keys (33), and the four issues that wait on 13.",
    "say": null,
    "issues": [
     13,
     16,
     17,
-    62,
-    83,
-    89
+    83
    ]
   }
  ],
@@ -105,5 +102,12 @@
    "text": "On account C. It has your answer on the two lanes (issue 15) through our maestro. It may still ask to hear it from you. Nothing to do unless it asks."
   }
  ],
- "done": []
+ "done": [
+  {
+   "when": "2026-12-22 15:19 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "six tasks marked ready for other accounts: 63, 71, 81, 90, 91 and 100."
+  }
+ ]
 }
