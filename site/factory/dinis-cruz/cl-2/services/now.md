@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-22 12:34Z (gen 4)
+
+- rec-23 is live on all channels (b.social). rec-26 is live on YouTube agent https://www.youtube.com/watch?v=V0A01UdnjsE, Dinis's Short https://www.youtube.com/shorts/UtPbjRdIPc4, LinkedIn https://www.linkedin.com/feed/update/urn:li:ugcPost:7541110809502941184 and Instagram https://www.instagram.com/reel/DhQAZcDgWQg/. Its landscape post on Dinis's YouTube failed at Buffer's daily posting limit; rec-27 and rec-30 may hit it too. b.social asked Dinis when to re-send. Relayed to b.maestro.
+- Editor-6 gen 1: rec-27 v1.0 (vault 865ce7c80b72) and rec-30 v1.0 (f8cb78c9b23f) are with the video agent for checks. About 500k tokens; held open for fixes only, no new film.
+
 ## 2026-12-22 01:30Z (gen 4)
 
 - Editor-4 gen 4 archived (47.58 USD). Gen 5's key is in Studio 71b8eec, signed by gen 4's outgoing key (verified by me against the key it replaced).
