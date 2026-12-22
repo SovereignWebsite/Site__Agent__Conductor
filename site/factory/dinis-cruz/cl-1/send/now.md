@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:48Z
+- Dinis, by voice: file an issue for a release of send.sgit.ai (PR dev to main, major version up, closes the issues in it), and every push should raise the version in all our repositories. Filed #59 (v0.2.0) and #60. He assumed I can publish releases; I cannot, and #59 says so. Found: the PR to main would fail ci.yml's version check today.
+- Librarian finished: library/ in Issues__Send (b2b0152). Ontologist still working.
+- cl-1.infra: SGit-AI__Website__Send is outside its IaC; each trusted agent attaches it in its own session with Dinis's yes.
+
 ## 2026-12-22 14:45Z
 - Dinis answered #11 ("so is yes", after my question whether cl-1.send.website and cl-1.send.dev are trusted to push straight to dev on send.sgit.ai): both trusted. Dev, QA and production sites come later: filed as #58.
 - Every issue on Issues__Send now has a folder (58), Issues__Send 3495492. Two helpers started in this session at his word: a librarian (library/, the Issues-FS reference) and an ontologist (ontology at three levels). They write files, I check, sign and push.

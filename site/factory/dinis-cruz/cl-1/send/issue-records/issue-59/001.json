@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 59,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/59",
+ "change": "Created: release send.sgit.ai v0.2.0, dev merged into main",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:645a7c58cb49b0dfbd306c76524dbde13459d6310b6a4a3a849ba8b2fa706948",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:48:13Z",
+ "recorded_at": "2026-12-22T14:48:56Z",
+ "related_commit": "b2b0152",
+ "previous_record": null
+}

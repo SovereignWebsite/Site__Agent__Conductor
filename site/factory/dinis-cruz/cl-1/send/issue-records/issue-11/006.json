@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 11,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/11",
+ "change": "Access: each agent attaches the repository itself, infra does not manage it",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:5fee8cad0d05cb8612a67d72574b6a0482d8766730463a929a8d16ce4168b3f7",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:48:17Z",
+ "recorded_at": "2026-12-22T14:48:57Z",
+ "related_commit": "b2b0152",
+ "previous_record": "sha256:dc906a77b671f78fba637e3129264acb46bb8f99cb281ad172e9e70973bfe11b"
+}
