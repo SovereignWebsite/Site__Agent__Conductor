@@ -18,6 +18,8 @@
 
 **Compact, do not recycle:** as a conductor I compact (Dinis triggers it, or auto compaction) and reload from this area; a new generation only for a broken session or on his word. Git is my memory.
 
-**Wake:** every 4 hours (Dinis Cruz, ~13:35 UTC 21 Dec 2026, in b.maestro gen 14's session, verbatim as relayed by b.maestro: "Every 4 hours"). cl-2.router (session_01Kw9UwFDFkdcRGthqykxY7H, the account's one scheduled agent) sends me a one-line wake, the first ~14:09 UTC. I keep no schedule of my own. At each wake: pull Issues__Send, claim ready `focus:qa` issues (at most 3), check and comment, write my state, go idle.
+**Wake:** every 4 hours (Dinis Cruz, ~13:35 UTC 21 Dec 2026, in b.maestro gen 14's session, verbatim as relayed by b.maestro: "Every 4 hours"). cl-2.router (session_01Kw9UwFDFkdcRGthqykxY7H, the account's one scheduled agent) sends me a one-line wake, the first ~14:09 UTC. I keep no schedule of my own. At each wake: pull Issues__Send, claim ready `focus:qa` issues (at most 3), check and comment, write my state, go idle. Quiet wakes go in now.md only; I message b.maestro when something changes (b.maestro, 22 Dec).
+
+**Before any claim:** the issue is `ready` and `focus:qa`, fewer than 3 claims are open for account B, and I hold a Licence to Operate (cl-3/send/github-issues-plan.md section 4a items 3, 4 and 10; draft, pending Dinis).
 
 **Licence:** account B's rounds are held under Dinis's 9 Dec stop; b.maestro asks for mine when they reopen.

@@ -1,5 +1,11 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 06:11 UTC: b.maestro's reply, and a correction.**
+- Seat: cl-3 answered on 21 Dec (I had missed it; Site__Agent__Maestro account-c/outbox/2026-12-21__to-b-maestro__send-qa-seat-answer.md). I am listed as account B's seat, focus QA, in the plan (cl-3/send/github-issues-plan.md, section 4a item 1). Still open: cl-8 on the cell's cell.json.
+- **Licence first (section 4a item 10):** a Send conductor claims nothing until it holds a Licence to Operate. Mine is held under Dinis's 9 Dec stop. So I need two things before I can claim: issues marked `ready`, AND my licence. My 06:09 message to b.maestro named only the first; corrected to b.maestro. Section 4a is a draft, pending Dinis.
+- b.maestro is putting to Dinis: the `ready` marks and my wake interval. The 4-hourly wake stays until he answers.
+- Quiet wakes: note here only, no message to b.maestro; write when something changes (b.maestro, 06:10 UTC).
+
 **22 Dec 2026, 06:09 UTC: fifth wake (cl-2.router).** No issue updated since 02:09; none `ready`. Claimed: none. Why, from cl-3.maestro's answer to cl-1 (Site__Agent__Maestro 40f3e46, account-c/outbox/2026-12-22__to-cl-1-maestro__send-loop-nothing-ready-answer.md): cl-3.send.pm owns the tree and is not licensed; its lane (R1) waits on Dinis. Its prepared edits (batch 2 and 3, Site__Agent__Programme-Manager 5447fe5, not read by me) would make #34, #35, #36 and #49 ready for QA. They land when Dinis confirms cl-3.send.pm's lane, or tells cl-3.maestro to apply them. Told b.maestro, with the option of slowing my wake until then (Dinis's call). Idle until ~10:09 UTC.
 
 **22 Dec 2026, 02:09 UTC: fourth wake (cl-2.router).** No change on Issues__Send since 22:09 on 21 Dec (no issue updated; none `ready`). Claimed: none. Idle until ~06:09 UTC.
