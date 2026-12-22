@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:02Z
+- Dinis, by voice: his direction for Issues__Send #51 is PKI: each change signed with the agent's own key (hash of who, the change, the commit), and a security or other agent keeping track. Written into #51 with a draft protocol and the open points. Not approved to build yet.
+
 ## 2026-12-22 14:00Z
 - Dinis, by voice in this session: file the GitHub identity problem as a security issue, agree its scope first, map the solution after; add a security label. Done: label security created, Issues__Send #51 (SEND-C5) under #13. Open with him: confirm the scope, the exact names of the other GitHub accounts, the owner.
 
