@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 164,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/164",
+ "change": "A secret travels as a picture; closed: 68, 207, 208",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:cc94bb5a083d2c001a9bed64600c17eeeec3cd54ab05c74c6fe5938be07df549",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T17:22:32Z",
+ "recorded_at": "2026-12-22T17:23:10Z",
+ "related_commit": "43a6ec7",
+ "previous_record": "sha256:7e12dbec529bd14c829e74f712563eb6f29c073c515ce1877d28d2bb58cbefc2"
+}

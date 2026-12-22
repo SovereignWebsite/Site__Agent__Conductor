@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 17:23Z
+- **send.sgit.ai v0.1.5 is live** (9926be3): Dinis allowed that one push. #207 and #208 closed.
+- **Dinis tried the page (#68) and changed the direction:** the secret travels as an image, with a plain link to the page that opens it (later the home page of send.sgit.ai, which has to take our images by drop and paste); a QR code is one kind of image. #164, #178 changed, #209 new, #68 closed as a prototype. Send API v0.1.2 stays on its branch (a5cbd82) until pictures are in it: one release and not two.
+- **ChatGPT:** a prompt to join the team, issues/send-175/start-prompt.md, first task the picture card (#167). It hands in ZIP files through Dinis.
+- Running: #166 (repair the strip; work/166) and #209 with #178 (send and open a picture; work/209). #138 waits for infra. Issues__Send 43a6ec7.
+
 ## 2026-12-22 17:11Z
 - **cl-1.infra (17:06Z), on Dinis's "Yes all four":** Issues__Send has a website (https://sovereignwebsite.github.io/Issues__Send/) and versions; GitHub-Issues-FS exists; the release workflow is written. "Collaborators only" has no API: Dinis sets it himself (#53, dinis:computer). Private reports still off at 17:08Z.
 - **GitHub-Issues-FS attached with push** (his plan of 22 Dec: folder first, own repository when infra has made it). Tools moved there (86888ed); clone at /home/user/github-issues-fs; issues__send/GitHub-Issues-FS is a local link to it. The workflow pins the commit: after a change in the tools, raise the pin in .github/workflows/site.yml.

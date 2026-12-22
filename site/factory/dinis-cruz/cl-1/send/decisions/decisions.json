@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 17:11 UTC",
+ "checked_at": "2026-12-22 17:23 UTC",
  "waiting": [
   {
    "agent": "cl-3.maestro",
@@ -112,7 +112,6 @@
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Questions I am going through with you",
    "context": [
-    "At the computer: a go-ahead to put two finished branches live: the pipeline repair on send.sgit.ai (207, 208), and Send API v0.1.2 (68).",
     "At a computer, issue 53: in the settings of Issues__Send, set Issues to \"Collaborators only\". No agent can do it.",
     "By voice, issue 179: do we count the country of visitors? And the five sentences on privacy.",
     "By voice, issue 83: what each action on Send costs.",
@@ -125,8 +124,6 @@
    "unlocks": "The Google Drive test (182), the picture cards, the meter on Send (84) and sealed access keys (33).",
    "say": null,
    "issues": [
-    207,
-    68,
     53,
     179,
     83,
