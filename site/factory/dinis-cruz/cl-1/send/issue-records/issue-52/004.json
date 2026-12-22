@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 52,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/52",
+ "change": "HTML image tag tested at Dinis's request (test line added, then removed); result and steps for a test by hand written in",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:d8d044643eea4aeaa0d35484d53f9f1892823b9da65d964344d87f26fd57b4ad",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:10:13Z",
+ "recorded_at": "2026-12-22T14:10:15Z",
+ "related_commit": null,
+ "previous_record": "sha256:c17694603ee5f3336dcd0d2a5cf6f07953e39f351c333d430df78d1a2efb16d8"
+}
