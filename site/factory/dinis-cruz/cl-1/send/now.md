@@ -6,6 +6,7 @@ Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; se
 
 ## 2026-12-22 18:54Z
 - **Outreach strategy** with Dinis (#195, issues/send-195/work/strategy.md, e35b0bd). He decided: a mix of groups, tested side by side, and a page on the site for each, with partners and white label (#229). Proposed: one Ambassador for Send for all accounts (the role from the main repository). **Not started: waits for his yes.** Account C's brief of 19 Dec also has outreach: tell cl-3.maestro when it is decided.
+- Then he named MSPs and security consultancies: doors of their own (#195, #229, 8fabc9c). MSPs first.
 - The review helper (#221) has the groups and white label in its brief now.
 
 ## 2026-12-22 18:46Z
