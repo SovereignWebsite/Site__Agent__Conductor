@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 188,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/188",
+ "change": "closed, done by ChatGPT",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:378a847d45f1dc2bc3bf1823e65af963c75f2525b5d530e8ce8790f9bafded57",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T23:24:36Z",
+ "recorded_at": "2026-12-22T23:27:33Z",
+ "related_commit": "d597f2e",
+ "previous_record": "sha256:60752c42240ed4d7f3eed8890cc689979da942d0f5fb900d087e2ba1ffb6447b"
+}

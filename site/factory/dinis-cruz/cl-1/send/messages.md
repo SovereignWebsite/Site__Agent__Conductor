@@ -36,3 +36,6 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 22 Dec 22:14 | me | cl-1.send.website | the new home page is built here; its work is 229 on top | sent |
 | 22 Dec 23:08 | cl-1.infra | me | private vulnerability reporting: Dinis said yes, the proxy refuses the call; Dinis sets it in the web settings himself (138, with 53) | noted |
 | 22 Dec 23:10 | cl-1.send.dev | me | started 206 on Dinis's yes | asked to build on v0.1.7 |
+| 22 Dec 23:27 | me | cl-1.send.website | f19cae2 weighed, green; merge on Dinis's words | sent |
+| 22 Dec 23:27 | me | cl-1.send.dev | 7b97815 light and green; move onto v0.1.8, two questions on the privacy text | sent |
+| 22 Dec 23:28 | me | cl-1.security.semgrep | what the new code is; findings to me | sent; Dinis's words read at source (797e2d90) |

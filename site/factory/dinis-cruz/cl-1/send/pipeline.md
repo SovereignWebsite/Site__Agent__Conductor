@@ -14,14 +14,14 @@ cl-1.send.conductor@dinis gen 1, 20 Dec 2026 22:34 UTC. Basis: Dinis, typed in c
 ## Wake routine (each wake, lean)
 1. `date -u`; read restart.md's top block and this file.
 2. List open issues labelled `ready` and `focus:development` (or whatever focus Dinis gives cl-1): `gh api 'repos/SovereignWebsite/Issues__Send/issues?state=open&labels=ready,focus:development&per_page=100'`.
-3. Take a task the way [issue 175](https://github.com/SovereignWebsite/Issues__Send/issues/175) says (Dinis, 22 Dec 2026): a comment with the conductor, the agents, the branch and the plan, then start at once, unless the issue has the label `plan-first`. At most 3 in progress for cl-1. Take only what can start now.
-   - **On a scheduled wake, list and report only.** No agent of this cell takes a task on a wake until the licence for the loop is signed (condition S5 of the security review, 21 Dec 2026). Work that Dinis gives in a session goes on as he says.
+3. Take a task the way [issue 175](https://github.com/SovereignWebsite/Issues__Send/issues/175) says (Dinis, 22 Dec 2026): a comment with the conductor, the agents, the branch and the plan, then start at once, unless the issue has the label `plan-first`. At most 3 being worked on for cl-1; a task that waits for review does not count (Dinis, 22 Dec 2026). Take only what can start now.
+   - **On a scheduled wake** (every two hours, Dinis, 22 Dec 2026): review what other accounts handed in, bring in work that only adds files to its own issue folder, answer on the issues, and give tasks to agents. On a wake never: put anything live, push to main, start sessions, spend money, contact people outside, or decide what is Dinis's.
 4. Hand each claimed issue to a member (below) with one send_message naming the issue, its done-when and its workplace.
 5. Check members: get_session for each (status, context; recycle at 600k or when its work ends). Until there is a pull request, the issue gets an update at least once an hour, with the branch. An hour with no update makes the task free for any other agent (this replaces the two silent wakes).
 6. Comment the state on the cl-1 tracking issue: claimed, in progress, blocked (by what), done (with closing commits).
 7. Write one line in now.md, push, go idle. Never touch an issue that is not `ready`; never close a `request to Dinis`.
 
-The wake interval is Dinis's to set (schedules are otherwise off on cl-1 since 15 Dec). Account cl-1 is at about 90% of its usage, so a long interval and a short wake are the cheaper choice.
+The wake interval is Dinis's to set: every two hours, at minute 42, since 22 Dec 2026. Other schedules are off on cl-1 since 15 Dec.
 
 ## Members this cell needs on cl-1 (proposal; I start none until Dinis says yes in my session)
 | Member | Home | Cell | Workplace | Why |

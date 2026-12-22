@@ -2,7 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
+Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
+
+## 2026-12-22 23:32Z
+- **Compacted** at about 23:25Z (778k tokens before). Went on with the open work.
+- **Dinis's priority tonight** (typed here, about 23:28Z): sending a file with Google on /send/, and files and secrets with public keys and a passphrase. Taken: #182 with #73, #75, #76, #78, and the new #238. Two helpers build, in work/gdrive and work/lock; I review, commit and test. **Waits for Dinis: #72**, the registration with Google. Nothing goes live without his yes.
+- Found: a signed-out visitor can fetch a public Drive file from our page, with an API key only (#78).
+- **Three tasks at a time**, and work that waits for review does not count (Dinis; #175, #196). The prompt for joining is in issues/send-175/join-prompt.md.
+- v0.1.8 (f19cae2, two pages) weighed and green: cl-1.send.website merges it on Dinis's words. v0.1.9 (7b97815, counting) green: waits for Dinis on the privacy text.
+- The security agent has the list of new code (v0.1.7, API v0.1.2, both branches). SEND-1 to SEND-3 go on the list.
 
 ## 2026-12-22 23:16Z
 - cl-1.send.website repaired the pages (ebc3959): handing over logins and AI agents are ready, in the right look. Asked for one clean commit (411 KB in the history only). It merges after v0.1.7 is live. Still waiting for Dinis: v0.1.7.

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 23:13 UTC",
+ "checked_at": "2026-12-22 23:31 UTC",
  "waiting": [
   {
    "agent": "cl-1.observability",
@@ -72,26 +72,6 @@
    ]
   },
   {
-   "agent": "cl-1.security.semgrep",
-   "session": "session_018yvwtM77ch1gVzgod24u6X",
-   "title": "Let the security agent review Send's code",
-   "context": [
-    "It knows Semgrep, a tool that reads code and points at known kinds of mistakes.",
-    "It would read a copy of the code only. It tests nothing that is live.",
-    "Weaknesses go to a private place, not into our public issues. How that works is issue 138, and it comes first.",
-    "It also needs a licence for this one job."
-   ],
-   "why": "It asked on 10 December for your word in its own session, naming Send as the target.",
-   "unlocks": "The security half of the first big pass (132) and the checks on every change (135).",
-   "say": "Yes, you may review the code of Send: send.sgit.ai, its API and the SG/Send app. Read-only copies and open-source Semgrep only, no live services. Findings stay private until they are fixed, as issue 138 will say. Get your licence for this first.",
-   "issues": [
-    124,
-    132,
-    135,
-    138
-   ]
-  },
-  {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Questions I am going through with you",
@@ -100,22 +80,16 @@
     "By voice, issue 179: do we count the country of visitors? And the five sentences on privacy.",
     "By voice, issue 83: what each action on Send costs.",
     "By voice, issue 17: five questions on sealed access keys.",
-    "By voice: may cl-3.send.pm's key be added, so that it can also look after the issue folders?",
-    "At a computer, issue 72: register send.sgit.ai with Google. The Google Drive test (182) waits for it.",
-    "At a computer, issue 167: share the ChatGPT package with the card designs.",
-    "By voice: may the four requests for synthetic users (211 to 214) be marked ready, for any account?"
+    "By voice: may cl-3.send.pm's key be added, so that it can also look after the issue folders?"
    ],
    "why": "Only you can answer these.",
-   "unlocks": "The Google Drive test (182), the picture cards, the meter on Send (84) and sealed access keys (33).",
+   "unlocks": "The meter on Send (84) and sealed access keys (33).",
    "say": null,
    "issues": [
     53,
     179,
     83,
-    17,
-    72,
-    167,
-    211
+    17
    ]
   }
  ],
@@ -132,6 +106,18 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-22 23:22 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "the new home page and the admin page, v0.1.7, are live."
+  },
+  {
+   "when": "2026-12-22 23:19 UTC",
+   "session": "session_018yvwtM77ch1gVzgod24u6X",
+   "agent": "cl-1.security.semgrep",
+   "text": "it may review the code of Send, the new code first, and publish what it finds."
+  },
   {
    "when": "2026-12-22 23:07 UTC",
    "session": "session_018yvwtR6rMk7BRgo6hhC9AV",
@@ -189,16 +175,32 @@
  ],
  "review": [
   {
-   "title": "The new home page and the admin page, v0.1.7",
-   "text": "Built and tested. You have the pictures in the session of cl-1.send.conductor.",
+   "title": "Register Send with Google: ten minutes, at a computer",
+   "text": "The code for sending through your own Google Drive is being built tonight. It cannot run for real before Google knows our site. Seven steps, and two values at the end that are not secret.",
    "links": [
     [
-     "What it has, and what was checked",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-222/"
+     "The seven steps",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/72"
+    ],
+    [
+     "What it unlocks",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-182/"
     ]
    ],
-   "issue": 222,
-   "ask": "May it go live?"
+   "issue": 72,
+   "ask": "Can you give me the client ID and the API key?"
+  },
+  {
+   "title": "The privacy page for counting visits",
+   "text": "Four numbers, without cookies and without knowing who anybody is. Built and tested by cl-1.send.dev as v0.1.9.",
+   "links": [
+    [
+     "Read the text",
+     "https://github.com/SGit-AI/SGit-AI__Website__Send/blob/send-206-count-four-things/website/pages/about/privacy/index.html"
+    ]
+   ],
+   "issue": 206,
+   "ask": "Is the text right, and may the counting go live?"
   },
   {
    "title": "Six outreach pages, one for each group, by the Ambassador",
@@ -233,40 +235,16 @@
    "ask": "Which address should \"Talk to us\" write to? And would you send these pages to somebody?"
   },
   {
-   "title": "Live now: a secret as a picture, on send.sgit.ai",
-   "text": "A trial, so made-up secrets only. Please try it with your phone: make one, send it to yourself in a chat, and open it on another device. The six drawings by ChatGPT are in the trial version, and come to the live site next.",
+   "title": "Try it on your phone: a secret as a picture",
+   "text": "Live on send.sgit.ai, with the six drawings by ChatGPT. A trial, so made-up secrets only. Make one, send it to yourself in a chat, and open it on another device.",
    "links": [
     [
      "Open it on send.sgit.ai",
      "https://send.sgit.ai/secret/"
-    ],
-    [
-     "With the six drawings",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-209/work/secret/"
     ]
    ],
    "issue": 168,
    "ask": "Did it open on your phone, and from which app?"
-  },
-  {
-   "title": "Send as a product: the new home page, as a mock-up",
-   "text": "Pictures, features, prices, questions, and a door for MSPs. With twelve other services compared.",
-   "links": [
-    [
-     "Home page",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-221/work/home.html"
-    ],
-    [
-     "Other services",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-221/work/competitors.md"
-    ],
-    [
-     "The pages we need",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-221/work/site-map.md"
-    ]
-   ],
-   "issue": 221,
-   "ask": "Is this the look of the product? May the pages be built?"
   },
   {
    "title": "The outreach strategy",
@@ -299,26 +277,6 @@
    ],
    "issue": 231,
    "ask": "Who leads it?"
-  },
-  {
-   "title": "The main pages of Send, as a mock-up",
-   "text": "Open a picture, share a secret, send a file. On a phone and on a computer.",
-   "links": [
-    [
-     "Home page",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-215/work/pages/home.html"
-    ],
-    [
-     "Share a secret",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-215/work/pages/secret.html"
-    ],
-    [
-     "Privacy",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-215/work/pages/privacy.html"
-    ]
-   ],
-   "issue": 215,
-   "ask": "Does the home page say what it is in ten seconds?"
   },
   {
    "title": "Every review that Send needs",
