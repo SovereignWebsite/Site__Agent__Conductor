@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 19:24Z
+- **Six outreach pages** by cl-1.send.ambassador are in #229 as mock-ups (ddf8051). Waiting for Dinis: the address for "Talk to us". Its questions for synthetic users are in issues/send-233/work/. Next from it: two invented people, and three drafts (#225).
+
 ## 2026-12-22 19:16Z
 - **send.sgit.ai v0.1.6 is live** (edc06d7, on dev 19:04Z, live 19:14Z), on Dinis's "Yes, you can merge them" (event 084aa62d, 19:02:38Z). Made and opened a picture on the live site. One job hung for seven minutes on installing its browser: cancelled and run again (#219).
 - **ChatGPT's six drawings are in** Issues__Send (e7d3750; pull request 217 closed). On the live site with the next version (#168). Closed: 209, 178, 167.

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 19:20 UTC",
+ "checked_at": "2026-12-22 19:24 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.dev",
@@ -215,16 +215,32 @@
  ],
  "review": [
   {
-   "title": "The first two outreach pages, by the Ambassador",
-   "text": "For MSPs, and for people who hand over logins. How it works in pictures, what works today, what is coming, and one button. Type a company's name on the first one.",
+   "title": "Six outreach pages, one for each group, by the Ambassador",
+   "text": "How it works in pictures, what works today, what is coming, and one button. On the first and the last, type a company's name.",
    "links": [
     [
-     "For MSPs",
-     "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/229/pages/msps.html"
+     "MSPs",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/msps.html"
+    ],
+    [
+     "Security consultancies",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/security-consultancies.html"
     ],
     [
      "Handing over logins",
-     "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/229/pages/handing-over-logins.html"
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/handing-over-logins.html"
+    ],
+    [
+     "AI agents",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/ai-agents.html"
+    ],
+    [
+     "Papers from clients",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/client-documents.html"
+    ],
+    [
+     "Your own version",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/your-own-version.html"
     ]
    ],
    "issue": 229,
