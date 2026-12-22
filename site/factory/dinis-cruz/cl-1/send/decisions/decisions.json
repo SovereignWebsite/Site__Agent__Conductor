@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 15:24 UTC",
+ "checked_at": "2026-12-22 15:37 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -72,6 +72,26 @@
    "issues": [
     11,
     59
+   ]
+  },
+  {
+   "agent": "cl-1.security.semgrep",
+   "session": "session_018yvwtM77ch1gVzgod24u6X",
+   "title": "Let the security agent review Send's code",
+   "context": [
+    "It knows Semgrep, a tool that reads code and points at known kinds of mistakes.",
+    "It would read a copy of the code only. It tests nothing that is live.",
+    "Weaknesses go to a private place, not into our public issues. How that works is issue 138, and it comes first.",
+    "It also needs a licence for this one job."
+   ],
+   "why": "It asked on 10 December for your word in its own session, naming Send as the target.",
+   "unlocks": "The security half of the first big pass (132) and the checks on every change (135).",
+   "say": "Yes, you may review the code of Send: send.sgit.ai, its API and the SG/Send app. Read-only copies and open-source Semgrep only, no live services. Findings stay private until they are fixed, as issue 138 will say. Get your licence for this first.",
+   "issues": [
+    124,
+    132,
+    135,
+    138
    ]
   },
   {

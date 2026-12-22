@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:37Z
+- From Dinis, by voice: a modern admin section for people and agents, with the prompts easy to find and an llms.txt on every site (#8 rewritten, #125 to #127); a label for any engine (platform:any, on 55 tasks and most new ones); reviews of code, quality and security at regular intervals by different models, without long-lived issues (#124 with #128 to #138). Proposed answer: each review is one short issue, opened from a table, closed when done. Issues__Send fa04c26.
+- The issues builder now writes llms.txt; live on the conductors' issues site.
+- cl-1.security.semgrep added to the decisions page: it needs Dinis's word in its session (S-09).
+- Not answered yet: may #13 close.
+
 ## 2026-12-22 15:26Z
 - From Dinis, by voice: use cases as examples of white label (drop zones, encrypting for companies, secrets between agents, more), in an examples folder on our own domain for now, a repository and domains of their own later. Filed as #117 with #118 to #123 under #116 (Issues__Send 4d08ef1). #118 is ready, on his words "this is a good task for somebody to pick up".
 - Asked him whether #13 can close; not answered yet.

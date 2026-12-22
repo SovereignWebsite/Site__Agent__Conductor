@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 68,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/68",
+ "change": "Reviews, admin section, or label changed to any kind of agent",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:1be0b741fe2deaff80d1c9f21da66f6800d777d47b6cb0e4d60dd478e4808a91",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:36:01Z",
+ "recorded_at": "2026-12-22T15:37:01Z",
+ "related_commit": "fa04c26",
+ "previous_record": "sha256:3e06960990faeef56616529d8a9a1514d7fc5166f0b01215e2ba55d77f9407c4"
+}

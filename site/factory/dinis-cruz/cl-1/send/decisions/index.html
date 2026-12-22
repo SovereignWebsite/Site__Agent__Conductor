@@ -41,7 +41,7 @@ blockquote{margin:0;padding:12px 14px;background:var(--soft);border-left:4px sol
 <body>
 <main>
 <h1>Waiting for Dinis</h1>
-<p class="lede">5 sessions need your word. Open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked 2026-12-22 15:24 UTC.</p>
+<p class="lede">6 sessions need your word. Open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked 2026-12-22 15:37 UTC.</p>
 <section aria-labelledby="h1">
 <h2 id="h1"><span class="n">1</span>Four changes to our GitHub set-up</h2>
 <p class="who">cl-1.infra</p>
@@ -75,7 +75,15 @@ blockquote{margin:0;padding:12px 14px;background:var(--soft);border-left:4px sol
 <p><a class="go" href="https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV">Open the session of cl-1.send.website</a></p>
 <p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/11">issue 11</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/59">issue 59</a></p>
 </section><section aria-labelledby="h5">
-<h2 id="h5"><span class="n">5</span>Questions I am going through with you</h2>
+<h2 id="h5"><span class="n">5</span>Let the security agent review Send&#x27;s code</h2>
+<p class="who">cl-1.security.semgrep</p>
+<ul><li>It knows Semgrep, a tool that reads code and points at known kinds of mistakes.</li><li>It would read a copy of the code only. It tests nothing that is live.</li><li>Weaknesses go to a private place, not into our public issues. How that works is issue 138, and it comes first.</li><li>It also needs a licence for this one job.</li></ul>
+<p><strong>Why you:</strong> It asked on 10 December for your word in its own session, naming Send as the target.<br><strong>What it unlocks:</strong> The security half of the first big pass (132) and the checks on every change (135).</p>
+<h3>What to say</h3><blockquote id="say5">Yes, you may review the code of Send: send.sgit.ai, its API and the SG/Send app. Read-only copies and open-source Semgrep only, no live services. Findings stay private until they are fixed, as issue 138 will say. Get your licence for this first.</blockquote><p><button type="button" data-copy="say5">Copy these words</button></p>
+<p><a class="go" href="https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X">Open the session of cl-1.security.semgrep</a></p>
+<p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/124">issue 124</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/132">issue 132</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/135">issue 135</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/138">issue 138</a></p>
+</section><section aria-labelledby="h6">
+<h2 id="h6"><span class="n">6</span>Questions I am going through with you</h2>
 <p class="who">cl-1.send.conductor</p>
 <ul><li>Issue 83: what each action on Send costs. Only you set prices.</li><li>Issue 17: five questions on sealed access keys.</li><li>Issue 13: it proposes that GitHub holds the issues. You have since decided that our folders do. I recommend closing it.</li></ul>
 <p><strong>Why you:</strong> These are requests to you. Only you close them.<br><strong>What it unlocks:</strong> The meter on Send (84), sealed access keys (33), and the four issues that wait on 13.</p>
