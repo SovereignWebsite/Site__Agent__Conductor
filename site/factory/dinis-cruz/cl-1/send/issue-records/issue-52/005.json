@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 52,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/52",
+ "change": "Documentation search written in at Dinis's request: known in Claude cloud sessions, undocumented",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:a709103824a5c23f08612a774d249dfbc5f2f97e2b450b0e8069949d880df491",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:12:37Z",
+ "recorded_at": "2026-12-22T14:12:40Z",
+ "related_commit": null,
+ "previous_record": "sha256:43a2b3edb918cd0453fa0796b5428cfdfdecf35e98e517da2fe021949ad60cf5"
+}
