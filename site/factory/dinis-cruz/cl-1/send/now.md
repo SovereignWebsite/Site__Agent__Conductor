@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:21Z
+- Dinis, by voice: folder layout, either one folder per issue with a prefix and the GitHub number, or folders by issue type. Proposed in #55: send-<number> folders, type views generated. Folder 52 is not renamed until he chooses.
+
 ## 2026-12-22 14:20Z
 - Dinis, by voice: make the way of working a machine-consumable, deterministic set of rules, linked to keys (a GitHub version of Issues-FS). Drafted Issues__Send rules/ (eac4540): rules.json, roles.json (roles are public keys), check.py, generated README; tested on a tampered copy. Filed #57 (SEND-C11). Open: which rules he agrees, who maintains, how he signs.
 

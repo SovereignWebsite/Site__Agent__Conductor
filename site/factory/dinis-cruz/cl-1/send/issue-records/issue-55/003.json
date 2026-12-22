@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 55,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+ "change": "Two folder layouts raised by Dinis written in, with a proposal",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:aa7ff53f7e28b4df36d53df4cbe4f7e3805b7e18a76fd47c99eb1e12959ad513",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:21:13Z",
+ "recorded_at": "2026-12-22T14:21:14Z",
+ "related_commit": null,
+ "previous_record": "sha256:b5d2157fcdc8300aa9d0d8dd0c90ffe3e5eaf53498dea4037cc7941b92925513"
+}
