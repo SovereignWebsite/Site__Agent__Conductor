@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 184,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/184",
+ "change": "Access key, tools, and cost against income",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:ee0aa039fe2d0b1b73c3440e6807f9afb20535c8100ec5d3d6db55c1e466f97b",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:28:22Z",
+ "recorded_at": "2026-12-22T16:29:08Z",
+ "related_commit": "313e2a0",
+ "previous_record": "sha256:93dd2d4184668f78ce6f13867a094f61188c991f63eed5a66fd2a9831db8821d"
+}

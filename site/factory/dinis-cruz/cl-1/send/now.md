@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:29Z
+- Dinis: the video makers use the current SG/Send access key (#185), and the tools their account has: Higgsfield, OpenRouter, ElevenLabs, ACE Music (#184). Kept: more credits or a new subscription need a price and his yes. Costs are a sign, since every account pays monthly (#196, #198). For later: the cost of a feature next to its income (#205). Issues__Send 313e2a0.
+- The accountant is a role inside the conductor, on his own words of 16:20Z, so that question is closed. A session of its own still needs his yes.
+- Not answered yet: #201 (may the browser remember a visit), and whether to file the Google password story.
+
 ## 2026-12-22 16:27Z
 - Dinis gave the KPIs for Send: visitors, files sent, secrets sent, repeated visits, shares, mentions and referrals, with the full link for public places, named in the privacy text. Filed as #200 with #201 to #204; #179 changed (Issues__Send 8fdd3c3). Open for him: #201 (may the browser remember that it was here).
 - Not received as a message, seen only in the record of a voice call: a story about sending a new Google account password as a picture, with steps on the other side, and people and agents as senders and recipients. Nothing filed on it. Told him.
