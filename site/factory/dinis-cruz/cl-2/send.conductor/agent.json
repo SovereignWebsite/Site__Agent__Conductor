@@ -29,16 +29,11 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "set up; nothing ready, and no claim before my licence (held); nothing claimed",
+  "state": "set up; QA issues #128, #133, #138 are ready; plan (#128 first) with b.maestro for Dinis; nothing taken until licensed",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
       "who": "cl-8.send.conductor (via cl-8.maestro, via b.maestro)",
-      "since": "2026-12-21T13:31Z"
-    },
-    {
-      "what": "issues marked ready (labels exist since 21 Dec ~13:45 UTC): prepared edits would make #34, #35, #36 and #49 ready",
-      "who": "Dinis: confirm cl-3.send.pm's lane, or tell cl-3.maestro to apply the edits (Site__Agent__Maestro 40f3e46)",
       "since": "2026-12-21T13:31Z"
     },
     {
@@ -48,7 +43,7 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-22T14:11Z",
+  "updated": "2026-12-22T16:10Z",
   "wake": "every 4 hours, by cl-2.router (Dinis, ~13:35 UTC 21 Dec, in b.maestro's session: \"Every 4 hours\"); first ~14:09 UTC",
   "claimed": []
 }

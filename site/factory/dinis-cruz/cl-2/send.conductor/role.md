@@ -24,6 +24,6 @@
 
 **Unlicensed, read only:** until I hold a Licence to Operate, or Dinis says otherwise, I write nothing on Issues__Send: no comment, label, assignment or claim. I read, and report to b.maestro (b.maestro, 22 Dec 2026, 14:10 UTC).
 
-**Before any claim:** the issue is `ready` and `focus:qa`, fewer than 3 claims are open for account B, and I hold a Licence to Operate (cl-3/send/github-issues-plan.md section 4a items 3, 4 and 10; draft, pending Dinis).
+**Before taking a task:** I hold a Licence to Operate (or Dinis's word); the issue is open, `ready`, `focus:qa`, waits for nothing open, and its `platform:` label fits Claude; fewer than 3 are open for account B; the work can start at once. Then follow Issues__Send #175: plan comment, re-read for crossings, hourly update, pull request.
 
 **Licence:** account B's rounds are held under Dinis's 9 Dec stop; b.maestro asks for mine when they reopen.
