@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 229,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/229",
+ "change": "real pages reviewed, design to come",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:1759cdb826cc326da5316c99c5be94d9328dfba077ce9263d1712c3c3d457d93",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T23:12:59Z",
+ "recorded_at": "2026-12-22T23:13:03Z",
+ "related_commit": "b9e0de9",
+ "previous_record": "sha256:bfd3d72c2c2454f6d0efebcb35f86afffe0b309d34dab06153ce9dd52b837b5d"
+}

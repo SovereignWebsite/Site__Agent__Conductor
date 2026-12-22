@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 23:13Z
+- **cl-1.send.website built the six pages** (a19e140, v0.1.8) on Dinis's yes; his words read at source: "you can merge into dev as they are done" (event 3a36c87a, 23:07:25Z). Reviewed: words right, design lost, sent back with five points. It may not merge before v0.1.7 is live, which still waits for his word here. The counting becomes v0.1.9.
+
 ## 2026-12-22 23:10Z
 - **cl-1.send.dev builds the counting** (#206): Dinis said yes in its session, about 23:09Z, as it reports; attached. Asked it to build on v0.1.7 (b816833), as v0.1.8, and to send the privacy sentence early.
 - #138 and #53: Dinis sets private reports, Collaborators only and the security checks himself on 23 Dec; cl-1.infra reads them after.

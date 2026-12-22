@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 23:10 UTC",
+ "checked_at": "2026-12-22 23:13 UTC",
  "waiting": [
   {
    "agent": "cl-1.observability",
@@ -72,22 +72,6 @@
    ]
   },
   {
-   "agent": "cl-1.send.website",
-   "session": "session_018yvwtR6rMk7BRgo6hhC9AV",
-   "title": "Let the website agent push to send.sgit.ai, and prepare the release",
-   "context": [
-    "The same access as the developer.",
-    "It is the proposed owner of the first release, v0.2.0. The steps are on issue 59."
-   ],
-   "why": "Attaching a repository with push needs your yes in the session that does it.",
-   "unlocks": "Release v0.2.0.",
-   "say": "Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Please take issue 59, the release of v0.2.0, and merge it into main through a pull request.",
-   "issues": [
-    11,
-    59
-   ]
-  },
-  {
    "agent": "cl-1.security.semgrep",
    "session": "session_018yvwtM77ch1gVzgod24u6X",
    "title": "Let the security agent review Send's code",
@@ -148,6 +132,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-22 23:07 UTC",
+   "session": "session_018yvwtR6rMk7BRgo6hhC9AV",
+   "agent": "cl-1.send.website",
+   "text": "it may push to the site's repository, build the six outreach pages, and put them live as they are done."
+  },
   {
    "when": "2026-12-22 23:09 UTC",
    "session": "session_018yvwtLwcNFcGjpzds8BjmC",
