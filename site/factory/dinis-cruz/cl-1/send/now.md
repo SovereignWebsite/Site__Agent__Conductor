@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:00Z
+- Dinis, by voice in this session: file the GitHub identity problem as a security issue, agree its scope first, map the solution after; add a security label. Done: label security created, Issues__Send #51 (SEND-C5) under #13. Open with him: confirm the scope, the exact names of the other GitHub accounts, the owner.
+
 ## 2026-12-22 12:42Z
 - Wake (4h loop): no open issue labelled ready (50 open); no cl-1 tracking issue yet. Nothing claimed. Idle.
 
