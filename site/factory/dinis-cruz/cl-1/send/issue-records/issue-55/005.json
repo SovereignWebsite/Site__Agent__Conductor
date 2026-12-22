@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 55,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+ "change": "Links to the preview on the conductor site removed, at Dinis's request",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:bbd1961df0506aa5b3e538c49b6e8c1698b7e87034139000d11208ac07f58aa5",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:27:02Z",
+ "recorded_at": "2026-12-22T14:27:03Z",
+ "related_commit": null,
+ "previous_record": "sha256:e6499725230c02d14c764272f803e7b1653718f5a8cb3d77ea0389d258e8cb57"
+}
