@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 22:14Z
+- Dinis looked at send.sgit.ai on his iPad and asked where the admin section and the new design are. They were only mock-ups elsewhere. He said: "Yes, build the new home page and admin link". Taken: #222 (home first) and the first step of #168; helper running in work/222-site, branch send-222-home-and-admin, v0.1.7. He sees it before it goes live.
+
 ## 2026-12-22 20:42Z
 - Wake (4h loop), list only (S5): 23 ready: [63,71,81,100,109,110,118,133,157,172,187,188,189,190,191,194,206,211,212,213,214,232,234]. Nothing claimed. No open pull request. No new work from other accounts since 19:30Z; account B gave the cost of #128 (about $2.49).
 - cl-1.send.dev, website, pm and ambassador all wait for Dinis. send.sgit.ai v0.1.6 is live.
