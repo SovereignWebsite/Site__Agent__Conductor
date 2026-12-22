@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "comment",
+ "id": 7954263298,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/52#issuecomment-7954263298",
+ "change": "Closing comment on #52",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:c402aa5f99f0cf217315020d3ddabbbfe2a158edb20ea161842854bac32400f9",
+ "hash_covers": [
+  "body"
+ ],
+ "github_updated_at": "2026-12-22T14:15:52Z",
+ "recorded_at": "2026-12-22T14:15:55Z",
+ "related_commit": null,
+ "previous_record": null
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 52,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/52",
+ "change": "Answer written first, title changed to the answer, label known-limit added, closed as not planned (protocol #56)",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:775674a2c767f51f7ea1fe414c2c824749ee4c88570c3da0a92a22812c58fd2d",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:15:53Z",
+ "recorded_at": "2026-12-22T14:15:56Z",
+ "related_commit": null,
+ "previous_record": "sha256:3d717fbb9da3f16d8809fb40e21b0185f2bd491d703af5d642361a5c99593e93"
+}

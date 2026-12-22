@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:15Z
+- Dinis, by voice: no report to Anthropic. Define a protocol for issues we have answered but cannot fix, so they do not stay open. Drafted as #56 (SEND-C10), label known-limit created, #52 closed that way as the first example. The protocol is a draft until he agrees it.
+
 ## 2026-12-22 14:14Z
 - Dinis, by voice: idea of a folder per issue in Issues__Send (markdown, JSON, images), with the GitHub issue and pull requests as change control and comments, open to agents without write access. Captured as #55 (SEND-C9) under #13, with a proposed trial on #52. Not started; his decision.
 
