@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 15,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/15",
+ "change": "Corrected: time and event of Dinis's answer",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:1385c95847287138193ec1f9458a3f410e93d12990a19e83642ab9ddfb75cc07",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:58:37Z",
+ "recorded_at": "2026-12-22T14:58:42Z",
+ "related_commit": "c187614",
+ "previous_record": "sha256:3d96c78e4bf2dcbc94ea946f74fc8d87adb75dcf7d24a4e045cd976f6944ddf4"
+}

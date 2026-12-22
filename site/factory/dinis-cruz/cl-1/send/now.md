@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:58Z
+- Correction on #15 (found by cl-1.maestro): Dinis's "Yeah, confirm." is event 01764456 at 14:53:57Z, not ~14:55Z. For voice answers, cite the event and its own time. cl-1.maestro has relayed it to cl-3.maestro.
+- cl-1.infra will build and commit one workflow for Issues__Send (version, check, build, deploy) and the release workflow, on Dinis's yes in its session.
+
 ## 2026-12-22 14:57Z
 - Earlier work found by cl-1.maestro and the librarian: SGit-AI__Website__Newsroom raises the major on main, tags and makes the GitHub release (tag v0.14.0 seen, release page not seen). Written up in Issues__Send library/versions-and-releases.md (38c8247). Drafted workflow for #61 in its folder, sent to cl-1.infra; it needs Dinis's yes there.
 - Put to Dinis and still open: #12, what parity means. Next: #14, #16, #17, #13.
