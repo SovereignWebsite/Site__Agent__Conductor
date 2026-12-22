@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
+ "checked_at": "2026-12-22 15:05 UTC",
+ "waiting": [
+  {
+   "agent": "cl-1.infra",
+   "session": "session_018yvwtP6KZ3Hta8JhYp8QYf",
+   "title": "Four changes to our GitHub set-up",
+   "context": ["Only our team can write in the Send issues. Today anyone on GitHub can comment.", "The Send issues website goes online, and every push raises its version.", "A new public repository, GitHub-Issues-FS, in SovereignWebsite. The other names there look like Issues__Send, so infra asks whether you want the name as you said it.", "A workflow that publishes a GitHub release when something is merged into main."],
+   "why": "Infra changes repositories only on your word in its own session. It has asked, and is waiting.",
+   "unlocks": "The Send issues website, version numbers and releases.",
+   "say": "Yes to all four: collaborators only on Issues__Send, GitHub Pages with the version workflow, the new repository in SovereignWebsite with the name GitHub-Issues-FS as I said it, and the release workflow.",
+   "issues": [53, 55, 57, 59, 61]
+  },
+  {
+   "agent": "cl-1.send.pm",
+   "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
+   "title": "Let the PM add and change issues",
+   "context": ["It is reading what you wrote on the newsroom about Send, and drafting the strategy.", "Its own rules say it must never change issues, so it is asking you first.", "Its key works for the issues folder only. The check catches any other change."],
+   "why": "It takes instructions only from you, and what I passed on was second hand.",
+   "unlocks": "The strategy issue, and better descriptions for the 46 issues that are too thin to start.",
+   "say": "Yes, you may add and change issues in Issues__Send, on GitHub and in the issues folder, within the limits your conductor sent you. Update your role to match.",
+   "issues": [12, 55]
+  },
+  {
+   "agent": "cl-1.send.dev",
+   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
+   "title": "Let the developer push to send.sgit.ai",
+   "context": ["You said yes to this on issue 11. The repository belongs to SGit-AI, so the agent has to attach it in its own session.", "Anything it pushes to dev is public at once.", "Its licence still waits on two reviews."],
+   "why": "Attaching a repository with push needs your yes in the session that does it.",
+   "unlocks": "Work on the site itself, such as large files (issue 18).",
+   "say": "Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Merge into main only through a pull request.",
+   "issues": [11, 18]
+  },
+  {
+   "agent": "cl-1.send.website",
+   "session": "session_018yvwtR6rMk7BRgo6hhC9AV",
+   "title": "Let the website agent push to send.sgit.ai, and prepare the release",
+   "context": ["The same access as the developer.", "It is the proposed owner of the first release, v0.2.0. The steps are on issue 59."],
+   "why": "Attaching a repository with push needs your yes in the session that does it.",
+   "unlocks": "Release v0.2.0.",
+   "say": "Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Please take issue 59, the release of v0.2.0, and merge it into main through a pull request.",
+   "issues": [11, 59]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Questions I am going through with you",
+   "context": ["Issue 14: use only the £5 Starter Pack price until you set others. I recommend yes.", "Issue 16: may vaults with customers' data stay private? You have said that every vault should be public.", "Issue 17: five questions on sealed access keys.", "Issue 13: it proposes that GitHub holds the issues. You have since decided that our folders do. I recommend closing it."],
+   "why": "These are requests to you. Only you close them.",
+   "unlocks": "Buying credits (20), sealed access keys (33), and the four issues that wait on 13.",
+   "say": null,
+   "issues": [13, 14, 16, 17]
+  }
+ ],
+ "maybe": [
+  {"agent": "cl-3.maestro", "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg", "text": "On account C. It has your answer on the two lanes (issue 15) through our maestro. It may still ask to hear it from you. Nothing to do unless it asks."}
+ ],
+ "done": []
+}

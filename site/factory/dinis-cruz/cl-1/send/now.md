@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:05Z
+- Dinis asked for one place with a link to every session that needs his word, with the context and the decision. Made: decisions/ in this area, built from decisions.json by build.py. Keep it current: when a session has his answer, move the item to done and rebuild.
+- Dinis on parity (#12): yes, and the site needs four operating modes (this tab, this device, Google, SG/Send service), a feature set per mode, a product page, and tasks small enough for one pull request each. Being filed now.
+
 ## 2026-12-22 15:00Z
 - Dinis, by voice (~14:58Z): yes to parity as proposed (#12), and the PM should read what the newsroom says about Send and turn it into the strategy and the issues. The PM may add and change issues in GitHub-Issues-FS. cl-1.send.pm added as curator (Issues__Send b0fb119): issues/ only, enforced by the check. Briefed. #18 no longer waits on #12.
 
