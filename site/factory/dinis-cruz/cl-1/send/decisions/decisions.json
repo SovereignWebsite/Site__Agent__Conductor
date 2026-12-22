@@ -1,30 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 19:28 UTC",
+ "checked_at": "2026-12-22 23:10 UTC",
  "waiting": [
-  {
-   "agent": "cl-1.send.dev",
-   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-   "title": "Let the developer build the visitor counting, and push to send.sgit.ai",
-   "context": [
-    "It has the counting of visits now (206), then the daily reading (227), then your feedback from the page (228).",
-    "Its licence is not issued yet, and its rules say that it only prepares until then. It is preparing now.",
-    "You said yes to this on issue 11. The repository belongs to SGit-AI, so the agent has to attach it in its own session.",
-    "Anything it pushes to dev is public at once.",
-    "Its licence still waits on two reviews."
-   ],
-   "why": "Attaching a repository with push needs your yes in the session that does it.",
-   "unlocks": "Visits are counted, and somebody reads the numbers every day. Work on the site itself, such as large files (issue 18).",
-   "say": "Yes, start building issue 206 now, then 227 and 228. Do not wait for the licence round: it can finish beside the work. You may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Merge into main only through a pull request.",
-   "issues": [
-    11,
-    18,
-    206,
-    227,
-    228
-   ]
-  },
   {
    "agent": "cl-1.observability",
    "session": "session_018yvwtP82VgYC5Qc148HBjo",
@@ -171,6 +149,12 @@
  ],
  "done": [
   {
+   "when": "2026-12-22 23:09 UTC",
+   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
+   "agent": "cl-1.send.dev",
+   "text": "it may build the counting now, and push its branch (as it reports). You see the privacy sentence before it goes live."
+  },
+  {
    "when": "2026-12-22 19:02 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
@@ -214,6 +198,18 @@
   }
  ],
  "review": [
+  {
+   "title": "The new home page and the admin page, v0.1.7",
+   "text": "Built and tested. You have the pictures in the session of cl-1.send.conductor.",
+   "links": [
+    [
+     "What it has, and what was checked",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-222/"
+    ]
+   ],
+   "issue": 222,
+   "ask": "May it go live?"
+  },
   {
    "title": "Six outreach pages, one for each group, by the Ambassador",
    "text": "How it works in pictures, what works today, what is coming, and one button. On the first and the last, type a company's name.",

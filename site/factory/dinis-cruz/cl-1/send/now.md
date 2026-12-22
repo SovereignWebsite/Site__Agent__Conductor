@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 23:10Z
+- **cl-1.send.dev builds the counting** (#206): Dinis said yes in its session, about 23:09Z, as it reports; attached. Asked it to build on v0.1.7 (b816833), as v0.1.8, and to send the privacy sentence early.
+- #138 and #53: Dinis sets private reports, Collaborators only and the security checks himself on 23 Dec; cl-1.infra reads them after.
+- Waiting for Dinis: v0.1.7 live; the address for "Talk to us"; the Sherpa.
+
 ## 2026-12-22 22:36Z
 - **v0.1.7 is ready** (b816833, branch send-222-home-and-admin, 11 of 11 green, 605 KB): new home page, /send/, /admin/, six drawings, preview picture. Reviewed and tried. Waiting for Dinis: may it go live.
 
