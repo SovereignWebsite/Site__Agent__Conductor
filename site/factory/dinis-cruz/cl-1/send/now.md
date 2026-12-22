@@ -5,9 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
 ## 2026-12-22 16:43Z
-- **Closed today by helpers: #156, #165, #186, #90, #200, #204.** Results are in issues/send-<n>/work/ (Issues__Send 543669f). GitHub's API answered 503 for about a minute at ~16:55Z; everything was done again after it.
+- **Closed today by helpers: #156, #165, #186, #90, #200, #204.** Results are in issues/send-<n>/work/ (Issues__Send 543669f). GitHub's API answered 503 for about a minute shortly before 16:43Z; everything was done again after it.
 - **Running: #177** (the label; first on the road to the first version) and **#91** (what each page has written down). #138 waits for Dinis. That is three open.
-- Next, in the order of the first version: #68 (link and QR code), #169, #181, #178, then #173. #68 needs a small release of the Send API (SGit-AI/SGit-AI__Website__Send-API) and the site's repository, so it needs Dinis's yes to attach them.
+- Next, in the order of the first version: #68 (link and QR code), #169, #181, #178, then #173. #68 needs a small release of the Send API (SGit-AI/SGit-AI__Website__Send__API) and the site's repository, so it needs Dinis's yes to attach them.
 - The scripts that file, write and close an issue are kept in issue-records/tools/ (paths point to the scratchpad).
 
 ## 2026-12-22 16:40Z
@@ -18,7 +18,7 @@ Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; se
 ## 2026-12-22 16:37Z
 - **Dinis: "can you now start a number of agents on this account that are going to start addressing these issues", and be disciplined at closing them.** Helpers inside this session, three tasks open at most, each taken with a comment as #175 says. A helper writes only in the scratchpad (work/<n>/); I review, push and close (scratchpad closing.py). The rule on closing is in #175.
 - Closed: #200 and #204 (page live at kpis/, nothing counted yet), #156 (the page on where work belongs). New from them: #206 (counting) and #207 (the live site does not wait for the browser tests; the version check refuses every release). Issues__Send 4260c93.
-- Running: #165 (helper started 16:00Z or just before), #138 and #186. Next in line: #90, #91, #140, #128, #133, #187.
+- Running: #165 (helper started ~16:35Z), #138 and #186. Next in line: #90, #91, #140, #128, #133, #187.
 - **Asked, not answered:** may I attach SGit-AI/SGit-AI__Website__Send here with push, so that helpers can build on send.sgit.ai (#166, #207)?
 
 ## 2026-12-22 16:31Z
