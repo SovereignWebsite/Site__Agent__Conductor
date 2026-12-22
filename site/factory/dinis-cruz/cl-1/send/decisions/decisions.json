@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 19:18 UTC",
+ "checked_at": "2026-12-22 19:20 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.dev",
@@ -214,6 +214,22 @@
   }
  ],
  "review": [
+  {
+   "title": "The first two outreach pages, by the Ambassador",
+   "text": "For MSPs, and for people who hand over logins. How it works in pictures, what works today, what is coming, and one button. Type a company's name on the first one.",
+   "links": [
+    [
+     "For MSPs",
+     "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/229/pages/msps.html"
+    ],
+    [
+     "Handing over logins",
+     "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/229/pages/handing-over-logins.html"
+    ]
+   ],
+   "issue": 229,
+   "ask": "Which address should \"Talk to us\" write to? And would you send these pages to somebody?"
+  },
   {
    "title": "Live now: a secret as a picture, on send.sgit.ai",
    "text": "A trial, so made-up secrets only. Please try it with your phone: make one, send it to yourself in a chat, and open it on another device. The six drawings by ChatGPT are in the trial version, and come to the live site next.",
