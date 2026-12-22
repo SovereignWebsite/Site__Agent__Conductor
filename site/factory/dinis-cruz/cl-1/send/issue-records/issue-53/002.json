@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 53,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/53",
+ "change": "Label kind:workflow added at Dinis's request",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:4740d2890300f4cfc7d4bc1c40f27de7b2afe6b8663bf5540284f0fbf1a73622",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:07:00Z",
+ "recorded_at": "2026-12-22T14:08:08Z",
+ "related_commit": null,
+ "previous_record": "sha256:f5744fb683788367854e3ca04f8c51bbe9838ac66118d760a5a2351e0aee62f4"
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 20,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/20",
+ "change": "Label kind:product added at Dinis's request",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:12f630dc8a125d2259046c26bb12ef25c5c2a208fa5966a5de2f3f88a4deb91e",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:07:16Z",
+ "recorded_at": "2026-12-22T14:08:09Z",
+ "related_commit": null,
+ "previous_record": null
+}

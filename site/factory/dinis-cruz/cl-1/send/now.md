@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:08Z
+- Dinis, by voice: use issues so nothing is lost, and separate workflow issues (how we run work on GitHub, solved once) from product issues with labels. Created kind:workflow and kind:product; 9 workflow, 39 product, 6 left for him (#1, #8, #10, #11, #15, #41). Checker filed as #54 (SEND-C8) under #51. Every change has a signed record. I read his "Yes" as the checker issue, not as approval to change the repository setting in #53.
+
 ## 2026-12-22 14:06Z
 - Dinis, by voice: file issues for (1) getting images into issues and (2) allowing only our team to create, comment on or change issues. Filed #52 (SEND-C6) and #53 (SEND-C7, label security), both under #13, with signed records. No setting changed: infra does that on his word. Checker for #51 not yet its own issue.
 
