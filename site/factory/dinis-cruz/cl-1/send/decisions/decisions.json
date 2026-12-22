@@ -4,28 +4,6 @@
  "checked_at": "2026-12-22 18:50 UTC",
  "waiting": [
   {
-   "agent": "cl-1.send.dev",
-   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-   "title": "Let the developer build the visitor counting, and push to send.sgit.ai",
-   "context": [
-    "It has the counting of visits now (206), then the daily reading (227), then your feedback from the page (228).",
-    "Its licence is not issued yet, and its rules say that it only prepares until then. It is preparing now.",
-    "You said yes to this on issue 11. The repository belongs to SGit-AI, so the agent has to attach it in its own session.",
-    "Anything it pushes to dev is public at once.",
-    "Its licence still waits on two reviews."
-   ],
-   "why": "Attaching a repository with push needs your yes in the session that does it.",
-   "unlocks": "Visits are counted, and somebody reads the numbers every day. Work on the site itself, such as large files (issue 18).",
-   "say": "Yes, start building issue 206 now, then 227 and 228. Do not wait for the licence round: it can finish beside the work. You may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Merge into main only through a pull request.",
-   "issues": [
-    11,
-    18,
-    206,
-    227,
-    228
-   ]
-  },
-  {
    "agent": "cl-1.observability",
    "session": "session_018yvwtP82VgYC5Qc148HBjo",
    "title": "Let the numbers of Send be read every morning",
@@ -94,22 +72,6 @@
    ]
   },
   {
-   "agent": "cl-1.send.website",
-   "session": "session_018yvwtR6rMk7BRgo6hhC9AV",
-   "title": "Let the website agent push to send.sgit.ai, and prepare the release",
-   "context": [
-    "The same access as the developer.",
-    "It is the proposed owner of the first release, v0.2.0. The steps are on issue 59."
-   ],
-   "why": "Attaching a repository with push needs your yes in the session that does it.",
-   "unlocks": "Release v0.2.0.",
-   "say": "Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Please take issue 59, the release of v0.2.0, and merge it into main through a pull request.",
-   "issues": [
-    11,
-    59
-   ]
-  },
-  {
    "agent": "cl-1.security.semgrep",
    "session": "session_018yvwtM77ch1gVzgod24u6X",
    "title": "Let the security agent review Send's code",
@@ -170,6 +132,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-22 18:48 UTC",
+   "session": "session_018yvwtQ8JszmVNHVrwRPTPC",
+   "agent": "cl-1.maestro",
+   "text": "you confirmed the lanes, and asked it to give approvals on the Send code for you. So cl-1.send.dev builds the counting (206), and cl-1.send.website prepares the release (59). Merging into main stays with you. If one of them shows you a permission question for the repository, only you can answer it."
+  },
   {
    "when": "22 Dec 2026",
    "agent": "cl-1.infra",
