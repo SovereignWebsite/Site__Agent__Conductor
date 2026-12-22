@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:23Z
+- Dinis, by voice: carousels, infographics and videos that any agent can make now, kept in a public vault, reviewed, then to the social media team: #184 with #185 to #195. Seven are ready, on his words "could be picked up by any of the agents right now".
+- An accountant for every account, a report at the end of the working day, and the cost of each finished task: #196 to #198, a principle and two rules. At most three open tasks for each account (#175). His own page in the admin section with the open questions and what every account did: #199. Issues__Send d16ac91. 25 tasks are ready.
+- He said again that a trusted agent may merge into main from a pull request, "for now". Same as #59.
+- This session's cost counter: $29.98 at 13:43Z, $127.98 at 16:20Z. Context 741k at 16:20Z; it compacts at 784k.
+- He asked which questions are open for him: answered in the session, and on the decisions page.
+
 ## 2026-12-22 16:18Z
 - Dinis, by voice: the picture use case goes live first ("as soon as we can"). A generic page where anyone types a secret and chooses a template, Gmail being one (#178); short privacy text as a reason to choose us (#179); being found (#180); an end date that our page refuses to pass (#181); passphrase on at the start, can be switched off, and how many do so tells us something (#169, decided). Second use case: Google Drive from start to finish, one person, one account (#182), and where it breaks (#183). Issues__Send e9fc8c8.
 - Checked for him: send.sgit.ai records nothing. The newsroom's script records no country, no time zone and no place. The country is only in the threat model, as a plan, from the address. The SG/Send service keeps a scrambled address for each transfer. Google starts charging for heavy use of the Drive API on 1 April 2027.

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 186,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/186",
+ "change": "Media, accountants and the admin page for Dinis",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:e1b7817a44de3253a566da7dd89714d3fb31d8aa34244aa3c24c4b3527864859",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:20:46Z",
+ "recorded_at": "2026-12-22T16:23:06Z",
+ "related_commit": "d16ac91",
+ "previous_record": null
+}
