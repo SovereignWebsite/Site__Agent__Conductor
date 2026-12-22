@@ -13,6 +13,14 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 22 Dec 2026, 20:06 UTC: ChatGPT PR #23 as row 48; crm.security and llm-dev ready to recycle
+
+- #23 (design/task-file-change e78f324, unsigned, vault app): a failed task folder listing read as zero tasks and left Ask able to propose; reproduced by crm.dev on row 47, so a real bug in landed code. Row 48, narrowed (task folders, their parents or the root: "unavailable", drafts pause; elsewhere: skipped and named in Checks), Tool 8c82c28; CONDITIONS VT5-1 (6feccf5) met, PASS a3ff091.
+- Batches: rows 44, 45 with Dinis in infra (green); next, closed: rows 46, 47, T4, 48 (all PASS).
+- #21 (df0d4df) and #22 (538bd3a) moved after T4: later commits wait for T5 by llm-dev gen 14 once those PRs settle. T4 took 5.84 USD; llm-dev 20.96 USD, 384,585 tokens at 07:33; hand-over 9830df3, holding with key.
+- crm.security gen 6 past 600k (614,886 tokens, 72.64 USD), hand-over 86b72a4 then c1ff49b, holding with key; start gen 7 at the next review.
+- crm.dev gen 4 30.85 USD, 431,533 tokens (19:44). Bridge 82.95 USD, 526k (19:23).
+
 ## 22 Dec 2026, 07:33 UTC: ChatGPT PRs #21 and #22 as T4
 
 - #21 (design/ask-greeting-focus 1bd67dc) and #22 (design/ask-session-replay 8449541), both crm/llm/panel.mjs, unsigned. crm.workflow reviewed (7941278804; 7941279227, 7941285867: Next step throws on a 0-step log) and asked them to leave site/app out. llm-dev gen 13 T4 (Tool b9debe8 on row 47, Site__Agent__LLM 1b274ed): both folded in, 0-step guard with a test; PASS 0f4c210. llm-dev 15.12 USD before T4.
