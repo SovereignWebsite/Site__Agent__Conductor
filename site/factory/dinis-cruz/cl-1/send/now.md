@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:31Z
+- Dinis: we want to see whether people come back over months; a session on a device, and not who the person is; no internet addresses. #201 rewritten: a random number that the browser keeps. #179 no longer says "no tracking", because that would not be true; the same words changed in #88, #103, #115, #159, #174, #180 and #200 (Issues__Send 1b9861a). To check before it goes live: whether the law wants us to ask first. He also wants independent reviews of our privacy.
+
 ## 2026-12-22 16:30Z
 - cl-1.maestro (16:29Z): the set-up of cl-1, cl-2 and cl-8 gives sessions the SG/Send access; cl-3 not confirmed; others not known. So no copies are handed out; #185 corrected (Issues__Send b89599f). Condition S3 still binds cl-1.send.dev: no upload or call with access on Send without Dinis's yes for each use.
 

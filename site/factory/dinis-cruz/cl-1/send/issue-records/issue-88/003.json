@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 88,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/88",
+ "change": "Devices that come back, over months",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:856829caebb79f086e6d766b56e941130a28c288a8158de6bb2d71fd45243c45",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:31:07Z",
+ "recorded_at": "2026-12-22T16:31:53Z",
+ "related_commit": "1b9861a",
+ "previous_record": "sha256:27bb2afbd2e948d9062a531a4cd3deea649ccee0f2f3cb951e34a21d9c8a2920"
+}
