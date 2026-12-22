@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "about": "The seven numbers for Send. index.html is built from this file by build.py. Add one entry a week to a number's weeks: {\"week\": \"2027-01-04\", \"value\": 12}, where week is the Monday. Leave a week out if it was not counted. Write 0 only when we counted and found none. A goal is null until Dinis sets it, then {\"value\": 50, \"if_missed\": \"what we do\"}.",
+ "checked_at": "2026-12-22",
+ "path": [
+  {"step": "Visits", "numbers": ["visits"]},
+  {"step": "Things sent", "numbers": ["secrets", "files"]},
+  {"step": "Opened by the other person", "numbers": ["shares"]},
+  {"step": "Came back", "numbers": ["repeated"]},
+  {"step": "Paid", "numbers": [], "issue": 88}
+ ],
+ "numbers": [
+  {
+   "id": "visits",
+   "name": "Visits",
+   "meaning": "A page of Send was opened.",
+   "how": "The page sends us a sealed note.",
+   "today": "Nothing counts it.",
+   "issue": 206,
+   "goal": null,
+   "weeks": []
+  },
+  {
+   "id": "repeated",
+   "name": "Repeated visits",
+   "meaning": "The same device came back, over months.",
+   "how": "The browser keeps a random number, which the person can delete or switch off.",
+   "today": "Nothing counts it.",
+   "issue": 201,
+   "goal": null,
+   "weeks": []
+  },
+  {
+   "id": "secrets",
+   "name": "Secrets sent",
+   "meaning": "A picture, link or code was made and taken away.",
+   "how": "A sealed note says which kind it was, and never what is in it.",
+   "today": "Nothing counts it.",
+   "issue": 206,
+   "goal": null,
+   "weeks": []
+  },
+  {
+   "id": "files",
+   "name": "Files sent",
+   "meaning": "A file was sent to its end.",
+   "how": "The Send service sees the files it stores. For files in a person's own Drive, the page sends a sealed note.",
+   "today": "The service sees its own files. Nothing counts the others, and no total reaches this page.",
+   "issue": 206,
+   "goal": null,
+   "weeks": []
+  },
+  {
+   "id": "shares",
+   "name": "Shares",
+   "meaning": "Something sent was opened by the person who got it.",
+   "how": "Our page sends a sealed note when it opens it. The note is never linked to the sender.",
+   "today": "Nothing counts it.",
+   "issue": 206,
+   "goal": null,
+   "weeks": []
+  },
+  {
+   "id": "referrals",
+   "name": "Referrals",
+   "meaning": "Another site or a post brought a visit.",
+   "how": "The browser tells us the site. A tag in our own links tells us the post.",
+   "today": "Nothing counts it.",
+   "issue": 202,
+   "goal": null,
+   "weeks": []
+  },
+  {
+   "id": "mentions",
+   "name": "Mentions",
+   "meaning": "Somebody wrote about Send in public.",
+   "how": "An agent looks in public places once a week, and notes the link and not the person's name.",
+   "today": "Nobody looks yet.",
+   "issue": 203,
+   "goal": null,
+   "weeks": []
+  }
+ ]
+}
