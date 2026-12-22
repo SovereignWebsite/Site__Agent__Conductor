@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 12,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/12",
+ "change": "Rewritten; which build has the large uploads is answered",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:bd02718caee485963db978bcb532eb6b3f49423e53da735b37aad70ab11f3d02",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:56:25Z",
+ "recorded_at": "2026-12-22T14:56:49Z",
+ "related_commit": "88e175e",
+ "previous_record": "sha256:3f50d814eb35b06df1b1da054583de97a0178f7c77e3a85e7898a16e5694a306"
+}

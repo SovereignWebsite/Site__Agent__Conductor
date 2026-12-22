@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 15,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/15",
+ "change": "Dinis confirmed both lanes; rewritten so it explains itself",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:c52c70a6c76bd1a981473f646c4313def5401642214285d33db01d488954d704",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:56:26Z",
+ "recorded_at": "2026-12-22T14:56:49Z",
+ "related_commit": "88e175e",
+ "previous_record": null
+}
