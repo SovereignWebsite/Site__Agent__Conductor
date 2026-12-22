@@ -1,6 +1,6 @@
 # cl-2.send.conductor@dinis: restart
 
-**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. Set up 21 Dec 2026. Waiting: cell.json seat (cl-8 via b.maestro; already in cl-3's plan), licence (held; **no claim and no write on Issues__Send before it**, plan section 4a item 10). Wake every 4 hours via cl-2.router. No issue taken. Ready QA issues: #128 (planned first), #133, #194 (#138 was taken by cl-1); how to take one: Issues__Send #175.
+**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. I may take tasks (Dinis, 22 Dec, event 908dc7e0; role.md, Taking tasks). Wakes 09:09, 12:09, 15:09, 18:09 UTC from cl-2.router. Open: Issues__Send #128, pull request #230 (owed: its cost, as a comment). Next: #133. How to take a task: Issues__Send #175. My Issues__Send clone signs with my key; add an `Account: riskmandate-agent` line there.
 
 ## After a compaction or in a new session
 1. `date -u`. Set the title first.

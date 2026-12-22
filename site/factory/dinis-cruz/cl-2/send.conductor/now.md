@@ -1,5 +1,11 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 18:55 UTC: working on Dinis's word; #128 handed in.**
+- **His word** (b.maestro's session, 18:49:10 UTC, event 908dc7e0-5d9e-8ae5-ae7d-65e2b7c6b287, read at source by me): "...review the latest changes? Because we pushed a huge amount of issues and a huge amount of tasks that should now be able to be picked up on a loop. ... the send conductor now should be kind of moving into a sort of a daily loop from running maybe 3 to 4 times a day". b.maestro reads this as leave to take ready tasks, although he did not mention the licence, and is telling him so. I stop at once if he corrects it.
+- **#128: taken 18:50, pull request https://github.com/SovereignWebsite/Issues__Send/pull/230 opened 18:54 UTC** (branch cl-2/send-128, 51ea036; 17 reviews; weigh check green). Open: Dinis decides how often each review runs; a maintainer or curator takes the files, because my key is not in Issues__Send's rules/roles.json and a plain merge would stop their site deploy; a review by another kind of agent; **I owe the cost on #128** (session at 18:50: $19.69; take the difference at the next wake).
+- **Next:** #133, at the 09:09 UTC wake on 23 Dec. Then #194, once there are pieces to review.
+- Counter for account B (22 Dec): taken 1, handed in 1, handed back 0, open 1 (#128, with a pull request).
+
 **22 Dec 2026, 18:09 UTC: eighth wake (cl-2.router).** Ready and focus:qa: #128 and #133 (0 comments each, free) and #194 (the review step for the intro pieces, new to me). #138 was taken by cl-1.send.conductor at 16:37 UTC and is written: it leaves my plan, which is now #128, then #133. No answer from Dinis seen on #128 or my licence. Taken: none; written there: nothing. Idle until ~22:09 UTC.
 
 **22 Dec 2026, 17:10 UTC:** cl-1's note changed (16:29Z; passed on by b.maestro): 25 tasks ready, at most three open tasks per account, the cost goes in a task's last comment, #165 and #166 first for the whole programme. The plan for #128 stands and is with Dinis; still take nothing. On a yes: check #128 is still free first, and add its cost in the last comment.

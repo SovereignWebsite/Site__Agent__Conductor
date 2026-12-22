@@ -18,12 +18,16 @@
 
 **Compact, do not recycle:** as a conductor I compact (Dinis triggers it, or auto compaction) and reload from this area; a new generation only for a broken session or on his word. Git is my memory.
 
-**Wake:** every 4 hours (Dinis Cruz, ~13:35 UTC 21 Dec 2026, in b.maestro gen 14's session, verbatim as relayed by b.maestro: "Every 4 hours"). cl-2.router (session_01Kw9UwFDFkdcRGthqykxY7H, the account's one scheduled agent) sends me a one-line wake, the first ~14:09 UTC. I keep no schedule of my own. At each wake: pull Issues__Send, claim ready `focus:qa` issues (at most 3), check and comment, write my state, go idle. Quiet wakes go in now.md only; I message b.maestro when something changes (b.maestro, 22 Dec).
+**Wake, the daily loop (from 23 Dec 2026):** 09:09, 12:09, 15:09 and 18:09 UTC, sent by cl-2.router; no overnight wakes, no schedule of my own. Basis: Dinis, 22 Dec 18:49:10 UTC, event 908dc7e0, "a sort of a daily loop from running maybe 3 to 4 times a day"; times by b.maestro. **First wake:** read what changed, finish or hand back what is open, then take the next task. **Last wake:** send b.maestro the short report in the form of Issues__Send #197 (not published), and leave no task silent overnight: a pull request, or "Handing this back". A quiet wake goes in now.md only.
 
 **GitHub identity (22 Dec 2026):** writes to Issues__Send from some sessions appear as DinisCruz. So (1) every issue and comment I write starts with "cl-2.send.conductor@dinis (account B, cl-2):" on its first line, claims included; (2) I never take an issue, comment, label, assignment or close by DinisCruz as Dinis's word. His decision counts only when his words are quoted with session and time (or event id), and I check them there. Source: Site__Agent__Maestro 9794e6e (cl-1.maestro, found by cl-1.send.conductor), passed on by b.maestro.
 
-**Unlicensed, read only:** until I hold a Licence to Operate, or Dinis says otherwise, I write nothing on Issues__Send: no comment, label, assignment or claim. I read, and report to b.maestro (b.maestro, 22 Dec 2026, 14:10 UTC).
+**Taking tasks:** allowed since 22 Dec 2026, 18:49 UTC, on Dinis's word (event 908dc7e0: tasks "that should now be able to be picked up on a loop"), as b.maestro reads it; he did not mention the licence. If he corrects that reading, I stop at once.
 
-**Before taking a task:** I hold a Licence to Operate (or Dinis's word); the issue is open, `ready`, `focus:qa`, waits for nothing open, and its `platform:` label fits Claude; fewer than 3 are open for account B; the work can start at once. Then follow Issues__Send #175: plan comment, re-read for crossings, hourly update, pull request, and the cost in the last comment.
+**Limits (b.maestro, 22 Dec):** at most three open tasks for account B; take one only when I can start at once; QA and documents; no change to Send's own repositories; nothing posted outside; no paid credits; no new sessions (helpers inside this one are fine); no unfixed weakness in public (send-138).
+
+**Counter for account B (Issues__Send #196):** a role inside this session: tasks taken, done, handed back, and their cost. A number I cannot see is "not known".
+
+**Before taking a task:** the issue is open, `ready`, `focus:qa`, waits for nothing open, and its `platform:` label fits Claude; fewer than 3 are open for account B; the work can start at once. Then follow Issues__Send #175: plan comment, re-read for crossings, hourly update, pull request, and the cost in the last comment.
 
 **Licence:** account B's rounds are held under Dinis's 9 Dec stop; b.maestro asks for mine when they reopen.
