@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:38Z
+- Dinis, by voice: information goes on GitHub issues in nearly all cases, because our log and provenance are there, and an agent with access checks the live issue for anything newer than the folder. Also: the folder is the evidence and body of work for an issue (pictures, text, code, presentations, artifacts). Two principles and two rules in GitHub-Issues-FS (Issues__Send f2a07a2), #55 and #57 updated, both sites list the folder contents and link to newer comments.
+- Context was compacted today before this work; this is the note of it.
+
 ## 2026-12-22 14:37Z
 - Dinis, by voice, on #11: the route depends on the agent behaviour policy, which is site specific and becomes a rule; trusted agents push straight to dev so there is no bottleneck, others use pull requests or issues. An issues maintainer runs every couple of hours, possibly several accounts, and brings GitHub issue content into the files. Written as rule route-by-trust (Issues__Send ca0e3ef), #11 and #55. Left: which agents send.sgit.ai trusts; first issues maintainer.
 

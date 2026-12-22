@@ -28,6 +28,11 @@
     "source": "images/check-and-deploy.svg",
     "alt": "The check stops at step two of five; the deploy runs no checks"
    }
-  ]
+  ],
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-22T14:37Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Site__Agent__Conductor/issues/1/comments"
+  }
  }
 }

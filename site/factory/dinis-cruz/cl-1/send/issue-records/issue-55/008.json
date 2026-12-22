@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 55,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+ "change": "GitHub keeps the log; look for anything newer; the folder is the body of work",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:c225ff2034ad593396624a97ee14c061529e6fbabb9e689e182058812576056a",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:38:55Z",
+ "recorded_at": "2026-12-22T14:38:56Z",
+ "related_commit": "f2a07a2",
+ "previous_record": "sha256:6123a4e3f2745b827412ed07708cf1a262c0bd9085d60a7f5a25ffef642d7202"
+}

@@ -24,6 +24,11 @@
   "wakes_without_work": 6,
   "related": [
    "https://github.com/SovereignWebsite/Issues__Send/issues/11"
-  ]
+  ],
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-22T14:37Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Site__Agent__Conductor/issues/2/comments"
+  }
  }
 }
