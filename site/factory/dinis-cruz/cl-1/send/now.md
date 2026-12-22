@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 17:59Z
+- #166 closed: the strip is read 20,000 of 20,000 times, light and dark (Issues__Send 08f8368); it goes into the page of #209 (helper running, work/209). Waiting for Dinis: Send API v0.1.2 to dev. #138 waits for infra.
+
 ## 2026-12-22 17:53Z
 - **A secret travels as a picture: works** (#209 with #178), public to try at sovereignwebsite.github.io/Issues__Send/issues/send-209/work/secret/ (Issues__Send 4da3e3a). 43 of 43 tests; tried live from a picture to an opened secret. Not a real phone yet.
 - **Changed my mind on the Send API:** v0.1.2 (a5cbd82, branch send-68-secrets) can go out now, because the pictures live in the site and not in the API, and the site may only use a published release. Asked Dinis for the go-ahead.

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 166,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/166",
+ "change": "The strip is reliable",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:749539cb1559393afc99bd45b36a549b028bf07c45cf5f45fb7a9d99d98a7ca0",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T17:59:17Z",
+ "recorded_at": "2026-12-22T17:59:30Z",
+ "related_commit": "08f8368",
+ "previous_record": "sha256:9c99947c3f3eb8aff5c39deaf31ba9cb7326b978e995cf795b00514fc65cc85b"
+}
