@@ -175,6 +175,22 @@
  ],
  "review": [
   {
+   "title": "Bring in another account: the prompt",
+   "text": "Paste it into a new session on that account. It works for Claude, ChatGPT and others, and it asks for a loop of two hours.",
+   "links": [
+    [
+     "The prompt",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
+    ],
+    [
+     "How a task is taken",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-175/"
+    ]
+   ],
+   "issue": 175,
+   "ask": "Which accounts did you start? Then I look out for them."
+  },
+  {
    "title": "Register Send with Google: ten minutes, at a computer",
    "text": "The code for sending through your own Google Drive is being built tonight. It cannot run for real before Google knows our site. Seven steps, and two values at the end that are not secret.",
    "links": [

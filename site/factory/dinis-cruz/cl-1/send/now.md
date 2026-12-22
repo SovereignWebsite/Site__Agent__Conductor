@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-22 23:35Z
+- Dinis, by voice and typed: a design review by every account (#239, new label `every-account`, also on 211 to 214 and 234); **keys and contacts as a main section** (#240 to #245: contacts, contacts in Google, a contact page, test agents whose private keys are published on purpose, the round trip with an AI). Contacts, contact page and test agents start when the keys (#238) are built.
+- He adds three or four Claude accounts tonight with issues/send-175/join-prompt.md, each on a loop of two hours. Look for them on the issues at each wake.
+- v0.1.8 is live (f19cae2): two pages, by cl-1.send.website. v0.1.9 waits for him: the privacy text, who runs dev.send.sgraph.ai, how long notes are kept.
+
 ## 2026-12-22 23:32Z
 - **Compacted** at about 23:25Z (778k tokens before). Went on with the open work.
 - **Dinis's priority tonight** (typed here, about 23:28Z): sending a file with Google on /send/, and files and secrets with public keys and a passphrase. Taken: #182 with #73, #75, #76, #78, and the new #238. Two helpers build, in work/gdrive and work/lock; I review, commit and test. **Waits for Dinis: #72**, the registration with Google. Nothing goes live without his yes.
