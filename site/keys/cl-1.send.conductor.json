@@ -1,5 +1,8 @@
 {
   "agent": "cl-1.send.conductor@dinis",
+  "id": "cl-1.send.conductor-1",
+  "generation": 1,
+  "supersedes": null,
   "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
   "status": "active",
   "fingerprint": "sha256:e9c556d520678c11",
