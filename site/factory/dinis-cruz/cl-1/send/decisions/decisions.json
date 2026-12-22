@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 15:19 UTC",
+ "checked_at": "2026-12-22 15:24 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -80,7 +80,6 @@
    "title": "Questions I am going through with you",
    "context": [
     "Issue 83: what each action on Send costs. Only you set prices.",
-    "Issue 16: may vaults with customers' data stay private? You have said that every vault should be public.",
     "Issue 17: five questions on sealed access keys.",
     "Issue 13: it proposes that GitHub holds the issues. You have since decided that our folders do. I recommend closing it."
    ],
@@ -89,7 +88,6 @@
    "say": null,
    "issues": [
     13,
-    16,
     17,
     83
    ]
@@ -97,12 +95,23 @@
  ],
  "maybe": [
   {
+   "agent": "ChatGPT designer",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-109/start-prompt.md",
+   "text": "Not a session yet. This link opens the prompt: paste it into a new ChatGPT conversation to start the design pass (issue 109)."
+  },
+  {
    "agent": "cl-3.maestro",
    "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
    "text": "On account C. It has your answer on the two lanes (issue 15) through our maestro. It may still ask to hear it from you. Nothing to do unless it asks."
   }
  ],
  "done": [
+  {
+   "when": "2026-12-22 15:24 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "issue 16: only vaults with nothing but public data may be public."
+  },
   {
    "when": "2026-12-22 15:19 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

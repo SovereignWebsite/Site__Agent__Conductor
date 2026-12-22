@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 89,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/89",
+ "change": "Design work for ChatGPT, white label, or the answer on public vaults",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:4fe0f2ce99d0e512814f44413424207df7140fbc3000a3be75af721991adf02f",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:23:36Z",
+ "recorded_at": "2026-12-22T15:24:17Z",
+ "related_commit": "1415fad",
+ "previous_record": "sha256:65d38b249a925572174fa397a0680cb3da2f90c34d5ee2762eb71df0870a9759"
+}

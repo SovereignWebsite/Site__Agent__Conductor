@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:24Z
+- From Dinis, by voice: labels say which kind of account takes a task (the platform: labels now mean that); ChatGPT does the first design pass; three to five different designs, each with themes, and users guide the choice. Filed under #4 as #109 to #115, with a prompt to paste in the folder of #109; #109 and #110 are ready.
+- #16 answered: a vault may only be public if it holds only public data, such as demos and large media.
+- Everything is public on purpose, and the repository is the example for selling customised versions: #116, and a note on #89. Issues__Send 1415fad.
+
 ## 2026-12-22 15:19Z
 - Dinis: "Yes. Mark them as ready." Label ready on #63, #71, #81, #90, #91 and #100, each with how to take it (Issues__Send 80757b5). cl-1.maestro asked to tell the other accounts.
 

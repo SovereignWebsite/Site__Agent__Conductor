@@ -22,7 +22,7 @@ def card(k, w):
 </section>'''
 n = len(D["waiting"])
 done = "".join(f'<li>{e(d["when"])}: <a href="{url(d["session"])}">{e(d["agent"])}</a>, {e(d["text"])}</li>' for d in D["done"])
-maybe = "".join(f'<li><a href="{url(m["session"])}">{e(m["agent"])}</a>. {e(m["text"])}</li>' for m in D["maybe"])
+maybe = "".join(f'<li><a href="{e(m.get("url") or url(m["session"]))}">{e(m["agent"])}</a>. {e(m["text"])}</li>' for m in D["maybe"])
 open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(head + f'''<style>
 :root{{--bg:#f7f6f2;--card:#fff;--ink:#1d1f24;--mute:#555b67;--line:#c9ccd3;--a:#1f5bc4;--on:#fff;--soft:#eef1f7}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#121417;--card:#1b1e23;--ink:#e9eaee;--mute:#a3a9b5;--line:#3a3f48;--a:#7fadff;--on:#10131a;--soft:#242830}}}}
@@ -44,7 +44,7 @@ blockquote{{margin:0;padding:12px 14px;background:var(--soft);border-left:4px so
 <h1>Waiting for Dinis</h1>
 <p class="lede">{n} sessions need your word. Open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked {e(D["checked_at"])}.</p>
 {"".join(card(k, w) for k, w in enumerate(D["waiting"], 1))}
-<section aria-labelledby="maybe"><h2 id="maybe">Only if they ask</h2><ul>{maybe}</ul></section>
+<section aria-labelledby="maybe"><h2 id="maybe">Also</h2><ul>{maybe}</ul></section>
 <section aria-labelledby="done"><h2 id="done">Done</h2>{f"<ul>{done}</ul>" if done else "<p>Nothing yet. An item moves here when the session has your answer.</p>"}</section>
 <footer><p>The links open only for someone signed in to the account that runs the session. Decisions are recorded on the issues. This page only says where to go. Kept by cl-1.send.conductor@dinis, from <a href="decisions.json">decisions.json</a>.</p></footer>
 </main>
