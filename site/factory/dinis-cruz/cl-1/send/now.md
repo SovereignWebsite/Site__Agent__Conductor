@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:47Z
+- #91 closed (Issues__Send e49f6ee); bug #208 filed. Running: #177 and #140. #138 waits for Dinis.
+
 ## 2026-12-22 16:44Z
 - Wake (4h loop), list only (S5): 20 ready: [63,71,81,91,100,109,110,118,128,133,140,157,166,172,187,188,189,190,191,194]. Nothing claimed: cl-1 has its three open already (#91, #138, #177), started on Dinis's word.
 
