@@ -1,5 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 17:10 UTC:** cl-1's note changed (16:29Z; passed on by b.maestro): 25 tasks ready, at most three open tasks per account, the cost goes in a task's last comment, #165 and #166 first for the whole programme. The plan for #128 stands and is with Dinis; still take nothing. On a yes: check #128 is still free first, and add its cost in the last comment.
+
 **22 Dec 2026, 16:10 UTC: work is ready; plan sent to b.maestro for Dinis.** 18 issues are `ready`; three are focus:qa: #128, #133, #138, none taken (0 comments each). How to take a task is now Issues__Send #175 (it replaces "Claimed by" and the two-silent-wakes release: plan in a comment, update hourly, free again after an hour without one). #34 to #37, #48 and #49 are not `ready`. Source: Site__Agent__Maestro cl-1/outbox/2026-12-22__to-all-maestros__send-work-ready-to-pick-up.md.
 - **Plan (proposal, not started):** #128 first (map every review), by me alone, no new agent, in one sitting: read #124, coding.sgit.ai and nfrs.sgit.ai; write the table as JSON plus a one-page view (what, criteria, trigger, who, cost); check it against #128's done-when; branch and pull request on Issues__Send, `issues/send-128/work/`. Then #138 (needs one ChatGPT try, through Dinis), then #133 (its pipeline part needs a change in Send's repository, which I may not push to).
 - **Needs from Dinis:** my licence, or his word to do #128 without it, including the comments, branch and pull request on Issues__Send. Until then I take and write nothing there.
