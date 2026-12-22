@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 18:54Z
+- **Outreach strategy** with Dinis (#195, issues/send-195/work/strategy.md, e35b0bd). He decided: a mix of groups, tested side by side, and a page on the site for each, with partners and white label (#229). Proposed: one Ambassador for Send for all accounts (the role from the main repository). **Not started: waits for his yes.** Account C's brief of 19 Dec also has outreach: tell cl-3.maestro when it is decided.
+- The review helper (#221) has the groups and white label in its brief now.
+
 ## 2026-12-22 18:46Z
 - **Go to market** (Dinis, 18:29:48Z, event 540105c6: users are the key number now). Filed #220 with #221 to #226: product website, pictures, search, first twenty users, where we publish. #221 taken, one helper running (work/product).
 - **Counting and the daily reading** go to cl-1.send.dev on his word: #206, then #227, then #228 (his feedback from a page, with an append lane). Brief sent; it works with cl-1.observability. cl-1.send.pm asked to link his page from the Send admin page.

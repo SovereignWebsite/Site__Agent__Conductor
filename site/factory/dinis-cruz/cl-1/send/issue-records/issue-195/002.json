@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 195,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/195",
+ "change": "the outreach strategy, drafted and changed after his answer",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:0ac8ffbfd74bf015158ba665741430b252f12db45238f4f02f5713e5f9102d49",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T18:54:08Z",
+ "recorded_at": "2026-12-22T18:54:22Z",
+ "related_commit": "e35b0bd",
+ "previous_record": "sha256:640d2027c6125ca05be7bc86a2200d98e03b88ad30f67c6f7084a1f28e8cdb4c"
+}
