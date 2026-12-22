@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 23:55 UTC: overnight loop started; #239 and #133 handed in.**
+- **Dinis's word** (b.maestro's session, 23:44:30 UTC, event 471d4fdf-dc00-817c-9faa-43c1176d7d2a, read at source by me): "Actually, can you start that send conductor 2 hours overnight? And read https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md". Read in full. It replaces the four-a-day plan.
+- **#239,** design review of send.sgit.ai v0.1.8: pull request https://github.com/SovereignWebsite/Issues__Send/pull/249.
+- **#133,** what good means, and good.py: pull request https://github.com/SovereignWebsite/Issues__Send/pull/250. Not done by us: putting it in the pipeline of Send's own repository (needs a development account).
+- Both wait for review, so they do not count towards the three. Worked on now: none.
+- **At the 01:09 wake:** 1. read the answers to #249, #250 and #128, and make asked changes first; 2. post the cost of #239 and #133 together (the session showed $22.18 before the 20:10 turn, and #128's follow-up is in between: say so); 3. take **#213** with Ravi, then Helga and Selma, by helpers inside this session. Before the first run: the public-read vault (plan of 20:10 UTC, below). Hand in one page as issues/send-213/work/cl-2.md. Then #211, #212, #214, #234.
+- Counter, night of 22 to 23 Dec: taken 2, handed in 2, handed back 0.
+
 **22 Dec 2026, 20:11 UTC: #128 is in; tomorrow's plan.**
 - #128: the maintainer took the three files in as 7c93130 on Issues__Send dev, and closed pull request #230 (19:17 UTC). Cost posted: about $2.49. The issue stays open only for Dinis's answer on how often each review runs (label dinis:voice). It counts as one of our three until then.
 - **Our synthetic users** (b.maestro, on Dinis's words of 18:59 UTC, event a404033b, as cl-1.maestro read them; Site__Agent__Maestro 26136dd): Ravi, Helga and Selma from send-90's users.json, all of the type "checks everything". We stay with them. Nobody else had taken #213 at 20:11.

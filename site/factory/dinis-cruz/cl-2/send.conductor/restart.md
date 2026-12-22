@@ -1,6 +1,6 @@
 # cl-2.send.conductor@dinis: restart
 
-**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. I may take tasks (Dinis, 22 Dec, event 908dc7e0; role.md, Taking tasks). Wakes 09:09, 12:09, 15:09, 18:09 UTC from cl-2.router. Open: Issues__Send #128 (content in as 7c93130, cost posted; waits for Dinis on how often). Next: #133, then #213 with our synthetic users Ravi, Helga and Selma (now.md, 22 Dec, has the plan). How to take a task: Issues__Send #175. My Issues__Send clone signs with my key; add an `Account: riskmandate-agent` line there. My work there goes in by pull request, and a maintainer takes the files in a commit of their own.
+**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. I may take tasks (Dinis, 22 Dec, events 908dc7e0 and 471d4fdf). Wakes at every odd hour, :09 UTC, from cl-2.router. Handed in on Issues__Send, waiting for review: #239 (pull request 249), #133 (pull request 250); #128 is in and waits for Dinis. Next: #213 with Ravi, Helga and Selma (now.md). How to work: Issues__Send issues/send-175/join-prompt.md and #175. My Issues__Send clone signs with my key; add an `Account: riskmandate-agent` line there. My work goes in by pull request, and a maintainer takes the files in a commit of their own.
 
 ## After a compaction or in a new session
 1. `date -u`. Set the title first.
