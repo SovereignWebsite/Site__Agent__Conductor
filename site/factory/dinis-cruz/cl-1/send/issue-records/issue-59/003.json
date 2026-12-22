@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 59,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/59",
+ "change": "Dinis: trusted agents merge to main through a pull request; the push to main makes the tag and the release",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:ef17174d29e4590cc3c7cb817140cd61eb960a92a047033757d15679f82e0472",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:52:01Z",
+ "recorded_at": "2026-12-22T14:52:31Z",
+ "related_commit": "3d850da",
+ "previous_record": "sha256:372352a087dfd55fc677c0952ac1c693ab50b33531680249770fb3396731ae35"
+}

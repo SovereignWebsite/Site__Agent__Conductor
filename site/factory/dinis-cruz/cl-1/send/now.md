@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:52Z
+- Dinis on #59: for now the trusted agents merge to main, through a pull request; the push to main also makes the tag and the GitHub release. He says other repositories of ours already do this: asked the librarian to find it and cl-1.maestro for a reference. Bug filed as #61: every push to Issues__Send should raise the third number through CI; I close it when fixed.
+
 ## 2026-12-22 14:50Z
 - Dinis said yes: infra creates and looks after the workflow that publishes GitHub releases, only when we release. He also asked for a releases folder: made in Issues__Send (f86bca9), releases/send.sgit.ai/v0.2.0, status preparing, with a rule and a check. Asked cl-1.infra for the workflow.
 
