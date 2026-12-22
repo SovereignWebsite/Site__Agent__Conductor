@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:57Z
+- Earlier work found by cl-1.maestro and the librarian: SGit-AI__Website__Newsroom raises the major on main, tags and makes the GitHub release (tag v0.14.0 seen, release page not seen). Written up in Issues__Send library/versions-and-releases.md (38c8247). Drafted workflow for #61 in its folder, sent to cl-1.infra; it needs Dinis's yes there.
+- Put to Dinis and still open: #12, what parity means. Next: #14, #16, #17, #13.
+
 ## 2026-12-22 14:56Z
 - Dinis confirmed the lanes of cl-3.send.conductor and cl-3.send.pm (#15): "Yeah, confirm." cl-3.maestro's session cannot be reached from here, so cl-1.maestro was asked to relay it. #15 stays open until the licences are done and Dinis closes it.
 - #12: the live SG/Send (v0.32.4) has the uploads of up to 10 GB, read from its code and its capabilities address. What parity means was put to Dinis next.
