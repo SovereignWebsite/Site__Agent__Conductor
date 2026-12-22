@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 170,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/170",
+ "change": "A picture says how it opens; with and without a passphrase",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:62d73dda1ebccfc3d60bd4d98375dfb173a1f539cc1cc370a7b42148c25b820d",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:10:46Z",
+ "recorded_at": "2026-12-22T16:11:22Z",
+ "related_commit": "5724917",
+ "previous_record": "sha256:d29dc525667adbaa0512ce8e50a73a4509b1e2a7cb8a83d371cb349f9757d52e"
+}

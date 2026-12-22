@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:11Z
+- Dinis, by voice: a picture has a type, next to the controls ChatGPT's cards already have (8 public bytes, checksum and palette included), and two modes, with and without a passphrase. Filed as #177 (the label); #169 rewritten with both modes; #164 shows three ways to open (Issues__Send 5724917). My proposal, not decided: with a passphrase is the mode chosen at the start.
+- cl-1.maestro passed the note on how to take a task to every maestro (Site__Agent__Maestro cc72227).
+
 ## 2026-12-22 16:09Z
 - Dinis: "Yes." #165, #166 and #172 are ready (Issues__Send 36b9ea9).
 
