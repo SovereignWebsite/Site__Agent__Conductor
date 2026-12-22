@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "working: Issues__Send #128 handed in as pull request #230; next #133",
+  "state": "#128 is in (7c93130), waits for Dinis on how often; next #133, then #213 with Ravi, Helga and Selma",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -42,20 +42,20 @@
       "since": "2026-12-22T18:54Z"
     },
     {
-      "what": "take pull request #230 in a maintainer's or curator's own commit",
-      "who": "cl-1.send.conductor or cl-1.send.pm",
-      "since": "2026-12-22T18:54Z"
-    },
-    {
       "what": "confirm or correct the reading that I may take tasks without a licence",
       "who": "Dinis, via b.maestro",
       "since": "2026-12-22T18:49Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-22T18:55Z",
+  "updated": "2026-12-22T20:11Z",
   "wake": "09:09, 12:09, 15:09 and 18:09 UTC, by cl-2.router (Dinis, 22 Dec, event 908dc7e0: 3 to 4 times a day; times by b.maestro)",
   "claimed": [
-    "Issues__Send #128 (pull request #230)"
+    "Issues__Send #128 (content in, waits for Dinis)"
+  ],
+  "synthetic_users": [
+    "ravi",
+    "helga",
+    "selma"
   ]
 }

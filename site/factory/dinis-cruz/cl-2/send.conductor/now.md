@@ -1,5 +1,12 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 20:11 UTC: #128 is in; tomorrow's plan.**
+- #128: the maintainer took the three files in as 7c93130 on Issues__Send dev, and closed pull request #230 (19:17 UTC). Cost posted: about $2.49. The issue stays open only for Dinis's answer on how often each review runs (label dinis:voice). It counts as one of our three until then.
+- **Our synthetic users** (b.maestro, on Dinis's words of 18:59 UTC, event a404033b, as cl-1.maestro read them; Site__Agent__Maestro 26136dd): Ravi, Helga and Selma from send-90's users.json, all of the type "checks everything". We stay with them. Nobody else had taken #213 at 20:11.
+- **23 Dec, 09:09 UTC:** 1. read what changed; 2. take #133 (the list of checks). **12:09:** 3. take #213 with Ravi first, then Helga and Selma, by helpers inside this session who do not see the good answers. Method: send-210; questions: send-233/work/questions.md.
+- **Before the first run:** one public-read vault for account B (SG/Send standing yes, 16 Dec): read key in send-232's folder by pull request, write key sealed to b.maestro and me, tell b.vault.keeper. Made-up secrets, invented people, no key or token in a screenshot. Anything like a weakness: b.maestro only, nothing public (send-138).
+- Counter, 22 Dec: taken 1, done 0 (#128 is in, and waits for Dinis), handed back 0, cost about $2.49.
+
 **22 Dec 2026, 18:55 UTC: working on Dinis's word; #128 handed in.**
 - **His word** (b.maestro's session, 18:49:10 UTC, event 908dc7e0-5d9e-8ae5-ae7d-65e2b7c6b287, read at source by me): "...review the latest changes? Because we pushed a huge amount of issues and a huge amount of tasks that should now be able to be picked up on a loop. ... the send conductor now should be kind of moving into a sort of a daily loop from running maybe 3 to 4 times a day". b.maestro reads this as leave to take ready tasks, although he did not mention the licence, and is telling him so. I stop at once if he corrects it.
 - **#128: taken 18:50, pull request https://github.com/SovereignWebsite/Issues__Send/pull/230 opened 18:54 UTC** (branch cl-2/send-128, 51ea036; 17 reviews; weigh check green). Open: Dinis decides how often each review runs; a maintainer or curator takes the files, because my key is not in Issues__Send's rules/roles.json and a plain merge would stop their site deploy; a review by another kind of agent; **I owe the cost on #128** (session at 18:50: $19.69; take the difference at the next wake).
