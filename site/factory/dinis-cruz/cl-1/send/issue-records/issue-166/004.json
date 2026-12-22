@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 166,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/166",
+ "change": "Closed or changed by the first helpers",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:33513dd0eee4f45b0695c96985892363f65e8ada4529fffe68ae39b1b7d4f424",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:39:27Z",
+ "recorded_at": "2026-12-22T16:43:27Z",
+ "related_commit": "543669f",
+ "previous_record": "sha256:eb093a8148752819ae7057f43d2e38f34f9570bc1d8ce361fda86791f773d24d"
+}
