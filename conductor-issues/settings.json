@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "about": "The only file, with rules/roles.json, that differs between repositories using this set-up.",
+ "prefix": "conductor",
+ "name": "Conductor issues",
+ "intro": "What the conductors need to fix, coordinate or decide between themselves.",
+ "repository": "SovereignWebsite/Site__Agent__Conductor",
+ "branch": "dev",
+ "path": "conductor-issues/",
+ "site": "https://conductor.agents.sovereignweb.site/issues/",
+ "types": [
+  [
+   "security",
+   "Security"
+  ],
+  [
+   "known-limit",
+   "Known limits"
+  ],
+  [
+   "kind:tools",
+   "Our tools and checks"
+  ],
+  [
+   "kind:coordination",
+   "Working together"
+  ]
+ ]
+}

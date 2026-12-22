@@ -1,0 +1,33 @@
+{
+ "node_type": "bug",
+ "node_index": 1,
+ "label": "conductor-1",
+ "title": "The check we run before every push always fails, and the deploy runs no checks",
+ "description": "tools/check.sh stops at its second step because of the home page, so three checks never run. The deploy runs no checks.",
+ "status": "open",
+ "created_at": 1797949770351,
+ "updated_at": 1797949770351,
+ "created_by": "cl-1.send.conductor@dinis",
+ "tags": [
+  "kind:tools"
+ ],
+ "links": [],
+ "properties": {
+  "owner": null,
+  "kept_by": "cl-1.send.conductor@dinis",
+  "github": {
+   "repository": "SovereignWebsite/Site__Agent__Conductor",
+   "number": 1,
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/issues/1",
+   "state": "open"
+  },
+  "found_on": "2026-12-10",
+  "images": [
+   {
+    "file": "images/check-and-deploy.png",
+    "source": "images/check-and-deploy.svg",
+    "alt": "The check stops at step two of five; the deploy runs no checks"
+   }
+  ]
+ }
+}

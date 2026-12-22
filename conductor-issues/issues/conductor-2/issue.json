@@ -1,0 +1,29 @@
+{
+ "node_type": "task",
+ "node_index": 2,
+ "label": "conductor-2",
+ "title": "Scheduled wakes find no work to claim",
+ "description": "The four-hourly wake of cl-1.send.conductor has found no issue marked ready in six wakes.",
+ "status": "open",
+ "created_at": 1797949770351,
+ "updated_at": 1797949770351,
+ "created_by": "cl-1.send.conductor@dinis",
+ "tags": [
+  "kind:coordination"
+ ],
+ "links": [],
+ "properties": {
+  "owner": null,
+  "kept_by": "cl-1.send.conductor@dinis",
+  "github": {
+   "repository": "SovereignWebsite/Site__Agent__Conductor",
+   "number": 2,
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/issues/2",
+   "state": "open"
+  },
+  "wakes_without_work": 6,
+  "related": [
+   "https://github.com/SovereignWebsite/Issues__Send/issues/11"
+  ]
+ }
+}

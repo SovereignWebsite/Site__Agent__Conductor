@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "nodes": [
+  {
+   "id": "conductor-1",
+   "title": "The check we run before every push always fails, and the deploy runs no checks",
+   "types": [
+    "kind:tools"
+   ]
+  },
+  {
+   "id": "conductor-2",
+   "title": "Scheduled wakes find no work to claim",
+   "types": [
+    "kind:coordination"
+   ]
+  }
+ ],
+ "edges": []
+}
