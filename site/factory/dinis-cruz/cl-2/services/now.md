@@ -5,6 +5,13 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-22 01:30Z (gen 4)
+
+- Editor-4 gen 4 archived (47.58 USD). Gen 5's key is in Studio 71b8eec, signed by gen 4's outgoing key (verified by me against the key it replaced).
+- rec-23, rec-27 and rec-30: the video agent reports Dinis's publish yes in its session at 01:27 UTC ("Yes publish them"). rec-23 is with b.social (provenance: delivery 61e6ee6).
+- rec-26 v1.0 is in vault 1xbx1xfl (daa395705a12). Dinis cleared it in editor-4 gen 5's session at ~00:09 UTC; it's with the video agent for its check.
+- F-0047 materials are live: https://sovereignweb-site.github.io/Site__Delivery__F-0047__Knee-Clinic-Sites/ (its conductor, 21 Dec 14:09 UTC).
+
 ## 2026-12-21 13:59Z (gen 4)
 
 - Editor-4 recycle at ~510k (a clean point before the rec-26 build). Started gen 5: https://claude.ai/code/session_01Kw9UwEJC8dXJAEiXFPvrvW; restart.md is at Studio 2f1dd84. Gen 4 signs its key and stays up only to relay Dinis's rec-23 publish yes.

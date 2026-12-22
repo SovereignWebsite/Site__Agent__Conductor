@@ -294,7 +294,9 @@
       "generation": 4,
       "session": "https://claude.ai/code/session_01Kw9UwFZj3wonwBXUufMZkf",
       "started_at": "2026-12-19T14:38:40Z",
-      "job": "rec-18 (health.sovereignweb.site)"
+      "job": "rec-18 (health.sovereignweb.site)",
+      "archived_at": "2026-12-22T01:29Z",
+      "cost_usd": 47.58
     },
     {
       "agent": "cl-2.services.video-editor-4@dinis",
