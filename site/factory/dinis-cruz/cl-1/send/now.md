@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 17:53Z
+- **A secret travels as a picture: works** (#209 with #178), public to try at sovereignwebsite.github.io/Issues__Send/issues/send-209/work/secret/ (Issues__Send 4da3e3a). 43 of 43 tests; tried live from a picture to an opened secret. Not a real phone yet.
+- **Changed my mind on the Send API:** v0.1.2 (a5cbd82, branch send-68-secrets) can go out now, because the pictures live in the site and not in the API, and the site may only use a published release. Asked Dinis for the go-ahead.
+- Running: #166 (the strip).
+
 ## 2026-12-22 17:23Z
 - **send.sgit.ai v0.1.5 is live** (9926be3): Dinis allowed that one push. #207 and #208 closed.
 - **Dinis tried the page (#68) and changed the direction:** the secret travels as an image, with a plain link to the page that opens it (later the home page of send.sgit.ai, which has to take our images by drop and paste); a QR code is one kind of image. #164, #178 changed, #209 new, #68 closed as a prototype. Send API v0.1.2 stays on its branch (a5cbd82) until pictures are in it: one release and not two.
