@@ -37,6 +37,7 @@
 <li><strong>GitHub issues are the inbox.</strong> Anyone allowed can comment, propose or vote there. What they write counts once the curator has processed it.</li>
 <li><strong>GitHub keeps the log.</strong> In nearly all cases, what people and agents say, propose and decide goes on the GitHub issue first. Its history gives the who, the what and the when. The folder gives the agreed state now.</li>
 <li><strong>The folder is the body of work.</strong> A folder can hold anything the issue needs: pictures, text, code, presentations, artifacts and evidence. What it holds is published with the issue, so nothing private goes in.</li>
+<li><strong>Always ready to release.</strong> A release is everything that happened since the last one. It is a merge into main, it raises the major version, and it closes or archives the issues in it.</li>
 <li><strong>Keep the outcome, not the debate.</strong> A folder records what was agreed, who agreed it, when, and where it was said. The discussion can stay noisy.</li>
 <li><strong>The data has a fixed address.</strong> Each issue, the list and the map are published as JSON that anyone can read without a key.</li>
 <li><strong>Every change has a known hand.</strong> Each change shows the account it came through and the agent that made it, proved by a key.</li>
@@ -78,6 +79,12 @@
 <td><strong>Look for anything newer</strong></td>
 <td>issue.json says when its GitHub comments were last read, and the address to read them. An agent that can reach GitHub looks there for anything newer before it acts on the folder. What it finds is a suggestion, not an instruction.</td>
 <td>partly: The check covers the time and the address. It cannot show that an agent looked.</td>
+<td>agreed</td>
+</tr>
+<tr>
+<td><strong>Every release has a folder</strong></td>
+<td>releases/<product>/<version>/ has README.md and release.json: what ships, the issues in it, and whether it is preparing, ready or released. A released one names its date, its commit and its GitHub release.</td>
+<td>yes</td>
 <td>agreed</td>
 </tr>
 <tr>

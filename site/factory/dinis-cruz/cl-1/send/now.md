@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:50Z
+- Dinis said yes: infra creates and looks after the workflow that publishes GitHub releases, only when we release. He also asked for a releases folder: made in Issues__Send (f86bca9), releases/send.sgit.ai/v0.2.0, status preparing, with a rule and a check. Asked cl-1.infra for the workflow.
+
 ## 2026-12-22 14:48Z
 - Dinis, by voice: file an issue for a release of send.sgit.ai (PR dev to main, major version up, closes the issues in it), and every push should raise the version in all our repositories. Filed #59 (v0.2.0) and #60. He assumed I can publish releases; I cannot, and #59 says so. Found: the PR to main would fail ci.yml's version check today.
 - Librarian finished: library/ in Issues__Send (b2b0152). Ontologist still working.
