@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 234,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/234",
+ "change": "filed: try the six pages",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:203f91aa935b13dc65dc43a45f82bfe00c4374a535cb85bc94cca1acb0e86e18",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T19:26:39Z",
+ "recorded_at": "2026-12-22T19:27:04Z",
+ "related_commit": "91c21de",
+ "previous_record": null
+}
