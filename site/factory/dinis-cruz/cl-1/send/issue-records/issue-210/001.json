@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 210,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/210",
+ "change": "Requests for synthetic users, and a designer",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:da944f5f0f6ed150121a642ed40eeecb62ac75fdc344b0bdf85498b252a1768e",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T18:14:34Z",
+ "recorded_at": "2026-12-22T18:15:48Z",
+ "related_commit": "acfbfca",
+ "previous_record": null
+}

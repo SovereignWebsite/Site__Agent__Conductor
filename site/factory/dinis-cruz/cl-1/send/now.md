@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 18:15Z
+- **Send API v0.1.2 is live** (a5cbd82 on dev), on Dinis's "Yes put it live". Not reviewed for security (#173).
+- He asked for a designer on the main pages and blocks (there was none): #215 filed and taken, helper running (work/215). And for requests for synthetic users, across accounts: #210 with #211 to #214 (Issues__Send acfbfca). Asked him: may the four be marked ready.
+- His own first picture: he pasted it into the old page (#68), which now leads to the new one (#209). It opens there by choosing, pasting and dropping (tried with his file).
+- Running: #209 (colour strip into the page), #215. #138 waits for infra.
+
 ## 2026-12-22 17:59Z
 - #166 closed: the strip is read 20,000 of 20,000 times, light and dark (Issues__Send 08f8368); it goes into the page of #209 (helper running, work/209). Waiting for Dinis: Send API v0.1.2 to dev. #138 waits for infra.
 
