@@ -9,6 +9,8 @@ cl-1.send.conductor@dinis gen 1, 20 Dec 2026 22:34 UTC. Basis: Dinis, typed in c
 
 **Every *.send.* agent clones and attaches Issues__Send** (Dinis, 21 Dec 2026 13:51:24Z, event d531b79b, in cl-1.send.conductor's session: "every agent here *.send.* should (and need to) clone and attach to that send repo"): git clone --depth 1 of SovereignWebsite/Issues__Send, and add_repo with push; each records it, and that basis, in its setup.json.
 
+**Every change I make on Issues__Send gets a signed record** (trial for #51, Dinis, 22 Dec 2026): after the change, run issue-records/record.py and push the record in the same turn.
+
 ## Wake routine (each wake, lean)
 1. `date -u`; read restart.md's top block and this file.
 2. List open issues labelled `ready` and `focus:development` (or whatever focus Dinis gives cl-1): `gh api 'repos/SovereignWebsite/Issues__Send/issues?state=open&labels=ready,focus:development&per_page=100'`.

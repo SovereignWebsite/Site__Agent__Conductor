@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:04Z
+- Dinis, by voice: yes to the signing trial on my own issue changes; "at the moment we don't have the checker. But we need to add that later." Scope of #51 is issues only; he wants an identity badge before it closes. Trial started: issue-records/ (record.py, four first records for #11, its comment, #50, #51). From now on every issue change I make gets a record. The deliberately unsigned test waits for the checker.
+
 ## 2026-12-22 14:02Z
 - Dinis, by voice: his direction for Issues__Send #51 is PKI: each change signed with the agent's own key (hash of who, the change, the commit), and a security or other agent keeping track. Written into #51 with a draft protocol and the open points. Not approved to build yet.
 
