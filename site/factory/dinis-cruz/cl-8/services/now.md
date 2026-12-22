@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-22 19:22Z: examples harvest 22 Dec
+- Examples gen 2, Site__Factory 281386c: level 1, 42 repositories, 582 commits (none withheld); level 2 subjects only (studio rec-26 v1.0 in vault, rec-23 closed, rec-27 and rec-30 approved by Dinis and building; account C licence reviews published); no new catalogue candidates; check.mjs ok (39 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-22 00:18Z: F-0045 take-down, remakes and Figaro pass
 - Critic gen 5, Site__Factory d63bd34: F-0045 delivery 4ae377d and ec804c3 pass, no fixes (Free-plan A Vinganca, Free-plan Rondo link and Sugar Plum Fairy down at Dinis's word; two Creator-plan remakes; new Figaro Overture page, IMSLP sources public domain). Vault abr1nvbi current files hold only the three Creator-plan picks; removed files stay in vault and repository history (README says so): for Dinis to know. Critic gen 5's cost still not readable from get_session.
 
