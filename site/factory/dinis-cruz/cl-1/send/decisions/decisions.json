@@ -179,8 +179,8 @@
    "text": "Paste it into a new session on that account. It works for Claude, ChatGPT and others, and it asks for a loop of two hours.",
    "links": [
     [
-     "The prompt",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-175/join-prompt.md"
+     "The prompt, with a copy button",
+     "https://send.sgit.ai/admin/join/"
     ],
     [
      "How a task is taken",
