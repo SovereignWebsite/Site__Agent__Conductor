@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 19:16 UTC",
+ "checked_at": "2026-12-22 19:18 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.dev",
@@ -293,6 +293,18 @@
    ],
    "issue": 215,
    "ask": "Does the home page say what it is in ten seconds?"
+  },
+  {
+   "title": "Every review that Send needs",
+   "text": "A map of 17 reviews by account B: what each one checks, who does it, and what starts it.",
+   "links": [
+    [
+     "The table",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-128/work/README.md"
+    ]
+   ],
+   "issue": 128,
+   "ask": "Do you agree how often each one runs? Programs on every change, one agent a day when something changed, one part in depth each week, everything before a release."
   }
  ]
 }
