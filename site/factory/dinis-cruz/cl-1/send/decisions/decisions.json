@@ -1,8 +1,29 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 18:15 UTC",
+ "checked_at": "2026-12-22 18:58 UTC",
  "waiting": [
+  {
+   "agent": "cl-1.send.dev",
+   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
+   "title": "Let the developer push to send.sgit.ai",
+   "context": [
+    "It has the counting of visits now (206), then the daily reading (227), then your feedback from the page (228).",
+    "You said yes to this on issue 11. The repository belongs to SGit-AI, so the agent has to attach it in its own session.",
+    "Anything it pushes to dev is public at once.",
+    "Its licence still waits on two reviews."
+   ],
+   "why": "Attaching a repository with push needs your yes in the session that does it.",
+   "unlocks": "Visits are counted, and somebody reads the numbers every day. Work on the site itself, such as large files (issue 18).",
+   "say": "Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Merge into main only through a pull request.",
+   "issues": [
+    11,
+    18,
+    206,
+    227,
+    228
+   ]
+  },
   {
    "agent": "cl-3.maestro",
    "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
@@ -52,23 +73,6 @@
    "issues": [
     12,
     55
-   ]
-  },
-  {
-   "agent": "cl-1.send.dev",
-   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-   "title": "Let the developer push to send.sgit.ai",
-   "context": [
-    "You said yes to this on issue 11. The repository belongs to SGit-AI, so the agent has to attach it in its own session.",
-    "Anything it pushes to dev is public at once.",
-    "Its licence still waits on two reviews."
-   ],
-   "why": "Attaching a repository with push needs your yes in the session that does it.",
-   "unlocks": "Work on the site itself, such as large files (issue 18).",
-   "say": "Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Merge into main only through a pull request.",
-   "issues": [
-    11,
-    18
    ]
   },
   {
@@ -177,6 +181,64 @@
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
    "text": "six tasks marked ready for other accounts: 63, 71, 81, 90, 91 and 100."
+  }
+ ],
+ "review": [
+  {
+   "title": "The main pages of Send, as a mock-up",
+   "text": "Open a picture, share a secret, send a file. On a phone and on a computer.",
+   "links": [
+    [
+     "Home page",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-215/work/pages/home.html"
+    ],
+    [
+     "Share a secret",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-215/work/pages/secret.html"
+    ],
+    [
+     "Privacy",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-215/work/pages/privacy.html"
+    ]
+   ],
+   "issue": 215,
+   "ask": "Does the home page say what it is in ten seconds?"
+  },
+  {
+   "title": "Secrets as a picture, ready for send.sgit.ai",
+   "text": "The trial you used before is still here. The version for the real site waits for your yes, in the session of cl-1.send.conductor.",
+   "links": [
+    [
+     "Try it",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-209/work/secret/"
+    ]
+   ],
+   "issue": 209,
+   "ask": "May it go live, as a trial with made-up secrets only?"
+  },
+  {
+   "title": "Six drawings from ChatGPT",
+   "text": "The sender picks one, and code draws it: 33 KB for all six, with the test. Tested, and not in yet.",
+   "links": [
+    [
+     "The pull request",
+     "https://github.com/SovereignWebsite/Issues__Send/pull/217"
+    ]
+   ],
+   "issue": 167,
+   "ask": "May they go in?"
+  },
+  {
+   "title": "Being worked on: Send as a product website",
+   "text": "How ten other services present themselves, the pages that we need, search, pictures, and a first mock-up of a product home page.",
+   "links": [
+    [
+     "The whole plan",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-220/"
+    ]
+   ],
+   "issue": 221,
+   "ask": "Nothing yet. It appears here when it is ready."
   }
  ]
 }

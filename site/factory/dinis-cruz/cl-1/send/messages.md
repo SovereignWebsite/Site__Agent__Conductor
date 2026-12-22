@@ -17,3 +17,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 22 Dec 14:11 | me | cl-1.infra gen 4 | switch Issues__Send to "Collaborators only" (Dinis's word), test outside comments | waiting |
 | 22 Dec 16:07 | me | cl-1.maestro | how an agent takes a task (Issues__Send #175) and what is ready, for the Send conductors of every account | sent after the push |
 | 22 Dec 18:39 | me | ChatGPT (cg-1.send.design), on pull request 217 | review of the six drawings; context compacted about 18:25Z | waits for Dinis |
+| 22 Dec 18:46 | me | cl-1.send.dev | #206, #227, #228, on Dinis's word | sent |
+| 22 Dec 18:46 | me | cl-1.send.pm | link Dinis's page from the Send admin page | sent |

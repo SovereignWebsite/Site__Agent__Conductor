@@ -21,6 +21,7 @@ def card(k, w):
 <p class="k">Background: {iss(w["issues"])}</p>
 </section>'''
 n = len(D["waiting"])
+look = "".join(f'<li><strong>{e(r["title"])}</strong><br>{e(r["text"])}<br>{" ".join(f'<a class="go" href="{e(u)}">{e(t)}</a>' for t, u in r["links"])}<br><strong>Question:</strong> {e(r["ask"])} <span class="k">Background: {iss([r["issue"]])}</span></li>' for r in D.get("review", []))
 done = "".join(f'<li>{e(d["when"])}: <a href="{url(d["session"])}">{e(d["agent"])}</a>, {e(d["text"])}</li>' for d in D["done"])
 maybe = "".join(f'<li><a href="{e(m.get("url") or url(m["session"]))}">{e(m["agent"])}</a>. {e(m["text"])}</li>' for m in D["maybe"])
 open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(head + f'''<style>
@@ -36,13 +37,15 @@ section{{background:var(--card);border:1px solid var(--line);border-radius:14px;
 ul{{padding-left:20px}}li{{margin:4px 0}}a{{color:var(--a)}}
 blockquote{{margin:0;padding:12px 14px;background:var(--soft);border-left:4px solid var(--a);border-radius:6px}}
 .go,button{{display:inline-block;min-height:44px;padding:10px 16px;border-radius:10px;font:inherit;font-weight:600}}
+.look{{list-style:none;padding:0}}.look li{{padding:12px 0;border-top:1px solid var(--line)}}.look li:first-child{{border:0}}.look .go{{margin:8px 6px 8px 0}}
 .go{{background:var(--a);color:var(--on);text-decoration:none}}button{{background:none;color:var(--ink);border:1px solid var(--mute);cursor:pointer}}
 </style>
 </head>
 <body>
 <main>
 <h1>Waiting for Dinis</h1>
-<p class="lede">{n} sessions need your word. Open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked {e(D["checked_at"])}.</p>
+<p class="lede">First, what there is to look at. Then {n} sessions that need your word: open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked {e(D["checked_at"])}.</p>
+<section aria-labelledby="look"><h2 id="look">To look at</h2><ul class="look">{look}</ul></section>
 {"".join(card(k, w) for k, w in enumerate(D["waiting"], 1))}
 <section aria-labelledby="maybe"><h2 id="maybe">Also</h2><ul>{maybe}</ul></section>
 <section aria-labelledby="done"><h2 id="done">Done</h2>{f"<ul>{done}</ul>" if done else "<p>Nothing yet. An item moves here when the session has your answer.</p>"}</section>

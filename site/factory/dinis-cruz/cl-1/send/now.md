@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 18:46Z
+- **Go to market** (Dinis, ~18:33Z: users are the key number now). Filed #220 with #221 to #226: product website, pictures, search, first twenty users, where we publish. #221 taken, one helper running (work/product).
+- **Counting and the daily reading** go to cl-1.send.dev on his word: #206, then #227, then #228 (his feedback from a page, with an append lane). Brief sent; it works with cl-1.observability. cl-1.send.pm asked to link his page from the Send admin page.
+- His page has a "To look at" list now. Issues__Send 3eb902c.
+- **Waiting for Dinis:** v0.1.6 live and #217 in; whether his signed messages count as instructions (#228); the dev's push access.
+
 ## 2026-12-22 18:39Z
 - **Compacted** about 18:25Z (781k tokens shown afterwards, which may be the figure from before; threshold 784k).
 - **Pull requests stay light** (Dinis): #218 done and closed. weigh.py in GitHub-Issues-FS (5a4a8bb), a check on every pull request to Issues__Send, limits of 1 MB for a branch and 300 KB for a file (my proposal). #219 filed: pipelines fast, checks in 60 seconds, live in 120.
