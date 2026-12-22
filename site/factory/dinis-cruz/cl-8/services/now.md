@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-22 00:18Z: F-0045 take-down, remakes and Figaro pass
+- Critic gen 5, Site__Factory d63bd34: F-0045 delivery 4ae377d and ec804c3 pass, no fixes (Free-plan A Vinganca, Free-plan Rondo link and Sugar Plum Fairy down at Dinis's word; two Creator-plan remakes; new Figaro Overture page, IMSLP sources public domain). Vault abr1nvbi current files hold only the three Creator-plan picks; removed files stay in vault and repository history (README says so): for Dinis to know. Critic gen 5's cost still not readable from get_session.
+
 ## 2026-12-22 00:07Z: F-0045 A Vinganca down and remade; cap read as 100
 - Acemusic: Dinis, 22 Dec ~00:04Z, typed in its session (reported verbatim by it, not read at source by me): "Take it down and remake it, also the last spfairy didn't work that well, since it just kept repeating, can up mark them with thumbs down? And remove them from the site"; then asked for the Marriage of Figaro Overture next. Done by acemusic: Free-plan A Vinganca off the page and out of the vault's current files; Free-plan Rondo link gone; Sugar Plum Fairy off the site; A Vinganca remade on the Creator plan (two takes, waiting for his verdict).
 - Budget: acemusic had asked him "take it down, or raise to 100 USD and remake"; he chose remake without repeating the figure. Recorded as a 100 USD cap on that reading (acemusic told him; he can correct). Acemusic 61.08 USD session (about 55 for F-0045). Stop-and-tell at 85. Critic gen 5 to look at the change and the Figaro page.
