@@ -68,6 +68,15 @@
       "basis": "Dinis in this session, 21 Dec: \"Start send.pm\"",
       "start_prompt": "start-prompts/cl-1.send.pm-gen1.md (53b0ffee)",
       "state": "onboarding"
+    },
+    {
+      "agent": "cl-1.send.ambassador@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
+      "home": "SovereignWebsite/Site__Agent__Outreach (cl-1/send-ambassador/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "workplace": "SovereignWebsite/Issues__Send (195, 225, 226, 229)",
+      "basis": "Dinis in this session, 22 Dec 2026: \"Yes, you can start it\""
     }
   ],
   "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",

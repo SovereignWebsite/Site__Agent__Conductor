@@ -107,7 +107,9 @@
     "reload": "tools/after-compact.sh (SessionStart compact hook) then restart.md top block",
     "agents_recycle_at": 600000,
     "superseded": "380000 recycle mark (until 14 Dec 2026)",
-    "while_dinis_works": "no recycle and no new generation of this agent or its children while Dinis works in that session"
+    "while_dinis_works": "no recycle and no new generation of this agent or its children while Dinis works in that session",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.maestro@dinis, only for a broken session or on Dinis's word"
   },
   "credentials_used": {
     "used": [
@@ -141,6 +143,11 @@
       "agent": "cl-1.send.pm@dinis gen 1",
       "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
       "state": "started 2026-12-21T13:43Z"
+    },
+    {
+      "agent": "cl-1.send.ambassador@dinis gen 1",
+      "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
+      "state": "started 2026-12-22T19:09Z"
     }
   ],
   "updated_at": "2026-12-22T18:57Z",
@@ -149,7 +156,8 @@
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "start_prompt_children": {
     "cl-1.send.dev@dinis": "start-prompts/cl-1.send.dev-gen1.md (6217a15b)",
-    "cl-1.send.website@dinis": "start-prompts/cl-1.send.website-gen1.md (6217a15b)"
+    "cl-1.send.website@dinis": "start-prompts/cl-1.send.website-gen1.md (6217a15b)",
+    "cl-1.send.ambassador@dinis": "start-prompts/cl-1.send.ambassador-gen1.md (47ca3ac2)"
   },
   "lane_confirmed": {
     "by": "Dinis Cruz",
