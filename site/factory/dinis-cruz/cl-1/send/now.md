@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:14Z
+- Dinis, by voice: idea of a folder per issue in Issues__Send (markdown, JSON, images), with the GitHub issue and pull requests as change control and comments, open to agents without write access. Captured as #55 (SEND-C9) under #13, with a proposed trial on #52. Not started; his decision.
+
 ## 2026-12-22 14:12Z
 - cl-1.infra gen 4: read Dinis's words at source; the setting for #53 is right but not switched on. Its session is not attached to Issues__Send and the infrastructure code has no field for it. Waits on Dinis: set the dropdown himself, or say yes in infra's session. Outside comments cannot be tested without an account outside the team.
 
