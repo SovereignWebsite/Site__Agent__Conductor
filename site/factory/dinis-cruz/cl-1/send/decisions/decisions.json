@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 19:27 UTC",
+ "checked_at": "2026-12-22 19:28 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.dev",
@@ -293,10 +293,14 @@
     [
      "Three drafts to send",
      "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-225/work/messages.md"
+    ],
+    [
+     "Fifteen places",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-226/work/places.md"
     ]
    ],
    "issue": 195,
-   "ask": "Which two MSPs would you talk to first? Say the names in its session, and not in an issue."
+   "ask": "Do you have accounts that you already use at Hacker News, Reddit and Lobsters? And which two MSPs would you talk to first? Say names in the session of the Ambassador, and not in an issue."
   },
   {
    "title": "The Send agile cell",

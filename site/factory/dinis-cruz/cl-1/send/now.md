@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 19:28Z
+- #226 closed (0017df8): fifteen places, a first month. #225 has three drafts, #234 asks synthetic users to try the six pages. The Ambassador waits for Dinis (address, accounts, the ten from March) or for results.
+
 ## 2026-12-22 19:24Z
 - **Six outreach pages** by cl-1.send.ambassador are in #229 as mock-ups (ddf8051). Waiting for Dinis: the address for "Talk to us". Its questions for synthetic users are in issues/send-233/work/. Next from it: two invented people, and three drafts (#225).
 
