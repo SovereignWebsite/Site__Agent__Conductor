@@ -69,6 +69,9 @@
 - 15:38Z cl-8.programme.dev gen 3 spend report, late: about 51 USD for gen 3 (missed the 15, 30 and 45 USD marks; lesson in its restart.md). Recycling at 675k; gen 4 asked of cl-8.maestro. Nothing in review for My Knee Score. Keeper to send new ranges to gen 4 once it is up.
 - 15:39Z code review now cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx); keeper told.
 
+## 22 Dec 2026
+- 17:09Z keeper gen 2 (Dinis in its session, 22 Dec): a fork runs at test.mykneescore.com (later mykneescore.com), ours stays the dev site; both hosts added to the health-mykneescore Google client; "Build steps 1 and 2", "make this process of keeping separate forks (with separate domains) more in sync", and after release and checks "open a PR on that test.* repo". v0.1.50 several-hosts 3dc20f2..e3f2adc in review (origins list in config.js, page addresses from site/CNAME at build, HANDOVER section 10 on forks; 4 lines in the seeded build.mjs). Cautioned: the seed can overwrite build.mjs; keep the hook outside it or guard it with a test; pass upstream via cl-8.maestro.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
