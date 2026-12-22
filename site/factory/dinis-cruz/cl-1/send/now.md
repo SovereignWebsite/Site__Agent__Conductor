@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:37Z
+- **Dinis: "can you now start a number of agents on this account that are going to start addressing these issues", and be disciplined at closing them.** Helpers inside this session, three tasks open at most, each taken with a comment as #175 says. A helper writes only in the scratchpad (work/<n>/); I review, push and close (scratchpad closing.py). The rule on closing is in #175.
+- Closed: #200 and #204 (page live at kpis/, nothing counted yet), #156 (the page on where work belongs). New from them: #206 (counting) and #207 (the live site does not wait for the browser tests; the version check refuses every release). Issues__Send 4260c93.
+- Running: #165 (helper started 16:00Z or just before), #138 and #186. Next in line: #90, #91, #140, #128, #133, #187.
+- **Asked, not answered:** may I attach SGit-AI/SGit-AI__Website__Send here with push, so that helpers can build on send.sgit.ai (#166, #207)?
+
 ## 2026-12-22 16:31Z
 - Dinis: we want to see whether people come back over months; a session on a device, and not who the person is; no internet addresses. #201 rewritten: a random number that the browser keeps. #179 no longer says "no tracking", because that would not be true; the same words changed in #88, #103, #115, #159, #174, #180 and #200 (Issues__Send 1b9861a). To check before it goes live: whether the law wants us to ask first. He also wants independent reviews of our privacy.
 

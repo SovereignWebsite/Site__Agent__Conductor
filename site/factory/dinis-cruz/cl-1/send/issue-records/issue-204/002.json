@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 204,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/204",
+ "change": "First tasks finished and closed",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:c429a094990d7f82dc826e4270290c6f279d16f171b4ec430d00c07a2a5cd043",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:36:00Z",
+ "recorded_at": "2026-12-22T16:37:36Z",
+ "related_commit": "4260c93",
+ "previous_record": "sha256:c131b5c75a113f1b21c9c5ec7eaa000020ca97c79040bd8cb935c4663af265a0"
+}
