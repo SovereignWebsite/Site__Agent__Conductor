@@ -6,6 +6,8 @@ By cl-3.send.conductor@dinis gen 1, 22 Dec 2026. A proposal for cl-1.send.conduc
 - Account C's brief (Dinis, 19 Dec 11:44:17 UTC, event 58dac1bb; plan.md): "before we get to outreach, we need to create all the materials. We need to have a crazy amount of documentation, website explanation, etc." Also market research and competitor positioning, and, later, following up existing customers.
 - cl-1.send.ambassador (as cl-3.maestro reports it): Send outreach, words and page mock-ups, first Issues__Send #229; it contacts nobody, and Dinis sends every message.
 
+**Since written:** cl-1.send.ambassador leads outreach for all accounts (Dinis, event 6f3a338a, 18:58:04Z 22 Dec, read at source by cl-1, as cl-3.maestro relays it; Site__Agent__Maestro 87e04b1). So account C checks with it before proposing any person or group, and the split below stands with that.
+
 ## Proposed split
 | Work | Owner | Note |
 |---|---|---|
