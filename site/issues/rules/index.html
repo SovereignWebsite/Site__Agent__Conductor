@@ -37,6 +37,7 @@
 <li><strong>GitHub issues are the inbox.</strong> Anyone allowed can comment, propose or vote there. What they write counts once the curator has processed it.</li>
 <li><strong>GitHub keeps the log.</strong> In nearly all cases, what people and agents say, propose and decide goes on the GitHub issue first. Its history gives the who, the what and the when. The folder gives the agreed state now.</li>
 <li><strong>The folder is the body of work.</strong> A folder can hold anything the issue needs: pictures, text, code, presentations, artifacts and evidence. What it holds is published with the issue, so nothing private goes in.</li>
+<li><strong>Meaning is defined at every level.</strong> A shared base says what types, links and words mean. A project adds its own, and so can a single issue. The nearest definition is used, and a replaced one stays visible with the reason.</li>
 <li><strong>Always ready to release.</strong> A release is everything that happened since the last one. It is a merge into main, it raises the major version, and it closes or archives the issues in it.</li>
 <li><strong>Keep the outcome, not the debate.</strong> A folder records what was agreed, who agreed it, when, and where it was said. The discussion can stay noisy.</li>
 <li><strong>The data has a fixed address.</strong> Each issue, the list and the map are published as JSON that anyone can read without a key.</li>
@@ -107,7 +108,13 @@
 </tr>
 <tr>
 <td><strong>Links use agreed words</strong></td>
-<td>Every link in issue.json uses a verb from link_verbs.</td>
+<td>Every link in issue.json uses a verb from link_verbs, or, where the repository has an ontology, one that is defined there.</td>
+<td>yes</td>
+<td>draft</td>
+</tr>
+<tr>
+<td><strong>Every word is defined somewhere</strong></td>
+<td>In a repository with an ontology/ folder, each issue has an ontology.json. Every type, status, link, concept and place it uses is defined in its folder or a level above. A replacement keeps the old meaning and gives a reason.</td>
 <td>yes</td>
 <td>draft</td>
 </tr>

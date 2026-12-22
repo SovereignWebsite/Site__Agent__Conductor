@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 55,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+ "change": "Ontology and taxonomy at three levels",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:cb2cc5b524faa1524af8a82acc1ac77e13bbde7096e190f77071af2a677cf6d7",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:54:49Z",
+ "recorded_at": "2026-12-22T14:54:59Z",
+ "related_commit": "95b9387",
+ "previous_record": "sha256:acf12898a679c6e35cfde500f1c6ee5ce1e9809ec46a30925c3fef442beee8b9"
+}

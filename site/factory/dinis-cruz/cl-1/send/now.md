@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:54Z
+- Ontologist finished and its work is published (Issues__Send 95b9387): base, Send and every issue, checked by a program. Found: 46 of 61 issues are too thin to start; #13 (GitHub holds the issues) contradicts #55 (the folder does) and blocks 4; #11 still blocks #39. Questions for Dinis from it: does #55 answer #13; are the base words agreed; who agrees changes to the base; should #11 stop blocking #39; should feature-map rows K-07 and K-09 get issues.
+- Going through the issues that wait for Dinis, one by one: #15 (lanes of cl-3.send.conductor and cl-3.send.pm) put to him, not answered yet. Next: #12, #14, #16, #17, #13.
+
 ## 2026-12-22 14:52Z
 - Dinis on #59: for now the trusted agents merge to main, through a pull request; the push to main also makes the tag and the GitHub release. He says other repositories of ours already do this: asked the librarian to find it and cl-1.maestro for a reference. Bug filed as #61: every push to Issues__Send should raise the third number through CI; I close it when fixed.
 
