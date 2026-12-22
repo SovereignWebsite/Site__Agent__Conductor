@@ -132,7 +132,7 @@
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",
   "public_repositories": "Every repository listed here is public; this agent never creates, deletes, renames or changes the visibility of a repository (R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-21T13:55Z",
+  "updated_at": "2026-12-22T23:52Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model_by_role": {
     "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",
@@ -152,5 +152,6 @@
       "Site__Factory, new repositories, DNS": "infra",
       "the Send project-management lane (parity, feature map, board)": "cl-3.send.pm"
     }
-  }
+  },
+  "wake": "every two hours overnight at :23 UTC (00:23 to 08:23), scheduled task trig_01QEMV625BRSFcsNd7A7E5nw set by cl-3.maestro gen 13 into this session on Dinis's words (23:51Z 22 Dec, its session); do not make another"
 }
