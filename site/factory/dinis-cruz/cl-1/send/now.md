@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:02Z
+- Dinis: pages is the fifth level of code (#152). First thing to take to market: sharing secrets with no state, as pictures, in a simple way and with the recipient's public key, which is the one to push. Found the work: the newsroom's strip (real data, tested) and ChatGPT's 23 card designs (sample data only). Filed as #164 with #165 to #174 (Issues__Send 8a7e104). ChatGPT's package is not published: Dinis has it and must share it for #167.
+- Asked, not answered: may #140, #156 and #157 be marked ready.
+
 ## 2026-12-22 15:56Z
 - From Dinis, by voice: feature toggles by deployment, mode and person, shown in the admin section, with design reviews and a page for each feature; dev can always go to main and main can always go live, anything else stays on a feature branch. Filed as #155 with #156 to #163; the principle always-ready-to-release now says it (Issues__Send 07ecf3f).
 - He agreed the four levels in #152 ("I think that's perfect"), and that a page such as the homepage is a combination of blocks.

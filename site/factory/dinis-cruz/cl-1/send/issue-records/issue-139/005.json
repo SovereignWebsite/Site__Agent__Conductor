@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 139,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/139",
+ "change": "Secrets as pictures, or pages as the fifth level",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:1a6843c66b6e875acb15642cb59c26be1bd016bdc1969c6ad2c0a1c26637eeb1",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:59:54Z",
+ "recorded_at": "2026-12-22T16:02:35Z",
+ "related_commit": "8a7e104",
+ "previous_record": "sha256:6a77e6fcb337aebbd93f749c1b9bf47945e37f1f3f35ef1d371911e86fca293f"
+}
