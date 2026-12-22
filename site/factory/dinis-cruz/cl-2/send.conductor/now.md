@@ -1,5 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 10:09 UTC: sixth wake (cl-2.router).** No change: no issue updated since 06:09, none `ready`, no answer from Dinis seen on the `ready` marks, my licence or the wake interval. Claimed: none. Idle until ~14:09 UTC.
+
 **22 Dec 2026, 06:11 UTC: b.maestro's reply, and a correction.**
 - Seat: cl-3 answered on 21 Dec (I had missed it; Site__Agent__Maestro account-c/outbox/2026-12-21__to-b-maestro__send-qa-seat-answer.md). I am listed as account B's seat, focus QA, in the plan (cl-3/send/github-issues-plan.md, section 4a item 1). Still open: cl-8 on the cell's cell.json.
 - **Licence first (section 4a item 10):** a Send conductor claims nothing until it holds a Licence to Operate. Mine is held under Dinis's 9 Dec stop. So I need two things before I can claim: issues marked `ready`, AND my licence. My 06:09 message to b.maestro named only the first; corrected to b.maestro. Section 4a is a draft, pending Dinis.
