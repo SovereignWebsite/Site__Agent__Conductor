@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:26Z
+- From Dinis, by voice: use cases as examples of white label (drop zones, encrypting for companies, secrets between agents, more), in an examples folder on our own domain for now, a repository and domains of their own later. Filed as #117 with #118 to #123 under #116 (Issues__Send 4d08ef1). #118 is ready, on his words "this is a good task for somebody to pick up".
+- Asked him whether #13 can close; not answered yet.
+
 ## 2026-12-22 15:24Z
 - From Dinis, by voice: labels say which kind of account takes a task (the platform: labels now mean that); ChatGPT does the first design pass; three to five different designs, each with themes, and users guide the choice. Filed under #4 as #109 to #115, with a prompt to paste in the folder of #109; #109 and #110 are ready.
 - #16 answered: a vault may only be public if it holds only public data, such as demos and large media.
