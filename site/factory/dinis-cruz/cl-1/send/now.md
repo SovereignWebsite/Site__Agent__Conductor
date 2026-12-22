@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:45Z
+- Dinis answered #11 ("so is yes", after my question whether cl-1.send.website and cl-1.send.dev are trusted to push straight to dev on send.sgit.ai): both trusted. Dev, QA and production sites come later: filed as #58.
+- Every issue on Issues__Send now has a folder (58), Issues__Send 3495492. Two helpers started in this session at his word: a librarian (library/, the Issues-FS reference) and an ontologist (ontology at three levels). They write files, I check, sign and push.
+- GitHub releases: this session can read them, but creating one is refused by the platform (403, not permitted for this session type). Told Dinis.
+
 ## 2026-12-22 14:38Z
 - Dinis, by voice: information goes on GitHub issues in nearly all cases, because our log and provenance are there, and an agent with access checks the live issue for anything newer than the folder. Also: the folder is the evidence and body of work for an issue (pictures, text, code, presentations, artifacts). Two principles and two rules in GitHub-Issues-FS (Issues__Send f2a07a2), #55 and #57 updated, both sites list the folder contents and link to newer comments.
 - Context was compacted today before this work; this is the note of it.

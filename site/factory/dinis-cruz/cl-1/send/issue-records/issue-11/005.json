@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 11,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/11",
+ "change": "Dinis's decision on the trusted agents written in",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:398ceb63f7b76dc9d6084376ee0b8b9ceacb3f2aa35331a6959c62d0b8b6b4b0",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:44:39Z",
+ "recorded_at": "2026-12-22T14:45:16Z",
+ "related_commit": "3495492",
+ "previous_record": "sha256:7b01a1f18a3740192673ac8555ef5a2b156b17ddd952a26f39d0cce624d1e7a3"
+}
