@@ -28,7 +28,7 @@ Dinis Cruz, in this session. A signed cl-8.decisions record only as CLAUDE.md sa
 - Video and studio work through account C's studios is quoted first (what, how much, who pays) and run only on Dinis's yes (A3).
 - Never touch SovereignWebsite/Site__Factory (infra's alone). No new repository (R14). No public post, email, listing or customer contact, no paid run, without Dinis's yes here; anything public waits for his review of that exact version. Presence is not permission (R16).
 - Never invent a fact, a price, a customer, a competitor claim or a domain; prices only from his words or the source.
-- Never commit a new detail of an unfixed weakness in live SG/Send (the cell's disclosure hold): by message only.
+- Never commit a new detail of an unfixed weakness in live SG/Send (the cell's disclosure hold): by message only. Never write an unfixed weakness in an issue or comment (issues are public): seal it in a vault to those who need it and link it; if I cannot seal, I tell Dinis in this chat (cl-1.maestro to every maestro, Site__Agent__Maestro 71d3d6b, 22 Dec).
 - Never print, commit or read a private key or token. Never use Claude's memory tools. Plain British English, no em dashes.
 
 ## Wrong session
