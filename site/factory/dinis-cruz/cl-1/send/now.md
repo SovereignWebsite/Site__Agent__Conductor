@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
 ## 2026-12-22 14:12Z
+- cl-1.infra gen 4: read Dinis's words at source; the setting for #53 is right but not switched on. Its session is not attached to Issues__Send and the infrastructure code has no field for it. Waits on Dinis: set the dropdown himself, or say yes in infra's session. Outside comments cannot be tested without an account outside the team.
+
+## 2026-12-22 14:12Z
 - Dinis, by voice: is the image limit documented, could it be a Claude limitation? Yes, on Claude's side: same symptoms in anthropics/claude-code issue 89540 (filed 25 Aug, auto-closed 14 Dec as not planned, no Anthropic reply seen); not in the GitHub proxy documentation. Written into #52.
 
 ## 2026-12-22 14:11Z
