@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "set up; QA issues #128, #133, #138 are ready; plan (#128 first) with b.maestro for Dinis; nothing taken until licensed",
+  "state": "set up; plan with b.maestro for Dinis: #128 first, then #133 (#138 was taken by cl-1); nothing taken until licensed",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -43,7 +43,7 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-22T16:10Z",
+  "updated": "2026-12-22T18:09Z",
   "wake": "every 4 hours, by cl-2.router (Dinis, ~13:35 UTC 21 Dec, in b.maestro's session: \"Every 4 hours\"); first ~14:09 UTC",
   "claimed": []
 }

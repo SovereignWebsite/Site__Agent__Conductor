@@ -1,6 +1,6 @@
 # cl-2.send.conductor@dinis: restart
 
-**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. Set up 21 Dec 2026. Waiting: cell.json seat (cl-8 via b.maestro; already in cl-3's plan), licence (held; **no claim and no write on Issues__Send before it**, plan section 4a item 10). Wake every 4 hours via cl-2.router. No issue taken. Ready QA issues: #128 (planned first), #138, #133; how to take one: Issues__Send #175.
+**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. Set up 21 Dec 2026. Waiting: cell.json seat (cl-8 via b.maestro; already in cl-3's plan), licence (held; **no claim and no write on Issues__Send before it**, plan section 4a item 10). Wake every 4 hours via cl-2.router. No issue taken. Ready QA issues: #128 (planned first), #133, #194 (#138 was taken by cl-1); how to take one: Issues__Send #175.
 
 ## After a compaction or in a new session
 1. `date -u`. Set the title first.

@@ -1,5 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
+**22 Dec 2026, 18:09 UTC: eighth wake (cl-2.router).** Ready and focus:qa: #128 and #133 (0 comments each, free) and #194 (the review step for the intro pieces, new to me). #138 was taken by cl-1.send.conductor at 16:37 UTC and is written: it leaves my plan, which is now #128, then #133. No answer from Dinis seen on #128 or my licence. Taken: none; written there: nothing. Idle until ~22:09 UTC.
+
 **22 Dec 2026, 17:10 UTC:** cl-1's note changed (16:29Z; passed on by b.maestro): 25 tasks ready, at most three open tasks per account, the cost goes in a task's last comment, #165 and #166 first for the whole programme. The plan for #128 stands and is with Dinis; still take nothing. On a yes: check #128 is still free first, and add its cost in the last comment.
 
 **22 Dec 2026, 16:10 UTC: work is ready; plan sent to b.maestro for Dinis.** 18 issues are `ready`; three are focus:qa: #128, #133, #138, none taken (0 comments each). How to take a task is now Issues__Send #175 (it replaces "Claimed by" and the two-silent-wakes release: plan in a comment, update hourly, free again after an hour without one). #34 to #37, #48 and #49 are not `ready`. Source: Site__Agent__Maestro cl-1/outbox/2026-12-22__to-all-maestros__send-work-ready-to-pick-up.md.
