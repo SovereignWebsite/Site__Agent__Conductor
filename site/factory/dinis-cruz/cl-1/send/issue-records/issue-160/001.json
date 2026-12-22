@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 160,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/160",
+ "change": "Feature toggles, or the agreed levels of code",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:3de0d675942d97f9ef58456beb6a97d67effcd28fef8c32cd207832d2d8e6992",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:55:39Z",
+ "recorded_at": "2026-12-22T15:56:47Z",
+ "related_commit": "07ecf3f",
+ "previous_record": null
+}

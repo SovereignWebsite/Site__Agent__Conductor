@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 15:52 UTC",
+ "checked_at": "2026-12-22 15:56 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -100,16 +100,14 @@
    "title": "Questions I am going through with you",
    "context": [
     "Issue 83: what each action on Send costs. Only you set prices.",
-    "Issue 17: five questions on sealed access keys.",
-    "Issue 152: four levels of protection for our code. Do the names core, components, blocks and custom work for you?"
+    "Issue 17: five questions on sealed access keys."
    ],
    "why": "These are requests to you. Only you close them.",
-   "unlocks": "The meter on Send (84), sealed access keys (33), and the checks on locked code (154).",
+   "unlocks": "The meter on Send (84) and sealed access keys (33).",
    "say": null,
    "issues": [
     17,
-    83,
-    152
+    83
    ]
   }
  ],
@@ -126,6 +124,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-22 15:56 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "issue 152: the four levels of code are agreed: core, components, blocks and custom."
+  },
   {
    "when": "2026-12-22 15:49 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
