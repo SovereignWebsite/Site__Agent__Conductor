@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-22 23:40Z
+- **Security review, round 1 and 2, by cl-1.security.semgrep:** nothing lets a stranger read what a user sent. #247 (a strict policy on the app pages) is mine, and has to be there before #182 and #238 go live. #248 is for the keeper of the older app: Dinis says who.
+- #246, the first issue by ChatGPT, is taken in and with cl-1.send.website. v0.1.9 (counting) is green at 56e59b9 and waits for Dinis's yes on the privacy text.
+
 ## 2026-12-22 23:35Z
 - Dinis, by voice and typed: a design review by every account (#239, new label `every-account`, also on 211 to 214 and 234); **keys and contacts as a main section** (#240 to #245: contacts, contacts in Google, a contact page, test agents whose private keys are published on purpose, the round trip with an AI). Contacts, contact page and test agents start when the keys (#238) are built.
 - He adds three or four Claude accounts tonight with issues/send-175/join-prompt.md, each on a loop of two hours. Look for them on the issues at each wake.
