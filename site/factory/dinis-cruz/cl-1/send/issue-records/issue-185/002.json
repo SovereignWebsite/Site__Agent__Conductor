@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 185,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/185",
+ "change": "Labels for what waits for Dinis",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:079d2a4a57d78910380e8f0b4597d2aa61c4391a9df2bd327afd867710e8960c",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:24:07Z",
+ "recorded_at": "2026-12-22T16:24:55Z",
+ "related_commit": "cc71ca5",
+ "previous_record": "sha256:c23c059e2962782122c5d3520249758732e35343376227587aab7df7193ac7d8"
+}

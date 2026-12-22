@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:24Z
+- Dinis asked for a label for issues that need him, by voice or at a computer: `dinis:voice` (#17, #83, #179, #185, #196) and `dinis:computer` (#72, #167), each with one question at the top. The rule is in #175 (Issues__Send cc71ca5).
+
 ## 2026-12-22 16:23Z
 - Dinis, by voice: carousels, infographics and videos that any agent can make now, kept in a public vault, reviewed, then to the social media team: #184 with #185 to #195. Seven are ready, on his words "could be picked up by any of the agents right now".
 - An accountant for every account, a report at the end of the working day, and the cost of each finished task: #196 to #198, a principle and two rules. At most three open tasks for each account (#175). His own page in the admin section with the open questions and what every account did: #199. Issues__Send d16ac91. 25 tasks are ready.
