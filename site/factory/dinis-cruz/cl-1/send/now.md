@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:42Z
+- Dinis: "Yes, you can mark them. As where to start." #128, #133 and #138 are ready (Issues__Send 3f27829).
+
 ## 2026-12-22 15:37Z
 - From Dinis, by voice: a modern admin section for people and agents, with the prompts easy to find and an llms.txt on every site (#8 rewritten, #125 to #127); a label for any engine (platform:any, on 55 tasks and most new ones); reviews of code, quality and security at regular intervals by different models, without long-lived issues (#124 with #128 to #138). Proposed answer: each review is one short issue, opened from a table, closed when done. Issues__Send fa04c26.
 - The issues builder now writes llms.txt; live on the conductors' issues site.
