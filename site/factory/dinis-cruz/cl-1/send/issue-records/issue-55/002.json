@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 55,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+ "change": "Dinis's model written in: folder is the source of truth, GitHub issue is the way in, curator agent on a schedule; trial linked",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:42f10cdc3119f612953d3386d948f9cd54ed0fc2ca1d567838d3f810bab952a3",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:18:59Z",
+ "recorded_at": "2026-12-22T14:19:15Z",
+ "related_commit": "46bf1c1",
+ "previous_record": "sha256:8039cc6a68c454fa89cbac0776674683359a98e3df75076c39c6c3672466f1b7"
+}

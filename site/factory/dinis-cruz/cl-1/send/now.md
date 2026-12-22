@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:19Z
+- Dinis, by voice: yes to the folder trial on #52, and his model: maintainers with write access keep the folder (source of truth, same number, JSON and a semantic graph); others, later outsiders, comment, propose and vote on the GitHub issue; one agent on a schedule turns that into folder changes; must scale beyond Send. Built Issues__Send issues/52/ (46bf1c1), picture shows; model written into #55. Open: which agent is the curator.
+
 ## 2026-12-22 14:15Z
 - Dinis, by voice: no report to Anthropic. Define a protocol for issues we have answered but cannot fix, so they do not stay open. Drafted as #56 (SEND-C10), label known-limit created, #52 closed that way as the first example. The protocol is a draft until he agrees it.
 
