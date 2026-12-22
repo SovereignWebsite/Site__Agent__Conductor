@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 168,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/168",
+ "change": "the drawings go live first",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:18d81c38b492e2ac3bfaaffeac5b94c132d64f66e38fae2802f9c627405d8dd1",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T19:15:51Z",
+ "recorded_at": "2026-12-22T19:16:34Z",
+ "related_commit": "c3914dc",
+ "previous_record": "sha256:4542005599449f5746d894b89b32b501ee6874d85347d79db38c7c9a86c38180"
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 219,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/219",
+ "change": "the browser install hung",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:94d7d39902455e29ba47fe7db126bd547a31e1853be804b16063746346c4215c",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T19:15:52Z",
+ "recorded_at": "2026-12-22T19:16:34Z",
+ "related_commit": "c3914dc",
+ "previous_record": "sha256:4a90695f2c9b18805b2cba7aaf8062b52b5e87044a8f24ad7b0beba20ec0a56c"
+}

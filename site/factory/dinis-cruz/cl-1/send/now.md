@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 204.81 and 353k tokens of context at 18:57Z, 22 Dec (get_session, whole session since 10 Dec; 29.98 at 13:43Z today); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); commits pushed today: about 176 (94 here, 74 Issues__Send, 8 others); account A limits.
 
+## 2026-12-22 19:16Z
+- **send.sgit.ai v0.1.6 is live** (edc06d7, on dev 19:04Z, live 19:14Z), on Dinis's "Yes, you can merge them" (event 084aa62d, 19:02:38Z). Made and opened a picture on the live site. One job hung for seven minutes on installing its browser: cancelled and run again (#219).
+- **ChatGPT's six drawings are in** Issues__Send (e7d3750; pull request 217 closed). On the live site with the next version (#168). Closed: 209, 178, 167.
+- **cl-1.send.ambassador gen 1 started** 19:09Z (session_018yvwtPFTDMdpCHoURdDtJT; his words: event 6f3a338a, 18:58:04Z). Key 67f9dfc. First task #229: a page for each group. I carry its work into Issues__Send.
+- Filed #232 (vaults for synthetic users), #233 (the Sherpa). Ready: 211 to 214, 232. Told cl-1.maestro, for all accounts.
+- **My mistake, corrected:** 210 to 214, 209 and 219 were shown as closed in our folders and on the website while open. The snapshot tool now stops on that. Issues__Send c3914dc.
+- To do: review account B's pull request 230 (#128).
+
 ## 2026-12-22 19:01Z
 - **#221 closed** (4a6448b): product home page as a mock-up, twelve services, pages, search, ten picture prompts. Biggest find: the warning "do not upload confidential content" works against every message until #173 is done. No helper is running.
 - Account B opened pull request 230 for #128 (a map of 17 reviews). To review.

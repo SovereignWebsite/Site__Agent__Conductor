@@ -31,3 +31,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 22 Dec 18:59 | cl-1.send.website | me | nothing attached, holding | noted |
 | 22 Dec 19:03 | cl-1.maestro | me | rules for cells, what the Send cell lacks, lead not decided | in 231 |
 | 22 Dec 19:03 | cl-1.licence-to-operate | me | SN2, S1, S3, A1 to A3 closed (92584b0); asked for a source and #175 | sent |
+| 22 Dec 19:16 | me | cl-1.send.ambassador, cl-1.jml, cl-1.maestro | start words, how its work gets in; synthetic users open to all accounts | sent |
