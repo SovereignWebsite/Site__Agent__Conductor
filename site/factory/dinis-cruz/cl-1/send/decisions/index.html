@@ -41,7 +41,7 @@ blockquote{margin:0;padding:12px 14px;background:var(--soft);border-left:4px sol
 <body>
 <main>
 <h1>Waiting for Dinis</h1>
-<p class="lede">6 sessions need your word. Open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked 2026-12-22 15:56 UTC.</p>
+<p class="lede">8 sessions need your word. Open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked 2026-12-22 16:06 UTC.</p>
 <section aria-labelledby="h1">
 <h2 id="h1"><span class="n">1</span>Four changes to our GitHub set-up</h2>
 <p class="who">cl-1.infra</p>
@@ -51,39 +51,55 @@ blockquote{margin:0;padding:12px 14px;background:var(--soft);border-left:4px sol
 <p><a class="go" href="https://claude.ai/code/session_018yvwtP6KZ3Hta8JhYp8QYf">Open the session of cl-1.infra</a></p>
 <p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/53">issue 53</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/55">issue 55</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/57">issue 57</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/59">issue 59</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/61">issue 61</a></p>
 </section><section aria-labelledby="h2">
-<h2 id="h2"><span class="n">2</span>Let the PM add and change issues</h2>
+<h2 id="h2"><span class="n">2</span>Let account C&#x27;s Send conductor and PM take tasks</h2>
+<p class="who">cl-3.maestro</p>
+<ul><li>Account C has a list of tasks ready to take: first 81, then 91.</li><li>Its rules say that an agent takes nothing until it has a licence. The licence waits for you to confirm the two lanes.</li><li>You confirmed them to me on issue 15, but its rules want your word in its own session.</li></ul>
+<p><strong>Why you:</strong> A yes in my session does not count for its licence.<br><strong>What it unlocks:</strong> Account C starts taking Send tasks.</p>
+<h3>What to say</h3><blockquote id="say2">Yes, I confirm the lanes of cl-3.send.conductor and cl-3.send.pm. Give them their licences, and let them take ready tasks in Issues__Send as issue 175 says.</blockquote><p><button type="button" data-copy="say2">Copy these words</button></p>
+<p><a class="go" href="https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg">Open the session of cl-3.maestro</a></p>
+<p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/15">issue 15</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/175">issue 175</a></p>
+</section><section aria-labelledby="h3">
+<h2 id="h3"><span class="n">3</span>Let account B&#x27;s Send conductor take tasks</h2>
+<p class="who">b.maestro</p>
+<ul><li>cl-2.send.conductor wakes every four hours and finds nothing it may take.</li><li>It has no licence, because you stopped the licence rounds on account B on 9 December.</li><li>Its focus is QA. It does not build.</li></ul>
+<p><strong>Why you:</strong> Only you can lift that stop, in that account.<br><strong>What it unlocks:</strong> The loop on account B starts doing work: 133 is a QA task and is ready.</p>
+<h3>What to say</h3><blockquote id="say3">Yes, license cl-2.send.conductor for the Send work, and let it take ready tasks in Issues__Send as issue 175 says. When it takes a task, it starts at once and gives an update every hour.</blockquote><p><button type="button" data-copy="say3">Copy these words</button></p>
+<p><a class="go" href="https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x">Open the session of b.maestro</a></p>
+<p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/175">issue 175</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/133">issue 133</a></p>
+</section><section aria-labelledby="h4">
+<h2 id="h4"><span class="n">4</span>Let the PM add and change issues</h2>
 <p class="who">cl-1.send.pm</p>
 <ul><li>It is reading what you wrote on the newsroom about Send, and drafting the strategy.</li><li>Its own rules say it must never change issues, so it is asking you first.</li><li>Its key works for the issues folder only. The check catches any other change.</li></ul>
 <p><strong>Why you:</strong> It takes instructions only from you, and what I passed on was second hand.<br><strong>What it unlocks:</strong> The strategy issue, and better descriptions for the 46 issues that are too thin to start.</p>
-<h3>What to say</h3><blockquote id="say2">Yes, you may add and change issues in Issues__Send, on GitHub and in the issues folder, within the limits your conductor sent you. Update your role to match.</blockquote><p><button type="button" data-copy="say2">Copy these words</button></p>
+<h3>What to say</h3><blockquote id="say4">Yes, you may add and change issues in Issues__Send, on GitHub and in the issues folder, within the limits your conductor sent you. Update your role to match.</blockquote><p><button type="button" data-copy="say4">Copy these words</button></p>
 <p><a class="go" href="https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1">Open the session of cl-1.send.pm</a></p>
 <p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/12">issue 12</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/55">issue 55</a></p>
-</section><section aria-labelledby="h3">
-<h2 id="h3"><span class="n">3</span>Let the developer push to send.sgit.ai</h2>
+</section><section aria-labelledby="h5">
+<h2 id="h5"><span class="n">5</span>Let the developer push to send.sgit.ai</h2>
 <p class="who">cl-1.send.dev</p>
 <ul><li>You said yes to this on issue 11. The repository belongs to SGit-AI, so the agent has to attach it in its own session.</li><li>Anything it pushes to dev is public at once.</li><li>Its licence still waits on two reviews.</li></ul>
 <p><strong>Why you:</strong> Attaching a repository with push needs your yes in the session that does it.<br><strong>What it unlocks:</strong> Work on the site itself, such as large files (issue 18).</p>
-<h3>What to say</h3><blockquote id="say3">Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Merge into main only through a pull request.</blockquote><p><button type="button" data-copy="say3">Copy these words</button></p>
+<h3>What to say</h3><blockquote id="say5">Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Merge into main only through a pull request.</blockquote><p><button type="button" data-copy="say5">Copy these words</button></p>
 <p><a class="go" href="https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC">Open the session of cl-1.send.dev</a></p>
 <p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/11">issue 11</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/18">issue 18</a></p>
-</section><section aria-labelledby="h4">
-<h2 id="h4"><span class="n">4</span>Let the website agent push to send.sgit.ai, and prepare the release</h2>
+</section><section aria-labelledby="h6">
+<h2 id="h6"><span class="n">6</span>Let the website agent push to send.sgit.ai, and prepare the release</h2>
 <p class="who">cl-1.send.website</p>
 <ul><li>The same access as the developer.</li><li>It is the proposed owner of the first release, v0.2.0. The steps are on issue 59.</li></ul>
 <p><strong>Why you:</strong> Attaching a repository with push needs your yes in the session that does it.<br><strong>What it unlocks:</strong> Release v0.2.0.</p>
-<h3>What to say</h3><blockquote id="say4">Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Please take issue 59, the release of v0.2.0, and merge it into main through a pull request.</blockquote><p><button type="button" data-copy="say4">Copy these words</button></p>
+<h3>What to say</h3><blockquote id="say6">Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access, and push straight to dev, as decided on issue 11. Please take issue 59, the release of v0.2.0, and merge it into main through a pull request.</blockquote><p><button type="button" data-copy="say6">Copy these words</button></p>
 <p><a class="go" href="https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV">Open the session of cl-1.send.website</a></p>
 <p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/11">issue 11</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/59">issue 59</a></p>
-</section><section aria-labelledby="h5">
-<h2 id="h5"><span class="n">5</span>Let the security agent review Send&#x27;s code</h2>
+</section><section aria-labelledby="h7">
+<h2 id="h7"><span class="n">7</span>Let the security agent review Send&#x27;s code</h2>
 <p class="who">cl-1.security.semgrep</p>
 <ul><li>It knows Semgrep, a tool that reads code and points at known kinds of mistakes.</li><li>It would read a copy of the code only. It tests nothing that is live.</li><li>Weaknesses go to a private place, not into our public issues. How that works is issue 138, and it comes first.</li><li>It also needs a licence for this one job.</li></ul>
 <p><strong>Why you:</strong> It asked on 10 December for your word in its own session, naming Send as the target.<br><strong>What it unlocks:</strong> The security half of the first big pass (132) and the checks on every change (135).</p>
-<h3>What to say</h3><blockquote id="say5">Yes, you may review the code of Send: send.sgit.ai, its API and the SG/Send app. Read-only copies and open-source Semgrep only, no live services. Findings stay private until they are fixed, as issue 138 will say. Get your licence for this first.</blockquote><p><button type="button" data-copy="say5">Copy these words</button></p>
+<h3>What to say</h3><blockquote id="say7">Yes, you may review the code of Send: send.sgit.ai, its API and the SG/Send app. Read-only copies and open-source Semgrep only, no live services. Findings stay private until they are fixed, as issue 138 will say. Get your licence for this first.</blockquote><p><button type="button" data-copy="say7">Copy these words</button></p>
 <p><a class="go" href="https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X">Open the session of cl-1.security.semgrep</a></p>
 <p class="k">Background: <a href="https://github.com/SovereignWebsite/Issues__Send/issues/124">issue 124</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/132">issue 132</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/135">issue 135</a>, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/138">issue 138</a></p>
-</section><section aria-labelledby="h6">
-<h2 id="h6"><span class="n">6</span>Questions I am going through with you</h2>
+</section><section aria-labelledby="h8">
+<h2 id="h8"><span class="n">8</span>Questions I am going through with you</h2>
 <p class="who">cl-1.send.conductor</p>
 <ul><li>Issue 83: what each action on Send costs. Only you set prices.</li><li>Issue 17: five questions on sealed access keys.</li></ul>
 <p><strong>Why you:</strong> These are requests to you. Only you close them.<br><strong>What it unlocks:</strong> The meter on Send (84) and sealed access keys (33).</p>

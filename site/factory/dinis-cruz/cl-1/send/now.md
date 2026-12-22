@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 16:06Z
+- Dinis, by voice: how an agent takes a task. Every account has a conductor that takes it and gives the work to its agents; a comment with the plan, the agents and the branch; go on without waiting unless the issue says so; an update every hour, or the task is free again. Filed as #175, with three rules and a principle in GitHub-Issues-FS, a label `plan-first`, and all 15 ready tasks pointing to it (Issues__Send f4f72dd). #176: a list that shows what is free.
+- His "Yes" is read as the answer to the question put to him by voice at 15:58Z: #140, #156 and #157 are ready. Not yet answered: #165, #166, #172.
+- The conductors on a loop cannot take anything yet: account B's and account C's Send conductors have no licence. Both are now on the decisions page. Nobody has tested whether they can open a pull request on send.sgit.ai.
+- Still to do from account C's review of the ready tasks: #71 name the stores, #90 a cohort size, #100 which accessibility check, #118 what counts as a brand name. #81 now says to seal a weakness.
+
 ## 2026-12-22 16:02Z
 - Dinis: pages is the fifth level of code (#152). First thing to take to market: sharing secrets with no state, as pictures, in a simple way and with the recipient's public key, which is the one to push. Found the work: the newsroom's strip (real data, tested) and ChatGPT's 23 card designs (sample data only). Filed as #164 with #165 to #174 (Issues__Send 8a7e104). ChatGPT's package is not published: Dinis has it and must share it for #167.
 - Asked, not answered: may #140, #156 and #157 be marked ready.

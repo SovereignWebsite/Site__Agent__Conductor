@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 157,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/157",
+ "change": "The protocol for taking a task (175)",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:15f6954dcf753f7f048d2336eddf1f242a054cf80f182a68806dc636e3207899",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T16:05:38Z",
+ "recorded_at": "2026-12-22T16:06:56Z",
+ "related_commit": "f4f72dd",
+ "previous_record": "sha256:e6cd49fb5284461d72429110fbdf9920c0d0465c8065e96aaf52e480c7ed15fe"
+}

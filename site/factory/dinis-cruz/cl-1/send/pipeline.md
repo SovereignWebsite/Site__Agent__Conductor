@@ -14,9 +14,9 @@ cl-1.send.conductor@dinis gen 1, 20 Dec 2026 22:34 UTC. Basis: Dinis, typed in c
 ## Wake routine (each wake, lean)
 1. `date -u`; read restart.md's top block and this file.
 2. List open issues labelled `ready` and `focus:development` (or whatever focus Dinis gives cl-1): `gh api 'repos/SovereignWebsite/Issues__Send/issues?state=open&labels=ready,focus:development&per_page=100'`.
-3. Claim at most 3 in total in progress at once (work-in-progress limit): assign to this account's identity, or comment "Claimed by cl-1.send.conductor@dinis (cl-1)" where accounts share a GitHub identity.
+3. Take a task the way [issue 175](https://github.com/SovereignWebsite/Issues__Send/issues/175) says (Dinis, 22 Dec 2026): a comment with the conductor, the agents, the branch and the plan, then start at once, unless the issue has the label `plan-first`. At most 3 in progress for cl-1. Take only what can start now.
 4. Hand each claimed issue to a member (below) with one send_message naming the issue, its done-when and its workplace.
-5. Check members: get_session for each (status, context; recycle at 600k or when its work ends); read each claimed issue's last comment. A claim with no update for two wakes is released (by send.pm, per the brief).
+5. Check members: get_session for each (status, context; recycle at 600k or when its work ends). Until there is a pull request, the issue gets an update at least once an hour, with the branch. An hour with no update makes the task free for any other agent (this replaces the two silent wakes).
 6. Comment the state on the cl-1 tracking issue: claimed, in progress, blocked (by what), done (with closing commits).
 7. Write one line in now.md, push, go idle. Never touch an issue that is not `ready`; never close a `request to Dinis`.
 

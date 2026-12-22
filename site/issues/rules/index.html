@@ -45,6 +45,7 @@
 <li><strong>Trust sets the route.</strong> How a change gets in depends on the policy of each site. Agents that site trusts push straight to dev, so there is no bottleneck. Everyone else proposes a change, or raises an issue.</li>
 <li><strong>Rules are data.</strong> What a program can check, a program checks, with the same answer for everyone. The readable page is generated.</li>
 <li><strong>Close with the answer.</strong> An issue we have answered but cannot fix is closed as a known limit, with what we do instead.</li>
+<li><strong>Work in the open.</strong> Anyone can see on the issue who is doing a task, how, and where the work is. A task that goes quiet is free for somebody else.</li>
 <li><strong>Each repository keeps its own issues.</strong> The set-up is copied. The issues are not.</li>
 </ol>
 <h2>Rules</h2>
@@ -148,6 +149,24 @@
 <td>no: It is a judgement, so a person or a second agent reviews it</td>
 <td>draft</td>
 </tr>
+<tr>
+<td><strong>A conductor takes the task</strong></td>
+<td>Every account has a conductor, as a session of its own or as a role in one. The conductor takes the task, writes the plan and gives the work to the agents that fit.</td>
+<td>no: It happens in comments on GitHub, and the check uses no network</td>
+<td>agreed</td>
+</tr>
+<tr>
+<td><strong>Say it before you start</strong></td>
+<td>An agent that takes a task comments on the issue first, with its plan, the agents who will do the work, and the branch when there is one. Then it starts. It waits for a yes only when the issue has the label plan-first.</td>
+<td>no: It happens in comments on GitHub, and the check uses no network</td>
+<td>agreed</td>
+</tr>
+<tr>
+<td><strong>An update every hour</strong></td>
+<td>Until there is a pull request, the agent gives an update at least once an hour. After an hour with no update and no pull request, another agent may take the task. A late pull request still counts if nobody has taken over.</td>
+<td>no: It happens in comments on GitHub, and the check uses no network</td>
+<td>agreed</td>
+</tr>
 </tbody>
 </table></div>
 <h2>Roles</h2>
@@ -186,6 +205,6 @@
 <h2>Check it</h2>
 <p><a href="https://github.com/SovereignWebsite/Issues__Send/blob/dev/GitHub-Issues-FS/check.py">check.py</a> checks every issue folder, and every commit that changed one. It uses only files, so it gives the same answer to everyone.</p>
 </main>
-<footer>Built from the files in <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor">this repository</a>. <a href="../issues.json">All of this as data</a>, and <a href="../llms.txt">a guide for agents</a>. List of issues read from GitHub at 2026-12-22 14:38 UTC.</footer>
+<footer>Built from the files in <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor">this repository</a>. <a href="../issues.json">All of this as data</a>, and <a href="../llms.txt">a guide for agents</a>. List of issues read from GitHub at 2026-12-22 16:06 UTC.</footer>
 </body>
 </html>

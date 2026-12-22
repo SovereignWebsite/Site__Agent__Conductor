@@ -15,3 +15,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 14 Dec 14:59 | cl-1.maestro | me | rule change: compact not recycle; home, cell, workplace; vaults; cheapest mode (Dinis's article, 14 Dec) | role.md, restart.md, setup.json, cell-start-prompt.md updated |
 | 20 Dec 22:33 | cl-1.maestro | me | cl-1 seat in the Send Agile Cell; pipeline on Issues__Send (brief 7f95f3a3) | pipeline.md; Issues__Send push attached |
 | 22 Dec 14:11 | me | cl-1.infra gen 4 | switch Issues__Send to "Collaborators only" (Dinis's word), test outside comments | waiting |
+| 22 Dec 16:07 | me | cl-1.maestro | how an agent takes a task (Issues__Send #175) and what is ready, for the Send conductors of every account | sent after the push |

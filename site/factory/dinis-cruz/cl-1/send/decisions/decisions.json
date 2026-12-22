@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 15:56 UTC",
+ "checked_at": "2026-12-22 16:06 UTC",
  "waiting": [
   {
    "agent": "cl-1.infra",
@@ -22,6 +22,40 @@
     57,
     59,
     61
+   ]
+  },
+  {
+   "agent": "cl-3.maestro",
+   "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
+   "title": "Let account C's Send conductor and PM take tasks",
+   "context": [
+    "Account C has a list of tasks ready to take: first 81, then 91.",
+    "Its rules say that an agent takes nothing until it has a licence. The licence waits for you to confirm the two lanes.",
+    "You confirmed them to me on issue 15, but its rules want your word in its own session."
+   ],
+   "why": "A yes in my session does not count for its licence.",
+   "unlocks": "Account C starts taking Send tasks.",
+   "say": "Yes, I confirm the lanes of cl-3.send.conductor and cl-3.send.pm. Give them their licences, and let them take ready tasks in Issues__Send as issue 175 says.",
+   "issues": [
+    15,
+    175
+   ]
+  },
+  {
+   "agent": "b.maestro",
+   "session": "session_01Kw9UwFF68a65ZgYuy11P3x",
+   "title": "Let account B's Send conductor take tasks",
+   "context": [
+    "cl-2.send.conductor wakes every four hours and finds nothing it may take.",
+    "It has no licence, because you stopped the licence rounds on account B on 9 December.",
+    "Its focus is QA. It does not build."
+   ],
+   "why": "Only you can lift that stop, in that account.",
+   "unlocks": "The loop on account B starts doing work: 133 is a QA task and is ready.",
+   "say": "Yes, license cl-2.send.conductor for the Send work, and let it take ready tasks in Issues__Send as issue 175 says. When it takes a task, it starts at once and gives an update every hour.",
+   "issues": [
+    175,
+    133
    ]
   },
   {
