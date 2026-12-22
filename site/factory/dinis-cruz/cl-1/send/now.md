@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:00Z
+- Dinis, by voice (~14:58Z): yes to parity as proposed (#12), and the PM should read what the newsroom says about Send and turn it into the strategy and the issues. The PM may add and change issues in GitHub-Issues-FS. cl-1.send.pm added as curator (Issues__Send b0fb119): issues/ only, enforced by the check. Briefed. #18 no longer waits on #12.
+
 ## 2026-12-22 14:58Z
 - Correction on #15 (found by cl-1.maestro): Dinis's "Yeah, confirm." is event 01764456 at 14:53:57Z, not ~14:55Z. For voice answers, cite the event and its own time. cl-1.maestro has relayed it to cl-3.maestro.
 - cl-1.infra will build and commit one workflow for Issues__Send (version, check, build, deploy) and the release workflow, on Dinis's yes in its session.

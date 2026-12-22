@@ -24,7 +24,7 @@
   },
   "curator": {
    "may": [
-    "read GitHub activity on a schedule and bring what was agreed into issues/"
+    "change issues/, and nothing else that is checked"
    ],
    "members": [],
    "note": "The issues maintainer. Not chosen yet. More than one account may do it, one at a time"

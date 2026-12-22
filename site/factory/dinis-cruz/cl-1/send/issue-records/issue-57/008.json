@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 57,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/57",
+ "change": "Curator role in use; counts",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:fd2cf812067bce23383e1dc5808af24e627a26c3d6e225898c5d91200984b3e9",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:00:27Z",
+ "recorded_at": "2026-12-22T15:00:41Z",
+ "related_commit": "b0fb119",
+ "previous_record": "sha256:edce90b9a5f764e2993db1378b698bfdb16cd74cab2be103587a5dd2f5770df5"
+}
