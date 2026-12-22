@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 11,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/11",
+ "change": "Dinis's decision written in: the policy of each site sets the route",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:cc0073235b3f85030cedf519658c82cb46b31af7dea38d67db0e94a292237bb0",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:37:02Z",
+ "recorded_at": "2026-12-22T14:37:04Z",
+ "related_commit": "ca0e3ef",
+ "previous_record": "sha256:9bd2a5dbae3e87f1cdeb0b839985e7db6659210e9746eddb371e29e056fc1f35"
+}

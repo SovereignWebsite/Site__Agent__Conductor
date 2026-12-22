@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 55,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/55",
+ "change": "Issues maintainer described; sharing the job between accounts",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:23f5c52d8e37980c4f65c5026e284b3b9d1836e4bfde46a802bd632795a34bf4",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T14:37:03Z",
+ "recorded_at": "2026-12-22T14:37:04Z",
+ "related_commit": "ca0e3ef",
+ "previous_record": "sha256:726516286071caff0876ca9c1e8d65be191f74652db489967937eef39e057f68"
+}

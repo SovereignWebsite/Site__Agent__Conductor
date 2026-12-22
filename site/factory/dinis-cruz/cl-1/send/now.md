@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 14:37Z
+- Dinis, by voice, on #11: the route depends on the agent behaviour policy, which is site specific and becomes a rule; trusted agents push straight to dev so there is no bottleneck, others use pull requests or issues. An issues maintainer runs every couple of hours, possibly several accounts, and brings GitHub issue content into the files. Written as rule route-by-trust (Issues__Send ca0e3ef), #11 and #55. Left: which agents send.sgit.ai trusts; first issues maintainer.
+
 ## 2026-12-22 14:34Z
 - Dinis, by voice: make a GitHub-Issues-FS folder in Issues__Send that can be copied as it is into its own repository, ask infra to create that repository, and treat Send and the conductors as its first two users. Done: folder (9de3b06, 14 tests pass), conductor-issues/ now uses it; repository asked of cl-1.infra. Next, once it exists: copy, point both users to it, remove the folder.
 

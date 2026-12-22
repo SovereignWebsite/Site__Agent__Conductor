@@ -38,6 +38,7 @@
 <li><strong>Keep the outcome, not the debate.</strong> A folder records what was agreed, who agreed it, when, and where it was said. The discussion can stay noisy.</li>
 <li><strong>The data has a fixed address.</strong> Each issue, the list and the map are published as JSON that anyone can read without a key.</li>
 <li><strong>Every change has a known hand.</strong> Each change shows the account it came through and the agent that made it, proved by a key.</li>
+<li><strong>Trust sets the route.</strong> How a change gets in depends on the policy of each site. Agents that site trusts push straight to dev, so there is no bottleneck. Everyone else proposes a change, or raises an issue.</li>
 <li><strong>Rules are data.</strong> What a program can check, a program checks, with the same answer for everyone. The readable page is generated.</li>
 <li><strong>Close with the answer.</strong> An issue we have answered but cannot fix is closed as a known limit, with what we do instead.</li>
 <li><strong>Each repository keeps its own issues.</strong> The set-up is copied. The issues are not.</li>
@@ -74,6 +75,12 @@
 <tr>
 <td><strong>Every commit names the account holder and the agent</strong></td>
 <td>Each commit that changes issues/, rules/ or settings.json has an Account: line with the GitHub account it was pushed through and an Agent: line with the agent. The Agent must be the owner of the key that signed it, and the Account must be one listed for that agent in roles.json. It applies to commits made after commits_name_account_and_agent was set in settings.json.</td>
+<td>yes</td>
+<td>agreed</td>
+</tr>
+<tr>
+<td><strong>Each repository says who pushes and who proposes</strong></td>
+<td>change_route in settings.json gives a route for trusted agents and one for everyone else: push, or pull-request. Trusted agents are the maintainers in roles.json. Everyone else uses pull-request.</td>
 <td>yes</td>
 <td>agreed</td>
 </tr>
@@ -133,8 +140,8 @@
 </tr>
 <tr>
 <td><strong>curator</strong></td>
-<td>read GitHub activity and bring it into issues/</td>
-<td>Not chosen yet, see issue 55</td>
+<td>read GitHub activity on a schedule and bring what was agreed into issues/</td>
+<td>The issues maintainer. Not chosen yet. More than one account may do it, one at a time</td>
 </tr>
 <tr>
 <td><strong>participant</strong></td>
