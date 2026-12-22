@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 139,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/139",
+ "change": "Levels of protection, and versions for mature components",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:4e853a3e9dd86cd8ef0efeeba75056b11e9f88795738f0fa1d2fda85ef05e285",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T15:51:23Z",
+ "recorded_at": "2026-12-22T15:52:09Z",
+ "related_commit": "e80dd2d",
+ "previous_record": "sha256:83d03b5bb5c88159d16076e6056a5fa2ae74f05acc0688bd3fedebf12dc81110"
+}

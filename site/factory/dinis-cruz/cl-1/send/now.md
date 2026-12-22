@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 15:52Z
+- From Dinis, by voice: mature components get a version of their own beside the main one, and the code has levels with different checks and sign-offs: encryption and the main upload locked down, screens and customers' code free to change. Filed as #152 to #154 under #139 (Issues__Send e80dd2d). The level names core, components, blocks and custom are my proposal. Exact versions (v0.5.105) still open.
+
 ## 2026-12-22 15:49Z
 - From Dinis, by voice: API design and code architecture. Everything as versioned web components, shared by our sites, the examples and any website that embeds Send; /api/latest beside /api/v0/v0.N, where the open version and latest are the same and finished ones are locked; customers' private repositories kept current with ours. Customised versions are a core part of the business. Filed as #139 with #140 to #148, #150 and #151, and #149 under #116 (Issues__Send 3400b4e). Sources from cl-1.maestro are linked there.
 - #13 closed on his yes: GitHub is the way in and the log, the folders are the record. Added to the release v0.2.0.
