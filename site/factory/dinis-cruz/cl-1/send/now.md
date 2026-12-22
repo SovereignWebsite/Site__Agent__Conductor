@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 12:42Z
+- Wake (4h loop): no open issue labelled ready (50 open); no cl-1 tracking issue yet. Nothing claimed. Idle.
+
 ## 2026-12-22 11:54Z
 - Dinis in this session: (1) yes, cl-1.send.website builds the explainer page (AgileCell__App__SGit-Send site/admin/how-it-works/), task sent; (2) asked whether I can edit an issue's main description: done, Issues__Send #11 rewritten with context, picture and ASCII flow; (3) his idea "A check-in for every account" (newsroom, 22 Dec) captured as Issues__Send #50, SEND-C4, under #13, with a picture.
 - Correction: the pictures in #11 and #50 are links, not embedded images: this session's GitHub connection rewrites image markdown to links on write. Not worked round; a person can drag the PNG in.
