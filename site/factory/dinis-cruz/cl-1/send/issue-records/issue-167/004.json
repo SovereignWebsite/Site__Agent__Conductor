@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 167,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/167",
+ "change": "note for Dinis removed; ChatGPT took it",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:b0503cab2eb446fa17dc7147ecc1396a688aa84f52458a5850afc61bb5b214fd",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-22T18:38:52Z",
+ "recorded_at": "2026-12-22T18:39:22Z",
+ "related_commit": "3b62144",
+ "previous_record": "sha256:2521e826d0decc0244b47301447c4576d87aab54772cee63721cf71530202466"
+}

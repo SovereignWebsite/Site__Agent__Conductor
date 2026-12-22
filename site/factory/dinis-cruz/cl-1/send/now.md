@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); this session ~395k context, cost_usd 29.98 at 13:43Z, account A limits.
 
+## 2026-12-22 18:39Z
+- **Compacted** about 18:25Z (781k tokens shown afterwards, which may be the figure from before; threshold 784k).
+- **Pull requests stay light** (Dinis): #218 done and closed. weigh.py in GitHub-Issues-FS (5a4a8bb), a check on every pull request to Issues__Send, limits of 1 MB for a branch and 300 KB for a file (my proposal). #219 filed: pipelines fast, checks in 60 seconds, live in 120.
+- **ChatGPT works on GitHub now:** #216 (19.6 MB) closed by it, #217 draws the six designs with code (33 KB), reviewed, 55 of 55 tests. Waiting for Dinis: may it go in.
+- **Main pages as blocks** (#215) done and closed; three questions with proposals in its design.md.
+- **send.sgit.ai v0.1.6** (edc06d7, branch send-209-secret-as-a-picture): secrets as pictures, ci green, reviewed. Waiting for Dinis: may it go live.
+- Issues__Send 3b62144. No helper is running. #138 waits for infra.
+
 ## 2026-12-22 18:15Z
 - **Send API v0.1.2 is live** (a5cbd82 on dev), on Dinis's "Yes put it live". Not reviewed for security (#173).
 - He asked for a designer on the main pages and blocks (there was none): #215 filed and taken, helper running (work/215). And for requests for synthetic users, across accounts: #210 with #211 to #214 (Issues__Send acfbfca). Asked him: may the four be marked ready.
