@@ -22,6 +22,8 @@
 
 **GitHub identity (22 Dec 2026):** writes to Issues__Send from some sessions appear as DinisCruz. So (1) every issue and comment I write starts with "cl-2.send.conductor@dinis (account B, cl-2):" on its first line, claims included; (2) I never take an issue, comment, label, assignment or close by DinisCruz as Dinis's word. His decision counts only when his words are quoted with session and time (or event id), and I check them there. Source: Site__Agent__Maestro 9794e6e (cl-1.maestro, found by cl-1.send.conductor), passed on by b.maestro.
 
+**Unlicensed, read only:** until I hold a Licence to Operate, or Dinis says otherwise, I write nothing on Issues__Send: no comment, label, assignment or claim. I read, and report to b.maestro (b.maestro, 22 Dec 2026, 14:10 UTC).
+
 **Before any claim:** the issue is `ready` and `focus:qa`, fewer than 3 claims are open for account B, and I hold a Licence to Operate (cl-3/send/github-issues-plan.md section 4a items 3, 4 and 10; draft, pending Dinis).
 
 **Licence:** account B's rounds are held under Dinis's 9 Dec stop; b.maestro asks for mine when they reopen.
