@@ -6,7 +6,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 
 ## 2026-12-23 14:17Z (5)
 - cl-1.security.semgrep read v0.1.20 (918d9ca..963bb62): passes. Known gap: a replaced agent key stays on /contacts/ until tools/people.py runs again; run it before each release.
-- **To do with v0.1.21,** website/data/groups.json, words from cl-1.send.ambassador: (1) logins, "Do chat apps spoil the picture?": say that real chat apps are not tested; (2) the talk buttons say "Contact us".
+- **To do with v0.1.21,** website/data/groups.json, words from cl-1.send.ambassador: (1) logins, "Do chat apps spoil the picture?": say that real chat apps are not tested; (2) the talk buttons say "Contact us" and open agent@riskmandate.ai (contact.talk), with a subject for each page. Dinis chose the address on 5 December; it is no longer a question for him.
 - **With Dinis, because it changes what we offer:** /your-own-version/ and the MSP page say today that we make the version or do the changes. The ambassador wants "This is a plan, and not on offer yet".
 
 ## 2026-12-23 14:17Z (4)
