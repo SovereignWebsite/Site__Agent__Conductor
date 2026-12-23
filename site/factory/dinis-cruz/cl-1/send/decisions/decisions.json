@@ -122,6 +122,12 @@
  ],
  "done": [
   {
+   "when": "2026-12-23 09:39 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "v0.1.14 may go live. It is live since 09:37 UTC."
+  },
+  {
    "when": "2026-12-22 23:22 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
@@ -190,32 +196,28 @@
  ],
  "review": [
   {
-   "title": "The release, v0.1.14: all of it together",
-   "text": "A file or a secret for a passphrase or for one person, your own key, contacts, test agents that any AI can play, a strict policy, words that help, and photos that go on without a question. Tested. The security agent has read all of it: nothing stops the release.",
+   "title": "Live: v0.1.14. Please try it",
+   "text": "A file or a secret for a passphrase or for one person, your own key, contacts, and test agents. The best try: give Crumb's yellow picture and the prompt to ChatGPT in a new, empty chat, and then send Crumb something made up.",
    "links": [
     [
-     "The new send page",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-238/"
+     "Test agents",
+     "https://send.sgit.ai/test-agents/"
+    ],
+    [
+     "The send page",
+     "https://send.sgit.ai/send/"
+    ],
+    [
+     "Your key",
+     "https://send.sgit.ai/keys/"
     ],
     [
      "Contacts",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-241/"
-    ],
-    [
-     "Test agents",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-244/"
-    ],
-    [
-     "Words",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-255/"
-    ],
-    [
-     "Photos",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-259/"
+     "https://send.sgit.ai/contacts/"
     ]
    ],
-   "issue": 238,
-   "ask": "May it go live?"
+   "issue": 245,
+   "ask": "Did ChatGPT open it? And did your phone?"
   },
   {
    "title": "Who answers agent@riskmandate.ai?",
@@ -264,6 +266,18 @@
    ],
    "issue": 175,
    "ask": "Which accounts did you start? Then I look out for them."
+  },
+  {
+   "title": "One try with an access key",
+   "text": "Our Send page says that a file over 4 MB goes into a vault. By the server's code that may fail. Nobody has tried it on the real server.",
+   "links": [
+    [
+     "What to try",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/277"
+    ]
+   ],
+   "issue": 277,
+   "ask": "Can you send a made-up file of 5 MB on send.sgit.ai/send/, and tell me what happened?"
   },
   {
    "title": "Two design reviews say the same about the home page",

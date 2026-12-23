@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 239,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/239",
+ "change": "ChatGPT's review",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:586218670b55a0cffe7045133b7306bed7d94c5d9e6c2055a4f7c7a489395a73",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-23T09:38:26Z",
+ "recorded_at": "2026-12-23T09:39:02Z",
+ "related_commit": "23e3d3e",
+ "previous_record": "sha256:499939a600cd312c9d48d0646385b210b2275f4b3807d91fab8f711d2988d8ca"
+}

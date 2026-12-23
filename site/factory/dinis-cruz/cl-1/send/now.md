@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 09:39Z
+- **v0.1.14 is live** (site dev b7a0c01, API v0.1.3 bbbff1f), on Dinis's words here, about 09:25Z: "Yes go live". Live at 09:37Z. GitHub's machines have wider letters: the first screen of the home page and the top bar did not fit there. Repaired in the page before the release, and the tests try wide letters now. Tried live: 14 pages, a secret for one person between two browsers, Crumb opened a message with the published key, an ordinary photo; no errors.
+- Closed: 81, 133, 238, 241, 244, 246, 247, 255, 259, 261. #245 (the round trip with an AI) is ready for every account.
+- Next version, v0.1.15: #265, #267, #273, the Prices page (three reviews agree), and what the second turns find. The counting (#206) moves onto it on Dinis's yes.
+- Dinis: #72, the privacy text of #206, who answers agent@riskmandate.ai, the first button of the home page, #277 (one try with an access key), the film, gen 2 of cl-1.send.website.
+
 ## 2026-12-23 08:44Z
 - Wake: four pull requests taken in (268, 269, 272 by ChatGPT; 270 by account B). **The review pipeline works** (#194): account B sent two carousels back with exact words, and ChatGPT changed them within the hour. #271, about my numbers page, was right: changed and closed.
 - Nothing is added to v0.1.14, and no new version is begun before it is live. It waits for Dinis's yes.
