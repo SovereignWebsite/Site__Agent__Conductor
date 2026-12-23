@@ -49,3 +49,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 23 Dec 01:34 | me | cl-1.security.semgrep | re-check of 562e5ea | asked |
 | 23 Dec 01:35 | me | cl-1.send.website | 255, sixteen changes in words | sent |
 | 23 Dec 02:42 | me | cl-1.security.semgrep | read v0.1.13 | asked |
+| 23 Dec 05:03 | me | cl-1.security.semgrep | read v0.1.14, f745363..4babcaf | asked |

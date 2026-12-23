@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 261,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/261",
+ "change": "comment: done in v0.1.14",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:053b7cbb37d8b528ed0a3716837236a73d2db9dd800f3d698d311a31c7e3277c",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-23T05:03:45Z",
+ "recorded_at": "2026-12-23T05:03:55Z",
+ "related_commit": "e07aeba",
+ "previous_record": "sha256:4b39a63c4598cd1f6fa416704f105a81d2f04a237a7b871fd372048836ed9ed4"
+}

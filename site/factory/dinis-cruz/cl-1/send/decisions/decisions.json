@@ -190,44 +190,44 @@
  ],
  "review": [
   {
-   "title": "A file or a secret, for a passphrase or for one person: v0.1.11",
-   "text": "Built and tested, not live. The send page is shorter, and you can make your own key. The security agent has read the code: nothing stops the release.",
+   "title": "The release, v0.1.14: all of it together",
+   "text": "A file or a secret for a passphrase or for one person, your own key, contacts, test agents that any AI can play, a strict policy, words that help, and photos that go on without a question. Tested. The security agent has read all but the last part, and reads that now.",
    "links": [
     [
-     "What it does",
+     "The new send page",
      "https://sovereignwebsite.github.io/Issues__Send/issues/send-238/"
+    ],
+    [
+     "Contacts",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-241/"
+    ],
+    [
+     "Test agents",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-244/"
+    ],
+    [
+     "Words",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-255/"
+    ],
+    [
+     "Photos",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-259/"
     ]
    ],
    "issue": 238,
    "ask": "May it go live?"
   },
   {
-   "title": "Contacts, and test agents that any AI can play: v0.1.12",
-   "text": "Built, not live. An AI got a key as a picture and one prompt, opened a locked message and sent a locked answer back. It goes on top of v0.1.11. The security agent found three things. They are repaired, and it checked them again.",
+   "title": "Who answers agent@riskmandate.ai?",
+   "text": "The page about access keys says to write there. An invented visitor saw a name that is not ours, took it for a trick, and left.",
    "links": [
     [
-     "Test agents",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-244/"
-    ],
-    [
-     "The first try",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/245"
+     "What happened",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-212/work/cl-2.md"
     ]
    ],
-   "issue": 244,
-   "ask": "May it go live with v0.1.11?"
-  },
-  {
-   "title": "Sixteen changes in words: v0.1.13",
-   "text": "From what invented visitors stopped at. The secret page works with the internet off, and now says so. It goes live with the other two.",
-   "links": [
-    [
-     "The list",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-255/"
-    ]
-   ],
-   "issue": 255,
-   "ask": "May all three go live together?"
+   "issue": 212,
+   "ask": "May the page say who that is, or do you want another address?"
   },
   {
    "title": "A film of 30 seconds, by ChatGPT: \"One night only\"",
