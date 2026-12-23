@@ -47,7 +47,7 @@
       "cell": "AgileCell__App__SGit-Send",
       "start_prompt": "start-prompts/cl-3.send.pm-gen1.md (9297893)",
       "started": "2026-12-19T11:53Z",
-      "state": "R1 given by Dinis in its session 16:53:42Z 22 Dec (event 6b8fbcc1, as it reports); licence to be issued; prepares account C's three tasks (#165, #138, #81)"
+      "state": "gen 1 licensed (6a63b26), at its 600k mark 23 Dec 09:26Z: takes nothing new; gen 2 asked of cl-3.maestro"
     }
   ],
   "state": "licensed; #239 taken 09:30Z 23 Dec (cl-3.send.pm reviewing); hand-in route asked of cl-3.maestro",
