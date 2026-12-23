@@ -176,7 +176,7 @@
  "review": [
   {
    "title": "A file or a secret, for a passphrase or for one person: v0.1.11",
-   "text": "Built and tested, not live. The send page is shorter, and you can make your own key. The security agent reads the code now.",
+   "text": "Built and tested, not live. The send page is shorter, and you can make your own key. The security agent has read the code: nothing stops the release.",
    "links": [
     [
      "What it does",
@@ -184,7 +184,7 @@
     ]
    ],
    "issue": 238,
-   "ask": "May it go live, when the security agent finds nothing serious?"
+   "ask": "May it go live?"
   },
   {
    "title": "Bring in another account: the prompt",

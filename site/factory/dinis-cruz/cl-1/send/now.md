@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 00:40Z
+- **Round 3 of the security review: nothing stops v0.1.11.** SEND-12 and SEND-13 are changed, new commit b6d3bd0 on send-238-and-182 (the clone for contacts still stands on 12f747c). Only Dinis's yes is missing; the steps are in the entry below.
+
 ## 2026-12-23 00:31Z
 - **v0.1.11 is ready, not live:** site branch send-238-and-182 (12f747c, one commit on v0.1.10 ec19ed6), API branch send-238-one-person (bbbff1f, CI green). All our tests pass here. **To release, on Dinis's yes:** (1) wait for round 3 of cl-1.security.semgrep; (2) push the API branch to dev of SGit-AI__Website__Send__API and check https://api.send.sgit.ai/v0.1.3/ live; (3) run the site's CI again; (4) fast-forward the site's dev (brings v0.1.10 too); (5) check live. Then close 133, 246, 247, and look at 238.
 - The test that failed by chance (#219) showed a real mistake in the page, repaired in v0.1.11.
