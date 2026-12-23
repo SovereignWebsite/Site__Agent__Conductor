@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-23 23:40Z
+- **New work, read at source:** Dinis, 23 Dec, 23:35:33Z, event 1cb4b171 in cl-1.send.conductor's session: access keys as pictures in the private vault, "So I have a place to go and get those images to test and to distribute."
+- **tools/make-cards.mjs is ready and tried,** with made-up keys and the code of the service (522192c) in memory on this machine. 10 keys with 20 uses each in 15 seconds; every picture was read back and opened. No key and no words in the output, the server's log or the list. When the service fails half way, it says how many were made for certain and keeps the folder.
+- **Not tried:** the real service, and putting the folder into a vault. sgit needs an access token for that, and this environment does not reach a vault server.
+- **The idea for the daily limit holds in memory:** a key that was used up works again after its limit is raised above its count. Still to see on the real service.
+- **The control key is still not saved.** The second form closed with no answer too. Waiting for Dinis: the key, and his yes to the number of keys and their uses.
+- Joiner review: pass at e3015d9 (Site__Agent__JML 1074d8f). The three AWS and Google variables here hold the platform's placeholder, not keys.
+
 ## 2026-12-23 15:26Z
 - **The credential form closed with no answer** (this session's worker restarted). Nobody refused it. No key is saved, so nothing has been read on the service.
 - **Area rebuilt** from the account A templates, for the joiner review (Site__Agent__JML 0042f71). The basis is read at source: event 4105abfc, 15:10:26Z.

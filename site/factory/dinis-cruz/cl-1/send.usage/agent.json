@@ -21,10 +21,10 @@
     "signing_fingerprint": "sha256:adf3d78ad6671a14",
     "note": "A session key: it ends with this session."
   },
-  "state": "set-up: key and area done; no reading of the service yet; nothing changed on the service",
+  "state": "set-up done, joiner review passed; the program for access keys as pictures is ready; nothing read or changed on the service",
   "waiting_on": [
     {
-      "what": "the control key for admin.send.sgraph.ai, saved through the credential form. The first form closed with no answer; asked again",
+      "what": "the control key for admin.send.sgraph.ai, saved through the credential form (two forms closed with no answer)",
       "who": "Dinis Cruz",
       "since": "2026-12-23T15:15Z"
     },
@@ -34,15 +34,20 @@
       "since": "2026-12-23T15:15Z"
     },
     {
-      "what": "joiner review: answers to conditions US1 to US4 sent",
-      "who": "cl-1.jml@dinis",
-      "since": "2026-12-23T15:15Z"
+      "what": "how many access keys to make as pictures, and with how many uses",
+      "who": "Dinis Cruz",
+      "since": "2026-12-23T23:40Z"
     },
     {
       "what": "licence",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-23T15:15Z"
+    },
+    {
+      "what": "which private vault the pictures go to, its server, and how this session may write to it",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-23T23:40Z"
     }
   ],
-  "updated": "2026-12-23T15:26Z"
+  "updated": "2026-12-23T23:40Z"
 }
