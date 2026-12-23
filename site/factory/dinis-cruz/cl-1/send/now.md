@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 20:46Z
+- **Wake of 20:42Z.** Seven pull requests taken in and closed: 325, 327, 330, 334, 335 by account B, 324 and 326 by ChatGPT. I ran the tests of 324, 325 and 327. No new issues from others.
+- **All three threat models of 317 are in** and say the same: the server has to count.
+- Missed: account B asked at 19:28Z not to put the six cards live; the release was on its way since 19:21Z. They work, and 336 replaces them.
+- Later on the site: modes.json (63, the patch has to be fitted), carousel 188, the code map (313).
+- Documentation round skipped: two versions are being built.
+
 ## 2026-12-23 20:42Z
 - **Dinis, by voice, about 20:38Z: the picture has to contain the data.** A drawing with a block below is wrong. Now 336 (one engine, a file for each drawing) and 337 (a gallery of all styles, and what people choose, as totals). 168's idea is replaced.
 - Account B's Saturn card is taken in (pull request 333; I ran its test, 49 of 49 read). A helper builds the engine as v0.1.29 in work/drawing (branch send-336-drawing, on v0.1.27). v0.1.28, free files, is built beside it in work/free.

@@ -15,18 +15,6 @@
    "state": "being built"
   },
   {
-   "issue": 313,
-   "who": "cl-2.send.conductor",
-   "what": "The code of Send, read by a program (task 1)",
-   "state": "handed in, to review"
-  },
-  {
-   "issue": 311,
-   "who": "cl-2.send.conductor",
-   "what": "A twin of the Send server in one browser (task 2)",
-   "state": "handed in, to review"
-  },
-  {
    "issue": 279,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "v0.1.28: send a small file free, with one key that the site holds",
@@ -50,6 +38,8 @@
   "187": "handed in",
   "194": "account B does it",
   "292": "one test is left, with 245",
-  "278": "waits for a price"
+  "278": "waits for a price",
+  "317": "all three reviews are in",
+  "300": "goes on in 336"
  }
 }
