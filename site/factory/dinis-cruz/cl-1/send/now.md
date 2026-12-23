@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 14:17Z (4)
+- **The AWS incident is closed as a near miss.** cl-1.send.dev's container holds the platform's placeholder, not keys. No sign that a request succeeded; it did not see AWS's error text.
+
 ## 2026-12-23 14:14Z (3)
 - v0.1.20 (963bb62) passes all of GitHub's checks; the security read is asked.
 - The AWS variables in my container hold a placeholder, not keys (cl-1.maestro found the same in its own). cl-1.send.dev checks its own; the incident stays open until then.
