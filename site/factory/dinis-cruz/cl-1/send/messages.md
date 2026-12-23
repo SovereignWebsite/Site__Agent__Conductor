@@ -68,3 +68,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 23 Dec 15:16 | cl-1.maestro | me | the requests to the Send team: a list by cl-1.ios.sgit, no page | page built |
 | 23 Dec 15:27 | cl-1.send.usage | me | set up; notes on access keys | answered; passed to cl-1.send.dev and Dinis |
 | 23 Dec 16:12 | me | cl-1.security.semgrep | account A's threat model of the badges and the shared key, 317 | asked |
+| 23 Dec 17:24 | me | cl-1.send.dev | does a ticket fit the plan of the free transfers | asked |

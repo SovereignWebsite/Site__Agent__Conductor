@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 17:24Z
+- **v0.1.25 is green** (94547cb); its security read is asked. v0.1.22 to v0.1.24 wait for Dinis.
+- Four pull requests taken in as 13824e3 (319, 321, 322 by ChatGPT, 320 by account B) and closed. **The twin of Google Drive** and the first map of the use cases are in; I ran their tests.
+- **The two threat models change the plan of #316:** no shared key, a ticket from the server for each free file, an address of its own, and badges that open nothing. With Dinis. cl-1.send.dev is asked if it fits.
+
 ## 2026-12-23 17:19Z
 - **v0.1.25 is built** (branch send-300-cards, 94547cb, on top of v0.1.22, v0.1.23 and v0.1.24): the drawn cards, the menus of two designs, the strict page opens secrets, the Theme menu tells the truth. GitHub's checks run, the security read is asked. v0.1.22 to v0.1.24 have passed both.
 - All four together weigh 1,206 KB as one commit, over our limit of 1,000. No large file: the menu and the foot changed, so every page did. Two releases of two versions each stay under it, or once over it.
