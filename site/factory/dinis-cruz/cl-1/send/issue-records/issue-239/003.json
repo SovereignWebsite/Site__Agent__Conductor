@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 239,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/239",
+ "change": "account A's review in the table",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:358436a4d6c477bd1c22ffa2b0500b7b45885553e0d2baee310a8d16aa07bf6c",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-23T00:46:51Z",
+ "recorded_at": "2026-12-23T00:46:59Z",
+ "related_commit": "18f1586",
+ "previous_record": "sha256:c568bd7c2d878459c1223a210b96bbe98663d37c93dd4bc89562570ec7cfa583"
+}

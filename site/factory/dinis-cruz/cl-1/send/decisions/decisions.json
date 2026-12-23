@@ -203,8 +203,8 @@
    "ask": "Which accounts did you start? Then I look out for them."
   },
   {
-   "title": "The first design review, by account B",
-   "text": "One page, five changes in order. The first one is for you: \"Send a file\" is the main button on the home page, and it ends at an access key that we make by hand. \"Share a secret\" works at once, for everybody.",
+   "title": "Two design reviews say the same about the home page",
+   "text": "Accounts A and B looked on their own, and both put this first: \"Send a file\" is the main button on the home page, and it ends at an access key that we make by hand. \"Share a secret\" works at once, for everybody.",
    "links": [
     [
      "Read it",
