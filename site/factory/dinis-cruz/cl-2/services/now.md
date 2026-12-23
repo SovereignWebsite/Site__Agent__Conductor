@@ -5,6 +5,13 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-23 21:55Z (gen 4)
+
+- rec-32: the video agent reports a new ask from Dinis tonight (via editor-6, which declined it at over 500k tokens). Assigned to editor-2 gen 3 (~169k tokens, idle), so no new session. I asked the video agent for Dinis's words and event id.
+- rec-28 (editor-3) and rec-29 (editor-2) are both parked on one thing: the address of the hospital's LinkedIn post, from Dinis.
+- rec-27 and rec-30 are live per b.social, but editor-6 has had no v1.0 verdict; I asked the video agent to confirm its checks passed before release.
+- F-0046 dev wrote to cl-2.send.conductor. Gaps it reports against Dinis's idea: no colour legend inside the picture, a fixed test pattern rather than arbitrary data, and no error correction (4 KiB failed at JPEG 70). Passed to b.maestro.
+
 ## 2026-12-23 19:28Z (gen 4)
 
 - F-0046 now matters for Send. Dinis in b.maestro's session (23 Dec, relayed) wants Send's picture cards to carry the scrambled bytes inside the picture, with the colour code in the picture as the formula to decode, as the F-0046 study does. I asked cl-2.f-0046.dev to write to cl-2.send.conductor (session_01Kw9UwCZhyz7xjcztF63RSX) today with the method, capacity, what survives and the code paths (branch wip/f-0046-site, 348d0a8).
