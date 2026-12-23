@@ -93,6 +93,8 @@
 
 - 13:46Z security gen 6 PRE-LICENCE pass of 0f5af01 (commit 3524eca, file hash e5a9808f2f0e7332, tree 1502eceaa65f51d00b49d43898797cca5a1e3364); with 010a615 covers ba31ad2..0f5af01. Observability may land; merged tree must equal 1502ecea.
 
+- 13:47Z observability landed Site__Template__Observability dev 6c01ffe (signed --no-ff of ba31ad2..0f5af01). I checked: tree 1502eceaa65f51d00b49d43898797cca5a1e3364 equals security's attested tree. Keeper has the files (client/v1.5.0/sg-obs.js, sites/mykneescore.health.sovereignweb.site/sg-obs-config.js) and OV15-R1; ships next through both reviewers. OV15-N3 test follows as a small separate change.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
