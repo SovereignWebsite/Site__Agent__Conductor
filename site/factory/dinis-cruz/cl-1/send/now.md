@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 18:44Z
+- **Wake of 18:42Z.** One pull request, 323 by account B: the first quality pass (#314), three real faults on /open/. Taken in and closed. No new issues.
+- **v0.1.22 to v0.1.25 have passed every check and the security read,** and wait for Dinis since 17:24Z.
+- A helper builds v0.1.26 in work/quality: that pass on today's code, and the nine small faults of #293.
+- cl-1.send.dev: tickets fit its plan for the free transfers, and save the shared key. With Dinis, also whether free files get a domain of their own.
+- cl-1.send.usage waits for its key.
+
 ## 2026-12-23 17:24Z
 - **v0.1.25 is green** (94547cb); its security read is asked. v0.1.22 to v0.1.24 wait for Dinis.
 - Four pull requests taken in as 13824e3 (319, 321, 322 by ChatGPT, 320 by account B) and closed. **The twin of Google Drive** and the first map of the use cases are in; I ran their tests.

@@ -237,8 +237,8 @@
  ],
  "review": [
   {
-   "title": "Ready to go live: v0.1.22 to v0.1.24",
-   "text": "Use cases with the product on the page, secrets only as pictures, debriefs, the bug bounty page with security.txt, and badges. Every check has passed, and the security read too. The drawn cards, v0.1.25, are being checked.",
+   "title": "Ready to go live: v0.1.22 to v0.1.25",
+   "text": "Use cases with the product on the page, secrets only as pictures with six drawn cards, debriefs, the bug bounty page with security.txt, and badges. Every check has passed, and the security read too.",
    "links": [
     [
      "Use cases, 303",
@@ -263,6 +263,22 @@
    ],
    "issue": 243,
    "ask": "Shall I build the opener, or take the five off?"
+  },
+  {
+   "title": "Free transfers: tickets, and no shared key",
+   "text": "Two threat models say the same: badges cannot protect a key. So the server gives a ticket for one small file, while there is room in this hour. To stop one person from taking them all, it knows a visitor for one day by a scrambled address, and then forgets it. Free files would live at an address of their own, so that bad files cannot harm sgit.ai.",
+   "links": [
+    [
+     "The proposal",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/316"
+    ],
+    [
+     "The threat models",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/317"
+    ]
+   ],
+   "issue": 316,
+   "ask": "Shall it be built like this? And a domain of its own, or a part of sgit.ai?"
   },
   {
    "title": "Give the usage agent its key",
