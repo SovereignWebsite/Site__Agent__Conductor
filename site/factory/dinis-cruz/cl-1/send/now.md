@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 06:44Z
+- Wake: four pull requests taken in (262 to 264 by ChatGPT: a drawing kit and two carousels; 266 by account B). #189 closed. New: #265 (letters and bytes), #267 (a page for agents), both for the version after v0.1.14. Account B has done every task for every account.
+- cl-1.security.semgrep read all of v0.1.14: nothing stops it. **Everything waits for Dinis's yes.**
+
 ## 2026-12-23 05:03Z
 - **The release is v0.1.14:** branch release-v0.1.14 (7ed8734), one commit on the site's dev (8a60b07), the same files as 4babcaf. It replaces v0.1.10 to v0.1.13. 1,060 KB, 60 over our own limit, because it is five versions. cl-1.security.semgrep reads the last part. **Steps on Dinis's yes:** (1) push send-238-one-person (bbbff1f) of the API to its dev, check api.send.sgit.ai/v0.1.3/ live; (2) run the CI of release-v0.1.14 again, all green; (3) fast-forward dev to it; (4) check live; (5) close 133, 241, 244, 246, 247, 255, 259, 261, look at 238 and 182; ask for 245 and the second turns.
 

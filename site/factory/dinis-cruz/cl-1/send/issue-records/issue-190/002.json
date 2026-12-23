@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 190,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/190",
+ "change": "the carousel is in",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:597a0f2180f3f0722fb28ec7493014f184c89eeab991b72e5aca50ae82f5eba8",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-23T06:44:06Z",
+ "recorded_at": "2026-12-23T06:44:39Z",
+ "related_commit": "5225822",
+ "previous_record": "sha256:183f0f1ebbeb7c9956f8447dfc4d634f755f1c50313986a294a7ad59222e6bb9"
+}
