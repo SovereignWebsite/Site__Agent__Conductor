@@ -42,3 +42,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 22 Dec 23:39 | me | cl-1.send.website | 246, by ChatGPT: the words on the pages for groups | sent |
 | 22 Dec 23:40 | cl-1.security.semgrep | me | round 2: SEND-7 to SEND-11 | filed as 247 and 248, two into 238 |
 | 23 Dec 00:40 | cl-1.security.semgrep | me | round 3: nothing stops v0.1.11; SEND-12, SEND-13 | both changed |
+| 23 Dec 00:42 | me | cl-1.send.ambassador | account A's design review, 239 | offered |

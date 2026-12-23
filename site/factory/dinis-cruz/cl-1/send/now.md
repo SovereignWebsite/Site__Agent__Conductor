@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 00:42Z
+- Wake (every two hours): no open pull request in the three repositories, no new issue, no new claim. Account A's design review (#239) offered to cl-1.send.ambassador. Being worked on for this account: #241 and #244 (one helper). Waiting for Dinis: v0.1.11, #72, the privacy text of #206.
+
 ## 2026-12-23 00:40Z
 - **Round 3 of the security review: nothing stops v0.1.11.** SEND-12 and SEND-13 are changed, new commit b6d3bd0 on send-238-and-182 (the clone for contacts still stands on 12f747c). Only Dinis's yes is missing; the steps are in the entry below.
 
