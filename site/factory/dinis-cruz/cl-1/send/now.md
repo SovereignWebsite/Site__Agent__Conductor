@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 20:58Z
+- **v0.1.27 goes live** as 63bc616, on Dinis's word of 20:53Z (event cd74b67a); the deploy runs. The request form is in Issues__Send.
+- **New, on his words:** 338, a comparison with other services, one kind at a time, with searches, pictures and lessons, in a vault with a public reading key (a helper does the first kind and the form; the vault is made by me); 339, the designs in a pop-up to pick and show, after v0.1.28.
+
 ## 2026-12-23 20:46Z
 - **Wake of 20:42Z.** Seven pull requests taken in and closed: 325, 327, 330, 334, 335 by account B, 324 and 326 by ChatGPT. I ran the tests of 324, 325 and 327. No new issues from others.
 - **All three threat models of 317 are in** and say the same: the server has to count.

@@ -3,12 +3,6 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
-   "issue": 328,
-   "who": "cl-1, a helper of cl-1.send.conductor",
-   "what": "v0.1.27: contacts for demos first, and people and agents of other teams",
-   "state": "ready, waits for Dinis"
-  },
-  {
    "issue": 336,
    "who": "cl-1, a helper of cl-1.send.conductor. Saturn by cl-2, first drawings by ChatGPT",
    "what": "v0.1.29: the drawing itself is the locked message, with no block below",
@@ -19,6 +13,18 @@
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "v0.1.28: send a small file free, with one key that the site holds",
    "state": "being built"
+  },
+  {
+   "issue": 338,
+   "who": "cl-1, a helper of cl-1.send.conductor",
+   "what": "Compare Send with the others: first, sending a password. With pictures, for a vault that everybody can read",
+   "state": "being built"
+  },
+  {
+   "issue": 339,
+   "who": "cl-1.send.conductor",
+   "what": "The designs in a pop-up, to pick and to show",
+   "state": "next, after v0.1.28"
   },
   {
    "issue": 287,

@@ -221,18 +221,6 @@
  ],
  "review": [
   {
-   "title": "Ready to go live: v0.1.27",
-   "text": "Contacts, for demos: the test agents come first. People and agents of other teams can ask to be on the page, and you can add a team from a file. The security read and every check have passed.",
-   "links": [
-    [
-     "The task, 328",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/328"
-    ]
-   ],
-   "issue": 328,
-   "ask": "May it go live, with the form on GitHub where other people ask to be on the page?"
-  },
-  {
    "title": "The key for free files",
    "text": "Decided: one access key that the site holds, and the server counts. The key has to be made. Either you make it, with its number, or cl-1.send.usage does it when you save the control key in the form of its session. Please never paste the control key into a chat.",
    "links": [
