@@ -97,6 +97,8 @@
 
 - 13:48Z programme.dev: My Knee Score v0.1.51 (fork visits, e32ea1c) pass, final; OV15-R1 closed there, so template 0f5af01 final too. MK51-R1 low: privacy names two of the four copies counted. Record d74f0c1. Security scan of v0.1.51 next, then keeper lands and verifies live.
 
+- 13:50Z keeper: v0.1.51 in review with both as obs-1.5.0-hosts e2eb9dd..2c2bd09 (programme.dev's pass named e32ea1c; if the tip moved, the delta needs both passes before landing); client and config byte-identical to template 6c01ffe; OV15-R1 met.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
