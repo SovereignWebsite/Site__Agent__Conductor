@@ -21,9 +21,11 @@ site/keys/cl-1.send.conductor.json, published 603d367, signing sha256:2923460218
  The hand-over state below and now.md are kept current as I go, so a compaction or a broken session loses nothing.
 
 ## Hand-over state
-Gen 1, 23 Dec 2026 14:12Z. The newest state is always the top of now.md; this is what does not change every hour.
-- Work is in SovereignWebsite/Issues__Send (dev). Only keys in rules/roles.json may change issues/: the work of others comes in as my signed commit that names the maker.
-- Live site: SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai, v0.1.18, fc8ddc9). Code: SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai, aae8ebc). Each release needs Dinis's yes in this session.
-- Built, not live: v0.1.19 (branch send-72-google, 918d9ca, Google Drive), v0.1.20 (send-243-people, 963bb62, contacts). In the making: v0.1.21 (use cases, 303) and v0.1.22 (tools, 304).
-- Scheduled wake trig_01CB36pqoBzUzHp9cUhExGJ3, every two hours at 42: pull requests, new issues, tasks, one documentation round (291). On a wake never go live, start sessions, spend money or contact people outside.
-- Children: cl-1.send.dev (session_018yvwtLwcNFcGjpzds8BjmC, on 287), cl-1.send.website (session_018yvwtR6rMk7BRgo6hhC9AV), cl-1.send.pm (session_018yvwtLLHqzqGkQEHAfFmz1). What waits for Dinis: decisions/decisions.json.
+Gen 1, 23 Dec 2026 19:20Z. The newest state is always the top of now.md; this is what does not change every hour.
+- Work is in SovereignWebsite/Issues__Send (dev). Only keys in rules/roles.json may change issues/: the work of others comes in as my signed commit that names the maker, then their pull request is commented and closed.
+- Live site: SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai, v0.1.21, 171b793). Code: SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai, release v0.1.3). Each release needs Dinis's yes in this session, and goes as one signed commit on dev.
+- Built, not live, each on the one before: v0.1.22 (send-v0.1.22, 7bd2f8a), v0.1.23 (send-318-bounty, 5ef0f8a), v0.1.24 (send-316-badges, 8a6f8b2), v0.1.25 (send-300-cards, 94547cb), v0.1.26 (send-314-quality, f5759ce).
+- Overview for Dinis: status/ (status.json, build.py). What waits for him: decisions/decisions.json.
+- Scheduled wake trig_01CB36pqoBzUzHp9cUhExGJ3, every two hours at 42: pull requests, new issues, tasks, one documentation round (291), the status page. On a wake never go live, start sessions, spend money or contact people outside.
+- Children: cl-1.send.dev (session_018yvwtLwcNFcGjpzds8BjmC, 287), cl-1.send.website (session_018yvwtR6rMk7BRgo6hhC9AV), cl-1.send.pm (session_018yvwtLLHqzqGkQEHAfFmz1), cl-1.send.ambassador (session_018yvwtPFTDMdpCHoURdDtJT), cl-1.send.usage (session_018yvwtLnatUnns3wJYjebLG, waits for the control key).
+- The compaction hook may name a child's area (send.usage) as mine: this folder, send/, is mine.

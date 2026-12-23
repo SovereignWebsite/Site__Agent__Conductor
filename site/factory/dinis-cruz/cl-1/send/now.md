@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 19:20Z
+- **Compaction** at about 19:17Z, 783k tokens before. Files read again, restart.md brought up to date. The hook named send.usage as my area; cl-1.infra is told.
+- cl-1.send.dev: a test holds the order of the key check in the new server (AgileCell__Backend__SGit-Send 73419c1). Its report, 151 tests pass; I did not run them.
+- GitHub's checks on v0.1.26 are still running.
+
 ## 2026-12-23 19:12Z
 - **v0.1.26 is built** (branch send-314-quality, f5759ce, on top of v0.1.25): account B's quality pass and the nine faults of #293. Checks run, the security read is asked. One request to dev.send.sgraph.ai to try the check of the access key; nothing was made there.
 
