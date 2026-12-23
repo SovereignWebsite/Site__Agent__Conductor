@@ -83,6 +83,8 @@
 - 13:41Z context compacted (about 783k tokens before; reloaded from this file and restart.md).
 - 13:43Z observability asked for two reviews of SovereignWebsite/Site__Template__Observability review/client-v1.5.0-host (8718f12): sg-obs client v1.5.0 (location.host in every note), drain per-host report (tools/obs_lib.py, three new tests), My Knee Score's hosts and config for test.mykneescore.com and mykneescore.com. Basis read at source: Dinis, observability's session, 13:39:02Z, event 4a1b004c, "ok, can you do the fixes so that we get the logs from test.mykneescore.com and mykneescore.com". Routed to cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx), then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM); observability given both ids. Keeper ships the client and config after both pass.
 
+- 13:43Z fork PR helper (session_015gaHddBuEghFUcZcPkXqFX): Dinis approved in its session; steps 1 to 3 done (fork dev dbd14a3, upstream dev e2eb9dd, tree 178193fe matches, local commit 2573038 on mykneescore-v0.1.50, check.sh passes, _site names https://test.mykneescore.com). Push refused 403: no Claude GitHub access to SportsHealing/Site__Health__MyKneeScore (push:false). Needs an owner of the SportsHealing org to install the Claude GitHub App on that repository, or GitHub reconnected on claude.ai; then Dinis asks the helper again. Nothing merged or changed. Helper kept, not archived.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
