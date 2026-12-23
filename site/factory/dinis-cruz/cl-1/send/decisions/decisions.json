@@ -155,6 +155,12 @@
  ],
  "done": [
   {
+   "when": "2026-12-23 13:19 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "Versions v0.1.17 and v0.1.18 may go live. They are live since 13:42 UTC."
+  },
+  {
    "when": "2026-12-23 10:18 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
@@ -241,12 +247,16 @@
  ],
  "review": [
   {
-   "title": "Live: v0.1.15. Five designs of the home page",
+   "title": "Live: v0.1.18. Five designs of the home page, and plain words",
    "text": "Today's page, One thing, By post, Workbench and The picture. Try them on your phone and on a computer.",
    "links": [
     [
      "Compare them",
      "https://send.sgit.ai/designs/"
+    ],
+    [
+     "When something goes wrong",
+     "https://send.sgit.ai/learn/problems/"
     ]
    ],
    "issue": 115,

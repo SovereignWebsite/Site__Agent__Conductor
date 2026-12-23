@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 13:44Z
+- **v0.1.17 and v0.1.18 are live** (site dev fc8ddc9), since 13:42Z, on Dinis's words here: "Put both live". Plain words on the whole site, one line stays: no outside security review yet. A page for when something goes wrong. Large text fits. Live check: 18 pages at two sizes, no problem.
+- Closed: 284. Ready for any account: 293 (nine small faults). Round 1 of the documentation is done (#291).
+- With Dinis: the API key (#72), the repository for Send's server (#287), the limits of #279.
+
 ## 2026-12-23 12:44Z
 - Wake: three pull requests taken in as ed4f4e7 (282 and 285 by ChatGPT, 283 by account B). **The round trip with an AI works** (#245, account B). New: #292, six small changes. #284 has its folder.
 - **v0.1.17 is ready** (a8f6d03, all checks green) and waits for Dinis's yes. /latest/ is live since 12:22Z.
