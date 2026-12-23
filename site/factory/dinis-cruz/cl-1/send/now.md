@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 19:41Z
+- **v0.1.27 is built** (contacts, 328; branch send-328-contacts). GitHub's checks run, the security read is asked. At its go-live, put the request form contact.yml into Issues__Send/.github/ISSUE_TEMPLATE: it waits in the scratchpad.
+- New, free to take: 331, open as a test agent with one press, for demos.
+
 ## 2026-12-23 19:36Z
 - **Live: v0.1.22 to v0.1.26,** as 391bb98, on Dinis's word of 19:19Z (event f8a80b74). Checked on the live site: 35 pages at two widths, no problems. 293 and 296 are closed.
 - **Dinis's answers, 19:19Z:** the address for security reports is read; a domain of its own for free files is parked (329); contacts are mainly for demos, and other people and teams shall be on the page (328, a helper builds v0.1.27 in work/others). He asked where to read about the free transfers: the plan is in 279 now. His yes to it is open.
