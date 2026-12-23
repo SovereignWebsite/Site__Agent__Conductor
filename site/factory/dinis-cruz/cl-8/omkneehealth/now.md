@@ -75,6 +75,9 @@
 - 17:14Z programme.dev gen 4 passed full range 3dc20f2..006b506 (record 6b35b1d). Infra gen 9 (session_015gaHddTsvG9kJ8LG6Fc44Q) put the site-address hook in all four seeds on IaC branch work/cl-8.factory-seed-site-address (same four lines); lands on Dinis's merge in infra's session. v0.1.50 waits on security.
 - 17:28Z v0.1.50 live (dev e2eb9dd; both reviewers final; 194 files). Fork PR prepared by the keeper (SportsHealing/Site__Health__MyKneeScore, branch mykneescore-v0.1.50 from fork dev dbd14a3, tree 178193fe, check.sh 77 tests). Read at source: "Build steps 1 and 2" (830da59e, 17:01:08Z). The PR instruction (3c77b555, 17:02:18Z, sent mid-turn) cannot be read at source (event not found), so asked Dinis to confirm here before starting the helper.
 
+## 23 Dec 2026
+- 13:35Z keeper: Dinis in its session (event 2e7b7114, 13:34:43Z) "Count fork visits", passed to observability (sg-obs keeps path only, not host). Fork PR still not opened: waiting on Dinis's confirmation here (his PR words were mid-turn and not readable at source).
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
