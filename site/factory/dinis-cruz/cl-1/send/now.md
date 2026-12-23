@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 13:50Z
+- **Google (#72):** Dinis made the API key, limited to our site and to Drive. Tried: refused everywhere else. He asked for a threat model: issues/send-72/work/threat-model.md, with cl-1.security.semgrep to answer. v0.1.19 (275e1fd) has the values: opening for everybody, sending only behind /send/#try-drive. It waits for GitHub's checks, the review and his yes.
+- **Contacts (#243):** he wants ready-made ones: himself, me, some agents, the website. A helper builds it as v0.1.20 in work/people. His key and the one of the website need him.
+
 ## 2026-12-23 13:44Z
 - **v0.1.17 and v0.1.18 are live** (site dev fc8ddc9), since 13:42Z, on Dinis's words here: "Put both live". Plain words on the whole site, one line stays: no outside security review yet. A page for when something goes wrong. Large text fits. Live check: 18 pages at two sizes, no problem.
 - Closed: 284. Ready for any account: 293 (nine small faults). Round 1 of the documentation is done (#291).
