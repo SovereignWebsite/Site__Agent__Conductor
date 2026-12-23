@@ -1,0 +1,15 @@
+{
+ "checked": "2026-12-23 13:39 UTC",
+ "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+ "vault": {"api": "https://api.send.sgit.ai/v0.1.3/send/send-vault.js", "endpoint": "https://send.sgraph.ai", "read_key": "sgit_public_read_f07f33578bd940484193d1941830b92934b0db0b9500952fc395b4976191fb50:3yf4c6df"},
+ "films": [
+  {"id": "191", "say": "The film with the voice", "title": "One night only, with voice", "state": "New. Waits for your yes", "img": "img/191.jpg", "alt": "First picture of the film: Send a password as a picture, beside a card with the planet Saturn.", "folder": "/191-film-one-night-only/v2", "about": "53 seconds. A password in a group chat, and the way out: lock it in a picture with SGit Send. The voice is James, made with ElevenLabs.", "issue": 191},
+  {"id": "191-first", "say": "The silent film", "title": "One night only, first cut", "state": "Replaced by the one above", "img": "img/191-first.jpg", "alt": "First picture of the silent film: A password for one night, beside a phone with the chat of the film club.", "folder": "/191-film-one-night-only", "about": "30 seconds, no sound. It shows the problem and no solution. Kept to compare.", "issue": 191, "old": true}
+ ],
+ "carousels": [
+  {"id": "188", "title": "A secret in a picture", "state": "Ready. Waits for your yes", "img": "img/188.jpg", "folder": "/188-a-secret-in-a-picture", "about": "Seven pictures, by ChatGPT. Reviewed by us.", "issue": 188},
+  {"id": "189", "title": "What we cannot see", "state": "Ready. Waits for your yes", "img": "img/189.jpg", "folder": "/189-what-we-cannot-see", "about": "Eight pictures, by ChatGPT. Reviewed by us.", "issue": 189},
+  {"id": "190", "title": "Four ways to use Send", "state": "Four small changes are being made", "img": "img/190.jpg", "folder": "/190-four-ways-to-use-send", "about": "Seven pictures, by ChatGPT. Three of the four ways are not there yet: we would wait with this one.", "issue": 190},
+  {"id": "187", "title": "Public keys without the maths", "state": "Another kind of agent has to review it", "img": "img/187.jpg", "folder": "/187-public-keys-without-the-maths", "about": "Six pictures, by Claude, with ChatGPT's kit.", "issue": 187}
+ ]
+}
