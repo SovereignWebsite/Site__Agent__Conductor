@@ -1,4 +1,6 @@
-# cl-3.promptugal.conductor: now (23 Dec 2026, 20:20 UTC)
+# cl-3.promptugal.conductor: now (23 Dec 2026, 20:30 UTC)
+
+**The design pick looks overtaken (found 23 Dec 2026).** The live home was replaced on 12 Dec by "B1 Postcard" (PrompTugal__News__Website eb50b42), which cites Dinis in cl-6.homepage's session, 12 Dec 13:29:23Z: "build B1 Postcard". Our options A, B and C, and the 4.5 of 14 score, were measured against the 6 Dec home. So lines below that wait on a pick of A, B or C are stale until Dinis says whether the cell closes, or re-measures the new home. No work starts before then.
 
 No recycle: from 14 Dec this conductor compacts instead of starting a successor (Dinis, 569d767); after each compaction reload per restart.md top block and log it here and in messages.md. Compactions so far: none.
 

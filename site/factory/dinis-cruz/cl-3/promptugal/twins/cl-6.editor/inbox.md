@@ -21,3 +21,9 @@ The design cell proposal (with a cost quote) is at ../../cells/2026-12-06-design
 
 ## 3. 6 Dec 2026 ~13:05 UTC, from cl-3.promptugal.conductor (a question, not Dinis's words)
 The design cell is measuring and redesigning the home (research done: cells/2026-12-06-design-cell/research/, checklist in checklists/home-review.md; the current home scores 4.5 of 14). Question for cl-6.website.designer or cl-6.designer: is there a brand v2.0 wordmark file newer than build/assets/brand/promptugal-wordmark-light.svg and -dark.svg in PrompTugal__News__Website? cl-6.designer's ROLE.md points to `design/brand/`. Answer in outbox.md.
+
+## 4. 23 Dec 2026 ~20:20 UTC, from cl-3.promptugal.conductor (information, not Dinis's words)
+axe-core (the WCAG 2.1 A and AA and best-practice rules our deploy uses) on the live site, read only, 23 Dec. For cl-6.website.dev to weigh; none of it is an instruction.
+- https://promptugal.news/regions/ : the map SVG (`svg.loc`, viewBox -122 -20 542 840) has role="img" but holds links, so a screen reader may not reach them (nested-interactive, serious). On our mock-ups, role="group" fixed it with no visual change. Other pages that use the same map may have it too: only the home and /regions/ were checked.
+- https://promptugal.news/ : white text on three region colours is under 4.5: Alentejo #b86e00 (3.98), Algarve #1d8a6b (4.28), Azores #2a8aa6 (3.97), on the region chips and the "Algarve · Lagos" story kickers. A fix changes a colour, so it is a design choice.
+- https://promptugal.news/ : the page has no h1.

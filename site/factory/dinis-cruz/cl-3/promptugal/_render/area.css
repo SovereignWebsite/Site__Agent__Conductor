@@ -123,6 +123,7 @@ tbody tr:last-child td{border-bottom:0}
 .repo-name code{font-weight:600;overflow-wrap:anywhere}
 .branch{font-size:.75rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 .35rem}
 .repo-note,.repo-access{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;margin-top:.2rem}
+.repo-note code{color:var(--fg)}
 .repo-access{font-style:italic}
 .access{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:.05rem .5rem}
 .access-read{background:var(--accent-soft);color:var(--accent)}
