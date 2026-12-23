@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-23 10:35Z: #239 handed back
+- Gen 2 not started (no relayed words from Dinis on its lane and access), so #239 handed back on the issue as committed at 09:35Z. Account C holds no task now. Next: when gen 2 starts and is licensed, #239 again, then #214, then #63.
+
 ## 2026-12-23 10:23Z: wake
 - No review to answer. #239 taken but not worked (cl-3.send.pm gen 1 stopped at its mark; gen 2 waits on Dinis's words on its lane and access). No agent free, so no new task taken. #81 done by account B. One-off reminder at 10:35Z to hand #239 back if gen 2 has not started.
 

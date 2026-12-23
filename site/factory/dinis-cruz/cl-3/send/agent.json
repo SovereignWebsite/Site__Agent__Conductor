@@ -50,7 +50,7 @@
       "state": "gen 1 licensed (6a63b26), at its 600k mark 23 Dec 09:26Z: takes nothing new; gen 2 asked of cl-3.maestro"
     }
   ],
-  "state": "licensed; #239 taken 09:30Z 23 Dec (cl-3.send.pm reviewing); hand-in route asked of cl-3.maestro",
+  "state": "licensed; no task held (#239 handed back 10:35Z 23 Dec); waiting for cl-3.send.pm gen 2 (Dinis's words on its lane and access)",
   "waiting_on": [
     {
       "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send); infra: push there is set in those organisations' own settings, outside IaC",
