@@ -6,22 +6,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Which repository gets Send's server",
-   "context": [
-    "You said: a dedicated one, without the vault code.",
-    "There is an empty cell for it since 20 December: AgileCell__Backend__SGit-Send. SGit-AI__API was started in August, and its newest plan makes it the home of Vault."
-   ],
-   "why": "Only you can give a repository its purpose, or ask for a new one.",
-   "unlocks": "The split of Send and Vault (287), and after it AWS (290).",
-   "say": "Send's server goes into AgileCell__Backend__SGit-Send. Vault's server stays with SGit-AI__API.",
-   "issues": [
-    287,
-    290
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Trying Send without an access key: the limits",
    "context": [
     "Issue 279: a visitor sends a few small files, free, with no key and no account.",
@@ -154,6 +138,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-23 14:04 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "Send's server goes into AgileCell__Backend__SGit-Send, without the vault code (issue 287)."
+  },
   {
    "when": "2026-12-23 13:19 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

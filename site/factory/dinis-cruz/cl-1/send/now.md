@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 14:04Z
+- **Dinis decided:** Send's server goes into AgileCell__Backend__SGit-Send, without the vault code (#287). It can start.
+- **Two new sections, his idea:** use cases, one page for each job with the product on it (#303), and tools with no ads and no tracking (#304). Two helpers build the first four pages of each: v0.1.21 in work/cases, v0.1.22 in work/tools. A third builds the ready-made contacts, v0.1.20 in work/people.
+- v0.1.19 (918d9ca, Google Drive) is green, and cl-1.security.semgrep has confirmed the repair. It waits for his yes.
+
 ## 2026-12-23 13:50Z
 - **Google (#72):** Dinis made the API key, limited to our site and to Drive. Tried: refused everywhere else. He asked for a threat model: issues/send-72/work/threat-model.md, with cl-1.security.semgrep to answer. v0.1.19 (275e1fd) has the values: opening for everybody, sending only behind /send/#try-drive. It waits for GitHub's checks, the review and his yes.
 - **Contacts (#243):** he wants ready-made ones: himself, me, some agents, the website. A helper builds it as v0.1.20 in work/people. His key and the one of the website need him.
