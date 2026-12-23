@@ -10,6 +10,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - v0.1.15 is 10b9a0d on send-267-next: also the honest size of files, and several files in groups. GitHub's checks run on it; cl-1.security.semgrep is asked to read it. It waits for Dinis's yes.
 - New, from Dinis: #279 (a few small files with no access key) and #280 (a file as a picture for one person). On parity (#2): small files count too, and the difference is with or without a key.
 - #281, from Dinis: words that you can say (river-cloud-3847) need more possibilities; it points to the research on sgit.ai. A question about it is with Dinis in this session.
+- #72: Dinis put the client ID in a comment. Google knows it, but not our redirect address yet, and the API key is missing.
 - #72: the seven steps for Google are at the top now. Our privacy page is not live, so that field stays empty until #206.
 
 ## 2026-12-23 09:40Z
