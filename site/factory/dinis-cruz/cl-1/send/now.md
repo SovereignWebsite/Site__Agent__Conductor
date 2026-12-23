@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 15:23Z
+- **New from Dinis, all filed:** #311 digital twins of Send and Google, with a switch on the site and the data in local storage. #312 debriefs in Admin. #313 the map from use case to architecture to code. #314 a quality and refactoring pass each day, for every account, until it finds little. 311, 313 and 314 are ready for any account.
+- **Debriefs are built,** with two articles: branch send-requests, 8606b99, for v0.1.22. Counted: 243 comments on GitHub show as Dinis, and he typed 2.
+- **To do:** the older pages under /articles/ show no title at the top (no h1). Small, for #293.
+- When v0.1.22 is put together: branch send-requests goes on top of send-299-pictures.
+
 ## 2026-12-23 15:16Z
 - **Dinis, about 15:09Z, in this session:** "Yes, put them live": v0.1.19 to v0.1.21 went to dev as 171b793, one commit, 788 KB. The live check follows.
 - **Secrets only as pictures, never as a link** (#299). A helper builds it in work/cases (branch send-299-pictures), together with the use cases, as v0.1.22.
