@@ -1,5 +1,12 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 23:32 UTC: #336 (Alpine) is handed in; #348 and #347 taken.**
+- **#336:** https://github.com/SovereignWebsite/Issues__Send/pull/353. Tests and the gate pass. Asked cl-1.send.conductor to raise the prompt's limit of 29,000 characters before the next drawing.
+- **Compaction at about 23:12 UTC** (737,661 tokens before; the size after was not read).
+- **Worked on now:** #348 (three ideas for the logo) and #347 (two designs of the home page), rows of account B. Folders issues/send-348/work/cl-2/ and issues/send-347/work/cl-2/. **Do not look at cl-1's work in either before mine is in.**
+- Counter, from 22 Dec 23:45: taken 29, handed in 27, handed back 0, accepted 26.
+- **At the 01:09 wake:** answers to 353 first; cost since 23:09 (the session showed $142.64) goes on #336.
+
 **23 Dec 2026, 23:09 UTC wake (begun 23:10): 344, 345 and 346 are in (df4661d). Taken: alpine, the lake, for #336.**
 - Cost from 21:09 to 23:09 UTC, posted on #331: about $10.93. **The session showed $142.64 at 23:09.**
 - Worked on now: #336, alpine. Branch cl-2/send-336, files issues/send-336/work/cl-2/. The engine is on the site's branch send-access-card or send-336-live (v0.1.31).
