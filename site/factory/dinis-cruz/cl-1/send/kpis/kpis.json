@@ -3,11 +3,11 @@
  "about": "The seven numbers for Send. index.html is built from this file by build.py. Add one entry a week to a number's weeks: {\"week\": \"2027-01-04\", \"value\": 12}, where week is the Monday. Leave a week out if it was not counted. Write 0 only when we counted and found none. A goal is null until Dinis sets it, then {\"value\": 50, \"if_missed\": \"what we do\"}.",
  "checked_at": "2026-12-22",
  "path": [
-  {"step": "Visits", "numbers": ["visits"]},
-  {"step": "Things sent", "numbers": ["secrets", "files"]},
-  {"step": "Opened by the other person", "numbers": ["shares"]},
-  {"step": "Came back", "numbers": ["repeated"]},
-  {"step": "Paid", "numbers": [], "issue": 88}
+  {"step": "Visits", "unit": "pages opened", "numbers": ["visits"]},
+  {"step": "Things sent", "unit": "secrets and files", "numbers": ["secrets", "files"]},
+  {"step": "Opened by the other person", "unit": "times something was opened", "numbers": ["shares"]},
+  {"step": "Came back", "unit": "devices", "numbers": ["repeated"]},
+  {"step": "Paid", "unit": "payments, a question of its own", "numbers": [], "issue": 88}
  ],
  "numbers": [
   {

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 194,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/194",
+ "change": "the review works",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:6e8dd000d0a4b256d636f4e7ef3f585b88cd9979144669d54290bedfc4600cbb",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-23T08:44:17Z",
+ "recorded_at": "2026-12-23T08:44:47Z",
+ "related_commit": "b29d32a",
+ "previous_record": "sha256:4fb42ac05b796736d611fac0e5bd2196484a8c7aa0b4eee956106be235083c22"
+}

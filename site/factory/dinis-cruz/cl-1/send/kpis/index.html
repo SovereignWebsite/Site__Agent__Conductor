@@ -35,7 +35,7 @@ section{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 .not{display:inline-block;padding:2px 10px;border:1px dashed var(--mute);border-radius:8px;background:var(--soft)}.v{font-size:1.6rem}
 .path{list-style:none;margin:16px 0;padding:0}
 .path li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;padding:8px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
-.path li+li{margin-top:20px;position:relative}.path li+li::before{content:"\2193"/"";position:absolute;top:-23px;left:18px;color:var(--mute)}
+.path li+li{margin-top:8px}.path small{color:var(--mute);font-weight:400}
 .path span{color:var(--mute)}
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:12px 0 0;font-size:.95rem}dd{margin:0}
 svg{display:block;max-width:100%;height:auto}rect{fill:var(--a)}text{fill:var(--ink);font-size:12px;text-anchor:middle}
@@ -45,8 +45,8 @@ svg{display:block;max-width:100%;height:auto}rect{fill:var(--a)}text{fill:var(--
 <main>
 <h1>Is Send working?</h1>
 <p class="lede">Seven numbers will tell us. <strong>None of the 7 is counted yet.</strong> Last checked 22 Dec 2026.</p>
-<ol class="path"><li><b>Visits</b><span>not counted yet</span></li><li><b>Things sent</b><span>not counted yet</span></li><li><b>Opened by the other person</b><span>not counted yet</span></li><li><b>Came back</b><span>not counted yet</span></li><li><b>Paid</b><span>not counted yet, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/88">issue 88</a></span></li></ol>
-<p>Each step loses people. The numbers will show where, and we fix that next.</p>
+<ol class="path"><li><b>Visits <small>pages opened</small></b><span>not counted yet</span></li><li><b>Things sent <small>secrets and files</small></b><span>not counted yet</span></li><li><b>Opened by the other person <small>times something was opened</small></b><span>not counted yet</span></li><li><b>Came back <small>devices</small></b><span>not counted yet</span></li><li><b>Paid <small>payments, a question of its own</small></b><span>not counted yet, <a href="https://github.com/SovereignWebsite/Issues__Send/issues/88">issue 88</a></span></li></ol>
+<p><strong>These are five different things, and not one group of people.</strong> One visit can lead to several sends, and somebody may open one a week later. So the difference between two of them does not say how many people stopped.</p>
 <p><strong>We know devices, and not who people are.</strong> One person with a phone and a computer counts as two.</p>
 <section aria-labelledby="visits">
 <h2 id="visits"><span class="n">1</span>Visits</h2>

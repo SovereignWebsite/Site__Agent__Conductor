@@ -63,7 +63,7 @@ def step(p):
         val = "<br>".join((f'{e(n["name"])}: ' if len(got) > 1 else "") + (f'<strong>{weeks(n)[-1]["value"]}</strong> ({day(weeks(n)[-1]["week"])})' if weeks(n) else NOT) for n in got)
     else:
         val = NOT + (f', {issue(p["issue"])}' if "issue" in p else "")
-    return f'<li><b>{e(p["step"])}</b><span>{val}</span></li>'
+    return f'<li><b>{e(p["step"])} <small>{e(p["unit"])}</small></b><span>{val}</span></li>'
 
 
 N = {n["id"]: n for n in D["numbers"]}
@@ -96,7 +96,7 @@ section{{background:var(--card);border:1px solid var(--line);border-radius:14px;
 .not{{display:inline-block;padding:2px 10px;border:1px dashed var(--mute);border-radius:8px;background:var(--soft)}}.v{{font-size:1.6rem}}
 .path{{list-style:none;margin:16px 0;padding:0}}
 .path li{{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;padding:8px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}}
-.path li+li{{margin-top:20px;position:relative}}.path li+li::before{{content:"\\2193"/"";position:absolute;top:-23px;left:18px;color:var(--mute)}}
+.path li+li{{margin-top:8px}}.path small{{color:var(--mute);font-weight:400}}
 .path span{{color:var(--mute)}}
 dl{{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:12px 0 0;font-size:.95rem}}dd{{margin:0}}
 svg{{display:block;max-width:100%;height:auto}}rect{{fill:var(--a)}}text{{fill:var(--ink);font-size:12px;text-anchor:middle}}
@@ -107,7 +107,7 @@ svg{{display:block;max-width:100%;height:auto}}rect{{fill:var(--a)}}text{{fill:v
 <h1>Is Send working?</h1>
 <p class="lede">Seven numbers will tell us. <strong>{state}</strong> Last checked {e(day(D["checked_at"]))} {e(D["checked_at"][:4])}.</p>
 <ol class="path">{"".join(step(p) for p in D["path"])}</ol>
-<p>Each step loses people. The numbers will show where, and we fix that next.</p>
+<p><strong>These are five different things, and not one group of people.</strong> One visit can lead to several sends, and somebody may open one a week later. So the difference between two of them does not say how many people stopped.</p>
 <p><strong>We know devices, and not who people are.</strong> One person with a phone and a computer counts as two.</p>
 {"".join(card(k, n) for k, n in enumerate(D["numbers"], 1))}
 <footer><p>Agents and test runs are counted apart from people. The whole plan is {issue(200)}. See also <a href="../decisions/">what waits for Dinis</a>. Kept by cl-1.send.conductor@dinis, from <a href="kpis.json">kpis.json</a>.</p></footer>
