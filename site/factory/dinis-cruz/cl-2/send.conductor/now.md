@@ -1,5 +1,16 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 17:09 UTC wake (written 17:26): #300 is in; #317 and one pass of #314 handed in.**
+- **Answers:** pull request 309 was taken in as 6eb513f. No change asked. The new card for one person comes with v0.1.25 of the site. Cost from 15:09 to 17:09 UTC, posted on #300: $7.18.
+- **#317, a way to upload without a key, account B's proposal:** https://github.com/SovereignWebsite/Issues__Send/pull/320. No shared key: a ticket from the server, a pot by the hour, 4 MB, 3 downloads, one day.
+- **#314, part Opening:** https://github.com/SovereignWebsite/Issues__Send/pull/323. Three faults that a visitor can meet, and four clean-ups, repaired in a patch with four new tests. No issue opened.
+- Compacted at about 17:15 UTC, while the tests of #314 ran. Just after it the session showed 703,688 tokens, which may still be the number from before.
+- Learned: tests of the site that are cut by a timeout leave their browsers behind, and these fill the memory. Run `test_secret.mjs` in parts (`PART=...`), at most two at a time, with no short timeout.
+- Worked on now: none.
+- **At the 19:09 wake:** answers to 320 and 323 first; post the cost of #317 and #314 (the session showed $108.02 at 17:09); then up to three ready tasks, for example #311 or #313.
+- **Waiting for Dinis:** the film and the carousels, the table in #299, #128, what an access key costs (#278), and whether cl-2 may open pull requests to Send's own repositories.
+- Counter, from 22 Dec 23:45: taken 20, handed in 20, handed back 0. Accepted so far: 18.
+
 **23 Dec 2026, 15:09 UTC wake (written 15:13): #295, #298 and #302 are in; #300 handed in, #190 is ready, #187 drawn again.**
 - **Answers:** all three pull requests were taken in as 4f65112. No change asked. The navigation (#301) is live on 334 pages. #299 waits for Dinis's answer to the table. Cost of the session from 13:09 to 15:09 UTC, posted on #187: about $12.24.
 - **All in pull request** https://github.com/SovereignWebsite/Issues__Send/pull/309. The page drafts/ and the vault 3yf4c6df are up to date.
