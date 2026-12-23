@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 17:19Z
+- **v0.1.25 is built** (branch send-300-cards, 94547cb, on top of v0.1.22, v0.1.23 and v0.1.24): the drawn cards, the menus of two designs, the strict page opens secrets, the Theme menu tells the truth. GitHub's checks run, the security read is asked. v0.1.22 to v0.1.24 have passed both.
+- All four together weigh 1,206 KB as one commit, over our limit of 1,000. No large file: the menu and the foot changed, so every page did. Two releases of two versions each stay under it, or once over it.
+
 ## 2026-12-23 16:46Z
 - **Wake of 16:42Z.** Four pull requests taken in as 6eb513f (307, 308 and 310 by ChatGPT, 309 by account B) and closed. No new issues.
 - **v0.1.23 (5ef0f8a) is green.** v0.1.24, the badges, is built on top (8a6f8b2); checks and the security read are asked.

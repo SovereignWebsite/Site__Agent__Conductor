@@ -237,8 +237,8 @@
  ],
  "review": [
   {
-   "title": "Ready to go live: v0.1.22",
-   "text": "Use cases with the product on the page, secrets only as pictures, the requests for the Send team, and debriefs with two articles. Every check has passed, and the security read too.",
+   "title": "Ready to go live: v0.1.22 to v0.1.24",
+   "text": "Use cases with the product on the page, secrets only as pictures, debriefs, the bug bounty page with security.txt, and badges. Every check has passed, and the security read too. The drawn cards, v0.1.25, are being checked.",
    "links": [
     [
      "Use cases, 303",
@@ -250,7 +250,7 @@
     ]
    ],
    "issue": 303,
-   "ask": "May it go live?"
+   "ask": "May they go live? The bug bounty page needs somebody who reads agent@riskmandate.ai."
   },
   {
    "title": "Our agents cannot open yet what is locked for them",

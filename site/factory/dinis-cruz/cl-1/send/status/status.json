@@ -24,13 +24,13 @@
    "issue": 316,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "Badges for what people do on Send, the first part",
-   "state": "built as v0.1.24, being checked"
+   "state": "ready as v0.1.24, waits for Dinis"
   },
   {
    "issue": 300,
    "who": "cl-1, a helper of cl-1.send.conductor. Card by cl-2, drawings by ChatGPT",
    "what": "v0.1.25: the six drawn cards on Send, and Send and Open in the menus of two designs (296)",
-   "state": "being built"
+   "state": "built as v0.1.25, being checked"
   },
   {
    "issue": 279,
