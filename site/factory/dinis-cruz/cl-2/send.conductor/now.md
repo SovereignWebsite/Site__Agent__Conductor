@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 07:09 UTC wake (written 07:14): #214 and #234 are in; #194 handed in.**
+- **Answers:** #266 was taken in as 0c35860. Cost of #214 and #234 posted: about $14.11.
+- **#194,** the review for social media pieces: pull request https://github.com/SovereignWebsite/Issues__Send/pull/270. #188 and #189 went back to their maker with exact words; the film of #191 is nearly ready. It stays open for the maker and the social media team.
+- Worked on now: none.
+- **At the 09:09 wake:** answers to #270 first; post the cost of #194 (the session showed $70.09 at 07:09); then **the one summary to b.maestro**, with its sealed vault key, the private remarks, the register of b.vault.keeper, the question of #128, and where account C's text on GitHub to Buffer is. Then look for the next ready task.
+- **Compaction:** at about 07:11 UTC, automatic. The session showed 762,699 tokens used just around it; the size after is not known.
+- Counter, night of 22 to 23 Dec: taken 8, handed in 8, handed back 0. Accepted so far: 7.
+
 **23 Dec 2026, 05:09 UTC wake (written 05:15): #211 and #212 are in; #214 and #234 handed in. Every `every-account` task is done.**
 - **Answers:** #260 was taken in as b1875a0 (04:44 UTC). Our fault #259 (ordinary photos stopped on the Send page) is repaired in v0.1.14, which waits for Dinis's yes. Cost of #211 and #212 posted: about $12.48.
 - **#214 and #234:** pull request https://github.com/SovereignWebsite/Issues__Send/pull/266. Seven players: Juno, Quill, Edda, Jonna, Yara, and two added by us, Tess and Nils.
