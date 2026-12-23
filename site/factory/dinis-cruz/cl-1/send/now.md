@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 00:31Z
+- **v0.1.11 is ready, not live:** site branch send-238-and-182 (12f747c, one commit on v0.1.10 ec19ed6), API branch send-238-one-person (bbbff1f, CI green). All our tests pass here. **To release, on Dinis's yes:** (1) wait for round 3 of cl-1.security.semgrep; (2) push the API branch to dev of SGit-AI__Website__Send__API and check https://api.send.sgit.ai/v0.1.3/ live; (3) run the site's CI again; (4) fast-forward the site's dev (brings v0.1.10 too); (5) check live. Then close 133, 246, 247, and look at 238.
+- The test that failed by chance (#219) showed a real mistake in the page, repaired in v0.1.11.
+- A helper builds contacts and test agents (#241, #244) in work/contacts, branch send-240-contacts, v0.1.12.
+
 ## 2026-12-23 00:03Z
 - **Built, and saved on branches:** #238 (API v0.1.3, 1ceeb9a on send-238-one-person; pages c7b982a on send-238-who-can-open) and #182 (16a400c). A helper puts them together with the strict policy (#247) in work/all, branch send-238-and-182, on top of 246 (ec19ed6), as v0.1.11. **API v0.1.3 goes to its dev first,** the site after it. Another helper repairs the test that fails by chance (work/flaky, #219).
 - **Account B is in:** its design review (#239, pull request 249) and what good means (#133, 250) are brought in. good.py goes into the site's pipeline with the next release, and 133 is closed then.

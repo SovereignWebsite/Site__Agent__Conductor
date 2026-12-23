@@ -175,6 +175,18 @@
  ],
  "review": [
   {
+   "title": "A file or a secret, for a passphrase or for one person: v0.1.11",
+   "text": "Built and tested, not live. The send page is shorter, and you can make your own key. The security agent reads the code now.",
+   "links": [
+    [
+     "What it does",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-238/"
+    ]
+   ],
+   "issue": 238,
+   "ask": "May it go live, when the security agent finds nothing serious?"
+  },
+  {
    "title": "Bring in another account: the prompt",
    "text": "Paste it into a new session on that account. It works for Claude, ChatGPT and others, and it asks for a loop of two hours.",
    "links": [
