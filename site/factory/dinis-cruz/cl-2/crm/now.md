@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 23 Dec 2026, 19:28 UTC: bridge mistake checked; bridge gen 2; new features held
+
+- Bridge gen 1 reported its own mistake: its commit 9e0225e (16 Dec 01:18 UTC) put one snapshot file of 17 o5nxkkwh task lines into the public Site__Agent__CRM-ChatGPT, after auto mode had blocked publishing it; it had added its whole folder. Removed from dev in 324e7f5, still in history. I read the file: titles, owners, next steps and the F6 note that a vault link stays in browser history; no contacts, keys or email content. Dinis called that vault public (15 Dec, relayed). Whether to clean the history is his: asked. No rewrite meanwhile.
+- Bridge gen 1 571k tokens, 92.76 USD, hand-over 81a85d7; its wake trig_012C4zfriZDGNVBLrZ8WB5DD off. Gen 2 started: session_01Kw9UwBUuDezv5Ww9L7uLzf (prompt b30fe40a), same 07:23 and 19:23 wakes; key swap due in Site__Agent__CRM and Site__Agent__CRM-ChatGPT, then archive gen 1 (after Dinis answers it, or on his word here).
+- Held until rows 44 and 45 land: #24 (a0e898e) as row 50, #23's later commits (4933f24) as row 49, #25 (d98d1b2); plans for 49 and 50 in crm.dev's hand-over fcc41c1; crm.dev gen 5 builds. crm.dev gen 4 40.65 USD, 507,014 tokens.
+
 ## 22 Dec 2026, 20:06 UTC: ChatGPT PR #23 as row 48; crm.security and llm-dev ready to recycle
 
 - #23 (design/task-file-change e78f324, unsigned, vault app): a failed task folder listing read as zero tasks and left Ask able to propose; reproduced by crm.dev on row 47, so a real bug in landed code. Row 48, narrowed (task folders, their parents or the root: "unavailable", drafts pause; elsewhere: skipped and named in Checks), Tool 8c82c28; CONDITIONS VT5-1 (6feccf5) met, PASS a3ff091.
