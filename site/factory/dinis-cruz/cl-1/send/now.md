@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 21:40Z
+- **New, on Dinis's words:** 347, designs of the home page with its content, and 348, a logo and a brand, both for every account. Two helpers draw account A's part (scratchpad designs-a and logo-a). The prompt for ChatGPT: start-prompts/chatgpt-designs-and-logo.md, he has to paste it.
+- He finds the pop-up with the designs "really good" (339).
+- Waiting for me: pull requests 344 (331), 345 (71), 346 (299), all by account B.
+
 ## 2026-12-23 21:36Z
 - **Dinis on the new pictures: "Yes really beautiful".** Next on his words: an access key as a picture (343) and the home page with the new pictures. A helper builds both as v0.1.31 in work/card.
 - **His correction:** say "no unencrypted copy on any server". SG/Send, Google and the chat keep the locked data. The comparison is corrected, the site follows in v0.1.31.

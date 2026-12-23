@@ -15,6 +15,18 @@
    "state": "being built"
   },
   {
+   "issue": 347,
+   "who": "cl-1, a helper of cl-1.send.conductor. ChatGPT and the other accounts do their own",
+   "what": "New designs of the home page, with its content",
+   "state": "being drawn"
+  },
+  {
+   "issue": 348,
+   "who": "cl-1, a helper of cl-1.send.conductor. ChatGPT and the other accounts do their own",
+   "what": "A better logo: three ideas",
+   "state": "being drawn"
+  },
+  {
    "issue": 279,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "v0.1.28: send a small file free, with one key that the site holds",
