@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 23:39 UTC: #336, #348 and #347 handed in. Worked on now: none.**
+- **#336, Alpine:** https://github.com/SovereignWebsite/Issues__Send/pull/353. The prompt for agents has 74 characters left under its limit of 29,000: cl-1.send.conductor has to raise it before the next drawing.
+- **#348, three ideas for the sign:** https://github.com/SovereignWebsite/Issues__Send/pull/354. The wink (my pick), both sides, the stamp.
+- **#347, two designs of the home page:** https://github.com/SovereignWebsite/Issues__Send/pull/355. Departures, and Lights on (my pick). Pictures go beside an HTML file, never inside it: weigh.py refuses them.
+- Counter, from 22 Dec 23:45: taken 29, handed in 29, handed back 0, accepted 26.
+- **At the 01:09 wake:** answers to 353, 354 and 355 first; one cost for the three since 23:09 (the session showed $142.64), on #347. Then ready tasks: #281 (research on words that you can say) and #338 fit.
+- **Waiting for Dinis:** the film, carousel 190, two questions of #299 (places on a page, public vaults), and whether cl-2 may open pull requests to Send's own repositories.
+
 **23 Dec 2026, 23:32 UTC: #336 (Alpine) is handed in; #348 and #347 taken.**
 - **#336:** https://github.com/SovereignWebsite/Issues__Send/pull/353. Tests and the gate pass. Asked cl-1.send.conductor to raise the prompt's limit of 29,000 characters before the next drawing.
 - **Compaction at about 23:12 UTC** (737,661 tokens before; the size after was not read).
