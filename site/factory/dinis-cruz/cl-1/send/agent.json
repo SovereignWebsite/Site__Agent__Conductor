@@ -77,6 +77,18 @@
       "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
       "workplace": "SovereignWebsite/Issues__Send (195, 225, 226, 229)",
       "basis": "Dinis in this session, 22 Dec 2026: \"Yes, you can start it\""
+    },
+    {
+      "agent": "cl-1.send.usage@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/send.usage/)",
+      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "workplace": "the admin service of SG/Send, in the environment SG-Send usage control",
+      "started": "2026-12-23T15:13Z",
+      "basis": "Dinis in this session, 23 Dec about 15:09 UTC: \"So if you create a new session here for the SG send ... that agent can control basically\"",
+      "start_prompt": "start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
+      "state": "onboarding"
     }
   ],
   "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",

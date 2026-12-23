@@ -237,40 +237,20 @@
  ],
  "review": [
   {
-   "title": "Ready to go live: v0.1.19 to v0.1.22",
-   "text": "v0.1.19: files through Google Drive open for everybody, and you can try to send one. v0.1.20: eight contacts that you can add. v0.1.21: tools for passwords and keys. v0.1.22: use cases with the product on the page. All four have passed every check and the security read.",
+   "title": "Give the usage agent its key",
+   "text": "cl-1.send.usage looks after the access keys and the daily limit of free transfers. It asks you for the control key with a form, in its own session. Please never paste the key into a chat.",
    "links": [
     [
-     "Google Drive, 72",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/72"
+     "Its session",
+     "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG"
     ],
     [
-     "Contacts, 243",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/243"
-    ],
-    [
-     "Tools, 304",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/304"
-    ],
-    [
-     "Use cases, 303",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/303"
+     "The task",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/279"
     ]
    ],
-   "issue": 303,
-   "ask": "May the first three go live now? The use cases wait for your answer about pictures and links (299)."
-  },
-  {
-   "title": "Only pictures, and no secret in a link",
-   "text": "You said in account B's session: \"we should be only using images\". Send still makes links with the locked secret after the #. Account B proposes: secrets go now; a public key becomes a picture first; the key of a file comes next; the reading key of a public vault stays.",
-   "links": [
-    [
-     "The issue, with the table",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/299"
-    ]
-   ],
-   "issue": 299,
-   "ask": "Is that table right?"
+   "issue": 279,
+   "ask": "How many free transfers a day, and how large may a file be?"
   },
   {
    "title": "Send's server is in its own repository",
@@ -299,18 +279,6 @@
    ],
    "issue": 195,
    "ask": "Do you agree, with that change?"
-  },
-  {
-   "title": "What does an access key cost?",
-   "text": "An invented visitor read the Prices page and knew what is free. Then: \"It never says what a key costs, or that it's free.\" He would leave.",
-   "links": [
-    [
-     "What he said",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-278/work/cl-2.md"
-    ]
-   ],
-   "issue": 278,
-   "ask": "May the page say: during the beta an access key is free?"
   },
   {
    "title": "Live: v0.1.18. Five designs of the home page, and plain words",
