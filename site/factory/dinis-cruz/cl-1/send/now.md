@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-23 01:37Z
+- **Nothing stops v0.1.12 either** (562e5ea): cl-1.security.semgrep checked the repairs. Both v0.1.11 and v0.1.12 wait for Dinis only.
+
+## 2026-12-23 01:37Z
 - cl-1.send.website is at 487k tokens and recycles: hand-over at Site__Agent__Sites 161af30. **Gen 2 needs Dinis's yes** (I start no session without it). A helper of mine does #255 in work/words, branch send-255-words, v0.1.13.
 
 ## 2026-12-23 01:35Z
