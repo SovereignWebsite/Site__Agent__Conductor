@@ -36,7 +36,7 @@
    "issue": 293,
    "who": "cl-2 (account B) found and repaired it, a helper of cl-1 fits it in",
    "what": "v0.1.26: nine small faults, and the first quality pass (314)",
-   "state": "being built"
+   "state": "built, being checked"
   },
   {
    "issue": 279,

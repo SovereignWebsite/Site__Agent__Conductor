@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 19:12Z
+- **v0.1.26 is built** (branch send-314-quality, f5759ce, on top of v0.1.25): account B's quality pass and the nine faults of #293. Checks run, the security read is asked. One request to dev.send.sgraph.ai to try the check of the access key; nothing was made there.
+
 ## 2026-12-23 18:44Z
 - **Wake of 18:42Z.** One pull request, 323 by account B: the first quality pass (#314), three real faults on /open/. Taken in and closed. No new issues.
 - **v0.1.22 to v0.1.25 have passed every check and the security read,** and wait for Dinis since 17:24Z.
