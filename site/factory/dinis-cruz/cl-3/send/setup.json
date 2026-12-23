@@ -86,7 +86,7 @@
     "signing_fingerprint": "sha256:9eb876f07277decd",
     "note": "A session key: it ends with this session."
   },
-  "title": "🟡 🙋 🧭 cl-3.send.conductor@dinis (gen 1)",
+  "title": "🟢 ▶️ 🧭 🪪 cl-3.send.conductor@dinis (gen 1)",
   "policy": "cl-3.abp@dinis policy (deny by default). No new repository (R14), no public post, email, listing or customer contact, no paid run, without Dinis's yes in this session; anything public waits for his review of that version. Presence is not permission (R16).",
   "budget": {
     "owner": "Dinis (account C limits)",
@@ -111,11 +111,11 @@
     "secrets_incidents": []
   },
   "licence": {
-    "file": null,
-    "state": "re-checks in (Site__Agent__Maestro 07b5a4c, e246efe): JML pass, security PASS, accountant PASS; ABP pass once Dinis gives R1",
-    "until_licensed": "🟡 🙋 title; no session started or archived, no paid work, no publishing outside the Factory, no new credentials, no deleting",
-    "questions": "cl-3.maestro",
-    "rule": "Site__Agent__JML .agent-setup.md 5b.3"
+    "file": "licence/licence.json",
+    "state": "licensed with conditions, issued by cl-3.maestro gen 13 at 2026-12-23T09:24Z (Site__Agent__Maestro 71e451d)",
+    "r1": "Dinis, cl-3.maestro's session, 2026-12-23T09:22:45Z, event ca7ce744",
+    "vault_grant": "Dinis, cl-3.maestro's session, 2026-12-23T09:23:18Z, event 0b7fcc91: one public SG/Send vault for account C's made-up users' runs (#232)",
+    "questions": "cl-3.maestro"
   },
   "children": [
     {
@@ -132,7 +132,7 @@
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",
   "public_repositories": "Every repository listed here is public; this agent never creates, deletes, renames or changes the visibility of a repository (R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-22T23:52Z",
+  "updated_at": "2026-12-23T09:24Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model_by_role": {
     "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",
@@ -153,5 +153,5 @@
       "the Send project-management lane (parity, feature map, board)": "cl-3.send.pm"
     }
   },
-  "wake": "every two hours overnight at :23 UTC (00:23 to 08:23), scheduled task trig_01QEMV625BRSFcsNd7A7E5nw set by cl-3.maestro gen 13 into this session on Dinis's words (23:51Z 22 Dec, its session); do not make another"
+  "wake": "every two hours, day and night, at :23 UTC (trig_01QEMV625BRSFcsNd7A7E5nw, set by cl-3.maestro) until no open task is left to pick up (Dinis, 23 Dec 09:23Z); then tell cl-3.maestro, which pauses it"
 }
