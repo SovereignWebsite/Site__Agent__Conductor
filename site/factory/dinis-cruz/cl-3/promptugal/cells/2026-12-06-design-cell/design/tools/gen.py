@@ -9,7 +9,9 @@ C = json.load(open(f"{HERE}/content.json"))
 BRAND = "/home/user/PrompTugal__News__Website/build/assets/brand"
 WM_L = open(f"{BRAND}/promptugal-wordmark-light.svg").read().strip()
 WM_D = open(f"{BRAND}/promptugal-wordmark-dark.svg").read().strip()
-MAP = open(f"{HERE}/live/map.svg").read().strip()
+# The map holds links, so it is a group, not an image (axe nested-interactive); a page with two maps needs two ids.
+MAP = open(f"{HERE}/live/map.svg").read().strip().replace('role="img"', 'role="group"', 1)
+MAP2 = MAP.replace('"mapt"', '"mapt2"')
 POSTER = open(f"{HERE}/poster.b64").read().strip()
 E = html.escape
 S = {s["id"]: s for s in C}
@@ -366,9 +368,9 @@ def option_c():
 {locator(s,"loc pic")}<p class="sf">{E(s["standfirst"])}</p><p class="kf" style="clear:both"><b>40</b>years on UNESCO's World Heritage list · Câmara Municipal de Évora, 26 Nov</p>
 <p class="meta">{src(s)}</p>{ver(s)}</article>
 <p class="when">Updated 6 Dec 2026 · nothing new since 1 Dec · week 49: 7 stories in 3 regions and Portugal-wide</p>
-<div class="chips" aria-label="Regions">{chips}</div>
+<div class="chips" role="group" aria-label="Regions">{chips}</div>
 <div class="regs">{''.join(regs)}</div>
-<div class="mapm"><h2 class="sec" style="margin-top:12px">Portugal, town by town</h2><div class="mapsvg" style="max-width:340px;margin:0 auto">{MAP}</div><p class="legend">Filled: stories this week. Ring: earlier stories. Dashed: none yet.</p></div>
+<div class="mapm"><h2 class="sec" style="margin-top:12px">Portugal, town by town</h2><div class="mapsvg" style="max-width:340px;margin:0 auto">{MAP2}</div><p class="legend">Filled: stories this week. Ring: earlier stories. Dashed: none yet.</p></div>
 </div></div>
 <div class="more">
 <div>{atc()}<section style="margin-top:24px"><h2 class="sec">Watch</h2>{video()}</section></div>
@@ -382,5 +384,6 @@ def option_c():
 for name, fn in [("a-front-page", option_a), ("b-the-week", option_b), ("c-town-by-town", option_c)]:
     OPTDIR = name
     os.makedirs(f"{OUT}/{name}", exist_ok=True)
-    open(f"{OUT}/{name}/mock.html", "w").write(fn())
+    # Links to pages the mock does not have go to "#", so the site's link check passes.
+    open(f"{OUT}/{name}/mock.html", "w").write(re.sub(r'href="(?!https?:|#|mailto:|data:)[^"]*"', 'href="#"', fn()))
     print(name, os.path.getsize(f"{OUT}/{name}/mock.html"))
