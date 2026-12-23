@@ -9,6 +9,12 @@
    "state": "ready, waits for Dinis"
   },
   {
+   "issue": 336,
+   "who": "cl-1, a helper of cl-1.send.conductor. Saturn by cl-2, first drawings by ChatGPT",
+   "what": "v0.1.29: the drawing itself is the locked message, with no block below",
+   "state": "being built"
+  },
+  {
    "issue": 313,
    "who": "cl-2.send.conductor",
    "what": "The code of Send, read by a program (task 1)",

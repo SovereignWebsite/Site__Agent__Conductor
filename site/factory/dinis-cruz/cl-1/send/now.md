@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 20:42Z
+- **Dinis, by voice, about 20:38Z: the picture has to contain the data.** A drawing with a block below is wrong. Now 336 (one engine, a file for each drawing) and 337 (a gallery of all styles, and what people choose, as totals). 168's idea is replaced.
+- Account B's Saturn card is taken in (pull request 333; I ran its test, 49 of 49 read). A helper builds the engine as v0.1.29 in work/drawing (branch send-336-drawing, on v0.1.27). v0.1.28, free files, is built beside it in work/free.
+- He says that account C comes online too, beside account B.
+
 ## 2026-12-23 20:38Z
 - **Dinis decided on the free transfers** (typed or by voice, in this session, about 20:35Z): one access key, the server counts, we control the number; more limits later. No tickets now. A helper builds the page part as v0.1.28 (work/free, branch send-279-free). The key itself has to be made.
 - v0.1.27 still waits for his yes in the session: a yes on a call record does not count.
