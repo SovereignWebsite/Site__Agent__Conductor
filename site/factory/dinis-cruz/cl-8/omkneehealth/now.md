@@ -77,6 +77,7 @@
 
 ## 23 Dec 2026
 - 13:35Z keeper: Dinis in its session (event 2e7b7114, 13:34:43Z) "Count fork visits", passed to observability (sg-obs keeps path only, not host). Fork PR still not opened: waiting on Dinis's confirmation here (his PR words were mid-turn and not readable at source).
+- 13:37Z Dinis confirmed in the keeper's session (event 7b90642c, 13:35:58Z, read at source): "Open the fork PR". Started one-off helper cl-8.omkneehealth.fork-pr (session_015gaHddBuEghFUcZcPkXqFX; source SportsHealing/Site__Health__MyKneeScore dev; brief starts/2026-12-23__fork-pr-helper.md, 29c9e47). Archive it after it reports.
 
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
