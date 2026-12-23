@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-23 19:22 UTC",
+ "checked_at": "2026-12-23 23:40 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -25,7 +25,8 @@
    "context": [
     "You asked for a daily task that empties the vault with the visits and says what to improve.",
     "The vaults for send.sgit.ai exist. This agent holds their keys, and can empty them by hand today.",
-    "Scheduled tasks are off, on your word of 15 December. So nobody does it by itself."
+    "Scheduled tasks are off, on your word of 15 December. So nobody does it by itself.",
+    "23 December, 23:40 UTC: he said yes to the counting and to the privacy text. This agent still asks for a clear yes to the schedule."
    ],
    "why": "Only you can allow a scheduled task again.",
    "unlocks": "A short report every morning, once the counting is live, and one thing to improve.",
@@ -221,22 +222,6 @@
  ],
  "review": [
   {
-   "title": "Ready to go live: v0.1.28 to v0.1.32",
-   "text": "The new pictures, where the drawing is the data; an access key as a picture; a home page with the new pictures; the designs in a pop-up, eight of them; and the page for free files, switched off.",
-   "links": [
-    [
-     "The pictures, 336",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/336"
-    ],
-    [
-     "An access key as a picture, 343",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/343"
-    ]
-   ],
-   "issue": 336,
-   "ask": "May they go live?"
-  },
-  {
    "title": "How Send compares: sending a password",
    "text": "The first of eleven comparisons, with pictures. Sending is as quick with us, opening is harder, and we were not found in seven searches.",
    "links": [
@@ -399,18 +384,6 @@
    ],
    "issue": 239,
    "ask": "Should \"Share a secret\" be the first button of the home page?"
-  },
-  {
-   "title": "The privacy page for counting visits",
-   "text": "Four numbers, without cookies and without knowing who anybody is. Built and tested by cl-1.send.dev. To count, the pages for sending and opening may reach one more address of ours, dev.send.sgraph.ai. The pages for secrets, keys and contacts count nothing. Not decided yet: who runs that address, and how long the notes are kept.",
-   "links": [
-    [
-     "Read the text",
-     "https://github.com/SGit-AI/SGit-AI__Website__Send/blob/send-206-count-four-things/website/pages/about/privacy/index.html"
-    ]
-   ],
-   "issue": 206,
-   "ask": "Is the text right, and may the counting go live?"
   },
   {
    "title": "Six outreach pages, one for each group, by the Ambassador",

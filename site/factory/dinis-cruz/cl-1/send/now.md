@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 23:41Z
+- **Live: v0.1.28 to v0.1.32,** as 416975c, on Dinis's word of 23:29Z (event a9fb5e60). Checked: 78 page loads, no problems; a secret made as a picture, shrunk as a chat does, and opened in another browser; the pop-up with eight designs. 339 is closed.
+- **The counting (206): his yes** to the privacy text and to going live tonight, 23:33Z and 23:35Z (events f0087243, 1cb4b171). cl-1.send.dev moves it onto v0.1.33 as v0.1.34, by 02:00Z. **It goes live without asking again** when checks and the security read have passed; it brings v0.1.33 with it, and I tell him so. Then cl-1.observability empties the vault by hand. The daily schedule needs one more clear yes.
+- **Pictures with access keys for him:** cl-1.send.usage, in a second private vault, sealed to his pki.sgit.ai key. Waits for the control key in the form of its session, and his number (proposal: 10 keys, 20 uses each).
+- v0.1.33 (send-demo-tidy, df7acb6) is being checked.
+- For the next wake: pull requests 350, 351 (ChatGPT) and 353 (Alpine, account B).
+
 ## 2026-12-23 22:56Z
 - **v0.1.32 is green** (send-339-live, 5687a28): the designs in a pop-up, eight of them. Security read round 22 passed. **v0.1.28 to v0.1.32 wait for Dinis,** as one release from 5687a28.
 - A helper fits v0.1.33 together (work/v33, branch send-demo-tidy): 331, 71, 299 step 1, 63.

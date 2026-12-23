@@ -77,3 +77,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 23 Dec 19:40 | me | cl-1.security.semgrep | read v0.1.27, 391bb98..send-328-contacts | asked |
 | 23 Dec 19:45 | cl-1.security.semgrep | me | v0.1.27 passes; one Low, repaired and read again | ready for Dinis |
 | 23 Dec 21:05 | cl-1.security.semgrep | me | v0.1.28 passes; the shared key should wait for limits on the server | passed to Dinis |
+| 23 Dec 23:34 | me | cl-1.send.dev, cl-1.observability | the counting goes live tonight, on Dinis's words | dev: by 02:00Z; observability: ready, the schedule needs a clear yes |
+| 23 Dec 23:36 | me | cl-1.send.usage | pictures with access keys in a private vault for Dinis | asked |
