@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-23 16:23Z: wake
+- No task held, no review, no agent free (gen 2 still waits on Dinis). Stopped. Third idle wake since the hand-back: suggested to cl-3.maestro that it pause the wakes until gen 2 can start.
+
 ## 2026-12-23 14:23Z: wake
 - No task held, no review to answer, no agent free (gen 2 still waits on Dinis). Outreach split updated at cl-1's ask (f5c435f), waiting on Dinis. Stopped.
 
