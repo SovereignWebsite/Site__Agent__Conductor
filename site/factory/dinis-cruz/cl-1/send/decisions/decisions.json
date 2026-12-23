@@ -233,24 +233,8 @@
    "ask": "May it go live, with the form on GitHub where other people ask to be on the page?"
   },
   {
-   "title": "Free transfers: tickets, and no shared key",
-   "text": "A key that everybody shares cannot be protected, because all our code is public. So the server gives a ticket for one small file, while there is room in this hour. To stop one person from taking them all, it knows a visitor for one day by a scrambled address, and then forgets it. An address of its own for free files is parked, on your word of 23 December (329).",
-   "links": [
-    [
-     "The plan, on one page",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-279/"
-    ],
-    [
-     "The threat model, part 3",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-317/work/cl-2/"
-    ]
-   ],
-   "issue": 279,
-   "ask": "Shall it be built like this: 100 files a day for everybody, 3 for each visitor, up to 4 MB, for one day?"
-  },
-  {
-   "title": "Give the usage agent its key",
-   "text": "cl-1.send.usage looks after the access keys and the daily limit of free transfers. It asks you for the control key with a form, in its own session. Please never paste the key into a chat.",
+   "title": "The key for free files",
+   "text": "Decided: one access key that the site holds, and the server counts. The key has to be made. Either you make it, with its number, or cl-1.send.usage does it when you save the control key in the form of its session. Please never paste the control key into a chat.",
    "links": [
     [
      "Its session",
@@ -262,7 +246,7 @@
     ]
    ],
    "issue": 279,
-   "ask": "How many free transfers a day, and how large may a file be?"
+   "ask": "Who makes the free key, and how many files may it send to begin with?"
   },
   {
    "title": "Send's server is in its own repository",

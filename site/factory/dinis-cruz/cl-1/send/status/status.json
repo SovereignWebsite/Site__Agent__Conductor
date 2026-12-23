@@ -22,9 +22,9 @@
   },
   {
    "issue": 279,
-   "who": "cl-1.send.usage",
-   "what": "Free transfers: a ticket from the server for each small file",
-   "state": "plan written, waits for Dinis"
+   "who": "cl-1, a helper of cl-1.send.conductor",
+   "what": "v0.1.28: send a small file free, with one key that the site holds",
+   "state": "being built"
   },
   {
    "issue": 287,

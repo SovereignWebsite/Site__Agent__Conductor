@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 20:38Z
+- **Dinis decided on the free transfers** (typed or by voice, in this session, about 20:35Z): one access key, the server counts, we control the number; more limits later. No tickets now. A helper builds the page part as v0.1.28 (work/free, branch send-279-free). The key itself has to be made.
+- v0.1.27 still waits for his yes in the session: a yes on a call record does not count.
+
 ## 2026-12-23 19:52Z
 - **v0.1.27 is ready** (send-328-contacts, 48f037b): GitHub's checks are green, cl-1.security.semgrep passes it (rounds 18 and after, 9f26db9). It waits for Dinis. The request form is kept in status/contact-form-draft.yml.
 - One Low from the security read is repaired, and a test of the badges that failed when a random word was "badge".
