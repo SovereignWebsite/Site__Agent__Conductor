@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 00:03Z
+- **Built, and saved on branches:** #238 (API v0.1.3, 1ceeb9a on send-238-one-person; pages c7b982a on send-238-who-can-open) and #182 (16a400c). A helper puts them together with the strict policy (#247) in work/all, branch send-238-and-182, on top of 246 (ec19ed6), as v0.1.11. **API v0.1.3 goes to its dev first,** the site after it. Another helper repairs the test that fails by chance (work/flaky, #219).
+- **Account B is in:** its design review (#239, pull request 249) and what good means (#133, 250) are brought in. good.py goes into the site's pipeline with the next release, and 133 is closed then.
+- Dinis: v0.1.10 (the words of the AI agents page) waits for his yes.
+
 ## 2026-12-22 23:48Z
 - **v0.1.9 on dev** (8a60b07): /admin/join/, the joining prompt as a page and as raw markdown, on Dinis's word. **The text is a copy:** when issues/send-175/join-prompt.md changes, copy it to website/data/prompts/join.md of the site in the next release.
 - #182, Google Drive, is built and saved (branch send-182-google-drive, 16a400c), tested with a pretend Google only. #238 is still being built. #246 is done on its branch (v0.1.10) and waits for the next release.

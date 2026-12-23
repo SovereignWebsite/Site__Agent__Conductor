@@ -191,6 +191,22 @@
    "ask": "Which accounts did you start? Then I look out for them."
   },
   {
+   "title": "The first design review, by account B",
+   "text": "One page, five changes in order. The first one is for you: \"Send a file\" is the main button on the home page, and it ends at an access key that we make by hand. \"Share a secret\" works at once, for everybody.",
+   "links": [
+    [
+     "Read it",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-239/work/cl-2/README.md"
+    ],
+    [
+     "The drawing",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-239/work/cl-2/drawing.svg"
+    ]
+   ],
+   "issue": 239,
+   "ask": "Should \"Share a secret\" be the first button of the home page?"
+  },
+  {
    "title": "Register Send with Google: ten minutes, at a computer",
    "text": "The code for sending through your own Google Drive is being built tonight. It cannot run for real before Google knows our site. Seven steps, and two values at the end that are not secret.",
    "links": [
