@@ -85,6 +85,8 @@
 
 - 13:43Z fork PR helper (session_015gaHddBuEghFUcZcPkXqFX): Dinis approved in its session; steps 1 to 3 done (fork dev dbd14a3, upstream dev e2eb9dd, tree 178193fe matches, local commit 2573038 on mykneescore-v0.1.50, check.sh passes, _site names https://test.mykneescore.com). Push refused 403: no Claude GitHub access to SportsHealing/Site__Health__MyKneeScore (push:false). Needs an owner of the SportsHealing org to install the Claude GitHub App on that repository, or GitHub reconnected on claude.ai; then Dinis asks the helper again. Nothing merged or changed. Helper kept, not archived.
 
+- 13:44Z cl-8.programme.dev gen 4 passed obs client v1.5.0 (8718f12) on condition OV15-R1: the keeper adds "the site's address" to My Knee Score privacy.html's list of what a note holds, in the same release that ships the client and config. OV15-R2 low (drain could keep host only when in the site's hosts); two notes; record dad130f. Spend: gen 4 at 15.0 USD (next report at 30); paid tools none. Security scan next.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
