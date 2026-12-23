@@ -221,6 +221,18 @@
  ],
  "review": [
   {
+   "title": "Ready to go live: v0.1.28 and v0.1.29",
+   "text": "The new pictures: the ring, the wings and the lock are the data, with no block below. And the page for free files, switched off. Every check and the security read have passed.",
+   "links": [
+    [
+     "The pictures, 336",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/336"
+    ]
+   ],
+   "issue": 336,
+   "ask": "May they go live?"
+  },
+  {
    "title": "How Send compares: sending a password",
    "text": "The first of eleven comparisons, with pictures. Sending is as quick with us, opening is harder, and we were not found in seven searches.",
    "links": [

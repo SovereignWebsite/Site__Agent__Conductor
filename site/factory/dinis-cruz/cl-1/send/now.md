@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 21:38Z
+- **v0.1.28 and v0.1.29 are ready** (send-336-live, e162cd6): checks green, security read passed (rounds 19 and 20). One Low, a limit of time in the programs for agents, goes into v0.1.31. They wait for Dinis.
+- **349,** films that walk through the site, on his words, with the studio of account B. He starts it in the session of cl-2.send.conductor.
+
 ## 2026-12-23 21:40Z
 - **New, on Dinis's words:** 347, designs of the home page with its content, and 348, a logo and a brand, both for every account. Two helpers draw account A's part (scratchpad designs-a and logo-a). The prompt for ChatGPT: start-prompts/chatgpt-designs-and-logo.md, he has to paste it.
 - He finds the pop-up with the designs "really good" (339).
