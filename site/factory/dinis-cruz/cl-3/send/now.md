@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
+- Dinis, cl-3.maestro's session, 19:31:58Z (event c58642ef): "Yes I confirm" (gen 2's lane, Send project management, and write access to Issues__Send). Started gen 2: session_01Kw9UwEvWgVLge427Afxdha, source Issues__Send dev (push), home Site__Agent__Programme-Manager to attach itself, start prompt def5898. First task #239 once licensed, then #214, then #63. Gen 1 archived only once gen 2 has everything.
+
 ## 2026-12-23 16:23Z: wake
 - No task held, no review, no agent free (gen 2 still waits on Dinis). Stopped. Third idle wake since the hand-back: suggested to cl-3.maestro that it pause the wakes until gen 2 can start.
 

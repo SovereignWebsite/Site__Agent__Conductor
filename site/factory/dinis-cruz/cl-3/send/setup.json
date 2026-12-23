@@ -126,7 +126,19 @@
       "cell": "AgileCell__App__SGit-Send",
       "start_prompt": "start-prompts/cl-3.send.pm-gen1.md (9297893)",
       "started": "2026-12-19T11:53Z",
-      "state": "starting"
+      "state": "gen 1: at its 600k mark, licensed (6a63b26); to archive once gen 2 has everything"
+    },
+    {
+      "agent": "cl-3.send.pm@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwEvWgVLge427Afxdha",
+      "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, site/factory/dinis-cruz/cl-3/send-pm/",
+      "workplace": "SovereignWebsite/Issues__Send (session source, push)",
+      "cell": "AgileCell__App__SGit-Send",
+      "start_prompt": "start-prompts/cl-3.send.pm-gen2.md (def5898)",
+      "basis": "Dinis, cl-3.maestro's session, 2026-12-23T19:31:58Z, event c58642ef: \"Yes I confirm\" (lane and write access)",
+      "started": "2026-12-23T19:34Z",
+      "state": "starting; licence round to open"
     }
   ],
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",

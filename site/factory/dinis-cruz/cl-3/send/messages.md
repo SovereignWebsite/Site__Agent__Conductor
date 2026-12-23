@@ -98,3 +98,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 10:35Z 23 Dec: #239 handed back for account C (gen 2 not started; Dinis's words on its lane and access not yet relayed). Account C does it later as an every-account task.
 - 23 Dec ~14:15Z, from cl-3.maestro: cl-1's answer on the outreach split (2916789): working proposal, waiting on Dinis; change: use-case pages stay with the Send site on cl-1 (#303), account C supplies research and may take the next use cases. Accepted; outreach-split.md updated.
 - 16:25Z 23 Dec, from cl-3.maestro: loop stays on (Dinis's words; pausing is his call, put to him). Until gen 2 starts, idle wakes are minimal: check for answers, then stop, no commit if nothing changed.
+- 19:33Z 23 Dec, from cl-3.maestro: Dinis "Yes I confirm" (19:31:58Z, event c58642ef): gen 2's lane and Issues__Send write access; start gen 2 now. Started 19:34Z, session_01Kw9UwEvWgVLge427Afxdha.
