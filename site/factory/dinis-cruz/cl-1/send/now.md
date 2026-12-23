@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 23:45Z
+- **Compacted** at about 23:40Z; 102,689 tokens in use at 23:43Z. cost_usd 567.73 (get_session, whole session).
+- **v0.1.33 is green** (send-demo-tidy, 879f953): "Remove everything" repaired; the security read passed up to it. It is the base of v0.1.34, and goes live with it tonight.
+- v0.1.34 sends no visitor id: #201 stays off. cl-1.security.semgrep thought one was decided on 22 Dec; asked for the source.
+- Waits for Dinis: one scheduled task every morning for the numbers; the control key and the number of keys in cl-1.send.usage's session. Its program for the pictures is ready (b2bab3f), tried with made-up keys only.
+
 ## 2026-12-23 23:41Z
 - **Live: v0.1.28 to v0.1.32,** as 416975c, on Dinis's word of 23:29Z (event a9fb5e60). Checked: 78 page loads, no problems; a secret made as a picture, shrunk as a chat does, and opened in another browser; the pop-up with eight designs. 339 is closed.
 - **The counting (206): his yes** to the privacy text and to going live tonight, 23:33Z and 23:35Z (events f0087243, 1cb4b171). cl-1.send.dev moves it onto v0.1.33 as v0.1.34, by 02:00Z. **It goes live without asking again** when checks and the security read have passed; it brings v0.1.33 with it, and I tell him so. Then cl-1.observability empties the vault by hand. The daily schedule needs one more clear yes.
