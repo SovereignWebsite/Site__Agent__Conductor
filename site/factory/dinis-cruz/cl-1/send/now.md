@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 14:14Z (3)
+- v0.1.20 (963bb62) passes all of GitHub's checks; the security read is asked.
+- The AWS variables in my container hold a placeholder, not keys (cl-1.maestro found the same in its own). cl-1.send.dev checks its own; the incident stays open until then.
+- Outreach split proposed by account C: fine for me, except that the use cases with the product on them (#303) are built here. With Dinis.
+
 ## 2026-12-23 14:13Z (2)
 - **#287:** cl-1.send.dev moved the 24 addresses to AgileCell__Backend__SGit-Send (18f3f17, server/). It says 149 tests pass and 27 of 27 requests get the same answers; I have not run them.
 - **Incident, reported by cl-1.send.dev:** its first two test runs had AWS credentials in the environment, so they may have reached S3. Results asked, no new call and no clean-up. Dinis and cl-1.maestro told.
