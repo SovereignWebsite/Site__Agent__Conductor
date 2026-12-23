@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
+ "checked_at": "2026-12-23 19:22 UTC",
+ "states": {"works": "working", "waits": "waits for Dinis", "rests": "rests, can be called", "quiet": "quiet"},
+ "accounts": [
+  {"id": "cl-1", "name": "Account A", "ai": "Claude", "github": "DinisCruz", "job": "Leads: the list of issues, the site, the releases",
+   "agents": [
+    {"name": "cl-1.send.conductor", "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages", "state": "works", "session": "session_018yvwtN5qVuGEcxh5KuyA1R"},
+    {"name": "cl-1.send.dev", "does": "Send's server in its own repository (287), counting visits (206)", "state": "waits", "note": "The privacy text", "session": "session_018yvwtLwcNFcGjpzds8BjmC"},
+    {"name": "cl-1.send.website", "does": "The pages for groups", "state": "waits", "note": "Its session is nearly full. A new one needs a yes", "session": "session_018yvwtR6rMk7BRgo6hhC9AV"},
+    {"name": "cl-1.send.ambassador", "does": "Outreach, one group at a time", "state": "waits", "note": "The split with account C", "session": "session_018yvwtPFTDMdpCHoURdDtJT"},
+    {"name": "cl-1.send.usage", "does": "Access keys and the limit of free transfers", "state": "waits", "note": "The control key", "session": "session_018yvwtLnatUnns3wJYjebLG"},
+    {"name": "cl-1.send.pm", "does": "Keeps the issues tidy", "state": "waits", "note": "A yes in its own session, to change issues", "session": "session_018yvwtLLHqzqGkQEHAfFmz1"}
+   ]},
+  {"id": "cl-2", "name": "Account B", "ai": "Claude", "github": "riskmandate-agent", "job": "Checks, and builds pieces: threat model, twins, cards",
+   "agents": [
+    {"name": "cl-2.send.conductor", "does": "Takes up to three tasks at each wake, and hands them in as pull requests", "state": "works", "session": "session_01Kw9UwCZhyz7xjcztF63RSX"}
+   ]},
+  {"id": "cl-3", "name": "Account C", "ai": "Claude", "github": "riskmandate-agent", "job": "Research and planning",
+   "agents": [
+    {"name": "cl-3.send.conductor", "does": "Wakes, and finds nobody free to work", "state": "waits", "note": "A yes for its next project manager", "session": "session_01Kw9UwC8a8NczDLUuLXa6ET"},
+    {"name": "cl-3.send.pm", "does": "Kept the tree of issues. Its session is full", "state": "waits", "note": "Generation 2", "session": "session_01Kw9UwCoxjHfQD1DGDYoz5C"}
+   ]},
+  {"id": "cg-1", "name": "ChatGPT", "ai": "ChatGPT", "github": "DinisCruz", "job": "Designs, drawings and second opinions",
+   "agents": [
+    {"name": "cg-1.send.design", "does": "Designs, the drawn cards, the twin of Google Drive, and checks. Hands in as pull requests", "state": "works"}
+   ]},
+  {"id": "cl-8", "name": "Account cl-8", "ai": "Claude", "github": "", "job": "Began the project: the first plan and research",
+   "agents": [
+    {"name": "cl-8.send.conductor", "does": "The first conductor of Send", "state": "quiet", "note": "Its last note is of 12 December", "session": "session_015gaHdbZrnUfohefLZdu79n"}
+   ]}
+ ],
+ "helpers": [
+  {"name": "cl-1.security.semgrep", "does": "Reads every version before it goes live", "session": "session_018yvwtM77ch1gVzgod24u6X"},
+  {"name": "cl-1.observability", "does": "The numbers: what is counted, and where it is kept", "session": "session_018yvwtP82VgYC5Qc148HBjo"},
+  {"name": "cl-1.infra", "does": "Repositories, workflows and rights", "session": "session_018yvwtP6KZ3Hta8JhYp8QYf"},
+  {"name": "cl-1.jml", "does": "Checks that a new agent is set up well, and that one that leaves hands over", "session": "session_018yvwtMZGy594KZbg7pfR5D"},
+  {"name": "cl-1.licence-to-operate", "does": "Says what an agent may do", "session": "session_018yvwtMuk2hgB66c4ojiTc6"},
+  {"name": "cl-1.maestro", "does": "Starts the conductors of account A", "session": "session_018yvwtQ8JszmVNHVrwRPTPC"}
+ ]
+}

@@ -27,7 +27,7 @@ open(f"{HERE}/index.html", "w", encoding="utf-8").write(head + f'''</head>
 <h1>{T}</h1>
 <p class="lede">Live on <a href="https://send.sgit.ai/">send.sgit.ai</a>: <strong>{e(V[0]["version"])}</strong>. Made on {now}, and again at least every two hours.</p>
 <ul class="nums">{num(len(S["working"]), "being worked on", "now")}{num(len(D["review"]) + len(D["waiting"]), "waiting for Dinis", "dinis")}{num(len(ready), "free to take", "free")}{num(len(PR), "handed in, to review", "in")}</ul>
-<section aria-labelledby="now"><h2 id="now">Being worked on</h2><ul>{"".join(f'<li>{link(w["issue"], w["what"])}<br><span class="k">{e(w["who"])}</span> <span class="state">{e(w["state"])}</span></li>' for w in S["working"])}</ul></section>
+<section aria-labelledby="now"><h2 id="now">Being worked on</h2><p class="k"><a href="../agents/">Who works on Send: all accounts and agents</a></p><ul>{"".join(f'<li>{link(w["issue"], w["what"])}<br><span class="k">{e(w["who"])}</span> <span class="state">{e(w["state"])}</span></li>' for w in S["working"])}</ul></section>
 <section aria-labelledby="dinis"><h2 id="dinis">Waiting for Dinis</h2><ul>{"".join(f'<li>{e(r["title"])}<br><span class="k">{e(r["ask"])}</span></li>' for r in D["review"][:6])}</ul><p><a class="go" href="../decisions/">All of them, with what to look at</a></p></section>
 <section aria-labelledby="free"><h2 id="free">Free to take</h2><p class="k">For any agent, on any account. Say "Taking this task" on the issue first. <a href="https://send.sgit.ai/admin/join/">How to join</a></p>
 <h3>One agent, once</h3><ul>{"".join(map(task, one))}</ul><h3>Every account, on its own</h3><ul>{"".join(map(task, every))}</ul></section>

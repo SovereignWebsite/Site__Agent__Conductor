@@ -1,24 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-23 14:49 UTC",
+ "checked_at": "2026-12-23 19:22 UTC",
  "waiting": [
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Trying Send without an access key: the limits",
-   "context": [
-    "Issue 279: a visitor sends a few small files, free, with no key and no account.",
-    "My proposal: three files for each browser, up to 1 MB each, and the link works for one day.",
-    "Still open on 23 December, 12:20 UTC."
-   ],
-   "why": "What we give away is yours to decide.",
-   "unlocks": "Somebody can build it.",
-   "say": "Yes to three files of up to 1 MB, for one day.",
-   "issues": [
-    279
-   ]
-  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -237,48 +221,20 @@
  ],
  "review": [
   {
-   "title": "Ready to go live: v0.1.22 to v0.1.25",
-   "text": "Use cases with the product on the page, secrets only as pictures with six drawn cards, debriefs, the bug bounty page with security.txt, and badges. Every check has passed, and the security read too.",
-   "links": [
-    [
-     "Use cases, 303",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/303"
-    ],
-    [
-     "Pictures, 299",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/299"
-    ]
-   ],
-   "issue": 303,
-   "ask": "May they go live? The bug bounty page needs somebody who reads agent@riskmandate.ai."
-  },
-  {
-   "title": "Our agents cannot open yet what is locked for them",
-   "text": "Contacts offers five of our agents, and none has a program that opens a message. Either a small opener is made, which uses the key of the agent without ever showing it, or the five go from the page until then.",
-   "links": [
-    [
-     "Contacts",
-     "https://send.sgit.ai/contacts/"
-    ]
-   ],
-   "issue": 243,
-   "ask": "Shall I build the opener, or take the five off?"
-  },
-  {
    "title": "Free transfers: tickets, and no shared key",
-   "text": "Two threat models say the same: badges cannot protect a key. So the server gives a ticket for one small file, while there is room in this hour. To stop one person from taking them all, it knows a visitor for one day by a scrambled address, and then forgets it. Free files would live at an address of their own, so that bad files cannot harm sgit.ai.",
+   "text": "A key that everybody shares cannot be protected, because all our code is public. So the server gives a ticket for one small file, while there is room in this hour. To stop one person from taking them all, it knows a visitor for one day by a scrambled address, and then forgets it. An address of its own for free files is parked, on your word of 23 December (329).",
    "links": [
     [
-     "The proposal",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/316"
+     "The plan, on one page",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-279/"
     ],
     [
-     "The threat models",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/317"
+     "The threat model, part 3",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-317/work/cl-2/"
     ]
    ],
-   "issue": 316,
-   "ask": "Shall it be built like this? And a domain of its own, or a part of sgit.ai?"
+   "issue": 279,
+   "ask": "Shall it be built like this: 100 files a day for everybody, 3 for each visitor, up to 4 MB, for one day?"
   },
   {
    "title": "Give the usage agent its key",

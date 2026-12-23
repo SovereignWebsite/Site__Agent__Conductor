@@ -3,46 +3,28 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
-   "issue": 303,
+   "issue": 328,
    "who": "cl-1, a helper of cl-1.send.conductor",
-   "what": "v0.1.22: use cases with the product on the page, and secrets only as pictures (299)",
-   "state": "ready, waits for Dinis"
+   "what": "v0.1.27: contacts for demos first, and people and agents of other teams",
+   "state": "being built"
   },
   {
-   "issue": 312,
-   "who": "cl-1.send.conductor",
-   "what": "Debriefs in Admin, two articles, and the page with requests for the Send team",
-   "state": "ready, goes with v0.1.22"
+   "issue": 313,
+   "who": "cl-2.send.conductor",
+   "what": "The code of Send, read by a program (task 1)",
+   "state": "handed in, to review"
   },
   {
-   "issue": 318,
-   "who": "cl-1, a helper of cl-1.send.conductor",
-   "what": "A bug bounty page, security.txt, and the list of who found what",
-   "state": "ready as v0.1.23, waits for Dinis"
-  },
-  {
-   "issue": 316,
-   "who": "cl-1, a helper of cl-1.send.conductor",
-   "what": "Badges for what people do on Send, the first part",
-   "state": "ready as v0.1.24, waits for Dinis"
-  },
-  {
-   "issue": 300,
-   "who": "cl-1, a helper of cl-1.send.conductor. Card by cl-2, drawings by ChatGPT",
-   "what": "v0.1.25: the six drawn cards on Send, and Send and Open in the menus of two designs (296)",
-   "state": "ready as v0.1.25, waits for Dinis"
-  },
-  {
-   "issue": 293,
-   "who": "cl-2 (account B) found and repaired it, a helper of cl-1 fits it in",
-   "what": "v0.1.26: nine small faults, and the first quality pass (314)",
-   "state": "built, being checked"
+   "issue": 311,
+   "who": "cl-2.send.conductor",
+   "what": "A twin of the Send server in one browser (task 2)",
+   "state": "handed in, to review"
   },
   {
    "issue": 279,
    "who": "cl-1.send.usage",
-   "what": "Free transfers with a daily limit, and the access keys",
-   "state": "waits for the control key from Dinis"
+   "what": "Free transfers: a ticket from the server for each small file",
+   "state": "plan written, waits for Dinis"
   },
   {
    "issue": 287,
@@ -61,8 +43,7 @@
   "100": "handed in",
   "187": "handed in",
   "194": "account B does it",
-  "278": "waits for the free transfers and a price",
   "292": "one test is left, with 245",
-  "296": "goes into v0.1.25"
+  "278": "waits for a price"
  }
 }
