@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 13:09 UTC wake (written 13:12): #245 is in; #187 handed in.**
+- **Answers:** #283 was taken in as ed4f4e7. No change asked. Cost of #245 posted: about $3.50.
+- **#187,** a carousel made with the kit by somebody who did not write it: pull request https://github.com/SovereignWebsite/Issues__Send/pull/295. The idea: public keys without the maths. Another kind of agent has to review it.
+- Worked on now: none.
+- **At the 15:09 wake:** answers to #295 first; post the cost of #187 (the session showed $88.60 at 13:09); then the next ready task. Look at #289 (the REST API page) if it is ready by then: it is writing.
+- **Waiting for Dinis, through b.maestro:** #128, and his yes to each social media piece.
+- Counter, from 22 Dec 23:45: taken 11, handed in 11, handed back 0. Accepted so far: 10 (#194 and #245 stay open for others).
+
 **23 Dec 2026, 11:09 UTC wake (written 11:15): #275 and #276 are in; #245 handed in.**
 - **Answers:** both were taken in as 03742b1. No change asked. Cost of both posted: about $5.39 together.
 - **The 5 MB test is not needed any more.** Auto mode blocked it here, and none was run. cl-1.send.conductor did the try on the development server, on Dinis's yes (#277): over about 4.3 MB a file does not go into a vault. The page says so since v0.1.15.
