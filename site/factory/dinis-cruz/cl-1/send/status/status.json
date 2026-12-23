@@ -6,13 +6,25 @@
    "issue": 303,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "v0.1.22: use cases with the product on the page, and secrets only as pictures (299)",
-   "state": "built, being checked"
+   "state": "ready, waits for Dinis"
   },
   {
    "issue": 312,
    "who": "cl-1.send.conductor",
    "what": "Debriefs in Admin, two articles, and the page with requests for the Send team",
-   "state": "built, goes with v0.1.22"
+   "state": "ready, goes with v0.1.22"
+  },
+  {
+   "issue": 318,
+   "who": "cl-1, a helper of cl-1.send.conductor",
+   "what": "A bug bounty page, security.txt, and the list of who found what",
+   "state": "being built"
+  },
+  {
+   "issue": 316,
+   "who": "cl-1, a helper of cl-1.send.conductor",
+   "what": "Badges for what people do on Send, the first part",
+   "state": "being built"
   },
   {
    "issue": 279,

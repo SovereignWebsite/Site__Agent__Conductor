@@ -237,6 +237,22 @@
  ],
  "review": [
   {
+   "title": "Ready to go live: v0.1.22",
+   "text": "Use cases with the product on the page, secrets only as pictures, the requests for the Send team, and debriefs with two articles. Every check has passed, and the security read too.",
+   "links": [
+    [
+     "Use cases, 303",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/303"
+    ],
+    [
+     "Pictures, 299",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/299"
+    ]
+   ],
+   "issue": 303,
+   "ask": "May it go live?"
+  },
+  {
    "title": "Give the usage agent its key",
    "text": "cl-1.send.usage looks after the access keys and the daily limit of free transfers. It asks you for the control key with a form, in its own session. Please never paste the key into a chat.",
    "links": [

@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 16:12Z
+- **v0.1.22 (7bd2f8a) is green and read by cl-1.security.semgrep** (round 13; two small things in #315). It waits for Dinis's yes.
+- **Dinis's idea, confirmed here about 16:09Z:** people earn badges, and with enough of them a shared key with a pot for the day (#316). A threat model by Claude and ChatGPT, each alone (#317). A bug bounty page with security.txt and a list of who found what (#318). He wants it built "over the next couple of hours or days".
+- **Two helpers build:** work/bounty (v0.1.23, #318 parts 1 to 3) and work/badges (v0.1.24, #316 task 1, in the browser only, no key). Base: branch send-v0.1.22.
+- cl-1.security.semgrep is asked for account A's threat model. The unlock waits for the reviews, and for a daily limit that the server counts.
+
 ## 2026-12-23 15:39Z
 - **v0.1.22 is put together:** branch send-v0.1.22, 7bd2f8a, one commit on the live version: use cases (#303), secrets only as pictures (#299), the requests page, debriefs (#312). GitHub's checks run, the security read is asked. It weighs 1,111 KB, 11% over our limit: the menu changed, so every page changed. No large file.
 - A picture has room for 1,500 bytes, a link had 4,000. Longer texts go as a file.
