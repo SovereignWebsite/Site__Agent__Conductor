@@ -95,6 +95,8 @@
 
 - 13:47Z observability landed Site__Template__Observability dev 6c01ffe (signed --no-ff of ba31ad2..0f5af01). I checked: tree 1502eceaa65f51d00b49d43898797cca5a1e3364 equals security's attested tree. Keeper has the files (client/v1.5.0/sg-obs.js, sites/mykneescore.health.sovereignweb.site/sg-obs-config.js) and OV15-R1; ships next through both reviewers. OV15-N3 test follows as a small separate change.
 
+- 13:48Z programme.dev: My Knee Score v0.1.51 (fork visits, e32ea1c) pass, final; OV15-R1 closed there, so template 0f5af01 final too. MK51-R1 low: privacy names two of the four copies counted. Record d74f0c1. Security scan of v0.1.51 next, then keeper lands and verifies live.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
