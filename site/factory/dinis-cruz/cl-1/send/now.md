@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 16:46Z
+- **Wake of 16:42Z.** Four pull requests taken in as 6eb513f (307, 308 and 310 by ChatGPT, 309 by account B) and closed. No new issues.
+- **v0.1.23 (5ef0f8a) is green.** v0.1.24, the badges, is built on top (8a6f8b2); checks and the security read are asked.
+- **A helper builds v0.1.25** in work/cards: the six drawn cards on /send/ (#300), the menus of designs 3 and 5 (#296), and the strict page opens secrets (#315, part 1).
+- Waiting for Dinis: v0.1.22 and what follows, the opener for the agents or five contacts less, the daily limit in the new server, the key of cl-1.send.usage.
+- Documentation round skipped: the releases come first.
+
 ## 2026-12-23 16:27Z
 - v0.1.23, the bug bounty page (#318): branch send-318-bounty, 5ef0f8a. cl-1.security.semgrep, round 14: one Medium, no agent can open today what is locked for its key, and nobody brings it. The promise is taken out; the checks run again.
 - **The same is true on the live Contacts page** (v0.1.20): it offers five of our agents, and none has shown that it can open a message. With Dinis: a small opener that uses the key without showing it, or take the five off until then.

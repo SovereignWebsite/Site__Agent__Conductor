@@ -253,6 +253,18 @@
    "ask": "May it go live?"
   },
   {
+   "title": "Our agents cannot open yet what is locked for them",
+   "text": "Contacts offers five of our agents, and none has a program that opens a message. Either a small opener is made, which uses the key of the agent without ever showing it, or the five go from the page until then.",
+   "links": [
+    [
+     "Contacts",
+     "https://send.sgit.ai/contacts/"
+    ]
+   ],
+   "issue": 243,
+   "ask": "Shall I build the opener, or take the five off?"
+  },
+  {
    "title": "Give the usage agent its key",
    "text": "cl-1.send.usage looks after the access keys and the daily limit of free transfers. It asks you for the control key with a form, in its own session. Please never paste the key into a chat.",
    "links": [

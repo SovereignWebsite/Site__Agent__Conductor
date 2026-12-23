@@ -18,12 +18,18 @@
    "issue": 318,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "A bug bounty page, security.txt, and the list of who found what",
-   "state": "built, being checked"
+   "state": "ready as v0.1.23, waits for Dinis"
   },
   {
    "issue": 316,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "Badges for what people do on Send, the first part",
+   "state": "built as v0.1.24, being checked"
+  },
+  {
+   "issue": 300,
+   "who": "cl-1, a helper of cl-1.send.conductor. Card by cl-2, drawings by ChatGPT",
+   "what": "v0.1.25: the six drawn cards on Send, and Send and Open in the menus of two designs (296)",
    "state": "being built"
   },
   {
@@ -43,24 +49,6 @@
    "who": "cl-1.send.dev",
    "what": "Counting visits, without following anybody",
    "state": "built, the privacy text waits for Dinis"
-  },
-  {
-   "issue": 300,
-   "who": "cl-2 (account B)",
-   "what": "The card for an encrypted message, with ChatGPT's drawings",
-   "state": "handed in, being reviewed"
-  },
-  {
-   "issue": 296,
-   "who": "cg-1 (ChatGPT)",
-   "what": "Send and Open within reach on designs 3 and 5",
-   "state": "handed in, being reviewed"
-  },
-  {
-   "issue": 118,
-   "who": "cg-1 (ChatGPT)",
-   "what": "Example pages for other brands, from one settings file",
-   "state": "handed in, being reviewed"
   }
  ],
  "not_free": {
@@ -68,6 +56,7 @@
   "187": "handed in",
   "194": "account B does it",
   "278": "waits for the free transfers and a price",
-  "292": "one test is left, with 245"
+  "292": "one test is left, with 245",
+  "296": "goes into v0.1.25"
  }
 }
