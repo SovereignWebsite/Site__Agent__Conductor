@@ -9,11 +9,13 @@
     "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
   },
   "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
-  "started_at": "2026-12-23T15:13Z",
+  "started_at": "2026-12-23T15:13:47Z",
   "basis": {
-    "words": "we'll have a daily limit of how many free transfers can be made ... I'm gonna also give you a secret that allows you to call the API to control that usage ... So if you create a new session here for the SG send, ... that agent can control basically, and also get stats from the observability agent",
-    "where": "cl-1.send.conductor@dinis's session, by voice, as quoted in the start prompt; not heard by this session",
-    "when": "2026-12-23, about 15:09 UTC"
+    "words": "we'll have a daily limit of how many free transfers can be made, and so that we can just limit a little bit. So what I'll do is, if you have a session here, I'm gonna also give you a secret that allows you to call the API to control that usage. So we can actually start to manage that. So if you create a new session here for the SG send, maybe it's the outreach session or the ambassador session, and then that agent can control basically, and also get stats from the observability agent, so that you got that, so that we can track of it.",
+    "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+    "when": "2026-12-23T15:10:26Z",
+    "event": "4105abfc-24ab-8654-abb4-a28443ffc9fd",
+    "seen": "read at source by this session with get_event, 23 Dec 2026"
   },
   "lane": "Use of the SG/Send service: access keys, the daily limit of free transfers, and the totals.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -28,14 +30,17 @@
       "package registries",
       "tool servers",
       "GitHub"
-    ]
+    ],
+    "control_key": "not saved yet (get_environment lists no network secrets)",
+    "who_runs_there": "this session; whether any other session uses it was not checked"
   },
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-1/send.usage/",
     "access": "push (session source)",
-    "key_commit": "85aa6ce"
+    "key_commit": "85aa6ce",
+    "push_works": "712c64b"
   },
   "working_repositories": [
     {
@@ -43,7 +48,8 @@
       "role": "code of the service",
       "access": "read (clone)",
       "push_needed": false,
-      "checked": "522192c"
+      "checked": "522192c",
+      "branch": "dev"
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
@@ -58,24 +64,56 @@
     "file": "site/keys/cl-1.send.usage.json",
     "commit": "85aa6ce",
     "signing_fingerprint": "sha256:adf3d78ad6671a14",
-    "note": "A session key: it ends with this session."
+    "note": "A session key: it ends with this session.",
+    "previous_generations": "none"
   },
   "credentials_used": {
     "used": [
-      "GitHub (git push to the home repository)"
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (session, messages, environment)"
     ],
     "asked_for": [
-      "admin.send.sgraph.ai control key, through the credential form only"
-    ]
+      "admin.send.sgraph.ai control key: a network secret of the environment \"SG-Send usage control\", to be saved by Dinis in the form; value never seen"
+    ],
+    "present_not_used": [
+      "AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (environment variables, values not looked at)",
+      "CLOUDSDK_AUTH_ACCESS_TOKEN (environment variable, value not looked at)",
+      "Google Drive connector",
+      "Claude Docs connector",
+      "Claude artifacts connector",
+      "Higgsfield connector"
+    ],
+    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
   },
   "budget": {
+    "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "quote_rule": "no paid run and no new session",
-    "cost_line": "now.md"
+    "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+    "cost_line": "now.md: from get_session at the moment of writing, when it shows a figure",
+    "model": "as get_session reports it; not named in pushed files"
   },
   "recycle": {
-    "agents_recycle_at": 600000,
-    "handover_file": "restart.md"
+    "mark": 600000,
+    "recycle_by": 600000,
+    "rule": "no new generation before 600k",
+    "mode": "recycle; compact while Dinis works in this session",
+    "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at 9227fba",
+    "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.send.conductor@dinis"
   },
-  "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83d\udcc8 cl-1.send.usage@dinis (gen 1)"
+  "title": "🟢 ⏳ 📈 cl-1.send.usage@dinis (gen 1)",
+  "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+  "title_pattern": "<health> <activity> 📈 cl-1.send.usage@dinis (gen <N>)",
+  "wake": "none",
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "round open (Site__Agent__Licence-to-Operate a43de9a)"
+  },
+  "secrets_incidents": [],
+  "key_exposures": [],
+  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+  "updated_at": "2026-12-23T15:26Z"
 }

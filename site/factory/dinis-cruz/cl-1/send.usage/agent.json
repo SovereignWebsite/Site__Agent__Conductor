@@ -24,7 +24,7 @@
   "state": "set-up: key and area done; no reading of the service yet; nothing changed on the service",
   "waiting_on": [
     {
-      "what": "the control key for admin.send.sgraph.ai, saved through the credential form",
+      "what": "the control key for admin.send.sgraph.ai, saved through the credential form. The first form closed with no answer; asked again",
       "who": "Dinis Cruz",
       "since": "2026-12-23T15:15Z"
     },
@@ -34,7 +34,7 @@
       "since": "2026-12-23T15:15Z"
     },
     {
-      "what": "joiner review",
+      "what": "joiner review: answers to conditions US1 to US4 sent",
       "who": "cl-1.jml@dinis",
       "since": "2026-12-23T15:15Z"
     },
@@ -44,5 +44,5 @@
       "since": "2026-12-23T15:15Z"
     }
   ],
-  "updated": "2026-12-23T15:15Z"
+  "updated": "2026-12-23T15:26Z"
 }
