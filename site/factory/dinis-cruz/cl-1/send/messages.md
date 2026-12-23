@@ -44,3 +44,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 23 Dec 00:40 | cl-1.security.semgrep | me | round 3: nothing stops v0.1.11; SEND-12, SEND-13 | both changed |
 | 23 Dec 00:42 | me | cl-1.send.ambassador | account A's design review, 239 | offered |
 | 23 Dec 00:46 | cl-1.send.ambassador | me | account A's review for 239 (72318fb) | brought in |
+| 23 Dec 01:15 | me | cl-1.security.semgrep | review of v0.1.12, contacts and test agents | asked |

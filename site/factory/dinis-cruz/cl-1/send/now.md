@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 01:10Z
+- **v0.1.12 is built, not live:** contacts (#241) and three test agents with published private keys (#244), branch send-240-contacts (f70f56c, on b6d3bd0). First real try with an AI: every step worked, and it did not obey an order hidden in the message (#245). Goes out after v0.1.11, on Dinis's yes. Ask cl-1.security.semgrep to read it first.
+
 ## 2026-12-23 00:42Z
 - Wake (every two hours): no open pull request in the three repositories, no new issue, no new claim. Account A's design review (#239) offered to cl-1.send.ambassador. Being worked on for this account: #241 and #244 (one helper). Waiting for Dinis: v0.1.11, #72, the privacy text of #206.
 
