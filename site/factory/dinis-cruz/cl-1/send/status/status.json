@@ -18,7 +18,7 @@
    "issue": 318,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "A bug bounty page, security.txt, and the list of who found what",
-   "state": "being built"
+   "state": "built, being checked"
   },
   {
    "issue": 316,

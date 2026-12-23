@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 16:27Z
+- v0.1.23, the bug bounty page (#318): branch send-318-bounty, 5ef0f8a. cl-1.security.semgrep, round 14: one Medium, no agent can open today what is locked for its key, and nobody brings it. The promise is taken out; the checks run again.
+- **The same is true on the live Contacts page** (v0.1.20): it offers five of our agents, and none has shown that it can open a message. With Dinis: a small opener that uses the key without showing it, or take the five off until then.
+- Account A's threat model for #317 is in (4ddae64). cl-1.send.dev's plan for the daily limit waits for Dinis.
+
 ## 2026-12-23 16:12Z
 - **v0.1.22 (7bd2f8a) is green and read by cl-1.security.semgrep** (round 13; two small things in #315). It waits for Dinis's yes.
 - **Dinis's idea, confirmed here about 16:09Z:** people earn badges, and with enough of them a shared key with a pot for the day (#316). A threat model by Claude and ChatGPT, each alone (#317). A bug bounty page with security.txt and a list of who found what (#318). He wants it built "over the next couple of hours or days".
