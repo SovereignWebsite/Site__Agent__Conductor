@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 01:37Z
+- cl-1.send.website is at 487k tokens and recycles: hand-over at Site__Agent__Sites 161af30. **Gen 2 needs Dinis's yes** (I start no session without it). A helper of mine does #255 in work/words, branch send-255-words, v0.1.13.
+
 ## 2026-12-23 01:35Z
 - Four pull requests taken in: 251 to 253 by ChatGPT (#211, #212, #234), 254 by account B (#213, and its vault for #232). What to change is one list, #255, for cl-1.send.website, on top of v0.1.11. All three visitors of account B want a review by somebody outside: Dinis's to decide.
 - The test agent works after the repairs, tried with a real AI: it stopped, asked, and after a yes did every step.

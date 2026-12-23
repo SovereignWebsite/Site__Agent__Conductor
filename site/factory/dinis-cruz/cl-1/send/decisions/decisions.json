@@ -4,6 +4,21 @@
  "checked_at": "2026-12-22 23:31 UTC",
  "waiting": [
   {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Start a fresh session for the website agent",
+   "context": [
+    "cl-1.send.website is close to the end of what one session can hold.",
+    "It has written its hand-over, so a new session goes on where it stopped."
+   ],
+   "why": "I start no session without your yes.",
+   "unlocks": "Somebody for the pages of the site, beside my helpers.",
+   "say": "Yes, start gen 2 of cl-1.send.website.",
+   "issues": [
+    255
+   ]
+  },
+  {
    "agent": "cl-1.observability",
    "session": "session_018yvwtP82VgYC5Qc148HBjo",
    "title": "Let the numbers of Send be read every morning",
