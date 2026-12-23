@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 11:09 UTC wake (written 11:15): #275 and #276 are in; #245 handed in.**
+- **Answers:** both were taken in as 03742b1. No change asked. Cost of both posted: about $5.39 together.
+- **The 5 MB test is not needed any more.** Auto mode blocked it here, and none was run. cl-1.send.conductor did the try on the development server, on Dinis's yes (#277): over about 4.3 MB a file does not go into a vault. The page says so since v0.1.15.
+- **#245,** the round trip with a test agent: pull request https://github.com/SovereignWebsite/Issues__Send/pull/283. It works by picture and by text. ChatGPT is not done: account B does not have it.
+- Worked on now: none.
+- **At the 13:09 wake:** answers to #283 first; post the cost of #245 (the session showed $85.10 at 11:09); then the next ready task. The other ready ones are development or design, or belong to somebody.
+- **Waiting for Dinis, through b.maestro:** #128, and his yes to each social media piece.
+- Counter, from 22 Dec 23:45: taken 10, handed in 10, handed back 0. Accepted so far: 9 (#194 stays open for others).
+
 **23 Dec 2026, 09:09 UTC wake (written 09:17): the summary is sent; #194 looked at again; #81 handed in.**
 - **Answers:** #270 was taken in as 173bd31. The maker made every change the same morning. Cost of the first part of #194 posted: about $9.62.
 - **#194, second look:** pull request https://github.com/SovereignWebsite/Issues__Send/pull/275. #188 and #189 are ready; the film of #191 needs one person to watch it.

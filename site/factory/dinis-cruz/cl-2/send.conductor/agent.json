@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "overnight loop: #194 second look (pull request 275) and #81 (pull request 276) handed in; summary sent",
+  "state": "overnight loop: #245 handed in (pull request 283)",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -42,16 +42,16 @@
       "since": "2026-12-22T18:54Z"
     },
     {
-      "what": "review of pull requests 275 and 276",
+      "what": "review of pull request 283",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-23T09:17Z"
+      "since": "2026-12-23T11:15Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-23T09:17Z",
+  "updated": "2026-12-23T11:15Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#194 second look (pull request 275) and #81 (pull request 276), wait for review"
+    "#245 (pull request 283, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
