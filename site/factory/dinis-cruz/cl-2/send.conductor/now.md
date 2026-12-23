@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 13:29 to 13:39 UTC, Dinis in this session: his notes on the issue pages, on Send, and on the film.**
+- **A decision:** "we are moving away from using # to transmit data and we should be only using images" (13:29:17 UTC, event e10551e0). Now Issues__Send #299. What it means for public keys, file links and reading keys is a question for him, in the issue.
+- **#300:** the picture for one person gets ChatGPT's drawings back. Three cards that work.
+- **#301:** the same navigation on every page of an issue. nav.py and web.patch are written and tried, and not run on the repository.
+- **#191:** the film has a voice (ElevenLabs, James, 356 credits), the brand, and the solution at the start and the end. 53 seconds.
+- **The page to approve films and carousels:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/ (drafts.json and build.py in drafts/). New drafts go into the vault 3yf4c6df and into drafts.json. cl-1.send.website is asked to link it from Admin.
+- All in pull request https://github.com/SovereignWebsite/Issues__Send/pull/302.
+- **At the 15:09 wake:** answers to #295, #298 and #302 first; then as below.
+- **Waiting for Dinis:** the film and the carousels, the table in #299, #128, and what an access key costs (#278).
+
 **23 Dec 2026, 13:22 UTC, Dinis in this session (written 13:27): three tasks each wake, and he reviews the drafts.**
 - **His words, event dfc49e3a, 13:22:30 UTC:** "hi, can you run every two hours and pick up tasks and issues (3 at the time) , and yes I should review the videos before social media posts (note that it is ok to post those draft videos using vaults (public read key shared) linked from the admin area)".
 - **Handed in at once:** #185 (a public vault of drafts, id 3yf4c6df), the review of #190 for #194, and the last box of #278. All in pull request https://github.com/SovereignWebsite/Issues__Send/pull/298.
