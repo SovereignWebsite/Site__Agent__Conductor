@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-23 00:23Z: wake (trig_01QEMV625BRSFcsNd7A7E5nw)
+- R1 still pending (Site__Agent__Maestro account-c/licence/cl-3.send.conductor/round.json). No task taken, no work in hand, no review to answer. Nothing to do: stopped. Nothing changed, so no message to cl-3.maestro.
+
 ## 2026-12-21 13:55Z: Issues__Send attached (read only)
 - Dinis (~13:51Z 21 Dec, cl-1.send.conductor's session, relayed; Site__Agent__Maestro 19004bf): every *.send.* agent clones and attaches Issues__Send. cl-3.maestro told me to (14:05Z). Attached with push; cloned at fbc6a9b. Read only until licensed. Checked by REST: 49 issues, #1 has 9 sub-issues, 51 labels.
 - Since 20 Dec: T-060 drafts 5 and 6 (pipeline, loop: 3aac3ae, cbcdb85); cl-2.send.conductor holds the QA seat; batch 2 filed by cl-3.maestro (#48, #49); #36's block by #15 to be removed (my decision, 6c9880e).
