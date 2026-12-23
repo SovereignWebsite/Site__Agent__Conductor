@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-23 19:21Z: examples harvest 23 Dec
+- Examples gen 2, Site__Factory 7d63471: level 1, 33 repositories, 541 commits (none withheld); level 2 subjects only (Send v0.1.14 to v0.1.18 live; a 30-second film on group chat history, carousels and cards; Send site v0.1.12); no new catalogue candidates; check.mjs ok (40 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-22 19:22Z: examples harvest 22 Dec
 - Examples gen 2, Site__Factory 281386c: level 1, 42 repositories, 582 commits (none withheld); level 2 subjects only (studio rec-26 v1.0 in vault, rec-23 closed, rec-27 and rec-30 approved by Dinis and building; account C licence reviews published); no new catalogue candidates; check.mjs ok (39 pages). F-0004 and F-0005 still with Dinis.
 
