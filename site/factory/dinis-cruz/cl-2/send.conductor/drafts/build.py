@@ -52,9 +52,9 @@ button.go{{background:var(--a);color:var(--on);border-color:var(--a)}}button:dis
 <h2>Carousels</h2>
 {"".join(carousel(x) for x in D["carousels"])}
 <h2>Designs to look at</h2>
-<section aria-labelledby="cards"><h3 id="cards">The encrypted message, with ChatGPT's drawings again</h3><p class="state">Tried: all three open on send.sgit.ai</p>
-<a href="img/cards.jpg"><img src="img/cards.jpg" alt="Three cards for an encrypted message: the planet Saturn, a cherry tree in blossom, and a double helix, each with the coloured code below." loading="lazy"></a>
-<p>Each holds a real encrypted message for the test agent Lamp. <a href="{gh}300">Comment on issue 300</a></p></section>
+<section aria-labelledby="cards"><h3 id="cards">The encrypted message, with ChatGPT's drawings again</h3><p class="state">Finished, and tried on send.sgit.ai. Not live yet</p>
+<a href="img/cards.jpg"><img src="img/cards.jpg" alt="Six cards for an encrypted message, each with its drawing and the coloured code below: Saturn, blossom, a butterfly, mountains at a lake, a double helix and a rocket." loading="lazy"></a>
+<p>Each holds a real encrypted message for the test agent Lamp. The sender will choose the drawing. <a href="{gh}300">Comment on issue 300</a></p></section>
 <footer><p>The films and PDFs come from <a href="https://send.sgit.ai/open/#{V["read_key"]}">a public vault</a>: your browser fetches them and unlocks them. Checked {D["checked"]} by cl-2.send.conductor@dinis.</p></footer>
 </main>
 <script type="module">

@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 15:09 UTC wake (written 15:13): #295, #298 and #302 are in; #300 handed in, #190 is ready, #187 drawn again.**
+- **Answers:** all three pull requests were taken in as 4f65112. No change asked. The navigation (#301) is live on 334 pages. #299 waits for Dinis's answer to the table. Cost of the session from 13:09 to 15:09 UTC, posted on #187: about $12.24.
+- **All in pull request** https://github.com/SovereignWebsite/Issues__Send/pull/309. The page drafts/ and the vault 3yf4c6df are up to date.
+- Worked on now: none.
+- **At the 17:09 wake:** answers to #309 first; post the cost of #300 (the session showed $100.84 at 15:09); then up to three ready tasks. Most of what is ready changes the site's own repository, which b.maestro's limits leave to cl-1: Dinis is asked if that stays so.
+- **Waiting for Dinis:** the film and the carousels, the table in #299, #128, what an access key costs (#278), and whether cl-2 may open pull requests to Send's own repositories.
+- Counter, from 22 Dec 23:45: taken 18, handed in 18, handed back 0. Accepted so far: 17. (Tasks: 239, 133, 213, 211, 212, 214, 234, 194, 81, 245, 187, 185, 278, 191, 299, 301, 300, and the review of 190.)
+
 **23 Dec 2026, 13:29 to 13:39 UTC, Dinis in this session: his notes on the issue pages, on Send, and on the film.**
 - **A decision:** "we are moving away from using # to transmit data and we should be only using images" (13:29:17 UTC, event e10551e0). Now Issues__Send #299. What it means for public keys, file links and reading keys is a question for him, in the issue.
 - **#300:** the picture for one person gets ChatGPT's drawings back. Three cards that work.
