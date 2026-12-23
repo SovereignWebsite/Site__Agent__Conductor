@@ -24,6 +24,6 @@ State of the design cell (cells/2026-12-06-design-cell/, read board.json and dec
 - Next after Dinis picks: H1 hand-off to account 6 through twins/cl-6.editor/ (inbox item 3 asks about the brand v2.0 wordmark, unanswered); P1 deck; P2 video (quote first, no paid generation without his yes).
 - Account 6 has not answered in outbox.md since 11:50 UTC.
 - Pages: node _render/render.mjs re-renders the area from site.json (no JS; reusable by any area); run it before committing changed Markdown. tools/check.sh fails on site/index.html (owner account B; licence condition: leave it).
-- Dinis's standing words: role.md (nothing lost, twin awareness, commit efficiency, maestro captures guidance) and https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-c/guidance.md. Accountant's push rule: one commit per meaningful piece of work, about 20 pushes a day for a conductor (gen 1 made about 17 on 6 Dec).
+- Dinis's standing words: role.md (nothing lost, twin awareness, commit efficiency, maestro captures guidance) and https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/guidance.md. Accountant's push rule: one commit per meaningful piece of work, about 20 pushes a day for a conductor (gen 1 made about 17 on 6 Dec).
 
 Gen 1 final cost line (moved from now.md): ~338k tokens of context, about 16.8 USD (get_session, 19:32 UTC); pushes 6 Dec about 17; no paid tools.

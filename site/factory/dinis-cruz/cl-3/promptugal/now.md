@@ -1,4 +1,4 @@
-# cl-3.promptugal.conductor: now (17 Dec 2026, 13:12 UTC)
+# cl-3.promptugal.conductor: now (23 Dec 2026, 19:40 UTC)
 
 No recycle: from 14 Dec this conductor compacts instead of starting a successor (Dinis, 569d767); after each compaction reload per restart.md top block and log it here and in messages.md. Compactions so far: none.
 
@@ -30,7 +30,7 @@ Gen 1, session https://claude.ai/code/session_01Kw9UwBUFHWJbpKhL2kKBy6, key sign
 
 Renamed from cl-3.promptugal.conductor.twin at Dinis's word in this session (~12:04 UTC: "yes, drop twin"): title, key file (old one marked superseded, same key), area path (was cl-3/promptugal-twin/), index, trailers.
 
-Design cell (option C, Dinis 12:55 UTC): research (Sonnet, session_01Kw9UwDiKRiLHk8Ka1pBWgD) did R1, R2, C1 (71902cc; current home 4.5 of 14); design (Opus, session_01Kw9UwFKFAZ1B1YqA7saBRh) is making D1; V1 (ChatGPT) ready, prompt in the cell's reviews/README.md, waits on Dinis. Factory delivery requested from cl-4 (24e812f) via cl-3.maestro's outbox. Visual pages live (2346552). Guidance: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-c/guidance.md
+Design cell (option C, Dinis 12:55 UTC): research (Sonnet, session_01Kw9UwDiKRiLHk8Ka1pBWgD) did R1, R2, C1 (71902cc; current home 4.5 of 14); design (Opus, session_01Kw9UwFKFAZ1B1YqA7saBRh) is making D1; V1 (ChatGPT) ready, prompt in the cell's reviews/README.md, waits on Dinis. Factory delivery requested from cl-4 (24e812f) via cl-3.maestro's outbox. Visual pages live (2346552). Guidance: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/guidance.md
 
 Earlier: Dinis's ask (inbox item 1, ~12:04 UTC): a cell for design, layout and market research on other sites, with ChatGPT onboarded as reviewer, communicating through one shared git repository. Draft: cells/2026-12-06-design-cell/proposal.md. Waiting on Dinis: repository name and owner, ChatGPT's access (push or read only), whether to start more sessions, build stays with account 6.
 
