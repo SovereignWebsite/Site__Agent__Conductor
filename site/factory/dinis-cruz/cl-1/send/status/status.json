@@ -33,9 +33,9 @@
    "state": "ready as v0.1.25, waits for Dinis"
   },
   {
-   "issue": 314,
+   "issue": 293,
    "who": "cl-2 (account B) found and repaired it, a helper of cl-1 fits it in",
-   "what": "v0.1.26: the first quality pass, and nine small faults (293)",
+   "what": "v0.1.26: nine small faults, and the first quality pass (314)",
    "state": "being built"
   },
   {
@@ -63,7 +63,6 @@
   "194": "account B does it",
   "278": "waits for the free transfers and a price",
   "292": "one test is left, with 245",
-  "296": "goes into v0.1.25",
-  "293": "goes into v0.1.26"
+  "296": "goes into v0.1.25"
  }
 }
