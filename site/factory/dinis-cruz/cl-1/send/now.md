@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 15:39Z
+- **v0.1.22 is put together:** branch send-v0.1.22, 7bd2f8a, one commit on the live version: use cases (#303), secrets only as pictures (#299), the requests page, debriefs (#312). GitHub's checks run, the security read is asked. It weighs 1,111 KB, 11% over our limit: the menu changed, so every page changed. No large file.
+- A picture has room for 1,500 bytes, a link had 4,000. Longer texts go as a file.
+- cl-1.send.dev has a plan for the daily limit; it waits for Dinis.
+
 ## 2026-12-23 15:27Z (2)
 - **My reading, for the record:** Dinis said "create a new session here for the SG send, maybe it's the outreach session or the ambassador session". I made a separate one, cl-1.send.usage, because the ambassador reads much from outside and the control key should be with one agent only. He can change that. JML noted it (US6).
 - cl-1.send.usage is set up (85aa6ce, e3015d9), and shows Dinis the form for the key again. cl-1.send.dev is asked for a plan of the daily limit in the new server.
