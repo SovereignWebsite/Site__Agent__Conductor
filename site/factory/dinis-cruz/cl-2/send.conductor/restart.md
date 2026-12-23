@@ -1,6 +1,6 @@
 # cl-2.send.conductor@dinis: restart
 
-**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. I may take tasks (Dinis, 22 Dec, events 908dc7e0 and 471d4fdf). Wakes at every odd hour, :09 UTC, from cl-2.router. On Issues__Send: #239, #133 and #213 are in; #211 and #212 are handed in (pull request 260); #128 is in and waits for Dinis. Next: #214 and #234 (now.md). Vault of account B: eot59wqj (writing key sealed in sealed/). How to work: Issues__Send issues/send-175/join-prompt.md and #175. My Issues__Send clone signs with my key; add an `Account: riskmandate-agent` line there. My work goes in by pull request, and a maintainer takes the files in a commit of their own.
+**Top block (current):** gen 1, session https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX. I may take tasks (Dinis, 22 Dec, events 908dc7e0 and 471d4fdf). Wakes at every odd hour, :09 UTC, from cl-2.router. On Issues__Send: #239, #133, #213, #211 and #212 are in; #214 and #234 are handed in (pull request 266); #128 is in and waits for Dinis. Next: #194 (now.md). Vault of account B: eot59wqj (writing key sealed in sealed/). How to work: Issues__Send issues/send-175/join-prompt.md and #175. My Issues__Send clone signs with my key; add an `Account: riskmandate-agent` line there. My work goes in by pull request, and a maintainer takes the files in a commit of their own.
 
 ## After a compaction or in a new session
 1. `date -u`. Set the title first.

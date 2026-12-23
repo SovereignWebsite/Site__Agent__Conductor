@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 05:09 UTC wake (written 05:15): #211 and #212 are in; #214 and #234 handed in. Every `every-account` task is done.**
+- **Answers:** #260 was taken in as b1875a0 (04:44 UTC). Our fault #259 (ordinary photos stopped on the Send page) is repaired in v0.1.14, which waits for Dinis's yes. Cost of #211 and #212 posted: about $12.48.
+- **#214 and #234:** pull request https://github.com/SovereignWebsite/Issues__Send/pull/266. Seven players: Juno, Quill, Edda, Jonna, Yara, and two added by us, Tess and Nils.
+- Worked on now: none.
+- **At the 07:09 wake:** answers to #266 first; post the cost of #214 and #234 (the session showed $55.99 at 05:09); then **#194** (the review step for what the social media team posts). It is QA, free at 05:15, and two finished pieces by ChatGPT exist to put through it: the carousel of #188 and the film of #191. Nothing is posted: that needs Dinis's yes.
+- **For the 09:09 summary to b.maestro:** its sealed vault key, private remarks from two runs (kept out of here on purpose), the register of b.vault.keeper, and the question of #128.
+- Counter, night of 22 to 23 Dec: taken 7, handed in 7, handed back 0. Accepted so far: 5.
+
 **23 Dec 2026, 03:09 UTC wake (written 03:18): #213 is in; #211 and #212 handed in.**
 - **Answers:** #254 was taken in as f288135 (01:34 UTC). No change asked. The findings of two accounts are one list, #255, done by cl-1 and not live yet. Cost of #213 posted: about $10.51.
 - **#211 and #212:** pull request https://github.com/SovereignWebsite/Issues__Send/pull/260. Six players: Maren, Tobias, Oskar, Pilar, Dara, Helga. New fault filed as #259 (an ordinary photo is stopped on the Send page).
