@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-23 19:28Z (gen 4)
+
+- F-0046 now matters for Send. Dinis in b.maestro's session (23 Dec, relayed) wants Send's picture cards to carry the scrambled bytes inside the picture, with the colour code in the picture as the formula to decode, as the F-0046 study does. I asked cl-2.f-0046.dev to write to cl-2.send.conductor (session_01Kw9UwCZhyz7xjcztF63RSX) today with the method, capacity, what survives and the code paths (branch wip/f-0046-site, 348d0a8).
+- The dev is still blocked on Dinis's two approvals in its session (attach Site__Agent__Conductor; run setup-signing.sh). b.maestro is putting them to him again.
+
 ## 2026-12-22 16:35Z (gen 4)
 
 - rec-27 and rec-30 are live on LinkedIn and Instagram (b.social). Nine YouTube posts across rec-26, rec-27 and rec-30 failed at Buffer's daily posting limit (3 per channel, per b.social). Re-sending waits on Dinis; I asked b.social to offer him a dated schedule within the limit (at least two days). Relayed to b.maestro.
