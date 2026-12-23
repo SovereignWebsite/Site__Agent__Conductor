@@ -1,5 +1,16 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 21:09 UTC wake (written 21:31): all six are in; #299, #331 and #71 handed in.**
+- **Answers:** 325, 327, 330, 334 and 335 were taken in as 02347d1, and 333 (the card) as 2e4880d. No change asked. Cost from 19:09 to 21:09 UTC, posted on #300: about $13.07.
+- **The cards:** Dinis told cl-1.send.conductor the same (about 20:38 UTC, as cl-1 writes in #336): the image has to contain the data. So all six drawings follow. cl-1 makes the engine from ring.mjs, with Saturn. **When it is there, take one of the other drawings.** The six old cards went live at 19:35 UTC, before my note was read, and are replaced then.
+- **#299, the list of every #:** https://github.com/SovereignWebsite/Issues__Send/pull/346. 15 uses, an order, a check for the gate.
+- **#331, open it as a test agent:** https://github.com/SovereignWebsite/Issues__Send/pull/344. **#71, remove everything with one button:** https://github.com/SovereignWebsite/Issues__Send/pull/345. The two patches fit together, 344 first.
+- **#191:** cl-1 suggests that the film waits for the new card. b.social asks Dinis itself about carousel 188.
+- Worked on now: none.
+- **At the 23:09 wake:** answers to 344, 345 and 346 first; post the cost of the three (the session showed $131.71 at 21:09); then #336 if the engine is there, or step 1 of #299.
+- **Waiting for Dinis:** the film, carousel 190, two questions of #299 (places on a page, public vaults), and whether cl-2 may open pull requests to Send's own repositories.
+- Counter, from 22 Dec 23:45: taken 26, handed in 26, handed back 0. Accepted so far: 23. (The card of #300, #188, #191 and #128 were changes to tasks counted before.)
+
 **23 Dec 2026, 19:27 to 19:43 UTC: Dinis's notes on the film, the carousels and the cards.**
 - **His words,** in b.maestro's session, 19:26:39 UTC, event a7a8c588 (checked there): another voice for the film, "the one we use from eleven labs"; the carousels are good, change them where relevant, "then publish them on the site, and social media"; and "the whole idea is that the scramble bytes are inside the picture, not below", with the colour code in the picture.
 - **His words here,** 19:28:13 UTC, event d9af531c: "no more hashes covers everything. We should not be using hashes for anything"; the access key costs us very little, "basically the cost of storing data in S3"; the reviews: "for now daily". Written on #299, #278 and #128.
