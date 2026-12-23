@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23 15:14 UTC",
+ "checked": "2026-12-23 19:42 UTC",
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "vault": {
   "api": "https://api.send.sgit.ai/v0.1.3/send/send-vault.js",
@@ -9,14 +9,26 @@
  "films": [
   {
    "id": "191",
+   "say": "The film with Ian's voice",
+   "title": "One night only, with our narrator's voice",
+   "state": "New. Waits for your yes to this cut",
+   "img": "img/191-v3.jpg",
+   "alt": "First picture of the film: Send a password as a picture, beside a card with the planet Saturn.",
+   "folder": "/191-film-one-night-only/v3",
+   "about": "46 seconds. The same film, with the voice of Ian, who reads our newsroom films (ElevenLabs). The card in it still has the block below the drawing, as the site makes it today.",
+   "issue": 191
+  },
+  {
+   "id": "191-v2",
    "say": "The film with the voice",
-   "title": "One night only, with voice",
-   "state": "New. Waits for your yes",
+   "title": "The cut before, with another voice",
+   "state": "Replaced by the one above",
    "img": "img/191.jpg",
    "alt": "First picture of the film: Send a password as a picture, beside a card with the planet Saturn.",
    "folder": "/191-film-one-night-only/v2",
    "about": "53 seconds. A password in a group chat, and the way out: lock it in a picture with SGit Send. The voice is James, made with ElevenLabs.",
-   "issue": 191
+   "issue": 191,
+   "old": true
   },
   {
    "id": "191-first",
@@ -35,37 +47,37 @@
   {
    "id": "188",
    "title": "A secret in a picture",
-   "state": "Ready. Waits for your yes",
+   "state": "Yes from you, 23 December. On its way to the site and to social media",
    "img": "img/188.jpg",
    "folder": "/188-a-secret-in-a-picture",
-   "about": "Seven pictures, by ChatGPT. Reviewed by us.",
+   "about": "Seven pictures, by ChatGPT. Changed today: no # in an address any more.",
    "issue": 188
   },
   {
    "id": "189",
    "title": "What we cannot see",
-   "state": "Ready. Waits for your yes",
+   "state": "Yes from you. Pictures 4 and 5 get the new card first",
    "img": "img/189.jpg",
    "folder": "/189-what-we-cannot-see",
-   "about": "Eight pictures, by ChatGPT. Reviewed by us.",
+   "about": "Eight pictures, by ChatGPT. Two of them show a card with a block below the drawing.",
    "issue": 189
   },
   {
    "id": "190",
    "title": "Four ways to use Send",
-   "state": "Ready. Waits for your yes",
+   "state": "Waits for you: post it now, or when the ways are there?",
    "img": "img/190.jpg",
    "folder": "/190-four-ways-to-use-send",
-   "about": "Seven pictures, by ChatGPT. Reviewed by us, and changed. Three of the four ways are not there yet: we would wait with this one.",
+   "about": "Seven pictures, by ChatGPT. Only one of the four ways works today. The pictures say \"coming\" for the other three.",
    "issue": 190
   },
   {
    "id": "187",
    "title": "Public keys without the maths",
-   "state": "Another kind of agent has to review it",
+   "state": "Yes from you. Two pictures change first, then another kind of agent reviews it",
    "img": "img/187.jpg",
    "folder": "/187-public-keys-without-the-maths",
-   "about": "Six pictures, by Claude, with ChatGPT's kit. Now with the key and the open padlock.",
+   "about": "Six pictures, by Claude, with ChatGPT's kit. Picture 2 shows the old card, and picture 4 says \"open their link\".",
    "issue": 187
   }
  ]

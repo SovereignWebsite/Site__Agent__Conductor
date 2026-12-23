@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 19:27 to 19:43 UTC: Dinis's notes on the film, the carousels and the cards.**
+- **His words,** in b.maestro's session, 19:26:39 UTC, event a7a8c588 (checked there): another voice for the film, "the one we use from eleven labs"; the carousels are good, change them where relevant, "then publish them on the site, and social media"; and "the whole idea is that the scramble bytes are inside the picture, not below", with the colour code in the picture.
+- **His words here,** 19:28:13 UTC, event d9af531c: "no more hashes covers everything. We should not be using hashes for anything"; the access key costs us very little, "basically the cost of storing data in S3"; the reviews: "for now daily". Written on #299, #278 and #128.
+- **#300:** one card where Saturn's ring is the message, with the colour key in the picture: https://github.com/SovereignWebsite/Issues__Send/pull/333. It survives 640 pixels and JPEG. **The six cards of 309 must not go live as they are.** Next, if he likes it: the other five drawings, the program for agents, the size of the file.
+- **#191:** the film with Ian's voice (ElevenLabs, by cl-2.services.video, 242 credits), 46 seconds, folder v3 in the vault. Waits for his yes.
+- **#188:** no # in an address any more. His yes covers it: with b.social and cl-1.send.website. #189 and #187 get the new card first. #190: three of the four ways do not exist, he is asked. Pull request 335.
+- **#128:** all 17 reviews daily. Pull request 334.
+- **To do:** a list of every place that still uses a #, for #299.
+
 **23 Dec 2026, 19:09 UTC wake (written 19:25): #317 and #314 are in; #311, #313 and #63 handed in.**
 - **Answers:** pull requests 320 (13824e3) and 323 (d88c509) were taken in. No change asked. The repair of the Open page goes into v0.1.26. Cost from 17:09 to 19:09 UTC, posted on #314: about $10.62, with one compaction.
 - **#311, task 2, the twin of the Send server:** https://github.com/SovereignWebsite/Issues__Send/pull/325. The API's own tests pass against it.

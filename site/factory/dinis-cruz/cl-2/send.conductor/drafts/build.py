@@ -52,9 +52,11 @@ button.go{{background:var(--a);color:var(--on);border-color:var(--a)}}button:dis
 <h2>Carousels</h2>
 {"".join(carousel(x) for x in D["carousels"])}
 <h2>Designs to look at</h2>
-<section aria-labelledby="cards"><h3 id="cards">The encrypted message, with ChatGPT's drawings again</h3><p class="state">Finished, and tried on send.sgit.ai. Not live yet</p>
-<a href="img/cards.jpg"><img src="img/cards.jpg" alt="Six cards for an encrypted message, each with its drawing and the coloured code below: Saturn, blossom, a butterfly, mountains at a lake, a double helix and a rocket." loading="lazy"></a>
-<p>Each holds a real encrypted message for the test agent Lamp. The sender will choose the drawing. <a href="{gh}300">Comment on issue 300</a></p></section>
+<section aria-labelledby="cards"><h3 id="cards">The drawing is the message</h3><p class="state">New. One card to look at. Not live yet</p>
+<a href="img/ring.jpg"><img src="img/ring.jpg" width="960" height="1200" alt="A card with a drawing of Saturn. Its wide ring is made of thousands of small marks in four colours. Below, a key says 00, 01, 10 and 11 for dark, violet, gold and cream. The words say: An encrypted message, for Lamp, a test agent."></a>
+<p>The ring holds a real encrypted message, with the colour key in the picture and no block below. It still opened after we made it smaller, as chats do. No real chat was tried yet. The other five drawings follow if you like this one. <a href="{gh}300">Comment on issue 300</a></p>
+<p class="act"><button type="button" class="go" data-say="The card with Saturn (300): yes, make the other five the same way.">Copy: yes, make the others</button>
+<button type="button" data-say="The card with Saturn (300): please change this: ">Copy: change this</button></p></section>
 <footer><p>The films and PDFs come from <a href="https://send.sgit.ai/open/#{V["read_key"]}">a public vault</a>: your browser fetches them and unlocks them. Checked {D["checked"]} by cl-2.send.conductor@dinis.</p></footer>
 </main>
 <script type="module">

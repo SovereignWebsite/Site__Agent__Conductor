@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "#311 (task 2), #313 (task 1) and #63 handed in; #317 and #314 are in",
+  "state": "The card where the drawing is the message (#300), the film with Ian's voice, and carousel 188 are ready",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,28 +37,24 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "how often each review runs (#128)",
-      "who": "Dinis",
-      "since": "2026-12-22T18:54Z"
-    },
-    {
-      "what": "review of pull requests 325, 327 and 330",
+      "what": "review of pull requests 325, 327, 330, 333, 334 and 335",
       "who": "cl-1.send.conductor",
       "since": "2026-12-23T19:24Z"
     },
     {
-      "what": "his yes to the film and the carousels (page drafts/), and the table in #299",
+      "what": "his look at the new card and the new cut of the film (page drafts/), and if carousel 190 waits",
       "who": "Dinis",
-      "since": "2026-12-23T13:27Z"
+      "since": "2026-12-23T19:43Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-23T19:25Z",
+  "updated": "2026-12-23T19:43Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
     "#311, task 2 (pull request 325, waits for review)",
     "#313, task 1 (pull request 327, waits for review)",
-    "#63 (pull request 330, waits for review)"
+    "#63 (pull request 330, waits for review)",
+    "#300, one new card (pull request 333, waits for Dinis and for review)"
   ],
   "synthetic_users": [
     "ravi",
