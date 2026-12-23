@@ -138,7 +138,7 @@
       "start_prompt": "start-prompts/cl-3.send.pm-gen2.md (def5898)",
       "basis": "Dinis, cl-3.maestro's session, 2026-12-23T19:31:58Z, event c58642ef: \"Yes I confirm\" (lane and write access)",
       "started": "2026-12-23T19:34Z",
-      "state": "starting; licence round to open"
+      "state": "blocked at step 2: home attach refused by its session's permission check; needs Dinis's approval in its session"
     }
   ],
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",

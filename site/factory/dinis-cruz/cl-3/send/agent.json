@@ -59,7 +59,7 @@
       "start_prompt": "start-prompts/cl-3.send.pm-gen2.md (def5898)",
       "basis": "Dinis, cl-3.maestro's session, 2026-12-23T19:31:58Z, event c58642ef: \"Yes I confirm\" (lane and write access)",
       "started": "2026-12-23T19:34Z",
-      "state": "starting; licence round to open"
+      "state": "blocked at step 2: home attach refused by its session's permission check; needs Dinis's approval in its session"
     }
   ],
   "state": "licensed; no task held (#239 handed back 10:35Z 23 Dec); waiting for cl-3.send.pm gen 2 (Dinis's words on its lane and access)",
