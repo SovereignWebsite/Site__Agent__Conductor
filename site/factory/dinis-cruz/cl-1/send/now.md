@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 15:26Z
+- **A status page for Dinis:** status/, made by `python3 status/build.py /home/user/issues__send` from the issues, the site and decisions.json. Who works on what is in status/status.json, by hand. Run it at each wake and after each release. The older board and the presentation of 22 Dec are out of date.
+- cl-1.send.usage waits for the control key; its basis is event 4105abfc (15:10:26Z).
+- New to review: pull requests 307, 308 and 310 by ChatGPT, 309 by account B.
+
 ## 2026-12-23 15:23Z
 - **New from Dinis, all filed:** #311 digital twins of Send and Google, with a switch on the site and the data in local storage. #312 debriefs in Admin. #313 the map from use case to architecture to code. #314 a quality and refactoring pass each day, for every account, until it finds little. 311, 313 and 314 are ready for any account.
 - **Debriefs are built,** with two articles: branch send-requests, 8606b99, for v0.1.22. Counted: 243 comments on GitHub show as Dinis, and he typed 2.

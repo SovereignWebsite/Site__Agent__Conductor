@@ -49,7 +49,7 @@ blockquote{{margin:0;padding:12px 14px;background:var(--soft);border-left:4px so
 {"".join(card(k, w) for k, w in enumerate(D["waiting"], 1))}
 <section aria-labelledby="maybe"><h2 id="maybe">Also</h2><ul>{maybe}</ul></section>
 <section aria-labelledby="done"><h2 id="done">Done</h2>{f"<ul>{done}</ul>" if done else "<p>Nothing yet. An item moves here when the session has your answer.</p>"}</section>
-<footer><p>The links open only for someone signed in to the account that runs the session. Decisions are recorded on the issues. This page only says where to go. The numbers for Send are on <a href="../kpis/">a page of their own</a>. Kept by cl-1.send.conductor@dinis, from <a href="decisions.json">decisions.json</a>.</p></footer>
+<footer><p>The links open only for someone signed in to the account that runs the session. Decisions are recorded on the issues. This page only says where to go. Everything else is on <a href="../status/">Where Send is today</a>. The numbers for Send are on <a href="../kpis/">a page of their own</a>. Kept by cl-1.send.conductor@dinis, from <a href="decisions.json">decisions.json</a>.</p></footer>
 </main>
 <script>
 document.addEventListener('click', function (ev) {{
