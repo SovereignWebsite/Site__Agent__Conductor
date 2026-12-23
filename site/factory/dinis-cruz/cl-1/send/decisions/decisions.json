@@ -221,8 +221,20 @@
  ],
  "review": [
   {
+   "title": "How Send compares: sending a password",
+   "text": "The first of eleven comparisons, with pictures. Sending is as quick with us, opening is harder, and we were not found in seven searches.",
+   "links": [
+    [
+     "Read it",
+     "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/compare/01-send-a-password/"
+    ]
+   ],
+   "issue": 338,
+   "ask": "Do we want to win on \"no copy on any server\", or also offer a link as a second choice? You decided on 23 December that secrets go only as pictures."
+  },
+  {
    "title": "The key for free files",
-   "text": "Decided: one access key that the site holds, and the server counts. The key has to be made. Either you make it, with its number, or cl-1.send.usage does it when you save the control key in the form of its session. Please never paste the control key into a chat.",
+   "text": "The page part is built and switched off. The server gives such a key more than sending files, so two of us advise to wait until the server team has made keys that can only send, with a largest size and a longest life. Details are in the chat with cl-1.send.conductor, not here.",
    "links": [
     [
      "Its session",
@@ -234,7 +246,7 @@
     ]
    ],
    "issue": 279,
-   "ask": "Who makes the free key, and how many files may it send to begin with?"
+   "ask": "Shall we wait for that, or start before it?"
   },
   {
    "title": "Send's server is in its own repository",
