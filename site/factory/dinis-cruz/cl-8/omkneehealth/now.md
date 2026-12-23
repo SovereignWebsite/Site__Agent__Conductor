@@ -99,6 +99,8 @@
 
 - 13:50Z keeper: v0.1.51 in review with both as obs-1.5.0-hosts e2eb9dd..2c2bd09 (programme.dev's pass named e32ea1c; if the tip moved, the delta needs both passes before landing); client and config byte-identical to template 6c01ffe; OV15-R1 met.
 
+- 13:50Z programme.dev: v0.1.51 final range e2eb9dd..2c2bd09 pass, final (MK51-R1 low); record d3d5e5b. Range question settled. Security next.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
