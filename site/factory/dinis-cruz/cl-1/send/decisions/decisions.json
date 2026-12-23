@@ -218,6 +218,18 @@
    "ask": "May it go live with v0.1.11?"
   },
   {
+   "title": "Sixteen changes in words: v0.1.13",
+   "text": "From what invented visitors stopped at. The secret page works with the internet off, and now says so. It goes live with the other two.",
+   "links": [
+    [
+     "The list",
+     "https://sovereignwebsite.github.io/Issues__Send/issues/send-255/"
+    ]
+   ],
+   "issue": 255,
+   "ask": "May all three go live together?"
+  },
+  {
    "title": "Bring in another account: the prompt",
    "text": "Paste it into a new session on that account. It works for Claude, ChatGPT and others, and it asks for a loop of two hours.",
    "links": [

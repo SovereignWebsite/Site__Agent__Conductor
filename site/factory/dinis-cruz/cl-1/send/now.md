@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 01:57Z
+- **v0.1.13 is ready** (f745363, send-255-words): the sixteen changes in words. It holds v0.1.10 to v0.1.12 too. **The simplest release is all of it at once:** one commit made from f745363 on the site's dev, after the API v0.1.3 (bbbff1f) is live on its dev. test_contacts in v0.1.12 alone fails by chance; the repair is in v0.1.13, one more reason to release them together.
+
 ## 2026-12-23 01:37Z
 - **Nothing stops v0.1.12 either** (562e5ea): cl-1.security.semgrep checked the repairs. Both v0.1.11 and v0.1.12 wait for Dinis only.
 
