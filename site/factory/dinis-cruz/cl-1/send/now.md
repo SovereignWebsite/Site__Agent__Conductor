@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 10:11Z
+- Compaction at about 10:00Z (get_session said 779,411 tokens, threshold 784,000; cost_usd 338.02).
+- **Tried on the real server with a key**, on Dinis's words here ("Yes, you can use that to try it out"), with made-up files: a file under 4 MB by link works, and up to 4.3 MB into a vault. 4.6, 5 and 20 MB do not (#277). Left on the server: a few vaults with random bytes, and links that end after one day.
+- v0.1.15 is 10b9a0d on send-267-next: also the honest size of files, and several files in groups. GitHub's checks run on it; cl-1.security.semgrep is asked to read it. It waits for Dinis's yes.
+- New, from Dinis: #279 (a few small files with no access key) and #280 (a file as a picture for one person). On parity (#2): small files count too, and the difference is with or without a key.
+- #281, from Dinis: words that you can say (river-cloud-3847) need more possibilities; it points to the research on sgit.ai. A question about it is with Dinis in this session.
+- #72: the seven steps for Google are at the top now. Our privacy page is not live, so that field stays empty until #206.
+
 ## 2026-12-23 09:40Z
 - v0.1.15 is begun by a helper, in work/next, branch send-267-next: #265, #267, #273, #278 (Prices). It goes live on Dinis's yes.
 - cl-1.send.dev on the counting: the Send, Open and Vaults pages would have to be allowed to reach one more address, dev.send.sgraph.ai. The other way is a small page after the send. It is on Dinis's page with the privacy text.

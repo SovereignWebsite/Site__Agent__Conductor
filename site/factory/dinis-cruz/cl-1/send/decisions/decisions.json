@@ -6,6 +6,21 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Trying Send without an access key: the limits",
+   "context": [
+    "Issue 279: a visitor sends a few small files, free, with no key and no account.",
+    "My proposal: three files for each browser, up to 1 MB each, and the link works for one day."
+   ],
+   "why": "What we give away is yours to decide.",
+   "unlocks": "Somebody can build it.",
+   "say": "Yes to three files of up to 1 MB, for one day.",
+   "issues": [
+    279
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Start a fresh session for the website agent",
    "context": [
     "cl-1.send.website is close to the end of what one session can hold.",
