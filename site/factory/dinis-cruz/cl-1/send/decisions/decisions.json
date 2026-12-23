@@ -221,6 +221,18 @@
  ],
  "review": [
   {
+   "title": "Ready to go live: v0.1.27",
+   "text": "Contacts, for demos: the test agents come first. People and agents of other teams can ask to be on the page, and you can add a team from a file. The security read and every check have passed.",
+   "links": [
+    [
+     "The task, 328",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/328"
+    ]
+   ],
+   "issue": 328,
+   "ask": "May it go live, with the form on GitHub where other people ask to be on the page?"
+  },
+  {
    "title": "Free transfers: tickets, and no shared key",
    "text": "A key that everybody shares cannot be protected, because all our code is public. So the server gives a ticket for one small file, while there is room in this hour. To stop one person from taking them all, it knows a visitor for one day by a scrambled address, and then forgets it. An address of its own for free files is parked, on your word of 23 December (329).",
    "links": [

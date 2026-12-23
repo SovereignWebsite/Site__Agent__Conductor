@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 19:52Z
+- **v0.1.27 is ready** (send-328-contacts, 48f037b): GitHub's checks are green, cl-1.security.semgrep passes it (rounds 18 and after, 9f26db9). It waits for Dinis. The request form is kept in status/contact-form-draft.yml.
+- One Low from the security read is repaired, and a test of the badges that failed when a random word was "badge".
+
 ## 2026-12-23 19:41Z
 - **v0.1.27 is built** (contacts, 328; branch send-328-contacts). GitHub's checks run, the security read is asked. At its go-live, put the request form contact.yml into Issues__Send/.github/ISSUE_TEMPLATE: it waits in the scratchpad.
 - New, free to take: 331, open as a test agent with one press, for demos.
