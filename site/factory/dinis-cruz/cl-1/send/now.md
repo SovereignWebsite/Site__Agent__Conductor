@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 09:40Z
+- v0.1.15 is begun by a helper, in work/next, branch send-267-next: #265, #267, #273, #278 (Prices). It goes live on Dinis's yes.
+- cl-1.send.dev on the counting: the Send, Open and Vaults pages would have to be allowed to reach one more address, dev.send.sgraph.ai. The other way is a small page after the send. It is on Dinis's page with the privacy text.
+
 ## 2026-12-23 09:39Z
 - **v0.1.14 is live** (site dev b7a0c01, API v0.1.3 bbbff1f), on Dinis's words here, about 09:25Z: "Yes go live". Live at 09:37Z. GitHub's machines have wider letters: the first screen of the home page and the top bar did not fit there. Repaired in the page before the release, and the tests try wide letters now. Tried live: 14 pages, a secret for one person between two browsers, Crumb opened a message with the published key, an ordinary photo; no errors.
 - Closed: 81, 133, 238, 241, 244, 246, 247, 255, 259, 261. #245 (the round trip with an AI) is ready for every account.

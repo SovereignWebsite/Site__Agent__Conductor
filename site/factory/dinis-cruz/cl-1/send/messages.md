@@ -50,3 +50,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 23 Dec 01:35 | me | cl-1.send.website | 255, sixteen changes in words | sent |
 | 23 Dec 02:42 | me | cl-1.security.semgrep | read v0.1.13 | asked |
 | 23 Dec 05:03 | me | cl-1.security.semgrep | read v0.1.14, f745363..4babcaf | asked |
+| 23 Dec 09:39 | cl-1.send.dev | me | the counting needs one more address in the policy of three pages | on Dinis's page |

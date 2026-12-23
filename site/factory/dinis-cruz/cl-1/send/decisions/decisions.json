@@ -313,7 +313,7 @@
   },
   {
    "title": "The privacy page for counting visits",
-   "text": "Four numbers, without cookies and without knowing who anybody is. Built and tested by cl-1.send.dev as v0.1.9.",
+   "text": "Four numbers, without cookies and without knowing who anybody is. Built and tested by cl-1.send.dev. To count, the pages for sending and opening may reach one more address of ours, dev.send.sgraph.ai. The pages for secrets, keys and contacts count nothing. Not decided yet: who runs that address, and how long the notes are kept.",
    "links": [
     [
      "Read the text",
