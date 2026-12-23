@@ -1,0 +1,81 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.send.usage@dinis",
+  "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
+  "started_at": "2026-12-23T15:13Z",
+  "basis": {
+    "words": "we'll have a daily limit of how many free transfers can be made ... I'm gonna also give you a secret that allows you to call the API to control that usage ... So if you create a new session here for the SG send, ... that agent can control basically, and also get stats from the observability agent",
+    "where": "cl-1.send.conductor@dinis's session, by voice, as quoted in the start prompt; not heard by this session",
+    "when": "2026-12-23, about 15:09 UTC"
+  },
+  "lane": "Use of the SG/Send service: access keys, the daily limit of free transfers, and the totals.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.send.conductor@dinis (send_message)"
+  ],
+  "environment": {
+    "name": "SG-Send usage control",
+    "network": [
+      "admin.send.sgraph.ai",
+      "send.sgit.ai",
+      "package registries",
+      "tool servers",
+      "GitHub"
+    ]
+  },
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/send.usage/",
+    "access": "push (session source)",
+    "key_commit": "85aa6ce"
+  },
+  "working_repositories": [
+    {
+      "repo": "the-cyber-boardroom/SGraph-AI__App__Send",
+      "role": "code of the service",
+      "access": "read (clone)",
+      "push_needed": false,
+      "checked": "522192c"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "role": "issue 279 and the cell's issues",
+      "access": "read (clone)",
+      "push_needed": false,
+      "checked": "66ef4d4"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.send.usage.json",
+    "commit": "85aa6ce",
+    "signing_fingerprint": "sha256:adf3d78ad6671a14",
+    "note": "A session key: it ends with this session."
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to the home repository)"
+    ],
+    "asked_for": [
+      "admin.send.sgraph.ai control key, through the credential form only"
+    ]
+  },
+  "budget": {
+    "paid_tools": "none",
+    "quote_rule": "no paid run and no new session",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "agents_recycle_at": 600000,
+    "handover_file": "restart.md"
+  },
+  "title": "\ud83d\udfe2 \u25b6\ufe0f \ud83d\udcc8 cl-1.send.usage@dinis (gen 1)"
+}

@@ -419,6 +419,12 @@
           "path": "/factory/dinis-cruz/cl-1/send/agent.json"
         },
         {
+          "agent": "cl-1.send.usage@dinis",
+          "account": "cl-1",
+          "project": "SG/Send: use, access keys and the daily limit",
+          "path": "/factory/dinis-cruz/cl-1/send.usage/agent.json"
+        },
+        {
           "agent": "cl-8.knee-vr.conductor@dinis",
           "account": "cl-8",
           "project": "Knee VR cell",
