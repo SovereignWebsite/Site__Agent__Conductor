@@ -80,6 +80,9 @@
 - 13:37Z Dinis confirmed in the keeper's session (event 7b90642c, 13:35:58Z, read at source): "Open the fork PR". Started one-off helper cl-8.omkneehealth.fork-pr (session_015gaHddBuEghFUcZcPkXqFX; source SportsHealing/Site__Health__MyKneeScore dev; brief starts/2026-12-23__fork-pr-helper.md, 29c9e47). Archive it after it reports.
 - 13:38Z helper refused (scope only the fork, could not read the brief; will not open an outward PR on an agent's message). Sent it the full brief; it waits for Dinis to say go in its own session (https://claude.ai/code/session_015gaHddBuEghFUcZcPkXqFX). Asked Dinis.
 
+- 13:41Z context compacted (about 783k tokens before; reloaded from this file and restart.md).
+- 13:43Z observability asked for two reviews of SovereignWebsite/Site__Template__Observability review/client-v1.5.0-host (8718f12): sg-obs client v1.5.0 (location.host in every note), drain per-host report (tools/obs_lib.py, three new tests), My Knee Score's hosts and config for test.mykneescore.com and mykneescore.com. Basis read at source: Dinis, observability's session, 13:39:02Z, event 4a1b004c, "ok, can you do the fixes so that we get the logs from test.mykneescore.com and mykneescore.com". Routed to cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx), then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM); observability given both ids. Keeper ships the client and config after both pass.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
