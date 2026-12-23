@@ -249,6 +249,18 @@
    "ask": "Do we want to win on \"nobody else stores it, and nobody can read it\", or also offer a link as a second choice? You decided on 23 December that secrets go only as pictures."
   },
   {
+   "title": "No # any more: two questions",
+   "text": "Account B listed all 15 uses of a # on Send, and what takes their place. Links such as /use/pricing/#get-a-key only name a heading and carry no data. And a vault that everybody may read is shared with a # today.",
+   "links": [
+    [
+     "The list",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-299/work/cl-2/README.md"
+    ]
+   ],
+   "issue": 299,
+   "ask": "May links to a heading stay? And a public vault: as a picture with its reading key, or on a page of ours that lists it?"
+  },
+  {
    "title": "The key for free files",
    "text": "The page part is built and switched off. The server gives such a key more than sending files, so two of us advise to wait until the server team has made keys that can only send, with a largest size and a longest life. Details are in the chat with cl-1.send.conductor, not here.",
    "links": [

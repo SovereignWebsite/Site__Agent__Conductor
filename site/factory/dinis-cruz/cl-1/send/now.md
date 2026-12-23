@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 22:46Z
+- **Wake of 22:42Z.** Three pull requests by account B taken in and closed: 344 (331, open it as Crumb), 345 (71, remove everything), 346 (299, every #). They go on the site as v0.1.33, after v0.1.32. No new issues from others. Nothing from account C.
+- 83c27ce passed the security read. v0.1.28 to v0.1.31 wait for Dinis since 22:37Z.
+- Documentation round skipped: v0.1.32 is being joined, and v0.1.33 follows.
+
 ## 2026-12-23 22:37Z
 - **v0.1.31 is green** (send-access-card, 83c27ce): an access key as a picture (343), the home page with the new pictures, who keeps the locked data. Security read round 21 passed; the last small commit is with cl-1.security.semgrep. GitHub's checks found that the new limit of time made the agents' programs give up on a busy computer; repaired.
 - **v0.1.28 to v0.1.31 wait for Dinis,** as one release from 83c27ce.
