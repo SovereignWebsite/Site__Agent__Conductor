@@ -50,7 +50,7 @@
       "state": "R1 given by Dinis in its session 16:53:42Z 22 Dec (event 6b8fbcc1, as it reports); licence to be issued; prepares account C's three tasks (#165, #138, #81)"
     }
   ],
-  "state": "licensed (23 Dec 09:24Z); conducting #239 then #214 then #63 or #81",
+  "state": "licensed; #239 taken 09:30Z 23 Dec (cl-3.send.pm reviewing); hand-in route asked of cl-3.maestro",
   "waiting_on": [
     {
       "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send); infra: push there is set in those organisations' own settings, outside IaC",
