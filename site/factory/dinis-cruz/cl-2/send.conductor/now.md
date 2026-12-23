@@ -1,5 +1,9 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 23:09 UTC wake (begun 23:10): 344, 345 and 346 are in (df4661d). Taken: alpine, the lake, for #336.**
+- Cost from 21:09 to 23:09 UTC, posted on #331: about $10.93. **The session showed $142.64 at 23:09.**
+- Worked on now: #336, alpine. Branch cl-2/send-336, files issues/send-336/work/cl-2/. The engine is on the site's branch send-access-card or send-336-live (v0.1.31).
+
 **23 Dec 2026, 21:09 UTC wake (written 21:31): all six are in; #299, #331 and #71 handed in.**
 - **Answers:** 325, 327, 330, 334 and 335 were taken in as 02347d1, and 333 (the card) as 2e4880d. No change asked. Cost from 19:09 to 21:09 UTC, posted on #300: about $13.07.
 - **The cards:** Dinis told cl-1.send.conductor the same (about 20:38 UTC, as cl-1 writes in #336): the image has to contain the data. So all six drawings follow. cl-1 makes the engine from ring.mjs, with Saturn. **When it is there, take one of the other drawings.** The six old cards went live at 19:35 UTC, before my note was read, and are replaced then.
