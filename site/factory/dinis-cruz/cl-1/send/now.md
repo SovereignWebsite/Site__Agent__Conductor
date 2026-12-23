@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 10:44Z
+- Wake: no open pull request, no issue without a folder. Account C handed 239 back: it waits for Dinis's yes in its own account. 267, 278 and 281 are marked ready.
+
 ## 2026-12-23 10:43Z
 - **v0.1.15 is live** (site dev 22f355c, API v0.1.3), since 10:41Z, on Dinis's words here about the designs: "ok to ship them so that we can experiment". Five designs of the home page: https://send.sgit.ai/designs/ . GitHub's checks green, cl-1.security.semgrep found nothing (rounds 7 and 8), live check of 13 pages at two sizes: no problem.
 - Closed: 265, 273, 277. Open with something left: 267 (an agent that has never seen the page), 278 (a visitor who knows nothing), 114 and 115 (which design goes on).

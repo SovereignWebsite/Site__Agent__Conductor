@@ -57,7 +57,8 @@
    "context": [
     "Account C has a list of tasks ready to take: first 81, then 91.",
     "Its rules say that an agent takes nothing until it has a licence. The licence waits for you to confirm the two lanes.",
-    "You confirmed them to me on issue 15, but its rules want your word in its own session."
+    "You confirmed them to me on issue 15, but its rules want your word in its own session.",
+    "23 December: account C handed its design review (239) back, because its new PM waits for your yes for its lane and its access to Issues__Send."
    ],
    "why": "A yes in my session does not count for its licence.",
    "unlocks": "Account C starts taking Send tasks.",
