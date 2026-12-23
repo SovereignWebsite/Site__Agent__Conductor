@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-23 09:25Z: licensed
+- Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/fe02210/site/factory/dinis-cruz/cl-3/send/licence/licence.json (issued by cl-3.maestro gen 13 at 09:24Z, Site__Agent__Maestro 71e451d; copied byte for byte; rendered with lto-render.py --state issued and shown in this session; link sent to cl-3.licence-to-operate). Title 🟢 ▶️ 🧭 🪪.
+- R1: Dinis, cl-3.maestro's session, 09:22:45Z (event ca7ce744): "cl-3.send.conductor: Send taken to market is your lane." Vault grant and day-and-night wakes: 09:23:18Z (event 0b7fcc91): "Yes you can create the vault and yes keep waking every two hours", then "Until there are no open tasks to pick up".
+- Context ~569k (get_session); I compact, I do not recycle.
+- Next: #239 (design review) with cl-3.send.pm doing the work; then #214; then #63 or #81.
+
 ## 2026-12-23 08:23Z: wake (trig_01QEMV625BRSFcsNd7A7E5nw), last of the night
 - R1 still pending. No task, no work in hand, no review to answer. Stopped. Overnight: five wakes (00:23 to 08:23Z), all idle for the same reason. Nothing changed; no message to cl-3.maestro.
 
