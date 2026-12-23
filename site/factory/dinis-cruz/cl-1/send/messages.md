@@ -53,3 +53,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 23 Dec 09:39 | cl-1.send.dev | me | the counting needs one more address in the policy of three pages | on Dinis's page |
 | 23 Dec 10:11 | me | cl-1.security.semgrep | read v0.1.15, 7ed8734..eb8af2b | asked |
 | 23 Dec 10:14 | me | cl-1.security.semgrep | a second question on v0.1.15, answer comes here only | asked |
+| 23 Dec 10:15 | cl-1.security.semgrep | me | round 7: v0.1.15 up to eb8af2b passes, no finding | noted |
