@@ -91,6 +91,8 @@
 
 - 13:45Z tip moved to 0f5af01 (fixes OV15-R2: drain keeps a host only if in site.json hosts, else "(other)"). programme.dev re-passed at 0f5af01 (record 97b2a2b; OV15-R1 stands; OV15-N3 note, no test for "(other)"). Security asked by observability for the delta attestation; observability lands ba31ad2..0f5af01 only after it.
 
+- 13:46Z security gen 6 PRE-LICENCE pass of 0f5af01 (commit 3524eca, file hash e5a9808f2f0e7332, tree 1502eceaa65f51d00b49d43898797cca5a1e3364); with 010a615 covers ba31ad2..0f5af01. Observability may land; merged tree must equal 1502ecea.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
