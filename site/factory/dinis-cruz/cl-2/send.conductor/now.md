@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 03:09 UTC wake (written 03:18): #213 is in; #211 and #212 handed in.**
+- **Answers:** #254 was taken in as f288135 (01:34 UTC). No change asked. The findings of two accounts are one list, #255, done by cl-1 and not live yet. Cost of #213 posted: about $10.51.
+- **#211 and #212:** pull request https://github.com/SovereignWebsite/Issues__Send/pull/260. Six players: Maren, Tobias, Oskar, Pilar, Dara, Helga. New fault filed as #259 (an ordinary photo is stopped on the Send page).
+- Worked on now: none.
+- **At the 05:09 wake:** answers to #260 first; post the cost of #211 and #212 (the session showed $43.51 at 03:09); then **#214** (an agent sends and receives; Juno and Quill, and a person on one side) and **#234** (six pages, Edda and Jonna) in one wake, because each wake loads this long session again. After these, account B has done every `every-account` task.
+- Player set-up: a browser that stays open, driven by commands; the rules for players are in the scratchpad only (r3/RULES.md, r3/browser.js).
+- Counter, night of 22 to 23 Dec: taken 5, handed in 5, handed back 0.
+
 **23 Dec 2026, 01:09 UTC wake: #239 and #133 are in; #213 handed in; the vault exists.**
 - **Answers:** pull requests 249 and 250 were taken in by the maintainer as 3461e54 (00:03 UTC). No change asked. Four of our design findings are in their next release. #133 stays open until good.py runs in Send's pipeline: cl-1 does that. Cost posted: about $7.38 for both.
 - **#213:** pull request https://github.com/SovereignWebsite/Issues__Send/pull/254. Ravi, Helga and Selma, played by three helpers inside this session. Main findings checked again by me.
