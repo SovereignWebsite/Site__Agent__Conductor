@@ -103,6 +103,8 @@
 
 - 13:52Z programme.dev: v0.1.51 tip moved to aa91963 (MK51-R1 fixed); e2eb9dd..aa91963 pass, final, no open findings; record 420355a. Security must attest aa91963 before landing.
 
+- 13:59Z v0.1.51 merged and live: MKS dev 2892c4e (obs-1.5.0-hosts aa91963). Passes: programme.dev gen 4 (d74f0c1, d3d5e5b, 420355a); security PRE-LICENCE (d97554f, a3aec3e, b9c1b65, no gap). Merged tree = attested 6121fee9; Signers, Pages, tag green; verify-live 195 files; live note carries host. Observability to confirm hosts in its drain. Fork PR: when access exists, the fork should take upstream 2892c4e (helper's 2573038 brings only v0.1.50; a second merge is conflict-free, only CNAME and robots differ).
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
