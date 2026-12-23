@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 12:44Z
+- Wake: three pull requests taken in as ed4f4e7 (282 and 285 by ChatGPT, 283 by account B). **The round trip with an AI works** (#245, account B). New: #292, six small changes. #284 has its folder.
+- **v0.1.17 is ready** (a8f6d03, all checks green) and waits for Dinis's yes. /latest/ is live since 12:22Z.
+- Begun by a helper: v0.1.18 with #284, #292 and the first round of the documentation (#291), a page for when something goes wrong.
+- With Dinis: v0.1.17, the repository for Send's server (#287), the Google API key (#72), the limits of #279.
+
 ## 2026-12-23 12:20Z
 - **v0.1.16 is live** (site dev 5ae550c), on Dinis's words here: "yes, take the words off both pages". Codes made before still open.
 - **/latest/ is being published** on api.send.sgit.ai (dev aae8ebc, v0.1.4; the release stays v0.1.3), on his words: "we need to put the latest straight away". Our pages follow it with a signed manifest: #150, not built yet.
