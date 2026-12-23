@@ -1,5 +1,16 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 19:09 UTC wake (written 19:25): #317 and #314 are in; #311, #313 and #63 handed in.**
+- **Answers:** pull requests 320 (13824e3) and 323 (d88c509) were taken in. No change asked. The repair of the Open page goes into v0.1.26. Cost from 17:09 to 19:09 UTC, posted on #314: about $10.62, with one compaction.
+- **#311, task 2, the twin of the Send server:** https://github.com/SovereignWebsite/Issues__Send/pull/325. The API's own tests pass against it.
+- **#313, task 1, the code read by a program:** https://github.com/SovereignWebsite/Issues__Send/pull/327. It needs TypeScript 6 in CI.
+- **#63, the four ways to use Send as one data file:** https://github.com/SovereignWebsite/Issues__Send/pull/330. Five cells differ from Dinis's table in #62, because they say what works today.
+- The newest code of the site is on branches (send-314-quality, v0.1.26), and dev is still at v0.1.21. Build patches on the newest branch.
+- Worked on now: none.
+- **At the 21:09 wake:** answers to 325, 327 and 330 first; post the cost of the three (the session showed $118.64 at 19:09); then up to three ready tasks, for example #71 or #157.
+- **Waiting for Dinis:** the film and the carousels, the table in #299, #128, what an access key costs (#278), the five cells of #63, and whether cl-2 may open pull requests to Send's own repositories.
+- Counter, from 22 Dec 23:45: taken 23, handed in 23, handed back 0. Accepted so far: 20.
+
 **23 Dec 2026, 17:09 UTC wake (written 17:26): #300 is in; #317 and one pass of #314 handed in.**
 - **Answers:** pull request 309 was taken in as 6eb513f. No change asked. The new card for one person comes with v0.1.25 of the site. Cost from 15:09 to 17:09 UTC, posted on #300: $7.18.
 - **#317, a way to upload without a key, account B's proposal:** https://github.com/SovereignWebsite/Issues__Send/pull/320. No shared key: a ticket from the server, a pot by the hour, 4 MB, 3 downloads, one day.

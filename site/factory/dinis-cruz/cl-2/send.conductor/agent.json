@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "#317 and #314 (part Opening) handed in; #300 is in",
+  "state": "#311 (task 2), #313 (task 1) and #63 handed in; #317 and #314 are in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -42,9 +42,9 @@
       "since": "2026-12-22T18:54Z"
     },
     {
-      "what": "review of pull requests 320 and 323",
+      "what": "review of pull requests 325, 327 and 330",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-23T17:14Z"
+      "since": "2026-12-23T19:24Z"
     },
     {
       "what": "his yes to the film and the carousels (page drafts/), and the table in #299",
@@ -53,11 +53,12 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-23T17:26Z",
+  "updated": "2026-12-23T19:25Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#317 (pull request 320, waits for review)",
-    "#314, part Opening (pull request 323, waits for review)"
+    "#311, task 2 (pull request 325, waits for review)",
+    "#313, task 1 (pull request 327, waits for review)",
+    "#63 (pull request 330, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
