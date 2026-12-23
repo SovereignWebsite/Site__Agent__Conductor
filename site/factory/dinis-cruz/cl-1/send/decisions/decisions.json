@@ -137,6 +137,18 @@
  ],
  "done": [
   {
+   "when": "2026-12-23 10:18 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "The other four designs may be shipped, to experiment with them. They are live since 10:41 UTC, in v0.1.15."
+  },
+  {
+   "when": "2026-12-23 10:03 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "The access to the development server may be used for a try. A file has to be under 4 MB (issue 277)."
+  },
+  {
    "when": "2026-12-23 09:39 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
@@ -210,6 +222,18 @@
   }
  ],
  "review": [
+  {
+   "title": "Live: v0.1.15. Five designs of the home page",
+   "text": "Today's page, One thing, By post, Workbench and The picture. Try them on your phone and on a computer.",
+   "links": [
+    [
+     "Compare them",
+     "https://send.sgit.ai/designs/"
+    ]
+   ],
+   "issue": 115,
+   "ask": "Which one would you send to a friend, and what would you change?"
+  },
   {
    "title": "Live: v0.1.14. Please try it",
    "text": "A file or a secret for a passphrase or for one person, your own key, contacts, and test agents. The best try: give Crumb's yellow picture and the prompt to ChatGPT in a new, empty chat, and then send Crumb something made up.",

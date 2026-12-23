@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 10:43Z
+- **v0.1.15 is live** (site dev 22f355c, API v0.1.3), since 10:41Z, on Dinis's words here about the designs: "ok to ship them so that we can experiment". Five designs of the home page: https://send.sgit.ai/designs/ . GitHub's checks green, cl-1.security.semgrep found nothing (rounds 7 and 8), live check of 13 pages at two sizes: no problem.
+- Closed: 265, 273, 277. Open with something left: 267 (an agent that has never seen the page), 278 (a visitor who knows nothing), 114 and 115 (which design goes on).
+- #72: the client ID and both redirect addresses work. The API key is the last thing.
+- With Dinis: whether one choice on the Send page is taken off for now (#281); the limits of #279.
+
 ## 2026-12-23 10:11Z
 - Compaction at about 10:00Z (get_session said 779,411 tokens, threshold 784,000; cost_usd 338.02).
 - **Tried on the real server with a key**, on Dinis's words here ("Yes, you can use that to try it out"), with made-up files: a file under 4 MB by link works, and up to 4.3 MB into a vault. 4.6, 5 and 20 MB do not (#277). Left on the server: a few vaults with random bytes, and links that end after one day.
