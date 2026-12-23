@@ -89,6 +89,8 @@
 
 - 13:45Z cl-8.security gen 6 PRE-LICENCE pass of ba31ad2..8718f12 (commit 010a615, file hash 5c7f73aa03c2daa4, tree 2c3a2dcf295cd0713e9c258f3962c9f96fad3ab3), same condition as OV15-R1. Observability told to land the exact range (merged tree must equal 2c3a2dcf) and hand files to the keeper; keeper told to ship client, config and the privacy.html line in one release through both reviewers.
 
+- 13:45Z tip moved to 0f5af01 (fixes OV15-R2: drain keeps a host only if in site.json hosts, else "(other)"). programme.dev re-passed at 0f5af01 (record 97b2a2b; OV15-R1 stands; OV15-N3 note, no test for "(other)"). Security asked by observability for the delta attestation; observability lands ba31ad2..0f5af01 only after it.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
