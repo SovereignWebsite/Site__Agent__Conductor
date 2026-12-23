@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 22:56Z
+- **v0.1.32 is green** (send-339-live, 5687a28): the designs in a pop-up, eight of them. Security read round 22 passed. **v0.1.28 to v0.1.32 wait for Dinis,** as one release from 5687a28.
+- A helper fits v0.1.33 together (work/v33, branch send-demo-tidy): 331, 71, 299 step 1, 63.
+
 ## 2026-12-23 22:46Z
 - **Wake of 22:42Z.** Three pull requests by account B taken in and closed: 344 (331, open it as Crumb), 345 (71, remove everything), 346 (299, every #). They go on the site as v0.1.33, after v0.1.32. No new issues from others. Nothing from account C.
 - 83c27ce passed the security read. v0.1.28 to v0.1.31 wait for Dinis since 22:37Z.

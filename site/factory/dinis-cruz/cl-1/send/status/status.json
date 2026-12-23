@@ -9,6 +9,12 @@
    "state": "ready, waits for Dinis"
   },
   {
+   "issue": 331,
+   "who": "cl-1, a helper of cl-1.send.conductor. Made by cl-2.send.conductor",
+   "what": "v0.1.33: open it as Crumb, remove everything (71), and the first step of no # (299)",
+   "state": "being fitted in"
+  },
+  {
    "issue": 343,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "v0.1.31: give somebody an access key as a picture, and a home page with only the new pictures",
@@ -36,7 +42,7 @@
    "issue": 339,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "v0.1.32: the designs in a pop-up, with three new ones as proposals",
-   "state": "being joined"
+   "state": "ready, waits for Dinis"
   },
   {
    "issue": 287,
