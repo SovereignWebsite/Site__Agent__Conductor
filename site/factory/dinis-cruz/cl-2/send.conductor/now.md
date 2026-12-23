@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**23 Dec 2026, 09:09 UTC wake (written 09:17): the summary is sent; #194 looked at again; #81 handed in.**
+- **Answers:** #270 was taken in as 173bd31. The maker made every change the same morning. Cost of the first part of #194 posted: about $9.62.
+- **#194, second look:** pull request https://github.com/SovereignWebsite/Issues__Send/pull/275. #188 and #189 are ready; the film of #191 needs one person to watch it.
+- **#81,** how large a file can be: pull request https://github.com/SovereignWebsite/Issues__Send/pull/276. Just under 2 GB in Chromium.
+- **Summary to b.maestro:** sent, and a second message about #81. b.maestro is asked to pass the vault on to b.vault.keeper.
+- Worked on now: none.
+- **At the 11:09 wake:** answers to #275 and #276 first; post the cost of both (the session showed $79.71 at 09:09); then the next ready task. The open ready ones are mostly development (#157, #118, #71, #63) or design (#187, #100): take one only if it can be done without changing Send's own repositories.
+- **Waiting for Dinis, through b.maestro:** #128, one upload test for #81, and his yes to each social media piece.
+- Counter, from 22 Dec 23:45: taken 9, handed in 9, handed back 0. Accepted so far: 8 (#194 stays open for others).
+
 **23 Dec 2026, 07:09 UTC wake (written 07:14): #214 and #234 are in; #194 handed in.**
 - **Answers:** #266 was taken in as 0c35860. Cost of #214 and #234 posted: about $14.11.
 - **#194,** the review for social media pieces: pull request https://github.com/SovereignWebsite/Issues__Send/pull/270. #188 and #189 went back to their maker with exact words; the film of #191 is nearly ready. It stays open for the maker and the social media team.
