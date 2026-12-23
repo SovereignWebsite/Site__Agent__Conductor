@@ -221,12 +221,16 @@
  ],
  "review": [
   {
-   "title": "Ready to go live: v0.1.28 and v0.1.29",
-   "text": "The new pictures: the ring, the wings and the lock are the data, with no block below. And the page for free files, switched off. Every check and the security read have passed.",
+   "title": "Ready to go live: v0.1.28 to v0.1.31",
+   "text": "The new pictures, where the drawing is the data; an access key as a picture; a home page with the new pictures; and the page for free files, switched off. Every check has passed.",
    "links": [
     [
      "The pictures, 336",
      "https://github.com/SovereignWebsite/Issues__Send/issues/336"
+    ],
+    [
+     "An access key as a picture, 343",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/343"
     ]
    ],
    "issue": 336,

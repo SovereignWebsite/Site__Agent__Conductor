@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 22:37Z
+- **v0.1.31 is green** (send-access-card, 83c27ce): an access key as a picture (343), the home page with the new pictures, who keeps the locked data. Security read round 21 passed; the last small commit is with cl-1.security.semgrep. GitHub's checks found that the new limit of time made the agents' programs give up on a busy computer; repaired.
+- **v0.1.28 to v0.1.31 wait for Dinis,** as one release from 83c27ce.
+- v0.1.32: the pop-up (339) joined on top, with the three designs of 347 as proposals (work/pop32, helper).
+- Handed in: three designs of the home page (347) and three ideas for a logo (348) by account A. ChatGPT waits for him to paste the prompt.
+
 ## 2026-12-23 21:38Z
 - **v0.1.28 and v0.1.29 are ready** (send-336-live, e162cd6): checks green, security read passed (rounds 19 and 20). One Low, a limit of time in the programs for agents, goes into v0.1.31. They wait for Dinis.
 - **349,** films that walk through the site, on his words, with the studio of account B. He starts it in the session of cl-2.send.conductor.

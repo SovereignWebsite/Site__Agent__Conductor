@@ -12,7 +12,7 @@
    "issue": 343,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "v0.1.31: give somebody an access key as a picture, and a home page with only the new pictures",
-   "state": "being built"
+   "state": "ready, waits for Dinis"
   },
   {
    "issue": 347,
@@ -35,8 +35,8 @@
   {
    "issue": 339,
    "who": "cl-1, a helper of cl-1.send.conductor",
-   "what": "The designs in a pop-up, to pick and to show",
-   "state": "built, joined after the new home page"
+   "what": "v0.1.32: the designs in a pop-up, with three new ones as proposals",
+   "state": "being joined"
   },
   {
    "issue": 287,
