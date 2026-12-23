@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 01:16Z
+- Round 4 of the security review: v0.1.12 waits for repairs. SEND-14 (medium, a message can push an AI with tools), SEND-15 (our check for private keys), SEND-16 (look-alike names). A helper repairs them in work/contacts. v0.1.11 is not touched by this.
+
 ## 2026-12-23 01:10Z
 - **v0.1.12 is built, not live:** contacts (#241) and three test agents with published private keys (#244), branch send-240-contacts (f70f56c, on b6d3bd0). First real try with an AI: every step worked, and it did not obey an order hidden in the message (#245). Goes out after v0.1.11, on Dinis's yes. Ask cl-1.security.semgrep to read it first.
 
