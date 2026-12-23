@@ -238,7 +238,7 @@
  "review": [
   {
    "title": "Ready to go live: v0.1.19 to v0.1.22",
-   "text": "v0.1.19: files through Google Drive open for everybody, and you can try to send one. v0.1.20: eight contacts that you can add. v0.1.21: tools for passwords and keys. v0.1.22: use cases with the product on the page. The first two have passed every check and the security read. The other two are being checked.",
+   "text": "v0.1.19: files through Google Drive open for everybody, and you can try to send one. v0.1.20: eight contacts that you can add. v0.1.21: tools for passwords and keys. v0.1.22: use cases with the product on the page. All four have passed every check and the security read.",
    "links": [
     [
      "Google Drive, 72",
@@ -258,7 +258,7 @@
     ]
    ],
    "issue": 303,
-   "ask": "May the first two go live now, and the others when their checks are green?"
+   "ask": "May the first three go live now? The use cases wait for your answer about pictures and links (299)."
   },
   {
    "title": "Only pictures, and no secret in a link",

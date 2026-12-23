@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 15:00Z
+- **All four versions are green and read by cl-1.security.semgrep:** v0.1.19 (918d9ca), v0.1.20 (963bb62), v0.1.21 (3c69af0), v0.1.22 (cfe3a29, not b42a272: that push missed website/parts/). They wait for Dinis's yes, and v0.1.22 also for #299.
+
 ## 2026-12-23 14:49Z
 - **Wake of 14:42Z.** Five pull requests taken in as 4f65112 (294 and 297 by ChatGPT, 295, 298 and 302 by account B) and closed. Folders for 296, 299, 300 and 301. Ready for any account: 296, 300.
 - **301 is done and closed:** the same navigation on all 334 pages, on GitHub and on the web (GitHub-Issues-FS 1686c42, Issues__Send b7819fc). nav.py runs before each push.
