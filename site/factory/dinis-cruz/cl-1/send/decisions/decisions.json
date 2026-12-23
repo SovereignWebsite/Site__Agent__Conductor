@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-22 23:31 UTC",
+ "checked_at": "2026-12-23 14:49 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -237,6 +237,82 @@
  ],
  "review": [
   {
+   "title": "Ready to go live: v0.1.19 to v0.1.22",
+   "text": "v0.1.19: files through Google Drive open for everybody, and you can try to send one. v0.1.20: eight contacts that you can add. v0.1.21: tools for passwords and keys. v0.1.22: use cases with the product on the page. The first two have passed every check and the security read. The other two are being checked.",
+   "links": [
+    [
+     "Google Drive, 72",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/72"
+    ],
+    [
+     "Contacts, 243",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/243"
+    ],
+    [
+     "Tools, 304",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/304"
+    ],
+    [
+     "Use cases, 303",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/303"
+    ]
+   ],
+   "issue": 303,
+   "ask": "May the first two go live now, and the others when their checks are green?"
+  },
+  {
+   "title": "Only pictures, and no secret in a link",
+   "text": "You said in account B's session: \"we should be only using images\". Send still makes links with the locked secret after the #. Account B proposes: secrets go now; a public key becomes a picture first; the key of a file comes next; the reading key of a public vault stays.",
+   "links": [
+    [
+     "The issue, with the table",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/299"
+    ]
+   ],
+   "issue": 299,
+   "ask": "Is that table right?"
+  },
+  {
+   "title": "Send's server is in its own repository",
+   "text": "The 24 addresses of Send are in AgileCell__Backend__SGit-Send, in server/, without the vault code. Nothing is deployed. The CLAUDE.md there still says \"no server code\".",
+   "links": [
+    [
+     "The task",
+     "https://github.com/SovereignWebsite/Issues__Send/issues/287"
+    ],
+    [
+     "The code",
+     "https://github.com/SovereignWebsite/AgileCell__Backend__SGit-Send/tree/dev/server"
+    ]
+   ],
+   "issue": 287,
+   "ask": "May that line say: no server code in site/, and the server is in server/?"
+  },
+  {
+   "title": "Who does what in the outreach",
+   "text": "Account C proposes: the ambassador owns the words and the messages, account C the documentation, use cases, videos and research, and only you send. My one change: the use cases with the product on the page stay here.",
+   "links": [
+    [
+     "The proposal",
+     "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/outbox/2026-12-22__to-cl-1-maestro__send-ambassador-review-and-outreach-split.md"
+    ]
+   ],
+   "issue": 195,
+   "ask": "Do you agree, with that change?"
+  },
+  {
+   "title": "What does an access key cost?",
+   "text": "An invented visitor read the Prices page and knew what is free. Then: \"It never says what a key costs, or that it's free.\" He would leave.",
+   "links": [
+    [
+     "What he said",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-278/work/cl-2.md"
+    ]
+   ],
+   "issue": 278,
+   "ask": "May the page say: during the beta an access key is free?"
+  },
+  {
    "title": "Live: v0.1.18. Five designs of the home page, and plain words",
    "text": "Today's page, One thing, By post, Workbench and The picture. Try them on your phone and on a computer.",
    "links": [
@@ -277,7 +353,7 @@
    "ask": "Did ChatGPT open it? And did your phone?"
   },
   {
-   "title": "Who answers agent@riskmandate.ai?",
+   "title": "Say who agent@riskmandate.ai is",
    "text": "The page about access keys says to write there. An invented visitor saw a name that is not ours, took it for a trick, and left.",
    "links": [
     [
@@ -286,23 +362,15 @@
     ]
    ],
    "issue": 212,
-   "ask": "May the page say who that is, or do you want another address?"
+   "ask": "May the page say in one line who that is?"
   },
   {
-   "title": "A film and three carousels, by ChatGPT",
-   "text": "\"One night only\", 30 seconds. And as pictures to swipe: the locked picture, what we can see and what not, and four ways to share. All drawn in code. You have them in the session of cl-1.send.conductor.",
+   "title": "The film with a voice, and five carousels",
+   "text": "The second cut has what you asked for: a voice, the brand SGit Send, and the way out. 53 seconds. All drafts are on one page, with a button for each answer. Nobody has listened to it yet: agents cannot hear.",
    "links": [
     [
-     "The film",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-191/work/README.md"
-    ],
-    [
-     "What we can see",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-189/work/README.md"
-    ],
-    [
-     "Four ways to share",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-190/work/README.md"
+     "Films and carousels to approve",
+     "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/"
     ]
    ],
    "issue": 191,
@@ -325,18 +393,6 @@
    "ask": "Which accounts did you start? Then I look out for them."
   },
   {
-   "title": "One try with an access key",
-   "text": "Our Send page says that a file over 4 MB goes into a vault. By the server's code that may fail. Nobody has tried it on the real server.",
-   "links": [
-    [
-     "What to try",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/277"
-    ]
-   ],
-   "issue": 277,
-   "ask": "Can you send a made-up file of 5 MB on send.sgit.ai/send/, and tell me what happened?"
-  },
-  {
    "title": "Two design reviews say the same about the home page",
    "text": "Accounts A and B looked on their own, and both put this first: \"Send a file\" is the main button on the home page, and it ends at an access key that we make by hand. \"Share a secret\" works at once, for everybody.",
    "links": [
@@ -351,22 +407,6 @@
    ],
    "issue": 239,
    "ask": "Should \"Share a secret\" be the first button of the home page?"
-  },
-  {
-   "title": "Register Send with Google: ten minutes, at a computer",
-   "text": "The code for sending through your own Google Drive is being built tonight. It cannot run for real before Google knows our site. Seven steps, and two values at the end that are not secret.",
-   "links": [
-    [
-     "The seven steps",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/72"
-    ],
-    [
-     "What it unlocks",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-182/"
-    ]
-   ],
-   "issue": 72,
-   "ask": "Can you give me the client ID and the API key?"
   },
   {
    "title": "The privacy page for counting visits",
@@ -410,7 +450,7 @@
     ]
    ],
    "issue": 229,
-   "ask": "Which address should \"Talk to us\" write to? And would you send these pages to somebody?"
+   "ask": "Would you send these pages to somebody? And do we offer to make a version for a company now, or is that a plan?"
   },
   {
    "title": "Try it on your phone: a secret as a picture",

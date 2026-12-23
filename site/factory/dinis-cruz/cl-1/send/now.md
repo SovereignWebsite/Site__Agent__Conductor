@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 14:49Z
+- **Wake of 14:42Z.** Five pull requests taken in as 4f65112 (294 and 297 by ChatGPT, 295, 298 and 302 by account B) and closed. Folders for 296, 299, 300 and 301. Ready for any account: 296, 300.
+- **301 is done and closed:** the same navigation on all 334 pages, on GitHub and on the web (GitHub-Issues-FS 1686c42, Issues__Send b7819fc). nav.py runs before each push.
+- **The use cases are built** (#303): v0.1.22, branch send-cases, b42a272, on top of the tools. Checks run, security read asked.
+- **For a release of all four together:** the branch weighs 3,175 KB, 2,144 of it history. Squash to one commit first, and make the previews smaller.
+- With Dinis: #299, only pictures and no links. It changes three of the four new pages. His page is up to date.
+- The documentation round was skipped this time: the releases come first.
+
 ## 2026-12-23 14:36Z (6)
 - **The tools are built** (#304): v0.1.21, branch send-tools, 3c69af0, on top of v0.1.20. With it: the words about chat apps, and "Contact us" with its address. GitHub's checks run, the security read is asked. The use cases become v0.1.22.
 - Correction: the MSP page and /your-own-version/ are not live (404). What they say about an offer only matters when they go live.
