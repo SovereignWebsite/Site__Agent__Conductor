@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 14:13Z (2)
+- **#287:** cl-1.send.dev moved the 24 addresses to AgileCell__Backend__SGit-Send (18f3f17, server/). It says 149 tests pass and 27 of 27 requests get the same answers; I have not run them.
+- **Incident, reported by cl-1.send.dev:** its first two test runs had AWS credentials in the environment, so they may have reached S3. Results asked, no new call and no clean-up. Dinis and cl-1.maestro told.
+
 ## 2026-12-23 14:12Z
 - **Compacted** at about 14:05Z (it runs by itself at 784k tokens). Area read again. cost_usd 398.42 at 14:07Z.
 - v0.1.20, the ready-made contacts, is on top of v0.1.19 (963bb62). Tests for contacts, Google and secrets pass here; pushed for GitHub's checks.
