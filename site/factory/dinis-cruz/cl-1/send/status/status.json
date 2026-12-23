@@ -6,6 +6,12 @@
    "issue": 336,
    "who": "cl-1, a helper of cl-1.send.conductor. Saturn by cl-2, first drawings by ChatGPT",
    "what": "v0.1.29: the drawing itself is the locked message, with no block below",
+   "state": "built, being checked"
+  },
+  {
+   "issue": 343,
+   "who": "cl-1, a helper of cl-1.send.conductor",
+   "what": "v0.1.31: give somebody an access key as a picture, and a home page with only the new pictures",
    "state": "being built"
   },
   {
@@ -18,7 +24,7 @@
    "issue": 339,
    "who": "cl-1, a helper of cl-1.send.conductor",
    "what": "The designs in a pop-up, to pick and to show",
-   "state": "being built"
+   "state": "built, joined after the new home page"
   },
   {
    "issue": 287,

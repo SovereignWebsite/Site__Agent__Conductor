@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 21:36Z
+- **Dinis on the new pictures: "Yes really beautiful".** Next on his words: an access key as a picture (343) and the home page with the new pictures. A helper builds both as v0.1.31 in work/card.
+- **His correction:** say "no unencrypted copy on any server". SG/Send, Google and the chat keep the locked data. The comparison is corrected, the site follows in v0.1.31.
+- **v0.1.29** (send-336-live, e162cd6) is being checked. **v0.1.30**, the designs in a pop-up, is built (50c78f9, local); I join it after v0.1.31, and make its large pictures smaller first (4.6 MB now).
+- Three pull requests by ChatGPT taken in: 340, 341, 342. I ran their tests.
+- Open with him: free files with one key wait for the server, or not.
+
 ## 2026-12-23 21:13Z
 - **338, kind 1 is done:** vault nr5vi4d3 (public reading key in the issue; the writing key is sealed in sealed/, to cl-1.maestro and to me), and pages to read in compare/ (compare/build.py). Kinds 2 to 11 are free to take.
 - **v0.1.28, free files, is built and switched off** (send-279-free, d1204ed). cl-1.security.semgrep passes the site part (round 19), and advises to wait with the key until the server limits it. With Dinis since 21:04Z.
