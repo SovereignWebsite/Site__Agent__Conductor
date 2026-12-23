@@ -5,6 +5,12 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-23 21:56Z (gen 4)
+
+- Correction to 21:55Z: rec-32 stays with editor-4 gen 5, not editor-2. The video agent had already sealed the private vault to that seat (Studio f062f8d), and moving it would spread the key. Editor-2 stood down and is back on rec-29 (parked).
+- rec-26, rec-27 and rec-30 v1.0 passed the video agent's checks before release on 22 Dec. Nine YouTube posts (one, four and four) wait for Dinis to name a day.
+- Editor-6 gen 1 is finished (Studio 4a74ecb) and held idle.
+
 ## 2026-12-23 21:55Z (gen 4)
 
 - rec-32: the video agent reports a new ask from Dinis tonight (via editor-6, which declined it at over 500k tokens). Assigned to editor-2 gen 3 (~169k tokens, idle), so no new session. I asked the video agent for Dinis's words and event id.
