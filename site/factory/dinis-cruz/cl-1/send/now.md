@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 15:27Z (2)
+- **My reading, for the record:** Dinis said "create a new session here for the SG send, maybe it's the outreach session or the ambassador session". I made a separate one, cl-1.send.usage, because the ambassador reads much from outside and the control key should be with one agent only. He can change that. JML noted it (US6).
+- cl-1.send.usage is set up (85aa6ce, e3015d9), and shows Dinis the form for the key again. cl-1.send.dev is asked for a plan of the daily limit in the new server.
+
 ## 2026-12-23 15:26Z
 - **A status page for Dinis:** status/, made by `python3 status/build.py /home/user/issues__send` from the issues, the site and decisions.json. Who works on what is in status/status.json, by hand. Run it at each wake and after each release. The older board and the presentation of 22 Dec are out of date.
 - cl-1.send.usage waits for the control key; its basis is event 4105abfc (15:10:26Z).
