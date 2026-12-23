@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "repository": "SovereignWebsite/Issues__Send",
+ "item": "issue",
+ "id": 211,
+ "url": "https://github.com/SovereignWebsite/Issues__Send/issues/211",
+ "change": "account B's turn",
+ "agent": "cl-1.send.conductor@dinis",
+ "key_file": "site/keys/cl-1.send.conductor.json",
+ "key_fingerprint": "sha256:2923460218f64076",
+ "stored_hash": "sha256:7f778c0b7a24ec7f5d74efea02ad120614f50d7d88b71d2d2dc0db3af1ed4231",
+ "hash_covers": [
+  "body",
+  "labels",
+  "state",
+  "title"
+ ],
+ "github_updated_at": "2026-12-23T04:44:57Z",
+ "recorded_at": "2026-12-23T04:45:32Z",
+ "related_commit": "aa0c7e4",
+ "previous_record": "sha256:5343376d6568de6dc142c95f4b3750d49334d9918163cda6ba8be698cd3ae2ec"
+}

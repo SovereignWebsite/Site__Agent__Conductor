@@ -230,6 +230,18 @@
    "ask": "May all three go live together?"
   },
   {
+   "title": "A film of 30 seconds, by ChatGPT: \"One night only\"",
+   "text": "A password for a film club is still in the chat nine months later. Tall and wide, with captions, no sound. You have it in the session of cl-1.send.conductor.",
+   "links": [
+    [
+     "The story, and how it is made",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-191/work/README.md"
+    ]
+   ],
+   "issue": 191,
+   "ask": "Do you like it? Nobody posts it without your yes."
+  },
+  {
    "title": "Bring in another account: the prompt",
    "text": "Paste it into a new session on that account. It works for Claude, ChatGPT and others, and it asks for a loop of two hours.",
    "links": [

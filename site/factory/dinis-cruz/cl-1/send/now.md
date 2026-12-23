@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 04:45Z
+- Wake: four pull requests taken in (256 to 258 by ChatGPT, 260 by account B), two issues by others taken in (#259, #261).
+- **#259 holds the release back:** an ordinary photo is stopped on /send/, also in v0.1.13. A helper repairs it in work/words, as v0.1.14, with #261 and what account B found on the picture itself. Release v0.1.14 in place of v0.1.13, on Dinis's yes.
+- Question for Dinis: who is behind the address on the page about access keys? Helga took it for a trick. His answer can go on the page.
+
 ## 2026-12-23 02:42Z
 - Wake: no open pull request, no new issue, no new claim. Asked cl-1.security.semgrep to read v0.1.13 (562e5ea..f745363). Everything for this account waits for Dinis: the release of v0.1.11 to v0.1.13, #72, the privacy text of #206, the first button of the home page, gen 2 of cl-1.send.website.
 
