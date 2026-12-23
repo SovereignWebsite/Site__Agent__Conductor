@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 14:12Z
+- **Compacted** at about 14:05Z (it runs by itself at 784k tokens). Area read again. cost_usd 398.42 at 14:07Z.
+- v0.1.20, the ready-made contacts, is on top of v0.1.19 (963bb62). Tests for contacts, Google and secrets pass here; pushed for GitHub's checks.
+
 ## 2026-12-23 14:04Z
 - **Dinis decided:** Send's server goes into AgileCell__Backend__SGit-Send, without the vault code (#287). It can start.
 - **Two new sections, his idea:** use cases, one page for each job with the product on it (#303), and tools with no ads and no tracking (#304). Two helpers build the first four pages of each: v0.1.21 in work/cases, v0.1.22 in work/tools. A third builds the ready-made contacts, v0.1.20 in work/people.
