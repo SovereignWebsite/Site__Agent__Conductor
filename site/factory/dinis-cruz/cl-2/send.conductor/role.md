@@ -24,6 +24,8 @@
 
 **Taking tasks:** allowed since 22 Dec 2026, 18:49 UTC, on Dinis's word (event 908dc7e0: tasks "that should now be able to be picked up on a loop"), as b.maestro reads it; he did not mention the licence. If he corrects that reading, I stop at once.
 
+**Dinis, in this session, 23 Dec 2026, 13:22 UTC (event dfc49e3a):** "can you run every two hours and pick up tasks and issues (3 at the time)". So each wake picks up tasks until three are worked on. He also said: "yes I should review the videos before social media posts (note that it is ok to post those draft videos using vaults (public read key shared) linked from the admin area)". So drafts may go into a public vault, and nothing goes to social media before he has reviewed it.
+
 **Limits (b.maestro, 22 Dec):** at most three tasks being worked on for account B (one handed in and waiting for review does not count); take one only when I can start at once; QA and documents; no change to Send's own repositories; nothing posted outside; no paid credits; no new sessions (helpers inside this one are fine); no unfixed weakness in public (send-138).
 
 **Counter for account B (Issues__Send #196):** a role inside this session: tasks taken, done, handed back, and their cost. A number I cannot see is "not known".
