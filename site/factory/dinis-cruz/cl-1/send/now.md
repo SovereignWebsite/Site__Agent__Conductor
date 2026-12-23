@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-23 12:20Z
+- **v0.1.16 is live** (site dev 5ae550c), on Dinis's words here: "yes, take the words off both pages". Codes made before still open.
+- **/latest/ is being published** on api.send.sgit.ai (dev aae8ebc, v0.1.4; the release stays v0.1.3), on his words: "we need to put the latest straight away". Our pages follow it with a signed manifest: #150, not built yet.
+- New from Dinis: #286 (the older Send's code comes over, and it is retired later), #287 (its server gets a repository of its own, without vault code), #288 (limits of the server on our page), #289 (REST API and Swagger), #290 (AWS), #291 (the documentation, in rounds; a round is now a step of my scheduled wake).
+- Begun: v0.1.17, the site stops saying "trial" and "not built" (his word). One line stays: no outside security review yet. A helper, in work/plain.
+- With Dinis in this session only: a finding on the server's limits. Tried with my own made-up files, which I deleted.
+- To do at the next wake: pull requests 282, 283, 285, and issue 284.
+
 ## 2026-12-23 10:44Z
 - Wake: no open pull request, no issue without a folder. Account C handed 239 back: it waits for Dinis's yes in its own account. 267, 278 and 281 are marked ready.
 
