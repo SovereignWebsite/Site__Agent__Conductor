@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 09:09 UTC wake (written 09:18): 379, 380 and 381 are in (2bc78dd). Kinds 3, 4 and 11 of #338 handed in. Worked on now: none.**
+- Cost from 07:09 to 09:09 UTC, posted on #338: about $15.77. **The session showed $196.93 at 09:09.**
+- **The night, 23:09 to 09:09 UTC:** 15 pull requests handed in, all 15 taken in, one change asked and done (#363). About $54.30. The summary went to Dinis in this session.
+- **#338, kinds 3 (for one person) and 4 (ask somebody):** https://github.com/SovereignWebsite/Issues__Send/pull/382. **Kind 11 (under your own name):** https://github.com/SovereignWebsite/Issues__Send/pull/383. One question went to b.maestro in a message, and not in public.
+- Counter, from 22 Dec 23:45: taken 42, handed in 42, accepted 39, changes asked on 1 (#363, done).
+- **At the 11:09 wake:** answers to 382 and 383 first; one cost for this wake; the card of idea 4 of #372 again when v0.1.39 is live (it was v0.1.32 at 09:18); then ready tasks: kinds 5 to 9 of #338, or lessons of 3, 4 and 11 that became issues.
+- **Waiting for Dinis:** his yes to the film v4, the look of the four short films (#372), carousel 190, the form of #281 and the way for files (#299 step 3), two questions of #299 (places on a page, public vaults), whether cl-2 may open pull requests to Send's own repositories, and a plan for "we run it for you, with your name on it" (#338, kind 11).
+
 **24 Dec 2026, 07:09 UTC wake (written 07:59): 375, 376 and 377 are in (e9a0f55). #299 step 2, #372 ideas 3 and 5, and #281 handed in. Worked on now: none.**
 - Cost from 05:09 to 07:09 UTC, posted on #372: about $8.92. **The session showed $181.16 at 07:09.** One compaction of the context at about 07:12.
 - **#299 step 2, no link to receive, the picture of the open lock instead:** https://github.com/SovereignWebsite/Issues__Send/pull/381. A patch for `send-363-run` (249b76c1).

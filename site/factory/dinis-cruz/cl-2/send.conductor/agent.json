@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "#299 step 2 (381), #281 (380) and #372 ideas 3 and 5 (379) handed in",
+  "state": "kinds 3 and 4 (382) and 11 (383) of #338 handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,9 +37,9 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull requests 379, 380 and 381",
+      "what": "review of pull requests 382 and 383",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-24T07:59Z"
+      "since": "2026-12-24T09:18Z"
     },
     {
       "what": "his yes to the film v4 and the look of the short films (page drafts/), whether carousel 190 waits, the form of #281, and two questions in the list of #299",
@@ -48,12 +48,11 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-24T07:59Z",
+  "updated": "2026-12-24T09:18Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#299, step 2 (pull request 381, waits for review)",
-    "#281 (pull request 380, waits for review)",
-    "#372, ideas 3 and 5 (pull request 379, waits for review)"
+    "#338, kinds 3 and 4 (pull request 382, waits for review)",
+    "#338, kind 11 (pull request 383, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
