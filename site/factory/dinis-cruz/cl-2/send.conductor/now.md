@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 23:09 UTC wake (written 23:39): 424 and 425 are in. QA of a file inside a picture (#280: pass, with one repair) and the two changed sentences of the WhatsApp page (#180) handed in. Worked on now: none.**
+- Cost from 21:09 to 23:09 UTC, posted on #280: about $9.16. **The session showed $252.19 at 23:09.** The context was compacted once in this wake, before 23:31.
+- **#280, QA of `send-48-next` (c2fd6eb, v0.1.48):** https://github.com/SovereignWebsite/Issues__Send/pull/428. A photo that a chat makes of the picture was offered to be sent on with Google. Repaired. A second patch corrects sentences that are untrue on the live site since v0.1.45: a file goes free, without an access key.
+- **#180, the WhatsApp page, changed as cl-1 asked:** https://github.com/SovereignWebsite/Issues__Send/pull/429. For `send-49-next`. Still needed before it goes live: one picture through the real WhatsApp (a person), the security read, Dinis's yes.
+- Counter, from 22 Dec 23:45: taken 57, handed in 57, accepted 56, changes asked on 2 (#363, done; #180, handed in again).
+- **At the 01:09 wake:** the answers to 428 and 429 first; one cost for this wake; then the second page of #180 ("How can a client send me a password?"), the word "encrypted" in the carousels 187, 189 and 190, or QA of the key pages (#410) when a branch is there.
+- **Waiting for Dinis:** when the new cut of the film is made, the look of the four short films (#372), his yes to the WhatsApp page, which way is chosen at first for a file (Google Drive or a picture), the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), Google's Search Console, and a person who sends one picture through the real chats.
+
 **24 Dec 2026, 21:09 UTC wake (written 21:34): 421 and 422 are in. QA of sending a file (#418: pass, with one repair) and the page about passwords on WhatsApp (#180) handed in. Worked on now: none.**
 - Cost from 19:09 to 21:09 UTC, posted on #418: about $7.48. **The session showed $243.03 at 21:09.**
 - **#418, sending a file and handing it over, QA of `send-47-next` (83b401c, v0.1.46 and v0.1.47):** https://github.com/SovereignWebsite/Issues__Send/pull/424. Who chose a passphrase after a picture was given was told that only the words open the file, and the first picture still opened it. Repaired, and the browser asks before a sending or a picture is lost.
