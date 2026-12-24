@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 13:12Z
+- **385, second version:** send-385 7935925 on send-43, all tests pass. Good, but before his later wishes. Asked for the third: one box without tabs, Google inside, the box grows, the key asked only after the drop, and not slower than today.
+- **393:** passed by security (round 33); its two suggestions are in, 52ed7c8. Localhost addresses must leave Google's client before "Publish app".
+
 ## 2026-12-24 12:52Z
 - **393, the page to open a link, is built:** send-open-one-press 44d3944 (on send-44-google 7457ea5), pushed. Its own tests pass; not all parts ran. The security read is asked. Pictures sent to Dinis.
 
