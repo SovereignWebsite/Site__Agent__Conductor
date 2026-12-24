@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 14:55Z
+- **Wake of 14:42Z:** 396, 397, 398 taken in and closed. 397 is a QA of the page to open a link by account B, with four repairs: joined. Comparisons 5 and 7 are in; eight of eleven done.
+- **Security round 35 on the speed: pass, one Low,** repaired. send-45-join is now 77714273. To read again by security: 3fad56e..77714273 (small).
+- One test (secret, refusing) failed once under load and passed after; look at GitHub's run.
+
 ## 2026-12-24 14:42Z
 - **Joined: send-45-join 3fad56e** = send-viewers 9872df0 (security round 34: pass) + send-fast 20a5735 (security read asked) + opening a Google file counts a step. The parts that touch each other pass here; GitHub's checks run. Worktree $S/work/rel45.
 - **The speed, measured on a copy with a phone's delay:** works after 1.0 s in place of 2.5 (send), 0.7 to 1.0 in place of 2.6 (open), 1.0 in place of 2.0 (share a secret); about 0.4 on a return.
