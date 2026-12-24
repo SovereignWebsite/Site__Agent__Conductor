@@ -30,7 +30,7 @@
    "issue": 280,
    "who": "cl-1.send.dev",
    "what": "A file of up to 20 MB inside a picture: free, with no server",
-   "state": "the picture is made and read; the page is being built"
+   "state": "built, v0.1.48: checks and the security read run"
   },
   {
    "issue": 408,

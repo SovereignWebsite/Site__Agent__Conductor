@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 22:19Z
+- **v0.1.48 stands: a file inside a picture (280), send-48-next, 193c608b,** on top of v0.1.47. Page by cl-1.send.dev, small repairs by me. GitHub runs its checks (51677154830), security was asked to read 83b401c3..193c608b. Pictures on 280.
+- About 25 words after a file is chosen, 85 before (385). /send/ has 3 KB of room again, no budget raised.
+- **v0.1.47 (83b401c3) is green and passed, and still waits for Dinis's yes.** When v0.1.48 passes too, one release can hold all three.
+- For Dinis: which way is chosen at first, Google Drive (as now) or the picture; and somebody with accounts tries a file picture in real chats.
+- Next for cl-1.send.dev: the plan for the format of 410.
+
 ## 2026-12-24 20:48Z
 - **Wake of 20:42Z.** v0.1.46 (send-47-join, ea9eddcd): all 67 jobs green, security rounds 43 and 44 pass, **waits for Dinis's yes** (release46.sh is ready).
 - **v0.1.47 started: send-47-next, 807c0dc8,** on top of it: the browser asks before the six words are gone (421, by cl-2), and Prices, the starter guide and the help name both ways to send a file (**420**, found by ChatGPT, taken in). GitHub runs its checks. Still to come there: fewer words after a file is chosen (385), the motion while it is sent (348).
