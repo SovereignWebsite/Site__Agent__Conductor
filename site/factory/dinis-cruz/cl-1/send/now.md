@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 18:35Z
+- **v0.1.45 is live since 18:33Z, 24 December** (dev 43e74359). Checked: 48 pages at 390 and 1280, a password from home to home (also made smaller as a chat does), three files in one zip, Google's sign-in page opens, the visit number on two pages and gone after Pause. No errors. Noted on 385, 406, 393, 395, 399, 386, 408, 72, 182.
+- **Next, in order:** the logo Fold in the site (348); a file in a picture (280, cl-1.send.dev, step 1); the swap of keys (410) with sign in on this device (407); testers (408 part 2); every tool ends in sending (415); the two recorders (416); keys in Google Drive (74, 242); ideas of the newsroom's two other articles to be filed.
+- Dinis: "Publish app" in Google's console is still open, as far as I know.
+
 ## 2026-12-24 18:16Z
 - **v0.1.45 pushed to dev at 18:16Z: 43e74359,** the same tree as send-46-join ede6884e, green on GitHub (61 jobs; one hung on its runner and was run again). Security: rounds 40 and 41, nothing open. Three journeys walked by a script as two people. On Dinis's yes. The deploy runs all checks again; before it: v0.1.43, f508ee92.
 

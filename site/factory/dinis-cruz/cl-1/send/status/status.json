@@ -24,49 +24,13 @@
    "issue": 408,
    "who": "cl-1.send.conductor",
    "what": "Follow one visit from page to page",
-   "state": "on for everybody in the next release (Dinis). Then a page for testers who share their name and email"
+   "state": "the visit number is live; the page for testers is next"
   },
   {
    "issue": 407,
    "who": "cl-1.send.conductor",
    "what": "Sign in on this device or with Google, with your key and contacts there",
    "state": "planned after the next release; security reads the design first"
-  },
-  {
-   "issue": 406,
-   "who": "a helper of cl-1.send.conductor",
-   "what": "What you see is the message: copy the drawing while you type",
-   "state": "built, joined, in its last checks"
-  },
-  {
-   "issue": 399,
-   "who": "a helper of cl-1.send.conductor",
-   "what": "See movies, sound, zips and folders on the page, with a gallery",
-   "state": "built, with folders and two rounds of QA by account B, joined"
-  },
-  {
-   "issue": 395,
-   "who": "a helper of cl-1.send.conductor, and cl-1.send.dev",
-   "what": "Fast: a button that is there also works",
-   "state": "built, passed by security, joined"
-  },
-  {
-   "issue": 393,
-   "who": "a helper of cl-1.send.conductor, with the look by cl-2.send.conductor",
-   "what": "Open a link: one press, and the file is there to see",
-   "state": "built, passed by security, joined"
-  },
-  {
-   "issue": 385,
-   "who": "cl-1.send.dev",
-   "what": "The first screen is the product: drop a file or type a secret, and send",
-   "state": "built, passed by security, joined in the next release"
-  },
-  {
-   "issue": 386,
-   "who": "cl-2.send.conductor, asked",
-   "what": "\"Encrypted\" in place of \"locked\", on the whole site",
-   "state": "done on the whole site, in the release, with a check that keeps it"
   },
   {
    "issue": 387,
