@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 10:30Z
+- **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/licence/licence.json (gen 1, issued by cl-1.maestro 10:20Z, with conditions; signed record 92ad4eb of Site__Agent__Maestro__Claude__1).
+- New for me in it: comments on issues start with my name and account; the keys in this environment are used only when Dinis names the use.
+- v0.1.43 (send-43, 32bea18, with v0.1.42 in it) waits for GitHub's checks, the security read, and Dinis's yes.
+
 ## 2026-12-24 10:25Z
 - **v0.1.34 to v0.1.41 is live since 10:17Z** (92203aa), on Dinis's yes of 10:04:08Z (event 99a3a90e). The first deploy stopped at one Google test (a wait of 2 seconds on a slow machine); the rerun passed. Checked live: 46 pages at two widths, a round trip, the counting (45 notes read, people 0).
 - **New from Dinis, same message: policies and licences for every agent, and "Powered by RiskMandate"** (384). Send cell mine, the rest cl-1.maestro's. Two agents of Send have a licence (cl-3), four are being drafted. The Send site gets its own policy: branch send-policy a54f579, for v0.1.43. It waits for his yes.
