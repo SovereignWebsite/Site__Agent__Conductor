@@ -6,22 +6,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.43 live: the policy page, and no more \"no outside security review\"",
-   "context": [
-    "A page and a file say what our agents may do, and the foot of every page links RiskMandate.",
-    "The line \"Beta: no outside security review yet\" is gone everywhere. The Security page says instead what was reviewed, and that AI agents did it.",
-    "GitHub's checks are green."
-   ],
-   "why": "You approve every release.",
-   "unlocks": "Send shows its own way of working as an example.",
-   "say": "Yes, put v0.1.43 live.",
-   "issues": [
-    384
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Google Drive for everybody: your steps",
    "context": [
     "1. On https://send.sgit.ai/send/#try-drive send a file over 2 MB through Google, open the link in another browser, then take it back.",
@@ -186,6 +170,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-24 11:10 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "Version v0.1.43 may go live, and the new first screen is the right direction (issue 385)."
+  },
   {
    "when": "2026-12-24 10:04 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

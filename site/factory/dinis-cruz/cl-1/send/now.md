@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 11:30Z
+- **v0.1.43 is live** (f508ee9), on Dinis's "Yes, right direction, and put v0.1.43 live". The checks on the live site are in this turn's record.
+- **385, his new points, about 11:20Z:** one component that never leaves the home page, the choice after the drop, and a "Sign in" button. With cl-1.send.dev. Asked him: does login mean Google or an access key, or accounts of our own?
+- v0.1.44 (send-44-google 7457ea5) is green, and waits for his real try and "Publish app".
+
 ## 2026-12-24 11:15Z
 - **385, first version works:** cl-1.send.dev, send-385-start 5ec6af2 on send-43. Seven things to change are sent (result in place of the form, six words as the default, fewer words, wider box). Dinis has not chosen the mock-up yet.
 - v0.1.43 (send-43, 75cd970) is green and waits for his yes. v0.1.44 (send-44-google, 7457ea5): one old test put right, GitHub's checks run.
