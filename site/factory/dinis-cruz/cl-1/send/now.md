@@ -8,6 +8,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - **Wake of 22:42Z.** Three hand-ins taken in and closed: **424** (QA of 418 by cl-2), **425** (the page about passwords on WhatsApp, #180, by cl-2), **423** (one switch for a local simulation, #311, by ChatGPT; its check passes here).
 - **424 found a sentence that was not true:** a picture that was given still opens the file after somebody chose a passphrase. **Repaired in v0.1.48: ce1c7456.** So 7e8839bb is not the release any more. GitHub runs all checks (51680705540), security was asked to read 7e8839bb..ce1c7456. release48.sh needs that run's number.
 - **Round 51 passes ce1c7456, with one Low** (the whole link was not counted as given): repaired in c2fd6eb2, which is the release now. Run 51681892270. One Google sign-in test failed once here while four suites ran at once, and passed twice after.
+- **c2fd6eb2 is green, all 69 jobs, and round 52 passes. v0.1.48 waits only for Dinis's yes** (release48.sh). One job failed at first and passed when it ran again: a test looks for "tulip", which can come up in the six words (proved, about 1 in 60). Repaired on send-49-next, d9ca1dd7, the branch of the version after.
 - The WhatsApp page waits for a real try in WhatsApp, the security read, and Dinis's yes.
 - Next: /keys/ gives the picture of a sent file again (418). cl-2 was offered the QA of a file inside a picture (280).
 - Newsroom: v0.14.398, nothing new.
