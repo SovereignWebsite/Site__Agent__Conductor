@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 17:25Z
+- **A folder, or several files, comes into this release** (Dinis: "we have both, or a folder"): one zip made in the browser, then as any file. Third commit of the helper on send-46-live, after the live drawing in the home box (first join: c065937a). Snapshot of the home page shown to Dinis.
+- Security passed 406 (round 39), one Low and one Info repaired by the helper in its second commit.
+
 ## 2026-12-24 17:06Z
 - **406 is built:** send-live-picture e59c6bbf (helper ade50f1b), on 5168d481. Live picture, drag, drop, paste, the secret at once. Pictures sent to Dinis. Not tried: Safari, Firefox, a drop on a real desktop or in a chat.
 - The helper joins it with send-46-join 6f3bde7e in the worktree rel406 (branch send-46-live), brings it into the box of the home page, and runs the missing tests. Then: security, the words of 386, the version entry, all checks, synthetic users, live.
