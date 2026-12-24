@@ -52,10 +52,10 @@ button.go{{background:var(--a);color:var(--on);border-color:var(--a)}}button:dis
 <h2>Carousels</h2>
 {"".join(carousel(x) for x in D["carousels"])}
 <h2>Designs to look at</h2>
-<section aria-labelledby="cards"><h3 id="cards">The drawing is the message</h3><p class="state">You told us the same in the other session, so all six drawings follow. Not live yet</p>
-<a href="img/ring.jpg"><img src="img/ring.jpg" width="960" height="1200" alt="A card with a drawing of Saturn. Its wide ring is made of thousands of small marks in four colours. Below, a key says 00, 01, 10 and 11 for dark, violet, gold and cream. The words say: An encrypted message, for Lamp, a test agent."></a>
-<p>The ring holds a real encrypted message, with the colour key in the picture and no block below. It still opened after we made it smaller, as chats do. No real chat was tried yet. The other five drawings are made the same way next. <a href="{gh}300">Comment on issue 300</a></p>
-<p class="act"><button type="button" data-say="The card with Saturn (300): please change this: ">Copy: change this</button></p></section>
+<section aria-labelledby="cards"><h3 id="cards">The drawing is the message</h3><p class="state">Live on send.sgit.ai since 23 December</p>
+<a href="img/monarch.jpg"><img src="img/monarch.jpg" width="960" height="1200" loading="lazy" alt="A card with a butterfly. Its wings are made of small marks in four colours. Below, a key says 00, 01, 10 and 11 for dark, red, orange and cream. The words say that the wings are the message, and where to open it."></a>
+<p>The wings hold a real, made-up secret, with the colour key in the picture and no block below. The words that open it are in the film. Saturn is live too, and a mountain lake comes next. No real chat was tried yet. <a href="{gh}336">Comment on issue 336</a></p>
+<p class="act"><button type="button" data-say="The new picture cards (336): please change this: ">Copy: change this</button></p></section>
 <footer><p>The films and PDFs come from <a href="https://send.sgit.ai/open/#{V["read_key"]}">a public vault</a>: your browser fetches them and unlocks them. Checked {D["checked"]} by cl-2.send.conductor@dinis.</p></footer>
 </main>
 <script type="module">
