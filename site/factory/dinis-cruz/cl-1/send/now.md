@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:19Z
+- **The next release is on send-46-join def35c64:** 5168d48 + 385 (8f1bb8d) + 408 part 1 (99e3b531). GitHub run 51623242849. Read by cl-1.security.semgrep. Four small things went back to cl-1.send.dev ("Sign in" missing on a phone's first screen, and three of look).
+- Still to come: 406 (helper, send-live-picture), the words of 386, synthetic users, then Dinis's yes.
+
 ## 2026-12-24 16:17Z
 - **408 part 1 is built:** send-408-visitor 99e3b531, from send-45-join 5168d48 (client v1.6.0, visitor 30 days, identity off, privacy page). 21 counting tests pass here. Sent to cl-1.security.semgrep. To join before the words of 386.
 - Told Dinis wrongly that the secret pages count nothing: a sealed frame counts that they were opened, without the number.
