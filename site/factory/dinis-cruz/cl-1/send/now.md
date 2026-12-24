@@ -12,6 +12,8 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - v0.1.47: round 45 passes 807c0dc8. GitHub found one old sentence in a test and on /settings/: repaired in 83b401c3, which GitHub checks now.
 - **280, step 2, the drawing, at 21:00Z** (5478715): paper, night, dusk and a photo, made and opened again by me in Chromium. Security (round 46): the six words are the default, a lower limit of dots. Back with cl-1.send.dev: these, a line in small files, 20 MB too tall, and how the page may start a worker (trusted-types). Then the page.
 - **v0.1.47 (83b401c3) is green on GitHub, all jobs.** It holds v0.1.46, so both can go live in one release (release47.sh is ready). Security reads the last small change.
+- **21:10Z: security round 47 passes 83b401c3: nothing open for v0.1.47. It waits for Dinis's yes only.**
+- **280: steps 1 and 2 are done** (bc2ed84, 23 tests): the size grows with the file, no line any more, made in slices with no worker, so no policy changes. **Step 3, the page, is with cl-1.send.dev** (plan on 280, my answer: two cards, Google chosen at first, Dinis decides when he sees it).
 - cl-2: the film and carousel 190 are out of date (words, button, logo). Changed on the decisions page.
 - Newsroom: v0.14.398, nothing new. No open pull request.
 
