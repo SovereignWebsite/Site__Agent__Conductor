@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 10:52Z
+- **Dinis, 10:32Z:** I may use the keys in this environment; take out "Beta: no outside security review yet" and the like (his event source, 10:32:16Z). Done in v0.1.43, send-43 df19268, green; the last security read is asked. It waits for his yes.
+- **Dinis, 10:34Z: "Let's put the Google live, what are the blockers".** The list is on issue 72. The switch is ready: send-44-google (v0.1.44), not live before his real try and "Publish app".
+- The wake of 10:42Z is not done yet: pull requests 382 and 383.
+
 ## 2026-12-24 10:30Z
 - **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/licence/licence.json (gen 1, issued by cl-1.maestro 10:20Z, with conditions; signed record 92ad4eb of Site__Agent__Maestro__Claude__1).
 - New for me in it: comments on issues start with my name and account; the keys in this environment are used only when Dinis names the use.

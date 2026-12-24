@@ -1,22 +1,39 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24T10:25Z",
+ "checked_at": "2026-12-24T10:52Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put the policy for our agents live, with RiskMandate linked",
+   "title": "Put v0.1.43 live: the policy page, and no more \"no outside security review\"",
    "context": [
-    "send.sgit.ai had no policy of its own. Now it has one: a page in plain words, and a file.",
-    "The foot of every page says: \"AI agents build this site, under written rules. Powered by RiskMandate.\"",
-    "The page also says what is not in place yet: not every agent has a licence, and nobody outside has reviewed the policy."
+    "A page and a file say what our agents may do, and the foot of every page links RiskMandate.",
+    "The line \"Beta: no outside security review yet\" is gone everywhere. The Security page says instead what was reviewed, and that AI agents did it.",
+    "GitHub's checks are green."
    ],
-   "why": "It says in public how you and the agents work, and you approve every release.",
+   "why": "You approve every release.",
    "unlocks": "Send shows its own way of working as an example.",
-   "say": "Yes, put the policy page live.",
+   "say": "Yes, put v0.1.43 live.",
    "issues": [
     384
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Google Drive for everybody: your steps",
+   "context": [
+    "1. On https://send.sgit.ai/send/#try-drive send a file over 2 MB through Google, open the link in another browser, then take it back.",
+    "2. In Google's console: only drive.file under Data access; the two localhost addresses out; a limit for each user and minute on the Drive API.",
+    "3. Branding: the privacy page is https://send.sgit.ai/about/privacy/. Then Audience, Publish app."
+   ],
+   "why": "Only you can sign in there, and nobody has sent a file through the real Google yet.",
+   "unlocks": "Anybody can send up to 100 MB with no access key. The site's switch is ready.",
+   "say": "Google works, and the app is published. Switch it on.",
+   "issues": [
+    72,
+    182
    ]
   },
   {
