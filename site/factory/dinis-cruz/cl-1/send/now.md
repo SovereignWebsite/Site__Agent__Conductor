@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 15:12Z
+- **385, third version complete:** send-385-c a560964 on 7457ea5, its tests pass. My eight corrections of 13:30Z were not read yet; one list sent again (look, then merge with send-45-join 5168d48, then counting, then tests). Security passed 5168d48 (round 36).
+
 ## 2026-12-24 15:09Z
 - **The 4-hour task runs:** Dinis said yes in cl-1.observability's session; first run about 16:17Z, a report to me once a day after 08:00Z.
 - send-45-join 5168d48 is green on GitHub. It waits for the first screen (385).
