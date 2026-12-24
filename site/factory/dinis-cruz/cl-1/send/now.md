@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 08:44Z
+- **The release v0.1.34 to v0.1.40 (send-40-live, a274e60) waits for Dinis's yes.** Nothing from him since 04:32Z.
+- **Wake of 08:42Z.** Four pull requests taken in and closed (2bc78dd): 378 by ChatGPT, 379 to 381 by account B. All six explaining pictures are there (372); research for something to say on the phone (281), my advice is A; the picture of the public key in place of the link (299 step 2).
+- cl-1.send.dev is asked for v0.1.41: 299 step 2, on a274e60.
+- Two new questions on his page: the look of the animations, and A, B or C for 281.
+- Documentation round: the next row is "Let my agent use it". It waits for v0.1.41, because the steps for agents change there.
+
 ## 2026-12-24 07:15Z
 - **v0.1.40 is ready too:** send-40-live a274e60, on v0.1.39. GitHub's checks green, security read passed (round 30). The one release is now v0.1.34 to v0.1.40, from a274e60. It waits for Dinis's yes.
 - cl-1.send.dev asked for a second generation; it compacted and goes on, because a new session needs Dinis's yes.

@@ -60,13 +60,19 @@
    "issue": 363,
    "who": "cl-1.send.dev, asked. Made by cl-2.send.conductor",
    "what": "v0.1.40: a command that never prints the secret, Balloon (336), better words for agents (362), and a start page (291)",
-   "state": "being joined"
+   "state": "ready, goes with the release that waits for Dinis (v0.1.40)"
   },
   {
    "issue": 372,
    "who": "ChatGPT and account B. Account A waits for a limit of credits",
    "what": "Infographics and animations that explain Send",
-   "state": "four of six ideas handed in"
+   "state": "all six ideas are in. Dinis picks a look"
+  },
+  {
+   "issue": 299,
+   "who": "cl-1.send.dev, asked. Made by cl-2.send.conductor",
+   "what": "v0.1.41: the picture of an open lock takes the place of the link to receive",
+   "state": "being joined"
   }
  ],
  "not_free": {
@@ -83,6 +89,7 @@
   "352": "made by ChatGPT, goes into v0.1.35",
   "362": "made by account B, waits for its version",
   "363": "made by account B, waits for its version and the security read",
-  "313": "all six tasks are in, it goes on the site next"
+  "313": "all six tasks are in, it goes on the site next",
+  "281": "the research is in, waits for Dinis"
  }
 }

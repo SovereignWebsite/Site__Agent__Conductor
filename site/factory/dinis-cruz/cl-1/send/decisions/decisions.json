@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24 07:15 UTC",
+ "checked_at": "2026-12-24 08:44 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -24,18 +24,35 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "How many Higgsfield credits for the animations",
+   "title": "The animations: which look, and credits or not",
    "context": [
-    "You asked for infographics and animations that explain Send. The task is written, with six ideas.",
-    "A picture costs 0.75 credits and a film of 5 seconds 35. The account that I can see has about 3,960.",
-    "Proposal: at most 400 credits for the first round: about 40 pictures and 10 short films.",
-    "24 December, 06:45 UTC: account B has made two without credits. Look at them here: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/ ChatGPT has made two more, in your chat with it."
+    "All six ideas are made, and no credits were used. Four by account B, drawn like our use cases: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/",
+    "Two by ChatGPT, with painted scenes. They are in your chat with it.",
+    "A picture with Higgsfield costs 0.75 credits, and a film of 5 seconds 35. You have about 3,960. They are only needed if you want painted scenes."
    ],
    "why": "It is a paid tool.",
-   "unlocks": "Accounts A and B start to make them. ChatGPT can start without this.",
-   "say": "Yes, at most 400 credits for the first round.",
+   "unlocks": "The six go on the pages of the site and into the films.",
+   "say": "The look of account B for all six, without credits.",
    "issues": [
     372
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Something to say on the phone, for a file",
+   "context": [
+    "You wanted more words than the old code of two words and four digits.",
+    "A. A name of three words says where the file is, and a key of six words opens it. The name goes in the chat, the key on the phone. Our advice.",
+    "B. One longer code: four words and six digits. Whoever sees it has the file.",
+    "C. No words for a file, only a picture or text.",
+    "For A or B there is a new list of 2,048 words. A person reads it before it is used."
+   ],
+   "why": "It decides how people hand over a file for a long time.",
+   "unlocks": "The security read of the form, and then the code.",
+   "say": "A, a name of three words and a key of six, with the new list.",
+   "issues": [
+    281
    ]
   },
   {
