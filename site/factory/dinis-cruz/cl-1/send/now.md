@@ -8,8 +8,9 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - **v0.1.48 stands: a file inside a picture (280), send-48-next, 193c608b,** on top of v0.1.47. Page by cl-1.send.dev, small repairs by me. GitHub runs its checks (51677154830), security was asked to read 83b401c3..193c608b. Pictures on 280.
 - About 25 words after a file is chosen, 85 before (385). /send/ has 3 KB of room again, no budget raised.
 - **v0.1.47 (83b401c3) is green and passed, and still waits for Dinis's yes.** When v0.1.48 passes too, one release can hold all three.
+- **Security round 48 passes v0.1.48,** with one Low (a picture for anyone says so before it is made) and one wrong sentence, both repaired in 7e8839bb. GitHub had one failure on 193c608b, a test of the menu that did not wait: repaired. Checks run again (51678209012).
 - For Dinis: which way is chosen at first, Google Drive (as now) or the picture; and somebody with accounts tries a file picture in real chats.
-- Next for cl-1.send.dev: the plan for the format of 410.
+- cl-1.send.dev builds the format and the module of the key card (410), on my yes to its plan: the same signing as sgit, ECDSA P-256.
 
 ## 2026-12-24 20:48Z
 - **Wake of 20:42Z.** v0.1.46 (send-47-join, ea9eddcd): all 67 jobs green, security rounds 43 and 44 pass, **waits for Dinis's yes** (release46.sh is ready).
