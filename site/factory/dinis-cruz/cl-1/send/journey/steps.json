@@ -1,0 +1,100 @@
+[
+ {
+  "id": "a1",
+  "what": "Home",
+  "screens": 14.9,
+  "words": 1028,
+  "controls": 26
+ },
+ {
+  "id": "a2",
+  "what": "Send, without an access key",
+  "screens": 4.6,
+  "words": 438,
+  "controls": 21
+ },
+ {
+  "id": "a3",
+  "what": "A file is chosen, without an access key",
+  "screens": 4.7,
+  "words": 441,
+  "controls": 21
+ },
+ {
+  "id": "a4",
+  "what": "The button, with an access key",
+  "screens": 4.4,
+  "words": 406,
+  "controls": 17
+ },
+ {
+  "id": "a5",
+  "what": "The link",
+  "screens": 5.6,
+  "words": 487,
+  "controls": 22
+ },
+ {
+  "id": "b1",
+  "what": "Share a secret",
+  "screens": 3.9,
+  "words": 280,
+  "controls": 20
+ },
+ {
+  "id": "b2",
+  "what": "The secret is typed",
+  "screens": 3.9,
+  "words": 280,
+  "controls": 20
+ },
+ {
+  "id": "b3",
+  "what": "The picture is ready",
+  "screens": 4.1,
+  "words": 318,
+  "controls": 8
+ },
+ {
+  "id": "c1",
+  "what": "The link is opened",
+  "screens": 5.3,
+  "words": 502,
+  "controls": 10
+ },
+ {
+  "id": "c2",
+  "what": "After the button",
+  "screens": 5.5,
+  "words": 538,
+  "controls": 12
+ },
+ {
+  "id": "d1",
+  "what": "Open what you got",
+  "screens": 4.8,
+  "words": 453,
+  "controls": 9
+ },
+ {
+  "id": "d2",
+  "what": "The page that the picture names",
+  "screens": 4,
+  "words": 310,
+  "controls": 7
+ },
+ {
+  "id": "d3",
+  "what": "The words",
+  "screens": 4,
+  "words": 281,
+  "controls": 4
+ },
+ {
+  "id": "d4",
+  "what": "The secret",
+  "screens": 3.6,
+  "words": 255,
+  "controls": 4
+ }
+]

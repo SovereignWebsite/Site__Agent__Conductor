@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 12:28Z
+- **Dinis, about 12:23Z: the journey is mixed; if this, then that; one drop zone; detect a paste; a review of the speed.** There was no map (92 was never done). Now: journey/ (walk.mjs makes the pictures and counts, build.py the page). One box in place of two tabs (385).
+- A helper reviews the speed of the live site. First numbers: home 189 KB in 15 requests; /send/ 46 requests; /secret/share/ one task of 0.2 s, 0.6 s on a slow phone.
+- Synthetic users walk the four journeys on the new version before it goes live (210).
+
 ## 2026-12-24 12:01Z
 - **The first real file through the real Google:** Dinis, about 11:55Z, from his phone, opened in another browser; opened by me too, with no account. 0.18 MB. Not tried: over 2 MB, Take it back. His link has a key in it: it is nowhere in our pages.
 - **His wishes:** a Google card with photo, name and email (385, cl-1.send.dev; no new permission needed), and "a better workflow for the user": 393, the page for whoever opens a link, by a helper of mine on send-open-one-press, with the look by account B (pull request 391).
