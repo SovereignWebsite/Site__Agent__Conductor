@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 18:51Z
+- **The Google app is published** (Dinis, 18:49Z, "In production"). Asked from outside: our address is accepted, a stranger's refused, **http://localhost:8080/google/ still accepted**. Google shows the name "Sovereign Web Platform". Both asked of Dinis.
+
 ## 2026-12-24 18:44Z
 - **Wake of 18:42Z:** no open pull request, no issue without a folder. 386, 406 and 393 closed; 385 stays for its numbers. The two other articles of the newsroom are in the tasks: a drop box for any website (417, new), Portuguese from Portugal (24), whom to talk to (225), their file picture with a photo on top (280).
 - **The logo (348) is being built by a helper** on send-348-logo from dev, worktree logo. cl-1.send.dev has 280, step 1. Next for this account: 410 with 407; security reads the card's format first.

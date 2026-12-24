@@ -6,18 +6,18 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Google Drive for everybody: your steps",
+   "title": "Google: one address out, and the name that people see",
    "context": [
-    "1. Done on 24 December: the first real file, sent and opened. Still to try at https://send.sgit.ai/send/#try-drive : a file over 2 MB, and Take it back.",
-    "2. In Google's console: only drive.file under Data access; the two localhost addresses out; a limit for each user and minute on the Drive API.",
-    "3. Branding: the privacy page is https://send.sgit.ai/about/privacy/. Then Audience, Publish app."
+    "The app is published, and everybody can sign in. Thank you.",
+    "1. In Google's console, Clients: take the localhost addresses out. Google still accepts one, and the app is open to everybody now.",
+    "2. Data access: only drive.file.",
+    "3. Google says \"Sign in to continue to Sovereign Web Platform\". People who come from Send do not know that name. Advice: a Google project of its own for Send, named SGit Send, before many people use it."
    ],
-   "why": "Only you can sign in there, and nobody has sent a file through the real Google yet.",
-   "unlocks": "Anybody can send up to 100 MB with no access key. The site's switch is ready.",
-   "say": "Google works, and the app is published. Switch it on.",
+   "why": "The first is about safety, and the last about trust.",
+   "unlocks": "People see the name that they came for (issue 72).",
+   "say": "The localhost addresses are out. And: a project of its own for Send.",
    "issues": [
-    72,
-    182
+    72
    ]
   },
   {
@@ -168,6 +168,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-24 18:51 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "the app is published in Google's console, so everybody can send through their own Drive (issue 72)."
+  },
   {
    "when": "2026-12-24 17:37 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
