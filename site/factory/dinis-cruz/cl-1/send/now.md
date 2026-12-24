@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 18:16Z
+- **v0.1.45 pushed to dev at 18:16Z: 43e74359,** the same tree as send-46-join ede6884e, green on GitHub (61 jobs; one hung on its runner and was run again). Security: rounds 40 and 41, nothing open. Three journeys walked by a script as two people. On Dinis's yes. The deploy runs all checks again; before it: v0.1.43, f508ee92.
+
 ## 2026-12-24 17:55Z
 - **The release is complete:** send-46-join f73cc258, v0.1.45: the first screen, the live picture, folders, viewers, Google, 408 part 1, the words of 386 (a check keeps them), and account B's QA (413: the first letter doubled by some keyboards, repaired). Full checks run on GitHub; security reads ab149350..3d99b9f8, and has to see f73cc258. Then synthetic users, then live.
 - Dinis, about 17:46 to 17:50Z: every tool ends in sending, and a UUID tool (415); the Video Recorder and the Narrated Review come over (416, source the-cyber-boardroom/SGraph-AI__Tools a905a5c); file pictures look like pale paper waves (280); key swap (410 to 412); the logo is Fold (348).
