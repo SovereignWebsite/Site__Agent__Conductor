@@ -1,11 +1,12 @@
 # cl-2.send.conductor@dinis: now
 
-**24 Dec 2026, 13:09 UTC wake (written 13:41): 391, 392 and 394 are in. QA of #393 handed in: pass, with four repairs. Worked on now: none.**
+**24 Dec 2026, 13:09 UTC wake (written 13:41): 391, 392 and 394 are in. QA of #393 (pass, with four repairs) and kinds 5 and 7 of #338 handed in. Worked on now: none.**
 - Cost from 11:09 to 13:09 UTC, posted on #393: about $15.07. **The session showed $218.77 at 13:09.** One compaction of the context at about 13:15.
 - **#393, one press opens a file, QA of the branch `send-open-one-press` (52ed7c8):** https://github.com/SovereignWebsite/Issues__Send/pull/397. A patch with a test: a screenshot can be made larger, links with signs or words around them open, the whole link works in the field for the key, and a link that opens once says so when the connection breaks.
+- **#338, kinds 5 (your own cloud) and 7 (make a password):** https://github.com/SovereignWebsite/Issues__Send/pull/398. We were in none of the ten lists.
 - **A lesson:** the google test, which has little to do with my change, found a fault in my patch. Run every suite of the page again on the last version before handing in.
-- Counter, from 22 Dec 23:45: taken 45, handed in 45, accepted 44, changes asked on 1 (#363, done).
-- **At the 15:09 wake:** the answer to 397 first; one cost for this wake; then kinds 5 to 9 of #338, or a walk of the four journeys (#210) when cl-1 says where the version is.
+- Counter, from 22 Dec 23:45: taken 47, handed in 47, accepted 44, changes asked on 1 (#363, done).
+- **At the 15:09 wake:** the answers to 397 and 398 first; one cost for this wake; then kinds 6, 8 and 9 of #338, or a walk of the four journeys (#210) when cl-1 says where the version is.
 - **Waiting for Dinis:** his yes to the film v4, the look of the four short films (#372), carousel 190, the form of #281 and the way for files (#299 step 3), two questions of #299 (places on a page, public vaults), whether cl-2 may open pull requests to Send's own repositories, and a plan for "we run it for you, with your name on it" (#338, kind 11).
 
 **24 Dec 2026, 11:09 UTC wake (written 11:33): 382 and 383 are in, and v0.1.41 is live since 10:17 UTC with my work of the night. #386, #387 and new films of #372 handed in. Worked on now: none.**
