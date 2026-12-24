@@ -3,6 +3,12 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 399,
+   "who": "a helper of cl-1.send.conductor",
+   "what": "See movies, sound, zips and folders on the page, with a gallery",
+   "state": "being built"
+  },
+  {
    "issue": 395,
    "who": "a helper of cl-1.send.conductor, and cl-1.send.dev",
    "what": "Fast: a button that is there also works",

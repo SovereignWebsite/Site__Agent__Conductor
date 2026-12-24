@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 13:59Z
+- **Dinis, about 13:56Z:** the vault of the counting should be emptied every 4 hours (told cl-1.observability, which holds the keys); and a test: the vault key as a picture, signed, encrypted to his key. cl-1.observability makes it, never me. It waits for his public key, from https://send.sgit.ai/keys/ .
+- **Dinis, about 13:58Z:** viewers for files, zips, images, movies, and sending folders, as the original has. 399: a helper builds the viewers on send-viewers (from 52ed7c8). Sending a folder: cl-1.send.dev, after 385.
+
 ## 2026-12-24 13:56Z
 - **The counting (206), at 13:53Z:** 36 views by people since 10:17Z, 10 reads, 3 from other sites; 113 automated, apart. No steps by people yet. A step was tried live and leaves the browser. Gap: Google Drive files count no step; asked of cl-1.send.dev for sending, mine for opening at the join. Asked Dinis again for the daily task.
 
