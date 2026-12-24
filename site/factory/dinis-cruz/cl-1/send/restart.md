@@ -23,9 +23,8 @@ site/keys/cl-1.send.conductor.json, published 603d367, signing sha256:2923460218
 ## Hand-over state
 Gen 1, 23 Dec 2026 19:20Z. The newest state is always the top of now.md; this is what does not change every hour.
 - Work is in SovereignWebsite/Issues__Send (dev). Only keys in rules/roles.json may change issues/: the work of others comes in as my signed commit that names the maker, then their pull request is commented and closed.
-- Live site: SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai, v0.1.32, 416975c). Code: SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai, release v0.1.3). Each release needs Dinis's yes in this session, and goes as one signed commit on dev.
-- Live is v0.1.32 (416975c). Ready: v0.1.33 (send-demo-tidy, 879f953, green, security read passed). v0.1.34, the counting: send-206-live d8f45ea, all green; it goes live tonight (event 1cb4b171) once checks, the security read and his yes to two changed privacy sentences are there.
-- The release that waits for his yes: v0.1.34 to v0.1.41 as one, branch send-41-live 5124e08 (see now.md for its checks).
+- Live site: SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai, v0.1.41, 92203aa, since 10:17Z 24 Dec). Code: SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai, release v0.1.3). Each release needs Dinis's yes in this session, and goes as one signed commit on dev.
+- Next: v0.1.42 (send-42, cl-1.send.dev) and v0.1.43 (send-policy, the policy page, 384). Each waits for his yes.
 - Overview for Dinis: status/ (status.json, build.py) and agents/ (agents.json, build.py). What waits for him: decisions/decisions.json.
 - Scheduled wake trig_01CB36pqoBzUzHp9cUhExGJ3, every two hours at 42: pull requests, new issues, tasks, one documentation round (291), the status page. On a wake never go live, start sessions, spend money or contact people outside.
 - Children: cl-1.send.dev (session_018yvwtLwcNFcGjpzds8BjmC, 287), cl-1.send.website (session_018yvwtR6rMk7BRgo6hhC9AV), cl-1.send.pm (session_018yvwtLLHqzqGkQEHAfFmz1), cl-1.send.ambassador (session_018yvwtPFTDMdpCHoURdDtJT), cl-1.send.usage (session_018yvwtLnatUnns3wJYjebLG, waits for the control key).

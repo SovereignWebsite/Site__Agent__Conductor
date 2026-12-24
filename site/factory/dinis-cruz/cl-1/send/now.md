@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 10:25Z
+- **v0.1.34 to v0.1.41 is live since 10:17Z** (92203aa), on Dinis's yes of 10:04:08Z (event 99a3a90e). The first deploy stopped at one Google test (a wait of 2 seconds on a slow machine); the rerun passed. Checked live: 46 pages at two widths, a round trip, the counting (45 notes read, people 0).
+- **New from Dinis, same message: policies and licences for every agent, and "Powered by RiskMandate"** (384). Send cell mine, the rest cl-1.maestro's. Two agents of Send have a licence (cl-3), four are being drafted. The Send site gets its own policy: branch send-policy a54f579, for v0.1.43. It waits for his yes.
+- cl-1.send.dev joins send-299-note onto 92203aa as send-42, and gives the Google test a longer wait.
+- Compacted before 10:05Z.
+
 ## 2026-12-24 10:01Z
 - **v0.1.41 is ready too:** send-41-live 5124e08 (299 step 2, on v0.1.40). GitHub's checks green, security read passed at 7d4f2d6 (round 31); after it two shorter sentences, and one line in who.js: a picture chosen before the code is there is looked at. The one release is v0.1.34 to v0.1.41. It waits for Dinis's yes.
 - For v0.1.42: send-299-note d8152ca by cl-1.send.dev (the note lives one minute). Its security read is not asked yet.

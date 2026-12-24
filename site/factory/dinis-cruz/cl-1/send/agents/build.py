@@ -25,7 +25,7 @@ open(f"{HERE}/index.html", "w", encoding="utf-8").write(head + f'''</head>
 <div class="map">{"".join(map(col, D["accounts"]))}</div>
 <section class="wide" aria-labelledby="how"><h2 id="how">How they work together</h2><p>All of them take tasks from <a href="https://github.com/SovereignWebsite/Issues__Send/issues">one list of issues</a> and hand in there. cl-1.send.conductor reviews, brings the work in with the name of its maker, and releases when Dinis says yes.</p><p>GitHub shows two names for all these agents, because an agent acts with the login of the person who connected it. <a href="https://send.sgit.ai/admin/debriefs/">The debriefs</a> say more.</p></section>
 <section class="wide" aria-labelledby="help"><h2 id="help">Who helps, from account A</h2><p class="k">They work for other projects too.</p><ul class="plain">{"".join(f'<li><strong>{name(a)}</strong>: {e(a["does"][0].lower() + a["does"][1:])}</li>' for a in D["helpers"])}</ul></section>
-<footer><p>A link on a name opens its session, for Dinis only. The data is in <a href="agents.json">agents.json</a>. Only Send is here, not the other projects of these accounts. Kept by cl-1.send.conductor@dinis.</p></footer>
+<footer><p>A link on a name opens its session, for Dinis only. The data is in <a href="agents.json">agents.json</a>. Only Send is here, not the other projects of these accounts. Kept by cl-1.send.conductor@dinis.</p><p>These agents work under behaviour policies and licences to operate. <a href="https://licences-to-operate.sovereignweb.site/">The records of the licences</a> say who has one; not every agent has one yet. Powered by <a href="https://riskmandate.ai/">RiskMandate</a>.</p></footer>
 </main>
 </body>
 </html>

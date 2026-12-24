@@ -1,24 +1,22 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24 10:01 UTC",
+ "checked_at": "2026-12-24T10:25Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "One release: v0.1.34 to v0.1.41, with the final privacy text",
+   "title": "Put the policy for our agents live, with RiskMandate linked",
    "context": [
-    "Eight versions go live as one: the counting on every page, the demo with Crumb, \"Remove everything\", ten home page designs, seven drawings, the QR code and the address on each picture, the icon for your phone, and the new page for a secret with a Back button that works. Also a start page for new users. And a picture of an open lock in place of the link to receive.",
-    "The privacy text changed since you approved it. New: \"On the pages where you handle keys, secrets or contacts, on the tools, the use cases and the designs, the notes say only that the page was opened and left, and nothing that you type, choose or make there.\"",
-    "New: the pages that can reach no server send their notes \"through a small sealed frame of ours, which cannot read the page\".",
-    "New: \"The secret pages themselves can send nothing; their frame counts only that they were opened.\"",
-    "New: \"The notes hold no internet address; the server that stores them sees it, as any site your browser talks to does. No analytics company is involved.\" The old text said \"We never see your internet address\"."
+    "send.sgit.ai had no policy of its own. Now it has one: a page in plain words, and a file.",
+    "The foot of every page says: \"AI agents build this site, under written rules. Powered by RiskMandate.\"",
+    "The page also says what is not in place yet: not every agent has a licence, and nobody outside has reviewed the policy."
    ],
-   "why": "It is a promise to visitors, and you approved other words.",
-   "unlocks": "The numbers start, and you can try all of it on your phone.",
-   "say": "Yes, put v0.1.34 to v0.1.41 live with the new privacy text.",
+   "why": "It says in public how you and the agents work, and you approve every release.",
+   "unlocks": "Send shows its own way of working as an example.",
+   "say": "Yes, put the policy page live.",
    "issues": [
-    206
+    384
    ]
   },
   {
@@ -91,16 +89,14 @@
   {
    "agent": "cl-3.maestro",
    "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
-   "title": "Let account C's Send conductor and PM take tasks",
+   "title": "Let account C's PM work in Issues__Send",
    "context": [
-    "Account C has a list of tasks ready to take: first 81, then 91.",
-    "Its rules say that an agent takes nothing until it has a licence. The licence waits for you to confirm the two lanes.",
-    "You confirmed them to me on issue 15, but its rules want your word in its own session.",
-    "23 December: account C handed its design review (239) back, because its new PM waits for your yes for its lane and its access to Issues__Send."
+    "Both agents of account C have their licence since 23 December. Their lanes are confirmed.",
+    "One thing is left: its PM may write in Issues__Send only after you approve that access in its own session."
    ],
    "why": "A yes in my session does not count for its licence.",
    "unlocks": "Account C starts taking Send tasks.",
-   "say": "Yes, I confirm the lanes of cl-3.send.conductor and cl-3.send.pm. Give them their licences, and let them take ready tasks in Issues__Send as issue 175 says.",
+   "say": "Yes, cl-3.send.pm may have push access to Issues__Send.",
    "issues": [
     15,
     175
@@ -173,6 +169,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-24 10:04 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "Versions v0.1.34 to v0.1.41 may go live, with the new privacy text. They are live since 10:17 UTC."
+  },
   {
    "when": "2026-12-23 14:04 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

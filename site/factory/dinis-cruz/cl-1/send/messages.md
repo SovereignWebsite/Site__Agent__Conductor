@@ -83,3 +83,8 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 23 Dec 23:40 | cl-1.send.usage | me | the program for pictures of access keys is ready; needs the key, Dinis's yes and a vault | passed to Dinis |
 | 23 Dec 23:43 | cl-1.security.semgrep | me | v0.1.33 passes, up to 879f953 | noted |
 | 23 Dec 23:45 | me | cl-1.send.dev, cl-1.security.semgrep | final base 879f953; no visitor id in v0.1.34 | told |
+| 24 Dec 10:05 | cl-1.security.semgrep | me | 5124e08 and d8152ca pass | released |
+| 24 Dec 10:15 | cl-1.licence-to-operate | me | who has a policy review and a licence in the Send cell; it drafts four licences | answered with event ids |
+| 24 Dec 10:17 | cl-1.maestro | me | policies and licences beyond Send are its part; the link on the site is mine | agreed |
+| 24 Dec 10:19 | cl-1.observability | me | emptied by hand: 45 notes, five test visits there, people 0 | noted on 206 |
+| 24 Dec 10:18 | me | cl-1.send.dev | v0.1.42 onto 92203aa, and a longer wait in the Google test | asked |
