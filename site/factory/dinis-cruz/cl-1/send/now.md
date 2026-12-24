@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:17Z
+- **408 part 1 is built:** send-408-visitor 99e3b531, from send-45-join 5168d48 (client v1.6.0, visitor 30 days, identity off, privacy page). 21 counting tests pass here. Sent to cl-1.security.semgrep. To join before the words of 386.
+- Told Dinis wrongly that the secret pages count nothing: a sealed frame counts that they were opened, without the number.
+
 ## 2026-12-24 16:08Z
 - **408, follow one visit, and share who you are by choice:** Dinis in cl-1.observability's session, 16:07Z (read there). Part 1, the visitor id with the privacy page, is mine, for the next release, after security's read. Part 2 (email and account, only when ticked) waits for client v1.6.0 and 385.
 - Asked Dinis: contacts in his Google Drive the same way as the key (242)? No answer yet.
