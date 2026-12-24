@@ -8,6 +8,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - **Context compacted about 19:49Z** (threshold 784k; 754k used shown at 20:05Z, from before it).
 - **v0.1.46 is one branch: send-47-join, d4ffc9ac** = the logo (348) + the file journey (418). GitHub runs all checks (run 51659648116). The first run (9198513b) had one failure, a test that did not wait for the preview: repaired. cl-1.security.semgrep was asked to read 43e74359..d4ffc9ac; it passed the logo part in round 42.
 - Repairs in the join: a demo's part loads late, so /open/ stays within its budget; on a phone the picture and Copy come first after sending, and the button to send is back on the first screen (390 x 844).
+- **Security round 43, 20:16Z: one Low, nothing High or Medium.** Repaired in ea9eddcd (the page says "Google Drive" before it asks Google), with one pair of brackets so that Semgrep can read open.js. A last scan of open.js is asked. GitHub runs all checks on ea9eddcd. The release script is ready (scratchpad, release46.sh).
 - **Pictures of the file journey sent to Dinis, about 20:14Z.** His yes to v0.1.46 is still open.
 - **Taken in and closed: 419** (Fold in motion, ChatGPT), **421** (numbers of 385, a question before the words are gone), **422** (kind 12 of 338). All twelve kinds are on compare/ and in the vault.
 - Version after this one: the question of 421 (also for the picture of a file), fewer words after a file is chosen (385), the motion while a file is sent (348).
