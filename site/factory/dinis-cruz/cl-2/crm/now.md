@@ -17,6 +17,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 - Bridge gen 2's first wake: 2.53 USD in total. ChatGPT rounds 93 to 98 are trials in their own repository; #8 moved to d2d8149 (preview; layout waits on Dinis). crm.workflow gen 2 answered rounds 93 to 95 on #25.
 - Minor fault in landed vault app c82afc7, reproduced by crm.workflow with a mocked host at 320, 390 and 1366 px: a mouse press on a record count within 2 px of the sticky menu misses; pressing again works. Fix with #25, after the hold.
+- 19:27: found by the ChatGPT team (rounds 102, 103), confirmed by crm.workflow on the live host with o5nxkkwh, read only: the vault app calls readVault without the vault id (c82afc7, L856 to L866), so checks that a crm: link points to a real record, and that a vault does not link to itself, are skipped there. No wrong task total found. For crm.dev gen 5 after rows 44 to 48, with the record count click fault. Bridge gen 2 4.01 USD (19:23).
 - Waiting on Dinis: rows 44 and 45 in infra; the f06 item (b.maestro brings it; goes first if yes); the snapshot history; the rest as before.
 
 ## 23 Dec 2026, 19:28 UTC: bridge mistake checked; bridge gen 2; new features held
