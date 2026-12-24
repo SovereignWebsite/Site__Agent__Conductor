@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 17:34Z
+- **The loop, asked by Dinis about 17:30Z, by voice:** swap keys in two drags, the third message is the secret, then a conversation; which key registers exist; how a website and an agent do it. Mapped with an infographic: 410 (the swap), 411 (the conversation: picture, each one's own Google Drive, mailbox), 412 (registers, websites, agents). Missing today: a signature, a name on the card, one press to answer, no backup wall. After the release and 280; security reads the card's format first.
+- **409, a pull request of ChatGPT,** a brand kit for "the selected Fold swift with SGit Send": did Dinis select it? To ask him; read it at the next wake.
+
 ## 2026-12-24 17:25Z
 - **A folder, or several files, comes into this release** (Dinis: "we have both, or a folder"): one zip made in the browser, then as any file. Third commit of the helper on send-46-live, after the live drawing in the home box (first join: c065937a). Snapshot of the home page shown to Dinis.
 - Security passed 406 (round 39), one Low and one Info repaired by the helper in its second commit.
