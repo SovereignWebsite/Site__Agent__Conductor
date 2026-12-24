@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 04:43Z
+- **Wake of 04:42Z.** Six pull requests taken in and closed (a0d4cdf): 364 Liftoff, 365 `run`, 366 the words for agents, by account B; 367 and 368 (313), 369 (100), by ChatGPT. No new issues from others.
+- **v0.1.36** (send-qr-address): security read of 6e3ec63 passed; tests and words repaired since, now 1dee348, GitHub's checks run. The last step (a word against lookalike pictures) is not read yet.
+- **Order of what comes:** v0.1.34 and 35 (wait for Dinis), 36 QR code and icon, 37 visits on more pages (cl-1.send.dev), then the new page for a secret (373) and six drawings (336), then 362 and 363, then Admin (313 and 100).
+- Documentation round (291) skipped again: three are at work for this account, which is the limit.
+
 ## 2026-12-24 04:32Z
 - **Dinis is here, on his phone (04:19 to 04:32Z).** No yes to v0.1.34 yet: he asked why some pages are not counted. His wishes, each a task now:
   - count visits on the quiet pages too (206): cl-1.send.dev, v0.1.37. Closed pages stay closed: a tiny page in a sandboxed frame, never with allow-same-origin

@@ -58,7 +58,7 @@
   }
  ],
  "not_free": {
-  "100": "handed in",
+  "100": "the integration is in, it goes on the site with 313",
   "187": "handed in",
   "194": "account B does it",
   "292": "one test is left, with 245",
@@ -68,6 +68,9 @@
   "349": "proposed to account B",
   "331": "made by account B, goes into v0.1.33",
   "71": "made by account B, goes into v0.1.33",
-  "352": "made by ChatGPT, goes into v0.1.35"
+  "352": "made by ChatGPT, goes into v0.1.35",
+  "362": "made by account B, waits for its version",
+  "363": "made by account B, waits for its version and the security read",
+  "313": "all six tasks are in, it goes on the site next"
  }
 }
