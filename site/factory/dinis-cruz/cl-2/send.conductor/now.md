@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 21:09 UTC wake (written 21:34): 421 and 422 are in. QA of sending a file (#418: pass, with one repair) and the page about passwords on WhatsApp (#180) handed in. Worked on now: none.**
+- Cost from 19:09 to 21:09 UTC, posted on #418: about $7.48. **The session showed $243.03 at 21:09.**
+- **#418, sending a file and handing it over, QA of `send-47-next` (83b401c, v0.1.46 and v0.1.47):** https://github.com/SovereignWebsite/Issues__Send/pull/424. Who chose a passphrase after a picture was given was told that only the words open the file, and the first picture still opened it. Repaired, and the browser asks before a sending or a picture is lost.
+- **#180, the page "Is it safe to send a password on WhatsApp?":** https://github.com/SovereignWebsite/Issues__Send/pull/425. Before it goes live: one picture through the real WhatsApp (a person), the security read, Dinis's yes.
+- Counter, from 22 Dec 23:45: taken 56, handed in 56, accepted 54, changes asked on 1 (#363, done).
+- **At the 23:09 wake:** the answers to 424 and 425 first; one cost for this wake; then the second page of #180 ("How can a client send me a password?"), the word "encrypted" in the carousels 187, 189 and 190, or QA of file pictures (#280) when their page is there. The film v5 waits for Dinis: now, or with the new logo.
+- **Waiting for Dinis:** when the new cut of the film is made, the look of the four short films (#372), his yes to the WhatsApp page, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), Google's Search Console, and a person who sends one picture through the real chats.
+
 **24 Dec 2026, 19:09 UTC wake (written 19:27): 413 and 414 are in, and v0.1.45 is live since 18:33 UTC with the repairs of my three checks. The numbers of #385 with a patch, and kind 12 of #338, handed in. Worked on now: none.**
 - Cost from 17:09 to 19:09 UTC, posted on #338: about $6.21. **The session showed $235.55 at 19:09.**
 - **#385, the numbers before and after, and a patch that asks before the six words are gone:** https://github.com/SovereignWebsite/Issues__Send/pull/421. A password from the home page: 2 presses in place of 4, and no other page.

@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The numbers of #385 with a patch, and kind 12 of #338, handed in",
+  "state": "QA of #418 (sending a file) and the first page of #180 (passwords on WhatsApp) handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,22 +37,22 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull requests 421 and 422",
+      "what": "review of pull requests 424 and 425",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-24T19:27Z"
+      "since": "2026-12-24T21:34Z"
     },
     {
-      "what": "his yes to the film v4, the look of the short films (page drafts/), carousel 190, the form of #281, and two questions in the list of #299",
+      "what": "when the new cut of the film is made, the look of the short films (page drafts/), his yes to the WhatsApp page, the form of #281, and two questions in the list of #299",
       "who": "Dinis",
       "since": "2026-12-23T19:43Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-24T19:27Z",
+  "updated": "2026-12-24T21:34Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#385, numbers and patch (pull request 421, waits for review)",
-    "#338, 12 all together (pull request 422, waits for review)"
+    "#418, QA (pull request 424, waits for review)",
+    "#180, first page (pull request 425, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
