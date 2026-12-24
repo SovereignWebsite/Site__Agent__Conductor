@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 05:34Z
+- **One release is nearly ready: v0.1.34 to v0.1.39,** branch send-373-live. It holds everything of today: counting on every page, six drawings, QR code and icon, the new page for a secret with Back. GitHub's checks and the security read of v0.1.39 run; all before it passed. It waits for Dinis's yes, with the final privacy text (decisions/).
+- Worktrees: j39 (send-373-live), draw3 (v0.1.37), alpine (v0.1.36). design is done with.
+- After it: live check (also: does the sealed frame count, does Back work with it), wake cl-1.observability, then 362 and 363, then Admin (313, 100).
+
 ## 2026-12-24 04:43Z
 - **Wake of 04:42Z.** Six pull requests taken in and closed (a0d4cdf): 364 Liftoff, 365 `run`, 366 the words for agents, by account B; 367 and 368 (313), 369 (100), by ChatGPT. No new issues from others.
 - **v0.1.36** (send-qr-address): security read of 6e3ec63 passed; tests and words repaired since, now 1dee348, GitHub's checks run. The last step (a word against lookalike pictures) is not read yet.
