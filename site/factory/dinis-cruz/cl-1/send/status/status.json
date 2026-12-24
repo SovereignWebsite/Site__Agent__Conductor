@@ -12,7 +12,7 @@
    "issue": 408,
    "who": "cl-1.send.conductor",
    "what": "Follow one visit from page to page",
-   "state": "built, passed by security, joined. Dinis says for whom it is on"
+   "state": "on for everybody in the next release (Dinis). Then a page for testers who share their name and email"
   },
   {
    "issue": 407,

@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:54Z
+- **408 decided by Dinis, about 16:50Z:** the visit number is on for everybody (as built). Then a mode where friends and synthetic users share name and email: proposal /testers/, right after the release; cl-1.observability asked for a name in the note and the small vault.
+
 ## 2026-12-24 16:48Z
 - **Dinis, about 16:46Z, by voice:** (1) files of up to 20 MB in a lossless picture, now: 280, measured (20 MB made and opened in under a second in Chromium, the same after copy and paste, a JPEG breaks it), step 1 asked of cl-1.send.dev, branch send-280-file-picture; (2) sign in "on this device" beside Google, a key for one afternoon is fine: 407; (3) keep an eye on the newsroom: in the 2-hour round now.
 - **Wake of 16:42Z:** 401 to 405 taken in and closed. 402 (QA of 399 by account B) had a real fault, Back on a phone lost a link that opens once: repaired on send-46-join 6f3bde7e. Kinds 8 and 9 compared, in the vault and on the pages; free: kind 6. ChatGPT's six more signs and Swift in six ways are on 348.

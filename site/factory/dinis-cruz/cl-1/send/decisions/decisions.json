@@ -6,22 +6,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The number that joins a visit: for everybody, or only for people who say yes",
-   "context": [
-    "A random number in the browser lets us follow one visit from page to page. It is built, and security has passed it.",
-    "Only for people who say yes: you switch it on in your own browsers, and see your own visits. Our advice for now.",
-    "For everybody: we see where strangers give up, but UK and EU rules may ask for their consent first. Nobody qualified has looked at that."
-   ],
-   "why": "It goes into the next release one way or the other.",
-   "unlocks": "Your own visits in the report (issue 408).",
-   "say": "Only people who say yes.",
-   "issues": [
-    408
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Google Drive for everybody: your steps",
    "context": [
     "1. Done on 24 December: the first real file, sent and opened. Still to try at https://send.sgit.ai/send/#try-drive : a file over 2 MB, and Take it back.",
@@ -184,6 +168,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-24 16:54 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "the number that joins a visit is on for everybody, and friends and synthetic users can choose to share their name and email (issue 408)."
+  },
   {
    "when": "2026-12-24 16:03 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
