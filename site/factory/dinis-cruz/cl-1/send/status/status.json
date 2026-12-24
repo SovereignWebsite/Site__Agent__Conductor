@@ -10,9 +10,9 @@
   },
   {
    "issue": 347,
-   "who": "cl-1.send.dev, asked. ChatGPT and account C do their own",
-   "what": "The two home page designs of account B, into the pop-up",
-   "state": "asked"
+   "who": "ChatGPT and account C do their own",
+   "what": "New designs of the home page",
+   "state": "five are in: three live, account B's two in v0.1.35"
   },
   {
    "issue": 348,
@@ -41,8 +41,8 @@
   {
    "issue": 336,
    "who": "cl-1.send.conductor. Made by cl-2.send.conductor and ChatGPT",
-   "what": "v0.1.35: Alpine, a faster reader (336), both groups on the first screen (352), a repair of the tools (314)",
-   "state": "GitHub checks running"
+   "what": "v0.1.35: Alpine, a faster reader (336), two designs of account B (347), both groups on the first screen (352), a repair of the tools (314)",
+   "state": "ready, all checks passed. Waits for Dinis"
   }
  ],
  "not_free": {

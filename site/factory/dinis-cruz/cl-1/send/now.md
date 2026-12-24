@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 03:25Z
+- **v0.1.35 is ready:** send-347-two-designs 397d70a, on v0.1.34. GitHub's 49 jobs green, security read passed (round 25). By cl-1.send.dev, account B and ChatGPT. Not on Dinis's word yet: his "go live tonight" was about the counting only.
+- Both versions can go as one release from 397d70a. Both wait for Dinis: the privacy sentences, and a yes to v0.1.35.
+
 ## 2026-12-24 02:47Z
 - **v0.1.34 is ready since 01:01Z:** send-206-live d8f45ea, all checks green, security read passed. It waits only for Dinis's yes to three changed privacy sentences. No word from him since 23:35Z.
 - **Wake of 02:42Z.** Six pull requests taken in and closed (d3e0266): 356, 357, 359 by ChatGPT, 358, 360, 361 by account B. New tasks 362 and 363, from the comparison.
