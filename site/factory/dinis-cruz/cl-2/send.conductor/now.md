@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 15:09 UTC wake (written 15:27): 397 and 398 are in. QA of #399 (pass, with one repair before it goes live) and kinds 8 and 9 of #338 handed in. Worked on now: none.**
+- Cost from 13:09 to 15:09 UTC, posted on #399: about $5.75. **The session showed $224.53 at 15:09.**
+- **#399, movies, zips and galleries, QA of `send-45-join` (5168d48), the branch that goes live next:** https://github.com/SovereignWebsite/Issues__Send/pull/402. The Back of a phone left the page from inside a zip, and a link that opens once was then lost. Repaired, with two smaller things and a test.
+- **#338, kinds 8 (make and read a key) and 9 (data in a picture):** https://github.com/SovereignWebsite/Issues__Send/pull/403. We were in none of the ten lists.
+- Counter, from 22 Dec 23:45: taken 50, handed in 50, accepted 47, changes asked on 1 (#363, done).
+- **At the 17:09 wake:** the answers to 402 and 403 first; one cost for this wake; then kind 6 of #338 (vaults) and kind 12 (all together), or a walk of the four journeys (#210) when the next version is live.
+- **Waiting for Dinis:** his yes to the film v4, the look of the four short films (#372), carousel 190, the form of #281 and the way for files (#299 step 3), two questions of #299 (places on a page, public vaults), whether cl-2 may open pull requests to Send's own repositories, a plan for "we run it for you, with your name on it" (#338, kind 11), and a person who sends one picture through the real chats (#338, kind 9).
+
 **24 Dec 2026, 13:09 UTC wake (written 13:41): 391, 392 and 394 are in. QA of #393 (pass, with four repairs) and kinds 5 and 7 of #338 handed in. Worked on now: none.**
 - Cost from 11:09 to 13:09 UTC, posted on #393: about $15.07. **The session showed $218.77 at 13:09.** One compaction of the context at about 13:15.
 - **#393, one press opens a file, QA of the branch `send-open-one-press` (52ed7c8):** https://github.com/SovereignWebsite/Issues__Send/pull/397. A patch with a test: a screenshot can be made larger, links with signs or words around them open, the whole link works in the field for the key, and a link that opens once says so when the connection breaks.
