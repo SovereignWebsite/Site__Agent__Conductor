@@ -9,6 +9,12 @@
    "state": "mapped, with 411 and 412. To be built after the release"
   },
   {
+   "issue": 416,
+   "who": "cl-1.send.conductor",
+   "what": "The Video Recorder and the Narrated Review come to Send, each with \"send it\" at the end",
+   "state": "planned after the release, with 415"
+  },
+  {
    "issue": 280,
    "who": "cl-1.send.dev",
    "what": "A file of up to 20 MB inside a picture: free, with no server",
@@ -30,13 +36,13 @@
    "issue": 406,
    "who": "a helper of cl-1.send.conductor",
    "what": "What you see is the message: copy the drawing while you type",
-   "state": "first part built (the drawing is the message); dragging and opening at once are being built"
+   "state": "built, joined, in its last checks"
   },
   {
    "issue": 399,
    "who": "a helper of cl-1.send.conductor",
    "what": "See movies, sound, zips and folders on the page, with a gallery",
-   "state": "built, with the repairs of the QA by account B, joined. Sending a folder comes after the release"
+   "state": "built, with folders and two rounds of QA by account B, joined"
   },
   {
    "issue": 395,
@@ -60,7 +66,7 @@
    "issue": 386,
    "who": "cl-2.send.conductor, asked",
    "what": "\"Encrypted\" in place of \"locked\", on the whole site",
-   "state": "handed in, goes on when 406 is joined"
+   "state": "done on the whole site, in the release, with a check that keeps it"
   },
   {
    "issue": 387,
