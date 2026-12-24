@@ -1,8 +1,25 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-23 23:40 UTC",
+ "checked_at": "2026-12-24 00:47 UTC",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Three changed sentences in the privacy text",
+   "context": [
+    "You said yes to the text and to going live tonight. Three sentences were not true any more when the counting was built, or said too much.",
+    "1. New: \"These pages send none: Keys, Contacts, Settings, the secret pages, the tools, the use cases, the bug bounty, the designs and our own pages.\"",
+    "2. A secret on the send page or the open page is counted at once. The secret pages themselves still count nothing.",
+    "3. \"The notes hold no internet address; the server that stores them sees it, as any site your browser talks to does. No analytics company is involved.\" The old text said \"We never see your internet address\"."
+   ],
+   "why": "It is a promise to visitors, and you approved other words.",
+   "unlocks": "v0.1.34 goes live: the counting, the demo with Crumb, and the button that removes everything.",
+   "say": "Yes, put v0.1.34 live with the new privacy text.",
+   "issues": [
+    206
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -52,23 +69,6 @@
    "issues": [
     15,
     175
-   ]
-  },
-  {
-   "agent": "b.maestro",
-   "session": "session_01Kw9UwFF68a65ZgYuy11P3x",
-   "title": "Let account B's Send conductor take tasks",
-   "context": [
-    "cl-2.send.conductor wakes every four hours and finds nothing it may take.",
-    "It has no licence, because you stopped the licence rounds on account B on 9 December.",
-    "Its focus is QA. It does not build."
-   ],
-   "why": "Only you can lift that stop, in that account.",
-   "unlocks": "The loop on account B starts doing work: 133 is a QA task and is ready.",
-   "say": "Yes, license cl-2.send.conductor for the Send work, and let it take ready tasks in Issues__Send as issue 175 says. When it takes a task, it starts at once and gives an update every hour.",
-   "issues": [
-    175,
-    133
    ]
   },
   {

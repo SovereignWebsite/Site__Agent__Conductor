@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 00:47Z
+- **Wake of 00:42Z.** Five pull requests taken in and closed (5d74bf6): 350 and 351 by ChatGPT, 353 to 355 by account B. New issue 352, by ChatGPT, has its folder and is ready for anybody.
+- **v0.1.34 is send-206-live d8f45ea now.** The security read passed (round 24 and after). GitHub's checks run. It waits for Dinis's yes to three changed privacy sentences.
+- Alpine (336) applies on d8f45ea with no change, the gate passes; its tests run (work/alpine, branch send-336-alpine, not pushed). For v0.1.35, with the two designs of account B in the pop-up.
+- The item for b.maestro is off his page: cl-2.send.conductor takes tasks and hands them in.
+- Documentation round skipped: a release is waiting.
+
 ## 2026-12-24 00:32Z
 - **v0.1.34, the counting (206), is on send-206-live, 3bfbe20:** cl-1.send.dev's bce6e4c put on the repaired v0.1.33 (879f953). GitHub's checks run; the security read is asked.
 - Corrected in review: pages without the counter said they "can send nothing" (Keys and Settings talk to servers); /secret/done/ said it counts one thing, and it also sends the notes of a page.
