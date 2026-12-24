@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 04:32Z
+- **Dinis is here, on his phone (04:19 to 04:32Z).** No yes to v0.1.34 yet: he asked why some pages are not counted. His wishes, each a task now:
+  - count visits on the quiet pages too (206): cl-1.send.dev, v0.1.37. Closed pages stay closed: a tiny page in a sandboxed frame, never with allow-same-origin
+  - a QR code with only the address (370), the address in words on every picture, an icon on the phone (371): v0.1.36, send-qr-address 6e3ec63, GitHub's checks and the security read run
+  - infographics and animations by image and video models (372): waits for a limit of credits, proposal 400
+  - the page for a secret looks raw, and Back loses the secret (373): a helper, work/design, branch send-secret-design, not pushed
+  - more drawings (336): a helper, work/draw3, branch send-three-drawings, not pushed; Liftoff comes from account B (pull request 364)
+- Pull requests 364 to 369 are read in part, for the wake of 04:42Z.
+
 ## 2026-12-24 03:25Z
 - **v0.1.35 is ready:** send-347-two-designs 397d70a, on v0.1.34. GitHub's 49 jobs green, security read passed (round 25). By cl-1.send.dev, account B and ChatGPT. Not on Dinis's word yet: his "go live tonight" was about the counting only.
 - Both versions can go as one release from 397d70a. Both wait for Dinis: the privacy sentences, and a yes to v0.1.35.

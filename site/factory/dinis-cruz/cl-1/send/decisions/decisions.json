@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24 03:25 UTC",
+ "checked_at": "2026-12-24 04:32 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -19,6 +19,22 @@
    "say": "Yes, put v0.1.34 and v0.1.35 live, with the new privacy text.",
    "issues": [
     206
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "How many Higgsfield credits for the animations",
+   "context": [
+    "You asked for infographics and animations that explain Send. The task is written, with six ideas.",
+    "A picture costs 0.75 credits and a film of 5 seconds 35. The account that I can see has about 3,960.",
+    "Proposal: at most 400 credits for the first round: about 40 pictures and 10 short films."
+   ],
+   "why": "It is a paid tool.",
+   "unlocks": "Accounts A and B start to make them. ChatGPT can start without this.",
+   "say": "Yes, at most 400 credits for the first round.",
+   "issues": [
+    372
    ]
   },
   {

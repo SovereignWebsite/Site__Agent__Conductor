@@ -34,15 +34,27 @@
   },
   {
    "issue": 206,
-   "who": "cl-1.send.conductor, made by cl-1.send.dev",
-   "what": "v0.1.34: counting visits, without following anybody",
-   "state": "waits for Dinis: three changed sentences of the privacy text"
+   "who": "cl-1.send.dev",
+   "what": "The counting is ready (v0.1.34). Next: visits to the other pages too, on Dinis's wish (v0.1.37)",
+   "state": "v0.1.34 waits for Dinis, the rest is being built"
+  },
+  {
+   "issue": 370,
+   "who": "cl-1.send.conductor",
+   "what": "v0.1.36: a QR code with the address on a picture, and Send as an icon on a phone (371)",
+   "state": "built, being checked"
+  },
+  {
+   "issue": 373,
+   "who": "a helper of cl-1.send.conductor",
+   "what": "The page for a secret: a new look, and Back goes back",
+   "state": "being built"
   },
   {
    "issue": 336,
-   "who": "cl-1.send.conductor. Made by cl-2.send.conductor and ChatGPT",
-   "what": "v0.1.35: Alpine, a faster reader (336), two designs of account B (347), both groups on the first screen (352), a repair of the tools (314)",
-   "state": "ready, all checks passed. Waits for Dinis"
+   "who": "a helper of cl-1.send.conductor, with Liftoff by cl-2.send.conductor",
+   "what": "Six drawings to choose from, and six on the home page",
+   "state": "three ready, three being joined"
   }
  ],
  "not_free": {
