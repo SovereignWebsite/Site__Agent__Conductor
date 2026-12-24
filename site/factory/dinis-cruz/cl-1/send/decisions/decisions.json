@@ -10,7 +10,7 @@
    "context": [
     "One release with v0.1.46, v0.1.47 and v0.1.48.",
     "The new logo. A file is seen, watched and given as a picture. A file of up to 20 MB goes inside a picture, with no account and no server.",
-    "Account B tested it as somebody new, and found one sentence that was not true. It is repaired (ce1c7456). The checks and security look at that last change now."
+    "Account B tested it as somebody new, and found one sentence that was not true. It is repaired (c2fd6eb2). The checks and security look at that last change now."
    ],
    "why": "Each release needs your yes.",
    "unlocks": "Issues 348, 418, 280, 420, and the look of the live site by account B.",
