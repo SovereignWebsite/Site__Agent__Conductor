@@ -3,6 +3,12 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 418,
+   "who": "a helper of cl-1.send.conductor",
+   "what": "Send a file: see it, watch it go, and hand it over as a picture with its key",
+   "state": "being built"
+  },
+  {
    "issue": 410,
    "who": "cl-1.send.conductor",
    "what": "Two drags, and you can talk: swap keys with somebody, then send them anything",

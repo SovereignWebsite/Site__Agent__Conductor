@@ -6,16 +6,16 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Google: one address out, and the name that people see",
+   "title": "Google's console: take the localhost addresses out",
    "context": [
-    "The app is published, and everybody can sign in. Thank you.",
-    "1. In Google's console, Clients: take the localhost addresses out. Google still accepts one, and the app is open to everybody now.",
+    "The app is published, and everybody can sign in. Your first photo with v0.1.45 went well.",
+    "1. Clients: take the localhost addresses out. Google still accepts one, and the app is open to everybody now.",
     "2. Data access: only drive.file.",
-    "3. Google says \"Sign in to continue to Sovereign Web Platform\". People who come from Send do not know that name. Advice: a Google project of its own for Send, named SGit Send, before many people use it."
+    "Later, as you said: a Google project of its own for Send, so that people see \"SGit Send\" and not \"Sovereign Web Platform\"."
    ],
-   "why": "The first is about safety, and the last about trust.",
-   "unlocks": "People see the name that they came for (issue 72).",
-   "say": "The localhost addresses are out. And: a project of its own for Send.",
+   "why": "A harmful program on somebody's own computer could try to catch their sign-in there.",
+   "unlocks": "The last open point of the threat model for Google (issue 72).",
+   "say": "The localhost addresses are out.",
    "issues": [
     72
    ]

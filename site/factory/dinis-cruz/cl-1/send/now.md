@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 18:57Z
+- **Dinis sent a photo through his Drive with v0.1.45, about 18:55Z:** "it's starting to work really well". He wants a preview, a progress bar with Cancel, and at the end a picture that holds the address and the key, no key after a #: **418**, a helper builds it on send-418-file from dev. Google project of its own: "We'll do it later". His screenshot holds a QR code with a working key: not published.
+- Being built now: 280 (cl-1.send.dev), 348 (helper, worktree logo), 418 (helper, worktree file418).
+
 ## 2026-12-24 18:51Z
 - **The Google app is published** (Dinis, 18:49Z, "In production"). Asked from outside: our address is accepted, a stranger's refused, **http://localhost:8080/google/ still accepted**. Google shows the name "Sovereign Web Platform". Both asked of Dinis.
 
