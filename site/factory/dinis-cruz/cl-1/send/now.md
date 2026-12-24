@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 11:15Z
+- **385, first version works:** cl-1.send.dev, send-385-start 5ec6af2 on send-43. Seven things to change are sent (result in place of the form, six words as the default, fewer words, wider box). Dinis has not chosen the mock-up yet.
+- v0.1.43 (send-43, 75cd970) is green and waits for his yes. v0.1.44 (send-44-google, 7457ea5): one old test put right, GitHub's checks run.
+
 ## 2026-12-24 11:10Z
 - **Dinis, about 10:56Z: usability is what we compete on.** He misses "start here, drop file here" of the original page; "encrypted" or "secure", not "locked"; the design on the whole site. Three tasks: 385 (cl-1.send.dev), 386 (cl-2.send.conductor), 387 (every account). All start from send-43.
 - I looked at the original page behind its access box with the token of this environment (his yes of 10:32Z).
