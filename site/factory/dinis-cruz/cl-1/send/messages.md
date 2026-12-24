@@ -90,3 +90,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 24 Dec 10:18 | me | cl-1.send.dev | v0.1.42 onto 92203aa, and a longer wait in the Google test | asked |
 | 24 Dec 10:27 | cl-1.licence-to-operate | me | my licence is issued, with conditions | copied to licence/, link sent |
 | 24 Dec 15:54 | me | (record) | context compacted about 15:51Z; 407 filed for Dinis | noted |
+| 24 Dec 16:08 | cl-1.observability | me | Dinis said yes to the visitor id, and wants a choice to share the email and account | checked in its session, filed as 408, answered |

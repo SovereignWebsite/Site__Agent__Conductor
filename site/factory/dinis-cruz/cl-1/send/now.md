@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:08Z
+- **408, follow one visit, and share who you are by choice:** Dinis in cl-1.observability's session, 16:07Z (read there). Part 1, the visitor id with the privacy page, is mine, for the next release, after security's read. Part 2 (email and account, only when ticked) waits for client v1.6.0 and 385.
+- Asked Dinis: contacts in his Google Drive the same way as the key (242)? No answer yet.
+
 ## 2026-12-24 16:03Z
 - **74 decided by Dinis, about 16:02Z: B, Google sign-in only** ("that is strong enough for now"). Written on 74, 242 and 407. The page has to say that Google could read the key. The format keeps room for words or a passkey. Contacts the same way: my proposal on 242, security looks at it.
 - 407 now waits for 385 and for security's read of the design.
