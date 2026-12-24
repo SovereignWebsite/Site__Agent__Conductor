@@ -39,6 +39,23 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Your keys in your Google Drive: encrypted with your words, or as they are",
+   "context": [
+    "You want your private key in the hidden folder of your own Google Drive, so that it is on every device.",
+    "A. Encrypted with your words first: you type them once on each new device, and nobody else can read the key. Our advice.",
+    "B. As it is: you only sign in. But whoever gets into your Google account has your key, and Google could read it."
+   ],
+   "why": "That key opens everything that people encrypt for you.",
+   "unlocks": "The same keys, vaults and contacts on your phone, iPad and computer (issue 74).",
+   "say": "A, encrypted with my words.",
+   "issues": [
+    74,
+    242
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "One key for pki.sgit.ai and Send: which way",
    "context": [
     "You want to open a Send picture with the key that you have on pki.sgit.ai.",

@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 15:18Z
+- **74, keys in his own Google Drive (drive.appdata):** Dinis asked for it in cl-1.observability's session, about 15:18Z. Queued for cl-1.send.dev after the first screen; the design is read by security first. One question on his page: encrypted with words (advice), or as they are.
+
 ## 2026-12-24 15:17Z
 - **400, one key for pki.sgit.ai and Send:** asked by Dinis through cl-1.observability. Security advises the small window (way 3) and how a signature has to stand in a picture. On his page to choose. Not for the next release.
 
