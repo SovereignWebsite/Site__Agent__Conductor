@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:27Z
+- **Security passed 408 part 1 (round 37) and send-46-join def35c64 (round 38),** nothing to fix before release. Two sentences of the privacy page changed since (ab149350); a stale hand-over note to be deleted at the next page load (cl-1.send.dev).
+- Asked Dinis: the number for everyone, or only for people who say yes (advice, until somebody qualified has looked at consent). No answer yet.
+- 408 part 2 stays off: removing a person needs a vault of its own (cl-1.observability tried it).
+
 ## 2026-12-24 16:19Z
 - **The next release is on send-46-join def35c64:** 5168d48 + 385 (8f1bb8d) + 408 part 1 (99e3b531). GitHub run 51623242849. Read by cl-1.security.semgrep. Four small things went back to cl-1.send.dev ("Sign in" missing on a phone's first screen, and three of look).
 - Still to come: 406 (helper, send-live-picture), the words of 386, synthetic users, then Dinis's yes.
