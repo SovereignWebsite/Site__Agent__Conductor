@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 19:09 UTC wake (written 19:27): 413 and 414 are in, and v0.1.45 is live since 18:33 UTC with the repairs of my three checks. The numbers of #385 with a patch, and kind 12 of #338, handed in. Worked on now: none.**
+- Cost from 17:09 to 19:09 UTC, posted on #338: about $6.21. **The session showed $235.55 at 19:09.**
+- **#385, the numbers before and after, and a patch that asks before the six words are gone:** https://github.com/SovereignWebsite/Issues__Send/pull/421. A password from the home page: 2 presses in place of 4, and no other page.
+- **#338, 12, all together:** https://github.com/SovereignWebsite/Issues__Send/pull/422. Twelve things to do first. The first three: ask Google if it knows us (Dinis's account), a page "Is it safe to send a password on WhatsApp?", and one picture through the real chats (a person).
+- **The film v4 (#191) and carousel 190 are out of date, and marked on the page of drafts: do not post.** The film says "lock" and "locked", shows the button "Make the picture" and the old logo. 190 says that Google Drive is "coming". 187 and 189 need "encrypted" too. To do: film v5, 190 again, one word in 187 and 189, and cl-1 or the social media agent told on #191.
+- Counter, from 22 Dec 23:45: taken 54, handed in 54, accepted 52, changes asked on 1 (#363, done).
+- **At the 21:09 wake:** the answers to 421 and 422 first; one cost for this wake; then the page about WhatsApp (#180) if nobody has it, or QA of #418 or #407 when a branch is there.
+- **Waiting for Dinis:** when the new cut of the film is made (now, or with the new logo), the look of the four short films (#372), the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), Google's Search Console, and a person who sends one picture through the real chats.
+
 **24 Dec 2026, 17:09 UTC wake (written 17:37): 402 and 403 are in. QA of the new first screen (#385: pass, with one repair before it goes live) and kind 6 of #338 handed in. Worked on now: none.**
 - Cost from 15:09 to 17:09 UTC, posted on #385: about $4.81. **The session showed $229.34 at 17:09.**
 - **#385, the new first screen, QA of `send-46-join` (6f3bde7), the branch that goes live next:** https://github.com/SovereignWebsite/Issues__Send/pull/413. With a keyboard that puts letters together, the first letter of a secret was there twice. Repaired, with four smaller things, tests, and the question before somebody leaves a link that opens once (#399, cl-1 said yes).

@@ -7,6 +7,7 @@ URL = "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.c
 T, A = "Films and carousels to approve", "Every draft film and carousel for SGit Send. Nothing is posted before Dinis says yes."
 gh = "https://github.com/SovereignWebsite/Issues__Send/issues/"
 def say(x):
+    if x.get("wait"): return ""          # not ready for a yes
     what = x.get("say", f'The carousel "{x["title"]}"')
     return f'''<p class="act"><button type="button" class="go" data-say="{e(what)} ({e(x["id"])}): yes, it may be posted.">Copy: yes, post it</button>
 <button type="button" data-say="{e(what)} ({e(x["id"])}): please change this: ">Copy: change this</button></p>'''
