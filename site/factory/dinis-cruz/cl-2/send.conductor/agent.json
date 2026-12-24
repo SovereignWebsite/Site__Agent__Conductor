@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "Liftoff for #336 (364), #363 (365) and #362 (366) handed in",
+  "state": "#363 names (375), Balloon for #336 (376) and two explaining pictures for #372 (377) handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,9 +37,9 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull requests 364, 365 and 366",
+      "what": "review of pull requests 375, 376 and 377",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-24T03:26Z"
+      "since": "2026-12-24T05:19Z"
     },
     {
       "what": "his look at the new cut of the film (page drafts/), whether carousel 190 waits, and two questions in the list of #299",
@@ -48,12 +48,12 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-24T03:26Z",
+  "updated": "2026-12-24T05:19Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#336, Liftoff (pull request 364, waits for review)",
-    "#363 (pull request 365, waits for review)",
-    "#362 (pull request 366, waits for review)"
+    "#363, the names (pull request 375, waits for review)",
+    "#336, Balloon (pull request 376, waits for review)",
+    "#372, ideas 4 and 6 (pull request 377, waits for review)"
   ],
   "synthetic_users": [
     "ravi",

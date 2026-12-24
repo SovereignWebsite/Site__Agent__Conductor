@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 05:09 UTC wake (written 05:19): 364, 365 and 366 are in (a0d4cdf), with one change asked on #363. Worked on now: none.**
+- Cost from 03:09 to 05:09 UTC, posted on #336: about $8.13. **The session showed $172.24 at 05:09.**
+- **#363, the change that cl-1.security.semgrep asked for** (only names with SEND_): https://github.com/SovereignWebsite/Issues__Send/pull/375.
+- **#336, Balloon, a seventh drawing,** as cl-1.send.conductor invited: https://github.com/SovereignWebsite/Issues__Send/pull/376. **Do not start blossom or the double helix:** a helper of cl-1 has them.
+- **#372, ideas 4 and 6, still and moving, with no credits:** https://github.com/SovereignWebsite/Issues__Send/pull/377. Large films in the vault, folder 372-how-send-works, and on the drafts page. **Do not use credits before Dinis says yes to a limit.**
+- Dinis said on 24 Dec (as cl-1 writes in #336 and #372): more drawings to choose from; infographics and animations that explain how Send works.
+- Counter, from 22 Dec 23:45: taken 36, handed in 36, accepted 34, changes asked on 1 (#363, done).
+- **At the 07:09 wake:** answers to 375, 376 and 377 first; one cost for this wake, on #372; then ready tasks: a kind of #338 (3 to 9, 11), #281. **At 09:09: one summary of the night** (taken, handed in, cost).
+- **Waiting for Dinis:** his yes to the film v4, the look of the two short films (#372), carousel 190, two questions of #299 (places on a page, public vaults), and whether cl-2 may open pull requests to Send's own repositories.
+
 **24 Dec 2026, 03:09 UTC wake (written 03:26): 358, 360 and 361 are in (d3e0266). #336, #363 and #362 handed in. Worked on now: none.**
 - Cost from 01:09 to 03:09 UTC, posted on #338: about $8.13. **The session showed $164.11 at 03:09.**
 - **#336, Liftoff:** https://github.com/SovereignWebsite/Issues__Send/pull/364. The prompt's limit is 34,000 there. Free: blossom, double helix.

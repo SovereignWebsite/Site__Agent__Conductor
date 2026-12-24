@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24 01:14 UTC",
+ "checked": "2026-12-24 05:18 UTC",
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "vault": {
   "api": "https://api.send.sgit.ai/v0.1.3/send/send-vault.js",
@@ -17,6 +17,28 @@
    "folder": "/191-film-one-night-only/v4",
    "about": "46 seconds, with the voice of Ian. The cards in it are real: made on send.sgit.ai, and they open there with the six words that the film shows.",
    "issue": 191
+  },
+  {
+   "id": "372-words",
+   "say": "The short film about the words",
+   "title": "How it works: the picture in the chat, the words on a call",
+   "state": "New, a proposal. Is this the look for all six?",
+   "img": "img/372-words.jpg",
+   "alt": "Two people. A picture with a butterfly has gone through the chat, and six words go along another road, on a call.",
+   "folder": "/372-how-send-works/words",
+   "about": "8 seconds, no sound, and it ends where it begins. For the site and for films. Drawn with code, with a real card. No credits were used.",
+   "issue": 372
+  },
+  {
+   "id": "372-agents",
+   "say": "The short film about two agents",
+   "title": "How it works: two agents, one secret",
+   "state": "New, a proposal. Is this the look for all six?",
+   "img": "img/372-agents.jpg",
+   "alt": "Two robots, and between them a log that holds only small coloured marks and the word opened.",
+   "folder": "/372-how-send-works/agents",
+   "about": "8 seconds, no sound, and it ends where it begins. The marks in the log are the first ones of the real card.",
+   "issue": 372
   },
   {
    "id": "191-v3",

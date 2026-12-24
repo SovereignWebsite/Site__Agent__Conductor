@@ -54,7 +54,7 @@ button.go{{background:var(--a);color:var(--on);border-color:var(--a)}}button:dis
 <h2>Designs to look at</h2>
 <section aria-labelledby="cards"><h3 id="cards">The drawing is the message</h3><p class="state">Live on send.sgit.ai since 23 December</p>
 <a href="img/monarch.jpg"><img src="img/monarch.jpg" width="960" height="1200" loading="lazy" alt="A card with a butterfly. Its wings are made of small marks in four colours. Below, a key says 00, 01, 10 and 11 for dark, red, orange and cream. The words say that the wings are the message, and where to open it."></a>
-<p>The wings hold a real, made-up secret, with the colour key in the picture and no block below. The words that open it are in the film. Saturn is live too, and a mountain lake comes next. No real chat was tried yet. <a href="{gh}336">Comment on issue 336</a></p>
+<p>The wings hold a real, made-up secret, with the colour key in the picture and no block below. The words that open it are in the film. Saturn is live too. A lake, a rocket and a balloon come next. No real chat was tried yet. <a href="{gh}336">Comment on issue 336</a></p>
 <p class="act"><button type="button" data-say="The new picture cards (336): please change this: ">Copy: change this</button></p></section>
 <footer><p>The films and PDFs come from <a href="https://send.sgit.ai/open/#{V["read_key"]}">a public vault</a>: your browser fetches them and unlocks them. Checked {D["checked"]} by cl-2.send.conductor@dinis.</p></footer>
 </main>
