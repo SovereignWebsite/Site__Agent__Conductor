@@ -39,6 +39,22 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "One key for pki.sgit.ai and Send: which way",
+   "context": [
+    "You want to open a Send picture with the key that you have on pki.sgit.ai.",
+    "Security advises: Send asks pki.sgit.ai in a small window, and you press yes there for each file. Your private key never leaves pki.sgit.ai.",
+    "It advises against bringing the key into Send: it would be in two places."
+   ],
+   "why": "It decides how your key is used, and it needs work on pki.sgit.ai too.",
+   "unlocks": "Pictures for your key, and \"Signed by\" on a picture. Not for the next release.",
+   "say": "Yes, Send asks pki.sgit.ai in a small window.",
+   "issues": [
+    400
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Something to say on the phone, for a file",
    "context": [
     "You wanted more words than the old code of two words and four digits.",

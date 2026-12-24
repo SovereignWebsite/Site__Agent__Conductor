@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 15:17Z
+- **400, one key for pki.sgit.ai and Send:** asked by Dinis through cl-1.observability. Security advises the small window (way 3) and how a signature has to stand in a picture. On his page to choose. Not for the next release.
+
 ## 2026-12-24 15:12Z
 - **385, third version complete:** send-385-c a560964 on 7457ea5, its tests pass. My eight corrections of 13:30Z were not read yet; one list sent again (look, then merge with send-45-join 5168d48, then counting, then tests). Security passed 5168d48 (round 36).
 
