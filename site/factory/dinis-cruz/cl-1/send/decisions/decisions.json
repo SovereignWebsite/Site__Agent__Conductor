@@ -1,14 +1,14 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24 08:44 UTC",
+ "checked_at": "2026-12-24 10:01 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "One release: v0.1.34 to v0.1.40, with the final privacy text",
+   "title": "One release: v0.1.34 to v0.1.41, with the final privacy text",
    "context": [
-    "Seven versions go live as one: the counting on every page, the demo with Crumb, \"Remove everything\", ten home page designs, seven drawings, the QR code and the address on each picture, the icon for your phone, and the new page for a secret with a Back button that works. Also a start page for new users.",
+    "Eight versions go live as one: the counting on every page, the demo with Crumb, \"Remove everything\", ten home page designs, seven drawings, the QR code and the address on each picture, the icon for your phone, and the new page for a secret with a Back button that works. Also a start page for new users. And a picture of an open lock in place of the link to receive.",
     "The privacy text changed since you approved it. New: \"On the pages where you handle keys, secrets or contacts, on the tools, the use cases and the designs, the notes say only that the page was opened and left, and nothing that you type, choose or make there.\"",
     "New: the pages that can reach no server send their notes \"through a small sealed frame of ours, which cannot read the page\".",
     "New: \"The secret pages themselves can send nothing; their frame counts only that they were opened.\"",
@@ -16,7 +16,7 @@
    ],
    "why": "It is a promise to visitors, and you approved other words.",
    "unlocks": "The numbers start, and you can try all of it on your phone.",
-   "say": "Yes, put v0.1.34 to v0.1.40 live with the new privacy text.",
+   "say": "Yes, put v0.1.34 to v0.1.41 live with the new privacy text.",
    "issues": [
     206
    ]

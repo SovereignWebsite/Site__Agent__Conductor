@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 10:01Z
+- **v0.1.41 is ready too:** send-41-live 5124e08 (299 step 2, on v0.1.40). GitHub's checks green, security read passed at 7d4f2d6 (round 31); after it two shorter sentences, and one line in who.js: a picture chosen before the code is there is looked at. The one release is v0.1.34 to v0.1.41. It waits for Dinis's yes.
+- For v0.1.42: send-299-note d8152ca by cl-1.send.dev (the note lives one minute). Its security read is not asked yet.
+
 ## 2026-12-24 08:44Z
 - **The release v0.1.34 to v0.1.40 (send-40-live, a274e60) waits for Dinis's yes.** Nothing from him since 04:32Z.
 - **Wake of 08:42Z.** Four pull requests taken in and closed (2bc78dd): 378 by ChatGPT, 379 to 381 by account B. All six explaining pictures are there (372); research for something to say on the phone (281), my advice is A; the picture of the public key in place of the link (299 step 2).
