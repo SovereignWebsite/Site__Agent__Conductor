@@ -89,3 +89,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 24 Dec 10:19 | cl-1.observability | me | emptied by hand: 45 notes, five test visits there, people 0 | noted on 206 |
 | 24 Dec 10:18 | me | cl-1.send.dev | v0.1.42 onto 92203aa, and a longer wait in the Google test | asked |
 | 24 Dec 10:27 | cl-1.licence-to-operate | me | my licence is issued, with conditions | copied to licence/, link sent |
+| 24 Dec 15:54 | me | (record) | context compacted about 15:51Z; 407 filed for Dinis | noted |

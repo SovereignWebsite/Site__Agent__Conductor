@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 15:54Z
+- **407, sign in on the home page, with your key and contacts there:** Dinis, about 15:52Z. The parts exist (/keys/, /contacts/, Google sign-in on send-385-three); nothing joins them. For cl-1.send.dev after the first screen (385); needs his choice on 74 (A encrypted with his words, advice; B as it is).
+- **406 grew, about 15:50Z:** drag the picture anywhere, see the given picture and its secret at once. The helper has the full list.
+- **A 10 s stall on his first request:** all of it before the request was sent, so the browser or his network. Likely a dead HTTP/2 connection used again; not proven.
+- 407 was pushed once with a failing check (its area); repaired in the next commit.
+- Context was compacted about 15:51Z.
+
 ## 2026-12-24 15:44Z
 - **406, what you see is the message:** Dinis copied the drawing that changes while he types; it holds no secret (read by our own reader: nothing). A helper makes the live drawing the real one for /secret/share/ on send-live-picture (from 5168d48); cl-1.send.dev takes the module for the box later, and writes "Example" on it until then.
 - The look of 385 (bc58279) was shown to him. Pictures stand in the issues themselves now (his tip, from ChatGPT on 348).
