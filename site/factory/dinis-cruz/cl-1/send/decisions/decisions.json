@@ -1,8 +1,25 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24T16:03Z",
+ "checked_at": "2026-12-24T20:16Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.1.46 live: the logo and the new way to send a file",
+   "context": [
+    "The new logo on every page.",
+    "A file is seen before, during and after sending, with a bar and Cancel. At the end you get a picture that opens it, or a link and a picture for two chats.",
+    "Not finished yet: the checks on GitHub and the security read. It goes live only after both pass."
+   ],
+   "why": "Each release needs your yes.",
+   "unlocks": "Issues 348 and 418, and then files inside pictures (280).",
+   "say": "Yes, release v0.1.46 when the checks and the security read pass.",
+   "issues": [
+    348,
+    418
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -18,6 +35,22 @@
    "say": "The localhost addresses are out.",
    "issues": [
     72
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Ask Google if it knows our pages",
+   "context": [
+    "The comparison with other services is complete: twelve kinds, more than 60 searches, and we were in none of the lists.",
+    "Open Google Search Console for send.sgit.ai and hand in the site map: https://send.sgit.ai/sitemap.xml. It takes about ten minutes, and needs your account."
+   ],
+   "why": "No program can see if Google has our pages at all, and all other work on being found depends on it.",
+   "unlocks": "The pages for people who search (issues 224 and 180).",
+   "say": "Search Console is open, and this is what it shows.",
+   "issues": [
+    224,
+    338
    ]
   },
   {

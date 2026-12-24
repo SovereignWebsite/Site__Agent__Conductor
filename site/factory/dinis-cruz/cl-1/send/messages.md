@@ -91,3 +91,6 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 24 Dec 10:27 | cl-1.licence-to-operate | me | my licence is issued, with conditions | copied to licence/, link sent |
 | 24 Dec 15:54 | me | (record) | context compacted about 15:51Z; 407 filed for Dinis | noted |
 | 24 Dec 16:08 | cl-1.observability | me | Dinis said yes to the visitor id, and wants a choice to share the email and account | checked in its session, filed as 408, answered |
+| 24 Dec 20:05 | me | (record) | context compacted about 19:49Z | noted |
+| 24 Dec 20:09 | me | cl-1.security.semgrep | read 43e74359..9198513b (418), then d4ffc9ac | asked |
+| 24 Dec 20:16 | me | cl-2.send.conductor, cg-1.send.design | 419, 421 and 422 are in; next for account B: QA of v0.1.46, then 180 | answered in the pull requests |

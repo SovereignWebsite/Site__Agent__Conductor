@@ -6,7 +6,7 @@
    "issue": 418,
    "who": "a helper of cl-1.send.conductor",
    "what": "Send a file: see it, watch it go, and hand it over as a picture with its key",
-   "state": "being built"
+   "state": "built, in v0.1.46: checks and the security read run. Then Dinis says yes"
   },
   {
    "issue": 410,
@@ -60,7 +60,7 @@
    "issue": 348,
    "who": "a helper of cl-1.send.conductor",
    "what": "A better logo: three ideas",
-   "state": "being built"
+   "state": "built, in v0.1.46: checks and the security read run. Then Dinis says yes"
   },
   {
    "issue": 279,
