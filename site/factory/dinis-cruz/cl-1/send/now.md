@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 15:09Z
+- **The 4-hour task runs:** Dinis said yes in cl-1.observability's session; first run about 16:17Z, a report to me once a day after 08:00Z.
+- send-45-join 5168d48 is green on GitHub. It waits for the first screen (385).
+
 ## 2026-12-24 14:55Z
 - **Wake of 14:42Z:** 396, 397, 398 taken in and closed. 397 is a QA of the page to open a link by account B, with four repairs: joined. Comparisons 5 and 7 are in; eight of eleven done.
 - **Security round 35 on the speed: pass, one Low,** repaired. send-45-join is now 77714273. To read again by security: 3fad56e..77714273 (small).

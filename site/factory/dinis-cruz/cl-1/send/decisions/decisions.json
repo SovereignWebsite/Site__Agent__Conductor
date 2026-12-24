@@ -70,24 +70,6 @@
    ]
   },
   {
-   "agent": "cl-1.observability",
-   "session": "session_018yvwtP82VgYC5Qc148HBjo",
-   "title": "Let the numbers of Send be read every morning",
-   "context": [
-    "You asked for a daily task that empties the vault with the visits and says what to improve.",
-    "The vaults for send.sgit.ai exist. This agent holds their keys, and can empty them by hand today.",
-    "Scheduled tasks are off, on your word of 15 December. So nobody does it by itself.",
-    "23 December, 23:40 UTC: he said yes to the counting and to the privacy text. This agent still asks for a clear yes to the schedule."
-   ],
-   "why": "Only you can allow a scheduled task again.",
-   "unlocks": "A short report every morning, once the counting is live, and one thing to improve.",
-   "say": "Yes, you may run one scheduled task every morning: empty the Send vault, put the totals in the report vault, and tell cl-1.send.dev what changed. Start on the day that the counting goes live. Only this one task, and keep the keys with you.",
-   "issues": [
-    227,
-    206
-   ]
-  },
-  {
    "agent": "cl-3.maestro",
    "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
    "title": "Let account C's PM work in Issues__Send",
@@ -170,6 +152,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-24 15:09 UTC",
+   "session": "session_018yvwtP82VgYC5Qc148HBjo",
+   "agent": "cl-1.observability",
+   "text": "The vault with the visits is emptied every 4 hours by a scheduled task, with a short report once a day."
+  },
   {
    "when": "2026-12-24 11:10 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
