@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24 05:18 UTC",
+ "checked": "2026-12-24 07:33 UTC",
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "vault": {
   "api": "https://api.send.sgit.ai/v0.1.3/send/send-vault.js",
@@ -38,6 +38,28 @@
    "alt": "Two robots, and between them a log that holds only small coloured marks and the word opened.",
    "folder": "/372-how-send-works/agents",
    "about": "8 seconds, no sound, and it ends where it begins. The marks in the log are the first ones of the real card.",
+   "issue": 372
+  },
+  {
+   "id": "372-hidden",
+   "say": "The short film about a password inside a picture",
+   "title": "How it works: a password inside a picture",
+   "state": "New, a proposal. Is this the look for all six?",
+   "img": "img/372-hidden.jpg",
+   "alt": "A note with a password on the left. Small coloured marks fly from it to a picture of a planet, and become its ring.",
+   "folder": "/372-how-send-works/hidden",
+   "about": "8 seconds, no sound, and it ends where it begins. The marks of the password become a planet, a butterfly and a lake. The three cards are real.",
+   "issue": 372
+  },
+  {
+   "id": "372-mine",
+   "say": "The short film about only for you",
+   "title": "How it works: you give your open lock, and only your key opens it",
+   "state": "New, a proposal. Is this the look for all six?",
+   "img": "img/372-mine.jpg",
+   "alt": "Two people. A picture of an open lock goes to the friend, and a picture of a planet comes back. The first person holds a key.",
+   "folder": "/372-how-send-works/mine",
+   "about": "8 seconds, no sound, and it ends where it begins. The two cards are real: the second opened with the key of the first, and in no other browser.",
    "issue": 372
   },
   {
