@@ -3,22 +3,40 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 280,
+   "who": "cl-1.send.dev",
+   "what": "A file of up to 20 MB inside a picture: free, with no server",
+   "state": "asked: the part that makes and reads it, first"
+  },
+  {
+   "issue": 408,
+   "who": "cl-1.send.conductor",
+   "what": "Follow one visit from page to page",
+   "state": "built, passed by security, joined. Dinis says for whom it is on"
+  },
+  {
+   "issue": 407,
+   "who": "cl-1.send.conductor",
+   "what": "Sign in on this device or with Google, with your key and contacts there",
+   "state": "planned after the next release; security reads the design first"
+  },
+  {
    "issue": 406,
    "who": "a helper of cl-1.send.conductor",
    "what": "What you see is the message: copy the drawing while you type",
-   "state": "being built"
+   "state": "first part built (the drawing is the message); dragging and opening at once are being built"
   },
   {
    "issue": 399,
    "who": "a helper of cl-1.send.conductor",
    "what": "See movies, sound, zips and folders on the page, with a gallery",
-   "state": "built, passed by security, joined. Sending a folder comes after 385"
+   "state": "built, with the repairs of the QA by account B, joined. Sending a folder comes after the release"
   },
   {
    "issue": 395,
    "who": "a helper of cl-1.send.conductor, and cl-1.send.dev",
    "what": "Fast: a button that is there also works",
-   "state": "built and joined for /open/ and the shared parts, being read by security"
+   "state": "built, passed by security, joined"
   },
   {
    "issue": 393,
@@ -28,15 +46,15 @@
   },
   {
    "issue": 385,
-   "who": "cl-1.send.dev, asked",
+   "who": "cl-1.send.dev",
    "what": "The first screen is the product: drop a file or type a secret, and send",
-   "state": "asked, with a mock-up"
+   "state": "built, passed by security, joined in the next release"
   },
   {
    "issue": 386,
    "who": "cl-2.send.conductor, asked",
    "what": "\"Encrypted\" in place of \"locked\", on the whole site",
-   "state": "handed in, goes on after 385 and 393"
+   "state": "handed in, goes on when 406 is joined"
   },
   {
    "issue": 387,
