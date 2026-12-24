@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 06:45Z
+- **The release v0.1.34 to v0.1.39 is ready since 05:46Z:** send-373-live 7a9b70b, all GitHub checks green, security read passed (round 29; after it only the word for shared computers). It waits for Dinis's yes. No word from him since 04:32Z.
+- **Wake of 06:42Z.** Four pull requests taken in and closed (e9a0f55): 374 by ChatGPT, 375 to 377 by account B: two explaining pictures each (372), the drawing Balloon (336), names for `run` (363).
+- cl-1.send.dev is asked for v0.1.40 on 7a9b70b: run, Balloon, the words for agents. The start page (291, send-291-start) goes in there too.
+- Documentation round done: row 1, a start page.
+
 ## 2026-12-24 05:34Z
 - **One release is nearly ready: v0.1.34 to v0.1.39,** branch send-373-live. It holds everything of today: counting on every page, six drawings, QR code and icon, the new page for a secret with Back. GitHub's checks and the security read of v0.1.39 run; all before it passed. It waits for Dinis's yes, with the final privacy text (decisions/).
 - Worktrees: j39 (send-373-live), draw3 (v0.1.37), alpine (v0.1.36). design is done with.

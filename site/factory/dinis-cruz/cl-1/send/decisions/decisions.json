@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24 05:34 UTC",
+ "checked_at": "2026-12-24 06:45 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -28,7 +28,8 @@
    "context": [
     "You asked for infographics and animations that explain Send. The task is written, with six ideas.",
     "A picture costs 0.75 credits and a film of 5 seconds 35. The account that I can see has about 3,960.",
-    "Proposal: at most 400 credits for the first round: about 40 pictures and 10 short films."
+    "Proposal: at most 400 credits for the first round: about 40 pictures and 10 short films.",
+    "24 December, 06:45 UTC: account B has made two without credits. Look at them here: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/ ChatGPT has made two more, in your chat with it."
    ],
    "why": "It is a paid tool.",
    "unlocks": "Accounts A and B start to make them. ChatGPT can start without this.",
