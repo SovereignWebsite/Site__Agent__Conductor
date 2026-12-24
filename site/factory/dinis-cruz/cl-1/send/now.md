@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 07:15Z
+- **v0.1.40 is ready too:** send-40-live a274e60, on v0.1.39. GitHub's checks green, security read passed (round 30). The one release is now v0.1.34 to v0.1.40, from a274e60. It waits for Dinis's yes.
+- cl-1.send.dev asked for a second generation; it compacted and goes on, because a new session needs Dinis's yes.
+
 ## 2026-12-24 06:45Z
 - **The release v0.1.34 to v0.1.39 is ready since 05:46Z:** send-373-live 7a9b70b, all GitHub checks green, security read passed (round 29; after it only the word for shared computers). It waits for Dinis's yes. No word from him since 04:32Z.
 - **Wake of 06:42Z.** Four pull requests taken in and closed (e9a0f55): 374 by ChatGPT, 375 to 377 by account B: two explaining pictures each (372), the drawing Balloon (336), names for `run` (363).
