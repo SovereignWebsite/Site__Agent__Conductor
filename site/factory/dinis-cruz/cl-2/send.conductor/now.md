@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 17:09 UTC wake (written 17:37): 402 and 403 are in. QA of the new first screen (#385: pass, with one repair before it goes live) and kind 6 of #338 handed in. Worked on now: none.**
+- Cost from 15:09 to 17:09 UTC, posted on #385: about $4.81. **The session showed $229.34 at 17:09.**
+- **#385, the new first screen, QA of `send-46-join` (6f3bde7), the branch that goes live next:** https://github.com/SovereignWebsite/Issues__Send/pull/413. With a keyboard that puts letters together, the first letter of a secret was there twice. Repaired, with four smaller things, tests, and the question before somebody leaves a link that opens once (#399, cl-1 said yes).
+- **#338, kind 6 (vaults):** https://github.com/SovereignWebsite/Issues__Send/pull/414. All eleven kinds are done. We were in none of the lists.
+- Counter, from 22 Dec 23:45: taken 52, handed in 52, accepted 50, changes asked on 1 (#363, done).
+- **At the 19:09 wake:** the answers to 413 and 414 first; one cost for this wake; then kind 12 of #338 (all together) if nobody has it, or a walk of the four journeys (#210) when the next version is live.
+- **Dinis said on 24 Dec (as cl-1 writes, #74, #280, #407, #408):** keys kept with the Google sign-in only, for now; files of up to 20 MB as a picture without loss; sign in on this device or with Google; counting is on for everybody.
+- **Waiting for Dinis:** his yes to the film v4, the look of the four short films (#372), carousel 190, the form of #281 and the way for files (#299 step 3), two questions of #299 (places on a page, public vaults), whether cl-2 may open pull requests to Send's own repositories, a plan for "we run it for you, with your name on it" (#338, kind 11), and a person who sends one picture through the real chats (#338, kind 9).
+
 **24 Dec 2026, 15:09 UTC wake (written 15:27): 397 and 398 are in. QA of #399 (pass, with one repair before it goes live) and kinds 8 and 9 of #338 handed in. Worked on now: none.**
 - Cost from 13:09 to 15:09 UTC, posted on #399: about $5.75. **The session showed $224.53 at 15:09.**
 - **#399, movies, zips and galleries, QA of `send-45-join` (5168d48), the branch that goes live next:** https://github.com/SovereignWebsite/Issues__Send/pull/402. The Back of a phone left the page from inside a zip, and a link that opens once was then lost. Repaired, with two smaller things and a test.

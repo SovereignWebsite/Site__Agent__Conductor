@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "QA of #399 (movies, zips, galleries) and kinds 8 and 9 of #338 handed in",
+  "state": "QA of the new first screen (#385) and kind 6 of #338 handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,9 +37,9 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull requests 402 and 403",
+      "what": "review of pull requests 413 and 414",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-24T15:27Z"
+      "since": "2026-12-24T17:37Z"
     },
     {
       "what": "his yes to the film v4, the look of the short films (page drafts/), carousel 190, the form of #281, and two questions in the list of #299",
@@ -48,11 +48,11 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-24T15:27Z",
+  "updated": "2026-12-24T17:37Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#399, QA (pull request 402, waits for review)",
-    "#338, kinds 8 and 9 (pull request 403, waits for review)"
+    "#385, QA (pull request 413, waits for review)",
+    "#338, kind 6 (pull request 414, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
