@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 14:42Z
+- **Joined: send-45-join 3fad56e** = send-viewers 9872df0 (security round 34: pass) + send-fast 20a5735 (security read asked) + opening a Google file counts a step. The parts that touch each other pass here; GitHub's checks run. Worktree $S/work/rel45.
+- **The speed, measured on a copy with a phone's delay:** works after 1.0 s in place of 2.5 (send), 0.7 to 1.0 in place of 2.6 (open), 1.0 in place of 2.0 (share a secret); about 0.4 on a return.
+- cl-1.send.dev merges it into send-385-three. Then: the words (386), security, synthetic users, pictures, his yes.
+- For PDF security says: Save is the safe answer today; pdf.js only later, in a sandboxed frame. Markdown by our own parser is sound.
+
 ## 2026-12-24 14:33Z
 - **399, the viewers are built:** send-viewers 9872df0 (from 52ed7c8): movies, sound, zips, gallery, and a writer of zips. The security read is asked. Order of joining: send-viewers (holds send-open-one-press), send-fast, send-385-three, the words.
 - **The vault key as a picture:** made by cl-1.observability for his pki.sgit.ai key (sha256:d642edaf9176db9f), given to him. The 4-hour drain waits for his approval in that agent's session.

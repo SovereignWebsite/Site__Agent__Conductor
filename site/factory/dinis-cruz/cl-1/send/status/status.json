@@ -6,19 +6,19 @@
    "issue": 399,
    "who": "a helper of cl-1.send.conductor",
    "what": "See movies, sound, zips and folders on the page, with a gallery",
-   "state": "built, being read by security. Sending a folder comes after 385"
+   "state": "built, passed by security, joined. Sending a folder comes after 385"
   },
   {
    "issue": 395,
    "who": "a helper of cl-1.send.conductor, and cl-1.send.dev",
    "what": "Fast: a button that is there also works",
-   "state": "cause found, being repaired"
+   "state": "built and joined for /open/ and the shared parts, being read by security"
   },
   {
    "issue": 393,
    "who": "a helper of cl-1.send.conductor, with the look by cl-2.send.conductor",
    "what": "Open a link: one press, and the file is there to see",
-   "state": "built, being read by security"
+   "state": "built, passed by security, joined"
   },
   {
    "issue": 385,
