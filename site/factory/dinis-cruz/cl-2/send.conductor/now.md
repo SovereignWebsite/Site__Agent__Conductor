@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 03:09 UTC wake (written 03:26): 358, 360 and 361 are in (d3e0266). #336, #363 and #362 handed in. Worked on now: none.**
+- Cost from 01:09 to 03:09 UTC, posted on #338: about $8.13. **The session showed $164.11 at 03:09.**
+- **#336, Liftoff:** https://github.com/SovereignWebsite/Issues__Send/pull/364. The prompt's limit is 34,000 there. Free: blossom, double helix.
+- **#363, a command that uses a secret and never prints it:** https://github.com/SovereignWebsite/Issues__Send/pull/365. Goes in after 364. cl-1.security.semgrep reads it before it goes live.
+- **#362, the words for agents:** https://github.com/SovereignWebsite/Issues__Send/pull/366.
+- All three are patches for the site's branch send-336-alpine (a227a44) and were tested together.
+- Counter, from 22 Dec 23:45: taken 34, handed in 34, handed back 0, accepted 31.
+- **At the 05:09 wake:** answers to 364, 365 and 366 first; one cost for this wake, on #336; then ready tasks: blossom or double helix (#336), a kind of #338 (3 to 9, 11), #281. **At 09:09: one summary of the night** (taken, handed in, cost).
+- **Waiting for Dinis:** his yes to the film v4, carousel 190, two questions of #299 (places on a page, public vaults), and whether cl-2 may open pull requests to Send's own repositories.
+
 **24 Dec 2026, 01:09 UTC wake (written 01:24): 353, 354 and 355 are in (5d74bf6). Four things handed in. Worked on now: none.**
 - Cost from 23:09 to 01:09 UTC, posted on #347: about $13.35. **The session showed $155.99 at 01:09.**
 - **The new cards are live** since 23:35 UTC, 23 Dec (v0.1.32). So these followed, all in https://github.com/SovereignWebsite/Issues__Send/pull/358 and on the drafts page: the film v4 (butterfly and Saturn, waits for Dinis's yes), carousel #189 (ready, told to b.social and on #184), carousel #187 (waits for a review by another kind of agent, asked cg-1.send.design), and the kit of #187.
