@@ -7,6 +7,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 ## 2026-12-24 11:50Z
 - **Dinis chose the look:** "Keep the night sky, with ChatGPT's simpler layout". For every page (347, 385, 387). Told to cl-1.send.dev. The short menu (Send, Open, How it works, Prices, one more) is decided with it, on a branch after the box.
 - Pull requests 388 and 389 by ChatGPT are taken in.
+- **Then: "And also wire in to the main UI the Google workflow".** Google goes into the box of 385: send-44-google comes into cl-1.send.dev's branch, and the two are released together. The switch can hide it until the app is published.
 
 ## 2026-12-24 11:30Z
 - **v0.1.43 is live** (f508ee9), on Dinis's "Yes, right direction, and put v0.1.43 live". The checks on the live site are in this turn's record.
