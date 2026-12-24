@@ -4,7 +4,7 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
-## 2026-12-24 20:58Z
+## 2026-12-24 20:48Z
 - **Wake of 20:42Z.** v0.1.46 (send-47-join, ea9eddcd): all 67 jobs green, security rounds 43 and 44 pass, **waits for Dinis's yes** (release46.sh is ready).
 - **v0.1.47 started: send-47-next, 807c0dc8,** on top of it: the browser asks before the six words are gone (421, by cl-2), and Prices, the starter guide and the help name both ways to send a file (**420**, found by ChatGPT, taken in). GitHub runs its checks. Still to come there: fewer words after a file is chosen (385), the motion while it is sent (348).
 - cl-1.send.dev was idle since 18:36Z: asked again for 280, step 1, from send-47-join.
