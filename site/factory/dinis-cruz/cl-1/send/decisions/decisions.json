@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24 00:47 UTC",
+ "checked_at": "2026-12-24 02:47 UTC",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -107,6 +107,21 @@
     179,
     83,
     17
+   ]
+  },
+  {
+   "agent": "cl-2.send.conductor",
+   "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
+   "title": "The first film, with the new cards",
+   "context": [
+    "46 seconds: why a password in a chat is a bad idea. Since 24 December it shows the new pictures, where the drawing is the message.",
+    "Nobody has listened to this cut yet. Please watch it with the sound on: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/"
+   ],
+   "why": "Nothing is posted without your yes.",
+   "unlocks": "b.social can post it.",
+   "say": "Yes, post the fourth cut of the film.",
+   "issues": [
+    191
    ]
   }
  ],

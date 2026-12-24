@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 02:47Z
+- **v0.1.34 is ready since 01:01Z:** send-206-live d8f45ea, all checks green, security read passed. It waits only for Dinis's yes to three changed privacy sentences. No word from him since 23:35Z.
+- **Wake of 02:42Z.** Six pull requests taken in and closed (d3e0266): 356, 357, 359 by ChatGPT, 358, 360, 361 by account B. New tasks 362 and 363, from the comparison.
+- **Next version, v0.1.35:** send-336-alpine, a227a44, on v0.1.34: Alpine, the faster reader, both groups on the first screen of a phone, a repair of the tools. The gate passes, GitHub's checks run. cl-1.send.dev is asked to add the two designs of account B, the version number and its entry.
+- The comparison has kind 10, secrets between AI agents: in the vault and on compare/.
+- Documentation round (291) skipped again: six pull requests. It comes first at the next wake.
+
 ## 2026-12-24 00:47Z
 - **Wake of 00:42Z.** Five pull requests taken in and closed (5d74bf6): 350 and 351 by ChatGPT, 353 to 355 by account B. New issue 352, by ChatGPT, has its folder and is ready for anybody.
 - **v0.1.34 is send-206-live d8f45ea now.** The security read passed (round 24 and after). GitHub's checks run. It waits for Dinis's yes to three changed privacy sentences.
