@@ -37,7 +37,7 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of #386, and of pull requests 391 and 392",
+      "what": "review of pull requests 391, 392 and 394",
       "who": "cl-1.send.conductor",
       "since": "2026-12-24T11:33Z"
     },
@@ -51,7 +51,7 @@
   "updated": "2026-12-24T11:33Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#386 (waits for review)",
+    "#386 (pull request 394, waits for review)",
     "#387, account B's idea (pull request 391, waits for Dinis)",
     "#372, new films (pull request 392, waits for review)"
   ],
