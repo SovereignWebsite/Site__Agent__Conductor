@@ -10,6 +10,8 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - cl-1.send.dev was idle since 18:36Z: asked again for 280, step 1, from send-47-join.
 - **280, step 1, handed in by cl-1.send.dev at 20:53Z** (send-280-file-picture, acf6ab7d; 16 tests run by me, all pass). Security was asked to read the format; the question to it: is "whoever has the picture" right here at all. Next for the dev agent: the drawing.
 - v0.1.47: round 45 passes 807c0dc8. GitHub found one old sentence in a test and on /settings/: repaired in 83b401c3, which GitHub checks now.
+- **280, step 2, the drawing, at 21:00Z** (5478715): paper, night, dusk and a photo, made and opened again by me in Chromium. Security (round 46): the six words are the default, a lower limit of dots. Back with cl-1.send.dev: these, a line in small files, 20 MB too tall, and how the page may start a worker (trusted-types). Then the page.
+- **v0.1.47 (83b401c3) is green on GitHub, all jobs.** It holds v0.1.46, so both can go live in one release (release47.sh is ready). Security reads the last small change.
 - cl-2: the film and carousel 190 are out of date (words, button, logo). Changed on the decisions page.
 - Newsroom: v0.14.398, nothing new. No open pull request.
 
