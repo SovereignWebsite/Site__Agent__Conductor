@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:57Z
+- **Dinis, just before 2026-12-24 16:57Z: "Release it with full mode".** Taken as: everything on, Google sign-in for everybody included, also when the app is not published in Google's console yet. My fallback (Google off) is dropped. The conditions for "ready" stay.
+
 ## 2026-12-24 16:56Z
 - **Dinis's yes to the next release,** in my session, just before 2026-12-24 16:56Z: "And please release the next version when ready". And before it: "show me the pictures when the live drawing is ready". It covers this one release: send-46-join with 385, 393, 395, 399, Google for everybody, 408 part 1 (on for everybody), 406, and the words of 386.
 - **Ready means:** 406 joined; the words of 386; all checks green on GitHub; the last difference read by cl-1.security.semgrep; synthetic users walked the four journeys; the threat model (72) up to date; pictures sent to him. A fault that is found stops it, and he is told.
