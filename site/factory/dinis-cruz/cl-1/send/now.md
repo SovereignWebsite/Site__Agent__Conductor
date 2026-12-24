@@ -8,6 +8,8 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - **Wake of 20:42Z.** v0.1.46 (send-47-join, ea9eddcd): all 67 jobs green, security rounds 43 and 44 pass, **waits for Dinis's yes** (release46.sh is ready).
 - **v0.1.47 started: send-47-next, 807c0dc8,** on top of it: the browser asks before the six words are gone (421, by cl-2), and Prices, the starter guide and the help name both ways to send a file (**420**, found by ChatGPT, taken in). GitHub runs its checks. Still to come there: fewer words after a file is chosen (385), the motion while it is sent (348).
 - cl-1.send.dev was idle since 18:36Z: asked again for 280, step 1, from send-47-join.
+- **280, step 1, handed in by cl-1.send.dev at 20:53Z** (send-280-file-picture, acf6ab7d; 16 tests run by me, all pass). Security was asked to read the format; the question to it: is "whoever has the picture" right here at all. Next for the dev agent: the drawing.
+- v0.1.47: round 45 passes 807c0dc8. GitHub found one old sentence in a test and on /settings/: repaired in 83b401c3, which GitHub checks now.
 - cl-2: the film and carousel 190 are out of date (words, button, logo). Changed on the decisions page.
 - Newsroom: v0.14.398, nothing new. No open pull request.
 
