@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 17:06Z
+- **406 is built:** send-live-picture e59c6bbf (helper ade50f1b), on 5168d481. Live picture, drag, drop, paste, the secret at once. Pictures sent to Dinis. Not tried: Safari, Firefox, a drop on a real desktop or in a chat.
+- The helper joins it with send-46-join 6f3bde7e in the worktree rel406 (branch send-46-live), brings it into the box of the home page, and runs the missing tests. Then: security, the words of 386, the version entry, all checks, synthetic users, live.
+- Security reads e59c6bbf now. The threat model of 72 is up to date.
+
 ## 2026-12-24 16:57Z
 - **Dinis, just before 2026-12-24 16:57Z: "Release it with full mode".** Taken as: everything on, Google sign-in for everybody included, also when the app is not published in Google's console yet. My fallback (Google off) is dropped. The conditions for "ready" stay.
 
