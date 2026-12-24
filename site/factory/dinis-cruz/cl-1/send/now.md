@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 23:51Z
+- **410 is polished** (fdd5fe68, 8 tests). Back once more, before security reads it: "both see the same" was not true, each saw the other's text. Asked for one number for the pair. Security was asked if that is sound, and how long it has to be.
+- v0.1.48 (a4f73059) waits only for Dinis's yes.
+
 ## 2026-12-24 23:37Z
 - **A fault on the live site since v0.1.45, found by cl-1.send.dev:** "Save the picture" for a password on the home page saves nothing (a missing import). Repaired in **a4f73059, which is v0.1.48 now**; checks run (51687330037), security was asked. A check for missing imports is in the gate. No other name is undefined in the site's code (looked with a linter).
 - **410: the page works** (b3da2d02): three messages, two drags. Back for a polish, then security.
