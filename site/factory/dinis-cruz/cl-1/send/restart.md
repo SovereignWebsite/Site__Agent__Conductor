@@ -23,7 +23,7 @@ site/keys/cl-1.send.conductor.json, published 603d367, signing sha256:2923460218
 ## Hand-over state
 Gen 1, 23 Dec 2026 19:20Z. The newest state is always the top of now.md; this is what does not change every hour.
 - Work is in SovereignWebsite/Issues__Send (dev). Only keys in rules/roles.json may change issues/: the work of others comes in as my signed commit that names the maker, then their pull request is commented and closed.
-- Live site: SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai, v0.1.43, f508ee9, 24 Dec). Code: SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai, release v0.1.3). Each release needs Dinis's yes in this session, and goes as one signed commit on dev.
+- Live site: SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai, v0.1.45, 43e7435, 24 Dec). Code: SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai, release v0.1.3). Each release needs Dinis's yes in this session, and goes as one signed commit on dev.
 - Next release: send-45-join (77714273: 393, 399, 395, Google) + cl-1.send.dev's send-385-three (the first screen) + the words of 386 (issues/send-386/work/cl-2). Needs: checks, the security read, synthetic users on the four journeys, pictures, his yes. Google for everybody also needs the list on issue 72.
 - Licence: licence/licence.json. Read its conditions after a compaction.
 - Overview for Dinis: status/ (status.json, build.py) and agents/ (agents.json, build.py). What waits for him: decisions/decisions.json.
