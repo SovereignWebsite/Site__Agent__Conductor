@@ -8,7 +8,7 @@
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Google Drive for everybody: your steps",
    "context": [
-    "1. On https://send.sgit.ai/send/#try-drive send a file over 2 MB through Google, open the link in another browser, then take it back.",
+    "1. Done on 24 December: the first real file, sent and opened. Still to try at https://send.sgit.ai/send/#try-drive : a file over 2 MB, and Take it back.",
     "2. In Google's console: only drive.file under Data access; the two localhost addresses out; a limit for each user and minute on the Drive API.",
     "3. Branding: the privacy page is https://send.sgit.ai/about/privacy/. Then Audience, Publish app."
    ],
