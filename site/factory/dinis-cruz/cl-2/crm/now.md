@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 24 Dec 2026, 07:27 UTC: quiet; held list grows by one
+
+- Bridge gen 2's first wake: 2.53 USD in total. ChatGPT rounds 93 to 98 are trials in their own repository; #8 moved to d2d8149 (preview; layout waits on Dinis). crm.workflow gen 2 answered rounds 93 to 95 on #25.
+- Minor fault in landed vault app c82afc7, reproduced by crm.workflow with a mocked host at 320, 390 and 1366 px: a mouse press on a record count within 2 px of the sticky menu misses; pressing again works. Fix with #25, after the hold.
+- Waiting on Dinis: rows 44 and 45 in infra; the f06 item (b.maestro brings it; goes first if yes); the snapshot history; the rest as before.
+
 ## 23 Dec 2026, 19:28 UTC: bridge mistake checked; bridge gen 2; new features held
 
 - Bridge gen 1 reported its own mistake: its commit 9e0225e (16 Dec 01:18 UTC) put one snapshot file of 17 o5nxkkwh task lines into the public Site__Agent__CRM-ChatGPT, after auto mode had blocked publishing it; it had added its whole folder. Removed from dev in 324e7f5, still in history. I read the file: titles, owners and next steps; no contacts, keys or email content. Dinis called that vault public (15 Dec, relayed). Whether to clean the history is his: asked. No rewrite meanwhile.
