@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 00:32Z
+- **v0.1.34, the counting (206), is on send-206-live, 3bfbe20:** cl-1.send.dev's bce6e4c put on the repaired v0.1.33 (879f953). GitHub's checks run; the security read is asked.
+- Corrected in review: pages without the counter said they "can send nothing" (Keys and Settings talk to servers); /secret/done/ said it counts one thing, and it also sends the notes of a page.
+- **Two sentences of /about/privacy/ differ from the text Dinis approved,** because the old ones were no longer true. The release waits for his yes to them, and for nothing else of his.
+- Visitor id: his words of 22 Dec were about the health sites, not Send. Not in this release; 201 stays open.
+
 ## 2026-12-23 23:45Z
 - **Compacted** at about 23:40Z; 102,689 tokens in use at 23:43Z. cost_usd 567.73 (get_session, whole session).
 - **v0.1.33 is green** (send-demo-tidy, 879f953): "Remove everything" repaired; the security read passed up to it. It is the base of v0.1.34, and goes live with it tonight.
