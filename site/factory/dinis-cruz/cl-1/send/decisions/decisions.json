@@ -6,19 +6,35 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.47 live: the logo, the new way to send a file, and two repairs",
+   "title": "Put v0.1.48 live: the logo, the new way to send a file, and files inside pictures",
    "context": [
-    "The new logo on every page.",
-    "A file is seen before, during and after sending, with a bar and Cancel. At the end you get a picture that opens it, or a link and a picture for two chats.",
-    "With it: the browser asks before your six words are gone, and the guides say that Google Drive needs no access key.",
-    "All checks on GitHub are green, and security has nothing open. Only your yes is missing."
+    "One release with v0.1.46, v0.1.47 and v0.1.48.",
+    "The new logo. A file is seen, watched and given as a picture. A file of up to 20 MB goes inside a picture, with no account and no server.",
+    "All 69 jobs on GitHub are green, and security has nothing open. Only your yes is missing."
    ],
    "why": "Each release needs your yes.",
-   "unlocks": "Issues 348 and 418, and then files inside pictures (280).",
-   "say": "Yes, release v0.1.47.",
+   "unlocks": "Issues 348, 418, 280, 420, and the look of the live site by account B.",
+   "say": "Yes, release v0.1.48.",
    "issues": [
     348,
-    418
+    418,
+    280,
+    420
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Send a file picture through your real chats",
+   "context": [
+    "After the release: choose a small file, \"In a picture\", \"Save the picture\". Send it to yourself in WhatsApp, Signal, Teams, Slack and e-mail, as a file or document and not as a photo.",
+    "Then drop on send.sgit.ai what arrives. Which of them open it?"
+   ],
+   "why": "No agent has accounts there, and the page should say which chats keep the picture whole.",
+   "unlocks": "If the picture can be the first choice in place of Google Drive (issue 280).",
+   "say": "It works in these chats, and not in these.",
+   "issues": [
+    280
    ]
   },
   {

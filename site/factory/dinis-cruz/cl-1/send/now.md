@@ -9,6 +9,8 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - About 25 words after a file is chosen, 85 before (385). /send/ has 3 KB of room again, no budget raised.
 - **v0.1.47 (83b401c3) is green and passed, and still waits for Dinis's yes.** When v0.1.48 passes too, one release can hold all three.
 - **Security round 48 passes v0.1.48,** with one Low (a picture for anyone says so before it is made) and one wrong sentence, both repaired in 7e8839bb. GitHub had one failure on 193c608b, a test of the menu that did not wait: repaired. Checks run again (51678209012).
+- **v0.1.48 (7e8839bb) is green, all 69 jobs, and passes security (round 49). It holds v0.1.46 and v0.1.47. One release, release48.sh, waits for Dinis's yes.**
+- **410: format and module of the key card are made** (fde2e4dd, 15 tests, round 50). Two states on every page: "the keys belong together" and "compared". cl-1.send.dev changes the format and plans the page.
 - For Dinis: which way is chosen at first, Google Drive (as now) or the picture; and somebody with accounts tries a file picture in real chats.
 - cl-1.send.dev builds the format and the module of the key card (410), on my yes to its plan: the same signing as sgit, ECDSA P-256.
 
