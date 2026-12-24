@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 14:33Z
+- **399, the viewers are built:** send-viewers 9872df0 (from 52ed7c8): movies, sound, zips, gallery, and a writer of zips. The security read is asked. Order of joining: send-viewers (holds send-open-one-press), send-fast, send-385-three, the words.
+- **The vault key as a picture:** made by cl-1.observability for his pki.sgit.ai key (sha256:d642edaf9176db9f), given to him. The 4-hour drain waits for his approval in that agent's session.
+
 ## 2026-12-24 13:59Z
 - **Dinis, about 13:56Z:** the vault of the counting should be emptied every 4 hours (told cl-1.observability, which holds the keys); and a test: the vault key as a picture, signed, encrypted to his key. cl-1.observability makes it, never me. It waits for his public key, from https://send.sgit.ai/keys/ .
 - **Dinis, about 13:58Z:** viewers for files, zips, images, movies, and sending folders, as the original has. 399: a helper builds the viewers on send-viewers (from 52ed7c8). Sending a folder: cl-1.send.dev, after 385.
