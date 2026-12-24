@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 11:10Z
+- **Dinis, about 10:56Z: usability is what we compete on.** He misses "start here, drop file here" of the original page; "encrypted" or "secure", not "locked"; the design on the whole site. Three tasks: 385 (cl-1.send.dev), 386 (cl-2.send.conductor), 387 (every account). All start from send-43.
+- I looked at the original page behind its access box with the token of this environment (his yes of 10:32Z).
+
 ## 2026-12-24 11:00Z
 - **Wake of 10:42Z:** pull requests 382 and 383 by account B taken in (66b8ccc): comparisons 3, 4 and 11 (338). Six of eleven kinds are done, in the vault and on compare/. The vault was pushed with the key in this environment, on Dinis's yes of 10:32Z.
 - **v0.1.43:** the security read passed at df19268; after it one sentence of the Security page now names every change that was read (send-43, 75cd970, GitHub's checks run). v0.1.44 is send-44-google 33ff124.

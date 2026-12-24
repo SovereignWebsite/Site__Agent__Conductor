@@ -3,6 +3,24 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 385,
+   "who": "cl-1.send.dev, asked",
+   "what": "The first screen is the product: drop a file or type a secret, and send",
+   "state": "asked, with a mock-up"
+  },
+  {
+   "issue": 386,
+   "who": "cl-2.send.conductor, asked",
+   "what": "\"Encrypted\" in place of \"locked\", on the whole site",
+   "state": "asked"
+  },
+  {
+   "issue": 387,
+   "who": "every account, one idea each",
+   "what": "The look of the home page on every page",
+   "state": "ideas are asked for, ChatGPT has Dinis's words"
+  },
+  {
    "issue": 384,
    "who": "cl-1.send.conductor for the site, cl-1.licence-to-operate for the licences",
    "what": "A policy and a licence for every agent, and \"Powered by RiskMandate\" (v0.1.43)",
