@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:38Z
+- **send-46-join 464d3e3e: all 58 checks pass on GitHub.** On top of it 8408bc41: cl-1.send.dev's 3cf3a6c joined (sign in only at the start and for a file, the example says so). Home, size and Google tests pass here; one timed out while the machine was full, and passed three times alone.
+- cl-1.send.dev still has five small things from 16:19Z, on send-46-join.
+
 ## 2026-12-24 16:27Z
 - **Security passed 408 part 1 (round 37) and send-46-join def35c64 (round 38),** nothing to fix before release. Two sentences of the privacy page changed since (ab149350); a stale hand-over note to be deleted at the next page load (cl-1.send.dev).
 - Asked Dinis: the number for everyone, or only for people who say yes (advice, until somebody qualified has looked at consent). No answer yet.
