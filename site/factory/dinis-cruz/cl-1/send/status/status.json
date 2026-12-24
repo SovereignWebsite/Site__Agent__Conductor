@@ -16,9 +16,9 @@
   },
   {
    "issue": 410,
-   "who": "cl-1.send.conductor",
+   "who": "cl-1.send.dev",
    "what": "Two drags, and you can talk: swap keys with somebody, then send them anything",
-   "state": "mapped, with 411 and 412. To be built after the release"
+   "state": "the key card is made and read by security; the page is being built"
   },
   {
    "issue": 416,
@@ -30,7 +30,7 @@
    "issue": 280,
    "who": "cl-1.send.dev",
    "what": "A file of up to 20 MB inside a picture: free, with no server",
-   "state": "built, v0.1.48: checks and the security read run"
+   "state": "built, v0.1.48: green and passed. Waits for Dinis's yes"
   },
   {
    "issue": 408,
