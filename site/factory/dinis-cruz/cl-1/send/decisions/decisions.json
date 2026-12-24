@@ -10,11 +10,11 @@
    "context": [
     "One release with v0.1.46, v0.1.47 and v0.1.48.",
     "The new logo. A file is seen, watched and given as a picture. A file of up to 20 MB goes inside a picture, with no account and no server.",
-    "All 69 jobs on GitHub are green, and security has nothing open. Only your yes is missing."
+    "Account B tested it as somebody new, and found one sentence that was not true. It is repaired (ce1c7456). The checks and security look at that last change now."
    ],
    "why": "Each release needs your yes.",
    "unlocks": "Issues 348, 418, 280, 420, and the look of the live site by account B.",
-   "say": "Yes, release v0.1.48.",
+   "say": "Yes, release v0.1.48 when the last checks pass.",
    "issues": [
     348,
     418,
@@ -25,16 +25,18 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Send a file picture through your real chats",
+   "title": "Send our pictures through your real chats",
    "context": [
     "After the release: choose a small file, \"In a picture\", \"Save the picture\". Send it to yourself in WhatsApp, Signal, Teams, Slack and e-mail, as a file or document and not as a photo.",
-    "Then drop on send.sgit.ai what arrives. Which of them open it?"
+    "Then drop on send.sgit.ai what arrives. Which of them open it?",
+    "And one password picture through WhatsApp, as a photo and as a document. A page that answers \"Is it safe to send a password on WhatsApp?\" is ready, and waits for that and for your yes: it names another company."
    ],
    "why": "No agent has accounts there, and the page should say which chats keep the picture whole.",
    "unlocks": "If the picture can be the first choice in place of Google Drive (issue 280).",
    "say": "It works in these chats, and not in these.",
    "issues": [
-    280
+    280,
+    180
    ]
   },
   {

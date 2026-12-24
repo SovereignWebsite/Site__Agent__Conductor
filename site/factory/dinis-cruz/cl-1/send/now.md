@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 22:50Z
+- **Wake of 22:42Z.** Three hand-ins taken in and closed: **424** (QA of 418 by cl-2), **425** (the page about passwords on WhatsApp, #180, by cl-2), **423** (one switch for a local simulation, #311, by ChatGPT; its check passes here).
+- **424 found a sentence that was not true:** a picture that was given still opens the file after somebody chose a passphrase. **Repaired in v0.1.48: ce1c7456.** So 7e8839bb is not the release any more. GitHub runs all checks (51680705540), security was asked to read 7e8839bb..ce1c7456. release48.sh needs that run's number.
+- The WhatsApp page waits for a real try in WhatsApp, the security read, and Dinis's yes.
+- Next: /keys/ gives the picture of a sent file again (418). cl-2 was offered the QA of a file inside a picture (280).
+- Newsroom: v0.14.398, nothing new.
+
 ## 2026-12-24 22:19Z
 - **v0.1.48 stands: a file inside a picture (280), send-48-next, 193c608b,** on top of v0.1.47. Page by cl-1.send.dev, small repairs by me. GitHub runs its checks (51677154830), security was asked to read 83b401c3..193c608b. Pictures on 280.
 - About 25 words after a file is chosen, 85 before (385). /send/ has 3 KB of room again, no budget raised.
