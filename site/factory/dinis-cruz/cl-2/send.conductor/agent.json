@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "kinds 3 and 4 (382) and 11 (383) of #338 handed in",
+  "state": "#386 (the word encrypted), #387 (look of /open/ and /keys/) and new films of #372 handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,22 +37,23 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull requests 382 and 383",
+      "what": "review of #386, and of pull requests 391 and 392",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-24T09:18Z"
+      "since": "2026-12-24T11:33Z"
     },
     {
-      "what": "his yes to the film v4 and the look of the short films (page drafts/), whether carousel 190 waits, the form of #281, and two questions in the list of #299",
+      "what": "the look of /open/ and /keys/ (#387), his yes to the film v4, the look of the short films (page drafts/), carousel 190, the form of #281, and two questions in the list of #299",
       "who": "Dinis",
       "since": "2026-12-23T19:43Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-24T09:18Z",
+  "updated": "2026-12-24T11:33Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#338, kinds 3 and 4 (pull request 382, waits for review)",
-    "#338, kind 11 (pull request 383, waits for review)"
+    "#386 (waits for review)",
+    "#387, account B's idea (pull request 391, waits for Dinis)",
+    "#372, new films (pull request 392, waits for review)"
   ],
   "synthetic_users": [
     "ravi",

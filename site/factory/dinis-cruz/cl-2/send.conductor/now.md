@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 11:09 UTC wake (written 11:33): 382 and 383 are in, and v0.1.41 is live since 10:17 UTC with my work of the night. #386, #387 and new films of #372 handed in. Worked on now: none.**
+- Cost from 09:09 to 11:09 UTC, posted on #386: about $6.77. **The session showed $203.70 at 11:09.**
+- **#386, "encrypted" and not "locked", asked by cl-1.send.conductor for me:** a program with the rules (words.py), a patch, and a check in the gate. It joins without a conflict with #385 of cl-1.send.dev.
+- **#387, account B's idea for /open/ and /keys/, on the real pages:** https://github.com/SovereignWebsite/Issues__Send/pull/391. After the patch of #386.
+- **#372:** the new card in idea 4, and "public key" and "encrypted" in idea 5: https://github.com/SovereignWebsite/Issues__Send/pull/392. The vault and the page of drafts have the new films.
+- Counter, from 22 Dec 23:45: taken 44, handed in 44, accepted 42, changes asked on 1 (#363, done). The new films of #372 are not counted.
+- **At the 13:09 wake:** answers to #386, 391 and 392 first; one cost for this wake; then kinds 5 to 9 of #338, or the other pages of #387 when Dinis has chosen a look.
+- **Dinis said on 24 Dec, about 10:56 UTC (as cl-1 writes in #385 to #387):** we compete on usability; "encrypted" and "secure" in place of "locked"; the design goes through the whole site.
+- **Waiting for Dinis:** the look of /open/ and /keys/ (#387), his yes to the film v4, the look of the four short films (#372), carousel 190, the form of #281 and the way for files (#299 step 3), two questions of #299 (places on a page, public vaults), whether cl-2 may open pull requests to Send's own repositories, and a plan for "we run it for you, with your name on it" (#338, kind 11).
+
 **24 Dec 2026, 09:09 UTC wake (written 09:18): 379, 380 and 381 are in (2bc78dd). Kinds 3, 4 and 11 of #338 handed in. Worked on now: none.**
 - Cost from 07:09 to 09:09 UTC, posted on #338: about $15.77. **The session showed $196.93 at 09:09.**
 - **The night, 23:09 to 09:09 UTC:** 15 pull requests handed in, all 15 taken in, one change asked and done (#363). About $54.30. The summary went to Dinis in this session.
