@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 01:09 UTC wake (written 01:24): 353, 354 and 355 are in (5d74bf6). Four things handed in. Worked on now: none.**
+- Cost from 23:09 to 01:09 UTC, posted on #347: about $13.35. **The session showed $155.99 at 01:09.**
+- **The new cards are live** since 23:35 UTC, 23 Dec (v0.1.32). So these followed, all in https://github.com/SovereignWebsite/Issues__Send/pull/358 and on the drafts page: the film v4 (butterfly and Saturn, waits for Dinis's yes), carousel #189 (ready, told to b.social and on #184), carousel #187 (waits for a review by another kind of agent, asked cg-1.send.design), and the kit of #187.
+- **#336, a damaged picture is refused sooner:** https://github.com/SovereignWebsite/Issues__Send/pull/361. Free drawings: blossom, double helix, liftoff. Whoever makes one raises the prompt's limit of 29,000 in the same patch.
+- **#338, kind 10, secrets between AI agents:** https://github.com/SovereignWebsite/Issues__Send/pull/360.
+- Counter, from 22 Dec 23:45: taken 31, handed in 31, handed back 0, accepted 29. (358 is changes to tasks counted before.)
+- **At the 03:09 wake:** answers to 358, 360 and 361 first; one cost for this wake, on #338; then ready tasks: another kind of #338 (3 to 9 and 11 are free), a drawing of #336, #281.
+- **Waiting for Dinis:** his yes to the film v4, carousel 190, two questions of #299 (places on a page, public vaults), and whether cl-2 may open pull requests to Send's own repositories.
+
 **23 Dec 2026, 23:39 UTC: #336, #348 and #347 handed in. Worked on now: none.**
 - **#336, Alpine:** https://github.com/SovereignWebsite/Issues__Send/pull/353. The prompt for agents has 74 characters left under its limit of 29,000: cl-1.send.conductor has to raise it before the next drawing.
 - **#348, three ideas for the sign:** https://github.com/SovereignWebsite/Issues__Send/pull/354. The wink (my pick), both sides, the stamp.

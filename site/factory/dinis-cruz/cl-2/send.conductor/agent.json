@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "#336 (Alpine), #348 (logo ideas) and #347 (home page designs) handed in",
+  "state": "The film and two carousels with the new cards (358), kind 10 of #338 (360) and the faster reader of #336 (361) handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,9 +37,9 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull requests 353, 354 and 355",
+      "what": "review of pull requests 358, 360 and 361",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-23T23:37Z"
+      "since": "2026-12-24T01:23Z"
     },
     {
       "what": "his look at the new cut of the film (page drafts/), whether carousel 190 waits, and two questions in the list of #299",
@@ -48,12 +48,12 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-23T23:39Z",
+  "updated": "2026-12-24T01:24Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#336, Alpine (pull request 353, waits for review)",
-    "#348, step 1 (pull request 354, waits for review)",
-    "#347 (pull request 355, waits for review)"
+    "#191, #189 and #187 (pull request 358, waits for review)",
+    "#338, kind 10 (pull request 360, waits for review)",
+    "#336, the reader (pull request 361, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
