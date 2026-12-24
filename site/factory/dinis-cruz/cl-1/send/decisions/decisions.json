@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-24T10:52Z",
+ "checked_at": "2026-12-24T16:03Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -34,23 +34,6 @@
    "say": "The look of account B for all six, without credits.",
    "issues": [
     372
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Your keys in your Google Drive: encrypted with your words, or as they are",
-   "context": [
-    "You want your private key in the hidden folder of your own Google Drive, so that it is on every device.",
-    "A. Encrypted with your words first: you type them once on each new device, and nobody else can read the key. Our advice.",
-    "B. As it is: you only sign in. But whoever gets into your Google account has your key, and Google could read it."
-   ],
-   "why": "That key opens everything that people encrypt for you.",
-   "unlocks": "The same keys, vaults and contacts on your phone, iPad and computer (issue 74).",
-   "say": "A, encrypted with my words.",
-   "issues": [
-    74,
-    242
    ]
   },
   {
@@ -185,6 +168,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-24 16:03 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "your private key in your Google Drive is protected by the Google sign-in only: \"that is strong enough for now\" (issue 74)."
+  },
   {
    "when": "2026-12-24 15:09 UTC",
    "session": "session_018yvwtP82VgYC5Qc148HBjo",

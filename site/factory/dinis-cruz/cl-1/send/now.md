@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 16:03Z
+- **74 decided by Dinis, about 16:02Z: B, Google sign-in only** ("that is strong enough for now"). Written on 74, 242 and 407. The page has to say that Google could read the key. The format keeps room for words or a passkey. Contacts the same way: my proposal on 242, security looks at it.
+- 407 now waits for 385 and for security's read of the design.
+- The leak scan's strings in cl-8/send/dev/s9 (v0.1.2) were looked at by shape: placeholders in tests and patterns, no real key seen.
+
 ## 2026-12-24 15:54Z
 - **407, sign in on the home page, with your key and contacts there:** Dinis, about 15:52Z. The parts exist (/keys/, /contacts/, Google sign-in on send-385-three); nothing joins them. For cl-1.send.dev after the first screen (385); needs his choice on 74 (A encrypted with his words, advice; B as it is).
 - **406 grew, about 15:50Z:** drag the picture anywhere, see the given picture and its secret at once. The helper has the full list.
