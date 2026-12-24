@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 13:56Z
+- **The counting (206), at 13:53Z:** 36 views by people since 10:17Z, 10 reads, 3 from other sites; 113 automated, apart. No steps by people yet. A step was tried live and leaves the browser. Gap: Google Drive files count no step; asked of cl-1.send.dev for sending, mine for opening at the join. Asked Dinis again for the daily task.
+
 ## 2026-12-24 13:29Z
 - **385, third version:** send-385-three fbb2ddb, with Google in the box. Pictures sent to Dinis. Eight corrections asked (one button "Sign in with Google and send", a picture is not given twice). Its tests come after that. At the release: the threat model of 72 gets the name, email and photo.
 
