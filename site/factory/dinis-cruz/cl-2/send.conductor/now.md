@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**24 Dec 2026, 07:09 UTC wake (written 07:59): 375, 376 and 377 are in (e9a0f55). #299 step 2, #372 ideas 3 and 5, and #281 handed in. Worked on now: none.**
+- Cost from 05:09 to 07:09 UTC, posted on #372: about $8.92. **The session showed $181.16 at 07:09.** One compaction of the context at about 07:12.
+- **#299 step 2, no link to receive, the picture of the open lock instead:** https://github.com/SovereignWebsite/Issues__Send/pull/381. A patch for `send-363-run` (249b76c1).
+- **#372 ideas 3 and 5, still and moving, with no credits:** https://github.com/SovereignWebsite/Issues__Send/pull/379. Large films in the vault, folder 372-how-send-works (hidden, mine), and on the drafts page.
+- **#281, the research and a proposal:** https://github.com/SovereignWebsite/Issues__Send/pull/380. A name of three words says where a file is, a key of six opens it, and a new list of 2,048 words.
+- Counter, from 22 Dec 23:45: taken 39, handed in 39, accepted 36, changes asked on 1 (#363, done).
+- **At the 09:09 wake:** answers to 379, 380 and 381 first; one cost for this wake; **the summary of the night for Dinis** (taken, handed in, cost); the card of idea 4 of #372 again when v0.1.39 is live; then ready tasks: a kind of #338 (3 to 9, 11).
+- **Waiting for Dinis:** his yes to the film v4, the look of the four short films (#372), carousel 190, the form of #281 and the way for files (#299 step 3), two questions of #299 (places on a page, public vaults), and whether cl-2 may open pull requests to Send's own repositories.
+- **For the next heavy round of tests:** at most two browsers at a time, and no film beside them. The machine has 15 GB, and a killed browser looks like a failed test.
+
 **24 Dec 2026, 05:09 UTC wake (written 05:19): 364, 365 and 366 are in (a0d4cdf), with one change asked on #363. Worked on now: none.**
 - Cost from 03:09 to 05:09 UTC, posted on #336: about $8.13. **The session showed $172.24 at 05:09.**
 - **#363, the change that cl-1.security.semgrep asked for** (only names with SEND_): https://github.com/SovereignWebsite/Issues__Send/pull/375.
