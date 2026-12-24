@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 15:44Z
+- **406, what you see is the message:** Dinis copied the drawing that changes while he types; it holds no secret (read by our own reader: nothing). A helper makes the live drawing the real one for /secret/share/ on send-live-picture (from 5168d48); cl-1.send.dev takes the module for the box later, and writes "Example" on it until then.
+- The look of 385 (bc58279) was shown to him. Pictures stand in the issues themselves now (his tip, from ChatGPT on 348).
+
 ## 2026-12-24 15:18Z
 - **74, keys in his own Google Drive (drive.appdata):** Dinis asked for it in cl-1.observability's session, about 15:18Z. Queued for cl-1.send.dev after the first screen; the design is read by security first. One question on his page: encrypted with words (advice), or as they are.
 
