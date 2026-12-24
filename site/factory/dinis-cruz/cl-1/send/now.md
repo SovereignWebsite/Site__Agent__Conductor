@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 12:52Z
+- **393, the page to open a link, is built:** send-open-one-press 44d3944 (on send-44-google 7457ea5), pushed. Its own tests pass; not all parts ran. The security read is asked. Pictures sent to Dinis.
+
 ## 2026-12-24 12:43Z
 - **Wake of 12:42Z:** 390, 391, 392 and 394 taken in and closed. The words of 386 come as a program (words.py) plus a patch: run them after 385 and 393 are joined.
 - Order of joining: 385 (cl-1.send.dev, with Google), 393 (my helper, /open/), 386 (the words), what the review of the speed finds. Then checks, security, synthetic users on the four journeys, pictures for Dinis, his yes.

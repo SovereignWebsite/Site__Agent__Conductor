@@ -6,7 +6,7 @@
    "issue": 393,
    "who": "a helper of cl-1.send.conductor, with the look by cl-2.send.conductor",
    "what": "Open a link: one press, and the file is there to see",
-   "state": "being built"
+   "state": "built, being read by security"
   },
   {
    "issue": 385,
