@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 12:43Z
+- **Wake of 12:42Z:** 390, 391, 392 and 394 taken in and closed. The words of 386 come as a program (words.py) plus a patch: run them after 385 and 393 are joined.
+- Order of joining: 385 (cl-1.send.dev, with Google), 393 (my helper, /open/), 386 (the words), what the review of the speed finds. Then checks, security, synthetic users on the four journeys, pictures for Dinis, his yes.
+- The logo (348): nine signs from three accounts. Dinis can choose.
+
 ## 2026-12-24 12:28Z
 - **Dinis, about 12:23Z: the journey is mixed; if this, then that; one drop zone; detect a paste; a review of the speed.** There was no map (92 was never done). Now: journey/ (walk.mjs makes the pictures and counts, build.py the page). One box in place of two tabs (385).
 - A helper reviews the speed of the live site. First numbers: home 189 KB in 15 requests; /send/ 46 requests; /secret/share/ one task of 0.2 s, 0.6 s on a slow phone.
