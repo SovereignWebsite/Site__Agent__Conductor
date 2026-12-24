@@ -6,7 +6,13 @@
    "issue": 418,
    "who": "a helper of cl-1.send.conductor",
    "what": "Send a file: see it, watch it go, and hand it over as a picture with its key",
-   "state": "built, in v0.1.46: checks and the security read run. Then Dinis says yes"
+   "state": "v0.1.46: checks and security pass. Waits for Dinis's yes"
+  },
+  {
+   "issue": 420,
+   "who": "cl-1.send.conductor",
+   "what": "The guides name both ways to send a file",
+   "state": "built for v0.1.47, with the question before the six words are gone (399)"
   },
   {
    "issue": 410,
@@ -24,7 +30,7 @@
    "issue": 280,
    "who": "cl-1.send.dev",
    "what": "A file of up to 20 MB inside a picture: free, with no server",
-   "state": "asked: the part that makes and reads it, first"
+   "state": "step 1, the part that makes and reads it"
   },
   {
    "issue": 408,
@@ -60,7 +66,7 @@
    "issue": 348,
    "who": "a helper of cl-1.send.conductor",
    "what": "A better logo: three ideas",
-   "state": "built, in v0.1.46: checks and the security read run. Then Dinis says yes"
+   "state": "v0.1.46: checks and security pass. Waits for Dinis's yes"
   },
   {
    "issue": 279,

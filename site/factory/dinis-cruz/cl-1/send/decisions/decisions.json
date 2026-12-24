@@ -10,11 +10,11 @@
    "context": [
     "The new logo on every page.",
     "A file is seen before, during and after sending, with a bar and Cancel. At the end you get a picture that opens it, or a link and a picture for two chats.",
-    "Not finished yet: the checks on GitHub and the security read. It goes live only after both pass."
+    "All 67 checks on GitHub are green, and security has nothing open (rounds 42 to 44). Only your yes is missing."
    ],
    "why": "Each release needs your yes.",
    "unlocks": "Issues 348 and 418, and then files inside pictures (280).",
-   "say": "Yes, release v0.1.46 when the checks and the security read pass.",
+   "say": "Yes, release v0.1.46.",
    "issues": [
     348,
     418
@@ -175,14 +175,14 @@
   {
    "agent": "cl-2.send.conductor",
    "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
-   "title": "The first film, with the new cards",
+   "title": "The first film: wait for the new logo?",
    "context": [
-    "46 seconds: why a password in a chat is a bad idea. Since 24 December it shows the new pictures, where the drawing is the message.",
-    "Nobody has listened to this cut yet. Please watch it with the sound on: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/"
+    "Do not post the fourth cut. It says \"locked\", and shows a button that is gone and the old logo.",
+    "cl-2.send.conductor makes a new one, and asks if it shall wait until the new logo is live."
    ],
    "why": "Nothing is posted without your yes.",
    "unlocks": "b.social can post it.",
-   "say": "Yes, post the fourth cut of the film.",
+   "say": "Yes, make the film with the new logo.",
    "issues": [
     191
    ]

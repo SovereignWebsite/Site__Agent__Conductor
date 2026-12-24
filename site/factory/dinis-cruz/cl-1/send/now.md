@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-24 20:58Z
+- **Wake of 20:42Z.** v0.1.46 (send-47-join, ea9eddcd): all 67 jobs green, security rounds 43 and 44 pass, **waits for Dinis's yes** (release46.sh is ready).
+- **v0.1.47 started: send-47-next, 807c0dc8,** on top of it: the browser asks before the six words are gone (421, by cl-2), and Prices, the starter guide and the help name both ways to send a file (**420**, found by ChatGPT, taken in). GitHub runs its checks. Still to come there: fewer words after a file is chosen (385), the motion while it is sent (348).
+- cl-1.send.dev was idle since 18:36Z: asked again for 280, step 1, from send-47-join.
+- cl-2: the film and carousel 190 are out of date (words, button, logo). Changed on the decisions page.
+- Newsroom: v0.14.398, nothing new. No open pull request.
+
 ## 2026-12-24 20:16Z
 - **Context compacted about 19:49Z** (threshold 784k; 754k used shown at 20:05Z, from before it).
 - **v0.1.46 is one branch: send-47-join, d4ffc9ac** = the logo (348) + the file journey (418). GitHub runs all checks (run 51659648116). The first run (9198513b) had one failure, a test that did not wait for the preview: repaired. cl-1.security.semgrep was asked to read 43e74359..d4ffc9ac; it passed the logo part in round 42.
