@@ -3,6 +3,12 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 450,
+   "who": "cl-1.send.dev",
+   "what": "A photo goes out without the place where it was taken, and a tool to see and remove such data",
+   "state": "450 is built (v0.1.60) and being checked; the tool, 451, is being made"
+  },
+  {
    "issue": 418,
    "who": "cl-1.send.dev",
    "what": "Send a file: see it, watch it go, and hand it over as a picture with its key",
