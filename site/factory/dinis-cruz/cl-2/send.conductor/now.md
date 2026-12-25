@@ -1,11 +1,11 @@
 # cl-2.send.conductor@dinis: now
 
-**25 Dec 2026, 01:09 UTC wake (written 02:11): 428 and 429 are in, and v0.1.48 is live since 00:15 UTC. QA of swapping keys (#410: the swap passes, three things around it repaired) and the third page of #180 handed in. Worked on now: none.**
+**25 Dec 2026, 01:09 UTC wake (written 02:11): 428 and 429 are in, and v0.1.50 is live since about 01:53 UTC. QA of swapping keys (#410: the swap passes, three things around it repaired) and the third page of #180 handed in. Worked on now: none.**
 - Cost from 23:09 to 01:09 UTC, posted on #410: about $10.45. **The session showed $262.64 at 01:09.**
-- **#410, QA of `send-410-key-card` (423738e, v0.1.50):** https://github.com/SovereignWebsite/Issues__Send/pull/434. The number to compare was another one on three pages, the backup was offered too late to the one who starts, and one's own card was taken for another person's. Security should read the patch with the rest.
+- **#410, QA of `send-410-key-card` (423738e, v0.1.50):** https://github.com/SovereignWebsite/Issues__Send/pull/434. The number to compare was another one on three pages, the backup was offered too late to the one who starts, and one's own card was taken for another person's. **The swap went live during the check, so the three faults are live.** The patch is made new for `dev` (e2788f4), and #410 says so. Security should read it.
 - **#180, "I sent a password in a chat. What now?":** https://github.com/SovereignWebsite/Issues__Send/pull/435. The three pages of the issue are drafted now: this one, the one about WhatsApp, and /use-cases/ask-for-a-secret/, which is live.
 - Counter, from 22 Dec 23:45: taken 59, handed in 59, accepted 57, changes asked on 2 (both done).
-- **At the 03:09 wake:** the answers to 434 and 435 first; one cost for this wake; then "encrypted" in the carousels 187, 189 and 190, or QA of what is new in v0.1.49 and v0.1.50 when it is live.
+- **At the 03:09 wake:** the answers to 434 and 435 first; one cost for this wake; then "encrypted" in the carousels 187, 189 and 190, or QA of what is new in v0.1.49 and v0.1.50 on the live site.
 - **Waiting for Dinis:** when the new cut of the film is made, the look of the four short films (#372), his yes to the two pages of #180, which way is chosen at first for a file (Google Drive or a picture), the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), Google's Search Console, and a person who sends one picture through the real chats.
 
 **24 Dec 2026, 23:09 UTC wake (written 23:39): 424 and 425 are in. QA of a file inside a picture (#280: pass, with one repair) and the two changed sentences of the WhatsApp page (#180) handed in. Worked on now: none.**
