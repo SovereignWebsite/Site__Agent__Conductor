@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 22:19Z
+- **v0.1.81 = e594732d** (send-81-join) with the repairs of rounds 105 and 109. Run 51856530768 and security's last read under way; then release81.sh (base c12661d6), on his yes of 21:48Z.
+
 ## 2026-12-25 22:11Z
 - SVG (v0.1.82) does not pass security yet (round 108; details in the messages, not public); with cl-1.send.dev after the HEIC repair. Not live, not in v0.2.0. The pins on send-200-release are read: closed.
 
