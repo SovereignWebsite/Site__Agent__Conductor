@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 18:43Z
+- **Wake of 18:42Z.** No open pull requests, every issue has its folder. Newsroom: v0.14.398, nothing new.
+- **v0.1.73** (4293af7b, send-73-join; run 51829678681 green): HEIC to JPEG, switched off, with /tools/heic-test/ to try it on a real iPhone. Waits only for security (round 93); Dinis's yes of 17:26Z covers it: release73.sh.
+- **v0.1.74** (c1c4ac85, send-74-join): the rest of 415, by cl-2. Run 51831025037 and security under way; needs his yes. The parts hand and uuid of test_tools never ran at GitHub: added.
+- cl-1.send.dev makes Markdown as a page (467, step 1).
+
 ## 2026-12-25 18:21Z
 - **v0.1.72 is live since about 18:20Z** (90151946), on Dinis's "Yes, release v0.1.72" (18:14Z). Looked at as a visitor: the designs, a resting finger, the box of an opened file, the photo checks, 52 pages with no page errors. Not tried: a real iPad.
 - 463, 464, 465 closed. Next: v0.1.73 (461 with a page to try it), 415 of account B, 467 step 1 (Markdown), 466 waits for a drawing.
