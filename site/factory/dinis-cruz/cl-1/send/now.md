@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 22:11Z
+- SVG (v0.1.82) does not pass security yet (round 108; details in the messages, not public); with cl-1.send.dev after the HEIC repair. Not live, not in v0.2.0. The pins on send-200-release are read: closed.
+
 ## 2026-12-25 22:06Z
 - **v0.1.80 is live since about 22:03Z** (c12661d6), checked as a visitor: Markdown, gallery, CSV, tree, Make a password on to Google Drive up to the sign-in, 52 pages with no page errors. Chromium only. 415, 470 and 471 closed.
 
