@@ -1,21 +1,22 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T20:27Z",
+ "checked_at": "2026-12-25T20:37Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.76 live: Markdown opens as a page, a gallery for every kind of file, and from Make a password on to your own Google Drive",
+   "title": "Put v0.1.77 live: Markdown as a page, CSV as a table, a gallery, and from Make a password on to your own Google Drive",
    "context": [
     "A Markdown file, alone or in a zip, opens as a page: headings, lists, tables, pictures and links to other files of the same zip. Nothing of it runs, and nothing is asked of the web.",
     "A zip or a folder has a gallery: a card for every file, with a small picture, the first words of a text, or a sign.",
+    "A CSV file opens as a table, with \"See it as text\" beside it.",
     "Under the picture of a password that you made: send it as a file that you can take back, through your Google Drive, or our server with an access key.",
-    "All checks at GitHub are green, and security passed it (rounds 94 to 98)."
+    "All checks at GitHub are green, and security passed it (rounds 94 to 99). It holds v0.1.76."
    ],
    "why": "You asked for both.",
-   "unlocks": "Issue 415, and steps 1 and 2 of 467.",
-   "say": "Yes, release v0.1.76.",
+   "unlocks": "Issue 415, and steps 1, 2 and 4 of 467.",
+   "say": "Yes, release v0.1.77.",
    "issues": [
     415,
     467
