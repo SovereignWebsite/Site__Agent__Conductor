@@ -11,7 +11,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - **v0.1.77 (f123d7d1) is green, all jobs, and passes security (rounds 94 to 99). It waits only for Dinis's yes** (release77.sh); it holds v0.1.74 to v0.1.76.
 
 ## 2026-12-25 20:37Z
-- **v0.1.78** (30deaecb, send-78-join, holds v0.1.77): the folders of a zip as a tree (467 step 3, cl-1.send.dev) and the trial copy of the site as a tool (311, cl-2). Run 51844650221 and security under way; release78.sh; needs his yes.
+- **v0.1.78** (30deaecb, send-78-join, holds v0.1.77): the folders of a zip as a tree (467 step 3, cl-1.send.dev) and the trial copy of the site as a tool (311, cl-2). Security passes (round 100); run 51844650221 under way; release78.sh; needs his yes.
 - v0.1.77 passes security (round 99); run 51843422815 under way. v0.1.76 still waits for his yes. cl-1.send.dev: two small CSV things as v0.1.79.
 
 ## 2026-12-25 20:27Z
