@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 15:08Z
+- **v0.1.64 (32393071) is green, all jobs, and passes security (round 78; after it only the sentence that it advised). It waits only for Dinis's yes** (release64.sh). It holds v0.1.57 to v0.1.63.
+
 ## 2026-12-25 14:51Z
 - **v0.1.63 (f460563b) is green, all jobs, and passes security (round 77). It waits only for Dinis's yes** (release63.sh). It holds v0.1.57 to v0.1.62. v0.1.64 is still being checked.
 
