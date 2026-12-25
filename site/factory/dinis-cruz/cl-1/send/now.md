@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 11:01Z
+- **Dinis wants hidden data off photos by default** (450) and a tool to see, change and remove it (451). Filed; 450 goes first to cl-1.send.dev. Never write what a real photo held into any file here.
+- v0.1.57 (5089e064) is green, security round 70 passes, waits for his yes. 448 taken in (ChatGPT, from a real phone); pull request 449 is still to read.
+- Documentation round: /use/agents/ holds step by step on the live site; a file in a picture added on send-58-docs (a1dbd0b7).
+- Newsroom: nothing new.
+
 ## 2026-12-25 10:34Z
 - **v0.1.56 is live since about 10:27Z** (1a471311), looked at as a visitor: 50 pages at 390, no page errors; password from the tool to another browser; UUID; inside "LinkedIn" (simulated); the swap in 18 s; the button at 320 x 568 ends at 556.
 - **Dinis on his iPhone: "the image workflow (with and without the pass phrase worked great)"**, a photo of 7.35 MB. His screenshot showed a bare button behind the opened photo: repaired in v0.1.57 (21eb2628, run 51771224341).
