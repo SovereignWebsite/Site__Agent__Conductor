@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 16:45Z
+- **Wake of 16:42Z.** No open pull requests, every issue has its folder. Newsroom: v0.14.398, nothing new. v0.1.68 waits for Dinis's yes.
+- Documentation round (291): When something goes wrong, on send-69-docs (076946b0); comes in with v0.1.69.
+
 ## 2026-12-25 16:39Z
 - **v0.1.68 (ddc76140) is green, all jobs, and passes security (rounds 81, 83, 84; after them only the place of the menu). It waits only for Dinis's yes** (release68.sh). HEIC: second reading by security; cl-1.send.dev prepares the connection on send-69-heic.
 
