@@ -1,21 +1,23 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T18:56Z",
+ "checked_at": "2026-12-25T19:18Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.74 live: from Make a password on to your own Google Drive",
+   "title": "Put v0.1.75 live: Markdown opens as a page, and from Make a password on to your own Google Drive",
    "context": [
-    "Under the picture of a password that you made: \"Or send it as a file that you can take back\", through your Google Drive, or our server with an access key. Six new words are chosen already, and nothing is sent before the press.",
-    "All checks at GitHub are green, and security passed it (round 94)."
+    "A Markdown file, alone or in a zip, opens as a page: headings, lists, tables, pictures and links to other files of the same zip. Nothing of it runs, and nothing is asked of the web.",
+    "Under the picture of a password that you made: send it as a file that you can take back, through your Google Drive, or our server with an access key.",
+    "All checks at GitHub are green, and security passed it (rounds 94 to 96)."
    ],
-   "why": "Every tool ends in sending: you asked for it on 24 December.",
-   "unlocks": "Issue 415.",
-   "say": "Yes, release v0.1.74.",
+   "why": "You asked for both.",
+   "unlocks": "Issue 415, and step 1 of 467.",
+   "say": "Yes, release v0.1.75.",
    "issues": [
-    415
+    415,
+    467
    ]
   },
   {

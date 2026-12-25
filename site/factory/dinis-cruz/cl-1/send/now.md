@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 19:18Z
+- **v0.1.75 (93c7f468) is green, all jobs, and passes security (rounds 94 to 96). It waits only for Dinis's yes** (release75.sh); it holds v0.1.74. cl-1.send.dev makes the gallery (467 step 2) on send-76-gallery.
+
 ## 2026-12-25 19:02Z
 - **v0.1.75** (93c7f468, send-75-join, holds v0.1.74): a Markdown file opens as a page (467 step 1, cl-1.send.dev). Run 51834080451 and security round 95 under way; release75.sh; needs his yes. Step 2, the gallery, is with cl-1.send.dev.
 
