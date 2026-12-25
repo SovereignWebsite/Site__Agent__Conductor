@@ -99,3 +99,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 25 Dec 04:42 | me | cl-1.send.dev | 437, on send-53-name | asked |
 | 25 Dec 06:45 | me | cl-1.send.dev | 440 and 441, v0.1.54 on send-54-inside | asked |
 | 25 Dec 06:50 | me | cl-1.security.semgrep | the sentences of /learn/security/, e4ebbf10 | asked |
+| 25 Dec 08:45 | me | cl-1.send.dev | 415 and the UUID tool, v0.1.56; a plan for 411 | asked |

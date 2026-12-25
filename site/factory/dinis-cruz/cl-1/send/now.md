@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 08:44Z
+- **v0.1.55 (e88156be) is green, all jobs, and waits only for Dinis's yes** (release55.sh). It holds v0.1.51 to v0.1.54. Security round 68 passes.
+- **Wake of 08:42Z.** No new pull requests or issues. cl-1.send.dev has 415 (every tool ends in sending) and the UUID tool for v0.1.56, and a plan only for 411. Documentation round: /learn/ put right on send-56-docs (1d5587ec).
+- Newsroom: v0.14.398, nothing new.
+
 ## 2026-12-25 08:25Z
 - 443, 444 and 445 taken in and closed. **v0.1.55 = send-55-reality, 898d133b** (cl-2: the page of what exists said that counting was only planned). Run 51754845406 started, security was asked. v0.1.54 waits for Dinis's yes.
 - Report of 08:20Z: 24 Dec had 59 views by people, 30 reads, one file sent. The country is proven. My live checks open pages with ?via=synthetic-checks from now on.
