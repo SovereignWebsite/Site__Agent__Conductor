@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 18:13Z
+- **v0.1.72 (e540c281) is green, all jobs, and passes security (rounds 89 to 91). It waits only for Dinis's yes** (release72.sh). The rules for Markdown as a page (467) and the points for 461 are on their issues.
+
 ## 2026-12-25 18:05Z
 - **From Dinis's iPad, 17:47 to 18:01Z:** a resting finger selected "Paste" (464, made); the box of an opened file (465, made); the page Open (466, a drawing by cg-1.send.design first); viewers as the original has them, Markdown and a gallery (467, the order is on the issue). All that is made is in v0.1.72 (e540c281).
 - The text for LinkedIn and four test pictures are with him. Test 4 worked on his iPad. He posts it himself.
