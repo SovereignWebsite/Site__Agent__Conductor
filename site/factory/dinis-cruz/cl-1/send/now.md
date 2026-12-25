@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-25 16:00Z
-- **v0.1.68** (send-68-join, 5fc3de87): Drive connected (448 point 3, cl-2, pull request 459). Run 51810992155 and a security round under way; release68.sh. It holds v0.1.67.
+- **v0.1.68** (send-68-join, 83fa5ff8): Drive connected (448 point 3, cl-2, pull request 459). Run 51812155800 and a security round under way; release68.sh. It holds v0.1.67.
 - HEIC module (baec1bb5 on send-66-heic) is built, connected to nothing, and with security. cl-2 asked for the rest of 415.
 
 ## 2026-12-25 15:57Z
