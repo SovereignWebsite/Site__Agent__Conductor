@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 18:21Z
+- **v0.1.72 is live since about 18:20Z** (90151946), on Dinis's "Yes, release v0.1.72" (18:14Z). Looked at as a visitor: the designs, a resting finger, the box of an opened file, the photo checks, 52 pages with no page errors. Not tried: a real iPad.
+- 463, 464, 465 closed. Next: v0.1.73 (461 with a page to try it), 415 of account B, 467 step 1 (Markdown), 466 waits for a drawing.
+
 ## 2026-12-25 18:13Z
 - **v0.1.72 (e540c281) is green, all jobs, and passes security (rounds 89 to 91). It waits only for Dinis's yes** (release72.sh). The rules for Markdown as a page (467) and the points for 461 are on their issues.
 
