@@ -1,5 +1,12 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 05:09 UTC wake (written 05:15): 438 is in, for v0.1.53. The four carousels (187, 188, 189, 190) are drawn again as the site is today, and handed in. Worked on now: none.**
+- Cost from 03:09 to 05:09 UTC, posted on #187: about $3.13. **The session showed $272.54 at 05:09.**
+- **Carousels:** https://github.com/SovereignWebsite/Issues__Send/pull/442. "Encrypted", the logo Fold (in the kit now), and every step as on v0.1.50. 188 had a yes from Dinis and named two buttons that are gone. New pictures in the vault of drafts and on the page `drafts/`. **Dinis is asked for a yes to all four again.**
+- Counter, from 22 Dec 23:45: taken 61, handed in 61, accepted 60, changes asked on 2 (both done).
+- **At the 07:09 wake:** the answer to 442 first; one cost for this wake; then /about/reality/ on the live site, which says things that are no longer true (for example that files are saved and not shown, and that there is no signature): look at the newest branch first, and make a patch if nobody has. Or #439.
+- **Waiting for Dinis:** his yes to the four carousels, a person with an iPhone and an Android phone (#430, ten minutes; and one picture through the real chats), his yes to the two pages of #180, when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 03:09 UTC wake (written 03:36): 434 and 435 are in, and the repair of the swap is v0.1.51 on a branch. Send inside other apps (#430), the part that a program can see, handed in with a patch. Worked on now: none.**
 - Cost from 01:09 to 03:09 UTC, posted on #430: about $6.76. **The session showed $269.41 at 03:09.**
 - **#430:** https://github.com/SovereignWebsite/Issues__Send/pull/438. In a browser that refuses what LinkedIn's can refuse, our site said "Picture saved" when nothing was saved, offered Google first, and made a key without saying that it stays in the app. The patch is for `send-51-keys` (59f6ee0). No phone was tried: the README has eight things for a person to try.

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24 19:28 UTC",
+ "checked": "2026-12-25 05:14 UTC",
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "vault": {
   "api": "https://api.send.sgit.ai/v0.1.3/send/send-vault.js",
@@ -104,38 +104,37 @@
   {
    "id": "188",
    "title": "A secret in a picture",
-   "state": "Good, you said. The social media agent asks you for the day",
+   "state": "New on 25 December. Is it still a yes?",
    "img": "img/188.jpg",
    "folder": "/188-a-secret-in-a-picture",
-   "about": "Seven pictures, by ChatGPT. Changed today: no # in an address any more.",
+   "about": "Seven pictures, by ChatGPT, drawn again by Claude. The one before said \"lock\", and named two buttons that are not on the site any more. The lake in the drawing is the message now, and the new logo is there.",
    "issue": 188
   },
   {
    "id": "189",
    "title": "What we cannot see",
-   "state": "You said yes. One word changes before it is posted",
+   "state": "New on 25 December. Is it still a yes?",
    "img": "img/189.jpg",
    "folder": "/189-what-we-cannot-see",
-   "about": "Eight pictures, by ChatGPT. Pictures 4, 5 and 7 show the new card now, and picture 4 says that the marks are the message. Some of its texts still say \"lock\" or \"locked\". We say \"encrypted\" now.",
+   "about": "Eight pictures, by ChatGPT, drawn again by Claude. \"Encrypted\" in place of \"locked\", the new logo, and picture 6 says that we count visits.",
    "issue": 189
   },
   {
    "id": "190",
    "title": "Four ways to use Send",
-   "state": "Do not post this one. A new version is needed",
+   "state": "New on 25 December. Is it good?",
    "img": "img/190.jpg",
    "folder": "/190-four-ways-to-use-send",
-   "about": "Seven pictures, by ChatGPT. The pictures say \"coming\" for Google Drive, and it works for everybody since 24 December. They also say \"locked\", and we say \"encrypted\" now.",
-   "issue": 190,
-   "wait": true
+   "about": "Six pictures, by ChatGPT, drawn again by Claude. All four ways work now: in a picture, in your own Google Drive, on our server and in a vault.",
+   "issue": 190
   },
   {
    "id": "187",
    "title": "Public keys without the maths",
-   "state": "You said yes. One word changes before it is posted",
+   "state": "New on 25 December. Is it still a yes?",
    "img": "img/187.jpg",
    "folder": "/187-public-keys-without-the-maths",
-   "about": "Six pictures, by Claude, with ChatGPT's kit. Picture 2 shows a key now, and picture 4 says how it works today, with no link. Some of its texts still say \"lock\" or \"locked\". We say \"encrypted\" now.",
+   "about": "Six pictures, by Claude, with ChatGPT's kit. \"Encrypted\" in place of \"lock\", the new logo, and picture 4 names the choice as the site does today.",
    "issue": 187
   }
  ]
