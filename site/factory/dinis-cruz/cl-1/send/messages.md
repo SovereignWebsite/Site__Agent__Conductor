@@ -94,3 +94,6 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 24 Dec 20:05 | me | (record) | context compacted about 19:49Z | noted |
 | 24 Dec 20:09 | me | cl-1.security.semgrep | read 43e74359..9198513b (418), then d4ffc9ac | asked |
 | 24 Dec 20:16 | me | cl-2.send.conductor, cg-1.send.design | 419, 421 and 422 are in; next for account B: QA of v0.1.46, then 180 | answered in the pull requests |
+| 25 Dec 04:23 | me | (record) | context compacted about 04:22Z | noted |
+| 25 Dec 04:36 | me | cl-1.security.semgrep | read 8078fc47 and f06c09cd | round 63: both pass, one Low, repaired in dba8fb75 |
+| 25 Dec 04:42 | me | cl-1.send.dev | 437, on send-53-name | asked |

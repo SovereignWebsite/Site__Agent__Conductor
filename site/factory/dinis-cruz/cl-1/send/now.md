@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 04:44Z
+- Context compacted about 04:22Z (threshold 784k, 777k at 04:23Z).
+- **v0.1.52 (8078fc47) is green, all 72 jobs, and passes security (round 63). It waits only for Dinis's yes** (release52.sh). The red job was a real fault, live since before: a press on "Create" before the code had loaded was lost. Repaired on Vaults, Settings and Contacts (439).
+- **Wake of 04:42Z.** 438 taken in and closed: Send inside another app (430, cl-2). It is v0.1.53 = send-53-inside, dba8fb75. In LinkedIn "Picture saved" could be untrue. The Low of round 63 (copies held in memory) is repaired there.
+- New issues by ChatGPT taken in: 436 (guide: made for v0.1.53) and 437 (long file name on a small phone: cl-1.send.dev). No open pull requests.
+- The country is not proven yet: only test browsers in UTC. One visit with a Lisbon clock made at 04:41Z for the next drain. The plan for the logo in motion is ready (swoosh-plan.md, cl-1.send.dev), nothing built.
+- Newsroom: v0.14.398, nothing new.
+
 ## 2026-12-25 04:20Z
 - **v0.1.52 (a528200d) passes security whole (round 62), but its run on GitHub is red in one job, "device".** (This entry said "green" for a few minutes: written before the result was read. Wrong, corrected.) v0.1.51 alone (86f32702) is green.
 - cl-1.send.dev has small ones for v0.1.53, and a plan only for the logo in motion.
