@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-25 19:19Z: examples harvest 25 Dec
+- Examples gen 2, Site__Factory ae5431a: level 1, 24 repositories, 530 commits (none withheld); level 2 subjects only (Send v0.1.48 to v0.1.73 live; PrompTugal data runs clean); no new catalogue candidates; check.mjs ok (42 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-24 19:21Z: examples harvest 24 Dec
 - Examples gen 2, Site__Factory a0c1207: level 1, 27 repositories, 579 commits (none withheld); level 2 subjects only (Send v0.1.41 and v0.1.45 live, app published at Google, send.sgit.ai live; group chat film, kit and carousels; PrompTugal data runs clean); no new catalogue candidates; check.mjs ok (41 pages). F-0004 and F-0005 still with Dinis.
 
