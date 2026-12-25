@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 23:26Z
+- Security round 113: the HEIC part of v0.2.1 passes, the SVG part needs one more round (details in the messages); with cl-1.send.dev, base send-201-join. v0.2.1 waits for it.
+- Issue 474 taken in (cg-1.send.design: file and Google Drive beside the picture in the password tools), asked of cl-2 after 473.
+
 ## 2026-12-25 23:24Z
 - **v0.2.0 is released.** Pull request 1 merged at about 23:22Z with a merge commit (main is 99bb05cb), on Dinis's yes of 22:51Z; release.yml green; the page is https://github.com/SGit-AI/SGit-AI__Website__Send/releases/tag/v0.2.0. 59 is closed.
 - Next: v0.2.1 (send-201-join), when security has read it; needs his yes.
