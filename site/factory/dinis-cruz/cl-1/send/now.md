@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 00:21Z
+- **v0.1.49 is started: send-49-photo, e1affe8d,** on dev 85ccdf26. cl-2 found that somebody who gets a photo of a file picture is offered to send it on, on the live home page. Repaired, with right words about the access key on the home page. Run 51693012008, security was asked.
+- 427, 428, 429 taken in and closed. Next from cl-2's list: the main button back onto the first screen (846 to 896 px now), and one line to go with a file picture.
+
 ## 2026-12-25 00:20Z
 - **v0.1.48 is live since about 00:15Z, 25 December** (dev 85ccdf26, the tree of a4f73059), on Dinis's "Yes please" of 00:07Z. Before it: v0.1.45, 43e74359.
 - **Looked at as a visitor:** 48 pages at 390 and 1280, no errors; a password from home to home, also made smaller; "Save the picture" works again; a file of 2 MB in a picture, there and back on two browsers, the same byte for byte; a zip; the sign-in page of Google. Not tried: a real upload to Google, Safari, a real phone, a real chat, a browser inside an app.
