@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 20:59Z
+- **v0.1.79** (68b49f60, send-79-join, on v0.1.78): a line under a table when a cell looks like a formula, and a test that no longer fails now and then. Run 51847138338 and security under way; needs his yes. v0.1.78 is the one asked for now.
+
 ## 2026-12-25 20:48Z
 - **v0.1.78 (30deaecb) is green, all jobs, and passes security (rounds 94 to 100). It waits only for Dinis's yes** (release78.sh); it holds v0.1.74 to v0.1.77. Account B is asked for five things before the trial copy has an address (311).
 
