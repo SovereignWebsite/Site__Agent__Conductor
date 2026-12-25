@@ -24,6 +24,22 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "An address for the trial copy of Send, where everything works and nothing is real",
+   "context": [
+    "The whole site, with a made-up server and a made-up Google Drive inside the browser: no account, no cost, and a bar on every page that says what it is.",
+    "It needs an address of its own, for example try.send.sgit.ai. Inside send.sgit.ai it would share its storage with the real one.",
+    "It is made and its tests pass; the security read is still to come, and it goes up only after that."
+   ],
+   "why": "Testers, films and invented users can use all of Send without an account.",
+   "unlocks": "Issue 311.",
+   "say": "Yes, put the trial copy at try.send.sgit.ai.",
+   "issues": [
+    311
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Try HEIC to JPEG on your iPhone",
    "context": [
     "https://send.sgit.ai/tools/heic-test/ takes a photo of your own, and says what Safari made of it. Nothing of the photo leaves the page.",

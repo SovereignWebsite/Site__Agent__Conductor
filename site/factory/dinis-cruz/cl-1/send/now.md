@@ -8,6 +8,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - Context compacted about 20:21Z; about 769k tokens by get_session, which may still show the count from before it.
 - **v0.1.76 (35b42b80) is green, all jobs, and passes security (rounds 94 to 98). It waits only for Dinis's yes** (release76.sh); it holds v0.1.74 and v0.1.75.
 - **v0.1.77** (f123d7d1, send-77-join): a CSV file opens as a table (467 step 4, cl-1.send.dev). Run 51843422815 and security under way; needs his yes. The tree of folders (step 3) is with cl-1.send.dev.
+- Pull requests 468 (guide for v0.1.73) and 469 (the trial copy of Send, 311, cl-2) taken in. The copy is a commit on the local branch send-79-twin (29eb6d0a), on v0.1.77: it goes in after it. Its address is asked of Dinis.
 
 ## 2026-12-25 20:04Z
 - **v0.1.76** (35b42b80, send-76-join, holds v0.1.74 and v0.1.75): the gallery (467 step 2, cl-1.send.dev). Run 51841496044 and security round 97 under way; release76.sh, only with his yes. v0.1.75 stays ready for his yes. cl-1.send.dev: CSV as a table, then the tree.
