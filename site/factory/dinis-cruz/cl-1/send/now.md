@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 09:38Z
+- **v0.1.56 (9b7782cc) is green, all jobs, and waits only for Dinis's yes** (release56.sh). It holds v0.1.51 to v0.1.55. Security round 69 passes.
+
 ## 2026-12-25 09:25Z
 - The plan for 411, second version after security round 69, is on the issue and on the decisions page (three choices). Nothing is built. cl-1.send.dev is free.
 
