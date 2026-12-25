@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:50Z
+- **Dinis, 21:48Z (event 7cb1ec5e): "Yes release them, and should we do the v0.2.0 release?"** Read as: v0.1.80 and v0.1.81 go live, each only when green and passed by security; no other version. v0.1.80: security passes (round 104), run 51852108294 queued: then release80.sh. v0.1.81: run 51852637175, security asked: then release81.sh with its base set to the new dev. v0.2.0 is issue 59: a question, not yet a yes.
+
 ## 2026-12-25 21:46Z
 - **v0.1.81** (b1cf612d, send-81-join, on v0.1.80): a HEIC photo is shown where the browser can (467 step 5, cl-1.send.dev). Run 51852637175 and security under way; release81.sh; needs his yes. Safari not tried.
 
