@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-25 20:04Z
-- **v0.1.76** (046daaa9, send-76-join, holds v0.1.74 and v0.1.75): the gallery (467 step 2, cl-1.send.dev). Run 51840713973 and security round 97 under way; release76.sh, only with his yes. v0.1.75 stays ready for his yes. cl-1.send.dev: CSV as a table, then the tree.
+- **v0.1.76** (35b42b80, send-76-join, holds v0.1.74 and v0.1.75): the gallery (467 step 2, cl-1.send.dev). Run 51841496044 and security round 97 under way; release76.sh, only with his yes. v0.1.75 stays ready for his yes. cl-1.send.dev: CSV as a table, then the tree.
 
 ## 2026-12-25 19:18Z
 - **v0.1.75 (93c7f468) is green, all jobs, and passes security (rounds 94 to 96). It waits only for Dinis's yes** (release75.sh); it holds v0.1.74. cl-1.send.dev makes the gallery (467 step 2) on send-76-gallery.
