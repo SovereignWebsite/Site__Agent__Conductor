@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 05:45Z
+- **v0.1.53 (d36285a5) is complete: green, all jobs, and passes security (round 65). It holds v0.1.51 and v0.1.52, and waits only for Dinis's yes** (release53.sh). 437 is in it, by cl-1.send.dev.
+
 ## 2026-12-25 04:44Z
 - Context compacted about 04:22Z (threshold 784k, 777k at 04:23Z).
 - **v0.1.52 (8078fc47) is green, all 72 jobs, and passes security (round 63). It waits only for Dinis's yes** (release52.sh). The red job was a real fault, live since before: a press on "Create" before the code had loaded was lost. Repaired on Vaults, Settings and Contacts (439).

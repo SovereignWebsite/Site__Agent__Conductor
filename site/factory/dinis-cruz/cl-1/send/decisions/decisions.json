@@ -6,19 +6,24 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.52 live: three repairs around swapping keys, and more",
+   "title": "Put v0.1.53 live: three repairs around swapping keys, help inside LinkedIn, and more",
    "context": [
-    "It holds v0.1.51. Account B tested the swap and found three faults that are live now: the warning about the backup comes too late, two people read two different numbers in Contacts, and one's own card looks like another person's.",
+    "Account B tested the swap and found three faults that are live now: the warning about the backup comes too late, two people read two different numbers in Contacts, and one's own card looks like another person's.",
     "New: every way to somebody with whom you swapped keys is signed, and Keys gives the picture of a sent file again.",
-    "Repaired too: a press on Create in Vaults before the page was ready was lost. One failed check on GitHub led to that. All checks are green now, and security passed all of it."
+    "New: inside an app such as LinkedIn, Send could say \"Picture saved\" when nothing was saved. Now it says where you are, shows the picture again, and does not offer Google, which refuses it there. Nobody has tried it on a real phone yet.",
+    "Repaired too: a press on Create in Vaults before the page was ready was lost. It holds v0.1.51 and v0.1.52. All checks are green, and security passed all of it."
    ],
    "why": "The first one cannot be put right later: a key that was not saved is lost when the browser is cleared.",
-   "unlocks": "Issues 410, 418 and 433.",
-   "say": "Yes, release v0.1.52.",
+   "unlocks": "Issues 410, 418, 430, 433, 436, 437 and 439.",
+   "say": "Yes, release v0.1.53.",
    "issues": [
     410,
     418,
-    433
+    433,
+    430,
+    436,
+    437,
+    439
    ]
   },
   {
