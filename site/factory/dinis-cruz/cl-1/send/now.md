@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 15:17Z
+- **v0.1.65** (send-65-join, 4ab8356c): who opens a photo is told what it says, and can save it without (450, cl-1.send.dev). Run 51805723477 and security round 79 under way. It holds v0.1.64, which stays ready for Dinis's yes.
+- cl-1.send.dev: next HEIC, on send-66-heic; security reads the plan first.
+
 ## 2026-12-25 15:08Z
 - **v0.1.64 (32393071) is green, all jobs, and passes security (round 78; after it only the sentence that it advised). It waits only for Dinis's yes** (release64.sh). It holds v0.1.57 to v0.1.63.
 
