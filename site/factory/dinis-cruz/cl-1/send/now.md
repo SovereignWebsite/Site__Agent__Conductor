@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 22:00Z
+- Security: the trial copy holds (round 106), the release workflow passes (round 107); before v0.2.0 only the repair of round 105 has to be in. The actions are pinned by commit on send-200-release (63b2de30). SVG is built (v0.1.82, send-82-svg, 5546ab51, green) and waits until after v0.2.0; security reads it. cl-1.send.dev: the repair on send-81-join.
+
 ## 2026-12-25 21:56Z
 - My commit e043be4f in Issues__Send has no Agent and Account lines, so its check account-and-agent says FAIL from now on (11 pass, 1 fail). It reads all of the history. Not hidden and not worked round: a list of known exceptions with their reason is Dinis's to allow.
 
