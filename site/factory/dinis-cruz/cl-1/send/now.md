@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 12:59Z
+- **v0.1.60 (0d007fe3) is green, all 76 jobs, and passes security (round 74). It waits only for Dinis's yes** (release60.sh). It holds v0.1.57 to v0.1.59.
+
 ## 2026-12-25 12:50Z
 - **Wake of 12:42Z.** v0.1.59 is green and waits for Dinis's yes. v0.1.60 (0d007fe3, hidden data off a photo, 450) is on GitHub and with security.
 - 452 (ChatGPT) taken in and made: send-61-words (43b0350b), for v0.1.61. cl-1.send.dev makes 451, the photo data tool, on send-61-photo-tool. No open pull requests.
