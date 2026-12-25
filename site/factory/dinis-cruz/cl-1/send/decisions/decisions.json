@@ -1,24 +1,25 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T22:51Z",
+ "checked_at": "2026-12-25T23:24Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Three small tries in Safari, before v0.2.0",
+   "title": "Three small tries in Safari",
    "context": [
     "Done, 25 Dec: a file inside a picture, and a file through your own Google Drive. Both work.",
     "1. A HEIC photo, picked from the Files app, sent to yourself and opened in Safari on /open/: it should be shown as a picture.",
     "2. https://send.sgit.ai/tools/heic-test/ with a photo of your own, and \"Copy the results\".",
     "3. Copy any picture in a chat, and press Paste on the home page.",
-    "The notes of the release, to read: https://github.com/SGit-AI/SGit-AI__Website__Send/blob/send-200-join/releases/v0.2.0.md"
+    "They did not hold up v0.2.0. Its notes say that Safari was tried only in part."
    ],
-   "why": "v0.2.0 is the first release into main. It should say what works on a phone, and be right.",
-   "unlocks": "Issue 59.",
+   "why": "Only Safari can show them.",
+   "unlocks": "Issues 461 and 467.",
    "say": "I tried the three in Safari: ...",
    "issues": [
-    59
+    461,
+    467
    ]
   },
   {
@@ -298,6 +299,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-25 23:23 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "v0.2.0 is released: live, merged into main, and with its page at GitHub: https://github.com/SGit-AI/SGit-AI__Website__Send/releases/tag/v0.2.0"
+  },
   {
    "when": "2026-12-25 22:06 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

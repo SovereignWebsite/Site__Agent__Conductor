@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 23:24Z
+- **v0.2.0 is released.** Pull request 1 merged at about 23:22Z with a merge commit (main is 99bb05cb), on Dinis's yes of 22:51Z; release.yml green; the page is https://github.com/SGit-AI/SGit-AI__Website__Send/releases/tag/v0.2.0. 59 is closed.
+- Next: v0.2.1 (send-201-join), when security has read it; needs his yes.
+
 ## 2026-12-25 23:13Z
 - **v0.2.0 is live since about 23:12Z** (f4b6e4b5, tag v0.2.0), checked as a visitor. **Pull request 1, dev into main, is open** (SGit-AI__Website__Send): merge it with a merge commit when its checks are green, on Dinis's yes of 22:51Z; then release.yml writes the release page: look at it.
 - v0.2.1 (2aa1c614, send-201-join: SVG, the size in hvcC, a steadier test) is with security; not checked at GitHub yet; push it only after the merge; needs his yes.
