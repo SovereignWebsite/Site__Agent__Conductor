@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-25 00:24Z
-- **The country is counted from v0.1.49 on** (Dinis, 00:20Z, in cl-1.observability's session, read there: "Yes turn country on"): two letters from the time zone, the closed pages without it. In send-49-photo, **2569a3c7**, run 51693451419. Security was asked. release49.sh is ready and needs his yes.
+- **The country is counted from v0.1.49 on** (Dinis, 00:20Z, in cl-1.observability's session, read there: "Yes turn country on"): two letters from the time zone, the closed pages without it. In send-49-photo, 2569a3c7. Security round 55 passes the first part, with one Low, repaired: **78f2f9d1 is v0.1.49 now**, run 51693831626. Security was asked for the rest. release49.sh is ready and needs his yes.
 - Signed files of 410 handed in (52a19fe4). The repairs of round 54 come first; cl-1.send.dev was asked again.
 
 ## 2026-12-25 00:21Z
