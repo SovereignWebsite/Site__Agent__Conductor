@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:23Z
+- **v0.1.80** (06d565e5, send-80-join, on v0.1.79): two finds of cg-1.send.design in the gallery, 470 (arrow keys in a wide table changed the file) and 471 (two files with one name looked alike). Run 51849941945 and security under way; release80.sh; needs his yes. HEIC shown is now v0.1.81, SVG v0.1.82 (cl-1.send.dev).
+
 ## 2026-12-25 21:16Z
 - SVG as a picture (467 step 7): security says yes, with rules, now on the issue. cl-1.send.dev builds it as v0.1.81, after HEIC (v0.1.80).
 
