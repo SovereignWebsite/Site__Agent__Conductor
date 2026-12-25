@@ -10,9 +10,9 @@
   },
   {
    "issue": 410,
-   "who": "cl-1.send.dev",
+   "who": "cl-1.send.conductor, with cl-2",
    "what": "Two drags, and you can talk: swap keys with somebody, then send them anything",
-   "state": "live in v0.1.50. Open: two real people, and a link with a picture signed"
+   "state": "live. Three repairs from account B's test: built for v0.1.51"
   },
   {
    "issue": 416,

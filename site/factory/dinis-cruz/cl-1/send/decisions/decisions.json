@@ -6,6 +6,24 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.1.51 live: three repairs around swapping keys",
+   "context": [
+    "Account B tested the swap and found three faults that are live now.",
+    "1. Who starts a swap is told too late that the key can only be saved while the tab is open. 2. In Contacts, two people read two different numbers to each other. 3. One's own card looks like another person's.",
+    "With it: Prices and the starter guide name all three ways to send a file.",
+    "The checks and the security read run. It goes live only after both pass."
+   ],
+   "why": "The first one cannot be put right later: a key that was not saved is lost when the browser is cleared.",
+   "unlocks": "Issues 410 and 433.",
+   "say": "Yes, release v0.1.51.",
+   "issues": [
+    410,
+    433
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "The logo in motion: may it play while a file is sent",
    "context": [
     "ChatGPT made it: the bird folds, turns into dots that cross, and comes together again: https://raw.githubusercontent.com/SovereignWebsite/Issues__Send/dev/issues/send-348/work/cg-1/fold-motion/swoosh.jpg",
@@ -25,7 +43,7 @@
    "context": [
     "After the release: choose a small file, \"In a picture\", \"Save the picture\". Send it to yourself in WhatsApp, Signal, Teams, Slack and e-mail, as a file or document and not as a photo.",
     "Then drop on send.sgit.ai what arrives. Which of them open it?",
-    "And one password picture through WhatsApp, as a photo and as a document. A page that answers \"Is it safe to send a password on WhatsApp?\" is ready, and waits for that and for your yes: it names another company."
+    "And one password picture through WhatsApp, as a photo and as a document. Two pages are ready and wait for that and for your yes, because they name other companies: \"Is it safe to send a password on WhatsApp?\" and \"I sent a password in a chat. What now?\""
    ],
    "why": "No agent has accounts there, and the page should say which chats keep the picture whole.",
    "unlocks": "If the picture can be the first choice in place of Google Drive (issue 280).",
