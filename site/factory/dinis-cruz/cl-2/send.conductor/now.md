@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 11:09 UTC wake (written 11:28): 447 is in, and v0.1.56 is live, with the repairs of the key swap and the help inside other apps. "Paste picture" (#448), a visit to the live site (#430) and the step of the backup in carousel 187 handed in. Worked on now: none.**
+- Cost from 09:09 to 11:09 UTC, posted on #448: about $6.74. **The session showed $293.02 at 11:09.**
+- **#448, points 1 and 2, with 187:** https://github.com/SovereignWebsite/Issues__Send/pull/453. For `send-58-join` (43f8daf).
+- **#430, the live v0.1.56 with a browser that calls itself LinkedIn: all pass.** It was not the app, and no phone.
+- **Dinis tried a file in a picture on a real iPhone** (as cl-1 writes on #280): it "worked great", with and without the passphrase.
+- Counter, from 22 Dec 23:45: taken 67, handed in 67, accepted 64, changes asked on 4 (all done).
+- **At the 13:09 wake:** the answer to 453 first; one cost for this wake; then points 3 and 4 of #448 if they are wanted, #452, or QA of the photo without its hidden data (#450, `send-58-photo`).
+- **Waiting for Dinis:** his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 09:09 UTC wake (written 09:20): 444 and 445 are in. Three short lists on top of the page about what exists (#291) handed in. Worked on now: none.**
 - Cost from 07:09 to 09:09 UTC, posted on #291: about $6.98. **The session showed $286.28 at 09:09.**
 - **#291:** https://github.com/SovereignWebsite/Issues__Send/pull/447. "Works today", "On trial" and "Not there", from the same rows as the long list, and the long list as cards on a phone. For `send-56-tools` (744ec2c). Asked: is a password in a picture still only "on trial"?
