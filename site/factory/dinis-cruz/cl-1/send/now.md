@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 00:03Z
+- **410: one number for two people** (d358315a: 40 digits, both see the same). Security round 54: the swap goes back for repairs before anything else; cl-1.send.dev has them. Nothing of it is live or in v0.1.48. Signed files come after that.
+- v0.1.48 (a4f73059) waits only for Dinis's yes.
+
 ## 2026-12-24 23:51Z
 - **410 is polished** (fdd5fe68, 8 tests). Back once more, before security reads it: "both see the same" was not true, each saw the other's text. Asked for one number for the pair. Security was asked if that is sound, and how long it has to be.
 - v0.1.48 (a4f73059) waits only for Dinis's yes.
