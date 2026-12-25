@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 01:55Z
+- **v0.1.50 is live since about 01:53Z** (dev e2788f4a, the tree of 9fbc1dae), on Dinis's "Yes push live". It holds v0.1.49. Before it: v0.1.48, 85ccdf26.
+- **Looked at as a visitor:** 48 pages at 390 and 1280, no page errors; the swap of keys in 18 s on two browsers, signed; a file in a picture; "Save the picture"; the button at 320 x 568 ends at 556; Google's sign-in page. Two notes in the console come from the sign-in window (Google's page cuts window.closed). Not tried: a real upload, a real phone, a real chat.
+- Dinis asked what is scheduled for the night: told. Nothing goes live before he is back.
+- send-51-keys has two red jobs, with cl-1.send.dev. The first countries are checked at the drain of 04:20Z.
+
 ## 2026-12-25 01:11Z
 - **v0.1.50 (9fbc1dae) is green, all jobs. It holds v0.1.49, and waits only for Dinis's yes** (release50.sh).
 - cl-1.send.dev has v0.1.51: a secret that cannot be signed makes no picture, /keys/ makes the picture of a sent file again (418), a link and a picture signed.

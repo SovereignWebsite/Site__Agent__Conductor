@@ -4,21 +4,15 @@
  "working": [
   {
    "issue": 418,
-   "who": "a helper of cl-1.send.conductor",
+   "who": "cl-1.send.dev",
    "what": "Send a file: see it, watch it go, and hand it over as a picture with its key",
-   "state": "live in v0.1.48. Open: a real phone, and 50 MB"
-  },
-  {
-   "issue": 426,
-   "who": "cl-1.send.conductor",
-   "what": "The button to send stands on the first screen of a phone",
-   "state": "built, for v0.1.50"
+   "state": "live. For v0.1.51: /keys/ makes the picture of a sent file again"
   },
   {
    "issue": 410,
    "who": "cl-1.send.dev",
    "what": "Two drags, and you can talk: swap keys with somebody, then send them anything",
-   "state": "passed by security, four small repairs, then v0.1.50"
+   "state": "live in v0.1.50. Open: two real people, and a link with a picture signed"
   },
   {
    "issue": 416,
@@ -30,7 +24,7 @@
    "issue": 280,
    "who": "cl-1.send.dev",
    "what": "A file of up to 20 MB inside a picture: free, with no server",
-   "state": "live. v0.1.49 waits for Dinis's yes"
+   "state": "live. Open: which chats keep the picture whole"
   },
   {
    "issue": 408,

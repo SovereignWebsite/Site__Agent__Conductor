@@ -6,26 +6,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.50 live: swap keys in three messages, and more",
-   "context": [
-    "It holds v0.1.49 too: what to do when a chat made a photo of a file picture, and the country of a visit, as you asked.",
-    "New: \"Swap keys with somebody\" on the home page. Secrets and files after that are encrypted for the other and signed by you.",
-    "On a phone, the button to send is always on the first screen.",
-    "All 71 checks are green, and security passed it. After that only one line of layout changed."
-   ],
-   "why": "Each release needs your yes.",
-   "unlocks": "Issues 410, 426, 280 and 179.",
-   "say": "Yes, release v0.1.50.",
-   "issues": [
-    410,
-    426,
-    280,
-    179
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "The logo in motion: may it play while a file is sent",
    "context": [
     "ChatGPT made it: the bird folds, turns into dots that cross, and comes together again: https://raw.githubusercontent.com/SovereignWebsite/Issues__Send/dev/issues/send-348/work/cg-1/fold-motion/swoosh.jpg",
