@@ -6,19 +6,21 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.58 live: what you open looks right on a phone, and more from the tools",
+   "title": "Put v0.1.59 live: paste the picture you got, and what you open looks right on a phone",
    "context": [
+    "\"Paste picture\" on the home page and on Open: copy it in the chat, and paste it. After a file is saved in Drive, the page says \"Now share this picture\", with the buttons first.",
     "A photo that is opened on the home page no longer stands on a grey box: you saw it on your iPhone.",
     "From our tools, a password can be saved as an encrypted file, or encrypted for one person.",
     "The page of what exists begins with three short lists. All checks are green, and security passed all of it."
    ],
    "why": "Each release is yours to decide.",
-   "unlocks": "Issues 280, 291 and 415.",
-   "say": "Yes, release v0.1.58.",
+   "unlocks": "Issues 280, 291, 415 and 448.",
+   "say": "Yes, release v0.1.59.",
    "issues": [
     280,
     291,
-    415
+    415,
+    448
    ]
   },
   {

@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 12:22Z
+- **v0.1.59 (d7071b27) is green, all jobs, and waits only for Dinis's yes** (release59.sh). It holds v0.1.57 and v0.1.58. Paste picture by cl-2 (448). 450 is being changed to security's keep-list by cl-1.send.dev, v0.1.60.
+
 ## 2026-12-25 11:01Z
 - **Dinis wants hidden data off photos by default** (450) and a tool to see, change and remove it (451). Filed; 450 goes first to cl-1.send.dev. Never write what a real photo held into any file here.
 - v0.1.57 (5089e064) is green, security round 70 passes, waits for his yes. 448 taken in (ChatGPT, from a real phone); pull request 449 is still to read.
