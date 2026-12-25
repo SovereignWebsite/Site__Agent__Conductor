@@ -13,7 +13,7 @@
     "A CSV file opens as a table, with \"See it as text\" beside it.",
     "The folders of a zip show as a tree, each with the number of files in it.",
     "Under the picture of a password that you made: send it as a file that you can take back, through your Google Drive, or our server with an access key.",
-    "All checks at GitHub are green, and security passed it (rounds 94 to 103). It holds v0.1.76 to v0.1.79."
+    "Not ready yet: one check at GitHub failed and is being looked at. Security passed it (rounds 94 to 103). It holds v0.1.76 to v0.1.79."
    ],
    "why": "You asked for both.",
    "unlocks": "Issue 415, and steps 1 to 4 of 467.",
