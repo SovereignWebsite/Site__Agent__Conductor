@@ -10,7 +10,7 @@
    "context": [
     "It holds v0.1.51. Account B tested the swap and found three faults that are live now: the warning about the backup comes too late, two people read two different numbers in Contacts, and one's own card looks like another person's.",
     "New: every way to somebody with whom you swapped keys is signed, and Keys gives the picture of a sent file again.",
-    "All checks are green, and security passed all of it. Only your yes is missing."
+    "Security passed all of it. One of the checks on GitHub failed, and it is being looked at. v0.1.51 alone is green."
    ],
    "why": "The first one cannot be put right later: a key that was not saved is lost when the browser is cleared.",
    "unlocks": "Issues 410, 418 and 433.",

@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-25 04:20Z
-- **v0.1.52 (a528200d) is green, all jobs, and passes security whole (round 62). It holds v0.1.51 and waits only for Dinis's yes** (release52.sh).
+- **v0.1.52 (a528200d) passes security whole (round 62), but its run on GitHub is red in one job, "device".** (This entry said "green" for a few minutes: written before the result was read. Wrong, corrected.) v0.1.51 alone (86f32702) is green.
 - cl-1.send.dev has small ones for v0.1.53, and a plan only for the logo in motion.
 
 ## 2026-12-25 04:09Z
