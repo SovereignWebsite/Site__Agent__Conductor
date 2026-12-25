@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 20:37Z
+- **v0.1.78** (30deaecb, send-78-join, holds v0.1.77): the folders of a zip as a tree (467 step 3, cl-1.send.dev) and the trial copy of the site as a tool (311, cl-2). Run 51844650221 and security under way; release78.sh; needs his yes.
+- v0.1.77 passes security (round 99); run 51843422815 under way. v0.1.76 still waits for his yes. cl-1.send.dev: two small CSV things as v0.1.79.
+
 ## 2026-12-25 20:27Z
 - Context compacted about 20:21Z; about 769k tokens by get_session, which may still show the count from before it.
 - **v0.1.76 (35b42b80) is green, all jobs, and passes security (rounds 94 to 98). It waits only for Dinis's yes** (release76.sh); it holds v0.1.74 and v0.1.75.
