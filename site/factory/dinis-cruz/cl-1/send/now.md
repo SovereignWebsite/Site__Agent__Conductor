@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 22:42Z
+- **v0.1.81 is live since about 22:43Z** (e8903f31), checked as a visitor in Chromium: the sentences for a HEIC, 52 pages with no page errors.
+- **v0.2.0** = send-200-join (79628f76), run 51859059240 under way. Then: his iPhone try, his yes for dev, his yes for the merge into main.
+
 ## 2026-12-25 22:31Z
 - **v0.1.81 was pushed to dev at 22:30Z (e8903f31)** on his yes of 21:48Z; green, security round 110 passes. Going live; then new81.cjs.
 - v0.2.0 is joined on it: local branch send-200-join, to be pushed for its checks when v0.1.81 is live.

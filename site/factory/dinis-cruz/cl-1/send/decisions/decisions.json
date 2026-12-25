@@ -1,20 +1,21 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T22:06Z",
+ "checked_at": "2026-12-25T22:42Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Ten minutes on your iPhone, before v0.2.0",
    "context": [
-    "Our tests run in Chromium only. Three things need a real iPhone.",
+    "Our tests run in Chromium only. Four things need a real iPhone.",
     "1. Send yourself a photo through your own Google Drive, and open it from the chat. 2. The page to try HEIC, below. 3. Copy any picture in a chat, and press Paste on the home page.",
+    "4. New: send yourself a HEIC photo, and open it in Safari on /open/. It should be shown as a picture.",
     "The notes of the release, to read: https://github.com/SGit-AI/SGit-AI__Website__Send/blob/send-200-release/releases/v0.2.0.md"
    ],
    "why": "v0.2.0 is the first release into main. It should say what works on a phone, and be right.",
    "unlocks": "Issue 59.",
-   "say": "I tried the three on my iPhone: ...",
+   "say": "I tried the four on my iPhone: ...",
    "issues": [
     59
    ]
@@ -300,7 +301,7 @@
    "when": "2026-12-25 22:06 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
-   "text": "v0.1.80 is live: Markdown as a page, CSV as a table, a gallery, folders as a tree, and from Make a password on to your own Google Drive. v0.2.0 is being prepared."
+   "text": "v0.1.80 is live: Markdown as a page, CSV as a table, a gallery, folders as a tree, and from Make a password on to your own Google Drive. v0.1.81 too: a HEIC photo is shown where the browser can. v0.2.0 is being prepared."
   },
   {
    "when": "2026-12-25 17:29 UTC",

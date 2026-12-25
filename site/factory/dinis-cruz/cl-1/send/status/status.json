@@ -6,13 +6,13 @@
    "issue": 59,
    "who": "cl-1.send.conductor",
    "what": "The release v0.2.0: dev into main, for the first time",
-   "state": "being prepared: after v0.1.81, and a try on a real iPhone"
+   "state": "being checked at GitHub; waits for a try on a real iPhone"
   },
   {
    "issue": 467,
    "who": "cl-1.send.dev",
    "what": "See what is in a file: Markdown as a page, CSV as a table, a gallery, folders as a tree",
-   "state": "live in v0.1.80. Next: a HEIC photo shown, v0.1.81; then SVG"
+   "state": "live in v0.1.81. Next: SVG, after v0.2.0"
   },
   {
    "issue": 461,
