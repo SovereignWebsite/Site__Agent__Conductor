@@ -6,16 +6,19 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.49 live: a repair, and the country",
+   "title": "Put v0.1.50 live: swap keys in three messages, and more",
    "context": [
-    "When a chat turns a file picture into a photo, the file is gone. The live page offers to send that photo on, and does not say so. The new version does.",
-    "The counting says the country, as you asked: two letters from the time zone of the browser.",
-    "All checks are green, and security has nothing open. Only your yes is missing."
+    "It holds v0.1.49 too: what to do when a chat made a photo of a file picture, and the country of a visit, as you asked.",
+    "New: \"Swap keys with somebody\" on the home page. Secrets and files after that are encrypted for the other and signed by you.",
+    "On a phone, the button to send is always on the first screen.",
+    "All 71 checks are green, and security passed it. After that only one line of layout changed."
    ],
    "why": "Each release needs your yes.",
-   "unlocks": "Issues 280 and 179.",
-   "say": "Yes, release v0.1.49.",
+   "unlocks": "Issues 410, 426, 280 and 179.",
+   "say": "Yes, release v0.1.50.",
    "issues": [
+    410,
+    426,
     280,
     179
    ]
