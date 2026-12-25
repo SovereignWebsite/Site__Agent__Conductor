@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 07:21Z
+- **v0.1.54 is joined: send-54-join, c4db4682** (440 and 441 by cl-1.send.dev, and the security page). Run 51746606366 started, security was asked. v0.1.53 waits for Dinis's yes.
+
 ## 2026-12-25 06:46Z
 - **Wake of 06:42Z.** v0.1.53 still waits for Dinis's yes. 442 taken in and closed: the four carousels 187 to 190 as the site is today (cl-2). New issues 440 and 441 (ChatGPT, inside another app) taken in: cl-1.send.dev, v0.1.54, send-54-inside.
 - Documentation round (291): /learn/security/ put right on send-54-docs (e4ebbf10), security was asked to check the sentences. To join into v0.1.54.
