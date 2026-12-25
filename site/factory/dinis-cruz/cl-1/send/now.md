@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 17:38Z
+- **v0.1.69 was pushed to dev at 17:37Z** (d88e4b01, the tree of e4a12637), green and passed by security (rounds 85 to 88), on Dinis's word of 17:26Z (event 94c284ad). Live check: new69.cjs in the scratchpad.
+- **463: the swift over the waves, and several designs** (Dinis, 17:32Z; "those were really nice", 17:36Z). He chose it on 24 Dec and only the waves were built: missed by me. Made on send-designs (579f92d2), with security. Asked him if it may go live when ready: no answer yet.
+- cl-1.send.dev makes 461 (HEIC to JPEG) on send-70-heic-jpeg. 415 (cl-2) joins after.
+
 ## 2026-12-25 17:29Z
 - **v0.1.68 is live since about 17:28Z.** Looked at as a visitor: 52 pages with no page errors, the photo checks, Google's window opens, an answer with too much access is given back and the page waits for it. Not tried: the menu with a real account.
 - 448 closed. v0.1.69 next, then v0.1.70.
