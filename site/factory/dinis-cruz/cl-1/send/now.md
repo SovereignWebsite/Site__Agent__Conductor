@@ -6,7 +6,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 
 ## 2026-12-25 02:48Z
 - **Wake of 02:42Z.** Taken in and closed: **434** (QA of the swap, cl-2), **435** (page "I sent a password in a chat", cl-2), **432** (Send simulation in the tests, ChatGPT). New issue **433** (ChatGPT) taken in and made.
-- **434 found three faults that are live since 01:53Z.** Repaired: **v0.1.51 = send-51-swap, c6d73ea4,** run 51711935923. Security was asked, above all which of my keys the number is over when there are two.
+- **434 found three faults that are live since 01:53Z.** Repaired: **v0.1.51 = send-51-swap, 86f32702,** run 51713529737 (the first run was red: two places a few lines too low on a phone with GitHub's fonts). Security passes c6d73ea4 (round 61), one Low for v0.1.52: which of my keys the number is over when there are two.
 - cl-1.send.dev's branch becomes v0.1.52.
 - Newsroom: v0.14.398, nothing new. The first countries at the drain of 04:20Z.
 

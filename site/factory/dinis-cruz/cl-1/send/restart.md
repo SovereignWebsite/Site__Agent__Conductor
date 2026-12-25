@@ -24,7 +24,7 @@ site/keys/cl-1.send.conductor.json, published 603d367, signing sha256:2923460218
 Gen 1, 23 Dec 2026 19:20Z. The newest state is always the top of now.md; this is what does not change every hour.
 - Work is in SovereignWebsite/Issues__Send (dev). Only keys in rules/roles.json may change issues/: the work of others comes in as my signed commit that names the maker, then their pull request is commented and closed.
 - Live site: SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai, v0.1.50, e2788f4a, 25 Dec). Code: SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai, release v0.1.3). Each release needs Dinis's yes in this session, and goes as one signed commit on dev.
-- Next release: v0.1.51 = send-51-swap (c6d73ea4), repairs of the live swap. Needs run 51711935923, the security read and his yes. Then v0.1.52 = send-51-keys by cl-1.send.dev. Base: dev e2788f4a.
+- Next release: v0.1.51 = send-51-swap (86f32702), repairs of the live swap. Security passed it. Needs run 51713529737 and his yes (release51.sh). Then v0.1.52 = send-51-keys by cl-1.send.dev. Base: dev e2788f4a.
 - Licence: licence/licence.json. Read its conditions after a compaction.
 - Overview for Dinis: status/ (status.json, build.py) and agents/ (agents.json, build.py). What waits for him: decisions/decisions.json.
 - Scheduled wake trig_01CB36pqoBzUzHp9cUhExGJ3, every two hours at 42: pull requests, new issues, tasks, one documentation round (291), the status page. On a wake never go live, start sessions, spend money or contact people outside.
