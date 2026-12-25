@@ -6,13 +6,13 @@
    "issue": 418,
    "who": "cl-1.send.dev",
    "what": "Send a file: see it, watch it go, and hand it over as a picture with its key",
-   "state": "live. Waits for the yes in v0.1.53: /keys/ makes the picture of a sent file again"
+   "state": "live. Waits for the yes in v0.1.54: /keys/ makes the picture of a sent file again"
   },
   {
    "issue": 410,
    "who": "cl-1.send.conductor, with cl-2",
    "what": "Two drags, and you can talk: swap keys with somebody, then send them anything",
-   "state": "live. Three repairs from account B's test wait for the yes in v0.1.53"
+   "state": "live. Three repairs from account B's test wait for the yes in v0.1.54"
   },
   {
    "issue": 416,
