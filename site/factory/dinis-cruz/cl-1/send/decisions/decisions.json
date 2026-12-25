@@ -13,7 +13,7 @@
     "\"Paste picture\" on the home page and on Open: copy it in the chat, and paste it. After a file is saved in Drive, the page says \"Now share this picture\", with the buttons first.",
     "A photo that is opened on the home page no longer stands on a grey box: you saw it on your iPhone.",
     "From our tools, a password can be saved as an encrypted file, or encrypted for one person.",
-    "The page of what exists begins with three short lists. v0.1.62 is green and security passed it, but its photo tool can say \"Nothing in it\" when names or a place are there. v0.1.63 repairs that. Its checks at GitHub and the security read are still running, and nothing goes live before both pass."
+    "The page of what exists begins with three short lists. v0.1.62 is green and security passed it, but its photo tool can say \"Nothing in it\" when names or a place are there. v0.1.63 repairs that. All its checks at GitHub are green, and security passed it."
    ],
    "why": "You asked for it today. Until it is live, a photo still goes out with its place.",
    "unlocks": "Issues 280, 291, 415, 448, 450, 451, 452 and 455.",

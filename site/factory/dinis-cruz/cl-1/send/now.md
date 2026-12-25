@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 14:51Z
+- **v0.1.63 (f460563b) is green, all jobs, and passes security (round 77). It waits only for Dinis's yes** (release63.sh). It holds v0.1.57 to v0.1.62. v0.1.64 is still being checked.
+
 ## 2026-12-25 14:49Z
 - **The photo tool in v0.1.61 and v0.1.62 can say "Nothing in it" when names or a place are in a photo outside Exif** (found by cl-2.send.conductor with ExifTool, pull request 457). Sending is not affected. Repaired in **v0.1.63** (send-63-join, f460563b, with 455): run 51801673146 and the security read are under way. So v0.1.63 is the one to release, not v0.1.62.
 - **v0.1.64** (send-64-join, 56c434d6): What you sent, /sent/ (448 point 4, cl-2, pull request 456): run 51802178099 under way.
