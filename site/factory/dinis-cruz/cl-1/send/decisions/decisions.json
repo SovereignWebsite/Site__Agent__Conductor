@@ -6,6 +6,24 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.1.58 live: what you open looks right on a phone, and more from the tools",
+   "context": [
+    "A photo that is opened on the home page no longer stands on a grey box: you saw it on your iPhone.",
+    "From our tools, a password can be saved as an encrypted file, or encrypted for one person.",
+    "The page of what exists begins with three short lists. All checks are green, and security passed all of it."
+   ],
+   "why": "Each release is yours to decide.",
+   "unlocks": "Issues 280, 291 and 415.",
+   "say": "Yes, release v0.1.58.",
+   "issues": [
+    280,
+    291,
+    415
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "The logo in motion: may it play while a file is sent",
    "context": [
     "ChatGPT made it: the bird folds, turns into dots that cross, and comes together again: https://raw.githubusercontent.com/SovereignWebsite/Issues__Send/dev/issues/send-348/work/cg-1/fold-motion/swoosh.jpg",
