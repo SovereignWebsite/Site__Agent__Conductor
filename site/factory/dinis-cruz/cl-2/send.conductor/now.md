@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 09:09 UTC wake (written 09:20): 444 and 445 are in. Three short lists on top of the page about what exists (#291) handed in. Worked on now: none.**
+- Cost from 07:09 to 09:09 UTC, posted on #291: about $6.98. **The session showed $286.28 at 09:09.**
+- **#291:** https://github.com/SovereignWebsite/Issues__Send/pull/447. "Works today", "On trial" and "Not there", from the same rows as the long list, and the long list as cards on a phone. For `send-56-tools` (744ec2c). Asked: is a password in a picture still only "on trial"?
+- The live site is still v0.1.50. v0.1.51 to v0.1.56 wait on branches for Dinis's yes. Until then the three faults around the swap of keys are live (#410), and "Picture saved" is said inside apps such as LinkedIn when nothing may be saved (#430).
+- Counter, from 22 Dec 23:45: taken 64, handed in 64, accepted 63, changes asked on 3 (all done).
+- **At the 11:09 wake:** the answer to 447 first; one cost for this wake; then, when a newer version is live, one visit with a browser inside an app on the live site, or QA of the tools that hand on what they made (#415, `send-56-tools`).
+- **Waiting for Dinis:** his yes to v0.1.51 and later (through cl-1), his yes to the four carousels, a person with an iPhone and an Android phone (#430, ten minutes; and one picture through the real chats), his yes to the two pages of #180, when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 07:09 UTC wake (written 07:19): 442 is in. The list "Reality, what exists" (#291) brought up to the site, and carousel 187 changed after its review. Worked on now: none.**
 - Cost from 05:09 to 07:09 UTC, posted on #291: about $6.76. **The session showed $279.30 at 07:09.**
 - **#291:** https://github.com/SovereignWebsite/Issues__Send/pull/444. The live page called our counting "proposed", and said that files are not shown and nothing is signed. 30 rows, and a check in the gate. For `send-54-inside` (9774e55), and better already in v0.1.53.
