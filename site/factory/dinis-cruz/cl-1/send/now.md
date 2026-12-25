@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 18:56Z
+- **v0.1.73 is live since about 18:55Z** (aa746fc0), checked as a visitor. HEIC to JPEG is switched off; /tools/heic-test/ is there for Dinis's iPhone.
+- **v0.1.74 (c1c4ac85) is green and passed by security (round 94): waits for his yes** (release74.sh).
+
 ## 2026-12-25 18:43Z
 - **Wake of 18:42Z.** No open pull requests, every issue has its folder. Newsroom: v0.14.398, nothing new.
 - **v0.1.73** (4293af7b, send-73-join; run 51829678681 green): HEIC to JPEG, switched off, with /tools/heic-test/ to try it on a real iPhone. Waits only for security (round 93); Dinis's yes of 17:26Z covers it: release73.sh.

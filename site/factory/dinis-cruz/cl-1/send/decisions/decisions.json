@@ -1,8 +1,38 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T18:21Z",
+ "checked_at": "2026-12-25T18:56Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.1.74 live: from Make a password on to your own Google Drive",
+   "context": [
+    "Under the picture of a password that you made: \"Or send it as a file that you can take back\", through your Google Drive, or our server with an access key. Six new words are chosen already, and nothing is sent before the press.",
+    "All checks at GitHub are green, and security passed it (round 94)."
+   ],
+   "why": "Every tool ends in sending: you asked for it on 24 December.",
+   "unlocks": "Issue 415.",
+   "say": "Yes, release v0.1.74.",
+   "issues": [
+    415
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Try HEIC to JPEG on your iPhone",
+   "context": [
+    "https://send.sgit.ai/tools/heic-test/ takes a photo of your own, and says what Safari made of it. Nothing of the photo leaves the page.",
+    "Choose the photo from the Files app, so that iOS does not change it to a JPEG first. Then \"Copy the results\", and paste them in my session."
+   ],
+   "why": "Only a real iPhone can show it.",
+   "unlocks": "Issue 461: a HEIC goes out as a JPEG.",
+   "say": "Here are the results.",
+   "issues": [
+    461
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -253,7 +283,7 @@
    "when": "2026-12-25 17:29 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
-   "text": "v0.1.66, v0.1.68, v0.1.69 and v0.1.72 are live. A HEIC as a JPEG (issue 461) goes live when it is green and passed by security, and is switched on after a try on a real iPhone."
+   "text": "v0.1.66, v0.1.68, v0.1.69, v0.1.72 and v0.1.73 are live. A HEIC as a JPEG (issue 461) is there, and is switched on after a try on a real iPhone."
   },
   {
    "when": "2026-12-24 18:51 UTC",
