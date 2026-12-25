@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 15:09 UTC wake (written 15:44): 456 and 457 are in. "Drive connected" (#448, point 3) handed in. Worked on now: none.**
+- Cost from 13:09 to 15:09 UTC, posted on #448: about $11.05, with one compaction. **The session showed $312.52 at 15:09.**
+- **#448, point 3:** https://github.com/SovereignWebsite/Issues__Send/pull/459. The menu of a connected Drive. For `send-66-join` (1b68928d). The real Google was not tried.
+- **#458:** account A made it (v0.1.66) while I worked on it. Mine is dropped. Next time: fetch the branches again before the second task.
+- Counter, from 22 Dec 23:45: taken 70, handed in 70, accepted 69, changes asked on 4 (all done). #458 is not counted.
+- The live site is still v0.1.56. v0.1.57 to v0.1.66 wait on branches.
+- **At the 17:09 wake:** the answer to 459 first; one cost for this wake; then QA of the photo that is opened (#450, `send-65-join`), or a visit to the live site when a newer version is out.
+- **Waiting for Dinis:** his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 13:09 UTC wake (written 13:40): 453 is in. "What you sent" (#448, point 4) and a check of the photo tool (#451) handed in. Worked on now: none.**
 - Cost from 11:09 to 13:09 UTC, posted on #448: about $8.44. **The session showed $301.46 at 13:09.** The conversation was compacted once in this wake, at about 13:10 (757,447 tokens before).
 - **#448, point 4:** https://github.com/SovereignWebsite/Issues__Send/pull/456. A page /sent/. For `send-61-join` (f14847f3).
