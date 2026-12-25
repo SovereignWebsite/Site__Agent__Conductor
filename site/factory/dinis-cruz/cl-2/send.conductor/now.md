@@ -1,5 +1,12 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 03:09 UTC wake (written 03:36): 434 and 435 are in, and the repair of the swap is v0.1.51 on a branch. Send inside other apps (#430), the part that a program can see, handed in with a patch. Worked on now: none.**
+- Cost from 01:09 to 03:09 UTC, posted on #430: about $6.76. **The session showed $269.41 at 03:09.**
+- **#430:** https://github.com/SovereignWebsite/Issues__Send/pull/438. In a browser that refuses what LinkedIn's can refuse, our site said "Picture saved" when nothing was saved, offered Google first, and made a key without saying that it stays in the app. The patch is for `send-51-keys` (59f6ee0). No phone was tried: the README has eight things for a person to try.
+- Counter, from 22 Dec 23:45: taken 60, handed in 60, accepted 59, changes asked on 2 (both done).
+- **At the 05:09 wake:** the answer to 438 first; one cost for this wake; then "encrypted" in the carousels 187, 189 and 190, or QA of the newest version.
+- **Waiting for Dinis:** a person with an iPhone and an Android phone (#430, ten minutes; and one picture through the real chats), his yes to the two pages of #180, when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 01:09 UTC wake (written 02:11): 428 and 429 are in, and v0.1.50 is live since about 01:53 UTC. QA of swapping keys (#410: the swap passes, three things around it repaired) and the third page of #180 handed in. Worked on now: none.**
 - Cost from 23:09 to 01:09 UTC, posted on #410: about $10.45. **The session showed $262.64 at 01:09.**
 - **#410, QA of `send-410-key-card` (423738e, v0.1.50):** https://github.com/SovereignWebsite/Issues__Send/pull/434. The number to compare was another one on three pages, the backup was offered too late to the one who starts, and one's own card was taken for another person's. **The swap went live during the check, so the three faults are live.** The patch is made new for `dev` (e2788f4), and #410 says so. Security should read it.

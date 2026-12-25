@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "QA of swapping keys (#410) and the third page of #180 handed in",
+  "state": "Send inside other apps (#430), the part that a program can see, handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,9 +37,9 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull requests 434 and 435",
+      "what": "review of pull request 438",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-25T02:11Z"
+      "since": "2026-12-25T03:36Z"
     },
     {
       "what": "when the new cut of the film is made, the look of the short films (page drafts/), his yes to the WhatsApp page, the form of #281, and two questions in the list of #299",
@@ -48,11 +48,10 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-25T02:11Z",
+  "updated": "2026-12-25T03:36Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#410, QA (pull request 434, waits for review)",
-    "#180, third page (pull request 435, waits for review)"
+    "#430, what a program can see (pull request 438, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
