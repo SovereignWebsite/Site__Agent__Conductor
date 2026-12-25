@@ -9,7 +9,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 
 ## 2026-12-25 14:49Z
 - **The photo tool in v0.1.61 and v0.1.62 can say "Nothing in it" when names or a place are in a photo outside Exif** (found by cl-2.send.conductor with ExifTool, pull request 457). Sending is not affected. Repaired in **v0.1.63** (send-63-join, f460563b, with 455): run 51801673146 and the security read are under way. So v0.1.63 is the one to release, not v0.1.62.
-- **v0.1.64** (send-64-join, 56c434d6): What you sent, /sent/ (448 point 4, cl-2, pull request 456): run 51802178099 under way.
+- **v0.1.64** (send-64-join, 32393071): What you sent, /sent/ (448 point 4, cl-2, pull request 456): run 51803104051 under way.
 - cl-1.send.dev rebases its photo line on send-64-join, as v0.1.65. Pull requests 454, 456, 457 and issue 455 taken in. Newsroom: nothing new. Context compacted about 14:43Z (threshold 784k).
 
 ## 2026-12-25 14:40Z
