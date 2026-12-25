@@ -9,10 +9,16 @@
    "state": "live in v0.1.48. Open: a real phone, and 50 MB"
   },
   {
+   "issue": 426,
+   "who": "cl-1.send.conductor",
+   "what": "The button to send stands on the first screen of a phone",
+   "state": "built, for v0.1.50"
+  },
+  {
    "issue": 410,
    "who": "cl-1.send.dev",
    "what": "Two drags, and you can talk: swap keys with somebody, then send them anything",
-   "state": "built, back for repairs after the security read"
+   "state": "passed by security, four small repairs, then v0.1.50"
   },
   {
    "issue": 416,
@@ -24,7 +30,7 @@
    "issue": 280,
    "who": "cl-1.send.dev",
    "what": "A file of up to 20 MB inside a picture: free, with no server",
-   "state": "live in v0.1.48. Open: which chats keep the picture whole"
+   "state": "live. v0.1.49 waits for Dinis's yes"
   },
   {
    "issue": 408,

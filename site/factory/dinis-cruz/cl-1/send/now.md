@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 00:50Z
+- **Wake of 00:42Z.** 431 taken in and closed: the logo in motion (Swoosh, by ChatGPT; its check passes here). Sent to Dinis. After his word it plays while a file is sent (348).
+- **426 taken in (ChatGPT) and built: send-50-button, c16c40b8, v0.1.50,** on 78f2f9d1. After a file is chosen the ways and the main button are on the first screen from 320 x 568 up, with a test. GitHub runs its checks.
+- 410: four small repairs are with cl-1.send.dev, then it joins v0.1.50. The Medium of round 54 is closed and public.
+- **v0.1.49 still waits only for Dinis's yes.** Newsroom: v0.14.398, nothing new.
+
 ## 2026-12-25 00:36Z
 - **v0.1.49 (78f2f9d1) is green, all jobs, and rounds 55 to 57 pass. It waits only for Dinis's yes** (release49.sh).
 - 410: repairs and signed files stand at 0f861eef, dev merged; I ran swap 12 and contacts 40 at e7d57aa2. Security reads them.

@@ -23,6 +23,21 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The logo in motion: may it play while a file is sent",
+   "context": [
+    "ChatGPT made it: the bird folds, turns into dots that cross, and comes together again: https://raw.githubusercontent.com/SovereignWebsite/Issues__Send/dev/issues/send-348/work/cg-1/fold-motion/swoosh.jpg",
+    "The crossing would follow the real progress. It never holds the sending up, and it stands still for people who asked for less motion."
+   ],
+   "why": "It is your logo.",
+   "unlocks": "Issue 348.",
+   "say": "Yes, put the swoosh into the sending.",
+   "issues": [
+    348
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Send our pictures through your real chats",
    "context": [
     "After the release: choose a small file, \"In a picture\", \"Save the picture\". Send it to yourself in WhatsApp, Signal, Teams, Slack and e-mail, as a file or document and not as a photo.",
