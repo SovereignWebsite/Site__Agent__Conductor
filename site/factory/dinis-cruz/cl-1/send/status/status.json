@@ -3,10 +3,28 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
-   "issue": 450,
+   "issue": 467,
    "who": "cl-1.send.dev",
-   "what": "A photo goes out without the place where it was taken, and a tool to see and remove such data",
-   "state": "450 is built (v0.1.60) and being checked; the tool, 451, is being made"
+   "what": "See what is in a file: Markdown as a page, CSV as a table, a gallery, folders as a tree",
+   "state": "v0.1.77 is ready and waits for Dinis; the tree, v0.1.78, is being checked"
+  },
+  {
+   "issue": 415,
+   "who": "cl-2.send.conductor",
+   "what": "From Make a password on to your own Google Drive, or our server",
+   "state": "made; goes live with v0.1.77"
+  },
+  {
+   "issue": 461,
+   "who": "cl-1.send.dev",
+   "what": "A photo of an iPhone goes out as JPEG",
+   "state": "built and switched off. Waits for a try on a real iPhone"
+  },
+  {
+   "issue": 311,
+   "who": "cl-2.send.conductor",
+   "what": "A trial copy of all of Send, with nothing real behind it",
+   "state": "made; security reads it, and its address waits for Dinis"
   },
   {
    "issue": 418,
@@ -24,7 +42,7 @@
    "issue": 416,
    "who": "cl-1.send.conductor",
    "what": "The Video Recorder and the Narrated Review come to Send, each with \"send it\" at the end",
-   "state": "planned after the release, with 415"
+   "state": "planned next"
   },
   {
    "issue": 280,
@@ -75,12 +93,6 @@
    "state": "waits for the control key from Dinis"
   },
   {
-   "issue": 287,
-   "who": "cl-1.send.dev",
-   "what": "Send's server in a repository of its own. The code is moved, nothing is deployed",
-   "state": "first step done"
-  },
-  {
    "issue": 206,
    "who": "cl-1.send.dev made it",
    "what": "Counting on every page. Live and tried",
@@ -91,12 +103,6 @@
    "who": "ChatGPT and account B. Account A waits for a limit of credits",
    "what": "Infographics and animations that explain Send",
    "state": "all six ideas are in. Dinis picks a look"
-  },
-  {
-   "issue": 299,
-   "who": "cl-1.send.dev",
-   "what": "Only pictures, no links. Step 2 is live. Step 3: the note between two pages lives one minute (v0.1.42)",
-   "state": "made and read, being joined"
   }
  ],
  "not_free": {
