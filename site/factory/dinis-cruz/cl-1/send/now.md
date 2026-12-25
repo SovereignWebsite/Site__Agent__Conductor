@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 10:34Z
+- **v0.1.56 is live since about 10:27Z** (1a471311), looked at as a visitor: 50 pages at 390, no page errors; password from the tool to another browser; UUID; inside "LinkedIn" (simulated); the swap in 18 s; the button at 320 x 568 ends at 556.
+- **Dinis on his iPhone: "the image workflow (with and without the pass phrase worked great)"**, a photo of 7.35 MB. His screenshot showed a bare button behind the opened photo: repaired in v0.1.57 (21eb2628, run 51771224341).
+- Closed: 433, 436, 437, 439, 440, 441. Taken in: 446, 447. The page with the numbers is online, and he likes it.
+
 ## 2026-12-25 10:21Z
 - **v0.1.56 pushed to dev at 10:18Z** (1a471311), on Dinis's "Yes can you put it live" (event b80004ca). The checks and the deploy run; the live check comes after.
 - He asked for a page with the work of the last 8 or 24 hours and its numbers: activity/, counted from Git and GitHub by activity/build.py, again at every wake.
