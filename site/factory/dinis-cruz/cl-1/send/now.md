@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 22:51Z
+- **Dinis tried two ways on a real device with v0.1.81:** a file inside a picture (came whole through this chat) and Google Drive with his own account, opened on an iPad: both work. Left: HEIC shown in Safari, /tools/heic-test/, Paste. Nothing of his photos is kept.
+
 ## 2026-12-25 22:45Z
 - **Wake of 22:42Z.** No open pull requests, every issue has its folder. Newsroom: v0.14.398, nothing new. Documentation (291): the page for agents followed step by step on the live site, works; two old sentences put right on send-200-join. Its new run: 51859342336.
 
