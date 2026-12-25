@@ -6,13 +6,13 @@
    "issue": 467,
    "who": "cl-1.send.dev",
    "what": "See what is in a file: Markdown as a page, CSV as a table, a gallery, folders as a tree",
-   "state": "v0.1.77 is ready and waits for Dinis; the tree, v0.1.78, is being checked"
+   "state": "v0.1.78 is ready and waits for Dinis"
   },
   {
    "issue": 415,
    "who": "cl-2.send.conductor",
    "what": "From Make a password on to your own Google Drive, or our server",
-   "state": "made; goes live with v0.1.77"
+   "state": "made; goes live with v0.1.78"
   },
   {
    "issue": 461,

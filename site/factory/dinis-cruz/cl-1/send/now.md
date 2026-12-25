@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 20:48Z
+- **v0.1.78 (30deaecb) is green, all jobs, and passes security (rounds 94 to 100). It waits only for Dinis's yes** (release78.sh); it holds v0.1.74 to v0.1.77. Account B is asked for five things before the trial copy has an address (311).
+
 ## 2026-12-25 20:43Z
 - **Wake of 20:42Z.** No open pull requests, every issue has its folder. Newsroom: v0.14.398, nothing new. Documentation (291): the quick start of api.send.sgit.ai tried word for word in the trial copy: works; it does not say how to get an access token. The status page is up to date.
 
