@@ -6,6 +6,23 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.1.49 live: a repair, and the country",
+   "context": [
+    "When a chat turns a file picture into a photo, the file is gone. The live page offers to send that photo on, and does not say so. The new version does.",
+    "The counting says the country, as you asked: two letters from the time zone of the browser.",
+    "The checks and the security read run. It goes live only after both pass."
+   ],
+   "why": "Each release needs your yes.",
+   "unlocks": "Issues 280 and 179.",
+   "say": "Yes, release v0.1.49.",
+   "issues": [
+    280,
+    179
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Send our pictures through your real chats",
    "context": [
     "After the release: choose a small file, \"In a picture\", \"Save the picture\". Send it to yourself in WhatsApp, Signal, Teams, Slack and e-mail, as a file or document and not as a photo.",
@@ -173,10 +190,10 @@
    "title": "Questions I am going through with you",
    "context": [
     "At a computer, issue 53: in the settings of Issues__Send, set Issues to \"Collaborators only\". No agent can do it.",
-    "By voice, issue 179: do we count the country of visitors? And the five sentences on privacy.",
     "By voice, issue 83: what each action on Send costs.",
     "By voice, issue 17: five questions on sealed access keys.",
-    "By voice: may cl-3.send.pm's key be added, so that it can also look after the issue folders?"
+    "By voice: may cl-3.send.pm's key be added, so that it can also look after the issue folders?",
+    "Issue 179: do you agree with the five sentences for the first page? The country is decided."
    ],
    "why": "Only you can answer these.",
    "unlocks": "The meter on Send (84) and sealed access keys (33).",

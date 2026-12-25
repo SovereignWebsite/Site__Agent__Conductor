@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 00:24Z
+- **The country is counted from v0.1.49 on** (Dinis, 00:20Z, in cl-1.observability's session, read there: "Yes turn country on"): two letters from the time zone, the closed pages without it. In send-49-photo, **2569a3c7**, run 51693451419. Security was asked. release49.sh is ready and needs his yes.
+- Signed files of 410 handed in (52a19fe4). The repairs of round 54 come first; cl-1.send.dev was asked again.
+
 ## 2026-12-25 00:21Z
 - **v0.1.49 is started: send-49-photo, e1affe8d,** on dev 85ccdf26. cl-2 found that somebody who gets a photo of a file picture is offered to send it on, on the live home page. Repaired, with right words about the access key on the home page. Run 51693012008, security was asked.
 - 427, 428, 429 taken in and closed. Next from cl-2's list: the main button back onto the first screen (846 to 896 px now), and one line to go with a file picture.
