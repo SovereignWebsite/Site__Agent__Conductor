@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 04:09Z
+- **v0.1.52 is joined: send-52-join, a528200d** (cl-1.send.dev's send-51-keys 48dca16e, with the version): the picture of a sent file again on /keys/, a link and a picture signed, account B's last points, and round 61's Low (a contact remembers which of my keys was used). Run 51722183420, security was asked for the whole.
+- v0.1.51 waits for Dinis's yes. If v0.1.52 passes before he is back, both can go as one.
+
 ## 2026-12-25 03:05Z
 - **v0.1.51 (86f32702) is green, all jobs, and passes security (round 61). It waits only for Dinis's yes** (release51.sh).
 
