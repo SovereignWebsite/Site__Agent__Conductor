@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:54Z
+- **Dinis: "And yes prepare v0.2.0"** (59). On send-200-release (0e88fe2b, on v0.1.80, not checked at GitHub yet): tools/release.py, release.yml, a rule in ci.yml, releases/v0.2.0.md. Order: v0.1.81 live, only repairs, his try on an iPhone, v0.2.0 on dev, pull request into main, HIS YES before the merge. SVG (v0.1.82) stays out.
+- **v0.1.80 was pushed to dev at 21:52Z (c12661d6)** on his yes; live check follows (live-md, live-gal, live-csv).
+- He asked where the films for review are: cl-2/send.conductor/drafts/ (Send) and studio.agents.sovereignweb.site/productions/pipeline/ (Studio, last updated 3 Dec).
+
 ## 2026-12-25 21:53Z
 - v0.1.81 waits: security (round 105) passes it with one point to put right first, with cl-1.send.dev (its details stay in the messages). Its run is cancelled, a new one comes with the repair. v0.1.80 goes first, when run 51852108294 is green.
 - The trial copy (311) is on send-83-twin of the site's repository (79a6c888) for security to read. v0.2.0: asked Dinis if I may prepare it (59).
