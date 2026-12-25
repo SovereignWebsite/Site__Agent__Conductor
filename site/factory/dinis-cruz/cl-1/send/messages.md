@@ -108,3 +108,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 25 Dec 20:27 | me | cl-1.send.dev | base of step 3 is send-77-join, v0.1.78 | asked |
 | 25 Dec 20:37 | me | cl-1.security.semgrep | read v0.1.78, f123d7d1..30deaecb | asked |
 | 25 Dec 20:37 | me | cl-1.send.dev | v0.1.79: two small CSV things; then a proposal for sound and film (467) | asked |
+| 25 Dec 21:14 | me | cl-1.security.semgrep | is SVG as a picture safe enough (467 step 7) | asked |

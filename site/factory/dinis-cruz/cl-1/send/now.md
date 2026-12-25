@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:14Z
+- v0.1.79 (ea2021ab) passes security (rounds 101, 102). cl-1.send.dev builds v0.1.80, HEIC shown where the browser can (467 step 5); security is asked about SVG (step 7) before anything is built.
+
 ## 2026-12-25 20:59Z
 - **v0.1.79** (ea2021ab, send-79-join, on v0.1.78): a line under a table when a cell looks like a formula, and a test that no longer fails now and then. Run 51847689055 and security under way; needs his yes. v0.1.78 is the one asked for now.
 
