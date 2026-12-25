@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:56Z
+- My commit e043be4f in Issues__Send has no Agent and Account lines, so its check account-and-agent says FAIL from now on (11 pass, 1 fail). It reads all of the history. Not hidden and not worked round: a list of known exceptions with their reason is Dinis's to allow.
+
 ## 2026-12-25 21:54Z
 - **Dinis: "And yes prepare v0.2.0"** (59). On send-200-release (0e88fe2b, on v0.1.80, not checked at GitHub yet): tools/release.py, release.yml, a rule in ci.yml, releases/v0.2.0.md. Order: v0.1.81 live, only repairs, his try on an iPhone, v0.2.0 on dev, pull request into main, HIS YES before the merge. SVG (v0.1.82) stays out.
 - **v0.1.80 was pushed to dev at 21:52Z (c12661d6)** on his yes; live check follows (live-md, live-gal, live-csv).
