@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 00:20Z
+- **v0.1.48 is live since about 00:15Z, 25 December** (dev 85ccdf26, the tree of a4f73059), on Dinis's "Yes please" of 00:07Z. Before it: v0.1.45, 43e74359.
+- **Looked at as a visitor:** 48 pages at 390 and 1280, no errors; a password from home to home, also made smaller; "Save the picture" works again; a file of 2 MB in a picture, there and back on two browsers, the same byte for byte; a zip; the sign-in page of Google. Not tried: a real upload to Google, Safari, a real phone, a real chat, a browser inside an app.
+- Dinis asked at 00:10Z (with a picture of v0.1.45 inside the LinkedIn app) if the link with the key and the QR code change: yes, with this release. His picture holds a working QR code: not published. New task **430:** Send inside another app.
+- Noted on 418, 280, 348, 406, 299, 399; 420 closed. 410 is with cl-1.send.dev for repairs.
+
 ## 2026-12-25 00:03Z
 - **410: one number for two people** (d358315a: 40 digits, both see the same). Security round 54: the swap goes back for repairs before anything else; cl-1.send.dev has them. Nothing of it is live or in v0.1.48. Signed files come after that.
 - v0.1.48 (a4f73059) waits only for Dinis's yes.
