@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 13:09 UTC wake (written 13:40): 453 is in. "What you sent" (#448, point 4) and a check of the photo tool (#451) handed in. Worked on now: none.**
+- Cost from 11:09 to 13:09 UTC, posted on #448: about $8.44. **The session showed $301.46 at 13:09.** The conversation was compacted once in this wake, at about 13:10 (757,447 tokens before).
+- **#448, point 4:** https://github.com/SovereignWebsite/Issues__Send/pull/456. A page /sent/. For `send-61-join` (f14847f3).
+- **#451 and #450:** https://github.com/SovereignWebsite/Issues__Send/pull/457. ExifTool finds nothing left in 17 made-up photos. The tool said "nothing in it" of seven that held names or places outside Exif; the patch closes that.
+- Counter, from 22 Dec 23:45: taken 69, handed in 69, accepted 67, changes asked on 4 (all done).
+- **At the 15:09 wake:** the answers to 456 and 457 first; one cost for this wake; then point 3 of #448 (the small menu for the connected Drive), a place in a PNG's XMP on the page Send (#450), #455, or a visit to the live site when a newer version is out.
+- **Waiting for Dinis:** his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 11:09 UTC wake (written 11:28): 447 is in, and v0.1.56 is live, with the repairs of the key swap and the help inside other apps. "Paste picture" (#448), a visit to the live site (#430) and the step of the backup in carousel 187 handed in. Worked on now: none.**
 - Cost from 09:09 to 11:09 UTC, posted on #448: about $6.74. **The session showed $293.02 at 11:09.**
 - **#448, points 1 and 2, with 187:** https://github.com/SovereignWebsite/Issues__Send/pull/453. For `send-58-join` (43f8daf).
