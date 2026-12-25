@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 23:46Z
+- **v0.2.1 = f3d2e56a** (send-201-join): round 113 repaired, an allow-list for SVG. Run 51866242270 and security under way; release201.sh (base f4b6e4b5), only with Dinis's yes.
+
 ## 2026-12-25 23:26Z
 - Security round 113: the HEIC part of v0.2.1 passes, the SVG part needs one more round (details in the messages); with cl-1.send.dev, base send-201-join. v0.2.1 waits for it.
 - Issue 474 taken in (cg-1.send.design: file and Google Drive beside the picture in the password tools), asked of cl-2 after 473.
