@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-25 22:51Z
+- **Dinis, 22:51Z (event 5f7e0f6c): "Ok so we can do the 2.0 release".** Read as: v0.2.0, all of issue 59: live from dev when green (run 51859342336) and security passes (asked), then the pull request from dev into main, and its merge when its checks pass. He was told so. release200.sh is ready (base e8903f31, head 24bb79bb).
+
+## 2026-12-25 22:51Z
 - **Dinis tried two ways on a real device with v0.1.81:** a file inside a picture (came whole through this chat) and Google Drive with his own account, opened on an iPad: both work. Left: HEIC shown in Safari, /tools/heic-test/, Paste. Nothing of his photos is kept.
 
 ## 2026-12-25 22:45Z
