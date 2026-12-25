@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 16:00Z
+- **v0.1.68** (send-68-join, 5fc3de87): Drive connected (448 point 3, cl-2, pull request 459). Run 51810992155 and a security round under way; release68.sh. It holds v0.1.67.
+- HEIC module (baec1bb5 on send-66-heic) is built, connected to nothing, and with security. cl-2 asked for the rest of 415.
+
 ## 2026-12-25 15:57Z
 - **v0.1.66 is live since about 15:55Z** (da94c89d) on Dinis's "Yes go live" (event 88d352ac). Looked at as a visitor: 52 pages at 390 with no page errors; a made-up photo sent and opened, clean by Pillow, same dots; as it is, with the line for the one who opens it; the photo tool; Paste picture; /sent/ empty; the older checks. Not tried: a real phone, Safari.
 - 451, 452, 455 and 458 closed; 280, 291, 415, 448 and 450 noted.
