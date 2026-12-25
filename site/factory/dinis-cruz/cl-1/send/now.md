@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 13:19Z
+- **v0.1.61 (f14847f3) is green, all jobs, and passes security (round 75). It waits only for Dinis's yes** (release61.sh). It holds v0.1.57 to v0.1.60. cl-1.send.dev makes the second part of 451, v0.1.62.
+
 ## 2026-12-25 12:59Z
 - **v0.1.60 (0d007fe3) is green, all 76 jobs, and passes security (round 74). It waits only for Dinis's yes** (release60.sh). It holds v0.1.57 to v0.1.59.
 

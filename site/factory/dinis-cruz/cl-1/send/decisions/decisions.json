@@ -6,19 +6,21 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.60 live: a photo goes without the place where it was taken, and paste the picture you got",
+   "title": "Put v0.1.61 live: photos go without their place, a tool that shows what a photo says, and paste the picture you got",
    "context": [
     "The place, the time and the phone come off a photo before it is encrypted, by default. \"Send it as it is\" stays as a choice, and what cannot be cleaned (HEIC, movies, a zip) is told before the press on send.",
+    "New tool: drop a photo, see the place, the time and the phone in it, and save a copy without them. Nothing leaves the page, and no map is loaded.",
     "\"Paste picture\" on the home page and on Open: copy it in the chat, and paste it. After a file is saved in Drive, the page says \"Now share this picture\", with the buttons first.",
     "A photo that is opened on the home page no longer stands on a grey box: you saw it on your iPhone.",
     "From our tools, a password can be saved as an encrypted file, or encrypted for one person.",
     "The page of what exists begins with three short lists. All checks are green, and security passed all of it."
    ],
    "why": "You asked for it today. Until it is live, a photo still goes out with its place.",
-   "unlocks": "Issues 280, 291, 415, 448 and 450.",
-   "say": "Yes, release v0.1.60.",
+   "unlocks": "Issues 280, 291, 415, 448, 450, 451 and 452.",
+   "say": "Yes, release v0.1.61.",
    "issues": [
     450,
+    451,
     280,
     291,
     415,
