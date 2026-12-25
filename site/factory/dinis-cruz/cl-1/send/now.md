@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:16Z
+- SVG as a picture (467 step 7): security says yes, with rules, now on the issue. cl-1.send.dev builds it as v0.1.81, after HEIC (v0.1.80).
+
 ## 2026-12-25 21:15Z
 - **v0.1.79 (ea2021ab) is green, all jobs, and passes security (rounds 94 to 102). It waits only for Dinis's yes** (release79.sh); it holds v0.1.74 to v0.1.78.
 
