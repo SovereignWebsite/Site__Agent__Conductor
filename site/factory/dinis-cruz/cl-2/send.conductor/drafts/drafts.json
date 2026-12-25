@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25 05:14 UTC",
+ "checked": "2026-12-25 07:19 UTC",
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "vault": {
   "api": "https://api.send.sgit.ai/v0.1.3/send/send-vault.js",
@@ -134,7 +134,7 @@
    "state": "New on 25 December. Is it still a yes?",
    "img": "img/187.jpg",
    "folder": "/187-public-keys-without-the-maths",
-   "about": "Six pictures, by Claude, with ChatGPT's kit. \"Encrypted\" in place of \"lock\", the new logo, and picture 4 names the choice as the site does today.",
+   "about": "Six pictures, by Claude, with ChatGPT's kit. ChatGPT reviewed it today, and pictures 3 to 6 have its words: first their key comes to you, and then your picture goes to them. \"Encrypted\" in place of \"lock\", and the new logo.",
    "issue": 187
   }
  ]

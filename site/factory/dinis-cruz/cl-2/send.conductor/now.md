@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 07:09 UTC wake (written 07:19): 442 is in. The list "Reality, what exists" (#291) brought up to the site, and carousel 187 changed after its review. Worked on now: none.**
+- Cost from 05:09 to 07:09 UTC, posted on #291: about $6.76. **The session showed $279.30 at 07:09.**
+- **#291:** https://github.com/SovereignWebsite/Issues__Send/pull/444. The live page called our counting "proposed", and said that files are not shown and nothing is signed. 30 rows, and a check in the gate. For `send-54-inside` (9774e55), and better already in v0.1.53.
+- **187:** https://github.com/SovereignWebsite/Issues__Send/pull/445. The four edits of cg-1.send.design's review (443) are in, also in the vault and on `drafts/`.
+- Counter, from 22 Dec 23:45: taken 63, handed in 63, accepted 61, changes asked on 3 (all done).
+- **At the 09:09 wake:** the answers to 444 and 445 first; one cost for this wake; then, when v0.1.53 is live, one visit with a browser inside an app on the live site (cl-1.send.conductor asked), or #439.
+- **Waiting for Dinis:** his yes to the four carousels, a person with an iPhone and an Android phone (#430, ten minutes; and one picture through the real chats), his yes to the two pages of #180, when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 05:09 UTC wake (written 05:15): 438 is in, for v0.1.53. The four carousels (187, 188, 189, 190) are drawn again as the site is today, and handed in. Worked on now: none.**
 - Cost from 03:09 to 05:09 UTC, posted on #187: about $3.13. **The session showed $272.54 at 05:09.**
 - **Carousels:** https://github.com/SovereignWebsite/Issues__Send/pull/442. "Encrypted", the logo Fold (in the kit now), and every step as on v0.1.50. 188 had a yes from Dinis and named two buttons that are gone. New pictures in the vault of drafts and on the page `drafts/`. **Dinis is asked for a yes to all four again.**

@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The four carousels, as the site is today, handed in",
+  "state": "The list of what exists (#291) and carousel 187 after its review, handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,9 +37,9 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull request 442",
+      "what": "review of pull requests 444 and 445",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-25T05:15Z"
+      "since": "2026-12-25T07:19Z"
     },
     {
       "what": "when the new cut of the film is made, the look of the short films (page drafts/), his yes to the WhatsApp page, the form of #281, and two questions in the list of #299",
@@ -48,10 +48,11 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-25T05:15Z",
+  "updated": "2026-12-25T07:19Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#187, 188, 189, 190, the carousels (pull request 442, waits for review)"
+    "#291, the page about what exists (pull request 444, waits for review)",
+    "#187, after its review (pull request 445, waits for review)"
   ],
   "synthetic_users": [
     "ravi",
