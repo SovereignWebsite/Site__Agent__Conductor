@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 17:49Z
+- **v0.1.69 is live since about 17:48Z**, looked at as a visitor: 52 pages with no page errors; a made-up HEIC sent and opened, clean, the same picture; one that we cannot read goes as it is, and is told; the photo checks of before.
+- v0.1.70 (7e29c519): the designs of 463. Waits for the run at GitHub and for Dinis's yes.
+- Dinis asked for pictures that hold an encrypted picture and its key, to test LinkedIn: four sent at 17:41Z, made up, no passphrase. Three hold a file whole (a JPEG of them loses it, and the page says so), one is a drawn secret (survives a JPEG 800 wide).
+
 ## 2026-12-25 17:38Z
 - **v0.1.69 was pushed to dev at 17:37Z** (d88e4b01, the tree of e4a12637), green and passed by security (rounds 85 to 88), on Dinis's word of 17:26Z (event 94c284ad). Live check: new69.cjs in the scratchpad.
 - **463: the swift over the waves, and several designs** (Dinis, 17:32Z; "those were really nice", 17:36Z). He chose it on 24 Dec and only the waves were built: missed by me. Made on send-designs (579f92d2), with security. Asked him if it may go live when ready: no answer yet.

@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T17:29Z",
+ "checked_at": "2026-12-25T17:49Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.1.70 live: the swift in the picture that holds a file, and a choice of designs",
+   "context": [
+    "You chose the swift over paper waves on 24 December, and only the waves were built. It is back, and it is what one gets.",
+    "\"Another design\" beside the finished picture: the swift at night or at dusk, the waves alone, or an own photo.",
+    "Security passed it. Its checks at GitHub are running."
+   ],
+   "why": "You asked for it today.",
+   "unlocks": "Issue 463.",
+   "say": "Yes, release v0.1.70.",
+   "issues": [
+    463
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -253,7 +269,7 @@
    "when": "2026-12-25 17:29 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "agent": "cl-1.send.conductor",
-   "text": "v0.1.66 and v0.1.68 are live. v0.1.69 (HEIC without its place) and v0.1.70 (HEIC as a JPEG, issue 461) go live when they are green and passed by security."
+   "text": "v0.1.66, v0.1.68 and v0.1.69 are live. A HEIC as a JPEG (issue 461) goes live when it is green and passed by security."
   },
   {
    "when": "2026-12-24 18:51 UTC",
