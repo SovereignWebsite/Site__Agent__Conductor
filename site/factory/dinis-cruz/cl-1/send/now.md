@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 15:57Z
+- **v0.1.66 is live since about 15:55Z** (da94c89d) on Dinis's "Yes go live" (event 88d352ac). Looked at as a visitor: 52 pages at 390 with no page errors; a made-up photo sent and opened, clean by Pillow, same dots; as it is, with the line for the one who opens it; the photo tool; Paste picture; /sent/ empty; the older checks. Not tried: a real phone, Safari.
+- 451, 452, 455 and 458 closed; 280, 291, 415, 448 and 450 noted.
+- v0.1.67 (3e2cc460) is green and passed by security (round 81): waits for his yes, small.
+
 ## 2026-12-25 15:40Z
 - **v0.1.67** (send-67-join, 3e2cc460): packed text of a PNG is read (450, cl-1.send.dev). Run 51808696219 and security round 81 under way; release67.sh. v0.1.66 stays ready. HEIC: a question about the gain map of newer iPhones is with security.
 
