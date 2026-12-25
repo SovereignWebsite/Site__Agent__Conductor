@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 00:53Z
+- **v0.1.50 is joined: send-50-button, b31014ee** = the swap of keys and signed secrets and files (410, e0ee724f, CI green there) + the button on a phone (426). Run 51697365256. Security is asked for what is new since 0f861eef.
+- v0.1.49 waits only for Dinis's yes. If v0.1.50 passes before that, both can go as one.
+
 ## 2026-12-25 00:50Z
 - **Wake of 00:42Z.** 431 taken in and closed: the logo in motion (Swoosh, by ChatGPT; its check passes here). Sent to Dinis. After his word it plays while a file is sent (348).
 - **426 taken in (ChatGPT) and built: send-50-button, c16c40b8, v0.1.50,** on 78f2f9d1. After a file is chosen the ways and the main button are on the first screen from 320 x 568 up, with a test. GitHub runs its checks.
