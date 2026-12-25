@@ -100,3 +100,6 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 25 Dec 06:45 | me | cl-1.send.dev | 440 and 441, v0.1.54 on send-54-inside | asked |
 | 25 Dec 06:50 | me | cl-1.security.semgrep | the sentences of /learn/security/, e4ebbf10 | asked |
 | 25 Dec 08:45 | me | cl-1.send.dev | 415 and the UUID tool, v0.1.56; a plan for 411 | asked |
+| 25 Dec 14:43 | me | (record) | context compacted about 14:43Z | noted |
+| 25 Dec 14:49 | me | cl-1.security.semgrep | read v0.1.63, then v0.1.64 | asked |
+| 25 Dec 14:49 | me | cl-1.send.dev | new base send-64-join, v0.1.65 | asked |
