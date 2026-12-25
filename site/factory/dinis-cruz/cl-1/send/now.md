@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 03:05Z
+- **v0.1.51 (86f32702) is green, all jobs, and passes security (round 61). It waits only for Dinis's yes** (release51.sh).
+
 ## 2026-12-25 02:48Z
 - **Wake of 02:42Z.** Taken in and closed: **434** (QA of the swap, cl-2), **435** (page "I sent a password in a chat", cl-2), **432** (Send simulation in the tests, ChatGPT). New issue **433** (ChatGPT) taken in and made.
 - **434 found three faults that are live since 01:53Z.** Repaired: **v0.1.51 = send-51-swap, 86f32702,** run 51713529737 (the first run was red: two places a few lines too low on a phone with GitHub's fonts). Security passes c6d73ea4 (round 61), one Low for v0.1.52: which of my keys the number is over when there are two.
