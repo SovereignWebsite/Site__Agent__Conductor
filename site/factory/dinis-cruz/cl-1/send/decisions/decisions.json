@@ -46,6 +46,23 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The conversation after swapping keys: three choices before it is built",
+   "context": [
+    "The plan is one page: https://github.com/SovereignWebsite/Issues__Send/issues/411#issuecomment-8062208478. Each message goes as a picture in any chat, and lands in the conversation with that person. No server.",
+    "1. Messages on the device: as safe as the browser itself, and the page says so, with a lock by words as a choice. The key lies in the same browser, so without the words a copy of the browser's files opens them.",
+    "2. A message is deleted after 30 days, and \"keep for ever\" is a choice for each conversation.",
+    "3. It lives on the page Contacts, where the person is already."
+   ],
+   "why": "It keeps people's messages on their device. That is a promise, and it is yours to make.",
+   "unlocks": "Issue 411. First comes a way to retire a key.",
+   "say": "Yes to all three, build the conversation.",
+   "issues": [
+    411
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Send our pictures through your real chats",
    "context": [
     "After the release: choose a small file, \"In a picture\", \"Save the picture\". Send it to yourself in WhatsApp, Signal, Teams, Slack and e-mail, as a file or document and not as a photo.",

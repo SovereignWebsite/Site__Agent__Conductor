@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 09:25Z
+- The plan for 411, second version after security round 69, is on the issue and on the decisions page (three choices). Nothing is built. cl-1.send.dev is free.
+
 ## 2026-12-25 09:18Z
 - **v0.1.56 is joined: send-56-join, bfdc1960** (415 first slice, UUID tool, /learn/; I added new words for each picture). Run 51761781577, security was asked. v0.1.55 waits for Dinis's yes.
 
