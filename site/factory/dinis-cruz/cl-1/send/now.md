@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:43Z
+- **v0.1.80 repaired** (cc53c0ea, send-80-join): "Paste picture" says it when its code does not load, the test has a clipboard of its own, a very long folder is cut on a card. Run 51852108294 and security under way. Why the first run failed is not proven: one of these two.
+- Pull request 472 (cl-2) taken in: the trial copy with security's five points, a commit on the local branch send-83-twin (299bcbe4, on v0.1.80; to be v0.1.83 or later). New issue 473, asked of cl-2: Google says no or not now.
+
 ## 2026-12-25 21:37Z
 - Correction, 21:37Z: run 51849941945 of v0.1.80 (06d565e5) failed in one job, "problems". I wrote "green" here before reading the result. It is not to be released as it is. Security passes (round 103).
 
