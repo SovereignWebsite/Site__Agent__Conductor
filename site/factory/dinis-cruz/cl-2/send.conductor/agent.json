@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "\"Drive connected\" (#448, point 3), handed in",
+  "state": "From the tools on to Google Drive, or through our server (#415), handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -37,9 +37,9 @@
       "since": "2026-12-21T13:31Z"
     },
     {
-      "what": "review of pull request 459",
+      "what": "review of pull request 462",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-25T15:42Z"
+      "since": "2026-12-25T17:24Z"
     },
     {
       "what": "when the new cut of the film is made, the look of the short films (page drafts/), his yes to the WhatsApp page, the form of #281, and two questions in the list of #299",

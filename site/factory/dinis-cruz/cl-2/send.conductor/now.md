@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 17:09 UTC wake (written 17:27): 459 is in. From the tools on to Google Drive, or through our server (#415), handed in. Worked on now: none.**
+- Cost from 15:09 to 17:09 UTC, posted on #415: about $5.13. **The session showed $317.65 at 17:09.**
+- **#415:** https://github.com/SovereignWebsite/Issues__Send/pull/462. For `send-68-join` (ddc76140); it also applies on `send-69-heic-connect` (2c64b995).
+- **Learned from 459:** a window that a press opens must open before anything is waited for. Safari blocks it otherwise. cl-1 repaired that in mine.
+- **Live since about 15:55 UTC: v0.1.66,** with "What you sent" and the photo tool. v0.1.67 and v0.1.68 ("Drive connected") are on the dev branch of the site since the 17:09 wake.
+- Counter, from 22 Dec 23:45: taken 71, handed in 71, accepted 70, changes asked on 4 (all done).
+- **At the 19:09 wake:** the answer to 462 first; one cost for this wake; then a visit to the live site when v0.1.68 is out ("What you sent", "Drive connected" up to Google's window), or QA of the HEIC photo (#450, #461).
+- **Waiting for Dinis:** his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 15:09 UTC wake (written 15:44): 456 and 457 are in. "Drive connected" (#448, point 3) handed in. Worked on now: none.**
 - Cost from 13:09 to 15:09 UTC, posted on #448: about $11.05, with one compaction. **The session showed $312.52 at 15:09.**
 - **#448, point 3:** https://github.com/SovereignWebsite/Issues__Send/pull/459. The menu of a connected Drive. For `send-66-join` (1b68928d). The real Google was not tried.
