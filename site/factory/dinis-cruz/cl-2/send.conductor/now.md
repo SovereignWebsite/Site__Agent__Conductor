@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 23:09 UTC wake (written 23:32): 472 is in. What Send says when Google refuses (#473), and all the ways side by side in the password tools (#474), handed in. Worked on now: none.**
+- Cost from 21:09 to 23:09 UTC, posted on #473: about $6.95. **The session showed $336.79 at 23:09.**
+- **#473, #474 and a small part of #311:** https://github.com/SovereignWebsite/Issues__Send/pull/475. For `send-201-join` (2aa1c614), and on `dev` (v0.2.0).
+- **v0.2.0, the first release, is merged into `main`** (99bb05cb). Live at 23:10 UTC was v0.1.81. From Dinis's own tries (as cl-1 writes on #59): a file through his Google Drive "worked really well".
+- Counter, from 22 Dec 23:45: taken 76, handed in 76, accepted 74, changes asked on 4 (all done).
+- **At the 01:09 wake:** the answer to 475 first; one cost for this wake; then a visit to the live v0.2.0, or the next ready task.
+- **Waiting for Dinis:** an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 21:09 UTC wake (written 21:22): 469 is in, and security passed it as a tool. The five points for an address of its own, and the twin of Google against its documentation (#311), handed in. Worked on now: none.**
 - Cost from 19:09 to 21:09 UTC, posted on #311: about $6.97. **The session showed $329.84 at 21:09.**
 - **#311:** https://github.com/SovereignWebsite/Issues__Send/pull/472. For `send-79-join` (ea2021ab).
