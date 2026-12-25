@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 15:29Z
+- **v0.1.66 (1b68928d) is green, all jobs, and passes security (round 80). It waits only for Dinis's yes** (release66.sh). It holds v0.1.57 to v0.1.65, all green and passed. HEIC: security finds the plan sound, with stricter rules; cl-1.send.dev builds it.
+
 ## 2026-12-25 15:19Z
 - **v0.1.66** (send-66-join, 1b68928d): What you sent tells two files with the same name apart (458, ChatGPT). Run 51806007219 and security round 80 under way; release66.sh.
 
