@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 23:13Z
+- **v0.2.0 is live since about 23:12Z** (f4b6e4b5, tag v0.2.0), checked as a visitor. **Pull request 1, dev into main, is open** (SGit-AI__Website__Send): merge it with a merge commit when its checks are green, on Dinis's yes of 22:51Z; then release.yml writes the release page: look at it.
+- v0.2.1 (2aa1c614, send-201-join: SVG, the size in hvcC, a steadier test) is with security; not checked at GitHub yet; push it only after the merge; needs his yes.
+
 ## 2026-12-25 22:51Z
 - **Dinis, 22:51Z (event 5f7e0f6c): "Ok so we can do the 2.0 release".** Read as: v0.2.0, all of issue 59: live from dev when green (run 51859342336) and security passes (asked), then the pull request from dev into main, and its merge when its checks pass. He was told so. release200.sh is ready (base e8903f31, head 24bb79bb).
 
