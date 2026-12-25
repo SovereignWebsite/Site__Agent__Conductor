@@ -1,22 +1,25 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T17:49Z",
+ "checked_at": "2026-12-25T18:05Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.70 live: the swift in the picture that holds a file, and a choice of designs",
+   "title": "Put v0.1.72 live: the swift, a choice of designs, and an opened file with room",
    "context": [
-    "You chose the swift over paper waves on 24 December, and only the waves were built. It is back, and it is what one gets.",
-    "\"Another design\" beside the finished picture: the swift at night or at dusk, the waves alone, or an own photo.",
-    "Security passed it. Its checks at GitHub are running."
+    "The swift over paper waves is what one gets, and \"Another design\" has the swift at night or at dusk, the waves alone, or an own photo.",
+    "A finger that rests on a button presses it. You found it on your iPad.",
+    "A file that opens on the home page has one title, stands in the middle, and Save is on the screen.",
+    "Security passed the first two (rounds 89 and 90) and reads the third. The checks at GitHub are running."
    ],
    "why": "You asked for it today.",
-   "unlocks": "Issue 463.",
-   "say": "Yes, release v0.1.70.",
+   "unlocks": "Issues 463, 464 and 465.",
+   "say": "Yes, release v0.1.72.",
    "issues": [
-    463
+    463,
+    464,
+    465
    ]
   },
   {
