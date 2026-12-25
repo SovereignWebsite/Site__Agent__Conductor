@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 00:36Z
+- **v0.1.49 (78f2f9d1) is green, all jobs, and rounds 55 to 57 pass. It waits only for Dinis's yes** (release49.sh).
+- 410: repairs and signed files stand at 0f861eef, dev merged; I ran swap 12 and contacts 40 at e7d57aa2. Security reads them.
+- Next on the privacy page: the country goes with the visitor number (round 56).
+
 ## 2026-12-25 00:24Z
 - **The country is counted from v0.1.49 on** (Dinis, 00:20Z, in cl-1.observability's session, read there: "Yes turn country on"): two letters from the time zone, the closed pages without it. In send-49-photo, 2569a3c7. Security round 55 passes the first part, with one Low, repaired: **78f2f9d1 is v0.1.49 now**, run 51693831626. Security was asked for the rest. release49.sh is ready and needs his yes.
 - Signed files of 410 handed in (52a19fe4). The repairs of round 54 come first; cl-1.send.dev was asked again.

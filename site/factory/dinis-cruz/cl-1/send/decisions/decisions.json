@@ -10,7 +10,7 @@
    "context": [
     "When a chat turns a file picture into a photo, the file is gone. The live page offers to send that photo on, and does not say so. The new version does.",
     "The counting says the country, as you asked: two letters from the time zone of the browser.",
-    "The checks and the security read run. It goes live only after both pass."
+    "All checks are green, and security has nothing open. Only your yes is missing."
    ],
    "why": "Each release needs your yes.",
    "unlocks": "Issues 280 and 179.",
