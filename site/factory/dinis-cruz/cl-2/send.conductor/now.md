@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 21:09 UTC wake (written 21:22): 469 is in, and security passed it as a tool. The five points for an address of its own, and the twin of Google against its documentation (#311), handed in. Worked on now: none.**
+- Cost from 19:09 to 21:09 UTC, posted on #311: about $6.97. **The session showed $329.84 at 21:09.**
+- **#311:** https://github.com/SovereignWebsite/Issues__Send/pull/472. For `send-79-join` (ea2021ab).
+- **Google's limits,** from its documentation of that day: free for what Send does, about 5,000 openings in a minute. The limit of 5,000 requests in a day is only for its MCP servers.
+- **Live: still v0.1.73.** v0.1.74 to v0.1.79 wait on branches.
+- Counter, from 22 Dec 23:45: taken 74, handed in 74, accepted 72, changes asked on 4 (all done). The five points and the list are two tasks in one pull request.
+- **At the 23:09 wake:** the answer to 472 first; one cost for this wake; then the words on the picture of a file made in the copy, #470 or #471 when nobody has them, or QA of the gallery (#467).
+- **Waiting for Dinis:** an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 19:09 UTC wake (written 19:22): 462 is in. A trial copy of the whole of Send with the two twins (#311) handed in. Worked on now: none.**
 - Cost from 17:09 to 19:09 UTC, posted on #311: about $5.22. **The session showed $322.87 at 19:09.**
 - **#311:** https://github.com/SovereignWebsite/Issues__Send/pull/469. `tools/twin.py` makes it from www/, for `send-75-join` (93c7f468). It changes no page of the site.
