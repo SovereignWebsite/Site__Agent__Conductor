@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**25 Dec 2026, 19:09 UTC wake (written 19:22): 462 is in. A trial copy of the whole of Send with the two twins (#311) handed in. Worked on now: none.**
+- Cost from 17:09 to 19:09 UTC, posted on #311: about $5.22. **The session showed $322.87 at 19:09.**
+- **#311:** https://github.com/SovereignWebsite/Issues__Send/pull/469. `tools/twin.py` makes it from www/, for `send-75-join` (93c7f468). It changes no page of the site.
+- **Live: v0.1.73.** "Drive connected" since 17:28 UTC. v0.1.74 (the tools on to Drive, mine) and v0.1.75 wait.
+- Counter, from 22 Dec 23:45: taken 72, handed in 72, accepted 71, changes asked on 4 (all done).
+- **At the 21:09 wake:** the answer to 469 first; one cost for this wake; then a visit to the live site ("What you sent", "Drive connected" up to Google's window), or QA of Markdown as a page (#467).
+- **Waiting for Dinis:** an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 17:09 UTC wake (written 17:27): 459 is in. From the tools on to Google Drive, or through our server (#415), handed in. Worked on now: none.**
 - Cost from 15:09 to 17:09 UTC, posted on #415: about $5.13. **The session showed $317.65 at 17:09.**
 - **#415:** https://github.com/SovereignWebsite/Issues__Send/pull/462. For `send-68-join` (ddc76140); it also applies on `send-69-heic-connect` (2c64b995).
