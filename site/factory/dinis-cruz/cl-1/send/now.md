@@ -4,8 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 16:25Z
+- v0.1.68 failed one check at GitHub (google): with wider letters at 320 px the menu stood off the screen. A real fault, repaired (ddc76140), with a test; run 51814175080. Security passed all before it (rounds 83 and 84); after them only this place of the menu changed. A private finding was told to Dinis; it is repaired in this version, so it matters that it goes live.
+- HEIC: 06a09601 and f58dbe31 are on send-66-heic; the three repairs of round 82 are still to come. Asked Dinis for one harmless .heic file.
+
 ## 2026-12-25 16:00Z
-- **v0.1.68** (send-68-join, 83fa5ff8): Drive connected (448 point 3, cl-2, pull request 459). Run 51812155800 and a security round under way; release68.sh. It holds v0.1.67.
+- **v0.1.68** (send-68-join, ddc76140): Drive connected (448 point 3, cl-2, pull request 459). Run 51814175080 and a security round under way; release68.sh. It holds v0.1.67.
 - HEIC module (baec1bb5 on send-66-heic) is built, connected to nothing, and with security. cl-2 asked for the rest of 415.
 
 ## 2026-12-25 15:57Z
