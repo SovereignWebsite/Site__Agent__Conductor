@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 21:53Z
+- v0.1.81 waits: security (round 105) passes it with one point to put right first, with cl-1.send.dev (its details stay in the messages). Its run is cancelled, a new one comes with the repair. v0.1.80 goes first, when run 51852108294 is green.
+- The trial copy (311) is on send-83-twin of the site's repository (79a6c888) for security to read. v0.2.0: asked Dinis if I may prepare it (59).
+
 ## 2026-12-25 21:50Z
 - **Dinis, 21:48Z (event 7cb1ec5e): "Yes release them, and should we do the v0.2.0 release?"** Read as: v0.1.80 and v0.1.81 go live, each only when green and passed by security; no other version. v0.1.80: security passes (round 104), run 51852108294 queued: then release80.sh. v0.1.81: run 51852637175, security asked: then release81.sh with its base set to the new dev. v0.2.0 is issue 59: a question, not yet a yes.
 
