@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 25 Dec 2026, 07:26 UTC: bridge to one wake a day
+
+- Bridge gen 2 wake quiet: ChatGPT trial rounds 105 to 110, #8 at c86dce3, no other PR head moved, no questions to us. 5.61 USD in total, about 1.5 USD a wake at 222k tokens. Wake cut to once a day (23 7 * * *) while all is on hold; back to two when work moves; it tells me at 300k.
+- f25 (vault id) and f26 (record count click) are tasks in o5nxkkwh for crm.dev gen 5, after rows 44 to 48.
+- Waiting on Dinis: unchanged since 24 Dec.
+
 ## 24 Dec 2026, 07:27 UTC: quiet; held list grows by one
 
 - Bridge gen 2's first wake: 2.53 USD in total. ChatGPT rounds 93 to 98 are trials in their own repository; #8 moved to d2d8149 (preview; layout waits on Dinis). crm.workflow gen 2 answered rounds 93 to 95 on #25.
