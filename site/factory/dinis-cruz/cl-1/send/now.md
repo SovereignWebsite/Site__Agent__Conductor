@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 15:19Z
+- **v0.1.66** (send-66-join, 1b68928d): What you sent tells two files with the same name apart (458, ChatGPT). Run 51806007219 and security round 80 under way; release66.sh.
+
 ## 2026-12-25 15:17Z
 - **v0.1.65** (send-65-join, 4ab8356c): who opens a photo is told what it says, and can save it without (450, cl-1.send.dev). Run 51805723477 and security round 79 under way. It holds v0.1.64, which stays ready for Dinis's yes.
 - cl-1.send.dev: next HEIC, on send-66-heic; security reads the plan first.
