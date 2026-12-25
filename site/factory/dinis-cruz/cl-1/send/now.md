@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 17:29Z
+- **v0.1.68 is live since about 17:28Z.** Looked at as a visitor: 52 pages with no page errors, the photo checks, Google's window opens, an answer with too much access is given back and the page waits for it. Not tried: the menu with a real account.
+- 448 closed. v0.1.69 next, then v0.1.70.
+
 ## 2026-12-25 17:27Z
 - **v0.1.68 was pushed to dev at 17:21Z** (26efd30b, the tree of ddc76140) on Dinis's "Yes" (event cce0aa55, 17:20Z). Being put live.
 - **Dinis, 17:26Z (event 94c284ad): "Great please deploy those releases when ready"**, after I told him of v0.1.69 (HEIC cleaned in place) and v0.1.70 (HEIC to JPEG, 461). So these two go live without another question, each only when green and passed by security. It covers no other version.

@@ -1,26 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T16:39Z",
+ "checked_at": "2026-12-25T17:29Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.68 live: Drive connected",
-   "context": [
-    "After a sign-in with Google, a menu says which account it is, with the files in Drive, another account, and Disconnect. Before you send, a line says which Drive the file goes to.",
-    "Signing in with Google is repaired in one rare case, told to you in the session.",
-    "The line about a PNG photo names a place in packed notes too.",
-    "All checks at GitHub are green, and security passed it (rounds 81, 83 and 84)."
-   ],
-   "why": "It repairs something that is live.",
-   "unlocks": "Issue 448, and a part of 450.",
-   "say": "Yes, release v0.1.68.",
-   "issues": [
-    448,
-    450
-   ]
-  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -267,6 +249,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-25 17:29 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "v0.1.66 and v0.1.68 are live. v0.1.69 (HEIC without its place) and v0.1.70 (HEIC as a JPEG, issue 461) go live when they are green and passed by security."
+  },
   {
    "when": "2026-12-24 18:51 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
