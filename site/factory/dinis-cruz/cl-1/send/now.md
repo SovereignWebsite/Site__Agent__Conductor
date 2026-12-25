@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 22:06Z
+- **v0.1.80 is live since about 22:03Z** (c12661d6), checked as a visitor: Markdown, gallery, CSV, tree, Make a password on to Google Drive up to the sign-in, 52 pages with no page errors. Chromium only. 415, 470 and 471 closed.
+
 ## 2026-12-25 22:00Z
 - Security: the trial copy holds (round 106), the release workflow passes (round 107); before v0.2.0 only the repair of round 105 has to be in. The actions are pinned by commit on send-200-release (63b2de30). SVG is built (v0.1.82, send-82-svg, 5546ab51, green) and waits until after v0.2.0; security reads it. cl-1.send.dev: the repair on send-81-join.
 

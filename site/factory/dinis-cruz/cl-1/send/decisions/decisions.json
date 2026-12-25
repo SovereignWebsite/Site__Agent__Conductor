@@ -1,26 +1,22 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T21:37Z",
+ "checked_at": "2026-12-25T22:06Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.80 live: Markdown as a page, CSV as a table, a gallery, folders as a tree, and from Make a password on to your own Google Drive",
+   "title": "Ten minutes on your iPhone, before v0.2.0",
    "context": [
-    "A Markdown file, alone or in a zip, opens as a page: headings, lists, tables, pictures and links to other files of the same zip. Nothing of it runs, and nothing is asked of the web.",
-    "A zip or a folder has a gallery: a card for every file, with a small picture, the first words of a text, or a sign.",
-    "A CSV file opens as a table, with \"See it as text\" beside it.",
-    "The folders of a zip show as a tree, each with the number of files in it.",
-    "Under the picture of a password that you made: send it as a file that you can take back, through your Google Drive, or our server with an access key.",
-    "Not ready yet: one check at GitHub failed and is being looked at. Security passed it (rounds 94 to 103). It holds v0.1.76 to v0.1.79."
+    "Our tests run in Chromium only. Three things need a real iPhone.",
+    "1. Send yourself a photo through your own Google Drive, and open it from the chat. 2. The page to try HEIC, below. 3. Copy any picture in a chat, and press Paste on the home page.",
+    "The notes of the release, to read: https://github.com/SGit-AI/SGit-AI__Website__Send/blob/send-200-release/releases/v0.2.0.md"
    ],
-   "why": "You asked for both.",
-   "unlocks": "Issue 415, and steps 1 to 4 of 467.",
-   "say": "Yes, release v0.1.80.",
+   "why": "v0.2.0 is the first release into main. It should say what works on a phone, and be right.",
+   "unlocks": "Issue 59.",
+   "say": "I tried the three on my iPhone: ...",
    "issues": [
-    415,
-    467
+    59
    ]
   },
   {
@@ -300,6 +296,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-25 22:06 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "v0.1.80 is live: Markdown as a page, CSV as a table, a gallery, folders as a tree, and from Make a password on to your own Google Drive. v0.2.0 is being prepared."
+  },
   {
    "when": "2026-12-25 17:29 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
