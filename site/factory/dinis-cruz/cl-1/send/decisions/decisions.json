@@ -1,20 +1,23 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T15:57Z",
+ "checked_at": "2026-12-25T16:39Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.1.67 live: a small repair for photos in PNG",
+   "title": "Put v0.1.68 live: Drive connected",
    "context": [
-    "Some programs pack the notes of a PNG. They come off before sending already. With this, the line names what was in them, a place for example, so \"Send it as it is\" says that the place goes with it.",
-    "All checks at GitHub are green, and security passed it (round 81)."
+    "After a sign-in with Google, a menu says which account it is, with the files in Drive, another account, and Disconnect. Before you send, a line says which Drive the file goes to.",
+    "Signing in with Google is repaired in one rare case, told to you in the session.",
+    "The line about a PNG photo names a place in packed notes too.",
+    "All checks at GitHub are green, and security passed it (rounds 81, 83 and 84)."
    ],
-   "why": "Small. It can also wait and go with the next version.",
-   "unlocks": "A part of issue 450.",
-   "say": "Yes, release v0.1.67.",
+   "why": "It repairs something that is live.",
+   "unlocks": "Issue 448, and a part of 450.",
+   "say": "Yes, release v0.1.68.",
    "issues": [
+    448,
     450
    ]
   },

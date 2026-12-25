@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-25 16:39Z
+- **v0.1.68 (ddc76140) is green, all jobs, and passes security (rounds 81, 83, 84; after them only the place of the menu). It waits only for Dinis's yes** (release68.sh). HEIC: second reading by security; cl-1.send.dev prepares the connection on send-69-heic.
+
 ## 2026-12-25 16:25Z
 - v0.1.68 failed one check at GitHub (google): with wider letters at 320 px the menu stood off the screen. A real fault, repaired (ddc76140), with a test; run 51814175080. Security passed all before it (rounds 83 and 84); after them only this place of the menu changed. A private finding was told to Dinis; it is repaired in this version, so it matters that it goes live.
 - HEIC: 06a09601 and f58dbe31 are on send-66-heic; the three repairs of round 82 are still to come. Asked Dinis for one harmless .heic file.
