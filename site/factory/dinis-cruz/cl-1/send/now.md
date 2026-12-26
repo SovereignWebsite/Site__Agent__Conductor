@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:35Z
+- **Dinis, 14:34:57Z, typed (event f4112658): "yes I agree with SovereignWebsite/Issues__CRM and we should set it up the same way we do ours here on the Send Project".** Passed to cl-1.infra, who makes it; cl-1.send.crm prepares settings, taxonomy and eight issues; the keeper is for cl-2.crm.conductor to confirm.
+- **v0.2.13 (send-213-join, e39f3e84), the first account of this browser:** its run is going; security reads it as a whole. Then his yes, and five steps on his iPhone.
+
 ## 2026-12-26 14:26Z
 - cl-1.send.crm, on Dinis's yes in its session (about 14:13Z): a trial vault with made-up people, a page "Mails to send", three test mails for him; forgetting tried to the end (new vault, old one deleted). Its brief for the CRM team is passed on through cl-1.maestro.
 
