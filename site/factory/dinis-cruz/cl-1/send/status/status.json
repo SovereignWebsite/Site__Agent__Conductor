@@ -3,28 +3,34 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 554,
+   "who": "cl-2.send.conductor",
+   "what": "Send in Portuguese, and the card",
+   "state": "made. Dinis reads the sentences; after v0.2.19"
+  },
+  {
    "issue": 534,
    "who": "cl-1.send.dev-ops",
    "what": "The tests in a quarter of the time",
-   "state": "the plan is written, about ten jobs in place of 95. May push its branches once its licence covers it"
+   "state": "ten machines, 6.3 minutes in place of 12. Passed by security, joins the next release that has room"
   },
   {
    "issue": 528,
    "who": "cl-1.send.dev",
    "what": "After a release, no mix of old and new files, and no silence",
-   "state": "live since v0.2.14: no mix of old and new files. Next, in v0.2.15: a page that is never silent"
+   "state": "v0.2.17: a page that is never silent. Two faults found and repaired, now being tested again"
   },
   {
    "issue": 555,
    "who": "cl-1.send.crm, cl-1.send.dev",
    "what": "A card that says itself how it is read, for the 12J card (554)",
-   "state": "tried, and it works. The format is written down and read by security before any release has it. Decided on 29 December"
+   "state": "a grid of 64 x 48, and security says yes to the format with three changes. The build comes next. Decided on 29 December"
   },
   {
    "issue": 541,
    "who": "cl-2.send.conductor",
    "what": "Synthetic users get the outreach kit at every release",
-   "state": "round 1 is in: opening works, sending one back is where they stumble. Four repairs for v0.2.17"
+   "state": "round 1 is in. The repairs are in the joined patch for v0.2.19"
   },
   {
    "issue": 538,
@@ -42,13 +48,13 @@
    "issue": 525,
    "who": "cl-1.send.crm, cl-1.send.conductor",
    "what": "The card creator",
-   "state": "live. v0.2.16, with better words for people who come from LinkedIn, is ready and waits for a yes"
+   "state": "live. v0.2.16 is ready and waits for a yes"
   },
   {
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "decided. The look first, from two design agents, then a plan for security, then the code"
+   "state": "the code has begun: first the two halves beside the way of today, then the words go"
   },
   {
    "issue": 515,
@@ -84,13 +90,13 @@
    "issue": 501,
    "who": "cl-2.send.conductor",
    "what": "Films for the media centre",
-   "state": "four films with words are ready. The ElevenLabs voice is being added"
+   "state": "four films with words are ready. The voice waits for one line of Dinis in the session of cl-2.send.conductor"
   },
   {
    "issue": 492,
    "who": "cl-2.send.conductor",
    "what": "The page Examples, and its place in the top bar",
-   "state": "made: nine files and seven messages. For v0.2.15 with cl-1.send.dev"
+   "state": "made, nine files and seven messages. For v0.2.19"
   },
   {
    "issue": 496,

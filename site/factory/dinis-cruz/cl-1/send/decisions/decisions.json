@@ -1,8 +1,23 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T16:32Z",
+ "checked_at": "2026-12-26T20:46Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "v0.2.16 goes live",
+   "context": [
+    "A picture copied on an iPhone sometimes arrives as its address only, for example from LinkedIn. The page says so now, and says what to do. It also reads a screenshot with several cards, and tells how many it saw.",
+    "Tests at GitHub are green, and security passed it (rounds 165 and 166)."
+   ],
+   "why": "People come from your post now, and this is where they get stuck.",
+   "unlocks": "v0.2.16, and v0.2.17 to v0.2.19 after it.",
+   "say": "Yes, put v0.2.16 live.",
+   "issues": [
+    525
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -32,6 +47,21 @@
    "issues": [
     498,
     501
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Read the Portuguese sentences",
+   "context": [
+    "Every sentence stands beside its English one: https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-554/work/cl-2/sentences.md",
+    "Group A (29 lines) is on the card. Groups 1 to 4 are what somebody sees who opens one. The rest can wait. To change one, say its number."
+   ],
+   "why": "An AI wrote them, and nobody who speaks Portuguese has read them yet.",
+   "unlocks": "Issue 554, wanted by 30 December.",
+   "say": "They are fine. Or: change number 12 to this.",
+   "issues": [
+    554
    ]
   },
   {

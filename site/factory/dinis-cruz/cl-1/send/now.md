@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 20:46Z
+- **Wake of 20:42Z.** Six pull requests taken in: Night shift (546), pictures for tools (531) and key cards (532) by cg-1.send.design, each opened in a browser; five patches in one (493), Portuguese (554) and the still swift (549) by cl-2.send.conductor.
+- **Order:** v0.2.16 waits for Dinis; v0.2.17; v0.2.18 (228); v0.2.19 = the joined patch of 493 with the swift; then Portuguese. cl-2.send.conductor is asked to put its patches on v0.2.18 when I say that it is green.
+- Newsroom v0.14.402: "The rocket's cloud is the message", the article about the four cards, is out. Its numbers stand in 525.
+- Dinis is asked to read the Portuguese sentences (decisions page). No documentation round: other work was more urgent.
+
 ## 2026-12-26 20:20Z
 - v0.2.17 and v0.2.18 (228) come back fixed: boot.js, the problems page, /admin/ with twice the text. Then GitHub, security, my look, and Dinis's yes. 522 is begun (the halves first, then the words go).
 - 555: security said yes to the format; limits measured (384 patches, 100 cells). Built after 228 and 522, decision on 29 December in the morning.
