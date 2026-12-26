@@ -1,8 +1,28 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T14:26Z",
+ "checked_at": "2026-12-26T14:54Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Four short yes or no, from your look at the site on 26 December",
+   "context": [
+    "1. v0.2.13 live: the first account, only in this browser, linked from Admin. Tests are green and security has passed it as a whole.",
+    "2. The feedback box (228): may I use the Send access key of my environment once, to make a vault and its lane on dev.send.sgraph.ai?",
+    "3. The six words from a new list of 2,048, in place of 320 (281). They become about 65,000 times harder to guess, and are as easy to say.",
+    "4. A voice for the four animations (501): about 25 US cents, estimated from the last film."
+   ],
+   "why": "Each one is the next step of something that you asked for.",
+   "unlocks": "Issues 507, 228, 281 and 501.",
+   "say": "Yes to 1, 2, 3 and 4.",
+   "issues": [
+    507,
+    228,
+    281,
+    501
+   ]
+  },
   {
    "agent": "cl-1.send.crm",
    "session": "session_018yvwtLyyzrWAfVMVkHChP6",

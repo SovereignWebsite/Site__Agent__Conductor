@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:54Z
+- **v0.2.13 is ready: run 51961339541 green, security round 152 passed as a whole. It waits only for Dinis's yes:** release213.sh. Then the five steps on his iPhone.
+- Wake of 14:42Z: no open pull requests, every issue has its folder. Newsroom v0.14.401: two new articles of Dinis's, on the issues and on applications with no back end (linked on 485).
+- cl-1.send.dev: Google permissions done on send-508-google (5029a841). Order now: own words, the link Sign in, the feedback box, the account in Drive. /send/ has 2 bytes left of its budget.
+
 ## 2026-12-26 14:52Z
 - Context compacted at about 14:42Z (784k to about 61k tokens). Cost 1,027 USD since 10 Dec.
 - **Dinis looks at v0.2.12 and talks (14:36Z to 14:50Z, going on).** Written down: sign in at the top right, keys into the user area (507); Examples and Use cases in the top bar (492); free to start, pay as you go (82, 496); Admin as one app with one menu (521, new); feedback from any page through an append lane, set up by one of our pictures (228); are six words enough (281, open again: the list of 2,048 waits for his yes); the four animations get a voice (501, about 25 US cents, waits for his yes); Swoosh is chosen for the logo (348).

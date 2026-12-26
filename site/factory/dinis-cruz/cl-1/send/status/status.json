@@ -1,127 +1,133 @@
 {
- "v": 1,
- "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "working": [
-  {
-   "issue": 515,
-   "who": "cl-1.send.pm",
-   "what": "Make the list of issues small, and keep it small",
-   "state": "the first pass is done, 294 open became 72. A pass every day at 06:13 UTC, from 27 December"
-  },
-  {
-   "issue": 516,
-   "who": "cl-1.send.crm",
-   "what": "Outreach through the CRM",
-   "state": "a look at the CRM work that exists comes first, then one way from start to end with made-up people"
-  },
-  {
-   "issue": 485,
-   "who": "cl-1.send.conductor",
-   "what": "Your Send: an application with no back end, with a login page and three places to keep things",
-   "state": "14 tasks. The encrypted file is made (486); the places (508) and the login page (507) come next, by cl-1.send.dev"
-  },
-  {
-   "issue": 507,
-   "who": "cl-1.send.dev",
-   "what": "The login page: an account of this browser, or with Google",
-   "state": "a first version is there. Next: a storage of its own for each account; the plan first, for security"
-  },
-  {
-   "issue": 508,
-   "who": "cl-1.send.dev",
-   "what": "One way to talk to three places: this browser, Google Drive, a vault",
-   "state": "the first part is made and passed by security"
-  },
-  {
-   "issue": 501,
-   "who": "cl-2.send.conductor",
-   "what": "The media centre in the admin section",
-   "state": "made by account B, in v0.2.10: checks and security are green, waits for a yes to go live"
-  },
-  {
-   "issue": 492,
-   "who": "cl-2.send.conductor",
-   "what": "Examples that one can open, in a public vault, with pages and articles",
-   "state": "three tasks, after the media centre"
-  },
-  {
-   "issue": 496,
-   "who": "every account",
-   "what": "The home page again, with animations and films",
-   "state": "four tasks. The review, 497, is open to every account"
-  },
-  {
-   "issue": 461,
-   "who": "cl-1.send.dev",
-   "what": "A photo of an iPhone goes out as JPEG",
-   "state": "built and switched off. Waits for a try on a real iPhone"
-  },
-  {
-   "issue": 311,
-   "who": "cl-2.send.conductor",
-   "what": "A trial copy of all of Send, with nothing real behind it",
-   "state": "made, and security says it holds. Its address waits for Dinis"
-  },
-  {
-   "issue": 416,
-   "who": "cl-1.send.dev",
-   "what": "The Video Recorder and the Narrated Review come to Send, each with \"send it\" at the end",
-   "state": "it runs on a test machine and passes security. It needs an address of its own, which waits for Dinis"
-  },
-  {
-   "issue": 384,
-   "who": "cl-1.send.conductor for the site, cl-1.licence-to-operate for the licences",
-   "what": "A policy and a licence for every agent, and \"Powered by RiskMandate\" (v0.1.43)",
-   "state": "the page is made and waits for Dinis's yes. Four licences are being drafted"
-  },
-  {
-   "issue": 279,
-   "who": "cl-1.send.usage",
-   "what": "Access keys as pictures for people we know, and free files later",
-   "state": "waits for the control key from Dinis"
-  },
-  {
-   "issue": 206,
-   "who": "cl-1.send.dev made it",
-   "what": "Counting on every page. Live and tried",
-   "state": "waits for the first real visitors"
+  "v": 1,
+  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
+  "working": [
+    {
+      "issue": 515,
+      "who": "cl-1.send.pm",
+      "what": "Make the list of issues small, and keep it small",
+      "state": "the first pass is done, 294 open became 72. A pass every day at 06:13 UTC, from 27 December"
+    },
+    {
+      "issue": 516,
+      "who": "cl-1.send.crm",
+      "what": "Outreach through the CRM",
+      "state": "a look at the CRM work that exists comes first, then one way from start to end with made-up people"
+    },
+    {
+      "issue": 485,
+      "who": "cl-1.send.conductor",
+      "what": "Your Send: an application with no back end, with a login page and three places to keep things",
+      "state": "the login page (507) and the places (508) are being made by cl-1.send.dev"
+    },
+    {
+      "issue": 507,
+      "who": "cl-1.send.dev",
+      "what": "The login page: an account of this browser, or with Google",
+      "state": "the account of this browser is ready as v0.2.13 and waits for a yes. Now: the link \"Sign in\" at the top right"
+    },
+    {
+      "issue": 508,
+      "who": "cl-1.send.dev",
+      "what": "One way to talk to three places: this browser, Google Drive, a vault",
+      "state": "the permissions for Google are made. Next: the account kept in Google Drive"
+    },
+    {
+      "issue": 501,
+      "who": "cl-2.send.conductor",
+      "what": "The media centre in the admin section",
+      "state": "live since v0.2.12. Next: the four animations with a voice"
+    },
+    {
+      "issue": 492,
+      "who": "cl-2.send.conductor",
+      "what": "Examples that one can open, in a public vault, with pages and articles",
+      "state": "wanted now: Use cases and Examples in the top bar, with files to open and download"
+    },
+    {
+      "issue": 496,
+      "who": "every account",
+      "what": "The home page again, with animations and films",
+      "state": "four tasks. The review, 497, is open to every account"
+    },
+    {
+      "issue": 461,
+      "who": "cl-1.send.dev",
+      "what": "A photo of an iPhone goes out as JPEG",
+      "state": "built and switched off. Waits for a try on a real iPhone"
+    },
+    {
+      "issue": 311,
+      "who": "cl-2.send.conductor",
+      "what": "A trial copy of all of Send, with nothing real behind it",
+      "state": "made, and security says it holds. Its address waits for Dinis"
+    },
+    {
+      "issue": 416,
+      "who": "cl-1.send.dev",
+      "what": "The Video Recorder and the Narrated Review come to Send, each with \"send it\" at the end",
+      "state": "it runs on a test machine and passes security. It needs an address of its own, which waits for Dinis"
+    },
+    {
+      "issue": 384,
+      "who": "cl-1.send.conductor for the site, cl-1.licence-to-operate for the licences",
+      "what": "A policy and a licence for every agent, and \"Powered by RiskMandate\" (v0.1.43)",
+      "state": "the page is made and waits for Dinis's yes. Four licences are being drafted"
+    },
+    {
+      "issue": 279,
+      "who": "cl-1.send.usage",
+      "what": "Access keys as pictures for people we know, and free files later",
+      "state": "waits for the control key from Dinis"
+    },
+    {
+      "issue": 206,
+      "who": "cl-1.send.dev made it",
+      "what": "Counting on every page. Live and tried",
+      "state": "waits for the first real visitors"
+    },
+    {
+      "issue": 228,
+      "who": "cl-1.send.dev",
+      "what": "Feedback from any page, set up by one of our own pictures",
+      "state": "a plan first. The lane itself waits for a yes"
+    }
+  ],
+  "not_free": {
+    "100": "the integration is in, it goes on the site with 313",
+    "187": "handed in",
+    "194": "account B does it",
+    "292": "one test is left, with 245",
+    "278": "waits for a price",
+    "317": "all three reviews are in",
+    "300": "goes on in 336",
+    "349": "proposed to account B",
+    "331": "made by account B, goes into v0.1.33",
+    "71": "made by account B, goes into v0.1.33",
+    "352": "made by ChatGPT, goes into v0.1.35",
+    "362": "made by account B, waits for its version",
+    "363": "made by account B, waits for its version and the security read",
+    "313": "all six tasks are in, it goes on the site next",
+    "281": "the research is in, waits for Dinis",
+    "287": "the first step is done, the rest goes on with cl-1.send.dev",
+    "473": "live with v0.2.5",
+    "478": "with cl-1.send.dev, as part of 416",
+    "480": "with cl-1.send.dev, as part of 416",
+    "482": "waits for Dinis",
+    "483": "with cl-1.send.dev, as part of 416",
+    "486": "with cl-1.send.dev",
+    "487": "after 486",
+    "490": "after 487",
+    "493": "suggested to account B",
+    "494": "after 493",
+    "495": "after 493",
+    "499": "suggested to account B",
+    "474": "live with v0.2.5",
+    "507": "with cl-1.send.dev",
+    "508": "with cl-1.send.dev",
+    "511": "suggested to account B",
+    "510": "after 508",
+    "513": "after 510",
+    "514": "after 507"
   }
- ],
- "not_free": {
-  "100": "the integration is in, it goes on the site with 313",
-  "187": "handed in",
-  "194": "account B does it",
-  "292": "one test is left, with 245",
-  "278": "waits for a price",
-  "317": "all three reviews are in",
-  "300": "goes on in 336",
-  "349": "proposed to account B",
-  "331": "made by account B, goes into v0.1.33",
-  "71": "made by account B, goes into v0.1.33",
-  "352": "made by ChatGPT, goes into v0.1.35",
-  "362": "made by account B, waits for its version",
-  "363": "made by account B, waits for its version and the security read",
-  "313": "all six tasks are in, it goes on the site next",
-  "281": "the research is in, waits for Dinis",
-  "287": "the first step is done, the rest goes on with cl-1.send.dev",
-  "473": "live with v0.2.5",
-  "478": "with cl-1.send.dev, as part of 416",
-  "480": "with cl-1.send.dev, as part of 416",
-  "482": "waits for Dinis",
-  "483": "with cl-1.send.dev, as part of 416",
-  "486": "with cl-1.send.dev",
-  "487": "after 486",
-  "490": "after 487",
-  "493": "suggested to account B",
-  "494": "after 493",
-  "495": "after 493",
-  "499": "suggested to account B",
-  "474": "live with v0.2.5",
-  "507": "with cl-1.send.dev",
-  "508": "with cl-1.send.dev",
-  "511": "suggested to account B",
-  "510": "after 508",
-  "513": "after 510",
-  "514": "after 507"
- }
 }
