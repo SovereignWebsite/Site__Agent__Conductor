@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T10:53Z",
+ "checked_at": "2026-12-26T10:58Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -18,6 +18,24 @@
    "say": "Yes, a tools site of its own, at tools.sgit.ai.",
    "issues": [
     416
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The name that passkeys are tied to: send.sgit.ai or sgit.ai",
+   "context": [
+    "For the user area, a passkey opens one encrypted file with your keys, secrets and list of files. A passkey is tied to one name for good: changing it later means that people make new ones.",
+    "send.sgit.ai: only Send, and pages under send.sgit.ai, can ask for the passkey.",
+    "sgit.ai: one passkey for every sgit.ai site, but every one of those sites could also ask for it and read what it opens. That would include tools.sgit.ai.",
+    "The advice is send.sgit.ai. Security is reading the plan now."
+   ],
+   "why": "It cannot be changed later without new passkeys.",
+   "unlocks": "Issue 486, and with it the user area, 485.",
+   "say": "Yes, tie passkeys to send.sgit.ai.",
+   "issues": [
+    486,
+    485
    ]
   },
   {

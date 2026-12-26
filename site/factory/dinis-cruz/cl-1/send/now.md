@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 10:58Z
+- The plan of 486 is there (cl-1.send.dev, comment 8091306750, no code). Security is asked to read it; two points went back: a removed way must probably change the data key, and clocks that are wrong. The name of the passkeys is on the decisions page; the advice is send.sgit.ai.
+- 483 is made on send-416-copy (76b8140a); its run was still going.
+
 ## 2026-12-26 10:53Z
 - **Dinis, 10:48Z (event a812c2b2): "yes can you put 2.5 live". v0.2.5 was pushed to dev at 10:48Z (5d5bf8ee)**, going live; then the look as a visitor, and close 473, 474 and 476, and note 467 and 289.
 - **He asked for four things next,** written as 17 issues: the user area, "Your Send" (485 to 491); examples in a public vault, with pages and articles (492 to 495); the home page again, with animations and films (496 to 500); the media centre (501). First: 486 (cl-1.send.dev, a plan), 501 and 493 (cl-2), 497 (every account).
