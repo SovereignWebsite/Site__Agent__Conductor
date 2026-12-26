@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 13:09Z
+- **v0.2.11 (send-211-join, 153c3b28) corrects the page about counting** (found by account C's licence review) and holds v0.2.10; its run is going, security has the range. Waits for Dinis's yes.
+- cl-1.send.crm: the page of what exists, a way tried with made-up people, three kinds of people (516). The missing join of CRM and Sovereign Mail: cl-1.google.gmail can build it on Dinis's yes in its session. Four sessions wait for a word from him: they are on the decisions page.
+- cl-1.send.pm makes the first pass of 515. cl-1.send.ambassador has handed over and rests.
+
 ## 2026-12-26 13:05Z
 - **Dinis, 13:02Z (voice, event 4e85a925): issues must be as easy to close as to open; an agent of its own for it, a pass every day, be aggressive, lose nothing; each issue an idea or doable, and in which version; explorers, villagers, town planners.** Written as 515. cl-1.send.pm makes the first pass as a proposal (it needs no right to write), and I apply it.
 - **The same message: outreach goes through the CRM,** with all accounts helping. Written as 516, with cl-1.send.crm, whose lane is wider now; cl-1.send.ambassador hands over and rests. He wants to see the CRM work that exists: the first page of cl-1.send.crm.

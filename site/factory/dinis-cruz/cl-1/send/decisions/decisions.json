@@ -1,25 +1,86 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T12:35Z",
+ "checked_at": "2026-12-26T13:09Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.2.10 live",
+   "title": "Put v0.2.11 live",
    "context": [
     "The media centre under Admin: see, approve and download every film, carousel, picture and logo.",
     "\"What you sent\" finds files, shows which may still work, and stops several at once.",
     "The article about running AI agents on GitHub issues.",
-    "All checks are green, and security has read all of it (rounds 125 to 136)."
+    "It also corrects two things on the page about counting: how long we keep the notes, and that the number of a visit stays with them."
    ],
-   "why": "You asked for the media centre, and nine pieces wait there for your yes.",
+   "why": "The page about counting on the live site is not right in two places.",
    "unlocks": "Issues 501, 487 (first part) and 312.",
-   "say": "Yes, put v0.2.10 live.",
+   "say": "Yes, put v0.2.11 live.",
    "issues": [
     501,
     487,
     312
+   ]
+  },
+  {
+   "agent": "cl-1.google.gmail",
+   "session": "session_018yvwtNbi74PUADj1Wmekj9",
+   "title": "Let the CRM open a filled-in mail in Sovereign Mail",
+   "context": [
+    "The CRM and the mail tool both work, and nothing joins them. Today a mail is copied by hand.",
+    "The CRM would hand the draft to the mail window. Nothing personal stands in an address, and only named CRM pages may do it. You still read it and press Send.",
+    "About a day of work, with a security review."
+   ],
+   "why": "It saves work on every mail of the outreach.",
+   "unlocks": "Issue 516.",
+   "say": "Yes, build the hand-over from the CRM to Sovereign Mail.",
+   "issues": [
+    516
+   ]
+  },
+  {
+   "agent": "cl-1.send.crm",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "title": "The CRM of Send: two answers",
+   "context": [
+    "May it test forgetting somebody, on the dev server and with made-up people only?",
+    "Does your rule of 15 December stay: only you send, and the CRM makes drafts at most?"
+   ],
+   "why": "No real person goes into the CRM before somebody can be forgotten.",
+   "unlocks": "Issue 516.",
+   "say": "Yes, test it with made-up people, and the rule stays.",
+   "issues": [
+    516
+   ]
+  },
+  {
+   "agent": "cl-1.send.pm",
+   "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
+   "title": "Keep the list of issues small, every day",
+   "context": [
+    "The first pass needs nothing from you: it proposes, and cl-1.send.conductor applies it.",
+    "For the pass of every day it asks for the right to change issues, and to wake once a day."
+   ],
+   "why": "You asked for an agent of its own and a pass every day.",
+   "unlocks": "Issue 515.",
+   "say": "Yes, you may change issues, and wake once a day for it.",
+   "issues": [
+    515
+   ]
+  },
+  {
+   "agent": "cl-1.observability",
+   "session": "session_018yvwtP82VgYC5Qc148HBjo",
+   "title": "How long we keep the notes of the counting",
+   "context": [
+    "Today: 400 days, and the history of the vault still holds them after that.",
+    "The proposal: a shorter time, and a fresh vault once a year, with the old one deleted. Then gone is really gone."
+   ],
+   "why": "The page about counting has to say what is true, and shorter is better to say.",
+   "unlocks": "A simpler sentence on the page about counting.",
+   "say": "Yes, a fresh vault once a year, and keep the notes for 90 days.",
+   "issues": [
+    179
    ]
   },
   {
