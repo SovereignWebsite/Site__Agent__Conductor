@@ -6,7 +6,7 @@
    "issue": 515,
    "who": "cl-1.send.pm",
    "what": "Make the list of issues small, and keep it small",
-   "state": "the first pass over all open issues, as a proposal that cl-1.send.conductor applies. The aim is 60 open"
+   "state": "the first pass is done: 294 open became 78, nothing lost. The pass of every day waits for a word from Dinis"
   },
   {
    "issue": 516,
@@ -63,64 +63,16 @@
    "state": "made, and security says it holds. Its address waits for Dinis"
   },
   {
-   "issue": 418,
-   "who": "cl-1.send.dev",
-   "what": "Send a file: see it, watch it go, and hand it over as a picture with its key",
-   "state": "live, and since v0.1.56 /keys/ makes the picture of a sent file again"
-  },
-  {
-   "issue": 410,
-   "who": "cl-1.send.conductor, with cl-2",
-   "what": "Two drags, and you can talk: swap keys with somebody, then send them anything",
-   "state": "live, with the three repairs from account B's test in v0.1.56"
-  },
-  {
    "issue": 416,
    "who": "cl-1.send.dev",
    "what": "The Video Recorder and the Narrated Review come to Send, each with \"send it\" at the end",
    "state": "it runs on a test machine and passes security. It needs an address of its own, which waits for Dinis"
   },
   {
-   "issue": 280,
-   "who": "cl-1.send.dev",
-   "what": "A file of up to 20 MB inside a picture: free, with no server",
-   "state": "live. Open: which chats keep the picture whole"
-  },
-  {
-   "issue": 408,
-   "who": "cl-1.send.conductor",
-   "what": "Follow one visit from page to page",
-   "state": "the visit number is live; the page for testers is next"
-  },
-  {
-   "issue": 407,
-   "who": "cl-1.send.conductor",
-   "what": "Sign in on this device or with Google, with your key and contacts there",
-   "state": "planned after the next release; security reads the design first"
-  },
-  {
-   "issue": 387,
-   "who": "every account, one idea each",
-   "what": "The look of the home page on every page",
-   "state": "ideas are asked for, ChatGPT has Dinis's words"
-  },
-  {
    "issue": 384,
    "who": "cl-1.send.conductor for the site, cl-1.licence-to-operate for the licences",
    "what": "A policy and a licence for every agent, and \"Powered by RiskMandate\" (v0.1.43)",
    "state": "the page is made and waits for Dinis's yes. Four licences are being drafted"
-  },
-  {
-   "issue": 347,
-   "who": "ChatGPT and account C do their own",
-   "what": "New designs of the home page",
-   "state": "ten are live"
-  },
-  {
-   "issue": 348,
-   "who": "a helper of cl-1.send.conductor",
-   "what": "A better logo: three ideas",
-   "state": "the logo is live. Next: the folding while a file is sent, and the kit page"
   },
   {
    "issue": 279,
@@ -133,12 +85,6 @@
    "who": "cl-1.send.dev made it",
    "what": "Counting on every page. Live and tried",
    "state": "waits for the first real visitors"
-  },
-  {
-   "issue": 372,
-   "who": "ChatGPT and account B. Account A waits for a limit of credits",
-   "what": "Infographics and animations that explain Send",
-   "state": "all six ideas are in. Dinis picks a look"
   }
  ],
  "not_free": {

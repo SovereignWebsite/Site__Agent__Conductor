@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 13:24Z
+- **515, the first pass is done: 294 open issues became 78.** 59 done, 63 joined, 27 overtaken, 67 ideas (label `idea`), each with its reason and a link; GitHub and the folders agree. Milestones v0.3.0 and v0.4.0, label `next`. Proposed by cl-1.send.pm, applied by me. Rules: rules/issues-in-one-page.md. Stages: library/stages.md.
+- **Questions for Dinis: 23 became 8.**
+- v0.2.11: security passed (round 141); its run is still going; waits for his yes.
+- Never use sed on line 3 of a commit message: it is the Agent line.
+
 ## 2026-12-26 13:09Z
 - **v0.2.11 (send-211-join, 153c3b28) corrects the page about counting** (found by account C's licence review) and holds v0.2.10; its run is going, security has the range. Waits for Dinis's yes.
 - cl-1.send.crm: the page of what exists, a way tried with made-up people, three kinds of people (516). The missing join of CRM and Sovereign Mail: cl-1.google.gmail can build it on Dinis's yes in its session. Four sessions wait for a word from him: they are on the decisions page.
