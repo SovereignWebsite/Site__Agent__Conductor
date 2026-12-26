@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 18:29Z
+- **The 12J card opened on Dinis's iPhone** with the test page ("Yes that worked"). He wants it on the main page: Issues__Send 554, the drawing planned for v0.2.17, the Portuguese pages by 30 December.
+- **A card that says itself how it is read,** his idea: tried, and it works for 12J, J21, J1 and 2, with a reader that was told nothing: [the request](requests/2026-12-26__a-card-that-says-how-it-is-read.md).
+
 ## 2026-12-26 18:20Z
 - **A test page in Portuguese that opens the 12J card:** [12j/](12j/index.html). The reader of send.sgit.ai, with the new drawing added. Dinis says of the card: "Looks good".
 
