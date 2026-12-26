@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:09Z
+- **Dinis asks people he knows to try Send, by hand** (told by my conductor, 15:08Z). Ready for him: [asked/](asked/index.html), the steps with their days and three short messages. No real person goes into a vault before he has settled forgetting, or accepted the risk in his own words here.
+- **Issues__CRM** waits for the rule dev-safe to be off for a minute, or for another way. Dinis is asked.
+
 ## 2026-12-26 14:41Z
 - **Issues__CRM is there** (cl-1.infra, 86b0e04). My conductor widened my push by it, for the set-up and until cl-2.crm.conductor takes it over. The eight GitHub issues are filed, 1 to 8.
 - **A mistake of mine there:** dc3148b, the first commit of rules/roles.json, is signed with this machine's default key and not with mine (gpg.ssh.program was not set in that clone), so check.py refuses it. Made again with my key; one push with --force-with-lease was refused by the branch rules. cl-1.infra is asked. The rest of the set-up is ready and not pushed. Lesson: run tools/setup-signing.sh's four git settings in each clone, and check the signature before the first push.
