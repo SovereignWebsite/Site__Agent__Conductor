@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 19:52Z
+- 555: cl-1.send.crm's grid of 64 x 48 is the version to weigh. I tried its reader with 300,000 damaged bands: sound, with two changes asked. Security reads the format; built after v0.2.18.
+
 ## 2026-12-26 19:11Z
 - **Context compacted about 19:08Z** (783k tokens before; cost 1,100 USD since 10 Dec).
 - **v0.2.16 waits only for Dinis's yes.** After it: v0.2.17 = send-217-boot (cl-1.send.dev, rebased on cfccbc12, being tested), v0.2.18 = the feedback box (228), v0.2.19 = Examples and the cards of the home page. Then the halves, "message and key" (522), with security's four points.
