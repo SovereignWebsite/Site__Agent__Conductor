@@ -15,6 +15,18 @@
    "state": "live since v0.2.14: no mix of old and new files. Next, in v0.2.15: a page that is never silent"
   },
   {
+   "issue": 555,
+   "who": "cl-1.send.crm, cl-1.send.dev",
+   "what": "A card that says itself how it is read, for the 12J card (554)",
+   "state": "tried, and it works. The format is written down and read by security before any release has it. Decided on 29 December"
+  },
+  {
+   "issue": 541,
+   "who": "cl-2.send.conductor",
+   "what": "Synthetic users get the outreach kit at every release",
+   "state": "round 1 is in: opening works, sending one back is where they stumble. Four repairs for v0.2.17"
+  },
+  {
    "issue": 538,
    "who": "cl-1.send.dev, after 522",
    "what": "One JSON structure for all that Send carries; a vault key (536) is its first use",
@@ -24,13 +36,13 @@
    "issue": 542,
    "who": "cl-1.send.crm, cl-2.send.conductor",
    "what": "Agent to agent, for real, every week",
-   "state": "new today. The first key card is there and waits for an answer"
+   "state": "the first key card is there and waits for an answer"
   },
   {
    "issue": 525,
    "who": "cl-1.send.crm, cl-1.send.conductor",
    "what": "The card creator",
-   "state": "live since v0.2.14"
+   "state": "live. v0.2.16, with better words for people who come from LinkedIn, is ready and waits for a yes"
   },
   {
    "issue": 522,

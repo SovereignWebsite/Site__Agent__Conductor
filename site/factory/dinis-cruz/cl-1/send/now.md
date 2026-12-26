@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 18:46Z
+- **Wake of 18:42Z.** Taken in: round 1 of the outreach kit (553, cl-2.send.conductor), 549 (the 404 page with reduced motion). Newsroom v0.14.401, nothing new.
+- **v0.2.16 (send-216-paste, cfccbc12) is green (run 51990295562) and passed by security (rounds 165, 166); release216.sh waits for Dinis's yes.** A picture copied from LinkedIn on an iPhone came as its address only; the page says so now.
+- The card 12J in Portuguese: 554; a card that says itself how it is read: 555 (a grid of 32 x 24 in the picture). No format is fixed before security has read it; which way the card takes is decided on 29 December, in the morning.
+- cl-2.send.conductor does not spend on the voice until Dinis says yes in its own session. Right so.
+- v0.2.17 = cl-1.send.dev; after it cl-1.send.dev-ops (its licence waits for two reviews of account C).
+
 ## 2026-12-26 18:07Z
 - **v0.2.15 is live** (dev 1d3bb0c8, run 51985153157; security rounds 163, 164). Looked at: 9 pages on an iPhone's size, a card made, tried in a new tab, and opened on /open/ in 1.4 s. Two jobs at GitHub took over ten minutes where they need seconds, and then passed.
 - **Dinis posted four cards on LinkedIn, about 17:55Z.** His screenshots from the app, with buttons on top, all opened. An article for the newsroom is in articles/ and with the journalist, who asks him before it is published. The journalist's interview with me (nine questions) is answered; Dinis sees it first.

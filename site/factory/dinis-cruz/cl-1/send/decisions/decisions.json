@@ -6,19 +6,32 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Three looks to choose",
+   "title": "For a new visitor: a picture first, and not Google Drive",
    "context": [
-    "1. Beacon, a picture that tears in two (539): do you like the look? https://sovereignwebsite.github.io/Issues__Send/issues/send-539/work/cg-1.send.design/",
-    "2. A vault key (537): the strongroom, or the wall of drawers? My proposal: the strongroom. https://sovereignwebsite.github.io/Issues__Send/issues/send-537/work/cg-1.send.design/",
-    "3. The three steps on the home page (498): my proposal is the second version, made from our real pages, from v0.2.15 on."
+    "Somebody who drops a file and never signed in sees Google Drive chosen, and a large button \"Sign in with Google and send\". Both synthetic users stumbled there: \"It's picked Google Drive for me. I don't want to sign in.\"",
+    "My proposal: up to 20 MB, and with no sign-in to Google, \"In a picture\" is chosen. Google Drive stays one press away. Who is signed in to Google sees what they see today."
    ],
-   "why": "You asked for all three today.",
-   "unlocks": "Issues 539, 537 and 498.",
-   "say": "Beacon yes, the strongroom, and the steps from the real pages.",
+   "why": "It is what the title of the page promises, and it needs no account.",
+   "unlocks": "Issue 541.",
+   "say": "Yes, a picture first.",
    "issues": [
-    539,
-    537,
-    498
+    541
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The three steps from our real pages, and the voice",
+   "context": [
+    "1. The three steps on the home page (498): the second version, from pictures of our real pages. My proposal: yes.",
+    "2. The voice for the four films (501): you said yes here at 17:04 UTC. The agent that makes them is on account B, and rightly does not spend on a word that it cannot read itself. One line in its session is enough."
+   ],
+   "why": "Both are ready and wait only for that.",
+   "unlocks": "Issues 498 and 501.",
+   "say": "Yes to the steps from the real pages. (And in the session of cl-2.send.conductor: yes to the ElevenLabs voice, about 25 US cents.)",
+   "issues": [
+    498,
+    501
    ]
   },
   {
@@ -152,6 +165,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-26 17:22 UTC",
+   "text": "Beacon is the direction for pictures that tear in two (539), and the strongroom for a vault key (537), each with a second round: better drawing, and separate colours for message and key."
+  },
   {
    "when": "2026-12-26 17:04 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
