@@ -1,0 +1,114 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.send.dev-ops@dinis",
+  "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.dev-ops-gen1.md (first published as cl-1.send.devops-gen1.md, b78c351)",
+  "started_at": "2026-12-26T16:17:52Z",
+  "basis": {
+    "words": "also why are tests running once there is a failed one? isn't it better to stop it all immediately and fix that one? create a new cl-1.send/dev-ops agent (and also create an issue that the other accounts can pick it up and proposed improvements)",
+    "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+    "when": "2026-12-26T16:16:50Z",
+    "event": "fc3606ea-be5c-452a-812b-f15467344229",
+    "seen": "NOT read at source. Relayed by cl-1.send.conductor@dinis, who confirms that the event id is one of its local transcript and is not on the server"
+  },
+  "name_correction": {
+    "words": "it should be cl-1.send.dev-ops@dinis (since that is our current naming formula right?)",
+    "relayed_by": "cl-1.send.conductor@dinis, 26 Dec 2026; not read at source"
+  },
+  "lane": "How SGit Send is tested, built and put live: ci.yml, deploy-pages.yml, which test belongs to which code, one command on one's own machine, and the numbers.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.send.conductor@dinis (send_message)"
+  ],
+  "environment": {
+    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
+    "network": "as the environment is set; not changed by this session"
+  },
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/send.dev-ops/",
+    "access": "push (session source)",
+    "key_commit": "5983b7c",
+    "push_works": "2074cc4"
+  },
+  "working_repositories": [
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev",
+      "role": "the site: workflows, tests, tools",
+      "access": "attached with push, used only to read runs and to comment on #534 and #535 until the licence (cl-1.send.conductor, 26 Dec 2026)",
+      "push_needed": "yes, own branches only, after the licence",
+      "checked": "92da40f"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "role": "#534, #289",
+      "access": "attached with push, used only to read runs and to comment on #534 and #535 until the licence (cl-1.send.conductor, 26 Dec 2026)",
+      "push_needed": "to comment on issues; asked",
+      "checked": "clone of 26 Dec 2026"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send__API",
+      "branch": "dev",
+      "role": "the API that the tests run against",
+      "access": "read (clone)",
+      "push_needed": false,
+      "checked": "clone of 26 Dec 2026"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.send.dev-ops.json",
+    "commit": "5983b7c",
+    "signing_fingerprint": "sha256:1597624aea7209c3",
+    "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4).",
+    "previous_generations": "none"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (session, messages, add_repo)"
+    ],
+    "asked_for": [],
+    "present_not_used": [
+      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
+      "Google Drive connector",
+      "Claude Docs connector",
+      "Claude artifacts connector",
+      "Higgsfield connector"
+    ],
+    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "quote in this session and Dinis's yes before anything paid, a new service or a new runner",
+    "cost_line": "now.md, from get_session"
+  },
+  "recycle": {
+    "mark": 600000,
+    "recycle_by": 600000,
+    "mode": "recycle at 600k tokens or when the work ends",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.send.conductor@dinis"
+  },
+  "title_pattern": "<health> <activity> 🛠️ cl-1.send.dev-ops@dinis (gen <N>)",
+  "role_file": "role.md",
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "asked"
+  },
+  "secrets_incidents": [],
+  "key_exposures": [],
+  "private_repositories": "never",
+  "memory": "Never use Claude's memory; the state lives in this area.",
+  "updated_at": "2026-12-26T16:28Z"
+}

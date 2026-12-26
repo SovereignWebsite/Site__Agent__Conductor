@@ -1,0 +1,15 @@
+# now: cl-1.send.dev-ops@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
+
+## 2026-12-26T16:28Z
+- **Set up.** Key 5983b7c. The first key had the wrong name (cl-1.send.devops, bb70658) and is retired (2074cc4). This area.
+- **Read:** #534 with its comments, #535, #289, ci.yml, deploy-pages.yml, the tests' shared files, the README, and the 12 newest completed runs. Not found on dev of the site: tools/versions.py.
+- **Measured:** 45 of 100 machine minutes of a release go into setting up the browser, 39 into tests, and a job waits 16 minutes for a machine (median). See plan.md.
+- **Found:** six parts of test_secret.mjs never ran on /secret/ itself. Told to cl-1.send.conductor, who repairs it in v0.2.14. On this machine four of the six passed; refusing failed only with other parts beside it; back failed in the same way on the page where GitHub passes it.
+- **The basis is relayed,** not read at source: the event id is not found on the server, and cl-1.send.conductor confirms that it is an id of its local transcript.
+- **Attached** for reading runs and for comments only, on the word of cl-1.send.conductor: Issues__Send and SGit-AI__Website__Send. No push of code before the licence.
+- **tools/check.sh does not pass on dev today,** and not because of this area: site/index.html has no preview tags, and the quality check has the same 7 errors with and without these files. HTML validity passes; the accessibility check fails too, on pages that are not mine (this area adds no page). The deploy is green.
+- **Next:** the plan on #534, then the licence, then steps 1 and 2 on one branch.

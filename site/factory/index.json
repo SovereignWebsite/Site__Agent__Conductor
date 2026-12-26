@@ -431,6 +431,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.crm/agent.json"
         },
         {
+          "agent": "cl-1.send.dev-ops@dinis",
+          "account": "cl-1",
+          "project": "SGit Send: tests, builds and going live",
+          "path": "/factory/dinis-cruz/cl-1/send.dev-ops/agent.json"
+        },
+        {
           "agent": "cl-8.knee-vr.conductor@dinis",
           "account": "cl-8",
           "project": "Knee VR cell",
