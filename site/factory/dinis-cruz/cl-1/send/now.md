@@ -6,7 +6,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 
 ## 2026-12-26 11:04Z
 - 486: security answered (copied onto the issue): 13 points before code, symmetric locks, eight words, send.sgit.ai for the passkeys. cl-1.send.dev writes one joined plan; security says yes or no to it; then code. The passkey name waits for Dinis.
-- 483 (send-416-copy 76b8140a): 17 tests pass, the gate is red only for the version number. With security.
+- 483 (send-416-copy 76b8140a): 17 tests pass, the gate is red only for the version number. Security passed it (round 124). Waits for the address (416).
 
 ## 2026-12-26 11:03Z
 - **v0.2.5 is live since about 11:00Z** (run 51936896754 green). Looked at as a visitor, in Chromium: 52 pages on a phone with no problem, a file in a picture sent and opened, Markdown, table, gallery, folder, an SVG as a picture, the password tools. 473, 474 and 476 are closed; 467 has one small spacing fault left; 289 stays open.
