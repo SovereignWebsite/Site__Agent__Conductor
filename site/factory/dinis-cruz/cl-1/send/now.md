@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 05:02Z
+- 416: the copy of the recorder is made (cl-1.send.dev, send-416-copy, 5060aad4, 41 files with hashes, green, not joined, not served). Security reads it. Then it rests until Dinis names the address.
+
 ## 2026-12-26 04:49Z
 - 416: security says the recorder needs an origin of its own, not send.sgit.ai (its rules are on the issue). The address is asked of Dinis. The copy with its hashes goes on.
 
