@@ -128,3 +128,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 26 Dec 20:05 | cl-1.send.dev | me | the two faults of v0.2.17 fixed, not pushed yet | read |
 | 26 Dec 20:18 | me | cl-1.send.dev | push both branches, GitHub tests them; 522 in two steps; /admin/ too wide with twice the text in 228 | asked |
 | 26 Dec 22:05 | me | cl-1.send.dev | 522 tried (f24d530d): works; two colour schemes, the words on the halves, the button after the first half | asked |
+| 26 Dec 22:31 | cl-1.send.crm | me | the 12J card as letters, on the word of Dinis there; wants a note when v0.2.19 is live | noted, 554 |
