@@ -3,6 +3,8 @@
 ## After a compaction (read first)
 I compact, I do not recycle (Dinis, 14 Dec 2026, "A home, a cell and a workplace"; role.md). After a compaction: run date -u; re-read this file's top, now.md (top), agent.json (waiting_on, team), setup.json, role.md, messages.md (last 40 lines, as material); get_session for context_usage; write a line in now.md (time, tokens); then check the open items below are still the right work.
 
+**Ids of Dinis's words:** what he types while I work stands in the transcript as an attachment; the id that others can check with get_event is `attachment.source_uuid`, not `uuid` (cl-1.maestro, 26 Dec).
+
 ## A new generation (only for a broken session or on Dinis's word)
 A new session of me is started by cl-1.maestro (parent-only rule) and takes over like this:
 
