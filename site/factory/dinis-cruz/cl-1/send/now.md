@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 15:01Z
+- **Dinis: "Create feedback lane" (event eb6bf887, 2026-12-26T14:58:53Z).** Made with SG_SEND_ACCESS_TOKEN: two calls of configure, for the vault lryfuxhaazw6 on dev.send.sgraph.ai and its lane, and no other use. The second call because the first append token was shown in my own output: replaced at once, the old ones are refused. Keys: ~/.sw-secret/feedback-lane.json in this container only. If it is lost: a new lane, and a new picture for Dinis (needs his yes for the access key again).
+- He likes the newsroom's mock-up "Your files": the look for 510 and 491.
+- The runs at GitHub wait in a queue: v0.2.13 (51964414629) has not started at 15:00Z.
+
 ## 2026-12-26 14:58Z
 - **Dinis: "yes put it live and can you also add the tools as top level menu?" (event 8750fe17, 2026-12-26T14:55:54Z), after the question "Shall I put v0.2.13 live?". Pushed to dev at 14:56Z, 92da40f8.** Then look at it as a visitor, and give him the five steps.
 - Tools is in the top bar on send-214-join (v0.2.14). His yes was for v0.2.13 only: the feedback key, the list of words and the voice still wait.
