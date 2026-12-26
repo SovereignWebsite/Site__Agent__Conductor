@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 11:30Z
+- **v0.2.6 is being made on send-206-join:** the sgit test repaired by cl-2 (Issues__Send 504), and room around an SVG drawing (467). Its run at GitHub has begun.
+- 486: the first code is on send-486-keyring (437904b8), used by no page; 19 core tests pass here too. With security. Advice on where it is kept in Google Drive: the hidden folder (drive.appdata), with "Save a copy" beside it; for Dinis, with 487.
+- Taken in from cg-1.send.design: 497 (Send and Open on one card), 491 ("Night ferry"), 498 (the cat). cl-2 has 501, the media centre; next word from them by 12:30Z.
+
 ## 2026-12-26 11:09Z
 - 486: the joined plan (send-486-plan dab2a529) has security's yes. cl-1.send.dev builds the module and its tests alone, from v0.2.5. No real file before Dinis has decided the passkey name. drive.file or drive.appdata: settled with 487.
 
