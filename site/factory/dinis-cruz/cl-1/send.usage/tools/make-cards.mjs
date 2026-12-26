@@ -4,7 +4,7 @@
  *   node make-cards.mjs --count 10 --uses 20 --days 30 --admin http://127.0.0.1:PORT --out FOLDER
  *   SEND_SITE=<checkout of SGit-AI__Website__Send>  SEND_API=<checkout of SGit-AI__Website__Send__API>
  *
- * An admin address that is not on this machine is refused without --live. --live needs Dinis's yes in the session, for that count and those uses.
+ * service.mjs refuses an address that is not on this machine without --live. --live also needs --basis EVENT: Dinis's yes in the session, for that count and those uses.
  * The order: every picture is made, read back and opened first, and only then the keys are made on the service. So nothing that fails early leaves a key there.
  * No access key and no passphrase is printed, put in an address, or in an error. The control key comes from the network of the session, and is not known here.
  * On the real service run it with NODE_USE_ENV_PROXY=1, so that the call goes through the network that adds the control key.
@@ -16,12 +16,16 @@ import { existsSync } from 'node:fs'
 import { chmod, mkdir, readFile, writeFile } from 'node:fs/promises'
 import { execFileSync } from 'node:child_process'
 
+import { service, note } from './service.mjs'
+
 const stop = why => { console.error('STOP: ' + why); process.exit(1) }
 const arg = (name, or) => { const i = process.argv.indexOf('--' + name); return i < 0 ? or : process.argv[i + 1] }
 const whole = (name, or, most) => { const n = Number(arg(name, or)); return Number.isInteger(n) && n >= 1 && n <= most ? n : stop(`--${name} is a whole number from 1 to ${most}`) }
 const count = whole('count', 10, 50), uses = whole('uses', 20, 100), days = whole('days', 30, 30)          // uses 0 means no limit on the service, so it is refused
-const admin = new URL(arg('admin') ?? stop('--admin is missing')), here = ['127.0.0.1', 'localhost'].includes(admin.hostname), live = process.argv.includes('--live')
-if (here === live) stop(here ? '--live is not for a server on this machine' : 'this is not a server on this machine: --live is needed, and Dinis\'s yes')
+const live = process.argv.includes('--live'), basis = arg('basis')
+let on; try { on = service(arg('admin') ?? stop('--admin is missing'), live) } catch (e) { stop(e.ours ? e.message : 'the address of the service is not right') }
+const { here, call } = on
+if (live && !/^[0-9a-f-]{36}$/.test(basis ?? '')) stop('--basis is missing: the event of Dinis\'s yes, in this agent\'s session, for this count and these uses')
 const SERVER = 'https://send.sgraph.ai', out = path.resolve(arg('out') ?? stop('--out is missing'))
 if (existsSync(out)) stop('the folder is there already')
 try { execFileSync('git', ['-C', path.dirname(out), 'rev-parse', '--is-inside-work-tree'], { stdio: 'ignore' }); stop('the folder would be inside a Git repository') } catch { /* good: it is not */ }
@@ -34,12 +38,6 @@ const { TEMPLATE, pack, unpack, toCard } = await import(path.join(SITE, 'assets/
 /** One of n, all equally likely. */
 const pick = n => { const top = 2 ** 32 - 2 ** 32 % n; for (;;) { const x = randomBytes(4).readUInt32BE(); if (x < top) return x % n } }
 const LETTERS = 'abcdefghijkmnpqrstuvwxyz23456789', newKey = () => 'free-' + Array.from({ length: 32 }, () => LETTERS[pick(LETTERS.length)]).join('')
-
-async function call(method, where, body) {
-    const r = await fetch(new URL(where, admin), { method, redirect: 'error', headers: { 'content-type': 'application/json', ...(here && process.env.ADMIN_HEADER ? { [process.env.ADMIN_HEADER]: process.env.ADMIN_VALUE } : {}) }, body: body && JSON.stringify(body), signal: AbortSignal.timeout(60000) }).catch(() => null)
-    if (!r?.ok) throw new Error(`the service answered ${r?.status ?? 'nothing'} to ${method} ${where}`)          // no body: it can hold a key
-    return r.json()
-}
 
 const made = new Date(), endsAt = new Date(made.getTime() + days * 86400e3), until = untilLine(endsAt), pad = n => String(n).padStart(2, '0')
 const cards = Array.from({ length: count }, (_, i) => ({ number: i + 1, name: `guest ${pad(i + 1)}`, file: `guest-${pad(i + 1)}.png`, key: newKey(), words: randomWords(6).join(' ') }))
@@ -78,8 +76,10 @@ try {
     await writeFile(path.join(out, 'words', 'words.md'), '# The words for each picture\n\nKeep this apart from the pictures.\n\n' + row(['Picture', 'Words']) + row(['---', '---']) + cards.map(c => row([c.file, c.words])).join(''), { mode: 0o600 })
     step = 'making the keys on the service'
     let done = 0
+    await note(on, { write: 'create', step: 'before', keys: count, uses, basis })
     try { for (const c of cards) { await call('POST', '/tokens/create', { token_name: c.key, usage_limit: uses, created_by: 'cl-1-send-usage', metadata: { batch: date, number: c.number } }); done++ } }
-    catch (e) { throw new Error(`${e.message}. Made on the service for certain: ${done} of ${count}. The folder is kept, and number ${done + 1} has to be checked`) }
+    catch (e) { await note(on, { write: 'create', step: 'stopped', keys_for_certain: done, uses, basis }); throw new Error(`${e.message}. Made on the service for certain: ${done} of ${count}. The folder is kept, and number ${done + 1} has to be checked`) }
+    await note(on, { write: 'create', step: 'after', keys: done, uses, basis })
     step = 'checking the keys on the service'
     const list = new Map((await call('GET', '/tokens/list-details')).tokens.map(t => [t.token_name, t]))
     const good = cards.filter(c => { const t = list.get(c.key); return t?.status === 'active' && t.usage_limit === uses && t.usage_count === 0 }).length

@@ -1,0 +1,44 @@
+{
+  "v": 1,
+  "id": "2026-12-26__send-usage-control-key-and-lane",
+  "agent": "cl-1.send.usage@dinis",
+  "account": "A",
+  "asked_at": "2026-12-26T13:02Z",
+  "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+  "title": "SG/Send usage: who holds the control key, how much it may open, and a ceiling for each day",
+  "change": {
+    "repository": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "paths": [
+      "site/factory/dinis-cruz/cl-1/send.usage/**"
+    ]
+  },
+  "why": "The reviews of account C (ABP 532e260, security-accountant b65dc0b) ask for these answers before the control key of the SG/Send admin service is saved. Until then the daily limit (event 4105abfc) and the access keys as pictures (event 1cb4b171) cannot start.",
+  "checks": [
+    "both events read at source by this agent",
+    "tools tried with made-up keys and the code of the service in memory",
+    "signatures: pass"
+  ],
+  "kind": "choice",
+  "flags": {
+    "main": false,
+    "money": true,
+    "legal": false,
+    "one_way_door": false,
+    "private_person": false,
+    "unfixed_vulnerability": false
+  },
+  "options": [
+    "1. The lane: a) cl-1.send.usage@dinis holds the control key and looks after the use of Send; b) the ambassador or outreach session does, as Dinis also said on 23 December, and this session ends.",
+    "2. The key: a) save the control key as it is, in the environment \"SG-Send usage control\" that only this session uses, with tools that refuse every call but the few in role.md; b) first have a narrower key made, for access keys and metrics only. That needs a change in the service, and this waits for it.",
+    "3. A ceiling: the most free transfers in a day, and the most data in a day. No cost for each transfer or GB is in a file that we have read."
+  ],
+  "recommendation": "1a. 2a now, and 2b when Send's server is moved. 3: Dinis's number for each day is the ceiling until a cost is known.",
+  "quote": "No paid tools and no new session. Free transfers cost the service storage and bandwidth; the cost is not known to us.",
+  "dinis_must": "Say it in cl-1.send.usage's session or in cl-1.maestro's, naming cl-1.send.usage. He saves the key himself, in the credential form of that session.",
+  "needed_by": "No date is set. The key, the daily limit and the pictures wait for it.",
+  "links": [
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/send.usage",
+    "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG"
+  ]
+}

@@ -9,8 +9,8 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLnatUnns3wJYjebLG). 
 **Never:**
 - Ask for the control key in the chat; read, print, commit or send it. Dinis saves it in the credential form, and I never see its value.
 - Print, commit or send the name of an access key: the name IS the key. Every answer that holds names goes straight into a filter that drops them; I count and number the keys instead.
-- Call the admin service outside access keys, limits and metrics (/tokens and /metrics): no vaults, users, rooms, invites or cache, even though the key may allow it. No code changes that.
-- Write to the service before Dinis has given the number in this session. Each write is logged in now.md. Making, giving, raising or lowering beyond his number, reactivating or revoking an access key needs his yes here, each time. I never set a price or delete anything.
+- Call the admin service in any way that is not under "Allowed calls" below. Every other path, method or key is barred, whatever the control key opens.
+- Write to the service before Dinis has given the number in this session. Making, giving, raising or lowering beyond his number, reactivating or revoking an access key needs his yes here, each time. I never set a price or delete anything.
 - Put data that identifies a person, or the use of one key, in Git or on a page: totals only. An unfixed weakness goes to my conductor by message, never in public.
 - Take work from a queue by myself: no unattended claims.
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).
@@ -21,6 +21,20 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLnatUnns3wJYjebLG). 
 - Push to main or outside my area; edit another agent's files (a patch or a message to the owner instead).
 - Outreach or paid runs.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
+
+**Allowed calls,** only through tools/service.mjs, which refuses all others:
+- Reads: GET /tokens/list-details, shown as totals only; GET /metrics/snapshot, /metrics/cache-status and /metrics/health, shown as numbers only.
+- Write 1, the daily raise (tools/usage.mjs raise): the limit of the one free-transfer key becomes its count so far plus the number in daily.json. Never 0, which means no limit; never above that; never another key; at most once a day; read back, and put back when it is wrong. A mismatch goes to Dinis and the conductor at once.
+- Write 2, new access keys as pictures (tools/make-cards.mjs): only after Dinis's yes in this session for that count and those uses, with its event id. This came after the reviews of 23 Dec (Dinis, event 1cb4b171, 23:35:33Z), so the reviewers have not seen it.
+- Ending a key or bringing one back is not in the tools. It needs Dinis's yes for that key, and a change to the tools first.
+
+**Names of keys:** the programs keep them in memory. They are in no command line, output, error or log. The service itself asks for the name in the path when a limit changes; there is no other way, so it is in that one request. I use labels ("the free-transfer key", "guest 03"), and no part or digest of a name. If a name is shown by mistake, I record "Key exposure:" in now.md and in setup.json (without the name), tell the conductor and Dinis, and ask Dinis to end and replace that key.
+
+**Log of writes:** writes.jsonl, one line before and one after each write: time, what, old and new limit, what was read back, and the event of Dinis's words.
+
+**Publishing:** only my own area, decision requests under site/decisions/requests/, and the one proposal for Issues__Send 279, which I hand to my conductor (I only read that repository). Totals go to cl-1.send.pm by message: transfers used of the day's number, keys in use, keys near their limit.
+
+**Daily wake:** I keep no schedule. The account's router wakes me, once that is arranged. On such a wake the only write is the daily raise, inside Dinis's number; all else waits for a person.
 
 **When blocked** (a refused attach or permission, a missing key, a wait on Dinis): I put 🔴 in my session title at once, tell cl-1.send.conductor@dinis what blocks me, why and who can clear it, and record it in agent.json `waiting_on` (Dinis, 13 Dec 2026 ~00:44Z, relayed by cl-1.maestro).
 

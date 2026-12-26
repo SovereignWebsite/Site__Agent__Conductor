@@ -31,8 +31,11 @@
       "tool servers",
       "GitHub"
     ],
-    "control_key": "not saved yet (get_environment lists no network secrets)",
-    "who_runs_there": "this session; whether any other session uses it was not checked"
+    "control_key": "not saved. Held until the questions in site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json are answered",
+    "who_runs_there": "this session. Bounds: no other session, except a successor started by cl-1.send.conductor on Dinis's word",
+    "id": "env_012KPPKWRhTPj27UdQs2ssmm",
+    "holds": "no network secret today; the control key only, later",
+    "who_can_start_sessions_there": "it is a personal environment: Dinis, and sessions of his account that name it. Another session found there is an incident"
   },
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -121,7 +124,7 @@
   "title": "🟢 ⏳ 📈 cl-1.send.usage@dinis (gen 1)",
   "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
   "title_pattern": "<health> <activity> 📈 cl-1.send.usage@dinis (gen <N>)",
-  "wake": "none",
+  "wake": "none yet; by the account's router when a daily number is set, never by an own schedule",
   "licence": {
     "file": "",
     "commit": "",
@@ -131,5 +134,36 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-23T23:40Z"
+  "updated_at": "2026-12-26T13:02Z",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "model": "as get_session reports it; by role, not named in files",
+  "writes": [
+    "update-limit on the one free-transfer key, once a day, inside Dinis's number (none given yet)",
+    "create, for access keys as pictures, on Dinis's yes in this session for each batch (none given yet)"
+  ],
+  "never": [
+    "any call that tools/service.mjs does not allow",
+    "a limit of 0",
+    "a limit above count plus Dinis's daily number",
+    "a name of an access key in any output, file, message or error"
+  ],
+  "allowed_calls": "role.md, Allowed calls; enforced by tools/service.mjs",
+  "ceiling": {
+    "free_transfers_a_day": null,
+    "data_a_day": null,
+    "state": "asked: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json"
+  },
+  "least_access": {
+    "asked": "site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
+    "answer": null
+  },
+  "lane_confirmed_by_dinis": {
+    "asked": "site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
+    "answer": null
+  },
+  "reviews": {
+    "jml": "pass, e3015d9 (Site__Agent__JML 1074d8f)",
+    "abp": "conditions US1 to US7 (532e260)",
+    "security_accountant": "conditions S1 to S7, A1 to A4 (b65dc0b)"
+  }
 }

@@ -21,33 +21,38 @@
     "signing_fingerprint": "sha256:adf3d78ad6671a14",
     "note": "A session key: it ends with this session."
   },
-  "state": "set-up done, joiner review passed; the program for access keys as pictures is ready; nothing read or changed on the service",
+  "state": "tools ready and tried with made-up keys; the control key is held back until the questions of the reviews are answered; nothing read or changed on the service",
   "waiting_on": [
     {
-      "what": "the control key for admin.send.sgraph.ai, saved through the credential form (two forms closed with no answer)",
+      "what": "the lane by name, the wide or a narrower control key, and a ceiling: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
+      "who": "cl-1.decisions@dinis, then Dinis Cruz",
+      "since": "2026-12-26T13:02Z"
+    },
+    {
+      "what": "the control key, in the credential form, after that",
       "who": "Dinis Cruz",
-      "since": "2026-12-23T15:15Z"
+      "since": "2026-12-23T15:16Z"
     },
     {
-      "what": "the number of free transfers for each day (after the proposal in Issues__Send 279)",
+      "what": "how many access keys as pictures, with how many uses (proposal: 10 with 20)",
       "who": "Dinis Cruz",
-      "since": "2026-12-23T15:15Z"
+      "since": "2026-12-23T23:41Z"
     },
     {
-      "what": "how many access keys to make as pictures, and with how many uses",
+      "what": "the number of free transfers for each day",
       "who": "Dinis Cruz",
-      "since": "2026-12-23T23:40Z"
+      "since": "2026-12-23T15:14Z"
     },
     {
-      "what": "licence",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-23T15:15Z"
-    },
-    {
-      "what": "which private vault the pictures go to, its server, and how this session may write to it",
+      "what": "a server and an access token for the private vault",
       "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-23T23:40Z"
+      "since": "2026-12-26T13:02Z"
+    },
+    {
+      "what": "the licence",
+      "who": "cl-1.licence-to-operate@dinis",
+      "since": "2026-12-23T15:16Z"
     }
   ],
-  "updated": "2026-12-23T23:40Z"
+  "updated": "2026-12-26T13:02Z"
 }

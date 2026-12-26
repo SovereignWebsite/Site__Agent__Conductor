@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 13:02Z
+- **The reviews of account C are in,** and the control key is not to be saved before three answers. They are asked in site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json: the lane by name, a wide or a narrower key, and a ceiling. The third form of 23 Dec closed with no answer; it is not opened again until then.
+- **Done for the reviews:** every call goes through tools/service.mjs, which refuses what is not on the list; the daily raise has its guards (tools/usage.mjs); each write gets a line before and after in writes.jsonl; role.md and setup.json say it all.
+- **Tried** with made-up keys and the code of the service in memory: a used-up key was raised from 2 to 5 and came back; five calls outside the list were refused; no number, no label, 0 and another address stop it. The metrics could not be tried: the copy in memory answers 404 there. On the real service one read was sent with no control key, and it was refused with 401.
+- **For the reviewers:** making new keys came after their reviews (event 1cb4b171), and one of their conditions bars it. They have to look again.
+- Cost: get_session shows no cost figure; 257k tokens of context at 13:00Z.
+
 ## 2026-12-23 23:40Z
 - **New work, read at source:** Dinis, 23 Dec, 23:35:33Z, event 1cb4b171 in cl-1.send.conductor's session: access keys as pictures in the private vault, "So I have a place to go and get those images to test and to distribute."
 - **tools/make-cards.mjs is ready and tried,** with made-up keys and the code of the service (522192c) in memory on this machine. 10 keys with 20 uses each in 15 seconds; every picture was read back and opened. No key and no words in the output, the server's log or the list. When the service fails half way, it says how many were made for certain and keeps the folder.

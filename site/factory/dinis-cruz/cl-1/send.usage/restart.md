@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- The control key for admin.send.sgraph.ai: Dinis saves it in the credential form. Two forms on 23 Dec closed with no answer; nobody refused.
+- The control key: do not open the credential form before site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json is answered. Open it while Dinis is in the session: three forms closed when the session stopped. Then `usage.mjs read --live`, `metrics --live`, the proposal for issue 279, his number.
 - Access keys as pictures (Dinis, event 1cb4b171): tools/make-cards.mjs is ready. It needs his yes to the number and the uses, the control key, and a vault to write to. Its folder holds the keys' words: never in Git, never printed.
 - After that: first reading (GET /tokens/list-details with every name dropped, then /metrics), then the proposal for Issues__Send 279, then his number.
 - The licence round: Site__Agent__Licence-to-Operate licences/cl-1.send.usage/gen1/round.json. Joiner review: Site__Agent__JML 0042f71.
