@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 19:11Z
+- **Context compacted about 19:08Z** (783k tokens before; cost 1,100 USD since 10 Dec).
+- **v0.2.16 waits only for Dinis's yes.** After it: v0.2.17 = send-217-boot (cl-1.send.dev, rebased on cfccbc12, being tested), v0.2.18 = the feedback box (228), v0.2.19 = Examples and the cards of the home page. Then the halves, "message and key" (522), with security's four points.
+- cl-1.send.dev-ops: ten machines in place of the old split, 6.3 minutes for a run against a median of 12 (send-534-machines, security round 167 passed); joins whichever release is ready.
+- Messages between sessions reached cl-1.send.dev up to 2 h 34 min late today.
+
 ## 2026-12-26 18:46Z
 - **Wake of 18:42Z.** Taken in: round 1 of the outreach kit (553, cl-2.send.conductor), 549 (the 404 page with reduced motion). Newsroom v0.14.401, nothing new.
 - **v0.2.16 (send-216-paste, cfccbc12) is green (run 51990295562) and passed by security (rounds 165, 166); release216.sh waits for Dinis's yes.** A picture copied from LinkedIn on an iPhone came as its address only; the page says so now.
