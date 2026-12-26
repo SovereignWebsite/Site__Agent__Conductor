@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 21:19Z
+- **The branch with the reader** (send-219-letters, v0.2.19), tried from here: 35 of 35 test cards right, and the London card, its screenshot, page 1 of the carousel and a card from LinkedIn open too. The drawn 12J does not, as expected: it is a drawing of its own (554).
+- **A slow device can run into the time limit of the reader** (4 seconds). With the browser slowed four times, the last page of the carousel as a picture of 800 pixels was refused, on a white page and on a dark one. With a larger card on a dark page it opens, at four and six times slower. The carousel is changed, and the limit is reported.
+
 ## 2026-12-26 21:13Z
 - **The carousel has twelve pages now,** with six more example cards near the start and six near the end, as Dinis asked ("That carocell is great"). All twelve examples are real cards that were read back. Two new backgrounds for letters/: a violet sky, and hills in the morning, the first light one.
 
