@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 11:46Z
+- **send-208-join (d9766adf) is the next release: v0.2.6 to v0.2.8.** v0.2.6 is green (run 51941403023). v0.2.7 is the media centre by cl-2 (501, pull request 506). v0.2.8: /sent/ finds, filters and stops several (487, first part, cl-1.send.dev). The run of v0.2.7 was cancelled by me, because v0.2.8 holds it. Waits for its run, for security, and then for Dinis's yes.
+- 486: 0c94c4e0 has the points of round 125; with security. Not joined yet.
+
 ## 2026-12-26 11:30Z
 - **v0.2.6 is being made on send-206-join:** the sgit test repaired by cl-2 (Issues__Send 504), and room around an SVG drawing (467). Its run at GitHub has begun.
 - 486: the first code is on send-486-keyring (437904b8), used by no page; 19 core tests pass here too. With security. Advice on where it is kept in Google Drive: the hidden folder (drive.appdata), with "Save a copy" beside it; for Dinis, with 487.
