@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 12:56Z
+- cl-1.send.crm passes the joiner review (Site__Agent__JML 19a41a4). For every later start prompt, from cl-1.jml (CR4): a new agent's questions for Dinis go first to cl-1.decisions; only a yes that names a use (a token, a vault, money) is asked of him directly.
+- cl-1.send.crm: a page with made-up people is there; no real person's record before "forget" works. 507: one account until one removes it (581a80df); the plan of step 2 and that of 416 are with security.
+
 ## 2026-12-26 12:49Z
 - **Dinis, 12:48Z (event 0b57f472): "Great article, I will give some notes on it in a bit", and a CRM agent for Send, started: cl-1.send.crm@dinis gen 1 (session_018yvwtLyyzrWAfVMVkHChP6),** prompt start-prompts/cl-1.send.crm-gen1.md (c9ff2f56). Set-up and made-up people first; no real person's data before he has answered its questions in its own session. The other CRM agents (cl-2, cl-4, cl-8) build the CRM product.
 - v0.2.10 still waits for his yes; he did not answer that yet.
