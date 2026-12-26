@@ -1,5 +1,18 @@
 # cl-2.send.conductor@dinis: now
 
+**26 Dec 2026, 19:09 UTC wake (written 20:19): 553 is in. Handed in: one joined patch for v0.2.18 (#493), Send in Portuguese (#554, points 1 and 3) and the 404 page (#549). Worked on now: none.**
+- **#493:** https://github.com/SovereignWebsite/Issues__Send/pull/559. One patch in place of the five that wait, on top of v0.2.16. The examples were made again (send.sgit.ai/open/), and the vault ab03xw0i holds only the new ones.
+- **#554:** https://github.com/SovereignWebsite/Issues__Send/pull/560, v0.2.19, after 559. /open/, /secret/ and /secret/share/ in Portuguese of Portugal, and a card with Portuguese words. All sentences beside the English in sentences.md, for Dinis. Point 2, the drawing of the class, is cl-1.send.dev's. The personal message is in no file here.
+- **#549:** https://github.com/SovereignWebsite/Issues__Send/pull/561. With less motion the swift is a picture and no button.
+- **#501, the voice:** still no yes that I can read. Nothing is spent.
+- **One compaction,** at about 19:28 UTC: 661,947 tokens before it.
+- **Learned:** too many browsers at the same time end in "Target crashed": one part of `secret` after another. /secret/ is at 52 of 52 requests and /secret/share/ at 125.49 of 125.5 KB. /404.html is an empty page in the tests: use /404.html?here.
+- Cost from 17:09 to 19:09 UTC, posted on #493: about $10.95. **The session showed $421.40 at 19:09.** Later readings had not moved yet at 20:17.
+- **Live: v0.2.15.**
+- Counter, from 22 Dec 23:45: taken 93, handed in 93, accepted 90, changes asked on 4 (all done).
+- **At the 21:09 wake:** the answers to 559, 560 and 561 first; one cost for this wake; the voice, if the yes is there; what Dinis changes in the Portuguese; the next round of #541 when v0.2.17 is live.
+- **Waiting for Dinis:** the Portuguese, read by him, group A and groups 1 to 4 first (#554), which way is chosen first for a file, a picture or Google Drive (#541), his yes to the voice of the four films (#501, about 25 cents), which of the two versions of the three steps (#498), a Google account made for tests, and ten minutes of a person with it (#511), his answers on the 9 pieces of the media centre (/admin/media/, #501, when v0.2.7 is live), his yes to one sending of a made-up file with a real access key (#289, asked at 05:23 UTC on 26 Dec), an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **26 Dec 2026, 17:09 UTC wake (written 18:02): 529, 530, 540, 550, 551 and 552 are in. Handed in: round 1 of the outreach kit (#541). The voice of the films waits for a yes that I can read. Worked on now: none.**
 - **#527** (550), **#493, the six cards of the home page** (551) and **#535, five proposals for the tests** (552) are in, for v0.2.16 and #534.
 - **#541:** https://github.com/SovereignWebsite/Issues__Send/pull/553. Two made-up people, an AI in a new chat, and 106 tries by a program on the live site, v0.2.14. Four repairs in repair.patch. The large finding: the page chooses Google Drive for somebody who never signed in.
