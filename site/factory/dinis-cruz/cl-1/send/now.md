@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 17:33Z
+- **v0.2.15 = send-215-preview a8829b02**: a link preview for whoever got something, and new pictures open at send.sgit.ai/open/. **Dinis, about 17:28Z: "Yes push that next release live as soon as it is ready"**: release215.sh runs without another question when GitHub's run is green and cl-1.security.semgrep passes it. cl-1.send.dev's work becomes v0.2.16.
+- Dinis tried the cards with a friend by WhatsApp: it works. Beacon (539) and the strongroom (537) are chosen; second round: better drawing, separate colour schemes for message and key.
+- A private request of cl-1.observability for the Send server waits for his answer, in this session.
+
 ## 2026-12-26 17:20Z
 - Taken in from cg-1.send.design: Beacon, the picture that tears in two (539), and two drawings for a vault key (537). Dinis is asked to choose.
 - Dinis, about 17:15Z: an access key only allows more transfers; to write into a vault one needs the vault key too, and customers get such keys in the same way. Nothing is replaced.
