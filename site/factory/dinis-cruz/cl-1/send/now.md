@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 10:53Z
+- **Dinis, 10:48Z (event a812c2b2): "yes can you put 2.5 live". v0.2.5 was pushed to dev at 10:48Z (5d5bf8ee)**, going live; then the look as a visitor, and close 473, 474 and 476, and note 467 and 289.
+- **He asked for four things next,** written as 17 issues: the user area, "Your Send" (485 to 491); examples in a public vault, with pages and articles (492 to 495); the home page again, with animations and films (496 to 500); the media centre (501). First: 486 (cl-1.send.dev, a plan), 501 and 493 (cl-2), 497 (every account).
+- send-206-join (tests only) fails at GitHub in key_card, a test with sgit that never ran there: with cl-2. The next version starts from v0.2.5.
+
 ## 2026-12-26 10:44Z
 - **Wake of 10:42Z.** Pull request 484 of cl-2 taken in: a test that cannot run fails in every suite, and two tests with sgit run at GitHub for the first time. On send-206-join (on v0.2.5, no version of its own), run 51936426214. 483 of cg-1.send.design (an unsaved clip closed without asking) taken in, with cl-1.send.dev. Newsroom: v0.14.398, nothing new.
 - Waiting for Dinis: v0.2.5 (release205.sh), an address for the recorder (416), counting files that do not open (482).

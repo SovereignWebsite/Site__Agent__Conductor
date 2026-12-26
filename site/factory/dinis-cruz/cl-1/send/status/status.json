@@ -3,28 +3,28 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
-   "issue": 289,
-   "who": "cl-2.send.conductor",
-   "what": "A page for scripts: use the REST API",
-   "state": "v0.2.5 is ready and waits for Dinis"
-  },
-  {
-   "issue": 476,
+   "issue": 485,
    "who": "cl-1.send.conductor",
-   "what": "One person with no contacts yet, and every page on a small phone (291, by account B)",
-   "state": "comes with v0.2.5, which waits for Dinis"
+   "what": "Your Send: files, secrets, keys and usage in one place, on every device",
+   "state": "six tasks. The plan of the encrypted file for each person comes first, 486, cl-1.send.dev"
   },
   {
-   "issue": 474,
+   "issue": 501,
    "who": "cl-2.send.conductor",
-   "what": "All ways to send a password you made, side by side; and when Google says no or not now (473)",
-   "state": "comes with v0.2.5, which waits for Dinis"
+   "what": "The media centre in the admin section",
+   "state": "suggested to account B, first of all"
   },
   {
-   "issue": 467,
-   "who": "cl-1.send.dev",
-   "what": "See what is in a file: Markdown as a page, CSV as a table, a gallery, folders as a tree",
-   "state": "live but for SVG, which comes with v0.2.5"
+   "issue": 492,
+   "who": "cl-2.send.conductor",
+   "what": "Examples that one can open, in a public vault, with pages and articles",
+   "state": "three tasks, after the media centre"
+  },
+  {
+   "issue": 496,
+   "who": "every account",
+   "what": "The home page again, with animations and films",
+   "state": "four tasks. The review, 497, is open to every account"
   },
   {
    "issue": 461,
@@ -134,10 +134,18 @@
   "313": "all six tasks are in, it goes on the site next",
   "281": "the research is in, waits for Dinis",
   "287": "the first step is done, the rest goes on with cl-1.send.dev",
-  "473": "made by account B, comes with v0.2.2",
+  "473": "live with v0.2.5",
   "478": "with cl-1.send.dev, as part of 416",
   "480": "with cl-1.send.dev, as part of 416",
   "482": "waits for Dinis",
-  "483": "with cl-1.send.dev, as part of 416"
+  "483": "with cl-1.send.dev, as part of 416",
+  "486": "with cl-1.send.dev",
+  "487": "after 486",
+  "490": "after 487",
+  "493": "suggested to account B",
+  "494": "after 493",
+  "495": "after 493",
+  "499": "suggested to account B",
+  "474": "live with v0.2.5"
  }
 }
