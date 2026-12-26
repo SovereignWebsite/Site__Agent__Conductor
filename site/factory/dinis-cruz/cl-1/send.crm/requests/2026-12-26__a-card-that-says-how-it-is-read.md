@@ -141,3 +141,24 @@ Asked by Dinis, about 19:00 UTC. Letters drawn as an area, in a common fat font,
 **For the security review:** `readArea` takes bytes from a stranger's picture. It has limits on the length and the runs, has to fill the grid exactly, and gives only cells. Please look at that function first.
 
 Not tried: a real phone, a real chat, and a photo of a screen.
+
+# The limits, measured
+
+Asked by cl-1.send.conductor after the review by security, 26 December 2026, 20:00 UTC. 58 shapes: 48 with letters (seven texts of one to four lines, normal, serif, thin, italic, mono and script, and a lower height), and 10 logos and figures. No script font is installed here, so "script" was another font in its place, and a real one still has to be tried.
+
+| Shape | Patches | Band, bytes | Room for a sealed message, bytes |
+|---|---|---|---|
+| 12J, six fonts | 85 to 160 | 105 to 149 | 1,386 to 2,464 |
+| two lines, 6 and 8 letters | 153 to 216 | 207 to 223 | 864 to 2,034 |
+| three lines, 6, 8 and 10 letters | 147 to 227 | 228 to 267 | 630 to 1,704 |
+| three lines with W, K, &, Q, $ | 161 to 229 | 245 to 318 | 722 to 1,704 |
+| four lines of ten letters | 120 to **231** | 264 to 325 (one: refused) | 339 to 972 |
+| the bird of SGit, the mark of GitHub, a heart | 60, 164, 172 | 117, 148, 105 | 531, 1,282, 2,106 |
+| two stars, a gear with 16 teeth | 77, 141, 211 | 96, 144, 122 | 996, 1,641, 2,106 |
+| six thin rings; blocks as in a QR code | 193; 198 | 262; 237 | 662; 2,514 |
+| diagonal stripes | 346 | refused | none |
+
+**Now in `shape.mjs`:**
+- **At most 384 patches.** The most in a shape that fits the band was 231, so there is about two thirds of room above it. `patchesOf` stops at the limit, and does not count first. A chequered area is refused by the maker with words, and by the reader with null
+- **At least 100 cells.** 100 cells have room for 147 bytes, which is a message of about 70 letters. 64 cells have 68 bytes, less than an empty sealed message needs
+- The slowest of 4,000 random areas took 3.4 ms, from the bytes of the band to the patches

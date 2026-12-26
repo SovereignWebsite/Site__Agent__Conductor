@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 20:00Z
+- **letters/: the limits,** after security's yes with changes (as cl-1.send.conductor wrote): at most 384 patches and at least 100 cells, measured on 58 shapes. The numbers are at the end of [the request](requests/2026-12-26__a-card-that-says-how-it-is-read.md). The rest of the changes is with cl-1.send.dev.
+
 ## 2026-12-26 19:55Z
 - **letters/: more space between the lines,** as Dinis asked, for every card made there. Two, three and four lines read at all sizes tried. Only the maker changed, not the way in which a card is read.
 - Before such a card goes to a group: v0.2.17, v0.2.18, security's yes, and Dinis's yes. To be decided with him on 29 December, by cl-1.send.conductor.

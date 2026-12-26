@@ -70,7 +70,7 @@ try {
       const blob = await new Promise((ok) => $('card').toBlob(ok, 'image/png')), back = await read(new File([blob], 'card.png', { type: 'image/png' })).catch(() => null); if (mine !== round) return;
       if (back !== message) return say('says', 'This card could not be read back. Try shorter lines.', true);
       $('card').setAttribute('aria-label', `Your card: ${lines.join(', ')}`); $('save').disabled = false; say('says', 'Ready. It was read back, and the message is right.');
-    } catch (e) { if (mine === round) say('says', e.code === 'ESHAPE' ? 'Too many letters for one card. Try fewer, or shorter lines.' : e.code === 'ESIZE' ? 'The message is too long for these letters. Make it shorter, or take larger letters.' : 'The card could not be made. Please try again.', true); }
+    } catch (e) { if (mine === round) say('says', e.code === 'ESMALL' ? e.message : e.code === 'ESHAPE' ? 'Too many letters for one card. Try fewer, or shorter lines.' : e.code === 'ESIZE' ? 'The message is too long for these letters. Make it shorter, or take larger letters.' : 'The card could not be made. Please try again.', true); }
   };
   const soon = () => { clearTimeout(wait); wait = setTimeout(draw, 500); }; for (const id of ['lines', 'title', 'text']) $(id).addEventListener('input', soon); $('scene').addEventListener('change', draw);
   $('save').onclick = () => $('card').toBlob((b) => { const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(b), download: 'card-of-letters.png' }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }, 'image/png');

@@ -4,8 +4,11 @@
 const AT = 'https://send.sgit.ai/assets/secret/drawn/';
 const [{ rowsOf, howMany }, { pack, blocksFor }] = await Promise.all([import(AT + 'marks.mjs'), import(AT + 'coded.mjs')]);
 export const GRID = { cols: 64, rows: 48, cell: 22, x: 96, y: 480 }, KIND = 3, MOST = 330;
+/** Measured on 26 December 2026: 58 shapes, 48 of them 1 to 4 lines of letters, and 10 logos and figures. The most patches in one that fits the band were 231, and the limit is 384. 100 cells are the least with room for a short message (147 bytes, and a sealed message needs about 75 more than its letters). */
+export const PATCHES = 384, FEWEST = 100;
 const COUNT = GRID.cols * GRID.rows, bar = (x, y, z) => [x, y, x + (z - x) / 3, y, z - (z - x) / 3, y, z, y];
 
+const tooSmall = () => Object.assign(new Error('These letters are too small or too thin to hold a message. Take larger or fatter letters, or fewer of them.'), { code: 'ESMALL' });
 const tooFine = () => Object.assign(new Error('This shape has too many small details for a card. Take fewer or larger letters, or a simpler shape.'), { code: 'ESHAPE' });
 /** The bytes for the band. An area that needs more than MOST bytes is refused here, with words for a person. */
 export function writeArea(on) {
@@ -32,13 +35,15 @@ export function readArea(b) {
   let same; try { same = writeArea(on); } catch { return null; }          // one area has one way to be written: anything else is refused, the unused bits at the end too
   return same.length === b.length && same.every((v, k) => v === b[k]) ? on : null;
 }
-/** The places of the marks: runs of cells, two lines of cells together where they are the same, from the top down and from left to right. */
+/** The places of the marks: runs of cells, up to four lines of cells together where they are the same, from the top down and from left to right. It stops at PATCHES: an area with more is refused, by the maker with words and by the reader with null. */
 export function patchesOf(on) {
+  if (on.reduce((n, v) => n + v, 0) < FEWEST) throw tooSmall();
   const { cols, rows, cell, x, y } = GRID, out = [], used = new Uint8Array(COUNT), free = (c, r) => c < cols && r < rows && on[r * cols + c] && !used[r * cols + c];
   for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) if (free(c, r)) {
     let e = c; while (free(e + 1, r)) e++;
     let h = 1; while (h < 4) { let all = true; for (let k = c; k <= e; k++) if (!free(k, r + h)) { all = false; break; } if (!all) break; h++; }
     for (let a = r; a < r + h; a++) for (let k = c; k <= e; k++) used[a * cols + k] = 1;
+    if (out.length === PATCHES) throw tooFine();
     out.push([bar(x + c * cell, y + r * cell, x + (e + 1) * cell), bar(x + c * cell, y + (r + h) * cell, x + (e + 1) * cell)]); c = e;
   }
   return out;
@@ -81,4 +86,4 @@ export function letterCard({ draw, scene, says }) {
     over(b) { out.size = drawBand(b, bytes); } };
 }
 /** For the reader: a drawing from what the band says, or null. */
-export const drawingFrom = (bytes) => { const on = readArea(bytes); return on && { id: `letters ${bytes.join()}`, name: 'Letters', patches: patchesOf(on) }; };
+export const drawingFrom = (bytes) => { const on = readArea(bytes); if (!on) return null; try { return { id: `letters ${bytes.join()}`, name: 'Letters', patches: patchesOf(on) }; } catch { return null; } };
