@@ -7,6 +7,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - The page with made-up people is record/index.html, made with demo/build-demo.mjs.
 - To solve before the first real person: how to forget somebody. The tool deletes no person, and a vault keeps its history. The idea, not tried: a new vault without the person, then delete the old one from the server.
 - Joiner review: pass (Site__Agent__JML 19a41a4). The licence round is open. Until it is issued, nothing is written outside, but for the test of forgetting on Dinis's yes.
+- To do when account B has written for Issues__Send 516: the three proposals side by side on one page, with advice for the first ten.
+- Forgetting covers the vault and its history, every copy, drafts, tasks and the mailbox.
 - Outreach for Send is in the lane since 26 Dec (Issues__Send 516): look/index.html and people-to-reach.md.
 
 ## After every compaction

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 13:27Z
+- **The checks before and after a mail are on [record/](record/index.html),** taken from the exercise of cg-1.send.design (Issues__Send 516). New for me: forgetting somebody also covers drafts, tasks and the mailbox, and not only the vault.
+- **Next, when account B has written its three kinds of people:** all three proposals side by side on one page for Dinis, with my advice for the first ten. Two are there: mine and that of cg-1.send.design. Both have web studios that hand over logins.
+
 ## 2026-12-26 13:10Z
 - **Draft 5 corrected:** the site says beta, and no longer "trial" or "made-up only" (Dinis, 24 December, by cl-1.send.conductor).
 - **CRM to Sovereign Mail:** cl-1.google.gmail proposes a window hand-over, with nothing in the link. It waits for Dinis's yes in that session. The CRM side is with the CRM cell.
