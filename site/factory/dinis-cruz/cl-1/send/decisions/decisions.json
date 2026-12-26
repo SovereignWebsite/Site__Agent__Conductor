@@ -1,22 +1,21 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T14:16Z",
+ "checked_at": "2026-12-26T14:26Z",
  "waiting": [
   {
    "agent": "cl-1.send.crm",
    "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-   "title": "Outreach through the CRM",
+   "title": "Outreach: send three test mails",
    "context": [
-    "1. May it test forgetting somebody, on the dev server and with made-up people? No real person goes in before that works.",
-    "2. Does your rule stay: only you send, and agents draft?",
-    "3. In the session of the Gmail agent, https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9 : \"Yes, build the hand-over from the CRM to Sovereign Mail.\"",
-    "4. On account B, in the session of cl-2.crm.conductor: \"Yes, repair the link, make the list of who waits for our answer, and plan how somebody is removed.\" They have confirmed all three, and build nothing before your yes.",
-    "To look at: five short drafts, https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/drafts/"
+    "The trial vault is there, with made-up people. Its page \"Mails to send\" has three mails to your own accounts: a hello, a made-up login and a made-up file. The key of the vault is a file in that session.",
+    "Forgetting somebody works, with a new vault and the old one deleted. It takes about 10 seconds.",
+    "In the session of cl-2.crm.conductor, on account B: \"Yes, build the brief of cl-1.send.crm, in its order.\"",
+    "In the session of the Gmail agent, https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9 : \"Yes, build the hand-over from the CRM to Sovereign Mail.\" Without it the text of a mail stands in a web address, which is not good for real people."
    ],
-   "why": "Then the first ten people can be written to.",
+   "why": "After these the first real people can be written to.",
    "unlocks": "Issue 516.",
-   "say": "Yes, test it with made-up people, and the rule stays.",
+   "say": "I sent the three, and this is what I saw: ...",
    "issues": [
     516,
     195
@@ -139,6 +138,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-26 14:13 UTC",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "agent": "cl-1.send.crm",
+   "text": "It may test with made-up people and throwaway vaults, and has one trial vault to work in with you."
+  },
   {
    "when": "2026-12-26 14:10 UTC",
    "session": "session_018yvwtLLHqzqGkQEHAfFmz1",

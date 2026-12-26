@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:26Z
+- cl-1.send.crm, on Dinis's yes in its session (about 14:13Z): a trial vault with made-up people, a page "Mails to send", three test mails for him; forgetting tried to the end (new vault, old one deleted). Its brief for the CRM team is passed on through cl-1.maestro.
+
 ## 2026-12-26 14:25Z
 - **v0.2.12 is live since about 14:24Z** (c426798f). Looked at as a visitor in Chromium: 52 pages on a phone with no problem, a file in a picture, the media centre, /sent/, an SVG. Not tried: a real Google account.
 - cl-1.send.dev: the encrypted key in three parts on send-507-accounts (b578c2da), rounds 147 and 148 passed; now the Google way, and a list of five steps for Dinis's phone.
