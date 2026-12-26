@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 17:09Z
+- **The Boardroom,** a game in five levels, on an idea of Dinis (voice, here): [boardroom/](boardroom/index.html). A new CISO at Thistlewood Retail (the newsroom's invented company) swaps keys, briefs four people, lets somebody else carry it, tells only some, and decides. The keys, signatures and pictures are real, with the code of send.sgit.ai, and nothing is sent. Played from start to end by a script, at 1280 and 390 pixels.
+- **What he asked around it:** [use cases as games](requests/2026-12-26__use-cases-as-games.md): the look for ChatGPT and other agents, a section on Send, a repository of its own (waits for his yes), and the next two scenarios.
+- To look at after v0.2.14: cards/ and boardroom/ load modules of send.sgit.ai whose addresses may change.
+
 ## 2026-12-26 16:58Z
 - **The first two pictures of the kit are with Dinis,** on his yes: a New Year card, and an 8-second animation of account B (372, not approved yet, with the old logo). The file of the video is on the dev server for 30 days. Both opened after a drop on the home page, from a JPEG of 960 pixels. Neither is in Git.
 - **His rule:** large files go into public vaults and not into Git. In role.md. A public vault for outreach waits for his yes. In my area in Git: two small pictures, 166 and 62 KB.
