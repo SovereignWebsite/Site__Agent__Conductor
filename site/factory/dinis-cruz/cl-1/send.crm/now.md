@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:24Z
+- **Dinis agreed to the corrected last sentence of the rule for forgetting** (event 9447741f): [forgetting.md](forgetting.md).
+
 ## 2026-12-26 15:20Z
 - **Issues__CRM:** the changes that account B proposed are in the eight GitHub issues, the labels, and my files that wait to be pushed. None is marked "ready". cl-2.crm.workflow and cl-2.crm.conductor are willing to keep it; that is for Dinis to say, on account B.
 - **A correction to the rule for forgetting** goes to Dinis: tell the person truthfully what was removed and what may remain.
