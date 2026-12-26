@@ -112,3 +112,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 25 Dec 21:23 | me | cl-1.security.semgrep | read v0.1.80, ea2021ab..06d565e5 | asked |
 | 26 Dec 14:52 | me | (record) | context compacted about 14:42Z | noted |
 | 26 Dec 14:52 | me | cl-1.send.dev, cl-1.security.semgrep | own words, feedback box; review of the words | asked |
+| 26 Dec 16:26 | me | (record) | context compacted about 16:20Z | noted |
+| 26 Dec 16:26 | me | cl-1.send.dev-ops | key right; attach two repositories to read and comment | answered |

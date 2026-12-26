@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 16:26Z
+- Context compacted about 16:20Z (760k tokens before; cost 1,055 USD since 10 Dec).
+- cl-1.send.dev-ops found that six parts of the tests of /secret/ never ran on /secret/ in CI (an include entry is joined to a job that exists). Put right in v0.2.14. Also found here: tests that read the frozen v0.2.13 code in www/assets; they now read the build's own folder (tests/code.mjs).
+- v0.2.14: the whole matrix is still running here; then push, security, his yes.
+
 ## 2026-12-26 16:19Z
 - **cl-1.send.dev-ops@dinis (gen 1), session_018yvwtMvuUeH4ARiXGvHTmF, started at 16:17Z on Dinis's word** (16:16:50Z, event fc3606ea: "create a new cl-1.send/dev-ops agent"; the name with a hyphen, his word at 16:18Z). Its first key had the name cl-1.send.devops for some minutes: retired. Task: 534; every account proposes on 535. Joiner review by cl-1.jml and a licence come before it changes the site's repository.
 - **The red runs that he saw had my bar as their cause** (Tools, 1160 px, 4b961fcf). Lesson: all parts of the matrix here before a push: scratchpad/runall.py.
