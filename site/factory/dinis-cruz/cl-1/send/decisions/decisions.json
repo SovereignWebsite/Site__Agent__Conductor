@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T02:52Z",
+ "checked_at": "2026-12-26T04:49Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -22,6 +22,22 @@
     473,
     474,
     476
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "An address for the Video Recorder, apart from Send",
+   "context": [
+    "You asked for the recorder on 24 December, with \"send it\" at the end. Security says: not on send.sgit.ai. A browser gives the camera to a whole site, and people's keys are kept there.",
+    "You said that these tools should go to a tools site of their own in the end. This is the moment. It needs a repository and a name, for example tools.sgit.ai. The Narrated Review would come there too.",
+    "One press then hands the film to Send."
+   ],
+   "why": "The address decides how the rest is built.",
+   "unlocks": "Issue 416.",
+   "say": "Yes, a tools site of its own, at tools.sgit.ai.",
+   "issues": [
+    416
    ]
   },
   {

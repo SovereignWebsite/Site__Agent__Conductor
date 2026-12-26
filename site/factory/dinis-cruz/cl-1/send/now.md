@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 04:49Z
+- 416: security says the recorder needs an origin of its own, not send.sgit.ai (its rules are on the issue). The address is asked of Dinis. The copy with its hashes goes on.
+
 ## 2026-12-26 04:47Z
 - 416: the plan for the Video Recorder is on the issue (cl-1.send.dev). Asked of security: the markup, and an origin of its own or not. Answered: no server link for video, a file in a picture as a way. The copy with its hashes may begin.
 
