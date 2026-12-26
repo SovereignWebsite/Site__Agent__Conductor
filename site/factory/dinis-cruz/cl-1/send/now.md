@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 05:06Z
+- 416: security read the copy (round 118): seven changes before it runs anywhere, none needs the address. With cl-1.send.dev, in taken/video-recorder/ours/ on send-416-copy: it is to run on localhost under the policy of the new site.
+
 ## 2026-12-26 05:02Z
 - 416: the copy of the recorder is made (cl-1.send.dev, send-416-copy, 5060aad4, 41 files with hashes, green, not joined, not served). Security reads it. Then it rests until Dinis names the address.
 
