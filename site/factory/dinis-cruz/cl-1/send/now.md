@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 10:44Z
+- **Wake of 10:42Z.** Pull request 484 of cl-2 taken in: a test that cannot run fails in every suite, and two tests with sgit run at GitHub for the first time. On send-206-join (on v0.2.5, no version of its own), run 51936426214. 483 of cg-1.send.design (an unsaved clip closed without asking) taken in, with cl-1.send.dev. Newsroom: v0.14.398, nothing new.
+- Waiting for Dinis: v0.2.5 (release205.sh), an address for the recorder (416), counting files that do not open (482).
+
 ## 2026-12-26 08:50Z
 - 480 is made (cl-1.send.dev, send-416-copy, e9de33b6, green); security reads it. The recorder is complete but for its address, the hand-over to Send, and a real phone. cl-1.send.dev is free.
 
