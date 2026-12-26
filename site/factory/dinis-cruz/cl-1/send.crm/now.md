@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 16:39Z
+- **How Dinis wants the outreach** (voice, here): not a link to the site, but things that arrive and work: a card, a secret, a file, a video, a Drive file; then swapped keys, and at the end a picture that may be public. Written as [the kit](kit/index.html): seven messages, each with one small thing to do.
+- **Tried for it:** a made-up video of 2.4 MB went as a picture, the picture was squeezed to JPEG, and the video opened and was ready to play on the page.
+- **Tests that go on,** as he asked: [three requests](requests/2026-12-26__keep-testing-the-outreach-kit.md), synthetic users at every release, agent to agent every week, and the test agents with each large AI. My public key card is in kit/, for the first agent that answers.
+- In Send: 536 vault keys, 537 their drawings, 538 one JSON structure, 539 one drawing whole or torn.
+
 ## 2026-12-26 16:23Z
 - **The swap is complete:** Dinis opened a secret for his own key, with the key of the trial vault in it ("that worked!!!!"). The vault opens in the live CRM.
 - **He asks for vault keys as a kind of their own in Send:** [the request](requests/2026-12-26__vault-key-in-a-picture.md), to cl-1.send.conductor, with new drawings for the design team.
