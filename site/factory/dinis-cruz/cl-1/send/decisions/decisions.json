@@ -6,16 +6,14 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A voice for the four films, and which three steps",
+   "title": "Which three steps on the home page",
    "context": [
-    "1. Four films with words on the screen are ready (501). The first two are your lines: \"Send an encrypted file as a picture\" and \"Send a password as a picture\". A voice for the four: about 25 US cents, estimated from the last film.",
-    "2. The three steps on the home page (498): a second version is made from pictures of our real pages. My proposal: that one, from v0.2.15 on."
+    "The three steps on the home page (498): the first version goes live with v0.2.14. A second one is made from pictures of our real pages. My proposal: that one, from v0.2.15 on."
    ],
-   "why": "You asked for both today.",
-   "unlocks": "Issues 501 and 498.",
-   "say": "Yes to the voice, and take the steps from the real pages.",
+   "why": "You asked for steps that show the real product.",
+   "unlocks": "Issue 498.",
+   "say": "Take the steps from the real pages.",
    "issues": [
-    501,
     498
    ]
   },
@@ -150,6 +148,24 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-26 17:04 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "The four films get the ElevenLabs voice of the last film, about 25 US cents (501)."
+  },
+  {
+   "when": "2026-12-26 17:04 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "cl-1.send.dev-ops may push branches to the repository of the site (534)."
+  },
+  {
+   "when": "2026-12-26 17:03 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "v0.2.14 is released: the card creator, Sign in and Tools in the bar, the three steps, and no mix of old and new files after a release."
+  },
   {
    "when": "2026-12-26 16:28 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

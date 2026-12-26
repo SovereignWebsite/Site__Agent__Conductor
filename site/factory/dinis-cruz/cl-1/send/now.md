@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 17:06Z
+- **v0.2.14 is released: dev 1a9329a3, 17:03Z,** on Dinis's "Yes push it live"; the tree of e74a1abe (run 51978102894 green, security round 162). Being deployed; then the look at the live site.
+- **Dinis, 17:04Z (event 8f88856d-e13b-8007-9212-668d84c238dd):** yes to the ElevenLabs voice for the four films (asked of cl-2.send.conductor on 501, "Ian"); yes to cl-1.send.dev-ops pushing branches to SGit-AI__Website__Send; and what was reported to him at 16:34Z needs nothing.
+- A release takes 6 to 27 minutes on dev, 12 as a median (the last twelve).
+
 ## 2026-12-26 16:46Z
 - **Wake of 16:42Z.** No open pull requests. 527 (the filter of the media centre, by another account) has its folder and is ready. Newsroom v0.14.401: nothing new about Send since 24 December. Status page brought up to date.
 - **v0.2.14: security passes up to ea6ef21a (round 161);** 73e1b5c2 (the bar on phones, two rules of CSS) is with it, and with GitHub's third run. Found by GitHub's letters, not by mine: scratchpad/runner-fonts.conf makes this machine use them.
