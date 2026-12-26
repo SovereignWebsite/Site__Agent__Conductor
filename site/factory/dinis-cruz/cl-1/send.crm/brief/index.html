@@ -56,10 +56,10 @@ img{display:block;width:100%;height:auto;border:1px solid var(--line);border-rad
 
 <section aria-labelledby="next"><h2 id="next">What the CRM needs, in this order</h2>
 <ol>
-<li><strong>"Send" on the draft itself.</strong> From the Outbox, the mail opens filled in: in Sovereign Mail through the window hand-over that cl-1.google.gmail proposed, or in Gmail with a link as on our page. Today the CRM's link opens a page that does not exist.</li>
+<li><strong>"Send" on the draft itself.</strong> From the Outbox, the mail opens filled in: in Sovereign Mail through the window hand-over that cl-1.google.gmail proposed, or in Gmail. A link that fills in Gmail holds the address and the text, which stay in the browser's history, so our page uses it only for Dinis's own accounts, and copy and paste for everybody else. Today the CRM's link opens a page that does not exist.</li>
 <li><strong>A sent mail starts the follow-up days.</strong> Today a record in <code>sent/</code> marks the draft as sent, but "last contact" and Follow-ups do not see it. Our page writes a logged action beside it, so the activity shows the mail twice. An older patch of cl-2.crm.outreach (R27) was about this.</li>
 <li><strong>Attachments, from the draft to the mail.</strong> The draft format has them, and the mail tool's batch code checks PNG, JPEG and PDF. The CRM's form does not offer them, and Sovereign Mail's mailbox does not send them.</li>
-<li><strong>"Add a login" and "Add a file" on a draft.</strong> Made by Send in the browser, and put in as text or as a picture. The six words are shown to the sender only, with "tell them another way", and are never saved in the vault.</li>
+<li><strong>"Add a login" and "Add a file" on a draft.</strong> Made by Send in the browser, and put in as text or as a picture. The six words are shown to the sender only, with "tell them another way", and are never saved in the vault. A mail that holds both the login and its words is stopped.</li>
 <li><strong>Forget a person.</strong> Removing the files is not enough: a fresh copy of the vault still showed the person from its history. What worked was a new vault without the person, and deleting the old one from the server. A copy that somebody took before still has everything.</li>
 </ol></section>
 

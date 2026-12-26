@@ -30,6 +30,9 @@ const $ = (id) => document.getElementById(id), say = (t) => { $('says').textCont
 const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const now = () => new Date().toISOString().replace(/\.\d+Z$/, 'Z'), rand = () => Array.from(crypto.getRandomValues(new Uint8Array(4)), (b) => b.toString(16).padStart(2, '0')).join('');
 const SECRET = /-----BEGIN [A-Z ]*PRIVATE KEY-----|sgit_private_/;      // never into a mail: the first of the mail tool's own rules
+const LOCKED = /(^|\s)s\.[\w-]{60,}/;                                       // a login that Send encrypted
+const WORDS = /^\W*([a-z]{3,9}[ ,-]+){5}[a-z]{3,9}\W*$/m;                 // a line of six words: what opens it
+const OWN = (d) => d.crm.org === 'o-own';                               // a link holds the address and the text: only for Dinis's own accounts
 const DRAFT = /^drafts\/[^/]+(?<!\.approved|\.placed)\.json$/;
 const gmail = (d) => 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(d.to[0]) + '&su=' + encodeURIComponent(d.subject) + '&body=' + encodeURIComponent(d.text);
 const read = async (p) => JSON.parse(await sg.vfs.readText(p));
@@ -44,13 +47,21 @@ function card(d, sent, acts) {
   const replies = acts.filter((a) => a.org === d.crm.org && a.direction === 'in' && sent && a.at >= sent.sent_at);
   box.append(make('h2', { textContent: d.subject }), make('p', { className: 'k', textContent: 'To ' + d.to.join(', ') + (sent ? '. Sent ' + sent.sent_at.slice(0, 16).replace('T', ' ') + ' UTC' : '. Not sent yet') }), make('pre', { textContent: d.text }));
   if (bad) { box.append(make('p', { textContent: 'This mail holds a key. It cannot go out.' })); return box; }
+  if (LOCKED.test(d.text) || files.length) {
+    if (WORDS.test(d.subject + '\n' + d.text)) { box.append(make('p', { textContent: 'The six words are in this mail, with what they open. It cannot go out like this: take the words out.' })); return box; }
+    if (!sent) box.append(make('p', {}, make('strong', { textContent: 'Never write the six words in this mail, or in an answer to it. ' }), 'Say them on the phone, or in another chat.'));
+  }
   for (const f of files) { const n = f.path.split('/').pop(), b = make('button', { className: 'b', type: 'button', textContent: 'Save ' + n }); b.onclick = async () => { try { await sg.vfs.download(f.path, { filename: n }); say('Saved. Now attach it to the mail in Gmail.'); } catch (e) { say('Not saved: ' + (e.code || e.message)); } }; box.append(b); }
   if (!sent) {
     const b = make('button', { className: 'b', type: 'button', textContent: 'I sent it' });
     b.onclick = () => { b.disabled = true; b.textContent = 'Writing…'; const [p, r] = action(d, 'out', d.subject);
       // sent/ marks the draft; the action starts the CRM's follow-up days, which a sent record alone does not (c82afc7).
       write(`sent/${d.id}.json`, { v: 1, draft_id: d.id, sent_at: now(), via: 'gmail, by hand' }, '').then((ok) => ok && write(p, r, 'Written down as sent.')); };
-    box.append(make('a', { className: 'b p', href: gmail(d), textContent: 'Open in Gmail' }), b);
+    if (OWN(d)) box.append(make('a', { className: 'b p', href: gmail(d), textContent: 'Open in Gmail' }), b, make('p', { className: 'k', textContent: 'This link holds the address and the text, so they stay in the history of the browser. It is only for your own accounts.' }));
+    else {
+      const pick = (name, text) => { const c = make('button', { className: 'b', type: 'button', textContent: 'Copy the ' + name }); c.onclick = () => { const t = make('textarea', { value: text }); box.append(t); t.select(); const ok = document.execCommand('copy'); t.remove(); say(ok ? `The ${name} is copied. Paste it in Gmail.` : `Not copied. Select the ${name} by hand.`); }; return c; };
+      box.append(pick('address', d.to[0]), pick('subject', d.subject), pick('text', d.text), b);
+    }
   } else {
     replies.forEach((r) => box.append(make('p', { className: 'k', textContent: 'They answered: ' + r.summary })));
     const t = make('textarea', { rows: 2 }), b = make('button', { className: 'b', type: 'button', textContent: 'Write down the answer' });

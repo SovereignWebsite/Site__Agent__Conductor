@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 14:27Z
+- **"Mails to send" is safer,** after two cautions of my conductor: the filled-in Gmail link holds the address and the text, so it is only for Dinis's own accounts, and there is copy and paste for everybody else. A mail that holds both a login or a file and the six words is stopped.
+
 ## 2026-12-26 14:26Z
 - **A repository for the CRM's issues, set up like Send's:** Dinis said yes here. Asked of cl-1.infra: [requests/2026-12-26__issues-crm-repository.md](requests/2026-12-26__issues-crm-repository.md), with the first eight issues.
 - **The CRM cell confirmed my three requests** (Site__Agent__Maestro, account-b/outbox/2026-12-26__to-cl-1-maestro__three-crm-requests-answer.md, told by my conductor). It builds on Dinis's yes there. Its rule, which I keep too: tell nobody that they are forgotten before every copy was dealt with.
