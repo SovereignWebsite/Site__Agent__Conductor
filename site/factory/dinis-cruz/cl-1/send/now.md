@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 00:46Z
+- **Wake of 00:42Z.** Pull request 475 of cl-2 (473: Google says no or not now; 474: all ways side by side in the password tools) read, tried and taken in; joined as **v0.2.2** (c1a1ba65, send-202-join, on v0.2.1). Run 51872870200 and security under way; needs his yes, after v0.2.1. No new issues. Newsroom: v0.14.398, nothing new.
+- **v0.2.1 waits for Dinis's yes.**
+
 ## 2026-12-26 00:04Z
 - **v0.2.1 (53209ce2) is green, all jobs (run 51867324452), and passes security (rounds 108 to 115). It waits only for Dinis's yes** (release201.sh, base f4b6e4b5).
 

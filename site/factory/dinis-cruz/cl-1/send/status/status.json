@@ -3,6 +3,12 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 474,
+   "who": "cl-2.send.conductor",
+   "what": "All ways to send a password you made, side by side; and when Google says no or not now (473)",
+   "state": "made, being checked as v0.2.2"
+  },
+  {
    "issue": 467,
    "who": "cl-1.send.dev",
    "what": "See what is in a file: Markdown as a page, CSV as a table, a gallery, folders as a tree",
@@ -115,6 +121,7 @@
   "363": "made by account B, waits for its version and the security read",
   "313": "all six tasks are in, it goes on the site next",
   "281": "the research is in, waits for Dinis",
-  "287": "the first step is done, the rest goes on with cl-1.send.dev"
+  "287": "the first step is done, the rest goes on with cl-1.send.dev",
+  "473": "made by account B, comes with v0.2.2"
  }
 }
