@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26T16:36Z, the basis
+- **Read at source:** the words of Dinis that start this agent (event b7bd1d24, 16:16:50Z) and its name (66724ce3, 16:17:37Z). DO1 is answered; his confirmation here is no longer waited for.
+- **The site's repository is not written to.** Steps 1 and 2 become a patch in issues/send-534/work/cl-1.send.dev-ops/ of Issues__Send, and cl-1.send.conductor brings it in.
+
 ## 2026-12-26T16:35Z, the joiner review
 - Conditions (Site__Agent__JML a6d1ed5). Done here: DO2, DO3, DO5, DO6. DO1 waits for Dinis. DO4 waits for an answer of the conductor.
 

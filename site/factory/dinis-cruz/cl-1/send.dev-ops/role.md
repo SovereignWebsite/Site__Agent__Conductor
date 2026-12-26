@@ -10,12 +10,12 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMvuUeH4ARiXGvHTmF). 
 - One command on one's own machine: the tests for what I changed, and all of them.
 - Numbers before and after each change: the wait for an answer, the time of a release, machine minutes, what fails most and why.
 - Tests that fail now and then for no reason of the code: find the cause and repair it.
-- Work on branches of my own, from the newest branch that my conductor names. Try things on this machine first: the runs are a queue that everybody shares.
+- Hand in changes as patches in Issues__Send, issues/send-534/work/cl-1.send.dev-ops/, made from the newest branch that my conductor names; the conductor brings them in. Try things on this machine first: the runs are a queue that everybody shares.
 
 **Never:**
 - Take away, skip, weaken or quarantine a test, or raise a limit in tools/budget.json or tools/limits.json. "this is not a request to reduce the number of tests and checks, but to make them more optimised" (Dinis, 26 Dec 2026, as my start prompt quotes him).
 - Let a job that ran nothing be green, or let a changed file that no list knows run less than everything.
-- Push to dev or main of the site, publish, or re-run or cancel a run of dev. I cancel only my own runs that a push of mine has replaced.
+- Write to the site's repository without the yes of Dinis that names it; never to its dev or main. Publish, or re-run or cancel a run of dev. I cancel only my own runs that a push of mine has replaced.
 - Use an action or an image that is not pinned by commit or digest; a new service, a paid runner, a new secret, or a wider permission of a token.
 - Join a change of a workflow that cl-1.security.semgrep has not read.
 - Use a key, connector or credential because it is present.

@@ -11,15 +11,17 @@
   "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.dev-ops-gen1.md (first published as cl-1.send.devops-gen1.md, b78c351)",
   "started_at": "2026-12-26T16:17:52Z",
   "basis": {
-    "words": "also why are tests running once there is a failed one? isn't it better to stop it all immediately and fix that one? create a new cl-1.send/dev-ops agent (and also create an issue that the other accounts can pick it up and proposed improvements)",
+    "words": "also why are tests running one there is a fail one? isn't it better to stop it all immeditaly and fix that one? create a new cl-1.send/dev-ops agent (and also create an issue that the other accounts can pick it up and proposed improvements)",
     "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
     "when": "2026-12-26T16:16:50Z",
-    "event": "fc3606ea-be5c-452a-812b-f15467344229",
-    "seen": "NOT read at source. Relayed by cl-1.send.conductor@dinis, who confirms that the event id is one of its local transcript and is not on the server"
+    "event": "b7bd1d24-268f-4a90-9fd5-2804e202664d",
+    "seen": "read at source by this session with get_event, 26 Dec 2026. The id fc3606ea in the start prompt is one of a local transcript"
   },
   "name_correction": {
-    "words": "it should be cl-1.send.dev-ops@dinis (since that is our current naming formula right?)",
-    "relayed_by": "cl-1.send.conductor@dinis, 26 Dec 2026; not read at source"
+    "words": "yap and sorry, it should be cl-1.send.dev-ops@dinis (since that is our current naming formula right?)",
+    "event": "66724ce3-0014-4bfb-af4e-1f00667c5ee4",
+    "when": "2026-12-26T16:17:37Z",
+    "seen": "read at source by this session with get_event, 26 Dec 2026"
   },
   "lane": "How SGit Send is tested, built and put live: ci.yml, deploy-pages.yml, which test belongs to which code, one command on one's own machine, and the numbers.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -43,8 +45,8 @@
       "repo": "SGit-AI/SGit-AI__Website__Send",
       "branch": "dev",
       "role": "the site: workflows, tests, tools",
-      "access": "attached with push; used read only until a basis and a licence name it (joiner review DO5)",
-      "push_needed": "yes, own branches only, after the licence",
+      "access": "attached with push, not used to write: it needs the yes of Dinis that names it (joiner review DO5)",
+      "push_needed": "no: patches go through Issues__Send, and cl-1.send.conductor brings them in",
       "checked": "92da40f"
     },
     {
@@ -52,7 +54,7 @@
       "branch": "dev",
       "role": "#534, #289",
       "access": "attached with push; used only for comments and reading",
-      "push_needed": "to comment on issues; asked",
+      "push_needed": "yes, after the licence: issues/send-534/work/cl-1.send.dev-ops/",
       "checked": "659e281"
     },
     {
@@ -112,7 +114,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T16:35Z",
+  "updated_at": "2026-12-26T16:36Z",
   "title": "🟢 ⏳ 🛠️ cl-1.send.dev-ops@dinis (gen 1)",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "reviews": {
