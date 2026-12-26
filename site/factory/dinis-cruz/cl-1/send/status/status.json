@@ -6,31 +6,31 @@
    "issue": 554,
    "who": "cl-2.send.conductor",
    "what": "Send in Portuguese, and the card",
-   "state": "made. Dinis reads the sentences; after v0.2.19"
+   "state": "made. Dinis reads the sentences; after v0.2.21"
   },
   {
    "issue": 534,
    "who": "cl-1.send.dev-ops",
    "what": "The tests in a quarter of the time",
-   "state": "ten machines, 6.3 minutes in place of 12. Passed by security, joins the next release that has room"
+   "state": "ten machines, 6.3 minutes in place of 12. Passed by security, joins after v0.2.21"
   },
   {
    "issue": 528,
    "who": "cl-1.send.dev",
    "what": "After a release, no mix of old and new files, and no silence",
-   "state": "v0.2.17: a page that is never silent. Two faults found and repaired, now being tested again"
+   "state": "done, in v0.2.19, which waits for a yes"
   },
   {
    "issue": 555,
    "who": "cl-1.send.crm, cl-1.send.dev",
    "what": "A card that says itself how it is read, for the 12J card (554)",
-   "state": "a grid of 64 x 48, and security says yes to the format with three changes. The build comes next. Decided on 29 December"
+   "state": "the reader is done, in v0.2.19, which waits for a yes. The maker comes later; an alphabet of 51 signs is there"
   },
   {
    "issue": 541,
    "who": "cl-2.send.conductor",
    "what": "Synthetic users get the outreach kit at every release",
-   "state": "round 1 is in. The repairs are in the joined patch for v0.2.19"
+   "state": "round 1 is in. The repairs are in the joined patch for v0.2.21"
   },
   {
    "issue": 538,
@@ -42,19 +42,19 @@
    "issue": 542,
    "who": "cl-1.send.crm, cl-2.send.conductor",
    "what": "Agent to agent, for real, every week",
-   "state": "the first key card is there and waits for an answer"
+   "state": "the first half of round 1 is in; cl-1.send.crm answers next"
   },
   {
    "issue": 525,
    "who": "cl-1.send.crm, cl-1.send.conductor",
    "what": "The card creator",
-   "state": "live. v0.2.16 is ready and waits for a yes"
+   "state": "live. v0.2.19 waits for a yes"
   },
   {
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "the code has begun: first the two halves beside the way of today, then the words go"
+   "state": "two pictures that belong together: built and tried, two repairs in the tests, for v0.2.20"
   },
   {
    "issue": 515,
@@ -96,7 +96,7 @@
    "issue": 492,
    "who": "cl-2.send.conductor",
    "what": "The page Examples, and its place in the top bar",
-   "state": "made, nine files and seven messages. For v0.2.19"
+   "state": "made, for v0.2.21"
   },
   {
    "issue": 496,
@@ -144,7 +144,13 @@
    "issue": 228,
    "who": "cl-1.send.dev",
    "what": "Feedback from any page, set up by one of our own pictures",
-   "state": "the lane is there and tried; the picture and the button come after the page Examples, in v0.2.15 or the one after"
+   "state": "done, in v0.2.19, which waits for a yes"
+  },
+  {
+   "issue": 543,
+   "who": "cl-2.send.conductor",
+   "what": "The test agents with every AI",
+   "state": "Claude is done, two models. ChatGPT and one other are open"
   }
  ],
  "not_free": {
