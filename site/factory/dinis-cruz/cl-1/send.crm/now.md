@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 22:31Z
+- **The 12J card is made again in the way of letters/,** on Dinis's yes. On the branch with the reader it opens as PNG, as JPEG at 960, 800 and 600 pixels, as a screenshot, and with the browser slowed four times. So send.sgit.ai does not need the drawn 12J any more (the first point of 554). The message and the card are with him only.
+- He wants to hear when it works on send.sgit.ai. At this time the site is v0.2.15.
+
 ## 2026-12-26 21:19Z
 - **The branch with the reader** (send-219-letters, v0.2.19), tried from here: 35 of 35 test cards right, and the London card, its screenshot, page 1 of the carousel and a card from LinkedIn open too. The drawn 12J does not, as expected: it is a drawing of its own (554).
 - **A slow device can run into the time limit of the reader** (4 seconds). With the browser slowed four times, the last page of the carousel as a picture of 800 pixels was refused, on a white page and on a dark one. With a larger card on a dark page it opens, at four and six times slower. The carousel is changed, and the limit is reported.
