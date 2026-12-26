@@ -1,5 +1,25 @@
+From ee63efb09734d9b5144da084abafe902b67e55b8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 26 Dec 2026 18:07:01 +0000
+Subject: [PATCH 1/2] site v0.2.17: the tests on ten machines, from one list,
+ after the gate (Issues__Send 534)
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/ci.yml   | 193 +++++++++++--------------------------
+ tests/parts.json           | 109 +++++++++++++++++++++
+ tests/run.mjs              |  95 ++++++++++++++++++
+ tools/release.json         |   2 +-
+ tools/version.json         |   2 +-
+ website/data/versions.json |   2 +
+ 6 files changed, 266 insertions(+), 137 deletions(-)
+ create mode 100644 tests/parts.json
+ create mode 100644 tests/run.mjs
+
 diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
-index de3df6f..66357bb 100644
+index 2253591..6522d45 100644
 --- a/.github/workflows/ci.yml
 +++ b/.github/workflows/ci.yml
 @@ -7,7 +7,16 @@ on:
@@ -87,7 +107,7 @@ index de3df6f..66357bb 100644
        - id: pin
          name: Which API checkout the test runs against (tests/api.json)
          run: |
-@@ -104,114 +127,16 @@ jobs:
+@@ -104,115 +127,16 @@ jobs:
            if grep -q '^SKIP' /tmp/sb.log; then echo "::error::the storyboards test skipped: $(grep -m1 '^SKIP' /tmp/sb.log)"; exit 1; fi
            if [ "$code" != 0 ]; then exit "$code"; fi
    parts:
@@ -182,6 +202,7 @@ index de3df6f..66357bb 100644
 -          - { file: tools, part: look }
 -          - { file: tools, part: uuid }
 -          - { file: tools, part: hand }      # what a tool made goes on to Send, and the tools reach no server (Issues__Send #415)
+-          - { file: tools, part: cards }      # /tools/cards/ (Issues__Send #525)
 -          - { file: drawn, part: chat }
 -          - { file: drawn, part: old }
 -          - { file: drawn, part: strangers }
@@ -209,7 +230,16 @@ index de3df6f..66357bb 100644
      steps:
        - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
        - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4.4.0
-@@ -231,17 +156,13 @@ jobs:
+@@ -228,21 +152,20 @@ jobs:
+           repository: ${{ steps.pin.outputs.repo }}
+           ref: ${{ steps.pin.outputs.ref }}
+           path: .api
++      - name: Playwright, Chromium and the fonts          # a step of its own: on 26 Dec 2026 a slow server of Ubuntu's packages took eight minutes, and it looked like a test that hangs
++        run: |
++          set -euo pipefail
++          npm install --no-save --no-audit --no-fund playwright@1.56.1 axe-core@4.10.2
++          npx playwright install --with-deps chromium
+       - name: The tests, in Chromium, with the accessibility check
          env:
            SEND_API: ${{ github.workspace }}/.api
            AXE: ${{ github.workspace }}/node_modules/axe-core
@@ -219,8 +249,8 @@ index de3df6f..66357bb 100644
 +          GO_ON: ${{ inputs.go_on && '--go-on' || '' }}
          run: |
            set -euo pipefail
-           npm install --no-save --no-audit --no-fund playwright@1.56.1 axe-core@4.10.2
-           npx playwright install --with-deps chromium
+-          npm install --no-save --no-audit --no-fund playwright@1.56.1 axe-core@4.10.2
+-          npx playwright install --with-deps chromium
 -          if [ "$PART" = agents ] || [ "${{ matrix.file }}" = photo ]; then python3 -m pip install --quiet --break-system-packages cryptography pillow pillow-heif==1.9.0; fi
 -          if [ "${{ matrix.file }}" = rest ]; then python3 -m pip install --quiet --break-system-packages cryptography segno==1.6.6; fi
 -          # two tests compare us with the sgit program itself. Without it they are skipped one by one, which no check here sees
@@ -350,7 +380,7 @@ index 0000000..9c931df
 +}
 diff --git a/tests/run.mjs b/tests/run.mjs
 new file mode 100644
-index 0000000..e869c70
+index 0000000..7009b9d
 --- /dev/null
 +++ b/tests/run.mjs
 @@ -0,0 +1,95 @@
@@ -363,7 +393,7 @@ index 0000000..e869c70
 + *   node tests/run.mjs --group 3/10          what machine 3 of 10 runs: ci.yml. Every part is in exactly one group
 + *   node tests/run.mjs --list                only says what would run;  --pip  says what it needs from Python
 + *
-+ * SEND_API and AXE as in browser.mjs. A part that skips, or that ran no test, is a failure. So is a list that is not complete: it is checked first, each time. */
++ * SEND_API and AXE as in browser.mjs. A part that skips, that ran no test, or that takes five times as long as it does at GitHub (never under three minutes), is a failure. So is a list that is not complete: it is checked first, each time. */
 +import { spawn } from 'node:child_process'
 +import { appendFileSync, readdirSync, readFileSync } from 'node:fs'
 +import path from 'node:path'
@@ -416,12 +446,12 @@ index 0000000..e869c70
 +    return new Promise(ok => {
 +        const began = Date.now(), env = { ...process.env, PART: p.part, WHERE: p.where ?? '' }; let out = ''
 +        const child = spawn(process.execPath, ['--test', '--test-reporter=tap', path.join('tests', `test_${p.file}.mjs`)], { cwd: path.join(HERE, '..'), env, detached: true })
-+        const stop = () => { try { process.kill(-child.pid, 'SIGKILL') } catch { /* it has ended */ } }, clock = setTimeout(() => { late = true; stop() }, 10 * 60000); let late = false
++        const stop = () => { try { process.kill(-child.pid, 'SIGKILL') } catch { /* it has ended */ } }, limit = Math.max(180, 5 * p.seconds), clock = setTimeout(() => { late = true; stop() }, limit * 1000); let late = false
 +        running.add(stop); child.stdout.on('data', d => { out += d }); child.stderr.on('data', d => { out += d })
 +        child.on('close', code => {
 +            clearTimeout(clock); running.delete(stop)
 +            const count = w => Number(out.match(new RegExp(`^# ${w} (\\d+)`, 'm'))?.[1] ?? 0), skip = out.match(/^(?:# )?SKIP.*/m)?.[0]
-+            const why = late ? 'it took more than ten minutes' : skip ? `it skipped: ${skip}` : code !== 0 ? (out.match(/^ *not ok \d+ - .*/m)?.[0].trim() ?? `it ended with ${code}`) : count('pass') < 1 ? 'no test ran' : ''
++            const why = late ? `it was stopped after ${limit} seconds, and ${p.seconds} are usual: something hangs` : skip ? `it skipped: ${skip}` : code !== 0 ? (out.match(/^ *not ok \d+ - .*/m)?.[0].trim() ?? `it ended with ${code}`) : count('pass') < 1 ? 'no test ran' : ''
 +            ok({ name: name(p), why, out, pass: count('pass'), seconds: Math.round((Date.now() - began) / 1000) })
 +        })
 +    })
@@ -449,3 +479,38 @@ index 0000000..e869c70
 +    console.log(`\n${done.length - bad.length} of ${parts.length} parts are good${bad.length ? `, ${bad.length} failed: ${bad.map(r => r.name).join('; ')}` : ''}${rest ? `, ${rest} not run` : ''}`)
 +    if (bad.length || rest || !done.length) process.exitCode = 1
 +}
+diff --git a/tools/release.json b/tools/release.json
+index 9292fd2..4a80eef 100644
+--- a/tools/release.json
++++ b/tools/release.json
+@@ -1 +1 @@
+-{"keep": ["6a6b7acd9e"]}
++{"keep": ["e538a8e4c4"]}
+diff --git a/tools/version.json b/tools/version.json
+index 345a44c..d5c23e0 100644
+--- a/tools/version.json
++++ b/tools/version.json
+@@ -1,4 +1,4 @@
+ {
+-  "version": "v0.2.15",
++  "version": "v0.2.17",
+   "date": "2026-12-26"
+ }
+diff --git a/website/data/versions.json b/website/data/versions.json
+index 4494995..d2d02a1 100644
+--- a/website/data/versions.json
++++ b/website/data/versions.json
+@@ -6,8 +6,10 @@
+     "the page about counting": "/about/privacy/", "The page about what this site counts": "/about/privacy/", "bug bounty": "/learn/security/bounty/", "Use cases": "/use-cases/", "REST API": "/use/rest-api/", "the home page": "/"
+   },
+   "versions": [
++    {"version": "v0.2.17", "date": "2026-12-26", "kind": "fix", "title": "The same tests, on fewer machines", "notes": "Nothing on the pages is different. Our tests run on ten machines and no longer on a hundred, begin when the quick checks are good, and stop at the first failure. Not one test is gone: a list says which there are, and a run fails when one is missing (issue 534)."},
+     {
+       "version": "v0.2.15",
++      "released": true,
+       "date": "2026-12-26",
+       "kind": "fix",
+       "title": "Whoever gets a picture sees at once what to do with it",
+-- 
+2.43.0
+

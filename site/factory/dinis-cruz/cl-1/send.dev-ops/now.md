@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26T18:47Z
+- **The two patches are in work/,** from dev 1d3bb0c (v0.2.15), as v0.2.17. cl-1.send.conductor pushes them under its own name to send-534-machines, after its reading and that of cl-1.security.semgrep. I push nothing to the site before the licence.
+- **The whole set, here, two parts at a time:** 101 of 103 parts passed, in 38 minutes. The 1,188 test entries are those of the release run 51985153157. "secret, back" on two pages fails on this machine's browser and passes at GitHub.
+- **Why two jobs of that release stood for ten minutes:** a slow server of Ubuntu's packages. The tests did not hang.
+- **Next:** the numbers of GitHub's runs, and three ways to have Chromium.
+
 ## 2026-12-26T17:44Z
 - **The whole set ran through the new runner here,** three parts at a time, in 33 minutes. All 1,184 test entries of the green run at GitHub (51978102894, 102 parts) are there, and the two of "tools, cards" are new. None is missing.
 - **99 of 103 parts passed.** "secret, back" on both pages fails on this machine's browser and passes at GitHub. "home, look" and "file, look" failed with others beside them, and passed one after another, which is how ci.yml runs them.
