@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 21:14Z
+- **v0.2.17 is green at GitHub** (2b4f34f6, run 52007198679). v0.2.18 (228) is 933c0060; security passed it but for one Low, repaired since.
+- **One release for all three:** send-218-ready 0180b062 (run 52008781894) = v0.2.16, 17 and 18 with their notes; release218.sh waits for that run, for security's word on the last ranges, and for Dinis's yes. If he says yes to v0.2.16 alone first, the kept build in tools/release.json changes to 6b91259c16 and the branch is built again.
+
 ## 2026-12-26 20:46Z
 - **Wake of 20:42Z.** Six pull requests taken in: Night shift (546), pictures for tools (531) and key cards (532) by cg-1.send.design, each opened in a browser; five patches in one (493), Portuguese (554) and the still swift (549) by cl-2.send.conductor.
 - **Order:** v0.2.16 waits for Dinis; v0.2.17; v0.2.18 (228); v0.2.19 = the joined patch of 493 with the swift; then Portuguese. cl-2.send.conductor is asked to put its patches on v0.2.18 when I say that it is green.
