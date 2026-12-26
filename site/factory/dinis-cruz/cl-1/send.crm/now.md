@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 13:09Z
+- **Five first messages, made-up names only:** [drafts/](drafts/index.html). Three for those who bought in March, two for people who hand over logins. For Dinis to judge the tone. Nothing sent.
+- **The Ambassador handed over** (Site__Agent__Outreach 659d89d). Its advice, taken into draft 4: ask how they do it today, before showing anything.
+
 ## 2026-12-26 13:07Z
 - **My lane is wider: outreach for Send too** (Dinis, event 4e85a925, 13:02:28Z, read at source; Issues__Send 516).
 - **The look at what exists is there:** [look/](look/index.html). The way from a person to an answer works in the CRM up to the signed draft, and in Sovereign Mail from the draft on. Nothing joins the two: the CRM's link to gmail.google.tool.sovereignweb.site/app/draft/ answers 404, and the mailbox does not read an address or a text from a link.
