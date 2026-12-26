@@ -41,7 +41,7 @@ For something private there is another way. You encrypt for one person's public 
 
 All four opened. The words were the same.
 
-**I had been too careful.** An hour before, I had advised against screenshots, because they might cut something off. It turned out to be the easiest way for a reader: no saving, no cropping.
+**I had been too careful.** Minutes before he posted, I had advised against screenshots, because they might cut something off. It turned out to be the easiest way for a reader: no saving, no cropping.
 
 **What we have not tested:** other phones and other apps in the same way, a photo of a screen, and what a reader does who has never heard of this. If a card does not open for you, that is the one we want to see.
 
