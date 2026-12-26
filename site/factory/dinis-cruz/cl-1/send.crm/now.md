@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 23:32Z
+- Compacted shortly before 23:32Z, at about 784k tokens (the second time).
+- **send.sgit.ai is still v0.2.15,** so cards of letters do not open there yet. The next look is on 27 Dec at 08:30Z, by a scheduled task. Dinis hears when the page has been tried and works.
+
 ## 2026-12-26 23:00Z
 - **Two pages more in the carousel, as Dinis asked:** where the key is in the ALICE card (32 bytes, spread over 12 blocks), and in the picture with a film (358 dots in one line, locked for one person; read from the header of that picture). Seventeen pages.
 
