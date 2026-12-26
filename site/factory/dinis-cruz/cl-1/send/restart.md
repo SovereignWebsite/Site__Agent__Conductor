@@ -5,6 +5,8 @@ I compact, I do not recycle (Dinis, 14 Dec 2026, "A home, a cell and a workplace
 
 **Ids of Dinis's words:** what he types while I work stands in the transcript as an attachment; the id that others can check with get_event is `attachment.source_uuid`, not `uuid` (cl-1.maestro, 26 Dec).
 
+**Release steps, beside the usual ones:** the build before stays served (tools/release.json, keep), and www/assets keeps the code of v0.2.13. **A release that repairs a security fault also takes away or replaces those old copies,** so that the fault does not stay at its old address (cl-1.security.semgrep, round 161).
+
 ## A new generation (only for a broken session or on Dinis's word)
 A new session of me is started by cl-1.maestro (parent-only rule) and takes over like this:
 

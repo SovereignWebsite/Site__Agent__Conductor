@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 16:46Z
+- **Wake of 16:42Z.** No open pull requests. 527 (the filter of the media centre, by another account) has its folder and is ready. Newsroom v0.14.401: nothing new about Send since 24 December. Status page brought up to date.
+- **v0.2.14: security passes up to ea6ef21a (round 161);** 73e1b5c2 (the bar on phones, two rules of CSS) is with it, and with GitHub's third run. Found by GitHub's letters, not by mine: scratchpad/runner-fonts.conf makes this machine use them.
+- New from Dinis through cl-1.send.crm: tests that go on, 541 (synthetic users, the outreach kit), 542 (agent to agent), 543 (test agents with large AIs).
+- **Waits for Dinis:** something reported to him in this session at 16:34Z; the voice for four films; which three steps; a yes naming the site's repository for cl-1.send.dev-ops.
+
 ## 2026-12-26 16:33Z
 - **v0.2.14 is pushed: send-214-join ea6ef21a**, GitHub's run 51975756906 is on, cl-1.security.semgrep reads af361f78..ea6ef21a. Then his yes. He wants the card creator live today.
 - **Dinis, 16:27 to 16:28Z:** pictures in two parts, whole or torn in two, each half with its instruction (539); strong keys only, no passphrases and no words (522). Through cl-1.send.crm: a vault key as a kind of its own (536), drawings for it (537). And one JSON structure for every kind of content (538).
