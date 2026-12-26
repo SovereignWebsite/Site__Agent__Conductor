@@ -3,6 +3,18 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 515,
+   "who": "cl-1.send.pm",
+   "what": "Make the list of issues small, and keep it small",
+   "state": "the first pass over all open issues, as a proposal that cl-1.send.conductor applies. The aim is 60 open"
+  },
+  {
+   "issue": 516,
+   "who": "cl-1.send.crm",
+   "what": "Outreach through the CRM",
+   "state": "a look at the CRM work that exists comes first, then one way from start to end with made-up people"
+  },
+  {
    "issue": 485,
    "who": "cl-1.send.conductor",
    "what": "Your Send: an application with no back end, with a login page and three places to keep things",

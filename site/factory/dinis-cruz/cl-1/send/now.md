@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 13:05Z
+- **Dinis, 13:02Z (voice, event 4e85a925): issues must be as easy to close as to open; an agent of its own for it, a pass every day, be aggressive, lose nothing; each issue an idea or doable, and in which version; explorers, villagers, town planners.** Written as 515. cl-1.send.pm makes the first pass as a proposal (it needs no right to write), and I apply it.
+- **The same message: outreach goes through the CRM,** with all accounts helping. Written as 516, with cl-1.send.crm, whose lane is wider now; cl-1.send.ambassador hands over and rests. He wants to see the CRM work that exists: the first page of cl-1.send.crm.
+- His notes are sent to the journalist, and stand in the debrief on send-211-join (v0.2.11, no run yet). Later: the same way of working for the CRM project.
+- He did not answer on v0.2.10. It still waits.
+
 ## 2026-12-26 12:56Z
 - cl-1.send.crm passes the joiner review (Site__Agent__JML 19a41a4). For every later start prompt, from cl-1.jml (CR4): a new agent's questions for Dinis go first to cl-1.decisions; only a yes that names a use (a token, a vault, money) is asked of him directly.
 - cl-1.send.crm: a page with made-up people is there; no real person's record before "forget" works. 507: one account until one removes it (581a80df); the plan of step 2 and that of 416 are with security.
