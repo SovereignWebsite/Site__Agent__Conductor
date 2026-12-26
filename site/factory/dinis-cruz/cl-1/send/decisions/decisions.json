@@ -1,28 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T13:57Z",
+ "checked_at": "2026-12-26T14:10Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.2.12 live",
-   "context": [
-    "The media centre, a better page \"What you sent\", the article about GitHub issues with your answer, and a more exact page about counting.",
-    "It also has: to disconnect from Google on one device changes nothing on the others. All checks are green, and security has passed all of it.",
-    "If you like, in the same breath: the trial copy of Send, with nothing real in it, at try.send.sgit.ai (311)."
-   ],
-   "why": "The page about counting on the live site is not right in two places.",
-   "unlocks": "Issues 501, 487, 312 and 179.",
-   "say": "Yes, put v0.2.12 live, and the trial copy at try.send.sgit.ai.",
-   "issues": [
-    501,
-    487,
-    312,
-    179,
-    311
-   ]
-  },
   {
    "agent": "cl-1.send.pm",
    "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
@@ -150,6 +130,21 @@
     190,
     348
    ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "An address for the trial copy of Send",
+   "context": [
+    "The whole site, with a made-up server and a made-up Google Drive inside the browser: no account, no cost, and a bar on every page that says what it is.",
+    "It needs an address of its own, or it would share its storage with the real Send."
+   ],
+   "why": "People could try everything with nothing real in it, and so could our synthetic users.",
+   "unlocks": "Issue 311.",
+   "say": "Yes, put the trial copy at try.send.sgit.ai.",
+   "issues": [
+    311
+   ]
   }
  ],
  "maybe": [
@@ -165,6 +160,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-26 14:10 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "v0.2.12 is released on your yes of 14:10 UTC: the media centre, a better page \"What you sent\", signing out of Google on one device only, an exact page about counting, and the article with your answer."
+  },
   {
    "when": "2026-12-26 13:15 UTC",
    "session": "session_018yvwtLLHqzqGkQEHAfFmz1",

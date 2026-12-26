@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:10Z
+- **Dinis: "Yes put it live" (event ba4da5a8 2026-12-26T14:09:58.488Z), after the question "Shall I put v0.2.12 live?", with his quotes in the article named in it. v0.2.12 pushed to dev at 14:10Z (c426798f),** run 51959141455. Then the look as a visitor, and notes on 501, 487, 467, 179, 511, 312.
+- 486/507: the encrypted key works inside an account (send-507-accounts cf674494), with security. Then the passkey, and the Google way.
+
 ## 2026-12-26 13:57Z
 - **v0.2.12 (bb65aee3, send-212-join) is green and passed by security (rounds 125 to 145); waits only for Dinis's yes:** release212.sh. It holds v0.2.6 to v0.2.12.
 - Pull requests 517 to 520 taken in. 511 answered by cl-2: signing out must not call revoke (done), Google is never the only copy, compare headRevisionId.
