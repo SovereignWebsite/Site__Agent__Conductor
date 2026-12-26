@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 20:20Z
+- v0.2.17 and v0.2.18 (228) come back fixed: boot.js, the problems page, /admin/ with twice the text. Then GitHub, security, my look, and Dinis's yes. 522 is begun (the halves first, then the words go).
+- 555: security said yes to the format; limits measured (384 patches, 100 cells). Built after 228 and 522, decision on 29 December in the morning.
+
 ## 2026-12-26 19:55Z
 - v0.2.17 (send-217-boot, 57768e61) read: the API copy equals the live release. One fault in boot.js for slow pages is with cl-1.send.dev; the branch is replaced after it. v0.2.16 waits for Dinis's yes, as before.
 
