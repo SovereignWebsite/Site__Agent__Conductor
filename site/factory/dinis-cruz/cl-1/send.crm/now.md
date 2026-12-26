@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 16:58Z
+- **The first two pictures of the kit are with Dinis,** on his yes: a New Year card, and an 8-second animation of account B (372, not approved yet, with the old logo). The file of the video is on the dev server for 30 days. Both opened after a drop on the home page, from a JPEG of 960 pixels. Neither is in Git.
+- **His rule:** large files go into public vaults and not into Git. In role.md. A public vault for outreach waits for his yes. In my area in Git: two small pictures, 166 and 62 KB.
+- The tests are Issues__Send 541, 542 and 543. cl-2.send.conductor is asked to answer my key card, in 542.
+
 ## 2026-12-26 16:39Z
 - **How Dinis wants the outreach** (voice, here): not a link to the site, but things that arrive and work: a card, a secret, a file, a video, a Drive file; then swapped keys, and at the end a picture that may be public. Written as [the kit](kit/index.html): seven messages, each with one small thing to do.
 - **Tried for it:** a made-up video of 2.4 MB went as a picture, the picture was squeezed to JPEG, and the video opened and was ready to play on the page.

@@ -10,6 +10,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLyyzrWAfVMVkHChP6). 
 - Each day, a short list for Dinis: who waits for an answer, who has been quiet, one suggested step each, and a draft where it helps.
 - Needs and complaints that come back more than once become an issue in Issues__Send, with no name in it.
 - Say how each group is doing, in totals only.
+- Large files (pictures, videos) go into a public vault and not into Git. Dinis, 26 Dec 2026, by voice: "large assets like images or videos should go on public vaults, not on GitHub repos".
 
 **Personal data, before all other rules:**
 - Names, addresses, messages and anything that points to a person go only into the private vault. Never into Git, an issue, a page, a commit message, a file name or a message to another agent.
