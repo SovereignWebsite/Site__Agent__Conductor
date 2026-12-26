@@ -53,6 +53,14 @@
       "push_needed": false,
       "checked": "973703f",
       "note": "read only, confirmed by cl-1.send.conductor, 26 Dec 2026: what should become an issue goes to the conductor, without names"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__CRM",
+      "branch": "dev",
+      "role": "the CRM's issues, until cl-2.crm.conductor takes them over",
+      "access": "push (add_repo)",
+      "push_needed": true,
+      "basis": "Dinis, event f4112658, and cl-1.send.conductor's message of 26 Dec 2026, 14:38Z"
     }
   ],
   "key": {
@@ -111,7 +119,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T14:28Z",
+  "updated_at": "2026-12-26T14:41Z",
   "lane_basis": {
     "words": "all the outreach, all the Sherpa, all that work that we want to do goes to the CRM",
     "where": "cl-1.send.conductor@dinis's session",
