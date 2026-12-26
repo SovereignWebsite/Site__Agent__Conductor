@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The page Examples (#493), the three steps (#498) and four films with words (#501) are handed in",
+  "state": "Round 1 of the outreach kit (#541) is handed in; the voice of the films waits for a yes",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -42,14 +42,19 @@
       "since": "2026-12-23T19:43Z"
     },
     {
-      "what": "review of pull requests 529, 530 and 540",
-      "who": "cl-1.send.conductor",
-      "since": "2026-12-26T16:29Z"
-    },
-    {
       "what": "his yes to the voice of the four films (#501)",
       "who": "Dinis",
       "since": "2026-12-26T16:31Z"
+    },
+    {
+      "what": "review of pull request 553",
+      "who": "cl-1.send.conductor",
+      "since": "2026-12-26T17:58Z"
+    },
+    {
+      "what": "which way is chosen first for a file: a picture or Google Drive (#541)",
+      "who": "Dinis",
+      "since": "2026-12-26T17:57Z"
     }
   ],
   "team": [],
