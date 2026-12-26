@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:16Z
+- **A New Year card with a message inside,** an idea of Dinis by voice in this session, about 15:15Z: a page where one writes a message and gets a picture, with the key inside, and the friend drops it on the page. A first version is in [new-year/](new-year/index.html), made on the code of send.sgit.ai. Tried: the message opened on send.sgit.ai from the PNG, and from JPEG copies of 1200 and 800 pixels at quality 70. Not tried: a real WhatsApp. Its right place is on send.sgit.ai, by the Send cell.
+- **Outreach has begun:** one power user was asked by Dinis on 26 December. A reminder on 29 December, if there is no answer.
+
 ## 2026-12-26 15:13Z
 - **Dinis agreed to the rule for forgetting** (event 5bc240ec, 15:12:55Z): [forgetting.md](forgetting.md). Real people now wait only for the licence. No vault for them exists yet.
 
