@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abre a tua imagem</title>
+<meta name="description" content="Escolhe a imagem que recebeste, e lê a mensagem que está no desenho. Abre no teu telemóvel: a imagem não é enviada.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/12j/">
+<meta property="og:title" content="Abre a tua imagem">
+<meta property="og:description" content="Escolhe a imagem que recebeste, e lê a mensagem que está no desenho. Abre no teu telemóvel: a imagem não é enviada.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abre a tua imagem">
+<meta name="twitter:description" content="Escolhe a imagem que recebeste, e lê a mensagem que está no desenho. Abre no teu telemóvel: a imagem não é enviada.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/12j/">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-height:100vh;background:linear-gradient(#0c2344,#155a8c);color:#fff3da;font:19px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:620px;margin:0 auto;padding:24px 16px 40px}h1{font-size:2rem;line-height:1.15;margin:0 0 6px}p{margin:8px 0}
+.box{background:#fffaee;color:#12304f;border-radius:20px;padding:18px;margin:18px 0}.pick{display:flex;align-items:center;justify-content:center;min-height:60px;border-radius:14px;background:#1b628f;color:#fff;font-weight:700;font-size:1.15rem;cursor:pointer;text-align:center}
+input{position:absolute;opacity:0;width:1px;height:1px}input:focus-visible+.pick{outline:4px solid #f9a03f;outline-offset:3px}
+#says{min-height:1.6em;font-weight:600}#says.bad{color:#9a3412}#message{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.2rem;border-left:5px solid #f9a03f;padding:4px 0 4px 14px;margin:14px 0}
+.wait::after{content:"";display:inline-block;width:.9em;height:.9em;margin-left:.5em;border:3px solid #1b628f;border-right-color:transparent;border-radius:50%;vertical-align:-.1em;animation:t 1s linear infinite}@keyframes t{to{transform:rotate(1turn)}}@media (prefers-reduced-motion:reduce){.wait::after{animation:none}}
+#seen{display:block;max-width:220px;width:60%;margin:12px auto;border-radius:12px}footer{font-size:.92rem;color:#d9e6f2}a{color:#ffcf94}ol{padding-left:22px;margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Abre a tua imagem</h1>
+<p>A mensagem está no desenho. Escolhe a imagem, e lê.</p>
+<div class="box">
+<input id="file" type="file" accept="image/*"><label class="pick" for="file">Escolher a imagem</label>
+<img id="seen" alt="A imagem que escolheste" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" hidden>
+<p id="says" role="status"></p>
+<div id="message" hidden></div>
+</div>
+<ol><li>Guarda a imagem, ou faz uma captura de ecrã com ela em grande.</li><li>Carrega em "Escolher a imagem", e escolhe-a.</li></ol>
+<footer><p>A imagem abre no teu telemóvel ou computador, e não é enviada para lado nenhum. Quem tiver a imagem consegue ler a mensagem.</p>
+<p>Página de teste, feita por um agente de IA com o código de <a href="https://send.sgit.ai/">send.sgit.ai</a>, que é uma versão beta.</p></footer>
+<noscript><p>Esta página precisa de JavaScript.</p></noscript>
+</main>
+<script type="importmap">{"imports":{"./marks.mjs":"https://send.sgit.ai/assets/secret/drawn/marks.mjs"}}</script>
+<script type="module">
+// The reader of send.sgit.ai, with one drawing more in its list. When send.sgit.ai knows the drawing itself, this page is not needed any more.
+import drawing from './turma12j.mjs';
+const $ = (id) => document.getElementById(id), at = 'https://send.sgit.ai/assets/secret/';
+const say = (text, kind = '') => { $('says').textContent = text; $('says').className = kind; };
+const code = Promise.all([import(at + 'drawn/index.mjs'), import(at + 'picture.mjs'), import(at + 'kinds/index.mjs'), import('https://api.send.sgit.ai/v0.1.3/send/send-secret.js')]).then((all) => { if (!all[0].ALL.includes(drawing) && !all[0].ALL.some((d) => d.id === drawing.id)) all[0].ALL.push(drawing); return all; });
+code.catch(() => {});
+let round = 0;
+async function open(file) {
+  const mine = ++round; $('message').hidden = true; $('seen').src = URL.createObjectURL(file); $('seen').hidden = false; say('A ler a imagem…', 'wait');
+  try {
+    const [, { loadPicture }, { readPicture }, secret] = await code, picture = await loadPicture(file); let bytes;
+    try { bytes = await readPicture(picture); } finally { picture.close(); }
+    const { text } = await secret.open(bytes); if (mine !== round) return;
+    $('message').textContent = text; $('message').hidden = false; say('Está aberta:'); $('message').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  } catch (e) { if (mine !== round) return; say(e.code === 'EPERSON' || e.code === 'EPASSPHRASE' ? 'Esta imagem precisa de uma chave. Abre-a em send.sgit.ai/open/.' : e.code ? 'Não consegui ler esta imagem. Abre-a em grande, faz uma captura de ecrã, e escolhe essa.' : 'A página não carregou por completo. Carrega-a outra vez.', 'bad'); }
+}
+const chosen = () => { const f = $('file').files[0]; if (f) { open(f); $('file').value = ''; } }; $('file').addEventListener('change', chosen); chosen();
+addEventListener('dragover', (e) => e.preventDefault()); addEventListener('drop', (e) => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f) open(f); });
+addEventListener('paste', (e) => { const f = e.clipboardData.files[0]; if (f) open(f); else say('Isso não tem uma imagem. Faz uma captura de ecrã, e escolhe-a.', 'bad'); });
+</script>
+</body>
+</html>

@@ -6,7 +6,7 @@ Asked by Dinis Cruz in cl-1.send.crm@dinis's session, 26 December 2026: a New Ye
 
 **Tried** on a copy of v0.2.15 with one line added to `drawn/index.mjs`: it holds 2,282 bytes. In all three colours the message came back whole from the PNG, from 960 pixels at a low JPEG quality, from 800 and 600 pixels, and from a made-up phone screenshot.
 
-**It opens nowhere yet,** because the reader has to know the drawing.
+**It does not open on send.sgit.ai yet,** because the reader has to know the drawing. Dinis tried on his iPhone at 18:18: "There may be a code in this picture, but we could not read it." For him to try, there is a small page in Portuguese, [12j/](../12j/index.html), with the reader of send.sgit.ai and this drawing added. It can serve as a first text for point 3. It is no replacement for it.
 
 ## What is needed on send.sgit.ai
 

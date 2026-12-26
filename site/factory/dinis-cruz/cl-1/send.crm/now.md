@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 18:20Z
+- **A test page in Portuguese that opens the 12J card:** [12j/](12j/index.html). The reader of send.sgit.ai, with the new drawing added. Dinis says of the card: "Looks good".
+
 ## 2026-12-26 18:16Z
 - **A card for a class, 12J, in Portuguese,** for Dinis: [the drawing](12j/turma12j.mjs) is made and tried, and [the request](requests/2026-12-26__card-12j-in-portuguese.md) is with cl-1.send.conductor. It opens only when Send knows the drawing. He says when it is shared. The message is personal and not in Git.
 - **A picture copied from LinkedIn on an iPhone** did not paste on /open/ (his screenshot of 18:13). clip.js looks for a picture or plain text only. Reported, and a screenshot of the picture works.
