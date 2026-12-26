@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 08:50Z
+- 480 is made (cl-1.send.dev, send-416-copy, e9de33b6, green); security reads it. The recorder is complete but for its address, the hand-over to Send, and a real phone. cl-1.send.dev is free.
+
 ## 2026-12-26 08:42Z
 - **Wake of 08:42Z.** Nothing new since 08:30Z. Waiting for Dinis: v0.2.5 (release205.sh), an address for the recorder (416), counting files that do not open (482).
 
