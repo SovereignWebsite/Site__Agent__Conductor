@@ -6,18 +6,15 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Four short ones: the look of Admin, no words for one's own key, a voice, and the site of the issues",
+   "title": "No words for one's own key, and a voice for the animations",
    "context": [
-    "1. Is this the look for the Admin control centre? Click through it: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/admin-look/",
-    "2. Sharing has no passphrase any more, as you said (522). The backup of one's own key, and the account of this browser, still open with eight words. My proposal: a passkey for every day, and a recovery picture to keep. No words anywhere.",
-    "3. A voice for the animations (501): about 25 US cents, estimated from the last film. Two of the four wait for the new three ways.",
-    "4. May the check of the issues have one exception, for my own commit e043be4f, which has no Agent line? It stops the site of the issues from being published since last night."
+    "1. Sharing has no passphrase any more, as you said (522). The backup of one's own key, and the account of this browser, still open with eight words. My proposal: a passkey for every day, and a recovery picture to keep. No words anywhere.",
+    "2. A voice for the animations (501): about 25 US cents, estimated from the last film. Two of the four wait for the new three ways."
    ],
    "why": "Each one is the next step of something that you asked for.",
-   "unlocks": "Issues 521, 522 and 501.",
-   "say": "Yes to all four.",
+   "unlocks": "Issues 522 and 501.",
+   "say": "Yes to both.",
    "issues": [
-    521,
     522,
     501
    ]

@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 15:52Z
+- **Dinis, 15:34:58Z: "yes please make it, and yes add an exception to that commit".** The exception is in rules/exceptions.json (Issues__Send) and in the tools (GitHub-Issues-FS); the site of the issues is published again since 15:46Z. "Make it" understood as the look of Admin (521): asked of cl-2.send.conductor.
+- **v0.2.14 is held for a real bug (528):** a release mixes old and new files in a browser that has Send open, and the page dies in silence. cl-1.send.dev makes it on send-214-one-version: a folder for each build, a first script that never stays silent, comments left out of the copies for the room. No release before that.
+- In v0.2.14 (send-214-join 2ad49c0b): Sign in at the top right, Tools, "Keys", Designs in the menu Theme, the card creator (525, wanted today), the three steps, the new section, the Starter Pack, the example pictures open when dragged, the Drive button opens what one sent (511). Security passed up to af361f78; it still has to read the rest.
+- Next after it: the API's release from our own host, "Opening" with a spinner, prefetch (his network stalls at new connections); a manifest of the site and a page that checks it (528); no passphrase (522); feedback box (228, begun on send-228-feedback).
+- cl-1.observability: he keeps 400 days, no yearly vault. **Lesson: run all PARTs of a suite that the change touches (home has home, look and size).**
+
 ## 2026-12-26 15:30Z
 - **v0.2.13 is live** (92da40f8, run 51964414629 green). Looked at on an iPhone size in Chromium: an account starts with one press. Not tried: a real iPhone.
 - **Dinis's recording (about 15:23Z):** the example pictures of the home page did not open when dragged from another window. Repaired in v0.2.14 (send-214-join af361f78), with a test that drags. Security is asked to read it; its run is waited for. Then his yes.

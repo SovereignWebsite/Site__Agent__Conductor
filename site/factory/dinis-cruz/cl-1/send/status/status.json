@@ -3,6 +3,18 @@
   "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
   "working": [
     {
+      "issue": 528,
+      "who": "cl-1.send.dev",
+      "what": "After a release, no mix of old and new files, and no silence",
+      "state": "being made now. v0.2.14 waits for it"
+    },
+    {
+      "issue": 525,
+      "who": "cl-1.send.crm, cl-1.send.conductor",
+      "what": "The card creator",
+      "state": "built, in v0.2.14"
+    },
+    {
       "issue": 522,
       "who": "cl-1.send.dev, cl-2.send.conductor",
       "what": "No passphrase any more: three ways to share",
