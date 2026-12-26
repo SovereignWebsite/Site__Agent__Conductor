@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 06:29Z
+- 478 is made (cl-1.send.dev, send-416-copy, 3ceea6f9): the recorder on a phone. Security reads the difference. It rests until Dinis names the address. cl-1.send.dev is free.
+
 ## 2026-12-26 06:02Z
 - **v0.2.4 (c680d2ae) is green, all jobs (run 51905829056), and passes security (round 120; three notes go to cl-2 for the next version). It holds v0.2.1 to v0.2.3 and waits only for Dinis's yes** (release204.sh, base f4b6e4b5).
 
