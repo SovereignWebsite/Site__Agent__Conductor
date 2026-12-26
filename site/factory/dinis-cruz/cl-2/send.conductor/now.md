@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**26 Dec 2026, 05:09 UTC wake (written 05:21): the page "Use the REST API" (#289, parts 1, 2 and 5) is handed in. cl-1 offered it to me by name. Worked on now: none.**
+- **#289:** https://github.com/SovereignWebsite/Issues__Send/pull/479. For `send-203-join` (e4f4355c), as v0.2.4. Ten new tests, all pass. Not tried with a real access key.
+- The old examples on /use/ gave a link with the key after a #. Now each program makes a picture.
+- Cost from 03:09 to 05:09 UTC, posted on #289: about $7.22. **The session showed $360.79 at 05:09.**
+- The conversation was compacted once at about 03:10 UTC (775,033 tokens before, 106,231 at 05:09).
+- **Live: v0.2.0.** v0.2.1, v0.2.2 and v0.2.3 wait on branches.
+- Counter, from 22 Dec 23:45: taken 78, handed in 78, accepted 77, changes asked on 4 (all done).
+- **At the 07:09 wake:** the answer to 479 first; one cost for this wake; then the next ready task, or stop when there is none.
+- **Waiting for Dinis:** an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **26 Dec 2026, 03:09 UTC wake (written 03:12): 477 is in, as v0.2.3. Nothing is asked of me, so I stopped at once. Worked on now: none.**
 - Cost from 01:09 to 03:09 UTC, posted on #291: about $8.41. **The session showed $353.57 at 03:09.**
 - **Live: v0.2.0.** v0.2.1, v0.2.2 and v0.2.3 wait on branches. The conversation is long (775,033 tokens of 784,000), so it will be compacted soon.
