@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26T17:44Z
+- **The whole set ran through the new runner here,** three parts at a time, in 33 minutes. All 1,184 test entries of the green run at GitHub (51978102894, 102 parts) are there, and the two of "tools, cards" are new. None is missing.
+- **99 of 103 parts passed.** "secret, back" on both pages fails on this machine's browser and passes at GitHub. "home, look" and "file, look" failed with others beside them, and passed one after another, which is how ci.yml runs them.
+- **Saved:** work/steps-1-2.patch (from 1a9329a) and work/measure-setup.yml (three ways to have Chromium, timed; never joined).
+- **Waiting:** the licence. Then two branches, send-534-machines and send-534-measure, and the numbers from GitHub.
+
 ## 2026-12-26T17:08Z
 - **Dinis, read at source** (event 8f88856d, 17:04:31Z): "yes, DevOps needs to push branches to that repo, correct." It starts with the licence.
 - **Made here, from dev 1a9329a:** tests/parts.json, the one list of all parts; tests/run.mjs, which runs them here and at GitHub; and ci.yml with ten machines for the parts. The gate passes with it. The whole set is running on this machine now.

@@ -1,0 +1,451 @@
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+index de3df6f..66357bb 100644
+--- a/.github/workflows/ci.yml
++++ b/.github/workflows/ci.yml
+@@ -7,7 +7,16 @@ on:
+     branches: ['**', '!dev']
+   pull_request:
+   workflow_dispatch:
++    inputs:
++      go_on:
++        description: Do not stop at the first failure, show all of them
++        type: boolean
++        default: false
+   workflow_call:
++    inputs:
++      go_on:
++        type: boolean
++        default: false
+ permissions:
+   contents: read
+ jobs:
+@@ -24,23 +33,6 @@ jobs:
+       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065   # v5.6.0
+         with:
+           python-version: '3.12'
+-      - name: The gate, exactly as it runs locally
+-        run: python3 tools/check.py
+-      - name: No private key in what these commits add, also when a later commit takes it out again
+-        env:
+-          BEFORE: ${{ github.event.before }}
+-        run: |
+-          set -euo pipefail
+-          git fetch --quiet origin dev
+-          from=origin/dev
+-          if [ "$GITHUB_REF" = refs/heads/dev ]; then
+-            # dev itself: what this push brings. With no push, or a commit that is gone, the last commit.
+-            from=HEAD~1
+-            if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then from=$BEFORE; fi
+-          fi
+-          python3 tools/check.py --history "$from..HEAD"
+-      - name: What good means for Send (Issues__Send 133, by cl-2.send.conductor)
+-        run: python3 tools/good.py --self-test && python3 tools/good.py . --limits tools/limits.json
+       - name: The version is above dev's
+         # Not for a release: a pull request from dev to main, and the push to main after it, carry dev's own version.
+         if: github.ref != 'refs/heads/dev' && github.ref != 'refs/heads/main' && (github.head_ref != 'dev' || github.base_ref != 'main')
+@@ -59,12 +51,43 @@ jobs:
+               sys.exit(f"::error::tools/version.json says {here}; dev is at {base}: bump the version")
+           print(f"{here} is above dev's {base}")
+           PY
++      - name: Every part of the tests is in tests/parts.json
++        run: node tests/run.mjs --list > /dev/null
++      - name: The gate, exactly as it runs locally
++        run: python3 tools/check.py
++      - name: No private key in what these commits add, also when a later commit takes it out again
++        env:
++          BEFORE: ${{ github.event.before }}
++        run: |
++          set -euo pipefail
++          git fetch --quiet origin dev
++          from=origin/dev
++          if [ "$GITHUB_REF" = refs/heads/dev ]; then
++            # dev itself: what this push brings. With no push, or a commit that is gone, the last commit.
++            from=HEAD~1
++            if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then from=$BEFORE; fi
++          fi
++          python3 tools/check.py --history "$from..HEAD"
++      - name: What good means for Send (Issues__Send 133, by cl-2.send.conductor)
++        run: python3 tools/good.py --self-test && python3 tools/good.py . --limits tools/limits.json
+       - name: A release raises the middle number, and says what is in it (Issues__Send 59)
+         if: github.event_name == 'pull_request' && github.base_ref == 'main'
+         run: |
+           set -euo pipefail
+           git fetch --quiet origin main
+           python3 tools/release.py --self-test && python3 tools/release.py origin/main
++  app:
++    needs: gate          # nothing starts a browser before the quick checks are green
++    runs-on: ubuntu-24.04
++    timeout-minutes: 15
++    steps:
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4.4.0
++        with:
++          node-version: 22
++      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065   # v5.6.0
++        with:
++          python-version: '3.12'
+       - id: pin
+         name: Which API checkout the test runs against (tests/api.json)
+         run: |
+@@ -104,114 +127,16 @@ jobs:
+           if grep -q '^SKIP' /tmp/sb.log; then echo "::error::the storyboards test skipped: $(grep -m1 '^SKIP' /tmp/sb.log)"; exit 1; fi
+           if [ "$code" != 0 ]; then exit "$code"; fi
+   parts:
+-    # The home page with /admin/ and the menu, /secret/ with pictures on /send/, who can open it, opening one link after another, the contacts, the test agents, Google Drive against a pretend Google, the policy, the tools, a secret that is only ever a picture, the use cases, and the badges. One machine for each part, because
+-    # reading pictures is heavy work.
+-    name: ${{ matrix.file }}, ${{ matrix.part }}${{ matrix.where && format(', {0}', matrix.where) }}
++    # tests/parts.json has every part, tests/run.mjs runs them one after another, each in its own process, and shares them between the machines. One after another, because
++    # reading pictures is heavy work and a busy machine gives time-outs that are no faults. What each machine ran, and how long, is in the summary of the run.
++    needs: gate
++    name: parts, machine ${{ matrix.machine }}
+     runs-on: ubuntu-24.04
+-    timeout-minutes: 15
++    timeout-minutes: 20
+     strategy:
+-      fail-fast: true          # the first failure stops the rest: Dinis, 26 Dec 2026 (Issues__Send #534).
++      fail-fast: ${{ !inputs.go_on }}          # the first failure stops the rest: Dinis, 26 Dec 2026 (Issues__Send #534). "go_on" shows all of them
+       matrix:
+-        file: [secret]
+-        part: [drawings, pages, screens-light, screens-dark, send]
+-        include:          # an entry whose file and part stand in the two lists above is joined to that job, not added: so the parts that run on two pages stand only here
+-          - { file: secret, part: reading }
+-          - { file: secret, part: refusing }
+-          - { file: secret, part: pictures }
+-          - { file: secret, part: live }
+-          - { file: secret, part: given }
+-          - { file: secret, part: back }
+-          - { file: home, part: home }
+-          - { file: home, part: look }
+-          - { file: home, part: size }
+-          - { file: designs, part: designs }
+-          - { file: lock, part: lock }
+-          - { file: openlock, part: openlock }      # the picture of the open lock, and no address with a key in it (Issues__Send #299)
+-          - { file: file_picture, part: all }      # a file inside a lossless picture, made and read (Issues__Send #280)
+-          - { file: file_picture_page, part: all }      # a file in a picture, in the box that sends and on /open/ (Issues__Send #280)
+-          - { file: key_card, part: all }      # the card with which two people swap keys, version 2 (Issues__Send #410)
+-          - { file: swap, part: all }      # swap keys in three messages: two browsers side by side (Issues__Send #410)
+-          - { file: photo, part: module }      # the hidden data of a photo comes off before it is encrypted, read by Pillow (Issues__Send #450)
+-          - { file: photo, part: pages }
+-          - { file: photo, part: tool }      # /tools/photo-data/: see and remove what a photo says (Issues__Send #451)
+-          - { file: sent, part: all }              # /sent/, what this browser sent (Issues__Send #448)
+-          - { file: places, part: all }            # one way to talk to three places: this browser, Google Drive, a vault (Issues__Send #508)
+-          - { file: login, part: all }             # /login/, the first screen of Your Send (Issues__Send #507)
+-          - { file: accounts, part: all }          # which account a page is in, and its end (Issues__Send #507, step 2)
+-          - { file: versions, part: all }          # one version of the code for each page: its own folder, and a page from v0.2.13 after the release
+-          - { file: sealed, part: all }            # the sealed key of an account, in Node (Issues__Send #507, must 5)
+-          - { file: sealed_page, part: all }       # the sealed key on /keys/ in an account
+-          - { file: pages, part: all }             # every page at 320 px: one title, no sideways slide, wide tables with the keyboard
+-          - { file: rest, part: all }              # the page "Use the REST API": its commands and programs, run as they stand there (Issues__Send #289)
+-          - { file: media, part: all }             # /admin/media/: see, approve and download what was made for Send (Issues__Send #501)
+-          - { file: twin, part: all }              # the trial copy of the site, tools/twin.py (Issues__Send #311)
+-          - { file: photo, part: open }      # who opens a photo that says where it was taken sees one quiet line (Issues__Send #450)
+-          - { file: photo, part: heic }      # the place comes off a HEIC photo in place; made-up files from pillow-heif (Issues__Send #450, security round 80)
+-          - { file: keys_picture, part: all }      # the picture of a sent file, made again on /keys/ (Issues__Send #418)
+-          - { file: open, part: open }
+-          - { file: viewers, part: media }      # what somebody sent, shown on /open/ (Issues__Send #399)
+-          - { file: viewers, part: back }
+-          - { file: viewers, part: zip }
+-          - { file: viewers, part: bomb }
+-          - { file: viewers, part: gallery }
+-          - { file: viewers, part: writer }
+-          - { file: viewers, part: svg }      # an SVG drawn on a canvas by security's rules (Issues__Send #467, step 7)
+-          - { file: viewers, part: table }      # a CSV or TSV file as a table (Issues__Send #467, step 4)
+-          - { file: viewers, part: markdown }      # a Markdown file as a page, built from elements (Issues__Send #467)
+-          - { file: viewers, part: looks }
+-          - { file: file, part: look }      # a file is seen, sent, stopped, and handed over as a picture (Issues__Send #418)
+-          - { file: file, part: going }
+-          - { file: file, part: ways }
+-          - { file: file, part: open }
+-          - { file: file, part: strangers }
+-          - { file: file, part: looks }
+-          - { file: speed, part: speed }      # a page works soon after it is painted
+-          - { file: free, part: free }
+-          - { file: contacts, part: contacts }
+-          - { file: agents, part: agents }
+-          - { file: google, part: google }
+-          - { file: policy, part: policy }
+-          - { file: obs, part: counting }      # what send.sgit.ai counts (Issues__Send #206); no note leaves the runner
+-          - { file: problems, part: problems }
+-          - { file: bounty, part: bounty }
+-          - { file: demo, part: send }
+-          - { file: demo, part: open }
+-          - { file: demo, part: keys }
+-          - { file: device, part: device }
+-          - { file: inside, part: all }
+-          - { file: paste, part: all }      # "Paste picture" where people open one (Issues__Send #448)
+-          - { file: modes, part: data }
+-          - { file: modes, part: live }
+-          - { file: keyring, part: core }      # one encrypted file for each person: format, locks, removal, merge, damage, known answers (Issues__Send #486)
+-          - { file: keyring, part: passkey }      # and a passkey by its prf, in Chromium's virtual authenticator, with and without prf
+-          - { file: tools, part: make }
+-          - { file: tools, part: keys }
+-          - { file: tools, part: look }
+-          - { file: tools, part: uuid }
+-          - { file: tools, part: hand }      # what a tool made goes on to Send, and the tools reach no server (Issues__Send #415)
+-          - { file: drawn, part: chat }
+-          - { file: drawn, part: old }
+-          - { file: drawn, part: strangers }
+-          - { file: drawn, part: pages }
+-          - { file: access, part: make }
+-          - { file: access, part: take }
+-          - { file: access, part: strangers }
+-          - { file: access, part: looks }
+-          - { file: pictures, part: ways }
+-          - { file: pictures, part: cards }
+-          - { file: pictures, part: pass }
+-          - { file: pictures, part: looks }
+-          - { file: cases, part: jobs }
+-          - { file: cases, part: looks }
+-          - { file: badges, part: earn }
+-          - { file: badges, part: keep }
+-          - { file: badges, part: looks }
+-          - { file: secret, part: pictures, where: /use-cases/send-a-password/ }      # the same product on the page for one job
+-          - { file: secret, part: live, where: /use-cases/send-a-password/ }
+-          - { file: secret, part: given, where: /use-cases/send-a-password/ }
+-          - { file: secret, part: refusing, where: /use-cases/send-a-password/ }
+-          - { file: secret, part: reading, where: /use-cases/send-a-password/ }
+-          - { file: secret, part: back, where: /use-cases/send-a-password/ }
++        machine: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]          # another number of machines is one change, here
+     steps:
+       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
+       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4.4.0
+@@ -231,17 +156,13 @@ jobs:
+         env:
+           SEND_API: ${{ github.workspace }}/.api
+           AXE: ${{ github.workspace }}/node_modules/axe-core
+-          PART: ${{ matrix.part }}
+-          WHERE: ${{ matrix.where }}
++          GROUP: ${{ matrix.machine }}/${{ strategy.job-total }}
++          GO_ON: ${{ inputs.go_on && '--go-on' || '' }}
+         run: |
+           set -euo pipefail
+           npm install --no-save --no-audit --no-fund playwright@1.56.1 axe-core@4.10.2
+           npx playwright install --with-deps chromium
+-          if [ "$PART" = agents ] || [ "${{ matrix.file }}" = photo ]; then python3 -m pip install --quiet --break-system-packages cryptography pillow pillow-heif==1.9.0; fi
+-          if [ "${{ matrix.file }}" = rest ]; then python3 -m pip install --quiet --break-system-packages cryptography segno==1.6.6; fi
+-          # two tests compare us with the sgit program itself. Without it they are skipped one by one, which no check here sees
+-          case "${{ matrix.file }}" in lock|key_card) python3 -m pip install --quiet --break-system-packages sgit-ai==0.27.0; sgit --help > /dev/null;; esac
+-          code=0; node --test tests/test_${{ matrix.file }}.mjs | tee /tmp/part.log || code=$?
+-          if grep -qE '^(# )?SKIP' /tmp/part.log; then echo "::error::the test skipped: $(grep -m1 -E 'SKIP' /tmp/part.log)"; exit 1; fi
+-          if [ "$code" != 0 ]; then exit "$code"; fi
+-          if ! grep -qE '^(#|ℹ) pass [1-9]' /tmp/part.log; then echo "::error::no test ran for the part $PART"; exit 1; fi
++          need=$(node tests/run.mjs --group "$GROUP" --pip)
++          if [ -n "$need" ]; then python3 -m pip install --quiet --break-system-packages $need; fi
++          case "$need" in *sgit-ai*) sgit --help > /dev/null;; esac
++          node tests/run.mjs --group "$GROUP" $GO_ON
+diff --git a/tests/parts.json b/tests/parts.json
+new file mode 100644
+index 0000000..9c931df
+--- /dev/null
++++ b/tests/parts.json
+@@ -0,0 +1,109 @@
++{
++ "about": "Every part of the tests in Chromium, and the only list of them. tests/run.mjs runs it, here and at GitHub, and fails when a test file or a part that a suite declares is missing. seconds: measured at GitHub in run 51978102894, used only to share the parts between the machines. pip: what a part needs from Python. where: the page, when it is not the usual one.",
++ "apart": {"app": "a job of its own in ci.yml", "storyboards": "the same job as app: it needs the checkout of the storyboard kit"},
++ "parts": [
++  {"file": "secret", "part": "drawings", "seconds": 32},
++  {"file": "secret", "part": "pages", "seconds": 47},
++  {"file": "secret", "part": "screens-light", "seconds": 23},
++  {"file": "secret", "part": "screens-dark", "seconds": 24},
++  {"file": "secret", "part": "send", "seconds": 46},
++  {"file": "secret", "part": "reading", "seconds": 37},
++  {"file": "secret", "part": "refusing", "seconds": 27},
++  {"file": "secret", "part": "pictures", "seconds": 31},
++  {"file": "secret", "part": "live", "seconds": 39},
++  {"file": "secret", "part": "given", "seconds": 18},
++  {"file": "secret", "part": "back", "seconds": 26},
++  {"file": "home", "part": "home", "seconds": 41},
++  {"file": "home", "part": "look", "seconds": 38},
++  {"file": "home", "part": "size", "seconds": 15},
++  {"file": "designs", "part": "designs", "seconds": 32},
++  {"file": "lock", "part": "lock", "seconds": 36, "pip": ["sgit-ai==0.27.0"]},
++  {"file": "openlock", "part": "openlock", "seconds": 23, "about": "the picture of the open lock, and no address with a key in it (Issues__Send #299)"},
++  {"file": "file_picture", "part": "all", "seconds": 8, "about": "a file inside a lossless picture, made and read (Issues__Send #280)"},
++  {"file": "file_picture_page", "part": "all", "seconds": 78, "about": "a file in a picture, in the box that sends and on /open/ (Issues__Send #280)"},
++  {"file": "key_card", "part": "all", "seconds": 2, "pip": ["sgit-ai==0.27.0"], "about": "the card with which two people swap keys, version 2 (Issues__Send #410)"},
++  {"file": "swap", "part": "all", "seconds": 67, "about": "swap keys in three messages: two browsers side by side (Issues__Send #410)"},
++  {"file": "photo", "part": "module", "seconds": 8, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"], "about": "the hidden data of a photo comes off before it is encrypted, read by Pillow (Issues__Send #450)"},
++  {"file": "photo", "part": "pages", "seconds": 28, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"]},
++  {"file": "photo", "part": "tool", "seconds": 15, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"], "about": "/tools/photo-data/: see and remove what a photo says (Issues__Send #451)"},
++  {"file": "sent", "part": "all", "seconds": 14, "about": "/sent/, what this browser sent (Issues__Send #448)"},
++  {"file": "places", "part": "all", "seconds": 36, "about": "one way to talk to three places: this browser, Google Drive, a vault (Issues__Send #508)"},
++  {"file": "login", "part": "all", "seconds": 6, "about": "/login/, the first screen of Your Send (Issues__Send #507)"},
++  {"file": "accounts", "part": "all", "seconds": 1, "about": "which account a page is in, and its end (Issues__Send #507, step 2)"},
++  {"file": "versions", "part": "all", "seconds": 6, "about": "one version of the code for each page: its own folder, and a page from v0.2.13 after the release"},
++  {"file": "sealed", "part": "all", "seconds": 2, "about": "the sealed key of an account, in Node (Issues__Send #507, must 5)"},
++  {"file": "sealed_page", "part": "all", "seconds": 13, "about": "the sealed key on /keys/ in an account"},
++  {"file": "pages", "part": "all", "seconds": 6, "about": "every page at 320 px: one title, no sideways slide, wide tables with the keyboard"},
++  {"file": "rest", "part": "all", "seconds": 21, "pip": ["cryptography", "segno==1.6.6"], "about": "the page \"Use the REST API\": its commands and programs, run as they stand there (Issues__Send #289)"},
++  {"file": "media", "part": "all", "seconds": 14, "about": "/admin/media/: see, approve and download what was made for Send (Issues__Send #501)"},
++  {"file": "twin", "part": "all", "seconds": 14, "about": "the trial copy of the site, tools/twin.py (Issues__Send #311)"},
++  {"file": "photo", "part": "open", "seconds": 34, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"], "about": "who opens a photo that says where it was taken sees one quiet line (Issues__Send #450)"},
++  {"file": "photo", "part": "heic", "seconds": 61, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"], "about": "the place comes off a HEIC photo in place; made-up files from pillow-heif (Issues__Send #450, security round 80)"},
++  {"file": "keys_picture", "part": "all", "seconds": 6, "about": "the picture of a sent file, made again on /keys/ (Issues__Send #418)"},
++  {"file": "open", "part": "open", "seconds": 58},
++  {"file": "viewers", "part": "media", "seconds": 13, "about": "what somebody sent, shown on /open/ (Issues__Send #399)"},
++  {"file": "viewers", "part": "back", "seconds": 2},
++  {"file": "viewers", "part": "zip", "seconds": 11},
++  {"file": "viewers", "part": "bomb", "seconds": 2},
++  {"file": "viewers", "part": "gallery", "seconds": 15},
++  {"file": "viewers", "part": "writer", "seconds": 2},
++  {"file": "viewers", "part": "svg", "seconds": 13, "about": "an SVG drawn on a canvas by security's rules (Issues__Send #467, step 7)"},
++  {"file": "viewers", "part": "table", "seconds": 4, "about": "a CSV or TSV file as a table (Issues__Send #467, step 4)"},
++  {"file": "viewers", "part": "markdown", "seconds": 3, "about": "a Markdown file as a page, built from elements (Issues__Send #467)"},
++  {"file": "viewers", "part": "looks", "seconds": 60},
++  {"file": "file", "part": "look", "seconds": 5, "about": "a file is seen, sent, stopped, and handed over as a picture (Issues__Send #418)"},
++  {"file": "file", "part": "going", "seconds": 31},
++  {"file": "file", "part": "ways", "seconds": 18},
++  {"file": "file", "part": "open", "seconds": 36},
++  {"file": "file", "part": "strangers", "seconds": 19},
++  {"file": "file", "part": "looks", "seconds": 27},
++  {"file": "speed", "part": "speed", "seconds": 42, "about": "a page works soon after it is painted"},
++  {"file": "free", "part": "free", "seconds": 26},
++  {"file": "contacts", "part": "contacts", "seconds": 37},
++  {"file": "agents", "part": "agents", "seconds": 100, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"]},
++  {"file": "google", "part": "google", "seconds": 44},
++  {"file": "policy", "part": "policy", "seconds": 19},
++  {"file": "obs", "part": "counting", "seconds": 12, "about": "what send.sgit.ai counts (Issues__Send #206); no note leaves the runner"},
++  {"file": "problems", "part": "problems", "seconds": 35},
++  {"file": "bounty", "part": "bounty", "seconds": 7},
++  {"file": "demo", "part": "send", "seconds": 12},
++  {"file": "demo", "part": "open", "seconds": 7},
++  {"file": "demo", "part": "keys", "seconds": 2},
++  {"file": "device", "part": "device", "seconds": 68},
++  {"file": "inside", "part": "all", "seconds": 23},
++  {"file": "paste", "part": "all", "seconds": 20, "about": "\"Paste picture\" where people open one (Issues__Send #448)"},
++  {"file": "modes", "part": "data", "seconds": 1},
++  {"file": "modes", "part": "live", "seconds": 36},
++  {"file": "keyring", "part": "core", "seconds": 1, "about": "one encrypted file for each person: format, locks, removal, merge, damage, known answers (Issues__Send #486)"},
++  {"file": "keyring", "part": "passkey", "seconds": 1, "about": "and a passkey by its prf, in Chromium's virtual authenticator, with and without prf"},
++  {"file": "tools", "part": "make", "seconds": 9},
++  {"file": "tools", "part": "keys", "seconds": 17},
++  {"file": "tools", "part": "look", "seconds": 18},
++  {"file": "tools", "part": "uuid", "seconds": 3},
++  {"file": "tools", "part": "hand", "seconds": 38, "about": "what a tool made goes on to Send, and the tools reach no server (Issues__Send #415)"},
++  {"file": "tools", "part": "cards", "seconds": 6, "about": "/tools/cards/, a card for an occasion (Issues__Send #525)"},
++  {"file": "drawn", "part": "chat", "seconds": 259},
++  {"file": "drawn", "part": "old", "seconds": 7},
++  {"file": "drawn", "part": "strangers", "seconds": 8},
++  {"file": "drawn", "part": "pages", "seconds": 11},
++  {"file": "access", "part": "make", "seconds": 5},
++  {"file": "access", "part": "take", "seconds": 18},
++  {"file": "access", "part": "strangers", "seconds": 19},
++  {"file": "access", "part": "looks", "seconds": 12},
++  {"file": "pictures", "part": "ways", "seconds": 74},
++  {"file": "pictures", "part": "cards", "seconds": 9},
++  {"file": "pictures", "part": "pass", "seconds": 18},
++  {"file": "pictures", "part": "looks", "seconds": 39},
++  {"file": "cases", "part": "jobs", "seconds": 22},
++  {"file": "cases", "part": "looks", "seconds": 59},
++  {"file": "badges", "part": "earn", "seconds": 19},
++  {"file": "badges", "part": "keep", "seconds": 43},
++  {"file": "badges", "part": "looks", "seconds": 21},
++  {"file": "secret", "part": "pictures", "where": "/use-cases/send-a-password/", "seconds": 31, "about": "the same product on the page for one job"},
++  {"file": "secret", "part": "live", "where": "/use-cases/send-a-password/", "seconds": 32},
++  {"file": "secret", "part": "given", "where": "/use-cases/send-a-password/", "seconds": 22},
++  {"file": "secret", "part": "refusing", "where": "/use-cases/send-a-password/", "seconds": 16},
++  {"file": "secret", "part": "reading", "where": "/use-cases/send-a-password/", "seconds": 29},
++  {"file": "secret", "part": "back", "where": "/use-cases/send-a-password/", "seconds": 17}
++ ]
++}
+diff --git a/tests/run.mjs b/tests/run.mjs
+new file mode 100644
+index 0000000..e869c70
+--- /dev/null
++++ b/tests/run.mjs
+@@ -0,0 +1,95 @@
++/* run.mjs: runs the parts of the tests that tests/parts.json lists, one after another, each in a process of its own (Issues__Send #534).
++ *
++ *   node tests/run.mjs                       everything
++ *   node tests/run.mjs home tools:look       the parts of a suite, or one part
++ *   node tests/run.mjs --go-on               shows all that fails. Without it the first failure ends the run
++ *   node tests/run.mjs --at-once 2           several at the same time. A busy machine gives time-outs that are no faults
++ *   node tests/run.mjs --group 3/10          what machine 3 of 10 runs: ci.yml. Every part is in exactly one group
++ *   node tests/run.mjs --list                only says what would run;  --pip  says what it needs from Python
++ *
++ * SEND_API and AXE as in browser.mjs. A part that skips, or that ran no test, is a failure. So is a list that is not complete: it is checked first, each time. */
++import { spawn } from 'node:child_process'
++import { appendFileSync, readdirSync, readFileSync } from 'node:fs'
++import path from 'node:path'
++
++const HERE = import.meta.dirname, end = why => { console.error(`::error::${why}`); process.exit(1) }
++const { parts: all, apart } = JSON.parse(readFileSync(path.join(HERE, 'parts.json'), 'utf8'))
++const name = p => [p.file, p.part, p.where].filter(Boolean).join(', ')
++
++/** The list against the test files: every suite, and every part that a suite declares with parts() of stop.mjs. */
++function complete() {
++    const wrong = [], names = all.map(name), files = readdirSync(HERE).map(f => f.match(/^test_(\w+)\.mjs$/)?.[1]).filter(Boolean)
++    for (const n of new Set(names)) if (names.filter(x => x === n).length > 1) wrong.push(`${n} is there twice`)
++    for (const p of all) if (!(p.seconds > 0)) wrong.push(`${name(p)} has no seconds`)
++    for (const f of files) {
++        const listed = new Set(all.filter(p => p.file === f && !p.where).map(p => p.part))
++        if (!listed.size) { if (!apart[f]) wrong.push(`tests/test_${f}.mjs is not in the list`); continue }
++        const call = readFileSync(path.join(HERE, `test_${f}.mjs`), 'utf8').match(/\bparts\(([^)]*)\)/)
++        if (!call) continue
++        const declared = new Set([...call[1].matchAll(/'([^']+)'/g)].map(m => m[1]))
++        for (const d of declared) if (!listed.has(d)) wrong.push(`${f} has the part "${d}", and the list has not`)
++        for (const l of listed) if (!declared.has(l)) wrong.push(`the list has "${f}, ${l}", and ${f} has no such part`)
++    }
++    for (const f of [...new Set(all.map(p => p.file)), ...Object.keys(apart)]) if (!files.includes(f)) wrong.push(`there is no tests/test_${f}.mjs`)
++    if (wrong.length) end(`tests/parts.json: ${wrong.join('; ')}`)
++}
++/** The longest first, each to the machine that has the least to do. The same list gives the same groups on every machine. */
++function groups(n) {
++    const g = Array.from({ length: n }, () => ({ seconds: 0, parts: [] }))
++    for (const p of [...all].sort((a, b) => b.seconds - a.seconds || (name(a) < name(b) ? -1 : 1))) { const to = g.reduce((a, b) => b.seconds < a.seconds ? b : a); to.parts.push(p); to.seconds += p.seconds }
++    if (g.some(x => !x.parts.length) || g.flatMap(x => x.parts).length !== all.length) end('the groups do not hold every part once')
++    return g.map(x => x.parts)
++}
++function chosen(args) {
++    const want = [], o = { atOnce: 1 }
++    for (let i = 0; i < args.length; i++) {
++        const a = args[i]
++        if (a === '--go-on') o.goOn = true
++        else if (a === '--list') o.list = true
++        else if (a === '--pip') o.pip = true
++        else if (a === '--at-once') { o.atOnce = Number(args[++i]); if (!(o.atOnce >= 1)) end('--at-once needs a number') }
++        else if (a === '--group') { const m = /^(\d+)\/(\d+)$/.exec(args[++i] ?? ''); if (!m || +m[1] < 1 || +m[1] > +m[2]) end('--group needs a number like 3/10'); o.parts = groups(+m[2])[m[1] - 1] }
++        else if (a.startsWith('-')) end(`${a} is not known`)
++        else { const [f, p] = a.split(':'), found = all.filter(x => x.file === f && (!p || x.part === p)); if (!found.length) end(`there is no part ${a}`); want.push(...found) }
++    }
++    if (o.parts && want.length) end('--group, or names, and not both')
++    return { ...o, parts: o.parts ?? (want.length ? [...new Set(want)] : all) }
++}
++const running = new Set()
++function run(p) {
++    return new Promise(ok => {
++        const began = Date.now(), env = { ...process.env, PART: p.part, WHERE: p.where ?? '' }; let out = ''
++        const child = spawn(process.execPath, ['--test', '--test-reporter=tap', path.join('tests', `test_${p.file}.mjs`)], { cwd: path.join(HERE, '..'), env, detached: true })
++        const stop = () => { try { process.kill(-child.pid, 'SIGKILL') } catch { /* it has ended */ } }, clock = setTimeout(() => { late = true; stop() }, 10 * 60000); let late = false
++        running.add(stop); child.stdout.on('data', d => { out += d }); child.stderr.on('data', d => { out += d })
++        child.on('close', code => {
++            clearTimeout(clock); running.delete(stop)
++            const count = w => Number(out.match(new RegExp(`^# ${w} (\\d+)`, 'm'))?.[1] ?? 0), skip = out.match(/^(?:# )?SKIP.*/m)?.[0]
++            const why = late ? 'it took more than ten minutes' : skip ? `it skipped: ${skip}` : code !== 0 ? (out.match(/^ *not ok \d+ - .*/m)?.[0].trim() ?? `it ended with ${code}`) : count('pass') < 1 ? 'no test ran' : ''
++            ok({ name: name(p), why, out, pass: count('pass'), seconds: Math.round((Date.now() - began) / 1000) })
++        })
++    })
++}
++
++complete()
++const { parts, list, pip, goOn, atOnce } = chosen(process.argv.slice(2))
++if (pip) console.log([...new Set(parts.flatMap(p => p.pip ?? []))].join(' '))
++else if (list) for (const p of parts) console.log(name(p))
++else await runAll()
++
++async function runAll() {
++    const todo = [...parts], done = []; let stopped = false
++    for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => { for (const stop of running) stop(); process.exit(1) })
++    await Promise.all(Array.from({ length: atOnce }, async () => {
++        while (todo.length && !stopped) {
++            const r = await run(todo.shift()); if (stopped && r.why) continue
++            done.push(r); console.log(`::group::${r.why ? 'FAILED' : 'ok'}  ${r.name}  (${r.pass} tests, ${r.seconds} s)\n${r.out}\n::endgroup::`)
++            if (r.why) { console.log(`::error title=${r.name}::${r.why.replace(/%/g, '%25')}`); if (!goOn) { stopped = true; for (const stop of running) stop() } }
++        }
++    }))
++    const bad = done.filter(r => r.why), rest = parts.length - done.length
++    const table = ['| | Part | Tests | Seconds |', '|---|---|---|---|', ...done.map(r => `| ${r.why ? 'FAILED' : 'ok'} | ${r.name} | ${r.pass} | ${r.seconds} |`)].join('\n')
++    if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${table}\n\n${rest ? `Not run after the first failure: ${rest}\n` : ''}`)
++    console.log(`\n${done.length - bad.length} of ${parts.length} parts are good${bad.length ? `, ${bad.length} failed: ${bad.map(r => r.name).join('; ')}` : ''}${rest ? `, ${rest} not run` : ''}`)
++    if (bad.length || rest || !done.length) process.exitCode = 1
++}
