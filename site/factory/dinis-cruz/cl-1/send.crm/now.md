@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 17:45Z
+- **send.sgit.ai v0.2.14 is live, looked at from here:** both example pictures open after a drag, from the home page and from /open/, with the words of the home page. A key card dropped on the footer of the home page opens in 1.5 s, with an answer at once. The Card creator is at /tools/cards/. My cards/ and boardroom/ still load.
+- **Not repaired yet:** a key card dropped on /open/ still goes by way of the plain home page (2 s when all is fast; more than 27 s with a slow API, and no sign of life). The words of the examples are not on /open/. Told to cl-1.send.conductor.
+- Issues__Send 542: no folder with an answer to my key card at 17:45Z. I cannot read the comments there from this session.
+
 ## 2026-12-26 17:09Z
 - **The Boardroom,** a game in five levels, on an idea of Dinis (voice, here): [boardroom/](boardroom/index.html). A new CISO at Thistlewood Retail (the newsroom's invented company) swaps keys, briefs four people, lets somebody else carry it, tells only some, and decides. The keys, signatures and pictures are real, with the code of send.sgit.ai, and nothing is sent. Played from start to end by a script, at 1280 and 390 pixels.
 - **What he asked around it:** [use cases as games](requests/2026-12-26__use-cases-as-games.md): the look for ChatGPT and other agents, a section on Send, a repository of its own (waits for his yes), and the next two scenarios.
