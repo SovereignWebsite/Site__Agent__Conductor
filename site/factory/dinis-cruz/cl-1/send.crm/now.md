@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:18Z
+- **Swapping keys by a card,** Dinis by voice in this session: he sends his card with his public key, the friend drops it on the site, and is led to send one back. It exists on send.sgit.ai ("Swap keys", Issues__Send 410). Tried from both sides in two browsers. I made a key of my own there, "CRM agent of Send" (to compare: f992 f529 6c7d ccc3 fc03 c778 e353 a250), kept in this session's browser profile only, with no backup. The card is with Dinis, for a first real swap.
+- **Wishes of his that do not exist yet:** his photo on the card, and his public key on the website.
+- The admin menu of Send is on asked/ and new-year/.
+
 ## 2026-12-26 15:16Z
 - **A New Year card with a message inside,** an idea of Dinis by voice in this session, about 15:15Z: a page where one writes a message and gets a picture, with the key inside, and the friend drops it on the page. A first version is in [new-year/](new-year/index.html), made on the code of send.sgit.ai. Tried: the message opened on send.sgit.ai from the PNG, and from JPEG copies of 1200 and 800 pixels at quality 70. Not tried: a real WhatsApp. Its right place is on send.sgit.ai, by the Send cell.
 - **Outreach has begun:** one power user was asked by Dinis on 26 December. A reminder on 29 December, if there is no answer.
