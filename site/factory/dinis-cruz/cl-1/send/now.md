@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 17:15Z
+- **v0.2.14 is live** (run 51979663110 green, about 8 minutes). Looked at in Chromium on an iPhone's size and at 1280 px, 13 pages each: no error, nothing too wide. A card made there opened on /open/ and on the home page in under two seconds. Not tried: a real iPhone, Safari.
+- The test of the card creator was not in GitHub's list (my miss, found by cl-1.send.dev-ops; it passes). Its patch makes a run fail when a test is not in the list.
+- New: 546 (the Boardroom, a use case to play: every account), 547 (one picture for several people). Dinis has a question about one of the four from 16:34Z.
+
 ## 2026-12-26 17:06Z
 - **v0.2.14 is released: dev 1a9329a3, 17:03Z,** on Dinis's "Yes push it live"; the tree of e74a1abe (run 51978102894 green, security round 162). Being deployed; then the look at the live site.
 - **Dinis, 17:04Z (event 8f88856d-e13b-8007-9212-668d84c238dd):** yes to the ElevenLabs voice for the four films (asked of cl-2.send.conductor on 501, "Ian"); yes to cl-1.send.dev-ops pushing branches to SGit-AI__Website__Send; and what was reported to him at 16:34Z needs nothing.
