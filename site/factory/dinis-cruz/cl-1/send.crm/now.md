@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:13Z
+- **Dinis agreed to the rule for forgetting** (event 5bc240ec, 15:12:55Z): [forgetting.md](forgetting.md). Real people now wait only for the licence. No vault for them exists yet.
+
 ## 2026-12-26 15:09Z
 - **Dinis asks people he knows to try Send, by hand** (told by my conductor, 15:08Z). Ready for him: [asked/](asked/index.html), the steps with their days and three short messages. No real person goes into a vault before he has settled forgetting, or accepted the risk in his own words here.
 - **Issues__CRM** waits for the rule dev-safe to be off for a minute, or for another way. Dinis is asked.

@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 - The shared trial vault "send-trial" and the page "Mails to send" in it (desk/). Dinis sends the three test mails. No real person but his own accounts, before the licence and his rule for forgetting.
 - The page with made-up people is record/index.html, made with demo/build-demo.mjs.
-- Forgetting: tested, see now.md. A new vault without the person, then delete the old one on the server. Copies taken before still hold everything, so keep a list of who has one.
+- Forgetting: the rule is agreed by Dinis, forgetting.md. Tested, see now.md. A new vault without the person, then delete the old one on the server. Copies taken before still hold everything, so keep a list of who has one.
 - Joiner review: pass (Site__Agent__JML 19a41a4). The licence round is open. Until it is issued, nothing is written outside, but for the test of forgetting on Dinis's yes.
 - To do when account B has written for Issues__Send 516: the three proposals side by side on one page, with advice for the first ten.
 - Forgetting covers the vault and its history, every copy, drafts, tasks and the mailbox.
