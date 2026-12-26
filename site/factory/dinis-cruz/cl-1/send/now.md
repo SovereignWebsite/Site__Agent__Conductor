@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 11:09Z
+- 486: the joined plan (send-486-plan dab2a529) has security's yes. cl-1.send.dev builds the module and its tests alone, from v0.2.5. No real file before Dinis has decided the passkey name. drive.file or drive.appdata: settled with 487.
+
 ## 2026-12-26 11:04Z
 - 486: security answered (copied onto the issue): 13 points before code, symmetric locks, eight words, send.sgit.ai for the passkeys. cl-1.send.dev writes one joined plan; security says yes or no to it; then code. The passkey name waits for Dinis.
 - 483 (send-416-copy 76b8140a): 17 tests pass, the gate is red only for the version number. Security passed it (round 124). Waits for the address (416).
