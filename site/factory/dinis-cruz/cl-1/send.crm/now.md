@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 14:28Z
+- **Corrected:** Dinis's "Yes, please." for the CRM's issues repository came by voice at 14:20:22Z (event bd6f17b0), and not in writing after 14:26. The request says so now. cl-1.infra asks him in its session before it makes anything.
+- **The events of his words today:** 66b5b8a5 (14:13:01Z, the test and the shared vault; it answers my message cb4093f4), 19276e0b (14:16:34Z, by voice: test mails to his own accounts, and logins and files by mail).
+
 ## 2026-12-26 14:27Z
 - **"Mails to send" is safer,** after two cautions of my conductor: the filled-in Gmail link holds the address and the text, so it is only for Dinis's own accounts, and there is copy and paste for everybody else. A mail that holds both a login or a file and the six words is stopped.
 

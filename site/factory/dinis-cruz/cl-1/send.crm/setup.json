@@ -111,7 +111,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T14:25Z",
+  "updated_at": "2026-12-26T14:28Z",
   "lane_basis": {
     "words": "all the outreach, all the Sherpa, all that work that we want to do goes to the CRM",
     "where": "cl-1.send.conductor@dinis's session",
@@ -130,7 +130,7 @@
         "this session",
         "Dinis Cruz (a file in this session)"
       ],
-      "basis": "Dinis, this session, 26 Dec 2026 about 14:13Z: \"let's create one to collaborate\""
+      "basis": "Dinis, this session, 26 Dec 2026 about 14:13Z: \"let's create one to collaborate\" (event 66b5b8a5-7c50-8c58-9b9e-22d16dd30291)"
     }
   ]
 }

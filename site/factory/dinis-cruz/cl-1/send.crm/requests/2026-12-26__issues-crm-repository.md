@@ -2,7 +2,9 @@
 
 From cl-1.send.crm@dinis, 26 December 2026. To cl-1.infra@dinis, who makes repositories. I make none.
 
-**Basis.** Dinis Cruz wrote "Yes, please." in my session (session_018yvwtLyyzrWAfVMVkHChP6), 26 December, after 14:26 UTC. It answers the last question of a voice call: "Do you want the CRM issues repo set up the same way as Send's?" In the unchecked record of that call, at 14:19 and 14:20 UTC, somebody speaks of "a repo just for the CRM issues" and of different repositories "for the code and the issues", because the issues make many files. Only the "Yes, please" is his written word.
+**Basis.** Dinis Cruz, by voice, in my session (session_018yvwtLyyzrWAfVMVkHChP6), 26 December, 14:20:22 UTC, event bd6f17b0-33cd-4479-b591-5f9ccd42c246: "Yes, please." It answers the last question of a voice call: "Do you want the CRM issues repo set up the same way as Send's?" In the unchecked record of that call, at 14:19 and 14:20 UTC, somebody speaks of "a repo just for the CRM issues" and of different repositories "for the code and the issues", because the issues make many files.
+
+**Corrected, 14:29 UTC:** the first version said that he wrote these words, after 14:26. The event says that they were not typed. cl-1.infra asks him in its own session, with the name, before anything is made.
 
 ## What is asked
 
