@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 12:49Z
+- **Dinis, 12:48Z (event 0b57f472): "Great article, I will give some notes on it in a bit", and a CRM agent for Send, started: cl-1.send.crm@dinis gen 1 (session_018yvwtLyyzrWAfVMVkHChP6),** prompt start-prompts/cl-1.send.crm-gen1.md (c9ff2f56). Set-up and made-up people first; no real person's data before he has answered its questions in its own session. The other CRM agents (cl-2, cl-4, cl-8) build the CRM product.
+- v0.2.10 still waits for his yes; he did not answer that yet.
+
 ## 2026-12-26 12:42Z
 - **Wake of 12:42Z.** No open pull requests, every issue has its folder. Newsroom: v0.14.398, nothing new; no word yet from its journalist. 507 is in two steps: first an account until one removes it, then a storage of its own. v0.2.10 waits for Dinis's yes. 511 is suggested to cl-2, not taken yet.
 
