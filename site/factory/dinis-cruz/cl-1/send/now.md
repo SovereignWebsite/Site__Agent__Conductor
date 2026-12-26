@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 15:21Z
+- Dinis, about 15:14Z: pages for him must live inside an admin area, with a way back and a way to find them. **send/menu/ is the one menu of the admin pages; a new page for him goes into menu.json the same day.**
+- Taken in from cg-1.send.design: the three steps (498, PR 523), the control centre to click (521, PR 524). The second waits for his look. cl-1.send.website builds the three steps, then the New Year card (525, live by 29 December).
+- v0.2.14 is 4b961fcf: security passed up to c53d7e32, the rest is one link in Admin. Run being waited for.
+- cl-1.send.crm: he agreed to the rule for forgetting (its session, 15:12:55Z). Account B advises honest words: what was removed, what may remain. Passed on.
+
 ## 2026-12-26 15:13Z
 - **Dinis, typed, 15:11:07Z (event 56470a5a): drop the passphrase; only a long key as a picture of its own, a public key, or the key inside the same picture, which has to say so very visibly.** New: 522, now. 281 is overtaken. Order: the look of the four pictures (cl-2), the plan (cl-1.send.dev), security, then code. Question to him: the words of one's own key (backup, account) become a picture too?
 - v0.2.14 is c53d7e32 (own words on both pages, by cl-1.send.dev): security reads the last commit. v0.2.13 waits in GitHub's queue.
