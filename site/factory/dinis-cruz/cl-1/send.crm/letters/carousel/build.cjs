@@ -10,5 +10,6 @@ const { chromium } = require('playwright'), fs = require('fs'), out = process.ar
   for (const i of [1, n]) console.log(`page ${i} is itself a card that opens:`, await p.evaluate((s) => m.readBack(s).catch((e) => e.code || e.message), fs.readFileSync(`${out}/${String(i).padStart(2, '0')}.png`).toString('base64')));
   { const { execFileSync } = require('child_process'); execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${out}/${n}.png`, '-vf', 'scale=800:-2', '-q:v', '6', `${out}/small.jpg`]); console.log(`page ${n} as a JPEG of 800 pixels opens:`, await p.evaluate((s) => m.readBack(s).catch((e) => e.code || e.message), fs.readFileSync(`${out}/small.jpg`).toString('base64'))); fs.unlinkSync(`${out}/small.jpg`); }
   fs.writeFileSync(`${out}/descriptions.txt`, (await p.evaluate(() => m.facts.words)).map((w, i) => `${i + 1}. ${w.join('. ').replace(/\.\./g, '.')}`).join('\n') + '\n');
+  fs.writeFileSync(`${out}/alice-card.png`, Buffer.from((await p.evaluate(() => m.aliceCard())).split(',')[1], 'base64'));
   await p.pdf({ path: `${out}/all.pdf`, width: '1080px', height: '1350px', printBackground: true }); await b.close();
 })().catch((e) => { console.log('NO', e.message.slice(0, 400)); process.exit(1); });
