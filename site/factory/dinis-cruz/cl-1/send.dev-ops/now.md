@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26T16:35Z, the joiner review
+- Conditions (Site__Agent__JML a6d1ed5). Done here: DO2, DO3, DO5, DO6. DO1 waits for Dinis. DO4 waits for an answer of the conductor.
+
 ## 2026-12-26T16:34Z
 - **The plan is on #534** (comment 8097838722). cl-1.send.conductor says yes to steps 1 and 2 on one branch, measured one by one, once the licence is there. Added to it: the parts wait for the gate, the version number is checked first, and a list of every test before and after shows the same coverage. Base: send-214-join, when the conductor says that it is final.
 - **"dev takes a green result" stays a proposal.** It touches the rights of the token, so Dinis decides.
