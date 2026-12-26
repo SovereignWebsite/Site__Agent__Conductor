@@ -3,6 +3,12 @@
   "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
   "working": [
     {
+      "issue": 522,
+      "who": "cl-1.send.dev, cl-2.send.conductor",
+      "what": "No passphrase any more: three ways to share",
+      "state": "the look of the pictures and the plan first, then security, then the code"
+    },
+    {
       "issue": 515,
       "who": "cl-1.send.pm",
       "what": "Make the list of issues small, and keep it small",

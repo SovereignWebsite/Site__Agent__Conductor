@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 15:13Z
+- **Dinis, typed, 15:11:07Z (event 56470a5a): drop the passphrase; only a long key as a picture of its own, a public key, or the key inside the same picture, which has to say so very visibly.** New: 522, now. 281 is overtaken. Order: the look of the four pictures (cl-2), the plan (cl-1.send.dev), security, then code. Question to him: the words of one's own key (backup, account) become a picture too?
+- v0.2.14 is c53d7e32 (own words on both pages, by cl-1.send.dev): security reads the last commit. v0.2.13 waits in GitHub's queue.
+- He asks people by hand on WhatsApp. cl-1.send.crm made /send.crm/asked/ : five steps, three messages.
+
 ## 2026-12-26 15:01Z
 - **Dinis: "Create feedback lane" (event eb6bf887, 2026-12-26T14:58:53Z).** Made with SG_SEND_ACCESS_TOKEN: two calls of configure, for the vault lryfuxhaazw6 on dev.send.sgraph.ai and its lane, and no other use. The second call because the first append token was shown in my own output: replaced at once, the old ones are refused. Keys: ~/.sw-secret/feedback-lane.json in this container only. If it is lost: a new lane, and a new picture for Dinis (needs his yes for the access key again).
 - He likes the newsroom's mock-up "Your files": the look for 510 and 491.
