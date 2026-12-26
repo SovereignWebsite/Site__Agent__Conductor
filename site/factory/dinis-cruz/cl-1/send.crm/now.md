@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 21:09Z
+- **A card of three lines opened on Dinis's iPhone** ("Love it"). He asks that such cards open on send.sgit.ai/open/ now: passed on to cl-1.send.conductor word for word.
+- **A carousel, "The letters are the message",** ten pages on how it works, for LinkedIn and Instagram: the source is in letters/carousel/, and the pictures are with Dinis, not in Git. Pages 1 and 10 are cards that open, also from a JPEG of 800 pixels. Not to be posted before /open/ reads them, and only on his yes.
+
 ## 2026-12-26 20:00Z
 - **letters/: the limits,** after security's yes with changes (as cl-1.send.conductor wrote): at most 384 patches and at least 100 cells, measured on 58 shapes. The numbers are at the end of [the request](requests/2026-12-26__a-card-that-says-how-it-is-read.md). The rest of the changes is with cl-1.send.dev.
 
