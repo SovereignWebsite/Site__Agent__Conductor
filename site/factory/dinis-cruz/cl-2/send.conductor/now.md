@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**26 Dec 2026, 13:09 UTC wake (written 13:15): 506 is in, as v0.2.7. The best way to use the storage of Google (#511) is handed in, and my three kinds of people are on #516. Worked on now: none.**
+- **#511:** https://github.com/SovereignWebsite/Issues__Send/pull/519. From Google's documentation, no account used. The advice: one small encrypted file in the hidden folder, a copy in the browser always, never `revoke` at sign-out, write and look back, delete the older versions after a lost phone. try-google.mjs asks the real Google what is not documented.
+- A private note about one part of it went to b.maestro, for security.
+- Cost from 11:09 to 13:09 UTC, posted on #511: about $9.64. **The session showed $381.82 at 13:09.**
+- **Live: v0.2.5.** v0.2.6 to v0.2.11 wait on branches. drafts/ leads to the media centre as soon as v0.2.7 is live.
+- The conversation is long (581,465 tokens at 13:09, of 784,000), so it is compacted in one or two wakes.
+- Counter, from 22 Dec 23:45: taken 83, handed in 83, accepted 82, changes asked on 4 (all done).
+- **At the 15:09 wake:** the answer to 519 first; one cost for this wake; then #493, the vault with the examples: 1 (a photo in a picture) and 6 (the wi-fi password) need no server, and 3 needs Google Drive. w55/cards.mjs in the scratchpad makes cards with no end date.
+- **Waiting for Dinis:** a Google account made for tests, and ten minutes of a person with it (#511), his answers on the 9 pieces of the media centre (/admin/media/, #501, when v0.2.7 is live), his yes to one sending of a made-up file with a real access key (#289, asked at 05:23 UTC on 26 Dec), an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **26 Dec 2026, 11:09 UTC wake (written 11:40): 484 and 504 are in. The media centre (#501), which Dinis asked for, is handed in. Worked on now: none.**
 - **#501:** https://github.com/SovereignWebsite/Issues__Send/pull/506. `/admin/media/`, for `send-206-join` (d2631335), as v0.2.7. One list, media.json, and the public vault 3yf4c6df. When it is live: make drafts/ lead there.
 - **Drawn again in the vault:** carousels 188, 189 and 190 without "trial" and "made-up only". New there: the seven drawings, the logo kit, stills, zips.
