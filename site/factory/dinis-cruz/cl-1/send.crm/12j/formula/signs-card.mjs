@@ -31,7 +31,7 @@ function under(b) {
         box(x - w * .66, y - h - 5 * k, w * 1.32, 8 * k, wall); path([[x - w * .5, y - h - 4 * k], [x, y - h - 40 * k], [x + w * .5, y - h - 4 * k]], roof); dot(x, y - h - 42 * k, 5 * k, wall) }
     chimney(300, 1622, .95); chimney(1010, 1606, 1.1); chimney(560, 1634, .9); chimney(1330, 1628, .95)
     house(205, 1616, 210, hue, [.16, .5]); house(415, 1632, 190, roof, [.2, .52]); house(605, 1636, 200, hue, [.3]); house(805, 1622, 140, roof, [.24]); house(945, 1604, 200, hue, [.14, .48]); house(1145, 1640, 130, roof, [.3]); house(1275, 1624, 150, hue, [.2, .5])
-    // Almond blossom, from the hills behind Loulé.
+    // Almond blossom, from the hills of the Algarve.
     const flower = (x, y, r, a) => { for (let i = 0; i < 5; i++) { const t = a + i * TAU / 5; dot(x + r * .62 * Math.cos(t), y + r * .62 * Math.sin(t), r * .46, mix(pale, night ? glow : hue, night ? .1 : .16)) } dot(x, y, r * .3, mix(glow, hue, .15)); for (let i = 0; i < 5; i++) { const t = a + .6 + i * TAU / 5; dot(x + r * .42 * Math.cos(t), y + r * .42 * Math.sin(t), r * .07, dark) } }
     const wood = night ? mix(dark, glow, .3) : mix(dark, glow, .25), twig = (pts, w) => pts.slice(1).forEach((p, i) => line([pts[i], p], wood, w * (1 - i / pts.length)))
     twig([[-10, 1390], [48, 1310], [70, 1210], [128, 1120], [140, 1030]], 20); twig([[70, 1210], [40, 1130], [52, 1080]], 11); twig([[48, 1310], [120, 1270], [170, 1210]], 12)
