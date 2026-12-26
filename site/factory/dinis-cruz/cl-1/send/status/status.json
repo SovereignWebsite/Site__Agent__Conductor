@@ -3,6 +3,12 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 476,
+   "who": "cl-1.send.conductor",
+   "what": "One person with no contacts yet, and every page on a small phone (291, by account B)",
+   "state": "made, being checked as v0.2.3"
+  },
+  {
    "issue": 474,
    "who": "cl-2.send.conductor",
    "what": "All ways to send a password you made, side by side; and when Google says no or not now (473)",

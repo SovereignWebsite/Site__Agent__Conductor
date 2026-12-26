@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 02:45Z
+- **Wake of 02:42Z.** cl-2 looked at all 70 pages of the live v0.2.0: all ways work, four small faults on small screens (pull request 477, taken in). 476 of cg-1.send.design taken in and made. Both joined as **v0.2.3** (e4f4355c, send-203-join, on v0.2.2). Run 51885801505 and security under way; needs his yes. Newsroom: v0.14.398, nothing new.
+- **v0.2.2 waits for Dinis's yes** (release202.sh).
+
 ## 2026-12-26 00:52Z
 - **v0.2.2 (c1a1ba65) is green, all jobs (run 51872870200), and passes security (round 116). It holds v0.2.1 and waits only for Dinis's yes** (release202.sh, base f4b6e4b5).
 
