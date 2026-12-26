@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:14Z
+- **cl-1.send.pm has Dinis's yes (in its session, about 14:10Z): curator of the issues, one wake a day (06:13Z), and he wants it to look after how issues are made, the ontology and the taxonomy.** Six old requests are closed. It sends me proposals for ontology/. So on my wakes step 2 (new issues) is mostly its work now.
+
 ## 2026-12-26 14:10Z
 - **Dinis: "Yes put it live" (event ba4da5a8 2026-12-26T14:09:58.488Z), after the question "Shall I put v0.2.12 live?", with his quotes in the article named in it. v0.2.12 pushed to dev at 14:10Z (c426798f),** run 51959141455. Then the look as a visitor, and notes on 501, 487, 467, 179, 511, 312.
 - 486/507: the encrypted key works inside an account (send-507-accounts cf674494), with security. Then the passkey, and the Google way.
