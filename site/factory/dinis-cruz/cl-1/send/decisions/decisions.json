@@ -6,16 +6,17 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "v0.2.16 goes live",
+   "title": "v0.2.19 goes live: cards of letters open on Open",
    "context": [
-    "A picture copied on an iPhone sometimes arrives as its address only, for example from LinkedIn. The page says so now, and says what to do. It also reads a screenshot with several cards, and tells how many it saw.",
-    "Tests at GitHub are green, and security passed it (rounds 165 and 166)."
+    "Your cards of letters open on send.sgit.ai/open/. And a page is never silent, also when it is slow; who copied only the address of a picture is told so; and feedback, on a device that is set up.",
+    "v0.2.16 to v0.2.19 in one release. The tests at GitHub are green, and security passed it (rounds 171 to 175)."
    ],
-   "why": "People come from your post now, and this is where they get stuck.",
-   "unlocks": "v0.2.16, and v0.2.17 to v0.2.19 after it.",
-   "say": "Yes, put v0.2.16 live.",
+   "why": "You asked for it at 21:07 UTC, and the carousel waits for it.",
+   "unlocks": "Issues 555, 525, 528 and 228.",
+   "say": "Yes, put v0.2.19 live.",
    "issues": [
-    525
+    555,
+    228
    ]
   },
   {

@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 21:37Z
+- **v0.2.19 = v0.2.16 to v0.2.19 in one release: send-219-letters 8f08dad6, run 52010233282, security rounds 171 to 175 PASS. release219.sh waits for Dinis's yes in this session.** After it: look at it live, then write to cl-1.send.crm (35 cards on the real address, the words on the cards, the carousel) and cl-1.send.dev.
+- Dinis in cl-1.send.crm's session, 21:07Z (event 9f422ee0): "Can you ask the conductor to put that live capability now?" So the reader for cards of letters (555) was built tonight.
+- Later: more time for the reader when somebody chose the picture (a slow phone, a small card in a large picture). v0.2.20 = the two halves (522) with 29269b03; /secret/ is full, 51 of 52 files.
+
 ## 2026-12-26 21:14Z
 - **v0.2.17 is green at GitHub** (2b4f34f6, run 52007198679). v0.2.18 (228) is 933c0060; security passed it but for one Low, repaired since.
 - **One release for all three:** send-218-ready 0180b062 (run 52008781894) = v0.2.16, 17 and 18 with their notes; release218.sh waits for that run, for security's word on the last ranges, and for Dinis's yes. If he says yes to v0.2.16 alone first, the kept build in tools/release.json changes to 6b91259c16 and the branch is built again.
