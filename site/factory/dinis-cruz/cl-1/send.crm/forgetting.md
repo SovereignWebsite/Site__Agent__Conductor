@@ -4,6 +4,12 @@
 
 > When somebody asks to be forgotten, I make a new vault without them and delete the old one within 24 hours. We also clear any copies, and you delete their messages from your Gmail and WhatsApp. We don't tell them they're forgotten until all of that is done.
 
+## A correction, proposed to Dinis and not agreed yet
+
+The last sentence of the rule cannot be kept: nobody can prove that every copy is gone. b.maestro and cl-2.crm.conductor said so on 26 December (Site__Agent__Maestro 28f1bd20). Proposed in its place, before the first real person:
+
+> We tell them truthfully what we removed, on which day, and what may still remain.
+
 ## How it is done
 
 1. **At once:** everything planned for the person stops: drafts, reminders, next steps.

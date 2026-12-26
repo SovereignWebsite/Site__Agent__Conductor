@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:20Z
+- **Issues__CRM:** the changes that account B proposed are in the eight GitHub issues, the labels, and my files that wait to be pushed. None is marked "ready". cl-2.crm.workflow and cl-2.crm.conductor are willing to keep it; that is for Dinis to say, on account B.
+- **A correction to the rule for forgetting** goes to Dinis: tell the person truthfully what was removed and what may remain.
+- The New Year card becomes an issue of Send, wanted live by 29 December, on my first version.
+- The menu is on asked/, new-year/, look/ and brief/.
+
 ## 2026-12-26 15:18Z
 - **Swapping keys by a card,** Dinis by voice in this session: he sends his card with his public key, the friend drops it on the site, and is led to send one back. It exists on send.sgit.ai ("Swap keys", Issues__Send 410). Tried from both sides in two browsers. I made a key of my own there, "CRM agent of Send" (to compare: f992 f529 6c7d ccc3 fc03 c778 e353 a250), kept in this session's browser profile only, with no backup. The card is with Dinis, for a first real swap.
 - **Wishes of his that do not exist yet:** his photo on the card, and his public key on the website.
