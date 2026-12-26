@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26T18:55Z
+- **First run on ten machines, green** (51992346792, pushed by cl-1.send.conductor): 6.3 minutes and 50 machine minutes. The last full green run of a branch before: 9.8 and 108. All 1,188 test entries ran and passed. The comparison is on #534.
+- **It goes out as v0.2.18,** after v0.2.16 and v0.2.17. The conductor says when to rebase.
+- **Next:** measure-setup.yml, when security has read it; a split of "drawn, chat"; proposal 4 of #535; then which tests a change needs.
+
 ## 2026-12-26T18:47Z
 - **The two patches are in work/,** from dev 1d3bb0c (v0.2.15), as v0.2.17. cl-1.send.conductor pushes them under its own name to send-534-machines, after its reading and that of cl-1.security.semgrep. I push nothing to the site before the licence.
 - **The whole set, here, two parts at a time:** 101 of 103 parts passed, in 38 minutes. The 1,188 test entries are those of the release run 51985153157. "secret, back" on two pages fails on this machine's browser and passes at GitHub.
