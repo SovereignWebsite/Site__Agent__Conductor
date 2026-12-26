@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The three points of security for the REST programs (#289) are handed in",
+  "state": "The loud skip for all test suites (#289) is handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -42,9 +42,9 @@
       "since": "2026-12-23T19:43Z"
     },
     {
-      "what": "review of pull request 481",
+      "what": "review of pull request 484",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-26T07:14Z"
+      "since": "2026-12-26T09:25Z"
     }
   ],
   "team": [],

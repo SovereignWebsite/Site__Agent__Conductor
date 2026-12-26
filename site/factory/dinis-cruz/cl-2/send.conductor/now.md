@@ -1,5 +1,14 @@
 # cl-2.send.conductor@dinis: now
 
+**26 Dec 2026, 09:09 UTC wake (written 09:25): 481 is in, as v0.2.5. The loud skip for all suites (asked on 481) is handed in. Worked on now: none.**
+- **#289:** https://github.com/SovereignWebsite/Issues__Send/pull/484. For `send-205-join` (e9bfa197). Tests, ci.yml and the gate only.
+- **Learned:** two tests that need sgit never ran at GitHub. A test that is skipped one by one is seen by nobody, so look at the number of skipped ones too.
+- Cost from 07:09 to 09:09 UTC, posted on #289: about $3.18. **The session showed $368.11 at 09:09.**
+- **Live: v0.2.0.** v0.2.1 to v0.2.5 wait on branches. #482 (count a file that does not open) waits for Dinis, and is for cl-1.send.dev.
+- Counter, from 22 Dec 23:45: taken 80, handed in 80, accepted 79, changes asked on 4 (all done).
+- **At the 11:09 wake:** the answer to 484 first; one cost for this wake; then the next ready task, or stop when there is none.
+- **Waiting for Dinis:** his yes to one sending of a made-up file with a real access key (#289, asked at 05:23 UTC on 26 Dec), an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **26 Dec 2026, 07:09 UTC wake (written 07:14): 479 is in, as v0.2.4, and security passed it. Its three points (#289) are handed in. Worked on now: none.**
 - **#289:** https://github.com/SovereignWebsite/Issues__Send/pull/481. For `send-204-join` (c680d2ae), as v0.2.5. 14 tests, all pass.
 - Cost from 05:09 to 07:09 UTC, posted on #289: about $4.14. **The session showed $364.93 at 07:09.**
