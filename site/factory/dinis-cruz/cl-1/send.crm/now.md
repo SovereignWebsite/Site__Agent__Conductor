@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 16:23Z
+- **The swap is complete:** Dinis opened a secret for his own key, with the key of the trial vault in it ("that worked!!!!"). The vault opens in the live CRM.
+- **He asks for vault keys as a kind of their own in Send:** [the request](requests/2026-12-26__vault-key-in-a-picture.md), to cl-1.send.conductor, with new drawings for the design team.
+- **A second video of his:** a key card dropped on /open/ arrives late on the home page, with no sign of life on the way. Reproduced, and reported.
+
 ## 2026-12-26 15:52Z
 - **From cl-1.send.conductor:** the pages that hang are Issues__Send 528, and v0.2.14 waits for it. Planned for v0.2.14 too: example pictures that open when dragged, and the card creator on /tools/cards/. At this time send.sgit.ai is still v0.2.13.
 - Dinis measured 16 open connections of Chrome and no port in TIME_WAIT, and says that flushing Chrome's socket pools "might have done the trick". Whether the 16 is from before or after the flush is not known.
