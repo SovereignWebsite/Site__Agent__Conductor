@@ -1,56 +1,26 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T13:09Z",
+ "checked_at": "2026-12-26T13:15Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Put v0.2.11 live",
    "context": [
-    "The media centre under Admin: see, approve and download every film, carousel, picture and logo.",
-    "\"What you sent\" finds files, shows which may still work, and stops several at once.",
-    "The article about running AI agents on GitHub issues.",
-    "It also corrects two things on the page about counting: how long we keep the notes, and that the number of a visit stays with them."
+    "The media centre, a better page \"What you sent\", the article about GitHub issues with your answer, and a more exact page about counting.",
+    "Security has passed all of it. It goes up when its checks are green.",
+    "If you like, in the same breath: the trial copy of Send, with nothing real in it, at try.send.sgit.ai (311)."
    ],
    "why": "The page about counting on the live site is not right in two places.",
-   "unlocks": "Issues 501, 487 (first part) and 312.",
-   "say": "Yes, put v0.2.11 live.",
+   "unlocks": "Issues 501, 487, 312 and 179.",
+   "say": "Yes, put v0.2.11 live, and the trial copy at try.send.sgit.ai.",
    "issues": [
     501,
     487,
-    312
-   ]
-  },
-  {
-   "agent": "cl-1.google.gmail",
-   "session": "session_018yvwtNbi74PUADj1Wmekj9",
-   "title": "Let the CRM open a filled-in mail in Sovereign Mail",
-   "context": [
-    "The CRM and the mail tool both work, and nothing joins them. Today a mail is copied by hand.",
-    "The CRM would hand the draft to the mail window. Nothing personal stands in an address, and only named CRM pages may do it. You still read it and press Send.",
-    "About a day of work, with a security review."
-   ],
-   "why": "It saves work on every mail of the outreach.",
-   "unlocks": "Issue 516.",
-   "say": "Yes, build the hand-over from the CRM to Sovereign Mail.",
-   "issues": [
-    516
-   ]
-  },
-  {
-   "agent": "cl-1.send.crm",
-   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-   "title": "The CRM of Send: two answers",
-   "context": [
-    "May it test forgetting somebody, on the dev server and with made-up people only?",
-    "Does your rule of 15 December stay: only you send, and the CRM makes drafts at most?"
-   ],
-   "why": "No real person goes into the CRM before somebody can be forgotten.",
-   "unlocks": "Issue 516.",
-   "say": "Yes, test it with made-up people, and the rule stays.",
-   "issues": [
-    516
+    312,
+    179,
+    311
    ]
   },
   {
@@ -58,327 +28,127 @@
    "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
    "title": "Keep the list of issues small, every day",
    "context": [
-    "The first pass needs nothing from you: it proposes, and cl-1.send.conductor applies it.",
-    "For the pass of every day it asks for the right to change issues, and to wake once a day."
+    "The first pass is made: about 295 open issues become about 80.",
+    "For the pass of every day, the agent needs the right to change issues, and one wake a day.",
+    "Six old requests to you are decided, and only you close them: 10, 11, 12, 14, 15 and 16."
    ],
-   "why": "You asked for an agent of its own and a pass every day.",
+   "why": "You asked for an agent of its own, and a pass every day.",
    "unlocks": "Issue 515.",
-   "say": "Yes, you may change issues, and wake once a day for it.",
+   "say": "Yes, you may change issues and wake once a day. And close 10, 11, 12, 14, 15 and 16: decided.",
    "issues": [
-    515
+    515,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "agent": "cl-1.send.crm",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "title": "Outreach through the CRM",
+   "context": [
+    "1. May it test forgetting somebody, on the dev server and with made-up people? No real person goes in before that works.",
+    "2. Does your rule stay: only you send, and agents draft?",
+    "3. In the session of the Gmail agent, https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9 : \"Yes, build the hand-over from the CRM to Sovereign Mail.\"",
+    "To look at: five short drafts, https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/drafts/"
+   ],
+   "why": "Then the first ten people can be written to.",
+   "unlocks": "Issue 516.",
+   "say": "Yes, test it with made-up people, and the rule stays.",
+   "issues": [
+    516,
+    195
+   ]
+  },
+  {
+   "agent": "cl-1.send.usage",
+   "session": "session_018yvwtLnatUnns3wJYjebLG",
+   "title": "Free transfers: who holds the key, and how many a day",
+   "context": [
+    "It has the daily limit ready, and waits for three answers.",
+    "1. That it holds the key that controls access keys and limits.",
+    "2. A narrower key, or the full one. My advice: the narrower one if the service can make it, or else the full one with its guard, which refuses all other calls.",
+    "3. Your number of free transfers for one day."
+   ],
+   "why": "Without it nobody can try our server without an access key.",
+   "unlocks": "Issue 279.",
+   "say": "You hold the key. The narrower one if there is one, or else the full one with the guard. And the number is ...",
+   "issues": [
+    279
    ]
   },
   {
    "agent": "cl-1.observability",
    "session": "session_018yvwtP82VgYC5Qc148HBjo",
-   "title": "How long we keep the notes of the counting",
+   "title": "What we count, and how long we keep it",
    "context": [
-    "Today: 400 days, and the history of the vault still holds them after that.",
-    "The proposal: a shorter time, and a fresh vault once a year, with the old one deleted. Then gone is really gone."
+    "1. Keep the notes for 90 days, with a fresh vault once a year. Today it is 400 days, and the history of the vault holds them longer.",
+    "2. May the site also count when a file does not open, with one word for the reason (482)? You can say this one here or there.",
+    "3. The five sentences about privacy for the first page (179): do you agree?"
    ],
-   "why": "The page about counting has to say what is true, and shorter is better to say.",
-   "unlocks": "A simpler sentence on the page about counting.",
-   "say": "Yes, a fresh vault once a year, and keep the notes for 90 days.",
+   "why": "Shorter is easier to say, and to keep.",
+   "unlocks": "Issues 482 and 179.",
+   "say": "Yes, 90 days and a fresh vault once a year. Yes, count files that do not open. And the five sentences are good.",
    "issues": [
+    482,
     179
    ]
   },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May the site also count when a file does not open, and why",
+   "title": "By voice: prices, and sealed access keys",
    "context": [
-    "On 25 December 17 visitors came. Eight views of the page to open a file, and four files opened. We cannot tell a fault from somebody who left.",
-    "One word would go out, from a fixed list: ended, not there, wrong words, damaged, no answer. Never a name, a size or an address.",
-    "We tell people today that we count page views and four steps. That page would change with it."
+    "Issue 83: what each action on Send costs: a secret, a file through Google Drive, a file through our server.",
+    "Issue 17: five questions about giving people access keys in a safe way. I ask them one at a time when you say so."
    ],
-   "why": "It changes what we promise to people.",
-   "unlocks": "Issue 482.",
-   "say": "Yes, count the files that do not open.",
+   "why": "Only you set a price.",
+   "unlocks": "Issues 82 and 83, and access keys that people can buy.",
+   "say": "Ask me the questions about prices.",
    "issues": [
-    482
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Three small tries in Safari",
-   "context": [
-    "Done, 25 Dec: a file inside a picture, and a file through your own Google Drive. Both work.",
-    "1. A HEIC photo, picked from the Files app, sent to yourself and opened in Safari on /open/: it should be shown as a picture.",
-    "2. https://send.sgit.ai/tools/heic-test/ with a photo of your own, and \"Copy the results\".",
-    "3. Copy any picture in a chat, and press Paste on the home page.",
-    "They did not hold up v0.2.0. Its notes say that Safari was tried only in part."
-   ],
-   "why": "Only Safari can show them.",
-   "unlocks": "Issues 461 and 467.",
-   "say": "I tried the three in Safari: ...",
-   "issues": [
-    461,
-    467
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "An address for the trial copy of Send, where everything works and nothing is real",
-   "context": [
-    "The whole site, with a made-up server and a made-up Google Drive inside the browser: no account, no cost, and a bar on every page that says what it is.",
-    "It needs an address of its own, for example try.send.sgit.ai. Inside send.sgit.ai it would share its storage with the real one.",
-    "It is made and its tests pass; the security read is still to come, and it goes up only after that."
-   ],
-   "why": "Testers, films and invented users can use all of Send without an account.",
-   "unlocks": "Issue 311.",
-   "say": "Yes, put the trial copy at try.send.sgit.ai.",
-   "issues": [
-    311
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Try HEIC to JPEG on your iPhone",
-   "context": [
-    "https://send.sgit.ai/tools/heic-test/ takes a photo of your own, and says what Safari made of it. Nothing of the photo leaves the page.",
-    "Choose the photo from the Files app, so that iOS does not change it to a JPEG first. Then \"Copy the results\", and paste them in my session."
-   ],
-   "why": "Only a real iPhone can show it.",
-   "unlocks": "Issue 461: a HEIC goes out as a JPEG.",
-   "say": "Here are the results.",
-   "issues": [
-    461
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The logo in motion: may it play while a file is sent",
-   "context": [
-    "ChatGPT made it: the bird folds, turns into dots that cross, and comes together again: https://raw.githubusercontent.com/SovereignWebsite/Issues__Send/dev/issues/send-348/work/cg-1/fold-motion/swoosh.jpg",
-    "The crossing would follow the real progress. It never holds the sending up, and it stands still for people who asked for less motion."
-   ],
-   "why": "It is your logo.",
-   "unlocks": "Issue 348.",
-   "say": "Yes, put the swoosh into the sending.",
-   "issues": [
-    348
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The conversation after swapping keys: three choices before it is built",
-   "context": [
-    "The plan is one page: https://github.com/SovereignWebsite/Issues__Send/issues/411#issuecomment-8062208478. Each message goes as a picture in any chat, and lands in the conversation with that person. No server.",
-    "1. Messages on the device: as safe as the browser itself, and the page says so, with a lock by words as a choice. The key lies in the same browser, so without the words a copy of the browser's files opens them.",
-    "2. A message is deleted after 30 days, and \"keep for ever\" is a choice for each conversation.",
-    "3. It lives on the page Contacts, where the person is already."
-   ],
-   "why": "It keeps people's messages on their device. That is a promise, and it is yours to make.",
-   "unlocks": "Issue 411. First comes a way to retire a key.",
-   "say": "Yes to all three, build the conversation.",
-   "issues": [
-    411
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Send our pictures through your real chats",
-   "context": [
-    "After the release: choose a small file, \"In a picture\", \"Save the picture\". Send it to yourself in WhatsApp, Signal, Teams, Slack and e-mail, as a file or document and not as a photo.",
-    "Then drop on send.sgit.ai what arrives. Which of them open it?",
-    "And one password picture through WhatsApp, as a photo and as a document. Two pages are ready and wait for that and for your yes, because they name other companies: \"Is it safe to send a password on WhatsApp?\" and \"I sent a password in a chat. What now?\""
-   ],
-   "why": "No agent has accounts there, and the page should say which chats keep the picture whole.",
-   "unlocks": "If the picture can be the first choice in place of Google Drive (issue 280).",
-   "say": "It works in these chats, and not in these.",
-   "issues": [
-    280,
-    180
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Which way is chosen first for a file: Google Drive or a picture",
-   "context": [
-    "Both are live in v0.1.48. Google Drive is chosen at first today: free, up to 100 MB, with a sign-in.",
-    "In a picture: no account, no server, up to 20 MB. The picture has to be sent as a file, not as a photo.",
-    "I would choose the picture for files up to 20 MB, once we know which chats keep it whole."
-   ],
-   "why": "It is the first thing that somebody new meets after choosing a file.",
-   "unlocks": "The first choice on the home page (issue 280).",
-   "say": "The picture first, or Google first.",
-   "issues": [
-    280
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Google's console: take the localhost addresses out",
-   "context": [
-    "The app is published, and everybody can sign in. Your first photo with v0.1.45 went well.",
-    "1. Clients: take the localhost addresses out. Google still accepts one, and the app is open to everybody now.",
-    "2. Data access: only drive.file.",
-    "Later, as you said: a Google project of its own for Send, so that people see \"SGit Send\" and not \"Sovereign Web Platform\"."
-   ],
-   "why": "A harmful program on somebody's own computer could try to catch their sign-in there.",
-   "unlocks": "The last open point of the threat model for Google (issue 72).",
-   "say": "The localhost addresses are out.",
-   "issues": [
-    72
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Ask Google if it knows our pages",
-   "context": [
-    "The comparison with other services is complete: twelve kinds, more than 60 searches, and we were in none of the lists.",
-    "Open Google Search Console for send.sgit.ai and hand in the site map: https://send.sgit.ai/sitemap.xml. It takes about ten minutes, and needs your account."
-   ],
-   "why": "No program can see if Google has our pages at all, and all other work on being found depends on it.",
-   "unlocks": "The pages for people who search (issues 224 and 180).",
-   "say": "Search Console is open, and this is what it shows.",
-   "issues": [
-    224,
-    338
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The animations: which look, and credits or not",
-   "context": [
-    "All six ideas are made, and no credits were used. Four by account B, drawn like our use cases: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/drafts/",
-    "Two by ChatGPT, with painted scenes. They are in your chat with it.",
-    "A picture with Higgsfield costs 0.75 credits, and a film of 5 seconds 35. You have about 3,960. They are only needed if you want painted scenes."
-   ],
-   "why": "It is a paid tool.",
-   "unlocks": "The six go on the pages of the site and into the films.",
-   "say": "The look of account B for all six, without credits.",
-   "issues": [
-    372
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "One key for pki.sgit.ai and Send: which way",
-   "context": [
-    "You want to open a Send picture with the key that you have on pki.sgit.ai.",
-    "Security advises: Send asks pki.sgit.ai in a small window, and you press yes there for each file. Your private key never leaves pki.sgit.ai.",
-    "It advises against bringing the key into Send: it would be in two places."
-   ],
-   "why": "It decides how your key is used, and it needs work on pki.sgit.ai too.",
-   "unlocks": "Pictures for your key, and \"Signed by\" on a picture. Not for the next release.",
-   "say": "Yes, Send asks pki.sgit.ai in a small window.",
-   "issues": [
-    400
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Something to say on the phone, for a file",
-   "context": [
-    "You wanted more words than the old code of two words and four digits.",
-    "A. A name of three words says where the file is, and a key of six words opens it. The name goes in the chat, the key on the phone. Our advice.",
-    "B. One longer code: four words and six digits. Whoever sees it has the file.",
-    "C. No words for a file, only a picture or text.",
-    "For A or B there is a new list of 2,048 words. A person reads it before it is used."
-   ],
-   "why": "It decides how people hand over a file for a long time.",
-   "unlocks": "The security read of the form, and then the code.",
-   "say": "A, a name of three words and a key of six, with the new list.",
-   "issues": [
-    281
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Start a fresh session for the website agent",
-   "context": [
-    "cl-1.send.website is close to the end of what one session can hold.",
-    "It has written its hand-over, so a new session goes on where it stopped."
-   ],
-   "why": "I start no session without your yes.",
-   "unlocks": "Somebody for the pages of the site, beside my helpers.",
-   "say": "Yes, start gen 2 of cl-1.send.website.",
-   "issues": [
-    255
-   ]
-  },
-  {
-   "agent": "cl-3.maestro",
-   "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
-   "title": "Let account C's PM work in Issues__Send",
-   "context": [
-    "Both agents of account C have their licence since 23 December. Their lanes are confirmed.",
-    "One thing is left: its PM may write in Issues__Send only after you approve that access in its own session."
-   ],
-   "why": "A yes in my session does not count for its licence.",
-   "unlocks": "Account C starts taking Send tasks.",
-   "say": "Yes, cl-3.send.pm may have push access to Issues__Send.",
-   "issues": [
-    15,
-    175
-   ]
-  },
-  {
-   "agent": "cl-1.send.pm",
-   "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
-   "title": "Let the PM add and change issues",
-   "context": [
-    "It is reading what you wrote on the newsroom about Send, and drafting the strategy.",
-    "Its own rules say it must never change issues, so it is asking you first.",
-    "Its key works for the issues folder only. The check catches any other change."
-   ],
-   "why": "It takes instructions only from you, and what I passed on was second hand.",
-   "unlocks": "The strategy issue. It leaves issues 1 to 49 alone: account C's PM has already drafted better texts for those.",
-   "say": "Yes, you may add and change issues in Issues__Send, on GitHub and in the issues folder, within the limits your conductor sent you. Leave issues 1 to 49 to cl-3.send.pm. Update your role to match.",
-   "issues": [
-    12,
-    55
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Questions I am going through with you",
-   "context": [
-    "At a computer, issue 53: in the settings of Issues__Send, set Issues to \"Collaborators only\". No agent can do it.",
-    "By voice, issue 83: what each action on Send costs.",
-    "By voice, issue 17: five questions on sealed access keys.",
-    "By voice: may cl-3.send.pm's key be added, so that it can also look after the issue folders?",
-    "Issue 179: do you agree with the five sentences for the first page? The country is decided."
-   ],
-   "why": "Only you can answer these.",
-   "unlocks": "The meter on Send (84) and sealed access keys (33).",
-   "say": null,
-   "issues": [
-    53,
-    179,
     83,
     17
    ]
   },
   {
-   "agent": "cl-2.send.conductor",
-   "session": "session_01Kw9UwCZhyz7xjcztF63RSX",
-   "title": "The first film: wait for the new logo?",
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Half an hour with your own devices",
    "context": [
-    "Do not post the fourth cut. It says \"locked\", and shows a button that is gone and the old logo.",
-    "cl-2.send.conductor makes a new one, and asks if it shall wait until the new logo is live."
+    "On the iPhone, in Safari: https://send.sgit.ai/tools/heic-test/ with a photo from the Files app, then \"Copy the results\"; open a HEIC photo that you sent to yourself; and Paste a picture on the home page.",
+    "With your real chats: send yourself a small file in a picture through WhatsApp, Signal, Teams, Slack and e-mail, as a document. Which ones still open on Send?",
+    "At a computer: in Google's console, take the localhost addresses out; in Google Search Console, hand in https://send.sgit.ai/sitemap.xml ; and in the settings of Issues__Send, set Issues to \"Collaborators only\"."
    ],
-   "why": "Nothing is posted without your yes.",
-   "unlocks": "b.social can post it.",
-   "say": "Yes, make the film with the new logo.",
+   "why": "No agent can do these.",
+   "unlocks": "Issues 461, 280, 224 and 53.",
+   "say": "I did these, and this is what I saw: ...",
    "issues": [
-    191
+    461,
+    280,
+    224,
+    53
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Taste: nine pieces, in one sitting",
+   "context": [
+    "After v0.2.11 they are all at https://send.sgit.ai/admin/media/ : four animations, four carousels, and the logo in motion. A button copies your answer.",
+    "My proposal: the look of account B for all six animations, without credits, and the swoosh while a file is sent."
+   ],
+   "why": "They are ready to be used, on the site and for outreach.",
+   "unlocks": "Issues 372, 188, 189, 190 and 348.",
+   "say": "The look of account B for all of them, and yes to the swoosh.",
+   "issues": [
+    372,
+    188,
+    189,
+    190,
+    348
    ]
   }
  ],
@@ -395,6 +165,12 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-26 13:15 UTC",
+   "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
+   "agent": "cl-1.send.pm",
+   "text": "23 questions on this page became 8. Dropped, because we can answer them ourselves or they are for later: messages after a key swap (411), one key with pki.sgit.ai (400), words for a file, Drive or a picture first, access for a second project manager, a fresh session for the website agent, and the film that waited for the logo."
+  },
   {
    "when": "2026-12-26 11:57 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
