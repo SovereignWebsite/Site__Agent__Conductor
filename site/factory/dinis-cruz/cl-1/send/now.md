@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 17:20Z
+- Taken in from cg-1.send.design: Beacon, the picture that tears in two (539), and two drawings for a vault key (537). Dinis is asked to choose.
+- Dinis, about 17:15Z: an access key only allows more transfers; to write into a vault one needs the vault key too, and customers get such keys in the same way. Nothing is replaced.
+- cl-1.send.dev: v0.2.15 nearly ready locally: boot.js, the swap of a key card on /open/ itself, the API's code from our own host.
+
 ## 2026-12-26 17:15Z
 - **v0.2.14 is live** (run 51979663110 green, about 8 minutes). Looked at in Chromium on an iPhone's size and at 1280 px, 13 pages each: no error, nothing too wide. A card made there opened on /open/ and on the home page in under two seconds. Not tried: a real iPhone, Safari.
 - The test of the card creator was not in GitHub's list (my miss, found by cl-1.send.dev-ops; it passes). Its patch makes a run fail when a test is not in the list.

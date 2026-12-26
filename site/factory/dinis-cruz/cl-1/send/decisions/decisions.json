@@ -6,14 +6,18 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Which three steps on the home page",
+   "title": "Three looks to choose",
    "context": [
-    "The three steps on the home page (498): the first version goes live with v0.2.14. A second one is made from pictures of our real pages. My proposal: that one, from v0.2.15 on."
+    "1. Beacon, a picture that tears in two (539): do you like the look? https://sovereignwebsite.github.io/Issues__Send/issues/send-539/work/cg-1.send.design/",
+    "2. A vault key (537): the strongroom, or the wall of drawers? My proposal: the strongroom. https://sovereignwebsite.github.io/Issues__Send/issues/send-537/work/cg-1.send.design/",
+    "3. The three steps on the home page (498): my proposal is the second version, made from our real pages, from v0.2.15 on."
    ],
-   "why": "You asked for steps that show the real product.",
-   "unlocks": "Issue 498.",
-   "say": "Take the steps from the real pages.",
+   "why": "You asked for all three today.",
+   "unlocks": "Issues 539, 537 and 498.",
+   "say": "Beacon yes, the strongroom, and the steps from the real pages.",
    "issues": [
+    539,
+    537,
     498
    ]
   },
