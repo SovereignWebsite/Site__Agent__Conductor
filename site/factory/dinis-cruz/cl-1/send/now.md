@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 12:35Z
+- **v0.2.10 (89e5fa43, send-210-join) is green and passed by security; waits only for Dinis's yes** (release210.sh is ready). It holds v0.2.6 to v0.2.10.
+- 508, first part, passed security (453e9f58). 507: a first login page (2afa2cb8); four things asked before it can go live, first of all that an account that ends takes everything with it.
+- Lesson: run good.py, test_speed and test_home before a push, and not only the gate. The first run of v0.2.10 failed on two small faults of mine.
+
 ## 2026-12-26 12:03Z
 - **Dinis, 11:58Z (voice, event 782ef35f): an article about how GitHub issues work for us, sent to the journalist, who may ask me; and a proposal that the journalist interviews me, co-written by him.** Written as a debrief on send-210-join (163eeff0, v0.2.10). Sent to journalist@newsroom.sgit.ai (session_01Cgtti2EfE4ZFMxiERZYXXV). Answer their questions with facts and links; nothing private; Dinis says yes before it is published.
 - **send-210-join is the next release: v0.2.6 to v0.2.10.** The run of 209 was cancelled by me, because 210 holds it. Security has the question on the recorder and media.js, media.py, sent.js to read.

@@ -1,8 +1,27 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T11:57Z",
+ "checked_at": "2026-12-26T12:35Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.2.10 live",
+   "context": [
+    "The media centre under Admin: see, approve and download every film, carousel, picture and logo.",
+    "\"What you sent\" finds files, shows which may still work, and stops several at once.",
+    "The article about running AI agents on GitHub issues.",
+    "All checks are green, and security has read all of it (rounds 125 to 136)."
+   ],
+   "why": "You asked for the media centre, and nine pieces wait there for your yes.",
+   "unlocks": "Issues 501, 487 (first part) and 312.",
+   "say": "Yes, put v0.2.10 live.",
+   "issues": [
+    501,
+    487,
+    312
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
