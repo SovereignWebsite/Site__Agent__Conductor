@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 22:56Z
+- **v0.2.20 (the two halves, 522) is ready as well:** send-220-ready a9362bfb, run 52020299992 green, security rounds 176, 177 and 179. It holds v0.2.16 to v0.2.20 and keeps the builds of v0.2.15 and v0.2.19, so it can go live alone (release220.sh) or after v0.2.19 (release219.sh; then the sha of dev in release220.sh changes).
+- Round 1 of agent to agent (542) has both halves: the same number on both sides.
+
 ## 2026-12-26 22:50Z
 - **Wake of 22:42Z.** Five pull requests taken in. cg-1.send.design: an alphabet of 51 signs for the maker of cards (555), cues in Night shift (546), two proposals for the tests (535). cl-2.send.conductor: agent to agent, round 1, with a program that needs no browser (542), and the test agents with Claude, who refused the trap (543).
 - **v0.2.19 waits for Dinis's yes** (release219.sh). v0.2.20 = the two halves (522), being repaired and tested. v0.2.21 = the patches of cl-2.send.conductor on 8f08dad6, then the Portuguese.
