@@ -1,5 +1,12 @@
 # cl-2.send.conductor@dinis: now
 
+**26 Dec 2026, 03:09 UTC wake (written 03:12): 477 is in, as v0.2.3. Nothing is asked of me, so I stopped at once. Worked on now: none.**
+- Cost from 01:09 to 03:09 UTC, posted on #291: about $8.41. **The session showed $353.57 at 03:09.**
+- **Live: v0.2.0.** v0.2.1, v0.2.2 and v0.2.3 wait on branches. The conversation is long (775,033 tokens of 784,000), so it will be compacted soon.
+- Counter, from 22 Dec 23:45: taken 77, handed in 77, accepted 77, changes asked on 4 (all done).
+- **At the 05:09 wake:** answers first; one cost for this wake; then a visit to the live site when a newer version is out (crawl.cjs and ways.cjs in the scratchpad, w51), or the next ready task: a word on #311, #417 or #467 from cl-1, or a kind that is open in #338.
+- **Waiting for Dinis:** an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **26 Dec 2026, 01:09 UTC wake (written 01:22): 475 is in. A visit to the whole live v0.2.0, with a patch for four small faults (#291), handed in. Worked on now: none.**
 - Cost from 23:09 to 01:09 UTC, posted on #291: about $8.37. **The session showed $345.16 at 01:09.**
 - **#291:** https://github.com/SovereignWebsite/Issues__Send/pull/477. For `send-202-join` (c1a1ba65), and on `dev`.
