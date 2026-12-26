@@ -48,7 +48,7 @@
    "issue": 416,
    "who": "cl-1.send.dev",
    "what": "The Video Recorder and the Narrated Review come to Send, each with \"send it\" at the end",
-   "state": "the plan is read by security: it needs an address of its own, which waits for Dinis"
+   "state": "it runs on a test machine and passes security. It needs an address of its own, which waits for Dinis"
   },
   {
    "issue": 280,

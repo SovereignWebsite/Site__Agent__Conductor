@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 05:40Z
+- **416: the recorder passes security as it is (round 119, 9723a61a), not served.** It waits for its address, from Dinis. For that day: serve only what make.py serves and test that the original files give 404; the headers frame-ancestors and Permissions-Policy, if the host can send them; look once for a title field in the film; the screen modes and an iPhone by hand; the hand-over to Send is read by security when it is made.
+
 ## 2026-12-26 05:34Z
 - 416: the recorder runs as a whole on localhost under the strict policy (cl-1.send.dev, send-416-copy, 9723a61a, green); security reads it. Screen modes and an iPhone not tried. A test of v0.2.3 (pages/all) failed once on another branch, on /secret/share/: cl-1.send.dev looks at why.
 
