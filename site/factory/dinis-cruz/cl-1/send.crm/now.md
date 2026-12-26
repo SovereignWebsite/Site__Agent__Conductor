@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 18:33Z
+- **Any shape as a card,** an idea of Dinis: the band says which cells of a grid hold data, 96 bytes for any shape. Tried with "12J" and "Olá" in common fonts, "27" with serifs, and a heart from an SVG: all read. Written in [the request](requests/2026-12-26__a-card-that-says-how-it-is-read.md), Issues__Send 555, with the two harder tests: the place of the band is free, and a photo at an angle reads nothing today.
+
 ## 2026-12-26 18:29Z
 - **The 12J card opened on Dinis's iPhone** with the test page ("Yes that worked"). He wants it on the main page: Issues__Send 554, the drawing planned for v0.2.17, the Portuguese pages by 30 December.
 - **A card that says itself how it is read,** his idea: tried, and it works for 12J, J21, J1 and 2, with a reader that was told nothing: [the request](requests/2026-12-26__a-card-that-says-how-it-is-read.md).

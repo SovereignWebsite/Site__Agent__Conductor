@@ -1,13 +1,13 @@
 /* turma12j.mjs: a school class, 12J, and its name is the message: a 1, a 2 and a J, full of marks, over a village of the Algarve on New Year's Eve.
  * An idea of Dinis Cruz, 26 December 2026. By cl-1.send.crm@dinis (Claude). The marks follow the pen: each row goes the way in which one writes. */
-import { patchesOf, formula, drawBand } from './formula.mjs'
+import { patchesOf, formula, drawBand, GRID, area, patchesOfArea } from './formula.mjs'
 
 const TAU = 2 * Math.PI
 /** The line around a patch: along its first edge, and back along its last one. */
 const way = e => { const l = []; for (let k = 0; k + 7 < e.length; k += 6) for (let i = k ? 1 : 0; i <= 16; i++) { const t = i / 16, u = 1 - t; l.push([0, 1].map(c => u ** 3 * e[k + c] + 3 * u * u * t * e[k + 2 + c] + 3 * u * t * t * e[k + 4 + c] + t ** 3 * e[k + 6 + c])) } return l }
 const shapesOf = patches => patches.map(([a, b]) => [...way(a), ...way(b).reverse()])
 
-export const signsCard = signs => { const patches = patchesOf(signs), shapes = shapesOf(patches)
+export const signsCard = (signs, shape) => { const bytes = shape ? areaOf(shape) : formula(signs), patches = shape ? patchesOfArea(bytes) : patchesOf(signs), shapes = shapesOf(patches)
 function under(b) {
     const { colours: [dark, hue, glow, pale], night, ground, mix, dot, path, line, rand, clear, small, ctx } = b
     const box = (x, y, w, h, c) => { ctx.fillStyle = c; ctx.fillRect(x, y, w, h) }
@@ -39,11 +39,11 @@ function under(b) {
     twig([[1610, 1330], [1545, 1240], [1540, 1150], [1490, 1070]], 18); twig([[1545, 1240], [1490, 1200]], 10)
     for (const [x, y, r, a] of [[1488, 1062, 32, .3], [1542, 1142, 30, .9], [1492, 1196, 26, .1], [1556, 1236, 30, .6]]) flower(x, y, r, a)
     // The three signs: a light rim, and the dark ground of the marks.
-    for (const [w, c] of [[70, ground], [50, night ? mix(pale, glow, .18) : glow], [22, dark]]) for (const l of shapes) { path(l, c); line([...l, l[0]], c, w) }
+    for (const [w, c] of [[70, ground], [50, night ? mix(pale, glow, .18) : glow], [22, dark]]) { if (shape) { ctx.fillStyle = ctx.strokeStyle = c; ctx.lineWidth = w; ctx.lineJoin = 'round'; shape(ctx) } else for (const l of shapes) { path(l, c); line([...l, l[0]], c, w) } }
 }
 
 return {
-    id: 'signs', name: signs, by: 'Claude', under, patches, over: b => { signsCard.band = drawBand(b, formula(signs)) },
+    id: 'signs', name: signs, by: 'Claude', under, patches, over: b => { signsCard.band = drawBand(b, bytes) },
     alt: 'um grande 12J sobre uma aldeia branca do Algarve, com fogo de artifício e flor de amendoeira. O 1, o 2 e o J são feitos de pequenas marcas de quatro cores, e são a mensagem encriptada',
     says: ['O 12J é a mensagem. Começa no 1, depois', 'o 2 e o J, como quem os escreve.'],
     moods: [
@@ -52,3 +52,8 @@ return {
         { name: 'Barrocal', night: true, colours: ['#2B1426', '#B0456B', '#F0A04B', '#FFF0DC'], strong: '#FFB37A', alarm: '#FFC45C' },
     ],
 }}
+
+/** shape(ctx) fills and strokes the shape with the canvas: a text in any font, or the path of an SVG. The cells that are wholly inside it hold data. */
+function areaOf(shape) { const k = new OffscreenCanvas(1600, 2000).getContext('2d', { willReadFrequently: true }); k.lineWidth = .1; shape(k); const { data } = k.getImageData(0, 0, 1600, 2000), { cols, rows, cell, x, y } = GRID, on = []
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { let all = true; for (let i = 0; i <= 4 && all; i++) for (let j = 0; j <= 4; j++) if (data[((y + r * cell + 2 + i * 10) * 1600 + x + c * cell + 2 + j * 10) * 4 + 3] < 128) { all = false; break } on.push(all) }
+    return area(on) }

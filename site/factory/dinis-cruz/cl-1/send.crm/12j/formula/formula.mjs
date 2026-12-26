@@ -15,14 +15,23 @@ export const SIGNS = {
 }
 const GAP = 71
 export function patchesOf(signs) { const all = [...signs].map(s => SIGNS[s]); if (!all.length || all.length > 8 || all.some(s => !s)) throw Error('unknown sign'); let x = Math.round(784 - (all.reduce((n, s) => n + s.w, 0) + GAP * (all.length - 1)) / 2); return all.flatMap(s => { const p = s.at(x); x += s.w + GAP; return p }) }
-export const BAND = { id: 'formula', name: 'Formula', patches: [[bar(200, 346, 1400, 346), bar(200, 414, 1400, 414)]] }
-const SIZES = [32, 28.5, 25.5, 23, 20.5, 18.5, 16.7, 15.1, 13.7, 12.5, 11.4, 10.5, 9.7]
+const BY = globalThis.BY ?? 346
+export const BAND = { id: 'formula', name: 'Formula', patches: [[bar(200, BY, 1400, BY), bar(200, BY + 68, 1400, BY + 68)]] }
+const SIZES = [32, 28.5, 25.5, 23, 20.5, 18.5, 16.7, 15.1, 13.7, 12.5, 11.4, 10.5, 9.7, 8.8, 8.1]
 export const formula = signs => Uint8Array.of(1, 1, ...[...signs].map(c => c.charCodeAt(0)))
 export const readFormula = b => { if (b.length < 3 || b.length > 10 || b[0] !== 1 || b[1] !== 1) return null; const s = String.fromCharCode(...b.subarray(2)); try { return { id: 'signs', name: s, signs: s, patches: patchesOf(s) } } catch { return null } }
 export function drawBand({ path, colours }, bytes) {
     for (const size of SIZES) { const rows = rowsOf(BAND.patches, size), coded = howMany(rows) >> 2; if (coded < 71 || blocksFor(coded).room - 6 < bytes.length) continue
-        const data = pack(bytes, coded), g = .055; let i = 0; path([[190, 336], [1410, 336], [1410, 424], [190, 424]], colours[0])
+        const data = pack(bytes, coded), g = .055; let i = 0; path([[190, BY - 10], [1410, BY - 10], [1410, BY + 78], [190, BY + 78]], colours[0])
         for (const { n, at } of rows) for (let j = 0; j < n; j++, i++) { const v = i >> 2 < coded ? data[i >> 2] >> (6 - 2 * (i % 4)) & 3 : i & 3; if (v) path([[g, g], [1 - g, g], [1 - g, 1 - g], [g, 1 - g]].map(([a, s]) => at(j + a, s)), colours[v]) }
         return size }
     throw Error('no room')
 }
+
+/** Kind 2, an AREA: a grid of 32 x 24 cells of 44, and one bit for each: is there data in it? 96 bytes, whatever the shape is. Each run of cells in a line is a patch, read from left to right and from the top down. */
+export const GRID = { cols: 32, rows: 24, cell: 44, x: 96, y: 478 }
+export const area = on => { const b = new Uint8Array(2 + 96); b[0] = 1; b[1] = 2; on.forEach((v, i) => { if (v) b[2 + (i >> 3)] |= 128 >> (i & 7) }); return b }
+export function patchesOfArea(b) { const { cols, rows, cell, x, y } = GRID, on = (c, r) => c < cols && b[2 + ((r * cols + c) >> 3)] >> (7 - ((r * cols + c) & 7)) & 1, out = []
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) if (on(c, r)) { const from = c; while (on(c + 1, r)) c++; const [l, t, m] = [x + from * cell, y + r * cell, x + (c + 1) * cell]; out.push([bar(l, t, m, t), bar(l, t + cell, m, t + cell)]) }
+    return out }
+export const readAny = b => b.length === 98 && b[0] === 1 && b[1] === 2 ? { id: 'area', name: 'area', signs: 'an area', patches: patchesOfArea(b) } : readFormula(b)

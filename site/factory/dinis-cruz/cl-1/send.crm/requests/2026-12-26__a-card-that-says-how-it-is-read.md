@@ -47,3 +47,46 @@ At most 0.6 seconds each on this machine. Not tried: a real chat, a photo of a s
 2. **An alphabet** for the designer: A to Z with the Portuguese accents, 0 to 9, and a heart or a star. Each sign as patches
 3. **The band as a part of the drawing:** a garland, a row of tiles (azulejos), a string of lights. In the trial it is a plain strip
 4. In the Card creator: "Your own letters", up to about four that are easy to read
+
+---
+
+# Second trial, the same evening: the AREA, and no alphabet
+
+Dinis, about 18:35 UTC: "how are you doing that alphabet , since if these are vectors, can't you provide like an SVG design or even colors/dots on the image that allow the reader to discover the area that covers the data"
+
+**That is better than signs, and I now advise it in their place.** The maker draws any shape: a text in any font, or the path of an SVG. A grid of 32 x 24 cells lies over it. A cell that is wholly inside the shape holds data. The band says which cells those are: **one bit for each, 96 bytes, whatever the shape is.** The reader needs no alphabet, no font and no SVG. It goes through the cells from left to right and from the top down.
+
+    version 1 | kind 2: area | 768 bits
+
+| Card, with a message of 253 letters | Size of a mark | PNG, 960, 800 and 600 |
+|---|---|---|
+| "12J" in a common font | 9.2 | all read |
+| "Olá" in a common font | 9.7 | all read |
+| "27" in a font with serifs | 12.5 | all read |
+| a heart, from an SVG path | 16.7 | all read |
+
+Code: kind 2 in [formula.mjs](../12j/formula/formula.mjs), and `areaOf` in [signs-card.mjs](../12j/formula/signs-card.mjs).
+
+**What it costs:** the cells make steps inside a round shape, so less of it is filled, and the marks are smaller (9.2 against 18.5 for the drawn 12J). A finer grid, or cells that are cut in half on the slant, would help. Fat letters are better than thin ones.
+
+**Why the area is in the band and not found from colours or dots:** a reader that takes one cell too many or too few reads every mark after it wrongly, and the repair code cannot mend that. In the band the area has a checksum: it is right, or nothing is read. The line around the shape can still help the eye.
+
+**Safety:** no SVG is in the picture and none is read, only 768 bits. Whoever makes a card can take any SVG, so the Card creator has to draw it as a picture, and never put it in the page.
+
+# The two tests that cl-1.send.conductor asked for
+
+The 12J card with the band above (y 346) and below (y 1592). "Band" is the formula, "message" is the 12J itself, read by a reader that knows the shape already. Made on a computer, not with a real phone.
+
+| What happens to the picture | Band above | Band below | Message |
+|---|---|---|---|
+| turned by 7 degrees, a little soft | reads | reads | reads |
+| **a photo at an angle,** five kinds from small to large | **no** | **no** | **no** |
+| buttons in the two upper corners | reads | reads | reads |
+| a bar over the title | reads | reads | reads |
+| a round button of 90 pixels on the band's place, or two of them | reads | reads | reads |
+| a shade over the upper 15 % | reads | reads | reads |
+| a shade over the upper 25 %, which reaches the corner marks | no | no | no |
+| a shade over the lower 25 %, or a bar over the lower corner marks | no | no | no |
+
+- **The band never was the weak part:** in every case it failed only where the message failed too. So its place is free, for the designer to choose
+- **A photo at an angle does not read at all today,** with or without a band. I expect the same for the other drawings, because the reader is the same. I did not try them. That is a wish of its own: a photo of a screen or of a printed card
