@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:52Z
+- Context compacted at about 14:42Z (784k to about 61k tokens). Cost 1,027 USD since 10 Dec.
+- **Dinis looks at v0.2.12 and talks (14:36Z to 14:50Z, going on).** Written down: sign in at the top right, keys into the user area (507); Examples and Use cases in the top bar (492); free to start, pay as you go (82, 496); Admin as one app with one menu (521, new); feedback from any page through an append lane, set up by one of our pictures (228); are six words enough (281, open again: the list of 2,048 waits for his yes); the four animations get a voice (501, about 25 US cents, waits for his yes); Swoosh is chosen for the logo (348).
+- **v0.2.13 (e39f3e84): its run 51961339541 is green.** Waits for security's reading as a whole, then his yes.
+- **v0.2.14 (send-214-join, a08f2697 and one more):** the new section of the home page, and the Starter Pack on Prices. To show him.
+- cl-1.send.dev: the rule for own words on both pages, then the feedback box, then the bar and the Google way. cl-1.security.semgrep: a review of all words that protect something, after v0.2.13.
+- **Waits for his yes:** the access key of this environment, to make a vault and its lane for feedback on dev.send.sgraph.ai. Not used for it so far.
+
 ## 2026-12-26 14:35Z
 - **Dinis, 14:34:57Z, typed (event f4112658): "yes I agree with SovereignWebsite/Issues__CRM and we should set it up the same way we do ours here on the Send Project".** Passed to cl-1.infra, who makes it; cl-1.send.crm prepares settings, taxonomy and eight issues; the keeper is for cl-2.crm.conductor to confirm.
 - **v0.2.13 (send-213-join, e39f3e84), the first account of this browser:** its run is going; security reads it as a whole. Then his yes, and five steps on his iPhone.
