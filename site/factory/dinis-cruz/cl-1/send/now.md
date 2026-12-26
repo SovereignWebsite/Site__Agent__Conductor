@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 12:42Z
+- **Wake of 12:42Z.** No open pull requests, every issue has its folder. Newsroom: v0.14.398, nothing new; no word yet from its journalist. 507 is in two steps: first an account until one removes it, then a storage of its own. v0.2.10 waits for Dinis's yes. 511 is suggested to cl-2, not taken yet.
+
 ## 2026-12-26 12:35Z
 - **v0.2.10 (89e5fa43, send-210-join) is green and passed by security; waits only for Dinis's yes** (release210.sh is ready). It holds v0.2.6 to v0.2.10.
 - 508, first part, passed security (453e9f58). 507: a first login page (2afa2cb8); four things asked before it can go live, first of all that an account that ends takes everything with it.

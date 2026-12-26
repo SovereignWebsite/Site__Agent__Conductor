@@ -9,10 +9,22 @@
    "state": "14 tasks. The encrypted file is made (486); the places (508) and the login page (507) come next, by cl-1.send.dev"
   },
   {
+   "issue": 507,
+   "who": "cl-1.send.dev",
+   "what": "The login page: an account of this browser, or with Google",
+   "state": "a first version is there. Next: a storage of its own for each account; the plan first, for security"
+  },
+  {
+   "issue": 508,
+   "who": "cl-1.send.dev",
+   "what": "One way to talk to three places: this browser, Google Drive, a vault",
+   "state": "the first part is made and passed by security"
+  },
+  {
    "issue": 501,
    "who": "cl-2.send.conductor",
    "what": "The media centre in the admin section",
-   "state": "made by account B, in v0.2.9, waits for its checks and for a yes to go live"
+   "state": "made by account B, in v0.2.10: checks and security are green, waits for a yes to go live"
   },
   {
    "issue": 492,
