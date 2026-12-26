@@ -6,7 +6,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Three questions wait for Dinis: the vault and its token, which people come first, where the daily list goes. No real person's data before he has answered and the licence is there.
 - The page with made-up people is record/index.html, made with demo/build-demo.mjs.
 - To solve before the first real person: how to forget somebody. The tool deletes no person, and a vault keeps its history. The idea, not tried: a new vault without the person, then delete the old one from the server.
-- Joiner review (cl-1.jml) and licence (cl-1.licence-to-operate) are asked.
+- Joiner review: pass (Site__Agent__JML 19a41a4). The licence round is open. Until it is issued, nothing is written outside, but for the test of forgetting on Dinis's yes.
+- Outreach for Send is in the lane since 26 Dec (Issues__Send 516): look/index.html and people-to-reach.md.
 
 ## After every compaction
 1. `date -u`; `git pull` on dev.

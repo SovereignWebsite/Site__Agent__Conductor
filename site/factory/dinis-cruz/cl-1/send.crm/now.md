@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 13:07Z
+- **My lane is wider: outreach for Send too** (Dinis, event 4e85a925, 13:02:28Z, read at source; Issues__Send 516).
+- **The look at what exists is there:** [look/](look/index.html). The way from a person to an answer works in the CRM up to the signed draft, and in Sovereign Mail from the draft on. Nothing joins the two: the CRM's link to gmail.google.tool.sovereignweb.site/app/draft/ answers 404, and the mailbox does not read an address or a text from a link.
+- **Tried with a made-up person,** in a local copy of the CRM and in the sample inbox of Sovereign Mail: reason for writing, draft, sign-off, simulated send, and the answer logged. Not tried: a real vault or mailbox.
+- **Whom first:** [people-to-reach.md](people-to-reach.md), three kinds, for 516.
+- **The test of forgetting** has the licence agent's and cl-1.maestro's word, and waits for Dinis's yes that names the test and the token. It also records what is left in a copy that was cloned before.
+- **Open for Dinis:** does his rule of 15 December stay (only he sends, the CRM makes drafts at most)? Until he says otherwise, it does.
+
 ## 2026-12-26 12:56Z
 - **Joiner review: pass at 1ee1858** (Site__Agent__JML 19a41a4). CR3 is done. New questions go through cl-1.decisions, unless Dinis is talking with me here.
 - **Licence round open** (Site__Agent__Licence-to-Operate, licences/cl-1.send.crm/gen1/round.json). Until the licence: no real person's data, and nothing written outside.

@@ -5,7 +5,7 @@
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "project": "SG/Send: the people around it, who tried it, and who waits for an answer",
-  "role": "Looks after the relations of SGit Send: the record in a private vault, a daily list for Dinis, and drafts that he sends.",
+  "role": "Looks after the relations and the outreach of SGit Send: the record in a private vault, a daily list for Dinis, and drafts that he sends.",
   "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
   "started": "2026-12-26T12:49Z",
   "started_by": {
@@ -21,8 +21,13 @@
     "signing_fingerprint": "sha256:18410d79115f045d",
     "note": "A session key: it ends with this session."
   },
-  "state": "set up; the page with made-up people is ready; no real person's data has been read or kept, and no vault exists",
+  "state": "the look at what exists and the page with made-up people are ready; no real person's data has been read or kept, and no vault exists",
   "waiting_on": [
+    {
+      "what": "a yes that names the test of forgetting and the SG/Send dev token",
+      "who": "Dinis Cruz",
+      "since": "2026-12-26T13:03Z"
+    },
     {
       "what": "may I make one private vault for the records, and with which access token",
       "who": "Dinis Cruz",
@@ -50,7 +55,8 @@
     }
   ],
   "pages": [
-    "/factory/dinis-cruz/cl-1/send.crm/record/"
+    "/factory/dinis-cruz/cl-1/send.crm/record/",
+    "/factory/dinis-cruz/cl-1/send.crm/look/"
   ],
-  "updated": "2026-12-26T12:56Z"
+  "updated": "2026-12-26T13:07Z"
 }
