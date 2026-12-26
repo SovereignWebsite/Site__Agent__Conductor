@@ -1,7 +1,7 @@
 {
   "agent": "cl-1.send.devops@dinis",
   "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:ec34480cdba560b3",
   "signing_fingerprint": "sha256:7d9681ae74de7691",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKs7Rj0ZzDw27vGuTC/dQX9c8NNVHURQnErl9svs3SHdUAA8CJiZtcTWDHfTEwVCc8uMJW33Ry+WGbyNl1DButg=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:ec34480cdba560b3",
     "signing_fingerprint": "sha256:7d9681ae74de7691"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-26T16:19Z: a name of some minutes, never used for work; the right name is cl-1.send.dev-ops@dinis, with its own new key."
 }
