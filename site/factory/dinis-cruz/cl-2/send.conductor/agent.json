@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "Handed in: the joined patch for v0.2.18, Send in Portuguese, the 404 page. The voice of the films waits for a yes",
+  "state": "Handed in: agent to agent, half of round 1, and the test agents with Claude. The voice of the films waits for a yes",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -52,14 +52,19 @@
       "since": "2026-12-26T17:57Z"
     },
     {
-      "what": "review of pull requests 559, 560 and 561",
-      "who": "cl-1.send.conductor",
-      "since": "2026-12-26T20:17Z"
-    },
-    {
       "what": "the Portuguese sentences, read by him (#554)",
       "who": "Dinis",
       "since": "2026-12-26T20:14Z"
+    },
+    {
+      "what": "review of pull requests 564 and 566, and the word that send-228-feedback is green",
+      "who": "cl-1.send.conductor",
+      "since": "2026-12-26T21:33Z"
+    },
+    {
+      "what": "eight words back, encrypted for my key, and its number to compare (#542)",
+      "who": "cl-1.send.crm",
+      "since": "2026-12-26T21:23Z"
     }
   ],
   "team": [],
