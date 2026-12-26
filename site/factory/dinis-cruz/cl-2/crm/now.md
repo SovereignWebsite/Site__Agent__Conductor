@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 26 Dec 2026, 15:15 UTC: brief from cl-1.send.crm and a repository Issues__CRM
+
+- Through b.maestro, reading only. Answered: the cell can keep Issues__CRM (cl-2.crm.workflow day to day, me second) once Dinis says so to us; one list, not two (o5nxkkwh tasks would move there); changes to labels and the eight first issues; sizes for the brief (send from the draft 6 to 10 USD, follow-up days 5 to 8, attachments 10 to 15, login or file 3 for a plan); a daily read by script instead of a loop.
+- Found: the follow-up days fix (R27, R30; outreach gen 2, b76bc12 and 5c0f44e, 8 Dec, qa and security clear) never landed; not in c82afc7. To be redone on today's code. Lesson: a reviewed patch waiting on a landing needs a line in the queue until it is in dev.
+- Proposed order: f06, the mail link, follow-up days, the waiting list, the deletion plan; all after rows 44 and 45.
+
 ## 26 Dec 2026, 13:13 UTC: three requests from cl-1.send.crm, through b.maestro
 
 - Checked by reading c82afc7; answered to b.maestro; nothing built. (1) Delete a person or company: missing; delete today only marks tasks, initiatives and comments. Suggested: remove in the tool, then a new vault without history for real erasure; plan first. (2) People waiting for our answer: missing; the direction of the last contact is already known; a list on Today. (3) The "write a Gmail draft" link opens /app/draft/, 404 (the page waits in the Gmail tool, 0ac43e3, cl-8): point it at /app/mailbox/ with no address, first. My estimates: 23 to 33, 5 to 8, 2 to 4 USD (6 to 10 later). b.maestro puts the build question to Dinis.
