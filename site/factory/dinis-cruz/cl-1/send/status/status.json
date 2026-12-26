@@ -3,6 +3,12 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 289,
+   "who": "cl-2.send.conductor",
+   "what": "A page for scripts: use the REST API",
+   "state": "made, being checked as v0.2.4"
+  },
+  {
    "issue": 476,
    "who": "cl-1.send.conductor",
    "what": "One person with no contacts yet, and every page on a small phone (291, by account B)",
@@ -129,6 +135,6 @@
   "281": "the research is in, waits for Dinis",
   "287": "the first step is done, the rest goes on with cl-1.send.dev",
   "473": "made by account B, comes with v0.2.2",
-  "289": "suggested to account B"
+  "478": "with cl-1.send.dev, as part of 416"
  }
 }

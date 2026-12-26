@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 05:56Z
+- **v0.2.4** (c680d2ae, send-204-join, on v0.2.3): the page "Use the REST API" of cl-2 (289, pull request 479), and a steadier test (cl-1.send.dev). Run 51905829056 and security under way; needs his yes. Its test needs cryptography and segno (scratchpad/venv).
+- 478 (cg-1.send.design: the Start button of the recorder is not visible on a phone) taken in, with cl-1.send.dev as part of 416.
+- **v0.2.3 waits for Dinis's yes.**
+
 ## 2026-12-26 05:40Z
 - **416: the recorder passes security as it is (round 119, 9723a61a), not served.** It waits for its address, from Dinis. For that day: serve only what make.py serves and test that the original files give 404; the headers frame-ancestors and Permissions-Policy, if the host can send them; look once for a title field in the film; the screen modes and an iPhone by hand; the hand-over to Send is read by security when it is made.
 
