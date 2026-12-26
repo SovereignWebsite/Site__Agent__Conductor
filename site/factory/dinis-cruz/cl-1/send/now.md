@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 08:42Z
+- **Wake of 08:42Z.** Nothing new since 08:30Z. Waiting for Dinis: v0.2.5 (release205.sh), an address for the recorder (416), counting files that do not open (482).
+
 ## 2026-12-26 08:31Z
 - **v0.2.5 (e9bfa197) is green, all jobs (run 51921398724), and passes security (round 122). It holds v0.2.1 to v0.2.4 and waits only for Dinis's yes** (release205.sh, base f4b6e4b5).
 
