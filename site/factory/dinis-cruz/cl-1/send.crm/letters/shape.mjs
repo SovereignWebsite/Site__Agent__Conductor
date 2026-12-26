@@ -62,12 +62,12 @@ export function cellsOf(draw) {
   return on;
 }
 /** Lines of letters that fill the space, each letter a little apart from the next, and FAT units fatter than the font. */
-export function letters(lines, { font = '900 400px system-ui, -apple-system, "Segoe UI", Roboto, "Arial Black", sans-serif', fat = 12, gap = 34, high = 1056 } = {}) {
-  const H = high / lines.length, k0 = document.createElement('canvas').getContext('2d'); k0.font = font;
+export function letters(lines, { font = '900 400px system-ui, -apple-system, "Segoe UI", Roboto, "Arial Black", sans-serif', fat = 12, gap = 34, between = 66, high = 1056 } = {}) {
+  const n = lines.length, tall = (high - between * (n - 1)) / n, H = tall + between, k0 = document.createElement('canvas').getContext('2d'); k0.font = font;
   const plan = lines.map((t, i) => {
     const all = [...t], m = all.map((c) => k0.measureText(c)), up = Math.max(...m.map((x) => x.actualBoundingBoxAscent)), down = Math.max(0, ...m.map((x) => x.actualBoundingBoxDescent)), ink = m.map((x, j) => (all[j] === ' ' ? 90 : x.actualBoundingBoxRight + x.actualBoundingBoxLeft));
-    const room = 1396 - gap * (all.length - 1) - fat, sy = (H - gap - fat) / (up + down), sx = Math.min(room / ink.reduce((a, b) => a + b, 0), sy * 1.35), yy = Math.min(sy, sx * 2.6), wide = ink.reduce((a, b) => a + b * sx, 0) + gap * (all.length - 1); let x = 800 - wide / 2;
-    return all.map((c, j) => { const o = { c, x: x + m[j].actualBoundingBoxLeft * sx, y: 480 + H * i + (H - (up + down) * yy) / 2 + up * yy, sx, sy: yy }; x += ink[j] * sx + gap; return o; });
+    const room = 1396 - gap * (all.length - 1) - fat, sy = (tall - fat) / (up + down), sx = Math.min(room / ink.reduce((a, b) => a + b, 0), sy * 1.35), yy = Math.min(sy, sx * 2.6), wide = ink.reduce((a, b) => a + b * sx, 0) + gap * (all.length - 1); let x = 800 - wide / 2;
+    return all.map((c, j) => { const o = { c, x: x + m[j].actualBoundingBoxLeft * sx, y: 480 + H * i + (tall - (up + down) * yy) / 2 + up * yy, sx, sy: yy }; x += ink[j] * sx + gap; return o; });
   }).flat();
   // The line has the same width in every letter, whatever the letter is stretched by: the letter is made as a stroke of many small moves.
   return (k) => { const w = k.lineWidth + fat, base = k.getTransform(); k.font = font; k.textAlign = 'left'; k.textBaseline = 'alphabetic'; const n = w > 40 ? 48 : 24;
