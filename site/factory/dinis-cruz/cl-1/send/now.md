@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 11:03Z
+- **v0.2.5 is live since about 11:00Z** (run 51936896754 green). Looked at as a visitor, in Chromium: 52 pages on a phone with no problem, a file in a picture sent and opened, Markdown, table, gallery, folder, an SVG as a picture, the password tools. 473, 474 and 476 are closed; 467 has one small spacing fault left; 289 stays open.
+- 486: a second part of the plan (public key locks); two doubts are with cl-1.send.dev and security. Both files are on send-486-plan (c421db72) of the website repository, because security does not read Issues__Send.
+
 ## 2026-12-26 10:58Z
 - The plan of 486 is there (cl-1.send.dev, comment 8091306750, no code). Security is asked to read it; two points went back: a removed way must probably change the data key, and clocks that are wrong. The name of the passkeys is on the decisions page; the advice is send.sgit.ai.
 - 483 is made on send-416-copy (76b8140a); its run was still going.
