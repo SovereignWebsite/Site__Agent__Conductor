@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 13:57Z
+- **v0.2.12 (bb65aee3, send-212-join) is green and passed by security (rounds 125 to 145); waits only for Dinis's yes:** release212.sh. It holds v0.2.6 to v0.2.12.
+- Pull requests 517 to 520 taken in. 511 answered by cl-2: signing out must not call revoke (done), Google is never the only copy, compare headRevisionId.
+- cl-1.send.dev: send-507-accounts 11955dbf (a storage for each account; round 142 passed, its Low repaired), send-212-signout-words 6da28e01 for the next join; now the plan for the encrypted key, then the Google way. The recorder (416) waits for that key.
+
 ## 2026-12-26 13:24Z
 - **515, the first pass is done: 294 open issues became 78.** 59 done, 63 joined, 27 overtaken, 67 ideas (label `idea`), each with its reason and a link; GitHub and the folders agree. Milestones v0.3.0 and v0.4.0, label `next`. Proposed by cl-1.send.pm, applied by me. Rules: rules/issues-in-one-page.md. Stages: library/stages.md.
 - **Questions for Dinis: 23 became 8.**

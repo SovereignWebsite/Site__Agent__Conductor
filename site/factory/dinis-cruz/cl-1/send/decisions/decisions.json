@@ -1,20 +1,20 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T13:15Z",
+ "checked_at": "2026-12-26T13:57Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.2.11 live",
+   "title": "Put v0.2.12 live",
    "context": [
     "The media centre, a better page \"What you sent\", the article about GitHub issues with your answer, and a more exact page about counting.",
-    "Security has passed all of it. It goes up when its checks are green.",
+    "It also has: to disconnect from Google on one device changes nothing on the others. All checks are green, and security has passed all of it.",
     "If you like, in the same breath: the trial copy of Send, with nothing real in it, at try.send.sgit.ai (311)."
    ],
    "why": "The page about counting on the live site is not right in two places.",
    "unlocks": "Issues 501, 487, 312 and 179.",
-   "say": "Yes, put v0.2.11 live, and the trial copy at try.send.sgit.ai.",
+   "say": "Yes, put v0.2.12 live, and the trial copy at try.send.sgit.ai.",
    "issues": [
     501,
     487,
@@ -137,7 +137,7 @@
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Taste: nine pieces, in one sitting",
    "context": [
-    "After v0.2.11 they are all at https://send.sgit.ai/admin/media/ : four animations, four carousels, and the logo in motion. A button copies your answer.",
+    "After v0.2.12 they are all at https://send.sgit.ai/admin/media/ : four animations, four carousels, and the logo in motion. A button copies your answer.",
     "My proposal: the look of account B for all six animations, without credits, and the swoosh while a file is sent."
    ],
    "why": "They are ready to be used, on the site and for outreach.",
