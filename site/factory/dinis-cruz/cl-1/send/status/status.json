@@ -6,13 +6,13 @@
    "issue": 474,
    "who": "cl-2.send.conductor",
    "what": "All ways to send a password you made, side by side; and when Google says no or not now (473)",
-   "state": "made, being checked as v0.2.2"
+   "state": "v0.2.2 is ready and waits for Dinis"
   },
   {
    "issue": 467,
    "who": "cl-1.send.dev",
    "what": "See what is in a file: Markdown as a page, CSV as a table, a gallery, folders as a tree",
-   "state": "live but for SVG: v0.2.1 is ready and waits for Dinis"
+   "state": "live but for SVG, which comes with v0.2.2"
   },
   {
    "issue": 461,
