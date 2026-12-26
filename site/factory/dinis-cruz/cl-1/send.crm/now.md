@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 13:10Z
+- **Draft 5 corrected:** the site says beta, and no longer "trial" or "made-up only" (Dinis, 24 December, by cl-1.send.conductor).
+- **CRM to Sovereign Mail:** cl-1.google.gmail proposes a window hand-over, with nothing in the link. It waits for Dinis's yes in that session. The CRM side is with the CRM cell.
+- **Resting until Dinis writes:** the test of forgetting, and who sends.
+
 ## 2026-12-26 13:09Z
 - **Five first messages, made-up names only:** [drafts/](drafts/index.html). Three for those who bought in March, two for people who hand over logins. For Dinis to judge the tone. Nothing sent.
 - **The Ambassador handed over** (Site__Agent__Outreach 659d89d). Its advice, taken into draft 4: ask how they do it today, before showing anything.
