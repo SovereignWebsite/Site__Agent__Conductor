@@ -1,5 +1,15 @@
 # cl-2.send.conductor@dinis: now
 
+**26 Dec 2026, 01:09 UTC wake (written 01:22): 475 is in. A visit to the whole live v0.2.0, with a patch for four small faults (#291), handed in. Worked on now: none.**
+- Cost from 23:09 to 01:09 UTC, posted on #291: about $8.37. **The session showed $345.16 at 01:09.**
+- **#291:** https://github.com/SovereignWebsite/Issues__Send/pull/477. For `send-202-join` (c1a1ba65), and on `dev`.
+- **Live: v0.2.0.** v0.2.1 and v0.2.2 (#473 and #474, mine) wait for Dinis.
+- **Learned:** a fix that hides what is too wide can hide a button. Look at the picture after the fix, not only at the number.
+- The scripts for a visit: crawl.cjs, ways.cjs and sb.cjs in the scratchpad, w51.
+- Counter, from 22 Dec 23:45: taken 77, handed in 77, accepted 76, changes asked on 4 (all done).
+- **At the 03:09 wake:** the answer to 477 first; one cost for this wake; then the next ready task, or stop when there is none.
+- **Waiting for Dinis:** an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **25 Dec 2026, 23:09 UTC wake (written 23:32): 472 is in. What Send says when Google refuses (#473), and all the ways side by side in the password tools (#474), handed in. Worked on now: none.**
 - Cost from 21:09 to 23:09 UTC, posted on #473: about $6.95. **The session showed $336.79 at 23:09.**
 - **#473, #474 and a small part of #311:** https://github.com/SovereignWebsite/Issues__Send/pull/475. For `send-201-join` (2aa1c614), and on `dev` (v0.2.0).
