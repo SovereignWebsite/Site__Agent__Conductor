@@ -90,3 +90,26 @@ The 12J card with the band above (y 346) and below (y 1592). "Band" is the formu
 
 - **The band never was the weak part:** in every case it failed only where the message failed too. So its place is free, for the designer to choose
 - **A photo at an angle does not read at all today,** with or without a band. I expect the same for the other drawings, because the reader is the same. I did not try them. That is a wish of its own: a photo of a screen or of a printed card
+
+# How many letters, and how many lines
+
+Asked by Dinis, about 19:00 UTC. Letters drawn as an area, in a common fat font, over the grid of 32 x 24. Each card that could be made was read back from JPEG at 1200, 960, 800 and 600 pixels, and all of them read. "Room" is for the sealed message: about 75 bytes more than its letters.
+
+| On the card | Room, bytes | A message of 40 letters | 150 | 250 | Room with a grid twice as fine (worked out only) |
+|---|---|---|---|---|---|
+| 12J | 1,354 | yes | yes | yes | 1,704 |
+| 2027 | 1,212 | yes | yes | yes | 1,644 |
+| FELIZ / 2027 | 779 | yes | yes | yes | 1,386 |
+| FELIZ / NATAL | 694 | yes | yes | yes | 1,314 |
+| BOM / ANO / 12J | 441 | yes | yes | yes | 1,163 |
+| FELIZ / ANO / NOVO | 358 | yes | yes | yes | 1,261 |
+| LISBOA | 250 | yes | yes | no | 709 |
+| FELIZ / ANO / NOVO / 2027 | 173 | yes | no | no | 914 |
+| OBRIGADO, on one line | 65 | no | no | no | 360 |
+| three lines of six letters | 65 | no | no | no | 944 |
+
+- **What sets the limit is the width of a stroke:** a cell counts only when it is wholly inside. So two short lines are better than one long one
+- **From two lines on it looks thin:** only some spots in each letter are filled. It reads, but it is not beautiful yet
+- **A grid twice as fine** repairs both, and needs 384 bytes in the band in place of 96. That does not fit in the one band of the trial: two bands, or a shorter way to write the area. The best next step
+
+**A fault found on the way, to keep in mind for the real thing:** `plan()` in engine.mjs remembers a drawing by its `id`. If every area has the same `id`, the second card that somebody opens on the same page is read with the shape of the first. In the trial the `id` now holds the area itself.

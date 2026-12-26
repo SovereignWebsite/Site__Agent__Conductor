@@ -43,7 +43,7 @@ function under(b) {
 }
 
 return {
-    id: 'signs', name: signs, by: 'Claude', under, patches, over: b => { signsCard.band = drawBand(b, bytes) },
+    id: `${shape ? 'area' : 'signs'} ${shape ? bytes.join() : signs}`, name: signs, by: 'Claude', under, patches, over: b => { signsCard.band = drawBand(b, bytes) },
     alt: 'um grande 12J sobre uma aldeia branca do Algarve, com fogo de artifício e flor de amendoeira. O 1, o 2 e o J são feitos de pequenas marcas de quatro cores, e são a mensagem encriptada',
     says: ['O 12J é a mensagem. Começa no 1, depois', 'o 2 e o J, como quem os escreve.'],
     moods: [

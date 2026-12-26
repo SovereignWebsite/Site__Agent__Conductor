@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 19:04Z
+- **How many letters fit in a card of any shape,** measured for Dinis: up to three lines of three to five letters with a message of 250 letters; a table is in [the request](requests/2026-12-26__a-card-that-says-how-it-is-read.md), for Issues__Send 555. A grid twice as fine is the next step.
+
 ## 2026-12-26 18:33Z
 - **Any shape as a card,** an idea of Dinis: the band says which cells of a grid hold data, 96 bytes for any shape. Tried with "12J" and "Olá" in common fonts, "27" with serifs, and a heart from an SVG: all read. Written in [the request](requests/2026-12-26__a-card-that-says-how-it-is-read.md), Issues__Send 555, with the two harder tests: the place of the band is free, and a photo at an angle reads nothing today.
 
