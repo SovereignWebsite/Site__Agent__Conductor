@@ -1,22 +1,22 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T14:54Z",
+ "checked_at": "2026-12-26T16:32Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "No words for one's own key, and a voice for the animations",
+   "title": "A voice for the four films, and which three steps",
    "context": [
-    "1. Sharing has no passphrase any more, as you said (522). The backup of one's own key, and the account of this browser, still open with eight words. My proposal: a passkey for every day, and a recovery picture to keep. No words anywhere.",
-    "2. A voice for the animations (501): about 25 US cents, estimated from the last film. Two of the four wait for the new three ways."
+    "1. Four films with words on the screen are ready (501). The first two are your lines: \"Send an encrypted file as a picture\" and \"Send a password as a picture\". A voice for the four: about 25 US cents, estimated from the last film.",
+    "2. The three steps on the home page (498): a second version is made from pictures of our real pages. My proposal: that one, from v0.2.15 on."
    ],
-   "why": "Each one is the next step of something that you asked for.",
-   "unlocks": "Issues 522 and 501.",
-   "say": "Yes to both.",
+   "why": "You asked for both today.",
+   "unlocks": "Issues 501 and 498.",
+   "say": "Yes to the voice, and take the steps from the real pages.",
    "issues": [
-    522,
-    501
+    501,
+    498
    ]
   },
   {
@@ -57,15 +57,14 @@
   {
    "agent": "cl-1.observability",
    "session": "session_018yvwtP82VgYC5Qc148HBjo",
-   "title": "What we count, and how long we keep it",
+   "title": "Count files that do not open, and the five privacy sentences",
    "context": [
-    "1. Keep the notes for 90 days, with a fresh vault once a year. Today it is 400 days, and the history of the vault holds them longer.",
-    "2. May the site also count when a file does not open, with one word for the reason (482)? You can say this one here or there.",
-    "3. The five sentences about privacy for the first page (179): do you agree?"
+    "1. May the site also count when a file does not open, with one word for the reason (482)? You can say this one here or there.",
+    "2. The five sentences about privacy for the first page (179): do you agree?"
    ],
-   "why": "Shorter is easier to say, and to keep.",
+   "why": "We learn when Send fails somebody, and people read in five sentences what we count.",
    "unlocks": "Issues 482 and 179.",
-   "say": "Yes, 90 days and a fresh vault once a year. Yes, count files that do not open. And the five sentences are good.",
+   "say": "Yes, count files that do not open. And the five sentences are good.",
    "issues": [
     482,
     179
@@ -109,20 +108,17 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Taste: nine pieces, in one sitting",
+   "title": "Taste: the carousels, in one sitting",
    "context": [
-    "After v0.2.12 they are all at https://send.sgit.ai/admin/media/ : four animations, four carousels, and the logo in motion. A button copies your answer.",
-    "My proposal: the look of account B for all six animations, without credits, and the swoosh while a file is sent."
+    "At https://send.sgit.ai/admin/media/ : four carousels. A button copies your answer. The swoosh and the films are settled or above."
    ],
    "why": "They are ready to be used, on the site and for outreach.",
-   "unlocks": "Issues 372, 188, 189, 190 and 348.",
-   "say": "The look of account B for all of them, and yes to the swoosh.",
+   "unlocks": "Issues 188, 189 and 190.",
+   "say": "The look of account B for all of them.",
    "issues": [
-    372,
     188,
     189,
-    190,
-    348
+    190
    ]
   },
   {
@@ -154,6 +150,18 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-26 16:28 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "Strong keys only (522): no passphrase and no words of any kind, for sharing and for one's own key: a passkey for every day, and a recovery picture to keep."
+  },
+  {
+   "when": "2026-12-26 15:52 UTC",
+   "session": "session_018yvwtP82VgYC5Qc148HBjo",
+   "agent": "cl-1.observability",
+   "text": "Keep what we count for 400 days, and no yearly vault."
+  },
   {
    "when": "2026-12-26 14:13 UTC",
    "session": "session_018yvwtLyyzrWAfVMVkHChP6",

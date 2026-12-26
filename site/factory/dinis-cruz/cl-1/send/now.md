@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 16:33Z
+- **v0.2.14 is pushed: send-214-join ea6ef21a**, GitHub's run 51975756906 is on, cl-1.security.semgrep reads af361f78..ea6ef21a. Then his yes. He wants the card creator live today.
+- **Dinis, 16:27 to 16:28Z:** pictures in two parts, whole or torn in two, each half with its instruction (539); strong keys only, no passphrases and no words (522). Through cl-1.send.crm: a vault key as a kind of its own (536), drawings for it (537). And one JSON structure for every kind of content (538).
+- Taken in: the page Examples (493), the three steps from real pages (498), four films with words (501), all of cl-2.send.conductor; the design "what is stored" (509) of cg-1.send.design. For v0.2.15 with cl-1.send.dev.
+
 ## 2026-12-26 16:26Z
 - Context compacted about 16:20Z (760k tokens before; cost 1,055 USD since 10 Dec).
 - cl-1.send.dev-ops found that six parts of the tests of /secret/ never ran on /secret/ in CI (an include entry is joined to a job that exists). Put right in v0.2.14. Also found here: tests that read the frozen v0.2.13 code in www/assets; they now read the build's own folder (tests/code.mjs).
