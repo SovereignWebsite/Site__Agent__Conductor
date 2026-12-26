@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 22:35Z
+- **The carousel after Dinis's reading of it:** he took the band for the decryption key. It is the map; the key is inside the letters, beside the encrypted message. A new page shows where, on the real squares (checked by opening a sealed message by hand with those bytes), and the page about reading has four parts in four colours. Thirteen pages.
+- His reading is also an idea: a card with the key in a part of its own, that one can see and cut off. It fits Issues__Send 539.
+
 ## 2026-12-26 22:31Z
 - **The 12J card is made again in the way of letters/,** on Dinis's yes. On the branch with the reader it opens as PNG, as JPEG at 960, 800 and 600 pixels, as a screenshot, and with the browser slowed four times. So send.sgit.ai does not need the drawn 12J any more (the first point of 554). The message and the card are with him only.
 - He wants to hear when it works on send.sgit.ai. At this time the site is v0.2.15.
