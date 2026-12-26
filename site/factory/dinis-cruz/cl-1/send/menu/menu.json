@@ -6,7 +6,8 @@
       {"title": "Decisions", "href": "/factory/dinis-cruz/cl-1/send/decisions/"},
       {"title": "Where Send is today", "href": "/factory/dinis-cruz/cl-1/send/status/"},
       {"title": "The last 24 hours", "href": "/factory/dinis-cruz/cl-1/send/activity/"},
-      {"title": "The numbers", "href": "/factory/dinis-cruz/cl-1/send/kpis/"}
+      {"title": "The numbers", "href": "/factory/dinis-cruz/cl-1/send/kpis/"},
+      {"title": "The new Admin, to look at", "href": "/factory/dinis-cruz/cl-1/send/admin-look/"}
     ]},
     {"title": "Outreach", "links": [
       {"title": "Follow-ups", "href": "/factory/dinis-cruz/cl-1/send.crm/asked/"},
