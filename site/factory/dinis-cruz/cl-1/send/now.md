@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 18:07Z
+- **v0.2.15 is live** (dev 1d3bb0c8, run 51985153157; security rounds 163, 164). Looked at: 9 pages on an iPhone's size, a card made, tried in a new tab, and opened on /open/ in 1.4 s. Two jobs at GitHub took over ten minutes where they need seconds, and then passed.
+- **Dinis posted four cards on LinkedIn, about 17:55Z.** His screenshots from the app, with buttons on top, all opened. An article for the newsroom is in articles/ and with the journalist, who asks him before it is published. The journalist's interview with me (nine questions) is answered; Dinis sees it first.
+- v0.2.16 = cl-1.send.dev (boot.js, the API from our own host, Examples, the cards of the home page, 527). v0.2.17 = cl-1.send.dev-ops (ten jobs, tests/parts.json). The plan of 522 is with security.
+- **Waits for Dinis:** who puts two limits into the Send server (private, in this session); protection of main; the link of the post with ?via=linkedin-cards before a boost.
+
 ## 2026-12-26 17:33Z
 - **v0.2.15 = send-215-preview a8829b02**: a link preview for whoever got something, and new pictures open at send.sgit.ai/open/. **Dinis, about 17:28Z: "Yes push that next release live as soon as it is ready"**: release215.sh runs without another question when GitHub's run is green and cl-1.security.semgrep passes it. cl-1.send.dev's work becomes v0.2.16.
 - Dinis tried the cards with a friend by WhatsApp: it works. Beacon (539) and the strongroom (537) are chosen; second round: better drawing, separate colour schemes for message and key.
