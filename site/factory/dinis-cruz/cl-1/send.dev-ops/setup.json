@@ -45,9 +45,16 @@
       "repo": "SGit-AI/SGit-AI__Website__Send",
       "branch": "dev",
       "role": "the site: workflows, tests, tools",
-      "access": "attached with push, not used to write: it needs the yes of Dinis that names it (joiner review DO5)",
-      "push_needed": "no: patches go through Issues__Send, and cl-1.send.conductor brings them in",
-      "checked": "92da40f"
+      "access": "attached with push; not used to write before the licence covers it",
+      "push_needed": "yes, branches of its own (send-534-...), after the licence",
+      "checked": "1a9329a",
+      "basis": {
+        "words": "yes, DevOps needs to push branches to that repo, correct.",
+        "who": "Dinis Cruz, in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R",
+        "event": "8f88856d-e13b-8007-9212-668d84c238dd",
+        "when": "2026-12-26T17:04:31Z",
+        "seen": "read at source by this session with get_event"
+      }
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
@@ -84,7 +91,11 @@
       "Google Drive connector",
       "Claude Docs connector",
       "Claude artifacts connector",
-      "Higgsfield connector"
+      "Higgsfield connector",
+      "OPENROUTER_API_KEY",
+      "OPEN_ROUTER_KEY",
+      "PT_PILOT_ACCESS_KEY",
+      "SG_SEND_ACCESS_TOKEN"
     ],
     "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
   },
@@ -114,10 +125,10 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T16:36Z",
+  "updated_at": "2026-12-26T17:08Z",
   "title": "🟢 ⏳ 🛠️ cl-1.send.dev-ops@dinis (gen 1)",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "reviews": {
-    "jml": "conditions at 32efcb7, DO1 and DO2 blocking (Site__Agent__JML a6d1ed5)"
+    "jml": "pass at 98e0f7a (Site__Agent__JML 9ba1352)"
   }
 }

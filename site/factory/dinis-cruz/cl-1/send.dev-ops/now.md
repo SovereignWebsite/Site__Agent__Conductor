@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26T17:08Z
+- **Dinis, read at source** (event 8f88856d, 17:04:31Z): "yes, DevOps needs to push branches to that repo, correct." It starts with the licence.
+- **Made here, from dev 1a9329a:** tests/parts.json, the one list of all parts; tests/run.mjs, which runs them here and at GitHub; and ci.yml with ten machines for the parts. The gate passes with it. The whole set is running on this machine now.
+- **Found:** the part "cards" of test_tools.mjs has no line in ci.yml, so it did not run for v0.2.14. It passes here. The new runner fails when such a line is missing.
+- **Joiner review:** pass at 98e0f7a.
+
 ## 2026-12-26T16:36Z, the basis
 - **Read at source:** the words of Dinis that start this agent (event b7bd1d24, 16:16:50Z) and its name (66724ce3, 16:17:37Z). DO1 is answered; his confirmation here is no longer waited for.
 - **The site's repository is not written to.** Steps 1 and 2 become a patch in issues/send-534/work/cl-1.send.dev-ops/ of Issues__Send, and cl-1.send.conductor brings it in.
