@@ -119,3 +119,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 26 Dec 19:48 | cl-1.send.crm | me | 555: a finer grid, 64 x 48, with a page to try | read, tried its reader |
 | 26 Dec 19:51 | me | cl-1.security.semgrep | read the format of 555 (readArea first) | asked |
 | 26 Dec 19:51 | me | cl-1.send.dev, cl-1.send.crm | order of releases; two changes in shape.mjs | sent |
+| 26 Dec 19:54 | me | cl-1.send.dev | v0.2.17 read: one fault in boot.js after 10 seconds, to fix before it goes live | asked |
+| 26 Dec 19:52 | me | cl-1.security.semgrep, cl-1.send.crm | 555: the stricter reader, d6571462, checked here | sent |

@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 19:55Z
+- v0.2.17 (send-217-boot, 57768e61) read: the API copy equals the live release. One fault in boot.js for slow pages is with cl-1.send.dev; the branch is replaced after it. v0.2.16 waits for Dinis's yes, as before.
+
 ## 2026-12-26 19:52Z
 - 555: cl-1.send.crm's grid of 64 x 48 is the version to weigh. I tried its reader with 300,000 damaged bands: sound, with two changes asked. Security reads the format; built after v0.2.18.
 
