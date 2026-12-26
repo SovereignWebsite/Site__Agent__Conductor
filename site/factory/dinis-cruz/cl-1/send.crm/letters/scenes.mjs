@@ -67,4 +67,10 @@ const algarve = {
   },
 };
 const plain = (name, colours, strong) => ({ name, mood: { name, night: true, colours, strong, alarm: '#FFC45C' }, paint(b) { stars(b, 120, 1680); glow(b, 1100, b.colours[1], .4); } });
-export const SCENES = { london, algarve, sky: plain('Night sky, blue', ['#0C2344', '#1E7FC0', '#F9A03F', '#FFF3DA'], '#FFB765'), green: plain('Night sky, green', ['#0E2A22', '#1F8A66', '#F0B64A', '#FFF7E0'], '#7FE0BB') };
+/** A light one: hills in the morning, with a low sun. */
+const morning = {
+  name: 'Hills in the morning', high: 860, rim: '#FFFFFF', mood: { name: 'Morning', night: false, colours: ['#1D3557', '#D1495B', '#EDAE49', '#FFF8E7'], strong: '#A8323F', alarm: '#9A3412' },
+  paint(b) { const { mix, colours: [dark, red, gold, pale], dot, path, ground } = b; for (let i = 1; i < 6; i++) box(b, 0, 900 + i * 90, 1600, 790 - i * 90, mix(ground, gold, .09 * i)); dot(1180, 1330, 190, mix(ground, gold, .55)); dot(1180, 1330, 140, gold);
+    for (const [y, a, f, c] of [[1440, 46, .0042, mix(pale, red, .38)], [1520, 40, .0056, mix(pale, red, .62)], [1600, 32, .0071, mix(red, dark, .45)], [1650, 20, .011, mix(red, dark, .78)]]) path([...Array.from({ length: 81 }, (_, i) => [i * 20, y + a * Math.sin(i * 20 * f + y)]), [1600, 1690], [0, 1690]], c); },
+};
+export const SCENES = { london, algarve, sky: plain('Night sky, blue', ['#0C2344', '#1E7FC0', '#F9A03F', '#FFF3DA'], '#FFB765'), green: plain('Night sky, green', ['#0E2A22', '#1F8A66', '#F0B64A', '#FFF7E0'], '#7FE0BB'), violet: plain('Night sky, violet', ['#1E1238', '#8E44C9', '#FF9E6D', '#FFF1E0'], '#FFB88F'), morning };

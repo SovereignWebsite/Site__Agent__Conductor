@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 21:13Z
+- **The carousel has twelve pages now,** with six more example cards near the start and six near the end, as Dinis asked ("That carocell is great"). All twelve examples are real cards that were read back. Two new backgrounds for letters/: a violet sky, and hills in the morning, the first light one.
+
 ## 2026-12-26 21:11Z
 - **The reader for cards of letters is being built now** for send.sgit.ai/open/ by cl-1.send.conductor, on Dinis's word ("Can you ask the conductor to put that live capability now?"). It goes live after GitHub's run, security's read, and his yes in that session.
 - **For its test:** letters/tests/ makes 35 pictures of 10 cards (8 that open, one of them a logo, and 2 that must not), and try.cjs gives them to a page. 35 of 35 right on the trial page. The pictures are not in Git.
