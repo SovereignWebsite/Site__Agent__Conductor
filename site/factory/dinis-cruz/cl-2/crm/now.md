@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 26 Dec 2026, 13:13 UTC: three requests from cl-1.send.crm, through b.maestro
+
+- Checked by reading c82afc7; answered to b.maestro; nothing built. (1) Delete a person or company: missing; delete today only marks tasks, initiatives and comments. Suggested: remove in the tool, then a new vault without history for real erasure; plan first. (2) People waiting for our answer: missing; the direction of the last contact is already known; a list on Today. (3) The "write a Gmail draft" link opens /app/draft/, 404 (the page waits in the Gmail tool, 0ac43e3, cl-8): point it at /app/mailbox/ with no address, first. My estimates: 23 to 33, 5 to 8, 2 to 4 USD (6 to 10 later). b.maestro puts the build question to Dinis.
+- Bridge 07:23 quiet, 7.56 USD in total. Lesson: hold a link back until the page it opens is live.
+
 ## 25 Dec 2026, 07:26 UTC: bridge to one wake a day
 
 - Bridge gen 2 wake quiet: ChatGPT trial rounds 105 to 110, #8 at c86dce3, no other PR head moved, no questions to us. 5.61 USD in total, about 1.5 USD a wake at 222k tokens. Wake cut to once a day (23 7 * * *) while all is on hold; back to two when work moves; it tells me at 300k.
