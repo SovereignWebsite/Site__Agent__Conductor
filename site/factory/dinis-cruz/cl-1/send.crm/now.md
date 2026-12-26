@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 23:00Z
+- **Two pages more in the carousel, as Dinis asked:** where the key is in the ALICE card (32 bytes, spread over 12 blocks), and in the picture with a film (358 dots in one line, locked for one person; read from the header of that picture). Seventeen pages.
+
 ## 2026-12-26 22:57Z
 - **How much fits, shown for Dinis:** the opening of Alice in Wonderland, 347 words, inside the word ALICE. It opens on the branch of v0.2.19 as PNG, as JPEG at 960 and 600 pixels, as a screenshot, and from the page of the carousel. Two new pages in the carousel, this one and the picture that carries a whole file. Fifteen pages.
 - Measured: five letters hold up to 2,000 letters of text, three letters up to 2,400, and two lines ("LOTS", "OF DATA") 1,500. All read back at 600 pixels.
