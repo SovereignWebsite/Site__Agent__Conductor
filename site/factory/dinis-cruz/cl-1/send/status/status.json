@@ -46,9 +46,9 @@
   },
   {
    "issue": 416,
-   "who": "cl-1.send.conductor",
+   "who": "cl-1.send.dev",
    "what": "The Video Recorder and the Narrated Review come to Send, each with \"send it\" at the end",
-   "state": "planned next"
+   "state": "started: the Video Recorder first, with a plan on the issue"
   },
   {
    "issue": 280,
@@ -128,6 +128,7 @@
   "313": "all six tasks are in, it goes on the site next",
   "281": "the research is in, waits for Dinis",
   "287": "the first step is done, the rest goes on with cl-1.send.dev",
-  "473": "made by account B, comes with v0.2.2"
+  "473": "made by account B, comes with v0.2.2",
+  "289": "suggested to account B"
  }
 }
