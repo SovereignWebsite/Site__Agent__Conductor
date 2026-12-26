@@ -425,6 +425,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.usage/agent.json"
         },
         {
+          "agent": "cl-1.send.crm@dinis",
+          "account": "cl-1",
+          "project": "SG/Send: relations, follow-ups and the daily list",
+          "path": "/factory/dinis-cruz/cl-1/send.crm/agent.json"
+        },
+        {
           "agent": "cl-8.knee-vr.conductor@dinis",
           "account": "cl-8",
           "project": "Knee VR cell",
