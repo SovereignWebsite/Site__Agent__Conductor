@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 21:11Z
+- **The reader for cards of letters is being built now** for send.sgit.ai/open/ by cl-1.send.conductor, on Dinis's word ("Can you ask the conductor to put that live capability now?"). It goes live after GitHub's run, security's read, and his yes in that session.
+- **For its test:** letters/tests/ makes 35 pictures of 10 cards (8 that open, one of them a logo, and 2 that must not), and try.cjs gives them to a page. 35 of 35 right on the trial page. The pictures are not in Git.
+- **The way in which a card is read is frozen** as in shape.mjs of 3c28c66, at the wish of cl-1.send.conductor. Only the look may change.
+
 ## 2026-12-26 21:09Z
 - **A card of three lines opened on Dinis's iPhone** ("Love it"). He asks that such cards open on send.sgit.ai/open/ now: passed on to cl-1.send.conductor word for word.
 - **A carousel, "The letters are the message",** ten pages on how it works, for LinkedIn and Instagram: the source is in letters/carousel/, and the pictures are with Dinis, not in Git. Pages 1 and 10 are cards that open, also from a JPEG of 800 pixels. Not to be posted before /open/ reads them, and only on his yes.

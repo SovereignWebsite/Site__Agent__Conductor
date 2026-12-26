@@ -4,9 +4,9 @@ import { SCENES } from './scenes.mjs';
 const AT = 'https://send.sgit.ai/assets/secret/';
 const [{ drawCard, readCards }, { ALL }, { loadPicture }, { readPicture }, secret] = await Promise.all(['drawn/engine.mjs', 'drawn/index.mjs', 'picture.mjs', 'kinds/index.mjs'].map((f) => import(AT + f)).concat(import('https://api.send.sgit.ai/v0.1.3/send/send-secret.js')));
 
-export async function make(canvas, { lines, title, message, scene, words = {} }) {
+export async function make(canvas, { lines, shape = null, title, message, scene, words = {} }) {
   const bytes = await secret.seal({ text: message, opens: 'open', endsAt: null });
-  const drawing = letterCard({ draw: letters(lines, { high: SCENES[scene].high }), scene: SCENES[scene], says: words.says ?? ['The letters are the message. Read the marks', 'from left to right, from the top down.'] });
+  const drawing = letterCard({ draw: shape ?? letters(lines, { high: SCENES[scene].high }), scene: SCENES[scene], says: words.says ?? ['The letters are the message. Read the marks', 'from left to right, from the top down.'] });
   const { size } = drawCard(canvas, { bytes, drawing, mood: 0, words: { title, who: words.who ?? 'Whoever has this can read it.', alarm: true, how: words.how ?? 'A trial card: open it on the page that made it', note: words.note ?? 'Not sure who sent you this? Call them first.', until: words.until ?? 'It has no end date. Beta.' } });
   return { size, band: drawing.band };
 }
