@@ -3,6 +3,12 @@
   "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
   "working": [
     {
+      "issue": 534,
+      "who": "cl-1.send.dev-ops",
+      "what": "The tests in a quarter of the time",
+      "state": "new today: its set-up, then a plan"
+    },
+    {
       "issue": 528,
       "who": "cl-1.send.dev",
       "what": "After a release, no mix of old and new files, and no silence",

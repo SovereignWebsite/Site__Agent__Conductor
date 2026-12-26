@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 16:19Z
+- **cl-1.send.dev-ops@dinis (gen 1), session_018yvwtMvuUeH4ARiXGvHTmF, started at 16:17Z on Dinis's word** (16:16:50Z, event fc3606ea: "create a new cl-1.send/dev-ops agent"; the name with a hyphen, his word at 16:18Z). Its first key had the name cl-1.send.devops for some minutes: retired. Task: 534; every account proposes on 535. Joiner review by cl-1.jml and a licence come before it changes the site's repository.
+- **The red runs that he saw had my bar as their cause** (Tools, 1160 px, 4b961fcf). Lesson: all parts of the matrix here before a push: scratchpad/runall.py.
+- v0.2.14 (send-214-join, 3e73b0d7 and local changes): 404 page with Swoosh, GitHub's sign and Sign in at every width, a menu of the tools, the version history by line, a build with addresses of its own. The whole matrix runs here now. Then push, security, his yes. v0.2.15 waits on send-215-boot for the rebase.
+- New for other accounts: 531, 532, 533 (tools, very visual).
+
 ## 2026-12-26 15:52Z
 - **Dinis, 15:34:58Z: "yes please make it, and yes add an exception to that commit".** The exception is in rules/exceptions.json (Issues__Send) and in the tools (GitHub-Issues-FS); the site of the issues is published again since 15:46Z. "Make it" understood as the look of Admin (521): asked of cl-2.send.conductor.
 - **v0.2.14 is held for a real bug (528):** a release mixes old and new files in a browser that has Send open, and the page dies in silence. cl-1.send.dev makes it on send-214-one-version: a folder for each build, a first script that never stays silent, comments left out of the copies for the room. No release before that.
