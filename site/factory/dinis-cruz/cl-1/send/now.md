@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 08:25Z
+- **v0.2.5** (e9bfa197, send-205-join, on v0.2.4): the three points of security for the REST programs, by cl-2 (pull request 481). Run 51921398724 and security under way; needs his yes.
+- New: 482 (count when a file does not open; from the report of cl-1.observability; asked of Dinis, because we tell people that we count four steps). 480 of cg-1.send.design (Save after Stop, on a phone) taken in, with cl-1.send.dev.
+- Report for 25 Dec: 60 page views by people, 17 visitors, 16 of them new; /open/ 8 views, 4 opened; 3 files sent.
+- **v0.2.4 waits for Dinis's yes.**
+
 ## 2026-12-26 06:42Z
 - **Wake of 06:42Z.** No pull requests, no new issues, newsroom v0.14.398, nothing new. The recorder on a phone passes security (round 121). Waiting for Dinis: v0.2.4 (release204.sh), and an address for the recorder. Context 696k tokens; cost 964.50 USD since 10 Dec (get_session).
 

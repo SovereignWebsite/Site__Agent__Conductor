@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T06:02Z",
+ "checked_at": "2026-12-26T08:25Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -41,6 +41,22 @@
    "say": "Yes, a tools site of its own, at tools.sgit.ai.",
    "issues": [
     416
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May the site also count when a file does not open, and why",
+   "context": [
+    "On 25 December 17 visitors came. Eight views of the page to open a file, and four files opened. We cannot tell a fault from somebody who left.",
+    "One word would go out, from a fixed list: ended, not there, wrong words, damaged, no answer. Never a name, a size or an address.",
+    "We tell people today that we count page views and four steps. That page would change with it."
+   ],
+   "why": "It changes what we promise to people.",
+   "unlocks": "Issue 482.",
+   "say": "Yes, count the files that do not open.",
+   "issues": [
+    482
    ]
   },
   {
