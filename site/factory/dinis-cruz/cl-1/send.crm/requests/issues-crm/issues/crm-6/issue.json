@@ -5,8 +5,8 @@
  "title": "Add a login or a file to a draft, encrypted by Send",
  "description": "Send can put a login into a mail as encrypted text, and a file as a picture. Both were tried with made-up ones. Today a person makes them on another page and carries them over.",
  "status": "open",
- "created_at": 1798295790000,
- "updated_at": 1798295790000,
+ "created_at": 1798295798000,
+ "updated_at": 1798295798000,
  "created_by": "cl-1.send.crm@dinis",
  "tags": [
   "area:mail",

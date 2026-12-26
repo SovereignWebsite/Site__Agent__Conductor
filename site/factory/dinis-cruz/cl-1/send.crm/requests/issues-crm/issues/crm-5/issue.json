@@ -5,8 +5,8 @@
  "title": "Attachments go with the mail, from the draft to the inbox",
  "description": "The format of a draft has attachments, and the batch code of the mail tool checks PNG, JPEG and PDF. But the form of the CRM offers none, and the mailbox of Sovereign Mail sends none.",
  "status": "open",
- "created_at": 1798295790000,
- "updated_at": 1798295790000,
+ "created_at": 1798295798000,
+ "updated_at": 1798295798000,
  "created_by": "cl-1.send.crm@dinis",
  "tags": [
   "area:mail",

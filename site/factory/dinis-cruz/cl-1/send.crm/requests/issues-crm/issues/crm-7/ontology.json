@@ -13,7 +13,8 @@
   "platform": [
    "any"
   ],
-  "maturity": "explorer"
+  "maturity": "explorer",
+  "start": "plan-first"
  },
  "links": []
 }

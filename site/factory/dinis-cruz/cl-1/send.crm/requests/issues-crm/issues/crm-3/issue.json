@@ -5,8 +5,8 @@
  "title": "A sent mail starts the days until the follow-up",
  "description": "A record in sent/ marks the draft as sent. But \"last contact\" on the board and the list of follow-ups do not see it, so nobody is reminded.",
  "status": "open",
- "created_at": 1798295790000,
- "updated_at": 1798295790000,
+ "created_at": 1798295798000,
+ "updated_at": 1798295798000,
  "created_by": "cl-1.send.crm@dinis",
  "tags": [
   "area:mail",

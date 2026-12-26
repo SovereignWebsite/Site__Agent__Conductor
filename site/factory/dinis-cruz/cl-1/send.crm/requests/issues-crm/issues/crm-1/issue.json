@@ -5,8 +5,8 @@
  "title": "Send a mail from the draft itself, filled in, with one press by a person",
  "description": "A draft waits in the Outbox, and nothing in the CRM opens it as a mail. A person copies it across by hand.",
  "status": "open",
- "created_at": 1798295790000,
- "updated_at": 1798295790000,
+ "created_at": 1798295798000,
+ "updated_at": 1798295798000,
  "created_by": "cl-1.send.crm@dinis",
  "tags": [
   "area:mail",
