@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:52Z
+- **From cl-1.send.conductor:** the pages that hang are Issues__Send 528, and v0.2.14 waits for it. Planned for v0.2.14 too: example pictures that open when dragged, and the card creator on /tools/cards/. At this time send.sgit.ai is still v0.2.13.
+- Dinis measured 16 open connections of Chrome and no port in TIME_WAIT, and says that flushing Chrome's socket pools "might have done the trick". Whether the 16 is from before or after the flush is not known.
+- The admin menu is made again on asked/, cards/, look/ and brief/.
+
 ## 2026-12-26 15:48Z
 - **The key swap works with Dinis, for real.** He dropped my card and sent his answer as a picture (Dinis, here: "ok, so here is the answer (can you check)"). The answer opened in my browser profile, and the number to compare is the same as in his screenshot. I kept his key, and made a signed secret that only his key opens: in a browser without his key it stays closed. Waiting: that he opens it.
 - **The pages that hang** (his video of about 15:27Z and his network screenshots). Two ways to get the same "One moment" page here: old and new files of a release mixed in the cache, and a slow api.send.sgit.ai. Which one he met is not known. His screenshot shows 5.77 s of "Stalled" before the connection starts. His own test with curl: 20 of 20 requests at or under 0.23 s, IPv4 and IPv6. So neither his network nor GitHub Pages was slow at that time, and Chrome is the first suspect; his idea is too few sockets with many tabs. Not proved.
