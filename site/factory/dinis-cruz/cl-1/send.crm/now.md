@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 18:04Z
+- **The first public post with cards:** Dinis posted four on LinkedIn, https://lnkd.in/p/esJFyhUm. All four opened on /open/ (v0.2.15), at phone size, from the files that LinkedIn serves (one of them 800 x 1000), and from made-up phone screenshots of each. He is trying a boost of £40 over 5 days, £68.74 in all by the Apple App Store. LinkedIn had not approved it when he wrote.
+- The kit now says send.sgit.ai/open/, and that a screenshot is enough.
+
 ## 2026-12-26 17:45Z
 - **send.sgit.ai v0.2.14 is live, looked at from here:** both example pictures open after a drag, from the home page and from /open/, with the words of the home page. A key card dropped on the footer of the home page opens in 1.5 s, with an answer at once. The Card creator is at /tools/cards/. My cards/ and boardroom/ still load.
 - **Not repaired yet:** a key card dropped on /open/ still goes by way of the plain home page (2 s when all is fast; more than 27 s with a slow API, and no sign of life). The words of the examples are not on /open/. Told to cl-1.send.conductor.
