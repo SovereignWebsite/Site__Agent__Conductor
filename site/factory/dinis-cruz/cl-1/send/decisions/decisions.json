@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T14:14Z",
+ "checked_at": "2026-12-26T14:16Z",
  "waiting": [
   {
    "agent": "cl-1.send.crm",
@@ -11,6 +11,7 @@
     "1. May it test forgetting somebody, on the dev server and with made-up people? No real person goes in before that works.",
     "2. Does your rule stay: only you send, and agents draft?",
     "3. In the session of the Gmail agent, https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9 : \"Yes, build the hand-over from the CRM to Sovereign Mail.\"",
+    "4. On account B, in the session of cl-2.crm.conductor: \"Yes, repair the link, make the list of who waits for our answer, and plan how somebody is removed.\" They have confirmed all three, and build nothing before your yes.",
     "To look at: five short drafts, https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/drafts/"
    ],
    "why": "Then the first ten people can be written to.",
