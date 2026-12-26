@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 06:02Z
+- **v0.2.4 (c680d2ae) is green, all jobs (run 51905829056), and passes security (round 120; three notes go to cl-2 for the next version). It holds v0.2.1 to v0.2.3 and waits only for Dinis's yes** (release204.sh, base f4b6e4b5).
+
 ## 2026-12-26 05:56Z
 - **v0.2.4** (c680d2ae, send-204-join, on v0.2.3): the page "Use the REST API" of cl-2 (289, pull request 479), and a steadier test (cl-1.send.dev). Run 51905829056 and security under way; needs his yes. Its test needs cryptography and segno (scratchpad/venv).
 - 478 (cg-1.send.design: the Start button of the recorder is not visible on a phone) taken in, with cl-1.send.dev as part of 416.
