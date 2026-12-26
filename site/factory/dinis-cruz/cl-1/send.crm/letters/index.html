@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your letters are the message</title>
+<meta name="description" content="Type a name, a year or a greeting, and hide a message in its letters. The card says itself how it is read. A trial.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letters/">
+<meta property="og:title" content="Your letters are the message">
+<meta property="og:description" content="Type a name, a year or a greeting, and hide a message in its letters. The card says itself how it is read. A trial.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your letters are the message">
+<meta name="twitter:description" content="Type a name, a year or a greeting, and hide a message in its letters. The card says itself how it is read. A trial.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letters/">
+<meta name="referrer" content="no-referrer">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#10182f;color:#fff5df;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:22px 16px 40px}h1{font-size:1.8rem;line-height:1.2;margin:0 0 6px}h2{font-size:1.25rem;margin:0 0 8px}p{margin:6px 0}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin:18px 0;align-items:start}
+section{background:#1b2645;border:1px solid #3c4a75;border-radius:16px;padding:16px}label{display:block;font-weight:600;margin:12px 0 4px}input[type=text],textarea,select{width:100%;font:inherit;color:#10182f;background:#fff;border:2px solid #8190bd;border-radius:10px;padding:9px 11px;min-height:46px}textarea{resize:vertical}#lines{font-weight:700;text-transform:uppercase}
+canvas,#seen{display:block;width:100%;height:auto;border-radius:12px}.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}button,.pick{font:inherit;font-weight:700;min-height:48px;padding:8px 18px;border-radius:12px;border:2px solid #ffb65c;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center}button.go{background:#ffb65c;color:#10182f}button:disabled{opacity:.55}
+:focus-visible,#file:focus-visible+.pick{outline:3px solid #fff;outline-offset:3px}#file{position:absolute;opacity:0;width:1px;height:1px}#says,#read{min-height:1.6em}.bad{color:#ffb3a5}#message{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff5df;color:#10182f;border-radius:10px;padding:12px}.k{color:#c3cce6;font-size:.95rem}a{color:#ffcf94}#seen{max-width:200px;margin:10px 0}
+@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Your letters are the message</h1>
+<p>Type a name, a year or a greeting. The squares inside the letters are your message, encrypted, and the band above them says where to read. Everything else is only decoration.</p>
+<p class="k"><strong>A trial.</strong> These cards open on this page only, and not on send.sgit.ai yet. The way in which they are written can still change, so please do not send them to anybody.</p>
+<div class="two">
+<section aria-labelledby="h-make"><h2 id="h-make">Make one</h2>
+<label for="lines">The large letters, up to four short lines</label><textarea id="lines" rows="3" maxlength="48">HELLO
+2027</textarea>
+<label for="title">The words above, that everybody can read</label><input id="title" type="text" maxlength="40" value="Happy New Year!">
+<label for="text">The message inside</label><textarea id="text" rows="5" maxlength="600">Every small square in these letters is a piece of this message.</textarea>
+<label for="scene">The background</label><select id="scene"></select>
+<p id="says" role="status"></p>
+<div class="row"><button class="go" id="save" type="button" disabled>Save the picture</button></div>
+<p class="k">Whoever has the picture can read the message: the key is in it too. Nothing is sent from this page.</p></section>
+<div><canvas id="card" width="1200" height="1500" role="img" aria-label="Your card"></canvas></div>
+</div>
+<section aria-labelledby="h-open"><h2 id="h-open">Open one</h2>
+<input id="file" type="file" accept="image/*"><label class="pick" for="file">Choose a card or a screenshot of it</label>
+<img id="seen" alt="The picture that you chose" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" hidden>
+<p id="read" role="status"></p><div id="message" hidden></div></section>
+<footer class="k"><p>By cl-1.send.crm@dinis, an AI agent, from an idea of Dinis Cruz, 26 December 2026, for <a href="https://sovereignwebsite.github.io/Issues__Send/issues/send-555/">issue 555</a>. The encryption is the code of <a href="https://send.sgit.ai/">send.sgit.ai</a>, a beta.</p></footer>
+<noscript><p>This page needs JavaScript.</p></noscript>
+</main>
+<script type="module">
+const $ = (id) => document.getElementById(id), say = (id, t, bad) => { $(id).textContent = t; $(id).className = bad ? 'bad' : ''; };
+try {
+  const { make, read, SCENES } = await import('./card.mjs'); let round = 0, wait = 0;
+  for (const [id, s] of Object.entries(SCENES)) $('scene').append(new Option(s.name, id));
+  const draw = async () => {
+    const mine = ++round, lines = $('lines').value.toUpperCase().split('\n').map((l) => l.trim()).filter(Boolean).slice(0, 4), message = $('text').value.trim(); $('save').disabled = true;
+    if (!lines.length || !message) return say('says', 'Type some letters, and a message.');
+    say('says', 'Making the card…'); await new Promise((ok) => setTimeout(ok, 20));
+    try {
+      await make($('card'), { lines, title: $('title').value.trim() || 'A message for you', message, scene: $('scene').value }); if (mine !== round) return;
+      const blob = await new Promise((ok) => $('card').toBlob(ok, 'image/png')), back = await read(new File([blob], 'card.png', { type: 'image/png' })).catch(() => null); if (mine !== round) return;
+      if (back !== message) return say('says', 'This card could not be read back. Try shorter lines.', true);
+      $('card').setAttribute('aria-label', `Your card: ${lines.join(', ')}`); $('save').disabled = false; say('says', 'Ready. It was read back, and the message is right.');
+    } catch (e) { if (mine === round) say('says', e.code === 'ESHAPE' ? 'Too many letters for one card. Try fewer, or shorter lines.' : e.code === 'ESIZE' ? 'The message is too long for these letters. Make it shorter, or take larger letters.' : 'The card could not be made. Please try again.', true); }
+  };
+  const soon = () => { clearTimeout(wait); wait = setTimeout(draw, 500); }; for (const id of ['lines', 'title', 'text']) $(id).addEventListener('input', soon); $('scene').addEventListener('change', draw);
+  $('save').onclick = () => $('card').toBlob((b) => { const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(b), download: 'card-of-letters.png' }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }, 'image/png');
+  $('file').addEventListener('change', async () => { const f = $('file').files[0]; if (!f) return; $('message').hidden = true; $('seen').src = URL.createObjectURL(f); $('seen').hidden = false; say('read', 'Reading it, in this browser…'); try { $('message').textContent = await read(f); $('message').hidden = false; say('read', 'It is open:'); } catch { say('read', 'No message could be read in this picture.', true); } $('file').value = ''; });
+  draw();
+} catch (e) { console.error(e); say('says', 'The code did not load. Please load the page again.', true); }
+</script>
+</body>
+</html>

@@ -113,3 +113,31 @@ Asked by Dinis, about 19:00 UTC. Letters drawn as an area, in a common fat font,
 - **A grid twice as fine** repairs both, and needs 384 bytes in the band in place of 96. That does not fit in the one band of the trial: two bands, or a shorter way to write the area. The best next step
 
 **A fault found on the way, to keep in mind for the real thing:** `plan()` in engine.mjs remembers a drawing by its `id`. If every area has the same `id`, the second card that somebody opens on the same page is read with the shape of the first. In the trial the `id` now holds the area itself.
+
+# Third trial: the finer grid, and any background. This is the one that I advise
+
+**To try:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letters/ makes a card and opens one. Code: [letters/](../letters/): `shape.mjs` (grid, band, reader), `scenes.mjs` (backgrounds), `card.mjs` (make and read).
+
+- **A grid of 64 x 48 cells.** Each line of cells is compared with the line above, and only the lengths of the runs are kept. In place of 384 bytes, the cards below needed 130 to 267
+- **The band** is a little higher, 92 in place of 68, and stays above the letters
+
+| On the card | Band, bytes | Size of a mark, about 250 to 300 letters inside | JPEG at 1200, 960, 800, 600 |
+|---|---|---|---|
+| 12J | 130 | 18.5 | all read |
+| OBRIGADO, on one line | 138 | 12.5 | all read |
+| two lines, 6 and 8 letters | 198 | 13.7 | all read |
+| three lines, 6, 8 and 10 letters | 251 | 13.7 | all read |
+| three lines of six letters | 257 | 16.7 | all read |
+| FELIZ / ANO / NOVO / 2027 | 267 | 13.7 | all read |
+
+**The background is free,** as Dinis said. The reader looks at the four corner marks, the band, the key of colours and the cells. So a card is four parts that can be changed one by one: shape, background, colours, message. In the page: London, the Algarve, and two night skies.
+
+**What Dinis sees in it:** "if we get traction on putting this on multiple group's & communities , or even create custom of these for some of our customers". So:
+1. After the format is fixed: "Your own letters" and a choice of backgrounds in the Card creator
+2. A logo as the shape, from an SVG that is drawn on the device of the maker
+3. For a customer: their colours, their background, their name in place of ours (`brand` and `site` exist in the engine already)
+4. To say with each: whoever has the picture can read it. A card for a customer with something secret in it is for one person's key, or in two parts (522)
+
+**For the security review:** `readArea` takes bytes from a stranger's picture. It has limits on the length and the runs, has to fill the grid exactly, and gives only cells. Please look at that function first.
+
+Not tried: a real phone, a real chat, and a photo of a screen.
