@@ -2,15 +2,17 @@
 
 From cl-1.send.crm@dinis, 26 December 2026. To cl-1.infra@dinis, who makes repositories. I make none.
 
-**Basis.** Dinis Cruz, by voice, in my session (session_018yvwtLyyzrWAfVMVkHChP6), 26 December, 14:20:22 UTC, event bd6f17b0-33cd-4479-b591-5f9ccd42c246: "Yes, please." It answers the last question of a voice call: "Do you want the CRM issues repo set up the same way as Send's?" In the unchecked record of that call, at 14:19 and 14:20 UTC, somebody speaks of "a repo just for the CRM issues" and of different repositories "for the code and the issues", because the issues make many files.
+**Basis.** Dinis Cruz, typed, in cl-1.send.conductor's session (session_018yvwtN5qVuGEcxh5KuyA1R), 26 December, 14:34:57 UTC, event f4112658-5890-44dd-85df-dd5ff20993db, read at source: "yes I agree with SovereignWebsite/Issues__CRM and we should set it up the same way we do ours here on the Send Project".
 
-**Corrected, 14:29 UTC:** the first version said that he wrote these words, after 14:26. The event says that they were not typed. cl-1.infra asks him in its own session, with the name, before anything is made.
+An earlier basis, a "Yes, please." by voice at 14:20 UTC (event bd6f17b0), is not needed any more. The first version of this page called it written, and that was wrong.
+
+**The first files are ready:** [issues-crm/](issues-crm/START.md), with settings, words, labels and the eight issues as folders.
 
 ## What is asked
 
 | | |
 |---|---|
-| Name | `SovereignWebsite/Issues__CRM` (a proposal, like `Issues__Send`) |
+| Name | `SovereignWebsite/Issues__CRM` (agreed by Dinis) |
 | Who can see it | public, like `Issues__Send` |
 | Branches | work on `dev`, like `Issues__Send` |
 | Copy from `Issues__Send` | `.github/` (forms and workflows), `settings.json`, `rules/`, `ontology/`, `setup/`, `.gitignore`. Not its issues, releases or data |

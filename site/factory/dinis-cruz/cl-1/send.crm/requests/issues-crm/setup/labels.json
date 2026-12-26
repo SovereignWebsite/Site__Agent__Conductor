@@ -1,0 +1,102 @@
+[
+ {
+  "name": "area:people",
+  "color": "1d76db",
+  "description": "CRM area: People, companies and what we know of them"
+ },
+ {
+  "name": "area:mail",
+  "color": "1d76db",
+  "description": "CRM area: Drafts, sending, answers and attachments"
+ },
+ {
+  "name": "area:today",
+  "color": "1d76db",
+  "description": "CRM area: The list of the day, follow-ups and who waits"
+ },
+ {
+  "name": "area:vault",
+  "color": "1d76db",
+  "description": "CRM area: The files, the rights and who holds a key"
+ },
+ {
+  "name": "area:forgetting",
+  "color": "1d76db",
+  "description": "CRM area: Taking a person out, everywhere"
+ },
+ {
+  "name": "area:design",
+  "color": "1d76db",
+  "description": "CRM area: How it looks and how it is used"
+ },
+ {
+  "name": "platform:any",
+  "color": "6b7280",
+  "description": "Any kind of account can take this"
+ },
+ {
+  "name": "platform:claude",
+  "color": "d97757",
+  "description": "A Claude account should take this"
+ },
+ {
+  "name": "platform:chatgpt",
+  "color": "10a37f",
+  "description": "A ChatGPT account should take this"
+ },
+ {
+  "name": "platform:mistral",
+  "color": "fa520f",
+  "description": "A Mistral account should take this"
+ },
+ {
+  "name": "plan-first",
+  "color": "fbca04",
+  "description": "Comment with your plan, then wait for a yes before you start"
+ },
+ {
+  "name": "dinis:voice",
+  "color": "d93f0b",
+  "description": "Dinis can answer this by talking. The question is at the top"
+ },
+ {
+  "name": "dinis:computer",
+  "color": "b60205",
+  "description": "Dinis has to do this himself, at a computer. The steps are at the top"
+ },
+ {
+  "name": "every-account",
+  "color": "5319e7",
+  "description": "Each account does this once, on its own. One review does not take it from the others"
+ },
+ {
+  "name": "idea",
+  "color": "c5def5",
+  "description": "Thought about, kept with its links, and nobody does it now. Open it again to do it"
+ },
+ {
+  "name": "next",
+  "color": "bfd4f2",
+  "description": "We want it, and not in the next versions"
+ },
+ {
+  "name": "ready",
+  "color": "0e8a16",
+  "description": "Any account can take it today: agreed, says when it is done, waits for nothing"
+ },
+ {
+  "name": "maturity:explorer",
+  "color": "c2e0c6",
+  "description": "How settled the part is that it changes: explorer"
+ },
+ {
+  "name": "maturity:villager",
+  "color": "c2e0c6",
+  "description": "How settled the part is that it changes: villager"
+ },
+ {
+  "name": "maturity:town-planner",
+  "color": "c2e0c6",
+  "description": "How settled the part is that it changes: town-planner"
+ }
+]

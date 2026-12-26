@@ -1,0 +1,32 @@
+{
+ "node_type": "task",
+ "node_index": 3,
+ "label": "crm-3",
+ "title": "A sent mail starts the days until the follow-up",
+ "description": "A record in sent/ marks the draft as sent. But \"last contact\" on the board and the list of follow-ups do not see it, so nobody is reminded.",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:mail",
+  "area:today",
+  "kind:product",
+  "maturity:villager",
+  "platform:any"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 3,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/3",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/3/comments",
+   "read_up_to": null
+  }
+ }
+}

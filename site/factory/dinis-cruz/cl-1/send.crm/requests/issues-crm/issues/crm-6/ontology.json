@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "level": "issue",
+ "issue": "crm-6",
+ "extends": "../../ontology",
+ "place": {
+  "kind": "product",
+  "area": [
+   "mail"
+  ],
+  "platform": [
+   "any"
+  ],
+  "maturity": "explorer"
+ },
+ "links": []
+}

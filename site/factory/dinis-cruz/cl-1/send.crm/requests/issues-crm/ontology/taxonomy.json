@@ -1,0 +1,130 @@
+{
+ "v": 1,
+ "about": "The CRM's own axes, mapped onto the labels of its issues. Outcome, stage, ready, maturity and the general ones are those of Issues__Send. The areas are new, and a proposal.",
+ "axes": {
+  "outcome": {
+   "values": {
+    "idea": {
+     "description": "Thought about, kept with its links, and nobody does it now. Open it again to do it.",
+     "label": "idea"
+    },
+    "joined": {
+     "description": "Its text lives on in another issue, which stays open."
+    },
+    "overtaken": {
+     "description": "Something that was built or decided since took its place."
+    },
+    "decided": {
+     "description": "A question that Dinis answered; his words, where and when, are in the folder."
+    }
+   }
+  },
+  "stage": {
+   "description": "Where an open issue stands in the list: at most 30 now and 30 next.",
+   "values": {
+    "now": {
+     "description": "It goes into a version we name, and says when it is done."
+    },
+    "next": {
+     "description": "We want it and it can be done, but not in the next versions.",
+     "label": "next"
+    }
+   }
+  },
+  "ready": {
+   "description": "Can any account pick it up today? Only an open issue, now or next.",
+   "values": {
+    "ready": {
+     "description": "Yes. Dinis agreed it, it says when it is done, and it waits for nothing.",
+     "label": "ready"
+    }
+   }
+  },
+  "maturity": {
+   "description": "How settled is the part of the CRM that it changes: explorers, villagers, town planners.",
+   "label": "maturity:",
+   "values": {
+    "explorer": {
+     "description": "Tried out, changes every day, may be thrown away. Few, short issues."
+    },
+    "villager": {
+     "description": "Works for people and gets better by their use. Most of now."
+    },
+    "town-planner": {
+     "description": "Must never surprise anybody and changes rarely: only with a review and its own release notes."
+    }
+   }
+  },
+  "passes": {
+   "description": "How many accounts do it?",
+   "values": {
+    "every-account": {
+     "description": "Every account does it once, on its own. One account's work does not take it from the others.",
+     "label": "every-account"
+    }
+   }
+  },
+  "from-dinis": {
+   "description": "Does it need something from Dinis, and how can he give it?",
+   "label": "dinis:",
+   "values": {
+    "voice": {
+     "description": "An answer. He can give it by talking."
+    },
+    "computer": {
+     "description": "Something that he has to do himself, at a computer."
+    }
+   }
+  },
+  "platform": {
+   "values": {
+    "any": {
+     "description": "Any kind of account can take it."
+    },
+    "claude": {
+     "description": "A Claude account should take it."
+    },
+    "chatgpt": {
+     "description": "A ChatGPT account should take it."
+    },
+    "mistral": {
+     "description": "A Mistral account should take it."
+    }
+   }
+  },
+  "start": {
+   "description": "May somebody start at once?",
+   "values": {
+    "plan-first": {
+     "description": "No. Write the plan on the issue, and wait for a yes.",
+     "label": "plan-first"
+    }
+   }
+  },
+  "area": {
+   "description": "Which part of the CRM?",
+   "label": "area:",
+   "many": true,
+   "values": {
+    "people": {
+     "description": "People, companies and what we know of them."
+    },
+    "mail": {
+     "description": "Drafts, sending, answers and attachments."
+    },
+    "today": {
+     "description": "The list of the day, follow-ups and who waits."
+    },
+    "vault": {
+     "description": "The files, the rights and who holds a key."
+    },
+    "forgetting": {
+     "description": "Taking a person out, everywhere."
+    },
+    "design": {
+     "description": "How it looks and how it is used."
+    }
+   }
+  }
+ }
+}

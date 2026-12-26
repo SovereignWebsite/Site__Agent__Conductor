@@ -1,0 +1,31 @@
+{
+ "node_type": "task",
+ "node_index": 1,
+ "label": "crm-1",
+ "title": "Send a mail from the draft itself, filled in, with one press by a person",
+ "description": "A draft waits in the Outbox, and nothing in the CRM opens it as a mail. A person copies it across by hand.",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:mail",
+  "kind:product",
+  "maturity:villager",
+  "platform:any"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 1,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/1",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/1/comments",
+   "read_up_to": null
+  }
+ }
+}

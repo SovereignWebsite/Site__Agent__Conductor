@@ -1,0 +1,32 @@
+{
+ "node_type": "bug",
+ "node_index": 2,
+ "label": "crm-2",
+ "title": "The link to Sovereign Mail opens a page that does not exist",
+ "description": "On the page of a person, \"Or write a Gmail draft in Sovereign Mail\" goes to /app/draft/, which answers 404.",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:mail",
+  "kind:product",
+  "maturity:villager",
+  "platform:any",
+  "ready"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/2",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/2/comments",
+   "read_up_to": null
+  }
+ }
+}

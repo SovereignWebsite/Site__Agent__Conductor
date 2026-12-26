@@ -1,0 +1,34 @@
+{
+ "node_type": "task",
+ "node_index": 7,
+ "label": "crm-7",
+ "title": "Remove a person: everywhere, and with a list of what is left",
+ "description": "The CRM can delete a task, an initiative or a comment, but not a person or a company. And removing the files is not enough: a fresh copy of the vault still showed a made-up person from its history.",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:forgetting",
+  "area:people",
+  "area:vault",
+  "kind:product",
+  "maturity:explorer",
+  "plan-first",
+  "platform:any"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 7,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/7",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/7/comments",
+   "read_up_to": null
+  }
+ }
+}

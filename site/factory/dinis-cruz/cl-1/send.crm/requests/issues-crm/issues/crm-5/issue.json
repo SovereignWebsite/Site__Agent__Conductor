@@ -1,0 +1,31 @@
+{
+ "node_type": "task",
+ "node_index": 5,
+ "label": "crm-5",
+ "title": "Attachments go with the mail, from the draft to the inbox",
+ "description": "The format of a draft has attachments, and the batch code of the mail tool checks PNG, JPEG and PDF. But the form of the CRM offers none, and the mailbox of Sovereign Mail sends none.",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:mail",
+  "kind:product",
+  "maturity:villager",
+  "platform:any"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 5,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/5",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/5/comments",
+   "read_up_to": null
+  }
+ }
+}

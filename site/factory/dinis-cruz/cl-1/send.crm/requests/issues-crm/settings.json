@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "about": "With rules/roles.json, everything GitHub-Issues-FS needs to know about this repository.",
+ "prefix": "crm",
+ "name": "CRM issues",
+ "intro": "Everything we are working on for the CRM, and what we have learned.",
+ "repository": "SovereignWebsite/Issues__CRM",
+ "branch": "dev",
+ "path": "",
+ "site": "https://sovereignwebsite.github.io/Issues__CRM/",
+ "types": [
+  [
+   "security",
+   "Security"
+  ],
+  [
+   "known-limit",
+   "Known limits"
+  ],
+  [
+   "kind:workflow",
+   "How we work"
+  ],
+  [
+   "kind:product",
+   "The CRM, the product"
+  ]
+ ],
+ "commits_name_account_and_agent": true,
+ "tool": {
+  "name": "GitHub-Issues-FS",
+  "version": "0.1.0",
+  "repository": "SovereignWebsite/GitHub-Issues-FS",
+  "branch": "dev",
+  "path": ""
+ },
+ "change_route": {
+  "trusted": "push",
+  "everyone_else": "pull-request"
+ }
+}

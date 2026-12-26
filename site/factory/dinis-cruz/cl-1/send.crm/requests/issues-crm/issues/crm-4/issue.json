@@ -1,0 +1,31 @@
+{
+ "node_type": "task",
+ "node_index": 4,
+ "label": "crm-4",
+ "title": "Show who waits for our answer, the longest wait first",
+ "description": "Follow-ups lists those who have not answered us. Somebody who wrote to us and got no answer is on no list, and is shown as \"not reached out to yet\".",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:today",
+  "kind:product",
+  "maturity:villager",
+  "platform:any"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 4,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/4",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/4/comments",
+   "read_up_to": null
+  }
+ }
+}

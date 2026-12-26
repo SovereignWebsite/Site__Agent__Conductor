@@ -1,0 +1,32 @@
+{
+ "node_type": "bug",
+ "node_index": 8,
+ "label": "crm-8",
+ "title": "Questions do not show in a vault that an agent made for somebody",
+ "description": "The page Decisions shows open questions only to the owner of the vault, and knows the owner by the key of the browser. An agent that makes a vault for somebody cannot set that, so its questions are not shown, and nothing says so.",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:design",
+  "area:vault",
+  "kind:product",
+  "maturity:villager",
+  "platform:any"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 8,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/8",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/8/comments",
+   "read_up_to": null
+  }
+ }
+}

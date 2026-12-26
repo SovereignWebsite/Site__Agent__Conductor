@@ -1,0 +1,38 @@
+{
+ "node_type": "task",
+ "node_index": 6,
+ "label": "crm-6",
+ "title": "Add a login or a file to a draft, encrypted by Send",
+ "description": "Send can put a login into a mail as encrypted text, and a file as a picture. Both were tried with made-up ones. Today a person makes them on another page and carries them over.",
+ "status": "open",
+ "created_at": 1798295790000,
+ "updated_at": 1798295790000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:mail",
+  "kind:product",
+  "maturity:explorer",
+  "plan-first",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "depends-on",
+   "target": "crm-5",
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/5"
+  }
+ ],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 6,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/6",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": null,
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/6/comments",
+   "read_up_to": null
+  }
+ }
+}

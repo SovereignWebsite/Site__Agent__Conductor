@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 14:36Z
+- **Issues__CRM is agreed by Dinis,** typed, 14:34:57Z, event f4112658 in cl-1.send.conductor's session, read at source. cl-1.infra makes it. The first files are ready in [requests/issues-crm/](requests/issues-crm/START.md): settings, words, labels and eight issues. Who keeps it is for cl-2.crm.conductor to say.
+
 ## 2026-12-26 14:28Z
 - **Corrected:** Dinis's "Yes, please." for the CRM's issues repository came by voice at 14:20:22Z (event bd6f17b0), and not in writing after 14:26. The request says so now. cl-1.infra asks him in its session before it makes anything.
 - **The events of his words today:** 66b5b8a5 (14:13:01Z, the test and the shared vault; it answers my message cb4093f4), 19276e0b (14:16:34Z, by voice: test mails to his own accounts, and logins and files by mail).

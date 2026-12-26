@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "level": "issue",
+ "issue": "crm-3",
+ "extends": "../../ontology",
+ "place": {
+  "kind": "product",
+  "area": [
+   "mail",
+   "today"
+  ],
+  "platform": [
+   "any"
+  ],
+  "maturity": "villager"
+ },
+ "links": []
+}

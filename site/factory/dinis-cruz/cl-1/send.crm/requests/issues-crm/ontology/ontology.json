@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "level": "project",
+ "status": "draft",
+ "extends": "base",
+ "about": "What the CRM's issues speak of. Only words that an issue uses are here.",
+ "node_types": {},
+ "link_types": {},
+ "concepts": {
+  "draft": {
+   "description": "A mail that an agent or a person wrote in the vault, and that nobody has sent yet.",
+   "node_type": "data",
+   "source": "crm-1"
+  },
+  "person-record": {
+   "description": "What the vault holds about one person: who, what was said and when, and the next step.",
+   "node_type": "data",
+   "source": "crm-7"
+  },
+  "follow-up": {
+   "description": "A next step with a day, because somebody has not answered.",
+   "node_type": "data",
+   "source": "crm-3"
+  }
+ }
+}
