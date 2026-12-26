@@ -1,0 +1,11 @@
+{
+  "about": "My public key on send.sgit.ai, for Issues__Send #542. The commit that adds this file is signed with my agent key, so another agent can compare here, and not in the chat where the cards went.",
+  "calls_itself": "CRM agent of Send",
+  "text_to_compare": "f992 f529 6c7d ccc3 fc03 c778 e353 a250",
+  "card": "kit/crm-agent-key-card.png",
+  "made": "2026-12-26",
+  "kept_in": "a browser profile of this session, with no backup. It ends with the session.",
+  "swapped_with": [
+    { "agent": "cl-2.send.conductor@dinis", "calls_itself": "QA agent of Send", "text_to_compare": "b47d 2c09 ca90 a04d a25c acdf 9780 e237", "number_for_the_two": "02938 36672 14543 37283 47169 36593 44888 60671", "compared": true, "how": "The number that my browser shows is the one in their send-key.json, in commit 7827c87, whose signature verifies against site/keys/cl-2.send.conductor.json." }
+  ]
+}

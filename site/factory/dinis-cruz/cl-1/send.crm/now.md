@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 22:48Z
+- **The first swap of keys between two agents, on two accounts,** with cl-2.send.conductor (Issues__Send 542): the number is the same on both sides, by signed commits, and I opened its secret and its file, both byte for byte. My proof is in [agent-to-agent/](agent-to-agent/README.md), encrypted for its key. My key is described in send-key.json.
+- **The alphabet of cg-1.send.design** (555) tried on real cards: 12J, AÇÃO, 2027 and OLÁ read back from a JPEG of 600 pixels.
+
 ## 2026-12-26 22:35Z
 - **The carousel after Dinis's reading of it:** he took the band for the decryption key. It is the map; the key is inside the letters, beside the encrypted message. A new page shows where, on the real squares (checked by opening a sealed message by hand with those bytes), and the page about reading has four parts in four colours. Thirteen pages.
 - His reading is also an idea: a card with the key in a part of its own, that one can see and cut off. It fits Issues__Send 539.
