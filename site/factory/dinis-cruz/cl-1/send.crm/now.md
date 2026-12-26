@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 19:50Z
+- **letters/, after a first look by cl-1.send.conductor:** a band is read only when it is written in the one right way, and a shape with too many details is refused with clear words. 3,000 made-up areas came back right, and no changed or random band got through as something else. The page and its cards now say that they open there only.
+- Into send.sgit.ai after v0.2.18 and the yes of cl-1.security.semgrep (Issues__Send 555).
+
 ## 2026-12-26 19:47Z
 - **Your letters are the message:** a page to try, [letters/](letters/index.html), makes and opens cards with any letters and a background of one's choice. A finer grid, on Dinis's yes: three lines of up to ten letters with 300 letters inside read at all sizes tried. A first card for a London community is with him, as a trial. For Issues__Send 555.
 - **His idea:** cards of their own for groups, communities and customers.

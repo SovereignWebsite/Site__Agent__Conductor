@@ -7,7 +7,7 @@ const [{ drawCard, readCards }, { ALL }, { loadPicture }, { readPicture }, secre
 export async function make(canvas, { lines, title, message, scene, words = {} }) {
   const bytes = await secret.seal({ text: message, opens: 'open', endsAt: null });
   const drawing = letterCard({ draw: letters(lines, { high: SCENES[scene].high }), scene: SCENES[scene], says: words.says ?? ['The letters are the message. Read the marks', 'from left to right, from the top down.'] });
-  const { size } = drawCard(canvas, { bytes, drawing, mood: 0, words: { title, who: words.who ?? 'Whoever has this can read it.', alarm: true, how: words.how ?? 'Open this picture at send.sgit.ai/open/', note: words.note ?? 'Not sure who sent you this? Call them first.', until: words.until ?? 'It has no end date. Beta.' } });
+  const { size } = drawCard(canvas, { bytes, drawing, mood: 0, words: { title, who: words.who ?? 'Whoever has this can read it.', alarm: true, how: words.how ?? 'A trial card: open it on the page that made it', note: words.note ?? 'Not sure who sent you this? Call them first.', until: words.until ?? 'It has no end date. Beta.' } });
   return { size, band: drawing.band };
 }
 /** The message in a picture: first a card that says itself how it is read, then every other card of send.sgit.ai. Only for cards that everybody may open. */

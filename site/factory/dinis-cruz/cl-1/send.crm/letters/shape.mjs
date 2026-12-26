@@ -6,11 +6,14 @@ const [{ rowsOf, howMany }, { pack, blocksFor }] = await Promise.all([import(AT 
 export const GRID = { cols: 64, rows: 48, cell: 22, x: 96, y: 480 }, KIND = 3, MOST = 330;
 const COUNT = GRID.cols * GRID.rows, bar = (x, y, z) => [x, y, x + (z - x) / 3, y, z - (z - x) / 3, y, z, y];
 
+const tooFine = () => Object.assign(new Error('This shape has too many small details for a card. Take fewer or larger letters, or a simpler shape.'), { code: 'ESHAPE' });
+/** The bytes for the band. An area that needs more than MOST bytes is refused here, with words for a person. */
 export function writeArea(on) {
   const bits = []; let same = 0, run = 0;
   const gamma = (n) => { const b = n.toString(2); bits.push(...Array(b.length - 1).fill(0), ...[...b].map(Number)); };
   for (let i = 0; i < COUNT; i++) { const d = (on[i] ? 1 : 0) ^ (i >= GRID.cols && on[i - GRID.cols] ? 1 : 0); if (d === same) run++; else { gamma(run + 1); same = d; run = 1; } }
   gamma(run + 1);
+  if (2 + Math.ceil(bits.length / 8) > MOST) throw tooFine();
   const out = new Uint8Array(2 + Math.ceil(bits.length / 8)); out[0] = 1; out[1] = KIND; bits.forEach((b, i) => { if (b) out[2 + (i >> 3)] |= 128 >> (i & 7); }); return out;
 }
 /** The cells from the band, or null. Hostile input: every length is checked, and the cells have to come out at exactly the size of the grid. */
@@ -25,7 +28,9 @@ export function readArea(b) {
     for (; n > 0; n--, i++) on[i] = d ^ (i >= GRID.cols ? on[i - GRID.cols] : 0);
     d ^= 1;
   }
-  return total - p < 8 && on.some(Boolean) ? on : null;
+  if (!on.some(Boolean)) return null;
+  let same; try { same = writeArea(on); } catch { return null; }          // one area has one way to be written: anything else is refused, the unused bits at the end too
+  return same.length === b.length && same.every((v, k) => v === b[k]) ? on : null;
 }
 /** The places of the marks: runs of cells, two lines of cells together where they are the same, from the top down and from left to right. */
 export function patchesOf(on) {
@@ -47,7 +52,7 @@ export function drawBand({ path, colours }, bytes) {
     for (const { n, at } of rows) for (let j = 0; j < n; j++, i++) { const v = i >> 2 < coded ? data[i >> 2] >> (6 - 2 * (i % 4)) & 3 : i & 3; if (v) path([[g, g], [1 - g, g], [1 - g, 1 - g], [g, 1 - g]].map(([a, s]) => at(j + a, s)), colours[v]); }
     return size;
   }
-  throw Object.assign(new Error('This shape has too many details for the card.'), { code: 'ESHAPE' });
+  throw tooFine();
 }
 /** draw(ctx) fills and strokes the shape: letters in any font, or the path of a logo. The cells that are wholly inside it hold data. */
 export function cellsOf(draw) {
