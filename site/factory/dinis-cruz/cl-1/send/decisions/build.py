@@ -28,7 +28,7 @@ open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(head + f'''<
 :root{{--bg:#f7f6f2;--card:#fff;--ink:#1d1f24;--mute:#555b67;--line:#c9ccd3;--a:#1f5bc4;--on:#fff;--soft:#eef1f7}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#121417;--card:#1b1e23;--ink:#e9eaee;--mute:#a3a9b5;--line:#3a3f48;--a:#7fadff;--on:#10131a;--soft:#242830}}}}
 *{{box-sizing:border-box}}
-body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}}
+body{{margin:0;overflow-wrap:anywhere;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}}
 main{{max-width:760px;margin:0 auto;padding:24px 16px 48px}}
 h1{{font-size:1.6rem;line-height:1.25;margin:0 0 8px}}h2{{font-size:1.2rem;margin:0}}h3{{font-size:1rem;margin:16px 0 4px}}
 .lede,.k,.who,footer{{color:var(--mute)}}.who{{margin:2px 0 10px}}.k{{font-size:.95rem;margin-bottom:0}}
@@ -61,3 +61,5 @@ document.addEventListener('click', function (ev) {{
 </html>
 ''')
 print(n, "waiting")
+import subprocess, sys as _sys, pathlib as _p  # the one menu of the admin pages goes in last
+_h = _p.Path(__file__).resolve().parent; subprocess.run([_sys.executable, str(_h.parent / 'menu/menu.py'), str(_h / 'index.html')], check=True, stdout=subprocess.DEVNULL)

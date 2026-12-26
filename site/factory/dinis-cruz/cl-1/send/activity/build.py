@@ -89,3 +89,5 @@ open(f"{HERE}/index.html", "w", encoding="utf-8").write(head + f"""</head>
 </html>
 """)
 print(f"{len(C)} commits, {len(AG[24])} agents, {len(live)} releases, {len(opened)} opened, {len(closed)} closed, {len(done)} test rounds")
+import subprocess, sys as _sys, pathlib as _p  # the one menu of the admin pages goes in last
+_h = _p.Path(__file__).resolve().parent; subprocess.run([_sys.executable, str(_h.parent / 'menu/menu.py'), str(_h / 'index.html')], check=True, stdout=subprocess.DEVNULL)

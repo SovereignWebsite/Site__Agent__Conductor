@@ -57,3 +57,5 @@ for k in kinds:
 text = open(f"{V}/README.md", encoding="utf-8").read().split("## How to read it")[0]
 open(f"{HERE}/index.html", "w", encoding="utf-8").write(head("How Send compares", "send.sgit.ai beside other services, one kind of service at a time.", "compare/") + page(text, lambda a: a.replace("README.md", "") if a.split("/")[0] in kinds else OPEN) + vault + foot.format("../status/"))
 print("pages", 1 + len(kinds))
+import subprocess, sys as _sys, pathlib as _p  # the one menu of the admin pages goes in last
+_h = _p.Path(__file__).resolve().parent; subprocess.run([_sys.executable, str(_h.parent / 'menu/menu.py'), str(_h / 'index.html')], check=True, stdout=subprocess.DEVNULL)

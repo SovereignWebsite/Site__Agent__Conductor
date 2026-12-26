@@ -31,3 +31,5 @@ open(f"{HERE}/index.html", "w", encoding="utf-8").write(head + f'''</head>
 </html>
 ''')
 print("agents", len(every))
+import subprocess, sys as _sys, pathlib as _p  # the one menu of the admin pages goes in last
+_h = _p.Path(__file__).resolve().parent; subprocess.run([_sys.executable, str(_h.parent / 'menu/menu.py'), str(_h / 'index.html')], check=True, stdout=subprocess.DEVNULL)

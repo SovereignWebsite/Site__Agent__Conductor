@@ -1,0 +1,23 @@
+{
+  "about": "The one menu of the admin pages of Send. menu.py puts it into each page. A link that starts with a slash is on this site; the others are on send.sgit.ai or GitHub.",
+  "home": {"title": "Send admin", "href": "https://send.sgit.ai/admin/"},
+  "groups": [
+    {"title": "For you", "links": [
+      {"title": "Decisions", "href": "/factory/dinis-cruz/cl-1/send/decisions/"},
+      {"title": "Where Send is today", "href": "/factory/dinis-cruz/cl-1/send/status/"},
+      {"title": "The last 24 hours", "href": "/factory/dinis-cruz/cl-1/send/activity/"},
+      {"title": "The numbers", "href": "/factory/dinis-cruz/cl-1/send/kpis/"}
+    ]},
+    {"title": "Outreach", "links": [
+      {"title": "Follow-ups", "href": "/factory/dinis-cruz/cl-1/send.crm/asked/"},
+      {"title": "Send beside the others", "href": "/factory/dinis-cruz/cl-1/send/compare/"},
+      {"title": "Media centre", "href": "https://send.sgit.ai/admin/media/"}
+    ]},
+    {"title": "The team", "links": [
+      {"title": "Who works on Send", "href": "/factory/dinis-cruz/cl-1/send/agents/"},
+      {"title": "All issues", "href": "https://sovereignwebsite.github.io/Issues__Send/"},
+      {"title": "Debriefs", "href": "https://send.sgit.ai/admin/debriefs/"}
+    ]},
+    {"title": "", "links": [{"title": "Open Send", "href": "https://send.sgit.ai/"}]}
+  ]
+}

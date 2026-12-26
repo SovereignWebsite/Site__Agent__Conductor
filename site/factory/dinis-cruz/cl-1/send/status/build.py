@@ -5,6 +5,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ISS = sys.argv[1]; e = lambda
 S, D = J(f"{HERE}/status.json"), J(f"{HERE}/../decisions/decisions.json"); GH = "https://github.com/SovereignWebsite/Issues__Send/issues/"
 api = lambda p, *a: subprocess.check_output(["gh", "api", p, *a], text=True)
 V = json.loads(api("repos/SGit-AI/SGit-AI__Website__Send/contents/website/data/versions.json?ref=dev", "-H", "Accept: application/vnd.github.raw"))["versions"]
+LIVE = json.loads(subprocess.run(["curl", "-sS", "-m", "20", "https://send.sgit.ai/version.json"], capture_output=True, text=True, check=True).stdout)["version"]
+V = V[[v["version"] for v in V].index(LIVE):]  # what the site really shows: a release that still waits for its tests is not live
 PR = [p for r in ("SovereignWebsite/Issues__Send",) for p in json.loads(api(f"repos/{r}/pulls?state=open&per_page=50"))]
 I = {}
 for f in glob.glob(f"{ISS}/issues/send-*/issue.json"): i = J(f); i["place"] = J(f.replace("issue.json", "ontology.json"))["place"]; I[i["node_index"]] = i
@@ -39,3 +41,5 @@ open(f"{HERE}/index.html", "w", encoding="utf-8").write(head + f'''</head>
 </html>
 ''')
 print(V[0]["version"], "working", len(S["working"]), "free", len(ready), [i["node_index"] for i in ready], "PRs", len(PR))
+import subprocess, sys as _sys, pathlib as _p  # the one menu of the admin pages goes in last
+_h = _p.Path(__file__).resolve().parent; subprocess.run([_sys.executable, str(_h.parent / 'menu/menu.py'), str(_h / 'index.html')], check=True, stdout=subprocess.DEVNULL)

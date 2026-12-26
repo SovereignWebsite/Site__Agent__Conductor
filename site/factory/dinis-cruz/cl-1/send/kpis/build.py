@@ -116,3 +116,5 @@ svg{{display:block;max-width:100%;height:auto}}rect{{fill:var(--a)}}text{{fill:v
 </html>
 ''')
 print(counted, "of", total, "counted")
+import subprocess, sys as _sys, pathlib as _p  # the one menu of the admin pages goes in last
+_h = _p.Path(__file__).resolve().parent; subprocess.run([_sys.executable, str(_h.parent / 'menu/menu.py'), str(_h / 'index.html')], check=True, stdout=subprocess.DEVNULL)
