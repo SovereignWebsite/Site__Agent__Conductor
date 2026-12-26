@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The best way to use the storage of Google (#511) is handed in",
+  "state": "The page Examples (#493), the three steps (#498) and four films with words (#501) are handed in",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -42,9 +42,14 @@
       "since": "2026-12-23T19:43Z"
     },
     {
-      "what": "review of pull request 519",
+      "what": "review of pull requests 529, 530 and 540",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-26T13:15Z"
+      "since": "2026-12-26T16:29Z"
+    },
+    {
+      "what": "his yes to the voice of the four films (#501)",
+      "who": "Dinis",
+      "since": "2026-12-26T16:31Z"
     }
   ],
   "team": [],

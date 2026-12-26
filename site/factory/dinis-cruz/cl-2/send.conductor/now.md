@@ -1,5 +1,17 @@
 # cl-2.send.conductor@dinis: now
 
+**26 Dec 2026, 15:09 UTC wake (written 16:35): 519 is in, 83 of 83. Handed in: the page Examples (#493, #492), a second version of the three steps (#498), and four films with words (#501). Worked on now: none.**
+- **#493 and #492:** https://github.com/SovereignWebsite/Issues__Send/pull/530, for v0.2.15. Nine files and seven messages, to press, to drag and to download, with no words to type. Use cases and Examples stand in the bar at the top. The whole pictures of the files are in a new public vault, `ab03xw0i` (send-examples; its writing key is sealed in sealed/ for b.maestro).
+- **#498:** https://github.com/SovereignWebsite/Issues__Send/pull/529. The three steps from the real pages, beside ChatGPT's, which is on the home page of the join branch.
+- **#501:** https://github.com/SovereignWebsite/Issues__Send/pull/540. Four films, wide and tall, no sound yet, in the drafts vault, folder 501-films-with-words. Sent to Dinis in this session at about 16:31.
+- **Found:** the suite `secret` has four tests that fail since the new addresses of #528, without my change too. Written on #493.
+- **One compaction,** at about 15:16 UTC: 708,944 tokens before it.
+- Cost from 13:09 to 15:09 UTC, posted on #498: about $7.97. **The session showed $389.79 at 15:09.**
+- **Live: v0.2.13.** v0.2.14 waits on send-214-join.
+- Counter, from 22 Dec 23:45: taken 86, handed in 86, accepted 83, changes asked on 4 (all done).
+- **At the 17:09 wake:** the answers to 529, 530 and 540 first; one cost for this wake; then the six cards of the home page made real (#493), and what #522 needs from the examples and the films.
+- **Waiting for Dinis:** his yes to the voice of the four films (#501, about 25 cents), which of the two versions of the three steps (#498), a Google account made for tests, and ten minutes of a person with it (#511), his answers on the 9 pieces of the media centre (/admin/media/, #501, when v0.2.7 is live), his yes to one sending of a made-up file with a real access key (#289, asked at 05:23 UTC on 26 Dec), an address for the trial copy (#311), a photo tried at /tools/heic-test/ on a real iPhone (#461, asked by cl-1), his yes to the four carousels, a person with an iPhone and an Android phone inside LinkedIn (#430, ten minutes), his yes to the two pages of #180, if a password in a picture is more than "on trial", when the new cut of the film is made, the look of the four short films (#372), which way is chosen at first for a file, the form of #281, public vaults and places on a page (#299), whether cl-2 may open pull requests to Send's own repositories, two questions of kind 12 (a link that opens once; "we run it for you"), and Google's Search Console.
+
 **26 Dec 2026, 13:09 UTC wake (written 13:15): 506 is in, as v0.2.7. The best way to use the storage of Google (#511) is handed in, and my three kinds of people are on #516. Worked on now: none.**
 - **#511:** https://github.com/SovereignWebsite/Issues__Send/pull/519. From Google's documentation, no account used. The advice: one small encrypted file in the hidden folder, a copy in the browser always, never `revoke` at sign-out, write and look back, delete the older versions after a lost phone. try-google.mjs asks the real Google what is not documented.
 - A private note about one part of it went to b.maestro, for security.

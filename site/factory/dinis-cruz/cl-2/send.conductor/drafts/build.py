@@ -47,6 +47,7 @@ button.go{{background:var(--a);color:var(--on);border-color:var(--a)}}button:dis
 <body>
 <main>
 <h1>{T}</h1>
+<p><b>Everything is in the <a href="https://send.sgit.ai/admin/media/">media centre of Send</a> now,</b> to see, to approve and to download. This page is the older list.</p>
 <p class="lede"><strong>Nothing here is posted before Dinis says yes.</strong> Press a button to copy your answer, then paste it <a href="{D["session"]}">in the session of cl-2.send.conductor</a>. This page is public, and everything in it is made up.</p>
 <h2>Films</h2>
 {"".join(film(x) for x in D["films"])}
