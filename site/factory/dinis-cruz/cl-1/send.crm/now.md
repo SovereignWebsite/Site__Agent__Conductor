@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 12:55Z
+- **Joiner review at 60d2b56: conditions** (Site__Agent__JML 57175f4). CR1 is done in role.md and setup.json. CR2, the vault's id and who holds its keys, comes when Dinis has said yes to a vault.
+- **Before the first real person:** try forgetting somebody from start to finish with made-up people, and tell Dinis the result in one line. It needs the yes to the token first.
+- Issues__Send stays read-only for me. My conductor passes the two requests on to the CRM cell.
+
 ## 2026-12-26 12:52Z
 - **Set up.** Key 42f66ad, this area, read-only clones of Site__Tool__CRM (c82afc7) and Issues__Send (973703f). The basis is read at source: event 0b57f472, 12:48:07Z.
 - **The page with made-up people is ready:** [record/](record/index.html). What a record holds, the steps, and the daily list. Made with demo/build-demo.mjs and the CRM tool's own model, and looked at in a local copy of the app in Chromium.

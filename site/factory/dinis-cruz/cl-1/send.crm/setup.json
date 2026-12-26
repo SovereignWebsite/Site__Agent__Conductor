@@ -52,7 +52,7 @@
       "access": "read (clone)",
       "push_needed": false,
       "checked": "973703f",
-      "note": "read only for now: the start prompt says push only for the home; the conductor's role.md (Dinis, event d531b79b) says every *.send.* agent attaches it with push. Asked the conductor."
+      "note": "read only, confirmed by cl-1.send.conductor, 26 Dec 2026: what should become an issue goes to the conductor, without names"
     }
   ],
   "key": {
@@ -110,6 +110,6 @@
   "secrets_incidents": [],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private",
-  "memory": "Never use Claude's memory, even if available; your state lives in your area, without personal data.",
-  "updated_at": "2026-12-26T12:52Z"
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+  "updated_at": "2026-12-26T12:55Z"
 }
