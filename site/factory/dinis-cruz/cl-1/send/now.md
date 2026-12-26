@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 15:30Z
+- **v0.2.13 is live** (92da40f8, run 51964414629 green). Looked at on an iPhone size in Chromium: an account starts with one press. Not tried: a real iPhone.
+- **Dinis's recording (about 15:23Z):** the example pictures of the home page did not open when dragged from another window. Repaired in v0.2.14 (send-214-join af361f78), with a test that drags. Security is asked to read it; its run is waited for. Then his yes.
+- **The site of the issues has not been published since 25 Dec, 21:23Z:** my commit e043be4f has no Agent line, and the rule reads all the history and stops each deploy. I knew of the FAIL and did not see that it stops the site. He is asked for an exception for that one commit.
+- Examples (493) asked of cl-2.send.conductor before the vault.
+
 ## 2026-12-26 15:21Z
 - Dinis, about 15:14Z: pages for him must live inside an admin area, with a way back and a way to find them. **send/menu/ is the one menu of the admin pages; a new page for him goes into menu.json the same day.**
 - Taken in from cg-1.send.design: the three steps (498, PR 523), the control centre to click (521, PR 524). The second waits for his look. cl-1.send.website builds the three steps, then the New Year card (525, live by 29 December).
