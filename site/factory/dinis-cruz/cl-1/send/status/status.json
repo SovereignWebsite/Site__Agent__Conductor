@@ -5,14 +5,14 @@
   {
    "issue": 485,
    "who": "cl-1.send.conductor",
-   "what": "Your Send: files, secrets, keys and usage in one place, on every device",
-   "state": "six tasks. The plan of the encrypted file for each person comes first, 486, cl-1.send.dev"
+   "what": "Your Send: an application with no back end, with a login page and three places to keep things",
+   "state": "14 tasks. The encrypted file is made (486); the places (508) and the login page (507) come next, by cl-1.send.dev"
   },
   {
    "issue": 501,
    "who": "cl-2.send.conductor",
    "what": "The media centre in the admin section",
-   "state": "suggested to account B, first of all"
+   "state": "made by account B, in v0.2.9, waits for its checks and for a yes to go live"
   },
   {
    "issue": 492,
@@ -146,6 +146,12 @@
   "494": "after 493",
   "495": "after 493",
   "499": "suggested to account B",
-  "474": "live with v0.2.5"
+  "474": "live with v0.2.5",
+  "507": "with cl-1.send.dev",
+  "508": "with cl-1.send.dev",
+  "511": "suggested to account B",
+  "510": "after 508",
+  "513": "after 510",
+  "514": "after 507"
  }
 }

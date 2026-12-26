@@ -1,43 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T10:58Z",
+ "checked_at": "2026-12-26T11:57Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "An address for the Video Recorder, apart from Send",
-   "context": [
-    "You asked for the recorder on 24 December, with \"send it\" at the end. Security says: not on send.sgit.ai. A browser gives the camera to a whole site, and people's keys are kept there.",
-    "You said that these tools should go to a tools site of their own in the end. This is the moment. It needs a repository and a name, for example tools.sgit.ai. The Narrated Review would come there too.",
-    "One press then hands the film to Send.",
-    "It is ready to move there: your tool runs on a test machine under Send's strict rules, and security passed it. Recording a screen and an iPhone are still to be tried."
-   ],
-   "why": "The address decides how the rest is built.",
-   "unlocks": "Issue 416.",
-   "say": "Yes, a tools site of its own, at tools.sgit.ai.",
-   "issues": [
-    416
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The name that passkeys are tied to: send.sgit.ai or sgit.ai",
-   "context": [
-    "For the user area, a passkey opens one encrypted file with your keys, secrets and list of files. A passkey is tied to one name for good: changing it later means that people make new ones.",
-    "send.sgit.ai: only Send, and pages under send.sgit.ai, can ask for the passkey.",
-    "sgit.ai: one passkey for every sgit.ai site, but every one of those sites could also ask for it and read what it opens. That would include tools.sgit.ai.",
-    "The advice is send.sgit.ai. Security is reading the plan now."
-   ],
-   "why": "It cannot be changed later without new passkeys.",
-   "unlocks": "Issue 486, and with it the user area, 485.",
-   "say": "Yes, tie passkeys to send.sgit.ai.",
-   "issues": [
-    486,
-    485
-   ]
-  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -350,6 +315,18 @@
   }
  ],
  "done": [
+  {
+   "when": "2026-12-26 11:57 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "The Video Recorder comes to send.sgit.ai for now; a tools site comes later (416). You said it at 11:54 UTC. Security is asked what must be in place."
+  },
+  {
+   "when": "2026-12-26 11:57 UTC",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.conductor",
+   "text": "Passkeys are tied to send.sgit.ai, and the encrypted file of a person goes into the hidden folder of the app in their Google Drive (486). You said it at 11:54 UTC."
+  },
   {
    "when": "2026-12-26 10:53 UTC",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

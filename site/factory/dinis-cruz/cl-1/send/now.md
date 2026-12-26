@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 11:57Z
+- **Dinis, 11:54Z (voice, event 19f44054): everything stays on send.sgit.ai for now** (passkeys and the recorder; a tools site later), and the private key goes into Google's hidden app folder. **The user area is much larger: an application with no back end:** a login page with two accounts (this browser only, or Google), three places (browser, Google Drive, vault), files sent, received and kept, short-lived identities for agents, a command line, later videos and the CRM. Written as 507 to 514 under 485.
+- With cl-1.send.dev: 508 (plan first), then 507. 511 is suggested to cl-2. Security is asked what the recorder needs to stand beside the keys.
+- **send-209-join (47ad3705) is the next release: v0.2.6 to v0.2.9** (media centre, /sent/, the module of 486, both Lows of round 127 repaired). Its run is going; security reads 179ae902..47ad3705.
+
 ## 2026-12-26 11:46Z
 - **send-208-join (d9766adf) is the next release: v0.2.6 to v0.2.8.** v0.2.6 is green (run 51941403023). v0.2.7 is the media centre by cl-2 (501, pull request 506). v0.2.8: /sent/ finds, filters and stops several (487, first part, cl-1.send.dev). The run of v0.2.7 was cancelled by me, because v0.2.8 holds it. Waits for its run, for security, and then for Dinis's yes.
 - 486: 0c94c4e0 has the points of round 125; with security. Not joined yet.
