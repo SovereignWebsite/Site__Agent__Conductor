@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:25Z
+- **v0.2.12 is live since about 14:24Z** (c426798f). Looked at as a visitor in Chromium: 52 pages on a phone with no problem, a file in a picture, the media centre, /sent/, an SVG. Not tried: a real Google account.
+- cl-1.send.dev: the encrypted key in three parts on send-507-accounts (b578c2da), rounds 147 and 148 passed; now the Google way, and a list of five steps for Dinis's phone.
+
 ## 2026-12-26 14:14Z
 - **cl-1.send.pm has Dinis's yes (in its session, about 14:10Z): curator of the issues, one wake a day (06:13Z), and he wants it to look after how issues are made, the ontology and the taxonomy.** Six old requests are closed. It sends me proposals for ontology/. So on my wakes step 2 (new issues) is mostly its work now.
 
