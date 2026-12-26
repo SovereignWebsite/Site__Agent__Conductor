@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-25T23:24Z",
+ "checked_at": "2026-12-26T00:04Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Put v0.2.1 live: an SVG drawing is shown as a picture",
+   "context": [
+    "A drawing is checked by a list of what it may hold, drawn once and copied. Nothing in it runs, and nothing is fetched. One that could make the page hang stays as text, with Save.",
+    "The size of a HEIC photo is read from the photo itself too, before the browser draws it.",
+    "All checks at GitHub are green, and security passed it (rounds 108 to 115)."
+   ],
+   "why": "It is the last of the viewers that you asked for, but for PDF.",
+   "unlocks": "Step 7 of 467.",
+   "say": "Yes, release v0.2.1.",
+   "issues": [
+    467
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

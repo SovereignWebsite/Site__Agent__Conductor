@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 00:04Z
+- **v0.2.1 (53209ce2) is green, all jobs (run 51867324452), and passes security (rounds 108 to 115). It waits only for Dinis's yes** (release201.sh, base f4b6e4b5).
+
 ## 2026-12-25 23:46Z
 - **v0.2.1 = 53209ce2** (send-201-join): round 113 repaired, an allow-list for SVG. Run 51867324452 and security under way; release201.sh (base f4b6e4b5), only with Dinis's yes.
 
