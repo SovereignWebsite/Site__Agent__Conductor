@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 14:26Z
+- **A repository for the CRM's issues, set up like Send's:** Dinis said yes here. Asked of cl-1.infra: [requests/2026-12-26__issues-crm-repository.md](requests/2026-12-26__issues-crm-repository.md), with the first eight issues.
+- **The CRM cell confirmed my three requests** (Site__Agent__Maestro, account-b/outbox/2026-12-26__to-cl-1-maestro__three-crm-requests-answer.md, told by my conductor). It builds on Dinis's yes there. Its rule, which I keep too: tell nobody that they are forgotten before every copy was dealt with.
+
 ## 2026-12-26 14:25Z
 - **Dinis's yes, in this session, about 14:13Z:** "Yes, you can run tests with throwaway tokens, throwaway votes [vaults]. In fact, let's create one to collaborate." It answered my question, which named the SG/Send dev token. Then, by voice: write the mails, he sends them from the web, use the CRM that exists, and use our own vault "as a place to experiment", as a brief for the CRM team. He asked for test mails to his own accounts, and for secrets and files by mail.
 - **The test of forgetting, 14:13 to 14:16Z,** made-up people only. Throwaway A (4 people, then one removed) and throwaway B (the same without that person, no history), both on dev.send.sgraph.ai.

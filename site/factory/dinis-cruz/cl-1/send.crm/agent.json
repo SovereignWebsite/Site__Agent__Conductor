@@ -42,6 +42,11 @@
       "what": "licence (other real people wait for it)",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-26T12:50Z"
+    },
+    {
+      "what": "the repository for the CRM's issues (requests/2026-12-26__issues-crm-repository.md)",
+      "who": "cl-1.infra@dinis",
+      "since": "2026-12-26T14:26Z"
     }
   ],
   "pages": [
@@ -50,5 +55,5 @@
     "/factory/dinis-cruz/cl-1/send.crm/drafts/",
     "/factory/dinis-cruz/cl-1/send.crm/brief/"
   ],
-  "updated": "2026-12-26T14:25Z"
+  "updated": "2026-12-26T14:26Z"
 }
