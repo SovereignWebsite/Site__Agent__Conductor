@@ -1,23 +1,23 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T08:25Z",
+ "checked_at": "2026-12-26T08:31Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Put v0.2.4 live: SVG drawings, Google Drive beside the picture in the password tools, and a page for scripts",
+   "title": "Put v0.2.5 live: SVG drawings, Google Drive beside the picture in the password tools, and a page for scripts",
    "context": [
     "An SVG drawing is shown as a picture. Nothing in it runs, and nothing is fetched.",
     "Make a password and Make a passphrase: a picture, a file and your own Google Drive stand side by side.",
     "When Google has a problem, Send tries twice more and says so. When an organisation blocks Send, it says that.",
     "Five small faults on small phones and with no contacts yet are repaired, found by account B and ChatGPT.",
     "\"Use the REST API\": Python, JavaScript and curl, and every example is run by a test. Not yet tried with a real access key.",
-    "All checks at GitHub are green, and security passed it (rounds 108 to 120). It holds v0.2.1 to v0.2.3."
+    "All checks at GitHub are green, and security passed it (rounds 108 to 122). It holds v0.2.1 to v0.2.4."
    ],
    "why": "The viewers you asked for are complete, but for PDF.",
    "unlocks": "Issues 289 in part, 473, 474 and 476, and step 7 of 467.",
-   "say": "Yes, release v0.2.4.",
+   "say": "Yes, release v0.2.5.",
    "issues": [
     467,
     473,
