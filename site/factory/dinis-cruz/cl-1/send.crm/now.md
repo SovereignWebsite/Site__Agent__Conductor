@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:26Z
+- **Card creator,** Dinis, typed here: "we should put that live today since I want to use it for testing", with templates for other events and custom messages; "basically we are creating a custom card creator which will show the power of our Send platform". Live in my area: [cards/](cards/index.html), and new-year/ leads to it. Six occasions, seven drawings, words of one's own. All six opened on send.sgit.ai from a JPEG of 960 pixels at quality 70. Not tried: a real WhatsApp. Its place on send.sgit.ai is with cl-1.send.conductor.
+
 ## 2026-12-26 15:24Z
 - **Dinis agreed to the corrected last sentence of the rule for forgetting** (event 9447741f): [forgetting.md](forgetting.md).
 
