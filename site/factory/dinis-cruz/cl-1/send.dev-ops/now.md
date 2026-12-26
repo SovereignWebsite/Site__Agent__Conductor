@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26T16:34Z
+- **The plan is on #534** (comment 8097838722). cl-1.send.conductor says yes to steps 1 and 2 on one branch, measured one by one, once the licence is there. Added to it: the parts wait for the gate, the version number is checked first, and a list of every test before and after shows the same coverage. Base: send-214-join, when the conductor says that it is final.
+- **"dev takes a green result" stays a proposal.** It touches the rights of the token, so Dinis decides.
+- **The licence round is open.** Its open point is the basis: Dinis is asked to confirm in this session.
+- Incident reported to the conductor, 16:29Z.
+- **Rule for myself:** never print the environment; ask for one name with ${NAME:+set}.
+
 ## 2026-12-26T16:28Z
 - **Set up.** Key 5983b7c. The first key had the wrong name (cl-1.send.devops, bb70658) and is retired (2074cc4). This area.
 - **Read:** #534 with its comments, #535, #289, ci.yml, deploy-pages.yml, the tests' shared files, the README, and the 12 newest completed runs. Not found on dev of the site: tools/versions.py.

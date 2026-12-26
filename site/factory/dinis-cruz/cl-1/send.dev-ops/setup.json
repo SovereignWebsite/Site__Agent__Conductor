@@ -104,11 +104,13 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "asked"
+    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.dev-ops/gen1/round.json"
   },
-  "secrets_incidents": [],
+  "secrets_incidents": [
+    "incident reported to the conductor, 2026-12-26 16:29Z"
+  ],
   "key_exposures": [],
   "private_repositories": "never",
   "memory": "Never use Claude's memory; the state lives in this area.",
-  "updated_at": "2026-12-26T16:28Z"
+  "updated_at": "2026-12-26T16:34Z"
 }

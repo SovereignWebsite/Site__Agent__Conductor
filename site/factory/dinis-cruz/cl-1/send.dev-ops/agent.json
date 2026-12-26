@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "set up; reading and measuring; no change of the site before the licence and the plan on #534",
+  "state": "set up; plan on #534; waiting for the licence before any change of the site",
   "waiting_on": [
     {
       "what": "the joiner review",
@@ -32,7 +32,17 @@
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-26T16:20Z"
+    },
+    {
+      "what": "his confirmation of this agent, in this session, so that the basis can be read at source",
+      "who": "Dinis Cruz",
+      "since": "2026-12-26T16:33Z"
+    },
+    {
+      "what": "word that the base branch send-214-join is final",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-26T16:34Z"
     }
   ],
-  "updated": "2026-12-26T16:28Z"
+  "updated": "2026-12-26T16:34Z"
 }
