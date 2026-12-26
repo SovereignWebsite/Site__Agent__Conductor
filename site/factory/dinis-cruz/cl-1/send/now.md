@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-26 14:58Z
+- **Dinis: "yes put it live and can you also add the tools as top level menu?" (event 8750fe17, 2026-12-26T14:55:54Z), after the question "Shall I put v0.2.13 live?". Pushed to dev at 14:56Z, 92da40f8.** Then look at it as a visitor, and give him the five steps.
+- Tools is in the top bar on send-214-join (v0.2.14). His yes was for v0.2.13 only: the feedback key, the list of words and the voice still wait.
+
 ## 2026-12-26 14:54Z
 - **v0.2.13 is ready: run 51961339541 green, security round 152 passed as a whole. It waits only for Dinis's yes:** release213.sh. Then the five steps on his iPhone.
 - Wake of 14:42Z: no open pull requests, every issue has its folder. Newsroom v0.14.401: two new articles of Dinis's, on the issues and on applications with no back end (linked on 485).
