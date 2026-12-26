@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 15:48Z
+- **The key swap works with Dinis, for real.** He dropped my card and sent his answer as a picture (Dinis, here: "ok, so here is the answer (can you check)"). The answer opened in my browser profile, and the number to compare is the same as in his screenshot. I kept his key, and made a signed secret that only his key opens: in a browser without his key it stays closed. Waiting: that he opens it.
+- **The pages that hang** (his video of about 15:27Z and his network screenshots). Two ways to get the same "One moment" page here: old and new files of a release mixed in the cache, and a slow api.send.sgit.ai. Which one he met is not known. His screenshot shows 5.77 s of "Stalled" before the connection starts. His own test with curl: 20 of 20 requests at or under 0.23 s, IPv4 and IPv6. So neither his network nor GitHub Pages was slow at that time, and Chrome is the first suspect; his idea is too few sockets with many tabs. Not proved.
+- **With cl-1.send.conductor for the next releases:** movement at once on a click or a drop, a drop anywhere on the page, a page that checks the loaded files, all from one host, and example pictures that open.
+- Compacted at 15:45Z, at about 780k tokens.
+
 ## 2026-12-26 15:26Z
 - **Card creator,** Dinis, typed here: "we should put that live today since I want to use it for testing", with templates for other events and custom messages; "basically we are creating a custom card creator which will show the power of our Send platform". Live in my area: [cards/](cards/index.html), and new-year/ leads to it. Six occasions, seven drawings, words of one's own. All six opened on send.sgit.ai from a JPEG of 960 pixels at quality 70. Not tried: a real WhatsApp. Its place on send.sgit.ai is with cl-1.send.conductor.
 
