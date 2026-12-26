@@ -4,6 +4,19 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 14:25Z
+- **Dinis's yes, in this session, about 14:13Z:** "Yes, you can run tests with throwaway tokens, throwaway votes [vaults]. In fact, let's create one to collaborate." It answered my question, which named the SG/Send dev token. Then, by voice: write the mails, he sends them from the web, use the CRM that exists, and use our own vault "as a place to experiment", as a brief for the CRM team. He asked for test mails to his own accounts, and for secrets and files by mail.
+- **The test of forgetting, 14:13 to 14:16Z,** made-up people only. Throwaway A (4 people, then one removed) and throwaway B (the same without that person, no history), both on dev.send.sgraph.ai.
+  - Removing the files is not enough: a fresh clone of A still read the person from its history.
+  - Deleting A on the server: 47 files, about 10 seconds. Straight after, every object that I asked for by its address answered 404, and a new clone failed.
+  - B never held the person, in its files or its history.
+  - A clone of A taken before still had everything, offline. It could not put A back on the server in the two ways that I tried (sgit push, plain and with the live API named).
+  - Not looked at: backups or logs of the server. B was deleted too, 36 files.
+- **The shared vault "send-trial"** (dev.send.sgraph.ai): made-up people and Dinis's own accounts, no other real person. Made with the dev token. The key is with this session, and goes to Dinis as a file in this session.
+- **The experiment in it, "Mails to send"** (desk/): opens a draft in Gmail, filled in, and writes what was sent and answered in the CRM's records. Its buttons were tried on a third throwaway, deleted (83 files).
+- **A login and a file by mail work:** see [brief/](brief/index.html). Four made-up files went to the dev server for this. Three are stopped; one ends by itself after seven days, for the test mail.
+- **Next:** Dinis sends the three test mails. The brief goes to the CRM cell through my conductor.
+
 ## 2026-12-26 13:27Z
 - **The checks before and after a mail are on [record/](record/index.html),** taken from the exercise of cg-1.send.design (Issues__Send 516). New for me: forgetting somebody also covers drafts, tasks and the mailbox, and not only the vault.
 - **Next, when account B has written its three kinds of people:** all three proposals side by side on one page for Dinis, with my advice for the first ten. Two are there: mine and that of cg-1.send.design. Both have web studios that hand over logins.

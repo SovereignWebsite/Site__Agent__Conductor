@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Mails to send</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1f24;--mute:#555b67;--line:#c9ccd3;--a:#1f5bc4;--on:#fff;--soft:#eef1f7}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--card:#1b1e23;--ink:#e9eaee;--mute:#a3a9b5;--line:#3a3f48;--a:#7fadff;--on:#10131a;--soft:#242830}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.6rem;margin:0 0 6px}h2{font-size:1.15rem;margin:0}
+.k{color:var(--mute);font-size:.95rem;margin:4px 0}section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--soft);border-radius:8px;padding:12px;margin:12px 0}
+.b{display:inline-block;min-height:44px;padding:10px 16px;margin:0 8px 8px 0;border-radius:10px;border:1px solid var(--a);background:none;color:var(--a);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.b.p{background:var(--a);color:var(--on)}.b:disabled{opacity:.5}label{display:block;margin:8px 0}textarea{width:100%;font:inherit;padding:8px;background:var(--bg);color:var(--ink);border:1px solid var(--mute);border-radius:8px}
+#says{position:sticky;top:0;background:var(--bg);padding:6px 0;min-height:1.5em}
+</style>
+</head>
+<body>
+<main>
+<h1>Mails to send</h1>
+<p class="k">You press Send in Gmail. This page never sends. It writes down what was sent, and what came back, for the CRM.</p>
+<p id="says" role="status">Reading the vault…</p>
+<div id="list"></div>
+</main>
+<script>
+'use strict';
+const $ = (id) => document.getElementById(id), say = (t) => { $('says').textContent = t; };
+const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const now = () => new Date().toISOString().replace(/\.\d+Z$/, 'Z'), rand = () => Array.from(crypto.getRandomValues(new Uint8Array(4)), (b) => b.toString(16).padStart(2, '0')).join('');
+const SECRET = /-----BEGIN [A-Z ]*PRIVATE KEY-----|sgit_private_/;      // never into a mail: the first of the mail tool's own rules
+const DRAFT = /^drafts\/[^/]+(?<!\.approved|\.placed)\.json$/;
+const gmail = (d) => 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(d.to[0]) + '&su=' + encodeURIComponent(d.subject) + '&body=' + encodeURIComponent(d.text);
+const read = async (p) => JSON.parse(await sg.vfs.readText(p));
+async function names() { return (await sg.vfs.list('')).filter((x) => x.type !== 'folder').map((x) => String(x.path).replace(/^\//, '')); }
+async function write(path, record, done) {
+  try { await sg.vfs.write(path, JSON.stringify(record, null, 2) + '\n'); if (done) { say(done); await draw(); } return true; }
+  catch (e) { say('Not written: ' + (e.code || e.message) + '. This vault may be open for reading only: open it with its key and your access token.'); }
+}
+const action = (d, direction, summary) => { const id = 'a-' + rand(); return [`crm/actions/${id}.json`, { schema: 'crm.action/1', id, org: d.crm.org, person: d.crm.person, kind: 'email', direction, at: now(), by: 'Dinis', summary, logged_at: now() }]; };
+function card(d, sent, acts) {
+  const box = make('section'), files = d.attachments || [], bad = SECRET.test(d.subject + d.text);
+  const replies = acts.filter((a) => a.org === d.crm.org && a.direction === 'in' && sent && a.at >= sent.sent_at);
+  box.append(make('h2', { textContent: d.subject }), make('p', { className: 'k', textContent: 'To ' + d.to.join(', ') + (sent ? '. Sent ' + sent.sent_at.slice(0, 16).replace('T', ' ') + ' UTC' : '. Not sent yet') }), make('pre', { textContent: d.text }));
+  if (bad) { box.append(make('p', { textContent: 'This mail holds a key. It cannot go out.' })); return box; }
+  for (const f of files) { const n = f.path.split('/').pop(), b = make('button', { className: 'b', type: 'button', textContent: 'Save ' + n }); b.onclick = async () => { try { await sg.vfs.download(f.path, { filename: n }); say('Saved. Now attach it to the mail in Gmail.'); } catch (e) { say('Not saved: ' + (e.code || e.message)); } }; box.append(b); }
+  if (!sent) {
+    const b = make('button', { className: 'b', type: 'button', textContent: 'I sent it' });
+    b.onclick = () => { b.disabled = true; b.textContent = 'Writing…'; const [p, r] = action(d, 'out', d.subject);
+      // sent/ marks the draft; the action starts the CRM's follow-up days, which a sent record alone does not (c82afc7).
+      write(`sent/${d.id}.json`, { v: 1, draft_id: d.id, sent_at: now(), via: 'gmail, by hand' }, '').then((ok) => ok && write(p, r, 'Written down as sent.')); };
+    box.append(make('a', { className: 'b p', href: gmail(d), textContent: 'Open in Gmail' }), b);
+  } else {
+    replies.forEach((r) => box.append(make('p', { className: 'k', textContent: 'They answered: ' + r.summary })));
+    const t = make('textarea', { rows: 2 }), b = make('button', { className: 'b', type: 'button', textContent: 'Write down the answer' });
+    b.onclick = () => { const s = t.value.trim().slice(0, 500); if (!s) return say('Say in a few words what they answered.'); b.disabled = true; const [p, r] = action(d, 'in', s); write(p, r, 'The answer is in the CRM.'); };
+    box.append(make('label', {}, 'What did they answer?', t), b);
+  }
+  return box;
+}
+async function draw() {
+  const all = await names(), get = (re) => Promise.all(all.filter((p) => re.test(p)).map(read));
+  const [drafts, sent, acts] = await Promise.all([get(DRAFT), get(/^sent\/[^/]+\.json$/), get(/^crm\/actions\/[^/]+\.json$/)]);
+  const rows = drafts.filter((d) => d.v === 1).map((d) => [d, sent.find((s) => s.draft_id === d.id)]);
+  const real = (d) => !/\.example\.(com|net|org)$|@example\./.test(d.to[0]);
+  rows.sort((a, b) => real(b[0]) - real(a[0]) || !!a[1] - !!b[1] || a[0].id.localeCompare(b[0].id));
+  const show = rows.filter(([d]) => real(d)), rest = rows.length - show.length;
+  $('list').replaceChildren(...show.map(([d, s]) => card(d, s, acts)), make('p', { className: 'k', textContent: rest ? `${rest} more drafts are to made-up people, and stay in the CRM.` : '' }));
+  if ($('says').textContent.startsWith('Reading')) say(show.length ? `${show.filter(([, s]) => !s).length} to send.` : 'Nothing to send.');
+}
+draw().catch((e) => say('Could not read the vault: ' + (e.code || e.message))).finally(() => { try { window.parent.postMessage({ type: 'sg-app-ready' }, '*'); } catch {} });
+</script>
+</body>
+</html>

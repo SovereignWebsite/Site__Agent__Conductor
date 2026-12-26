@@ -1,0 +1,7 @@
+{
+  "entry": "index.html",
+  "present": true,
+  "auto_open": true,
+  "title": "Mails to send",
+  "permissions": { "externalLinks": true, "downloads": true, "fs": { "read": true, "write": ["sent/", "crm/actions/"] } }
+}

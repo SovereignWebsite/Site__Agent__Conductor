@@ -65,11 +65,11 @@
   "credentials_used": {
     "used": [
       "GitHub through the session's git",
-      "claude-code-remote tools (session, messages, environment)"
+      "claude-code-remote tools (session, messages, environment)",
+      "SG/Send access token (dev), network secret for dev.send.sgraph.ai: on Dinis's yes in this session, 26 Dec 2026 about 14:13Z, for test vaults, test files and the shared trial vault"
     ],
     "asked_for": [],
     "present_not_used": [
-      "dev.send.sgraph.ai access token (network secret)",
       "api.mistral.ai key (network secret)",
       "SG_SEND_ACCESS_TOKEN (environment variable)",
       "OPENROUTER_API_KEY and OPEN_ROUTER_KEY (environment variables)",
@@ -111,12 +111,26 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T13:07Z",
+  "updated_at": "2026-12-26T14:25Z",
   "lane_basis": {
     "words": "all the outreach, all the Sherpa, all that work that we want to do goes to the CRM",
     "where": "cl-1.send.conductor@dinis's session",
     "when": "2026-12-26T13:02:28Z",
     "event": "4e85a925-3e63-8198-80a5-72aa18a9e3e7",
     "seen": "read at source by this session with get_event"
-  }
+  },
+  "vaults": [
+    {
+      "label": "send-trial",
+      "server": "dev.send.sgraph.ai",
+      "holds": "made-up people and Dinis's own accounts; no other real person",
+      "private": true,
+      "published": false,
+      "key_holders": [
+        "this session",
+        "Dinis Cruz (a file in this session)"
+      ],
+      "basis": "Dinis, this session, 26 Dec 2026 about 14:13Z: \"let's create one to collaborate\""
+    }
+  ]
 }
