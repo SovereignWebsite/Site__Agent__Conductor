@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-26 18:16Z
+- **A card for a class, 12J, in Portuguese,** for Dinis: [the drawing](12j/turma12j.mjs) is made and tried, and [the request](requests/2026-12-26__card-12j-in-portuguese.md) is with cl-1.send.conductor. It opens only when Send knows the drawing. He says when it is shared. The message is personal and not in Git.
+- **A picture copied from LinkedIn on an iPhone** did not paste on /open/ (his screenshot of 18:13). clip.js looks for a picture or plain text only. Reported, and a screenshot of the picture works.
+
 ## 2026-12-26 18:04Z
 - **The first public post with cards:** Dinis posted four on LinkedIn, https://lnkd.in/p/esJFyhUm. All four opened on /open/ (v0.2.15), at phone size, from the files that LinkedIn serves (one of them 800 x 1000), and from made-up phone screenshots of each. He is trying a boost of £40 over 5 days, £68.74 in all by the Apple App Store. LinkedIn had not approved it when he wrote.
 - The kit now says send.sgit.ai/open/, and that a screenshot is enough.
