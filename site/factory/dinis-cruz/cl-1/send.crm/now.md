@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 05:24Z
+- **Repaired before it broke:** the letter page, agent.mjs and the Boardroom check a record with the code of the live site, and from v0.2.27 on that code wants to know the purpose. They name it now. A fault of a program is no longer shown as "this letter was changed". Found by cl-1.send.dev. All my pages tried with the live code and with the code of v0.2.27 (f56ec0ac).
+- To keep in mind: my pages load modules from send.sgit.ai, so each release can change them. letter/try.cjs with SEND_NEXT=<a checkout> tries the letter page with a version before it is live.
+
 ## 2026-12-27 05:21Z
 - **The program for letters of the site (letters.mjs, branch send-574-letters, 7973b5aa) tried:** it takes the key that I made with the trial, opened both letters of account B, and wrote my answer. T1 of 578 is complete by code: both words are right. Four small things reported, one of them real: the number for two keys is only shown after one has said that it was compared.
 

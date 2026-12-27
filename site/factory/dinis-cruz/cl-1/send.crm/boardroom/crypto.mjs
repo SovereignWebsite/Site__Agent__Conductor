@@ -37,6 +37,6 @@ export async function openWith(file, person, from) {
   if (whatIs(bytes).kind !== 'secret') throw new Error('not a message');
   const { text } = await send.secret.open(bytes, person ? { privateKey: person.privateKey } : {});
   const one = text.indexOf('\n'), content = text.slice(one + 1);
-  await kc.readRecord({ bytes: unb64(text.slice(0, one)), from: from.card, me: person.card, content: enc(content) });
+  await kc.readRecord({ bytes: unb64(text.slice(0, one)), from: from.card, me: person.card, content: enc(content), purpose: 'secret' });
   return JSON.parse(content.slice(content.indexOf('\n') + 1));
 }

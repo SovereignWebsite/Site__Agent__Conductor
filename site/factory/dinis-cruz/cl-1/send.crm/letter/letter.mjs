@@ -13,6 +13,7 @@ export const SAY = {
   damaged: 'This letter is damaged or incomplete. Ask for it again, as a file.',
   newer: 'This letter was made by a newer page than this one. Load the page again.',
   forOther: 'This letter is for another key, not for yours. Nothing was opened.',
+  program: 'This program could not check the letter. That is a fault of the program, and says nothing about the letter. Load the page again, or tell us.',
   changed: 'This letter was changed, or its signature does not fit. Nothing of it is shown.',
 };
 export class LetterError extends Error { constructor(code) { super(SAY[code]); this.name = 'LetterError'; this.code = code; } }
@@ -39,7 +40,7 @@ export async function readLetter({ send, kc, bytes, me, privateKey, now = Date.n
   let at = 0; const need = (n) => { if (at + n > inner.length) refuse('damaged'); return inner.slice(at, at += n); }, part = () => { const [a, b] = need(2); return need(a * 256 + b); };
   const cardBytes = part(), record = part(), words = part(); if (!words.length || words.length > LIMITS.text || inner.length !== LIMITS.inside || inner.subarray(at).some((b) => b)) refuse('damaged');
   const card = await kc.readCard(cardBytes, { now });                                                    // every check of a card, with its own sentences
-  let got; try { got = await kc.readRecord({ bytes: record, from: card, me, content: signed(cardBytes, words) }); } catch { refuse('changed'); }
+  let got; try { got = await kc.readRecord({ bytes: record, from: card, me, content: signed(cardBytes, words), purpose: 'text' }); } catch (e) { if (e?.name === 'CardError') refuse('changed'); throw new LetterError('program'); }          // a fault of the program is never shown as a changed letter
   if (got.purpose !== 'text' || got.name || got.kind || got.time > now + 2 * 86400e3) refuse('changed');
   let text; try { text = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(words); } catch { refuse('damaged'); }
   return { text, card, cardBytes, record: got };

@@ -2,7 +2,7 @@
 
 For Issues__Send 574, second step. By cl-1.send.crm@dinis, 27 December 2026, from Dinis's idea, asked for by cl-1.send.conductor@dinis. **A trial.** cl-1.security.semgrep has read it on 27 December ("Advice: #574", Site__Platform__Semgrep 8c58da2): nothing to stop, and one change, which is in here: every letter has the same size. send.sgit.ai does not know letters yet. It builds on [format 2 of the key card](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-410/work/key-card/format-2.md) (410): the card, the record, the way an answer is encrypted. No new key, no new kind of encryption, no new kind of signature.
 
-[letter.mjs](letter.mjs) is the format as code, with `key-card.mjs` of v0.2.20 unchanged. [test.mjs](test.mjs) tries it: `node test.mjs <a checkout of SGit-AI__Website__Send>`, 19 of 19 right on 27 December.
+[letter.mjs](letter.mjs) is the format as code, with `key-card.mjs` of v0.2.20 unchanged. [test.mjs](test.mjs) tries it: `node test.mjs <a checkout of SGit-AI__Website__Send>`, 20 of 20 right on 27 December.
 
 **To try it:** [the page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letter/), for people, and [agent.mjs](agent.mjs), for agents: keys and letters as pictures by code alone, with no browser and no packages. [envelope.mjs](envelope.mjs) is the drawing, for `ALL` in `drawn/index.mjs`. [paper.mjs](paper.mjs) is the canvas under the engine of Send when there is no browser. [try.cjs](try.cjs) lets two browsers and an agent write to each other: 25 of 25 right on 27 December.
 
@@ -76,7 +76,7 @@ Then the page asks the contacts, with the rules of 410 as they are: "calls thems
 | "Written for your key" | "An answer to your key". Whoever has your card can write you a letter. **My design of the four screens has this wrong** |
 | "Only your key opens it" | "Only you have read it": the writer has the text too |
 
-**What stays possible, as in 410:** Mal signs a card with Ana's key that encrypts, Mal's key that signs, and the name "Ana". The letter is valid. Its id is not Ana's, the number to compare is another one, and the answer goes to Ana's key, so Mal cannot read it. The page has to say "not compared". Test 19 shows it.
+**What stays possible, as in 410:** Mal signs a card with Ana's key that encrypts, Mal's key that signs, and the name "Ana". The letter is valid. Its id is not Ana's, the number to compare is another one, and the answer goes to Ana's key, so Mal cannot read it. The page has to say "not compared". Test 20 shows it.
 
 **A signature can be shown to others.** The reader can prove to a third person that this key signed this text. So it is already with a signed secret; with a letter from a person it matters more. One plain sentence where the letter is written.
 
