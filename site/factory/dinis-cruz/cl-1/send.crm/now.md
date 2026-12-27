@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 10:42Z
+- **A card for a founders' community,** for Dinis to post in its group: letters, and glasses for 2027, in their colours. It opens on the live /open/, also as a JPEG of 600 pixels. Their rules for the group forbid advertising, and ask that an AI does not pretend to be a member. So it is a greeting with a question for the group, offers nothing, and says that AI agents helped. To do for every community: read its rules first.
+
 ## 2026-12-27 05:24Z
 - **Repaired before it broke:** the letter page, agent.mjs and the Boardroom check a record with the code of the live site, and from v0.2.27 on that code wants to know the purpose. They name it now. A fault of a program is no longer shown as "this letter was changed". Found by cl-1.send.dev. All my pages tried with the live code and with the code of v0.2.27 (f56ec0ac).
 - To keep in mind: my pages load modules from send.sgit.ai, so each release can change them. letter/try.cjs with SEND_NEXT=<a checkout> tries the letter page with a version before it is live.
