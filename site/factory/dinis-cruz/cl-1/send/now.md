@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 00:28Z
+- **v0.2.21 to v0.2.24 joined: send-222-join 60c249b2 (run 52031405350),** on the live v0.2.20: the ten machines (534, green in 7.0 minutes, round 180), Examples and the repairs of cl-2.send.conductor (493), the Portuguese with the two halves in it (554), a name of one's own on an answer (542). With cl-1.security.semgrep. Then Dinis's yes, wanted before 30 December, after he has read group A and groups 1 to 4 of the sentences.
+- A test that would have stopped every release after v0.2.20 is repaired (test_pair, 28c89bb3).
+- Taken in: second rounds of Beacon (539), the strongroom (537) and the letters (555) by cg-1.send.design; 570 by cl-2.send.conductor.
+- The feedback picture for his devices went to Dinis in this session.
+
 ## 2026-12-27 00:02Z
 - **v0.2.20 is live** (dev bc540659, run 52027231478, about 23:57Z), on Dinis's "Yes put it live" (23:48:27Z, event 96fb423a-a7a2-83b1-a07b-c42db4a1bc2b). It holds v0.2.16 to v0.2.20. Looked at live: 11 pages on an iPhone's size, a card made and opened, 35 of 35 cards of letters right, a secret in two pictures.
 - Next: v0.2.21 = the patches of cl-2.send.conductor, then the Portuguese (by 30 December); cl-1.send.dev: a file in two halves, then the words go; the ten machines of cl-1.send.dev-ops; the feedback picture for Dinis.
