@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 16:39Z
+- **Two answers in a WhatsApp group did not open, and why:** they were file pictures and not cards, and they arrived as JPEG, so the file in them is gone. /open/ says so. Four proposals sent to cl-1.send.conductor, for Issues__Send 606 and 280.
+
 ## 2026-12-27 16:37Z
 - **Issues__CRM: Dinis chose the signed exception for dc3148b** (event af154222, 16:37Z). dev-safe stays on, and there is no force push. Three commits and rules/exceptions.json are ready on this machine. They are pushed when cl-1.send.conductor says that the change to GitHub-Issues-FS is live.
 - Cards with words: taken in, send-233-join 3434500d, for v0.2.33. The picture tests: 69 of 69.
