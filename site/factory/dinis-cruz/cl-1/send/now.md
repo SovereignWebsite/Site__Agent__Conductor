@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 00:59Z
+- **Letters go to the site** (Dinis, 00:57:58Z, in cl-1.send.crm's session, event d5332fc0-9771-8a0f-b9de-f9ce611fb2a1: "Now let's put this on the main site as a fully supported workflow", with pages, films and tasks for all accounts). 574 = the code, cl-1.send.dev, first in its list; 576 pages; 577 eight films; 578 tests, between accounts from today.
+- v0.2.24 still waits for his yes.
+
 ## 2026-12-27 00:54Z
 - **v0.2.24 is ready:** send-222-join 6d215318, run 52033450218 green (7.8 minutes), security rounds 181 and 182 PASS. release224.sh waits for Dinis's yes; he may read the Portuguese before or after.
 - Letters between two agents work both ways, by code alone (574). Dinis tries the page with cl-1.send.crm.
