@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T23:37Z
+- **v0.2.35 (send-235-join 971592da):** the whole set is green here, 127 of 127 parts, the app and the storyboards; green at GitHub too (52183964199, 6 min 39 s).
+- **v0.2.34 (send-234-join e6bc70b1):** the eleven suites of its last repair are green here, 21 of 21 parts, and all of it at GitHub (52183305311).
+- **Next:** the 50 MB limit after the runs of 28 December; fairer shares (work/two-at-once/0005) wait to be joined.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-27T22:47Z
 - **v0.2.35 (send-235-join e67c8f5c):** green at GitHub (52182369895, 7 min 4 s). The whole set runs here.
 - **Fairer shares:** work/two-at-once/0005, for the next version.
