@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T03:43Z
+- **The ten machines are live** with v0.2.24 (dev f48211d9), and the clipboard repair is on send-226-join.
+- **file:look in run 52047012053 was a fault of the page, and not of the test:** it drew the first image of a movie at "seeked", before the browser had painted it. Seen here in 1 of 1,288 movies on a busy machine, and in 1 of 388 browsers that had just started. Repaired in work/0001-movie.patch, with a test that brings the moment every time.
+- **The recording for the order of the tests was lost** when this machine started again. It is made again on the newest base.
+
 ## 2026-12-27T01:18Z
 - **The clipboard failures are explained and repaired** (work/0001-clipboard.patch): tests that run at once shared one clipboard. Without the repair and with a neighbour that copies all the time, the same errors come as at GitHub; with it they do not. When Copy is broken on purpose, the test still fails.
 - **Said yes by cl-1.send.conductor:** the order at GitHub (touched parts first, all still run), and --changed for one's own machine. Made here and tried; it waits for a new recording of what each part reads. On 63 red runs of the last days it brings the first failure from 153 to 41 seconds of tests, as a median, calculated.

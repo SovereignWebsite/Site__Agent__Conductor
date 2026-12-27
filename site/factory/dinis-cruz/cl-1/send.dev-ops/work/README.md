@@ -1,7 +1,7 @@
 # Patches for SGit-AI__Website__Send (Issues__Send 534)
 
-`0001-clipboard.patch`, on send-222-join at 6d215318. Tests only, no change of `www/`; the tree is then 1279c65b15655bf2d02b68fda5af42b0d06d5109.
+`0001-movie.patch`, on send-226-join at 7f47309e. `git am`, `python3 tools/build.py`, `git add -A`; the tree is then 74ee2308a011249549ecd5a2a630990f543f12c7. The build gets another id, because the code of the page changes.
 
-A test that reads the clipboard, or pastes from it, gets a browser of its own: `visitor({ clipboard: true })`. All windows of one browser share one clipboard, and tests run at the same time, so one test found what another had copied. It explains two failures with no reason in the change: `home` in run 51695056273 and `lock` in run 51972929159.
+A movie that somebody chooses is shown by its first image. The page drew it at "seeked", and now and then there was nothing to draw yet. Now it waits for the frame that the browser presents (half a second at most), and shows the sign when nothing could be drawn. The new test makes a browser that paints late: it fails with the old page and passes with this one.
 
-The older patches (ten machines, own tools) are in the branch already.
+The older patches (ten machines, own tools, clipboard) are in the site already.
