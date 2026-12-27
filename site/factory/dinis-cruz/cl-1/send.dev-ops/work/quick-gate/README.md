@@ -1,6 +1,8 @@
 # The scan for private keys shares the work (Issues__Send 534)
 
-`0001` on send-228-join a41ada99: the tree is then 42e15aee14eed335477bc94747300f8d9455c17e. On top of one-helper/0012 as well: c0aa7d45a3b84185ee391053b4fbee16bba165e0. It changes `tools/check.py` only.
+On send-228-join bfb0e0fd. `0001`: the tree is then 7ec59273814e81629c44970bfa50187c144c23a7. `0002`: 584dbe97c43f63559addf15c6e75a66d7c3a10d2. They change `tools/check.py`, and 0002 adds a test to `tests/test_agents.mjs`.
+
+`0002` gives the scan of the history a file's name and its place apart, so that every rule works on the same name there as in the scan of the files. The new test fails without it and passes with it.
 
 Every machine of the tests waits for the gate, and the step "No private key in what these commits add" has grown with the branch, because it looks at each file that each commit adds:
 

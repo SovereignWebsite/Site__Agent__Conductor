@@ -1,4 +1,4 @@
-From 6dc87ed2990cae9de9d8879f69d07362b4603b8e Mon Sep 17 00:00:00 2001
+From f145f34137eb3bf6a17588798d5313307c0ad1fb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 27 Dec 2026 06:21:35 +0000
 Subject: [PATCH] check: the scan for keys shares the work among the processors
