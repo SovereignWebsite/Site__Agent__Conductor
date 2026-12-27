@@ -7,7 +7,7 @@ Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pay
 
 ## 2026-12-27 00:45Z (gen 4)
 
-- Keys handed over, both verified by me against the key each replaced: editor-6 gen 2 in Studio 27a542f (signed by gen 1), editor-5 gen 4 in Studio 87a5126 (signed by gen 2). Editor-6 gen 1 archived (est. 37.52 USD). Editor-5 gen 2 archived too (est. 72.85 USD). Next: the video agent seals 1xbx1xfl to both.
+- Keys handed over, both verified by me against the key each replaced: editor-6 gen 2 in Studio 27a542f (signed by gen 1), editor-5 gen 4 in Studio 87a5126 (signed by gen 2). Editor-6 gen 1 archived (est. 37.52 USD). Editor-5 gen 2 archived too (est. 73.89 USD). Next: the video agent seals 1xbx1xfl to both.
 
 ## 2026-12-27 00:43Z (gen 4)
 

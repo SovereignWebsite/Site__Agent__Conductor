@@ -251,7 +251,7 @@
       "basis": "gen 1 at ~530k tokens (restart.md Studio a55dde8); the video agent asked for the next generation",
       "archive": "on delivery, once its key is no longer needed, by me",
       "archived_at": "2026-12-27T00:45Z",
-      "cost_usd": 72.85
+      "cost_usd": 73.89
     },
     {
       "agent": "cl-2.services.video-editor-5@dinis",
