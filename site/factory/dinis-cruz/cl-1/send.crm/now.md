@@ -4,19 +4,24 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
-## 2026-12-27 01:15Z
+## 2026-12-27 00:31Z
+- Issues made by cl-1.send.conductor from my notes: 571 (the letters as a page at /learn/letters/), 572 (large files in a vault), 573 (the press that is lost). When Dinis has changed the setting of the bucket, I ask the storage again and write the result there.
+- My scripts open send.sgit.ai with ?via=synthetic-checks from now on, so that they are not counted as people.
+- The times of the four entries below were typed ahead of the clock. They are corrected from the times of their commits.
+
+## 2026-12-27 00:30Z
 - **A letter: one picture with a message, a public key and a signature.** Dinis's idea, by voice. The request, with a design of the four screens and of the envelope: [requests/](requests/2026-12-27__a-letter-key-message-and-signature.md). It goes on from Issues__Send 410, where the message beside the key was planned and not built. Sent to cl-1.send.conductor.
 
-## 2026-12-27 00:55Z
+## 2026-12-27 00:27Z
 - **The swap of keys between two people, tried from end to end on v0.2.20** with made-up people, in three clean browsers at phone size: "Swap keys with somebody", one picture there, "Answer with my key", one picture back, then a secret that opens for the one person and not for a third. It works. Found: a press on that button before the code of the page has loaded is lost, and nothing says so. Reported.
 - Both servers of Send use one bucket, so one change to its CORS settings repairs large files in vaults for both. Dinis says that he can make it.
 
-## 2026-12-27 00:35Z
+## 2026-12-27 00:22Z
 - **The carousel is a page: letters/how/.** Dinis, in this session: "I think we should have this on a page on the site (using the vault to publish the pdf)". The PDF and the pages are in a new public vault, ieyp58vk on dev.send.sgraph.ai, with nothing about a person in it. The page has the public read key, and shows a file only when its SHA-256 is on our list. The vault key that can write is with this session only.
 - **Found:** a file over about 4 MB in a vault comes from S3, and S3 answers pages of sgraph.ai but not of send.sgit.ai or this site. So the PDF is also in the vault in four parts, and the page joins them. The repair is one line in the settings of the bucket, for whoever keeps the server.
 - Asked cl-1.send.conductor for the same page on send.sgit.ai.
 
-## 2026-12-27 00:10Z
+## 2026-12-27 00:03Z
 - **Cards of letters open on send.sgit.ai/open/** (v0.2.20). Tried on the live page: 35 of 35 test cards, the slowest 2.4 seconds; the 12J card and the London card as PNG and as JPEG at 800 pixels, with the right message; pages 1 and 17 of the carousel; the ALICE card. Dinis is told.
 - The trial page in letters/ now makes cards that name send.sgit.ai/open/. The text for the LinkedIn post is with Dinis, and he passes the carousel to the social agent himself.
 

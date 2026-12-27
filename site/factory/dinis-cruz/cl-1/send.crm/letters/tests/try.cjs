@@ -1,5 +1,5 @@
 // node try.cjs <folder of build.cjs> [address]: gives every card to a page as a person does, and compares the message. For send.sgit.ai/open/ by default, or the trial page.
-const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), dir = process.argv[2], url = process.argv[3] || 'https://send.sgit.ai/open/';
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), dir = process.argv[2], url = (process.argv[3] || 'https://send.sgit.ai/open/').replace(/^(https:\/\/send\.sgit\.ai\/[^?]*)$/, '$1?via=synthetic-checks');
 (async () => {
   const want = Object.entries(JSON.parse(fs.readFileSync(path.join(dir, 'expected.json'), 'utf8'))), b = await chromium.launch(), bad = [], times = []; let next = 0;
   const work = async () => { while (next < want.length) { const [f, message] = want[next++], c = await b.newContext({ viewport: { width: 390, height: 844 } }), p = await c.newPage(); let ok = false, note = '';
