@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The use cases in Portuguese are handed in. Next: the board game",
+  "state": "The board game in Portuguese is handed in. Next: the tools",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -67,16 +67,16 @@
       "since": "2026-12-27T15:42Z"
     },
     {
-      "what": "review of https://github.com/SovereignWebsite/Issues__Send/pull/618",
+      "what": "review of https://github.com/SovereignWebsite/Issues__Send/pull/622",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-27T21:40Z"
+      "since": "2026-12-27T23:27Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-27T21:40Z",
+  "updated": "2026-12-27T23:27Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#581, step 2 (use cases)",
+    "#581, step 2 (tools)",
     "#578, T1"
   ],
   "synthetic_users": [
