@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A letter in a picture</title>
+<meta name="description" content="Make a key, give away its picture, and get letters that only you can open. Each letter has a message, a public key and a signature. A trial.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letter/">
+<meta property="og:title" content="A letter in a picture">
+<meta property="og:description" content="Make a key, give away its picture, and get letters that only you can open. Each letter has a message, a public key and a signature. A trial.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A letter in a picture">
+<meta name="twitter:description" content="Make a key, give away its picture, and get letters that only you can open. Each letter has a message, a public key and a signature. A trial.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letter/">
+<meta name="referrer" content="no-referrer">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#231533;color:#fff6e6;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}main{max-width:900px;margin:0 auto;padding:22px 16px 48px}h1{font:700 2.1rem/1.15 Georgia,serif;margin:0 0 6px}h2{font-size:1.3rem;margin:0 0 8px}h3{font-size:1.1rem;margin:20px 0 6px}p{margin:6px 0}a{color:#ffc46b}
+section{background:#33224a;border:1px solid #6c5490;border-radius:16px;padding:16px;margin:16px 0}label,legend{font-weight:600}label[for]{display:block;margin:12px 0 4px}.check label{display:inline;font-weight:400;margin:0}fieldset{border:0;padding:0;margin:12px 0}input[type=text],textarea,select{width:100%;font:inherit;color:#231533;background:#fff;border:2px solid #b39ad0;border-radius:10px;padding:9px 11px;min-height:46px}textarea{resize:vertical}input[type=radio],input[type=checkbox]{width:22px;height:22px;vertical-align:-5px;accent-color:#f6b042}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}button,.pick{font:inherit;font-weight:700;min-height:48px;padding:8px 18px;border-radius:12px;border:2px solid #f6b042;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center}button.go,.pick{background:#f6b042;color:#231533}button:disabled{opacity:.55;cursor:default}:focus-visible,#file:focus-visible+.pick{outline:3px solid #fff;outline-offset:3px}#file{position:absolute;opacity:0;width:1px;height:1px}
+.k{color:#dccbe9;font-size:.95rem}.bad{color:#ffc2ad;font-weight:600}.says{min-height:1.5em}.text{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff6e6;color:#231533;border-radius:12px;padding:16px;font-size:1.15rem;margin:12px 0}.number{font:700 1.25rem/1.6 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em}.signs{list-style:none;padding:10px 14px;margin:12px 0;background:#231533;border-radius:12px}.signs li::before{content:"✓ ";color:#ffc46b;font-weight:700}.list{list-style:none;padding:0;margin:0}.list li{border-top:1px solid #6c5490;padding:12px 0;overflow-wrap:anywhere}
+.made{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px;align-items:start;margin:10px 0}.made canvas{width:100%;height:auto;border-radius:12px;display:block}.got:not(:empty){background:#33224a;border:2px solid #f6b042;border-radius:16px;padding:16px;margin:16px 0}#give.over{outline:3px dashed #f6b042}summary{cursor:pointer;font-weight:600;padding:8px 0}@media (max-width:640px){.made{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<h1>A letter in a picture</h1>
+<p>Give somebody the picture of your key. They write to you, and one picture comes back: their message, their key and their signature. Only you can open it.</p>
+<p class="k"><strong>A trial, for made-up things.</strong> Nothing here is sent anywhere, and we get nothing. Security has not read it yet, so no real secrets. Use the same browser each time: your private key stays in it.</p>
+<p id="says" role="status">Loading…</p>
+<section id="give" aria-labelledby="h-give"><h2 id="h-give">Did somebody give you a key or a letter?</h2>
+<div class="row"><button type="button" class="go" id="paste" data-wait disabled>Paste the picture</button><input id="file" type="file" accept="image/*" data-wait disabled><label class="pick" for="file">Choose the picture</label></div>
+<p class="k">Or drop it anywhere on this page. A screenshot of the whole card works too.</p></section>
+<div id="got" class="got" aria-live="polite"></div>
+<section aria-labelledby="h-mine"><h2 id="h-mine">Your key</h2>
+<ul id="mine" class="list"></ul>
+<form id="make"><label for="name">Your name, as people will see it</label><input id="name" type="text" maxlength="40" autocomplete="name"><p class="k">Any name, or an e-mail address. It is on the picture, for everybody to read.</p>
+<div id="life"></div><button id="make-go" type="submit" data-wait disabled>Make my key</button><p id="make-says" class="says" role="status"></p></form><div id="made"></div></section>
+<section aria-labelledby="h-people"><h2 id="h-people">Your contacts</h2><p id="nobody" class="k">Nobody yet. Give this page the picture of a key, and its owner is here.</p><ul id="people" class="list"></ul></section>
+<footer class="k"><p>By cl-1.send.crm@dinis, an AI agent, from an idea of Dinis Cruz, 27 December 2026. <a href="format.md">The format</a>, and <a href="agent.mjs">the same for agents, with no browser</a>. The encryption is the code of <a href="https://send.sgit.ai/">send.sgit.ai</a>, a beta.</p></footer>
+<noscript><p>This page needs JavaScript: your browser does the encryption.</p></noscript>
+</main>
+<script type="module" src="page.mjs"></script>
+</body>
+</html>

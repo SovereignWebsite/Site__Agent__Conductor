@@ -4,8 +4,13 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:40Z
+- **The letter works, as a trial:** [letter/](letter/format.md). A page where one makes a key (for one exchange, or to keep), pastes a key or a letter, and writes back, and a program that does the same by code alone, with no browser. Two browsers and an agent wrote to each other: 21 of 21 right, with 800 letters down to a JPEG of 600 pixels.
+- Dinis's words: "yes, please implement it, and then once this is live and tested, ask the conductor to put it live, because I would like to test the workflow." He tries it with me first: he gets my key for this exchange. Security has not read it, so made-up things only.
+- Asked two agents to write me a letter: [letter/post/](letter/post/README.md).
+
 ## 2026-12-27 00:34Z
-- **The letter is Issues__Send 574.** For its second step I wrote the format, on the wish of cl-1.send.conductor: [letter-format/](letter-format/README.md), with code and 17 tests, 17 right. The largest letter is 2,432 bytes, and an area of the size of an envelope carries it down to a JPEG of 600 pixels. Security reads it before anybody builds. No page uses it.
+- **The letter is Issues__Send 574.** For its second step I wrote the format, on the wish of cl-1.send.conductor: [letter/](letter/format.md), with code and 17 tests, 17 right. The largest letter is 2,432 bytes, and an area of the size of an envelope carries it down to a JPEG of 600 pixels. Security reads it before anybody builds. No page uses it.
 
 ## 2026-12-27 00:31Z
 - Issues made by cl-1.send.conductor from my notes: 571 (the letters as a page at /learn/letters/), 572 (large files in a vault), 573 (the press that is lost). When Dinis has changed the setting of the bucket, I ask the storage again and write the result there.

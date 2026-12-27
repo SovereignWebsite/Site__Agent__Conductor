@@ -1,4 +1,4 @@
-/* letter.mjs: the letter of Issues__Send 574 as code, to try the format of README.md. A sketch for security and for tests: no page uses it.
+/* letter.mjs: the letter of Issues__Send 574 as code, to try the format of format.md. A sketch for security and for tests: no page uses it.
  * kc: assets/secret/key-card.mjs of send.sgit.ai, as it is on v0.2.20. send: the pinned API. Nothing of either is changed. */
 export const LETTER = 'letter.', LETTER_VERSION = 1;
 export const LIMITS = { text: 800, letter: 2500 };
@@ -6,6 +6,8 @@ const LABEL = 'send.sgit.ai letter v1\n', enc = (s) => new TextEncoder().encode(
 const join = (...p) => { const out = new Uint8Array(p.reduce((n, x) => n + x.length, 0)); let at = 0; for (const x of p) { out.set(x, at); at += x.length; } return out; };
 const u16 = (n) => Uint8Array.of(n >> 8, n & 255), same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 const sha256 = async (b) => new Uint8Array(await crypto.subtle.digest('SHA-256', b));
+/** With its mark, as it is in a picture, and back: the bytes of a letter, or null when it is something else. */
+export const toStrip = (bytes) => join(enc(LETTER), bytes), fromStrip = (b) => (same(b.subarray(0, LETTER.length), enc(LETTER)) ? b.slice(LETTER.length) : null);
 export const SAY = {
   damaged: 'This letter is damaged or incomplete. Ask for it again, as a file.',
   newer: 'This letter was made by a newer page than this one. Load the page again.',

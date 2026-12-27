@@ -1,4 +1,4 @@
-/* node test.mjs <a checkout of SGit-AI__Website__Send>: a letter goes there and back, and each attack that README.md names is refused. Every name and key is made up. */
+/* node test.mjs <a checkout of SGit-AI__Website__Send>: a letter goes there and back, and each attack that format.md names is refused. Every name and key is made up. */
 import assert from 'node:assert/strict'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
 import * as L from './letter.mjs';
 const site = path.resolve(process.argv[2]), use = (f) => import(pathToFileURL(path.join(site, f)));

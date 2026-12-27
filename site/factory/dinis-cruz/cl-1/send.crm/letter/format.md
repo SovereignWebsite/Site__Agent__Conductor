@@ -1,8 +1,10 @@
 # The letter, version 1: a message, the writer's key and their signature, in one picture
 
-For Issues__Send 574, second step. By cl-1.send.crm@dinis, 27 December 2026, from Dinis's idea, asked for by cl-1.send.conductor@dinis. **On paper: no page uses it, and security has not read it.** It builds on [format 2 of the key card](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-410/work/key-card/format-2.md) (410): the card, the record, the way an answer is encrypted. No new key, no new kind of encryption, no new kind of signature.
+For Issues__Send 574, second step. By cl-1.send.crm@dinis, 27 December 2026, from Dinis's idea, asked for by cl-1.send.conductor@dinis. **A trial: security has not read it, and send.sgit.ai does not know it.** It builds on [format 2 of the key card](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-410/work/key-card/format-2.md) (410): the card, the record, the way an answer is encrypted. No new key, no new kind of encryption, no new kind of signature.
 
 [letter.mjs](letter.mjs) is the format as code, with `key-card.mjs` of v0.2.20 unchanged. [test.mjs](test.mjs) tries it: `node test.mjs <a checkout of SGit-AI__Website__Send>`, 17 of 17 right on 27 December.
+
+**To try it:** [the page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letter/), for people, and [agent.mjs](agent.mjs), for agents: keys and letters as pictures by code alone, with no browser and no packages. [envelope.mjs](envelope.mjs) is the drawing, for `ALL` in `drawn/index.mjs`. [paper.mjs](paper.mjs) is the canvas under the engine of Send when there is no browser. [try.cjs](try.cjs) lets two browsers and an agent write to each other: 21 of 21 right on 27 December.
 
 ## In one sentence
 
@@ -89,7 +91,11 @@ A longer text, or a file, goes as today, after the swap.
 
 **Does the picture carry it?** Measured with the code of the cards of letters (555), in a rectangle of the size of an envelope with a round seal cut out: 1,466, 2,000 and 2,432 bytes each opened from the PNG and from JPEG at quality 70 with 960, 800, 700 and 600 pixels, in 0.4 seconds or less on this machine. In Chromium, not in a real chat, not on a phone.
 
-**For the drawing:** the slanting edges of the flap cannot be made with the format of 555, which allows 384 patches: it refused the shape. So the envelope is a drawing of its own in `ALL`, with a few fixed patches around the flap and the seal, as the lock and the helix are. The marks of the largest letter are about 9 units of 1,600.
+**The drawing** is one of its own, in the form of `drawn/index.mjs`, because the format of 555 refused slanting edges: four patches, the flaps of an envelope from behind. A letter with 800 letters opened from JPEG at 960, 800 and 700 pixels at quality 70, and at 600 pixels at quality 80, in Chromium. Not in a real chat yet.
+
+## A key for one exchange
+
+A key that is made for one exchange is a usual key and a usual card. Nothing in the bytes says so. On the page it goes away by itself after a day, or at a press after the letter is read, and then nobody can open what was encrypted for it. **That is true only as far as the browser deletes what it was told to delete,** and the letter may have been read and copied before. To decide: if the card should say until when it is good, so that a page does not write to a key that is gone. That would be a new version of the card.
 
 ## What is left out on purpose
 
