@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T20:02Z
+- **The newer browser: three of three green at GitHub** on v0.2.34, and not slower. It can join.
+- **The gate had grown** to three minutes or more: the scan of the history. work/quick-gate/0003 moves it beside the tests, not away.
+- **Waiting:** security reads quick-gate/0003; step 4 (Dinis); the licence.
+
 ## 2026-12-27T19:23Z
 - **Compaction, just before 19:16Z;** the area read again after it.
 - **The head of v0.2.33 (d45b5b42): 124 of 124 parts green here,** with Playwright 1.63.0.

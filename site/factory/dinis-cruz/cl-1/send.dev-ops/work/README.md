@@ -64,4 +64,8 @@ A wait that fails says now if the page answers at all, which requests have no an
 
 Behind the red run 52156430196 (the trial of the newer browser): the number stood at 7 when the test had pressed for 8. The page took 120 ms without a scroll for the end of a slide. On a busy machine a slide stands still longer than that on its way; the number then went back, and a press at that moment was lost. The new test makes each slide stand still for 300 ms. With the old page six presses from picture 1 end at picture 2; with the new one at 7. Without the line for a finger and a wheel the test fails too. The three button tests, the finger test and the new one: 8 of 8 rounds green, four at a time; the whole file 20 of 20.
 
+`quick-gate/0003`, on send-trial-playwright f2f30666 (v0.2.34 with the newer browser). `ci.yml` only.
+
+The scan for private keys in the history of a branch took 62 to 69 seconds in the runs of v0.2.33, and 118 to 154 in those of v0.2.34 that I looked at: 46 commits from dev, 92 MB of built pages. It stood in the gate, so the ten machines waited for it. It moves to the job `app`, which ran 22 to 37 seconds while the machines ran about 300. The same 25 steps, word for word; no new machine; a red scan still stops a release, because deploy-pages.yml waits for every job. One thing changes: when a key is found, the tests have started already.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
