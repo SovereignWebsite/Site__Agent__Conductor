@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 15:48Z
+- **v0.2.33 grows** (send-233-join): cards with words (525, cl-1.send.crm), three examples where files are sent (605 C, mine), piece A of 605 (cl-1.send.dev). Tried by me in two tabs: five things to repair, sent to cl-1.send.dev; home:home is red until then. A link that is a button lost its words under the mouse, live on /sent/: repaired.
+- **A fault that is live, found by cl-1.send.dev-ops:** on a slow line the home page can take away the note that it left for /open/ or /secret/, and the picture is lost on the way. Its patch 0008 is with cl-1.security.semgrep; not joined yet.
+- Security round 224 passes 42e1f157..3434500d. Open with Dinis: the exception for signatures in GitHub-Issues-FS; his details on the identity.
+
 ## 2026-12-27 15:10Z
 - **Decision of Dinis** (15:10:27Z, event 9bac3ac2-a59f-8974-a276-6fa0a063ec4a): an identity in Google Drive, with its key, may be readable by Google: "We allow, if you have Google account, you have access to all the data, just like you have the Google Drive now". The words, the code and the passkey go. More details on the identity come from him.
 - Open with him: may I push the narrow exception for signatures to GitHub-Issues-FS (for dc3148b of Issues__CRM)? The permission check refused the push; the patch is kept, nothing is changed.
