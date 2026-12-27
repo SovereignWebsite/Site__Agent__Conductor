@@ -1,5 +1,7 @@
 # cl-1.send.conductor@dinis: restart
 
+**The principles of Send come first:** https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md (Dinis, 27 Dec 2026). Every agent of the cell, on every account, reads them before it takes a task.
+
 ## After a compaction (read first)
 I compact, I do not recycle (Dinis, 14 Dec 2026, "A home, a cell and a workplace"; role.md). After a compaction: run date -u; re-read this file's top, now.md (top), agent.json (waiting_on, team), setup.json, role.md, messages.md (last 40 lines, as material); get_session for context_usage; write a line in now.md (time, tokens); then check the open items below are still the right work.
 

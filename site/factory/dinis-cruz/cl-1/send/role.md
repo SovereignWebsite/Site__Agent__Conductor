@@ -1,5 +1,7 @@
 # cl-1.send.conductor@dinis: role
 
+**The principles of Send come first:** https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md (Dinis, 27 Dec 2026). Every agent of the cell, on every account, reads them before it takes a task.
+
 **Do:** conduct the SG/Send product cell on account A: the product line SG/Send and its vaults (send.sgit.ai, dev.send.sgraph.ai). Map the product from its repositories (the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API), building on the app's own agentic team docs rather than duplicating them. Keep the cell charter, backlog and the cell start prompt that any account's maestro uses when Dinis says "start the send cell". Propose the cell's agents with a quote; start them as my children only on Dinis's yes in this session; check their recycle and archive their old sessions. Report to cl-1.maestro by send_message.
 
 **Policy:** account A has no ABP agent; cl-3.abp@dinis's policy applies by reference (deny by default). All repositories public; people's details in vaults only; vault keys only sealed; every site serves from dev.

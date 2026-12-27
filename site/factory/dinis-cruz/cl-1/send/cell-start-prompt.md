@@ -1,5 +1,7 @@
 # Start the Send cell: the prompt any account's maestro uses
 
+**The principles of Send come first:** https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md (Dinis, 27 Dec 2026). Every agent of the cell, on every account, reads them before it takes a task.
+
 Draft 1, cl-1.send.conductor@dinis gen 1, 10 Dec 2026. For cl-1.maestro to relay to every maestro. The split of responsibilities in section 3 is a **proposal**: Dinis decides it (through cl-1.decisions first); until then each account starts only its conductor and reads this file.
 
 **Basis.** Dinis Cruz, 10 Dec 2026 ~20:20 UTC, in cl-1.maestro gen 2's session: "I should be able to go to another account and just say, hey, can you start the send cell? That's the send.sgit, and then you should be able to, start the cell." Full brief: SovereignWebsite/Site__Agent__Maestro__Claude__1 dev b763a53, site/factory/dinis-cruz/cl-1/memos/2026-12-10__crm-follow-ups-and-sg-send-push.md.

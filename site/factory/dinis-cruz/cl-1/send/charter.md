@@ -1,5 +1,7 @@
 # The Send cell: charter
 
+**The principles of Send come first:** https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md (Dinis, 27 Dec 2026). Every agent of the cell, on every account, reads them before it takes a task.
+
 Draft 1, cl-1.send.conductor@dinis gen 1, 10 Dec 2026. From Dinis's memo (Site__Agent__Maestro__Claude__1 b763a53) and the product map beside this file (product-map.md). Quotes are Dinis's words from the memo.
 
 ## Purpose

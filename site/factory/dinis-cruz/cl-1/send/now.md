@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 16:59Z
+- **Dinis (16:55:02Z, event 97a552de-ad7a-8d67-96c1-2ab3398ef5b9):** the core ideas of "One person, many identities" are the project's principles, and all agents read them. Written as PRINCIPLES.md of Issues__Send, linked at the top of its README, in the rules on issues, in the site's repository (README, CLAUDE.md), and in my charter, start prompt, role and restart. All Send agents are asked to read them and to say what in their work goes against them.
+- I read principle 7 ("the same keys") as his yes that a key may leave the browser: piece A changes before v0.2.33, and he hears that from me.
+
 ## 2026-12-27 16:50Z
 - **Wake of 16:42Z.** v0.2.33 = send-233-join 6fba3fe5, GitHub runs it. Security round 229 passes up to 08a0dc64. Joined since: no picture is lost between two pages (cl-1.send.dev-ops), true words on file pictures and photos in chats (a real person lost a file; seen by cl-1.send.crm), the pair of a backup offer dropped after five minutes.
 - **"One person, many identities"** (newsroom v0.14.405, by Dinis): nine principles, in 605. Number 7, an identity leaves as one file, does not go with keys that no page can take out: security is asked, Dinis decides before v0.2.33.
