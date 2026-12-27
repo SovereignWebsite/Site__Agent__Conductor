@@ -1,0 +1,60 @@
+From 6dc87ed2990cae9de9d8879f69d07362b4603b8e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 06:21:35 +0000
+Subject: [PATCH] check: the scan for keys shares the work among the processors
+ (Issues__Send 534)
+
+Each file is looked at alone, so the order of the work does not matter; the same files are looked at
+in the same way, and what is found is said in the same order. On a41ada99 the history took 126
+seconds here and takes 35, and the whole gate 50 and 27. All the machines of the tests wait for this
+step: at GitHub it took 240 seconds, and it grows with each commit of a branch.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tools/check.py | 12 ++++++++++--
+ 1 file changed, 10 insertions(+), 2 deletions(-)
+
+diff --git a/tools/check.py b/tools/check.py
+index eab20ef9..08b42c38 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -28,10 +28,13 @@ What it checks, each of which has caught a real defect somewhere in the estate (
+  18. a module that calls a helper of app/ui.js also imports it: without that a button does nothing, and no other check hears it
+ """
+ import base64
++import concurrent.futures
+ import gzip
+ import hashlib
+ import html
++import itertools
+ import json
++import os
+ import re
+ import subprocess
+ import sys
+@@ -174,13 +177,18 @@ class Gate:
+ 
+     def scan(self, things):
+         """things: (name, bytes). The same bytes under two names, as in website/ and www/, are read once."""
+-        allow, known = set(), {}
++        allow = set()
+         allow_file = ROOT / 'tools' / 'tripwire-allow.txt'
+         if allow_file.exists():
+             allow = {l.split('#')[0].strip() for l in allow_file.read_text(encoding='utf-8').splitlines() if l.split('#')[0].strip()}
++        marks, once = [], {}
+         for name, data in things:
+             mark = hashlib.sha256(data).digest(), Path(name).suffix.lower()
+-            if mark not in known: known[mark] = self.leaks(name, data, allow)
++            marks.append((name, mark)); once.setdefault(mark, (name, data))
++        # Each file is looked at alone, so all the processors of the machine share them. One that breaks off ends the gate with an error.
++        with concurrent.futures.ProcessPoolExecutor(len(os.sched_getaffinity(0)) if hasattr(os, 'sched_getaffinity') else os.cpu_count()) as pool:
++            known = dict(zip(once, pool.map(self.leaks, *zip(*once.values()), itertools.repeat(allow), chunksize=4))) if once else {}
++        for name, mark in marks:
+             for what in sorted(known[mark]): self.fail(f'{name}: {what}')
+ 
+     def tripwire(self, root=ROOT, files=None):
+-- 
+2.43.0
+

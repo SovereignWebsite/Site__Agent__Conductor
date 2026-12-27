@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T06:21Z
+- **The gate had become slow:** its scan of the history took 36, then 134, then 240 seconds, because it grows with the commits of a branch, and all ten machines wait for it. The work is shared among the processors now (work/quick-gate/): 126 seconds become 35 here, with the same findings. Security is to read it.
+
 ## 2026-12-27T06:14Z
 - **0005 to 0011 are in send-228-join** (a41ada99), green at GitHub: run 52065201730, 12.0 minutes.
 - **test_secret is moved too** (0012): the same tests in all 17 parts, and three planted faults found by both. "secret, back" cannot be judged on this machine; GitHub has to.
