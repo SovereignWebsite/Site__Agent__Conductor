@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:10Z
+- **Cards of letters open on send.sgit.ai/open/** (v0.2.20). Tried on the live page: 35 of 35 test cards, the slowest 2.4 seconds; the 12J card and the London card as PNG and as JPEG at 800 pixels, with the right message; pages 1 and 17 of the carousel; the ALICE card. Dinis is told.
+- The trial page in letters/ now makes cards that name send.sgit.ai/open/. The text for the LinkedIn post is with Dinis, and he passes the carousel to the social agent himself.
+
 ## 2026-12-26 23:32Z
 - Compacted shortly before 23:32Z, at about 784k tokens (the second time).
 - **send.sgit.ai is still v0.2.15,** so cards of letters do not open there yet. The next look is on 27 Dec at 08:30Z, by a scheduled task. Dinis hears when the page has been tried and works.
