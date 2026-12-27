@@ -1,0 +1,75 @@
+From bf85db9480e86dce2538bcc77ee7b81c2b236a03 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 19:23:12 +0000
+Subject: [PATCH] Letters: a press of the button counts also when the slide
+ before it stands still on its way (Issues__Send 534)
+
+120 ms without a scroll was taken for the end of a slide. On a busy machine a slide stands still longer than
+that on its way, and the page set its number back to the picture before; a press at that moment went to the
+picture that one was going to already, and was lost. Now, after a press, only a finger or a wheel changes
+where one goes. The test makes each slide stand still for 300 ms: with the old page six presses from
+picture 1 end at picture 2, with this one at 7.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_letters_page.mjs   | 14 ++++++++++++++
+ website/assets/app/letters.js |  8 +++++---
+ 2 files changed, 19 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_letters_page.mjs b/tests/test_letters_page.mjs
+index 3f56347c..58d61103 100644
+--- a/tests/test_letters_page.mjs
++++ b/tests/test_letters_page.mjs
+@@ -47,6 +47,20 @@ test('with the keyboard alone: into the pictures, on, back, to the end, and to t
+     for (let i = 0; i < 12 && await page.evaluate(() => document.activeElement?.textContent) !== 'Open this card'; i++) await page.keyboard.press('Tab')
+     await page.keyboard.press('Enter'); await page.waitForURL('**/secret/', { timeout: WAIT }); await v.context.close()
+ })
++test('a press counts also when the slide before it stands still on its way, as on a busy machine', async () => {
++    const v = await open({ viewport: { width: 390, height: 844 } }), { page } = v
++    const says = await page.evaluate(async () => {
++        const strip = document.querySelector('#strip'), next = document.querySelector('#next'), at = document.querySelector('#at'), wait = ms => new Promise(r => setTimeout(r, ms)), seen = []
++        for (let i = 0; i < 6; i++) {          // six presses, and each slide stands still for 300 ms at its first step: longer than the page waits until it calls a slide ended
++            const moves = new Promise(r => strip.addEventListener('scroll', r, { once: true })); next.click(); await moves
++            const until = performance.now() + 300; while (performance.now() < until); await wait(0); seen.push(at.textContent)
++        }
++        return seen
++    })
++    assert.deepEqual(says, [2, 3, 4, 5, 6, 7].map(n => `${n} of ${N}`)); await at(page, 7); await page.waitForTimeout(400); await at(page, 7)
++    await page.hover('#strip'); await page.click('#back'); await page.hover('#strip'); await page.mouse.wheel(-3 * 390, 0)          // and a wheel in the middle of a slide goes where it wants: the number follows
++    await page.waitForFunction(() => { const s = document.querySelector('#strip'), n = Math.round(s.scrollLeft / s.clientWidth) + 1; return n < 6 && document.querySelector('#at').textContent.startsWith(n + ' of ') }, null, { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
++})
+ test('with a finger: a slide sideways moves one picture, and gets the next', async () => {
+     const v = await open({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }), { page } = v; await page.evaluate(() => scrollTo(0, 200)); const cdp = await v.context.newCDPSession(page)
+     for (const [type, x] of [['touchStart', 330], ...[300, 260, 220, 180, 140, 100, 60].map(x => ['touchMove', x]), ['touchEnd']]) { await cdp.send('Input.dispatchTouchEvent', { type, touchPoints: x ? [{ x, y: 400 }] : [] }); await page.waitForTimeout(16) }
+diff --git a/website/assets/app/letters.js b/website/assets/app/letters.js
+index 95fe9274..b6d48c44 100644
+--- a/website/assets/app/letters.js
++++ b/website/assets/app/letters.js
+@@ -2,7 +2,7 @@
+ import { $, $$, h, saveAs } from './ui.js'
+ import { vaultFiles } from './vault-files.js'
+ 
+-const file = vaultFiles($('#letters')), strip = $('#strip'), all = $$('.l-one', strip), says = $('#says'), again = $('#again'); let now = 0
++const file = vaultFiles($('#letters')), strip = $('#strip'), all = $$('.l-one', strip), says = $('#says'), again = $('#again'); let now = 0, way = null
+ /** What went wrong with the picture that one sees, or nothing. The button stands only with it (#585). */
+ const wrong = text => { if (!text && document.activeElement === again) strip.focus({ preventScroll: true }); says.textContent = text; again.hidden = !text }
+ /** Puts the picture in its place. Its words stand beside it, also when it does not come. */
+@@ -18,9 +18,11 @@ function here(n) {
+     now = n; const t = `${n + 1} of ${all.length}`; if ($('#at').textContent !== t) $('#at').textContent = t
+     $('#back').ariaDisabled = String(n === 0); $('#next').ariaDisabled = String(n === all.length - 1)
+ }
+-function to(n) { n = Math.max(0, Math.min(all.length - 1, n)); if (n === now) return; wrong(''); here(n); near(); strip.scrollTo({ left: n * strip.clientWidth }) }
++function to(n) { n = Math.max(0, Math.min(all.length - 1, n)); if (n === now) return; wrong(''); here(n); near(); way = n; strip.scrollTo({ left: n * strip.clientWidth }) }
+ 
+-let still; strip.addEventListener('scroll', () => { clearTimeout(still); still = setTimeout(() => { const n = Math.round(strip.scrollLeft / strip.clientWidth); if (n !== now) { wrong(''); here(n); near() } }, 120) })          // to() has asked already for where one is: a second time would take the button "again" away under the finger (#585)
++let still; strip.addEventListener('scroll', () => { clearTimeout(still); still = setTimeout(() => { const n = Math.round(strip.scrollLeft / strip.clientWidth); if (way !== null && n !== way) return; way = null; if (n !== now) { wrong(''); here(n); near() } }, 120) })          // to() has asked already for where one is: a second time would take the button "again" away under the finger (#585)
++// way: where a press of the button sent the strip. A slide that stands still on its way, on a busy machine, is not its end: without this the page went back to the number before, and the next press was lost (#534). Only a finger or a wheel goes elsewhere.
++for (const e of ['pointerdown', 'wheel']) strip.addEventListener(e, () => { way = null }, { passive: true })
+ addEventListener('resize', () => strip.scrollTo({ left: now * strip.clientWidth, behavior: 'instant' }))
+ strip.addEventListener('keydown', e => { const n = { ArrowRight: now + 1, ArrowLeft: now - 1, Home: 0, End: all.length - 1 }[e.key]; if (n === undefined || e.ctrlKey || e.metaKey || e.altKey) return; e.preventDefault(); to(n) })
+ $('#back').addEventListener('click', () => to(now - 1)); $('#next').addEventListener('click', () => to(now + 1)); here(0); $('#moves').hidden = false
+-- 
+2.43.0
+

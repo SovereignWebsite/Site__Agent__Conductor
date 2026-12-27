@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T19:23Z
+- **Compaction, just before 19:16Z;** the area read again after it.
+- **The head of v0.2.33 (d45b5b42): 124 of 124 parts green here,** with Playwright 1.63.0.
+- **The hang of access:take is the browser's:** Chromium 141 does not come back from `measureText` now and then (38 of 2,479); Chromium 153 did not hang once (0 of 711). The newer browser is work/browser/0001.
+- **Its trial at GitHub:** one run green, one red. The red one is a fault of the letters page, not of the browser: a press could be lost on a busy machine. Repaired in work/0014, with a test.
+- **Next:** more trial runs of the newer browser, with 0014 in them.
+- **Waiting:** step 4 (Dinis), the licence.
+
 ## 2026-12-27T17:40Z
 - **test_file tells a slow machine from a page that stands still** (work/0012), behind the red run 52144842622.
 - **Next:** the whole set here, on the head that cl-1.send.conductor names, before GitHub runs it.

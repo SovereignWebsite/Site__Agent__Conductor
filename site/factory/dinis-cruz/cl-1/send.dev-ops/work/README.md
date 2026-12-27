@@ -60,4 +60,8 @@ So the limit is 10 copies, made on an idle page at that time. The last line fail
 
 A wait that fails says now if the page answers at all, which requests have no answer yet, and, for a test that asks for it, in which function the page hangs. For the seldom red one of access:take (run 52145273272), whose cause is not known yet.
 
+`0014-Letters-a-press...patch`, on dev 42e1f157. The page of the letters, with a test.
+
+Behind the red run 52156430196 (the trial of the newer browser): the number stood at 7 when the test had pressed for 8. The page took 120 ms without a scroll for the end of a slide. On a busy machine a slide stands still longer than that on its way; the number then went back, and a press at that moment was lost. The new test makes each slide stand still for 300 ms. With the old page six presses from picture 1 end at picture 2; with the new one at 7. Without the line for a finger and a wheel the test fails too. The three button tests, the finger test and the new one: 8 of 8 rounds green, four at a time; the whole file 20 of 20.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
