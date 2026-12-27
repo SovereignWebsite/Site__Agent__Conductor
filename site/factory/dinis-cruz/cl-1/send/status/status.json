@@ -3,6 +3,24 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 594,
+   "who": "cg-1.send.design found it, cl-1.send.conductor",
+   "what": "Paste and \"or a folder\" with the keyboard",
+   "state": "repaired, v0.2.29, in test"
+  },
+  {
+   "issue": 487,
+   "who": "cg-1.send.design",
+   "what": "\"Open\" in What you sent",
+   "state": "v0.2.29, in test"
+  },
+  {
+   "issue": 206,
+   "who": "cl-1.send.dev",
+   "what": "Counting: where people stop on the page for secrets",
+   "state": "asked for, for v0.2.29"
+  },
+  {
    "issue": 578,
    "who": "every account",
    "what": "Letters: tests between accounts",
@@ -24,19 +42,19 @@
    "issue": 581,
    "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "Open, the pages for secrets and the examples: v0.2.27. The home page, /pt/: v0.2.28, in test. Next: /send/, keys and contacts"
+   "state": "the home page, Open and the pages for secrets: v0.2.28, waits for Dinis's yes. Send, keys and contacts: v0.2.29, in test. Next: what you sent, settings and vaults"
   },
   {
    "issue": 573,
    "who": "cl-1.send.dev",
    "what": "A press before the code of the page is there",
-   "state": "made, in v0.2.27, which waits for Dinis's yes"
+   "state": "made, in v0.2.28, which waits for Dinis's yes"
   },
   {
    "issue": 574,
    "who": "cl-1.send.dev",
    "what": "A letter: a message, a key and a signature in one picture",
-   "state": "letters: v0.2.27 waits for Dinis's yes. A key for one exchange and the program for agents: v0.2.28, in test"
+   "state": "letters, a key for one exchange and the program for agents: v0.2.28, waits for Dinis's yes"
   },
   {
    "issue": 538,
@@ -121,12 +139,6 @@
    "who": "cl-1.send.usage",
    "what": "Access keys as pictures for people we know, and free files later",
    "state": "waits for the control key from Dinis"
-  },
-  {
-   "issue": 206,
-   "who": "cl-1.send.dev made it",
-   "what": "Counting on every page. Live and tried",
-   "state": "waits for the first real visitors"
   },
   {
    "issue": 228,
