@@ -12,4 +12,8 @@ A movie that somebody chooses is shown by its first image. The page drew it at "
 
 After a finger the menu could open again over the page, and stay: the browser tells of a mouse a moment later, and the style sheet took it for a mouse that rests there. Now only a pointer that can hover opens a group that way. The test brings that moment every time: it fails with the old page and passes with this one. Right after a finger, 36 of 152 tries had the menu open with the old page, and 0 of 152 with this one. It takes back the wait of one-helper/0010, which hid this.
 
+`0004-test_viewers...patch`, on send-229-join 086dd571. Tests only; the tree is then 6fbfe4caca2198230ac69760826537146251a62d.
+
+The test of the gallery was red now and then after Escape. Here it is the test: Escape goes back as the browser does, which takes some 10 ms, and the test looked before. In 1,549 tries it was early 48 times, and each time the focus was on the right card afterwards and stayed. The test waits for the files and then looks at once. With a slow way back the old test fails every time and the new one passes; with the focus not given back, the new one fails.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
