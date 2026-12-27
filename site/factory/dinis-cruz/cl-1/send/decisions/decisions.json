@@ -6,16 +6,17 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "v0.2.27 goes live: letters, swap keys, the page of the letters, and more Portuguese",
+   "title": "v0.2.28 goes live: letters, swap keys, and the home page in Portuguese",
    "context": [
     "Letters: a message, your key and your signature in one picture, to write, to open and to answer.",
-    "\"Swap keys with somebody\" asks for your name first, a key that is given is a contact at once, and an early press is not lost.",
-    "New pages: /learn/letters/ and /pt/examples/. All of Open and the pages for secrets are in Portuguese; about 300 sentences are new, and you have not read them.",
-    "The tests at GitHub are green (run 52060268468), and security passed it (rounds 186, 188, 195 and 198)."
+    "\"Swap keys with somebody\" asks for your name first, and a key that is given is a contact at once. The number on your contacts page is the one that the other sees.",
+    "The home page in Portuguese, /pt/, all of Open and the pages for secrets, and the examples: about 920 new sentences that you have not read. A browser in Portuguese is led there by itself, with a link back (the next question on this page).",
+    "The tests at GitHub are green (run 52074067155). Security passed all but the last small commit, a repair of the menu, and is asked for that.",
+    "Smaller choice: v0.2.27 alone, with letters and without the home page in Portuguese."
    ],
-   "why": "One release in place of three: v0.2.27 has all of v0.2.25 and v0.2.26 in it.",
+   "why": "One release in place of four: v0.2.28 has v0.2.25, v0.2.26 and v0.2.27 in it.",
    "unlocks": "Issues 571, 573, 574 and most of 581.",
-   "say": "Yes, put v0.2.27 live.",
+   "say": "Yes, put v0.2.28 live.",
    "issues": [
     573,
     574,
