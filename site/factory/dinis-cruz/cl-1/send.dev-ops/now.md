@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T15:40Z
+- **A picture could be lost between the home page and /open/ or /secret/** on a slow connection. It was behind the red test of run 52127040339. Repaired in work/0008, with a test; the whole set runs here with it.
+
 ## 2026-12-27T15:05Z
 - **v0.2.32 is live;** its run on dev took 7.5 minutes (52125500451).
 - **test_device, red once ("Something is left"):** the test and not the page, with proof: work/0006. It also brings back a check that stood behind a comment. Two more such checks were found, off since 24 and 25 December: they run again and pass, and the runner refuses such a line now (work/0007).

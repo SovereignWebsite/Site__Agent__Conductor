@@ -1,0 +1,84 @@
+From 5843fb2cb5f55f0b5a55505bf4a120e34d575803 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 15:40:11 +0000
+Subject: [PATCH] A picture that goes on to the next page is not lost on a slow
+ connection (Issues__Send 534)
+
+The home page leaves a note for /open/ or /secret/ and goes there. When send.js had not loaded yet, it
+started just then, looked for a note of its own, and took this one away: the person came to an empty
+page, with a file and with a secret. A page does not take the note any more that it has left itself. All the
+rest stays: read once, removed at once, a minute at most. The new test holds send.js back until the page goes
+on: with the old page it ends as run 52127040339 did, for both. After Back another picture opens.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_file.mjs               | 16 +++++++++++++++-
+ website/assets/secret/pass-on.mjs |  5 +++--
+ 2 files changed, 18 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_file.mjs b/tests/test_file.mjs
+index 5f5567c0..8d4ba17d 100644
+--- a/tests/test_file.mjs
++++ b/tests/test_file.mjs
+@@ -7,7 +7,7 @@ import { writeFile, mkdtemp, rm } from 'node:fs/promises'
+ import { tmpdir } from 'node:os'
+ import path from 'node:path'
+ import { randomBytes } from 'node:crypto'
+-import { start, end, visitor, says, send, api, origin, go, toSend, look, give, saved, picture, countSteps, choice, WAIT } from './browser.mjs'
++import { start, end, visitor, says, send, api, origin, go, toSend, look, give, saved, picture, ready, takePicture, countSteps, choice, WAIT } from './browser.mjs'
+ import { pretend } from './pretend-google.mjs'
+ import { oldLink } from './old-link.mjs'
+ import { parts } from './stop.mjs'
+@@ -199,6 +199,20 @@ if (part('open')) {
+         const c = await person(g), { page } = c; await go(page, '/'); await page.waitForSelector('#vault-pick option', { state: 'attached', timeout: WAIT }); await page.setInputFiles('#send-form #file', A); await opened(page, PHOTO, photo.name)
+         const d = await person(g); await toSend(d.page); await d.page.setInputFiles('#file', A); await says(d.page, '#picture', /It opens a file that somebody sent you/); await d.page.getByRole('button', { name: 'Open it' }).click(); await opened(d.page, PHOTO, photo.name)
+     })
++    /** The home page, where send.js comes only when the page goes on to `to`: then it starts while the note for that page waits. The page there comes a moment later. */
++    async function late(b, to) {
++        let now, asked = 0; const { page } = b, held = new Promise(ok => { now = ok }), started = page.waitForResponse('**/app/send.js', { timeout: WAIT }); started.catch(() => {})
++        await b.context.route('**/app/send.js', async r => { await held; return r.fallback() }); await b.context.route('**' + to, async r => { asked++; now(); await started; await new Promise(ok => setTimeout(ok, 700)); return r.fallback() })
++        await page.goto(origin + '/', { waitUntil: 'commit' }); await page.waitForSelector('#choose:not([hidden])', { timeout: WAIT }); return () => asked
++    }
++    const noNote = async page => assert.equal(await page.evaluate(() => sessionStorage.getItem('send.sgit.ai.pass-on')), null, 'read once')
++    test('on a slow connection too: a part of the home page that starts only when the picture goes on does not take it away, for a file and for a secret; and after Back another picture opens', async () => {
++        const g = await google({}), a = await person(g); await sent(a, photo); const A = await chat((await take(a.page)).body), one = await person(null); await go(one.page, '/secret/share/'); await one.page.waitForSelector('#art-picker:not([hidden])', { timeout: WAIT }); await one.page.fill('#secret', 'tulip-ladder-42'); const words = await one.page.inputValue('#words'); await ready(one.page); const S = picture((await takePicture(one.page)).body)
++        const reads = async (page, w) => { await page.waitForSelector('#ask:not([hidden])', { timeout: WAIT }); assert.ok(await page.isVisible('#given'), 'the picture is there too'); await noNote(page); await page.fill('#phrase', w); await page.click('#ask-button'); await page.waitForSelector('#read:not([hidden])', { timeout: WAIT }); assert.equal(await page.textContent('#read-text'), 'tulip-ladder-42') }
++        const b = await person(g), asked = await late(b, '/open/'); await b.page.setInputFiles('#got-file', A); await opened(b.page, PHOTO, photo.name); assert.ok(asked()); assert.equal(new URL(b.page.url()).pathname, '/open/'); await noNote(b.page)
++        await b.page.goBack(); await b.page.waitForSelector('#choose:not([hidden])', { timeout: WAIT }); await b.page.setInputFiles('#got-file', S); await b.page.waitForURL('**/secret/', { timeout: WAIT }); await reads(b.page, words); assert.deepEqual(b.faults, [])
++        const c = await person(null), went = await late(c, '/secret/'); await c.page.setInputFiles('#got-file', S); await c.page.waitForURL('**/secret/', { timeout: WAIT }); await reads(c.page, words); assert.ok(went()); assert.deepEqual(c.faults, [])
++    })
+     test('with words and for one person, both ways, after a chat', { timeout: 250000 }, async () => {
+         const b = await visitor(), owner = b.page; await go(owner, '/keys/'); await owner.click('#make-key', { timeout: WAIT }); await owner.waitForSelector('#save-backup', { timeout: WAIT }); await saved(owner, () => owner.click('#save-backup')); await owner.waitForSelector('#receive-key', { state: 'attached', timeout: WAIT }); const theirs = await owner.textContent('#receive-key')
+         const a = await visitor({ token: true }), { page } = a; await sent(a, photo, { by: 'send' }); await page.evaluate(() => { document.querySelector('#who-more').open = true })
+diff --git a/website/assets/secret/pass-on.mjs b/website/assets/secret/pass-on.mjs
+index 827e0cf7..ac875ee9 100644
+--- a/website/assets/secret/pass-on.mjs
++++ b/website/assets/secret/pass-on.mjs
+@@ -3,11 +3,12 @@
+  * file, own: the key of a file, for /open/ (#418). card, answer: a key card, for the home page (#410). */
+ const NOTE = 'send.sgit.ai.pass-on'
+ export const FROM = ['picture', 'text', 'link'], AGAIN = 'again'
++let left = 0          // when this page left a note itself, and nothing else of it: that note is for the next page. On a slow connection a part of this page starts only after that, and took it away (#534)
+ 
+ /** Leaves the note. noun: what it came from. picture: the picture that was given, small and as a data: address, so that the next page can show it. Without room for it the note goes alone. false: this browser keeps no notes, so nothing was left.
+  *  mark: a secret joined from the two halves of a pair (#522); /secret/ checks it after opening, and only /secret/ opens it (security round 174). */
+ export function leaveNote(sealed, noun, picture, mark) {
+-    const leave = what => { const note = JSON.stringify({ ...what, at: Date.now() }); try { sessionStorage.setItem(NOTE, note); return sessionStorage.getItem(NOTE) === note } catch { return false } }
++    const leave = what => { const at = Date.now(), note = JSON.stringify({ ...what, at }); try { sessionStorage.setItem(NOTE, note); left = at; return sessionStorage.getItem(NOTE) === note } catch { return false } }
+     const m = mark ? { mark } : {}
+     return !!picture && leave({ sealed, noun, picture, ...m }) || leave({ sealed, noun, ...m })
+ }
+@@ -20,7 +21,7 @@ export function sweep(now = Date.now()) {
+ /** Reads the note and removes it: { sealed, noun, picture }, or null. from: what this page takes. What is in it is checked by the page, as with everything that it is given. */
+ export function takeNote(from = FROM) {
+     let note = null
+-    try { note = sessionStorage.getItem(NOTE); sessionStorage.removeItem(NOTE) } catch { return null }          // it could not be removed, so it does not count
++    try { note = sessionStorage.getItem(NOTE); if (left && note?.endsWith(`"at":${left}}`)) return null; sessionStorage.removeItem(NOTE) } catch { return null }          // it could not be removed, so it does not count
+     try { const { sealed, noun, at, picture, mark } = JSON.parse(note), age = Date.now() - at; return typeof sealed === 'string' && from.includes(noun) && age >= 0 && age <= 60000 ? { sealed, noun, picture: typeof picture === 'string' && picture.length < 3e6 ? picture : undefined, mark: typeof mark === 'string' && /^[a-hj-km-np-z2-9]{4}$/.test(mark) ? mark : undefined } : null } catch { return null }      // read once, and only for a minute (issue 385)
+ }
+ sweep()          // wherever a page can leave or take a note, a stale one goes at once
+-- 
+2.43.0
+
