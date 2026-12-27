@@ -237,7 +237,9 @@
       "start_prompt": "Site__Agent__Studio site/factory/dinis-cruz/cl-2/video-editor/start-prompt.md",
       "started_at": "2026-12-16T14:53:44Z",
       "basis": "gen 1 at ~530k tokens (restart.md Studio a55dde8); the video agent asked for the next generation",
-      "archive": "on delivery, once its key is no longer needed, by me"
+      "archive": "on delivery, once its key is no longer needed, by me",
+      "archived_at": "2026-12-27T00:45Z",
+      "cost_usd": 72.85
     },
     {
       "agent": "cl-2.services.video-editor-5@dinis",
