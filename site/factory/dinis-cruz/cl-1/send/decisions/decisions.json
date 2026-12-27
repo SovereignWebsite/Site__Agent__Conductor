@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-27T01:32Z",
+ "checked_at": "2026-12-27T02:25Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "v0.2.25 goes live: the first part of letters",
+   "context": [
+    "\"Swap keys with somebody\" asks what people should call you, a key that is given is a contact at once, and an early press is not lost.",
+    "The tests at GitHub are green, and security passed it (round 186)."
+   ],
+   "why": "It helps everybody who swaps keys today, and the letters come on top of it.",
+   "unlocks": "Issues 573 and 574.",
+   "say": "Yes, put v0.2.25 live.",
+   "issues": [
+    574,
+    573
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

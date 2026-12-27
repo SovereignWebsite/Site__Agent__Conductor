@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 02:25Z
+- **v0.2.25 is ready:** send-225-ready 0bc0fc67, run 52043249896, security round 186 PASS. release225.sh waits for Dinis's yes. It is A1 of 574 with 573. cl-1.send.dev goes on with A2 on top of it (and e6b78f59), as v0.2.26.
+- Open with him: no second test of the same files (534).
+
 ## 2026-12-27 01:32Z
 - **v0.2.24 is live** (dev f48211d9, run 52037078775, about 01:29Z), after Dinis: "Those sentences in pt look good" and "Yes put 2.24 live" (01:18Z). Looked at live: 12 pages, a card made and opened, 35 of 35 cards of letters, a card and a pair in Portuguese, an example from the vault.
 - **Dinis, about 01:19Z: the whole site in Portuguese, nothing hard-coded, small JSON files:** 581, for cl-2.send.conductor.
