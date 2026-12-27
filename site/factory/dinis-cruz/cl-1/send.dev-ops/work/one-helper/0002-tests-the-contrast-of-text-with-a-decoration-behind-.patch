@@ -1,0 +1,77 @@
+From 49192a8f92ebd0022d8f82177cbbce5eeaac9693 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 05:06:38 +0000
+Subject: [PATCH 2/4] tests: the contrast of text with a decoration behind it
+ is judged too (Issues__Send 535)
+
+axe cannot tell it, and our check said nothing: a light grey title on white passed. On /secret/share/ that was 30 of 113 texts. The check looks a second time, with the decorations off, and test_pages shows that it finds such a text.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/browser.mjs    | 16 +++++++++++++---
+ tests/test_pages.mjs | 11 ++++++++++-
+ 2 files changed, 23 insertions(+), 4 deletions(-)
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index 66f31eb3..edc48f0a 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -1,4 +1,4 @@
+-/* browser.mjs: what test_contacts.mjs and test_agents.mjs share. www/ on a local port, the pinned release of the API from
++/* browser.mjs: what the tests that open a browser share. www/ on a local port, the pinned release of the API from
+  * SEND_API=<checkout> (or ../SGit-AI__Website__Send__API), the SG/Send API in memory, and Chromium. Every name, secret and key is
+  * made up. AXE=/path/to/axe-core adds the accessibility check. SHOTS=/some/folder keeps pictures. */
+ import assert from 'node:assert/strict'
+@@ -107,9 +107,19 @@ export async function openAndSave(page, press = () => page.click('#get', { timeo
+ export async function look(page, name) {
+     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), name + ' scrolls sideways')
+     if (process.env.SHOTS) await page.screenshot({ path: path.join(process.env.SHOTS, name + '.png'), fullPage: true })
++    await noFault(page, name)
++}
++/** The accessibility check finds nothing. rules: only these groups of rules, as ['wcag2a', 'wcag2aa']; without it all of them.
++ *  For text with a decoration behind it (::before, ::after) axe cannot tell the contrast, and says nothing: on /secret/share/ that was a quarter of the text. So where that happens it looks
++ *  a second time, with the decorations off. */
++export async function noFault(page, name, rules) {
+     if (!axe) return
+-    const run = `axe.run({ resultTypes: ['violations'] })`, r = await page.evaluate('typeof axe').then(is => page.evaluate(is === 'undefined' ? `${axe}; ${run}` : run))          // the same rules. Only what is wrong is written out (#535)
+-    assert.deepEqual(r.violations.map(x => `${name}: ${x.id} ${x.nodes.map(n => n.target + ' ' + n.any.map(a => a.message)).join(' | ')}`), [])
++    const ask = options => page.evaluate(`axe.run(${JSON.stringify({ resultTypes: ['violations', 'incomplete'], ...options })})`), found = r => r.violations.map(x => `${name}: ${x.id} ${x.nodes.map(n => n.target + ' ' + n.any.map(a => a.message)).join(' | ')}`)
++    if (await page.evaluate('typeof axe') === 'undefined') await page.evaluate(axe)          // loaded once for each page (#535)
++    const r = await ask(rules && { runOnly: rules }); assert.deepEqual(found(r), [])
++    if (!r.incomplete.some(x => x.id === 'color-contrast' && x.nodes.some(n => n.any[0]?.data?.messageKey === 'pseudoContent'))) return
++    await page.evaluate(() => { const s = window.__plain = new CSSStyleSheet(); s.replaceSync('*::before, *::after { content: none !important }'); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s] })
++    try { assert.deepEqual(found(await ask({ runOnly: { type: 'rule', values: ['color-contrast'] } })), [], 'with the decorations off') } finally { await page.evaluate(() => { document.adoptedStyleSheets = document.adoptedStyleSheets.filter(s => s !== window.__plain); delete window.__plain }) }
+ }
+ /** Goes to a page as a new visit, also when only the part after # differs. */
+ export const go = async (page, to) => { await page.goto('about:blank'); await page.goto(to.startsWith('http') ? to : origin + to) }
+diff --git a/tests/test_pages.mjs b/tests/test_pages.mjs
+index 2f6b5d05..c4f281bc 100644
+--- a/tests/test_pages.mjs
++++ b/tests/test_pages.mjs
+@@ -4,7 +4,7 @@ import { describe, test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { readFile } from 'node:fs/promises'
+ import path from 'node:path'
+-import { WWW, start, end, visitor, go } from './browser.mjs'
++import { WWW, start, end, visitor, go, noFault } from './browser.mjs'
+ before(start); after(end)
+ const urls = [...(await readFile(path.join(WWW, 'sitemap.xml'), 'utf8')).matchAll(/<loc>https:\/\/[^/]+([^<]*)/g)].map(m => m[1])
+ 
+@@ -36,3 +36,12 @@ describe('/404.html: the swift (#549)', () => {          // ?here: at the bare a
+         const b = await visitor({ viewport: { width, height: 800 } }); await go(b.page, LOST); await b.page.waitForSelector('#swift button'); await lively(b.page); await flies(b.page, 'Enter'); await b.page.focus('#swift button'); await b.page.emulateMedia({ reducedMotion: 'reduce' }); await calm(b.page); assert.deepEqual(b.faults, []); await b.context.close()
+     })
+ })
++describe('our accessibility check', { skip: process.env.AXE ? false : 'AXE says where axe-core is' }, () => {
++    test('it judges the contrast of text with a decoration behind it, which axe leaves open: light grey on white is found, dark text is not, and the page is as it was (#535)', async () => {
++        const v = await visitor(), { page } = v; await go(page, '/404.html')
++        await page.evaluate(() => { document.body.innerHTML = '<main><h1>A title</h1><div id="card"><p id="words">Made-up words on a card.</p></div></main>'; const s = document.createElement('style'); s.textContent = '#card { position: relative; background: #fff; padding: 20px } #card::before { content: ""; position: absolute; inset: 0; background: #fff; z-index: -1 } #words { color: #ddd }'; document.head.append(s) })
++        await assert.rejects(noFault(page, 'light grey'), e => e.actual?.some(x => /color-contrast #words/.test(x)))
++        assert.match(await page.evaluate(() => getComputedStyle(document.querySelector('#card'), '::before').content), /^""$/, 'the decoration is back')
++        await page.evaluate(() => { document.querySelector('#words').style.color = '#222' }); await noFault(page, 'dark'); await v.context.close()
++    })
++})
+-- 
+2.43.0
+

@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T05:07Z
+- **One helper for the tests that open a browser** (work/one-helper/): test_keys_picture and test_swap are moved, with the same tests before and after. The whole set runs here with it.
+- **Found on the way:** the accessibility check said nothing about the contrast of text with a decoration behind it, 30 of 113 texts on /secret/share/. It looks a second time now. Seven pages, light and dark, have no such fault.
+- **send-534-no-packages:** two runs green (7.8 and 7.7 minutes, slowest machine 368 and 364 seconds); the third and the look are to come.
+
 ## 2026-12-27T04:53Z
 - **The order of the tests by the change: closed, not taken** (work/order/, and on #534). On the 63 red runs before the design it helped; on the 13 after it, not at all. I had told the conductor 41 seconds and not 153, and have corrected it.
 - **The movie repair has its full run now:** 108 of 110 parts passed here with it, and "secret, back" on two pages is this machine's browser.
