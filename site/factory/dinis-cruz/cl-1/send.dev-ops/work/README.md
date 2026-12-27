@@ -20,4 +20,8 @@ The test of the gallery was red now and then after Escape. Here it is the test: 
 
 On /learn/letters/ "Try this picture again" could go away just before the press: 120 ms after a scroll the page asked again by itself for a picture it had just asked for, and sometimes it came. Seen here once in 97 tries. Now it asks only for somebody who moved to another picture. The test brings the late scroll every time: 3 of 19 tests fail with the old page, none with this one.
 
+`0006-test_device...patch`, on send-233-join 93d51778. Tests only; the tree is then 2825c09183fcd0b4c9bb959bd93fc4e3e1305cb3.
+
+"Something is left", once at GitHub: it was the test. Its helper gave the tab that was just emptied a server and a key again, and took them back a moment later; the page looked in that moment, and was right. With the moment made long the old test fails every time and names these two. Now they are put there once. The patch also brings back the accessibility check of that page, which stood behind a comment since 3bdc620d.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
