@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T20:22Z
+- **In send-234-join (v0.2.34), and green at GitHub:** the newer browser, the letters page, and the scan of the history beside the tests. The gate takes 45 to 56 seconds, and took 170 to 220. A run took 7 min 1 s with no wait for machines.
+- **50 MB:** with the older browser 6.5 to 13.4 copies in 15 runs; with the newer one 3.2 to 5.6 in 7. The limit of 10 stays for v0.2.34; a stricter one after the runs of 28 December.
+- **Next:** the whole set on the closing head; fairer shares for v0.2.35 (machine 4 is the last).
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-27T20:02Z
 - **The newer browser: three of three green at GitHub** on v0.2.34, and not slower. It can join.
 - **The gate had grown** to three minutes or more: the scan of the history. work/quick-gate/0003 moves it beside the tests, not away.
