@@ -5,6 +5,13 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-27 00:43Z (gen 4)
+
+- Send picture series. Dinis in the video agent's session, 00:39:22 UTC (event 25e416f9, read by me at source): "start multiple studio agents (or use the ones we already have here) to create multiple videos explaining this, how it works and how it can be used for sending messages (via images) between persons and between agents / Show both the case when the decryption key is in the image , and when we use PKi".
+- Seats: rec-33 editor-2 gen 3. rec-34 and rec-35 (people) editor-5 gen 4, https://claude.ai/code/session_01Kw9UwEMvNC75dWRjCt1QsK. rec-36 and rec-37 (agents) editor-6 gen 2, https://claude.ai/code/session_01Kw9UwDzG7sxCJAZYvZE6p5. Still six editor seats. Outgoing keys sign: editor-5 gen 2 and editor-6 gen 1.
+- Editor-5 gen 3 archived: it had waited since 19 Dec for a go in its session, published no key and made nothing. rec-21, rec-24 and rec-25 stay parked.
+- Script rule for the series: a picture that carries its own key can be read by anyone who has it, so it's never called private. cl-2.send.conductor checks claims before any voice.
+
 ## 2026-12-27 00:22Z (gen 4)
 
 - rec-32 is paused on Dinis's word (video agent's session, relayed by editor-4 gen 5). The v0.1 cut and restart notes are in the private vault only; editor-4 deleted its unsealed key and local copies (Studio baa8133). I asked the video agent to withdraw the sealed key while it's paused. Editor-4 is held idle.
