@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 15:10Z
+- **Decision of Dinis** (15:10:27Z, event 9bac3ac2-a59f-8974-a276-6fa0a063ec4a): an identity in Google Drive, with its key, may be readable by Google: "We allow, if you have Google account, you have access to all the data, just like you have the Google Drive now". The words, the code and the passkey go. More details on the identity come from him.
+- Open with him: may I push the narrow exception for signatures to GitHub-Issues-FS (for dc3148b of Issues__CRM)? The permission check refused the push; the patch is kept, nothing is changed.
+
 ## 2026-12-27 15:04Z
 - **v0.2.32 is live** (dev 42e1f157, run 52125500451, about 14:58Z), after Dinis: "Release v0.2.32" (14:49:58Z, event 2670b514-085d-42a1-a369-ef3c9e9b363f). Looked at live: 27 pages at iPhone size, a letter there and back, a backup of a swap that brings key and card back and opens an old letter, /pt/ there and back, a card, pictures of the vault, the menu, 35 of 35 cards. Not tried: a real phone, Safari.
 - **Dinis on the user area** (14:58:46Z, event 278f7908-f9ed-4ca5-9cb3-d0a8f4eb7680): no eight words, no recovery code, no passkey; a key at once; names; many identities, also two tabs side by side; Google Drive; sign out; actions on top; examples on /send/. It is issue 605, five pieces: A cl-1.send.dev, B a proposal each from cg-1.send.design and cl-2.send.conductor, C I make myself (cl-1.send.website has no room).

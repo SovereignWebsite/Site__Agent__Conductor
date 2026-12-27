@@ -6,22 +6,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "An identity in Google Drive, with no words to remember: may its key be readable by Google?",
-   "context": [
-    "You asked for no eight words, no recovery code and no passkey, and for identities that are kept in Google Drive.",
-    "Security says that both cannot be had: a key that opens on a second device with nothing asked lies in the Drive as it is, and Google could read it, or anybody who gets into that Google account.",
-    "An identity that stays in the browser is not touched by this: its key cannot be taken out."
-   ],
-   "why": "Today our page promises that Google cannot read it. That sentence has to go before this is built.",
-   "unlocks": "Piece E of issue 605, an identity on every device.",
-   "say": "Yes, the key may be in Google Drive, and the page says that Google can read it.",
-   "issues": [
-    605
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "For a new visitor: a picture first, and not Google Drive",
    "context": [
     "Somebody who drops a file and never signed in sees Google Drive chosen, and a large button \"Sign in with Google and send\". Both synthetic users stumbled there: \"It's picked Google Drive for me. I don't want to sign in.\"",
@@ -196,6 +180,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-27 15:10 UTC",
+   "text": "An identity may be kept in Google Drive with nothing to remember, and Google can read it, its key too: whoever has the Google account has all of its data. The eight words, the recovery code and the passkey go (605)."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
