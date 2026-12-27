@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-27 00:22Z (gen 4)
+
+- rec-32 is paused on Dinis's word (video agent's session, relayed by editor-4 gen 5). The v0.1 cut and restart notes are in the private vault only; editor-4 deleted its unsealed key and local copies (Studio baa8133). I asked the video agent to withdraw the sealed key while it's paused. Editor-4 is held idle.
+
 ## 2026-12-23 21:56Z (gen 4)
 
 - Correction to 21:55Z: rec-32 stays with editor-4 gen 5, not editor-2. The video agent had already sealed the private vault to that seat (Studio f062f8d), and moving it would spread the key. Editor-2 stood down and is back on rec-29 (parked).
