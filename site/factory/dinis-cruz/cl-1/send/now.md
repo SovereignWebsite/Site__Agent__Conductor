@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 22:21Z
+- **v0.2.33 (d45b5b42) and v0.2.34 (ac8878e9) are both ready and wait for the yes of Dinis** (asked for both since 21:38Z). v0.2.34: GitHub 52168778791 green, security round 248, 125 of 126 parts here; the red one, test_speed, is a fault of the test (work/0015).
+- **v0.2.35 is joined at send-235-join 944287d1**: an identity in Google Drive on a page of its own, /login/drive/, switched off (GOOGLE.identities) until the trial of Dinis on two devices (/admin/drive-trial/, steps in 605); Refresh on Keys (614); security in Portuguese (615); quick-gate/0004; 0015. Security is asked. /login/ keeps the policy [] (round 252).
+
 ## 2026-12-27 20:44Z
 - **Wake of 20:42Z:** pull requests 614 (cg-1.send.design, 509) and 615 (cl-2.send.conductor, 581) read and taken in, both for v0.2.35. No new issue. Newsroom still v0.14.405.
 - **v0.2.33 waits only for the yes of Dinis** (asked since 18:46Z): send-233-join d45b5b42, GitHub 52153393145 green, 124 of 124 parts green in Chromium 153, security round 236. release233.sh is ready. Its deploy still tests with Chromium 141: the 50 MB check can go red on a good page (2 of 15 runs); then run it again.
