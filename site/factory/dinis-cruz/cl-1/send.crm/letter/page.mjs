@@ -29,7 +29,7 @@ async function picture(what, file, alt) {
   row.append(act('Save the picture', async () => { const a = h('a', { href: URL.createObjectURL(blob), download: file }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60e3); return `Saved as ${file}.`; }));
   return h('div', { class: 'made' }, canvas, h('div', {}, row, says));
 }
-const keyPicture = async (k) => { const r = await kc.readCard(un(k.card)); return picture({ bytes: kc.toStrip(kc.CARD, un(k.card)), drawing: KEY_DRAWING, words: { title: r.name, who: 'Here is my key. Write me a letter.', how: 'Open this picture at send.sgit.ai', note: `To compare: ${r.compare}`, mono: true, until: k.until ? 'A key for one exchange. It opens nothing.' : 'It opens nothing. Answer it with your key.' } }, 'my-key.png', `The picture of the public key of ${r.name}`); };
+const keyPicture = async (k) => { const r = await kc.readCard(un(k.card)); return picture({ bytes: kc.toStrip(kc.CARD, un(k.card)), drawing: KEY_DRAWING, words: { title: r.name, who: 'Here is my key. Write me a letter.', how: 'A trial: give it to the letter page', note: `To compare: ${r.compare}`, mono: true, until: k.until ? 'A key for one exchange. It opens nothing.' : 'It opens nothing. Answer it with your key.' } }, 'my-key.png', `The picture of the public key of ${r.name}`); };
 
 /* ---- people. A card that is new never takes the place of another one. */
 async function meet(card, bytes, more = {}) {
@@ -62,7 +62,7 @@ async function writeBox(person, mineId = null) {
   text.addEventListener('input', count);
   return h('div', { class: 'write' }, h('label', { for: 'text' }, `Your message to ${person.name}`), text, left, list.length ? [h('label', { for: 'from' }, 'Signed with'), from] : '', fresh, h('p', { class: 'check' }, shown, h('label', { for: 'shown' }, ' Print both names on the picture. Everybody in the chat can see them')), h('ul', { class: 'signs' }, h('li', {}, `Your message, for ${person.name} only`), h('li', {}, 'Your public key goes with it'), h('li', {}, 'Signed by you')), go, says, out);
 }
-function lifetime(id) { const a = h('input', { type: 'radio', name: `life-${id}`, id: `${id}-once`, checked: true }), b = h('input', { type: 'radio', name: `life-${id}`, id: `${id}-keep` }); return { value: () => a.checked, box: h('fieldset', {}, h('legend', {}, 'How long do you want this key?'), h('p', { class: 'check' }, a, h('label', { for: `${id}-once` }, ' For one exchange. It goes away by itself after a day')), h('p', { class: 'check' }, b, h('label', { for: `${id}-keep` }, ' Keep it in this browser'))) }; }
+function lifetime(id) { const a = h('input', { type: 'radio', name: `life-${id}`, id: `${id}-once`, checked: true }), b = h('input', { type: 'radio', name: `life-${id}`, id: `${id}-keep` }); return { value: () => a.checked, box: h('fieldset', {}, h('legend', {}, 'How long do you want this key?'), h('p', { class: 'check' }, a, h('label', { for: `${id}-once` }, ' For one exchange. It goes away by itself after a day')), h('p', { class: 'check' }, b, h('label', { for: `${id}-keep` }, ' Keep it in this browser')), h('p', { class: 'k' }, 'You can close this page and come back: the key stays in this browser. It is lost when you use a private window and close it, clear the browser, or open the letter in another browser. Then nobody can open what was written for it.')) }; }
 
 /* ---- a picture that somebody gave */
 let turn = 0;

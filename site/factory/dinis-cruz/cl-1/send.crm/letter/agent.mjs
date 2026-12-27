@@ -18,7 +18,7 @@ const utf = new TextEncoder(), b64 = (b) => Buffer.from(b).toString('base64url')
 const RSA = { name: 'RSA-OAEP', hash: 'SHA-256' }, EC = { name: 'ECDSA', namedCurve: 'P-256' };
 
 export const draw = (what) => { const c = paper(); engine.drawCard(c, what); return writePng(c.getContext('2d').getImageData()); };
-export const keyPicture = async (card) => { const r = await kc.readCard(card); return draw({ bytes: kc.toStrip(kc.CARD, card), drawing: KEY_DRAWING, words: { title: r.name, who: 'Here is my key. Write me a letter.', how: 'Open this picture at send.sgit.ai', note: `To compare: ${r.compare}`, mono: true, until: 'It opens nothing. Answer it with your key.' } }); };
+export const keyPicture = async (card) => { const r = await kc.readCard(card); return draw({ bytes: kc.toStrip(kc.CARD, card), drawing: KEY_DRAWING, words: { title: r.name, who: 'Here is my key. Write me a letter.', how: 'A trial: give it to the letter page', note: `To compare: ${r.compare}`, mono: true, until: 'It opens nothing. Answer it with your key.' } }); };
 export const letterPicture = (bytes, names) => draw({ bytes: L.toStrip(bytes), drawing: ENVELOPE, words: letterWords(names) });
 /** What a picture holds: { kind: 'card' | 'answer' | 'letter' | 'other', bytes }. */
 export function look(file) { const all = readPng(file); for (const size of [2000, 3000]) { const got = engine.readCards(smaller(all, size), { milliseconds: 20000 }); if (got.found.length) { const b = got.found[0], l = L.fromStrip(b); return l ? { kind: 'letter', bytes: l } : kc.fromStrip(b) ?? { kind: 'other', bytes: b }; } } return stop('No key, letter or secret was found in this picture.'); }

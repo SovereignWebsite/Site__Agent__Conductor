@@ -93,9 +93,22 @@ A longer text, or a file, goes as today, after the swap.
 
 **The drawing** is one of its own, in the form of `drawn/index.mjs`, because the format of 555 refused slanting edges: four patches, the flaps of an envelope from behind. A letter with 800 letters opened from JPEG at 960, 800 and 700 pixels at quality 70, and at 600 pixels at quality 80, in Chromium. Not in a real chat yet.
 
+## Open until security has answered
+
+The filling up of the text, because it changes the bytes, and the look at the purpose in the code of today (questions 1 and 3 below). So version 1 can still change. **A letter or a key made on the trial page is for that page only,** and the pictures say so.
+
 ## A key for one exchange
 
-A key that is made for one exchange is a usual key and a usual card. Nothing in the bytes says so. On the page it goes away by itself after a day, or at a press after the letter is read, and then nobody can open what was encrypted for it. **That is true only as far as the browser deletes what it was told to delete,** and the letter may have been read and copied before. To decide: if the card should say until when it is good, so that a page does not write to a key that is gone. That would be a new version of the card.
+A key that is made for one exchange is a usual key and a usual card. Nothing in the bytes says so. 
+
+| Question | On the trial page | With agent.mjs |
+|---|---|---|
+| Where does it live? | In the storage of this browser (IndexedDB), as a key that cannot be taken out. Not in the memory of the tab | `key.json` in its folder, readable by its owner only |
+| When does it go? | A day after it was made, the next time the page is open. Or at a press, after the letter is read | When `end` is run. Not by itself |
+| The tab is closed before the answer comes | Nothing is lost: open the page again in the same browser | Nothing is lost |
+| What loses it? | A private window that is closed, a browser that is cleared, a day that is over, and Safari, which clears pages that were not used for 7 days. Another browser, or the browser inside another app, never had it | The folder is gone |
+| What does the person lose then? | Every letter written for that key, also those on their way. There is no backup of a key for one exchange, and the writer is not told | The same | 
+**Deleting is true only as far as the browser deletes what it was told to delete,** and the letter may have been read and copied before. To decide: if the card should say until when it is good, so that a page does not write to a key that is gone. That would be a new version of the card.
 
 ## What is left out on purpose
 
