@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 04:54Z
+- **Wake of 04:42Z.** Taken in: 586 (cg-1.send.design, a Portuguese card there and back, tried again: 6 of 6), 587 and 588 (cl-2.send.conductor, the rest of the Portuguese, pages under /pt/). Issue 585 (cg-1.send.design) has its folder.
+- **v0.2.27 = send-227-join 88990901** (run 52059344422): letters to write, open and answer (574), 587, 588, the movie that was black now and then, and the test "with no network" that had the network. Asked of security. A3 and A5 of 574 are v0.2.28.
+- **v0.2.26 waits for Dinis's yes** (release226.sh). New question for him: is a browser in Portuguese led to /pt/ by itself?
+- 534: the ready image of Playwright was tried and dropped; without --with-deps is on trial (send-534-no-packages, three runs, then the look).
+- Newsroom v0.14.402, nothing new.
+
 ## 2026-12-27 03:00Z
 - **v0.2.26 is ready** (7f47309e, run 52046317214 green, security round 188 PASS) and has all of v0.2.25. release226.sh goes from f48211d9 straight there: one release. Waits for Dinis's yes.
 - The first letter between accounts A and B opened (578).

@@ -26,6 +26,22 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A browser in Portuguese goes to the Portuguese page by itself?",
+   "context": [
+    "/pt/examples/ is the first page with an address of its own in Portuguese (v0.2.27, not live yet). More follow.",
+    "As it is made: a browser in Portuguese is led there, a link in the foot goes back to English, and that choice is kept. /open/ does the same today.",
+    "The other way: the page stays in English and asks \"Ver em português?\""
+   ],
+   "why": "I recommend the first: nobody has to look for the language, and one press changes it for good.",
+   "unlocks": "The rest of issue 581.",
+   "say": "Yes, lead them there by themselves.",
+   "issues": [
+    581
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "For a new visitor: a picture first, and not Google Drive",
    "context": [
     "Somebody who drops a file and never signed in sees Google Drive chosen, and a large button \"Sign in with Google and send\". Both synthetic users stumbled there: \"It's picked Google Drive for me. I don't want to sign in.\"",
