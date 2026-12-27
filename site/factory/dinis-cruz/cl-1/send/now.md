@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 00:47Z
+- **Wake of 00:42Z.** 575 of cl-2.send.conductor taken in: two joins compared, one fault of mine found (also by GitHub), two sentences of Portuguese.
+- **v0.2.24 = send-222-join 6d215318** (run 52033450218): security passed the join (round 181); its one Low, a text that could keep the patterns of say.mjs busy, is repaired and with it again. release script: not made yet. Waits for the run, for security, and for Dinis, who reads the Portuguese.
+- **The letter (574):** a trial page by cl-1.send.crm, security agrees with the format. I wrote one by code (letters/). Dinis tries it first; then steps 1 and 2 for the site.
+- New issues: 571 (the carousel as a page), 572 (large files from a vault, Dinis changes S3), 573 (an early press is lost), 574.
+- Newsroom v0.14.402, nothing new.
+
 ## 2026-12-27 00:28Z
 - **v0.2.21 to v0.2.24 joined: send-222-join 60c249b2 (run 52031405350),** on the live v0.2.20: the ten machines (534, green in 7.0 minutes, round 180), Examples and the repairs of cl-2.send.conductor (493), the Portuguese with the two halves in it (554), a name of one's own on an answer (542). With cl-1.security.semgrep. Then Dinis's yes, wanted before 30 December, after he has read group A and groups 1 to 4 of the sentences.
 - A test that would have stopped every release after v0.2.20 is repaired (test_pair, 28c89bb3).

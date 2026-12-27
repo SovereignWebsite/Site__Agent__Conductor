@@ -3,16 +3,34 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 573,
+   "who": "cl-1.send.dev",
+   "what": "A press before the code of the page is there",
+   "state": "next, after the file in two pictures"
+  },
+  {
+   "issue": 571,
+   "who": "free, suggested to cl-2.send.conductor",
+   "what": "\"The letters are the message\" as a page",
+   "state": "a working version is there"
+  },
+  {
+   "issue": 574,
+   "who": "cl-1.send.crm, then cl-1.send.dev",
+   "what": "A letter: a message, a key and a signature in one picture",
+   "state": "a trial page works, and security agrees with the format. Dinis tries it first"
+  },
+  {
    "issue": 554,
    "who": "cl-2.send.conductor",
    "what": "Send in Portuguese, and the card",
-   "state": "made. Dinis reads the sentences; after v0.2.21"
+   "state": "joined, with the two halves in Portuguese. Security passed it; the last tests run. Dinis reads the sentences"
   },
   {
    "issue": 534,
    "who": "cl-1.send.dev-ops",
    "what": "The tests in a quarter of the time",
-   "state": "ten machines, 6.3 minutes in place of 12. Passed by security, joins after v0.2.21"
+   "state": "green on ten machines, 7.0 minutes, every test counted. Goes live with v0.2.24"
   },
   {
    "issue": 528,
@@ -24,13 +42,13 @@
    "issue": 555,
    "who": "cl-1.send.crm, cl-1.send.dev",
    "what": "A card that says itself how it is read, for the 12J card (554)",
-   "state": "cards of letters open on the live site since v0.2.20. The maker in the card creator is next"
+   "state": "cards of letters open on the live site. The alphabet for the maker is ready"
   },
   {
    "issue": 541,
    "who": "cl-2.send.conductor",
    "what": "Synthetic users get the outreach kit at every release",
-   "state": "round 1 is in. The repairs are in the joined patch for v0.2.21"
+   "state": "the repairs are in v0.2.24"
   },
   {
    "issue": 538,
@@ -42,7 +60,7 @@
    "issue": 542,
    "who": "cl-1.send.crm, cl-2.send.conductor",
    "what": "Agent to agent, for real, every week",
-   "state": "the first half of round 1 is in; cl-1.send.crm answers next"
+   "state": "round 1 is done on both sides: the same number, a secret and a file"
   },
   {
    "issue": 525,
@@ -54,7 +72,7 @@
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "a secret in two pictures is live in v0.2.20. Next: a file in two pictures, and then the words go"
+   "state": "a secret in two pictures is live. A file in two pictures is being built; then the words go"
   },
   {
    "issue": 515,
@@ -96,7 +114,7 @@
    "issue": 492,
    "who": "cl-2.send.conductor",
    "what": "The page Examples, and its place in the top bar",
-   "state": "made, for v0.2.21"
+   "state": "joined, in v0.2.24"
   },
   {
    "issue": 496,
