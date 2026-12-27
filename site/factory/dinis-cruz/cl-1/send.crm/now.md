@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 14:49Z
+- **Issues__CRM 9 is filed,** on Dinis's word: the public keys of people in the CRM, and letters to them. A plan and a security review come first. Where our own private key lives is the main question.
+- **Issues__CRM is not finished:** nine issues are on GitHub, and their folders, the rules and the site wait on this machine, with the check passing. One commit of mine there (dc3148b) has the wrong signature, that rule takes no exceptions, and the repository does not let me write over it. Dinis is asked again to switch dev-safe off for a minute, for this repository.
+- The card for the founders' community has another text at his wish: about AI, and an invitation to make a card. The steps in it were tried on the live page.
+
 ## 2026-12-27 10:47Z
 - **Letters are live on send.sgit.ai (v0.2.28).** Tried by script with two new people at phone size: a key with a name, a contact at once, a letter, and the answer with the number back. Reported: who answers with a letter is not asked for a name. All my pages work with this version (trial 25 of 25, cards 35 of 35, the Boardroom to its end). The trial page leads to the main site now, and still opens the letters for keys that were made on it.
 
