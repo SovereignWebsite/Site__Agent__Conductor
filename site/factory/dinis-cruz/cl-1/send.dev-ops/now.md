@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T06:14Z
+- **0005 to 0011 are in send-228-join** (a41ada99), green at GitHub: run 52065201730, 12.0 minutes.
+- **test_secret is moved too** (0012): the same tests in all 17 parts, and three planted faults found by both. "secret, back" cannot be judged on this machine; GitHub has to.
+- **Waiting:** step 4 (Dinis), the licence.
+
 ## 2026-12-27T05:49Z
 - **One helper for the tests that open a browser** (work/one-helper/, 0005 to 0011): lock, google, file_picture_page and home are moved, with the same tests before and after; app, storyboards, policy, obs, file_picture and keyring share how Chromium is started. 263 lines less so far.
 - **Found on the way:** one test of security asked the frozen code of v0.2.13 and not that of the build. It asks the right one now, and passes. And a test of the menu was red for no fault on a busy machine; repaired.

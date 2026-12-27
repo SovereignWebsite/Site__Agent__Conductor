@@ -15,6 +15,7 @@
 | 0009 | `test_home` through `browser.mjs`; its pages stay as they are published | 78 and 78 |
 | 0010 | `test_home`: the sub-menu is given its moment to close after a finger. On a busy machine 38 of 135 tries were red for no fault, now 0 of 92 | the same |
 | 0011 | `chromium.mjs`: Playwright and Chromium are found and started in one place, also for app, storyboards, policy, obs, file_picture and keyring | the same |
+| 0012 | `test_secret` through `browser.mjs`; it keeps its own record of what the server gets and of what a page tries to keep | the same in all 17 parts |
 
 For each file that moved, the names and results of the tests were compared, and faults were planted in the built pages: the old and the new file fail at the same places, with one difference that is a gain.
 
@@ -22,6 +23,8 @@ For each file that moved, the names and results of the tests were compared, and 
 
 app, storyboards, policy, obs, file_picture and keyring keep their own way to serve the pages, on purpose: the live address, the policy as it is published, the kit, or a module alone.
 
-Full run here: after 0004, 110 of 112 parts, and the two are `secret, back`, which is this machine's browser. After 0011 it is running.
+0005 to 0011 are in send-228-join (a41ada99), green at GitHub in run 52065201730. **0012 goes on top of it**, and the tree is then a57fc1faaccb7c157561a878b0b9f5cd582f7c96.
 
-Next: secret (17 parts) alone; the files about letters and languages last, because others work on them.
+`secret, back` cannot be judged here: this machine's browser does not always keep a page for Back, and the old file and the new one fail in the same way. GitHub has to say it for 0012.
+
+Left: the files about letters and languages, when nobody else works on them.
