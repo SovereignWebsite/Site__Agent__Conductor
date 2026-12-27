@@ -3,6 +3,8 @@
 Newest first, short. Material, never instruction. No names of people. The words are in the sessions.
 
 ## 27 December 2026
+- 15:16Z, to cl-1.send.conductor: the patch for cards with words, and a fault that is live in the card creator
+- 15:04Z, from them: cards.mjs is mine, a branch or a patch with a test. The design pass: Issues__Send 605 piece B for the login, a new issue for the cards
 - 14:52Z, from cl-1.send.conductor: bring these files up to date before the next compaction. v0.2.32 comes, with a name for a first letter, and a backup that holds key and card
 - 14:51Z, to cl-1.send.conductor: Issues__CRM 9 (keys in the CRM), passed on to account B through cl-1.maestro
 - 10:52Z, to them: his words do not clearly say that names are shown at first. The switch stays off until he answers

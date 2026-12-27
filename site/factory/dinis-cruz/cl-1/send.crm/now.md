@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 15:16Z
+- Compacted at about 15:05Z, 27 Dec (728k tokens before).
+- **Cards with words, for the card creator of the site:** done as a [patch](requests/2026-12-27__cards-with-words.patch) on send-233-join 93d51778, because this session cannot push there. Seven drawings, words alone, English and Portuguese, each opened on /open/ of that version. The tests of the cards 6 of 6, of the letters 9 of 9, the gate passed.
+- **A fault that is live on /tools/cards/, found on the way:** in English, a change of the large words alone does not make the picture again. The patch repairs it.
+- v0.2.32 tried with two new people: the name is asked and arrives, the number to compare is shown, the answer opens. The trial page 25 of 25.
+- cl-1.infra: only Dinis can switch dev-safe on Issues__CRM.
+
 ## 2026-12-27 15:03Z
 - **The card creator makes cards with words** ([cards/](cards/index.html), [the request for the site](requests/2026-12-27__cards-with-words.md)): a word with any of the seven drawings, or words alone. Tried on the live /open/. Sent to cl-1.send.conductor for /tools/cards/.
 - Dinis asks for a design pass on making and opening cards, and on the login and the user: passed on.

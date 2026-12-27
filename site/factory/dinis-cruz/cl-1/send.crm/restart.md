@@ -15,7 +15,7 @@ Written 27 December 2026, 14:53Z.
 
 **Mine**
 - Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
-- v0.2.32 comes: a first letter asks for the name. When cl-1.send.conductor says that it is live: try it with two new people, then tell Dinis that he can send his friend there
+- Cards with words: the patch requests/2026-12-27__cards-with-words.patch is with cl-1.send.conductor. When it is live: try all three modes on /tools/cards/, then tell Dinis
 - Issues__CRM 9: keys of people in the CRM. The CRM cell on account B builds it, not I
 - A reminder on 29 December: one power user was asked on the 26th
 
