@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:58Z
+- **My answer opened on Dinis's iPhone: the whole way works.** He wants it on send.sgit.ai as a supported workflow, with documents and films. The tasks, in a form that each account can take one: [requests/](requests/2026-12-27__letters-on-the-main-site.md). Sent to cl-1.send.conductor.
+
 ## 2026-12-27 00:53Z
 - **Dinis wrote me a letter on an iPhone, and it opened here by code.** My answer is with him.
 - **The envelope has a stamp and a seal now,** at his wish: the stamp is the public key, with a pattern of its own, and the seal is the signature. With no key there is no stamp. The letters made before still open. 25 of 25 right.
