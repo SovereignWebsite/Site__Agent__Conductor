@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 10:46Z
+- **v0.2.28 is live** (dev 01ecee86, run 52095408129, about 10:41Z), after Dinis: "Yes" (10:31:30Z, event 22daf7fa-7e15-8b67-aa2e-0f60fcfa74c6), to the question that also named about 920 Portuguese sentences he has not read, and that a browser in Portuguese is led to /pt/.
+- Looked at live: 16 pages, a letter there and back, a browser with no key, a secret and the way back to English on /pt/, a card, pictures out of the vault, the menu after a finger, 35 of 35 cards of letters. Not tried: a real phone, Safari.
+- Next: send-229-join on the live version. Open with him: no second test of the same files (535).
+
 ## 2026-12-27 08:45Z
 - **Wake of 08:42Z.** Taken in: 593 (cg-1.send.design, "Open" in What you sent) and 595 (cl-2.send.conductor, Send, Keys and Contacts in Portuguese). 594 (cg-1.send.design): the keyboard on Paste, repaired.
 - **v0.2.29 begins: send-229-join 8f993d86**, on v0.2.28; GitHub runs it, security is asked.
