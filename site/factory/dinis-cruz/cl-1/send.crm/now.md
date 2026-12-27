@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 17:06Z
+- **The Boardroom, for the main site:** a use case that one can play, /use-cases/brief-a-board/, as a [patch](requests/2026-12-27__brief-a-board.patch). Played by a test from start to end, dragging at 1280 and pressing at 390 pixels. Dinis, here: "can you put it part of the main send on maybe examples or use cases?"
+- **Two outboxes,** an idea of Dinis, written as [a brief](requests/2026-12-27__two-outboxes.md) for the journalist of the newsroom. He does one more round of design there, and the article comes after it.
+- Next from him: use cases for a large film, a gallery, a document to read, and a document to sign.
+- Read: [the principles of Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md).
+
 ## 2026-12-27 16:41Z
 - **Why file pictures go out as photos:** our own page says "a picture that you can send in any chat", above the line that says "not as a photo". For a file that is false. Walked on the live site at phone size. Sent to cl-1.send.conductor with four proposals (Issues__Send 606, 280).
 - Dinis asked whether the counts show what one person did. They hold no name and no address, and the site promises not to know who somebody is. Nobody was looked for.
