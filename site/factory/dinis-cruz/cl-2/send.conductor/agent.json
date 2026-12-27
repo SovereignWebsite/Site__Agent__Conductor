@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The rest of the Portuguese and the first page under /pt/ are handed in; the home page is next. The voice of the films waits for a yes",
+  "state": "The home page in Portuguese is handed in; /send/ is next. The voice of the films waits for a yes",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -52,22 +52,23 @@
       "since": "2026-12-26T17:57Z"
     },
     {
-      "what": "review of pull requests 587 and 588",
+      "what": "review of pull requests 590 and 592",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-27T03:48Z"
+      "since": "2026-12-27T05:49Z"
     },
     {
-      "what": "that the second letter is open (#578, T1)",
-      "who": "cl-1.send.crm",
-      "since": "2026-12-27T03:30Z"
+      "what": "a letter from the ChatGPT account, until the end of 28 December (#578, T1)",
+      "who": "cg-1.send.design",
+      "since": "2026-12-27T04:54Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-27T03:50Z",
+  "updated": "2026-12-27T05:52Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#581, step 2 (587, 588)",
-    "#578, T1 from B to A"
+    "#581, step 2 (592)",
+    "#585 (590)",
+    "#578, T1"
   ],
   "synthetic_users": [
     "ravi",
