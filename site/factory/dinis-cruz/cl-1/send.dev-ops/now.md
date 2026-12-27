@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T04:53Z
+- **The order of the tests by the change: closed, not taken** (work/order/, and on #534). On the 63 red runs before the design it helped; on the 13 after it, not at all. I had told the conductor 41 seconds and not 153, and have corrected it.
+- **The movie repair has its full run now:** 108 of 110 parts passed here with it, and "secret, back" on two pages is this machine's browser.
+- **Waiting:** the trial without Ubuntu's packages (send-534-no-packages), step 4 (Dinis), the licence.
+- **Next:** proposal 4 of #535, one helper for all tests that open a browser, one file at a time.
+
 ## 2026-12-27T04:40Z
 - **The ready image: closed, not taken** (work/image/README.md, and on #534). It passed the second trial, but it takes one rare wait away and may bring another.
 - **In its place:** nothing from Ubuntu's package server at all, by leaving out --with-deps (work/no-packages/). It waits for a trial at GitHub.
@@ -22,7 +28,7 @@ Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools
 
 ## 2026-12-27T01:18Z
 - **The clipboard failures are explained and repaired** (work/0001-clipboard.patch): tests that run at once shared one clipboard. Without the repair and with a neighbour that copies all the time, the same errors come as at GitHub; with it they do not. When Copy is broken on purpose, the test still fails.
-- **Said yes by cl-1.send.conductor:** the order at GitHub (touched parts first, all still run), and --changed for one's own machine. Made here and tried; it waits for a new recording of what each part reads. On 63 red runs of the last days it brings the first failure from 153 to 41 seconds of tests, as a median, calculated.
+- **Said yes by cl-1.send.conductor:** the order at GitHub (touched parts first, all still run), and --changed for one's own machine. Made here and tried; it waits for a new recording of what each part reads. On 63 red runs of the last days it brings the first failure from 153 to 41 seconds of tests, as a median, calculated. (Corrected on 27 December: it did not hold for the runs after the design. See work/order/.)
 - **Step 4** (dev takes a green result of the same files) is written on #534, for Dinis to decide. cl-1.send.conductor takes it to him.
 
 ## 2026-12-27T01:04Z
