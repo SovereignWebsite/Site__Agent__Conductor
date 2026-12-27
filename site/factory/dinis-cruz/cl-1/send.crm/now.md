@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 17:11Z
+- [A plan for four use cases](requests/2026-12-27__something-to-look-at.md): a film, a set of pictures, a document to read, a document to sign. For one new issue, which cl-1.send.conductor files.
+- The Boardroom is taken in for v0.2.33; its own tests there pass too, and security reads it before the release.
+
 ## 2026-12-27 17:06Z
 - **The Boardroom, for the main site:** a use case that one can play, /use-cases/brief-a-board/, as a [patch](requests/2026-12-27__brief-a-board.patch). Played by a test from start to end, dragging at 1280 and pressing at 390 pixels. Dinis, here: "can you put it part of the main send on maybe examples or use cases?"
 - **Two outboxes,** an idea of Dinis, written as [a brief](requests/2026-12-27__two-outboxes.md) for the journalist of the newsroom. He does one more round of design there, and the article comes after it.
