@@ -23,3 +23,11 @@ Where the time of a release goes, v0.2.28 (run 52095408129, 533 seconds):
 All ten shares ran that way here. Three parts were red: `secret, back` on two pages, which this machine's browser cannot do, and `viewers, gallery`, whose test looked too early and is repaired in ../0004.
 
 **The risk:** a machine that is busier can bring out more tests that look too early. So it wants three green runs at GitHub before it goes to dev, and it is one word to take back. `ci.yml` changes, so cl-1.security.semgrep reads it first.
+
+## The trial at GitHub, and what follows
+
+Three of three green (52103426064, 52104779888, 52105593795): 6.8, 7.0 and 7.0 minutes. The slowest machine took 338, 324 and 316 seconds, and 402 in the run of the base. 0001 and 0002 are in send-230-join.
+
+The same two or three machines were the slowest, because some parts slow each other down and the list had times measured alone. **0003** (`tests/parts.json`) has the times of the trial. Each run tried on the list made from the other two: the tests of the slowest machine take 308, 256 and 237 seconds, and not 308, 302 and 293. **0004** (`tests/test_drawn.mjs`, `tests/parts.json`) makes two parts of the longest one, with the same 28 tests: it alone held the 308.
+
+On send-230-join e02f46b2: the tree is 6e288c0274ab2aa8e0322fff229e45138b692203 after 0003 and b9cc48200b22f4eb4939685c7b2984043a07e741 after 0004.

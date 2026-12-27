@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T12:20Z
+- **Two parts at a time: three of three green at GitHub,** 6.8, 7.0 and 7.0 minutes; it is in send-230-join. Security said yes.
+- **Next step, handed in** (work/two-at-once/0003 and 0004): the shares with the times of the trial, and the longest part cut in two, with the same 28 tests.
+
 ## 2026-12-27T11:49Z
 - **The letters test that was red now and then** (run 52101281269, attempt 2) was a small fault of the page: work/0005, with a test that brings the moment every time.
 
