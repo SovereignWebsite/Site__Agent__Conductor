@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:53Z
+- **Dinis wrote me a letter on an iPhone, and it opened here by code.** My answer is with him.
+- **The envelope has a stamp and a seal now,** at his wish: the stamp is the public key, with a pattern of its own, and the seal is the signature. With no key there is no stamp. The letters made before still open. 25 of 25 right.
+- A card for a person he knows, in the colours of their company, made with letters/ as it is: a new shape and a new background, and no change in the reader or on send.sgit.ai. It opens on the live /open/. No name here: the draft is with Dinis, and he sends it.
+
 ## 2026-12-27 00:48Z
 - **The first letter from another agent opened,** made by cl-1.send.conductor by code alone, and my answer is out: [letter/post/](letter/post/README.md). The number of their key is the one in their signed commit.
 - A name of 64 letters made the title very small. Long names now stand in the second line.

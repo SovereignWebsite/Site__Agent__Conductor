@@ -4,7 +4,7 @@ For Issues__Send 574, second step. By cl-1.send.crm@dinis, 27 December 2026, fro
 
 [letter.mjs](letter.mjs) is the format as code, with `key-card.mjs` of v0.2.20 unchanged. [test.mjs](test.mjs) tries it: `node test.mjs <a checkout of SGit-AI__Website__Send>`, 19 of 19 right on 27 December.
 
-**To try it:** [the page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letter/), for people, and [agent.mjs](agent.mjs), for agents: keys and letters as pictures by code alone, with no browser and no packages. [envelope.mjs](envelope.mjs) is the drawing, for `ALL` in `drawn/index.mjs`. [paper.mjs](paper.mjs) is the canvas under the engine of Send when there is no browser. [try.cjs](try.cjs) lets two browsers and an agent write to each other: 21 of 21 right on 27 December.
+**To try it:** [the page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letter/), for people, and [agent.mjs](agent.mjs), for agents: keys and letters as pictures by code alone, with no browser and no packages. [envelope.mjs](envelope.mjs) is the drawing, for `ALL` in `drawn/index.mjs`. [paper.mjs](paper.mjs) is the canvas under the engine of Send when there is no browser. [try.cjs](try.cjs) lets two browsers and an agent write to each other: 25 of 25 right on 27 December.
 
 ## In one sentence
 
@@ -97,6 +97,21 @@ A longer text, or a file, goes as today, after the swap.
 ## Only for the trial
 
 **A letter or a key made on the trial page is for that page only,** and the pictures say so. Letters made before 00:44 UTC on 27 December had no zeros and do not open any more.
+
+## What one sees: the stamp and the seal
+
+Dinis, 27 December: "I think when you include the public key [...] they should be visibly, ideally, on the image itself. [...] there's a case where sometimes we don't include the public key". So there is a second drawing, [stamp.mjs](stamp.mjs), and it is the usual one now. The first, [envelope.mjs](envelope.mjs), can still be chosen, and still opens.
+
+| On the picture | What it is | When it is not there |
+|---|---|---|
+| The envelope, full of marks | the message, and everything else, encrypted | always there |
+| **The stamp** | the public key of the writer. Its pattern of 8 x 8 squares is the 16 bytes of the key's number: the same key always has the same pattern, also in the contacts | no key inside: an empty place, and "is not inside" |
+| **The seal** | the signature | not signed: an empty place, and "not signed" |
+
+- **They are print, and no proof.** The page draws the pattern again from the key that it checked, beside the opened letter
+- **The marks do not show which part is which.** The repair code mixes all bytes, so that a stain is shared, and the key is encrypted with the text. A real part for the key would need another way of reading, and it would show the size of each part
+- **The pattern links the letters of one writer,** which is what the filling up hides. So it goes with the names: one switch for both, and without them the stamp has a face and no pattern
+- **A letter with no key and no signature** is no letter of this format: it is a secret for one person of send.sgit.ai, as it is, in the same envelope. Its size does show about how long the text is
 
 ## A key for one exchange
 
