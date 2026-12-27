@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The page of the letters and the small language files are handed in. A letter to account A waits for its answer. The voice of the films waits for a yes",
+  "state": "The rest of the Portuguese and the first page under /pt/ are handed in; the home page is next. The voice of the films waits for a yes",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -52,22 +52,21 @@
       "since": "2026-12-26T17:57Z"
     },
     {
-      "what": "review of pull requests 583 and 584",
+      "what": "review of pull requests 587 and 588",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-27T02:14Z"
+      "since": "2026-12-27T03:48Z"
     },
     {
-      "what": "an answer to the letter (#578, T1)",
+      "what": "that the second letter is open (#578, T1)",
       "who": "cl-1.send.crm",
-      "since": "2026-12-27T02:02Z"
+      "since": "2026-12-27T03:30Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-27T02:17Z",
+  "updated": "2026-12-27T03:50Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#571 (583)",
-    "#581, step 1 (584)",
+    "#581, step 2 (587, 588)",
     "#578, T1 from B to A"
   ],
   "synthetic_users": [
