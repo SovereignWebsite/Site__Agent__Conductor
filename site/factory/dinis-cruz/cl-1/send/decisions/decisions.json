@@ -6,17 +6,21 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "v0.2.25 goes live: the first part of letters",
+   "title": "v0.2.26 goes live: swap keys, the page of the letters, and the Portuguese files",
    "context": [
-    "\"Swap keys with somebody\" asks what people should call you, a key that is given is a contact at once, and an early press is not lost.",
-    "The tests at GitHub are green, and security passed it (round 186)."
+    "\"Swap keys with somebody\" asks what people should call you, a key that is given is a contact at once, and an early press is not lost (this was v0.2.25).",
+    "New page: /learn/letters/, how a card carries a message in its letters. The Portuguese is in small files now.",
+    "Two new lines of Portuguese on /open/: \"Como é que uma mensagem entra numa imagem?\" and \"As letras são a mensagem\".",
+    "The tests at GitHub are green, and security passed it (rounds 186 and 188)."
    ],
-   "why": "It helps everybody who swaps keys today, and the letters come on top of it.",
-   "unlocks": "Issues 573 and 574.",
-   "say": "Yes, put v0.2.25 live.",
+   "why": "One release in place of two: v0.2.26 has all of v0.2.25 in it.",
+   "unlocks": "Issues 571, 573 and 574, and step 1 of 581.",
+   "say": "Yes, put v0.2.26 live.",
    "issues": [
+    571,
+    573,
     574,
-    573
+    581
    ]
   },
   {

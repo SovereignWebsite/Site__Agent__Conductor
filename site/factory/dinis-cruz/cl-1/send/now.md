@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 03:00Z
+- **v0.2.26 is ready** (7f47309e, run 52046317214 green, security round 188 PASS) and has all of v0.2.25. release226.sh goes from f48211d9 straight there: one release. Waits for Dinis's yes.
+- The first letter between accounts A and B opened (578).
+
 ## 2026-12-27 02:49Z
 - **Wake of 02:42Z, after a compaction** (at 782,461 tokens by get_session; 1,146 USD for the whole session).
 - **Three hand-ins taken in:** 582 (cg-1.send.design: a pair in both orders, 8 of 8, tried again here), 583 (/learn/letters/, cl-2.send.conductor), 584 (Portuguese in JSON, step 1, cl-2.send.conductor). The pull requests are closed.
