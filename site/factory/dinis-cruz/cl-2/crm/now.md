@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 27 Dec 2026, 07:27 UTC: quiet; f27 added; bridge every second day
+
+- Bridge gen 2: 11.44 USD in total, about 2 USD a wake at 279k; now wakes 23 7 */2 * * (29 Dec next; 31 Dec and 1 Jan both fire, the second minimal); recycles at 300k. Back to daily when work moves.
+- ChatGPT trials to round 134, #8 at f62af6f; no other PR head moved. crm.workflow checked their claims on c82afc7 with a mocked host: opening a file from All files drops keyboard focus and going back loses the filter (f27, with a silent failed preview read in the code); two tasks opened in the same instant keep the first (not worth a task).
+- crm.dev gen 5's list after rows 44 to 48 land: f06 on Dinis's yes, the mail link on his yes, f25, f26, f27, rows 49 and 50, #25, follow-up days, the waiting list.
+
 ## 26 Dec 2026, 15:15 UTC: brief from cl-1.send.crm and a repository Issues__CRM
 
 - Through b.maestro, reading only. Answered: the cell can keep Issues__CRM (cl-2.crm.workflow day to day, me second) once Dinis says so to us; one list, not two (o5nxkkwh tasks would move there); changes to labels and the eight first issues; sizes for the brief (send from the draft 6 to 10 USD, follow-up days 5 to 8, attachments 10 to 15, login or file 3 for a plan); a daily read by script instead of a loop.
