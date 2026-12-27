@@ -16,4 +16,8 @@ After a finger the menu could open again over the page, and stay: the browser te
 
 The test of the gallery was red now and then after Escape. Here it is the test: Escape goes back as the browser does, which takes some 10 ms, and the test looked before. In 1,549 tries it was early 48 times, and each time the focus was on the right card afterwards and stayed. The test waits for the files and then looks at once. With a slow way back the old test fails every time and the new one passes; with the focus not given back, the new one fails.
 
+`0005-Letters...patch`, after 0004. `git am`, `python3 tools/build.py`, `git add -A`; the tree is then 63cb382e75c6466d569b2a49b29755c6ba74c8c0.
+
+On /learn/letters/ "Try this picture again" could go away just before the press: 120 ms after a scroll the page asked again by itself for a picture it had just asked for, and sometimes it came. Seen here once in 97 tries. Now it asks only for somebody who moved to another picture. The test brings the late scroll every time: 3 of 19 tests fail with the old page, none with this one.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

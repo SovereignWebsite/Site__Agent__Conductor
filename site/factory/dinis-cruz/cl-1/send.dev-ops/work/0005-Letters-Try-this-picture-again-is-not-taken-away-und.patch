@@ -1,0 +1,50 @@
+From b54026f66725d3658fcf9c2874cdafca2e1c7826 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 11:49:09 +0000
+Subject: [PATCH] Letters: "Try this picture again" is not taken away under the
+ finger (Issues__Send 585)
+
+120 ms after each scroll the page asked for the pictures near by, also when nobody had moved on, and to()
+had asked just before. When the picture came that time, the button went just before the press. Now it asks
+only for somebody who moved to another picture. The test brings that late scroll every time: it fails with
+the old page and passes with this one.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_letters_page.mjs   | 4 +++-
+ website/assets/app/letters.js | 2 +-
+ 2 files changed, 4 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_letters_page.mjs b/tests/test_letters_page.mjs
+index 5c4b65dd..3f56347c 100644
+--- a/tests/test_letters_page.mjs
++++ b/tests/test_letters_page.mjs
+@@ -61,7 +61,9 @@ for (const [n, keys] of [[3, false], [17, false], [17, true]]) test(`picture ${n
+     if (n === N) { await page.focus('#strip'); await page.keyboard.press('End') } else for (let i = 1; i < n; i++) await page.click('#next')
+     const press = async () => { if (keys) { await again.focus(); await page.keyboard.press('Enter') } else await again.click() }, failed = async () => { await says(page, '#says', /not the one on our list/); await at(page, n); assert.ok(await again.isVisible()); assert.equal(await box.locator('img').count(), 0); assert.ok(await page.getByRole('heading', { name: p.title }).isVisible()); assert.equal(await page.locator('#next').getAttribute('aria-disabled'), String(n === N)) }
+     await failed(); await press(); await failed()
+-    await page.evaluate(([f, s]) => { const b = document.querySelector('#letters'); b.dataset.sums = JSON.stringify({ ...JSON.parse(b.dataset.sums), [f]: s }) }, [p.file, sum(picture)]); await press(); await shown(page, n); await at(page, n); await says(page, '#says', new RegExp(`^Picture ${n} is here`)); assert.equal(await again.isVisible(), false); if (keys) assert.equal(await page.evaluate(() => document.activeElement.id), 'strip')
++    await page.evaluate(([f, s]) => { const b = document.querySelector('#letters'); b.dataset.sums = JSON.stringify({ ...JSON.parse(b.dataset.sums), [f]: s }) }, [p.file, sum(picture)])
++    await page.evaluate(() => document.querySelector('#strip').dispatchEvent(new Event('scroll'))); await page.waitForTimeout(400); assert.ok(await again.isVisible(), 'a scroll that ends late does not take the button away under the finger')
++    await press(); await shown(page, n); await at(page, n); await says(page, '#says', new RegExp(`^Picture ${n} is here`)); assert.equal(await again.isVisible(), false); if (keys) assert.equal(await page.evaluate(() => document.activeElement.id), 'strip')
+     assert.equal(await box.locator('img').getAttribute('alt'), p.alt); await page.click('#back'); await at(page, n - 1); assert.equal(await page.locator('#says').textContent(), ''); await v.context.close()
+ })
+ test('the card at the end is real: pressed, saved and chosen, it opens', async () => {
+diff --git a/website/assets/app/letters.js b/website/assets/app/letters.js
+index 5b151175..95fe9274 100644
+--- a/website/assets/app/letters.js
++++ b/website/assets/app/letters.js
+@@ -20,7 +20,7 @@ function here(n) {
+ }
+ function to(n) { n = Math.max(0, Math.min(all.length - 1, n)); if (n === now) return; wrong(''); here(n); near(); strip.scrollTo({ left: n * strip.clientWidth }) }
+ 
+-let still; strip.addEventListener('scroll', () => { clearTimeout(still); still = setTimeout(() => { const n = Math.round(strip.scrollLeft / strip.clientWidth); if (n !== now) { wrong(''); here(n) } near() }, 120) })
++let still; strip.addEventListener('scroll', () => { clearTimeout(still); still = setTimeout(() => { const n = Math.round(strip.scrollLeft / strip.clientWidth); if (n !== now) { wrong(''); here(n); near() } }, 120) })          // to() has asked already for where one is: a second time would take the button "again" away under the finger (#585)
+ addEventListener('resize', () => strip.scrollTo({ left: now * strip.clientWidth, behavior: 'instant' }))
+ strip.addEventListener('keydown', e => { const n = { ArrowRight: now + 1, ArrowLeft: now - 1, Home: 0, End: all.length - 1 }[e.key]; if (n === undefined || e.ctrlKey || e.metaKey || e.altKey) return; e.preventDefault(); to(n) })
+ $('#back').addEventListener('click', () => to(now - 1)); $('#next').addEventListener('click', () => to(now + 1)); here(0); $('#moves').hidden = false
+-- 
+2.43.0
+

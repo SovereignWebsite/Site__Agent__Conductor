@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T11:49Z
+- **The letters test that was red now and then** (run 52101281269, attempt 2) was a small fault of the page: work/0005, with a test that brings the moment every time.
+
 ## 2026-12-27T11:43Z
 - **v0.2.28 is live** (run 52095408129, 8.9 minutes; v0.2.24 took 10.8), with the one helper, the quick gate, no Ubuntu packages and the menu.
 - **What costs most now:** the tests on the slowest machine, 405 of 533 seconds. Two patches in work/two-at-once/: newer seconds for the shares, and two parts at a time on each machine. All ten shares ran so here, 171 to 219 seconds each. It wants security's word and three green runs at GitHub.
