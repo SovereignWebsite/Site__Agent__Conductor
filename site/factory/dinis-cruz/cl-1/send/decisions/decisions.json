@@ -53,6 +53,21 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A release without testing the same files twice",
+   "context": [
+    "Before a release, GitHub tests a branch, about 8 minutes. On your yes the same files are tested again, about 8 to 10 minutes, and only then they go live.",
+    "Proposal of cl-1.send.dev-ops: the live branch takes the green result when the files are the same, byte for byte. Security reads it first. A single byte that differs means all tests again."
+   ],
+   "why": "A release would take about two minutes after your yes, and nothing is tested less.",
+   "unlocks": "Issue 534.",
+   "say": "Yes, same files need no second test.",
+   "issues": [
+    534
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Read the Portuguese sentences",
    "context": [
     "Every sentence stands beside its English one: https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-554/work/cl-2/sentences.md",
