@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 22:52Z
+- **Wake of 22:42Z.** Pull requests 616 (cg-1.send.design, 487) and 618 (cl-2.send.conductor, 581) taken in; new issue 617 taken in, ready. Newsroom still v0.14.405.
+- **618 found a false sentence in v0.2.33 and v0.2.34:** Keys says that a new key cannot get a backup, above the button that saves one. Repaired in v0.2.34 (now e6bc70b1, GitHub 52183305311, security asked) and in v0.2.35 (send-235-join 971592da). v0.2.33 (d45b5b42) keeps the sentence: so release v0.2.34 right after it.
+- v0.2.36, by cl-1.send.dev: the choice when the keys in Drive differ, 616, the use cases in Portuguese (618), 617.
+- Waits for Dinis: both releases, the design, the exception for signatures.
+
 ## 2026-12-27 22:21Z
 - **v0.2.33 (d45b5b42) and v0.2.34 (ac8878e9) are both ready and wait for the yes of Dinis** (asked for both since 21:38Z). v0.2.34: GitHub 52168778791 green, security round 248, 125 of 126 parts here; the red one, test_speed, is a fault of the test (work/0015).
 - **v0.2.35 is joined at send-235-join 944287d1**: an identity in Google Drive on a page of its own, /login/drive/, switched off (GOOGLE.identities) until the trial of Dinis on two devices (/admin/drive-trial/, steps in 605); Refresh on Keys (614); security in Portuguese (615); quick-gate/0004; 0015. Security is asked. /login/ keeps the policy [] (round 252).
