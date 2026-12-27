@@ -1,0 +1,37 @@
+From cf2b961006f66cf76d5d5671d71dd823a78ef333 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 20:55:08 +0000
+Subject: [PATCH] ci: a newer push to a branch stops the ten machines of the
+ older one (Issues__Send 534)
+
+Of 172 runs on 27 December, 42 went on after a newer push to the same branch, each on up to ten machines,
+and the newer one waited for machines. The newer commit has the older one in it, and runs every test. The
+gate and the scan for keys always end (security). Nothing stops a run of dev or main, a run started by hand,
+or a pull request.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/ci.yml | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+index da47b7a3..7b6d0283 100644
+--- a/.github/workflows/ci.yml
++++ b/.github/workflows/ci.yml
+@@ -144,6 +144,11 @@ jobs:
+     name: parts, machine ${{ matrix.machine }}
+     runs-on: ubuntu-24.04
+     timeout-minutes: 20
++    # A newer push to the same branch stops the ten machines of the older one: the newer has its commits too, and runs every test (Issues__Send #534). Only these: the gate and the scan for keys in the job app always end, because a
++    # key that was pushed is public, also when a later push drops the commit (security). dev, main, a run started by hand and a pull request have a group of their own, so nothing stops them. The machine is in the name, or the ten stop each other.
++    concurrency:
++      group: parts-${{ github.event_name == 'push' && github.ref != 'refs/heads/dev' && github.ref != 'refs/heads/main' && github.ref || github.run_id }}-${{ matrix.machine }}
++      cancel-in-progress: true
+     strategy:
+       fail-fast: ${{ !inputs.go_on }}          # the first failure stops the rest: Dinis, 26 Dec 2026 (Issues__Send #534). "go_on" shows all of them
+       matrix:
+-- 
+2.43.0
+
