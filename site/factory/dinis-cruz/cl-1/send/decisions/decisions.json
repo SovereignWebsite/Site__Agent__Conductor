@@ -6,16 +6,16 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "v0.2.26 goes live: swap keys, the page of the letters, and the Portuguese files",
+   "title": "v0.2.27 goes live: letters, swap keys, the page of the letters, and more Portuguese",
    "context": [
-    "\"Swap keys with somebody\" asks what people should call you, a key that is given is a contact at once, and an early press is not lost (this was v0.2.25).",
-    "New page: /learn/letters/, how a card carries a message in its letters. The Portuguese is in small files now.",
-    "Two new lines of Portuguese on /open/: \"Como é que uma mensagem entra numa imagem?\" and \"As letras são a mensagem\".",
-    "The tests at GitHub are green, and security passed it (rounds 186 and 188)."
+    "Letters: a message, your key and your signature in one picture, to write, to open and to answer.",
+    "\"Swap keys with somebody\" asks for your name first, a key that is given is a contact at once, and an early press is not lost.",
+    "New pages: /learn/letters/ and /pt/examples/. All of Open and the pages for secrets are in Portuguese; about 300 sentences are new, and you have not read them.",
+    "The tests at GitHub are green (run 52060268468), and security passed it (rounds 186, 188, 195 and 198)."
    ],
-   "why": "One release in place of two: v0.2.26 has all of v0.2.25 in it.",
-   "unlocks": "Issues 571, 573 and 574, and step 1 of 581.",
-   "say": "Yes, put v0.2.26 live.",
+   "why": "One release in place of three: v0.2.27 has all of v0.2.25 and v0.2.26 in it.",
+   "unlocks": "Issues 571, 573, 574 and most of 581.",
+   "say": "Yes, put v0.2.27 live.",
    "issues": [
     571,
     573,

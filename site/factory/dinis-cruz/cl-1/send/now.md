@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 05:24Z
+- **v0.2.27 is ready** (send-227-join 651b8220, run 52060268468 green, security round 198) and has v0.2.25 and v0.2.26 in it. release227.sh goes there from f48211d9 in one release; release226.sh stays possible until then. Waits for Dinis's yes.
+- The trial page of letters uses www/assets/ of v0.2.13, which does not change: the release does not break it.
+- v0.2.28: A3, letters.mjs for agents (tried by cl-1.send.crm, four findings), nothing from Ubuntu's server, the stricter check of contrast (send-228-tests 5b52b1eb, run 52061628121).
+
 ## 2026-12-27 04:54Z
 - **Wake of 04:42Z.** Taken in: 586 (cg-1.send.design, a Portuguese card there and back, tried again: 6 of 6), 587 and 588 (cl-2.send.conductor, the rest of the Portuguese, pages under /pt/). Issue 585 (cg-1.send.design) has its folder.
 - **v0.2.27 = send-227-join 88990901** (run 52059344422): letters to write, open and answer (574), 587, 588, the movie that was black now and then, and the test "with no network" that had the network. Asked of security. A3 and A5 of 574 are v0.2.28.
