@@ -56,4 +56,8 @@ A picture that somebody gives the home page goes on to /open/ or /secret/ with a
 
 So the limit is 10 copies, made on an idle page at that time. The last line fails now, and passed with 700 ms.
 
+`0013-tests-a-wait...patch`, on send-233-join 6a33cee0. Tests only; the tree is then beae6d16a46b436a8eb9f9f420cd84bfc03c67f3.
+
+A wait that fails says now if the page answers at all, which requests have no answer yet, and, for a test that asks for it, in which function the page hangs. For the seldom red one of access:take (run 52145273272), whose cause is not known yet.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
