@@ -42,4 +42,18 @@ A picture that somebody gives the home page goes on to /open/ or /secret/ with a
 
 0011: `test_two_tabs`, new. Two identities of one person in two tabs of one browser swap keys and write to each other, both ways, after the [principles of Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). When a tab follows the other one, six of its seven tests fail.
 
+`0012-test_file...patch`, on send-233-join 01a47817. Tests only; the tree is then a08f4fc1564b4c6cdea4245992f65503cd4e7a34.
+
+"The page does not stand still while it encrypts" had a limit of 700 ms, and a slow machine took 792 (run 52144842622). The page stands still once each time, when the browser hands over the encrypted 50 MB, for about 5 plain copies of 50 MB. That number is steady:
+
+| Machine | Longest standstill | One copy | Copies |
+|---|---|---|---|
+| usual | 195 to 210 ms | 36 ms | 5.5 to 5.9 |
+| 10 programs that copy beside it | 218 ms | 44 ms | 5.0 |
+| slowed 3 times | 678 ms | 130 ms | 5.2 |
+| slowed 5 times | 1,125 to 1,300 ms | 222 to 262 ms | 4.3 to 5.9 |
+| the page stands still 450 ms longer | 651 ms | 34 ms | 19.0 |
+
+So the limit is 10 copies, made on an idle page at that time. The last line fails now, and passed with 700 ms.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

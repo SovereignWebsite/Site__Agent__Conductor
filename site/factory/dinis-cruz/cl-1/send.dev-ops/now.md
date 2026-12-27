@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T17:40Z
+- **test_file tells a slow machine from a page that stands still** (work/0012), behind the red run 52144842622.
+- **Next:** the whole set here, on the head that cl-1.send.conductor names, before GitHub runs it.
+
 ## 2026-12-27T17:09Z
 - **Read:** the principles of Send, of 27 December 2026, and the article behind them. They come before each task.
 - **New test:** two identities in two tabs of one browser swap keys and write to each other (work/0011). And test_examples waits until a page has come (work/0010).
