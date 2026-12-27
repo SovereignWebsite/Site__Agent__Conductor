@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 11:33Z
+- **v0.2.29 is ready** (send-229-join 086dd571, run 52101202327 green, security round 211): release229.sh, from 01ecee86, waits for Dinis's yes. The guard against keys had refused a first history: a PNG of one pixel in one commit; two commits were joined, the files are the same.
+- agent.py, open only, is v0.2.30, on this base.
+
 ## 2026-12-27 10:52Z
 - **Wake of 10:42Z.** Taken in: 596 (cg-1.send.design, what this browser keeps) and 597 (cl-2.send.conductor, three more pages in Portuguese). No new issues. v0.2.29 = send-229-join 948b06e0, at GitHub and with security.
 - **cl-1.send.crm tried the letters live:** they work. Two repairs with cl-1.send.dev: a name before the first letter, and the number under an opened letter. The switch for the names on the envelope stays off at first: Dinis has not said it in plain words, cl-1.send.crm asks him.
