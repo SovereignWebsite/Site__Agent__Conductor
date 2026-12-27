@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever: people are only in the private vault.
 
-Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
+Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
+
+## 2026-12-27 14:53Z
+- **restart.md, agent.json and messages.md are up to date,** before the next compaction at 784k. What waits for Dinis stands at the top of restart.md.
+- **A tool for cards in the colours of somebody:** [letters/brand/](letters/brand/README.md), a word and one of our designs, the rocket or the balloon.
 
 ## 2026-12-27 14:49Z
 - **Issues__CRM 9 is filed,** on Dinis's word: the public keys of people in the CRM, and letters to them. A plan and a security review come first. Where our own private key lives is the main question.

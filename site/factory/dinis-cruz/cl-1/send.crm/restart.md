@@ -3,17 +3,34 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- Letters are live on send.sgit.ai since v0.2.28 (574). New letters go there. letter/ is the trial, and stays for the keys that were made on it. The tasks for pages and films: 576 and 577 (F7 is mine), tests 578 (T1 done by code).
-- Dinis changes the CORS of the bucket for send.sgit.ai (572): when he says so, test it and tell cl-1.send.conductor.
-- Cards of letters (letters/, Issues__Send 555) are live on send.sgit.ai/open/ since v0.2.20, tried on 27 Dec. Dinis posts the carousel himself, with the social agent of account B.
-- The way in which a card of letters is read is frozen as in shape.mjs of 3c28c66. Only the look may change.
-- The shared trial vault "send-trial" and the page "Mails to send" in it (desk/). Dinis sends the three test mails. No real person but his own accounts, before the licence and his rule for forgetting.
-- The page with made-up people is record/index.html, made with demo/build-demo.mjs.
-- Forgetting: the rule is agreed by Dinis, forgetting.md. Tested, see now.md. A new vault without the person, then delete the old one on the server. Copies taken before still hold everything, so keep a list of who has one.
-- Joiner review: pass (Site__Agent__JML 19a41a4). The licence round is open. Until it is issued, nothing is written outside, but for the test of forgetting on Dinis's yes.
-- To do when account B has written for Issues__Send 516: the three proposals side by side on one page, with advice for the first ten.
-- Forgetting covers the vault and its history, every copy, drafts, tasks and the mailbox.
-- Outreach for Send is in the lane since 26 Dec (Issues__Send 516): look/index.html and people-to-reach.md.
+Written 27 December 2026, 14:53Z.
+
+**Waits for Dinis**
+- Issues__CRM: switch the rule dev-safe off for a minute (ruleset 30563432 of that repository). Then, from /home/user/issues__crm: `git push --force-with-lease=dev:dc3148b origin dev` (three commits, check.py passes, built with 9 issues), look at the run and the site, and tell him to switch it on again. Without his word nothing is pushed there. Why: dc3148b is signed with a wrong key, a mistake of mine, and that rule takes no exceptions
+- The names on the envelope of a letter: shown or hidden at first? Off today. His words so far do not say it (event 21297c0e names only "implement it"). With his answer: its id and time to cl-1.send.conductor
+- The CORS of the bucket for https://send.sgit.ai (Issues__Send 572). When he says it is done: ask the storage with that Origin, GET and PUT, tell cl-1.send.conductor, and then letters/how/ needs no parts any more
+- Who sees the health cards first, and which people or communities come next. He reads each card and sends it himself
+- Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
+- The licence for real people in a vault. Until then: no real person but his own accounts
+
+**Mine**
+- Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
+- v0.2.32 comes: a first letter asks for the name. When cl-1.send.conductor says that it is live: try it with two new people, then tell Dinis that he can send his friend there
+- Issues__CRM 9: keys of people in the CRM. The CRM cell on account B builds it, not I
+- A reminder on 29 December: one power user was asked on the 26th
+
+**How things stand**
+- Letters: live on send.sgit.ai since v0.2.28 (574). letter/ is the trial: it stays for keys that were made on it. My pages load code from send.sgit.ai, so each release can break them: `SEND_SITE=<checkout> SEND_NEXT=<checkout> node letter/try.cjs`
+- Cards of letters: letters/, live on /open/ since v0.2.20. The way they are read is frozen as in shape.mjs of 3c28c66. Only the look may change. A card for somebody: letters/brand/README.md
+- The public vault of the carousel: ieyp58vk on dev.send.sgraph.ai. Large files go there, not into Git
+- My scripts open send.sgit.ai with ?via=synthetic-checks
+
+**Only in this session, never in Git:** /root/.sw-secret/ has my signing key, the keys of the letters (letter-dinis, letter-agents, letter-om), the vaults (collab/send-trial, public/carousel), my key on send.sgit.ai (swap/profile), the message of 12J, and cards/ with the cards and drafts for people and companies. If the machine is gone, they are gone.
+
+**From before, still true**
+- Forgetting: forgetting.md. A new vault without the person, then the old one is deleted on the server. Keep a list of who has a copy
+- When account B has written for Issues__Send 516: the three proposals side by side, with advice for the first ten
+- record/index.html has made-up people only, made with demo/build-demo.mjs
 
 ## After every compaction
 1. `date -u`; `git pull` on dev.
