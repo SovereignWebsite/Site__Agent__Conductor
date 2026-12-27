@@ -28,11 +28,11 @@ On /learn/letters/ "Try this picture again" could go away just before the press:
 
 Three checks stood behind a comment in the middle of a long line, and did not run: one in `test_policy` since 24 December, one in `test_file` since 25 December, one in `test_device` (0006). All three run again and pass. `tests/run.mjs` refuses such a line now, before every run, with the file and the line. It knows `await ...(` and `assert` after a comment; it is a guard against accidents, and does not read the code as a whole.
 
-`0008-A-picture...patch`, on send-233-join 25a89a8c. `git am`, `python3 tools/build.py`, `git add -A`; the tree is then c424721fdfe337be3721331f70834a763506f3ab.
+`0008-A-picture...patch`, on send-233-join 3591a191. `git am`, `python3 tools/build.py`, `git add -A`; the tree is then a0ba7adcb5c7c6b580efaf44239de20a6060b647.
 
-A picture that somebody gives the home page goes on to /open/ or /secret/ with a note in the tab. On a slow connection a part of the home page started only then, and took the note away: the person came to an empty page. Now a page does not take the note that it has left itself; it knows it by its time, and keeps nothing else of it. The test holds that part back until the page goes on: with the old page a file and a secret are lost each time, with this one both arrive, and after Back another picture opens. The first form of this patch (b46daf4) had a fault, found by the whole set: "Try it" on /tools/cards/ did not clear its own note any more. dropNote() does it now. cl-1.security.semgrep reads it before it is joined.
+A picture that somebody gives the home page goes on to /open/ or /secret/ with a note in the tab. On a slow connection a part of the home page started only then, and took the note away: the person came to an empty page. Now a page does not take the note that it has left itself; it knows it by its time, and keeps nothing else of it. The test holds that part back until the page goes on: with the old page a file and a secret are lost each time, with this one both arrive, and after Back another picture opens. The first form of this patch (b46daf4) had a fault, found by the whole set: "Try it" on /tools/cards/ did not clear its own note any more. dropNote() does it now. cl-1.security.semgrep read it, with the added part, and said yes on 27 December 2026.
 
-`0009-test_swap...patch`, on send-233-join 08a0dc64. Tests only; the tree is then 6093ec3480623b6b1b8e33c35909c3a320555592.
+`0009-test_swap...patch`, after 0008, on send-233-join 3591a191. Tests only; the tree is then 8f16cb835db6187e7cc5cfd0c8ef7217a1707107.
 
 "From the drop to the swap there is always a sign that moves" was red now and then on a busy machine. The page is right: in a red run it showed the sign in every one of 1,475 frames. The test asked two questions from outside, and the swap came between them. Now the page looks at every frame itself, which is stricter: a gap of 40 ms is found.
 

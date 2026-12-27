@@ -1,4 +1,4 @@
-From c429f21a2e9c73501605f6f7fda150d835755199 Mon Sep 17 00:00:00 2001
+From dd82494cd3761a0a0cafbb26633346067b96d8a3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 27 Dec 2026 16:43:27 +0000
 Subject: [PATCH] test_swap: the page itself looks for the sign that moves, at

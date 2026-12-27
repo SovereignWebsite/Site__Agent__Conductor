@@ -1,4 +1,4 @@
-From 54030581e2b484fb0ae3d7592e8395f86215ca94 Mon Sep 17 00:00:00 2001
+From 92e76483171ee7bebcf90cac2ed0bf0c55c431a3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 27 Dec 2026 16:31:50 +0000
 Subject: [PATCH] A picture that goes on to the next page is not lost on a slow
@@ -21,7 +21,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
  3 files changed, 22 insertions(+), 5 deletions(-)
 
 diff --git a/tests/test_file.mjs b/tests/test_file.mjs
-index 5f5567c0..8d4ba17d 100644
+index c2b803fb..0c9fa450 100644
 --- a/tests/test_file.mjs
 +++ b/tests/test_file.mjs
 @@ -7,7 +7,7 @@ import { writeFile, mkdtemp, rm } from 'node:fs/promises'
@@ -52,7 +52,7 @@ index 5f5567c0..8d4ba17d 100644
 +        const c = await person(null), went = await late(c, '/secret/'); await c.page.setInputFiles('#got-file', S); await c.page.waitForURL('**/secret/', { timeout: WAIT }); await reads(c.page, words); assert.ok(went()); assert.deepEqual(c.faults, [])
 +    })
      test('with words and for one person, both ways, after a chat', { timeout: 250000 }, async () => {
-         const b = await visitor(), owner = b.page; await go(owner, '/keys/'); await owner.click('#make-key', { timeout: WAIT }); await owner.waitForSelector('#save-backup', { timeout: WAIT }); await saved(owner, () => owner.click('#save-backup')); await owner.waitForSelector('#receive-key', { state: 'attached', timeout: WAIT }); const theirs = await owner.textContent('#receive-key')
+         const b = await visitor(), owner = b.page; await go(owner, '/keys/'); await owner.click('#make-key', { timeout: WAIT }); await owner.click('#backup-offer summary', { timeout: WAIT }); await saved(owner, () => owner.click('#save-backup')); await owner.waitForSelector('#receive-key', { state: 'attached', timeout: WAIT }); const theirs = await owner.textContent('#receive-key')
          const a = await visitor({ token: true }), { page } = a; await sent(a, photo, { by: 'send' }); await page.evaluate(() => { document.querySelector('#who-more').open = true })
 diff --git a/website/assets/secret/pass-on.mjs b/website/assets/secret/pass-on.mjs
 index 827e0cf7..bb3629ae 100644
