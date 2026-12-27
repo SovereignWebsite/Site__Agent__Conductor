@@ -24,4 +24,8 @@ On /learn/letters/ "Try this picture again" could go away just before the press:
 
 "Something is left", once at GitHub: it was the test. Its helper gave the tab that was just emptied a server and a key again, and took them back a moment later; the page looked in that moment, and was right. With the moment made long the old test fails every time and names these two. Now they are put there once. The patch also brings back the accessibility check of that page, which stood behind a comment since 3bdc620d.
 
+`0007-tests-two-checks...patch`, after 0006. Tests only; the tree is then e35514472dafa46b6a2ed0deaf0538475be5f8ab.
+
+Three checks stood behind a comment in the middle of a long line, and did not run: one in `test_policy` since 24 December, one in `test_file` since 25 December, one in `test_device` (0006). All three run again and pass. `tests/run.mjs` refuses such a line now, before every run, with the file and the line. It knows `await ...(` and `assert` after a comment; it is a guard against accidents, and does not read the code as a whole.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

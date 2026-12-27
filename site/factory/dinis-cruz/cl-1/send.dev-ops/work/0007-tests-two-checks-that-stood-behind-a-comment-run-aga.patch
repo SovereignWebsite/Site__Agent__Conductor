@@ -1,0 +1,64 @@
+From c1282ac99163fc3d322c51b45c098d4bce34bb33 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 15:07:06 +0000
+Subject: [PATCH] tests: two checks that stood behind a comment run again, and
+ the runner refuses such a line (Issues__Send 534)
+
+A comment in the middle of a long line switches off all that follows, and nothing told: in test_policy
+'no faults' since 24 December, in test_file 'a picture of a newer version says so' since 25 December, and
+one in test_device since today. All three pass. tests/run.mjs looks for it before every run, and names the
+file and the line: shown with the three old files.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/run.mjs         | 2 ++
+ tests/test_file.mjs   | 3 ++-
+ tests/test_policy.mjs | 3 ++-
+ 3 files changed, 6 insertions(+), 2 deletions(-)
+
+diff --git a/tests/run.mjs b/tests/run.mjs
+index 71a2ba1e..ca8d2264 100644
+--- a/tests/run.mjs
++++ b/tests/run.mjs
+@@ -50,6 +50,8 @@ function complete() {
+         for (const d of declared) if (!listed.has(d)) wrong.push(`${f} has the part "${d}", and the list has not`)
+         for (const l of listed) if (!declared.has(l)) wrong.push(`the list has "${f}, ${l}", and ${f} has no such part`)
+     }
++    // a comment in the middle of a long line switches off all that follows, and nothing else tells: it happened twice (Issues__Send #534)
++    for (const f of readdirSync(HERE).filter(f => f.endsWith('.mjs'))) readFileSync(path.join(HERE, f), 'utf8').split('\n').forEach((l, i) => { if (/(?:^|\s)\/\/ .*[;)] *(?:await [\w.]+\(|assert[.(])/.test(l.replace(/"(?:[^"\\]|\\.)*"/g, '""'))) wrong.push(`tests/${f}:${i + 1}: a check stands behind a comment and does not run`) })
+     for (const f of [...new Set(all.map(p => p.file)), ...Object.keys(apart)]) if (!files.includes(f)) wrong.push(`there is no tests/test_${f}.mjs`)
+     if (wrong.length) end(`tests/parts.json: ${wrong.join('; ')}`)
+ }
+diff --git a/tests/test_file.mjs b/tests/test_file.mjs
+index 9dfb2c4f..5f5567c0 100644
+--- a/tests/test_file.mjs
++++ b/tests/test_file.mjs
+@@ -231,7 +231,8 @@ if (part('strangers')) {
+     test('what a stranger puts in such a picture: no server, no address, no page; and nothing is asked of anybody', { timeout: 200000 }, async () => {
+         const K = 'k'.repeat(43), v = await visitor(), { page } = v, tries = [`1\nhttps://stranger.example/x\n${K}`, `1\ng.${'a'.repeat(30)}/../x\n${K}`, `1\ng.${'a'.repeat(30)}?x=1\n${K}`, `1\nabcdef123456\n${K}\nmore`, '1\nabcdef123456\nshort', `1\n<img src=x>\n${K}`, `one\nabcdef123456\n${K}`, '']
+         for (const text of tries) { const P = await forge(page, text); v.sent.length = 0; await go(page, '/open/'); await page.waitForLoadState('networkidle'); await give(page, 'drop', P, 'main'); await says(page, '#progress', /not the key of a file that our pages make/); assert.ok(!v.sent.some(s => /stranger|googleapis|\/api\/transfers/.test(s.split(' ')[1])), text) }
+-        const newer = await forge(page, `3\nabcdef123456\n${K}`)          // version 2 is a signed key now (issue 410): a newer one is 3; await go(page, '/open/'); await page.waitForLoadState('networkidle'); await give(page, 'drop', newer, 'main'); await says(page, '#progress', /newer version of our page/)
++        const newer = await forge(page, `3\nabcdef123456\n${K}`)          // version 2 is a signed key now (issue 410): a newer one is 3
++        await go(page, '/open/'); await page.waitForLoadState('networkidle'); await give(page, 'drop', newer, 'main'); await says(page, '#progress', /newer version of our page/)
+         // the same inside a plain secret, with no mark: it is refused, and not shown as a secret
+         const plain = await forge(page, `1\nabcdef123456\n${K}`, { mark: '' }); await go(page, '/secret/'); await page.waitForLoadState('networkidle'); await give(page, 'drop', plain, 'main'); await says(page, '#unknown-why', /It holds the key of a file, but it did not come in one of our pictures/)
+         const secret = await forge(page, 'a made-up secret', { template: '' }); await go(page, '/open/'); await page.waitForLoadState('networkidle'); await give(page, 'drop', secret, 'main'); await says(page, '#progress', /not the key of a file that our pages make/); assert.deepEqual(v.faults, [])
+diff --git a/tests/test_policy.mjs b/tests/test_policy.mjs
+index 9a833b8e..c086fa9f 100644
+--- a/tests/test_policy.mjs
++++ b/tests/test_policy.mjs
+@@ -127,7 +127,8 @@ describe('where the code comes from', { concurrency: 3 }, () => {
+     test('an address that is not ours is refused: the released code runs, a banner says so, and Settings does not take it', async () => {
+         for (const bad of [FAR, FAR + '/v0.1.3', 'https://api.send.sgit.ai.stranger.example/v0.1.3', 'https://api.send.sgit.ai@stranger.example/v0.1.3', 'http://api.send.sgit.ai/v0.1.3', 'https://api.send.sgit.ai/', 'https://api.send.sgit.ai/v0.1.3/../x', 'https://api.send.sgit.ai/v0.1.3?x', 'javascript:alert(1)', 'http://localhost:8788/v0.1.3', 'http://127.0.0.1:8788/v0.1.3']) {
+             const v = await visitor({ storage: { 'send.sgit.ai.api-base': bad } }); await v.page.goto(SITE + '/open/'); await banner(v.page).waitFor(); assert.match(await banner(v.page).innerText(), /an address that we do not accept. We ignored it/, bad); await says(v.page, 'body', /What this page can open/)
+-            assert.ok(v.asked.every(u => u.startsWith(SITE) || u.startsWith(`${pin.host}/${pin.release}/`) || u.startsWith('https://dev.send.sgraph.ai/api/vault/append/')), bad)   // the last: the counter's sealed notes (Issues__Send #206); assert.deepEqual(v.faults, []); await v.context.close()
++            assert.ok(v.asked.every(u => u.startsWith(SITE) || u.startsWith(`${pin.host}/${pin.release}/`) || u.startsWith('https://dev.send.sgraph.ai/api/vault/append/')), bad)          // the last: the counter's sealed notes (Issues__Send #206)
++            assert.deepEqual(v.faults, []); await v.context.close()
+         }
+         const { page } = await visitor(); await page.goto(SITE + '/settings/'); await page.waitForFunction(() => document.querySelector('#loaded').textContent); await page.fill('#api-base', FAR + '/v0.1.3'); await page.click('#settings-form [type=submit]'); await says(page, '#progress', /Nothing was saved/); assert.equal(await page.evaluate(() => localStorage.getItem('send.sgit.ai.api-base')), null)
+         await page.fill('#api-base', ''); await page.selectOption('#endpoint', 'custom'); await page.fill('#custom', 'http://my-server.example'); await page.click('#settings-form [type=submit]'); await says(page, '#progress', /has to start with https/)
+-- 
+2.43.0
+

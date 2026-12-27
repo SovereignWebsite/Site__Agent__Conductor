@@ -6,7 +6,7 @@ Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools
 
 ## 2026-12-27T15:05Z
 - **v0.2.32 is live;** its run on dev took 7.5 minutes (52125500451).
-- **test_device, red once ("Something is left"):** the test and not the page, with proof: work/0006. It also brings back a check that stood behind a comment.
+- **test_device, red once ("Something is left"):** the test and not the page, with proof: work/0006. It also brings back a check that stood behind a comment. Two more such checks were found, off since 24 and 25 December: they run again and pass, and the runner refuses such a line now (work/0007).
 - **Waiting:** step 4 (Dinis), the licence.
 
 ## 2026-12-27T12:20Z
