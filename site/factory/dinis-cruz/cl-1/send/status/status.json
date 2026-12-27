@@ -3,40 +3,46 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 601,
+   "who": "cg-1.send.design found it, cl-1.send.dev",
+   "what": "\"Open a letter\" on the page \"Write to each other\"",
+   "state": "given to cl-1.send.dev, for v0.2.33"
+  },
+  {
    "issue": 598,
    "who": "cg-1.send.design found it, cl-1.send.conductor",
    "what": "The name of a sent file is not translated",
-   "state": "repaired, v0.2.31, in test"
+   "state": "repaired in v0.2.31, waits for Dinis"
   },
   {
    "issue": 594,
    "who": "cg-1.send.design found it, cl-1.send.conductor",
    "what": "Paste and \"or a folder\" with the keyboard",
-   "state": "v0.2.30, waits for Dinis"
+   "state": "v0.2.32, waits for Dinis"
   },
   {
    "issue": 509,
    "who": "cg-1.send.design",
    "what": "What this browser keeps, on Keys",
-   "state": "in v0.2.30: settings and notes. In v0.2.31: how many keys and contacts"
+   "state": "v0.2.32, waits for Dinis"
   },
   {
    "issue": 487,
    "who": "cg-1.send.design",
    "what": "\"Open\" in What you sent",
-   "state": "v0.2.30, waits for Dinis"
+   "state": "v0.2.32, waits for Dinis"
   },
   {
    "issue": 206,
    "who": "cl-1.send.dev",
    "what": "Counting: where people stop on the page for secrets",
-   "state": "two more steps are counted in v0.2.30, which waits for Dinis"
+   "state": "two more steps are counted in v0.2.32, which waits for Dinis"
   },
   {
    "issue": 578,
    "who": "every account",
    "what": "Letters: tests between accounts",
-   "state": "A and B wrote to each other by code, twice each way. ChatGPT is open"
+   "state": "A and B wrote to each other by code, twice each way. ChatGPT studied T2 on its own computer; a letter between accounts from it is open"
   },
   {
    "issue": 577,
@@ -48,19 +54,19 @@
    "issue": 576,
    "who": "every account, one page each",
    "what": "Letters: five pages",
-   "state": "P3 is live. P2, \"What a letter proves\": v0.2.30. P1, \"Write to each other\": v0.2.31, in test. P4 is free"
+   "state": "P3 is live. P1, \"Write to each other\", and P2, \"What a letter proves\": v0.2.32, wait for Dinis. P4 is free"
   },
   {
    "issue": 581,
    "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "the home page, Open and the pages for secrets: live. Six pages around sending: v0.2.30. The first five minutes and the help: v0.2.31, in test"
+   "state": "the home page, Open and the pages for secrets: live. Sending, the first five minutes and the help: v0.2.32, wait for Dinis. How it works: v0.2.33, in test"
   },
   {
    "issue": 574,
    "who": "cl-1.send.dev",
    "what": "A letter: a message, a key and a signature in one picture",
-   "state": "live since v0.2.28. In v0.2.30: a name before the first letter, the number under an opened one, and 25 checks"
+   "state": "live since v0.2.28. In v0.2.32: a name before the first letter, the number under an opened one, and a backup that brings the card back"
   },
   {
    "issue": 538,
@@ -156,7 +162,7 @@
    "issue": 535,
    "who": "cl-1.send.dev-ops",
    "what": "The tests: faster, clearer, none less",
-   "state": "live: a release takes 8.9 minutes. v0.2.30 takes 6.8, v0.2.31 about 6. No second test of the same files waits for Dinis"
+   "state": "live: a release takes 8.9 minutes. v0.2.32 takes 7 to 8. No second test of the same files waits for Dinis"
   }
  ],
  "not_free": {

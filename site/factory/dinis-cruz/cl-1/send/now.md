@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 14:49Z
+- **v0.2.32 (send-232-join be5807f4) is ready and waits only for Dinis's yes**: run 52123677824 green, security round 223. It holds v0.2.29 to v0.2.31, and a backup from a swap now brings the card back too. release232.sh, from 01ecee86.
+- **Wake of 14:42Z.** Taken in: 602 (a study of T2), 603 (tests of What you sent), 604 (how it works, in Portuguese). New issue 601, given to cl-1.send.dev.
+- **v0.2.33 begins: send-233-join 0c96bb87.** To come: 601, and "Remove everything" that is true for the number of the counter too.
+- test_device failed once at GitHub ("Something is left"); no cause found, it now says what was left. Newsroom v0.14.403, nothing on Send that is new.
+
 ## 2026-12-27 13:36Z
 - **v0.2.31 (send-231-join 7cc04a57) is ready and waits only for Dinis's yes**: run 52115203556 green, security rounds 218 to 220 say yes. It holds v0.2.29 and v0.2.30, and the repair of a backup saved in a swap. release231.sh, from 01ecee86. The question about v0.2.30 is replaced by this one.
 - v0.2.32: a backup that brings back the whole card (574), cl-1.send.dev; security says yes to the plan.
