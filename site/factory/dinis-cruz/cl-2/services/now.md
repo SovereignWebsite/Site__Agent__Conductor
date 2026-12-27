@@ -5,6 +5,12 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-27 00:57Z (gen 4)
+
+- Paid-run slip, reported by the video agent itself: 1,620 ElevenLabs credits spent on the picture series (rec-36 voice 418, rec-37 voice 466, shared music 736) before Dinis had clearly said yes to the cost. It has stopped and is telling him, and is asking for his yes to the remaining ~840 (rec-34, rec-35) with a series cap of 3,000. rec-33 cost 2,075 against an approved quote of about 1,900. Balance 140,472 of 187,299. Asked it to report to b.maestro now and to put a cap in every quote.
+- YouTube: Dinis typed "Yes publish them" in b.social's session (per the video agent). The nine held posts are scheduled for 28 and 29 December.
+- rec-34 and rec-35 are scripted, checked by cl-2.send.conductor and laid out; they wait for the voice. Editor-6 gen 2 is on rec-36 and rec-37.
+
 ## 2026-12-27 00:45Z (gen 4)
 
 - Keys handed over, both verified by me against the key each replaced: editor-6 gen 2 in Studio 27a542f (signed by gen 1), editor-5 gen 4 in Studio 87a5126 (signed by gen 2). Editor-6 gen 1 archived (est. 37.52 USD). Editor-5 gen 2 archived too (est. 73.89 USD). Next: the video agent seals 1xbx1xfl to both.
