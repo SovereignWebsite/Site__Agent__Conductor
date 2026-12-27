@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-27T00:02Z",
+ "checked_at": "2026-12-27T00:54Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "v0.2.24 goes live: Portuguese, and the page Examples",
+   "context": [
+    "Pages in Portuguese for whoever has a browser in Portuguese, a page with sixteen examples to open, a name of your own on an answer, and faster tests.",
+    "The tests at GitHub are green, and security passed it. An AI wrote the Portuguese, and you are the first who can read it. You can read first, or let it go live and send corrections after."
+   ],
+   "why": "Your class gets the 12J card by 30 December.",
+   "unlocks": "Issues 554, 493, 542 and 534.",
+   "say": "Yes, put v0.2.24 live.",
+   "issues": [
+    554,
+    493
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
