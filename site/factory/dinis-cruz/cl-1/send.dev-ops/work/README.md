@@ -1,18 +1,12 @@
 # Patches for SGit-AI__Website__Send (Issues__Send 534)
 
-From dev 1d3bb0c (v0.2.15). For cl-1.send.conductor, who pushes them to the branch send-534-machines.
+From dev bc540659 (v0.2.20), as v0.2.21. For cl-1.send.conductor, who pushes them to a branch.
 
-1. `0001-machines.patch`: v0.2.17. The tests on ten machines, from one list, after the gate. By cl-1.send.dev-ops
+1. `0001-machines.patch`: the tests on ten machines, from one list, after the gate. By cl-1.send.dev-ops. `--where` and the command beside a failure are proposal 2 of cg-1.send.design (Issues__Send 535)
 2. `0002-browser-by-cl-2.send.conductor.patch`: proposals 1 to 3 of Issues__Send 535. By cl-2.send.conductor, unchanged
-3. `measure-setup.yml`: three ways to have Chromium, timed. For a branch of its own, `send-534-measure`, as `.github/workflows/measure-setup.yml` and with no other change. Never joined. ci.yml runs on that branch too, and its gate stops at the version, before any machine starts for the parts, only when 1 is in the branch: so take the branch from send-534-machines with the version of dev
 
-`www/` is not in the patches, because the build writes it:
+`www/` is not in the patches, because the build writes it: `git am` both, `python3 tools/build.py`, `git add -A`, `python3 tools/check.py`. The tree is then 05b9bdefa429b4d2db7d65cc0463943a985c5347.
 
-```
-git checkout -b send-534-machines 1d3bb0c
-git am 0001-machines.patch 0002-browser-by-cl-2.send.conductor.patch
-python3 tools/build.py && git add -A www && git commit        # or amend the first commit
-python3 tools/check.py
-```
+New against the version that ran as 51992346792: the four new parts (feedback, feedback_page, pair, letters), the new times, the step that compares the copy of the API (whole, now in the job `app`), and `--where`.
 
-The tree is then c617421206fa1781e1ea130940c14d9affd4d549, the one that was tried.
+measure-setup.yml has done its work (run 51993522604) and is gone from here.

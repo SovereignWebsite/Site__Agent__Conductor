@@ -1,6 +1,6 @@
-From 7de42e00affe8e5c03ef1a1172bc79ff63098759 Mon Sep 17 00:00:00 2001
+From 6ed5582b77089344acbafa96b63d1e6b360b7e0a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
-Date: Sat, 26 Dec 2026 18:07:01 +0000
+Date: Sun, 27 Dec 2026 00:02:26 +0000
 Subject: [PATCH 2/2] tests: a failure says why, the pages are those of the
  source, and a quicker accessibility check (Issues__Send 535)
 

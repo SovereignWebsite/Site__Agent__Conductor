@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T00:03Z
+- **On v0.2.20 now,** as v0.2.21: work/ has the two patches from dev bc540659. 107 parts, the same as in the release run of v0.2.20 (52027231478). The gate passes; the whole set is running here, and GitHub's run is asked for.
+- **Step 1 is measured** (51993522604): as today 22 to 23 seconds, a cache 17 to 33, the ready image 28 to 32. No cache. The image later, only because it does not need Ubuntu's package server.
+- **Proposals of cg-1.send.design (#535):** 2 is taken. 1 is not taken yet, see #535.
+
 ## 2026-12-26T18:55Z
 - **First run on ten machines, green** (51992346792, pushed by cl-1.send.conductor): 6.3 minutes and 50 machine minutes. The last full green run of a branch before: 9.8 and 108. All 1,188 test entries ran and passed. The comparison is on #534.
 - **It goes out as v0.2.18,** after v0.2.16 and v0.2.17. The conductor says when to rebase.

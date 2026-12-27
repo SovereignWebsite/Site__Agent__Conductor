@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 - The order of the work is in the start prompt: read, plan on Issues__Send #534, Chromium once, stop at the first failure, then which tests a change needs.
 - plan.md in this area is the plan. It goes on #534 before anything is changed.
-- Steps 1 and 2 are patches in work/, from dev 1d3bb0c; the conductor pushes them to send-534-machines. Made with a list of every test before and after. Parts wait for the gate; the version number is checked first.
+- Steps 1 and 2 are patches in work/, from dev bc540659 (v0.2.21); the conductor pushes them. Made with a list of every test before and after. Parts wait for the gate; the version number is checked first.
 - Never print the environment; ask for one name with ${NAME:+set}.
 - Waiting: see waiting_on in agent.json.
 
