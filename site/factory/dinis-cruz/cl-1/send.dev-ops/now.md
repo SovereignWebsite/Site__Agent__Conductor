@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T22:47Z
+- **v0.2.35 (send-235-join e67c8f5c):** green at GitHub (52182369895, 7 min 4 s). The whole set runs here.
+- **Fairer shares:** work/two-at-once/0005, for the next version.
+- **To watch:** the scan of the history takes 244 seconds, with 63 commits since dev. It gets shorter when v0.2.33 is released.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-27T21:38Z
 - **The closing head of v0.2.34 (ac8878e9):** green at GitHub (52168778791, 6 min 41 s). Here the app, the storyboards and 125 of 126 parts are green. The red one, the budget of the home page, is a fault of the count and not of the page: work/0015.
 - **For v0.2.35, handed in:** a newer push stops the ten machines of the older run (work/quick-gate/0004; security said yes), and 0015.

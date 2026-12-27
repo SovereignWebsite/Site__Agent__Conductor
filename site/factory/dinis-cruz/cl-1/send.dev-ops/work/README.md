@@ -76,4 +76,8 @@ A newer push to a branch stops the ten machines of the older one. The gate and t
 
 The one red part of the whole set on the closing head of v0.2.34 (125 of 126 here, green at GitHub). The home page has lazy example pictures below the screen. The browser asks for the first two just before or just after the load, and the test counts at the load: 17 files or 19, and the budget is 17. The page of v0.2.33 does the same (11 of 25 visits). The old count was red 4 times of 11 here, and never in the 119 runs at GitHub of 27 December that have it. Now all that is not lazy stands against the same 17, and at most two lazy pictures may come. 32 of 32 good, 24 of them four at a time. Red as they should be: pictures that are not lazy any more, one script more, and more than two lazy pictures.
 
+`two-at-once/0005`, on send-235-join e67c8f5c (v0.2.35). `tests/parts.json` only, and there only the seconds.
+
+The shares of the ten machines came from three runs with the older browser. Now they come from 15 green runs with Chromium 153, each time divided by the speed of its machine (0.74 to 1.32). Reckoned for ten machines of the same speed, the longest has 247 seconds of tests in place of 288, and the middle is 225. The same 127 parts, each on exactly one machine. Not yet tried at GitHub.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

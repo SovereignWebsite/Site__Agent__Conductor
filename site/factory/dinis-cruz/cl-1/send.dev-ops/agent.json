@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "The closing head of v0.2.34 is green at GitHub, and here but for one count of a test that is repaired in work/0015. Next: fairer shares for v0.2.35",
+  "state": "v0.2.35 is green at GitHub, and the whole set runs here. Fairer shares for the ten machines are handed in (work/two-at-once/0005)",
   "waiting_on": [
     {
       "what": "the licence",
@@ -29,5 +29,5 @@
       "since": "2026-12-26T16:20Z"
     }
   ],
-  "updated": "2026-12-27T21:38Z"
+  "updated": "2026-12-27T22:47Z"
 }
