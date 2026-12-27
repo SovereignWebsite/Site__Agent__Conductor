@@ -13,7 +13,7 @@
 | 0007 | `test_google` through `browser.mjs` | 29 and 29 |
 | 0008 | `test_file_picture_page` through `browser.mjs` | 21 and 21 |
 | 0009 | `test_home` through `browser.mjs`; its pages stay as they are published | 78 and 78 |
-| 0010 | `test_home`: the sub-menu is given its moment to close after a finger. On a busy machine 38 of 135 tries were red for no fault, now 0 of 92 | the same |
+| 0010 | `test_home`: a wait for the sub-menu to close after a finger. **This was wrong:** it is a fault of the page, repaired in ../0003, which takes the wait out again | the same |
 | 0011 | `chromium.mjs`: Playwright and Chromium are found and started in one place, also for app, storyboards, policy, obs, file_picture and keyring | the same |
 | 0012 | `test_secret` through `browser.mjs`; it keeps its own record of what the server gets and of what a page tries to keep | the same in all 17 parts |
 

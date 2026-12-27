@@ -1,0 +1,57 @@
+From a4aa27cc990ebf2b3a3a938b6556ba737bb1ee1c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 07:14:56 +0000
+Subject: [PATCH] The menu does not open over the page after a finger
+ (Issues__Send 534)
+
+After a finger the browser tells of a mouse at the same place, and now and then only when the focus has
+moved on. The style sheet opened a group for any mouse over it, so the menu opened again over the page
+and stayed. Now it does that only where the main pointer can hover; with a finger nav.js opens a group.
+On a busy machine 36 of 152 tries had it open right after, and now 0 of 152. The test brings the late mouse every
+time, and the wait that was added on 27 December is out again: it hid this.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_home.mjs     | 5 +++--
+ website/assets/site.css | 7 +++++--
+ 2 files changed, 8 insertions(+), 4 deletions(-)
+
+diff --git a/tests/test_home.mjs b/tests/test_home.mjs
+index 71970744..d98dff32 100644
+--- a/tests/test_home.mjs
++++ b/tests/test_home.mjs
+@@ -316,8 +316,9 @@ describe('look: the menu, no sideways scroll, axe clean', { concurrency: 4, skip
+         // the mouse rests on a title while the keyboard goes on
+         await page.locator('.nl', { hasText: 'Send' }).hover(); await page.waitForSelector('.sub a[href="/vaults/"]'); await last.focus(); for (let i = 0; i < 6 && (f = await focus(page)).inMenu; i++) await press('Tab'); assert.ok(!f.inMenu && f.subs === 0 && f.seen, JSON.stringify(f))
+         await page.mouse.move(5, 700); await page.locator('.nl', { hasText: 'Send' }).hover(); await page.waitForSelector('.sub a[href="/vaults/"]'); await press('Escape'); assert.equal((await focus(page)).subs, 0)
+-        const t = (await visitor({ viewport: { width, height: 800 }, hasTouch: true, isMobile: true })).page; await t.goto(origin + '/'); await t.locator('.nl', { hasText: 'Send' }).tap(); assert.equal((await focus(t)).subs, 1); await t.focus('#got a'); await t.waitForFunction(() => ![...document.querySelectorAll('nav.site .sub')].some(s => s.offsetParent), null, { timeout: 5000 }).catch(() => {}); f = await focus(t);          // it closes a moment after
+-        assert.ok(f.subs === 0 && f.seen, 'after a finger: ' + JSON.stringify(f))
++        const t = (await visitor({ viewport: { width, height: 800 }, hasTouch: true, isMobile: true })).page; await t.goto(origin + '/'); await t.locator('.nl', { hasText: 'Send' }).tap(); assert.equal((await focus(t)).subs, 1); await t.focus('#got a'); f = await focus(t); assert.ok(f.subs === 0 && f.seen, 'after a finger: ' + JSON.stringify(f))
++        // after a finger the browser tells of a mouse at the same place, and now and then only when the focus has moved on
++        const b = await t.locator('.nl', { hasText: 'Send' }).boundingBox(); await t.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await t.waitForTimeout(300); f = await focus(t); assert.ok(f.subs === 0 && f.seen, 'the mouse that comes after a finger: ' + JSON.stringify(f))
+     })
+     test('the menu of a tablet on its side: the first touch opens a group, the second goes to its page; and with the keyboard', async () => {
+         const { page } = await visitor({ viewport: { width: 1180, height: 820 }, hasTouch: true, isMobile: true }); await page.goto(origin + '/'); const group = page.locator('.nl', { hasText: 'Send' }); await group.tap(); assert.ok(await page.isVisible('.sub a[href="/vaults/"]')); assert.equal(page.url(), origin + '/'); await group.tap(); await page.waitForURL('**/send/')
+diff --git a/website/assets/site.css b/website/assets/site.css
+index ce58bbe8..bb2bb8a8 100644
+--- a/website/assets/site.css
++++ b/website/assets/site.css
+@@ -74,8 +74,11 @@ nav.site .ni-theme button.sl small { color: var(--sg-text-muted); display: block
+ nav.site .ni-theme button.sl[aria-pressed="true"] { border-left-color: var(--sg-accent); color: var(--sg-accent); font-weight: 600; }
+ nav.site .sub-note { color: var(--sg-text-muted); font-size: var(--sg-fs-xs); line-height: 1.35; padding: var(--sg-sp-2) var(--sg-sp-3) var(--sg-sp-1); }
+ @container (min-width: 72.5rem) {
+-    nav.site .ni-has:not(.shut):hover > .sub, nav.site .ni-has:not(.shut):focus-within > .sub { display: flex; }
+-    nav.site .ni-has:not(.shut):hover .caret { transform: rotate(180deg); }
++    nav.site .ni-has:not(.shut):focus-within > .sub { display: flex; }
++    @media (hover: hover) {                    /* not after a finger: the browser says "hover" a moment later, and the group would open over the page (nav.js opens it) */
++        nav.site .ni-has:not(.shut):hover > .sub { display: flex; }
++        nav.site .ni-has:not(.shut):hover .caret { transform: rotate(180deg); }
++    }
+     nav.site .row { max-width: 72.5rem; padding: 0 20px; }            /* as wide on every page as on the wide ones */
+     nav.site .nl { font-size: 0.85rem; gap: 4px; } .nav-items { gap: 10px; }   /* ten entries on one row, with wide letters too */
+ }
+-- 
+2.43.0
+

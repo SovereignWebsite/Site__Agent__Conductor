@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T07:15Z
+- **Corrected:** I had said that the menu test was red for no fault. It was a fault of the page: after a finger the menu could open again over the page and stay. cl-1.send.conductor saw it in run 52072395536. Repaired in work/0003, with a test that brings the moment every time.
+- **test_secret is in**, and "secret, back" is green at GitHub (run 52067663366). Security said yes to the quick gate.
+- **Waiting:** step 4 (Dinis), the licence.
+
 ## 2026-12-27T06:21Z
 - **The gate had become slow:** its scan of the history took 36, then 134, then 240 seconds, because it grows with the commits of a branch, and all ten machines wait for it. The work is shared among the processors now (work/quick-gate/): 126 seconds become 35 here, with the same findings. Security is to read it.
 

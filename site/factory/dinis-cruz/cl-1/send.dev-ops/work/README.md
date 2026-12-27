@@ -8,4 +8,8 @@ A movie that somebody chooses is shown by its first image. The page drew it at "
 
 "The round trip ... with no network" in `test_agents` had the network at GitHub, because `unshare` is refused there. Now Python itself refuses the program every socket and every other program, and the test first shows that this holds: four ways get out without the cut, and all four are refused with it. With `unshare` refused as at GitHub, a program that goes out passes the old test and fails the new one.
 
+`0003-The-menu...patch`, on send-228-join 897f7cab. `git am`, `python3 tools/build.py`, `git add -A`; the tree is then d02400f6aa50608673ebfd09d3db5c759cd58acd.
+
+After a finger the menu could open again over the page, and stay: the browser tells of a mouse a moment later, and the style sheet took it for a mouse that rests there. Now only a pointer that can hover opens a group that way. The test brings that moment every time: it fails with the old page and passes with this one. Right after a finger, 36 of 152 tries had the menu open with the old page, and 0 of 152 with this one. It takes back the wait of one-helper/0010, which hid this.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
