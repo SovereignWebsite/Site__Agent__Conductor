@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T17:09Z
+- **Read:** the principles of Send, of 27 December 2026, and the article behind them. They come before each task.
+- **New test:** two identities in two tabs of one browser swap keys and write to each other (work/0011). And test_examples waits until a page has come (work/0010).
+- **0008 and 0009 are in send-233-join.**
+- **Waiting:** step 4 (Dinis), the licence.
+
 ## 2026-12-27T16:43Z
 - **The lost picture:** work/0008 is corrected (a page can drop its own note), and waits for the word of security on the added part.
 - **test_swap, the slow API:** the test and not the page, with proof: work/0009. I had first blamed a commit wrongly: that test cannot run alone, because it needs the card of the tests before it.

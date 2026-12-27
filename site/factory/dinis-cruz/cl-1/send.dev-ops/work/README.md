@@ -36,4 +36,10 @@ A picture that somebody gives the home page goes on to /open/ or /secret/ with a
 
 "From the drop to the swap there is always a sign that moves" was red now and then on a busy machine. The page is right: in a red run it showed the sign in every one of 1,475 frames. The test asked two questions from outside, and the swap came between them. Now the page looks at every frame itself, which is stricter: a gap of 40 ms is found.
 
+`0010-test_examples...patch` and `0011-tests-two-identities...patch`, on send-233-join df3803b6. Tests only; the tree after both is a0f3104439df6901a2432c8f75c3ccf4da81f771.
+
+0010: a loop went on when a page was asked for, and the page then stopped the next one (run 52140223271). Now it waits until the page has come: 0 of 916 tries were stopped.
+
+0011: `test_two_tabs`, new. Two identities of one person in two tabs of one browser swap keys and write to each other, both ways, after the [principles of Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md). When a tab follows the other one, six of its seven tests fail.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
