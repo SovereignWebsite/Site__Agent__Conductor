@@ -4,7 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
-## 2026-12-27 18:47Z
+## 2026-12-27 20:44Z
+- **v0.2.33 waits only for the yes of Dinis** (asked since 18:46Z): send-233-join d45b5b42, GitHub 52153393145 green, 124 of 124 parts green in Chromium 153, security round 236. release233.sh is ready. Its deploy still tests with Chromium 141: the 50 MB check can go red on a good page (2 of 15 runs); then run it again.
+- **v0.2.34 is closed at send-234-join ac8878e9**: an identity as one file (605 F), the key of a tab identity for the life of the tab, one rule for names, 608, the bug bounty in Portuguese, a lost press on /learn/letters/ (live fault), Remove everything and the number of the counter, Playwright 1.63.0, the scan of the history beside the machines. Security yes at 1bf7519d; the last commit, the whole set and GitHub (52168778791) are running. After v0.2.33 is live: rebase on dev, mark released, keep list, then ask.
+- v0.2.35: plan for 605 E (Google Drive), by cl-1.send.dev; fairer shares of the tests and a stricter 50 MB limit, by cl-1.send.dev-ops.
+- Open with Dinis: v0.2.33, the design of the user area, the exception for signatures in GitHub-Issues-FS.
+
+## 2026-12-27 18:44Z
 - **Wake of 18:42Z.** Two pull requests of cl-2.send.conductor taken in (612: the design of the user area by the nine principles; 613: 608, and the bug bounty in Portuguese, both for v0.2.34). No new issue without a folder. Newsroom still v0.14.405.
 - **v0.2.33 is closed at send-233-join d45b5b42.** Security says yes to that commit (round 236). GitHub runs it (52153393145), cl-1.send.dev-ops runs the whole set. Then release233.sh, only on the yes of Dinis.
 - Found on the way: loadApi gave the API to a second caller before the identity was known (live in v0.2.32: the page can fail, never the wrong identity); repaired. The picture of an access key that never came at GitHub is Chromium 141, not our page; a newer Playwright is a patch of cl-1.send.dev-ops (work/browser/0001), for a trial branch after security read it.
