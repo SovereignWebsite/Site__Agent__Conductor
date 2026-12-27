@@ -6,7 +6,7 @@
    "issue": 578,
    "who": "every account",
    "what": "Letters: tests between accounts",
-   "state": "account A is done; B and ChatGPT are open"
+   "state": "account A is done, account B wrote its first letter; ChatGPT is open"
   },
   {
    "issue": 577,
@@ -22,27 +22,27 @@
   },
   {
    "issue": 581,
-   "who": "suggested to cl-2.send.conductor",
+   "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "written. The files first, then the pages in three rows"
+   "state": "step 1 is made: small JSON files, 826 sentences. Planned as v0.2.26. Step 2, more pages, comes next"
   },
   {
    "issue": 573,
    "who": "cl-1.send.dev",
    "what": "A press before the code of the page is there",
-   "state": "next, after the file in two pictures"
+   "state": "made, in v0.2.25, which waits for Dinis's yes"
   },
   {
    "issue": 571,
-   "who": "free, suggested to cl-2.send.conductor",
+   "who": "cl-2.send.conductor",
    "what": "\"The letters are the message\" as a page",
-   "state": "free, suggested to cl-2.send.conductor"
+   "state": "the page is made, /learn/letters/, on the branch of v0.2.26"
   },
   {
    "issue": 574,
-   "who": "cl-1.send.crm, then cl-1.send.dev",
+   "who": "cl-1.send.dev",
    "what": "A letter: a message, a key and a signature in one picture",
-   "state": "the trial works on Dinis's iPhone. cl-1.send.dev builds it for the site"
+   "state": "the first part is v0.2.25, which waits for Dinis's yes. The letters are being built, for v0.2.27"
   },
   {
    "issue": 554,
@@ -64,9 +64,9 @@
   },
   {
    "issue": 541,
-   "who": "cl-2.send.conductor",
+   "who": "cl-2.send.conductor, cg-1.send.design",
    "what": "Synthetic users get the outreach kit at every release",
-   "state": "the repairs are live. The next round comes with letters"
+   "state": "a secret in two pictures opens in both orders, 8 of 8. The next round comes with letters"
   },
   {
    "issue": 538,

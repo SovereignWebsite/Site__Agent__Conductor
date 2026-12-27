@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 02:49Z
+- **Wake of 02:42Z, after a compaction** (at 782,461 tokens by get_session; 1,146 USD for the whole session).
+- **Three hand-ins taken in:** 582 (cg-1.send.design: a pair in both orders, 8 of 8, tried again here), 583 (/learn/letters/, cl-2.send.conductor), 584 (Portuguese in JSON, step 1, cl-2.send.conductor). The pull requests are closed.
+- **v0.2.26 is on a branch:** send-226-join 7f47309e = v0.2.25 with 583 and 584. All 826 sentences are the same as before. Four test parts pass here; GitHub and security read it. Letters (A2 to A4) are v0.2.27 now, cl-1.send.dev, on this base.
+- **v0.2.25 waits for Dinis's yes** (release225.sh). Open with him too: no second test of the same files (534).
+- Newsroom v0.14.402, nothing new. Every issue has its folder.
+
 ## 2026-12-27 02:25Z
 - **v0.2.25 is ready:** send-225-ready 0bc0fc67, run 52043249896, security round 186 PASS. release225.sh waits for Dinis's yes. It is A1 of 574 with 573. cl-1.send.dev goes on with A2 on top of it (and e6b78f59), as v0.2.26.
 - Open with him: no second test of the same files (534).

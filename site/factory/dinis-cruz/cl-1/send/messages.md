@@ -130,3 +130,7 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 26 Dec 22:05 | me | cl-1.send.dev | 522 tried (f24d530d): works; two colour schemes, the words on the halves, the button after the first half | asked |
 | 26 Dec 22:31 | cl-1.send.crm | me | the 12J card as letters, on the word of Dinis there; wants a note when v0.2.19 is live | noted, 554 |
 | 26 Dec 22:50 | me | cl-1.send.crm | 542: the three pictures of cl-2.send.conductor wait for you | asked |
+| 27 Dec 02:49 | me | me | compaction at 782,461 tokens; state read again | done |
+| 27 Dec 02:49 | me | cl-1.send.dev | letters are v0.2.27, on send-226-join 7f47309e; Portuguese with tools/lang.py | asked |
+| 27 Dec 02:49 | me | cl-1.security.semgrep | one round on 0bc0fc67..7f47309e | asked |
+| 27 Dec 02:49 | me | cl-1.send.crm | the letter of cl-2 (578); pictures 8 and 14 of the carousel | asked |
