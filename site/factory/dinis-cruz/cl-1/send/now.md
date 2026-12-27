@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 10:52Z
+- **Wake of 10:42Z.** Taken in: 596 (cg-1.send.design, what this browser keeps) and 597 (cl-2.send.conductor, three more pages in Portuguese). No new issues. v0.2.29 = send-229-join 948b06e0, at GitHub and with security.
+- **cl-1.send.crm tried the letters live:** they work. Two repairs with cl-1.send.dev: a name before the first letter, and the number under an opened letter. The switch for the names on the envelope stays off at first: Dinis has not said it in plain words, cl-1.send.crm asks him.
+- cl-1.send.dev had said twice that the 25 checks were begun, and they were not; it writes them after the two repairs.
+- Newsroom v0.14.402, nothing new.
+
 ## 2026-12-27 10:46Z
 - **v0.2.28 is live** (dev 01ecee86, run 52095408129, about 10:41Z), after Dinis: "Yes" (10:31:30Z, event 22daf7fa-7e15-8b67-aa2e-0f60fcfa74c6), to the question that also named about 920 Portuguese sentences he has not read, and that a browser in Portuguese is led to /pt/.
 - Looked at live: 16 pages, a letter there and back, a browser with no key, a secret and the way back to English on /pt/, a card, pictures out of the vault, the menu after a finger, 35 of 35 cards of letters. Not tried: a real phone, Safari.

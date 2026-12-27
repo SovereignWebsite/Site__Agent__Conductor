@@ -9,6 +9,12 @@
    "state": "repaired, v0.2.29, in test"
   },
   {
+   "issue": 509,
+   "who": "cg-1.send.design",
+   "what": "What this browser keeps, on Keys",
+   "state": "v0.2.29, in test"
+  },
+  {
    "issue": 487,
    "who": "cg-1.send.design",
    "what": "\"Open\" in What you sent",
@@ -42,13 +48,13 @@
    "issue": 581,
    "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "the home page, Open and the pages for secrets: live. Send, keys and contacts: v0.2.29. Next: what you sent, settings and vaults"
+   "state": "the home page, Open and the pages for secrets: live. Six more pages around sending: v0.2.29, in test. Next: /learn/ and the cards"
   },
   {
    "issue": 574,
    "who": "cl-1.send.dev",
    "what": "A letter: a message, a key and a signature in one picture",
-   "state": "live since v0.2.28. Open: 25 checks on the pages, agent.py, and a try on a real phone"
+   "state": "live since v0.2.28. For v0.2.29: a name before the first letter, the number under an opened one, then 25 checks"
   },
   {
    "issue": 538,
