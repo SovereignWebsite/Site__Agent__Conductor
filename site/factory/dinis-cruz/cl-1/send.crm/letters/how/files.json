@@ -1,0 +1,99 @@
+{
+ "note": "The files of this page, in a public vault. The read key is published on purpose. The key that can write is not here.",
+ "endpoint": "https://dev.send.sgraph.ai",
+ "key": "sgit_public_read_c8ad5a83dc50e7f7110e1b76bd54c9b989606a04511fc84caaee53189707a8d1:ieyp58vk",
+ "files": {
+  "letters/open-this-one.png": {
+   "bytes": 252380,
+   "sha256": "6e37b0956138cd3e0c56d21d121c8a8b52ee5142a168a3d8326bad51c8458e08"
+  },
+  "letters/pages/01.webp": {
+   "bytes": 114290,
+   "sha256": "4afd7f2e534495674097aa3eb8b8d0b4a339a3370570f1972272437325511261"
+  },
+  "letters/pages/02.webp": {
+   "bytes": 203152,
+   "sha256": "2a593943c33dc53dd798e7ba748bb44c8a85cbeed9ba450d1f186c36a41a53e9"
+  },
+  "letters/pages/03.webp": {
+   "bytes": 91382,
+   "sha256": "f282a675785409a2c8a3f6fd56bb3a8741f6d4ea96958aec2ae2fa489ff97f70"
+  },
+  "letters/pages/04.webp": {
+   "bytes": 48476,
+   "sha256": "73deea35d481003c4cb63fbd6b8e623c01ee69ef4bd3574e7b9427866c301bb7"
+  },
+  "letters/pages/05.webp": {
+   "bytes": 117934,
+   "sha256": "b5dded917d6ebcc5b04d93796337070040cc63d023e71328b36ba6bd62e94f1b"
+  },
+  "letters/pages/06.webp": {
+   "bytes": 92978,
+   "sha256": "b74e0240f389897b8a04934743f0bf07ee604dcaebf86b966c3585756433708a"
+  },
+  "letters/pages/07.webp": {
+   "bytes": 106580,
+   "sha256": "10dbc8da7b56bfdbfc1a9ce5471c77f522374894a9ac50e0b371df43fc0851be"
+  },
+  "letters/pages/08.webp": {
+   "bytes": 112046,
+   "sha256": "4fc83358e4cb73c807f2d0da2b7a108b8729c2ba5578a038fbed647f9f2361f6"
+  },
+  "letters/pages/09.webp": {
+   "bytes": 113064,
+   "sha256": "b844eb2c632f7212f0167847c0e83c50fbfc00c14dbcf8922ca8c7f5d88199ec"
+  },
+  "letters/pages/10.webp": {
+   "bytes": 63012,
+   "sha256": "7452c6e99a92676be7590e8056d2802837e3f59c931ae914fb6210cf0c050679"
+  },
+  "letters/pages/11.webp": {
+   "bytes": 139142,
+   "sha256": "3f5460eeabc0a952a9408202422b2c8fb285bfa741a480d38971956423afed45"
+  },
+  "letters/pages/12.webp": {
+   "bytes": 101788,
+   "sha256": "cf1d245811ce3b2963686a91e37d3f7faebbac7ac8d3a484537d4ce524ad3e73"
+  },
+  "letters/pages/13.webp": {
+   "bytes": 79526,
+   "sha256": "8dc9ada8f9630e7e540e70b79f0dc196c030dfefee710160f779a480b9b76977"
+  },
+  "letters/pages/14.webp": {
+   "bytes": 78356,
+   "sha256": "339c85e8961ab3b09ee72c005218d4f88f17b679096e55770e9aaeb035f98c79"
+  },
+  "letters/pages/15.webp": {
+   "bytes": 62012,
+   "sha256": "8ca195e1cdd59b1f88d2bc729e715311346e41da985d7e630b763f356a93df94"
+  },
+  "letters/pages/16.webp": {
+   "bytes": 200100,
+   "sha256": "2c76f7a60a652af23985d40e5f37bf5659a28957180d55807216fa3246f5ae72"
+  },
+  "letters/pages/17.webp": {
+   "bytes": 117008,
+   "sha256": "3970adcf8feca3f42eaef52ab7aa0b26f684f648d4712ce31060b3c0fdcd258d"
+  },
+  "letters/parts/the-letters-are-the-message.pdf.00": {
+   "bytes": 3000000,
+   "sha256": "26796e1f325672cf5d97aa8e26ce5699980ba07508b8d748233a58f5d48a3dc7"
+  },
+  "letters/parts/the-letters-are-the-message.pdf.01": {
+   "bytes": 3000000,
+   "sha256": "678a59dfd0dc7754d5f2cd6e15d5bcb76e58e4b0f2ae88fd5a94d164fbd6ed07"
+  },
+  "letters/parts/the-letters-are-the-message.pdf.02": {
+   "bytes": 3000000,
+   "sha256": "dc84192fd1e1a946ebc386a3a8d0fc09b8f2e7e53e9db7f3195e59560e8fb0e2"
+  },
+  "letters/parts/the-letters-are-the-message.pdf.03": {
+   "bytes": 1663345,
+   "sha256": "46903cdb12feb48203cd2ef3fa735d60d810392e11c622b474017b4d39147a93"
+  },
+  "letters/the-letters-are-the-message.pdf": {
+   "bytes": 10663345,
+   "sha256": "b79b592b6da3bf07a61f454fb24b94427cd8d63b5ba167149d304568ec647a7c"
+  }
+ }
+}

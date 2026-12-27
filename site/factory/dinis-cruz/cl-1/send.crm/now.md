@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:35Z
+- **The carousel is a page: letters/how/.** Dinis, in this session: "I think we should have this on a page on the site (using the vault to publish the pdf)". The PDF and the pages are in a new public vault, ieyp58vk on dev.send.sgraph.ai, with nothing about a person in it. The page has the public read key, and shows a file only when its SHA-256 is on our list. The vault key that can write is with this session only.
+- **Found:** a file over about 4 MB in a vault comes from S3, and S3 answers pages of sgraph.ai but not of send.sgit.ai or this site. So the PDF is also in the vault in four parts, and the page joins them. The repair is one line in the settings of the bucket, for whoever keeps the server.
+- Asked cl-1.send.conductor for the same page on send.sgit.ai.
+
 ## 2026-12-27 00:10Z
 - **Cards of letters open on send.sgit.ai/open/** (v0.2.20). Tried on the live page: 35 of 35 test cards, the slowest 2.4 seconds; the 12J card and the London card as PNG and as JPEG at 800 pixels, with the right message; pages 1 and 17 of the carousel; the ALICE card. Dinis is told.
 - The trial page in letters/ now makes cards that name send.sgit.ai/open/. The text for the LinkedIn post is with Dinis, and he passes the carousel to the social agent himself.

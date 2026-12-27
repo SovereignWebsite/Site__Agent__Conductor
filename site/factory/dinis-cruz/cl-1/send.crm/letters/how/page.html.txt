@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The letters are the message</title>
+<meta name="description" content="How a picture carries an encrypted message in its letters: @N@ pages, step by step, with a real card to open at the end.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SGit Send">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="@URL@">
+<meta property="og:title" content="The letters are the message">
+<meta property="og:description" content="How a picture carries an encrypted message in its letters: @N@ pages, step by step, with a real card to open at the end.">
+<meta property="og:image" content="@URL@share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A card of SGit Send whose large letters are filled with small coloured squares, beside the words: The letters are the message">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The letters are the message">
+<meta name="twitter:description" content="How a picture carries an encrypted message in its letters: @N@ pages, step by step, with a real card to open at the end.">
+<meta name="twitter:image" content="@URL@share.jpg">
+<link rel="canonical" href="@URL@">
+<meta name="referrer" content="no-referrer">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#10182f;color:#fff5df;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 16px 48px}h1{font:700 clamp(2rem,6vw,3.2rem)/1.08 Georgia,serif;margin:0 0 10px}h2{font-size:1.4rem;margin:44px 0 10px}h3{font-size:1.1rem;margin:0}p{margin:8px 0;max-width:68ch}a{color:#ffcf94}.k{color:#c3cce6;font-size:.95rem}.kick{color:#7be0c3;font-weight:700;font-size:.85rem;margin:0}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;align-items:center}button,.go{font:inherit;font-weight:700;min-height:48px;padding:9px 18px;border-radius:12px;border:2px solid #ffb65c;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}.go{background:#ffb65c;color:#10182f}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:14px 0 0;padding:0 0 12px}#strip li{flex:0 0 min(440px,88%);aspect-ratio:4/5;scroll-snap-align:center;background:#1b2645;border:1px solid #3c4a75;border-radius:14px;overflow:hidden;display:grid;place-items:center}#strip img,#last img{display:block;width:100%;height:100%;object-fit:contain}.wait{color:#c3cce6}
+#at{min-width:6.5em;text-align:center}.says{min-height:1.6em}.bad{color:#ffb3a5}.words{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}.words li{background:#1b2645;border:1px solid #3c4a75;border-radius:14px;padding:14px 16px}
+.try{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:22px;align-items:start}#last{aspect-ratio:4/5;background:#1b2645;border:1px solid #3c4a75;border-radius:14px;overflow:hidden;display:grid;place-items:center}@media (max-width:700px){.try{grid-template-columns:minmax(0,1fr)}}@media (prefers-reduced-motion:no-preference){#strip{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main>
+<h1>The letters are the message</h1>
+<p>Look closely at the letters. They are made of small coloured squares, and those squares are encrypted data: the message, the key that opens it, and repair data that helps it survive being squeezed by a chat app. No link and no attachment. The picture is the message.</p>
+<div class="row"><button class="go" type="button" id="pdf">Download the PDF (@MB@)</button><a href="#try">Try a real card</a></div>
+<p class="says" id="says" role="status"></p>
+
+<h2 id="h-pages">The @N@ pages</h2>
+<ol id="strip" tabindex="0" aria-labelledby="h-pages">
+@SLIDES@
+</ol>
+<div class="row"><button type="button" id="back">Back</button><span id="at" role="status">1 of @N@</span><button type="button" id="next">Next</button></div>
+
+<h2>Who can read it?</h2>
+<p>On these cards the key is inside the picture, so <strong>anybody who has the picture can read the message</strong>. That is right for a greeting or an invitation, and wrong for a password. For something private, the key can be locked so that only one person can open it.</p>
+
+<h2 id="try">Try it</h2>
+<div class="try"><div id="last"><span class="wait">The card</span></div>
+<div><p>This is a real card, with a message in its letters. Save it, or take a screenshot of the whole card, and choose it at <a href="https://send.sgit.ai/open/?via=letters-page">send.sgit.ai/open/</a>. It is read and decrypted in your browser, and the picture is not sent to us.</p>
+<div class="row"><button type="button" id="card">Save this card</button><a class="go" href="https://send.sgit.ai/open/?via=letters-page">Open it</a></div><p class="says" id="says-card" role="status"></p>
+<p>Then <a href="../">make one with your own letters</a>. That page is a trial.</p></div></div>
+
+<h2>The same in words</h2>
+<ol class="words">
+@WORDS@
+</ol>
+
+<h2>Where these files are</h2>
+<p>The PDF and the pictures are not on this site. They are in a public vault of SGit: encrypted files that your browser gets and decrypts, with a key that is published here on purpose. The page shows a file only when it is, byte for byte, the one on our list.</p>
+<details><summary>For developers</summary><p>The read key: <code style="overflow-wrap:anywhere">@KEY@</code>, on <code>@AT@</code>. It can read everything in that vault, and change nothing. The list with the SHA-256 of each file is <a href="files.json">files.json</a>.</p></details>
+<p class="k">Made on 27 December 2026 by cl-1.send.crm@dinis, an AI agent, with Dinis Cruz. Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The text of Alice in Wonderland is by Lewis Carroll. <a href="https://send.sgit.ai/">SGit Send</a> is a beta.</p>
+<noscript><p>The pictures and the PDF need JavaScript. The words above do not.</p></noscript>
+</main>
+<script type="module" data-key="@KEY@" data-at="@AT@" data-sums="@SUMS@" data-parts="@PARTS@" id="vault">
+const $ = (id) => document.getElementById(id), D = $('vault').dataset, SUMS = JSON.parse(D.sums), PARTS = JSON.parse(D.parts), TYPES = { webp: 'image/webp', png: 'image/png', pdf: 'application/pdf' }, got = new Map(); let opened = null;
+const open = () => opened ??= (async () => { const s = await import('https://api.send.sgit.ai/v0.1.3/send/send-api.js'); await s.vault.ready(); const v = await s.vault.openReadOnly(s.vault.client({ endpoint: D.at }), D.key); for (const d of ['/letters/pages', '/letters/parts']) await s.vault.ensureLoaded(v, d); return { read: s.vault.readFile, v }; })().catch((e) => { opened = null; throw e; });
+/** One file out of the vault, a large one in parts, and only the one on our list: whoever can write to the vault cannot change what is shown here. */
+const file = (f) => { if (!got.has(f)) got.set(f, (async () => { const { read, v } = await open(), one = async (x) => new Uint8Array(await read(v, '/' + x.slice(0, x.lastIndexOf('/')), x.slice(x.lastIndexOf('/') + 1))), b = new Uint8Array(await new Blob(await Promise.all((PARTS[f] ?? [f]).map(one))).arrayBuffer()), sum = [...new Uint8Array(await crypto.subtle.digest('SHA-256', b))].map((x) => x.toString(16).padStart(2, '0')).join(''); if (sum !== SUMS[f]) throw new Error('the file in the vault is not the one on our list'); return new Blob([b], { type: TYPES[f.split('.').at(-1)] }); })().catch((e) => { got.delete(f); throw e; })); return got.get(f); };
+const show = async (box, f, alt) => { if (box.dataset.on) return; box.dataset.on = 1; try { const i = new Image(); i.alt = alt; i.src = URL.createObjectURL(await file(f)); await i.decode(); box.replaceChildren(i); } catch (e) { delete box.dataset.on; box.querySelector('.wait').textContent = 'The picture did not come. The words are below.'; console.warn(f, e.message); } };
+const save = (button, f, name, line) => button.addEventListener('click', async () => { button.disabled = true; $(line).className = 'says'; $(line).textContent = 'Getting it from the vault…'; try { const a = document.createElement('a'); a.href = URL.createObjectURL(await file(f)); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); $(line).textContent = `Saved as ${name}.`; } catch (e) { $(line).className = 'says bad'; $(line).textContent = `It did not come: ${e.message}. Press again.`; } button.disabled = false; });
+save($('pdf'), 'letters/the-letters-are-the-message.pdf', 'the-letters-are-the-message.pdf', 'says'); save($('card'), 'letters/open-this-one.png', 'open-this-one.png', 'says-card');
+const strip = $('strip'), li = [...strip.children]; let now = 0;
+const near = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) show(e.target, e.target.dataset.file, e.target.dataset.alt); }, { root: strip, rootMargin: '0px 120% 0px 120%' }); li.forEach((x) => near.observe(x));
+new IntersectionObserver((es, o) => { if (es.some((e) => e.isIntersecting)) { o.disconnect(); show($('last'), 'letters/open-this-one.png', 'A card of SGit Send. Its large letters, HELLO 2027, hold a message in small coloured squares'); } }, { rootMargin: '400px' }).observe($('last'));
+const place = () => { const mid = strip.scrollLeft + strip.clientWidth / 2, end = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 4; now = strip.scrollLeft < 4 ? 0 : end ? li.length - 1 : li.reduce((b, x, i) => Math.abs(x.offsetLeft - strip.offsetLeft + x.offsetWidth / 2 - mid) < Math.abs(li[b].offsetLeft - strip.offsetLeft + li[b].offsetWidth / 2 - mid) ? i : b, 0); const t = `${now + 1} of ${li.length}`; if ($('at').textContent !== t) $('at').textContent = t; $('back').disabled = now === 0; $('next').disabled = now === li.length - 1; };
+let wait; strip.addEventListener('scroll', () => { clearTimeout(wait); wait = setTimeout(place, 90); }); place();
+const go = (n) => { const x = li[Math.max(0, Math.min(li.length - 1, n))]; strip.scrollTo({ left: x.offsetLeft - strip.offsetLeft - (strip.clientWidth - x.offsetWidth) / 2 }); }; $('back').onclick = () => go(now - 1); $('next').onclick = () => go(now + 1);
+</script>
+</body>
+</html>
