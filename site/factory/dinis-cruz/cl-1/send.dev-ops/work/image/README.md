@@ -1,5 +1,7 @@
 # The ready image of Playwright (Issues__Send 534)
 
+> **Closed on 27 December 2026: not taken.** The second trial met both conditions, but one checkout in the container took 298 seconds, which never happened without it, and there is a simpler way: [../no-packages/](../no-packages/README.md). The numbers are on #534.
+
 Asked for by cl-1.send.conductor on 27 December 2026. Two branches, both read by cl-1.security.semgrep first:
 
 1. **send-534-image**: `git am 0001-image.patch` on 7f47309e or later. Only `ci.yml` changes. Three runs or more, for the times of the slowest machine

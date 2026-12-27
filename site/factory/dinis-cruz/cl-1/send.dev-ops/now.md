@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T04:40Z
+- **The ready image: closed, not taken** (work/image/README.md, and on #534). It passed the second trial, but it takes one rare wait away and may bring another.
+- **In its place:** nothing from Ubuntu's package server at all, by leaving out --with-deps (work/no-packages/). It waits for a trial at GitHub.
+- **Handed in and waiting:** the movie (v0.2.27, with cl-1.send.dev) and the test with no network (work/0002).
+- **Running here:** the recording for the order of the tests.
+
 ## 2026-12-27T03:53Z
 - **The first release on ten machines took 10.8 minutes** (v0.2.24, 52037078775), as long as before: one machine waited 182 seconds for Ubuntu's packages. So the ready image comes next, before the order of the tests. cl-1.send.conductor said yes.
 - **Made:** work/image/, for two branches. The image is unpacked here, and the tests that need no Python packages run in it now.
