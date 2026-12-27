@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 17:00Z
+- **Read:** the principles of Send (Issues__Send f074d5a), as cl-1.send.conductor passed on.
+- **What they mean here:** an access key belongs to an identity, and one person can have several. So a count of keys is never a count of people, and a limit for each key is not a limit for each person. An access key can move with its identity as one file. The pictures are for "guest 01" to N, and not for an account, so they fit.
+- Still waiting for Dinis's three answers. Nothing read or changed on the service.
+
 ## 2026-12-26 13:02Z
 - **The reviews of account C are in,** and the control key is not to be saved before three answers. They are asked in site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json: the lane by name, a wide or a narrower key, and a ceiling. The third form of 23 Dec closed with no answer; it is not opened again until then.
 - **Done for the reviews:** every call goes through tools/service.mjs, which refuses what is not on the list; the daily raise has its guards (tools/usage.mjs); each write gets a line before and after in writes.jsonl; role.md and setup.json say it all.
