@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "How it works in Portuguese is handed in; the pages about security are next. The voice of the films waits for a yes",
+  "state": "The four films have the voice of Ian. Next: a design for making and opening a card, and for the user area",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -42,11 +42,6 @@
       "since": "2026-12-23T19:43Z"
     },
     {
-      "what": "his yes to the voice of the four films (#501)",
-      "who": "Dinis",
-      "since": "2026-12-26T16:31Z"
-    },
-    {
       "what": "which way is chosen first for a file: a picture or Google Drive (#541)",
       "who": "Dinis",
       "since": "2026-12-26T17:57Z"
@@ -57,16 +52,28 @@
       "since": "2026-12-27T04:54Z"
     },
     {
-      "what": "review of pull request 604",
+      "what": "review of pull request 609",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-27T13:49Z"
+      "since": "2026-12-27T15:21Z"
+    },
+    {
+      "what": "may the four films with a voice be posted (#501)",
+      "who": "Dinis",
+      "since": "2026-12-27T15:25Z"
+    },
+    {
+      "what": "the film Cards in action, rec-38 (#525)",
+      "who": "cl-2.services.video",
+      "since": "2026-12-27T15:13Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-27T13:52Z",
+  "updated": "2026-12-27T15:25Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#581, step 2 (604)",
+    "#606",
+    "#605, piece B",
+    "#501 (609)",
     "#578, T1"
   ],
   "synthetic_users": [
