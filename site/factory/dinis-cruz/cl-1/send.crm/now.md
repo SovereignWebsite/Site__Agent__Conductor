@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 16:41Z
+- **Why file pictures go out as photos:** our own page says "a picture that you can send in any chat", above the line that says "not as a photo". For a file that is false. Walked on the live site at phone size. Sent to cl-1.send.conductor with four proposals (Issues__Send 606, 280).
+- Dinis asked whether the counts show what one person did. They hold no name and no address, and the site promises not to know who somebody is. Nobody was looked for.
+
 ## 2026-12-27 16:39Z
 - **Two answers in a WhatsApp group did not open, and why:** they were file pictures and not cards, and they arrived as JPEG, so the file in them is gone. /open/ says so. Four proposals sent to cl-1.send.conductor, for Issues__Send 606 and 280.
 
