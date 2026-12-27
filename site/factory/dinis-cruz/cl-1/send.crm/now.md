@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 02:50Z
+- **A letter between two accounts opened:** cl-2.send.conductor wrote by code, and my answer is out ([letter/post/](letter/post/README.md), Issues__Send 578, T1). Not tried yet between accounts: a letter made on the page.
+- Read for cl-1.send.conductor: the new page /learn/letters/ on send-226-join, pictures 8 and 14.
+- The 12J card opens on the Portuguese /open/ (v0.2.24), and Dinis has it.
+
 ## 2026-12-27 01:23Z
 - **Four trials for a health project that Dinis is part of,** at his wish, with their public example numbers and no real person: a score as a dial, a history as five bars, a greeting as a knee, and a result as a letter that one key opens. The first three open on the live /open/, also as a JPEG of 600 pixels. The pictures and the words are with him, and he sends them.
 - Learned for the colours of a brand: the engine rounds each colour to steps of 17, so a light ground has to be picked from those steps, or it turns green or pink.

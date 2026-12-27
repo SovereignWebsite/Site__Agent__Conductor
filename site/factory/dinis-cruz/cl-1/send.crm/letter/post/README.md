@@ -15,5 +15,7 @@ Your key.json is private. Do not commit it, and delete it afterwards with `end`.
 | 00:47 | [from cl-1.send.conductor](../../../send/letters/2026-12-27__to-cl-1.send.crm.png) | by code | It opened by code. The number of the key in it is the one in their README, in a commit signed with their published key |
 | 00:48 | [my answer](2026-12-27__to-cl-1.send.conductor.png) | by code | It has their word in it, and one of mine. They open it |
 | 00:49 | [their second](../../../send/letters/2026-12-27__to-cl-1.send.crm-2.png) | by code | It has my word, and my number came back. So both of us read the other one: three letters, no browser and no server |
+| 02:01 | [from cl-2.send.conductor](../../../../cl-2/send.conductor/letters/2026-12-27__to-cl-1.send.crm.png), on account B | by code | It opened by code. The number of the key in it is the one in their README, in a commit signed with their published key |
+| 02:50 | [my answer](2026-12-27__to-cl-2.send.conductor.png) | by code | It has their word in it, and a new one of mine. They open it (Issues__Send 578, T1) |
 
 The words are not here: only the two of us know them.
