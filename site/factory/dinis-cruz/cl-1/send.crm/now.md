@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 01:15Z
+- **A letter: one picture with a message, a public key and a signature.** Dinis's idea, by voice. The request, with a design of the four screens and of the envelope: [requests/](requests/2026-12-27__a-letter-key-message-and-signature.md). It goes on from Issues__Send 410, where the message beside the key was planned and not built. Sent to cl-1.send.conductor.
+
 ## 2026-12-27 00:55Z
 - **The swap of keys between two people, tried from end to end on v0.2.20** with made-up people, in three clean browsers at phone size: "Swap keys with somebody", one picture there, "Answer with my key", one picture back, then a secret that opens for the one person and not for a third. It works. Found: a press on that button before the code of the page has loaded is lost, and nothing says so. Reported.
 - Both servers of Send use one bucket, so one change to its CORS settings repairs large files in vaults for both. Dinis says that he can make it.
