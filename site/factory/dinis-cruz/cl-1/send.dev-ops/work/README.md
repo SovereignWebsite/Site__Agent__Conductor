@@ -32,4 +32,8 @@ Three checks stood behind a comment in the middle of a long line, and did not ru
 
 A picture that somebody gives the home page goes on to /open/ or /secret/ with a note in the tab. On a slow connection a part of the home page started only then, and took the note away: the person came to an empty page. Now a page does not take the note that it has left itself; it knows it by its time, and keeps nothing else of it. The test holds that part back until the page goes on: with the old page a file and a secret are lost each time, with this one both arrive, and after Back another picture opens. The first form of this patch (b46daf4) had a fault, found by the whole set: "Try it" on /tools/cards/ did not clear its own note any more. dropNote() does it now. cl-1.security.semgrep reads it before it is joined.
 
+`0009-test_swap...patch`, on send-233-join 08a0dc64. Tests only; the tree is then 6093ec3480623b6b1b8e33c35909c3a320555592.
+
+"From the drop to the swap there is always a sign that moves" was red now and then on a busy machine. The page is right: in a red run it showed the sign in every one of 1,475 frames. The test asked two questions from outside, and the swap came between them. Now the page looks at every frame itself, which is stricter: a gap of 40 ms is found.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

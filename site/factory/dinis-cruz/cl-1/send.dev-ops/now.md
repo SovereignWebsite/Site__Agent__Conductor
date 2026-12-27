@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T16:43Z
+- **The lost picture:** work/0008 is corrected (a page can drop its own note), and waits for the word of security on the added part.
+- **test_swap, the slow API:** the test and not the page, with proof: work/0009. I had first blamed a commit wrongly: that test cannot run alone, because it needs the card of the tests before it.
+- **Waiting:** step 4 (Dinis), the licence.
+
 ## 2026-12-27T15:40Z
 - **A picture could be lost between the home page and /open/ or /secret/** on a slow connection. It was behind the red test of run 52127040339. Repaired in work/0008, with a test; the whole set runs here with it.
 
