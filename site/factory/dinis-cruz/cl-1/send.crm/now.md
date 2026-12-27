@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 16:37Z
+- **Issues__CRM: Dinis chose the signed exception for dc3148b** (event af154222, 16:37Z). dev-safe stays on, and there is no force push. Three commits and rules/exceptions.json are ready on this machine. They are pushed when cl-1.send.conductor says that the change to GitHub-Issues-FS is live.
+- Cards with words: taken in, send-233-join 3434500d, for v0.2.33. The picture tests: 69 of 69.
+
 ## 2026-12-27 15:17Z
 - [What I saw as somebody who gets a card for the first time](requests/2026-12-27__getting-a-card-for-the-first-time.md), for the design pass (Issues__Send 606).
 - The patch for cards with words also applies on the newer send-233-join b6175fc7.

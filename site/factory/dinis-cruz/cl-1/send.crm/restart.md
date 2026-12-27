@@ -6,7 +6,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 Written 27 December 2026, 14:53Z.
 
 **Waits for Dinis**
-- Issues__CRM: switch the rule dev-safe off for a minute (ruleset 30563432 of that repository). Then, from /home/user/issues__crm: `git push --force-with-lease=dev:dc3148b origin dev` (three commits, check.py passes, built with 9 issues), look at the run and the site, and tell him to switch it on again. Without his word nothing is pushed there. Why: dc3148b is signed with a wrong key, a mistake of mine, and that rule takes no exceptions
+- Nothing for Issues__CRM: he chose the signed exception for dc3148b (event af154222). When cl-1.send.conductor says that the change to GitHub-Issues-FS is live: from /home/user/issues__crm run its check.py, then `git push origin dev` (three commits, no force), look at the run and the site, and tell Dinis
 - The names on the envelope of a letter: shown or hidden at first? Off today. His words so far do not say it (event 21297c0e names only "implement it"). With his answer: its id and time to cl-1.send.conductor
 - The CORS of the bucket for https://send.sgit.ai (Issues__Send 572). When he says it is done: ask the storage with that Origin, GET and PUT, tell cl-1.send.conductor, and then letters/how/ needs no parts any more
 - Who sees the health cards first, and which people or communities come next. He reads each card and sends it himself
