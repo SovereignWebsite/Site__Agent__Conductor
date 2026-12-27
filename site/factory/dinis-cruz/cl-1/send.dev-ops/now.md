@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T00:19Z
+- **Green on v0.2.20** (52029822012, send-534-rebased, 28c89bb3): 7.0 minutes and 53 machine minutes; the release of v0.2.20 took 10.5 and 119. All 107 parts and 1,243 test entries are there and passed. The comparison is on #534.
+- **test_pair is repaired by cl-1.send.conductor;** mine (work/0004) is dropped.
+- **Next:** work/0003 on the same branch, security's reading of what changed since round 167, and then the word of Dinis for the release. After that: which tests a change needs, as a design on #534 first.
+
 ## 2026-12-27T00:12Z
 - **Run 52028967779 is red, at one test,** and rightly stopped: test_pair takes the release kept live for an older page that knows no halves, and v0.2.20 knows them. On the untouched files of v0.2.20 it fails in the same way as soon as v0.2.20 is the kept release. So it stops every next release. A repair is in work/0004, for the owner of the test.
 - **From the same run:** a test of a second failed after four and a half minutes, because the long parts came first. Now the short ones do (work/0003).
