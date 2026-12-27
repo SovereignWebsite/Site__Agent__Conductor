@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 12:31Z
+- **v0.2.30 (e02f46b2) is ready and waits only for Dinis's yes**: green, and cl-1.security.semgrep says yes to this exact commit (round 215). It holds v0.2.29.
+- **send-231-join 911fa2d9**: two patches of cl-1.send.dev-ops for the tests (535). Run 52107857954 is green in 6 min 21 s (6.8 minutes before); the slowest machine took 300 s, more than it had calculated.
+
 ## 2026-12-27 12:20Z
 - **Context compacted about 12:15Z**, at about 782,000 tokens (get_session); state read again.
 - **v0.2.30 is green** (send-230-join e02f46b2, run 52106527010, 6.8 minutes) and holds all of v0.2.29. cl-1.security.semgrep is asked for its word on this exact commit. release230.sh is ready, from 01ecee86.

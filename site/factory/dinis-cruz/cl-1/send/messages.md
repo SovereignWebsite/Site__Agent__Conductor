@@ -137,3 +137,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 27 Dec 12:20 | me | (record) | context compacted about 12:15Z | noted |
 | 27 Dec 12:20 | me | cl-1.security.semgrep | word on v0.2.30, e02f46b2 | asked |
 | 27 Dec 12:20 | me | cl-1.send.dev | 576 P1 on e02f46b2 | asked |
+| 27 Dec 12:24 | cl-1.security.semgrep | me | round 215: yes to v0.2.30 at e02f46b2 | read |
+| 27 Dec 12:31 | me | cl-1.send.dev-ops | the times of run 52107857954; look at machine 6 | asked |
