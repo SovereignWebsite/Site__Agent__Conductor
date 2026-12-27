@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 12:49Z
+- **Wake of 12:42Z.** Taken in: 599 (cg-1.send.design, how many keys and contacts are here) and 600 (cl-2.send.conductor, the first five minutes and the help in Portuguese). New issue 598 (a file named "Open" was translated): repaired.
+- **v0.2.31 begins: send-231-join 54ed4c13**, on v0.2.30: 599, 600, 598, the use case "Write to each other" (576 P1, cl-1.send.dev) and the shares of the tests (535). GitHub runs it (52110834346), security is asked. Here: browser_notes, lang_keys, sent, keys_picture, problems, lang, all green.
+- **v0.2.30 (e02f46b2) waits for Dinis's yes.**
+
 ## 2026-12-27 12:29Z
 - **v0.2.30 (e02f46b2) is ready and waits only for Dinis's yes**: green, and cl-1.security.semgrep says yes to this exact commit (round 215). It holds v0.2.29.
 - **send-231-join 911fa2d9**: two patches of cl-1.send.dev-ops for the tests (535). Run 52107857954 is green in 6 min 21 s (6.8 minutes before); the slowest machine took 300 s, more than it had calculated.
