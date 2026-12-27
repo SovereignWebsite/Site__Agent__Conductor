@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 13:36Z
+- **v0.2.31 (send-231-join 7cc04a57) is ready and waits only for Dinis's yes**: run 52115203556 green, security rounds 218 to 220 say yes. It holds v0.2.29 and v0.2.30, and the repair of a backup saved in a swap. release231.sh, from 01ecee86. The question about v0.2.30 is replaced by this one.
+- v0.2.32: a backup that brings back the whole card (574), cl-1.send.dev; security says yes to the plan.
+
 ## 2026-12-27 12:59Z
 - **A fault that is live, found by cl-1.send.dev and tried by me on send.sgit.ai:** a backup saved in a swap cannot be brought back on Keys: "This file is not a backup of a key." The file is good; without its last block it works. The repair is asked for as one commit for v0.2.31. The backup from Keys itself is not touched by this.
 - v0.2.31, 71dfe734: run 52111156274 green. Security is asked. v0.2.30 (e02f46b2) still waits for Dinis's yes.
