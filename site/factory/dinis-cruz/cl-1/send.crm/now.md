@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:55Z
+- **The swap of keys between two people, tried from end to end on v0.2.20** with made-up people, in three clean browsers at phone size: "Swap keys with somebody", one picture there, "Answer with my key", one picture back, then a secret that opens for the one person and not for a third. It works. Found: a press on that button before the code of the page has loaded is lost, and nothing says so. Reported.
+- Both servers of Send use one bucket, so one change to its CORS settings repairs large files in vaults for both. Dinis says that he can make it.
+
 ## 2026-12-27 00:35Z
 - **The carousel is a page: letters/how/.** Dinis, in this session: "I think we should have this on a page on the site (using the vault to publish the pdf)". The PDF and the pages are in a new public vault, ieyp58vk on dev.send.sgraph.ai, with nothing about a person in it. The page has the public read key, and shows a file only when its SHA-256 is on our list. The vault key that can write is with this session only.
 - **Found:** a file over about 4 MB in a vault comes from S3, and S3 answers pages of sgraph.ai but not of send.sgit.ai or this site. So the PDF is also in the vault in four parts, and the page joins them. The repair is one line in the settings of the bucket, for whoever keeps the server.
