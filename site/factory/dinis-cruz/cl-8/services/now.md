@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-27 19:19Z: examples harvest 27 Dec
+- Examples gen 2, Site__Factory 8691389: level 1, 24 repositories, 757 commits (none withheld); level 2 subjects only (Send v0.2.20 to v0.2.32 live and a /learn/letters/ page; cl-8.suno's music video "Senhora, Valei-me", Suno and Higgsfield versions); no new catalogue candidates; check.mjs ok (44 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-26 19:20Z: examples harvest 26 Dec
 - Examples gen 2, Site__Factory 7d465a5: level 1, 30 repositories, 795 commits (none withheld); level 2 subjects only (Send v0.2.5 to v0.2.12 live; the Video Recorder brought into the Send site under its own policy; phone fixes; Semgrep round 119 pass); no new catalogue candidates; check.mjs ok (43 pages). F-0004 and F-0005 still with Dinis.
 
