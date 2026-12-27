@@ -13,6 +13,11 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 27 Dec 2026, 15:15 UTC: Issues__CRM 9, a person's public key and letters
+
+- Through b.maestro, reading only (issue 9 read as a summary of its public page). Answered: the CRM already has a record for a person's verified public key (crm.key/1, crm/model/crm.mjs L1203), so extend it; sixth in the order, after the deletion plan; plan with security review 5 to 8 USD, keep and show a key 10 to 15, letters 12 to 20, contacts file 6 to 10 (my estimates). A writer's private key stays in their browser, never in a vault; a letter from the CRM is unsigned and says so.
+- Issues__CRM exists (dc3148b), kept by cl-1.send.crm for the first days; the CRM cell takes over when Dinis says so to us.
+
 ## 27 Dec 2026, 07:27 UTC: quiet; f27 added; bridge every second day
 
 - Bridge gen 2: 11.44 USD in total, about 2 USD a wake at 279k; now wakes 23 7 */2 * * (29 Dec next; 31 Dec and 1 Jan both fire, the second minimal); recycles at 300k. Back to daily when work moves.
