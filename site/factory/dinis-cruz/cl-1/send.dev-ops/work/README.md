@@ -68,4 +68,8 @@ Behind the red run 52156430196 (the trial of the newer browser): the number stoo
 
 The scan for private keys in the history of a branch took 62 to 69 seconds in the runs of v0.2.33, and 118 to 154 in those of v0.2.34 that I looked at: 46 commits from dev, 92 MB of built pages. It stood in the gate, so the ten machines waited for it. It moves to the job `app`, which ran 22 to 37 seconds while the machines ran about 300. The same 25 steps, word for word; no new machine; a red scan still stops a release, because deploy-pages.yml waits for every job. One thing changes: when a key is found, the tests have started already.
 
+`quick-gate/0004`, on send-234-join ac8878e9 (v0.2.34). `ci.yml` only, for v0.2.35.
+
+A newer push to a branch stops the run of the older one. From midnight to 20:50Z on 27 December there were 172 runs; 42 of them went on after a newer push to the same branch, for about 170 minutes together, each on up to ten machines. Only four commits ran on two branches. The newer commit has the older one in it and runs every test. A run of dev or main, one started by hand and a pull request get a group with their own number, so nothing stops them. That the called file sees dev as its branch was read from three runs of dev: the step "The version is above dev's" was left out there, as its condition says. The documents of GitHub do not say how `concurrency` works in a called file; with a group of its own it does not matter.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
