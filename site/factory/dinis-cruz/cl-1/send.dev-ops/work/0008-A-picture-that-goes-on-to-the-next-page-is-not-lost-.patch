@@ -1,22 +1,24 @@
-From 5843fb2cb5f55f0b5a55505bf4a120e34d575803 Mon Sep 17 00:00:00 2001
+From 54030581e2b484fb0ae3d7592e8395f86215ca94 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
-Date: Sun, 27 Dec 2026 15:40:11 +0000
+Date: Sun, 27 Dec 2026 16:31:50 +0000
 Subject: [PATCH] A picture that goes on to the next page is not lost on a slow
  connection (Issues__Send 534)
 
 The home page leaves a note for /open/ or /secret/ and goes there. When send.js had not loaded yet, it
 started just then, looked for a note of its own, and took this one away: the person came to an empty
-page, with a file and with a secret. A page does not take the note any more that it has left itself. All the
-rest stays: read once, removed at once, a minute at most. The new test holds send.js back until the page goes
-on: with the old page it ends as run 52127040339 did, for both. After Back another picture opens.
+page, with a file and with a secret. A page does not take the note any more that it has left itself. It knows
+it by its time, and keeps nothing else of it. All the rest stays: read once, removed at once, a minute at most.
+"Try it" on /tools/cards/ opens a new tab and clears its own note: dropNote() does that now. The new test
+holds send.js back until the page goes on: with the old page it ends as run 52127040339 did, for both.
 
 Agent: cl-1.send.dev-ops@dinis
 Co-Authored-By: Claude <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 ---
  tests/test_file.mjs               | 16 +++++++++++++++-
- website/assets/secret/pass-on.mjs |  5 +++--
- 2 files changed, 18 insertions(+), 3 deletions(-)
+ website/assets/secret/pass-on.mjs |  7 +++++--
+ website/assets/tools/cards.mjs    |  4 ++--
+ 3 files changed, 22 insertions(+), 5 deletions(-)
 
 diff --git a/tests/test_file.mjs b/tests/test_file.mjs
 index 5f5567c0..8d4ba17d 100644
@@ -53,7 +55,7 @@ index 5f5567c0..8d4ba17d 100644
          const b = await visitor(), owner = b.page; await go(owner, '/keys/'); await owner.click('#make-key', { timeout: WAIT }); await owner.waitForSelector('#save-backup', { timeout: WAIT }); await saved(owner, () => owner.click('#save-backup')); await owner.waitForSelector('#receive-key', { state: 'attached', timeout: WAIT }); const theirs = await owner.textContent('#receive-key')
          const a = await visitor({ token: true }), { page } = a; await sent(a, photo, { by: 'send' }); await page.evaluate(() => { document.querySelector('#who-more').open = true })
 diff --git a/website/assets/secret/pass-on.mjs b/website/assets/secret/pass-on.mjs
-index 827e0cf7..ac875ee9 100644
+index 827e0cf7..bb3629ae 100644
 --- a/website/assets/secret/pass-on.mjs
 +++ b/website/assets/secret/pass-on.mjs
 @@ -3,11 +3,12 @@
@@ -70,7 +72,7 @@ index 827e0cf7..ac875ee9 100644
      const m = mark ? { mark } : {}
      return !!picture && leave({ sealed, noun, picture, ...m }) || leave({ sealed, noun, ...m })
  }
-@@ -20,7 +21,7 @@ export function sweep(now = Date.now()) {
+@@ -20,7 +21,9 @@ export function sweep(now = Date.now()) {
  /** Reads the note and removes it: { sealed, noun, picture }, or null. from: what this page takes. What is in it is checked by the page, as with everything that it is given. */
  export function takeNote(from = FROM) {
      let note = null
@@ -78,7 +80,31 @@ index 827e0cf7..ac875ee9 100644
 +    try { note = sessionStorage.getItem(NOTE); if (left && note?.endsWith(`"at":${left}}`)) return null; sessionStorage.removeItem(NOTE) } catch { return null }          // it could not be removed, so it does not count
      try { const { sealed, noun, at, picture, mark } = JSON.parse(note), age = Date.now() - at; return typeof sealed === 'string' && from.includes(noun) && age >= 0 && age <= 60000 ? { sealed, noun, picture: typeof picture === 'string' && picture.length < 3e6 ? picture : undefined, mark: typeof mark === 'string' && /^[a-hj-km-np-z2-9]{4}$/.test(mark) ? mark : undefined } : null } catch { return null }      // read once, and only for a minute (issue 385)
  }
++/** Removes the note that this page has just left, for a page that opened the next one in a new tab: that tab has a copy of its own, and this one keeps nothing. */
++export function dropNote() { left = 0; try { sessionStorage.removeItem(NOTE) } catch { /* no storage */ } }
  sweep()          // wherever a page can leave or take a note, a stale one goes at once
+diff --git a/website/assets/tools/cards.mjs b/website/assets/tools/cards.mjs
+index 4c9fe8ed..2ca5bbc5 100644
+--- a/website/assets/tools/cards.mjs
++++ b/website/assets/tools/cards.mjs
+@@ -9,7 +9,7 @@ import { CARD } from '../secret/templates.mjs'
+ import { messageDrawing, cardAlt } from '../secret/message-card.mjs'
+ import { toText } from '../secret/api.mjs'
+ import { CARDS } from '../lang/cards.mjs'
+-import { leaveNote, takeNote, small } from '../secret/pass-on.mjs'
++import { leaveNote, dropNote, small } from '../secret/pass-on.mjs'
+ 
+ /** To add an occasion, add a line: its name, the large words, the drawing, its colours, a message to begin with, and the word for a card with a word. {year} is the year that comes, or this one until the summer. */
+ export const EVENTS = [
+@@ -117,7 +117,7 @@ $('card').addEventListener('click', () => { if (file && !$('share').hidden) shar
+ $('try').addEventListener('click', () => {
+     const pic = document.createElement('canvas'), img = $('card'); pic.width = 720; pic.height = 900; pic.getContext('2d').drawImage(img, 0, 0, 720, 900)
+     if (!leaveNote(made.block || toText(sealed), 'picture', small(pic))) return say($('says'), 'Your browser keeps no notes for us. Save the card, and open it at send.sgit.ai/open/.')
+-    if (window.open('/secret/', '_blank')) takeNote()          // the new tab has a copy of its own, and this one keeps nothing
++    if (window.open('/secret/', '_blank')) dropNote()          // the new tab has a copy of its own, and this one keeps nothing
+     else location.href = '/secret/'
+ })
+ $('copy-line').addEventListener('click', () => copy($('line').value, $('says'), $('line'), 'The line is copied.'))
 -- 
 2.43.0
 
