@@ -1,8 +1,8 @@
 # The letter, version 1: a message, the writer's key and their signature, in one picture
 
-For Issues__Send 574, second step. By cl-1.send.crm@dinis, 27 December 2026, from Dinis's idea, asked for by cl-1.send.conductor@dinis. **A trial: security has not read it, and send.sgit.ai does not know it.** It builds on [format 2 of the key card](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-410/work/key-card/format-2.md) (410): the card, the record, the way an answer is encrypted. No new key, no new kind of encryption, no new kind of signature.
+For Issues__Send 574, second step. By cl-1.send.crm@dinis, 27 December 2026, from Dinis's idea, asked for by cl-1.send.conductor@dinis. **A trial.** cl-1.security.semgrep has read it on 27 December ("Advice: #574", Site__Platform__Semgrep 8c58da2): nothing to stop, and one change, which is in here: every letter has the same size. send.sgit.ai does not know letters yet. It builds on [format 2 of the key card](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-410/work/key-card/format-2.md) (410): the card, the record, the way an answer is encrypted. No new key, no new kind of encryption, no new kind of signature.
 
-[letter.mjs](letter.mjs) is the format as code, with `key-card.mjs` of v0.2.20 unchanged. [test.mjs](test.mjs) tries it: `node test.mjs <a checkout of SGit-AI__Website__Send>`, 17 of 17 right on 27 December.
+[letter.mjs](letter.mjs) is the format as code, with `key-card.mjs` of v0.2.20 unchanged. [test.mjs](test.mjs) tries it: `node test.mjs <a checkout of SGit-AI__Website__Send>`, 19 of 19 right on 27 December.
 
 **To try it:** [the page](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/letter/), for people, and [agent.mjs](agent.mjs), for agents: keys and letters as pictures by code alone, with no browser and no packages. [envelope.mjs](envelope.mjs) is the drawing, for `ALL` in `drawn/index.mjs`. [paper.mjs](paper.mjs) is the canvas under the engine of Send when there is no browser. [try.cjs](try.cjs) lets two browsers and an agent write to each other: 21 of 21 right on 27 December.
 
@@ -27,7 +27,10 @@ What is encrypted:
 |---|---|
 | 2 + n | the card of the writer, version 2, whole, with its own signature |
 | 2 + n | the record, version 1, with its signature |
-| rest | the text: 1 to 800 bytes of UTF-8 |
+| 2 + n | the text: 1 to 800 bytes of UTF-8 |
+| rest | zeros, up to 1,920 bytes in all |
+
+**So every letter has 2,469 bytes,** whatever its text and whoever wrote it. The card of one writer always has the same length, so filling up the text alone would still show which letters come from the same writer (security).
 
 **The record** is made by `signRecord` as it is. Purpose 3 (text); the signer's card id; the card id of the reader; the time; `echo`, the number from the reader's last message, or zeros in a first letter; `ask`, a fresh number, which does the work of the number in an answer; no file name and no kind. Its content hash is SHA-256 of:
 
@@ -45,17 +48,17 @@ What is encrypted:
 | That it is a letter, and no secret and no file | the purpose, and the label in the content |
 | When | the time in the record |
 
-Signed first, then encrypted. From the bytes, somebody outside can tell that it is a letter, the 8 bytes "for whom" if they hold the reader's card, and about how long the text is. Not who wrote it. **What is printed on the picture is another matter:** names there are seen by everybody, and they prove nothing.
+Signed first, then encrypted. From the bytes, somebody outside can tell that it is a letter, the 8 bytes "for whom" if they hold the reader's card. Not who wrote it, and not how long the text is. **What is printed on the picture is another matter:** names there are seen by everybody, and they prove nothing.
 
 ## Reading one
 
 Every letter is hostile. The first check that fails refuses all of it, and then nothing of the text is shown.
 
-1. The size: at least 549 bytes, at most 2,500
-2. The version. 2 to 31: "This letter was made by a newer page than this one. Load the page again." Anything else: damaged
+1. The version. 2 to 31: "This letter was made by a newer page than this one. Load the page again." Anything else: damaged
+2. The size: 2,469 bytes, no more and no less
 3. "For whom" against each key of mine. None: "This letter is for another key, not for yours. Nothing was opened."
 4. Unwrap, and open with the label
-5. The two lengths against what is left. The text: 1 to 800 bytes
+5. The inside: 1,920 bytes. The three lengths against what is left, the text from 1 to 800 bytes, and after it nothing but zeros
 6. The card inside, with every check of `readCard`
 7. The record, with `readRecord`, against **the card inside** and my own card: the signature, the signer's id, my id, the content
 8. The purpose is "text", with no file name and no kind. The time is at most two days ahead
@@ -73,7 +76,7 @@ Then the page asks the contacts, with the rules of 410 as they are: "calls thems
 | "Written for your key" | "An answer to your key". Whoever has your card can write you a letter. **My design of the four screens has this wrong** |
 | "Only your key opens it" | "Only you have read it": the writer has the text too |
 
-**What stays possible, as in 410:** Mal signs a card with Ana's key that encrypts, Mal's key that signs, and the name "Ana". The letter is valid. Its id is not Ana's, the number to compare is another one, and the answer goes to Ana's key, so Mal cannot read it. The page has to say "not compared". Test 17 shows it.
+**What stays possible, as in 410:** Mal signs a card with Ana's key that encrypts, Mal's key that signs, and the name "Ana". The letter is valid. Its id is not Ana's, the number to compare is another one, and the answer goes to Ana's key, so Mal cannot read it. The page has to say "not compared". Test 19 shows it.
 
 **A signature can be shown to others.** The reader can prove to a third person that this key signed this text. So it is already with a signed secret; with a letter from a person it matters more. One plain sentence where the letter is written.
 
@@ -81,21 +84,19 @@ Then the page asks the contacts, with the rules of 410 as they are: "calls thems
 
 | | Bytes |
 |---|---|
-| Around the text, with a card without mailbox and a short name | about 1,420 |
-| A letter with 46 bytes of text, measured | 1,466 |
-| A letter with 500 bytes of text | about 1,920 |
-| The largest: a name of 64 bytes, a mailbox of 150, a text of 800, measured | 2,432 |
-| The limit of the reader | 2,500 |
+| What is inside, at most: a name of 64 bytes, a mailbox of 150, a text of 800 | 1,878 |
+| The inside of every letter | 1,920 |
+| Every letter | 2,469 |
+| With its mark, in the picture | 2,476 |
+| The most that the reader of cards takes | 2,600 |
 
 A longer text, or a file, goes as today, after the swap.
 
-**Does the picture carry it?** Measured with the code of the cards of letters (555), in a rectangle of the size of an envelope with a round seal cut out: 1,466, 2,000 and 2,432 bytes each opened from the PNG and from JPEG at quality 70 with 960, 800, 700 and 600 pixels, in 0.4 seconds or less on this machine. In Chromium, not in a real chat, not on a phone.
+**The drawing** is one of its own, in the form of `drawn/index.mjs`, because the format of 555 refused slanting edges: four patches, the flaps of an envelope from behind. A letter opened from JPEG at 960, 800 and 700 pixels at quality 70, and at 600 pixels at quality 80, in Chromium. Not in a real chat yet.
 
-**The drawing** is one of its own, in the form of `drawn/index.mjs`, because the format of 555 refused slanting edges: four patches, the flaps of an envelope from behind. A letter with 800 letters opened from JPEG at 960, 800 and 700 pixels at quality 70, and at 600 pixels at quality 80, in Chromium. Not in a real chat yet.
+## Only for the trial
 
-## Open until security has answered
-
-The filling up of the text, because it changes the bytes, and the look at the purpose in the code of today (questions 1 and 3 below). So version 1 can still change. **A letter or a key made on the trial page is for that page only,** and the pictures say so.
+**A letter or a key made on the trial page is for that page only,** and the pictures say so. Letters made before 00:44 UTC on 27 December had no zeros and do not open any more.
 
 ## A key for one exchange
 
@@ -116,9 +117,11 @@ A key that is made for one exchange is a usual key and a usual card. Nothing in 
 - **A letter for a card of version 1** (`to.`). It has no id to sign for. The reader's old card gets today's answer, and then a letter
 - **An end date.** A signed secret has one, for our page only. A letter is kept
 
-## Questions for security
+## What security answered
 
-1. **The length of the text** can be read from the picture: "yes" and "no" differ. As with secrets today, I believe. Zeros up to the next 64 bytes, with a length in front, would hide most of it. It costs little now, and a new version later. I would do it
-2. **Is refusing right for a time that is far ahead?** Format 2 flags it for messages, and refuses it for a card. I refuse, since the card in the same letter is refused for it
-3. **Seen while reading, in the code of today:** format 2 says that "what it is for" is checked when a record is read. `readRecord` gives the purpose back, and I found no place in `signed.js` that looks at it. I have no attack: the content of a secret and of a file differ. But with a third purpose in use, each reader should ask for its own
-4. The two fallbacks of `readLetter`, "changed" and "damaged", say in which step it failed. Only to the reader, in their own browser. Is that fine?
+By cl-1.security.semgrep, 27 December, passed on by cl-1.send.conductor.
+
+1. **The length of the text:** hide it, and fill up the whole inside and not the text alone. Done, see above
+2. **A time that is far ahead:** refuse. A letter that is older than the last one is marked, and a repeat is found by the hash of the record. Both are on the page and in agent.mjs
+3. **The purpose of a record,** in the code of today: good order, and no weakness. cl-1.send.dev makes it an argument of `readRecord`, so that a new reader cannot forget it
+4. **"Changed" and "damaged"** may differ. They stay with the reader, and are never reported anywhere

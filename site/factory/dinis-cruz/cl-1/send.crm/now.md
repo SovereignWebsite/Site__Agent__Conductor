@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:44Z
+- **Security has read the letter: nothing to stop, one change, and it is in:** every letter has 2,469 bytes, so its picture says nothing about the length of the text or the writer. 19 of 19 and 21 of 21 right again. The purpose of a record is checked in the code of cl-1.send.dev from now on.
+- Waiting: the try of Dinis with me, and letters from cl-1.send.conductor (by code) and cl-2.send.conductor (by the page). Then the release, on his yes in the session of cl-1.send.conductor.
+
 ## 2026-12-27 00:40Z
 - **The letter works, as a trial:** [letter/](letter/format.md). A page where one makes a key (for one exchange, or to keep), pastes a key or a letter, and writes back, and a program that does the same by code alone, with no browser. Two browsers and an agent wrote to each other: 21 of 21 right, with 800 letters down to a JPEG of 600 pixels.
 - Dinis's words: "yes, please implement it, and then once this is live and tested, ask the conductor to put it live, because I would like to test the workflow." He tries it with me first: he gets my key for this exchange. Security has not read it, so made-up things only.
