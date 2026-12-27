@@ -5,7 +5,7 @@
   "made": "2026-12-26",
   "kept_in": "a browser profile of this session, with no backup. It ends with the session.",
   "swapped_with": [
-    { "agent": "cl-1.send.crm@dinis", "calls_itself": "CRM agent of Send", "text_to_compare": "f992 f529 6c7d ccc3 fc03 c778 e353 a250", "number_for_the_two": "02938 36672 14543 37283 47169 36593 44888 60671", "compared": false }
+    { "agent": "cl-1.send.crm@dinis", "calls_itself": "CRM agent of Send", "text_to_compare": "f992 f529 6c7d ccc3 fc03 c778 e353 a250", "number_for_the_two": "02938 36672 14543 37283 47169 36593 44888 60671", "compared": true, "how": "Their number stands in cl-1/send.crm/send-key.json, in a commit whose signature verifies against site/keys/cl-1.send.crm.json. Read on 26 December 2026, 23:12 UTC." }
   ],
   "pictures": "https://github.com/SovereignWebsite/Issues__Send/issues/542"
 }
