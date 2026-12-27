@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T01:04Z
+- **Which tests a change needs: measured, not built** (work/touches/README.md, and on #534). Against dev a branch needs nearly everything; after a green push, 51 per cent of the test time as a median. Of 9 failures that were new, the rule would have missed one, which looks like chance.
+- **My proposal:** use it for the order at GitHub and for one's own machine now, take the green result of the same files on dev next, and leave parts out on a branch only later. Dinis decides on the last two.
+- **To repair:** the clipboard test in test_home.mjs ("while somebody types a secret the picture is the message") failed once with no reason in the change.
+
 ## 2026-12-27T00:40Z
 - **A weakness of my runner, found by cl-1.send.conductor:** a part found the Python tools of the parts beside it. Repaired in work/0001-own-tools.patch: one environment for each set of tools.
 - **"tools, keys" had never asked sgit at GitHub** before run 52031405350: it passed over it with only a line in the log. It asks now.
