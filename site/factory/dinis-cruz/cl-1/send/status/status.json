@@ -6,7 +6,7 @@
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
-   "state": "A and the examples are in v0.2.33 (closed, last tests running): a key at once in every identity, its name on the card, keys that can leave, the risks beside the choice. Next: an identity as one file, by cl-1.send.dev. The design (B) follows the nine principles now; Dinis chooses"
+   "state": "A key at once, names on the card, keys that can leave: v0.2.33, ready, waits for the yes of Dinis. An identity as one file, and a key that lasts as long as its tab: v0.2.34, closed, last checks running. Next: a plan for Google Drive. The design (B) waits for Dinis"
   },
   {
    "issue": 606,
@@ -30,7 +30,7 @@
    "issue": 509,
    "who": "cg-1.send.design",
    "what": "What this browser keeps, on Keys",
-   "state": "live, v0.2.32"
+   "state": "live, v0.2.32; refresh in place comes with v0.2.35"
   },
   {
    "issue": 487,
@@ -66,7 +66,7 @@
    "issue": 581,
    "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "live: the home page, Open, secrets, sending, the first five minutes and the help. How it works: v0.2.33. The bug bounty: v0.2.34"
+   "state": "live: the home page, Open, secrets, sending, the first five minutes and the help. How it works: v0.2.33. The bug bounty: v0.2.34. Security and From send.sgraph.ai: v0.2.35"
   },
   {
    "issue": 574,

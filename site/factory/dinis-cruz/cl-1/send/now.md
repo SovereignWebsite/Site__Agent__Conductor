@@ -5,6 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-27 20:44Z
+- **Wake of 20:42Z:** pull requests 614 (cg-1.send.design, 509) and 615 (cl-2.send.conductor, 581) read and taken in, both for v0.2.35. No new issue. Newsroom still v0.14.405.
 - **v0.2.33 waits only for the yes of Dinis** (asked since 18:46Z): send-233-join d45b5b42, GitHub 52153393145 green, 124 of 124 parts green in Chromium 153, security round 236. release233.sh is ready. Its deploy still tests with Chromium 141: the 50 MB check can go red on a good page (2 of 15 runs); then run it again.
 - **v0.2.34 is closed at send-234-join ac8878e9**: an identity as one file (605 F), the key of a tab identity for the life of the tab, one rule for names, 608, the bug bounty in Portuguese, a lost press on /learn/letters/ (live fault), Remove everything and the number of the counter, Playwright 1.63.0, the scan of the history beside the machines. Security yes at 1bf7519d; the last commit, the whole set and GitHub (52168778791) are running. After v0.2.33 is live: rebase on dev, mark released, keep list, then ask.
 - v0.2.35: plan for 605 E (Google Drive), by cl-1.send.dev; fairer shares of the tests and a stricter 50 MB limit, by cl-1.send.dev-ops.
