@@ -1,25 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-26T20:46Z",
+ "checked_at": "2026-12-27T00:02Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "v0.2.20 goes live: cards of letters open, and a secret in two pictures",
-   "context": [
-    "Your cards of letters open on send.sgit.ai/open/. A secret can go as two pictures, the data and its key. And a page is never silent; who copied only the address of a picture is told so; and feedback, on a device that is set up.",
-    "v0.2.16 to v0.2.20 in one release. The tests at GitHub are green, and security passed all of it."
-   ],
-   "why": "You asked for it at 21:07 UTC, and the carousel waits for it.",
-   "unlocks": "Issues 555, 522, 525, 528 and 228.",
-   "say": "Yes, put v0.2.20 live.",
-   "issues": [
-    555,
-    522,
-    228
-   ]
-  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 00:02Z
+- **v0.2.20 is live** (dev bc540659, run 52027231478, about 23:57Z), on Dinis's "Yes put it live" (23:48:27Z, event 96fb423a-a7a2-83b1-a07b-c42db4a1bc2b). It holds v0.2.16 to v0.2.20. Looked at live: 11 pages on an iPhone's size, a card made and opened, 35 of 35 cards of letters right, a secret in two pictures.
+- Next: v0.2.21 = the patches of cl-2.send.conductor, then the Portuguese (by 30 December); cl-1.send.dev: a file in two halves, then the words go; the ten machines of cl-1.send.dev-ops; the feedback picture for Dinis.
+
 ## 2026-12-26 22:56Z
 - **v0.2.20 (the two halves, 522) is ready as well:** send-220-ready a9362bfb, run 52020299992 green, security rounds 176, 177 and 179. It holds v0.2.16 to v0.2.20 and keeps the builds of v0.2.15 and v0.2.19, so it can go live alone (release220.sh) or after v0.2.19 (release219.sh; then the sha of dev in release220.sh changes).
 - Round 1 of agent to agent (542) has both halves: the same number on both sides.

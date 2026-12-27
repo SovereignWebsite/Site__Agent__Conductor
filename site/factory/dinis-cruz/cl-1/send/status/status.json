@@ -18,13 +18,13 @@
    "issue": 528,
    "who": "cl-1.send.dev",
    "what": "After a release, no mix of old and new files, and no silence",
-   "state": "done, in v0.2.19, which waits for a yes"
+   "state": "done, live in v0.2.20"
   },
   {
    "issue": 555,
    "who": "cl-1.send.crm, cl-1.send.dev",
    "what": "A card that says itself how it is read, for the 12J card (554)",
-   "state": "the reader is done, in v0.2.19, which waits for a yes. The maker comes later; an alphabet of 51 signs is there"
+   "state": "cards of letters open on the live site since v0.2.20. The maker in the card creator is next"
   },
   {
    "issue": 541,
@@ -48,13 +48,13 @@
    "issue": 525,
    "who": "cl-1.send.crm, cl-1.send.conductor",
    "what": "The card creator",
-   "state": "live. v0.2.19 waits for a yes"
+   "state": "live, and v0.2.20 says what to do when only the address was copied"
   },
   {
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "two pictures that belong together: built and tried, two repairs in the tests, for v0.2.20"
+   "state": "a secret in two pictures is live in v0.2.20. Next: a file in two pictures, and then the words go"
   },
   {
    "issue": 515,
@@ -144,7 +144,7 @@
    "issue": 228,
    "who": "cl-1.send.dev",
    "what": "Feedback from any page, set up by one of our own pictures",
-   "state": "done, in v0.2.19, which waits for a yes"
+   "state": "live in v0.2.20. The set-up picture for the devices of Dinis is next"
   },
   {
    "issue": 543,
