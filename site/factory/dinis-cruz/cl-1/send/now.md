@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 17:28Z
+- Context compacted about 17:26Z (767,973 tokens before; the time before was 12:15Z). State read again.
+- **v0.2.33 = send-233-join 72df0b48**, GitHub runs it (52144842622). To join: send-605-keys b2e9c49b (cl-1.send.dev: the keys of an identity can leave the browser, and the pages say so). Then security, the whole set here, and the question to Dinis.
+- Open with Dinis: the exception for signatures in GitHub-Issues-FS (his word here); the new design.
+
 ## 2026-12-27 16:59Z
 - **Dinis (16:55:02Z, event 97a552de-ad7a-8d67-96c1-2ab3398ef5b9):** the core ideas of "One person, many identities" are the project's principles, and all agents read them. Written as PRINCIPLES.md of Issues__Send, linked at the top of its README, in the rules on issues, in the site's repository (README, CLAUDE.md), and in my charter, start prompt, role and restart. All Send agents are asked to read them and to say what in their work goes against them.
 - I read principle 7 ("the same keys") as his yes that a key may leave the browser: piece A changes before v0.2.33, and he hears that from me.
