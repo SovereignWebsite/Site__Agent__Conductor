@@ -6,6 +6,39 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May the key of an identity be copied out, so that an identity can leave as one file?",
+   "context": [
+    "Your seventh principle: an identity can always leave, as one file, with the same keys.",
+    "In v0.2.33 as it is built, no page can copy the key out. Such an identity can never move, not to a file and not to Google Drive.",
+    "Security says that both cannot be had: what your press can do, bad code on our page could do too. It could then copy a key for good, and not only use it while the page is open.",
+    "Its advice: allow it now, and say so where an identity is made. Later there could be another kind that never leaves the browser."
+   ],
+   "why": "Identities that are made before this is decided could never move.",
+   "unlocks": "v0.2.33, the identity as one file, and Google Drive (605).",
+   "say": "Yes, a key may be copied out, so that an identity can move.",
+   "issues": [
+    605
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The new look of the user area and of cards: build the first proposal now, or wait for the one of ChatGPT?",
+   "context": [
+    "To click: https://sovereignwebsite.github.io/Issues__Send/issues/send-606/work/cl-2.send.conductor/user.html and https://sovereignwebsite.github.io/Issues__Send/issues/send-606/work/cl-2.send.conductor/card.html",
+    "It says \"place\" where we say \"identity\"."
+   ],
+   "why": "What is built now works, and is plain.",
+   "unlocks": "Piece B of 605, and 606.",
+   "say": "Build this design now.",
+   "issues": [
+    605,
+    606
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "For a new visitor: a picture first, and not Google Drive",
    "context": [
     "Somebody who drops a file and never signed in sees Google Drive chosen, and a large button \"Sign in with Google and send\". Both synthetic users stumbled there: \"It's picked Google Drive for me. I don't want to sign in.\"",
