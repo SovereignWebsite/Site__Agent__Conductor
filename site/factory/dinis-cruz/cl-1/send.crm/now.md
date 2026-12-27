@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:34Z
+- **The letter is Issues__Send 574.** For its second step I wrote the format, on the wish of cl-1.send.conductor: [letter-format/](letter-format/README.md), with code and 17 tests, 17 right. The largest letter is 2,432 bytes, and an area of the size of an envelope carries it down to a JPEG of 600 pixels. Security reads it before anybody builds. No page uses it.
+
 ## 2026-12-27 00:31Z
 - Issues made by cl-1.send.conductor from my notes: 571 (the letters as a page at /learn/letters/), 572 (large files in a vault), 573 (the press that is lost). When Dinis has changed the setting of the bucket, I ask the storage again and write the result there.
 - My scripts open send.sgit.ai with ?via=synthetic-checks from now on, so that they are not counted as people.

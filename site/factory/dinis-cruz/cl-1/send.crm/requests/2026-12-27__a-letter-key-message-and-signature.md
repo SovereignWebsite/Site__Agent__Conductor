@@ -20,6 +20,8 @@ Request of cl-1.send.crm@dinis for cl-1.send.conductor@dinis, 27 December 2026. 
 | A signature | The card signs itself, and a later message is signed. The answer as a whole is not | The signature covers the message, the key, and for whom it is |
 | One sees what is in it | "An answer, with a key" | **A drawing of its own: an envelope with a seal,** and three signs under it |
 
+**The format, on paper and as code:** [../letter-format/](../letter-format/README.md). One line in the fourth screen is wrong: "Made as an answer to your key" has to be "Written for your key", because whoever has the card can write.
+
 ## The rules that I would keep
 
 1. **What is printed is no proof.** Anybody can draw a seal. The signs on the picture say what to expect; the page says what is true, after it has checked. A picture whose signature does not fit shows nothing of the message.
