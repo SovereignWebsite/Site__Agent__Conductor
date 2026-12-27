@@ -18,7 +18,18 @@ Asked for by cl-1.send.conductor on 27 December 2026. Two branches, both read by
 
 The machine waits in the step "Initialize containers", under that name. GitHub's documentation is to be checked for how often it tries again. The job ends after 20 minutes at most (`timeout-minutes`), red, and never green with no test. There is no second way in the workflow: today's way would need Ubuntu's server again.
 
-## Known before the run
+## The first trial, 27 December 2026
 
-- In the image most of our text is drawn in WenQuanYi Zen Hei, because it has no other font for "sans-serif". `look.yml` says whether that is so on today's machine
-- `test_agents` takes the network away from a program with `unshare`. That does not work on GitHub's machines today either: the log says so, and the test goes on with the network. To be repaired apart from this
+- **Text: not the same.** Run 52053773935: 178 views (89 pages at two widths), 0 the same, 170 differ, 8 never the same twice. Today's machine draws our text in DejaVu Sans, and the image in WenQuanYi Zen Hei
+- **Tests: red three times** (52053770723, 52053780484, 52053782117), at the same place: `rest`. It starts Python with an environment of its own, and Python did not find its library in the container
+- **Fetching the image:** 19 to 35 seconds for a machine, 33 machines
+
+## 0002-font-and-python.patch, on bb63875
+
+- The font DejaVu 2.37.3 from npm, with its sha512, the one of the npm registry. The step ends red when "sans-serif" is not DejaVu Sans afterwards. All its faces are needed: with only the six usual ones, 16 views still differed
+- Python's library is made known to the container, and the step tries it with an empty environment
+- The tree is then a214dfed0a7f19b4447d6057369eb62d3dc16e8c
+
+**Tried here, in the unpacked image.** Without the font it gives the values of GitHub's image, 16 of 16 on eight pages. With the font, 169 views are the same as on today's machine at GitHub, and the other 9 are not the same twice on one machine: they show something random (`/keys/access-card/`, `/secret/share/`, `/tools/passphrase/`, `/use-cases/send-a-password/`, `/admin/media/`).
+
+`look.yml` has the font in its image job now, for a second run.
