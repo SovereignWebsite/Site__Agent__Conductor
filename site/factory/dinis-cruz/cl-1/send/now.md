@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 16:50Z
+- **Wake of 16:42Z.** v0.2.33 = send-233-join 6fba3fe5, GitHub runs it. Security round 229 passes up to 08a0dc64. Joined since: no picture is lost between two pages (cl-1.send.dev-ops), true words on file pictures and photos in chats (a real person lost a file; seen by cl-1.send.crm), the pair of a backup offer dropped after five minutes.
+- **"One person, many identities"** (newsroom v0.14.405, by Dinis): nine principles, in 605. Number 7, an identity leaves as one file, does not go with keys that no page can take out: security is asked, Dinis decides before v0.2.33.
+- Design: first proposal for 605 B and 606 by cl-2.send.conductor, published to click. New issue 608 taken in.
+- **Open with Dinis:** the exception for signatures in GitHub-Issues-FS (he said yes in cl-1.send.crm's session, 16:37:26Z, event af154222-2258-8162-bfc5-9a2d32dbc0b7, read at source; my push was refused, so I ask for his word here); the design.
+
 ## 2026-12-27 15:48Z
 - **v0.2.33 grows** (send-233-join): cards with words (525, cl-1.send.crm), three examples where files are sent (605 C, mine), piece A of 605 (cl-1.send.dev). Tried by me in two tabs: five things to repair, sent to cl-1.send.dev; home:home is red until then. A link that is a button lost its words under the mouse, live on /sent/: repaired.
 - **A fault that is live, found by cl-1.send.dev-ops:** on a slow line the home page can take away the note that it left for /open/ or /secret/, and the picture is lost on the way. Its patch 0008 is with cl-1.security.semgrep; not joined yet.
