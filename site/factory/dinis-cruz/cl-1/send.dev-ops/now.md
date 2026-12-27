@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T21:38Z
+- **The closing head of v0.2.34 (ac8878e9):** green at GitHub (52168778791, 6 min 41 s). Here the app, the storyboards and 125 of 126 parts are green. The red one, the budget of the home page, is a fault of the count and not of the page: work/0015.
+- **For v0.2.35, handed in:** a newer push stops the ten machines of the older run (work/quick-gate/0004; security said yes), and 0015.
+- **Next:** fairer shares; the limit of the 50 MB test after the runs of 28 December.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-27T20:22Z
 - **In send-234-join (v0.2.34), and green at GitHub:** the newer browser, the letters page, and the scan of the history beside the tests. The gate takes 45 to 56 seconds, and took 170 to 220. A run took 7 min 1 s with no wait for machines.
 - **50 MB:** with the older browser 6.5 to 13.4 copies in 15 runs; with the newer one 3.2 to 5.6 in 7. The limit of 10 stays for v0.2.34; a stricter one after the runs of 28 December.
