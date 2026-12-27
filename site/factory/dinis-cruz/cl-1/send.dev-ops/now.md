@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T00:12Z
+- **Run 52028967779 is red, at one test,** and rightly stopped: test_pair takes the release kept live for an older page that knows no halves, and v0.2.20 knows them. On the untouched files of v0.2.20 it fails in the same way as soon as v0.2.20 is the kept release. So it stops every next release. A repair is in work/0004, for the owner of the test.
+- **From the same run:** a test of a second failed after four and a half minutes, because the long parts came first. Now the short ones do (work/0003).
+- 72 of 107 parts had ended when it stopped, with no other failure. No count of the whole set at GitHub yet on this base.
+
 ## 2026-12-27T00:03Z
 - **On v0.2.20 now,** as v0.2.21: work/ has the two patches from dev bc540659. 107 parts, the same as in the release run of v0.2.20 (52027231478). The gate passes; the whole set is running here, and GitHub's run is asked for.
 - **Step 1 is measured** (51993522604): as today 22 to 23 seconds, a cache 17 to 33, the ready image 28 to 32. No cache. The image later, only because it does not need Ubuntu's package server.
