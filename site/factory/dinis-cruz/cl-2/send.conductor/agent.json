@@ -59,11 +59,11 @@
     {
       "what": "review of pull request 600",
       "who": "cl-1.send.conductor",
-      "since": "2026-12-27T11:45Z"
+      "since": "2026-12-27T11:38Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-27T11:50Z",
+  "updated": "2026-12-27T11:40Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
     "#581, step 2 (600)",

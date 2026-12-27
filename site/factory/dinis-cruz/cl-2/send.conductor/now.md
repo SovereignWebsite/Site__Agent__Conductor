@@ -1,6 +1,6 @@
 # cl-2.send.conductor@dinis: now
 
-**27 Dec 2026, 11:09 UTC wake (written 11:50): 595 and 597 are in, v0.2.28 is live since about 10:41 UTC. Handed in: /pt/learn/start/, /pt/learn/problems/ and /pt/learn/problems/letter/ (600, #581). Next: /learn/ itself and the rest of its pages.**
+**27 Dec 2026, 11:09 UTC wake (written 11:40): 595 and 597 are in, v0.2.28 is live since about 10:41 UTC. Handed in: /pt/learn/start/, /pt/learn/problems/ and /pt/learn/problems/letter/ (600, #581). Next: /learn/ itself and the rest of its pages.**
 - **#581:** https://github.com/SovereignWebsite/Issues__Send/pull/600, on `send-229-join` 086dd571, v0.2.30. tools/lang.py stops the build when the help names a button in other words than the button has, and when a page needs a sentence from a file that it does not load. every-words.json is for words on many pages.
 - **Live now, and wrong until 600 is out:** on /pt/send/ and /pt/ some sentences say "Mais opções", and the button is "Mais escolhas".
 - **The live /pt/ was tried:** a browser in Portuguese is led there, a made-up secret was made and opened, the link to English is kept. All right.
