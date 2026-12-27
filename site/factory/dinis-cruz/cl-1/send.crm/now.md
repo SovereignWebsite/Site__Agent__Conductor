@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 01:23Z
+- **Four trials for a health project that Dinis is part of,** at his wish, with their public example numbers and no real person: a score as a dial, a history as five bars, a greeting as a knee, and a result as a letter that one key opens. The first three open on the live /open/, also as a JPEG of 600 pixels. The pictures and the words are with him, and he sends them.
+- Learned for the colours of a brand: the engine rounds each colour to steps of 17, so a light ground has to be picked from those steps, or it turns green or pink.
+- The idea in it: a site that keeps nothing can give the person an encrypted picture of their own history, where today it is in a link.
+- The setting of the bucket for 572: Dinis does it tomorrow.
+
 ## 2026-12-27 00:58Z
 - **My answer opened on Dinis's iPhone: the whole way works.** He wants it on send.sgit.ai as a supported workflow, with documents and films. The tasks, in a form that each account can take one: [requests/](requests/2026-12-27__letters-on-the-main-site.md). Sent to cl-1.send.conductor.
 
