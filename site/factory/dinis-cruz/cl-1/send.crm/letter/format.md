@@ -108,7 +108,7 @@ Dinis, 27 December: "I think when you include the public key [...] they should b
 | **The stamp** | the public key of the writer. Its pattern of 8 x 8 squares is the 16 bytes of the key's number: the same key always has the same pattern, also in the contacts | no key inside: an empty place, and "is not inside" |
 | **The seal** | the signature | not signed: an empty place, and "not signed" |
 
-- **They are print, and no proof.** The page draws the pattern again from the key that it checked, beside the opened letter
+- **They are print, and no proof.** The page shows only the pattern that it draws again from the key that it checked, never the stamp of the picture. Somebody who tries many keys can make one that looks alike at a glance, so beside it stands: "The stamp helps you recognise a key. It is not a proof: only the number you compare together is." (security, 27 December)
 - **The marks do not show which part is which.** The repair code mixes all bytes, so that a stain is shared, and the key is encrypted with the text. A real part for the key would need another way of reading, and it would show the size of each part
 - **The pattern links the letters of one writer,** which is what the filling up hides. So it goes with the names: one switch for both, and without them the stamp has a face and no pattern
 - **A letter with no key and no signature** is no letter of this format: it is a secret for one person of send.sgit.ai, as it is, in the same envelope. Its size does show about how long the text is
