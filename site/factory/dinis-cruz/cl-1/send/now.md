@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 12:59Z
+- **A fault that is live, found by cl-1.send.dev and tried by me on send.sgit.ai:** a backup saved in a swap cannot be brought back on Keys: "This file is not a backup of a key." The file is good; without its last block it works. The repair is asked for as one commit for v0.2.31. The backup from Keys itself is not touched by this.
+- v0.2.31, 71dfe734: run 52111156274 green. Security is asked. v0.2.30 (e02f46b2) still waits for Dinis's yes.
+
 ## 2026-12-27 12:49Z
 - **Wake of 12:42Z.** Taken in: 599 (cg-1.send.design, how many keys and contacts are here) and 600 (cl-2.send.conductor, the first five minutes and the help in Portuguese). New issue 598 (a file named "Open" was translated): repaired.
 - **v0.2.31 begins: send-231-join 54ed4c13**, on v0.2.30: 599, 600, 598, the use case "Write to each other" (576 P1, cl-1.send.dev) and the shares of the tests (535). GitHub runs it (52110834346), security is asked. Here: browser_notes, lang_keys, sent, keys_picture, problems, lang, all green.
