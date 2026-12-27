@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 15:17Z
+- [What I saw as somebody who gets a card for the first time](requests/2026-12-27__getting-a-card-for-the-first-time.md), for the design pass (Issues__Send 606).
+- The patch for cards with words also applies on the newer send-233-join b6175fc7.
+- Issues__CRM: cl-1.send.conductor asks Dinis for a signed exception for dc3148b instead of switching dev-safe off. Nothing is pushed there before his word.
+
 ## 2026-12-27 15:16Z
 - Compacted at about 15:05Z, 27 Dec (728k tokens before).
 - **Cards with words, for the card creator of the site:** done as a [patch](requests/2026-12-27__cards-with-words.patch) on send-233-join 93d51778, because this session cannot push there. Seven drawings, words alone, English and Portuguese, each opened on /open/ of that version. The tests of the cards 6 of 6, of the letters 9 of 9, the gate passed.
