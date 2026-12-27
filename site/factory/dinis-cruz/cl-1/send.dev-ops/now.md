@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T00:40Z
+- **A weakness of my runner, found by cl-1.send.conductor:** a part found the Python tools of the parts beside it. Repaired in work/0001-own-tools.patch: one environment for each set of tools.
+- **"tools, keys" had never asked sgit at GitHub** before run 52031405350: it passed over it with only a line in the log. It asks now.
+- **Run 52031873445 (send-222-join) is red at "examples", and that is real:** the test fails here too, alone.
+- **For the design of "which tests a change needs":** each part is being watched here for the files that it reads. After that the rule is tried on the red runs of the last days.
+
 ## 2026-12-27T00:19Z
 - **Green on v0.2.20** (52029822012, send-534-rebased, 28c89bb3): 7.0 minutes and 53 machine minutes; the release of v0.2.20 took 10.5 and 119. All 107 parts and 1,243 test entries are there and passed. The comparison is on #534.
 - **test_pair is repaired by cl-1.send.conductor;** mine (work/0004) is dropped.
