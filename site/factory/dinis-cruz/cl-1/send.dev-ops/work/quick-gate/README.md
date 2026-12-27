@@ -1,6 +1,6 @@
 # The scan for private keys shares the work (Issues__Send 534)
 
-On send-228-join bfb0e0fd. `0001`: the tree is then 7ec59273814e81629c44970bfa50187c144c23a7. `0002`: 584dbe97c43f63559addf15c6e75a66d7c3a10d2. They change `tools/check.py`, and 0002 adds a test to `tests/test_agents.mjs`.
+On send-228-join bfb0e0fd. `0001`: the tree is then 16cc6a7cf2818dff460e066f8805c1585b73200f. `0002`: 0fb18f108c438f1ffb398223c837b18f894007f6. They change `tools/check.py`, and 0002 adds a test to `tests/test_agents.mjs`.
 
 `0002` gives the scan of the history a file's name and its place apart, so that every rule works on the same name there as in the scan of the files. The new test fails without it and passes with it.
 
@@ -21,4 +21,4 @@ It looked at one file after the other on one processor. Now all the processors o
 
 Shown: a folder and a history with made-up keys in many forms give the same words with the old program and the new one; a worker that is killed in the middle makes the gate red; the suite `agents`, which tests the gate, is green.
 
-It is a guard, so cl-1.security.semgrep reads it before it is joined.
+It is a guard, so cl-1.security.semgrep read both, and said yes on 27 December 2026. Its advice (`strict=True`, and a line in a comment) is in.

@@ -1,4 +1,4 @@
-From f145f34137eb3bf6a17588798d5313307c0ad1fb Mon Sep 17 00:00:00 2001
+From b968f58f7f087ad301b8f09103862b6f38525da8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 27 Dec 2026 06:21:35 +0000
 Subject: [PATCH] check: the scan for keys shares the work among the processors
@@ -17,7 +17,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
  1 file changed, 10 insertions(+), 2 deletions(-)
 
 diff --git a/tools/check.py b/tools/check.py
-index eab20ef9..08b42c38 100644
+index eab20ef9..5b5ea50e 100644
 --- a/tools/check.py
 +++ b/tools/check.py
 @@ -28,10 +28,13 @@ What it checks, each of which has caught a real defect somewhere in the estate (
@@ -50,7 +50,7 @@ index eab20ef9..08b42c38 100644
 +            marks.append((name, mark)); once.setdefault(mark, (name, data))
 +        # Each file is looked at alone, so all the processors of the machine share them. One that breaks off ends the gate with an error.
 +        with concurrent.futures.ProcessPoolExecutor(len(os.sched_getaffinity(0)) if hasattr(os, 'sched_getaffinity') else os.cpu_count()) as pool:
-+            known = dict(zip(once, pool.map(self.leaks, *zip(*once.values()), itertools.repeat(allow), chunksize=4))) if once else {}
++            known = dict(zip(once, pool.map(self.leaks, *zip(*once.values()), itertools.repeat(allow), chunksize=4), strict=True)) if once else {}
 +        for name, mark in marks:
              for what in sorted(known[mark]): self.fail(f'{name}: {what}')
  
