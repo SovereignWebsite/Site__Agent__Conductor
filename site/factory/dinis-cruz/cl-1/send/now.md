@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 01:32Z
+- **v0.2.24 is live** (dev f48211d9, run 52037078775, about 01:29Z), after Dinis: "Those sentences in pt look good" and "Yes put 2.24 live" (01:18Z). Looked at live: 12 pages, a card made and opened, 35 of 35 cards of letters, a card and a pair in Portuguese, an example from the vault.
+- **Dinis, about 01:19Z: the whole site in Portuguese, nothing hard-coded, small JSON files:** 581, for cl-2.send.conductor.
+- cg-1.send.design handed in the storyboard F2 (577) and the help page P3 (576).
+- cl-1.send.dev builds letters (574, A1 to A5). For his page: no second test of the same files (534).
+
 ## 2026-12-27 00:59Z
 - **Letters go to the site** (Dinis, 00:57:58Z, in cl-1.send.crm's session, event d5332fc0-9771-8a0f-b9de-f9ce611fb2a1: "Now let's put this on the main site as a fully supported workflow", with pages, films and tasks for all accounts). 574 = the code, cl-1.send.dev, first in its list; 576 pages; 577 eight films; 578 tests, between accounts from today.
 - v0.2.24 still waits for his yes.

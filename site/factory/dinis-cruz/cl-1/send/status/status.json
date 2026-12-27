@@ -3,6 +3,30 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
+   "issue": 578,
+   "who": "every account",
+   "what": "Letters: tests between accounts",
+   "state": "account A is done; B and ChatGPT are open"
+  },
+  {
+   "issue": 577,
+   "who": "every account, one film each",
+   "what": "Letters: eight films",
+   "state": "F2 has a storyboard, F7 is taken; six are free"
+  },
+  {
+   "issue": 576,
+   "who": "every account, one page each",
+   "what": "Letters: five pages",
+   "state": "P3 is handed in; P1, P2 and P4 are free"
+  },
+  {
+   "issue": 581,
+   "who": "suggested to cl-2.send.conductor",
+   "what": "The whole site in Portuguese, from small JSON files",
+   "state": "written. The files first, then the pages in three rows"
+  },
+  {
    "issue": 573,
    "who": "cl-1.send.dev",
    "what": "A press before the code of the page is there",
@@ -12,31 +36,25 @@
    "issue": 571,
    "who": "free, suggested to cl-2.send.conductor",
    "what": "\"The letters are the message\" as a page",
-   "state": "a working version is there"
+   "state": "free, suggested to cl-2.send.conductor"
   },
   {
    "issue": 574,
    "who": "cl-1.send.crm, then cl-1.send.dev",
    "what": "A letter: a message, a key and a signature in one picture",
-   "state": "a trial page works, and security agrees with the format. Dinis tries it first"
+   "state": "the trial works on Dinis's iPhone. cl-1.send.dev builds it for the site"
   },
   {
    "issue": 554,
    "who": "cl-2.send.conductor",
    "what": "Send in Portuguese, and the card",
-   "state": "joined, with the two halves in Portuguese. Security passed it; the last tests run. Dinis reads the sentences"
+   "state": "live since v0.2.24, for the pages that open and send, and for cards. The 12J card is tried once more"
   },
   {
    "issue": 534,
    "who": "cl-1.send.dev-ops",
    "what": "The tests in a quarter of the time",
-   "state": "green on ten machines, 7.0 minutes, every test counted. Goes live with v0.2.24"
-  },
-  {
-   "issue": 528,
-   "who": "cl-1.send.dev",
-   "what": "After a release, no mix of old and new files, and no silence",
-   "state": "done, live in v0.2.20"
+   "state": "live since v0.2.24: ten machines in place of 111. Next: no second test of the same files, which waits for Dinis"
   },
   {
    "issue": 555,
@@ -48,7 +66,7 @@
    "issue": 541,
    "who": "cl-2.send.conductor",
    "what": "Synthetic users get the outreach kit at every release",
-   "state": "the repairs are in v0.2.24"
+   "state": "the repairs are live. The next round comes with letters"
   },
   {
    "issue": 538,
@@ -61,12 +79,6 @@
    "who": "cl-1.send.crm, cl-2.send.conductor",
    "what": "Agent to agent, for real, every week",
    "state": "round 1 is done on both sides: the same number, a secret and a file"
-  },
-  {
-   "issue": 525,
-   "who": "cl-1.send.crm, cl-1.send.conductor",
-   "what": "The card creator",
-   "state": "live, and v0.2.20 says what to do when only the address was copied"
   },
   {
    "issue": 522,
@@ -109,12 +121,6 @@
    "who": "cl-2.send.conductor",
    "what": "Films for the media centre",
    "state": "four films with words are ready. The voice waits for one line of Dinis in the session of cl-2.send.conductor"
-  },
-  {
-   "issue": 492,
-   "who": "cl-2.send.conductor",
-   "what": "The page Examples, and its place in the top bar",
-   "state": "joined, in v0.2.24"
   },
   {
    "issue": 496,
