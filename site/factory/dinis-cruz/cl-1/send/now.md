@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 12:20Z
+- **Context compacted about 12:15Z**, at about 782,000 tokens (get_session); state read again.
+- **v0.2.30 is green** (send-230-join e02f46b2, run 52106527010, 6.8 minutes) and holds all of v0.2.29. cl-1.security.semgrep is asked for its word on this exact commit. release230.sh is ready, from 01ecee86.
+- v0.2.29 (086dd571) still waits for Dinis's yes. Nothing was put live.
+
 ## 2026-12-27 11:33Z
 - **v0.2.29 is ready** (send-229-join 086dd571, run 52101202327 green, security round 211): release229.sh, from 01ecee86, waits for Dinis's yes. The guard against keys had refused a first history: a PNG of one pixel in one commit; two commits were joined, the files are the same.
 - agent.py, open only, is v0.2.30, on this base.
