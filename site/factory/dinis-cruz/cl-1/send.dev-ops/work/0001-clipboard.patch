@@ -1,0 +1,200 @@
+From da66d3c6024535b54934ac4c7d83be389523e8ab Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 01:17:11 +0000
+Subject: [PATCH] tests: a test that reads the clipboard has a browser of its
+ own (Issues__Send 534)
+
+All windows of one browser share one clipboard, and tests run at the same time. So one test found what another had copied: home in run 51695056273, lock in run 51972929159.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/browser.mjs       |  8 ++++----
+ tests/code.mjs          |  6 ++++++
+ tests/test_agents.mjs   |  2 +-
+ tests/test_cases.mjs    |  2 +-
+ tests/test_home.mjs     | 10 +++++-----
+ tests/test_inside.mjs   |  2 +-
+ tests/test_lock.mjs     |  9 +++++----
+ tests/test_problems.mjs |  2 +-
+ 8 files changed, 24 insertions(+), 17 deletions(-)
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index f418299..66f31eb 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -9,7 +9,7 @@ import { execSync } from 'node:child_process'
+ import path from 'node:path'
+ import { page as local } from '../tools/serve.mjs'
+ import { stop } from './stop.mjs'
+-import { CODE, patientDrawings, emptyPage } from './code.mjs'
++import { CODE, patientDrawings, emptyPage, apart } from './code.mjs'
+ 
+ export const ROOT = path.resolve(import.meta.dirname, '..'), WWW = path.join(ROOT, 'www'), WAIT = Number(process.env.WAIT) || 60000
+ const pin = JSON.parse(await readFile(path.join(ROOT, 'tools/api.json'), 'utf8'))
+@@ -41,9 +41,9 @@ export async function start() {
+ }
+ export async function end() { const same = built() === from; await browser?.close(); server?.closeAllConnections(); server?.close(); await api?.close(); if (!same) throw new Error('www/ was built again while these tests ran, so what failed may be no fault. Run them again') }
+ 
+-/** One browser of its own. sent: everything that left it. faults: errors, and what the policy of a page refused. accept: the answer to a question of the page. */
+-export async function visitor({ token = false, accept = true, ...options } = {}) {
+-    const context = await browser.newContext({ locale: 'en-GB', timezoneId: 'Europe/London', viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'], acceptDownloads: true, ...options })
++/** One browser of its own. sent: everything that left it. faults: errors, and what the policy of a page refused. accept: the answer to a question of the page. clipboard: this test reads the clipboard, or pastes from it. */
++export async function visitor({ token = false, accept = true, clipboard = false, ...options } = {}) {
++    const context = await (clipboard ? await apart(browser) : browser).newContext({ locale: 'en-GB', timezoneId: 'Europe/London', viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'], acceptDownloads: true, ...options })
+     const v = { context, sent: [], faults: [], said: [], asked: '', accept }
+     context.on('request', r => v.sent.push(`${r.method()} ${r.url()} ${JSON.stringify(r.headers())} ${r.postDataBuffer()?.toString('latin1') ?? ''}`))
+     context.on('page', p => {
+diff --git a/tests/code.mjs b/tests/code.mjs
+index c6bb94c..8a0180b 100644
+--- a/tests/code.mjs
++++ b/tests/code.mjs
+@@ -10,3 +10,9 @@ export async function patientDrawings(context) {
+ }
+ /** An empty page of the site, at /404.html, where a test imports modules by hand: with the map of the addresses, so that it gets the code of this build and not the frozen one. */
+ export const emptyPage = context => context.route('**/404.html', r => r.fulfill({ contentType: 'text/html', body: `<!doctype html><html lang="en-GB"><title>An empty page</title><script type="importmap">${JSON.stringify({ imports: { '/assets/': `/${path.relative(WWW, CODE)}/` } })}</script>` }))
++/** A browser of its own, for a test that reads the clipboard or pastes from it: all the windows of one browser share one clipboard, and tests that run at the same time copy too ("Send" does it by itself).
++ *  Without it, one test found what another had copied (Issues__Send #534). It ends with the browser of the suite. visitor({ clipboard: true }) uses it. */
++export async function apart(browser) {
++    const type = browser.browserType(), own = await type.launch().catch(() => type.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' }))
++    browser.once('disconnected', () => own.close()); return own
++}
+diff --git a/tests/test_agents.mjs b/tests/test_agents.mjs
+index df8e6a6..1d77cd0 100644
+--- a/tests/test_agents.mjs
++++ b/tests/test_agents.mjs
+@@ -230,7 +230,7 @@ describe('test agents', { concurrency: 3 }, () => {
+         const e = await check({ 'x.txt': stranger.short }); assert.match(e, new RegExp(stranger.print)); const half = lamp.privateKey.slice(0, 300) + stranger.short.slice(300); assert.match(await check({ 'x.txt': half }), /cannot read/)
+     })
+     test('the page: every key as text, as a picture and as raw files that belong together, and the prompt with the whole program in it', async () => {
+-        const v = await visitor(), { page } = v, prompt = String(await agentFile('prompt.md')), program = await readFile(PY, 'utf8'); await go(page, '/test-agents/')
++        const v = await visitor({ clipboard: true }), { page } = v, prompt = String(await agentFile('prompt.md')), program = await readFile(PY, 'utf8'); await go(page, '/test-agents/')
+         assert.match(await page.innerText('#on-purpose'), /private keys of these three on purpose. Everybody can open/); assert.match(await page.innerText('main'), /No real secrets: everybody has these keys/)
+         assert.match(await page.innerText('#empty-chat'), /new, empty chat: no connectors, no accounts, and no files of yours[\s\S]*If it is not empty, the AI will name what it sees, and ask you first\. That is right\./)
+         for (const a of agents) {
+diff --git a/tests/test_cases.mjs b/tests/test_cases.mjs
+index 4a57b79..8afa7f9 100644
+--- a/tests/test_cases.mjs
++++ b/tests/test_cases.mjs
+@@ -56,7 +56,7 @@ describe('each job, from its page alone', { concurrency: 3, skip: skip('jobs') }
+         for (const v of [a, b]) { await quiet(v, PASSWORD, words); assert.equal(await v.page.evaluate(async () => (await indexedDB.databases()).length), 0) }
+     })
+     test('ask for a secret: a key, a message, the other person gives the picture to the page and types it, and only the first can read the answer', async () => {
+-        const a = await visitor(), b = await visitor(), { words, message: asked, key, lock, backup } = await makeKey(a)
++        const a = await visitor({ clipboard: true }), b = await visitor(), { words, message: asked, key, lock, backup } = await makeKey(a)
+         assert.equal(asked, message('ask-for-a-secret').message.replace('https://send.sgit.ai', origin), 'the page shows the message that the product writes'); assert.ok(!asked.includes('#')); assert.match(key, /^to\.[\w-]+$/); assert.equal(await a.page.locator('#my-key a[href*="#"]').count(), 0); assert.match(backup.name, /^send-key-backup-/); assert.ok(!backup.body.toString().includes(words))
+         await a.page.click('#copy-ask'); assert.equal(await a.page.evaluate(() => navigator.clipboard.readText()), asked)
+         const text = await a.page.innerText('#my-key'); assert.match(text, /the backup brings it back/); assert.doesNotMatch(text, /nobody can open/)
+diff --git a/tests/test_home.mjs b/tests/test_home.mjs
+index e9d7f0d..4538e49 100644
+--- a/tests/test_home.mjs
++++ b/tests/test_home.mjs
+@@ -14,7 +14,7 @@ import { execSync } from 'node:child_process'
+ import path from 'node:path'
+ import { countSteps } from './browser.mjs'
+ import { stop, parts } from './stop.mjs'
+-import { CODE, patientDrawings } from './code.mjs'
++import { CODE, patientDrawings, apart } from './code.mjs'
+ 
+ const ROOT = path.resolve(import.meta.dirname, '..'), WWW = path.join(ROOT, 'www')
+ const json = async f => JSON.parse(await readFile(path.join(ROOT, f), 'utf8'))
+@@ -28,8 +28,8 @@ const WAIT = 60000, axe = process.env.AXE && await readFile(path.join(process.en
+ const { skip } = parts('home', 'look', 'size')
+ let server, origin, browser, patient, ours
+ 
+-async function visitor(options = {}) {
+-    const context = await browser.newContext({ locale: 'en-GB', viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'], ...options })
++async function visitor({ clipboard = false, ...options } = {}) {
++    const context = await (clipboard ? await apart(browser) : browser).newContext({ locale: 'en-GB', viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'], ...options })
+     const v = { context, sent: [], faults: [] }
+     context.on('request', r => v.sent.push(`${r.method()} ${r.url()} ${r.postData() ?? ''}`))
+     context.on('page', p => { p.on('pageerror', e => v.faults.push(String(e))); p.on('console', m => { if (m.type() === 'error') v.faults.push(m.text()) }) })
+@@ -84,7 +84,7 @@ describe('home: what you give to the home page, and where it sends you', { concu
+         })
+     test('while somebody types a secret the picture is the message: it comes with the first key and not before, on a computer beside the box and on a phone between the field and the button; Copy gives it, the words come, and it counts once (issue 406)', async () => {
+         for (const [width, height] of [[1280, 800], [390, 844]]) {
+-            const v = await visitor({ viewport: { width, height } }), { page } = v, asked = []; page.on('request', r => asked.push(r.url())); await countSteps(v.context); await v.context.grantPermissions(['clipboard-read', 'clipboard-write'])
++            const v = await visitor({ viewport: { width, height }, clipboard: true }), { page } = v, asked = []; page.on('request', r => asked.push(r.url())); await countSteps(v.context); await v.context.grantPermissions(['clipboard-read', 'clipboard-write'])
+             await page.goto(origin + '/'); await page.waitForSelector('#vault-pick option', { state: 'attached', timeout: WAIT }); await page.waitForTimeout(500); assert.ok(!asked.some(u => /live\.mjs/.test(u)), 'not before somebody types'); const state = s => page.waitForSelector(`#live-card[data-state=${s}]`, { timeout: WAIT }), steps = () => page.evaluate(() => window.__steps ?? [])
+             await page.focus('#start-text'); await page.keyboard.type('t'); await page.waitForSelector('#send-form[data-stage=secret]'); await page.keyboard.type('ulip-ladder-42'); await state('ready'); assert.equal(await page.inputValue('#secret-text'), 'tulip-ladder-42'); assert.equal(await page.innerText('#go'), 'Copy the picture'); assert.doesNotMatch(await page.innerText('main'), /made when you press/)
+             const at = s => page.locator(s).boundingBox(), [text, art, go] = [await at('#secret-text'), await at('#live-card'), await at('#go')], where = JSON.stringify({ text, art, go }); if (width > 900) assert.ok(art.x > text.x + text.width && art.y + art.height <= height, where); else assert.ok(art.y > text.y + text.height && go.y > art.y + art.height && go.y + go.height <= height, where)
+@@ -147,7 +147,7 @@ describe('home: what you give to the home page, and where it sends you', { concu
+         await page.goto(origin + '/'); await page.click('#start-text'); const end = await letters(page, ['h', 'he', 'hel'], 'hello'); go(); await ready(page); await end(); await is(page, 'hello'); await context.close()
+     })
+     test('an encrypted text of ours pasted into the secret opens (#385)', async () => {
+-        const v = await open(), { page } = v; await page.waitForSelector('#paste-button:not(.waits)', { timeout: WAIT })
++        const v = await open({ clipboard: true }), { page } = v; await page.waitForSelector('#paste-button:not(.waits)', { timeout: WAIT })
+         await page.click('#start-text'); await page.evaluate(() => navigator.clipboard.writeText('s.' + 'A'.repeat(60))); await page.keyboard.press('ControlOrMeta+V'); await page.waitForSelector('#open-it', { timeout: WAIT }); assert.equal(await page.inputValue('#secret-text'), '')
+     })
+     test('a picture that is not ours: it says so, and both ways on are there', async () => {
+diff --git a/tests/test_inside.mjs b/tests/test_inside.mjs
+index c3ef53e..3785e0d 100644
+--- a/tests/test_inside.mjs
++++ b/tests/test_inside.mjs
+@@ -42,7 +42,7 @@ describe('inside another app', { concurrency: 2 }, () => {
+         await page.click('#swap-save-backup'); await page.waitForSelector('#inside-save', { timeout: M.WAIT }); assert.match(await page.innerText('#inside-save'), /Look for send-key-backup-[0-9a-f]{16}\.txt on your phone before you close this page/); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('every page of the tool says it, the strict ones too, at 320 px, and the address goes with one press', async () => {
+-        const v = await inside({ viewport: { width: 320, height: 700 } }), { page } = v
++        const v = await inside({ viewport: { width: 320, height: 700 }, clipboard: true }), { page } = v
+         for (const p of ['/', '/send/', '/open/', '/secret/', '/secret/share/', '/keys/', '/contacts/', '/use-cases/send-a-password/']) {
+             await page.goto(M.origin + p); await page.waitForSelector('#inside-app', { timeout: M.WAIT }); await page.click('#inside-app summary'); await page.waitForTimeout(150)
+             assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), p); assert.match(await page.innerText("#inside-app"), /Google does not let you sign in[^]*The app can also see what is on this page/)
+diff --git a/tests/test_lock.mjs b/tests/test_lock.mjs
+index 90a89c4..60fda67 100644
+--- a/tests/test_lock.mjs
++++ b/tests/test_lock.mjs
+@@ -17,6 +17,7 @@ import path from 'node:path'
+ import { forThisMachine } from '../tools/serve.mjs'
+ import { oldLink } from './old-link.mjs'
+ import { stop } from './stop.mjs'
++import { apart } from './code.mjs'
+ /** "Who can open it" and "Where" are under "More choices" (Issues__Send #385): open it, then choose. */
+ const choice = async (page, selector) => { const more = page.locator('#more'); if (await more.count() && !(await more.evaluate(d => d.open))) await page.click('#more summary'); await page.check(selector) }
+ /** One box (Issues__Send #385): a secret begins when something is typed in it, and its field is then empty again for the test; a file
+@@ -42,8 +43,8 @@ const file = { name: NAME, mimeType: 'application/octet-stream', buffer: BYTES }
+ let api, server, origin, browser, owner, mine, other                    // owner: the browser that has the key. mine: that key, from its backup. other: another key
+ 
+ /** One browser of its own, and everything that it sent. The pages have their own strict policy, and what it refuses is an error in the console, so it is in faults. */
+-async function visitor({ token = false, accept = true, ...options } = {}) {
+-    const context = await browser.newContext({ locale: 'en-GB', timezoneId: 'Europe/London', viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'], acceptDownloads: true, ...options })
++async function visitor({ token = false, accept = true, clipboard = false, ...options } = {}) {
++    const context = await (clipboard ? await apart(browser) : browser).newContext({ locale: 'en-GB', timezoneId: 'Europe/London', viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'], acceptDownloads: true, ...options })
+     const v = { context, sent: [], faults: [], said: [] }
+     context.on('request', r => v.sent.push(`${r.method()} ${r.url()} ${JSON.stringify(r.headers())} ${r.postDataBuffer()?.toString('latin1') ?? ''}`))
+     context.on('page', p => {
+@@ -126,7 +127,7 @@ before(async () => {
+     browser = await chromium.launch().catch(() => chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' })).catch(() => stop('chromium is not available'))
+     const pair = send.keys.makeKeyPair()
+     // The owner makes a key in the browser, and saves the backup.
+-    owner = await visitor(); const { page } = owner
++    owner = await visitor({ clipboard: true }); const { page } = owner
+     await page.goto(origin + '/keys/'); await page.click('#make-key', { timeout: WAIT }); await page.waitForSelector('#backup-words', { timeout: WAIT })
+     const words = await page.innerText('#backup-words')
+     const [d] = await Promise.all([page.waitForEvent('download', { timeout: WAIT }), page.click('#save-backup')])
+@@ -239,7 +240,7 @@ describe('who can open it', { concurrency: 4 }, () => {
+         assert.ok(await page.locator(box).count())
+     })
+     test('what a person pastes as a key: PEM, a bundle and a link are taken, and everything else gets an answer', async () => {
+-        const v = await visitor(), { page } = v; await toSend(page); await choice(page, 'input[name=who][value=person]')
++        const v = await visitor({ clipboard: true }), { page } = v; await toSend(page); await choice(page, 'input[name=who][value=person]')
+         const otherLong = await send.keys.compareText((await send.keys.readPublicKey(other.text)).publicKey); assert.match(otherLong, /^([0-9a-f]{4} ){7}[0-9a-f]{4}$/)
+         const give = async x => { await page.fill('#their-key', ''); await page.fill('#their-key', x); return (await says(page, '#their-key-says')).replace(/\s+/g, ' ') }
+         for (const x of [other.pem, JSON.stringify({ agent: 'made up', bundle: { v: 1, encrypt: other.pem, fingerprint: other.print, label: '<img src=x>' } }), other.text, `${origin}/send/#${other.text}`]) assert.match(await give(x), new RegExp(`This is the key ${other.print}\\. Compare this: ${otherLong} ?Ask the person to read theirs`))
+diff --git a/tests/test_problems.mjs b/tests/test_problems.mjs
+index 07c63f6..f79c9cb 100644
+--- a/tests/test_problems.mjs
++++ b/tests/test_problems.mjs
+@@ -133,7 +133,7 @@ describe('when something goes wrong', { concurrency: 3 }, () => {
+         await asSecret(page); await page.fill('#secret-text', 'w'.repeat(1501)); await told(page, '#secret-says', 'This is too long for a picture. Make it shorter, or send it as a file.', 'too-long', false)
+     })
+     test('a lost link is in Keys and in Vaults; one that is stopped says so; without the access key it cannot be stopped', async () => {
+-        const v = await visitor({ token: true }), { page } = v; await toSend(page); await page.setInputFiles('#file', small); await page.click('#go'); const link = await oldLink(page)
++        const v = await visitor({ token: true, clipboard: true }), { page } = v; await toSend(page); await page.setInputFiles('#file', small); await page.click('#go'); const link = await oldLink(page)
+         await go(page, '/keys/'); await told(page, '#keys', 'Transfers sent', 'lost-link', false); const [tab] = await Promise.all([v.context.waitForEvent('page'), page.locator('#keys a', { hasText: 'Open' }).click()]); await tab.click('#how-often', { timeout: WAIT }); assert.equal(tab.url(), link); await told(tab, '#progress', 'Downloads so far', 'wrong-person', false)
+         const kept = page.locator('#keys li', { hasText: 'plan.txt' }), clip = () => page.evaluate(() => navigator.clipboard.readText()); await kept.getByRole('button', { name: 'Copy link' }).click(); assert.equal(await clip(), link); assert.equal(await kept.getByRole('button', { name: 'Copy key' }).count(), 0)
+         const b = await visitor(), file = await saved(page, () => page.click('#export')); await go(b.page, '/keys/'); await told(b.page, '#kept', 'This browser keeps no keys for you yet.', 'cleared', false); await b.page.setInputFiles('#import', { name: file.name, mimeType: 'application/json', buffer: file.body }); await says(b.page, '#keys', /plan\.txt/)
+-- 
+2.43.0
+

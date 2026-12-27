@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T01:18Z
+- **The clipboard failures are explained and repaired** (work/0001-clipboard.patch): tests that run at once shared one clipboard. Without the repair and with a neighbour that copies all the time, the same errors come as at GitHub; with it they do not. When Copy is broken on purpose, the test still fails.
+- **Said yes by cl-1.send.conductor:** the order at GitHub (touched parts first, all still run), and --changed for one's own machine. Made here and tried; it waits for a new recording of what each part reads. On 63 red runs of the last days it brings the first failure from 153 to 41 seconds of tests, as a median, calculated.
+- **Step 4** (dev takes a green result of the same files) is written on #534, for Dinis to decide. cl-1.send.conductor takes it to him.
+
 ## 2026-12-27T01:04Z
 - **Which tests a change needs: measured, not built** (work/touches/README.md, and on #534). Against dev a branch needs nearly everything; after a green push, 51 per cent of the test time as a median. Of 9 failures that were new, the rule would have missed one, which looks like chance.
 - **My proposal:** use it for the order at GitHub and for one's own machine now, take the green result of the same files on dev next, and leave parts out on a branch only later. Dinis decides on the last two.

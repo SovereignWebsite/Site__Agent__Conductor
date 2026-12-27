@@ -1,9 +1,7 @@
 # Patches for SGit-AI__Website__Send (Issues__Send 534)
 
-`0001-own-tools.patch`, on send-222-join at 449cb37. No change of `www/`; the tree is then 87848e9675bdae639cfd931cfc931bc26dc4fabf.
+`0001-clipboard.patch`, on send-222-join at 6d215318. Tests only, no change of `www/`; the tree is then 1279c65b15655bf2d02b68fda5af42b0d06d5109.
 
-- `tests/run.mjs --install <folder>` makes one Python environment for each set of tools, and with `TOOLS=<folder>` a part finds only its own. A part whose tools are missing ends the run and is named
-- `ci.yml` uses it, and no longer installs for all parts of a machine together
-- `tests/parts.json`: the times of run 52031873445 for 97 parts. That run was stopped, so 12 parts keep the time they had. `examples` failed after a wait of 60 seconds, so its 77 is 137 less 60
+A test that reads the clipboard, or pastes from it, gets a browser of its own: `visitor({ clipboard: true })`. All windows of one browser share one clipboard, and tests run at the same time, so one test found what another had copied. It explains two failures with no reason in the change: `home` in run 51695056273 and `lock` in run 51972929159.
 
-The patches for the ten machines are on the branches send-534-rebased and send-222-join already.
+The older patches (ten machines, own tools) are in the branch already.
