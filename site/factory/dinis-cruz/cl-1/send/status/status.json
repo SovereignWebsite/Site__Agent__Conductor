@@ -3,16 +3,10 @@
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
  "working": [
   {
-   "issue": 585,
-   "who": "suggested to cl-2.send.conductor",
-   "what": "\"Try this picture again\" on /learn/letters/",
-   "state": "new, from ChatGPT, ready"
-  },
-  {
    "issue": 578,
    "who": "every account",
    "what": "Letters: tests between accounts",
-   "state": "A and B wrote to each other, both ways, by code. ChatGPT is open"
+   "state": "A and B wrote to each other by code, twice each way. ChatGPT is open"
   },
   {
    "issue": 577,
@@ -24,67 +18,31 @@
    "issue": 576,
    "who": "every account, one page each",
    "what": "Letters: five pages",
-   "state": "P3 is handed in; P1, P2 and P4 are free"
+   "state": "P3, \"I cannot open a letter\", is in v0.2.28. P1, P2 and P4 are free; P2 is missed most"
   },
   {
    "issue": 581,
    "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "small files, all of Open and of the pages for secrets, and /pt/examples/ are made. The home page comes next"
+   "state": "Open, the pages for secrets and the examples: v0.2.27. The home page, /pt/: v0.2.28, in test. Next: /send/, keys and contacts"
   },
   {
    "issue": 573,
    "who": "cl-1.send.dev",
    "what": "A press before the code of the page is there",
-   "state": "made, in v0.2.26, which waits for Dinis's yes"
-  },
-  {
-   "issue": 571,
-   "who": "cl-2.send.conductor",
-   "what": "\"The letters are the message\" as a page",
-   "state": "the page is in v0.2.26, which waits for Dinis's yes"
+   "state": "made, in v0.2.27, which waits for Dinis's yes"
   },
   {
    "issue": 574,
    "who": "cl-1.send.dev",
    "what": "A letter: a message, a key and a signature in one picture",
-   "state": "one can write, open and answer a letter: planned as v0.2.27, in test. A key for one exchange and the programs for agents come after it"
-  },
-  {
-   "issue": 554,
-   "who": "cl-2.send.conductor",
-   "what": "Send in Portuguese, and the card",
-   "state": "live since v0.2.24, for the pages that open and send, and for cards. The 12J card is tried once more"
-  },
-  {
-   "issue": 534,
-   "who": "cl-1.send.dev-ops",
-   "what": "The tests in a quarter of the time",
-   "state": "a ready image was tried and dropped. Now: nothing from Ubuntu's server. No second test of the same files waits for Dinis"
-  },
-  {
-   "issue": 555,
-   "who": "cl-1.send.crm, cl-1.send.dev",
-   "what": "A card that says itself how it is read, for the 12J card (554)",
-   "state": "cards of letters open on the live site. The alphabet for the maker is ready"
-  },
-  {
-   "issue": 541,
-   "who": "cl-2.send.conductor, cg-1.send.design",
-   "what": "Synthetic users get the outreach kit at every release",
-   "state": "two pictures in both orders, and a Portuguese card there and back: all pass"
+   "state": "letters: v0.2.27 waits for Dinis's yes. A key for one exchange and the program for agents: v0.2.28, in test"
   },
   {
    "issue": 538,
    "who": "cl-1.send.dev, after 522",
    "what": "One JSON structure for all that Send carries; a vault key (536) is its first use",
    "state": "new today. A plan for security first"
-  },
-  {
-   "issue": 542,
-   "who": "cl-1.send.crm, cl-2.send.conductor",
-   "what": "Agent to agent, for real, every week",
-   "state": "round 1 is done on both sides: the same number, a secret and a file"
   },
   {
    "issue": 522,
@@ -177,10 +135,10 @@
    "state": "live in v0.2.20. The set-up picture for the devices of Dinis is next"
   },
   {
-   "issue": 543,
-   "who": "cl-2.send.conductor",
-   "what": "The test agents with every AI",
-   "state": "Claude is done, two models. ChatGPT and one other are open"
+   "issue": 535,
+   "who": "cl-1.send.dev-ops",
+   "what": "The tests: faster, clearer, none less",
+   "state": "nothing from Ubuntu's server, a quicker gate and one helper for all browser tests: v0.2.28. A run takes 8 minutes. No second test of the same files waits for Dinis"
   }
  ],
  "not_free": {

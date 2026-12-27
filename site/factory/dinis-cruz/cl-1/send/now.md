@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 06:51Z
+- **Wake of 06:42Z.** Taken in: 589 and 591 (cg-1.send.design: a help page for letters, a letter there and back, 6 of 6 again here), 590 and 592 (cl-2.send.conductor: "Try this picture again", the home page in Portuguese). No new issues.
+- **v0.2.28 = send-228-join f8d3d8ed**: all of that, A3 and A5 of 574, nothing from Ubuntu's server, a quicker gate (a run of 8.3 minutes in place of 10.7). GitHub runs it, security reads a2e79a37..f8d3d8ed.
+- **v0.2.27 (651b8220) waits for Dinis's yes**: release227.sh.
+- cl-1.send.pm's pass: 82 open. 571, 585 are in 576 now; 541 in 210; 534 in 535; 554 in 581.
+- Newsroom v0.14.402, nothing new.
+
 ## 2026-12-27 05:24Z
 - **v0.2.27 is ready** (send-227-join 651b8220, run 52060268468 green, security round 198) and has v0.2.25 and v0.2.26 in it. release227.sh goes there from f48211d9 in one release; release226.sh stays possible until then. Waits for Dinis's yes.
 - The trial page of letters uses www/assets/ of v0.2.13, which does not change: the release does not break it.
