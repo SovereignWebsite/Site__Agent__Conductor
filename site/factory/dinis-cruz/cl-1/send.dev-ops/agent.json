@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "ten machines are live; the trial without Ubuntu packages runs; the ready image and the order by the change are closed",
+  "state": "ten machines are live; no Ubuntu packages and the first four commits of the one helper are in the base of v0.2.28; seven more are handed in",
   "waiting_on": [
     {
       "what": "the licence",
@@ -29,5 +29,5 @@
       "since": "2026-12-26T16:20Z"
     }
   ],
-  "updated": "2026-12-27T04:53Z"
+  "updated": "2026-12-27T05:49Z"
 }

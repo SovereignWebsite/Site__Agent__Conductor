@@ -1,0 +1,290 @@
+From 6f012a9dc828a72472db8cca24e4525ed2390d2b Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 05:48:38 +0000
+Subject: [PATCH] tests: Playwright and Chromium are found and started in one
+ place (Issues__Send 535)
+
+tests/chromium.mjs, for browser.mjs and the six suites that serve the pages in a way of their own on
+purpose: app, storyboards, policy, obs, file_picture and keyring. The same tests before and after.
+In obs, file_picture and keyring CHROMIUM_PATH helps now too. test_secret.mjs is to follow.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/browser.mjs           |  5 ++---
+ tests/chromium.mjs          |  8 ++++++++
+ tests/code.mjs              |  2 +-
+ tests/test_app.mjs          | 14 ++------------
+ tests/test_file_picture.mjs |  5 ++---
+ tests/test_keyring.mjs      |  5 ++---
+ tests/test_obs.mjs          |  5 ++---
+ tests/test_policy.mjs       |  6 +++---
+ tests/test_storyboards.mjs  | 14 ++------------
+ 9 files changed, 24 insertions(+), 40 deletions(-)
+ create mode 100644 tests/chromium.mjs
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index dd7024be..4962ad12 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -5,10 +5,10 @@ import assert from 'node:assert/strict'
+ import http from 'node:http'
+ import { readFile } from 'node:fs/promises'
+ import { existsSync, readdirSync, statSync } from 'node:fs'
+-import { execSync } from 'node:child_process'
+ import path from 'node:path'
+ import { page as local } from '../tools/serve.mjs'
+ import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
+ import { CODE, patientDrawings, emptyPage, apart } from './code.mjs'
+ 
+ export const ROOT = path.resolve(import.meta.dirname, '..'), WWW = path.join(ROOT, 'www'), WAIT = Number(process.env.WAIT) || 60000
+@@ -20,7 +20,6 @@ if (!existsSync(path.join(RELEASE, 'send/send-keys.js'))) stop(`the pinned relea
+ if (!existsSync(path.join(WWW, 'contacts/index.html'))) stop('www/ is not built; run python3 tools/build.py')
+ export const send = await import(path.join(RELEASE, 'send/send-api.js'))
+ const { startServer } = await import(path.join(RELEASE, 'tests/server.mjs'))
+-const { chromium } = await import('playwright').catch(() => import(path.join(execSync('npm root -g').toString().trim(), 'playwright/index.mjs'))).catch(() => stop('playwright is not installed'))
+ const axe = process.env.AXE && await readFile(path.join(process.env.AXE, 'axe.min.js'), 'utf8')
+ export const { agents } = JSON.parse(await readFile(path.join(ROOT, 'website/data/agents.json'), 'utf8'))
+ // The reader of the strip stops after 2 seconds, and a busy machine is slower than that. Only this number is changed.
+@@ -39,7 +38,7 @@ export async function start({ asIs = false } = {}) {
+     api = await startServer()
+     server = http.createServer(async (q, r) => { const p = await local(WWW, q.url, asIs); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain' }); r.end(p?.body) })
+     await new Promise(ok => server.listen(0, '127.0.0.1', ok)); origin = `http://127.0.0.1:${server.address().port}`
+-    browser = await chromium.launch().catch(() => chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' })).catch(() => stop('chromium is not available'))
++    browser = await launch()
+ }
+ export async function end() { const same = built() === from; await browser?.close(); server?.closeAllConnections(); server?.close(); await api?.close(); if (!same) throw new Error('www/ was built again while these tests ran, so what failed may be no fault. Run them again') }
+ 
+diff --git a/tests/chromium.mjs b/tests/chromium.mjs
+new file mode 100644
+index 00000000..45a6df3b
+--- /dev/null
++++ b/tests/chromium.mjs
+@@ -0,0 +1,8 @@
++/* chromium.mjs: finds Playwright, and starts Chromium. One place for every test (Issues__Send #535). Playwright is here for the project or for the whole machine; Chromium is the one of
++ * Playwright, or the one at CHROMIUM_PATH. When one of the two is missing it says SKIP and fails: stop.mjs. */
++import { execSync } from 'node:child_process'
++import path from 'node:path'
++import { stop } from './stop.mjs'
++
++export const { chromium } = await import('playwright').catch(() => import(path.join(execSync('npm root -g').toString().trim(), 'playwright/index.mjs'))).catch(() => stop('playwright is not installed'))
++export const launch = () => chromium.launch().catch(() => chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' })).catch(() => stop('chromium is not available'))
+diff --git a/tests/code.mjs b/tests/code.mjs
+index 8a0180ba..b605d2b5 100644
+--- a/tests/code.mjs
++++ b/tests/code.mjs
+@@ -13,6 +13,6 @@ export const emptyPage = context => context.route('**/404.html', r => r.fulfill(
+ /** A browser of its own, for a test that reads the clipboard or pastes from it: all the windows of one browser share one clipboard, and tests that run at the same time copy too ("Send" does it by itself).
+  *  Without it, one test found what another had copied (Issues__Send #534). It ends with the browser of the suite. visitor({ clipboard: true }) uses it. */
+ export async function apart(browser) {
+-    const type = browser.browserType(), own = await type.launch().catch(() => type.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' }))
++    const own = await (await import('./chromium.mjs')).launch()
+     browser.once('disconnected', () => own.close()); return own
+ }
+diff --git a/tests/test_app.mjs b/tests/test_app.mjs
+index 4fee749c..9f57520b 100644
+--- a/tests/test_app.mjs
++++ b/tests/test_app.mjs
+@@ -11,10 +11,10 @@
+ import fs from 'fs'
+ import http from 'http'
+ import path from 'path'
+-import { execSync } from 'child_process'
+ import { forThisMachine } from '../tools/serve.mjs'
+ import { oldLink } from './old-link.mjs'
+ import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
+ /** "Who can open it" and "Where" are under "More choices" (Issues__Send #385): open it, then choose. */
+ const choice = async (page, selector) => { const more = page.locator('#more'); if (await more.count() && !(await more.evaluate(d => d.open))) await page.click('#more summary'); await page.check(selector) }
+ 
+@@ -31,12 +31,6 @@ const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if
+ if (!fs.existsSync(path.join(RELEASE, 'send/send-api.js'))) stop(`the pinned release ${pin.release} is not at ${RELEASE}; set SEND_API=<a checkout of ${pin.host}>`)
+ if (!fs.existsSync(path.join(WWW, 'index.html'))) stop('www/ is not built; run python3 tools/build.py')
+ 
+-async function playwright() {
+-    try { return await import('playwright') } catch (e) {
+-        try { const g = execSync('npm root -g').toString().trim(); return await import(path.join(g, 'playwright', 'index.mjs')) }
+-        catch (e2) { stop('playwright is not installed') }
+-    }
+-}
+ const serve = (root) => new Promise(resolve => {
+     const s = http.createServer((req, res) => {
+         let p = path.join(root, decodeURIComponent(new URL(req.url, 'http://x').pathname))
+@@ -51,11 +45,7 @@ const { startServer } = await import(path.join(RELEASE, 'tests/server.mjs'))
+ const api = await startServer()
+ const site = await serve(WWW)
+ const origin = `http://127.0.0.1:${site.address().port}`
+-const pw = await playwright()
+-let browser
+-try { browser = await pw.chromium.launch() } catch (e) {
+-    try { browser = await pw.chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' }) } catch (e2) { stop('chromium is not available') }
+-}
++const browser = await launch()
+ const ctx = await browser.newContext({ acceptDownloads: true })
+ const apiHits = []          // the pinned release: from its own host, or from this site at /api/<release>/ (tools/api.json served)
+ ctx.on('request', r => { const m = new RegExp(`/api/${pin.release.replace(/\./g, '\\.')}/(.+)$`).exec(new URL(r.url()).pathname); if (pin.served && m) apiHits.push(m[1]) })
+diff --git a/tests/test_file_picture.mjs b/tests/test_file_picture.mjs
+index 4ea431d3..6b6c2ade 100644
+--- a/tests/test_file_picture.mjs
++++ b/tests/test_file_picture.mjs
+@@ -12,18 +12,17 @@ import assert from 'node:assert/strict'
+ import http from 'node:http'
+ import { readFile } from 'node:fs/promises'
+ import { existsSync } from 'node:fs'
+-import { execSync } from 'node:child_process'
+ import path from 'node:path'
+ import { waves, photo, LOOKS, CARDS, DESIGNS } from '../website/assets/secret/file-picture-art.mjs'
+ import { makePicture, makePixels, sizeFor, cardHeight, toPng, readPicture, openPicture, pixelsOf, PictureError, SAY, LIMITS } from '../website/assets/secret/file-picture.mjs'
+ import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
+ 
+ const ROOT = path.resolve(import.meta.dirname, '..')
+ const pin = JSON.parse(await readFile(path.join(ROOT, 'tools/api.json'), 'utf8'))
+ const RELEASE = path.join(process.env.SEND_API ? path.resolve(process.env.SEND_API) : path.join(ROOT, '..', 'SGit-AI__Website__Send__API'), 'releases', pin.release)
+ if (!existsSync(path.join(RELEASE, 'send/send-api.js'))) stop(`the pinned release ${pin.release} is not at ${RELEASE}; set SEND_API=<a checkout of ${pin.host}>`)
+ const send = await import(path.join(RELEASE, 'send/send-api.js'))
+-const { chromium } = await import('playwright').catch(() => import(path.join(execSync('npm root -g').toString().trim(), 'playwright/index.mjs'))).catch(() => stop('playwright is not installed'))
+ 
+ const MB = 1024 * 1024, PHRASE = 'Maple otter lemon ridge cobalt wind'
+ const fileOf = (size, seed = 7) => { const b = new Uint8Array(size); let x = seed; for (let i = 0; i < size; i++) { x = (x * 1103515245 + 12345) >>> 0; b[i] = x >>> 24 } return b }
+@@ -136,7 +135,7 @@ describe('in the browser: after the clipboard, a smaller copy and a JPEG', () =>
+             if (!file.startsWith(path.join(ROOT, 'website/assets/'))) { r.writeHead(404); return r.end() }
+             r.writeHead(200, { 'content-type': 'text/javascript' }); r.end(await readFile(file))
+         }).listen(0); await new Promise(ok => server.once('listening', ok))
+-        browser = await chromium.launch(); const context = await browser.newContext({ permissions: ['clipboard-read', 'clipboard-write'] })
++        browser = await launch(); const context = await browser.newContext({ permissions: ['clipboard-read', 'clipboard-write'] })
+         page = await context.newPage(); await page.goto(`http://localhost:${server.address().port}/`)
+     })
+     after(async () => { await browser?.close(); server?.close() })
+diff --git a/tests/test_keyring.mjs b/tests/test_keyring.mjs
+index abc2c4f6..5e622be0 100644
+--- a/tests/test_keyring.mjs
++++ b/tests/test_keyring.mjs
+@@ -10,7 +10,6 @@ import { describe, test } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { createServer } from 'node:http'
+ import { readFile } from 'node:fs/promises'
+-import { execSync } from 'node:child_process'
+ import { createHash } from 'node:crypto'
+ import path from 'node:path'
+ import * as K from '../website/assets/secret/keyring.mjs'
+@@ -242,10 +241,10 @@ const KAT = { words: 'word304 word122 word260 word142 word024 word162 word300 wo
+ 
+ describe('a passkey in Chromium, by its prf: kept only where it proves itself', { skip: skip('passkey') }, () => {
+     test('with prf: made, enabled, and it opens the file with the bytes it gives for prfInput(prfSalt); without prf it cannot be a way in, whatever getClientCapabilities says', async () => {
+-        const { chromium } = await import('playwright').catch(() => import(path.join(execSync('npm root -g').toString().trim(), 'playwright/index.mjs')))
++        const { launch } = await import('./chromium.mjs')          // here, because the other part needs no browser
+         const source = await readFile(path.join(ROOT, 'website/assets/secret/keyring.mjs'), 'utf8')
+         const server = createServer((q, r) => { if (q.url === '/keyring.mjs') { r.writeHead(200, { 'content-type': 'text/javascript' }); r.end(source) } else { r.writeHead(200, { 'content-type': 'text/html' }); r.end('<!doctype html><title>keyring</title>') } })
+-        await new Promise(ok => server.listen(0, '127.0.0.1', ok)); const browser = await chromium.launch()
++        await new Promise(ok => server.listen(0, '127.0.0.1', ok)); const browser = await launch()
+         try {
+             for (const hasPrf of [true, false]) {
+                 const page = await browser.newPage(), cdp = await page.context().newCDPSession(page)
+diff --git a/tests/test_obs.mjs b/tests/test_obs.mjs
+index 5f23603d..62ab98f7 100644
+--- a/tests/test_obs.mjs
++++ b/tests/test_obs.mjs
+@@ -10,20 +10,19 @@ import { test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { readFile } from 'node:fs/promises'
+ import { existsSync } from 'node:fs'
+-import { execSync } from 'node:child_process'
+ import path from 'node:path'
+ import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
+ 
+ const ROOT = path.resolve(import.meta.dirname, '..'), WWW = path.join(ROOT, 'www')
+ if (!existsSync(path.join(WWW, 'secret/done/index.html'))) stop('www/ is not built; run python3 tools/build.py')
+-const { chromium } = await import('playwright').catch(() => import(path.join(execSync('npm root -g').toString().trim(), 'playwright/index.mjs'))).catch(() => stop('playwright is not installed'))
+ const TYPES = { '.html': 'text/html; charset=utf-8', '.htm': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.json': 'application/json' }
+ const SITE = 'https://send.sgit.ai', NOTES = 'dev.send.sgraph.ai'
+ // Everything a note may hold. A field outside this list fails the test: nothing is counted that the privacy page does not name.
+ const ALLOWED = new Set(['v', 'type', 'site', 'path', 'pv', 'ref', 'screen', 'ver', 'via', 'agent', 'name', 'value', 'visible_s', 'scroll', 'host', 'vid', 'country'])
+ let browser
+ 
+-before(async () => { browser = await chromium.launch().catch(e => stop('Chromium: ' + e.message)) })
++before(async () => { browser = await launch() })
+ after(async () => { await browser?.close() })
+ 
+ /** A visitor at send.sgit.ai. `init` runs before any page script. Returns the page and the requests made to the note host. */
+diff --git a/tests/test_policy.mjs b/tests/test_policy.mjs
+index 5ccffce6..9a833b8e 100644
+--- a/tests/test_policy.mjs
++++ b/tests/test_policy.mjs
+@@ -11,19 +11,19 @@ import { createHash } from 'node:crypto'
+ import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
+ import { tmpdir } from 'node:os'
+ import { existsSync } from 'node:fs'
+-import { execSync, spawnSync } from 'node:child_process'
++import { spawnSync } from 'node:child_process'
+ import http from 'node:http'
+ import path from 'node:path'
+ import { TYPES, page as localPage } from '../tools/serve.mjs'
+ import { oldLink } from './old-link.mjs'
+ import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
+ 
+ const ROOT = path.resolve(import.meta.dirname, '..'), WWW = path.join(ROOT, 'www'), SITE = 'https://send.sgit.ai', SERVER = 'https://send.sgraph.ai', FAR = 'https://stranger.example'
+ const pin = JSON.parse(await readFile(path.join(ROOT, 'tools/api.json'), 'utf8'))
+ const RELEASE = path.join(process.env.SEND_API ? path.resolve(process.env.SEND_API) : path.join(ROOT, '..', 'SGit-AI__Website__Send__API'), 'releases', pin.release)
+ if (!existsSync(path.join(RELEASE, 'send/send-api.js'))) stop(`the pinned release ${pin.release} is not at ${RELEASE}; set SEND_API=<a checkout of ${pin.host}>`)
+ if (!existsSync(path.join(WWW, 'index.html'))) stop('www/ is not built; run python3 tools/build.py')
+-const { chromium } = await import('playwright').catch(() => import(path.join(execSync('npm root -g').toString().trim(), 'playwright/index.mjs'))).catch(() => stop('playwright is not installed'))
+ const { startServer } = await import(path.join(RELEASE, 'tests/server.mjs'))
+ const TALK = ['', 'send', 'open', 'keys', 'settings', 'vaults'],      // the home page has the box that sends (#385)
+       ALL = [...TALK, 'admin', 'admin/join', 'admin/requests', 'secret', 'secret/share', 'google', 'contacts', 'test-agents', ...['send-a-password', 'for-one-person', 'ask-for-a-secret', 'between-agents'].map(c => 'use-cases/' + c), 'learn/security/bounty', 'learn/security/found'], CORS = { 'access-control-allow-origin': '*' }
+@@ -50,7 +50,7 @@ before(async () => {
+     api = await startServer()
+     local = http.createServer(async (q, r) => { const p = await localPage(WWW, q.url); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain' }); r.end(p?.body) })
+     await new Promise(ok => local.listen(0, '127.0.0.1', ok)); here = `http://127.0.0.1:${local.address().port}`
+-    browser = await chromium.launch().catch(() => chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' })).catch(() => stop('chromium is not available'))
++    browser = await launch()
+ })
+ after(async () => { await browser?.close(); local?.closeAllConnections(); local?.close(); await api?.close() })
+ 
+diff --git a/tests/test_storyboards.mjs b/tests/test_storyboards.mjs
+index 2c04dd5d..f1b6e9c7 100644
+--- a/tests/test_storyboards.mjs
++++ b/tests/test_storyboards.mjs
+@@ -12,8 +12,8 @@ import fs from 'fs'
+ import http from 'http'
+ import path from 'path'
+ import { createRequire } from 'module'
+-import { execSync } from 'child_process'
+ import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
+ 
+ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
+ const WWW = path.join(ROOT, 'www')
+@@ -44,12 +44,6 @@ const pinManifest = JSON.parse(fs.readFileSync(path.join(KIT, 'manifest.json'),
+ check(pinManifest.release === pin.release && (pinManifest.files || []).every(f => pin.files[f.path] && pin.files[f.path].integrity === f.integrity), 'tools/storyboards-api.json matches the release manifest file for file')
+ 
+ // --- Chromium: the pages, with the kit host routed to the checkout ---------------------------------------------------
+-async function playwright() {
+-    try { return await import('playwright') } catch (e) {
+-        try { const g = execSync('npm root -g').toString().trim(); return await import(path.join(g, 'playwright', 'index.mjs')) }
+-        catch (e2) { stop('playwright is not installed') }
+-    }
+-}
+ const site = http.createServer((req, res) => {
+     let p = path.join(WWW, decodeURIComponent(new URL(req.url, 'http://x').pathname))
+     if (fs.existsSync(p) && fs.statSync(p).isDirectory()) p = path.join(p, 'index.html')
+@@ -58,11 +52,7 @@ const site = http.createServer((req, res) => {
+ })
+ await new Promise(r => site.listen(0, '127.0.0.1', r))
+ const origin = `http://127.0.0.1:${site.address().port}`
+-const pw = await playwright()
+-let browser
+-try { browser = await pw.chromium.launch() } catch (e) {
+-    try { browser = await pw.chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' }) } catch (e2) { stop('chromium is not available') }
+-}
++const browser = await launch()
+ const ctx = await browser.newContext()
+ await ctx.route(`${pin.host}/**`, route => {
+     const u = new URL(route.request().url())
+-- 
+2.43.0
+

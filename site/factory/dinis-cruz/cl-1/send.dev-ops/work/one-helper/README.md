@@ -1,6 +1,6 @@
 # One helper for the tests that open a browser (Issues__Send 535, proposal 4 of cl-2.send.conductor)
 
-On send-227-join at 651b8220, tests only, no change of `www/`. `git am` in this order; the tree is then 93b351376452e8440227a9692b263a429b886357.
+0001 to 0004 are in send-228-tests (5b52b1eb), green at GitHub in run 52061628121. **0005 to 0011 go on top of it:** `git am` in this order, and the tree is then 4d456baa0b57698ed22737a7ba2e149bdf4ad387. They change tests, and one option in `tools/serve.mjs`, which the tests use; nothing in `www/`, a workflow or `tests/parts.json`.
 
 | | What | Tests before and after |
 |---|---|---|
@@ -8,7 +8,20 @@ On send-227-join at 651b8220, tests only, no change of `www/`. `git am` in this 
 | 0002 | The contrast of text with a decoration behind it is judged too, with a test that shows it | one more, in `test_pages` |
 | 0003 | `test_keys_picture` through `browser.mjs` | 2 and 2 |
 | 0004 | `test_swap` through `browser.mjs` | 24 and 24 |
+| 0005 | `test_lock`: "a file that is chosen before the code has loaded" holds the code back at its new address too; before, the file was early only because the test was quick | the same |
+| 0006 | `test_lock` through `browser.mjs` | 24 and 24 |
+| 0007 | `test_google` through `browser.mjs` | 29 and 29 |
+| 0008 | `test_file_picture_page` through `browser.mjs` | 21 and 21 |
+| 0009 | `test_home` through `browser.mjs`; its pages stay as they are published | 78 and 78 |
+| 0010 | `test_home`: the sub-menu is given its moment to close after a finger. On a busy machine 38 of 135 tries were red for no fault, now 0 of 92 | the same |
+| 0011 | `chromium.mjs`: Playwright and Chromium are found and started in one place, also for app, storyboards, policy, obs, file_picture and keyring | the same |
 
-For 0003 and 0004 the names and results of the tests were compared, and faults were planted in the built pages: the old and the new file fail at the same places.
+For each file that moved, the names and results of the tests were compared, and faults were planted in the built pages: the old and the new file fail at the same places, with one difference that is a gain.
 
-Next, one file at a time: lock, google, policy, obs, file_picture, file_picture_page, keyring, home, secret, app, storyboards; the files about letters and languages last, because others work on them.
+**The gain (0008):** "a small picture that claims a huge size is not decoded" (security, round 55) asked the frozen code of v0.2.13 and not the code of the build, because it loaded its module at /404.html, which has no map of the addresses. It asks the code of the build now, and that passes. No other test has this gap.
+
+app, storyboards, policy, obs, file_picture and keyring keep their own way to serve the pages, on purpose: the live address, the policy as it is published, the kit, or a module alone.
+
+Full run here: after 0004, 110 of 112 parts, and the two are `secret, back`, which is this machine's browser. After 0011 it is running.
+
+Next: secret (17 parts) alone; the files about letters and languages last, because others work on them.

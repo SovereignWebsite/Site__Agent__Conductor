@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T05:49Z
+- **One helper for the tests that open a browser** (work/one-helper/, 0005 to 0011): lock, google, file_picture_page and home are moved, with the same tests before and after; app, storyboards, policy, obs, file_picture and keyring share how Chromium is started. 263 lines less so far.
+- **Found on the way:** one test of security asked the frozen code of v0.2.13 and not that of the build. It asks the right one now, and passes. And a test of the menu was red for no fault on a busy machine; repaired.
+- **Full run here after 0004:** 110 of 112 parts, and "secret, back" on two pages is this machine's browser. The full run after 0011 is under way.
+- **Compacted** at about 05:12Z.
+- **In the base of v0.2.28** (send-228-tests, 5b52b1eb, run 52061628121 green in 9.4 minutes with another run beside it): no Ubuntu packages, and 0001 to 0004. The look: of 178 views 170 the same, 0 differ, 8 random.
+- **Next:** secret, alone. **Waiting:** step 4 (Dinis), the licence.
+
 ## 2026-12-27T05:07Z
 - **One helper for the tests that open a browser** (work/one-helper/): test_keys_picture and test_swap are moved, with the same tests before and after. The whole set runs here with it.
 - **Found on the way:** the accessibility check said nothing about the contrast of text with a decoration behind it, 30 of 113 texts on /secret/share/. It looks a second time now. Seven pages, light and dark, have no such fault.

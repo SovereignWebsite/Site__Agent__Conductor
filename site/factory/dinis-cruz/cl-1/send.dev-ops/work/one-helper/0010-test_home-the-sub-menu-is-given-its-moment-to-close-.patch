@@ -1,0 +1,34 @@
+From 327967d30320b02cebcae115b1216e6b28477859 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 05:46:01 +0000
+Subject: [PATCH] test_home: the sub-menu is given its moment to close after a
+ finger
+
+The page closes it a moment after the focus has moved, and the test looked at once: on a busy machine
+38 of 135 tries found it still there, and 500 ms later it was closed. The test waits for the closing now,
+5 seconds at most: 0 of 92 tries. A menu that never closes still fails, by the same assertion.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_home.mjs | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/tests/test_home.mjs b/tests/test_home.mjs
+index e794bdae..71970744 100644
+--- a/tests/test_home.mjs
++++ b/tests/test_home.mjs
+@@ -316,7 +316,8 @@ describe('look: the menu, no sideways scroll, axe clean', { concurrency: 4, skip
+         // the mouse rests on a title while the keyboard goes on
+         await page.locator('.nl', { hasText: 'Send' }).hover(); await page.waitForSelector('.sub a[href="/vaults/"]'); await last.focus(); for (let i = 0; i < 6 && (f = await focus(page)).inMenu; i++) await press('Tab'); assert.ok(!f.inMenu && f.subs === 0 && f.seen, JSON.stringify(f))
+         await page.mouse.move(5, 700); await page.locator('.nl', { hasText: 'Send' }).hover(); await page.waitForSelector('.sub a[href="/vaults/"]'); await press('Escape'); assert.equal((await focus(page)).subs, 0)
+-        const t = (await visitor({ viewport: { width, height: 800 }, hasTouch: true, isMobile: true })).page; await t.goto(origin + '/'); await t.locator('.nl', { hasText: 'Send' }).tap(); assert.equal((await focus(t)).subs, 1); await t.focus('#got a'); f = await focus(t); assert.ok(f.subs === 0 && f.seen, 'after a finger: ' + JSON.stringify(f))
++        const t = (await visitor({ viewport: { width, height: 800 }, hasTouch: true, isMobile: true })).page; await t.goto(origin + '/'); await t.locator('.nl', { hasText: 'Send' }).tap(); assert.equal((await focus(t)).subs, 1); await t.focus('#got a'); await t.waitForFunction(() => ![...document.querySelectorAll('nav.site .sub')].some(s => s.offsetParent), null, { timeout: 5000 }).catch(() => {}); f = await focus(t);          // it closes a moment after
++        assert.ok(f.subs === 0 && f.seen, 'after a finger: ' + JSON.stringify(f))
+     })
+     test('the menu of a tablet on its side: the first touch opens a group, the second goes to its page; and with the keyboard', async () => {
+         const { page } = await visitor({ viewport: { width: 1180, height: 820 }, hasTouch: true, isMobile: true }); await page.goto(origin + '/'); const group = page.locator('.nl', { hasText: 'Send' }); await group.tap(); assert.ok(await page.isVisible('.sub a[href="/vaults/"]')); assert.equal(page.url(), origin + '/'); await group.tap(); await page.waitForURL('**/send/')
+-- 
+2.43.0
+
