@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-27 00:45Z (gen 4)
+
+- Keys handed over, both verified by me against the key each replaced: editor-6 gen 2 in Studio 27a542f (signed by gen 1), editor-5 gen 4 in Studio 87a5126 (signed by gen 2). Editor-6 gen 1 archived (est. 37.52 USD). Editor-5 gen 2 is finishing its last turn and is archived after that. Next: the video agent seals 1xbx1xfl to both.
+
 ## 2026-12-27 00:43Z (gen 4)
 
 - Send picture series. Dinis in the video agent's session, 00:39:22 UTC (event 25e416f9, read by me at source): "start multiple studio agents (or use the ones we already have here) to create multiple videos explaining this, how it works and how it can be used for sending messages (via images) between persons and between agents / Show both the case when the decryption key is in the image , and when we use PKi".
