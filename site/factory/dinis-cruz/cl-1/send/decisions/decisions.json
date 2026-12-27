@@ -6,22 +6,17 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "v0.2.29 goes live: a first letter with your own name, and everything around sending in Portuguese",
+   "title": "An identity in Google Drive, with no words to remember: may its key be readable by Google?",
    "context": [
-    "Whoever answers a card with a letter is asked for their name first. In v0.2.28 the letter goes out under a made-up name.",
-    "An opened letter shows the number to compare. With the keyboard, Paste pastes again. What you sent has \"Open\". Keys shows what this browser keeps.",
-    "Six more pages in Portuguese, with about 640 sentences that you have not read.",
-    "The tests at GitHub are green (run 52101202327), and security passed this exact commit (round 211)."
+    "You asked for no eight words, no recovery code and no passkey, and for identities that are kept in Google Drive.",
+    "Security says that both cannot be had: a key that opens on a second device with nothing asked lies in the Drive as it is, and Google could read it, or anybody who gets into that Google account.",
+    "An identity that stays in the browser is not touched by this: its key cannot be taken out."
    ],
-   "why": "It repairs what a new person meets first with letters.",
-   "unlocks": "Issues 487 (a part), 594, and most of 581.",
-   "say": "Yes, put v0.2.29 live.",
+   "why": "Today our page promises that Google cannot read it. That sentence has to go before this is built.",
+   "unlocks": "Piece E of issue 605, an identity on every device.",
+   "say": "Yes, the key may be in Google Drive, and the page says that Google can read it.",
    "issues": [
-    574,
-    581,
-    594,
-    487,
-    509
+    605
    ]
   },
   {

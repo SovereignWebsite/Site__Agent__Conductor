@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 15:04Z
+- **v0.2.32 is live** (dev 42e1f157, run 52125500451, about 14:58Z), after Dinis: "Release v0.2.32" (14:49:58Z, event 2670b514-085d-42a1-a369-ef3c9e9b363f). Looked at live: 27 pages at iPhone size, a letter there and back, a backup of a swap that brings key and card back and opens an old letter, /pt/ there and back, a card, pictures of the vault, the menu, 35 of 35 cards. Not tried: a real phone, Safari.
+- **Dinis on the user area** (14:58:46Z, event 278f7908-f9ed-4ca5-9cb3-d0a8f4eb7680): no eight words, no recovery code, no passkey; a key at once; names; many identities, also two tabs side by side; Google Drive; sign out; actions on top; examples on /send/. It is issue 605, five pieces: A cl-1.send.dev, B a proposal each from cg-1.send.design and cl-2.send.conductor, C I make myself (cl-1.send.website has no room).
+- Issue 606: a design pass on making a card and opening one (Dinis, in cl-1.send.crm's session). cl-1.send.crm makes cards with words (525).
+- Open with him: the key of an identity in Google Drive, without words, can be read by Google.
+- send-233-join 93d51778, on the live site; keep is a75faec9a5. To take in: send-601 e59c432c. 594 and 598 are closed.
+
 ## 2026-12-27 14:49Z
 - **v0.2.32 (send-232-join be5807f4) is ready and waits only for Dinis's yes**: run 52123677824 green, security round 223. It holds v0.2.29 to v0.2.31, and a backup from a swap now brings the card back too. release232.sh, from 01ecee86.
 - **Wake of 14:42Z.** Taken in: 602 (a study of T2), 603 (tests of What you sent), 604 (how it works, in Portuguese). New issue 601, given to cl-1.send.dev.
