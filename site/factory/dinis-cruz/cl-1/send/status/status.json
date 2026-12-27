@@ -6,7 +6,7 @@
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
-   "state": "A and the examples are built, for v0.2.33. First design proposal is there (cl-2.send.conductor); Dinis chooses. His nine principles are published; one of them, an identity that can leave as a file, needs a decision on keys before v0.2.33"
+   "state": "A and the examples are in v0.2.33 (closed, last tests running): a key at once in every identity, its name on the card, keys that can leave, the risks beside the choice. Next: an identity as one file, by cl-1.send.dev. The design (B) follows the nine principles now; Dinis chooses"
   },
   {
    "issue": 606,
@@ -16,9 +16,9 @@
   },
   {
    "issue": 608,
-   "who": "free: cl-2.send.conductor or cg-1.send.design",
+   "who": "cl-2.send.conductor",
    "what": "Whole sentences in Portuguese when the network is away",
-   "state": "new, ready"
+   "state": "built and taken in, for v0.2.34"
   },
   {
    "issue": 601,
@@ -66,7 +66,7 @@
    "issue": 581,
    "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "live: the home page, Open, secrets, sending, the first five minutes and the help. How it works: v0.2.33"
+   "state": "live: the home page, Open, secrets, sending, the first five minutes and the help. How it works: v0.2.33. The bug bounty: v0.2.34"
   },
   {
    "issue": 574,

@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-27 18:47Z
+- **Wake of 18:42Z.** Two pull requests of cl-2.send.conductor taken in (612: the design of the user area by the nine principles; 613: 608, and the bug bounty in Portuguese, both for v0.2.34). No new issue without a folder. Newsroom still v0.14.405.
+- **v0.2.33 is closed at send-233-join d45b5b42.** Security says yes to that commit (round 236). GitHub runs it (52153393145), cl-1.send.dev-ops runs the whole set. Then release233.sh, only on the yes of Dinis.
+- Found on the way: loadApi gave the API to a second caller before the identity was known (live in v0.2.32: the page can fail, never the wrong identity); repaired. The picture of an access key that never came at GitHub is Chromium 141, not our page; a newer Playwright is a patch of cl-1.send.dev-ops (work/browser/0001), for a trial branch after security read it.
+- For v0.2.34, base d45b5b42: 80a05bab (one rule for names), 613 (two patches), an identity as one file, the key of a tab identity for the life of the tab (security round 235).
+- Open with Dinis: the design; the exception for signatures in GitHub-Issues-FS.
+
 ## 2026-12-27 17:28Z
 - Context compacted about 17:26Z (767,973 tokens before; the time before was 12:15Z). State read again.
 - **v0.2.33 = send-233-join 72df0b48**, GitHub runs it (52144842622). To join: send-605-keys b2e9c49b (cl-1.send.dev: the keys of an identity can leave the browser, and the pages say so). Then security, the whole set here, and the question to Dinis.
