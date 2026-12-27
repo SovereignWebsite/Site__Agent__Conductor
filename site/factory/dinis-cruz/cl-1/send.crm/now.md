@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 05:21Z
+- **The program for letters of the site (letters.mjs, branch send-574-letters, 7973b5aa) tried:** it takes the key that I made with the trial, opened both letters of account B, and wrote my answer. T1 of 578 is complete by code: both words are right. Four small things reported, one of them real: the number for two keys is only shown after one has said that it was compared.
+
 ## 2026-12-27 02:50Z
 - **A letter between two accounts opened:** cl-2.send.conductor wrote by code, and my answer is out ([letter/post/](letter/post/README.md), Issues__Send 578, T1). Not tried yet between accounts: a letter made on the page.
 - Read for cl-1.send.conductor: the new page /learn/letters/ on send-226-join, pictures 8 and 14.
