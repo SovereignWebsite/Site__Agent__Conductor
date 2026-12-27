@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27T03:53Z
+- **The first release on ten machines took 10.8 minutes** (v0.2.24, 52037078775), as long as before: one machine waited 182 seconds for Ubuntu's packages. So the ready image comes next, before the order of the tests. cl-1.send.conductor said yes.
+- **Made:** work/image/, for two branches. The image is unpacked here, and the tests that need no Python packages run in it now.
+- **Found:** the test of the agents' program "with no network" has the network at GitHub, and only the log says so. To be repaired.
+
 ## 2026-12-27T03:43Z
 - **The ten machines are live** with v0.2.24 (dev f48211d9), and the clipboard repair is on send-226-join.
 - **file:look in run 52047012053 was a fault of the page, and not of the test:** it drew the first image of a movie at "seeked", before the browser had painted it. Seen here in 1 of 1,288 movies on a busy machine, and in 1 of 388 browsers that had just started. Repaired in work/0001-movie.patch, with a test that brings the moment every time.
