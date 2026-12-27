@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **12:19 UTC, 27 Dec (date -u), compaction:** context compacted after the 12:18 wake (about 781k used against the 784k threshold before it); same container (kernel v5796), signing intact; no other change.
+
 - **12:18 UTC, 27 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
 
 - **11:18 UTC, 27 Dec (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
