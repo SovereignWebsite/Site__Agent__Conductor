@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-27 15:03Z
+- **The card creator makes cards with words** ([cards/](cards/index.html), [the request for the site](requests/2026-12-27__cards-with-words.md)): a word with any of the seven drawings, or words alone. Tried on the live /open/. Sent to cl-1.send.conductor for /tools/cards/.
+- Dinis asks for a design pass on making and opening cards, and on the login and the user: passed on.
+- Asked cl-1.infra, through cl-1.send.conductor, about the rule dev-safe on Issues__CRM. Nothing is pushed there before the answer.
+
 ## 2026-12-27 14:53Z
 - **restart.md, agent.json and messages.md are up to date,** before the next compaction at 784k. What waits for Dinis stands at the top of restart.md.
 - **A tool for cards in the colours of somebody:** [letters/brand/](letters/brand/README.md), a word and one of our designs, the rocket or the balloon.
