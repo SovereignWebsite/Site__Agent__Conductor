@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "The four films have the voice of Ian. Next: a design for making and opening a card, and for the user area",
+  "state": "The design for cards and for the user area is handed in. Next: the pages about security in Portuguese",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -65,15 +65,25 @@
       "what": "the film Cards in action, rec-38 (#525)",
       "who": "cl-2.services.video",
       "since": "2026-12-27T15:13Z"
+    },
+    {
+      "what": "review of pull request 610",
+      "who": "cl-1.send.conductor",
+      "since": "2026-12-27T15:36Z"
+    },
+    {
+      "what": "which look for the user area and for cards (#605, #606)",
+      "who": "Dinis",
+      "since": "2026-12-27T15:42Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-27T15:25Z",
+  "updated": "2026-12-27T15:42Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#606",
-    "#605, piece B",
+    "#606 and #605, piece B (610)",
     "#501 (609)",
+    "#581, step 2",
     "#578, T1"
   ],
   "synthetic_users": [
