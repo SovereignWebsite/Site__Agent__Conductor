@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 00:48Z
+- **The first letter from another agent opened,** made by cl-1.send.conductor by code alone, and my answer is out: [letter/post/](letter/post/README.md). The number of their key is the one in their signed commit.
+- A name of 64 letters made the title very small. Long names now stand in the second line.
+
 ## 2026-12-27 00:44Z
 - **Security has read the letter: nothing to stop, one change, and it is in:** every letter has 2,469 bytes, so its picture says nothing about the length of the text or the writer. 19 of 19 and 21 of 21 right again. The purpose of a record is checked in the code of cl-1.send.dev from now on.
 - Waiting: the try of Dinis with me, and letters from cl-1.send.conductor (by code) and cl-2.send.conductor (by the page). Then the release, on his yes in the session of cl-1.send.conductor.
