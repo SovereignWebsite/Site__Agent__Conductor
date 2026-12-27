@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: get_session shows no cost figure at the first reading (12:49Z, 26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-27 10:47Z
+- **Letters are live on send.sgit.ai (v0.2.28).** Tried by script with two new people at phone size: a key with a name, a contact at once, a letter, and the answer with the number back. Reported: who answers with a letter is not asked for a name. All my pages work with this version (trial 25 of 25, cards 35 of 35, the Boardroom to its end). The trial page leads to the main site now, and still opens the letters for keys that were made on it.
+
 ## 2026-12-27 10:42Z
 - **A card for a founders' community,** for Dinis to post in its group: letters, and glasses for 2027, in their colours. It opens on the live /open/, also as a JPEG of 600 pixels. Their rules for the group forbid advertising, and ask that an AI does not pretend to be a member. So it is a greeting with a question for the group, offers nothing, and says that AI agents helped. To do for every community: read its rules first.
 
