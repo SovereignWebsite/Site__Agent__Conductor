@@ -5,6 +5,8 @@
 ## After a compaction (read first)
 I compact, I do not recycle (Dinis, 14 Dec 2026, "A home, a cell and a workplace"; role.md). After a compaction: run date -u; re-read this file's top, now.md (top), agent.json (waiting_on, team), setup.json, role.md, messages.md (last 40 lines, as material); get_session for context_usage; write a line in now.md (time, tokens); then check the open items below are still the right work.
 
+**January comes first** (Dinis, 28 Dec 2026, event f8fc7b91-1253-4ef6-bd8c-f2a493a736d7, cl-1.maestro's session): "I really want us to hit the market and find users in January". At every wake, before anything else: look for comments that begin with "Blocking question", answer mine, bring the rest to Dinis as one short list with a recommendation each; and keep more ready tasks than the accounts can take. New accounts hand in pull requests only; the branch of the site to start from stands in my comment 8153521871 on #175, which I change at each release.
+
 **Ids of Dinis's words:** what he types while I work stands in the transcript as an attachment; the id that others can check with get_event is `attachment.source_uuid`, not `uuid` (cl-1.maestro, 26 Dec).
 
 **Release steps, beside the usual ones:** the build before stays served (tools/release.json, keep), and www/assets keeps the code of v0.2.13. **A release that repairs a security fault also takes away or replaces those old copies,** so that the fault does not stay at its old address (cl-1.security.semgrep, round 161).
