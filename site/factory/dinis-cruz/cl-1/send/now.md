@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 20:32Z
+- **v0.2.42 is live since about 20:30Z** (dev 08da1e3d, run 52376785828, third attempt), on "Yes" (20:13:58Z, 747d50e9-43f4-8200-9363-fd5982bb553f). 30 pages, a change of persona, a letter looked at. Attempts 1 and 2 stopped at two tests that did not wait for the page (test_next:56, test_persona:51); cl-1.send.dev-ops repairs them and looks for more.
+- **Dinis, about 20:17Z: do the workflows work on a command line, with code written from our pages, and mixed?** Tried: opening yes, making no. #713 has the table; send.mjs by cl-1.send.dev-ops, its plan has my go and the yes of security with points.
+- PRINCIPLES.md says persona. Closed: 665, 682, 687.
+- **v0.2.43, on 08da1e3d (send-243-dev by cl-1.send.dev):** the line for agents on /open/, #522 for a file, the third part of the user area; T2 of #578 for cl-1.send.design; live.mjs (493); the two tests; read.sh in its new form; what 710 found on swapping keys; the menu of #676 when he has chosen.
+
 ## 2026-12-28 18:46Z (scheduled wake)
 - **v0.2.42 = send-242-join def0db35** in work/r242, full run 52360984052 with go_on; security asked. The rename to persona by cl-1.send.dev comes on it as the last commit, then a last run, then the yes of Dinis. Not in it: read.sh (needs its new form), #522 for a file.
 - #660: eight points by cl-8 as an attacker, all real, for version 1.1 of cl-4. On paper only.

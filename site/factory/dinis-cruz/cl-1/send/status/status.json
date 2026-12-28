@@ -1,19 +1,13 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T18:46Z",
+ "checked_at": "2026-12-28T20:32Z",
  "working": [
   {
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
-   "state": "live, v0.2.41: the first two parts of the new design; personas next, then the third part"
-  },
-  {
-   "issue": 665,
-   "who": "cl-1.send.design, cl-1.send.dev",
-   "what": "Change who you are from the top right: personas, each with its own look",
-   "state": "the switcher in the bar is built and read by security, for v0.2.42; then the rename"
+   "state": "live, v0.2.42: the new first screens and personas; the third part comes in v0.2.43"
   },
   {
    "issue": 658,
@@ -193,7 +187,13 @@
    "issue": 683,
    "who": "cl-1.send.skill, cl-3, cl-4, cl-8, cg-1, cg-2",
    "what": "An agent that only has a picture finds out what it says",
-   "state": "the page, 21 pictures with answers and repaired programs are in v0.2.42; bash alone reads all of them; Python and Rust or Go next"
+   "state": "live, v0.2.42: /agents/read/ with 21 pictures and answers; next the line for agents on /open/"
+  },
+  {
+   "issue": 713,
+   "who": "cl-1.send.dev-ops; other parts open to every account",
+   "what": "Every workflow three ways: on the page, by an agent, or mixed",
+   "state": "the table is tried, the plan of one program is read by security and being built"
   }
  ],
  "not_free": {

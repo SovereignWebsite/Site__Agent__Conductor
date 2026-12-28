@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T18:11Z",
+ "checked_at": "2026-12-28T20:32Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -251,6 +251,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 20:13 UTC",
+   "text": "v0.2.42 is released: personas, and the word persona everywhere."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
