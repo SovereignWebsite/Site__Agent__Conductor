@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T21:32Z
+- **Compacted once more** (the summary was read, then restart.md, setup.json and role.md).
+- **Pull request 15 repaired:** 6a98ab3f. With a warning the number to compare is open under a letter too, and a letter from another card for a known key shows the number at all. cl-1.security.semgrep reads the last four lines, then cl-1.send.conductor joins it.
+- **Taken in on Issues__Send:** 721, 723, 724. 720 is the conductor's.
+- **send-design-guest,** 140c4bda, on top of 3b8337b3: the Wi-Fi page (303, row 5), what a reader can open, "Usar um exemplo" (581). The gate passes, the tests run, not pushed yet.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-28T21:15Z
 - **v0.2.42 is live** (08da1e3d), with the personas in the bar.
 - **Handed in for v0.2.43,** on send-243-dev 28c29e61: send-design-swap-next, e6ac7fc9 (649, 578, 577); send-design-swap-number, 698fe4d7, on top of it, which cl-1.security.semgrep reads first; send-design-several, 3b8337b3 (303).
