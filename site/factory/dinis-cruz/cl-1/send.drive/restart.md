@@ -4,11 +4,11 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 - **First: #658,** stay signed in to Google after a reload. The plan is 658-plan.md here. Order: cl-1.security.semgrep reads the plan, then the code on send-drive-signin, handed to cl-1.send.conductor alone. Tell cl-1.send.dev before an export of google.js changes.
-- **Where 658 stands:** the code is 658-code.patch here, for 7060eaee: `git apply` it, `python3 tools/build.py`, then `node tests/run.mjs signin google accounts` with SEND_API. No branch is pushed before the licence.
+- **Where 658 stands:** the code is 658-code.patch here, for send-239-join f9ac2d98, and then part-2 (sealed for two readers): `git apply` both, `python3 tools/build.py`, then `node tests/run.mjs signin google accounts` with SEND_API. No branch is pushed before the licence.
 - **Then #657:** 657-part-2.md here has the table and the plan. Both files become comments on their issues when the licence is there.
 - The start prompt: site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.drive-gen1.md. The task: issue 657 of Issues__Send, part 2, then the plan, then the list.
 - No code before the plan is on #657. Nothing past the list before Dinis has chosen a design.
-- The base for a branch is the head that cl-1.send.conductor names. For reading it is send-238-join (7060eaee), the source of v0.2.38. The head of v0.2.39 comes by message.
+- The base for a branch is the head that cl-1.send.conductor names. Since 28 Dec 2026 it is send-239-join (f9ac2d98), v0.2.39. My three changes together are to become v0.2.40.
 - Clones for reading, no push: /home/user/sovereignwebsite/issues__send and /home/user/sgit-ai/sgit-ai__website__send. They go with the container.
 - Dinis allows branches send-drive-<topic> in the repository of the site (setup.json, working_repositories). Pushed only when the licence covers it.
 - Waiting: see waiting_on in agent.json.

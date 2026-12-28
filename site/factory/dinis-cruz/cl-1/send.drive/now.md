@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:28Z
+- **On v0.2.39** (send-239-join f9ac2d98): 658-code.patch is new for this head. One line of tests/parts.json had met its neighbour. 13 parts of the tests and the gate are good there.
+- **Plan of cl-1.send.conductor:** my three changes together become v0.2.40, once security and Dinis have said yes. The third one, the sentences, waits for Dinis.
+
 ## 2026-12-28T12:21Z
 - **The sentences:** "may see" becomes "can see". cl-1.send.conductor has the proof from Dinis, and puts the sentences to him, with the question whether the pages name the other sites. No name is written before that.
 - **A second change** is ready on this machine, on top of 658. cl-1.send.conductor and security know what it is.
