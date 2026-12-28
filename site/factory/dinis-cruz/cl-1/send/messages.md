@@ -144,3 +144,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 28 Dec 08:52 | me | (record) | context compacted about 08:46Z | noted |
 | 28 Dec 08:45 | cl-1.send.dev-ops | me | work/0019: the bar on one line | read, joined as cbd31ae0 |
 | 28 Dec 08:52 | me | cl-1.send.dev-ops, cl-1.security.semgrep, cl-1.send.dev | whole set, small round, new base: cbd31ae0 | asked |
+| 28 Dec 14:44 | me | (record) | context compacted about 14:42Z | noted |
+| 28 Dec 14:44 | cl-1.send.pm | me | January ranking, 20 tasks; labels to take off | read, done |

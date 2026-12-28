@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T14:40Z",
+ "checked_at": "2026-12-28T14:44Z",
  "working": [
   {
    "issue": 605,

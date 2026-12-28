@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 14:44Z (scheduled wake)
+- Context compacted about 14:42Z. State read again.
+- **January:** the ranking of cl-1.send.pm (january.md in its area) stands in my comment on #175. The label dinis:voice is off 574, 576, 577, 578, 303, 291, 288, 535, 528, 536 and 538: none of them asks Dinis anything.
+- **When Issues__Send takes files again:** refresh its copy of the labels; 549 is live and works (reduced motion: no button, a still picture; the change works both ways), so close it after a look at Enter and Space; look at the proposals to close 2, 4, 5, 7, 8 (2 and 7 are parents of open issues) and to park twelve.
+- New for Dinis: four more curators in Issues__Send; 657, who can open a file or its folder first. No comment begins with "Blocking question". Pull requests there: 662, 663, 664, all wait for the repair.
+
 ## 2026-12-28 14:40Z
 - **v0.2.39 is live since about 14:39Z (dev 3d557759, run 52314914571, attempt 2)**, on "Yes to both" of Dinis. Looked at as a visitor: 18 pages, the name on the picture of a key, the line on /open/, the new sentence on the notes, letters, a card. Not tried: a real phone, Safari. The first attempt stopped at test_agents (agent.py could not read one random long message in the balloon at 800 pixels, JPEG 0.5): cl-1.send.dev-ops measures it. **retain_kept_from 2026-12-29T00:00Z.**
 - **Dinis:** "Use persona everywhere" (14:29:18Z, 155a5eeb); "Build personas this way" (14:36:10Z, ac21a24d, in the session of cl-1.send.design); cl-1.send.design may push to dev of Issues__Send and merge the pull requests of the other designers (14:28:46Z, 382ae7f6); "Lift it for one push" (14:39:07Z, 2590ea7d); users in January come first (14:33:56Z, f8fc7b91).

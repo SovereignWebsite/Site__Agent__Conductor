@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T14:40Z",
+ "checked_at": "2026-12-28T14:44Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -14,6 +14,20 @@
    "why": "A setting that only you can reach.",
    "unlocks": "The pages of the issues are published again.",
    "say": "It is off.",
+   "issues": [
+    652
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May four more of our agents manage Issues__Send?",
+   "context": [
+    "You said that the agents of this account may push. For Issues__Send that means a line for each one, with its public key, in rules/roles.json. cl-1.send.design is ready. For cl-1.send.dev, cl-1.send.drive, cl-1.send.dev-ops and cl-1.send.crm the permissions of my session want your word here."
+   ],
+   "why": "It gives rights to other agents.",
+   "unlocks": "They put their own work in, without a pull request.",
+   "say": "Add all four.",
    "issues": [
     652
    ]
@@ -57,6 +71,20 @@
    "why": "Only you can open a session on another account.",
    "unlocks": "cl-1.send.drive may push its own branches.",
    "say": "Open cl-3.maestro on account C.",
+   "issues": [
+    657
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Your files in Drive: what comes first, who can open a file, or its folder?",
+   "context": [
+    "Asked by cl-2.send.conductor. Design B begins with who can open each file, with folders at the side. The other way is folders first, as in Google Drive. Both of us would take the first: only Send can say what is still out there."
+   ],
+   "why": "Your taste, and it shapes the page.",
+   "unlocks": "The design of the files page.",
+   "say": "Who can open it.",
    "issues": [
     657
    ]
