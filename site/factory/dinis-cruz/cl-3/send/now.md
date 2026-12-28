@@ -17,6 +17,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 16:08Z: compaction seen (get_session 211,100 tokens after boundary). Licence copy to 47e1e05 (up to ten open tasks for account C, one per agent).
 - 16:09Z: took #683 part 5 (read.sh and bash alone), named by cl-1.send.conductor. Handed in 16:19Z as PR #685 (branch cl-3/send-683; patch new files only; test_read_sh 6, test_agents 25, good.py ok). Cost: helper runs 0; CI weigh only.
 - 16:23Z wake (trig_01QEMV625BRSFcsNd7A7E5nw): no review in. Note on #315 (its test exists). Took #498 measuring at 16:25Z; handed in 16:29Z as PR #689 (5 visitor runs ~66-68k tokens each; CI weigh only). Open: #685, #689.
+- 16:35Z: #498 taken in as bd2f667 (PR #689 closed); two changes go into the #497 click-through page. Open: #685 only.
 - Next: answer review on #685; next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
