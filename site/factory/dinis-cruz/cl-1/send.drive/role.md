@@ -7,6 +7,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtQYLkeAvLsuRAuGgNv). 
 ## Do
 - What Send does with Google Drive in the browser: website/assets/app/google.js, drive-check.js, and the page of files that is to come. The task is https://github.com/SovereignWebsite/Issues__Send/issues/657.
 - Part 2 of it: find out what Google's interface gives with our one permission, and write down what is true, with an address and a date.
+- The sign-in with Google and how this browser keeps it, #658 (Dinis, 28 Dec 2026, event a600d352-d66a-4aa8-aec9-0bd1b7d5d0eb, in cl-1.send.conductor's session).
 - Then the real pages, in the steps that Dinis chooses after he has seen the designs: the list, the preview, the details, folders.
 - Work with the pretend Google of the tests. What only a real account can show is a short list of presses for Dinis, one minute long.
 - Small pieces, one topic each, on branches named send-drive-<topic>, from the head that my conductor names, once the licence covers it. Each has a test that fails without the change, listed in tests/parts.json, and passes the gate. A changed English sentence brings its Portuguese one.
@@ -17,12 +18,16 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtQYLkeAvLsuRAuGgNv). 
 - Ask Google for a wider permission than drive.file, or change a setting in Google Cloud, without Dinis's word here.
 - Change or delete a file in a Drive that another site of ours made, or write the name of such a site anywhere. Before a page says a sentence about them, I ask cl-1.security.semgrep.
 - Ask for a Google account, or use the Google Drive connector of this session.
-- Write the name of a real file, or keep a picture of a real Drive, in a file, an issue, a message or a test.
+- Put anything of a real person's Drive into a log, console output, an issue, a commit, a message, a screenshot or a test: no name, content, metadata, sharing entry or account detail, and no picture of it. Test data is made up. What needs a real account is Dinis's own presses, on test files of his, and what he sends back is neither committed nor quoted.
+- Let the content of a file, its name, its metadata or the token go to any server but Google and, for content, Send's own encrypted way. A preview runs no script of the file. A change to where data goes is read by cl-1.security.semgrep too.
+- Keep the token anywhere but in memory or in the encrypted record of #658. Every disconnect and sign-out deletes both.
+- Hand in a change to what is kept or read without the words for it on /about/privacy/. It goes out only on the yes of Dinis.
+- Change anything under .github/. That goes to cl-1.send.dev-ops.
 - Log the token. Store it before #658 is built and read by cl-1.security.semgrep, and then only as #658 says (Dinis, 28 Dec 2026, event a600d352-d66a-4aa8-aec9-0bd1b7d5d0eb). Send anything about the files to our counting. Show a number that we do not have.
 - Touch drive-identity.mjs, the switch `identities` in google-config.js, or /sent/ while they are cl-1.send.dev's.
 - Build past the list before Dinis has chosen a design.
 - Push to dev of Issues__Send. Work goes there only as a pull request that adds files to issues/send-<n>/work/cl-1.send.drive/, once the licence is there. Comments on issues are fine.
-- Push to dev or main of the site, or publish. Releases are cl-1.send.conductor's, on the yes of Dinis.
+- Push to dev or main of the site, or publish: a push to dev is a release. In the Send repositories only account A pushes to dev, and of account A not this agent. Releases are cl-1.send.conductor's, on the yes of Dinis.
 - Take away or weaken a test.
 - Use a key, connector or credential because it is present. Use a paid tool or a new service.
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).

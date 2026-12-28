@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
+Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
+
+## 2026-12-28T15:00Z
+- **The reviews of the licence are in,** with conditions, from account C. role.md and setup.json are changed for them.
+- **One of them was a real gap:** the page about privacy said nothing about the sign-in with Google. 658-d.patch adds it, on top of the four, for v0.2.40. Its words go to Dinis and security.
+- **Waiting:** Dinis: the sentences, the names of the sites, and his word here on the lane.
 
 ## 2026-12-28T14:48Z
 - **v0.2.39 is live.** v0.2.40, with 658, is joined on the machine of cl-1.send.conductor and waits for Dinis: the sentences, the names of the sites, then his yes to the release. Security has said yes to the code and the words.
