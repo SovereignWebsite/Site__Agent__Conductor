@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:38Z
+- **The order of cl-1.send.conductor:** v0.2.40 has send-design-next-button (c4547f8); v0.2.41 has pull request 2, then 5.
+- **Security said yes to the drawer** (round 277), with conditions that are in: pull request 6 at 1dc737d, no test red any more. 5 is at 778af6d: the identity that the set-up starts has a name.
+- **Waiting:** Dinis, for the vaults of Messages; security, for 2 and 5.
+
 ## 2026-12-28T12:32Z
 - **On v0.2.39** (send-239-join f9ac2d98): pull request 2 at 49173ad, 5 at 118c89e, 6 at c86488b, a draft. 3 and 4 are in that version.
 - **To do in pull request 5:** an identity that the set-up starts needs a name.
