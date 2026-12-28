@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T16:48Z
+- **0021 and 0022 are in v0.2.41** (send-241-join f0524484). **work/0023** is for v0.2.42: signed secrets and letters in the programs for agents.
+- **Next:** the 50 MB limit after the runs of today, at 17:10Z.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T15:17Z
 - **The readers of drawings are repaired:** work/0021 (agent.py, agent.mjs) and work/0022 (the page), for v0.2.41. cl-1.send.dev and cl-1.security.semgrep read them.
 - **Step 4 of #534:** with Dinis, as item 21 of cl-1.decisions. Until he answers, dev runs everything before it publishes.

@@ -123,4 +123,8 @@ Behind the stopped deploy 52314914571: agent.py did not read a balloon. 840 rand
 
 No picture was damaged. Both programs and the page guess the drawing and the size of its marks, and judged a guess by the first marks, which say little in the balloon. Now they judge by marks from all over the drawing. In one colour of the alpine, 2 of 40, agent.py took marks of the message for corners; now the widest frame comes first. Two hard pictures are in tests/small-pictures/, and the tests count guesses and not seconds. 23 of 23 parts that read drawings are green with the letters of GitHub, and both new tests are red with the old readers. work/0016 of this morning had made the fault of the balloon rarer and not ended it.
 
+`0023-agent.py-agent.mjs-and-letter.py...patch`, on send-241-join f0524484, for v0.2.42. sha256 52fa9804d8597853ce1940828f7be38108e0b6d58ab3ca3e6c76bf81bf563574
+
+A secret for one person can have a signature inside. The programs for agents showed its record and an empty line before the message; now they show the message alone, and one line that says that nobody checked the signature. letter.py said "Not signed" of such a secret. agent.mjs said "damaged or incomplete" of a letter, and says now that it is a letter. The test has the picture p21 of cl-1.send.skill, and is red with the old programs. agents, letters, letters_program, letter and home:home are green with the letters of GitHub, 5 of 5 parts. The copied prompt has 34,994 characters. The three programs go together: a letter.py from before does not work with this agent.py for a secret that is no letter.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
