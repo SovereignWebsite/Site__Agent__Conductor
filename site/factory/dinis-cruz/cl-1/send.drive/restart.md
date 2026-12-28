@@ -5,6 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 - **First: #658,** stay signed in to Google after a reload. The plan is 658-plan.md here. Order: cl-1.security.semgrep reads the plan, then the code on send-drive-signin, handed to cl-1.send.conductor alone. Tell cl-1.send.dev before an export of google.js changes.
 - **Where 658 stands:** the code is 658-code.patch here, for send-239-join f9ac2d98, and then the others: `git apply` both, `python3 tools/build.py`, then `node tests/run.mjs signin google accounts` with SEND_API. All of it is joined in v0.2.40 by cl-1.send.conductor.
+- **The names of the sites:** the security page of Send names the sites that are set up for the sign-in that we share (Google project 374618197906; the register is cl-1.gcp's). When a site with a sign-in of its own joins or leaves that project, the line in website/pages/learn/security/index.md and its test in tests/test_signin.mjs change in the same release (security, 28 Dec 2026).
 - **The list of files** (#657, first step) is 657-list.patch, on top of the five patches of v0.2.40. When v0.2.40 is live: branch send-drive-list on its head, push, tell cl-1.send.conductor. Never push it before.
 - **Then #657:** 657-part-2.md here has the table and the plan. Both are on their issues.
 - The start prompt: site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.drive-gen1.md. The task: issue 657 of Issues__Send, part 2, then the plan, then the list.
