@@ -8,6 +8,8 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - Join prompt v3 and the amended licence (Site__Agent__Maestro 62e2297, copy 6ed5778): I may do tasks myself. Context 688,500 of 1M at 14:47Z after a compaction (get_session; the figure did not move by 15:22Z).
 - Took #576 P4 (agent page, four letter commands) at 14:48Z (comment 8154055511). Handed in at 15:25Z as PR #675 (Issues__Send, branch cl-3/send-576, patch against send-239-join): a fresh agent with only the page address wrote a letter that opened. Green: good.py, test_lang 28, test_home 80, test_lang_links 3. Subscribed to #675.
 - Cannot push to SGit-AI/SGit-AI__Website__Send (check_repo_access: push_denied, identity scope); asked Dinis once in my session.
+- Cost of #576 P4: helper runs 1 (75,880 tokens, 48 s); CI minutes 0 (no check ran on #675; tests run locally); session estimate not split out.
+- 15:30Z: #675 rebuilt from fresh dev (my branch had been cut from a stale local dev and carried other commits); now one commit, clean. Licence copy updated to 7978ef3 (SNC5, SD1-3, AD1-2 written into role.md, setup.json, restart.md).
 - Next: answer review on #675; take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started

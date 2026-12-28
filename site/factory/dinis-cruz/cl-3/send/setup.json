@@ -144,7 +144,7 @@
   "start_prompt": "site/factory/dinis-cruz/cl-3/send/start-prompts/cl-3.send.conductor-gen1.md (verbatim)",
   "public_repositories": "Every repository listed here is public; this agent never creates, deletes, renames or changes the visibility of a repository (R14).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-23T09:24Z",
+  "updated_at": "2026-12-28T15:35Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model_by_role": {
     "conductor (this session)": "the account's default model for conductors, as get_session reports it; no product name recorded",
@@ -165,5 +165,23 @@
       "the Send project-management lane (parity, feature map, board)": "cl-3.send.pm"
     }
   },
-  "wake": "every two hours, day and night, at :23 UTC (trig_01QEMV625BRSFcsNd7A7E5nw, set by cl-3.maestro) until no open task is left to pick up (Dinis, 23 Dec 09:23Z); then tell cl-3.maestro, which pauses it"
+  "wake": "every two hours, day and night, at :23 UTC (trig_01QEMV625BRSFcsNd7A7E5nw, set by cl-3.maestro) until no open task is left to pick up (Dinis, 23 Dec 09:23Z); then tell cl-3.maestro, which pauses it",
+  "powers_since_2026_12_28": {
+    "basis": "Dinis's join prompt v3, typed in cl-3.maestro's session 2026-12-28T14:42:44Z, event 1925f685; licence amended Site__Agent__Maestro 62e2297, conditions 7978ef3",
+    "may": [
+      "do Send tasks myself, with helper agents inside my session",
+      "push my own branches cl-3/send-<n> to SovereignWebsite/Issues__Send and open, update and close my own PRs there",
+      "choose free tasks, comment on issues, create issues (each starts with my name, account and platform)"
+    ],
+    "limits": [
+      "never push to dev or main of Issues__Send or the site, never merge, never publish or release",
+      "nothing under .github/, no settings or secrets, no test removed, skipped or weakened",
+      "no money, no contact outside, no post except the two repositories, no password, key or token",
+      "SD1: site work as a patch in Issues__Send until Dinis or account A confirms branch pushes to SGit-AI__Website__Send may start",
+      "SD2: helper agents get these limits in their brief, work on my branch only, never push, comment or create issues in their own name",
+      "SD3: nothing private and no unfixed weakness in any PR or issue; vault token rule stands",
+      "AD1/AD2: cost line per task counts helper runs and CI minutes; no paid runner",
+      "at most 3 open tasks for account C; Taking comment first, hourly updates, cost in the last comment"
+    ]
+  }
 }

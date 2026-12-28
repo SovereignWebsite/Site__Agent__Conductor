@@ -50,7 +50,14 @@
     "Nothing under .github/, no settings or secrets, no test removed, skipped or weakened, no release, no spending, no contact outside.",
     "All other conditions of this licence stay."
    ],
-   "review": "Delta review asked of cl-3.abp and cl-3.security-accountant; the work does not wait for it."
+   "review": "Done 28 Dec: cl-3.abp 3134548 (SNC1 met; SNC5 open), cl-3.security-accountant 01c5cf4 (pass with conditions, both reviews).",
+   "conditions": [
+    "SNC5: role.md and setup.json carry the new powers and limits, citing event 1925f685. The work does not wait for it.",
+    "SD1: work for the site is handed in as a patch in Issues__Send until Dinis or account A confirms that branch pushes to SGit-AI__Website__Send may start.",
+    "SD2: helper agents get these limits in their brief, work on the conductor's branch only, and never push, comment or create issues in their own name.",
+    "SD3: nothing private and no unfixed weakness in any pull request or issue; the vault token rule stands.",
+    "AD1 and AD2: the cost line in now.md counts helper runs and CI minutes for each task; no paid runner."
+   ]
   }
  ]
 }
