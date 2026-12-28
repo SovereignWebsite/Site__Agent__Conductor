@@ -21,8 +21,13 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Two pull requests for the site are open (issues 649 and 645). Next: a page to click for 652, a drop that takes over the page",
+  "state": "Three pull requests for the site are open (649, 645, 653). Messages (654) is a page to click, with Dinis",
   "waiting_on": [
+    {
+      "what": "a look at the proposal for Messages (654)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T11:43Z"
+    },
     {
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
@@ -34,5 +39,5 @@
       "since": "2026-12-28T10:54Z"
     }
   ],
-  "updated": "2026-12-28T11:29Z"
+  "updated": "2026-12-28T11:43Z"
 }

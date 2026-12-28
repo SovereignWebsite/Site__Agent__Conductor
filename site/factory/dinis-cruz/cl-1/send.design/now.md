@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T11:43Z
+- **The feedback lane:** two real messages of Dinis are read. His device sha256:c10f6b057db47209 is pinned, confirmed by him in this session.
+- **Pull request 4** (send-design-653): Tell us looks right, pictures are pasted in, and what one sent stays, encrypted with one's own key.
+- **#654 is Messages now,** a mix of mail and chat, to several agents. A page to click is with Dinis. #655: a debug panel for who builds the site.
+- **Pull requests 2, 3 and 4 wait for the head of v0.2.39:** the gate at GitHub wants a newer version number than the one that is live.
+- **Next:** what Dinis says about Messages; then the plan of #652 for security.
+
 ## 2026-12-28T11:29Z
 - **From Dinis today:** #649 (swap keys and keep contacts: the design brief, and a first version), #652 (a drop takes over the page and shows each step), #653 (the page Tell us). He also allows pull requests, and says that UX is part of my role: ux.sgit.ai, influences.sgit.ai, nfrs.sgit.ai.
 - **Open pull requests in the repository of the site,** both on send-238-join: 2 (send-design-swap-keys, #649) and 3 (send-design-645, #645).
