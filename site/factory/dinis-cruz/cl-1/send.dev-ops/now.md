@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T08:20Z
+- **v0.2.37 (send-237-join 74987bd7):** red at GitHub (52249507497) and here, for one test that waits for an old word. All the rest is green here: 127 of 128 parts, the app and the storyboards. The repair is work/0018.
+- **Fairer shares** are made again on v0.2.37 (work/two-at-once/0005), for a try at GitHub.
+- **Next:** the 50 MB limit after the runs of today, at 17:10Z.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-28T05:01Z
 - **v0.2.36 (send-236-join d91866bf):** the whole set is green here, 128 of 128 parts, the app and the storyboards; green at GitHub too (52223858817, 8 min 3 s). work/0016 and 0017 are in it; security said yes to both.
 - **Next:** the 50 MB limit after the runs of today, at 17:10Z.

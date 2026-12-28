@@ -1,0 +1,29 @@
+From 2ac139b8e642f0065930a5fe7769aac2b9bb2052 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 08:20:38 +0000
+Subject: [PATCH] test_feedback_page: the page says identity and not account
+ (Issues__Send 635)
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_feedback_page.mjs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 169efbef..d3cb1820 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -29,7 +29,7 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture })
+         await page.waitForURL(M.origin + '/feedback/', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT })
+-        assert.equal(await page.innerText('#fb-key'), bundle.fingerprint); assert.match(await page.innerText('#feedback'), /Made-up Reader/); assert.match(await page.innerText('#feedback'), /starts an account of this browser/)
++        assert.equal(await page.innerText('#fb-key'), bundle.fingerprint); assert.match(await page.innerText('#feedback'), /Made-up Reader/); assert.match(await page.innerText('#feedback'), /starts an identity of this browser/)
+         assert.equal(await page.evaluate(() => localStorage.getItem('send.sgit.ai.accts')), null, 'nothing kept before the press')
+         await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT }); const device = await page.innerText('#fb-device')
+         assert.equal(JSON.parse(await page.evaluate(() => localStorage.getItem('send.sgit.ai.accts'))).length, 1, 'one account, started by the same press')
+-- 
+2.43.0
+

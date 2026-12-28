@@ -96,4 +96,6 @@ The site itself read all of them. The one that is left has too much damage for t
 
 The prompt that people copy goes from 35,993 to 34,333 characters. The plans of the drawings are written as in an SVG path, the same numbers without brackets, and the program is indented by two spaces. Its help text stays whole. The code gives the same syntax tree after the new indentation, but for the lines that read the plans. It reads the same 188 of 189 pictures. agents, pictures, letters_program and home: 9 of 9 parts green.
 
+`0018-test_feedback_page...patch`, on send-237-join 74987bd7. One word of one test: the page says identity since v0.2.37, and the test waited for account. Red each time without it, green 3 of 3 with it.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
