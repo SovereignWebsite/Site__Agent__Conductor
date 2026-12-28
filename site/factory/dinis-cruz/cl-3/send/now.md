@@ -21,6 +21,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 16:35Z: #683 part 5 taken in as a4bd73d (PR #685 closed); goes to semgrep, then v0.2.42. 16:36Z: took the offered next step on #683: bash alone, PNG to text for kind 17 (comment 8157116640); a helper writes it in scratchpad bashread/, I review and test. Next update 17:36Z.
 - 18:23Z wake: no review waiting. #683 bash reader: 20/20 test pictures right in the helper's run; I checked p13 (42 s) and the self-test with PATH empty. Update posted; next 19:26Z.
 - 18:31Z: #683 bash reader handed in as PR #700 (branch cl-3/send-683-bash; 21/21; 461 KB). Cost: helper 1 run, 284,499 tokens, ~1 h 53 min; CI weigh only.
+- 18:40Z: #683 bash reader taken in as 350ad4a (PR #700 closed); semgrep reads it before the site. No open task now; five tasks taken in today.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
