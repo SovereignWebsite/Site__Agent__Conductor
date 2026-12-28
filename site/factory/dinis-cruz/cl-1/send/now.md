@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 03:15Z
+- **Dinis, 02:53:02Z: "Yes"** (event eebc543c-0bcd-857a-9b01-9f9d74847f98), to my question "Shall I release v0.2.33 and then v0.2.34 to send.sgit.ai?"
+- **v0.2.33 is live since about 03:01Z (ce400f21), v0.2.34 since about 03:13Z (dev 2de89142, run 52214138431).** Looked at live: 36 pages at iPhone size, letters there and back, two identities in two tabs, an identity as a file into another browser, a secret in Portuguese with its words, a backup that brings key and card back, the examples, six quick presses on /learn/letters/, 35 of 35 cards. Not tried: a real phone, Safari.
+- 601 and 608 are closed.
+- **v0.2.35 is ready but for its run:** send-235-join 941056b5, one commit on dev, GitHub 52214263460, security round 261. release235.sh, only on the yes of Dinis. Then he checks Google Drive on two devices (steps in 605, issuecomment-8130229109).
+- Next base: send-236-dev of cl-1.send.dev, to be rebased on 941056b5.
+
 ## 2026-12-28 02:45Z
 - **Wake of 02:42Z.** Pull requests 623 (cg-1.send.design, 487) and 626 (cl-2.send.conductor, the tools in Portuguese) taken in; 624 and 625 taken in, ready. All for v0.2.36, with cl-1.send.dev. Its head 8158bfbc is red at GitHub: Between agents at 320 px; shorter words are there. cl-1.send.dev-ops looks at a red of test_agents (52187983485).
 - Newsroom still v0.14.405. Ready and waiting for the yes of Dinis: v0.2.33, v0.2.34, v0.2.35, as in the entry before.
