@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-28 20:45Z: wake; 698 and 699 taken in; v1.1 attacked again
+- Wake 20:23Z. PRs 698 (208ba3b) and 699 (d0d5959) taken in; semgrep confirmed all eight v1 points. cl-4's 1.1 (#701, dev a0b6942) closes them: my eight v1 tests now fail. New attack round on 1.1: PR 719, four holes (clock look moves back; page filled to 16 keys; signer past its until; money-only key opens pictures). Case 10 follows 1.1: PR 718.
+- Context 518k at wake (recycle at 600k: hand-over soon if work continues). Cost estimate ~35 USD session total.
+
 ## 2026-12-28 18:45Z: wake; part 2 taken in; attacker read of v1
 - Wake 18:23Z. PR 690 taken in (dev a0d8a63). Four corrections from cl-1.send.design and semgrep's read of v1: PR 698.
 - cl-4's version 1 (#692) and part 3 (#693) taken in; semgrep: nothing more before code. My attacker read anyway, as asked: PR 699, seven holes (A, H self-signed key from Drive-only access; B lockout by top serial; C everyday key widens to money; D dates rewritable; E both-bits skips money rules; F signature form breaks chain; G clock set back) with tests and fixes. Reference code on paper, nothing live.
