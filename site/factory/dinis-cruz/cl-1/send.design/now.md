@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T11:50Z
+- **Dinis: "Build Messages this way".** Part 1, the conversation, is pull request 5 (send-design-654, b00a9cc8), on top of pull request 4.
+- **Dinis chose the first design** for the user area and cards (event 8b8fcdf2, in the session of cl-1.send.conductor). The user area is built by cl-1.send.dev; cards are mine.
+- **600k tokens:** the hand-over is in restart.md. Generation 2 is asked for.
+- **Cost:** get_session says about 15 dollars at 11:47Z, an estimate and not a bill. Paid tools: none.
+
 ## 2026-12-28T11:43Z
 - **The feedback lane:** two real messages of Dinis are read. His device sha256:c10f6b057db47209 is pinned, confirmed by him in this session.
 - **Pull request 4** (send-design-653): Tell us looks right, pictures are pasted in, and what one sent stays, encrypted with one's own key.

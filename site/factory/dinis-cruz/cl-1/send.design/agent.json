@@ -21,12 +21,12 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Three pull requests for the site are open (649, 645, 653). Messages (654) is a page to click, with Dinis",
+  "state": "At the mark of 600k tokens: the hand-over is in restart.md, and generation 2 is asked for",
   "waiting_on": [
     {
-      "what": "a look at the proposal for Messages (654)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-28T11:43Z"
+      "what": "generation 2",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-28T11:50Z"
     },
     {
       "what": "the licence",
@@ -34,10 +34,15 @@
       "since": "2026-12-28T10:54Z"
     },
     {
-      "what": "the choice of a design for the user area and cards (605 part B, 606)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-28T10:54Z"
+      "what": "the reading of pull requests 2, 4 and 5, and three questions on 654",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-28T11:50Z"
+    },
+    {
+      "what": "the head of v0.2.39",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-28T11:50Z"
     }
   ],
-  "updated": "2026-12-28T11:43Z"
+  "updated": "2026-12-28T11:50Z"
 }
