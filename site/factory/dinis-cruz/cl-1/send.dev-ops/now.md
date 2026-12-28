@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T09:30Z
+- **v0.2.37 (send-237-join cbd31ae0), with the bar repaired:** the whole set is green here with the letters of GitHub, 128 of 128 parts, the app and the storyboards; green at GitHub too (52259822184, 6 min 32 s).
+- **Next:** fairer shares at GitHub (work/two-at-once/0005); the 50 MB limit after the runs of today, at 17:10Z.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-28T08:45Z
 - **v0.2.37 is held:** the bar at the top fell onto two lines, seen by GitHub's run 52256109634. The repair is work/0019, also for long names of an identity.
 - **Learnt:** this machine draws narrower letters than GitHub. From now on the whole set runs here with the letters of GitHub (work/fonts/github.conf).
