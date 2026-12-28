@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 10:44Z
+- **Wake of 10:42Z.** Pull requests 643 (cg-1.send.design: when no stop got through, What you sent says so; today it says that the server deleted the files) and 644 (cl-2.send.conductor: privacy, policy, about and feedback in Portuguese) taken in. 643 goes into v0.2.39; 644 into v0.2.40, after Dinis has read the 79 sentences that are promises. No new issue without a folder. Newsroom still v0.14.406.
+- **Ready, waiting for the yes of Dinis:** v0.2.35 (941056b5), v0.2.36 (d91866bf), v0.2.37 (cbd31ae0), v0.2.38 (7f48f69a).
+
 ## 2026-12-28 10:10Z
 - **Ready, waiting for the yes of Dinis, in this order:** v0.2.35 (941056b5), v0.2.36 (d91866bf), v0.2.37 (cbd31ae0) and **v0.2.38 (send-238-join 7f48f69a)**: 128 of 128 parts (cl-1.send.dev-ops), GitHub 52266470874 green, security round 268 yes.
 - v0.2.39, with cl-1.send.dev on 7f48f69a: 606, the next step on /open/. On /secret/ the press is not counted (a closed page stays closed). The fairer shares of the tests (send-237-shares 08fc7407, green) join it; about 16 s less on average, by the reckoning of cl-1.send.dev-ops.

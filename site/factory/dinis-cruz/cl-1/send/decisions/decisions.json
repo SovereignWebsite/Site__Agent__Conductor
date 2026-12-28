@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-27T02:25Z",
+ "checked_at": "2026-12-28T10:44Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -444,6 +444,18 @@
   }
  ],
  "review": [
+  {
+   "title": "Two pages of promises, in Portuguese",
+   "text": "What this site counts (38 sentences) and how our agents are governed (41 sentences), by cl-2.send.conductor. English and Portuguese side by side, each with a number.",
+   "links": [
+    [
+     "Read groups 1 and 2",
+     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-581/work/cl-2.send.conductor/policy-and-privacy/sentences.md"
+    ]
+   ],
+   "issue": 581,
+   "ask": "Do they say what the English says, in words you would use? Name a wrong one by its number. They go live after your reading, in v0.2.40."
+  },
   {
    "title": "How Send compares: sending a password",
    "text": "The first of eleven comparisons, with pictures. Sending is as quick with us, opening is harder, and we were not found in seven searches.",
