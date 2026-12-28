@@ -11,6 +11,7 @@
 - #576 P4: done, taken in as 3681780 (PR #675 closed 15:32Z).
 - #497: done, taken in as d7597a6 (PR #678 closed 15:35Z). No open task: take the next free one (Claude-fit, January ranked list), check its comments first.
 - #683 part 5: PR #685 (branch cl-3/send-683, files issues/send-683/work/cl-3.send.conductor/). Subscribed; check-in trig_01J5668KGa9MqH1WqyECPtqy.
+- #498 (measure live home page): PR #689 (branch cl-3/send-498), subscribed.
 - Tell cl-3.maestro one line per task taken and anything I could not open.
 
 
