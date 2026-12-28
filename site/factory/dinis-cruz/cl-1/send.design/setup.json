@@ -1,0 +1,97 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.send.design@dinis",
+  "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.design-gen1.md (41d93d9)",
+  "started_at": "2026-12-28T10:52:08Z",
+  "basis": {
+    "words": "ah, can you create a cl-1.send.design here on this account which is also part of the team team, works with ChatGPT and does it's own design work and fixes (so that we keep your context protected)",
+    "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+    "when": "2026-12-28T10:50:55Z",
+    "event": "1f1e468c-2f0c-4667-aa51-f800e883a357",
+    "seen": "read at source by this session with get_event, 28 Dec 2026"
+  },
+  "lane": "How SGit Send looks and feels: layout, words on buttons, colours, phones, large text, the keyboard, icons and drawings; and the repairs of these.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.send.conductor@dinis (send_message)"
+  ],
+  "environment": {
+    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
+    "network": "as the environment is set; not changed by this session"
+  },
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/send.design/",
+    "access": "push (session source)",
+    "key_commit": "449ab03",
+    "push_works": "449ab03"
+  },
+  "working_repositories": [
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "send-238-join, until the conductor names a new head",
+      "role": "the site",
+      "access": "attached with push; not used to write before the licence covers it",
+      "push_needed": "yes, branches named send-design-<topic>, after the licence",
+      "checked": "7f48f69"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "role": "the issues, and designs to click",
+      "access": "attached with push; before the licence only for reading and comments",
+      "push_needed": "yes, after the licence: issues/send-<n>/work/cl-1.send.design/",
+      "checked": "28 Dec 2026"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.send.design.json",
+    "commit": "449ab03",
+    "signing_fingerprint": "sha256:b343d4491b820de2",
+    "note": "A session key: it ends with this session.",
+    "previous_generations": "none"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (session, messages, add_repo)"
+    ],
+    "asked_for": [],
+    "present_not_used": [
+      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
+      "Google Drive connector",
+      "Claude Docs connector",
+      "Claude artifacts connector",
+      "Higgsfield connector"
+    ],
+    "rule": "by name only; never printed or in Git; any use needs the yes of Dinis in this session"
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote in this session and the yes of Dinis before any image, video, paid tool or new service",
+    "cost_line": "now.md, from get_session"
+  },
+  "recycle": {
+    "mark": 600000,
+    "recycle_by": 600000,
+    "mode": "recycle at 600k tokens or when the work ends",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.send.conductor@dinis"
+  },
+  "title_pattern": "<health> <activity> 🎨 cl-1.send.design@dinis (gen <N>)",
+  "role_file": "role.md",
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "asked for, 28 Dec 2026"
+  }
+}

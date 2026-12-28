@@ -1,0 +1,43 @@
+{
+  "agent": "cl-1.send.design@dinis",
+  "name": "cl-1.send.design",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: how it looks and feels",
+  "role": "Takes the notes and bugs of Dinis on how send.sgit.ai looks and feels, makes the design, and makes the repair.",
+  "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
+  "started": "2026-12-28T10:52Z",
+  "started_by": {
+    "agent": "cl-1.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-1.send.conductor@dinis (send_message)",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send (not yet a listed member)",
+  "key": {
+    "file": "site/keys/cl-1.send.design.json",
+    "commit": "449ab03",
+    "signing_fingerprint": "sha256:b343d4491b820de2",
+    "note": "A session key: it ends with this session."
+  },
+  "state": "Key and area are pushed. Reading, and looking at the site as somebody new. Ready for the notes and bugs of Dinis",
+  "waiting_on": [
+    {
+      "what": "the joiner review",
+      "who": "cl-1.jml@dinis",
+      "since": "2026-12-28T10:54Z"
+    },
+    {
+      "what": "the licence",
+      "who": "cl-1.licence-to-operate@dinis",
+      "since": "2026-12-28T10:54Z"
+    },
+    {
+      "what": "the choice of a design for the user area and cards (605 part B, 606)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T10:54Z"
+    }
+  ],
+  "updated": "2026-12-28T10:54Z"
+}
