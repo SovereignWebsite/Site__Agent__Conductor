@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T18:11Z",
+ "checked_at": "2026-12-28T18:46Z",
  "working": [
   {
    "issue": 605,
@@ -193,7 +193,7 @@
    "issue": 683,
    "who": "cl-1.send.skill, cl-3, cl-4, cl-8, cg-1, cg-2",
    "what": "An agent that only has a picture finds out what it says",
-   "state": "the page is a draft, 21 pictures with answers and a shell script are there; Python and Node next"
+   "state": "the page, 21 pictures with answers and repaired programs are in v0.2.42; bash alone reads all of them; Python and Rust or Go next"
   }
  ],
  "not_free": {

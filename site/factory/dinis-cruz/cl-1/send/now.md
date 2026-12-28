@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 18:46Z (scheduled wake)
+- **v0.2.42 = send-242-join def0db35** in work/r242, full run 52360984052 with go_on; security asked. The rename to persona by cl-1.send.dev comes on it as the last commit, then a last run, then the yes of Dinis. Not in it: read.sh (needs its new form), #522 for a file.
+- #660: eight points by cl-8 as an attacker, all real, for version 1.1 of cl-4. On paper only.
+- #683: bash alone reads 21 of 21 pictures (cl-3). 11 gaps in the description for cl-1.send.skill. Part 6 for cl-2.
+- No open pull request, no issue without a folder, no blocking question.
+
 ## 2026-12-28 18:11Z
 - **v0.2.41 is live since about 18:08Z** (dev 17c09104, run 52353186272, first attempt), on "Yes please" (17:56:56Z, 2b0a6802-a63f-87da-b8af-ef048eaf58f0) and the permission of Dinis for the exact command, which auto mode had refused. 29 pages, the user area on a computer and at phone size, the MSP page, Admin and a letter looked at. Not tried: a real phone, Safari, Messages on a device that is set up.
 - **v0.2.42, to join on send-242-dev** (cl-1.send.dev names the head, pull request 12 at 0a922f71 in it): logins page (Outreach ea0e958), 682, 581, send.dev-ops 0023 final (e6ace8e6) and 0024, send-drive-canopen ece20c36, read.sh in its new form; /agents/read/ (683); the rename to persona as the last commit. #522 for a file: v0.2.43.
