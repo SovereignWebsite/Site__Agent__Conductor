@@ -89,6 +89,13 @@
       "basis": "Dinis in this session, 23 Dec about 15:09 UTC: \"So if you create a new session here for the SG send ... that agent can control basically\"",
       "start_prompt": "start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
       "state": "onboarding"
+    },
+    {
+      "agent": "cl-1.send.design@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
+      "started": "2026-12-28T10:52Z",
+      "basis": "Dinis, 28 Dec 2026, event 1f1e468c-2f0c-4667-aa51-f800e883a357"
     }
   ],
   "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",

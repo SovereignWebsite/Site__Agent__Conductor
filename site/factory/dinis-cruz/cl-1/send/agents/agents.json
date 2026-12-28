@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-26T16:19Z",
+ "checked_at": "2026-12-28T10:52Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -27,6 +27,12 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC"
+    },
+    {
+     "name": "cl-1.send.design",
+     "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues",
+     "state": "works",
+     "session": "session_018yvwtMqzZ4Jh8EJugfPAov"
     },
     {
      "name": "cl-1.send.dev-ops",

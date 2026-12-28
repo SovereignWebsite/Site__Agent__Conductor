@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 10:52Z
+- **cl-1.send.design (gen 1) started at 10:52Z**, session_018yvwtMqzZ4Jh8EJugfPAov, on the word of Dinis (event 1f1e468c-2f0c-4667-aa51-f800e883a357). It takes his notes and bugs on how Send looks and feels, designs and repairs, and works with cg-1.send.design in the issues. Prompt: start-prompts/cl-1.send.design-gen1.md. 
+- v0.2.35 is deploying (52279122615). v0.2.36 on top of it: send-236-join cedbaf85, run 52279286435.
+
 ## 2026-12-28 10:48Z
 - **Dinis, 10:48:14Z: "Release all four"** (event 04beb6e3-ab7a-4128-84bc-ac6b7d2e7dc8), to my question "Shall I release v0.2.35 to v0.2.38 to send.sgit.ai, one after the other?" v0.2.35 was pushed to dev at 10:48:33Z (588ce850, run 52279122615). Then v0.2.36, v0.2.37, v0.2.38, each after the one before is live and looked at.
 - He asked if there is a design agent for his notes and bugs: cg-1.send.design, in his ChatGPT account; or here with me, and I make the issues.
