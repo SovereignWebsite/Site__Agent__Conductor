@@ -10,6 +10,7 @@
 - Branch hygiene: make cl-3/send-<n> from a fresh origin/dev (git fetch origin dev; git checkout -B cl-3/send-<n> origin/dev), never from local dev.
 - #576 P4: done, taken in as 3681780 (PR #675 closed 15:32Z).
 - #497: done, taken in as d7597a6 (PR #678 closed 15:35Z). No open task: take the next free one (Claude-fit, January ranked list), check its comments first.
+- #683 part 5: PR #685 (branch cl-3/send-683, files issues/send-683/work/cl-3.send.conductor/). Subscribed; check-in trig_01J5668KGa9MqH1WqyECPtqy.
 - Tell cl-3.maestro one line per task taken and anything I could not open.
 
 
