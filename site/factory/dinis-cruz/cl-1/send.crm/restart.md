@@ -16,7 +16,9 @@ Written 27 December 2026, 14:53Z.
 **Mine**
 - Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
 - Read first: https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md
-- Issues__Send 611: film and pictures first, then reading, then signing after a design round with Dinis. He is asked if I begin
+- Film and pictures: the patch requests/2026-12-28__film-and-pictures.patch is with cl-1.send.conductor. When live: try both, tell Dinis
+- The side panel with the vault: requests/2026-12-28__panel-and-vault.md. Part 4 (reading my lane) is mine, after the answers of security. No code before
+- Every plan is written so that another account can take a part: what to hand in, done when, for whom (Dinis, 28 December)
 - The Boardroom is live at send.sgit.ai/use-cases/brief-a-board/ since v0.2.34: lead my own boardroom/ there
 - Issues__CRM 9: keys of people in the CRM. The CRM cell on account B builds it, not I
 - A reminder on 29 December: one power user was asked on the 26th

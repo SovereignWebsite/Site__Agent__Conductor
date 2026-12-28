@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Messages and the vault, in one side panel: a proposal to click</title>
+<meta name="description" content="A side panel for Dinis: write to the CRM agent, open the vault, comment on a person. Everybody in it is made up, and nothing is sent.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/panel/">
+<meta property="og:title" content="Messages and the vault, in one side panel: a proposal to click">
+<meta property="og:description" content="A side panel for Dinis: write to the CRM agent, open the vault, comment on a person. Everybody in it is made up, and nothing is sent.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Messages and the vault, in one side panel: a proposal to click">
+<meta name="twitter:description" content="A side panel for Dinis: write to the CRM agent, open the vault, comment on a person. Everybody in it is made up, and nothing is sent.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.crm/panel/">
+<style>
+:root{--bg:#fff;--soft:#f3f5f7;--ink:#0f1a2b;--mute:#566173;--line:#d9dee6;--teal:#0b756f;--on:#fff;--tint:#e4f2f0;--mine:#dff1ee;--gold:#f5a623;--edge:#7d8898;--w:440px}
+@media(prefers-color-scheme:dark){:root{--bg:#111a27;--soft:#1a2535;--ink:#eef3f8;--mute:#a6b1c1;--line:#2c3a4e;--teal:#5bd6c6;--on:#08231f;--tint:#17343a;--mine:#17403f;--gold:#ffc65c;--edge:#7f8da1}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}button,textarea,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.demo{background:#000;color:#fff;font-size:14px;margin:0;padding:8px 16px}
+main{padding:18px 32px;margin-right:var(--w)}.shut main{margin-right:0}main h1{font-size:2.2rem;line-height:1.15;margin:.6em 0 .3em}main p{max-width:44em}.ph{background:var(--soft);border-radius:12px;height:110px;margin:16px 0;max-width:760px}
+#fab{position:fixed;right:18px;bottom:18px;background:var(--teal);color:var(--on);border:0;border-radius:99px;min-height:48px;padding:10px 20px;font-weight:700}
+#pane{position:fixed;inset:0 0 0 auto;width:var(--w);background:var(--bg);border-left:1px solid var(--line);display:grid;grid-template-rows:auto auto minmax(0,1fr)}
+.bar{display:flex;align-items:center;gap:8px;padding:8px 14px}.bar h2{font-size:1.1rem;margin:0;flex:1}.ic{background:none;border:0;border-radius:10px;min-width:44px;min-height:44px;font-size:18px}
+.tabs{display:flex;border-bottom:1px solid var(--line);padding:0 14px;gap:4px}.tabs button{background:none;border:0;border-bottom:3px solid transparent;min-height:44px;padding:6px 14px;font-weight:650;color:var(--mute)}.tabs [aria-selected=true]{border-color:var(--teal);color:var(--ink)}
+.n{background:var(--gold);color:#1d1400;border-radius:99px;font-size:13px;font-weight:700;padding:1px 8px;margin-left:6px}
+.view{overflow:auto;min-height:0}#talk{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#msgs{overflow:auto;padding:16px 14px;display:flex;flex-direction:column;gap:14px}.m{max-width:88%}.m.me{align-self:flex-end}.b{background:var(--soft);border-radius:16px 16px 16px 4px;padding:10px 14px;overflow-wrap:anywhere}.me .b{background:var(--mine);border-radius:16px 16px 4px 16px}.m small{display:block;color:var(--mute);margin:3px 4px 0}.me small{text-align:right}
+.about{display:inline-block;background:var(--tint);border:0;border-radius:8px;padding:3px 9px;font-size:14px;font-weight:650;margin-bottom:5px;color:var(--ink)}
+form{border-top:1px solid var(--line);padding:10px 14px 14px}form label{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}textarea{width:100%;border:1.5px solid var(--edge);border-radius:12px;background:var(--bg);padding:8px 10px;min-height:66px;resize:vertical}.end{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
+.go{background:var(--teal);color:var(--on);border:0;border-radius:12px;min-height:44px;padding:8px 18px;font-weight:700}.go2{background:none;border:1.5px solid var(--edge);border-radius:12px;min-height:44px;padding:8px 14px;font-weight:650}
+.pad{padding:16px 14px}.pad h3{font-size:1.05rem;margin:18px 0 6px}.pad h3:first-child{margin-top:0}.mute{color:var(--mute)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 0}.row b,.row span{display:block}.row span{color:var(--mute);font-size:15px}.av{width:44px;height:44px;border-radius:12px;display:grid!important;place-items:center;background:#3559a8;color:#fff!important;font-weight:800;grid-row:span 2}
+ol.log{list-style:none;margin:0;padding:0}ol.log li{border-left:3px solid var(--line);padding:2px 0 12px 12px}ol.log small{display:block;color:var(--mute)}
+.find{width:100%;border:1.5px solid var(--edge);border-radius:12px;background:var(--bg);min-height:44px;padding:8px 12px}.acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+@media(max-width:760px){main{margin:0;padding:14px 16px}#pane{width:100%}main h1{font-size:1.7rem}}
+</style>
+</head>
+<body>
+<header class="demo">A proposal to click. Everybody in it is made up, the vault too, and nothing is sent.</header>
+<main><h1>Contacts</h1><p>Any page of the site stands here. The panel stays beside it: write to an agent, or look into the vault, and the page does not move.</p><div class="ph"></div><div class="ph"></div>
+<p><a href="../requests/2026-12-28__panel-and-vault.md">The plan: what is where, who can read it, and the questions for security</a></p></main>
+<button id="fab" type="button" hidden>Messages</button>
+<aside id="pane" aria-label="Messages and the vault">
+<div class="bar"><h2 id="t">CRM</h2><button class="ic" id="x" type="button" aria-label="Close the panel">&#10005;</button></div>
+<div class="tabs" role="tablist" aria-label="What the panel shows"><button type="button" role="tab" id="tab-talk" aria-selected="true" aria-controls="talk">Messages</button><button type="button" role="tab" id="tab-vault" aria-selected="false" aria-controls="vault" tabindex="-1">Vault<span class="n" id="due">2</span></button></div>
+<section id="talk" class="view" role="tabpanel" aria-labelledby="tab-talk"><div id="msgs" role="log" aria-label="The conversation" tabindex="0"></div>
+<form id="write"><label for="tx" id="for">To the CRM agent. Only it can read this.</label><textarea id="tx"></textarea><div class="end"><small class="mute" id="on">About /contacts/</small><button class="go">Send</button></div></form></section>
+<section id="vault" class="view" role="tabpanel" aria-labelledby="tab-vault" tabindex="0" hidden><div class="pad" id="in"></div></section>
+</aside>
+<script type="module">
+const $ = (i) => document.getElementById(i), el = (t, a = {}, ...k) => { const e = Object.assign(document.createElement(t), a); e.append(...k.flat().filter((x) => x || x === 0)); return e; };
+const now = () => new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+// Everybody here is invented.
+const PEOPLE = {
+  maren: { name: 'Maren Holt', role: 'Runs a bakery with three shops', next: 'Send her the card for the new year', due: true, log: [['27 Dec', 'You', 'Met at the winter market. She sends the wages by e-mail.'], ['27 Dec', 'CRM', 'A draft for you to send: "Dear Maren, here is a card for the new year. The message is in the picture. It opens at send.sgit.ai/open/"']] },
+  ilo: { name: 'Ilo Brandt', role: 'Looks after the computers of a school', next: 'Asked how a file for one person works', due: true, log: [['26 Dec', 'Ilo', 'Asked if parents need an account. They do not.']] },
+  tess: { name: 'Tess Okari', role: 'Lawyer, works alone', next: 'Nothing until January', log: [['22 Dec', 'CRM', 'Opened the example. No answer yet, and that is fine.']] },
+};
+const MSGS = [{ x: 'Good morning. Two people wait for you today: Maren and Ilo. Both are in the vault.', at: '09:02' }];
+let about = null, open = false;
+const pick = (tab) => { for (const t of ['talk', 'vault']) { const on = t === tab, b = $('tab-' + t); b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; $(t).hidden = !on; } };
+const talkAbout = (id) => { about = id; $('on').textContent = id ? `About ${PEOPLE[id].name}, in the vault` : 'About /contacts/'; };
+function talk() { $('msgs').replaceChildren(...MSGS.map((m) => el('div', { className: `m${m.me ? ' me' : ''}` }, el('div', { className: 'b' }, m.about && el('button', { type: 'button', className: 'about', onclick: () => { pick('vault'); person(m.about); } }, PEOPLE[m.about].name), m.about && el('br'), m.x), el('small', {}, `${m.me ? m.s : 'CRM'}, ${m.at}`)))); $('msgs').scrollTop = 1e6; }
+function say(x, id, answer) { const m = { me: 1, x, about: id, at: now(), s: 'Signed and encrypted' }; MSGS.push(m); talk(); setTimeout(() => { m.s = 'Read'; if (id) PEOPLE[id].log.push(['Today', 'You', x]); MSGS.push({ x: answer ?? (id ? `Read. It is on the page of ${PEOPLE[id].name} in the vault now.` : 'Read. This is a made-up answer.'), about: id, at: now() }); talk(); if (open && !$('vault').hidden && id) person(id); }, 1400); }
+$('write').onsubmit = (e) => { e.preventDefault(); const x = $('tx').value.trim(); if (!x) return $('tx').focus(); say(x, about); $('tx').value = ''; talkAbout(null); };
+const lines = () => { const d = Object.values(PEOPLE).filter((p) => p.due).length; $('due').textContent = d; $('due').hidden = !d; };
+const row = ([id, p], text) => el('button', { type: 'button', className: 'row', onclick: () => person(id) }, el('span', { className: 'av', ariaHidden: 'true' }, p.name[0]), el('b', {}, p.name), el('span', {}, text));
+function door() { $('in').replaceChildren(el('h3', {}, 'The vault of the CRM'), el('p', {}, 'It is encrypted. Your key opens it, in this tab only.'), el('p', {}, el('button', { type: 'button', className: 'go', onclick: () => { open = true; home(); } }, 'Open the vault')), el('p', { className: 'mute' }, 'You can look, and comment. A change goes to the CRM agent as a signed message, and the agent writes it in the vault. So this page never holds a key that can change the vault.')); }
+function home(find = '') {
+  const all = Object.entries(PEOPLE), box = el('input', { className: 'find', type: 'search', value: find, ariaLabel: 'Find somebody', placeholder: 'Find somebody' }), list = el('div'), fill = () => list.replaceChildren(...all.filter(([, p]) => `${p.name} ${p.role}`.toLowerCase().includes(box.value.toLowerCase())).map((x) => row(x, x[1].role))); box.oninput = fill; fill();
+  const due = all.filter(([, p]) => p.due);
+  $('in').replaceChildren(el('h3', {}, 'Today'), ...(due.length ? due.map((x) => row(x, x[1].next)) : [el('p', { className: 'mute' }, 'Nobody waits for you.')]), el('h3', {}, 'Mails to send'), el('p', {}, 'One draft, for Maren. ', el('button', { type: 'button', className: 'go2', onclick: () => { person('maren'); } }, 'Read it')), el('h3', {}, 'Everybody'), box, list, el('p', {}, el('button', { type: 'button', className: 'go2', onclick: () => { open = false; door(); } }, 'Close the vault')));
+}
+function person(id) {
+  open = true; const p = PEOPLE[id], tx = el('textarea', { id: 'cm' });
+  $('in').replaceChildren(el('p', { style: 'margin-top:0' }, el('button', { type: 'button', className: 'go2', onclick: () => home() }, 'Back')), el('h3', {}, p.name), el('p', { className: 'mute' }, p.role), el('p', {}, el('b', {}, 'Next: '), p.next),
+    el('div', { className: 'acts' }, p.due && el('button', { type: 'button', className: 'go2', onclick: () => { p.due = false; p.next = 'Done today'; lines(); say('Done.', id, `Noted: done with ${p.name}.`); person(id); } }, 'Done'), el('button', { type: 'button', className: 'go2', onclick: () => { talkAbout(id); pick('talk'); $('tx').focus(); } }, 'Ask the CRM')),
+    el('h3', {}, 'What happened'), el('ol', { className: 'log' }, p.log.map(([d, who, x]) => el('li', {}, el('small', {}, `${d}, ${who}`), x))),
+    el('label', { htmlFor: 'cm', className: 'mute' }, 'Your comment'), tx, el('div', { className: 'end' }, el('small', { className: 'mute' }, 'Goes to the CRM, signed by you'), el('button', { type: 'button', className: 'go', onclick: () => { const x = tx.value.trim(); if (!x) return tx.focus(); say(x, id); tx.value = ''; tx.placeholder = 'Sent. It shows above in a moment.'; } }, 'Comment')));
+}
+for (const t of ['talk', 'vault']) $('tab-' + t).onclick = () => pick(t);
+document.querySelector('.tabs').onkeydown = (e) => { if (!/^Arrow(Left|Right)$/.test(e.key)) return; const to = $('talk').hidden ? 'talk' : 'vault'; pick(to); $('tab-' + to).focus(); };
+const shut = (v) => { $('pane').hidden = v; $('fab').hidden = !v; document.body.classList.toggle('shut', v); (v ? $('fab') : $('x')).focus(); };
+$('x').onclick = () => shut(true); $('fab').onclick = () => shut(false); addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('pane').hidden) shut(true); });
+talk(); lines(); door();
+</script>
+</body>
+</html>

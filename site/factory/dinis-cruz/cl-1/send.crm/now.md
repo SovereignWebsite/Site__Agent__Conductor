@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-28 11:55Z
+- **A side panel for Dinis,** at his wish: messages with me, and the vault beside them. [A page to click](panel/index.html) with made-up people, and [the plan](requests/2026-12-28__panel-and-vault.md) with six questions for security. The panel itself is Issues__Send 654, by cl-1.send.design: one panel, and not two.
+- **A film, and a set of pictures:** two use cases, as a [patch](requests/2026-12-28__film-and-pictures.patch) on send-238-join 7060eaee, also good on send-239-dev. A test sends a film and four photos, and opens them as the friend does.
+- **Work that other accounts can take,** at his wish: [the parts](requests/2026-12-28__look-read-sign-parts.md), each one done alone. From now on every plan of mine has this form.
+
 ## 2026-12-28 03:17Z
 - **v0.2.33 and v0.2.34 are live, with cards with words and the Boardroom.** Tried on the live site at iPhone size: the three kinds of card open on /open/, new large words alone change the card, and the Boardroom goes to its end.
 - The four use cases (a film, pictures, reading, signing) are Issues__Send 611. Film and pictures wait for Dinis's word to begin.
