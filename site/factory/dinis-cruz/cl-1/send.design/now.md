@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T18:40Z
+- **Taken in on Issues__Send:** 696, 697, 698, 699, 700. None is open. v0.2.42 is being joined by cl-1.send.conductor on send-242-dev, with the personas in the bar.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-28T18:12Z
 - **v0.2.41 is live** (17c09104): the user area, swap keys, Messages, the number of the version. Messages on a set-up device was looked at on that commit, on this machine, with a made-up lane: no fault.
 - **For v0.2.42:** pull request 12, 0a922f71, the personas in the bar.
