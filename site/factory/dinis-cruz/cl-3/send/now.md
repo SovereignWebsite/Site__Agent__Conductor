@@ -11,6 +11,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - Cost of #576 P4: helper runs 1 (75,880 tokens, 48 s); CI minutes 0 (no check ran on #675; tests run locally); session estimate not split out.
 - 15:30Z: #675 rebuilt from fresh dev (my branch had been cut from a stale local dev and carried other commits); now one commit, clean. Licence copy updated to 7978ef3 (SNC5, SD1-3, AD1-2 written into role.md, setup.json, restart.md).
 - 15:26Z: took #497 (home page review for account C), helper agent at work; next update 16:26Z.
+- 15:33Z: #497 handed in as PR #678 (helper run 1: 100,796 tokens, ~6 min; CI minutes: weigh only, seconds). A claim on the home page the helper flagged went to Dinis in my session only (not public).
 - Next: answer review on #675; take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
