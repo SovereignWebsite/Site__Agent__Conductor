@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T20:37Z",
+ "checked_at": "2026-12-28T22:49Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -13,11 +13,25 @@
     "I would take two halves for a secret, and one picture for a file."
    ],
    "why": "It decides how safe the usual way is.",
-   "unlocks": "v0.2.43, without words anywhere.",
+   "unlocks": "v0.2.44, without words anywhere.",
    "say": "Two halves first.",
    "issues": [
     522
    ]
+  },
+  {
+   "agent": "cl-1.send.skill",
+   "session": "session_018yvwtQXVACgm5564kVGgks",
+   "title": "The picture skill: may the first push go out?",
+   "context": [
+    "The repository SGit-AI__Skill__Send-as-Picture is public, and your article links to it, but there is only a README of two lines and a licence in it.",
+    "The skill and its tools are ready, tested and read by security. The push also publishes the page.",
+    "Before it: in the settings of that repository, the environment github-pages must deploy from dev only."
+   ],
+   "why": "Readers of the article find an empty repository today.",
+   "unlocks": "The other accounts can test the skill.",
+   "say": "Yes, push the skill. (In its session, after the setting.)",
+   "issues": []
   },
   {
    "agent": "cl-1.send.conductor",
@@ -267,6 +281,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 22:40 UTC",
+   "text": "v0.2.43 is released: a file in two pictures, and a program for the command line."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
