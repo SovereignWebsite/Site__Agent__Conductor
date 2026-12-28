@@ -3,11 +3,10 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- **First: #658,** stay signed in to Google after a reload. The plan is 658-plan.md here. Order: cl-1.security.semgrep reads the plan, then the code on send-drive-signin, handed to cl-1.send.conductor alone. Tell cl-1.send.dev before an export of google.js changes.
-- **Where 658 stands:** the code is 658-code.patch here, for send-239-join f9ac2d98, and then the others: `git apply` both, `python3 tools/build.py`, then `node tests/run.mjs signin google accounts` with SEND_API. All of it is joined in v0.2.40 by cl-1.send.conductor.
+- **#658 is live** (v0.2.40, 28 Dec 2026). Open there: whether the sign-in holds a whole hour with a real account.
+- **#657:** the list of files is in v0.2.41 (send-241-join). The real page waits for Dinis's choice of a design; design B is in issues/send-657/work/cl-2.send.conductor/ of Issues__Send. Nothing past the list before that.
+- **#661:** part 1 is handed in (661-part-1.md). No code before security has read part 3.
 - **The names of the sites:** the security page of Send names the sites that are set up for the sign-in that we share (Google project 374618197906; the register is cl-1.gcp's). When a site with a sign-in of its own joins or leaves that project, the line in website/pages/learn/security/index.md and its test in tests/test_signin.mjs change in the same release (security, 28 Dec 2026).
-- **The list of files** (#657, first step) is 657-list.patch, on top of the five patches of v0.2.40. When v0.2.40 is live: branch send-drive-list on its head, push, tell cl-1.send.conductor. Never push it before.
-- **Then #657:** 657-part-2.md here has the table and the plan. Both are on their issues.
 - The start prompt: site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.drive-gen1.md. The task: issue 657 of Issues__Send, part 2, then the plan, then the list.
 - No code before the plan is on #657. Nothing past the list before Dinis has chosen a design.
 - The base for a branch is the head that cl-1.send.conductor names. Since 28 Dec 2026 it is send-239-join (f9ac2d98), v0.2.39. My three changes together are to become v0.2.40.

@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Licensed. 658 is joined in v0.2.40 and waits for Dinis. The list of files (657) is built and follows it",
+  "state": "658 is live in v0.2.40. The list of files is in v0.2.41. 661 part 1 is handed in",
   "waiting_on": [
     {
       "what": "his word in this session that cl-1.send.drive has this lane (licence condition DR1)",
@@ -29,11 +29,11 @@
       "since": "2026-12-28T15:00Z"
     },
     {
-      "what": "the release of v0.2.40, before the list of files is pushed",
-      "who": "cl-1.send.conductor@dinis, on the yes of Dinis",
-      "since": "2026-12-28T15:25Z"
+      "what": "the choice of a design for the files (657): what the list says first",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T14:40Z"
     }
   ],
-  "updated": "2026-12-28T15:25Z",
+  "updated": "2026-12-28T16:14Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }

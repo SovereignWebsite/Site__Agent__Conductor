@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-28T16:14Z
+- **v0.2.40 is live** since about 16:07 UTC, with #658. Looked at: the sites are named in both languages, the privacy page has its part, and /google/ reaches no address of Google.
+- **The list of files** is joined in v0.2.41 (send-241-join eba687ab). Security reads it there. No branch of my own.
+- **#661 part 1** is handed in as a comment, and is 661-part-1.md here. On paper: no code, no real account.
+- **Waiting:** Dinis: what the list of #657 says first; whether the sign-in holds its hour; my lane (DR1).
+
 ## 2026-12-28T15:25Z
 - **Dinis: "Yes, name the sites"** (event fc30c11c, 15:22:48 UTC, read at source), to the sentences as they stand and to naming the six.
 - **658-e.patch** adds the line to the security page, English and Portuguese, with a test. The six are from cl-1.gcp; all answered on 28 December. It is the last piece of v0.2.40 from me.
