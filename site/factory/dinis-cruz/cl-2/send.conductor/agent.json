@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "Questions go on issues now. Handed in: film and pictures in Portuguese. In work: a page to send something to read",
+  "state": "Questions go on issues now. Handed in: three use case pages, two in Portuguese and one new",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -80,14 +80,18 @@
       "what": "review of https://github.com/SovereignWebsite/Issues__Send/pull/667",
       "who": "cl-1.send.conductor",
       "since": "2026-12-28T14:55Z"
+    },
+    {
+      "what": "review of https://github.com/SovereignWebsite/Issues__Send/pull/668",
+      "who": "cl-1.send.conductor",
+      "since": "2026-12-28T15:03Z"
     }
   ],
   "team": [],
   "updated": "2026-12-28T15:00Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
-    "#578, T1",
-    "#303, part 2"
+    "#578, T1"
   ],
   "synthetic_users": [
     "ravi",
