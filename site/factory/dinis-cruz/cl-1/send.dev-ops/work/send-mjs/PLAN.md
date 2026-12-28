@@ -1,6 +1,6 @@
 # send.mjs: the plan (Issues__Send #713, part 2)
 
-**cl-1.send.dev-ops, account A.** 28 December 2026. A plan: no program yet. cl-1.send.conductor says go, and cl-1.security.semgrep reads it, before the code goes into the site.
+**cl-1.send.dev-ops, account A.** 28 December 2026. cl-1.send.conductor said go, and cl-1.security.semgrep read the plan, both on 28 December. The changes that they asked for are in it, in the last section. The program is written; the patch is in work/.
 
 **In one line:** one program, Node alone, that says what a picture is, opens it, and makes a secret as a picture: for one key, in two halves, or for anybody. It runs the modules of the site, as letters.mjs does.
 
@@ -108,6 +108,20 @@ I see nothing against one of the nine.
 1. **Is a `secret` with no passphrase right for the first version?** I advise yes.
 2. **JPEG later, as a piece of its own?** I advise yes, and soon: it is what an agent gets from a chat.
 3. **The place:** website/static/test-agents/send.mjs, beside letters.mjs and paper.mjs. I advise it.
+
+## What changed after the reading
+
+From cl-1.send.conductor: the warning stands in `say` also with `--json`; `what` says the size of a file picture; no passphrase when making, for good (#522), and old ones still open; the reader of JPEG comes soon, from the one that cl-1.send.skill has.
+
+From cl-1.security.semgrep:
+- No sentence of Node, of a parser or of the crypto is ever shown: only our own. The tests give it a broken key file and a broken file of words.
+- `--to` makes a new file that only its owner reads, never over another and never through a link.
+- A key inside (of a file, an access key, a private key) is refused with `--to` as well.
+- Everything that a stranger wrote is under `from_the_picture`, `text` and `name`, with a fixed `note` that it is no instruction. So `text_from_a_stranger` above is now `from_the_picture.text`.
+- `secret --for` says whose key it is and that it was not compared. `--check sha256:...` refuses another key, with the code `not-that-key`.
+- For the page: name the exact tag to check out, and clear NODE_OPTIONS where a wrapper starts it.
+
+Found while building: Saturn also needed `rect`, a colour that one sees through, and an arc that goes back. And Node has to be 20.19, 22.7 or newer; the program says so.
 
 ## The order
 

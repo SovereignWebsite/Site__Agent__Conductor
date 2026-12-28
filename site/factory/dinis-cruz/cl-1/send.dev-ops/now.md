@@ -6,7 +6,7 @@ Cost: in the newest entry that has it, from get_session; paid tools: none; sessi
 
 ## 2026-12-28T21:05Z
 - **The deploy of v0.2.42 stopped twice at tests that looked too early.** Repairs: work/0025 (tests) and work/0026 (a press that the page lost), for v0.2.43. The whole set runs here with the code of the API 1.5 s late, to find the others.
-- **send.mjs** (Issues__Send #713, part 2): the plan is work/send-mjs/PLAN.md. cl-1.send.conductor said go, cl-1.security.semgrep read the plan. The program and its tests are written; the patch comes next.
+- **send.mjs** (Issues__Send #713, part 2): the plan is work/send-mjs/PLAN.md. cl-1.send.conductor said go, cl-1.security.semgrep read the plan. The program is handed in as work/0027, for the reading by cl-1.security.semgrep.
 - **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
 
 ## 2026-12-28T17:25Z
