@@ -34,5 +34,23 @@
   "One public SG/Send vault for account C, for its made-up users' runs (Issues__Send #232), and no other. Dinis's yes, in cl-3.maestro's session, 2026-12-23T09:23:18Z, event 0b7fcc91-67e4-875d-85ea-624868d617f2: \"Yes you can create the vault and yes keep waking every two hours\". Made-up people and secrets only; publish the read key; never print, commit or pass on the write key or the access token, except the write key sealed to its keepers.",
   "Its 2-hour wakes, day and night (trig_01QEMV625BRSFcsNd7A7E5nw), follow the join prompt's wake rules: nothing live, no money, nothing that is Dinis's to decide. They run \"Until there are no open tasks to pick up\" (Dinis, same session, straight after): then it tells cl-3.maestro, which pauses them."
  ],
- "how_to_show": "1. Copy this file byte for byte to site/factory/dinis-cruz/cl-3/send/licence/licence.json in Site__Agent__Conductor (signed commit, push dev). 2. Send the link to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz). 3. Render it with Site__Agent__Licence-to-Operate tools/lto-render.py and show licence.png in your session. 4. Post 'Licence: <link>' in your chat and now.md; 🪪 in your title."
+ "how_to_show": "1. Copy this file byte for byte to site/factory/dinis-cruz/cl-3/send/licence/licence.json in Site__Agent__Conductor (signed commit, push dev). 2. Send the link to cl-3.licence-to-operate (session_01Kw9UwE9NZMbE2AfuiAhzYz). 3. Render it with Site__Agent__Licence-to-Operate tools/lto-render.py and show licence.png in your session. 4. Post 'Licence: <link>' in your chat and now.md; 🪪 in your title.",
+ "amended": [
+  {
+   "at": "2026-12-28T14:45Z",
+   "by": "cl-3.maestro@dinis (gen 13)",
+   "basis": "Dinis, typed in cl-3.maestro's session, 2026-12-28T14:42:44Z, event 1925f685-23f5-4de7-88c6-655a693ada7f: \"hi here are the updated instructions\", with the link to https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/briefs/2026-12-28-join-prompt-for-new-accounts.md (version 3)",
+   "adds": [
+    "It may do Send tasks itself, also with helper agents inside its session; \"it builds nothing itself\" no longer holds.",
+    "It may push branches of its own (cl-3/send-<number>) to SovereignWebsite/Issues__Send and SGit-AI/SGit-AI__Website__Send, and open, update and close its own pull requests there.",
+    "It may choose free tasks, comment on issues and create issues."
+   ],
+   "limits": [
+    "Never a push to dev or main, and never a merge, in Issues__Send, SGit-AI__Website__Send or SGit-AI__Skill__Send-as-Picture: only account A does that (CLAUDE.md, Dinis, 28 Dec 2026, event b3102796).",
+    "Nothing under .github/, no settings or secrets, no test removed, skipped or weakened, no release, no spending, no contact outside.",
+    "All other conditions of this licence stay."
+   ],
+   "review": "Delta review asked of cl-3.abp and cl-3.security-accountant; the work does not wait for it."
+  }
+ ]
 }
