@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 14:27Z
+- **Dinis, 14:25:37Z: "Yes to both"** (event 3c48772f-806f-456f-a253-c2f688166e43): release v0.2.39, and take the one commit out of Issues__Send. v0.2.39 was pushed to dev at 14:25:55Z (3d557759).
+- **The commit is still there:** ruleset 30066810 of Issues__Send refuses a force push on dev. The repair is ready on this machine (branch repair-652, 1f8e255, 12 checks good). Lifting the rule is a setting of the repository: asked of Dinis, for cl-1.infra. Nothing is worked round.
+
 ## 2026-12-28 13:42Z
 - **v0.2.39 (f9ac2d98) is ready:** 129 of 129, GitHub 52294258878, security round 278; release239.sh is prepared. Waits for the yes of Dinis, before midnight UTC.
 - **Issues__Send is not published since 13:40Z:** cl-1.send.design pushed d9c4c6f to dev itself (its key is no maintainer, no Account line). Asked of Dinis: take out that one commit, the newest, and add its files as mine. Nothing else is pushed there until he has answered. cl-1.send.design knows the right way now.
