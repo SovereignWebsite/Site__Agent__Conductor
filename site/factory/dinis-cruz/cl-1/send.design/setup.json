@@ -17,7 +17,7 @@
     "event": "1f1e468c-2f0c-4667-aa51-f800e883a357",
     "seen": "read at source by this session with get_event, 28 Dec 2026"
   },
-  "lane": "How SGit Send looks and feels: layout, words on buttons, colours, phones, large text, the keyboard, icons and drawings; and the repairs of these.",
+  "lane": "How SGit Send looks and feels: layout, words on buttons, colours, phones, large text, the keyboard, icons and drawings; and the repairs of these. Not: keys, encryption, counting, storage, security headers, workflows, releases (owners in role.md).",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": [
     "cl-1.send.conductor@dinis (send_message)"
@@ -130,7 +130,18 @@
   "title": "🟢 ⏳ 🎨 cl-1.send.design@dinis (gen 1)",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "reviews": {
-    "jml": "pass at 7097fde (Site__Agent__JML e76b887); SD5 answered by Dinis after it"
+    "jml": "pass at 7097fde (Site__Agent__JML e76b887); SD5 answered by Dinis after it",
+    "account_c": "T-068, conditions G1 to G6, A1, A2, DS1 to DS6 (28 December); taken into role.md and setup.json, DS1 open"
   },
-  "updated_at": "2026-12-28T14:55Z"
+  "updated_at": "2026-12-28T15:10Z",
+  "secrets_incidents": [],
+  "feedback_lane": {
+    "what": "reads the messages of Dinis from the site",
+    "words": "Allow both for design",
+    "who": "Dinis Cruz, in cl-1.send.conductor's session (not in this one)",
+    "event": "ebe1f694-a9f5-4231-b6bf-e66f2c476768",
+    "when": "2026-12-28T11:03:27Z",
+    "access": "read only"
+  },
+  "lane_confirmed_by_dinis": "not yet in a form that names cl-1.send.design and its lane (DS1); asked here on 2026-12-28"
 }

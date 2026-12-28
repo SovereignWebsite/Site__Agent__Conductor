@@ -23,7 +23,7 @@
     "when": "2026-12-26T16:17:37Z",
     "seen": "read at source by this session with get_event, 26 Dec 2026"
   },
-  "lane": "How SGit Send is tested, built and put live: ci.yml, deploy-pages.yml, which test belongs to which code, one command on one's own machine, and the numbers.",
+  "lane": "How SGit Send is tested, built and put live: ci.yml, deploy-pages.yml, which test belongs to which code, one command on one's own machine, and the numbers. Not the pages and the code of the site (cl-1.send.dev, cl-1.send.website), not security's reading (cl-1.security.semgrep), not releases (cl-1.send.conductor, on Dinis's word).",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": [
     "cl-1.send.conductor@dinis (send_message)"
@@ -120,15 +120,24 @@
     "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.dev-ops/gen1/round.json"
   },
   "secrets_incidents": [
-    "incident reported to the conductor, 2026-12-26 16:29Z"
+    {
+      "when": "2026-12-26T16:29Z",
+      "state": "closed",
+      "closed_by": "Dinis Cruz, 2026-12-26T17:04:31Z, event 8f88856d-e13b-8007-9212-668d84c238dd, in cl-1.send.conductor's session",
+      "record": "with cl-1.send.conductor"
+    }
   ],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T17:08Z",
+  "updated_at": "2026-12-28T15:03Z",
   "title": "🟢 ⏳ 🛠️ cl-1.send.dev-ops@dinis (gen 1)",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "reviews": {
-    "jml": "pass at 98e0f7a (Site__Agent__JML 9ba1352)"
-  }
+    "jml": "pass at 98e0f7a (Site__Agent__JML 9ba1352)",
+    "abp": "Site__Agent__Maestro account-c/licence/abp/account-a/cl-1.send.dev-ops.json, 2026-12-28T14:48Z: conditions DA1 to DA6",
+    "security_accountant": "Site__Agent__Maestro account-c/licence/security-accountant/account-a/cl-1.send.dev-ops.json, 2026-12-28T14:47Z: D1 (sealed, blocking before the first branch push), D2 to D4, A1, A2",
+    "answered": "2026-12-28T15:03Z"
+  },
+  "model_by_role": null
 }

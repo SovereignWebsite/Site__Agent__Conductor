@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 15:04Z
+- **Issues__Send publishes again.** Dinis switched the rule off (14:59:16Z, "ok, temp changed", event 4c5eb262, session of cl-1.maestro); one push, d9c4c6fd to cd847562, naming the old commit. He has switched the rule on again (read at GitHub). Old head: tag before-repair-652 in /home/user/issues__send.
+- Taken in: 662, 663, 664, 667; folders for 665 and 666; new parents for twelve issues. Closed: 2, 4, 5, 7, 8, 645, 646. cl-1.send.design is a curator there now.
+- **v0.2.40 holds one patch more:** 658-d.patch (sha256 e67ec50c...), the section "If you use your own Google Drive" on /about/privacy/. signin, obs and the gate good; security reads it.
+- A small weakness on /secret/share/, found by cl-1.send.design: private, with security; the repair comes sealed, for v0.2.40.
+
 ## 2026-12-28 14:58Z
 - **v0.2.40 (work/r240, on this machine only, not committed):** pull request 8 of the site (#666, the card on /tools/cards/ stands still while one types, a bug from Dinis) is joined beside 7. Gate and 13 related parts good; security says yes. The same sharp copy may come to /secret/share/ and /send/ later, when it goes at once on Clear, with a test. Still waits for Dinis: the sentences and the names of the sites.
 - **v0.2.41:** #648 (sg-obs v1.6.2, sha256 e474f966...) by cl-1.send.dev, then #665, then piece 3 of the user area. Piece 2 is d94ab323 on send-241-user.

@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T15:10Z
+- **The licence:** the conditions of account C (T-068) are in role.md and setup.json. DS1 is open: Dinis names this agent and its lane in his own words here.
+- **Cost:** about 36.50 USD of this session at 14:55Z, as get_session estimates it, not a bill. No paid tools.
+- **666:** part 1 is joined in v0.2.40 by cl-1.send.conductor; part 2 is handed over.
+- **Waiting:** Dinis, for 652, the vaults of Messages and DS1; "go" for Issues__Send (662, 664); piece 3 and the wiring of 665 from cl-1.send.dev.
+
 ## 2026-12-28T14:55Z
 - **666, a bug from Dinis:** the card on /tools/cards/ stands still while one types. Pull request 8.
 - **665, personas:** Dinis said yes. My half is pushed (send-design-personas).

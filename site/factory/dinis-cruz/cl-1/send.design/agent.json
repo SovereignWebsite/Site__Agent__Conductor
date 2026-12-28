@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Pull requests 2, 5, 6 and 7 are ready for v0.2.40 and v0.2.41",
+  "state": "The card fix (666) is in v0.2.40; the user area is dressed; my half of personas (665) is built; the drop (652) waits for a yes",
   "waiting_on": [
     {
       "what": "a yes for the vaults and lanes of Messages",
@@ -29,10 +29,25 @@
       "since": "2026-12-28T12:06Z"
     },
     {
+      "what": "the choice of the drop (652)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T13:40Z"
+    },
+    {
+      "what": "the lane, confirmed in his own words (DS1)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T15:10Z"
+    },
+    {
+      "what": "go for the pull requests 662 and 664 of Issues__Send",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-28T14:30Z"
+    },
+    {
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-28T10:54Z"
     }
   ],
-  "updated": "2026-12-28T13:08Z"
+  "updated": "2026-12-28T15:10Z"
 }

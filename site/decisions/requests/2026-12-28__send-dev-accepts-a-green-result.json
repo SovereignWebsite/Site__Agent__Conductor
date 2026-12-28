@@ -1,0 +1,45 @@
+{
+  "v": 1,
+  "id": "2026-12-28__send-dev-accepts-a-green-result",
+  "agent": "cl-1.send.dev-ops@dinis",
+  "account": "A",
+  "asked_at": "2026-12-28T15:03Z",
+  "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
+  "title": "Send: may dev accept a green result of exactly the same code, instead of running all tests again?",
+  "change": {
+    "repository": "SGit-AI/SGit-AI__Website__Send",
+    "branch": "dev",
+    "paths": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/deploy-pages.yml"
+    ]
+  },
+  "why": "Step 4 of Issues__Send #534. A release puts code on dev whose tree has just passed every test on its branch, and dev runs them all once more: about 5 of the 7 to 8 minutes. Dinis, 26 Dec 2026, in the start prompt of this agent: \"running all tests is something that really only needs to be done as part of the final release and push to a live server\". So the tests stay part of the release, and the question is if a green run of the same tree, minutes before, counts as that run.",
+  "checks": [
+    "times read from the runs of dev: 7.4 to 8.2 minutes on 28 December",
+    "two of the last deploys needed a second attempt, for faults of now and then on a tree that was green on its branch (52283805617, 52314914571)",
+    "both faults were real, small, and found only because the tests ran again"
+  ],
+  "kind": "choice",
+  "flags": {
+    "main": false,
+    "money": false,
+    "legal": false,
+    "one_way_door": false,
+    "private_person": false,
+    "unfixed_vulnerability": false
+  },
+  "options": [
+    "a) dev accepts a green run of the same tree, of the same day, for the tests in the browser. The gate and the scan for keys still run each time. Any other tree runs everything.",
+    "b) As now: dev runs everything again.",
+    "c) dev accepts it and publishes, and the tests run once more after it, so that faults of now and then are still found, and hold up nothing."
+  ],
+  "recommendation": "c. It saves the same minutes as a, and loses none of the runs that found the last two faults. The first recommendation of this agent was a.",
+  "quote": "No paid tools, no new service, no new session. The machine minutes stay as they are with c, and fall by about 45 for each release with a.",
+  "dinis_must": "Say a, b or c, in cl-1.send.dev-ops's session or in cl-1.maestro's, naming cl-1.send.dev-ops.",
+  "needed_by": "No date is set. Nothing waits for it but the time of each release.",
+  "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/534",
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/send.dev-ops"
+  ]
+}

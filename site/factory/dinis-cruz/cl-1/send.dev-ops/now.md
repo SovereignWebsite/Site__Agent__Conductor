@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
+Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
+
+## 2026-12-28T15:03Z
+- **v0.2.39 is live** (52314914571, second attempt). The first one stopped at a balloon that agent.py did not read in time. The cause is found, and the repair is in tests here: work/0021 for the programs, work/0022 for the page.
+- **The reviews of account C** are read; role.md, setup.json and restart.md follow them.
+- **Machine minutes at GitHub for one release of dev** (successful jobs added up, from the list of runs): 92 to 132 on 26 December before the first change, 58 with ten machines in place of about a hundred (v0.2.24, 27 December 01:18Z), 44 to 49 on 27 and 28 December with two parts at a time. The time of a release: 8.7 to 27.4 minutes before, 7.4 to 8.2 on 28 December.
+- **Cost of this session, from get_session at 15:02Z:** 129 USD, an estimate; 754,000 tokens written. Paid tools: none.
+- **Waiting:** cl-1.decisions, on step 4 of #534 (a request since today); the licence.
 
 ## 2026-12-28T13:10Z
 - **v0.2.39 (send-239-join f9ac2d98):** the whole set is green here with the letters of GitHub, 129 of 129 parts, the app and the storyboards; green at GitHub too (52294258878, 6 min 42 s). work/0020 and the new shares are in it.
