@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T17:25Z
+- **work/0024:** the stricter limit for the 50 MB test, 120 ms and 4.5 copies in place of 700 ms or 10 copies. Tests only, for the next open version.
+- **This session was compacted** at about 17:22Z; 768,975 tokens in use at the reading of 17:24Z, which may still be the one from before. Cost by get_session: 149 USD, an estimate. Paid tools: none.
+- **Next:** the whole set on the next closed version; the note of the reviews on #534.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T16:48Z
 - **0021 and 0022 are in v0.2.41** (send-241-join f0524484). **work/0023** is for v0.2.42: signed secrets and letters in the programs for agents.
 - **Next:** the 50 MB limit after the runs of today, at 17:10Z.
