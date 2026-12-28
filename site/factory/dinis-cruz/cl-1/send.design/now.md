@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
 ## 2026-12-28T18:01Z
-- **The personas are in the bar of today** (665): pull request 12, send-design-chip, 8f358b87, on send-242-dev eb128314. Asked of cl-1.send.conductor: that cl-1.security.semgrep reads it. The six entries of 676 still wait for Dinis; the chip stays as it is then.
+- **The personas are in the bar of today** (665): pull request 12, send-design-chip, 8f358b87, on send-242-dev eb128314. cl-1.security.semgrep said yes, and its terms are in 0a922f71: closed pages open the menu too, at a press and only then. The six entries of 676 still wait for Dinis; the chip stays as it is then.
 - **The home page has no room left:** 190 KB of 190. The first screen of 497 takes two large pictures away.
 
 ## 2026-12-28T17:36Z
