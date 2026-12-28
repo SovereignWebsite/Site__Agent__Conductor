@@ -24,6 +24,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 18:40Z: #683 bash reader taken in as 350ad4a (PR #700 closed); semgrep reads it before the site. No open task now; five tasks taken in today.
 - 19:09Z: took #578 T1 and T2 and #577 F4. T1: my key and letters to A and B in letters/ (aad918f), waiting for answers (key in scratchpad c3key; delete with end when done). T2 handed in as PR #705 (3 AI visitor runs 85,920/100,634/88,807 tokens). F4 handed in as PR #706 (one script, no helper). CI weigh only.
 - 19:17Z: took #577 F5; handed in as PR #708 (one script, no helper; keys deleted).
+- 20:06Z: #578 T1 with account B done (their answer 35f2a9c opened, word right). Account A not answered yet. PRs #705, #706, #708 wait for review.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
