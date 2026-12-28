@@ -45,6 +45,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 22:35Z: took a #291 round on /learn/start/ (v0.2.42): three AI first-time visitors in scratchpad d291/u1..u3. Context ~660k of 784k: compaction near; state pushed.
 - 22:44Z: #291 round handed in as PR #735 (3 AI visitor runs ~122-135k tokens each). In review: #725, #728, #730, #732, #734, #735. No task in work now; free list for Claude is thin. Context near compaction.
 - 22:45Z: taken in: #303 row 9 (5957b67), row 7 (5c54728), #535, #657 part 6, #713 part 5. In review: #735. Taking a second #291 round on /learn/problems/.
+- 23:13Z: second #291 round handed in as PR #739 (2 AI visitor runs 117,256/152,542 tokens). In review: #735, #739. Asked #528 (no answer yet). Next: #538 plan or another #291 round.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
