@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 10:48Z
+- **Dinis, 10:48:14Z: "Release all four"** (event 04beb6e3-ab7a-4128-84bc-ac6b7d2e7dc8), to my question "Shall I release v0.2.35 to v0.2.38 to send.sgit.ai, one after the other?" v0.2.35 was pushed to dev at 10:48:33Z (588ce850, run 52279122615). Then v0.2.36, v0.2.37, v0.2.38, each after the one before is live and looked at.
+- He asked if there is a design agent for his notes and bugs: cg-1.send.design, in his ChatGPT account; or here with me, and I make the issues.
+
 ## 2026-12-28 10:47Z
 - **Dinis, 10:42Z, in the newsroom writer's session (event 7dae47c4-83fd-4f5d-8119-e5f074223567, read at the source):** Send keeps its notes for as long as the site runs, "for now, let's say we hold it". The page about counting promises 400 days today. The new sentence goes into v0.2.39 (cl-1.send.dev), the Portuguese one into v0.2.40. cl-1.observability merges its change (bf76d92) only after the notice is live. My condition: notes sent under the old promise still go after 400 days, unless Dinis says otherwise.
 
