@@ -1,0 +1,116 @@
+diff --git a/tests/test_login.mjs b/tests/test_login.mjs
+index b3b3afa..37c4b82 100644
+--- a/tests/test_login.mjs
++++ b/tests/test_login.mjs
+@@ -5,6 +5,7 @@
+  *   SEND_API=<checkout> node --test tests/test_login.mjs         AXE=<axe-core> adds the accessibility check, SHOTS=<folder> keeps pictures */
+ import { describe, test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
++import { readFile } from 'node:fs/promises'
+ import * as M from './browser.mjs'
+ const { visitor, go, says, look, WAIT } = M
+ before(M.start); after(M.end)
+@@ -23,6 +24,12 @@ async function before_(page) {
+ const contactsIn = (page, name) => page.evaluate(name => new Promise(ok => { const r = indexedDB.open(name); r.onupgradeneeded = () => r.transaction.abort(); r.onerror = () => ok(null); r.onsuccess = () => { if (!r.result.objectStoreNames.contains('contacts')) { r.result.close(); return ok([]) } const q = r.result.transaction('contacts').objectStore('contacts').getAll(); q.onsuccess = () => { r.result.close(); ok(q.result.map(c => c.name)) } } }), name)
+ 
+ describe('Your Send: accounts of just this browser', () => {
++    for (const [at, lang] of [['/login/', 'en'], ['/pt/login/', 'pt']]) test(`the page of Google Drive sends people to a heading that is on the first page, by its words: ${lang}`, async () => {
++        const v = await visitor(), { page } = v; await go(page, at); await page.waitForFunction(pt => document.querySelector('#way-google')?.textContent && (!pt || !/Keep it/.test(document.querySelector('#way-google').textContent)), lang === 'pt'); const heading = await page.innerText('#way-google')
++        const code = await readFile(new URL('../website/assets/app/login-drive.js', import.meta.url), 'utf8'), { TO_DRIVE } = await page.evaluate(async () => ({ TO_DRIVE: (await import('/assets/app/identity-store.mjs')).TO_DRIVE }))
++        const said = /said: `(Kept in your Google Drive too\.[^`]*)`/.exec(code)[1].replace('${TO_DRIVE}', TO_DRIVE), there = lang === 'en' ? said : JSON.parse(await readFile(new URL('../website/lang/pt/login-drive.json', import.meta.url), 'utf8'))[said]
++        assert.equal(/"([^"]+)"/.exec(there)?.[1], heading); clean(v)
++    })
+     test('an empty browser: two ways in; three ends to choose; one press makes the identity with a made-up name; kept under its own names; nothing is sent', async () => {
+         const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/login/'); await says(page, '#login', /Keep it in this browser/)
+         assert.deepEqual(await page.locator('.login-ways h2').allInnerTexts(), ['Keep it in this browser', 'Keep it in my Google Drive']); assert.equal(await page.locator('#google').isDisabled(), true)
+diff --git a/website/assets/app/identity-store.mjs b/website/assets/app/identity-store.mjs
+index 5b1fa5a..8b77609 100644
+--- a/website/assets/app/identity-store.mjs
++++ b/website/assets/app/identity-store.mjs
+@@ -4,6 +4,8 @@
+  * stores of this browser, never by an address. */
+ import { list, current, start as startAccount, end, setDrive, RING, REMOVED } from './accounts.mjs'
+ 
++/** The heading of the way to Google Drive on the first page of an identity. /login/drive/ sends people to it by these words, so they stand here once. */
++export const TO_DRIVE = 'Keep it in my Google Drive'
+ export const OLD = 'send.sgit.ai.keys', STORES = ['mine', 'contacts']
+ export const ask = q => new Promise((ok, no) => { q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error) })
+ export const done = t => new Promise((ok, no) => { t.oncomplete = ok; t.onerror = t.onabort = () => no(t.error) })
+diff --git a/website/assets/app/login-drive.js b/website/assets/app/login-drive.js
+index 389be95..1f8c880 100644
+--- a/website/assets/app/login-drive.js
++++ b/website/assets/app/login-drive.js
+@@ -5,7 +5,7 @@
+ import { h, button, status, sure } from './ui.js'
+ import { GOOGLE } from './google-config.js'
+ import { current, end, setDrive, RING, REMOVED } from './accounts.mjs'
+-import { db, done, keysIn, contactsIn, alreadyHere, keepNew, whatCame, tellParts } from './identity-store.mjs'
++import { TO_DRIVE, db, done, keysIn, contactsIn, alreadyHere, keepNew, whatCame, tellParts } from './identity-store.mjs'
+ 
+ const box = document.getElementById('drive-page')
+ const HERE_LANG = /^\/[a-z]{2}(?=\/)/.exec(location.pathname)?.[0] ?? ''          // '/pt' on /pt/login/drive/: the way back stays in the language of this page (#637)
+@@ -33,7 +33,7 @@ async function drivePart(account) {
+     const toDrive = async () => { try {
+         tell('Putting it in your Google Drive…', 'ok'); const t = await driveTools(), mine = await mineNow(t, account)
+         const name = `send-identity-${(account.name || 'identity').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'identity'}-${mine.made.slice(0, 10)}.txt`
+-        setDrive(account.id, await t.D.keepInDrive({ send: t.send, google: t.google, mine, name })); await draw({ said: 'Kept in your Google Drive too. On another device, choose With your Google account on the first page of your identity.' })
++        setDrive(account.id, await t.D.keepInDrive({ send: t.send, google: t.google, mine, name })); await draw({ said: `Kept in your Google Drive too. On another device, choose "${TO_DRIVE}" on the first page of your identity.` })
+     } catch (e) { tell(e.message) } }
+     const inStep = async () => { try {
+         tell('Bringing it in step with your Google Drive…', 'ok'); const t = await driveTools(), r = await t.D.sync({ send: t.send, google: t.google, mine: await mineNow(t, account), fileId: account.drive.fileId })
+@@ -58,7 +58,7 @@ async function drivePart(account) {
+     return h('section', { id: 'drive', 'aria-labelledby': 'h-drive' }, h('h3', { id: 'h-drive' }, 'Google Drive'),
+         account.drive ? h('p', { id: 'drive-kept' }, 'Kept in your Google Drive too.') : h('p', {}, 'Keep this identity in your own Google Drive too, to use it on your other devices.'),
+         h('p', { class: 'muted', id: 'drive-risk' }, DRIVE_RISK),
+-        h('p', { class: 'row-actions' }, ...(account.drive ? [button('Bring it in step now', inStep, 'secondary', { id: 'drive-sync' }), button('Keep it only in this browser', offDrive, 'secondary', { id: 'off-drive' })] : [button('Keep it in my Google Drive', toDrive, 'secondary', { id: 'to-drive' })])), says)
++        h('p', { class: 'row-actions' }, ...(account.drive ? [button('Bring it in step now', inStep, 'secondary', { id: 'drive-sync' }), button('Keep it only in this browser', offDrive, 'secondary', { id: 'off-drive' })] : [button(TO_DRIVE, toDrive, 'secondary', { id: 'to-drive' })])), says)
+ }
+ /** The first page: an identity of this person from their Google Drive, as a new identity of this browser that stays in step with it. */
+ async function fromDrive() {
+diff --git a/website/assets/app/login.js b/website/assets/app/login.js
+index 0001196..2738259 100644
+--- a/website/assets/app/login.js
++++ b/website/assets/app/login.js
+@@ -6,7 +6,7 @@
+  * accounts stays where it is until the person brings it in. Send keeps no list of accounts. */
+ import { h, button, status, saveAs, sure } from './ui.js'
+ import { icon } from './icons.mjs'
+-import { OLD, STORES, ask, done, db, keysIn, contactsIn, alreadyHere, keepNew, whatCame, tellParts } from './identity-store.mjs'
++import { TO_DRIVE, OLD, STORES, ask, done, db, keysIn, contactsIn, alreadyHere, keepNew, whatCame, tellParts } from './identity-store.mjs'
+ import { browserPlace } from './places.mjs'
+ import { GOOGLE } from './google-config.js'
+ import { current, start as startAccount, end, endedBefore, sweptBefore, bringIn, RING, list, use, leave, rename } from './accounts.mjs'
+@@ -39,7 +39,7 @@ function ways(said = '') {
+                 button('Start', start, 'big', { id: 'start' }),
+                 h('details', { id: 'how-long' }, h('summary', {}, 'How long it stays'), choice, h('p', { class: 'muted', id: 'ends-says' }, 'After a day or with the tab, only what was made in the identity goes. What this browser kept before stays as it is. The key of a closed tab goes after 14 days: to delete it at once, sign out.')),
+                 h('p', { class: 'muted', id: 'leaves-says' }, LEAVES)),
+-            h('section', { 'aria-labelledby': 'way-google' }, h('h2', { id: 'way-google' }, h('span', { class: 'login-icon' }, icon('drive')), 'Keep it in my Google Drive'),
++            h('section', { 'aria-labelledby': 'way-google' }, h('h2', { id: 'way-google' }, h('span', { class: 'login-icon' }, icon('drive')), TO_DRIVE),
+                 h('p', {}, 'On every device where you sign in. Google can read it, and so can whoever gets into your Google account.'),
+                 button('Not ready yet', () => {}, 'secondary', { id: 'google', disabled: true }),
+                 h('p', { class: 'muted', id: 'google-says' }, 'It comes next.'), h('ul', { id: 'drive-files' }))),
+diff --git a/website/lang/pt/login-drive.json b/website/lang/pt/login-drive.json
+index add6c7c..dc5eace 100644
+--- a/website/lang/pt/login-drive.json
++++ b/website/lang/pt/login-drive.json
+@@ -15,7 +15,7 @@
+  "Keep it only in this browser": "Guardá-la só neste navegador",
+  "Keep your identity in your own Google Drive too, bring it in step, or bring it in on another device. A page of its own, which may reach Google Drive; the page of your identity reaches nothing.": "Guarda a tua identidade também no teu próprio Google Drive, põe-na a par, ou trá-la para outro aparelho. Uma página só para isto, que pode chegar ao Google Drive; a página da tua identidade não chega a lado nenhum.",
+  "Keeping an identity in Google Drive is not switched on yet.": "Guardar uma identidade no Google Drive ainda não está ligado.",
+- "Kept in your Google Drive too. On another device, choose With your Google account on the first page of your identity.": "Guardada também no teu Google Drive. Noutro aparelho, escolhe Com a tua conta Google na primeira página da tua identidade.",
++ "Kept in your Google Drive too. On another device, choose \"Keep it in my Google Drive\" on the first page of your identity.": "Guardada também no teu Google Drive. Noutro aparelho, escolhe \"Guardá-la no meu Google Drive\" na primeira página da tua identidade.",
+  "Kept in your Google Drive, Google can read it, and so can whoever gets into your Google account. The Drive app on a computer can copy it to its disk as a plain file, and a file in Drive can be shared by mistake.": "Guardada no teu Google Drive, a Google consegue lê-la, e também quem entrar na tua conta Google. A aplicação do Drive num computador pode copiá-la para o disco como um ficheiro simples, e um ficheiro no Drive pode ser partilhado por engano.",
+  "Look in my Google Drive": "Ver no meu Google Drive",
+  "Looking in your Google Drive…": "A ver no teu Google Drive…",
+diff --git a/website/lang/pt/login-ways.json b/website/lang/pt/login-ways.json
+index dac5a76..d5d6e9a 100644
+--- a/website/lang/pt/login-ways.json
++++ b/website/lang/pt/login-ways.json
+@@ -39,7 +39,6 @@
+  "We keep no list of identities. Nobody at Send can see that you have one, or bring it back.": "Não temos nenhuma lista de identidades. Ninguém no Send consegue ver que tens uma, nem trazê-la de volta.",
+  "When I close this tab": "Quando eu fechar este separador",
+  "When I remove it": "Quando eu a apagar",
+- "With your Google account": "Com a tua conta Google",
+  "Without a name": "Sem nome",
+  "Your identity cannot be read just now, so this page stops. Load it again.": "Não é possível ler a tua identidade neste momento, por isso esta página para. Carrega-a outra vez.",
+  "Your key from before is not brought in yet.": "A tua chave de antes ainda não vem.",

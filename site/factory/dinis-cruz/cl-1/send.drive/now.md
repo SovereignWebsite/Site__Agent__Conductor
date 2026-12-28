@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T14:48Z
+- **v0.2.39 is live.** v0.2.40, with 658, is joined on the machine of cl-1.send.conductor and waits for Dinis: the sentences, the names of the sites, then his yes to the release. Security has said yes to the code and the words.
+- **For later, not v0.2.40:** 241-heading.patch, on send-241-user c55aa1c4: /login/drive/ and /login/ take the heading of the Google Drive way from one place.
+
 ## 2026-12-28T13:42Z
 - **Joined by cl-1.send.conductor,** on its machine: the three patches and 658-c, on f9ac2d98. Security has said yes to the code, and now has 658-c to read too.
 - **New in role.md:** Issues__Send takes work only as a pull request.
