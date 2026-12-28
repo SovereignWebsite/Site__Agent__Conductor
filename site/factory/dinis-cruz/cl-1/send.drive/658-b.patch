@@ -1,8 +1,8 @@
 diff --git a/tests/test_signin.mjs b/tests/test_signin.mjs
-index 9d45bd4..57b3a3f 100644
+index 9d45bd4..7017eb6 100644
 --- a/tests/test_signin.mjs
 +++ b/tests/test_signin.mjs
-@@ -93,6 +93,12 @@ describe('signin: the sign-in with Google, kept in this browser (#658)', { concu
+@@ -93,6 +93,13 @@ describe('signin: the sign-in with Google, kept in this browser (#658)', { concu
          await accounts(a, how, id); if (how === 'leave') await off(c); for (let i = 0; i < 40 && (await kept(b)).dbs.length > 1; i++) await b.waitForTimeout(100)
          const k = await kept(b); assert.equal(k.records.length, 1); assert.equal(k.dbs.length, 1); assert.ok(!JSON.stringify(k).includes(id)); await b.reload(); await on(b)
      })
@@ -10,13 +10,14 @@ index 9d45bd4..57b3a3f 100644
 +        const g = await google(), v = await visitor(g), { page } = v; await page.goto(origin + '/login/'); let id = null
 +        if (how === 'use') { id = await identity(page, 'never', 'Made Up'); await accounts(page, 'leave', id) }
 +        await toSend(page); await signIn(page); assert.deepEqual((await kept(page)).dbs, ['send.sgit.ai.google']); await page.goto(origin + '/login/')
++        if (how === 'use') await page.evaluate(n => localStorage.removeItem(n), SIGNED)          // a database that lost its record goes too
 +        if (how === 'use') await accounts(page, 'use', id); else await identity(page, 'never', 'Made Up'); await nothing(page); await toSend(page); await off(page)
 +    })
      test('Remove everything takes it, and what can leave this browser never has it', async () => {
          const g = await google(), v = await visitor(g), { page } = v; await page.goto(origin + '/login/'); await identity(page, 'never', 'Made Up'); await toSend(page); await signIn(page); const [[, text]] = (await kept(page)).records
          const out = await page.evaluate(async () => { const [{ loadApi, settings, accountNow }, F, { keysIn }] = await Promise.all(['api.js', 'identity-file.mjs', 'identity-store.mjs'].map(f => import('/assets/app/' + f))), send = await loadApi(), ring = settings(send).ring; return ring.exportJson() + await F.asText(await F.write({ send, account: accountNow(), keys: await keysIn(accountNow().keys).catch(() => []), contacts: [], ring: JSON.parse(ring.exportJson()) })) })
 diff --git a/website/assets/app/accounts.mjs b/website/assets/app/accounts.mjs
-index 02fc68b..220f642 100644
+index 02fc68b..cde4d3b 100644
 --- a/website/assets/app/accounts.mjs
 +++ b/website/assets/app/accounts.mjs
 @@ -41,6 +41,8 @@ export const CHOSEN = 'send.sgit.ai.acct.chosen', OUT = 'send.sgit.ai.acct.out'
@@ -24,7 +25,7 @@ index 02fc68b..220f642 100644
  export const SIGNED = 'send.sgit.ai.google.signed', signedDb = id => 'send.sgit.ai.google' + (id ? '.' + id : '')
  const unsign = (id, idb) => { try { idb?.deleteDatabase(signedDb(id)) } catch { /* nothing kept there */ } }
 +/** Who takes an identity leaves nothing of a sign-in from before it: no button inside the identity would reach that one (security, round 279). */
-+const before = (local, idb) => { if (local.getItem(SIGNED) !== null) { local.removeItem(SIGNED); unsign('', idb) } }
++const before = (local, idb) => { local.removeItem(SIGNED); unsign('', idb) }
  export const prefix = id => `send.sgit.ai.acct.${id}/`
  const read = (s, k, or) => { try { return JSON.parse(s.getItem(k)) ?? or } catch { return or } }
  const newId = () => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
