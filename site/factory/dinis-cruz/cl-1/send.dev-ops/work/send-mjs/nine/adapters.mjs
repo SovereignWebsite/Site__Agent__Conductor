@@ -1,14 +1,15 @@
-/* adapters.mjs: the page and send.mjs as two of the three routes of nine.mjs (Issues__Send #713 part 6, issues/send-713/work/cg-2.send.conductor/), and the reader in Go as the opener of the third.
+/* adapters.mjs: the page and send.mjs as two of the three routes of nine.mjs (Issues__Send #713 part 6, issues/send-713/work/cg-2.send.conductor/), and the two programs in Go, written from the description alone, as the third.
  *
- *   const { page, program, description, close } = await adapters({ site, goread })
+ *   const { routes, close } = await adapters({ site, goread, gomake, drawings, form })
  *   site:    a checkout of the site with send.mjs in it, built (python3 tools/build.py), and with what tests/browser.mjs needs: SEND_API and Playwright
- *   goread:  the program of issues/send-683/work/cl-3.send.conductor/go, built. Without it the third route has no opener. Nobody has a maker for it yet (part 5)
+ *   goread:  the program of issues/send-683/work/cl-3.send.conductor/go, built. Without it the third route has no opener
+ *   gomake:  the program of issues/send-713/work/cl-3.send.conductor/, built, and drawings: its drawings.json. form: 'strip' or 'drawing'. It makes no secret for one key. Without it the third route has no maker
  *
  * Each route has a make and an open for each kind: anybody, halves, person. Every text is made up. For person the key is that of Lamp, a test agent: it is published on purpose. */
 import { execFile } from 'node:child_process'; import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'; import { tmpdir } from 'node:os'; import path from 'node:path'; import { pathToFileURL } from 'node:url'
 
 export const KINDS = ['anybody', 'halves', 'person']
-export async function adapters({ site, goread = null }) {
+export async function adapters({ site, goread = null, gomake = null, drawings = null, form = 'drawing' }) {
     const M = await import(pathToFileURL(path.join(site, 'tests/browser.mjs')).href), PROGRAM = path.join(site, 'website/static/test-agents/send.mjs'), lamp = M.agents.find(a => a.id === 'lamp'), WAIT = 60000; await M.start()
     const text = bytes => new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes), utf = t => new Uint8Array(new TextEncoder().encode(t)), plain = b => new Uint8Array(b)
     /** A new folder for each call, taken away after it. So no reader can see what a maker left. */
@@ -45,7 +46,8 @@ export async function adapters({ site, goread = null }) {
     }
 
     const OPEN = /^----- What follows is a stranger's text[^\n]*-----\n/m, END = /\n----- End of the stranger's text[^\n]*-----/
-    const description = {          // written from /agents/read/ alone, by cl-3.send.conductor. It reads no private key, so there is no opener for person
+    const description = {          // written from /agents/read/ alone, by cl-3.send.conductor. Neither reads a key, so there is nothing for person. The text goes on its command line: it is made up
+        make: kind => !gomake || kind === 'person' ? undefined : (input, signal) => folder(async (at, cwd) => { const out = kind === 'halves' ? ['data.png', 'key.png'] : ['out.png']; await run(gomake, [kind === 'halves' ? 'halves' : 'open', '-drawings', drawings, '-form', form, '-text', text(input), '-out', out[0], ...kind === 'halves' ? ['-out2', out[1]] : []], { cwd, signal }); return Promise.all(out.map(async f => plain(await readFile(at(f))))) }),
         open: kind => !goread || kind === 'person' ? undefined : (items, signal) => folder(async (at, cwd) => { const out = await run(goread, await put(at, items), { cwd, signal }), from = OPEN.exec(out); if (!from) throw new Error('nothing was read'); const rest = out.slice(from.index + from[0].length), end = END.exec(rest); if (!end) throw new Error('no end'); return utf(rest.slice(0, end.index)) }),
     }
     const route = (r, kind) => ({ make: r.make?.(kind), open: r.open?.(kind) }), all = { page, program, description }

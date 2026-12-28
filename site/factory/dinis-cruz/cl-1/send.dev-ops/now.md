@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T22:58Z
+- **agent.py and agent.mjs** no longer call a whole picture damaged: work/0035, for v0.2.44.
+- **The nine cells of #713:** nine of nine for anybody and in two halves, with real pictures.
+- **send.mjs:** work/0030 to 0034 all have a yes of cl-1.security.semgrep.
+- **Next:** the build put in place in one step (#535, proposal 2 of cl-3.send.conductor), then one list of pages (proposal 1).
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T22:20Z
 - **send.mjs signs with a persona and checks a signature:** work/0034, for the reading by cl-1.security.semgrep. It said yes to 0031, 0032 and 0033.
 - **The whole set with late code on v0.2.43** still runs; nothing red so far.
