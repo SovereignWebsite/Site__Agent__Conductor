@@ -147,7 +147,7 @@ send.mjs, one program for agents (Issues__Send #713, part 2). The plan, and what
 
 Words only. The page of letters.mjs said "Node 20 or newer". Tried: 20.6.0 and 22.6.0 do not start it, because they cannot load the modules of the Send API; 20.19.0, 20.20.2 and 22.7.0 do.
 
-`0029-The-page-of-send.mjs-read-and-make-our-pictures-with.patch`, after 0027. sha256 0d8b179e52c5952137f138ec7fe9c2df5627aaa2f1a1b165498d8ff1d5651d0a (a second form: with the ids of the three folders)
+`0029-The-page-of-send.mjs-read-and-make-our-pictures-with.patch`, after 0027. sha256 7c108f6b2039c372b0e8bf2717e468ae960296d2ac59876ebb4b3f4925ab6a04 (a second form: with the ids of the three folders)
 
 The page /agents/send/: what, open and secret, one example each, the versions of Node that were tried, and the exact release to get. The build puts the number of the release in, from tools/version.json, by a new mark in tools/sitekit.py. A release tag can be moved, so the page also has the ids that git gives the three folders, worked out by the build, and the line that shows them; the id of the commit cannot stand in the commit itself. A test gives each command on the page to the program, and compares the ids with those of git. A link stands on /test-agents/. English only, as the other pages for agents. cl-1.send.design reads it.
 
