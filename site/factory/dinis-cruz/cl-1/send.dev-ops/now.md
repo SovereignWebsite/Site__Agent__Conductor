@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T22:00Z
+- **send.mjs:** work/0031 (no persona inside a git repository, as cl-1.security.semgrep asked) and work/0032 (quicker, a test in three parts, a page for a phone), for v0.2.44. 0027 to 0029 are joined for v0.2.43.
+- **Next:** the whole set on the head of v0.2.43 when it is named; the reader of JPEG; then signing with a persona.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T21:48Z
 - **send.mjs makes a persona and opens with one** (work/0030, #713 part 4), for the reading by cl-1.security.semgrep. It said yes to 0027 and 0029.
 - **Next:** the whole set on v0.2.43 when it is closed; then a reader of JPEG, from the one of cl-1.send.skill.
