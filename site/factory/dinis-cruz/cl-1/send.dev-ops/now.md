@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T10:10Z
+- **v0.2.38 (send-238-join 7f48f69a):** the whole set is green here with the letters of GitHub, 128 of 128 parts, the app and the storyboards; green at GitHub too (52266470874, 6 min 30 s).
+- **Fairer shares, tried at GitHub:** a small gain, about 16 seconds on average. Worth joining with the next version.
+- **Next:** the 50 MB limit after the runs of today, at 17:10Z.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-28T09:30Z
 - **v0.2.37 (send-237-join cbd31ae0), with the bar repaired:** the whole set is green here with the letters of GitHub, 128 of 128 parts, the app and the storyboards; green at GitHub too (52259822184, 6 min 32 s).
 - **Next:** fairer shares at GitHub (work/two-at-once/0005); the 50 MB limit after the runs of today, at 17:10Z.
