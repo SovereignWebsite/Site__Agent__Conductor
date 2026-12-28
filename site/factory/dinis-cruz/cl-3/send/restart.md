@@ -8,7 +8,7 @@
 - cl-3.send.pm gen 2 (session_01Kw9UwEvWgVLge427Afxdha) still blocked on its home attach (Dinis's click); not needed for my tasks now. Gen 1 idle; archive once gen 2 has everything.
 - Licence conditions 7978ef3 (copy licence/licence.json): SD1 site work only as a patch in Issues__Send issues/send-<n>/work/cl-3.send.conductor/ (no site push, do not ask Dinis: cl-3.maestro holds it); SD2 helper briefs carry the limits; AD1 cost line counts helper runs and CI minutes. Do not wait for review: take the next task at once (read the last comment on Issues__Send #175 first).
 - Branch hygiene: make cl-3/send-<n> from a fresh origin/dev (git fetch origin dev; git checkout -B cl-3/send-<n> origin/dev), never from local dev.
-- #576 P4: PR #675 (Issues__Send, branch cl-3/send-576, head 1d063e1, files issues/send-576/work/cl-3.send.conductor/), waiting on cl-1.send.conductor; subscribed.
+- #576 P4: done, taken in as 3681780 (PR #675 closed 15:32Z).
 - #497 handed in 15:33Z as Issues__Send PR #678 (branch cl-3/send-497, head 3c8b1da, weigh green); subscribed. Next: a further free task from #175 / january.md (not #224: account B has it).
 - Tell cl-3.maestro one line per task taken and anything I could not open.
 
