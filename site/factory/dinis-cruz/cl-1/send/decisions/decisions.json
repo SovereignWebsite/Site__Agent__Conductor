@@ -1,24 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T22:49Z",
+ "checked_at": "2026-12-28T23:57Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A secret with no words to say: which choice stands first?",
-   "context": [
-    "The six words go from every page (522). A secret begins with them today, so something has to take that place.",
-    "Two halves: two pictures, sent by two different ways. Safer, and one step more. Or one picture that whoever has it can open: faster, and anybody who sees the chat can read it.",
-    "I would take two halves for a secret, and one picture for a file."
-   ],
-   "why": "It decides how safe the usual way is.",
-   "unlocks": "v0.2.44, without words anywhere.",
-   "say": "Two halves first.",
-   "issues": [
-    522
-   ]
-  },
   {
    "agent": "cl-1.send.skill",
    "session": "session_018yvwtQXVACgm5564kVGgks",
@@ -281,6 +265,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 23:57 UTC",
+   "text": "A secret starts as one picture that holds the message and its key; for a contact it is encrypted with their public key. The six words leave the pages (522)."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

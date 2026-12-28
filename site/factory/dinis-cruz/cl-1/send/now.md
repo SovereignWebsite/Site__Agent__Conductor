@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 23:59Z
+- **Decided (23:57:33Z, 91677a04-8037-8902-a0e1-f3ac1391a759):** "For now make the picture with both the default, which should not be an issue when sending messages using a public key of a contact". One picture with the message and its key comes first for a secret; the words leave in v0.2.45 (#522, step e).
+- **v0.2.44:** send-244-join. First full run 52409816733: one part red (two descriptions said that our server always needs an access key), repaired. On top, not pushed yet: 7e8a53bf, 0039 to 0041. It waits for step c of #522 by cl-1.send.dev: /open/ takes the two pictures of a file. Never release step b without it.
+
 ## 2026-12-28 22:52Z
 - **v0.2.43 is live** (deploy 52401248739, first try, about nine minutes). Looked at as a visitor, not on a real phone and not in Safari: 17 pages at two sizes, "Make my card", the choice of two pictures, and halves made by send.mjs opened on the live /open/. The branch for the other accounts is now send-243-join (comment on #175).
 - For v0.2.44, small: under "More choices" the boxes of "Who can open it?" touch the edge.
