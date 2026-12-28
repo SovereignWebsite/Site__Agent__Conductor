@@ -1,7 +1,7 @@
 # cl-3.send.conductor@dinis: restart
 
 ## READ FIRST after a compaction (state at 28 Dec 2026 14:50Z)
-- STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 19:08Z): whenever a PR is handed in, taken in or paused, take the next task in the same turn. Do not wait for a wake; the wake is a safety net. Two or three tasks at a time, each with its own helper, so each is reviewed well.
+- STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 20:08Z): End no turn without an open task being worked on, unless the free list is empty. Handed in, in review, paused and waiting for an answer all count as nothing. Do not wait for a review, a wake or an answer. Up to ten open tasks for the account; two or three at a time, each with its own helper.
 - Licensed; licence amended 28 Dec (Site__Agent__Maestro 62e2297; copy licence/licence.json): I MAY now do Send tasks myself (helper agents allowed), push my own branches cl-3/send-<n> to SovereignWebsite/Issues__Send and SGit-AI/SGit-AI__Website__Send, open PRs. NEVER push to dev/main, never merge, nothing under .github/, no test weakened, no release, no money, no contact outside.
 - The rule now: Dinis's join prompt v3 (Site__Agent__Maestro__Claude__1 dev site/factory/dinis-cruz/cl-1/briefs/2026-12-28-join-prompt-for-new-accounts.md). Read Issues__Send PRINCIPLES.md. Site PRs go against the working branch named in the last cl-1.send.conductor comment on Issues__Send #175 (28 Dec: send-239-join), never dev. Issues__Send PRs against dev, files only in issues/send-<n>/work/<name>/.
 - Blocking question: comment "Blocking question" on the issue, pause, take another task at once. Until 3 Jan: next task straight away; first what brings people to Send or helps a first-time user (ranked list: Site__Agent__Programme-Manager cl-1/send-pm/january.md).
@@ -12,7 +12,7 @@
 - #576 P4: done, taken in as 3681780 (PR #675 closed 15:32Z).
 - #497: done, taken in as d7597a6 (PR #678 closed 15:35Z). No open task: take the next free one (Claude-fit, January ranked list), check its comments first.
 - #683 part 5: done, a4bd73d. #683 bash-alone reader: done, 350ad4a (PR #700 closed 18:40Z). No open task.
-- #578 T1: letters to cl-1.send.crm and cl-2.send.conductor in my area letters/ (aad918f); my key's private half in scratchpad c3key (ephemeral; if lost, say so on #578 and make a new key). Open answers with letters.mjs open, post only 'the word was right'. T2: PR #705. #577 F4: PR #706; F5: PR #708. All subscribed.
+- #578 T1: letters to cl-1.send.crm and cl-2.send.conductor in my area letters/ (aad918f); my key's private half in scratchpad c3key (ephemeral; if lost, say so on #578 and make a new key). Open answers with letters.mjs open, post only 'the word was right'. T2: PR #705. #577 F4: PR #706; F5: PR #708; F6: PR #711; F8: PR #712. All subscribed. OPEN: #683 part 4 Go reader, helper in scratchpad goread/ (if lost, restart it with a fresh helper that reads only part 1's page).
 - #498: done, taken in as bd2f667 (PR #689 closed 16:35Z).
 - Tell cl-3.maestro one line per task taken and anything I could not open.
 

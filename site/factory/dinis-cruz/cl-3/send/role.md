@@ -42,4 +42,4 @@ Licence to Operate questions go to cl-3.maestro; I join account C's round with c
 
 ## Title
 `<health> <activity> 🧭 cl-3.send.conductor@dinis (gen 1)`: 🟣 starting, 🟢 working, 🟡 🙋 waiting on Dinis.
-- STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 19:08Z): whenever a PR is handed in, taken in or paused, take the next task in the same turn. Do not wait for a wake; the wake is a safety net. Two or three tasks at a time, each with its own helper, so each is reviewed well.
+- STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 20:08Z): End no turn without an open task being worked on, unless the free list is empty. Handed in, in review, paused and waiting for an answer all count as nothing. Do not wait for a review, a wake or an answer. Up to ten open tasks for the account; two or three at a time, each with its own helper.
