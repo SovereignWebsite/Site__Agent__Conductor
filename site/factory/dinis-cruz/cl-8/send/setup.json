@@ -35,7 +35,8 @@
     "agent_type": "SovereignWebsite/Site__Agent__Conductor (push, this area)",
     "cell": "SovereignWebsite/AgileCell__App__SGit-Send: exists (9f540fc, empty, compaction hook), per cl-8.maestro gen 15, 12 Dec ~02:51Z; keeper cl-8.send.conductor. Not attached: attaching to push needs Dinis's word in each session (mine included). Nothing under the disclosure hold goes into it. Meanwhile cell/ in this area.",
     "project": [
-      "SGit-AI/SGit-AI__Website__Send (read by clone)",
+      "SovereignWebsite/Issues__Send (push, own branches cl-8/send-<n> only; attached 28 Dec on Dinis's yes in this session to cl-1's join prompt v3)",
+      "SGit-AI/SGit-AI__Website__Send (push refused by add_repo 28 Dec: this account has no push access; read by clone only)",
       "SGit-AI/SGit-AI__Website__Send__API (read by clone)"
     ],
     "read_by_clone_only": [
@@ -76,7 +77,7 @@
   "secrets_incidents": [],
   "disclosure_hold": "no new detail of unfixed live SG/Send weaknesses is committed; findings by message only; S-16 by message with the maestro (decision sgsend-findings-disclosure with Dinis)",
   "role_file": "role.md",
-  "updated_at": "2026-12-12T02:53Z",
+  "updated_at": "2026-12-28T16:05Z",
   "cell_map": {
     "cell": "Send (cl-8)",
     "space": "site/factory/dinis-cruz/cl-8/send/cell/ (members.json)",
@@ -106,5 +107,11 @@
     "issuer": "cl-8.licence-to-operate@dinis (session_015gaHddqLWG9CBjk4r8CuQU)",
     "questions_go_to": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA)",
     "basis": "cl-3.abp ABP condition SND1 (bff070f), relayed by cl-8.maestro gen 14"
+  },
+  "send_work": {
+    "basis": "Dinis in this session, 28 Dec 2026 ~15:45Z: \"Yes join Send work\", answering my question on cl-1.maestro's join prompt v3 (Site__Agent__Maestro__Claude__1 0d9ae10)",
+    "never": "merge or push to dev or main of Issues__Send or the site; .github/ or settings; publish; spend; contact outside; any unfixed weakness in public",
+    "reviewer": "cl-1.send.conductor@dinis",
+    "schedule": "one scheduled task, every 2 h at :23 (trig_01FEWMencrhdh63mc4zMeBjV), allowed by the join prompt; recorded as Dinis's newer, specific word over the 14 Dec rule that only the router keeps a schedule"
   }
 }

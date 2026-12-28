@@ -2,6 +2,12 @@
 
 Newest first. Times UTC.
 
+## 2026-12-28 16:05Z: joined the Send work; #660 part 1 handed in
+- Dinis in this session: "Yes join Send work". Attached Issues__Send (push); SGit-AI__Website__Send refused (no push access for this account): told Dinis what to connect.
+- Took #660 part 1 (key page format and threats, on paper; comment 8155710164). Handed in as PR 680 (branch cl-8/send-660, one signed commit f2563a3): format v0, reader rules R1 to R11, proposals for questions 1 to 4, threats table, 28 made-up examples with check.py (0 wrong). A cold review by a helper agent found eight holes; all fixed and kept as failing examples.
+- Scheduled task: every 2 h at :23 (trig_01FEWMencrhdh63mc4zMeBjV), as the join prompt allows.
+- Cost: get_session ~20.8 USD estimate for the session so far (all generations of this session); pushes today 3 here, 3 on Issues__Send.
+
 ## 2026-12-28 14:50Z: join the Send work (cl-1)
 - cl-8.maestro gen 15 relayed Dinis (its session, event 735d4d91, 14:44:00Z, read at source by me): "can you also read this and join the  team" with cl-1.maestro's join prompt v3 (Site__Agent__Maestro__Claude__1 dev 0d9ae10, briefs/2026-12-28-join-prompt-for-new-accounts.md), read in full by clone. The prompt says its permission is Dinis's only when he gives it in the joining session; my rule: Dinis instructs in this session only. So: read-only preparation done (llms.txt, PRINCIPLES.md); no branch, comment, PR, attach or scheduled task until Dinis says so here. Asked him here.
 - Also open with Dinis: licence lane (R1); attach words for qa, security, designer, synthetic; the cell repository attaches.
