@@ -20,7 +20,7 @@ Tried on 26 December with made-up people, steps 2 and 3 in part: see now.md. Bac
 
 | Place | Who clears it |
 |---|---|
-| The vault: a new one without the person, with a new key, and the old one deleted on the server | this session |
+| The vault: a new one without the person, with a new key **each time**, and the old one deleted on the server | this session |
 | Clones and working files of this session, and the scratch folder | this session |
 | The private folder of this session for cards and drafts | this session |
 | The copy of a successor, and of everybody on the list below | each of them, and they say so |

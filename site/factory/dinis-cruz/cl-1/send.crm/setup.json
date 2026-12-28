@@ -111,9 +111,9 @@
  "role_file": "role.md next to this file",
  "wake": "none",
  "licence": {
-  "file": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.send.crm.json",
-  "commit": "",
-  "state": "conditions: P1 to P7, CM1 to CM3, PD1 to PD5 (28 December 2026). No real person before P1 to P5"
+  "file": "licence/licence.json",
+  "commit": "2419c92 (Site__Agent__Maestro__Claude__1)",
+  "state": "licensed with conditions: made-up people and Dinis's own accounts only, until P1 to P5 are met"
  },
  "secrets_incidents": [],
  "key_exposures": [],

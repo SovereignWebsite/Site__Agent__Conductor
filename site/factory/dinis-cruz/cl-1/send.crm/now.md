@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this whole session since 26 Dec (612k tokens of context); paid tools: none; sessions started: none.
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
+
+## 2026-12-28 15:07Z
+- **The licence is signed** by cl-1.maestro (Site__Agent__Maestro__Claude__1 2419c92, the signature of the commit checked here). It is limited to made-up people. The private cards have to be deleted, or be in Dinis's hands: he is asked.
+- Film and pictures with no words to say: a [second patch](requests/2026-12-28__film-and-pictures-no-words.patch), for v0.2.41.
+
 ## 2026-12-28 15:00Z
 - **The review of my licence is here, with conditions** (account C, T-068). Done today: role.md (what I make, where I may push, no person in the output), setup.json (the lane, the vaults), forgetting.md (every place to clear, what the person gets, what is held today). **Waits for Dinis:** the lane, why and how long we may hold a record, and which private cards he still needs. **Asked:** who holds the backups and logs of the server.
 - No real person is recorded before that.
