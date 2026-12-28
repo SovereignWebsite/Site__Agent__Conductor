@@ -1,0 +1,627 @@
+diff --git a/tests/parts.json b/tests/parts.json
+index a6ff417..9220656 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -71,6 +71,7 @@
+   {"file": "contacts", "part": "contacts", "seconds": 40},
+   {"file": "agents", "part": "agents", "seconds": 145, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"]},
+   {"file": "google", "part": "google", "seconds": 47},
++  {"file": "signin", "part": "signin", "seconds": 20, "about": "the sign-in with Google, kept in this browser (Issues__Send #658)"},
+   {"file": "policy", "part": "policy", "seconds": 16},
+   {"file": "obs", "part": "counting", "seconds": 18, "about": "what send.sgit.ai counts (Issues__Send #206); no note leaves the runner"},
+   {"file": "problems", "part": "problems", "seconds": 70},
+diff --git a/tests/pretend-google.mjs b/tests/pretend-google.mjs
+index 96e3135..1956e38 100644
+--- a/tests/pretend-google.mjs
++++ b/tests/pretend-google.mjs
+@@ -46,7 +46,7 @@ export async function pretend(o = {}, { origin, cleanup }) {
+             const total = Number(m[3]); if (!session.size) { session.size = total; session.data = Buffer.alloc(total) } assert.equal(total, session.size)
+             if (m[1]) { const from = Number(m[1]); assert.ok(from <= session.kept, 'no gap'); assert.ok(body.length % UNIT === 0 || Number(m[2]) + 1 === total); session.data.set(body, from); session.kept = Math.max(session.kept, from + body.length) }     // Chromium repeats a piece by itself once, so a piece can overlap
+             if (session.kept < total) { r.writeHead(308, { ...cors, ...(session.kept ? { range: `bytes=0-${session.kept - 1}` } : {}) }); return r.end() }
+-            const id = session.id ??= '1' + randomBytes(24).toString('base64url'); if (!g.files.has(id)) g.files.set(id, { id, name: session.name, data: session.data, permissions: [{ id: 'owner1', type: 'user' }], trashed: false }); if (o.late) await new Promise(ok => setTimeout(ok, o.late)); return answer(200, { id, sha256Checksum: o.damaged ? 'f'.repeat(64) : createHash('sha256').update(session.data).digest('hex') })
++            const id = session.id ??= '1' + randomBytes(24).toString('base64url'); if (!g.files.has(id)) g.files.set(id, { id, name: session.name, ...(session.mark && { appProperties: session.mark }), data: session.data, permissions: [{ id: 'owner1', type: 'user' }], trashed: false }); if (o.late) await new Promise(ok => setTimeout(ok, o.late)); return answer(200, { id, sha256Checksum: o.damaged ? 'f'.repeat(64) : createHash('sha256').update(session.data).digest('hex') })
+         }
+         if (u.pathname === '/upload/files' && q.method === 'PUT') return no(404, 'notFound')
+         const [, id, sub] = /^\/drive\/files\/([^/]+)(\/permissions.*)?$/.exec(u.pathname) || [], f = g.files.get(id)
+@@ -72,7 +72,7 @@ export async function pretend(o = {}, { origin, cleanup }) {
+             if (o.off) return no(403, 'domainPolicy')
+             if (stumbles('start')) return no(503, 'backendError')
+             if (o.full) return no(403, 'storageQuotaExceeded')
+-            const sid = randomBytes(8).toString('hex'); g.sessions.set(sid, { name: JSON.parse(body).name, size: o.size, data: Buffer.alloc(o.size ?? 0), kept: 0 }); return answer(200, {}, { location: `${g.base}/upload/files?uploadType=resumable&upload_id=${sid}` })
++            const sid = randomBytes(8).toString('hex'); g.sessions.set(sid, { name: JSON.parse(body).name, mark: JSON.parse(body).appProperties, size: o.size, data: Buffer.alloc(o.size ?? 0), kept: 0 }); return answer(200, {}, { location: `${g.base}/upload/files?uploadType=resumable&upload_id=${sid}` })
+         }
+         if (!f) return no(404, 'notFound')
+         if (sub && q.method === 'POST') { const late = stumbles('share'); if (late && !o.late503) return no(503, 'backendError'); if (o.noSharing) return no(403, 'publishOutNotPermitted'); const p = JSON.parse(body); assert.deepEqual(p, { type: 'anyone', role: 'reader', allowFileDiscovery: false }); f.permissions.push({ id: 'anyoneWithLink', type: 'anyone' }); if (late) return no(503, 'backendError'); return answer(200, { id: 'anyoneWithLink' }) }
+diff --git a/tests/test_accounts.mjs b/tests/test_accounts.mjs
+index c33a75d..538ea6e 100644
+--- a/tests/test_accounts.mjs
++++ b/tests/test_accounts.mjs
+@@ -10,6 +10,8 @@ const A = await import(path.join(import.meta.dirname, '../website/assets/app/acc
+ 
+ class Store { constructor(o = {}) { this.m = new Map(Object.entries(o)) } get length() { return this.m.size } key(i) { return [...this.m.keys()][i] ?? null } getItem(k) { return this.m.has(k) ? this.m.get(k) : null } setItem(k, v) { this.m.set(k, String(v)) } removeItem(k) { this.m.delete(k) } }
+ const idb = () => ({ deleted: [], deleteDatabase(n) { this.deleted.push(n) } })
++/** The two databases of an identity: its keys, and the key of its sign-in with Google (#658). */
++const both = id => ['send.sgit.ai.keys.' + id, 'send.sgit.ai.google.' + id]
+ const BEFORE = { 'send.sgit.ai.keyring.v1': '{"version":1,"entries":[{"id":"old","label":"from before"}]}', 'sgit.send.ui.theme': 'night' }
+ const T0 = Date.parse('2026-12-26T13:00:00Z')
+ 
+@@ -25,14 +27,14 @@ describe('accounts: which one, where its things are, and its end', () => {
+         assert.equal(local.getItem('send.sgit.ai.keyring.v1'), BEFORE['send.sgit.ai.keyring.v1'], 'the keyring from before is not the account\'s')
+         const other = new Store(), b = A.start('day', { local, session: other, now: T0 }); assert.equal(A.current({ local, session, now: T0, idb: db }).id, a.id, 'this tab keeps its own'); assert.equal(A.current({ local, session: other, now: T0, idb: db }).id, b.id); A.end(b.id, { local, session: other, idb: db })
+         A.end(a.id, { local, session, idb: db }); assert.equal(A.current({ local, session, now: T0, idb: db }), null)
+-        assert.deepEqual(Object.fromEntries(local.m), { ...BEFORE, [A.ACCOUNTS]: '[]' }); assert.deepEqual(db.deleted, ['send.sgit.ai.keys.' + b.id, 'send.sgit.ai.keys.' + a.id])
++        assert.deepEqual(Object.fromEntries(local.m), { ...BEFORE, [A.ACCOUNTS]: '[]' }); assert.deepEqual(db.deleted, [...both(b.id), ...both(a.id)])
+     })
+     test('a day: there before its end; after it, current() ends it before it returns, says so once, and leaves the rest alone', () => {
+         const local = new Store(BEFORE), session = new Store(), db = idb(), a = A.start('day', { local, session, now: T0 })
+         A.current({ local, session, now: T0, idb: db }).storage.setItem('k', 'made in the account')
+         assert.equal(A.current({ local, session, now: T0 + A.DAY - 1, idb: db }).id, a.id)
+         assert.equal(A.current({ local, session, now: T0 + A.DAY, idb: db }), null, 'over: no account, and nothing of it to read')
+-        assert.equal(local.getItem(A.prefix(a.id) + 'k'), null); assert.deepEqual(db.deleted, ['send.sgit.ai.keys.' + a.id])
++        assert.equal(local.getItem(A.prefix(a.id) + 'k'), null); assert.deepEqual(db.deleted, both(a.id))
+         assert.equal(A.endedBefore(local), a.until); assert.equal(A.endedBefore(local), null, 'said once')
+         for (const [k, v] of Object.entries(BEFORE)) assert.equal(local.getItem(k), v)
+     })
+@@ -40,7 +42,7 @@ describe('accounts: which one, where its things are, and its end', () => {
+         const local = new Store(BEFORE), session = new Store(), a = A.start('never', { local, session, now: T0 })
+         A.current({ local, session, now: T0, idb: idb() }).storage.setItem('k', 'v')
+         local.setItem(A.ACCOUNTS, JSON.stringify([{ ...a, ending: true }]))          // as if the tab closed after the mark
+-        const db = idb(); assert.equal(A.current({ local, session, now: T0, idb: db }), null); assert.equal(local.getItem(A.prefix(a.id) + 'k'), null); assert.deepEqual(db.deleted, ['send.sgit.ai.keys.' + a.id])
++        const db = idb(); assert.equal(A.current({ local, session, now: T0, idb: db }), null); assert.equal(local.getItem(A.prefix(a.id) + 'k'), null); assert.deepEqual(db.deleted, both(a.id))
+     })
+     test('two tabs: an account of one tab is only there, wins there, and ends with it; the other tab is in the browser\'s account', () => {
+         const local = new Store(BEFORE), one = new Store(), two = new Store(), here = A.start('never', { local, session: one, now: T0 })
+@@ -86,7 +88,7 @@ describe('accounts: which one, where its things are, and its end', () => {
+         assert.throws(() => A.rename(a.id, '  ', { local, session: one }), e => e.code === 'ENAME')
+         const b = A.start('never', { local, session: two, now: T0, name: 'Made-Up Wren' }); assert.equal(A.current({ local, session: one, now: T0, idb: db }).id, a.id); assert.equal(A.current({ local, session: two, now: T0, idb: db }).id, b.id)
+         A.leave(b.id, { local, session: two, idb: db }); assert.equal(A.current({ local, session: two, now: T0, idb: db }), null, 'this tab signed out'); assert.equal(A.current({ local, session: one, now: T0, idb: db }).id, a.id, 'the other tab keeps its own')
+-        assert.deepEqual(A.list(local).map(x => x.id), [a.id, b.id], 'signing out deletes nothing'); assert.deepEqual(db.deleted, [], 'no database dropped')
++        assert.deepEqual(A.list(local).map(x => x.id), [a.id, b.id], 'signing out deletes nothing'); assert.deepEqual(db.deleted, ['send.sgit.ai.google.' + b.id], 'its keys stay: only the key of its sign-in with Google goes (#658)')
+         A.use(b.id, { local, session: two }); assert.equal(A.current({ local, session: two, now: T0, idb: db }).id, b.id); assert.throws(() => A.use('nobody', { local, session: two }), e => e.code === 'ENONE')
+         const t = A.start('tab', { local, session: new Store(), now: T0 }); assert.equal(A.list(local).some(x => x.id === t.id), false, 'a tab identity is not in the list of this browser')
+     })
+@@ -100,16 +102,16 @@ describe('accounts: which one, where its things are, and its end', () => {
+         const local = new Store(), one = new Store(), two = new Store(), db = idb()
+         const a = A.start('tab', { local, session: one, now: T0, idb: db }), b = A.start('tab', { local, session: two, now: T0, idb: db })
+         assert.equal(A.current({ local, session: one, now: T0, idb: db }).keys, `send.sgit.ai.keys.${a.id}`); A.current({ local, session: two, now: T0, idb: db })
+-        A.current({ local, session: one, now: T0 + A.TAB_AGE + 1, idb: db }); assert.deepEqual(db.deleted, [`send.sgit.ai.keys.${b.id}`], 'the tab not seen for two days, not this one')
++        A.current({ local, session: one, now: T0 + A.TAB_AGE + 1, idb: db }); assert.deepEqual(db.deleted, both(b.id).reverse(), 'the tab not seen for two days, not this one')
+         assert.deepEqual(Object.keys(JSON.parse(local.getItem(A.TABS))), [a.id])
+-        A.end(a.id, { local, session: one, idb: db }); assert.deepEqual(db.deleted, [`send.sgit.ai.keys.${b.id}`, `send.sgit.ai.keys.${a.id}`]); assert.equal(local.getItem(A.TABS), '{}'); assert.equal(one.getItem(A.TAB), null)
++        A.end(a.id, { local, session: one, idb: db }); assert.deepEqual(db.deleted, [...both(b.id).reverse(), ...both(a.id)]); assert.equal(local.getItem(A.TABS), '{}'); assert.equal(one.getItem(A.TAB), null)
+     })
+     test('a tab that is open holds its lock, so its keys are never swept, however old; what nobody holds goes after the age (conductor)', async () => {
+         const local = new Store(), one = new Store(), two = new Store(), db = idb(), held = new Set(), locks = { request: async (name, opts, f) => f(held.has(name) ? null : { name }) }
+         const a = A.start('tab', { local, session: one, now: T0, idb: db }); held.add(`send.sgit.ai.tab.${a.id}`)
+         A.sweep({ local, session: two, now: T0 + 30 * 86400e3, idb: db, locks }); await new Promise(r => setTimeout(r, 0)); assert.deepEqual(db.deleted, [], 'asleep for 30 days, still open: kept')
+         held.clear(); A.sweep({ local, session: two, now: T0 + A.TAB_AGE - 1000, idb: db, locks }); await new Promise(r => setTimeout(r, 0)); assert.deepEqual(db.deleted, [], 'not yet old enough')
+-        A.sweep({ local, session: two, now: T0 + A.TAB_AGE + 1, idb: db, locks }); await new Promise(r => setTimeout(r, 0)); assert.deepEqual(db.deleted, [`send.sgit.ai.keys.${a.id}`]); assert.equal(local.getItem(A.TABS), '{}')
++        A.sweep({ local, session: two, now: T0 + A.TAB_AGE + 1, idb: db, locks }); await new Promise(r => setTimeout(r, 0)); assert.deepEqual(db.deleted, both(a.id).reverse()); assert.equal(local.getItem(A.TABS), '{}')
+     })
+     test('a tab whose identity was swept while it slept is in no identity, and says so once (security round 235, 7)', () => {
+         const local = new Store(), one = new Store(), a = A.start('tab', { local, session: one, now: T0, idb: idb() }); local.setItem(A.TABS, '{}')
+diff --git a/tests/test_google.mjs b/tests/test_google.mjs
+index 17d7710..9ff9dfb 100644
+--- a/tests/test_google.mjs
++++ b/tests/test_google.mjs
+@@ -150,7 +150,8 @@ describe('google: a file through the sender\'s own Google Drive', { concurrency:
+         const print = async p => { await p.goto(origin + '/keys/'); await p.waitForSelector('#my-key [data-key]', { timeout: 10000 }); return p.getAttribute('#my-key [data-key]', 'data-key') }
+         assert.equal(await print(b.page), await print(a.page), 'the same identity, the same key, on both')
+         await b.page.evaluate(() => { const id = JSON.parse(localStorage.getItem('send.sgit.ai.accts'))[0].id, k = `send.sgit.ai.acct.${id}/send.sgit.ai.keyring.v1`, r = JSON.parse(localStorage.getItem(k) ?? '{"version":1,"entries":[]}'); r.entries.push({ id: 'from-b', kind: 'send-transfer', label: 'from-b.txt', endpoint: 'https://send.sgraph.ai', created: new Date().toISOString() }); localStorage.setItem(k, JSON.stringify(r)) })
+-        for (const v of [b, a]) { await v.page.goto(origin + '/login/drive/'); const p = await popup(v, '#drive-sync'); await p.click('#yes'); await says(v.page, '#drive-says', /In step with your Google Drive/) }
++        for (const v of [b, a]) { await v.page.goto(origin + '/login/drive/'); if (v === b) { const p = await popup(v, '#drive-sync'); await p.click('#yes') } else await v.page.click('#drive-sync')          // b signed in before it had this identity, a in it: its sign-in is kept (#658)
++            await says(v.page, '#drive-says', /In step with your Google Drive/) }
+         assert.ok((await a.page.evaluate(() => Object.entries(localStorage).filter(([k]) => k.endsWith('/send.sgit.ai.keyring.v1')).map(([, v]) => v).join(''))).includes('from-b'), 'what the other device added is here')
+         await a.page.click('#delete-both'); await says(a.page, '#drive-says', /Deleted, here and in your Google Drive/)
+         assert.equal(g.files.size, 0, 'deleted from Drive for good, not into the bin'); assert.equal(await a.page.evaluate(() => JSON.parse(localStorage.getItem('send.sgit.ai.accts') ?? '[]').length), 0)
+@@ -164,7 +165,7 @@ describe('google: a file through the sender\'s own Google Drive', { concurrency:
+         const [a, fa] = await keep(), [b, fb] = await keep(), [c, fc] = await keep()
+         const print = async p => { await p.goto(origin + '/keys/'); await p.waitForSelector('#my-key [data-key]', { timeout: 10000 }); return p.getAttribute('#my-key [data-key]', 'data-key') }
+         const pb = await print(b.page), pc = await print(c.page)
+-        const clash = async v => { await v.page.goto(origin + '/login/drive/'); const p = await popup(v, '#drive-sync'); await p.click('#yes'); await says(v.page, '#drive-says', /other keys in your Google Drive than in this browser/); await v.page.waitForSelector('#keys-choice') }
++        const clash = async v => { await v.page.goto(origin + '/login/drive/'); v.page.once('popup', () => assert.fail('signed in already (#658)')); await v.page.click('#drive-sync'); await says(v.page, '#drive-says', /other keys in your Google Drive than in this browser/); await v.page.waitForSelector('#keys-choice') }
+         fa.data = Buffer.from(fb.data); await clash(a); await a.page.click('#keys-theirs'); await says(a.page, '#drive-says', /from your Google Drive/)
+         assert.equal(await a.page.evaluate(() => JSON.parse(localStorage.getItem('send.sgit.ai.accts')).length), 2, 'the one in Drive comes in beside this one'); assert.equal(await print(a.page), pb, 'and it is the one with the keys from Drive')
+         fc.data = Buffer.from(fb.data); await clash(c); await c.page.click('#keys-mine'); await says(c.page, '#drive-says', /Your Google Drive has this browser's identity now/)
+diff --git a/tests/test_signin.mjs b/tests/test_signin.mjs
+new file mode 100644
+index 0000000..9d45bd4
+--- /dev/null
++++ b/tests/test_signin.mjs
+@@ -0,0 +1,115 @@
++/* test_signin.mjs: the sign-in with Google, kept in this browser (Issues__Send #658, google-keep.mjs), in Chromium with the pretend Google.
++ *
++ *   node --test tests/test_signin.mjs
++ *
++ * After a reload and on another page one is still signed in; what is kept opens nothing by itself; every way out deletes it, in the other tabs too; two identities have two sign-ins. */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { readFile, readdir } from 'node:fs/promises'
++import { randomBytes } from 'node:crypto'
++import path from 'node:path'
++import { pretend } from './pretend-google.mjs'
++import { parts } from './stop.mjs'
++import { start, end, visitor as someone, choice, origin, WWW } from './browser.mjs'
++
++const cleanup = [], T = { timeout: 15000 }, SIGNED = 'send.sgit.ai.google.signed'
++before(start)
++after(async () => { for (const f of cleanup) f(); await end() })
++
++async function visitor(g) {
++    const v = await someone({ server: false, lost: true, accept: true }), { context } = v
++    await context.route('**/assets/app/free.js', r => r.fulfill({ contentType: 'text/javascript', body: 'export const FREE = null' }))
++    await context.addInitScript(s => { try { localStorage.setItem('send.sgit.ai.google-test', s) } catch { /* the pretend Google's own page */ } }, JSON.stringify(g.settings))
++    return v
++}
++const google = o => pretend(o ?? {}, { origin, cleanup })
++const toSend = async page => { await page.goto(origin + '/send/'); await page.waitForSelector('input[name=where][value=google]:enabled', { state: 'attached', ...T }) }
++const on = page => page.waitForSelector('#signed-as:not(.hidden)', { state: 'attached', ...T }), off = page => page.waitForSelector('#signed-as.hidden', { state: 'attached', ...T })
++async function signIn(page) { const [p] = await Promise.all([page.waitForEvent('popup'), page.dispatchEvent('#google-sign-in', 'click')]); await p.click('#yes'); await on(page) }
++const says = (page, at, words) => page.waitForFunction(([at, w]) => new RegExp(w).test(document.querySelector(at)?.textContent), [at, words.source], T)
++const menu = async (page, id) => { if (!await page.evaluate(() => document.querySelector('#signed-as').open)) await page.click('#signed-as > summary'); await page.click('#' + id) }
++/** All that this browser keeps of a sign-in: the records by the name of their entry, and the databases with a key. */
++const kept = page => page.evaluate(async name => ({ records: [localStorage, sessionStorage].flatMap(s => Object.keys(s).filter(k => k.endsWith(name)).map(k => [k, s.getItem(k)])), dbs: (await indexedDB.databases()).map(d => d.name).filter(n => n.startsWith('send.sgit.ai.google')) }), SIGNED)
++const nothing = async page => { for (let i = 0; ; i++) { const k = await kept(page); if (!k.records.length && !k.dbs.length) return; if (i > 40) assert.deepEqual(k, { records: [], dbs: [] }); await new Promise(ok => setTimeout(ok, 100)) } }
++/** An identity in this tab, made as /login/ makes it. */
++const identity = (page, ends, name) => page.evaluate(async ([ends, name]) => (await import('/assets/app/accounts.mjs')).start(ends, { name }).id, [ends, name])
++const accounts = (page, what, ...args) => page.evaluate(async ([what, args]) => { (await import('/assets/app/accounts.mjs'))[what](...args) }, [what, args])
++const asked = g => g.log.filter(r => r.url.startsWith('/auth')).length
++
++describe('signin: the sign-in with Google, kept in this browser (#658)', { concurrency: 4, skip: parts('signin').skip('signin') }, () => {
++    test('after a reload, and on another page: signed in, with no second window; the menu says until when; a send works', async () => {
++        const g = await google(), v = await visitor(g), { page } = v
++        await toSend(page); await signIn(page); await page.reload(); await on(page); await says(page, '#signed-until', /^Signed in on this browser until \d\d:\d\d, or until you disconnect\.$/)
++        await page.goto(origin + '/admin/drive-check/'); await says(page, '#trial-says', /No file that Send made/)
++        await toSend(page); await on(page); await page.evaluate(() => { document.querySelector('#more').open = true }); await choice(page, 'input[name=where][value=google]')
++        await page.setInputFiles('#file', { name: 'made-up-tulips.txt', mimeType: 'text/plain', buffer: randomBytes(900) }); await page.waitForSelector('#send-form[data-stage="file"]'); await page.click('#go'); await page.waitForSelector('#result:not(.hidden)', T)
++        assert.equal(asked(g), 1, 'one window of Google'); const [f] = g.files.values(); assert.deepEqual(f.appProperties, { kind: 'send-file', v: '1' }, 'the mark says that Send made it, and nothing else'); assert.deepEqual(v.faults, [])
++    })
++    test('what is kept holds nothing that Google takes, and its key cannot be taken out', async () => {
++        const g = await google(), { page } = await visitor(g); await toSend(page); await signIn(page)
++        const { records: [[name, text]], dbs } = await kept(page); assert.equal(name, SIGNED); assert.deepEqual(dbs, ['send.sgit.ai.google']); assert.deepEqual(Object.keys(JSON.parse(text)).sort(), ['data', 'ends', 'id', 'iv', 'key', 'v'])
++        const all = await page.evaluate(async () => JSON.stringify([{ ...localStorage }, { ...sessionStorage }, document.cookie])); for (const secret of [g.token, Buffer.from(g.token).toString('base64').slice(0, 20), 'maren']) assert.ok(!all.includes(secret), secret)
++        const key = await page.evaluate(async () => {
++            const ask = r => new Promise((ok, no) => { r.onsuccess = () => ok(r.result); r.onerror = no }), d = await ask(indexedDB.open('send.sgit.ai.google')), all = await ask(d.transaction('keys').objectStore('keys').getAll()); d.close()
++            return { n: all.length, type: all[0].type, out: await Promise.all(['pkcs8', 'jwk'].map(f => crypto.subtle.exportKey(f, all[0]).then(() => 'out', e => e.name))), can: all[0].extractable }
++        })
++        assert.deepEqual(key, { n: 1, type: 'private', out: ['InvalidAccessError', 'InvalidAccessError'], can: false })
++    })
++    for (const [what, go] of [['Disconnect', page => menu(page, 'signed-out')], ['Remove Send from my Google account', page => menu(page, 'remove-send')]]) test(`${what}: it is deleted, and another tab is signed out too`, async () => {
++        const g = await google(), v = await visitor(g), { page } = v; await toSend(page); await signIn(page)
++        const two = await v.context.newPage(); await toSend(two); await on(two); await go(page); await off(page); await off(two); await nothing(page); await two.reload(); await two.waitForLoadState('load'); await off(two)
++        assert.equal(g.revoked.length, what === 'Disconnect' ? 0 : 1)
++    })
++    test('a tab that heard nothing of the sign out makes no request with the token any more', async () => {
++        const g = await google(), v = await visitor(g), { page } = v; await toSend(page); await signIn(page); await page.waitForTimeout(700)
++        const said = await page.evaluate(async name => { const at = performance.getEntriesByType('resource').find(r => /\/app\/google\.js/.test(r.name)).name, m = await import(at); localStorage.removeItem(name); const n = m.isSignedIn(); return [n, await m.listMine().then(() => 'listed', e => e.why)] }, SIGNED); assert.deepEqual(said, [false, 'signed-out'])
++    })
++    test('Google says no (401), and the hour is over: it is deleted, the page says it, and one press signs in again', async () => {
++        const g = await google(), v = await visitor(g), { page } = v; await page.goto(origin + '/admin/drive-check/')
++        const press = async () => { const [p] = await Promise.all([page.waitForEvent('popup'), page.click('#trial-sign-in')]); await p.click('#yes'); await says(page, '#trial-says', /No file that Send made/) }
++        await press(); g.tokens.clear(); await page.reload(); await says(page, '#trial-says', /^Your sign-in with Google has ended\. Sign in again\.$/); await nothing(page); await press()
++        await page.evaluate(n => { const r = JSON.parse(localStorage.getItem(n)); localStorage.setItem(n, JSON.stringify({ ...r, ends: Date.now() - 1 })) }, SIGNED); const n = g.log.length; await page.reload(); await nothing(page); assert.equal(await page.textContent('#trial-says'), ''); assert.equal(g.log.length, n, 'Google is not asked with it')
++    })
++    test('a record that is damaged, longer than an hour, of a later version, or of another identity does not open, and goes', async () => {
++        const g = await google(), v = await visitor(g), { page } = v
++        for (const change of [r => ({ ...r, data: 'AAAA' + r.data.slice(4) }), r => ({ ...r, ends: r.ends - 60000 }), r => ({ ...r, ends: r.ends + 9e6 }), r => ({ ...r, v: 2 }), () => 7, () => null]) {
++            await toSend(page); if (await page.evaluate(() => document.querySelector('#signed-as').classList.contains('hidden'))) await signIn(page)
++            await page.evaluate(([n, f]) => { const r = JSON.parse(localStorage.getItem(n)); localStorage.setItem(n, JSON.stringify((0, eval)(f)(r))) }, [SIGNED, String(change)]).catch(async () => { const r = JSON.parse(await page.evaluate(n => localStorage.getItem(n), SIGNED)); await page.evaluate(([n, t]) => localStorage.setItem(n, t), [SIGNED, JSON.stringify(change(r))]) })
++            await page.reload(); await nothing(page); await off(page)
++        }
++        assert.deepEqual(v.faults, [])
++    })
++    test('two identities in two tabs: each has its own sign-in, one of a tab keeps it in its tab, and a record that is copied across does not open', async () => {
++        const g = await google(), v = await visitor(g), a = v.page, b = await v.context.newPage()
++        await a.goto(origin + '/login/'); const one = await identity(a, 'never', 'Made Up One'); await toSend(a); await signIn(a); const first = g.token
++        await b.goto(origin + '/login/'); const two = await identity(b, 'tab', 'Made Up Two'); await toSend(b); await b.waitForTimeout(700); await off(b); await signIn(b); assert.notEqual(g.token, first)
++        const k = await kept(b); assert.deepEqual(k.records.map(r => r[0]).sort(), [`send.sgit.ai.acct.${one}/${SIGNED}`, `send.sgit.ai.acct.${two}/${SIGNED}`].sort()); assert.equal(await b.evaluate(n => Object.keys(localStorage).filter(k => k.endsWith(n)).length, SIGNED), 1, 'the one of the tab is in its tab alone')
++        await b.evaluate(([from, to]) => sessionStorage.setItem(to, localStorage.getItem(from)), [`send.sgit.ai.acct.${one}/${SIGNED}`, `send.sgit.ai.acct.${two}/${SIGNED}`]); await b.reload(); await b.waitForLoadState('load'); await off(b); await b.waitForFunction(k => sessionStorage.getItem(k) === null, `send.sgit.ai.acct.${two}/${SIGNED}`, T); await a.reload(); await on(a)
++    })
++    for (const how of ['leave', 'end']) test(`${how === 'end' ? 'ending' : 'signing out of'} an identity deletes its sign-in, and that of no other`, async () => {
++        const g = await google(), v = await visitor(g), a = v.page, b = await v.context.newPage()
++        await b.goto(origin + '/login/'); await identity(b, 'never', 'Stays'); await toSend(b); await signIn(b)
++        await a.goto(origin + '/login/'); const id = await identity(a, 'never', 'Goes'); await toSend(a); await signIn(a); const c = await v.context.newPage(); await toSend(c); await on(c)
++        await accounts(a, how, id); if (how === 'leave') await off(c); for (let i = 0; i < 40 && (await kept(b)).dbs.length > 1; i++) await b.waitForTimeout(100)
++        const k = await kept(b); assert.equal(k.records.length, 1); assert.equal(k.dbs.length, 1); assert.ok(!JSON.stringify(k).includes(id)); await b.reload(); await on(b)
++    })
++    test('Remove everything takes it, and what can leave this browser never has it', async () => {
++        const g = await google(), v = await visitor(g), { page } = v; await page.goto(origin + '/login/'); await identity(page, 'never', 'Made Up'); await toSend(page); await signIn(page); const [[, text]] = (await kept(page)).records
++        const out = await page.evaluate(async () => { const [{ loadApi, settings, accountNow }, F, { keysIn }] = await Promise.all(['api.js', 'identity-file.mjs', 'identity-store.mjs'].map(f => import('/assets/app/' + f))), send = await loadApi(), ring = settings(send).ring; return ring.exportJson() + await F.asText(await F.write({ send, account: accountNow(), keys: await keysIn(accountNow().keys).catch(() => []), contacts: [], ring: JSON.parse(ring.exportJson()) })) })
++        assert.match(out, /Send identity/); for (const part of [SIGNED, JSON.parse(text).data, JSON.parse(text).id]) assert.ok(!out.includes(part), part)
++        await page.goto(origin + '/keys/'); await page.click('#remove-all'); await page.click('#remove-yes'); await nothing(page)
++    })
++    test('two tabs of one identity with two accounts: a tab keeps its own, and a sign-in of another tab is taken only by one that has none', async () => {
++        const g = await google(), v = await visitor(g), a = v.page, b = await v.context.newPage(), c = await v.context.newPage(); await toSend(a); await toSend(c); await c.waitForTimeout(900); await signIn(a); await on(c); await says(c, '#signed-mail', /maren@example/)
++        await toSend(b); await on(b); g.o.account = { displayName: 'Made Up', emailAddress: 'other@example.com' }; const [p] = await Promise.all([b.waitForEvent('popup'), menu(b, 'other-account')]); await p.click('#yes'); await says(b, '#signed-mail', /other@example/); await a.waitForTimeout(500); assert.match(await a.textContent('#signed-mail'), /maren@example/); await a.reload(); await says(a, '#signed-mail', /other@example/)
++    })
++    test('no closed page, and none with keys, contacts or the identity file, loads the code for Google or can reach it', async () => {
++        const g = await google(), v = await visitor(g), { page } = v; await toSend(page); await signIn(page); const tools = (await readdir(path.join(WWW, 'tools'), { withFileTypes: true })).filter(d => d.isDirectory()).map(d => `/tools/${d.name}/`)
++        const one = '/use-cases/for-one-person/'          // it runs the whole of send.js, and so google.js, as before #658: but never the code that reads a kept sign-in
++        for (const url of ['/secret/', '/keys/', '/contacts/', '/login/', '/settings/', '/sent/', '/use-cases/ask-for-a-secret/', '/use-cases/for-one-person/', ...tools]) {
++            const loaded = []; const see = r => { if ((url === one ? /\/app\/google-keep\.mjs/ : /\/app\/google(-keep)?\.m?js/).test(r.url())) loaded.push(r.url()) }; page.on('request', see); await page.goto(origin + url); await page.waitForLoadState('load'); if (url === one) await page.waitForTimeout(800); page.off('request', see); assert.deepEqual(loaded, [], url)
++            assert.doesNotMatch(await readFile(path.join(WWW, url, 'index.html'), 'utf8'), url === one ? /googleapis\.com|\/app\/google-keep/ : /googleapis\.com|\/app\/google(-keep)?\.m?js/, url)
++            const said = await page.evaluate(() => new Promise(ok => { addEventListener('securitypolicyviolation', e => ok(e.blockedURI), { once: true }); fetch('https://www.googleapis.com/drive/v3/about').then(() => ok('reached'), () => setTimeout(() => ok('failed'), 300)) })); assert.match(said, /^https:\/\/www\.googleapis\.com/, url)
++        }
++    })
++})
+diff --git a/website/assets/app/accounts.mjs b/website/assets/app/accounts.mjs
+index e9d8298..02fc68b 100644
+--- a/website/assets/app/accounts.mjs
++++ b/website/assets/app/accounts.mjs
+@@ -33,11 +33,14 @@ function hold(id, local) {
+ /** Deletes what a closed tab left, only when no tab holds its lock; without Web Locks, by the age alone. Its entry goes when the database has gone. */
+ function drop(id, local, idb, locks) {
+     const gone = () => { const t = read(local, TABS, {}); delete t[id]; local.setItem(TABS, JSON.stringify(t)) }
+-    const go = () => { let r; try { r = idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { return } if (r && typeof r === 'object') r.onsuccess = gone; else gone() }
++    const go = () => { unsign(id, idb); let r; try { r = idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { return } if (r && typeof r === 'object') r.onsuccess = gone; else gone() }
+     if (locks) locks.request(LOCK(id), { ifAvailable: true }, lock => { if (lock) go() }).catch(() => {}); else go()
+ }
+ /** #605: the identity of this tab (CHOSEN), and a tab that signed out and takes none (OUT), in sessionStorage. HERE is the one used last: a new tab begins with it. */
+ export const CHOSEN = 'send.sgit.ai.acct.chosen', OUT = 'send.sgit.ai.acct.out'
++/** The sign-in with Google that an identity keeps (google-keep.mjs, #658): a record in its storage, and a database with the key of it. Both go when it ends, and when it signs out. */
++export const SIGNED = 'send.sgit.ai.google.signed', signedDb = id => 'send.sgit.ai.google' + (id ? '.' + id : '')
++const unsign = (id, idb) => { try { idb?.deleteDatabase(signedDb(id)) } catch { /* nothing kept there */ } }
+ export const prefix = id => `send.sgit.ai.acct.${id}/`
+ const read = (s, k, or) => { try { return JSON.parse(s.getItem(k)) ?? or } catch { return or } }
+ const newId = () => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+@@ -51,7 +54,7 @@ function finish(id, local, idb) {
+     const list = read(local, ACCOUNTS, []), a = list.find(x => x.id === id)
+     if (a && !a.ending) { a.ending = true; local.setItem(ACCOUNTS, JSON.stringify(list)) }
+     for (const k of names(local, id)) local.removeItem(k)
+-    try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ }
++    try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ } unsign(id, idb)
+     if (local.getItem(HERE) === id) local.removeItem(HERE)
+     local.setItem(ACCOUNTS, JSON.stringify(read(local, ACCOUNTS, []).filter(x => x.id !== id)))
+     told?.postMessage({ ended: id })          // other tabs drop what they hold of it, and let go of its database
+@@ -126,6 +129,7 @@ export function use(id, { local = globalThis.localStorage, session = globalThis.
+ /** Sign out: this tab leaves its identity, which stays in this browser; another tab keeps the one it has. A tab identity has nowhere to stay, so it ends. */
+ export function leave(id, { local = globalThis.localStorage, session = globalThis.sessionStorage, idb = globalThis.indexedDB } = {}) {
+     if (read(session, TAB, null)?.id === id) return end(id, { local, session, idb })
++    under(local, id).removeItem(SIGNED); unsign(id, idb)          // and its sign-in with Google goes, in every tab (#658)
+     session.removeItem(CHOSEN); session.setItem(OUT, '1'); if (local.getItem(HERE) === id) local.removeItem(HERE)
+ }
+ /** A name as a card takes it: the one rule of secret/name-rule.mjs, which key-card.mjs uses too. */
+@@ -148,7 +152,7 @@ export function rename(id, name, { local = globalThis.localStorage, session = gl
+ }
+ 
+ export function end(id, { local = globalThis.localStorage, session = globalThis.sessionStorage, idb = globalThis.indexedDB } = {}) {
+-    if (read(session, TAB, null)?.id === id) { for (const k of names(session, id)) session.removeItem(k); session.removeItem(TAB); try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ } const tabs = read(local, TABS, {}); delete tabs[id]; local.setItem(TABS, JSON.stringify(tabs)); return }
++    if (read(session, TAB, null)?.id === id) { for (const k of names(session, id)) session.removeItem(k); session.removeItem(TAB); try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ } unsign(id, idb); const tabs = read(local, TABS, {}); delete tabs[id]; local.setItem(TABS, JSON.stringify(tabs)); return }
+     if (session.getItem(CHOSEN) === id) session.removeItem(CHOSEN)
+     finish(id, local, idb)
+ }
+diff --git a/website/assets/app/device.js b/website/assets/app/device.js
+index d6ce54a..38b32bd 100644
+--- a/website/assets/app/device.js
++++ b/website/assets/app/device.js
+@@ -21,8 +21,8 @@ export async function left() {
+     for (const c of document.cookie.split('; ').filter(Boolean)) all.push('Cookie: ' + c.split('=')[0])
+     return all
+ }
+-/** Firefox before 126 cannot say which databases there are, so the one of keystore.js is named. */
+-const databases = async () => new Set(['send.sgit.ai.keys', ...(await quiet(() => indexedDB.databases())?.catch(() => []) ?? []).map(d => d.name)])
++/** Firefox before 126 cannot say which databases there are, so the ones of keystore.js and google-keep.mjs are named. */
++const databases = async () => new Set(['send.sgit.ai.keys', 'send.sgit.ai.google', ...(await quiet(() => indexedDB.databases())?.catch(() => []) ?? []).map(d => d.name)])
+ /** Another tab that uses it lets go when it is asked, see keystore.js. One that does not is told to the person, and not waited for. */
+ const drop = name => new Promise(ok => { const r = quiet(() => indexedDB.deleteDatabase(name)); if (!r) return ok(); r.onsuccess = r.onerror = ok; r.onblocked = () => setTimeout(ok, 1500) })
+ 
+diff --git a/website/assets/app/drive-check.js b/website/assets/app/drive-check.js
+index edb315f..7ae426e 100644
+--- a/website/assets/app/drive-check.js
++++ b/website/assets/app/drive-check.js
+@@ -1,17 +1,19 @@
+ /* drive-check.js: /admin/drive-check/, the trial of Issues__Send 605 piece E: does drive.file show, on a second device, the files that Send made on
+- * another one? It signs in (google.js, the token in memory only) and lists them: names and dates, nothing else. It writes nothing and keeps nothing. */
++ * another one? It signs in (google.js, the token kept as google-keep.mjs says) and lists them: names and dates, nothing else. It writes nothing. */
+ import * as google from './google.js'
+ import { h, status } from './ui.js'
+ 
+ const says = document.getElementById('trial-says'), list = document.getElementById('trial-files'), go = document.getElementById('trial-sign-in')
+ if (!google.configured()) { go.disabled = true; status(says, 'Google Drive is not switched on here.', 'error') }
+-go.addEventListener('click', async () => {
+-    go.disabled = true; status(says, 'Signing in with Google…')
++async function show(signIn) {
++    go.disabled = true; status(says, signIn ? 'Signing in with Google…' : 'Looking in your Drive…')
+     try {
+-        await google.signIn({ onClosed: () => status(says, 'The Google window looks closed. If you closed it, press the button again.') })
++        if (signIn) await google.signIn({ onClosed: () => status(says, 'The Google window looks closed. If you closed it, press the button again.') })
+         const files = await google.listMine()
+         list.replaceChildren(...files.map(f => h('li', {}, f.name, ', made on ', new Date(f.createdTime).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }))))
+         status(says, files.length ? `${files.length === 1 ? 'One file' : `${files.length} files`} that Send made in this Drive.` : 'No file that Send made is in this Drive, or Google does not show them here.', files.length ? 'ok' : 'error')
+     } catch (e) { status(says, e.message, 'error') }
+     finally { go.disabled = false }
+-})
++}
++go.addEventListener('click', () => show(true))
++google.ready.then(() => { if (google.isSignedIn()) show(false) })          // signed in on another page already (#658)
+diff --git a/website/assets/app/drive-menu.js b/website/assets/app/drive-menu.js
+index 027521c..0bbdf35 100644
+--- a/website/assets/app/drive-menu.js
++++ b/website/assets/app/drive-menu.js
+@@ -13,16 +13,17 @@ export async function driveMenu({ google, as, to, other, leave, said }) {
+         const ended = await google.removeSend()
+         said(ended ? 'Send is removed from your Google account, on every device.' : 'Disconnected here. Google did not confirm the removal: you can remove Send in the settings of your Google account.', ended ? 'ok' : 'error')
+     }
+-    const canvas = h('canvas', { width: '96', height: '96', 'aria-hidden': 'true' }), name = h('b', { id: 'signed-name' }), mail = h('span', { id: 'signed-mail', translate: 'no' }), x = canvas.getContext('2d')
++    const canvas = h('canvas', { width: '96', height: '96', 'aria-hidden': 'true' }), name = h('b', { id: 'signed-name' }), mail = h('span', { id: 'signed-mail', translate: 'no' }), till = h('p', { class: 'muted', id: 'signed-until' }), x = canvas.getContext('2d')
+     const press = (words, does, id, look = 'secondary') => button(words, async () => { as.open = false; await does() }, look, { id })
+     as.querySelector('.sign-menu').replaceChildren(h('div', { class: 'who-is' }, canvas, h('span', {}, name, mail)),
+-        h('p', {}, 'Your files go here. Send sees only the files that it made.'),
++        till, h('p', {}, 'Your files go here. Send sees only the files that it made.'),
+         h('a', { class: 'btn secondary', id: 'drive-files', href: '/sent/' }, 'See what you sent'), press('Use another account', other, 'other-account'), press('Disconnect', leave, 'signed-out'),
+-        h('p', { class: 'muted' }, 'To disconnect removes no file, and changes nothing on your other devices.'),
++        h('p', { class: 'muted' }, 'To disconnect removes no file, and changes nothing on your other devices. It counts for every tab of this identity.'),
+         press('Remove Send from my Google account', remove, 'remove-send', 'danger'), h('p', { class: 'muted' }, 'This ends the permission of Send on every device at once.'))
+     let shown = null, round = 0
+     await styled()          // its look is in ../send-file.css
+     return async () => {
++        const ends = google.until(); till.textContent = ends ? `Signed in on this browser until ${ends.toLocaleTimeString('en-GB', { timeStyle: 'short' })}, or until you disconnect.` : ''
+         const mine = ++round, who = await google.whoAmI().catch(() => null); if (mine !== round || who && who === shown) return
+         shown = who; name.textContent = who?.name || 'Signed in with Google'; mail.textContent = who?.email || (who ? '' : 'Google did not say which account it is.')
+         to.classList.toggle('hidden', !who?.email); to.querySelector('b').textContent = who?.email ?? ''
+diff --git a/website/assets/app/google-keep.mjs b/website/assets/app/google-keep.mjs
+new file mode 100644
+index 0000000..6c82835
+--- /dev/null
++++ b/website/assets/app/google-keep.mjs
+@@ -0,0 +1,70 @@
++/* google-keep.mjs: the sign-in with Google, kept in this browser so that a reload and the other pages of Send have it too (Issues__Send #658). Only google.js loads it.
++ * It is one record in the storage of the identity (accounts.mjs), so it ends with the identity, and never in the keyring, which can leave this browser. The token in it is
++ * encrypted with a key of its own, and that key with the public half of a pair made for this one sign-in. The private half cannot be taken out: IndexedDB holds it, in a database for each identity.
++ * What this does: a copy of the record alone opens nothing. What it does not: code that runs in a page of ours can use the key.
++ *
++ *   load()                    -> { id, token, ends } | null    what is damaged, over, or of another identity is removed, and null
++ *   save({ token, ends })     -> its id, or null: this browser keeps nothing, and the sign-in stays in the memory of the page
++ *   there()                   -> is a sign-in kept here now? null when this browser cannot say. At once, for every request: a tab that slept has not heard of a sign out
++ *   drop(id)                  -> removes it, here and in the other tabs. With an id: only if it is still that one
++ *   onChange(f)               -> f('in' | 'out') when another tab signed in or out. The token is never in what the tabs say to each other */
++import { current, SIGNED, signedDb } from './accounts.mjs'
++import { GOOGLE } from './google-config.js'
++
++const V = 1, RSA = { name: 'RSA-OAEP', modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, HOUR = 3600e3
++const text = b => btoa(String.fromCharCode(...new Uint8Array(b))), bytes = t => Uint8Array.from(atob(t), c => c.charCodeAt(0))
++/** Where this page keeps it. A page has one identity for as long as it is open. null: it cannot be known, so nothing is kept. */
++let at
++const place = () => at !== undefined ? at : at = (() => { try { const a = current(); return { who: a?.id ?? '', store: a?.storage ?? localStorage, db: signedDb(a?.id) } } catch { return null } })()
++const bound = (id, ends) => new TextEncoder().encode(JSON.stringify([V, place().who, id, ends, GOOGLE.clientId]))          // a record that is moved to another identity, or given another end, does not open
++
++/** The database is open only for one step, so that it never stands in the way of being deleted. */
++async function keys(mode, f) {
++    const ask = r => new Promise((ok, no) => { r.onsuccess = () => ok(r.result); r.onerror = r.onblocked = () => no(r.error ?? new Error('blocked')) })
++    const r = indexedDB.open(place().db, 1); r.onupgradeneeded = () => r.result.createObjectStore('keys')
++    const d = await ask(r); d.onversionchange = () => d.close()
++    try { const t = d.transaction('keys', mode), done = new Promise((ok, no) => { t.oncomplete = ok; t.onabort = () => no(t.error) }), [got] = await Promise.all([ask(f(t.objectStore('keys'))), done]); return got } finally { d.close() }
++}
++const record = () => { try { return JSON.parse(place().store.getItem(SIGNED)) } catch { return null } }
++export const there = () => { try { return place() ? place().store.getItem(SIGNED) !== null : null } catch { return null } }
++
++export async function load() {
++    const r = there() ? record() : null
++    if (!r) { if (there()) drop(); return null }
++    try {
++        const left = r.ends - Date.now(); if (r.v !== V || typeof r.id !== 'string' || !(left > 0 && left <= HOUR)) throw 0
++        const key = await crypto.subtle.decrypt(RSA, await keys('readonly', s => s.get(r.id)), bytes(r.key))
++        const open = await crypto.subtle.importKey('raw', key, 'AES-GCM', false, ['decrypt'])
++        return { id: r.id, ends: r.ends, token: new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(r.iv), additionalData: bound(r.id, r.ends) }, open, bytes(r.data))) }
++    } catch { drop(typeof r.id === 'string' ? r.id : undefined); return null }
++}
++
++export async function save({ token, ends }) {
++    if (!place()) return null
++    try {
++        const id = crypto.randomUUID(), pair = await crypto.subtle.generateKey(RSA, false, ['encrypt', 'decrypt']), once = crypto.getRandomValues(new Uint8Array(32)), iv = crypto.getRandomValues(new Uint8Array(12))
++        const lock = await crypto.subtle.importKey('raw', once, 'AES-GCM', false, ['encrypt'])
++        const data = await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: bound(id, ends) }, lock, new TextEncoder().encode(token)), key = await crypto.subtle.encrypt(RSA, pair.publicKey, once)
++        await keys('readwrite', s => { s.clear(); return s.put(pair.privateKey, id) })          // the pair of the sign-in before this one goes
++        place().store.setItem(SIGNED, JSON.stringify({ v: V, id, ends, key: text(key), iv: text(iv), data: text(data) }))
++        tell('in'); return id
++    } catch { return null }
++}
++
++export function drop(id) {
++    if (!place()) return
++    try { if (id !== undefined && there() && record()?.id !== id) return; place().store.removeItem(SIGNED); indexedDB.deleteDatabase(place().db) } catch { /* nothing kept */ }
++    tell('out')
++}
++
++const heard = new Set(), channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('send.sgit.ai.google.signed') : null
++const tell = what => { if (place()) channel?.postMessage({ who: place().who, what }) }
++export const onChange = f => { heard.add(f) }
++const hear = what => { for (const f of heard) f(what) }
++if (channel) channel.onmessage = e => {
++    if (!place() || e.data?.who !== place().who || !['in', 'out'].includes(e.data.what)) return
++    if (e.data.what === 'out') try { place().store.removeItem(SIGNED) } catch { /* nothing kept */ }          // a copy of a tab has its own storage, and the same identity
++    hear(e.data.what)
++}
++/** An identity that signed out or ended in another tab took the record with it: the browser says so. */
++addEventListener('storage', e => { if (place() && e.newValue === null && (e.key === null || e.key.endsWith(SIGNED)) && there() === false) hear('out') })
+diff --git a/website/assets/app/google.js b/website/assets/app/google.js
+index bbe5f0f..9091a4a 100644
+--- a/website/assets/app/google.js
++++ b/website/assets/app/google.js
+@@ -1,5 +1,5 @@
+ /* google.js: a locked file in a person's own Google Drive. Sign in, save, share, fetch, take back. No script of Google is loaded, and nothing goes through a server of ours. The one permission
+- * is drive.file: the files that Send makes. The token lives in this module's memory: never in storage or a log. The bytes are locked already: this file knows no key and no file name.
++ * is drive.file: the files that Send makes. The token is in this module's memory, and encrypted in this browser until it ends (google-keep.mjs, #658): never in a log or an address. The bytes are locked already: this file knows no key and no file name.
+  * It follows our own module, drive.google.tool.sovereignweb.site/api/v0.5.0/drive.mjs, with a small window in place of a redirect, and an upload that carries on. */
+ import { GOOGLE } from './google-config.js'
+ 
+@@ -41,9 +41,36 @@ export function parseGoogleLink(input) {
+ 
+ // --- signing in ----------------------------------------------------------------------------------------------------
+ 
+-let token = null, ends = 0, waiting = null
+-const live = () => (token && Date.now() < ends - 30000 ? token : null)
++let token = null, ends = 0, waiting = null, kept = null, store = null          // kept: the id of what google-keep.mjs has of it, null when it is in this page alone. store: that module, once it is here
++/** Not with the page: who opens a file needs none of it. */
++const keeper = async () => {
++    if (!store) { const k = await import('./google-keep.mjs'); if (!store) { store = k; k.onChange(async what => { if (what === 'in') await take(); else if (kept) forget(); tellAll() }) } }
++    return store
++}
++const SIGNED = 'send.sgit.ai.google.signed'          // as in accounts.mjs
++/** Only a page whose policy lets it reach Google (policy.js) uses a kept sign-in. A closed page that has the code of sending, /use-cases/for-one-person/, never looks for one. */
++const mayKeep = !!document.querySelector('script[data-connect*="https://www.googleapis.com"]')
++const anyKept = () => { try { return mayKeep && [localStorage, sessionStorage].some(s => Object.keys(s).some(k => k.endsWith(SIGNED))) } catch { return false } }
++const forget = () => { token = null; ends = 0; me = null; kept = null }
++/** The token, while it may be used. When another tab signed out, what was kept is gone, and then this page forgets it too, also a page that slept and heard nothing. */
++function live() {
++    if (token && kept && store?.there() === false) forget()
++    if (token && Date.now() >= ends - 30000) { if (kept) store.drop(kept); forget() }
++    return token
++}
+ export const isSignedIn = () => !!live()
++/** When this sign-in ends, for the page to say, or null. */
++export const until = () => live() && new Date(ends)
++
++/** A sign-in that this browser kept from another page. One of this page is never changed by another tab: a file that began in one Drive would be shared in another. */
++async function take() { const k = await (await keeper()).load(); if (k && !live() && k.ends - 30000 > Date.now()) { ({ token, ends } = k); kept = k.id; me = null } }
++/** Has this browser a sign-in? Known when this is done. Every request waits for it. */
++export const ready = configured() && anyKept() ? take().catch(() => {}) : Promise.resolve()
++const changed = new Set(), tellAll = () => { for (const f of changed) f() }
++/** f() after another tab signed in or out. */
++export const onChange = f => { changed.add(f) }
++// A page with no sign-in has not loaded google-keep.mjs. The browser tells it when another tab kept one, and take() finds out whether it is of this identity.
++if (configured() && mayKeep) addEventListener('storage', e => { if (e.newValue && e.key?.endsWith(SIGNED) && !live()) take().then(tellAll, () => {}) })
+ 
+ /**
+  * Call it straight from a click: a browser blocks a window that opens later. Google's page can cut the tie between the
+@@ -62,7 +89,7 @@ export function signIn({ onClosed = () => {}, another = false } = {}) {
+         const channel = new BroadcastChannel('send.sgit.ai.google.' + state)
+         const look = setInterval(() => { if (win.closed) { clearInterval(look); onClosed() } }, 700)
+         const late = setTimeout(() => end(new GoogleError('late', 'Google did not answer in time. Sign in again.')), PATIENCE)
+-        const end = err => { clearInterval(look); clearTimeout(late); channel.close(); waiting = null; if (err) reject(err); else resolve() }
++        const end = err => { clearInterval(look); clearTimeout(late); channel.close(); waiting = null; if (err) return reject(err); const mine = token; (mayKeep ? keeper().then(k => k.save({ token, ends })) : Promise.resolve(null)).catch(() => null).then(id => { if (token === mine) kept = id; else if (id) store.drop(id); resolve() }) }          // signed out in the meantime: then it is not kept
+         waiting = end
+         channel.onmessage = e => {
+             const m = e.data || {}
+@@ -79,14 +106,14 @@ function keep(m) {
+     if (!m.error && got.some(s => s !== SCOPE)) { if (m.token) revoke(m.token); fail('wide', 'Google gave more access than we asked for. We refused it and gave it back. Nothing was sent.') }        // /google/ gives it back too
+     if (m.error || !m.token) fail('refused', `Google did not sign you in${/^[a-z_]{1,40}$/.test(m.error || '') ? ` (${m.error})` : ''}. Try again.`)
+     if (!got.length) { revoke(m.token); fail('narrow', 'Google did not give the permission to save a file, so Send cannot use your Drive. Sign in again, and agree to it.') }
+-    token = m.token; me = null
++    token = m.token; me = null; kept = null
+     ends = Date.now() + Math.min(Number(m.expires) || 3600, 3600) * 1000
+ }
+ 
+ const revoke = t => fetch(GOOGLE.revoke, { method: 'POST', credentials: 'omit', body: new URLSearchParams({ token: t }) }).then(r => r.ok, () => false)
+ 
+ // Sign out only forgets; a revoke ends Send everywhere (#511), so it is removeSend(), its own button
+-export function signOut() { token = null; ends = 0; me = null }
++export function signOut() { forget(); if (store) store.drop(); else if (anyKept()) keeper().then(k => k.drop()) }
+ export async function removeSend() { const t = token; signOut(); return t ? revoke(t) : false }
+ 
+ // --- what Google answers -------------------------------------------------------------------------------------------
+@@ -95,10 +122,11 @@ const OFFLINE = 'Google could not be reached. Check your connection and try agai
+ 
+ /** What to say of a bad answer, and trying again after a 5xx: google-help.js, loaded only then (issue 473). */
+ const help = () => import('./google-help.js').catch(() => fail('offline', OFFLINE))
+-async function refusal(r) { if (r.status === 401) token = null; return new GoogleError(...await (await help()).refusal(r)) }
++async function refusal(r) { if (r.status === 401) { if (kept) store.drop(kept); forget() } return new GoogleError(...await (await help()).refusal(r)) }
+ const twice = async (ask, how) => { const r = await ask(); return how && r.status > 499 ? (await help()).again(r, ask, how) : r }
+ 
+ async function call(url, { headers = {}, again, ...init } = {}) {
++    await ready
+     const t = live()
+     if (!t) fail('signed-out', 'Your sign-in with Google has ended. Sign in again.')
+     let r
+@@ -169,13 +197,16 @@ export async function photoOf(address) {
+ /** What the file is called in the person's Drive. It says nothing about what is inside. */
+ export const driveName = (now = new Date()) => `Send, encrypted file, ${now.toISOString().slice(0, 10)}`
+ 
++/** What says that Send made a file, for a list of the files of one Drive (#657). Only this app reads it. A label, and never a reason to trust or to open a file. */
++const MARK = { kind: 'send-file', v: '1' }
++
+ /** Save locked bytes in the person's Drive, piece by piece. After a lost connection it asks Google how much it has, and carries on from there.
+  *  onProgress(n, all, lost): n is what this browser has given to the network, and after each piece what Google says it has. */
+ export async function put(bytes, { onProgress = () => {}, signal } = {}) {
+     const total = bytes.length
+     if (total > MAX_BYTES + ROOM) fail('large', 'This way takes files of up to 100 MB for now.')
+     const name = driveName(), { wire } = await import('./wire.js')          // not with the page: opening needs none of it
+-    const start = await call(`${GOOGLE.upload}/files?uploadType=resumable&fields=id,sha256Checksum`, { ...asJson('POST', { name, mimeType: 'application/octet-stream' }), signal, again: { signal, wait: () => onProgress(0, total, 'google') } })          // a start that arrived twice makes no file: only its bytes do
++    const start = await call(`${GOOGLE.upload}/files?uploadType=resumable&fields=id,sha256Checksum`, { ...asJson('POST', { name, mimeType: 'application/octet-stream', appProperties: MARK }), signal, again: { signal, wait: () => onProgress(0, total, 'google') } })          // a start that arrived twice makes no file: only its bytes do
+     const session = start.headers.get('Location') || ''       // it works with no token, so it is treated like one
+     if (!session.startsWith(new URL(GOOGLE.upload).origin + '/')) fail('refused', 'Google did not say where to send the file. Try again.')
+     let at = 0, asking = false, failures = 0, last = false          // last: the end of the file was on its way at least once, so the file can be there
+diff --git a/website/assets/app/login-drive.js b/website/assets/app/login-drive.js
+index 389be95..5c83ecb 100644
+--- a/website/assets/app/login-drive.js
++++ b/website/assets/app/login-drive.js
+@@ -13,6 +13,7 @@ const DRIVE_RISK = 'Kept in your Google Drive, Google can read it, and so can wh
+ const driveOn = async () => GOOGLE.identities === true && !!GOOGLE.clientId
+ async function driveTools() {
+     const [google, F, D, { loadApi }] = await Promise.all([import('./google.js'), import('./identity-file.mjs'), import('./drive-identity.mjs'), import('./api.js')])
++    await google.ready          // a sign-in that this browser kept: then no window opens (#658)
+     if (!google.isSignedIn()) await google.signIn({})
+     return { google, F, D, send: await loadApi() }
+ }
+diff --git a/website/assets/app/send-google.js b/website/assets/app/send-google.js
+index a57cfac..9c6ece0 100644
+--- a/website/assets/app/send-google.js
++++ b/website/assets/app/send-google.js
+@@ -102,5 +102,6 @@ export function googleWay({ send, cfg, el, again, redraw = () => {} }) {
+             h('p', { class: 'muted' }, 'Do you want to do it later? Open your Google Drive, find ', h('span', { class: 'mono' }, name), ', stop sharing it, and delete it. It is in ', h('a', { href: '/sent/' }, 'the list of what you sent'), ', on this device.')]
+     }
+     drawTop()      // "Sign in" is in the bar from the start
++    const anew = () => { redraw(); draw() }; google.ready.then(() => { if (google.isSignedIn()) anew() }); google.onChange(anew)          // a sign-in that this browser kept, and another tab that signed in or out (#658)
+     return { MOST: google.MAX_BYTES, radio, show, send: sendIt, canSend: google.canSend, signedIn: google.isSignedIn, signIn }
+ }
+diff --git a/website/lang/pt/learn-security-drive.json b/website/lang/pt/learn-security-drive.json
+index 9b032e5..aeb76ab 100644
+--- a/website/lang/pt/learn-security-drive.json
++++ b/website/lang/pt/learn-security-drive.json
+@@ -10,7 +10,7 @@
+  "The": "A",
+  "The encrypted file, its size and the date, in your Drive under a name that says nothing about it. It also sees who fetches it: their internet address and the time": "O ficheiro encriptado, o tamanho e a data, no teu Drive com um nome que não diz nada sobre ele. Também vê quem o vai buscar: o endereço de internet e a hora",
+  "The encrypted file. Only the key opens it": "O ficheiro encriptado. Só a chave o abre",
+- "The sign-in is kept in the memory of the page, never in storage, and it ends within the hour. To disconnect makes the page forget it at once; at Google it ends by itself within the hour. \"Remove Send from my Google account\" ends the permission of Send on every device. Google brings it back in an address of": "A sessão fica na memória da página, nunca guardada, e acaba dentro de uma hora. Desligar faz a página esquecê-la logo; no Google acaba sozinha dentro de uma hora. \"Tirar o Send da minha conta Google\" acaba com a permissão do Send em todos os aparelhos. O Google trá-la de volta num endereço de",
++ "The sign-in is kept in this browser, encrypted with a key of this browser that cannot be copied out, for up to an hour, and deleted when you sign out. So a reload and the other pages of Send have it too. Every page of send.sgit.ai shares one storage in your browser. The pages that keep secrets (Secret, Keys, Contacts, Tools) do not load the code for Google and cannot reach Google, so they never use your sign-in. A fault in any page of this site could. To disconnect makes this browser forget it at once, in every tab of this identity; at Google it ends by itself within the hour. \"Remove Send from my Google account\" ends the permission of Send on every device. Google brings it back in an address of": "A sessão fica guardada neste navegador, encriptada com uma chave deste navegador que não se pode copiar para fora, no máximo uma hora, e é apagada quando sais. Assim continua depois de recarregar, e nas outras páginas do Send. Todas as páginas de send.sgit.ai partilham o mesmo armazenamento no teu navegador. As páginas que guardam segredos (Segredo, Chaves, Contactos, Ferramentas) não carregam o código do Google nem lhe conseguem chegar, por isso nunca usam a tua sessão. Uma falha em qualquer página deste site podia usá-la. Desligar faz este navegador esquecê-la logo, em todos os separadores desta identidade; no Google acaba sozinha dentro de uma hora. \"Tirar o Send da minha conta Google\" acaba com a permissão do Send em todos os aparelhos. O Google trá-la de volta num endereço de",
+  "The threat model": "O modelo de ameaças",
+  "Two secrets that must not be confused": "Dois segredos que não se podem confundir",
+  "We": "Nós",
+diff --git a/website/lang/pt/send-drive.json b/website/lang/pt/send-drive.json
+index 70a919f..3560d7b 100644
+--- a/website/lang/pt/send-drive.json
++++ b/website/lang/pt/send-drive.json
+@@ -26,6 +26,7 @@
+  "Send is removed from your Google account, on every device.": "O Send foi tirado da tua conta Google, em todos os aparelhos.",
+  "Sign in with Google first.": "Entra primeiro com o Google.",
+  "Sign in with Google once more, in the small window.": "Entra outra vez com o Google, na janela pequena.",
++ "Signed in on this browser until {}, or until you disconnect.": "Sessão aberta neste navegador até às {}, ou até desligares.",
+  "Signed in with Google": "Entraste com o Google",
+  "Stopped, but Google could not be reached any more. Look for \"{}\" in your Drive, and delete it if it is there. Nobody has a link to it.": "Parado, mas já não conseguimos chegar ao Google. Procura \"{!}\" no teu Drive, e apaga-o se lá estiver. Ninguém tem um link para ele.",
+  "Stopped, but we could not remove the encrypted file. It is in your Drive, as \"{}\". Delete it there. Nobody has a link to it.": "Parado, mas não conseguimos tirar o ficheiro encriptado. Está no teu Drive, com o nome \"{!}\". Apaga-o lá. Ninguém tem um link para ele.",
+@@ -42,7 +43,7 @@
+  "This stops the sharing and puts the encrypted file in the bin of your Drive. It cannot undo a copy that somebody already has.": "Isto acaba com a partilha e põe o ficheiro encriptado no lixo do teu Drive. Não desfaz uma cópia que alguém já tenha.",
+  "This way takes files of up to 100 MB for now.": "Por agora, desta maneira vão ficheiros até 100 MB.",
+  "This way takes files of up to {} for now, and this one is {}.": "Por agora, desta maneira vão ficheiros até {}, e este tem {}.",
+- "To disconnect removes no file, and changes nothing on your other devices.": "Desligar não tira nenhum ficheiro, e não muda nada nos teus outros aparelhos.",
++ "To disconnect removes no file, and changes nothing on your other devices. It counts for every tab of this identity.": "Desligar não tira nenhum ficheiro, e não muda nada nos teus outros aparelhos. Vale para todos os separadores desta identidade.",
+  "Use another account": "Usar outra conta",
+  "Waiting for the Google window…": "À espera da janela do Google…",
+  "We put the encrypted file in the bin of your Drive.": "Pusemos o ficheiro encriptado no lixo do teu Drive.",
+diff --git a/website/pages/admin/drive-check/index.html b/website/pages/admin/drive-check/index.html
+index 815a84c..2402147 100644
+--- a/website/pages/admin/drive-check/index.html
++++ b/website/pages/admin/drive-check/index.html
+@@ -8,7 +8,7 @@ policy: [server, drive]
+ <div class="h-wrap h-admin">
+ <div class="h-admin__top"><h1>Drive on a second device</h1>
+ <p class="h-lead">Sign in with Google, and this page lists the files that Send made in your Google Drive. Use it on a device where you did not send them: if they are listed, Send can find an identity kept in Drive there too.</p>
+-<p>It asks for the same one permission as sending through Drive: only the files that Send makes. It changes nothing, and it keeps nothing.</p>
++<p>It asks for the same one permission as sending through Drive: only the files that Send makes. It changes nothing. Your sign-in is kept in this browser, encrypted, for an hour at most.</p>
+ <p class="h-btns"><button class="h-btn" id="trial-sign-in" type="button">Sign in with Google</button></p>
+ <p id="trial-says" class="progress" role="status"></p>
+ <ul id="trial-files"></ul>
+diff --git a/website/pages/learn/security/index.md b/website/pages/learn/security/index.md
+index a2e18d0..ab06eb1 100644
+--- a/website/pages/learn/security/index.md
++++ b/website/pages/learn/security/index.md
+@@ -57,7 +57,7 @@ This site is static files on GitHub Pages: it has no way to receive a request bo
+ | Send, in your browser | One permission, to the files that Send made. With it, Send cannot see the rest of your Drive. It asks Google for your name, email address and photo, to show them to you on this page only. We never get them, and the page forgets them when it closes |
+ | Anyone with the link, or with the address in the picture | The encrypted file. Only the key opens it |
+ 
+-The sign-in is kept in the memory of the page, never in storage, and it ends within the hour. To disconnect makes the page forget it at once; at Google it ends by itself within the hour. "Remove Send from my Google account" ends the permission of Send on every device. Google brings it back in an address of [a small page of ours](/google/), which takes it out of the address before it does anything else. The file stays in your Drive until you remove it. **Take it back** stops the sharing first, and then puts the file in the bin.
++The sign-in is kept in this browser, encrypted with a key of this browser that cannot be copied out, for up to an hour, and deleted when you sign out. So a reload and the other pages of Send have it too. Every page of send.sgit.ai shares one storage in your browser. The pages that keep secrets (Secret, Keys, Contacts, Tools) do not load the code for Google and cannot reach Google, so they never use your sign-in. A fault in any page of this site could. To disconnect makes this browser forget it at once, in every tab of this identity; at Google it ends by itself within the hour. "Remove Send from my Google account" ends the permission of Send on every device. Google brings it back in an address of [a small page of ours](/google/), which takes it out of the address before it does anything else. The file stays in your Drive until you remove it. **Take it back** stops the sharing first, and then puts the file in the bin.
+ 
+ ## Two secrets that must not be confused
+ 

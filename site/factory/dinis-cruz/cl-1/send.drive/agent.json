@@ -21,23 +21,18 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "The plans for 658 and 657 are posted on their issues by cl-1.send.conductor. The code of 658 waits for security",
+  "state": "658 is built and tested on this machine. Security reads the code (658-code.patch). The sentences about the shared sign-in go to cl-1.send.conductor first",
   "waiting_on": [
-    {
-      "what": "the joiner review",
-      "who": "cl-1.jml@dinis",
-      "since": "2026-12-28T11:52Z"
-    },
     {
       "what": "the licence, before anything is written in Issues__Send or in the repository of the site",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-28T11:52Z"
     },
     {
-      "what": "the reading of the plan for 658, before any code",
+      "what": "the reading of the code for 658 (the plan was read: sound)",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-28T11:54Z"
+      "since": "2026-12-28T12:18Z"
     }
   ],
-  "updated": "2026-12-28T11:55Z"
+  "updated": "2026-12-28T12:18Z"
 }
