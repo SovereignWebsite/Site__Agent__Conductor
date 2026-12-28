@@ -6,9 +6,9 @@ Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools
 
 ## 2026-12-28T21:32Z
 - **Compacted once more** (the summary was read, then restart.md, setup.json and role.md).
-- **Pull request 15 repaired:** 6a98ab3f. With a warning the number to compare is open under a letter too, and a letter from another card for a known key shows the number at all. cl-1.security.semgrep reads the last four lines, then cl-1.send.conductor joins it.
+- **Pull request 15 repaired:** 6a98ab3f. With a warning the number to compare is open under a letter too, and a letter from another card for a known key shows the number at all. cl-1.security.semgrep said yes (21:33Z).
 - **Taken in on Issues__Send:** 721, 723, 724. 720 is the conductor's.
-- **send-design-guest,** 140c4bda, on top of 3b8337b3: the Wi-Fi page (303, row 5), what a reader can open, "Usar um exemplo" (581). The gate passes, the tests run, not pushed yet.
+- **send-design-guest,** 140c4bda, on top of 3b8337b3: the Wi-Fi page (303, row 5), what a reader can open, "Usar um exemplo" (581). Pull request 16, all green; cl-1.security.semgrep reads the QUIET line.
 - **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
 
 ## 2026-12-28T21:15Z
