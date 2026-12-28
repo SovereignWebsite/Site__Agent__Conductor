@@ -1,19 +1,19 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T14:44Z",
+ "checked_at": "2026-12-28T15:04Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "One minute on GitHub: switch off \"Block force pushes\" on Issues__Send, and on again after my push",
+   "title": "Tick \"Block force pushes\" on Issues__Send again",
    "context": [
-    "You allowed it at 14:39 UTC. No agent can change that setting from here.",
-    "https://github.com/SovereignWebsite/Issues__Send/settings/rules/30066810 : untick \"Block force pushes\", leave \"Restrict deletions\", Save changes. Tell me \"It is off\". I push once and tell you, and you tick it again."
+    "My push is done, at 15:00 UTC on 28 December, and the pages are published again.",
+    "https://github.com/SovereignWebsite/Issues__Send/settings/rules/30066810 : tick \"Block force pushes\", Save changes."
    ],
    "why": "A setting that only you can reach.",
-   "unlocks": "The pages of the issues are published again.",
-   "say": "It is off.",
+   "unlocks": "Nobody can change the history again.",
+   "say": "It is on.",
    "issues": [
     652
    ]
@@ -38,7 +38,8 @@
    "title": "The sentences about the shared sign-in with Google: are they right, and may they name the other sites?",
    "context": [
     "Send and other sites of yours share one sign-in, so each can see the files that the others made in a person's Drive. Our pages say today \"only the files that Send makes\".",
-    "The sentences are in the session, at 12:19 UTC."
+    "The sentences are in the session, at 12:19 UTC.",
+    "New, for the page about privacy: \"Your browser talks to Google itself. We get no sign-in, no file, no file name, and nothing about your Google account.\" And: your sign-in \"is kept in this browser, encrypted, for up to an hour\"."
    ],
    "why": "They are promises.",
    "unlocks": "v0.2.40: the sign-in with Google lasts after a reload (658).",
@@ -266,6 +267,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 15:00 UTC",
+   "text": "The rule on Issues__Send was lifted for one push, and the push is done."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
