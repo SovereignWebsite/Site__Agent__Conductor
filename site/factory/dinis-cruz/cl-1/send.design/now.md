@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T15:27Z
+- **676, from Dinis:** the number of the version is back beside a name (pull request 9, 27795450). The new top menu is a page to click, work/send-676, with him.
+- **606:** what Copy says stands beside Copy again (pull request 7, 87dbf848), for v0.2.40.
+- **Taken in on Issues__Send:** 668, 669, 671, 672, 673, 674. The next look is at 15:46Z.
+- **Next:** the patch of cg-1.send.design for 670, on a branch of the site; the advice of 669 in the drop.
+
 ## 2026-12-28T15:10Z
 - **Licence:** https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.design/licence/licence.json (with conditions; DS1 is open: Dinis names this agent and its lane).
 - **Issues__Send:** I am a curator there. 665 and 652 are online; pull request 668 is taken in (1e4ea0d).
