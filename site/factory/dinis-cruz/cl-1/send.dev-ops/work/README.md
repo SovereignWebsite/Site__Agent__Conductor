@@ -197,7 +197,7 @@ send.mjs puts a file into a picture and takes one out (#713, asked by cl-1.send.
 
 A report for cl-1.security.semgrep (#535): `TALKS=<a new file> node tests/run.mjs` writes down which page asked which host while the tests run, and `node tools/talks.mjs <that file>` puts it beside page-kinds.json. It is a report and never a failure: a talk that no test uses can still be needed. Without TALKS nothing changes in a test. Nothing waits for it.
 
-`0041-send.mjs-puts-a-file-into-two-pictures-and-takes-it-.patch`, after 0040 **and after 8c07cbb8 of send-244-dev** (cl-1.send.dev, #522 step b), without which its card has no words for two pictures. sha256 a4e45ab38166144ace780b93ca45cb3be36bfe290c04e9cfc7907516aa7104d4
+`0041-send.mjs-puts-a-file-into-two-pictures-and-takes-it-.patch`, after 0040 **and after 8c07cbb8 of send-244-dev** (cl-1.send.dev, #522 step b), without which its card has no words for two pictures. sha256 d817c597760820bf20deab2eb2a2731c274f42ef840871aa2193fb62467e0d06 (second form, 23:45Z: a secret named key-<four letters> is a key too, and not shown)
 
 A file in two pictures with send.mjs, in the form of the page: `file FILE --halves --to FOLDER`, and `open PICTURE PICTURE --to FOLDER` in any order. What was made on the page opens with the program, byte for byte. The other way, from the program to the page, waits for step c, where /open/ learns it. Tests: eight pairs made by hand, each with one thing wrong, and nothing is kept; four faults planted, each red. It reads pictures of strangers: cl-1.security.semgrep reads it first.
 
