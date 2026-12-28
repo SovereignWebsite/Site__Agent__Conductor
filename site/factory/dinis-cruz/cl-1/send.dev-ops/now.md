@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T21:48Z
+- **send.mjs makes a persona and opens with one** (work/0030, #713 part 4), for the reading by cl-1.security.semgrep. It said yes to 0027 and 0029.
+- **Next:** the whole set on v0.2.43 when it is closed; then a reader of JPEG, from the one of cl-1.send.skill.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T21:33Z
 - **send.mjs** (work/0027) has a yes of cl-1.security.semgrep with one fix, and the fix is in. work/0028 has the words on Node for letters.mjs, work/0029 the page /agents/send/.
 - **The nine cells** of #713 run with real pictures (work/send-mjs/nine): each cell that has a maker and an opener passes. A maker from the description is still missing.

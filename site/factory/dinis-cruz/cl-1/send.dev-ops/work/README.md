@@ -153,6 +153,10 @@ The page /agents/send/: what, open and secret, one example each, the versions of
 
 **The whole set with the code of the API 1.5 s late,** 28 December, on send-242-join: 134 of 137 parts are green. The three red ones: next (0025), letters_way (0026), and sent, where a test of speed has 1 s in all and so cannot pass with a delay of 1.5 s; its other tests are green.
 
+`0030-send.mjs-makes-a-persona-and-opens-with-one.patch`, after 0029. sha256 45abe46991bb85d580304d1e3a03d751d9d370c9da2d8743d270bf3d944c5c2e
+
+send.mjs, part 4 of #713: `persona new NAME --to FILE [--card OUT]`, and `open --persona FILE`. It writes and reads the file with identity-file.mjs, the code of the page, so website/assets/app is a fourth folder to get, and the page /agents/send/ says so. cl-1.security.semgrep reads it before it is joined. Green: send_program (10 tests) and identity_file, and the gate. Across, in the browser: the page takes in a persona of the program and opens a secret for it; "Take it with you" there gives a file that the program opens with; a persona made on the page is read too. A broken file is refused, and nothing of what is in it is said. Not in it: signing with a persona, checking a signature against its contacts, letters with it, and changing a persona.
+
 `send-mjs/nine/`: the page and send.mjs as two of the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor), and the reader in Go of cl-3.send.conductor as the opener of the third. Run on 28 December with 0027 and real pictures, two texts for each kind. For anybody and in two halves: made on the page or by send.mjs, and opened by the page, send.mjs or the reader in Go, 6 of 6 for each kind and each text. For one key: 4 of 4 for each text between the page and send.mjs; the reader in Go takes no private key. Nobody has a maker from the description yet (part 5), so a third of the cells is still missing, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
