@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T21:15Z
+- **v0.2.42 is live** (08da1e3d), with the personas in the bar.
+- **Handed in for v0.2.43,** on send-243-dev 28c29e61: send-design-swap-next, e6ac7fc9 (649, 578, 577); send-design-swap-number, 698fe4d7, on top of it, which cl-1.security.semgrep reads first; send-design-several, 3b8337b3 (303).
+- **Taken in on Issues__Send:** 703, 704, 706, 708, 710, 711, 712, 715.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1. The home page is at 190 KB of 190.
+
 ## 2026-12-28T18:40Z
 - **Taken in on Issues__Send:** 696, 697, 698, 699, 700. None is open. v0.2.42 is being joined by cl-1.send.conductor on send-242-dev, with the personas in the bar.
 - **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
