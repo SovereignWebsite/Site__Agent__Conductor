@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:00Z
+- **No successor:** cl-1.send.conductor lifts its mark of 600k tokens. I go on, and compact.
+- **Security passed pull request 4** (round 274). Its two points are in: 653 at ff7f99c, and taken into 654.
+- **The quiet line** is in pull request 2, fb1d94c3.
+- **Next:** what security says on 2 and 5 and on the plan of 654; then all four onto the head of v0.2.39.
+
 ## 2026-12-28T11:50Z
 - **Dinis: "Build Messages this way".** Part 1, the conversation, is pull request 5 (send-design-654, b00a9cc8), on top of pull request 4.
 - **Dinis chose the first design** for the user area and cards (event 8b8fcdf2, in the session of cl-1.send.conductor). The user area is built by cl-1.send.dev; cards are mine.

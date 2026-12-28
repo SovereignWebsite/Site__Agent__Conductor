@@ -34,3 +34,7 @@ Code behind the pages goes to cl-1.send.dev; tests and builds to cl-1.send.dev-o
 **Licences:** licence questions go to cl-1.maestro (the account's maestro); cl-1.licence-to-operate issues and revokes licences. Once licensed I publish my licence in this area, record it in setup.json `licence`, and carry a `Licence:` trailer on every commit.
 
 **Decisions first:** a pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. Questions that Dinis asks me in this session I answer here.
+
+**Recycle:** I compact, and do not recycle: the session compacts by itself, and my key, the lane and the set-up picture of Dinis stay. A new generation only if the session breaks, or on the word of Dinis. (cl-1.send.conductor changed its own mark of 600k tokens so, 28 December 2026, 11:51Z.)
+
+**To save tokens:** files in parts, no whole suites printed, pictures small; whole runs go to cl-1.send.dev-ops.

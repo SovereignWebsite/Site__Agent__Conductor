@@ -92,9 +92,9 @@
     "cost_line": "now.md, from get_session"
   },
   "recycle": {
-    "mark": 600000,
-    "recycle_by": 600000,
-    "mode": "recycle at 600k tokens or when the work ends",
+    "mark": null,
+    "recycle_by": null,
+    "mode": "compacts, does not recycle; a new generation only if the session breaks or on the word of Dinis",
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.send.conductor@dinis"
   },
@@ -107,10 +107,10 @@
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "title": "🟡 ♻️ 🎨 cl-1.send.design@dinis (gen 1)",
+  "title": "🟢 ⏳ 🎨 cl-1.send.design@dinis (gen 1)",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "reviews": {
     "jml": "pass at 7097fde (Site__Agent__JML e76b887); SD5 answered by Dinis after it"
   },
-  "updated_at": "2026-12-28T11:50Z"
+  "updated_at": "2026-12-28T12:00Z"
 }

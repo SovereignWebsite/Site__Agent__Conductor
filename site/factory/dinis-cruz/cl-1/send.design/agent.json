@@ -21,13 +21,8 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "At the mark of 600k tokens: the hand-over is in restart.md, and generation 2 is asked for",
+  "state": "Four pull requests for the site are open (645, 649, 653, 654) and wait for security and for the head of v0.2.39",
   "waiting_on": [
-    {
-      "what": "generation 2",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-28T11:50Z"
-    },
     {
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
@@ -44,5 +39,5 @@
       "since": "2026-12-28T11:50Z"
     }
   ],
-  "updated": "2026-12-28T11:50Z"
+  "updated": "2026-12-28T12:00Z"
 }
