@@ -35,6 +35,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 20:47Z: #577 F3 closed (PR #715). No PR in review now; working on #303 row 5.
 - 21:06Z: #303 row 5 handed in as PR #721 (patch for send-242-join, 42 KB source; helper 203,994 tokens; gate and test_cases checked by me). Next: row 9 (security report page), same way.
 - 21:20Z: #303 row 5 taken in (c703f17, PR #721). Reviewer adds a question 'What if they have no internet yet?'. Row 9 helper still working.
+- 21:33Z: #303 row 9 handed in as PR #725 (patch after row 5; helper 261,482 tokens; gate and test_cases checked by me). Found: map's row 9 only partly right (picture and Drive need no key).
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
