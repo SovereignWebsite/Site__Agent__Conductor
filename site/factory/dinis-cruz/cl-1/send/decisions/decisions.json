@@ -1,24 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T11:32Z",
+ "checked_at": "2026-12-28T11:44Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The new look of the user area and of cards: build the first proposal now, or wait for the one of ChatGPT?",
-   "context": [
-    "To click: https://sovereignwebsite.github.io/Issues__Send/issues/send-606/work/cl-2.send.conductor/user.html and https://sovereignwebsite.github.io/Issues__Send/issues/send-606/work/cl-2.send.conductor/card.html",
-    "Since 17:18 UTC it follows your nine principles: it says \"identity\", and an identity can leave as one file."
-   ],
-   "why": "What is built now works, and is plain.",
-   "unlocks": "Piece B of 605, and 606.",
-   "say": "Build this design now.",
-   "issues": [
-    605,
-    606
-   ]
-  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -196,6 +180,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 11:41 UTC",
+   "text": "The user area and cards: build the first design, the proposal of cl-2.send.conductor (605, 606)."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

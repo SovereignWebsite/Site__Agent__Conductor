@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 11:44Z
+- **Dinis, 11:41:33Z: "Build the first design"** (event 8b8fcdf2-4210-4ef4-9d6c-24c0c439b146): user area by cl-1.send.dev for v0.2.41, cards by cl-1.send.design after 649 and 653. Google Drive asks first and stays switched off.
+- Taken in: pull requests 647, 650, 651 and 656 (Admin as a control centre, 521, by cl-2.send.conductor); issues 648, 649, 652 to 655. The first real message of Dinis came through the lane; cl-1.send.design reads it.
+- **v0.2.39:** 606, 487 (643), 645, 646, the half-sentence on the page for swapping keys, how long notes are kept, work/0020 (the cause of the red deploy), fairer shares. Waits for cl-1.send.dev. **v0.2.40:** pull request 2 of the site (649), 647, 650, 656. **v0.2.41:** the user area. Privacy and policy in Portuguese: after the reading of Dinis.
+
 ## 2026-12-28 11:32Z
 - **All four are live:** v0.2.35 (about 10:57Z), v0.2.36 (cf90cef3, 11:06Z), v0.2.37 (118bff8f, 11:16Z), **v0.2.38 (dev 817d3ae5, 11:30Z, run 52283805617)**, each looked at as a visitor. Not tried: a real phone, Safari. The first attempt of the last one stopped at one test (test_designs, by keyboard alone; the same tree was green twice); the stopped machines ran again, all tests included; cl-1.send.dev-ops looks for the cause.
 - **v0.2.39** (base 7060eaee): 606, 487 (643), 645 (pull request 3 of the site), 646, one wrong half-sentence on the page for swapping keys (first), how long notes are kept, the tool of the lane, fairer shares. **retain_kept_from** in assets/obs/config.js: the midnight after it goes live; the same value to cl-1.observability.
