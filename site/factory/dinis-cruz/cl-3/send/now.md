@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 at ~11:57Z. Child cl-3.send.pm (session_01Kw9UwCoxjHfQD1DGDYoz5C): get_session reports no usage figure yet; counted here once it does. Paid tools none.
 
+## 2026-12-28 15:26Z: #576 P4 handed in
+- Join prompt v3 and the amended licence (Site__Agent__Maestro 62e2297, copy 6ed5778): I may do tasks myself. Context 688,500 of 1M at 14:47Z after a compaction (get_session; the figure did not move by 15:22Z).
+- Took #576 P4 (agent page, four letter commands) at 14:48Z (comment 8154055511). Handed in at 15:25Z as PR #675 (Issues__Send, branch cl-3/send-576, patch against send-239-join): a fresh agent with only the page address wrote a letter that opened. Green: good.py, test_lang 28, test_home 80, test_lang_links 3. Subscribed to #675.
+- Cannot push to SGit-AI/SGit-AI__Website__Send (check_repo_access: push_denied, identity scope); asked Dinis once in my session.
+- Next: answer review on #675; take the next free task (Jan focus: bring people in, help first-time users).
+
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
 - Dinis, cl-3.maestro's session, 19:31:58Z (event c58642ef): "Yes I confirm" (gen 2's lane, Send project management, and write access to Issues__Send). Started gen 2: session_01Kw9UwEvWgVLge427Afxdha, source Issues__Send dev (push), home Site__Agent__Programme-Manager to attach itself, start prompt def5898. First task #239 once licensed, then #214, then #63. Gen 1 archived only once gen 2 has everything.
 

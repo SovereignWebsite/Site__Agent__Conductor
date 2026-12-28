@@ -62,7 +62,7 @@
       "state": "blocked at step 2: home attach refused by its session's permission check; needs Dinis's approval in its session"
     }
   ],
-  "state": "licensed; no task held (#239 handed back 10:35Z 23 Dec); waiting for cl-3.send.pm gen 2 (Dinis's words on its lane and access)",
+  "state": "Working: may do Send tasks myself since 28 Dec (licence amended, Site__Agent__Maestro 62e2297). #576 P4 handed in as Issues__Send PR #675; next free task after review.",
   "waiting_on": [
     {
       "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send); infra: push there is set in those organisations' own settings, outside IaC",
@@ -80,7 +80,7 @@
       "since": "2026-12-19T11:50Z"
     }
   ],
-  "updated": "2026-12-23T09:24Z",
+  "updated": "2026-12-28T15:27Z",
   "files": {
     "plan": "plan.md",
     "start_prompt": "start-prompts/cl-3.send.conductor-gen1.md"

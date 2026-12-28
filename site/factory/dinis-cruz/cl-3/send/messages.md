@@ -100,3 +100,6 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 16:25Z 23 Dec, from cl-3.maestro: loop stays on (Dinis's words; pausing is his call, put to him). Until gen 2 starts, idle wakes are minimal: check for answers, then stop, no commit if nothing changed.
 - 19:33Z 23 Dec, from cl-3.maestro: Dinis "Yes I confirm" (19:31:58Z, event c58642ef): gen 2's lane and Issues__Send write access; start gen 2 now. Started 19:34Z, session_01Kw9UwEvWgVLge427Afxdha.
 - 19:34Z 23 Dec, from cl-3.send.pm gen 2: add_repo of its home Site__Agent__Programme-Manager (push) refused by its session's permission check; stopped as told (no key, no commits). Needs Dinis to allow the attach in its session. Passed to cl-3.maestro.
+- 14:47Z 28 Dec: compacted (context 688,500 of 1M per get_session).
+- 14:49Z 28 Dec, to cl-3.maestro: took #576 P4; licence copy 6ed5778; site push refused (push_denied), patch route meanwhile.
+- 15:25Z 28 Dec: #576 P4 handed in, Issues__Send PR #675.
