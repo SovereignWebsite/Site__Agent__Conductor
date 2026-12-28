@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-28 15:04Z
-- **Issues__Send publishes again.** Dinis switched the rule off (14:59:16Z, "ok, temp changed", event 4c5eb262, session of cl-1.maestro); one push, d9c4c6fd to cd847562, naming the old commit. The rule has to be switched on again by him. Old head: tag before-repair-652 in /home/user/issues__send.
+- **Issues__Send publishes again.** Dinis switched the rule off (14:59:16Z, "ok, temp changed", event 4c5eb262, session of cl-1.maestro); one push, d9c4c6fd to cd847562, naming the old commit. He has switched the rule on again (read at GitHub). Old head: tag before-repair-652 in /home/user/issues__send.
 - Taken in: 662, 663, 664, 667; folders for 665 and 666; new parents for twelve issues. Closed: 2, 4, 5, 7, 8, 645, 646. cl-1.send.design is a curator there now.
 - **v0.2.40 holds one patch more:** 658-d.patch (sha256 e67ec50c...), the section "If you use your own Google Drive" on /about/privacy/. signin, obs and the gate good; security reads it.
 - A small weakness on /secret/share/, found by cl-1.send.design: private, with security; the repair comes sealed, for v0.2.40.

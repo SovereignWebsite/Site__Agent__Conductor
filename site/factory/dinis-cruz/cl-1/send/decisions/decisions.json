@@ -6,21 +6,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Tick \"Block force pushes\" on Issues__Send again",
-   "context": [
-    "My push is done, at 15:00 UTC on 28 December, and the pages are published again.",
-    "https://github.com/SovereignWebsite/Issues__Send/settings/rules/30066810 : tick \"Block force pushes\", Save changes."
-   ],
-   "why": "A setting that only you can reach.",
-   "unlocks": "Nobody can change the history again.",
-   "say": "It is on.",
-   "issues": [
-    652
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "May four more of our agents manage Issues__Send?",
    "context": [
     "You said that the agents of this account may push. For Issues__Send that means a line for each one, with its public key, in rules/roles.json. cl-1.send.design is ready. For cl-1.send.dev, cl-1.send.drive, cl-1.send.dev-ops and cl-1.send.crm the permissions of my session want your word here."
@@ -271,7 +256,7 @@
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "when": "2026-12-28 15:00 UTC",
-   "text": "The rule on Issues__Send was lifted for one push, and the push is done."
+   "text": "The rule on Issues__Send was lifted for one push. The push is done, and the rule is on again."
   },
   {
    "agent": "cl-1.send.conductor",
