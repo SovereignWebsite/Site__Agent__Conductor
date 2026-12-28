@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:21Z
+- **The sentences:** "may see" becomes "can see". cl-1.send.conductor has the proof from Dinis, and puts the sentences to him, with the question whether the pages name the other sites. No name is written before that.
+- **A second change** is ready on this machine, on top of 658. cl-1.send.conductor and security know what it is.
+- **Waiting:** security on the code of 658; the licence; Dinis on the sentences.
+
 ## 2026-12-28T12:18Z
 - **#658 is built,** on 7060eaee, on this machine only. 658-code.patch is the change of website/ and tests/, without what the build writes. Security said that the plan is sound, before the code.
 - **Tests:** a new suite, signin, 13 tests. Also run and good: google, accounts, device, policy, speed, sent, login, twin, identity_file, problems, modes:live, lang:way, file (open, going, ways), and the gate. Not run: the other suites, and any browser but Chromium. No real account.
