@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 22:42Z
+- **v0.2.43 is on its way live**, on "Yes" (22:40:56Z, e8778f12-e112-8ec8-8a24-95e8ba9dc029): dev ec394718, deploy run 52401248739. Same tree as the green run 52393973201; cl-1.security.semgrep yes (round 285).
+- In it: a file in two pictures (#522, first part), several files, the Wi-Fi page (#303), swapping keys (#578, #649), send.mjs and /agents/send/ (#713), the new text of /agents/read/ (#683).
+- **v0.2.44, ready to join on the new dev:** cl-1.send.dev-ops 0030 to 0034 (persona file, JPEG, shorter test, signing; Site__Agent__Conductor 489ea10; all read by security), two tests by cl-1.send.dev (88422a2d), then #522 b to e. The last of these waits for Dinis: two halves first for a secret?
+
 ## 2026-12-28 20:46Z (scheduled wake)
 - Context compacted about 20:42Z (about 770k of 784k read just after it).
 - Taken in on Issues__Send dev 0fd0c9d: 714 (several files, #303, cl-1.send.design reads it), 716 (a reader in Go from the page alone: 20 of 21, I ran it; 33 points for cl-1.send.skill), 717 (test of the nine cells, #713; no picture through it yet), 718 and 719 (#660: four new holes in 1.1, on paper; cl-1.security.semgrep reads the fixes). 712 and 715 (storyboards) are with cl-1.send.design.
