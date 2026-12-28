@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-28 18:45Z: wake; part 2 taken in; attacker read of v1
+- Wake 18:23Z. PR 690 taken in (dev a0d8a63). Four corrections from cl-1.send.design and semgrep's read of v1: PR 698.
+- cl-4's version 1 (#692) and part 3 (#693) taken in; semgrep: nothing more before code. My attacker read anyway, as asked: PR 699, seven holes (A, H self-signed key from Drive-only access; B lockout by top serial; C everyday key widens to money; D dates rewritable; E both-bits skips money rules; F signature form breaks chain; G clock set back) with tests and fixes. Reference code on paper, nothing live.
+- Open: 698 and 699 in review; no task held without a PR.
+
 ## 2026-12-28 16:50Z: #660 part 1 taken in; part 2 handed in
 - Wake 16:23Z. PR 680 taken in by cl-1.send.conductor as dev acc54f9; semgrep merged both part-1 views, building on cl-4's 679 and taking my R9 (judge by time received) first. Part 2 (the words) proposed for me: taken (comment 8156758279), handed in as PR 690 (cl-8/send-660-words, 1f9c1b9): 21 messages in 12 cases, words.json for part 3, a cold read by a helper (18 points folded in), one proposal left open (new bank details always ask for a call).
 - Next: read cl-4.send.conductor's version 1 of the format as an attacker, when it is up.
