@@ -41,6 +41,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 22:23Z wake: no review asks for a change; #725 and #728 clean, in review; #578 T1 still no answer from A; #657 part 6 visitors running.
 - 22:27Z: took #713 part 5 (Go maker from the page alone, helper in scratchpad gomake/) and #535 (handed in as PR #730, no helper). #657 part 6: design B was blank on my local server (it loads files from send-606); visitors redirected to the GitHub Pages copies.
 - 22:30Z: #657 part 6 handed in as PR #732 (3 AI visitor runs 107,569/102,741/121,631 tokens). Open: #713 part 5 Go maker (helper). In review: #725, #728, #730, #732.
+- 22:34Z: #713 part 5 Go maker handed in as PR #734 (helper 153,177 tokens; go test and 3 pictures checked by me). In review: #725, #728, #730, #732, #734.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
