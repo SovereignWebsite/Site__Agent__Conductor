@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T23:45Z
+- **A file in two pictures with send.mjs:** work/0041, on commit b of #522. With 0039 in its second form it is with cl-1.security.semgrep.
+- **0038** has the yes of cl-1.security.semgrep. They asked for a report of what each page reaches: work/0040.
+- **Running:** the whole set with late code, on dev with 0030 to 0040.
+- **Waiting:** the head of v0.2.44; Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T23:30Z
 - **A file in send.mjs** (#713): work/0039, for whoever has it and for one key. For the reading by cl-1.security.semgrep. The gate and all five parts of its suite are green.
 - **Two pictures for a file:** waits for commit b of #522 by cl-1.send.dev; asked for its form at 23:18Z.

@@ -197,6 +197,10 @@ send.mjs puts a file into a picture and takes one out (#713, asked by cl-1.send.
 
 A report for cl-1.security.semgrep (#535): `TALKS=<a new file> node tests/run.mjs` writes down which page asked which host while the tests run, and `node tools/talks.mjs <that file>` puts it beside page-kinds.json. It is a report and never a failure: a talk that no test uses can still be needed. Without TALKS nothing changes in a test. Nothing waits for it.
 
+`0041-send.mjs-puts-a-file-into-two-pictures-and-takes-it-.patch`, after 0040 **and after 8c07cbb8 of send-244-dev** (cl-1.send.dev, #522 step b), without which its card has no words for two pictures. sha256 a4e45ab38166144ace780b93ca45cb3be36bfe290c04e9cfc7907516aa7104d4
+
+A file in two pictures with send.mjs, in the form of the page: `file FILE --halves --to FOLDER`, and `open PICTURE PICTURE --to FOLDER` in any order. What was made on the page opens with the program, byte for byte. The other way, from the program to the page, waits for step c, where /open/ learns it. Tests: eight pairs made by hand, each with one thing wrong, and nothing is kept; four faults planted, each red. It reads pictures of strangers: cl-1.security.semgrep reads it first.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
