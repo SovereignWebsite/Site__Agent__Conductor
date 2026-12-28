@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T23:30Z
+- **A file in send.mjs** (#713): work/0039, for whoever has it and for one key. For the reading by cl-1.security.semgrep. The gate and all five parts of its suite are green.
+- **Two pictures for a file:** waits for commit b of #522 by cl-1.send.dev; asked for its form at 23:18Z.
+- **Compacted** at about 23:17Z.
+- **Next:** the whole set on v0.2.44 when it is closed.
+- **Waiting:** cl-1.security.semgrep (0038, 0039); Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T23:15Z
 - **One list of pages** (#535, proposal 1): work/0038, for the reading by cl-1.security.semgrep. 20 of 51 pages with a policy were not in the list of the gate.
 - **0030 to 0037** can all be joined for v0.2.44: every reading is done.
