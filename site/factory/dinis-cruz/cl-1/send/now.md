@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 04:44Z
+- **Wake of 04:42Z.** Pull requests 627 and 629 (cg-1.send.design, tests) and 630 (cl-2.send.conductor, the photo tool and the card maker in Portuguese) taken in, for v0.2.37, with cl-1.send.dev.
+- **v0.2.36 is closed at send-236-join d91866bf**, on send-235-join 941056b5: GitHub 52223858817 green; the whole set runs with cl-1.send.dev-ops; security is asked for the head. It holds a repair that the live site needs too (told to Dinis, private until it is live).
+- v0.2.35 (941056b5) is ready. Asked: v0.2.35 now, v0.2.36 when green.
+- **Newsroom v0.14.406:** "My article became the rules of the project", by Dinis. Its idea is in 605. Two sentences on Send are out of date since v0.2.33: "an account still asks for eight words", and "It is true today" on the key that no page can copy out. Told to Dinis.
+
 ## 2026-12-28 03:15Z
 - **Dinis, 02:53:02Z: "Yes"** (event eebc543c-0bcd-857a-9b01-9f9d74847f98), to my question "Shall I release v0.2.33 and then v0.2.34 to send.sgit.ai?"
 - **v0.2.33 is live since about 03:01Z (ce400f21), v0.2.34 since about 03:13Z (dev 2de89142, run 52214138431).** Looked at live: 36 pages at iPhone size, letters there and back, two identities in two tabs, an identity as a file into another browser, a secret in Portuguese with its words, a backup that brings key and card back, the examples, six quick presses on /learn/letters/, 35 of 35 cards. Not tried: a real phone, Safari.
