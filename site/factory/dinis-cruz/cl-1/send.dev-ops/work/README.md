@@ -98,4 +98,10 @@ The prompt that people copy goes from 35,993 to 34,333 characters. The plans of 
 
 `0018-test_feedback_page...patch`, on send-237-join 74987bd7. One word of one test: the page says identity since v0.2.37, and the test waited for account. Red each time without it, green 3 of 3 with it.
 
+`0019-The-bar...patch`, on send-237-join 1dc97128. `site.css`, `nav.js`, `login.js` and `test_lang.mjs`.
+
+Behind the red run 52256109634: "Identidade" fell onto a second line of the bar at the top. GitHub draws with DejaVu Sans, which is wide, and this machine with Inter, which is narrow, so the whole set here had not shown it. `fonts/github.conf` gives the letters of GitHub here: `FONTCONFIG_FILE=<path>/github.conf node tests/run.mjs ...`
+
+With the name of an identity in it the old bar broke with ordinary letters too (Liberation Sans, as wide as Arial): "User area: Golden Puffin" from 1,300 px up, "Identidade: Golden Puffin" from 1,160. Now it is one line at 16 widths from 320 to 1,920, in both languages, with both fonts, with no name and with four names of 2 to 40 characters. lang, sealed_page, two_tabs, login, home and badges are green with the letters of GitHub, 12 of 12 parts. The new test fails with the old style.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

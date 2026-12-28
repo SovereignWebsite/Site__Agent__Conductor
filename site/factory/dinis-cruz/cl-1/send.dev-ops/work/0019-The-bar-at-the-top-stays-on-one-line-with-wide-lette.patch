@@ -1,0 +1,115 @@
+From 0c11290f90944d6cb410a129f2fb78c43f77457f Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 08:45:17 +0000
+Subject: [PATCH] The bar at the top stays on one line, with wide letters and
+ with a long name (Issues__Send 635, 605)
+
+"Identidade" is longer than "Conta", and with wide letters it fell onto a second line. In English "User area"
+did so from 1300 px up, and with the name of an identity it happened with ordinary letters too, in both
+languages. Now "User area: name" stands whole where there is room; where there is none, the name stands
+alone, and a long one ends in three dots. With a name, the word beside the GitHub mark and the number of the
+version go, so that one sees more of it. The test looks at twelve widths, both languages and names of up to
+40 characters, and that one sees the start of the name.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_lang.mjs         | 11 ++++++++++-
+ website/assets/app/login.js |  2 +-
+ website/assets/nav.js       |  2 +-
+ website/assets/site.css     | 12 ++++++++++--
+ 4 files changed, 22 insertions(+), 5 deletions(-)
+
+diff --git a/tests/test_lang.mjs b/tests/test_lang.mjs
+index f141f00a..497217b9 100644
+--- a/tests/test_lang.mjs
++++ b/tests/test_lang.mjs
+@@ -130,12 +130,21 @@ test('the tool for a translator: a new sentence is found, with its file, and put
+     } finally { await rm(at, { recursive: true, force: true }) }
+ })
+ const PAGES = JSON.parse(await readFile(path.join(ROOT, 'website/lang/pages.json'), 'utf8')), WHOLE = PAGES.whole.map(at => '/pt' + at)
++/** The bar at the top is one line at every width, with a name of an identity too, and one sees the start of the name. */
++const oneLine = async (page, at, name) => { for (const width of [320, 390, 520, 559, 560, 600, 760, 1159, 1160, 1280, 1300, 1440]) {
++    await page.setViewportSize({ width, height: 800 }); assert.ok((await page.locator('nav.site').boundingBox()).height < 80, `${at}: the bar at the top is one line, at ${width}${name ? ', with ' + name : ''}`)
++    if (name) assert.ok(await page.evaluate(() => { const a = document.querySelector('nav.site .sign'), r = document.createRange(), t = a.querySelector('span').lastChild, b = a.getBoundingClientRect(); r.setStart(t, 0); r.setEnd(t, 3); const n = r.getBoundingClientRect(); return n.width > 5 && n.left >= b.left - 1 && n.right <= b.right + 1 && n.top >= b.top - 1 && n.bottom <= b.bottom + 1 && b.right <= innerWidth }), `${at}: one sees the name ${name} at ${width}`)
++} }
+ test('a page with an address of its own: whole without JavaScript too, its links stay in the language, and a search engine finds both', { skip: skip('list') }, async () => {
+     for (const at of WHOLE) {
+         const w = await visitor({ javaScriptEnabled: false }); await w.page.goto(origin + at); const html = await w.page.content(), first = await readFile(path.join(ROOT, 'www', at.slice(3), 'index.html'), 'utf8')
+         assert.match(html, /<html[^>]* lang="pt-PT"/); assert.match(html, new RegExp(`rel="canonical" href="[^"]*${at}"`)); for (const [t, me] of [[html, at], [first, at.slice(3)]]) { assert.match(t, new RegExp(`rel="canonical" href="[^"]*\\.ai${me}"`)); for (const [c, to] of [['en', at.slice(3)], ['pt', at]]) assert.match(t, new RegExp(`hreflang="${c}" href="[^"]*\\.ai${to}"`)) }
+         assert.deepEqual(await english(w.page), [], at + ' without JavaScript'); assert.ok(await w.page.locator('main a').count() > 0 || !/<main[^]*?<a [^]*?<\/main>/.test(first)); for (const a of await w.page.locator('a').evaluateAll(l => l.map(x => x.getAttribute('href')))) { const to = a.split(/[?#]/)[0]; assert.ok(!PAGES.whole.includes(to) || /lang=en/.test(a), a); if (to in PAGES.pages && !PAGES.whole.includes(to)) assert.match(a, /[?&]lang=pt/) } await w.context.close()
+-        const v = await visitor({ ...PT, locale: 'en-GB' }), { page } = v; await go(page, at); await page.waitForLoadState('networkidle'); assert.deepEqual(await english(page), [], at + ' in a browser in English'); assert.equal(new URL(page.url()).pathname, at); for (const width of [1160, 1280, 1440]) { await page.setViewportSize({ width, height: 800 }); assert.ok((await page.locator('nav.site').boundingBox()).height < 80, `${at}: the bar at the top is one line, at ${width}`) } assert.deepEqual(v.faults, []); await v.context.close()
++        const v = await visitor({ ...PT, locale: 'en-GB' }), { page } = v; await go(page, at); await page.waitForLoadState('networkidle'); assert.deepEqual(await english(page), [], at + ' in a browser in English'); assert.equal(new URL(page.url()).pathname, at); await oneLine(page, at); assert.deepEqual(v.faults, []); await v.context.close()
++    }
++    for (const at of ['/', '/pt/']) for (const name of [null, 'Golden Puffin', 'Maria Constança de Albuquerque Vasconcel']) {          // the English bar too, and with a name: up to 40 characters
++        const e = await visitor(at === '/' ? { locale: 'en-GB' } : PT); if (name) await e.context.addInitScript(name => sessionStorage.setItem('send.sgit.ai.acct.tab', JSON.stringify({ id: 'made-up', name, ends: 'tab' })), name)
++        await go(e.page, at); await oneLine(e.page, at, name); await e.context.close()
+     }
+ })
+ test('who has a browser in Portuguese is led to the Portuguese page, everybody else stays, and a choice is kept', { skip: skip('way') }, async () => {
+diff --git a/website/assets/app/login.js b/website/assets/app/login.js
+index e4a0134a..4b0447b9 100644
+--- a/website/assets/app/login.js
++++ b/website/assets/app/login.js
+@@ -101,7 +101,7 @@ async function bring() {
+ async function people() { return { contacts: (await contactsIn(current()?.keys).catch(() => [])).length, keys: 0 } }          // a tab account keeps its contacts in each page's memory
+ 
+ /** The area: what one has first (files, secrets, people, keys), how long it stays in one line with more behind it, and ending it last. */
+-const bar = name => { const a = document.querySelector('a.nl.sign'), area = document.documentElement.lang.startsWith('pt') ? 'Identidade' : 'User area'; if (!a) return; a.replaceChildren(name ? h('span', { translate: 'no' }, h('i', {}, area + ': '), name) : area); a.toggleAttribute('data-identity', !!name); if (name) a.setAttribute('aria-label', `${area}: ${name}`); else a.removeAttribute('aria-label') }          // the bar names the identity at once, as nav.js does on every page (#605)
++const bar = name => { const a = document.querySelector('a.nl.sign'), area = document.documentElement.lang.startsWith('pt') ? 'Identidade' : 'User area'; if (!a) return; a.replaceChildren(name ? h('span', { translate: 'no' }, h('i', {}, area + ': '), h('wbr'), name) : area); a.toggleAttribute('data-identity', !!name); if (name) a.setAttribute('aria-label', `${area}: ${name}`); else a.removeAttribute('aria-label') }          // the bar names the identity at once, as nav.js does on every page (#605)
+ async function area({ fresh = false, said = '' } = {}) {
+     const account = current()
+     if (!account) { bar(''); return ways() }
+diff --git a/website/assets/nav.js b/website/assets/nav.js
+index da0aa2da..231624de 100644
+--- a/website/assets/nav.js
++++ b/website/assets/nav.js
+@@ -68,6 +68,6 @@ try {
+     if (idNow && !idTab && !sessionStorage.getItem('send.sgit.ai.acct.chosen')) sessionStorage.setItem('send.sgit.ai.acct.chosen', idNow.id)          // this tab keeps it
+     if (idNow && idLink) {          // on a phone the bar has room for the name alone, and shortens it: site.css
+         var idPt = /^pt/.test(document.documentElement.lang), idArea = idPt ? 'Identidade: ' : 'User area: ', idName = idNow.name || (idPt ? 'a tua identidade' : 'your identity'), idPre = document.createElement('i'), idAll = document.createElement('span')
+-        idPre.textContent = idArea; idAll.setAttribute('translate', 'no'); idAll.append(idPre, idName); idLink.replaceChildren(idAll); idLink.setAttribute('aria-label', idArea + idName); idLink.setAttribute('data-identity', '')
++        idPre.textContent = idArea; idAll.setAttribute('translate', 'no'); idAll.append(idPre, document.createElement('wbr'), idName); idLink.replaceChildren(idAll); idLink.setAttribute('aria-label', idArea + idName); idLink.setAttribute('data-identity', '')
+     }
+ } catch (e) { /* no storage: no identity */ }
+diff --git a/website/assets/site.css b/website/assets/site.css
+index 174cd7cb..451bcaca 100644
+--- a/website/assets/site.css
++++ b/website/assets/site.css
+@@ -58,6 +58,12 @@ nav.site .nl { align-items: center; background: none; border: 0; color: var(--sg
+ nav.site .nl:hover { color: var(--sg-accent); }
+ nav.site .nl.here { color: var(--sg-accent); font-weight: 650; }
+ nav.site :is(.sign, .gh) { white-space: nowrap; } nav.site .sign i { font-style: normal; }
++/* The bar stays on one line. "User area: name" stands whole where there is room. Where there is none, it breaks before the name, only the last line is seen, and a long name ends in three dots. */
++nav.site .sign { flex: 1 1 0; max-width: max-content; min-width: max-content; }
++@media (min-width: 560px) {          /* a phone has the name alone, below */
++    nav.site .sign[data-identity] { align-items: flex-end; height: 44px; min-height: 44px; min-width: 4.5rem; overflow: hidden; }
++    nav.site .sign[data-identity] span { display: block; line-height: 44px; min-width: 0; overflow: hidden; text-align: right; text-overflow: ellipsis; }
++}
+ nav.site .gh { justify-content: center; min-width: 32px; }
+ nav.site .gh::before { background: currentColor; content: ""; height: 20px; mask: url(/assets/github.svg) center / contain no-repeat; width: 20px; }
+ @media (max-width: 599.9px), (min-width: 1160px) and (max-width: 1299.9px) { nav.site .gh span { display: none; } }
+@@ -82,7 +88,9 @@ nav.site .sub-note { color: var(--sg-text-muted); font-size: var(--sg-fs-xs); li
+     nav.site .row { max-width: 72.5rem; padding: 0 20px; }            /* as wide on every page as on the wide ones */
+     nav.site .nl { font-size: 0.85rem; gap: 4px; } .nav-items { gap: 10px; }   /* ten entries on one row, with wide letters too */
+ }
+-@media (min-width: 1160px) { html:not([lang^=en]) nav.site .nl { font-size: 0.8rem; gap: 3px; } html:not([lang^=en]) .nav-items { gap: 6px; } html:not([lang^=en]) nav.site .row { gap: 0 8px; } html:not([lang^=en]) .sg-badge { font-size: 0; padding: 2px 8px; } html:not([lang^=en]) .sg-badge b { font-size: var(--sg-fs-xs); } html:not([lang^=en]) nav.site .gh span { display: none; } }          /* longer words in other languages, still on one line, with wide letters too: "beta" stands without its number, as on a phone */
++@media (min-width: 1160px) { html:not([lang^=en]) nav.site .nl { font-size: 0.8rem; gap: 2px; } html:not([lang^=en]) .nav-items { gap: 5px; } html:not([lang^=en]) nav.site .row { gap: 0 4px; } html:not([lang^=en]) .sg-badge { font-size: 0; padding: 2px 8px; } html:not([lang^=en]) .sg-badge b { font-size: var(--sg-fs-xs); } html:not([lang^=en]) nav.site .gh span { display: none; } }          /* longer words in other languages, still on one line, with wide letters too: "beta" stands without its number, as on a phone */
++@media (min-width: 1300px) { nav.site .row { max-width: 75rem; } }          /* the word beside the GitHub mark and the number of the version need 36 px more, with wide letters */
++@media (min-width: 1160px) { nav.site .row:has(.sign[data-identity]) .gh span { display: none; } nav.site .row:has(.sign[data-identity]) .sg-badge { font-size: 0; padding: 2px 8px; } nav.site .row:has(.sign[data-identity]) .sg-badge b { font-size: var(--sg-fs-xs); } }          /* and with a name in the bar the two go, so that one sees more of the name */
+ @media (min-width: 1160px) and (max-width: 1299.9px) { nav.site .gh span { display: none; } .sg-badge { font-size: 0; padding: 2px 8px; } .sg-badge b { font-size: var(--sg-fs-xs); } }          /* "User area" is longer than "Sign in" (#605): the word beside the GitHub mark goes first, as on pages in other languages */
+ @container (max-width: 72.49rem) {
+     .nav-toggle { background: none; border: 1px solid var(--sg-control-border); border-radius: 10px; color: var(--sg-text-heading); cursor: pointer; display: inline-block; font: inherit; font-weight: 600; margin-left: auto; min-height: 44px; padding: 0 14px; }
+@@ -94,7 +102,7 @@ nav.site .sub-note { color: var(--sg-text-muted); font-size: var(--sg-fs-xs); li
+     nav.site .sub, nav.site .ni-theme .sub { background: none; border: 0; box-shadow: none; padding: 0 0 12px 8px; position: static; }
+     nav.site .sub .sl { font-size: 1rem; padding: 10px var(--sg-sp-3); }
+ }
+-@media (max-width: 519.9px) { .sg-badge { font-size: 0; padding: 2px 8px; } .sg-badge b { font-size: var(--sg-fs-xs); } nav.site .row, .product nav.site .row { gap: 0 8px; padding: 0 12px; } nav.site .sign { display: block; flex: 1 1 0; font-size: .9rem; line-height: 48px; padding-block: 0; min-width: 3.4rem; overflow: hidden; text-align: right; text-overflow: ellipsis; } nav.site .sign[data-identity] i { display: none; } nav.site .gh { min-width: 24px; } .sg-badge b { letter-spacing: 0; } nav.site .nav-toggle { font-size: 0; padding: 0; width: 44px; } .nav-toggle::before { content: "\2630"; content: "\2630" / ""; font-size: 1.2rem; } }   /* the word beta stays, the number has no room */
++@media (max-width: 559.9px) { .sg-badge { font-size: 0; padding: 2px 8px; } .sg-badge b { font-size: var(--sg-fs-xs); } nav.site .row, .product nav.site .row { gap: 0 8px; padding: 0 12px; } nav.site .sign { display: block; flex: 1 1 0; font-size: .9rem; line-height: 48px; padding-block: 0; min-width: 3.4rem; overflow: hidden; text-align: right; text-overflow: ellipsis; } nav.site .sign[data-identity] :is(i, wbr) { display: none; } nav.site .gh { min-width: 24px; } .sg-badge b { letter-spacing: 0; } nav.site .nav-toggle { font-size: 0; padding: 0; width: 44px; } .nav-toggle::before { content: "\2630"; content: "\2630" / ""; font-size: 1.2rem; } }   /* the word beta stays, the number has no room */
+ @media (max-width: 379.9px) { nav.site .row, .product nav.site .row { gap: 0 4px; padding: 0 8px; } .sg-badge { padding: 2px 4px; } .sg-logo svg { height: auto; width: 100px; } .sg-logo a:has(svg) + .sg-logo__site { margin-left: 23px; } .sg-logo__name { font-size: 1rem; } }
+ 
+ /* page */
+-- 
+2.43.0
+
