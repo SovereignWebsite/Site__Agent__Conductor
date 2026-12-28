@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T20:32Z",
+ "checked_at": "2026-12-28T20:37Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A secret with no words to say: which choice stands first?",
+   "context": [
+    "The six words go from every page (522). A secret begins with them today, so something has to take that place.",
+    "Two halves: two pictures, sent by two different ways. Safer, and one step more. Or one picture that whoever has it can open: faster, and anybody who sees the chat can read it.",
+    "I would take two halves for a secret, and one picture for a file."
+   ],
+   "why": "It decides how safe the usual way is.",
+   "unlocks": "v0.2.43, without words anywhere.",
+   "say": "Two halves first.",
+   "issues": [
+    522
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
