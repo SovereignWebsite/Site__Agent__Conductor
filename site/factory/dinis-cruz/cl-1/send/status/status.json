@@ -1,13 +1,19 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T11:44Z",
+ "checked_at": "2026-12-28T11:50Z",
  "working": [
   {
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
    "state": "live, v0.2.38: a key at once, names, many identities, an identity as one file. Google Drive is built and switched off: Dinis checks it on two devices. The new design is chosen (28 December) and is being built for v0.2.41"
+  },
+  {
+   "issue": 657,
+   "who": "cl-1.send.drive; designs open to every account",
+   "what": "Your files in Google Drive, like a file sharing service",
+   "state": "begun on 28 December: tries the interface of Google, then a plan; two designs are wanted"
   },
   {
    "issue": 649,

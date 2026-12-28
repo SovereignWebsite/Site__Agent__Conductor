@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-28T10:52Z",
+ "checked_at": "2026-12-28T11:50Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -33,6 +33,12 @@
      "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues",
      "state": "works",
      "session": "session_018yvwtMqzZ4Jh8EJugfPAov"
+    },
+    {
+     "name": "cl-1.send.drive",
+     "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
+     "state": "works",
+     "session": "session_018yvwtQYLkeAvLsuRAuGgNv"
     },
     {
      "name": "cl-1.send.dev-ops",

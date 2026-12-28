@@ -96,6 +96,13 @@
       "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
       "started": "2026-12-28T10:52Z",
       "basis": "Dinis, 28 Dec 2026, event 1f1e468c-2f0c-4667-aa51-f800e883a357"
+    },
+    {
+      "agent": "cl-1.send.drive@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
+      "started": "2026-12-28T11:49Z",
+      "basis": "Dinis, 28 Dec 2026, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb"
     }
   ],
   "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",
