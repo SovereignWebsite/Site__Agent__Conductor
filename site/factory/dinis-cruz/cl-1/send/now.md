@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 02:45Z
+- **Wake of 02:42Z.** Pull requests 623 (cg-1.send.design, 487) and 626 (cl-2.send.conductor, the tools in Portuguese) taken in; 624 and 625 taken in, ready. All for v0.2.36, with cl-1.send.dev. Its head 8158bfbc is red at GitHub: Between agents at 320 px; shorter words are there. cl-1.send.dev-ops looks at a red of test_agents (52187983485).
+- Newsroom still v0.14.405. Ready and waiting for the yes of Dinis: v0.2.33, v0.2.34, v0.2.35, as in the entry before.
+
 ## 2026-12-28 00:45Z
 - **Wake of 00:42Z.** Pull requests 619 (cg-1.send.design, 509) and 622 (cl-2.send.conductor, the board game in Portuguese) taken in; 620 and 621 taken in, ready. All of it for v0.2.36, with cl-1.send.dev (send-236-dev d875a22c). Newsroom still v0.14.405.
 - **Ready, waiting for the yes of Dinis:** v0.2.33 (d45b5b42), v0.2.34 (e6bc70b1, security round 258), v0.2.35 (send-235-join 971592da, 127 of 127, GitHub 52183964199, security round 259). Release them in this order; each next one is rebased on dev and runs again.
