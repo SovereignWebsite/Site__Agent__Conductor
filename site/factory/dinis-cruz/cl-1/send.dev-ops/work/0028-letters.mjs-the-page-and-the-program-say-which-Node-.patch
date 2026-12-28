@@ -1,8 +1,8 @@
-From 722d82106d3e0b67564d03ef0a8141bfe18d346a Mon Sep 17 00:00:00 2001
+From c152354d34bcbc8b274f817676b2e10ee947615d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 28 Dec 2026 21:17:16 +0000
-Subject: [PATCH] letters.mjs: the page and the program say which Node they
- need
+Subject: [PATCH 28/29] letters.mjs: the page and the program say which Node
+ they need
 
 20.6.0 and 22.6.0 do not start it: they cannot load the modules of the Send API. 20.19.0 and 22.7.0 do.
 

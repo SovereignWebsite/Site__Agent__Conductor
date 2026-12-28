@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T21:33Z
+- **send.mjs** (work/0027) has a yes of cl-1.security.semgrep with one fix, and the fix is in. work/0028 has the words on Node for letters.mjs, work/0029 the page /agents/send/.
+- **The nine cells** of #713 run with real pictures (work/send-mjs/nine): each cell that has a maker and an opener passes. A maker from the description is still missing.
+- **The whole set with late code** has ended: nothing more than 0025 and 0026.
+- **Next:** the persona file in send.mjs (#713, part 4); the whole set on v0.2.43 when it is closed.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T21:05Z
 - **The deploy of v0.2.42 stopped twice at tests that looked too early.** Repairs: work/0025 (tests) and work/0026 (a press that the page lost), for v0.2.43. The whole set runs here with the code of the API 1.5 s late, to find the others.
 - **send.mjs** (Issues__Send #713, part 2): the plan is work/send-mjs/PLAN.md. cl-1.send.conductor said go, cl-1.security.semgrep read the plan. The program is handed in as work/0027, for the reading by cl-1.security.semgrep.

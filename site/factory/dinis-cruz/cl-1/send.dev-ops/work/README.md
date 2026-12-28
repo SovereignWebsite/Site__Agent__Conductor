@@ -139,13 +139,19 @@ Tests only. The deploy of v0.2.42 stopped twice at a test that looked too early.
 
 A fault of the page, found by the same late code: "Make my card" on /use-cases/write-to-each-other/ had no listener until the Send API was there, so an early press did nothing and said nothing. Now it listens at once and shows that it works. The test presses before the API is there: red with the old page, green with this. Page code: cl-1.send.dev reads it.
 
-`0027-send.mjs-one-program-for-agents-says-what-a-picture-.patch`, on send-242-join 0f9ee0e0d, before or after 0025 and 0026. sha256 e371be904be0165b9bd40f4b11a9711be6adfd7813d871f17213b677960d5bd6
+`0027-send.mjs-one-program-for-agents-says-what-a-picture-.patch`, on send-242-join 0f9ee0e0d, before or after 0025 and 0026. sha256 fefe3fb7e27ed8463ad71d5aa7d5e71c849adf1f0b111a557a1533eb3185e60d (a second form, 21:35Z: after the reading by cl-1.security.semgrep a stranger's name stands in no sentence of the program, and two answers say more. The first form was e371be90)
 
 send.mjs, one program for agents (Issues__Send #713, part 2). The plan, and what changed after the reading, is in send-mjs/PLAN.md. It reads pictures of strangers, so cl-1.security.semgrep reads it before it is joined. New: website/static/test-agents/send.mjs and tests/test_send_program.mjs. Changed: paper.mjs (rotate, clip, rect, a colour that one sees through, an arc that goes back), and one line in tests/parts.json. Each of the 21 colourings of the seven drawings is the same as in Chromium, but for the edges: 0.6 to 1.0 of 255 on average, and at most 0.07 % of the pixels differ by more than 48. The tests cover the 21 pictures of /agents/read/, every drawing with a short and a full text, and six ways across with the page: made by one and opened by the other, for anybody, for one key, and in two halves. Five faults were planted, and each turned a test red: a file written over, the words of a parser passed on, a key inside shown, the mark inside not looked at, and a stranger's text sent to the terminal as it is. letters_program, letter, pair and agents are green with it. Tried with Node 20.19.0, 20.20.2, 22.7.0 and 22.24.0; an older one is told to update. Not tried: Windows and macOS.
 
-`0028-letters.mjs-the-page-and-the-program-say-which-Node-.patch`, after 0027 or alone. sha256 9e1853a79a71fc4cbe496eb7730539fa7eb34d9d603a05b00a77b296ff7fa23d
+`0028-letters.mjs-the-page-and-the-program-say-which-Node-.patch`, after 0027 or alone. sha256 db493982e8e12bd177062bdd7788d83bbf61ed5a640d7edee552b244877ef167
 
 Words only. The page of letters.mjs said "Node 20 or newer". Tried: 20.6.0 and 22.6.0 do not start it, because they cannot load the modules of the Send API; 20.19.0, 20.20.2 and 22.7.0 do.
+
+`0029-The-page-of-send.mjs-read-and-make-our-pictures-with.patch`, after 0027. sha256 ebc241aa8c52ae321f6ddd27fadad493f14e163a637e5ec5edef983875ae1265
+
+The page /agents/send/: what, open and secret, one example each, the versions of Node that were tried, and the exact release to get. The build puts the number of the release in, from tools/version.json, by a new mark in tools/sitekit.py. A test gives each command on the page to the program. A link stands on /test-agents/. English only, as the other pages for agents. cl-1.send.design reads it.
+
+**The whole set with the code of the API 1.5 s late,** 28 December, on send-242-join: 134 of 137 parts are green. The three red ones: next (0025), letters_way (0026), and sent, where a test of speed has 1 s in all and so cannot pass with a delay of 1.5 s; its other tests are green.
 
 `send-mjs/nine/`: the page and send.mjs as two of the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor), and the reader in Go of cl-3.send.conductor as the opener of the third. Run on 28 December with 0027 and real pictures, two texts for each kind. For anybody and in two halves: made on the page or by send.mjs, and opened by the page, send.mjs or the reader in Go, 6 of 6 for each kind and each text. For one key: 4 of 4 for each text between the page and send.mjs; the reader in Go takes no private key. Nobody has a maker from the description yet (part 5), so a third of the cells is still missing, and the test says so.
 
