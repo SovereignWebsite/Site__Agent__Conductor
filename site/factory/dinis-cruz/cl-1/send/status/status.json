@@ -25,7 +25,7 @@
    "issue": 649,
    "who": "cl-1.send.design",
    "what": "Swap keys and keep contacts, as easy as it can be",
-   "state": "live, v0.2.41; one thing to do first and the folded number come in v0.2.43"
+   "state": "live, v0.2.41; one thing to do first and the folded number are live, v0.2.43"
   },
   {
    "issue": 228,
@@ -97,7 +97,7 @@
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "a secret in two pictures is live. A file in two pictures comes in v0.2.43; the words leave the pages after it, when Dinis has said what comes first"
+   "state": "a secret in two pictures is live. A file in two pictures live, v0.2.43; the words leave the pages after it, when Dinis has said what comes first"
   },
   {
    "issue": 515,

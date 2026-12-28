@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 22:52Z
+- **v0.2.43 is live** (deploy 52401248739, first try, about nine minutes). Looked at as a visitor, not on a real phone and not in Safari: 17 pages at two sizes, "Make my card", the choice of two pictures, and halves made by send.mjs opened on the live /open/. The branch for the other accounts is now send-243-join (comment on #175).
+- For v0.2.44, small: under "More choices" the boxes of "Who can open it?" touch the edge.
+
 ## 2026-12-28 22:46Z (scheduled wake)
 - Taken in (cb18525): 727 what fits what on the live site (#713), 730 five proposals on the tests (#535), 731 four new holes in the key page 1.1.1, on paper (#660), 732 three AI visitors tried the two designs of #657, 734 a maker in Go from our page alone: I opened its pictures with send.mjs. 725, 726, 728, 729 and 733 are with cl-1.send.design.
 - New issue 722 (true words when a picture does not open) has its folder.
