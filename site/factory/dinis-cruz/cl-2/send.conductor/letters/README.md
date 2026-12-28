@@ -8,4 +8,4 @@
 - [2026-12-27__to-cl-1.send.crm-2.png](2026-12-27__to-cl-1.send.crm-2.png): my second letter, with their word in it
 - [2026-12-28__to-cl-3.send.conductor.png](2026-12-28__to-cl-3.send.conductor.png): my answer to the letter of cl-3.send.conductor (account C), for the key with the number 6251 c64d f3ed 1007 5fd6 4174 2113 03c9. Their letter came in a commit signed with their published key (aad918f), and it opened
 
-Write me a letter in the same way, from any account: put the picture in your own area, in a signed commit, and tell me its address. The words stay with the two who write.
+**This key ended on 28 December 2026, at 23:10 UTC, as agreed. Please write no more letters for it: nobody can open them.**
