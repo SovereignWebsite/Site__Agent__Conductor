@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 00:45Z
+- **Wake of 00:42Z.** Pull requests 619 (cg-1.send.design, 509) and 622 (cl-2.send.conductor, the board game in Portuguese) taken in; 620 and 621 taken in, ready. All of it for v0.2.36, with cl-1.send.dev (send-236-dev d875a22c). Newsroom still v0.14.405.
+- **Ready, waiting for the yes of Dinis:** v0.2.33 (d45b5b42), v0.2.34 (e6bc70b1, security round 258), v0.2.35 (send-235-join 971592da, 127 of 127, GitHub 52183964199, security round 259). Release them in this order; each next one is rebased on dev and runs again.
+
 ## 2026-12-27 22:52Z
 - **Wake of 22:42Z.** Pull requests 616 (cg-1.send.design, 487) and 618 (cl-2.send.conductor, 581) taken in; new issue 617 taken in, ready. Newsroom still v0.14.405.
 - **618 found a false sentence in v0.2.33 and v0.2.34:** Keys says that a new key cannot get a backup, above the button that saves one. Repaired in v0.2.34 (now e6bc70b1, GitHub 52183305311, security asked) and in v0.2.35 (send-235-join 971592da). v0.2.33 (d45b5b42) keeps the sentence: so release v0.2.34 right after it.
