@@ -1,8 +1,8 @@
-From c86f55f8f59e6df1931eef6aeadf67864b3532fb Mon Sep 17 00:00:00 2001
+From 9cb9ce73b23de81041b909ea726deb5c1ccc11ec Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 28 Dec 2026 21:30:21 +0000
-Subject: [PATCH 29/29] The page of send.mjs: read and make our pictures with
- one program
+Subject: [PATCH] The page of send.mjs: read and make our pictures with one
+ program
 
 /agents/send/: what, open and secret, with the release to get, named when the site is built. A test
 gives each command on the page to the program (Issues__Send #713).
@@ -11,18 +11,18 @@ Agent: cl-1.send.dev-ops@dinis
 Co-Authored-By: Claude <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 ---
- tests/test_send_program.mjs          |  6 +++
- tools/sitekit.py                     |  1 +
- website/pages/agents/send/index.md   | 79 ++++++++++++++++++++++++++++
+ tests/test_send_program.mjs          |  9 +++
+ tools/sitekit.py                     | 15 +++++
+ website/pages/agents/send/index.md   | 93 ++++++++++++++++++++++++++++
  website/pages/test-agents/index.html |  2 +
- 4 files changed, 88 insertions(+)
+ 4 files changed, 119 insertions(+)
  create mode 100644 website/pages/agents/send/index.md
 
 diff --git a/tests/test_send_program.mjs b/tests/test_send_program.mjs
-index 9e19e5b30..30955ae44 100644
+index 9e19e5b30..0143b0497 100644
 --- a/tests/test_send_program.mjs
 +++ b/tests/test_send_program.mjs
-@@ -104,3 +104,9 @@ test('across: made on the page, and opened by the program', async () => {
+@@ -104,3 +104,12 @@ test('across: made on the page, and opened by the program', async () => {
      await go(page, '/test-agents/'); await page.click('text=Send Lamp something made up'); await page.waitForFunction(() => /Lamp/.test(document.querySelector('#to-notice')?.textContent), null, { timeout: WAIT }); await lockSecret(page, TEXT); opened(await keep('page-lamp.png', '#save-picture'), '--key', 'lamp.key')
      assert.deepEqual(v.faults, []); await v.context.close()
  })
@@ -30,26 +30,50 @@ index 9e19e5b30..30955ae44 100644
 +test('the page /agents/send/: each command on it is one that the program knows, and the release to get is this one', async () => {
 +    const page = readFileSync(path.join(ROOT, 'www/agents/send/index.md'), 'utf8'), { version } = JSON.parse(readFileSync(path.join(ROOT, 'tools/version.json'), 'utf8')), commands = [...page.matchAll(/^node send\.mjs (.+)$/gm)].map(m => m[1].split(' ')); assert.ok(commands.length >= 8, `${commands.length} commands`)
 +    for (const c of commands) { const { answer, code } = await main(c.map(x => /\.(png|txt|pem)$/.test(x) ? 'not-there-' + x : x)); assert.equal(code, 2); assert.match(answer.say, /^There is no file with the name that you gave for/, c.join(' ')) }
++    // the ids of the three folders are those that git itself gives them, from an index of its own: the files as they stand here
++    const git = (...a) => { const r = spawnSync('git', a, { cwd: ROOT, encoding: 'utf8', env: { ...process.env, GIT_INDEX_FILE: at('index') } }); assert.equal(r.status, 0, r.stderr); return r.stdout.trim() }, folders = ['website/assets/secret', 'website/static/api', 'website/static/test-agents']; git('add', '--', ...folders); const tree = git('write-tree')
++    assert.ok(page.includes(`\n${folders.map(f => git('rev-parse', `${tree}:${f}`)).join('\n')}\n`), 'the ids of the folders'); assert.ok(page.includes(folders.map(f => `HEAD:${f}`).join(' ')))
 +    assert.ok(page.includes(` --branch ${version} `)); assert.doesNotMatch(page, /<!--/)
 +})
 diff --git a/tools/sitekit.py b/tools/sitekit.py
-index d232abbb3..a66be43ac 100644
+index d232abbb3..1e61878cd 100644
 --- a/tools/sitekit.py
 +++ b/tools/sitekit.py
-@@ -300,6 +300,7 @@ class Site:
+@@ -83,6 +83,19 @@ def slug(text):
+     return s or 'section'
+ 
+ 
++def folder_id(path):
++    """The id that git gives a folder with these files, as `git rev-parse HEAD:<folder>` says it."""
++    rows = []
++    for f in path.iterdir():
++        if f.name == '__pycache__': continue
++        if f.is_dir(): mode, name = '40000', folder_id(f)
++        else:
++            data = f.read_bytes(); mode, name = '100755' if f.stat().st_mode & 0o100 else '100644', hashlib.sha1(b'blob %d\0' % len(data) + data).hexdigest()
++        rows.append((f.name.encode() + (b'/' if f.is_dir() else b''), mode.encode() + b' ' + f.name.encode() + b'\0' + bytes.fromhex(name)))
++    data = b''.join(row for _, row in sorted(rows))
++    return hashlib.sha1(b'tree %d\0' % len(data) + data).hexdigest()
++
++
+ def md_to_html(text, ctx=None):
+     """A small, predictable markdown: headings (with {#anchor}), paragraphs, lists, fences, tables, quotes, rules,
+     images, !shot figures, and raw HTML blocks (a line starting with <). Returns (html, headings)."""
+@@ -300,6 +313,8 @@ class Site:
          if '<!-- articles -->' in body: body = body.replace('<!-- articles -->', self.articles_index_md())
          if '<!-- debriefs -->' in body: body = body.replace('<!-- debriefs -->', self.articles_index_md('/admin/debriefs/'))
          body = re.sub(r'<!-- versions (\d+\.\d+) -->', lambda m: self.versions_md(m[1]), body)
 +        body = body.replace('<!-- this version -->', self.version['version'])          # the tag of this release, for who gets the code (Issues__Send #713)
++        body = re.sub(r'<!-- folder (website/[\w/-]+) -->', lambda m: folder_id(self.root / m[1]), body)          # a tag can be moved. The id of the commit cannot stand in the commit itself, and that of a folder can
          if '<!-- reality -->'  in body: body = body.replace('<!-- reality -->',  self.reality_md())
          if '<!-- releases -->' in body: body = body.replace('<!-- releases -->', self.releases_md())
          if '<!-- rest -->' in body: body = body.replace('<!-- rest -->', self.rest_md()[0]).replace('<!-- rest fields -->', self.rest_md()[1])
 diff --git a/website/pages/agents/send/index.md b/website/pages/agents/send/index.md
 new file mode 100644
-index 000000000..e0142f564
+index 000000000..2659161b9
 --- /dev/null
 +++ b/website/pages/agents/send/index.md
-@@ -0,0 +1,79 @@
+@@ -0,0 +1,93 @@
 +---
 +title: Read and make our pictures with one program
 +description: send.mjs says what a picture of SGit Send is, opens it, and makes a secret as a picture, for an agent or a script. Node alone, with no browser and no packages.
@@ -73,6 +97,20 @@ index 000000000..e0142f564
 +```
 +
 +**What is in that folder is code that runs on your computer.** Name a release, as here, and not a branch that changes. The last line keeps settings for Node from elsewhere away from it.
++
++The name of a release can be moved to other code. So check the three folders too:
++
++```
++git rev-parse HEAD:website/assets/secret HEAD:website/static/api HEAD:website/static/test-agents
++```
++
++It has to say exactly these three lines. If it does not, do not run the program:
++
++```
++<!-- folder website/assets/secret -->
++<!-- folder website/static/api -->
++<!-- folder website/static/test-agents -->
++```
 +
 +The commands below run in that folder. From another folder, give the whole path of send.mjs.
 +

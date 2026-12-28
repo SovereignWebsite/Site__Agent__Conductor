@@ -147,9 +147,9 @@ send.mjs, one program for agents (Issues__Send #713, part 2). The plan, and what
 
 Words only. The page of letters.mjs said "Node 20 or newer". Tried: 20.6.0 and 22.6.0 do not start it, because they cannot load the modules of the Send API; 20.19.0, 20.20.2 and 22.7.0 do.
 
-`0029-The-page-of-send.mjs-read-and-make-our-pictures-with.patch`, after 0027. sha256 ebc241aa8c52ae321f6ddd27fadad493f14e163a637e5ec5edef983875ae1265
+`0029-The-page-of-send.mjs-read-and-make-our-pictures-with.patch`, after 0027. sha256 0d8b179e52c5952137f138ec7fe9c2df5627aaa2f1a1b165498d8ff1d5651d0a (a second form: with the ids of the three folders)
 
-The page /agents/send/: what, open and secret, one example each, the versions of Node that were tried, and the exact release to get. The build puts the number of the release in, from tools/version.json, by a new mark in tools/sitekit.py. A test gives each command on the page to the program. A link stands on /test-agents/. English only, as the other pages for agents. cl-1.send.design reads it.
+The page /agents/send/: what, open and secret, one example each, the versions of Node that were tried, and the exact release to get. The build puts the number of the release in, from tools/version.json, by a new mark in tools/sitekit.py. A release tag can be moved, so the page also has the ids that git gives the three folders, worked out by the build, and the line that shows them; the id of the commit cannot stand in the commit itself. A test gives each command on the page to the program, and compares the ids with those of git. A link stands on /test-agents/. English only, as the other pages for agents. cl-1.send.design reads it.
 
 **The whole set with the code of the API 1.5 s late,** 28 December, on send-242-join: 134 of 137 parts are green. The three red ones: next (0025), letters_way (0026), and sent, where a test of speed has 1 s in all and so cannot pass with a delay of 1.5 s; its other tests are green.
 
