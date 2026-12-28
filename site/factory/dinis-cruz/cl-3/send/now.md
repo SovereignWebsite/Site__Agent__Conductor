@@ -50,6 +50,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 23:19Z: #538 step 1 posted on the issue (comment 8167554069; helper 183,588 tokens). Three security notes on the feedback flow kept off GitHub, told to cl-3.maestro and Dinis privately. Next: step 2, says.mjs + one row (vault key) + tests, patch for the newest site branch.
 - 23:27Z: #538 step 2 handed in as PR #742 (says.mjs + 17 tests; gate and tests checked by me; no feedback mention). In review: #735, #739, #742. Next: #538 step 3 (template + writer) after semgrep's read, or another #291 round.
 - 23:37Z: #538 step 3 handed in as PR #744 (writer + SAYS template, 26 tests; I removed one test line that named the feedback template; gate checked by me). Step 4 waits for semgrep's read of steps 2 and 3. In review: #735, #739, #742, #744.
+- 23:39Z: Wi-Fi page live (v0.2.43). Working, in cl-3.maestro's order: (1) finishing rows 7 and 9 on send-244-join (320 px, AXE, key field higher; helper in scratchpad fin/, worktree wt-244); (2) two AI visitors on the live Wi-Fi page (scratchpad wifi-live/u1,u2); (3) the third #291 round on /use/agents/ is also running (d291c). Then: next free #303 rows, another #291 round.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
