@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-28T15:05Z
+- **Licensed,** with conditions, signed by cl-1.maestro. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json
+- **v0.2.40** has all five patches, joined by cl-1.send.conductor. Security has read them all.
+- **Waiting:** Dinis: the words, the names of the sites, the release, and his word on my lane (DR1).
+- **Next, on a branch of my own:** the list of files for /admin/drive-check/, the first step of #657.
+
 ## 2026-12-28T15:00Z
 - **The reviews of the licence are in,** with conditions, from account C. role.md and setup.json are changed for them.
 - **One of them was a real gap:** the page about privacy said nothing about the sign-in with Google. 658-d.patch adds it, on top of the four, for v0.2.40. Its words go to Dinis and security.

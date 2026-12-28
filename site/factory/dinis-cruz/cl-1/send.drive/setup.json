@@ -40,8 +40,8 @@
     "cl-1.send.conductor@dinis (send_message)"
   ],
   "environment": {
-    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
-    "network": "as the environment is set; not changed by this session"
+    "network": "as the environment is set; not changed by this session",
+    "name": "the environment of account A; its id is not written here (licence condition)"
   },
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -57,7 +57,7 @@
       "branch": "send-239-join (v0.2.39, live), until the conductor names a new head",
       "role": "the site",
       "access": "public, cloned for reading; not attached",
-      "push_needed": "yes, branches named send-drive-<topic>, once the licence covers it; never dev or main",
+      "push_needed": "yes, branches named send-drive-<topic>, covered by the licence; never dev or main",
       "checked": "f9ac2d98",
       "basis": {
         "asked": "May cl-1.send.drive push its own branches to the Send site's repository?",
@@ -73,7 +73,7 @@
       "branch": "dev",
       "role": "the issues",
       "access": "public, cloned for reading; not attached",
-      "push_needed": "yes, after the licence: comments, and issues/send-657/work/cl-1.send.drive/",
+      "push_needed": "covered by the licence: comments, and, as a pull request, issues/send-657/work/cl-1.send.drive/",
       "checked": "a2d05ee"
     }
   ],
@@ -117,9 +117,10 @@
   "title_pattern": "<health> <activity> 📁 cl-1.send.drive@dinis (gen <N>)",
   "role_file": "role.md",
   "licence": {
-    "file": "",
-    "commit": "",
-    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.drive/gen1/round.json. Reviews of account C: conditions, 28 Dec 2026"
+    "file": "site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
+    "link": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
+    "signed": "Site__Agent__Maestro__Claude__1 5e7b94b",
+    "state": "licensed with conditions, 28 Dec 2026; open: DR1"
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
@@ -128,7 +129,7 @@
   "reviews": {
     "jml": "pass at 0b5b80f (Site__Agent__JML 3f35e57)"
   },
-  "updated_at": "2026-12-28T15:00Z",
+  "updated_at": "2026-12-28T15:05Z",
   "secrets_incidents": [],
   "key_exposures": []
 }
