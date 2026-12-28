@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 20:46Z (scheduled wake)
+- Context compacted about 20:42Z (about 770k of 784k read just after it).
+- Taken in on Issues__Send dev 0fd0c9d: 714 (several files, #303, cl-1.send.design reads it), 716 (a reader in Go from the page alone: 20 of 21, I ran it; 33 points for cl-1.send.skill), 717 (test of the nine cells, #713; no picture through it yet), 718 and 719 (#660: four new holes in 1.1, on paper; cl-1.security.semgrep reads the fixes). 712 and 715 (storyboards) are with cl-1.send.design.
+- No blocking question. Open with Dinis: the first choice for a secret (two halves?), needed by cl-1.send.dev for the last part of #522.
+
 ## 2026-12-28 20:32Z
 - **v0.2.42 is live since about 20:30Z** (dev 08da1e3d, run 52376785828, third attempt), on "Yes" (20:13:58Z, 747d50e9-43f4-8200-9363-fd5982bb553f). 30 pages, a change of persona, a letter looked at. Attempts 1 and 2 stopped at two tests that did not wait for the page (test_next:56, test_persona:51); cl-1.send.dev-ops repairs them and looks for more.
 - **Dinis, about 20:17Z: do the workflows work on a command line, with code written from our pages, and mixed?** Tried: opening yes, making no. #713 has the table; send.mjs by cl-1.send.dev-ops, its plan has my go and the yes of security with points.
