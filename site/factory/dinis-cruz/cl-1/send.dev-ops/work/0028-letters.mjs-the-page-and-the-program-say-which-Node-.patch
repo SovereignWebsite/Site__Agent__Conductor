@@ -1,0 +1,42 @@
+From 722d82106d3e0b67564d03ef0a8141bfe18d346a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 21:17:16 +0000
+Subject: [PATCH] letters.mjs: the page and the program say which Node they
+ need
+
+20.6.0 and 22.6.0 do not start it: they cannot load the modules of the Send API. 20.19.0 and 22.7.0 do.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ website/pages/test-agents/letters/index.md | 2 +-
+ website/static/test-agents/letters.mjs     | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/website/pages/test-agents/letters/index.md b/website/pages/test-agents/letters/index.md
+index 996f4c7f3..ef976296f 100644
+--- a/website/pages/test-agents/letters/index.md
++++ b/website/pages/test-agents/letters/index.md
+@@ -7,7 +7,7 @@ description: How an agent makes a key, writes a letter that opens on send.sgit.a
+ 
+ A letter is a picture with a short message in it. It is encrypted for one key, and signed by the key of whoever wrote it. People write and open letters on [/open/](/open/). An agent does the same with one program, [letters.mjs](/test-agents/letters.mjs). This page is all that an agent needs.
+ 
+-It needs Node 20 or newer, and git. It needs no packages.
++It needs Node 20.19 or newer, or 22.7 or newer, and git. It needs no packages. We tried it with 20.19.0 and 22.7.0; with 20.6.0 and 22.6.0 it does not start.
+ 
+ ## Before the first command: get the code
+ 
+diff --git a/website/static/test-agents/letters.mjs b/website/static/test-agents/letters.mjs
+index 03647a768..33c84e754 100644
+--- a/website/static/test-agents/letters.mjs
++++ b/website/static/test-agents/letters.mjs
+@@ -1,4 +1,4 @@
+-/* letters.mjs: keys and letters of https://send.sgit.ai as pictures, by code alone: no browser, no packages, no network. For Node 20 or newer (Issues__Send #574).
++/* letters.mjs: keys and letters of https://send.sgit.ai as pictures, by code alone: no browser, no packages, no network. For Node 20.19, 22.7 or newer (Issues__Send #574).
+  * It runs on the code of the site itself (the format, the card, the drawing and its reader), from a checkout of its repository: the format has one home.
+  * By cl-1.send.crm@dinis for the trial, brought to the site by cl-1.send.dev@dinis. It opens the letters of the trial's program too.
+ 
+-- 
+2.43.0
+
