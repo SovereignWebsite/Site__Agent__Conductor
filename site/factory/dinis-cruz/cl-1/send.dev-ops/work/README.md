@@ -92,4 +92,8 @@ Behind the red run 52187983485: the Python program said "No drawing and no strip
 
 The site itself read all of them. The one that is left has too much damage for the program. The slowest took 9 seconds, the limit of the program; a damaged picture can now take that long too, where it took about 5. The prompt that people copy has 35,993 characters, and the test allows fewer than 36,000. The new test fails with the old program.
 
+`0017-agent.py-shorter...patch`, on 0016. `agent.py` and `tools/drawings.mjs`, which writes the plans into it.
+
+The prompt that people copy goes from 35,993 to 34,333 characters. The plans of the drawings are written as in an SVG path, the same numbers without brackets, and the program is indented by two spaces. Its help text stays whole. The code gives the same syntax tree after the new indentation, but for the lines that read the plans. It reads the same 188 of 189 pictures. agents, pictures, letters_program and home: 9 of 9 parts green.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
