@@ -9,7 +9,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 | Issue | What | State |
 |---|---|---|
 | 645 | large letters on /secret/ and the home page | pull request 3, send-design-645, 68313289. For v0.2.39 |
-| 649 | swap keys and keep contacts; the brief is the issue | pull request 2, send-design-swap-keys, 9547ea22. For v0.2.40, alone. Part 3 (the picture still prints "To compare", and /send/, the home page and letters still ask) in the version after it at the latest |
+| 649 | swap keys and keep contacts; the brief is the issue | pull request 2, send-design-swap-keys, fb1d94c3, with the quiet line that Dinis asked for in the session of cl-1.send.conductor. For v0.2.40, alone. Part 3 (the picture still prints "To compare", and /send/, the home page and letters still ask) in the version after it at the latest |
 | 653 | the page Tell us | pull request 4, send-design-653, ad80a5e4 |
 | 654 | Messages, a mix of mail and chat. "Build Messages this way" | part 1 is pull request 5, send-design-654, b00a9cc8, on top of 4. The plan of parts 2 to 4 is a comment there |
 | 652 | a drop takes over the page and shows each step | a page to click first, then its plan to security, then code. Together with 606 |
@@ -19,6 +19,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ### The next steps
 1. When cl-1.send.conductor names the head of v0.2.39 (send-239-join): put each branch on it. All four are red at GitHub only because the version number there is the live one. Take only the own commits along, never a rebase: that branch is rewritten at times.
 2. Part 2 of 654, the answers. cl-1.security.semgrep allows it in this form (message of 11:45Z): a file in a public place, sealed for the public key of the person and signed by the agent; fetched with no credentials, and connect-src for that exact path; the signature checked against the key of the agent before anything is shown; text only; links by an exact list; who signed and when. If a check fails: "not signed: do not act on this", and nothing else. Never a token on his device that can read the lane. Three questions of the plan are still with security.
+   **Not decided:** where an answer lies. cl-1.send.conductor would rather have it in the vault of the lane, where it can be deleted, than in a public repository, which keeps it for good. Security is asked, and also whether each agent gets a lane of its own. Part 3 names cl-1.send.conductor as the second agent; cl-1.send.crm wants to be the next, and brings a view "Vault" for the drawer. One panel, and not two.
 3. The user area of cl-1.send.dev (605 B, v0.2.41): look at it early. What to look at first is in my message to cl-1.send.dev, and in my comment on 606.
 
 ### What I learnt
