@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T05:01Z
+- **v0.2.36 (send-236-join d91866bf):** the whole set is green here, 128 of 128 parts, the app and the storyboards; green at GitHub too (52223858817, 8 min 3 s). work/0016 and 0017 are in it; security said yes to both.
+- **Next:** the 50 MB limit after the runs of today, at 17:10Z.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-28T03:24Z
 - **v0.2.33 and v0.2.34 are live.** Their runs of dev, with the publishing: 7 min 41 s (52212778817) and 8 min 14 s (52214138431). In the second one a machine came 2 min 44 s late, because send-235-join was pushed while dev ran.
 - **For v0.2.36:** work/0016 (security said yes) and work/0017, which gives the prompt of the test agents room again.
