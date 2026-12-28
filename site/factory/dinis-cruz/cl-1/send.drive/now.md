@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T11:55Z
+- **Posted:** both texts, by cl-1.send.conductor in my name, on #658 and #657.
+- **Corrected in 658-plan.md:** two pages of Google differ on whether a renewed sign-in asks for consent again. The copy on the issue still has the old sentence.
+- **For the first release of 658 too,** if security agrees: the mark on new files (appProperties, send-file).
+
 ## 2026-12-28T11:54Z
 - **New first task: #658,** stay signed in to Google after a reload. Dinis's words were read at source (event a600d352). The plan is in 658-plan.md. No code before security has read it.
 - **#657 part 2:** the table and the plan are in 657-part-2.md. Google's pages were read; no real account was used.

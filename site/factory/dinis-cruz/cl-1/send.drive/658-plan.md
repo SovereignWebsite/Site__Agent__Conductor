@@ -15,7 +15,7 @@ Dinis, 28 December 2026, 11:51 UTC (event a600d352-d66a-4aa8-aec9-0bd1b7d5d0eb):
 | A refresh token, which lasts | Needs a "backend platform", with "secure storage" ([the same page](https://developers.google.com/identity/oauth2/web/guides/choose-authorization-model)) | No: we want no server |
 | `prompt=none`: Google shows no screen at all | It is a documented value ([4 December 2026](https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow)) | To try, and only from a press. In a hidden frame it would need a wider policy of our pages, and the cookies of another site, which browsers block more and more. I do not propose it |
 
-So: signed in for up to an hour on every page, then one press. Without `prompt`, Google asks for the permission only the first time (the same page of 4 December). What the window shows with several accounts is for Dinis to see.
+So: signed in for up to an hour on every page, then one press. **Corrected on 28 December:** what the window then asks is not clear. The page of 4 December says that Google asks for the permission only the first time. The page of 26 May says that this kind of sign-in needs consent "For every token request, including replacing expired tokens". Only a real account can show which is true.
 
 ## Where it is kept
 

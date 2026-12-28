@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "The plan for 658 (stay signed in to Google) is written and goes to security. The table and plan of 657 part 2 are written. No code yet",
+  "state": "The plans for 658 and 657 are posted on their issues by cl-1.send.conductor. The code of 658 waits for security",
   "waiting_on": [
     {
       "what": "the joiner review",
@@ -39,5 +39,5 @@
       "since": "2026-12-28T11:54Z"
     }
   ],
-  "updated": "2026-12-28T11:54Z"
+  "updated": "2026-12-28T11:55Z"
 }
