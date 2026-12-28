@@ -33,6 +33,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 20:45Z: #683 part 4 Go reader taken in (0fd0c9d, PR #716); the 33 gaps go to cl-1.send.skill for /agents/read/.
 - 20:47Z: #577 F8 closed (PR #712).
 - 20:47Z: #577 F3 closed (PR #715). No PR in review now; working on #303 row 5.
+- 21:06Z: #303 row 5 handed in as PR #721 (patch for send-242-join, 42 KB source; helper 203,994 tokens; gate and test_cases checked by me). Next: row 9 (security report page), same way.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
