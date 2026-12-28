@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Set up. Reading Google's documentation for part 2 of issue 657; the plan comes before any code",
+  "state": "The plan for 658 (stay signed in to Google) is written and goes to security. The table and plan of 657 part 2 are written. No code yet",
   "waiting_on": [
     {
       "what": "the joiner review",
@@ -32,7 +32,12 @@
       "what": "the licence, before anything is written in Issues__Send or in the repository of the site",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-28T11:52Z"
+    },
+    {
+      "what": "the reading of the plan for 658, before any code",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-28T11:54Z"
     }
   ],
-  "updated": "2026-12-28T11:52Z"
+  "updated": "2026-12-28T11:54Z"
 }

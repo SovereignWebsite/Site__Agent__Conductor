@@ -3,6 +3,8 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- **First: #658,** stay signed in to Google after a reload. The plan is 658-plan.md here. Order: cl-1.security.semgrep reads the plan, then the code on send-drive-signin, handed to cl-1.send.conductor alone. Tell cl-1.send.dev before an export of google.js changes.
+- **Then #657:** 657-part-2.md here has the table and the plan. Both files become comments on their issues when the licence is there.
 - The start prompt: site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.drive-gen1.md. The task: issue 657 of Issues__Send, part 2, then the plan, then the list.
 - No code before the plan is on #657. Nothing past the list before Dinis has chosen a design.
 - The base for a branch is the head that cl-1.send.conductor names. For reading it is send-238-join (7060eaee), the source of v0.2.38. The head of v0.2.39 comes by message.
@@ -16,7 +18,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 3. get_session: context_usage. Note the compaction in now.md.
 
 ## Recycle
-At 600k tokens, or when the work ends. The hand-over is written here by then. The successor is started by cl-1.send.conductor@dinis.
+I compact, I do not recycle. A new generation comes only when the session breaks or on the word of Dinis; cl-1.send.conductor@dinis starts it. This file and role.md have to be enough to go on from.
 
 ## Key
 1. The successor makes its key with `bash tools/setup-signing.sh cl-1.send.drive@dinis <its session URL>`, takes back the file that the script overwrites, and sends the outgoing generation its public key file, never the private half.
