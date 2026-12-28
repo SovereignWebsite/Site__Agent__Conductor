@@ -1,14 +1,13 @@
 #!/usr/bin/env node
-/* make-cards.mjs: N access keys for SG/Send, each as a locked picture, in a folder that is ready to go into a private vault.
+/* make-cards.mjs: the access keys of one batch, each as a locked picture, in a folder that is ready to go into a private vault.
  *
- *   node make-cards.mjs --count 10 --uses 20 --days 30 --admin http://127.0.0.1:PORT --out FOLDER
+ *   NODE_USE_ENV_PROXY=1 node make-cards.mjs --live --yes EVENT --out FOLDER
  *   SEND_SITE=<checkout of SGit-AI__Website__Send>  SEND_API=<checkout of SGit-AI__Website__Send__API>
  *
- * service.mjs refuses an address that is not on this machine without --live. --live also needs --basis EVENT: Dinis's yes in the session, for that count and those uses.
+ * EVENT is Dinis's yes for the batch, in yes.json: how many keys, how many uses, for how many days. service.mjs checks it, and makes nothing else.
  * The order: every picture is made, read back and opened first, and only then the keys are made on the service. So nothing that fails early leaves a key there.
- * No access key and no passphrase is printed, put in an address, or in an error. The control key comes from the network of the session, and is not known here.
- * On the real service run it with NODE_USE_ENV_PROXY=1, so that the call goes through the network that adds the control key.
- * For a server on this machine only, ADMIN_HEADER and ADMIN_VALUE give its made-up control key. */
+ * No access key and no passphrase is printed, put in an address, or in an error. The folder holds both: it is deleted here as soon as it is in the vault.
+ * For a try: --admin http://127.0.0.1:PORT in place of --live, with TRY_AREA, ADMIN_HEADER and ADMIN_VALUE. */
 import http from 'node:http'
 import path from 'node:path'
 import { randomBytes } from 'node:crypto'
@@ -16,16 +15,13 @@ import { existsSync } from 'node:fs'
 import { chmod, mkdir, readFile, writeFile } from 'node:fs/promises'
 import { execFileSync } from 'node:child_process'
 
-import { service, note } from './service.mjs'
+import { service } from './service.mjs'
 
 const stop = why => { console.error('STOP: ' + why); process.exit(1) }
 const arg = (name, or) => { const i = process.argv.indexOf('--' + name); return i < 0 ? or : process.argv[i + 1] }
-const whole = (name, or, most) => { const n = Number(arg(name, or)); return Number.isInteger(n) && n >= 1 && n <= most ? n : stop(`--${name} is a whole number from 1 to ${most}`) }
-const count = whole('count', 10, 50), uses = whole('uses', 20, 100), days = whole('days', 30, 30)          // uses 0 means no limit on the service, so it is refused
-const live = process.argv.includes('--live'), basis = arg('basis')
-let on; try { on = service(arg('admin') ?? stop('--admin is missing'), live) } catch (e) { stop(e.ours ? e.message : 'the address of the service is not right') }
-const { here, call } = on
-if (live && !/^[0-9a-f-]{36}$/.test(basis ?? '')) stop('--basis is missing: the event of Dinis\'s yes, in this agent\'s session, for this count and these uses')
+const live = process.argv.includes('--live'), event = arg('yes')
+let on, batch; try { on = service(arg('admin') ?? 'https://admin.send.sgraph.ai', live); batch = await on.batch(event) } catch (e) { stop(e.ours ? e.message : 'the yes could not be read') }
+const { count, uses, days } = batch, { here } = on
 const SERVER = 'https://send.sgraph.ai', out = path.resolve(arg('out') ?? stop('--out is missing'))
 if (existsSync(out)) stop('the folder is there already')
 try { execFileSync('git', ['-C', path.dirname(out), 'rev-parse', '--is-inside-work-tree'], { stdio: 'ignore' }); stop('the folder would be inside a Git repository') } catch { /* good: it is not */ }
@@ -71,18 +67,10 @@ try {
     await mkdir(path.join(out, 'pictures'), { recursive: true, mode: 0o700 }); await mkdir(path.join(out, 'words'), { mode: 0o700 }); await chmod(out, 0o700)
     const date = made.toISOString().slice(0, 10), row = cells => `| ${cells.join(' | ')} |\n`
     for (const c of cards) await writeFile(path.join(out, 'pictures', c.file), c.png, { mode: 0o600 })
-    await writeFile(path.join(out, 'README.md'), `# Access keys for SG/Send, as pictures\n\nTo give one away: send the picture, and tell the person its words another way, on a call or in person. They choose the picture at https://send.sgit.ai/send/ and type the words.\n\nThe words are in words/words.md. Do not forward that folder with the pictures.\n\nThe end date is for the picture. The access key itself works until its uses are gone, or until it is ended on the service.\n\n`
+    await writeFile(path.join(out, 'README.md'), `# Access keys for SG/Send, as pictures\n\nTo give one away: send the picture, and tell the person its words another way, on a call or in person. They choose the picture at https://send.sgit.ai/send/ and type the words.\n\nThe words are in words/words.md. Do not forward that folder with the pictures.\n\nThe end date is for the picture. The access key itself works until its uses are gone, or until it is ended on the service.\n\nWho can open this vault: ${batch.holders.join(', ')}. Batch: ${event}.\n\n`
         + row(['Picture', 'For whom', 'Uses', 'Made', 'The picture opens until', 'Given to']) + row(Array(6).fill('---')) + cards.map(c => row([`[${c.file}](pictures/${c.file})`, c.name, uses, date, until.replace(/^.*until /, ''), ''])).join(''), { mode: 0o600 })
     await writeFile(path.join(out, 'words', 'words.md'), '# The words for each picture\n\nKeep this apart from the pictures.\n\n' + row(['Picture', 'Words']) + row(['---', '---']) + cards.map(c => row([c.file, c.words])).join(''), { mode: 0o600 })
     step = 'making the keys on the service'
-    let done = 0
-    await note(on, { write: 'create', step: 'before', keys: count, uses, basis })
-    try { for (const c of cards) { await call('POST', '/tokens/create', { token_name: c.key, usage_limit: uses, created_by: 'cl-1-send-usage', metadata: { batch: date, number: c.number } }); done++ } }
-    catch (e) { await note(on, { write: 'create', step: 'stopped', keys_for_certain: done, uses, basis }); throw new Error(`${e.message}. Made on the service for certain: ${done} of ${count}. The folder is kept, and number ${done + 1} has to be checked`) }
-    await note(on, { write: 'create', step: 'after', keys: done, uses, basis })
-    step = 'checking the keys on the service'
-    const list = new Map((await call('GET', '/tokens/list-details')).tokens.map(t => [t.token_name, t]))
-    const good = cards.filter(c => { const t = list.get(c.key); return t?.status === 'active' && t.usage_limit === uses && t.usage_count === 0 }).length
-    if (good !== count) throw new Error(`only ${good} of ${count} are there as they should be`)
+    await on.make(event, cards.map(c => c.key))
     console.log(`${count} keys with ${uses} uses each: made, and found on the service. ${count} pictures read back and opened. ${here ? 'A TRY: the server was on this machine.' : 'LIVE.'}`)
-} catch (e) { console.error(`STOP while ${step}: ${step === 'making the pictures' ? 'no key was made on the service' : e.message}`); process.exitCode = 1 } finally { await browser.close(); local.closeAllConnections(); local.close() }
+} catch (e) { console.error(`STOP while ${step}: ${step === 'making the keys on the service' ? e.ours ? e.message : 'a step failed. See writes.jsonl' : 'no key was made on the service'}`); process.exitCode = 1 } finally { await browser.close(); local.closeAllConnections(); local.close() }

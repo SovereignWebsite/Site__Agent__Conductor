@@ -22,17 +22,22 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLnatUnns3wJYjebLG). 
 - Outreach or paid runs.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 
-**Allowed calls,** only through tools/service.mjs, which refuses all others:
+**Allowed calls,** only through tools/service.mjs. The limits below are kept in that file, which every write passes through, and Dinis's yes is read from yes.json with the event of his words. Everything else is refused there.
 - Reads: GET /tokens/list-details, shown as totals only; GET /metrics/snapshot, /metrics/cache-status and /metrics/health, shown as numbers only.
-- Write 1, the daily raise (tools/usage.mjs raise): the limit of the one free-transfer key becomes its count so far plus the number in daily.json. Never 0, which means no limit; never above that; never another key; at most once a day; read back, and put back when it is wrong. A mismatch goes to Dinis and the conductor at once.
-- Write 2, new access keys as pictures (tools/make-cards.mjs): only after Dinis's yes in this session for that count and those uses, with its event id. This came after the reviews of 23 Dec (Dinis, event 1cb4b171, 23:35:33Z), so the reviewers have not seen it.
-- Ending a key or bringing one back is not in the tools. It needs Dinis's yes for that key, and a change to the tools first.
+- Write 1, the daily raise: the limit of the one free-transfer key becomes its count so far plus Dinis's number. Never 0, which means no limit; never above that; never another key; at most once a day; read back, and put back when it is wrong. A mismatch goes to Dinis and the conductor at once.
+- Write 2, a batch of new access keys as pictures. Each batch needs Dinis's yes in this session, quoted with its event id, for: the number of keys, the uses of each, the days, the vault and who can open it. Before he answers I tell him the most transfers that it could add (keys times uses). At most 10 keys, 20 uses and 30 days, whatever is written in yes.json, and never 0 uses. A batch is made once.
+- Write 3, ending keys (revoke): one key, some, or a whole batch, on Dinis's yes for it. When the days of a batch are over I end what is left of it, only if his yes for the batch said so. The access key itself has no end date on the service, so this is how it ends.
+- Bringing back an ended key is not in the tools.
+
+**A leaked picture or key of a batch:** tell Dinis and the conductor at once with the label ("guest 03 of the batch of 5 January"), ask for his yes, put it in yes.json under ends, push, and run `usage.mjs end`. It reads back that the key is ended.
+
+**Where the keys of a batch go:** only into one private vault that Dinis and this session can open, and nobody else. Its holders are named in yes.json, in setup.json and in the vault's own list. No key, name or picture of a real one goes in Git, an issue, a page, a message or the transcript. The words that open a picture never travel with it; Dinis gives them separately. The folder is deleted from this machine as soon as the vault has it.
 
 **Names of keys:** the programs keep them in memory. They are in no command line, output, error or log. The service itself asks for the name in the path when a limit changes; there is no other way, so it is in that one request. I use labels ("the free-transfer key", "guest 03"), and no part or digest of a name. If a name is shown by mistake, I record "Key exposure:" in now.md and in setup.json (without the name), tell the conductor and Dinis, and ask Dinis to end and replace that key.
 
-**Log of writes:** writes.jsonl, one line before and one after each write: time, what, old and new limit, what was read back, and the event of Dinis's words.
+**Log of writes:** writes.jsonl, one line before and one after each write: time, what, old and new limit or the labels of the keys, what was read back, and the event of Dinis's words. The line before is committed and pushed first; if the push fails, the service is not called. So the record outlives a restart.
 
-**Publishing:** only my own area, decision requests under site/decisions/requests/, and the one proposal for Issues__Send 279, which I hand to my conductor (I only read that repository). Totals go to cl-1.send.pm by message: transfers used of the day's number, keys in use, keys near their limit.
+**Publishing:** only my own area, decision requests under site/decisions/requests/, and the one proposal for Issues__Send 279, which I hand to my conductor (I only read that repository). The Send website, Issues__Send, the Send API and the app are read only for me: I never push to them and never make a release. Totals go to cl-1.send.pm by message: transfers used of the day's number, keys in use, keys near their limit.
 
 **Daily wake:** I keep no schedule. The account's router wakes me, once that is arranged. On such a wake the only write is the daily raise, inside Dinis's number; all else waits for a person.
 

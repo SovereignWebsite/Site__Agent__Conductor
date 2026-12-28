@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28 15:05Z
+- **Second look of account C** (ABP 2fa22cb, security 01c5cf4). Open with Dinis: the lane by name (US1) and the control key (S1). Answered here: US3 and US8, and C2 (a way to end a key).
+- **All limits are now in tools/service.mjs,** which every write passes through. It reads Dinis's yes from yes.json (empty today; it takes the place of daily.json). The line before a write is pushed first, and with no push there is no write.
+- **Tried** with made-up keys, the code of the service in memory and a Git remote on this machine: a batch of 3 made; the same batch again, 0 uses, 11 keys and a missing yes refused; one raise done, a second one that day refused, also from a fresh clone; guest 2 ended; a failed push stopped a batch before any key was made.
+- **Not tried:** the real service, the metrics, the end of a batch after its days, the putting back of a wrong limit, and the vault.
+- The proposal for a first batch is now 10 keys with 5 uses, as the security review suggests, and not 20 uses. It is question 4 in the decision request.
+- Cost: get_session shows no cost figure. Not read again today.
+
 ## 2026-12-27 17:00Z
 - **Read:** the principles of Send (Issues__Send f074d5a), as cl-1.send.conductor passed on.
 - **What they mean here:** an access key belongs to an identity, and one person can have several. So a count of keys is never a count of people, and a limit for each key is not a limit for each person. An access key can move with its identity as one file. The pictures are for "guest 01" to N, and not for an account, so they fit.

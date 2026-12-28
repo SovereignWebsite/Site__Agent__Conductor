@@ -17,7 +17,7 @@
     "event": "4105abfc-24ab-8654-abb4-a28443ffc9fd",
     "seen": "read at source by this session with get_event, 23 Dec 2026"
   },
-  "lane": "Use of the SG/Send service: access keys, the daily limit of free transfers, and the totals.",
+  "lane": "Use of the SG/Send service: access keys, the daily limit of free transfers, and the totals. Not mine: the product, releases and issues (cl-1.send.conductor), the code of the service (cl-1.send.dev), the status page (cl-1.send.pm), traffic (cl-1.observability).",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": [
     "cl-1.send.conductor@dinis (send_message)"
@@ -35,7 +35,8 @@
     "who_runs_there": "this session. Bounds: no other session, except a successor started by cl-1.send.conductor on Dinis's word",
     "id": "env_012KPPKWRhTPj27UdQs2ssmm",
     "holds": "no network secret today; the control key only, later",
-    "who_can_start_sessions_there": "it is a personal environment: Dinis, and sessions of his account that name it. Another session found there is an incident"
+    "who_can_start_sessions_there": "It is a personal environment of Dinis on account A. He can start a session on it. So can a session of his account that names it, as cl-1.send.conductor did for this one: I know of no setting that stops that, so the bound is a rule and not a lock. Allowed: only cl-1.send.conductor, on Dinis's word, for a successor. Any other session found there is an incident",
+    "checked": "get_environment, 26 Dec 2026: personal, no network secret. Other sessions on it: not checked"
   },
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -134,15 +135,16 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T13:02Z",
+  "updated_at": "2026-12-28T15:05Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model": "as get_session reports it; by role, not named in files",
   "writes": [
     "update-limit on the one free-transfer key, once a day, inside Dinis's number (none given yet)",
-    "create, for access keys as pictures, on Dinis's yes in this session for each batch (none given yet)"
+    "create, one batch at a time, on Dinis's yes in this session for that batch (none given yet)",
+    "revoke, on Dinis's yes for those keys, or at the end of a batch when his yes for it said so (none given yet)"
   ],
   "never": [
-    "any call that tools/service.mjs does not allow",
+    "any call or write that tools/service.mjs does not allow",
     "a limit of 0",
     "a limit above count plus Dinis's daily number",
     "a name of an access key in any output, file, message or error"
@@ -163,7 +165,27 @@
   },
   "reviews": {
     "jml": "pass, e3015d9 (Site__Agent__JML 1074d8f)",
-    "abp": "conditions US1 to US7 (532e260)",
-    "security_accountant": "conditions S1 to S7, A1 to A4 (b65dc0b)"
+    "abp": "US1 open (Dinis), US3 and US8 answered in the commit of this file (2fa22cb)",
+    "security_accountant": "S1 and S2 open; batches of keys allowed within C1 to C5 (01c5cf4)"
+  },
+  "yes_file": "yes.json: what Dinis said yes to, with event ids. Empty today",
+  "batches_of_keys": {
+    "most": {
+      "keys": 10,
+      "uses": 20,
+      "days": 30
+    },
+    "proposed": {
+      "keys": 10,
+      "uses": 5,
+      "days": 30,
+      "could_add": 50
+    },
+    "vault": null,
+    "holders": [
+      "Dinis Cruz",
+      "cl-1.send.usage@dinis (this session)"
+    ],
+    "state": "none made; asked: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json"
   }
 }

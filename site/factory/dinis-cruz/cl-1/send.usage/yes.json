@@ -1,0 +1,6 @@
+{
+  "about": "What Dinis has said yes to, in this agent's session. tools/service.mjs writes nothing to the service that is not here. Each entry has the event of his words. Forms: daily { number, event }; a batch { event, count, uses, days, end_when_over, vault, holders }; an end { event, batch, numbers: [1, 2] or \"all\" }.",
+  "daily": null,
+  "batches": [],
+  "ends": []
+}
