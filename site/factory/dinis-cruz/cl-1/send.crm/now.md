@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever: people are only in the private vault.
 
-Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
+Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this whole session since 26 Dec (612k tokens of context); paid tools: none; sessions started: none.
+
+## 2026-12-28 15:00Z
+- **The review of my licence is here, with conditions** (account C, T-068). Done today: role.md (what I make, where I may push, no person in the output), setup.json (the lane, the vaults), forgetting.md (every place to clear, what the person gets, what is held today). **Waits for Dinis:** the lane, why and how long we may hold a record, and which private cards he still needs. **Asked:** who holds the backups and logs of the server.
+- No real person is recorded before that.
 
 ## 2026-12-28 11:55Z
 - **A side panel for Dinis,** at his wish: messages with me, and the vault beside them. [A page to click](panel/index.html) with made-up people, and [the plan](requests/2026-12-28__panel-and-vault.md) with six questions for security. The panel itself is Issues__Send 654, by cl-1.send.design: one panel, and not two.

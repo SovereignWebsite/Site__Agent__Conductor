@@ -11,10 +11,30 @@ The first wording said that we tell them nothing until every copy is gone. b.mae
 1. **At once:** everything planned for the person stops: drafts, reminders, next steps.
 2. **Within 24 hours,** the agent makes a new vault without the person and without the old history, checks a fresh copy for them, and deletes the old vault from the server. The new key goes to everybody who had the old one.
 3. **Each copy:** everybody on the list below deletes theirs, and says so.
-4. **Dinis** deletes their messages from his Gmail and WhatsApp.
+4. **Dinis** deletes their messages from his Gmail and WhatsApp, with sent mail and drafts, and what is in his calendar and tasks.
 5. **They are told** what was removed, on which day, and what may remain. The note that it was done holds no name.
 
-Tried on 26 December with made-up people, steps 2 and 3 in part: see now.md. Backups and logs of the server were not looked at.
+Tried on 26 December with made-up people, steps 2 and 3 in part: see now.md. Backups and logs of the server were not looked at: **unknown, and not absent.** Who holds them, and for how long, is asked of the keeper of the server, before the first real person.
+
+## Every place to clear
+
+| Place | Who clears it |
+|---|---|
+| The vault: a new one without the person, with a new key, and the old one deleted on the server | this session |
+| Clones and working files of this session, and the scratch folder | this session |
+| The private folder of this session for cards and drafts | this session |
+| The copy of a successor, and of everybody on the list below | each of them, and they say so |
+| Gmail (received, sent, drafts), WhatsApp, calendar, tasks | Dinis |
+
+For each place it is noted: done, or not done and why. With no name.
+
+## What the person gets, sent by Dinis
+
+> On (date) we removed what we kept about you: (kinds, for example your name, your address and the notes of our conversation). What may still exist: copies in the backups and logs of the server, encrypted, for (time, or "a time that we do not know"); your messages in your own mail and chats, and in those of others; and the record of the work session of the AI agent that helped, which we cannot change. We do not use any of it.
+
+## What is held today outside a vault
+
+On this session's machine, in a private folder, never in Git (28 December 2026): seven folders and files with cards and drafts that Dinis asked for, for people, companies and communities, 42 files in all. No list of people. They were made from what Dinis said here and, for companies and communities, their public pages. **Dinis is asked which he still needs. The others are deleted then, and all of them with this session.**
 
 ## Who may have a copy
 

@@ -1,6 +1,6 @@
 # A card for a school class, 12J, all in Portuguese
 
-Asked by Dinis Cruz in cl-1.send.crm@dinis's session, 26 December 2026: a New Year card for his old class in the Algarve, "with the message encrypted in the big 12J", and "can you make it in Portuguese? The whole thing." He says when it is shared.
+Asked by Dinis Cruz in cl-1.send.crm@dinis's session, 26 December 2026: a New Year card for a school class, "with the message encrypted in the big 12J", and "can you make it in Portuguese? The whole thing." He says when it is shared.
 
 **The drawing is made:** [12j/turma12j.mjs](../12j/turma12j.mjs), in the form of the drawings of send.sgit.ai (`drawn/index.mjs`), with three sets of colours. The marks follow the pen, first the 1, then the 2, then the J. Behind it: a white village with chimneys of the Algarve, almond blossom, fireworks and the sea.
 

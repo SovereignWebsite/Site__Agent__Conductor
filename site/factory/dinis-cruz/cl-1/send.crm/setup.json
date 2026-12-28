@@ -1,144 +1,165 @@
 {
-  "schema": "agent.setup/1",
-  "agent": "cl-1.send.crm@dinis",
-  "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
-  "generation": 1,
-  "account": "cl-1 (account A)",
-  "parent": {
-    "agent": "cl-1.send.conductor@dinis (gen 1)",
-    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
-  },
-  "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.crm-gen1.md (c9ff2f5)",
-  "started_at": "2026-12-26T12:49:03Z",
-  "basis": {
-    "words": "Question do we have a CRM agent for this send project? If not can you start one?",
-    "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
-    "when": "2026-12-26T12:48:07Z",
-    "event": "0b57f472-2d96-824d-992d-6b949213c8a2",
-    "seen": "read at source by this session with get_event, 26 Dec 2026"
-  },
-  "lane": "The relations and the outreach of SGit Send: records in a private vault, the daily list, drafts for Dinis, and needs that come back, with no names.",
-  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
-  "reports_to": [
-    "cl-1.send.conductor@dinis (send_message)"
+ "schema": "agent.setup/1",
+ "agent": "cl-1.send.crm@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ },
+ "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.crm-gen1.md (c9ff2f5)",
+ "started_at": "2026-12-26T12:49:03Z",
+ "basis": {
+  "words": "Question do we have a CRM agent for this send project? If not can you start one?",
+  "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+  "when": "2026-12-26T12:48:07Z",
+  "event": "0b57f472-2d96-824d-992d-6b949213c8a2",
+  "seen": "read at source by this session with get_event, 26 Dec 2026"
+ },
+ "lane": "The relations and the outreach of SGit Send: records in a private vault, the daily list, drafts for Dinis, and needs that come back, with no names. Cards, letters, use cases and trials that serve the outreach, handed to cl-1.send.conductor as patches. Not mine: the Send product, its releases and its issues (cl-1.send.conductor), the CRM tool and its code (cl-2.crm.conductor), the panel for messages (cl-1.send.design), access keys (cl-1.send.usage).",
+ "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+ "reports_to": [
+  "cl-1.send.conductor@dinis (send_message)"
+ ],
+ "environment": {
+  "name": "GS Send - Full internet access",
+  "network": [
+   "unrestricted"
   ],
-  "environment": {
-    "name": "GS Send - Full internet access",
-    "network": [
-      "unrestricted"
-    ],
-    "who_runs_there": "this session; whether any other session uses it was not checked"
+  "who_runs_there": "this session; whether any other session uses it was not checked"
+ },
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/send.crm/",
+  "access": "push (session source)",
+  "key_commit": "42f66ad"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Tool__CRM",
+   "branch": "dev",
+   "role": "the CRM tool",
+   "access": "read (clone)",
+   "push_needed": false,
+   "checked": "c82afc7"
   },
-  "home_repository": {
-    "repo": "SovereignWebsite/Site__Agent__Conductor",
-    "branch": "dev",
-    "area": "site/factory/dinis-cruz/cl-1/send.crm/",
-    "access": "push (session source)",
-    "key_commit": "42f66ad"
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "branch": "dev",
+   "role": "the cell's issues (195, 229, 485)",
+   "access": "read (clone)",
+   "push_needed": false,
+   "checked": "973703f",
+   "note": "read only, confirmed by cl-1.send.conductor, 26 Dec 2026: what should become an issue goes to the conductor, without names"
   },
-  "working_repositories": [
-    {
-      "repo": "SovereignWebsite/Site__Tool__CRM",
-      "branch": "dev",
-      "role": "the CRM tool",
-      "access": "read (clone)",
-      "push_needed": false,
-      "checked": "c82afc7"
-    },
-    {
-      "repo": "SovereignWebsite/Issues__Send",
-      "branch": "dev",
-      "role": "the cell's issues (195, 229, 485)",
-      "access": "read (clone)",
-      "push_needed": false,
-      "checked": "973703f",
-      "note": "read only, confirmed by cl-1.send.conductor, 26 Dec 2026: what should become an issue goes to the conductor, without names"
-    },
-    {
-      "repo": "SovereignWebsite/Issues__CRM",
-      "branch": "dev",
-      "role": "the CRM's issues, until cl-2.crm.conductor takes them over",
-      "access": "push (add_repo)",
-      "push_needed": true,
-      "basis": "Dinis, event f4112658, and cl-1.send.conductor's message of 26 Dec 2026, 14:38Z"
-    }
+  {
+   "repo": "SovereignWebsite/Issues__CRM",
+   "branch": "dev",
+   "role": "the CRM's issues, until cl-2.crm.conductor takes them over",
+   "access": "push (add_repo)",
+   "push_needed": true,
+   "basis": "Dinis, event f4112658, and cl-1.send.conductor's message of 26 Dec 2026, 14:38Z"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.send.crm.json",
+  "commit": "42f66ad",
+  "signing_fingerprint": "sha256:18410d79115f045d",
+  "note": "A session key: it ends with this session.",
+  "previous_generations": "none"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git",
+   "claude-code-remote tools (session, messages, environment)",
+   "SG/Send access token (dev), network secret for dev.send.sgraph.ai: on Dinis's yes in this session, 26 Dec 2026 about 14:13Z, for test vaults, test files and the shared trial vault"
   ],
-  "key": {
-    "file": "site/keys/cl-1.send.crm.json",
-    "commit": "42f66ad",
-    "signing_fingerprint": "sha256:18410d79115f045d",
-    "note": "A session key: it ends with this session.",
-    "previous_generations": "none"
+  "asked_for": [],
+  "present_not_used": [
+   "api.mistral.ai key (network secret)",
+   "SG_SEND_ACCESS_TOKEN (environment variable)",
+   "OPENROUTER_API_KEY and OPEN_ROUTER_KEY (environment variables)",
+   "PT_PILOT_ACCESS_KEY (environment variable)",
+   "Google Drive connector",
+   "Claude Docs connector",
+   "Claude artifacts connector",
+   "Higgsfield connector"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session that names the use (R16)"
+ },
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: from get_session, when it shows a figure",
+  "model": "as get_session reports it; not named in pushed files"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k",
+  "mode": "recycle; compact while Dinis works in this session",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.send.conductor@dinis"
+ },
+ "title": "🟢 ⏳ 🤝 cl-1.send.crm@dinis (gen 1)",
+ "title_pattern": "<health> <activity> 🤝 cl-1.send.crm@dinis (gen <N>)",
+ "role_file": "role.md next to this file",
+ "wake": "none",
+ "licence": {
+  "file": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.send.crm.json",
+  "commit": "",
+  "state": "conditions: P1 to P7, CM1 to CM3, PD1 to PD5 (28 December 2026). No real person before P1 to P5"
+ },
+ "secrets_incidents": [],
+ "key_exposures": [],
+ "private_repositories": "never: I make no private repository and make none private",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-28T15:00Z",
+ "lane_basis": {
+  "words": "all the outreach, all the Sherpa, all that work that we want to do goes to the CRM",
+  "where": "cl-1.send.conductor@dinis's session",
+  "when": "2026-12-26T13:02:28Z",
+  "event": "4e85a925-3e63-8198-80a5-72aa18a9e3e7",
+  "seen": "read at source by this session with get_event"
+ },
+ "vaults": [
+  {
+   "label": "send-trial",
+   "server": "dev.send.sgraph.ai",
+   "holds": "made-up people and Dinis's own accounts; no other real person",
+   "private": true,
+   "published": false,
+   "basis": "Dinis, this session, 26 Dec 2026 about 14:13Z: \"let's create one to collaborate\" (event 66b5b8a5-7c50-8c58-9b9e-22d16dd30291)",
+   "read_key_holders": [
+    "this session",
+    "Dinis Cruz (a file in this session)"
+   ],
+   "write_key_holders": [
+    "this session",
+    "Dinis Cruz (a file in this session)"
+   ]
   },
-  "credentials_used": {
-    "used": [
-      "GitHub through the session's git",
-      "claude-code-remote tools (session, messages, environment)",
-      "SG/Send access token (dev), network secret for dev.send.sgraph.ai: on Dinis's yes in this session, 26 Dec 2026 about 14:13Z, for test vaults, test files and the shared trial vault"
-    ],
-    "asked_for": [],
-    "present_not_used": [
-      "api.mistral.ai key (network secret)",
-      "SG_SEND_ACCESS_TOKEN (environment variable)",
-      "OPENROUTER_API_KEY and OPEN_ROUTER_KEY (environment variables)",
-      "PT_PILOT_ACCESS_KEY (environment variable)",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector"
-    ],
-    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session that names the use (R16)"
-  },
-  "budget": {
-    "owner": "Dinis Cruz",
-    "paid_tools": "none",
-    "quote_rule": "quote in this session and Dinis's yes before anything paid, a new session or outreach",
-    "cost_line": "now.md: from get_session, when it shows a figure",
-    "model": "as get_session reports it; not named in pushed files"
-  },
-  "recycle": {
-    "mark": 600000,
-    "recycle_by": 600000,
-    "rule": "no new generation before 600k",
-    "mode": "recycle; compact while Dinis works in this session",
-    "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh",
-    "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-1.send.conductor@dinis"
-  },
-  "title": "🟢 ⏳ 🤝 cl-1.send.crm@dinis (gen 1)",
-  "title_pattern": "<health> <activity> 🤝 cl-1.send.crm@dinis (gen <N>)",
-  "role_file": "role.md next to this file",
-  "wake": "none",
-  "licence": {
-    "file": "",
-    "commit": "",
-    "state": "asked"
-  },
-  "secrets_incidents": [],
-  "key_exposures": [],
-  "private_repositories": "never: I make no private repository and make none private",
-  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-26T14:41Z",
-  "lane_basis": {
-    "words": "all the outreach, all the Sherpa, all that work that we want to do goes to the CRM",
-    "where": "cl-1.send.conductor@dinis's session",
-    "when": "2026-12-26T13:02:28Z",
-    "event": "4e85a925-3e63-8198-80a5-72aa18a9e3e7",
-    "seen": "read at source by this session with get_event"
-  },
-  "vaults": [
-    {
-      "label": "send-trial",
-      "server": "dev.send.sgraph.ai",
-      "holds": "made-up people and Dinis's own accounts; no other real person",
-      "private": true,
-      "published": false,
-      "key_holders": [
-        "this session",
-        "Dinis Cruz (a file in this session)"
-      ],
-      "basis": "Dinis, this session, 26 Dec 2026 about 14:13Z: \"let's create one to collaborate\" (event 66b5b8a5-7c50-8c58-9b9e-22d16dd30291)"
-    }
-  ]
+  {
+   "label": "carousel",
+   "server": "dev.send.sgraph.ai",
+   "holds": "the pages and the PDF of \"The letters are the message\", no person",
+   "private": false,
+   "published": true,
+   "read_key": "public, in letters/how/",
+   "write_key_holders": [
+    "this session"
+   ],
+   "basis": "Dinis, this session, 27 Dec 2026: \"I think we should have this on a page on the site (using the vault to publish the pdf)\""
+  }
+ ],
+ "lane_confirmed": {
+  "by": "Dinis Cruz",
+  "where": "this session",
+  "state": "asked on 28 December 2026 (CM1)"
+ }
 }

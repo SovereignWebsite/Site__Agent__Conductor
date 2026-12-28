@@ -6,6 +6,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 Written 27 December 2026, 14:53Z.
 
 **Waits for Dinis**
+- **The licence** (conditions P1 to P7, CM1 to CM3, PD1 to PD5): his yes to the proposed part of role.md (why, what they are told, 12 months, a copy), to the lane, and which cards in the private folder he still needs. With it: event id and time into setup.json, and a word to cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6)
 - Nothing for Issues__CRM: he chose the signed exception for dc3148b (event af154222). When cl-1.send.conductor says that the change to GitHub-Issues-FS is live: from /home/user/issues__crm run its check.py, then `git push origin dev` (three commits, no force), look at the run and the site, and tell Dinis
 - The names on the envelope of a letter: shown or hidden at first? Off today. His words so far do not say it (event 21297c0e names only "implement it"). With his answer: its id and time to cl-1.send.conductor
 - The CORS of the bucket for https://send.sgit.ai (Issues__Send 572). When he says it is done: ask the storage with that Origin, GET and PUT, tell cl-1.send.conductor, and then letters/how/ needs no parts any more
