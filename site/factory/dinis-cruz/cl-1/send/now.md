@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 14:58Z
+- **v0.2.40 (work/r240, on this machine only, not committed):** pull request 8 of the site (#666, the card on /tools/cards/ stands still while one types, a bug from Dinis) is joined beside 7. Gate and 13 related parts good; security says yes. The same sharp copy may come to /secret/share/ and /send/ later, when it goes at once on Clear, with a test. Still waits for Dinis: the sentences and the names of the sites.
+- **v0.2.41:** #648 (sg-obs v1.6.2, sha256 e474f966...) by cl-1.send.dev, then #665, then piece 3 of the user area. Piece 2 is d94ab323 on send-241-user.
+- **"pic."** in our strip belongs to cl-1.send.skill (started by cl-1.maestro) for signed messages that are not encrypted; layout in Site__Agent__Dev 45aff4c. Send refuses it by exact layout, later.
+- **For the repair of Issues__Send:** reparent-2-4-5-7-8.patch of cl-1.send.pm (sha256 0b459d73...) applies on repair-652; then close 2, 4, 5, 7, 8.
+
 ## 2026-12-28 14:44Z (scheduled wake)
 - Context compacted about 14:42Z. State read again.
 - **January:** the ranking of cl-1.send.pm (january.md in its area) stands in my comment on #175. The label dinis:voice is off 574, 576, 577, 578, 303, 291, 288, 535, 528, 536 and 538: none of them asks Dinis anything.
