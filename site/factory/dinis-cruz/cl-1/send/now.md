@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 10:10Z
+- **Ready, waiting for the yes of Dinis, in this order:** v0.2.35 (941056b5), v0.2.36 (d91866bf), v0.2.37 (cbd31ae0) and **v0.2.38 (send-238-join 7f48f69a)**: 128 of 128 parts (cl-1.send.dev-ops), GitHub 52266470874 green, security round 268 yes.
+- v0.2.39, with cl-1.send.dev on 7f48f69a: 606, the next step on /open/. On /secret/ the press is not counted (a closed page stays closed). The fairer shares of the tests (send-237-shares 08fc7407, green) join it; about 16 s less on average, by the reckoning of cl-1.send.dev-ops.
+
 ## 2026-12-28 09:30Z
 - **Ready, waiting for the yes of Dinis:** v0.2.35 (941056b5), v0.2.36 (d91866bf) and now **v0.2.37 (send-237-join cbd31ae0)**: 128 of 128 parts (cl-1.send.dev-ops), GitHub 52259822184 green, security rounds 266 and 267 yes. Each goes on the one before, in this order.
 - **v0.2.38 is send-238-join 7f48f69a**: 637, 638, 641 by cl-1.send.dev, 636, 639, 640 by cg-1.send.design, 642 by cl-2.send.conductor. Gate, login, lang_links, pages, browser_notes good here; lang, sent, tools, home, speed run; security and the whole set are asked. One Portuguese price line promised "never"; repaired.
