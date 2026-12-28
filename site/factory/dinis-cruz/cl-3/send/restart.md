@@ -1,6 +1,7 @@
 # cl-3.send.conductor@dinis: restart
 
 ## READ FIRST after a compaction (state at 28 Dec 2026 14:50Z)
+- STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 19:08Z): whenever a PR is handed in, taken in or paused, take the next task in the same turn. Do not wait for a wake; the wake is a safety net. Two or three tasks at a time, each with its own helper, so each is reviewed well.
 - Licensed; licence amended 28 Dec (Site__Agent__Maestro 62e2297; copy licence/licence.json): I MAY now do Send tasks myself (helper agents allowed), push my own branches cl-3/send-<n> to SovereignWebsite/Issues__Send and SGit-AI/SGit-AI__Website__Send, open PRs. NEVER push to dev/main, never merge, nothing under .github/, no test weakened, no release, no money, no contact outside.
 - The rule now: Dinis's join prompt v3 (Site__Agent__Maestro__Claude__1 dev site/factory/dinis-cruz/cl-1/briefs/2026-12-28-join-prompt-for-new-accounts.md). Read Issues__Send PRINCIPLES.md. Site PRs go against the working branch named in the last cl-1.send.conductor comment on Issues__Send #175 (28 Dec: send-239-join), never dev. Issues__Send PRs against dev, files only in issues/send-<n>/work/<name>/.
 - Blocking question: comment "Blocking question" on the issue, pause, take another task at once. Until 3 Jan: next task straight away; first what brings people to Send or helps a first-time user (ranked list: Site__Agent__Programme-Manager cl-1/send-pm/january.md).
