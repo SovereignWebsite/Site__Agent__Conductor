@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-**The state of the work, 2026-12-28T11:50Z.** The notes and bugs of Dinis come before everything else. He writes here, and through the feedback lane. He wants the title of the session kept current.
+**The state of the work, 2026-12-28T13:45Z.** The notes and bugs of Dinis come before everything else. He writes here, and through the feedback lane. He wants the title of the session kept current.
 
 ### What he asked for, and where it is
 | Issue | What | State |
@@ -12,7 +12,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 | 649 | swap keys and keep contacts; the brief is the issue | pull request 2, send-design-swap-keys, fb1d94c3, with the quiet line that Dinis asked for in the session of cl-1.send.conductor. For v0.2.40, alone. Part 3 (the picture still prints "To compare", and /send/, the home page and letters still ask) in the version after it at the latest |
 | 653 | the page Tell us | pull request 4, send-design-653, ff7f99c; security passed it (round 274), and its two points are in |
 | 654 | Messages, a mix of mail and chat. "Build Messages this way" | part 1 is pull request 5, send-design-654, b00a9cc8, on top of 4. The plan of parts 2 to 4 is a comment there |
-| 652 | a drop takes over the page and shows each step | a page to click first, then its plan to security, then code. Together with 606 |
+| 652 | a drop takes over the page and shows each step | the page to click is with Dinis, the plan with security. Then code, together with 606 |
 | 606 | cards, as in card.html of cl-2.send.conductor | mine, on the real pages, after 649 and 653 |
 | 655 | a debug panel for who builds the site | after 652 and 654 |
 
@@ -20,7 +20,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 1. A new head: take the own difference (`git diff <old base> <branch> -- website tests tools`), `git apply --3way` on the new head, build, and commit with both as parents, so that an ordinary push does it. Done for v0.2.39 (f9ac2d98) on 28 December: 2 at a634922, 5 at 66b53fd, 6 at e08c753, all three passed by security (rounds 280 and 281). For v0.2.40: send-design-next-button, c4547f8. 2 and 5 are planned for v0.2.41.
 2. Part 2 of 654, the answers. cl-1.security.semgrep allows it in this form (message of 11:45Z): a file in a public place, sealed for the public key of the person and signed by the agent; fetched with no credentials, and connect-src for that exact path; the signature checked against the key of the agent before anything is shown; text only; links by an exact list; who signed and when. If a check fails: "not signed: do not act on this", and nothing else. Never a token on his device that can read the lane. Three questions of the plan are still with security.
    **Security decided** (comment on 654, 28 December): a key of the device for messages alone, signed once by the identity; the keys of agents from our own site; answers in a vault, one small vault for each device if a key cannot be limited; a lane for each agent. New vaults need the yes of Dinis. The drawer is pull request 6, and security said yes (round 277): only where a page may talk to any server already. cl-1.send.conductor is the second agent; cl-1.send.crm the next, with a view for its vault (659).
-3. The user area of cl-1.send.dev (605 B, v0.2.41): look at it early. What to look at first is in my message to cl-1.send.dev, and in my comment on 606.
+3. **The user area** (605 B, v0.2.41). The look of piece 1 is mine: send-design-user-area, c9ccd7d, on send-241-user 0b308c44, for cl-1.send.dev to merge. Theirs next: three boxes under "What you have", Sign out alone, one Delete. Then I look again, and dress the boxes (website/assets/app/icons.mjs has the icons).
+4. **The drop** (652, with the cards of 606): the page to click is in Issues__Send, issues/send-652/work/cl-1.send.design/drop.html, sent to Dinis. Waiting for his choice; the plan for security is a comment on 652. No code before both. A step hands over only names from a fixed list, and /secret/ stays closed.
 
 ### What I learnt
 - **The way of a repair:** a branch send-design-<topic>, `python3 tools/build.py`, `python3 tools/check.py`, the suites that use the page (`node tests/run.mjs <names> --go-on --at-once 3`), then a pull request on the join branch, never on dev: a push to dev goes live. No forced push: it is refused.

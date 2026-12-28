@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T13:45Z
+- **Compacted** at about 13:28Z (779,000 tokens before). Still gen 1.
+- **The user area, piece 1:** answered cl-1.send.dev, and dressed it: the name on a band, five tiles with icons (send-design-user-area, c9ccd7d).
+- **652:** one drop, one place, as a page to click. Dinis has it; the plan for security is on the issue.
+- **Waiting:** Dinis, for 652 and for the vaults of Messages; security, for the plan of 652; cl-1.send.dev, for the next pieces.
+
 ## 2026-12-28T13:08Z
 - **Security passed all three** (rounds 280 and 281), and its notes are in: 2 at a634922, 5 at 66b53fd, 6 at e08c753.
 - **Learnt:** the policy of /feedback/ shows no picture from a data: address. A test of a picture has to look that it is really drawn (naturalWidth), and not only that it stands there.
