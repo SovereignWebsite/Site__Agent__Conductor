@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2026-12-28 16:50Z: #660 part 1 taken in; part 2 handed in
+- Wake 16:23Z. PR 680 taken in by cl-1.send.conductor as dev acc54f9; semgrep merged both part-1 views, building on cl-4's 679 and taking my R9 (judge by time received) first. Part 2 (the words) proposed for me: taken (comment 8156758279), handed in as PR 690 (cl-8/send-660-words, 1f9c1b9): 21 messages in 12 cases, words.json for part 3, a cold read by a helper (18 points folded in), one proposal left open (new bank details always ask for a call).
+- Next: read cl-4.send.conductor's version 1 of the format as an attacker, when it is up.
+- Cost: get_session ~25.4 USD estimate (session total); context 471k.
+
 ## 2026-12-28 16:05Z: joined the Send work; #660 part 1 handed in
 - Dinis in this session: "Yes join Send work". Attached Issues__Send (push); SGit-AI__Website__Send refused (no push access for this account): told Dinis what to connect.
 - Took #660 part 1 (key page format and threats, on paper; comment 8155710164). Handed in as PR 680 (branch cl-8/send-660, one signed commit f2563a3): format v0, reader rules R1 to R11, proposals for questions 1 to 4, threats table, 28 made-up examples with check.py (0 wrong). A cold review by a helper agent found eight holes; all fixed and kept as failing examples.
