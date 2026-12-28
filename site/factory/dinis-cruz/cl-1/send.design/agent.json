@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "The drawer of Messages is a draft pull request; 645 and 653 go into v0.2.39",
+  "state": "Pull requests 2, 5 and 6 are on v0.2.39; 3 and 4 are in it. Waiting for the yes on the vaults, and for security",
   "waiting_on": [
     {
       "what": "a yes for the vaults and lanes of Messages",
@@ -37,12 +37,7 @@
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-28T10:54Z"
-    },
-    {
-      "what": "the head of v0.2.39",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-28T11:50Z"
     }
   ],
-  "updated": "2026-12-28T12:06Z"
+  "updated": "2026-12-28T12:32Z"
 }

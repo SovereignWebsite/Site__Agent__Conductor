@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:32Z
+- **On v0.2.39** (send-239-join f9ac2d98): pull request 2 at 49173ad, 5 at 118c89e, 6 at c86488b, a draft. 3 and 4 are in that version.
+- **To do in pull request 5:** an identity that the set-up starts needs a name.
+- **A mistake:** a script of mine sent one made-up message with a made-up token to the real lane, which refused it. In a script, hold requests back with a function (u => u.protocol === 'https:'), because the pattern 'https://**' does not match.
+- **Waiting:** Dinis, for the vaults of Messages; security, for 2, 5 and 6.
+
 ## 2026-12-28T12:06Z
 - **The drawer of Messages** is built, as a draft: security decides about the frame on pages for files and keys.
 - **v0.2.39** takes pull requests 3 and 4 (ff7f99c stays as it is). 2 and 5 follow in v0.2.40.
