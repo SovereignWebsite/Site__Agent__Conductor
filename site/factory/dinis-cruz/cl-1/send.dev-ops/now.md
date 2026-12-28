@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T22:08Z
+- **v0.2.43 (send-243-join 9507c2b5a):** green at GitHub (52393973201, 138 of 138 parts). The whole set with late code runs here.
+- **A fault of mine in work/0032,** found by the new picture p23 before it was joined: a short cut missed a narrow file picture. The second form is in work/.
+- **The reader of JPEG** is work/0033, for the reading by cl-1.security.semgrep.
+- **Next:** the end of the set with late code; then signing with a persona in send.mjs.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T22:00Z
 - **send.mjs:** work/0031 (no persona inside a git repository, as cl-1.security.semgrep asked) and work/0032 (quicker, a test in three parts, a page for a phone), for v0.2.44. 0027 to 0029 are joined for v0.2.43.
 - **Next:** the whole set on the head of v0.2.43 when it is named; the reader of JPEG; then signing with a persona.

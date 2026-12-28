@@ -1,7 +1,7 @@
-From 2ba23ead997727c0f784843650d8af5a5441562f Mon Sep 17 00:00:00 2001
+From 2270b86cdefc300674bef876b7b578b5b950bfe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 28 Dec 2026 22:00:43 +0000
-Subject: [PATCH 32/32] send.mjs is quicker, its test has three parts, and its
+Subject: [PATCH 32/33] send.mjs is quicker, its test has three parts, and its
  page fits a phone
 
 A picture is made in about half the time: it is read back as our page reads it back. The page has
@@ -15,8 +15,8 @@ Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
  tests/test_send_program.mjs          | 31 +++++++++--------
  website/pages/agents/send/index.md   | 51 ++++++++++++++++++++--------
  website/static/test-agents/paper.mjs |  5 +--
- website/static/test-agents/send.mjs  | 14 ++++----
- 5 files changed, 67 insertions(+), 38 deletions(-)
+ website/static/test-agents/send.mjs  |  4 +--
+ 5 files changed, 62 insertions(+), 33 deletions(-)
 
 diff --git a/tests/parts.json b/tests/parts.json
 index 1e630e8cd..942dcb739 100644
@@ -275,33 +275,9 @@ index 1ac8e02bd..695084a9a 100644
    return { width: w, height: h, data: out };
  }
 diff --git a/website/static/test-agents/send.mjs b/website/static/test-agents/send.mjs
-index 21fe24790..ec1ce5889 100644
+index 21fe24790..ea7068b44 100644
 --- a/website/static/test-agents/send.mjs
 +++ b/website/static/test-agents/send.mjs
-@@ -43,9 +43,9 @@ async function siteCode() {
-     if (nodeModule.registerHooks) nodeModule.registerHooks({ resolve: (s, c, next) => next(at(s), c) })
-     else nodeModule.register('data:text/javascript,' + encodeURIComponent(`export const resolve = (s, c, next) => next(s.startsWith('/api/') ? ${JSON.stringify(root + 'static')} + s : s === './free.js' ? ${JSON.stringify(NONE)} : s, c)`))
-     globalThis.self ??= globalThis; globalThis.jsQR = nodeModule.createRequire(import.meta.url)(path.join(site, 'website/assets/secret/vendor/jsqr/1.4.0/jsQR.js')).default          // the reader of QR codes is a script for a page
--    const [send, paper, kinds, carry, pair, halves, message, soft, { DRAWINGS, KEY_DRAWING }, kc, filePicture, engine, personas, { nameOk }] = await Promise.all(['static/api/v0.1.3/send/send-api.js', 'static/test-agents/paper.mjs', 'assets/secret/kinds/index.mjs', 'assets/secret/carry.mjs', 'assets/secret/pair.mjs',
--        'assets/secret/pair-card.mjs', 'assets/secret/message-card.mjs', 'assets/secret/drawn/softly.mjs', 'assets/secret/drawn/index.mjs', 'assets/secret/key-card.mjs', 'assets/secret/file-picture.mjs', 'assets/secret/drawn/engine.mjs', 'assets/app/identity-file.mjs', 'assets/secret/name-rule.mjs'].map(use))
--    return { send, S: send.secret, paper, kinds, carry, pair, halves, message, atOnce: soft.atOnce, DRAWINGS, KEY_DRAWING, kc, filePicture, engine, personas, nameOk }
-+    const [send, paper, kinds, carry, pair, halves, message, soft, { DRAWINGS, KEY_DRAWING }, kc, filePicture, engine, personas, { nameOk }, { mayBe }] = await Promise.all(['static/api/v0.1.3/send/send-api.js', 'static/test-agents/paper.mjs', 'assets/secret/kinds/index.mjs', 'assets/secret/carry.mjs', 'assets/secret/pair.mjs',
-+        'assets/secret/pair-card.mjs', 'assets/secret/message-card.mjs', 'assets/secret/drawn/softly.mjs', 'assets/secret/drawn/index.mjs', 'assets/secret/key-card.mjs', 'assets/secret/file-picture.mjs', 'assets/secret/drawn/engine.mjs', 'assets/app/identity-file.mjs', 'assets/secret/name-rule.mjs', 'assets/app/picture-file-look.js'].map(use))
-+    return { send, S: send.secret, paper, kinds, carry, pair, halves, message, atOnce: soft.atOnce, DRAWINGS, KEY_DRAWING, kc, filePicture, engine, personas, nameOk, mayBe }
- }
- 
- /* ---- files */
-@@ -76,8 +76,8 @@ const INNER = { 'file.': 'file', 'access.': 'access-key' }, print = b => `sha256
- async function look(site, data) {
-     if (data[0] === 0xff && data[1] === 0xd8) no('jpeg', 'This is a JPEG, and this program reads PNG only. Ask for the picture as a file, or save this one as PNG. agent.py of send.sgit.ai/test-agents/ reads a JPEG.')
-     if (data.toString('latin1', 1, 4) !== 'PNG') no('none', 'This is not a PNG picture.')
--    const { paper, kinds, filePicture } = site
--    try { return { kind: 'file-picture', ...await filePicture.readPicture(new Uint8Array(data)) } } catch (e) { if (e?.code === 'changed') no('damaged', filePicture.SAY.changed) }          // every other picture is no file picture, and goes on
-+    const { paper, kinds, filePicture, mayBe } = site
-+    if (await mayBe(new Blob([data]))) try { return { kind: 'file-picture', ...await filePicture.readPicture(new Uint8Array(data)) } } catch (e) { if (e?.code === 'changed') no('damaged', filePicture.SAY.changed) }          // every other picture is no file picture, and goes on
-     let all; try { all = paper.readPng(data) } catch { no('damaged', 'This picture cannot be read: it is cut off, too large, or a rare kind of PNG. Save it again as a usual PNG.') }
-     let bytes; try { bytes = await kinds.readPicture({ width: all.width, height: all.height, pixels: most => { const p = paper.smaller(all, most); return { width: p.width, height: p.height, data: new Uint8ClampedArray(p.data) } } }) } catch (e) { if (UNREAD[e?.code]) no(...UNREAD[e.code]); throw e }
-     return sorted(site, bytes)
 @@ -172,8 +172,8 @@ async function keyIn({ send, kc }, g) {
      if (g.kind === 'card') { let r; try { r = await kc.readCard(g.card) } catch (e) { no(...e?.code === 'newer' ? UNREAD.ENEWER : ['damaged', 'This key card is damaged, or it was changed after it was made. Ask for it again.']) } return { key: r.encryptKey, print: r.fingerprint, name: r.name, id: Buffer.from(r.id).toString('hex') } }
      no('usage', 'The picture for --for has no public key in it. Give the picture of their public key, or of their key card.')
