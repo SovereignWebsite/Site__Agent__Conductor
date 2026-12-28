@@ -21,16 +21,11 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Pull requests 2, 5 and 6 are on v0.2.39; 3 and 4 are in it. Waiting for the yes on the vaults, and for security",
+  "state": "Pull requests 2, 5, 6 and 7 are ready for v0.2.40 and v0.2.41",
   "waiting_on": [
     {
       "what": "a yes for the vaults and lanes of Messages",
       "who": "Dinis Cruz",
-      "since": "2026-12-28T12:06Z"
-    },
-    {
-      "what": "the reading of pull requests 2 and 5, and the frame of the drawer",
-      "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-28T12:06Z"
     },
     {
@@ -39,5 +34,5 @@
       "since": "2026-12-28T10:54Z"
     }
   ],
-  "updated": "2026-12-28T12:32Z"
+  "updated": "2026-12-28T13:08Z"
 }

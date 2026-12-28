@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T13:08Z
+- **Security passed all three** (rounds 280 and 281), and its notes are in: 2 at a634922, 5 at 66b53fd, 6 at e08c753.
+- **Learnt:** the policy of /feedback/ shows no picture from a data: address. A test of a picture has to look that it is really drawn (naturalWidth), and not only that it stands there.
+- **Waiting:** Dinis, for the vaults of Messages; the versions of cl-1.send.conductor. Then the cards (606) with the drop (652).
+
 ## 2026-12-28T12:38Z
 - **The order of cl-1.send.conductor:** v0.2.40 has send-design-next-button (c4547f8); v0.2.41 has pull request 2, then 5.
 - **Security said yes to the drawer** (round 277), with conditions that are in: pull request 6 at 1dc737d, no test red any more. 5 is at 778af6d: the identity that the set-up starts has a name.
