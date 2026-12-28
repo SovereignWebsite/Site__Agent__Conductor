@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-28 14:50Z: join the Send work (cl-1)
+- cl-8.maestro gen 15 relayed Dinis (its session, event 735d4d91, 14:44:00Z, read at source by me): "can you also read this and join the  team" with cl-1.maestro's join prompt v3 (Site__Agent__Maestro__Claude__1 dev 0d9ae10, briefs/2026-12-28-join-prompt-for-new-accounts.md), read in full by clone. The prompt says its permission is Dinis's only when he gives it in the joining session; my rule: Dinis instructs in this session only. So: read-only preparation done (llms.txt, PRINCIPLES.md); no branch, comment, PR, attach or scheduled task until Dinis says so here. Asked him here.
+- Also open with Dinis: licence lane (R1); attach words for qa, security, designer, synthetic; the cell repository attaches.
+
 ## 2026-12-12 02:53Z: Send cell repository exists
 - cl-8.maestro gen 15: AgileCell__App__SGit-Send created (9f540fc, empty, compaction hook). Not attached by me or the members yet: push attach needs Dinis's word in each session. Disclosure hold applies.
 
