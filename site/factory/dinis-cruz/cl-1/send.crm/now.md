@@ -276,7 +276,7 @@ Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k token
 - **The events of his words today:** 66b5b8a5 (14:13:01Z, the test and the shared vault; it answers my message cb4093f4), 19276e0b (14:16:34Z, by voice: test mails to his own accounts, and logins and files by mail).
 
 ## 2026-12-26 14:27Z
-- **"Mails to send" is safer,** after two cautions of my conductor: the filled-in Gmail link holds the address and the text, so it is only for Dinis's own accounts, and there is copy and paste for everybody else. A mail that holds both a login or a file and the six words is stopped.
+- **"Mails to send" is safer,** after two cautions of my conductor: copy and paste for everybody but Dinis's own accounts. A mail that holds both a login or a file and the six words is stopped.
 
 ## 2026-12-26 14:26Z
 - **A repository for the CRM's issues, set up like Send's:** Dinis said yes here. Asked of cl-1.infra: [requests/2026-12-26__issues-crm-repository.md](requests/2026-12-26__issues-crm-repository.md), with the first eight issues.
@@ -310,7 +310,7 @@ Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k token
 
 ## 2026-12-26 13:07Z
 - **My lane is wider: outreach for Send too** (Dinis, event 4e85a925, 13:02:28Z, read at source; Issues__Send 516).
-- **The look at what exists is there:** [look/](look/index.html). The way from a person to an answer works in the CRM up to the signed draft, and in Sovereign Mail from the draft on. Nothing joins the two: the CRM's link to gmail.google.tool.sovereignweb.site/app/draft/ answers 404, and the mailbox does not read an address or a text from a link.
+- **The look at what exists is there:** [look/](look/index.html). The way from a person to an answer works in the CRM up to the signed draft, and in Sovereign Mail from the draft on. Nothing joins the two: the CRM's link answers 404 and has to be replaced.
 - **Tried with a made-up person,** in a local copy of the CRM and in the sample inbox of Sovereign Mail: reason for writing, draft, sign-off, simulated send, and the answer logged. Not tried: a real vault or mailbox.
 - **Whom first:** [people-to-reach.md](people-to-reach.md), three kinds, for 516.
 - **The test of forgetting** has the licence agent's and cl-1.maestro's word, and waits for Dinis's yes that names the test and the token. It also records what is left in a copy that was cloned before.

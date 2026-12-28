@@ -5,7 +5,7 @@ A draft waits in the Outbox, and nothing in the CRM opens it as a mail. A person
 ## Done when
 
 - [ ] From a draft, "Send" opens the mail with the address, the subject and the text filled in
-- [ ] The address and the text are in no link, so they do not stay in the history of the browser
+- [ ] The address and the text are in no link
 - [ ] Nothing is sent before a person presses Send in the mail tool
 - [ ] Tried from start to end with a made-up person
 
