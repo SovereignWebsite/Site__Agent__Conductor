@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T15:17Z
+- **The readers of drawings are repaired:** work/0021 (agent.py, agent.mjs) and work/0022 (the page), for v0.2.41. cl-1.send.dev and cl-1.security.semgrep read them.
+- **Step 4 of #534:** with Dinis, as item 21 of cl-1.decisions. Until he answers, dev runs everything before it publishes.
+- **Licence:** answers noted (af29e6f there). Open: D1 (sealed, with cl-1.maestro) and DA1 (Dinis's word on the lane).
+- **Next:** the 50 MB limit after the runs of today, at 17:10Z.
+
 ## 2026-12-28T15:03Z
 - **v0.2.39 is live** (52314914571, second attempt). The first one stopped at a balloon that agent.py did not read in time. The cause is found, and the repair is in tests here: work/0021 for the programs, work/0022 for the page.
 - **The reviews of account C** are read; role.md, setup.json and restart.md follow them.

@@ -110,4 +110,17 @@ With the name of an identity in it the old bar broke with ordinary letters too (
 
 Behind the red deploy run 52283805617 (test_designs, by keyboard alone). When the pop-up of the designs opens over the menu Theme, Chromium goes on saying for a moment that the mouse is over the menu. An Escape in that moment makes nav.js shut the menu, so its entry cannot be seen and the focus goes to "Theme"; later it goes to "All designs". With real keys: within 20 ms nearly always the first, after 30 ms the second, and with the processor slowed six times the first at 30 ms too. Now the focus goes to the button of the menu always. The old page fails in the late case with the very words of GitHub.
 
+`0021-agent.py-and-agent.mjs-the-right...patch` and `0022-The-reader...patch`, one after the other, on f9ac2d98 (the tree of dev 3d557759), for v0.2.41.
+sha256 of the files: 0021 b86742eded790dd0330c3a9d2e6c0d410e389927dcbc03ef76fc5e61c8096fde, 0022 2d85c3ba78749da01ce36113e94e5a09bda3315d866c256b01c35ba548650fca
+
+Behind the stopped deploy 52314914571: agent.py did not read a balloon. 840 random messages of 1,500 letters, 40 in each colour of the seven drawings, 800 pixels, JPEG 0.5:
+
+| Reader | Read before | Read after | Slowest before | Slowest after |
+|---|---|---|---|---|
+| agent.py | 838 | 840 | 7.6 s of its 9 | about 3 s |
+| agent.mjs, the same as PNG | 840 | 840 | 4.3 s | 1.7 s |
+| The page (300 of them; before: 100) | all | all | 0.86 s of its 4 | 0.15 s, the first one 0.39 |
+
+No picture was damaged. Both programs and the page guess the drawing and the size of its marks, and judged a guess by the first marks, which say little in the balloon. Now they judge by marks from all over the drawing. In one colour of the alpine, 2 of 40, agent.py took marks of the message for corners; now the widest frame comes first. Two hard pictures are in tests/small-pictures/, and the tests count guesses and not seconds. 23 of 23 parts that read drawings are green with the letters of GitHub, and both new tests are red with the old readers. work/0016 of this morning had made the fault of the balloon rarer and not ended it.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

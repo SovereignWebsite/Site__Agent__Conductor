@@ -1,0 +1,87 @@
+From 1ae4bb152aa4860c512a71e9590ea38e5976c91a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 15:17:27 +0000
+Subject: [PATCH 22/22] The reader of drawings comes to the right drawing with
+ hardly a wrong guess, four to eight times faster (Issues__Send 534)
+
+The page guesses the drawing and the size of its marks, and judged a guess by the first 240 marks. They stand in
+one corner, and a plain part of a picture is near to one colour, so up to 132 wrong guesses came first. The
+reader stops after 4 seconds, and the slowest pictures took 0.86 here: a phone five times slower did not get
+there. Now it judges by 240 marks from all over the drawing, and each of the four colours has to come about as
+often, as the pattern over the bytes makes it. No picture is read that was not read before, and none is lost:
+300 pictures of 800 pixels and JPEG 0.5, all read by both. The test counts guesses, and not seconds.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_drawn.mjs                   | 14 +++++++++++++-
+ website/assets/secret/drawn/engine.mjs | 14 +++++++-------
+ 2 files changed, 20 insertions(+), 8 deletions(-)
+
+diff --git a/tests/test_drawn.mjs b/tests/test_drawn.mjs
+index d3746a32..c68e7015 100644
+--- a/tests/test_drawn.mjs
++++ b/tests/test_drawn.mjs
+@@ -13,7 +13,7 @@ import { DRAWINGS, ALL as READ, KEY_DRAWING, ACCESS_DRAWING } from '../website/a
+ /** The drawings with colours. The two envelopes of a letter (#574) are in the reader's list only by their patches; their drawings load with a letter, and the letter tests try them. */
+ const ALL = READ.filter(d => d.moods)
+ import { holds, CORNERS, SIZES } from '../website/assets/secret/drawn/engine.mjs'
+-import { rowsOf } from '../website/assets/secret/drawn/marks.mjs'
++import { rowsOf, howMany, BAND, BAND_SIZES } from '../website/assets/secret/drawn/marks.mjs'
+ import { parts } from './stop.mjs'
+ 
+ const { skip } = parts('chat', 'chat-more', 'old', 'strangers', 'pages'), { secret, keys } = send, lamp = agents.find(a => a.id === 'lamp'), UNTIL = 'Our page opens it until 29 December 2026'
+@@ -127,6 +127,18 @@ describe('pictures from strangers', { concurrency: 1, skip: skip('strangers') },
+         const none = ['none', 0], damaged = ['damaged', 0], refused = ['refused', 0]; for (const [name, got] of Object.entries(out)) if (/^(noise|wall)/.test(name)) assert.ok(['none', 'refused'].includes(got[0]) && !got[1], `${name}: ${got}`)
+         assert.deepEqual([out['wall 4096'], out.empty, out['1 x 1'], out['1 x 4000'], ...ALL.map(d => out[d.id + ' painted over'])], [refused, none, none, none, ...ALL.map(() => damaged)]); assert.deepEqual(v.faults, [])
+     })
++    test('two hard pictures: the reader comes to the right drawing with hardly a wrong guess, so a slow phone has the time for it too', async () => {
++        const v = await lab()          // it stops after 4 seconds. The balloon was guess 113, and with the processor five times slower that is too late (Issues__Send #534). It stops for the page before each guess, and those stops are counted, not the seconds
++        for (const name of ['balloon', 'alpine']) {
++            const [steps, status, bytes, high] = await v.page.evaluate(async b => {
++                const i = await createImageBitmap(new Blob([Uint8Array.from(atob(b), c => c.charCodeAt(0))])), [c, x] = lab.canvas(i.width, i.height); x.drawImage(i, 0, 0); const work = lab.E.reading(x.getImageData(0, 0, c.width, c.height), { milliseconds: 60000 }); let n = 0, r
++                while (!(r = work.next()).done) n++; return [n, r.value.status, r.value.found[0]?.length, c.height]
++            }, (await readFile(path.join(ROOT, 'tests/small-pictures', name + '.jpg'))).toString('base64'))
++            const plans = [...READ.map(d => [d, SIZES]), [BAND, BAND_SIZES]].flatMap(([d, sizes]) => sizes.map(size => howMany(rowsOf(d.patches, size)) >> 2)), fewest = high / 10 + plans.length + plans.filter(coded => coded >= 71).length
++            assert.equal(status, 'ok'); assert.ok(bytes > 1500); assert.ok(steps < fewest + 20, `${name}: ${steps} steps, and ${fewest} are enough`)          // the rows with the corners, each plan made, each with room looked at, and then the guesses
++        }
++        assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('no time left stops it; two cards with two secrets are both seen, and neither opens; the same one twice does', async () => {
+         const v = await lab(), out = await v.page.evaluate(async () => {
+             const { E, ALL, card, canvas, random, read, same } = lab, a = random(200), b = random(200), two = (p, q) => { const [c, x] = canvas(1700, 1100); x.drawImage(p, 20, 50, 800, 1000); x.drawImage(q, 860, 50, 800, 1000); return c }, one = card(a, ALL[0], 0), px = one.getContext('2d').getImageData(0, 0, 1200, 1500)
+diff --git a/website/assets/secret/drawn/engine.mjs b/website/assets/secret/drawn/engine.mjs
+index f752af21..869cfc08 100644
+--- a/website/assets/secret/drawn/engine.mjs
++++ b/website/assets/secret/drawn/engine.mjs
+@@ -189,19 +189,19 @@ function* readFrame(colour, marks, late) {
+     const place = projection(marks.map(p => [p.x, p.y])); if (!place) return { status: 'damaged' }
+     const spot = (x, y, reach) => { const s = [0, 0, 0]; for (const a of [-1, 0, 1]) for (const b of [-1, 0, 1]) colour(...place(x + a * reach, y + b * reach)).forEach((v, i) => { s[i] += v / 9 }); return s }
+     const key = KEY.x.map(x => spot(x, KEY.y, KEY.size * .2)); if (key.some((a, i) => key.some((b, j) => j < i && difference(a, b) < 25))) return { status: 'damaged' }
+-    /** The mean colours of the first marks of a plan, each from five places near its middle. */
+-    const look = ({ rows }, most) => {
+-        const seen = []
+-        for (const { n, at } of rows) for (let j = 0; j < n && seen.length < most; j++) {
++    /** The mean colours of the marks of a plan, or of one in so many, each from five places near its middle. */
++    const look = ({ rows }, most, step = 1) => {
++        const seen = []; let skip = 0
++        for (const { n, at } of rows) { let j = skip; for (; j < n && seen.length < most; j += step) {
+             let red = 0, green = 0, blue = 0
+             for (let k = 0; k < 5; k++) { const on = at(j + .5 + AROUND[k], .5 + ACROSS[k]), to = place(on[0], on[1]), c = colour(to[0], to[1]); red += c[0] / 5; green += c[1] / 5; blue += c[2] / 5 }
+             seen.push([red, green, blue])
+-        }
++        } skip = j - n }
+         return seen
+     }
+-    // Marks of another drawing, or of another size, are between two colours. So the plan where the first marks look most like the four colours is tried first.
++    // Marks of another drawing, or of another size, are between two colours. So the plan where they look most like the four colours, and have each of them about as often, is tried first: 240 marks from all over the drawing. The first ones are in one corner, and a plain part of the picture is near to one colour (Issues__Send #534).
+     const plans = function* (all, how) { const tries = []; for (const [d, sizes] of all) for (const size of sizes) { yield; if (late()) break; const p = how(d, size); if (p.room) tries.push({ d, p }) } return tries }          // the first card has to work these out
+-    const off = p => { const seen = look(p, 240); return seen.reduce((sum, c) => sum + difference(c, key[nearest(c, key)]), 0) / seen.length }
++    const off = p => { const seen = look(p, 240, Math.max(1, Math.floor(4 * p.coded / 240))), often = [0, 0, 0, 0]; let sum = 0; for (const c of seen) { const i = nearest(c, key); sum += difference(c, key[i]); often[i]++ } return sum / seen.length * (1 + 40 * often.reduce((t, v) => t + (v / seen.length - .25) ** 2, 0)) }
+     const attempt = ({ d, p: { coded, size, ...p } }) => {                       // a function of its own, because a browser is slower inside a generator
+         const seen = look(p, 4 * coded); let means = key
+         for (let turn = 0; turn < 3; turn++) {                                  // the key first, and then what the marks themselves look like: small ones lose some of their colour
+-- 
+2.43.0
+
