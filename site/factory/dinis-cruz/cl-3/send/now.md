@@ -18,7 +18,8 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 16:09Z: took #683 part 5 (read.sh and bash alone), named by cl-1.send.conductor. Handed in 16:19Z as PR #685 (branch cl-3/send-683; patch new files only; test_read_sh 6, test_agents 25, good.py ok). Cost: helper runs 0; CI weigh only.
 - 16:23Z wake (trig_01QEMV625BRSFcsNd7A7E5nw): no review in. Note on #315 (its test exists). Took #498 measuring at 16:25Z; handed in 16:29Z as PR #689 (5 visitor runs ~66-68k tokens each; CI weigh only). Open: #685, #689.
 - 16:35Z: #498 taken in as bd2f667 (PR #689 closed); two changes go into the #497 click-through page. Open: #685 only.
-- Next: answer review on #685; next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
+- 16:35Z: #683 part 5 taken in as a4bd73d (PR #685 closed); goes to semgrep, then v0.2.42. 16:36Z: took the offered next step on #683: bash alone, PNG to text for kind 17 (comment 8157116640); a helper writes it in scratchpad bashread/, I review and test. Next update 17:36Z.
+- Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
 - Dinis, cl-3.maestro's session, 19:31:58Z (event c58642ef): "Yes I confirm" (gen 2's lane, Send project management, and write access to Issues__Send). Started gen 2: session_01Kw9UwEvWgVLge427Afxdha, source Issues__Send dev (push), home Site__Agent__Programme-Manager to attach itself, start prompt def5898. First task #239 once licensed, then #214, then #63. Gen 1 archived only once gen 2 has everything.
