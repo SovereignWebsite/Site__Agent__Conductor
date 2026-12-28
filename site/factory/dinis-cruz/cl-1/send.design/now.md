@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T14:35Z
+- **665, personas:** the page to click is made, and is with Dinis. The word "persona" is decided.
+- **The user area, piece 1,** is dressed (send-design-user-boxes, 2bd69c62), with cl-1.send.dev.
+- **Dinis lets me push to dev of Issues__Send and take in the other design agents' pull requests** (662, 664): both looked at, ready. I wait for "go" of cl-1.send.conductor.
+- **Waiting:** Dinis, for 665, 652 and the vaults of Messages.
+
 ## 2026-12-28T13:45Z
 - **Compacted** at about 13:28Z (779,000 tokens before). Still gen 1.
 - **The user area, piece 1:** answered cl-1.send.dev, and dressed it: the name on a band, five tiles with icons (send-design-user-area, c9ccd7d).
