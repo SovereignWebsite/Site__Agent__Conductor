@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-28 11:50Z
-- **cl-1.send.drive (gen 1) started at 11:49Z**, session_018yvwtQYLkeAvLsuRAuGgNv, on the word of Dinis (event e08ecdb3-bddd-4fa4-95ce-da2a82906adb): the files in Google Drive (657). Its push to the site's repository needs his yes that names it.
+- **cl-1.send.drive (gen 1) started at 11:49Z**, session_018yvwtQYLkeAvLsuRAuGgNv, on the word of Dinis (event e08ecdb3-bddd-4fa4-95ce-da2a82906adb): the files in Google Drive (657). Dinis, 11:50:31Z: "Allow drive branches" (event 1ce612ac-0eb8-43e0-9602-b676537c012d): it may push send-drive-<topic> to the site, never dev or main.
 - Prompts for a second ChatGPT session and for account C are in start-prompts/, for Dinis to paste.
 - Dinis chose Messages (654) in the session of cl-1.send.design: part 1 is being built.
 
