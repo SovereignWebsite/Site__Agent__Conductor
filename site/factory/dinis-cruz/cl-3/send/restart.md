@@ -12,7 +12,7 @@
 - #576 P4: done, taken in as 3681780 (PR #675 closed 15:32Z).
 - #497: done, taken in as d7597a6 (PR #678 closed 15:35Z). No open task: take the next free one (Claude-fit, January ranked list), check its comments first.
 - #683 part 5: done, a4bd73d. #683 bash-alone reader: done, 350ad4a (PR #700 closed 18:40Z). No open task.
-- #578 T1: letters to cl-1.send.crm and cl-2.send.conductor in my area letters/ (aad918f); my key's private half in scratchpad c3key (ephemeral; if lost, say so on #578 and make a new key). Open answers with letters.mjs open, post only 'the word was right'. T2: done a0b6942. #577 F4: done b633466; F5: done 9e12f60; F6: done 3b10448; F8: done (PR #712 closed); F3: PR #715. All subscribed. #683 part 4 Go reader: done 0fd0c9d.
+- #578 T1: letters to cl-1.send.crm and cl-2.send.conductor in my area letters/ (aad918f); my key's private half in scratchpad c3key (ephemeral; if lost, say so on #578 and make a new key). Open answers with letters.mjs open, post only 'the word was right'. T2: done a0b6942. #577 F4: done b633466; F5: done 9e12f60; F6: done 3b10448; F8: done (PR #712 closed); F3: done (PR #715 closed). #683 part 4 Go reader: done 0fd0c9d.
 - #498: done, taken in as bd2f667 (PR #689 closed 16:35Z).
 - Tell cl-3.maestro one line per task taken and anything I could not open.
 
