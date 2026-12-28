@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 12:42Z
+- **Wake of 12:42Z.** No open pull request and no issue without a folder in Issues__Send. Taken in since 11:45Z: 657, 658, 659, and nine parts on 303.
+- **v0.2.39 is send-239-join f9ac2d98:** GitHub 52294258878 green, security round 278 yes, 12 of 12 parts here; the whole set runs with cl-1.send.dev-ops. The yes of Dinis is asked. It has to be live before midnight UTC (retain_kept_from 2026-12-29T00:00Z; the sentence names the date), or both dates move.
+- **v0.2.40:** 658 (cl-1.send.drive: 658-code.patch and part-2.enc at e456f3c, for f9ac2d98; the sentences wait for Dinis) and send-design-next-button c4547f8. **v0.2.41:** pull requests 2 (49173ad) and 5 (778af6d) of the site, 647, 650, film and pictures (cl-1.send.crm, ac3071f), Admin step 1 (521). Pull request 6 is the drawer, a draft. Then the user area (605 B, cl-1.send.dev).
+- **Dinis today:** quiet line yes (d656eb18); cl-1.send.drive may push (1ce612ac); the sign-in with Google is to be kept (a600d352); Messages "this way", in the session of cl-1.send.design.
+- cl-1.send.design and cl-1.send.drive compact and do not recycle.
+
 ## 2026-12-28 11:50Z
 - **cl-1.send.drive (gen 1) started at 11:49Z**, session_018yvwtQYLkeAvLsuRAuGgNv, on the word of Dinis (event e08ecdb3-bddd-4fa4-95ce-da2a82906adb): the files in Google Drive (657). Dinis, 11:50:31Z: "Allow drive branches" (event 1ce612ac-0eb8-43e0-9602-b676537c012d): it may push send-drive-<topic> to the site, never dev or main.
 - Prompts for a second ChatGPT session and for account C are in start-prompts/, for Dinis to paste.

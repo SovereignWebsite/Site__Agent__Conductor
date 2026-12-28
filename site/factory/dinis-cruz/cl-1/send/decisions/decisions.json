@@ -1,8 +1,68 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T11:44Z",
+ "checked_at": "2026-12-28T12:42Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Release v0.2.39 when the whole test set has passed?",
+   "context": [
+    "Your name on the picture of your key, a better page Tell us, one next step after opening, and corrected sentences.",
+    "Security says yes, GitHub is green. It should go live before midnight UTC: the page about counting names 29 December."
+   ],
+   "why": "Every release needs your yes.",
+   "unlocks": "v0.2.39, and then v0.2.40: you stay signed in to Google.",
+   "say": "Release v0.2.39.",
+   "issues": [
+    606,
+    646,
+    653
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The sentences about the shared sign-in with Google: are they right, and may they name the other sites?",
+   "context": [
+    "Send and other sites of yours share one sign-in, so each can see the files that the others made in a person's Drive. Our pages say today \"only the files that Send makes\".",
+    "The sentences are in the session, at 12:19 UTC."
+   ],
+   "why": "They are promises.",
+   "unlocks": "v0.2.40: the sign-in with Google lasts after a reload (658).",
+   "say": "Yes, and name the sites.",
+   "issues": [
+    658
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A Google project of its own, only for identities that are kept in Drive?",
+   "context": [
+    "Such a file holds private keys. In the shared project, every site of it could read them. Security accepts it only in a project of its own."
+   ],
+   "why": "A setting of Google Cloud.",
+   "unlocks": "An identity kept in Google Drive (605).",
+   "say": "Set up that project.",
+   "issues": [
+    605
+   ]
+  },
+  {
+   "agent": "cl-1.licence-to-operate",
+   "session": "session_018yvwtMuk2hgB66c4ojiTc6",
+   "title": "Open account C, so that four licences can move",
+   "context": [
+    "Two of the reviews of a licence come from account C. cl-1.send.drive, cl-1.send.design, cl-1.send.dev-ops and cl-1.send.crm wait for them."
+   ],
+   "why": "Only you can open a session on another account.",
+   "unlocks": "cl-1.send.drive may push its own branches.",
+   "say": "Open cl-3.maestro on account C.",
+   "issues": [
+    657
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

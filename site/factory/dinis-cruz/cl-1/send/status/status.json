@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T11:50Z",
+ "checked_at": "2026-12-28T12:42Z",
  "working": [
   {
    "issue": 605,
@@ -10,28 +10,34 @@
    "state": "live, v0.2.38: a key at once, names, many identities, an identity as one file. Google Drive is built and switched off: Dinis checks it on two devices. The new design is chosen (28 December) and is being built for v0.2.41"
   },
   {
+   "issue": 658,
+   "who": "cl-1.send.drive",
+   "what": "Stay signed in to Google after a reload",
+   "state": "built and tested, for v0.2.40; security reads it, and the sentences wait for Dinis"
+  },
+  {
    "issue": 657,
    "who": "cl-1.send.drive; designs open to every account",
    "what": "Your files in Google Drive, like a file sharing service",
-   "state": "begun on 28 December: tries the interface of Google, then a plan; two designs are wanted"
+   "state": "the interface of Google is read, and the plan for the list is on the issue; two designs are wanted"
   },
   {
    "issue": 649,
    "who": "cl-1.send.design",
    "what": "Swap keys and keep contacts, as easy as it can be",
-   "state": "a first version is a pull request for the site; for v0.2.40"
+   "state": "built (pull request 2 of the site), read by security, with the quiet line of Dinis; for v0.2.41"
   },
   {
    "issue": 228,
    "who": "cl-1.send.design reads the lane",
    "what": "Tell us: the feedback of Dinis, from any page",
-   "state": "works from start to end, tried on 28 December; the page gets better with 653"
+   "state": "the lane works, and the better page comes with v0.2.39; Messages is built up to the drawer, a draft"
   },
   {
    "issue": 606,
    "who": "cl-2.send.conductor, cg-1.send.design",
    "what": "A design pass on making a card and opening one",
-   "state": "one next step on /open/ comes with v0.2.39; the design of cards is chosen, after 649 and 653"
+   "state": "one next step comes with v0.2.39; cards after Messages"
   },
   {
    "issue": 509,
@@ -169,7 +175,7 @@
    "issue": 228,
    "who": "cl-1.send.dev",
    "what": "Feedback from any page, set up by one of our own pictures",
-   "state": "live in v0.2.20. The set-up picture for the devices of Dinis is next"
+   "state": "the lane works, and the better page comes with v0.2.39; Messages is built up to the drawer, a draft"
   },
   {
    "issue": 535,
