@@ -37,6 +37,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 21:20Z: #303 row 5 taken in (c703f17, PR #721). Reviewer adds a question 'What if they have no internet yet?'. Row 9 helper still working.
 - 21:33Z: #303 row 9 handed in as PR #725 (patch after row 5; helper 261,482 tokens; gate and test_cases checked by me). Found: map's row 9 only partly right (picture and Drive need no key).
 - 22:22Z: #303 row 9 fixed on PR #725 (stop is on /sent/, not Keys). Row 7 handed in as PR #728 (helper 222,720 tokens; gate, test_lang, test_cases checked by me). In review: #725, #728.
+- 22:23Z: took #657 part 6 (three AI synthetic people try designs A and B; helpers write to scratchpad p657/v1..v3; designs served from p657/issues/... on port 8766). Branch cl-3/send-657.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
