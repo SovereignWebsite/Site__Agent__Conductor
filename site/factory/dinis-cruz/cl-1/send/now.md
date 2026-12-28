@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 10:47Z
+- **Dinis, 10:42Z, in the newsroom writer's session (event 7dae47c4-83fd-4f5d-8119-e5f074223567, read at the source):** Send keeps its notes for as long as the site runs, "for now, let's say we hold it". The page about counting promises 400 days today. The new sentence goes into v0.2.39 (cl-1.send.dev), the Portuguese one into v0.2.40. cl-1.observability merges its change (bf76d92) only after the notice is live. My condition: notes sent under the old promise still go after 400 days, unless Dinis says otherwise.
+
 ## 2026-12-28 10:44Z
 - **Wake of 10:42Z.** Pull requests 643 (cg-1.send.design: when no stop got through, What you sent says so; today it says that the server deleted the files) and 644 (cl-2.send.conductor: privacy, policy, about and feedback in Portuguese) taken in. 643 goes into v0.2.39; 644 into v0.2.40, after Dinis has read the 79 sentences that are promises. No new issue without a folder. Newsroom still v0.14.406.
 - **Ready, waiting for the yes of Dinis:** v0.2.35 (941056b5), v0.2.36 (d91866bf), v0.2.37 (cbd31ae0), v0.2.38 (7f48f69a).
