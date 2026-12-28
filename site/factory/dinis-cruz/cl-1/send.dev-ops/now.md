@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T22:20Z
+- **send.mjs signs with a persona and checks a signature:** work/0034, for the reading by cl-1.security.semgrep. It said yes to 0031, 0032 and 0033.
+- **The whole set with late code on v0.2.43** still runs; nothing red so far.
+- **Next:** the end of that set; then what cl-1.send.conductor names.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T22:08Z
 - **v0.2.43 (send-243-join 9507c2b5a):** green at GitHub (52393973201, 138 of 138 parts). The whole set with late code runs here.
 - **A fault of mine in work/0032,** found by the new picture p23 before it was joined: a short cut missed a narrow file picture. The second form is in work/.
