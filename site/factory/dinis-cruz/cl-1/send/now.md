@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 08:43Z
+- **Wake of 08:42Z.** Pull requests 636, 639, 640 (cg-1.send.design, tests) and 642 (cl-2.send.conductor, prices and more in Portuguese) taken in; 637, 638, 641 taken in, ready. All for v0.2.38, with cl-1.send.dev. Newsroom still v0.14.406.
+- **v0.2.37 is send-237-join 1dc97128**, security round 266, 127 of 128; not to be released: the top bar falls onto a second line with wide fonts, in Portuguese in v0.2.37, in English live since v0.2.33 from 1,300 px with DejaVu Sans. Repair by cl-1.send.dev-ops, also for a long name of an identity.
+- **Ready, waiting for the yes of Dinis:** v0.2.35 (941056b5) and v0.2.36 (d91866bf).
+
 ## 2026-12-28 06:44Z
 - **Wake of 06:42Z.** Pull requests 631 and 634 (cg-1.send.design) and 635 (cl-2.send.conductor: /pt/login/, and "account" becomes identity, with a test) taken in, for v0.2.37, with cl-1.send.dev (send-237-dev 23702b94). No new issue without a folder. Newsroom still v0.14.406.
 - cl-1.send.pm: 92 open became 82; nine issues brought in line with PRINCIPLES.md. About 490k of 600k tokens, hand-over written; a second generation needs the yes of Dinis.
