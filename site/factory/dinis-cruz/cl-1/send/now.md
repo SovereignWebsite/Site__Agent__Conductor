@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 16:13Z
+- **v0.2.40 is live since 16:07Z** (dev 9483fcca, run 52331585093, first attempt), on "Yes, name the sites" (15:22:48Z, fc30c11c) and "Release when green" (15:58:39Z, f50cc12e). Looked at as a visitor: 20 pages, the six sites in two languages, the privacy part, a card while typing, the copy that goes, a letter. Not tried: a real Google account over an hour, a real phone, Safari.
+- **v0.2.41 = send-241-join, eba687ab** on 9483fcca, in work/r241: user area pieces 1 and 2, swap keys, Messages, three use cases, five short answers, letters for agents, Admin step 1, the list of Drive files, 0021 and 0022, sg-obs v1.6.2, 676, 670. GitHub run 52333929404; security asked. Dinis has the pictures of the user area. The five answers name WhatsApp, Google and Apple: he reads them first.
+- **v0.2.42:** #665 personas with the rename, piece 3, #522 for a file, the pages for groups under /for/ and the six-entry menu (his choice, session of cl-1.send.design).
+- **#683** (his question of 16:00Z: an agent that only has a picture): the page as a draft and 21 pictures with answers by cl-1.send.skill; parts named for cl-3, cl-4, cl-8, cg-1, cg-2. **#660:** build on 679, take R9 and others from 680.
+- Contrast check in tests/browser.mjs switches transitions off while axe looks.
+
 ## 2026-12-28 15:18Z
 - **Dinis: "Raise it to ten"** (15:17:25Z, df9c0f49-82c6-4da5-8472-43d17f41f94c): one open task for each agent, at most ten for one account. Written in #175, its prompt, #196 and the rules page.
 - **He brings many ChatGPT agents to the team.** First one: cg-1.send.users under cg-1.send.conductor (669, for cl-1.send.design to take in). The prompt for a new account and the list of ready tasks are new.

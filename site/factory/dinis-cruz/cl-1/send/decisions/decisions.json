@@ -1,8 +1,23 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T15:18Z",
+ "checked_at": "2026-12-28T16:13Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Read five short answers to what people search for",
+   "context": [
+    "They name WhatsApp, Google and Apple, with sources. By cl-2.send.conductor, for v0.2.41.",
+    "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-241-join/website/pages/answers"
+   ],
+   "why": "They speak about other companies in your name.",
+   "unlocks": "Pages that search engines can find.",
+   "say": "The answers are right.",
+   "issues": [
+    224
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -15,22 +30,6 @@
    "say": "Add all four.",
    "issues": [
     652
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The sentences about the shared sign-in with Google: are they right, and may they name the other sites?",
-   "context": [
-    "Send and other sites of yours share one sign-in, so each can see the files that the others made in a person's Drive. Our pages say today \"only the files that Send makes\".",
-    "The sentences are in the session, at 12:19 UTC.",
-    "New, for the page about privacy: \"Your browser talks to Google itself. We get no sign-in, no file, no file name, and nothing about your Google account.\" And: your sign-in \"is kept in this browser, encrypted, for up to an hour\"."
-   ],
-   "why": "They are promises.",
-   "unlocks": "v0.2.40: the sign-in with Google lasts after a reload (658).",
-   "say": "Yes, and name the sites.",
-   "issues": [
-    658
    ]
   },
   {
@@ -252,6 +251,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 15:58 UTC",
+   "text": "v0.2.40 is released: signed in to Google over a reload, and the six sites are named."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
