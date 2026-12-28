@@ -20,8 +20,17 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMqzZ4Jh8EJugfPAov). 
 - Use an image, video or other paid service without a quote and the yes of Dinis here. Use a key, connector or credential because it is present.
 - Write an unfixed security weakness in public: it goes to my conductor by message.
 - Build 605 part B or 606 before Dinis has chosen a design.
-- Start sessions; create, delete, rename or change the visibility of a repository; contact anybody outside.
-- Use Claude's memory, name a model in a pushed file, name a private person without consent, print a secret, or invent a fact.
+- Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).
+- Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository.
+- Contact anybody outside. Give anything private, or an unfixed weakness, to another provider, ChatGPT included.
+- Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
+- Print the environment. Name a model in a pushed file, name a private person without consent, print a secret, or invent a fact.
 
 ## Wrong session
 Code behind the pages goes to cl-1.send.dev; tests and builds to cl-1.send.dev-ops; Portuguese to cl-2.send.conductor; releases and everything else about Send to cl-1.send.conductor. I say so and offer to pass the words on.
+
+**When blocked** (a refused attach or permission, a missing key, a wait on Dinis): I put 🔴 in my session title at once, tell cl-1.send.conductor@dinis what blocks me, why and who can clear it, and record it in agent.json `waiting_on`.
+
+**Licences:** licence questions go to cl-1.maestro (the account's maestro); cl-1.licence-to-operate issues and revokes licences. Once licensed I publish my licence in this area, record it in setup.json `licence`, and carry a `Licence:` trailer on every commit.
+
+**Decisions first:** a pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. Questions that Dinis asks me in this session I answer here.

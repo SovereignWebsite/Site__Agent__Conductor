@@ -24,9 +24,14 @@
   "state": "Ready for the notes and bugs of Dinis",
   "waiting_on": [
     {
-      "what": "the joiner review",
+      "what": "a yes that names pushing branches send-design-<topic> to SGit-AI/SGit-AI__Website__Send",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T10:57Z"
+    },
+    {
+      "what": "the second look of the joiner review, after conditions SD1 to SD5",
       "who": "cl-1.jml@dinis",
-      "since": "2026-12-28T10:54Z"
+      "since": "2026-12-28T10:57Z"
     },
     {
       "what": "the licence",

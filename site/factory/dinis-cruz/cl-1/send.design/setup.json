@@ -40,7 +40,7 @@
       "branch": "send-238-join, until the conductor names a new head",
       "role": "the site",
       "access": "attached with push; not used to write before the licence covers it",
-      "push_needed": "yes, branches named send-design-<topic>, after the licence",
+      "push_needed": "yes, branches named send-design-<topic>. Not before the licence covers it, and not before Dinis has named this push: his words of the basis say \"design work and fixes\" and do not name the repository",
       "checked": "7f48f69"
     },
     {
@@ -49,7 +49,7 @@
       "role": "the issues, and designs to click",
       "access": "attached with push; before the licence only for reading and comments",
       "push_needed": "yes, after the licence: issues/send-<n>/work/cl-1.send.design/",
-      "checked": "28 Dec 2026"
+      "checked": "664d8dd"
     }
   ],
   "key": {
@@ -70,7 +70,11 @@
       "Google Drive connector",
       "Claude Docs connector",
       "Claude artifacts connector",
-      "Higgsfield connector"
+      "Higgsfield connector",
+      "OPENROUTER_API_KEY",
+      "OPEN_ROUTER_KEY",
+      "PT_PILOT_ACCESS_KEY",
+      "SG_SEND_ACCESS_TOKEN"
     ],
     "rule": "by name only; never printed or in Git; any use needs the yes of Dinis in this session"
   },
@@ -92,6 +96,14 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "asked for, 28 Dec 2026"
-  }
+    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.design/gen1/round.json"
+  },
+  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+  "title": "⏳ ready for your notes and bugs 🎨 cl-1.send.design@dinis (gen 1)",
+  "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
+  "reviews": {
+    "jml": "conditions at 6e80592 (Site__Agent__JML de8ab36)"
+  },
+  "updated_at": "2026-12-28T10:57Z"
 }
