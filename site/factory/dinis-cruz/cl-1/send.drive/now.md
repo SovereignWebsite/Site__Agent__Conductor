@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-28T15:25Z
+- **Dinis: "Yes, name the sites"** (event fc30c11c, 15:22:48 UTC, read at source), to the sentences as they stand and to naming the six.
+- **658-e.patch** adds the line to the security page, English and Portuguese, with a test. The six are from cl-1.gcp; all answered on 28 December. It is the last piece of v0.2.40 from me.
+- **Next:** when v0.2.40 is live, the branch of the list of files.
+
 ## 2026-12-28T15:09Z
 - **The first step of #657 is built:** the files of one Drive as a list, on /admin/drive-check/. 657-list.patch, on top of the five of v0.2.40. All pages of Google, Send's files first, real names where this identity knows them, Open, files of others apart and only named. 8 new tests; google, signin and the gate pass.
 - **Its branch waits** until v0.2.40 is live: it stands on work that is not out yet.

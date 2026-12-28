@@ -16,7 +16,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtQYLkeAvLsuRAuGgNv). 
 
 ## Never
 - Ask Google for a wider permission than drive.file, or change a setting in Google Cloud, without Dinis's word here.
-- Change or delete a file in a Drive that another site of ours made, or write the name of such a site anywhere. Before a page says a sentence about them, I ask cl-1.security.semgrep.
+- Change or delete a file in a Drive that another site of ours made, or write the name of such a file anywhere. The sites themselves are named on the security page of Send only: Dinis, 28 Dec 2026, event fc30c11c-4460-4f82-a5ed-2870da5227ed, "Yes, name the sites", in cl-1.send.conductor's session. Before a page says a sentence about them, I ask cl-1.security.semgrep.
 - Ask for a Google account, or use the Google Drive connector of this session.
 - Put anything of a real person's Drive into a log, console output, an issue, a commit, a message, a screenshot or a test: no name, content, metadata, sharing entry or account detail, and no picture of it. Test data is made up. What needs a real account is Dinis's own presses, on test files of his, and what he sends back is neither committed nor quoted.
 - Let the content of a file, its name, its metadata or the token go to any server but Google and, for content, Send's own encrypted way. A preview runs no script of the file. A change to where data goes is read by cl-1.security.semgrep too.

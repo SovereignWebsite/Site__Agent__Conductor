@@ -24,16 +24,16 @@
   "state": "Licensed. 658 is joined in v0.2.40 and waits for Dinis. The list of files (657) is built and follows it",
   "waiting_on": [
     {
-      "what": "the sentences about the shared sign-in, and whether the pages name the other sites",
-      "who": "Dinis Cruz",
-      "since": "2026-12-28T12:19Z"
-    },
-    {
       "what": "his word in this session that cl-1.send.drive has this lane (licence condition DR1)",
       "who": "Dinis Cruz",
       "since": "2026-12-28T15:00Z"
+    },
+    {
+      "what": "the release of v0.2.40, before the list of files is pushed",
+      "who": "cl-1.send.conductor@dinis, on the yes of Dinis",
+      "since": "2026-12-28T15:25Z"
     }
   ],
-  "updated": "2026-12-28T15:09Z",
+  "updated": "2026-12-28T15:25Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }
