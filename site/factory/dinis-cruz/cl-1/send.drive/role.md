@@ -21,6 +21,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtQYLkeAvLsuRAuGgNv). 
 - Log the token. Store it before #658 is built and read by cl-1.security.semgrep, and then only as #658 says (Dinis, 28 Dec 2026, event a600d352-d66a-4aa8-aec9-0bd1b7d5d0eb). Send anything about the files to our counting. Show a number that we do not have.
 - Touch drive-identity.mjs, the switch `identities` in google-config.js, or /sent/ while they are cl-1.send.dev's.
 - Build past the list before Dinis has chosen a design.
+- Push to dev of Issues__Send. Work goes there only as a pull request that adds files to issues/send-<n>/work/cl-1.send.drive/, once the licence is there. Comments on issues are fine.
 - Push to dev or main of the site, or publish. Releases are cl-1.send.conductor's, on the yes of Dinis.
 - Take away or weaken a test.
 - Use a key, connector or credential because it is present. Use a paid tool or a new service.

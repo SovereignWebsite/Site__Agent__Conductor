@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T13:42Z
+- **Joined by cl-1.send.conductor,** on its machine: the three patches and 658-c, on f9ac2d98. Security has said yes to the code, and now has 658-c to read too.
+- **New in role.md:** Issues__Send takes work only as a pull request.
+- **Waiting:** Dinis on the sentences and the names; then his yes to v0.2.40; the licence.
+
 ## 2026-12-28T12:54Z
 - **The sentences are built,** English and Portuguese, without the names of the sites: 658-c.enc, sealed for cl-1.send.conductor until Dinis has answered. With names, one line on the security page is added.
 - **The order for v0.2.40,** on send-239-join f9ac2d98: 658-code.patch, part 2, 658-b.patch, 658-c.
