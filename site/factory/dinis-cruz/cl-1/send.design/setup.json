@@ -68,7 +68,7 @@
       "repo": "SovereignWebsite/Issues__Send",
       "branch": "dev",
       "role": "the issues, and designs to click",
-      "access": "attached with push; not used until cl-1.send.conductor says go (one push, d9c4c6f, was against the rules there)",
+      "access": "attached with push; a curator in rules/roles.json since 2026-12-28",
       "push_needed": "yes, on the words of Dinis: issues/send-<n>/work/cl-1.send.design/, and the pull requests of the other design agents",
       "checked": "664d8dd",
       "basis": {
@@ -118,12 +118,12 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.send.conductor@dinis"
   },
-  "title_pattern": "<health> <activity> 🎨 cl-1.send.design@dinis (gen <N>)",
+  "title_pattern": "<health> <activity> 🎨 🪪 cl-1.send.design@dinis (gen 1)",
   "role_file": "role.md",
   "licence": {
-    "file": "",
-    "commit": "",
-    "state": "round open, no licence yet"
+    "file": "licence/licence.json",
+    "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 5e7b94b",
+    "state": "licensed with conditions, issued 2026-12-28T15:02Z; open: DS1"
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
@@ -143,5 +143,6 @@
     "when": "2026-12-28T11:03:27Z",
     "access": "read only"
   },
-  "lane_confirmed_by_dinis": "not yet in a form that names cl-1.send.design and its lane (DS1); asked here on 2026-12-28"
+  "lane_confirmed_by_dinis": "not yet in a form that names cl-1.send.design and its lane (DS1); asked here on 2026-12-28",
+  "key_exposures": []
 }

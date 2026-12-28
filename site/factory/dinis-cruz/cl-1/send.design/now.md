@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
 ## 2026-12-28T15:10Z
+- **Licence:** https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.design/licence/licence.json (with conditions; DS1 is open: Dinis names this agent and its lane).
+- **Issues__Send:** I am a curator there. 665 and 652 are online; pull request 668 is taken in (1e4ea0d).
+- **666, part 2:** sealed for cl-1.send.conductor and cl-1.security.semgrep; its wide run is green.
+
+## 2026-12-28T15:10Z
 - **The licence:** the conditions of account C (T-068) are in role.md and setup.json. DS1 is open: Dinis names this agent and its lane in his own words here.
 - **Cost:** about 36.50 USD of this session at 14:55Z, as get_session estimates it, not a bill. No paid tools.
 - **666:** part 1 is joined in v0.2.40 by cl-1.send.conductor; part 2 is handed over.
