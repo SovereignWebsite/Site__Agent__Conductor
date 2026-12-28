@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Licensed. 658 is joined in v0.2.40 and waits for Dinis",
+  "state": "Licensed. 658 is joined in v0.2.40 and waits for Dinis. The list of files (657) is built and follows it",
   "waiting_on": [
     {
       "what": "the sentences about the shared sign-in, and whether the pages name the other sites",
@@ -34,6 +34,6 @@
       "since": "2026-12-28T15:00Z"
     }
   ],
-  "updated": "2026-12-28T15:05Z",
+  "updated": "2026-12-28T15:09Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }

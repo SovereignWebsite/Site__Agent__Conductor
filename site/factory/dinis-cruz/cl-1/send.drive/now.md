@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-28T15:09Z
+- **The first step of #657 is built:** the files of one Drive as a list, on /admin/drive-check/. 657-list.patch, on top of the five of v0.2.40. All pages of Google, Send's files first, real names where this identity knows them, Open, files of others apart and only named. 8 new tests; google, signin and the gate pass.
+- **Its branch waits** until v0.2.40 is live: it stands on work that is not out yet.
+- **The sealed files are removed.** Both readers have them.
+- **Joiner:** pass at c2450fd. DR1 is in the one question of cl-1.maestro to Dinis.
+
 ## 2026-12-28T15:05Z
 - **Licensed,** with conditions, signed by cl-1.maestro. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json
 - **v0.2.40** has all five patches, joined by cl-1.send.conductor. Security has read them all.

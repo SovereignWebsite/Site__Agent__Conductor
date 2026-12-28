@@ -1,0 +1,230 @@
+diff --git a/tests/parts.json b/tests/parts.json
+index a4124af..4df740d 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -72,6 +72,7 @@
+   {"file": "agents", "part": "agents", "seconds": 116, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"]},
+   {"file": "google", "part": "google", "seconds": 45},
+   {"file": "signin", "part": "signin", "seconds": 20, "about": "the sign-in with Google, kept in this browser (Issues__Send #658)"},
++  {"file": "drive_list", "part": "all", "seconds": 15, "about": "the files of one Google Drive as a list (Issues__Send #657)"},
+   {"file": "policy", "part": "policy", "seconds": 18},
+   {"file": "obs", "part": "counting", "seconds": 18, "about": "what send.sgit.ai counts (Issues__Send #206); no note leaves the runner"},
+   {"file": "problems", "part": "problems", "seconds": 46},
+diff --git a/tests/pretend-google.mjs b/tests/pretend-google.mjs
+index 1956e38..7bfd46e 100644
+--- a/tests/pretend-google.mjs
++++ b/tests/pretend-google.mjs
+@@ -61,7 +61,8 @@ export async function pretend(o = {}, { origin, cleanup }) {
+         if (!g.tokens.has(bearer)) return no(401, 'authError')
+         if (q.method === 'GET' && u.pathname === '/drive/files') {          // the files of this app: what drive.file shows (#605); an identity file by its appProperties
+             const ask = u.searchParams.get('q'), kind = /appProperties has \{ key='kind' and value='([\w-]+)' \} and trashed = false/.exec(ask)?.[1]; assert.ok(ask === 'trashed = false' || kind, ask)
+-            return answer(200, { files: [...g.files.values()].filter(f => !f.trashed && (!kind || f.appProperties?.kind === kind)).map(f => ({ id: f.id, name: f.name, createdTime: '2026-12-27T18:00:00.000Z' })) })
++            const all = [...g.files.values()].filter(f => !f.trashed && (!kind || f.appProperties?.kind === kind)).map(f => ({ id: f.id, name: f.name, size: String(f.data.length), createdTime: f.createdTime ?? '2026-12-27T18:00:00.000Z', shared: f.permissions.some(p => p.type === 'anyone'), ...(f.appProperties && { appProperties: f.appProperties }) }))
++            const from = Number(u.searchParams.get('pageToken') ?? 0), most = Math.min(o.page ?? 1000, Number(u.searchParams.get('pageSize'))); return answer(200, { files: all.slice(from, from + most), ...(from + most < all.length && { nextPageToken: String(from + most) }) })          // o.page: so many at a time
+         }
+         if (q.method === 'POST' && u.pathname === '/drive/files') { const m = JSON.parse(body); assert.deepEqual(Object.keys(m.appProperties).sort(), ['id', 'kind', 'v']); const fid = '1' + randomBytes(24).toString('base64url'); g.files.set(fid, { id: fid, name: m.name, data: Buffer.alloc(0), appProperties: m.appProperties, rev: 0, permissions: [{ id: 'owner1', type: 'user' }], trashed: false }); return answer(200, { id: fid }) }
+         { const [, pid] = /^\/upload\/files\/([^/]+)$/.exec(u.pathname) || []; if (pid && q.method === 'PATCH') { const pf = g.files.get(pid); if (!pf) return no(404, 'notFound'); if (o.noContent) { o.noContent = false; return no(403, 'storageQuotaExceeded') } pf.data = body; pf.rev++; return answer(200, { headRevisionId: 'r' + pf.rev }) } }
+diff --git a/tests/test_drive_list.mjs b/tests/test_drive_list.mjs
+new file mode 100644
+index 0000000..e0887a2
+--- /dev/null
++++ b/tests/test_drive_list.mjs
+@@ -0,0 +1,65 @@
++/* test_drive_list.mjs: the files of one Google Drive as a list (Issues__Send #657), on /admin/drive-check/, with the pretend Google. Every name is made up.
++ *
++ *   node --test tests/test_drive_list.mjs */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { pretend } from './pretend-google.mjs'
++import { parts } from './stop.mjs'
++import { start, end, visitor as someone, origin, look } from './browser.mjs'
++import { join, canOpen, realName } from '../website/assets/app/drive-list.mjs'
++
++const cleanup = [], T = { timeout: 15000 }, KEY = 'k'.repeat(43), id = n => '1' + String(n).padStart(32, 'a')
++before(start)
++after(async () => { for (const f of cleanup) f(); await end() })
++const says = (page, words) => page.waitForFunction(w => new RegExp(w).test(document.querySelector('#trial-says')?.textContent), words.source, T)
++const put = (g, n, name, more = {}) => g.files.set(id(n), { id: id(n), name, data: Buffer.alloc(more.size ?? 2048), permissions: [{ id: 'owner1', type: 'user' }, ...more.shared === false ? [] : [{ id: 'anyoneWithLink', type: 'anyone' }]], trashed: false, createdTime: `2026-12-${String(more.day ?? 10).padStart(2, '0')}T10:00:00.000Z`, ...(more.kind && { appProperties: { kind: more.kind, v: '1' } }) })
++const entry = (n, label, more = {}) => ({ id: 'e' + n, kind: 'send-transfer', label: `${label} (in your Google Drive)`, value: `g.${id(n)}/${KEY}`, where: 'google-drive', fileId: id(n), link: `https://send.sgit.ai/open/#g.${id(n)}`, endpoint: 'https://send.sgraph.ai', created: `2026-12-${String(n).padStart(2, '0')}T10:00:00.000Z`, ...more })
++/** A Drive with a file of each sort, and an identity that knows two of them and one that is not there. */
++async function full(o = {}) {
++    const g = await pretend(o, { origin, cleanup })
++    put(g, 1, 'Send, encrypted file, 2026-12-11', { kind: 'send-file', day: 11 }); put(g, 2, 'Send, encrypted file, 2026-12-12', { day: 12, shared: false }); put(g, 3, 'Send, encrypted file, 2026-12-13', { kind: 'send-file', day: 13 })
++    put(g, 4, 'Send, encrypted file, 2026-12-09', { day: 9 }); put(g, 5, 'made-up-rowing-plan.json', { day: 14 }); put(g, 6, 'send-identity-Made-Up.txt', { kind: 'send-identity', day: 8 })
++    return g
++}
++const RING = { version: 1, entries: [entry(1, 'made-up tulips.pdf'), entry(2, 'made-up <b>plan</b>.txt'), entry(7, 'made-up gone.txt'), entry(8, 'made-up stopped.txt', { revoked: '2026-12-20T10:00:00.000Z' })] }
++async function visit(g, { ring = RING, width = 1280, ...more } = {}) {
++    const v = await someone({ server: false, lost: true, accept: true, viewport: { width, height: 900 }, ...more }), { page } = v
++    await v.context.addInitScript(([s, r]) => { try { localStorage.setItem('send.sgit.ai.google-test', s); if (r && !localStorage.getItem('send.sgit.ai.keyring.v1')) localStorage.setItem('send.sgit.ai.keyring.v1', r) } catch { /* the pretend Google's own page */ } }, [JSON.stringify(g.settings), ring && JSON.stringify(ring)])
++    await page.goto(origin + '/admin/drive-check/'); await page.waitForSelector('#trial-sign-in:enabled'); const [p] = await Promise.all([page.waitForEvent('popup'), page.click('#trial-sign-in')]); await p.click('#yes'); return v
++}
++
++describe('drive_list: the files of one Google Drive (#657)', { concurrency: 4, skip: parts('all').skip('all') }, () => {
++    test('the two lists as one: by the id alone, the mark, the name as a sign, an identity, a file of somebody else, and what is not there', () => {
++        const file = (n, more) => ({ id: id(n), name: 'Send, encrypted file, 2026-12-11', createdTime: '2026-12-11T10:00:00.000Z', shared: true, ...more })
++        const { ours, others, identities, missing } = join([file(1), file(2, { appProperties: { kind: 'send-file' } }), file(3), file(4, { name: 'other.json' }), file(5, { appProperties: { kind: 'send-identity' } }), file(6, { appProperties: { kind: 'something' } })], [entry(1, 'a.txt'), entry(9, 'b.txt'), { ...entry(4, 'not in Drive'), where: undefined }])
++        assert.deepEqual(ours.map(x => [x.file.id, realName(x), x.sure]), [[id(1), 'a.txt', true], [id(2), null, true], [id(3), null, false]]); assert.deepEqual(others.map(f => f.id), [id(4), id(6)], 'a file with the mark of another site is not ours, whatever its name'); assert.equal(identities, 1); assert.deepEqual(missing.map(e => e.fileId), [id(9)])
++        const x = { file: file(1), entry: entry(1, 'a') }; assert.equal(canOpen(x), true)
++        for (const no of [{ entry: null }, { file: file(1, { shared: false }) }, { entry: entry(1, 'a', { revoked: 'x' }) }, { entry: entry(1, 'a', { value: `g.${id(1)}/p.${KEY}` }) }, { entry: entry(1, 'a', { value: `g.${id(2)}/${KEY}` }) }]) assert.equal(canOpen({ ...x, ...no }), false, JSON.stringify(no))
++    })
++    test('on the page: the real names that this identity knows, the newest first; a file without its key says so; others are apart, with no button; nothing in Drive changes', async () => {
++        const g = await full(), v = await visit(g), { page } = v; await says(page, /^4 files that Send made in this Drive\.$/)
++        assert.deepEqual(await page.locator('#trial-ours h3').allInnerTexts(), ['An encrypted file', 'made-up <b>plan</b>.txt', 'made-up tulips.pdf', 'An encrypted file'])
++        const rows = await page.locator('#trial-ours > li').allInnerTexts(); assert.match(rows[0], /no key for it\. Another identity or another device sent it/); assert.match(rows[1], /Not shared/); assert.match(rows[2], /Whoever has its picture or link can open it/); assert.match(rows[3], /looks like a file of Send/); assert.match(rows[2], /2\.0 KB|2 KB/)
++        assert.deepEqual(await page.locator('[data-open]').evaluateAll(l => l.map(b => b.dataset.open)), [id(1)], 'Open only where it is shared and its key is here')
++        assert.match(await page.textContent('#trial-identities'), /^One identity of Send is kept/); assert.match(await page.textContent('#trial-missing'), /made-up gone\.txt/); assert.doesNotMatch(await page.textContent('#trial-files'), /stopped\.txt/)
++        assert.equal(await page.locator('#trial-others').evaluate(d => d.open), false); assert.match(await page.textContent('#trial-others'), /made-up-rowing-plan\.json/); assert.equal(await page.locator('#trial-others button, #trial-others a').count(), 0)
++        assert.deepEqual([...new Set(g.log.filter(r => r.url.startsWith('/drive') || r.url.startsWith('/upload')).filter(r => r.method !== 'OPTIONS').map(r => r.method))], ['GET']); assert.equal(g.log.filter(r => r.method === 'GET' && r.url.startsWith('/drive/files')).length, 1, 'one request for the whole list')
++        for (const secret of [KEY, 'tulips', 'rowing']) for (const s of [...v.sent, ...g.log.map(r => r.url + r.body)]) assert.ok(!s.includes(secret), secret); assert.deepEqual(v.faults, [])
++    })
++    test('more than one page of Google: all of them are listed, and the number is true', async () => {
++        const g = await pretend({ page: 40 }, { origin, cleanup }); for (let n = 1; n <= 130; n++) put(g, n, 'Send, encrypted file, 2026-12-10', { kind: 'send-file' })
++        const { page } = await visit(g, { ring: null }); await says(page, /^130 files that Send made/); assert.equal(await page.locator('#trial-ours > li').count(), 130)
++    })
++    test('Open hands the file to the page that opens it, with its key in no address', async () => {
++        const g = await full(), v = await visit(g), { page } = v; await says(page, /4 files/); await page.click('[data-open]'); await page.waitForURL(origin + '/open/', T); await page.waitForFunction(() => /Google Drive/.test(document.querySelector('main').textContent)); assert.ok(!page.url().includes(KEY)); for (const s of v.sent) assert.ok(!s.includes(KEY))
++    })
++    test('when another tab disconnects, the names go from this page too', async () => {
++        const g = await full(), v = await visit(g), { page } = v; await says(page, /4 files/); const two = await v.context.newPage(); await two.goto(origin + '/admin/drive-check/'); await says(two, /4 files/)
++        await two.evaluate(async () => { const at = performance.getEntriesByType('resource').find(r => /\/app\/google\.js/.test(r.name)).name; (await import(at)).signOut() }); await page.waitForFunction(() => !document.querySelector('#trial-files').textContent, null, T); assert.equal(await page.textContent('#trial-says'), '')
++    })
++    for (const [width, scheme] of [[320, 'dark'], [390, 'light'], [1280, 'light']]) test(`it fits, ${width} px, ${scheme}, also with double text; the keyboard reaches Open`, async () => {
++        const g = await full(); put(g, 9, 'Send, encrypted file, 2026-12-15', { kind: 'send-file', day: 15 }); const v = await visit(g, { width, colorScheme: scheme, ring: { version: 1, entries: [...RING.entries, entry(9, 'made-up-' + 'very-long-name-'.repeat(9) + '.txt')] } }), { page } = v; await says(page, /5 files/); await look(page, `drive-list-${width}`)
++        const wide = () => page.evaluate(() => document.documentElement.scrollWidth - innerWidth); assert.ok(await wide() <= 0); await page.evaluate(() => { document.documentElement.style.fontSize = '200%' }); assert.ok(await wide() <= 0, 'double text')
++        await page.focus('#trial-sign-in'); await page.keyboard.press('Tab'); assert.ok(await page.evaluate(() => document.activeElement.matches('[data-open]')))
++    })
++})
+diff --git a/website/assets/app/drive-check.js b/website/assets/app/drive-check.js
+index 7ae426e..67f7811 100644
+--- a/website/assets/app/drive-check.js
++++ b/website/assets/app/drive-check.js
+@@ -1,19 +1,42 @@
+-/* drive-check.js: /admin/drive-check/, the trial of Issues__Send 605 piece E: does drive.file show, on a second device, the files that Send made on
+- * another one? It signs in (google.js, the token kept as google-keep.mjs says) and lists them: names and dates, nothing else. It writes nothing. */
++/* drive-check.js: /admin/drive-check/, the first step of the page of files (Issues__Send #657), and the trial of 605 piece E: does drive.file show, on a second device, the files that
++ * Send made on another one? It signs in (google.js, the token kept as google-keep.mjs says) and lists them, joined with what this identity sent (drive-list.mjs). It changes nothing in
++ * Drive. A name is shown to the person and goes nowhere else. A file that Send did not make is only named, apart. */
+ import * as google from './google.js'
+-import { h, status } from './ui.js'
++import { loadApi, settings } from './api.js'
++import { h, status, button, bytesLabel } from './ui.js'
++import { leaveNote } from '../secret/pass-on.mjs'
++import { join, realName, canOpen } from './drive-list.mjs'
+ 
+ const says = document.getElementById('trial-says'), list = document.getElementById('trial-files'), go = document.getElementById('trial-sign-in')
+-if (!google.configured()) { go.disabled = true; status(says, 'Google Drive is not switched on here.', 'error') }
++const sent = loadApi().then(send => settings(send).ring.list({ kind: send.KEYRING_KINDS.TRANSFER })); sent.catch(() => {})          // not waited for here: a press on the button counts from the first moment
++const day = t => new Date(t).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }), many = (n, one, more) => n === 1 ? one : `${n} ${more}`
++
++function one(x) {
++    const { file, entry, sure } = x, name = realName(x)
++    const line = [`Made on ${day(file.createdTime)}`, file.size && bytesLabel(Number(file.size)), file.shared === true ? 'Whoever has its picture or link can open it' : file.shared === false ? 'Not shared' : ''].filter(Boolean).join(' · ')
++    const open = canOpen(x) && button('Open', () => { if (leaveNote(entry.value, 'own')) location.href = '/open/'; else status(says, 'This browser keeps no notes, so the file cannot be handed to the page that opens it.', 'error') }, 'secondary', { 'data-open': file.id, 'aria-label': `Open: ${name}` })
++    return h('li', { 'data-file': file.id }, h('h3', { translate: 'no' }, name ?? 'An encrypted file'), h('p', {}, line),
++        !entry && h('p', { class: 'muted' }, sure ? 'This identity has no key for it. Another identity or another device sent it. To open it, use its picture, or the identity that sent it.' : 'It has the name that Send gives, so it looks like a file of Send. This identity has no key for it.'),
++        h('p', { class: 'muted' }, 'In Drive: ', h('span', { translate: 'no' }, file.name)), open && h('p', { class: 'row-actions' }, open))
++}
++const apart = (id, title, words, names) => names.length ? h('details', { id }, h('summary', {}, title), h('p', {}, words), h('ul', {}, names.map(n => h('li', { translate: 'no' }, n)))) : ''
++
++function draw(files, entries) {
++    const { ours, others, identities, missing } = join(files, entries)
++    list.replaceChildren(ours.length ? h('ul', { class: 'list', id: 'trial-ours' }, ours.map(one)) : '',
++        identities ? h('p', { id: 'trial-identities' }, `${many(identities, 'One identity of Send is', 'identities of Send are')} kept in this Drive too.`) : '',
++        apart('trial-missing', `Sent from here, and not in this Drive: ${missing.length}`, 'They were deleted, or they are in the Drive of another Google account. We cannot tell which.', missing.map(entry => realName({ entry }))),
++        apart('trial-others', `Not made by Send: ${others.length}`, 'Other sites of ours share this sign-in, so Google shows their files here too. Send does not open, change or delete them.', others.map(f => f.name)))
++    status(says, ours.length ? `${many(ours.length, 'One file', 'files')} that Send made in this Drive.` : 'No file that Send made is in this Drive, or Google does not show them here.', ours.length ? 'ok' : 'error')
++}
+ async function show(signIn) {
+     go.disabled = true; status(says, signIn ? 'Signing in with Google…' : 'Looking in your Drive…')
+     try {
+         if (signIn) await google.signIn({ onClosed: () => status(says, 'The Google window looks closed. If you closed it, press the button again.') })
+-        const files = await google.listMine()
+-        list.replaceChildren(...files.map(f => h('li', {}, f.name, ', made on ', new Date(f.createdTime).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }))))
+-        status(says, files.length ? `${files.length === 1 ? 'One file' : `${files.length} files`} that Send made in this Drive.` : 'No file that Send made is in this Drive, or Google does not show them here.', files.length ? 'ok' : 'error')
+-    } catch (e) { status(says, e.message, 'error') }
++        const files = await google.listMine(), entries = await sent; if (google.isSignedIn()) draw(files, entries)
++    } catch (e) { list.replaceChildren(); status(says, e.message, 'error') }
+     finally { go.disabled = false }
+ }
+-go.addEventListener('click', () => show(true))
+-google.ready.then(() => { if (google.isSignedIn()) show(false) })          // signed in on another page already (#658)
++if (!google.configured()) { go.disabled = true; status(says, 'Google Drive is not switched on here.', 'error') }
++else { go.addEventListener('click', () => show(true)); google.ready.then(() => { if (google.isSignedIn()) show(false) }) }          // signed in on another page already (#658)
++google.onChange(() => { if (!google.isSignedIn()) { list.replaceChildren(); status(says, '') } else if (!list.firstChild) show(false) })          // another tab signed out: the names go too
+diff --git a/website/assets/app/drive-list.mjs b/website/assets/app/drive-list.mjs
+new file mode 100644
+index 0000000..857f22f
+--- /dev/null
++++ b/website/assets/app/drive-list.mjs
+@@ -0,0 +1,29 @@
++/* drive-list.mjs: the files of one Google Drive and what one identity sent, as one list (Issues__Send #657). Pure: it asks nobody, and keeps nothing.
++ * The two are joined by the id of the file in Drive, never by a name. Google shows a page every file that was made with this sign-in, also by other sites of ours.
++ *
++ *   join(files, entries) -> { ours, others, identities, missing }
++ *       ours        [{ file, entry | null, sure }], the newest first. entry: what this identity knows of it, its real name and its key. sure: false when only the name in Drive says that Send made it
++ *       others      files that Send did not make, or that do not say so: to look at, and nothing else
++ *       identities  how many files are an identity of Send (#605): never listed as a file
++ *       missing     what this identity sent to a Drive and is not in this one: deleted, or in another account. Google does not say which */
++import { nameOf, google as inDrive } from './sent-list.mjs'
++
++export const MARK = 'send-file', IDENTITY = 'send-identity', NAMED = /^Send, encrypted file, \d{4}-\d\d-\d\d$/
++const newest = (a, b) => a < b ? 1 : a > b ? -1 : 0
++
++export function join(files, entries) {
++    const sent = entries.filter(e => inDrive(e) && e.fileId), known = new Map(sent.map(e => [e.fileId, e])), here = new Set(files.map(f => f.id)), ours = [], others = []; let identities = 0
++    for (const file of files) {
++        const kind = file.appProperties?.kind, entry = known.get(file.id) ?? null
++        if (kind === IDENTITY) identities++
++        else if (entry || kind === MARK) ours.push({ file, entry, sure: true })
++        else if (!kind && NAMED.test(file.name)) ours.push({ file, entry: null, sure: false })          // from before the mark: its name is a sign, and no proof
++        else others.push(file)
++    }
++    ours.sort((a, b) => newest(a.file.createdTime, b.file.createdTime))
++    return { ours, others, identities, missing: sent.filter(e => !here.has(e.fileId) && !e.revoked).sort((a, b) => newest(a.created, b.created)) }
++}
++/** The name as the person knows it, or null when this identity does not know the file. */
++export const realName = ({ entry }) => entry ? nameOf(entry) : null
++/** /open/ takes the address and the key from the entry, when the file is shared and its key is whole: not one that needs a passphrase or somebody's own key. */
++export const canOpen = ({ file, entry }) => !!entry && !entry.revoked && file.shared === true && new RegExp(`^g\\.${file.id}/[\\w-]{43}$`).test(entry.value ?? '')
+diff --git a/website/assets/app/google.js b/website/assets/app/google.js
+index c042bea..7de7c81 100644
+--- a/website/assets/app/google.js
++++ b/website/assets/app/google.js
+@@ -172,10 +172,15 @@ export async function writeIdentity(fileId, text, revision) {
+     return content(fileId, text)
+ }
+ 
+-/** The files that Send made in this Drive, newest first: { id, name, createdTime }. drive.file shows only those (the trial of #605, /admin/drive-check/). */
++/** Every file in this Drive that was made with this sign-in, the newest first, all pages of it: { id, name, size, createdTime, shared, appProperties }. drive.file shows only those, and also those of
++ *  other sites of ours that share the sign-in: which are of Send is for drive-list.mjs to say (#657). */
+ export async function listMine() {
+-    const r = await call(`${GOOGLE.drive}/files?` + new URLSearchParams({ q: 'trashed = false', fields: 'files(id,name,createdTime)', orderBy: 'createdTime desc', pageSize: '100' }))
+-    return ((await r.json()).files ?? []).filter(f => isFileId(f.id))
++    const all = []; let page = ''
++    do {
++        const r = await (await call(`${GOOGLE.drive}/files?` + new URLSearchParams({ q: 'trashed = false', fields: 'nextPageToken,files(id,name,size,createdTime,shared,appProperties)', orderBy: 'createdTime desc', pageSize: '1000', ...page && { pageToken: page } }))).json()
++        all.push(...r.files ?? []); page = r.nextPageToken ?? ''
++    } while (page)
++    return all.filter(f => isFileId(f.id))
+ }
+ /** Who is signed in (issue 385): { name, email, photo }. Drive's about.get needs no more than drive.file. It stays in this module's memory, as the
+  *  token does: never in storage, a log or an address. */
+diff --git a/website/pages/admin/drive-check/index.html b/website/pages/admin/drive-check/index.html
+index ab1bc96..2624d2b 100644
+--- a/website/pages/admin/drive-check/index.html
++++ b/website/pages/admin/drive-check/index.html
+@@ -7,11 +7,11 @@ policy: [server, drive]
+ ---
+ <div class="h-wrap h-admin">
+ <div class="h-admin__top"><h1>Drive on a second device</h1>
+-<p class="h-lead">Sign in with Google, and this page lists the files that Send made in your Google Drive. Use it on a device where you did not send them: if they are listed, Send can find an identity kept in Drive there too.</p>
++<p class="h-lead">Sign in with Google, and this page lists the files in your Google Drive that were made with this sign-in, those of Send first. Use it on a device where you did not send them: if they are listed, Send can find an identity kept in Drive there too.</p>
+ <p>It asks for the same one permission as sending through Drive: only files that were made with this sign-in. Other sites of ours share it, so the list can hold files that Send did not make. It changes nothing. Your sign-in is kept in this browser, encrypted, for an hour at most.</p>
+ <p class="h-btns"><button class="h-btn" id="trial-sign-in" type="button">Sign in with Google</button></p>
+ <p id="trial-says" class="progress" role="status"></p>
+-<ul id="trial-files"></ul>
++<div id="trial-files"></div>
+ <p>When this page shows the files, <a href="/login/drive/">the page of an identity in Google Drive</a> can be switched on. Until then it says that it is not.</p>
+ <p><a href="/admin/">Back to Admin</a></p></div>
+ </div>
