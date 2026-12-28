@@ -51,7 +51,8 @@ export function service(address, live) {
     async function keep(line) {
         await appendFile(path.join(area, 'writes.jsonl'), JSON.stringify({ at: new Date().toISOString(), ...line }) + '\n')
         git('add', '--', 'writes.jsonl'); git('commit', '-q', '-m', `send.usage: a write on the service, ${line.write}, ${line.step}\n\nAgent: ${AGENT}\nClaude-Session: ${SESSION}`, '--', 'writes.jsonl')
-        git('push', '-q', 'origin', 'dev')
+        // Others push to this branch too. Then their work is merged in, and the push is tried again.
+        for (let i = 1; ; i++) try { return void git('push', '-q', 'origin', 'dev') } catch (e) { if (i === 4) throw e; git('fetch', '-q', 'origin', 'dev'); git('merge', '-q', '--no-edit', '-m', `Merge dev into dev\n\nAgent: ${AGENT}\nClaude-Session: ${SESSION}`, 'FETCH_HEAD') }
     }
     const said = event => EVENT.test(event ?? '') ? event : stop('the yes has no event of Dinis\'s words')
     const batchOf = (all, event) => all.filter(t => t.metadata?.batch === event)
