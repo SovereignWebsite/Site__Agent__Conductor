@@ -78,7 +78,9 @@ The one red part of the whole set on the closing head of v0.2.34 (125 of 126 her
 
 `two-at-once/0005`, on send-237-join 74987bd7 (v0.2.37); made again on 28 December, for v0.2.38. `tests/parts.json` only, and there only the seconds.
 
-The shares of the ten machines came from three runs with the older browser. Now they come from 12 green runs with Chromium 153, each time divided by the speed of its machine (0.72 to 1.32). Reckoned for ten machines of the same speed, the longest has 251 seconds of tests in place of 277, and the middle is 225. The same 128 parts, each on exactly one machine. Not yet tried at GitHub.
+The shares of the ten machines came from three runs with the older browser. Now they come from 12 green runs with Chromium 153, each time divided by the speed of its machine (0.72 to 1.32). Reckoned for ten machines of the same speed, the longest has 251 seconds of tests in place of 277, and the middle is 225. The same 128 parts, each on exactly one machine.
+
+Tried at GitHub on 28 December (08fc7407, run 52266576871): green, but the longest machine tested for 327 seconds, and for 325 and 316 in the two runs with the old shares. The machines there differ in speed (0.82 to 1.25 in these runs), and the slowest decides. With speeds drawn at random the new shares are faster in about 69 of 100 runs, by 16 seconds on average. Worth keeping, as it costs nothing, and no more than that.
 
 `0016-agent.py...patch`, on send-236-dev 8158bfbc. The two programs for agents, and a test.
 
