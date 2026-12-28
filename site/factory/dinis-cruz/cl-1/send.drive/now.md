@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:54Z
+- **The sentences are built,** English and Portuguese, without the names of the sites: 658-c.enc, sealed for cl-1.send.conductor until Dinis has answered. With names, one line on the security page is added.
+- **The order for v0.2.40,** on send-239-join f9ac2d98: 658-code.patch, part 2, 658-b.patch, 658-c.
+
 ## 2026-12-28T12:49Z
 - **Security: yes to 658** for v0.2.40 (round 279, Site__Platform__Semgrep 4f62cf8), read at e456f3c.
 - **Its one advice is done** in 658-b.patch, on top: who takes an identity leaves no sign-in from before it. Security has not read this one yet. The sentences come with it, after the word of Dinis.
