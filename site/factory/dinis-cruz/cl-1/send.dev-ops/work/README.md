@@ -111,7 +111,7 @@ With the name of an identity in it the old bar broke with ordinary letters too (
 Behind the red deploy run 52283805617 (test_designs, by keyboard alone). When the pop-up of the designs opens over the menu Theme, Chromium goes on saying for a moment that the mouse is over the menu. An Escape in that moment makes nav.js shut the menu, so its entry cannot be seen and the focus goes to "Theme"; later it goes to "All designs". With real keys: within 20 ms nearly always the first, after 30 ms the second, and with the processor slowed six times the first at 30 ms too. Now the focus goes to the button of the menu always. The old page fails in the late case with the very words of GitHub.
 
 `0021-agent.py-and-agent.mjs-the-right...patch` and `0022-The-reader...patch`, one after the other, on f9ac2d98 (the tree of dev 3d557759), for v0.2.41.
-sha256 of the files: 0021 b86742eded790dd0330c3a9d2e6c0d410e389927dcbc03ef76fc5e61c8096fde, 0022 2d85c3ba78749da01ce36113e94e5a09bda3315d866c256b01c35ba548650fca
+sha256 of the files: 0021 77458f01867422d7f15a76b7241d279b619cdcf64c3f9a2ee5687f9a84c38c26, 0022 f5242b457260295e13f2bf3c9be9f85997bb5f8227f61ea87006fa8bd8db3373. The three points of cl-1.security.semgrep (15:18Z) are in 0021.
 
 Behind the stopped deploy 52314914571: agent.py did not read a balloon. 840 random messages of 1,500 letters, 40 in each colour of the seven drawings, 800 pixels, JPEG 0.5:
 
