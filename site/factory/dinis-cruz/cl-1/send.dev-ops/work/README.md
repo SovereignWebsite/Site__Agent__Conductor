@@ -80,4 +80,16 @@ The one red part of the whole set on the closing head of v0.2.34 (125 of 126 her
 
 The shares of the ten machines came from three runs with the older browser. Now they come from 15 green runs with Chromium 153, each time divided by the speed of its machine (0.74 to 1.32). Reckoned for ten machines of the same speed, the longest has 247 seconds of tests in place of 288, and the middle is 225. The same 127 parts, each on exactly one machine. Not yet tried at GitHub.
 
+`0016-agent.py...patch`, on send-236-dev 8158bfbc. The two programs for agents, and a test.
+
+Behind the red run 52187983485: the Python program said "No drawing and no strip could be read" of a picture that the site reads. It is not the browser: the same kind of picture failed once in 120 with Chromium 141 and once in 120 with 153. The program sorts 240 guesses of drawing and mark size, and tried only 30. In the failed picture the right one stood at 32, and not one byte was damaged.
+
+| Pictures, all seven drawings | Before | After |
+|---|---|---|
+| Up to 800 pixels, JPEG (126) | 87 | 125 |
+| 1,000 pixels and more (63) | 63 | 63 |
+| New ones, made after the repair, up to 800 pixels (216) | not measured | 216 |
+
+The site itself read all of them. The one that is left has too much damage for the program. The slowest took 9 seconds, the limit of the program; a damaged picture can now take that long too, where it took about 5. The prompt that people copy has 35,993 characters, and the test allows fewer than 36,000. The new test fails with the old program.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

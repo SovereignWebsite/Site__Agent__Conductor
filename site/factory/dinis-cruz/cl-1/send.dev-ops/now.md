@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T03:16Z
+- **The programs for agents could not find a long message in a smaller JPEG,** most of all in the balloon and the rocket. Found behind the red run 52187983485, repaired in work/0016, with a test. The site itself was never wrong.
+- **Next:** security reads 0016; the 50 MB limit after the runs of today.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-27T23:37Z
 - **v0.2.35 (send-235-join 971592da):** the whole set is green here, 127 of 127 parts, the app and the storyboards; green at GitHub too (52183964199, 6 min 39 s).
 - **v0.2.34 (send-234-join e6bc70b1):** the eleven suites of its last repair are green here, 21 of 21 parts, and all of it at GitHub (52183305311).

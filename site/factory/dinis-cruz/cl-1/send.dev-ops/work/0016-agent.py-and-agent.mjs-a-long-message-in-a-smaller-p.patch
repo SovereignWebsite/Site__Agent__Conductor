@@ -1,0 +1,77 @@
+From 4a991c66dc301488d51034605d2453691a500eb7 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 03:16:09 +0000
+Subject: [PATCH] agent.py and agent.mjs: a long message in a smaller picture
+ is found in every drawing (Issues__Send 534)
+
+The programs guess the drawing and the size of its marks from 240, sort the guesses by how near the colours
+are to the key, and tried the first 30. A plain part of a picture is near to one colour, so wrong guesses
+came first, and the right one was as far down as the 163rd: the program said that nothing could be read, of a
+picture without one damaged byte. The site reads the same pictures. Now a guess has to show all four colours
+about as often, as the pattern over the bytes makes them, and the 9 seconds are the only end. Of 189 pictures
+the Python program read 150, and reads 188.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_agents.mjs                | 7 +++++++
+ website/static/test-agents/agent.mjs | 4 ++--
+ website/static/test-agents/agent.py  | 7 ++++---
+ 3 files changed, 13 insertions(+), 5 deletions(-)
+
+diff --git a/tests/test_agents.mjs b/tests/test_agents.mjs
+index e9c129c1..5a9ffdf0 100644
+--- a/tests/test_agents.mjs
++++ b/tests/test_agents.mjs
+@@ -96,6 +96,13 @@ describe('test agents', { concurrency: 3 }, () => {
+         assert.deepEqual((await Promise.all(f.map(x => python('who', x)))).map(t => t.replace(/ key(,| ).*/, '')), cases.map(c => ({ drawPublic: 'A public', drawPrivate: 'A private', drawMessage: 'A message for the' }[c.which])))
+         const small = cases.findIndex(c => c.which === 'drawMessage' && c.longest === 600 && !c.quality); assert.equal(await opened(node, f[small], crumb.privateKey), 'w'.repeat(1500)); clean(v)
+     })
++    test('a long message in every drawing, at 800 pixels and JPEG 0.5: the site and the program read it', async () => {
++        const v = await visitor(), { page } = v; await page.goto(origin + '/404.html'); const cases = []          // a chat makes such a picture. The program guessed the drawing and the size of its marks from 240, stopped after 30, and never came to the balloon and the rocket (Issues__Send #534)
++        for (const [drawing, d] of DRAWINGS.entries()) cases.push({ which: 'drawMessage', bytes: [...await secret.seal({ text: 'w'.repeat(1500), opens: 'person', to: await publicOf(crumb), endsAt: null })], longest: 800, quality: .5, drawing, mood: drawing % d.moods.length })
++        const got = await torture(page, cases), name = i => DRAWINGS[i].id
++        for (const [i, g] of got.entries()) { assert.ok(g.ok, `the site: ${name(i)}`); assert.match(await python('who', await file(Buffer.from(g.file, 'base64'), 'x.jpg')), /^A message for the key/, `the program: ${name(i)}`) }
++        clean(v)
++    })
+     test('both programs read every drawing in every colour, as the page makes it, and a picture from before; and a card with a painted ring, or noise, says that nothing was read', async () => {
+         const v = await visitor(), { page } = v; await page.goto(origin + '/404.html'); const text = 'Made up. é🙂', message = [...await secret.seal({ text, opens: 'person', to: await publicOf(lamp), endsAt: null })]
+         const made = await page.evaluate(async bytes => {
+diff --git a/website/static/test-agents/agent.mjs b/website/static/test-agents/agent.mjs
+index e2709d51..26608663 100644
+--- a/website/static/test-agents/agent.mjs
++++ b/website/static/test-agents/agent.mjs
+@@ -167,9 +167,9 @@ function drawn(file) {
+         for (const [parts, both] of PLANS) {
+             const half = parts.flatMap(p => { const s = p.map(e => { const o = []; for (const [i, v] of e.entries()) o.push(v + (i > 1 ? o[i - 2] : 0)); return o }); return s.slice(1).map((e, i) => [s[i], e]) })
+             const patches = both ? [...half, ...half.map(p => p.map(e => e.map((v, i) => i % 2 ? v : 1600 - v)))] : half
+-            for (const size of SIZES) { let off = 0, n = 0; for (const p of marks(patches, size)) { const c = at(p); off += Math.sqrt(Math.min(...key.map(q => far(c, q)))); if (++n === 200) break } tries.push({ off, patches, size }) }      // the likely ones first: there the marks have the colours of the key
++            for (const size of SIZES) { let off = 0, n = 0; const often = [0, 0, 0, 0]; for (const p of marks(patches, size)) { const c = at(p), d = key.map(q => far(c, q)), least = Math.min(...d); off += Math.sqrt(least); often[d.indexOf(least)]++; if (++n === 200) break } tries.push({ off: off / n * (1 + 40 * often.reduce((t, v) => t + (v / n - .25) ** 2, 0)), patches, size }) }      // the likely ones first: there the marks have the colours of the key, and each about as often (a plain part of the picture has one)
+         }
+-        for (const { patches, size } of tries.sort((a, b) => a.off - b.off).slice(0, 30)) { if (late()) return null; const got = decode([...marks(patches, size)].map(at), key); if (got) return got }
++        for (const { patches, size } of tries.sort((a, b) => a.off - b.off)) { if (late()) return null; const got = decode([...marks(patches, size)].map(at), key); if (got) return got }
+     }
+     return null
+ }
+diff --git a/website/static/test-agents/agent.py b/website/static/test-agents/agent.py
+index 44f34c76..13ce7cb2 100644
+--- a/website/static/test-agents/agent.py
++++ b/website/static/test-agents/agent.py
+@@ -160,9 +160,10 @@ def drawn(im):
+             for n, (parts, both) in enumerate(PLANS):
+                 parts = [[[sum(e[i % 2:i + 1:2]) for i in range(len(e))] for e in p] for p in parts]; patches = [q for p in parts for q in zip(p, p[1:])]
+                 if both: patches = patches + [[[v if i % 2 else 1600 - v for i, v in enumerate(e)] for e in p] for p in patches]
+-                for size in SIZES:  # the likely ones first: there the marks have the colours of the key
+-                    some = [at(p) for p in itertools.islice(marks(patches, size), 200)]; tries.append((sum(min(far(c, p) for p in key) ** .5 for c in some), n, -size, patches))
+-            for _, _, size, patches in sorted(tries, key=lambda t: t[:3])[:30]:
++                for size in SIZES:  # likely ones first: marks in the colours of the key, each as often
++                    near, who = zip(*(min((far(at(p), k), i) for i, k in enumerate(key)) for p in itertools.islice(marks(patches, size), 200))); N = len(who)
++                    tries.append((sum(d ** .5 for d in near) / N * (40 * sum(map(who.count, who)) / N ** 2 - 9), n, -size, patches))
++            for _, _, size, patches in sorted(tries, key=lambda t: t[:3]):
+                 if late(): return None
+                 body = [at(p) for p in marks(patches, -size)]; got = decode(body[:len(body) // 4 * 4], key)
+                 if got: return got
+-- 
+2.43.0
+
