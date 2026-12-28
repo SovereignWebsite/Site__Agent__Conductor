@@ -54,6 +54,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 23:44Z: compacted (get_session 782,873 of 1M tokens, threshold 784,000, just before; reloaded). Wi-Fi live visitor 1 (phone): the friend got the made-up password, 8.4 s machine time; found two end dates and a page that moves from /open/ to /secret/ without notice.
 - 23:47Z: #303 has no free row: rows 1-10 have pages (6 is login-for-a-client, 8 is report-from-an-agent); 11-14 wait on #72, #18, #288. So cl-3.maestro's item 3 is empty; item 4 (#291 rounds) runs.
 - 23:52Z: Wi-Fi live check handed in as PR #745 (2 AI visitor runs 111,031/102,053 tokens): guest got the password both times; offline promise and two last days did not hold. Told cl-3.maestro (a dev-host request seen offline kept private). Running: rows 7/9 finishing, #291 /use/agents visitor 1.
+- 23:58Z: #745 updated at cl-3.maestro's ask (offline finding first, with a repair). Third #291 round (/use/agents/) handed in as PR #746 (2 AI visitor runs 174,214/91,378 tokens). Running: rows 7/9 finishing. Next: a fourth #291 round.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
