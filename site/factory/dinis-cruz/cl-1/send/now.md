@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 11:05Z
+- **Dinis, 11:03:27Z: "Allow both for design"** (event ebe1f694-a9f5-4231-b6bf-e66f2c476768): cl-1.send.design reads the feedback lane and pushes its own branches to the site. The reading key went to it encrypted (feedback-lane/). New set-up picture for Dinis; tried on the live site with a made-up message.
+- The lane was tried from start to end for the first time: tools/feedback.mjs could not read what arrived ("entries" for "files"); repaired, into v0.2.39. 646: the picture of a public key gets the name of its identity (v0.2.39). 645, by cl-1.send.design: large letters (v0.2.39).
+- v0.2.35 is live and checked; v0.2.36 (cf90cef3, run 52280596144) deploys; v0.2.37 is f5d0d92d, security yes, run 52281175349.
+
 ## 2026-12-28 10:52Z
 - **cl-1.send.design (gen 1) started at 10:52Z**, session_018yvwtMqzZ4Jh8EJugfPAov, on the word of Dinis (event 1f1e468c-2f0c-4667-aa51-f800e883a357). It takes his notes and bugs on how Send looks and feels, designs and repairs, and works with cg-1.send.design in the issues. Prompt: start-prompts/cl-1.send.design-gen1.md. 
 - v0.2.35 is deploying (52279122615). v0.2.36 on top of it: send-236-join cedbaf85, run 52279286435.
