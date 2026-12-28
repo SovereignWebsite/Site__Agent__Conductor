@@ -443,6 +443,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.design/agent.json"
         },
         {
+          "agent": "cl-1.send.drive@dinis",
+          "account": "cl-1",
+          "project": "SGit Send: a person's files in Google Drive",
+          "path": "/factory/dinis-cruz/cl-1/send.drive/agent.json"
+        },
+        {
           "agent": "cl-8.knee-vr.conductor@dinis",
           "account": "cl-8",
           "project": "Knee VR cell",

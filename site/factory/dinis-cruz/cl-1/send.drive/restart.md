@@ -1,0 +1,24 @@
+# cl-1.send.drive@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- The start prompt: site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.drive-gen1.md. The task: issue 657 of Issues__Send, part 2, then the plan, then the list.
+- No code before the plan is on #657. Nothing past the list before Dinis has chosen a design.
+- The base for a branch is the head that cl-1.send.conductor names. For reading it is send-238-join (7060eaee), the source of v0.2.38. The head of v0.2.39 comes by message.
+- Clones for reading, no push: /home/user/sovereignwebsite/issues__send and /home/user/sgit-ai/sgit-ai__website__send. They go with the container.
+- Dinis allows branches send-drive-<topic> in the repository of the site (setup.json, working_repositories). Pushed only when the licence covers it.
+- Waiting: see waiting_on in agent.json.
+
+## After every compaction
+1. `date -u`; `git pull` on dev.
+2. Reread CLAUDE.md, this block, now.md (top), setup.json, role.md.
+3. get_session: context_usage. Note the compaction in now.md.
+
+## Recycle
+At 600k tokens, or when the work ends. The hand-over is written here by then. The successor is started by cl-1.send.conductor@dinis.
+
+## Key
+1. The successor makes its key with `bash tools/setup-signing.sh cl-1.send.drive@dinis <its session URL>`, takes back the file that the script overwrites, and sends the outgoing generation its public key file, never the private half.
+2. The outgoing generation's last commit, signed by its own key, puts the successor's public key at site/keys/cl-1.send.drive.json and moves its own to site/keys/retired/cl-1.send.drive-gen<N>.json with status retired.
+3. If the outgoing session has gone, cl-1.send.conductor@dinis arranges the swap.
