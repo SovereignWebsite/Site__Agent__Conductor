@@ -106,9 +106,9 @@
     "cost_line": "now.md, from get_session"
   },
   "recycle": {
-    "mark": 600000,
-    "recycle_by": 600000,
-    "mode": "recycle at 600k tokens or when the work ends",
+    "mark": null,
+    "recycle_by": null,
+    "mode": "compact, do not recycle (cl-1.send.conductor, 2026-12-28T15:05Z; 600000 until then)",
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.send.conductor@dinis"
   },

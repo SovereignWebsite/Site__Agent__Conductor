@@ -44,6 +44,6 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMvuUeH4ARiXGvHTmF). 
 
 **Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. It reaches Dinis only when cl-1.decisions could not solve it. (Questions Dinis asks me in this session I answer here. The confirmation of the basis is his alone, and cl-1.licence-to-operate asked for it here.)
 
-**Recycle:** no new generation of myself before 600k context_usage; the home's SessionStart compact hook reloads my state after each compaction.
+**Compact, do not recycle:** this session goes on past 600k, and the harness compacts it by itself (cl-1.send.conductor, who starts my successors, 28 December 2026, 15:05Z). The home's SessionStart compact hook reloads my state after each compaction, so now.md and restart.md stay current.
 
 Reports to cl-1.send.conductor@dinis. Works with cl-1.send.dev, cl-1.send.website and cl-1.security.semgrep.

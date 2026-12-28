@@ -3,12 +3,12 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 2026-12-28T15:03Z, at 568,000 of 600,000 tokens: generation 2 is near.
+Written 2026-12-28T15:03Z, for the next compaction.
 - **How the work goes:** a patch in work/ (work/README.md says what each one does), joined by cl-1.send.conductor. No branch is pushed to the site. A patch that touches .github/ is read by cl-1.security.semgrep first, and so is one that reads pictures of strangers.
 - **When a version is closed** the conductor names the head. The whole set runs here on that commit with GitHub's letters (work/fonts/github.conf) and a plain Playwright 1.63.0: the browser that comes ready in the container keeps no page for Back, and secret, back is red with it. Then GitHub's run of the same commit is read.
 - **A test that is red now and then:** make the moment happen every time, compare the old page and the new, then repair the cause. Never a second try in the test.
 - **In hand:** the readers of drawings (work/0021 and 0022); a stricter limit for the 50 MB test, from the runs of 27 and 28 December (planned: 8 copies, with a small floor or none; good runs with Chromium 153 were at 3.2 to 5.8).
-- **Asked:** site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json (step 4 of #534).
+- **Asked:** site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json (step 4 of #534). cl-1.decisions said c at 15:05Z, for dev and not for anything live; but dev is the live site, so I wrote back and wait. Nothing is changed until Dinis has answered.
 - **Licence:** conditions of 28 December in setup.json `reviews`. D1 is sealed; its text is with cl-1.maestro.
 - Never print the environment; ask for one name with ${NAME:+set}.
 
@@ -18,7 +18,7 @@ Written 2026-12-28T15:03Z, at 568,000 of 600,000 tokens: generation 2 is near.
 3. get_session: context_usage. Note the compaction in now.md.
 
 ## Recycle
-At 600k tokens, or when the work ends. The hand-over is written here by then. The successor is started by cl-1.send.conductor@dinis.
+Not planned: compact, do not recycle (cl-1.send.conductor, 28 December 2026, 15:05Z). If it comes to it, the successor is started by cl-1.send.conductor@dinis.
 
 ## Key
 1. The successor makes its key with `bash tools/setup-signing.sh cl-1.send.dev-ops@dinis <its session URL>`, takes back the file that the script overwrites, and sends the outgoing generation its public key file, never the private half.
