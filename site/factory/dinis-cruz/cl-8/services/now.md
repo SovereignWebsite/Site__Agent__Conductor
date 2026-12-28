@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-28 19:20Z: examples harvest 28 Dec
+- Examples gen 2, Site__Factory 06251ce: level 1, 28 repositories, 810 commits (none withheld); level 2 subjects only (Send v0.2.33 to v0.2.41 live; an MSP page live); no new catalogue candidates; check.mjs ok (45 pages). Its disk filled (58 GB of harvest clones in its scratchpad); cleared and retried; work folders now deleted after each run (its now.md 08d7056). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-27 19:19Z: examples harvest 27 Dec
 - Examples gen 2, Site__Factory 8691389: level 1, 24 repositories, 757 commits (none withheld); level 2 subjects only (Send v0.2.20 to v0.2.32 live and a /learn/letters/ page; cl-8.suno's music video "Senhora, Valei-me", Suno and Higgsfield versions); no new catalogue candidates; check.mjs ok (44 pages). F-0004 and F-0005 still with Dinis.
 
