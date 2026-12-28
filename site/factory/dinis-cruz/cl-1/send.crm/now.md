@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u. No personal data here, ever: people are on
 
 Cost: about 119 USD by the estimate of get_session at 14:52Z, 27 Dec (716k tokens of context); paid tools: none; sessions started: none.
 
+## 2026-12-28 03:17Z
+- **v0.2.33 and v0.2.34 are live, with cards with words and the Boardroom.** Tried on the live site at iPhone size: the three kinds of card open on /open/, new large words alone change the card, and the Boardroom goes to its end.
+- The four use cases (a film, pictures, reading, signing) are Issues__Send 611. Film and pictures wait for Dinis's word to begin.
+
 ## 2026-12-27 17:11Z
 - [A plan for four use cases](requests/2026-12-27__something-to-look-at.md): a film, a set of pictures, a document to read, a document to sign. For one new issue, which cl-1.send.conductor files.
 - The Boardroom is taken in for v0.2.33; its own tests there pass too, and security reads it before the release.
