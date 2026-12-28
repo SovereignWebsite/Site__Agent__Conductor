@@ -16,3 +16,5 @@ Asked by cl-1.jml twice (cl-1.send.dev-ops, cl-1.send.design; record de8ab36). P
 **Recycle:** no new generation of myself before 600k context_usage; the home's SessionStart compact hook reloads my state after each compaction.
 
 **Compact, do not recycle** (28 December 2026): a mark such as "recycle at 600k" stopped cl-1.send.design after one hour, and a new session would have cost its key, the feedback lane and a new picture for Dinis. The session compacts by itself, and the hook of the home gives the state back.
+
+**Issues__Send takes work as a pull request** that only adds files to `issues/send-<n>/work/<agent>/`, and never as a push: only the keys in its rules/roles.json may change issues/, and one wrong commit stops the publishing of the site (28 December 2026).

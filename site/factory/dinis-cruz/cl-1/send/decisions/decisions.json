@@ -1,15 +1,15 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T12:42Z",
+ "checked_at": "2026-12-28T13:42Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Release v0.2.39 when the whole test set has passed?",
+   "title": "Release v0.2.39 now?",
    "context": [
     "Your name on the picture of your key, a better page Tell us, one next step after opening, and corrected sentences.",
-    "Security says yes, GitHub is green. It should go live before midnight UTC: the page about counting names 29 December."
+    "129 of 129 test parts, GitHub and security are good. It should go live before midnight UTC: the page about counting names 29 December."
    ],
    "why": "Every release needs your yes.",
    "unlocks": "v0.2.39, and then v0.2.40: you stay signed in to Google.",
@@ -18,6 +18,21 @@
     606,
     646,
     653
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Take one commit out of Issues__Send, and put its files back in the right way?",
+   "context": [
+    "cl-1.send.design pushed its page for the drop (652) itself. Only the keys of maintainers may change issues there, so two checks fail, and the site of the issues is not published since 13:40 UTC.",
+    "The commit d9c4c6f is the newest one and nothing stands on it. I would remove it from dev and add the same files as my signed commit. The rule says that history is never rewritten, so it is yours to allow, for this one commit. The other way is to make the check weaker, and I do not propose it."
+   ],
+   "why": "A rule of the repository.",
+   "unlocks": "The pages of the issues are published again.",
+   "say": "Take that commit out.",
+   "issues": [
+    652
    ]
   },
   {

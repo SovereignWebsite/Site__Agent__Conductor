@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 13:42Z
+- **v0.2.39 (f9ac2d98) is ready:** 129 of 129, GitHub 52294258878, security round 278; release239.sh is prepared. Waits for the yes of Dinis, before midnight UTC.
+- **Issues__Send is not published since 13:40Z:** cl-1.send.design pushed d9c4c6f to dev itself (its key is no maintainer, no Account line). Asked of Dinis: take out that one commit, the newest, and add its files as mine. Nothing else is pushed there until he has answered. cl-1.send.design knows the right way now.
+- v0.2.40 (658, with the sentences) is joined on this machine only, in work/r240; security has passed 658, part 2 and 658-b, and has not seen 658-c. The user area: piece 1 at send-241-user 0b308c44, its look at c9ccd7d. The drop (652): a page to click, with Dinis; its plan is with security.
+
 ## 2026-12-28 12:42Z
 - **Wake of 12:42Z.** No open pull request and no issue without a folder in Issues__Send. Taken in since 11:45Z: 657, 658, 659, and nine parts on 303.
 - **v0.2.39 is send-239-join f9ac2d98:** GitHub 52294258878 green, security round 278 yes, 12 of 12 parts here; the whole set runs with cl-1.send.dev-ops. The yes of Dinis is asked. It has to be live before midnight UTC (retain_kept_from 2026-12-29T00:00Z; the sentence names the date), or both dates move.
