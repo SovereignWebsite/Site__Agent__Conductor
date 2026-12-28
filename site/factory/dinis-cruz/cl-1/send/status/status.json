@@ -1,13 +1,13 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T15:04Z",
+ "checked_at": "2026-12-28T16:45Z",
  "working": [
   {
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
-   "state": "live: a key at once, names, many identities, an identity as one file. The first screen of the new design is built (send-241-user), next the ways in"
+   "state": "the first two parts of the new design are in v0.2.41, ready for release; personas and the third part come in v0.2.42"
   },
   {
    "issue": 665,
@@ -19,7 +19,7 @@
    "issue": 658,
    "who": "cl-1.send.drive",
    "what": "Stay signed in to Google after a reload",
-   "state": "built and tested, for v0.2.40; security reads it, and the sentences wait for Dinis"
+   "state": "live, v0.2.40: the sign-in stays for up to an hour; a real account over an hour is not tried"
   },
   {
    "issue": 657,
@@ -31,13 +31,13 @@
    "issue": 649,
    "who": "cl-1.send.design",
    "what": "Swap keys and keep contacts, as easy as it can be",
-   "state": "built (pull request 2 of the site), read by security, with the quiet line of Dinis; for v0.2.41"
+   "state": "built (pull request 2 of the site), read by security, with the quiet line of Dinis; in v0.2.41, ready for release"
   },
   {
    "issue": 228,
    "who": "cl-1.send.design reads the lane",
    "what": "Tell us: the feedback of Dinis, from any page",
-   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, for v0.2.41"
+   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, in v0.2.41, ready for release"
   },
   {
    "issue": 606,
@@ -181,13 +181,19 @@
    "issue": 228,
    "who": "cl-1.send.dev",
    "what": "Feedback from any page, set up by one of our own pictures",
-   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, for v0.2.41"
+   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, in v0.2.41, ready for release"
   },
   {
    "issue": 535,
    "who": "cl-1.send.dev-ops",
    "what": "The tests: faster, clearer, none less",
    "state": "live: the release of v0.2.32 took 7.5 minutes. No second test of the same files waits for Dinis"
+  },
+  {
+   "issue": 683,
+   "who": "cl-1.send.skill, cl-3, cl-4, cl-8, cg-1, cg-2",
+   "what": "An agent that only has a picture finds out what it says",
+   "state": "the page is a draft, 21 pictures with answers and a shell script are there; Python and Node next"
   }
  ],
  "not_free": {

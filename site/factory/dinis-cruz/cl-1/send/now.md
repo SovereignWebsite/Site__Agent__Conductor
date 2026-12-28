@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 16:45Z (scheduled wake)
+- **v0.2.41 is ready: f0524484, run 52337660928 green, security yes (round 283 and its extension). release241.sh, only with the yes of Dinis;** he is asked, with the five short answers.
+- Asked of Dinis: a made-up file sent through Drive, looked at in a private window: does Google show the name of the sender? And does the sign-in last 50 minutes?
+- #683: read.sh taken in, five points of security for cl-3; two repairs in agent.py and agent.mjs for cl-1.send.dev-ops; the page goes to cl-1.send.dev after #665. #660: one format, by cl-4.
+- Closed: 549, 315, 666. New with a folder: 682 (cl-4), 687 (cg-2), the limits for a file.
+- v0.2.42: send-242-dev on f0524484 (personas), logins page (Outreach ea0e958, 72528842), send-drive-canopen ece20c36, read.sh, 682, 687, the menu of #676 when he has chosen.
+
 ## 2026-12-28 16:13Z
 - **v0.2.40 is live since 16:07Z** (dev 9483fcca, run 52331585093, first attempt), on "Yes, name the sites" (15:22:48Z, fc30c11c) and "Release when green" (15:58:39Z, f50cc12e). Looked at as a visitor: 20 pages, the six sites in two languages, the privacy part, a card while typing, the copy that goes, a letter. Not tried: a real Google account over an hour, a real phone, Safari.
 - **v0.2.41 = send-241-join, eba687ab** on 9483fcca, in work/r241: user area pieces 1 and 2, swap keys, Messages, three use cases, five short answers, letters for agents, Admin step 1, the list of Drive files, 0021 and 0022, sg-obs v1.6.2, 676, 670. GitHub run 52333929404; security asked. Dinis has the pictures of the user area. The five answers name WhatsApp, Google and Apple: he reads them first.
