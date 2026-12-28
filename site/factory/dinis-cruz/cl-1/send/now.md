@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 14:40Z
+- **v0.2.39 is live since about 14:39Z (dev 3d557759, run 52314914571, attempt 2)**, on "Yes to both" of Dinis. Looked at as a visitor: 18 pages, the name on the picture of a key, the line on /open/, the new sentence on the notes, letters, a card. Not tried: a real phone, Safari. The first attempt stopped at test_agents (agent.py could not read one random long message in the balloon at 800 pixels, JPEG 0.5): cl-1.send.dev-ops measures it. **retain_kept_from 2026-12-29T00:00Z.**
+- **Dinis:** "Use persona everywhere" (14:29:18Z, 155a5eeb); "Build personas this way" (14:36:10Z, ac21a24d, in the session of cl-1.send.design); cl-1.send.design may push to dev of Issues__Send and merge the pull requests of the other designers (14:28:46Z, 382ae7f6); "Lift it for one push" (14:39:07Z, 2590ea7d); users in January come first (14:33:56Z, f8fc7b91).
+- **Issues__Send:** the rule can only be changed by Dinis on GitHub. The repair and the role of cl-1.send.design are ready on this machine (branch repair-652, cd84756). A watcher that would push by itself was refused by the permissions here: I push when he says that it is off.
+- cl-1.send.pm ranks the issues for January, by 17:00Z. Open pull requests there: 662, 663, 664.
+
 ## 2026-12-28 14:27Z
 - **Dinis, 14:25:37Z: "Yes to both"** (event 3c48772f-806f-456f-a253-c2f688166e43): release v0.2.39, and take the one commit out of Issues__Send. v0.2.39 was pushed to dev at 14:25:55Z (3d557759).
 - **The commit is still there:** ruleset 30066810 of Issues__Send refuses a force push on dev. The repair is ready on this machine (branch repair-652, 1f8e255, 12 checks good). Lifting the rule is a setting of the repository: asked of Dinis, for cl-1.infra. Nothing is worked round.

@@ -1,19 +1,19 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T14:27Z",
+ "checked_at": "2026-12-28T14:40Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May cl-1.infra lift the rule against force pushes on dev of Issues__Send, for one push?",
+   "title": "One minute on GitHub: switch off \"Block force pushes\" on Issues__Send, and on again after my push",
    "context": [
-    "You allowed the commit d9c4c6f to be taken out (14:25 UTC). My commit with the same files is ready and passes all 12 checks, but a rule of GitHub on that branch refuses the push.",
-    "cl-1.infra switches the rule off, I push once, and it switches it on again."
+    "You allowed it at 14:39 UTC. No agent can change that setting from here.",
+    "https://github.com/SovereignWebsite/Issues__Send/settings/rules/30066810 : untick \"Block force pushes\", leave \"Restrict deletions\", Save changes. Tell me \"It is off\". I push once and tell you, and you tick it again."
    ],
-   "why": "A setting of a repository.",
+   "why": "A setting that only you can reach.",
    "unlocks": "The pages of the issues are published again.",
-   "say": "Lift that rule for one push.",
+   "say": "It is off.",
    "issues": [
     652
    ]
@@ -238,6 +238,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 14:29 UTC",
+   "text": "\"Persona\" takes the place of \"identity\" everywhere on Send (665)."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

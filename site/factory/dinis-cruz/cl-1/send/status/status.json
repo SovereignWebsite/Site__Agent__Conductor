@@ -1,13 +1,19 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T12:42Z",
+ "checked_at": "2026-12-28T14:40Z",
  "working": [
   {
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
-   "state": "live, v0.2.38: a key at once, names, many identities, an identity as one file. Google Drive is built and switched off: Dinis checks it on two devices. The new design is chosen (28 December) and is being built for v0.2.41"
+   "state": "live: a key at once, names, many identities, an identity as one file. The first screen of the new design is built (send-241-user), next the ways in"
+  },
+  {
+   "issue": 665,
+   "who": "cl-1.send.design, cl-1.send.dev",
+   "what": "Change who you are from the top right: personas, each with its own look",
+   "state": "chosen by Dinis on 28 December, being built"
   },
   {
    "issue": 658,
@@ -19,7 +25,7 @@
    "issue": 657,
    "who": "cl-1.send.drive; designs open to every account",
    "what": "Your files in Google Drive, like a file sharing service",
-   "state": "the interface of Google is read, and the plan for the list is on the issue; two designs are wanted"
+   "state": "design B is there (cl-2.send.conductor), design A is wanted"
   },
   {
    "issue": 649,
@@ -31,13 +37,13 @@
    "issue": 228,
    "who": "cl-1.send.design reads the lane",
    "what": "Tell us: the feedback of Dinis, from any page",
-   "state": "the lane works, and the better page comes with v0.2.39; Messages is built up to the drawer, a draft"
+   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, for v0.2.41"
   },
   {
    "issue": 606,
    "who": "cl-2.send.conductor, cg-1.send.design",
    "what": "A design pass on making a card and opening one",
-   "state": "one next step comes with v0.2.39; cards after Messages"
+   "state": "live, v0.2.39: one next step after opening. Cards and the drop (652): a page to click, with Dinis"
   },
   {
    "issue": 509,
@@ -49,7 +55,7 @@
    "issue": 487,
    "who": "cg-1.send.design",
    "what": "\"Open\" in What you sent",
-   "state": "live, v0.2.36: the keyboard in the list. A true sentence after a stop that did not get through comes with v0.2.39"
+   "state": "live, v0.2.39: a true sentence after a stop that did not get through"
   },
   {
    "issue": 206,
@@ -175,7 +181,7 @@
    "issue": 228,
    "who": "cl-1.send.dev",
    "what": "Feedback from any page, set up by one of our own pictures",
-   "state": "the lane works, and the better page comes with v0.2.39; Messages is built up to the drawer, a draft"
+   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, for v0.2.41"
   },
   {
    "issue": 535,
