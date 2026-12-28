@@ -141,3 +141,6 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 27 Dec 12:29 | me | cl-1.send.dev-ops | the times of run 52107857954; look at machine 6 | asked |
 | 27 Dec 17:28 | me | (record) | context compacted about 17:26Z | noted |
 | 27 Dec 17:24 | cl-1.send.dev | me | send-605-keys b2e9c49b: keys of an identity can leave | read, being joined |
+| 28 Dec 08:52 | me | (record) | context compacted about 08:46Z | noted |
+| 28 Dec 08:45 | cl-1.send.dev-ops | me | work/0019: the bar on one line | read, joined as cbd31ae0 |
+| 28 Dec 08:52 | me | cl-1.send.dev-ops, cl-1.security.semgrep, cl-1.send.dev | whole set, small round, new base: cbd31ae0 | asked |

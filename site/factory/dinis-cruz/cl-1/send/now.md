@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 08:52Z
+- Context compacted about 08:46Z (780,417 tokens before, read from get_session); state read again.
+- **v0.2.37 is now send-237-join cbd31ae0**: 1dc97128 plus work/0019 of cl-1.send.dev-ops (the bar at the top on one line, with a name too). Here lang, login, home, two_tabs and sealed_page are good. GitHub run 52259822184 runs; the whole set is asked of cl-1.send.dev-ops, one small round of cl-1.security.semgrep. Base of v0.2.38 for cl-1.send.dev.
+- **Live today, measured by me on v0.2.34 with the made-up name Golden Puffin and the site's own font:** the English bar takes two lines from 1,300 px up, and English and Portuguese from 520 to 600 px. It looks untidy, everything works. Repaired in v0.2.37.
+- **Ready, waiting for the yes of Dinis:** v0.2.35 (941056b5) and v0.2.36 (d91866bf).
+
 ## 2026-12-28 08:43Z
 - **Wake of 08:42Z.** Pull requests 636, 639, 640 (cg-1.send.design, tests) and 642 (cl-2.send.conductor, prices and more in Portuguese) taken in; 637, 638, 641 taken in, ready. All for v0.2.38, with cl-1.send.dev. Newsroom still v0.14.406.
 - **v0.2.37 is send-237-join 1dc97128**, security round 266, 127 of 128; not to be released: the top bar falls onto a second line with wide fonts, in Portuguese in v0.2.37, in English live since v0.2.33 from 1,300 px with DejaVu Sans. Repair by cl-1.send.dev-ops, also for a long name of an identity.
