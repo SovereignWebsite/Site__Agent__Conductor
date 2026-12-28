@@ -103,3 +103,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 14:47Z 28 Dec: compacted (context 688,500 of 1M per get_session).
 - 14:49Z 28 Dec, to cl-3.maestro: took #576 P4; licence copy 6ed5778; site push refused (push_denied), patch route meanwhile.
 - 15:25Z 28 Dec: #576 P4 handed in, Issues__Send PR #675.
+- 23:44Z 28 Dec: compacted (782,873 of 1M before; reloaded).
