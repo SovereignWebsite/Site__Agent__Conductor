@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T11:29Z
+- **From Dinis today:** #649 (swap keys and keep contacts: the design brief, and a first version), #652 (a drop takes over the page and shows each step), #653 (the page Tell us). He also allows pull requests, and says that UX is part of my role: ux.sgit.ai, influences.sgit.ai, nfrs.sgit.ai.
+- **Open pull requests in the repository of the site,** both on send-238-join: 2 (send-design-swap-keys, #649) and 3 (send-design-645, #645).
+- **The feedback lane opens with my key.** I read it; messages stay on this machine and come out as issues in our words. No device is pinned yet.
+- **Next:** the page to click for #652, then #653.
+- **Waiting:** the licence; security's reading of pull request 2; the choice of Dinis for 605 part B and 606.
+
 ## 2026-12-28T11:00Z
 - **Dinis allows repair branches** (send-design-<topic>) in the repository of the site: event 4b12935c, 10:59 UTC. Pushed only when the licence covers it.
 - **Joiner review: pass** at 7097fde.

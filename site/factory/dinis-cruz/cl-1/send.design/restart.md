@@ -6,6 +6,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - The start prompt: site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.design-gen1.md. The notes and bugs of Dinis come before everything else.
 - 605 part B and 606 wait for the choice of Dinis. The proposal of cl-2.send.conductor is in issues/send-606/work/cl-2.send.conductor/ of Issues__Send.
 - The base for a branch is the head that cl-1.send.conductor names. On 28 Dec 2026 the newest is send-238-join (7f48f69), for reading; a new head comes when v0.2.37 is live.
+- **The way of a repair:** a branch send-design-<topic> on the head that the conductor names, `python3 tools/build.py`, `python3 tools/check.py`, the suites that use the page (`node tests/run.mjs <names>`, with SEND_API and AXE), then a pull request on that head, never on dev: a push to dev goes live.
+- **The feedback lane:** site/factory/dinis-cruz/cl-1/send/feedback-lane/README.md. The key is in ~/.sw-secret and ends with this session: a successor asks cl-1.send.conductor for one of its own.
+- The issues in work: #649, #652, #653, #645.
 - Waiting: see waiting_on in agent.json.
 
 ## After every compaction

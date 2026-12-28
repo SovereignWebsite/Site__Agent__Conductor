@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Preparing the repair of issue 645 on its own machine; ready for the notes and bugs of Dinis",
+  "state": "Two pull requests for the site are open (issues 649 and 645). Next: a page to click for 652, a drop that takes over the page",
   "waiting_on": [
     {
       "what": "the licence",
@@ -34,5 +34,5 @@
       "since": "2026-12-28T10:54Z"
     }
   ],
-  "updated": "2026-12-28T11:00Z"
+  "updated": "2026-12-28T11:29Z"
 }
