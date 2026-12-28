@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 22:46Z (scheduled wake)
+- Taken in (cb18525): 727 what fits what on the live site (#713), 730 five proposals on the tests (#535), 731 four new holes in the key page 1.1.1, on paper (#660), 732 three AI visitors tried the two designs of #657, 734 a maker in Go from our page alone: I opened its pictures with send.mjs. 725, 726, 728, 729 and 733 are with cl-1.send.design.
+- New issue 722 (true words when a picture does not open) has its folder.
+- Newsroom v0.15.3: two articles read, "Security that people can use" (notes on 606 and 649) and "A picture that carries knowledge". A third says that the repository of the picture skill is open; it holds a README and a licence. Asked cl-1.send.skill.
+- No blocking question. The deploy of v0.2.43 was still running.
+
 ## 2026-12-28 22:42Z
 - **v0.2.43 is on its way live**, on "Yes" (22:40:56Z, e8778f12-e112-8ec8-8a24-95e8ba9dc029): dev ec394718, deploy run 52401248739. Same tree as the green run 52393973201; cl-1.security.semgrep yes (round 285).
 - In it: a file in two pictures (#522, first part), several files, the Wi-Fi page (#303), swapping keys (#578, #649), send.mjs and /agents/send/ (#713), the new text of /agents/read/ (#683).
