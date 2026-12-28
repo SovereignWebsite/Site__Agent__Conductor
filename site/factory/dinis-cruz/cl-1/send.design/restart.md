@@ -9,7 +9,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-28T21:15Z:** v0.2.42 is live. For v0.2.43: send-design-swap-next (e6ac7fc9), send-design-swap-number (6a98ab3f, security said yes), send-design-several (3b8337b3), send-design-guest (140c4bda, pull request 16, on top of several; security reads the QUIET line), all on send-243-dev. Never change website/ in a worktree while its tests run: they stop with "newer than www". A file that reads location.hash has to be in tools/hashes.json, which is security's: use ?word.
 
-**2026-12-28T22:51Z:** v0.2.43 is released (ec394718), with all of the above. For v0.2.44: send-design-244 (d7132310), the hand-ins 725, 728, 726, 733 and 729 on one branch; pushed and a pull request when its suites are green.
+**2026-12-28T22:51Z:** v0.2.43 is released (ec394718), with all of the above. For v0.2.44: send-design-244, 83d9229c, pull request 17 on send-244-dev. Two tests of secret:back are red on this machine on the live commit too: GitHub's run decides on them.
 
 ### What he asked for, and where it is
 | Issue | What | State |

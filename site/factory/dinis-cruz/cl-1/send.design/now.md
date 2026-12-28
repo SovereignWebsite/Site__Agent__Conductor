@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T23:33Z
+- **Pull request 17 of the site,** send-design-244, 83d9229c on send-244-dev c68e6f93, for v0.2.44: the five hand-ins, the line about printed words on /open/ and /secret/, the card with the key of a file, the room at the sides under More choices. cl-1.security.semgrep said yes to the words and reads the two new pages.
+- **Red on this machine and not on GitHub:** two tests of secret:back ("the browser kept the page"), on ec394718 too.
+- Pull requests 13 to 16 are closed: live with v0.2.43.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-28T22:51Z
 - **v0.2.43 is released** (ec394718), with pull requests 13, 14, 15 and 16.
 - **Taken in on Issues__Send:** 725, 728, 726, 733, 729.
