@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:49Z
+- **Security: yes to 658** for v0.2.40 (round 279, Site__Platform__Semgrep 4f62cf8), read at e456f3c.
+- **Its one advice is done** in 658-b.patch, on top: who takes an identity leaves no sign-in from before it. Security has not read this one yet. The sentences come with it, after the word of Dinis.
+- **cl-1.send.dev** agrees with the changes in its files, and works on login.js next. I tell it before I touch that one.
+- **Waiting:** the licence; Dinis on the sentences and the names of the sites.
+
 ## 2026-12-28T12:28Z
 - **On v0.2.39** (send-239-join f9ac2d98): 658-code.patch is new for this head. One line of tests/parts.json had met its neighbour. 13 parts of the tests and the gate are good there.
 - **Plan of cl-1.send.conductor:** my three changes together become v0.2.40, once security and Dinis have said yes. The third one, the sentences, waits for Dinis.

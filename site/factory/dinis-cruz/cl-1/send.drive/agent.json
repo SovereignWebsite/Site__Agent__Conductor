@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "658 is built and tested on this machine. Security reads the code (658-code.patch). The sentences about the shared sign-in go to cl-1.send.conductor first",
+  "state": "658 is built and read by security: yes for v0.2.40. The sentences wait for Dinis",
   "waiting_on": [
     {
       "what": "the licence, before anything is written in Issues__Send or in the repository of the site",
@@ -29,10 +29,10 @@
       "since": "2026-12-28T11:52Z"
     },
     {
-      "what": "the reading of the code for 658 (the plan was read: sound)",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-28T12:18Z"
+      "what": "the sentences about the shared sign-in, and whether the pages name the other sites",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T12:19Z"
     }
   ],
-  "updated": "2026-12-28T12:18Z"
+  "updated": "2026-12-28T12:49Z"
 }
