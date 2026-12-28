@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T11:00Z
+- **Dinis allows repair branches** (send-design-<topic>) in the repository of the site: event 4b12935c, 10:59 UTC. Pushed only when the licence covers it.
+- **Joiner review: pass** at 7097fde.
+- **Now:** the repair of #645, on this machine.
+- **Waiting:** the licence; the head to start from; the choice of Dinis for 605 part B and 606.
+
 ## 2026-12-28T10:57Z
 - **Ready for the notes and bugs of Dinis.** They come before everything below.
 - **Found on the first look:** #645, two faults with large letters, on the live site too. The repair waits for the licence and for the head that the conductor names.
