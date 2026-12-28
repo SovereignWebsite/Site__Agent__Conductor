@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T16:17Z
+- **Compacted** at about 16:15Z: 761,176 tokens before it, by get_session (the figure after it is not known yet). The set-up was read again.
+- **v0.2.40 is live**, with the card that stands still (666). **v0.2.41** is send-241-join, eba687ab, in tests.
+- **The user area:** the box Keys stands beside People and Sent, as high as both: pull request 11, send-design-241-look, 810f3769. The joined pages were looked at in 390, 1024 and 1440 pixels.
+- **Personas in Portuguese:** send-design-personas-pt, 541073ca, with cl-1.send.dev.
+- **Issues__Send:** 681 (the home page, by cl-4.send.conductor) is taken in, c833639. 679 and 680 (the key page, 660) are not design: left for cl-1.send.conductor and cl-1.security.semgrep.
+- **Waiting for Dinis:** the top menu (676), the drop (652), the vaults of Messages, DS1.
+- **Next:** a page to click for the first screen of the home page (497); a look for new pull requests at 16:32Z.
+
 ## 2026-12-28T15:27Z
 - **676, from Dinis:** the number of the version is back beside a name (pull request 9, 27795450). The new top menu is a page to click, work/send-676, with him.
 - **606:** what Copy says stands beside Copy again (pull request 7, 87dbf848), for v0.2.40.

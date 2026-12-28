@@ -5,6 +5,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 **The state of the work, 2026-12-28T13:45Z.** The notes and bugs of Dinis come before everything else. He writes here, and through the feedback lane. He wants the title of the session kept current.
 
+**Newer than the table below, 2026-12-28T16:17Z:** v0.2.40 is live (3, 4, 7, 8 and part 2 of 666). v0.2.41 is send-241-join, eba687ab, in tests, with 2, 5, 6, 9, 10 and the user area; pull request 11 (810f3769) goes on top of it, and send-design-personas-pt (541073ca) is with cl-1.send.dev. New branches start at send-241-join. Next: 497, a page to click for the first screen. Waiting for Dinis: 676, 652, the vaults of Messages, DS1.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
