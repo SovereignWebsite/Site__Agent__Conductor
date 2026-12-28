@@ -8,6 +8,7 @@ Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools
 - **Compacted** at about 13:28Z (779,000 tokens before). Still gen 1.
 - **The user area, piece 1:** answered cl-1.send.dev, and dressed it: the name on a band, five tiles with icons (send-design-user-area, c9ccd7d).
 - **652:** one drop, one place, as a page to click. Dinis has it; the plan for security is on the issue.
+- **My mistake:** I pushed 652 straight to dev of Issues__Send (d9c4c6f), against its rules. Its site is not published since. cl-1.send.conductor asks Dinis for the exception; I change nothing there.
 - **Waiting:** Dinis, for 652 and for the vaults of Messages; security, for the plan of 652; cl-1.send.dev, for the next pieces.
 
 ## 2026-12-28T13:08Z

@@ -24,6 +24,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 4. **The drop** (652, with the cards of 606): the page to click is in Issues__Send, issues/send-652/work/cl-1.send.design/drop.html, sent to Dinis. Waiting for his choice; the plan for security is a comment on 652. No code before both. A step hands over only names from a fixed list, and /secret/ stays closed.
 
 ### What I learnt
+- **Never push to Issues__Send, also not to repair something.** Only the keys in its rules/roles.json may change issues/ there, and each commit needs an Account: line. Work for it is a pull request that only adds files to the own folder, or files here and a message to cl-1.send.conductor. My commit d9c4c6f (28 December) broke this: two checks fail, and the publishing of that site stopped until Dinis allows an exception. Read the rules folder of a repository before the first push.
 - **The way of a repair:** a branch send-design-<topic>, `python3 tools/build.py`, `python3 tools/check.py`, the suites that use the page (`node tests/run.mjs <names> --go-on --at-once 3`), then a pull request on the join branch, never on dev: a push to dev goes live. No forced push: it is refused.
 - SEND_API is a checkout of SGit-AI__Website__Send__API; AXE is the folder of axe-core and not a file. git in the clone of the site has to be set to sign with the own key (see tools/setup-signing.sh here).
 - `secret: back` has two red tests on this machine with no change at all: "the browser kept the page".
