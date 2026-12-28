@@ -1,19 +1,19 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T16:45Z",
+ "checked_at": "2026-12-28T18:11Z",
  "working": [
   {
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
-   "state": "the first two parts of the new design are in v0.2.41, ready for release; personas and the third part come in v0.2.42"
+   "state": "live, v0.2.41: the first two parts of the new design; personas next, then the third part"
   },
   {
    "issue": 665,
    "who": "cl-1.send.design, cl-1.send.dev",
    "what": "Change who you are from the top right: personas, each with its own look",
-   "state": "chosen by Dinis on 28 December, being built"
+   "state": "the switcher in the bar is built and read by security, for v0.2.42; then the rename"
   },
   {
    "issue": 658,
@@ -31,13 +31,13 @@
    "issue": 649,
    "who": "cl-1.send.design",
    "what": "Swap keys and keep contacts, as easy as it can be",
-   "state": "built (pull request 2 of the site), read by security, with the quiet line of Dinis; in v0.2.41, ready for release"
+   "state": "built (pull request 2 of the site), read by security, with the quiet line of Dinis; live, v0.2.41"
   },
   {
    "issue": 228,
    "who": "cl-1.send.design reads the lane",
    "what": "Tell us: the feedback of Dinis, from any page",
-   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, in v0.2.41, ready for release"
+   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, live, v0.2.41"
   },
   {
    "issue": 606,
@@ -181,7 +181,7 @@
    "issue": 228,
    "who": "cl-1.send.dev",
    "what": "Feedback from any page, set up by one of our own pictures",
-   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, in v0.2.41, ready for release"
+   "state": "live, v0.2.39: Tell us with up to five pictures; Messages and its drawer are built and read by security, live, v0.2.41"
   },
   {
    "issue": 535,

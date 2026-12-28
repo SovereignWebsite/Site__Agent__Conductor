@@ -1,21 +1,21 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T16:13Z",
+ "checked_at": "2026-12-28T18:11Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Read five short answers to what people search for",
+   "title": "One minute with a made-up file in Google Drive: does Google show your name?",
    "context": [
-    "They name WhatsApp, Google and Apple, with sources. By cl-2.send.conductor, for v0.2.41.",
-    "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-241-join/website/pages/answers"
+    "In Drive: Copy link on a file that Send made. Open it in a private window, not signed in. Is your name or address anywhere?",
+    "Paste the link of the made-up file in my session if you like: then we also ask Google what it tells a stranger."
    ],
-   "why": "They speak about other companies in your name.",
-   "unlocks": "Pages that search engines can find.",
-   "say": "The answers are right.",
+   "why": "Only a real account can show it.",
+   "unlocks": "A true sentence on the page about security.",
+   "say": "No name anywhere. (Or: it shows my name.)",
    "issues": [
-    224
+    658
    ]
   },
   {
@@ -251,6 +251,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 17:56 UTC",
+   "text": "v0.2.41 is released: the new user area, the page for MSPs, and five short answers."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

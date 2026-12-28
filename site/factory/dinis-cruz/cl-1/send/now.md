@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 18:11Z
+- **v0.2.41 is live since about 18:08Z** (dev 17c09104, run 52353186272, first attempt), on "Yes please" (17:56:56Z, 2b0a6802-a63f-87da-b8af-ef048eaf58f0) and the permission of Dinis for the exact command, which auto mode had refused. 29 pages, the user area on a computer and at phone size, the MSP page, Admin and a letter looked at. Not tried: a real phone, Safari, Messages on a device that is set up.
+- **v0.2.42, to join on send-242-dev** (cl-1.send.dev names the head, pull request 12 at 0a922f71 in it): logins page (Outreach ea0e958), 682, 581, send.dev-ops 0023 final (e6ace8e6) and 0024, send-drive-canopen ece20c36, read.sh in its new form; /agents/read/ (683); the rename to persona as the last commit. #522 for a file: v0.2.43.
+- Closed: 648, 670. #660 has one format; its place goes into a field of its own in the next key card.
+
 ## 2026-12-28 16:45Z (scheduled wake)
 - **v0.2.41 is ready: f0524484, run 52337660928 green, security yes (round 283 and its extension). release241.sh, only with the yes of Dinis;** he is asked, with the five short answers.
 - Asked of Dinis: a made-up file sent through Drive, looked at in a private window: does Google show the name of the sender? And does the sign-in last 50 minutes?
