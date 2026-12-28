@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "Handed in: signed secrets and letters in the programs for agents (work/0023), and a stricter limit for the 50 MB test (work/0024). Next: the whole set on the next closed version",
+  "state": "Repairs of tests that looked too early (work/0025, 0026), and send.mjs, one program for agents (Issues__Send #713, work/send-mjs)",
   "waiting_on": [
     {
       "what": "the licence",
@@ -34,5 +34,5 @@
       "since": "2026-12-28T15:03Z"
     }
   ],
-  "updated": "2026-12-28T17:25Z"
+  "updated": "2026-12-28T21:05Z"
 }

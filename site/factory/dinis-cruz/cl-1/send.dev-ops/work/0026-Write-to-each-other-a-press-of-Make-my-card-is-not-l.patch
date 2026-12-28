@@ -1,0 +1,52 @@
+From 39d14979b1ddedc7b77abd056af624268c249b3c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 21:04:59 +0000
+Subject: [PATCH 26/26] Write to each other: a press of Make my card is not
+ lost while the page still loads
+
+The button had no listener before the Send API was there, so an early press did nothing and said
+nothing. Now it listens at once and shows that it works. The test presses before the API is here.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_letters_way.mjs        | 3 ++-
+ website/assets/app/letter-case.js | 7 +++++--
+ 2 files changed, 7 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_letters_way.mjs b/tests/test_letters_way.mjs
+index 749df3bee..82d25a412 100644
+--- a/tests/test_letters_way.mjs
++++ b/tests/test_letters_way.mjs
+@@ -125,7 +125,8 @@ describe('letters, the whole way, as try.cjs went it', () => {
+         await M.go(v.page, '/use-cases/write-to-each-other/'); await Promise.all([v.page.waitForURL('**/open/'), v.page.locator('.g-chat a[href="/open/"]').first().click()]); await v.page.waitForSelector('#open-picture', { state: 'attached', timeout: WAIT }); await v.context.close()
+     })
+     test('28. Make my card still starts with the name, and with a card already it shows that card (601)', async () => {
+-        const v = await M.visitor(); await M.go(v.page, '/use-cases/write-to-each-other/'); await v.page.click('#letter-start'); await v.page.waitForSelector('#swap-first-name', { timeout: WAIT })
++        const v = await M.visitor(); await v.context.route('**/send/send-api.js', async r => { await new Promise(ok => setTimeout(ok, 1500)); await r.continue() }, { times: 1 })          // pressed before the API is here: the press is not lost
++        await M.go(v.page, '/use-cases/write-to-each-other/'); await v.page.click('#letter-start'); await v.page.waitForSelector('#swap-first-name', { timeout: WAIT })
+         await v.page.fill('#swap-first-name', 'Gale Made-Up'); await v.page.click('#swap-make'); await v.page.waitForSelector('#swap-picture img', { timeout: WAIT })
+         await M.go(v.page, '/use-cases/write-to-each-other/'); await v.page.click('#letter-start'); await v.page.waitForSelector('#swap-picture img', { timeout: WAIT }); assert.equal(await v.page.locator('#swap-first-name').count(), 0, 'no second name step'); await v.context.close()
+     })
+diff --git a/website/assets/app/letter-case.js b/website/assets/app/letter-case.js
+index f53c35a7f..ff177b744 100644
+--- a/website/assets/app/letter-case.js
++++ b/website/assets/app/letter-case.js
+@@ -2,8 +2,11 @@
+  * the name first, then the card to send. Letters are written from there and from the contacts; nothing is sent anywhere. */
+ import { loadApi } from './api.js'
+ 
+-const box = document.getElementById('letter-case'), start = document.getElementById('letter-start'), send = await loadApi()
++const box = document.getElementById('letter-case'), start = document.getElementById('letter-start')
++loadApi().catch(() => {})          // it comes at once, and a press before it is here waits for it: no press is lost (Issues__Send #534)
+ start.addEventListener('click', async () => {
+-    start.disabled = true
++    start.disabled = true; start.classList.add('going')
++    const send = await loadApi().catch(() => null); if (!send) { start.disabled = false; start.classList.remove('going'); return }          // api.js said why
+     try { await (await import('./swap.js')).showCard({ send, box }) } catch (e) { start.disabled = false; box.append(Object.assign(document.createElement('p'), { className: 'sg-warn', textContent: e.message })) }
++    start.classList.remove('going')
+ })
+-- 
+2.43.0
+

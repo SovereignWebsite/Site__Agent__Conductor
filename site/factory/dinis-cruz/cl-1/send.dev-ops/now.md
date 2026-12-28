@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T21:05Z
+- **The deploy of v0.2.42 stopped twice at tests that looked too early.** Repairs: work/0025 (tests) and work/0026 (a press that the page lost), for v0.2.43. The whole set runs here with the code of the API 1.5 s late, to find the others.
+- **send.mjs** (Issues__Send #713, part 2): the plan is work/send-mjs/PLAN.md. cl-1.send.conductor said go, cl-1.security.semgrep read the plan. The program and its tests are written; the patch comes next.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T17:25Z
 - **work/0024:** the stricter limit for the 50 MB test, 120 ms and 4.5 copies in place of 700 ms or 10 copies. Tests only, for the next open version.
 - **This session was compacted** at about 17:22Z; 768,975 tokens in use at the reading of 17:24Z, which may still be the one from before. Cost by get_session: 149 USD, an estimate. Paid tools: none.

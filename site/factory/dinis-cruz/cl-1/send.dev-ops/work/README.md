@@ -131,4 +131,12 @@ A secret for one person can have a signature inside. The programs for agents sho
 
 Tests only: a stricter limit for the 50 MB test. The page may stand still for 120 ms and 4.5 plain copies of 50 MB; it was 700 ms, or 10 copies if that is more, so the new limit is lower on every machine. In 66 good runs at GitHub with Chromium 153 (27 and 28 December) the longest moment was 116 to 376 ms, with one copy at 22 to 111 ms; the nearest one was at 0.77 of the new limit. Of 78 good measurements, taken twice as long by calculation, 76 are over it: on the slowest machines a page twice as slow can still pass. Tried here: 10 good runs side by side are green; 6 of 6 runs that stand still about 170 ms longer are red (351 to 362 ms); 6 of 6 good runs beside four programs that copy memory are green, the nearest at 0.94 of the limit in an earlier trial. The part file is green, 6 of 6. An older Chromium (141) needs 6.5 to 11.7 copies and can be red with this limit.
 
+`0025-Two-tests-wait-for-the-moment-that-they-look-at-open.patch`, on send-242-join 0f9ee0e0d, for v0.2.43. sha256 8b28826dc1d750791ae48bd421abd7da10a2b458ed5ba97946e36a35d188f8f3
+
+Tests only. The deploy of v0.2.42 stopped twice at a test that looked too early. test_next pressed a link on /open/ before open.js listened. test_persona counted the boxes right after Escape, but the browser says "close" a moment later, and only then does the box leave the page. Both moments were made late on purpose: send-api.js 1.5 s late, and each "close" 300 ms late. Then `next` is red in one test and `persona` in three without this, and both are green with it, 2 of 2. A page that leaves the box standing is red in eight tests. 33 other parts that touch a dialog are green with the late "close".
+
+`0026-Write-to-each-other-a-press-of-Make-my-card-is-not-l.patch`, after 0025, for v0.2.43. sha256 ee452c11f3d3c9c86854f5f0c4696551934715de11ee84b696c256a86f8e8bed
+
+A fault of the page, found by the same late code: "Make my card" on /use-cases/write-to-each-other/ had no listener until the Send API was there, so an early press did nothing and said nothing. Now it listens at once and shows that it works. The test presses before the API is there: red with the old page, green with this. Page code: cl-1.send.dev reads it.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.
