@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-28T23:15Z
+- **One list of pages** (#535, proposal 1): work/0038, for the reading by cl-1.security.semgrep. 20 of 51 pages with a policy were not in the list of the gate.
+- **0030 to 0037** can all be joined for v0.2.44: every reading is done.
+- **Next:** the whole set on v0.2.44 when it is closed.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T23:05Z
 - **v0.2.43 is live** (ec3947180), at the first try. The whole set with late code on it: 137 of 138 parts; the one in red is a test of speed that has my delay in it.
 - **For v0.2.44:** work/0030 to 0037 fit on dev one after another, and the gate is green with them. New: the build in one step (0036), the test for every day of the examples (0037).
