@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T16:38Z
+- **497:** a page to click for the first screen of the home page is online, 7da6f8e on Issues__Send; its source is work/send-497. It waits for Dinis.
+- **Taken in on Issues__Send:** 684, 686, 688, 689, 690. 685 is code of a reader (683), and is with cl-1.send.conductor and cl-1.security.semgrep. The next look is at 17:36Z.
+- **The user area:** pull request 11 is joined (29a2d9ba). Contacts and Keys get the new look with 676.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-28T16:17Z
 - **Compacted** at about 16:15Z: 761,176 tokens before it, by get_session (the figure after it is not known yet). The set-up was read again.
 - **v0.2.40 is live**, with the card that stands still (666). **v0.2.41** is send-241-join, eba687ab, in tests.
