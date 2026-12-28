@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "A test that was red now and then in the pop-up of the designs is repaired (work/0020), for v0.2.39. Next: a stricter limit for the 50 MB test",
+  "state": "v0.2.39 is green, here and at GitHub. Next: a stricter limit for the 50 MB test, after the runs of 28 December",
   "waiting_on": [
     {
       "what": "the licence",
@@ -29,5 +29,5 @@
       "since": "2026-12-26T16:20Z"
     }
   ],
-  "updated": "2026-12-28T11:35Z"
+  "updated": "2026-12-28T13:10Z"
 }

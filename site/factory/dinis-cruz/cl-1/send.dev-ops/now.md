@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T13:10Z
+- **v0.2.39 (send-239-join f9ac2d98):** the whole set is green here with the letters of GitHub, 129 of 129 parts, the app and the storyboards; green at GitHub too (52294258878, 6 min 42 s). work/0020 and the new shares are in it.
+- **"secret, back" red in a container, with "the browser kept the page":** the browser that comes ready there does not keep a page for Back. With the plain Chromium of Playwright 1.63.0 it is green, here and at GitHub.
+- **Next:** the 50 MB limit after the runs of today, at 17:10Z.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-28T11:35Z
 - **A test of the deploy of v0.2.38 that was red once (52283805617):** a small fault of the page, where the focus goes after Escape. Proved with real keys and repaired in work/0020, for v0.2.39.
 - **Next:** the 50 MB limit after the runs of today, at 17:10Z.
