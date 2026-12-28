@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T14:55Z
+- **666, a bug from Dinis:** the card on /tools/cards/ stands still while one types. Pull request 8.
+- **665, personas:** Dinis said yes. My half is pushed (send-design-personas).
+- **605:** pieces 1 and 2 of the user area are dressed (send-design-user-boxes, 928dcfc5).
+- **The licence:** the list of my pushes went to cl-1.licence-to-operate; setup.json has the words of Dinis they rest on.
+- **Waiting:** Dinis, for 652 and the vaults of Messages; "go" for Issues__Send; security, for 666 part 2.
+
 ## 2026-12-28T14:35Z
 - **665, personas:** the page to click is made, and is with Dinis. The word "persona" is decided.
 - **The user area, piece 1,** is dressed (send-design-user-boxes, 2bd69c62), with cl-1.send.dev.

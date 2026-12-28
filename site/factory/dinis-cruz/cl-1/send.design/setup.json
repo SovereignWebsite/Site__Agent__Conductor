@@ -37,26 +37,46 @@
   "working_repositories": [
     {
       "repo": "SGit-AI/SGit-AI__Website__Send",
-      "branch": "send-238-join, until the conductor names a new head",
+      "branch": "the head that the conductor names: send-239-join (f9ac2d98) on 28 December; send-241-user for the user area",
       "role": "the site",
-      "access": "attached with push; not used to write before the licence covers it",
-      "push_needed": "yes, branches named send-design-<topic>, once the licence covers it; never dev or main",
+      "access": "attached with push; used since 2026-12-28T11:26Z on the words of Dinis below, before the licence",
+      "push_needed": "yes, branches named send-design-<topic> only; never dev or main, never a release",
       "checked": "7f48f69",
-      "basis": {
-        "asked": "May I push repair branches named `send-design-<topic>` to SGit-AI/SGit-AI__Website__Send?",
-        "words": "Allow repair branches",
-        "who": "Dinis Cruz, in this session session_018yvwtMqzZ4Jh8EJugfPAov",
-        "event": "4b12935c-7f2a-48d6-b482-996bbb7a0ace",
-        "when": "2026-12-28T10:59:45Z"
-      }
+      "basis": [
+        {
+          "asked": "May I push repair branches named `send-design-<topic>` to SGit-AI/SGit-AI__Website__Send?",
+          "words": "Allow repair branches",
+          "who": "Dinis Cruz, in this session session_018yvwtMqzZ4Jh8EJugfPAov",
+          "event": "4b12935c-7f2a-48d6-b482-996bbb7a0ace",
+          "when": "2026-12-28T10:59:45Z"
+        },
+        {
+          "words": "and you can also create PRs when relevant",
+          "who": "Dinis Cruz, in this session",
+          "when": "2026-12-28, after 10:59:45Z"
+        },
+        {
+          "words": "Allow both for design",
+          "who": "Dinis Cruz, in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R",
+          "event": "ebe1f694-a9f5-4231-b6bf-e66f2c476768",
+          "when": "2026-12-28T11:03:27Z",
+          "seen": "read at source by cl-1.maestro, message of 14:37:47Z"
+        }
+      ]
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
       "branch": "dev",
       "role": "the issues, and designs to click",
-      "access": "attached with push; before the licence only for reading and comments",
-      "push_needed": "yes, after the licence: issues/send-<n>/work/cl-1.send.design/",
-      "checked": "664d8dd"
+      "access": "attached with push; not used until cl-1.send.conductor says go (one push, d9c4c6f, was against the rules there)",
+      "push_needed": "yes, on the words of Dinis: issues/send-<n>/work/cl-1.send.design/, and the pull requests of the other design agents",
+      "checked": "664d8dd",
+      "basis": {
+        "words": "yes you can push to dev  and merge the other design agents relater PRs",
+        "who": "Dinis Cruz, in this session",
+        "event": "382ae7f6-01fc-44c7-8c02-c46b15708a7d",
+        "when": "2026-12-28T14:28:46Z"
+      }
     }
   ],
   "key": {
@@ -112,5 +132,5 @@
   "reviews": {
     "jml": "pass at 7097fde (Site__Agent__JML e76b887); SD5 answered by Dinis after it"
   },
-  "updated_at": "2026-12-28T12:00Z"
+  "updated_at": "2026-12-28T14:55Z"
 }

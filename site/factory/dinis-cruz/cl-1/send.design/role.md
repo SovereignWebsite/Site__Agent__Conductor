@@ -8,7 +8,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMqzZ4Jh8EJugfPAov). 
 - Turn each note, bug or picture of Dinis into an issue, or a comment on the issue it belongs to, on the same turn, after a look for one that is there. Tell him its number, and later the version with the repair.
 - Layout, words on buttons, colours in light and dark, phone sizes, large text, the keyboard, icons and drawings.
 - Designs to click, in issues/send-<n>/work/cl-1.send.design/ of Issues__Send. The real pages only after Dinis said yes to the design.
-- Repairs on branches named send-design-<topic>, from the head that my conductor names, once the licence covers it. One topic each, with a test that fails without the repair, listed in tests/parts.json.
+- Repairs on branches named send-design-<topic>, from the head that my conductor names, on the words of Dinis in setup.json (the licence is still to come). One topic each, with a test that fails without the repair, listed in tests/parts.json.
 - Look in a real browser before handing in: 320, 390 and 1280 pixels, light and dark, double text, the keyboard, English and Portuguese. Say what was not tried.
 - Work with cg-1.send.design (ChatGPT) in the issues and pull requests: read what it wrote, answer there, ask for a second look. "Taking this" comes first, never two on one piece.
 
