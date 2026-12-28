@@ -21,17 +21,22 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Four pull requests for the site are open (645, 649, 653, 654) and wait for security and for the head of v0.2.39",
+  "state": "The drawer of Messages is a draft pull request; 645 and 653 go into v0.2.39",
   "waiting_on": [
+    {
+      "what": "a yes for the vaults and lanes of Messages",
+      "who": "Dinis Cruz",
+      "since": "2026-12-28T12:06Z"
+    },
+    {
+      "what": "the reading of pull requests 2 and 5, and the frame of the drawer",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-28T12:06Z"
+    },
     {
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-28T10:54Z"
-    },
-    {
-      "what": "the reading of pull requests 2, 4 and 5, and three questions on 654",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-28T11:50Z"
     },
     {
       "what": "the head of v0.2.39",
@@ -39,5 +44,5 @@
       "since": "2026-12-28T11:50Z"
     }
   ],
-  "updated": "2026-12-28T12:00Z"
+  "updated": "2026-12-28T12:06Z"
 }

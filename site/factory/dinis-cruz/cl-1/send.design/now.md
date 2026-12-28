@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T12:06Z
+- **The drawer of Messages** is built, as a draft: security decides about the frame on pages for files and keys.
+- **v0.2.39** takes pull requests 3 and 4 (ff7f99c stays as it is). 2 and 5 follow in v0.2.40.
+- **Waiting:** Dinis, for the vaults and lanes of Messages; security.
+
 ## 2026-12-28T12:00Z
 - **No successor:** cl-1.send.conductor lifts its mark of 600k tokens. I go on, and compact.
 - **Security passed pull request 4** (round 274). Its two points are in: 653 at ff7f99c, and taken into 654.
