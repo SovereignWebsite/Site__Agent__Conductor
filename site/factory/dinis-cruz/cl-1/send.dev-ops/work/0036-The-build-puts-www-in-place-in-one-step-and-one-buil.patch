@@ -1,0 +1,94 @@
+From 015d4ea2da109985044e61a94e4ad8c4fcd66ef9 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 23:03:49 +0000
+Subject: [PATCH] The build puts www/ in place in one step, and one build waits
+ for another
+
+It was written file by file, so tests beside it failed with a file that was not there, and then hung.
+Now the old www/ stands until the new one is whole, also when a build fails. Tests stop within a second
+when www/ is built again (Issues__Send #535, proposal 2 of cl-3.send.conductor).
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .gitignore        |  2 ++
+ tests/browser.mjs |  6 ++++--
+ tools/build.py    | 20 +++++++++++++++++++-
+ 3 files changed, 25 insertions(+), 3 deletions(-)
+
+diff --git a/.gitignore b/.gitignore
+index e914fd9dd..e6a659dd0 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -222,3 +222,5 @@ __marimo__/
+ 
+ # The trial copy (tools/twin.py)
+ /www-twin/
++# A build that is not in place yet (tools/build.py)
++/.www-*/
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index a7634922d..3933c2fa6 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -28,7 +28,8 @@ const patient = strip.replace('milliseconds: 2000', 'milliseconds: 600000')
+ 
+ export let api, origin, browser
+ /** When www/ was built. On one's own machine an old www/, or one that is built again while the tests run, makes failures that are none (Issues__Send #535). A checkout at GitHub is one moment. */
+-const built = () => statSync(path.join(WWW, 'version.json')).mtimeMs
++const built = () => { try { return statSync(path.join(WWW, 'version.json')).mtimeMs } catch { return 0 } }
++const AGAIN = 'www/ was built again while these tests ran, so what failed may be no fault. Run them again'
+ const newest = d => readdirSync(d, { withFileTypes: true, recursive: true }).reduce((n, f) => f.isFile() && !/__pycache__/.test(f.parentPath) ? Math.max(n, statSync(path.join(f.parentPath, f.name)).mtimeMs) : n, 0)
+ let from = 0
+ let server
+@@ -39,8 +40,9 @@ export async function start({ asIs = false, hear } = {}) {
+     server = http.createServer(async (q, r) => { if (hear) { let body = ''; for await (const c of q) body += c; hear(q, body) } const p = await local(WWW, q.url, asIs); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain' }); r.end(p?.body) })
+     await new Promise(ok => server.listen(0, '127.0.0.1', ok)); origin = `http://127.0.0.1:${server.address().port}`
+     browser = await launch()
++    setInterval(() => { if (built() !== from) { console.error(AGAIN); process.exit(1) } }, 1000).unref()          // at once, and not after a wait of a minute for something that is gone (#535)
+ }
+-export async function end() { const same = built() === from; await browser?.close(); server?.closeAllConnections(); server?.close(); await api?.close(); if (!same) throw new Error('www/ was built again while these tests ran, so what failed may be no fault. Run them again') }
++export async function end() { const same = built() === from; await browser?.close(); server?.closeAllConnections(); server?.close(); await api?.close(); if (!same) throw new Error(AGAIN) }
+ 
+ /** One browser of its own. sent: everything that left it. faults: errors, and what the policy of a page refused. accept: the answer to a question of the page; null when the test answers by itself. clipboard: this test reads the clipboard, or pastes from it.
+  *  server: false leaves the server of the pages as it is, for a test that has none. from: another browser than the one of the suite. watch: when a wait fails and the page does not answer, say where its code stands (the debugger is on, so not for a test of speed). lost: requests get lost on purpose, and what the console says of them is no fault. */
+diff --git a/tools/build.py b/tools/build.py
+index e4bbbce46..96c4be65c 100644
+--- a/tools/build.py
++++ b/tools/build.py
+@@ -23,7 +23,22 @@ def differences(a, b):
+     return out
+ 
+ 
++def alone():
++    """One build at a time in this checkout: the next one waits, because it reads the frozen code and the kept release from the www/ of the one before."""
++    try: import fcntl
++    except ImportError: return None          # Windows: nobody waits there
++    held = open(__file__); fcntl.flock(held, fcntl.LOCK_EX); return held          # let go when the program ends
++
++
++def in_place(new):
++    """Puts the whole new www/ where the old one was. Until then the old one stands there, whole: whoever tests or serves it meanwhile never sees
++    half of one, and a build that fails leaves it as it was (Issues__Send #535). Both are on one disk, so each is only a change of name."""
++    if WWW.exists(): WWW.rename(new.parent / 'old')
++    new.rename(WWW)
++
++
+ if __name__ == '__main__':
++    held = alone()
+     if '--check' in sys.argv:
+         tmp = Path(tempfile.mkdtemp())
+         Site().build(tmp / 'www')
+@@ -35,5 +50,8 @@ if __name__ == '__main__':
+             print('\n'.join(diffs)); sys.exit('www/ is not what tools/build.py writes: run python3 tools/build.py and commit')
+         print('www/ is what the build writes')
+     else:
+-        pages = Site().build()
++        work = Path(tempfile.mkdtemp(prefix='.www-', dir=ROOT))          # beside www/, on the same disk
++        try:
++            pages = Site().build(work / 'www'); in_place(work / 'www')
++        finally: shutil.rmtree(work, ignore_errors=True)
+         print(f'built {len(pages)} pages into www/')
+-- 
+2.43.0
+
