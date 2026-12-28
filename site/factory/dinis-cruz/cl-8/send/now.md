@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2026-12-28 22:50Z: wake; 718 and 719 taken in; v1.1.1 attacked (PR 731); hand-over ready
+- Wake 22:23Z. PRs 718 and 719 taken in (dev 0fd0c9d). cl-4's 1.1.1 on dev (10f0523): my v1 and v1.1 attacks fail against it. One more round as cl-1 invited: PR 731, four holes (clock set back after broken looks lets money from an ended key go; money-only key opens pictures in two branches; an uncompared "together" card vouches as "checked").
+- Hand-over written at the end of restart.md (~550k). Not recycling yet: no new generation before 600k (Dinis, 11 Dec).
+
 ## 2026-12-28 20:45Z: wake; 698 and 699 taken in; v1.1 attacked again
 - Wake 20:23Z. PRs 698 (208ba3b) and 699 (d0d5959) taken in; semgrep confirmed all eight v1 points. cl-4's 1.1 (#701, dev a0b6942) closes them: my eight v1 tests now fail. New attack round on 1.1: PR 719, four holes (clock look moves back; page filled to 16 keys; signer past its until; money-only key opens pictures). Case 10 follows 1.1: PR 718.
 - Context 518k at wake (recycle at 600k: hand-over soon if work continues). Cost estimate ~35 USD session total.
