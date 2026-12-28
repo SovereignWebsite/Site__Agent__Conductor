@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T10:44Z",
+ "checked_at": "2026-12-28T11:32Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -196,6 +196,18 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 11:03 UTC",
+   "text": "cl-1.send.design reads the feedback lane and pushes its own branches to the site."
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 10:48 UTC",
+   "text": "v0.2.35 to v0.2.38 go live, one after the other. All four are live since about 11:30 UTC."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -454,7 +466,7 @@
     ]
    ],
    "issue": 581,
-   "ask": "Do they say what the English says, in words you would use? Name a wrong one by its number. They go live after your reading, in v0.2.40."
+   "ask": "Do they say what the English says, in words you would use? Name a wrong one by its number. They go live after your reading, in a version of their own."
   },
   {
    "title": "How Send compares: sending a password",

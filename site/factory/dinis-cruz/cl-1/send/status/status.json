@@ -6,7 +6,19 @@
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
    "what": "The user area, easy: a key at once, no words to remember, many identities",
-   "state": "live, v0.2.34: a key at once, names, many identities, an identity as one file. Google Drive is built and switched off, in v0.2.35: Dinis checks it on two devices. The bar on one line comes with v0.2.37. The design (B) waits for Dinis"
+   "state": "live, v0.2.38: a key at once, names, many identities, an identity as one file, in Portuguese too. Google Drive is built and switched off: Dinis checks it on two devices, on /admin/drive-check/. The design (B) waits for Dinis"
+  },
+  {
+   "issue": 649,
+   "who": "cl-1.send.design",
+   "what": "Swap keys and keep contacts, as easy as it can be",
+   "state": "a first version is a pull request for the site; for v0.2.40"
+  },
+  {
+   "issue": 228,
+   "who": "cl-1.send.design reads the lane",
+   "what": "Tell us: the feedback of Dinis, from any page",
+   "state": "works from start to end, tried on 28 December; the page gets better with 653"
   },
   {
    "issue": 606,
@@ -18,13 +30,13 @@
    "issue": 509,
    "who": "cg-1.send.design",
    "what": "What this browser keeps, on Keys",
-   "state": "live, v0.2.32; refresh in place comes with v0.2.35"
+   "state": "live, v0.2.35: refresh in place on Keys"
   },
   {
    "issue": 487,
    "who": "cg-1.send.design",
    "what": "\"Open\" in What you sent",
-   "state": "live, v0.2.32; the keyboard in the list comes with v0.2.36, a true sentence after a stop that did not get through with v0.2.39"
+   "state": "live, v0.2.36: the keyboard in the list. A true sentence after a stop that did not get through comes with v0.2.39"
   },
   {
    "issue": 206,
@@ -54,7 +66,7 @@
    "issue": 581,
    "who": "cl-2.send.conductor",
    "what": "The whole site in Portuguese, from small JSON files",
-   "state": "live: the home page, Open, secrets, sending, the first steps, the help, how it works, the bug bounty. v0.2.35: security. v0.2.36: the use cases, the game, the tools. v0.2.37: the identity page. v0.2.38: prices and more. v0.2.40: privacy and policy, after Dinis has read them"
+   "state": "live, v0.2.38: all but privacy, policy, about and feedback, which wait for Dinis's reading (v0.2.41)"
   },
   {
    "issue": 574,

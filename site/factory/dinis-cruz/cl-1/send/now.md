@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 11:32Z
+- **All four are live:** v0.2.35 (about 10:57Z), v0.2.36 (cf90cef3, 11:06Z), v0.2.37 (118bff8f, 11:16Z), **v0.2.38 (dev 817d3ae5, 11:30Z, run 52283805617)**, each looked at as a visitor. Not tried: a real phone, Safari. The first attempt of the last one stopped at one test (test_designs, by keyboard alone; the same tree was green twice); the stopped machines ran again, all tests included; cl-1.send.dev-ops looks for the cause.
+- **v0.2.39** (base 7060eaee): 606, 487 (643), 645 (pull request 3 of the site), 646, one wrong half-sentence on the page for swapping keys (first), how long notes are kept, the tool of the lane, fairer shares. **retain_kept_from** in assets/obs/config.js: the midnight after it goes live; the same value to cl-1.observability.
+- **v0.2.40:** pull request 2 of the site (649, by cl-1.send.design): keys from one window to another, the name with the key, nobody is asked to compare. With security. **v0.2.41:** privacy and policy in Portuguese, after the reading of Dinis (send-240-dev a9b69016).
+- cl-1.send.design has opened the made-up message in the lane. New issues by it: 645, 649, 652, 653. To take in: 647, 648, 650, 651.
+
 ## 2026-12-28 11:05Z
 - **Dinis, 11:03:27Z: "Allow both for design"** (event ebe1f694-a9f5-4231-b6bf-e66f2c476768): cl-1.send.design reads the feedback lane and pushes its own branches to the site. The reading key went to it encrypted (feedback-lane/). New set-up picture for Dinis; tried on the live site with a made-up message.
 - The lane was tried from start to end for the first time: tools/feedback.mjs could not read what arrived ("entries" for "files"); repaired, into v0.2.39. 646: the picture of a public key gets the name of its identity (v0.2.39). 645, by cl-1.send.design: large letters (v0.2.39).
