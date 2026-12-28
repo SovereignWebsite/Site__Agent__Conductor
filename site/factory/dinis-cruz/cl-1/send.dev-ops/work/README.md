@@ -106,4 +106,8 @@ Behind the red run 52256109634: "Identidade" fell onto a second line of the bar 
 
 With the name of an identity in it the old bar broke with ordinary letters too (Liberation Sans, as wide as Arial): "User area: Golden Puffin" from 1,300 px up, "Identidade: Golden Puffin" from 1,160. Now it is one line at 16 widths from 320 to 1,920, in both languages, with both fonts, with no name and with four names of 2 to 40 characters. lang, sealed_page, two_tabs, login, home and badges are green with the letters of GitHub, 12 of 12 parts. The new test fails with the old style.
 
+`0020-The-designs...patch`, on send-238-join 7060eaee. `popup.js` and `test_designs.mjs`, for v0.2.39.
+
+Behind the red deploy run 52283805617 (test_designs, by keyboard alone). When the pop-up of the designs opens over the menu Theme, Chromium goes on saying for a moment that the mouse is over the menu. An Escape in that moment makes nav.js shut the menu, so its entry cannot be seen and the focus goes to "Theme"; later it goes to "All designs". With real keys: within 20 ms nearly always the first, after 30 ms the second, and with the processor slowed six times the first at 30 ms too. Now the focus goes to the button of the menu always. The old page fails in the late case with the very words of GitHub.
+
 The older patches (ten machines, own tools, clipboard) are in the site already.

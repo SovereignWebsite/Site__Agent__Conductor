@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (26 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T11:35Z
+- **A test of the deploy of v0.2.38 that was red once (52283805617):** a small fault of the page, where the focus goes after Escape. Proved with real keys and repaired in work/0020, for v0.2.39.
+- **Next:** the 50 MB limit after the runs of today, at 17:10Z.
+- **Waiting:** step 4 (Dinis); the licence.
+
 ## 2026-12-28T10:10Z
 - **v0.2.38 (send-238-join 7f48f69a):** the whole set is green here with the letters of GitHub, 128 of 128 parts, the app and the storyboards; green at GitHub too (52266470874, 6 min 30 s).
 - **Fairer shares, tried at GitHub:** a small gain, about 16 seconds on average. Worth joining with the next version.
