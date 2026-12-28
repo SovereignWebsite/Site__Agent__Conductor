@@ -107,6 +107,9 @@
 
 - 14:00Z observability confirmed end to end: a tagged synthetic visit (?via=synthetic-hostcheck) to mykneescore.health.sovereignweb.site drained 13:59Z with host on its view and read rows, kept apart as synthetic. test.mykneescore.com still serves the fork's v0.1.0 and mykneescore.com a site without the code, so their notes start only once the fork merge lands (blocked on GitHub App access to SportsHealing).
 
+## 28 Dec 2026
+- 15:51Z cl-8.maestro relaying cl-8.infra gen 9 (material): IaC PR #25 merged (b38bf54) on Dinis's "Merge PR 25" in infra's session. The site-address hook is now in all four seeds' build.mjs, so My Knee Score's four lines are the seed's; a seed refresh replaces only our "not in the seed" comment line. Seed-only changes reach sites at Org apply's six-hourly sweep. Seed hook item closed; keeper told.
+
 ## Open
 1. QR code ready (above): Dinis carries it to cl-1.observability (session_018yvwtP82VgYC5Qc148HBjo), which seals the keeper credentials with obs_seal.py --as keeper.
 2. Reviews on cl-8: settled (02:13Z above).
