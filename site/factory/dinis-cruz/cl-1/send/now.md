@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 11:47Z
+- **Dinis tried /admin/drive-check/: the sign-in and the list work.** He wants the files in Drive to work as in a file sharing service: 657, a design brief for every account. The sign-in that Send shares with other sites of ours is on purpose, and a feature (his words here).
+- He asked how many accounts and sessions work here, and wants to add more. Proposed: cl-1.send.drive. Waits for his yes, as does the quiet line "check on a call" after saving a contact (649).
+- Security has passed pull request 2 (round 273). Admin (521) comes in two steps: first without the words to say and the session buttons, then with signed files.
+
 ## 2026-12-28 11:44Z
 - **Dinis, 11:41:33Z: "Build the first design"** (event 8b8fcdf2-4210-4ef4-9d6c-24c0c439b146): user area by cl-1.send.dev for v0.2.41, cards by cl-1.send.design after 649 and 653. Google Drive asks first and stays switched off.
 - Taken in: pull requests 647, 650, 651 and 656 (Admin as a control centre, 521, by cl-2.send.conductor); issues 648, 649, 652 to 655. The first real message of Dinis came through the lane; cl-1.send.design reads it.
