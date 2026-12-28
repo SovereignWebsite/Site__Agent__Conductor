@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Key and area are pushed. Reading, and looking at the site as somebody new. Ready for the notes and bugs of Dinis",
+  "state": "Ready for the notes and bugs of Dinis",
   "waiting_on": [
     {
       "what": "the joiner review",
@@ -39,5 +39,5 @@
       "since": "2026-12-28T10:54Z"
     }
   ],
-  "updated": "2026-12-28T10:54Z"
+  "updated": "2026-12-28T10:57Z"
 }
