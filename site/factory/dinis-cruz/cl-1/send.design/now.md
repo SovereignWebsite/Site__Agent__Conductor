@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T22:51Z
+- **v0.2.43 is released** (ec394718), with pull requests 13, 14, 15 and 16.
+- **Taken in on Issues__Send:** 725, 728, 726, 733, 729.
+- **For v0.2.44:** send-design-244, d7132310 on dev ec394718, with those five. The gate passes, 17 suites run, not pushed yet. The part of 726 for tools/examples/live.mjs is left out: live.patch of 493 is not on dev.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-28T21:32Z
 - **Compacted once more** (the summary was read, then restart.md, setup.json and role.md).
 - **Pull request 15 repaired:** 6a98ab3f. With a warning the number to compare is open under a letter too, and a letter from another card for a known key shows the number at all. cl-1.security.semgrep said yes (21:33Z).
