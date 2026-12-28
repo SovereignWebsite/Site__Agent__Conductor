@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-28T17:36Z
+- **Taken in on Issues__Send:** 691, 693, 694, 695. The patches of 682 and 581 are for the site, and are with cl-1.send.conductor.
+- **The menu of the personas:** a line on who a new tab starts as, and its Portuguese: send-design-persona-line, f3a0a864, with cl-1.send.dev.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1. The bar starts on send-242-dev after his yes.
+
 ## 2026-12-28T16:38Z
 - **497:** a page to click for the first screen of the home page is online, 7da6f8e on Issues__Send; its source is work/send-497. It waits for Dinis.
 - **Taken in on Issues__Send:** 684, 686, 688, 689, 690. 685 is code of a reader (683), and is with cl-1.send.conductor and cl-1.security.semgrep. The next look is at 17:36Z.
