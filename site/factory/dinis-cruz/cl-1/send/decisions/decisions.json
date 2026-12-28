@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T15:04Z",
+ "checked_at": "2026-12-28T15:18Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -252,6 +252,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-28 15:17 UTC",
+   "text": "Each account may work on ten tasks at a time, one for each agent (175)."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

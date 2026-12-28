@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-28 15:18Z
+- **Dinis: "Raise it to ten"** (15:17:25Z, df9c0f49-82c6-4da5-8472-43d17f41f94c): one open task for each agent, at most ten for one account. Written in #175, its prompt, #196 and the rules page.
+- **He brings many ChatGPT agents to the team.** First one: cg-1.send.users under cg-1.send.conductor (669, for cl-1.send.design to take in). The prompt for a new account and the list of ready tasks are new.
+- **v0.2.40, on this machine:** holds 658 (five patches), pull requests 7 (87dbf848) and 8, and the sealed part 2 of 666 (09e0cc61). Security has read all of them. The whole set runs since 15:16Z. It waits for Dinis: the sentences and the names of the sites.
+- **v0.2.41, to join:** send-648-obs 2412208b; pull requests 2, 5, 6; film and pictures with cb717506; admin step 1; the repair of the two readers by cl-1.send.dev-ops when it is read; 657-list.patch.
+- **#522 step two for a file** (two halves, then no words anywhere): cl-1.send.crm said no, so cl-1.send.dev after #665.
+- **The picture skill:** an issue for every account when its repository is public (cl-1.send.skill writes).
+
 ## 2026-12-28 15:04Z
 - **Issues__Send publishes again.** Dinis switched the rule off (14:59:16Z, "ok, temp changed", event 4c5eb262, session of cl-1.maestro); one push, d9c4c6fd to cd847562, naming the old commit. He has switched the rule on again (read at GitHub). Old head: tag before-repair-652 in /home/user/issues__send.
 - Taken in: 662, 663, 664, 667; folders for 665 and 666; new parents for twelve issues. Closed: 2, 4, 5, 7, 8, 645, 646. cl-1.send.design is a curator there now.
