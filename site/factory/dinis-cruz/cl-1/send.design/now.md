@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T17:12Z
+- **Pull request 31** (send-design-briefs 1f7c4f4b0): cl-1.security.semgrep said yes; cl-1.send.conductor joins it.
+- **Pull request 32** (send-design-briefs-open 32b185e61), on top of 31: the viewer of cl-1.send.crm, three patches, and "Open it" in Messages. Green; security reads it. Later changes of the viewer go on top of this branch.
+- **Waiting for Dinis:** the look of debriefs (debrief.html), then I dress view.mjs; the home page (496); 844; whether a choice in Messages counts as his word.
+
 ## 2026-12-29T16:54Z
 - **Compacted at about 16:47Z.** The counter showed 779,739 of 1,000,000 tokens at the first reading after it.
 - **Debriefs in Messages (857):** parts 1, 3, 5 and 6 are built: send-design-briefs 1f7c4f4b0, on send-249-join, gate and tests green. cl-1.security.semgrep reads it. The viewer (part 4) is a patch of cl-1.send.crm; the form of the reply stands.
