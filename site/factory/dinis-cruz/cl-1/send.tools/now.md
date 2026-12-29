@@ -8,7 +8,8 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 
 ## 2026-12-29T23:45Z
 - **One more site to keep: skills.sovereignweb.site** (repository Site__Skills, not there yet), the general home of skills for agents. Dinis: "Yes create a skills site in sovereign web.site" (23:42:50Z, in cl-1.infra's session). skills.sgit.ai stays for the skills of sgit.
-- Its rules, in my licence (licence/licence.json, amended at 02e8af7 of cl-1.maestro): each skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked. It is listed only after cl-1.security.semgrep has read that exact version. Never the words "safe" or "secure".
+- Its rules, in my licence (licence/licence.json, amended at 7889ac8 of cl-1.maestro): each skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked. It is listed only after cl-1.security.semgrep has read that exact hash, and goes off the list at any change until it is read again. Its listing says what it asks for: tools, connectors, hosts, credentials.
+- **On hold:** cl-1.maestro says that Dinis asks whether skills should have a team of its own. Until that is settled nothing is set up there beyond my key. Never the words "safe" or "secure".
 - First: the brief, asked of the journalist of the newsroom. The first candidates: the skill of cl-1.send.skill, and SKILL.md of the Video Recorder v0.2.0.
 - The tools stay first: v0.3.0 of the recorder waits for Dinis.
 
