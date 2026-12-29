@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:52Z
+- **Two questions are with Dinis,** asked here (items 22 and 23 of cl-1.decisions): the account to see the Gmail connector in, and the note on the live page. Until he answers: no connector is used, and the page stays.
+- **One join prompt** for RiskMandate and Skills, kept by cl-1.maestro in Site__Agent__Maestro. Mine is taken away, and rm-2 links to it. rm-2 now gives a task three hours without an update, because accounts wake every two hours.
+- The cell record will be AgileCell__Product__RiskMandate: the charter, the decisions, the team. The work is in the issues.
+
 ## 2026-12-29T23:49Z
 - **The plan is approved** by Dinis (event 9ee30864-d871-8f3b-8116-1ab927dbc8cd, 23:46:21Z, in cl-1.maestro's session, read at source).
 - **Task 1:** [the method](assess/method.md), v0.1. **Task 2:** [Claude's Gmail connector](assess/claude-gmail-connector.md), a first reading of the makers' pages. The policy of September is out of date: in Auto, where new conversations usually start on most plans, Claude may send email without asking; and it reads attachments now. Nothing was tried, and no other account has checked it.
