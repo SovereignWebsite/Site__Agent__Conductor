@@ -4,7 +4,7 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
-## 2026-12-29 15:58Z
+## 2026-12-29 15:48Z
 - Context compacted about 15:44Z (779k tokens before).
 - **#852**, large uploads as a tool of its own (Dinis, 29 Dec; "5 GB is fine, since the cost is minimal"): cl-1.send.tools leads. **#853**, count how a file was sent: waits for the yes of Dinis.
 - Asked cl-1.security.semgrep what must come before files over 100 MB on /send/.

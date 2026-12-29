@@ -149,4 +149,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 28 Dec 20:45 | me | (record) | context compacted about 20:42Z | noted |
 | 28 Dec 20:50 | me | cl-1.security.semgrep, cl-1.send.skill, cl-1.send.design, cl-1.send.dev-ops | what 714 to 719 mean for each | sent |
 | 29 Dec 15:45 | me | (record) | context compacted about 15:44Z | noted |
-| 29 Dec 15:55 | me | cl-1.send.tools, cl-1.send.dev, cl-1.security.semgrep, cl-1.send.design | 852, large uploads | asked |
+| 29 Dec 15:47 | me | cl-1.send.tools, cl-1.send.dev, cl-1.security.semgrep, cl-1.send.design | 852, large uploads | asked |
