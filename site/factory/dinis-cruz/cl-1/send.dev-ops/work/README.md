@@ -215,6 +215,10 @@ Only tests. The whole set with late code found it: the test of the colours of pe
 
 Each of the 25 pages that talk to somebody says why, in website/data/page-kinds.json, and the gate asks for it. The report of 0040 leaves test_policy out, which asks every page for every host on purpose, and tells our server from the pretended Google of the tests. What it found, 29 December: /admin/drive-check/ and /login/drive/ may talk to a Send server and never do, in no test and in no line of their code. To take that away is more than one word: policy.js, the hashes of the API and the way the tests reach their own Google hang on it. For cl-1.security.semgrep.
 
+`0047-A-test-on-a-phone-the-button-for-a-secret-is-whole-o.patch`, for v0.2.45, **only together with step e of #522.** sha256 4989bdb2f983b9685181c9dc651ff44f4e4e411e11913e3292a97f6fd092e735
+
+The test that takes the place of 0045: at 390 x 844, on / and /pt/, with every choice of who can open it that is offered, the button for a secret is whole on the screen. On v0.2.44 it is green in English and red in Portuguese: with six words, which is what one gets first, the button ends at 891 and the screen at 844. That is so with every kind of words. Step e takes the words away and puts the picture below the button.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
