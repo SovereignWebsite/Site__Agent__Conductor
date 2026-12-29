@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:49Z
+- **The answers to a debrief come back as data,** for Messages: a [second patch](requests/2026-12-29__briefing-reply.patch), on top of the first. The form is that of cl-1.send.design, and security said yes to it. 21 tests.
+
 ## 2026-12-29 16:47Z
 - **P5 of the licence, on paper:** forgetting.md says who holds a key, how a successor gets it, and when real people may be written down. P1, P2 and P4 are met, says the licence agent. Open: P3, how long the server keeps its backups.
 
