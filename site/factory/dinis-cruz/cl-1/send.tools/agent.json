@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:7ba5f9555606e595",
     "note": "A session key: it ends with this session."
   },
-  "state": "six repositories for the tools are asked for; next the move of the Video Recorder",
+  "state": "blocked on the six repositories; the test of the recorder can be written meanwhile",
   "waiting_on": [
     {
       "what": "the licence, for Issues__Send; until then its comments cannot be read here",
@@ -39,8 +39,8 @@
       "since": "2026-12-29T13:56Z"
     },
     {
-      "what": "six repositories Site__Tool__* (requests/, d266f19)",
-      "who": "cl-1.infra@dinis",
+      "what": "six repositories Site__Tool__* (requests/, d266f19): cl-1.infra has checked them, but has no licence and no push access to SovereignWebsite__IaC",
+      "who": "cl-1.maestro@dinis, who routes it or gets the scope of cl-1.infra changed; or Dinis Cruz",
       "since": "2026-12-29T14:50Z"
     },
     {
@@ -49,5 +49,5 @@
       "since": "2026-12-29T14:50Z"
     }
   ],
-  "updated": "2026-12-29T14:50Z"
+  "updated": "2026-12-29T14:52Z"
 }
