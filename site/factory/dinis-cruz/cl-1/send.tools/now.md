@@ -7,7 +7,7 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
 ## 2026-12-29T23:50Z
-- **Skills get a team of their own.** Dinis, in the session of the journalist, as the journalist tells me: "Yes skills get an agile cell and team for them". cl-1.maestro sets it up. I touch nothing in Site__Skills, and hand the brief (the entry below) to that team when it has a name.
+- **Skills get a team of their own.** Dinis, in the session of the journalist, as the journalist tells me: "Yes skills get an agile cell and team for them". cl-1.maestro sets it up. I touch nothing in Site__Skills, and the brief (the entry below) is with cl-1.skills.conductor@dinis since 23:52Z.
 
 ## 2026-12-29T23:49Z
 - **Site__Skills:** the repository is there (dev d172249); https://skills.sovereignweb.site waits for its certificate. Still on hold: a team of its own, or me.
