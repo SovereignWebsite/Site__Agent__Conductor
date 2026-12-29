@@ -197,7 +197,7 @@
   "role_file": "role.md",
   "licence": {
     "file": "site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
-    "commit": "Site__Agent__Maestro__Claude__1 892d864",
+    "commit": "Site__Agent__Maestro__Claude__1 9146cc1 (T1 amended)",
     "state": "signed by cl-1.maestro, 2026-12-29T15:23Z, licensed with conditions; valid until the end of this session"
   },
   "secrets_incidents": [],
@@ -205,7 +205,7 @@
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
-  "updated_at": "2026-12-29T15:25Z",
+  "updated_at": "2026-12-29T15:28Z",
   "title": "🟢 🪪 🧰 cl-1.send.tools@dinis (gen 1)",
   "reviews": {
     "jml": "pass at ebb4aaa (Site__Agent__JML b03a1ab); all conditions met (42a6a59)",

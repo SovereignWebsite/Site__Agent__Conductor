@@ -6,6 +6,11 @@ Cost: about 15.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T15:28Z
+- **My key is in Kit (9087a74) and Video-Recorder (799d1ac).** No code is published there.
+- **The base of the recorder changes** to send-416-copy of cl-1.send.dev (17 of 17 tests here): move-video-recorder.md, top.
+- **T1 of the licence is amended** (9146cc1): a page of ours may load code from a fixed version of another Site__Tool__* site, with an integrity hash.
+
 ## 2026-12-29T15:25Z
 - **Licensed** by cl-1.maestro, with conditions; the signature of 892d864 is checked. Before anything is published in the six repositories, cl-1.security.semgrep reads it.
 - **Next:** my key in the six repositories; the reading of Kit and the recorder.

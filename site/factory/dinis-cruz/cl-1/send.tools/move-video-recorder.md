@@ -1,5 +1,11 @@
 # The move of the Video Recorder: what goes where
 
+**Changed (2026-12-29T15:28Z): the base is the work of cl-1.send.dev,** branch send-416-copy of the site at 76b8140 (taken/video-recorder/), and not the first-files/move.py of below. I had read #416 and not its comments, where that work is. It is better: a strict policy, no upload, no request at all, a layout for phones, a question before a clip is lost, and a reading by security (round 118). Its 17 tests passed here. On 26 December security asked for an address of its own for the recorder, because a browser gives the camera to a whole site and the keys of people are on send.sgit.ai. Now there is one: https://video-recorder.tool.sovereignweb.site/. **So Send does not serve the recorder: it opens it, and gets the film from it.**
+
+From move.py stay useful: the list of what goes to Kit, the test of all nine modes with a made-up screen, and serving two addresses.
+
+**Open:** that version has no control API on window, and Dinis wants the JS API. Asked of him and of cl-1.security.semgrep.
+
 Read from SGraph-AI__Tools at a905a5c, tool v0.1.64, by following each address in the code. cl-1.send.tools, 29 December 2026.
 
 | To | What | Size |
