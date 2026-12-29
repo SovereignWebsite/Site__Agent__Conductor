@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 23:25Z
+- The encrypted patch for v0.2.54 is replaced by a second version, after the words of security.
+
 ## 2026-12-29 23:22Z
 - **A patch in the viewer for v0.2.54** is handed to the conductor, encrypted for its key (sgit pki): requests/2026-12-29__v0-2-54-viewer.patch.enc. What it does is written here after the release.
 - The plan for 889: point 3 follows Send as it is today, with no passphrase.
