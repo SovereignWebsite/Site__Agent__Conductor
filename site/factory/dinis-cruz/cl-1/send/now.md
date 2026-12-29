@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 15:39Z
+- **api.send.sgit.ai v0.1.5 is live** (f8f91228), on "Release the library" of Dinis, about 15:35Z. All 13 files compared after the release.
+- v0.2.49: c106bef7 has the yes of security (round 296); the recorder (pull request 27) and a test for end dates are joined on this machine. It waits for #844.
+
 ## 2026-12-29 15:28Z
 - **v0.2.48 is live** since about 15:26Z, with all of v0.2.47, dev 4687d115, on "Release both now" (349fb965, 14:52:05Z). The deploy of v0.2.47 alone stopped twice at tests of ours: a menu measured while it moved, and two stored pictures whose end date came at 14:45Z. Both tests are repaired. So there is no tag v0.2.47.
 - **v0.2.49** is send-249-join c106bef7: the access key where it is needed (#838) and seven repairs. To come: #844 (first), #839, send-drive-after, pull request 27 (the recorder), the trial of personas in Drive.

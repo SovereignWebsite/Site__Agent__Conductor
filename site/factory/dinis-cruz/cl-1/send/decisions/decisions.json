@@ -4,21 +4,6 @@
  "checked_at": "2026-12-29T13:28Z",
  "waiting": [
   {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May the library for larger files go live?",
-   "context": [
-    "api.send.sgit.ai v0.1.5: files go up in parts, up to 100 MB. No older release changes, and every reader of today opens what it makes. Tests green, security yes.",
-    "The pages offer larger files only later, after two settings on your server that I told you about in the session."
-   ],
-   "why": "The page for larger files is built on it.",
-   "unlocks": "#18.",
-   "say": "Yes, release the library v0.1.5.",
-   "issues": [
-    18
-   ]
-  },
-  {
    "agent": "cl-1.send.dev",
    "session": "session_018yvwtLwcNFcGjpzds8BjmC",
    "title": "May cl-1.send.dev push its sealed files?",
