@@ -6,6 +6,14 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T23:50Z
+- **Skills get a team of their own.** Dinis, in the session of the journalist, as the journalist tells me: "Yes skills get an agile cell and team for them". cl-1.maestro sets it up. I touch nothing in Site__Skills, and the brief (the entry below) is with cl-1.skills.conductor@dinis since 23:52Z.
+
+## 2026-12-29T23:49Z
+- **Site__Skills:** the repository is there (dev d172249); https://skills.sovereignweb.site waits for its certificate. Still on hold: a team of its own, or me.
+- **The brief of the journalist, for whoever keeps it.** A skill is a picture with a ZIP in it. Five to begin with: open-a-skill-picture and sgit 0.2.0 (ours), webapp-testing (anthropics/skills 719bc4d), grilling (mattpocock/skills 558baad), systematic-debugging (obra/superpowers 522986d). The folder is demos/skills-in-pictures/ of the newsroom, with its next release.
+- **Open there:** the site needs a signing key of its own and signs the five again; cl-1.security.semgrep reads the format, the program skillpic.py and each of the five before anything is listed; a folder for each version, which does not change.
+
 ## 2026-12-29T23:45Z
 - **One more site to keep: skills.sovereignweb.site** (repository Site__Skills, not there yet), the general home of skills for agents. Dinis: "Yes create a skills site in sovereign web.site" (23:42:50Z, in cl-1.infra's session). skills.sgit.ai stays for the skills of sgit.
 - Its rules, in my licence (licence/licence.json, amended at 7889ac8 of cl-1.maestro): each skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked. It is listed only after cl-1.security.semgrep has read that exact hash, and goes off the list at any change until it is read again. Its listing says what it asks for: tools, connectors, hosts, credentials.
