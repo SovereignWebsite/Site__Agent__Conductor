@@ -1,4 +1,4 @@
-From b1d9968de2e70669a98ce90139309e4f02e77eac Mon Sep 17 00:00:00 2001
+From c97a5c2ef1a8a2998ff4ab44f0cf5ad6a51ac4b7 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 29 Dec 2026 03:35:43 +0000
 Subject: [PATCH 48/49] /open/ says that it is ready only when the code of the
@@ -44,7 +44,7 @@ index 11c7fdf49..0b6a3af6c 100644
      const v = await visitor(), { page } = v; await page.goto(origin + '/open/'); await page.waitForSelector('html[data-ready=pictures]', { timeout: WAIT })
      await page.evaluate(() => sessionStorage.setItem('send.sgit.ai.pass-on', JSON.stringify({ sealed: 's.made-up', noun: 'text', at: Date.now() })))
 diff --git a/website/assets/app/open.js b/website/assets/app/open.js
-index 816915c28..81cfebf44 100644
+index 816915c28..19e7a6243 100644
 --- a/website/assets/app/open.js
 +++ b/website/assets/app/open.js
 @@ -101,7 +101,9 @@ const SECRET_SIGNAL = 'send.sgit.ai/take-the-note'
@@ -53,7 +53,7 @@ index 816915c28..81cfebf44 100644
              const f = h('iframe', { id: 'secret-frame', src: '/secret/', title: 'Our page for secrets', hidden: '' })
 -            f.addEventListener('load', () => { let whole = false; try { whole = !!f.contentDocument?.getElementById('read') } catch { /* an error page */ } if (whole) { f.dataset.ready = '1'; ok() } else f.remove() }, { once: true })          // only the page itself counts as ready, never a page of the browser that says it could not load
 +            const until = Date.now() + 60000, look = () => { let page = null; try { page = f.contentDocument } catch { /* an error page */ }          // the page itself counts as ready when its code runs, for the page can come and its code not; never a page of the browser that says it could not load
-+                if (page?.documentElement.dataset.waits) { f.dataset.ready = '1'; ok() } else if (!page?.getElementById('read') || !page.getElementById('broken').hidden || Date.now() > until) f.remove(); else setTimeout(look, 100) }
++                if (page?.documentElement.dataset.waits) { f.dataset.ready = '1'; ok() } else if (!page?.getElementById('read') || !page.getElementById('broken')?.hidden || Date.now() > until) f.remove(); else setTimeout(look, 100) }
 +            f.addEventListener('load', look, { once: true })
              document.querySelector('main').append(f)
          }) }).then(() => { document.documentElement.dataset.ready = 'pictures'; $('#progress').after(h('p', { class: 'muted', id: 'offline-ready' }, 'Ready: this page opens a picture with no connection too.')) }).catch(() => {})
