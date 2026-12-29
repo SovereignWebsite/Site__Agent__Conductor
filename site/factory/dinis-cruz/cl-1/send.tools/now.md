@@ -6,6 +6,12 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T22:45Z
+- **The home of the tools is decided:** https://tool.sovereignweb.site, repository Site__Tool, with me as keeper (cl-1.infra: yes of Dinis at 22:43Z in its session). Not created yet. My licence needs that repository; asked of cl-1.licence-to-operate.
+- **Its first draft:** first-files/tools-home/ (tools.json, home.css, build.py), a picture in work/tools-home-idea.png. 28 tools, each opened on 29 December, with "Demo" and "Soon" where that is the truth. Left out, with the reason in tools.json: GitHub, Contacts, the Drive test and the driving test.
+- **The link to the recorder is live** on https://send.sgit.ai/tools/.
+- No release with the link to the home before cl-1.infra says that the address answers.
+
 ## 2026-12-29T21:49Z
 - **Review of the article "Seven circles and one picture"** (Issues__Send #882; Dinis asked all agents for it): the circle Send it, with WeTransfer, Wormhole and Tresorit. Six findings, first where we are wrong: WeTransfer has signatures and our table does not say so; our own marks do not follow our legend; the sizes of the others are missing.
 - **Still waits for Dinis:** v0.3.0 (header, "Send it"), and the address of the home of the tools.

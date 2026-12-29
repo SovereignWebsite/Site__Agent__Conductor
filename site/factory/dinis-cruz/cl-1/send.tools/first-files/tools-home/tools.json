@@ -1,0 +1,36 @@
+{"read": "2026-12-29", "about": "The tools on the home of the tools. status: ready, demo (made-up data, or not finished), or soon. Each was opened on the day in `read`.",
+ "groups": [
+ {"name": "Record, make and send", "tools": [
+  {"name": "Video Recorder", "url": "https://video-recorder.tool.sovereignweb.site/v0.2.0/", "says": "Your screen, camera and sound, saved on your device", "status": "ready", "note": "Tried in Chromium only"},
+  {"name": "Send a file", "url": "https://send.sgit.ai/send/", "says": "Encrypted in your browser, in a picture or through your own Google Drive", "status": "ready", "note": "SGit Send, beta"},
+  {"name": "Share a secret", "url": "https://send.sgit.ai/secret/share/", "says": "A password for somebody, sealed in a picture", "status": "ready", "note": "SGit Send, beta"},
+  {"name": "Clean a photo", "url": "https://send.sgit.ai/tools/photo-data/", "says": "See the place, the time and the phone in it, and take them off", "status": "ready"},
+  {"name": "Make a card", "url": "https://send.sgit.ai/tools/cards/", "says": "For a birthday or a thank-you, with your message inside the drawing", "status": "ready"},
+  {"name": "Narrated Review", "says": "Talk through a screen, and get the pictures with what was said", "status": "soon"},
+  {"name": "Images", "says": "Smaller, crop, turn, cover, and another format", "status": "soon"},
+  {"name": "Transcribe", "says": "A recording or a voice memo, as text", "status": "soon"}]},
+ {"name": "Passwords and keys", "tools": [
+  {"name": "Make a password", "url": "https://send.sgit.ai/tools/password/", "says": "A long, random one", "status": "ready"},
+  {"name": "Make a passphrase", "url": "https://send.sgit.ai/tools/passphrase/", "says": "Random words that you can say, type and remember", "status": "ready"},
+  {"name": "Make a key pair", "url": "https://send.sgit.ai/tools/key-pair/", "says": "A public key to give away, and a private key to keep", "status": "ready"},
+  {"name": "Read a key", "url": "https://send.sgit.ai/tools/read-a-key/", "says": "What it is, and its fingerprint", "status": "ready"},
+  {"name": "Make a UUID", "url": "https://send.sgit.ai/tools/uuid/", "says": "A name for a thing, one or 1,000", "status": "ready"}]},
+ {"name": "Look something up", "tools": [
+  {"name": "Whois", "url": "https://whois.tool.sovereignweb.site/", "says": "Who holds a domain or an IP address", "status": "ready"},
+  {"name": "DNS", "url": "https://dns.tool.sovereignweb.site/", "says": "The records of a name, asked from around the world", "status": "ready"},
+  {"name": "WordPress", "url": "https://wordpress.tool.sovereignweb.site/", "says": "What a WordPress site gives out as data", "status": "ready", "note": "Not an official site"},
+  {"name": "Startup grants", "url": "https://startup-grants.tool.sovereignweb.site/", "says": "Public programmes in Europe and the UK, each with its source", "status": "ready"},
+  {"name": "Car buyer", "url": "https://car-buyer.tool.sovereignweb.site/", "says": "Buying a used car in the UK: checks, a list and the costs", "status": "demo", "note": "A draft, not reviewed yet"}]},
+ {"name": "Your lists, contacts and mail", "tools": [
+  {"name": "Streaming", "url": "https://streaming.tool.sovereignweb.site/", "says": "What you want to watch, kept in your browser", "status": "ready"},
+  {"name": "CRM", "url": "https://crm.tool.sovereignweb.site/", "says": "Companies, people and what needs you today, in your own vault", "status": "demo", "note": "With a demo to try"},
+  {"name": "Mail, for Gmail", "url": "https://gmail.google.tool.sovereignweb.site/", "says": "Read, search and answer", "status": "demo", "note": "A sample inbox; sign-in for test users only"},
+  {"name": "Drive, for Google Drive", "url": "https://drive.google.tool.sovereignweb.site/", "says": "Browse your files, and see who can open what", "status": "demo", "note": "With sample files"},
+  {"name": "Calendar, for Google Calendar", "url": "https://calendar.google.tool.sovereignweb.site/", "says": "Propose a time, and prepare the invitation", "status": "demo", "note": "With made-up events"}]},
+ {"name": "For developers and agents", "tools": [
+  {"name": "Chat, for Google Chat", "url": "https://chat.google.tool.sovereignweb.site/", "says": "Read and write in a space from any website", "status": "demo"},
+  {"name": "PyBot", "url": "https://pybot.huggingface.tool.sovereignweb.site/", "says": "A chatbot made of plain Python rules", "status": "demo", "note": "Not made by Hugging Face"},
+  {"name": "Libraries", "url": "https://cdn.tool.sovereignweb.site/", "says": "Fixed versions of the libraries that our sites use", "status": "ready"},
+  {"name": "Kit", "says": "The parts that our tools share", "status": "soon"},
+  {"name": "LLM", "says": "Talk to a language model, with your own key", "status": "soon"}]}],
+ "left_out": {"github.tool.sovereignweb.site": "its own page says: In review: not yet cleared for real use", "contacts.google.tool.sovereignweb.site": "the site has no tool yet", "appdata.google.tool.sovereignweb.site": "a test page for our own team", "uk-driving-test.tool.sovereignweb.site": "did not answer (502) when we looked, twice"}}
