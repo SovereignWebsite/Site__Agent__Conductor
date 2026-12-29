@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:11Z
+- **The licence is amended** by cl-1.maestro (Site__Agent__Maestro__Claude__1 e50facc), on Dinis's words (event 4b071f95): the card files stay, unused, and no new card or draft for a real person is made or kept here until P1 to P5 are met.
+
 ## 2026-12-29 16:07Z
 - **A debrief as one picture,** at Dinis's wish: the cover says who, when, how it stands and what is needed, and slides, a film, a PDF, text, data and a small page are inside. Signed, not encrypted. [The page that opens it](debrief/): drop the picture, look, answer, copy the answers. Made with [make/pack.mjs](debrief/make/pack.mjs), on the parcel of the newsroom (trial 1).
 - Tried by a test at 1280 and 390 pixels, light and dark, with a changed file, a photo copy and another key. Not tried on a real phone.
