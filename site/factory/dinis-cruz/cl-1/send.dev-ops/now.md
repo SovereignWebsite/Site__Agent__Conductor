@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T15:21Z
+- **Pull request 27** of the site, at Dinis's word: the recorder (it stays on through reloads, pages and tabs) and the menu of the persona. Waits for cl-1.security.semgrep and cl-1.send.dev.
+- **#845:** 12 seconds until a page comes, for Dinis. The recorder times each change of page. Waits for his recording.
+- **Running:** 24 suites with every animation ten times slower, to find tests that measure what still moves.
+- **Next:** a check in the gate that names a stored test picture whose end date is still to come.
+
 ## 2026-12-29T15:10Z
 - **From Dinis, here, 14:54Z:** look into the performance and the debugging of the pages, with a mode that keeps every request and every action. The first version is 0062, with cl-1.security.semgrep and cl-1.send.dev to read.
 - **He suspects old connections** (sockets), in Safari, Chrome and on an iPad on a hotspot. The recorder writes down for each request if its connection was old, and how long that host was quiet. Not shown yet.
