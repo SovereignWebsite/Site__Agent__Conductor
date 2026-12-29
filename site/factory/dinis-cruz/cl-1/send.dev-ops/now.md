@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T11:00Z
+- **0056, second form, and 0057** lie sealed in work/sealed/. All four sealed pieces go on ac09c3e63 without a conflict.
+- **Next:** the suites again when the part of cl-1.send.dev is there; the whole set on the head of v0.2.46.
+- **Waiting:** v0.2.45 for Dinis; Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-29T10:29Z
 - **Compacted** at about 10:27Z; 753,704 tokens in use after it, by get_session.
 - **Names (2026-12-29T10:43Z):** 0056, send.mjs and letters.mjs, lies sealed in work/sealed/. Its suites are green here against a stand-in for the part of cl-1.send.dev. The three sealed patches go on 8b07bcd32 without a conflict.
