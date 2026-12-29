@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T09:40Z
+- **work/0055,** for v0.2.46: the tests of send.mjs shared a folder, and one stopped the next. Each has its own now.
+- **0054 (WebP)** has the yes of cl-1.security.semgrep for v0.2.47.
+- **Next:** the names in send.mjs and letters.mjs, when name-rule.mjs and key-card.mjs of cl-1.send.dev are there.
+
 ## 2026-12-29T05:17Z
 - **WebP:** the reader of our own is written, work/0054 for v0.2.47, with cl-1.security.semgrep. 0051 (the sentence) is for v0.2.46.
 - **Names, for v0.2.46:** 0052 and 0053 lie sealed in work/sealed/. agent.py and agent.mjs need nothing. send.mjs and letters.mjs wait for name-rule.mjs and key-card.mjs of cl-1.send.dev.

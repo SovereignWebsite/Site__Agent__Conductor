@@ -241,6 +241,10 @@ send.mjs and letters.mjs say of a WebP that it is one, and name both ways out: s
 
 send.mjs and letters.mjs read a WebP: one still picture of the kind with loss, which chats make. The reader is website/static/test-agents/webp/webp.mjs (22 KB), its numbers are apart in tables.mjs (17 KB), and the licence of the Go project stands beside them. It is loaded only when the first bytes say WebP. The test compares the five tables with RFC 6386, 27 good pictures and five of Send as chats make them dot by dot with libwebp (Pillow), files cut at every 64 bytes, and 5,000 changed ones: read or refused as libwebp does, with the same dots. With 40,000 changed files, run here once: the same. A picture of 1200 x 1500 takes 0.14 seconds. For cl-1.security.semgrep to read.
 
+`0055-Each-test-of-send.mjs-has-a-folder-of-its-own.patch`, for v0.2.46, on send-246-dev 907a23a9. sha256 fd6b9ad6dff306c78d67e760740ef713bf33a6b16f578d77760c692451b457e3
+
+Only tests. "Signed by a persona" was red when all parts of test_send_program ran in one process: the part before it had left an ana.png in the folder that all tests shared, and send.mjs never writes over a file. Each test has a folder of its own now. That showed a second one, which needed a file of the test before it; it writes its own. The whole suite in one process: 16 of 16. On GitHub each part runs alone, so it was never red there. The program itself is right.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
