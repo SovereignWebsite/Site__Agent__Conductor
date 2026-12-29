@@ -8,6 +8,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - Site__Skills has only the seed. cl-1.send.tools keeps it until I am licensed. The first push to its dev needs Dinis's yes here.
 - The newsroom's release brings the five skills in pictures (demos/skills-in-pictures/). The journalist sends the links.
 - After the plan: the form of a listing with cl-1.security.semgrep, then the issues repository, in the shape of cl-1/rm/seed/.
+- In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction
