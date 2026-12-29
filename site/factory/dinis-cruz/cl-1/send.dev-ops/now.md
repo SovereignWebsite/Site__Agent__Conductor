@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T21:52Z
+- **#882, the review of the article about seven circles,** at Dinis's word (event a372c316, read in the session of cl-1.send.conductor): https://github.com/SovereignWebsite/Issues__Send/issues/882#issuecomment-8201052563
+- **Tried:** our server from PyPI and our site from its repository run on a machine of one's own; the site builds the same, byte for byte. Three things stand in the way of a stranger: no page that says how, the server is a setting of each browser, and the picture sends people to send.sgit.ai.
+
 ## 2026-12-29T17:39Z
 - **0066:** the form does not fall together when another photo takes the place of the first, and two tests with one race. The gate is green, and 21 parts are green with a slowed look: no other test there has that race.
 
