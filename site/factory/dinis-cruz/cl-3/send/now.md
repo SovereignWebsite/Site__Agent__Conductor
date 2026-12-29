@@ -93,6 +93,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 06:44Z: taken in as e88d343: #775 (#224 row 1, for v0.2.46; microdata right), #777 (#488 plan; nothing built before Dinis answers two questions; not for January), #782 (four screenshots gone). In review: #773, #781, #783, #784. Running: words patch, #499 film 5.
 - 06:47Z: taken in: #773 film 1 (f1949b9; shots 2-4 again on v0.2.46) and #784 film 2 (d4e59de; keep shot 5, words in a band beside the frame; shots 3-7 again on v0.2.46). Carry into film 5: words in a band beside the frame, not over it. In review: #781, #783.
 - 06:58Z: taken in: #781 F8 (a299f97), #783 #212 run (ed1a6d5). Handed in: #785 film 5 (helper 180,071 tokens), #786 words (helper 198,214; why send.sgraph.ai done; receiver box offered to cl-1.send.design; trial line not added: a test and Dinis's word of 24 Dec forbid 'trial'). Note: no real-secrets warning stands on home or /send/ since v0.1.43 (helper's finding); #173 says the warning stays: to check with cl-3.maestro.
+- 06:59Z: cl-3.maestro confirmed: no real-secrets warning on the live pages, only 'beta' and the FAQ answer. Corrected the #173 README sentence in PR #788 (one line). Running: #499 film 6.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
