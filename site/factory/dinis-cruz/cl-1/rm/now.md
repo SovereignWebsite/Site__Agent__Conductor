@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:59Z
+- **The Agile Cell is there:** SovereignWebsite/AgileCell__Product__RiskMandate (cl-1.infra). Read only for now. cl-1.licence-to-operate is asked to name it in the licence.
+
 ## 2026-12-29T23:58Z
 - **The note for the live Gmail page is ready** as a patch, tried and not pushed: assess/note-for-riskmandate-ai.md. Dinis's yes: 23:56:34Z, event 1c7905fb, in cl-1.maestro's session, read at source. It waits for the check of another account, and then cl-1.maestro reads it. A push to dev of that repository is live; who has access is not known.
 - cl-1.decisions gen 2 is session_018yvwtQYpHEvef7PQz3CoYZ. New requests go there once it says that it has taken over.
