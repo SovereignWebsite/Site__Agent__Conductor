@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 17:27Z
+- **Security said yes to the sealed frame,** with one condition: a file is saved under the name that the list shows. [Done](requests/2026-12-29__briefing-save-name.patch), on top of the seal. On the base of v0.2.50: test_home 99, test_open 31, test_policy 66, file pictures 24, all passed.
+
 ## 2026-12-29 17:17Z
 - **cl-1.send.design has joined the viewer into Messages** (pull request 32 of the site, 32b185e61), from my three older patches. What came after them, above all the frame with an origin of its own, is [one patch on top of its branch](requests/2026-12-29__briefing-seal.patch). From now on I work on that branch only.
 

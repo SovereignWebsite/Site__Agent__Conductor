@@ -1,0 +1,46 @@
+From dffecf25e5cc2e38d16dd448916af516798a53f3 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 17:27:40 +0000
+Subject: [PATCH] #857: a file of a debrief is saved under the name that the
+ list shows
+
+A condition of cl-1.security.semgrep, 29 December 2026: a hidden sign in a name can make it look like another kind of file. The reader refuses such names already; this
+holds also if it ever does not. A test saves every file and compares the two names.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_briefing_page.mjs     | 2 +-
+ website/assets/briefing/view.mjs | 3 ++-
+ 2 files changed, 3 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 0f2e0102a..502e69cc0 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -27,7 +27,7 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         const v = await visitor({ viewport: { width: 1280, height: 844 }, acceptDownloads: true }), { page } = v; await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(await made(page))); const f = await inside(page); await noFault(page, 'briefing-now')
+         await f.click('#t-slides'); assert.match(await f.innerText('#p-slides [role=status]'), /^1 of 2/); assert.ok(await f.isHidden('.b-arrow.left')); await page.keyboard.press('ArrowRight'); assert.match(await f.innerText('#p-slides [role=status]'), /^2 of 2/); assert.ok(await f.isHidden('.b-arrow.right')); await noFault(page, 'briefing-slides')
+         await f.click('#t-files'); for (const n of ['page.html', 'evil.png', 's/bad.svg', 'film.mp4']) { assert.equal(await f.locator(`[aria-label="Look at ${n}"]`).count(), 0, n); assert.equal(await f.locator(`[aria-label="Save it: ${n}"]`).count(), 1, n) }
+-        await f.click('[aria-label="Look at read.md"]'); assert.equal(await f.innerText('#p-files pre'), '# Hello'); const got = await saved(page, () => f.click('[aria-label="Save it: page.html"]')); assert.equal(String(got.body), HTML); await noFault(page, 'briefing-files')
++        await f.click('[aria-label="Look at read.md"]'); assert.equal(await f.innerText('#p-files pre'), '# Hello'); const got = await saved(page, () => f.click('[aria-label="Save it: page.html"]')); assert.equal(String(got.body), HTML); assert.equal(got.name, 'page.html'); for (const n of await f.locator('.b-files li').all()) { const [d] = await Promise.all([page.waitForEvent('download', { timeout: WAIT }), n.getByRole('button', { name: /^Save it/ }).click()]); assert.equal(d.suggestedFilename(), (await n.locator('.b-name').innerText()).split('/').at(-1)) } await noFault(page, 'briefing-files')
+         assert.equal(await f.evaluate(() => globalThis.EVIL), undefined); assert.equal(await f.evaluate(() => fetch('https://example.com/').then(() => 'out', () => 'shut')), 'shut')
+         assert.deepEqual(await f.evaluate(() => { const no = g => { try { g(); return 'open' } catch { return 'shut' } }; return [self.origin, no(() => localStorage.length), no(() => indexedDB.open('x')), no(() => parent.document.body), no(() => document.cookie)] }), ['null', 'shut', 'shut', 'shut', 'shut']); await v.context.close()
+     })
+diff --git a/website/assets/briefing/view.mjs b/website/assets/briefing/view.mjs
+index f09f82551..d05496f0d 100644
+--- a/website/assets/briefing/view.mjs
++++ b/website/assets/briefing/view.mjs
+@@ -77,6 +77,7 @@ function all(files) {
+     }
+     return [h('h2', {}, files.size === 1 ? 'One file inside' : `${files.size} files inside`), h('p', { class: 'muted' }, 'Text and pictures can be read here. Anything else is only saved: open it as carefully as a file from a mail.'), h('ul', { class: 'b-files' }, [...files].map(([name, bytes]) => {
+         const says = str(name, 200), can = pictureType(bytes) || TEXT.test(name)
+-        return h('li', {}, h('span', { class: 'b-name', translate: 'no' }, says), h('span', { class: 'muted' }, bytesLabel(bytes.length)), can && h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Look at ${says}`, onclick: () => see(name, bytes) }, 'Look'), h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Save it: ${says}`, onclick: () => saveAs(bytes, name.split('/').at(-1)) }, 'Save it'))
++        // saved under the name that stands here, and no other: a hidden sign could make it look like another kind of file (cl-1.security.semgrep)
++        return h('li', {}, h('span', { class: 'b-name', translate: 'no' }, says), h('span', { class: 'muted' }, bytesLabel(bytes.length)), can && h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Look at ${says}`, onclick: () => see(name, bytes) }, 'Look'), h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Save it: ${says}`, onclick: () => saveAs(bytes, says.split('/').at(-1).trim() || 'file') }, 'Save it'))
+     })), here]
+ }
+-- 
+2.43.0
+
