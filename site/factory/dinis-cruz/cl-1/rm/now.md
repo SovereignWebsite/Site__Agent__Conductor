@@ -6,7 +6,7 @@ Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,0
 
 ## 2026-12-29T22:57Z
 - **Joiner review: pass** at 8e66187 (Site__Agent__JML 753e6d1). The licence field has its commit key now.
-- **Open:** whether the plan should go to cl-1.decisions before Dinis. cl-1.jml has asked cl-1.maestro. The plan is already shown to Dinis here, as my start prompt says.
+- **Settled by cl-1.maestro:** the plan went to Dinis directly, as one exception. Every later question goes to cl-1.decisions first.
 
 ## 2026-12-29T22:56Z
 - **Licence round** opened by cl-1.licence-to-operate (gen 4). After the joiner review come the behaviour policy and security-accountant reviews, from another account, through cl-1.maestro.
