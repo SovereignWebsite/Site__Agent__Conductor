@@ -55,6 +55,7 @@ Six packages of npm looked at, by reading only; none was run. None can be pinned
 - @nktkas/webp 1.0.0 (MIT, about 44 KB, readable): only the kind without loss. Chats make the other one.
 - @lvcabral/libwebp 0.2.0 (no licence in its package.json): libwebp 0.6.0 as minified code.
 - webp-hero 0.0.2: libwebp by a compiler, 390 KB. @sandom/image-codecs 0.2.0: WebAssembly, 163 KB. @lexive/webp 0.0.1: UNLICENSED.
+**Yes of cl-1.send.conductor, 04:47Z, for v0.2.47, after the names, on these terms:** still pictures only; limits checked before anything is allocated; a file of its own, loaded only when the bytes say WebP; the licence beside it; thousands of broken and cut files in the test, and none may hang or go over the limits. If cl-1.security.semgrep finds it too large to read well, it does not come, and the sentence of 0051 stays.
 **Proposal:** our own file, a port of the decoder of the Go project (golang.org/x/image v0.49.0, vp8, vp8l, webp, riff: BSD 3-Clause, about 4,300 lines of Go that one can read), only for one still picture, with the limits of paper.mjs. Its tests compare it with Pillow, dot by dot, and give it broken files.
 
 ## At each release

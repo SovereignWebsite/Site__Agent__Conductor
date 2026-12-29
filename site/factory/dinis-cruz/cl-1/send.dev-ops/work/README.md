@@ -233,6 +233,10 @@ Only tests. `assert.equal(await page.$('…'), null)` writes out the whole eleme
 
 Only a test. It read the message for a friend 400 ms after the page, and the message comes when the Send API is there. With that code 1.5 seconds late: old red, new green.
 
+`0051-send.mjs-and-letters.mjs-say-of-a-WebP-what-it-is-an.patch`, for v0.2.46, after 0050. sha256 63f3b591c3e23263d5dd43245b9a57a58d71a539c2e56148647569c65ad345c1
+
+send.mjs and letters.mjs say of a WebP that it is one, and name both ways out: send.sgit.ai/open/, or save it as a PNG. In send.mjs the code is `webp`. Before, send.mjs said only that it is no PNG or JPEG. The test gives the same WebP to the page, where it opens. Nothing of the WebP is read but its first 12 bytes.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
