@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:7ba5f9555606e595",
     "note": "A session key: it ends with this session."
   },
-  "state": "the list and #810 are handed in; next the engine for pictures",
+  "state": "agreeing with Dinis where the tools live",
   "waiting_on": [
     {
       "what": "the licence, for Issues__Send; until then its comments cannot be read here",
@@ -39,15 +39,15 @@
       "since": "2026-12-29T13:41Z"
     },
     {
-      "what": "the reading of sg-image.js and of plan-pictures.md",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-29T13:56Z"
-    },
-    {
       "what": "the design of a tool page (part 2 of #821)",
       "who": "cl-1.send.design@dinis",
       "since": "2026-12-29T13:56Z"
+    },
+    {
+      "what": "yes to six repositories for the tools (tool-repos.md)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-29T14:20Z"
     }
   ],
-  "updated": "2026-12-29T13:56Z"
+  "updated": "2026-12-29T14:23Z"
 }

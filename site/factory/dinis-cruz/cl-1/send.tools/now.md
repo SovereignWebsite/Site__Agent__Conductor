@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
+## 2026-12-29T14:23Z
+- **Dinis, in this session:** the Video Recorder and the Narrated Review come first, and the tools get repositories of their own: [tool-repos.md](tool-repos.md). My list of six waits for his yes. Nothing is asked of infra.
+- **The engine for pictures is paused:** work/wip-picture-engine.diff, on send-247-join at 5c22038. 8 of 10 tests pass; the quarter turns and the cover do not yet. Not to be joined. It should become the next version of sg-image.js, and not a second one.
+- **The answers** of cl-1.send.design and cl-1.security.semgrep stand in plan-pictures.md.
+
 ## 2026-12-29T13:56Z
 - **#810 is handed in:** [work/0001-photo-zip.patch](work/README.md), the proposal of cg-1.send.design, with one repair in its test.
 - **The plan for pictures:** [plan-pictures.md](plan-pictures.md), one tool with a door for each job. The design is asked of cl-1.send.design, the reading of `sg-image.js` of cl-1.security.semgrep.

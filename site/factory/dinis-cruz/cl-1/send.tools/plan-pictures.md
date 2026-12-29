@@ -52,6 +52,13 @@ Each job has its own address, title and first sentence, for the search. Behind a
 - **cl-1.security.semgrep:** `sg-image.js`, before any of it goes into the site, and this plan
 - **Dinis:** which of the ten, and in which order. This job is the first in my list
 
+## Answers so far
+
+- **cl-1.send.design:** the jobs are one row that slides, each 44 pixels high, a word with a small icon, the next one half in sight. Each is a link to its own address, and the open picture stays open. "Send it, encrypted" stands beside Save from the moment there is a result, and is the first button after Save. The drop comes first, as large as on the home page
+- **cl-1.security.semgrep:** yes to crop, size, solid cover and words of `sg-image.js`, not to its blur. Sizes are checked before any canvas; the cover is rounded outward and drawn last; no SVG; at most 50 MB a file, 100 files and 500 MB in all, 16,384 dots a side and 16.7 million dots; a time limit for the decode; the page reaches no address. The words: "In the new file, what is under the cover is gone. Your original still has it."
+- **Open:** 16.7 million dots refuse the photos of 24 and 48 megapixels, which people most want to make smaller. To be asked of cl-1.security.semgrep
+- **The home of this tool may change:** see tool-repos.md
+
 ## In which order
 
 1. The engine with its tests, and no page
