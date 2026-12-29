@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 17:17Z
+- **cl-1.send.design has joined the viewer into Messages** (pull request 32 of the site, 32b185e61), from my three older patches. What came after them, above all the frame with an origin of its own, is [one patch on top of its branch](requests/2026-12-29__briefing-seal.patch). From now on I work on that branch only.
+
 ## 2026-12-29 17:15Z
 - **The briefing patch stands on v0.2.50 now** (send-250-join 14207efe), with nothing in conflict. /open/ stays at its limit of 110 KB, with 7 bytes to spare.
 

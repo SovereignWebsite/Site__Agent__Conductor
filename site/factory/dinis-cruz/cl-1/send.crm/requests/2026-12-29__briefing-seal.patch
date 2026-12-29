@@ -1,0 +1,418 @@
+From 88952927bf5e8f3e41ca33d5f19c94d44b7487db Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 17:17:49 +0000
+Subject: [PATCH] #857: the frame of a debrief has an origin of its own, and
+ /open/ weighs no more for it
+
+By cl-1.security.semgrep, 29 December 2026: sandbox without allow-same-origin, so the frame reaches no storage, no key and not the page around it, also when our code in it has
+a fault. The bytes go in by postMessage and only the form of reply.mjs comes back. By itself /briefing/ opens nothing. The exact first words of the signed list are looked at
+before anything else in it. What /open/ does with such a picture is in picture-file-look.js, which loads only with a picture.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/browser.mjs                       |  5 +++--
+ tests/test_briefing.mjs                 |  3 +++
+ tests/test_briefing_page.mjs            | 20 ++++++++++++--------
+ tools/serve.mjs                         |  2 +-
+ website/assets/app/open.js              |  6 +-----
+ website/assets/app/picture-file-look.js | 14 ++++++++++++++
+ website/assets/briefing/briefing.css    |  3 ---
+ website/assets/briefing/in-frame.mjs    | 14 +++++++++-----
+ website/assets/briefing/notes.mjs       | 10 ++++++++--
+ website/assets/briefing/page.mjs        | 23 ++++++++---------------
+ website/assets/briefing/read.mjs        |  6 +++++-
+ website/lang/pt/briefing.json           |  7 ++-----
+ website/lang/pt/open-page.json          |  8 ++++----
+ website/pages/briefing/index.html       |  8 ++++----
+ website/pages/open/index.html           |  2 +-
+ 15 files changed, 75 insertions(+), 56 deletions(-)
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index 7ec24e30d..e3ed2a181 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -37,7 +37,7 @@ let server
+ export async function start({ asIs = false, hear } = {}) {
+     from = built(); if (!process.env.CI && newest(path.join(ROOT, 'website')) > from + 2000) stop('website/ is newer than www/. Build first: python3 tools/build.py')
+     api = await startServer()
+-    server = http.createServer(async (q, r) => { if (hear) { let body = ''; for await (const c of q) body += c; hear(q, body) } const p = await local(WWW, q.url, asIs); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain' }); r.end(p?.body) })
++    server = http.createServer(async (q, r) => { if (hear) { let body = ''; for await (const c of q) body += c; hear(q, body) } const p = await local(WWW, q.url, asIs); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain', 'access-control-allow-origin': '*' }); r.end(p?.body) })
+     await new Promise(ok => server.listen(0, '127.0.0.1', ok)); origin = `http://127.0.0.1:${server.address().port}`
+     browser = await launch()
+     setInterval(() => { if (built() !== from) { console.error(AGAIN); process.exit(1) } }, 1000).unref()          // at once, and not after a wait of a minute for something that is gone (#535)
+@@ -61,7 +61,8 @@ export async function visitor({ token = false, accept = true, clipboard = false,
+     })
+     await patientDrawings(context); await emptyPage(context)
+     await context.route('**/assets/secret/strip.mjs', r => r.fulfill({ contentType: 'text/javascript', body: patient }))
+-    if (server) await context.addInitScript(([base, token]) => {
++    if (server) await context.addInitScript(([base, token]) => { if (self.origin === 'null') return          // a sandboxed frame has no storage (#857)
++       
+         if (location.protocol !== 'http:' || localStorage.getItem('send.sgit.ai.endpoint')) return
+         localStorage.setItem('send.sgit.ai.endpoint', base)
+         if (token) localStorage.setItem('send.sgit.ai.keyring.v1', JSON.stringify({ version: 1, entries: [{ id: 'k1', kind: 'send-access-token', label: 'test', value: token, endpoint: base }] }))
+diff --git a/tests/test_briefing.mjs b/tests/test_briefing.mjs
+index 61f6bc79a..b3a9e665a 100644
+--- a/tests/test_briefing.mjs
++++ b/tests/test_briefing.mjs
+@@ -23,6 +23,9 @@ describe('reading a picture with signed files (#857)', () => {
+         await refused('changed', parcel(undefined, { change: s => ({ ...s, files: s.files.map(f => ({ ...f, sha256: sha('x') })) }) }))
+         const [a, b] = await Promise.all([1, 2].map(() => crypto.subtle.generateKey(P, true, ['sign', 'verify']))), k = await crypto.subtle.exportKey('jwk', b.publicKey); await refused('changed', parcel(undefined, { keys: a, change: s => ({ ...s, key: { ...s.key, x: k.x, y: k.y } }) }))
+     })
++    test('the first words of the signed list are looked at first: the same list in another order is not one of ours', async () => {
++        await refused('newer', parcel(undefined, { change: ({ format, step, ...s }) => ({ step, format, ...s }) })); await refused('newer', parcel(undefined, { change: s => ({ ...s, format: 'send.sgit.ai feedback v1' }) }))
++    })
+     test('a file that is missing, one that nobody signed, and a later step', async () => {
+         await refused('changed', parcel(undefined, { entries: e => e.slice(0, -1) })); await refused('changed', parcel(undefined, { entries: e => [...e, ['files/more.txt', 'x']] })); await refused('changed', parcel(undefined, { entries: e => [...e, ['evil.html', 'x']] }))
+         await refused('newer', parcel(undefined, { entries: e => [...e, ['parcel/2.json', '{}']] })); await refused('newer', parcel(undefined, { change: s => ({ ...s, format: 'picture-parcel 2' }) }))
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 77a166509..0f2e0102a 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -23,19 +23,23 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         await f.click('text=Choose 2'); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /debrief 7 of cl-1\.send\.crm@dinis[^]*1\. A name: I want changes/)
+         await look(page, `briefing-${where}-${width}`); assert.deepEqual(asked.filter(u => !/^(blob:|http:\/\/127\.0\.0\.1)/.test(u)), []); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+-    test('/briefing/ by itself: what is inside is text, a picture or a file to save; no HTML, no SVG; the arrows; axe', async () => {
+-        const v = await visitor({ viewport: { width: 1280, height: 844 }, acceptDownloads: true }), { page } = v; await go(page, '/briefing/'); await page.setInputFiles('#b-file', picture(await made(page))); await page.waitForSelector('#b-view h1', { timeout: WAIT }); await noFault(page, 'briefing-now')
+-        await page.click('#t-slides'); assert.match(await page.innerText('#p-slides [role=status]'), /^1 of 2/); assert.ok(await page.isHidden('.b-arrow.left')); await page.keyboard.press('ArrowRight'); assert.match(await page.innerText('#p-slides [role=status]'), /^2 of 2/); assert.ok(await page.isHidden('.b-arrow.right')); await noFault(page, 'briefing-slides')
+-        await page.click('#t-files'); for (const n of ['page.html', 'evil.png', 's/bad.svg', 'film.mp4']) { assert.equal(await page.locator(`[aria-label="Look at ${n}"]`).count(), 0, n); assert.equal(await page.locator(`[aria-label="Save it: ${n}"]`).count(), 1, n) }
+-        await page.click('[aria-label="Look at read.md"]'); assert.equal(await page.innerText('#p-files pre'), '# Hello'); const got = await saved(page, () => page.click('[aria-label="Save it: page.html"]')); assert.equal(String(got.body), HTML); await noFault(page, 'briefing-files')
+-        assert.equal(await page.evaluate(() => globalThis.EVIL), undefined); assert.equal(await page.evaluate(() => fetch('https://example.com/').then(() => 'out', () => 'shut')), 'shut'); await v.context.close()
++    test('what is inside is text, a picture or a file to save; no HTML, no SVG; the arrows; axe', async () => {
++        const v = await visitor({ viewport: { width: 1280, height: 844 }, acceptDownloads: true }), { page } = v; await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(await made(page))); const f = await inside(page); await noFault(page, 'briefing-now')
++        await f.click('#t-slides'); assert.match(await f.innerText('#p-slides [role=status]'), /^1 of 2/); assert.ok(await f.isHidden('.b-arrow.left')); await page.keyboard.press('ArrowRight'); assert.match(await f.innerText('#p-slides [role=status]'), /^2 of 2/); assert.ok(await f.isHidden('.b-arrow.right')); await noFault(page, 'briefing-slides')
++        await f.click('#t-files'); for (const n of ['page.html', 'evil.png', 's/bad.svg', 'film.mp4']) { assert.equal(await f.locator(`[aria-label="Look at ${n}"]`).count(), 0, n); assert.equal(await f.locator(`[aria-label="Save it: ${n}"]`).count(), 1, n) }
++        await f.click('[aria-label="Look at read.md"]'); assert.equal(await f.innerText('#p-files pre'), '# Hello'); const got = await saved(page, () => f.click('[aria-label="Save it: page.html"]')); assert.equal(String(got.body), HTML); await noFault(page, 'briefing-files')
++        assert.equal(await f.evaluate(() => globalThis.EVIL), undefined); assert.equal(await f.evaluate(() => fetch('https://example.com/').then(() => 'out', () => 'shut')), 'shut')
++        assert.deepEqual(await f.evaluate(() => { const no = g => { try { g(); return 'open' } catch { return 'shut' } }; return [self.origin, no(() => localStorage.length), no(() => indexedDB.open('x')), no(() => parent.document.body), no(() => document.cookie)] }), ['null', 'shut', 'shut', 'shut', 'shut']); await v.context.close()
++    })
++    test('the frame is dark or light as the page around it, by the choice of the person', async () => {
++        const v = await visitor({ viewport: { width: 1280, height: 844 }, colorScheme: 'light' }), { page } = v; await go(page, '/open/'); await page.evaluate(() => { document.documentElement.dataset.theme = 'night' }); await page.setInputFiles('#open-picture', picture(await made(page))); const f = await inside(page); assert.equal(await f.evaluate(() => document.documentElement.dataset.theme), 'night'); await noFault(page, 'briefing-dark'); await v.context.close()
+     })
+     test('changed after it was signed: one sentence, and nothing of it is shown, on /open/ too', async () => {
+         const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/open/'); const bad = await made(page, { entries: e => e.map(x => x[0] === 'files/read.md' ? [x[0], te('# Other')] : x) })
+         await page.setInputFiles('#open-picture', picture(bad)); const f = await (await page.waitForSelector('.briefing-frame', { timeout: WAIT })).contentFrame(); await f.waitForSelector('#b-says.error', { timeout: WAIT }); assert.match(await f.innerText('#b-says'), /changed after it was signed\. Nothing was opened/); assert.ok(await f.isHidden('#b-view')); await v.context.close()
+     })
+-    test('only the page around it can give it something', async () => {
+-        const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); await v.context.close()
++    test('by itself /briefing/ opens nothing, and says where to go; another page of the same site cannot hand it a reply form either', async () => {
++        const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); assert.equal(await page.locator('input[type=file]').count(), 0); assert.equal(await page.getAttribute('#b-door a.btn', 'href'), '/open/'); await noFault(page, 'briefing-alone'); await v.context.close()
+     })
+     test('in Portuguese: every word of ours, and none of the sender', async () => {
+         const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/open/?lang=pt'); await page.waitForFunction(() => document.documentElement.lang === 'pt-PT', null, { timeout: WAIT }); const theirs = { ...D, status_says: 'Files', headline: 'Slides', needs: [{ title: 'Now', text: 'Save', why: 'Look', options: ['Finished', 'Later'] }], blockers: [{ what: 'Live', who: 'Blocked', says: 'Files' }], work: [{ name: 'Waits', state: 'live', says: 'Slides' }], next: [{ what: 'Files', who: 'Now' }], since_last: [{ when: 'Now', what: 'Slides' }], know: ['Save'] }, p = await slide(page)
+diff --git a/tools/serve.mjs b/tools/serve.mjs
+index 35f35e69d..e8281dca5 100644
+--- a/tools/serve.mjs
++++ b/tools/serve.mjs
+@@ -29,6 +29,6 @@ export async function page(www, url, asIs = false) {
+ 
+ if (process.argv[1] === import.meta.filename) {
+     const www = path.resolve(import.meta.dirname, '..', process.argv[3] ?? 'www'), port = Number(process.argv[2]) || 8000
+-    http.createServer(async (q, r) => { const p = await page(www, q.url); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain' }); r.end(p?.body ?? 'not found') })
++    http.createServer(async (q, r) => { const p = await page(www, q.url); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain', 'access-control-allow-origin': '*' }); r.end(p?.body ?? 'not found') })
+         .listen(port, '127.0.0.1', () => console.log(`http://127.0.0.1:${port}/`))
+ }
+diff --git a/website/assets/app/open.js b/website/assets/app/open.js
+index 0cf4136aa..fca07afee 100644
+--- a/website/assets/app/open.js
++++ b/website/assets/app/open.js
+@@ -167,11 +167,7 @@ async function picture(files, { fromExample = false } = {}) {
+     status(el.prog, 'Reading the picture, in this browser…'); el.prog.classList.add('going'); if (!want) showGiven(files[0])
+     await new Promise(ok => setTimeout(ok, 30))            // so that the line above is on the screen
+     const way = await import('./picture-file-look.js').catch(() => null)          // a file in a picture (Issues__Send #280): told by its first 33 bytes, then read, never through img or canvas
+-    if (way && !want && await way.hasBriefing(files[0])) {          // several signed files in one picture (#857): shown by /briefing/, in a frame that can talk to nobody
+-        if (mine !== round) return
+-        try { const m = await import('../briefing/in-frame.mjs'); status(el.prog, ''); about1(true); head('A picture with several files in it', 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'); showGiven(); const f = await m.inFrame(el.box, files[0]); if (mine === round) { another.hidden = false; tally('secret.read'); f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true }) } } catch (e) { if (mine === round) failed(el.prog, e) }
+-        return
+-    }
++    if (way && !want && await way.onOpen(files[0], el, () => mine === round, showGiven)) return
+     if (way && !want && await way.mayBe(files[0])) {
+         let got = null
+         try { got = await way.read(files[0]) } catch (e) { tally('picture.unread'); return mine === round && tell(e.message) }
+diff --git a/website/assets/app/picture-file-look.js b/website/assets/app/picture-file-look.js
+index eb6251a5f..08e647bb6 100644
+--- a/website/assets/app/picture-file-look.js
++++ b/website/assets/app/picture-file-look.js
+@@ -76,6 +76,20 @@ const looks = () => styles ??= Promise.all(['/assets/viewers.css', '/assets/open
+ const latin = async (f, n) => new TextDecoder('latin1').decode(await f.slice(-n).arrayBuffer().catch(() => new ArrayBuffer(0)))
+ /** Several signed files in one picture (#857): behind it stands the list of a ZIP that names parcel/1.json. Told by the end of the file, with nothing loaded. */
+ export const hasBriefing = async f => f?.size > 500 && /PK\x05\x06[^]{18}$/.test(await latin(f, 22)) && (await latin(f, 65536)).includes('parcel/1.json')
++/** On /open/ (#857): true when it was such a picture. It is shown by /briefing/, in a frame that can talk to nobody. Here and not in open.js, so that /open/ weighs no more. */
++export async function onOpen(file, { box, prog }, current, showGiven) {
++    if (!await hasBriefing(file)) return false
++    if (!current()) return true
++    const at = id => document.getElementById(id), title = at('link-title'), words = at('link-words')
++    try {
++        const m = await import('../briefing/in-frame.mjs'); if (!current()) return true
++        showGiven(); prog.textContent = ''; prog.classList.remove('going', 'error'); document.documentElement.classList.add('o-link')
++        title.textContent = 'A picture with several files in it'; words.textContent = 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'; words.hidden = false
++        const f = await m.inFrame(box, file); if (!current()) return true
++        at('another').hidden = false; import('../obs/count.js').then(m => m.count('secret.read'), () => {}); f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true })
++    } catch (e) { if (current()) { prog.classList.remove('going'); prog.classList.add('error'); prog.textContent = e.message } }
++    return true
++}
+ async function briefing({ file, current, under, place, hold, back }) {
+     const [m, { ask }] = await Promise.all([import('../briefing/in-frame.mjs'), import('./picture.js')]); if (!current()) return true
+     hold(); under.replaceChildren(); place.classList.remove('hidden')
+diff --git a/website/assets/briefing/briefing.css b/website/assets/briefing/briefing.css
+index 9c8ab3a5a..0afd7cc2c 100644
+--- a/website/assets/briefing/briefing.css
++++ b/website/assets/briefing/briefing.css
+@@ -10,9 +10,6 @@
+ /* in the frame of /open/ or the home page: the briefing alone, for the page around it has the menu */
+ .b-framed :is(.sg-header, .sg-footer) { display: none !important; }
+ .b-framed .b-page { padding: 14px 14px 60px; }
+-.b-drop { border: 2px dashed var(--sg-control-border); border-radius: 18px; margin-top: 20px; padding: 28px; text-align: center; }
+-.b-file { clip-path: inset(50%); height: 1px; overflow: hidden; position: absolute; width: 1px; }
+-.b-file:focus-visible + label { outline: 3px solid var(--sg-focus, currentColor); outline-offset: 3px; }
+ .b-head { align-items: start; display: grid; gap: 24px; grid-template-columns: minmax(90px, 190px) minmax(0, 1fr); }
+ .b-cover { border: 1px solid var(--sg-border); border-radius: 12px; display: block; height: auto; width: 100%; }
+ .b-page .b-check { background: var(--sg-panel); border: 1px solid var(--sg-border); border-left: 6px solid var(--sg-warn); border-radius: 12px; margin: 12px 0; padding: 10px 14px; }
+diff --git a/website/assets/briefing/in-frame.mjs b/website/assets/briefing/in-frame.mjs
+index c52da9d75..2eb279dc3 100644
+--- a/website/assets/briefing/in-frame.mjs
++++ b/website/assets/briefing/in-frame.mjs
+@@ -2,16 +2,20 @@
+ import { TAKE, HERE, REPLY } from './words.mjs'
+ import { check } from './reply.mjs'
+ export { mayBe } from './read.mjs'
+-/** onReply: for a page that can send a reply (Messages). It is called with the checked reply of reply.mjs at each press; without it the button in the frame copies the text.
+- *  place: where the frame goes. Gives the frame once the bytes are handed over; it throws when the page did not come. */
++/** The frame has an origin of its own (sandbox without allow-same-origin): it cannot reach the storage, the keys or the page around it, also when our code in it has a fault
++ *  (cl-1.security.semgrep, 29 December 2026). So it is known by its window and by the origin "null", and what goes in has no address: frame-src allows only our page there.
++ *  allow-downloads is for "Save it", which a person presses.
++ *  place: where the frame goes. onReply: for a page that can send a reply (Messages). It is called with the checked reply of reply.mjs at each press; without it the button in
++ *  the frame copies the text. Gives the frame once the bytes are handed over; it throws when the page did not come. */
+ export async function inFrame(place, file, { onReply = null } = {}) {
+-    const bytes = await file.arrayBuffer(), f = Object.assign(document.createElement('iframe'), { src: '/briefing/', title: 'The briefing in the picture', className: 'briefing-frame' })
++    const bytes = await file.arrayBuffer(), f = document.createElement('iframe'), from = e => e.source === f.contentWindow && e.origin === 'null'
++    f.setAttribute('sandbox', 'allow-scripts allow-downloads'); f.setAttribute('allow', 'clipboard-write; fullscreen'); f.title = 'The briefing in the picture'; f.className = 'briefing-frame'; f.src = `/briefing/?lang=${document.documentElement.lang.slice(0, 2)}`
+     if (!document.querySelector('link[href^="/assets/briefing/frame.css"]')) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: '/assets/briefing/frame.css' }))
+     await new Promise((ok, no) => {
+         const end = setTimeout(() => { removeEventListener('message', here); f.remove(); no(new Error('The page that shows a briefing did not come. Check the connection, and give the picture again.')) }, 20000)
+-        const here = e => { if (e.source !== f.contentWindow || e.origin !== location.origin || e.data !== HERE) return; clearTimeout(end); removeEventListener('message', here); f.contentWindow.postMessage({ what: TAKE, bytes, reply: !!onReply }, location.origin, [bytes]); ok() }
++        const here = e => { if (!from(e) || e.data !== HERE) return; clearTimeout(end); removeEventListener('message', here); f.contentWindow.postMessage({ what: TAKE, bytes, reply: !!onReply, theme: document.documentElement.dataset.theme }, '*', [bytes]); ok() }
+         addEventListener('message', here); place.replaceChildren(f)
+     })
+-    if (onReply) { const heard = e => { if (!f.isConnected) return removeEventListener('message', heard); if (e.source !== f.contentWindow || e.origin !== location.origin || e.data?.what !== REPLY) return; const r = check(e.data.reply); if (r) onReply(r) }; addEventListener('message', heard) }
++    if (onReply) { const heard = e => { if (!f.isConnected) return removeEventListener('message', heard); if (!from(e) || e.data?.what !== REPLY) return; const r = check(e.data.reply); if (r) onReply(r) }; addEventListener('message', heard) }
+     return f
+ }
+diff --git a/website/assets/briefing/notes.mjs b/website/assets/briefing/notes.mjs
+index e6cda57a5..46c3b332d 100644
+--- a/website/assets/briefing/notes.mjs
++++ b/website/assets/briefing/notes.mjs
+@@ -1,11 +1,17 @@
+ /* notes.mjs: what the reader says to a briefing (Issues__Send #857): a choice, words, or a note on any item. It makes one text to copy; or, where the page around it takes a reply (Messages), it gives it the reply of reply.mjs. It sends nothing itself. A choice of the
+  * sender is shown as text beside a number, so that every word on a button is ours. A module of its own, so that it can go or change without the viewer. */
+-import { h, button, copy } from '../app/ui.js'
++import { h, button, flash } from '../app/ui.js'
+ import { MOST, check } from './reply.mjs'
+ const ASKS = ['Give me the link', 'Tell me more']
++/** In a frame with an origin of its own a browser may refuse the clipboard. Then the text is marked and copied in the older way, which needs only the press. */
++async function copyFrom(pre, whole, b) {
++    try { await navigator.clipboard.writeText(pre.textContent); return flash(b, 'Copied') } catch { /* the older way */ }
++    const was = whole.open; whole.open = true; getSelection().selectAllChildren(pre); let done = false; try { done = document.execCommand('copy') } catch { /* by hand */ }
++    if (done) { getSelection().removeAllRanges(); whole.open = was } flash(b, done ? 'Copied' : 'Select and copy')
++}
+ /** give: takes a checked reply, or null, and then the button copies the text. */
+ export function notes({ from, number, at, give = null }) {
+-    const said = [], pre = h('pre', { tabindex: '0' }), count = h('summary', {}), whole = h('details', {}, count, pre), go = button(give ? 'I have seen it' : 'Copy my answers', () => { if (!give) return copy(pre.textContent, go); const r = reply(); if (r) give(r) }, ''), bar = h('div', { class: 'b-answers', role: 'region', 'aria-label': 'Your answers', hidden: !give }, whole, go); let n = 0
++    const said = [], pre = h('pre', { tabindex: '0' }), count = h('summary', {}), whole = h('details', {}, count, pre), go = button(give ? 'I have seen it' : 'Copy my answers', () => { if (!give) return copyFrom(pre, whole, go); const r = reply(); if (r) give(r) }, ''), bar = h('div', { class: 'b-answers', role: 'region', 'aria-label': 'Your answers', hidden: !give }, whole, go); let n = 0
+     const write = () => {
+         const has = said.filter(a => a.picks.size || a.text), A = has.filter(a => a.need), M = has.filter(a => !a.need), words = a => [...a.picks, a.text].filter(Boolean).join('. '), many = (k, w) => k && `${k} ${w}${k > 1 ? 's' : ''}`
+         if (give) go.textContent = has.length ? 'Send my answers' : 'I have seen it'; bar.hidden = !has.length && !give; whole.hidden = !has.length; count.textContent = [many(A.length, 'answer'), many(M.length, 'note')].filter(Boolean).join(', ')
+diff --git a/website/assets/briefing/page.mjs b/website/assets/briefing/page.mjs
+index a69c29160..e5fd48640 100644
+--- a/website/assets/briefing/page.mjs
++++ b/website/assets/briefing/page.mjs
+@@ -1,6 +1,6 @@
+-/* page.mjs: /briefing/ (Issues__Send #857). It gets a picture from a person who chooses or drops it here, or from /open/ and the home page, which show this page in a
+- * frame and hand the bytes over. The page can reach no server. read.mjs checks the picture, view.mjs shows it. */
+-import { read, mayBe, BriefingError } from './read.mjs'
++/* page.mjs: /briefing/ (Issues__Send #857). /open/, the box that sends and Messages show this page in a sandboxed frame, with an origin of its own, and hand the bytes of a
++ * picture over (in-frame.mjs). The page can reach no server and no storage. read.mjs checks the picture, view.mjs shows it. */
++import { read, BriefingError } from './read.mjs'
+ import { signerOf, numberOf } from './signers.mjs'
+ import { show } from './view.mjs'
+ import { TAKE, HERE, REPLY } from './words.mjs'
+@@ -18,20 +18,13 @@ async function open(bytes, give = null) {
+     try {
+         const got = await read(bytes), name = signerOf(got.key), number = name ? '' : await numberOf(got.key); if (mine !== round) return
+         await show($('b-view'), got, { name, number, give }); if (mine !== round) return
+-        says.textContent = ''; $('b-door').hidden = true; $('b-view').hidden = false; $('b-view').querySelector('h1').focus({ preventScroll: true })
+-    } catch (e) { if (mine !== round) return; $('b-door').hidden = framed; says.classList.add('error'); says.textContent = e instanceof BriefingError ? e.message : 'This picture could not be shown.' }
++        says.textContent = ''; $('b-door').hidden = true; $('b-view').hidden = false;          // the page around it puts the focus on this frame
++    } catch (e) { if (mine !== round) return; says.classList.add('error'); says.textContent = e instanceof BriefingError ? e.message : 'This picture could not be shown.' }
+ }
+-async function given(file) {
+-    if (!file) return
+-    if (!await mayBe(file)) { says.classList.add('error'); says.textContent = 'There is no briefing in this picture. If a chat made it smaller or sent it as a photo, the files in it are gone: ask for it again, sent as a file.'; return }
+-    open(new Uint8Array(await file.arrayBuffer()))
+-}
+-$('b-file').addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; given(f) })
+-addEventListener('dragover', e => { if ([...e.dataTransfer?.types ?? []].includes('Files')) { e.preventDefault(); e.dataTransfer.dropEffect = 'copy' } })
+-addEventListener('drop', e => { if (e.dataTransfer?.files.length) { e.preventDefault(); given(e.dataTransfer.files[0]) } })
+-// From the page of ours around this frame, and from nobody else
++// Only in a frame, and only from the page of ours around it. By itself this page opens nothing: there it would have the origin of the site, with its storage
+ if (framed) {
+     document.documentElement.classList.add('b-framed'); $('b-door').hidden = true
+-    addEventListener('message', e => { if (e.source === window.parent && e.origin === location.origin && e.data?.what === TAKE && e.data.bytes instanceof ArrayBuffer) open(new Uint8Array(e.data.bytes), e.data.reply === true ? reply => window.parent.postMessage({ what: REPLY, reply }, location.origin) : null) })
++    addEventListener('message', e => { if (e.source === window.parent && e.origin === location.origin && e.data?.what === TAKE && e.data.bytes instanceof ArrayBuffer) { if (['night', 'day'].includes(e.data.theme)) document.documentElement.dataset.theme = e.data.theme          // it cannot read the choice that this browser keeps
++        open(new Uint8Array(e.data.bytes), e.data.reply === true ? reply => window.parent.postMessage({ what: REPLY, reply }, location.origin) : null) } })
+     window.parent.postMessage(HERE, location.origin)
+ }
+diff --git a/website/assets/briefing/read.mjs b/website/assets/briefing/read.mjs
+index 21f0c319e..deb54b5fe 100644
+--- a/website/assets/briefing/read.mjs
++++ b/website/assets/briefing/read.mjs
+@@ -18,6 +18,9 @@ export const SAY = {
+     changed: 'This picture was changed after it was signed. Nothing was opened. Ask the sender for it again.',
+     newer: 'This picture has a part that this page does not know yet. Nothing was opened.',
+ }
++/** The first words of a signed list, exactly, looked at before anything else in it. Nothing else that these keys sign begins like that: a commit begins with SSHSIG, and a
++ *  message in the feedback lane with its own name. So a signature for one thing is never one for another (cl-1.security.semgrep). */
++const FIRST = /^\{\s*"format": ?"picture-parcel trial 1",/
+ const no = code => { throw new BriefingError(code) }
+ const SIG = [137, 80, 78, 71, 13, 10, 26, 10], C = globalThis.crypto.subtle, hex = b => [...b].map(x => x.toString(16).padStart(2, '0')).join('')
+ const sha = async b => hex(new Uint8Array(await C.digest('SHA-256', b)))
+@@ -88,7 +91,8 @@ export async function read(b) {
+     const v = new DataView(b.buffer, b.byteOffset, b.length), start = endOfPicture(b, v), all = list(b, v, start), by = new Map(all.map(f => [f.name, f]))
+     const json = by.get('parcel/1.json'), sig = by.get('parcel/1.sig'); if (!json || !sig || json.whole > LIMITS.list || sig.whole > 200) no('damaged')
+     if (all.some(f => /^parcel\//.test(f.name) && !/^parcel\/1\.(json|sig)$/.test(f.name))) no('newer')          // later steps and a second cover: not in this first part
+-    const signed = await unpack(json); let s; try { s = JSON.parse(strict(signed)) } catch { no('damaged') }
++    const signed = await unpack(json); if (!FIRST.test(new TextDecoder('latin1').decode(signed.subarray(0, 80)))) no('newer')
++    let s; try { s = JSON.parse(strict(signed)) } catch { no('damaged') }
+     if (s?.format !== FORMAT || s.step !== 1 || s.kind !== 'made' || s.previous !== null) no(typeof s?.format === 'string' && s.format !== FORMAT ? 'newer' : 'damaged')
+     if (!text(s.title, 80) || !text(s.message, 600) || !text(s.by, 60) || !text(s.at, 40) || s.cover || s.key?.kty !== 'EC' || s.key.crv !== 'P-256' || !point(s.key.x) || !point(s.key.y)) no('damaged')
+     // first the signature, over the bytes as they came. Their first words are the name of the format, so a signature for something else does not fit
+diff --git a/website/lang/pt/briefing.json b/website/lang/pt/briefing.json
+index ef779c93d..c727c0a69 100644
+--- a/website/lang/pt/briefing.json
++++ b/website/lang/pt/briefing.json
+@@ -1,11 +1,11 @@
+ {
++ "A picture with a briefing inside": "Uma imagem com um relatório lá dentro",
+  "Add a note": "Juntar uma nota",
+  "Add a note on: {}": "Juntar uma nota sobre: {!}",
+  "Address:": "Endereço:",
+  "All files": "Todos os ficheiros",
+  "Blocked": "Parado",
+  "Checking the picture, in this browser…": "A verificar a imagem, neste navegador…",
+- "Choose your picture": "Escolher a tua imagem",
+  "Choose {}": "Escolher {}",
+  "Comes next": "A seguir",
+  "Copy my answers": "Copiar as minhas respostas",
+@@ -25,7 +25,6 @@
+  "Now": "Agora",
+  "Number {}, version {}.": "Número {!}, versão {!}.",
+  "One file inside": "Um ficheiro lá dentro",
+- "Open a picture with a briefing inside": "Abre uma imagem com um relatório lá dentro",
+  "Save it: {}": "Guardar: {!}",
+  "Send my answers": "Enviar as minhas respostas",
+  "Signed by {}: the key is in our own list. Nothing was changed.": "Assinada por {!}: a chave está na nossa própria lista. Nada foi alterado.",
+@@ -33,7 +32,7 @@
+  "Slide before": "Diapositivo anterior",
+  "Slide {}: {}": "Diapositivo {}: {!}",
+  "Slides": "Diapositivos",
+- "Slides, text and pictures, in one signed picture. This page can talk to nobody: what you open here stays here.": "Diapositivos, texto e imagens, numa só imagem assinada. Esta página não pode falar com ninguém: o que abres aqui fica aqui.",
++ "Slides, text and pictures, in one signed picture. Our page Open shows it here, in a closed frame that can talk to nobody: what you open stays with you.": "Diapositivos, texto e imagens, numa só imagem assinada. A nossa página Abrir mostra-a aqui, numa moldura fechada que não pode falar com ninguém: o que abres fica contigo.",
+  "Somebody sent you a picture with several files in it: slides, text and pictures, signed. Look at them here, in your browser. Free, with no account.": "Enviaram-te uma imagem com vários ficheiros lá dentro: diapositivos, texto e imagens, assinados. Vê-os aqui, no teu navegador. Grátis, sem conta.",
+  "Tell me more": "Conta-me mais",
+  "Text and pictures can be read here. Anything else is only saved: open it as carefully as a file from a mail.": "O texto e as imagens podem ser lidos aqui. O resto só se guarda: abre-o com o mesmo cuidado que um ficheiro de um e-mail.",
+@@ -42,7 +41,6 @@
+  "The reason:": "A razão:",
+  "The slides": "Os diapositivos",
+  "The slides. The arrow keys go on and back": "Os diapositivos. As teclas das setas andam para a frente e para trás",
+- "There is no briefing in this picture. If a chat made it smaller or sent it as a photo, the files in it are gone: ask for it again, sent as a file.": "Não há nenhum relatório nesta imagem. Se um chat a reduziu ou a enviou como fotografia, os ficheiros perderam-se: pede-a outra vez, enviada como ficheiro.",
+  "This is the beginning. Save it to read the rest.": "Isto é o começo. Guarda-o para ler o resto.",
+  "This page needs JavaScript, because it reads the picture in your browser. Switch it on and load the page again.": "Esta página precisa de JavaScript, porque lê a imagem no teu navegador. Liga-o e carrega a página outra vez.",
+  "This picture could not be shown.": "Não foi possível mostrar esta imagem.",
+@@ -63,7 +61,6 @@
+  "Worth knowing": "Vale a pena saber",
+  "Your answers": "As tuas respostas",
+  "Your question or note": "A tua pergunta ou nota",
+- "or drop it here. Choose it as you got it, saved as a file.": "ou larga-a aqui. Escolhe-a tal como a recebeste, guardada como ficheiro.",
+  "{} answer": "{} resposta",
+  "{} answers": "{} respostas",
+  "{} files inside": "{} ficheiros lá dentro",
+diff --git a/website/lang/pt/open-page.json b/website/lang/pt/open-page.json
+index 02fe636d2..33a9f4805 100644
+--- a/website/lang/pt/open-page.json
++++ b/website/lang/pt/open-page.json
+@@ -26,12 +26,12 @@
+  "Where may a code on a picture lead?": "Para onde pode levar um código numa imagem?",
+  "You got a link or a text? Paste it here": "Recebeste um link ou um texto? Cola-o aqui",
+  "You got a picture or a file?": "Recebeste uma imagem ou um ficheiro?",
++ "a closed page": "página fechada",
+  "a file in the sender's own Google Drive": "um ficheiro no Google Drive de quem enviou",
+  "a friendly token": "um código fácil de dizer",
+- "a page that can talk to nobody": "página que não pode falar com ninguém",
+  "a picture that says \"A file for you\"": "uma imagem que diz \"Um ficheiro para ti\" ou \"A file for you\"",
+  "a picture that says \"The key to a file\"": "uma imagem que diz \"The key to a file\" (a chave de um ficheiro)",
+- "a picture with several files behind it, for example a debrief": "uma imagem com vários ficheiros atrás dela, por exemplo um relatório",
++ "a picture with several files": "uma imagem com vários ficheiros",
+  "a picture: a drawing with many small coloured marks, or a code": "uma imagem: um desenho com muitas marcas pequenas de cor, ou um código",
+  "a secret, inside a link": "um segredo, dentro de um link",
+  "a secret, inside the picture": "um segredo, dentro da imagem",
+@@ -42,7 +42,6 @@
+  "a vault's read key": "a chave de leitura de um cofre",
+  "after you press Open it, it is opened here and shown. The name was encrypted too": "depois de carregares em Abrir, abre aqui e mostra-se. O nome também estava encriptado",
+  "choose it, drop it anywhere on this page or paste it. Encrypted for you alone, it opens here, with your key from": "escolhe-a, larga-a em qualquer sítio desta página ou cola-a. Se está encriptada só para ti, abre aqui, com a tua chave de",
+- "it is checked, and shown on": "é verificada, e mostrada numa",
+  "it opens until its end date. Our pages make no such links any more: a secret goes in a picture": "abre até à data em que acaba. As nossas páginas já não fazem links destes: um segredo vai numa imagem",
+  "open the link, and drop the picture there": "abre o link, e larga lá a imagem",
+  "opens here too, and the other way round: the formats are the same.": "também abre aqui, e ao contrário também: os formatos são os mesmos.",
+@@ -50,7 +49,8 @@
+  "opens too, with a warning: it is write access and should not have travelled in a link": "também abre, com um aviso: dá para escrever no cofre, e não devia ter ido num link",
+  "our page for secrets": "a nossa página de segredos",
+  "paste all of it, and then it is as with the picture": "cola-o todo, e depois é como com a imagem",
+- "slides, text and pictures, signed and not encrypted": "diapositivos, texto e imagens, assinados e não encriptados",
++ "shown on": "mostrados numa",
++ "signed, not encrypted": "assinados, não encriptados",
+  "the address of an encrypted file, and its key": "o endereço de um ficheiro encriptado, e a sua chave",
+  "the key alone. The sender gave you a link too": "só a chave. Quem enviou também te deu um link",
+  "the same secret, as encrypted text": "o mesmo segredo, em texto encriptado",
+diff --git a/website/pages/briefing/index.html b/website/pages/briefing/index.html
+index 7c2a0df87..312ea0386 100644
+--- a/website/pages/briefing/index.html
++++ b/website/pages/briefing/index.html
+@@ -1,5 +1,5 @@
+ ---
+-title: Open a picture with a briefing inside
++title: A picture with a briefing inside
+ description: Somebody sent you a picture with several files in it: slides, text and pictures, signed. Look at them here, in your browser. Free, with no account.
+ look: product
+ strict: yes
+@@ -7,10 +7,10 @@ pictures: own
+ head: <link rel="stylesheet" href="/assets/briefing/briefing.css">
+ ---
+ <div class="h-wrap b-page" id="briefing">
+-<section id="b-door"><h1>Open a picture with a briefing inside</h1>
+-<p class="h-lead">Slides, text and pictures, in one signed picture. This page can talk to nobody: what you open here stays here.</p><p><!-- languages --></p>
++<section id="b-door"><h1>A picture with a briefing inside</h1>
++<p class="h-lead">Slides, text and pictures, in one signed picture. Our page Open shows it here, in a closed frame that can talk to nobody: what you open stays with you.</p><p><!-- languages --></p>
+ <noscript><p>This page needs JavaScript, because it reads the picture in your browser. Switch it on and load the page again.</p></noscript>
+-<div class="b-drop"><p><input type="file" id="b-file" accept="image/png" class="b-file"><label class="btn" for="b-file">Choose your picture</label></p><p class="muted">or drop it here. Choose it as you got it, saved as a file.</p></div></section>
++<p><a class="btn" href="/open/">Open a picture that you got</a></p></section>
+ <p id="b-says" class="progress" role="status"></p>
+ <div id="b-view" hidden></div>
+ </div>
+diff --git a/website/pages/open/index.html b/website/pages/open/index.html
+index cbe885878..3c3744cee 100644
+--- a/website/pages/open/index.html
++++ b/website/pages/open/index.html
+@@ -51,7 +51,7 @@ head: <link rel="stylesheet" href="/assets/use-cases.css"><link rel="stylesheet"
+ <tbody>
+ <tr><td>a picture: a drawing with many small coloured marks, or a code</td><td>a secret, inside the picture</td><td>choose it, drop it anywhere on this page or paste it. Encrypted for you alone, it opens here, with your key from <a href="/keys/">Keys</a>. With a passphrase, or for everybody, this page passes it to <a href="/secret/">our page for secrets</a>, inside your browser. That page can talk to nobody</td></tr>
+ <tr><td>a picture that says "A file for you"</td><td>the address of an encrypted file, and its key</td><td>your browser gets the file from the server or from the sender's Google Drive, and shows it beside the picture. If it can be opened only a few times, this page asks first</td></tr>
+-<tr><td>a picture with several files behind it, for example a debrief</td><td>slides, text and pictures, signed and not encrypted</td><td>it is checked, and shown on <a href="/briefing/">a page that can talk to nobody</a></td></tr>
++<tr><td>a picture with several files</td><td>signed, not encrypted</td><td>shown on <a href="/briefing/">a closed page</a></td></tr>
+ <tr><td>a picture that says "The key to a file"</td><td>the key alone. The sender gave you a link too</td><td>open the link, and drop the picture there</td></tr>
+ <tr><td>a picture: a large key on a ticket</td><td>an access key for sending files, encrypted</td><td>this page asks for the words or uses your key, and then asks if this browser should keep the access key</td></tr>
+ <tr><td><code>s.</code>…</td><td>the same secret, as encrypted text</td><td>paste all of it, and then it is as with the picture</td></tr>
+-- 
+2.43.0
+
