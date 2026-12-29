@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 22:54Z
+- **Dinis approved the other four drawings too** (session of cl-1.send.design, as it reports; event ids to come on the issues): the persona page (#865, #843), the counter (#82), the look of debriefs (#857), one person (#844). Shared out: cl-1.send.design builds, cl-1.send.dev does #843, cl-1.send.drive the Google card. Own branches.
+- **Before the counter goes live:** security, the payment link, and the word of Dinis on the prices beside "what runs in the browser is free".
+- #843 is built so that nothing is kept before a person acts; Dinis is told.
+
 ## 2026-12-29 22:51Z
 - **The new home page has the yes of Dinis** (session of cl-1.send.design, about 22:51Z): "Approve new design , just make sure that (where relevant) every image or action, is linked to the actual use case it is focused on". cl-1.send.design builds it on send-253-join 8b6a789b. Several people: one picture for each person. The event id comes on #496.
 
