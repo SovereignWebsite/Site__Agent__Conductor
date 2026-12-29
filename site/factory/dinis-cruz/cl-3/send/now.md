@@ -98,6 +98,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 07:09Z: free list empty for me (ready list read: #577 rows done or taken; #578 T1 waits for account A, T3 needs phones; #499 films 3-4 need a server or Google; #528, #538 4a, #488 step 2, v0.2.46 retakes wait). Told cl-3.maestro; stopping until an answer, a review or v0.2.46.
 - 07:09Z: cl-3.maestro: the /open/ point is real, sealed to cl-1.maestro as note 14, Dinis told. Checked film 6 (#789): it never presses Hide, no frame shows 'Hidden', and the opened frame has the drawing and the secret under bars.
 - 07:10Z: cl-3.maestro named three: took #173 box 2 (threat model part for pictures and letters, scratchpad tm173/) and #222 security and privacy claims (scratchpad c222/), one helper each; private rows go to cl-3.maestro only; the five sealed areas never appear. Then a #291 round on a page no round has seen. Hand in by 10:15.
+- 07:16Z: #173 box 2 handed in as PR #791 (helper 139,531 tokens); two rows passed privately to cl-3.maestro. Running: #222 claims. In review: #785, #786, #788, #789, #791.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
