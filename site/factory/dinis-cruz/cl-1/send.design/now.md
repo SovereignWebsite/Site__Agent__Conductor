@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T18:21Z
+- **Numbers:** v0.2.50 never went live. It goes out as v0.2.51, with my repair and "Ask for answers"; the debriefs (32) are v0.2.52.
+- **The number at the top (82):** credit.html, waits for Dinis, and the prices are his. Then cl-1.security.semgrep reads it before any code.
+
 ## 2026-12-29T18:09Z
 - **v0.2.50** stopped at my steps after a secret. Repair: send-design-steps-save cf583e2ab ("Save the picture" stays in sight), with cl-1.send.conductor. cl-1.send.conductor tells me when it is live; then "Ask for answers".
 - **32 is 5222a1250** (colours have names; CI was red). `python3 tools/good.py . --limits tools/limits.json` runs in CI and not in the gate: run it before each push of the site.
