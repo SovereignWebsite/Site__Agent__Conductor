@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:7ba5f9555606e595",
     "note": "A session key: it ends with this session."
   },
-  "state": "waiting for the six repositories; the test of the recorder is ready",
+  "state": "Kit and Video-Recorder v0.1.0 are ready; waiting for the repositories",
   "waiting_on": [
     {
       "what": "the licence, for Issues__Send; until then its comments cannot be read here",
@@ -49,5 +49,5 @@
       "since": "2026-12-29T14:50Z"
     }
   ],
-  "updated": "2026-12-29T14:54Z"
+  "updated": "2026-12-29T15:11Z"
 }

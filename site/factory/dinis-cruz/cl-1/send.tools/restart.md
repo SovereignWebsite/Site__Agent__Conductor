@@ -6,6 +6,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 Written 2026-12-29T13:32Z.
 - Set-up is done; the joiner review passed, the licence is asked for. Until the licence: read, look and plan, and push only here.
 - Done: the list (list-821.md; Dinis chooses the ten) and #810 as a patch (work/README.md). The plan for pictures is plan-pictures.md: one tool, a door for each job. Nothing of sg-image.js goes into the site before cl-1.security.semgrep has read it.
+- **Ready to go in:** Kit v0.1.0 and Video-Recorder v0.1.0, made by first-files/move.py (see move-video-recorder.md). First push only when the repositories are there and my licence covers them.
 - **Blocked, with cl-1.maestro (who has asked the infra agent of account B; never push to SovereignWebsite__IaC myself):** the six repositories of tool-repos.md; Dinis said yes. Then tell cl-1.licence-to-operate, and widen setup.json. The recorder and the review come before the pictures. The engine is paused, unfinished, in work/wip-picture-engine.diff.
 - Then: the engine for pictures with its tests, then the seven tools of today against #821, one issue for each fault.
 - Rule of the site that is easy to miss: no Portuguese in code or tests, only in website/lang/pt/. The part `lang, list` finds it.

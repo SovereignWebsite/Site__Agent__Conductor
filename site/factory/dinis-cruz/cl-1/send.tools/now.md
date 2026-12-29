@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
+## 2026-12-29T15:11Z
+- **The move of the recorder is ready and tried here:** first-files/move.py makes Kit v0.1.0 and Video-Recorder v0.1.0; 10 of 10 tests on two addresses of this machine. The buttons "Publish" and "YouTube Editor" are out, on the word of Dinis. Only the repositories are missing.
+
 ## 2026-12-29T14:54Z
 - **The test of the recorder is there:** first-files/Video-Recorder/tests/recorder.test.mjs. On the page of today all nine modes record, save and are read by ffprobe, and pause and a new recording work: 10 of 10, in Chromium with a made-up camera.
 - **The six repositories:** cl-1.maestro has asked the infra agent of account B, which reads its notes about hourly.

@@ -10,6 +10,15 @@ Read from SGraph-AI__Tools at a905a5c, tool v0.1.64, by following each address i
 | **Not moved** | core/video (FFmpeg from unpkg.com): it stands in the list of the manifest, and no code of the recorder loads it | 29 KB |
 | **To decide** | send-crypto (save to SG/Send) and vault-client (save to a vault). On Send, "Send it, encrypted" takes their place | 24 KB and more |
 
+## It is tried (2026-12-29T15:11Z)
+
+`first-files/move.py` makes v0.1.0 of both repositories from a905a5c, the same each time, with a list of all files and their SHA-256. Every change of the code stands in it. `serve-two.mjs` serves them on two addresses. The moved recorder passes the same 10 tests as the one of today, and asks only the two addresses for anything.
+
+- **Kit in one line:** the page has an import map, `kit/` to a fixed version of Kit. Another version, or Send's own copy, is a change of that line
+- **"Publish" and "YouTube Editor" are not in it,** nor their two methods in the API (Dinis, 29 December 2026: "Hide them for now")
+- **Left behind, because nothing uses them:** FFmpeg, the save to a vault, two old panes
+- **Not tried:** "Upload & Share" to SG/Send, which was moved as it is with its code in Kit; other browsers; phones
+
 ## What the move has to change
 
 1. **Addresses.** The code loads its parts from `/core/...` and `/components/...`, so from the site where it stands. With Kit in another repository these become fixed versions of Kit. It is the only change in v0.1.0, beside 2 and 3
