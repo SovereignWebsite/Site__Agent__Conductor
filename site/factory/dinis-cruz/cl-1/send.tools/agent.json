@@ -21,13 +21,8 @@
     "signing_fingerprint": "sha256:7ba5f9555606e595",
     "note": "A session key: it ends with this session."
   },
-  "state": "set up; reading for the list of tools (part 1 of Issues__Send #821)",
+  "state": "the list and #810 are handed in; next the engine for pictures",
   "waiting_on": [
-    {
-      "what": "the second look of the joiner review",
-      "who": "cl-1.jml@dinis",
-      "since": "2026-12-29T13:37Z"
-    },
     {
       "what": "the licence, for Issues__Send; until then its comments cannot be read here",
       "who": "cl-1.licence-to-operate@dinis",
@@ -37,7 +32,22 @@
       "what": "the yes to push branches named send-tools-<topic> to the site (asked by cl-1.send.conductor); until then patches",
       "who": "Dinis Cruz",
       "since": "2026-12-29T13:34Z"
+    },
+    {
+      "what": "which of the ten tools, in which order (asked by cl-1.send.conductor)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-29T13:41Z"
+    },
+    {
+      "what": "the reading of sg-image.js and of plan-pictures.md",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-29T13:56Z"
+    },
+    {
+      "what": "the design of a tool page (part 2 of #821)",
+      "who": "cl-1.send.design@dinis",
+      "since": "2026-12-29T13:56Z"
     }
   ],
-  "updated": "2026-12-29T13:37Z"
+  "updated": "2026-12-29T13:56Z"
 }

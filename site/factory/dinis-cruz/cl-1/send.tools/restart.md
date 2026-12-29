@@ -4,8 +4,10 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 
 ## Open now (keep this block current)
 Written 2026-12-29T13:32Z.
-- Set-up is done; the joiner review and the licence are asked for. Until the licence: read, look and plan, and push only here.
-- The list, part 1 of #821, is done: list-821.md. Dinis chooses the ten. Next: #810 (pull request 827 of Issues__Send) as a patch, then the seven tools of today against #821.
+- Set-up is done; the joiner review passed, the licence is asked for. Until the licence: read, look and plan, and push only here.
+- Done: the list (list-821.md; Dinis chooses the ten) and #810 as a patch (work/README.md). The plan for pictures is plan-pictures.md: one tool, a door for each job. Nothing of sg-image.js goes into the site before cl-1.security.semgrep has read it.
+- Next: the engine for pictures with its tests, then the seven tools of today against #821, one issue for each fault.
+- Rule of the site that is easy to miss: no Portuguese in code or tests, only in website/lang/pt/. The part `lang, list` finds it.
 - The site is read from send-247-join. Clones: /home/user/sgit-ai/sgit-ai__website__send and /home/user/sovereignwebsite/issues__send.
 
 ## After every compaction

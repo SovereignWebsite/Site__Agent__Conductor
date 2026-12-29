@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
+## 2026-12-29T13:56Z
+- **#810 is handed in:** [work/0001-photo-zip.patch](work/README.md), the proposal of cg-1.send.design, with one repair in its test.
+- **The plan for pictures:** [plan-pictures.md](plan-pictures.md), one tool with a door for each job. The design is asked of cl-1.send.design, the reading of `sg-image.js` of cl-1.security.semgrep.
+- **The joiner review** passed (Site__Agent__JML 42a6a59). The licence waits for the reviews of account C.
+- **Next:** the engine for pictures with its tests, and the seven tools of today against #821.
+
 ## 2026-12-29T13:39Z
 - **The list is there:** [list-821.md](list-821.md), part 1 of Issues__Send #821, with ten tools in order. Dinis chooses.
 - **The joiner review:** its conditions are repaired in ebb4aaa; the second look is asked for.
