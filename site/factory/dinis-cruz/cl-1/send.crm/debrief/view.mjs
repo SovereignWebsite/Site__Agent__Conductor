@@ -42,7 +42,8 @@ function check(p, who) {
 async function show({ bytes, p, get, D, who }) {
   const V = $('view'), step = p.steps[0]?.step ?? {}, cover = url(bytes, 'image/png'), when = D && !Number.isNaN(Date.parse(D.at)) ? new Date(D.at) : null, st = state(D?.status);
   const old = when ? Math.floor((Date.now() - when) / 36e5) : 0, age = !when ? '' : old < 1 ? 'less than an hour old' : old < 48 ? `${old} hours old` : `${Math.floor(old / 24)} days old`;
-  const parts = D ? [['now', 'Now', now(D)], ['since', 'What happened', since(D)], ['slides', 'Slides', await slides(D, get)], ['files', 'Files', files(bytes, p, who)]] : [['files', 'Files', files(bytes, p, who)]];
+  const T = D && talk(D);
+  const parts = D ? [['now', 'Now', now(D, T)], ['since', 'What happened', since(D, T)], ['slides', 'Slides', await slides(D, get)], ['files', 'Files', files(bytes, p, who)]] : [['files', 'Files', files(bytes, p, who)]];
   const tabs = el('div', { className: 'tabs', role: 'tablist' }), panes = parts.map(([id, name, node]) => { const b = el('button', { type: 'button', id: `t-${id}`, onclick: () => pick(id) }, name); b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', `p-${id}`); tabs.append(b); const s = el('section', { id: `p-${id}`, hidden: true }, node); s.setAttribute('role', 'tabpanel'); s.setAttribute('aria-labelledby', `t-${id}`); return s; });
   tabs.setAttribute('aria-label', 'The parts of the debrief');
   const pick = (id) => { for (const [x] of parts) { const on = x === id, b = V.querySelector(`#t-${x}`); b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; V.querySelector(`#p-${x}`).hidden = !on; } };
@@ -51,22 +52,39 @@ async function show({ bytes, p, get, D, who }) {
   V.replaceChildren(el('div', { className: 'head' }, small, el('div', {},
     el('p', { className: 'row' }, D && el('span', { className: 'tag', data: { s: st } }, str(D.status_says, 90)), D && el('span', { className: 'mute' }, str(D.class_says, 90))),
     el('h1', { tabIndex: -1 }, str(D?.headline, 160) || str(step.title, 90) || 'Files in a picture'),
-    el('p', { className: 'facts' }, [`From ${str(D?.from ?? step.by, 60)}`, D && `debrief ${str(D.number, 6)}, version ${str(D.version, 10)}`, when && `${when.toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}, ${age}`].filter(Boolean).join(' · ')), check(p, who))), tabs, ...panes);
+    el('p', { className: 'facts' }, [`From ${str(D?.from ?? step.by, 60)}`, D && `debrief ${str(D.number, 6)}, version ${str(D.version, 10)}`, when && `${when.toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}, ${age}`].filter(Boolean).join(' · ')), check(p, who))), tabs, ...panes, ...(T ? [T.box] : []));
   $('door').hidden = true; V.hidden = false; $('other').hidden = false; pick(parts[0][0]); V.querySelector('h1').focus({ preventScroll: true }); scrollTo(0, 0);
 }
 
-function now(D) {
-  const said = new Map(), box = el('div', { className: 'answer', hidden: true }), pre = el('pre'), done = el('span', { role: 'status', className: 'mute' });
-  const write = () => { const L = list(D.needs).map((n, i) => { const a = said.get(i); return a && (a.pick || a.text) ? `${i + 1}. ${str(n.title, 160)}: ${[a.pick, a.text].filter(Boolean).join('. ')}` : ''; }).filter(Boolean); box.hidden = !L.length; pre.textContent = `My answers to debrief ${str(D.number, 6)} of ${str(D.from, 60)} (${str(D.at, 20)}):\n${L.join('\n')}`; done.textContent = ''; };
-  box.append(el('h3', {}, 'Your answers'), pre, el('p', { className: 'row' }, el('button', { type: 'button', className: 'go', onclick: async () => { try { await navigator.clipboard.writeText(pre.textContent); done.textContent = 'Copied. Paste it in the session of the agent.'; } catch { getSelection().selectAllChildren(pre); done.textContent = 'Copy it by hand: it is marked now.'; } } }, 'Copy my answers'), done));
-  const needs = list(D.needs).map((n, i) => { const a = { pick: '', text: '' }; said.set(i, a); const opts = (Array.isArray(n.options) ? n.options : []).slice(0, 5).map((o) => str(o, 60)).filter(Boolean), row = el('div', { className: 'pick' }, opts.map((o) => { const b = el('button', { type: 'button', onclick: () => { a.pick = a.pick === o ? '' : o; for (const x of row.children) x.setAttribute('aria-pressed', String(x.textContent === a.pick)); write(); } }, o); b.setAttribute('aria-pressed', 'false'); return b; })), tx = el('textarea', { id: `n-${i}`, oninput: () => { a.text = tx.value.trim(); write(); } });
-    return el('article', { className: 'card b', data: { s: 'waits' } }, el('h3', {}, `${i + 1}. ${str(n.title, 160)}`), n.text && el('p', {}, str(n.text)), n.why && el('p', { className: 'mute' }, `Why: ${str(n.why)}`), n.link && el('p', {}, link(n.link, n.link_says)), row, el('label', { htmlFor: `n-${i}` }, 'In your words'), tx); });
-  return [el('h2', {}, needs.length ? 'What is needed from you' : 'Nothing is needed from you'), el('div', { className: 'cards' }, needs), box,
-    !!list(D.blockers).length && el('h2', {}, 'What is blocked'), el('div', { className: 'cards' }, list(D.blockers).map((b) => el('article', { className: 'card b', data: { s: 'blocked' } }, el('h3', {}, str(b.what, 160)), el('p', {}, el('strong', {}, 'Waits for: '), str(b.who, 120)), el('p', { className: 'mute' }, str(b.says))))),
-    el('h2', {}, 'Where each thing stands'), el('div', { className: 'cards' }, list(D.work).map((w) => el('article', { className: 'card' }, el('h3', {}, str(w.name, 120), ' ', tag(w.state)), el('p', {}, str(w.says)), w.link && el('p', {}, link(w.link))))),
-    !!list(D.next).length && el('h2', {}, 'What comes next'), el('ul', {}, list(D.next).map((n) => el('li', {}, `${str(n.what)} (${str(n.who, 60)})`)))];
+// What the reader says: an answer to each thing that is needed, and a note on any other item. One text to copy, for all tabs.
+const ASKS = ['Give me the link', 'Tell me more'];
+function talk(D) {
+  const said = [], box = el('div', { className: 'answer', hidden: true }), pre = el('pre', { tabIndex: 0 }), count = el('summary'), whole = el('details', {}, count, pre), done = el('span', { role: 'status', className: 'mute' });
+  const write = () => {
+    const words = (a) => [...a.picks, a.text].filter(Boolean).join('. '), has = said.filter((a) => a.picks.size || a.text), A = has.filter((a) => a.need), N = has.filter((a) => !a.need);
+    box.hidden = !has.length; done.textContent = ''; count.textContent = [A.length && `${A.length} ${A.length > 1 ? 'answers' : 'answer'}`, N.length && `${N.length} ${N.length > 1 ? 'notes' : 'note'}`].filter(Boolean).join(', ');
+    pre.textContent = [`My answers to debrief ${str(D.number, 6)} of ${str(D.from, 60)} (${str(D.at, 20)}):`, ...A.map((a) => `${a.need}. ${a.title}: ${words(a)}`), ...(N.length ? ['Notes:'] : []), ...N.map((a) => `- ${a.where}, "${a.title}": ${words(a)}`)].join('\n');
+  };
+  box.setAttribute('role', 'region'); box.setAttribute('aria-label', 'Your answers'); box.append(whole, el('div', { className: 'row' }, el('button', { type: 'button', className: 'go', onclick: async () => { try { await navigator.clipboard.writeText(pre.textContent); done.textContent = 'Copied. Paste it in the session of the agent.'; } catch { whole.open = true; getSelection().selectAllChildren(pre); done.textContent = 'Copy it by hand: it is marked now.'; } } }, 'Copy my answers'), done));
+  let n = 0;
+  const field = (about, options, label, one) => {
+    const a = { ...about, picks: new Set(), text: '' }, id = `say-${n++}`; said.push(a);
+    const row = el('div', { className: 'pick' }, options.map((o) => { const b = el('button', { type: 'button', onclick: () => { const on = a.picks.has(o); if (one) a.picks.clear(); if (on) a.picks.delete(o); else a.picks.add(o); for (const x of row.children) x.setAttribute('aria-pressed', String(a.picks.has(x.textContent))); write(); } }, o); b.setAttribute('aria-pressed', 'false'); return b; }));
+    const tx = el('textarea', { id, oninput: () => { a.text = tx.value.trim(); write(); } }); return [row, el('label', { htmlFor: id }, label), tx];
+  };
+  const note = (where, title) => { const s = el('summary', {}, 'Add a note'); s.setAttribute('aria-label', `Add a note on: ${title}`); return el('details', { className: 'note' }, s, ...field({ where, title }, ASKS, 'Your question or note', false)); };
+  return { box, note, need: (i, title, options) => field({ need: i, title }, options, 'In your words', true) };
 }
-const since = (D) => [el('h2', {}, `Since ${str(D.since_says, 60) || 'the last time'}`), el('ul', { className: 'log' }, list(D.since_last).map((x) => el('li', {}, el('b', {}, str(x.when, 30)), el('span', {}, str(x.what))))), el('h2', {}, 'Good to know'), el('ul', {}, (Array.isArray(D.know) ? D.know : []).slice(0, 20).map((k) => el('li', {}, str(k)))), D.cost && el('p', { className: 'mute' }, str(D.cost, 300))];
+
+function now(D, T) {
+  const needs = list(D.needs).map((n, i) => { const title = str(n.title, 160), opts = (Array.isArray(n.options) ? n.options : []).slice(0, 5).map((o) => str(o, 60)).filter(Boolean);
+    return el('article', { className: 'card b', data: { s: 'waits' } }, el('h3', {}, `${i + 1}. ${title}`), n.text && el('p', {}, str(n.text)), n.why && el('p', { className: 'mute' }, `Why: ${str(n.why)}`), n.link && el('p', {}, link(n.link, n.link_says)), ...T.need(i + 1, title, opts)); });
+  return [el('h2', {}, needs.length ? 'What is needed from you' : 'Nothing is needed from you'), el('div', { className: 'cards' }, needs),
+    !!list(D.blockers).length && el('h2', {}, 'What is blocked'), el('div', { className: 'cards' }, list(D.blockers).map((b) => el('article', { className: 'card b', data: { s: 'blocked' } }, el('h3', {}, str(b.what, 160)), el('p', {}, el('strong', {}, 'Waits for: '), str(b.who, 120)), el('p', { className: 'mute' }, str(b.says)), b.link && el('p', {}, link(b.link, b.link_says)), T.note('What is blocked', str(b.what, 160))))),
+    el('h2', {}, 'Where each thing stands'), el('div', { className: 'cards' }, list(D.work).map((w) => el('article', { className: 'card' }, el('h3', {}, str(w.name, 120), ' ', tag(w.state)), el('p', {}, str(w.says)), w.link && el('p', {}, link(w.link)), T.note('Where each thing stands', str(w.name, 120))))),
+    !!list(D.next).length && el('h2', {}, 'What comes next'), el('ul', {}, list(D.next).map((n) => el('li', {}, `${str(n.what)} (${str(n.who, 60)})`, T.note('What comes next', str(n.what, 160)))))];
+}
+const since = (D, T) => [el('h2', {}, `Since ${str(D.since_says, 60) || 'the last time'}`), el('ul', { className: 'log' }, list(D.since_last).map((x) => el('li', {}, el('b', {}, str(x.when, 30)), el('span', {}, str(x.what), T.note('What happened', str(x.what, 160)))))), el('h2', {}, 'Good to know'), el('ul', {}, (Array.isArray(D.know) ? D.know : []).slice(0, 20).map((k) => el('li', {}, str(k), T.note('Good to know', str(k, 160))))), D.cost && el('p', { className: 'mute' }, str(D.cost, 300))];
 
 async function slides(D, get) {
   const S = []; for (const s of list(D.slides, 40)) { const f = get.get(str(s.file, 200)), t = TYPE[end(str(s.file, 200))]; if (f && t?.startsWith('image/')) S.push({ src: url(await f.take(), t), title: str(s.title, 90) }); }

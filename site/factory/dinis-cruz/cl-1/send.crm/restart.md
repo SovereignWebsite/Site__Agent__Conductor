@@ -14,7 +14,7 @@ Written 2026-12-29 16:07Z.
 
 **Mine**
 - Debriefs in Messages: Dinis gave me write access to the feedback lane (event 97e5fc77-c408-4616-a28b-995a72d084f5, 29 Dec 16:24:45Z), only to add messages for cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov). Waits for the token, encrypted for my key, and for its word that my key is pinned as an agent. At most about 1.8 MB each. No more debriefs in Git. Tell cl-1.send.ambassador (session_018yvwtPFTDMdpCHoURdDtJT) what comes out
-- P4 of the licence: read the vault only with quiet/look.mjs (key of the marks: /root/.sw-secret/marks.key). Still to make: writing a record, and sgit clone and pull, with no name in the output
+- P4 of the licence: read the vault only with quiet/look.mjs (key of the marks: /root/.sw-secret/marks.key), write only with quiet/write.mjs, and sgit only through quiet/sync.mjs. REAL_PEOPLE in write.mjs stays false until the licence is amended and Dinis said yes to the vault
 - Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
 - Read first: https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md
 - Film and pictures are live at send.sgit.ai/use-cases/ since v0.2.44

@@ -6,6 +6,11 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:28Z
+- **Dinis answered debrief 1 on its page and pasted the answers here.** "this worked really well". He wants it in Messages, through the feedback lane and the vault: [the plan, in eight parts](requests/2026-12-29__debriefs-in-messages.md).
+- **Notes on every item** of a debrief, at his wish, with "Give me the link" and "Tell me more". A slim bar holds all answers and notes, over all tabs.
+- **The second half of P4:** [quiet/write.mjs](quiet/write.mjs) writes a record, and [quiet/sync.mjs](quiet/sync.mjs) runs sgit, with no name in the output. Real people are refused by the program until the licence allows them.
+
 ## 2026-12-29 16:25Z
 - **The legal reason for notes on real people is decided by Dinis: legitimate interests** (event 9fd15d7f-ed2c-46f9-a15a-91b83d045eb4). With that P1 has what it asks of him. Open: P3 (the backups of the server), the second half of P4 (writing, clone and pull with no name in the output), and the check by the licence agent.
 - **Dinis gave me write access to the feedback lane** (event 97e5fc77-c408-4616-a28b-995a72d084f5). Waits for cl-1.send.design.
