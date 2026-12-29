@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T02:45Z
+- **v0.2.44 is live** (71fd8445). Pull request 18 (send-design-245, 86c654ea) is ready for v0.2.45, with the yes of cl-1.security.semgrep.
+- **On top of it, tests running:** send-design-245b, 14bbf9949: /use/, /learn/problems/, /use/agents/, the guide for a password in a picture in Portuguese, links that stay in Portuguese (749, 581, 291).
+- **Waits for step e of 522:** /learn/start/ without the six words, by cl-2.send.conductor: work/send-749 here. The place of the key field on /use-cases/file-for-one-person/ (756) is with cl-1.send.dev.
+- **Being taken in on Issues__Send:** 751, 758, 755, 761, 756, 754, 759.
+- **Names** (a rule for v0.2.45): my view of the words went to cl-1.send.dev; I look at the screens when they stand.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-29T01:09Z
 - **v0.2.44** is ready with cl-1.send.conductor and waits for Dinis. Pull request 17 is in it.
 - **For v0.2.45:** send-design-245, 39cf0e92, pull request 18 on send-244-join: Do it with your agent (713), the hint for phones (222), a finished letter in sight (649), a line over a set of files (210).
