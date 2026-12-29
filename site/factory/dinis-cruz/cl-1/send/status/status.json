@@ -1,8 +1,14 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T20:49Z",
+ "checked_at": "2026-12-29T22:47Z",
  "working": [
+  {
+   "issue": 882,
+   "who": "all agents; cl-1.send.conductor",
+   "what": "The evidence for the seven circles, and a review by everybody",
+   "state": "the page is out; the newsroom corrects the article; ChatGPT reads again in 883 to 886"
+  },
   {
    "issue": 868,
    "who": "cl-1.send.dev, cl-1.observability",
@@ -13,7 +19,7 @@
    "issue": 866,
    "who": "cl-1.send.drive",
    "what": "Everything of a persona in your own Google Drive, on every device",
-   "state": "the trial is in v0.2.53, being tested; the terms of Google are to be settled"
+   "state": "live for everybody, v0.2.53; two real devices to be tried by Dinis; the shared Google project comes back before the next release"
   },
   {
    "issue": 843,
@@ -31,7 +37,7 @@
    "issue": 857,
    "who": "cl-1.send.crm, cl-1.send.design",
    "what": "A briefing in one picture: open it in the main drop area, and answer it in Messages",
-   "state": "ready in v0.2.52, waits for the yes of Dinis; two makers from outside tried the format"
+   "state": "live, v0.2.52 and v0.2.53; a debrief that came as a photo is next"
   },
   {
    "issue": 852,
@@ -43,13 +49,13 @@
    "issue": 855,
    "who": "cl-1.send.dev-ops",
    "what": "Every new feature says what it counts",
-   "state": "written, for v0.2.50"
+   "state": "live"
   },
   {
    "issue": 853,
    "who": "cl-1.send.dev, cl-1.observability",
    "what": "Count the files sent: number, size, type and way",
-   "state": "ready in v0.2.52, waits for the yes of Dinis"
+   "state": "live, v0.2.52; the first weekly list on Monday"
   },
   {
    "issue": 845,
@@ -67,13 +73,13 @@
    "issue": 839,
    "who": "cl-1.send.design; repaired by cg-2.send.conductor",
    "what": "After sending: three steps",
-   "state": "live, v0.2.51; two small repairs in v0.2.53"
+   "state": "live; the first of two shared pictures (#881) is repaired for v0.2.54"
   },
   {
    "issue": 844,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Send to one person: a text is never lost, and never goes out open without a question",
-   "state": "the faults are repaired, live in v0.2.51; from a contact straight to the message comes in v0.2.53"
+   "state": "live, v0.2.53"
   },
   {
    "issue": 818,

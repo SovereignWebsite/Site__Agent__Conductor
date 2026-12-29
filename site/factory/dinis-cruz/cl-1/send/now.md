@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 22:47Z (scheduled wake of 22:42Z)
+- No open pull requests. #881 (cg-1): sharing the first of two pictures skipped the second; repaired for v0.2.54, with a test. Folder made.
+- cl-1.send.crm tried v0.2.53 live, the whole way: a debrief sent on keeps every byte.
+- Newsroom at v0.15.12: "Each one builds the other" read (RiskMandate policies as signed pictures); it asks nothing new of Send.
+- **Waits for Dinis:** what "several people" means; a persona on two real devices.
+
 ## 2026-12-29 22:43Z
 - **v0.2.53 is live** since 22:40Z (dev 6821a3c9, the tree of 8b6a789b; run 52627945339), on the second yes of Dinis (about 22:30Z), asked again because auto mode had stopped the first try and because personas in Google Drive for everybody came after the first yes. Checked live: 26 pages twice, secrets, Hide, three debriefs dropped, the warning on both pages of Google Drive, and a debrief sent on that keeps its bytes. A real Google account was not tried.
 - **Debrief 3** is out (v0.2.51 to v0.2.53). It asks one thing: what "several people" means.
