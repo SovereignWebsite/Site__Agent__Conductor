@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-29T08:45Z",
+ "checked_at": "2026-12-29T13:28Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The top menu: which six, and Skills among them?",
+   "context": [
+    "Today the menu has eleven entries, and on many laptops the number of the version has no room.",
+    "Proposed: Send, Open, Ideas, Skills, How it works, Prices. Code, the API and your own site go inside Skills and in the foot. What is yours is behind your name."
+   ],
+   "why": "A visitor finds what they came for, and skills are how many will use Send.",
+   "unlocks": "The real menu, for v0.2.47 or the next.",
+   "say": "The six are right. Or: the one that you would change.",
+   "issues": [
+    676,
+    824
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

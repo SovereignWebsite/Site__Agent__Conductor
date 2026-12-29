@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 13:28Z
+- **v0.2.45 is live** since about 13:19Z, dev 0a96c9aa, deploy 52527597346, on the yes of Dinis ("Yes, release those, that version 2.45", 13:01:10Z, bcec38b3). It has the two repairs of Hide and of the set-up of feedback. Looked at as a visitor: 24 pages twice, Hide, and a picture with the network cut.
+- **Dinis, 13:10:51Z (23029213): "you can release 2.47 when ready".** v0.2.46 and v0.2.47 go out as one. It waits for: the full run, the names, the letters repair, security on the exact head.
+- send-247-join 0e62e6cfc is the branch to start from. Its full run is going.
+- **Dinis on the menu:** too many entries, and the number of the version is lost. cl-1.send.design builds the six entries on a branch.
+- **Dinis on keys:** the two articles; #818, two people start with a message.
+- **Dinis on skills:** #824 (a page, five proposals), #825 (Use Send), #826 (the kit; its first push waits for Dinis).
+
 ## 2026-12-29 12:50Z (scheduled wake of 12:42Z)
 - **v0.2.45 waits for the yes of Dinis,** since 03:52Z.
 - **v0.2.46:** send-246-join 4598f19e is green on every job (run 52517953680).

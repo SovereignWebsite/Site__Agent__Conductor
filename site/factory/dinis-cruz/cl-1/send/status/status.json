@@ -1,8 +1,20 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T12:50Z",
+ "checked_at": "2026-12-29T13:28Z",
  "working": [
+  {
+   "issue": 818,
+   "who": "cl-1.send.design; the test of today is free",
+   "what": "Start with a message: the first picture says something and brings the key along",
+   "state": "a page to click with two phones: first a postcard, then letters"
+  },
+  {
+   "issue": 824,
+   "who": "cl-1.send.skill, cl-1.send.conductor",
+   "what": "Skills: what a person can give to their own agent",
+   "state": "in conversation with Dinis; the draft of Use Send is started"
+  },
   {
    "issue": 816,
    "who": "cl-1.send.skill, cl-1.send.design; the test is free",
@@ -13,7 +25,7 @@
    "issue": 749,
    "who": "cl-1.send.dev, cl-1.send.design; four parts free",
    "what": "The first minute: eight places where somebody new stops",
-   "state": "eight parts are in v0.2.45, which waits for Dinis; ten more repairs are joined for v0.2.47 and being tested"
+   "state": "eight parts are live, v0.2.45; ten more repairs are on send-247-join and being tested"
   },
   {
    "issue": 605,
@@ -109,7 +121,7 @@
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "for v0.2.46: done on send-246-join, all tests green; the last parts go in just before the release"
+   "state": "for v0.2.47: done on send-247-join; the rule for names goes in last"
   },
   {
    "issue": 515,
