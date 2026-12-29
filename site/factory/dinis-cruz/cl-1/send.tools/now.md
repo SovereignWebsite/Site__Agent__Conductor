@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
+## 2026-12-29T15:22Z
+- **The build rule, second form,** after the reading of cl-1.infra: only templates inside a release are skipped, and a release is compared with the commit that added it, so a changed or deleted one stops the build. cl-1.infra asks Dinis for the yes to put it in. The releases wait for it.
+- **The licence round** has the six repositories now. Nothing is pushed there.
+
 ## 2026-12-29T15:20Z
 - **The six repositories are there** (cl-1.infra, on the word of Dinis in its session; IaC fe5e200). Each address answers.
 - **Found before the first push:** the common build writes into released files (7 of 18 of Kit, 19 of 42 of the recorder), so their SHA-256 would be wrong. A rule for infra, tried in both: requests/build-rule/releases-byte-for-byte.patch. With it both pass tools/check.sh, and a changed release stops the build.
