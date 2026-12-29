@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T17:04Z
+- **For v0.2.50, one branch:** send-250-drive 9dcdfe5c, on send-249-join 46edf8b8. The repair of the page after sending, also for Chromium 153, where a module that failed once is never asked for again (found by cl-1.send.conductor); and #840. The trial of personas on top, apart: send-250-persona 903a64a0.
+- **Not in v0.2.49:** the repair of the page after sending. The first form of it did not work in Chromium 153.
+- **Waiting:** security on the first branch; Dinis on #858.
+
 ## 2026-12-29T16:37Z
 - **Dinis said yes to showing the details on arrival:** "Show details on arrival", 16:12:35 UTC, event 2d2ed6e1-f01a-4cf3-a126-c0ee398add5e. send-249-drive 1968b8e3 may go out when security has read it.
 - **New from Dinis:** a tool on another site, first the Video Recorder, uses his persona and his Drive. The proposal is #858: the tool gives its file to a window of Send. cl-1.send.tools and security agree on the shape. It waits for his yes; no code yet.

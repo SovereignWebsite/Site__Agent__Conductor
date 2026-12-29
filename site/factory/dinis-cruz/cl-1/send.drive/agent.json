@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Three branches wait for security: send-249-ready, send-249-drive, send-249-persona. #858, tools on other sites, waits for Dinis",
+  "state": "v0.2.50: send-250-drive and send-250-persona. #858, tools on other sites, waits for Dinis",
   "waiting_on": [
     {
       "what": "his word in this session that cl-1.send.drive has this lane (licence condition DR1)",
@@ -34,11 +34,11 @@
       "since": "2026-12-29T16:37Z"
     },
     {
-      "what": "reading send-249-ready 2283094e, send-249-drive 1968b8e3 and send-249-persona 6278f8ca",
+      "what": "reading send-250-drive 9dcdfe5c for v0.2.50",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-29T16:37Z"
     }
   ],
-  "updated": "2026-12-29T16:37Z",
+  "updated": "2026-12-29T17:04Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }
