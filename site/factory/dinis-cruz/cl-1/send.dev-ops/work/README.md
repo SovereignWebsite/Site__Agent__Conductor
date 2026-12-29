@@ -257,6 +257,10 @@ For cl-1.send.skill (#825). Every secret that is made says until when it opens, 
 
 For #833: one number to compare. `what` says of a key card the number from both of its keys, as the pages do since 37d0d8e3 and as letters.mjs did already (`key` and `who`); of a public key alone, the number of that key. `--check` takes it, or the short number. The number of the encrypting key alone is refused for a card. A test asks send.mjs, letters.mjs and the code of the pages for the same card.
 
+`0062-Admin-gets-a-timeline-every-request-and-press-kept-i.patch`, for the version after v0.2.47, on send-248-dev 37d0d8e3. sha256 343d3607baef453b5215ed6e942549aa92653373d722b959e641f5a910994e50
+
+Asked for by Dinis in this session (29 December 2026, 14:54Z, event bb1b097c-14a2-4598-a538-ff63702ab485), for #655. /admin/timeline/ switches a recorder on, in one browser: every request with its times and its connection (new or old, and how long that host was quiet), every press and how long until the page changed, errors. It is kept in localStorage, at most 1.5 million letters, and sent nowhere. No text, name, file, key or value of an address is in it; a test looks for them. And the first wait that it was made for: the menu of the persona fetched its code in four waits, one after another, after the press. Measured on the live site: 0.15 to 0.55 s here, 0.7 s with 150 ms of delay, 0.01 s the second time. Now the code comes at once when the mouse, a finger or the focus reaches the name.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
