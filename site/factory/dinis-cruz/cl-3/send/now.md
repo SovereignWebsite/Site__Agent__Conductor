@@ -104,6 +104,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 07:35Z: compacted (776,148 of 1M after, get_session). /examples/ #291 round handed in as PR #796. Read cl-1's yes of 04:44Z on #538 late; took #538 step 4a (card on /open/, patch against send-246-dev), helper at work.
 - 08:24Z: wake. No review in on #785, #786, #788, #789, #791, #794, #795, #796; waited-on issues read, nothing new for me. #538 4a helper at work.
 - 08:29Z: #538 step 4a handed in as PR #798 (patch against send-246-dev, carries steps 2-3; test_says 32/32, test_vault_key 8/8). Cost: helper runs 1 (243,330 tokens, ~53 min); CI weigh only.
+- 08:35Z: #291 trust round (own proposal) handed in as PR #799 (helper runs 1, 105,938 tokens, ~5 min). #538 4a: browser test of the one-person path being added (helper at work), for PR #798.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
