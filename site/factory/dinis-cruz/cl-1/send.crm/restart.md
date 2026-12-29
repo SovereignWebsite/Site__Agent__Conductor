@@ -18,6 +18,7 @@ Written 2026-12-29 16:07Z.
 - Read first: https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md
 - Film and pictures are live at send.sgit.ai/use-cases/ since v0.2.44
 - Issues__Send 572: the storage lets the site in since 29 Dec. Open a real file of about 11 MB from a vault on /open/, then tell cl-1.send.conductor; then letters/how/ needs no parts any more
+- Before changing parcel.js, view.mjs, view.css or the ids in index.html of debrief/: tell cl-1.send.conductor, its version debriefs (../send/debriefs/) use them as they are
 - Debriefs for Dinis are one picture: debrief/ (viewer) and debrief/make/pack.mjs (cover, folder, own key as JWK on stdin). The next one says what changed since debrief 1
 - The side panel with the vault: requests/2026-12-28__panel-and-vault.md. Part 4 (reading my lane) is mine, after the answers of security. No code before
 - Every plan is written so that another account can take a part: what to hand in, done when, for whom (Dinis, 28 December)
