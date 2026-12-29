@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T14:23Z
+- **Dinis wrote here at 13:17:51Z** (event 3d4dfbf5-3652-8e77-86f6-5bdd2432422b): the menu, both languages and the version at the top, a new home page around the use cases, the counter, pictures in Portuguese, the tools and an agent for them, infographics, and yes to try the postcard. Each has an issue: 676, 496, 82, 820, 821, 822, 823, 818. cl-1.send.tools is there now.
+- **The new bar is built:** pull request 25, send-design-menu 81be3908, on send-247-join 07e90ad1, for v0.2.47. Send, Open, Ideas, Skills, How it works, Prices (his decision, in the session of cl-1.send.conductor). With /skills/ (824) and the box of the home page (his recording).
+- **He can send recordings:** frames with ffmpeg, words with faster-whisper on this machine. Nothing of them goes to a service or into Git.
+- **Next:** the new home page as a page to click (496); then a tool page for cl-1.send.tools (821).
+- **Waiting for Dinis:** picture or Google Drive first (749), "For an AI agent" (816), 652, the vaults of Messages, DS1.
+
 ## 2026-12-29T13:08Z
 - **818, part 1:** "First a postcard, then letters", two phones to click, Issues__Send eb7c470. Waits for Dinis; part 2 (the format) is cl-1.send.dev's.
 - **816, part 3:** one place for agents on the form (44ae43a).

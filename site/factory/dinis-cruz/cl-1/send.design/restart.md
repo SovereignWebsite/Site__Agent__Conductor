@@ -25,6 +25,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T12:02Z:** for v0.2.47: pull request 24, send-design-247 (4140764c3). A new module on /secret/ breaks its budget of 52 requests: put the line into a module that is loaded already. part-3-b.enc has the yes of cl-1.security.semgrep; cl-1.send.conductor joins it.
 
+**2026-12-29T14:23Z:** next is 496, the new home page, as a page to click: use cases first, pictures that open, ways to send, tools, no passphrase, both languages. Pull request 25 is the new bar. A recording of Dinis: `ffmpeg` for frames, faster-whisper in a venv for the words (give it the samples as an array, its own loader fails here); it stays on this machine.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
