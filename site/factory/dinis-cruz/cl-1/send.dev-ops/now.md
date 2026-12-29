@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T05:15Z
+- **Names:** the table and the cases are made, for the plan of cl-1.send.dev. They wait for a yes to five points, and for the word if they may stand in this public home before v0.2.46.
+- **WebP:** work/0051, a true sentence, with cl-1.security.semgrep. A decoder of our own for v0.2.47 if they can read it well (plan.md).
+- **/open/ with no connection:** the list of what a card, a letter and a signed secret still ask for is with cl-1.send.dev: 51 KB for all.
+- **For v0.2.46:** 0047 with step e, 0050, 0051.
+- **Waiting:** v0.2.45 for Dinis; Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-29T04:30Z
 - **v0.2.45, head 93af234a2:** nothing against it from here. GitHub's run 52443055590 is green; the 24 cuts of the connection all end well; the parts that the difference touches, with late code, 25 of 26. The whole set with late code on 4a6d9f8a6: 139 of 142; two of the three were repaired in 1aab07095, the third is `sent` (a test of one second).
 - **For v0.2.46:** 0050 (a test that looked too early).
