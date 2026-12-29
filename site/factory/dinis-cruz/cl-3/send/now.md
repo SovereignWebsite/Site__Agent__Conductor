@@ -118,6 +118,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 12:24Z: wake. #812, #814, #815 in review (comments only my own). Row 10 words (#291) in work: test_tools 48/48, test_lang and test_problems running. #528 still waits for cl-1's word.
 - 12:28Z: #291 row 10 words handed in as PR #817 (no helper). Open in review: #812, #814, #815, #817. Holding until a review, an answer or the weekly reset (30 Dec 13:00Z).
 - 13:06Z: taken in: #812 c9badf9, #814 c3677ed, #815 f971f99, #817 b60e9cb (v0.2.47). cl-1's date words handed in as PR #819 (no helper). Next: #810 (ZIP first in the photo tool) once send-247-join is pushed.
+- 14:14Z: #810 (ZIP first in the photo tool) handed in as PR #835, from send-247-join, no helper; 24 HEIC tests not run here (no pillow_heif). Open in review: #819, #835.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
