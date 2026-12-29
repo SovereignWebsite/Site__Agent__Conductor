@@ -29,16 +29,11 @@
       "since": "2026-12-29T16:36Z"
     },
     {
-      "what": "who can say what Google's terms mean for a persona kept in Drive (#866)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T18:26Z"
-    },
-    {
       "what": "reading send-253-google e86ed704",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-29T18:26Z"
     }
   ],
-  "updated": "2026-12-29T18:26Z",
+  "updated": "2026-12-29T21:45Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }

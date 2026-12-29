@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T21:45Z
+- **Dinis on Google's terms:** "Yes Google terms allows us to use them", here, 21:44:42 UTC, event da89daf7-aee6-8ed2-b05f-4ead6a68a9de. His decision; nobody asked Google. It is on #866. The conditions on the sites that share the sign-in still stand.
+
 ## 2026-12-29T18:26Z
 - **My lane, in the words of Dinis, here, 29 December, about 18:02 UTC:** "you drive here should own both the drive and the Google OAuth code, right? And then give tasks to others when it should be used, but we should be leveraging it".
 - **He said yes to a persona for everybody from the first visit** (17:57:50 UTC, event 836dff4b-f66d-882d-be5e-85d215e1fd75). It is #843, taken by cl-1.send.dev.
