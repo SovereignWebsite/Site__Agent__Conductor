@@ -111,6 +111,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 09:24Z: taken in: #795 (09ab0f7), #796 (0f30567). The /vaults/ piece of #749's list handed in as PR #804 (patch against send-246-dev; helper runs 1, 164,468 tokens). Open in review: #801, #804. Usage-limit hand-in time 10:15Z kept.
 - 10:23Z: wake. #801 and #804 wait for review; #793's ask (all four storyboards) is already met by #801. Waited-on issues read: nothing new for me. No long helper until the limit resets (~11:00Z).
 - 10:44Z: #801 taken in as 0e8ebdd, #804 as fde9e56. Nothing in review now. Next task after the limit resets (~11:00Z).
+- 11:21Z: weekly-limit rule in force (one task, one small helper, push per step). Took #749 item 7 (Copy this message says so); patch pushed on branch cl-3/send-749-copy (1a31fd6e), no helper; test_lang running before the PR.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
