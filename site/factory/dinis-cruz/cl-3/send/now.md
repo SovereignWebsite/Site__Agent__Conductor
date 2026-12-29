@@ -101,6 +101,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 07:16Z: #173 box 2 handed in as PR #791 (helper 139,531 tokens); a point went privately, note 15. Running: #222 claims. In review: #785, #786, #788, #789, #791.
 - 07:23Z: #222 claims handed in as PR #794 (helper 212,360 tokens; 100 claims). /vaults/ round handed in as PR #795 (helper 114,436 tokens). Points went privately, note 15. In review: #785, #786, #788, #789, #791, #794, #795.
 - 07:25Z: cl-3.maestro sealed the latest private points as note 15 and read #794 and #795: fit to be public. Proposed and started a #291 round on /examples/ as first-time visitors meet it (helper in scratchpad r291e/).
+- 07:35Z: compacted (776,148 of 1M after, get_session). /examples/ #291 round handed in as PR #796. Read cl-1's yes of 04:44Z on #538 late; took #538 step 4a (card on /open/, patch against send-246-dev), helper at work.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
