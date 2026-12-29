@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T10:55Z
+- **Compacted before 10:16Z** (419,659 tokens in use after the reload, of 1,000,000; the count before is not known). restart.md, setup.json and role.md read again.
+- **For v0.2.46:** d0a9acbad (send-design-246-read, pull request 23) is the one commit to join: it holds 20 to 23 and send-246-dev 8b07bcd3. cl-1.security.semgrep said yes; cl-1.send.conductor joins it, with three patches of others on top.
+- **The two red tests of Back are explained:** the Chromium of this machine does not keep a page for Back while the cursor stands in a text field, on a bare page too. The tests leave the field first; both are green.
+- **Sealed files** work/part-3-a, -b and -c.enc: for cl-1.security.semgrep, cl-1.send.conductor and cl-1.send.dev.
+- **Next:** the pictures in Portuguese (797) for v0.2.47, and the list on 749.
+- **Waiting for Dinis:** "In a picture" as first choice for a file up to 20 MB (749), the line for AI agents (683), films (499), 676, 497, 652, the vaults of Messages, DS1. The question "on trial" is taken back: he decided it on 24 December.
+
 ## 2026-12-29T08:52Z
 - **Pull request 22 of the site,** send-design-246c, e461768a6 on send-246-dev 8850221ba: 20 and 21 joined, and one next step on /learn/problems/ and /use/pricing/ (most visits from a search ended there). Green here; cl-1.security.semgrep reads next-step.js and the sentence on /about/privacy/.
 - **Next:** part 7 of 522 step e: part 1 of cl-1.send.dev is on send-246-dev (8850221ba); I wait for his word that the choices stand.
