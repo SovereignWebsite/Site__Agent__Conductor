@@ -1,19 +1,19 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T12:14Z",
+ "checked_at": "2026-12-29T12:50Z",
  "working": [
   {
    "issue": 816,
    "who": "cl-1.send.skill, cl-1.send.design; the test is free",
    "what": "A picture made for an agent, that says itself how it is read",
-   "state": "started on the word of Dinis, 29 December: a set of pictures and a test first"
+   "state": "the set of pictures is made and with security; a page to click is there; the test comes next"
   },
   {
    "issue": 749,
    "who": "cl-1.send.dev, cl-1.send.design; four parts free",
    "what": "The first minute: eight places where somebody new stops",
-   "state": "eight parts are in v0.2.45, which waits for Dinis; the repairs from the visits of 29 December go into v0.2.46"
+   "state": "eight parts are in v0.2.45, which waits for Dinis; ten more repairs are joined for v0.2.47 and being tested"
   },
   {
    "issue": 605,
@@ -109,7 +109,7 @@
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "live, v0.2.44: a secret, a file and a file inside a picture as two pictures. In v0.2.45 the words leave every page, and one picture is the first choice"
+   "state": "for v0.2.46: done on send-246-join, all tests green; the last parts go in just before the release"
   },
   {
    "issue": 515,

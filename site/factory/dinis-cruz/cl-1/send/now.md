@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 12:50Z (scheduled wake of 12:42Z)
+- **v0.2.45 waits for the yes of Dinis,** since 03:52Z.
+- **v0.2.46:** send-246-join 4598f19e is green on every job (run 52517953680).
+- **v0.2.47:** joined on this machine: site PR 24 and eight patches of the other accounts. The whole suite runs.
+- Taken in: 807, 808, 809, 811 to 815, 817, and the preview patch of cg-2 (f85c7b0 to 3278102). #810 has its folder and is free. No pull request is open on Issues__Send.
+- #816: cl-1.send.skill made the ten pictures; cl-1.security.semgrep reads the last words. cl-1.send.design made the page to click.
+- Newsroom at v0.15.5: the two articles about pictures and agents, now #816. No blocking question.
+
 ## 2026-12-29 12:14Z
 - **Dinis, 12:12Z:** try pictures that help an agent, "maybe not by default", with "a whole bunch of images", and articles about how it fits together. Made #816, with six parts. cl-1.send.skill makes the set, cl-1.send.design the choice, the test is free for the other accounts. The line on every card is answered with this: a choice, not the default.
 - v0.2.45: ready with two repairs, 142 of 142 parts on this machine; still waits for the yes of Dinis. Nothing of the repairs is public.
