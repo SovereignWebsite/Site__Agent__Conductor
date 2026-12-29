@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T16:37Z
+- **Dinis said yes to showing the details on arrival:** "Show details on arrival", 16:12:35 UTC, event 2d2ed6e1-f01a-4cf3-a126-c0ee398add5e. send-249-drive 1968b8e3 may go out when security has read it.
+- **New from Dinis:** a tool on another site, first the Video Recorder, uses his persona and his Drive. The proposal is #858: the tool gives its file to a window of Send. cl-1.send.tools and security agree on the shape. It waits for his yes; no code yet.
+- **For v0.2.49:** send-249-ready 2283094e. A picture that is made never waits without end for the browser. The one failure on the runner could not be repeated here.
+- **The trial of personas in Drive is ready to be read:** send-249-persona 6278f8ca. Off for everybody, on at an address for Dinis.
+
 ## 2026-12-29T15:44Z
 - **Compacted** once since the last entry, between 14:37 and 14:49 UTC.
 - **Dinis tried the whole way with his own account:** a large movie into his Drive, the link, opened in another browser, played, saved. "I confirm the round trip".
