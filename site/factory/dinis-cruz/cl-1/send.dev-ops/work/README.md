@@ -271,6 +271,10 @@ For #855. tools/counted.py, asked by the gate: a row of features.json that names
 
 The first line of a run says its Chromium, and if GitHub has another one (`chromium` in parts.json; at GitHub a warning says when that number is old). `node tests/run.mjs google --in usual,/opt/pw-browsers/chromium` runs each part once in each browser. Tried on 1d03bba9: google 22 is red in 153 and green in 159, as it was found at GitHub.
 
+`0066-Another-photo-in-the-place-of-the-first-the-form-doe.patch`, on send-250-join 14207efe. sha256 076c7d4bee5455d6496cb433e4c0082bc50fac1f1c03f70f8e8490c2531f0d63
+
+For photo:pages 4, red once in run 52571398671. Since #749 what sends is hidden until the page knows that a picture is not one of ours, and the test asked for the button in the middle of that. It waits for the end of the look now, and so does home:home 11, which had the same race. A person saw something too: with another photo in the place of the first, the form fell from 731 to 190 pixels and grew again, for 0.25 to 1.4 seconds. What is hidden keeps its room now.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

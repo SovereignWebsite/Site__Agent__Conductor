@@ -1,0 +1,87 @@
+From 8ee5aae1bf5142dc055d8c1603c25ee1924b3fa6 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 17:31:11 +0000
+Subject: [PATCH] Another photo in the place of the first: the form does not
+ fall together while the page looks at it
+
+Since #749 what sends is hidden until the page knows that a picture is not one
+of ours. For the first picture it comes in after that. For another one the
+form fell from 731 to 190 pixels and grew again, for 0.25 to 1.4 seconds. Now
+what is hidden keeps its room. And photo:pages 4 waits for the end of that
+look, instead of asking for the button in the middle of it (run 52571398671)
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_home.mjs        | 2 +-
+ tests/test_photo.mjs       | 8 +++++++-
+ website/assets/app/send.js | 3 ++-
+ website/assets/site.css    | 3 ++-
+ 4 files changed, 12 insertions(+), 4 deletions(-)
+
+diff --git a/tests/test_home.mjs b/tests/test_home.mjs
+index 0b7449865..436bbf512 100644
+--- a/tests/test_home.mjs
++++ b/tests/test_home.mjs
+@@ -112,7 +112,7 @@ describe('home: what you give to the home page, and where it sends you', { concu
+         const maker = await visitor(), photo = Buffer.from(await maker.page.evaluate(() => { const c = Object.assign(document.createElement('canvas'), { width: 80, height: 60 }); c.getContext('2d').fillRect(0, 0, 40, 60); return c.toDataURL('image/jpeg').split(',')[1] }), 'base64'); await maker.context.close()
+         const rooms = {}
+         for (const [width, height] of [[320, 568], [360, 640], [375, 667], [390, 844], [1280, 800]]) for (const [name, mimeType, buffer] of [['notes.txt', 'text/plain', Buffer.from('invented file')], ['a photo.jpg', 'image/jpeg', photo], [LONG_NAME, 'application/pdf', Buffer.from('%PDF-1.4 invented')]]) {
+-            const { page, context } = await visitor({ viewport: { width, height } }), at = `${width} x ${height}, ${name}`; await page.goto(origin + '/'); await page.waitForSelector('#paste-button:not(.waits)', { timeout: WAIT }); await page.setInputFiles('#file', { name, mimeType, buffer }); await page.waitForSelector('#look', { timeout: WAIT }); await page.waitForFunction(() => document.querySelector('#go').getBoundingClientRect().bottom <= innerHeight, null, { timeout: 5000 }).catch(() => {}); await page.waitForTimeout(300)          // a busy machine draws later; what is wanted is asked below
++            const { page, context } = await visitor({ viewport: { width, height } }), at = `${width} x ${height}, ${name}`; await page.goto(origin + '/'); await page.waitForSelector('#paste-button:not(.waits)', { timeout: WAIT }); await page.setInputFiles('#file', { name, mimeType, buffer }); await page.waitForSelector('#look', { timeout: WAIT }); await page.waitForSelector('#send-form:not([data-looking]) #go', { timeout: WAIT }); await page.waitForFunction(() => document.querySelector('#go').getBoundingClientRect().bottom <= innerHeight, null, { timeout: 5000 }).catch(() => {}); await page.waitForTimeout(300)          // a busy machine draws later; what is wanted is asked below
+             const see = () => page.evaluate(() => { const r = s => document.querySelector(s).getBoundingClientRect(), top = document.querySelector('.sg-header').offsetHeight; return { go: r('#go').bottom <= innerHeight && r('#go').top >= top, ways: r('#via-box').top >= top, name: r('#picked').top >= top, wide: document.documentElement.scrollWidth <= innerWidth, y: Math.round(scrollY) } })
+             const { y, ...seen } = await see(); assert.deepEqual(seen, { go: true, ways: true, name: true, wide: true }, at)
+             const room = await page.evaluate(() => innerHeight - document.querySelector('#go').getBoundingClientRect().bottom - 12 + document.querySelector('#send-form').getBoundingClientRect().top - document.querySelector('.sg-header').offsetHeight - 12); if (name === 'notes.txt') rooms[width] = room          // how much taller it could be and still fit
+diff --git a/tests/test_photo.mjs b/tests/test_photo.mjs
+index 5e3129e40..8cc062230 100644
+--- a/tests/test_photo.mjs
++++ b/tests/test_photo.mjs
+@@ -187,9 +187,15 @@ describe('the pages: a photo goes without its hidden data, unless the person say
+         await page.click('#photo-data summary', { timeout: WAIT }); assert.equal(await page.innerText('#photo-name'), 'Its name says when it was taken. Call it photo.jpg'); await page.click('#photo-name'); assert.equal(await page.innerText('#photo-name'), 'Keep the name IMG_20261225_101112.jpg')
+         const got = await through(page, 'photo.jpg'); assert.equal(got.name, 'photo.jpg'); assert.equal(Buffer.compare(got.bytes, Buffer.from((await cleaned(original)).bytes)), 0, 'renamed, and cleaned')
+         await choose(page, { name: 'holiday.zip', mimeType: 'application/zip', buffer: Buffer.from('PK\x03\x04made-up') }); await page.waitForSelector('#photo-data', { timeout: WAIT }); assert.match(await page.innerText('#photo-data'), /^Photos inside a zip that you were given go as they were: we do not open it/)
+-        await choose(page, { name: 'odd.jpg', mimeType: 'image/jpeg', buffer: Buffer.from(await photo('second-soi.jpg')) }); await page.waitForSelector('#photo-data', { timeout: WAIT }); assert.match(await page.innerText('#photo-data'), /^We could not read this photo safely, so its hidden data was not taken off\. It goes as it is/); assert.ok(await page.isVisible('#go'), 'before the press: the person decides')
++        await choose(page, { name: 'odd.jpg', mimeType: 'image/jpeg', buffer: Buffer.from(await photo('second-soi.jpg')) }); await page.waitForSelector('#photo-data', { timeout: WAIT }); assert.match(await page.innerText('#photo-data'), /^We could not read this photo safely, so its hidden data was not taken off\. It goes as it is/); await page.waitForSelector('#send-form:not([data-looking])', { state: 'attached', timeout: WAIT }); assert.ok(await page.isVisible('#go'), 'before the press: the person decides')
+         assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('another photo in the place of the first: while the page looks at it nothing is offered, and the form does not fall together', async () => {
++        const v = await visitor(), { page } = v, one = async (name, first) => ({ name, mimeType: 'image/jpeg', buffer: Buffer.from(await photo(first)) }), still = () => page.waitForSelector('#send-form:not([data-looking]) #go', { timeout: WAIT }); await choose(page, await one('one.jpg', 'android.jpg')); await still(); await page.waitForSelector('#photo-data', { timeout: WAIT }); await page.waitForTimeout(300)
++        await page.evaluate(() => { const form = document.querySelector('#send-form'), go = document.querySelector('#go'); window.seen = []; const look = () => { seen.push({ looking: form.dataset.looking ?? '', high: form.offsetHeight, offered: go.checkVisibility({ visibilityProperty: true }) }); window.looks = requestAnimationFrame(look) }; look() })
++        await page.setInputFiles('#file', await one('two.jpg', 'android.jpg')); await page.waitForFunction(() => seen.some(x => x.looking) && !seen.at(-1).looking, null, { timeout: WAIT }); await page.waitForTimeout(200); const seen = await page.evaluate(() => { cancelAnimationFrame(window.looks); return window.seen }), looking = seen.filter(x => x.looking), before = seen[0].high
++        assert.ok(looking.length && looking.every(x => !x.offered && x.looking === 'again'), 'nothing is offered while it looks'); assert.ok(seen.at(-1).offered); assert.ok(Math.min(...seen.map(x => x.high)) > before * .8, `only the small look at the photo is drawn anew, and not the whole form: from ${before} down to ${Math.min(...seen.map(x => x.high))}`); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('no place goes out without a word (security round 73): a new kind of image, a zip inside a folder; a Word document is not called a zip', async () => {
+         const v = await visitor(), { page } = v; await choose(page, { name: 'new.jxl', mimeType: 'image/jxl', buffer: Buffer.from(await photo('new-kind.jxl')) }); await page.waitForSelector('#photo-data', { timeout: WAIT }); assert.match(await page.innerText('#photo-data'), /^A photo of this kind can hold the place where it was taken/)
+         assert.deepEqual(await page.evaluate(async () => { const zip = new Uint8Array([80, 75, 3, 4, 0, 0]), items = ['trip/photos.zip', 'trip/plan.docx', 'trip/x.jxl', 'trip/notes.txt'].map((path, i) => ({ path, file: new File([i < 2 ? zip : 'made up'], path.split('/')[1], { type: i === 2 ? 'image/jxl' : '' }) })); await (await import('/assets/app/several.js')).cleanPhotos(items); return items.map(i => i.uncleaned !== undefined) }), [true, false, true, false])
+diff --git a/website/assets/app/send.js b/website/assets/app/send.js
+index d55b58cd8..ed4777a60 100644
+--- a/website/assets/app/send.js
++++ b/website/assets/app/send.js
+@@ -149,7 +149,8 @@ function take(picked) {
+     const mine = latest, mineSays = h('p', { class: 'muted' }, 'Did somebody send you this picture? ', h('a', { href: '/open/' }, 'Open it'))
+     // Nothing is offered to send before the page knows that it is not a picture that somebody sent to this person. On a slow line that took 12 seconds, and the form stood there as if nothing went on (#749)
+     const plain = () => { if (el.picture.contains(wait)) el.picture.replaceChildren(mineSays); lookOver(); inView() }, wait = h('div', { id: 'looking-at' }, h('p', {}, 'Looking at the picture first: is it one that somebody sent you?'), h('progress', { 'aria-label': 'Looking at the picture' }))
+-    el.form.dataset.looking = 'yes'; el.picture.replaceChildren(wait); lookTimer = setTimeout(() => wait.append(button('It is mine, I want to send it', () => { plain(); el.go.focus() }, 'secondary', { id: 'it-is-mine' })), 2500)
++    // another picture in the place of a file: what is not offered keeps its room, or the form falls together and grows again under the hand
++    el.form.dataset.looking = before.length ? 'again' : 'yes'; el.picture.replaceChildren(wait); lookTimer = setTimeout(() => wait.append(button('It is mine, I want to send it', () => { plain(); el.go.focus() }, 'secondary', { id: 'it-is-mine' })), 2500)
+     looking = lookAt(picked[0], latest, before); looking.then(() => { if (mine === latest) plain() }, () => { if (mine === latest) plain() })
+ }
+ let lookTimer = 0
+diff --git a/website/assets/site.css b/website/assets/site.css
+index 68fca3c39..7d69b9b7e 100644
+--- a/website/assets/site.css
++++ b/website/assets/site.css
+@@ -628,7 +628,8 @@ html[data-stage]:not([data-stage="start"]) .h-got { display: none; }
+ #send-form .several li { overflow-wrap: anywhere; }
+ 
+ /* a file, before, while it goes and after (418); more of it is in send-file.css */
+-#send-form[data-looking]:not([data-sending]) :is(#via-box, #key-here, #google-options, #token-notice, #many-note, #more, #go-row, #google-what) { display: none; }          /* while the page looks at a picture, nothing is offered to send (Issues__Send #749) */
++#send-form[data-looking]:not([data-sending]) :is(#via-box, #key-here, #google-options, #token-notice, #many-note, #more, #go-row, #google-what) { visibility: hidden; }
++#send-form[data-looking=yes]:not([data-sending]) :is(#via-box, #key-here, #google-options, #token-notice, #many-note, #more, #go-row, #google-what) { display: none; }          /* while the page looks at a picture, nothing is offered to send (Issues__Send #749) */
+ #looking-at progress { accent-color: var(--sg-accent); display: block; margin: 0 0 var(--sg-sp-3); width: 100%; }
+ #send-form:not([data-stage="file"]) .file-look, .file-look:empty, #send-form:not([data-sending]) :is(#sending, #cancel-row, .look figcaption), #send-form[data-sending] > :not(.stage-bar, #file-look, #sending, #progress, #cancel-row), #send-form[data-sending] .stage-bar > :not(.stage-title) { display: none !important; }
+ #send-form { scroll-margin-top: 90px; }
+-- 
+2.43.0
+
