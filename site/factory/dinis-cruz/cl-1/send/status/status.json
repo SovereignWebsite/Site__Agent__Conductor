@@ -1,8 +1,32 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T14:46Z",
+ "checked_at": "2026-12-29T15:28Z",
  "working": [
+  {
+   "issue": 845,
+   "who": "cl-1.send.dev-ops",
+   "what": "Why a page takes 12 seconds for Dinis",
+   "state": "a page that records it is built, for v0.2.49"
+  },
+  {
+   "issue": 840,
+   "who": "cl-1.send.drive",
+   "what": "Before a file is opened: what it is, a preview, a progress bar",
+   "state": "being built"
+  },
+  {
+   "issue": 839,
+   "who": "cl-1.send.design",
+   "what": "After sending: three steps",
+   "state": "chosen by Dinis; being built"
+  },
+  {
+   "issue": 844,
+   "who": "cl-1.send.dev, cl-1.send.design",
+   "what": "Send to one person: a text is never lost, and never goes out open without a question",
+   "state": "the first thing for v0.2.49"
+  },
   {
    "issue": 818,
    "who": "cl-1.send.design; the test of today is free",
@@ -13,19 +37,19 @@
    "issue": 824,
    "who": "cl-1.send.skill, cl-1.send.conductor",
    "what": "Skills: what a person can give to their own agent",
-   "state": "the page /skills/ is in v0.2.48; the draft of Use Send waits for its five testers"
+   "state": "/skills/ is live, v0.2.48; the draft of Use Send waits for its five testers"
   },
   {
    "issue": 676,
    "who": "cl-1.send.design",
    "what": "The menu of six entries",
-   "state": "in v0.2.48: green and read by security"
+   "state": "live, v0.2.48"
   },
   {
    "issue": 838,
    "who": "cl-1.send.design",
    "what": "The access key on the page that sends, and clearer Settings",
-   "state": "being built, for v0.2.49"
+   "state": "joined for v0.2.49"
   },
   {
    "issue": 18,
@@ -49,7 +73,7 @@
    "issue": 749,
    "who": "cl-1.send.dev, cl-1.send.design; four parts free",
    "what": "The first minute: eight places where somebody new stops",
-   "state": "eight parts are live, v0.2.45; the other repairs are in v0.2.47, which waits for Dinis"
+   "state": "live, v0.2.48: all repairs of 29 December"
   },
   {
    "issue": 605,
@@ -145,7 +169,7 @@
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "done, in v0.2.47: green, read by security, and waiting for the word of Dinis"
+   "state": "live, v0.2.48: nothing asks for a passphrase to send; the access cards are left"
   },
   {
    "issue": 515,

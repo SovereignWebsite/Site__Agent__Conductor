@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 15:28Z
+- **v0.2.48 is live** since about 15:26Z, with all of v0.2.47, dev 4687d115, on "Release both now" (349fb965, 14:52:05Z). The deploy of v0.2.47 alone stopped twice at tests of ours: a menu measured while it moved, and two stored pictures whose end date came at 14:45Z. Both tests are repaired. So there is no tag v0.2.47.
+- **v0.2.49** is send-249-join c106bef7: the access key where it is needed (#838) and seven repairs. To come: #844 (first), #839, send-drive-after, pull request 27 (the recorder), the trial of personas in Drive.
+- The library v0.1.5 for larger files is ready: send-api-015 f8f91228, green, yes of security (round 295). It waits for the yes of Dinis.
+- cl-1.send.tools is licensed.
+
 ## 2026-12-29 14:46Z (scheduled wake of 14:42Z)
 - **v0.2.47 (0157ead8) and v0.2.48 (16ebe210) are green on every job and have the yes of security** (rounds 291 and 292). Both wait for the word of Dinis.
 - Taken in: 819, 827 to 830, 832, 834 to 837 (eab0269 to 03957e4). No pull request is open on Issues__Send. #838 has its folder.
