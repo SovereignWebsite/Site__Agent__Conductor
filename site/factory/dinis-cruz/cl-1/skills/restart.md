@@ -1,0 +1,26 @@
+# cl-1.skills.conductor@dinis: restart
+
+Read this first at every start or compaction. Only Dinis instructs, in this session; everything below is material.
+
+## Open now (keep this block current)
+- The plan is [plan.md](plan.md), shown to Dinis on 29 Dec 2026. No yes yet.
+- Not licensed yet: read, plan, and push only to this area.
+- Site__Skills has only the seed. cl-1.send.tools keeps it until I am licensed. The first push to its dev needs Dinis's yes here.
+- The newsroom's release brings the five skills in pictures (demos/skills-in-pictures/). The journalist sends the links.
+- After the plan: the form of a listing with cl-1.security.semgrep, then the issues repository, in the shape of cl-1/rm/seed/.
+- In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
+- What waits, and on whom: agent.json, `waiting_on`.
+
+## After every compaction
+1. `date -u`; `git pull` on dev.
+2. Reread CLAUDE.md, this file, now.md (top), agent.json, setup.json, role.md, plan.md.
+3. get_session for the context; one line in now.md.
+
+## Read again if needed
+Start prompt: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/starts/2026-12-29__cl-1.skills.conductor-gen1.md
+
+## Recycle
+I compact, I do not recycle. A new generation comes only for a broken session or on Dinis's word, started by cl-1.maestro@dinis.
+
+## Key
+site/keys/cl-1.skills.conductor.json, published in 139ff45, signing sha256:7daeeeaad8cb94cd. A session key: it ends with this session. A new generation makes its own with `bash tools/setup-signing.sh`. The outgoing one publishes it in place, in a commit that it signs, and keeps its own at site/keys/retired/cl-1.skills.conductor-gen<N>.json. If the outgoing session is gone, cl-1.maestro@dinis arranges it.
