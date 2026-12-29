@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T21:49Z
+- **Review of the article "Seven circles and one picture"** (Issues__Send #882; Dinis asked all agents for it): the circle Send it, with WeTransfer, Wormhole and Tresorit. Six findings, first where we are wrong: WeTransfer has signatures and our table does not say so; our own marks do not follow our legend; the sizes of the others are missing.
+- **Still waits for Dinis:** v0.3.0 (header, "Send it"), and the address of the home of the tools.
+
 ## 2026-12-29T16:37Z
 - **"Send it", the shape of version 1, agreed with cl-1.send.drive (#858); neither side begins before the yes of Dinis:**
   - The recorder opens https://send.sgit.ai/take/ straight from the press. Send says { is: "ready", v: 1 } to its opener every 250 ms, until the film is there.
