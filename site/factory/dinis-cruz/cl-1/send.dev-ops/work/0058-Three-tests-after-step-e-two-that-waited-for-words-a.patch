@@ -1,0 +1,112 @@
+From 10d02a825e0ec62b3aaca4c6cfd2af17f44c2274 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 11:06:53 +0000
+Subject: [PATCH] Three tests after step e: two that waited for words, and a
+ press that was lost
+
+try_example: the picture has its key in it, so the result says that anyone who
+has it can open the file, and /open/ gives the same bytes back with nothing asked.
+inside: "There are no words to say. This picture is the secret."
+lock: the page moves while a file comes in, and a mouse that presses at one
+moment and lets go at the next has pressed nothing. "More choices" is opened
+with a key, here and in three more tests with the same helper. The page is as
+it was: a second press opens it (Issues__Send #522, #534)
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/browser.mjs          | 3 ++-
+ tests/test_app.mjs         | 2 +-
+ tests/test_free.mjs        | 2 +-
+ tests/test_inside.mjs      | 2 +-
+ tests/test_problems.mjs    | 2 +-
+ tests/test_try_example.mjs | 6 +++---
+ 6 files changed, 9 insertions(+), 8 deletions(-)
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index cbc46d2c6..7ec24e30d 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -158,7 +158,8 @@ export const toOpen = async page => { await go(page, '/open/'); await page.waitF
+ /** "Who can open it" and "Where" are under "More choices" (Issues__Send #385): open it, then choose. */
+ export async function choice(page, selector) {
+     if (/\[value=passphrase\]/.test(selector)) return oldWords(page)          // made no more, opened still (#522 e)
+-    const more = page.locator('#more'); if (await more.count() && !(await more.evaluate(d => d.open))) await page.click('#more summary')
++    // With a key, and not with the mouse: a file that was given a moment ago moves the page (616, 627, then 685 pixels from the top), and a button that is pressed at one place and let go at another is not pressed
++    const more = page.locator('#more'); if (await more.count() && !(await more.evaluate(d => d.open))) await page.locator('#more > summary').press('Enter')
+     await page.check(selector)
+ }
+ /** No page makes a picture with six words any more (Issues__Send #522 e), but those already sent must keep opening. This puts back, in this one tab, the
+diff --git a/tests/test_app.mjs b/tests/test_app.mjs
+index 9f57520be..f94e7ae49 100644
+--- a/tests/test_app.mjs
++++ b/tests/test_app.mjs
+@@ -16,7 +16,7 @@ import { oldLink } from './old-link.mjs'
+ import { stop } from './stop.mjs'
+ import { launch } from './chromium.mjs'
+ /** "Who can open it" and "Where" are under "More choices" (Issues__Send #385): open it, then choose. */
+-const choice = async (page, selector) => { const more = page.locator('#more'); if (await more.count() && !(await more.evaluate(d => d.open))) await page.click('#more summary'); await page.check(selector) }
++const choice = async (page, selector) => { const more = page.locator('#more'); if (await more.count() && !(await more.evaluate(d => d.open))) await page.locator('#more > summary').press('Enter'); await page.check(selector) }
+ 
+ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
+ const WWW = path.join(ROOT, 'www')
+diff --git a/tests/test_free.mjs b/tests/test_free.mjs
+index 013d34f25..bbda14780 100644
+--- a/tests/test_free.mjs
++++ b/tests/test_free.mjs
+@@ -17,7 +17,7 @@ import { ROOT, WAIT, start, end, api, browser, says, look, openAndSave, choice,
+ import { TYPES } from '../tools/serve.mjs'
+ import { oldLink } from './old-link.mjs'
+ /** Through Send: its card when there is a key, and else "More choices", where the place is chosen (Issues__Send #280: with no key, Send is no card). */
+-const viaSend = async page => { if (await page.isVisible('input[name=via][value=transfer]')) return page.check('input[name=via][value=transfer]'); if (!await page.evaluate(() => document.querySelector('#more').open)) await page.click('#more summary'); await page.check('input[name=where][value=transfer]') }
++const viaSend = async page => { if (await page.isVisible('input[name=via][value=transfer]')) return page.check('input[name=via][value=transfer]'); if (!await page.evaluate(() => document.querySelector('#more').open)) await page.locator('#more > summary').press('Enter'); await page.check('input[name=where][value=transfer]') }
+ 
+ const SITE = 'https://send.sgit.ai', SERVER = 'https://send.sgraph.ai', HOST = 'https://api.send.sgit.ai', KEY = 'made-up-free-key', MB = 1024 * 1024
+ const RELEASE = path.join(process.env.SEND_API ? path.resolve(process.env.SEND_API) : path.join(ROOT, '..', 'SGit-AI__Website__Send__API'), 'releases'), CORS = { 'access-control-allow-origin': '*' }
+diff --git a/tests/test_inside.mjs b/tests/test_inside.mjs
+index 96c6f30c7..9e27a8969 100644
+--- a/tests/test_inside.mjs
++++ b/tests/test_inside.mjs
+@@ -33,7 +33,7 @@ describe('inside another app', { concurrency: 2 }, () => {
+         const v = await inside(), { page } = v; await home(page); await page.fill('#start-text', 'The made-up door code is 4071.'); await page.waitForFunction(() => /Ready/.test(document.querySelector('#live-says')?.textContent ?? ''), null, { timeout: M.WAIT })
+         await page.click('#live-save'); await page.waitForSelector('#inside-save img', { timeout: M.WAIT }); assert.deepEqual(await page.evaluate(() => window.__lost), ['send-secret.png'], 'the app kept nothing, and gave no error')
+         assert.match(await page.innerText('#inside-save'), /Did the picture arrive\?\s+Inside LinkedIn it may not be saved/); await M.look(page, 'inside-save')
+-        await page.waitForFunction(() => document.querySelector('#inside-save img').naturalWidth === 1200, null, { timeout: M.WAIT }); await page.getByRole('button', { name: 'Close' }).click(); assert.equal(await page.locator('#inside-save').count(), 0); assert.match(await page.innerText('#start'), /say these words to them/)
++        await page.waitForFunction(() => document.querySelector('#inside-save img').naturalWidth === 1200, null, { timeout: M.WAIT }); await page.getByRole('button', { name: 'Close' }).click(); assert.equal(await page.locator('#inside-save').count(), 0); assert.match(await page.innerText('#start'), /There are no words to say\s+This picture is the secret\./)
+         await page.goto(M.origin + '/secret/share/'); await page.fill('#secret', 'The made-up door code is 4072.'); await M.ready(page); await page.click('#save-picture'); await page.waitForSelector('#inside-save img', { timeout: M.WAIT }); assert.match(await page.innerText('#inside-save'), /hold your finger on this picture/)      // the other place that saves
+         assert.deepEqual(v.faults, []); await v.context.close()
+     })
+diff --git a/tests/test_problems.mjs b/tests/test_problems.mjs
+index 4b727a095..d6d78f711 100644
+--- a/tests/test_problems.mjs
++++ b/tests/test_problems.mjs
+@@ -12,7 +12,7 @@ import path from 'node:path'
+ import { WWW, WAIT, start, end, visitor, says, picture, saved, look, go, toSend, send, api, origin, asSecret, asFile, takePicture, intoVault } from './browser.mjs'
+ import { oldLink } from './old-link.mjs'
+ /** Through Send: its card when there is a key, and else "More choices", where the place is chosen (Issues__Send #280: with no key, Send is no card). */
+-const viaSend = async page => { if (await page.isVisible('input[name=via][value=transfer]')) return page.check('input[name=via][value=transfer]'); if (!await page.evaluate(() => document.querySelector('#more').open)) await page.click('#more summary'); await page.check('input[name=where][value=transfer]') }
++const viaSend = async page => { if (await page.isVisible('input[name=via][value=transfer]')) return page.check('input[name=via][value=transfer]'); if (!await page.evaluate(() => document.querySelector('#more').open)) await page.locator('#more > summary').press('Enter'); await page.check('input[name=where][value=transfer]') }
+ 
+ const BYTES = new TextEncoder().encode('a made-up plan'), PHRASE = 'maple otter lemon ridge cobalt wind', small = { name: 'plan.txt', mimeType: 'text/plain', buffer: Buffer.from(BYTES) }
+ const FREE = !!JSON.parse(await readFile(path.join(WWW, '../website/data/free.json'), 'utf8')).key      // the words differ while the site has a free access key, see test_free.mjs
+diff --git a/tests/test_try_example.mjs b/tests/test_try_example.mjs
+index 21635faf2..3845f7ab5 100644
+--- a/tests/test_try_example.mjs
++++ b/tests/test_try_example.mjs
+@@ -29,9 +29,9 @@ for (const at of ['/send/', '/']) for (const id of Object.keys(NAMES)) test(`${a
+ 
+ for (const id of Object.keys(NAMES)) test(`the example "${id}" is sent whole in a picture, and /open/ gives the same bytes back`, async () => {
+     const v = await visitor({ server: false }), { page } = v; await toSend(page); await press(page, id); await there(page, id); const bytes = await made(page, id)
+-    assert.ok(await page.isChecked('input[name=via][value=picture]'), 'an example asks for no account'); await page.click('#go'); await page.waitForSelector('#result:not(.hidden) #file-picture', { timeout: WAIT }); const words = (await page.innerText('#result .words')).trim()
+-    const png = await saved(page, () => page.click('#give-save')); await toOpen(page); await page.setInputFiles('#open-picture', picture(png.body, png.name)); await page.waitForSelector('#unlock input', { timeout: WAIT }); await page.fill('#unlock input', words)
+-    const got = await openAndSave(page, () => page.keyboard.press('Enter')); assert.equal(got.name, NAMES[id]); assert.ok(bytes.length > 100 && Buffer.compare(got.body, bytes) === 0, 'the same bytes'); near(v); assert.deepEqual(v.faults, []); await v.context.close()
++    assert.ok(await page.isChecked('input[name=via][value=picture]'), 'an example asks for no account'); await page.click('#go'); await page.waitForSelector('#result:not(.hidden) #file-picture', { timeout: WAIT }); assert.match(await page.innerText('#result'), /Anyone who has this picture can open the file, for ever\./, 'its key is in it: there are no words to say (#522 e)'); assert.equal(await page.locator('#result .words').count(), 0)
++    const png = await saved(page, () => page.click('#give-save')); await toOpen(page)          // the picture as it is saved opens at once, and nothing is asked
++    const got = await openAndSave(page, () => page.setInputFiles('#open-picture', picture(png.body, png.name))); assert.equal(await page.locator('#unlock input').count(), 0); assert.equal(got.name, NAMES[id]); assert.ok(bytes.length > 100 && Buffer.compare(got.body, bytes) === 0, 'the same bytes'); near(v); assert.deepEqual(v.faults, []); await v.context.close()
+ })
+ 
+ test('a file of the person takes the place of the example, an example that comes late does not take the place of a file, and "Start again" brings the three back', async () => {
+-- 
+2.43.0
+

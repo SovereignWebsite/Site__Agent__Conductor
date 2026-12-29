@@ -245,6 +245,10 @@ send.mjs and letters.mjs read a WebP: one still picture of the kind with loss, w
 
 Only tests. "Signed by a persona" was red when all parts of test_send_program ran in one process: the part before it had left an ana.png in the folder that all tests shared, and send.mjs never writes over a file. Each test has a folder of its own now. That showed a second one, which needed a file of the test before it; it writes its own. The whole suite in one process: 16 of 16. On GitHub each part runs alone, so it was never red there. The program itself is right.
 
+`0058-Three-tests-after-step-e-two-that-waited-for-words-a.patch`, for v0.2.46, on send-246-e ad5ebc27. sha256 e58c95a9f340f256ebe4ab5a07941788455f3e0af8a753428579d0ea629fe226
+
+Only tests, for the three red parts of GitHub's run 52504871604. try_example and inside waited for words that the pages no longer make; they now ask for what the page says instead, and that the picture gives the same bytes back. In lock a press of the mouse was lost: "More choices" moves down by 69 pixels while a file comes in, and a mouse that presses before that and lets go after it has pressed nothing. Shown on purpose; a second press opens it, so the page is as it was. The tests open it with the keyboard.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
