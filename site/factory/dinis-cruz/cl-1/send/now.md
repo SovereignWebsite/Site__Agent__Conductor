@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 16:13Z
+- **v0.2.49** is send-249-join 1d03bba9: the full run goes, security reads. v0.2.50: #844 and pull request 29 (three steps after sending).
+- **Dinis said yes to counting** the number, size and type of files sent, and the way (#853), and wants a standing check for each new feature (#855).
+- #854: Content Credentials, for later (from the journalist).
+
 ## 2026-12-29 15:48Z
 - Context compacted about 15:44Z (779k tokens before).
 - **#852**, large uploads as a tool of its own (Dinis, 29 Dec; "5 GB is fine, since the cost is minimal"): cl-1.send.tools leads. **#853**, count how a file was sent: waits for the yes of Dinis.
