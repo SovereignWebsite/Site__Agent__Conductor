@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-29 06:30Z: wake; 771 taken in; format nearly rests
+- Wake 06:23Z. PR 771 taken in (dev 7573ff7). 1.1.3 taken in; semgrep found one more hole (a page could pair Ana's card id with Mal's signing key); cl-4's 1.1.4 (#774) fixes it, my 20 attack tests still fail. cl-1 brings the build decision to Dinis with a short page. Nothing asked of me; stopped.
+
 ## 2026-12-29 04:40Z: wake; 760 taken in; case 10 split (PR 771)
 - Wake 04:23Z. PR 760 taken in (dev 7af27a6); semgrep: all three lockouts real; cl-4's 1.1.3 (#762) closes them (all 20 of my attack tests fail). Words: case 10 split into 10a (no key of Ana's signed the change) and 10b (one did: end that key first), PR 771, as semgrep asked. No new attack round asked for 1.1.3 yet.
 
