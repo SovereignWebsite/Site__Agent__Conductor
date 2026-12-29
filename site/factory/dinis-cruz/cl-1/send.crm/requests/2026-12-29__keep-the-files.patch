@@ -1,0 +1,135 @@
+From b77b25cc107b984713dd54c47cf392dc2c170984 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 21:56:48 +0000
+Subject: [PATCH] #857: cleaning a photo never takes the signed files out of a
+ debrief
+
+Found on the live site, v0.2.52: a debrief that is sent on as a file from the home page lost everything behind its cover (2.1 MB became 452 KB), with no word but "Notes
+removed", because all that stands after the end of a PNG is taken off. photo-data.mjs strip() now leaves such a picture as it is and says so; the box that sends, several
+files at once and Messages use that. Any other picture is cleaned as before.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_briefing.mjs              | 6 ++++++
+ tests/test_briefing_page.mjs         | 3 ++-
+ website/assets/app/send-look.js      | 1 +
+ website/assets/app/several.js        | 1 +
+ website/assets/feedback/page.mjs     | 2 +-
+ website/assets/secret/photo-data.mjs | 8 ++++++++
+ website/lang/pt/send-photo.json      | 1 +
+ 7 files changed, 20 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_briefing.mjs b/tests/test_briefing.mjs
+index b3a9e665a..894d67199 100644
+--- a/tests/test_briefing.mjs
++++ b/tests/test_briefing.mjs
+@@ -4,6 +4,7 @@ import { test, describe } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { deflateRawSync } from 'node:zlib'
+ import { read, mayBe, LIMITS } from '../website/assets/briefing/read.mjs'
++import { strip } from '../website/assets/secret/photo-data.mjs'
+ import { check, idOf, MOST } from '../website/assets/briefing/reply.mjs'
+ import { signerOf, numberOf } from '../website/assets/briefing/signers.mjs'
+ import { crc32 } from '../website/assets/app/zip.js'
+@@ -67,3 +68,8 @@ test('the reply that comes out of the frame: exactly the form, and nothing besid
+         n({ on: 'a', asks: [2] }), n({ on: 'a', asks: [0, 0] }), n({ on: 'a', asks: [] }), n({ on: '<b>', asks: [0] }), n({ on: 'a', asks: 'x' }), { seen: true, picks: [{ id: 'a', pick: 0 }, { id: 'a', pick: 1 }], notes: [] }, { seen: true, picks: Array.from({ length: MOST.picks + 1 }, (_, i) => ({ id: `a${i}`, pick: 0 })), notes: [] }, { seen: true, picks: [], notes: Array.from({ length: MOST.notes + 1 }, (_, i) => ({ on: `a${i}`, asks: [0] })) }]) assert.equal(check(bad), null, JSON.stringify(bad)?.slice(0, 80))
+     assert.equal(idOf('records', 'needs/0'), 'records'); for (const x of ['a b', '', 5, null, '../<']) assert.equal(idOf(x, 'needs/0'), 'needs/0')
+ })
++
++test('cleaning a photo never takes the files out of such a picture: it goes as it is, and the reader still opens it; any other picture with something behind it is cleaned as before (#857)', async () => {
++    const b = await parcel(), r = await strip(new Blob([b], { type: 'image/png' })); assert.equal(r.carries, true); assert.match(r.say, /has signed files in it, so it goes as it is/); assert.equal((await read(new Uint8Array(await r.blob.arrayBuffer()))).files.size, 2)
++    const other = await strip(new Blob([PNG, zip([['a.txt', 'x']], PNG.length), Buffer.alloc(600)])); assert.ok(!other.carries); assert.equal(other.blob.size, PNG.length)
++})
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 3de5d61d7..c2896d930 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -61,6 +61,7 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         assert.deepEqual(await page.evaluate(() => window.got), [{ seen: true, picks: [], notes: [] }, { seen: true, picks: [{ id: 'needs/0', pick: 1 }], notes: [{ on: 'blockers/0', asks: [1], text: 'Which key?' }] }]); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('on the home page it can still be sent on as a file', async () => {
+-        const v = await visitor({ viewport: { width: 1280, height: 844 } }), { page } = v; await go(page, '/'); await page.waitForLoadState('networkidle'); await drop(page, '#drop', await made(page)); await inside(page); await page.getByRole('button', { name: 'Send it on as a file', exact: true }).click(); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); assert.equal(await page.locator('.briefing-frame').count(), 0); assert.match(await page.innerText('#picked'), /seven\.png/); await v.context.close()
++        const v = await visitor({ viewport: { width: 1280, height: 844 } }), { page } = v; await go(page, '/'); await page.waitForLoadState('networkidle'); await drop(page, '#drop', await made(page)); await inside(page); await page.getByRole('button', { name: 'Send it on as a file', exact: true }).click(); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); assert.equal(await page.locator('.briefing-frame').count(), 0); assert.match(await page.innerText('#picked'), /seven\.png/)
++        await page.waitForFunction(() => /signed files in it, so it goes as it is/.test(document.querySelector('#send-form').innerText), null, { timeout: WAIT }); assert.doesNotMatch(await page.innerText('#send-form'), /Notes removed/); await v.context.close()
+     })
+ })
+diff --git a/website/assets/app/send-look.js b/website/assets/app/send-look.js
+index 7fa889fcf..285efc961 100644
+--- a/website/assets/app/send-look.js
++++ b/website/assets/app/send-look.js
+@@ -79,6 +79,7 @@ async function photoData(file, items, use) {
+     if (!data.WHOLE.includes(kind)) return say(AS_IT_IS[kind] ?? KIND_AS_IT_IS)
+     if (kind === 'heic') { const j = await import('../secret/heic-jpeg.mjs').then(m => m.toJpeg(file)).catch(() => ({})); if (j.blob && await drawn(j.blob) === `${j.width}x${j.height}`) return asJpeg(file, j, line, row, use, gone) }          // the JPEG goes through the check that draws it, as every cleaned photo does          // where this browser can show a HEIC, it goes as a JPEG (#461); else it is cleaned in place
+     const r = await data.strip(file)          // a large photo is not read whole: only its blocks of data, and the picture 256 KB at a time
++    if (r.carries) return say(r.say)
+     if (r.unchanged) { if (kind !== 'heic') return say(ODD); line.append(h('p', {}, KIND_AS_IT_IS)); return say(r.say) }          // HEIC: the line of before, and why
+     const notes = () => { for (const t of r.notes ?? []) line.append(h('p', {}, t)); if (line.childNodes.length) row.after(line); return gone }          // the small preview of a HEIC, said also when nothing else is (round 86)
+     if (!r.removed.length) return notes()
+diff --git a/website/assets/app/several.js b/website/assets/app/several.js
+index 2c63781be..0ba9bf938 100644
+--- a/website/assets/app/several.js
++++ b/website/assets/app/several.js
+@@ -51,6 +51,7 @@ export async function cleanPhotos(items, signal) {
+         if (!data.WHOLE.includes(kind)) { item.uncleaned = kind; continue }          // TIFF, GIF, RAW and movies go as they are, and the line says so
+         if (kind === 'heic') { const j = await import('../secret/heic-jpeg.mjs').then(m => m.toJpeg(item.file)).catch(() => ({})); if (j.blob) { const base = item.file.name.replace(/\.(heic|heif|hif)$/i, '') || 'photo', dir = item.path.slice(0, item.path.length - item.file.name.length), taken = new Set(items.filter(i => i !== item).map(i => i.path.toLowerCase())); let name = `${base}.jpg`; for (let n = 2; taken.has((dir + name).toLowerCase()); n++) name = `${base} (${n}).jpg`; item.path = dir + name; item.file = new File([j.blob], name, { type: 'image/jpeg', lastModified: item.file.lastModified }); item.jpeg = true; continue } }          // drawn again as a JPEG where this browser can (#461); a.jpg beside a.heic: the new one gets a number
+         const r = await data.strip(item.file)
++        if (r.carries) continue          // signed files stand behind it (#857): it goes whole
+         if (r.unchanged) { item.uncleaned = 'odd'; continue }
+         if (r.notes?.length) item.preview = true          // a HEIC whose small preview stays: the line counts them (round 86)
+         if (r.removed?.length) { item.file = new File([r.blob], item.file.name, { type: item.file.type, lastModified: item.file.lastModified }); item.photo = r.found }
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index 145a5f729..8d1b46147 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -98,7 +98,7 @@ async function memory(account) {
+ /** A picture as the lane takes it: without what a phone writes into it, its place, its time and the phone, as on /send/; and one that is too large is made smaller. Both here in the browser. What cannot be cleaned is drawn again, which leaves only the picture. */
+ const TAKEN = ['image/png', 'image/jpeg', 'image/webp']
+ async function fit(file) {
+-    if (TAKEN.includes(file.type) && file.size <= E.LIMITS.image) { const r = await (await import('../secret/photo-data.mjs')).strip(file).catch(() => null), clean = r && !r.unchanged ? r.removed?.length ? r.blob : file : null; if (clean) return { type: file.type, bytes: new Uint8Array(await clean.arrayBuffer()) } }
++    if (TAKEN.includes(file.type) && file.size <= E.LIMITS.image) { const r = await (await import('../secret/photo-data.mjs')).strip(file).catch(() => null), clean = r?.carries ? file : r && !r.unchanged ? r.removed?.length ? r.blob : file : null; if (clean) return { type: file.type, bytes: new Uint8Array(await clean.arrayBuffer()) } }
+     const map = await createImageBitmap(file).catch(() => { throw new Error('This is not a picture that this browser can read.') }), c = document.createElement('canvas')
+     for (const longest of [4000, 2600, 1600]) {
+         const k = Math.min(1, longest / Math.max(map.width, map.height)); c.width = Math.round(map.width * k); c.height = Math.round(map.height * k); c.getContext('2d').drawImage(map, 0, 0, c.width, c.height)
+diff --git a/website/assets/secret/photo-data.mjs b/website/assets/secret/photo-data.mjs
+index 1173c8707..98ad2ddc2 100644
+--- a/website/assets/secret/photo-data.mjs
++++ b/website/assets/secret/photo-data.mjs
+@@ -64,6 +64,7 @@ export async function strip(blob) {
+     if (kind === 'heic') return (await import('./photo-heic.mjs')).heic(blob)          // loaded only for a HEIC (AVIF too, which it refuses by name): { kind, blob, found, removed, notes } or { unchanged, say }
+     if (!CLEANED.includes(kind)) return { kind, blob, unchanged: kind ? 'not this kind' : 'not a photo' }
+     if (blob.size > MOST) return { kind, blob, unchanged: 'too large' }
++    if (kind === 'png' && await carries(blob)) return { kind, blob, unchanged: 'carries files', carries: true, say: CARRIES }
+     try {
+         const r = await clean(kind, blob)
+         if (!r.removed.length) return { kind, blob, found: [], removed: [], width: r.width, height: r.height }          // nothing to take off: byte for byte
+@@ -72,6 +73,13 @@ export async function strip(blob) {
+         return { kind, blob: out, found: Object.keys(FOUND).filter(f => r.found.includes(f)), removed: r.removed, width: r.width, height: r.height }
+     } catch (e) { if (e instanceof Odd) return { kind, blob, unchanged: e.message }; throw e }
+ }
++/** Several signed files stand behind such a picture (#857, ../briefing/read.mjs): a ZIP that names parcel/1.json. Taking anything off would lose the files and break the
++ *  signature, and nobody would see it until the picture is opened. So it goes as it is, and each place that cleans says so. */
++export const CARRIES = 'This picture has signed files in it, so it goes as it is. Taking anything off it would lose them.'
++async function carries(blob) {
++    const latin = async n => new TextDecoder('latin1').decode(await blob.slice(-n).arrayBuffer())
++    return blob.size > 500 && /PK\x05\x06[^]{18}$/.test(await latin(22)) && (await latin(65536)).includes('parcel/1.json')
++}
+ export const look = async blob => (await strip(blob)).found ?? []
+ const clean = (kind, blob) => (kind === 'jpeg' ? jpeg : kind === 'png' ? png : webp)(source(blob), blob.size)
+ 
+diff --git a/website/lang/pt/send-photo.json b/website/lang/pt/send-photo.json
+index eb31ca3ba..140c60168 100644
+--- a/website/lang/pt/send-photo.json
++++ b/website/lang/pt/send-photo.json
+@@ -52,6 +52,7 @@
+  "This photo goes with its time and phone": "Esta fotografia vai com a hora e o telemóvel",
+  "This photo holds data that we cannot read, so it goes as it is.": "Esta fotografia tem dados que não conseguimos ler, por isso vai como está.",
+  "This photo says where it was taken": "Esta fotografia diz onde foi tirada",
++ "This picture has signed files in it, so it goes as it is. Taking anything off it would lose them.": "Esta imagem tem ficheiros assinados lá dentro, por isso vai tal como está. Tirar-lhe alguma coisa fazia-os desaparecer.",
+  "Time": "hora",
+  "Time and phone": "hora e telemóvel",
+  "Time and phone removed": "Hora e telemóvel tirados",
+-- 
+2.43.0
+

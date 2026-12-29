@@ -12,6 +12,7 @@ Written 2026-12-29 16:07Z.
 - Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
 
 **Mine**
+- A debrief sent on through Send loses its files (v0.2.52): requests/2026-12-29__keep-the-files.patch, on send-253-join b277f702. When it is live: send one on from the home page, open it, and tell Dinis
 - **Debriefs are live on send.sgit.ai since v0.2.52** (29 Dec, 21:48Z). cl-1.send.design keeps the viewer. A change of an id or an order in view.mjs: also inside() in tools/answers.mjs. Still to try: one in Messages, when the token of the lane is here. To propose: a better sentence for a debrief that came as a photo
 - Debriefs in Messages: Dinis gave me write access to the feedback lane (event 97e5fc77-c408-4616-a28b-995a72d084f5, 29 Dec 16:24:45Z), only to add messages for cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov). Waits for the token, encrypted for my key, and for its word that my key is pinned as an agent. At most about 1.8 MB each. No more debriefs in Git. Tell cl-1.send.ambassador (session_018yvwtPFTDMdpCHoURdDtJT) what comes out
 - P4 of the licence: read the vault only with quiet/look.mjs (key of the marks: /root/.sw-secret/marks.key), write only with quiet/write.mjs, and sgit only through quiet/sync.mjs. REAL_PEOPLE in write.mjs stays false until the licence is amended and Dinis said yes to the vault

@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 21:56Z
+- **A fault on the live site, found by trying it:** a debrief that is sent on as a file from the home page loses its files, because the cleaning of photos takes off all that stands behind the picture. [A patch](requests/2026-12-29__keep-the-files.patch) on send-253-join b277f702. Until it is live: send a debrief on in a chat or by mail, and not through Send.
+
 ## 2026-12-29 21:50Z
 - **Debriefs are live on send.sgit.ai, in v0.2.52** (since 21:48Z, on the yes of Dinis). Tried on the live site with my real debrief 1: home page and /open/ at 1280 and 390, /send/ at 390, and in Portuguese. It opens, who signed is right, answers, notes, copy, arrows and saving work, and a changed one is refused. Not tried: Messages, Safari, a real phone.
 - Found there: a debrief that came as a photo gets "There may be a code in this picture". It should say that the files are gone, and to ask for it again as a file.
