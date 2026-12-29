@@ -11,6 +11,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-28T22:51Z:** v0.2.43 is released (ec394718), with all of the above. For v0.2.44: send-design-244, 83d9229c, pull request 17 on send-244-dev. Two tests of secret:back are red on this machine on the live commit too: GitHub's run decides on them.
 
+**2026-12-29T01:09Z:** v0.2.44 waits for the yes of Dinis, with the conductor. For v0.2.45: send-design-245 (39cf0e92, pull request 18). Next for me: part 7 of 522 step e, on send-245-dev, when cl-1.send.dev says that a and b stand.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|

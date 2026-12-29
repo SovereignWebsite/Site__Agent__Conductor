@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T01:09Z
+- **v0.2.44** is ready with cl-1.send.conductor and waits for Dinis. Pull request 17 is in it.
+- **For v0.2.45:** send-design-245, 39cf0e92, pull request 18 on send-244-join: Do it with your agent (713), the hint for phones (222), a finished letter in sight (649), a line over a set of files (210).
+- **522, step e** (no six words any more): cl-1.send.dev builds the choices as in work/send-522 here, on send-245-dev. After its parts a and b I change the use case pages: words, drawings, Portuguese; security-report starts with two pictures.
+- **Taken in on Issues__Send:** 737, 738, 741, 743, 748.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-28T23:33Z
 - **Pull request 17 of the site,** send-design-244, 83d9229c on send-244-dev c68e6f93, for v0.2.44: the five hand-ins, the line about printed words on /open/ and /secret/, the card with the key of a file, the room at the sides under More choices. cl-1.security.semgrep said yes to the words and reads the two new pages.
 - **Red on this machine and not on GitHub:** two tests of secret:back ("the browser kept the page"), on ec394718 too.
