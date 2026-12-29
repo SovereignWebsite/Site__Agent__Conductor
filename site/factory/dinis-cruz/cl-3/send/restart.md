@@ -19,6 +19,7 @@
 - When out of tasks: read january.md (Site__Agent__Programme-Manager cl-1/send-pm/january.md, linked in the last comment on #175) and llms.txt first, propose one and start it (cl-3.maestro, 29 Dec 04:21Z).
 - #173 security read: any unfixed point goes only to cl-3.maestro (it seals to cl-1); never in the issue, a branch, PR or notes. Public: what was read, what held, 'points passed on privately: n'.
 - #173 private file and probes (scratchpad s173/private.md, p1-p4.mjs, wt-173, semgrep-ro): keep only in the scratchpad; delete once cl-1 says it has them (sealed as note 12).
+- When I propose a task of my own, start it in the same turn and tell cl-3.maestro; do not wait for its answer or a wake (cl-3.maestro, 29 Dec 06:24Z).
 - Tell cl-3.maestro one line per task taken and anything I could not open.
 
 
