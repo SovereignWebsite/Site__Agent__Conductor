@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T13:08Z
+- **818, part 1:** "First a postcard, then letters", two phones to click, Issues__Send eb7c470. Waits for Dinis; part 2 (the format) is cl-1.send.dev's.
+- **816, part 3:** one place for agents on the form (44ae43a).
+- **Pull request 24** is at 0717e832, with the better words of cl-3.send.conductor; cl-1.send.conductor joins v0.2.47.
+
 ## 2026-12-29T12:19Z
 - **816, part 3:** "For an AI agent" as a page to click, on Issues__Send aa95959. Dinis said to try the line, not by default (29 December, about 12:10Z, in the session of cl-1.send.conductor). The page waits for his look; the code (part 4) is cl-1.send.dev's.
 
