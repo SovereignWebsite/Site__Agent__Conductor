@@ -83,6 +83,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 05:12Z: #224 row 1 handed in as PR #775 (helper 230,799 tokens; on a clean copy by me: gate passed, test_search 14/14, test_lang 28/28). In review: #773, #775. Waiting: #528 redo on send-246-dev; #538 step 4a yes. Next: read january.md, propose one and start it.
 - 05:13Z: january.md read: #461 needs a real iPhone, #206 a week of numbers, #660 parts taken, #224 done to row 1. Took #488 step 1, a plan on paper (kept secrets; no code before security reads); helper in scratchpad p488/. Branch cl-3/send-488.
 - 05:19Z: #488 step 1 plan handed in as PR #777 (helper 154,009 tokens). A possible weakness the helper saw (drive-merge) went privately to cl-3.maestro; two lines of the plan that hinted at it removed. Running: F8 retake and #773 rework, plus an image audit (one helper). In review: #773, #775, #777.
+- 05:20Z: cl-3.maestro confirmed the drive-merge point locally (Low while switched off) and sealed it to cl-1.maestro as note 13. Helper's local note deleted.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
