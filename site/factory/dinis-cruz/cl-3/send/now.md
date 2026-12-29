@@ -109,6 +109,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 08:44Z: taken in as 86df460: #788, #791, #794, #798, #799, #800 (answers on #173, #222, #538, #291, #224). Ranked list of ten posted on #291 (8179843093). Words patch (items 3, 5, 6) against send-246-dev in work, helper. Open in review: #785, #786, #789, #795, #796.
 - 09:05Z: taken in: #785 (243d291), #789 (cd94488), #786 (79ab372). #793 repair put into all four storyboards: PR #801 (films 1, 2, 5, 6; no helper). Film 6 retake on v0.2.46: shots 2-5. Words patch helper still at work. Open in review: #795, #796, #801.
 - 09:24Z: taken in: #795 (09ab0f7), #796 (0f30567). The /vaults/ piece of #749's list handed in as PR #804 (patch against send-246-dev; helper runs 1, 164,468 tokens). Open in review: #801, #804. Usage-limit hand-in time 10:15Z kept.
+- 10:23Z: wake. #801 and #804 wait for review; #793's ask (all four storyboards) is already met by #801. Waited-on issues read: nothing new for me. No long helper until the limit resets (~11:00Z).
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
