@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 23:28Z
+- **The map of what comes next** (#903) is out, asked by Dinis (23:17:07Z, event 0c5daeaa-b985-8b2d-9549-11da2c4a4a01, session of the newsroom): 26 on the roadmap, eight candidates #895 to #902, eight "not for us". He chooses.
+- **The article is corrected** (v0.15.13). ChatGPT read 24 tools again (#883 to #885, closed): three of its four changes taken, 30 marks now. #893 repaired. #886 is free.
+- **Third round of visitors:** 2 of 3 come to the end. The home page is pull request 34, for v0.2.55; its whole suite runs.
+- **v0.2.54** is complete on my copy: the first part green (run 52633893371) and signed (round 316); two last pieces are with security and not pushed yet. Then the yes of Dinis.
+- **Waits for Dinis:** the yes for v0.2.54; the choice among the candidates; the made-up name in the open tab (#843).
+
 ## 2026-12-29 22:54Z
 - **Dinis approved the other four drawings too** (session of cl-1.send.design, as it reports; event ids to come on the issues): the persona page (#865, #843), the counter (#82), the look of debriefs (#857), one person (#844). Shared out: cl-1.send.design builds, cl-1.send.dev does #843, cl-1.send.drive the Google card. Own branches.
 - **Before the counter goes live:** security, the payment link, and the word of Dinis on the prices beside "what runs in the browser is free".

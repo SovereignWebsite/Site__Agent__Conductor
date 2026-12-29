@@ -1,0 +1,114 @@
+From f58ea5fd84ba24181526362d3150bfbdc621b342 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 22:56:48 +0000
+Subject: [PATCH] #857: a debrief that somebody sent on is shown on /open/ with
+ one press
+
+Whoever opened such a picture from a file picture or a link got only "Save the file", and had to give the saved picture to the page again to see what is in it. Now the card
+says that it has several signed files, and "Show what is in it" shows them there, in the same sealed frame of /briefing/ as a picture that is given. Save stays, and saves
+the whole picture. The code is in the late parts (photo-said.js, picture-file-look.js), so /open/ weighs the same. Nothing is counted for the press: the file was counted
+when it opened (secret.read or share.opened), and a second count would say that two were opened.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_briefing_page.mjs            |  8 ++++++++
+ website/assets/app/open-file.js         |  2 +-
+ website/assets/app/photo-said.js        |  5 +++--
+ website/assets/app/picture-file-look.js | 11 +++++++++++
+ website/lang/pt/open-briefing.json      |  4 +++-
+ 5 files changed, 26 insertions(+), 4 deletions(-)
+
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 8c1388241..484a80d46 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -53,6 +53,14 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         await go(page, '/open/'); await page.setInputFiles('#open-picture', other); await page.waitForFunction(() => document.querySelector('#progress.error'), null, { timeout: WAIT }); assert.doesNotMatch(await page.innerText('#progress'), GONE)
+         await go(page, '/'); await page.waitForLoadState('networkidle'); await page.setInputFiles('#file', ours); await page.waitForFunction(() => /came as a photo, so the files are gone/.test(document.querySelector('#send-form').innerText), null, { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    for (const [at, width] of [['/open/', 390], ['/open/', 1280], ['/', 1280]]) test(`sent on in a picture and opened on ${at}, ${width} px: one press shows it, it can still be saved whole, and nothing more is asked or counted`, async () => {
++        const v = await visitor({ viewport: { width: 1280, height: 844 }, acceptDownloads: true }), { page } = v; await go(page, '/'); await page.waitForLoadState('networkidle'); const body = await made(page)
++        await page.setInputFiles('#file', picture(body)); await inside(page); await page.getByRole('button', { name: 'Send it on as a file', exact: true }).click(); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); await page.locator('#send-form input[value=picture]').first().check({ force: true }); await page.click('#go'); await page.waitForSelector('#give-save', { state: 'visible', timeout: WAIT }); const given = await saved(page, () => page.click('#give-save')); await v.context.close()
++        const w = await visitor({ viewport: { width, height: 844 }, acceptDownloads: true }), p = w.page; await go(p, at); await p.waitForLoadState('networkidle'); await p.setInputFiles(at === '/' ? '#file' : '#open-picture', picture(given.body)); await p.waitForSelector('#show-inside', { timeout: WAIT }); assert.equal(await p.locator('.briefing-frame').count(), 0); await noFault(p, `inside-offer-${width}`); await look(p, `inside-offer${at === '/' ? '-home' : ''}-${width}`)
++        assert.ok((await saved(p, () => p.click('#save-file'))).body.equals(body)); const asked = []; p.on('request', q => asked.push(q.url())); await p.click('#show-inside'); const f = await inside(p); assert.equal(await f.innerText('#b-view h1'), 'Seven things <b>stand</b>'); assert.equal(await p.locator('#show-inside').count(), 0)
++        for (const x of [p, f]) assert.ok(await x.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'wider than the window'); await p.waitForTimeout(400); assert.deepEqual(asked.filter(u => /count/.test(u) && !/\/assets\//.test(u) || !/^(blob:|http:\/\/127\.0\.0\.1)/.test(u)), [])
++        assert.ok((await saved(p, () => p.click('#save-file'))).body.equals(body)); await look(p, `inside-shown${at === '/' ? '-home' : ''}-${width}`); assert.deepEqual(w.faults, []); await w.context.close()
++    })
+     test('by itself /briefing/ opens nothing, and says where to go; another page of the same site cannot hand it a reply form either', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); assert.equal(await page.locator('input[type=file]').count(), 0); assert.equal(await page.getAttribute('#b-door a.btn', 'href'), '/open/'); await noFault(page, 'briefing-alone'); await v.context.close()
+     })
+diff --git a/website/assets/app/open-file.js b/website/assets/app/open-file.js
+index 4de08edca..feb29e2c0 100644
+--- a/website/assets/app/open-file.js
++++ b/website/assets/app/open-file.js
+@@ -85,7 +85,7 @@ export async function openFile({ send, el, head, current, words = WORDS, keyPart
+             h('p', { class: 'send-one' }, h('a', { href: '/send/', target: '_blank', rel: 'noopener' }, 'Send one yourself')),          // a new tab: what stands here would be lost
+         ].filter(Boolean)
+         el.box.replaceChildren(...look.node && !agent && !look.all ? [h('div', { class: 'o-opened' }, h('div', { class: 'o-seen' }, seen), h('div', { class: 'o-side' }, side))] : [...seen, ...side])          // side by side on a wide screen (open.css)
+-        if (row && !look.all) import('./photo-said.js').then(m => m.under(bytes, file, row)).catch(() => {})          // a photo that says where it was taken (#450)
++        if (row && !look.all) import('./photo-said.js').then(m => m.under(bytes, file, row, el.box)).catch(() => {})          // a photo that says where it was taken (#450)
+         status(el.prog, `It is open: ${file}, ${look.kind}, ${bytesLabel(bytes.length)}.`, 'ok')
+         title.focus({ preventScroll: true }); title.scrollIntoView({ block: 'nearest' })
+     }
+diff --git a/website/assets/app/photo-said.js b/website/assets/app/photo-said.js
+index c2f1ef487..8990f719c 100644
+--- a/website/assets/app/photo-said.js
++++ b/website/assets/app/photo-said.js
+@@ -6,10 +6,11 @@ import { h, saveAs } from './ui.js'
+ const join = list => list.filter(Boolean).join(', ')
+ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+ const when = t => { const m = /^(\d{4}):(\d{2}):(\d{2}) (\d{2}):(\d{2})/.exec(t); return m && +m[2] >= 1 && +m[2] <= 12 ? `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}, ${m[4]}:${m[5]}` : t }
+-/** bytes: of the opened file; file: its name; row: the row with "Save the file", which the line goes before and the button into. */
+-export async function under(bytes, file, row) {
++/** bytes: of the opened file; file: its name; row: the row with "Save the file", which the line goes before and the button into. box: the card, for a picture with a briefing in it (#857), which can be shown there. */
++export async function under(bytes, file, row, box) {
+     const [{ details }, data] = await Promise.all([import('../secret/photo-read.mjs'), import('../secret/photo-data.mjs')]), blob = new Blob([bytes])
+     const kind = data.kindOf(bytes.subarray(0, 16)); if (!['jpeg', 'png', 'webp', 'heic'].includes(kind)) return
++    if (box && kind === 'png' && await data.carries(blob)) await import('./picture-file-look.js').then(m => m.offer(blob, row, box)).catch(() => {})
+     const d = await details(blob), phone = join([[d.phone?.make, d.phone?.model].filter(Boolean).join(' '), d.phone?.software]), names = join(Object.values(d.names ?? {})), where = d.place || d.where, people = join(d.people ?? [])
+     if (!where && !people && !d.time && !phone && !names && !d.numbers?.length) return          // it says nothing: no word
+     const list = h('ul', {},
+diff --git a/website/assets/app/picture-file-look.js b/website/assets/app/picture-file-look.js
+index 2a26c8b8d..68deeb7c6 100644
+--- a/website/assets/app/picture-file-look.js
++++ b/website/assets/app/picture-file-look.js
+@@ -119,6 +119,17 @@ async function briefing({ file, current, under, place, hold, back }) {
+     ask(under, 'Somebody sent you this picture, or do you want to send it on?', [['Send it on as a file', () => { place.replaceChildren(); place.classList.add('hidden'); under.replaceChildren(); back() }]])
+     return true
+ }
++/** A file that somebody sent is open, and it is a picture with a briefing in it (photo-said.js): it is shown here on a press, and nobody has to save it and give it to the page again.
++ *  The same frame as for a picture that is given. blob: the opened file. row: with "Save the file", which stays. box: the card. Nothing is counted: the file was counted when it opened. */
++export function offer(blob, row, box) {
++    const make = (tag, more) => Object.assign(document.createElement(tag), more), says = make('p', { id: 'inside-says', textContent: 'This picture has several signed files in it.' }), go = make('button', { type: 'button', className: 'btn', id: 'show-inside', textContent: 'Show what is in it' }), place = make('div', { id: 'inside' }); says.setAttribute('role', 'status')
++    go.addEventListener('click', async () => {
++        go.disabled = true
++        try { const f = await (await import('../briefing/in-frame.mjs')).inFrame(place, blob); go.remove(); says.textContent = 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'; f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true }) }
++        catch (e) { go.disabled = false; says.textContent = e instanceof TypeError ? 'The page that shows a briefing did not come. Check the connection, and give the picture again.' : e.message }
++    })
++    row.before(says); row.prepend(go); row.querySelector('#save-file')?.classList.add('secondary'); box.append(place)
++}
+ /** For the box that sends (send.js): a picture that was given is a file picture? Then it opens there, by the rules of /open/, and true
+  *  comes back. box: for a line under the box. open(): the box is about opening now. hold() and back(): it is about nothing else than the line, and about sending again. place: where the card goes. */
+ export async function inBox({ send, file, current, box: under, place, open, hold = () => {}, back = () => {} }) {
+diff --git a/website/lang/pt/open-briefing.json b/website/lang/pt/open-briefing.json
+index e3313b49e..db446ce19 100644
+--- a/website/lang/pt/open-briefing.json
++++ b/website/lang/pt/open-briefing.json
+@@ -1,9 +1,11 @@
+ {
+  "A picture with several files in it": "Uma imagem com vários ficheiros lá dentro",
+  "Send it on as a file": "Enviar como ficheiro",
++ "Show what is in it": "Mostrar o que está lá dentro",
+  "Somebody sent you this picture, or do you want to send it on?": "Enviaram-te esta imagem, ou queres enviá-la a alguém?",
+  "The briefing in the picture": "O relatório na imagem",
+  "The page that shows a briefing did not come. Check the connection, and give the picture again.": "A página que mostra um relatório não chegou. Vê a ligação, e dá a imagem outra vez.",
+  "They are signed, and not encrypted. They are shown on a page that can talk to nobody.": "Estão assinados, e não encriptados. São mostrados numa página que não pode falar com ninguém.",
+- "This is the front of a picture that had files in it, but it came as a photo, so the files are gone. Ask the sender to send the same picture once more, as a file or a document, not as a photo.": "Isto é a frente de uma imagem que tinha ficheiros lá dentro, mas chegou como fotografia, por isso os ficheiros perderam-se. Pede a quem te enviou que mande a mesma imagem outra vez, como ficheiro ou documento, e não como fotografia."
++ "This is the front of a picture that had files in it, but it came as a photo, so the files are gone. Ask the sender to send the same picture once more, as a file or a document, not as a photo.": "Isto é a frente de uma imagem que tinha ficheiros lá dentro, mas chegou como fotografia, por isso os ficheiros perderam-se. Pede a quem te enviou que mande a mesma imagem outra vez, como ficheiro ou documento, e não como fotografia.",
++ "This picture has several signed files in it.": "Esta imagem tem vários ficheiros assinados lá dentro."
+ }
+-- 
+2.43.0
+

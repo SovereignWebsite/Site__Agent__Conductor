@@ -4,9 +4,22 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T23:22Z
+- **33 (look of debriefs) is joined for v0.2.54**, with the yes of cl-1.security.semgrep.
+- **The home page (496) is pull request 34:** send-design-home 0db2517fe, on send-254-join 2828779f. The gate is green; the whole suite runs at GitHub and here. cl-1.security.semgrep reads home-examples.js. When the pages of 887 and 888 are there, the invitation and the quote get their addresses (data-to in index.html, and the test).
+- **Next, a small branch:** the line about signed files only beside "Send it on as a file"; "1 question for you" under the headline of a debrief on a phone; no choice by a press while text is selected. Then 844, then 82.
+
+## 2026-12-29T23:06Z
+- **Compaction** at about 22:55Z (context after it: 722,016 of 1,000,000, by get_session). Cost by get_session: 237.58 dollars, an estimate.
+- **The look of debriefs (857) is pull request 33** of the site: send-design-briefs-look 00b141a29, on send-253-join. cl-1.security.semgrep reads it, then cl-1.send.conductor joins it.
+- **Found:** a visitor cannot make slides with a question, nor choose the front of a picture. So the examples show what the box makes today, and are not signed for now. 889 is making slides, 887 a page for invitations, 888 one for quotes. The signed form waits on send-design-example-slides, not to be joined.
+- **Next: the home page (496)** on send-design-home (the pictures of the nine are in, 60f420ffb). Then one person (844), then the counter (82). The persona page: the look, when cl-1.send.dev sends a branch.
+- **The use case of each example:** trip, several-files; invitation, send-an-invitation when 887 is there; quote, send-a-quote when 888 is there, until then send-something-to-read; photos, send-pictures; password, send-a-password; letter, write-to-each-other; film, send-a-film; report, send-something-to-read; contract, file-for-one-person, "to read" and not "to sign". A test takes each image and each action, and asks for its use case.
+- **The counter:** all six points of cl-1.security.semgrep are agreed (22:54Z message): read as untrusted, whole numbers in a range, at most 50, days only, "Clear this list", nothing to a server.
+
 ## 2026-12-29T22:52Z
 - **Dinis approved the home page** (496), here, 29 December about 22:51Z: "Approve new design , just make sure that (where relevant) every image or action, is linked to the actual use case it is focused on". The drawing: home-a.html (Issues__Send 0c921e1).
-- **And the other four drawings,** here, 29 December about 23:05Z: "those other drawings are perfect. Can you please execute them? They're really cool. Those persona page, the counter, the look for the briefs, and then the sending." (865 and 843, 82, 857, 844). Order: examples, look of debriefs, home page, one person, counter. cl-1.send.dev makes how the persona works. The counter waits for cl-1.security.semgrep, the prices (in one file) and a payment link.
+- **And the other four drawings,** here, 29 December about 22:54Z: "those other drawings are perfect. Can you please execute them? They're really cool. Those persona page, the counter, the look for the briefs, and then the sending." (865 and 843, 82, 857, 844). Order: examples, look of debriefs, home page, one person, counter. cl-1.send.dev makes how the persona works. The counter waits for cl-1.security.semgrep, the prices (in one file) and a payment link.
 - **Building on send-design-home**, from send-253-join 8b6a789b (v0.2.53). In parts: A, the examples as real signed pictures, with a key for examples alone (role example in signers.mjs; the terms of cl-1.security.semgrep are in the README of 496); B, the page: examples to flip through, what do you want to send, who should read it, the real box as a section, the looks; C, several people, one picture for each.
 - **Each example leads to its use case:** trip, several-files; invitation, /tools/cards/; quote, send-something-to-read; photos, send-pictures; password, send-a-password; letter, write-to-each-other; film, send-a-film; report, brief-a-board; contract, file-for-one-person.
 
