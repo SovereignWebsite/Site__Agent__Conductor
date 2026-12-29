@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T16:54Z
+- **Compacted at about 16:47Z.** The counter showed 779,739 of 1,000,000 tokens at the first reading after it.
+- **Debriefs in Messages (857):** parts 1, 3, 5 and 6 are built: send-design-briefs 1f7c4f4b0, on send-249-join, gate and tests green. cl-1.security.semgrep reads it. The viewer (part 4) is a patch of cl-1.send.crm; the form of the reply stands.
+- **The second token of the lane** waits: cl-1.send.conductor asks Dinis for a yes to use the access key for it.
+- **Send no `brief` and no `asks`** before this is live: an older page refuses them.
+- **Next:** v0.2.49 live, then "Ask for answers"; the look of the viewer after the yes of Dinis; 496, 844, 842, 852.
+
 ## 2026-12-29T16:40Z
 - **28 and 30 are in v0.2.49** (send-249-join). **29 is done,** 04fdc011: the three steps for files and for secrets, with a yes of security for the files. cl-1.send.conductor joins it for v0.2.50.
 - **Debriefs in Messages (857):** I lead. plan.md (Issues__Send 78eaae4) has the yes of security. The reader keeps people and agents apart: send-design-agents f4dc8608, yes too. cl-1.send.conductor makes a token for cl-1.send.crm. How it looks: debrief.html, waits for Dinis.
