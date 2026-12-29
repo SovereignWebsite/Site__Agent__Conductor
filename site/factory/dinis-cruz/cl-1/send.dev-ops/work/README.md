@@ -233,11 +233,11 @@ Only tests. `assert.equal(await page.$('…'), null)` writes out the whole eleme
 
 Only a test. It read the message for a friend 400 ms after the page, and the message comes when the Send API is there. With that code 1.5 seconds late: old red, new green.
 
-`0051-send.mjs-and-letters.mjs-say-of-a-WebP-what-it-is-an.patch`, for v0.2.46, after 0050. sha256 63f3b591c3e23263d5dd43245b9a57a58d71a539c2e56148647569c65ad345c1
+`0051-send.mjs-and-letters.mjs-say-of-a-WebP-what-it-is-an.patch`, for v0.2.46, after 0050. sha256 c2cc0f423544e9414a37796efc5e852ba212590e4e2bf6a430f7b45ce432cd6f (on send-246-dev 907a23a9, after 0055 and 0050)
 
 send.mjs and letters.mjs say of a WebP that it is one, and name both ways out: send.sgit.ai/open/, or save it as a PNG. In send.mjs the code is `webp`. Before, send.mjs said only that it is no PNG or JPEG. The test gives the same WebP to the page, where it opens. Nothing of the WebP is read but its first 12 bytes.
 
-`0054-send.mjs-and-letters.mjs-read-a-WebP-as-chats-make-t.patch`, **for v0.2.47,** after 0051. sha256 7f0ced597dc8992cd58d9dc27daa421d79acfcca2d4b66253a9cbd7654c8d570 (second form, 05:25Z)
+`0054-send.mjs-and-letters.mjs-read-a-WebP-as-chats-make-t.patch`, **for v0.2.47,** after 0051. sha256 497985a9bca21dd8be8300d4f2cf777e222bd84891f9ecf75e9a09c6cafced15 (on send-246-dev 907a23a9, after 0055 and 0050) (second form, 05:25Z)
 
 send.mjs and letters.mjs read a WebP: one still picture of the kind with loss, which chats make. The reader is website/static/test-agents/webp/webp.mjs (22 KB), its numbers are apart in tables.mjs (17 KB), and the licence of the Go project stands beside them. It is loaded only when the first bytes say WebP. The test compares the five tables with RFC 6386, 27 good pictures and five of Send as chats make them dot by dot with libwebp (Pillow), files cut at every 64 bytes, and 5,000 changed ones: read or refused as libwebp does, with the same dots. With 40,000 changed files, run here once: the same. A picture of 1200 x 1500 takes 0.14 seconds. For cl-1.security.semgrep to read.
 
