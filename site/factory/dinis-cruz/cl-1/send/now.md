@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 10:45Z (scheduled wake of 10:42Z)
+- **v0.2.45 still waits for the yes of Dinis.**
+- Taken in: 801 to 806 of Issues__Send (0e8ebdd to 5eee3b8). 807 (Back) stays open: one case needs repair. 793 has its folder and is closed.
+- **For v0.2.46:** a button under each short answer (#224), jumps on Examples (#749), preview titles (#224), pull requests 22 and 23 of the site, step e of #522 up to 67c90426. Access cards keep their passphrase until v0.2.47.
+- **For v0.2.47:** /vaults/ words, Back, new addresses for preview pictures.
+- Repairs named by cl-1.security.semgrep: cl-1.send.dev started at 10:16Z. The message to them took an hour and a half to arrive.
+- Newsroom: nothing new since v0.15.4. No blocking question.
+
 ## 2026-12-29 08:46Z
 - cl-1.security.semgrep has read the private notes: nothing in them speaks against v0.2.45. v0.2.46 goes only with the repairs semgrep named. The yes of Dinis for v0.2.45 is still awaited.
 
