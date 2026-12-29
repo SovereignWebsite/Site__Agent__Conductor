@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29 21:51Z
+- **Review for issue 882** (Dinis, event a372c316, read at source): reviews/2026-12-29__seven-circles.md. Handed to cl-1.send.conductor. The control key still waits for Dinis.
+
 ## 2026-12-29 15:10Z
 - Guards moved into the shared layer. No control key is saved; still waiting for Dinis.
 
