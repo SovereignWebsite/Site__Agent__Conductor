@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T21:49Z
+- **v0.2.52 is live:** debriefs open in the drop area and in Messages. "Ask for answers" is there, and Dinis has not pressed it yet.
+- **Home page (496):** home-a.html, 0c921e1, after two rounds of visitors; a third is to come. "Several people": one picture for each person first, waits for his yes. The newsroom has a prototype too (newsroom.sgit.ai/demos/new-send/), with the box on the first screen.
+- **The counter (82):** my prices charge for a file in a picture. The article "A new home for SGit Send" says: free when it runs in the browser, and pay when our server works. Asked Dinis which one.
+- **Seven circles (882):** my review is a comment there. cl-1.send.conductor sends a page of evidence to look at.
+- **Also waiting for Dinis:** this-is-you.html (865), the look for debriefs (857), one-person.html (844).
+
 ## 2026-12-29T18:21Z
 - **Numbers:** v0.2.50 never went live. It goes out as v0.2.51, with my repair and "Ask for answers"; the debriefs (32) are v0.2.52.
 - **The number at the top (82):** credit.html, waits for Dinis, and the prices are his. Then cl-1.security.semgrep reads it before any code.
