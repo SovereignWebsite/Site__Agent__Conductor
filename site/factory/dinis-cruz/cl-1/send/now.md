@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 02:06Z
+- **v0.2.44 is on its way live**, on "Yes" (02:05:29Z, 1ccaa124-145f-8dbe-a279-88946f514007): dev 71fd8445, deploy run 52430352238. Same tree as the green run 52414274377; cl-1.security.semgrep yes (round 286); the set with late code 141 of 142, and the one is a test of speed.
+- **v0.2.45, ready to join:** cl-1.send.dev e16b4899 (#749 parts 2 and 3, names), send-design-245 86c654ea, cl-1.send.dev-ops 0042, 0044, 0046. Being built: /open/ with no connection (#749 part 1, a hidden frame of /secret/, chosen by security), #522 d and e. 0047 only together with step e.
+- Known on the live site: in Portuguese on a phone the button of a secret is 47 pixels below the edge; the Wi-Fi page promises too much without internet. Both in v0.2.45.
+
 ## 2026-12-29 00:46Z (scheduled wake)
 - **v0.2.44 waits for the yes of Dinis:** send-244-join b863947c7, run 52414274377 green, cl-1.security.semgrep yes (round 286). `release244.sh` is ready. The set with late code runs at cl-1.send.dev-ops.
 - Taken in (27207dd): 735, 739, 745, 746, 747 (nine AI visitors), 736 (key page 1.1.2), 740 (two of three agents read our pictures now), 742 and 744 (#538). With cl-1.send.design: 737, 738, 741, 743, 748.
