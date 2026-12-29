@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T14:03Z
+- **0059** without the long number of a key, on send-247-join 5c22038d (0054 is in it): the number waits for one that both people see, by cl-1.send.dev.
+
 ## 2026-12-29T13:52Z
 - **v0.2.45 is live** (0a96c9aa0). The live site, 13:51Z: all 19 examples open or say why not, at 390 and 1280 pixels, and /open/ opens a picture with the connection off. Its two bars there are repaired in the next version already.
 - **0059,** three small things for send.mjs (#825), for after v0.2.47.
