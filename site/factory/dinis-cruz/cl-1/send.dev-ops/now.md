@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T12:03Z
+- **The whole set on ad5ebc27 with 0058:** 144 of 145 parts. The one: a page of try_example stopped answering for 30 seconds, in a test that 0058 does not touch; the same test alone, 10 of 10 good after it. Cause not found.
+- **Next:** the names together, when cl-1.send.dev names the commit.
+
 ## 2026-12-29T11:08Z
 - **0058,** three red tests of v0.2.46 after step e of #522: the tests were old or lost a press, the pages have no fault. The whole set runs here on ad5ebc27 with it.
 
