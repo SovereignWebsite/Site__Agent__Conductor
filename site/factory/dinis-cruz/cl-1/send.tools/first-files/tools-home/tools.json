@@ -20,7 +20,8 @@
   {"name": "DNS", "url": "https://dns.tool.sovereignweb.site/", "says": "The records of a name, asked from around the world", "status": "ready"},
   {"name": "WordPress", "url": "https://wordpress.tool.sovereignweb.site/", "says": "What a WordPress site gives out as data", "status": "ready", "note": "Not an official site"},
   {"name": "Startup grants", "url": "https://startup-grants.tool.sovereignweb.site/", "says": "Public programmes in Europe and the UK, each with its source", "status": "ready"},
-  {"name": "Car buyer", "url": "https://car-buyer.tool.sovereignweb.site/", "says": "Buying a used car in the UK: checks, a list and the costs", "status": "demo", "note": "A draft, not reviewed yet"}]},
+  {"name": "Car buyer", "url": "https://car-buyer.tool.sovereignweb.site/", "says": "Buying a used car in the UK: checks, a list and the costs", "status": "demo", "note": "A draft, not reviewed yet"},
+  {"name": "PyBot", "url": "https://pybot.huggingface.tool.sovereignweb.site/", "says": "A chatbot made of plain Python rules", "status": "demo", "note": "Not made by Hugging Face"}]},
  {"name": "Your lists, contacts and mail", "tools": [
   {"name": "Streaming", "url": "https://streaming.tool.sovereignweb.site/", "says": "What you want to watch, kept in your browser", "status": "ready"},
   {"name": "CRM", "url": "https://crm.tool.sovereignweb.site/", "says": "Companies, people and what needs you today, in your own vault", "status": "demo", "note": "With a demo to try"},
@@ -29,7 +30,6 @@
   {"name": "Calendar, for Google Calendar", "url": "https://calendar.google.tool.sovereignweb.site/", "says": "Propose a time, and prepare the invitation", "status": "demo", "note": "With made-up events"}]},
  {"name": "For developers and agents", "tools": [
   {"name": "Chat, for Google Chat", "url": "https://chat.google.tool.sovereignweb.site/", "says": "Read and write in a space from any website", "status": "demo"},
-  {"name": "PyBot", "url": "https://pybot.huggingface.tool.sovereignweb.site/", "says": "A chatbot made of plain Python rules", "status": "demo", "note": "Not made by Hugging Face"},
   {"name": "Libraries", "url": "https://cdn.tool.sovereignweb.site/", "says": "Fixed versions of the libraries that our sites use", "status": "ready"},
   {"name": "Kit", "says": "The parts that our tools share", "status": "soon"},
   {"name": "LLM", "says": "Talk to a language model, with your own key", "status": "soon"}]}],
