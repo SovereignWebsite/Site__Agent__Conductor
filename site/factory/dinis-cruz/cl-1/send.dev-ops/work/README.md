@@ -237,6 +237,10 @@ Only a test. It read the message for a friend 400 ms after the page, and the mes
 
 send.mjs and letters.mjs say of a WebP that it is one, and name both ways out: send.sgit.ai/open/, or save it as a PNG. In send.mjs the code is `webp`. Before, send.mjs said only that it is no PNG or JPEG. The test gives the same WebP to the page, where it opens. Nothing of the WebP is read but its first 12 bytes.
 
+`0054-send.mjs-and-letters.mjs-read-a-WebP-as-chats-make-t.patch`, **for v0.2.47,** after 0051. sha256 1707477bdae5567acec90cf2777d9bc85c9a9685940ed6d81584813bdf4c54b8
+
+send.mjs and letters.mjs read a WebP: one still picture of the kind with loss, which chats make. The reader is website/static/test-agents/webp/webp.mjs (22 KB), its numbers are apart in tables.mjs (17 KB), and the licence of the Go project stands beside them. It is loaded only when the first bytes say WebP. The test compares the five tables with RFC 6386, 27 good pictures dot by dot with libwebp (Pillow), files cut at every 64 bytes, and 5,000 changed ones: read or refused as libwebp does, with the same dots. With 40,000 changed files, run here once: the same. A picture of 1200 x 1500 takes 0.14 seconds. For cl-1.security.semgrep to read.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
