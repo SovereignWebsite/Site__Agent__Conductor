@@ -91,6 +91,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 06:25Z wake: no review asks for a change; #783 passed its check. cl-3.maestro chose (a): took the three #783 word sets (said on #749 and #212), helper in scratchpad words/; and #499 film 2 (helper in scratchpad f499-2/). Rule: start my own proposal in the same turn and tell cl-3.maestro; no need to wait. In review: #773, #775, #777, #781, #782, #783.
 - 06:36Z: #499 film 2 handed in as PR #784 (helper 158,255 tokens). Running: the words patch (helper). In review: #773, #775, #777, #781, #782, #783, #784.
 - 06:44Z: taken in as e88d343: #775 (#224 row 1, for v0.2.46; microdata right), #777 (#488 plan; nothing built before Dinis answers two questions; not for January), #782 (four screenshots gone). In review: #773, #781, #783, #784. Running: words patch, #499 film 5.
+- 06:47Z: taken in: #773 film 1 (f1949b9; shots 2-4 again on v0.2.46) and #784 film 2 (d4e59de; keep shot 5, words in a band beside the frame; shots 3-7 again on v0.2.46). Carry into film 5: words in a band beside the frame, not over it. In review: #781, #783.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
