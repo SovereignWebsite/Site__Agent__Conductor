@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T06:58Z
+- **Taken in on Issues__Send:** 773 (second take), 776, 778, 781, 783, 784.
+- **Pull request 21 of the site,** send-design-246b, c2407c187 on send-design-246: names of the buttons on Keys, the link in Portuguese (778), "greeting card" on Open. Pull request 20 has the yes of cl-1.security.semgrep.
+- **For part 7 (words on /send/), from 783:** "nothing leaves this browser" above a button that sends, "Share a password" over a note, "Did somebody send you something?" for who only got the address.
+- **Waiting for Dinis:** the line for AI agents (683), films 1 and 2 (499), a line about the trial beside the button and Google Drive as first choice (749), 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-29T05:09Z
 - **Later:** pull request 20 is at c9bfc5a84, with the heading "A letter" (722). A sketch of a line for AI agents on the cards (683, Issues__Send 5939918) waits for Dinis; not in the branch.
 - **Compacted about 04:42Z** (759,000 tokens in use after the reload, of 1,000,000; the count before is not known). restart.md, setup.json and role.md read again.
