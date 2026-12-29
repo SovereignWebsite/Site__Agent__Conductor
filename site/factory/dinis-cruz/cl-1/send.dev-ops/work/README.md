@@ -209,6 +209,10 @@ A file in two pictures with send.mjs, in the form of the page: `file FILE --halv
 
 Only tests. The whole set with late code found it: the test of the colours of personas (test_login) and the start of each test in test_switch asked whether somebody is signed in before /login/ was drawn. The page asks the browser first whether it keeps the data, so it is drawn a moment after it is loaded. Now they wait for one of the two buttons. With that moment made 1.5 seconds long: the old tests are red (one, and three of seven), the new ones green.
 
+`0045-Two-tests-of-personas-wait-until-login-is-drawn-befo.patch`, for v0.2.45, after 0044. sha256 cb8d9e0fdfd41eb94ddddfa4107095c00a23fc14881f6143ae19ebc2d0766a2c
+
+One number in site.css and a test. On a phone of 390 x 844 the button for a secret was not seen when the six random words took a line more: 3 times in 3,000 here. The picture is a little smaller now (25svh, was 27svh). The test always tries such words: red with the old number, green with the new one. It was probably the red of GitHub's run 52414997091; not sure, 26 pixels there and 24 here. It changes a page: for cl-1.send.design and cl-1.send.dev to read.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
