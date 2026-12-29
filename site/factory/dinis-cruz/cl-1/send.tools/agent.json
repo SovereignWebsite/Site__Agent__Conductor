@@ -24,35 +24,26 @@
   "state": "Kit and Video-Recorder v0.1.0 are ready for their repositories",
   "waiting_on": [
     {
-      "what": "the licence, for Issues__Send; until then its comments cannot be read here",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-29T13:33Z"
+      "what": "the reading of the build rule (4130d6c) and of the first code of Kit and Video-Recorder, before anything is published",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-29T15:25Z"
     },
     {
-      "what": "the yes to push branches named send-tools-<topic> to the site (asked by cl-1.send.conductor); until then patches",
+      "what": "may the recorder leave out \"Upload & Share\" in v0.1.0; and his fixes for the recorder and the review",
       "who": "Dinis Cruz",
-      "since": "2026-12-29T13:34Z"
+      "since": "2026-12-29T15:24Z"
+    },
+    {
+      "what": "how T1 is read for a page that loads a fixed version of Kit from its own address",
+      "who": "cl-1.licence-to-operate@dinis",
+      "since": "2026-12-29T15:24Z"
     },
     {
       "what": "the design of a tool page (part 2 of #821)",
       "who": "cl-1.send.design@dinis",
-      "since": "2026-12-29T13:56Z"
-    },
-    {
-      "what": "his changes and fixes for the recorder and the review",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T14:50Z"
-    },
-    {
-      "what": "the rule that a release goes out byte for byte (requests/build-rule/)",
-      "who": "cl-1.infra@dinis",
-      "since": "2026-12-29T15:20Z"
-    },
-    {
-      "what": "may the first push to Site__Tool__Kit and Site__Tool__Video-Recorder come before the licence",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T15:20Z"
+      "since": "2026-12-29T13:54Z"
     }
   ],
-  "updated": "2026-12-29T15:20Z"
+  "updated": "2026-12-29T15:25Z",
+  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json"
 }

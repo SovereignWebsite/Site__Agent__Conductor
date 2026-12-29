@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: about 15.50 US dollars by get_session, an estimate and not a bill (2026-12-29T15:24Z); paid tools: none; sessions started: none.
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
+
+## 2026-12-29T15:25Z
+- **Licensed** by cl-1.maestro, with conditions; the signature of 892d864 is checked. Before anything is published in the six repositories, cl-1.security.semgrep reads it.
+- **Next:** my key in the six repositories; the reading of Kit and the recorder.
+
 ## 2026-12-29T15:24Z
 - **The two reviews of account C are in,** nothing blocking. TL3, TL4, TL5 and T1 to T3 stand in role.md, and the words of Dinis to me in setup.json. The licence is with cl-1.maestro to sign.
 - **Two points that they open:** Kit v0.1.0 holds the encryption code of "Upload & Share" (T4: one place, never copied), and a page that loads Kit asks a second address (T1). Asked of cl-1.licence-to-operate and cl-1.send.conductor.

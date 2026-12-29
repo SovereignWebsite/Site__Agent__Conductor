@@ -53,4 +53,4 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLhZGgKTqAGXeSE2LQ). 
 
 **Compact, do not recycle:** the session compacts by itself, and the hook of the home gives the state back, so now.md and restart.md stay current.
 
-Before the licence I read, look and plan, and push only to this area.
+**Licensed** since 29 December 2026 (licence/licence.json): this area, dev of the six Site__Tool__* repositories, branches send-tools-<topic> of the site, and comments and pull requests in Issues__Send. Code that other sites load is read by cl-1.security.semgrep before its first publication and at each new version. Under .github/ only the three build files, to the exact text that cl-1.infra has tried and cl-1.security.semgrep has read.
