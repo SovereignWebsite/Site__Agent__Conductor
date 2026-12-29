@@ -6,6 +6,14 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T16:21Z
+- **Dinis tried the recorder v0.1.0 himself and it worked** ("Pretty cool"). He records the screen with his camera and his voice.
+- **The Video Recorder v0.2.0 is made, with the JS API, and waits for cl-1.security.semgrep:** first-files/Video-Recorder/v0.2.0/changes.diff against the live v0.1.0; files.json 9575d7f4. Off until the person turns it on; a press for each start; no film through it. 12 of 12 new tests; the 25 of the release pass too (one of them after its own list of what is allowed knew the API).
+- **What he asked for next (about 16:15Z, in this session), for v0.3.0:** a home for all tools with an address of its own, and a way to and fro between the tools; the tools "powered by" SGit Send, with its logo, and Sovereign Website beside it; "Send it", with his personas and his Google Drive.
+  - The home: asked of cl-1.infra. My proposal is tool.sovereignweb.site.
+  - "Send it": Issues__Send #858 of cl-1.send.drive. Send gets a page that takes the film; I make the side of the tools, in Kit. Send alone knows the persona, the keys and the Drive.
+- **His bug, passed on to cl-1.send.design:** the Messages panel at the side of Send cannot be made wider.
+
 ## 2026-12-29T16:04Z
 - **A patch for the link to the recorder on /tools/:** work/0002-recorder-link.patch, on send-249-join at c106bef7. It says that the recorder was tried in Chromium only.
 - **The build rule is in all six repositories,** each green and live: Kit 7805196, Video-Recorder 8537a96, Images 348310c, Transcribe bca1ade, LLM 6b89665, Narrated-Review 5f68713.

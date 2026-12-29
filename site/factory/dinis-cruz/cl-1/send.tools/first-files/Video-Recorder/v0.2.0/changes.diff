@@ -1,0 +1,364 @@
+diff --git site/v0.2.0/SKILL.md site/v0.2.0/SKILL.md
+new file mode 100644
+index 0000000..f0edaa0
+--- /dev/null
++++ site/v0.2.0/SKILL.md
+@@ -0,0 +1,82 @@
++---
++name: video-recorder
++description: Drive the Video Recorder in a browser through its JavaScript API: choose what is recorded, ask to start, pause, stop, and save the film. Use it when you control a browser tab with this page open.
++---
++
++# Video Recorder v0.2.0: the JS API
++
++The page: https://video-recorder.tool.sovereignweb.site/v0.2.0/
++
++It records the screen, the camera and sound in the browser. It sends nothing: the film stays in the tab until it is saved.
++
++## Before you start
++
++1. The person turns the API on. On the page, under "JS API", they tick "Let scripts in this tab use the recorder". Do not tick it for them unless they asked you to. The browser remembers it for this site.
++2. `window.__tool` is there while it is on, and the event `tool:ready` tells you. While it is off, `window.__tool` is undefined.
++3. A person has to agree to each start. `startRecording()` shows a question on the page, and a real press on "Start recording" answers it. Then the browser asks for the camera, the microphone or the screen. If you press buttons in the browser for the person, press this one only when they asked you to record.
++
++## Record
++
++```js
++__tool.setConfig({ mode: 'screen+audio', videoBitsPerSecond: 5000000 })
++__tool.setRecordingName({ name: 'Trip' })
++const started = __tool.startRecording()     // a promise; the question is on the page now, so do not wait here if you are the one who presses
++// the person presses "Start recording" (#vr-ask-yes; it takes a press after 0.6 seconds), then chooses a screen
++await started                               // { status: 'recording', durationMs: 12 }
++await __tool.stopRecording()                // { status: 'stopped', durationMs: 5012 }
++```
++
++To save, press the button in the new tab of the page: `#dl-btns button`. The API does not hand over the film.
++
++## Methods
++
++| Method | What it does |
++|---|---|
++| `getStatus()` | `{ status, durationMs }`. status: `idle`, `asking`, `requesting-permissions`, `recording`, `paused`, `stopped` or `error` |
++| `getConfig()` | what is set, without the name |
++| `setMode({ mode })` | what is recorded |
++| `setConfig({ … })` | one setting or more. If one is wrong, none is changed |
++| `setRecordingName({ name })` | the name of the film, at most 80 characters |
++| `startPreview()` | asks, then shows the camera. Only for modes with the camera |
++| `stopPreview()` | closes the camera |
++| `startRecording()` | asks, then records |
++| `pauseRecording()` | at once |
++| `resumeRecording()` | asks, then goes on |
++| `stopRecording()` | at once |
++| `meta.getChoices()` | every value that each setting takes |
++| `meta.getMethods()`, `meta.getEvents()`, `meta.getVersion()` | what this version has |
++
++`startPreview`, `startRecording`, `resumeRecording` and `stopRecording` give a promise. The others answer at once, or throw.
++
++## Settings
++
++- `mode`: `audio`, `camera`, `screen`, `camera+audio`, `screen+audio`, `camera+screen`, `camera+screen+audio`, `viz+audio`, `screen+viz+audio`. viz is a moving picture made from the sound.
++- `audioSource`: `mic`, or `screen` for the sound of a shared tab. It needs a mode with sound.
++- `recordingMode`: `combined` for one file, `combined+separate`, or `separate`.
++- `videoBitsPerSecond`: 1000000, 2500000 or 5000000.
++- `layout`: `landscape`, `shorts` or `infographic`. The last two need the screen and the camera.
++- `vizMode`: see `meta.getChoices().vizMode`.
++
++Nothing can be set while it records, while the preview is on, or while the page is asking.
++
++## When it says no
++
++An error has a `code`:
++
++| Code | Why |
++|---|---|
++| `off` | the person turned the API off |
++| `declined` | the person said "Not now". Do not ask again unless they tell you to |
++| `busy` | it records, asks, or shows the preview |
++| `wrong-value`, `unsupported` | the setting does not exist here, or this browser cannot do it |
++| `not-recording`, `not-paused` | there is nothing to pause, stop or go on with |
++| `not-started` | the browser or the person refused the camera, the microphone or the screen, or it failed. The message says which |
++| `stopped` | the recording was stopped while the page was asking |
++
++## Events on `window`
++
++`tool:ready`, `tool:record:armed`, `tool:record:start`, `tool:record:pause`, `tool:record:resume`, `tool:record:stop`, `tool:error`. Speak only after `tool:record:start`.
++
++## Tried
++
++In Chromium, with a made-up camera, microphone and screen. Not in Safari or Firefox, and not on a phone.
+diff --git site/v0.2.0/app/js-api.js site/v0.2.0/app/js-api.js
+new file mode 100644
+index 0000000..1e1546a
+--- /dev/null
++++ site/v0.2.0/app/js-api.js
+@@ -0,0 +1,139 @@
++/* js-api.js: the control API of the recorder, window.__tool, for a program that drives this page: a test, or an AI agent in the person's browser.
++ * The rules of cl-1.security.semgrep (29 December 2026):
++ *   - it is off, and not on window, until the person turns it on here with a press; this browser keeps that until it is turned off
++ *   - nothing starts by itself: what starts or continues a recording or the camera asks the person first, and a real press on the page answers.
++ *     The browser asks its own question after that
++ *   - it says the state and the time, never the film, its bytes, its address, a picture of it, or a name that the person typed
++ *   - it is a plain object in this tab: no messages between windows, and nothing at all when the page is in a frame (recorder-api.js never comes here)
++ * It presses the same buttons as the person, so there is one state, and what the page shows is what is set.
++ * It is not a wall: a script that runs in this tab can also press buttons or read modules without it. The page says so. */
++import { config, state } from '../engines/sg-recorder/recorder-pipeline.js'
++import { SGA_RECORDER as EV } from '../engines/sg-recorder/recorder-events.js'
++
++const VERSION = 'v0.2.0', KEY = 'video-recorder.js-api'
++const MODES = ['audio', 'camera', 'screen', 'camera+audio', 'screen+audio', 'camera+screen', 'camera+screen+audio', 'viz+audio', 'screen+viz+audio']
++const EVENTS = ['tool:ready', EV.RECORD_ARMED, EV.RECORD_START, EV.RECORD_PAUSE, EV.RECORD_RESUME, EV.RECORD_STOP, EV.ERROR]
++const $ = id => document.getElementById(id)
++const h = (tag, props = {}, ...kids) => { const el = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (k === 'text') el.textContent = v; else el.setAttribute(k, v); el.append(...kids); return el }
++const fail = (code, message) => Object.assign(new Error(message), { code })
++
++let on = false, asking = null, starting = false
++
++// ── What is set, through the buttons of the page ──
++const all = (group, name) => [...$(group).querySelectorAll(`[data-${name}]`)]
++const choices = { vizMode: () => [...$('viz-style-select').options].map(o => o.value), recordingMode: () => all('rec-mode-group', 'value').map(b => b.dataset.value),
++    videoBitsPerSecond: () => all('quality-group', 'value').map(b => Number(b.dataset.value)), layout: () => all('layout-group', 'value').map(b => b.dataset.value), audioSource: () => ['mic', 'screen', 'none'], mode: () => MODES }
++const pick = (group, name, value) => all(group, name).find(b => b.dataset[name] === String(value)).click()
++const useOf = mode => ({ screen: mode.includes('screen'), audio: mode.includes('audio'), cam: mode.includes('camera') ? 'camera' : mode.includes('viz') ? 'viz' : 'none' })
++const supported = mode => !(useOf(mode).screen && !navigator.mediaDevices?.getDisplayMedia) && !(useOf(mode).cam === 'camera' && all('cam-opts', 'cam').find(b => b.dataset.cam === 'camera').title)
++
++function live() { if (!on) throw fail('off', 'The JS API is off. The person turns it on, on this page.') }
++function free() {
++    live(); if (asking) throw fail('busy', 'The page is asking the person already.')
++    if (starting || ['recording', 'paused', 'requesting-permissions'].includes(state.status)) throw fail('busy', 'It records, or it is about to.')
++}
++function set(changes) {
++    free(); if (state.previewStream) throw fail('busy', 'The preview is on. Stop it first.')
++    if (changes === null || typeof changes !== 'object') throw fail('wrong-value', 'setConfig takes an object.')
++    for (const [k, v] of Object.entries(changes)) {          // everything is looked at before anything is changed
++        if (!Object.hasOwn(choices, k)) throw fail('wrong-value', `There is no setting ${k}. There are: ${Object.keys(choices).join(', ')}.`)
++        if (!choices[k]().includes(v)) throw fail('wrong-value', `${k} is one of: ${choices[k]().join(', ')}.`)
++    }
++    const mode = changes.mode ?? config.mode, use = useOf(mode), sound = !use.audio ? 'none' : changes.audioSource ?? (config.audioSource === 'screen' && use.screen ? 'screen' : 'mic')
++    if (!supported(mode)) throw fail('unsupported', `This browser cannot record ${mode}.`)
++    if (use.audio === (sound === 'none') || (!use.audio && (changes.audioSource ?? 'none') !== 'none')) throw fail('wrong-value', `audioSource does not fit ${mode}: with or without sound is part of the mode.`)
++    if (sound === 'screen' && !use.screen) throw fail('wrong-value', 'audioSource screen needs a mode with the screen.')
++    if (changes.layout && changes.layout !== 'landscape' && !(use.screen && use.cam === 'camera')) throw fail('wrong-value', `layout ${changes.layout} needs the screen and the camera.`)
++    if ($('toggle-screen').classList.contains('mode-col__toggle--on') !== use.screen) $('toggle-screen').click()
++    pick('cam-opts', 'cam', use.cam); pick('audio-opts', 'audio', sound)
++    if (changes.vizMode) { $('viz-style-select').value = changes.vizMode; $('viz-style-select').dispatchEvent(new Event('change')) }
++    if (changes.recordingMode) pick('rec-mode-group', 'value', changes.recordingMode)
++    if (changes.videoBitsPerSecond) pick('quality-group', 'value', changes.videoBitsPerSecond)
++    if (changes.layout) pick('layout-group', 'value', changes.layout)
++}
++const getConfig = () => ({ mode: config.mode, audioSource: config.mode.includes('audio') ? config.audioSource : 'none', vizMode: config.vizMode, layout: config.layout, recordingMode: config.recordingMode, videoBitsPerSecond: config.videoBitsPerSecond })
++
++function getStatus() {
++    live(); const running = state.status === 'recording' || state.status === 'paused'
++    const paused = state.pausedDurationMs + (state.status === 'paused' && state.lastPausedAt ? Date.now() - state.lastPausedAt : 0)
++    return { status: asking ? 'asking' : state.status, durationMs: Math.max(0, Math.round(running ? Date.now() - state.startedAt - paused : state.durationMs || 0)) }
++}
++
++// ── The question before anything starts ──
++/** What would be recorded, in words of ours: a word that a script chose, such as the name of the recording, never stands in the question. */
++function what() {
++    const use = useOf(config.mode), l = []
++    if (use.screen) l.push('the screen, window or tab that you choose'); if (use.cam === 'camera') l.push('your camera')
++    if (use.audio) l.push(config.audioSource === 'screen' ? 'the sound of what you share' : 'your microphone')
++    return l.length < 2 ? l.join('') : `${l.slice(0, -1).join(', ')} and ${l.at(-1)}`
++}
++/** Asks, and runs go() inside the person's own press: a browser opens its list of screens only then. */
++function ask(title, does, yes, go) {
++    return new Promise((done, no) => {
++        const before = document.activeElement, stay = h('button', { type: 'button', class: 'rec-btn rec-btn--dl-primary', id: 'vr-ask-no', text: 'Not now' }), start = h('button', { type: 'button', class: 'rec-btn rec-btn--dl', id: 'vr-ask-yes', text: yes, disabled: '' })
++        const off = h('button', { type: 'button', class: 'rec-btn rec-btn--dl', id: 'vr-ask-off', text: 'Turn the JS API off' })
++        const d = h('dialog', { class: 'vr-dialog', id: 'vr-ask', 'aria-labelledby': 'vr-ask-title', 'aria-describedby': 'vr-ask-text' }, h('h2', { id: 'vr-ask-title', text: title }),
++            h('p', { id: 'vr-ask-text', text: `A script in this tab asks for it, through the JS API. It would ${does} ${what()}.` }), h('div', { class: 'vr-row' }, stay, start, off))
++        let over = false
++        const end = () => { if (over) return false; over = true; asking = null; d.close(); d.remove(); before?.focus?.(); return true }
++        const refuse = (code, message) => { if (end()) no(fail(code, message)) }
++        asking = { refuse }
++        setTimeout(() => { start.disabled = false }, 600)          // so that a press meant for something else, a moment before, does not answer
++        start.addEventListener('click', e => { if (e.isTrusted && end()) done(go()) })
++        stay.addEventListener('click', () => refuse('declined', 'The person said: not now.'))
++        off.addEventListener('click', () => turn(false))
++        d.addEventListener('cancel', e => { e.preventDefault(); refuse('declined', 'The person said: not now.') })
++        document.body.append(d); d.showModal(); stay.focus()
++    })
++}
++/** Presses a button of the page, and waits for the event that says it happened, or for the one that says it did not. */
++function press(id, event) {
++    return new Promise((done, no) => {
++        const end = () => { window.removeEventListener(event, good); window.removeEventListener(EV.ERROR, bad); starting = false }
++        const good = () => { end(); done(on ? getStatus() : {}) }, bad = e => { end(); no(fail('not-started', String(e.detail?.message ?? 'It did not start.'))) }
++        window.addEventListener(event, good); window.addEventListener(EV.ERROR, bad); starting = true; $(id).click()
++    })
++}
++
++const tool = Object.freeze({
++    name: 'video-recorder', version: VERSION,
++    getStatus, getConfig: () => { live(); return getConfig() },
++    setMode: ({ mode } = {}) => { set({ mode }); return getConfig() },
++    setConfig: changes => { set(changes); return getConfig() },
++    setRecordingName: ({ name } = {}) => { free(); $('rec-name').value = String(name ?? '').slice(0, 80); $('rec-name').dispatchEvent(new Event('input')); return {} },
++    startPreview: async () => { free(); if (state.previewStream) return getStatus(); if (useOf(config.mode).cam !== 'camera') throw fail('wrong-value', `There is no preview for ${config.mode}: it needs the camera.`); return ask('Open the preview?', 'open', 'Open it', () => press('btn-preview', EV.PREVIEW_START)) },
++    stopPreview: () => { live(); if (state.previewStream) $('btn-preview').click(); return getStatus() },
++    startRecording: async () => { free(); return ask('Start recording?', 'record', 'Start recording', () => press('btn-record', EV.RECORD_START)) },
++    pauseRecording: () => { live(); if (state.status !== 'recording') throw fail('not-recording', 'It does not record.'); $('btn-pause').click(); return getStatus() },
++    resumeRecording: async () => { live(); if (asking) throw fail('busy', 'The page is asking the person already.'); if (state.status !== 'paused') throw fail('not-paused', 'It is not paused.'); return ask('Go on recording?', 'go on recording', 'Go on', () => press('btn-pause', EV.RECORD_RESUME)) },
++    stopRecording: async () => {
++        live(); if (state.status !== 'recording' && state.status !== 'paused') throw fail('not-recording', 'It does not record.')
++        asking?.refuse('stopped', 'The recording was stopped.')
++        await press('btn-stop', EV.RECORD_STOP); return { status: state.status, durationMs: Math.round(state.durationMs) }
++    },
++    meta: Object.freeze({ getMethods: () => Object.keys(tool).filter(k => typeof tool[k] === 'function'), getEvents: () => [...EVENTS], getVersion: () => VERSION, getChoices: () => { live(); return Object.fromEntries(Object.entries(choices).map(([k, f]) => [k, [...f()]])) } }),
++})
++
++// ── On and off ──
++const box = h('input', { type: 'checkbox', id: 'vr-api-on' }), sign = h('span', { class: 'vr-api-sign', id: 'vr-api-sign', text: 'JS API on' })
++function turn(to, keep = true) {
++    on = to; box.checked = to; sign.hidden = !to
++    if (keep) try { if (to) localStorage.setItem(KEY, 'on'); else localStorage.removeItem(KEY) } catch {}          // a browser that keeps nothing: on for this visit only
++    if (to) { Object.defineProperty(window, '__tool', { value: tool, configurable: true, writable: false }); window.dispatchEvent(new CustomEvent('tool:ready', { detail: { tool: tool.name, version: VERSION } })) }
++    else { delete window.__tool; asking?.refuse('off', 'The person turned the JS API off.') }
++}
++
++/** The switch at the end of the controls, and the sign in the head of the page. */
++export function initJsApi() {
++    box.addEventListener('click', e => { if (!e.isTrusted) e.preventDefault() })          // the person's press, not a script's
++    box.addEventListener('change', e => { if (e.isTrusted) turn(box.checked); else box.checked = on })
++    document.querySelector('.ctrl-panel').append(h('details', { class: 'ctrl-options', id: 'vr-api' }, h('summary', { class: 'ctrl-options__summary', text: 'JS API' }), h('div', { class: 'ctrl-options__body' },
++        h('label', { class: 'vr-api-switch' }, box, h('span', { text: 'Let scripts in this tab use the recorder' })),
++        h('p', { class: 'vr-note', text: 'For a program that drives this page: a test, or an AI agent in your browser. While it is on, any script that runs in this tab can see whether it records and for how long, change the settings, pause and stop.' }),
++        h('p', { class: 'vr-note', text: 'It starts nothing without your press, and it does not hand over the film. This browser remembers your choice until you turn it off here.' }),
++        h('p', { class: 'vr-note' }, 'It is ', h('code', { text: 'window.__tool' }), '. ', h('a', { href: './SKILL.md', target: '_blank', rel: 'noopener', text: 'How a program uses it' })))))
++    sign.hidden = true; document.querySelector('.vr-head h1').append(' ', sign)
++    window.addEventListener('storage', e => { if ((e.key === KEY || e.key === null) && e.newValue !== 'on' && on) turn(false, false) })          // turned off in one tab: off in all of them
++    let kept = false; try { kept = localStorage.getItem(KEY) === 'on' } catch {}
++    turn(kept, false)
++}
+diff --git site/v0.1.0/app/recorder-api.js site/v0.2.0/app/recorder-api.js
+index 852366a..ad0e89d 100644
+--- site/v0.1.0/app/recorder-api.js
++++ site/v0.2.0/app/recorder-api.js
+@@ -1,6 +1,6 @@
+ /* recorder-api.js: ours, in place of their en-gb/video-recorder/api/recorder-api.js (Issues__Send #416, security round 118). The same calls for the
+  * controls, with these differences:
+- *   - no control API on window: SgToolApi and its registry are not loaded, and the controls get a plain object
++ *   - SgToolApi and its registry are not loaded, and the controls get a plain object. The control API on window is js-api.js, and it is off until the person turns it on
+  *   - no upload, no token and no hand-off to other tools: a recording is saved, and nothing is sent (ui-recording-tab.js)
+  *   - the page does not run inside a frame
+  *   - pagehide stops every track and recorder. Not visibilitychange: recording another tab is the point of the tool
+@@ -8,6 +8,7 @@
+ import { config, state, startPipeline, stopPipeline, pausePipeline, resumePipeline, startPreview, stopPreview, resetPipeline } from '../engines/sg-recorder/recorder-pipeline.js'
+ import { init as initShell } from '../ui/ui-shell.js'
+ import { unsaved } from './ui-recording-tab.js'
++import { initJsApi } from './js-api.js'
+ import '../engines/sg-recording-size/sg-recording-size.js'          // their manifest loader loaded these two; we import them
+ import '../engines/sg-video-player/sg-video-player.js'
+ 
+@@ -38,4 +39,5 @@ else {
+     window.addEventListener('pagehide', stopEverything)
+     window.addEventListener('beforeunload', e => { if (state.status === 'recording' || state.status === 'paused' || [...unsaved].some(el => el.isConnected)) { e.preventDefault(); e.returnValue = '' } })          // a closed tab is a recording let go
+     await initShell(state, config, api, emit)
++    initJsApi()
+ }
+diff --git site/v0.1.0/app/recorder.css site/v0.2.0/app/recorder.css
+index 5680e40..7c40ecc 100644
+--- site/v0.1.0/app/recorder.css
++++ site/v0.2.0/app/recorder.css
+@@ -60,3 +60,12 @@ body { display: flex; flex-direction: column; }
+ .vr-dialog .rec-btn { flex: 1 1 8rem; min-height: 44px; }
+ .vr-framed { padding: 14px; font-size: 16px; }
+ .vr-framed a { color: #7dd3fc; }
++
++/* the JS API (js-api.js): its switch, and the sign while it is on */
++.vr-api-switch { display: flex; gap: 10px; align-items: center; min-height: 44px; font-size: 14px; cursor: pointer; }
++.vr-api-switch input { width: 20px; height: 20px; flex: 0 0 auto; accent-color: #0f766e; }
++#vr-api .vr-note { font-size: 13px; }
++#vr-api a { color: #7dd3fc; }
++.vr-api-sign { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid #fbbf24; border-radius: 4px; color: #fbbf24; font-weight: 600; }
++.vr-api-sign[hidden] { display: none; }
++.vr-dialog .rec-btn:disabled { opacity: 0.6; cursor: default; }
+diff --git site/v0.1.0/engines/sg-recorder/recorder-pipeline.js site/v0.2.0/engines/sg-recorder/recorder-pipeline.js
+index 26b23db..4ed3315 100644
+--- site/v0.1.0/engines/sg-recorder/recorder-pipeline.js
++++ site/v0.2.0/engines/sg-recorder/recorder-pipeline.js
+@@ -303,8 +303,7 @@ export async function startPreview() {
+         _dispatchOnWindow(SGA_RECORDER.PREVIEW_START, {
+             hasVideo: true,
+             mode:     config.mode,
+-            stream,
+-        });
++        });          // our change (v0.2.0): the stream of the camera is not in the event, ui-shell.js reads it from the state
+     } catch (err) {
+         state.lastError = err.message;
+         _dispatchOnWindow(SGA_RECORDER.ERROR, { step: 'preview', message: err.message });
+diff --git site/v0.1.0/files.json site/v0.2.0/files.json
+index c18ae7c..7e3a2b3 100644
+--- site/v0.1.0/files.json
++++ site/v0.2.0/files.json
+@@ -1,16 +1,18 @@
+ {
+- "version": "v0.1.0",
++ "version": "v0.2.0",
+  "licence": "Apache-2.0",
+  "source": [
+   "https://github.com/the-cyber-boardroom/SGraph-AI__Tools at a905a5cae8498d3f104234353b229c4c5c0af6e5, Video Recorder v0.1.64",
+-  "https://github.com/SGit-AI/SGit-AI__Website__Send at 76b8140a93eb87c7b0a52085ad6b10f80ca5b7e7, taken/video-recorder"
++  "https://github.com/SovereignWebsite/Site__Tool__Video-Recorder, v0.1.0 and what changed since"
+  ],
+  "sha256": {
++  "SKILL.md": "ef4b15e2517b7881ebae928e1bd37a3a2cc5aa89bf554fe1392911061930c869",
+   "api/recorder-events.js": "ac2b8803f302348ac0959ae575ce335ffe892d41eb74093f544befec624b113d",
++  "app/js-api.js": "a166cdbb04c7ee619990b8df88d072e46516d383172a190c3e9c0f43d2c05f98",
+   "app/known.js": "4b63514bb7796c118207c54e3fa6568040a7706fecdde6695463181663df8bcf",
+   "app/markup.js": "c1cf1b677bd831628e95e436ecfbf8bc2cc2d430ba6bf4eb05dced9171d85e87",
+-  "app/recorder-api.js": "928aba09e8eb1a47e3de11a2ba696b417cf05e4184ef3d683f66ef431ba855d9",
+-  "app/recorder.css": "c5061a00c25f92c81d2c8462d2d9d812d43bc6446e43ecec206c1ec078ae52f5",
++  "app/recorder-api.js": "5ad612f83b1e01c7cfa48fd775f904d48b40a758afeceb4aa710e7fb1afad89c",
++  "app/recorder.css": "9e4953d299d60cccfd471f446027bf9331596c2884ece926dd01213523601670",
+   "app/sg-component.js": "dfb898f65f5f4e96211ce86c5e11c06d48724b9bdf21da54628c1f2f560933c2",
+   "app/ticker-worker.js": "25ddd92a6f760809fecdbb030c19ae68fff8d672f6cbd2d5c97f578b54558fbd",
+   "app/ui-recording-tab.js": "adae980aa068faf24e64702466d04567ec8f531c2eebe57f676bde500ef205aa",
+@@ -24,17 +26,17 @@
+   "engines/sg-recorder/merge-infographic.js": "f9f54a3fb9d69e3dfbe18cae0e1dd6b122757bbcebcc82bc8691244908705308",
+   "engines/sg-recorder/merge-vertical.js": "5c1cef04d6f8e7863f0c6183f0410421009def86e6722bcf0afb71294399f996",
+   "engines/sg-recorder/recorder-events.js": "df36934c6bce1e986e8ad6d6af22bf8e5d1b925a7145add30f424f15c01abdbd",
+-  "engines/sg-recorder/recorder-pipeline.js": "b302b7c1df623b6f43251574743e32e6bd75220476854cac9990ea18ec2b5d5e",
++  "engines/sg-recorder/recorder-pipeline.js": "b11f004546a5bd45634060e9c6077cb64be68b9a19ec70e0f6d2bf05705d56a6",
+   "engines/sg-recorder/recorder-state.js": "6238dda8c4b177085d0c43cee75691eff6885ffa08318f6b0468ed80794e435b",
+   "engines/sg-recording-size/sg-recording-size.js": "8f211cdf5167a304524fc73cfcb49f4f629e58971eb0b01255b858d24fcea88f",
+   "engines/sg-video-player/sg-video-player.js": "62b2459a67ab0b918be5b0601f15fa59ddc0183e4ec1f1395460efcc92283291",
+   "engines/sg-video-recorder/sg-video-recorder.js": "273c1f52e35e73d765103e39a2fa33313706c772d956ad97bfaf7419974c8ecb",
+-  "index.html": "16fbfd1fe5706e6fe74d06b5851283b6716f84b64c8c4710cb6b212bf8b39a72",
++  "index.html": "e72d4914844fa1d3647cd3b49445f34010db081e9c03a8b2091ce86c5ae0cee3",
+   "styles/controls.css": "80cb65ff61ea425d15ef4d98052340d170de3f160509c8867cdedd272af1387d",
+   "styles/preview.css": "b85e9e299379d528c346c5aad1658cd5920973abba2ef080de4fd4f92ee581a2",
+   "styles/recorder.css": "db1cd760437b32bba1d5872acb9ab03e90856720ec85cbb6fdf4f48805f05f18",
+   "ui/ui-controls.js": "2fd14de317f5abb6e47e2ead012dabd07c176a03afc24d9e8db9d4ea5de87c61",
+   "ui/ui-rec-indicator.js": "aab61bb0604fbb14902057a48b77c54219ec54102a8db8effd194984bd8c467f",
+-  "ui/ui-shell.js": "693e73d38dc13c5411330532cf52c9237e30fee5a937b939fbc3577beabe3c5d"
++  "ui/ui-shell.js": "171ac0a5b9af58c50211e4f98d2c9c82b1f57aec209f59d4f2b935d65ec63779"
+  }
+ }
+diff --git site/v0.1.0/index.html site/v0.2.0/index.html
+index 708ac38..06ac88d 100644
+--- site/v0.1.0/index.html
++++ site/v0.2.0/index.html
+@@ -10,7 +10,7 @@
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="Video Recorder">
+ <meta property="og:locale" content="en_GB">
+-<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.1.0/">
++<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.2.0/">
+ <meta property="og:title" content="Video Recorder: screen, camera and sound, in your browser">
+ <meta property="og:description" content="Record your screen, your camera and sound in the browser, and save the film on your device. Nothing is uploaded, and there is no account.">
+ <meta property="og:image" content="https://video-recorder.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
+diff --git site/v0.1.0/ui/ui-shell.js site/v0.2.0/ui/ui-shell.js
+index 8e26456..76c2a18 100644
+--- site/v0.1.0/ui/ui-shell.js
++++ site/v0.2.0/ui/ui-shell.js
+@@ -267,7 +267,7 @@ function _initPreviewTab(el, state, config, layout) {
+     _showOnly('placeholder');
+ 
+     window.addEventListener(SGA_RECORDER.PREVIEW_START, (e) => {
+-        const { stream, hasVideo } = e.detail ?? {};
++        const { hasVideo } = e.detail ?? {}, stream = state.previewStream;          // our change (v0.2.0)
+         if (stream && hasVideo) {
+             pregameVideo.srcObject = stream;
+             pregameVideo.play().catch(() => {});

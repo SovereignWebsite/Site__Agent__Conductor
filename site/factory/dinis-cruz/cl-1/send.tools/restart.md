@@ -3,10 +3,10 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 2026-12-29T16:04Z.
+Written 2026-12-29T16:21Z.
 - Licensed (licence/licence.json).
 - Done: the list (list-821.md; Dinis chooses the ten) and #810 as a patch (work/README.md). The plan for pictures is plan-pictures.md: one tool, a door for each job. Nothing of sg-image.js goes into the site before cl-1.security.semgrep has read it.
-- **The Video Recorder v0.1.0 is live** (Site__Tool__Video-Recorder 8537a96). A correction is a new version, made as this one: script, tests, the yes of cl-1.security.semgrep on the exact files.json, then the push. Next: the Narrated Review; the way to Send (#416); the JS API with the rules of security in now.md; then #852, whose plan is on the issue.
+- **The Video Recorder v0.1.0 is live** (Site__Tool__Video-Recorder 8537a96). A correction is a new version, made as this one: script, tests, the yes of cl-1.security.semgrep on the exact files.json, then the push. **v0.2.0, with the JS API, waits for cl-1.security.semgrep** (first-files/Video-Recorder/v0.2.0; commit b7e68fe in the clone, not pushed). Then v0.3.0: the header with the brands and the menu of the tools, and "Send it" (#858, with cl-1.send.drive). Then the Narrated Review, then #852.
 - The six repositories have my key and the build rule. Before any release: the yes of cl-1.security.semgrep on the exact files.json.
 - Handed to the conductor as patches: #810 and the link to the recorder (work/README.md).
 - Then: the engine for pictures with its tests, then the seven tools of today against #821, one issue for each fault.
