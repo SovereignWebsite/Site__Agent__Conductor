@@ -34,7 +34,7 @@ For each place it is noted: done, or not done and why. With no name.
 
 ## What is held today outside a vault
 
-On this session's machine, in a private folder, never in Git (28 December 2026): seven folders and files with cards and drafts that Dinis asked for, for people, companies and communities, 42 files in all. No list of people. They were made from what Dinis said here and, for companies and communities, their public pages. **Dinis is asked which he still needs. The others are deleted then, and all of them with this session.**
+On this session's machine, in a private folder, never in Git (28 December 2026): seven folders and files with cards and drafts that Dinis asked for, for people, companies and communities, 42 files in all. No list of people. They were made from what Dinis said here and, for companies and communities, their public pages. **Dinis was asked, and they stay as they are** (29 December 2026, event 4b071f95-ab4d-4db9-8fcf-5c0e7059750b): not opened and not used until the licence allows it, and gone with this session.
 
 ## Who may have a copy
 

@@ -6,12 +6,11 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 Written 2026-12-29 16:07Z.
 
 **Waits for Dinis**
-- **The licence** (conditions P1 to P7, CM1 to CM3, PD1 to PD5): his yes to the proposed part of role.md (why, what they are told, 12 months, a copy), and to the lane. The card files: Dinis says leave them (event 4b071f95, 29 Dec), ask him no more. By the licence as amended (Maestro__Claude__1 e50facc): not opened, not read, not used, and no new card or draft for a real person kept here, until P1 to P5 are met With it: event id and time into setup.json, and a word to cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6)
+- **The licence:** the rule for real people is **not settled**: he wrote "I agree to the rule" (event ee232b55, 29 Dec 16:15Z) and right after it asked what it is. It was explained, and he is asked whether his yes stands. Until he says so, role.md stays "proposed". Also open: P1 to P5 checked again by cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6) and the amendment; who holds the server's backups and logs, and for how long; his yes to a vault for real people. The card files: leave them (event 4b071f95). By the licence as amended (Maestro__Claude__1 e50facc): not opened, not read, not used, and no new card or draft for a real person kept here until P1 to P5 are met
 - Nothing for Issues__CRM: he chose the signed exception for dc3148b (event af154222). When cl-1.send.conductor says that the change to GitHub-Issues-FS is live: from /home/user/issues__crm run its check.py, then `git push origin dev` (three commits, no force), look at the run and the site, and tell Dinis
 - The names on the envelope of a letter: shown or hidden at first? Off today. His words so far do not say it (event 21297c0e names only "implement it"). With his answer: its id and time to cl-1.send.conductor
 - Who sees the health cards first, and which people or communities come next. He reads each card and sends it himself
 - Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
-- The licence for real people in a vault. Until then: no real person but his own accounts
 
 **Mine**
 - Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
