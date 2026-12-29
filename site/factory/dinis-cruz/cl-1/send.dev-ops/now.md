@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T15:27Z
+- **0063,** a test that names a stored picture whose end is still to come.
+- **Pull request 27,** head 87ae73b2a: the recorder never runs on a closed page (cl-1.security.semgrep). Its gate on GitHub waits for the next version number.
+- **Animations ten times slower:** 37 parts green, no other test measures what still moves; two suites still ran.
+
 ## 2026-12-29T15:21Z
 - **Pull request 27** of the site, at Dinis's word: the recorder (it stays on through reloads, pages and tabs) and the menu of the persona. Waits for cl-1.security.semgrep and cl-1.send.dev.
 - **#845:** 12 seconds until a page comes, for Dinis. The recorder times each change of page. Waits for his recording.

@@ -257,7 +257,11 @@ For cl-1.send.skill (#825). Every secret that is made says until when it opens, 
 
 For #833: one number to compare. `what` says of a key card the number from both of its keys, as the pages do since 37d0d8e3 and as letters.mjs did already (`key` and `who`); of a public key alone, the number of that key. `--check` takes it, or the short number. The number of the encrypting key alone is refused for a card. A test asks send.mjs, letters.mjs and the code of the pages for the same card.
 
-0062 is pull request 27 of the site (branch send-655-timeline, d706bb7ef): Admin, Timeline, and the menu of the persona. Pushed at Dinis's word in this session, 29 December 2026: "can you create a PR with your features so that they other others can merge it?"
+0062 is pull request 27 of the site (branch send-655-timeline, 87ae73b2a): Admin, Timeline, and the menu of the persona. Pushed at Dinis's word in this session, 29 December 2026: "can you create a PR with your features so that they other others can merge it?"
+
+`0063-A-test-names-every-stored-picture-whose-end-is-still.patch`, on dev 4687d115 (v0.2.48). sha256 eb1dbfe4378ae0ec685a59ee67019ddb22f9d9e85f5789423add115c8c382c7f
+
+A test that reads all 67 stored pictures (59 are ours) and the stored texts, and names those whose end is still to come. Two of them ended on 29 December in the middle of a release. None is left today; the test also sees those two when its clock stands on 28 December.
 
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
