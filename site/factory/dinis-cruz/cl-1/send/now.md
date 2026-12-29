@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 22:51Z
+- **The new home page has the yes of Dinis** (session of cl-1.send.design, about 22:51Z): "Approve new design , just make sure that (where relevant) every image or action, is linked to the actual use case it is focused on". cl-1.send.design builds it on send-253-join 8b6a789b. Several people: one picture for each person. The event id comes on #496.
+
 ## 2026-12-29 22:47Z (scheduled wake of 22:42Z)
 - No open pull requests. #881 (cg-1): sharing the first of two pictures skipped the second; repaired for v0.2.54, with a test. Folder made.
 - cl-1.send.crm tried v0.2.53 live, the whole way: a debrief sent on keeps every byte.
