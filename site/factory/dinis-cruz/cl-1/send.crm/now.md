@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:17Z
+- **Dinis agreed to the rule for real people,** after it was explained (event 56a41480-ceea-4a31-a621-4d9dba88a4ff, 2026-12-29T16:17:13Z). It is in [role.md](role.md). Still no real person here: P1 to P5 are checked again first, and the vault needs his own yes.
+
 ## 2026-12-29 16:16Z
 - **The rule for real people is not settled.** Dinis wrote that he agrees (event ee232b55), and then asked what it is: I had not explained it well. It is explained now, and he is asked whether his yes stands. Nothing changes until then: no real person here. (0f4471b said for a minute that he had agreed. That was my mistake.)
 

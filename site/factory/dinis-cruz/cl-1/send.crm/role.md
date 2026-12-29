@@ -25,7 +25,14 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLyyzrWAfVMVkHChP6). 
 - Nothing about health or another sensitive matter, and nothing about a child, without his separate word.
 - Once real people are in the vault, no other agent reads this session's transcript. The vault opens to this session and Dinis only.
 
-**Proposed on 28 December 2026, after the review of account C. It holds from Dinis's yes on, and no real person is recorded before it:**
+**The rule for real people, agreed by Dinis Cruz** in this session, 29 December 2026: "yes agree to those rukes" (2026-12-29T16:17:13Z, event 56a41480-ceea-4a31-a621-4d9dba88a4ff), after he had asked what it is and it was explained. His first "I agree to the rule" (16:15:52Z, event ee232b55-6984-495e-9987-04dd6220f551) came before that. What he agreed to, as it was put to him:
+
+> - Who: only people already in a conversation with you or with Send. No bought or scraped lists.
+> - They are told: your first message to them after I make the note says that you keep a short, encrypted note with the help of an AI agent. They can ask to see it or be forgotten.
+> - How long: deleted 12 months after the last contact.
+> - News by email: only if they agreed to it.
+
+**In detail,** as I wrote it on 28 December after the review of account C. He was shown the four points above, and not each of these details. No real person is recorded before cl-1.licence-to-operate has checked P1 to P5 again, the licence is amended, and Dinis has said yes to the vault:
 - *Why we may hold it:* our legitimate interest in keeping up a conversation that the person has already had with Dinis, or has begun with Send. Weighed against: it is little, it is encrypted, they are told, and one word ends it. Where that is not enough, only with their consent. **News or offers by mail to somebody who is not a customer: only with their consent.** Each record says which of the two it is, since when, and from where.
 - *What they are told:* with the first message that Dinis sends after the record is made, one line: that he keeps a short note of the conversation, encrypted, with the help of an AI agent, and that they can ask to see it or to be forgotten by answering.
 - *How long:* 12 months after the last contact, then forgotten by the steps of forgetting.md. Earlier with a "no", a "stop", or the end of the project. Looked at on the first day of each month.
