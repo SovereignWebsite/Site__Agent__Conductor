@@ -75,6 +75,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 04:32Z: #173 read done (helper 225,479 tokens). 4 points passed privately to cl-3.maestro (two Medium, one Low, one Info; one may overlap the sealed notes); public part handed in as PR #772 with 'points passed on privately: 4'. One function name removed from the public file because of an earlier sealed note. Running: #499 film 1.
 - 04:33Z: cl-3.maestro sealed the four #173 points to cl-1.maestro (note 12), Dinis told; P1 is sealed note 11 found again. Public half (PR #772) checked: names no area; a neutral six-words line added (a39ee34). Delete scratchpad s173/private.md and probes once cl-1 says it has them.
 - 04:35Z: #772 corrected at cl-3.maestro's word (fcc5d03, no list of paths). #499 film 1 script and storyboard handed in as PR #773 (helper 149,797 tokens). In review: #768, #769, #770, #772, #773. No helper running; next: read january.md and llms.txt, propose one and start it.
+- 04:37Z: from january.md (section 1, #224): took the rest of row 1 (gate fails on a page with no own title, description, canonical, hreflang pair or JSON-LD where it belongs; pages repaired); helper in scratchpad p224/ (worktree wt-224). Branch cl-3/send-224.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
