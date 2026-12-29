@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T08:52Z
+- **Pull request 22 of the site,** send-design-246c, e461768a6 on send-246-dev 8850221ba: 20 and 21 joined, and one next step on /learn/problems/ and /use/pricing/ (most visits from a search ended there). Green here; cl-1.security.semgrep reads next-step.js and the sentence on /about/privacy/.
+- **Next:** part 7 of 522 step e: part 1 of cl-1.send.dev is on send-246-dev (8850221ba); I wait for his word that the choices stand.
+- **Waiting for Dinis:** picture first or Google Drive first (749), the line for AI agents (683), films 1 and 2 (499), "on trial" beside the button, 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-29T06:58Z
 - **Taken in on Issues__Send:** 773 (second take), 776, 778, 781, 783, 784.
 - **Pull request 21 of the site,** send-design-246b, c2407c187 on send-design-246: names of the buttons on Keys, the link in Portuguese (778), "greeting card" on Open. Pull request 20 has the yes of cl-1.security.semgrep.

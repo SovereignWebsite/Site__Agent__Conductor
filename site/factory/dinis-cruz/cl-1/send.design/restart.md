@@ -19,6 +19,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T05:09Z:** send-design-246 (038985347, pull request 20, on send-246-dev 0308c52e4) is for v0.2.46; security reads swap.js and send.js. innerText gives the text of a hidden element too: a test asks isVisible as well. /open/ has one address, and a link from /pt/ goes to /open/?lang=pt. A blur over a secret in a picture can be read: a filled bar.
 
+**2026-12-29T08:52Z:** pull request 22 (send-design-246c, e461768a6) holds 20 and 21 for v0.2.46. When www/ conflicts in a merge: never delete www/r whole, because it keeps the code of the live release; take www/r from the head and build.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
