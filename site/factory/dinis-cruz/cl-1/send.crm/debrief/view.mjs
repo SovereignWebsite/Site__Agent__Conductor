@@ -3,6 +3,7 @@
 import { open as openParcel, fingerprint } from './parcel.js';
 import { plain, look, kind } from './both.js';
 const $ = (i) => document.getElementById(i), TD = new TextDecoder(), WORD = { live: 'Live', waits: 'Waits', next: 'Next', blocked: 'Blocked' };
+document.head.append(Object.assign(document.createElement('meta'), { httpEquiv: 'Content-Security-Policy', content: "frame-src 'none'" }));   // a page out of a picture cannot take its frame to another address
 const el = (t, a = {}, ...k) => { const { data, ...p } = a, e = Object.assign(document.createElement(t), p); if (data) Object.assign(e.dataset, data); e.append(...k.flat().filter((x) => x || x === 0)); return e; };
 const str = (x, n = 900) => (typeof x === 'string' ? x : typeof x === 'number' ? String(x) : '').replace(/[\u202a-\u202e\u2066-\u2069\u200e\u200f]/g, '').slice(0, n), list = (x, n = 60) => (Array.isArray(x) ? x.filter((y) => y && typeof y === 'object').slice(0, n) : []);
 const state = (s) => (Object.hasOwn(WORD, s) ? s : 'next'), tag = (s) => el('span', { className: 'tag', data: { s: state(s) } }, WORD[state(s)]);
@@ -41,7 +42,7 @@ function check(p, who) {
 async function show({ bytes, p, get, D, who }) {
   const V = $('view'), step = p.steps[0]?.step ?? {}, cover = url(bytes, 'image/png'), when = D && !Number.isNaN(Date.parse(D.at)) ? new Date(D.at) : null, st = state(D?.status);
   const old = when ? Math.floor((Date.now() - when) / 36e5) : 0, age = !when ? '' : old < 1 ? 'less than an hour old' : old < 48 ? `${old} hours old` : `${Math.floor(old / 24)} days old`;
-  const parts = D ? [['now', 'Now', now(D)], ['since', 'What happened', since(D)], ['slides', 'Slides', await slides(D, get)], ['files', 'Files', files(bytes, p)]] : [['files', 'Files', files(bytes, p)]];
+  const parts = D ? [['now', 'Now', now(D)], ['since', 'What happened', since(D)], ['slides', 'Slides', await slides(D, get)], ['files', 'Files', files(bytes, p, who)]] : [['files', 'Files', files(bytes, p, who)]];
   const tabs = el('div', { className: 'tabs', role: 'tablist' }), panes = parts.map(([id, name, node]) => { const b = el('button', { type: 'button', id: `t-${id}`, onclick: () => pick(id) }, name); b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', `p-${id}`); tabs.append(b); const s = el('section', { id: `p-${id}`, hidden: true }, node); s.setAttribute('role', 'tabpanel'); s.setAttribute('aria-labelledby', `t-${id}`); return s; });
   tabs.setAttribute('aria-label', 'The parts of the debrief');
   const pick = (id) => { for (const [x] of parts) { const on = x === id, b = V.querySelector(`#t-${x}`); b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; V.querySelector(`#p-${x}`).hidden = !on; } };
@@ -81,13 +82,13 @@ async function slides(D, get) {
   return out.length ? out : [el('p', {}, 'There are no slides in this one.')];
 }
 
-function files(bytes, p) {
+function files(bytes, p, who) {
   const here = el('div'), save = (name, b, type = 'application/octet-stream') => { const a = el('a', { href: url(b, type), download: name.split('/').at(-1) }); a.click(); };
   async function see(f) {
     const b = await f.take(), e = end(f.name), t = TYPE[e], title = el('h3', { tabIndex: -1 }, str(f.name, 200)); let n;
     if (t?.startsWith('image/')) n = el('div', { className: 'stage' }, el('img', { src: url(b, t), alt: str(f.name, 200) }));
     else if (t?.startsWith('video/')) n = el('div', { className: 'stage' }, el('video', { src: url(b, t), controls: true, playsInline: true }));
-    else if (/^html?$/.test(e)) { n = el('iframe', { title: str(f.name, 200) }); n.setAttribute('sandbox', 'allow-scripts'); n.srcdoc = `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:; form-action 'none'; base-uri 'none'">${TD.decode(b)}`; }          // no origin, no network, no storage
+    else if (/^html?$/.test(e)) { n = el('iframe', { title: str(f.name, 200) }); n.setAttribute('sandbox', p.whole && who === 'known' ? 'allow-scripts' : ''); n.srcdoc = `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:; form-action 'none'; base-uri 'none'">${TD.decode(b)}`; }          // no origin, no network, no storage; scripts only from a signer that this site knows
     else n = el('pre', { className: 'text', tabIndex: 0 }, TD.decode(b).slice(0, 2e5));
     here.replaceChildren(title, n); title.focus({ preventScroll: true }); here.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }

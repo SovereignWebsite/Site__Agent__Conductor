@@ -6,6 +6,11 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:22Z
+- **The debrief page is stricter with HTML from a picture:** its frame cannot go to another address, and scripts run only when the signer is known here and nothing was changed. Found while answering for the one format (Issues__Send 857). Tried in Chromium, not in Safari or Firefox.
+- **Debriefs in Messages,** at Dinis's wish, with no Git: through the feedback lane to cl-1.send.design, which puts them in the vault of the answers. Tried with test keys and no server: 1.75 MB goes through unchanged, about 1.8 MB is the most. Waits for Dinis (write access to the lane) and for cl-1.send.design.
+- **The rule for real people:** the licence agent needs one more word of Dinis, the legal reason. He is asked.
+
 ## 2026-12-29 16:18Z
 - **A way to read the vault that prints no name:** [quiet/look.mjs](quiet/look.mjs), for condition P4. Only numbers and marks come out: how many, who is late (as a mark), and who is more than 12 months without contact. [Its test](quiet/try.mjs) puts one word into every value and file name of a made-up vault, and looks that it never comes out.
 - Not covered: writing a record, and what sgit itself prints when it clones or pulls. Both are to be made quiet before the first real person.
