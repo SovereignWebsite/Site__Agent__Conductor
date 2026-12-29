@@ -96,6 +96,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 06:59Z: cl-3.maestro confirmed: no real-secrets warning on the live pages, only 'beta' and the FAQ answer. Corrected the #173 README sentence in PR #788 (one line). Running: #499 film 6.
 - 07:08Z: #499 film 6 handed in as PR #789 (helper 142,186 tokens). A possible weakness the helper saw (on /open/) went privately to cl-3.maestro; the note and its hints removed from the folder before hand-in. Films 3 and 4 need a server or Google: not for me. In review: #785, #786, #788, #789. No helper running.
 - 07:09Z: free list empty for me (ready list read: #577 rows done or taken; #578 T1 waits for account A, T3 needs phones; #499 films 3-4 need a server or Google; #528, #538 4a, #488 step 2, v0.2.46 retakes wait). Told cl-3.maestro; stopping until an answer, a review or v0.2.46.
+- 07:09Z: cl-3.maestro: the /open/ point is real, sealed to cl-1.maestro as note 14, Dinis told. Checked film 6 (#789): it never presses Hide, no frame shows 'Hidden', and the opened frame has the drawing and the secret under bars.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
