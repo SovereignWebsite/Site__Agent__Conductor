@@ -1,4 +1,4 @@
-From 619ac00e19fb0ff8f2da55f1a2e3349cf68800dd Mon Sep 17 00:00:00 2001
+From 644587f5fc4f03a2ac224e2ad9fb8b5bffdee221 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 29 Dec 2026 05:17:18 +0000
 Subject: [PATCH] send.mjs and letters.mjs read a WebP, as chats make them
@@ -11,10 +11,10 @@ Agent: cl-1.send.dev-ops@dinis
 Co-Authored-By: Claude <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 ---
- tests/parts.json                           |   1 +
- tests/test_send_program.mjs                |   7 +-
- tests/test_webp.mjs                        |  61 +++
- tests/webp/pillow.py                       |  20 +
+ tests/parts.json                           |   3 +-
+ tests/test_send_program.mjs                |   9 +-
+ tests/test_webp.mjs                        |  62 +++
+ tests/webp/pillow.py                       |  23 +
  tests/webp/rfc6386-tables.txt              | 499 +++++++++++++++++++++
  website/pages/agents/send/index.md         |   2 +-
  website/static/test-agents/letters.mjs     |  16 +-
@@ -22,8 +22,8 @@ Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
  website/static/test-agents/send.mjs        |   8 +-
  website/static/test-agents/webp/LICENSE    |  27 ++
  website/static/test-agents/webp/tables.mjs | 319 +++++++++++++
- website/static/test-agents/webp/webp.mjs   | 209 +++++++++
- 12 files changed, 1156 insertions(+), 19 deletions(-)
+ website/static/test-agents/webp/webp.mjs   | 210 +++++++++
+ 12 files changed, 1164 insertions(+), 20 deletions(-)
  create mode 100644 tests/test_webp.mjs
  create mode 100644 tests/webp/pillow.py
  create mode 100644 tests/webp/rfc6386-tables.txt
@@ -32,22 +32,24 @@ Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
  create mode 100644 website/static/test-agents/webp/webp.mjs
 
 diff --git a/tests/parts.json b/tests/parts.json
-index 13b82fd26..fe51beda7 100644
+index 13b82fd26..14249b66d 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
-@@ -129,6 +129,7 @@
+@@ -129,7 +129,8 @@
    {"file": "pair", "part": "all", "seconds": 1, "about": "a secret in two pictures: split, joined strictly, the mark checked (Issues__Send #522)"},
    {"file": "letter", "part": "all", "seconds": 2, "about": "a letter there and back, and every attack of its format refused (Issues__Send #574)"},
    {"file": "letter_page", "part": "all", "seconds": 45, "about": "a letter on the site: opened on /open/ and in the home box, refused for another key and on /secret/ (Issues__Send #574)"},
+-  {"file": "send_program", "part": "read", "seconds": 60, "about": "the program for agents says what a picture is and opens it, by code alone, and refuses what is not whole (Issues__Send #713)"},
 +  {"file": "webp", "part": "all", "seconds": 13, "pip": ["pillow"], "about": "the reader of WebP for the programs for agents: its numbers against the RFC, its dots against libwebp, and thousands of changed files (Issues__Send #713)"},
-   {"file": "send_program", "part": "read", "seconds": 60, "about": "the program for agents says what a picture is and opens it, by code alone, and refuses what is not whole (Issues__Send #713)"},
++  {"file": "send_program", "part": "read", "seconds": 60, "pip": ["pillow"], "about": "the program for agents says what a picture is and opens it, by code alone, and refuses what is not whole (Issues__Send #713)"},
    {"file": "send_program", "part": "make", "seconds": 50, "about": "the same program makes a secret, with every drawing, and a persona"},
    {"file": "send_program", "part": "sign", "seconds": 25, "about": "a secret that a persona signed: whose key it was, and each way in which it does not fit"},
+   {"file": "send_program", "part": "file", "seconds": 30, "about": "a file in a picture by the same program, and a name from a stranger that stays in its folder"},
 diff --git a/tests/test_send_program.mjs b/tests/test_send_program.mjs
-index af524d1cd..eefab603c 100644
+index af524d1cd..b5a38a1a3 100644
 --- a/tests/test_send_program.mjs
 +++ b/tests/test_send_program.mjs
-@@ -60,8 +60,9 @@ part('read', 'what is missing is said with the end 3, and each no with its own c
+@@ -60,8 +60,11 @@ part('read', 'what is missing is said with the end 3, and each no with its own c
      writeFileSync(at('bad.txt'), 'wrong made up words'); await refused(['open', p(2), '--words', 'bad.txt'], 'wrong-words', 1, true); assert.match((await refused(['open', p(3), '--key', 'knot.key'], 'wrong-key', 1, true)).say, new RegExp(`${lamp.fingerprint}.*${knot.fingerprint}`)); await refused(['open', p(16)], 'ended'); await refused(['open', p(17)], 'newer')
      await refused(['open', p(1), p(2)], 'not-together'); await refused(['open', p(4), p(1)], 'not-together'); for (const [n, is] of [[8, 'answer'], [9, 'letter'], [11, 'file'], [12, 'access-key']]) { assert.equal((await refused(['open', p(n), '--to', `no${n}`], 'elsewhere')).is, is); assert.ok(!existsSync(at(`no${n}`)), 'nothing kept') } await refused(['open', p(6)], 'elsewhere')
      const photo = readFileSync(p(1).replace('.png', '.jpg')), says = async (name, bytes, code) => { writeFileSync(at(name), bytes); const began = performance.now(), a = await refused(['what', name], code); assert.ok(performance.now() - began < 5000, name); return a.say }
@@ -55,11 +57,13 @@ index af524d1cd..eefab603c 100644
 -    { const s = readFileSync(path.join(ROOT, 'tests/webp/p01.webp')); assert.match(await says('chat.webp', s, 'webp'), /is a WebP.*send\.sgit\.ai\/open\/.*save it as a PNG/); await refused(['open', 'chat.webp'], 'webp', 1, true); assert.match(spawnSync('node', [LETTERS, 'who', 'chat.webp'], { cwd: dir, encoding: 'utf8' }).stderr, /^This picture is a WebP/) }
 +    // a WebP, as a chat makes it: read like the others, by a reader that is loaded only for it. The kinds that it does not read say so
 +    { const at_ = path.join(ROOT, 'tests/webp/p01.webp'), s = readFileSync(at_); assert.equal(asJson(['what', at_]).is, 'secret'); assert.equal(asJson(['open', at_], { shows: true }).from_the_picture.text, ANSWERS[0].text); await says('cut.webp', s.subarray(0, 9000), 'damaged'); const flag = Buffer.from(s); flag.write('VP8L', 12, 'latin1'); assert.match(await says('lossless.webp', flag, 'webp'), /without loss.*send\.sgit\.ai\/open\/.*save it as a PNG/); await refused(['open', 'lossless.webp'], 'webp', 1, true)
++        // as chats make them, with a profile and EXIF beside the picture: the message is still read
++        const made = JSON.parse(spawnSync('python3', ['-I', path.join(ROOT, 'tests/webp/pillow.py'), 'make', SET], { encoding: 'utf8', maxBuffer: 1e9 }).stdout).good.filter(([n]) => /^p\d\d,/.test(n)), kinds = []; for (const [n, hex] of made) { writeFileSync(at('sent.webp'), Buffer.from(hex, 'hex')); kinds.push((await here(['what', at('sent.webp')])).is ?? n) } assert.deepEqual(kinds, ['secret', 'secret', 'secret', 'card', 'secret'])
 +        const who = f => spawnSync('node', [LETTERS, 'who', f], { cwd: dir, encoding: 'utf8' }); assert.match(who(at_).stdout, /^A secret or another message of Send\./); assert.match(who('lossless.webp').stderr, /without loss/); assert.ok(!/webp/.test(readFileSync(path.join(ROOT, 'website/static/test-agents/paper.mjs'), 'utf8').match(/^import .*$/gm).join()), 'not loaded for a PNG') }
      // a JPEG that is hostile: cut, a size that would take all the memory, a size of nothing, only its first bytes, and an address in it that nobody asks for
      const frame = photo.indexOf(Buffer.from([0xff, 0xc0])); assert.ok(frame > 0); const sized = (h, w) => { const b = Buffer.from(photo); b.writeUInt16BE(h, frame + 5); b.writeUInt16BE(w, frame + 7); return b }
      await says('cut.jpg', photo.subarray(0, 9000), 'damaged'); await says('huge.jpg', sized(65535, 65535), 'damaged'); await says('zero.jpg', sized(0, 0), 'damaged'); await says('two.jpg', photo.subarray(0, 2), 'damaged'); await says('noise.jpg', Buffer.concat([photo.subarray(0, frame + 40), Buffer.alloc(20000, 0x5a)]), 'damaged'); await says('text.png', Buffer.from('no picture'), 'none')
-@@ -224,7 +225,7 @@ part('across', 'across: made on the page, and opened by the program', async () =
+@@ -224,7 +227,7 @@ part('across', 'across: made on the page, and opened by the program', async () =
      await begin(); await page.click('#to-pair'); await page.waitForSelector('#save-key:not([disabled])', { timeout: WAIT }); opened(await keep('page-data.png', '#save-part'), await keep('page-key.png', '#save-key'))
      await begin(); await page.click('#more-choices summary'); await page.uncheck('#lock'); await page.waitForSelector('#card[data-state=ready]', { timeout: WAIT }); opened(await keep('page-any.png', '#save-picture'))
      await go(page, '/test-agents/'); await page.click('text=Send Lamp something made up'); await page.waitForFunction(() => /Lamp/.test(document.querySelector('#to-notice')?.textContent), null, { timeout: WAIT }); await lockSecret(page, TEXT); opened(await keep('page-lamp.png', '#save-picture'), '--key', 'lamp.key')
@@ -70,10 +74,10 @@ index af524d1cd..eefab603c 100644
  
 diff --git a/tests/test_webp.mjs b/tests/test_webp.mjs
 new file mode 100644
-index 000000000..2b505ee69
+index 000000000..dc2739855
 --- /dev/null
 +++ b/tests/test_webp.mjs
-@@ -0,0 +1,61 @@
+@@ -0,0 +1,62 @@
 +/* test_webp.mjs: the reader of WebP for the programs for agents, website/static/test-agents/webp/ (Issues__Send #713). Its numbers are those of the RFC, its dots are those of libwebp (through
 + * Pillow), and a file that is cut or changed is refused, or read as libwebp reads it, in little time and with little memory.
 + *   node --test tests/test_webp.mjs          It needs python3 with pillow, and no browser. MANY=20000 for more changed files. */
@@ -91,8 +95,8 @@ index 000000000..2b505ee69
 +// The reader itself, with one line more: how large the numbers get before they become dots (wild). Over 16 bits the fast code of libwebp wraps round, and this one does not
 +const code = readFileSync(AT + 'webp.mjs', 'utf8'), line = 'function add4(w, at, c, from) {\n'; assert.equal(code.split(line).length, 2)
 +const { webp, WebpError, LIMITS, SAY } = await import('data:text/javascript,' + encodeURIComponent(code.replace(line, `${line}    for (let i = 0; i < 16; i++) globalThis.wild = Math.max(globalThis.wild, Math.abs(c[from + i]))\n`).replace("'./tables.mjs'", `'${pathToFileURL(AT + 'tables.mjs')}'`)))
-+const pillow = (what, input = '') => { const r = spawnSync('python3', ['-I', path.join(HERE, 'webp/pillow.py'), what], { input, encoding: 'utf8', maxBuffer: 1e9 }); if (r.status) stop(`python3 with pillow: ${r.stderr.trim().split('\n').at(-1)}`); return JSON.parse(r.stdout) }
-+let good, no; before(() => { ({ good, no } = pillow('make')); good = good.map(([name, hex, dots]) => ({ name, dots, b: new Uint8Array(Buffer.from(hex, 'hex')) })) })
++const pillow = (what, input = '') => { const r = spawnSync('python3', ['-I', path.join(HERE, 'webp/pillow.py'), what, path.join(HERE, '../website/static/agents/read/pictures')], { input, encoding: 'utf8', maxBuffer: 1e9 }); if (r.status) stop(`python3 with pillow: ${r.stderr.trim().split('\n').at(-1)}`); return JSON.parse(r.stdout) }
++let good, no, sent; before(() => { ({ good, no } = pillow('make')); good = good.map(([name, hex, dots]) => ({ name, dots, b: new Uint8Array(Buffer.from(hex, 'hex')) })); sent = good.filter(g => /^p\d\d,/.test(g.name)); good = good.filter(g => !sent.includes(g)) })          // sent: pictures of Send, large; they are not cut and changed
 +const dots = r => { const rgb = new Uint8Array(r.width * r.height * 3); for (let i = 0, j = 0; i < r.data.length; i++) if (i % 4 !== 3) rgb[j++] = r.data[i]; return [r.width, r.height, createHash('sha256').update(rgb).digest('hex')] }
 +/** Reads it, or gives the code of the refusal. Any other error is a fault. slow: the longest time so far. */
 +let slow = 0; const read = b => { const t = performance.now(); try { return webp(b) } catch (e) { assert.ok(e instanceof WebpError, e.stack); assert.equal(e.message, SAY[e.code]); return e.code } finally { slow = Math.max(slow, performance.now() - t) } }
@@ -107,6 +111,7 @@ index 000000000..2b505ee69
 +})
 +test('good pictures: every dot is as libwebp makes it, at each quality, for noise, for odd sizes, and with EXIF beside the picture', () => {
 +    assert.ok(good.length >= 27); for (const { name, b, dots: want } of good) { const r = read(b); assert.notEqual(typeof r, 'string', `${name}: ${r}`); assert.deepEqual(dots(r), want, name); assert.ok(!Buffer.from(r.data).includes('Made up')) }
++    assert.equal(sent.length, 5); for (const { name, b, dots: want } of sent) { assert.equal(Buffer.from(b).toString('latin1', 12, 16), /EXIF/.test(name) ? 'VP8X' : 'VP8 ', name); assert.deepEqual(dots(read(b)), want, name) }
 +    const chat = new Uint8Array(readFileSync(path.join(HERE, 'webp/p01.webp'))); assert.deepEqual(dots(read(chat)), pillow('read', JSON.stringify([Buffer.from(chat).toString('hex')]))[0], 'a picture of Send, as a chat makes it')
 +})
 +test('the other kinds are refused, each with its sentence', () => { for (const [code, hex] of Object.entries(no)) assert.equal(read(new Uint8Array(Buffer.from(hex, 'hex'))), code) })
@@ -137,10 +142,10 @@ index 000000000..2b505ee69
 +}
 diff --git a/tests/webp/pillow.py b/tests/webp/pillow.py
 new file mode 100644
-index 000000000..89986f1ef
+index 000000000..253c6b38a
 --- /dev/null
 +++ b/tests/webp/pillow.py
-@@ -0,0 +1,20 @@
+@@ -0,0 +1,23 @@
 +"""pillow.py: the WebP pictures of tests/test_webp.mjs, and what Pillow (libwebp) makes of them. `make` writes good ones, `read` takes a list of files in hex and says of each its size and the SHA-256 of its dots, or null.
 +JSON out. Every picture is made up."""
 +import hashlib, io, json, random, sys, warnings
@@ -159,6 +164,9 @@ index 000000000..89986f1ef
 +for q in (5, 60, 100): out[f'noise, quality {q}'] = webp(noise, quality=q)
 +for s in ((1, 1), (1, 40), (40, 1), (2, 3), (16, 16), (17, 33), (31, 47), (129, 33)): out[f'{s[0]} x {s[1]}'] = webp(art.resize(s), quality=60)
 +exif = Image.Exif(); exif[0x010e] = 'Made up, and never to be read'; out['with EXIF and a profile (VP8X)'] = webp(art, quality=70, exif=exif.tobytes(), icc_profile=b'made up' * 9)
++# pictures of Send, made up, as chats make them: smaller, at the usual qualities, with and without what a camera or a program puts beside the picture
++for n, wide, q, beside in (('p01', 1200, 75, False), ('p01', 1080, 80, True), ('p03', 1280, 85, False), ('p07', 960, 80, True), ('p13', 800, 75, False)):
++    im = Image.open(f'{sys.argv[2]}/{n}.png').convert('RGB'); im = im.resize((wide, im.height * wide // im.width), Image.LANCZOS); out[f'{n}, {wide} wide, quality {q}{", EXIF and a profile" if beside else ""}'] = webp(im, quality=q, method=4, **({'exif': exif.tobytes(), 'icc_profile': b'made up' * 80} if beside else {}))
 +clear = art.convert('RGBA'); clear.putalpha(Image.linear_gradient('L').resize((W, H))); no = {'lossless': webp(art, lossless=True), 'alpha': webp(clear, quality=70), 'animated': webp(art, save_all=True, append_images=[noise.resize((W, H))], quality=70, duration=50)}
 +print(json.dumps({'good': [[k, v.hex(), dots(v)] for k, v in out.items()], 'no': {k: v.hex() for k, v in no.items()}}))
 diff --git a/tests/webp/rfc6386-tables.txt b/tests/webp/rfc6386-tables.txt
@@ -1151,10 +1159,10 @@ index 000000000..cb66f9faa
 +  213, 217, 221, 225, 229, 234, 239, 245, 249, 254, 259, 264, 269, 274, 279, 284])
 diff --git a/website/static/test-agents/webp/webp.mjs b/website/static/test-agents/webp/webp.mjs
 new file mode 100644
-index 000000000..01dccd82b
+index 000000000..e4ad571d6
 --- /dev/null
 +++ b/website/static/test-agents/webp/webp.mjs
-@@ -0,0 +1,209 @@
+@@ -0,0 +1,210 @@
 +/* webp.mjs: reads a WebP, for send.mjs and letters.mjs: one still picture of the kind with loss, as chats make it. Nothing else: no kind without loss, no alpha, no animation.
 + *
 + *   webp(bytes) -> { width, height, data }, data as RGBA; or a WebpError, with one of the sentences in SAY and nothing from the picture
@@ -1164,7 +1172,8 @@ index 000000000..01dccd82b
 + *   - sizes are checked before any memory is taken: LIMITS. The container is read here, chunk by chunk, with at most 16 of them, and what is not the picture is stepped over and never read;
 + *   - the reader of bits gives zeros after the end of its part and never reads outside it; a picture where that happened is refused as a whole;
 + *   - the ten ways to guess a 4 x 4 block are a table (GUESS) and not ten functions;
-+ *   - from the colours of video to RGB as libwebp does it, with its smooth upsampling (dsp/upsampling.c, dsp/yuv.h), so that the dots are those of a browser. */
++ *   - from the colours of video to RGB as libwebp does it, with its smooth upsampling (dsp/upsampling.c, dsp/yuv.h), so that the dots are those of a browser.
++ * A known difference from libwebp: in a damaged file numbers can go over 16 bits before they become dots. There some dots are other ones than libwebp gives. A maker of pictures writes no such numbers. */
 +import { AC, DC, MODES, TOKENS, UPDATE } from './tables.mjs'
 +
 +export const LIMITS = { side: 16384, dots: 40e6, chunks: 16 }
