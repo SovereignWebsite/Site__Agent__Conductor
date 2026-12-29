@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-29 02:45Z: wake; the last attacker read of 1.1.2
+- Wake 02:23Z. 1.1.2 (#736) taken in; semgrep: yes on paper; cl-1 and semgrep invited one last round. PR 760: nothing lets money through, no false "checked"; three lockouts of Ana (two with Drive access only, through Ana's own device Owner.saw(); one with a copied key and a one-second freshness). Fixes given. Comment on #660 corrected to name 760.
+
 ## 2026-12-29 00:30Z: wake; 731 taken in; waiting on semgrep for 1.1.2
 - Wake 00:23Z. PR 731 taken in (dev cb18525). cl-4's 1.1.2 (#736, open) closes all 17 of my attack tests; cl-1 wants semgrep to read it before I try again. No other free task fits (722 taken; site tasks need the site repository, refused for this account). Stopped.
 
