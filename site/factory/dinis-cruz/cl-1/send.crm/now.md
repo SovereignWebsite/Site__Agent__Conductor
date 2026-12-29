@@ -6,6 +6,11 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:32Z
+- **Issues__CRM is pushed,** with the exception that Dinis allowed (event 60126c0b in cl-1.send.conductor's session). The site there now uses the version of the rules that knows it.
+- **Arrows on the slides,** at his wish: on the picture, at least 46 pixels, also on the whole screen, and the arrow keys work as soon as the tab is open.
+- **Begun:** a debrief that is dropped on send.sgit.ai opens there. A patch for v0.2.51.
+
 ## 2026-12-29 16:28Z
 - **Dinis answered debrief 1 on its page and pasted the answers here.** "this worked really well". He wants it in Messages, through the feedback lane and the vault: [the plan, in eight parts](requests/2026-12-29__debriefs-in-messages.md).
 - **Notes on every item** of a debrief, at his wish, with "Give me the link" and "Tell me more". A slim bar holds all answers and notes, over all tabs.
