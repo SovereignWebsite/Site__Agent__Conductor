@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:e4582bd09c61b5f7",
     "note": "A session key: it ends with this session."
   },
-  "state": "key and area pushed; the plan waits for Dinis; not licensed yet",
+  "state": "the plan waits for Dinis; the issues repository is prepared, not pushed; not licensed yet",
   "waiting_on": [
     {
       "what": "his yes to the plan (plan.md)",
@@ -28,15 +28,10 @@
       "since": "2026-12-29T22:52Z"
     },
     {
-      "what": "the licence",
+      "what": "the licence; two reviews from account C are missing",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-29T22:52Z"
-    },
-    {
-      "what": "what of F-0044 can be used again",
-      "who": "account B, through cl-1.maestro@dinis",
-      "since": "2026-12-29T22:56Z"
     }
   ],
-  "updated": "2026-12-29T23:29Z"
+  "updated": "2026-12-29T23:32Z"
 }

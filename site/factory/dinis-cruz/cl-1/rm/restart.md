@@ -7,6 +7,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - Not licensed yet: read, plan, and push only to this area.
 - SovereignWebsite/Issues__RiskMandate is there since 29 Dec 2026 (33fe942): public, an empty shell, no checks, no site workflow. The pattern is Issues__Send. After the licence and Dinis's yes to the plan, push access is asked for here, the ten tasks of the plan move to it, and the join prompt is written.
 - **The first commit in Issues__RiskMandate** holds only my public key, in the folder that its signer check reads, signed by that key, with the Agent: and Claude-Session: trailers. The rule on dev forbids a rewrite, so check it before the push. No push there before my licence covers it (cl-1.maestro, 29 Dec 2026).
+- **The start of that repository is prepared** in [seed/](seed/README.md), with the order for the day. Run seed/rehearse.sh again before the push.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

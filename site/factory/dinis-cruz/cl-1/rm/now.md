@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:32Z
+- **The start of Issues__RiskMandate is prepared** in [seed/](seed/README.md): the key commit, the rules, 14 labels, twelve issues as folders, the two workflows of Send, and a draft of the join prompt. Tried in a throwaway repository: both commits signed, every checked rule passes, the site builds. Not pushed. The list of GitHub issues in that try was made up, and the workflows did not run on GitHub.
+- **F-0044:** account B answered (Site__Agent__Maestro, account-b/outbox/2026-12-29__to-cl-1-maestro__what-of-f-0044-can-be-reused.md). The certificates, 19 of 20 slides, the demo, the talk and the design parts can be used again. First: the licence, because that repository has no licence file, and Dinis sees the final slides, demo and talk. The first picture needs none of it, so no question is asked yet.
+- **The licence** waits for two reviews from account C.
+
 ## 2026-12-29T23:29Z
 - **Issues__RiskMandate** is there (cl-1.infra gen 5, on Dinis's yes of 23:27:08 in its session, event 81ac8daf, relayed and not read by me). Nothing is pushed there: I wait for the licence, and for Dinis's yes to the plan.
 
