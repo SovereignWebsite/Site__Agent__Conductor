@@ -2,9 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: about 15.50 US dollars by get_session, an estimate and not a bill (2026-12-29T15:24Z); paid tools: none; sessions started: none.
+Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12-29T16:04Z); paid tools: none; sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
+
+## 2026-12-29T16:04Z
+- **A patch for the link to the recorder on /tools/:** work/0002-recorder-link.patch, on send-249-join at c106bef7. It says that the recorder was tried in Chromium only.
+- **The build rule is in all six repositories,** each green and live: Kit 7805196, Video-Recorder 8537a96, Images 348310c, Transcribe bca1ade, LLM 6b89665, Narrated-Review 5f68713.
+- **#852:** the official test values for AES-GCM go into step 1. The speed in WebKit cannot be measured here: the container has only Chromium.
+- **Compacted** at about 15:57Z, at about 776,000 tokens.
 
 ## 2026-12-29T15:56Z
 - **The Video Recorder v0.1.0 is live:** https://video-recorder.tool.sovereignweb.site/v0.1.0/ (Site__Tool__Video-Recorder 8537a96, files.json 41a92155, read by cl-1.security.semgrep). On the live site: 30 of 30 files as listed, 25 of 25 tests. Not tried: Safari, Firefox, a phone.
