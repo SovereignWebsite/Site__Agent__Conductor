@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "658 is live in v0.2.40. The list of files is in v0.2.41. 661 part 1 is handed in",
+  "state": "Personas in Google Drive (605 E) are built on send-drive-persona, on the word of Dinis. Security reads",
   "waiting_on": [
     {
       "what": "his word in this session that cl-1.send.drive has this lane (licence condition DR1)",
@@ -32,8 +32,13 @@
       "what": "the choice of a design for the files (657): what the list says first",
       "who": "Dinis Cruz",
       "since": "2026-12-28T14:40Z"
+    },
+    {
+      "what": "the reading of send-drive-persona",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-29T14:37Z"
     }
   ],
-  "updated": "2026-12-28T16:14Z",
+  "updated": "2026-12-29T14:37Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }

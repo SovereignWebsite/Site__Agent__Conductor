@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T14:37Z
+- **Dinis, here, 14:25:53 UTC, event 40da3f2d-03b2-4902-bb20-5b9fe242c4e8: "Use the shared one",** to a Google project of its own for personas in Drive or the shared one, after the risk was said to him. Then: "since I'm also using this (for now) to create and test the entire GDrive workflow".
+- **Built:** branch send-drive-persona of the site, on send-247-join 0157ead8. Personas in Google Drive are switched on, with a Start of their own. The risk stands beside the buttons, on the security page and on the privacy page.
+- **Repaired on the way:** a sign-in after a persona is made or brought in on /login/drive/ is kept with that persona; a time from a wrong clock no longer wins for ever.
+- **Waiting:** security on the branch; the release; then Dinis tries it on two devices.
+
 ## 2026-12-28T16:14Z
 - **v0.2.40 is live** since about 16:07 UTC, with #658. Looked at: the sites are named in both languages, the privacy page has its part, and /google/ reaches no address of Google.
 - **The list of files** is joined in v0.2.41 (send-241-join eba687ab). Security reads it there. No branch of my own.
