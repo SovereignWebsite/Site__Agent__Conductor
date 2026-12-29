@@ -4,12 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
-## 2026-12-29T06:00Z
+## 2026-12-29T05:17Z
 - **WebP:** the reader of our own is written, work/0054 for v0.2.47, with cl-1.security.semgrep. 0051 (the sentence) is for v0.2.46.
 - **Names, for v0.2.46:** 0052 and 0053 lie sealed in work/sealed/. agent.py and agent.mjs need nothing. send.mjs and letters.mjs wait for name-rule.mjs and key-card.mjs of cl-1.send.dev.
 - **Waiting:** v0.2.45 for Dinis; Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
 
-## 2026-12-29T05:15Z
+## 2026-12-29T04:58Z
 - **Names:** the table and the cases are made, for the plan of cl-1.send.dev. They wait for a yes to five points, and for the word if they may stand in this public home before v0.2.46.
 - **WebP:** work/0051, a true sentence, with cl-1.security.semgrep. A decoder of our own for v0.2.47 if they can read it well (plan.md).
 - **/open/ with no connection:** the list of what a card, a letter and a signed secret still ask for is with cl-1.send.dev: 51 KB for all.
