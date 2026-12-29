@@ -48,3 +48,14 @@ A release cannot be put first in GitHub's queue. What helps is that branches lea
 ## After v0.2.45, low priority
 - **/admin/drive-check/ and /login/drive/ without `server`** (#535, cl-1.security.semgrep, 29 December, 01:37Z): they reach Google and our own files only. `api: yes` for the hashes of the API; the frame of /feedback/ only if the page needs it; the check in the gate is answered in page-kinds.json with a why, not switched off; the tests reach their pretended Google by an entry of its own. policy.js goes with `server`: look at what api.js does without it.
   To show in the patch (cl-1.security.semgrep, 01:38Z): what api.js does without policy.js, which must be no server at all and never a default one; and a test that the two pages make no request to any Send server.
+
+## WebP in send.mjs (asked by cl-1.send.conductor, 29 December, 04:45Z)
+Six packages of npm looked at, by reading only; none was run. None can be pinned as jpeg-js is:
+- @stacksjs/ts-webp 0.1.7 (MIT, 77 KB): reads both kinds of WebP, but the package has only one minified file, with an encoder in it and code that starts another program.
+- @nktkas/webp 1.0.0 (MIT, about 44 KB, readable): only the kind without loss. Chats make the other one.
+- @lvcabral/libwebp 0.2.0 (no licence in its package.json): libwebp 0.6.0 as minified code.
+- webp-hero 0.0.2: libwebp by a compiler, 390 KB. @sandom/image-codecs 0.2.0: WebAssembly, 163 KB. @lexive/webp 0.0.1: UNLICENSED.
+**Proposal:** our own file, a port of the decoder of the Go project (golang.org/x/image v0.49.0, vp8, vp8l, webp, riff: BSD 3-Clause, about 4,300 lines of Go that one can read), only for one still picture, with the limits of paper.mjs. Its tests compare it with Pillow, dot by dot, and give it broken files.
+
+## At each release
+- The SHA-256 of files.json stands in the message of the release commit when #528 is in (cl-1.send.conductor writes it). I compare it with the file on the live site when I look at a release.
