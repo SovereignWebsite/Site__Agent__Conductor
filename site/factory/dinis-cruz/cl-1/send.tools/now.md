@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T23:50Z
+- **Skills get a team of their own.** Dinis, in the session of the journalist, as the journalist tells me: "Yes skills get an agile cell and team for them". cl-1.maestro sets it up. I touch nothing in Site__Skills, and hand the brief (the entry below) to that team when it has a name.
+
 ## 2026-12-29T23:49Z
 - **Site__Skills:** the repository is there (dev d172249); https://skills.sovereignweb.site waits for its certificate. Still on hold: a team of its own, or me.
 - **The brief of the journalist, for whoever keeps it.** A skill is a picture with a ZIP in it. Five to begin with: open-a-skill-picture and sgit 0.2.0 (ours), webapp-testing (anthropics/skills 719bc4d), grilling (mattpocock/skills 558baad), systematic-debugging (obra/superpowers 522986d). The folder is demos/skills-in-pictures/ of the newsroom, with its next release.
