@@ -32,7 +32,7 @@
     "1. The lane: a) cl-1.send.usage@dinis holds the control key and looks after the use of Send; b) the ambassador or outreach session does, as Dinis also said on 23 December, and this session ends.",
     "2. The key: a) save the control key as it is, in the environment \"SG-Send usage control\" that only this session uses, with tools that refuse every call but the few in role.md; b) first have a narrower key made, for access keys and metrics only. That needs a change in the service, and this waits for it.",
     "3. A ceiling: the most free transfers in a day, and the most data in a day. No cost for each transfer or GB is in a file that we have read.",
-    "4. Access keys as pictures (event 1cb4b171): a first batch of 10 keys with 5 uses each, for 30 days, so at most 50 transfers. After the 30 days this agent ends what is left. They go into one private vault that only Dinis and this session can open. A leaked one is ended on his yes. a) yes, as written; b) other numbers; c) not yet."
+    "4. Access keys as pictures (event 1cb4b171): a first batch of 10 keys with 5 uses each, for 30 days, so at most 50 transfers. The service keeps no end date for a key, so this agent ends what is left itself after day 30. They go into one private vault that only Dinis and this session can open. A leaked one is ended on his yes. a) yes, as written; b) other numbers; c) not yet."
   ],
   "recommendation": "1a. 2b, the narrower key first, if the wait is no trouble; or else 2a. 3: Dinis's number for each day is the ceiling until a cost is known. 4a, after 1 to 3.",
   "quote": "No paid tools and no new session. Free transfers cost the service storage and bandwidth; the cost is not known to us.",
@@ -42,5 +42,5 @@
     "https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/send.usage",
     "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG"
   ],
-  "updated_at": "2026-12-28T15:05Z"
+  "updated_at": "2026-12-29T15:11Z"
 }
