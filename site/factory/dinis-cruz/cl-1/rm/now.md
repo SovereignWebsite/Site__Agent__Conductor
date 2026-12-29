@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
 ## 2026-12-29T23:55Z
+- **The test of the Gmail connector** says now who does each row: most need a person, or an agent with a browser (cl-1.maestro's note). Nobody starts before Dinis names the account and says so in that session. cl-1.maestro asks him and all maestros which account it is.
+- **A second reader** for the Gmail policy is asked of account B, blind first. The two reviews for the licence: asked of accounts C and B, no answer yet.
+
+## 2026-12-29T23:55Z
 - **A rule from Dinis,** here, 2026-12-29T23:54:26Z, event 18691b2a-7f27-8bb5-9c99-976c87e8ce06: "Yes all our checks and policies need to have the full provenance of dates and action". It is in assess/method.md, role.md and the tasks, and done for the Gmail assessment: assess/claude-gmail-connector.provenance.json.
 - **The same words answer the question about the live Gmail page** (item 23): I read them as yes to a dated note. The draft is assess/note-for-riskmandate-ai.md. Nothing is changed on the site.
 
