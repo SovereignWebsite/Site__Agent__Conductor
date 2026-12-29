@@ -76,6 +76,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 04:33Z: cl-3.maestro sealed the four #173 points to cl-1.maestro (note 12), Dinis told; P1 is sealed note 11 found again. Public half (PR #772) checked: names no area; a neutral six-words line added (a39ee34). Delete scratchpad s173/private.md and probes once cl-1 says it has them.
 - 04:35Z: #772 corrected at cl-3.maestro's word (fcc5d03, no list of paths). #499 film 1 script and storyboard handed in as PR #773 (helper 149,797 tokens). In review: #768, #769, #770, #772, #773. No helper running; next: read january.md and llms.txt, propose one and start it.
 - 04:37Z: from january.md (section 1, #224): took the rest of row 1 (gate fails on a page with no own title, description, canonical, hreflang pair or JSON-LD where it belongs; pages repaired); helper in scratchpad p224/ (worktree wt-224). Branch cl-3/send-224.
+- 04:45Z: taken in as 7573ff7: #770 (#528 points 4-5) and #772 (#173 public half). #528: make again on send-246-dev when cl-1 says v0.2.46 has its pages; change the sentence to 'in the message of this release on GitHub' with a link. #173: cl-1 asks for a private report via the site repository's Security tab; outside my reach and an outward action; asked cl-3.maestro (note 12 already sealed). Say 'sent' on #173 only when done.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
