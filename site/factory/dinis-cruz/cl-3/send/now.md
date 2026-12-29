@@ -107,6 +107,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 08:35Z: #291 trust round (own proposal) handed in as PR #799 (helper runs 1, 105,938 tokens, ~5 min). #538 4a: browser test of the one-person path being added (helper at work), for PR #798.
 - 08:42Z: #798 gained two one-person browser tests (5f49cd64; helper runs 1). #224 last row, first part (link previews vs five apps' published rules) handed in as PR #800 (helper runs 1, 119,124 tokens). Open in review: #785, #786, #788, #789, #791, #794, #795, #796, #798, #799, #800.
 - 08:44Z: taken in as 86df460: #788, #791, #794, #798, #799, #800 (answers on #173, #222, #538, #291, #224). Ranked list of ten posted on #291 (8179843093). Words patch (items 3, 5, 6) against send-246-dev in work, helper. Open in review: #785, #786, #789, #795, #796.
+- 09:05Z: taken in: #785 (243d291), #789 (cd94488), #786 (79ab372). #793 repair put into all four storyboards: PR #801 (films 1, 2, 5, 6; no helper). Film 6 retake on v0.2.46: shots 2-5. Words patch helper still at work. Open in review: #795, #796, #801.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
