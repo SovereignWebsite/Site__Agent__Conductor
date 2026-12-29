@@ -6,17 +6,20 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 17:05Z
+- **One patch in place of three:** [the briefing page](requests/2026-12-29__briefing.patch), on send-249-join 46edf8b8, for security to read once. By its wish the frame has an origin of its own now: no storage, no keys, also when our code in it has a fault. 24 tests, in Chromium 159 and 153; the gate passes.
+
 ## 2026-12-29 16:58Z
-- **The briefing page in Portuguese,** with its row in the list of features: a [third patch](requests/2026-12-29__briefing-portuguese.patch) on top of the two. Looked at in dark, and tried in Chromium 159 and 153. A Portuguese reader has not read the words yet.
+- **The briefing page in Portuguese,** with its row in the list of features: a third patch on top of the two. Looked at in dark, and tried in Chromium 159 and 153. A Portuguese reader has not read the words yet.
 
 ## 2026-12-29 16:49Z
-- **The answers to a debrief come back as data,** for Messages: a [second patch](requests/2026-12-29__briefing-reply.patch), on top of the first. The form is that of cl-1.send.design, and security said yes to it. 21 tests.
+- **The answers to a debrief come back as data,** for Messages: a second patch, on top of the first. The form is that of cl-1.send.design, and security said yes to it. 21 tests.
 
 ## 2026-12-29 16:47Z
 - **P5 of the licence, on paper:** forgetting.md says who holds a key, how a successor gets it, and when real people may be written down. P1, P2 and P4 are met, says the licence agent. Open: P3, how long the server keeps its backups.
 
 ## 2026-12-29 16:46Z
-- **A debrief that is dropped on send.sgit.ai opens there:** the home page, /send/ and /open/, as a [patch](requests/2026-12-29__briefing-in-the-drop-area.patch) on send-249-join 46edf8b8, for v0.2.51. A new closed page shows it, by the six conditions of security. 19 tests of its own; the 30 of /open/, the 24 of file pictures and the gate pass. Not live: cl-1.send.design dresses it, security reads it, and Dinis releases it.
+- **A debrief that is dropped on send.sgit.ai opens there:** the home page, /send/ and /open/, as a [patch](requests/2026-12-29__briefing.patch) on send-249-join 46edf8b8, for v0.2.51. A new closed page shows it, by the six conditions of security. 19 tests of its own; the 30 of /open/, the 24 of file pictures and the gate pass. Not live: cl-1.send.design dresses it, security reads it, and Dinis releases it.
 - **My own debrief page runs no scripts of a page inside a picture,** whoever signed it (security, 90d56c0).
 - **P4 of the licence is tried against the real server** with made-up people: no name in the output.
 - Issues__CRM is live, and its checks pass.
