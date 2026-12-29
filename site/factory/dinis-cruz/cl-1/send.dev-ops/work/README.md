@@ -267,6 +267,10 @@ A test that reads all 67 stored pictures (59 are ours) and the stored texts, and
 
 For #855. tools/counted.py, asked by the gate: a row of features.json that names v0.2.50 or later has `counted`, a step of count.js (several with a comma) or "no: " and one sentence why. An old row that brings the feature of a new version needs it too. And /about/privacy/ says each step once, on a line with data-step, in both directions. tests/test_counted.mjs has made-up features.
 
+`0065-A-run-of-the-tests-says-its-Chromium-and-can-run-eac.patch`, on send-249-join 1d03bba9, after 0064. sha256 e5100d48ed1b493827d1a351db242c4984f6cf73425bcb3592b6c1b40c171f2a
+
+The first line of a run says its Chromium, and if GitHub has another one (`chromium` in parts.json; at GitHub a warning says when that number is old). `node tests/run.mjs google --in usual,/opt/pw-browsers/chromium` runs each part once in each browser. Tried on 1d03bba9: google 22 is red in 153 and green in 159, as it was found at GitHub.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

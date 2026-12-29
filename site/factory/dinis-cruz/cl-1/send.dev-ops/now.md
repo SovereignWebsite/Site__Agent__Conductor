@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T16:31Z
+- **0065:** a run of the tests says its Chromium, and can run each part in two of them.
+- **Not explained:** google 7 was red once in 8 runs, on a busy machine: ten seconds for a button that had not come.
+
 ## 2026-12-29T16:12Z
 - **0064,** for #855: the gate asks of every new feature what is counted of it.
 - **Pull request 27:** yes of cl-1.security.semgrep; waits for cl-1.send.dev, the version number and the whole set.
