@@ -10,9 +10,9 @@
 
 ## 0002-recorder-link.patch
 
-On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in it; the tree before the build is 3eebcf63e6254260b35d22657e9a0389a95fd494.
+On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in it; the tree before the build is 95ca3f2de75e6d0072a5141716105e3c27c447c1.
 
-**What changes** (Issues__Send #416): /tools/ has one more link, "Record a video", to https://video-recorder.tool.sovereignweb.site/v0.1.0/. It says "Tried in Chromium only". Two sentences below say why the recorder stands on a site of its own, that its rule allows the page no connection, and that it counts no visit. English and Portuguese. The test of the list of links has the new address.
+**What changes** (Issues__Send #416): /tools/ has one more link, "Record a video", to https://video-recorder.tool.sovereignweb.site/v0.2.0/. It says "Tried in Chromium only". Two sentences below say why the recorder stands on a site of its own, that its rule allows the page no connection, and that it counts no visit. English and Portuguese. The test of the list of links has the new address.
 
 **Checked here:** The parts tools (look), lang (list) and lang_links and the gate pass. Looked at in Chromium: 320 pixels light, 390 dark in Portuguese, 1280 light; nothing is wider than the screen.
 

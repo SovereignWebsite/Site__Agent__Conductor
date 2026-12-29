@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T16:26Z
+- **The Video Recorder v0.2.0 is live, with the JS API:** https://video-recorder.tool.sovereignweb.site/v0.2.0/ (Site__Tool__Video-Recorder 164e594, files.json 9575d7f4, yes of cl-1.security.semgrep). On the live site: 32 of 32 files, 12 of 12 tests of the API, 25 of 25 of the recorder. Chromium only.
+- **The patch for /tools/** (work/0002-recorder-link.patch) links to v0.2.0 now.
+- **Waits for Dinis:** his yes to v0.3.0 (header, "Send it", #858) and to the address of the home of the tools.
+
 ## 2026-12-29T16:21Z
 - **Dinis tried the recorder v0.1.0 himself and it worked** ("Pretty cool"). He records the screen with his camera and his voice.
 - **The Video Recorder v0.2.0 is made, with the JS API, and waits for cl-1.security.semgrep:** first-files/Video-Recorder/v0.2.0/changes.diff against the live v0.1.0; files.json 9575d7f4. Off until the person turns it on; a press for each start; no film through it. 12 of 12 new tests; the 25 of the release pass too (one of them after its own list of what is allowed knew the API).

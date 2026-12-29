@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:7ba5f9555606e595",
     "note": "A session key: it ends with this session."
   },
-  "state": "the Video Recorder v0.1.0 is live; v0.2.0 with the JS API is with security; then the header, the home of the tools and Send it",
+  "state": "the Video Recorder v0.2.0 is live, with its JS API; next the header, the home of the tools and Send it",
   "waiting_on": [
     {
       "what": "the design of a tool page (part 2 of #821)",
@@ -34,6 +34,6 @@
       "since": "2026-12-29T15:56Z"
     }
   ],
-  "updated": "2026-12-29T16:21Z",
+  "updated": "2026-12-29T16:26Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json"
 }
