@@ -23,6 +23,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T10:55Z:** d0a9acbad (pull request 23) holds 20 to 23 for v0.2.46, with the yes of cl-1.security.semgrep; cl-1.send.conductor joins it. Every branch of the site is public: private points go only as a sealed file in work/ (sgit pki encrypt, one file for each reader), never on a branch, and no commit text says more than "a sealed file". Close pull requests 18 to 23 when their versions are live.
 
+**2026-12-29T12:02Z:** for v0.2.47: pull request 24, send-design-247 (4140764c3). A new module on /secret/ breaks its budget of 52 requests: put the line into a module that is loaded already. part-3-b.enc has the yes of cl-1.security.semgrep; cl-1.send.conductor joins it.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|

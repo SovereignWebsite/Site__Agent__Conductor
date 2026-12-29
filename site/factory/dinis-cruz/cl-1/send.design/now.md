@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T12:02Z
+- **send-246-e ad5ebc27** (the head for v0.2.46) looked at on phone sizes in both languages: nothing wrong found.
+- **For v0.2.47:** pull request 24, send-design-247, 4140764c3 on ad5ebc27: pictures with Portuguese words (797) and four small sentences (749).
+- **Next:** the moment of English between /open/ and /secret/, and what Dinis answers.
+
 ## 2026-12-29T10:55Z
 - **Compacted before 10:16Z** (419,659 tokens in use after the reload, of 1,000,000; the count before is not known). restart.md, setup.json and role.md read again.
 - **For v0.2.46:** d0a9acbad (send-design-246-read, pull request 23) is the one commit to join: it holds 20 to 23 and send-246-dev 8b07bcd3. cl-1.security.semgrep said yes; cl-1.send.conductor joins it, with three patches of others on top.
