@@ -13,6 +13,7 @@ Written 2026-12-29 16:07Z.
 - Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
 
 **Mine**
+- P4 of the licence: read the vault only with quiet/look.mjs (key of the marks: /root/.sw-secret/marks.key). Still to make: writing a record, and sgit clone and pull, with no name in the output
 - Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
 - Read first: https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md
 - Film and pictures are live at send.sgit.ai/use-cases/ since v0.2.44

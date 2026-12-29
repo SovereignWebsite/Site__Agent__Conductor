@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:18Z
+- **A way to read the vault that prints no name:** [quiet/look.mjs](quiet/look.mjs), for condition P4. Only numbers and marks come out: how many, who is late (as a mark), and who is more than 12 months without contact. [Its test](quiet/try.mjs) puts one word into every value and file name of a made-up vault, and looks that it never comes out.
+- Not covered: writing a record, and what sgit itself prints when it clones or pulls. Both are to be made quiet before the first real person.
+
 ## 2026-12-29 16:17Z
 - **Dinis agreed to the rule for real people,** after it was explained (event 56a41480-ceea-4a31-a621-4d9dba88a4ff, 2026-12-29T16:17:13Z). It is in [role.md](role.md). Still no real person here: P1 to P5 are checked again first, and the vault needs his own yes.
 
