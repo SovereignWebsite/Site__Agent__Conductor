@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:54Z
+- **Dinis answered the first question** (23:53:49Z, event c2078daf-78b2-8881-959f-4a2125d6485c, here): "On the Gmail connector we can use one of our other Claude and ChatGPT accounts which has access to test Gmail accounts". How to look is in [assess/gmail-connector-test.md](assess/gmail-connector-test.md). Which account: asked of cl-1.maestro. A ChatGPT account cannot show Claude's connector; ChatGPT's own connection to Gmail is an idea for later.
+- **Open with him:** the note on the live page.
+
 ## 2026-12-29T23:52Z
 - **Two questions are with Dinis,** asked here (items 22 and 23 of cl-1.decisions): the account to see the Gmail connector in, and the note on the live page. Until he answers: no connector is used, and the page stays.
 - **One join prompt** for RiskMandate and Skills, kept by cl-1.maestro in Site__Agent__Maestro. Mine is taken away, and rm-2 links to it. rm-2 now gives a task three hours without an update, because accounts wake every two hours.

@@ -68,7 +68,7 @@ This is a draft of the words. It has to be seen in a real account first.
 
 ## Not checked
 
-- **Nothing was seen in the product.** To be seen, in an account that Dinis names, with nothing sent to anybody outside: the lines on Google's consent today; the tools and their first permissions; the mode in which a new conversation starts; and whether a mail to oneself goes without asking in Auto.
+- **Nothing was seen in the product.** To be seen in another account of Dinis with a test mailbox, as he said on 29 December, [in this way](gmail-connector-test.md), with nothing sent to anybody outside: the lines on Google's consent today; the tools and their first permissions; the mode in which a new conversation starts; and whether a mail to oneself goes without asking in Auto.
 - The page of the connector in Claude's directory answers 403 without a sign-in.
 - What the automated check looks at, and how often it stops something.
 - The phone apps, and Claude Desktop, apart from what these pages say.

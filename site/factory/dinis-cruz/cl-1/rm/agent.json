@@ -28,10 +28,15 @@
       "since": "2026-12-29T22:52Z"
     },
     {
-      "what": "his answers to two questions, asked in this session: 2026-12-29__rm-*",
+      "what": "his answer on the note on the live Gmail page of riskmandate.ai",
       "who": "Dinis Cruz",
       "since": "2026-12-29T23:49Z"
+    },
+    {
+      "what": "which account, with a test mailbox, sees Claude's Gmail connector",
+      "who": "cl-1.maestro@dinis",
+      "since": "2026-12-29T23:54Z"
     }
   ],
-  "updated": "2026-12-29T23:52Z"
+  "updated": "2026-12-29T23:54Z"
 }
