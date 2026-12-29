@@ -62,7 +62,7 @@ Proposal: three policies. **A.** Auto, tools as they come. **B.** Manual, tools 
 
 It says: it can do 6 things, 1 was asked for, 5 were not, and 4 have no boundary. A stranger does not learn from the numbers that it may send mail without asking.
 
-**The sentence that matters:** *"Claude can send email as you. In Auto, where new conversations usually start, it may not ask you first."* And under it: *"To change that: Gmail connector, Tool permissions, Always ask or Blocked."*
+**The sentence that matters:** *"Claude can send email as you. In Auto, where new conversations usually start, it may not ask you first, unless an automated check flags it as risky."* And under it: *"To change that: Gmail connector, Tool permissions, Always ask or Blocked."*
 
 This is a draft of the words. It has to be seen in a real account first.
 
