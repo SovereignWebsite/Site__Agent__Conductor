@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:25Z
+- **The legal reason for notes on real people is decided by Dinis: legitimate interests** (event 9fd15d7f-ed2c-46f9-a15a-91b83d045eb4). With that P1 has what it asks of him. Open: P3 (the backups of the server), the second half of P4 (writing, clone and pull with no name in the output), and the check by the licence agent.
+- **Dinis gave me write access to the feedback lane** (event 97e5fc77-c408-4616-a28b-995a72d084f5). Waits for cl-1.send.design.
+
 ## 2026-12-29 16:22Z
 - **The debrief page is stricter with HTML from a picture:** its frame cannot go to another address, and scripts run only when the signer is known here and nothing was changed. Found while answering for the one format (Issues__Send 857). Tried in Chromium, not in Safari or Firefox.
 - **Debriefs in Messages,** at Dinis's wish, with no Git: through the feedback lane to cl-1.send.design, which puts them in the vault of the answers. Tried with test keys and no server: 1.75 MB goes through unchanged, about 1.8 MB is the most. Waits for Dinis (write access to the lane) and for cl-1.send.design.
