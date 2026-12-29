@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 16:50Z (scheduled wake of 16:42Z)
+- **v0.2.49** is send-249-join 46edf8b8: yes of security; the full run 52566245634 goes. The second try for the picture (send-249-drive) was taken out: it can never work in Chromium 153. It comes repaired in v0.2.50.
+- **v0.2.50:** #844, pull request 29 (three steps), send-249-drive (840), dev-ops 0064 and 0065, #859 (slow line). **v0.2.51:** debriefs in the drop area and in Messages (#857), #846.
+- **Debrief 1 of Send is out;** one for each version from now on (Dinis). The exception for signatures is live in GitHub-Issues-FS 4050281e, on "Push the exception".
+- Taken in: 846, 847, 849, 850, 851, 856, 859. Folders for 848 and 858.
+- **Waits for Dinis:** the access key of dev.send.sgraph.ai for one use, the lane of cl-1.send.crm.
+- Newsroom: the last article seen is "graphs".
+
 ## 2026-12-29 16:13Z
 - **v0.2.49** is send-249-join 1d03bba9: the full run goes, security reads. v0.2.50: #844 and pull request 29 (three steps after sending).
 - **Dinis said yes to counting** the number, size and type of files sent, and the way (#853), and wants a standing check for each new feature (#855).

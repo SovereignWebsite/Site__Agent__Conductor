@@ -1,31 +1,55 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T15:28Z",
+ "checked_at": "2026-12-29T16:47Z",
  "working": [
+  {
+   "issue": 857,
+   "who": "cl-1.send.crm, cl-1.send.design",
+   "what": "A briefing in one picture: open it in the main drop area, and answer it in Messages",
+   "state": "debrief 1 is out; the drop area is being written, for v0.2.51"
+  },
+  {
+   "issue": 852,
+   "who": "cl-1.send.tools",
+   "what": "Large uploads that never start again, up to 5 GB, as a tool",
+   "state": "a plan, and a first trial that worked"
+  },
+  {
+   "issue": 855,
+   "who": "cl-1.send.dev-ops",
+   "what": "Every new feature says what it counts",
+   "state": "written, for v0.2.50"
+  },
+  {
+   "issue": 853,
+   "who": "cl-1.send.dev, cl-1.observability",
+   "what": "Count the files sent: number, size, type and way",
+   "state": "Dinis said yes; built after 844"
+  },
   {
    "issue": 845,
    "who": "cl-1.send.dev-ops",
    "what": "Why a page takes 12 seconds for Dinis",
-   "state": "a page that records it is built, for v0.2.49"
+   "state": "a page that records it comes in v0.2.49"
   },
   {
    "issue": 840,
    "who": "cl-1.send.drive",
    "what": "Before a file is opened: what it is, a preview, a progress bar",
-   "state": "being built"
+   "state": "built, for v0.2.50; Dinis said yes to showing the details on arrival"
   },
   {
    "issue": 839,
    "who": "cl-1.send.design",
    "what": "After sending: three steps",
-   "state": "chosen by Dinis; being built"
+   "state": "built, for v0.2.50"
   },
   {
    "issue": 844,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "Send to one person: a text is never lost, and never goes out open without a question",
-   "state": "the first thing for v0.2.49"
+   "state": "the first thing for v0.2.50; a drawing to click is there"
   },
   {
    "issue": 818,
