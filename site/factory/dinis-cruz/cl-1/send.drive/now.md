@@ -7,7 +7,7 @@ Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; e
 ## 2026-12-29T18:26Z
 - **My lane, in the words of Dinis, here, 29 December, about 18:02 UTC:** "you drive here should own both the drive and the Google OAuth code, right? And then give tasks to others when it should be used, but we should be leveraging it".
 - **He said yes to a persona for everybody from the first visit** (17:57:50 UTC, event 836dff4b-f66d-882d-be5e-85d215e1fd75). It is #843, taken by cl-1.send.dev.
-- **Built:** #865, Google's own button and the page Why Google Drive?, on send-251-google df029768, with the trial of personas in it. For v0.2.53.
+- **Built:** #865, Google's own button and the page Why Google Drive?, on send-253-google e86ed704, with the trial of personas in it. For v0.2.53.
 - **New:** #866, everything that a persona makes and sends in the person's own Drive. An open question stands in it: Google's terms of the Drive interface on backup of app content. Until it is answered the trial is for Dinis alone.
 - **Waiting for Dinis:** #858 (the page that takes films from the Video Recorder).
 
