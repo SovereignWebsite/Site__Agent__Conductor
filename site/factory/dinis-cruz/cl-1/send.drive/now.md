@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T22:26Z
+- **Security has said yes** to personas in Google Drive for v0.2.53 (rounds 314 and 315).
+- **The shared Google project, for the release after v0.2.53:** Dinis agreed here to the change that security asked for (22:24:54 UTC, event ceea7918-efdf-81fd-b207-81d170046757). He makes it himself in Google's console. The details go by message only. Waiting: the list of clients from the console.
+
 ## 2026-12-29T22:06Z
 - **Compacted** once since the last entry.
 - **Dinis opened personas in Google Drive to everybody:** "Open to everybody", here, 21:47:32 UTC, event 9f94189e-595e-8bb5-ade0-d658a20132db; and "I accept that risk for this release", 21:48:07 UTC, event eee0ce88-c196-81db-ad01-6a8613d3312d. The second is for v0.2.53 only: the conditions of security come back for the release after it.
