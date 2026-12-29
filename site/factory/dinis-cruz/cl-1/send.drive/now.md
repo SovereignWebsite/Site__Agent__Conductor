@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T21:46Z
+- **Dinis on several sites that reach the same Drive files:** "For now it is ok to have multiple projects accessing this data since that is exactly one of the use cases I want to test", here, 21:46:21 UTC, event abce7932-f462-8ba1-98d7-64f4651d8622. It is step 9 of #866. The trial stays for him; whether it opens for everybody is asked.
+
 ## 2026-12-29T21:45Z
 - **Dinis on Google's terms:** "Yes Google terms allows us to use them", here, 21:44:42 UTC, event da89daf7-aee6-8ed2-b05f-4ead6a68a9de. His decision; nobody asked Google. It is on #866. The conditions on the sites that share the sign-in still stand.
 
