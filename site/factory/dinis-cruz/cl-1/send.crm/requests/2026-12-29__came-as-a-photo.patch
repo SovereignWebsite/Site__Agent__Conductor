@@ -1,0 +1,206 @@
+From 62a0ea5066ae9c41f288bce262ff68ff71deb60a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 22:20:34 +0000
+Subject: [PATCH] #857: a debrief that came as a photo says that its files are
+ gone, and what to ask for
+
+A chat that makes a JPEG of such a picture takes away everything behind its cover. /open/, the home page and /send/ said only that a code could not be read. Now the code on
+the cover tells it, and the sentence says to ask for the picture again, as a file. The size that the header claims is checked once, before anything is decoded, for this and
+for file pictures (security, round 55). When somebody only sends a photo, the reader of codes is not fetched for it. lost() returns the sentence or ''.
+Messages: a picture with signed files that is above 3 MB is refused with its reason, and no longer made smaller, which would lose the files.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_briefing_page.mjs            | 10 +++++++++
+ tests/test_feedback_page.mjs            |  3 +++
+ tests/test_file_picture_page.mjs        |  4 ++--
+ website/assets/app/home.js              |  2 +-
+ website/assets/app/open.js              |  2 +-
+ website/assets/app/picture-file-look.js | 29 ++++++++++++++++++++-----
+ website/assets/app/send.js              |  4 ++--
+ website/assets/feedback/page.mjs        |  1 +
+ website/assets/secret/photo-data.mjs    |  2 +-
+ website/lang/pt/open-briefing.json      |  3 ++-
+ 10 files changed, 47 insertions(+), 13 deletions(-)
+
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index c2896d930..8c1388241 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -43,6 +43,16 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/open/'); const bad = await made(page, { entries: e => e.map(x => x[0] === 'files/read.md' ? [x[0], te('# Other')] : x) })
+         await page.setInputFiles('#open-picture', picture(bad)); const f = await (await page.waitForSelector('.briefing-frame', { timeout: WAIT })).contentFrame(); await f.waitForSelector('#b-says.error', { timeout: WAIT }); assert.match(await f.innerText('#b-says'), /changed after it was signed\. Nothing was opened/); assert.ok(await f.isHidden('#b-view')); await v.context.close()
+     })
++    test('a debrief that came as a photo: /open/ and the home page say that the files are gone and what to ask for; a code of somebody else does not', async () => {
++        const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, photo = async text => { await go(page, '/open/'); return Buffer.from(await page.evaluate(async text => {
++            const base = document.querySelector('script[type=module][src*="/assets/"]').getAttribute('src').replace(/\/assets\/.*/, ''), { modules } = await import(`${base}/assets/secret/api.mjs`), q = modules(text, { ecc: 'M' }), c = Object.assign(document.createElement('canvas'), { width: 1200, height: 1500 }), x = c.getContext('2d'); x.fillStyle = '#fffdf8'; x.fillRect(0, 0, 1200, 1500); x.fillStyle = '#0d2438'; x.fillRect(0, 1240, 1200, 260)
++            const k = 4, at = [980, 1280]; x.fillStyle = '#fff'; x.fillRect(at[0] - 16, at[1] - 16, q.size * k + 32, q.size * k + 32); x.fillStyle = '#000'; for (let r = 0; r < q.size; r++) for (let s = 0; s < q.size; s++) if (q.dark(r, s)) x.fillRect(at[0] + s * k, at[1] + r * k, k, k)
++            return c.toDataURL('image/jpeg', .8).split(',')[1] }, text), 'base64') }
++        const ours = picture(await photo('https://send.sgit.ai/briefing/'), 'photo.jpg', 'image/jpeg'), other = picture(await photo('https://example.com/briefing/'), 'photo.jpg', 'image/jpeg'), GONE = /had files in it, but it came as a photo, so the files are gone\. Ask the sender/
++        await go(page, '/open/'); await page.setInputFiles('#open-picture', ours); await page.waitForFunction(() => document.querySelector('#progress.error'), null, { timeout: WAIT }); assert.match(await page.innerText('#progress'), GONE)
++        await go(page, '/open/'); await page.setInputFiles('#open-picture', other); await page.waitForFunction(() => document.querySelector('#progress.error'), null, { timeout: WAIT }); assert.doesNotMatch(await page.innerText('#progress'), GONE)
++        await go(page, '/'); await page.waitForLoadState('networkidle'); await page.setInputFiles('#file', ours); await page.waitForFunction(() => /came as a photo, so the files are gone/.test(document.querySelector('#send-form').innerText), null, { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('by itself /briefing/ opens nothing, and says where to go; another page of the same site cannot hand it a reply form either', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); assert.equal(await page.locator('input[type=file]').count(), 0); assert.equal(await page.getAttribute('#b-door a.btn', 'href'), '/open/'); await noFault(page, 'briefing-alone'); await v.context.close()
+     })
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index dd1d90702..8ff5f9726 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -116,6 +116,9 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         }
+         const wants = payload => E.open({ send: M.send, payload, privateKey: reader.privateKey, me: reader.publicKey, signers: new Map() }).catch(x => x), first = await wants(posted[0].payload), key = await crypto.subtle.importKey('spki', first.card, { name: 'ECDSA', namedCurve: 'P-256' }, true, ['verify'])
+         for (const p of posted) { const { record } = await E.open({ send: M.send, payload: p.payload, privateKey: reader.privateKey, me: reader.publicKey, signers: new Map([[first.signer, key]]) }), sent = Buffer.from(record.image.data, 'base64'); assert.equal(sent.readUInt16BE(0), 0xffd8); assert.ok(!sent.includes('MADE-UP')) }
++        // a picture with signed files behind it that is too large for a message is not made smaller, which would lose them (#857)
++        const cover = Buffer.from(await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 60; c.height = 40; return c.toDataURL('image/png').split(',')[1] }), 'base64'), end = Buffer.alloc(22); end.write('PK\x05\x06', 'latin1')
++        await page.setInputFiles('#fb-picture', { name: 'debrief.png', mimeType: 'image/png', buffer: Buffer.concat([cover, Buffer.alloc(3_000_000), Buffer.from('parcel/1.json'), end]) }); await page.waitForFunction(() => /has files in it and is larger than 3 MB/.test(document.querySelector('#feedback').textContent), null, { timeout: WAIT }); assert.equal(await page.locator('#fb-pictures img').count(), 0); assert.equal(posted.length, 2)
+         for (const [at, is] of [['//elsewhere.example/x', '/'], ['https://elsewhere.example/', '/'], ['/keys/', '/keys/']]) { await go(page, '/feedback/?on=' + encodeURIComponent(at)); await page.waitForSelector('#fb-back', { timeout: WAIT }); assert.equal(await page.getAttribute('#fb-back', 'href'), is) }
+     })
+     test('the drawer: Messages beside the page, which stays; the page itself may reach nothing new, a closed page has the link alone, and no other site can frame it (issue 654)', async () => {
+diff --git a/tests/test_file_picture_page.mjs b/tests/test_file_picture_page.mjs
+index 0e2ff2c0e..f4dc2c45e 100644
+--- a/tests/test_file_picture_page.mjs
++++ b/tests/test_file_picture_page.mjs
+@@ -114,7 +114,7 @@ describe('a file in a picture, in the box that sends', () => {
+             for (const [name, paint] of Object.entries({ white: x => { x.fillStyle = '#fff'; x.fillRect(0, 0, 9999, 9999) }, paper: x => { x.fillStyle = '#f3efe6'; x.fillRect(0, 0, 9999, 9999) }, night: x => { x.fillStyle = '#0b2036'; x.fillRect(0, 0, 9999, 9999) }, sky: (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#f3efe6'); g.addColorStop(1, '#254f66'); x.fillStyle = g; x.fillRect(0, 0, w, h) }, page: (x, w, h) => { x.fillStyle = '#f3efe6'; x.fillRect(0, 0, w, h); x.fillStyle = '#254f66'; for (let y = 60; y < h; y += 90) x.fillRect(80, y, w * .6, 30) } })) if (await lost(await file(plain(900, 1300, paint), 'image/jpeg', 1))) out.wrong.push(name)
+             return out
+         }); assert.deepEqual(seen.missed, []); assert.deepEqual(seen.wrong, [])
+-        for (const name of (await readdir(path.join(ROOT, 'tests/old-pictures')))) { const b = await readFile(path.join(ROOT, 'tests/old-pictures', name)); assert.equal(await page.evaluate(async b64 => (await import('/assets/app/picture-file-look.js')).lost(new File([Uint8Array.from(atob(b64), c => c.charCodeAt(0))], 'x')), b.toString('base64')), false, name) }
++        for (const name of (await readdir(path.join(ROOT, 'tests/old-pictures')))) { const b = await readFile(path.join(ROOT, 'tests/old-pictures', name)); assert.equal(await page.evaluate(async b64 => (await import('/assets/app/picture-file-look.js')).lost(new File([Uint8Array.from(atob(b64), c => c.charCodeAt(0))], 'x')), b.toString('base64')), '', name) }
+         const photo = Buffer.from(await page.evaluate(async b64 => { const i = await createImageBitmap(new Blob([Uint8Array.from(atob(b64), c => c.charCodeAt(0))])), c = document.createElement('canvas'), k = 1600 / i.height; c.width = i.width * k; c.height = 1600; c.getContext('2d').drawImage(i, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .72).split(',')[1] }, made.png.toString('base64')), 'base64'), given = { name: 'IMG-0001.jpg', mimeType: 'image/jpeg', buffer: photo }
+         await page.goto(origin + '/'); await page.setInputFiles('#file', given); await page.waitForFunction(t => document.querySelector('#picture').textContent.includes(t), seen.LOST, { timeout: WAIT }); assert.ok(await page.isHidden('#go'), 'no "Sign in with Google and send"'); await checkAxe(page, 'lost')
+         await page.getByRole('button', { name: 'Send it as a file anyway' }).click(); assert.ok(await page.isVisible('#go')); assert.match(await page.innerText('#picked'), /IMG-0001/)
+@@ -187,7 +187,7 @@ describe('sizes, Cancel and looks', () => {
+             const { lost } = await import('/assets/app/picture-file-look.js'), real = window.createImageBitmap; let decoded = 0; window.createImageBitmap = (...a) => { decoded++; return real(...a) }
+             const png = (width, height) => { const b = new Uint8Array(64), v = new DataView(b.buffer); b.set([137, 80, 78, 71, 13, 10, 26, 10]); v.setUint32(8, 13); b.set([73, 72, 68, 82], 12); v.setUint32(16, width); v.setUint32(20, height); return new File([b], 'x.png', { type: 'image/png' }) }
+             const said = [await lost(png(60000, 84000)), await lost(png(4000, 400)), await lost(new File(['not a picture'], 'x.png', { type: 'image/png' })), decoded]; await lost(png(1000, 1400)); return [...said, decoded]
+-        }), [false, false, false, 0, 1]); assert.deepEqual(w.faults, []); await w.context.close()
++        }), ['', '', '', 0, 1]); assert.deepEqual(w.faults, []); await w.context.close()
+     })
+     test('a file over 20 MB is told, and the button waits', async () => {
+         const w = await visitor(); await choosePicture(w.page, Buffer.alloc(21 * MB))
+diff --git a/website/assets/app/home.js b/website/assets/app/home.js
+index 0ff768460..4303780e6 100644
+--- a/website/assets/app/home.js
++++ b/website/assets/app/home.js
+@@ -56,7 +56,7 @@ async function take(files) {
+     tally(found.ours ? 'secret.read' : 'picture.unread')          // only the step's name (#574)
+     if (found.kind === 'secret' && await passOn(found.bytes, files[0]) || found.kind === 'file' && await passOn(found.sealed, files[0], 'file')) return
+     if (found.ours) { const [text, go] = about(found); say(text, [go, another]) }
+-    else if (await import('./picture-file-look.js').then(m => m.lost(files[0]).then(x => x && m.LOST), () => '').then(text => text && (mine === latest && say(text, [another]), true))) return
++    else if (await import('./picture-file-look.js').then(m => m.lost(files[0])).catch(() => '').then(text => text && (mine === latest && say(text, [another]), true))) return
+     else say(`${found.text} Do you want to send it as a file? This page did not keep it, and nothing was sent. Go to the page that sends files, and choose it there.`, [TO_SEND, another])
+ }
+ function say(text, actions) {
+diff --git a/website/assets/app/open.js b/website/assets/app/open.js
+index 2bbdba6ab..a032edacd 100644
+--- a/website/assets/app/open.js
++++ b/website/assets/app/open.js
+@@ -170,7 +170,7 @@ async function picture(files, { fromExample = false } = {}) {
+         if (got) { tally('secret.read'); status(el.prog, ''); about1(true); return way.show({ send, got, card: fileCard(() => mine === round) }).catch(e => { if (mine === round) failed(el.prog, e) }) }
+     }
+     let found
+-    try { found = await inPicture(files[0]) } catch (e) { tally('picture.unread'); const gone = way && !want && await way.lost(files[0]); if (mine === round && !want) showGiven(); if (gone) return mine === round && tell(way.LOST, 'as-photo'); if (!document.documentElement.dataset.readers && (!navigator.onLine || /module|fetch/i.test(e?.message ?? ''))) return mine === round && tell(NO_CONNECTION, 'picture'); return mine === round && tell(`${unread(e)} Is it the right one? Open it large in your chat, save it, and choose the saved one. If that does not help, ask for it again, as a file or as text.`, 'picture') }
++    try { found = await inPicture(files[0]) } catch (e) { tally('picture.unread'); const gone = way && !want && await way.lost(files[0]); if (mine === round && !want) showGiven(); if (gone) return mine === round && tell(gone, 'as-photo'); if (!document.documentElement.dataset.readers && (!navigator.onLine || /module|fetch/i.test(e?.message ?? ''))) return mine === round && tell(NO_CONNECTION, 'picture'); return mine === round && tell(`${unread(e)} Is it the right one? Open it large in your chat, save it, and choose the saved one. If that does not help, ask for it again, as a file or as text.`, 'picture') }
+     tally('secret.read')          // read, before any last button: only the step's name (#574)
+     if (mine !== round) return
+     status(el.prog, ''); el.prog.classList.remove('going')
+diff --git a/website/assets/app/picture-file-look.js b/website/assets/app/picture-file-look.js
+index 7e035db0c..2a26c8b8d 100644
+--- a/website/assets/app/picture-file-look.js
++++ b/website/assets/app/picture-file-look.js
+@@ -31,12 +31,31 @@ export const LOST = 'This looks like one of our file pictures, but it came as a
+  *  height of the card. That height is 560/1500 of the width, and less only for a picture wider than 2100 dots. */
+ const LOOKS = [[[243, 239, 230], [37, 79, 102]], [[11, 32, 54], [246, 166, 35]]], WIDTH = 320, NEAR = 40
+ const MOST_DOTS = 12000000          // as the reader of file pictures: a small file can claim a huge size, so nothing is decoded before its header was read
+-export async function lost(file) {
+-    const { sizeOf } = await import('../secret/picture.mjs'), size = sizeOf(new Uint8Array(await file.slice(0, 256 * 1024).arrayBuffer().catch(() => new ArrayBuffer(0))))
+-    if (!size || size.width * size.height > MOST_DOTS || size.height < size.width * 1.3 || size.height > size.width * 1.53) return false
+-    const whole = await createImageBitmap(file).catch(() => null); if (!whole) return false
++/** The sentence to show, or ''. sending: somebody only sends a photo, so the reader of codes is not fetched for it; it is here already when the photo looked like it has one. */
++export async function lost(file, sending = false) {
++    const { sizeOf } = await import('../secret/picture.mjs'), size = sizeOf(new Uint8Array(await file.slice(0, 256 * 1024).arrayBuffer().catch(() => new ArrayBuffer(0)))), codes = !sending || !!self.jsQR
++    if (!size || size.width * size.height > MOST_DOTS || size.height * 2 < size.width || !codes && !cardShape(size)) return ''          // before anything is decoded, and for both questions
++    const whole = await createImageBitmap(file).catch(() => null); if (!whole) return ''
++    try { return cardShape(size) && cardOnly(whole) ? LOST : codes && await briefingOnly(whole) ? LOST_FILES : '' } finally { whole.close() }
++}
++const cardShape = ({ width, height }) => height >= width * 1.3 && height <= width * 1.53
++/** A debrief that came as a photo (#857): its cover has a code with the address of the page that opens such pictures. The files that stood behind it are gone. */
++export const LOST_FILES = 'This is the front of a picture that had files in it, but it came as a photo, so the files are gone. Ask the sender to send the same picture once more, as a file or a document, not as a photo.'
++const OPENS = /^https:\/\/(send\.sgit\.ai\/briefing\/|conductor\.agents\.sovereignweb\.site\/[\w./-]+\/debriefs?\/)/
++async function briefingOnly(whole) {
++    try {
++        await import('../secret/vendor/jsqr/1.4.0/jsQR.js')
++        for (const [x, y, k] of [[.5, .7, 2], [0, 0, 1]]) {          // the corner where our covers have it, twice as large; then all of it
++            const w = Math.round(whole.width * (1 - x) * k), t = Math.round(whole.height * (1 - y) * k); if (w * t > MOST_DOTS) continue
++            const c = Object.assign(document.createElement('canvas'), { width: w, height: t }), g = c.getContext('2d', { willReadFrequently: true }); g.imageSmoothingQuality = 'high'; g.drawImage(whole, whole.width * x, whole.height * y, whole.width * (1 - x), whole.height * (1 - y), 0, 0, w, t)
++            if (OPENS.test(self.jsQR(g.getImageData(0, 0, w, t).data, w, t, { inversionAttempts: 'dontInvert' })?.data ?? '')) return true
++        }
++    } catch { /* the reader did not come: the sentence of before */ }
++    return false
++}
++function cardOnly(whole) {
+     const shape = whole.height / whole.width, c = Object.assign(document.createElement('canvas'), { width: WIDTH, height: Math.round(WIDTH * .4) }), x = c.getContext('2d', { willReadFrequently: true })
+-    x.imageSmoothingQuality = 'high'; x.drawImage(whole, 0, 0, whole.width, whole.width * .4, 0, 0, c.width, c.height); whole.close(); if (shape < 1.3 || shape > 1.53) return false
++    x.imageSmoothingQuality = 'high'; x.drawImage(whole, 0, 0, whole.width, whole.width * .4, 0, 0, c.width, c.height); if (shape < 1.3 || shape > 1.53) return false
+     const dots = x.getImageData(0, 0, c.width, c.height).data, at = (px, py) => { const i = 4 * (Math.min(c.height - 1, Math.round(py)) * c.width + Math.min(c.width - 1, Math.round(px))); return [dots[i], dots[i + 1], dots[i + 2]] }
+     const near = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) < NEAR
+     for (let tall = 560 / 1500; tall > .19; tall -= .006) {
+diff --git a/website/assets/app/send.js b/website/assets/app/send.js
+index bea8bc8fc..ca248071b 100644
+--- a/website/assets/app/send.js
++++ b/website/assets/app/send.js
+@@ -164,8 +164,8 @@ async function lookAt(file, mine, before) {
+     if (found) tally('secret.read')          // one of ours was read; a photo with nothing in it is only a file to send (#574)
+     looking = null
+     if (!found) {                                            // nothing in it. A file picture that a chat made a photo of is no file to send either: whoever got it is told what to ask for
+-        const way = await import('./picture-file-look.js').catch(() => null); if (!await way?.lost(file) || mine !== latest) return false
+-        toStage('open'); ask(el.picture, way.LOST, [['Send it as a file anyway', () => { ask(el.picture, '', []); toStage('file') }]]); return true
++        const way = await import('./picture-file-look.js').catch(() => null); const gone = await way?.lost(file, true); if (!gone || mine !== latest) return false
++        toStage('open'); ask(el.picture, gone, [['Send it as a file anyway', () => { ask(el.picture, '', []); toStage('file') }]]); return true
+     }
+     if (found.kind === 'letter') { el.input.value = ''; list([]); el.picture.replaceChildren(); toStage('open'); openCard.replaceChildren(); openCard.classList.remove('hidden'); import('./letter-read.js').then(m => m.letterGiven({ send, bytes: found.letter, place: openCard })).catch(e => failed(el.prog, e)); return true }          // a letter (#574)
+     if (found.kind === 'card' || found.kind === 'answer') { el.input.value = ''; list([]); el.picture.replaceChildren(); swapOpen(m => m[found.kind === 'card' ? 'cardGiven' : 'answerGiven']({ send, bytes: found.card, place: openCard, sendTo })); return true }
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index 8d1b46147..80b3fa126 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -98,6 +98,7 @@ async function memory(account) {
+ /** A picture as the lane takes it: without what a phone writes into it, its place, its time and the phone, as on /send/; and one that is too large is made smaller. Both here in the browser. What cannot be cleaned is drawn again, which leaves only the picture. */
+ const TAKEN = ['image/png', 'image/jpeg', 'image/webp']
+ async function fit(file) {
++    if (file.type === 'image/png' && file.size > E.LIMITS.image && await (await import('../secret/photo-data.mjs')).carries(file)) throw new Error('This picture has files in it and is larger than 3 MB, the most that a message takes. Made smaller, it would lose them. Send it on the page Send.')
+     if (TAKEN.includes(file.type) && file.size <= E.LIMITS.image) { const r = await (await import('../secret/photo-data.mjs')).strip(file).catch(() => null), clean = r?.carries ? file : r && !r.unchanged ? r.removed?.length ? r.blob : file : null; if (clean) return { type: file.type, bytes: new Uint8Array(await clean.arrayBuffer()) } }
+     const map = await createImageBitmap(file).catch(() => { throw new Error('This is not a picture that this browser can read.') }), c = document.createElement('canvas')
+     for (const longest of [4000, 2600, 1600]) {
+diff --git a/website/assets/secret/photo-data.mjs b/website/assets/secret/photo-data.mjs
+index 98ad2ddc2..ccec897f3 100644
+--- a/website/assets/secret/photo-data.mjs
++++ b/website/assets/secret/photo-data.mjs
+@@ -76,7 +76,7 @@ export async function strip(blob) {
+ /** Several signed files stand behind such a picture (#857, ../briefing/read.mjs): a ZIP that names parcel/1.json. Taking anything off would lose the files and break the
+  *  signature, and nobody would see it until the picture is opened. So it goes as it is, and each place that cleans says so. */
+ export const CARRIES = 'This picture has signed files in it, so it goes as it is. Taking anything off it would lose them.'
+-async function carries(blob) {
++export async function carries(blob) {
+     const latin = async n => new TextDecoder('latin1').decode(await blob.slice(-n).arrayBuffer())
+     return blob.size > 500 && /PK\x05\x06[^]{18}$/.test(await latin(22)) && (await latin(65536)).includes('parcel/1.json')
+ }
+diff --git a/website/lang/pt/open-briefing.json b/website/lang/pt/open-briefing.json
+index 6bbcfa881..e3313b49e 100644
+--- a/website/lang/pt/open-briefing.json
++++ b/website/lang/pt/open-briefing.json
+@@ -4,5 +4,6 @@
+  "Somebody sent you this picture, or do you want to send it on?": "Enviaram-te esta imagem, ou queres enviá-la a alguém?",
+  "The briefing in the picture": "O relatório na imagem",
+  "The page that shows a briefing did not come. Check the connection, and give the picture again.": "A página que mostra um relatório não chegou. Vê a ligação, e dá a imagem outra vez.",
+- "They are signed, and not encrypted. They are shown on a page that can talk to nobody.": "Estão assinados, e não encriptados. São mostrados numa página que não pode falar com ninguém."
++ "They are signed, and not encrypted. They are shown on a page that can talk to nobody.": "Estão assinados, e não encriptados. São mostrados numa página que não pode falar com ninguém.",
++ "This is the front of a picture that had files in it, but it came as a photo, so the files are gone. Ask the sender to send the same picture once more, as a file or a document, not as a photo.": "Isto é a frente de uma imagem que tinha ficheiros lá dentro, mas chegou como fotografia, por isso os ficheiros perderam-se. Pede a quem te enviou que mande a mesma imagem outra vez, como ficheiro ou documento, e não como fotografia."
+ }
+-- 
+2.43.0
+

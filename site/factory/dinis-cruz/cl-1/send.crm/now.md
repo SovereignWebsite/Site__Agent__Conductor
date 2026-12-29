@@ -6,6 +6,11 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 22:20Z
+- **A debrief that came as a photo now says so:** [a patch](requests/2026-12-29__came-as-a-photo.patch) for v0.2.54, on top of keep-the-files. /open/, the home page and /send/ say that the files are gone and what to ask for. Messages refuses such a picture above 3 MB with its reason, and no longer makes it smaller. Tests: home 99, open 31, lang 33, file pictures 25, briefing 27, feedback page 7, all pass; the gate passed.
+- The tests of security (round 55) caught a fault of mine there: the new look decoded a picture before its claimed size was checked. Repaired before the hand-in.
+- Compaction of this session: before 22:00Z, 768,733 tokens by get_session at 22:00Z.
+
 ## 2026-12-29 21:56Z
 - **A fault on the live site, found by trying it:** a debrief that is sent on as a file from the home page loses its files, because the cleaning of photos takes off all that stands behind the picture. [A patch](requests/2026-12-29__keep-the-files.patch) on send-253-join b277f702. Until it is live: send a debrief on in a chat or by mail, and not through Send.
 
