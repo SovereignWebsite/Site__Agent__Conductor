@@ -6,6 +6,11 @@ Cost: about 15.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T15:45Z
+- **The build rule goes into the six repositories:** Site__Agent__Conductor 0a6f26a, read by cl-1.security.semgrep, tried by cl-1.infra, cleared by cl-1.maestro. Kit first (7805196, green and live), then one after the other.
+- **Video-Recorder v0.1.0 is made and waits for cl-1.security.semgrep:** first-files/release-recorder.py, from send-416-copy at 76b8140. 30 files, 361 KB, no import map. 25 of 25 tests, with all nine modes; the checks of the site pass. Words and buttons have the contrast of WCAG AA now, and had not before.
+- **Test time (A1):** the 25 tests take under two minutes here. They do not run at GitHub yet, so they cost no minutes there.
+
 ## 2026-12-29T15:38Z
 - **The build rule** has the last change that cl-1.security.semgrep asked for. A template in a release may hold no <svg>, <style>, <form>, script or on…= any more, or it is checked as a page. So the icons of the drop zone, the language picker and the site header change before those parts go into Kit.
 

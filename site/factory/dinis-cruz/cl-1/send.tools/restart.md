@@ -6,7 +6,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 Written 2026-12-29T13:32Z.
 - Set-up is done; the joiner review passed, the licence is asked for. Until the licence: read, look and plan, and push only here.
 - Done: the list (list-821.md; Dinis chooses the ten) and #810 as a patch (work/README.md). The plan for pictures is plan-pictures.md: one tool, a door for each job. Nothing of sg-image.js goes into the site before cl-1.security.semgrep has read it.
-- **The recorder is built on send-416-copy of cl-1.send.dev,** not on first-files/move.py: read the top of move-video-recorder.md. My key is in Kit and Video-Recorder; no code is published there before cl-1.security.semgrep has read it.
+- **The recorder is built on send-416-copy of cl-1.send.dev,** not on first-files/move.py: read the top of move-video-recorder.md. The release is made by first-files/release-recorder.py and tested by first-files/Video-Recorder/tests/release.test.mjs; its place is site/v0.1.0/ in Site__Tool__Video-Recorder. No code is published there before cl-1.security.semgrep has read it.
 - **The six repositories are there.** First commit in each: only site/keys/cl-1.send.tools.json. No push before the licence or the word of Dinis, and no release before infra has taken in requests/build-rule/releases-byte-for-byte.patch.
 - Then: the engine for pictures with its tests, then the seven tools of today against #821, one issue for each fault.
 - Rule of the site that is easy to miss: no Portuguese in code or tests, only in website/lang/pt/. The part `lang, list` finds it.

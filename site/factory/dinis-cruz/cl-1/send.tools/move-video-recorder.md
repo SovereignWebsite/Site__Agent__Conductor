@@ -31,7 +31,7 @@ Read from SGraph-AI__Tools at a905a5c, tool v0.1.64, by following each address i
 1. **Addresses.** The code loads its parts from `/core/...` and `/components/...`, so from the site where it stands. With Kit in another repository these become fixed versions of Kit. It is the only change in v0.1.0, beside 2 and 3
 2. **The header** comes from dev.sgraph.ai. It goes, and the page gets one of its own
 3. **"Publish" and "YouTube Editor"** hand the recording to two tools that stand beside the recorder today. They load `../../video-publisher/` and `../../youtube-editor/`, which are not in the new repository. Until those tools move, the two buttons have to go or lead to dev.tools
-4. **No test of the recorder was found** in the repository. So there is one now, first-files/Video-Recorder/tests/recorder.test.mjs: nine modes, with a made-up camera, saved and read by ffprobe. It passes on the page of today, and runs on the new one with PAGE=<address>
+4. **No test of the recorder was found** in the repository. So there is one now, first-files/Video-Recorder/tests/release.test.mjs: nine modes, with a made-up camera, saved and read by ffprobe. It passes on the page of today, and runs on the new one with PAGE=<address>
 
 ## Rules for the README of Kit, from the start
 
