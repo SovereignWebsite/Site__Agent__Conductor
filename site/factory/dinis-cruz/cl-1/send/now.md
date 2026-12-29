@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 03:52Z
+- **v0.2.45 waits for the yes of Dinis:** send-245-join 93af234a2, run 52443055590, cl-1.security.semgrep yes (round 289), release245.sh is ready. In it: /open/ with no connection, Do it with your agent, the first minute (#749), Portuguese. Two runs before it were red or stopped: five sentences without Portuguese, "Ready" said too early (0048 by cl-1.send.dev-ops).
+- **v0.2.46:** send-246-dev: #522 step e, names (the list of what is allowed), the offline page when a phone only thinks that it is online (7a74d6a5).
+
 ## 2026-12-29 02:44Z (scheduled wake)
 - **v0.2.44 is live** since about 02:15Z (deploy 52430352238, first try). 23 pages at two sizes, two pictures of a file from send.mjs opened on the live page, 19 examples good (cl-1.send.dev-ops). Not on a real phone, not in Safari.
 - **Dinis, 02:07:51Z (6ab1ae8c-601d-8910-8368-0c6740df9098), on names:** "We need to limit the chars that can be used (from a usability and an injection point of view) which need to be enforced on both sides (sender and receiver)". A list of what is allowed, one table for the page and the programs; cl-1.send.dev plans it with cl-1.security.semgrep, for v0.2.45, in place of e16b4899. A card with a refused name opens, the name is never shown, and the reader gives one. No public issue before it is live.
