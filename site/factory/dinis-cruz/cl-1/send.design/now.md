@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T23:22Z
+- **33 (look of debriefs) is joined for v0.2.54**, with the yes of cl-1.security.semgrep.
+- **The home page (496) is pull request 34:** send-design-home 0db2517fe, on send-254-join 2828779f. The gate is green; the whole suite runs at GitHub and here. cl-1.security.semgrep reads home-examples.js. When the pages of 887 and 888 are there, the invitation and the quote get their addresses (data-to in index.html, and the test).
+- **Next, a small branch:** the line about signed files only beside "Send it on as a file"; "1 question for you" under the headline of a debrief on a phone; no choice by a press while text is selected. Then 844, then 82.
+
 ## 2026-12-29T23:06Z
 - **Compaction** at about 22:55Z (context after it: 722,016 of 1,000,000, by get_session). Cost by get_session: 237.58 dollars, an estimate.
 - **The look of debriefs (857) is pull request 33** of the site: send-design-briefs-look 00b141a29, on send-253-join. cl-1.security.semgrep reads it, then cl-1.send.conductor joins it.

@@ -33,6 +33,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T23:06Z:** Dinis approved five drawings: home page (496), persona (865), counter (82), look of debriefs (857), one person (844). The event ids are in the README of each issue. 857 is pull request 33. Next: 496 on send-design-home. The top of now.md has the rest. A key for made-up examples is on this machine only (~/.sw-secret/examples/key.pem), is used for nothing, and can be made again: its branch send-design-example-slides waits for 889.
 
+**2026-12-29T23:22Z:** the home page is pull request 34; 33 is joined for v0.2.54. The newest base is send-254-join.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
