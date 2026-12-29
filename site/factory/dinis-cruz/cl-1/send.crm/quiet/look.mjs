@@ -54,6 +54,7 @@ try {
     if (!t) undated.push(p); else if (t < edge.getTime()) out.push(`${mark(p.id)} ${Math.floor((now - t) / DAY)}`);
   }
   out.push('', 'with no day at all, so the 12 months cannot be counted (mark):', ...undated.map((p) => mark(p.id)));
-  out.push('', 'with no reason written down why we hold it (mark):', ...people.filter((p) => !String(p.email_basis?.text ?? '').trim()).map((p) => mark(p.id)));
+  out.push('', 'not told yet that we keep a note (mark, days since it was made):', ...people.filter((p) => p.held && !p.held.told).map((p) => `${mark(p.id)} ${Math.max(0, Math.floor((now - (time(p.added_at) || now)) / DAY))}`));
+  out.push('', 'with no legal reason written down (mark):', ...people.filter((p) => !String(p.held?.basis ?? '').trim()).map((p) => mark(p.id)));
   process.stdout.write(out.join('\n') + '\n');
 } catch { stop('The vault could not be read. The reason is not printed, because it can hold a name.'); }
