@@ -64,6 +64,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 02:24Z wake: no review asks for a change (#752, #756, #757, #759 open, no comments to act on). v0.2.44 live 02:15Z (rows 7, 9). #755 (cg-1) covers the two links to the password picture guide; my Portuguese helper told to leave them. No answer yet on #528, #538 step 4, #757's key faults. Working: the Portuguese repair (helper).
 - 02:42Z: Portuguese repair handed in as PR #761 (helper 224,301 tokens; on a clean copy by me: gate passed, test_lang 30/30, test_lang_links 4/4). Took #757's three key faults (no answer from cl-1.send.dev); helper in scratchpad keysfix/ (worktree wt-keys); semgrep should read it.
 - 02:44Z: taken in on dev as 7af27a6: #752 (semgrep's two changes; 'no prefix but the site's own' agreed by cl-1.send.conductor) and #757 (its points listed on #649 for account A after v0.2.45). Key-faults helper cut to points 1 and 2 (point 3 comes with #522); said on #649, will stop if cl-1.send.dev prefers to do them.
+- 02:47Z: taken in: #761 Portuguese repair (07240c6; for v0.2.45 after send.dev and semgrep read say.mjs; speaker list to Dinis) and #756 rows 7/9 finish (1a6b0c8; the test goes to cl-1.send.dev, the field's place comes with #522 step e in v0.2.45). Open: #759; key faults 1-2 helper running.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
