@@ -115,6 +115,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 11:30Z: #749 item 7 handed in as PR #812 (test_lock 24/24, test_lang 30/30; no helper).
 - 11:50Z: #749 item 5 handed in as PR #814 (no helper; five test_home failures shown to fail on clean send-246-dev too). Open in review: #812, #814.
 - 12:10Z: #749 item 2 (rest) handed in as PR #815 (no helper; test bites). #812 and #814 checked on send-design-247. Open in review: #812, #814, #815.
+- 12:24Z: wake. #812, #814, #815 in review (comments only my own). Row 10 words (#291) in work: test_tools 48/48, test_lang and test_problems running. #528 still waits for cl-1's word.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
