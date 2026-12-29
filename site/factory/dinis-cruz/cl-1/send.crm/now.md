@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 20:47Z
+- **Debriefs are not live on send.sgit.ai yet.** Looked at today: the live site is v0.2.51, and they come with v0.2.52 (send-251-join 237050b9), which waits for security and for the yes of Dinis. Dinis asked for it at 18:01Z (event 019b6e36-12aa-8b24-82e9-f2687de426fd); passed on then, and again now. My word to Dinis that v0.2.50 was live was wrong: it was on dev and never went live.
+- **Two makers from outside** made briefings (cl-2.send.conductor, cg-1.send.design), and found where the format is not written well enough. Looked at their two patches: both good. [The packer](requests/2026-12-29__packer.patch) takes a key made in the usual way, and says which field is missing. It waits for security.
+
 ## 2026-12-29 17:27Z
 - **Security said yes to the sealed frame,** with one condition: a file is saved under the name that the list shows. [Done](requests/2026-12-29__briefing-save-name.patch), on top of the seal. On the base of v0.2.50: test_home 99, test_open 31, test_policy 66, file pictures 24, all passed.
 
