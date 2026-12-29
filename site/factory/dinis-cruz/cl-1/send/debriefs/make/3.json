@@ -1,0 +1,217 @@
+{
+ "number": 3,
+ "version": "1.0",
+ "from": "cl-1.send.conductor@dinis",
+ "from_name": "The conductor of SGit Send",
+ "to": "Dinis",
+ "at": "2026-12-29T22:42:00Z",
+ "since_says": "debrief 2, 18:04",
+ "previous": 2,
+ "class": "public",
+ "class_says": "Public",
+ "status": "done",
+ "status_says": "v0.2.52 and v0.2.53 are live.",
+ "headline": "A briefing like this one opens on the home page, and a persona can live in your Google Drive",
+ "cover": {
+  "lines": [
+   [
+    "Briefings",
+    "drop one on the home page, and it opens there"
+   ],
+   [
+    "Google Drive",
+    "a persona on each of your devices, not encrypted there"
+   ],
+   [
+    "Contacts",
+    "Send to them opens with the person and one box"
+   ],
+   [
+    "Seven circles",
+    "each claim with its evidence, and what was wrong"
+   ]
+  ],
+  "images": [
+   "d3-open.png",
+   "d3-drive.png",
+   "d3-circles.png",
+   "d3-versions.png"
+  ],
+  "inside": "8 slides with details, the screenshots, and all of it as text."
+ },
+ "slides": [
+  {
+   "tag": "The whole version",
+   "title": "v0.2.51, v0.2.52 and v0.2.53 in one minute",
+   "says": [
+    "v0.2.51, 19:02: three steps after sending, and answers in Messages, went live",
+    "v0.2.52, 21:48: briefings open on the main site, and files are counted",
+    "v0.2.53, 22:40: a persona in your Google Drive, contacts, and repairs",
+    "26 pages looked at twice after each of the last two: no faults"
+   ]
+  },
+  {
+   "tag": "New",
+   "title": "Drop this picture on the home page",
+   "says": [
+    "It opens there, with its slides and its files",
+    "The page says who signed it, and that nothing was changed",
+    "The same on Open, on Send, and on the use cases"
+   ],
+   "try": "https://send.sgit.ai/",
+   "image": "d3-open.png"
+  },
+  {
+   "tag": "New",
+   "title": "A persona in your own Google Drive",
+   "says": [
+    "Open to everybody, as you decided",
+    "The file has the private keys in it, not encrypted: Google can read it, and so can our sites with the same sign-in",
+    "The page says so before you choose, and offers this browser instead",
+    "You accepted that risk for this release, so the question comes back"
+   ],
+   "try": "https://send.sgit.ai/login/drive/",
+   "image": "d3-drive.png"
+  },
+  {
+   "tag": "New",
+   "title": "Contacts, and a key card",
+   "says": [
+    "Send to them opens with the person chosen, and the cursor in the box",
+    "A key card is taken in the field for their key, with its name",
+    "Not compared yet is said when a key is new"
+   ],
+   "try": "https://send.sgit.ai/contacts/"
+  },
+  {
+   "tag": "New",
+   "title": "What we count, and when a version went live",
+   "says": [
+    "Files sent: how many, how large, what type and which way",
+    "Never a name, and never what is in them",
+    "The versions page has the time of each release, in UTC"
+   ],
+   "try": "https://send.sgit.ai/versions/",
+   "image": "d3-versions.png"
+  },
+  {
+   "tag": "The truth about today",
+   "title": "What went wrong",
+   "says": [
+    "v0.2.52 lost the files of a briefing that was sent on as a file, for 52 minutes. v0.2.53 repairs it",
+    "The first deploy of v0.2.52 stopped at a test that looked a moment too early. The page was right",
+    "A real Google account on two devices was not tried by us"
+   ]
+  },
+  {
+   "tag": "Seven circles",
+   "title": "The article, with its evidence",
+   "says": [
+    "None of the thirteen tools has all seven: that holds",
+    "Delta Chat comes nearest, with six",
+    "29 marks change, and five sentences about us said too much",
+    "Our own row has one full circle left: open",
+    "PrivacyProtect, a near neighbour, was missing"
+   ],
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-882/work/cl-1.send.conductor/",
+   "image": "d3-circles.png"
+  },
+  {
+   "tag": "What comes next",
+   "title": "v0.2.54, and the new home page",
+   "says": [
+    "Who can read a saved password, said on both tool pages",
+    "A briefing that came as a photo says that its files are gone",
+    "The new home page keeps who should read it, up to the picture",
+    "ChatGPT reads the evidence of the seven circles a second time"
+   ],
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-496/work/cl-1.send.design/home-a.html"
+  }
+ ],
+ "needs": [
+  {
+   "id": "several",
+   "title": "What should several people mean on the new home page?",
+   "why": "One picture for each person works with the format of today. One picture for all of them needs a new format, and a reading by security.",
+   "options": [
+    "One picture for each person first",
+    "One picture for all"
+   ],
+   "minutes": 1
+  }
+ ],
+ "blockers": [],
+ "work": [
+  {
+   "name": "Briefings on the main site",
+   "state": "live",
+   "says": "v0.2.52, and repaired in v0.2.53.",
+   "link": "https://send.sgit.ai/"
+  },
+  {
+   "name": "A persona in Google Drive",
+   "state": "live",
+   "says": "v0.2.53. Two real devices are still to be tried.",
+   "link": "https://send.sgit.ai/login/drive/"
+  },
+  {
+   "name": "The counting of files",
+   "state": "live",
+   "says": "The first weekly list comes on Monday."
+  },
+  {
+   "name": "The evidence for the seven circles",
+   "state": "live",
+   "says": "The article is being corrected by the newsroom.",
+   "link": "https://sovereignwebsite.github.io/Issues__Send/issues/send-882/work/cl-1.send.conductor/"
+  },
+  {
+   "name": "v0.2.54",
+   "state": "next",
+   "says": "Words, and three repairs. It is being joined."
+  },
+  {
+   "name": "The new home page",
+   "state": "next",
+   "says": "The drawing is ready for a third round of visitors.",
+   "link": "https://sovereignwebsite.github.io/Issues__Send/issues/send-496/"
+  }
+ ],
+ "since_last": [
+  {
+   "when": "21:28 UTC",
+   "what": "You said yes to v0.2.52 and v0.2.53."
+  },
+  {
+   "when": "21:47 UTC",
+   "what": "You opened personas in Google Drive to everybody."
+  },
+  {
+   "when": "21:48 UTC",
+   "what": "v0.2.52 went live."
+  },
+  {
+   "when": "22:40 UTC",
+   "what": "v0.2.53 went live, after your second yes."
+  }
+ ],
+ "know": [
+  "The screenshots are from the live site and from the evidence page. What is in them is made up or public.",
+  "Nothing here was tried on a real phone by me.",
+  "Send this picture as a file. A chat that sends it as a photo keeps only the cover."
+ ],
+ "next": [
+  {
+   "what": "Try your persona in Google Drive on two devices",
+   "who": "you, with cl-1.send.drive"
+  },
+  {
+   "what": "v0.2.54 to its tests and to security",
+   "who": "me"
+  },
+  {
+   "what": "Debrief 4 with v0.2.54",
+   "who": "me"
+  }
+ ]
+}
