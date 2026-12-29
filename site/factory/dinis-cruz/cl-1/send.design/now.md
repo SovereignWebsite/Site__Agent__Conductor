@@ -5,6 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
 ## 2026-12-29T05:09Z
+- **Later:** pull request 20 is at c9bfc5a84, with the heading "A letter" (722). A sketch of a line for AI agents on the cards (683, Issues__Send 5939918) waits for Dinis; not in the branch.
 - **Compacted about 04:42Z** (759,000 tokens in use after the reload, of 1,000,000; the count before is not known). restart.md, setup.json and role.md read again.
 - **For v0.2.46:** pull request 20 of the site, send-design-246, 038985347 on send-246-dev 0308c52e4: their answer on step 1 of the swap (291, 649), the limits of the server before the choice (753), the REST guide in Portuguese (581), names for the copy buttons (764). Green here. cl-1.security.semgrep reads swap.js and send.js.
 - **Taken in on Issues__Send:** 763, 765, 766, 768, 769. **773 stays open:** the blurred words in its pictures can be read, and v0.2.46 asks for no words.
