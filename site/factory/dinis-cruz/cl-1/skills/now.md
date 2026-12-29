@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
 ## 2026-12-29T23:57Z
+- **Joiner review: pass** at 831b4e0 (Site__Agent__JML 1605e32). Its two notes, JML-SK1 and JML-SK2, are answered in this commit, in role.md and setup.json.
+- **Dinis's yes** at 23:56:34Z, event 1c7905fb-891f-84ce-bf2c-623279585e77, in cl-1.maestro's session ("Yes to all 3", read at source). The question, as cl-1.maestro passed it on: this team starts its first tasks once cl-1.maestro has read the plan, and nothing is published on the site before Dinis has seen the plan.
+- **Then, in this area:** the form of a listing with cl-1.security.semgrep, and the seed of Issues__Skills.
+
+## 2026-12-29T23:57Z
 - **The plan is shown to Dinis** in this session. cl-1.maestro says that he reads it in the morning. The joiner review and the licence are asked for.
 - **From cl-1.maestro:** the provenance of a check has the form of cl-1.rm.conductor, and a task stays taken for three hours. Both are in role.md and restart.md. The two repositories of the cell are on their way.
 

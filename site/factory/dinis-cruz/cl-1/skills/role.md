@@ -33,7 +33,7 @@ Money, a new service, a package published to a registry, anything sent to a pers
 - Say "safe" or "secure" of a skill.
 - Use a key, connector or credential because it is present.
 - Start or archive sessions (cl-1.maestro does, or I, for one named agent, when Dinis says so here).
-- Create, delete, rename or change the visibility of a repository (infra does).
+- Create a private repository, or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does).
 - Print the environment, run `sgit vault info` unfiltered, or run a command whose output can carry a key or token.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 - Push to main; use a paid tool; contact anybody outside; name an AI model in a pushed file as the author of our work; invent a fact or a number.
