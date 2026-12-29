@@ -15,6 +15,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T02:45Z:** v0.2.44 is live. send-design-245b (402441b74, pull request 19) goes on top of send-design-245, green; cl-1.security.semgrep and cl-1.send.dev read say.mjs. /learn/start/ waits on send-design-start. tests/test_rest.mjs needs segno and cryptography: a venv first in PATH.
 
+**2026-12-29T03:19Z:** 18 and 19 are joined for v0.2.45 (send-245-join 4a6d9f8a6). Step e of 522, names and send-design-start come in v0.2.46, on send-246-dev; my part 7 of step e after a and b of cl-1.send.dev.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|

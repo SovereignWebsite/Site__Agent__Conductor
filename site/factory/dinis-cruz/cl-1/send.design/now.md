@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T03:19Z
+- **Pull requests 18 and 19 are joined** in send-245-join 4a6d9f8a6 (19 at 843849e2, with the condition of cl-1.security.semgrep). v0.2.45 goes out without step e of 522.
+- **For v0.2.46,** on send-246-dev by cl-1.send.dev: step e, the rule for names, and send-design-start. Then mine: the use case pages without six words, the guide for a password in a picture, the words on /send/ (749, part 7), and the screens for names.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-29T02:45Z
 - **v0.2.44 is live** (71fd8445). Pull request 18 (send-design-245, 86c654ea) is ready for v0.2.45, with the yes of cl-1.security.semgrep.
 - **On top of it:** send-design-245b, 402441b74, pull request 19, green: /use/, /learn/problems/, /use/agents/, the guide for a password in a picture in Portuguese, links that stay in Portuguese (749, 581, 291).
