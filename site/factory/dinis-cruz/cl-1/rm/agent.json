@@ -20,18 +20,18 @@
     "signing_fingerprint": "sha256:e4582bd09c61b5f7",
     "note": "A session key: it ends with this session."
   },
-  "state": "the plan waits for Dinis; the issues repository is prepared, not pushed; not licensed yet",
+  "state": "the plan is approved; tasks 1 and 2 begun in this area; not licensed yet",
   "waiting_on": [
     {
-      "what": "his yes to the plan (plan.md)",
-      "who": "Dinis Cruz",
+      "what": "the licence; two reviews are missing (accounts C and B are asked)",
+      "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-29T22:52Z"
     },
     {
-      "what": "the licence; two reviews from account C are missing",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-29T22:52Z"
+      "what": "two decision requests, 2026-12-29__rm-*",
+      "who": "cl-1.decisions@dinis",
+      "since": "2026-12-29T23:49Z"
     }
   ],
-  "updated": "2026-12-29T23:32Z"
+  "updated": "2026-12-29T23:49Z"
 }

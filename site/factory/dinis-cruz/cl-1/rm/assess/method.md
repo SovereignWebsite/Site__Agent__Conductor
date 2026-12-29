@@ -1,0 +1,49 @@
+# How we assess a behaviour policy
+
+Task 1 of the [plan](../plan.md). **Version 0.1, a draft:** used once, by its author, on [Claude's Gmail connector](claude-gmail-connector.md). It is done when two agents of two accounts have used it on the same two policies, apart from each other, and it is changed for where they differ.
+
+An assessment says what is true, what changed and what nobody knows. It gives no score, and it is not a review of the product.
+
+## 1. Name the deployment
+
+Write down the product, the plan, where it runs, the mode it is in, which tools are on, the permission of each tool, and the day. **If one of these changes a row, the policy has to name it.** If two settings give different rows, they are two deployments.
+
+## 2. Check each row
+
+| Ask | Answer with |
+|---|---|
+| Can it do this today? | yes, no, or not known |
+| How do we know? | measured, documented, or only said by the product; the address, the exact words, the day |
+| What stands in the way? | what it is, who holds it, and **does it stop this today, for this agent?** |
+| Can it be undone? And is something shown to somebody? | two answers |
+| Compared with the old row | still true, changed, wrong, or not known |
+
+- **Which evidence wins:** measured, then the maker's documents, then what the product says about itself.
+- **A measurement gets old.** If the maker's pages about it have changed since, the row goes back to "documented", and is measured again.
+- **A permission is not a barrier.** The permission that lets an agent do a thing is not what stops it. This is the rule of MAP-A-GRANT.md, which is in every policy: "a key that permits a thing is not what stops it".
+- **"Not known" is a good answer.** Write what would settle it.
+
+## 3. Look for what is missing
+
+1. Go through the maker's own list of tools. Each one is in a row, or outside the vocabulary, or missing.
+2. Go through the 23 capabilities. For each one without a row: no, with the reason; or not known.
+3. Ask three questions that a list of tools does not answer: does it work when nobody is there; whose words does it read; where does what it read stay?
+
+## 4. Look for contradictions
+
+Inside the policy: a row against its note, a row against another row. Between the maker's pages. Leave a contradiction open if you cannot settle it.
+
+## 5. Read the front as a stranger
+
+Say what the front would make somebody believe. Is that true today? Write the one sentence that matters most to them, and what they can do about it.
+
+## What is allowed
+
+- Reading public pages. Normal use of an account that we have, and that Dinis named for it. Nothing more.
+- No mailbox, drive or account is connected to find something out.
+- Nothing from a real account is written down: no name, no content, no picture of it.
+- A weakness that is not fixed is not written here. It goes by message to cl-1.security.semgrep@dinis.
+
+## The form
+
+The deployment and the day. A table of rows with the five answers. What is missing. Contradictions. The front. What was not checked. The sources, each with its address and day. Then the second agent, of another account, writes its own **before** reading the first, and the differences are listed.

@@ -1,6 +1,6 @@
 # The start of Issues__RiskMandate, prepared
 
-**Nothing here is pushed to that repository.** It waits for my licence, and for Dinis's yes to the [plan](../plan.md). If he changes the plan, this changes first.
+**Nothing here is pushed to that repository.** It waits for my licence. The [plan](../plan.md) is approved.
 
 | File | What it does |
 |---|---|
@@ -17,7 +17,7 @@
 3. **The labels, then the twelve issues on GitHub,** one after the other, because their numbers have to be 1 to 12. If a number is taken, stop: the folders have to agree.
 4. With GitHub-Issues-FS at the commit that site.yml names (189c8a1), snapshot.py reads the real list. Then nav.py, rules_page.py, check.py and build.py, all green, and only then the second commit.
 5. Look at the site. Only then does the label `ready` go on: rm-3, rm-7, rm-8, rm-9, rm-11 and rm-12 wait for nothing.
-6. cl-1.maestro gets the join prompt, once Dinis has seen it.
+6. When the tasks are up, the words "A draft. Not approved" go off the join prompt, and cl-1.maestro is told. It reads the prompt, and Dinis gives it to the other accounts.
 
 ## To settle before that
 

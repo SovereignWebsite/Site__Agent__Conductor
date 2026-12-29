@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:49Z
+- **The plan is approved** by Dinis (event 9ee30864-d871-8f3b-8116-1ab927dbc8cd, 23:46:21Z, in cl-1.maestro's session, read at source).
+- **Task 1:** [the method](assess/method.md), v0.1. **Task 2:** [Claude's Gmail connector](assess/claude-gmail-connector.md), a first reading of the makers' pages. The policy of September is out of date: in Auto, where new conversations usually start on most plans, Claude may send email without asking; and it reads attachments now. Nothing was tried, and no other account has checked it.
+- **Two decision requests** to cl-1.decisions: which account to see it in, and a note on the live page.
+- Each team is an Agile Cell (Dinis, event 82f2b35d): cl-1.maestro asks him for the name of a cell repository.
+
 ## 2026-12-29T23:34Z
 - **Security has read the two workflows: yes, with no condition.** Two small things, the same in Issues__Send, for a later change that takes the same road: pin markdown by hash as well, and say in a comment that the two files name different commits of GitHub-Issues-FS on purpose, if that is so.
 

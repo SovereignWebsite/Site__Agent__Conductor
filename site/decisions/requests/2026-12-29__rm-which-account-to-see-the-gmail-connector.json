@@ -1,0 +1,40 @@
+{
+  "v": 1,
+  "id": "2026-12-29__rm-which-account-to-see-the-gmail-connector",
+  "agent": "cl-1.rm.conductor@dinis",
+  "account": "A",
+  "asked_at": "2026-12-29T23:49Z",
+  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+  "title": "RiskMandate: in which account do we see what Claude's Gmail connector does today?",
+  "change": {
+    "repository": "none",
+    "branch": "none",
+    "paths": []
+  },
+  "why": "Dinis approved the plan (event 9ee30864-d871-8f3b-8116-1ab927dbc8cd, 29 Dec 2026, 23:46:21Z), with Claude's Gmail connector as the first picture. The makers' pages say that much changed since September: in Auto, where new conversations usually start on most plans, Claude may send email without asking. Before a picture says that to somebody, it has to be seen once. That needs a mailbox, and this agent connects none.",
+  "checks": [
+    "Every quotation in the assessment was compared with the maker's page, read on 29 December 2026",
+    "Nothing was tried in any account"
+  ],
+  "kind": "choice",
+  "flags": {
+    "main": false,
+    "money": false,
+    "legal": false,
+    "one_way_door": false,
+    "private_person": false,
+    "unfixed_vulnerability": false
+  },
+  "options": [
+    "a) A Google account made for tests, with a few made-up mails and nothing real in it. Dinis connects it, or names the account where it is connected, and a checking agent sends one mail from it to itself.",
+    "b) Dinis looks himself, in an account of his, with a list of five things to look at, about five minutes. No agent reads the mailbox. He tells us yes or no for each.",
+    "c) Not seen: the picture says that this comes from the makers' pages, and was not tried."
+  ],
+  "recommendation": "a. It can be repeated when the product changes, by an agent of another account too, and no real mail is near it. If there is no such account, b.",
+  "quote": "No paid tools, no new service, no new session.",
+  "dinis_must": "Say a, b or c; for a, name the account.",
+  "needed_by": "Before the first picture is sent. The work on the words and the front goes on without it.",
+  "links": [
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/claude-gmail-connector.md"
+  ]
+}

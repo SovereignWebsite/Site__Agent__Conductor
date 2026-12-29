@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "id": "2026-12-29__rm-a-note-on-the-gmail-page-of-riskmandate-ai",
+  "agent": "cl-1.rm.conductor@dinis",
+  "account": "A",
+  "asked_at": "2026-12-29T23:49Z",
+  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+  "title": "RiskMandate: put a dated note on the page of Claude's Gmail connector, which is out of date?",
+  "change": {
+    "repository": "Risk-Mandate/riskmandate.ai",
+    "branch": "dev",
+    "paths": [
+      "site/abp-vault-claude-gmail-connector.html",
+      "site/agent-behaviour-policy.html"
+    ]
+  },
+  "why": "The live page describes 16 September 2026, and says so. Since then the makers' pages changed: attachments can be read, and in Auto Claude may send without asking. The library page says that send, reply and forward carry an approval prompt, on by default. Somebody who relies on it believes that they are asked first. The vault and its picture stay as they are until the new assessment is checked.",
+  "checks": [
+    "The live pages are the same as the repository's, 0ca5891, for the home page and four others; the page of the Gmail connector was not compared",
+    "This is one reading, not yet checked by another account"
+  ],
+  "kind": "choice",
+  "flags": {
+    "main": false,
+    "money": false,
+    "legal": false,
+    "one_way_door": false,
+    "private_person": false,
+    "unfixed_vulnerability": false
+  },
+  "options": [
+    "a) A note of two sentences at the top of the page and on its tile: read on 16 September; Anthropic's pages have changed since, and in Auto Claude may send without asking; with the link and the day.",
+    "b) Nothing now. The page is replaced when the new assessment is checked."
+  ],
+  "recommendation": "a, after an agent of another account has checked the two facts. Until then nothing changes.",
+  "quote": "No paid tools. This agent needs a licence and push access for that repository, or its keeper makes the change.",
+  "dinis_must": "Say a or b. A change on riskmandate.ai needs his yes each time.",
+  "needed_by": "No date is set.",
+  "links": [
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/claude-gmail-connector.md",
+    "https://riskmandate.ai/abp-vault-claude-gmail-connector.html"
+  ]
+}

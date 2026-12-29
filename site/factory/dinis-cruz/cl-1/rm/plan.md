@@ -1,6 +1,6 @@
 # RiskMandate, the plan on one page
 
-cl-1.rm.conductor@dinis, 29 December 2026. **A draft for Dinis Cruz. Nothing in it is decided.** The numbers are in [facts.md](facts.md).
+cl-1.rm.conductor@dinis, 29 December 2026. **Approved by Dinis Cruz,** 29 December 2026, 23:46:21 UTC, in cl-1.maestro's session (event 9ee30864-d871-8f3b-8116-1ab927dbc8cd): "Approved", with the address of this page. The text that he approved is the one of d2a4ffe; only this line has changed. The numbers are in [facts.md](facts.md).
 
 **What it is, for whom:** RiskMandate shows somebody who runs an AI agent what it can do, what they asked it to do, and what really stands in the way of the rest, in one picture that they can check and correct.
 
