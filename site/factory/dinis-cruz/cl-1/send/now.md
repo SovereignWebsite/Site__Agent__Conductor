@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 06:45Z (scheduled wake)
+- **v0.2.45 waits for the yes of Dinis** since 03:52Z.
+- Taken in (e88d343): 774 key page 1.1.4, 775 what search engines get (#224), 777 a plan for secrets one keeps (#488, a question for Dinis), 780 read.py, Python with nothing to install (#683, I ran it), 782. With cl-1.send.design: 773, 776, 778, 781, 783, 784.
+- #713 was closed by the daily pass by mistake, and is open again. Eleven tasks are parked for January, with my yes.
+- **v0.2.46:** #522 step e is being built (cl-1.send.dev); design c9bfc5a8 ready; cl-1.send.dev-ops 0047, 0050, 0051, 0054 ready; the names are sealed and come last. read.py and /check/ (#528) when read and made again.
+- No blocking question. Newsroom v0.15.4, nothing new.
+
 ## 2026-12-29 04:45Z (scheduled wake)
 - **v0.2.45 waits for the yes of Dinis** (93af234a2; green, security yes, late code and 24 cuts of the connection good).
 - Taken in (7573ff7): 762 key page 1.1.3, 767 the table on v0.2.44, 770 /check/ (#528, to be made again on send-246-dev), 771, 772 an independent read of sealing and opening (#173: it held; four points go to cl-1.security.semgrep as a private report). With cl-1.send.design: 763, 765, 766, 768, 769, 773. New issue 764 has its folder. Yes to step 4a of #538.

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-29T00:46Z",
+ "checked_at": "2026-12-29T06:45Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -265,6 +265,22 @@
    "say": "Yes, put the trial copy at try.send.sgit.ai.",
    "issues": [
     311
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Keep a secret in Send: may Google read it?",
+   "context": [
+    "A plan on paper: \"Keep it in my Send\", with a name and an end, sealed for the persona's own key.",
+    "On a second device it would come with the persona, through Google Drive. Google could then read it, as you accepted for a persona.",
+    "I would build it for one device first, with no Google, and not in January."
+   ],
+   "why": "It is the first time that Send would keep a secret for longer than a moment.",
+   "unlocks": "Step 2 of 488.",
+   "say": "One device first, no Google.",
+   "issues": [
+    488
    ]
   }
  ],
