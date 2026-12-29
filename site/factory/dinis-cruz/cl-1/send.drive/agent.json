@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Personas in Google Drive (605 E) are built on send-drive-persona, on the word of Dinis. Security reads",
+  "state": "#840 (preview, bar, new layout of /open/) and the repair of the page after sending are on send-249-drive of the site. Security reads. Next: the trial of personas in Google Drive",
   "waiting_on": [
     {
       "what": "his word in this session that cl-1.send.drive has this lane (licence condition DR1)",
@@ -29,16 +29,16 @@
       "since": "2026-12-28T15:00Z"
     },
     {
-      "what": "the choice of a design for the files (657): what the list says first",
+      "what": "his word that /open/ may ask Google for size and preview before a press (#840)",
       "who": "Dinis Cruz",
-      "since": "2026-12-28T14:40Z"
+      "since": "2026-12-29T15:45Z"
     },
     {
-      "what": "the reading of send-drive-persona",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-29T14:37Z"
+      "what": "reading send-249-drive 749076de",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-29T15:45Z"
     }
   ],
-  "updated": "2026-12-29T14:37Z",
+  "updated": "2026-12-29T15:45Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }

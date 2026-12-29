@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T15:44Z
+- **Compacted** once since the last entry, between 14:37 and 14:49 UTC.
+- **Dinis tried the whole way with his own account:** a large movie into his Drive, the link, opened in another browser, played, saved. "I confirm the round trip".
+- **His remarks are issues now, at his word here:** #840 (mine), #842, #843, #844, #845 of Issues__Send, and comments on #466, #510, #605, #649, #652, #657. #841 is joined into #839. cl-1.send.conductor and cl-1.send.pm know.
+- **Built:** branch send-249-drive 749076de of the site, on send-249-join. The page after sending no longer falls back to a link; and #840: an encrypted preview beside a large file, a bar with Stop, "Download", a new layout with the way back.
+- **One promise changes with it:** /open/ asks Google for the size and the preview when it opens, before a press. The file waits for the press.
+- **Waiting:** security on that head; the release; Dinis on that promise.
+- **Next:** the trial of personas in Drive on the same base: its tests are not adapted, nothing of it is pushed. Then part 5 of #840, keep a file in this browser.
+
 ## 2026-12-29T14:37Z
 - **Dinis, here, 14:25:53 UTC, event 40da3f2d-03b2-4902-bb20-5b9fe242c4e8: "Use the shared one",** to a Google project of its own for personas in Drive or the shared one, after the risk was said to him. Then: "since I'm also using this (for now) to create and test the entire GDrive workflow".
 - **Built:** branch send-drive-persona of the site, on send-247-join 0157ead8. Personas in Google Drive are switched on, with a Start of their own. The risk stands beside the buttons, on the security page and on the privacy page.
