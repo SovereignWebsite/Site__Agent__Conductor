@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "Handed in: two new people write to each other, timed; and twenty agents read one picture",
+  "state": "Handed in: two drawings of a file viewer; and a repair of the page Open on a slow line",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -73,7 +73,7 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-29T13:55Z",
+  "updated": "2026-12-29T16:36Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
     "#581",
