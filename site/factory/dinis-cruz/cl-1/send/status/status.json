@@ -1,13 +1,13 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T00:46Z",
+ "checked_at": "2026-12-29T02:44Z",
  "working": [
   {
    "issue": 749,
    "who": "cl-1.send.dev, cl-1.send.design; four parts free",
    "what": "The first minute: eight places where somebody new stops",
-   "state": "new; parts 1 to 3 and 7 for v0.2.45"
+   "state": "all eight parts are handed in or being built, for v0.2.45"
   },
   {
    "issue": 605,
@@ -103,7 +103,7 @@
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "a secret in two pictures is live. A file in two pictures live, v0.2.43; the words leave the pages after it, when Dinis has said what comes first"
+   "state": "live, v0.2.44: a secret, a file and a file inside a picture as two pictures. In v0.2.45 the words leave every page, and one picture is the first choice"
   },
   {
    "issue": 515,
@@ -199,7 +199,7 @@
    "issue": 713,
    "who": "cl-1.send.dev-ops; other parts open to every account",
    "what": "Every workflow three ways: on the page, by an agent, or mixed",
-   "state": "the table is tried, the plan of one program is read by security and being built"
+   "state": "live, v0.2.44: send.mjs with files, personas, signing and JPEG. \"Do it with your agent\" comes in v0.2.45"
   }
  ],
  "not_free": {

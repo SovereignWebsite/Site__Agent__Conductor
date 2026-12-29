@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 02:44Z (scheduled wake)
+- **v0.2.44 is live** since about 02:15Z (deploy 52430352238, first try). 23 pages at two sizes, two pictures of a file from send.mjs opened on the live page, 19 examples good (cl-1.send.dev-ops). Not on a real phone, not in Safari.
+- **Dinis, 02:07:51Z (6ab1ae8c-601d-8910-8368-0c6740df9098), on names:** "We need to limit the chars that can be used (from a usability and an injection point of view) which need to be enforced on both sides (sender and receiver)". A list of what is allowed, one table for the page and the programs; cl-1.send.dev plans it with cl-1.security.semgrep, for v0.2.45, in place of e16b4899. A card with a refused name opens, the name is never shown, and the reader gives one. No public issue before it is live.
+- Taken in (7af27a6): 750, 752, 757, 760. With cl-1.send.design, on one branch: 751, 754, 755, 756, 758, 759, 761. New issue 753 has its folder. Yes to the plan of 528, points 4 and 5, for v0.2.46.
+- #660: the last round found no hole for money, three lockouts; 1.1.3, then a decision of Dinis.
+- **Open with Dinis:** for a small file, "In a picture" first in place of Google Drive (#749).
+- No blocking question. Newsroom v0.15.3, nothing new.
+
 ## 2026-12-29 02:06Z
 - **v0.2.44 is on its way live**, on "Yes" (02:05:29Z, 1ccaa124-145f-8dbe-a279-88946f514007): dev 71fd8445, deploy run 52430352238. Same tree as the green run 52414274377; cl-1.security.semgrep yes (round 286); the set with late code 141 of 142, and the one is a test of speed.
 - **v0.2.45, ready to join:** cl-1.send.dev e16b4899 (#749 parts 2 and 3, names), send-design-245 86c654ea, cl-1.send.dev-ops 0042, 0044, 0046. Being built: /open/ with no connection (#749 part 1, a hidden frame of /secret/, chosen by security), #522 d and e. 0047 only together with step e.
