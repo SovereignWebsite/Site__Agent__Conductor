@@ -49,6 +49,23 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Infographics by ChatGPT: which ones for the home page?",
+   "context": [
+    "19 small drawings: sovereignwebsite.github.io/Issues__Send/issues/send-823/work/cg-1.send.design/gallery/index.html",
+    "Three sheets, such as \"Who can open it?\": in issues/send-823/work/cg-2.send.conductor/ of Issues__Send.",
+    "My pick: the sheet \"Who can open it?\", and numbers 12, 13 and 14 as a row of three."
+   ],
+   "why": "The new home page needs pictures that say what Send does.",
+   "unlocks": "The new home page (#496).",
+   "say": "The numbers that you like, or: none, try again.",
+   "issues": [
+    823,
+    496
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Who runs Send, and what happens if it stops?",
    "context": [
     "Two AI visitors read the site to decide whether to trust it. Both understood how it works, and neither found who is behind it.",

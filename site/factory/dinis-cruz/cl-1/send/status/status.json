@@ -1,31 +1,55 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T13:28Z",
+ "checked_at": "2026-12-29T14:46Z",
  "working": [
   {
    "issue": 818,
    "who": "cl-1.send.design; the test of today is free",
    "what": "Start with a message: the first picture says something and brings the key along",
-   "state": "a page to click with two phones: first a postcard, then letters"
+   "state": "the way of today is timed: ten presses before the first word. The plan of the postcard is read by security"
   },
   {
    "issue": 824,
    "who": "cl-1.send.skill, cl-1.send.conductor",
    "what": "Skills: what a person can give to their own agent",
-   "state": "in conversation with Dinis; the draft of Use Send is started"
+   "state": "the page /skills/ is in v0.2.48; the draft of Use Send waits for its five testers"
+  },
+  {
+   "issue": 676,
+   "who": "cl-1.send.design",
+   "what": "The menu of six entries",
+   "state": "in v0.2.48: green and read by security"
+  },
+  {
+   "issue": 838,
+   "who": "cl-1.send.design",
+   "what": "The access key on the page that sends, and clearer Settings",
+   "state": "being built, for v0.2.49"
+  },
+  {
+   "issue": 18,
+   "who": "cl-1.send.dev",
+   "what": "Larger files through Send, 100 MB first",
+   "state": "the library is written; the page is being built"
+  },
+  {
+   "issue": 821,
+   "who": "cl-1.send.tools",
+   "what": "The tools",
+   "state": "Dinis gives the direction in its session: the video recorder and the narrated review first"
   },
   {
    "issue": 816,
    "who": "cl-1.send.skill, cl-1.send.design; the test is free",
    "what": "A picture made for an agent, that says itself how it is read",
-   "state": "the set of pictures is made and with security; a page to click is there; the test comes next"
+   "state": "twenty tries: an agent that can write a program needs no hint; the page for agents gets simpler first. The row with no web is open"
   },
   {
    "issue": 749,
    "who": "cl-1.send.dev, cl-1.send.design; four parts free",
    "what": "The first minute: eight places where somebody new stops",
-   "state": "eight parts are live, v0.2.45; ten more repairs are on send-247-join and being tested"
+   "state": "eight parts are live, v0.2.45; the other repairs are in v0.2.47, which waits for Dinis"
   },
   {
    "issue": 605,
@@ -121,7 +145,7 @@
    "issue": 522,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Strong keys only, and pictures that one can tear in two (539)",
-   "state": "for v0.2.47: done on send-247-join; the rule for names goes in last"
+   "state": "done, in v0.2.47: green, read by security, and waiting for the word of Dinis"
   },
   {
    "issue": 515,

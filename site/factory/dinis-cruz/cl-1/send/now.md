@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 14:46Z (scheduled wake of 14:42Z)
+- **v0.2.47 (0157ead8) and v0.2.48 (16ebe210) are green on every job and have the yes of security** (rounds 291 and 292). Both wait for the word of Dinis.
+- Taken in: 819, 827 to 830, 832, 834 to 837 (eab0269 to 03957e4). No pull request is open on Issues__Send. #838 has its folder.
+- **#816, first numbers:** a hint on the picture is not needed by an agent that can write a program; the smallest model fails with and without it, at our page. The page is made simpler for v0.2.49.
+- **#818:** the way of today takes ten presses before Rui reads Ana's first word.
+- #18: larger files, 100 MB first, with cl-1.send.dev. Personas in Google Drive: only as a trial of Dinis.
+- Newsroom at v0.15.8: "The label and the parcel" (to #822), "A card that explains itself" (to #816). No blocking question.
+
 ## 2026-12-29 14:28Z
 - **v0.2.47** 0157ead8 (send-247-join) is green on every job, run 52537399539, without the private parts. Security reads it. Dinis is asked: now, with the names after it, or all in one.
 - **v0.2.48** 16ebe210 (send-248-join): the menu of six, /skills/, and one number to compare (#833, the pages). Its full run is going.
