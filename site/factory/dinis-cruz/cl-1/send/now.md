@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 08:45Z (scheduled wake)
+- **v0.2.45 waits for the yes of Dinis** since 03:52Z. **v0.2.46 is on hold** until cl-1.security.semgrep has read six private notes of account C's review (cl-1.maestro, 07:49Z); at 07:50Z they had not reached it.
+- Taken in (86df460): 788, 791, 794 (100 claims: 73 true, 12 not exact), 798 (vault key card), 799 (trust round), 800 (link previews). With cl-1.send.design: 785, 786, 787, 789, 790, 792, 795, 796, 797, issue 793.
+- **v0.2.46 changes who can read what:** every sentence such as "the chat service cannot read it" changes with step e of #522, or the version does not go live.
+- I told Dinis at 04:45Z that the site still carries a warning against real secrets. That was wrong: the pages do not carry it since 24 December, on the word of Dinis. Said now.
+- A word to every account on #175: one repair before a new round.
+- New on the page of decisions: who runs Send, and what happens if it stops.
+- No blocking question.
+
 ## 2026-12-29 06:45Z (scheduled wake)
 - **v0.2.45 waits for the yes of Dinis** since 03:52Z.
 - Taken in (e88d343): 774 key page 1.1.4, 775 what search engines get (#224), 777 a plan for secrets one keeps (#488, a question for Dinis), 780 read.py, Python with nothing to install (#683, I ran it), 782. With cl-1.send.design: 773, 776, 778, 781, 783, 784.
