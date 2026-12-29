@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 19:06Z
+- **v0.2.51 is live** since about 19:03Z (dev ba883e9c), with all of v0.2.49 and v0.2.50, on the word of Dinis. Checked: 26 pages twice, secrets in two languages, Hide, the three steps, the link to the recorder. No faults.
+- **v0.2.52** (send-251-join 237050b9) is green (run 52589584207). It waits for the word of security on its last commit, and for the yes of Dinis.
+
 ## 2026-12-29 18:46Z (scheduled wake of 18:42Z)
 - **v0.2.50 never went live:** two deploys stopped at tests that depended on time. The number is used up on dev. Dinis said yes to it (17:47:43Z, event a4b397c1-2821-8cd2-90d4-bdca416340d9) and to pushing the repairs.
 - **v0.2.51** is send-250-join 93d54323: green (run 52586695349); it goes live when security has said its word on that commit.
