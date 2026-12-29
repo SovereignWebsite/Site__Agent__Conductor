@@ -251,7 +251,11 @@ Only tests, for the three red parts of GitHub's run 52504871604. try_example and
 
 `0059-send.mjs-says-of-every-secret-until-when-it-opens.patch`, for the version after v0.2.47, on send-247-join 5c22038d. sha256 6019ef7101a2a55c15108d42e9cc661368c750daf0cb007c074019ac1d262510. It takes the place of the first 0059 (in 23a4912); on top of the sealed pieces it is put together again when they are out
 
-For cl-1.send.skill (#825). Every secret that is made says until when it opens, with the day that stands on the picture, and so does `what` for the half with the data. The half with the key says that the other one knows. The day on one half alone is what its label says: only both halves together can be checked. The first form had the long number of a key too, for `what` and `--check`: that waits until our pages have one number for both people, by cl-1.send.dev.
+For cl-1.send.skill (#825). Every secret that is made says until when it opens, with the day that stands on the picture, and so does `what` for the half with the data. The half with the key says that the other one knows. The day on one half alone is what its label says: only both halves together can be checked. The long number of a key is in 0061.
+
+`0061-send.mjs-says-the-number-that-two-people-compare-and.patch`, for v0.2.48, on send-248-dev 37d0d8e3 after 0059. sha256 de12104c17fde3693e79bc9e57bf6086a32b9039247537185d1e370fd20673e2
+
+For #833: one number to compare. `what` says of a key card the number from both of its keys, as the pages do since 37d0d8e3 and as letters.mjs did already (`key` and `who`); of a public key alone, the number of that key. `--check` takes it, or the short number. The number of the encrypting key alone is refused for a card. A test asks send.mjs, letters.mjs and the code of the pages for the same card.
 
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 

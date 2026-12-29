@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T14:32Z
+- **0061,** for v0.2.48: send.mjs says the one number to compare (#833), and letters.mjs had it already.
+
 ## 2026-12-29T14:16Z
 - **0060,** a fifth sealed piece for v0.2.47, after the other four: asked for by cl-1.security.semgrep.
 
