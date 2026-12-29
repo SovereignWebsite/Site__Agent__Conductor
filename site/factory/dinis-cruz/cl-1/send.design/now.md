@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T05:09Z
+- **Compacted about 04:42Z** (759,000 tokens in use after the reload, of 1,000,000; the count before is not known). restart.md, setup.json and role.md read again.
+- **For v0.2.46:** pull request 20 of the site, send-design-246, 038985347 on send-246-dev 0308c52e4: their answer on step 1 of the swap (291, 649), the limits of the server before the choice (753), the REST guide in Portuguese (581), names for the copy buttons (764). Green here. cl-1.security.semgrep reads swap.js and send.js.
+- **Taken in on Issues__Send:** 763, 765, 766, 768, 769. **773 stays open:** the blurred words in its pictures can be read, and v0.2.46 asks for no words.
+- **v0.2.45** (93af234a2) is with cl-1.send.conductor and waits for Dinis. Pull requests 18 and 19 are closed when it is live.
+- **Next:** part 7 of 522 step e, after a and b of cl-1.send.dev.
+- **Waiting for Dinis:** 676, 497, 652, the vaults of Messages, DS1.
+
 ## 2026-12-29T03:19Z
 - **Pull requests 18 and 19 are joined** in send-245-join 4a6d9f8a6 (19 at 843849e2, with the condition of cl-1.security.semgrep). v0.2.45 goes out without step e of 522.
 - **For v0.2.46,** on send-246-dev by cl-1.send.dev: step e, the rule for names, and send-design-start. Then mine: the use case pages without six words, the guide for a password in a picture, the words on /send/ (749, part 7), and the screens for names.

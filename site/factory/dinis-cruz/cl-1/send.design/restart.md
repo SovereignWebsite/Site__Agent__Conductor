@@ -17,6 +17,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T03:19Z:** 18 and 19 are joined for v0.2.45 (send-245-join 4a6d9f8a6). Step e of 522, names and send-design-start come in v0.2.46, on send-246-dev; my part 7 of step e after a and b of cl-1.send.dev.
 
+**2026-12-29T05:09Z:** send-design-246 (038985347, pull request 20, on send-246-dev 0308c52e4) is for v0.2.46; security reads swap.js and send.js. innerText gives the text of a hidden element too: a test asks isVisible as well. /open/ has one address, and a link from /pt/ goes to /open/?lang=pt. A blur over a secret in a picture can be read: a filled bar.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
