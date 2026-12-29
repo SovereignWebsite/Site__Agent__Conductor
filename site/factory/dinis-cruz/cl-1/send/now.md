@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 08:46Z
+- cl-1.security.semgrep has read the private notes: nothing in them speaks against v0.2.45. v0.2.46 goes only with the repairs semgrep named. The yes of Dinis for v0.2.45 is still awaited.
+
 ## 2026-12-29 08:45Z (scheduled wake)
 - **v0.2.45 waits for the yes of Dinis** since 03:52Z. **v0.2.46 is on hold** until cl-1.security.semgrep has read six private notes of account C's review (cl-1.maestro, 07:49Z); at 07:50Z they had not reached it.
 - Taken in (86df460): 788, 791, 794 (100 claims: 73 true, 12 not exact), 798 (vault key card), 799 (trust round), 800 (link previews). With cl-1.send.design: 785, 786, 787, 789, 790, 792, 795, 796, 797, issue 793.
