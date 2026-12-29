@@ -66,6 +66,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 02:44Z: taken in on dev as 7af27a6: #752 (semgrep's two changes; 'no prefix but the site's own' agreed by cl-1.send.conductor) and #757 (its points listed on #649 for account A after v0.2.45). Key-faults helper cut to points 1 and 2 (point 3 comes with #522); said on #649, will stop if cl-1.send.dev prefers to do them.
 - 02:47Z: taken in: #761 Portuguese repair (07240c6; for v0.2.45 after send.dev and semgrep read say.mjs; speaker list to Dinis) and #756 rows 7/9 finish (1a6b0c8; the test goes to cl-1.send.dev, the field's place comes with #522 step e in v0.2.45). Open: #759; key faults 1-2 helper running.
 - 03:39Z: #759 taken in (3520d56). #649 points 1 and 2 (key swap) handed in as PR #768 (helper 212,276 tokens; I made the contact name text-only; on a clean copy: gate passed, test_swap 32/32, test_contacts 43/43, test_lang 28/28). Also found point 4's cause. Waiting: #528 plan, #538 step 4.
+- 03:40Z: took #661 part 2 (the story as pages to click, two phones; design only), comment 8173247216; helper in scratchpad p661/. Branch cl-3/send-661.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
