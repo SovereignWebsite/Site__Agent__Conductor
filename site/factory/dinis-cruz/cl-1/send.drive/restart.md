@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 - **#658 is live** (v0.2.40, 28 Dec 2026). Open there: whether the sign-in holds a whole hour with a real account.
 - **#605 E, personas in Google Drive:** Dinis chose the shared Google project (29 Dec 2026, event 40da3f2d). The first form is branch send-drive-persona (4393ac04). It becomes a trial that he switches on at an address given to him; that form is not pushed yet, and its tests are to be adapted. Base: send-249-join.
-- **#840:** parts 1 to 4 are on branch send-249-drive (749076de), read by security before a release. Part 5, keep a file in this browser, is open.
+- **#840:** parts 1 to 4 are on branch send-249-drive (1968b8e3), read by security before a release. Part 5, keep a file in this browser, is open.
 - **#657:** the list of files is in v0.2.41 (send-241-join). The real page waits for Dinis's choice of a design; design B is in issues/send-657/work/cl-2.send.conductor/ of Issues__Send. Nothing past the list before that.
 - **#661:** part 1 is handed in (661-part-1.md). No code before security has read part 3.
 - **The names of the sites:** the security page of Send names the sites that are set up for the sign-in that we share (Google project 374618197906; the register is cl-1.gcp's). When a site with a sign-in of its own joins or leaves that project, the line in website/pages/learn/security/index.md and its test in tests/test_signin.mjs change in the same release (security, 28 Dec 2026).
