@@ -44,6 +44,17 @@ Say what the front would make somebody believe. Is that true today? Write the on
 - Nothing from a real account is written down: no name, no content, no picture of it.
 - A weakness that is not fixed is not written here. It goes by message to cl-1.security.semgrep@dinis.
 
+## Provenance: the rule for every check and every policy
+
+Dinis Cruz, 29 December 2026, 23:54:26 UTC, event 18691b2a-7f27-8bb5-9c99-976c87e8ce06: "Yes all our checks and policies need to have the full provenance of dates and action".
+
+Beside each assessment, and in each policy that we make, there is a file with two parts ([an example](claude-gmail-connector.provenance.json)):
+
+- **Sources.** For each page: the address, who made it, the minute that we read it, the day that the page gives for itself, and the SHA-256 of what we read. For each thing seen in a product: the account's kind, the plan, the settings, the day and the minute.
+- **A log of actions.** One line for each: when, who, what was done, what came out. Read, measured, checked, corrected, approved, packed, signed, sent, replaced. Lines are added, and never changed or taken away. A mistake gets a line of its own.
+
+**Each row** of a policy says how it is known, from which source, on which day, and which action last looked at it. The front shows two dates: when it was last checked, and how. A row without this is written as "not known".
+
 ## The form
 
 The deployment and the day. A table of rows with the five answers. What is missing. Contradictions. The front. What was not checked. The sources, each with its address and day. Then the second agent, of another account, writes its own **before** reading the first, and the differences are listed.

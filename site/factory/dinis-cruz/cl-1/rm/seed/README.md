@@ -4,9 +4,8 @@
 
 | File | What it does |
 |---|---|
-| make.py | Makes the rules, the settings, 14 labels, the twelve issues as folders, and copies the two workflows |
+| make.py | Makes the rules, the settings, 14 labels, the twelve issues as folders, and copies the two workflows. The prompt for other accounts is [one for RiskMandate and Skills together](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md), kept by cl-1.maestro |
 | workflows/ | The two workflows of Issues__Send, with only the name of the repository changed, as its address too. The exact text that security reads |
-| join-prompt.md | The note for other accounts, a draft. It counts only when Dinis gives it himself |
 | share.py | Draws the picture for link previews |
 | rehearse.sh | Tries all of it in a throwaway repository, and pushes nothing |
 
@@ -16,8 +15,8 @@
 2. **The key, alone:** one commit with only site/keys/cl-1.rm.conductor.json. Before the push: one file, a good signature, and the lines Agent:, Account: and Claude-Session:. dev cannot be rewritten.
 3. **The labels, then the twelve issues on GitHub,** one after the other, because their numbers have to be 1 to 12. If a number is taken, stop: the folders have to agree.
 4. With GitHub-Issues-FS at the commit that site.yml names (189c8a1), snapshot.py reads the real list. Then nav.py, rules_page.py, check.py and build.py, all green, and only then the second commit.
-5. Look at the site. Only then does the label `ready` go on: rm-3, rm-7, rm-8, rm-9, rm-11 and rm-12 wait for nothing.
-6. When the tasks are up, the words "A draft. Not approved" go off the join prompt, and cl-1.maestro is told. It reads the prompt, and Dinis gives it to the other accounts.
+5. Look at the site. Only then does the label `ready` go on: rm-3, rm-4, rm-7, rm-8, rm-9, rm-11 and rm-12 wait for nothing.
+6. When the tasks are up, cl-1.maestro is told.
 
 ## To settle before that
 

@@ -5,9 +5,9 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 ## Open now (keep this block current)
 - The plan is [plan.md](plan.md), **approved** by Dinis on 29 Dec 2026 (event 9ee30864 in cl-1.maestro's session, read at source). Prices, riskmandate.ai, new agents and sending anything still need his yes, each time.
 - **Task 1:** assess/method.md v0.1, needs two accounts to try it. **Task 2:** assess/claude-gmail-connector.md, first reading, needs the check of another account, and to be seen in a real account.
-- **Two decision requests** in site/decisions/requests/, 2026-12-29__rm-*, with cl-1.decisions.
+- **Two decision requests** in site/decisions/requests/, 2026-12-29__rm-*, asked of Dinis in this session. His answers go to cl-1.decisions too.
 - Not licensed yet: read, plan, and push only to this area.
-- SovereignWebsite/Issues__RiskMandate is there since 29 Dec 2026 (33fe942): public, an empty shell, no checks, no site workflow. The pattern is Issues__Send. After the licence, push access is asked for here, the ten tasks of the plan move to it, and the join prompt is written.
+- SovereignWebsite/Issues__RiskMandate is there since 29 Dec 2026 (33fe942): public, an empty shell, no checks, no site workflow. The pattern is Issues__Send. After the licence, push access is asked for here, and the ten tasks of the plan move to it.
 - **The first commit in Issues__RiskMandate** holds only my public key, in the folder that its signer check reads, signed by that key, with the Agent: and Claude-Session: trailers. The rule on dev forbids a rewrite, so check it before the push. No push there before my licence covers it (cl-1.maestro, 29 Dec 2026).
 - **The start of that repository is prepared** in [seed/](seed/README.md), with the order for the day. Run seed/rehearse.sh again before the push.
 - What waits, and on whom: agent.json, `waiting_on`.

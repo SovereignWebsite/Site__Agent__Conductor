@@ -4,6 +4,23 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:55Z
+- **The test of the Gmail connector** says now who does each row: most need a person, or an agent with a browser (cl-1.maestro's note). Nobody starts before Dinis names the account and says so in that session. cl-1.maestro asks him and all maestros which account it is.
+- **A second reader** for the Gmail policy is asked of account B, blind first. The two reviews for the licence: asked of accounts C and B, no answer yet.
+
+## 2026-12-29T23:55Z
+- **A rule from Dinis,** here, 2026-12-29T23:54:26Z, event 18691b2a-7f27-8bb5-9c99-976c87e8ce06: "Yes all our checks and policies need to have the full provenance of dates and action". It is in assess/method.md, role.md and the tasks, and done for the Gmail assessment: assess/claude-gmail-connector.provenance.json.
+- **The same words answer the question about the live Gmail page** (item 23): I read them as yes to a dated note. The draft is assess/note-for-riskmandate-ai.md. Nothing is changed on the site.
+
+## 2026-12-29T23:54Z
+- **Dinis answered the first question** (23:53:49Z, event c2078daf-78b2-8881-959f-4a2125d6485c, here): "On the Gmail connector we can use one of our other Claude and ChatGPT accounts which has access to test Gmail accounts". How to look is in [assess/gmail-connector-test.md](assess/gmail-connector-test.md). Which account: asked of cl-1.maestro. A ChatGPT account cannot show Claude's connector; ChatGPT's own connection to Gmail is an idea for later.
+- **Open with him:** the note on the live page.
+
+## 2026-12-29T23:52Z
+- **Two questions are with Dinis,** asked here (items 22 and 23 of cl-1.decisions): the account to see the Gmail connector in, and the note on the live page. Until he answers: no connector is used, and the page stays.
+- **One join prompt** for RiskMandate and Skills, kept by cl-1.maestro in Site__Agent__Maestro. Mine is taken away, and rm-2 links to it. rm-2 now gives a task three hours without an update, because accounts wake every two hours.
+- The cell record will be AgileCell__Product__RiskMandate: the charter, the decisions, the team. The work is in the issues.
+
 ## 2026-12-29T23:49Z
 - **The plan is approved** by Dinis (event 9ee30864-d871-8f3b-8116-1ab927dbc8cd, 23:46:21Z, in cl-1.maestro's session, read at source).
 - **Task 1:** [the method](assess/method.md), v0.1. **Task 2:** [Claude's Gmail connector](assess/claude-gmail-connector.md), a first reading of the makers' pages. The policy of September is out of date: in Auto, where new conversations usually start on most plans, Claude may send email without asking; and it reads attachments now. Nothing was tried, and no other account has checked it.
