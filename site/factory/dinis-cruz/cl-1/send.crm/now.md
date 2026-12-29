@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 22:43Z
+- **A debrief keeps its files when it is sent on: live since v0.2.53** (22:40Z). Tried on the live site: debrief 1 from the home page, sent on in a picture, opened on /open/ and saved. The file is the same, byte for byte (sha256 10485180...). Not tried: sent on through Google Drive or with an access key.
+- Found there: whoever opens it on /open/ gets "Save the file", and has to give the saved picture to the page again to see the debrief. To propose: show it at once.
+
 ## 2026-12-29 22:20Z
 - **A debrief that came as a photo now says so:** [a patch](requests/2026-12-29__came-as-a-photo.patch) for v0.2.54, on top of keep-the-files. /open/, the home page and /send/ say that the files are gone and what to ask for. Messages refuses such a picture above 3 MB with its reason, and no longer makes it smaller. Tests: home 99, open 31, lang 33, file pictures 25, briefing 27, feedback page 7, all pass; the gate passed.
 - The tests of security (round 55) caught a fault of mine there: the new look decoded a picture before its claimed size was checked. Repaired before the hand-in.
