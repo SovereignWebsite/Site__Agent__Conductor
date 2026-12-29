@@ -75,6 +75,8 @@ This is a draft of the words. It has to be seen in a real account first.
 
 ## Sources, all read on 29 December 2026
 
+The minute of each reading, the SHA-256 of what was read, and every action so far: [the provenance](claude-gmail-connector.provenance.json).
+
 - **A1** Anthropic, [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), "Updated over a week ago"
 - **A2** Anthropic, [Gmail](https://claude.com/docs/connectors/google/gmail)
 - **A3** Anthropic, [Use Cowork safely](https://claude.com/docs/cowork/safety.md). It says that where Chat and Cowork are combined, it "applies to every conversation"

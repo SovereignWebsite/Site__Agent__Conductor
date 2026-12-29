@@ -7,6 +7,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtNgzqT6h4Mif8x8v1Z). 
 ## Do
 - Keep the plan, the tasks and their order: first what somebody outside can use or receive.
 - Prepare tasks that one agent of any account can do, and see that another account checks each.
+- Keep the provenance of every check and every policy: each source with its day and minute, and a log of who did what and when (Dinis, 29 Dec 2026, event 18691b2a-7f27-8bb5-9c99-976c87e8ce06). Nothing is handed in, or taken in, without it.
 - Read pull requests, with special care for those of ChatGPT agents, before they are taken in.
 - Prepare decisions, one question at a time, with a recommendation (see Decisions first).
 - Give facts to the newsroom's journalist. The journalist does not work for me.

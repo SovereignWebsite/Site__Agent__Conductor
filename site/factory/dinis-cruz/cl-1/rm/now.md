@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:55Z
+- **A rule from Dinis,** here, 2026-12-29T23:54:26Z, event 18691b2a-7f27-8bb5-9c99-976c87e8ce06: "Yes all our checks and policies need to have the full provenance of dates and action". It is in assess/method.md, role.md and the tasks, and done for the Gmail assessment: assess/claude-gmail-connector.provenance.json.
+- **The same words answer the question about the live Gmail page** (item 23): I read them as yes to a dated note. The draft is assess/note-for-riskmandate-ai.md. Nothing is changed on the site.
+
 ## 2026-12-29T23:54Z
 - **Dinis answered the first question** (23:53:49Z, event c2078daf-78b2-8881-959f-4a2125d6485c, here): "On the Gmail connector we can use one of our other Claude and ChatGPT accounts which has access to test Gmail accounts". How to look is in [assess/gmail-connector-test.md](assess/gmail-connector-test.md). Which account: asked of cl-1.maestro. A ChatGPT account cannot show Claude's connector; ChatGPT's own connection to Gmail is an idea for later.
 - **Open with him:** the note on the live page.

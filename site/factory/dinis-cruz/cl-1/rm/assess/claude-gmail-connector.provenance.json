@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "about": "Where every statement of the assessment comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "claude-gmail-connector.md",
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "checked_by_another_account": null,
+ "seen_in_the_product": null,
+ "sources": [
+  {
+   "id": "A1",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+   "read_at": "2026-12-29T23:47:07Z",
+   "page_says_updated": "\"Updated over a week ago\"",
+   "bytes": 273173,
+   "sha256_of_what_was_read": "23973798382e3e73c5dd0d60849b12562c3d4a2720b11b41fa287caacdc30850"
+  },
+  {
+   "id": "A2",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/google/gmail",
+   "read_at": "2026-12-29T23:47:07Z",
+   "page_says_updated": "not given",
+   "bytes": 151765,
+   "sha256_of_what_was_read": "0c87331f5d51ee40001a3acd22f108955632a9e5cce1d753dc65533b42bf0afc"
+  },
+  {
+   "id": "A3",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "read_at": "2026-12-29T23:47:33Z",
+   "page_says_updated": "not given",
+   "bytes": 16031,
+   "sha256_of_what_was_read": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8"
+  },
+  {
+   "id": "A5",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "read_at": "2026-12-29T23:47:27Z",
+   "page_says_updated": "not given",
+   "bytes": 232814,
+   "sha256_of_what_was_read": "9942c2a49f0e3701b2c1236108cc0013ac199a8fb3e261bfb65402f911ded6c1"
+  },
+  {
+   "id": "A6",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+   "read_at": "2026-12-29T23:47:45Z",
+   "page_says_updated": "\"Updated over a week ago\"",
+   "bytes": 317437,
+   "sha256_of_what_was_read": "51889090e9cec0329219af94edc2c803977ab9f70477469cbf9ff2cc3568878d"
+  },
+  {
+   "id": "G1",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp",
+   "read_at": "2026-12-29T23:47:07Z",
+   "page_says_updated": "2026-11-26",
+   "bytes": 164096,
+   "sha256_of_what_was_read": "114df1157ced15ccd9234e2a6c2aec836e7c502bc646d32ab9b74c69d3db5843"
+  },
+  {
+   "id": "G2",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+   "read_at": "2026-12-29T23:47:08Z",
+   "page_says_updated": "2026-12-18",
+   "bytes": 201283,
+   "sha256_of_what_was_read": "df04d57790ed673114c05e043c94e69d7abb3e2fc6f35da1486d32ecd1768b6e"
+  },
+  {
+   "id": "G3",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/create_filter",
+   "read_at": "2026-12-29T23:47:27Z",
+   "page_says_updated": "2026-11-26",
+   "bytes": 198321,
+   "sha256_of_what_was_read": "cb0b4ed2a2b26bbcdebc5df266d331e205ee8a3666d86e37a197311c9567c12e"
+  },
+  {
+   "id": "G4",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/apply_sensitive_message_label",
+   "read_at": "2026-12-29T23:47:27Z",
+   "page_says_updated": "2026-11-24",
+   "bytes": 157803,
+   "sha256_of_what_was_read": "ffca29112d19f4a6bb58faf8cb340aa95e49eee2a31c9be7be957e33de18f4ab"
+  },
+  {
+   "id": "G5",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/list_filters",
+   "read_at": "2026-12-29T23:47:27Z",
+   "page_says_updated": "2026-11-26",
+   "bytes": 183575,
+   "sha256_of_what_was_read": "54b0808058309d55069ab25614a0b4c317dbc1d45085d045dc07c87ab124bee6"
+  },
+  {
+   "id": "G6",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/send_message",
+   "read_at": "2026-12-29T23:47:27Z",
+   "page_says_updated": "2026-11-26",
+   "bytes": 196602,
+   "sha256_of_what_was_read": "fdd38c15a7e2bf4aeba1dd51179ee38a9e00d71fd3ca04a538df3fdc68e823ff"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-09-16",
+   "by": "RiskMandate, and the deployer who measured",
+   "action": "The grant was written from the makers' pages, and 4 rows were measured on an account of the deployer. By the policy's own record; not seen by us",
+   "result": "6 rows, as at 2026-09-16"
+  },
+  {
+   "at": "2026-12-29T21:45:00Z",
+   "by": "newsroom.sgit.ai",
+   "action": "Packed the policy in a picture, and signed it with a key made for the sixteen",
+   "result": "claude-gmail-connector.png, SHA-256 6fc3442d528a04ae718242fc108c4eab0ea38d4f8361ae54749951e361486b12"
+  },
+  {
+   "at": "2026-12-29T22:51Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Counted the rows of the picture with count.py, and compared the file with its SHA-256",
+   "result": "6 rows, 4 measured; the file is the one of the index"
+  },
+  {
+   "at": "2026-12-29T23:46:21Z",
+   "by": "Dinis Cruz",
+   "action": "Approved the plan, with this as the first picture. Event 9ee30864-d871-8f3b-8116-1ab927dbc8cd in cl-1.maestro's session",
+   "result": "approved"
+  },
+  {
+   "at": "2026-12-29T23:47:07Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Read the makers' pages, listed under sources, without signing in",
+   "result": "First reading, commit 3023d71"
+  },
+  {
+   "at": "before 2026-12-29T23:49:19Z, the time of commit 3023d71",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Compared each quotation with the pages as read, by a program",
+   "result": "All of them are in the pages or in the old policy, apart from our own draft words for the front"
+  },
+  {
+   "at": "2026-12-29T23:53:49Z",
+   "by": "Dinis Cruz",
+   "action": "Said that an account of his with a test mailbox can be used. Event c2078daf-78b2-8881-959f-4a2125d6485c in this agent's session",
+   "result": "The test is written, gmail-connector-test.md. Not run"
+  }
+ ]
+}
