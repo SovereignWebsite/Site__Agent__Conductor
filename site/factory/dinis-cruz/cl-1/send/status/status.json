@@ -1,13 +1,37 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T16:47Z",
+ "checked_at": "2026-12-29T18:44Z",
  "working": [
+  {
+   "issue": 868,
+   "who": "cl-1.send.dev, cl-1.observability",
+   "what": "Count sign-ins, new identities and keys, each apart",
+   "state": "Dinis said yes; the client is read by security"
+  },
+  {
+   "issue": 866,
+   "who": "cl-1.send.drive",
+   "what": "Everything of a persona in your own Google Drive, on every device",
+   "state": "a trial for Dinis alone, for v0.2.53; the terms of Google are to be settled"
+  },
+  {
+   "issue": 843,
+   "who": "cl-1.send.dev, cl-1.send.design",
+   "what": "A persona for everybody from the first visit",
+   "state": "planned; whether it is stored before a person acts is for Dinis"
+  },
+  {
+   "issue": 82,
+   "who": "cl-1.send.design",
+   "what": "What it costs, as a small number at the top, with a page behind it",
+   "state": "a drawing to click; the prices are for Dinis"
+  },
   {
    "issue": 857,
    "who": "cl-1.send.crm, cl-1.send.design",
    "what": "A briefing in one picture: open it in the main drop area, and answer it in Messages",
-   "state": "debrief 1 is out; the drop area is being written, for v0.2.51"
+   "state": "complete, in v0.2.52; debriefs 1 and 2 are out"
   },
   {
    "issue": 852,
@@ -25,31 +49,31 @@
    "issue": 853,
    "who": "cl-1.send.dev, cl-1.observability",
    "what": "Count the files sent: number, size, type and way",
-   "state": "Dinis said yes; built after 844"
+   "state": "complete, in v0.2.52"
   },
   {
    "issue": 845,
    "who": "cl-1.send.dev-ops",
    "what": "Why a page takes 12 seconds for Dinis",
-   "state": "a page that records it comes in v0.2.49"
+   "state": "the page that records it is in v0.2.51"
   },
   {
    "issue": 840,
    "who": "cl-1.send.drive",
    "what": "Before a file is opened: what it is, a preview, a progress bar",
-   "state": "built, for v0.2.50; Dinis said yes to showing the details on arrival"
+   "state": "in v0.2.51"
   },
   {
    "issue": 839,
    "who": "cl-1.send.design",
    "what": "After sending: three steps",
-   "state": "built, for v0.2.50"
+   "state": "in v0.2.51"
   },
   {
    "issue": 844,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "Send to one person: a text is never lost, and never goes out open without a question",
-   "state": "the first thing for v0.2.50; a drawing to click is there"
+   "state": "the faults are repaired in v0.2.51; the easier way is for v0.2.53"
   },
   {
    "issue": 818,
@@ -233,9 +257,9 @@
   },
   {
    "issue": 496,
-   "who": "every account",
-   "what": "The home page again, with animations and films",
-   "state": "four tasks. The review, 497, is open to every account"
+   "who": "cl-1.send.design",
+   "what": "The new home page: \"Send a picture. Everything is inside it.\"",
+   "state": "drawn with eight examples; Dinis likes it. After v0.2.52"
   },
   {
    "issue": 461,

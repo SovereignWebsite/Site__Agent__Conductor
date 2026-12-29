@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 18:46Z (scheduled wake of 18:42Z)
+- **v0.2.50 never went live:** two deploys stopped at tests that depended on time. The number is used up on dev. Dinis said yes to it (17:47:43Z, event a4b397c1-2821-8cd2-90d4-bdca416340d9) and to pushing the repairs.
+- **v0.2.51** is send-250-join 93d54323: green (run 52586695349); it goes live when security has said its word on that commit.
+- **v0.2.52** is send-251-join da0ceef1: debriefs on the main site and in Messages (#857), the counting of files (#853). The run goes. It waits for the yes of Dinis.
+- **v0.2.53:** send-253-google e86ed704 (persona trial, Google's button), send-251-843 7530bec5, 846 again, 861, 862, 867.
+- Taken in: 860, 861, 862, 864, 867 and a correction for 856. Folders: 863, 866, 868. The blocking question of cg-1 on #175 is answered.
+- **Waits for Dinis:** v0.2.52; whether a persona is stored before a person acts (#843); prices (#82); the access key of dev.send.sgraph.ai for the CRM's token.
+
 ## 2026-12-29 16:50Z (scheduled wake of 16:42Z)
 - **v0.2.49** is send-249-join 46edf8b8: yes of security; the full run 52566245634 goes. The second try for the picture (send-249-drive) was taken out: it can never work in Chromium 153. It comes repaired in v0.2.50.
 - **v0.2.50:** #844, pull request 29 (three steps), send-249-drive (840), dev-ops 0064 and 0065, #859 (slow line). **v0.2.51:** debriefs in the drop area and in Messages (#857), #846.
