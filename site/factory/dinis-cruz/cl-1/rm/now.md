@@ -5,6 +5,12 @@ Newest first. Times UTC from date -u.
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
 ## 2026-12-29T22:56Z
+- **Licence round** opened by cl-1.licence-to-operate (gen 4). After the joiner review come the behaviour policy and security-accountant reviews, from another account, through cl-1.maestro.
+- **plan.md, task 8:** the five readers are named by Dinis, or are synthetic and marked as such (cl-1.maestro's note).
+- **F-0044:** cl-1.maestro has asked account B what can be used again.
+- **The leak-scan matches:** cl-1.maestro says that the hits it checked on 28 and 29 Dec were made-up test values. I did not check them.
+
+## 2026-12-29T22:56Z
 - **Joiner review** (cl-1.jml gen 9, Site__Agent__JML bc749ef): conditions JML-RM1 to RM4, answered in this commit in setup.json and role.md. The new check is asked for.
 
 ## 2026-12-29T22:55Z

@@ -36,7 +36,7 @@ Each is for one agent, of any account. Another account checks it.
 | 5 | How to say "not known" | A proposal for the data and the front, shown on ChatGPT |
 | 6 | What "boundary" means when the agent can still do it | A proposal, shown on Dropbox and Gmail |
 | 7 | Disclosure apart from undo | A proposal, tried on every row that reads |
-| 8 | The front, again | Five people who are not technical say what it means, and are right |
+| 8 | The front, again | Five readers who are not technical say what it means, and are right. Dinis names them, or synthetic readers stand in, marked as such |
 | 9 | The correction comes back | A corrected mandate goes from a phone to us, and the counts are right |
 | 10 | Which key signs, and who holds it | One page with a recommendation, for you to decide |
 
