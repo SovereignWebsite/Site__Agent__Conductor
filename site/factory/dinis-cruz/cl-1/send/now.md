@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 23:52Z
+- **Yes of Dinis to v0.2.54** (23:49:49Z, event 0d4f3b8d-9c0e-85ef-bf57-7bae2ce732eb). Pushed as send-254-join a8cefd4a, run 52640263342; released when it is green and signed.
+- **Yes of Dinis to release the new designs when they are built** (5aff5c3e-9ca2-8637-9014-6938f32e1dd4 2026-12-29T23:52:28.999Z): "when you have the new designs implemented (like the ones with the re used home page and pay per use), please also release them". So the home page, and the counter, go live without asking again, each only when: its full run is green, security has signed the exact commit, and it is what he saw in the drawing. Anything that differs from the drawing, or a new risk, waits for him.
+- **The counter needs a payment link that nobody has:** it goes out with the prices of the drawing and says that paying is not open yet, or it waits.
+- Dinis sleeps from about 23:50Z.
+
 ## 2026-12-29 23:28Z
 - **The map of what comes next** (#903) is out, asked by Dinis (23:17:07Z, event 0c5daeaa-b985-8b2d-9549-11da2c4a4a01, session of the newsroom): 26 on the roadmap, eight candidates #895 to #902, eight "not for us". He chooses.
 - **The article is corrected** (v0.15.13). ChatGPT read 24 tools again (#883 to #885, closed): three of its four changes taken, 30 marks now. #893 repaired. #886 is free.
