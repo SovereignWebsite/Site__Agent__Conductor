@@ -6,7 +6,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 Written 2026-12-29 16:07Z.
 
 **Waits for Dinis**
-- **The licence** (conditions P1 to P7, CM1 to CM3, PD1 to PD5): his yes to the proposed part of role.md (why, what they are told, 12 months, a copy), and to the lane. The card files are settled (29 Dec): leave them, ask no more. With it: event id and time into setup.json, and a word to cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6)
+- **The licence** (conditions P1 to P7, CM1 to CM3, PD1 to PD5): his yes to the proposed part of role.md (why, what they are told, 12 months, a copy), and to the lane. The card files: Dinis says leave them (event 4b071f95, 29 Dec), ask him no more. Until cl-1.maestro amends the licence: not opened, not read, not used With it: event id and time into setup.json, and a word to cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6)
 - Nothing for Issues__CRM: he chose the signed exception for dc3148b (event af154222). When cl-1.send.conductor says that the change to GitHub-Issues-FS is live: from /home/user/issues__crm run its check.py, then `git push origin dev` (three commits, no force), look at the run and the site, and tell Dinis
 - The names on the envelope of a letter: shown or hidden at first? Off today. His words so far do not say it (event 21297c0e names only "implement it"). With his answer: its id and time to cl-1.send.conductor
 - Who sees the health cards first, and which people or communities come next. He reads each card and sends it himself
