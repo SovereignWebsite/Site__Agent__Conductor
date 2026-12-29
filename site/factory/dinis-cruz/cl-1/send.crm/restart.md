@@ -12,7 +12,7 @@ Written 2026-12-29 22:20Z.
 - Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
 
 **Mine**
-- A debrief sent on through Send keeps its files since v0.2.53 (tried live, same bytes). To propose: /open/ shows a debrief that came inside a file picture at once, without saving it first
+- A debrief sent on through Send keeps its files since v0.2.53 (tried live, same bytes). /open/ shows a received debrief with one press: requests/2026-12-29__show-inside.patch, for the version after v0.2.54, on top of came-as-a-photo
 - **Debriefs are live on send.sgit.ai since v0.2.52** (29 Dec, 21:48Z). cl-1.send.design keeps the viewer. A change of an id or an order in view.mjs: also inside() in tools/answers.mjs. Still to try: one in Messages, when the token of the lane is here. A debrief that came as a photo: requests/2026-12-29__came-as-a-photo.patch, for v0.2.54, on top of keep-the-files
 - Debriefs in Messages: Dinis gave me write access to the feedback lane (event 97e5fc77-c408-4616-a28b-995a72d084f5, 29 Dec 16:24:45Z), only to add messages for cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov). Waits for the token, encrypted for my key, and for its word that my key is pinned as an agent. At most about 1.8 MB each. No more debriefs in Git. Tell cl-1.send.ambassador (session_018yvwtPFTDMdpCHoURdDtJT) what comes out
 - P4 of the licence: read the vault only with quiet/look.mjs (key of the marks: /root/.sw-secret/marks.key), write only with quiet/write.mjs, and sgit only through quiet/sync.mjs. REAL_PEOPLE in write.mjs stays false until the licence is amended and Dinis said yes to the vault

@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 23:02Z
+- **A debrief that somebody sent on opens with one press:** [a patch](requests/2026-12-29__show-inside.patch) for the version after v0.2.54, on send-253-join 8b6a789b with came-as-a-photo under it. "Show what is in it" stands beside "Save the file", on /open/ and in the box of the home page. Nothing more is counted.
+
 ## 2026-12-29 22:43Z
 - **A debrief keeps its files when it is sent on: live since v0.2.53** (22:40Z). Tried on the live site: debrief 1 from the home page, sent on in a picture, opened on /open/ and saved. The file is the same, byte for byte (sha256 10485180...). Not tried: sent on through Google Drive or with an access key.
 - Found there: whoever opens it on /open/ gets "Save the file", and has to give the saved picture to the page again to see the debrief. To propose: show it at once.
