@@ -27,6 +27,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T14:23Z:** next is 496, the new home page, as a page to click: use cases first, pictures that open, ways to send, tools, no passphrase, both languages. Pull request 25 is the new bar. A recording of Dinis: `ffmpeg` for frames, faster-whisper in a venv for the words (give it the samples as an array, its own loader fails here); it stays on this machine.
 
+**2026-12-29T15:08Z:** pull request 26 (838, 473e618b0) stands on 25, with the yes of security. 839 is the page after sending, to click, in issues/send-749/work/cl-1.send.design/; its source is not kept but in the page itself. Next: 496.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
