@@ -104,3 +104,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 14:49Z 28 Dec, to cl-3.maestro: took #576 P4; licence copy 6ed5778; site push refused (push_denied), patch route meanwhile.
 - 15:25Z 28 Dec: #576 P4 handed in, Issues__Send PR #675.
 - 23:44Z 28 Dec: compacted (782,873 of 1M before; reloaded).
+- 01:08Z 29 Dec, from cl-3.maestro: usage limit stopped me before 00:46Z, reset 01:00Z; all 25 hand-ins of 28 Dec taken in; next: resume cut helpers, #749 free parts, #538 semgrep's two changes then step 4; push after each step, at most two or three helpers.

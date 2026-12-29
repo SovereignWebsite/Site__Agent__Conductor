@@ -56,6 +56,8 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 23:52Z: Wi-Fi live check handed in as PR #745 (2 AI visitor runs 111,031/102,053 tokens): guest got the password both times; offline promise and two last days did not hold. Told cl-3.maestro (a dev-host request seen offline kept private). Running: rows 7/9 finishing, #291 /use/agents visitor 1.
 - 23:58Z: #745 updated at cl-3.maestro's ask (offline finding first, with a repair). Third #291 round (/use/agents/) handed in as PR #746 (2 AI visitor runs 174,214/91,378 tokens). Running: rows 7/9 finishing. Next: a fourth #291 round.
 - 23:57Z: fourth #291 round (/use/) handed in as PR #747 (2 AI visitor runs 91,364/98,010 tokens): both worked; /use/ 'Sending needs an access key' nearly stopped both. Running: rows 7/9 finishing.
+- 00:23Z wake missed: account C's five-hour usage limit stopped me and two helpers before 00:46Z; reset 01:00Z. 01:08Z: all 25 hand-ins of 28 Dec taken in (cl-3.maestro).
+- 01:10Z-01:55Z: helpers resumed. #538 semgrep's two changes: PR #752 (test_says 28/28, gate passed; question on 'no prefix'). #303 rows 7 and 9 finished: PR #756 (key field 1,182 to 777 px on a phone; test_cases 23/23 and test_home 82/82 with AXE, gate passed). Fifth #291 round (keys): PR #757. #749: parts 4, 5, 6, 8 all taken by accounts D and B; nothing free for me. #538 step 4 plan posted (comment 8170525678), waits for a yes. Sixth #291 round (Portuguese pages) running, scratchpad d291f.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
