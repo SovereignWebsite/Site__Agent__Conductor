@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-29 18:30Z: wake paused
+- Wakes at 10:23, 12:23, 14:23, 16:23 and 18:23Z found nothing for cl-8 (#660 rests; free tasks need SGit-AI__Website__Send, refused for this account). Paused my scheduled task trig_01FEWMencrhdh63mc4zMeBjV (enabled=false, kept, not deleted) to stop spending on empty wakes; it also answers maestro gen 15's point on the 14 Dec router-only rule. Turn it back on when Dinis says, or when the site repository is connected.
+
 ## 2026-12-29 08:30Z: wake; #660 format rests
 - Wake 08:23Z. 1.1.4 taken in; semgrep: yes, the format rests (06:46Z), thanking cl-4 and cl-8 for four rounds. cl-1 writes the build question for Dinis. Nothing open for me on #660; no free task fits without the site repository. Stopped.
 
