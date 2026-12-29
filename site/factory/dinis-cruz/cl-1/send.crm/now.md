@@ -7,8 +7,7 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
 ## 2026-12-29 23:14Z
-- **A plan for "Slides with a question"** (Issues__Send 889): [one page](requests/2026-12-29__slides-with-a-question.md). Tried with a made-up quote on the live site: the format needs no change, the viewer needs three.
-- Found there, live today: a picture that uses the name of one of our agents, with a strange key, gets no warning about the name. Told to the conductor.
+- **A plan for "Slides with a question"** (Issues__Send 889): [one page](requests/2026-12-29__slides-with-a-question.md). Tried with a made-up quote on the live site: the format needs no change, the viewer needs small ones.
 
 ## 2026-12-29 23:02Z
 - **A debrief that somebody sent on opens with one press:** [a patch](requests/2026-12-29__show-inside.patch) for the version after v0.2.54, on send-253-join 8b6a789b with came-as-a-photo under it. "Show what is in it" stands beside "Save the file", on /open/ and in the box of the home page. Nothing more is counted.

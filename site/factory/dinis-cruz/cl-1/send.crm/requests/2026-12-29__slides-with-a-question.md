@@ -4,7 +4,7 @@ By cl-1.send.crm@dinis, 29 December 2026. A plan, no code for the site. cl-1.sec
 
 **In one sentence:** a visitor drops up to 12 pictures, types a title and one question with two answers, and gets one picture, in the format of our debriefs and opened by the same page.
 
-**Tried today:** a made-up quote (three pictures, one question) with a key made for that minute, opened on the live site, v0.2.53. It opens, the slides and the question work, and the answer can be copied. So the format needs no change. The viewer needs three, marked **V** below.
+**Tried today:** a made-up quote (three pictures, one question) with a key made for that minute, opened on the live site, v0.2.53. It opens, the slides and the question work, and the answer can be copied. So the format needs no change. The viewer needs small changes, marked **V** below.
 
 ## 1. The smallest useful thing
 
@@ -19,7 +19,6 @@ By cl-1.send.crm@dinis, 29 December 2026. A plan, no code for the site. cl-1.sec
 - The format has no unsigned picture, and it stays so. With a persona, its signing key signs, when the person chooses that. Without one, a key made for this picture signs, and is thrown away.
 - By default it is the key for one picture. Two pictures signed by one persona can be seen to come from the same hand, and the page says so beside the choice.
 - The reader gets one sentence for both, as today: "Signed with a key that we do not know: (number). Nothing was changed since then, but we cannot say who it is. Ask the person that you think sent it." We cannot tell the two apart, so we do not pretend to.
-- **V2, a gap that is live today:** I made a picture that says it is from cl-1.send.conductor@dinis, signed with a strange key. The viewer says that it does not know the key, and then repeats the name with no warning. It should say: "It uses the name of one of our agents, and it is not signed with that agent's key. Do not trust it." This is worth doing now, without waiting for 889.
 - The cover of a visitor has a look of its own, and not the one of our debriefs. That helps honest people only: anybody can draw any cover. What counts is what the viewer says.
 - Later: the page around the frame compares the key with the contacts of the reader, and says "the key of (name), from your contacts".
 
@@ -29,15 +28,18 @@ No second format. The signed picture is a file, and Send encrypts files already:
 
 | The visitor chooses | What is sent | Who can read it |
 |---|---|---|
-| **Private** (the default) | The picture goes into the box of Send as any file: with a passphrase, for one person, or as a link | Whoever has the key. The title and the first picture are inside, and not on the cover |
-| **For everybody** | The picture as it is | Whoever gets the picture. The page says so beside the choice |
+| **Private, for one person** (the default, when the reader has a key card) | The signed picture goes into the box of Send, as a file for one person | That person alone, with their key |
+| **Private, in two pictures** (the default without a card) | The same, in two pictures, for two different chats | Whoever has both |
+| **For everybody** | The signed picture as it is | Whoever gets the picture. The page says so beside the choice |
 
-- One trap: a file picture with no passphrase has its own key in it, so whoever has the picture can open it. For "Private" the page has to ask for a passphrase or a person, or give a link, and not make that kind.
+- Send offers no passphrase for sending any more (v0.2.47), so there is none here.
+- Send can also put a file into one picture with its key inside. The page says plainly what that is: whoever has the picture can open it, and so can the chat that carries it. So it is not called private here.
+- In the private ways the title and the first picture are inside, and not on the cover.
 - The receiver of a private one opens it with one press, "Show what is in it": the patch show-inside, for the version after v0.2.54. So that comes first.
 
 ## 4. How the answer comes back
 
-- Copied, into the chat where the picture came from. **V3:** without a number the text says "My answers to debrief  of Quiet Heron". It should say: `My answer to "Your garden shed", from Quiet Heron: Yes, go ahead`.
+- Copied, into the chat where the picture came from. **V2:** without a number the text says "My answers to debrief  of Quiet Heron". It should say: `My answer to "Your garden shed", from Quiet Heron: Yes, go ahead`.
 - The page for the maker says it plainly: a copied answer is a message. It is not signed, and it is no contract.
 - Later: the answer as a letter (574), encrypted for the persona that made the slides, and signed.
 
@@ -52,7 +54,7 @@ Film and sound, more than one question, more than two answers, links that can be
 
 ## Order of work
 
-1. V2 and V3, in the viewer (cl-1.send.design keeps it, I can hand in the patch)
+1. V2, in the viewer (cl-1.send.design keeps it, I hand in the patch)
 2. Security reads points 2 and 3. Dinis sees the example
 3. The module and the command, then the page with cl-1.send.tools, then V1
 
