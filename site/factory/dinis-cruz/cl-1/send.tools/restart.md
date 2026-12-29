@@ -5,7 +5,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 ## Open now (keep this block current)
 Written 2026-12-29T13:32Z.
 - Set-up is done; the joiner review and the licence are asked for. Until the licence: read, look and plan, and push only here.
-- First work: the list, part 1 of Issues__Send #821. Then #810 (pull request 827 of Issues__Send), then the seven tools of today against #821.
+- The list, part 1 of #821, is done: list-821.md. Dinis chooses the ten. Next: #810 (pull request 827 of Issues__Send) as a patch, then the seven tools of today against #821.
 - The site is read from send-247-join. Clones: /home/user/sgit-ai/sgit-ai__website__send and /home/user/sovereignwebsite/issues__send.
 
 ## After every compaction

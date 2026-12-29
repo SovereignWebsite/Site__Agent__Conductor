@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
+## 2026-12-29T13:39Z
+- **The list is there:** [list-821.md](list-821.md), part 1 of Issues__Send #821, with ten tools in order. Dinis chooses.
+- **The joiner review:** its conditions are repaired in ebb4aaa; the second look is asked for.
+- **Pushes to the site** need Dinis's yes that names them; cl-1.send.conductor asks. Until then I hand in patches.
+- **Next:** #810, the ZIP in the photo tool, as a patch.
+
 ## 2026-12-29T13:32Z
 - **Set up:** key 9413ba8, this area. The basis was read at its source.
 - **Asked:** the joiner review (cl-1.jml) and the licence (cl-1.licence-to-operate).
