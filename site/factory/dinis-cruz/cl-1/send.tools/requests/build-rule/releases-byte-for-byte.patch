@@ -13,16 +13,16 @@ index 523c01e..daeab36 100644
  const b = await chromium.launch(); const rows = []; let bad = 0;
  for (const p of [...new Set(paths)].sort((a, b) => (a === '/' ? -1 : b === '/' ? 1 : a.localeCompare(b)))) {
 diff --git a/.github/ci/build.mjs b/.github/ci/build.mjs
-index 581a658..4fba439 100644
+index 581a658..e402c18 100644
 --- a/.github/ci/build.mjs
 +++ b/.github/ci/build.mjs
-@@ -91,4 +91,23 @@ walk('_site');
+@@ -91,4 +91,25 @@ walk('_site');
  // a site without it builds as before. cl-1.google.conductor, Site__Template__Health-Check 32e5b42, 13 Dec 2026.
  const stamper = resolve('tools/stamp-assets.mjs');
  const stamped = existsSync(stamper) ? (await import(pathToFileURL(stamper).href)).stampAssets('_site') : null;
 +// A release is a folder such as v0.1.0/ with a files.json ({ sha256: { file: hash } }). Websites pin it by those hashes, so it goes out byte for byte: no bar, no chip, no ?v=.
 +// The build stops when a file is not as in the list, or is not in it; and when a release is not as in the commit that first added its files.json, or is gone. A correction is a new version.
-+const RELEASE = /(^|\/)v\d+\.\d+\.\d+\/files\.json$/, git = (...a) => execFileSync('git', a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
++const RELEASE = /(^|\/)v\d+\.\d+\.\d+\/files\.json$/, git = (...a) => execFileSync('git', ['-c', 'core.quotePath=off', ...a], { encoding: 'utf8', maxBuffer: 2 ** 28, stdio: ['ignore', 'pipe', 'ignore'] }).trim();
 +const stop = (p, why) => { console.error(`::error::${p}: ${why}`); process.exit(1); };
 +const lists = readdirSync('site', { recursive: true }).map((f) => `site/${f}`.replaceAll('\\', '/')).filter((f) => RELEASE.test(f));
 +let inGit = true; try { git('rev-parse', 'HEAD'); } catch { inGit = false; } // no git history here (a local copy): only the lists are checked
@@ -33,7 +33,9 @@ index 581a658..4fba439 100644
 +  if (now.length) stop(p, `a release never changes. Not as in ${first.slice(0, 7)}, which added it: ${now.join(', ')}`);
 +}
 +for (const f of lists) {
-+  const p = dirname(f), to = join('_site', p.slice('site'.length)), want = JSON.parse(readFileSync(f, 'utf8')).sha256; rmSync(to, { recursive: true, force: true }); cpSync(p, to, { recursive: true });
++  const p = dirname(f), odd = readdirSync(p, { recursive: true, withFileTypes: true }).filter((x) => !x.isFile() && !x.isDirectory()).map((x) => x.name);
++  if (odd.length) stop(p, `a release holds files only, and no links: ${odd.join(', ')}`);
++  const to = join('_site', p.slice('site'.length)), want = JSON.parse(readFileSync(f, 'utf8')).sha256; rmSync(to, { recursive: true, force: true }); cpSync(p, to, { recursive: true });
 +  const got = readdirSync(to, { recursive: true, withFileTypes: true }).filter((x) => x.isFile()).map((x) => join(x.parentPath, x.name).slice(to.length + 1)).filter((x) => x !== 'files.json');
 +  const bad = [...new Set([...got, ...Object.keys(want)])].filter((x) => !existsSync(join(to, x)) || createHash('sha256').update(readFileSync(join(to, x))).digest('hex') !== want[x]);
 +  if (bad.length) stop(p, `not as in its files.json: ${bad.join(', ')}`);
