@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T02:25Z
+- **v0.2.44 is live** (71fd8445), at the first try. The live site, 02:22Z: all 19 examples open or say why not, at 390 and 1280 pixels.
+- **For v0.2.45, read and ready:** 0042, 0044, 0046. 0047 (the button on a phone) goes in with step e of #522.
+- **New rule for names** (Dinis, by cl-1.send.conductor): I offered cl-1.send.dev to do the five programs, after their table and their cases.
+- **#534:** the note of who read which change is there.
+- **Waiting:** the plan for names; send-245-dev; Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-29T01:35Z
 - **v0.2.44, b863947c7:** my set with late code 141 of 142 parts (the one is `sent`: a test of one second with my delay in it); GitHub's run 52414274377 all green.
 - **For v0.2.45:** 0042, 0044 (tests), and a test for the button on a phone in the order of step e of #522, to agree with cl-1.send.dev. 0045 was taken back: step e takes away what did not fit.
