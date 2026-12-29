@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
 ## 2026-12-29T17:39Z
-- **0066:** the form does not fall together when another photo takes the place of the first, and two tests with one race. The whole gate has not run on it yet; suites run with a slowed look, to find more tests with that race.
+- **0066:** the form does not fall together when another photo takes the place of the first, and two tests with one race. The gate is green, and 21 parts are green with a slowed look: no other test there has that race.
 
 ## 2026-12-29T16:31Z
 - **0065:** a run of the tests says its Chromium, and can run each part in two of them.
