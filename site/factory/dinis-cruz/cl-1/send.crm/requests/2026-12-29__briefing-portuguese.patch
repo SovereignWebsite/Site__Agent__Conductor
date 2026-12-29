@@ -1,0 +1,380 @@
+From b403f3d391ddab69eb682f437eb5f42f1ef36633 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 16:58:43 +0000
+Subject: [PATCH] #857: Portuguese for /briefing/, a row in features.json with
+ what it counts, and a line on /open/ that says such a picture opens there
+
+What the sender wrote is marked, so that no translation touches it; a test puts words of ours into a briefing and looks that they stay. Tried in dark at 1280 and 390
+pixels, and in Chromium 159 and 153.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_briefing_page.mjs            | 13 ++++-
+ website/assets/app/picture-file-look.js |  4 +-
+ website/assets/briefing/notes.mjs       |  2 +-
+ website/assets/briefing/page.mjs        |  6 ++
+ website/assets/briefing/view.mjs        | 30 +++++-----
+ website/data/features.json              |  7 +++
+ website/lang/pages.json                 |  5 +-
+ website/lang/pt/briefing.json           | 74 +++++++++++++++++++++++++
+ website/lang/pt/open-briefing.json      |  8 +++
+ website/lang/pt/open-page.json          |  4 ++
+ website/pages/briefing/index.html       |  4 +-
+ website/pages/open/index.html           |  1 +
+ 12 files changed, 134 insertions(+), 24 deletions(-)
+ create mode 100644 website/lang/pt/briefing.json
+ create mode 100644 website/lang/pt/open-briefing.json
+
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 031b22341..77a166509 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -26,8 +26,8 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+     test('/briefing/ by itself: what is inside is text, a picture or a file to save; no HTML, no SVG; the arrows; axe', async () => {
+         const v = await visitor({ viewport: { width: 1280, height: 844 }, acceptDownloads: true }), { page } = v; await go(page, '/briefing/'); await page.setInputFiles('#b-file', picture(await made(page))); await page.waitForSelector('#b-view h1', { timeout: WAIT }); await noFault(page, 'briefing-now')
+         await page.click('#t-slides'); assert.match(await page.innerText('#p-slides [role=status]'), /^1 of 2/); assert.ok(await page.isHidden('.b-arrow.left')); await page.keyboard.press('ArrowRight'); assert.match(await page.innerText('#p-slides [role=status]'), /^2 of 2/); assert.ok(await page.isHidden('.b-arrow.right')); await noFault(page, 'briefing-slides')
+-        await page.click('#t-files'); for (const n of ['page.html', 'evil.png', 's/bad.svg', 'film.mp4']) { assert.equal(await page.locator(`[aria-label="Look at ${n}"]`).count(), 0, n); assert.equal(await page.locator(`[aria-label="Save ${n}"]`).count(), 1, n) }
+-        await page.click('[aria-label="Look at read.md"]'); assert.equal(await page.innerText('#p-files pre'), '# Hello'); const got = await saved(page, () => page.click('[aria-label="Save page.html"]')); assert.equal(String(got.body), HTML); await noFault(page, 'briefing-files')
++        await page.click('#t-files'); for (const n of ['page.html', 'evil.png', 's/bad.svg', 'film.mp4']) { assert.equal(await page.locator(`[aria-label="Look at ${n}"]`).count(), 0, n); assert.equal(await page.locator(`[aria-label="Save it: ${n}"]`).count(), 1, n) }
++        await page.click('[aria-label="Look at read.md"]'); assert.equal(await page.innerText('#p-files pre'), '# Hello'); const got = await saved(page, () => page.click('[aria-label="Save it: page.html"]')); assert.equal(String(got.body), HTML); await noFault(page, 'briefing-files')
+         assert.equal(await page.evaluate(() => globalThis.EVIL), undefined); assert.equal(await page.evaluate(() => fetch('https://example.com/').then(() => 'out', () => 'shut')), 'shut'); await v.context.close()
+     })
+     test('changed after it was signed: one sentence, and nothing of it is shown, on /open/ too', async () => {
+@@ -37,6 +37,13 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+     test('only the page around it can give it something', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); await v.context.close()
+     })
++    test('in Portuguese: every word of ours, and none of the sender', async () => {
++        const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/open/?lang=pt'); await page.waitForFunction(() => document.documentElement.lang === 'pt-PT', null, { timeout: WAIT }); const theirs = { ...D, status_says: 'Files', headline: 'Slides', needs: [{ title: 'Now', text: 'Save', why: 'Look', options: ['Finished', 'Later'] }], blockers: [{ what: 'Live', who: 'Blocked', says: 'Files' }], work: [{ name: 'Waits', state: 'live', says: 'Slides' }], next: [{ what: 'Files', who: 'Now' }], since_last: [{ when: 'Now', what: 'Slides' }], know: ['Save'] }, p = await slide(page)
++        await page.setInputFiles('#open-picture', picture(Buffer.from(await parcel({ 'debrief.json': JSON.stringify(theirs), 'Save': 'Files', 's/1.png': p, 's/2.png': p })))); const f = await inside(page); await f.waitForFunction(() => document.documentElement.lang === 'pt-PT' && /Agora/.test(document.querySelector('#t-now')?.textContent), null, { timeout: WAIT }); await f.locator('.b-note summary').first().click(); await f.locator('.b-choices button').first().click()
++        assert.match(await page.innerText('#link-title'), /Uma imagem com vários ficheiros/); const seen = []; for (const t of ['now', 'since', 'slides', 'files']) { await f.click(`#t-${t}`); seen.push(...await f.evaluate(() => { const w = document.createTreeWalker(document.querySelector('#b-view'), 4), out = []; while (w.nextNode()) { const e = w.currentNode.parentElement; if (e.getClientRects().length && w.currentNode.data.trim()) out.push([!!e.closest('[translate=no], pre, textarea'), w.currentNode.data.trim()]) } return out })) }
++        const english = /\b(the|is|are|and|you|your|this|what|with|file|files|slide|slides|save|look|choose|note|answer|signed|nothing|now|next|waits|live|later|finished|working|blocked)\b/i, ours = seen.filter(([own]) => !own).map(([, t]) => t); assert.deepEqual([...new Set(ours.filter(t => english.test(t)))], []); for (const w of ['Slides', 'Now', 'Save', 'Live', 'Files', 'Finished']) assert.ok(seen.some(([own, t]) => own && t.includes(w)), `${w}, of the sender, is as it was`)
++        await look(page, 'briefing-pt-390'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('a page that takes a reply gets it as data, in the form, once for each press, and nobody else can give it one', async () => {
+         const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/open/'); const body = [...await made(page)], base = await page.evaluate(() => (document.querySelector('script[type=module][src*="/assets/"]')?.getAttribute('src') ?? '').replace(/\/assets\/.*/, ''))
+         await page.evaluate(async ([b, base]) => { const m = await import(`${base}/assets/briefing/in-frame.mjs`); window.got = []; await m.inFrame(document.querySelector('#open-box'), new Blob([Uint8Array.from(b)]), { onReply: r => window.got.push(r) }) }, [body, base]); const f = await inside(page), go2 = f.locator('.b-answers > button')
+@@ -45,6 +52,6 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         assert.deepEqual(await page.evaluate(() => window.got), [{ seen: true, picks: [], notes: [] }, { seen: true, picks: [{ id: 'needs/0', pick: 1 }], notes: [{ on: 'blockers/0', asks: [1], text: 'Which key?' }] }]); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('on the home page it can still be sent on as a file', async () => {
+-        const v = await visitor({ viewport: { width: 1280, height: 844 } }), { page } = v; await go(page, '/'); await page.waitForLoadState('networkidle'); await drop(page, '#drop', await made(page)); await inside(page); await page.getByRole('button', { name: 'Send it as a file', exact: true }).click(); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); assert.equal(await page.locator('.briefing-frame').count(), 0); assert.match(await page.innerText('#picked'), /seven\.png/); await v.context.close()
++        const v = await visitor({ viewport: { width: 1280, height: 844 } }), { page } = v; await go(page, '/'); await page.waitForLoadState('networkidle'); await drop(page, '#drop', await made(page)); await inside(page); await page.getByRole('button', { name: 'Send it on as a file', exact: true }).click(); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); assert.equal(await page.locator('.briefing-frame').count(), 0); assert.match(await page.innerText('#picked'), /seven\.png/); await v.context.close()
+     })
+ })
+diff --git a/website/assets/app/picture-file-look.js b/website/assets/app/picture-file-look.js
+index cc4ec5208..eb6251a5f 100644
+--- a/website/assets/app/picture-file-look.js
++++ b/website/assets/app/picture-file-look.js
+@@ -79,8 +79,8 @@ export const hasBriefing = async f => f?.size > 500 && /PK\x05\x06[^]{18}$/.test
+ async function briefing({ file, current, under, place, hold, back }) {
+     const [m, { ask }] = await Promise.all([import('../briefing/in-frame.mjs'), import('./picture.js')]); if (!current()) return true
+     hold(); under.replaceChildren(); place.classList.remove('hidden')
+-    try { const f = await m.inFrame(place, file); if (!current()) return true; f.focus({ preventScroll: true }) } catch (e) { if (!current()) return true; place.replaceChildren(e.message) }
+-    ask(under, 'Somebody sent you this picture, or do you want to send it on?', [['Send it as a file', () => { place.replaceChildren(); place.classList.add('hidden'); under.replaceChildren(); back() }]])
++    try { const f = await m.inFrame(place, file); if (!current()) return true; import('../obs/count.js').then(m => m.count('secret.read'), () => {}); f.focus({ preventScroll: true }) } catch (e) { if (!current()) return true; place.replaceChildren(e.message) }
++    ask(under, 'Somebody sent you this picture, or do you want to send it on?', [['Send it on as a file', () => { place.replaceChildren(); place.classList.add('hidden'); under.replaceChildren(); back() }]])
+     return true
+ }
+ /** For the box that sends (send.js): a picture that was given is a file picture? Then it opens there, by the rules of /open/, and true
+diff --git a/website/assets/briefing/notes.mjs b/website/assets/briefing/notes.mjs
+index 0b52d0e3a..e6cda57a5 100644
+--- a/website/assets/briefing/notes.mjs
++++ b/website/assets/briefing/notes.mjs
+@@ -17,7 +17,7 @@ export function notes({ from, number, at, give = null }) {
+         const a = { ...about, choices, picks: new Set(), text: '' }, id = `b-say-${n++}`, all = []; said.push(a)
+         const press = o => () => { const was = a.picks.has(o); if (one) a.picks.clear(); if (was) a.picks.delete(o); else a.picks.add(o); for (const [b, x] of all) b.setAttribute('aria-pressed', String(a.picks.has(x))); write() }
+         const make = (words, o, more = {}) => { const b = button(words, press(o), 'secondary', { 'aria-pressed': 'false', ...more }); all.push([b, o]); return b }
+-        const row = one ? h('ol', { class: 'b-choices' }, choices.map((o, i) => h('li', {}, make(`Choose ${i + 1}`, o, { 'aria-describedby': `${id}-${i}` }), h('span', { id: `${id}-${i}` }, o)))) : h('p', { class: 'b-asks' }, choices.map(o => make(o, o)))
++        const row = one ? h('ol', { class: 'b-choices' }, choices.map((o, i) => h('li', {}, make(`Choose ${i + 1}`, o, { 'aria-describedby': `${id}-${i}` }), h('span', { id: `${id}-${i}`, translate: 'no' }, o)))) : h('p', { class: 'b-asks' }, choices.map(o => make(o, o)))
+         const t = h('textarea', { id, rows: '2', maxlength: String(MOST.text), oninput: () => { a.text = t.value.trim(); write() } }); return [choices.length > 0 && row, h('label', { for: id }, label), t]
+     }
+     return { bar, need: (k, id, title, choices) => field({ need: k, id, title }, choices, 'In your words', true), note: (where, id, title) => h('details', { class: 'b-note' }, h('summary', { 'aria-label': `Add a note on: ${title}` }, 'Add a note'), ...field({ where, id, title }, ASKS, 'Your question or note', false)) }
+diff --git a/website/assets/briefing/page.mjs b/website/assets/briefing/page.mjs
+index 25247d98f..a69c29160 100644
+--- a/website/assets/briefing/page.mjs
++++ b/website/assets/briefing/page.mjs
+@@ -5,6 +5,12 @@ import { signerOf, numberOf } from './signers.mjs'
+ import { show } from './view.mjs'
+ import { TAKE, HERE, REPLY } from './words.mjs'
+ 
++// In the language of the browser or of the page around it, as in ../secret/start.mjs
++let lang = /[?&]lang=(\w\w)\b/.exec(location.search)?.[1]
++try { lang ??= localStorage['send.sgit.ai.lang'] } catch { /* no storage */ }
++lang = (lang || navigator.language).slice(0, 2)
++if (/^\w\w$/.test(lang) && document.querySelector(`[data-lang][lang="${lang}"]`)) import(`/assets/lang/${lang}/${document.body.dataset.page.slice(1, -1)}.mjs`).catch(() => {})
++
+ const $ = id => document.getElementById(id), says = $('b-says'), framed = window !== window.top
+ let round = 0
+ async function open(bytes, give = null) {
+diff --git a/website/assets/briefing/view.mjs b/website/assets/briefing/view.mjs
+index d76a60a4f..f09f82551 100644
+--- a/website/assets/briefing/view.mjs
++++ b/website/assets/briefing/view.mjs
+@@ -9,9 +9,11 @@ import { idOf } from './reply.mjs'
+ const MOST_DOTS = 24e6, SHOW = 200000
+ const str = (x, most = 2000) => (typeof x === 'string' || typeof x === 'number' ? String(x) : '').replace(/[\p{Cc}\p{Cf}]/gu, c => c === '\n' ? '\n' : ' ').slice(0, most).trim()
+ const list = (x, most = 40) => (Array.isArray(x) ? x : []).filter(y => y && typeof y === 'object' && !Array.isArray(y)).slice(0, most)
+-const STATES = { live: 'Live', done: 'Done', working: 'Working', waits: 'Waits', next: 'Next', blocked: 'Blocked', no: 'Not now' }, stateOf = x => Object.hasOwn(STATES, x) ? x : 'next'
++const STATES = { live: 'Live', done: 'Finished', working: 'Working', waits: 'Waits', next: 'Comes next', blocked: 'Blocked', no: 'Later' }, stateOf = x => Object.hasOwn(STATES, x) ? x : 'next'
++/** What the sender wrote: no translation of the page touches it (lang/say.mjs). */
++const own = x => h('span', { translate: 'no' }, x)
+ const tag = s => h('span', { class: 'b-tag', 'data-s': stateOf(s) }, STATES[stateOf(s)])
+-const address = (x, says) => { const a = str(x, 300); return a && h('p', { class: 'b-address' }, says ? `${str(says, 90)}: ` : 'Address: ', h('span', { class: 'mono' }, a)) }
++const address = (x, says) => { const a = str(x, 300); return a && h('p', { class: 'b-address' }, says ? own(`${str(says, 90)}: `) : h('span', {}, 'Address: '), h('span', { class: 'mono', translate: 'no' }, a)) }
+ /** The type of a picture by its first bytes, or null. */
+ function pictureType(b) {
+     const at = (i, s) => [...s].every((c, k) => b[i + k] === c.charCodeAt(0)), type = b[0] === 137 && at(1, 'PNG\r\n') ? 'image/png' : b[0] === 255 && b[1] === 216 && b[2] === 255 ? 'image/jpeg' : at(0, 'RIFF') && at(8, 'WEBP') ? 'image/webp' : null
+@@ -24,30 +26,30 @@ export async function show(place, { says, cover, files }, { name, number, give =
+     for (const u of urls) URL.revokeObjectURL(u); urls = []
+     let D = null; try { D = files.has('debrief.json') ? JSON.parse(new TextDecoder().decode(files.get('debrief.json'))) : null } catch { D = null } if (D?.format !== 'debrief/1' || Array.isArray(D)) D = null
+     const N = D && notes({ from: str(D.from ?? says.by, 60), number: str(D.number, 6), at: str(D.at, 20), give }), when = new Date(D?.at ?? says.at)
+-    const parts = [...(D ? [['now', 'Now', now(D, N)], ['since', 'What happened', since(D, N)], ['slides', 'Slides', slides(D, files)]] : []), ['files', 'Files', all(files)]].filter(p => p[2])
++    const parts = [...(D ? [['now', 'Now', now(D, N)], ['since', 'What happened', since(D, N)], ['slides', 'Slides', slides(D, files)]] : []), ['files', 'All files', all(files)]].filter(p => p[2])
+     const tabs = h('div', { class: 'b-tabs', role: 'tablist', 'aria-label': 'The parts of the briefing' }), panes = parts.map(([id, , node]) => h('section', { id: `p-${id}`, role: 'tabpanel', 'aria-labelledby': `t-${id}`, hidden: '' }, node))
+     const pick = (id, focus) => parts.forEach(([x], i) => { const on = x === id, t = tabs.children[i]; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; panes[i].hidden = !on; if (on && focus) (id === 'slides' && panes[i].querySelector('.b-stage') || t).focus({ preventScroll: true }) })
+     for (const [id, label] of parts) tabs.append(h('button', { type: 'button', role: 'tab', id: `t-${id}`, 'aria-controls': `p-${id}`, onclick: () => pick(id, true) }, label))
+     tabs.addEventListener('keydown', e => { const i = [...tabs.children].indexOf(document.activeElement), d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d || i < 0) return; e.preventDefault(); const n = (i + d + parts.length) % parts.length; pick(parts[n][0]); tabs.children[n].focus() })
+     const type = pictureType(cover)
+     place.replaceChildren(h('div', { class: 'b-head' }, type && h('img', { class: 'b-cover', src: url(cover, type), alt: 'The picture that you got' }), h('div', {},
+-        h('h1', { tabindex: '-1' }, str(D?.headline, 160) || str(says.title, 90) || 'Files in a picture'),
++        h('h1', { tabindex: '-1' }, str(D?.headline, 160) || str(says.title, 90) ? own(str(D?.headline, 160) || str(says.title, 90)) : 'Files in a picture'),
+         h('p', { class: 'b-check', 'data-s': name ? 'live' : 'waits', id: 'b-who' }, name ? `Signed by ${name}: the key is in our own list. Nothing was changed.` : `Signed with a key that we do not know: ${number}. Nothing was changed since then, but we cannot say who it is. Ask the person that you think sent it.`),
+-        h('p', { class: 'b-claims muted' }, `It says that it is from ${str(D?.from ?? says.by, 60) || 'nobody'}${D ? `, number ${str(D.number, 6)}, version ${str(D.version, 10)}` : ''}${Number.isNaN(+when) ? '' : `, made on ${when.toLocaleString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })}`}.`),
+-        D && h('p', { class: 'b-claims muted' }, [str(D.status_says, 90), str(D.class_says, 90)].filter(Boolean).join(' ')))), tabs, ...panes, ...(N ? [N.bar] : []))
++        h('p', { class: 'b-claims muted' }, h('span', {}, `It says that it is from ${str(D?.from ?? says.by, 60) || '?'}.`), ' ', D && h('span', {}, `Number ${str(D.number, 6)}, version ${str(D.version, 10)}.`), ' ', !Number.isNaN(+when) && h('span', {}, `Made on ${when.toLocaleString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })}.`)),
++        D && h('p', { class: 'b-claims muted', translate: 'no' }, [str(D.status_says, 90), str(D.class_says, 90)].filter(Boolean).join(' ')))), tabs, ...panes, ...(N ? [N.bar] : []))
+     pick(parts[0][0])
+ }
+ 
+ function now(D, N) {
+     const needs = list(D.needs, 12), blocked = list(D.blockers), next = list(D.next), work = list(D.work)
+-    return [h('h2', {}, needs.length ? 'What is needed from you' : 'Nothing is needed from you'), h('div', { class: 'b-cards' }, needs.map((n, i) => h('article', { class: 'b-card', 'data-s': 'waits' }, h('h3', {}, `${i + 1}. ${str(n.title, 160)}`), n.text && h('p', {}, str(n.text)), n.why && h('p', { class: 'muted' }, `Why: ${str(n.why)}`), address(n.link, n.link_says), N.need(i + 1, idOf(n.id, `needs/${i}`), str(n.title, 160), (Array.isArray(n.options) ? n.options : []).slice(0, 5).map(o => str(o, 60)).filter(Boolean))))),
+-        blocked.length > 0 && [h('h2', {}, 'What is blocked'), h('div', { class: 'b-cards' }, blocked.map((b, i) => h('article', { class: 'b-card', 'data-s': 'blocked' }, h('h3', {}, str(b.what, 160)), h('p', {}, h('strong', {}, 'Waits for: '), str(b.who, 120)), h('p', { class: 'muted' }, str(b.says)), address(b.link, b.link_says), N.note('What is blocked', `blockers/${i}`, str(b.what, 160)))))],
+-        work.length > 0 && [h('h2', {}, 'Where each thing stands'), h('div', { class: 'b-cards' }, work.map((w, i) => h('article', { class: 'b-card' }, h('h3', {}, str(w.name, 120), ' ', tag(w.state)), h('p', {}, str(w.says)), address(w.link), N.note('Where each thing stands', `work/${i}`, str(w.name, 120)))))],
+-        next.length > 0 && [h('h2', {}, 'What comes next'), h('ul', { class: 'b-list' }, next.map((n, i) => h('li', {}, `${str(n.what)} (${str(n.who, 60)})`, N.note('What comes next', `next/${i}`, str(n.what, 160)))))]].flat(2)
++    return [h('h2', {}, needs.length ? 'What is needed from you' : 'Nothing is needed from you'), h('div', { class: 'b-cards' }, needs.map((n, i) => h('article', { class: 'b-card', 'data-s': 'waits' }, h('h3', { translate: 'no' }, `${i + 1}. ${str(n.title, 160)}`), n.text && h('p', { translate: 'no' }, str(n.text)), n.why && h('p', { class: 'muted' }, h('span', {}, 'The reason: '), own(str(n.why))), address(n.link, n.link_says), N.need(i + 1, idOf(n.id, `needs/${i}`), str(n.title, 160), (Array.isArray(n.options) ? n.options : []).slice(0, 5).map(o => str(o, 60)).filter(Boolean))))),
++        blocked.length > 0 && [h('h2', {}, 'What is blocked'), h('div', { class: 'b-cards' }, blocked.map((b, i) => h('article', { class: 'b-card', 'data-s': 'blocked' }, h('h3', { translate: 'no' }, str(b.what, 160)), h('p', {}, h('strong', {}, 'Waits for: '), own(str(b.who, 120))), h('p', { class: 'muted', translate: 'no' }, str(b.says)), address(b.link, b.link_says), N.note('What is blocked', `blockers/${i}`, str(b.what, 160)))))],
++        work.length > 0 && [h('h2', {}, 'Where each thing stands'), h('div', { class: 'b-cards' }, work.map((w, i) => h('article', { class: 'b-card' }, h('h3', {}, own(str(w.name, 120)), ' ', tag(w.state)), h('p', { translate: 'no' }, str(w.says)), address(w.link), N.note('Where each thing stands', `work/${i}`, str(w.name, 120)))))],
++        next.length > 0 && [h('h2', {}, 'What comes next'), h('ul', { class: 'b-list' }, next.map((n, i) => h('li', {}, own(`${str(n.what)} (${str(n.who, 60)})`), N.note('What comes next', `next/${i}`, str(n.what, 160)))))]].flat(2)
+ }
+ function since(D, N) {
+     const log = list(D.since_last), know = (Array.isArray(D.know) ? D.know : []).slice(0, 20).map(k => str(k)).filter(Boolean); if (!log.length && !know.length) return null
+-    return [log.length > 0 && [h('h2', {}, `Since ${str(D.since_says, 60) || 'the last time'}`), h('ul', { class: 'b-list' }, log.map((x, i) => h('li', {}, h('strong', {}, `${str(x.when, 30)} `), str(x.what), N.note('What happened', `since_last/${i}`, str(x.what, 160)))))], know.length > 0 && [h('h2', {}, 'Good to know'), h('ul', { class: 'b-list' }, know.map((k, i) => h('li', {}, k, N.note('Good to know', `know/${i}`, k.slice(0, 160)))))], D.cost && h('p', { class: 'muted' }, str(D.cost, 300))].flat(2)
++    return [log.length > 0 && [h('h2', {}, 'What happened since the last time'), h('ul', { class: 'b-list' }, log.map((x, i) => h('li', {}, h('strong', { translate: 'no' }, `${str(x.when, 30)} `), own(str(x.what)), N.note('What happened', `since_last/${i}`, str(x.what, 160)))))], know.length > 0 && [h('h2', {}, 'Worth knowing'), h('ul', { class: 'b-list' }, know.map((k, i) => h('li', {}, own(k), N.note('Worth knowing', `know/${i}`, k.slice(0, 160)))))], D.cost && h('p', { class: 'muted', translate: 'no' }, str(D.cost, 300))].flat(2)
+ }
+ 
+ const NS = 'http://www.w3.org/2000/svg'
+@@ -70,11 +72,11 @@ function slides(D, files) {
+ function all(files) {
+     const here = h('div', {}), TEXT = /\.(txt|md|json|csv)$/i
+     const see = (name, bytes) => {
+-        const type = pictureType(bytes), title = h('h3', { tabindex: '-1' }, str(name, 200)), whole = type ? '' : new TextDecoder().decode(bytes.subarray(0, SHOW))
+-        here.replaceChildren(title, type ? h('img', { class: 'b-one', src: url(bytes, type), alt: str(name, 200) }) : h('pre', { tabindex: '0' }, whole.replace(/[\p{Cf}]/gu, ''), bytes.length > SHOW && '\n… This is the beginning. Save it to read the rest.')); title.focus({ preventScroll: true }); here.scrollIntoView({ block: 'nearest' })
++        const type = pictureType(bytes), title = h('h3', { tabindex: '-1', translate: 'no' }, str(name, 200)), whole = type ? '' : new TextDecoder().decode(bytes.subarray(0, SHOW))
++        here.replaceChildren(title, type ? h('img', { class: 'b-one', src: url(bytes, type), alt: str(name, 200) }) : h('div', {}, h('pre', { tabindex: '0' }, whole.replace(/[\p{Cf}]/gu, '')), bytes.length > SHOW && h('p', { class: 'muted' }, 'This is the beginning. Save it to read the rest.'))); title.focus({ preventScroll: true }); here.scrollIntoView({ block: 'nearest' })
+     }
+     return [h('h2', {}, files.size === 1 ? 'One file inside' : `${files.size} files inside`), h('p', { class: 'muted' }, 'Text and pictures can be read here. Anything else is only saved: open it as carefully as a file from a mail.'), h('ul', { class: 'b-files' }, [...files].map(([name, bytes]) => {
+         const says = str(name, 200), can = pictureType(bytes) || TEXT.test(name)
+-        return h('li', {}, h('span', { class: 'b-name' }, says), h('span', { class: 'muted' }, bytesLabel(bytes.length)), can && h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Look at ${says}`, onclick: () => see(name, bytes) }, 'Look'), h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Save ${says}`, onclick: () => saveAs(bytes, name.split('/').at(-1)) }, 'Save'))
++        return h('li', {}, h('span', { class: 'b-name', translate: 'no' }, says), h('span', { class: 'muted' }, bytesLabel(bytes.length)), can && h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Look at ${says}`, onclick: () => see(name, bytes) }, 'Look'), h('button', { type: 'button', class: 'btn secondary', 'aria-label': `Save it: ${says}`, onclick: () => saveAs(bytes, name.split('/').at(-1)) }, 'Save it'))
+     })), here]
+ }
+diff --git a/website/data/features.json b/website/data/features.json
+index bbf69d38c..381accf3e 100644
+--- a/website/data/features.json
++++ b/website/data/features.json
+@@ -332,6 +332,13 @@
+     {
+       "title": "Opening",
+       "features": [
++        {
++          "feature": "A picture with several signed files in it opens when it is dropped on the home page, on /send/ or on /open/: slides, text and pictures, who signed it from our own list of keys, and answers and notes to copy. HTML, SVG, PDF and film are only saved. It is shown in a frame of /briefing/, a closed page. Signed, not encrypted",
++          "status": "trial",
++          "since": "v0.2.51",
++          "evidence": "`assets/briefing/read.mjs`, `assets/briefing/view.mjs`, `tests/test_briefing.mjs`, `tests/test_briefing_page.mjs` (Issues__Send #857)",
++          "counted": "no: the page is closed and can reach no server; on the page around it the step secret.read counts that a picture of ours was read, and not that it was a briefing"
++        },
+         {
+           "feature": "A card of any shape, with letters or a logo as the drawing: a band in the picture says which cells of a grid of 64 x 48 hold the data. Opening only; it is made on a trial page",
+           "status": "trial",
+diff --git a/website/lang/pages.json b/website/lang/pages.json
+index 2751f7324..65cd1d71e 100644
+--- a/website/lang/pages.json
++++ b/website/lang/pages.json
+@@ -1,14 +1,15 @@
+ {
+  "about": "Which files of a language each page needs. A page gets its own words and no others. A * at the end stands for every file that begins like that. A file that no page names stops the build. \"whole\": the pages that also have an address of their own in each language, as /pt/examples/, made by the build. \"same\" has the names that no language changes.",
+  "pages": {
+-  "/": ["every-*", "shared*", "open-letters", "open-people", "open-picture", "open-swap", "open-key", "open-google", "open-file", "open-zip", "secret-share", "secret-sending", "send-*", "home-*"],
+-  "/send/": ["every-*", "shared*", "open-letters", "open-people", "open-picture", "open-swap", "open-key", "open-google", "open-file", "open-zip", "secret-share", "secret-sending", "open-more", "send-*", "home-page"],
++  "/": ["every-*", "shared*", "open-briefing", "open-letters", "open-people", "open-picture", "open-swap", "open-key", "open-google", "open-file", "open-zip", "secret-share", "secret-sending", "send-*", "home-*"],
++  "/send/": ["every-*", "shared*", "open-briefing", "open-letters", "open-people", "open-picture", "open-swap", "open-key", "open-google", "open-file", "open-zip", "secret-share", "secret-sending", "open-more", "send-*", "home-page"],
+   "/keys/": ["every-*", "shared*", "open-people", "open-picture", "open-swap", "open-key", "open-letters", "open-file", "open-more", "open-wrong", "secret-share", "secret-sending", "send-*", "keys-*", "identity-risks"],
+   "/sent/": ["every-*", "shared*", "open-people", "open-picture", "open-swap", "open-key", "open-letters", "open-file", "open-more", "open-wrong", "secret-share", "secret-sending", "send-*", "sent*"],
+   "/settings/": ["every-*", "shared*", "open-people", "open-picture", "open-swap", "open-key", "open-letters", "open-file", "open-more", "open-wrong", "secret-share", "secret-sending", "send-*", "settings-page"],
+   "/vaults/": ["every-*", "shared*", "open-people", "open-picture", "open-swap", "open-key", "open-letters", "open-file", "open-more", "open-wrong", "secret-share", "secret-sending", "send-*", "vaults"],
+   "/contacts/": ["every-*", "shared*", "open-people", "open-picture", "open-swap", "open-letters", "open-key", "open-file", "secret-share", "send-*", "contacts*"],
+   "/open/": ["every-*", "shared*", "open-*"],
++  "/briefing/": ["every-*", "briefing"],
+   "/secret/": ["every-*", "shared*", "secret-*"],
+   "/secret/share/": ["every-*", "shared*", "secret-*"],
+   "/learn/start/": ["every-*", "learn-start", "agents-common"],
+diff --git a/website/lang/pt/briefing.json b/website/lang/pt/briefing.json
+new file mode 100644
+index 000000000..ef779c93d
+--- /dev/null
++++ b/website/lang/pt/briefing.json
+@@ -0,0 +1,74 @@
++{
++ "Add a note": "Juntar uma nota",
++ "Add a note on: {}": "Juntar uma nota sobre: {!}",
++ "Address:": "Endereço:",
++ "All files": "Todos os ficheiros",
++ "Blocked": "Parado",
++ "Checking the picture, in this browser…": "A verificar a imagem, neste navegador…",
++ "Choose your picture": "Escolher a tua imagem",
++ "Choose {}": "Escolher {}",
++ "Comes next": "A seguir",
++ "Copy my answers": "Copiar as minhas respostas",
++ "Files in a picture": "Ficheiros numa imagem",
++ "Finished": "Feito",
++ "Give me the link": "Dá-me o link",
++ "I have seen it": "Já vi",
++ "In your words": "Nas tuas palavras",
++ "It says that it is from {}.": "Diz que é de {!}.",
++ "Later": "Mais tarde",
++ "Live": "No ar",
++ "Look": "Ver",
++ "Look at {}": "Ver {!}",
++ "Made on {}.": "Feita a {}.",
++ "Next slide": "Diapositivo seguinte",
++ "Nothing is needed from you": "Não é preciso nada de ti",
++ "Now": "Agora",
++ "Number {}, version {}.": "Número {!}, versão {!}.",
++ "One file inside": "Um ficheiro lá dentro",
++ "Open a picture with a briefing inside": "Abre uma imagem com um relatório lá dentro",
++ "Save it: {}": "Guardar: {!}",
++ "Send my answers": "Enviar as minhas respostas",
++ "Signed by {}: the key is in our own list. Nothing was changed.": "Assinada por {!}: a chave está na nossa própria lista. Nada foi alterado.",
++ "Signed with a key that we do not know: {}. Nothing was changed since then, but we cannot say who it is. Ask the person that you think sent it.": "Assinada com uma chave que não conhecemos: {!}. Nada foi alterado desde então, mas não podemos dizer de quem é. Pergunta à pessoa que achas que a enviou.",
++ "Slide before": "Diapositivo anterior",
++ "Slide {}: {}": "Diapositivo {}: {!}",
++ "Slides": "Diapositivos",
++ "Slides, text and pictures, in one signed picture. This page can talk to nobody: what you open here stays here.": "Diapositivos, texto e imagens, numa só imagem assinada. Esta página não pode falar com ninguém: o que abres aqui fica aqui.",
++ "Somebody sent you a picture with several files in it: slides, text and pictures, signed. Look at them here, in your browser. Free, with no account.": "Enviaram-te uma imagem com vários ficheiros lá dentro: diapositivos, texto e imagens, assinados. Vê-os aqui, no teu navegador. Grátis, sem conta.",
++ "Tell me more": "Conta-me mais",
++ "Text and pictures can be read here. Anything else is only saved: open it as carefully as a file from a mail.": "O texto e as imagens podem ser lidos aqui. O resto só se guarda: abre-o com o mesmo cuidado que um ficheiro de um e-mail.",
++ "The parts of the briefing": "As partes do relatório",
++ "The picture that you got": "A imagem que recebeste",
++ "The reason:": "A razão:",
++ "The slides": "Os diapositivos",
++ "The slides. The arrow keys go on and back": "Os diapositivos. As teclas das setas andam para a frente e para trás",
++ "There is no briefing in this picture. If a chat made it smaller or sent it as a photo, the files in it are gone: ask for it again, sent as a file.": "Não há nenhum relatório nesta imagem. Se um chat a reduziu ou a enviou como fotografia, os ficheiros perderam-se: pede-a outra vez, enviada como ficheiro.",
++ "This is the beginning. Save it to read the rest.": "Isto é o começo. Guarda-o para ler o resto.",
++ "This page needs JavaScript, because it reads the picture in your browser. Switch it on and load the page again.": "Esta página precisa de JavaScript, porque lê a imagem no teu navegador. Liga-o e carrega a página outra vez.",
++ "This picture could not be shown.": "Não foi possível mostrar esta imagem.",
++ "This picture has a part that this page does not know yet. Nothing was opened.": "Esta imagem tem uma parte que esta página ainda não conhece. Nada foi aberto.",
++ "This picture holds more than this page opens. Nothing was opened.": "Esta imagem traz mais do que esta página abre. Nada foi aberto.",
++ "This picture is not whole, or its files are not packed in the way that we know. Nothing was opened. Ask for it again, sent as a file.": "Esta imagem não está inteira, ou os ficheiros não estão guardados da forma que conhecemos. Nada foi aberto. Pede-a outra vez, enviada como ficheiro.",
++ "This picture was changed after it was signed. Nothing was opened. Ask the sender for it again.": "Esta imagem foi alterada depois de assinada. Nada foi aberto. Pede-a outra vez a quem te enviou.",
++ "Waits": "À espera",
++ "Waits for:": "Espera por:",
++ "What comes next": "O que vem a seguir",
++ "What happened": "O que aconteceu",
++ "What happened since the last time": "O que aconteceu desde a última vez",
++ "What is blocked": "O que está parado",
++ "What is needed from you": "O que é preciso de ti",
++ "Where each thing stands": "Como está cada coisa",
++ "Whole screen": "Ecrã inteiro",
++ "Working": "Em curso",
++ "Worth knowing": "Vale a pena saber",
++ "Your answers": "As tuas respostas",
++ "Your question or note": "A tua pergunta ou nota",
++ "or drop it here. Choose it as you got it, saved as a file.": "ou larga-a aqui. Escolhe-a tal como a recebeste, guardada como ficheiro.",
++ "{} answer": "{} resposta",
++ "{} answers": "{} respostas",
++ "{} files inside": "{} ficheiros lá dentro",
++ "{} note": "{} nota",
++ "{} notes": "{} notas",
++ "{} of {}: {}": "{} de {}: {!}",
++ "{}, {}": "{}, {}"
++}
+diff --git a/website/lang/pt/open-briefing.json b/website/lang/pt/open-briefing.json
+new file mode 100644
+index 000000000..6bbcfa881
+--- /dev/null
++++ b/website/lang/pt/open-briefing.json
+@@ -0,0 +1,8 @@
++{
++ "A picture with several files in it": "Uma imagem com vários ficheiros lá dentro",
++ "Send it on as a file": "Enviar como ficheiro",
++ "Somebody sent you this picture, or do you want to send it on?": "Enviaram-te esta imagem, ou queres enviá-la a alguém?",
++ "The briefing in the picture": "O relatório na imagem",
++ "The page that shows a briefing did not come. Check the connection, and give the picture again.": "A página que mostra um relatório não chegou. Vê a ligação, e dá a imagem outra vez.",
++ "They are signed, and not encrypted. They are shown on a page that can talk to nobody.": "Estão assinados, e não encriptados. São mostrados numa página que não pode falar com ninguém."
++}
+diff --git a/website/lang/pt/open-page.json b/website/lang/pt/open-page.json
+index f42bf961e..02fe636d2 100644
+--- a/website/lang/pt/open-page.json
++++ b/website/lang/pt/open-page.json
+@@ -28,8 +28,10 @@
+  "You got a picture or a file?": "Recebeste uma imagem ou um ficheiro?",
+  "a file in the sender's own Google Drive": "um ficheiro no Google Drive de quem enviou",
+  "a friendly token": "um código fácil de dizer",
++ "a page that can talk to nobody": "página que não pode falar com ninguém",
+  "a picture that says \"A file for you\"": "uma imagem que diz \"Um ficheiro para ti\" ou \"A file for you\"",
+  "a picture that says \"The key to a file\"": "uma imagem que diz \"The key to a file\" (a chave de um ficheiro)",
++ "a picture with several files behind it, for example a debrief": "uma imagem com vários ficheiros atrás dela, por exemplo um relatório",
+  "a picture: a drawing with many small coloured marks, or a code": "uma imagem: um desenho com muitas marcas pequenas de cor, ou um código",
+  "a secret, inside a link": "um segredo, dentro de um link",
+  "a secret, inside the picture": "um segredo, dentro da imagem",
+@@ -40,6 +42,7 @@
+  "a vault's read key": "a chave de leitura de um cofre",
+  "after you press Open it, it is opened here and shown. The name was encrypted too": "depois de carregares em Abrir, abre aqui e mostra-se. O nome também estava encriptado",
+  "choose it, drop it anywhere on this page or paste it. Encrypted for you alone, it opens here, with your key from": "escolhe-a, larga-a em qualquer sítio desta página ou cola-a. Se está encriptada só para ti, abre aqui, com a tua chave de",
++ "it is checked, and shown on": "é verificada, e mostrada numa",
+  "it opens until its end date. Our pages make no such links any more: a secret goes in a picture": "abre até à data em que acaba. As nossas páginas já não fazem links destes: um segredo vai numa imagem",
+  "open the link, and drop the picture there": "abre o link, e larga lá a imagem",
+  "opens here too, and the other way round: the formats are the same.": "também abre aqui, e ao contrário também: os formatos são os mesmos.",
+@@ -47,6 +50,7 @@
+  "opens too, with a warning: it is write access and should not have travelled in a link": "também abre, com um aviso: dá para escrever no cofre, e não devia ter ido num link",
+  "our page for secrets": "a nossa página de segredos",
+  "paste all of it, and then it is as with the picture": "cola-o todo, e depois é como com a imagem",
++ "slides, text and pictures, signed and not encrypted": "diapositivos, texto e imagens, assinados e não encriptados",
+  "the address of an encrypted file, and its key": "o endereço de um ficheiro encriptado, e a sua chave",
+  "the key alone. The sender gave you a link too": "só a chave. Quem enviou também te deu um link",
+  "the same secret, as encrypted text": "o mesmo segredo, em texto encriptado",
+diff --git a/website/pages/briefing/index.html b/website/pages/briefing/index.html
+index f8a096510..7c2a0df87 100644
+--- a/website/pages/briefing/index.html
++++ b/website/pages/briefing/index.html
+@@ -8,9 +8,9 @@ head: <link rel="stylesheet" href="/assets/briefing/briefing.css">
+ ---
+ <div class="h-wrap b-page" id="briefing">
+ <section id="b-door"><h1>Open a picture with a briefing inside</h1>
+-<p class="h-lead">Slides, text and pictures, in one signed picture. This page can talk to nobody: what you open here stays here.</p>
++<p class="h-lead">Slides, text and pictures, in one signed picture. This page can talk to nobody: what you open here stays here.</p><p><!-- languages --></p>
+ <noscript><p>This page needs JavaScript, because it reads the picture in your browser. Switch it on and load the page again.</p></noscript>
+-<div class="b-drop"><p><input type="file" id="b-file" accept="image/png" class="b-file"><label class="btn" for="b-file">Choose the picture</label></p><p class="muted">or drop it here. Choose it as you got it, saved as a file.</p></div></section>
++<div class="b-drop"><p><input type="file" id="b-file" accept="image/png" class="b-file"><label class="btn" for="b-file">Choose your picture</label></p><p class="muted">or drop it here. Choose it as you got it, saved as a file.</p></div></section>
+ <p id="b-says" class="progress" role="status"></p>
+ <div id="b-view" hidden></div>
+ </div>
+diff --git a/website/pages/open/index.html b/website/pages/open/index.html
+index 289ec14bf..cbe885878 100644
+--- a/website/pages/open/index.html
++++ b/website/pages/open/index.html
+@@ -51,6 +51,7 @@ head: <link rel="stylesheet" href="/assets/use-cases.css"><link rel="stylesheet"
+ <tbody>
+ <tr><td>a picture: a drawing with many small coloured marks, or a code</td><td>a secret, inside the picture</td><td>choose it, drop it anywhere on this page or paste it. Encrypted for you alone, it opens here, with your key from <a href="/keys/">Keys</a>. With a passphrase, or for everybody, this page passes it to <a href="/secret/">our page for secrets</a>, inside your browser. That page can talk to nobody</td></tr>
+ <tr><td>a picture that says "A file for you"</td><td>the address of an encrypted file, and its key</td><td>your browser gets the file from the server or from the sender's Google Drive, and shows it beside the picture. If it can be opened only a few times, this page asks first</td></tr>
++<tr><td>a picture with several files behind it, for example a debrief</td><td>slides, text and pictures, signed and not encrypted</td><td>it is checked, and shown on <a href="/briefing/">a page that can talk to nobody</a></td></tr>
+ <tr><td>a picture that says "The key to a file"</td><td>the key alone. The sender gave you a link too</td><td>open the link, and drop the picture there</td></tr>
+ <tr><td>a picture: a large key on a ticket</td><td>an access key for sending files, encrypted</td><td>this page asks for the words or uses your key, and then asks if this browser should keep the access key</td></tr>
+ <tr><td><code>s.</code>…</td><td>the same secret, as encrypted text</td><td>paste all of it, and then it is as with the picture</td></tr>
+-- 
+2.43.0
+

@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:58Z
+- **The briefing page in Portuguese,** with its row in the list of features: a [third patch](requests/2026-12-29__briefing-portuguese.patch) on top of the two. Looked at in dark, and tried in Chromium 159 and 153. A Portuguese reader has not read the words yet.
+
 ## 2026-12-29 16:49Z
 - **The answers to a debrief come back as data,** for Messages: a [second patch](requests/2026-12-29__briefing-reply.patch), on top of the first. The form is that of cl-1.send.design, and security said yes to it. 21 tests.
 
