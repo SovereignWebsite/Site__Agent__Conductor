@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 14:28Z
+- **v0.2.47** 0157ead8 (send-247-join) is green on every job, run 52537399539, without the private parts. Security reads it. Dinis is asked: now, with the names after it, or all in one.
+- **v0.2.48** 16ebe210 (send-248-join): the menu of six, /skills/, and one number to compare (#833, the pages). Its full run is going.
+- The names wait for a word of Dinis in the session of cl-1.send.dev.
+- Dinis in the session of cl-1.send.drive, 14:25:53Z (40da3f2d): "Use the shared one": personas in Google Drive are built with the shared project, on send-drive-persona. It goes out on his yes.
+- Dinis in the session of cl-1.send.tools: the Video Recorder and the Narrated Review come first; repositories for tools are being discussed there.
+- The postcard of #818 is on paper, and security reads it.
+
 ## 2026-12-29 13:43Z
 - **Dinis: "Skills replaces Build"** (event 7ca31f4d-d8e2-4a72-99b2-90ede99b1ebd 2026-12-29T13:42:07.811Z). The menu: Send, Open, Ideas, Skills, How it works, Prices.
 - cl-1.send.tools has made its list; ten tools are proposed to Dinis. The full run of v0.2.47 had one red, an old test, repaired: send-247-join 07e90ad1.

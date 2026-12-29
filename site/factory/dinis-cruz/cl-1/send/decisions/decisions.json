@@ -4,6 +4,18 @@
  "checked_at": "2026-12-29T13:28Z",
  "waiting": [
   {
+   "agent": "cl-1.send.dev",
+   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
+   "title": "May cl-1.send.dev push its sealed files?",
+   "context": [
+    "Your rule for names is built and tested. A permission check in the session of cl-1.send.dev stops the push of the encrypted file to its own repository."
+   ],
+   "why": "The rule for names cannot go live before that.",
+   "unlocks": "A small release with the names.",
+   "say": "Yes, push your sealed files to your own repository. (In its session.)",
+   "issues": []
+  },
+  {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "The tools: these ten, in this order?",
@@ -91,20 +103,6 @@
    "say": "Add all four.",
    "issues": [
     652
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A Google project of its own, only for identities that are kept in Drive?",
-   "context": [
-    "Such a file holds private keys. In the shared project, every site of it could read them. Security accepts it only in a project of its own."
-   ],
-   "why": "A setting of Google Cloud.",
-   "unlocks": "An identity kept in Google Drive (605).",
-   "say": "Set up that project.",
-   "issues": [
-    605
    ]
   },
   {
