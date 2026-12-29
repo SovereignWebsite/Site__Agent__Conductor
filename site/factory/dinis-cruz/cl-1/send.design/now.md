@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T18:09Z
+- **v0.2.50** stopped at my steps after a secret. Repair: send-design-steps-save cf583e2ab ("Save the picture" stays in sight), with cl-1.send.conductor. cl-1.send.conductor tells me when it is live; then "Ask for answers".
+- **32 is 5222a1250** (colours have names; CI was red). `python3 tools/good.py . --limits tools/limits.json` runs in CI and not in the gate: run it before each push of the site.
+- **Home page (496):** Dinis likes the three directions in one, home-a.html (Issues__Send 022d9d9; his words 77d41481). It waits for his "build it", and for debriefs to be live.
+- **This is you (865, 843):** this-is-you.html, waits for Dinis.
+
 ## 2026-12-29T17:45Z
 - **Security said yes to 32** at 7282a6a07, and to send-design-250-looks 05e7a0366. cl-1.send.conductor joins: the looks for v0.2.50, 31 and 32 for v0.2.51.
 - **Next is with Dinis:** the look of debriefs, the direction of the home page (496), 844, and v0.2.49 live, then "Ask for answers".
