@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T18:44Z",
+ "checked_at": "2026-12-29T20:49Z",
  "working": [
   {
    "issue": 868,
@@ -13,7 +13,7 @@
    "issue": 866,
    "who": "cl-1.send.drive",
    "what": "Everything of a persona in your own Google Drive, on every device",
-   "state": "a trial for Dinis alone, for v0.2.53; the terms of Google are to be settled"
+   "state": "the trial is in v0.2.53, being tested; the terms of Google are to be settled"
   },
   {
    "issue": 843,
@@ -31,7 +31,7 @@
    "issue": 857,
    "who": "cl-1.send.crm, cl-1.send.design",
    "what": "A briefing in one picture: open it in the main drop area, and answer it in Messages",
-   "state": "complete, in v0.2.52; debriefs 1 and 2 are out"
+   "state": "ready in v0.2.52, waits for the yes of Dinis; two makers from outside tried the format"
   },
   {
    "issue": 852,
@@ -49,31 +49,31 @@
    "issue": 853,
    "who": "cl-1.send.dev, cl-1.observability",
    "what": "Count the files sent: number, size, type and way",
-   "state": "complete, in v0.2.52"
+   "state": "ready in v0.2.52, waits for the yes of Dinis"
   },
   {
    "issue": 845,
    "who": "cl-1.send.dev-ops",
    "what": "Why a page takes 12 seconds for Dinis",
-   "state": "the page that records it is in v0.2.51"
+   "state": "the page that records it is live, v0.2.51: one recording by Dinis is wanted"
   },
   {
    "issue": 840,
    "who": "cl-1.send.drive",
    "what": "Before a file is opened: what it is, a preview, a progress bar",
-   "state": "in v0.2.51"
+   "state": "live, v0.2.51"
   },
   {
    "issue": 839,
-   "who": "cl-1.send.design",
+   "who": "cl-1.send.design; repaired by cg-2.send.conductor",
    "what": "After sending: three steps",
-   "state": "in v0.2.51"
+   "state": "live, v0.2.51; two small repairs in v0.2.53"
   },
   {
    "issue": 844,
-   "who": "cl-1.send.dev, cl-1.send.design",
+   "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Send to one person: a text is never lost, and never goes out open without a question",
-   "state": "the faults are repaired in v0.2.51; the easier way is for v0.2.53"
+   "state": "the faults are repaired, live in v0.2.51; from a contact straight to the message comes in v0.2.53"
   },
   {
    "issue": 818,
@@ -97,7 +97,7 @@
    "issue": 838,
    "who": "cl-1.send.design",
    "what": "The access key on the page that sends, and clearer Settings",
-   "state": "joined for v0.2.49"
+   "state": "live, v0.2.51"
   },
   {
    "issue": 18,
@@ -259,7 +259,7 @@
    "issue": 496,
    "who": "cl-1.send.design",
    "what": "The new home page: \"Send a picture. Everything is inside it.\"",
-   "state": "drawn with eight examples; Dinis likes it. After v0.2.52"
+   "state": "three visitors tried the drawing: the first sentence works, the doors after it do not yet; being changed"
   },
   {
    "issue": 461,

@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 20:52Z (scheduled wake of 20:42Z)
+- **v0.2.52** (send-251-join 237050b9) is green and signed (round 310) since 19:04Z. It waits only for the yes of Dinis; release252.sh is ready.
+- **v0.2.53** is send-253-join 6b851450: the run 52610887320 goes, security reads. Ten pieces, seven of them from other accounts.
+- Taken in: 869 to 876. The three visitors of the new home page: the first sentence works, each then took the wrong door; cl-1.send.design changes the drawing.
+- **Waits for Dinis:** v0.2.52; "Ask for answers" in Messages; whether a persona is stored before a person acts (#843); prices (#82); the access key of dev.send.sgraph.ai for the CRM's token; the home page drawing (#496).
+
 ## 2026-12-29 19:06Z
 - **v0.2.51 is live** since about 19:03Z (dev ba883e9c), with all of v0.2.49 and v0.2.50, on the word of Dinis. Checked: 26 pages twice, secrets in two languages, Hide, the three steps, the link to the recorder. No faults.
 - **v0.2.52** (send-251-join 237050b9) is green (run 52589584207). It waits for the word of security on its last commit, and for the yes of Dinis.
