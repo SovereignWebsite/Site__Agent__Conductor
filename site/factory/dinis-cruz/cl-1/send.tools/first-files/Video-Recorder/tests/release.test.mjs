@@ -1,5 +1,5 @@
 /* release.test.mjs: a release of the Video Recorder, as its site serves it, in Chromium with a made-up camera, microphone and screen: nobody is recorded, and nothing is sent.
- *   node --test tests/browser/release.test.mjs [VERSION=v0.1.0]     needs Playwright with Chromium, and ffprobe for the nine modes
+ *   [VERSION=v0.1.0] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/release.test.mjs     needs Playwright with Chromium, and ffprobe for the nine modes
  * Most of it is by cl-1.send.dev: taken/test_taken.mjs of SGit-AI__Website__Send, branch send-416-copy at 76b8140 (Issues__Send #416, #478, #480, #483). */
 import { describe, test, after } from 'node:test'
 import assert from 'node:assert/strict'
@@ -28,7 +28,8 @@ describe(`the Video Recorder, ${VERSION}, as its site serves it`, () => {
         let browser
         test('start', async () => {
             chromium = (await import('playwright').catch(() => import(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright/index.mjs')))).chromium
-            server = await serve(path.dirname(ROOT)); base = `http://localhost:${server.address().port}/${VERSION}`
+            if (process.env.LIVE) base = `${process.env.LIVE.replace(/\/$/, '')}/${VERSION}`          // the same tests on the live site
+            else { server = await serve(path.dirname(ROOT)); base = `http://localhost:${server.address().port}/${VERSION}` }
             browser = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream', '--auto-accept-this-tab-capture'] })
         })
         const visit = async () => {
@@ -75,7 +76,9 @@ describe(`the Video Recorder, ${VERSION}, as its site serves it`, () => {
             const { createServer } = await import('node:http'), framer = createServer((q, r) => { r.writeHead(200, { 'content-type': 'text/html' }); r.end(`<iframe src="${base}/" width="800" height="400"></iframe>`) })          // another site on this machine (a public one may not frame localhost)
             await new Promise(ok => framer.listen(0, '127.0.0.1', ok)); after(() => framer.close())
             await page.goto(`http://127.0.0.1:${framer.address().port}/`); const frame = page.frameLocator('iframe'); await frame.locator('text=does not work inside another page').waitFor({ timeout: 15000 })
-            assert.equal(await frame.locator('text=● Start Recording').count(), 0); await context.close()
+            assert.equal(await frame.locator('text=● Start Recording').count(), 0); assert.equal(await frame.locator('button, input, video').count(), 0, 'nothing to press but the link')
+            const link = frame.getByRole('link', { name: 'Open it on its own' }); assert.equal(await link.getAttribute('href'), `${base}/`); assert.equal(await link.getAttribute('rel'), 'noopener noreferrer')
+            const [own] = await Promise.all([context.waitForEvent('page'), link.click()]); await own.waitForSelector('text=● Start Recording', { timeout: 15000 }); await context.close()
         })
         for (const [mode, kinds] of Object.entries(MODES)) test(`${mode}: recorded, saved, and ffprobe finds ${kinds.join(' and ')}`, async () => {
             const { context, page, seen, live } = await visit()
@@ -183,6 +186,6 @@ describe(`the Video Recorder, ${VERSION}, as its site serves it`, () => {
                 await page.waitForTimeout(300); assert.ok(await atStart(page)); await context.close()
             }
         })
-        test('stop', async () => { await browser.close(); server.close() })
+        test('stop', async () => { await browser.close(); server?.close() })
     })
 })

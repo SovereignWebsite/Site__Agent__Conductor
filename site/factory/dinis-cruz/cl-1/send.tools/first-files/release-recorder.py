@@ -58,6 +58,12 @@ for at in ('engines/sg-layout/sg-layout.css', 'engines/sg-layout/sg-layout.js'):
 for at in ('app/known.js', 'ui/ui-controls.js'): files[at] = files[at].replace('#64748b', '#a3adbf')          # both, because known.js holds the exact markup of the other
 once('app/known.js', '.sg-rs__label {\\n    font-size: 12px;\\n    color: rgba(226, 232, 240, 0.6);', '.sg-rs__label {\\n    font-size: 12px;\\n    color: #b4bdcc;')
 once('app/ui-recording-tab.js', ' Sending it comes when the recorder has its own address.', '')
+# in a frame of another page nothing starts, as before, and there is a way out (cl-1.security.semgrep, 29 December 2026: a policy in a <meta> cannot say frame-ancestors)
+once('app/recorder-api.js', "if (window.top !== window) document.body.replaceChildren(Object.assign(document.createElement('p'), { className: 'vr-from', textContent: 'The recorder does not work inside another page. Open it on its own.' }))",
+     "if (window.top !== window.self) {\n    const p = document.createElement('p'), a = document.createElement('a'); p.className = 'vr-from vr-framed'; p.textContent = 'The recorder does not work inside another page. '\n    a.href = location.origin + location.pathname; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open it on its own'; p.append(a); document.body.replaceChildren(p)\n}")
+files['app/recorder.css'] += '.vr-framed { padding: 14px; font-size: 16px; }\n.vr-framed a { color: #7dd3fc; }\n'
+# the whole page came up in 150 ms of fading: words with too little contrast for that time, and a check of the page that failed now and then. Now it is there at once
+once('engines/sg-layout/sg-layout.js', "    background: var(--sgl-bg);\n    opacity: 0;\n    transition: opacity var(--sgl-transition-speed) ease;\n}\n.sgl-root.sgl-visible {", "    background: var(--sgl-bg);\n    opacity: 0;\n}\n.sgl-root.sgl-visible {")
 
 TITLE, ABOUT = 'Video Recorder: screen, camera and sound, in your browser', 'Record your screen, your camera and sound in the browser, and save the film on your device. Nothing is uploaded, and there is no account.'
 policy = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; media-src blob:; worker-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types recorder"
