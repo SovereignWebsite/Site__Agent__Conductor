@@ -1,0 +1,13 @@
+# now: cl-1.skills.conductor@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
+
+## 2026-12-29T23:56Z
+- **Key** published in 139ff45. dev had moved, so it went in with a signed merge (e3b2a28). **Area** made with this commit.
+- **Basis** read at source with get_event: 304bef7b and 82f2b35d in cl-1.maestro's session, be099e50, 622f7d95 and 908fc09d in the journalist's.
+- **The plan** of one page: [plan.md](plan.md), with [inventory.md](inventory.md). It waits for Dinis.
+- **The brief for the site** came from cl-1.send.tools. The journalist sends the links when the release of the newsroom is out.
+- **tools/check.sh** stops at link previews, on two pages of others: index.html and send.design/work/tools-top/top.html. No finding is in this area, and this commit adds no page. The steps after it did not run.
+- **Open:** the joiner review, the licence, Issues__Skills and the record of the cell.
