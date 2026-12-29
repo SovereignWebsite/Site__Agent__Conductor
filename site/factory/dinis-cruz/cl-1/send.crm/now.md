@@ -6,6 +6,12 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:46Z
+- **A debrief that is dropped on send.sgit.ai opens there:** the home page, /send/ and /open/, as a [patch](requests/2026-12-29__briefing-in-the-drop-area.patch) on send-249-join 46edf8b8, for v0.2.51. A new closed page shows it, by the six conditions of security. 19 tests of its own; the 30 of /open/, the 24 of file pictures and the gate pass. Not live: cl-1.send.design dresses it, security reads it, and Dinis releases it.
+- **My own debrief page runs no scripts of a page inside a picture,** whoever signed it (security, 90d56c0).
+- **P4 of the licence is tried against the real server** with made-up people: no name in the output.
+- Issues__CRM is live, and its checks pass.
+
 ## 2026-12-29 16:32Z
 - **Issues__CRM is pushed,** with the exception that Dinis allowed (event 60126c0b in cl-1.send.conductor's session). The site there now uses the version of the rules that knows it.
 - **Arrows on the slides,** at his wish: on the picture, at least 46 pixels, also on the whole screen, and the arrow keys work as soon as the tab is open.
