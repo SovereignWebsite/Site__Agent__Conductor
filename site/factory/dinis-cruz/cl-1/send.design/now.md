@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T12:19Z
+- **816, part 3:** "For an AI agent" as a page to click, on Issues__Send aa95959. Dinis said to try the line, not by default (29 December, about 12:10Z, in the session of cl-1.send.conductor). The page waits for his look; the code (part 4) is cl-1.send.dev's.
+
 ## 2026-12-29T12:02Z
 - **send-246-e ad5ebc27** (the head for v0.2.46) looked at on phone sizes in both languages: nothing wrong found.
 - **For v0.2.47:** pull request 24, send-design-247, 4140764c3 on ad5ebc27: pictures with Portuguese words (797) and four small sentences (749).
