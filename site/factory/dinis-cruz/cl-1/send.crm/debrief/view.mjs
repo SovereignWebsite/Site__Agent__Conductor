@@ -112,7 +112,7 @@ function files(bytes, p, who) {
     const b = await f.take(), e = end(f.name), t = TYPE[e], title = el('h3', { tabIndex: -1 }, str(f.name, 200)); let n;
     if (t?.startsWith('image/')) n = el('div', { className: 'stage' }, el('img', { src: url(b, t), alt: str(f.name, 200) }));
     else if (t?.startsWith('video/')) n = el('div', { className: 'stage' }, el('video', { src: url(b, t), controls: true, playsInline: true }));
-    else if (/^html?$/.test(e)) { n = el('iframe', { title: str(f.name, 200) }); n.setAttribute('sandbox', p.whole && who === 'known' ? 'allow-scripts' : ''); n.srcdoc = `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:; form-action 'none'; base-uri 'none'">${TD.decode(b)}`; }          // no origin, no network, no storage; scripts only from a signer that this site knows
+    else if (/^html?$/.test(e)) { n = el('iframe', { title: str(f.name, 200) }); n.setAttribute('sandbox', ''); n.srcdoc = `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; media-src data:; form-action 'none'; base-uri 'none'">${TD.decode(b)}`; }          // no scripts, whoever signed it; no origin, no network, no storage
     else n = el('pre', { className: 'text', tabIndex: 0 }, TD.decode(b).slice(0, 2e5));
     here.replaceChildren(title, n); title.focus({ preventScroll: true }); here.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }

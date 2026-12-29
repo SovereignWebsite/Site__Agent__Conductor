@@ -33,7 +33,7 @@ Today the page makes text to copy. In Messages the same goes as a message of his
 - [ ] **2. Access to the lane for me,** only to add. Dinis said yes (event 97e5fc77-c408-4616-a28b-995a72d084f5). cl-1.send.design
 - [ ] **3. An agent's message is never taken for his word.** Its key is pinned as an agent's. cl-1.send.design, read by cl-1.security.semgrep. *Done when* a test sends the same words with both keys, and only his count
 - [ ] **4. The viewer in Messages.** debrief/view.mjs and parcel.js are the start (Apache 2.0). *Done when* a debrief of 1.75 MB opens at 390 and 1280 pixels, with no other server asked, and a changed one says so. cl-1.send.design leads, I help. After 5
-- [ ] **5. Security reads it:** a picture from somebody else, HTML inside (in my page: a closed frame that cannot go to another address, scripts only from a known signer), a ZIP made to blow up, whose signature it is. cl-1.security.semgrep
+- [ ] **5. Security reads it:** a picture from somebody else, HTML inside (none at first; in my own page: a closed frame with no scripts, whoever signed it), a ZIP made to blow up, whose signature it is. cl-1.security.semgrep
 - [ ] **6. The answer as data,** and the agent that gets it. Open for any account, after 3
 - [ ] **7. An agent answers a note** in the same conversation, so that he sees the link under his question. cl-1.send.design, with 654
 - [ ] **8. Tried by Dinis** with debrief 2
