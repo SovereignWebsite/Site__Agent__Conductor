@@ -10,6 +10,6 @@ They go on send-247-join 5c22038d (0054 is in it), in this order. sha256 when op
 2. 0053, letter-py-for-…: a01ee761d5f6b75a5abfa4fa6383f55d1b6c75be19fe4831b3ca9a8bce4ac2d1
 3. 0056, programs-for-…: 1364903e7de2ab942b5dac3271ec47999df12bd948a028412eeef39c15a8dfd4
 4. 0057, pictures-for-…, a tar.gz: 1368a5c1d584a5ddd05612f29da46b2b3d602bd5c0226ceb21384a46ce9be750. Unpack it, `git am` its patch, and copy pictures/ into website/static/agents/read/pictures/; SHA256SUMS has the hash of each.
-5. 0060, letters-for-…: 4134a4e39aee53318181e2ed772ef4fbc604a0df155d02107caa9069f02aa292
+5. 0060, letters-for-…: 5dd5ed1c1028a0fb5067987f4ca9930069ae00f9c69a406d15b749684a445dac (second form, 14:35Z)
 
 They need the part of cl-1.send.dev; until then the tests of 0056 are red.
