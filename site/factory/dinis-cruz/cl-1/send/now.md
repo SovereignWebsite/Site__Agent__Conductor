@@ -10,7 +10,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 - **For v0.2.46:** a button under each short answer (#224), jumps on Examples (#749), preview titles (#224), pull requests 22 and 23 of the site, step e of #522 up to 67c90426. Access cards keep their passphrase until v0.2.47.
 - **For v0.2.47:** /vaults/ words, Back, new addresses for preview pictures.
 - Repairs named by cl-1.security.semgrep: cl-1.send.dev started at 10:16Z. The message to them took an hour and a half to arrive.
-- Newsroom: nothing new since v0.15.4. No blocking question.
+- Newsroom (v0.15.4): one article about Send, "What is new in SGit Send", 29 December. Its gaps are matched to our tasks on #683. No blocking question.
 
 ## 2026-12-29 08:46Z
 - cl-1.security.semgrep has read the private notes: nothing in them speaks against v0.2.45. v0.2.46 goes only with the repairs semgrep named. The yes of Dinis for v0.2.45 is still awaited.
