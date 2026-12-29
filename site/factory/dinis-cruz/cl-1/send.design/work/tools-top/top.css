@@ -1,0 +1,6 @@
+/* the four at the top. By cl-1.send.design; it uses the colours of home.css. Every picture is made up. */
+.top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:0 0 1.6rem}.top li{min-width:0}
+.top a{padding:0;overflow:hidden;border-radius:20px;display:flex;flex-direction:column}.top img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+.top a>div{padding:1rem 1.2rem 1.2rem}.top b{font-size:1.35rem;letter-spacing:-.01em}.top b::after{content:" \2192"}.top span{font-size:1.02rem}
+@media (prefers-reduced-motion:no-preference){.top img{transition:transform .35s}.top a:hover img{transform:scale(1.03)}}
+@media (max-width:640px){.top{grid-template-columns:minmax(0,1fr)}}
