@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 04:45Z (scheduled wake)
+- **v0.2.45 waits for the yes of Dinis** (93af234a2; green, security yes, late code and 24 cuts of the connection good).
+- Taken in (7573ff7): 762 key page 1.1.3, 767 the table on v0.2.44, 770 /check/ (#528, to be made again on send-246-dev), 771, 772 an independent read of sealing and opening (#173: it held; four points go to cl-1.security.semgrep as a private report). With cl-1.send.design: 763, 765, 766, 768, 769, 773. New issue 764 has its folder. Yes to step 4a of #538.
+- Newsroom v0.15.4, "What is new in SGit Send, and the gaps for agents": four of four new agents read our pictures; gaps to #683 and #713 (a word for agents on the card, WebP in send.mjs, two dates).
+- Next for Dinis after v0.2.45: whether we build the key page (#660), with a short page from me.
+- No blocking question.
+
 ## 2026-12-29 03:52Z
 - **v0.2.45 waits for the yes of Dinis:** send-245-join 93af234a2, run 52443055590, cl-1.security.semgrep yes (round 289), release245.sh is ready. In it: /open/ with no connection, Do it with your agent, the first minute (#749), Portuguese. Two runs before it were red or stopped: five sentences without Portuguese, "Ready" said too early (0048 by cl-1.send.dev-ops).
 - **v0.2.46:** send-246-dev: #522 step e, names (the list of what is allowed), the offline page when a phone only thinks that it is online (7a74d6a5).
