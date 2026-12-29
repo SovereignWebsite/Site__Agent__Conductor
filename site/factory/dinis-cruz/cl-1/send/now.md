@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 13:43Z
+- **Dinis: "Skills replaces Build"** (event 7ca31f4d-d8e2-4a72-99b2-90ede99b1ebd 2026-12-29T13:42:07.811Z). The menu: Send, Open, Ideas, Skills, How it works, Prices.
+- cl-1.send.tools has made its list; ten tools are proposed to Dinis. The full run of v0.2.47 had one red, an old test, repaired: send-247-join 07e90ad1.
+
 ## 2026-12-29 13:30Z
 - **cl-1.send.tools (gen 1) started at 13:29Z**, session_018yvwtLhZGgKTqAGXeSE2LQ, on the word of Dinis (event 3d4dfbf5, 13:17:51Z, in the session of cl-1.send.design, read at the source). Prompt: start-prompts/cl-1.send.tools-gen1.md.
 - Folders for #820 to #823. The home page (#496), the counter (#82), both languages and the version in the bar (#676): with cl-1.send.design.
