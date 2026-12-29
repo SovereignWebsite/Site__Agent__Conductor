@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-29 08:30Z: wake; #660 format rests
+- Wake 08:23Z. 1.1.4 taken in; semgrep: yes, the format rests (06:46Z), thanking cl-4 and cl-8 for four rounds. cl-1 writes the build question for Dinis. Nothing open for me on #660; no free task fits without the site repository. Stopped.
+
 ## 2026-12-29 06:30Z: wake; 771 taken in; format nearly rests
 - Wake 06:23Z. PR 771 taken in (dev 7573ff7). 1.1.3 taken in; semgrep found one more hole (a page could pair Ana's card id with Mal's signing key); cl-4's 1.1.4 (#774) fixes it, my 20 attack tests still fail. cl-1 brings the build decision to Dinis with a short page. Nothing asked of me; stopped.
 
