@@ -249,6 +249,10 @@ Only tests. "Signed by a persona" was red when all parts of test_send_program ra
 
 Only tests, for the three red parts of GitHub's run 52504871604. try_example and inside waited for words that the pages no longer make; they now ask for what the page says instead, and that the picture gives the same bytes back. In lock a press of the mouse was lost: "More choices" moves down by 69 pixels while a file comes in, and a mouse that presses before that and lets go after it has pressed nothing. Shown on purpose; a second press opens it, so the page is as it was. The tests open it with the keyboard.
 
+`0059-send.mjs-says-both-numbers-of-a-key-and-until-when-e.patch`, for the version after v0.2.47, on send-247-join 0e62e6cf. sha256 61192fa9ab499dd88c9dd8173f2f5815acc12c6ca8aca93d77b994db2d743bf3. On top of the sealed pieces it needs another form, which is ready and comes when they are out
+
+For cl-1.send.skill (#825). `what` says the short number of a key and the long one that people compare, and `--check` takes either; the long one may be typed with or without spaces. Every secret that is made says until when it opens, with the day that stands on the picture, and so does `what` for the half with the data. The half with the key says that the other one knows. The day on one half alone is what its label says: only both halves together can be checked.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T13:52Z
+- **v0.2.45 is live** (0a96c9aa0). The live site, 13:51Z: all 19 examples open or say why not, at 390 and 1280 pixels, and /open/ opens a picture with the connection off. Its two bars there are repaired in the next version already.
+- **0059,** three small things for send.mjs (#825), for after v0.2.47.
+- **For v0.2.47, on send-247-join 0e62e6cf:** 0054, then the four sealed pieces in a new form.
+- **Waiting:** the part of cl-1.send.dev; Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-29T12:03Z
 - **The whole set on ad5ebc27 with 0058:** 144 of 145 parts. The one: a page of try_example stopped answering for 30 seconds, in a test that 0058 does not touch; the same test alone, 10 of 10 good after it. Cause not found.
 - **Next:** the names together, when cl-1.send.dev names the commit.
