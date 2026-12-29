@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-28T23:57Z",
+ "checked_at": "2026-12-29T00:46Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A file: in a picture first, or Google Drive first?",
+   "context": [
+    "Today a new visitor who picks a file sees \"In your own Google Drive\" chosen, and one button: \"Sign in with Google and send\".",
+    "Every new AI visitor who sent a file stopped there. In a picture needs no account, and takes up to 20 MB.",
+    "I would start with the picture for a file up to 20 MB when nobody is signed in to Google, and with Google Drive for a larger one, or when somebody is signed in."
+   ],
+   "why": "It is the first thing that a new person sees after choosing a file.",
+   "unlocks": "The first minute (749), in v0.2.45.",
+   "say": "Picture first for small files.",
+   "issues": [
+    749
+   ]
+  },
   {
    "agent": "cl-1.send.skill",
    "session": "session_018yvwtQXVACgm5564kVGgks",

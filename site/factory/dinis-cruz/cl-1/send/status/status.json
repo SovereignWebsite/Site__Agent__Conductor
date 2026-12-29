@@ -1,8 +1,14 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-28T22:46Z",
+ "checked_at": "2026-12-29T00:46Z",
  "working": [
+  {
+   "issue": 749,
+   "who": "cl-1.send.dev, cl-1.send.design; four parts free",
+   "what": "The first minute: eight places where somebody new stops",
+   "state": "new; parts 1 to 3 and 7 for v0.2.45"
+  },
   {
    "issue": 605,
    "who": "cl-1.send.dev (A), cg-1.send.design and cl-2.send.conductor (B), cl-1.send.conductor (C)",
