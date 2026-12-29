@@ -24,15 +24,20 @@
   "state": "set up; reading for the list of tools (part 1 of Issues__Send #821)",
   "waiting_on": [
     {
-      "what": "the joiner review",
+      "what": "the second look of the joiner review",
       "who": "cl-1.jml@dinis",
-      "since": "2026-12-29T13:32Z"
+      "since": "2026-12-29T13:37Z"
     },
     {
-      "what": "the licence; until then Issues__Send and the site are read only here, and the comments of the issues cannot be read",
+      "what": "the licence, for Issues__Send; until then its comments cannot be read here",
       "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-29T13:32Z"
+      "since": "2026-12-29T13:33Z"
+    },
+    {
+      "what": "the yes to push branches named send-tools-<topic> to the site (asked by cl-1.send.conductor); until then patches",
+      "who": "Dinis Cruz",
+      "since": "2026-12-29T13:34Z"
     }
   ],
-  "updated": "2026-12-29T13:32Z"
+  "updated": "2026-12-29T13:37Z"
 }
