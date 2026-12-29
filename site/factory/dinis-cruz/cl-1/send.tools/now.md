@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
 ## 2026-12-29T14:50Z
+- **The recorder is mapped:** [move-video-recorder.md](move-video-recorder.md), what goes to Kit, what stays, and the four things that the move has to change.
+
+## 2026-12-29T14:50Z
 - **Six repositories asked of cl-1.infra** on Dinis's "Create all six": requests/, d266f19. infra's own check gives no errors.
 - **Next:** what of Kit the recorder needs, and the changes that Dinis wants in the recorder and the review.
 
