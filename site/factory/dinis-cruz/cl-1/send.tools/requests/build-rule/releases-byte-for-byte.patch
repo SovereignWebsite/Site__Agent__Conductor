@@ -1,5 +1,5 @@
 diff --git a/.github/ci/axe.mjs b/.github/ci/axe.mjs
-index 523c01e..f2610b7 100644
+index 523c01e..42a0f75 100644
 --- a/.github/ci/axe.mjs
 +++ b/.github/ci/axe.mjs
 @@ -11,7 +11,8 @@ const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascrip
@@ -7,7 +7,7 @@ index 523c01e..f2610b7 100644
  await new Promise((ok) => server.listen(0, ok)); const base = `http://127.0.0.1:${server.address().port}`;
  const paths = [];
 -const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html') && !/<meta\s+http-equiv="refresh"/i.test(readFileSync(p, 'utf8'))) { const rel = '/' + p.slice(dir.length).replace(/^[\\/]+/, '').split(/[\\/]/).join('/'); paths.push(rel.endsWith('/index.html') ? rel.slice(0, -'index.html'.length) : rel === '/index.html' ? '/' : rel); } } };
-+const part = (p) => { const r = /^(.*?[\\/]v\d+\.\d+\.\d+)[\\/]/.exec(p)?.[1]; return !!r && existsSync(join(r, 'files.json')) && !/<(?:html|head|body|script|meta|link|base|iframe|!doctype)\b/i.test(readFileSync(p, 'utf8')); }; // a true fragment in a release, the template of a component. With any of these tags it is checked as a page
++const part = (p) => { const r = /^(.*?[\\/]v\d+\.\d+\.\d+)[\\/]/.exec(p)?.[1]; return !!r && existsSync(join(r, 'files.json')) && !/<(?:html|head|body|script|meta|link|base|iframe|object|embed|svg|math|form|style|!doctype)\b|[\s"'\/]on[a-z]+\s*=|javascript:/i.test(readFileSync(p, 'utf8')); }; // a true fragment in a release, the template of a component. With any of these it is checked as a page
 +const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html') && !part(p) && !/<meta\s+http-equiv="refresh"/i.test(readFileSync(p, 'utf8'))) { const rel = '/' + p.slice(dir.length).replace(/^[\\/]+/, '').split(/[\\/]/).join('/'); paths.push(rel.endsWith('/index.html') ? rel.slice(0, -'index.html'.length) : rel === '/index.html' ? '/' : rel); } } };
  walk(dir);
  const b = await chromium.launch(); const rows = []; let bad = 0;
@@ -48,7 +48,7 @@ index 581a658..d14cfce 100644
 +if (lists.length) console.log(`releases, byte for byte: ${lists.length}`);
  console.log(`built _site: ${version} · ${commit} · ${date}, chip and top bar on ${n} pages, ${changes.length} changes${stamped ? `, assets ?v=${stamped.id}` : ''}`);
 diff --git a/.github/ci/share-check.mjs b/.github/ci/share-check.mjs
-index d326d9f..f886191 100644
+index d326d9f..04b958b 100644
 --- a/.github/ci/share-check.mjs
 +++ b/.github/ci/share-check.mjs
 @@ -11,7 +11,8 @@ const NEED = ['og:title', 'og:description', 'og:url', 'og:type', 'og:site_name',
@@ -56,7 +56,7 @@ index d326d9f..f886191 100644
  const SEED_CARD = 'sovereignwebsite-seed-card'; // a JPEG comment in the seed's card
  const errors = [], notes = [];
 -const pages = []; const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html')) pages.push(p); } };
-+const part = (p) => { const r = /^(.*?[\\/]v\d+\.\d+\.\d+)[\\/]/.exec(p)?.[1]; return !!r && existsSync(join(r, 'files.json')) && !/<(?:html|head|body|script|meta|link|base|iframe|!doctype)\b/i.test(readFileSync(p, 'utf8')); }; // a true fragment in a release, the template of a component. With any of these tags it is checked as a page
++const part = (p) => { const r = /^(.*?[\\/]v\d+\.\d+\.\d+)[\\/]/.exec(p)?.[1]; return !!r && existsSync(join(r, 'files.json')) && !/<(?:html|head|body|script|meta|link|base|iframe|object|embed|svg|math|form|style|!doctype)\b|[\s"'\/]on[a-z]+\s*=|javascript:/i.test(readFileSync(p, 'utf8')); }; // a true fragment in a release, the template of a component. With any of these it is checked as a page
 +const pages = []; const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html') && !part(p)) pages.push(p); } };
  walk(dir);
  const meta = (h, k) => { const m = h.match(new RegExp(`<meta\\s+(?:property|name)="${k.replace(/[.:]/g, '\\$&')}"\\s+content="([^"]*)"`, 'i')); return m ? m[1] : null; };

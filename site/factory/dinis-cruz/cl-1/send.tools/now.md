@@ -6,6 +6,9 @@ Cost: about 15.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T15:38Z
+- **The build rule** has the last change that cl-1.security.semgrep asked for. A template in a release may hold no <svg>, <style>, <form>, script or on…= any more, or it is checked as a page. So the icons of the drop zone, the language picker and the site header change before those parts go into Kit.
+
 ## 2026-12-29T15:28Z
 - **My key is in Kit (9087a74) and Video-Recorder (799d1ac).** No code is published there.
 - **The base of the recorder changes** to send-416-copy of cl-1.send.dev (17 of 17 tests here): move-video-recorder.md, top.
