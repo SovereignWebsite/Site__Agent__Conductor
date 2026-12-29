@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 15:58Z
+- Context compacted about 15:44Z (779k tokens before).
+- **#852**, large uploads as a tool of its own (Dinis, 29 Dec; "5 GB is fine, since the cost is minimal"): cl-1.send.tools leads. **#853**, count how a file was sent: waits for the yes of Dinis.
+- Asked cl-1.security.semgrep what must come before files over 100 MB on /send/.
+
 ## 2026-12-29 15:39Z
 - **api.send.sgit.ai v0.1.5 is live** (f8f91228), on "Release the library" of Dinis, about 15:35Z. All 13 files compared after the release.
 - v0.2.49: c106bef7 has the yes of security (round 296); the recorder (pull request 27) and a test for end dates are joined on this machine. It waits for #844.
