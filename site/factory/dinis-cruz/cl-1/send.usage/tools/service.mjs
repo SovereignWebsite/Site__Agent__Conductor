@@ -38,13 +38,14 @@ export function service(address, live) {
 
     // ---------- the record, in Git ----------
     const git = (...a) => { try { return execFileSync('git', ['-C', area, ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() } catch { stop(`git ${a[0]} did not work, so nothing more is written`) } }
-    /** yes.json and writes.jsonl, and only when they are the same here and on origin/dev. */
+    /** yes.json, now.md and writes.jsonl, and only when they are the same here and on origin/dev. */
     async function record() {
         if (!area) stop('a try that writes needs TRY_AREA')
         if (git('rev-parse', '--abbrev-ref', 'HEAD') !== 'dev') stop('this clone is not on dev')
         git('fetch', '-q', 'origin', 'dev')
-        for (const f of ['yes.json', 'writes.jsonl']) if (git('status', '--porcelain', '--', f) || git('diff', '--name-only', 'origin/dev', 'HEAD', '--', f)) stop(`${f} is not the same here and on origin/dev. Commit, pull and push first`)
+        for (const f of ['yes.json', 'now.md', 'writes.jsonl']) if (git('status', '--porcelain', '--', f) || git('diff', '--name-only', 'origin/dev', 'HEAD', '--', f)) stop(`${f} is not the same here and on origin/dev. Commit, pull and push first`)
         const lines = (await readFile(path.join(area, 'writes.jsonl'), 'utf8').catch(() => '')).split('\n').filter(Boolean).map(l => JSON.parse(l))
+        words = (await readFile(path.join(area, 'now.md'), 'utf8')).split('\n')
         return { yes: JSON.parse(await readFile(path.join(area, 'yes.json'), 'utf8')), lines }
     }
     /** One line, on origin/dev when this returns. */
@@ -54,7 +55,9 @@ export function service(address, live) {
         // Others push to this branch too. Then their work is merged in, and the push is tried again.
         for (let i = 1; ; i++) try { return void git('push', '-q', 'origin', 'dev') } catch (e) { if (i === 4) throw e; git('fetch', '-q', 'origin', 'dev'); git('merge', '-q', '--no-edit', '-m', `Merge dev into dev\n\nAgent: ${AGENT}\nClaude-Session: ${SESSION}`, 'FETCH_HEAD') }
     }
-    const said = event => EVENT.test(event ?? '') ? event : stop('the yes has no event of Dinis\'s words')
+    /** The event of a yes. now.md has to have it, in a line of its own: Dinis said, event ID: "his words". */
+    let words = []
+    const said = event => !EVENT.test(event ?? '') ? stop('the yes has no event of Dinis\'s words') : words.some(l => l.includes(`Dinis said, event ${event}: "`)) ? event : stop('now.md does not have Dinis\'s words with this event')
     const batchOf = (all, event) => all.filter(t => t.metadata?.batch === event)
 
     // ---------- the work ----------

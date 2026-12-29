@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29 15:10Z
+- Guards moved into the shared layer. No control key is saved; still waiting for Dinis.
+
 ## 2026-12-28 15:05Z
 - **Second look of account C** (ABP 2fa22cb, security 01c5cf4). Open with Dinis: the lane by name (US1) and the control key (S1). Answered here: US3 and US8, and C2 (a way to end a key).
 - **All limits are now in tools/service.mjs,** which every write passes through. It reads Dinis's yes from yes.json (empty today; it takes the place of daily.json). The line before a write is pushed first, and with no push there is no write.
