@@ -47,3 +47,4 @@ A release cannot be put first in GitHub's queue. What helps is that branches lea
 
 ## After v0.2.45, low priority
 - **/admin/drive-check/ and /login/drive/ without `server`** (#535, cl-1.security.semgrep, 29 December, 01:37Z): they reach Google and our own files only. `api: yes` for the hashes of the API; the frame of /feedback/ only if the page needs it; the check in the gate is answered in page-kinds.json with a why, not switched off; the tests reach their pretended Google by an entry of its own. policy.js goes with `server`: look at what api.js does without it.
+  To show in the patch (cl-1.security.semgrep, 01:38Z): what api.js does without policy.js, which must be no server at all and never a default one; and a test that the two pages make no request to any Send server.
