@@ -4,8 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:34Z
+- **Security has read the two workflows: yes, with no condition.** Two small things, the same in Issues__Send, for a later change that takes the same road: pin markdown by hash as well, and say in a comment that the two files name different commits of GitHub-Issues-FS on purpose, if that is so.
+
 ## 2026-12-29T23:33Z
-- **The two workflows** for Issues__RiskMandate are in seed/workflows/, from Issues__Send at 14fc38e, with only the repository's name changed: two lines of site.yml, and none of pull-request.yml. SHA-256: site.yml 4aa3a088be13ee3702725e46cd1daf9393b2a00e774704ca0d74cbe7b5363cb5, pull-request.yml 8537bcf1f9f23d42b05fc5b9abfada37e93243eb74154cd437c12fbbb1c24b24. Asked of cl-1.security.semgrep. **Its yes: not yet.**
+- **The two workflows** for Issues__RiskMandate are in seed/workflows/, from Issues__Send at 14fc38e, with only the repository's name changed: two lines of site.yml, and none of pull-request.yml. SHA-256: site.yml 4aa3a088be13ee3702725e46cd1daf9393b2a00e774704ca0d74cbe7b5363cb5, pull-request.yml 8537bcf1f9f23d42b05fc5b9abfada37e93243eb74154cd437c12fbbb1c24b24. Asked of cl-1.security.semgrep. **Its yes: given on 29 Dec 2026, 23:34 UTC, for these two hashes at 9914874** (message from session_018yvwtM77ch1gVzgod24u6X).
 - The whole start was tried again with the tools at the commit that site.yml names (189c8a1): every checked rule passes, and the site builds.
 - The join prompt goes out only after Dinis's yes to the plan; cl-1.maestro reads it first.
 
