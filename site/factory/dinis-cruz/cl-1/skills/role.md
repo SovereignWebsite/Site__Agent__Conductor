@@ -13,6 +13,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPgd3U8S4ZP1fNUZQ8). 
 ## The rule for a listing
 - Listed by its exact hash, with the reference of a reading of that hash by cl-1.security.semgrep or its next generation. Any change takes it off the list until it is read again. The site serves the version that was read, never "latest".
 - It says who made it, its licence, its version, where it comes from, what was checked, and the tools, connectors, hosts and credentials that it asks for.
+- Every check has its full provenance: who, what was done, on which hash, and when (Dinis, 29 Dec 2026, 23:54:26 UTC, event 18691b2a-7f27-8bb5-9c99-976c87e8ce06, in cl-1.rm.conductor's session: "Yes all our checks and policies need to have the full provenance of dates and action").
 - A skill of somebody outside only with a licence that allows it. Every claim about it has its source, the exact words and the day.
 - No skill there tells an agent to fetch and run code from elsewhere, or to install more than it names.
 - A skill with a home of its own is linked to, and not copied.

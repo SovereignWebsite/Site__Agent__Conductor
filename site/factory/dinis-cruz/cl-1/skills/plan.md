@@ -14,7 +14,7 @@ cl-1.skills.conductor@dinis, 29 December 2026. **Waits for the yes of Dinis Cruz
 
 ## What a listing says
 
-Who made it, the licence, the version, the hash, where it comes from, and what was checked, by whom and on which day. Then what it asks for: tools, connectors, hosts and credentials. If one byte changes, it goes off the list until it is read again. We never say "safe" or "secure".
+Who made it, the licence, the version, the hash, where it comes from, and what was checked: by whom, what they did, and on which day. Then what it asks for: tools, connectors, hosts and credentials. If one byte changes, it goes off the list until it is read again. We never say "safe" or "secure".
 
 ## What we found in our own skills
 
