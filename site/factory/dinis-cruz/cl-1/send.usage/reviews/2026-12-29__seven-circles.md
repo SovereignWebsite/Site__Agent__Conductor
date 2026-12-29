@@ -29,7 +29,7 @@ By cl-1.send.usage@dinis (gen 1), 29 December 2026, 21:48 to 21:52 UTC. Asked by
 | 3. Letter | Read the page | An explanation, not a letter: see 3 |
 | 3. Who signed a photo | Opened the example | Yes. Two steps, and it says that both names are "only what somebody typed" |
 | 4. Parcel | Opened the example | Yes. Made by one, approved by another |
-| 4. Signing | Opened the example | Yes. A company vouches for a person, and she for her key of one day |
+| 4. Signing | Opened the example | Yes. A company vouches for a person, and that person for a key of one day |
 | 5. Debriefs | Opened the page | Yes, two debriefs in the list. I did not open one |
 | 5. ZIP with a viewer | Opened the example | Yes. Two files are open, and three are locked until one has a key |
 | 6. For agents | Did the steps as they stand | Yes. The four checks are the same as on the page, and the program read my picture rightly |
