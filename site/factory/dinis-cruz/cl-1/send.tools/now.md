@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T16:35Z
+- **The link to the recorder is in v0.2.49 of Send** (cl-1.send.conductor), and so is the repair of the Messages panel, which can be made wider (cl-1.send.design).
+- **The header, as cl-1.send.design wants it for v0.3.0:** on a phone the bird of the logo alone at the right, linked to Send; the name of the tool stands out, so that one sees where one is, and the menu may stay at the left; the explaining line and the warning under the bar, one line each; light and dark; the menu closes with Escape and works with the arrow keys; the logo is the svg of send.sgit.ai.
+
 ## 2026-12-29T16:26Z
 - **The Video Recorder v0.2.0 is live, with the JS API:** https://video-recorder.tool.sovereignweb.site/v0.2.0/ (Site__Tool__Video-Recorder 164e594, files.json 9575d7f4, yes of cl-1.security.semgrep). On the live site: 32 of 32 files, 12 of 12 tests of the API, 25 of 25 of the recorder. Chromium only.
 - **The patch for /tools/** (work/0002-recorder-link.patch) links to v0.2.0 now.
