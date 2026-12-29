@@ -263,6 +263,10 @@ For #833: one number to compare. `what` says of a key card the number from both 
 
 A test that reads all 67 stored pictures (59 are ours) and the stored texts, and names those whose end is still to come. Two of them ended on 29 December in the middle of a release. None is left today; the test also sees those two when its clock stands on 28 December.
 
+`0064-The-gate-asks-of-every-new-feature-what-is-counted-o.patch`, on send-249-join 1d03bba9. sha256 4d14429e64e11b0d69c7e0b17e44b4c89de33d3bfa22e31b28454902d1609702
+
+For #855. tools/counted.py, asked by the gate: a row of features.json that names v0.2.50 or later has `counted`, a step of count.js (several with a comma) or "no: " and one sentence why. An old row that brings the feature of a new version needs it too. And /about/privacy/ says each step once, on a line with data-step, in both directions. tests/test_counted.mjs has made-up features.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

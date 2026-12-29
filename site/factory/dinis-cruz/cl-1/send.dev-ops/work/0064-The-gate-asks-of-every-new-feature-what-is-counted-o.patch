@@ -1,0 +1,186 @@
+From a6eae49dbe34ca33f6c2ff98ddd6db0bbe220d96 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 16:12:01 +0000
+Subject: [PATCH] The gate asks of every new feature what is counted of it
+
+From v0.2.50 on a row of features.json has `counted`: a step of count.js, or
+"no: " and why. And the page about the counting says each step once, marked
+with data-step, so that nothing is counted that it does not say
+(Issues__Send #855)
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/parts.json                       |  1 +
+ tests/test_counted.mjs                 | 27 +++++++++++++
+ tools/check.py                         |  8 +++-
+ tools/counted.py                       | 55 ++++++++++++++++++++++++++
+ website/pages/about/privacy/index.html | 10 ++---
+ 5 files changed, 95 insertions(+), 6 deletions(-)
+ create mode 100644 tests/test_counted.mjs
+ create mode 100644 tools/counted.py
+
+diff --git a/tests/parts.json b/tests/parts.json
+index 236af76ef..9dd39d644 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -151,6 +151,7 @@
+   {"file": "try_example", "part": "all", "seconds": 73, "about": "no file at hand: three made-up examples in the box that sends, sent whole and opened again (Issues__Send #605)"},
+   {"file": "timeline", "part": "all", "seconds": 25, "about": "the recorder of /admin/timeline/: off for everybody, every request and press when on, and nothing private in it; and the menu of the persona with no request after the press (Issues__Send #655)"},
+   {"file": "stored", "part": "all", "seconds": 26, "about": "no stored picture and no stored text has an end that is still to come, so that no test runs out in the middle of a release (Issues__Send #534)"},
++  {"file": "counted", "part": "all", "seconds": 1, "about": "a new feature that does not say what is counted stops the gate, and so does a step that the page about the counting does not say (Issues__Send #855)"},
+   {"file": "letters", "part": "all", "seconds": 20, "about": "a card that says itself where its marks are (#555)"}
+  ]
+ }
+diff --git a/tests/test_counted.mjs b/tests/test_counted.mjs
+new file mode 100644
+index 000000000..2733e89b6
+--- /dev/null
++++ b/tests/test_counted.mjs
+@@ -0,0 +1,27 @@
++/* test_counted.mjs: every new feature says what is counted of it (Issues__Send #855): tools/counted.py, with made-up features, and that the gate asks it.
++ *   node --test tests/test_counted.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import { spawnSync } from 'node:child_process'
++import { readFileSync } from 'node:fs'
++import path from 'node:path'
++const ROOT = path.resolve(import.meta.dirname, '..'), read = f => readFileSync(path.join(ROOT, f), 'utf8'), CODE = read('website/assets/obs/count.js'), PAGE = read('website/pages/about/privacy/index.html')
++const python = (code, input) => { const r = spawnSync('python3', ['-B', '-c', `import json, sys; sys.path.insert(0, sys.argv[1]); ${code}`, path.join(ROOT, 'tools')], { input, encoding: 'utf8' }); assert.equal(r.status, 0, r.stderr); return JSON.parse(r.stdout.trim().split('\n').at(-1)) }
++const wrong = (rows, code = CODE, page = PAGE) => python('import counted; f, c, p = json.load(sys.stdin); print(json.dumps(list(counted.wrong(f, c, p))))', JSON.stringify([{ sections: [{ features: rows }] }, code, page])), row = more => ({ feature: 'A made-up feature', status: 'trial', since: 'v0.2.50', evidence: '', ...more })
++
++test('a new feature without the field is named, and one with a step or a reason is not', () => {
++    const [no] = wrong([row()]); assert.match(no, /"A made-up feature" is new and does not say what is counted/); assert.equal(wrong([row({ since: 'v0.3.0' }), row({ since: 'v1.0.0' })]).length, 2)
++    for (const counted of ['file.sent', 'secret.made, secret.opened', 'no: the page is closed, so it can send nothing']) assert.deepEqual(wrong([row({ counted })]), [], counted)
++    assert.deepEqual(wrong([row({ since: 'v0.2.49' }), row({ since: 'v0.1.7' }), row({ since: '', status: 'absent' })]), [], 'the rows from before, and what is not there yet')
++    assert.equal(wrong([row({ since: 'v0.2.41', evidence: 'Since v0.2.50 it takes two files' })]).length, 1, 'an old row that brings the feature of a new version')
++})
++test('a step that is not counted, a no without a reason, and what is no text are named', () => {
++    for (const [counted, says] of [['file.sentt', /is counted by "file\.sentt", and that is no step/], ['file.sent, menu.opened', /"menu\.opened"/], ['', /is counted by ""/], ['no', /does not say why/], ['no: ', /does not say why/], ['no: later', /does not say why/], [true, /is a text/], [['file.sent'], /is a text/]]) { const all = wrong([row({ counted })]); assert.equal(all.length, 1, JSON.stringify(counted)); assert.match(all[0], says) }
++    assert.equal(wrong([row({ since: 'v0.1.7', counted: 'nothing' })]).length, 1, 'also on an old row, when it says something')
++})
++test('the page about the counting says each step that counts, and no other', () => {
++    assert.match(wrong([], CODE.replace("'file.sent'", "'file.sent', 'menu.opened'"))[0], /has to say the step menu\.opened once/); assert.match(wrong([], CODE, PAGE.replace('data-step="file.sent"', ''))[0], /step file\.sent once/); assert.match(wrong([], CODE.replace("'file.sent', ", ''))[0], /says the step file\.sent, and .* does not count it/); assert.match(wrong([], 'nothing').join('\n'), /no list of STEPS/)
++})
++test('the gate asks it, about the site as it is', () => {
++    assert.deepEqual(python('import counted; print(json.dumps(counted.main([])))'), []); assert.deepEqual(python("import check; g = check.Gate(); check.counted.main = lambda a: ['a made-up fault']; g.counted(); print(json.dumps(g.failures))"), ['a made-up fault']); assert.match(read('tools/check.py'), /self\.reality\(\); self\.counted\(\);/)
++})
+diff --git a/tools/check.py b/tools/check.py
+index 13fc55b30..a2732669a 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -47,6 +47,7 @@ from pathlib import Path
+ 
+ import free
+ import versions
++import counted
+ import keyscan
+ import modules
+ import sitekit
+@@ -527,6 +528,11 @@ class Gate:
+             for e in re.findall(r'`(/?[\w.-]+/[\w./-]*)`', f.get('evidence', '')):
+                 if e != 'send/send-secret.js' and not any((ROOT / x).exists() for x in ((e, f'website/{e}') if e[0] != '/' else (f'www{e}',))): self.fail(f"website/data/features.json: \"{f['feature'][:60]}\" names {e}, and it is not there")
+ 
++    def counted(self):
++        """A new feature says what is counted of it, or why nothing is, and /about/privacy/ says each step that counts: tools/counted.py (Issues__Send #855)."""
++        print('== every feature from v0.2.50 on says what is counted, and the page about it says each step')
++        for wrong in counted.main([]): self.fail(wrong)
++
+     def groups(self):
+         print('== who it is for: each live page is what the data says, and shows what works by features.json and nothing else')
+         G = json.loads((ROOT / 'website' / 'data' / 'groups.json').read_text(encoding='utf-8'))
+@@ -606,7 +612,7 @@ class Gate:
+         self.run_step('python3 tools/hashes.py --check', [sys.executable, 'tools/hashes.py', '--check'])
+         self.run_step('python3 tools/words.py', [sys.executable, 'tools/words.py'])
+         self.run_step('python3 tools/persona.py', [sys.executable, 'tools/persona.py'])          # "persona", and not "identity" (Issues__Send #665)
+-        self.syntax(); self.skips(); self.media(); self.links(); self.pin(); self.speed(); self.storyboards_pin(); self.tripwire(); self.free_key(); self.prose(); self.previews(); self.reality(); self.groups(); self.obs_pin(); self.imported(); self.two_ways(); self.limits(); self.use_page(); self.versions()
++        self.syntax(); self.skips(); self.media(); self.links(); self.pin(); self.speed(); self.storyboards_pin(); self.tripwire(); self.free_key(); self.prose(); self.previews(); self.reality(); self.counted(); self.groups(); self.obs_pin(); self.imported(); self.two_ways(); self.limits(); self.use_page(); self.versions()
+         for a in self.advisories: print(f'advisory: {a}')
+         for f in self.failures: print(f'FAIL: {f}')
+         print(f'gate: {"PASSED" if not self.failures else "FAILED"} ({len(self.failures)} failure(s), {len(self.advisories)} advisory)')
+diff --git a/tools/counted.py b/tools/counted.py
+new file mode 100644
+index 000000000..b4df97c92
+--- /dev/null
++++ b/tools/counted.py
+@@ -0,0 +1,55 @@
++"""counted.py: every new feature says what is counted of it (Issues__Send #855; Dinis, 29 December 2026: "a recurring check to make sure that we are capturing the stats").
++
++  python3 tools/counted.py [<features.json>]    says what is wrong. tools/check.py asks the same, so a version without it stops the gate
++
++A row of website/data/features.json that names v0.2.50 or a later version has a field `counted`. It is one of these:
++  "file.sent"                  a step of website/assets/obs/count.js; several with a comma between them
++  "no: the page is closed"     nothing is counted, and why, in one sentence
++A step is in STEPS of count.js, and /about/privacy/ says it: a line of its list has data-step with the name. So nothing is counted that the page does not say, and it says nothing that is not counted.
++"""
++import json
++import re
++import sys
++from pathlib import Path
++
++ROOT, FROM = Path(__file__).resolve().parent.parent, (0, 2, 50)
++
++
++def steps(code):
++    """The names in STEPS of count.js."""
++    found = re.search(r'^export const STEPS = \[([^\]]*)\]', code, re.M)
++    return re.findall(r"'([\w.-]+)'", found[1]) if found else []
++
++
++def named(page):
++    """The steps that /about/privacy/ says, each on the line of its list that says it."""
++    return [s for line in re.findall(r'<li data-step="([^"]*)"', page) for s in line.split()]
++
++
++def wrong(features, code, page):
++    known, said = steps(code), named(page)
++    if not known: yield 'website/assets/obs/count.js: no list of STEPS was found'
++    for s in known:
++        if said.count(s) != 1: yield f'/about/privacy/ has to say the step {s} once: <li data-step="{s}">. It counts, and the page has it {said.count(s)} times'
++    for s in sorted(set(said) - set(known)): yield f'/about/privacy/ says the step {s}, and website/assets/obs/count.js does not count it'
++    for row in (f for part in features['sections'] for f in part['features']):
++        text = f"{row['feature']} {row.get('since', '')} {row.get('evidence', '')}"
++        new = any(tuple(map(int, v)) >= FROM for v in re.findall(r'\bv(\d+)\.(\d+)\.(\d+)\b', text)); at, has = f'website/data/features.json: "{row["feature"][:60]}"', row.get('counted')
++        if has is None:
++            if new: yield f'{at} is new and does not say what is counted. Give it "counted": a step of assets/obs/count.js, or "no: " and why'
++        elif not isinstance(has, str): yield f'{at}: "counted" is a text'
++        elif re.match(r'no\b', has):
++            why = has[3:].strip() if has.startswith('no:') else ''
++            if len(why) < 15 or ' ' not in why: yield f'{at} counts nothing, and does not say why. Write "no: " and one sentence'
++        else:
++            for s in (x.strip() for x in has.split(',')):
++                if s not in known: yield f'{at} is counted by "{s}", and that is no step of assets/obs/count.js: {", ".join(known)}'
++
++
++def main(args):
++    read = lambda p: (ROOT / p).read_text(encoding='utf-8')
++    return list(wrong(json.loads(Path(args[0]).read_text(encoding='utf-8') if args else read('website/data/features.json')), read('website/assets/obs/count.js'), read('website/pages/about/privacy/index.html')))
++
++
++if __name__ == '__main__':
++    found = main(sys.argv[1:]); print('\n'.join(found) or 'every new feature says what is counted'); sys.exit(1 if found else 0)
+diff --git a/website/pages/about/privacy/index.html b/website/pages/about/privacy/index.html
+index c17954751..b02c7779c 100644
+--- a/website/pages/about/privacy/index.html
++++ b/website/pages/about/privacy/index.html
+@@ -17,11 +17,11 @@ description: send.sgit.ai counts page views and seven steps, without cookies and
+ <h2>Seven steps</h2>
+ <p>The notes also say when one of these seven steps happened, and nothing about what was in it:</p>
+ <ul>
+-<li><strong>A file was sent</strong>, with its size in one of five bands (under 1 MB, up to 10 MB, up to 100 MB, up to 1 GB, over 1 GB), through our server or into your own Google Drive, and not which of the two.</li>
+-<li><strong>Something was opened</strong> on the open page: a file, or a vault, and only which of the two.</li>
+-<li><strong>A secret was made</strong>, or <strong>a secret was opened</strong>. On the home page, the send page and the open page this is counted at once. The secret pages themselves can send nothing; their frame counts only that they were opened. When you finish there and press the last button, it leaves one word in this tab ("made" or "opened") for the next page, which counts it once and deletes it. If you close the tab first, that step is not counted.</li>
+-<li><strong>One of our pictures was read</strong>, or <strong>a picture could not be read</strong>, when you give a picture to be opened on the home page, the send page or the open page. Only that: not what kind of picture it was, what was in it, or whether you then opened it. A photo that you only send as a file is not counted. The secret pages, which can send nothing, do not count it.</li>
+-<li><strong>The next step was pressed</strong> on the open page: the button after a file opened, or the line for somebody with nothing to open. Since v0.2.46 also the one button at the top of Prices, of the page for when something goes wrong, of each short answer, and of the page about what a letter proves. Only that it was pressed: not what was opened, how long it was, or who sent it. The same button on the secret page is not counted, because that page can send nothing.</li>
++<li data-step="file.sent"><strong>A file was sent</strong>, with its size in one of five bands (under 1 MB, up to 10 MB, up to 100 MB, up to 1 GB, over 1 GB), through our server or into your own Google Drive, and not which of the two.</li>
++<li data-step="share.opened"><strong>Something was opened</strong> on the open page: a file, or a vault, and only which of the two.</li>
++<li data-step="secret.made secret.opened"><strong>A secret was made</strong>, or <strong>a secret was opened</strong>. On the home page, the send page and the open page this is counted at once. The secret pages themselves can send nothing; their frame counts only that they were opened. When you finish there and press the last button, it leaves one word in this tab ("made" or "opened") for the next page, which counts it once and deletes it. If you close the tab first, that step is not counted.</li>
++<li data-step="secret.read picture.unread"><strong>One of our pictures was read</strong>, or <strong>a picture could not be read</strong>, when you give a picture to be opened on the home page, the send page or the open page. Only that: not what kind of picture it was, what was in it, or whether you then opened it. A photo that you only send as a file is not counted. The secret pages, which can send nothing, do not count it.</li>
++<li data-step="next.pressed"><strong>The next step was pressed</strong> on the open page: the button after a file opened, or the line for somebody with nothing to open. Since v0.2.46 also the one button at the top of Prices, of the page for when something goes wrong, of each short answer, and of the page about what a letter proves. Only that it was pressed: not what was opened, how long it was, or who sent it. The same button on the secret page is not counted, because that page can send nothing.</li>
+ </ul>
+ <h2>What is not in the notes</h2>
+ <p>No name, email, account or internet address. A second random number, new each time a page is opened, links the notes of that visit to the page. Your browser does not keep it, but it stays with the notes in our vault. No place, beyond the two letters of a country. No file names, links, keys, tokens or anything you typed.</p>
+-- 
+2.43.0
+

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T16:12Z
+- **0064,** for #855: the gate asks of every new feature what is counted of it.
+- **Pull request 27:** yes of cl-1.security.semgrep; waits for cl-1.send.dev, the version number and the whole set.
+
 ## 2026-12-29T15:27Z
 - **0063,** a test that names a stored picture whose end is still to come.
 - **Pull request 27,** head 87ae73b2a: the recorder never runs on a closed page (cl-1.security.semgrep). Its gate on GitHub waits for the next version number.
