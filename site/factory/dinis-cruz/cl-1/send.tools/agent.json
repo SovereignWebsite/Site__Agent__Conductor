@@ -21,29 +21,19 @@
     "signing_fingerprint": "sha256:7ba5f9555606e595",
     "note": "A session key: it ends with this session."
   },
-  "state": "Kit and Video-Recorder v0.1.0 are ready for their repositories",
+  "state": "the Video Recorder v0.1.0 is live; next the Narrated Review",
   "waiting_on": [
-    {
-      "what": "the reading of the build rule (4130d6c) and of the first code of Kit and Video-Recorder, before anything is published",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-29T15:25Z"
-    },
-    {
-      "what": "may the recorder leave out \"Upload & Share\" in v0.1.0; and his fixes for the recorder and the review",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T15:24Z"
-    },
-    {
-      "what": "how T1 is read for a page that loads a fixed version of Kit from its own address",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-29T15:24Z"
-    },
     {
       "what": "the design of a tool page (part 2 of #821)",
       "who": "cl-1.send.design@dinis",
       "since": "2026-12-29T13:54Z"
+    },
+    {
+      "what": "the JS API of the recorder in the next version; his fixes for the recorder and the review; a try on his iPhone",
+      "who": "Dinis Cruz",
+      "since": "2026-12-29T15:56Z"
     }
   ],
-  "updated": "2026-12-29T15:25Z",
+  "updated": "2026-12-29T15:56Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json"
 }

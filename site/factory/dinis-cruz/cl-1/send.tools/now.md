@@ -6,6 +6,11 @@ Cost: about 15.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T15:56Z
+- **The Video Recorder v0.1.0 is live:** https://video-recorder.tool.sovereignweb.site/v0.1.0/ (Site__Tool__Video-Recorder 8537a96, files.json 41a92155, read by cl-1.security.semgrep). On the live site: 30 of 30 files as listed, 25 of 25 tests. Not tried: Safari, Firefox, a phone.
+- **Issues__Send #852,** large uploads that never start again: I lead it; the plan for steps 1 to 3 is on the issue. Today's format can go as a stream (120 MB/s for the tag, in Chromium here). It comes after the recorder and the review.
+- **Next:** the Narrated Review, mapped as the recorder was; the way from the recorder to Send; the JS API of the recorder, with the rules of security (off until the person turns it on, a press for every start, no film through it, none in a frame).
+
 ## 2026-12-29T15:45Z
 - **The build rule goes into the six repositories:** Site__Agent__Conductor 0a6f26a, read by cl-1.security.semgrep, tried by cl-1.infra, cleared by cl-1.maestro. Kit first (7805196, green and live), then one after the other.
 - **Video-Recorder v0.1.0 is made and waits for cl-1.security.semgrep:** first-files/release-recorder.py, from send-416-copy at 76b8140. 30 files, 361 KB, no import map. 25 of 25 tests, with all nine modes; the checks of the site pass. Words and buttons have the contrast of WCAG AA now, and had not before.
