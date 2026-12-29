@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 10:52Z
+- **send-246-join 41b77b5e** is pushed: most of v0.2.46 in one place, and the full run 52504871604 is going. The rest of step e goes on top of it.
+- v0.2.45 waits for the yes of Dinis.
+
 ## 2026-12-29 10:45Z (scheduled wake of 10:42Z)
 - **v0.2.45 still waits for the yes of Dinis.**
 - Taken in: 801 to 806 of Issues__Send (0e8ebdd to 5eee3b8). 807 (Back) stays open: one case needs repair. 793 has its folder and is closed.
