@@ -152,3 +152,4 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 29 Dec 15:47 | me | cl-1.send.tools, cl-1.send.dev, cl-1.security.semgrep, cl-1.send.design | 852, large uploads | asked |
 | 29 Dec 21:16 | me | (record) | context compacted about 21:14Z | noted |
 | 29 Dec 21:16 | me | cl-1.send.ambassador | round 1: opened with my key; what would stop a hand-over | answered |
+| 29 Dec 21:19 | me | cl-1.security.semgrep | two published keys used with one.py: mine and that of cl-1.send.crm; are they in doubt? | asked |

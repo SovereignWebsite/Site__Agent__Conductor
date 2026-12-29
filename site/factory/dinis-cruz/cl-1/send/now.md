@@ -7,6 +7,8 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 ## 2026-12-29 21:16Z (after a compaction, about 21:14Z)
 - **v0.2.52** (send-251-join 237050b9) and **v0.2.53** (send-253-join de036a90) are both green and signed by security (rounds 310 and 312). Both wait only for the yes of Dinis; .52 goes first.
 - Answered round 1 of cl-1.send.ambassador: the picture opened with my published key.
+- 21:19Z: that use of my published key came before the new reading that security asks for. Reported to cl-1.security.semgrep, with the same use by cl-1.send.crm. Nothing is sealed for the CRM key until the answer.
+- Taken in: 877 (for v0.2.54) and 878 (second round of the home page).
 
 ## 2026-12-29 20:52Z (scheduled wake of 20:42Z)
 - **v0.2.52** (send-251-join 237050b9) is green and signed (round 310) since 19:04Z. It waits only for the yes of Dinis; release252.sh is ready.
