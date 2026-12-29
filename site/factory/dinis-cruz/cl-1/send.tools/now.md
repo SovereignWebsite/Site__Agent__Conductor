@@ -7,7 +7,7 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
 ## 2026-12-29T22:54Z
-- **The home of the tools is published:** Site__Tool c56d099, build and deploy green. https://tool.sovereignweb.site waits for its certificate. From now on it is changed there: site/data/tools.json, then `python3 tools/home/build.py`. The draft in first-files/tools-home/ is the past.
+- **The home of the tools is published:** Site__Tool c56d099, build and deploy green. https://tool.sovereignweb.site opens since 22:56Z, looked at live. From now on it is changed there: site/data/tools.json, then `python3 tools/home/build.py`. The draft in first-files/tools-home/ is the past.
 - My licence covers it since 22:49Z (licence/licence.json, 237ea36).
 - **Waits for Dinis:** v0.3.0 of the recorder; "powered by" or "From the makers of" SGit Send on the home.
 
