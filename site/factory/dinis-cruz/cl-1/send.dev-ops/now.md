@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T03:50Z
+- **v0.2.45, head 4a6d9f8a6:** the whole set with late code runs. /open/ with the connection cut at 24 places: one fault, "Ready" too early; repaired in work/0048.
+- **work/0049:** a way of writing a test that ate 13 GB when it failed.
+- **Next:** the count of the set to the conductor; the new rule for names in the five programs, after the table of cl-1.send.dev.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-29T02:25Z
 - **v0.2.44 is live** (71fd8445), at the first try. The live site, 02:22Z: all 19 examples open or say why not, at 390 and 1280 pixels.
 - **For v0.2.45, read and ready:** 0042, 0044, 0046. 0047 (the button on a phone) goes in with step e of #522.

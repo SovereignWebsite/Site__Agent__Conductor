@@ -1,0 +1,32 @@
+From ae426b8595e807f1a0789b7633e3177546ae30fa Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 03:35:43 +0000
+Subject: [PATCH 49/49] Tests that find what should not be there say so, and do
+ not eat the memory of the machine
+
+assert.equal with an element of Playwright and null writes out the whole element
+when it fails: 13 GB, and the run is killed with no word about the fault.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_file_picture_page.mjs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/tests/test_file_picture_page.mjs b/tests/test_file_picture_page.mjs
+index bdcbac1b8..9992e0682 100644
+--- a/tests/test_file_picture_page.mjs
++++ b/tests/test_file_picture_page.mjs
+@@ -140,7 +140,7 @@ describe('sizes, Cancel and looks', () => {
+         await w.context.addInitScript(() => { const s = globalThis.crypto?.subtle; if (!s) return; const out = s.exportKey.bind(s); globalThis.keysMade = []; s.exportKey = async (f, k) => { const r = await out(f, k); if (f === 'raw' && r.byteLength === 32) keysMade.push(btoa(String.fromCharCode(...new Uint8Array(r))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')); return r } })
+         await choosePicture(page, bytes); await page.evaluate(() => { document.querySelector('#more').open = true }); assert.ok(await page.isVisible(pair), 'offered for a file in a picture'); await page.check(pair)
+         await page.click('#go'); await page.waitForSelector('#file-picture', { timeout: WAIT }); await page.waitForSelector('#pair-key img', { timeout: WAIT })
+-        assert.match(await page.innerText('#pair-who'), /never send them together/); assert.equal(await page.$('#anyone'), null); assert.equal(await page.$('#result .words'), null, 'no words to tell')
++        assert.match(await page.innerText('#pair-who'), /never send them together/); assert.equal(await page.locator('#anyone').count(), 0); assert.equal(await page.locator('#result .words').count(), 0, 'no words to tell')
+         const keys = await page.evaluate(() => globalThis.keysMade), seen = await page.evaluate(() => document.documentElement.outerHTML + [...document.querySelectorAll('input, textarea')].map(i => i.value).join(' '))
+         assert.ok(keys.length > 0); for (const k of keys) assert.ok(!seen.includes(k), 'the file key is nowhere on the page (security)')
+         const big = await saved(page, () => page.click('#give-save')), key = await saved(page, () => page.click('#save-pair-key')); assert.match(key.name, /^send-key-[a-z0-9]{4}\.png$/)
+-- 
+2.43.0
+

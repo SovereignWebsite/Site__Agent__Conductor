@@ -1,0 +1,76 @@
+From b1d9968de2e70669a98ce90139309e4f02e77eac Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 03:35:43 +0000
+Subject: [PATCH 48/49] /open/ says that it is ready only when the code of the
+ hidden page for secrets runs
+
+The page of the frame can come and its code not, when the connection goes in
+between. Then /open/ said that a picture opens with no connection, and showed
+"This page did not load" in the place of the secret.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_open.mjs              | 10 +++++++++-
+ website/assets/app/open.js       |  4 +++-
+ website/assets/secret/secret.mjs |  2 +-
+ 3 files changed, 13 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_open.mjs b/tests/test_open.mjs
+index 11c7fdf49..0b6a3af6c 100644
+--- a/tests/test_open.mjs
++++ b/tests/test_open.mjs
+@@ -288,12 +288,20 @@ test('with no connection, a secret opens in the frame of the page for secrets, w
+ })
+ test('with no connection and no frame yet, the note waits and the person is told to open it again once online', async () => {
+     const v = await visitor(), { page } = v; await v.context.route('**/secret/', r => r.abort())          // the frame never comes
+-    await page.goto(origin + '/open/'); await page.waitForSelector('html[data-readers]', { timeout: WAIT }); await page.waitForTimeout(500); assert.equal(await page.$('#offline-ready'), null, 'it does not say that it is ready'); await v.context.setOffline(true)
++    await page.goto(origin + '/open/'); await page.waitForSelector('html[data-readers]', { timeout: WAIT }); await page.waitForTimeout(500); assert.equal(await page.locator('#offline-ready').count(), 0, 'it does not say that it is ready'); await v.context.setOffline(true)
+     await page.setInputFiles('#open-picture', await old('secret-open-alpine.jpg'))
+     await page.waitForFunction(() => /Open this picture again once you are online/.test(document.querySelector('#progress')?.innerText ?? ''), null, { timeout: WAIT })
+     assert.doesNotMatch(await page.innerText('main'), /An old picture, made up/); assert.notEqual(await page.evaluate(() => sessionStorage.getItem('send.sgit.ai.pass-on')), null, 'the note waits in the tab')
+     await v.context.setOffline(false); await v.context.close()
+ })
++test('with the connection gone while the frame gets its code, the page never says that it is ready, and says what to do; when only that code is slow, it is ready a moment later', async () => {
++    const v = await visitor(), { page } = v; await v.context.route('**/assets/secret/secret.mjs', r => r.abort())          // the page of the frame is there, and its code is not
++    await page.goto(origin + '/open/'); await page.waitForSelector('html[data-readers]', { timeout: WAIT }); await page.waitForTimeout(3000); assert.equal(await page.locator('#offline-ready').count(), 0, 'it does not say that it is ready'); await v.context.setOffline(true)
++    await page.setInputFiles('#open-picture', await old('secret-open-alpine.jpg')); await page.waitForFunction(() => /Open this picture again once you are online/.test(document.querySelector('#progress')?.innerText ?? ''), null, { timeout: WAIT }); assert.equal(await page.locator('#secret-frame.shown').count(), 0)
++    await v.context.setOffline(false); await v.context.close()
++    const w = await visitor(); let slow = true; await w.context.route('**/assets/secret/secret.mjs', async r => { await new Promise(ok => setTimeout(ok, 2500)); slow = false; await r.fallback() })
++    await w.page.goto(origin + '/open/'); await w.page.waitForSelector('#offline-ready', { timeout: WAIT }); assert.equal(slow, false, 'ready after its code, and not before'); await w.context.close()
++})
+ test('the frame of the page for secrets acts on one signal from its parent only: a message with data, or from another origin, does nothing, and framed by another site it refuses', async () => {
+     const v = await visitor(), { page } = v; await page.goto(origin + '/open/'); await page.waitForSelector('html[data-ready=pictures]', { timeout: WAIT })
+     await page.evaluate(() => sessionStorage.setItem('send.sgit.ai.pass-on', JSON.stringify({ sealed: 's.made-up', noun: 'text', at: Date.now() })))
+diff --git a/website/assets/app/open.js b/website/assets/app/open.js
+index 816915c28..81cfebf44 100644
+--- a/website/assets/app/open.js
++++ b/website/assets/app/open.js
+@@ -101,7 +101,9 @@ const SECRET_SIGNAL = 'send.sgit.ai/take-the-note'
+     Promise.all([import('./picture-file-look.js'), import('../secret/kinds/index.mjs'), import('../secret/picture.mjs'), import('../secret/carry.mjs'), import('../secret/pair.mjs'), import('../secret/pair-hold.mjs'), import('../secret/file-picture.mjs'), import('./file-key.js'), import('./viewers.js'), import('./photo-said.js'), import('../secret/photo-read.mjs'), import('../secret/photo-data.mjs')])          // asked about every file that opens; the viewers that viewers.js loads stay lazy
+         .then(([, K]) => K.allHere()).then(() => { document.documentElement.dataset.readers = '1'; return new Promise(ok => {
+             const f = h('iframe', { id: 'secret-frame', src: '/secret/', title: 'Our page for secrets', hidden: '' })
+-            f.addEventListener('load', () => { let whole = false; try { whole = !!f.contentDocument?.getElementById('read') } catch { /* an error page */ } if (whole) { f.dataset.ready = '1'; ok() } else f.remove() }, { once: true })          // only the page itself counts as ready, never a page of the browser that says it could not load
++            const until = Date.now() + 60000, look = () => { let page = null; try { page = f.contentDocument } catch { /* an error page */ }          // the page itself counts as ready when its code runs, for the page can come and its code not; never a page of the browser that says it could not load
++                if (page?.documentElement.dataset.waits) { f.dataset.ready = '1'; ok() } else if (!page?.getElementById('read') || !page.getElementById('broken').hidden || Date.now() > until) f.remove(); else setTimeout(look, 100) }
++            f.addEventListener('load', look, { once: true })
+             document.querySelector('main').append(f)
+         }) }).then(() => { document.documentElement.dataset.ready = 'pictures'; $('#progress').after(h('p', { class: 'muted', id: 'offline-ready' }, 'Ready: this page opens a picture with no connection too.')) }).catch(() => {})
+ }, 3000))
+diff --git a/website/assets/secret/secret.mjs b/website/assets/secret/secret.mjs
+index d1209da9b..87d8b0af8 100644
+--- a/website/assets/secret/secret.mjs
++++ b/website/assets/secret/secret.mjs
+@@ -605,7 +605,7 @@ else {
+     if (inOpen) addEventListener('message', e => {
+         if (e.origin !== location.origin || e.source !== window.parent || e.data !== SIGNAL) return
+         const n = takeNote([...FROM, AGAIN]); if (n?.sealed) { pairMark = n.mark ?? null; receive(n.sealed, n.noun); showNote(n.picture) }
+-    })
++    }), document.documentElement.dataset.waits = '1'          // its code is here, and it listens: only then does /open/ say that it is ready
+     if (!note || location.hash.length > 1) arrive({ focus: false })
+     else if (note.noun === AGAIN) { openStart({ focus: false }); say('notice', ONCE_MORE) }
+     else { pairMark = note.mark ?? null; receive(note.sealed, note.noun); showNote(note.picture) }          // a secret joined from a pair on /open/ is checked here (#522, security round 174)
+-- 
+2.43.0
+

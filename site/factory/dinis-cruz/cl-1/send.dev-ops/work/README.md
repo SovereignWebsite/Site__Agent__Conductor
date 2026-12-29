@@ -219,6 +219,14 @@ Each of the 25 pages that talk to somebody says why, in website/data/page-kinds.
 
 The test that takes the place of 0045: at 390 x 844, on / and /pt/, with every choice of who can open it that is offered, the button for a secret is whole on the screen. On v0.2.44 it is green in English and red in Portuguese: with six words, which is what one gets first, the button ends at 891 and the screen at 844. That is so with every kind of words. Step e takes the words away and puts the picture below the button.
 
+`0048-open-says-that-it-is-ready-only-when-the-code-of-the.patch`, on 4a6d9f8a6 of send-245-join (v0.2.45). sha256 7c6d7fb545d11bbee66c7bd3e8f7513aab547222bb62734b96eee8ce1639a7df
+
+/open/ opens a picture with no connection once it is quiet (#749). With the connection cut while the hidden page for secrets gets its code, it said "Ready" and then showed "This page did not load" in the place of the secret. Now the page for secrets marks itself when its code runs, and /open/ waits for the mark, a minute at most. Old red, new green. For cl-1.send.dev and cl-1.security.semgrep to read.
+
+`0049-Tests-that-find-what-should-not-be-there-say-so-and-.patch`, after 0048. sha256 b408308a9a51eb6b03e32da1b8bc417271b7e1fa5501bff2bfe413ac164b63ab
+
+Only tests. `assert.equal(await page.$('…'), null)` writes out the whole element of Playwright when it fails: 13 GB here, and the run was killed with no word about the fault. The three places that had it count now.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
