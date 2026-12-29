@@ -16,7 +16,17 @@
     "when": "2026-12-29T13:17:51Z",
     "event": "3d4dfbf5-3652-8e77-86f6-5bdd2432422b",
     "seen": "read at source by this session with get_event, 29 Dec 2026",
-    "confirmed_here": "not yet"
+    "confirmed_here": {
+      "note": "his words to this agent in its own session, for the tools and their repositories",
+      "words": "yes I agree with Site__Tool__* so let's create all those repos (ask infra) and put all these tools (including the ones that you have been creating) in repos",
+      "when": "2026-12-29T14:03:22Z",
+      "event": "435ce2f3-3f70-449a-849f-eac822f25205",
+      "then": {
+        "words": "Create all six",
+        "when": "2026-12-29T14:49:06Z",
+        "event": "a6056008-5245-479e-9d2e-264c021c2d51"
+      }
+    }
   },
   "lane": {
     "does": "Every page under /tools/ of send.sgit.ai, of today and to come; the list of #821; the picture tools; a picture that holds files (#822); the issues of the tools. And the six repositories Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM and Narrated-Review, into which the tools of SGraph-AI__Tools move.",
@@ -25,7 +35,8 @@
       "keys, encryption and servers, and the code that the key tools share: cl-1.send.dev",
       "tests, checks and everything under .github/: cl-1.send.dev-ops",
       "security's reading: cl-1.security.semgrep",
-      "releases, and any push to dev or main of the site: cl-1.send.conductor, on the yes of Dinis"
+      "releases, and any push to dev or main of the site: cl-1.send.conductor, on the yes of Dinis",
+      "the skill Send-as-Picture, its repository and its format: cl-1.send.skill"
     ]
   },
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -187,16 +198,19 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.tools/gen1/round.json"
+    "state": "draft with cl-1.maestro to sign: Site__Agent__Licence-to-Operate licences/cl-1.send.tools/gen1/"
   },
   "secrets_incidents": [],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
-  "updated_at": "2026-12-29T15:20Z",
+  "updated_at": "2026-12-29T15:24Z",
   "title": "🟢 the list of tools 🧰 cl-1.send.tools@dinis (gen 1)",
   "reviews": {
-    "jml": "pass at ebb4aaa (Site__Agent__JML b03a1ab); all conditions met (42a6a59)"
+    "jml": "pass at ebb4aaa (Site__Agent__JML b03a1ab); all conditions met (42a6a59)",
+    "abp": "Site__Agent__Maestro f80d42a, conditions TL1 to TL5, none blocking",
+    "security_accountant": "Site__Agent__Maestro fca7c0e, T1 to T6 and A1 to A3, none blocking",
+    "answered": "2026-12-29T15:24Z"
   }
 }

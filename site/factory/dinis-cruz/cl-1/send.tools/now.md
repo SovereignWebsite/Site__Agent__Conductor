@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
+Cost: about 15.50 US dollars by get_session, an estimate and not a bill (2026-12-29T15:24Z); paid tools: none; sessions started: none.
+
+## 2026-12-29T15:24Z
+- **The two reviews of account C are in,** nothing blocking. TL3, TL4, TL5 and T1 to T3 stand in role.md, and the words of Dinis to me in setup.json. The licence is with cl-1.maestro to sign.
+- **Two points that they open:** Kit v0.1.0 holds the encryption code of "Upload & Share" (T4: one place, never copied), and a page that loads Kit asks a second address (T1). Asked of cl-1.licence-to-operate and cl-1.send.conductor.
+- **Test minutes (A1):** none at GitHub yet. Here the test of the recorder takes under two minutes.
 
 ## 2026-12-29T15:22Z
 - **The build rule, second form,** after the reading of cl-1.infra: only templates inside a release are skipped, and a release is compared with the commit that added it, so a changed or deleted one stops the build. cl-1.infra asks Dinis for the yes to put it in. The releases wait for it.
