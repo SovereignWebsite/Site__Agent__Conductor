@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:33Z
+- **The two workflows** for Issues__RiskMandate are in seed/workflows/, from Issues__Send at 14fc38e, with only the repository's name changed: two lines of site.yml, and none of pull-request.yml. SHA-256: site.yml 4aa3a088be13ee3702725e46cd1daf9393b2a00e774704ca0d74cbe7b5363cb5, pull-request.yml 8537bcf1f9f23d42b05fc5b9abfada37e93243eb74154cd437c12fbbb1c24b24. Asked of cl-1.security.semgrep. **Its yes: not yet.**
+- The whole start was tried again with the tools at the commit that site.yml names (189c8a1): every checked rule passes, and the site builds.
+- The join prompt goes out only after Dinis's yes to the plan; cl-1.maestro reads it first.
+
 ## 2026-12-29T23:32Z
 - **The start of Issues__RiskMandate is prepared** in [seed/](seed/README.md): the key commit, the rules, 14 labels, twelve issues as folders, the two workflows of Send, and a draft of the join prompt. Tried in a throwaway repository: both commits signed, every checked rule passes, the site builds. Not pushed. The list of GitHub issues in that try was made up, and the workflows did not run on GitHub.
 - **F-0044:** account B answered (Site__Agent__Maestro, account-b/outbox/2026-12-29__to-cl-1-maestro__what-of-f-0044-can-be-reused.md). The certificates, 19 of 20 slides, the demo, the talk and the design parts can be used again. First: the licence, because that repository has no licence file, and Dinis sees the final slides, demo and talk. The first picture needs none of it, so no question is asked yet.

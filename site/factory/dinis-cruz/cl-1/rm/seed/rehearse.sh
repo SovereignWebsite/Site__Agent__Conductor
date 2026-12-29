@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # Tries the whole start of Issues__RiskMandate in a throwaway repository, and pushes nothing.
-# bash rehearse.sh <clone of Issues__RiskMandate> <clone of Issues__Send> <clone of GitHub-Issues-FS> <python with markdown and pillow> <new folder>
+# bash rehearse.sh <clone of Issues__RiskMandate> <clone of GitHub-Issues-FS> <python with markdown and pillow> <new folder>
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd); home=$(git -C "$here" rev-parse --show-toplevel)
-base=$1; send=$2; tools=$3; py=$4; new=$5; try=$new/repo
+base=$1; tools=$2; py=$3; new=$4; try=$new/repo
 [ ! -e "$new" ] || { echo "$new is there already"; exit 1; }
 mkdir -p "$new"; git clone -q "$base" "$try"; git -C "$try" remote set-url --push origin no-push
 for k in user.signingkey gpg.format commit.gpgsign gpg.ssh.program user.name user.email; do v=$(git -C "$home" config "$k" || true); [ -z "$v" ] || git -C "$try" config "$k" "$v"; done
@@ -16,7 +16,8 @@ echo "cl-1.rm.conductor@dinis $("$py" -c "import json,sys;print(json.load(open(s
 git -C "$try" -c gpg.ssh.allowedSignersFile="$new/signers" verify-commit HEAD
 git -C "$try" log -1 --format='%(trailers)'
 echo "== 2. the seed"
-"$py" "$here/make.py" "$try" --into --send "$send" --stand-in --bodies "$new/bodies.json"; "$py" "$here/share.py" "$try/share.jpg"
+"$py" "$here/make.py" "$try" --into --stand-in --bodies "$new/bodies.json"; "$py" "$here/share.py" "$try/share.jpg"
+diff -r "$here/workflows" "$try/.github/workflows" && echo "the workflows are the ones that were read"
 "$py" "$tools/nav.py" "$try"; "$py" "$tools/rules_page.py" "$try"
 git -C "$try" add -A; say "cl-1.rm.conductor: the rules, the labels and the first twelve issues" | git -C "$try" commit -q -F -
 "$py" "$tools/check.py" "$try"

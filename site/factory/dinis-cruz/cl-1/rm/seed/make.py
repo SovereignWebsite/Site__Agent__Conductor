@@ -108,15 +108,9 @@ What we do on RiskMandate: the sixteen example behaviour policies for AI agents 
 
 Texts are CC BY 4.0, code is Apache 2.0. Kept by {ME}.
 """)
-# The two workflows are those of Issues__Send, with only the names of this repository.
-send = sys.argv[sys.argv.index("--send") + 1] if "--send" in sys.argv else None
-if send:
-    for name in ("site.yml", "pull-request.yml"):
-        t = open(os.path.join(send, ".github/workflows", name), encoding="utf-8").read().replace("Issues__Send", "Issues__RiskMandate")
-        t = re.sub(r"(?m)^# job here rather than its own workflow\. Written by .*\n# \(issues/send-61/.*\n", "# job here rather than its own workflow. Taken from Issues__Send, where cl-1.infra@dinis wrote it.\n", t)
-        t = t.replace("The rule is issues/send-218.", "The rule is issue 218 of Issues__Send.")
-        assert "send-61" not in t and "Yes all four" not in t
-        put(f".github/workflows/{name}", t)
+# The two workflows are copied byte for byte from workflows/, which cl-1.security.semgrep reads before the push.
+for name in ("site.yml", "pull-request.yml"):
+    put(f".github/workflows/{name}", open(os.path.join(HERE, "workflows", name), encoding="utf-8").read())
 # --bodies <file>: the same twelve as they go to GitHub, with whole addresses. --stand-in: a made-up list of GitHub issues, for the rehearsal only.
 def body_of(n):
     t = open(os.path.join(OUT, f"issues/{PRE}-{n}/README.md"), encoding="utf-8").read().split("\n", 2)[2]
