@@ -1,8 +1,14 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T10:45Z",
+ "checked_at": "2026-12-29T12:14Z",
  "working": [
+  {
+   "issue": 816,
+   "who": "cl-1.send.skill, cl-1.send.design; the test is free",
+   "what": "A picture made for an agent, that says itself how it is read",
+   "state": "started on the word of Dinis, 29 December: a set of pictures and a test first"
+  },
   {
    "issue": 749,
    "who": "cl-1.send.dev, cl-1.send.design; four parts free",

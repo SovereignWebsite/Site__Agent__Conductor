@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 12:14Z
+- **Dinis, 12:12Z:** try pictures that help an agent, "maybe not by default", with "a whole bunch of images", and articles about how it fits together. Made #816, with six parts. cl-1.send.skill makes the set, cl-1.send.design the choice, the test is free for the other accounts. The line on every card is answered with this: a choice, not the default.
+- v0.2.45: ready with two repairs, 142 of 142 parts on this machine; still waits for the yes of Dinis. Nothing of the repairs is public.
+- v0.2.46: send-246-join 4598f19e, full run 52517953680 is going. The sealed parts go in last.
+- v0.2.47: pull request 24 of the site by cl-1.send.design.
+
 ## 2026-12-29 10:52Z
 - **send-246-join 41b77b5e** is pushed: most of v0.2.46 in one place, and the full run 52504871604 is going. The rest of step e goes on top of it.
 - v0.2.45 waits for the yes of Dinis.
