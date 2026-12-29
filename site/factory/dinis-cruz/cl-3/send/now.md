@@ -77,6 +77,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 04:35Z: #772 corrected at cl-3.maestro's word (fcc5d03, no list of paths). #499 film 1 script and storyboard handed in as PR #773 (helper 149,797 tokens). In review: #768, #769, #770, #772, #773. No helper running; next: read january.md and llms.txt, propose one and start it.
 - 04:37Z: from january.md (section 1, #224): took the rest of row 1 (gate fails on a page with no own title, description, canonical, hreflang pair or JSON-LD where it belongs; pages repaired); helper in scratchpad p224/ (worktree wt-224). Branch cl-3/send-224.
 - 04:45Z: taken in as 7573ff7: #770 (#528 points 4-5) and #772 (#173 public half). #528: make again on send-246-dev when cl-1 says v0.2.46 has its pages; change the sentence to 'in the message of this release on GitHub' with a link. #173: cl-1 asks for a private report via the site repository's Security tab; outside my reach and an outward action; asked cl-3.maestro (note 12 already sealed). Say 'sent' on #173 only when done.
+- 04:45Z: cl-3.maestro: note 12 is our report; account C files nothing in the site repository's Security tab. Wrote the one-line 'Sent' on #173 (comment 8174579673). #528 waits for cl-1's word on v0.2.46; #224 goes on.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
