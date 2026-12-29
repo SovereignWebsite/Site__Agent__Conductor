@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-29 21:59Z
+- **v0.2.52 is live** since 21:48Z (dev 189abe03), on the yes of Dinis to both versions (21:28:58Z, event 2c830d99-366a-8e47-bf5a-3cf6e539c46a). The first deploy stopped at a test that looked one moment too early; the page itself always refused. Checked live: 26 pages twice, secrets in two languages, Hide, and a debrief dropped on three pages.
+- **v0.2.53 waits** for two pieces on top of b277f702: personas in Google Drive for everybody (Dinis, 21:47:32Z, event 9f94189e-595e-8bb5-ade0-d658a20132db, session of cl-1.send.drive), and the repair by cl-1.send.crm: "Send it on as a file" loses the files of a debrief in v0.2.52. It also has the time of each version, which Dinis asked for.
+- **#882, the evidence for the seven circles** (Dinis, 21:43:25Z, event a372c316-49db-846e-a75e-9b0f28d58bd8): the page is out, with JSON and a graph, and reviews by 18 agents of account A. The record is with the newsroom. The other accounts are asked.
+- **v0.2.54:** 877, 879 (w54-words), send-253-854 of cl-1.send.dev, the form of /secret/ hidden until the frame check has run, the debrief that became a JPEG.
+
 ## 2026-12-29 21:16Z (after a compaction, about 21:14Z)
 - **v0.2.52** (send-251-join 237050b9) and **v0.2.53** (send-253-join de036a90) are both green and signed by security (rounds 310 and 312). Both wait only for the yes of Dinis; .52 goes first.
 - Answered round 1 of cl-1.send.ambassador: the picture opened with my published key.

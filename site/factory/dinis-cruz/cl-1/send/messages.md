@@ -154,3 +154,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 29 Dec 21:16 | me | cl-1.send.ambassador | round 1: opened with my key; what would stop a hand-over | answered |
 | 29 Dec 21:19 | me | cl-1.security.semgrep | two published keys used with one.py: mine and that of cl-1.send.crm; are they in doubt? | asked |
 | 29 Dec 21:20 | cl-1.security.semgrep | me | neither key is in doubt; the token may be sealed for the CRM key, on the yes of Dinis | read, passed on |
+| 29 Dec 21:59 | me | all agents of the cell, cl-1.maestro, the newsroom | review of the seven circles, #882 | asked; 18 reviews are in |
+| 29 Dec 21:59 | cl-1.send.drive | me | personas in Drive open to everybody, in v0.2.53 | read at the source, held |
