@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T10:29Z
+- **Compacted** at about 10:27Z; 753,704 tokens in use after it, by get_session.
+- **Names (2026-12-29T10:43Z):** 0056, send.mjs and letters.mjs, lies sealed in work/sealed/. Its suites are green here against a stand-in for the part of cl-1.send.dev. The three sealed patches go on 8b07bcd32 without a conflict.
+- **Next:** the same suites when the part of cl-1.send.dev is there; the whole set on the head of v0.2.46.
+
 ## 2026-12-29T09:40Z
 - **work/0055,** for v0.2.46: the tests of send.mjs shared a folder, and one stopped the next. Each has its own now.
 - **0054 (WebP)** has the yes of cl-1.security.semgrep for v0.2.47.
