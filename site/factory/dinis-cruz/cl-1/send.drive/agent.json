@@ -21,24 +21,24 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "v0.2.50: send-250-drive and send-250-persona. #858, tools on other sites, waits for Dinis",
+  "state": "send-251-google df029768 for v0.2.53: the button of Google, Why Google Drive?, the trial of personas. #866 is next",
   "waiting_on": [
-    {
-      "what": "his word in this session that cl-1.send.drive has this lane (licence condition DR1)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-28T15:00Z"
-    },
     {
       "what": "his yes to #858: a tool gives its file to a window of Send",
       "who": "Dinis Cruz",
-      "since": "2026-12-29T16:37Z"
+      "since": "2026-12-29T16:36Z"
     },
     {
-      "what": "reading send-250-drive 9dcdfe5c for v0.2.50",
+      "what": "who can say what Google's terms mean for a persona kept in Drive (#866)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-29T18:26Z"
+    },
+    {
+      "what": "reading send-251-google df029768",
       "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-29T16:37Z"
+      "since": "2026-12-29T18:26Z"
     }
   ],
-  "updated": "2026-12-29T17:04Z",
+  "updated": "2026-12-29T18:26Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }

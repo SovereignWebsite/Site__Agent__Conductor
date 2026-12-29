@@ -46,3 +46,4 @@ Keys, identities, storage and the user area go to cl-1.send.dev; how it looks to
 **Decisions first:** a pending question or decision for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. Questions that Dinis asks me in this session I answer here.
 
 **Recycle:** I compact, I do not recycle. A new generation comes only when the session breaks or on the word of Dinis. The home's SessionStart compact hook reloads my state after each compaction.
+- The code for Google Drive and for the sign-in with Google on Send is mine (Dinis, 29 Dec 2026, in my session: "you drive here should own both the drive and the Google OAuth code"). Others use it and open a task for me.

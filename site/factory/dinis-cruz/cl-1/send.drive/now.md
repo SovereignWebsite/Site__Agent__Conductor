@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T18:26Z
+- **My lane, in the words of Dinis, here, 29 December, about 18:02 UTC:** "you drive here should own both the drive and the Google OAuth code, right? And then give tasks to others when it should be used, but we should be leveraging it".
+- **He said yes to a persona for everybody from the first visit** (17:57:50 UTC, event 836dff4b-f66d-882d-be5e-85d215e1fd75). It is #843, taken by cl-1.send.dev.
+- **Built:** #865, Google's own button and the page Why Google Drive?, on send-251-google df029768, with the trial of personas in it. For v0.2.53.
+- **New:** #866, everything that a persona makes and sends in the person's own Drive. An open question stands in it: Google's terms of the Drive interface on backup of app content. Until it is answered the trial is for Dinis alone.
+- **Waiting for Dinis:** #858 (the page that takes films from the Video Recorder).
+
 ## 2026-12-29T17:04Z
 - **For v0.2.50, one branch:** send-250-drive 9dcdfe5c, on send-249-join 46edf8b8. The repair of the page after sending, also for Chromium 153, where a module that failed once is never asked for again (found by cl-1.send.conductor); and #840. The trial of personas on top, apart: send-250-persona 903a64a0.
 - **Not in v0.2.49:** the repair of the page after sending. The first form of it did not work in Chromium 153.
