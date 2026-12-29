@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
+## 2026-12-29T14:54Z
+- **The test of the recorder is there:** first-files/Video-Recorder/tests/recorder.test.mjs. On the page of today all nine modes record, save and are read by ffprobe, and pause and a new recording work: 10 of 10, in Chromium with a made-up camera.
+- **The six repositories:** cl-1.maestro has asked the infra agent of account B, which reads its notes about hourly.
+
 ## 2026-12-29T14:52Z
 - **Blocked:** cl-1.infra read the yes of Dinis at its source and found nothing to change in the six requests, but may not create repositories yet: no licence, no push access to SovereignWebsite__IaC. It is with cl-1.maestro. I push nothing there.
 - **Meanwhile:** the test of the Video Recorder, which needs no repository.
