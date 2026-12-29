@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T00:22Z
+- **v0.2.44:** the head is b863947c7 (send-244-join), with 0030 to 0041 in it. The whole set with late code runs on it, and GitHub's run is 52414274377.
+- **For v0.2.45:** 0042 (a test) and 0044 (two tests that looked too early). 0043 was not needed.
+- **Next:** the count of both runs to the conductor; the report of what pages reach to cl-1.security.semgrep.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-29T00:15Z
 - **For v0.2.44, all ready to join:** 0039, 0040 and 0041 (the readings of cl-1.security.semgrep are done), then step c of #522 (eb6b67d1), then 0042 (a test) and 0043 (agent.py was 69 characters too long once all was together).
 - **A file in two pictures:** both ways between send.mjs and the page, byte for byte.

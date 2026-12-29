@@ -203,7 +203,11 @@ A file in two pictures with send.mjs, in the form of the page: `file FILE --halv
 
 `0042-A-test-a-file-in-two-pictures-from-the-program-opens.patch`, after 0041 **and after eb6b67d1 of send-244-dev** (#522 step c). sha256 fa39e8d395c4d9cdf43dfecc734508bff70a42751e1743d9e3b3cfbe580f3ae0. Only a test: two pictures of send.mjs open on /open/, in either order, byte for byte.
 
-`0043-agent.py-a-shorter-line-so-that-the-text-for-copying.patch`, after eb6b67d1 on send-244-join. sha256 6c984e820d29b84013b5bc689f4a702474978ca4e67b7b96240d66d41952256e. The text for copying on /test-agents/ has agent.py in it and may have 36,000 characters. With my 0035 and step c together it had 36,069: each was short enough alone, and only the two together were not. One comment is gone and one pattern is shorter: 35,989. The limit stays.
+0043 (a shorter line in agent.py) was not needed: cl-1.send.conductor made the same repair in b863947c7.
+
+`0044-Two-tests-of-personas-wait-until-login-is-drawn-befo.patch`, for v0.2.45, on b863947c7. sha256 cb8d9e0fdfd41eb94ddddfa4107095c00a23fc14881f6143ae19ebc2d0766a2c
+
+Only tests. The whole set with late code found it: the test of the colours of personas (test_login) and the start of each test in test_switch asked whether somebody is signed in before /login/ was drawn. The page asks the browser first whether it keeps the data, so it is drawn a moment after it is loaded. Now they wait for one of the two buttons. With that moment made 1.5 seconds long: the old tests are red (one, and three of seven), the new ones green.
 
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 

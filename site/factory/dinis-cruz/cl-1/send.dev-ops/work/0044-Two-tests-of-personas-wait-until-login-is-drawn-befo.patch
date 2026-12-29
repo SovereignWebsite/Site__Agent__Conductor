@@ -1,0 +1,43 @@
+From 2a8b8433f0065f6822a502d3fceea2ef8c7f58bb Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 00:20:19 +0000
+Subject: [PATCH] Two tests of personas wait until /login/ is drawn before they
+ look whether somebody is signed in
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_login.mjs  | 2 +-
+ tests/test_switch.mjs | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_login.mjs b/tests/test_login.mjs
+index 0b56427b..ae5c94a9 100644
+--- a/tests/test_login.mjs
++++ b/tests/test_login.mjs
+@@ -143,7 +143,7 @@ for (const lang of ['', '/pt']) test(`${lang || 'English'}: on Keys the picture
+ test('#665: each new persona gets a colour that none of the others has; its letters follow a new name; its look goes out in its file and comes back, tidied', async () => {
+     const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, looks = () => page.evaluate(() => JSON.parse(localStorage.getItem('send.sgit.ai.accts')).map(a => a.look?.colour))
+     const paint = id => page.evaluate(id => JSON.parse(localStorage.getItem(`send.sgit.ai.acct.${id}/look`)), id), ids = () => page.evaluate(() => JSON.parse(localStorage.getItem('send.sgit.ai.accts')).map(a => a.id))
+-    for (let i = 0; i < 3; i++) { await go(page, '/login/'); if (await page.locator('#sign-out').count()) { await page.click('#sign-out'); await page.waitForSelector('#start', { timeout: WAIT }) } await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT }) }
++    for (let i = 0; i < 3; i++) { await go(page, '/login/'); await page.waitForSelector('#sign-out, #start', { timeout: WAIT }); if (await page.locator('#sign-out').count()) { await page.click('#sign-out'); await page.waitForSelector('#start', { timeout: WAIT }) } await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT }) }
+     const three = await looks(); assert.equal(three.length, 3); assert.equal(new Set(three).size, 3, `three colours: ${three}`)
+     const [id] = (await ids()).slice(-1); await page.click('#rename'); await page.fill('#identity-name', 'Maren Harbour'); await page.click('#save-name'); await page.waitForFunction(() => document.querySelector('#mine').textContent === 'Maren Harbour', null, { timeout: WAIT })
+     assert.deepEqual(Object.keys(await paint(id)).sort(), ['colour', 'letters', 'mode', 'tab']); assert.equal((await paint(id)).letters, 'MH'); assert.equal((await paint(id)).colour, three[2], 'a new name keeps the colour')
+diff --git a/tests/test_switch.mjs b/tests/test_switch.mjs
+index 1a5ddac0..688e65c0 100644
+--- a/tests/test_switch.mjs
++++ b/tests/test_switch.mjs
+@@ -10,7 +10,7 @@ before(M.start); after(M.end)
+ 
+ /** A new persona in this tab, made on /login/. Gives its id. */
+ async function persona(page) {
+-    await go(page, '/login/'); if (await page.locator('#sign-out').count()) { await page.click('#sign-out'); await page.waitForSelector('#start', { timeout: WAIT }) }
++    await go(page, '/login/'); await page.waitForSelector('#sign-out, #start', { timeout: WAIT }); if (await page.locator('#sign-out').count()) { await page.click('#sign-out'); await page.waitForSelector('#start', { timeout: WAIT }) }
+     await page.click('#start'); await page.waitForSelector('#mine, #bring-in', { timeout: WAIT }); if (await page.locator('#bring-in').count()) { await page.click('#bring-in'); await page.waitForSelector('#mine', { timeout: WAIT }) }          // with an access key from before: brought in, so that a file can go
+     return page.evaluate(() => sessionStorage.getItem('send.sgit.ai.acct.chosen'))
+ }
+-- 
+2.43.0
+
