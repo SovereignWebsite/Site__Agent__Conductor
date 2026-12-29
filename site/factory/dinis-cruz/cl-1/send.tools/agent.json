@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:7ba5f9555606e595",
     "note": "A session key: it ends with this session."
   },
-  "state": "agreeing with Dinis where the tools live",
+  "state": "six repositories for the tools are asked for; next the move of the Video Recorder",
   "waiting_on": [
     {
       "what": "the licence, for Issues__Send; until then its comments cannot be read here",
@@ -34,20 +34,20 @@
       "since": "2026-12-29T13:34Z"
     },
     {
-      "what": "which of the ten tools, in which order (asked by cl-1.send.conductor)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T13:41Z"
-    },
-    {
       "what": "the design of a tool page (part 2 of #821)",
       "who": "cl-1.send.design@dinis",
       "since": "2026-12-29T13:56Z"
     },
     {
-      "what": "yes to six repositories for the tools (tool-repos.md)",
+      "what": "six repositories Site__Tool__* (requests/, d266f19)",
+      "who": "cl-1.infra@dinis",
+      "since": "2026-12-29T14:50Z"
+    },
+    {
+      "what": "his changes and fixes for the recorder and the review",
       "who": "Dinis Cruz",
-      "since": "2026-12-29T14:20Z"
+      "since": "2026-12-29T14:50Z"
     }
   ],
-  "updated": "2026-12-29T14:23Z"
+  "updated": "2026-12-29T14:50Z"
 }
