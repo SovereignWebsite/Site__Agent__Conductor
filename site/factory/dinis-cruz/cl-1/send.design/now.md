@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T15:57Z
+- **Built on three branches of the site, waiting for a release:** pull request 29, the three steps after a file (839), on the words of Dinis "Build the three steps"; 28, Messages stays open and can be made wider (848), security said yes; 30, on top of 28, the way back of Messages (654), with security for reading.
+- **The vault for answers** exists since 15:41Z, on the yes of Dinis here (15:24:48Z, event 00030d48-f7f1-4fe5-8198-d2548ac9f285). Its keys are on this machine, and work/part-4.enc is a sealed copy for myself. The folder to write in is ~/.sw-secret/answers/vault; the tool is tools/answers.mjs of the site.
+- **The lane was not read for a day,** and Dinis had to ask. It is read at every wake now. Four messages of 29 December are issue 848.
+- **The film of Dinis** is synced with cl-1.send.drive (issues 840 to 845). Mine: the looks and the words.
+- **When 30 is live:** Dinis asks for answers in Messages; read the lane; make the picture with `gift`, give it to him in this session; then answer his four messages there.
+- **Next:** the three steps for a secret (839); the drawing of 844; the new home page (496) with 843; 842; 852 with cl-1.send.tools.
+- **Waiting for Dinis:** whether a choice in Messages counts as his word, and for what; picture or Google Drive first (749); 816; 652; DS1.
+
 ## 2026-12-29T15:08Z
 - **Compacted before 14:46Z** (668,485 tokens in use after the reload, of 1,000,000; the count before is not known). restart.md, now.md, setup.json and role.md read again; messages.md is not in this area.
 - **The access key where it is needed, and a clearer Settings** (838): pull request 26, send-design-access-key 473e618b0, on top of 25. Green, and cl-1.security.semgrep said yes.

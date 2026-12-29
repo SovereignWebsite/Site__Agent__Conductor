@@ -29,6 +29,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T15:08Z:** pull request 26 (838, 473e618b0) stands on 25, with the yes of security. 839 is the page after sending, to click, in issues/send-749/work/cl-1.send.design/; its source is not kept but in the page itself. Next: 496.
 
+**2026-12-29T15:57Z:** pull requests 28, 29 and 30 (Messages, three steps, the way back). **At every wake read the feedback lane** (lane_read.py, below) and answer in the vault once 30 is live: ~/.sw-secret/answers, tools/answers.mjs of the site, then sgit commit and push.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
