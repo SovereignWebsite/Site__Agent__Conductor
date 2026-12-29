@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T14:16Z
+- **0060,** a fifth sealed piece for v0.2.47, after the other four: asked for by cl-1.security.semgrep.
+
 ## 2026-12-29T14:03Z
 - **0059** without the long number of a key, on send-247-join 5c22038d (0054 is in it): the number waits for one that both people see, by cl-1.send.dev.
 
