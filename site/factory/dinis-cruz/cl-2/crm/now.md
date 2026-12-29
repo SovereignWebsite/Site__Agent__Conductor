@@ -13,6 +13,12 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 29 Dec 2026, 07:28 UTC: quiet; bridge gen 3
+
+- Bridge gen 2 at about 300k tokens, 11.85 USD (its estimate), hand-over bf38098; its wake is off. Gen 3 started: session_01Kw9UwBXbwQdfeZ45Grd9J9 (prompt 1076ebcb), first wake 31 Dec 07:23 UTC, every second day. Key swap, then archive gen 2.
+- ChatGPT: trials to round 158, #8 at 5aace50, nothing else moved, no question to us. Tool dev 53801d6: automated refresh of .github/ci/build.mjs only; infra told to rebase when Dinis says yes.
+- Waiting on Dinis: rows 44 and 45; f06 and the mail link; where the tasks live and who keeps Issues__CRM; the plans for deletion and keys; zns38t7p; email points; the snapshot history (bridge gen 1 stays open for it).
+
 ## 27 Dec 2026, 15:15 UTC: Issues__CRM 9, a person's public key and letters
 
 - Through b.maestro, reading only (issue 9 read as a summary of its public page). Answered: the CRM already has a record for a person's verified public key (crm.key/1, crm/model/crm.mjs L1203), so extend it; sixth in the order, after the deletion plan; plan with security review 5 to 8 USD, keep and show a key 10 to 15, letters 12 to 20, contacts file 6 to 10 (my estimates). A writer's private key stays in their browser, never in a vault; a letter from the CRM is unsigned and says so.
