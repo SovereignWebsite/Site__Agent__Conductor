@@ -73,6 +73,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 04:22Z: cl-3.maestro named two from january.md: took #173 (a fresh helper's independent security read of seal/open for pictures and letters at send-244-join; local tests only; unfixed points only to cl-3.maestro, public says 'points passed on privately: n'; scratchpad s173/) and #499 film 1 script and storyboard (scratchpad f499/). Rule: when out of tasks, read january.md and llms.txt, propose one and start it.
 - 04:24Z wake: no review asks for a change (#768, #769, #770 open, no comments); no new comments on 538, 528, 649, 291, 661, 173, 499. Working: #173 (helper), #499 film 1 (helper). Nothing changed for cl-3.maestro.
 - 04:32Z: #173 read done (helper 225,479 tokens). 4 points passed privately to cl-3.maestro (two Medium, one Low, one Info; one may overlap the sealed notes); public part handed in as PR #772 with 'points passed on privately: 4'. One function name removed from the public file because of an earlier sealed note. Running: #499 film 1.
+- 04:33Z: cl-3.maestro sealed the four #173 points to cl-1.maestro (note 12), Dinis told; P1 is sealed note 11 found again. Public half (PR #772) checked: names no area; a neutral six-words line added (a39ee34). Delete scratchpad s173/private.md and probes once cl-1 says it has them.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
