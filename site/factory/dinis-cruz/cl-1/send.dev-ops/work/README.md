@@ -211,6 +211,10 @@ Only tests. The whole set with late code found it: the test of the colours of pe
 
 0045 (a smaller picture on a phone, so that the button is seen when the six words take a line more) was taken back on 29 December, 01:27Z: step e of #522 takes the six words off that screen in v0.2.45, as cl-1.send.conductor and cl-1.send.design said. What stays is its test, for the new order: the button is whole on the screen at 390 x 844 with the longest sentence, in English and in Portuguese. I agree it with cl-1.send.dev.
 
+`0046-Each-page-that-talks-to-a-server-says-why-and-the-re.patch`, for v0.2.45, after 0044. sha256 3d443f53254cf5091ccf40f834e947e26d14943d09bd41dd585b5fef3de40208
+
+Each of the 25 pages that talk to somebody says why, in website/data/page-kinds.json, and the gate asks for it. The report of 0040 leaves test_policy out, which asks every page for every host on purpose, and tells our server from the pretended Google of the tests. What it found, 29 December: /admin/drive-check/ and /login/drive/ may talk to a Send server and never do, in no test and in no line of their code. To take that away is more than one word: policy.js, the hashes of the API and the way the tests reach their own Google hang on it. For cl-1.security.semgrep.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
