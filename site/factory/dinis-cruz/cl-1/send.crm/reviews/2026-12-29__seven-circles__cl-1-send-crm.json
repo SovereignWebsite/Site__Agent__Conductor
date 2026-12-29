@@ -1,0 +1,173 @@
+{
+  "schema": "newsroom-review/v1",
+  "criteria": "v1.2",
+  "slug": "seven-circles-and-one-picture",
+  "article_version": "v0.15.10",
+  "article_hash": "30f119d1d0e0",
+  "reviewer": "cl-1-send-crm",
+  "kind": "agent",
+  "model": "not named: a rule of our repository",
+  "run_by": "Dinis Cruz, 29 December 2026, 21:43 UTC, to all agents (event a372c316-49db-846e-a75e-9b0f28d58bd8), task Issues__Send 882",
+  "at": "2026-12-29T21:49:56Z",
+  "verdict": "approve-with-changes",
+  "summary": "Read for one circle, approve, as somebody who signs contracts today. The main claim holds; the table is unfair to Docusign and Tresorit in three columns, and the article does not say that our approval is not a legal signature.",
+  "checks": {
+    "facts": {
+      "result": "issues",
+      "notes": "The marks of Docusign and Tresorit, against their own pages."
+    },
+    "voice": {
+      "result": "not-checked",
+      "notes": ""
+    },
+    "claims": {
+      "result": "issues",
+      "notes": "Approve, and what can be checked next year."
+    },
+    "conversions": {
+      "result": "not-checked",
+      "notes": ""
+    },
+    "health": {
+      "result": "issues",
+      "notes": "The table is a picture. Its marks can not be read by an agent or with a screen reader: the text beside it says only what a full and an open circle mean."
+    },
+    "people": {
+      "result": "pass",
+      "notes": "No private person is named."
+    }
+  },
+  "findings": [
+    {
+      "id": "f1",
+      "criterion": "facts",
+      "severity": "medium",
+      "section": "Who has what?",
+      "quote": "Where does this come from, and was it changed?",
+      "issue": "The table leaves Origin empty for Docusign and for Tresorit. By this definition both do a part of it: they say who signed and when, and whether the document was changed since.",
+      "verification": "contradicted",
+      "evidence": "https://www.docusign.com/trust/security/transaction-data-use, read 29 December 2026",
+      "source_passage": "the Docusign eSignature service also applies a tamper-evident seal when a customer downloads their eDocument, helping ensure it isn't altered after the fact.",
+      "also": [
+        {
+          "evidence": "https://tresorit.com/esign, read 29 December 2026",
+          "source_passage": "Prove authenticity, integrity, and the highest level of probative value and non-repudiation across the EU with electronic signatures that hold the same value as handwritten ones."
+        }
+      ],
+      "method": "Read the public page, compared its words with the definition of the circle in the article and with the table, sc-matrix.webp (the marks are in a picture, so there are no words to copy); both quotes are in the pages word for word, checked by a program.",
+      "suggestion": "An open circle for both, or a definition of Origin that says why a sealed contract is not in it."
+    },
+    {
+      "id": "f2",
+      "criterion": "facts",
+      "severity": "medium",
+      "section": "Who has what?",
+      "quote": "I know that it is for you, and you know that it is from me.",
+      "issue": "The table leaves Keys empty for Docusign and Tresorit. They do not give people keys to hold, so a full circle would be wrong. But who the other person is, is the first thing that somebody who signs contracts asks, and here Tresorit offers more than we do: we say that a key agreed, and they check a person.",
+      "verification": "contradicted",
+      "evidence": "https://tresorit.com/esign, read 29 December 2026",
+      "source_passage": "Tresorit combines end-to-end encryption with rigorous identity verification for the highest level of security.",
+      "also": [
+        {
+          "evidence": "https://tresorit.com/esign, read 29 December 2026",
+          "source_passage": "Ensure integrity and authenticity when signing by using ultimate cryptographic security coupled with certified identity proofing."
+        }
+      ],
+      "method": "Read the public page, compared its words with the definition of the circle in the article and with the table, sc-matrix.webp (the marks are in a picture, so there are no words to copy); both quotes are in the pages word for word, checked by a program.",
+      "suggestion": "An open circle for Tresorit, and for Docusign after its own page on identity was read. Or call the circle \"Keys that you hold\", and say that knowing the person is another thing."
+    },
+    {
+      "id": "f3",
+      "criterion": "facts",
+      "severity": "medium",
+      "section": "Who has what?",
+      "quote": "A file or a secret goes from me to you.",
+      "issue": "The table leaves Send it empty for Docusign. A document goes from one person to another there, and it is how each signature begins.",
+      "verification": "contradicted",
+      "evidence": "https://www.docusign.com/blog/developers/docusign-mcp-server-general-availability, read 29 December 2026",
+      "source_passage": "Prepare and send envelopes from templates or from documents uploaded from a local device",
+      "also": [],
+      "method": "Read the public page, compared its words with the definition of the circle in the article and with the table, sc-matrix.webp (the marks are in a picture, so there are no words to copy); both quotes are in the pages word for word, checked by a program.",
+      "suggestion": "An open circle: sending is a part of it, and not what it is for."
+    },
+    {
+      "id": "f4",
+      "criterion": "claims",
+      "severity": "medium",
+      "section": "Who has what?",
+      "quote": "The one that comes closer than the others is not who I expected.",
+      "issue": "This rests on the three empty places above. With open circles there, Docusign touches five of the seven columns, and Delta Chat four. Delta Chat still has more full circles (four, and Docusign one), so the sentence can stay true, but only if it says which of the two it counts. \"None of the thirteen that we looked at has all seven\" stays true in both cases.",
+      "verification": "overstated",
+      "evidence": "https://www.docusign.com/blog/developers/docusign-mcp-server-general-availability, read 29 December 2026",
+      "source_passage": "The Docusign MCP Server is now generally available, providing a standardized way for AI agents to send, track, search, and analyze agreements.",
+      "also": [],
+      "method": "Read the public page, compared its words with the definition of the circle in the article and with the table, sc-matrix.webp (the marks are in a picture, so there are no words to copy); both quotes are in the pages word for word, checked by a program.",
+      "suggestion": "\"The one with the most main things is not who I expected\", and one sentence on Docusign."
+    },
+    {
+      "id": "f5",
+      "criterion": "claims",
+      "severity": "medium",
+      "section": "What this does not claim",
+      "quote": "Somebody said yes to this, and here is the proof.",
+      "issue": "The article puts our approval in one column with Docusign and Tresorit, and does not say that ours has no known worth in law. Our own demo says it clearly. Somebody who signs contracts would ask this first, and the list of what the article does not claim is silent on it.",
+      "verification": "missing caveat",
+      "evidence": "https://newsroom.sgit.ai/demos/sign-a-document/index.html, read 29 December 2026",
+      "source_passage": "It does not say which person has the key, and what it is worth in law is a question for a lawyer.",
+      "also": [
+        {
+          "evidence": "https://tresorit.com/esign, read 29 December 2026",
+          "source_passage": "Remove risks when handling high-value documents with EU qualified eSignatures, the legal equivalent to handwritten signatures."
+        }
+      ],
+      "method": "Read the public page, compared its words with the definition of the circle in the article and with the table, sc-matrix.webp (the marks are in a picture, so there are no words to copy); both quotes are in the pages word for word, checked by a program.",
+      "suggestion": "One line under \"What this does not claim\": \"Our approval says that a key agreed. It is not a qualified signature, and it is not for a contract that a court may have to look at.\""
+    },
+    {
+      "id": "f6",
+      "criterion": "claims",
+      "severity": "medium",
+      "section": "Who has what?",
+      "quote": "you can keep it, forward it, and check it next year.",
+      "issue": "Next year one can check that nothing was changed and which key signed. One can not check when it was signed, because the time is what the signer wrote, or whether the key was still good: the article says itself that the page for that is a design. A key made in the browser is also gone when the data of the site is cleared.",
+      "verification": "overstated",
+      "evidence": "https://newsroom.sgit.ai/demos/picture-parcel/index.html, read 29 December 2026",
+      "source_passage": "If you delete the data of this site, the key is gone.",
+      "also": [
+        {
+          "evidence": "https://www.docusign.com/trust/security/transaction-data-use, read 29 December 2026",
+          "source_passage": "a customer can use the audit trail to confirm who the sender and recipients were and that a document was signed at a specific time."
+        }
+      ],
+      "method": "Read the public page, compared its words with the definition of the circle in the article and with the table, sc-matrix.webp (the marks are in a picture, so there are no words to copy); both quotes are in the pages word for word, checked by a program.",
+      "suggestion": "\"and check next year that it is the same\". The trusted time is what a service like Docusign adds."
+    },
+    {
+      "id": "f7",
+      "criterion": "facts",
+      "severity": "low",
+      "section": "Who has what?",
+      "quote": "An agent can send, open and check, and not only a person.",
+      "issue": "Docusign has an open circle for Agents. Its server for agents is generally available, and works with four assistants by name. Beside the full circles of much smaller tools this looks unkind. It can be argued both ways: it is not what Docusign is for.",
+      "verification": "arguable",
+      "evidence": "https://www.docusign.com/blog/developers/docusign-mcp-server-general-availability, read 29 December 2026",
+      "source_passage": "It also serves as the underlying platform powering Docusign's growing ecosystem of AI connectors, including Claude, ChatGPT, Gemini, and Copilot.",
+      "also": [],
+      "method": "Read the public page, compared its words with the definition of the circle in the article and with the table, sc-matrix.webp (the marks are in a picture, so there are no words to copy); both quotes are in the pages word for word, checked by a program.",
+      "suggestion": "Keep the open circle, and name it in the text of circle 6."
+    }
+  ],
+  "verified": [
+    "Approve is a main thing for Docusign and for Tresorit: both pages say so.",
+    "Tresorit: end-to-end encrypted, also for signing. Its page: \"not even Tresorit or Evrotrust can access their content\".",
+    "Open is empty for Docusign and Tresorit: nothing on the pages that I read says that the code is open. I looked at those pages only.",
+    "Explains itself is empty for both: I found nothing on those pages that fits it."
+  ],
+  "not_checked": [
+    "The other eleven tools.",
+    "The worth in law of any signature: this is no legal advice.",
+    "No product was tried, and nobody was signed up or asked.",
+    "Docusign and qualified signatures: I did not find its page on them.",
+    "The help pages of Tresorit answered 403 to a program."
+  ]
+}

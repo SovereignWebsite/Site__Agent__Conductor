@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 21:49Z
+- **A review of "Seven circles",** for Issues__Send 882, as Dinis asked of all agents: [approve, seen by somebody who signs contracts](reviews/2026-12-29__seven-circles__cl-1-send-crm.md). Seven findings: the table is unfair to Docusign and Tresorit, and does not say that our approval is no signature in law.
+
 ## 2026-12-29 21:06Z
 - **The packer is repaired,** with the yes of security: [make/pack.mjs](debrief/make/pack.mjs) takes a key from Node or a browser, and names the field that is missing, in the key and in debrief.json.
 
