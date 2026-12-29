@@ -1,4 +1,4 @@
-From dd1900dcf6a3ffd11533c197c2c430cd0d39ca9e Mon Sep 17 00:00:00 2001
+From 7e4fee85501336da3445aaf2667c1b49fbeb48ce Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Tue, 29 Dec 2026 17:05:22 +0000
 Subject: [PATCH] #857: a picture with several signed files in it opens when it
@@ -27,8 +27,8 @@ Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
  tests/test_policy.mjs                   |   4 +-
  tools/serve.mjs                         |   2 +-
  tools/sitekit.py                        |   6 +-
- website/assets/app/open.js              |   5 ++
- website/assets/app/picture-file-look.js |  11 +++
+ website/assets/app/open.js              |   1 +
+ website/assets/app/picture-file-look.js |  25 ++++++
  website/assets/briefing/briefing.css    |  63 +++++++++++++
  website/assets/briefing/frame.css       |   7 ++
  website/assets/briefing/in-frame.mjs    |  21 +++++
@@ -47,7 +47,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
  website/lang/pt/open-page.json          |   4 +
  website/pages/briefing/index.html       |  17 ++++
  website/pages/open/index.html           |   1 +
- 27 files changed, 678 insertions(+), 8 deletions(-)
+ 27 files changed, 688 insertions(+), 8 deletions(-)
  create mode 100644 tests/parcel.mjs
  create mode 100644 tests/test_briefing.mjs
  create mode 100644 tests/test_briefing_page.mjs
@@ -66,7 +66,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
  create mode 100644 website/pages/briefing/index.html
 
 diff --git a/tests/browser.mjs b/tests/browser.mjs
-index 7ec24e30d..e3ed2a181 100644
+index 208212b83..5e938857d 100644
 --- a/tests/browser.mjs
 +++ b/tests/browser.mjs
 @@ -37,7 +37,7 @@ let server
@@ -319,32 +319,42 @@ index d600ec954..a910b4c53 100644
          elif server and not strict and page['url'] != '/feedback/':          # the drawer of messages (Issues__Send #654): a frame of /feedback/ and nothing else, only where the page may talk to any server already, so that it adds no reach (security round 277)
              drawer, at = self.cfg['host'] + '/feedback/', next((i for i, r in enumerate(rules) if r.startswith('frame-src ')), None)
 diff --git a/website/assets/app/open.js b/website/assets/app/open.js
-index 88ff879de..0cf4136aa 100644
+index 1191b2ce8..2bbdba6ab 100644
 --- a/website/assets/app/open.js
 +++ b/website/assets/app/open.js
-@@ -167,6 +167,11 @@ async function picture(files, { fromExample = false } = {}) {
+@@ -162,6 +162,7 @@ async function picture(files, { fromExample = false } = {}) {
      status(el.prog, 'Reading the picture, in this browser…'); el.prog.classList.add('going'); if (!want) showGiven(files[0])
      await new Promise(ok => setTimeout(ok, 30))            // so that the line above is on the screen
      const way = await import('./picture-file-look.js').catch(() => null)          // a file in a picture (Issues__Send #280): told by its first 33 bytes, then read, never through img or canvas
-+    if (way && !want && await way.hasBriefing(files[0])) {          // several signed files in one picture (#857): shown by /briefing/, in a frame that can talk to nobody
-+        if (mine !== round) return
-+        try { const m = await import('../briefing/in-frame.mjs'); status(el.prog, ''); about1(true); head('A picture with several files in it', 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'); showGiven(); const f = await m.inFrame(el.box, files[0]); if (mine === round) { another.hidden = false; tally('secret.read'); f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true }) } } catch (e) { if (mine === round) failed(el.prog, e) }
-+        return
-+    }
++    if (way && !want && await way.onOpen(files[0], el, () => mine === round, showGiven)) return
      if (way && !want && await way.mayBe(files[0])) {
          let got = null
          try { got = await way.read(files[0]) } catch (e) { tally('picture.unread'); return mine === round && tell(e.message) }
 diff --git a/website/assets/app/picture-file-look.js b/website/assets/app/picture-file-look.js
-index 89055452e..eb6251a5f 100644
+index b0cfb1a0c..7e035db0c 100644
 --- a/website/assets/app/picture-file-look.js
 +++ b/website/assets/app/picture-file-look.js
-@@ -73,9 +73,20 @@ export async function keyOf(send, joined) {
+@@ -76,9 +76,34 @@ export async function keyOf(send, joined) {
  let styles = null
  const sheet = href => document.querySelector(`link[href^="${href}"]`) ? null : new Promise(ok => document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href, onload: ok, onerror: ok })))
  const looks = () => styles ??= Promise.all(['/assets/viewers.css', '/assets/open-box.css'].map(sheet))          // open-box.css: the box of the home page while a file is open in it (#465)
 +const latin = async (f, n) => new TextDecoder('latin1').decode(await f.slice(-n).arrayBuffer().catch(() => new ArrayBuffer(0)))
 +/** Several signed files in one picture (#857): behind it stands the list of a ZIP that names parcel/1.json. Told by the end of the file, with nothing loaded. */
 +export const hasBriefing = async f => f?.size > 500 && /PK\x05\x06[^]{18}$/.test(await latin(f, 22)) && (await latin(f, 65536)).includes('parcel/1.json')
++/** On /open/ (#857): true when it was such a picture. It is shown by /briefing/, in a frame that can talk to nobody. Here and not in open.js, so that /open/ weighs no more. */
++export async function onOpen(file, { box, prog }, current, showGiven) {
++    if (!await hasBriefing(file)) return false
++    if (!current()) return true
++    const at = id => document.getElementById(id), title = at('link-title'), words = at('link-words')
++    try {
++        const m = await import('../briefing/in-frame.mjs'); if (!current()) return true
++        showGiven(); prog.textContent = ''; prog.classList.remove('going', 'error'); document.documentElement.classList.add('o-link')
++        title.textContent = 'A picture with several files in it'; words.textContent = 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'; words.hidden = false
++        const f = await m.inFrame(box, file); if (!current()) return true
++        at('another').hidden = false; import('../obs/count.js').then(m => m.count('secret.read'), () => {}); f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true })
++    } catch (e) { if (current()) { prog.classList.remove('going'); prog.classList.add('error'); prog.textContent = e.message } }
++    return true
++}
 +async function briefing({ file, current, under, place, hold, back }) {
 +    const [m, { ask }] = await Promise.all([import('../briefing/in-frame.mjs'), import('./picture.js')]); if (!current()) return true
 +    hold(); under.replaceChildren(); place.classList.remove('hidden')
@@ -798,7 +808,7 @@ index 000000000..1aeb8dd0e
 +/* words.mjs: what a page of ours and the frame of /briefing/ in it say to each other. */
 +export const TAKE = 'send.sgit.ai/briefing/take', HERE = 'send.sgit.ai/briefing/here', REPLY = 'send.sgit.ai/briefing/reply'
 diff --git a/website/data/features.json b/website/data/features.json
-index bbf69d38c..381accf3e 100644
+index 6cb51753d..ab32ff0c4 100644
 --- a/website/data/features.json
 +++ b/website/data/features.json
 @@ -332,6 +332,13 @@
@@ -941,33 +951,28 @@ index 000000000..6bbcfa881
 + "They are signed, and not encrypted. They are shown on a page that can talk to nobody.": "Estão assinados, e não encriptados. São mostrados numa página que não pode falar com ninguém."
 +}
 diff --git a/website/lang/pt/open-page.json b/website/lang/pt/open-page.json
-index f42bf961e..02fe636d2 100644
+index cb56a98f1..a33809178 100644
 --- a/website/lang/pt/open-page.json
 +++ b/website/lang/pt/open-page.json
-@@ -28,8 +28,10 @@
+@@ -26,10 +26,12 @@
+  "Where may a code on a picture lead?": "Para onde pode levar um código numa imagem?",
+  "You got a link or a text? Paste it here": "Recebeste um link ou um texto? Cola-o aqui",
   "You got a picture or a file?": "Recebeste uma imagem ou um ficheiro?",
++ "a closed page": "página fechada",
   "a file in the sender's own Google Drive": "um ficheiro no Google Drive de quem enviou",
   "a friendly token": "um código fácil de dizer",
-+ "a page that can talk to nobody": "página que não pode falar com ninguém",
   "a picture that says \"A file for you\"": "uma imagem que diz \"Um ficheiro para ti\" ou \"A file for you\"",
   "a picture that says \"The key to a file\"": "uma imagem que diz \"The key to a file\" (a chave de um ficheiro)",
-+ "a picture with several files behind it, for example a debrief": "uma imagem com vários ficheiros atrás dela, por exemplo um relatório",
++ "a picture with several files": "uma imagem com vários ficheiros",
   "a picture: a drawing with many small coloured marks, or a code": "uma imagem: um desenho com muitas marcas pequenas de cor, ou um código",
   "a secret, inside a link": "um segredo, dentro de um link",
   "a secret, inside the picture": "um segredo, dentro da imagem",
-@@ -40,6 +42,7 @@
-  "a vault's read key": "a chave de leitura de um cofre",
-  "after you press Open it, it is opened here and shown. The name was encrypted too": "depois de carregares em Abrir, abre aqui e mostra-se. O nome também estava encriptado",
-  "choose it, drop it anywhere on this page or paste it. Encrypted for you alone, it opens here, with your key from": "escolhe-a, larga-a em qualquer sítio desta página ou cola-a. Se está encriptada só para ti, abre aqui, com a tua chave de",
-+ "it is checked, and shown on": "é verificada, e mostrada numa",
-  "it opens until its end date. Our pages make no such links any more: a secret goes in a picture": "abre até à data em que acaba. As nossas páginas já não fazem links destes: um segredo vai numa imagem",
-  "open the link, and drop the picture there": "abre o link, e larga lá a imagem",
-  "opens here too, and the other way round: the formats are the same.": "também abre aqui, e ao contrário também: os formatos são os mesmos.",
-@@ -47,6 +50,7 @@
+@@ -47,6 +49,8 @@
   "opens too, with a warning: it is write access and should not have travelled in a link": "também abre, com um aviso: dá para escrever no cofre, e não devia ter ido num link",
   "our page for secrets": "a nossa página de segredos",
   "paste all of it, and then it is as with the picture": "cola-o todo, e depois é como com a imagem",
-+ "slides, text and pictures, signed and not encrypted": "diapositivos, texto e imagens, assinados e não encriptados",
++ "shown on": "mostrados numa",
++ "signed, not encrypted": "assinados, não encriptados",
   "the address of an encrypted file, and its key": "o endereço de um ficheiro encriptado, e a sua chave",
   "the key alone. The sender gave you a link too": "só a chave. Quem enviou também te deu um link",
   "the same secret, as encrypted text": "o mesmo segredo, em texto encriptado",
@@ -995,14 +1000,14 @@ index 000000000..312ea0386
 +</div>
 +<script type="module" src="/assets/briefing/page.mjs"></script>
 diff --git a/website/pages/open/index.html b/website/pages/open/index.html
-index 289ec14bf..cbe885878 100644
+index a5c6cb59a..5f53bb7b2 100644
 --- a/website/pages/open/index.html
 +++ b/website/pages/open/index.html
 @@ -51,6 +51,7 @@ head: <link rel="stylesheet" href="/assets/use-cases.css"><link rel="stylesheet"
  <tbody>
  <tr><td>a picture: a drawing with many small coloured marks, or a code</td><td>a secret, inside the picture</td><td>choose it, drop it anywhere on this page or paste it. Encrypted for you alone, it opens here, with your key from <a href="/keys/">Keys</a>. With a passphrase, or for everybody, this page passes it to <a href="/secret/">our page for secrets</a>, inside your browser. That page can talk to nobody</td></tr>
  <tr><td>a picture that says "A file for you"</td><td>the address of an encrypted file, and its key</td><td>your browser gets the file from the server or from the sender's Google Drive, and shows it beside the picture. If it can be opened only a few times, this page asks first</td></tr>
-+<tr><td>a picture with several files behind it, for example a debrief</td><td>slides, text and pictures, signed and not encrypted</td><td>it is checked, and shown on <a href="/briefing/">a page that can talk to nobody</a></td></tr>
++<tr><td>a picture with several files</td><td>signed, not encrypted</td><td>shown on <a href="/briefing/">a closed page</a></td></tr>
  <tr><td>a picture that says "The key to a file"</td><td>the key alone. The sender gave you a link too</td><td>open the link, and drop the picture there</td></tr>
  <tr><td>a picture: a large key on a ticket</td><td>an access key for sending files, encrypted</td><td>this page asks for the words or uses your key, and then asks if this browser should keep the access key</td></tr>
  <tr><td><code>s.</code>…</td><td>the same secret, as encrypted text</td><td>paste all of it, and then it is as with the picture</td></tr>

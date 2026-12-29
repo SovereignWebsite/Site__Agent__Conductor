@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 17:15Z
+- **The briefing patch stands on v0.2.50 now** (send-250-join 14207efe), with nothing in conflict. /open/ stays at its limit of 110 KB, with 7 bytes to spare.
+
 ## 2026-12-29 17:05Z
 - **One patch in place of three:** [the briefing page](requests/2026-12-29__briefing.patch), on send-249-join 46edf8b8, for security to read once. By its wish the frame has an origin of its own now: no storage, no keys, also when our code in it has a fault. 24 tests, in Chromium 159 and 153; the gate passes.
 
