@@ -4,7 +4,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 - **#658 is live** (v0.2.40, 28 Dec 2026). Open there: whether the sign-in holds a whole hour with a real account.
-- **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Branch send-253-open (adf194d5) for v0.2.53, with cl-1.send.conductor and security. He accepted the risk for this release only: before the release after it, take the conditions of security back to him.
+- **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Live since v0.2.53. The test on two devices by Dinis is open; write the result on #866. He accepted the risk for this release only: before the release after it, take the conditions of security back to him.
 - **#858:** a tool on another site gives its file to a window of Send. The shape of the messages is in the issue. It waits for the yes of Dinis; then I build /take/.
 - **For the version after v0.2.53 (asked by security, 29 Dec 2026):** on /learn/security/#persona-in-drive, after "Make a new persona if somebody else could have read it", add "Then send your new key to your contacts, because they still have the old one.", with its Portuguese.
 - **#840:** parts 1 to 4 are live. Part 5, keep a received file in this browser, is open.
