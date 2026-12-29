@@ -1,5 +1,8 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 29 Dec 2026, 23:13 UTC (date -u)
+- b.maestro asked (for cl-1.maestro and cl-1.rm.conductor, Site__Agent__Maestro cl-1 outbox 2026-12-29__to-b-maestro__what-of-f-0044-can-riskmandate-reuse.md) which F-0044 parts are finished, checked and reusable. Answered from records only, no member woken: every part editor-passed; Dinis's one sign-off covers the whole (~19:49 UTC 18 Dec), and in my session he saw only the licence pages and the home page and card; no repository licence file (only the licences overview says CC BY 4.0; sources CC BY 4.0); don't reuse team.json session links, licence states without re-reading the ledger, riskmandate-indy, or the outreach drafts as messages. F-0044 stays mine.
+
 ## 18 Dec 2026, 19:53 UTC (date -u): F-0044 delivered
 - Dinis, in this session, ~19:49 UTC 18 Dec, verbatim: "This is great, can you wrap up this delivery". Taken as his sign-off.
 - Workplace 7a286d5 (signed, verified): draft and "awaiting sign-off" marks removed from every page; README status "delivered". Deploy green; checked live.
