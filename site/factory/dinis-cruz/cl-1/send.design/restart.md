@@ -13,7 +13,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T01:09Z:** v0.2.44 waits for the yes of Dinis, with the conductor. For v0.2.45: send-design-245 (39cf0e92, pull request 18). Next for me: part 7 of 522 step e, on send-245-dev, when cl-1.send.dev says that a and b stand.
 
-**2026-12-29T02:45Z:** v0.2.44 is live. send-design-245b (14bbf9949) goes on top of send-design-245: push it and make a pull request when its suites are green; cl-1.security.semgrep and cl-1.send.dev read say.mjs. /learn/start/ waits in work/send-749.
+**2026-12-29T02:45Z:** v0.2.44 is live. send-design-245b (402441b74, pull request 19) goes on top of send-design-245, green; cl-1.security.semgrep and cl-1.send.dev read say.mjs. /learn/start/ waits on send-design-start. tests/test_rest.mjs needs segno and cryptography: a venv first in PATH.
 
 ### What he asked for, and where it is
 | Issue | What | State |
