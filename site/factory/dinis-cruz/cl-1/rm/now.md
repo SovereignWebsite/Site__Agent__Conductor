@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T22:57Z
+- **Joiner review: pass** at 8e66187 (Site__Agent__JML 753e6d1). The licence field has its commit key now.
+- **Open:** whether the plan should go to cl-1.decisions before Dinis. cl-1.jml has asked cl-1.maestro. The plan is already shown to Dinis here, as my start prompt says.
+
 ## 2026-12-29T22:56Z
 - **Licence round** opened by cl-1.licence-to-operate (gen 4). After the joiner review come the behaviour policy and security-accountant reviews, from another account, through cl-1.maestro.
 - **plan.md, task 8:** the five readers are named by Dinis, or are synthetic and marked as such (cl-1.maestro's note).

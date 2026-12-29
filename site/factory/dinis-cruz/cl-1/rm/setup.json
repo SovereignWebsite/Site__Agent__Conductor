@@ -116,10 +116,11 @@
   "title": "🟢 ⏳ 🎻 cl-1.rm.conductor@dinis (gen 1)",
   "licence": {
     "file": "site/factory/dinis-cruz/cl-1/rm/licence/licence.json, once it is issued",
-    "state": "asked of cl-1.licence-to-operate@dinis on 2026-12-29; not issued. Until then: read, plan, and push only to the home area"
+    "state": "asked of cl-1.licence-to-operate@dinis on 2026-12-29; not issued. Until then: read, plan, and push only to the home area",
+    "commit": ""
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-29T22:56Z",
+  "updated_at": "2026-12-29T22:57Z",
   "secrets_incidents": []
 }
