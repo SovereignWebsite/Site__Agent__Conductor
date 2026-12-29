@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
 ## 2026-12-29T23:59Z
+- **The note** has cl-1.maestro's yes, with two changes, made. The facts wait for account B.
+
+## 2026-12-29T23:59Z
 - **The Agile Cell is there:** SovereignWebsite/AgileCell__Product__RiskMandate (cl-1.infra). Read only for now. cl-1.licence-to-operate is asked to name it in the licence.
 
 ## 2026-12-29T23:58Z
