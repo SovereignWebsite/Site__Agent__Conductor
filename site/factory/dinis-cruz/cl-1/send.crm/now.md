@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:47Z
+- **P5 of the licence, on paper:** forgetting.md says who holds a key, how a successor gets it, and when real people may be written down. P1, P2 and P4 are met, says the licence agent. Open: P3, how long the server keeps its backups.
+
 ## 2026-12-29 16:46Z
 - **A debrief that is dropped on send.sgit.ai opens there:** the home page, /send/ and /open/, as a [patch](requests/2026-12-29__briefing-in-the-drop-area.patch) on send-249-join 46edf8b8, for v0.2.51. A new closed page shows it, by the six conditions of security. 19 tests of its own; the 30 of /open/, the 24 of file pictures and the gate pass. Not live: cl-1.send.design dresses it, security reads it, and Dinis releases it.
 - **My own debrief page runs no scripts of a page inside a picture,** whoever signed it (security, 90d56c0).

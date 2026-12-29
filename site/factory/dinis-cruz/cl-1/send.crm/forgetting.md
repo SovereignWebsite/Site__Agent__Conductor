@@ -36,6 +36,28 @@ For each place it is noted: done, or not done and why. With no name.
 
 On this session's machine, in a private folder, never in Git (28 December 2026): seven folders and files with cards and drafts that Dinis asked for, for people, companies and communities, 42 files in all. No list of people. They were made from what Dinis said here and, for companies and communities, their public pages. **Dinis was asked, and they stay as they are** (29 December 2026, event 4b071f95-ab4d-4db9-8fcf-5c0e7059750b): not opened and not used until the licence allows it, and gone with this session.
 
-## Who may have a copy
+## Who holds a key
 
-So that step 3 can be done, the list is kept from the first day, by name of the agent or person who holds the key, and never with a name of somebody in the vault. The vault for real people does not exist yet. When it does: this session, and Dinis. Nobody else gets the key without his yes.
+So that step 3 can be done, the list is kept from the first day, by agent or person, and never with a name of somebody in the vault. Nobody gets a key without Dinis's yes. As of 2026-12-29 16:47Z:
+
+| Vault | Reads and writes | Reads only |
+|---|---|---|
+| For real people | **It does not exist.** When it does: cl-1.send.crm@dinis (this session) and Dinis Cruz | nobody |
+| The trial (made-up people, Dinis's own accounts) | cl-1.send.crm@dinis (this session) and Dinis Cruz | nobody |
+
+No connector has a key. Each change of this table is a commit here, on the same day.
+
+## How a successor gets the key
+
+1. Dinis says yes to the successor for this vault, in this session. The event and its time go into setup.json.
+2. The successor makes its own key pair and publishes the public half at site/keys/cl-1.send.crm.json, in the swap that restart.md describes. I compare its two fingerprints with those that the successor says in its own session.
+3. I encrypt a file with the vault key for that public key alone, with `sgit pki encrypt`. The vault key is never on the screen, in a command, in a message or in Git as it is.
+4. The successor opens it, makes a clone with quiet/sync.mjs, and says the totals of quiet/look.mjs. They have to be the same as mine.
+5. The key of the marks goes the same way, so that a mark stays the same mark.
+6. I delete my clone, my vault key and the encrypted file, and say so. The table above changes. Where somebody was forgotten, or a key may have been seen, the successor makes a new vault with a new key instead.
+
+If this session is gone before that, Dinis has the key, and gives it to the successor in its own session.
+
+## When real people may be written down
+
+`REAL_PEOPLE` in quiet/write.mjs is `false`, and the program refuses anybody who is not made up. It becomes `true` only when both are there, and the commit that changes it names both: **the signed amendment** of the licence (the commit of cl-1.maestro), and **Dinis's yes to the vault for real people** (event and time).
