@@ -7,7 +7,7 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
 ## 2026-12-29 16:16Z
-- **Dinis agreed to the rule for real people in the CRM** (event ee232b55, 16:15:52Z). It is in [role.md](role.md). Still no real person here: the licence agent checks the conditions P1 to P5 again first.
+- **The rule for real people is not settled.** Dinis wrote that he agrees (event ee232b55), and then asked what it is: I had not explained it well. It is explained now, and he is asked whether his yes stands. Nothing changes until then: no real person here. (0f4471b said for a minute that he had agreed. That was my mistake.)
 
 ## 2026-12-29 16:11Z
 - **The licence is amended** by cl-1.maestro (Site__Agent__Maestro__Claude__1 e50facc), on Dinis's words (event 4b071f95): the card files stay, unused, and no new card or draft for a real person is made or kept here until P1 to P5 are met.
