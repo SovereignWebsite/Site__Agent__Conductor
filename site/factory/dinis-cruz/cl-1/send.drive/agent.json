@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "send-253-google e86ed704 for v0.2.53: the button of Google, Why Google Drive?, the trial of personas. #866 is next",
+  "state": "send-253-open adf194d5 for v0.2.53: personas in Google Drive for everybody. #866 step 2 is next",
   "waiting_on": [
     {
       "what": "his yes to #858: a tool gives its file to a window of Send",
@@ -29,11 +29,11 @@
       "since": "2026-12-29T16:36Z"
     },
     {
-      "what": "reading send-253-google e86ed704",
+      "what": "reading send-253-open adf194d5",
       "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-29T18:26Z"
+      "since": "2026-12-29T22:06Z"
     }
   ],
-  "updated": "2026-12-29T21:45Z",
+  "updated": "2026-12-29T22:06Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }

@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-29T22:06Z
+- **Compacted** once since the last entry.
+- **Dinis opened personas in Google Drive to everybody:** "Open to everybody", here, 21:47:32 UTC, event 9f94189e-595e-8bb5-ade0-d658a20132db; and "I accept that risk for this release", 21:48:07 UTC, event eee0ce88-c196-81db-ad01-6a8613d3312d. The second is for v0.2.53 only: the conditions of security come back for the release after it.
+- **Built and pushed:** send-253-open adf194d5, on send-253-join b277f702. The card says before the press that the file has the keys in it and is not encrypted. Sent to cl-1.send.conductor and cl-1.security.semgrep. Not released.
+- **#882:** my review of the article is posted.
+- **Waiting:** security on the branch; Dinis on #858.
+
 ## 2026-12-29T21:46Z
 - **Dinis on several sites that reach the same Drive files:** "For now it is ok to have multiple projects accessing this data since that is exactly one of the use cases I want to test", here, 21:46:21 UTC, event abce7932-f462-8ba1-98d7-64f4651d8622. It is step 9 of #866. The trial stays for him; whether it opens for everybody is asked.
 
