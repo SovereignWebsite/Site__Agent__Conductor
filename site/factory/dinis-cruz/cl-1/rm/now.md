@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T22:55Z
+- **The plan** is shown to Dinis here; it waits for his answer. The joiner review and the licence are asked for.
+- **Issues__RiskMandate:** ready at cl-1.infra, and waits for Dinis to confirm the name and that it is public (cl-1.maestro, 22:50).
+
 ## 2026-12-29T22:52Z
 - **Key** published in da36617. **Area** made with this commit.
 - **Basis** read at source with get_event: bbd6c118 and 639855c6, both by Dinis in cl-1.maestro's session.
