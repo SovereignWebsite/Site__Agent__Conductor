@@ -100,6 +100,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 07:10Z: cl-3.maestro named three: took #173 box 2 (threat model part for pictures and letters, scratchpad tm173/) and #222 security and privacy claims (scratchpad c222/), one helper each; private rows go to cl-3.maestro only; the five sealed areas never appear. Then a #291 round on a page no round has seen. Hand in by 10:15.
 - 07:16Z: #173 box 2 handed in as PR #791 (helper 139,531 tokens); two rows passed privately to cl-3.maestro. Running: #222 claims. In review: #785, #786, #788, #789, #791.
 - 07:23Z: #222 claims handed in as PR #794 (helper 212,360 tokens; 100 claims). /vaults/ round handed in as PR #795 (helper 114,436 tokens). Points from both went privately to cl-3.maestro. In review: #785, #786, #788, #789, #791, #794, #795.
+- 07:25Z: cl-3.maestro sealed the latest private points as note 15 and read #794 and #795: fit to be public. Proposed and started a #291 round on /examples/ as first-time visitors meet it (helper in scratchpad r291e/).
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
