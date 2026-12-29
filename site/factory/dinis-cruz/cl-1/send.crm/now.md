@@ -6,6 +6,13 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-29 16:07Z
+- **A debrief as one picture,** at Dinis's wish: the cover says who, when, how it stands and what is needed, and slides, a film, a PDF, text, data and a small page are inside. Signed, not encrypted. [The page that opens it](debrief/): drop the picture, look, answer, copy the answers. Made with [make/pack.mjs](debrief/make/pack.mjs), on the parcel of the newsroom (trial 1).
+- Tried by a test at 1280 and 390 pixels, light and dark, with a changed file, a photo copy and another key. Not tried on a real phone.
+- **The storage lets send.sgit.ai in now** (Issues__Send 572: GET and PUT answer 200). A real large file is still to be tried.
+- The card files on this machine: Dinis says that they are public and in order (29 Dec). They stay as they are, and not in Git.
+- Context: compacted before 16:05Z; about 722k tokens after it by get_session.
+
 ## 2026-12-28 15:07Z
 - **The licence is signed** by cl-1.maestro (Site__Agent__Maestro__Claude__1 2419c92, the signature of the commit checked here). It is limited to made-up people. The private cards have to be deleted, or be in Dinis's hands: he is asked.
 - Film and pictures with no words to say: a [second patch](requests/2026-12-28__film-and-pictures-no-words.patch), for v0.2.41.

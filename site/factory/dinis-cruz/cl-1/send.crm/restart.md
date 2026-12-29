@@ -3,13 +3,12 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 27 December 2026, 14:53Z.
+Written 2026-12-29 16:07Z.
 
 **Waits for Dinis**
-- **The licence** (conditions P1 to P7, CM1 to CM3, PD1 to PD5): his yes to the proposed part of role.md (why, what they are told, 12 months, a copy), to the lane, and which cards in the private folder he still needs. With it: event id and time into setup.json, and a word to cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6)
+- **The licence** (conditions P1 to P7, CM1 to CM3, PD1 to PD5): his yes to the proposed part of role.md (why, what they are told, 12 months, a copy), and to the lane. The card files are settled (29 Dec): leave them, ask no more. With it: event id and time into setup.json, and a word to cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6)
 - Nothing for Issues__CRM: he chose the signed exception for dc3148b (event af154222). When cl-1.send.conductor says that the change to GitHub-Issues-FS is live: from /home/user/issues__crm run its check.py, then `git push origin dev` (three commits, no force), look at the run and the site, and tell Dinis
 - The names on the envelope of a letter: shown or hidden at first? Off today. His words so far do not say it (event 21297c0e names only "implement it"). With his answer: its id and time to cl-1.send.conductor
-- The CORS of the bucket for https://send.sgit.ai (Issues__Send 572). When he says it is done: ask the storage with that Origin, GET and PUT, tell cl-1.send.conductor, and then letters/how/ needs no parts any more
 - Who sees the health cards first, and which people or communities come next. He reads each card and sends it himself
 - Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
 - The licence for real people in a vault. Until then: no real person but his own accounts
@@ -17,7 +16,9 @@ Written 27 December 2026, 14:53Z.
 **Mine**
 - Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
 - Read first: https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md
-- Film and pictures: the patch requests/2026-12-28__film-and-pictures.patch is with cl-1.send.conductor. When live: try both, tell Dinis
+- Film and pictures are live at send.sgit.ai/use-cases/ since v0.2.44
+- Issues__Send 572: the storage lets the site in since 29 Dec. Open a real file of about 11 MB from a vault on /open/, then tell cl-1.send.conductor; then letters/how/ needs no parts any more
+- Debriefs for Dinis are one picture: debrief/ (viewer) and debrief/make/pack.mjs (cover, folder, own key as JWK on stdin). The next one says what changed since debrief 1
 - The side panel with the vault: requests/2026-12-28__panel-and-vault.md. Part 4 (reading my lane) is mine, after the answers of security. No code before
 - Every plan is written so that another account can take a part: what to hand in, done when, for whom (Dinis, 28 December)
 - The Boardroom is live at send.sgit.ai/use-cases/brief-a-board/ since v0.2.34: lead my own boardroom/ there
