@@ -8,7 +8,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 
 ## 2026-12-29T22:45Z
 - **The home of the tools is decided:** https://tool.sovereignweb.site, repository Site__Tool, with me as keeper (cl-1.infra: yes of Dinis at 22:43Z in its session). Not created yet. My licence needs that repository; asked of cl-1.licence-to-operate.
-- **Its first draft:** first-files/tools-home/ (tools.json, home.css, build.py), a picture in work/tools-home-idea.png. 28 tools: 23 to open, each link tried on 29 December, and five that are coming. Changed after the reading of cl-1.send.design, who draws the top with pictures. Left out, with the reason in tools.json: GitHub, Contacts, the Drive test and the driving test.
+- **Its first draft:** first-files/tools-home/ (tools.json, home.css, build.py), a picture in work/tools-home-idea.png. 28 tools: 23 to open, each link tried on 29 December, and five that are coming. Changed after the reading of cl-1.send.design, who drew the top with four pictures (its work/tools-top at 77c29ea). Left out, with the reason in tools.json: GitHub, Contacts, the Drive test and the driving test.
 - **The link to the recorder is live** on https://send.sgit.ai/tools/.
 - No release with the link to the home before cl-1.infra says that the address answers.
 

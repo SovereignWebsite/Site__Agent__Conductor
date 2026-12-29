@@ -1,15 +1,15 @@
 {"read": "2026-12-29", "about": "The tools on the home of the tools. status: ready, demo (made-up data, or not finished), or soon. Each was opened on the day in `read`.",
  "groups": [
- {"name": "Record, make and send", "tools": [
-  {"name": "Video Recorder", "url": "https://video-recorder.tool.sovereignweb.site/v0.2.0/", "says": "Your screen, camera and sound, saved on your device", "status": "ready", "note": "Tried in Chromium only"},
-  {"name": "Send a file", "url": "https://send.sgit.ai/send/", "says": "Encrypted in your browser, in a picture or through your own Google Drive", "status": "ready", "note": "SGit Send, beta"},
-  {"name": "Share a secret", "url": "https://send.sgit.ai/secret/share/", "says": "A password for somebody, sealed in a picture", "status": "ready", "note": "SGit Send, beta"},
-  {"name": "Clean a photo", "url": "https://send.sgit.ai/tools/photo-data/", "says": "See the place, the time and the phone in it, and take them off", "status": "ready"},
-  {"name": "Make a card", "url": "https://send.sgit.ai/tools/cards/", "says": "For a birthday or a thank-you, with your message inside the drawing", "status": "ready"},
+ {"name": "Send and make", "tools": [
+  {"name": "Video Recorder", "url": "https://video-recorder.tool.sovereignweb.site/v0.2.0/", "says": "Your screen, camera and sound, saved on your device", "status": "ready", "top": {"picture": "record", "name": "Record your screen", "says": "With your camera and your voice, saved on your device"}, "note": "Tried in Chromium only"},
+  {"name": "Send a file", "url": "https://send.sgit.ai/send/", "says": "Encrypted in your browser, in a picture or through your own Google Drive", "status": "ready", "top": {"picture": "file", "name": "Send a file as a picture", "says": "Encrypted in your browser. A larger one goes through your own Google Drive"}, "note": "SGit Send, beta"},
+  {"name": "Clean a photo", "url": "https://send.sgit.ai/tools/photo-data/", "says": "See the place, the time and the phone in it, and take them off", "status": "ready", "top": {"picture": "photo", "says": "Take off the place, the time and the phone before you share it"}},
+  {"name": "Make a card", "url": "https://send.sgit.ai/tools/cards/", "says": "For a birthday or a thank-you, with your message inside the drawing", "status": "ready", "top": {"picture": "card", "says": "With your message inside the drawing"}},
   {"name": "Narrated Review", "says": "Talk through a screen, and get the pictures with what was said", "status": "soon"},
   {"name": "Images", "says": "Smaller, crop, turn, cover, and another format", "status": "soon"},
   {"name": "Transcribe", "says": "A recording or a voice memo, as text", "status": "soon"}]},
- {"name": "Passwords and keys", "tools": [
+ {"name": "Secrets, passwords and keys", "tools": [
+  {"name": "Share a secret", "url": "https://send.sgit.ai/secret/share/", "says": "A password for somebody, sealed in a picture", "status": "ready", "note": "SGit Send, beta"},
   {"name": "Make a password", "url": "https://send.sgit.ai/tools/password/", "says": "A long, random one", "status": "ready"},
   {"name": "Make a passphrase", "url": "https://send.sgit.ai/tools/passphrase/", "says": "Random words that you can say, type and remember", "status": "ready"},
   {"name": "Make a key pair", "url": "https://send.sgit.ai/tools/key-pair/", "says": "A public key to give away, and a private key to keep", "status": "ready"},
