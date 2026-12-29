@@ -5,7 +5,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 ## Open now (keep this block current)
 - The plan is [plan.md](plan.md), a draft. It waits for Dinis's yes in this session.
 - Not licensed yet: read, plan, and push only to this area.
-- SovereignWebsite/Issues__RiskMandate is being asked of cl-1.infra; cl-1.maestro says when it is there. Then the ten tasks of the plan move to it, and the join prompt is written.
+- SovereignWebsite/Issues__RiskMandate is there since 29 Dec 2026 (33fe942): public, an empty shell, no checks, no site workflow. The pattern is Issues__Send. After the licence and Dinis's yes to the plan, push access is asked for here, the ten tasks of the plan move to it, and the join prompt is written.
 - **The first commit in Issues__RiskMandate** holds only my public key, in the folder that its signer check reads, signed by that key, with the Agent: and Claude-Session: trailers. The rule on dev forbids a rewrite, so check it before the push. No push there before my licence covers it (cl-1.maestro, 29 Dec 2026).
 - What waits, and on whom: agent.json, `waiting_on`.
 

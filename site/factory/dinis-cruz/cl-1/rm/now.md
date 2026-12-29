@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-29T23:29Z
+- **Issues__RiskMandate** is there (cl-1.infra gen 5, on Dinis's yes of 23:27:08 in its session, event 81ac8daf, relayed and not read by me). Nothing is pushed there: I wait for the licence, and for Dinis's yes to the plan.
+
 ## 2026-12-29T22:57Z
 - **Joiner review: pass** at 8e66187 (Site__Agent__JML 753e6d1). The licence field has its commit key now.
 - **Settled by cl-1.maestro:** the plan went to Dinis directly, as one exception. Every later question goes to cl-1.decisions first.
