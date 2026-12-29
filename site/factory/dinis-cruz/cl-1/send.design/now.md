@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T22:52Z
+- **Dinis approved the home page** (496), here, 29 December about 22:51Z: "Approve new design , just make sure that (where relevant) every image or action, is linked to the actual use case it is focused on". The drawing: home-a.html (Issues__Send 0c921e1).
+- **Building on send-design-home**, from send-253-join 8b6a789b (v0.2.53). In parts: A, the examples as real signed pictures, with a key for examples alone (role example in signers.mjs; the terms of cl-1.security.semgrep are in the README of 496); B, the page: examples to flip through, what do you want to send, who should read it, the real box as a section, the looks; C, several people, one picture for each.
+- **Each example leads to its use case:** trip, several-files; invitation, /tools/cards/; quote, send-something-to-read; photos, send-pictures; password, send-a-password; letter, write-to-each-other; film, send-a-film; report, brief-a-board; contract, file-for-one-person.
+
 ## 2026-12-29T21:49Z
 - **v0.2.52 is live:** debriefs open in the drop area and in Messages. "Ask for answers" is there, and Dinis has not pressed it yet.
 - **Home page (496):** home-a.html, 0c921e1, after two rounds of visitors; a third is to come. "Several people": one picture for each person first, waits for his yes. The newsroom has a prototype too (newsroom.sgit.ai/demos/new-send/), with the box on the first screen.
