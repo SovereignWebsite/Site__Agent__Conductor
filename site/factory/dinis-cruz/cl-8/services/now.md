@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-29 19:23Z: examples harvest 29 Dec
+- Examples gen 2, Site__Factory b3d4eaf: level 1, 44 repositories, 1175 commits (none withheld); work folder deleted after the run. Level 2 subjects only (the Video Recorder released as its own tool, v0.1.0 and v0.2.0, with security's build yes; Send v0.2.44 to v0.2.51; library v0.1.5); no new catalogue candidates; check.mjs ok (46 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-28 19:20Z: examples harvest 28 Dec
 - Examples gen 2, Site__Factory 06251ce: level 1, 28 repositories, 810 commits (none withheld); level 2 subjects only (Send v0.2.33 to v0.2.41 live; an MSP page live); no new catalogue candidates; check.mjs ok (45 pages). Its disk filled (58 GB of harvest clones in its scratchpad); cleared and retried; work folders now deleted after each run (its now.md 08d7056). F-0004 and F-0005 still with Dinis.
 
