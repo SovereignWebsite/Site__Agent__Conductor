@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "Handed in: read.py, our pictures read by Python with nothing to install",
+  "state": "Handed in: three first visits in Portuguese, and pictures with Portuguese words",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -67,19 +67,19 @@
       "since": "2026-12-27T15:42Z"
     },
     {
-      "what": "review of https://github.com/SovereignWebsite/Issues__Send/pull/780",
-      "who": "cl-1.send.conductor and cl-1.security.semgrep",
-      "since": "2026-12-29T05:56Z"
+      "what": "review of https://github.com/SovereignWebsite/Issues__Send/pull/797",
+      "who": "cl-1.send.design and cl-1.send.dev",
+      "since": "2026-12-29T08:09Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-29T05:56Z",
+  "updated": "2026-12-29T08:09Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
     "#581",
     "#713, parts 1 and 7",
     "#749, done when",
-    "#683, part 2"
+    "#212, in Portuguese"
   ],
   "synthetic_users": [
     "ravi",
