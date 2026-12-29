@@ -51,8 +51,13 @@ change(kit / 'manifest-loader/manifest-loader.js', "  if (path.startsWith('http'
 page = rec / 'index.html'
 change(page, '  <script type="module" src="https://dev.sgraph.ai/_common/js/components/sg-site-header/v1/v1.0/v1.0.6/sg-site-header.js"></script>\n', f'  <script type="importmap">{{"imports": {{"kit/": "{KIT}"}}}}</script>\n')
 cut(page, '  <sg-site-header site="Send">', '\n  <div id="layout-wrap"'); change(page, '<body>\n', '<body>\n  <header class="tool-top"><h1>Video Recorder</h1><p>Records the screen, the camera and sound in this browser.</p></header>\n')
+change(page, '<div id="layout-wrap" style="flex:1;overflow:hidden;display:flex;flex-direction:column;"></div>', '<main id="layout-wrap" style="flex:1;overflow:hidden;display:flex;flex-direction:column;"></main>')          # a page has one main part, for a screen reader
 change(page, '<title>Video Recorder — tools.sgraph.ai</title>', '<title>Video Recorder: screen, camera and sound, in your browser</title>')
 change(page, '    body { display: flex; flex-direction: column; }\n', '    body { display: flex; flex-direction: column; }\n    .tool-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 8px 16px; }\n    .tool-top h1 { font-size: 18px; margin: 0; }\n    .tool-top p { font-size: 13px; margin: 0; color: #a9b4c4; }\n')
+TITLE, ABOUT, AT = 'Video Recorder: screen, camera and sound, in your browser', 'Records the screen, the camera and sound in this browser, in nine ways, and saves the film on your device.', 'https://video-recorder.tool.sovereignweb.site/'
+tags = [('name', 'description', ABOUT), *(('property', 'og:' + k, v) for k, v in (('type', 'website'), ('site_name', 'Video Recorder'), ('locale', 'en_GB'), ('url', f'{AT}{VERSION}/'), ('title', TITLE), ('description', ABOUT), ('image', f'{AT}assets/share/card-1200x630.jpg'), ('image:type', 'image/jpeg'), ('image:width', '1200'), ('image:height', '630'), ('image:alt', 'Video Recorder'))),
+        *(('name', 'twitter:' + k, v) for k, v in (('card', 'summary_large_image'), ('title', TITLE), ('description', ABOUT), ('image', f'{AT}assets/share/card-1200x630.jpg')))]
+change(page, '</title>\n', '</title>\n' + ''.join(f'  <meta {a}="{k}" content="{v}">\n' for a, k, v in tags))
 tab = rec / 'ui/ui-recording-tab.js'
 cut(tab, "import { sendToPublisher } ", '\n'); change(tab, "import { sendToYouTubeEditor } from '../../youtube-editor/handoff/sg-youtube-handoff.js';\n", ''); change(tab, "save-sg-send.js';\n\n", "save-sg-send.js';\n")
 cut(tab, '                <div class="rec-tab__section">\n                    <div class="rec-tab__section-title">Publish</div>', '            </div>\n        </div>\n    `;')

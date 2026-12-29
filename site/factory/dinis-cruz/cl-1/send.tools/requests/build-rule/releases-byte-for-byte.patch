@@ -1,0 +1,44 @@
+diff --git a/.github/ci/axe.mjs b/.github/ci/axe.mjs
+index 523c01e..8b6850f 100644
+--- a/.github/ci/axe.mjs
++++ b/.github/ci/axe.mjs
+@@ -11,7 +11,7 @@ const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascrip
+ const server = createServer((q, r) => { let f = join(dir, decodeURI(q.url.split('?')[0])); if (existsSync(f) && statSync(f).isDirectory()) f = join(f, 'index.html'); if (!existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': TYPES[extname(f)] || 'application/octet-stream' }); r.end(readFileSync(f)); });
+ await new Promise((ok) => server.listen(0, ok)); const base = `http://127.0.0.1:${server.address().port}`;
+ const paths = [];
+-const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html') && !/<meta\s+http-equiv="refresh"/i.test(readFileSync(p, 'utf8'))) { const rel = '/' + p.slice(dir.length).replace(/^[\\/]+/, '').split(/[\\/]/).join('/'); paths.push(rel.endsWith('/index.html') ? rel.slice(0, -'index.html'.length) : rel === '/index.html' ? '/' : rel); } } };
++const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html') && /<html\b/i.test(readFileSync(p, 'utf8')) && !/<meta\s+http-equiv="refresh"/i.test(readFileSync(p, 'utf8'))) { const rel = '/' + p.slice(dir.length).replace(/^[\\/]+/, '').split(/[\\/]/).join('/'); paths.push(rel.endsWith('/index.html') ? rel.slice(0, -'index.html'.length) : rel === '/index.html' ? '/' : rel); } } };
+ walk(dir);
+ const b = await chromium.launch(); const rows = []; let bad = 0;
+ for (const p of [...new Set(paths)].sort((a, b) => (a === '/' ? -1 : b === '/' ? 1 : a.localeCompare(b)))) {
+diff --git a/.github/ci/build.mjs b/.github/ci/build.mjs
+index 581a658..4820a05 100644
+--- a/.github/ci/build.mjs
++++ b/.github/ci/build.mjs
+@@ -91,4 +91,13 @@ walk('_site');
+ // a site without it builds as before. cl-1.google.conductor, Site__Template__Health-Check 32e5b42, 13 Dec 2026.
+ const stamper = resolve('tools/stamp-assets.mjs');
+ const stamped = existsSync(stamper) ? (await import(pathToFileURL(stamper).href)).stampAssets('_site') : null;
++// A release, a folder such as v0.1.0/ with its files.json ({ sha256: { file: hash } }), is never changed: websites pin it by its hashes. So it goes out byte for byte, without
++// the bar, the chip and ?v=, and the build stops when a file is not the one in the list, or is not in it.
++let releases = 0;
++const release = (d) => { for (const x of readdirSync(d, { withFileTypes: true })) if (x.isDirectory()) { const p = join(d, x.name); if (!/^v\d+\.\d+\.\d+$/.test(x.name) || !existsSync(join(p, 'files.json'))) { release(p); continue; }
++  const to = join('_site', p.slice('site'.length)), want = JSON.parse(readFileSync(join(p, 'files.json'), 'utf8')).sha256; rmSync(to, { recursive: true, force: true }); cpSync(p, to, { recursive: true });
++  const got = readdirSync(to, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => join(f.parentPath, f.name).slice(to.length + 1)).filter((f) => f !== 'files.json');
++  const bad = [...new Set([...got, ...Object.keys(want)])].filter((f) => !existsSync(join(to, f)) || createHash('sha256').update(readFileSync(join(to, f))).digest('hex') !== want[f]);
++  if (bad.length) { console.error(`::error::${p}: a release never changes, and these are not as in its files.json: ${bad.join(', ')}`); process.exit(1); } releases++; } };
++release('site'); if (releases) console.log(`releases, byte for byte: ${releases}`);
+ console.log(`built _site: ${version} · ${commit} · ${date}, chip and top bar on ${n} pages, ${changes.length} changes${stamped ? `, assets ?v=${stamped.id}` : ''}`);
+diff --git a/.github/ci/share-check.mjs b/.github/ci/share-check.mjs
+index d326d9f..02a991e 100644
+--- a/.github/ci/share-check.mjs
++++ b/.github/ci/share-check.mjs
+@@ -11,7 +11,7 @@ const NEED = ['og:title', 'og:description', 'og:url', 'og:type', 'og:site_name',
+ // The seed's own neutral card: allowed so a new site deploys, but the site's agent replaces it with the owner's.
+ const SEED_CARD = 'sovereignwebsite-seed-card'; // a JPEG comment in the seed's card
+ const errors = [], notes = [];
+-const pages = []; const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html')) pages.push(p); } };
++const pages = []; const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.html') && /<html\b/i.test(readFileSync(p, 'utf8'))) pages.push(p); } };
+ walk(dir);
+ const meta = (h, k) => { const m = h.match(new RegExp(`<meta\\s+(?:property|name)="${k.replace(/[.:]/g, '\\$&')}"\\s+content="([^"]*)"`, 'i')); return m ? m[1] : null; };
+ function jpegSize(b) {

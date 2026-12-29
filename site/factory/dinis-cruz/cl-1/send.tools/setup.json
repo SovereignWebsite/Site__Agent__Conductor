@@ -19,7 +19,7 @@
     "confirmed_here": "not yet"
   },
   "lane": {
-    "does": "Every page under /tools/ of send.sgit.ai, of today and to come; the list of #821; the picture tools; a picture that holds files (#822); the issues of the tools.",
+    "does": "Every page under /tools/ of send.sgit.ai, of today and to come; the list of #821; the picture tools; a picture that holds files (#822); the issues of the tools. And the six repositories Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM and Narrated-Review, into which the tools of SGraph-AI__Tools move.",
     "does_not": [
       "how a tool page looks, and the menu: cl-1.send.design",
       "keys, encryption and servers, and the code that the key tools share: cl-1.send.dev",
@@ -60,6 +60,84 @@
       "access": "public, cloned for reading; not attached",
       "push_needed": "after the licence: issues, comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.tools/. Never a push to its branch",
       "checked": "8f134acf859d"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Kit",
+      "branch": "dev",
+      "role": "a tool of its own, published as fixed versions",
+      "access": "public; not attached",
+      "push_needed": "yes, dev only, after the licence covers it",
+      "basis": {
+        "words": "Create all six",
+        "who": "Dinis Cruz, in this session",
+        "when": "2026-12-29T14:49:06Z",
+        "event": "a6056008-5245-479e-9d2e-264c021c2d51"
+      }
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Video-Recorder",
+      "branch": "dev",
+      "role": "a tool of its own, published as fixed versions",
+      "access": "public; not attached",
+      "push_needed": "yes, dev only, after the licence covers it",
+      "basis": {
+        "words": "Create all six",
+        "who": "Dinis Cruz, in this session",
+        "when": "2026-12-29T14:49:06Z",
+        "event": "a6056008-5245-479e-9d2e-264c021c2d51"
+      }
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Images",
+      "branch": "dev",
+      "role": "a tool of its own, published as fixed versions",
+      "access": "public; not attached",
+      "push_needed": "yes, dev only, after the licence covers it",
+      "basis": {
+        "words": "Create all six",
+        "who": "Dinis Cruz, in this session",
+        "when": "2026-12-29T14:49:06Z",
+        "event": "a6056008-5245-479e-9d2e-264c021c2d51"
+      }
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Transcribe",
+      "branch": "dev",
+      "role": "a tool of its own, published as fixed versions",
+      "access": "public; not attached",
+      "push_needed": "yes, dev only, after the licence covers it",
+      "basis": {
+        "words": "Create all six",
+        "who": "Dinis Cruz, in this session",
+        "when": "2026-12-29T14:49:06Z",
+        "event": "a6056008-5245-479e-9d2e-264c021c2d51"
+      }
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__LLM",
+      "branch": "dev",
+      "role": "a tool of its own, published as fixed versions",
+      "access": "public; not attached",
+      "push_needed": "yes, dev only, after the licence covers it",
+      "basis": {
+        "words": "Create all six",
+        "who": "Dinis Cruz, in this session",
+        "when": "2026-12-29T14:49:06Z",
+        "event": "a6056008-5245-479e-9d2e-264c021c2d51"
+      }
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Narrated-Review",
+      "branch": "dev",
+      "role": "a tool of its own, published as fixed versions",
+      "access": "public; not attached",
+      "push_needed": "yes, dev only, after the licence covers it",
+      "basis": {
+        "words": "Create all six",
+        "who": "Dinis Cruz, in this session",
+        "when": "2026-12-29T14:49:06Z",
+        "event": "a6056008-5245-479e-9d2e-264c021c2d51"
+      }
     }
   ],
   "key": {
@@ -116,7 +194,7 @@
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
-  "updated_at": "2026-12-29T13:56Z",
+  "updated_at": "2026-12-29T15:20Z",
   "title": "🟢 the list of tools 🧰 cl-1.send.tools@dinis (gen 1)",
   "reviews": {
     "jml": "pass at ebb4aaa (Site__Agent__JML b03a1ab); all conditions met (42a6a59)"

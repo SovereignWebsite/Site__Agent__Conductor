@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no amount for this session (2026-12-29T13:32Z); paid tools: none; sessions started: none.
 
+## 2026-12-29T15:20Z
+- **The six repositories are there** (cl-1.infra, on the word of Dinis in its session; IaC fe5e200). Each address answers.
+- **Found before the first push:** the common build writes into released files (7 of 18 of Kit, 19 of 42 of the recorder), so their SHA-256 would be wrong. A rule for infra, tried in both: requests/build-rule/releases-byte-for-byte.patch. With it both pass tools/check.sh, and a changed release stops the build.
+- **Waiting:** that rule; the licence, or the word of Dinis, for the first push.
+
 ## 2026-12-29T15:11Z
 - **The move of the recorder is ready and tried here:** first-files/move.py makes Kit v0.1.0 and Video-Recorder v0.1.0; 10 of 10 tests on two addresses of this machine. The buttons "Publish" and "YouTube Editor" are out, on the word of Dinis. Only the repositories are missing.
 

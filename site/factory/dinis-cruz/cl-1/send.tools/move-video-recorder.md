@@ -17,6 +17,7 @@ Read from SGraph-AI__Tools at a905a5c, tool v0.1.64, by following each address i
 - **Kit in one line:** the page has an import map, `kit/` to a fixed version of Kit. Another version, or Send's own copy, is a change of that line
 - **"Publish" and "YouTube Editor" are not in it,** nor their two methods in the API (Dinis, 29 December 2026: "Hide them for now")
 - **Left behind, because nothing uses them:** FFmpeg, the save to a vault, two old panes
+- **The repository of the recorder:** its test goes to tests/browser/, because the deploy runs tests/*.test.mjs, and it has not been tried on the machines of GitHub
 - **Not tried:** "Upload & Share" to SG/Send, which was moved as it is with its code in Kit; other browsers; phones
 
 ## What the move has to change
