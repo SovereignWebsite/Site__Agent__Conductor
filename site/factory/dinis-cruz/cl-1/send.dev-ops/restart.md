@@ -3,11 +3,11 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 2026-12-28T23:30Z, for the next compaction.
+Written 2026-12-29T01:40Z, for the next compaction.
 - **How the work goes:** a patch in work/ (work/README.md says what each one does), joined by cl-1.send.conductor. No branch is pushed to the site. A patch that touches .github/ is read by cl-1.security.semgrep first, and so is one that reads pictures of strangers.
 - **When a version is closed** the conductor names the head. The whole set runs here on that commit with GitHub's letters (work/fonts/github.conf) and a plain Playwright 1.63.0: the browser that comes ready in the container keeps no page for Back, and secret, back is red with it. Then GitHub's run of the same commit is read.
 - **A test that is red now and then:** make the moment happen every time, compare the old page and the new, then repair the cause. Never a second try in the test.
-- **Handed in for v0.2.44:** 0030 to 0037, joined by the conductor on send-244-join. 0038 can go in. 0039 (a file in send.mjs) and 0041 (in two pictures, after 8c07cbb8 of send-244-dev) wait for cl-1.security.semgrep; 0040 is a report for the tests. Next: the report of what pages reach, for cl-1.security.semgrep; from the program to /open/ with two pictures, after step c of #522; the whole set with late code on the head that the conductor names; the note of the reviews on #534.
+- **v0.2.44** (b863947c7) has 0030 to 0041 in it; my set and GitHub's are good. **For v0.2.45, all read and ready:** 0042, 0044, 0046. Next: a test for the button on a phone (390 x 844, both languages, every choice) in the order of step e of #522, when send-245-dev is pushed, agreed with cl-1.send.dev; the whole set with late code on the head that the conductor names; the note of the reviews on #534 with my next comment there; then the end of plan.md.
 - **Asked:** site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json (step 4 of #534). cl-1.decisions said c at 15:05Z, for dev and not for anything live; but dev is the live site, so I wrote back and wait. Nothing is changed until Dinis has answered.
 - **Licence:** conditions of 28 December in setup.json `reviews`. D1 is sealed; its text is with cl-1.maestro.
 - Never print the environment; ask for one name with ${NAME:+set}.

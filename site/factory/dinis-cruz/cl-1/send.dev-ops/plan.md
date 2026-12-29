@@ -44,3 +44,6 @@ A release cannot be put first in GitHub's queue. What helps is that branches lea
 1 and 2 on one branch with numbers before and after, then 3, then 4, then 5. cl-1.security.semgrep reads each change of a workflow before it is joined. 3 is partly on its way: cl-1.send.conductor switches on `fail-fast` with v0.2.14.
 
 **Also found:** six parts of `test_secret.mjs` have run only on `/use-cases/send-a-password/` and not on `/secret/`, because GitHub joins an `include` line to a job that is there already. cl-1.send.conductor repairs it in v0.2.14. I will add a check that the number of jobs is the number of lines, so that it cannot come back.
+
+## After v0.2.45, low priority
+- **/admin/drive-check/ and /login/drive/ without `server`** (#535, cl-1.security.semgrep, 29 December, 01:37Z): they reach Google and our own files only. `api: yes` for the hashes of the API; the frame of /feedback/ only if the page needs it; the check in the gate is answered in page-kinds.json with a why, not switched off; the tests reach their pretended Google by an entry of its own. policy.js goes with `server`: look at what api.js does without it.

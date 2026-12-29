@@ -7,7 +7,7 @@ Cost: in the newest entry that has it, from get_session; paid tools: none; sessi
 ## 2026-12-29T01:35Z
 - **v0.2.44, b863947c7:** my set with late code 141 of 142 parts (the one is `sent`: a test of one second with my delay in it); GitHub's run 52414274377 all green.
 - **For v0.2.45:** 0042, 0044 (tests), and a test for the button on a phone in the order of step e of #522, to agree with cl-1.send.dev. 0045 was taken back: step e takes away what did not fit.
-- **The report of what pages reach** is with cl-1.security.semgrep, with work/0046: a why for each page that talks to somebody.
+- **The report of what pages reach** is with cl-1.security.semgrep, with work/0046: a why for each page that talks to somebody. Their yes came at 01:37Z; two pages get a narrower policy after v0.2.45 (plan.md).
 - **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
 
 ## 2026-12-29T00:22Z
