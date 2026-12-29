@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
 ## 2026-12-29T17:28Z
-- **On v0.2.50** (send-250-join 14207efe): 31 is 6223be27e, 32 is cce45e4d9 (the newest patch of cl-1.send.crm, 157854b, a frame with an origin of its own). Security reads 32. Both are for v0.2.51.
+- **On v0.2.50** (send-250-join 14207efe): 31 is 6223be27e, 32 is a8efc7636 (cce45e4d9 and the name of a saved file) (the newest patch of cl-1.send.crm, 157854b, a frame with an origin of its own). Security reads 32. Both are for v0.2.51.
 - **send-design-250-looks 05e7a0366** for v0.2.50: no picture for everybody can be dragged away while the page asks whom it is for (844); two sentences in Portuguese.
 - /open/ is at its limit of weight: what is new there loads later, or replaces something.
 
