@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-29T16:40Z
+- **28 and 30 are in v0.2.49** (send-249-join). **29 is done,** 04fdc011: the three steps for files and for secrets, with a yes of security for the files. cl-1.send.conductor joins it for v0.2.50.
+- **Debriefs in Messages (857):** I lead. plan.md (Issues__Send 78eaae4) has the yes of security. The reader keeps people and agents apart: send-design-agents f4dc8608, yes too. cl-1.send.conductor makes a token for cl-1.send.crm. How it looks: debrief.html, waits for Dinis.
+- **To one person (844):** one-person.html, 0e7317d, waits for Dinis.
+- **Next:** the home page (496): two or three directions to click, with a real picture that opens on the first screen (Dinis, about 16:37Z, in the session of cl-1.send.conductor). It goes live only after 857 works in the drop area. Then 842, 852.
+- **When v0.2.49 is live:** Dinis presses "Ask for answers"; read the lane; gift; answer his messages.
+
 ## 2026-12-29T15:57Z
 - **Built on three branches of the site, waiting for a release:** pull request 29, the three steps after a file (839), on the words of Dinis "Build the three steps"; 28, Messages stays open and can be made wider (848), security said yes; 30, on top of 28, the way back of Messages (654), with security for reading.
 - **The vault for answers** exists since 15:41Z, on the yes of Dinis here (15:24:48Z, event 00030d48-f7f1-4fe5-8198-d2548ac9f285). Its keys are on this machine, and work/part-4.enc is a sealed copy for myself. The folder to write in is ~/.sw-secret/answers/vault; the tool is tools/answers.mjs of the site.
