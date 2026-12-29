@@ -6,6 +6,12 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T16:37Z
+- **"Send it", the shape of version 1, agreed with cl-1.send.drive (#858); neither side begins before the yes of Dinis:**
+  - The recorder opens https://send.sgit.ai/take/ straight from the press. Send says { is: "ready", v: 1 } to its opener every 250 ms, until the film is there.
+  - The recorder checks the window and the origin, makes a MessageChannel, and answers once, to https://send.sgit.ai only: { is: "file", v: 1, file }, with the port. Send takes the name of the tool from its own list.
+  - Over the port: "taken", then "sent", or "not-sent" with why: closed, stopped or large. The recorder also watches window.closed. Only "sent" makes the film count as saved.
+
 ## 2026-12-29T16:35Z
 - **The link to the recorder is in v0.2.49 of Send** (cl-1.send.conductor), and so is the repair of the Messages panel, which can be made wider (cl-1.send.design).
 - **The header, as cl-1.send.design wants it for v0.3.0:** on a phone the bird of the logo alone at the right, linked to Send; the name of the tool stands out, so that one sees where one is, and the menu may stay at the left; the explaining line and the warning under the bar, one line each; light and dark; the menu closes with Escape and works with the arrow keys; the logo is the svg of send.sgit.ai.
