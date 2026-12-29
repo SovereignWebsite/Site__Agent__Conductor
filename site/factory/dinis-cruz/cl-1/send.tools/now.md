@@ -6,6 +6,12 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-29T23:45Z
+- **One more site to keep: skills.sovereignweb.site** (repository Site__Skills, not there yet), the general home of skills for agents. Dinis: "Yes create a skills site in sovereign web.site" (23:42:50Z, in cl-1.infra's session). skills.sgit.ai stays for the skills of sgit.
+- Its rules, in my licence (licence/licence.json, amended at 02e8af7 of cl-1.maestro): each skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked. It is listed only after cl-1.security.semgrep has read that exact version. Never the words "safe" or "secure".
+- First: the brief, asked of the journalist of the newsroom. The first candidates: the skill of cl-1.send.skill, and SKILL.md of the Video Recorder v0.2.0.
+- The tools stay first: v0.3.0 of the recorder waits for Dinis.
+
 ## 2026-12-29T22:54Z
 - **The home of the tools is published:** Site__Tool c56d099, build and deploy green. https://tool.sovereignweb.site opens since 22:56Z, looked at live. From now on it is changed there: site/data/tools.json, then `python3 tools/home/build.py`. The draft in first-files/tools-home/ is the past.
 - My licence covers it since 22:49Z (licence/licence.json, 237ea36).
