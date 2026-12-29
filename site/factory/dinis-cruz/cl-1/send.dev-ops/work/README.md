@@ -227,6 +227,12 @@ The test that takes the place of 0045: at 390 x 844, on / and /pt/, with every c
 
 Only tests. `assert.equal(await page.$('…'), null)` writes out the whole element of Playwright when it fails: 13 GB here, and the run was killed with no word about the fault. The three places that had it count now.
 
+0048 and 0049 are in v0.2.45 (93af234a2).
+
+`0050-The-test-of-the-links-in-Portuguese-waits-for-the-me.patch`, for v0.2.46, on 93af234a2. sha256 5abc26315b8897cae2cfebef95c896c5a6813298f50d39c75e0f0b9821f973e6
+
+Only a test. It read the message for a friend 400 ms after the page, and the message comes when the Send API is there. With that code 1.5 seconds late: old red, new green.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

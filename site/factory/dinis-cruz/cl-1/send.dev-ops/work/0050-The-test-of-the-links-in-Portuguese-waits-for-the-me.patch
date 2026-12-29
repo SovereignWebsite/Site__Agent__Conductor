@@ -1,0 +1,29 @@
+From f97b51bf0fa6cbad54e47c7a59fb32bb15ff3f6d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 04:26:15 +0000
+Subject: [PATCH] The test of the links in Portuguese waits for the message
+ before it reads it
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_lang.mjs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/tests/test_lang.mjs b/tests/test_lang.mjs
+index c9b8472a4..14cd69f02 100644
+--- a/tests/test_lang.mjs
++++ b/tests/test_lang.mjs
+@@ -158,7 +158,7 @@ test('a page with an address of its own: whole without JavaScript too, its links
+ test('a link that the code of a Portuguese page makes leads to the Portuguese page, also in a browser in English, and so does the message that asks a friend for a key (Issues__Send #291)', { skip: skip('way') }, async () => {
+     const EN = { ...PT, locale: 'en-GB' }, ready = page => page.waitForFunction(() => document.documentElement.lang === 'pt-PT' && globalThis.sgWords, null, { timeout: WAIT }).then(() => page.waitForTimeout(400))
+     const v = await visitor(EN), { page } = v; await go(page, '/pt/use-cases/for-one-person/'); await ready(page)
+-    const asks = await page.inputValue('#ask-text'); assert.ok(asks.includes(`${origin}/pt/keys/`) && !asks.includes(`${origin}/keys/`), asks)
++    await page.waitForFunction(() => document.querySelector('#ask-text')?.value, null, { timeout: WAIT }); const asks = await page.inputValue('#ask-text'); assert.ok(asks.includes(`${origin}/pt/keys/`) && !asks.includes(`${origin}/keys/`), asks)
+     assert.equal(await page.getAttribute('#secret-text', 'placeholder'), pt('Type or paste a password'))
+     await go(page, '/pt/send/'); await page.waitForFunction(() => document.querySelector('#vault-pick')?.options.length > 0, null, { timeout: WAIT }); await ready(page); assert.equal((await page.textContent('#vault-pick option[value=new]')).trim(), pt('a new vault'))
+     await go(page, '/pt/keys/'); await ready(page); await page.click('#make-key'); await page.waitForSelector('#get-theirs a', { timeout: WAIT }); assert.equal(await page.getAttribute('#get-theirs a', 'href'), '/pt/contacts/')
+-- 
+2.43.0
+

@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T04:30Z
+- **v0.2.45, head 93af234a2:** nothing against it from here. GitHub's run 52443055590 is green; the 24 cuts of the connection all end well; the parts that the difference touches, with late code, 25 of 26. The whole set with late code on 4a6d9f8a6: 139 of 142; two of the three were repaired in 1aab07095, the third is `sent` (a test of one second).
+- **For v0.2.46:** 0050 (a test that looked too early).
+- **Next:** the new rule for names in the five programs, after the table of cl-1.send.dev; the live site when v0.2.45 is out.
+- **Waiting:** Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-29T03:50Z
 - **v0.2.45, head 4a6d9f8a6:** the whole set with late code runs. /open/ with the connection cut at 24 places: one fault, "Ready" too early; repaired in work/0048.
 - **work/0049:** a way of writing a test that ate 13 GB when it failed.
