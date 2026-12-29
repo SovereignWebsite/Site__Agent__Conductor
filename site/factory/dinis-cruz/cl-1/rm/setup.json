@@ -1,0 +1,110 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.rm.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+  },
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/starts/2026-12-29__cl-1.rm.conductor-gen1.md (read at 208517c)",
+  "started_at": "2026-12-29T22:48:24Z",
+  "basis": [
+    {
+      "words": "can you create a new team and multi-account team, actually? ... for risk mandate, because I would like to completely redo the risk mandate",
+      "who": "Dinis Cruz",
+      "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+      "when": "2026-12-29T22:44:38Z",
+      "event": "bbd6c118-820c-8148-9723-387b2af660ae",
+      "seen": "read at source by this session with get_event, 29 Dec 2026"
+    },
+    {
+      "words": "You can start with cl-1.rm.conductor",
+      "who": "Dinis Cruz",
+      "where": "the same session",
+      "when": "2026-12-29T22:45:11Z",
+      "event": "639855c6-b517-8d0d-aab8-9505c6da62a0",
+      "seen": "read at source by this session with get_event, 29 Dec 2026"
+    }
+  ],
+  "lane": "Conductor of the RiskMandate cell: the plan, the tasks, the assessment of the behaviour policies, and the policy in a picture as what is sent.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.maestro@dinis (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/rm/",
+    "access": "push (session source)",
+    "key_commit": "da36617"
+  },
+  "working_repositories": [
+    {
+      "repo": "Risk-Mandate/riskmandate.ai",
+      "branch": "dev",
+      "role": "source of the live site",
+      "access": "read (public clone)",
+      "push_needed": false,
+      "checked": "0ca5891, 29 Dec 2026"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "role": "the infrastructure to reuse",
+      "access": "read (public clone)",
+      "push_needed": false,
+      "checked": "00f8770, 29 Dec 2026"
+    },
+    {
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+      "branch": "dev",
+      "role": "earlier delivery, led by cl-2.f-0044.conductor",
+      "access": "read (public clone)",
+      "push_needed": false,
+      "checked": "4ed30ce, 29 Dec 2026"
+    }
+  ],
+  "planned_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__RiskMandate",
+      "status": "asked of cl-1.infra by cl-1.maestro; not there yet"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.rm.conductor.json",
+    "commit": "da36617",
+    "signing_fingerprint": "sha256:e4582bd09c61b5f7",
+    "note": "A session key: it ends with this session."
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (session, messages, add_repo)"
+    ],
+    "present_not_used": [
+      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
+      "Google Drive connector",
+      "Claude Docs connector",
+      "Claude artifacts connector",
+      "Higgsfield connector"
+    ],
+    "rule": "by name only; never printed or in Git; any use needs the yes of Dinis in this session. The environment was not listed."
+  },
+  "wake": {
+    "schedule": "none",
+    "how": "by message, or by Dinis"
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote in this session and the yes of Dinis before any paid tool, new service or new session",
+    "cost_line": "now.md, from get_session"
+  },
+  "recycle": {
+    "mode": "compact, do not recycle: a new generation only for a broken session or on the word of Dinis",
+    "handover_file": "restart.md"
+  },
+  "title": "🟢 ⏳ 🎻 cl-1.rm.conductor@dinis (gen 1)"
+}

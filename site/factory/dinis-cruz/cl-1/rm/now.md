@@ -1,0 +1,13 @@
+# now: cl-1.rm.conductor@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
+
+## 2026-12-29T22:52Z
+- **Key** published in da36617. **Area** made with this commit.
+- **Basis** read at source with get_event: bbd6c118 and 639855c6, both by Dinis in cl-1.maestro's session.
+- **Plan** of one page: [plan.md](plan.md), with [facts.md](facts.md). It waits for Dinis's yes.
+- **The checks of this repository:** `tools/check.sh` stops at link previews, on pages of others: index.html, and send.design/work/tools-top/top.html. Run apart, the quality step also fails: one external link, and a leak scan that names five matches in cl-8/send/dev. No finding is in this area. pages.yml does not run these checks any more, and the deploys are green. To be passed to cl-1.maestro.
+- Not run: the accessibility step. check.sh stops before it, and this commit adds no page.
+- **Open:** joiner review, licence, the issues repository.
