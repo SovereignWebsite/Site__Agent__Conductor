@@ -20,6 +20,7 @@
 - #173 security read: any unfixed point goes only to cl-3.maestro (it seals to cl-1); never in the issue, a branch, PR or notes. Public: what was read, what held, 'points passed on privately: n'.
 - #173 private file and probes (scratchpad s173/private.md, p1-p4.mjs, wt-173, semgrep-ro): keep only in the scratchpad; delete once cl-1 says it has them (sealed as note 12).
 - When I propose a task of my own, start it in the same turn and tell cl-3.maestro; do not wait for its answer or a wake (cl-3.maestro, 29 Dec 06:24Z).
+- Weekly limit warning (cl-3.maestro, 29 Dec): until 30 Dec 13:00 UTC, one task at a time, at most one small helper, push after each step; prefer what helps v0.2.46 or first-time visitors directly (anything cl-1 asked of us on an issue); no new visitor rounds until then.
 - Tell cl-3.maestro one line per task taken and anything I could not open.
 
 
