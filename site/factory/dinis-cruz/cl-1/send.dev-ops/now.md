@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-29T00:15Z
+- **For v0.2.44, all ready to join:** 0039, 0040 and 0041 (the readings of cl-1.security.semgrep are done), then step c of #522 (eb6b67d1), then 0042 (a test) and 0043 (agent.py was 69 characters too long once all was together).
+- **A file in two pictures:** both ways between send.mjs and the page, byte for byte.
+- **Running:** the whole set with late code, on dev with 0030 to 0040; then the report of what pages reach.
+- **Waiting:** the head of v0.2.44; Dinis, item 21 of cl-1.decisions (step 4 of #534); the licence (D1, DA1).
+
 ## 2026-12-28T23:45Z
 - **A file in two pictures with send.mjs:** work/0041, on commit b of #522, with cl-1.security.semgrep. 0039 has their yes. 0039 to 0041 fit on send-244-join (c93647e74), and the gate is green there.
 - **0038** has the yes of cl-1.security.semgrep. They asked for a report of what each page reaches: work/0040.

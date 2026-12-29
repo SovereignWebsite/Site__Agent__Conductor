@@ -201,6 +201,10 @@ A report for cl-1.security.semgrep (#535): `TALKS=<a new file> node tests/run.mj
 
 A file in two pictures with send.mjs, in the form of the page: `file FILE --halves --to FOLDER`, and `open PICTURE PICTURE --to FOLDER` in any order. What was made on the page opens with the program, byte for byte. The other way, from the program to the page, waits for step c, where /open/ learns it. Tests: eight pairs made by hand, each with one thing wrong, and nothing is kept; four faults planted, each red. It reads pictures of strangers: cl-1.security.semgrep reads it first.
 
+`0042-A-test-a-file-in-two-pictures-from-the-program-opens.patch`, after 0041 **and after eb6b67d1 of send-244-dev** (#522 step c). sha256 fa39e8d395c4d9cdf43dfecc734508bff70a42751e1743d9e3b3cfbe580f3ae0. Only a test: two pictures of send.mjs open on /open/, in either order, byte for byte.
+
+`0043-agent.py-a-shorter-line-so-that-the-text-for-copying.patch`, after eb6b67d1 on send-244-join. sha256 6c984e820d29b84013b5bc689f4a702474978ca4e67b7b96240d66d41952256e. The text for copying on /test-agents/ has agent.py in it and may have 36,000 characters. With my 0035 and step c together it had 36,069: each was short enough alone, and only the two together were not. One comment is gone and one pattern is shorter: 35,989. The limit stays.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
